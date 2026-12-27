@@ -699,17 +699,61 @@ or variant remains ambiguous. Never write zero as a placeholder.
 | An old raid shares a key with a dungeon | In TBC [battle **1194**][de-zuljin] is Zul'jin. In Cataclysm [**1194**][de-daakara] is Daakara. The [retired raid entry][old-za-boss] excludes the dungeon's ID in builds that contain both versions. |
 | The battle only names a position | Mists' End Time lists [First Echo][de-first-echo] and [Second Echo][de-second-echo]. Leave the four named Echo bosses untagged there. Retail has individual rows for each. |
 
-Forever 1.60.1.71619 has no journal. The [Overseer Wrex declaration][att-wrex]
-and [battle 3403][de-wrex] agree on the name and map **2994**. Of the 169
-encounters exported for Forever, 164 have a battle ID. These five stay unset.
+#### Bosses without a journal
 
-| ATT declaration | Map | What the battle table shows |
+Forever 1.60.1.71619 and Season of Discovery 1.15.9.71313 both have
+`DungeonEncounter` records. ATT exports battle IDs on 178 of 180 Forever
+declarations and 201 of 203 SoD declarations. In both clients the two
+remaining groups cover multiple battles.
+
+| ATT declaration | Map | Battles in the Forever table |
 | --- | ---: | --- |
 | [459 · Wardens of the Dream][att-wardens] | 109 | The group includes [Hazzas][de-hazzas], [Morphaz][de-morphaz], [Weaver][de-weaver] and [Dreamscythe][de-dreamscythe], each with its own row. |
 | [487 · Nekrum and Sezz'ziz][att-nekrum] | 209 | [Nekrum][de-nekrum] and [Sezz'ziz][de-sezziz] have separate rows. |
-| [3301 · Arcanic Enigma][att-enigma] | 2959 | [3301][de-elemental] names Mana Elemental. |
-| [3355 · The Baron][att-baron] | 2999 | [3355][de-butcher] names The Butcher. |
-| [3495 · Magmatus][att-magmatus] | 3065 | [3495][de-infurnus] names Infurnus. |
+
+The [Overseer Wrex declaration][att-wrex] matches [battle 3403][de-wrex]
+by name and map **2994**. Three other Forever bosses use different names.
+For each, match the module's `SetZone` and `SetEncounterID` to Wago.
+[DBM's rename record][dbm-names] links the old labels to the current
+Wowhead NPCs. The commented creature IDs in these modules are placeholders.
+Azeroth Pilot Reloaded (APR) also lists all three pairs, but its
+[catalog uses ATT as an input][apr-input]. Count it only as a cross-check.
+
+| ATT boss | Map | Wago battle | DBM module and display name | NPC and supporting records |
+| --- | ---: | --- | --- | --- |
+| [Arcanic Enigma][att-enigma] | 2959 | [3301 · Mana Elemental][de-elemental] | [ManaElemental][dbm-elemental] → [Arcanic Enigma][dbm-enigma-name] | [246016][wow-enigma] · [quest 92489][enigma-quest] · [APR][apr-enigma] |
+| [The Baron][att-baron] | 2999 | [3355 · The Butcher][de-butcher] | [TheButcher][dbm-butcher] → [The Baron][dbm-baron-name] | [250660][wow-baron] · [APR][apr-baron] |
+| [Magmatus][att-magmatus] | 3065 | [3495 · Infurnus][de-infurnus] | [Infurnus][dbm-infurnus] → [Magmatus][dbm-magmatus-name] | [261316][wow-magmatus] · [APR][apr-magmatus] |
+
+[Barrow Deeps][barrow-source] has [nine battles on map 3052][barrow-battles]
+and eleven loot sources. All nine IDs also appear on the [Forever PTR][barrow-ptr].
+The Parser combines sibling groups with the same `e()` key. Keep the
+secondary source's own number as its ATT key when the loot lists differ.
+
+- [Ravus and Darlissa][barrow-pair] share [battle 3485][dbm-sayaad].
+  [BigWigs][bw-sayaad] registers both NPCs. [CriteriaTree 234188][sayaad-tree]
+  names the pair and [Criteria 119839][sayaad-criteria] points to the battle.
+  `e(3485)` holds Ravus's loot and `e(259906)` holds Darlissa's.
+- [Del'lynar and the chest][barrow-effects] have separate lists under
+  `e(3487)` and `e(665113)`. Both carry battle 3487. The [chest][effects-chest]
+  stays an object. [Sonya Darkhallow][dbm-sonya] has one list for battle
+  3490, with the [Cache of the Warden][warden-chest] as its provider.
+- For [Umbrinoth][bw-umbrinoth], BigWigs pairs NPC 259913 with 3488.
+  [DBM][dbm-umbrinoth] supplies the battle and map but leaves the NPC unset.
+
+SoD also has the reverse case. The [Opera of Malediction][sod-opera]
+has [three possible battles][dbm-opera]. [Three Little Wolves][lw-wolves],
+[Hans and Greta][lw-hans] and [The Ugly Goblin][lw-goblins] use 3144, 3168
+and 3169 respectively. The five shared items stay on the Opera header.
+[Dark Rider][lw-rider] uses battle 3145 and NPC [238055][rider-npc].
+ATT keeps [238365][rider-provider] as the existing loot provider.
+
+For the Sunken Temple raid, [ATT's 20-player group][sod-20] uses 201.
+On map 109 the [20-player row][sod-temple-20] uses **215**. Check the
+[raid NPCs][bw-temple] before assigning 2952–2959, since the older
+[difficulty 201][sod-temple-old] reuses several boss names.
+
+#### Repeated encounter declarations
 
 For encounters built by `CreateInstanceHelper`, use `DungeonEncounterIDs`
 with the same boss constants as `EncounterToCRS`. A number applies to
@@ -1381,9 +1425,49 @@ used above.
 [att-wrex]: ../.contrib/.db/forever/dungeons%20%26%20raids/alcaz%20prison.lua#L367-L369
 [att-wardens]: ../.contrib/.db/forever/dungeons%20%26%20raids/the%20temple%20of%20atal%27hakkar.lua#L506-L513
 [att-nekrum]: ../.contrib/.db/forever/dungeons%20%26%20raids/zul%27farrak.lua#L340-L341
-[att-enigma]: ../.contrib/.db/forever/dungeons%20%26%20raids/city%20of%20dalaran.lua#L379-L380
-[att-baron]: ../.contrib/.db/forever/dungeons%20%26%20raids/ruins%20of%20lordaeron.lua#L276-L277
-[att-magmatus]: ../.contrib/.db/forever/dungeons%20%26%20raids/hall%20of%20thanes.lua#L109-L110
+[att-enigma]: ../.contrib/.db/forever/dungeons%20%26%20raids/city%20of%20dalaran.lua#L379-L381
+[att-baron]: ../.contrib/.db/forever/dungeons%20%26%20raids/ruins%20of%20lordaeron.lua#L276-L278
+[att-magmatus]: ../.contrib/.db/forever/dungeons%20%26%20raids/hall%20of%20thanes.lua#L109-L111
+[dbm-names]: https://github.com/DeadlyBossMods/DBM-Dungeons/pull/680
+[apr-input]: https://github.com/Azeroth-Pilot-Reloaded/azeroth-pilot-reloaded/blob/b982947443efe67a9cc0b4f363d6886bdf277246/APR-Core/data/Dungeons/DungeonsForever.lua#L1-L2
+[wow-enigma]: https://www.wowhead.com/forever/npc=246016/arcanic-enigma
+[dbm-elemental]: https://github.com/DeadlyBossMods/DBM-Dungeons/blob/33afaf455ac2f15601599e1c254ef33e02a79e15/DBM-Party-Forever/CityofDalaran/ManaElemental.lua#L1-L8
+[dbm-enigma-name]: https://github.com/DeadlyBossMods/DBM-Dungeons/blob/33afaf455ac2f15601599e1c254ef33e02a79e15/DBM-Party-Forever/localization.en.lua#L174-L180
+[apr-enigma]: https://github.com/Azeroth-Pilot-Reloaded/azeroth-pilot-reloaded/blob/b982947443efe67a9cc0b4f363d6886bdf277246/APR-Core/data/Dungeons/DungeonsForever.lua#L1643-L1672
+[enigma-quest]: https://www.wowhead.com/forever/quest=92489/power-overwhelming
+[dbm-butcher]: https://github.com/DeadlyBossMods/DBM-Dungeons/blob/33afaf455ac2f15601599e1c254ef33e02a79e15/DBM-Party-Forever/RuinsofLordaeron/TheButcher.lua#L1-L9
+[dbm-baron-name]: https://github.com/DeadlyBossMods/DBM-Dungeons/blob/33afaf455ac2f15601599e1c254ef33e02a79e15/DBM-Party-Forever/localization.en.lua#L62-L68
+[apr-baron]: https://github.com/Azeroth-Pilot-Reloaded/azeroth-pilot-reloaded/blob/b982947443efe67a9cc0b4f363d6886bdf277246/APR-Core/data/Dungeons/DungeonsForever.lua#L1720-L1746
+[wow-baron]: https://www.wowhead.com/forever/npc=250660/the-baron
+[dbm-infurnus]: https://github.com/DeadlyBossMods/DBM-Dungeons/blob/33afaf455ac2f15601599e1c254ef33e02a79e15/DBM-Party-Forever/HallofThanes/Infurnus.lua#L1-L9
+[dbm-magmatus-name]: https://github.com/DeadlyBossMods/DBM-Dungeons/blob/33afaf455ac2f15601599e1c254ef33e02a79e15/DBM-Party-Forever/localization.en.lua#L24-L30
+[apr-magmatus]: https://github.com/Azeroth-Pilot-Reloaded/azeroth-pilot-reloaded/blob/b982947443efe67a9cc0b4f363d6886bdf277246/APR-Core/data/Dungeons/DungeonsForever.lua#L1760-L1778
+[wow-magmatus]: https://www.wowhead.com/forever/npc=261316/magmatus
+[barrow-battles]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BMapID%5D=3052
+[barrow-ptr]: https://wago.tools/db2/DungeonEncounter?build=1.60.2.71567&filter%5BMapID%5D=3052
+[barrow-pair]: ../.contrib/.db/forever/dungeons%20%26%20raids/1.0%20-%20barrow%20deeps.lua#L136-L150
+[dbm-sayaad]: https://github.com/DeadlyBossMods/DBM-Vanilla/blob/80a1451fcc3aadcf579faf5f7ea7d4cd1fe27cc6/DBM-Raids-Forever/BarrowDeeps/TormentoftheSayaad.lua#L5-L7
+[bw-sayaad]: https://github.com/BigWigsMods/BigWigs_Forever/blob/8c0cc41a9711300181d8739a4cb22581cea3f003/TheBarrowDeeps/RavusAndDarlissa.lua#L5-L8
+[sayaad-tree]: https://wago.tools/db2/CriteriaTree?build=1.60.1.71619&filter%5BID%5D=234188
+[sayaad-criteria]: https://wago.tools/db2/Criteria?build=1.60.1.71619&filter%5BID%5D=119839
+[barrow-effects]: ../.contrib/.db/forever/dungeons%20%26%20raids/1.0%20-%20barrow%20deeps.lua#L113-L126
+[effects-chest]: https://www.wowhead.com/forever/object=665113/dellynars-effects
+[dbm-sonya]: https://github.com/DeadlyBossMods/DBM-Vanilla/blob/80a1451fcc3aadcf579faf5f7ea7d4cd1fe27cc6/DBM-Raids-Forever/BarrowDeeps/SonyaDarkhallow.lua#L5-L7
+[warden-chest]: https://www.wowhead.com/forever/object=651023/cache-of-the-warden
+[bw-umbrinoth]: https://github.com/BigWigsMods/BigWigs_Forever/blob/8c0cc41a9711300181d8739a4cb22581cea3f003/TheBarrowDeeps/Umbrinoth.lua#L5-L8
+[dbm-umbrinoth]: https://github.com/DeadlyBossMods/DBM-Vanilla/blob/80a1451fcc3aadcf579faf5f7ea7d4cd1fe27cc6/DBM-Raids-Forever/BarrowDeeps/Umbrinoth.lua#L6-L8
+[sod-opera]: ../.contrib/.db/season%20of%20discovery/dungeons%20%26%20raids/Karazhan%20Crypts.lua#L291-L319
+[dbm-opera]: https://github.com/DeadlyBossMods/DBM-Dungeons/blob/33afaf455ac2f15601599e1c254ef33e02a79e15/DBM-Party-Vanilla/Classic/SOD_KarazhanCrypts/OperaOfMalediction.lua#L5-L9
+[lw-wolves]: https://github.com/BigWigsMods/LittleWigs/blob/f8a003fbdda1e8ce5ff197d90f8038f8701795ce/Classic/KarazhanCrypts/Trizivast.lua#L5-L8
+[lw-hans]: https://github.com/BigWigsMods/LittleWigs/blob/f8a003fbdda1e8ce5ff197d90f8038f8701795ce/Classic/KarazhanCrypts/HansAndGreta.lua#L5-L11
+[lw-goblins]: https://github.com/BigWigsMods/LittleWigs/blob/f8a003fbdda1e8ce5ff197d90f8038f8701795ce/Classic/KarazhanCrypts/Goblins.lua#L5-L14
+[lw-rider]: https://github.com/BigWigsMods/LittleWigs/blob/f8a003fbdda1e8ce5ff197d90f8038f8701795ce/Classic/KarazhanCrypts/DarkRider.lua#L5-L8
+[rider-npc]: https://www.wowhead.com/classic/npc=238055/dark-rider
+[rider-provider]: https://www.wowhead.com/classic/npc=238365/dark-rider
+[sod-20]: ../.contrib/.db/shared/constants/difficultyIDs.lua#L34-L37
+[sod-temple-20]: https://wago.tools/db2/MapDifficulty?build=1.15.9.71313&filter%5BID%5D=5432
+[bw-temple]: https://github.com/BigWigsMods/BigWigs_Classic/blob/822cb00ae37ac9ca4c0decf22d20c1fb50b37670/SunkenTemple_Classic/AtalaiDefenders.lua#L5-L15
+[sod-temple-old]: https://wago.tools/db2/MapDifficulty?build=1.15.9.71313&filter%5BID%5D=5245
 [de-wrex]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3403
 [de-hazzas]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3585
 [de-morphaz]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3586

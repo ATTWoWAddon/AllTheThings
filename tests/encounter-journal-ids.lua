@@ -84,8 +84,10 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 	local retail = flavor == "Standard" or flavor == ".ptr" or flavor == ".beta"
 	-- Timewalking puts difficulty 24 on the instance itself. Check its
 	-- bosses just as we check the children of a regular difficulty group.
-	local function checkDifficulty(data)
-		local id = data.difficultyID
+	-- Headers such as the Atal'ai Defenders can sit between a difficulty
+	-- and its bosses. Stop at another difficulty, which checks its own tree.
+	local function checkDifficulty(data, parentID)
+		local id = data.difficultyID or parentID
 		if not id or not byDifficulty then return end
 		for _, child in ipairs(data.g or data) do
 			local key = child.encounterID
@@ -93,6 +95,8 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 			if variants and variants[id] ~= nil then
 				checkBattle(child, variants[id], file .. " e(" .. key .. ") difficulty " .. id)
 				checked[key .. " difficulty " .. id] = true
+			elseif not key and not child.difficultyID then
+				checkDifficulty(child, id)
 			end
 		end
 	end
@@ -188,14 +192,26 @@ end
 -- The battle table exists independently of the journal. A key can even be
 -- the battle ID in Scarlet Enclave or Forever while other keys differ.
 checkCategory("Vanilla", "Instances", nil, { [901] = 2778, [1519] = 663, [9543] = 240 })
-checkCategory("VanillaSOD", "Instances", nil, { [1519] = 663, [3185] = 3185 })
+-- The three plays share a loot list, but each play and each apprentice
+-- has its own battle. Only the SoD raid versions use the new raid IDs.
+checkCategory("VanillaSOD", "Instances", nil, {
+	[1519] = 663, [3185] = 3185, [3018] = 3018,
+	[3144] = 3144, [3168] = 3168, [3169] = 3169,
+	[3170] = 3170, [3171] = 3171, [3172] = 3172,
+}, {
+	[2694] = { [198] = 2694 }, [2925] = { [198] = 2925 },
+	-- The 20-player group uses ATT difficulty 201. Its battle uses DB2 difficulty 215.
+	[2952] = { [201] = 2952 }, [2954] = { [201] = 2954 }, [2959] = { [201] = 2959 },
+})
 checkCategory("TBC", "Instances", nil, { [191] = 1194, [542] = 1904, [901] = 443 })
 checkCategory("Wrath", "Instances", nil, { [191] = 1194, [622] = 528, [1641] = 748 })
--- Forever groups several battles under 459 and 487. Three other keys share
--- a number with a differently named battle on the same map. Leave all five unset.
+-- Forever groups several battles under 459 and 487. The three renamed
+-- dungeon bosses have confirmed single battles. Barrow Deeps also has
+-- separate NPC and chest keys for loot from the same battle.
 checkCategory("Camelot", "Instances", nil, {
 	[1084] = 1084, [3403] = 3403, [459] = false, [487] = false,
-	[3301] = false, [3355] = false, [3495] = false,
+	[3301] = 3301, [3355] = 3355, [3495] = 3495,
+	[3485] = 3485, [259906] = 3485, [3487] = 3487, [665113] = 3487,
 })
 -- Cataclysm has Grim Batol. Mists adds the faction-specific Nexus bosses,
 -- Ribbly and Charlga. Garalon and Sha of Anger have battle rows even though

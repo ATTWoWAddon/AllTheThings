@@ -11,7 +11,9 @@ instanceroot(2789, applyclassicphase(SOD_PHASE_FOUR, {	-- The Tainted Scar
 	timeline = { ADDED_1_15_3 },
 	lvl = 60,
 	groups = {
-		n(230302, {	-- Lord Kazzak
+		e(3026, {	-- Lord Kazzak
+			dungeonEncounterID = 3026,	-- Lord Kazzak
+			creatureID = 230302,
 			modelScale = 6.0,
 			groups = {
 				i(18665, {	-- The Eye of Shadow

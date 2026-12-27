@@ -377,6 +377,7 @@ instanceroot(2959, {	-- City of Dalaran
 			},
 		}),
 		e(3301, {	-- Arcanic Enigma
+			dungeonEncounterID = 3301,	-- Mana Elemental (battle name for Arcanic Enigma)
 			creatureID = 246016,	-- Arcanic Enigma
 			groups = {
 				i(273045),	-- Drape of Shifting Energy

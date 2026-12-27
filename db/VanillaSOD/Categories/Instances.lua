@@ -1706,7 +1706,7 @@ i(228286,{b=1,f=52,lvl=60,q=4}),
 i(228287,{b=1,f=52,lvl=60,q=4}),
 i(228293,{b=1,f=53,lvl=60,q=4}),
 i(228297,{b=1,f=53,lvl=60,q=4})}),
-n(227939,{description="Only available on Molten Heat difficulty.\n\nCan drop loot from any other Molten Core boss. It has no unique drops of its own."}),
+e(3018,{description="Only available on Molten Heat difficulty.\n\nCan drop loot from any other Molten Core boss. It has no unique drops of its own.",dungeonEncounterID=3018,npcID=227939}),
 sp(458843,{description="You can opt into Heat Level 3 by speaking to Duke Hydraxis. Doing so will drop 'Molten' variants of the weapons that have a neat molten appearance despite providing no difference in quality. (Cosmetic only!)",g={
 s(224598,228462,{b=1,cr=228432,f=23,lvl=60,q=4}),
 s(224627,228517,{b=1,cr=228435,f=25,lvl=60,q=4}),
@@ -1843,7 +1843,7 @@ i(228298,{awp=11503,b=1,f=53,lvl=60,phase=1608,q=4}),
 i(17064,{b=1,f=53,lvl=60,q=4,rwp=11503,u=2}),
 i(21108,{awp=10900,b=1,phase=1610,q=4})})}}),
 inst(2791,{awp=11503,coords=14470435008360,gameMapID=2791,isRaid=1,lore="The Storm Cliffs is a place in Azshara known for its weather and acts as the home away from home for the blue dragonflight.",lvl=60,phase=1608,savedInstanceID=2791,zoneTextAreaID=15532,g={
-n(6109,{modelScale=6,g={
+e(3027,{dungeonEncounterID=3027,modelScale=6,npcID=6109,g={
 i(18704,{c={3},lvl=60,q=4}),
 s(224569,228381,{b=1,f=27,lvl=60,q=4}),
 s(224545,228349,{b=1,f=34,lvl=60,q=4}),
@@ -1868,7 +1868,7 @@ s(163610,18547,{b=1,f=7,loc=45,lvl=60,q=4,rwp=11503,u=2}),
 s(163608,18545,{b=1,f=4,loc=46,lvl=60,q=4,rwp=11503,u=2}),
 s(163812,19131,{b=1,f=4,loc=47,lvl=60,q=4,rwp=11503,u=2})}})}}),
 inst(2789,{awp=11503,coords=14190500005000,gameMapID=2789,isRaid=1,lore="The Tainted Scar is a small region in the western Blasted Lands, corrupted for years by the energies of the Dark Portal. Following the Third War, it became the demonic domain of Lord Kazzak and his army until the Invasion of Outland.",lvl=60,phase=1608,savedInstanceID=2789,zoneTextAreaID=15531,g={
-n(230302,{modelScale=6,g={
+e(3026,{dungeonEncounterID=3026,modelScale=6,npcID=230302,g={
 i(18665,{c={5},f=53,lvl=60,q=4}),
 s(224551,228356,{b=1,f=28,lvl=60,q=4}),
 s(224575,228397,{b=1,f=23,lvl=60,q=4}),
@@ -2511,7 +2511,7 @@ qo(1,{cost={{"i",18567,30},{"i",17010,10},{"i",12360,100},{"i",18562,10}},provid
 qo(2,{providers={{"i",19017}}}),
 qo(3,{providers={{"i",18563}}}),
 qo(4,{providers={{"i",18564}}})}})}),
-n(231494,{
+e(3079,{dungeonEncounterID=3079,npcID=231494,g={
 i(232018,{b=1,lvl=60,q=5}),
 i(231725,{b=1,c={2,3,7},lvl=60,q=4}),
 i(231708,{b=1,c={5,8,9},lvl=60,q=4}),
@@ -2527,7 +2527,7 @@ s(229799,231783,{b=1,f=3,lvl=60,q=4}),
 i(231785,{b=1,f=53,lvl=60,q=4}),
 i(231784,{b=1,f=53,lvl=60,q=4}),
 i(231781,{b=1,f=53,lvl=60,q=4}),
-i(231779,{b=1,f=53,lvl=60,q=4})}),
+i(231779,{b=1,f=53,lvl=60,q=4})}}),
 n(14435,{description="This is a 40-man raid boss.",modelScale=20,rwp=11504,sourceQuest=7786,u=2,g={
 i(19018,{b=1,lvl=60,q=5,u=2})}})}}),
 inst(76,{awp=10700,gameMapID=309,isRaid=1,lore="Over a thousand years ago the powerful Gurubashi Empire was torn apart by a massive civil war. An influential group of troll priests, known as the Atal'ai, called forth the avatar of an ancient and terrible blood god named Hakkar the Soulflayer. Though the priests were defeated and ultimately exiled, the great troll empire collapsed upon itself. The exiled priests fled far to the north, into the Swamp of Sorrows, where they erected a great temple to Hakkar in order to prepare for his arrival into the physical world.",lvl=58,mapID=337,maps={233},phase=1609,savedInstanceID=309,zoneTextAreaID=19,g={
@@ -3570,26 +3570,26 @@ r(1213586,{awp=11506,b=1,itemID=234264,learnedAt=300,phase=1611,q=3,requireSkill
 r(1213588,{awp=11506,b=1,itemID=234265,learnedAt=300,phase=1611,q=3,requireSkill=202}),
 r(1214145,{awp=11506,b=1,itemID=234435,learnedAt=300,phase=1611,q=3,requireSkill=202}),
 r(1217207,{awp=11506,b=1,itemID=235530,learnedAt=300,phase=1611,q=3,requireSkill=202})}}),
-n(234880,{awp=11505,g={
+e(3111,{awp=11505,dungeonEncounterID=3111,npcID=234880,g={
 s(231523,234157,{b=1,f=5,loc=40,lvl=60,q=4}),
 i(234158,{b=1,f=51,lvl=60,q=4}),
 s(231522,234156,{b=1,f=6,loc=47,lvl=60,q=4}),
 s(231524,234159,{b=1,f=33,lvl=60,q=4}),
 i(234160,{b=1,f=52,lvl=60,q=4})}}),
-n(235180,{awp=11505,g={
+e(3112,{awp=11505,dungeonEncounterID=3112,npcID=235180,g={
 s(231528,234164,{b=1,f=5,loc=40,lvl=60,q=4}),
 s(231526,234162,{b=1,f=4,loc=43,lvl=60,q=4}),
 s(231529,234165,{b=1,f=7,loc=44,lvl=60,q=4}),
 s(231525,234161,{b=1,f=4,loc=45,lvl=60,q=4}),
 s(231527,234163,{b=1,f=5,loc=46,lvl=60,q=4}),
 s(231530,234166,{b=1,f=6,loc=47,lvl=60,q=4})}}),
-n(235197,{awp=11505,g={
+e(3113,{awp=11505,dungeonEncounterID=3113,npcID=235197,g={
 s(231533,234170,{b=1,f=25,lvl=60,q=4}),
 s(231534,234171,{b=1,f=5,loc=41,lvl=60,q=4}),
 s(231531,234167,{b=1,f=5,loc=47,lvl=60,q=4}),
 s(231532,234168,{b=1,f=4,loc=47,lvl=60,q=4}),
 i(234169,{b=1,f=52,lvl=60,q=4})}}),
-n(235232,{awp=11505,g={
+e(3114,{awp=11505,dungeonEncounterID=3114,npcID=235232,g={
 s(231535,234172,{b=1,f=20,lvl=60,q=4}),
 s(231537,234174,{b=1,f=7,loc=41,lvl=60,q=4}),
 s(249301,234962,{b=1,f=4,loc=42,lvl=60,q=4}),
@@ -7385,7 +7385,7 @@ s(190921,209669,{b=1,f=4,loc=47,lvl=25,q=3}),
 s(194160,211510,{b=1,f=5,loc=40,lvl=25,q=3}),
 s(194162,211512,{b=1,f=5,loc=42,lvl=25,q=3}),
 s(194161,211511,{b=1,f=5,loc=47,lvl=25,q=3})}}),
-n(202699,{description="Baron Aquanis sits stationary atop three broken platforms, and raid members must dodge his mechanics to avoid being thrown into the water and possibly aggroing extra enemies - Bubble Beam knocks enemies in front of him, and Depth Charge knocks back anyone close to the target! In addition to this, players must jump through platforms to avoid Torrential Downpour damage.",g={
+e(2694,{description="Baron Aquanis sits stationary atop three broken platforms, and raid members must dodge his mechanics to avoid being thrown into the water and possibly aggroing extra enemies - Bubble Beam knocks enemies in front of him, and Depth Charge knocks back anyone close to the target! In addition to this, players must jump through platforms to avoid Torrential Downpour damage.",dungeonEncounterID=2694,npcID=202699,g={
 i(211454,{b=1,lvl=25,q=1,r=1}),
 s(185841,204807,{b=1,f=26,lvl=25,q=3}),
 s(190867,209590,{b=1,f=1,lvl=25,q=3}),
@@ -7398,7 +7398,7 @@ s(185840,204804,{b=1,f=6,loc=43,lvl=25,q=3}),
 s(194434,211852,{b=1,f=4,loc=44,lvl=25,q=3}),
 s(190754,209421,{b=1,f=5,loc=45,lvl=25,q=3}),
 i(209677,{b=1,f=52,lvl=25,q=3})}}),
-n(201722,{description="Ghamoo-ra patrols around an island and requires clearing around the area before being engageed. In the fight itself, tanks must taunt swap to avoid massive stacks of Crunch Armor, while other members of the raid must deal with Ghamoo-ra's shield, Aqua Shell - Deal damage to break it. Once Aqua Shell is broken, DPS the turtle down while dealing with massive raid-wide damage!",g={
+e(2697,{description="Ghamoo-ra patrols around an island and requires clearing around the area before being engageed. In the fight itself, tanks must taunt swap to avoid massive stacks of Crunch Armor, while other members of the raid must deal with Ghamoo-ra's shield, Aqua Shell - Deal damage to break it. Once Aqua Shell is broken, DPS the turtle down while dealing with massive raid-wide damage!",dungeonEncounterID=2697,npcID=201722,g={
 s(190758,209436,{b=1,f=20,lvl=25,q=3}),
 s(191032,209830,{b=1,f=33,lvl=25,q=3}),
 s(190752,209424,{b=1,f=8,lvl=25,q=3}),
@@ -7409,7 +7409,7 @@ s(190750,209418,{b=1,f=6,loc=42,lvl=25,q=3}),
 s(190926,209675,{b=1,f=4,loc=42,lvl=25,q=3}),
 s(190806,209524,{b=1,f=5,loc=43,lvl=25,q=3}),
 s(190757,209432,{b=1,f=4,loc=45,lvl=25,q=3})}}),
-n(204068,{description="Lady Sarevess is accompanied by a tanky Blackfathom Elite that needs to be off-tanked. The main mechanic players must deal with is Freezing Arrow, in which a player is randomly targetted by an arrow that leaves a frost patch that the off-tank can move the Blackfathom Elite to stun it for a short duration. In addition to this, spread out to not chain Forked Lightning damage!",g={
+e(2699,{description="Lady Sarevess is accompanied by a tanky Blackfathom Elite that needs to be off-tanked. The main mechanic players must deal with is Freezing Arrow, in which a player is randomly targetted by an arrow that leaves a frost patch that the off-tank can move the Blackfathom Elite to stun it for a short duration. In addition to this, spread out to not chain Forked Lightning damage!",dungeonEncounterID=2699,npcID=204068,g={
 s(190846,209564,{b=1,f=29,lvl=25,q=3}),
 s(190807,209525,{b=1,f=25,lvl=25,q=3}),
 s(190845,209563,{b=1,f=32,lvl=25,q=3}),
@@ -7423,7 +7423,7 @@ s(190809,209527,{b=1,f=5,loc=44,lvl=25,q=3}),
 s(190847,209566,{b=1,f=6,loc=46,lvl=25,q=3}),
 i(209565,{b=1,f=52,lvl=25,q=3}),
 i(209823,{b=1,c={3},f=52,lvl=25,q=3})}}),
-n(204921,{description="Gelihast has a quite dangerous curse with Curse of Blackfathom, so you must have ways to decurse it off. The raid must avoid getting hit by Shadow Crash while the tanks taunt swap to prevent reaching high stacks of Shadow Strike. Healers can also dispel the random Fear he throws at people.\n\nThe big mechanic happens once the boss reaches 10% - March of the Murlocs will begin, spawning dozens of murlocs that players must dodge while the boss heals himself and throws more Shadow Crashes. Once fully healed, the fight starts again, with Gelihast summoning low-health Blackfathom Tendril that must be killed. Gelihast will heal himself to full twice with March of the Murlocs before finally dying.",g={
+e(2704,{description="Gelihast has a quite dangerous curse with Curse of Blackfathom, so you must have ways to decurse it off. The raid must avoid getting hit by Shadow Crash while the tanks taunt swap to prevent reaching high stacks of Shadow Strike. Healers can also dispel the random Fear he throws at people.\n\nThe big mechanic happens once the boss reaches 10% - March of the Murlocs will begin, spawning dozens of murlocs that players must dodge while the boss heals himself and throws more Shadow Crashes. Once fully healed, the fight starts again, with Gelihast summoning low-health Blackfathom Tendril that must be killed. Gelihast will heal himself to full twice with March of the Murlocs before finally dying.",dungeonEncounterID=2704,npcID=204921,g={
 s(190848,209567,{b=1,f=22,lvl=25,q=3}),
 s(190852,209571,{b=1,f=27,lvl=25,q=3}),
 s(190841,209559,{b=1,f=28,lvl=25,q=3}),
@@ -7437,7 +7437,7 @@ s(190922,209670,{b=1,f=4,loc=47,lvl=25,q=3}),
 i(209821,{b=1,f=52,lvl=25,q=3}),
 i(209681,{b=1,f=53,lvl=25,q=3}),
 i(211491,{b=1,f=113,q=4})}}),
-n(207356,{description="Lorgus Jett can be found behind a gauntlet of Naga and Murlocs that must be dealt with before engaging the boss itself. Lorgus Jett himself has 3 totems he will use - One totem is spawned every 10 seconds in a set order. You can simply ignore two out of the three totems and DPS Lorgus Jett:\n\n    Corrupted Windfury Totem - Ignore and tank through his enhanced attacks;\n    Corrupted Lightning Shield Totem - Kill this totem immediately once it spawns;\n    Corrupted Molten Fury Totem - Ignore this totem and dodge the molten boulders it spawns.",g={
+e(2710,{description="Lorgus Jett can be found behind a gauntlet of Naga and Murlocs that must be dealt with before engaging the boss itself. Lorgus Jett himself has 3 totems he will use - One totem is spawned every 10 seconds in a set order. You can simply ignore two out of the three totems and DPS Lorgus Jett:\n\n    Corrupted Windfury Totem - Ignore and tank through his enhanced attacks;\n    Corrupted Lightning Shield Totem - Kill this totem immediately once it spawns;\n    Corrupted Molten Fury Totem - Ignore this totem and dodge the molten boulders it spawns.",dungeonEncounterID=2710,npcID=207356,g={
 s(190857,209579,{b=1,f=34,lvl=25,q=3}),
 s(190855,209577,{b=1,f=24,lvl=25,q=3}),
 s(190842,209560,{b=1,f=23,lvl=25,q=3}),
@@ -7448,7 +7448,7 @@ s(190859,209581,{b=1,f=6,loc=47,lvl=25,q=3}),
 i(209575,{b=1,f=54,lvl=25,q=3}),
 i(209574,{b=1,f=54,lvl=25,q=3}),
 i(209576,{b=1,f=54,lvl=25,q=3})}}),
-n(209678,{description="Kelris is a two-phase fight with Phase 1 starting on pull and Phase 2 starting at 35%, so DPS must hold their big cooldowns until Kelris enters Phase 2. Through the fight, players must dodge Shadow Crashes and interrupt Shadowy Chains (priority) and Mind Blast.\n\nThe main difficult in the fight is the Dream Realm mechanic - Every so often, the two closest players to Kelris will be put to Sleep, being sent to a Dream Realm in which they need to kill neutral Phantasmal Priestesses for a chance to spawn a portal to be sent back to reality. After 30 seconds in the Dream Phase, the Priestesses will become aggressive and attack the two players on the Dream Realm. If possible, avoid using casters to go to the Dream Realm, as the Priestesses have high magical resistance.\n\nOnce Kelris reaches 35%, Phase 2 will start - Kelris will no longer send players to the Dream Realm, but will deal increased damage, in addition to his previous interruptible spells now being immune to interrupts. Save your resources and spread around the room to burn the boss down!",g={
+e(2825,{description="Kelris is a two-phase fight with Phase 1 starting on pull and Phase 2 starting at 35%, so DPS must hold their big cooldowns until Kelris enters Phase 2. Through the fight, players must dodge Shadow Crashes and interrupt Shadowy Chains (priority) and Mind Blast.\n\nThe main difficult in the fight is the Dream Realm mechanic - Every so often, the two closest players to Kelris will be put to Sleep, being sent to a Dream Realm in which they need to kill neutral Phantasmal Priestesses for a chance to spawn a portal to be sent back to reality. After 30 seconds in the Dream Phase, the Priestesses will become aggressive and attack the two players on the Dream Realm. If possible, avoid using casters to go to the Dream Realm, as the Priestesses have high magical resistance.\n\nOnce Kelris reaches 35%, Phase 2 will start - Kelris will no longer send players to the Dream Realm, but will deal increased damage, in addition to his previous interruptible spells now being immune to interrupts. Save your resources and spread around the room to burn the boss down!",dungeonEncounterID=2825,npcID=209678,g={
 s(190843,209561,{b=1,f=28,lvl=25,q=4}),
 s(190941,209694,{b=1,f=20,lvl=25,q=3}),
 s(190925,209674,{b=1,f=27,lvl=25,q=3}),
@@ -7463,7 +7463,7 @@ s(190920,209667,{b=1,f=4,loc=46,lvl=25,q=3}),
 i(209668,{b=1,f=52,lvl=25,q=3}),
 i(209816,{b=1,c={9},f=53,lvl=25,q=3}),
 i(211492,{b=1,c={9},f=113,q=4})}}),
-n(213334,{description="Once engaged, all raid members should stay close to Aku'mai at all times, to easily dodge the Corrosive Blast cones. Getting hit by this gives a stack of Corrosion. Tanks will naturally be affected with Corrosion over time, and once they reach 3-4 stacks of Corrosion, they must drag themselves and the boss to one of the four Cleansing Pool scattered across the room - Cleansing themselves and generating adds that must be killed.\n\nOnce Aku'mai hits 50%, he will enter Phase 2 by casting Dark Protection becoming big and voidlike. His abilities remain mostly the same, but now deal Shadow damage instead of Nature. The main difference is that Corrosion becomes Shadow Seep, and tanks must taunt swap to avoid getting high stacks of the debuff. It is possible to cleanse these the same way as you did Corrosion in Phase 1, but it is largely unnecessary if your DPS is good.",g={
+e(2891,{description="Once engaged, all raid members should stay close to Aku'mai at all times, to easily dodge the Corrosive Blast cones. Getting hit by this gives a stack of Corrosion. Tanks will naturally be affected with Corrosion over time, and once they reach 3-4 stacks of Corrosion, they must drag themselves and the boss to one of the four Cleansing Pool scattered across the room - Cleansing themselves and generating adds that must be killed.\n\nOnce Aku'mai hits 50%, he will enter Phase 2 by casting Dark Protection becoming big and voidlike. His abilities remain mostly the same, but now deal Shadow damage instead of Nature. The main difference is that Corrosion becomes Shadow Seep, and tanks must taunt swap to avoid getting high stacks of the debuff. It is possible to cleanse these the same way as you did Corrosion in Phase 1, but it is largely unnecessary if your DPS is good.",dungeonEncounterID=2891,npcID=213334,g={
 i(209693,{b=1,lvl=25,q=3}),
 i(211452,{b=1,lvl=25,q=3}),
 s(194135,211456,{b=1,f=20,lvl=25,q=3}),
@@ -8531,27 +8531,27 @@ i(13098,{b=1,f=52,lvl=58,q=3,rwp=11503,u=2}),
 i(228678,{awp=11503,b=1,f=53,lvl=58,phase=1608,q=3}),
 i(22268,{b=1,f=53,lvl=58,phase=1610,q=3,rwp=11503,u=2})})}})}}),
 inst(2784,{awp=11503,coords=14400845007500,gameMapID=2784,lore="Demon Fall Canyon is historically the location of the final battle between Grom Hellscream and Mannoroth as featured in Warcraft III.",lvl=55,phase=1608,providers={{"i",228172}},savedInstanceID=2784,sourceQuest=84384,zoneTextAreaID=435,g={
-n(226923,{
+e(3023,{dungeonEncounterID=3023,npcID=226923,g={
 s(224286,228082,{b=1,f=21,lvl=57,q=3}),
 s(224285,228079,{b=1,f=3,lvl=57,q=3}),
 i(228080,{b=1,f=52,lvl=57,q=3}),
 i(228081,{b=1,f=53,lvl=57,q=3}),
 i(228083,{b=1,f=53,lvl=57,q=3}),
-i(235787,{awp=11506,phase=1611,q=1})}),
-n(228022,{
+i(235787,{awp=11506,phase=1611,q=1})}}),
+e(3028,{dungeonEncounterID=3028,npcID=228022,g={
 s(224283,228075,{b=1,f=29,lvl=57,q=3}),
 s(224284,228077,{b=1,f=1,lvl=57,q=3}),
 s(224282,228074,{b=1,f=4,loc=44,lvl=57,q=3}),
 i(228076,{b=1,f=52,lvl=57,q=3}),
 i(228078,{b=1,f=53,lvl=57,q=3}),
-i(18665,{c={5},f=53,lvl=60,q=4})}),
-n(226922,{
+i(18665,{c={5},f=53,lvl=60,q=4})}}),
+e(3029,{dungeonEncounterID=3029,npcID=226922,g={
 s(224287,228086,{b=1,f=26,lvl=57,q=3}),
 i(228088,{b=1,f=51,lvl=57,q=3}),
 i(228085,{b=1,f=52,lvl=57,q=3}),
 i(228087,{b=1,f=52,lvl=57,q=3}),
-i(228084,{b=1,f=53,lvl=57,q=3})}),
-n(232632,{awp=11504,phase=1609,g={
+i(228084,{b=1,f=53,lvl=57,q=3})}}),
+e(3080,{awp=11504,dungeonEncounterID=3080,npcID=232632,phase=1609,g={
 i(231913,{b=1,f=51,lvl=57,q=3}),
 i(231911,{b=1,f=52,lvl=57,q=3}),
 i(231910,{b=1,f=53,lvl=57,q=3}),
@@ -8559,20 +8559,20 @@ s(229850,231912,{b=1,f=20,lvl=57,q=4}),
 s(229551,231460,{b=1,f=24,lvl=60,q=4}),
 i(4213,{b=1,c={9},f=200,lvl=60,q=2,g={
 r(18540)}})}}),
-n(227140,{
+e(3030,{dungeonEncounterID=3030,npcID=227140,g={
 s(224288,228090,{b=1,f=20,lvl=57,q=3}),
 s(224290,228092,{b=1,f=5,loc=41,lvl=57,q=3}),
 s(224289,228091,{b=1,f=5,loc=47,lvl=57,q=3}),
 i(228093,{b=1,f=53,lvl=57,q=3}),
-i(228089,{b=1,f=53,lvl=57,q=3})}),
-n(227019,{
+i(228089,{b=1,f=53,lvl=57,q=3})}}),
+e(3024,{dungeonEncounterID=3024,npcID=227019,g={
 s(224291,228094,{b=1,f=25,lvl=57,q=3}),
 s(224298,228107,{b=1,f=32,q=3}),
 s(224297,228106,{b=1,f=8,lvl=57,q=3}),
 s(224296,228104,{b=1,f=4,loc=42,lvl=57,q=3}),
 s(224295,228103,{f=7,loc=46,lvl=57,q=3}),
-i(18665,{c={5},f=53,lvl=60,q=4})}),
-n(227028,{
+i(18665,{c={5},f=53,lvl=60,q=4})}}),
+e(3031,{dungeonEncounterID=3031,npcID=227028,g={
 s(224576,228410,{b=1,f=26,lvl=59,q=4}),
 s(224299,228108,{b=1,f=22,lvl=57,q=3}),
 s(224301,228111,{b=1,f=5,loc=40,lvl=57,q=3}),
@@ -8580,7 +8580,7 @@ s(224302,228112,{b=1,f=4,loc=42,lvl=57,q=3}),
 s(224300,228109,{b=1,f=6,loc=46,lvl=57,q=3}),
 i(228113,{b=1,f=53,lvl=57,q=3}),
 i(228126,{b=1,c={5},f=55,q=2,g={
-r(402857)}})})}}),
+r(402857)}})}})}}),
 inst(230,{awp=10200,gameMapID=429,lore="Dire Maul is a three-wing instance found in north-central Feralas. It was once a proud Highborne city called Eldre'Thalas, but now lies in ruins, overrun by ogres, satyrs, and undead. Only a tiny remnant of the original Highborne population remains in the form of a murderous sect called the Shen'dralar.",lvl=44,mapID=234,maps={240},phase=1608,savedInstanceID=429,zoneTextAreaIDs={2557,2577,3217},g={
 h(-12,{
 ach(5788,{icon=133736,maps={236,237,238},minReputation={809,42000}}),
@@ -9305,7 +9305,7 @@ n(216666,{description="Located outside the instance near the teleporter.",g={
 i(213736,{b=1,q=2}),
 i(9277,{q=1}),
 s(159364,9444,{f=8,lvl=21,q=1})}}),
-n(217280,{description="The Grubbis fight starts with a short gauntlet style fight, a mix of Troggs will spawn in small waves followed by Poison Clouds, you should kite the Troggs into the Poison Clouds. This causes the Poison Clouds to explode and kill the Troggs and then despawn.\n\nAfter a few waves, Grubbis spawns alongside his basilisk pet - Chomper, because of his pet this fight easier to manage with two tanks, but not required with disciplined damage dealers who focus Grubbis himself - this makes threat more manageable. Additionally, everyone with an interrupt must be paying close attention to Chomper's casts, to kick the Petrify cast - otherwise the only tank will lose threat of both bosses.\n\nOnce he spawns, the waves of Troggs and Poison Clouds continue to spawn, these can be managed through the same means as during the gauntlet by kiting the creatures into the clouds. It is possible to ignore the clouds for uptime and cleave or ignore the adds while focusing the boss but it is not recommended for the average raid.",g={
+e(2925,{description="The Grubbis fight starts with a short gauntlet style fight, a mix of Troggs will spawn in small waves followed by Poison Clouds, you should kite the Troggs into the Poison Clouds. This causes the Poison Clouds to explode and kill the Troggs and then despawn.\n\nAfter a few waves, Grubbis spawns alongside his basilisk pet - Chomper, because of his pet this fight easier to manage with two tanks, but not required with disciplined damage dealers who focus Grubbis himself - this makes threat more manageable. Additionally, everyone with an interrupt must be paying close attention to Chomper's casts, to kick the Petrify cast - otherwise the only tank will lose threat of both bosses.\n\nOnce he spawns, the waves of Troggs and Poison Clouds continue to spawn, these can be managed through the same means as during the gauntlet by kiting the creatures into the clouds. It is possible to ignore the clouds for uptime and cleave or ignore the adds while focusing the boss but it is not recommended for the average raid.",dungeonEncounterID=2925,npcID=217280,g={
 s(195328,213542,{b=1,f=1,lvl=40,q=3}),
 s(195289,213351,{b=1,f=8,lvl=40,q=3}),
 s(195273,213327,{b=1,f=7,loc=45,lvl=40,q=3}),
@@ -9321,7 +9321,7 @@ i(215437,{b=1,lvl=40,q=3}),
 i(216490,{b=1,f=54,lvl=40,q=3}),
 i(215435,{b=1,f=54,lvl=40,q=3}),
 i(215436,{b=1,f=54,lvl=40,q=3})}}),
-n(220007,{description="He will drop pools of toxic slime that both damages and slows those that stand on it. Making sure to move the boss out of these will make it a lot easier for healers.\n\nThe Viscous Fallout boss will also sometimes spawn in 3x Irradiated Goo, these will run towards the fallen Desiccated Fallout in the ground, make sure to kill them before they make it to the corpses or they will respawn the Desiccated Fallout which cause a lot more raid-wide damage if not interrupted. This can be made easier by initially moving the boss to further from the Desiccated Fallout corpses to give longer leeway for killing the Irradiated Goo.",g={
+e(2928,{description="He will drop pools of toxic slime that both damages and slows those that stand on it. Making sure to move the boss out of these will make it a lot easier for healers.\n\nThe Viscous Fallout boss will also sometimes spawn in 3x Irradiated Goo, these will run towards the fallen Desiccated Fallout in the ground, make sure to kill them before they make it to the corpses or they will respawn the Desiccated Fallout which cause a lot more raid-wide damage if not interrupted. This can be made easier by initially moving the boss to further from the Desiccated Fallout corpses to give longer leeway for killing the Irradiated Goo.",dungeonEncounterID=2928,npcID=220007,g={
 s(195237,213291,{b=1,f=20,lvl=40,q=4}),
 s(195290,213352,{b=1,f=23,lvl=40,q=3}),
 s(195291,213353,{b=1,f=28,lvl=40,q=4}),
@@ -9334,7 +9334,7 @@ s(195245,213299,{b=1,f=5,loc=46,lvl=40,q=3}),
 s(195247,213301,{b=1,f=4,loc=41,lvl=40,q=3}),
 s(195232,213285,{b=1,f=4,loc=43,lvl=40,q=3}),
 s(195236,213290,{b=1,f=4,loc=47,lvl=40,q=3})}}),
-n(220072,{description="The main mechanic of this fight comes from Static Arc, this ability does a chain lightning cast on a player and it bounces twice, hitting a total of three players - these get debuffed and cannot be hit by it again twice in a row or the 500% damage increase will kill them.\n\nThe way to deal with it is to have two pre-assigned groups be moving in and out of close proximity to the boss in order to soak every other Static Arc. Doing this will make the mechanic safe. Ideally have the caster damage dealers do this so that the melee can keep up high uptime on the boss. Healers can potentially be assigned for moving in and out as well, but ideally it's important that they can heal freely since the fight has somewhat respectable damage throughout.\n\nLastly, Magnetic Pulse is an ability that must be respected by everyone, if targeted the player must move out to a empty space or pre-assigned spot in order to avoid damaging other players as well. Just be aware that if targeted, the player should not by any means ever be further away from the boss than the groups soaking Static Arc, otherwise you'll get targeted by it instead and potentially killing the players with the debuff that are currently standing near the boss.",g={
+e(2927,{description="The main mechanic of this fight comes from Static Arc, this ability does a chain lightning cast on a player and it bounces twice, hitting a total of three players - these get debuffed and cannot be hit by it again twice in a row or the 500% damage increase will kill them.\n\nThe way to deal with it is to have two pre-assigned groups be moving in and out of close proximity to the boss in order to soak every other Static Arc. Doing this will make the mechanic safe. Ideally have the caster damage dealers do this so that the melee can keep up high uptime on the boss. Healers can potentially be assigned for moving in and out as well, but ideally it's important that they can heal freely since the fight has somewhat respectable damage throughout.\n\nLastly, Magnetic Pulse is an ability that must be respected by everyone, if targeted the player must move out to a empty space or pre-assigned spot in order to avoid damaging other players as well. Just be aware that if targeted, the player should not by any means ever be further away from the boss than the groups soaking Static Arc, otherwise you'll get targeted by it instead and potentially killing the players with the debuff that are currently standing near the boss.",dungeonEncounterID=2927,npcID=220072,g={
 s(195330,213560,{b=1,f=23,lvl=40,q=3}),
 s(195233,213286,{b=1,f=25,lvl=40,q=4}),
 s(195292,213354,{b=1,f=28,lvl=40,q=3}),
@@ -9349,7 +9349,7 @@ s(195311,213414,{b=1,f=4,loc=45,lvl=40,q=3}),
 s(195244,213298,{b=1,f=4,loc=42,lvl=40,q=3}),
 i(213287,{b=1,f=52,lvl=40,q=3}),
 i(216494,{b=1,lvl=40,q=3})}}),
-n(215728,{description="This fight only requires one tank and should just be tanked normally, the tank should be careful to not get knocked back in order to help with melee dps uptime.\n\nThe boss will initially throw out two gears onto the floor using Gear Toss, which you must dodge as they run linearly through the boss area, they're pretty slow so just position with them in mind since they can knock the players off the platforms and kill them.\n\nOccasionally, the boss will shoot out a frontal Gnomeregan Smash which targets a player and shoots a large projectile that will knock back and kill mainly via fall damage, this can easily be dodged by looking at the boss's feet to see where he's facing since the upper half of the body can be facing elsewhere.\n\nTowards the end of the fight (30%) the boss will also be able to cast The Claw! which will target a random player and dash to grab them and do significant damage - this is telegraphed quite well so healers should pay attention to it and keep that player alive through the initial damage and follow up.",g={
+e(2899,{description="This fight only requires one tank and should just be tanked normally, the tank should be careful to not get knocked back in order to help with melee dps uptime.\n\nThe boss will initially throw out two gears onto the floor using Gear Toss, which you must dodge as they run linearly through the boss area, they're pretty slow so just position with them in mind since they can knock the players off the platforms and kill them.\n\nOccasionally, the boss will shoot out a frontal Gnomeregan Smash which targets a player and shoots a large projectile that will knock back and kill mainly via fall damage, this can easily be dodged by looking at the boss's feet to see where he's facing since the upper half of the body can be facing elsewhere.\n\nTowards the end of the fight (30%) the boss will also be able to cast The Claw! which will target a random player and dash to grab them and do significant damage - this is telegraphed quite well so healers should pay attention to it and keep that player alive through the initial damage and follow up.",dungeonEncounterID=2899,npcID=215728,g={
 s(195326,213442,{b=1,f=34,lvl=40,q=3}),
 s(195241,213295,{b=1,f=21,lvl=40,q=3}),
 s(193786,210741,{b=1,c={2,7,11},f=24,lvl=40,q=3}),
@@ -9363,7 +9363,7 @@ s(195228,213278,{b=1,f=5,loc=44,lvl=40,q=3}),
 s(195286,213340,{b=1,f=5,loc=47,lvl=40,q=3}),
 s(195312,213415,{b=1,f=4,loc=43,lvl=40,q=3}),
 toy(215449,{b=1,lvl=40,q=2})}}),
-n(218242,{description="The chicken, squirrel and whelp must be tanked, meaning it requires at least two tanks.\n\nThe sheep instead of being tanked, targets a player and slowly moves towards them. It must be kited, ideally somewhat near the other three but not close enough where it'll Binary Bleat silence the melee and tanks.\n\nRanged should stand near the middle so that the tank and melee can kite the bosses around the perimeter of the boss area.\n\nThe dps should try to damage the bosses somewhat evenly - but pay attention to which boss the whelp applies Overheat onto, since this causes that target to get damaged 25% more while the buff is active, making it more effective to focus while it's up.\n\nEvery boss should die at the same time, otherwise they cast Self Repair which only gets canceled by all of them being at 1hp - this ability will heal them for 31% of their total health.",g={
+e(2935,{description="The chicken, squirrel and whelp must be tanked, meaning it requires at least two tanks.\n\nThe sheep instead of being tanked, targets a player and slowly moves towards them. It must be kited, ideally somewhat near the other three but not close enough where it'll Binary Bleat silence the melee and tanks.\n\nRanged should stand near the middle so that the tank and melee can kite the bosses around the perimeter of the boss area.\n\nThe dps should try to damage the bosses somewhat evenly - but pay attention to which boss the whelp applies Overheat onto, since this causes that target to get damaged 25% more while the buff is active, making it more effective to focus while it's up.\n\nEvery boss should die at the same time, otherwise they cast Self Repair which only gets canceled by all of them being at 1hp - this ability will heal them for 31% of their total health.",dungeonEncounterID=2935,npcID=218242,g={
 s(195307,213410,{b=1,f=20,lvl=40,q=4}),
 s(195243,213297,{b=1,f=23,lvl=40,q=3}),
 s(195242,213296,{b=1,f=22,lvl=40,q=3}),
@@ -9391,7 +9391,7 @@ r(3928,{itemID=4408,learnedAt=75,q=2,requireSkill=202}),
 r(3954,{itemID=4412,learnedAt=145,q=2,requireSkill=202}),
 r(3960,{itemID=4414,learnedAt=165,q=2,requireSkill=202}),
 r(3933,{itemID=4409,learnedAt=100,q=2,requireSkill=202})}}),
-n(218537,{description="This fight requires two tanks, as each phase has a different forced tank swap mechanic.\n\nThroughout the fight, the six pillars around the boss arena will occasionally activate and spawn in bombs of different types depending on the current phase. These pillars must be turned off by clicking the red button on their right side.\n\nDuring the first phase, the fire boss will be stacking Sprocketfire on the tank, via either Sprocketfire Punch, Furnace Surge, and Incendiary Bombs; and on the raid through the latter two. Furnace Surge can be avoided entirely even by the tank by running directly away from the boss while it does its frontal. Between 5 and 7 stacks, the off-tank should taunt and pick up the boss until the main tank's Sprocketfire runs out.\n\nDuring the second phase, the frost boss will be stacking Freezing on the raid, via Coolant Discharge, and Frost Bomb; and on the tank, via Supercooled Smash. This debuff can be dispelled, meaning one tank can handle the boss the entire phase - without worrying about getting Frozen Solid. Make sure to keep the tank and the raid below 9 stacks, because during the 10th, it will freeze the target, and when Coolant Discharge is cast, it'll cause a raid-wipe.\n\nDuring the third phase, the nature boss will be stacking Radiation Sickness on the raid via Radioactive Bomb; and on the tank through Hazardous Hammer. These stacks should be either dispelled, or at least kept low. Otherwise, when the Toxic Ventilation gets cast, it'll have massive AoE damage. Toxic Ventilation can be interrupted, but the lack of a cast bar can make it more challenging than normal - so those with kicks should pay close attention.\n\nDuring the fourth phase, STX-99/XD will spawn and have all of the abilities mentioned above, although it sounds chaotic, it makes each individual mechanic somewhat easier to deal with, since none of the three stacks will be a major concern as long as you continue dealing with the bombs, and remember the previous basic mechanics.",g={
+e(2940,{description="This fight requires two tanks, as each phase has a different forced tank swap mechanic.\n\nThroughout the fight, the six pillars around the boss arena will occasionally activate and spawn in bombs of different types depending on the current phase. These pillars must be turned off by clicking the red button on their right side.\n\nDuring the first phase, the fire boss will be stacking Sprocketfire on the tank, via either Sprocketfire Punch, Furnace Surge, and Incendiary Bombs; and on the raid through the latter two. Furnace Surge can be avoided entirely even by the tank by running directly away from the boss while it does its frontal. Between 5 and 7 stacks, the off-tank should taunt and pick up the boss until the main tank's Sprocketfire runs out.\n\nDuring the second phase, the frost boss will be stacking Freezing on the raid, via Coolant Discharge, and Frost Bomb; and on the tank, via Supercooled Smash. This debuff can be dispelled, meaning one tank can handle the boss the entire phase - without worrying about getting Frozen Solid. Make sure to keep the tank and the raid below 9 stacks, because during the 10th, it will freeze the target, and when Coolant Discharge is cast, it'll cause a raid-wipe.\n\nDuring the third phase, the nature boss will be stacking Radiation Sickness on the raid via Radioactive Bomb; and on the tank through Hazardous Hammer. These stacks should be either dispelled, or at least kept low. Otherwise, when the Toxic Ventilation gets cast, it'll have massive AoE damage. Toxic Ventilation can be interrupted, but the lack of a cast bar can make it more challenging than normal - so those with kicks should pay close attention.\n\nDuring the fourth phase, STX-99/XD will spawn and have all of the abilities mentioned above, although it sounds chaotic, it makes each individual mechanic somewhat easier to deal with, since none of the three stacks will be a major concern as long as you continue dealing with the bombs, and remember the previous basic mechanics.",dungeonEncounterID=2940,npcID=218537,g={
 mnt(17458,{b=1,itemID=13325,lvl=40,q=3}),
 i(217350,{b=1,lvl=40,q=4}),
 i(217351,{b=1,lvl=40,q=4}),
@@ -9503,30 +9503,33 @@ s(284434,235894,{b=1,f=27,lvl=60,q=4}),
 s(284776,235880,{b=1,f=4,loc=47,lvl=60,q=4}),
 s(284775,235879,{b=1,f=6,loc=46,lvl=60,q=4}),
 s(284773,235873,{b=1,f=7,loc=43,lvl=60,q=4})}}),
-n(238233,{cost={{"i",237011,1}},g={
+e(3170,{cost={{"i",237011,1}},dungeonEncounterID=3170,npcID=238233,g={
 i(235886,{b=1,f=51,lvl=60,q=4})}}),
-n(238213,{cost={{"i",237011,1}},g={
+e(3171,{cost={{"i",237011,1}},dungeonEncounterID=3171,npcID=238213,g={
 i(236782,{b=1,f=51,lvl=60,q=4})}}),
-n(238234,{cost={{"i",237011,1}},g={
+e(3172,{cost={{"i",237011,1}},dungeonEncounterID=3172,npcID=238234,g={
 i(235887,{b=1,f=51,lvl=60,q=4})}})}}),
 h(-615,{
+e(3144,{dungeonEncounterID=3144,npcID=238428}),
+e(3168,{crs={238422,238423},dungeonEncounterID=3168}),
+e(3169,{crs={238416,238417,238418,238419,238420},dungeonEncounterID=3169}),
 s(284730,235889,{b=1,f=28,lvl=60,q=4}),
 s(284779,235883,{b=1,f=7,loc=47,lvl=60,q=4}),
 s(284774,235878,{b=1,f=4,loc=45,lvl=60,q=4}),
 s(284701,235893,{b=1,f=1,lvl=60,q=4}),
 s(284770,235870,{b=1,f=6,loc=40,lvl=60,q=4})}),
-n(238024,{
+e(3146,{dungeonEncounterID=3146,npcID=238024,g={
 s(284751,235888,{b=1,f=23,lvl=60,q=4}),
 s(284777,235881,{b=1,f=5,loc=47,lvl=60,q=4}),
 i(235885,{b=1,f=52,lvl=60,q=4}),
-i(235884,{b=1,f=52,lvl=60,q=4})}),
-n(237964,{
+i(235884,{b=1,f=52,lvl=60,q=4})}}),
+e(3141,{dungeonEncounterID=3141,npcID=237964,g={
 s(284435,235891,{b=1,f=24,lvl=60,q=4}),
 s(284715,235890,{b=1,f=20,lvl=60,q=4}),
 s(284759,235869,{b=1,f=5,loc=40,lvl=60,q=4}),
-s(284778,235882,{b=1,f=6,loc=47,lvl=60,q=4})}),
-n(238678,{description="In the Library, use the torch to open the secret room behind the bookshelf. Mage, or Warlock should speak to Alfwhit Grigdert. He will spawn a portal and teleport back up to the Dark Rider room. Speak with Alfwhit Grigdert again and the boss will spawn. He will give Mark of the Master, a 25% attackspeed & 25% castspeed for 15minutes, when killed"}),
-n(237439,{description="Players can summon Kharon by interacting with Dialogues of the Dead at his Altar.\n\nKharon's loots are special, as it will loot an item from the loot table of all dungeon bosses, including the Opera, plus Kharon's own loots.\nKharon's exclusive loot is ilv86, which has an additional random 1 of 6 Enchantments",g={
+s(284778,235882,{b=1,f=6,loc=47,lvl=60,q=4})}}),
+e(3152,{description="In the Library, use the torch to open the secret room behind the bookshelf. Mage, or Warlock should speak to Alfwhit Grigdert. He will spawn a portal and teleport back up to the Dark Rider room. Speak with Alfwhit Grigdert again and the boss will spawn. He will give Mark of the Master, a 25% attackspeed & 25% castspeed for 15minutes, when killed",dungeonEncounterID=3152,npcID=238678}),
+e(3143,{description="Players can summon Kharon by interacting with Dialogues of the Dead at his Altar.\n\nKharon's loots are special, as it will loot an item from the loot table of all dungeon bosses, including the Opera, plus Kharon's own loots.\nKharon's exclusive loot is ilv86, which has an additional random 1 of 6 Enchantments",dungeonEncounterID=3143,npcID=237439,g={
 s(284424,235874,{b=1,f=4,loc=44,lvl=60,q=4}),
 s(284795,236642,{b=1,f=4,loc=44,lvl=60,q=4}),
 s(284792,235875,{b=1,f=5,loc=44,lvl=60,q=4}),
@@ -9535,7 +9538,7 @@ s(284794,235877,{b=1,f=7,loc=44,lvl=60,q=4}),
 s(284798,236645,{b=1,f=7,loc=44,lvl=60,q=4}),
 s(284796,236643,{b=1,f=5,loc=44,lvl=60,q=4}),
 s(284797,236644,{b=1,f=6,loc=44,lvl=60,q=4})}}),
-n(238365,{cost={{"i",236880,1},{"i",236879,1},{"i",236878,1}},description="To summon the Dark Rider Boss, you will need to collect 3 Mysterious Relics - a Staff, Sword, and Scythe. Once you have these you can use them to summon Dark Rider in the Prison",g={
+e(3145,{cost={{"i",236880,1},{"i",236879,1},{"i",236878,1}},crs={238055,238365},description="To summon the Dark Rider Boss, you will need to collect 3 Mysterious Relics - a Staff, Sword, and Scythe. Once you have these you can use them to summon Dark Rider in the Prison",dungeonEncounterID=3145,providers={{"n",238365}},g={
 s(284556,235892,{b=1,f=32,lvl=60,q=4}),
 s(284754,235868,{b=1,f=8,lvl=60,q=4}),
 s(284772,235872,{b=1,f=5,loc=43,lvl=60,q=4}),
@@ -11170,7 +11173,7 @@ i(220637,{b=1,c={5,8,9,11},crs={218571,218624,218721,218819,220833,221394,221637
 i(221312,{crs={5243,5261,5263,5269,218624,218718,218721,218819,221394,221924,224250,224258,224259,224260,224262,224263},q=2}),
 i(221021,{crs={218571,218819,220833,221394,221637,221943,224253,224254,224255,224256},q=2})}),
 n(222290,{description="RIP Guzu <Demon>.\n\nGo watch 'The Fall of Guzu' by Hurricane on YouTube for context!"}),
-n(218624,{description="Atal'alarion has three main abilities.\n\nThe primary danger on this boss is the Pillars of Might stacking 5% damage buff. To remove this, use his Demolishing Smash to get knocked back into the pillars from Pillars of Might. The player bodies will then destroy the pillars and reduce the stacking damage buff. Spreading out around the boss helps to minimize the total movement required to destroy every pillar.",g={
+e(2952,{description="Atal'alarion has three main abilities.\n\nThe primary danger on this boss is the Pillars of Might stacking 5% damage buff. To remove this, use his Demolishing Smash to get knocked back into the pillars from Pillars of Might. The player bodies will then destroy the pillars and reduce the stacking damage buff. Spreading out around the boss helps to minimize the total movement required to destroy every pillar.",dungeonEncounterID=2952,npcID=218624,g={
 s(218637,220567,{b=1,f=29,lvl=50,q=4}),
 s(218649,220580,{b=1,f=23,lvl=50,q=4}),
 s(218638,220568,{b=1,f=22,lvl=50,q=4}),
@@ -11184,7 +11187,7 @@ s(218609,220539,{b=1,f=7,loc=43,lvl=50,q=3}),
 s(218624,220554,{b=1,f=7,loc=45,lvl=50,q=3}),
 s(218631,220561,{b=1,f=7,loc=47,lvl=50,q=3}),
 i(220635,{b=1,lvl=50,q=4})}}),
-n(218819,{description="Kite the boss through the corridor.\n\nPlayers should focus on continuously moving between Gunk casts to avoid the poison pools. Gunk must be cleansed ASAP.\n\nThe boss will gain speed from Slime Time throughout the fight, to stop this: kill the Atal'ai Slab, Atal'ai Mask, Atal'ai Candle, and Atal'ai Drum objects which are located along the corridor. Ideally, have the melee focus on this to avoid getting Devoured themselves.",g={
+e(2953,{description="Kite the boss through the corridor.\n\nPlayers should focus on continuously moving between Gunk casts to avoid the poison pools. Gunk must be cleansed ASAP.\n\nThe boss will gain speed from Slime Time throughout the fight, to stop this: kill the Atal'ai Slab, Atal'ai Mask, Atal'ai Candle, and Atal'ai Drum objects which are located along the corridor. Ideally, have the melee focus on this to avoid getting Devoured themselves.",dungeonEncounterID=2953,npcID=218819,g={
 s(218639,220569,{b=1,f=24,lvl=50,q=4}),
 s(218640,220571,{b=1,f=32,lvl=50,q=4}),
 s(218592,220518,{b=1,f=5,loc=40,lvl=50,q=3}),
@@ -11200,7 +11203,7 @@ s(218635,220565,{b=1,f=4,loc=47,lvl=50,q=3}),
 i(221484,{b=1,lvl=50,q=4}),
 i(221281,{q=3})}}),
 h(-367,{description="The Atal'ai Defenders are the third boss encounter in The Temple of Atal'Hakkar.\n\nGasher & Mijan's abilities are the most threatening.\n\nOnce killed, each boss will respawn as an undead. Do not attack them, instead use Shackle Undead and Freezing Trap to CC them.",g={
-n(221637,{description="|cffff0000Fervor|r can cause him to deal a lot of damage, focus him down fast; if needed, the tank can run away from Gasher while still in range of casters to minimize the damage taken if Gasher gets high stacks.\n\nSpinning Axes - Spawns spinning axes around him, this deals minor cleave damage.",g={
+e(2954,{description="|cffff0000Fervor|r can cause him to deal a lot of damage, focus him down fast; if needed, the tank can run away from Gasher while still in range of casters to minimize the damage taken if Gasher gets high stacks.\n\nSpinning Axes - Spawns spinning axes around him, this deals minor cleave damage.",dungeonEncounterID=2954,npcID=221637,g={
 s(218712,220674,{b=1,f=20,lvl=50,q=4}),
 s(218660,220591,{b=1,f=28,lvl=50,q=4}),
 s(218641,220572,{b=1,f=33,lvl=50,q=3}),
@@ -11220,7 +11223,7 @@ n(221638,{description="Demoralizing Shout - Interruptable AoE debuff which reduc
 n(218868,{description="|cffff0000Mijan's Atal'ai Serpent Totems|r should be interrupted and killed asap in order to minimize damage taken. These can deal a fair bit of damage if they happen to focus the same player.\n\nRenew - Interruptable self heal ability, make sure to have someone focused on kicking this to increase kill time.\n\nThorns - Dispellable self thorns buff, should be removed to minimize melee players' damage taken."}),
 n(221639,{description="Chain lightning increases damage which each subsequent hit, this can be interrupted."}),
 n(221640,{description="Frailty - Reduces all attributes of nearby enemies by 10 for 1 min. Can be dispelled."})}}),
-n(220833,{description="The bosses cast Acid Breath, so you should two tank this fight. DPS Dreamscythe to 80% and Weaver to 60%. Avoid facing either boss into the raid.\n\nFor positioning, you really want to avoid getting knocked back into both the outside poison pool which surrounds the boss arena, as well as the middle pit which will cause you to die from fall damage by either of the wing buffet abilities. To avoid the pit you should either stand next to it so that you get knocked back parallel to it; or stand right against it to get knocked over to the opposite side of it. Doing either, depending on what's easier for you at that moment, will gain you uptime on casting.\n\nIdeally, have all of the damage dealers focusing a single boss as the bosses share health pools. This way you'll be focusing a fully debuffed target.",providers={{"n",220864}},g={
+e(2955,{crs={220833,220864},description="The bosses cast Acid Breath, so you should two tank this fight. DPS Dreamscythe to 80% and Weaver to 60%. Avoid facing either boss into the raid.\n\nFor positioning, you really want to avoid getting knocked back into both the outside poison pool which surrounds the boss arena, as well as the middle pit which will cause you to die from fall damage by either of the wing buffet abilities. To avoid the pit you should either stand next to it so that you get knocked back parallel to it; or stand right against it to get knocked over to the opposite side of it. Doing either, depending on what's easier for you at that moment, will gain you uptime on casting.\n\nIdeally, have all of the damage dealers focusing a single boss as the bosses share health pools. This way you'll be focusing a fully debuffed target.",dungeonEncounterID=2955,providers={{"n",220833}},g={
 s(218653,220584,{b=1,f=25,lvl=50,q=3}),
 s(218656,220587,{b=1,f=20,lvl=50,q=4}),
 s(218663,220594,{b=1,f=29,lvl=50,q=4}),
@@ -11234,7 +11237,7 @@ s(218614,220544,{b=1,f=5,loc=44,lvl=50,q=3}),
 s(218619,220549,{b=1,f=4,loc=45,lvl=50,q=3}),
 s(218621,220551,{b=1,f=5,loc=45,q=3}),
 i(221298,{q=3})}}),
-n(218721,{description="This fight has two different versions which rotate every week.\n\nOne where Ogom the Wretched dies first, making Jammal'an the Prophet the main boss.\n Mass Penance is a spoopy mechanic.\n\nThe other where Jammal'an the Prophet dies first, making Ogom the Wretched the main boss.\n Avoid Consecration.",providers={{"n",218718}},g={
+e(2957,{crs={218718,218721},description="This fight has two different versions which rotate every week.\n\nOne where Ogom the Wretched dies first, making Jammal'an the Prophet the main boss.\n Mass Penance is a spoopy mechanic.\n\nThe other where Jammal'an the Prophet dies first, making Ogom the Wretched the main boss.\n Avoid Consecration.",dungeonEncounterID=2957,providers={{"n",218721}},g={
 s(218645,220576,{b=1,f=21,lvl=50,q=3}),
 s(218644,220575,{b=1,f=21,lvl=50,q=3}),
 s(218647,220578,{b=1,f=23,lvl=50,q=4}),
@@ -11249,7 +11252,7 @@ s(218605,220535,{b=1,f=4,loc=42,lvl=50,q=4}),
 s(218617,220547,{b=1,f=4,loc=44,lvl=50,q=3}),
 s(218626,220556,{b=1,f=4,loc=46,lvl=50,q=3}),
 i(220605,{b=1,f=54,lvl=50,q=3})}}),
-n(221943,{description="Keep the boss stationary to avoid the frontal Corrupted Breath and Backfire from the tail. Tanks swap every 2-3 stacks. Big heals for Dreamer's Lament ability!\n\nAt 80%, Hazzas will cast Animate Flame which will summon elementals. Stack & nuke them. They also drop fire on the floor. You can use the fire to avoid being sent downstairs to Morphaz during Lucid Dreaming.\n\nAt 30%, Hazzas will cast Lucid Dreaming again and then begin casting Eternal Slumber. You must bear the damage check and the cast will be canceled.\n\nDodge Falling Rocks.",providers={{"n",221942}},g={
+e(2958,{crs={221942,221943},description="Keep the boss stationary to avoid the frontal Corrupted Breath and Backfire from the tail. Tanks swap every 2-3 stacks. Big heals for Dreamer's Lament ability!\n\nAt 80%, Hazzas will cast Animate Flame which will summon elementals. Stack & nuke them. They also drop fire on the floor. You can use the fire to avoid being sent downstairs to Morphaz during Lucid Dreaming.\n\nAt 30%, Hazzas will cast Lucid Dreaming again and then begin casting Eternal Slumber. You must bear the damage check and the cast will be canceled.\n\nDodge Falling Rocks.",dungeonEncounterID=2958,providers={{"n",221943}},g={
 s(218665,220596,{b=1,f=28,lvl=50,q=4}),
 s(218923,220965,{b=1,f=22,lvl=50,q=4}),
 s(218658,220589,{b=1,f=34,lvl=50,q=4}),
@@ -11265,7 +11268,7 @@ s(218633,220563,{b=1,f=6,loc=47,lvl=50,q=3}),
 i(220606,{b=1,f=54,lvl=50,q=3}),
 i(220607,{b=1,f=54,lvl=50,q=3}),
 i(221298,{q=3})}}),
-n(218571,{description="The boss casts Corrosive Breath and has a tail sweep. Tanks should swap after each breath.\n\nDispel Lethargic Poison. Interrupt Bellowing Roar!\n\nWhen the boss casts Deep Slumber, you'll want everyone to stack close to the boss so that when the boss casts Waking Nightmare, everyone can jump into the pool and get afflicted and then move out asap to avoid getting CC'd again.\n\nAt 70%, the boss will summon two Lumbering Dreamwalkers. Kill them and interrupt their Deep Slumber casts. Kill any whelplings that spawn.\n\nAt 40%, he'll repeat this and then summon two Nightmare Scalebanes. These cast Acid Rain that can be interrupted, so the raid should spread out to avoid this.",g={
+e(2959,{description="The boss casts Corrosive Breath and has a tail sweep. Tanks should swap after each breath.\n\nDispel Lethargic Poison. Interrupt Bellowing Roar!\n\nWhen the boss casts Deep Slumber, you'll want everyone to stack close to the boss so that when the boss casts Waking Nightmare, everyone can jump into the pool and get afflicted and then move out asap to avoid getting CC'd again.\n\nAt 70%, the boss will summon two Lumbering Dreamwalkers. Kill them and interrupt their Deep Slumber casts. Kill any whelplings that spawn.\n\nAt 40%, he'll repeat this and then summon two Nightmare Scalebanes. These cast Acid Rain that can be interrupted, so the raid should spread out to avoid this.",dungeonEncounterID=2959,npcID=218571,g={
 i(221475,{b=1,lvl=50,q=2}),
 s(218654,220585,{b=1,f=20,lvl=50,q=4}),
 s(218651,220582,{b=1,f=25,lvl=50,q=4}),
@@ -11280,7 +11283,7 @@ s(218596,220523,{b=1,f=4,loc=40,lvl=50,q=4}),
 i(220622,{b=1,f=51,lvl=50,q=4}),
 s(218634,220564,{b=1,f=5,loc=47,lvl=50,q=4}),
 i(221298,{q=3})}}),
-n(221394,{description="Have all the ranged stacked and then kill the four Atal'ai Ritualists.\n\nOnce Hakkari Bloodkeeper casts Bubbling Blood, move out of it. He'll occasionally cast Spirit Chains, move out of the group before getting dispelled. (it will spread otherwise) Frightsome Howl should be dispelled immediately.\n\nAfter 33 seconds the Bloodkeeper will resurrect Hakkar and pass on some of the damage dealt to him during that time.\n\nDecurse Curse of Tongues, and dispel the Insanity mind control that'll happen once in a while.\n\nThe boss will occasionally cast Corrupted Blood, afflicted players should move out of the raid as fast as they can, and move to the front of the boss (away from the tank) to then get hit by Drain Blood. This will dispel the debuff. Move back afterwards and then kill the boss.",g={
+e(2956,{description="Have all the ranged stacked and then kill the four Atal'ai Ritualists.\n\nOnce Hakkari Bloodkeeper casts Bubbling Blood, move out of it. He'll occasionally cast Spirit Chains, move out of the group before getting dispelled. (it will spread otherwise) Frightsome Howl should be dispelled immediately.\n\nAfter 33 seconds the Bloodkeeper will resurrect Hakkar and pass on some of the damage dealt to him during that time.\n\nDecurse Curse of Tongues, and dispel the Insanity mind control that'll happen once in a while.\n\nThe boss will occasionally cast Corrupted Blood, afflicted players should move out of the raid as fast as they can, and move to the front of the boss (away from the tank) to then get hit by Drain Blood. This will dispel the debuff. Move back afterwards and then kill the boss.",dungeonEncounterID=2956,npcID=221394,g={
 i(221346,{b=1,lvl=50,q=4}),
 i(221363,{b=1,lvl=50,q=4}),
 p(446105,{b=1,itemID=220620,lvl=50,petTypeID=4,q=4,spellID=446105}),

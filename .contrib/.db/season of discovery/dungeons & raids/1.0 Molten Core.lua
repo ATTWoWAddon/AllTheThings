@@ -1421,7 +1421,9 @@ instanceroot(741, {	-- Molten Core
 					i(228293),	-- Essence of the Pure Flame
 					i(228297),	-- Shard of the Flame
 				}),
-				n(227939, {	-- The Molten Core
+				e(3018, {	-- The Molten Core
+					dungeonEncounterID = 3018,	-- The Molten Core
+					creatureID = 227939,
 					description = "Only available on Molten Heat difficulty.\n\nCan drop loot from any other Molten Core boss. It has no unique drops of its own.",
 				}),
 				spell(458843, {	-- Molten Heat [Heat Level 3]

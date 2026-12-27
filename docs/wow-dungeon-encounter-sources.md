@@ -12,25 +12,28 @@ versions. [How ATT stores a battle ID](wow-map-identifiers.md#dungeonencounterid
   battle for this version. **—** means the build has no such declaration.
 - The tables include only keys with at least one verified battle in that
   group of clients. The two Zul’Aman versions have separate rows.
+- [Barrow Deeps](wow-map-identifiers.md#bosses-without-a-journal) has
+  separate loot lists for two of its battles. The extra ATT keys appear
+  under [secondary loot sources](#classic-secondary-loot-sources).
 
 [Classic clients](#classic-clients) · [Retail clients](#retail-clients)
 
 | Client | Build | Tagged declarations / total | Distinct battles |
 | --- | --- | ---: | ---: |
 | Era | 1.15.9.71313 | 125 / 127 | 125 |
-| SoD | 1.15.9.71313 | 154 / 156 | 133 |
+| SoD | 1.15.9.71313 | 201 / 203 | 180 |
 | TBC | 2.5.6.71321 | 304 / 307 | 228 |
 | Wrath | 3.4.5.63697 | 739 / 762 | 343 |
 | Cata | 4.4.2.60895 | 937 / 970 | 429 |
 | Mists | 5.5.4.71317 | 1,032 / 1,257 | 511 |
-| Forever | 1.60.1.71619 | 164 / 169 | 164 |
+| Forever | 1.60.1.71619 | 178 / 180 | 176 |
 | Retail | 12.1.7.71586 | 4,077 / 4,181 | 1,083 |
 | PTR | 12.2.0.71601 | 4,077 / 4,181 | 1,083 |
 | Beta | 12.0.1.66220 | 3,974 / 4,078 | 1,069 |
 
 ## Classic clients
 
-[1 to 249](#classic-1-to-249) · [250 to 499](#classic-250-to-499) · [500 to 749](#classic-500-to-749) · [750 to 999](#classic-750-to-999) · [1000 to 1249](#classic-1000-to-1249) · [1500 to 1749](#classic-1500-to-1749) · [3000 to 3249](#classic-3000-to-3249) · [3250 to 3499](#classic-3250-to-3499) · [3500 to 3749](#classic-3500-to-3749) · [9500 to 9749](#classic-9500-to-9749)
+[1 to 249](#classic-1-to-249) · [250 to 499](#classic-250-to-499) · [500 to 749](#classic-500-to-749) · [750 to 999](#classic-750-to-999) · [1000 to 1249](#classic-1000-to-1249) · [1500 to 1749](#classic-1500-to-1749) · [2500 to 2749](#classic-2500-to-2749) · [2750 to 2999](#classic-2750-to-2999) · [3000 to 3249](#classic-3000-to-3249) · [3250 to 3499](#classic-3250-to-3499) · [3500 to 3749](#classic-3500-to-3749) · [9500 to 9749](#classic-9500-to-9749) · [secondary loot sources](#classic-secondary-loot-sources)
 
 ### Classic 1 to 249
 
@@ -582,10 +585,67 @@ versions. [How ATT stores a battle ID](wow-map-identifiers.md#dungeonencounterid
 | 1651 | Onyxia | — | — | — | [1084](https://wago.tools/db2/DungeonEncounter?build=3.4.5.63697&filter%5BID%5D=1084) | [1084](https://wago.tools/db2/DungeonEncounter?build=4.4.2.60895&filter%5BID%5D=1084) | [1084](https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1084) | — |
 | 1652 | Halion | — | — | — | [887](https://wago.tools/db2/DungeonEncounter?build=3.4.5.63697&filter%5BID%5D=887) | [1150](https://wago.tools/db2/DungeonEncounter?build=4.4.2.60895&filter%5BID%5D=1150) | [1150](https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1150) | — |
 
+### Classic 2500 to 2749
+
+| ATT key | Battle | Era | SoD | TBC | Wrath | Cata | Mists | Forever |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2694 | Baron Aquanis | — | [2694](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2694) (D198) | — | — | — | — | — |
+| 2697 | Ghamoo-ra | — | [2697](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2697) (D198) | — | — | — | — | — |
+| 2699 | Lady Sarevess | — | [2699](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2699) (D198) | — | — | — | — | — |
+| 2704 | Gelihast | — | [2704](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2704) (D198) | — | — | — | — | — |
+| 2710 | Lorgus Jett | — | [2710](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2710) (D198) | — | — | — | — | — |
+
+### Classic 2750 to 2999
+
+| ATT key | Battle | Era | SoD | TBC | Wrath | Cata | Mists | Forever |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 2825 | Twilight Lord Kelris | — | [2825](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2825) (D198) | — | — | — | — | — |
+| 2891 | Aku'mai | — | [2891](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2891) (D198) | — | — | — | — | — |
+| 2899 | Crowd Pummeler 9-60 | — | [2899](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2899) (D198) | — | — | — | — | — |
+| 2925 | Grubbis | — | [2925](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2925) (D198) | — | — | — | — | — |
+| 2927 | Electrocutioner 6000 | — | [2927](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2927) (D198) | — | — | — | — | — |
+| 2928 | Viscous Fallout | — | [2928](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2928) (D198) | — | — | — | — | — |
+| 2935 | Mechanical Menagerie | — | [2935](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2935) (D198) | — | — | — | — | — |
+| 2940 | Mekgineer Thermaplugg | — | [2940](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2940) (D198) | — | — | — | — | — |
+| 2952 | Atal'alarion | — | [2952](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2952) (D215) | — | — | — | — | — |
+| 2953 | Festering Rotslime | — | [2953](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2953) (D215) | — | — | — | — | — |
+| 2954 | Atal'ai Defenders | — | [2954](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2954) (D215) | — | — | — | — | — |
+| 2955 | Dreamscythe and Weaver | — | [2955](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2955) (D215) | — | — | — | — | — |
+| 2956 | Avatar of Hakkar | — | [2956](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2956) (D215) | — | — | — | — | — |
+| 2957 | Jammal'an and Ogom | — | [2957](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2957) (D215) | — | — | — | — | — |
+| 2958 | Morphaz and Hazzas | — | [2958](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2958) (D215) | — | — | — | — | — |
+| 2959 | Shade of Eranikus | — | [2959](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=2959) (D215) | — | — | — | — | — |
+
 ### Classic 3000 to 3249
 
 | ATT key | Battle | Era | SoD | TBC | Wrath | Cata | Mists | Forever |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 3018 | The Molten Core | — | [3018](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3018) | — | — | — | — | — |
+| 3023 | Grimroot | — | [3023](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3023) | — | — | — | — | — |
+| 3024 | Diathorus the Seeker | — | [3024](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3024) | — | — | — | — | — |
+| 3026 | Lord Kazzak | — | [3026](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3026) | — | — | — | — | — |
+| 3027 | Azuregos | — | [3027](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3027) | — | — | — | — | — |
+| 3028 | Destructor's Wraith | — | [3028](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3028) | — | — | — | — | — |
+| 3029 | Zilbagob | — | [3029](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3029) | — | — | — | — | — |
+| 3030 | Pyranis | — | [3030](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3030) | — | — | — | — | — |
+| 3031 | Hellscream's Phantom | — | [3031](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3031) | — | — | — | — | — |
+| 3079 | Prince Thunderaan | — | [3079](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3079) | — | — | — | — | — |
+| 3080 | Azgaloth | — | [3080](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3080) | — | — | — | — | — |
+| 3111 | Emeriss | — | [3111](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3111) | — | — | — | — | — |
+| 3112 | Lethon | — | [3112](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3112) | — | — | — | — | — |
+| 3113 | Taerar | — | [3113](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3113) | — | — | — | — | — |
+| 3114 | Ysondre | — | [3114](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3114) | — | — | — | — | — |
+| 3141 | Harbinger of Sin | — | [3141](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3141) | — | — | — | — | — |
+| 3143 | Kharon | — | [3143](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3143) | — | — | — | — | — |
+| 3144 | Three Little Wolves | — | [3144](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3144) | — | — | — | — | — |
+| 3145 | Dark Rider | — | [3145](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3145) | — | — | — | — | — |
+| 3146 | Creeping Malison | — | [3146](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3146) | — | — | — | — | — |
+| 3152 | Unk'omon | — | [3152](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3152) | — | — | — | — | — |
+| 3168 | Hans and Greta | — | [3168](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3168) | — | — | — | — | — |
+| 3169 | The Ugly Goblin | — | [3169](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3169) | — | — | — | — | — |
+| 3170 | Kaigy Maryla | — | [3170](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3170) | — | — | — | — | — |
+| 3171 | Sairuh Maryla | — | [3171](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3171) | — | — | — | — | — |
+| 3172 | Barian Maryla | — | [3172](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3172) | — | — | — | — | — |
 | 3185 | Balnazzar | — | [3185](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3185) | — | — | — | — | — |
 | 3186 | Solistrasza | — | [3186](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3186) | — | — | — | — | — |
 | 3187 | Beatrix | — | [3187](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=3187) | — | — | — | — | — |
@@ -602,6 +662,7 @@ versions. [How ATT stores a battle ID](wow-map-identifiers.md#dungeonencounterid
 | 3298 | Arcane Anomaly | — | — | — | — | — | — | [3298](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3298) |
 | 3299 | Fel Ancient | — | — | — | — | — | — | [3299](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3299) |
 | 3300 | Mana Devourer | — | — | — | — | — | — | [3300](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3300) |
+| 3301 | Mana Elemental (Arcanic Enigma) | — | — | — | — | — | — | [3301](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3301) |
 | 3302 | Unstable Sentinel | — | — | — | — | — | — | [3302](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3302) |
 | 3303 | Shade of the Archmage | — | — | — | — | — | — | [3303](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3303) |
 | 3310 | Lyn the Ignored | — | — | — | — | — | — | [3310](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3310) |
@@ -629,6 +690,7 @@ versions. [How ATT stores a battle ID](wow-map-identifiers.md#dungeonencounterid
 | 3349 | The Wild King | — | — | — | — | — | — | [3349](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3349) |
 | 3353 | Witherfang | — | — | — | — | — | — | [3353](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3353) |
 | 3354 | Rath'mael | — | — | — | — | — | — | [3354](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3354) |
+| 3355 | The Butcher (The Baron) | — | — | — | — | — | — | [3355](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3355) |
 | 3357 | The Abandoned | — | — | — | — | — | — | [3357](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3357) |
 | 3403 | Overseer Wrex | — | — | — | — | — | — | [3403](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3403) |
 | 3408 | Lordaeron Captain | — | — | — | — | — | — | [3408](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3408) |
@@ -651,8 +713,18 @@ versions. [How ATT stores a battle ID](wow-map-identifiers.md#dungeonencounterid
 | 3480 | Saltspine | — | — | — | — | — | — | [3480](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3480) |
 | 3481 | Shadetooth | — | — | — | — | — | — | [3481](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3481) |
 | 3482 | Relic Guardian | — | — | — | — | — | — | [3482](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3482) |
+| 3483 | Well of Sorrow | — | — | — | — | — | — | [3483](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3483) |
+| 3484 | Amethrax | — | — | — | — | — | — | [3484](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3484) |
+| 3485 | Torment of the Sayaad (Ravus) | — | — | — | — | — | — | [3485](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3485) |
+| 3486 | Elder Tangleclaw | — | — | — | — | — | — | [3486](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3486) |
+| 3487 | Del'lynar Songwood | — | — | — | — | — | — | [3487](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3487) |
+| 3488 | Umbrinoth | — | — | — | — | — | — | [3488](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3488) |
+| 3489 | Khalith the Dreadspinner | — | — | — | — | — | — | [3489](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3489) |
+| 3490 | Sonya Darkhallow | — | — | — | — | — | — | [3490](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3490) |
+| 3491 | Chillhowl | — | — | — | — | — | — | [3491](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3491) |
 | 3493 | Faldrim Anvilmar | — | — | — | — | — | — | [3493](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3493) |
 | 3494 | Plunder | — | — | — | — | — | — | [3494](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3494) |
+| 3495 | Infurnus (Magmatus) | — | — | — | — | — | — | [3495](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3495) |
 | 3496 | Durgen Dirgehammer | — | — | — | — | — | — | [3496](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3496) |
 | 3498 | Titanosaur | — | — | — | — | — | — | [3498](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3498) |
 | 3499 | Ravasaur Hunters | — | — | — | — | — | — | [3499](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3499) |
@@ -678,6 +750,13 @@ versions. [How ATT stores a battle ID](wow-map-identifiers.md#dungeonencounterid
 | ATT key | Battle | Era | SoD | TBC | Wrath | Cata | Mists | Forever |
 | ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | 9543 | Ribbly Screwspigot | [240](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=240) | [240](https://wago.tools/db2/DungeonEncounter?build=1.15.9.71313&filter%5BID%5D=240) | [240](https://wago.tools/db2/DungeonEncounter?build=2.5.6.71321&filter%5BID%5D=240) (D1) | [240](https://wago.tools/db2/DungeonEncounter?build=3.4.5.63697&filter%5BID%5D=240) (D1) | [240](https://wago.tools/db2/DungeonEncounter?build=4.4.2.60895&filter%5BID%5D=240) (D1) | [240](https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=240) (D1) | [240](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=240) |
+
+### Classic secondary loot sources
+
+| ATT key | Battle | Era | SoD | TBC | Wrath | Cata | Mists | Forever |
+| ---: | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| 259906 | Torment of the Sayaad (Darlissa) | — | — | — | — | — | — | [3485](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3485) |
+| 665113 | Del'lynar Songwood (Del'lynar's Effects) | — | — | — | — | — | — | [3487](https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3487) |
 
 ## Retail clients
 

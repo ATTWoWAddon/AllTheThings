@@ -11,26 +11,26 @@ instanceroot(2791, applyclassicphase(SOD_PHASE_FOUR, {	-- Storm Cliffs
 	timeline = { ADDED_1_15_3 },
 	lvl = 60,
 	groups = {
-		n(6109, {	-- Azuregos
-			i(18704, {	-- Mature Blue Dragon Sinew
-				classes = { HUNTER },
-			}),
-			i(228381),	-- Cold Snap
-			i(228349),	-- Eskhandar's Left Claw
-			i(228382),	-- Fang of the Mystics
-			i(228347),	-- Typhoon
-			i(228385),	-- Crystal Adorned Crown
-			i(228389),	-- Drape of Benediction
-			i(228383),	-- Puissant Cape
-			i(228340),	-- Unmelting Ice Girdle
-			i(228345),	-- Leggings of Arcane Supremacy
-			i(228384),	-- Snowblind Shoes
-			i(228316),	-- Pattern: Incandescent Mooncloth Vest (RECIPE!)
-			i(228250),	-- Plans: Stronger-hold Gauntlets
-		}),
-		n(6109, {	-- Azuregos
+		e(3027, {	-- Azuregos
+			dungeonEncounterID = 3027,	-- Azuregos
+			creatureID = 6109,
 			modelScale = 6.0,
 			groups = {
+				i(18704, {	-- Mature Blue Dragon Sinew
+					classes = { HUNTER },
+				}),
+				i(228381),	-- Cold Snap
+				i(228349),	-- Eskhandar's Left Claw
+				i(228382),	-- Fang of the Mystics
+				i(228347),	-- Typhoon
+				i(228385),	-- Crystal Adorned Crown
+				i(228389),	-- Drape of Benediction
+				i(228383),	-- Puissant Cape
+				i(228340),	-- Unmelting Ice Girdle
+				i(228345),	-- Leggings of Arcane Supremacy
+				i(228384),	-- Snowblind Shoes
+				i(228316),	-- Pattern: Incandescent Mooncloth Vest (RECIPE!)
+				i(228250),	-- Plans: Stronger-hold Gauntlets
 				i(19130, {	-- Cold Snap
 					timeline = { REMOVED_1_15_3 },
 				}),

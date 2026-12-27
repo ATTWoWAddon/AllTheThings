@@ -215,35 +215,51 @@ instanceroot(2832, applyclassicphase(SOD_PHASE_SIX, {	-- Nightmare Grove
 				applyclassicphase(SOD_PHASE_SEVEN, i(235530, { timeline = { ADDED_1_15_6 }, })),	-- Schematic: Obsidian Scope
 			},
 		}),
-		n(234880, {	-- Emeriss
-			i(234157),	-- Circlet of Restless Dreams
-			i(234158),	-- Dragonheart Necklace
-			i(234156),	-- Boots of the Endless Moor
-			i(234159),	-- Polished Ironwood Crossbow
-			i(234160),	-- Ring of the Unliving
+		e(3111, {	-- Emeriss
+			dungeonEncounterID = 3111,	-- Emeriss
+			creatureID = 234880,
+			groups = {
+				i(234157),	-- Circlet of Restless Dreams
+				i(234158),	-- Dragonheart Necklace
+				i(234156),	-- Boots of the Endless Moor
+				i(234159),	-- Polished Ironwood Crossbow
+				i(234160),	-- Ring of the Unliving
+			},
 		}),
-		n(235180, {	-- Lethon
-			i(234164),	-- Deviate Growth Cap
-			i(234162),	-- Black Bark Wristbands
-			i(234165),	-- Gauntlets of the Shining Light
-			i(234161),	-- Belt of the Dark Bog
-			i(234163),	-- Dark Heart Pants
-			i(234166),	-- Malignant Footguards
+		e(3112, {	-- Lethon
+			dungeonEncounterID = 3112,	-- Lethon
+			creatureID = 235180,
+			groups = {
+				i(234164),	-- Deviate Growth Cap
+				i(234162),	-- Black Bark Wristbands
+				i(234165),	-- Gauntlets of the Shining Light
+				i(234161),	-- Belt of the Dark Bog
+				i(234163),	-- Dark Heart Pants
+				i(234166),	-- Malignant Footguards
+			},
 		}),
-		n(235197, {	-- Taerar
-			i(234170),	-- Nightmare Blade
-			i(234171),	-- Unnatural Leather Spaulders
-			i(234167),	-- Boots of Fright
-			i(234168),	-- Mendicant's Slippers
-			i(234169),	-- Mindtear Band
+		e(3113, {	-- Taerar
+			dungeonEncounterID = 3113,	-- Taerar
+			creatureID = 235197,
+			groups = {
+				i(234170),	-- Nightmare Blade
+				i(234171),	-- Unnatural Leather Spaulders
+				i(234167),	-- Boots of Fright
+				i(234168),	-- Mendicant's Slippers
+				i(234169),	-- Mindtear Band
+			},
 		}),
-		n(235232, {	-- Ysondre
-			i(234172),	-- Emerald Dragonfang
-			i(234174),	-- Acid Inscribed Pauldrons
-			i(234962),	-- Jade Inlaid Vestments
-			i(234173),	-- Leggings of the Demented Mind
-			i(234963),	-- Strangely Glyphed Legplates
-			i(234175),	-- Hibernation Crystal
+		e(3114, {	-- Ysondre
+			dungeonEncounterID = 3114,	-- Ysondre
+			creatureID = 235232,
+			groups = {
+				i(234172),	-- Emerald Dragonfang
+				i(234174),	-- Acid Inscribed Pauldrons
+				i(234962),	-- Jade Inlaid Vestments
+				i(234173),	-- Leggings of the Demented Mind
+				i(234963),	-- Strangely Glyphed Legplates
+				i(234175),	-- Hibernation Crystal
+			},
 		}),
 	},
 }));

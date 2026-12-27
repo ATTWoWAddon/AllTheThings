@@ -107,6 +107,7 @@ instanceroot(3065, {	-- Hall of Thanes
 			},
 		}),
 		e(3495, {	-- Magmatus
+			dungeonEncounterID = 3495,	-- Infurnus (battle name for Magmatus)
 			creatureID = 261316,	-- Magmatus
 			groups = {
 				i(271095),	-- Fang of Magmatus

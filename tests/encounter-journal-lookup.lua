@@ -298,6 +298,86 @@ local function identity(data) return data end
 -- Give each unused object its own table even though we discard its loot.
 local function emptyObject() return {} end
 
+-- Load the actual no-journal exports through ATT's Classic encounter class.
+-- Check the displayed NPC or chest for each battle, including fights that
+-- the Parser would merge if both loot lists used the same ATT key.
+local function checkClassicSources(flavor, build, season, npcs, objects)
+	local classic, seen = client(build, nil, error), {}
+	local sharedBattles = { [259906] = 3485, [665113] = 3487 }
+	local function item(id) return { itemID = id } end
+	local function hasDrop(group, id)
+		for _, child in ipairs(group.g or group) do
+			if child.itemID == id then return true end
+		end
+	end
+	C_Seasons.GetActiveSeason = function() return season end
+	local source = setmetatable({
+		L = {}, Settings = {}, OnTooltipDB = {}, OnUpdateDB = {},
+		OnInitDB = setmetatable({}, { __index = function() return identity end }),
+		ResolveQuestData = identity, AddEventHandler = function(_, load) load({}) end,
+		CreateItem = item, CreateItemSource = function(_, id) return item(id) end,
+		CreateEncounter = function(id, data)
+			if not (npcs[id] or objects[id]) then return {} end
+			local label = flavor .. " e(" .. id .. ")"
+			local field = objects[id] and "objectID" or "npcID"
+			local row = classic.CreateEncounter(id, data)
+			assert(not seen[id] and row.encounterID == id, label .. " duplicate or lost key")
+			assert(row.key == field and row[field] == (npcs[id] or objects[id]), label .. " wrong source")
+			local battle = sharedBattles[id] or id
+			assert(row.dungeonEncounterID == battle and not row.journalEncounterID, label .. " wrong IDs")
+			seen[id] = row
+			return row
+		end,
+		CreateCustomHeader = function(_, data)
+			-- Find the Opera by its shared loot, independent of the Parser's header number.
+			if flavor == "VanillaSOD" and type(data) == "table" and hasDrop(data, 235889) then
+				local plays = {}
+				for _, child in ipairs(data.g or data) do
+					if child.encounterID then plays[child.encounterID] = true end
+				end
+				assert(plays[3144] and plays[3168] and plays[3169], "Opera split its shared drops")
+				seen.opera = true
+			end
+			return {}
+		end,
+	}, { __index = function() return emptyObject end })
+	assert(loadfile(root .. "/db/" .. flavor .. "/Categories/Instances.lua"))("ATT", source)
+	for id in pairs(npcs) do assert(seen[id], flavor .. " lost boss " .. id) end
+	for id in pairs(objects) do assert(seen[id], flavor .. " lost chest " .. id) end
+	if flavor == "Camelot" then
+		assert(hasDrop(seen[3485], 279036) and hasDrop(seen[259906], 278964), "Sayaad drops merged")
+		assert(hasDrop(seen[3487], 278940) and hasDrop(seen[665113], 278943), "Del'lynar drops merged")
+		assert(seen[3490].npcID == 259912 and hasDrop(seen[3490], 269027), "Sonya lost her cache")
+	else
+		assert(seen.opera and not seen[3144].g and not seen[3168].g and not seen[3169].g, "Opera loot duplicated")
+		local riders = seen[3145].crs
+		assert((riders[1] == 238055 or riders[2] == 238055) and #seen[3145].cost == 3, "Dark Rider lost a reference")
+	end
+end
+
+-- Barrow Deeps has nine battles but eleven separate loot sources. The
+-- other three bosses have different names in the battle and NPC tables.
+checkClassicSources("Camelot", 16001, 1, {
+	[3483] = 259866, [3484] = 259907, [3485] = 259905, [259906] = 259906, [3486] = 259904,
+	[3487] = 259911, [3488] = 259913, [3489] = 259902, [3491] = 259867,
+	[3301] = 246016, [3355] = 250660, [3495] = 261316,
+}, { [665113] = 665113, [3490] = 651023 })
+
+-- Keep SoD bosses distinct from the removed dungeons on the same maps.
+checkClassicSources("VanillaSOD", 11509, 2, {
+	[2694] = 202699, [2697] = 201722, [2699] = 204068, [2704] = 204921,
+	[2710] = 207356, [2825] = 209678, [2891] = 213334,
+	[2899] = 215728, [2925] = 217280, [2927] = 220072, [2928] = 220007, [2935] = 218242, [2940] = 218537,
+	[2952] = 218624, [2953] = 218819, [2954] = 221637, [2955] = 220833,
+	[2956] = 221394, [2957] = 218721, [2958] = 221943, [2959] = 218571,
+	[3018] = 227939, [3023] = 226923, [3024] = 227019, [3026] = 230302, [3027] = 6109,
+	[3028] = 228022, [3029] = 226922, [3030] = 227140, [3031] = 227028, [3079] = 231494, [3080] = 232632,
+	[3111] = 234880, [3112] = 235180, [3113] = 235197, [3114] = 235232,
+	[3141] = 237964, [3143] = 237439, [3144] = 238428, [3145] = 238365, [3146] = 238024,
+	[3152] = 238678, [3168] = 238422, [3169] = 238416, [3170] = 238233, [3171] = 238213, [3172] = 238234,
+}, {})
+C_Seasons.GetActiveSeason = function() return 1 end
+
 -- Capture expected matches directly from the export before ATT indexes
 -- them. An untagged boss with a matching ATT key must not become a match.
 local function checkFactionLinks(flavor, build)

@@ -274,6 +274,7 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 			},
 		}),
 		e(3355, {	-- The Baron
+			dungeonEncounterID = 3355,	-- The Butcher (battle name for The Baron)
 			creatureID = 250660,	-- The Baron
 			groups = {
 				i(271205),	-- Abomination Bones
