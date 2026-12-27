@@ -55,7 +55,7 @@ physical map ID `GameMapID`. The [field declarations][att-map-fields] and
 | `savedInstanceID` | [InstanceDB][instance-db] supplies the physical map for [lockouts][locks] when it has a mapping for the instance key. |
 | `e(id)` | The [constructor][encounter-shortcut] sets ATT's `encounterID`. Most keys come from `JournalEncounter.ID`. Some are NPC IDs or keys from another release. |
 | `journalEncounterID` | The [entry for this version of the boss](#encounter-journal-entries), when the client's journal lists it. Garalon has key **713** and entry **713** in Mists. Ribbly has key **9543** and entry **382**. |
-| `DungeonEncounterID` | `Shortcuts.lua` defines this [type alias][att-id-types] for gameplay encounters. ATT has no corresponding database constructor or field. |
+| `dungeonEncounterID` | The [battle on this map and difficulty](#dungeonencounterid-for-att-bosses), verified in `DungeonEncounter.ID` for the target build. The field uses the [`DungeonEncounterID` type][att-id-types]. |
 | Internal list keys | ATT uses negative keys for area, name and art remaps. Some clients also have synthetic positive keys. |
 
 For example, Forever's [Blackmaw Hold][blackmaw-view] uses instance key
@@ -160,8 +160,9 @@ All 331 store **0** in that field. [Mists journal encounters][mists-journal] ·
 For all **99** direct Mists links, the reverse lookup included the journal
 entry that supplied the battle ID. Starting from the **94** referenced
 battles and reading each returned journal row's `DungeonEncounterID`
-reproduced exactly the same 99 pairs. The name-and-map matches for Garalon
-and Sha of Anger remain inferred candidates.
+reproduced exactly the same 99 pairs. The links from the journal to Garalon
+and Sha of Anger remain inferred. ATT can still [identify each battle on its
+map](#dungeonencounterid-for-att-bosses) independently of the journal.
 
 The four Cache of Madness entries reference battle **788** on map **309**,
 while their journal instance **76** is on map **859**. A separate battle,
@@ -241,12 +242,15 @@ map would establish which ID the client reports at runtime. [Retail journal enco
 The first argument to `inst(...)` is ATT's `instanceID`. Maintain
 `gameMapID` on the dungeon or raid itself. Add `journalInstanceID` only
 after checking the [journal rows for that flavour and
-build](#which-att-keys-have-a-journal-row). These two fields describe the
-content. Neither changes how the addon selects a UI view or checks lockouts.
+build](#which-att-keys-have-a-journal-row). Lockouts still use
+`savedInstanceID`. A journal ID does not identify a UI view, but the
+[name it supplies](#journal-names-and-the-mini-list) can affect which
+view ATT selects when the player map is missing.
 
-The [Parser shares both fields][journal-merge] with repeated references in
-the same build. Declare the map explicitly when versions share an ATT key
-but occupy different maps. For example, key **76** identifies both the
+The [Parser shares `gameMapID` and `journalInstanceID`][journal-merge] with
+repeated references in the same build. Declare the map explicitly when
+versions share an ATT key but occupy different maps. For example, key
+**76** identifies both the
 [original Zul'Gurub raid][journal-old-zg] on **309** and the
 [Cataclysm dungeon][journal-new-zg] on **859**. The raid uses `_drop` to
 exclude the dungeon's journal ID. The dungeon completion group explicitly
@@ -340,7 +344,8 @@ A `JournalEncounter` row describes a boss encounter in the guide.
 a populated `DungeonEncounterID` links to the game encounter, and
 `UiMapID` can identify the map view. The `DungeonEncounter` row in turn
 carries `MapID` and `DifficultyID`. ATT's `e(...)` sets an encounter key even
-if the client's journal has no entry with that ID. ATT passes the explicit
+if the client's journal has no entry with that ID. When the [boss lookup
+is enabled](#dungeon-journal-availability-by-client), ATT passes the explicit
 `journalEncounterID` to `EJ_GetEncounterInfo` for the name, description and
 link, and to `EJ_GetCreatureInfo` for creature display IDs. The NPC or
 object fallback retains the ATT encounter key.
@@ -380,7 +385,10 @@ requires interface 50000 or higher and its boss lookup requires 60000
 or higher. Shared API declarations and DB2 schemas can also appear in
 clients that load a different interface. Searching ATT's journal ID index
 does not call these APIs. For example, a Mists boss link can find its ATT
-entry even though the boss name comes from the NPC or object.
+entry even though the boss name comes from the NPC or object. The
+[proposed per-field fallback](#proposed-per-field-fallback) would let
+Cataclysm and Mists use the journal for display while keeping their
+existing object classes.
 [Blizzard's 4.2 preview][journal-origin] · [ATT interface versions][att-interfaces] ·
 [Interface check][att-interface-check] ·
 [Instance lookup][journal-lookup] · [Boss lookup][encounter-class]
@@ -430,8 +438,11 @@ The [general signature][ej-instance-signature] lists the instance link at
 **8**. Neither panel reads that result directly. The [Mists map code][ej-mists-pin]
 names encounter result **5** `link` but never uses it. The [Cataclysm
 link handler][ej-cata-click] calls `EncounterJournal_OpenJournalLink`.
-Only the [Mists snapshot][ej-mists-open] defines it. Link contents and
-clicks still need in-game checks.
+Of these two snapshots, only [Mists][ej-mists-open] defines it.
+Blizzard [added journal links in chat in Mists 5.5.1][ej-mists-chat].
+The [5.5.1 handler][ej-mists-link-handler] resolves the link type and ID
+through `EJ_HandleLinkPath`. An API that supplies a boss name may still
+return no usable link.
 
 Ketho's [global function scan][ej-global-scan] found all three functions
 in earlier builds of [Cataclysm 4.4.2.59734][ej-cata-api] and
@@ -445,24 +456,45 @@ defining the [Mists helper `CanShowEncounterJournal`][ej-mists-toggle].
 
 #### Which ATT keys have a journal row?
 
-For [ATT b66e6101][ej-att], this check compares `inst` and `e` keys in
-`Instances.lua` with `JournalInstance.ID` and `JournalEncounter.ID` for
-each build. Only the last column counts repeats across difficulties.
+At [ATT `edc2a680`][ej-tagged-revision], a **key** counts once if any
+declaration in `Categories/Instances.lua` has an explicit journal ID.
+The **row** counts include repeated difficulties and retired versions.
+Only rows with their own journal ID qualify for a lookup.
+
+| Export and build | `inst` keys with `journalInstanceID` | `e` keys with `journalEncounterID` | Tagged `inst` rows | Tagged `e` rows |
+| --- | ---: | ---: | ---: | ---: |
+| [Cataclysm][ej-tagged-cata] 4.4.2.60895 | 20 / 90 | 95 / 441 | 20 / 93 | 207 / 970 |
+| [Mists][ej-tagged-mists] 5.5.4.71317 | 81 / 102 | 401 / 530 | 81 / 105 | 1,008 / 1,257 |
+
+Every supplied ID resolved in the corresponding build's DB2 export.
+Each tagged boss had at least one nonzero creature display ID. These are
+offline data checks. The [ATT interface list][att-interfaces] includes
+Mists **50504**. Cataclysm **40402** is a historical client here.
+[Cataclysm instances][ej-cata-ji] · [Bosses][cata-journal] · [Creatures][ej-cata-creatures] ·
+[Mists instances][ej-mists-ji] · [Bosses][ej-mists-je] · [Creatures][ej-mists-creatures]
+
+An earlier check at [ATT `b66e6101`][ej-att] compared the `inst` and `e`
+arguments directly with `JournalInstance.ID` and `JournalEncounter.ID`.
+In this earlier comparison, the last column counts declarations **without**
+a match, including repeats across difficulties.
 
 | ATT data and client build | Instance IDs matched / total (missing) | Encounter IDs matched / total (missing) | `e(...)` declarations without a row / total |
 | --- | ---: | ---: | ---: |
 | [Cataclysm][ej-cata-data] 4.4.2.60895 | [20 / 90][ej-cata-ji] (70) | [95 / 441][cata-journal] (346) | 757 / 970 |
 | [Mists][ej-mists-data] 5.5.4.71317 | [81 / 102][ej-mists-ji] (21) | [399 / 530][ej-mists-je] (131) | 245 / 1,257 |
 
-Mists matches **390 of 521** encounter IDs under instances and **all 9**
+This matched **390 of 521** Mists encounter IDs under instances and **all 9**
 outdoor bosses. Of these **399** distinct Mists matches, **304** have
 `DungeonEncounterID = 0`. Across the [full table][ej-mists-je], **331 of
-430** rows have zero in that field.
+430** rows have zero in that field. In both builds, every match under
+an instance had the expected journal parent.
 
-In both builds, every match under an instance has the expected parent.
-Each matched encounter has a nonzero creature display ID in its build's
-`JournalEncounterCreature` export.
-[Cataclysm][ej-cata-creatures] · [Mists][ej-mists-creatures]
+The explicit fields add two Mists matches, Ribbly (**9543 → 382**) and
+Charlga (**901 → 442**). Both journal rows have `DungeonEncounterID = 0`,
+bringing that count to **306 of 401**. In both clients the [retired
+Zul'Aman raid][old-za-boss] shares keys **186–191** with the dungeon.
+Omitting the six raid declarations and adding the two remapped bosses
+takes Mists from **1,012** numeric matches to **1,008** tagged rows.
 
 | Example | What the lookup finds |
 | --- | --- |
@@ -490,9 +522,67 @@ Missing creature data leaves the journal text available. A temporary
 on a later read. On older clients the [NPC or object class][encounter-fallback]
 keeps the encounter key and any journal ID supplied by the data.
 
-Before lowering either interface limit, check valid and missing IDs in
-game before and after opening the journal. Verify that the links open the
-intended entries. The [Lua tests][boss-lookup-test] simulate API replies.
+#### Proposed per-field fallback
+
+Replace the **50000** and **60000** checks for journal details with checks
+on each entry's ID, the available functions and their results. This would
+enable instance and boss lookups in Cataclysm and add boss lookups in
+Mists. Keep `instanceID` and `encounterID` for ATT.
+[Reverse searches](#looking-up-a-boss-in-either-direction) would still
+use the indexed journal IDs even without the APIs.
+
+**Keep the constructor separate.** The instance check only changes
+display fields. The boss check also chooses the object class. In a Lua 5.1
+simulation at [`edc2a680`][ej-tagged-revision], passing the same declarations
+through the **60000** branch with empty API replies changed the
+[key and hash][swap-hash] of all **970** Cataclysm and **1,257** Mists
+boss declarations, including **763** and **249** without a journal ID.
+The 1,008 tagged Mists rows include **5** [NPCs with quests][ej-npc-quest]
+and **6** objects. Keep their existing classes and quest tracking even
+when journal details become available.
+
+Switching only tagged bosses to `Encounter` also broke a lookup in the
+simulation. [ATT searches by key first][ej-key-first]. With Daakara as an
+`Encounter` and Zul'jin as an NPC, `encounterID:191` found Daakara and
+stopped before checking Zul'jin's field. Both must match the ATT search.
+Only Daakara should match `journal:1:191`.
+
+**Resolve each field independently.** Preserve explicit source values and
+[custom headers][wing-instance]. Require a positive integer
+`journalInstanceID` or `journalEncounterID` on the row. Never substitute
+the ATT key or require a battle ID. Check each function when needed and
+protect its call with `pcall`. If the function is absent, throws or returns
+partial data, keep every valid field and use the fallback for the rest.
+
+| Field | Accept from the journal | Fallback |
+| --- | --- | --- |
+| Instance name and icon | Nonempty string and valid button image from `EJ_GetInstanceInfo` | [Map name and default zone icon][instance-class], independently |
+| Boss name | Nonempty string from `EJ_GetEncounterInfo` | Existing provider, NPC or object name |
+| Lore | Nonempty description string from the relevant call | Keep the source text or leave it unset |
+| Link | A string whose `journal:0` or `journal:1` type and ID match the requested instance or boss | Leave `silentLink` unset. The [tooltip][ej-tooltip-link] reads the string before trying to display it. |
+| Boss models | Positive display IDs from `EJ_GetCreatureInfo` on clients that can render them | Keep the NPC or object model. A missing model must not suppress the name or link. |
+
+Cache valid results separately by journal type and ID. Keep fallbacks out
+of the journal cache. A temporary NPC portrait can [mask a later model
+reply][boss-portrait] if it is written directly to the row. The current
+[field cache][ej-field-cache] retries missing fields on every read.
+When the simulated API returned `nil`, reading one instance's name, icon,
+lore and link triggered four calls. Limit retries for the same ID and API
+while allowing later reads to fill gaps after the journal loads.
+
+Keep the [pre-Mists creature renderer][ej-render-order] in Cataclysm.
+ATT tries [`displayInfo`][ej-render-models] first, so filling that list
+would bypass the `SetCreature` fallback. Blizzard's [Cataclysm model
+scene][ej-cata-scene] uses a different method. The [map pin tooltip
+handler][ej-pin-gate] also has its own client check.
+
+The [instance tests][ej-instance-tests] and [boss tests][boss-lookup-test]
+currently enforce the interface limits. Extend them to cover valid,
+partial and delayed replies, missing functions and API errors. Verify
+that untagged rows make no calls, keys and hashes stay stable and both
+Zul'Aman searches still work. In game, compare results before and after
+opening the journal, follow links, switch difficulties and check
+[Mini List name matching](#journal-names-and-the-mini-list).
 
 ### Difficulty, group finding, and challenge modes
 
@@ -517,7 +607,9 @@ Keep the first argument to `e()` stable. Loot, symbolic references, searches
 and difficulty groups use this key. Add `journalEncounterID` to the boss
 when the [journal for the target build](wow-encounter-sources.md) lists that
 version of the encounter. Check the parent instance or wing as well as
-the boss. A zero `DungeonEncounterID` is valid for a journal entry.
+the boss. A zero `JournalEncounter.DungeonEncounterID` is valid for a
+journal entry. Verify the [battle ID](#dungeonencounterid-for-att-bosses)
+independently.
 
 For a direct declaration, put the field on the encounter itself, as in
 [Garalon][garalon-boss] or [Ribbly][ribbly-source]. Avoid applying it to
@@ -536,8 +628,8 @@ that reuses a key without sharing the journal entry.
 | **9543** | Ribbly Screwspigot uses his NPC ID as the ATT key. Only Mists among the supported clients has [entry **382**][ej-ribbly]. |
 
 The counts below include all exported categories and repeated difficulties.
-The [earlier key comparison](#which-att-keys-have-a-journal-row) counted
-equal numbers even when the same key appeared in the retired raid.
+The [comparison of keys and declarations](#which-att-keys-have-a-journal-row)
+explains the difference between a matching number and a tagged boss.
 
 | Client build | Declarations with a journal entry / total | Distinct journal IDs |
 | --- | ---: | ---: |
@@ -569,12 +661,67 @@ called `encounterID`. ATT looks up that journal ID for the
 | `journal:1:191` | Daakara in the Zul'Aman dungeon. Only this version has journal entry **191**. |
 | `encounterID:191` | Both Zul'jin in the retired raid and Daakara in the dungeon. This search uses the ATT key. |
 
+### DungeonEncounterID for ATT bosses
+
+Keep `e(id)` as the ATT key. Set `dungeonEncounterID` on the encounter
+when the target build's `DungeonEncounter` table identifies the fight.
+For example, [Garalon][garalon-boss] has three separate fields after export.
+
+| Field | Mists value | Purpose |
+| --- | ---: | --- |
+| `encounterID` | 713 | ATT key supplied by `e(713)` |
+| `journalEncounterID` | 713 | Boss in the guide |
+| `dungeonEncounterID` | 1463 | Garalon on physical map 1009 |
+
+The [battle index by build](wow-dungeon-encounter-sources.md) links to the
+individual enUS records. Start with the physical `gameMapID`, the boss or
+group named in the source, and its difficulty. For outdoor bosses, check
+the coordinate's UI view against `UiMapAssignment`. Look up the fight in
+`DungeonEncounter` for that build directly. Do not copy the ATT key or
+derive the battle ID from the journal. Omit the field when the boss, map
+or variant remains ambiguous. Never write zero as a placeholder.
+
+| Case | What to store |
+| --- | --- |
+| A number identifies different bosses | In Mists, [battle 713][de-viscidus] is Viscidus on map 531. Use [1463][de-garalon] for Garalon and [1564][de-sha] for Sha of Anger on map 870. The two guide rows still have no direct battle reference. |
+| Conflicting names in other tables | On map 755, [Lockmaw][de-lockmaw] is **1054** and [High Prophet Barim][de-barim] is **1053**. On map 720, [Alysrazor][de-alysrazor] is **1206** and [Shannox][de-shannox] is **1205**. Cataclysm and Mists use those battle rows. |
+| Two difficulties reuse a key | Glubtok has [one row][de-glubtok-old] in Retail 11.0.2. In 11.0.5, [Normal][de-glubtok-normal] uses **2976** and [Heroic][de-glubtok-heroic] uses **2981**. Both declarations still use `e(89)`. |
+| One group covers several battles | Mists' Gekkan has [Normal **1509**][de-gekkan-n], [Heroic **1510**][de-gekkan-h] and [Celestial **3376**][de-gekkan-c]. The shared Normal/Heroic drops have no single ID. Only the first two have individual difficulty declarations here. |
+| An old raid shares a key with a dungeon | In TBC [battle **1194**][de-zuljin] is Zul'jin. In Cataclysm [**1194**][de-daakara] is Daakara. The [retired raid entry][old-za-boss] excludes the dungeon's ID in builds that contain both versions. |
+| The battle only names a position | Mists' End Time lists [First Echo][de-first-echo] and [Second Echo][de-second-echo]. Leave the four named Echo bosses untagged there. Retail has individual rows for each. |
+
+Forever 1.60.1.71619 has no journal. The [Overseer Wrex declaration][att-wrex]
+and [battle 3403][de-wrex] agree on the name and map **2994**. Of the 169
+encounters exported for Forever, 164 have a battle ID. These five stay unset.
+
+| ATT declaration | Map | What the battle table shows |
+| --- | ---: | --- |
+| [459 · Wardens of the Dream][att-wardens] | 109 | The group includes [Hazzas][de-hazzas], [Morphaz][de-morphaz], [Weaver][de-weaver] and [Dreamscythe][de-dreamscythe], each with its own row. |
+| [487 · Nekrum and Sezz'ziz][att-nekrum] | 209 | [Nekrum][de-nekrum] and [Sezz'ziz][de-sezziz] have separate rows. |
+| [3301 · Arcanic Enigma][att-enigma] | 2959 | [3301][de-elemental] names Mana Elemental. |
+| [3355 · The Baron][att-baron] | 2999 | [3355][de-butcher] names The Butcher. |
+| [3495 · Magmatus][att-magmatus] | 3065 | [3495][de-infurnus] names Infurnus. |
+
+For encounters built by `CreateInstanceHelper`, use `DungeonEncounterIDs`
+with the same boss constants as `EncounterToCRS`. A number applies to
+the repeated copies of a fight. A table keyed by difficulty only applies
+to the listed groups. The helper checks the enclosing difficulty when
+appending bosses. A separate Defense Protocol header cannot inherit the
+preceding Heroic group's battle. Use `_drop` to exclude an incompatible
+copy from the [Parser's shared fields][journal-merge].
+
+The field is data only. ATT still uses the journal ID for guide lookups
+and the ATT key for existing references. A [boss kill][boss-kill] triggers
+the normal [lockout refresh][locks], which stores encounter names and kill
+flags in order. The table checks establish the authored IDs. They do not
+verify which events fire during a live fight.
+
 ## Proposed encounter keys and loot placement
 
-In the current format, Garalon's `e(713)` carries `journalEncounterID = 713`.
-A separate source format could use `e(DungeonEncounter.ID)` to set
-`dungeonEncounterID` for the fight. Where the build confirms the link to
-battle **1463**, `e(1463)` would retain `journalEncounterID = 713`. Links of type
+Changing the meaning of `e()` would be a separate migration. In the current
+format, Garalon's `e(713)` carries both `journalEncounterID = 713` and
+`dungeonEncounterID = 1463`. A future `e(DungeonEncounter.ID)` constructor
+would use `e(1463)` and retain `journalEncounterID = 713`. Links of type
 `journal:0` and `journal:1` would still use journal instance and encounter
 IDs respectively. Without a journal link, ATT could still show the fight,
 its NPC or object, and its loot.
@@ -601,7 +748,7 @@ battle ID. That reverse index must permit multiple entries.
 
 | Journal rows for a fight | Proposed ATT behaviour |
 | --- | --- |
-| None, or the build lacks the field | Keep the fight and its loot available with the journal link unset. |
+| None, or the build lacks the field | Keep the fight and its loot. Retain a separately verified journal entry, as for Garalon in Mists. Leave automatic linking unset. |
 | One | Use the link when the entry applies to the instance and difficulty of this ATT node. Check an explicit author-supplied link against the same snapshot and report conflicts. |
 | Several | Keep the candidates. Link a variant when its source or verified difficulty identifies one entry. Leave the parent fight's link unset while the choice is ambiguous. |
 
@@ -713,6 +860,40 @@ or map groups. For example, the original Zul'Gurub raid appears on **233**
 and **337**, while the dungeon appears on **337**. Opening **233** first
 must still leave the dungeon available when the player opens **337**.
 [Mini List cache][mini-cache] · [Shared map test][shared-map-test]
+
+### Journal names and the Mini List
+
+The [instance fallback][detect] looks for an exact match between the name
+from `GetInstanceInfo()` and `group.name`. A [journal lookup][journal-lookup]
+can change that name. A Lua 5.1 check at [`edc2a680`][ej-tagged-revision]
+used DB2 names for every tagged `inst()` in the `Instances.lua` exports for
+[Cataclysm 4.4.2.60895][ej-tagged-cata] and [Mists 5.5.4.71317][ej-tagged-mists].
+After [map caching][remap], it compared a successful journal lookup with
+an empty reply. For Cataclysm this simulated enabling the instance lookup.
+
+In enUS, [Deadmines][ej-dm-guide] and [The Deadmines][ej-dm-view] differed
+in both builds. In Mists, [Atal'Hakkar][ej-temple-view] and
+[Atal'hakkar][ej-temple-guide] also differed in capitalisation. In zhTW,
+all 20 Cataclysm names matched. Four of the 81 Mists names differed.
+
+| Instance | UI map and fallback name | Journal entry and name |
+| --- | --- | --- |
+| Blackfathom Deeps | [**221** 黑暗深淵][ej-bfd-view] | [**227** 黑澗深淵][ej-bfd-guide] |
+| Mana-Tombs | [**272** 法力墓地][ej-mana-view] | [**250** 法力墓穴][ej-mana-guide] |
+| Old Hillsbrad Foothills | [**274** 老希爾斯布萊德丘陵][ej-hillsbrad-view] | [**251** 希爾斯布萊德丘陵舊址][ej-hillsbrad-guide] |
+| Ahn'kahet | [**132** 安卡罕特：古王國][ej-ahn-view] | [**271** 安卡罕特:古王國][ej-ahn-guide] |
+
+For example, with no player view and a simulated instance name of
+`黑暗深淵`, the name check found view **221** only when the journal
+returned no name. Supplying `黑澗深淵` reversed the result. These inputs
+test the comparison. Which string the client returns still needs an
+in-game check.
+
+[Mists Stratholme][ej-strath] has no explicit view on `inst(236)`.
+The [area name cache][ej-area-name] assigns a negative map key and uses
+[`zoneTextAreaID = 2017`][ej-strath-area]. Once the cache ran, the fallback
+and journal names agreed in both locales. Testing the constructor alone
+had produced `Map ID #???`.
 
 ### When the instance name does not match
 
@@ -1167,6 +1348,39 @@ used above.
 [difficulty-schema]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/MapDifficulty.dbd#L1-L9
 [journal-encounter]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/JournalEncounter.dbd#L1-L15
 [dungeon-encounter]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/DungeonEncounter.dbd#L1-L10
+[de-viscidus]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=713
+[de-garalon]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1463
+[de-sha]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1564
+[de-lockmaw]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1054
+[de-barim]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1053
+[de-alysrazor]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1206
+[de-shannox]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1205
+[de-gekkan-n]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1509
+[de-gekkan-h]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1510
+[de-gekkan-c]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=3376
+[de-first-echo]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1269
+[de-second-echo]: https://wago.tools/db2/DungeonEncounter?build=5.5.4.71317&filter%5BID%5D=1268
+[de-glubtok-old]: https://wago.tools/db2/DungeonEncounter?build=11.0.2.56819&filter%5BID%5D=1064
+[de-glubtok-normal]: https://wago.tools/db2/DungeonEncounter?build=11.0.5.57171&filter%5BID%5D=2976
+[de-glubtok-heroic]: https://wago.tools/db2/DungeonEncounter?build=11.0.5.57171&filter%5BID%5D=2981
+[de-zuljin]: https://wago.tools/db2/DungeonEncounter?build=2.5.6.71321&filter%5BID%5D=1194
+[de-daakara]: https://wago.tools/db2/DungeonEncounter?build=4.4.2.60895&filter%5BID%5D=1194
+[att-wrex]: ../.contrib/.db/forever/dungeons%20%26%20raids/alcaz%20prison.lua#L367-L369
+[att-wardens]: ../.contrib/.db/forever/dungeons%20%26%20raids/the%20temple%20of%20atal%27hakkar.lua#L506-L513
+[att-nekrum]: ../.contrib/.db/forever/dungeons%20%26%20raids/zul%27farrak.lua#L340-L341
+[att-enigma]: ../.contrib/.db/forever/dungeons%20%26%20raids/city%20of%20dalaran.lua#L379-L380
+[att-baron]: ../.contrib/.db/forever/dungeons%20%26%20raids/ruins%20of%20lordaeron.lua#L276-L277
+[att-magmatus]: ../.contrib/.db/forever/dungeons%20%26%20raids/hall%20of%20thanes.lua#L109-L110
+[de-wrex]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3403
+[de-hazzas]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3585
+[de-morphaz]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3586
+[de-weaver]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3587
+[de-dreamscythe]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3588
+[de-nekrum]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=598
+[de-sezziz]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=599
+[de-elemental]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3301
+[de-butcher]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3355
+[de-infurnus]: https://wago.tools/db2/DungeonEncounter?build=1.60.1.71619&filter%5BID%5D=3495
 [journal-creature]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/JournalEncounterCreature.dbd#L1-L9
 [journal-section]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/JournalEncounterSection.dbd#L1-L18
 [journal-item]: https://github.com/wowdev/WoWDBDefs/blob/8308f39154b540e71e7e6e896be1ae28261f4e8c/definitions/JournalEncounterItem.dbd#L1-L8
@@ -1184,7 +1398,7 @@ used above.
 [boss-tooltip]: ../src/Modules/Tooltip.lua#L1518-L1524
 [boss-difficulty]: ../AllTheThings.lua#L746-L759
 [heart-map]: ../.contrib/.db/standard/00%20-%20DB/InstanceDB.lua#L113
-[garalon-boss]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/05%20-%20Mists%20of%20Pandaria/3%20-%20Heart%20of%20Fear.lua#L528-L535
+[garalon-boss]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/05%20-%20Mists%20of%20Pandaria/3%20-%20Heart%20of%20Fear.lua#L530-L538
 [garalon-crit]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/05%20-%20Mists%20of%20Pandaria/3%20-%20Heart%20of%20Fear.lua#L83-L85
 [garalon-mists]: https://github.com/ATTWoWAddon/AllTheThings/blob/c2d95116000980f95b3e7fe4979ccaf1624e8049/.contrib/.db/standard/.config/.wago/05%20-%20Mists%20of%20Pandaria/Criteria.5.5.4.71089.csv#L9224
 [garalon-tww]: ../.contrib/.db/standard/.config/.wago/11%20-%20The%20War%20Within/Criteria.11.2.7.65299.csv#L8925
@@ -1242,6 +1456,9 @@ used above.
 [ej-mists-pin]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_SharedMapDataProviders/EncounterJournalDataProvider.lua#L55-L68
 [ej-cata-click]: https://github.com/Gethe/wow-ui-source/blob/a1ca983a43a7aa73b5764d3245925ba40869fce3/Interface/AddOns/Blizzard_UIPanels_Game/Classic/ItemRef.lua#L191-L198
 [ej-mists-open]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_EncounterJournal/Cata/Blizzard_EncounterJournal.lua#L2293-L2299
+[ej-mists-chat]: https://us.forums.blizzard.com/en/wow/t/mists-of-pandaria-classic-patch-notes-version-551-landfall/2172397
+[ej-mists-link-handler]: https://github.com/Gethe/wow-ui-source/blob/7c5f3eb4dc78577b5611d8cf7ae4c38d4ce76282/Interface/AddOns/Blizzard_EncounterJournal/Cata/Blizzard_EncounterJournal.lua#L2294-L2300
+[ej-cata-scene]: https://github.com/Gethe/wow-ui-source/blob/a1ca983a43a7aa73b5764d3245925ba40869fce3/Interface/AddOns/Blizzard_EncounterJournal/Cata/Blizzard_EncounterJournal.lua#L1140-L1148
 [ej-global-scan]: https://github.com/ketho-wow/KethoDoc/blob/ef6d8a44ddfed2fb14756a5fb29cd87ee341ba06/KethoDoc/api.lua#L96-L129
 [ej-cata-api]: https://github.com/Ketho/BlizzardInterfaceResources/blob/4baec70de267c97a2a8e8187dda5585f75481b8b/Resources/GlobalAPI.lua#L2199-L2206
 [ej-mists-api]: https://github.com/Ketho/BlizzardInterfaceResources/blob/877c67e9e0a64b5daae348a7b72b7a64bfaab90f/Resources/GlobalAPI.lua#L3322-L3329
@@ -1253,6 +1470,9 @@ used above.
 [ej-cata-toggle]: https://github.com/Gethe/wow-ui-source/blob/a1ca983a43a7aa73b5764d3245925ba40869fce3/Interface/AddOns/Blizzard_UIParent/Cata/UIParent.lua#L551-L564
 [ej-mists-toggle]: https://github.com/Gethe/wow-ui-source/blob/ed79d945e8ae1d939ff3823170436f665a317092/Interface/AddOns/Blizzard_UIParent/Mists/UIParent.lua#L439-L456
 [ej-att]: https://github.com/ATTWoWAddon/AllTheThings/tree/b66e610114beb8f5441b1f4943cf45c946bf10aa
+[ej-tagged-revision]: https://github.com/ATTWoWAddon/AllTheThings/tree/edc2a6805c5f5139d65f28924693f366152abea2
+[ej-tagged-cata]: https://github.com/ATTWoWAddon/AllTheThings/blob/edc2a6805c5f5139d65f28924693f366152abea2/db/Cata/Categories/Instances.lua
+[ej-tagged-mists]: https://github.com/ATTWoWAddon/AllTheThings/blob/edc2a6805c5f5139d65f28924693f366152abea2/db/Mists/Categories/Instances.lua
 [ej-cata-data]: https://github.com/ATTWoWAddon/AllTheThings/blob/b66e610114beb8f5441b1f4943cf45c946bf10aa/db/Cata/Categories/Instances.lua
 [ej-cata-ji]: https://wago.tools/db2/JournalInstance/csv?build=4.4.2.60895
 [ej-mists-data]: https://github.com/ATTWoWAddon/AllTheThings/blob/b66e610114beb8f5441b1f4943cf45c946bf10aa/db/Mists/Categories/Instances.lua
@@ -1271,12 +1491,20 @@ used above.
 [ej-garalon]: https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=713
 [ej-old-lookup]: https://github.com/ATTWoWAddon/AllTheThings/blob/b66e610114beb8f5441b1f4943cf45c946bf10aa/src/Classes/Encounter.lua#L4-L16
 [ej-constructor]: ../src/Classes/Encounter.lua#L11-L12
+[ej-npc-quest]: ../src/Classes/NPC.lua#L321-L332
+[ej-key-first]: ../src/Modules/Search.lua#L198-L217
+[ej-tooltip-link]: ../src/UI/Window%20Definitions.lua#L1624-L1627
+[ej-field-cache]: ../src/Classes/base.lua#L1153-L1173
+[ej-render-order]: ../src/UI/Game%20Tooltip.lua#L252-L259
+[ej-render-models]: ../src/UI/Game%20Tooltip.lua#L116-L157
+[ej-pin-gate]: ../src/Modules/Tooltip.lua#L1384-L1385
+[ej-instance-tests]: ../tests/instance-journal-lookup.lua#L112-L136
 [forever-interview]: https://www.mmorpg.com/interviews/blizzcon-2026-interview-chatting-wow-forevers-campsites-horizontal-progression-and-more-with-blizzard-2000138932-30
-[encounter-shortcut]: ../.contrib/.db/shared/functions/Shortcuts.lua#L2126-L2132
-[boss-journal-helper]: ../.contrib/.db/shared/functions/InstanceHelper.lua#L61-L74
-[grim-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/04%20-%20Cataclysm/2%20-%20Dungeons/Grim%20Batol.lua#L20-L34
-[ribbly-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Blackrock%20Depths.lua#L2864-L2869
-[old-za-boss]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/02%20-%20Burning%20Crusade/7.5%20Zul'Aman.lua#L303-L309
+[encounter-shortcut]: ../.contrib/.db/shared/functions/Shortcuts.lua#L2128-L2134
+[boss-journal-helper]: ../.contrib/.db/shared/functions/InstanceHelper.lua#L63-L88
+[grim-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/04%20-%20Cataclysm/2%20-%20Dungeons/Grim%20Batol.lua#L20-L40
+[ribbly-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Blackrock%20Depths.lua#L2876-L2882
+[old-za-boss]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/02%20-%20Burning%20Crusade/7.5%20Zul'Aman.lua#L323-L333
 [journal-link]: ../src/Modules/Search.lua#L73-L78
 [boss-link]: ../src/Modules/Search.lua#L189-L202
 [wago-input]: ../.contrib/src/Parser/DB/WagoData.cs#L159-L166
@@ -1290,13 +1518,13 @@ used above.
 [madness-battle-row]: https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51187/csv/dungeonencounter.csv#L221
 [madness-instance-row]: https://github.com/maxdekrieger/wow-csv-from-db2s/blob/472d3a30957eb702a319a73e489407489d5aa429/versions/10.1.7.51187/csv/journalinstance.csv#L17
 [zg-maps]: ../.contrib/.db/standard/00%20-%20DB/InstanceDB.lua#L35-L39
-[madness-dungeon-loot]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/04%20-%20Cataclysm/2%20-%20Dungeons/Zul%27Gurub.lua#L887-L919
+[madness-dungeon-loot]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/04%20-%20Cataclysm/2%20-%20Dungeons/Zul%27Gurub.lua#L879-L911
 [madness-raid-loot]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/1.7%20Zul%27Gurub.lua#L1558-L1564
 [client-inventory]: https://github.com/ATTWoWAddon/AllTheThings/blob/c2d95116000980f95b3e7fe4979ccaf1624e8049/docs/deprecated-wow-api-audit.md#L21
 [era-config]: ../.contrib/.db/standard/.config/classic/01%20-%20Classic%20Era.config#L10
 [sod-config]: ../.contrib/.db/season%20of%20discovery/.config/season%20of%20discovery.config#L8
 [classic-inputs]: https://github.com/ATTWoWAddon/AllTheThings/tree/c2d95116000980f95b3e7fe4979ccaf1624e8049/.contrib/.db/standard/.config/.wago/01%20-%20Classic
-[sha-att]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/05%20-%20Mists%20of%20Pandaria/1%20-%20World%20Bosses.lua#L783-L798
+[sha-att]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/05%20-%20Mists%20of%20Pandaria/1%20-%20World%20Bosses.lua#L785-L801
 [sha-assignment]: https://github.com/ATTWoWAddon/AllTheThings/blob/c2d95116000980f95b3e7fe4979ccaf1624e8049/.contrib/.db/standard/.config/.wago/05%20-%20Mists%20of%20Pandaria/UiMapAssignment.5.5.4.71089.csv#L2763
 [elwynn-tbc]: https://github.com/ATTWoWAddon/AllTheThings/blob/c2d95116000980f95b3e7fe4979ccaf1624e8049/.contrib/.db/standard/.config/.wago/02%20-%20The%20Burning%20Crusade/UiMapAssignment.2.5.6.70577.csv#L1237
 [elwynn-titan]: https://github.com/ATTWoWAddon/AllTheThings/blob/c2d95116000980f95b3e7fe4979ccaf1624e8049/.contrib/.db/Titanforged/.config/.wago/CN-%20Titanforged/UiMapAssignment.3.80.2.70522.csv#L1844
@@ -1357,10 +1585,10 @@ used above.
 [check-retail-nathria]: https://github.com/ATTWoWAddon/AllTheThings/blob/c2d95116000980f95b3e7fe4979ccaf1624e8049/db/Standard/Categories/Instances.lua#L47163-L47164
 [check-retail-dm]: https://github.com/ATTWoWAddon/AllTheThings/blob/c2d95116000980f95b3e7fe4979ccaf1624e8049/db/Standard/Categories/Instances.lua#L3748
 [check-retail-temple]: https://github.com/ATTWoWAddon/AllTheThings/blob/c2d95116000980f95b3e7fe4979ccaf1624e8049/db/Standard/Categories/Instances.lua#L30582-L30583
-[att-map-fields]: ../.contrib/.db/shared/functions/Shortcuts.lua#L194-L223
+[att-map-fields]: ../.contrib/.db/shared/functions/Shortcuts.lua#L194-L224
 [barrow-source]: ../.contrib/.db/forever/dungeons%20%26%20raids/1.0%20-%20barrow%20deeps.lua#L4-L11
 [barrow-map]: https://wago.tools/db2/Map?build=1.60.1.71619&filter%5BID%5D=3052
-[scholo-maps]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1835-L1842
+[scholo-maps]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1840-L1847
 [scholo-restored]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scholomance.lua#L1182-L1185
 [sm-maps]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scarlet%20Monastery.lua#L75-L82
 [sm-restored]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Scarlet%20Monastery.lua#L109-L112
@@ -1378,21 +1606,36 @@ used above.
 [invasion-bosses]: https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BJournalInstanceID%5D=959
 [invasion-locations]: https://wago.tools/db2/JournalEncounterXMapLoc/csv?build=12.1.7.71586
 [invasion-lfg]: https://wago.tools/db2/LFGDungeons?build=12.1.7.71586&filter%5BMapID%5D=1779
-[map-shortcuts]: ../.contrib/.db/shared/functions/Shortcuts.lua#L2519-L2559
+[map-shortcuts]: ../.contrib/.db/shared/functions/Shortcuts.lua#L2521-L2561
 [journal-instance-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/Blackrock%20Depths.lua#L58-L65
 [journal-invasion-source]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/07%20-%20Legion/1%20-%20Raids/6%20Invasion%20Points.lua#L6-L10
 [journal-merge]: ../.contrib/.db/shared/constants/Parser%20Setup%20Data/MERGE_OBJECT_FIELDS.lua#L19-L40
 [journal-old-zg]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/01%20-%20Classic/1.7%20Zul%27Gurub.lua#L6-L8
-[journal-new-zg]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/04%20-%20Cataclysm/2%20-%20Dungeons/Zul%27Gurub.lua#L100-L105
+[journal-new-zg]: ../.contrib/.db/standard/01%20-%20Dungeons%20Raids/04%20-%20Cataclysm/2%20-%20Dungeons/Zul%27Gurub.lua#L107-L112
 [map-attachments]: ../.contrib/src/Parser/Framework/Framework.Processing.cs#L4253-L4257
 [mini-cache]: ../src/UI/Windows/Mini%20List.lua#L409-L459
 [map-export-order]: ../.contrib/src/Parser/Export/Export.cs#L33-L49
 [shared-map-test]: ../tests/mini-list-shared-maps.lua#L67-L81
+[ej-dm-guide]: https://wago.tools/db2/JournalInstance?build=4.4.2.60895&filter%5BID%5D=63&locale=enUS
+[ej-dm-view]: https://wago.tools/db2/UiMap?build=4.4.2.60895&filter%5BID%5D=291&locale=enUS
+[ej-temple-view]: https://wago.tools/db2/UiMap?build=5.5.4.71317&filter%5BID%5D=220&locale=enUS
+[ej-temple-guide]: https://wago.tools/db2/JournalInstance?build=5.5.4.71317&filter%5BID%5D=237&locale=enUS
+[ej-bfd-view]: https://wago.tools/db2/UiMap?build=5.5.4.71317&filter%5BID%5D=221&locale=zhTW
+[ej-bfd-guide]: https://wago.tools/db2/JournalInstance?build=5.5.4.71317&filter%5BID%5D=227&locale=zhTW
+[ej-mana-view]: https://wago.tools/db2/UiMap?build=5.5.4.71317&filter%5BID%5D=272&locale=zhTW
+[ej-mana-guide]: https://wago.tools/db2/JournalInstance?build=5.5.4.71317&filter%5BID%5D=250&locale=zhTW
+[ej-hillsbrad-view]: https://wago.tools/db2/UiMap?build=5.5.4.71317&filter%5BID%5D=274&locale=zhTW
+[ej-hillsbrad-guide]: https://wago.tools/db2/JournalInstance?build=5.5.4.71317&filter%5BID%5D=251&locale=zhTW
+[ej-ahn-view]: https://wago.tools/db2/UiMap?build=5.5.4.71317&filter%5BID%5D=132&locale=zhTW
+[ej-ahn-guide]: https://wago.tools/db2/JournalInstance?build=5.5.4.71317&filter%5BID%5D=271&locale=zhTW
+[ej-strath]: ../db/Mists/Categories/Instances.lua#L6994
+[ej-area-name]: ../src/Cache.lua#L695-L712
+[ej-strath-area]: https://wago.tools/db2/AreaTable?build=5.5.4.71317&filter%5BID%5D=2017&locale=zhTW
 [map-display]: ../src/Settings/Pages/Interface%20-%20Information.lua#L1102-L1118
 [synthetic-views]: ../.contrib/.db/shared/lib/Constants/Maps.lua#L1308-L1313
 [blackmaw-view]: ../.contrib/.db/forever/dungeons%20%26%20raids/blackmaw%20hold.lua#L4-L11
 [att-id-types]: ../.contrib/.db/shared/functions/Shortcuts.lua#L44-L54
-[coord-types]: ../.contrib/.db/shared/functions/Shortcuts.lua#L428-L444
+[coord-types]: ../.contrib/.db/shared/functions/Shortcuts.lua#L430-L446
 [instance-db]: ../.contrib/.db/standard/00%20-%20DB/InstanceDB.lua#L246-L251
 [header-name]: ../src/Classes/Maps.lua#L1220-L1224
 [current-location]: ../src/Classes/Maps.lua#L231-L256
@@ -1414,10 +1657,10 @@ used above.
 [swap-spire]: https://github.com/ATTWoWAddon/AllTheThings/blob/f12031290806659d5ffc3af056cb3216a3dcb954/db/Standard/Categories/Instances.lua#L4970
 [swap-shortcut]: ../src/UI/Windows/Prime.lua#L312-L324
 [swap-path]: ../src/Cache.lua#L432-L458
-[swap-root]: ../.contrib/.db/shared/functions/Shortcuts.lua#L3600-L3605
+[swap-root]: ../.contrib/.db/shared/functions/Shortcuts.lua#L3602-L3607
 [swap-search]: ../src/UI/Windows/Attunements.lua#L183-L206
 [swap-symlinks]: ../src/Modules/Symlink.lua#L692-L716
-[swap-rotation]: ../.contrib/.db/standard/21%20-%20Holidays/Timewalking.lua#L972-L980
+[swap-rotation]: ../.contrib/.db/standard/21%20-%20Holidays/Timewalking.lua#L985-L993
 [swap-helper]: ../.contrib/.db/standard/21%20-%20Holidays/Timewalking.lua#L59-L72
 [swap-invasion]: https://github.com/ATTWoWAddon/AllTheThings/blob/f12031290806659d5ffc3af056cb3216a3dcb954/db/Standard/Categories/Instances.lua#L40402-L40404
 [swap-1520]: ../.contrib/.db/standard/00%20-%20DB/InstanceDB.lua#L157-L168
@@ -1425,12 +1668,12 @@ used above.
 [swap-index]: ../src/Cache.lua#L796-L803
 [swap-list]: ../src/Cache.lua#L57-L74
 [swap-hash]: ../src/Classes/base.lua#L69-L123
-[swap-merge-object]: ../src/DataHandling.lua#L1424-L1444
+[swap-merge-object]: ../src/DataHandling.lua#L1423-L1443
 [swap-merge]: ../src/UI/Windows/Mini%20List.lua#L272-L303
 [wing-sm]: ../.contrib/.db/forever/dungeons%20%26%20raids/scarlet%20monastery.lua#L4-L81
 [wing-sm-export]: https://github.com/ATTWoWAddon/AllTheThings/blob/dcfd5cb9cbf0c2adf00bb21b8ff3bc98e13ddbca/db/Camelot/Categories/Instances.lua#L3492
-[wing-create]: ../.contrib/.db/shared/functions/Shortcuts.lua#L4241-L4255
-[wing-n]: ../.contrib/.db/shared/functions/Shortcuts.lua#L2657-L2660
+[wing-create]: ../.contrib/.db/shared/functions/Shortcuts.lua#L4243-L4257
+[wing-n]: ../.contrib/.db/shared/functions/Shortcuts.lua#L2659-L2662
 [wing-graveyard]: ../.contrib/.db/forever/dungeons%20%26%20raids/scarlet%20monastery.lua#L232-L235
 [wing-assignments]: ../.contrib/.db/shared/constants/headerIDs.lua
 [wing-dm]: ../.contrib/.db/forever/dungeons%20%26%20raids/dire%20maul.lua#L4-L82
