@@ -4,6 +4,7 @@
 -- Provides an InstanceHelper based on a BossID-keyed set of tables to define and fill Encounter objects per Difficulty
 --
 -- JournalEncounterIDs = { [bossID] = journalEncounterID, ... } uses the same keys as crs.
+-- DungeonEncounterIDs uses those keys for a shared battle ID or a table of IDs by difficulty.
 -- crs 		  = { [bossID] = {crs}, ... }
 -- loots 	  = { [bossID] = {i(###),i(###)}, ... }
 -- extraLoots = { extraLootData, extraLootData, ... }
@@ -32,6 +33,7 @@ CreateInstanceHelper = function(crs, loots, zonedrops)
 	--- Instance builder methods use dot-call syntax and share the last requested difficulty.
 	---@class ATTInstanceHelper
 	---@field JournalEncounterIDs? table<ATTEncounterID, JournalEncounterID> # Verified journal entries for this instance and flavour.
+	---@field DungeonEncounterIDs? table<ATTEncounterID, DungeonEncounterID|table<DifficultyID, DungeonEncounterID>> # Battles verified on this map.
 	---@field TreatBossesAsNpcOnly? boolean # Build bosses as NPCs instead of encounters.
 	---@field Coords? table<ATTInstanceBossID, ATTRawCoordinates> # Boss coordinate inputs accepted by Parser normalization.
 	---@field BossObjects? table<ATTInstanceBossID, ObjectID[]> # Object providers to attach to each boss.
@@ -70,6 +72,18 @@ CreateInstanceHelper = function(crs, loots, zonedrops)
 		-- The boss key can identify an NPC or belong to another version of the journal.
 		if not helper.TreatBossesAsNpcOnly and helper.JournalEncounterIDs and not encounter.journalEncounterID then
 			encounter.journalEncounterID = helper.JournalEncounterIDs[id]
+		end
+		-- Only assign battles to e() declarations. An explicit ID on a variant wins.
+		if not helper.TreatBossesAsNpcOnly and helper.DungeonEncounterIDs and not encounter.dungeonEncounterID then
+			local battle = helper.DungeonEncounterIDs[id]
+			if type(battle) == "table" then
+				-- Block inheritance even for bosses outside a difficulty, such as
+				-- Defense Protocol headers. Only the owning group can select a battle.
+				encounter._drop = encounter._drop or {}
+				table.insert(encounter._drop, "dungeonEncounterID")
+			else
+				encounter.dungeonEncounterID = battle
+			end
 		end
 		encounter.crs = crs[id]
 		if helper.Coords and not encounter.coord then
@@ -199,6 +213,23 @@ CreateInstanceHelper = function(crs, loots, zonedrops)
 		end
 		return n(ZONE_DROPS, clone(zonedrops)) --[[@as ATTHeaderObject]]
 	end
+	-- A prior Difficulty() call can belong to an unrelated header. Resolve
+	-- difficulty-specific battles only for direct children of this group.
+	---@param difficulty ATTInstanceDifficulty
+	---@param groups ATTObjectArray
+	local function AppendDifficultyGroups(difficulty, groups)
+		local battles = helper.DungeonEncounterIDs
+		if battles and not helper.TreatBossesAsNpcOnly then
+			local difficultyID = difficulty._multiDifficultyID or difficulty.difficultyID
+			for _,group in ipairs(groups) do
+				local byDifficulty = battles[group.encounterID]
+				if type(byDifficulty) == "table" and not group.dungeonEncounterID then
+					group.dungeonEncounterID = byDifficulty[difficultyID]
+				end
+			end
+		end
+		difficulty.groups = appendAllGroups(difficulty.groups, groups)
+	end
 	local helperMeta = {
 		--- Resolves the fluent methods supported by a difficulty result.
 		---@param t ATTInstanceDifficulty # Difficulty receiving the operation.
@@ -214,7 +245,7 @@ CreateInstanceHelper = function(crs, loots, zonedrops)
 						print("Expecting array type for AddGroups for InstanceHelper")
 						return t
 					end
-					t.groups = appendAllGroups(t.groups, groups)
+					AppendDifficultyGroups(t, groups)
 					return t
 				end
 			elseif key == "AddGroupsWithUpgrades" then
@@ -226,7 +257,7 @@ CreateInstanceHelper = function(crs, loots, zonedrops)
 						print("Expecting array type for AddGroups for InstanceHelper")
 						return t
 					end
-					t.groups = appendAllGroups(t.groups, groups)
+					AppendDifficultyGroups(t, groups)
 					WithUpgrades(t.groups)
 					return t
 				end

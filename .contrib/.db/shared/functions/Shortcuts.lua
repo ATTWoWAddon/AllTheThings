@@ -193,6 +193,7 @@
 ---@field creatureID? CreatureID # Creature ID; also accepted as an NPC identifier.
 ---@field encounterID? ATTEncounterID # Key shared by ATT references to this boss.
 ---@field journalEncounterID? JournalEncounterID # Set only for a matching encounter in this flavour's journal.
+---@field dungeonEncounterID? DungeonEncounterID # Verified DungeonEncounter.ID for this map, flavour and difficulty.
 ---@field achievementID? AchievementID # Achievement ID.
 ---@field allianceAchievementID? AchievementID # Alliance achievement ID paired with a Horde variant.
 ---@field hordeAchievementID? AchievementID # Horde achievement ID paired with an Alliance variant.
@@ -349,6 +350,7 @@
 ---@class ATTEncounterObject: ATTObject
 ---@field encounterID ATTEncounterID # Key used by e(), loot and symbolic references.
 ---@field journalEncounterID? JournalEncounterID # Omit when this version of the encounter has no journal entry.
+---@field dungeonEncounterID? DungeonEncounterID # Omit when the group has no single verified battle.
 
 --- Reputation faction parser object containing faction metadata and optional reward groups.
 ---@class ATTFactionObject: ATTObject
@@ -2123,7 +2125,7 @@ d = function(id, t)										-- Create a DIFFICULTY Object
 	end
 	return t;
 end
---- Create an encounter by ATT key. Its optional journalEncounterID can vary by flavour.
+--- Create an encounter by ATT key. The optional journal and battle IDs are independent.
 ---@param id ATTEncounterID # Existing encounter key, including historical NPC numbers.
 ---@param t? ATTObject|ATTObjectArray # Optional object fields or an array of child objects.
 ---@return ATTEncounterObject # Encounter object identified by its ATT key.
