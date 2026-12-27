@@ -1261,13 +1261,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 					 36,	-- Harvest Golem
 				},
 			}),
-			i(1933, {	-- Staff of Conjuring
-				coords = {
-					{ 44.6, 69.4, MAP.WESTFALL },
-					{ 42.6, 71.6, MAP.WESTFALL },
-				},
-				cr = 619,	-- Defias Conjurer
-			}),
 			i(729, {	-- Stringy Vulture Meat
 				crs = {
 					154,	-- Greater Fleshripper
