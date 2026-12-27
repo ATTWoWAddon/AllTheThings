@@ -474,7 +474,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #if RETAIL
 				journalEncounterID = 900,	-- Groyat, the Blind Hunter
 				-- #endif
-				creatureID = 4425,	-- Groyat, the Blind Hunter
+				creatureID = 75247,	-- Groyat, the Blind Hunter
 				timeline = { ADDED_6_0_2 },
 				groups = {
 					i(6696),	-- Nightstalker Bow

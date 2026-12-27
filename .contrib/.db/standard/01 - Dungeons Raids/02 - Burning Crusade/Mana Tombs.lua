@@ -12,7 +12,7 @@ local SHAFFAR = 537;
 local EncounterToCRS = {
 	[PANDEMONIUS] = { 18341 },	-- Pandemonius
 	[TAVAROK] = { 18343 },	-- Tavarok
-	[YOR] = { 22927 },	-- Yor
+	[YOR] = { 22930 },	-- Yor
 	[SHAFFAR] = { 18344 },	-- Nexus-Prince Shaffar
 };
 
@@ -313,7 +313,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 					description = "Requires one of two keys unlocked via a quest chain in Blades Edge to open.\n\nOnly one member of your group needs the key.",
 					cost = { { "i", 32079, 1 } },	-- Shaffar's Stasis Chamber Key
-					creatureID = 22927,
+					creatureID = 22930,	-- Yor
 					groups = {
 						i(31923),	-- Band of the Crystalline Void
 						i(31570),	-- Mistshroud Tunic
@@ -437,7 +437,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 					description = "Requires one of two keys unlocked via a quest chain in Blades Edge to open.\n\nOnly one member of your group needs the key.",
 					cost = { { "i", 32079, 1 } },	-- Shaffar's Stasis Chamber Key
-					creatureID = 22927,
+					creatureID = 22930,	-- Yor
 					groups = {
 						i(31923),	-- Band of the Crystalline Void
 						i(31570),	-- Mistshroud Tunic

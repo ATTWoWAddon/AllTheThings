@@ -96,6 +96,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			crs = {
 				263564,	-- Time-Lost Battalion Controller
 				250081,	-- Vaelorian
+				250080,	-- Basaltus
 			},
 			groups = {
 				i(278498),	-- Astraea's Promise
@@ -282,7 +283,6 @@ instanceroot(2981, {	-- Hyjal Summit
 		e(3347, {	-- Council of Thorns
 			dungeonEncounterID = 3347,	-- Council of Thorns
 			crs = {
-				250080,	-- Basaltus
 				250082,	-- Elder Sendariel
 				250083,	-- Lady Starsong <Augur of Thorns>
 				250084,	-- Baelin Ashleaf

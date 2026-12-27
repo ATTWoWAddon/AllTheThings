@@ -384,7 +384,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 						}),
 						e(856, {	-- Kor'kron Dark Shaman
 							crs = {
-								71466,	-- Earthbreaker Haromm
+								71859,	-- Earthbreaker Haromm
 								71858,	-- Wavebinder Kardris
 							},
 						}),
@@ -599,7 +599,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 					}),
 					e(856, {	-- Kor'kron Dark Shaman
 						crs = {
-							71466,	-- Earthbreaker Haromm
+							71859,	-- Earthbreaker Haromm
 							71858,	-- Wavebinder Kardris
 						},
 					}),
@@ -813,7 +813,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 					}),
 					e(856, {	-- Kor'kron Dark Shaman
 						crs = {
-							71466,	-- Earthbreaker Haromm
+							71859,	-- Earthbreaker Haromm
 							71858,	-- Wavebinder Kardris
 						},
 					}),
@@ -1126,7 +1126,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 					}),
 					e(856, {	-- Kor'kron Dark Shaman
 						crs = {
-							71466,	-- Earthbreaker Haromm
+							71859,	-- Earthbreaker Haromm
 							71858,	-- Wavebinder Kardris
 						},
 					}),

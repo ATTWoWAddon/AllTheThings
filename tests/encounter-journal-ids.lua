@@ -110,6 +110,26 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 	local file = root .. "/db/" .. flavor .. "/Categories/" .. category .. ".lua"
 	local seen, checked, tagged, assigned, raid, dungeon = {}, {}, 0, 0
 	local retail = flavor == "Standard" or flavor == ".ptr" or flavor == ".beta"
+	local classic = flavor == "Vanilla" or flavor == "VanillaSOD" or flavor == "Camelot"
+	-- A correct guide or battle ID can still point at the wrong creature.
+	-- Check each placement, including the first NPC used for name fallback.
+	local members = {}
+	if category == "Instances" then
+		if not classic then members[536] = 22930 end -- Yor has a distinct ID from the Ethereum Prisoner
+		if retail then members[900] = 75247 end -- Groyat replaced the old Blind Hunter
+		if flavor == "Camelot" then
+			-- Keep Basaltus with the Battalion and its controller. The Council
+			-- starts with Elder Sendariel and retains all three Baelin entries.
+			members[3339] = "250080,250081,263564"
+			members[3347] = "250082,250083,250084,250085,263142,263143"
+		end
+	elseif category == "Holidays" then
+		members[536] = 22930 -- Timewalking keeps Yor even without a battle ID
+	elseif category == "WorldEvents" then
+		-- Each Remix difficulty lists the Dark Shaman next to Iron Juggernaut.
+		members[856] = "71858,71859"
+		members[864] = 71466
+	end
 	-- Constructors run from the inside out. Only the enclosing instance
 	-- can approve a remap for a particular boss and difficulty.
 	local pending = {}
@@ -166,9 +186,15 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 		AddEventHandler = function(_, build) build({}) end,
 		CreateNPC = function(id, data) return source("n", id, data) end,
 		CreateObject = function(id, data) return source("o", id, data) end,
-		-- Defense Protocol headers cannot use the previous Heroic difficulty.
 		CreateCustomHeader = function(id, data)
 			data = source("h", id, data)
+			-- Both Mana-Tombs loot lists inherit the helper's NPCs
+			-- independently of the Heroic encounter declaration.
+			if id == -19 and data.crs and data.crs[1] == 18341 then
+				assert(table.concat(data.crs, ",") == "18341,18343,18344,22930", file .. " wrong Mana-Tombs bosses")
+				checked.manaTombs = (checked.manaTombs or 0) + 1
+			end
+			-- Defense Protocol headers cannot use the previous Heroic difficulty.
 			if id == -71 or id == -72 or id == -73 then
 				for _, child in ipairs(data.g or data) do
 					if child.encounterID == 583 or child.encounterID == 595 then
@@ -206,6 +232,10 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 			data.encounterID = id
 			local actual = data.journalEncounterID
 			local label = file .. " e(" .. id .. ")"
+			if members[id] then
+				local npcs = data.npcID or (data.crs and table.concat(data.crs, ","))
+				assert(npcs == members[id], label .. " expected NPCs " .. members[id] .. ", got " .. tostring(npcs))
+			end
 			-- Only the later journal sources combine both Zul'Farrak bosses.
 			if id == 487 and category == "Instances" then
 				if combined then
@@ -230,7 +260,7 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 				pending[data] = label .. " unexpected journal remap to " .. actual
 			end
 			if actual then tagged = tagged + 1 end
-			seen[id] = true
+			seen[id] = (seen[id] or 0) + 1
 			return data
 		end,
 	}, { __index = function() return fields end })
@@ -248,11 +278,11 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 			return placements[1]
 		end
 		assert(seen[487], file .. " lost pyramid boss")
+		if not classic then assert(checked.manaTombs == 2, file .. " lost Mana-Tombs shared drops") end
 		if combined then assert(not sources.n7796, file .. " duplicated Nekrum") else check("n7796", 598) end
 		if flavor ~= "Camelot" then check("n7795", 593, combined and 482 or nil) end
 		-- Thalnos and Malown keep their NPC numbers across the original
 		-- and restored dungeons, but their battle IDs change.
-		local classic = flavor == "Vanilla" or flavor == "VanillaSOD" or flavor == "Camelot"
 		if flavor ~= "Mists" then
 			check("n4543", classic and 2779 or retail and 2818 or 445)
 			check("n3976", 450)
@@ -323,6 +353,10 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 	local unexpected, reason = next(pending)
 	assert(not unexpected, reason)
 	assert(next(seen), file .. " did not load encounters")
+	for id in pairs(members) do
+		local count = category == "WorldEvents" and 4 or 1
+		assert(seen[id] == count, file .. " expected " .. count .. " placements of e(" .. id .. ")")
+	end
 	for id in pairs(expected or {}) do assert(seen[id], file .. " lost e(" .. id .. ")") end
 	for id in pairs(battles or {}) do assert(seen[id], file .. " lost e(" .. id .. ")") end
 	for key, variants in pairs(byDifficulty or {}) do

@@ -5869,7 +5869,7 @@ s(2580,6697,{b=1,f=4,loc=41,lvl=13,u=2})}})}),
 n(4422,{rwp=60002,u=2,g={
 s(2576,6691,{b=1,f=20,lvl=13,u=2}),
 s(2575,6690,{b=1,f=5,loc=46,lvl=13,u=2})}}),
-e(900,{awp=60002,dungeonEncounterID=1660,journalEncounterID=900,npcID=4425,g={
+e(900,{awp=60002,dungeonEncounterID=1660,journalEncounterID=900,npcID=75247,g={
 s(2579,6696,{b=1,f=32,lvl=13}),
 i(6695,{b=1,f=51,lvl=13}),
 s(2580,6697,{b=1,f=4,loc=41,lvl=13})}}),
@@ -10073,7 +10073,7 @@ s(13091,29344,{b=1,f=6,loc=46,u=2})}}),
 q(29575,{awp=40300,lvl=15,qg=54692,g={
 qo(1,{providers={{"i",28490}}})}})}),
 d(102,{difficulties={1,2},g={
-h(-19,{crs={18341,18343,18344,22927},g={
+h(-19,{crs={18341,18343,18344,22930},g={
 i(28558,{description="Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses in the Mana-Tombs and Auchenai Crypts drop one shard each; bosses in the Sethekk Halls and Shadow Labyrinth drop two each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",rwp=80001,u=2}),
 cu(1704,{awp=80001,description="Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. Bosses drop one shard each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde)."})}}),
 h(-63,{
@@ -10137,14 +10137,14 @@ d(1,{
 e(534,{dungeonEncounterID=1900,journalEncounterID=534,npcID=18341,g={
 i(25940,{b=1,modID=1,rwp=50004,u=2})}})}),
 d(2,{
-h(-19,{crs={18341,18343,18344,22927},g={
+h(-19,{crs={18341,18343,18344,22930},g={
 i(30584,{b=1,modID=2}),
 i(30585,{b=1,modID=2}),
 i(30583,{b=1,modID=2})}}),
 e(534,{dungeonEncounterID=1900,journalEncounterID=534,npcID=18341,g={
 i(27815,{b=1,modID=2,rwp=50004,u=2})}}),
 e(535,{dungeonEncounterID=1901,journalEncounterID=535,npcID=18343}),
-e(536,{cost={{"i",32079,1}},description="Requires one of two keys unlocked via a quest chain in Blades Edge to open.\n\nOnly one member of your group needs the key.",dungeonEncounterID=250,journalEncounterID=536,npcID=22927,providers={{"i",32092},{"o",185522}},g={
+e(536,{cost={{"i",32079,1}},description="Requires one of two keys unlocked via a quest chain in Blades Edge to open.\n\nOnly one member of your group needs the key.",dungeonEncounterID=250,journalEncounterID=536,npcID=22930,providers={{"i",32092},{"o",185522}},g={
 i(31923,{b=1,f=52,lvl=27,modID=2}),
 s(14481,31570,{f=6,loc=42,lvl=27,modID=2}),
 i(31919,{b=1,f=52,lvl=27,modID=2}),

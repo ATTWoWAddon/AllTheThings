@@ -8318,7 +8318,7 @@ s(139691,29345,{b=1,f=4,loc=46,q=3}),
 s(139689,29343,{b=1,f=5,loc=46,q=3}),
 s(139690,29344,{b=1,f=6,loc=46,q=3})}})}),
 d(102,{difficulties={1,2},g={
-h(-19,{crs={18341,18343,18344,22927},g={
+h(-19,{crs={18341,18343,18344,22930},g={
 i(28558,{b=1,description="Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses in the Mana-Tombs and Auchenai Crypts drop one shard each; bosses in the Sethekk Halls and Shadow Labyrinth drop two each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",q=1,rwp=80001})}}),
 h(-63,{
 i(29460,{q=2}),
@@ -8353,7 +8353,7 @@ s(136302,25955,{b=1,f=6,loc=40,lvl=64,q=3}),
 s(136303,25956,{b=1,f=7,loc=43,lvl=64,q=3}),
 i(25954,{b=1,f=51,lvl=64,q=3})}})}),
 d(2,{attunement={{"i",30633}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
-h(-19,{crs={18341,18343,18344,22927},g={
+h(-19,{crs={18341,18343,18344,22930},g={
 cu(42,{phase=20}),
 i(30584,{b=1,q=4}),
 i(30585,{b=1,q=4}),
@@ -8372,7 +8372,7 @@ s(138173,27826,{b=1,f=6,loc=41,lvl=70,q=3}),
 s(138172,27825,{b=1,f=5,loc=44,lvl=70,q=3}),
 s(138171,27824,{b=1,f=4,loc=42,lvl=70,q=3}),
 s(138170,27823,{b=1,f=6,loc=42,lvl=70,q=3})}}),
-e(536,{cost={{"i",32079,1}},description="Requires one of two keys unlocked via a quest chain in Blades Edge to open.\n\nOnly one member of your group needs the key.",dungeonEncounterID=250,npcID=22927,providers={{"i",32092},{"o",185522}},g={
+e(536,{cost={{"i",32079,1}},description="Requires one of two keys unlocked via a quest chain in Blades Edge to open.\n\nOnly one member of your group needs the key.",dungeonEncounterID=250,npcID=22930,providers={{"i",32092},{"o",185522}},g={
 i(31923,{b=1,f=52,lvl=70,q=4}),
 s(141916,31570,{f=6,loc=42,lvl=70,q=3}),
 i(31919,{b=1,f=52,lvl=70,q=4}),

@@ -11499,7 +11499,7 @@ e(881,{dungeonEncounterID=1622,e=437,journalEncounterID=881,npcID=72249,u=2,g={
 crit(65765,{achID=19958,e=437,id=5,u=2})}}),
 e(864,{dungeonEncounterID=1600,e=437,journalEncounterID=864,npcID=71466,u=2,g={
 crit(65766,{achID=19958,e=437,id=6,u=2})}}),
-e(856,{crs={71466,71858},dungeonEncounterID=1606,e=437,journalEncounterID=856,u=2,g={
+e(856,{crs={71858,71859},dungeonEncounterID=1606,e=437,journalEncounterID=856,u=2,g={
 crit(65767,{achID=19958,e=437,id=7,u=2})}}),
 e(850,{dungeonEncounterID=1603,e=437,journalEncounterID=850,npcID=71515,u=2,g={
 crit(65768,{achID=19958,e=437,id=8,u=2})}})}}),
@@ -11659,7 +11659,7 @@ e(881,{dungeonEncounterID=1622,e=437,journalEncounterID=881,npcID=72249,u=2,g={
 crit(65779,{achID=19959,e=437,id=5,u=2})}}),
 e(864,{dungeonEncounterID=1600,e=437,journalEncounterID=864,npcID=71466,u=2,g={
 crit(65780,{achID=19959,e=437,id=6,u=2})}}),
-e(856,{crs={71466,71858},dungeonEncounterID=1606,e=437,journalEncounterID=856,u=2,g={
+e(856,{crs={71858,71859},dungeonEncounterID=1606,e=437,journalEncounterID=856,u=2,g={
 crit(65781,{achID=19959,e=437,id=7,u=2})}}),
 e(850,{dungeonEncounterID=1603,e=437,journalEncounterID=850,npcID=71515,u=2,g={
 crit(65782,{achID=19959,e=437,id=8,u=2})}}),
@@ -11817,7 +11817,7 @@ e(881,{dungeonEncounterID=1622,e=437,journalEncounterID=881,npcID=72249,u=2,g={
 crit(65793,{achID=19960,e=437,id=5,u=2})}}),
 e(864,{dungeonEncounterID=1600,e=437,journalEncounterID=864,npcID=71466,u=2,g={
 crit(65794,{achID=19960,e=437,id=6,u=2})}}),
-e(856,{crs={71466,71858},dungeonEncounterID=1606,e=437,journalEncounterID=856,u=2,g={
+e(856,{crs={71858,71859},dungeonEncounterID=1606,e=437,journalEncounterID=856,u=2,g={
 crit(65795,{achID=19960,e=437,id=7,u=2})}}),
 e(850,{dungeonEncounterID=1603,e=437,journalEncounterID=850,npcID=71515,u=2,g={
 crit(65796,{achID=19960,e=437,id=8,u=2})}}),
@@ -12063,7 +12063,7 @@ e(881,{dungeonEncounterID=1622,e=437,journalEncounterID=881,npcID=72249,u=2,g={
 crit(65807,{achID=19961,e=437,id=5,u=2})}}),
 e(864,{dungeonEncounterID=1600,e=437,journalEncounterID=864,npcID=71466,u=2,g={
 crit(65808,{achID=19961,e=437,id=6,u=2})}}),
-e(856,{crs={71466,71858},dungeonEncounterID=1606,e=437,journalEncounterID=856,u=2,g={
+e(856,{crs={71858,71859},dungeonEncounterID=1606,e=437,journalEncounterID=856,u=2,g={
 crit(65809,{achID=19961,e=437,id=7,u=2})}}),
 e(850,{dungeonEncounterID=1603,e=437,journalEncounterID=850,npcID=71515,u=2,g={
 crit(65810,{achID=19961,e=437,id=8,u=2})}}),
