@@ -603,7 +603,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 							tw = "麻痺恐懼光環",
 						},
 						description = {
-							en = "You need to be debuffed from the Nightmare Amalgam to proc this quest. (do not engage it, just run away)",
+							en = "To trigger this quest, head south of Warsong Lumber Camp in the Ashenvale Nightmare Incursion until you get Aura of Paralyzing Dread. Don't engage the Nightmare Amalgamation. Just run away.",
 							-- TODO: de = "",
 							-- TODO: es = "",
 							-- TODO: mx = "",
