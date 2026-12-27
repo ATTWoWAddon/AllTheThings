@@ -32,8 +32,8 @@ $toolXmlDocumentation = @(
 	'.contrib/.tools/Microsoft.Bcl.AsyncInterfaces.xml'
 )
 
-# Check only explicitly scoped text files; legacy sections and binary assets are
-# outside this workflow, and this does not claim to validate every repository file.
+# Each group checks only its listed text paths. Binary assets and files outside
+# these groups are excluded from this workflow.
 $groups = @{
 	'runtime-lua' = @{
 		Pathspecs = @('AllTheThings.lua', ':(glob)lib/**/*.lua', ':(glob)src/**/*.lua', ':(glob)db/**/*.lua')

@@ -23,9 +23,6 @@
 # Git hook scripts override the preceding defaults.
 .githooks/* text eol=lf
 
-# Lua falls back to CRLF. Maintained source and database paths specify their own format below.
-*.lua       text eol=crlf
-
 # Parser configurations and XML application/tool configurations
 *.config    text eol=crlf
 App.config text eol=lf
