@@ -3613,6 +3613,7 @@ i(5524,{description="Drops commonly from humanoid- and beast sea creatures like 
 i(5500,{q=2}),
 i(5498,{q=2}),
 i(5504,{q=1})}}),
+i(5082,{crs={2972,2973,2974,3058,3234,3235,3236,3237,3474,5827},maps={1412,1413},q=1}),
 i(5470,{coords=14130470004800,cr=3240,description="Drops from lizards in the level bracket 15-30 like Stormsnouts in The Barrens.",q=1}),
 i(12202,{coords={14340330001800,14340460001200},crs={682,1085},description="Drops from tigers in the level bracket 30-60 like tigers in Stranglethorn Vale.",q=1}),
 i(3712,{coords={14450615000830,14450625003380},cr=4397,description="Drops from turtles in the level bracket 30-60 like Mudrock turtles in Dustwallow Marsh.",q=1}),

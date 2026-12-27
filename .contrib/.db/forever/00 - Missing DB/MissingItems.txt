@@ -1095,7 +1095,6 @@ i(5048),	-- Blue Ribboned Wrapping Paper
 i(5049),	-- Self-locking Ironpaper
 i(5053),	-- Deprecated Plain Brown Robe
 i(5066),	-- Fissure Plant
-i(5082),	-- Thin Kodo Leather
 i(5090),	-- Deprecated Torn Shirt
 i(5091),	-- test Eric Shirt
 i(5105),	-- Explosive Shell

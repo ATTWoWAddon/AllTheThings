@@ -6146,6 +6146,29 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 			},
 			-- #endif
 		}),
+		i(5082, {	-- Thin Kodo Leather
+			maps = {
+				MULGORE,
+				-- #if AFTER 4.0.3
+				SOUTHERN_BARRENS,
+				-- #endif
+				THE_BARRENS,
+			},
+			crs = {
+				3058,	-- Arra'chea
+				3236,	-- Barrens Kodo
+				2973,	-- Kodo Bull
+				2972,	-- Kodo Calf
+				2974,	-- Kodo Matriarch
+				3234,	-- Lost Barrens Kodo
+				-- #if BEFORE 4.0.3
+				5827,	-- Brontus
+				3235,	-- Greater Barrens Kodo
+				3474,	-- Lakota'mani
+				3237,	-- Wooly Kodo
+				-- #endif
+			},
+		}),
 		-- #if BEFORE 4.0.3
 		i(5117, {	-- Vibrant Plume
 			maps = {
