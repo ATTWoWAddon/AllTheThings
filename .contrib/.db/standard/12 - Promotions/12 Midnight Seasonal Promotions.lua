@@ -49,7 +49,7 @@ local RAZER = createHeader({
 		tw = "Razer",
 	},
 	description = {
-		en = "Razer x World of Warcraft Mount Giveaway. Starts on January 21 2025 at 10:00AM PST and ends on January 31, 2026 at 11:59PM PST. No purchase necessary.",
+		en = "Razer x World of Warcraft Mount Giveaway. Starts on January 21, 2026, at 10:00 AM PST and ends on January 31, 2026, at 11:59 PM PST. No purchase necessary.",
 		-- TODO: de = "",
 		es = "Sorteo de montura Razer x World of Warcraft. Comienza el 21 de enero de 2025 a las 10:00 a. m. PST y finaliza el 31 de enero de 2026 a las 11:59 p. m. PST. No es necesario realizar ninguna compra.",
 		mx = "Sorteo de montura Razer x World of Warcraft. Comienza el 21 de enero de 2025 a las 10:00 a. m. PST y finaliza el 31 de enero de 2026 a las 11:59 p. m. PST. No es necesario comprar nada.",
