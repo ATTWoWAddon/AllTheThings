@@ -21,7 +21,7 @@ sourced in Season of Discovery are in the file of Era as SeasonOfDiscoveryReagen
 Retail needs more tables, because its newer recipes (Dragonflight and later) don't name their item and reagents directly:
 - CraftingData has the item, or one item per quality in CraftingDataItemQuality: the lowest quality is written.
 - ModifiedCraftingSpellSlot has the reagent slots. Every item which fits a required slot (any quality) is a reagent of the
-  recipe. Optional slots (finishing reagents, embellishments, missives...) aren't written.
+    recipe. Optional slots (finishing reagents, embellishments, missives...) aren't written.
 Opening a profession while debugging collects the same data in game, which is a way to check this file (see
 Retail/Tradeskills.lua).
 
@@ -244,12 +244,24 @@ def add_slot_reagents(reagents, sourced, crafted, build, slot_items):
                     reagents.setdefault(item, {})[recipe] = (crafted[recipe], count)
 
 
-def write_db(lines, name, reagents, names):
+def write_db(
+    lines: list[str],
+    name: str,
+    reagents: dict[int, dict[int, tuple[int, int]]],
+    names: dict[int, str],
+) -> None:
+    """Append the sorted Lua table without changing the item names used in reports."""
+
+    def comment(item_id: int) -> str:
+        # Some ItemSparse names end in spaces (e.g. 246604). Trim only the
+        # rendered comment so a fresh export stays free of trailing whitespace.
+        return f"-- {names.get(item_id, '?')}".rstrip(" \t")
+
     lines += [f"ExportDB._Compressed.{name} = true", f"ExportDB.{name} = {{"]
     for item in sorted(reagents):
-        lines.append(f"\t[{item}] = {{\t-- {names.get(item, '?')}")
+        lines.append(f"\t[{item}] = {{\t{comment(item)}")
         for recipe, (output, count) in sorted(reagents[item].items()):
-            lines.append(f"\t\t[{recipe}] = {{ {output}, {count} }},\t-- {names.get(output, '?')}")
+            lines.append(f"\t\t[{recipe}] = {{ {output}, {count} }},\t{comment(output)}")
         lines.append("\t},")
     lines.append("}")
 
