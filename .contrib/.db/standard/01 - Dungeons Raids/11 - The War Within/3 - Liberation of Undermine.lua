@@ -258,6 +258,16 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[VEXIE] = 3009,	-- Vexie and the Geargrinders
+	[CARNAGE] = 3010,	-- Cauldron of Carnage
+	[RIK] = 3011,	-- Rik Reverb
+	[STIX] = 3012,	-- Stix Bunkjunker
+	[LOCKENSTOCK] = 3013,	-- Sprocketmonger Lockenstock
+	[BANDIT] = 3014,	-- One-Armed Bandit
+	[MUGZEE] = 3015,	-- Mug'Zee, Heads of Security
+	[GALLYWIX] = 3016,	-- Chrome King Gallywix
+}
 InstanceHelper.JournalEncounterIDs = {
 	[VEXIE] = 2639,	-- Vexie and the Geargrinders
 	[CARNAGE] = 2640,	-- Cauldron of Carnage

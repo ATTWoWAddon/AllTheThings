@@ -673,7 +673,7 @@ r(22795,{b=1,itemID=18292,learnedAt=300,q=3,requireSkill=202}),
 r(22797,{b=1,itemID=18291,learnedAt=300,q=3,requireSkill=202})}}),
 prof(186,{
 i(11382,{q=2})}),
-e(1519,{npcID=12118,g={
+e(1519,{dungeonEncounterID=663,npcID=12118,g={
 i(17329,{q=1}),
 s(129782,18878,{b=1,f=20,lvl=60,q=4}),
 s(128751,17077,{b=1,f=27,lvl=58,q=4}),
@@ -693,7 +693,7 @@ s(128542,16859,{b=1,c={2},f=7,loc=47,lvl=60,q=4}),
 i(18879,{b=1,f=52,lvl=60,q=4}),
 i(19147,{b=1,f=52,lvl=60,q=4}),
 r(19801,{b=1,c={3},itemID=16665,lvl=60,q=2,rwp=30008})}}),
-e(1520,{npcID=11982,g={
+e(1520,{dungeonEncounterID=664,npcID=11982,g={
 s(128747,17073,{b=1,f=24,lvl=60,q=4}),
 s(129726,18822,{b=1,f=26,lvl=60,q=4}),
 s(129175,18203,{b=1,f=34,lvl=60,q=4}),
@@ -718,7 +718,7 @@ s(129728,18824,{b=1,f=7,loc=47,lvl=60,q=4}),
 s(129958,19144,{b=1,f=6,loc=47,lvl=60,q=4}),
 i(18821,{b=1,f=52,lvl=60,q=4}),
 i(18820,{b=1,f=53,lvl=60,q=4})}}),
-e(1521,{npcID=12259,g={
+e(1521,{dungeonEncounterID=665,npcID=12259,g={
 i(17331,{q=1}),
 s(129782,18878,{b=1,f=20,lvl=60,q=4}),
 s(128751,17077,{b=1,f=27,lvl=58,q=4}),
@@ -736,7 +736,7 @@ s(128532,16849,{b=1,c={3},f=6,loc=47,lvl=60,q=4}),
 s(128545,16862,{b=1,c={1},f=7,loc=47,lvl=60,q=4}),
 i(18879,{b=1,f=52,lvl=60,q=4}),
 i(19147,{b=1,f=52,lvl=60,q=4})}}),
-e(1522,{npcID=12057,g={
+e(1522,{dungeonEncounterID=666,npcID=12057,g={
 i(18564,{b=1,q=5}),
 s(129726,18822,{b=1,f=26,lvl=60,q=4}),
 s(128757,17105,{b=1,f=23,lvl=60,q=4}),
@@ -762,7 +762,7 @@ s(129728,18824,{b=1,f=7,loc=47,lvl=60,q=4}),
 s(129958,19144,{b=1,f=6,loc=47,lvl=60,q=4}),
 i(18821,{b=1,f=52,lvl=60,q=4}),
 i(18820,{b=1,f=53,lvl=60,q=4})}}),
-e(1524,{npcID=12056,g={
+e(1524,{dungeonEncounterID=668,npcID=12056,g={
 i(18563,{b=1,q=5}),
 s(129726,18822,{b=1,f=26,lvl=60,q=4}),
 s(129956,19142,{b=1,f=1,lvl=60,q=4}),
@@ -782,7 +782,7 @@ i(18821,{b=1,f=52,lvl=60,q=4}),
 i(17110,{b=1,f=52,lvl=60,q=4}),
 i(18820,{b=1,f=53,lvl=60,q=4}),
 i(17782,{awp=11101,b=1,f=51,lore="According to Travis Day, this item was used by Blizzard in a test version of the Thunderfury quest line. The quest was removed and was not publicly released, but Blizzard initially forgot to remove the item from the loot table. It was only ever looted by Noktyn-Archimonde US of the guild Nurfed on March 23, 2005",lvl=60,q=5,rwp=11102,u=2})}}),
-e(1523,{npcID=12264,g={
+e(1523,{dungeonEncounterID=667,npcID=12264,g={
 i(17332,{q=1}),
 s(129782,18878,{b=1,f=20,lvl=60,q=4}),
 s(128751,17077,{b=1,f=27,lvl=58,q=4}),
@@ -800,7 +800,7 @@ s(128486,16803,{b=1,c={9},f=4,loc=47,lvl=60,q=4}),
 s(128507,16824,{b=1,c={4},f=5,loc=47,lvl=60,q=4}),
 i(18879,{b=1,f=52,lvl=60,q=4}),
 i(19147,{b=1,f=52,lvl=60,q=4})}}),
-e(1525,{npcID=12098,g={
+e(1525,{dungeonEncounterID=669,npcID=12098,g={
 i(17330,{q=1}),
 s(128748,17074,{b=1,f=29,lvl=58,q=4}),
 s(128804,17223,{b=1,description="Use Shadowstrike to create this item.",f=29,lvl=58,providers={{"i",17074}},q=4}),
@@ -818,7 +818,7 @@ s(129776,18872,{b=1,f=4,loc=46,lvl=58,q=4}),
 s(129779,18875,{b=1,f=5,loc=46,lvl=59,q=4}),
 i(18879,{b=1,f=52,lvl=60,q=4}),
 i(19147,{b=1,f=52,lvl=60,q=4})}}),
-e(1526,{npcID=11988,g={
+e(1526,{dungeonEncounterID=670,npcID=11988,g={
 i(17203,{q=4}),
 s(129726,18822,{b=1,f=26,lvl=60,q=4}),
 s(129746,18842,{b=1,f=28,lvl=60,q=4}),
@@ -843,7 +843,7 @@ s(129728,18824,{b=1,f=7,loc=47,lvl=60,q=4}),
 s(129958,19144,{b=1,f=6,loc=47,lvl=60,q=4}),
 i(18821,{b=1,f=52,lvl=60,q=4}),
 i(18820,{b=1,f=53,lvl=60,q=4})}}),
-e(1527,{npcID=12018,providers={{"o",179703}},g={
+e(1527,{dungeonEncounterID=671,npcID=12018,providers={{"o",179703}},g={
 i(18703,{b=1,c={3},lvl=60,q=4,rwp=40003}),
 i(18646,{b=1,c={5},description="Reagent for the Splinter of Nordrassil. Used by Priests to create Benediction and Anathema.",f=53,lvl=60,q=4,rwp=40003}),
 s(129707,18803,{b=1,f=24,lvl=60,q=4}),
@@ -856,7 +856,7 @@ s(129712,18808,{b=1,f=4,loc=44,lvl=60,q=4}),
 s(129713,18809,{b=1,f=4,loc=45,lvl=60,q=4}),
 s(129710,18806,{b=1,f=7,loc=47,lvl=60,q=4}),
 i(19140,{b=1,f=52,lvl=60,q=4})}}),
-e(1528,{npcID=11502,g={
+e(1528,{dungeonEncounterID=672,npcID=11502,g={
 ach(686),
 ach(15330,{awp=11401,rwp=11500,u=2}),
 i(17204,{b=1,q=5}),
@@ -975,7 +975,7 @@ s(130200,19435,{b=1,crs={12457,12459,12461},f=27,lvl=60,q=4}),
 s(130204,19439,{b=1,cr=12460,f=5,loc=42,lvl=60,q=4}),
 s(130203,19438,{b=1,cr=12460,f=4,loc=47,lvl=60,q=4}),
 i(19183,{f=55,q=1})}),
-e(1529,{npcID=12435,g={
+e(1529,{dungeonEncounterID=610,npcID=12435,g={
 s(130115,19334,{b=1,f=26,lvl=60,q=4}),
 s(130116,19335,{b=1,f=23,lvl=60,q=4}),
 s(130151,19370,{b=1,f=4,loc=41,lvl=60,q=4}),
@@ -991,7 +991,7 @@ s(128579,16904,{b=1,c={11},f=5,loc=43,lvl=60,q=4}),
 s(130150,19369,{b=1,f=4,loc=44,lvl=60,q=4}),
 i(19336,{b=1,c={3},f=53,lvl=60,q=4}),
 i(19337,{b=1,c={9},f=53,lvl=60,q=4})}}),
-e(1530,{npcID=13020,g={
+e(1530,{dungeonEncounterID=611,npcID=13020,g={
 s(130127,19346,{b=1,f=20,lvl=60,q=4}),
 s(130129,19348,{b=1,f=8,lvl=60,q=4}),
 s(130153,19372,{b=1,f=7,loc=40,lvl=60,q=4}),
@@ -1007,7 +1007,7 @@ s(128578,16903,{b=1,c={11},f=5,loc=45,lvl=60,q=4}),
 s(128635,16960,{b=1,c={1},f=7,loc=45,lvl=60,q=4}),
 i(19339,{b=1,c={8},f=53,lvl=60,q=4}),
 i(19340,{b=1,c={11},f=53,lvl=60,q=4})}}),
-e(1531,{npcID=12017,g={
+e(1531,{dungeonEncounterID=612,npcID=12017,g={
 s(130132,19351,{b=1,f=25,lvl=60,q=4}),
 s(130131,19350,{b=1,f=32,lvl=60,q=4}),
 s(130154,19373,{b=1,f=6,loc=41,lvl=60,q=4}),
@@ -1023,7 +1023,7 @@ s(128640,16965,{b=1,c={1},f=7,loc=47,lvl=60,q=4}),
 s(128573,16898,{b=1,c={11},f=5,loc=47,lvl=60,q=4}),
 i(19341,{b=1,c={1},f=53,lvl=60,q=4}),
 i(19342,{b=1,c={4},f=53,lvl=60,q=4})}}),
-e(1532,{npcID=11983,g={
+e(1532,{dungeonEncounterID=613,npcID=11983,g={
 s(130134,19353,{b=1,f=22,lvl=60,q=4}),
 s(130136,19355,{b=1,f=28,lvl=60,q=4}),
 s(130146,19365,{b=1,f=34,lvl=60,q=4}),
@@ -1049,7 +1049,7 @@ i(19395,{b=1,f=53,lvl=60,q=4}),
 i(19343,{b=1,c={2},f=53,lvl=60,q=4})}}),
 n(14401,{description="When Krixix is mind controlled, one of the abilities available to the priest will be to teach a friendly target to Smelt Elementium.",g={
 r(22967,{learnedAt=350,requireSkill=186})}}),
-e(1533,{npcID=14601,g={
+e(1533,{dungeonEncounterID=614,npcID=14601,g={
 s(130134,19353,{b=1,f=22,lvl=60,q=4}),
 s(130136,19355,{b=1,f=28,lvl=60,q=4}),
 s(130149,19368,{b=1,f=31,lvl=60,q=4}),
@@ -1071,7 +1071,7 @@ i(19397,{b=1,f=52,lvl=60,q=4}),
 i(19345,{b=1,c={5},f=53,lvl=60,q=4}),
 i(19406,{b=1,f=53,lvl=60,q=4}),
 i(19395,{b=1,f=53,lvl=60,q=4})}}),
-e(1534,{npcID=11981,g={
+e(1534,{dungeonEncounterID=615,npcID=11981,g={
 s(130134,19353,{b=1,f=22,lvl=60,q=4}),
 s(130138,19357,{b=1,f=24,lvl=60,q=4}),
 s(130136,19355,{b=1,f=28,lvl=60,q=4}),
@@ -1093,7 +1093,7 @@ i(19432,{b=1,f=52,lvl=60,q=4}),
 i(19397,{b=1,f=52,lvl=60,q=4}),
 i(19395,{b=1,f=53,lvl=60,q=4}),
 i(19431,{b=1,f=53,lvl=60,q=4})}}),
-e(1535,{npcID=14020,g={
+e(1535,{dungeonEncounterID=616,npcID=14020,g={
 s(130133,19352,{b=1,f=25,lvl=60,q=4}),
 s(130128,19347,{b=1,f=20,lvl=60,q=4}),
 s(130142,19361,{b=1,f=33,lvl=60,q=4}),
@@ -1116,7 +1116,7 @@ s(130174,19393,{b=1,f=6,loc=45,lvl=60,q=4}),
 s(130166,19385,{b=1,f=4,loc=46,lvl=60,q=4}),
 s(130168,19387,{b=1,f=7,loc=47,lvl=60,q=4}),
 s(130172,19391,{b=1,f=4,loc=47,lvl=60,q=4})}}),
-e(1536,{crs={10162,11583},g={
+e(1536,{crs={10162,11583},dungeonEncounterID=617,g={
 ach(685),
 ach(15333,{awp=11401,rwp=11500,u=2}),
 i(19003,{b=1,lvl=60,q=4,r=2}),
@@ -1913,7 +1913,7 @@ i(20871,{c={2,5,7,8},q=3}),
 i(20867,{c={1,4,9},q=3}),
 i(20872,{c={2,4,7,11},q=3}),
 i(21156,{b=1,description="Contains a couple of random scarabs.",q=1})}}),
-e(1537,{npcID=15348,g={
+e(1537,{dungeonEncounterID=718,npcID=15348,g={
 i(22217,{awp=11300,q=1,rwp=40202}),
 s(131937,21498,{b=1,f=20,lvl=60,q=4}),
 s(131938,21499,{b=1,f=4,loc=42,lvl=60,q=4}),
@@ -1924,7 +1924,7 @@ s(131939,21500,{b=1,f=4,loc=45,lvl=60,q=3})}}),
 n(15471,{description="In order to interact with this vendor, you must first talk to him to start the encounter with General Rajaxx and allow him to get at least one hit on the boss after the waves have completed.",g={
 r(27586,{b=1,isLimited=1,itemID=22219,learnedAt=300,minReputation={609,21000},q=1,requireSkill=164}),
 r(27590,{b=1,isLimited=1,itemID=22221,learnedAt=300,minReputation={609,42000},q=1,requireSkill=164})}}),
-e(1538,{npcID=15341,g={
+e(1538,{dungeonEncounterID=719,npcID=15341,g={
 h(-349,{qgs={15385,15386,15389,15390,15391,15392},g={
 s(132214,21806,{b=1,f=24,lvl=60,q=3}),
 i(21809,{b=1,f=51,lvl=60,q=3}),
@@ -1935,7 +1935,7 @@ s(131933,21494,{b=1,f=5,loc=45,lvl=60,q=3}),
 s(131934,21495,{b=1,f=7,loc=46,lvl=60,q=3}),
 s(131936,21497,{b=1,f=6,loc=47,lvl=60,q=3}),
 s(131932,21493,{b=1,f=5,loc=47,lvl=60,q=4})}}),
-e(1540,{npcID=15370,g={
+e(1540,{dungeonEncounterID=721,npcID=15370,g={
 s(131924,21485,{b=1,f=8,lvl=60,q=4}),
 s(131926,21487,{b=1,f=6,loc=44,lvl=60,q=4}),
 s(131925,21486,{b=1,f=7,loc=44,lvl=60,q=4}),
@@ -1943,7 +1943,7 @@ s(131930,21491,{b=1,f=5,loc=43,lvl=60,q=3}),
 s(131929,21490,{b=1,f=7,loc=47,lvl=60,q=3}),
 s(131928,21489,{b=1,f=4,loc=47,lvl=60,q=3}),
 i(21488,{b=1,f=53,lvl=60,q=3})}}),
-e(1541,{npcID=15369,g={
+e(1541,{dungeonEncounterID=722,npcID=15369,g={
 s(131905,21466,{b=1,f=23,lvl=60,q=4}),
 s(131917,21478,{b=1,f=32,lvl=60,q=4}),
 s(131918,21479,{b=1,f=7,loc=44,lvl=60,q=4}),
@@ -1952,7 +1952,7 @@ s(131919,21480,{b=1,f=6,loc=44,lvl=60,q=3}),
 s(131920,21481,{b=1,f=7,loc=47,lvl=60,q=3}),
 s(131921,21482,{awp=100107,b=1,f=6,isBounty=1,loc=47,lvl=60,q=3,rwp=20001,u=2}),
 i(21483,{b=1,f=52,lvl=60,q=3})}}),
-e(1539,{npcID=15340,g={
+e(1539,{dungeonEncounterID=720,npcID=15340,g={
 s(131910,21471,{b=1,f=1,lvl=60,q=4}),
 s(131894,21455,{b=1,f=5,loc=40,lvl=60,q=3}),
 s(131911,21472,{b=1,f=4,loc=40,lvl=60,q=4}),
@@ -1967,7 +1967,7 @@ s(131915,21476,{b=1,f=6,loc=46,lvl=60,q=3}),
 i(21477,{b=1,f=52,lvl=60,q=3}),
 i(21473,{b=1,f=53,lvl=60,q=3}),
 r(27589,{itemID=22220,learnedAt=300,q=3,requireSkill=164})}}),
-e(1542,{npcID=15339,g={
+e(1542,{dungeonEncounterID=723,npcID=15339,g={
 ach(689),
 i(21220,{b=1,lvl=60,q=4}),
 s(131891,21452,{b=1,f=28,lvl=60,q=4}),
@@ -2408,7 +2408,7 @@ i(20877,{c={2,5,7,8,9},q=3}),
 i(20874,{c={1,3,4,8},q=3}),
 i(20882,{c={1,3,4,11},q=3}),
 i(21156,{b=1,description="Contains a couple of random scarabs.",q=1})}}),
-e(1543,{npcID=15263,g={
+e(1543,{dungeonEncounterID=709,npcID=15263,g={
 r(27587,{itemID=22222,learnedAt=300,q=3,requireSkill=164}),
 s(132114,21703,{b=1,f=24,lvl=60,q=4}),
 s(131568,21128,{b=1,f=28,lvl=60,q=4}),
@@ -2446,7 +2446,7 @@ i(21690,{b=1,f=51,lvl=60,q=4}),
 s(132100,21689,{b=1,f=5,loc=44,lvl=60,q=4}),
 s(132102,21691,{b=1,f=7,loc=44,lvl=60,q=4}),
 s(132099,21688,{b=1,f=7,loc=47,lvl=60,q=4})}}),
-e(1544,{npcID=15516,g={
+e(1544,{dungeonEncounterID=711,npcID=15516,g={
 s(132084,21673,{b=1,f=34,lvl=60,q=4}),
 s(132077,21666,{b=1,f=1,lvl=60,q=4}),
 s(132080,21669,{b=1,f=5,loc=40,lvl=60,q=4}),
@@ -2460,7 +2460,7 @@ s(132078,21667,{b=1,f=7,loc=46,lvl=60,q=4}),
 s(132079,21668,{b=1,f=6,loc=46,lvl=60,q=4}),
 s(132070,21648,{b=1,f=4,loc=47,lvl=60,q=4}),
 i(21670,{b=1,f=53,lvl=60,q=4})}}),
-e(1545,{npcID=15510,g={
+e(1545,{dungeonEncounterID=712,npcID=15510,g={
 s(132065,21635,{b=1,f=29,lvl=60,q=4}),
 s(132071,21650,{b=1,f=25,lvl=60,q=4}),
 i(21664,{b=1,f=51,lvl=60,q=4}),
@@ -2474,7 +2474,7 @@ s(132068,21645,{b=1,f=5,loc=47,lvl=60,q=4}),
 i(21647,{b=1,f=53,lvl=60,q=4}),
 i(22402,{b=1,f=54,lvl=60,q=4,rwp=50004}),
 i(22396,{b=1,f=54,lvl=60,q=4,rwp=50004})}}),
-e(1548,{description="This boss requires 200 frost hits to freeze. Once frozen, you need 75 melee hits to shatter him. Equipping barov peasant caller trinket and using it after boss freezes will help to do this.",npcID=15299,g={
+e(1548,{description="This boss requires 200 frost hits to freeze. Once frozen, you need 75 melee hits to shatter him. Equipping barov peasant caller trinket and using it after boss freezes will help to do this.",dungeonEncounterID=713,npcID=15299,g={
 i(20928,{b=1,c={1,3,4,5},q=4}),
 i(20932,{b=1,c={2,7,8,9,11},q=4}),
 s(132059,21622,{b=1,f=25,lvl=60,q=4}),
@@ -2484,7 +2484,7 @@ s(132063,21626,{b=1,f=6,loc=46,lvl=60,q=4}),
 i(21677,{b=1,f=52,lvl=60,q=4}),
 i(21625,{b=1,f=53,lvl=60,q=4}),
 i(22399,{b=1,f=54,lvl=60,q=4,rwp=50004})}}),
-e(1546,{npcID=15509,g={
+e(1546,{dungeonEncounterID=714,npcID=15509,g={
 i(20928,{b=1,c={1,3,4,5},q=4}),
 i(20932,{b=1,c={2,7,8,9,11},q=4}),
 s(132053,21616,{b=1,f=32,lvl=60,q=4}),
@@ -2512,7 +2512,7 @@ s(132042,21605,{b=1,f=5,loc=44,lvl=60,q=4}),
 s(132043,21606,{b=1,f=7,loc=45,lvl=60,q=4}),
 s(132044,21607,{b=1,f=6,loc=45,lvl=60,q=4}),
 s(132046,21609,{b=1,f=5,loc=45,lvl=60,q=4})}),
-e(1550,{npcID=15517,g={
+e(1550,{dungeonEncounterID=716,npcID=15517,g={
 i(20927,{b=1,c={1,4,5,8},q=4}),
 i(20931,{b=1,c={2,3,7,9,11},q=4}),
 s(133953,23557,{b=1,f=31,lvl=60,q=4}),
@@ -2521,7 +2521,7 @@ s(132052,21615,{b=1,f=4,loc=40,lvl=60,q=4}),
 s(132048,21611,{b=1,f=4,loc=43,lvl=60,q=4}),
 i(23570,{b=1,f=53,lvl=60,q=4}),
 i(23558,{b=1,f=53,lvl=60,q=4})}}),
-e(1551,{npcID=15727,g={
+e(1551,{dungeonEncounterID=717,npcID=15727,g={
 ach(687),
 ach(15334,{awp=11402,rwp=11500,u=2}),
 i(21221,{b=1,lvl=60,q=4}),
@@ -3620,25 +3620,25 @@ s(124944,12532,{f=28,lvl=51,q=3}),
 s(124957,12551,{f=3,lvl=51,q=3}),
 s(124940,12528,{f=24,lvl=47,q=3})}),
 h(-351,{
-e(369,{npcID=9018,g={
+e(369,{dungeonEncounterID=227,npcID=9018,g={
 i(11140,{b=1,q=1}),
 s(124361,11625,{b=1,f=1,lvl=48,q=3}),
 s(124362,11626,{b=1,f=3,lvl=48,q=3}),
 s(124360,11624,{b=1,f=4,loc=41,lvl=47,q=3}),
 s(132639,22240,{b=1,f=6,loc=47,lvl=48,phase=15,q=3})}}),
-e(370,{npcID=9025,g={
+e(370,{dungeonEncounterID=228,npcID=9025,g={
 r(15596,{itemID=11813,learnedAt=265,q=2,requireSkill=333,rwp=30100}),
 s(124367,11631,{b=1,f=8,lvl=47,q=3}),
 s(124368,11632,{b=1,f=7,loc=41,lvl=47,q=3}),
 s(132633,22234,{b=1,f=4,loc=41,lvl=48,phase=15,q=3}),
 i(22397,{b=1,f=54,lvl=52,phase=15,q=3,rwp=50004}),
 i(11630,{f=37,lvl=47,q=3,rwp=40001})}}),
-e(371,{npcID=9319,g={
+e(371,{dungeonEncounterID=229,npcID=9319,g={
 s(124364,11628,{b=1,f=32,lvl=48,q=3}),
 s(124365,11629,{b=1,f=31,lvl=48,q=3}),
 s(124363,11627,{b=1,f=6,loc=47,lvl=48,q=3}),
 s(124359,11623,{b=1,f=3,lvl=47,q=3})}}),
-e(372,{description="Approaching the center of the ring will start an event, and the High Justice will appear and approach one of the gates and release three waves of non-elite enemies, followed by one of six possible mini-bosses.",npcID=10096,g={
+e(372,{description="Approaching the center of the ring will start an event, and the High Justice will appear and approach one of the gates and release three waves of non-elite enemies, followed by one of six possible mini-bosses.",dungeonEncounterID=230,npcID=10096,g={
 n(9031,{
 s(124395,11677,{b=1,f=3,lvl=50,q=3}),
 s(124396,11678,{b=1,f=7,loc=42,lvl=50,q=3}),
@@ -3676,12 +3676,12 @@ s(132704,22305,{b=1,c={5,8,9},f=4,loc=41,lvl=56,q=3}),
 s(132716,22317,{b=1,f=34,lvl=56,q=3}),
 s(132717,22318,{b=1,f=32,lvl=56,q=3}),
 s(132729,22330,{b=1,f=3,lvl=56,q=3})}})}}),
-e(377,{npcID=9016,g={
+e(377,{dungeonEncounterID=235,npcID=9016,g={
 s(124449,11803,{b=1,f=24,lvl=51,q=3}),
 s(124451,11805,{b=1,f=23,lvl=51,q=3}),
 s(124453,11807,{b=1,f=4,loc=45,lvl=53,q=3}),
 s(124448,11802,{b=1,f=7,loc=46,lvl=53,q=3})}}),
-e(374,{npcID=9017,g={
+e(374,{dungeonEncounterID=232,npcID=9017,g={
 i(21987,{phase=15,q=1}),
 i(11126,{q=1}),
 s(124439,11766,{b=1,f=4,loc=43,lvl=52,q=3}),
@@ -3690,20 +3690,20 @@ s(124438,11765,{b=1,f=6,loc=43,lvl=52,q=3}),
 s(124440,11767,{b=1,f=7,loc=43,lvl=52,q=3}),
 s(124441,11768,{awp=100107,b=1,f=4,isBounty=1,loc=43,lvl=52,q=3,rwp=20001,u=2}),
 i(19268,{phase=13,q=3})}}),
-e(376,{npcID=9056,g={
+e(376,{dungeonEncounterID=234,npcID=9056,g={
 s(124486,11840,{b=1,f=10,q=1}),
 s(124485,11839,{b=1,f=4,loc=40,lvl=50,q=3}),
 s(132622,22223,{b=1,f=7,loc=40,lvl=50,phase=15,q=3}),
 s(124488,11842,{b=1,f=6,loc=41,lvl=50,q=3}),
 s(124487,11841,{b=1,f=4,loc=46,lvl=50,q=3})}})}),
 h(-352,{
-e(373,{npcID=9024,g={
+e(373,{dungeonEncounterID=231,npcID=9024,g={
 r(13898,{itemID=11207,learnedAt=265,q=2,requireSkill=333}),
 s(124429,11750,{b=1,f=28,lvl=48,q=3}),
 s(124427,11748,{b=1,f=27,lvl=48,q=3}),
 s(124426,11747,{b=1,f=5,loc=42,lvl=48,q=3}),
 s(124428,11749,{b=1,f=6,loc=46,lvl=48,q=3})}}),
-e(375,{npcID=9041,g={
+e(375,{dungeonEncounterID=233,npcID=9041,g={
 s(124444,11784,{b=1,f=25,lvl=48,q=3}),
 s(124442,11782,{b=1,f=4,loc=41,lvl=52,q=3}),
 s(132640,22241,{b=1,f=5,loc=41,lvl=52,phase=15,q=3}),
@@ -3730,14 +3730,14 @@ i(11752,{b=1,q=1}),
 i(11751,{b=1,q=1}),
 i(11753,{b=1,q=1})}}),
 i(11197,{q=1})}}),
-e(378,{npcID=9033,g={
+e(378,{dungeonEncounterID=236,npcID=9033,g={
 i(11464,{q=1}),
 s(124462,11816,{b=1,f=22,lvl=51,q=3}),
 s(124463,11817,{b=1,f=25,lvl=51,q=3}),
 s(124466,11820,{b=1,f=6,loc=42,lvl=53,q=3}),
 s(124467,11821,{b=1,f=5,loc=46,lvl=53,q=3}),
 i(11810,{b=1,f=53,lvl=55,q=3})}}),
-e(379,{npcID=8983,g={
+e(379,{dungeonEncounterID=237,npcID=8983,g={
 i(11268,{q=1}),
 i(11465,{q=1}),
 r(26914,{awp=20005,b=1,itemID=21956,learnedAt=300,phase=17,q=2,requireSkill=755}),
@@ -3745,19 +3745,19 @@ s(124469,11823,{b=1,f=5,loc=46,lvl=54,q=3}),
 s(124468,11822,{b=1,f=4,loc=47,lvl=54,q=3}),
 i(11669,{b=1,f=52,lvl=54,q=3}),
 i(11819,{b=1,f=53,lvl=54,q=3})}}),
-e(380,{description="Break the 3 Thunderbrew Lager Kegs to start the encounter.",npcID=9537,providers={{"o",164911}},g={
+e(380,{description="Break the 3 Thunderbrew Lager Kegs to start the encounter.",dungeonEncounterID=238,npcID=9537,providers={{"o",164911}},g={
 i(11312,{q=1}),
 s(129126,18044,{b=1,f=23,lvl=52,q=3}),
 s(124418,11735,{b=1,f=5,loc=40,lvl=52,q=3}),
 s(129125,18043,{b=1,f=5,loc=47,lvl=52,q=3}),
 s(132674,22275,{b=1,f=5,loc=47,lvl=52,phase=15,q=3})}}),
-e(9543,{description="Speak to him to start the encounter.",npcID=9543,g={
+e(9543,{description="Speak to him to start the encounter.",dungeonEncounterID=240,npcID=9543,g={
 i(11313,{q=1}),
 r(15296,{itemID=11612,learnedAt=285,q=3,requireSkill=164}),
 i(2663,{b=1,f=113,lvl=50,q=2,rwp=40001}),
 i(2662,{b=1,f=113,lvl=50,q=2,rwp=40001}),
 i(11742,{b=1,f=113,q=2})}}),
-e(383,{npcID=9499,g={
+e(383,{dungeonEncounterID=241,npcID=9499,g={
 r(23078,{itemID=18653,learnedAt=265,q=2,requireSkill=20222}),
 s(125144,12791,{b=1,f=20,lvl=50,q=3}),
 i(11602,{description="Pickpocketed from Plugger Spazzring.",q=1}),
@@ -3765,14 +3765,14 @@ s(125146,12793,{b=1,f=5,loc=42,lvl=50,q=3})}}),
 n(28067,{awp=20403,description="Speak to him until he passes out, a Mug will appear on the ground",phase=20,g={
 o(190394,{
 i(38320,{b=1,f=55,q=1})})}}),
-e(381,{description="Private Rocknot must be sent into a drunken rage to aggro Phalanx.\nTo do that, give him 6 dark iron ale mugs, which can be bought from Plugger Spazzring.\nRocknot will break one of the kegs, it'll blow the door open and Phalanx will be angry.",npcID=9502,g={
+e(381,{description="Private Rocknot must be sent into a drunken rage to aggro Phalanx.\nTo do that, give him 6 dark iron ale mugs, which can be bought from Plugger Spazzring.\nRocknot will break one of the kegs, it'll blow the door open and Phalanx will be angry.",dungeonEncounterID=239,npcID=9502,g={
 s(124423,11744,{b=1,f=34,lvl=51,q=3}),
 s(124422,11743,{awp=100107,b=1,f=34,isBounty=1,lvl=50,q=3,rwp=20001,u=2}),
 s(124425,11746,{b=1,f=7,loc=40,lvl=51,q=3}),
 s(132611,22212,{b=1,f=6,loc=41,lvl=51,phase=15,q=3}),
 s(132603,22204,{b=1,f=5,loc=43,lvl=55,phase=15,q=3}),
 s(124424,11745,{b=1,f=7,loc=44,lvl=51,q=3})}}),
-e(384,{npcID=9156,g={
+e(384,{dungeonEncounterID=242,npcID=9156,g={
 s(124455,11809,{b=1,f=29,lvl=51,q=3}),
 s(124454,11808,{b=1,f=4,loc=40,lvl=54,q=4}),
 s(124458,11812,{b=1,f=3,lvl=53,q=3}),
@@ -3784,7 +3784,7 @@ s(124446,11786,{b=1,f=26,lvl=51,q=3}),
 s(124445,11785,{b=1,f=8,lvl=53,q=3}),
 s(124447,11787,{b=1,f=7,loc=47,lvl=53,q=3}),
 s(132644,22245,{b=1,f=4,loc=47,lvl=51,phase=15,q=3})})}),
-e(385,{modelScale=3,npcID=9039,providers={{"o",169243}},g={
+e(385,{dungeonEncounterID=243,modelScale=3,npcID=9039,providers={{"o",169243}},g={
 s(124551,11922,{b=1,f=20,lvl=52,q=3}),
 s(124550,11921,{b=1,f=24,lvl=52,q=3}),
 s(124552,11923,{b=1,f=23,lvl=52,q=3}),
@@ -3793,7 +3793,7 @@ s(124554,11925,{b=1,f=5,loc=40,lvl=52,q=3}),
 s(124555,11926,{b=1,f=6,loc=42,lvl=52,q=3}),
 s(124558,11929,{b=1,f=4,loc=46,lvl=52,q=3}),
 s(124556,11927,{b=1,f=7,loc=46,lvl=52,q=3})}}),
-e(386,{npcID=9938,g={
+e(386,{dungeonEncounterID=244,npcID=9938,g={
 s(132607,22208,{b=1,f=24,lvl=53,phase=15,q=3}),
 s(124564,11935,{b=1,f=1,lvl=53,q=3}),
 s(124425,11746,{b=1,f=7,loc=40,lvl=51,q=3}),
@@ -3805,7 +3805,7 @@ s(124963,12557,{b=1,f=7,loc=41,lvl=54,OnUpdate=function(t)if _.IsQuestFlaggedCom
 s(124960,12554,{b=1,f=4,loc=44,lvl=54,OnUpdate=function(t)if _.IsQuestFlaggedCompleted(4363)or _.IsQuestFlaggedCompleted(4004)then	t.u=nil t.rwp=nil end	end,q=3,rwp=40003}),
 s(124962,12556,{b=1,f=4,loc=47,lvl=54,OnUpdate=function(t)if _.IsQuestFlaggedCompleted(4363)or _.IsQuestFlaggedCompleted(4004)then	t.u=nil t.rwp=nil end	end,q=3,rwp=40003}),
 s(124959,12553,{b=1,f=5,loc=47,lvl=54,OnUpdate=function(t)if _.IsQuestFlaggedCompleted(4363)or _.IsQuestFlaggedCompleted(4004)then	t.u=nil t.rwp=nil end	end,q=3,rwp=40003})}}),
-e(387,{npcID=9019,g={
+e(387,{dungeonEncounterID=245,npcID=9019,g={
 ach(642),
 s(124560,11931,{b=1,f=22,lvl=54,q=3}),
 s(124561,11932,{b=1,f=28,lvl=54,q=3}),
@@ -4058,7 +4058,7 @@ n(9718,{coords={2540360006000,2540360007200},g={
 s(125529,13204,{b=1,f=23,lvl=55,q=3}),
 s(125525,13198,{b=1,f=34,lvl=55,q=3}),
 s(125528,13203,{b=1,f=3,lvl=55,q=3})}})}),
-e(388,{npcID=9196,g={
+e(388,{dungeonEncounterID=267,npcID=9196,g={
 i(12534,{b=1,q=1}),
 i(12336,{b=1,q=2}),
 s(125494,13167,{b=1,f=24,lvl=55,q=3}),
@@ -4067,7 +4067,7 @@ s(125495,13168,{b=1,f=7,loc=42,lvl=55,q=3}),
 s(125497,13170,{b=1,f=4,loc=46,lvl=55,q=3}),
 s(125496,13169,{b=1,f=5,loc=46,lvl=55,q=3}),
 s(128379,16670,{b=1,f=6,loc=47,lvl=54,q=3,rwp=40003})}}),
-e(389,{npcID=9236,g={
+e(389,{dungeonEncounterID=268,npcID=9236,g={
 i(12740,{description="Located directly behind the boss.",providers={{"o",175949}},q=1,rwp=40003}),
 i(13352,{q=1,rwp=40003}),
 s(125032,12651,{b=1,f=33,lvl=54,q=3}),
@@ -4077,7 +4077,7 @@ s(125007,12626,{b=1,f=4,loc=43,lvl=54,q=3}),
 s(125560,13255,{b=1,f=6,loc=44,lvl=54,q=3}),
 s(128421,16712,{f=5,loc=44,lvl=54,q=3,rwp=40003}),
 i(12654,{b=1,f=37,lvl=54,q=3,rwp=40001})}}),
-e(390,{npcID=9237,g={
+e(390,{dungeonEncounterID=269,npcID=9237,g={
 i(12741,{description="Located directly behind the boss.",providers={{"o",175950}},q=1,rwp=40003}),
 i(12335,{b=1,q=2}),
 s(124971,12582,{b=1,f=20,lvl=55,q=3}),
@@ -4096,35 +4096,35 @@ s(132718,22319,{b=1,f=1,lvl=56,q=3}),
 s(132724,22325,{b=1,f=5,loc=45,lvl=56,q=3}),
 s(132705,22306,{b=1,c={5,8,9},f=4,loc=45,lvl=56,q=3}),
 i(22398,{b=1,f=54,lvl=57,q=3})}}),
-e(391,{npcID=10596,g={
+e(391,{dungeonEncounterID=270,npcID=10596,g={
 s(125510,13183,{b=1,f=23,lvl=55,q=3}),
 s(125549,13244,{b=1,f=6,loc=44,lvl=55,q=3}),
 s(128424,16715,{b=1,f=5,loc=47,lvl=54,q=3,rwp=40003}),
 i(13213,{b=1,f=53,lvl=55,q=3})}}),
-e(392,{cost={{"i",12534,1},{"i",12533,1}},description="Summonable Boss. Loot a Roughshod Pike, found on the left wall after crossing the second bridge before heading to Highlord Omokk. Kill Highlord Omokk and loot his head. After killing Mother Smolderweb, head up and use the pike at the pile of skulls located at the corner of the square platform. This will summon waves of enemies and finally the boss.",npcID=10584,providers={{"o",175621}},g={
+e(392,{cost={{"i",12534,1},{"i",12533,1}},description="Summonable Boss. Loot a Roughshod Pike, found on the left wall after crossing the second bridge before heading to Highlord Omokk. Kill Highlord Omokk and loot his head. After killing Mother Smolderweb, head up and use the pike at the pile of skulls located at the corner of the square platform. This will summon waves of enemies and finally the boss.",dungeonEncounterID=271,npcID=10584,providers={{"o",175621}},g={
 i(12712,{f=55,q=1,rwp=40003}),
 i(18784,{lvl=50,q=3,rwp=40001}),
 s(125563,13258,{b=1,f=5,loc=44,lvl=56,q=3}),
 s(132631,22232,{b=1,f=6,loc=45,lvl=56,phase=15,q=3}),
 s(125564,13259,{b=1,f=7,loc=47,lvl=56,q=3}),
 i(13178,{b=1,f=52,lvl=55,q=3})}}),
-e(393,{npcID=9736,g={
+e(393,{dungeonEncounterID=272,npcID=9736,g={
 r(26912,{awp=20005,b=1,itemID=21955,learnedAt=300,phase=17,q=2,requireSkill=755}),
 r(16991,{itemID=12835,learnedAt=300,q=3,requireSkill=164}),
 s(125558,13253,{b=1,f=4,loc=44,lvl=55,q=3}),
 s(125557,13252,{b=1,f=5,loc=45,lvl=55,q=3}),
 i(13247,{b=1,description="Contains a random green item.",q=2,rwp=60002})}}),
-e(394,{npcID=10220,g={
+e(394,{dungeonEncounterID=274,npcID=10220,g={
 i(13212,{b=1,f=51,lvl=55,q=3}),
 s(132712,22313,{b=1,c={5,8,9},f=4,loc=43,lvl=56,phase=15,q=3}),
 s(125536,13211,{b=1,f=6,loc=43,lvl=55,q=3}),
 s(125535,13210,{b=1,f=5,loc=47,lvl=55,q=3})}}),
-e(395,{description="Summoned immediately after Halycon is defeated.",npcID=10268,g={
+e(395,{description="Summoned immediately after Halycon is defeated.",dungeonEncounterID=273,npcID=10268,g={
 s(125530,13205,{b=1,f=8,lvl=56,q=3}),
 s(128427,16718,{b=1,f=5,loc=41,lvl=55,q=3,rwp=40003}),
 s(125533,13208,{b=1,f=5,loc=43,lvl=56,q=3}),
 s(125531,13206,{b=1,f=4,loc=46,lvl=56,q=3})}}),
-e(396,{npcID=9568,g={
+e(396,{dungeonEncounterID=275,npcID=9568,g={
 ach(643),
 i(12780,{b=1,q=1,rwp=40003}),
 i(12337,{b=1,q=2}),
@@ -4395,13 +4395,13 @@ r(22761,{b=1,itemID=18267,learnedAt=275,q=2,requireSkill=185}),
 i(18255,{f=55,lvl=45,q=1})}}),
 n(14349,{
 i(18354,{b=1,c={9},f=53,lvl=55,q=3})}),
-e(404,{npcID=14327,g={
+e(404,{dungeonEncounterID=345,npcID=14327,g={
 i(18426,{q=1}),
 s(129259,18311,{b=1,f=28,lvl=53,q=3}),
 s(129249,18301,{b=1,f=27,lvl=53,q=2}),
 s(129273,18325,{b=1,f=5,loc=40,lvl=53,q=3}),
 i(18302,{b=1,f=52,lvl=53,q=2})}}),
-e(403,{npcID=13280,g={
+e(403,{dungeonEncounterID=344,npcID=13280,g={
 i(18299,{q=1}),
 s(129272,18324,{b=1,f=22,lvl=53,q=3}),
 i(18317,{b=1,f=51,lvl=53,q=3}),
@@ -4409,7 +4409,7 @@ s(129253,18305,{b=1,f=7,loc=46,lvl=53,q=2}),
 s(129255,18307,{b=1,f=4,loc=47,lvl=53,q=2}),
 s(129270,18322,{b=1,f=5,loc=47,lvl=53,q=3}),
 i(19268,{phase=13,q=3})}}),
-e(402,{npcID=11490,g={
+e(402,{dungeonEncounterID=343,npcID=11490,g={
 s(129271,18323,{b=1,f=32,lvl=53,q=3}),
 s(129256,18308,{b=1,f=5,loc=40,lvl=53,q=2}),
 s(129267,18319,{b=1,f=6,loc=40,lvl=53,q=3}),
@@ -4425,7 +4425,7 @@ s(132703,22304,{b=1,c={5,8,9},f=4,loc=44,lvl=56,q=3}),
 s(132871,22472,{b=1,f=5,loc=47,lvl=56,q=3}),
 i(22401,{b=1,f=54,lvl=57,q=3}),
 i(22345,{b=1,f=54,lvl=57,q=3})}}),
-e(405,{npcID=11492,g={
+e(405,{dungeonEncounterID=346,npcID=11492,g={
 i(18501,{b=1,description="Spawns under the vines near the last boss in Dire Maul East.",providers={{"o",179559}},q=1}),
 s(129269,18321,{b=1,f=23,lvl=54,q=3}),
 s(129258,18310,{b=1,f=25,lvl=54,q=3}),
@@ -4450,23 +4450,23 @@ s(129396,18451,{b=1,f=5,loc=45,lvl=55,q=2}),
 s(129404,18459,{b=1,f=7,loc=43,lvl=55,q=2}),
 s(129403,18458,{b=1,f=6,loc=43,lvl=55,q=2}),
 i(18464,{b=1,f=52,lvl=55,q=2})}}),
-e(411,{description="If you do not have a way to open the inner door, you can kill him for the Inner Door Key.\n\nDoing so will invalidate your Tribute Run.",npcID=14326,g={
+e(411,{description="If you do not have a way to open the inner door, you can kill him for the Inner Door Key.\n\nDoing so will invalidate your Tribute Run.",dungeonEncounterID=362,npcID=14326,g={
 s(129443,18498,{b=1,f=21,lvl=55,q=3}),
 s(129441,18496,{b=1,f=3,lvl=55,q=3}),
 s(129438,18493,{b=1,f=7,loc=41,lvl=55,q=3}),
 s(129439,18494,{b=1,f=6,loc=41,lvl=55,q=3}),
 s(129442,18497,{b=1,f=4,loc=43,lvl=55,q=3}),
 i(18268,{b=1,q=1,rwp=40003})}}),
-e(412,{npcID=14322,g={
+e(412,{dungeonEncounterID=363,npcID=14322,g={
 s(129373,18425,{b=1,f=1,lvl=55,q=2}),
 h(-58,{description="After becoming the king, you can come back to Kreeg to buy some drinks.",g={
 i(18269,{b=1,f=55,q=2}),
 i(18284,{b=1,f=55,q=2}),
 i(18288,{f=55,q=1}),
 i(18287,{f=55,q=1})}})}}),
-e(413,{description="Avoid him and loot his chest for a key to open the door.",npcID=14321,g={
+e(413,{description="Avoid him and loot his chest for a key to open the door.",dungeonEncounterID=364,npcID=14321,g={
 i(18266,{b=1,providers={{"o",179516}},q=1})}}),
-e(414,{npcID=14323,g={
+e(414,{dungeonEncounterID=365,npcID=14323,g={
 s(129443,18498,{b=1,f=21,lvl=55,q=3}),
 s(129441,18496,{b=1,f=3,lvl=55,q=3}),
 s(129438,18493,{b=1,f=7,loc=41,lvl=55,q=3}),
@@ -4487,17 +4487,17 @@ r(22928,{itemID=18519,learnedAt=300,q=4,requireSkill=165}),
 r(22923,{b=1,itemID=18516,learnedAt=300,q=3,requireSkill=165})}}),
 o(179499,{description="Beware! Looting the Ogre Tannin will cause a Gordok Bushwacker to spawn. Quote is homage to the movie The Silence of the Lambs.\n\n'NO! It puts the tannin in the basket, or it gets the mallet again!'",g={
 i(18240,{b=1,q=2})}}),
-e(415,{cost={{"i",18258,1},{"i",18268,1}},description="In order to get to this boss, you must use the Inner Door Key or have an engineer open the door using a Seaforium Charge.\n\nUse the Gordok Ogre Suit to skip him. (talk to him)",npcID=14325,g={
+e(415,{cost={{"i",18258,1},{"i",18268,1}},description="In order to get to this boss, you must use the Inner Door Key or have an engineer open the door using a Seaforium Charge.\n\nUse the Gordok Ogre Suit to skip him. (talk to him)",dungeonEncounterID=366,npcID=14325,g={
 s(129447,18502,{b=1,f=29,lvl=57,q=3}),
 s(129448,18503,{b=1,f=7,loc=42,lvl=57,q=3}),
 s(129450,18505,{b=1,f=5,loc=45,lvl=57,q=3}),
 s(129452,18507,{b=1,f=4,loc=47,lvl=57,q=3})}}),
-e(416,{npcID=14324,g={
+e(416,{dungeonEncounterID=367,npcID=14324,g={
 s(129429,18484,{b=1,f=25,lvl=56,q=3}),
 s(129428,18483,{b=1,f=27,lvl=56,q=3}),
 s(129430,18485,{b=1,f=8,lvl=56,q=3}),
 s(129435,18490,{b=1,f=5,loc=40,lvl=56,q=3})}}),
-e(417,{npcID=11501,g={
+e(417,{dungeonEncounterID=368,npcID=11501,g={
 s(129465,18520,{b=1,f=26,lvl=58,q=3}),
 s(129468,18523,{b=1,f=1,lvl=58,q=3}),
 s(129471,18526,{b=1,f=4,loc=40,lvl=58,q=3}),
@@ -4543,7 +4543,7 @@ s(129285,18337,{crs={11480,11483,11484,14399},f=4,loc=43,lvl=54,q=2}),
 i(18343,{crs={11458,11459,14303},f=52,lvl=59,q=2}),
 s(129292,18344,{crs={11458,11459,14303},f=5,loc=44,lvl=54,q=3}),
 s(129286,18338,{crs={11480,11483,11484,14399},f=27,lvl=54,q=3})}),
-e(408,{npcID=11487,g={
+e(408,{dungeonEncounterID=348,npcID=11487,g={
 r(27660,{itemID=22309,learnedAt=300,phase=15,q=2,requireSkill=197}),
 i(18397,{b=1,f=51,lvl=56,q=3}),
 s(129322,18374,{b=1,f=5,loc=41,lvl=57,q=3}),
@@ -4555,17 +4555,17 @@ n(11467,{
 s(129335,18387,{b=1,f=4,loc=44,lvl=55,q=3}),
 s(129294,18346,{b=1,f=4,loc=46,lvl=55,q=2}),
 i(18345,{b=1,f=52,lvl=55,q=2})})}),
-e(407,{npcID=11488,g={
+e(407,{dungeonEncounterID=347,npcID=11488,g={
 s(129295,18347,{b=1,f=21,lvl=56,q=2}),
 s(129331,18383,{b=1,f=7,loc=44,lvl=56,q=3}),
 s(129297,18349,{b=1,f=6,loc=44,lvl=56,q=2}),
 s(129334,18386,{b=1,f=4,loc=46,lvl=56,q=3})}}),
-e(406,{npcID=11489,g={
+e(406,{dungeonEncounterID=350,npcID=11489,g={
 s(129301,18353,{b=1,f=28,lvl=56,q=2}),
 s(129300,18352,{b=1,f=8,lvl=56,q=2}),
 s(129341,18393,{b=1,f=6,loc=45,lvl=56,q=3}),
 s(129338,18390,{b=1,f=5,loc=46,lvl=57,q=3})}}),
-e(409,{npcID=11496,g={
+e(409,{dungeonEncounterID=349,npcID=11496,g={
 s(129320,18372,{b=1,f=20,lvl=57,q=3}),
 i(18381,{b=1,f=51,lvl=57,q=3}),
 s(129332,18384,{b=1,f=7,loc=41,lvl=57,q=3}),
@@ -4586,7 +4586,7 @@ s(129658,18754,{b=1,f=7,loc=43,lvl=57,q=3})}}),
 n(16032,{description="Found in the Dire Maul Library.",g={
 h(-55,{awp=11101,description="Available if a specific Quest (9015) has been completed.",rwp=40003,sourceQuest=9015,u_sqs=1,g={
 i(21986,{b=1,q=1})}})}}),
-e(410,{npcID=11486,g={
+e(410,{dungeonEncounterID=361,npcID=11486,g={
 s(129340,18392,{b=1,f=20,lvl=57,q=3}),
 s(129344,18396,{b=1,f=25,lvl=57,q=3}),
 s(129324,18376,{b=1,f=23,lvl=57,q=3}),
@@ -4698,18 +4698,18 @@ i(9280,{q=1})}}),
 n(6231,{description="Located outside the instance near the teleporter.",rwp=40003,g={
 i(9277,{q=1}),
 s(122887,9444,{f=8,lvl=21,q=1})}}),
-e(419,{npcID=7361,g={
+e(419,{dungeonEncounterID=379,npcID=7361,g={
 s(122888,9445,{b=1,f=6,loc=44,lvl=29,q=3})}}),
 o(142475,{cost={{"i",9280,1}},description="This is located in the bottom of the Dormitories.",g={
 i(9282,{q=1}),
 r(3952,{description="If you are an Engineer, you will also get these plans by turning in the Yellow Punch Card.",itemID=14639,learnedAt=140,q=1,requireSkill=202})}}),
 o(142476,{cost={{"i",9282,1}},description="This is located at the bottom of the platform in the Engineering Labs.",g={
 i(9281,{q=1})}}),
-e(420,{npcID=7079,g={
+e(420,{dungeonEncounterID=378,npcID=7079,g={
 s(122895,9452,{b=1,f=28,lvl=27,q=3}),
 s(122896,9453,{b=1,f=20,lvl=27,q=3}),
 s(122897,9454,{b=1,f=4,loc=47,lvl=27,q=3})}}),
-e(421,{npcID=6235,g={
+e(421,{dungeonEncounterID=380,npcID=6235,g={
 i(6893,{b=1,description="This key allows you to get into the back door of Gnomeregan.",q=1}),
 s(122889,9446,{b=1,f=25,lvl=28,q=3}),
 s(122891,9448,{b=1,f=4,loc=43,lvl=28,q=3}),
@@ -4717,7 +4717,7 @@ i(9447,{b=1,f=52,lvl=28,q=3})}}),
 o(142696,{cost={{"i",9281,1}},description="This is located in the Workshop below Crowd Pummeler.",g={
 i(9316,{q=1}),
 r(3959,{description="If you are an Engineer and have a 'Security DELTA Access Card', you will also get these plans when you turn in your Red Punch Card.",itemID=4413,learnedAt=160,providers={{"i",9327}},q=2,requireSkill=202})}}),
-e(418,{npcID=6229,g={
+e(418,{dungeonEncounterID=381,npcID=6229,g={
 s(122892,9449,{b=1,f=24,lvl=28,q=3}),
 s(122893,9450,{b=1,f=5,loc=47,lvl=28,q=3})}}),
 h(-46,{
@@ -4726,7 +4726,7 @@ i(5108,{f=5,loc=42,lvl=27,q=1}),
 s(122899,9456,{b=1,f=31,lvl=30,q=3}),
 s(122900,9457,{b=1,f=23,lvl=30,q=3}),
 s(122898,9455,{b=1,f=5,loc=43,lvl=28,q=3})})}),
-e(422,{npcID=7800,g={
+e(422,{dungeonEncounterID=382,npcID=7800,g={
 ach(634),
 s(122902,9459,{b=1,f=22,lvl=28,q=3}),
 s(122901,9458,{b=1,f=8,lvl=28,q=3}),
@@ -4804,18 +4804,18 @@ i(17768,{b=1,f=52,q=2})}})}),
 h(-63,{
 i(17684,{q=1})}),
 h(-359,{coords=670780005570,g={
-e(423,{npcID=13282,g={
+e(423,{dungeonEncounterID=422,npcID=13282,g={
 i(17702,{q=1}),
 s(129004,17745,{b=1,f=27,lvl=46,q=3}),
 s(129005,17746,{b=1,f=7,loc=43,lvl=46,q=3}),
 i(17744,{b=1,f=53,lvl=46,q=3})}}),
-e(424,{npcID=12258,g={
+e(424,{dungeonEncounterID=423,npcID=12258,g={
 s(129008,17749,{b=1,f=5,loc=41,lvl=46,q=3}),
 s(129009,17750,{b=1,f=4,loc=45,lvl=46,q=3}),
 s(129010,17751,{b=1,f=5,loc=46,lvl=46,q=3}),
 s(129007,17748,{b=1,f=4,loc=47,lvl=46,q=3})}})}}),
 h(-360,{coords=680517002470,g={
-e(427,{npcID=12236,g={
+e(427,{dungeonEncounterID=424,npcID=12236,g={
 i(17703,{q=1}),
 s(129011,17752,{b=1,f=20,lvl=44,q=3}),
 s(129014,17755,{b=1,f=4,loc=45,lvl=44,q=3}),
@@ -4826,24 +4826,24 @@ s(129000,17741,{b=1,f=4,loc=42,lvl=46,q=3}),
 s(129001,17742,{b=1,f=5,loc=42,lvl=46,q=3}),
 s(129026,17767,{b=1,f=6,loc=40,lvl=46,q=3})}})})}}),
 h(-358,{attunement={{"i",17191}},coords=680445007710,sourceQuest=7046,g={
-e(428,{npcID=12225,g={
+e(428,{dungeonEncounterID=425,npcID=12225,g={
 s(128997,17738,{b=1,f=34,lvl=46,q=3}),
 s(128999,17740,{b=1,f=5,loc=40,lvl=46,q=3}),
 s(128998,17739,{b=1,f=3,lvl=46,q=3})}}),
-e(429,{npcID=12203,g={
+e(429,{dungeonEncounterID=426,npcID=12203,g={
 s(129113,17943,{b=1,f=23,lvl=48,q=3}),
 s(128996,17737,{b=1,f=1,lvl=48,q=3}),
 s(128993,17734,{b=1,f=7,loc=40,lvl=48,q=3}),
 s(128995,17736,{b=1,f=6,loc=44,lvl=48,q=3})}}),
-e(425,{npcID=13601,g={
+e(425,{dungeonEncounterID=427,npcID=13601,g={
 s(128979,17719,{b=1,f=25,lvl=48,q=3}),
 s(128977,17717,{b=1,f=31,lvl=48,q=3}),
 s(128978,17718,{b=1,f=8,lvl=48,q=3})}}),
-e(430,{modelScale=1.5,npcID=13596,g={
+e(430,{dungeonEncounterID=428,modelScale=1.5,npcID=13596,g={
 s(128990,17730,{b=1,f=22,lvl=48,q=3}),
 s(128992,17732,{b=1,f=4,loc=41,lvl=48,q=3}),
 s(128988,17728,{b=1,f=5,loc=47,lvl=48,q=3})}}),
-e(431,{modelScale=2,npcID=12201,g={
+e(431,{dungeonEncounterID=429,modelScale=2,npcID=12201,g={
 ach(640),
 s(129038,17780,{b=1,f=20,lvl=49,q=4}),
 s(128970,17710,{b=1,f=20,lvl=48,q=3}),
@@ -5029,7 +5029,7 @@ s(121494,6697,{b=1,f=4,loc=41,lvl=27,q=3})}})}),
 n(4422,{rwp=60002,g={
 s(121488,6691,{b=1,f=20,lvl=30,q=3}),
 s(121487,6690,{b=1,f=5,loc=46,lvl=29,q=3})}}),
-e(901,{npcID=4421,g={
+e(901,{dungeonEncounterID=443,npcID=4421,g={
 ach(635),
 i(5793,{q=1}),
 i(5792,{q=1}),
@@ -5451,10 +5451,10 @@ n(3886,{rwp=40003,g={
 s(117235,1292,{b=1,f=21,lvl=20,q=3}),
 s(121434,6633,{b=1,f=25,lvl=18,q=3}),
 s(121039,6226,{b=1,f=4,loc=42,lvl=18,q=3})}}),
-e(97,{npcID=3887,g={
+e(97,{dungeonEncounterID=466,npcID=3887,g={
 s(121135,6323,{b=1,f=23,lvl=20,q=3}),
 i(6321,{b=1,f=52,lvl=21,q=3})}}),
-e(98,{npcID=4278,g={
+e(98,{dungeonEncounterID=467,npcID=4278,g={
 s(118534,3191,{b=1,f=22,lvl=20,q=3}),
 s(121132,6320,{b=1,f=8,lvl=20,q=3}),
 s(121153,6341,{b=1,f=1,lvl=14,q=3})}}),
@@ -5594,19 +5594,19 @@ s(125667,13388,{b=1,f=4,loc=42,lvl=56,q=3}),
 s(125668,13389,{b=1,f=4,loc=46,lvl=56,q=3}),
 s(125670,13391,{b=1,f=4,loc=47,lvl=56,q=3}),
 i(13392,{b=1,f=52,lvl=56,q=3})}}),
-e(443,{npcID=10558,g={
+e(443,{dungeonEncounterID=473,npcID=10558,g={
 toy(13379,{b=1,lvl=53,q=3}),
 s(125657,13378,{b=1,f=5,loc=42,lvl=53,q=3}),
 s(125663,13384,{b=1,f=7,loc=45,lvl=53,q=3}),
 s(125662,13383,{b=1,f=6,loc=46,lvl=53,q=3}),
 s(128391,16682,{b=1,f=4,loc=47,lvl=54,q=3,rwp=40003})}}),
-e(450,{npcID=10516,g={
+e(450,{dungeonEncounterID=472,npcID=10516,g={
 s(125687,13408,{b=1,f=21,lvl=52,q=3}),
 s(125683,13404,{b=1,f=5,loc=40,lvl=52,q=3}),
 s(125684,13405,{b=1,f=7,loc=41,lvl=52,q=3}),
 s(125688,13409,{b=1,f=4,loc=43,lvl=52,q=3}),
 s(128426,16717,{f=5,loc=44,lvl=54,q=3,rwp=40003})}}),
-e(445,{npcID=10808,g={
+e(445,{dungeonEncounterID=474,npcID=10808,g={
 s(125680,13401,{b=1,f=23,lvl=56,q=3}),
 s(125679,13400,{b=1,f=7,loc=43,lvl=54,q=3}),
 s(128433,16724,{f=7,loc=44,lvl=54,q=3,rwp=40003}),
@@ -5618,7 +5618,7 @@ n(11120,{description="Found in the Hoard on the way to Cannon Master Willey.",pr
 i(18781,{lvl=50,q=3,rwp=40003}),
 i(13351,{q=1,rwp=40003}),
 r(16983,{awp=30002,description="You must be a Blacksmith in order to loot this from the Plans on the floor.",itemID=12827,learnedAt=285,q=2,requireSkill=164,rwp=20001,u=2})}}),
-e(446,{npcID=10997,g={
+e(446,{dungeonEncounterID=475,npcID=10997,g={
 r(16995,{itemID=12839,learnedAt=300,q=3,requireSkill=164}),
 s(132805,22406,{b=1,f=28,lvl=56,phase=15,q=3}),
 s(132803,22404,{b=1,f=34,lvl=56,phase=15,q=3}),
@@ -5631,7 +5631,7 @@ s(129625,18721,{b=1,f=6,loc=45,lvl=56,q=3}),
 s(125660,13381,{b=1,f=7,loc=47,lvl=56,q=3}),
 i(13382,{b=1,f=53,lvl=56,q=3}),
 i(13377,{b=1,f=37,lvl=56,q=3,rwp=40001})}}),
-e(448,{npcID=10811,g={
+e(448,{dungeonEncounterID=477,npcID=10811,g={
 i(14679,{description="Found on the wall near Archivist Galford.",q=1}),
 r(28612,{c={8},itemID=22897,lvl=60,phase=16,q=3,rank=7,rwp=40001}),
 s(125664,13385,{b=1,f=1,lvl=56,q=3}),
@@ -5639,7 +5639,7 @@ s(125665,13386,{b=1,f=3,lvl=56,q=3}),
 s(128401,16692,{f=4,loc=44,lvl=54,q=3,rwp=40003}),
 s(125666,13387,{b=1,f=6,loc=45,lvl=56,q=3}),
 s(129620,18716,{b=1,f=5,loc=47,lvl=56,q=3})}}),
-e(449,{crs={10812,10813},g={
+e(449,{crs={10812,10813},dungeonEncounterID=478,g={
 i(13250,{b=1,q=1}),
 r(18456,{c={5},itemID=14512,learnedAt=300,q=4,requireSkill=197}),
 r(17636,{itemID=13520,learnedAt=300,q=2,requireSkill=171}),
@@ -5674,7 +5674,7 @@ n(10809,{
 s(125678,13399,{b=1,f=34,lvl=54,q=3}),
 s(125676,13397,{b=1,f=3,lvl=56,q=3}),
 s(126108,13954,{b=1,f=5,loc=47,lvl=56,q=3})})}),
-e(452,{npcID=10437,g={
+e(452,{dungeonEncounterID=480,npcID=10437,g={
 i(13176,{description="Located in the Ziggurat behind the boss.",providers={{"o",176249}},q=1}),
 s(129642,18738,{b=1,f=33,lvl=56,q=3}),
 s(125778,13529,{b=1,f=8,lvl=56,q=3}),
@@ -5690,7 +5690,7 @@ n(11121,{description="Found outside of Baroness Anastari's ziggurat.",providers=
 i(18783,{lvl=50,q=3,rwp=40001}),
 i(13350,{q=1,rwp=40003}),
 r(16985,{awp=30002,description="You must be a Blacksmith in order to loot this from the Plans on the floor. This will despawn once a player interacts with it.",itemID=12830,learnedAt=290,q=1,requireSkill=164,rwp=20001,u=2})}}),
-e(451,{npcID=10436,g={
+e(451,{dungeonEncounterID=479,npcID=10436,g={
 s(125783,13534,{b=1,f=27,lvl=55,q=3}),
 s(129633,18729,{b=1,f=32,lvl=55,q=3}),
 i(18728,{b=1,f=51,lvl=55,q=3}),
@@ -5701,7 +5701,7 @@ s(125788,13539,{b=1,f=7,loc=44,lvl=55,q=2}),
 s(129634,18730,{b=1,f=4,loc=44,lvl=55,q=3}),
 s(128413,16704,{b=1,f=4,loc=47,lvl=54,q=3,rwp=40003}),
 i(13514,{b=1,description="This can be used on raid bosses and in PVP... Probably not a bad idea to keep on you.",f=55,lvl=55,q=2})}}),
-e(453,{npcID=10438,g={
+e(453,{dungeonEncounterID=481,npcID=10438,g={
 r(16988,{itemID=12833,learnedAt=300,q=3,requireSkill=164}),
 s(129641,18737,{b=1,f=21,lvl=57,q=3}),
 s(125773,13524,{b=1,f=1,lvl=57,q=3}),
@@ -5713,7 +5713,7 @@ s(128400,16691,{b=1,f=4,loc=47,lvl=54,q=3,rwp=40003}),
 s(125776,13527,{b=1,f=7,loc=47,lvl=57,q=2}),
 s(129639,18735,{b=1,f=4,loc=47,lvl=57,q=3}),
 i(13509,{b=1,f=55,lvl=55,q=2})}}),
-e(454,{description="If you enter from the Main Gate side, you can fight this boss first, otherwise he runs to the Slaughter House.",npcID=10435,g={
+e(454,{description="If you enter from the Main Gate side, you can fight this boss first, otherwise he runs to the Slaughter House.",dungeonEncounterID=482,npcID=10435,g={
 i(12382,{b=1,q=2}),
 s(129629,18725,{b=1,f=29,lvl=54,q=3}),
 s(129631,18727,{b=1,f=4,loc=40,lvl=54,q=3}),
@@ -5721,7 +5721,7 @@ s(125655,13376,{b=1,f=3,lvl=54,q=3}),
 s(129630,18726,{b=1,f=5,loc=43,lvl=54,q=3}),
 s(129626,18722,{b=1,f=7,loc=44,lvl=57,q=3}),
 i(23198,{b=1,f=54,lvl=60,phase=15,q=3,rwp=50004})}}),
-e(455,{npcID=10439,g={
+e(455,{dungeonEncounterID=483,npcID=10439,g={
 i(15880,{q=1}),
 s(125651,13372,{b=1,f=28,lvl=55,q=3}),
 s(125654,13375,{b=1,f=8,lvl=55,q=3}),
@@ -5730,7 +5730,7 @@ s(125653,13374,{b=1,f=4,loc=41,lvl=55,q=3}),
 s(128446,16737,{f=7,loc=44,lvl=54,q=3,rwp=40003}),
 i(13373,{b=1,f=52,lvl=55,q=3}),
 i(13515,{b=1,f=53,lvl=55,q=3})}}),
-e(456,{npcID=10440,rwp=40003,g={
+e(456,{dungeonEncounterID=484,npcID=10440,rwp=40003,g={
 i(13251,{q=1}),
 ach(729,{providers={{"i",13335}}}),
 mnt(17481,{b=1,itemID=13335,lvl=60,q=4}),
@@ -6021,7 +6021,7 @@ s(123983,10784,{b=1,f=6,loc=42,lvl=47,q=3}),
 s(123987,10788,{b=1,f=7,loc=45,lvl=47,q=3}),
 s(123984,10785,{b=1,f=5,loc=46,lvl=47,q=3}),
 s(123985,10786,{b=1,f=6,loc=47,lvl=47,q=3})}}),
-e(457,{cost={{"i",10818,1},{"i",10465,1}},crs={8440,8443},description="Requires the use of the Egg of Hakkar or Yeh'kinya's Scroll to summon.\n\nOnce you start the fight, the room will fill with a variety of creatures. You need to kill the 4 Wind Serpents that appear, and loot the blood off of them, and use it to douse one of the fires in each corner of the room.\n\nEvery time you douse a fire, a dragonkin will walk in and start channeling a spell on Hakkar. Do not let them complete this channel.\n\nThe boss spawns after all 4 flames are doused.",g={
+e(457,{cost={{"i",10818,1},{"i",10465,1}},crs={8440,8443},description="Requires the use of the Egg of Hakkar or Yeh'kinya's Scroll to summon.\n\nOnce you start the fight, the room will fill with a variety of creatures. You need to kill the 4 Wind Serpents that appear, and loot the blood off of them, and use it to douse one of the fires in each corner of the room.\n\nEvery time you douse a fire, a dragonkin will walk in and start channeling a spell on Hakkar. Do not let them complete this channel.\n\nThe boss spawns after all 4 flames are doused.",dungeonEncounterID=492,g={
 i(10663,{f=55,q=1}),
 s(124034,10844,{b=1,f=28,lvl=49,q=3}),
 s(124028,10838,{b=1,f=23,lvl=49,q=3}),
@@ -6048,7 +6048,7 @@ s(124924,12465,{b=1,f=3,lvl=48,q=3}),
 s(124923,12464,{b=1,f=5,loc=44,lvl=48,q=3}),
 s(124925,12466,{b=1,f=4,loc=45,lvl=48,q=3}),
 i(10795,{b=1,f=52,lvl=49,q=3})}}),
-e(463,{npcID=5709,g={
+e(463,{dungeonEncounterID=493,npcID=5709,g={
 ach(641),
 i(10454,{b=1,lvl=48,q=2,rwp=40003}),
 s(124018,10828,{b=1,f=20,lvl=50,q=3}),
@@ -6191,7 +6191,7 @@ s(122847,9403,{b=1,f=8,lvl=35,q=3}),
 i(1177,{f=55,q=1})}}),
 n(6912,{
 i(7886,{q=1})}),
-e(467,{npcID=6910,g={
+e(467,{dungeonEncounterID=547,npcID=6910,g={
 i(7741,{description="Use this item along with the Gni'kiv Medallion to create the Staff of Prehistoria required to open the door to Ironaya.\n\nYou should trade this to the person that looted the Gni'kiv Medallion.",q=1,rwp=40100}),
 s(122833,9389,{b=1,f=5,loc=41,lvl=36,q=3}),
 s(122832,9388,{b=1,f=6,loc=43,lvl=35,q=3}),
@@ -6199,26 +6199,26 @@ s(122834,9390,{b=1,f=4,loc=44,lvl=35,q=3}),
 s(122831,9387,{b=1,f=7,loc=47,lvl=40,q=3})}}),
 o(124371,{coords=2300507007390,cost={{"i",7733,1}},g={
 qo(1,{questID=2240,r=2,rwp=40003}),
-e(469,{npcID=7228,g={
+e(469,{dungeonEncounterID=549,npcID=7228,g={
 s(122852,9408,{b=1,f=28,lvl=37,q=3}),
 s(122853,9409,{b=1,f=6,loc=43,lvl=37,q=3}),
 s(122851,9407,{b=1,f=4,loc=46,lvl=35,q=3})}})}}),
 e(748,{npcID=7023,g={
 i(8053,{q=1})}}),
-e(470,{npcID=7206,g={
+e(470,{dungeonEncounterID=551,npcID=7206,g={
 s(122855,9411,{b=1,f=6,loc=41,lvl=40,q=3}),
 s(122854,9410,{b=1,f=7,loc=44,lvl=40,q=3})}}),
-e(471,{npcID=7291,g={
+e(471,{dungeonEncounterID=552,npcID=7291,g={
 s(122862,9419,{b=1,f=23,lvl=40,q=3}),
 s(122856,9412,{b=1,f=31,lvl=40,q=3}),
 s(124217,11310,{b=1,f=4,loc=41,lvl=40,q=3}),
 s(124218,11311,{b=1,f=3,lvl=40,q=3})}}),
-e(472,{npcID=4854,g={
+e(472,{dungeonEncounterID=553,npcID=4854,g={
 i(7670,{q=1}),
 s(122860,9416,{b=1,f=29,lvl=40,q=3}),
 s(122859,9415,{b=1,f=4,loc=42,lvl=40,q=3}),
 s(122858,9414,{b=1,f=5,loc=46,lvl=40,q=3})}}),
-e(473,{npcID=2748,g={
+e(473,{dungeonEncounterID=554,npcID=2748,g={
 ach(638),
 i(7672,{q=1}),
 s(122861,9418,{b=1,f=26,lvl=40,q=3}),
@@ -6273,41 +6273,41 @@ s(123706,10413,{f=5,loc=44,lvl=14,q=3})})}),
 prof(393,{
 i(6470,{description="Can drop-, as well as be skinned from all deviates within the Wailing Caverns.",q=1}),
 i(6471,{description="Can drop-, as well as be skinned from all deviates within the Wailing Caverns, although the droprate is low.",q=1})}),
-e(474,{npcID=3671,g={
+e(474,{dungeonEncounterID=585,npcID=3671,g={
 i(9739,{q=1}),
 s(120441,5404,{b=1,f=5,loc=41,lvl=18,q=3}),
 s(123705,10412,{b=1,f=5,loc=45,lvl=16,q=3}),
 i(6446,{b=1,f=113,q=3})}}),
-e(477,{npcID=3653,g={
+e(477,{dungeonEncounterID=587,npcID=3653,g={
 s(125550,13245,{b=1,f=8,lvl=15,q=3}),
 s(121255,6447,{b=1,f=8,lvl=15,q=3})}}),
-e(476,{npcID=3670,g={
+e(476,{dungeonEncounterID=588,npcID=3670,g={
 i(9740,{q=1}),
 s(121280,6472,{b=1,f=23,lvl=19,q=3}),
 s(121281,6473,{b=1,f=5,loc=42,lvl=18,q=3})}}),
-e(475,{npcID=3669,g={
+e(475,{dungeonEncounterID=586,npcID=3669,g={
 i(9738,{q=1}),
 s(121273,6465,{b=1,f=4,loc=42,lvl=17,q=3}),
 s(121268,6460,{b=1,f=6,loc=45,lvl=19,q=3}),
 s(123703,10410,{b=1,f=5,loc=46,lvl=18,q=3})}}),
-e(478,{npcID=3674,g={
+e(478,{dungeonEncounterID=589,npcID=3674,g={
 s(121256,6448,{b=1,f=20,lvl=17,q=3}),
 s(121257,6449,{b=1,f=3,lvl=17,q=3})}}),
 h(-46,{
 n(5912,{
 s(120299,5243,{b=1,f=27,lvl=15,q=3}),
 s(121433,6632,{b=1,f=3,lvl=15,q=3})})}),
-e(479,{npcID=3673,g={
+e(479,{dungeonEncounterID=590,npcID=3673,g={
 i(9741,{q=1}),
 s(121277,6469,{b=1,f=32,lvl=19,q=3}),
 s(120876,5970,{b=1,f=4,loc=44,lvl=18,q=3}),
 s(123704,10411,{b=1,f=5,loc=47,lvl=18,q=3}),
 s(121267,6459,{b=1,f=6,loc=47,lvl=18,q=3})}}),
-e(480,{npcID=5775,g={
+e(480,{dungeonEncounterID=591,npcID=5775,g={
 s(121432,6631,{b=1,f=28,lvl=20,q=3}),
 s(121431,6630,{b=1,f=8,lvl=20,q=3}),
 s(121430,6629,{b=1,f=3,lvl=18,q=3})}}),
-e(481,{npcID=3654,g={
+e(481,{dungeonEncounterID=592,npcID=3654,g={
 ach(630),
 i(10441,{b=1,lvl=15,q=1}),
 s(121269,6461,{b=1,f=4,loc=41,lvl=20,q=3}),
@@ -6368,14 +6368,14 @@ n(10082,{
 s(124929,12470,{b=1,f=5,loc=47,lvl=42,q=3})}),
 n(10081,{
 s(124930,12471,{b=1,f=1,lvl=42,q=3})})}),
-e(485,{npcID=7272,g={
+e(485,{dungeonEncounterID=596,npcID=7272,g={
 i(10660,{q=1})}}),
-e(484,{npcID=8127,g={
+e(484,{dungeonEncounterID=595,npcID=8127,g={
 s(122824,9379,{b=1,f=25,lvl=44,q=3}),
 s(123050,9639,{b=1,f=23,lvl=43,q=3}),
 i(9641,{b=1,f=51,lvl=43,q=3}),
 s(123051,9640,{b=1,f=7,loc=44,lvl=43,q=3})}}),
-e(486,{npcID=7271,g={
+e(486,{dungeonEncounterID=597,npcID=7271,g={
 s(129132,18082,{b=1,f=28,lvl=42,q=3}),
 s(129133,18083,{b=1,f=4,loc=44,lvl=42,q=3})}}),
 n(7796,{description="He's linked to Shadowpriest Sezz'ziz. Both will aggro once the 100 troll assault on the pyramid is complete.",g={
@@ -6389,7 +6389,7 @@ n(7607,{description="You must talk to this NPC in order to enter the room with t
 n(7604,{description="These adventurers initially help you clear the gauntlet leading up to the previous boss, but then they turn on you. You don't have to fight them if no one in your party needs the quest item.",qgs={7605,7606,7608},g={
 i(8548,{f=55,q=1})}}),
 n(7797,{description="He's linked to Chief Ukorz Sandscalp, and both are immune to CC. It's generally preferred to kill Ruuzlu first, however."}),
-e(489,{npcID=7267,g={
+e(489,{dungeonEncounterID=600,npcID=7267,g={
 ach(639),
 s(124079,11086,{b=1,f=25,lvl=45,q=3}),
 s(122920,9478,{b=1,f=21,lvl=45,q=3}),
@@ -6399,7 +6399,7 @@ s(122918,9476,{b=1,f=7,loc=41,lvl=45,q=3})}}),
 n(7795,{
 i(9234,{q=1}),
 i(10661,{q=1})}),
-e(483,{attunement={{"i",9240}},description="Someone in your party must have the Mallet of Zul'Farrak to summon this boss!\n\nIf you have it, simply bang the Gong of Zul'Farrak. (after first confirming with your party...)",npcID=7273,providers={{"o",141832}},g={
+e(483,{attunement={{"i",9240}},description="Someone in your party must have the Mallet of Zul'Farrak to summon this boss!\n\nIf you have it, simply bang the Gong of Zul'Farrak. (after first confirming with your party...)",dungeonEncounterID=594,npcID=7273,providers={{"o",141832}},g={
 i(8707,{q=1}),
 s(122909,9467,{b=1,f=20,lvl=42,q=3}),
 s(122911,9469,{b=1,f=6,loc=42,lvl=43,q=3})}})}})}}),
@@ -6600,7 +6600,7 @@ s(141029,30683,{b=1,f=7,loc=47,lvl=70,q=4}),
 s(141028,30682,{b=1,f=6,loc=47,lvl=70,q=4})}})}}),
 h(-19,{crs={15687,15688,15689,15690,15691,16152,16457,16524,16816,17225,17521,17533,17534,17535,17543,17546,17547,17548,17603,18168},g={
 i(29434,{b=1,lvl=70,phase=20,q=4})}}),
-e(1553,{crs={16151,16152},g={
+e(1553,{crs={16151,16152},dungeonEncounterID=652,g={
 r(30334,{b=1,itemID=23809,learnedAt=375,q=3,requireSkill=202}),
 ach(882,{providers={{"i",30480}}}),
 mnt(36702,{b=1,itemID=30480,lvl=70,q=4}),
@@ -6616,7 +6616,7 @@ s(138852,28506,{b=1,f=5,loc=44,lvl=70,q=4}),
 s(138854,28508,{b=1,f=4,loc=44,lvl=70,q=4}),
 s(138853,28507,{b=1,f=4,loc=44,lvl=70,q=4}),
 i(28510,{b=1,f=52,lvl=70,q=4})}}),
-e(1554,{npcID=15687,g={
+e(1554,{dungeonEncounterID=653,npcID=15687,g={
 r(27984,{b=1,itemID=22559,learnedAt=375,q=3,requireSkill=333}),
 s(138870,28524,{b=1,f=20,lvl=70,q=4}),
 s(138871,28525,{b=1,f=1,lvl=70,q=4}),
@@ -6630,7 +6630,7 @@ s(138915,28569,{b=1,f=7,loc=47,lvl=70,q=4}),
 s(138891,28545,{b=1,f=5,loc=47,lvl=70,q=4}),
 i(28528,{b=1,f=53,lvl=70,q=4}),
 i(28568,{b=1,f=54,lvl=70,q=4,rwp=50004})}}),
-e(1555,{npcID=16457,g={
+e(1555,{dungeonEncounterID=654,npcID=16457,g={
 s(138868,28522,{b=1,f=23,lvl=70,q=4}),
 i(28516,{b=1,f=51,lvl=70,q=4}),
 s(138857,28511,{b=1,f=4,loc=43,lvl=70,q=4}),
@@ -6643,7 +6643,7 @@ s(138864,28518,{b=1,f=7,loc=44,lvl=70,q=4}),
 s(138867,28521,{b=1,f=5,loc=44,lvl=70,q=4}),
 s(138863,28517,{b=1,f=4,loc=47,lvl=70,q=4}),
 i(28523,{b=1,f=54,lvl=70,q=4,rwp=50004})}}),
-e(1556,{description="|CFFFF0000Moroes MUST be killed before you are allowed to participate in the Opera event.|r",npcID=16812,g={
+e(1556,{description="|CFFFF0000Moroes MUST be killed before you are allowed to participate in the Opera event.|r",dungeonEncounterID=655,npcID=16812,g={
 h(-19,{crs={17521,17533,17534,17535,17543,17546,17547,17548,17603,18168},description="These items can drop from any of the Opera Hall bosses.",g={
 s(138939,28593,{b=1,f=7,loc=40,lvl=70,q=4}),
 s(138935,28589,{b=1,f=6,loc=41,lvl=70,q=4}),
@@ -6681,7 +6681,7 @@ s(138956,28610,{b=1,f=6,loc=47,lvl=70,q=4}),
 s(138954,28608,{b=1,f=7,loc=47,lvl=70,q=4}),
 i(24139,{q=1,rwp=70100}),
 i(31751,{q=1})}}),
-e(1557,{npcID=15691,g={
+e(1557,{dungeonEncounterID=656,npcID=15691,g={
 i(29757,{b=1,c={2,4,7},lvl=70,q=4}),
 i(29758,{b=1,c={1,5,11},lvl=70,q=4}),
 i(29756,{b=1,c={3,8,9},lvl=70,q=4}),
@@ -6691,7 +6691,7 @@ s(138993,28647,{b=1,f=5,loc=41,lvl=70,q=4}),
 s(138958,28612,{b=1,f=4,loc=41,lvl=70,q=4}),
 s(138967,28621,{b=1,f=7,loc=46,lvl=70,q=4}),
 i(28649,{b=1,f=52,lvl=70,q=4})}}),
-e(1560,{description="|CFFFF0000This boss is easy to miss!|r Working your way upwards through Guardian's Library, you will find the passage sloping slightly down to a room with a Disconcerting Bookshelf. This bookshelf reveals the hidden corridor to the boss.",npcID=15688,g={
+e(1560,{description="|CFFFF0000This boss is easy to miss!|r Working your way upwards through Guardian's Library, you will find the passage sloping slightly down to a room with a Disconcerting Bookshelf. This bookshelf reveals the hidden corridor to the boss.",dungeonEncounterID=657,npcID=15688,g={
 r(27982,{b=1,itemID=22561,learnedAt=375,q=3,requireSkill=333}),
 s(139004,28658,{b=1,f=28,lvl=70,q=4}),
 s(139003,28657,{b=1,f=23,lvl=70,q=4}),
@@ -6705,7 +6705,7 @@ s(139000,28654,{b=1,f=4,loc=45,lvl=70,q=4}),
 i(28661,{b=1,f=52,lvl=70,q=4}),
 i(28785,{b=1,f=53,lvl=70,q=4}),
 i(28659,{b=1,f=36,lvl=70,q=4,rwp=50004})}}),
-e(1559,{npcID=16524,g={
+e(1559,{dungeonEncounterID=658,npcID=16524,g={
 r(27981,{b=1,itemID=22560,learnedAt=375,q=3,requireSkill=333}),
 s(139019,28673,{b=1,f=27,lvl=70,q=4}),
 s(139074,28728,{b=1,f=1,lvl=70,q=4}),
@@ -6720,7 +6720,7 @@ s(139015,28669,{b=1,f=5,loc=47,lvl=70,q=4}),
 i(28675,{b=1,f=52,lvl=70,q=4}),
 i(28727,{b=1,f=53,lvl=70,q=4}),
 i(23933,{q=1,rwp=70100})}}),
-e(1561,{description="At the top of Guardian's Library does the passage split in two, a left upwards and a right downwards. The left passage takes you to Netherspite, and the right takes you to the two last bosses.",npcID=15689,g={
+e(1561,{description="At the top of Guardian's Library does the passage split in two, a left upwards and a right downwards. The left passage takes you to Netherspite, and the right takes you to the two last bosses.",dungeonEncounterID=659,npcID=15689,g={
 s(139075,28729,{b=1,f=25,lvl=70,q=4}),
 s(139080,28734,{b=1,f=1,lvl=70,q=4}),
 s(139078,28732,{b=1,f=5,loc=40,lvl=70,q=4}),
@@ -6733,7 +6733,7 @@ s(139088,28742,{b=1,f=4,loc=46,lvl=70,q=4}),
 s(139086,28740,{b=1,f=6,loc=46,lvl=70,q=4}),
 s(139087,28741,{b=1,f=5,loc=46,lvl=70,q=4}),
 i(28730,{b=1,f=52,lvl=70,q=4})}}),
-e(1562,{npcID=16816,providers={{"o",185119}},g={
+e(1562,{dungeonEncounterID=660,npcID=16816,providers={{"o",185119}},g={
 s(139095,28749,{b=1,f=25,lvl=70,q=4}),
 s(139100,28754,{b=1,f=8,lvl=70,q=4}),
 s(139102,28756,{b=1,f=4,loc=40,lvl=70,q=4}),
@@ -6746,7 +6746,7 @@ s(139093,28747,{b=1,f=7,loc=47,lvl=70,q=4}),
 s(139092,28746,{b=1,f=6,loc=47,lvl=70,q=4}),
 s(139098,28752,{b=1,f=5,loc=47,lvl=70,q=4}),
 i(28753,{b=1,f=52,lvl=70,q=4})}}),
-e(1563,{npcID=15690,g={
+e(1563,{dungeonEncounterID=661,npcID=15690,g={
 ach(690),
 i(29760,{b=1,c={2,4,7},lvl=70,q=4}),
 i(29761,{b=1,c={1,5,11},lvl=70,q=4}),
@@ -6766,7 +6766,7 @@ i(28757,{b=1,f=52,lvl=70,q=4})}})}}),
 inst(746,{coords=19490693102367,gameMapID=565,isLockoutShared=1,isRaid=1,lore="When the infamous Dragon Aspect, Deathwing, discovered the Dark Portal and Draenor, he felt sure that few of Draenor's denizens would dare challenge the black dragonflight, so he scattered clutches of his eggs throughout the world.\n\nDeathwing made a serious miscalculation when he chose to leave his eggs under meager guardianship in Blade's Edge Mountains. The guardian dragons were torn from the sky by the gronn living in Blade's Edge, and the leader of the gronn, Gruul, impaled the wyrms he fought on the stone spires of the mountains.\n\nToday Gruul the Dragonkiller is worshipped as a deity by the ogres of Blade's Edge Mountains. His powerful sons ravage both the spires of their home and the plains of Nagrand. Gruul's unparalleled strength and experience in battle would pose a serious threat if he ever chose to attack Horde or Alliance forces in Outland.",lvl=68,mapID=330,savedInstanceID=565,zoneTextAreaID=3618,g={
 h(-19,{crs={18831,19044},g={
 i(29434,{b=1,lvl=70,phase=20,q=4})}}),
-e(1564,{npcID=18831,g={
+e(1564,{dungeonEncounterID=649,npcID=18831,g={
 i(29763,{b=1,c={2,4,7},lvl=70,q=4}),
 i(29764,{b=1,c={1,5,11},lvl=70,q=4}),
 i(29762,{b=1,c={3,8,9},lvl=70,q=4}),
@@ -6776,7 +6776,7 @@ s(139147,28801,{b=1,f=6,loc=40,lvl=70,q=4}),
 s(139143,28797,{b=1,f=3,lvl=70,q=4}),
 s(139141,28795,{b=1,f=7,loc=43,lvl=70,q=4}),
 s(139145,28799,{b=1,f=4,loc=45,lvl=70,q=4})}}),
-e(1565,{npcID=19044,g={
+e(1565,{dungeonEncounterID=650,npcID=19044,g={
 ach(692),
 i(29766,{b=1,c={2,4,7},lvl=70,q=4}),
 i(29767,{b=1,c={1,5,11},lvl=70,q=4}),
@@ -6813,7 +6813,7 @@ i(31746,{b=1,f=52,q=4}),
 i(31704,{b=1,q=1}),
 ach(432,{sourceQuest=10888}),
 title(36)}})}),
-e(1566,{npcID=17257,g={
+e(1566,{dungeonEncounterID=651,npcID=17257,g={
 ach(693),
 i(32385,{b=1,lvl=70,q=4,r=2}),
 i(32386,{b=1,lvl=70,q=4,r=1}),
@@ -6878,7 +6878,7 @@ i(32897,{description="Only used to buy flasks usable for later TBC raids. Access
 i(30023,{b=1,f=54,lvl=70,q=4,rwp=50004})}),
 h(-19,{crs={17603,21212,21213,21214,21215,21216,21217},g={
 i(29434,{b=1,lvl=70,phase=20,q=4})}}),
-e(1567,{npcID=21216,g={
+e(1567,{dungeonEncounterID=623,npcID=21216,g={
 s(140395,30049,{b=1,f=1,lvl=70,q=4}),
 s(140394,30048,{b=1,f=7,loc=40,lvl=70,q=4}),
 s(140399,30053,{b=1,f=7,loc=41,lvl=70,q=4}),
@@ -6893,7 +6893,7 @@ i(30052,{b=1,f=52,lvl=70,q=4}),
 i(30664,{b=1,c={11},f=53,lvl=70,q=4}),
 i(30629,{b=1,f=53,lvl=70,q=4}),
 i(30051,{b=1,c={11},f=54,lvl=70,q=4,rwp=50004})}}),
-e(1568,{npcID=21217,g={
+e(1568,{dungeonEncounterID=624,npcID=21217,g={
 s(140404,30058,{b=1,f=23,lvl=70,q=4}),
 i(30059,{b=1,f=51,lvl=70,q=4}),
 s(140411,30065,{b=1,f=7,loc=42,lvl=70,q=4}),
@@ -6907,7 +6907,7 @@ i(30061,{b=1,f=52,lvl=70,q=4}),
 i(33054,{b=1,f=52,lvl=70,q=4}),
 i(30665,{b=1,c={5},f=53,lvl=70,q=4}),
 i(30063,{b=1,c={2},f=54,lvl=70,q=4,rwp=50004})}}),
-e(1569,{npcID=21215,g={
+e(1569,{dungeonEncounterID=625,npcID=21215,g={
 i(30239,{b=1,c={2,4,7},lvl=70,q=4}),
 i(30240,{b=1,c={1,5,11},lvl=70,q=4}),
 i(30241,{b=1,c={3,8,9},lvl=70,q=4}),
@@ -6917,7 +6917,7 @@ s(140437,30091,{b=1,f=6,loc=43,lvl=70,q=4}),
 s(140442,30096,{b=1,f=7,loc=45,lvl=70,q=4}),
 s(140438,30092,{b=1,f=5,loc=47,lvl=70,q=4}),
 i(30627,{b=1,f=53,lvl=70,q=4})}}),
-e(1570,{npcID=21214,g={
+e(1570,{dungeonEncounterID=626,npcID=21214,g={
 i(30245,{b=1,c={2,4,7},lvl=70,q=4}),
 i(30246,{b=1,c={1,5,11},lvl=70,q=4}),
 i(30247,{b=1,c={3,8,9},lvl=70,q=4}),
@@ -6927,7 +6927,7 @@ s(140447,30101,{b=1,f=5,loc=42,lvl=70,q=4}),
 s(140446,30100,{b=1,f=4,loc=47,lvl=70,q=4}),
 i(30663,{b=1,c={7},f=53,lvl=70,q=4}),
 i(30626,{b=1,f=53,lvl=70,q=4})}}),
-e(1571,{npcID=21213,g={
+e(1571,{dungeonEncounterID=627,npcID=21213,g={
 s(140428,30082,{b=1,f=25,lvl=70,q=4}),
 s(140426,30080,{b=1,f=27,lvl=70,q=4}),
 i(30008,{b=1,f=51,lvl=70,q=4}),
@@ -6941,7 +6941,7 @@ s(140427,30081,{b=1,f=7,loc=47,lvl=70,q=4}),
 i(33058,{b=1,f=52,lvl=70,q=4}),
 i(30083,{b=1,f=52,lvl=70,q=4}),
 i(30720,{b=1,c={8},f=53,lvl=70,q=4})}}),
-e(1572,{npcID=21212,g={
+e(1572,{dungeonEncounterID=628,npcID=21212,g={
 ach(694),
 i(30242,{b=1,c={2,4,7},lvl=70,q=4}),
 i(30243,{b=1,c={1,5,11},lvl=70,q=4}),
@@ -6998,7 +6998,7 @@ i(30028,{b=1,f=52,lvl=70,q=4}),
 i(30183,{b=1,q=4})}),
 h(-19,{crs={18805,19514,19516,19622},g={
 i(29434,{b=1,lvl=70,phase=20,q=4})}}),
-e(1573,{npcID=19514,g={
+e(1573,{dungeonEncounterID=730,npcID=19514,g={
 s(140295,29949,{b=1,f=31,lvl=70,q=4}),
 s(140294,29948,{b=1,f=34,lvl=70,q=4}),
 s(140270,29924,{b=1,f=21,lvl=70,q=4}),
@@ -7012,7 +7012,7 @@ i(29922,{b=1,f=52,lvl=70,q=4}),
 i(29920,{b=1,f=52,lvl=70,q=4}),
 i(30448,{b=1,c={3},f=53,lvl=70,q=4}),
 i(30447,{b=1,c={2},f=53,lvl=70,q=4})}}),
-e(1574,{npcID=19516,g={
+e(1574,{dungeonEncounterID=731,npcID=19516,g={
 i(30248,{b=1,c={2,4,7},lvl=70,q=4}),
 i(30249,{b=1,c={1,5,11},lvl=70,q=4}),
 i(30250,{b=1,c={3,8,9},lvl=70,q=4}),
@@ -7023,7 +7023,7 @@ s(140330,29984,{b=1,f=5,loc=45,lvl=70,q=4}),
 s(140331,29985,{b=1,f=6,loc=46,lvl=70,q=4}),
 i(30619,{b=1,f=53,lvl=70,q=4}),
 i(30450,{b=1,c={4},f=53,lvl=70,q=4})}}),
-e(1575,{npcID=18805,g={
+e(1575,{dungeonEncounterID=732,npcID=18805,g={
 s(140327,29981,{b=1,f=28,lvl=70,q=4}),
 s(140308,29962,{b=1,f=20,lvl=70,q=4}),
 s(140328,29982,{b=1,f=27,lvl=70,q=4}),
@@ -7037,7 +7037,7 @@ s(142613,32267,{b=1,f=7,loc=47,lvl=70,q=4}),
 s(140297,29951,{b=1,f=6,loc=47,lvl=70,q=4}),
 i(30446,{b=1,c={1},f=53,lvl=70,q=4}),
 i(30449,{b=1,c={9},f=53,lvl=70,q=4})}}),
-e(1576,{npcID=19622,g={
+e(1576,{dungeonEncounterID=733,npcID=19622,g={
 ach(696),
 ach(885,{providers={{"i",32458}}}),
 mnt(40192,{b=1,itemID=32458,lvl=70,q=4}),
@@ -7312,7 +7312,7 @@ s(142936,32590,{b=1,f=3,lvl=70,q=4}),
 s(144061,34010,{b=1,f=3,lvl=70,q=4}),
 i(32428,{q=3}),
 i(32897,{q=2})}),
-e(1577,{npcID=17767,g={
+e(1577,{dungeonEncounterID=618,npcID=17767,g={
 s(141211,30865,{b=1,f=20,lvl=70,q=4}),
 s(141218,30872,{b=1,f=1,lvl=70,q=4}),
 s(141212,30866,{b=1,f=7,loc=41,lvl=70,q=4}),
@@ -7326,7 +7326,7 @@ s(141215,30869,{b=1,f=6,loc=43,lvl=70,q=4}),
 s(141214,30868,{b=1,f=5,loc=43,lvl=70,q=4}),
 s(141219,30873,{b=1,f=6,loc=47,lvl=70,q=4}),
 i(32459,{q=1})}}),
-e(1578,{npcID=17808,g={
+e(1578,{dungeonEncounterID=619,npcID=17808,g={
 s(141227,30881,{b=1,f=25,lvl=70,q=4}),
 s(141229,30883,{b=1,f=28,lvl=70,q=4}),
 s(141220,30874,{b=1,f=25,lvl=70,q=4}),
@@ -7339,7 +7339,7 @@ s(141225,30879,{b=1,f=5,loc=45,lvl=70,q=4}),
 s(141231,30885,{b=1,f=4,loc=47,lvl=70,q=4}),
 s(141232,30886,{b=1,f=5,loc=47,lvl=70,q=4}),
 s(141226,30880,{b=1,f=6,loc=47,lvl=70,q=4})}}),
-e(1579,{npcID=17888,g={
+e(1579,{dungeonEncounterID=620,npcID=17888,g={
 s(141264,30918,{b=1,f=23,lvl=70,q=4}),
 s(141235,30889,{b=1,f=8,lvl=70,q=4}),
 s(141238,30892,{b=1,f=6,loc=41,lvl=70,q=4}),
@@ -7352,7 +7352,7 @@ s(141262,30916,{b=1,f=4,loc=46,lvl=70,q=4}),
 s(141239,30893,{b=1,f=6,loc=46,lvl=70,q=4}),
 s(141237,30891,{b=1,f=5,loc=47,lvl=70,q=4}),
 s(141240,30894,{b=1,f=4,loc=47,lvl=70,q=4})}}),
-e(1580,{npcID=17842,g={
+e(1580,{dungeonEncounterID=621,npcID=17842,g={
 i(31092,{b=1,c={2,5,9},lvl=70,q=4}),
 i(31094,{b=1,c={1,3,7},lvl=70,q=4}),
 i(31093,{b=1,c={4,8,11},lvl=70,q=4}),
@@ -7362,7 +7362,7 @@ s(141242,30896,{b=1,f=7,loc=42,lvl=70,q=4}),
 s(141243,30897,{b=1,f=7,loc=45,lvl=70,q=4}),
 s(141246,30900,{b=1,f=6,loc=46,lvl=70,q=4}),
 s(141244,30898,{b=1,f=5,loc=46,lvl=70,q=4})}}),
-e(1581,{npcID=17968,g={
+e(1581,{dungeonEncounterID=622,npcID=17968,g={
 ach(695),
 i(31097,{b=1,c={2,5,9},lvl=70,q=4}),
 i(31095,{b=1,c={1,3,7},lvl=70,q=4}),
@@ -7460,7 +7460,7 @@ i(32428,{q=3}),
 i(32897,{q=2})}),
 h(-19,{crs={22841,22871,22887,22898,22917,22947,22948,23418,23426},g={
 i(29434,{b=1,lvl=70,phase=20,q=4})}}),
-e(1582,{npcID=22887,g={
+e(1582,{dungeonEncounterID=601,npcID=22887,g={
 s(142594,32248,{b=1,f=29,lvl=70,q=4}),
 s(142582,32236,{b=1,f=21,lvl=70,q=4}),
 s(142583,32237,{b=1,f=20,lvl=70,q=4}),
@@ -7475,7 +7475,7 @@ s(142585,32239,{b=1,f=4,loc=47,lvl=70,q=4}),
 s(142591,32245,{b=1,f=7,loc=47,lvl=70,q=4}),
 i(32238,{b=1,f=52,lvl=70,q=4}),
 i(32247,{b=1,f=52,lvl=70,q=4})}}),
-e(1583,{npcID=22898,g={
+e(1583,{dungeonEncounterID=602,npcID=22898,g={
 s(142608,32262,{b=1,f=23,lvl=70,q=4}),
 s(142600,32254,{b=1,f=21,lvl=70,q=4}),
 s(142599,32253,{b=1,f=33,lvl=70,q=4}),
@@ -7489,7 +7489,7 @@ s(142604,32258,{b=1,f=6,loc=45,lvl=70,q=4}),
 s(142602,32256,{b=1,f=4,loc=45,lvl=70,q=4}),
 i(32261,{b=1,f=52,lvl=70,q=4}),
 i(32257,{b=1,f=54,lvl=70,q=4,rwp=50004})}}),
-e(1584,{npcID=22841,g={
+e(1584,{dungeonEncounterID=603,npcID=22841,g={
 s(142707,32361,{b=1,f=1,lvl=70,q=4}),
 s(142619,32273,{b=1,f=4,loc=41,lvl=70,q=4}),
 s(142610,32264,{b=1,f=6,loc=41,lvl=70,q=4}),
@@ -7504,7 +7504,7 @@ s(142617,32271,{b=1,f=5,loc=46,lvl=70,q=4}),
 s(142609,32263,{b=1,f=7,loc=46,lvl=70,q=4}),
 s(142614,32268,{b=1,f=7,loc=47,lvl=70,q=4}),
 i(32266,{b=1,f=52,lvl=70,q=4})}}),
-e(1585,{npcID=22871,g={
+e(1585,{dungeonEncounterID=604,npcID=22871,g={
 s(142694,32348,{b=1,f=22,lvl=70,q=4}),
 s(142671,32325,{b=1,f=31,lvl=70,q=4}),
 i(32326,{b=1,f=36,lvl=70,q=4,rwp=50004}),
@@ -7517,7 +7517,7 @@ s(142626,32280,{b=1,f=7,loc=44,lvl=70,q=4}),
 s(142858,32512,{b=1,f=7,loc=45,lvl=70,q=4}),
 s(142856,32510,{b=1,f=6,loc=47,lvl=70,q=4}),
 i(32330,{b=1,f=54,lvl=70,q=4,rwp=50004})}}),
-e(1586,{npcID=22948,g={
+e(1586,{dungeonEncounterID=605,npcID=22948,g={
 s(142690,32344,{b=1,f=28,lvl=70,q=4}),
 s(142615,32269,{b=1,f=20,lvl=70,q=4}),
 s(142689,32343,{b=1,f=27,lvl=70,q=4}),
@@ -7531,7 +7531,7 @@ s(142679,32333,{b=1,f=7,loc=45,lvl=70,q=4}),
 s(142687,32341,{b=1,f=7,loc=46,lvl=70,q=4}),
 i(32335,{b=1,f=52,lvl=70,q=4}),
 i(32501,{b=1,f=53,lvl=70,q=4})}}),
-e(1587,{npcID=23418,g={
+e(1587,{dungeonEncounterID=606,npcID=23418,g={
 s(142678,32332,{b=1,f=24,lvl=70,q=4}),
 s(142709,32363,{b=1,f=27,lvl=70,q=4}),
 s(142696,32350,{b=1,f=1,lvl=70,q=4}),
@@ -7545,7 +7545,7 @@ s(142693,32347,{b=1,f=5,loc=44,lvl=70,q=4}),
 s(142692,32346,{b=1,f=6,loc=45,lvl=70,q=4}),
 s(142691,32345,{b=1,f=7,loc=47,lvl=70,q=4}),
 s(142698,32352,{b=1,f=5,loc=47,lvl=70,q=4})}}),
-e(1588,{npcID=22947,g={
+e(1588,{dungeonEncounterID=607,npcID=22947,g={
 i(31101,{b=1,c={2,5,9},lvl=70,q=4}),
 i(31103,{b=1,c={1,3,7},lvl=70,q=4}),
 i(31102,{b=1,c={4,8,11},lvl=70,q=4}),
@@ -7555,7 +7555,7 @@ s(142711,32365,{b=1,f=7,loc=42,lvl=70,q=4}),
 s(142713,32367,{b=1,f=4,loc=46,lvl=70,q=4}),
 s(142712,32366,{b=1,f=5,loc=47,lvl=70,q=4}),
 i(32368,{b=1,f=54,lvl=70,q=4,rwp=50004})}}),
-e(1589,{crs={22949,22950,22951,22952,23426},g={
+e(1589,{crs={22949,22950,22951,22952,23426},dungeonEncounterID=608,g={
 i(31098,{b=1,c={2,5,9},lvl=70,q=4}),
 i(31100,{b=1,c={1,3,7},lvl=70,q=4}),
 i(31099,{b=1,c={4,8,11},lvl=70,q=4}),
@@ -7565,7 +7565,7 @@ s(142864,32518,{b=1,f=5,loc=41,lvl=70,q=4}),
 s(142677,32331,{b=1,f=3,lvl=70,q=4}),
 s(142865,32519,{b=1,f=4,loc=45,lvl=70,q=4}),
 i(32505,{b=1,f=53,lvl=70,q=4})}}),
-e(1590,{npcID=22917,g={
+e(1590,{dungeonEncounterID=609,npcID=22917,g={
 ach(697),
 ach(426,{c={1,4},description="Once you have both, simply equip them for this achievement.",phase=1902,providers={{"i",32837},{"i",32838}}}),
 s(143181,32837,{b=1,c={1,4},f=25,lvl=70,phase=1902,q=5}),
@@ -7645,7 +7645,7 @@ mnt(43688,{b=1,itemID=33809,lvl=70,q=4,rwp=30002})}})}}),
 h(-58,{
 n(23559,{coords=19420710006720,g={
 s(143436,33105,{b=1,description="To obtain this, talk to Budd Nedreck after completing 'Promises, Promises...', click the dialog \"You gave the crew disguises?\", and look in your inventory.\n\n|Cffff0000WARNING: If you complete 'X Marks... Your Doom!' this option is NOT available to you!|r",f=2,loc=40,q=1,rwp=40001,sourceQuest=11132})}})}),
-e(186,{npcID=23574,g={
+e(186,{dungeonEncounterID=1189,npcID=23574,g={
 s(143521,33214,{b=1,f=25,lvl=70,q=4}),
 s(143582,33283,{b=1,f=23,lvl=70,q=4}),
 s(143584,33286,{b=1,f=6,loc=40,lvl=70,q=4}),
@@ -7653,7 +7653,7 @@ i(33281,{b=1,f=51,lvl=70,q=4}),
 s(143522,33215,{b=1,f=7,loc=42,lvl=70,q=4}),
 s(143523,33216,{b=1,f=7,loc=42,lvl=70,q=4}),
 i(33293,{b=1,f=52,lvl=70,q=4})}}),
-e(187,{npcID=23576,g={
+e(187,{dungeonEncounterID=1190,npcID=23576,g={
 s(143733,33640,{b=1,f=34,lvl=70,q=4}),
 s(143609,33327,{b=1,f=7,loc=40,lvl=70,q=4}),
 s(143516,33206,{b=1,f=6,loc=41,lvl=70,q=4}),
@@ -7662,7 +7662,7 @@ s(143583,33285,{b=1,f=4,loc=43,lvl=70,q=4}),
 s(143520,33211,{b=1,f=5,loc=45,lvl=70,q=4}),
 s(143501,33191,{b=1,f=7,loc=47,lvl=70,q=4}),
 i(33013,{coords=3330316008770,q=1})}}),
-e(188,{npcID=23578,g={
+e(188,{dungeonEncounterID=1191,npcID=23578,g={
 s(143617,33354,{b=1,f=20,lvl=70,q=4}),
 s(143608,33326,{b=1,f=8,lvl=70,q=4}),
 s(143613,33332,{b=1,f=8,lvl=70,q=4}),
@@ -7670,7 +7670,7 @@ s(143618,33356,{b=1,f=5,loc=40,lvl=70,q=4}),
 s(143610,33328,{b=1,f=6,loc=42,lvl=70,q=4}),
 s(143611,33329,{b=1,f=5,loc=42,lvl=70,q=4}),
 s(143619,33357,{b=1,f=4,loc=47,lvl=70,q=4})}}),
-e(189,{npcID=23577,g={
+e(189,{dungeonEncounterID=1192,npcID=23577,g={
 i(33297,{b=1,f=51,lvl=70,q=4}),
 s(143594,33300,{b=1,f=5,loc=41,lvl=70,q=4}),
 s(143593,33299,{b=1,f=7,loc=41,lvl=70,q=4}),
@@ -7678,7 +7678,7 @@ s(143604,33317,{b=1,f=4,loc=42,lvl=70,q=4}),
 s(143605,33322,{b=1,f=5,loc=42,lvl=70,q=4}),
 s(143688,33533,{b=1,f=6,loc=46,lvl=70,q=4}),
 s(143596,33303,{b=1,f=7,loc=47,lvl=70,q=4})}}),
-e(190,{npcID=24239,g={
+e(190,{dungeonEncounterID=1193,npcID=24239,g={
 s(143622,33389,{b=1,f=20,lvl=70,q=4}),
 s(143621,33388,{b=1,f=25,lvl=70,q=4}),
 s(143592,33298,{b=1,f=20,lvl=70,q=4}),
@@ -7693,7 +7693,7 @@ s(143626,33446,{b=1,f=7,loc=45,lvl=70,q=4}),
 i(33829,{b=1,f=53,lvl=70,q=4}),
 i(34029,{b=1,f=53,lvl=70,q=4}),
 i(33828,{b=1,f=53,lvl=70,q=4})}}),
-e(191,{hideText=1,npcID=23863,g={
+e(191,{dungeonEncounterID=1194,hideText=1,npcID=23863,g={
 ach(691),
 i(33102,{b=1,lvl=70,q=4}),
 s(143638,33474,{b=1,f=32,lvl=70,q=4}),
@@ -7760,7 +7760,7 @@ i(32230,{q=4}),
 i(32249,{q=4})}),
 h(-19,{
 i(34664,{crs={24850,24882,24892,25038,25165,25166,25315,25741,25840},q=3})}),
-e(1591,{crs={24850,24892},g={
+e(1591,{crs={24850,24892},dungeonEncounterID=724,g={
 i(34848,{b=1,c={2,5,9},lvl=70,q=4}),
 i(34851,{b=1,c={1,3,7},lvl=70,q=4}),
 i(34852,{b=1,c={4,8,11},lvl=70,q=4}),
@@ -7771,7 +7771,7 @@ s(144139,34167,{b=1,f=7,loc=46,lvl=70,q=4}),
 s(144142,34170,{b=1,f=4,loc=46,lvl=70,q=4}),
 s(144140,34168,{b=1,f=6,loc=46,lvl=70,q=4}),
 i(34166,{b=1,f=52,lvl=70,q=4})}}),
-e(1592,{npcID=24882,g={
+e(1592,{dungeonEncounterID=725,npcID=24882,g={
 i(34853,{b=1,c={2,5,9},lvl=70,q=4}),
 i(34854,{b=1,c={1,3,7},lvl=70,q=4}),
 i(34855,{b=1,c={4,8,11},lvl=70,q=4}),
@@ -7781,7 +7781,7 @@ i(34177,{b=1,f=51,lvl=70,q=4}),
 i(34178,{b=1,f=51,lvl=70,q=4}),
 s(144152,34180,{b=1,f=7,loc=46,lvl=70,q=4}),
 s(144153,34181,{b=1,f=4,loc=46,lvl=70,q=4})}}),
-e(1593,{npcID=25038,g={
+e(1593,{dungeonEncounterID=726,npcID=25038,g={
 i(34856,{b=1,c={2,5,9},lvl=70,q=4}),
 i(34857,{b=1,c={1,3,7},lvl=70,q=4}),
 i(34858,{b=1,c={4,8,11},lvl=70,q=4}),
@@ -7791,7 +7791,7 @@ i(34184,{b=1,f=51,lvl=70,q=4}),
 s(144309,34352,{b=1,f=7,loc=44,lvl=70,q=4}),
 s(144158,34186,{b=1,f=6,loc=46,lvl=70,q=4}),
 s(144159,34188,{b=1,f=5,loc=46,lvl=70,q=4})}}),
-e(1594,{crs={25165,25166},g={
+e(1594,{crs={25165,25166},dungeonEncounterID=727,g={
 i(34853,{b=1,c={2,5,9},lvl=70,q=4}),
 i(34854,{b=1,c={1,3,7},lvl=70,q=4}),
 i(34855,{b=1,c={4,8,11},lvl=70,q=4}),
@@ -7822,7 +7822,7 @@ s(144164,34193,{b=1,f=7,loc=41,lvl=70,q=4}),
 s(144161,34190,{b=1,f=3,lvl=70,q=4}),
 s(144176,34205,{b=1,f=3,lvl=70,q=4}),
 i(34189,{b=1,f=52,lvl=70,q=4})}}),
-e(1595,{crs={25741,25840},g={
+e(1595,{crs={25741,25840},dungeonEncounterID=728,g={
 s(144185,34214,{b=1,f=25,lvl=70,q=4}),
 s(144194,34231,{b=1,f=8,lvl=70,q=4}),
 s(144195,34232,{b=1,f=4,loc=42,lvl=70,q=4}),
@@ -7844,7 +7844,7 @@ i(34427,{b=1,f=53,lvl=70,q=4}),
 i(34430,{b=1,f=53,lvl=70,q=4}),
 i(34429,{b=1,f=53,lvl=70,q=4}),
 i(34428,{b=1,f=53,lvl=70,q=4})}}),
-e(1596,{npcID=25315,g={
+e(1596,{dungeonEncounterID=729,npcID=25315,g={
 ach(698),
 ach(725,{c={1,3,4},lore="You must equip the bow to earn this achievement.",providers={{"i",34334}}}),
 s(144291,34334,{b=1,f=32,lvl=70,q=5}),
@@ -7888,13 +7888,13 @@ h(-63,{
 r(27951,{b=1,cr=18521,itemID=22544,learnedAt=340,q=2,requireSkill=333}),
 r(29619,{b=1,cr=18497,itemID=23605,learnedAt=360,q=3,requireSkill=164})})}}),
 d(1,{
-e(523,{npcID=18371,g={
+e(523,{dungeonEncounterID=1890,npcID=18371,g={
 s(137757,27410,{b=1,f=4,loc=40,lvl=65,q=3}),
 s(137755,27408,{b=1,f=7,loc=40,lvl=65,q=3}),
 i(26055,{b=1,f=53,lvl=65,q=3}),
 s(137756,27409,{b=1,f=5,loc=40,lvl=65,q=3}),
 s(136311,25964,{b=1,f=25,lvl=65,q=3})}}),
-e(524,{npcID=18373,g={
+e(524,{dungeonEncounterID=1889,npcID=18373,g={
 ach(666),
 s(137762,27415,{b=1,f=5,loc=40,lvl=65,q=3}),
 i(27416,{b=1,f=53,lvl=65,q=3}),
@@ -7908,14 +7908,14 @@ i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30587,{b=1,q=4}),
 i(30588,{b=1,q=4}),
 i(30586,{b=1,q=4})}}),
-e(523,{npcID=18371,g={
+e(523,{dungeonEncounterID=1890,npcID=18371,g={
 s(138212,27865,{b=1,f=6,loc=43,lvl=70,q=3}),
 s(138193,27846,{b=1,f=34,lvl=70,q=3}),
 s(138194,27847,{b=1,f=7,loc=41,lvl=70,q=3}),
 s(137840,27493,{b=1,f=4,loc=44,lvl=70,q=3}),
 s(138192,27845,{b=1,f=6,loc=47,lvl=70,q=3}),
 s(138213,27866,{b=1,f=4,loc=40,lvl=70,q=3})}}),
-e(524,{npcID=18373,g={
+e(524,{dungeonEncounterID=1889,npcID=18373,g={
 ach(672),
 s(138214,27867,{b=1,f=5,loc=47,lvl=70,q=3}),
 s(138217,27870,{b=1,f=7,loc=46,lvl=70,q=3}),
@@ -7956,20 +7956,20 @@ s(136068,25715,{b=1,f=7,loc=41,q=3}),
 s(136071,25718,{b=1,f=4,loc=41,q=3}),
 s(136070,25717,{b=1,f=5,loc=47,q=3})}})}),
 d(102,{difficulties={1,2},g={
-e(527,{npcID=17306,g={
+e(527,{dungeonEncounterID=1893,npcID=17306,g={
 i(23881,{q=1})}}),
-e(528,{npcID=17308,g={
+e(528,{dungeonEncounterID=1891,npcID=17308,g={
 i(23886,{q=1})}}),
 n(17536,{
 i(23901,{q=1})})}}),
 d(1,{
-e(527,{npcID=17306,g={
+e(527,{dungeonEncounterID=1893,npcID=17306,g={
 s(134401,24023,{b=1,f=5,loc=43,lvl=60,q=3}),
 s(134399,24021,{b=1,f=7,loc=42,lvl=60,q=3}),
 s(134402,24024,{b=1,f=4,loc=41,lvl=60,q=3}),
 s(134400,24022,{b=1,f=6,loc=46,lvl=60,q=3}),
 s(134398,24020,{b=1,f=25,lvl=60,q=3})}}),
-e(528,{npcID=17308,g={
+e(528,{dungeonEncounterID=1891,npcID=17308,g={
 ach(647),
 s(134468,24090,{b=1,f=6,loc=44,lvl=60,q=3}),
 s(134447,24069,{b=1,f=28,lvl=60,q=3}),
@@ -7977,7 +7977,7 @@ i(24073,{b=1,f=51,lvl=60,q=3}),
 s(134472,24094,{b=1,f=24,lvl=60,q=3}),
 i(24096,{b=1,f=51,lvl=60,q=3}),
 s(134469,24091,{b=1,f=7,loc=45,lvl=60,q=3})}}),
-e(529,{npcID=17307,g={
+e(529,{dungeonEncounterID=1892,npcID=17307,g={
 i(23890,{b=1,lvl=59,q=1,r=2}),
 i(23892,{b=1,lvl=59,q=1,r=1})}}),
 o(185168,{crs={17307,17536},description="Available after defeating both Vazruden the Herald and Nazan.",g={
@@ -8000,13 +8000,13 @@ i(30593,{b=1,q=4}),
 i(30594,{b=1,q=4}),
 i(30592,{b=1,q=4})}}),
 ach(667),
-e(527,{npcID=17306,g={
+e(527,{dungeonEncounterID=1893,npcID=17306,g={
 s(137796,27449,{b=1,f=8,lvl=70,q=3}),
 s(137798,27451,{b=1,f=4,loc=47,lvl=70,q=3}),
 s(137794,27447,{b=1,f=7,loc=43,lvl=70,q=3}),
 s(137795,27448,{b=1,f=3,lvl=70,q=3}),
 s(137797,27450,{b=1,f=6,loc=47,lvl=70,q=3})}}),
-e(528,{npcID=17308,g={
+e(528,{dungeonEncounterID=1891,npcID=17308,g={
 i(27895,{b=1,f=52,lvl=68,q=3}),
 s(137809,27462,{b=1,f=4,loc=43,lvl=70,q=3}),
 s(138253,27906,{b=1,f=7,loc=42,lvl=70,q=3}),
@@ -8021,7 +8021,7 @@ s(137814,27467,{b=1,f=5,loc=47,lvl=70,q=3}),
 s(137810,27463,{b=1,f=20,lvl=70,q=3}),
 s(137823,27476,{b=1,f=23,lvl=70,q=3}),
 crit(3705,{achID=667})}}),
-e(529,{npcID=17307,g={
+e(529,{dungeonEncounterID=1892,npcID=17307,g={
 crit(3816,{achID=667})}}),
 n(17536,{
 i(33833,{q=1})}),
@@ -8052,11 +8052,11 @@ qo(1,{providers={{"o",189292}}})}})}),
 d(102,{difficulties={1,2},g={
 h(-63,{
 i(35516,{b=1,f=113,q=3})}),
-e(531,{npcID=24744,g={
+e(531,{dungeonEncounterID=1898,npcID=24744,g={
 i(73084)}}),
-e(532,{npcID=24560,g={
+e(532,{dungeonEncounterID=1895,npcID=24560,g={
 r(47051,{b=1,itemID=35756,learnedAt=375,q=3,requireSkill=333})}}),
-e(533,{npcID=24664,g={
+e(533,{dungeonEncounterID=1894,npcID=24664,g={
 flt(200,{
 r(31089,{b=1,itemID=35306,learnedAt=350,q=3,requireSkill=755,rwp=40003}),
 r(31098,{b=1,itemID=35307,learnedAt=350,q=3,requireSkill=755}),
@@ -8078,28 +8078,28 @@ r(30551,{b=1,itemID=35310,learnedAt=330,q=3,requireSkill=202}),
 r(30552,{b=1,itemID=35311,learnedAt=345,q=3,requireSkill=202})}),
 i(34157,{q=1})}})}}),
 d(1,{
-e(530,{npcID=24723,g={
+e(530,{dungeonEncounterID=1897,npcID=24723,g={
 s(144602,34697,{b=1,f=4,loc=43,lvl=70,q=3}),
 s(144603,34698,{b=1,f=6,loc=43,lvl=70,q=3}),
 s(144607,34702,{b=1,f=3,lvl=70,q=3}),
 s(144605,34700,{b=1,f=7,loc=44,lvl=70,q=3}),
 s(144606,34701,{b=1,f=5,loc=46,lvl=70,q=3}),
 s(144604,34699,{b=1,f=21,lvl=70,q=3})}}),
-e(531,{npcID=24744,g={
+e(531,{dungeonEncounterID=1898,npcID=24744,g={
 i(34704,{b=1,f=52,lvl=70,q=3}),
 i(34706,{b=1,f=52,lvl=70,q=3}),
 s(144612,34707,{b=1,f=5,loc=47,lvl=70,q=3}),
 s(144610,34705,{b=1,f=4,loc=43,lvl=70,q=3}),
 s(144613,34708,{b=1,f=3,lvl=70,q=3}),
 s(144608,34703,{b=1,f=25,lvl=70,q=3})}}),
-e(532,{npcID=24560,g={
+e(532,{dungeonEncounterID=1895,npcID=24560,g={
 s(144619,34790,{b=1,f=23,lvl=70,q=3}),
 s(144618,34789,{b=1,f=7,loc=43,lvl=70,q=3}),
 s(144621,34792,{b=1,f=3,lvl=70,q=3}),
 s(144617,34788,{b=1,f=4,loc=41,lvl=70,q=3}),
 s(144620,34791,{b=1,f=6,loc=44,lvl=70,q=3}),
 i(34783,{b=1,f=36,lvl=70,q=3,rwp=50004})}}),
-e(533,{npcID=24664,g={
+e(533,{dungeonEncounterID=1894,npcID=24664,g={
 ach(661),
 p(175,{b=1,itemID=35504,petTypeID=7,q=3,spellID=46599}),
 s(144623,34794,{b=1,f=22,lvl=70,q=3}),
@@ -8117,22 +8117,22 @@ s(144629,34807,{b=1,f=7,loc=47,lvl=70,q=4})}})}),
 d(2,{attunement={{"q",11492}},description="You must completed the 'Hard to Kill' quest chain on Normal Mode before Heroic Mode becomes available.",lvl=70,g={
 h(-19,{
 toy(35275,{b=1,crs={24560,24664,24723,24744},lvl=70,q=3})}),
-e(530,{npcID=24723,g={
+e(530,{dungeonEncounterID=1897,npcID=24723,g={
 i(34603,{b=1,f=36,lvl=70,q=4,rwp=50004}),
 s(144552,34602,{b=1,f=5,loc=43,lvl=70,q=4}),
 s(144554,34604,{b=1,f=20,lvl=70,q=4}),
 s(144551,34601,{b=1,f=7,loc=41,lvl=70,q=4})}}),
-e(531,{npcID=24744,g={
+e(531,{dungeonEncounterID=1898,npcID=24744,g={
 s(144555,34605,{b=1,f=7,loc=42,lvl=70,q=4}),
 s(144556,34606,{b=1,f=20,lvl=70,q=4}),
 s(144557,34607,{b=1,f=4,loc=41,lvl=70,q=4}),
 s(144558,34608,{b=1,f=28,lvl=70,q=4})}}),
-e(532,{npcID=24560,g={
+e(532,{dungeonEncounterID=1895,npcID=24560,g={
 i(34473,{b=1,f=53,lvl=70,q=4}),
 i(34472,{b=1,f=53,lvl=70,q=4}),
 i(34470,{b=1,f=53,lvl=70,q=4}),
 i(34471,{b=1,f=53,lvl=70,q=4})}}),
-e(533,{npcID=24664,g={
+e(533,{dungeonEncounterID=1894,npcID=24664,g={
 i(34160,{q=1}),
 ach(682),
 ach(884,{providers={{"i",35513}}}),
@@ -8177,27 +8177,27 @@ h(-63,{
 i(29460,{q=2}),
 r(27950,{b=1,cr=18317,itemID=22543,learnedAt=320,q=2,requireSkill=333}),
 r(29648,{b=1,cr=18314,itemID=23615,learnedAt=370,q=3,requireSkill=164})}),
-e(534,{npcID=18341}),
-e(535,{npcID=18343}),
-e(537,{npcID=18344,g={
+e(534,{dungeonEncounterID=1900,npcID=18341}),
+e(535,{dungeonEncounterID=1901,npcID=18343}),
+e(537,{dungeonEncounterID=1899,npcID=18344,g={
 i(28490,{q=1}),
 r(28572,{b=1,itemID=22921,learnedAt=360,q=2,requireSkill=171})}})}}),
 d(1,{
-e(534,{npcID=18341,g={
+e(534,{dungeonEncounterID=1900,npcID=18341,g={
 s(136288,25941,{b=1,f=6,loc=47,lvl=64,q=3}),
 s(136290,25943,{b=1,f=34,lvl=64,q=3}),
 s(136289,25942,{b=1,f=7,loc=44,lvl=64,q=3}),
 i(25940,{b=1,f=54,lvl=64,q=3,rwp=50004}),
 s(138512,28166,{b=1,f=8,lvl=64,q=3}),
 s(136286,25939,{b=1,f=27,lvl=64,q=3})}}),
-e(535,{npcID=18343,g={
+e(535,{dungeonEncounterID=1901,npcID=18343,g={
 s(136292,25945,{b=1,f=3,lvl=64,q=3}),
 s(136294,25947,{b=1,f=6,loc=41,lvl=64,q=3}),
 s(136293,25946,{b=1,f=5,loc=47,lvl=64,q=3}),
 s(136299,25952,{b=1,f=25,lvl=64,q=3}),
 s(136291,25944,{b=1,f=26,lvl=64,q=3}),
 s(136297,25950,{b=1,f=28,lvl=64,q=3})}}),
-e(537,{npcID=18344,g={
+e(537,{dungeonEncounterID=1899,npcID=18344,g={
 ach(651),
 s(136304,25957,{b=1,f=4,loc=47,lvl=64,q=3}),
 s(136300,25953,{b=1,f=32,lvl=64,q=3}),
@@ -8211,21 +8211,21 @@ i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30584,{b=1,q=4}),
 i(30585,{b=1,q=4}),
 i(30583,{b=1,q=4})}}),
-e(534,{npcID=18341,g={
+e(534,{dungeonEncounterID=1900,npcID=18341,g={
 s(138160,27813,{b=1,f=7,loc=47,lvl=70,q=3}),
 s(138163,27816,{b=1,f=4,loc=41,lvl=70,q=3}),
 s(138164,27817,{b=1,f=32,lvl=70,q=3}),
 s(138165,27818,{b=1,f=5,loc=42,lvl=70,q=3}),
 i(27815,{b=1,f=54,lvl=70,q=3,rwp=50004}),
 s(138161,27814,{b=1,f=20,lvl=70,q=3})}}),
-e(535,{npcID=18343,g={
+e(535,{dungeonEncounterID=1901,npcID=18343,g={
 i(27822,{b=1,f=52,lvl=70,q=3}),
 s(138168,27821,{b=1,f=4,loc=47,lvl=70,q=3}),
 s(138173,27826,{b=1,f=6,loc=41,lvl=70,q=3}),
 s(138172,27825,{b=1,f=5,loc=44,lvl=70,q=3}),
 s(138171,27824,{b=1,f=4,loc=42,lvl=70,q=3}),
 s(138170,27823,{b=1,f=6,loc=42,lvl=70,q=3})}}),
-e(536,{cost={{"i",32079,1}},description="Requires one of two keys unlocked via a quest chain in Blades Edge to open.\n\nOnly one member of your group needs the key.",npcID=22927,providers={{"i",32092},{"o",185522}},g={
+e(536,{cost={{"i",32079,1}},description="Requires one of two keys unlocked via a quest chain in Blades Edge to open.\n\nOnly one member of your group needs the key.",dungeonEncounterID=250,npcID=22927,providers={{"i",32092},{"o",185522}},g={
 i(31923,{b=1,f=52,lvl=70,q=4}),
 s(141916,31570,{f=6,loc=42,lvl=70,q=3}),
 i(31919,{b=1,f=52,lvl=70,q=4}),
@@ -8236,7 +8236,7 @@ s(141900,31554,{f=4,loc=42,lvl=70,q=3}),
 s(141924,31578,{f=7,loc=42,lvl=70,q=3}),
 i(31921,{b=1,f=52,lvl=70,q=4}),
 i(31924,{b=1,f=52,lvl=70,q=4})}}),
-e(537,{npcID=18344,g={
+e(537,{dungeonEncounterID=1899,npcID=18344,g={
 ach(671),
 s(138176,27829,{b=1,f=22,lvl=70,q=3}),
 s(139586,29240,{b=1,f=4,loc=43,lvl=70,q=4}),
@@ -8301,24 +8301,24 @@ i(30610,{f=55,lvl=55,q=1}),
 i(30458,{f=55,lvl=55,q=1})}),
 n(28132,{awp=20403,description="This is a neutral Elite Creature that wanders the road.",g={
 i(38329,{q=1})}}),
-e(539,{npcID=17862,g={
+e(539,{dungeonEncounterID=1907,npcID=17862,g={
 r(28579,{b=1,itemID=22927,learnedAt=365,q=2,requireSkill=171})}}),
-e(540,{npcID=18096,g={
+e(540,{dungeonEncounterID=1906,npcID=18096,g={
 r(31078,{b=1,itemID=24173,learnedAt=370,q=4,requireSkill=755})}})}}),
 d(1,{
-e(538,{npcID=17848,g={
+e(538,{dungeonEncounterID=1905,npcID=17848,g={
 s(137770,27423,{b=1,f=3,lvl=66,q=3}),
 i(27436,{b=1,f=52,lvl=66,q=3}),
 s(137764,27417,{b=1,f=5,loc=41,lvl=66,q=3}),
 s(137765,27418,{b=1,f=4,loc=46,lvl=66,q=3}),
 s(137767,27420,{b=1,f=7,loc=47,lvl=66,q=3})}}),
-e(539,{npcID=17862,g={
+e(539,{dungeonEncounterID=1907,npcID=17862,g={
 s(137771,27424,{b=1,f=21,lvl=66,q=3}),
 s(137774,27427,{b=1,f=7,loc=42,lvl=66,q=3}),
 s(137773,27426,{b=1,f=23,lvl=66,q=3}),
 s(137777,27430,{b=1,f=6,loc=46,lvl=66,q=3}),
 s(137775,27428,{b=1,f=6,loc=44,lvl=66,q=3})}}),
-e(540,{npcID=18096,g={
+e(540,{dungeonEncounterID=1906,npcID=18096,g={
 ach(652),
 i(27432,{b=1,f=52,lvl=66,q=3}),
 i(27440,{b=1,f=51,lvl=66,q=3}),
@@ -8333,21 +8333,21 @@ i(30591,{b=1,q=4}),
 i(30590,{b=1,q=4})}}),
 n(28132,{awp=20403,description="This is a neutral Elite Creature that wanders the road.",g={
 toy(38506,{b=1,loc=40,q=3,rwp=70003,sourceID=145487})}}),
-e(538,{npcID=17848,g={
+e(538,{dungeonEncounterID=1905,npcID=17848,g={
 s(138558,28212,{b=1,f=4,loc=46,lvl=70,q=3}),
 s(138556,28210,{b=1,f=23,lvl=70,q=3}),
 s(138560,28214,{b=1,f=5,loc=44,lvl=70,q=3}),
 i(28211,{b=1,f=52,lvl=70,q=3}),
 s(138559,28213,{b=1,f=1,lvl=70,q=3}),
 s(138561,28215,{b=1,f=6,loc=40,lvl=70,q=3})}}),
-e(539,{npcID=17862,g={
+e(539,{dungeonEncounterID=1907,npcID=17862,g={
 s(138567,28221,{b=1,f=7,loc=47,lvl=70,q=3}),
 s(138562,28216,{b=1,f=23,lvl=70,q=3}),
 s(138565,28219,{b=1,f=6,loc=46,lvl=70,q=3}),
 s(138566,28220,{b=1,f=5,loc=40,lvl=70,q=3}),
 s(138564,28218,{b=1,f=4,loc=46,lvl=70,q=3}),
 i(28217,{b=1,f=51,lvl=70,q=3})}}),
-e(540,{npcID=18096,g={
+e(540,{dungeonEncounterID=1906,npcID=18096,g={
 ach(673),
 i(28223,{b=1,f=53,lvl=70,q=3}),
 s(139596,29250,{b=1,f=4,loc=45,lvl=70,q=4}),
@@ -8399,7 +8399,7 @@ h(-19,{crs={18472,18473,23035},g={
 i(28558,{b=1,description="Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses in the Mana-Tombs and Auchenai Crypts drop one shard each; bosses in the Sethekk Halls and Shadow Labyrinth drop two each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",q=1,rwp=80001})}}),
 h(-63,{
 r(32488,{b=1,cr=18322,itemID=25731,learnedAt=350,q=3,requireSkill=165})}),
-e(541,{npcID=18472,g={
+e(541,{dungeonEncounterID=1903,npcID=18472,g={
 i(27633,{q=1}),
 s(138265,27918,{b=1,f=7,loc=43,lvl=68,q=3}),
 r(31055,{b=1,itemID=24160,learnedAt=355,q=3,requireSkill=755}),
@@ -8408,7 +8408,7 @@ s(138266,27919,{b=1,f=4,loc=47,lvl=68,q=3}),
 s(138261,27914,{b=1,f=5,loc=47,lvl=68,q=3}),
 i(27916,{b=1,f=36,lvl=68,q=3,rwp=50004}),
 s(138262,27915,{b=1,f=6,loc=47,lvl=68,q=3})}}),
-e(543,{npcID=18473,g={
+e(543,{dungeonEncounterID=1902,npcID=18473,g={
 i(27632,{q=1}),
 s(138293,27946,{b=1,f=3,lvl=68,q=3}),
 s(138333,27986,{b=1,f=22,lvl=68,q=3}),
@@ -8425,7 +8425,7 @@ s(138295,27948,{b=1,f=4,loc=46,lvl=68,q=3})}})}}),
 d(1,{
 h(-63,{
 r(35520,{b=1,cr=18320,itemID=29669,learnedAt=340,q=2,requireSkill=165,rwp=50004})}),
-e(543,{npcID=18473,g={
+e(543,{dungeonEncounterID=1902,npcID=18473,g={
 ach(653)}})}),
 d(2,{attunement={{"i",30633},{"i",265845}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={18472,18473,23035},g={
@@ -8433,9 +8433,9 @@ i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30553,{b=1,q=4}),
 i(30554,{b=1,q=4}),
 i(30552,{b=1,q=4})}}),
-e(541,{npcID=18472,g={
+e(541,{dungeonEncounterID=1903,npcID=18472,g={
 i(25461,{q=1,rwp=70100})}}),
-e(542,{awp=20100,cost={{"i",32449,1}},description="This special encounter can be started by a Druid that has completed the 'Vanquish the Raven God' quest chain. It's the same quest chain that grants them Swift Flight Form, so if you see a speedy flappy boi out in the world and they join your dungeon group, you're pretty much guaranteed to have a shot at this... unless they forget the quest item (in the keyring) used to summon him. :)\n\nDruids: You can right click this boss to see the quest chain you need to finish.",npcID=23035,phase=18,sourceQuest=11001,g={
+e(542,{awp=20100,cost={{"i",32449,1}},description="This special encounter can be started by a Druid that has completed the 'Vanquish the Raven God' quest chain. It's the same quest chain that grants them Swift Flight Form, so if you see a speedy flappy boi out in the world and they join your dungeon group, you're pretty much guaranteed to have a shot at this... unless they forget the quest item (in the keyring) used to summon him. :)\n\nDruids: You can right click this boss to see the quest chain you need to finish.",dungeonEncounterID=1904,npcID=23035,phase=18,sourceQuest=11001,g={
 ach(883,{providers={{"i",32768}}}),
 i(32779,{b=1,f=52,lvl=70,q=3}),
 s(143113,32769,{b=1,f=5,loc=45,lvl=70,q=3}),
@@ -8443,7 +8443,7 @@ s(143122,32778,{b=1,f=7,loc=47,lvl=70,q=3}),
 mnt(41252,{b=1,itemID=32768,lvl=70,q=4}),
 s(143125,32781,{b=1,f=20,lvl=70,q=3}),
 s(143124,32780,{b=1,f=31,lvl=70,q=3})}}),
-e(543,{npcID=18473,g={
+e(543,{dungeonEncounterID=1902,npcID=18473,g={
 ach(674),
 s(139595,29249,{b=1,f=4,loc=43,lvl=70,q=4}),
 s(139605,29259,{b=1,f=6,loc=43,lvl=70,q=4}),
@@ -8481,14 +8481,14 @@ i(28558,{b=1,description="Spirit Shards are currency tokens dropped by bosses in
 h(-63,{
 i(24514,{coords=2600826003080,providers={{"n",22890},{"o",182196}},q=1}),
 r(29621,{b=1,cr=18830,itemID=23607,learnedAt=365,q=3,requireSkill=164})}),
-e(544,{npcID=18731,g={
+e(544,{dungeonEncounterID=1908,npcID=18731,g={
 s(138235,27888,{b=1,f=6,loc=40,lvl=68,q=3}),
 i(27886,{b=1,f=54,lvl=68,q=3,rwp=50004}),
 s(138236,27889,{b=1,f=4,loc=44,lvl=68,q=3}),
 s(138231,27884,{b=1,f=7,loc=47,lvl=68,q=3}),
 s(138234,27887,{b=1,f=8,lvl=68,q=3}),
 s(138232,27885,{b=1,f=27,lvl=68,q=3})}}),
-e(545,{npcID=18667,g={
+e(545,{dungeonEncounterID=1909,npcID=18667,g={
 i(30808,{q=1}),
 i(27891,{b=1,f=53,lvl=68,q=3}),
 i(28134,{b=1,f=51,lvl=68,q=3}),
@@ -8497,13 +8497,13 @@ s(137815,27468,{b=1,f=5,loc=44,lvl=70,q=3}),
 s(138240,27893,{b=1,f=7,loc=46,lvl=68,q=3}),
 r(32485,{b=1,itemID=25728,learnedAt=350,q=3,requireSkill=165}),
 s(138237,27890,{b=1,f=27,lvl=68,q=3})}}),
-e(546,{npcID=18732,g={
+e(546,{dungeonEncounterID=1911,npcID=18732,g={
 s(138248,27901,{b=1,f=23,lvl=68,q=3}),
 s(138244,27897,{b=1,f=7,loc=42,lvl=68,q=3}),
 s(138122,27775,{b=1,f=4,loc=41,lvl=70,q=3}),
 i(27900,{b=1,f=53,lvl=68,q=3}),
 s(138245,27898,{b=1,f=31,lvl=68,q=3})}}),
-e(547,{npcID=18708,g={
+e(547,{dungeonEncounterID=1910,npcID=18708,g={
 s(138252,27905,{b=1,f=25,lvl=70,q=3}),
 s(138576,28230,{b=1,f=4,loc=42,lvl=70,q=3}),
 s(138259,27912,{b=1,f=6,loc=42,lvl=70,q=3}),
@@ -8518,9 +8518,9 @@ s(138125,27778,{b=1,f=4,loc=41,lvl=70,q=3}),
 s(138256,27909,{b=1,f=6,loc=46,lvl=70,q=3}),
 s(138260,27913,{b=1,f=20,lvl=70,q=3})}})}}),
 d(1,{
-e(546,{npcID=18732,g={
+e(546,{dungeonEncounterID=1911,npcID=18732,g={
 i(30827,{q=1})}}),
-e(547,{npcID=18708,g={
+e(547,{dungeonEncounterID=1910,npcID=18708,g={
 ach(654)}})}),
 d(2,{attunement={{"i",30633},{"i",265845}},description="You need to have 2 keys to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={18667,18708,18731,18732},g={
@@ -8528,10 +8528,10 @@ i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30559,{b=1,q=4}),
 i(30560,{b=1,q=4}),
 i(30563,{b=1,q=4})}}),
-e(544,{npcID=18731}),
-e(545,{npcID=18667}),
-e(546,{npcID=18732}),
-e(547,{npcID=18708,g={
+e(544,{dungeonEncounterID=1908,npcID=18731}),
+e(545,{dungeonEncounterID=1909,npcID=18667}),
+e(546,{dungeonEncounterID=1911,npcID=18732}),
+e(547,{dungeonEncounterID=1910,npcID=18708,g={
 i(31722,{q=1}),
 ach(675),
 s(139607,29261,{b=1,f=6,loc=45,lvl=70,q=4}),
@@ -8568,26 +8568,26 @@ r(27977,{b=1,cr=20880,itemID=22556,learnedAt=360,q=2,requireSkill=333}),
 r(26782,{b=1,cr=20869,itemID=21905,learnedAt=350,q=2,requireSkill=197}),
 r(29620,{b=1,cr=20900,itemID=23606,learnedAt=360,q=3,requireSkill=164}),
 i(24488,{coords=2700590002480,providers={{"n",22892},{"o",182198}},q=1})}),
-e(548,{npcID=20870,g={
+e(548,{dungeonEncounterID=1916,npcID=20870,g={
 s(138719,28373,{b=1,f=3,lvl=70,q=3}),
 i(28372,{b=1,f=54,lvl=70,q=3,rwp=50004}),
 s(138720,28374,{b=1,f=4,loc=41,lvl=70,q=3}),
 s(138730,28384,{b=1,f=6,loc=47,lvl=70,q=3}),
 s(138721,28375,{b=1,f=7,loc=45,lvl=70,q=3})}}),
-e(549,{npcID=20885,g={
+e(549,{dungeonEncounterID=1913,npcID=20885,g={
 s(138733,28387,{b=1,f=1,lvl=70,q=3}),
 s(138732,28386,{b=1,f=27,lvl=70,q=3}),
 r(31451,{b=1,itemID=24308,learnedAt=375,q=4,requireSkill=197}),
 s(138738,28392,{b=1,f=34,lvl=70,q=3}),
 s(138736,28390,{b=1,f=7,loc=44,lvl=70,q=3}),
 s(138737,28391,{b=1,f=6,loc=42,lvl=70,q=3})}}),
-e(550,{npcID=20886,g={
+e(550,{dungeonEncounterID=1915,npcID=20886,g={
 s(138743,28397,{b=1,f=33,lvl=70,q=3}),
 s(138742,28396,{b=1,f=5,loc=44,lvl=70,q=3}),
 i(28394,{b=1,f=52,lvl=70,q=3}),
 s(138744,28398,{b=1,f=5,loc=45,lvl=70,q=3}),
 s(138739,28393,{b=1,f=24,lvl=70,q=3})}}),
-e(551,{npcID=20912,g={
+e(551,{dungeonEncounterID=1914,npcID=20912,g={
 s(138551,28205,{b=1,f=7,loc=42,lvl=70,q=3}),
 i(28419,{b=1,f=51,lvl=70,q=3}),
 s(138749,28403,{b=1,f=7,loc=42,lvl=70,q=3}),
@@ -8601,7 +8601,7 @@ i(28418,{b=1,f=53,lvl=70,q=3}),
 s(138752,28406,{b=1,f=4,loc=47,lvl=70,q=3}),
 s(138577,28231,{b=1,f=6,loc=42,lvl=70,q=3})}})}}),
 d(1,{
-e(551,{npcID=20912,g={
+e(551,{dungeonEncounterID=1914,npcID=20912,g={
 ach(660)}})}),
 d(2,{attunement={{"i",265847},{"i",30634}},description="You need to have 2 keys to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={20870,20885,20886,20912},g={
@@ -8611,10 +8611,10 @@ i(30581,{b=1,q=4}),
 i(30575,{b=1,q=4})}}),
 h(-63,{
 r(35521,{b=1,cr=20898,itemID=29672,learnedAt=340,q=2,requireSkill=165,rwp=50004})}),
-e(548,{npcID=20870}),
-e(549,{npcID=20885}),
-e(550,{npcID=20886}),
-e(551,{npcID=20912,g={
+e(548,{dungeonEncounterID=1916,npcID=20870}),
+e(549,{dungeonEncounterID=1913,npcID=20885}),
+e(550,{dungeonEncounterID=1915,npcID=20886}),
+e(551,{dungeonEncounterID=1914,npcID=20912,g={
 ach(681),
 qo(1,{qg=20977,questID=10886}),
 s(139587,29241,{b=1,f=4,loc=45,lvl=70,q=4}),
@@ -8641,7 +8641,7 @@ d(102,{difficulties={1,2},g={
 h(-63,{
 i(31753,{crs={17839,21104},q=1}),
 r(32489,{b=1,crs={17839,21104},itemID=25730,learnedAt=350,q=3,requireSkill=165})}),
-e(552,{npcID=17879,g={
+e(552,{dungeonEncounterID=1920,npcID=17879,g={
 s(138335,27988,{b=1,f=3,lvl=68,q=3}),
 s(138341,27994,{b=1,f=4,loc=41,lvl=68,q=3}),
 s(138340,27993,{b=1,f=6,loc=40,lvl=68,q=3}),
@@ -8649,14 +8649,14 @@ s(138334,27987,{b=1,f=32,lvl=68,q=3}),
 r(35524,{b=1,itemID=29675,learnedAt=340,q=2,requireSkill=165,rwp=50004}),
 i(27996,{b=1,f=52,lvl=68,q=3}),
 s(138342,27995,{b=1,f=5,loc=41,lvl=68,q=3})}}),
-e(553,{npcID=17880,g={
+e(553,{dungeonEncounterID=1921,npcID=17880,g={
 s(138380,28033,{b=1,f=28,lvl=68,q=3}),
 i(28034,{b=1,f=53,lvl=68,q=3}),
 s(138531,28185,{b=1,f=4,loc=46,lvl=68,q=3}),
 s(138532,28186,{b=1,f=6,loc=42,lvl=68,q=3}),
 s(138530,28184,{b=1,f=25,lvl=68,q=3}),
 s(138533,28187,{b=1,f=1,lvl=68,q=3})}}),
-e(554,{npcID=17881,g={
+e(554,{dungeonEncounterID=1919,npcID=17881,g={
 s(138534,28188,{b=1,f=28,lvl=70,q=3}),
 s(138552,28206,{b=1,f=5,loc=40,lvl=70,q=3}),
 s(137856,27509,{b=1,f=5,loc=44,lvl=70,q=3}),
@@ -8670,7 +8670,7 @@ s(138553,28207,{b=1,f=7,loc=41,lvl=70,q=3}),
 s(138540,28194,{b=1,f=6,loc=43,lvl=70,q=3}),
 i(28190,{b=1,f=53,lvl=70,q=3})}})}}),
 d(1,{
-e(554,{npcID=17881,g={
+e(554,{dungeonEncounterID=1919,npcID=17881,g={
 ach(655)}})}),
 d(2,{attunement={{"i",265849},{"i",30635}},description="You need to have a key to the instance and the quest \"The Black Morass\" in order to access this mode.",lvl=70,sourceQuest=10296,g={
 h(-19,{crs={17879,17880,17881},g={
@@ -8678,9 +8678,9 @@ i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30558,{b=1,q=4}),
 i(30556,{b=1,q=4}),
 i(30555,{b=1,q=4})}}),
-e(552,{npcID=17879}),
-e(553,{npcID=17880}),
-e(554,{npcID=17881,g={
+e(552,{dungeonEncounterID=1920,npcID=17879}),
+e(553,{dungeonEncounterID=1921,npcID=17880}),
+e(554,{dungeonEncounterID=1919,npcID=17881,g={
 ach(676),
 i(33858,{q=1}),
 s(140877,30531,{b=1,f=4,loc=46,lvl=70,q=4}),
@@ -8713,22 +8713,22 @@ s(136056,25702,{b=1,f=6,loc=46,q=3})}})}),
 d(102,{difficulties={1,2},g={
 h(-63,{
 i(23894,{q=1})}),
-e(555,{npcID=17381}),
-e(556,{npcID=17380})}}),
+e(555,{dungeonEncounterID=1922,npcID=17381}),
+e(556,{dungeonEncounterID=1924,npcID=17380})}}),
 d(1,{
-e(555,{npcID=17381,g={
+e(555,{dungeonEncounterID=1922,npcID=17381,g={
 s(134761,24384,{b=1,f=23,lvl=61,q=3}),
 s(134765,24388,{b=1,f=6,loc=45,lvl=61,q=3}),
 s(134764,24387,{b=1,f=7,loc=44,lvl=61,q=3}),
 i(24386,{b=1,f=54,lvl=61,q=3,rwp=50004}),
 i(24385,{b=1,f=51,lvl=61,q=3})}}),
-e(556,{npcID=17380,g={
+e(556,{dungeonEncounterID=1924,npcID=17380,g={
 s(134769,24392,{b=1,f=4,loc=43,lvl=61,q=3}),
 i(24390,{b=1,f=53,lvl=61,q=3}),
 s(134770,24393,{b=1,f=4,loc=44,lvl=61,q=3}),
 s(134768,24391,{b=1,f=5,loc=46,lvl=61,q=3}),
 s(134766,24389,{b=1,f=31,lvl=61,q=3})}}),
-e(557,{npcID=17377,g={
+e(557,{dungeonEncounterID=1923,npcID=17377,g={
 ach(648),
 s(134775,24398,{b=1,f=5,loc=41,lvl=61,q=3}),
 s(134772,24395,{b=1,f=4,loc=45,lvl=61,q=3}),
@@ -8743,19 +8743,19 @@ i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30601,{b=1,q=4}),
 i(30600,{b=1,q=4}),
 i(30602,{b=1,q=4})}}),
-e(555,{npcID=17381,g={
+e(555,{dungeonEncounterID=1922,npcID=17381,g={
 s(137834,27487,{b=1,f=7,loc=46,lvl=70,q=3}),
 s(137832,27485,{b=1,f=3,lvl=70,q=3}),
 i(27484,{b=1,f=54,lvl=70,q=3,rwp=50004}),
 s(137835,27488,{b=1,f=4,loc=40,lvl=70,q=3}),
 s(137830,27483,{b=1,f=5,loc=43,lvl=70,q=3})}}),
-e(556,{npcID=17380,g={
+e(556,{dungeonEncounterID=1924,npcID=17380,g={
 s(138195,27848,{b=1,f=4,loc=47,lvl=70,q=3}),
 s(137837,27490,{b=1,f=21,lvl=70,q=3}),
 s(137839,27492,{b=1,f=5,loc=46,lvl=70,q=3}),
 i(27491,{b=1,f=52,lvl=70,q=3}),
 s(137836,27489,{b=1,f=7,loc=43,lvl=70,q=3})}}),
-e(557,{npcID=17377,g={
+e(557,{dungeonEncounterID=1923,npcID=17377,g={
 ach(668),
 s(137854,27507,{b=1,f=33,lvl=70,q=3}),
 s(138135,27788,{b=1,f=7,loc=47,lvl=68,q=3}),
@@ -8784,34 +8784,34 @@ h(-63,{
 i(32902,{f=55,lvl=55,q=1}),
 i(32905,{f=55,lvl=55,q=1}),
 r(31077,{b=1,cr=18422,itemID=24172,learnedAt=370,q=4,requireSkill=755})}),
-e(558,{npcID=17976,g={
+e(558,{dungeonEncounterID=1925,npcID=17976,g={
 i(28769,{q=1}),
 i(28296,{b=1,f=54,lvl=70,q=3,rwp=50004}),
 s(138650,28304,{b=1,f=4,loc=44,lvl=70,q=3}),
 s(138657,28311,{b=1,f=25,lvl=70,q=3}),
 s(138647,28301,{b=1,f=3,lvl=70,q=3}),
 s(138652,28306,{b=1,f=6,loc=41,lvl=70,q=3})}}),
-e(559,{npcID=17975,g={
+e(559,{dungeonEncounterID=1926,npcID=17975,g={
 s(138662,28316,{b=1,f=8,lvl=70,q=3}),
 i(28321,{b=1,f=51,lvl=70,q=3}),
 s(138663,28317,{b=1,f=4,loc=44,lvl=70,q=3}),
 s(138664,28318,{b=1,f=7,loc=47,lvl=70,q=3}),
 r(29649,{b=1,itemID=23617,learnedAt=370,q=3,requireSkill=164}),
 s(138661,28315,{b=1,f=34,lvl=70,q=3})}}),
-e(560,{npcID=17978,g={
+e(560,{dungeonEncounterID=1928,npcID=17978,g={
 i(28327,{b=1,f=52,lvl=70,q=3}),
 s(138671,28325,{b=1,f=28,lvl=70,q=3}),
 s(138670,28324,{b=1,f=7,loc=44,lvl=70,q=3}),
 r(31453,{b=1,itemID=24310,learnedAt=375,q=4,requireSkill=197}),
 i(28323,{b=1,f=52,lvl=70,q=3}),
 s(138668,28322,{b=1,f=20,lvl=70,q=3})}}),
-e(561,{npcID=17980,g={
+e(561,{dungeonEncounterID=1927,npcID=17980,g={
 s(138685,28339,{b=1,f=5,loc=47,lvl=70,q=3}),
 s(138684,28338,{b=1,f=4,loc=46,lvl=70,q=3}),
 s(138686,28340,{b=1,f=5,loc=41,lvl=70,q=3}),
 s(138674,28328,{b=1,f=3,lvl=70,q=3}),
 s(138086,27739,{b=1,f=7,loc=41,lvl=70,q=3})}}),
-e(562,{npcID=17977,g={
+e(562,{dungeonEncounterID=1929,npcID=17977,g={
 i(28370,{b=1,f=53,lvl=70,q=3}),
 s(138574,28228,{b=1,f=6,loc=42,lvl=70,q=3}),
 s(138713,28367,{b=1,f=26,lvl=70,q=3}),
@@ -8828,7 +8828,7 @@ s(138688,28342,{b=1,f=4,loc=42,lvl=70,q=3}),
 s(138693,28347,{b=1,f=5,loc=46,lvl=70,q=3}),
 s(138687,28341,{b=1,f=28,lvl=70,q=3})}})}}),
 d(1,{
-e(562,{npcID=17977,g={
+e(562,{dungeonEncounterID=1929,npcID=17977,g={
 ach(659)}})}),
 d(2,{attunement={{"i",265847},{"i",30634}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={17975,17976,17977,17978,17980},g={
@@ -8836,11 +8836,11 @@ i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30574,{b=1,q=4}),
 i(30572,{b=1,q=4}),
 i(30573,{b=1,q=4})}}),
-e(558,{npcID=17976}),
-e(559,{npcID=17975}),
-e(560,{npcID=17978}),
-e(561,{npcID=17980}),
-e(562,{npcID=17977,g={
+e(558,{dungeonEncounterID=1925,npcID=17976}),
+e(559,{dungeonEncounterID=1926,npcID=17975}),
+e(560,{dungeonEncounterID=1928,npcID=17978}),
+e(561,{dungeonEncounterID=1927,npcID=17980}),
+e(562,{dungeonEncounterID=1929,npcID=17977,g={
 ach(680),
 s(139604,29258,{b=1,f=4,loc=47,lvl=70,q=4}),
 s(139608,29262,{b=1,f=6,loc=47,lvl=70,q=4}),
@@ -8867,20 +8867,20 @@ i(30436,{cr=19218,q=1}),
 i(30437,{cr=19710,q=1}),
 r(26783,{b=1,cr=19168,itemID=21906,learnedAt=360,q=2,requireSkill=197}),
 r(28571,{b=1,crs={19168,19221},itemID=22920,learnedAt=360,q=2,requireSkill=171})}),
-e(563,{npcID=19219,g={
+e(563,{dungeonEncounterID=1932,npcID=19219,g={
 s(138603,28257,{b=1,f=23,lvl=70,q=3}),
 s(138601,28255,{b=1,f=5,loc=41,lvl=70,q=3}),
 s(138599,28253,{b=1,f=29,lvl=70,q=3}),
 r(46697,{awp=20400,b=1,itemID=35582,learnedAt=355,q=3,requireSkill=202}),
 s(138602,28256,{b=1,f=3,lvl=70,q=3}),
 i(28254,{b=1,f=51,lvl=70,q=3})}}),
-e(564,{npcID=19221,g={
+e(564,{dungeonEncounterID=1930,npcID=19221,g={
 i(28259,{b=1,f=52,lvl=70,q=3}),
 s(138608,28262,{b=1,f=7,loc=42,lvl=70,q=3}),
 s(138606,28260,{b=1,f=1,lvl=70,q=3}),
 i(28258,{b=1,f=36,lvl=70,q=3,rwp=50004}),
 s(138609,28263,{b=1,f=21,lvl=70,q=3})}}),
-e(565,{npcID=19220,g={
+e(565,{dungeonEncounterID=1931,npcID=19220,g={
 i(28288,{b=1,f=53,lvl=70,q=3}),
 s(138615,28269,{b=1,f=3,lvl=70,q=3}),
 s(138621,28275,{b=1,f=6,loc=40,lvl=70,q=3}),
@@ -8896,7 +8896,7 @@ r(26784,{b=1,itemID=21907,learnedAt=370,q=2,requireSkill=197}),
 s(138632,28286,{b=1,f=31,lvl=70,q=3}),
 s(138550,28204,{b=1,f=5,loc=42,lvl=70,q=3})}})}}),
 d(1,{
-e(565,{npcID=19220,g={
+e(565,{dungeonEncounterID=1931,npcID=19220,g={
 ach(658)}})}),
 d(2,{attunement={{"i",265847},{"i",30634}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={19219,19220,19221},g={
@@ -8904,9 +8904,9 @@ i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30566,{b=1,q=4}),
 i(30565,{b=1,q=4}),
 i(30564,{b=1,q=4})}}),
-e(563,{npcID=19219}),
-e(564,{npcID=19221}),
-e(565,{npcID=19220,g={
+e(563,{dungeonEncounterID=1932,npcID=19219}),
+e(564,{dungeonEncounterID=1930,npcID=19221}),
+e(565,{dungeonEncounterID=1931,npcID=19220,g={
 ach(679),
 s(139597,29251,{b=1,f=4,loc=47,lvl=70,q=4}),
 s(142422,32076,{b=1,f=6,loc=44,lvl=70,q=4}),
@@ -8974,7 +8974,7 @@ i(25804,{b=1,f=52,q=3})}})}),
 d(102,{difficulties={1,2},g={
 h(-63,{
 r(27971,{b=1,cr=17465,itemID=22554,learnedAt=350,q=2,requireSkill=333})}),
-e(566,{npcID=16807,g={
+e(566,{dungeonEncounterID=1936,npcID=16807,g={
 i(23726,{cost={{"i",23735,1}},description="Use the Amulet that he drops on the brazier near his throne to gather the ember.",q=1}),
 s(137864,27517,{b=1,f=4,loc=43,lvl=68,q=3}),
 s(137866,27519,{b=1,f=3,lvl=68,q=3}),
@@ -8983,14 +8983,14 @@ s(137867,27520,{b=1,f=7,loc=40,lvl=68,q=3}),
 i(27518,{b=1,f=54,lvl=68,q=3,rwp=50004}),
 r(31455,{b=1,itemID=24312,learnedAt=375,q=4,requireSkill=197}),
 s(137868,27521,{b=1,f=6,loc=45,lvl=70,q=3})}}),
-e(568,{npcID=16809,g={
+e(568,{dungeonEncounterID=1937,npcID=16809,g={
 i(30829,{q=1}),
 s(137871,27524,{b=1,f=24,lvl=68,q=3}),
 s(137872,27525,{b=1,f=4,loc=47,lvl=68,q=3}),
 s(138215,27868,{b=1,f=20,lvl=68,q=3}),
 s(137873,27526,{b=1,f=32,lvl=68,q=3}),
 s(138149,27802,{b=1,f=6,loc=41,lvl=70,q=3})}}),
-e(569,{npcID=16808,g={
+e(569,{dungeonEncounterID=1938,npcID=16808,g={
 i(23723,{q=1}),
 s(137821,27474,{b=1,f=6,loc=44,lvl=70,q=3}),
 s(137880,27533,{b=1,f=34,lvl=70,q=3}),
@@ -9005,7 +9005,7 @@ s(137885,27538,{b=1,f=23,lvl=70,q=3}),
 s(137887,27540,{b=1,f=27,lvl=70,q=3}),
 s(137878,27531,{b=1,f=5,loc=44,lvl=70,q=3})}})}}),
 d(1,{
-e(569,{npcID=16808,g={
+e(569,{dungeonEncounterID=1938,npcID=16808,g={
 ach(657)}})}),
 d(2,_.ResolveQuestData({aqd=
 {attunement={{"i",30622},{"i",265830}}},description="You need to have 2 keys to the instance in order to access this mode.",hqd=
@@ -9015,16 +9015,16 @@ i(29434,{b=1,lvl=70,q=4}),
 i(30547,{b=1,q=4}),
 i(30548,{b=1,q=4}),
 i(30546,{b=1,q=4})}}),
-e(566,{npcID=16807,g={
+e(566,{dungeonEncounterID=1936,npcID=16807,g={
 i(25462,{q=1,rwp=70100})}}),
-e(728,{npcID=20923,g={
+e(728,{dungeonEncounterID=1935,npcID=20923,g={
 s(141054,30708,{b=1,f=6,loc=45,lvl=70,q=3}),
 i(30710,{b=1,f=51,lvl=70,q=3}),
 s(141053,30707,{b=1,f=5,loc=47,lvl=70,q=3}),
 s(141055,30709,{b=1,f=4,loc=46,lvl=70,q=3}),
 s(141051,30705,{b=1,f=7,loc=41,lvl=70,q=3})}}),
-e(568,{npcID=16809}),
-e(569,{npcID=16808,g={
+e(568,{dungeonEncounterID=1937,npcID=16809}),
+e(569,{dungeonEncounterID=1938,npcID=16808,g={
 ach(678),
 s(139601,29255,{b=1,f=4,loc=43,lvl=70,q=4}),
 i(33815,{q=1}),
@@ -9052,24 +9052,24 @@ q(10900,{lc={1,"lvl",71},lvl=70,qg=22421})}),
 d(102,{difficulties={1,2},g={
 h(-63,{
 i(24368,{q=1})}),
-e(570,{npcID=17941,g={
+e(570,{dungeonEncounterID=1939,npcID=17941,g={
 r(35523,{b=1,itemID=29674,learnedAt=340,q=2,requireSkill=165,rwp=50004})}}),
-e(571,{npcID=17991}),
-e(572,{npcID=17942})}}),
+e(571,{dungeonEncounterID=1941,npcID=17991}),
+e(572,{dungeonEncounterID=1940,npcID=17942})}}),
 d(1,{
-e(570,{npcID=17941,g={
+e(570,{dungeonEncounterID=1939,npcID=17941,g={
 s(134736,24359,{b=1,f=4,loc=46,lvl=62,q=3}),
 s(134738,24361,{b=1,f=25,lvl=62,q=3}),
 s(134737,24360,{b=1,f=6,loc=45,lvl=62,q=3}),
 s(134734,24357,{b=1,f=6,loc=42,lvl=62,q=3}),
 s(134733,24356,{b=1,f=20,lvl=62,q=3})}}),
-e(571,{npcID=17991,g={
+e(571,{dungeonEncounterID=1941,npcID=17991,g={
 s(134756,24379,{b=1,f=3,lvl=62,q=3}),
 s(134757,24380,{b=1,f=27,lvl=62,q=3}),
 s(134755,24378,{b=1,f=23,lvl=62,q=3}),
 s(134758,24381,{b=1,f=33,lvl=62,q=3}),
 i(24376,{b=1,f=53,lvl=62,q=3})}}),
-e(572,{npcID=17942,g={
+e(572,{dungeonEncounterID=1940,npcID=17942,g={
 ach(649),
 s(134741,24364,{b=1,f=7,loc=46,lvl=62,q=3}),
 s(134742,24365,{b=1,f=5,loc=44,lvl=62,q=3}),
@@ -9082,21 +9082,21 @@ i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30604,{b=1,q=4}),
 i(30603,{b=1,q=4}),
 i(30605,{b=1,q=4})}}),
-e(570,{npcID=17941,g={
+e(570,{dungeonEncounterID=1939,npcID=17941,g={
 s(137888,27541,{b=1,f=6,loc=45,lvl=70,q=3}),
 s(137889,27542,{b=1,f=4,loc=45,lvl=70,q=3}),
 s(137892,27545,{b=1,f=5,loc=46,lvl=70,q=3}),
 s(137890,27543,{b=1,f=20,lvl=70,q=3}),
 i(27544,{b=1,f=54,lvl=70,q=3,rwp=50004}),
 i(27546,{b=1,f=51,lvl=70,q=3})}}),
-e(571,{npcID=17991,g={
+e(571,{dungeonEncounterID=1941,npcID=17991,g={
 s(137894,27547,{b=1,f=4,loc=45,lvl=70,q=3}),
 s(137895,27548,{b=1,f=7,loc=45,lvl=70,q=3}),
 s(137897,27550,{b=1,f=3,lvl=70,q=3}),
 s(138470,28124,{b=1,f=5,loc=45,lvl=70,q=3}),
 i(27551,{b=1,f=51,lvl=70,q=3}),
 s(137896,27549,{b=1,f=6,loc=47,lvl=70,q=3})}}),
-e(572,{npcID=17942,g={
+e(572,{dungeonEncounterID=1940,npcID=17942,g={
 ach(669),
 i(29349,{b=1,f=51,lvl=70,q=4}),
 i(27740,{b=1,f=52,lvl=70,q=3}),
@@ -9134,7 +9134,7 @@ r(31054,{b=1,cr=17722,itemID=24159,learnedAt=355,q=3,requireSkill=755}),
 r(27914,{b=1,cr=17803,itemID=22533,learnedAt=350,q=2,requireSkill=333}),
 i(24367,{b=1,crs={17721,17800,17801,17802,17803,17805},lvl=67,q=1,rwp=40300}),
 i(24487,{coords=2630590002480,providers={{"n",22891},{"o",182197}},q=1})}),
-e(573,{npcID=17797,g={
+e(573,{dungeonEncounterID=1942,npcID=17797,g={
 i(30828,{q=1}),
 s(138134,27787,{b=1,f=5,loc=42,lvl=68,q=3}),
 s(138136,27789,{b=1,f=3,lvl=68,q=3,rwp=110105}),
@@ -9142,14 +9142,14 @@ s(137855,27508,{b=1,f=4,loc=44,lvl=70,q=3}),
 s(138130,27783,{b=1,f=5,loc=45,lvl=68,q=3}),
 r(35522,{b=1,itemID=29673,learnedAt=340,q=2,requireSkill=165,rwp=50004}),
 i(27784,{b=1,f=52,lvl=68,q=3,rwp=110105})}}),
-e(574,{npcID=17796,g={
+e(574,{dungeonEncounterID=1943,npcID=17796,g={
 s(138140,27793,{b=1,f=6,loc=44,lvl=68,q=3,rwp=110105}),
 s(138137,27790,{b=1,f=7,loc=40,lvl=68,q=3}),
 s(138141,27794,{b=1,f=31,lvl=68,q=3}),
 r(30556,{b=1,itemID=23887,learnedAt=355,q=3,requireSkill=202}),
 s(138138,27791,{b=1,f=28,lvl=68,q=3}),
 i(27792,{b=1,f=51,lvl=68,q=3,rwp=110105})}}),
-e(575,{npcID=17798,g={
+e(575,{dungeonEncounterID=1944,npcID=17798,g={
 s(138221,27874,{b=1,f=6,loc=46,lvl=70,q=3}),
 s(138148,27801,{b=1,f=6,loc=41,lvl=70,q=3}),
 s(138549,28203,{b=1,f=7,loc=42,lvl=70,q=3}),
@@ -9164,7 +9164,7 @@ s(138142,27795,{b=1,f=4,loc=45,lvl=70,q=3}),
 s(137857,27510,{b=1,f=6,loc=44,lvl=70,q=3}),
 s(138146,27799,{b=1,f=4,loc=42,lvl=70,q=3})}})}}),
 d(1,{
-e(575,{npcID=17798,g={
+e(575,{dungeonEncounterID=1944,npcID=17798,g={
 ach(656)}})}),
 d(2,{attunement={{"i",30623},{"i",265843}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={17796,17797,17798},g={
@@ -9172,9 +9172,9 @@ i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30551,{b=1,q=4}),
 i(30549,{b=1,q=4}),
 i(30550,{b=1,q=4})}}),
-e(573,{npcID=17797}),
-e(574,{npcID=17796}),
-e(575,{npcID=17798,g={
+e(573,{dungeonEncounterID=1942,npcID=17797}),
+e(574,{dungeonEncounterID=1943,npcID=17796}),
+e(575,{dungeonEncounterID=1944,npcID=17798,g={
 ach(677),
 s(139809,29463,{b=1,f=7,loc=43,lvl=70,q=4}),
 i(31721,{q=1}),
@@ -9200,25 +9200,25 @@ d(102,{difficulties={1,2},g={
 h(-63,{
 i(24246,{description="Drops commonly from all Underbog mobs, and can be turned in to the NPCs named Gzhun'tt for Sporeggar reputation. Each turn in requires 5 Sanguine Hibiscus. Gzhun'tt can be found in Sporeggar.",providers={{"o",183385}},q=1})})}}),
 d(1,{
-e(576,{npcID=17770,g={
+e(576,{dungeonEncounterID=1946,npcID=17770,g={
 s(134826,24451,{b=1,f=6,loc=43,lvl=63,q=3}),
 s(134825,24450,{b=1,f=4,loc=44,lvl=63,q=3}),
 i(27631,{b=1,f=36,lvl=63,q=3,rwp=50004}),
 s(134827,24452,{b=1,f=5,loc=44,lvl=63,q=3}),
 i(24413,{b=1,f=54,lvl=63,q=3,rwp=50004})}}),
-e(577,{npcID=18105,g={
+e(577,{dungeonEncounterID=1945,npcID=18105,g={
 s(134834,24459,{b=1,f=3,lvl=63,q=3}),
 s(134836,24461,{b=1,f=24,lvl=63,q=3}),
 i(24462,{b=1,f=51,lvl=63,q=3}),
 s(134833,24458,{b=1,f=7,loc=45,lvl=63,q=3}),
 i(24460,{b=1,f=51,lvl=63,q=3})}}),
-e(578,{npcID=17826,g={
+e(578,{dungeonEncounterID=1947,npcID=17826,g={
 s(134829,24454,{b=1,f=3,lvl=63,q=3}),
 s(134831,24456,{b=1,f=7,loc=46,lvl=63,q=3}),
 s(134832,24457,{b=1,f=7,loc=41,lvl=63,q=3}),
 s(134830,24455,{b=1,f=5,loc=42,lvl=63,q=3}),
 s(134828,24453,{b=1,f=20,lvl=63,q=3})}}),
-e(579,{npcID=17882,g={
+e(579,{dungeonEncounterID=1948,npcID=17882,g={
 ach(650),
 s(134838,24463,{b=1,f=7,loc=41,lvl=63,q=3}),
 s(134856,24481,{b=1,f=4,loc=42,lvl=63,q=3}),
@@ -9231,28 +9231,28 @@ i(29434,{b=1,lvl=70,q=4}),
 i(30606,{b=1,q=4}),
 i(30608,{b=1,q=4}),
 i(30607,{b=1,q=4})}}),
-e(576,{npcID=17770,g={
+e(576,{dungeonEncounterID=1946,npcID=17770,g={
 s(138093,27746,{b=1,f=4,loc=43,lvl=70,q=3}),
 s(138094,27747,{b=1,f=34,lvl=70,q=3}),
 s(138095,27748,{b=1,f=7,loc=46,lvl=70,q=3}),
 s(138090,27743,{b=1,f=6,loc=45,lvl=70,q=3}),
 s(138092,27745,{b=1,f=6,loc=44,lvl=70,q=3}),
 i(27744,{b=1,f=54,lvl=70,q=3,rwp=50004})}}),
-e(577,{npcID=18105,g={
+e(577,{dungeonEncounterID=1945,npcID=18105,g={
 s(138107,27760,{b=1,f=5,loc=45,lvl=70,q=3}),
 s(138102,27755,{b=1,f=7,loc=45,lvl=70,q=3}),
 s(138104,27757,{b=1,f=28,lvl=70,q=3}),
 s(138106,27759,{b=1,f=6,loc=40,lvl=70,q=3}),
 i(27758,{b=1,f=51,lvl=70,q=3}),
 i(27761,{b=1,f=52,lvl=70,q=3})}}),
-e(578,{npcID=17826,g={
+e(578,{dungeonEncounterID=1947,npcID=17826,g={
 s(138112,27765,{b=1,f=5,loc=43,lvl=70,q=3}),
 s(138114,27767,{b=1,f=21,lvl=70,q=3}),
 s(138110,27763,{b=1,f=5,loc=40,lvl=70,q=3}),
 s(138111,27764,{b=1,f=4,loc=44,lvl=70,q=3}),
 i(27766,{b=1,f=51,lvl=70,q=3}),
 i(27762,{b=1,f=52,lvl=70,q=3})}}),
-e(579,{npcID=17882,g={
+e(579,{dungeonEncounterID=1948,npcID=17882,g={
 ach(670),
 i(27896,{b=1,f=53,lvl=70,q=3}),
 i(27770,{b=1,f=53,lvl=70,q=3}),

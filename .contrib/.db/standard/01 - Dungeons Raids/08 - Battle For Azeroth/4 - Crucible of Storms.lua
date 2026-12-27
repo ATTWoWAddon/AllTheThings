@@ -42,6 +42,10 @@ local EncounterToLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[CABAL] = 2269,	-- The Restless Cabal
+	[UUNAT] = 2273,	-- Uu'nat, Harbinger of the Void
+}
 InstanceHelper.JournalEncounterIDs = {
 	[CABAL] = 2328,	-- The Restless Cabal
 	[UUNAT] = 2332,	-- Uu'nat, Harbinger of the Void

@@ -205,6 +205,7 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 		}),
 		n(RARES, {
 			e(3408, {	-- Lordaeron Captain
+				dungeonEncounterID = 3408,	-- Lordaeron Captain
 				creatureID = 255699,	-- Lordaeron Captain
 				groups = {
 					i(6641),	-- Haunting Blade
@@ -264,6 +265,7 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 			}),
 		}),
 		e(3353, {	-- Witherfang
+			dungeonEncounterID = 3353,	-- Witherfang
 			creatureID = 250483,	-- Witherfang
 			groups = {
 				i(271201),	-- Atrophic Girdle
@@ -283,6 +285,7 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 			},
 		}),
 		e(3411, {	-- Viktor the Vile
+			dungeonEncounterID = 3411,	-- Viktor the Vile
 			creatureID = 256035,	-- Viktor the Vile
 			groups = {
 				i(271212),	-- Bloodied Chestwraps
@@ -291,6 +294,7 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 			},
 		}),
 		e(3357, {	-- The Abandoned
+			dungeonEncounterID = 3357,	-- The Abandoned
 			creatureID = 250631,	-- The Abandoned
 			groups = {
 				i(271208),	-- Grip of Fear
@@ -299,6 +303,7 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 			},
 		}),
 		e(3412, {	-- Bjork
+			dungeonEncounterID = 3412,	-- Bjork
 			creatureID = 256097,	-- Bjork
 			groups = {
 				i(271209),	-- Bonerust Leggings
@@ -307,6 +312,7 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 			},
 		}),
 		e(3354, {	-- Rath'mael
+			dungeonEncounterID = 3354,	-- Rath'mael
 			creatureID = 250657,	-- Rath'mael
 			groups = {
 				i(271215),	-- Coldspire Staff

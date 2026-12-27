@@ -2525,6 +2525,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(DETENTION_BLOCK, {
 				e(369, {	-- High Interrogator Gerstahn
+					dungeonEncounterID = 227,	-- High Interrogator Gerstahn
 					-- #if AFTER MOP
 					journalEncounterID = 369,	-- High Interrogator Gerstahn
 					-- #endif
@@ -2538,6 +2539,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(370, {	-- Lord Roccor
+					dungeonEncounterID = 228,	-- Lord Roccor
 					-- #if AFTER MOP
 					journalEncounterID = 370,	-- Lord Roccor
 					-- #endif
@@ -2565,6 +2567,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(371, {	-- Houndmaster Grebmar
+					dungeonEncounterID = 229,	-- Houndmaster Grebmar
 					-- #if AFTER MOP
 					journalEncounterID = 371,	-- Houndmaster Grebmar
 					-- #endif
@@ -2577,6 +2580,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(372, {	-- Ring of Law
+					dungeonEncounterID = 230,	-- Ring of Law
 					-- #if AFTER MOP
 					journalEncounterID = 372,	-- Ring of Law
 					-- #endif
@@ -2645,6 +2649,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(377, {	-- Bael'gar
+					dungeonEncounterID = 235,	-- Bael'Gar
 					-- #if AFTER MOP
 					journalEncounterID = 377,	-- Bael'Gar
 					-- #endif
@@ -2660,6 +2665,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(374, {	-- Lord Incendius
+					dungeonEncounterID = 232,	-- Lord Incendius
 					-- #if AFTER MOP
 					journalEncounterID = 374,	-- Lord Incendius
 					-- #endif
@@ -2683,6 +2689,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(376, {	-- Fineous Darkvire <Chief Architect>
+					dungeonEncounterID = 234,	-- Fineous Darkvire
 					-- #if AFTER MOP
 					journalEncounterID = 376,	-- Fineous Darkvire
 					-- #endif
@@ -2701,6 +2708,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(SHADOWFORGE_CITY, {
 				e(373, {	-- Pyromancer Loregrain
+					dungeonEncounterID = 231,	-- Pyromancer Loregrain
 					-- #if AFTER MOP
 					journalEncounterID = 373,	-- Pyromancer Loregrain
 					-- #endif
@@ -2717,6 +2725,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(375, {	-- Warder Stilgiss
+					dungeonEncounterID = 233,	-- Warder Stilgiss
 					-- #if AFTER MOP
 					journalEncounterID = 375,	-- Warder Stilgiss
 					-- #endif
@@ -2796,6 +2805,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(378, {	-- General Angerforge
+					dungeonEncounterID = 236,	-- General Angerforge
 					-- #if AFTER MOP
 					journalEncounterID = 378,	-- General Angerforge
 					-- #endif
@@ -2821,6 +2831,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(379, {	-- Golem Lord Argelmach
+					dungeonEncounterID = 237,	-- Golem Lord Argelmach
 					-- #if AFTER MOP
 					journalEncounterID = 379,	-- Golem Lord Argelmach
 					-- #endif
@@ -2838,6 +2849,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(380, {	-- Hurley Blackbreath
+					dungeonEncounterID = 238,	-- Hurley Blackbreath
 					-- #if AFTER MOP
 					journalEncounterID = 380,	-- Hurley Blackbreath
 					-- #endif
@@ -2862,6 +2874,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(9543, {	-- Ribbly Screwspigot
+					dungeonEncounterID = 240,	-- Ribbly Screwspigot
 					-- #if MOP
 					journalEncounterID = 382,	-- Ribbly Screwspigot. ATT keeps his NPC ID as the encounter key.
 					-- #endif
@@ -2880,6 +2893,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(383, {	-- Plugger Spazzring
+					dungeonEncounterID = 241,	-- Plugger Spazzring
 					-- #if AFTER MOP
 					journalEncounterID = 383,	-- Plugger Spazzring
 					-- #endif
@@ -2906,6 +2920,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				})),
 				e(381, {	-- Phalanx
+					dungeonEncounterID = 239,	-- Phalanx
 					-- #if AFTER MOP
 					journalEncounterID = 381,	-- Phalanx
 					-- #endif
@@ -2933,6 +2948,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(384, {	-- Ambassador Flamelash
+					dungeonEncounterID = 242,	-- Ambassador Flamelash
 					-- #if AFTER MOP
 					journalEncounterID = 384,	-- Ambassador Flamelash
 					-- #endif
@@ -2954,6 +2970,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 				}),
 				e(385, {	-- The Seven
+					dungeonEncounterID = 243,	-- The Seven
 					-- #if AFTER MOP
 					journalEncounterID = 385,	-- The Seven
 					-- #endif
@@ -2974,6 +2991,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(386, {	-- Magmus
+					dungeonEncounterID = 244,	-- Magmus
 					-- #if AFTER MOP
 					journalEncounterID = 386,	-- Magmus
 					-- #endif
@@ -3030,6 +3048,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				-- #endif
 				e(387, {	-- Emperor Dagran Thaurissan
+					-- #if CLASSIC
+					dungeonEncounterID = 2790,	-- Emperor Dagran Thaurissan
+					-- #else
+					dungeonEncounterID = 245,	-- Emperor Dagran Thaurissan
+					-- #endif
 					-- #if AFTER MOP
 					journalEncounterID = 387,	-- Emperor Dagran Thaurissan
 					-- #endif

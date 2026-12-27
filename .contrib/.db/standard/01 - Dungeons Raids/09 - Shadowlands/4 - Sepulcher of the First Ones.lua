@@ -353,6 +353,19 @@ local CreationCatalyst = function(upgradeTrackID, groups)
 end
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[VIGILANT_GUARDIAN] = 2512,	-- Vigilant Guardian
+	[SKOLEX_THE_INSATIABLE_RAVENER] = 2542,	-- Skolex, the Insatiable Ravener
+	[ARTIFICER_XYMOX] = 2553,	-- Artificer Xy'mox
+	[DAUSEGNE_THE_FALLEN_ORACLE] = 2540,	-- Dausegne, the Fallen Oracle
+	[PROTOTYPE_PANTHEON] = 2544,	-- Prototype Pantheon
+	[LIHUVIM_PRINCIPAL_ARCHITECT] = 2539,	-- Lihuvim, Principal Architect
+	[HALONDRUS_THE_RECLAIMER] = 2529,	-- Halondrus the Reclaimer
+	[ANDUIN_WRYNN] = 2546,	-- Anduin Wrynn
+	[LORDS_OF_DREAD] = 2543,	-- Lords of Dread
+	[RYGELON] = 2549,	-- Rygelon
+	[THE_JAILER] = 2537,	-- The Jailer
+}
 InstanceHelper.JournalEncounterIDs = {
 	[VIGILANT_GUARDIAN] = 2458,	-- Vigilant Guardian
 	[SKOLEX_THE_INSATIABLE_RAVENER] = 2465,	-- Skolex, the Insatiable Ravener

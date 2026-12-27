@@ -55,6 +55,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 			}),
 			d(DIFFICULTY.LEGACY_RAID.MULTI.NORMAL_HEROIC, {
 				e(170, {	-- Magmaw
+					dungeonEncounterID = 1024,	-- Magmaw
 					journalEncounterID = 170,	-- Magmaw
 					creatureID = 41570,
 					groups = {
@@ -62,6 +63,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(169, {	-- Omnotron Defense System
+					dungeonEncounterID = 1027,	-- Omnotron Defense System
 					journalEncounterID = 169,	-- Omnotron Defense System
 					creatureID = 42179,
 					groups = {
@@ -77,6 +79,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(173, {	-- Maloriak
+					dungeonEncounterID = 1025,	-- Maloriak
 					journalEncounterID = 173,	-- Maloriak
 					creatureID = 41378,
 					groups = {
@@ -90,6 +93,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(171, {	-- Atramedes
+					dungeonEncounterID = 1022,	-- Atramedes
 					journalEncounterID = 171,	-- Atramedes
 					creatureID = 41442,
 					groups = {
@@ -97,6 +101,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(172, {	-- Chimaeron
+					dungeonEncounterID = 1023,	-- Chimaeron
 					journalEncounterID = 172,	-- Chimaeron
 					creatureID = 43296,
 					groups = {
@@ -104,6 +109,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(174, {	-- Nefarian's End
+					dungeonEncounterID = 1026,	-- Nefarian's End
 					journalEncounterID = 174,	-- Nefarian's End
 					creatureID = 41376,
 					groups = {

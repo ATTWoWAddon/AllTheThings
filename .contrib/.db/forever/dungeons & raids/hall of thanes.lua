@@ -98,6 +98,7 @@ instanceroot(3065, {	-- Hall of Thanes
 			}),
 		}),
 		e(3493, {	-- Faldrim Anvilmar
+			dungeonEncounterID = 3493,	-- Faldrim Anvilmar
 			creatureID = 261306,	-- Faldrim Anvilmar
 			groups = {
 				i(271096),	-- Aetherwisp Bracers
@@ -114,6 +115,7 @@ instanceroot(3065, {	-- Hall of Thanes
 			},
 		}),
 		e(3494, {	-- Plunder
+			dungeonEncounterID = 3494,	-- Plunder
 			creatureID = 261311,	-- Plunder
 			groups = {
 				i(271098),	-- Golemguard Chest
@@ -122,6 +124,7 @@ instanceroot(3065, {	-- Hall of Thanes
 			},
 		}),
 		e(3496, {	-- Durgen Dirgehammer
+			dungeonEncounterID = 3496,	-- Durgen Dirgehammer
 			creatureID = 261319,	-- Durgen Dirgehammer
 			groups = {
 				i(270260),	-- Direhammer Leggings

@@ -422,6 +422,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				i(16819),	-- Vambraces of Prophecy (Priest)
 			})),
 			e(1519, {	-- Lucifron
+				dungeonEncounterID = 663,	-- Lucifron
 				-- #if RETAIL
 				journalEncounterID = 1519,	-- Lucifron
 				-- #endif
@@ -455,6 +456,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1520, {	-- Magmadar
+				dungeonEncounterID = 664,	-- Magmadar
 				-- #if RETAIL
 				journalEncounterID = 1520,	-- Magmadar
 				-- #endif
@@ -497,6 +499,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1521, {	-- Gehennas
+				dungeonEncounterID = 665,	-- Gehennas
 				-- #if RETAIL
 				journalEncounterID = 1521,	-- Gehennas
 				-- #endif
@@ -522,6 +525,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1522, {	-- Garr
+				dungeonEncounterID = 666,	-- Garr
 				-- #if RETAIL
 				journalEncounterID = 1522,	-- Garr
 				-- #endif
@@ -557,6 +561,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1524, {	-- Baron Geddon
+				dungeonEncounterID = 668,	-- Baron Geddon
 				-- #if RETAIL
 				journalEncounterID = 1524,	-- Baron Geddon
 				-- #endif
@@ -589,6 +594,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1523, {	-- Shazzrah
+				dungeonEncounterID = 667,	-- Shazzrah
 				-- #if RETAIL
 				journalEncounterID = 1523,	-- Shazzrah
 				-- #endif
@@ -614,6 +620,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1525, {	-- Sulfuron Harbinger
+				dungeonEncounterID = 669,	-- Sulfuron Harbinger
 				-- #if RETAIL
 				journalEncounterID = 1525,	-- Sulfuron Harbinger
 				-- #endif
@@ -645,6 +652,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1526, {	-- Golemagg the Incinerator
+				dungeonEncounterID = 670,	-- Golemagg the Incinerator
 				-- #if RETAIL
 				journalEncounterID = 1526,	-- Golemagg the Incinerator
 				-- #endif
@@ -680,6 +688,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1527, {	-- Majordomo Executus
+				dungeonEncounterID = 671,	-- Majordomo Executus
 				-- #if RETAIL
 				journalEncounterID = 1527,	-- Majordomo Executus
 				-- #endif
@@ -709,6 +718,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1528, {	-- Ragnaros
+				dungeonEncounterID = 672,	-- Ragnaros
 				-- #if RETAIL
 				journalEncounterID = 1528,	-- Ragnaros
 				-- #endif

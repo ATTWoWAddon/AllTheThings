@@ -219,6 +219,7 @@ instanceroot(232, {	-- Maraudon
 			coord = { 78.0, 55.7, MARAUDON_OUTDOOR_LEVEL1 },	-- Maraudon [Orange], The Wicked Grotto [Desolace]
 			groups = {
 				e(423, {	-- Noxxion
+					dungeonEncounterID = 422,	-- Noxxion
 					creatureID = 13282,
 					groups = {
 						i(17702),	-- Celebrian Rod
@@ -229,6 +230,7 @@ instanceroot(232, {	-- Maraudon
 					},
 				}),
 				e(424, {	-- Razorlash
+					dungeonEncounterID = 423,	-- Razorlash
 					creatureID = 12258,
 					groups = {
 						i(17749),	-- Phytoskin Spaulders
@@ -246,6 +248,7 @@ instanceroot(232, {	-- Maraudon
 			coord = { 51.7, 24.7, MARAUDON_OUTDOOR_LEVEL2 },	-- Maraudon [Purple], Foulspore Cavern [Desolace]
 			groups = {
 				e(427, {	-- Lord Vyletongue
+					dungeonEncounterID = 424,	-- Lord Vyletongue
 					creatureID = 12236,
 					groups = {
 						i(17703),	-- Celebrian Diamond
@@ -272,6 +275,7 @@ instanceroot(232, {	-- Maraudon
 			attunement = { { "i", 17191 } },	-- Scepter of Celebras
 			groups = {
 				e(428, {	-- Celebras the Cursed
+					dungeonEncounterID = 425,	-- Celebras the Cursed
 					creatureID = 12225,
 					groups = {
 						i(17738),	-- Claw of Celebras
@@ -283,6 +287,7 @@ instanceroot(232, {	-- Maraudon
 					},
 				}),
 				e(429, {	-- Landslide
+					dungeonEncounterID = 426,	-- Landslide
 					creatureID = 12203,
 					groups = {
 						applyclassicphase(SOD_PHASE_THREE, i(223524)),	-- Fist of Stone
@@ -301,6 +306,7 @@ instanceroot(232, {	-- Maraudon
 					},
 				}),
 				e(425, {	-- Tinkerer Gizlock
+					dungeonEncounterID = 427,	-- Tinkerer Gizlock
 					creatureID = 13601,
 					groups = {
 						applyclassicphase(SOD_PHASE_THREE, i(223520)),	-- Inventor's Focal Sword
@@ -318,6 +324,7 @@ instanceroot(232, {	-- Maraudon
 					},
 				}),
 				e(430, {	-- Rotgrip
+					dungeonEncounterID = 428,	-- Rotgrip
 					creatureID = 13596,
 					modelScale = 1.5,
 					groups = {
@@ -330,6 +337,7 @@ instanceroot(232, {	-- Maraudon
 					},
 				}),
 				e(431, {	-- Princess Theradras
+					dungeonEncounterID = 429,	-- Princess Theradras
 					creatureID = 12201,
 					modelScale = 2,
 					groups = {

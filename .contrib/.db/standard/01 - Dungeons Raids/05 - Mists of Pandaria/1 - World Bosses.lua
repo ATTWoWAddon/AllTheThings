@@ -393,6 +393,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				},
 			})),
 			applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, e(826, {	-- Oondasta
+				dungeonEncounterID = 1587,	-- Oondasta
 				journalEncounterID = 826,	-- Oondasta
 				questID = 32519,
 				coord = { 49.9, 56.8, ISLE_OF_GIANTS },
@@ -597,6 +598,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				},
 			}))),
 			applyclassicphase(MOP_PHASE_ONE_MOGUSHAN_VAULTS, e(725, {	-- Saylis's Warband [Galleon]
+				dungeonEncounterID = 1563,	-- Galleon
 				journalEncounterID = 725,	-- Salyis's Warband
 				questID = 32098,
 				coord = { 70.79, 63.51, VALLEY_OF_THE_FOUR_WINDS },
@@ -781,6 +783,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				},
 			})),
 			applyclassicphase(MOP_PHASE_ONE_MOGUSHAN_VAULTS, e(691, {	-- Sha of Anger
+				dungeonEncounterID = 1564,	-- Sha of Anger
 				journalEncounterID = 691,	-- Sha of Anger
 				questID = 32099,
 				coord = { 53.53, 65.26, KUN_LAI_SUMMIT },

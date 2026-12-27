@@ -1346,6 +1346,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				}),
 			}),
 			e(388, {	-- Highlord Omokk
+				dungeonEncounterID = 267,	-- Highlord Omokk
 				-- #if AFTER MOP
 				journalEncounterID = 388,	-- Highlord Omokk
 				-- #endif
@@ -1367,6 +1368,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(389, {	-- Shadow Hunter Vosh'gajin
+				dungeonEncounterID = 268,	-- Shadow Hunter Vosh'gajin
 				-- #if AFTER MOP
 				journalEncounterID = 389,	-- Shadow Hunter Vosh'gajin
 				-- #endif
@@ -1401,6 +1403,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(390, {	-- War Master Voone
+				dungeonEncounterID = 269,	-- War Master Voone
 				-- #if AFTER MOP
 				journalEncounterID = 390,	-- War Master Voone
 				-- #endif
@@ -1489,6 +1492,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			})),
 			e(391, {	-- Mother Smolderweb
+				dungeonEncounterID = 270,	-- Mother Smolderweb
 				-- #if AFTER MOP
 				journalEncounterID = 391,	-- Mother Smolderweb
 				-- #endif
@@ -1509,6 +1513,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(392, {	-- Urok Doomhowl
+				dungeonEncounterID = 271,	-- Urok Doomhowl
 				-- #if AFTER MOP
 				journalEncounterID = 392,	-- Urok Doomhowl
 				-- #endif
@@ -1533,6 +1538,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(393, {	-- Quartermaster Zigris
+				dungeonEncounterID = 272,	-- Quartermaster Zigris
 				-- #if AFTER MOP
 				journalEncounterID = 393,	-- Quartermaster Zigris
 				-- #endif
@@ -1560,6 +1566,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(394, {	-- Halycon
+				dungeonEncounterID = 274,	-- Halycon
 				-- #if AFTER MOP
 				journalEncounterID = 394,	-- Halycon
 				-- #endif
@@ -1572,6 +1579,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(395, {	-- Gizrul the Slavener
+				dungeonEncounterID = 273,	-- Gizrul the Slavener
 				-- #if AFTER MOP
 				journalEncounterID = 395,	-- Gizrul the Slavener
 				-- #endif
@@ -1593,6 +1601,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(396, {	-- Overlord Wyrmthalak
+				dungeonEncounterID = 275,	-- Overlord Wyrmthalak
 				-- #if AFTER MOP
 				journalEncounterID = 396,	-- Overlord Wyrmthalak
 				-- #endif

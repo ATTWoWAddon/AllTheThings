@@ -15,6 +15,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 		groups = {
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2648, {	-- Big M.O.M.M.A.
+					dungeonEncounterID = 3020,	-- Big M.O.M.M.A.
 					journalEncounterID = 2648,	-- Big M.O.M.M.A.
 					crs = { 226398 },	-- Big M.O.M.M.A.
 					groups = {
@@ -26,6 +27,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2649, {	-- Demolition Duo
+					dungeonEncounterID = 3019,	-- Demolition Duo
 					journalEncounterID = 2649,	-- Demolition Duo
 					crs = {
 						226402,	-- Bront
@@ -40,6 +42,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2650, {	-- Swampface
+					dungeonEncounterID = 3053,	-- Swampface
 					journalEncounterID = 2650,	-- Swampface
 					crs = { 226396 },	-- Swampface
 					groups = {
@@ -52,6 +55,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2651, {	-- Geezle Gigazap
+					dungeonEncounterID = 3054,	-- Geezle Gigazap
 					journalEncounterID = 2651,	-- Geezle Gigazap
 					crs = { 236950 },	-- Geezle Gigazap
 					groups = {

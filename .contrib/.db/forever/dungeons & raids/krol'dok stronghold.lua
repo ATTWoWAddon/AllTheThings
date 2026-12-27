@@ -225,6 +225,7 @@ instanceroot(3039, {	-- Krol'dok Stronghold
 			i(287016),	-- Shadow-Seer Orb
 		}),
 		e(3450, {	-- Slavecrusher Grox
+			dungeonEncounterID = 3450,	-- Slavecrusher Grox
 			creatureID = 258966,	-- Slavecrusher Grox
 			groups = {
 				i(273101),	-- Blueprint: Expert Campfire (RECIPE!)
@@ -234,6 +235,7 @@ instanceroot(3039, {	-- Krol'dok Stronghold
 			},
 		}),
 		e(3452, {	-- Twilight Commander Zarmok
+			dungeonEncounterID = 3452,	-- Twilight Commander Zarmok
 			creatureID = 258972,	-- Twilight Commander Zarmok
 			groups = {
 				i(274999),	-- Shadecaster's Leggings
@@ -242,6 +244,7 @@ instanceroot(3039, {	-- Krol'dok Stronghold
 			},
 		}),
 		e(3453, {	-- Handler Ashka
+			dungeonEncounterID = 3453,	-- Handler Ashka
 			creatureID = 259281,	-- War Handler Ashka
 			groups = {
 				i(275001),	-- Bloodied Gutslicer
@@ -250,6 +253,7 @@ instanceroot(3039, {	-- Krol'dok Stronghold
 			},
 		}),
 		e(3449, {	-- Nar'gurk
+			dungeonEncounterID = 3449,	-- Nar'gurk
 			creatureID = 258964,	-- Nar'gurk <The Corruptor>
 			groups = {
 				i(275004),	-- Chain of the Corruptor
@@ -258,6 +262,7 @@ instanceroot(3039, {	-- Krol'dok Stronghold
 			},
 		}),
 		e(3451, {	-- Overseer Mugg
+			dungeonEncounterID = 3451,	-- Overseer Mugg
 			creatureID = 258968,	-- Overlord Mugg
 			groups = {
 				i(275009),	-- Emblem of Slamming

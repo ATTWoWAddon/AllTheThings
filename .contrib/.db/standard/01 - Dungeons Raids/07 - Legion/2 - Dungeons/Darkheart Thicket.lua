@@ -71,12 +71,14 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				cr(96512, e(1654, {	-- Archdruid Glaidalis
+					dungeonEncounterID = 1836,	-- Archdruid Glaidalis
 					journalEncounterID = 1654,	-- Archdruid Glaidalis
 					groups = {
 						i(140653),	-- Pure Drop of Shaladrassil's Sap (druid appearance)
 					},
 				})),
 				cr(103344, e(1655, {	-- Oakheart
+					dungeonEncounterID = 1837,	-- Oakheart
 					journalEncounterID = 1655,	-- Oakheart
 					groups = {
 						i(137307),	-- Corrupted Knot
@@ -96,6 +98,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS, {
 				cr(99192, e(1657, {	-- Shade of Xavius
+					dungeonEncounterID = 1839,	-- Shade of Xavius
 					journalEncounterID = 1657,	-- Shade of Xavius
 					groups = {
 						ach(10784),	-- Heroic: Darkheart Thicket
@@ -135,6 +138,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					i(137308),	-- Clotted Sap of the Grove
 				})),
 				cr(99200, e(1656, {	-- Dresaron
+					dungeonEncounterID = 1838,	-- Dresaron
 					journalEncounterID = 1656,	-- Dresaron
 					groups = {
 						i(139082),	-- Bramblemail Greaves

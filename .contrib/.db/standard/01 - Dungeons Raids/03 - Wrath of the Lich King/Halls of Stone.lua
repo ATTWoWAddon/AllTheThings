@@ -18,6 +18,24 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[KRYSTALLUS] = 1994,	-- Krystallus
+	[MAIDEN_OF_GRIEF] = 1996,	-- Maiden of Grief
+	[TRIBUNAL_OF_AGES] = 1995,	-- Tribunal of Ages
+	[SJONNIR] = 1998,	-- Sjonnir the Ironshaper
+	-- #elseif MOP
+	[KRYSTALLUS] = { [DIFFICULTY.DUNGEON.NORMAL] = 563 },	-- Krystallus
+	[MAIDEN_OF_GRIEF] = { [DIFFICULTY.DUNGEON.NORMAL] = 565 },	-- Maiden of Grief
+	[TRIBUNAL_OF_AGES] = { [DIFFICULTY.DUNGEON.NORMAL] = 567 },	-- Tribunal of Ages
+	[SJONNIR] = { [DIFFICULTY.DUNGEON.NORMAL] = 569 },	-- Sjonnir the Ironshaper
+	-- #else
+	[KRYSTALLUS] = 563,	-- Krystallus
+	[MAIDEN_OF_GRIEF] = 565,	-- Maiden of Grief
+	[TRIBUNAL_OF_AGES] = 567,	-- Tribunal of Ages
+	[SJONNIR] = 569,	-- Sjonnir the Ironshaper
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[KRYSTALLUS] = 604,	-- Krystallus

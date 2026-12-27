@@ -86,6 +86,12 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[PUMMELER] = 2105,	-- Coin-Operated Crowd Pummeler
+	[AZEROKK] = 2106,	-- Azerokk
+	[RIXXA] = 2107,	-- Rixxa Fluxfume
+	[MOGUL] = 2108,	-- Mogul Razdunk
+}
 InstanceHelper.JournalEncounterIDs = {
 	[PUMMELER] = 2109,	-- Coin-Operated Crowd Pummeler
 	[AZEROKK] = 2114,	-- Azerokk

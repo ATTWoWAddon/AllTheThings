@@ -95,6 +95,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(1518, {	-- Amalgam of Souls
+					dungeonEncounterID = 1832,	-- Amalgam of Souls
 					journalEncounterID = 1518,	-- The Amalgam of Souls
 					creatureID = 98542,	-- Amalgam of Souls
 					groups = {
@@ -104,6 +105,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1653, {	-- Illysanna Ravencrest
+					dungeonEncounterID = 1833,	-- Ilysanna Ravencrest
 					journalEncounterID = 1653,	-- Illysanna Ravencrest
 					creatureID = 98696,	-- Illysanna Ravencrest
 					groups = {
@@ -113,6 +115,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1672, {	-- Lord Kur'talos Ravencrest
+					dungeonEncounterID = 1835,	-- Lord Kur'talos Ravencrest
 					journalEncounterID = 1672,	-- Lord Kur'talos Ravencrest
 					crs = {
 						98970,	-- Dantalionax
@@ -173,6 +176,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1664, {	-- Smashspite the Hateful
+					dungeonEncounterID = 1834,	-- Smashspite the Hateful
 					journalEncounterID = 1664,	-- Smashspite the Hateful
 					creatureID = 98949,	-- Smashspite the Hateful
 					groups = {

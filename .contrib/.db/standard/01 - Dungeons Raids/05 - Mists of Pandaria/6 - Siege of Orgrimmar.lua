@@ -1169,10 +1169,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 			}),
 			d(CURRENT_ALL_DIFFICULTIES, {				-- All Difficulties (Also placeholders for achievement criteria, do not delete!)
 				cr(71543, e(852, {	-- Immerseus
+					dungeonEncounterID = 1602,	-- Immerseus
 					journalEncounterID = 852,	-- Immerseus
 
 				})),
 				e(849, {	-- The Fallen Protectors
+					dungeonEncounterID = 1598,	-- Fallen Protectors
 					journalEncounterID = 849,	-- The Fallen Protectors
 					crs = {
 						71479,	-- He Softfoot [The Fallen Protectors]
@@ -1181,6 +1183,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					},
 				}),
 				e(866, {	-- Norushen
+					dungeonEncounterID = 1624,	-- Norushen
 					journalEncounterID = 866,	-- Norushen
 					crs = {
 						72276,	-- Amalgam of Corruption
@@ -1192,6 +1195,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					i(104163),	-- Gooey Sha-ling (PET!)
 				})),
 				cr(72249, e(881, {	-- Galakras
+					dungeonEncounterID = 1622,	-- Galakras
 					journalEncounterID = 881,	-- Galakras
 
 				})),
@@ -1204,28 +1208,34 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 
 				})),
 				cr(71515, e(850, {	-- General Nazgrim
+					dungeonEncounterID = 1603,	-- General Nazgrim
 					journalEncounterID = 850,	-- General Nazgrim
 
 				})),
 				cr(71454, e(846, {	-- Malkorok
+					dungeonEncounterID = 1595,	-- Malkorok
 					journalEncounterID = 846,	-- Malkorok
 
 				})),
 				cr(71889, e(870, {	-- Spoils of Pandaria (Secured Stockpile of Pandaren Spoils)
+					dungeonEncounterID = 1594,	-- Spoils of Pandaria
 					journalEncounterID = 870,	-- Spoils of Pandaria
 
 				})),
 				cr(71529, e(851, {	-- Thok the Bloodthirsty
+					dungeonEncounterID = 1599,	-- Thok the Bloodthirsty
 					journalEncounterID = 851,	-- Thok the Bloodthirsty
 
 				})),
 				cr(71504, e(865, {	-- Siegecrafter Blackfuse
+					dungeonEncounterID = 1601,	-- Siegecrafter Blackfuse
 					journalEncounterID = 865,	-- Siegecrafter Blackfuse
 					groups = {
 						i(104158),	-- Blackfuse Bombling (PET!)
 					},
 				})),
 				e(853, {	-- Paragons of the Klaxxi
+					dungeonEncounterID = 1593,	-- Paragons of the Klaxxi
 					journalEncounterID = 853,	-- Paragons of the Klaxxi
 					crs = {
 						71153,	-- Hisek the Swarmkeeper
@@ -1270,6 +1280,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					},
 				}),
 				cr(71865, e(869, {	-- Garrosh Hellscream
+					dungeonEncounterID = 1623,	-- Garrosh Hellscream
 					journalEncounterID = 869,	-- Garrosh Hellscream
 					groups = {
 						i(253242, {timeline = { ADDED_11_2_7 }}),	-- Horde Warlord's Throne (DECOR!)
@@ -2018,6 +2029,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					},
 				}),
 				cr(71734, e(867, {	-- Sha of Pride
+					dungeonEncounterID = 1604,	-- Sha of Pride
 					journalEncounterID = 867,	-- Sha of Pride
 					groups = {
 						ach(8521),	-- Swallow Your Pride
@@ -2027,12 +2039,14 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					ach(8530),	-- The Immortal Vanguard
 				})),
 				cr(71466, e(864, {	-- Iron Juggernaut
+					dungeonEncounterID = 1600,	-- Iron Juggernaut
 					journalEncounterID = 864,	-- Iron Juggernaut
 					groups = {
 						ach(8520),	-- Fire in the Hole!
 					},
 				})),
 				cr(71859, e(856, {	-- Kor'kron Dark Shaman (Earthbreaker Haromm)
+					dungeonEncounterID = 1606,	-- Kor'kron Dark Shaman
 					journalEncounterID = 856,	-- Kor'kron Dark Shaman
 					crs = {
 						71859,	-- Earthbreaker Haromm

@@ -16,6 +16,11 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[MENNU] = 1939,	-- Mennu the Betrayer
+	[ROKMAR] = 1941,	-- Rokmar the Crackler
+	[QUAGMIRRAN] = 1940,	-- Quagmirran
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[MENNU] = 570,	-- Mennu the Betrayer

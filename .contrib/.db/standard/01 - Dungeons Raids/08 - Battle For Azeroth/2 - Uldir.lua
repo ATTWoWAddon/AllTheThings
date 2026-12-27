@@ -169,6 +169,16 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[TALOC] = 2144,	-- Taloc
+	[MOTHER] = 2141,	-- MOTHER
+	[FETID_DEVOURER] = 2128,	-- Fetid Devourer
+	[ZEKVOZ] = 2136,	-- Zek'voz
+	[VECTIS] = 2134,	-- Vectis
+	[ZUL] = 2145,	-- Zul
+	[MYTHRAX] = 2135,	-- Mythrax
+	[GHUUN] = 2122,	-- G'huun
+}
 InstanceHelper.JournalEncounterIDs = {
 	[TALOC] = 2168,	-- Taloc
 	[MOTHER] = 2167,	-- MOTHER

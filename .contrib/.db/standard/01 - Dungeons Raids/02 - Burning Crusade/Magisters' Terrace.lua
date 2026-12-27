@@ -18,6 +18,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[SELIN] = 1897,	-- Selin Fireheart
+	[VEXALLUS] = 1898,	-- Vexallus
+	[DELRISSA] = 1895,	-- Priestess Delrissa
+	[KAEL] = 1894,	-- Kael'thas Sunstrider
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[SELIN] = 530,	-- Selin Fireheart

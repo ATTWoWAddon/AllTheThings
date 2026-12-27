@@ -197,6 +197,16 @@ local TIMELINE_UNAVAILABLE_MYTHICPLUS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[GOBBAMAK] = 2290,	-- King Gobbamak
+	[GUNKER] = 2292,	-- Gunker
+	[TRIXIENAENO] = 2312,	-- Trixie & Naeno
+	[HK8] = 2291,	-- HK-8 Aerial Oppression Unit
+	[TUSSLETONKS] = 2257,	-- Tussle Tonks
+	[KUJO] = 2258,	-- K.U.-J.0.
+	[MACHINIST] = 2259,	-- Machinist's Garden
+	[KING] = 2260,	-- King Mechagon
+}
 InstanceHelper.JournalEncounterIDs = {
 	[GOBBAMAK] = 2357,	-- King Gobbamak
 	[GUNKER] = 2358,	-- Gunker

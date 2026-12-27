@@ -577,6 +577,7 @@ instanceroot(231, {	-- Gnomeregan
 			},
 		}),
 		e(419, {	-- Grubbis
+			dungeonEncounterID = 2768,	-- Grubbis
 			creatureID = 7361,
 			groups = {
 				i(9445),	-- Grubbis Paws
@@ -591,6 +592,7 @@ instanceroot(231, {	-- Gnomeregan
 		MATRIX_PUNCHOGRAPH_B,
 		MATRIX_PUNCHOGRAPH_C,
 		e(420, {	-- Viscous Fallout
+			dungeonEncounterID = 2769,	-- Viscous Fallout
 			creatureID = 7079,
 			groups = {
 				i(9452),	-- Hydrocane
@@ -599,6 +601,7 @@ instanceroot(231, {	-- Gnomeregan
 			},
 		}),
 		e(421, {	-- Electrocutioner 6000
+			dungeonEncounterID = 2770,	-- Electrocutioner 6000
 			creatureID = 6235,
 			groups = {
 				i(6893, {	-- Workshop Key
@@ -611,6 +614,7 @@ instanceroot(231, {	-- Gnomeregan
 		}),
 		MATRIX_PUNCHOGRAPH_D,
 		e(418, {	-- Crowd Pummeler 9-60
+			dungeonEncounterID = 2771,	-- Crowd Pummeler 9-60
 			creatureID = 6229,
 			groups = {
 				i(9449),	-- Manual Crowd Pummeler
@@ -632,6 +636,7 @@ instanceroot(231, {	-- Gnomeregan
 			}),
 		}),
 		e(422, {	-- Mekgineer Thermaplugg
+			dungeonEncounterID = 2772,	-- Mekgineer Thermaplugg
 			creatureID = 7800,
 			groups = {
 				i(9459),	-- Thermaplugg's Left Arm

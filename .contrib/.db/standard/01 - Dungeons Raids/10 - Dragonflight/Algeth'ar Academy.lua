@@ -36,6 +36,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2509, {	-- Vexamus
+					dungeonEncounterID = 2562,	-- Vexamus
 					journalEncounterID = 2509,	-- Vexamus
 					crs = {
 						189668,	-- Professor Maxdormu
@@ -50,6 +51,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2512, {	-- Overgrown Ancient
+					dungeonEncounterID = 2563,	-- Overgrown Ancient
 					journalEncounterID = 2512,	-- Overgrown Ancient
 					crs = { 196482 },	-- Overgrown Ancient
 					groups = {
@@ -62,6 +64,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2495, {	-- Crawth
+					dungeonEncounterID = 2564,	-- Crawth
 					journalEncounterID = 2495,	-- Crawth
 					crs = { 191736 },	-- Crawth
 					groups = {
@@ -74,6 +77,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2514, {	-- Echo of Doragosa
+					dungeonEncounterID = 2565,	-- Echo of Doragosa
 					journalEncounterID = 2514,	-- Echo of Doragosa
 					crs = { 190609 },	-- Echo of Doragosa
 					groups = {

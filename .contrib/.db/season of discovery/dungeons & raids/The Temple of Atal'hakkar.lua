@@ -452,6 +452,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			},
 		}),
 		e(457, {	-- Avatar of Hakkar
+			dungeonEncounterID = 492,	-- Avatar of Hakkar
 			crs = {
 				8443,	-- Avatar of Hakkar
 				8440,	-- Shade of Hakkar
@@ -504,6 +505,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			},
 		}),
 		e(463, {	-- Shade of Erankikus
+			dungeonEncounterID = 493,	-- Shade of Eranikus
 			creatureID = 5709,
 			groups = {
 				ach(641),	-- Sunken Temple

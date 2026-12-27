@@ -20,6 +20,29 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[NADOX] = 1969,	-- Elder Nadox
+	[TALDARAM] = 1966,	-- Prince Taldaram
+	[JEDOGA] = 1967,	-- Jedoga Shadowseeker
+	-- #elseif MOP
+	[NADOX] = { [DIFFICULTY.DUNGEON.NORMAL] = 212 },	-- Elder Nadox
+	[TALDARAM] = { [DIFFICULTY.DUNGEON.NORMAL] = 213 },	-- Prince Taldaram
+	[JEDOGA] = { [DIFFICULTY.DUNGEON.NORMAL] = 214 },	-- Jedoga Shadowseeker
+	-- #else
+	[NADOX] = 212,	-- Elder Nadox
+	[TALDARAM] = 213,	-- Prince Taldaram
+	[JEDOGA] = 214,	-- Jedoga Shadowseeker
+	-- #endif
+	[AMANITAR] = { [DIFFICULTY.DUNGEON.HEROIC] = 1989 },	-- Amanitar
+	-- #if RETAIL
+	[VOLAZJ] = 1968,	-- Herald Volazj
+	-- #elseif MOP
+	[VOLAZJ] = { [DIFFICULTY.DUNGEON.NORMAL] = 215 },	-- Herald Volazj
+	-- #else
+	[VOLAZJ] = 215,	-- Herald Volazj
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[NADOX] = 580,	-- Elder Nadox

@@ -468,6 +468,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					}),
 				}),
 				e(192, {	-- Beth'tilac
+					dungeonEncounterID = 1197,	-- Beth'tilac
 					journalEncounterID = 192,	-- Beth'tilac
 					creatureID = 52498,
 					groups = {
@@ -506,6 +507,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(193, {	-- Lord Rhyolith
+					dungeonEncounterID = 1204,	-- Lord Rhyolith
 					journalEncounterID = 193,	-- Lord Rhyolith
 					creatureID = 52558,
 					groups = {
@@ -527,6 +529,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(194, {	-- Alysrazor
+					dungeonEncounterID = 1206,	-- Alysrazor
 					journalEncounterID = 194,	-- Alysrazor
 					creatureID = 52530,
 					groups = {
@@ -554,6 +557,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(195, {	-- Shannox
+					dungeonEncounterID = 1205,	-- Shannox
 					journalEncounterID = 195,	-- Shannox
 					creatureID = 53691,
 					groups = {
@@ -585,6 +589,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(196, {	-- Baleroc, the Gatekeeper
+					dungeonEncounterID = 1200,	-- Baleroc
 					journalEncounterID = 196,	-- Baleroc, the Gatekeeper
 					creatureID = 53494,
 					groups = {
@@ -595,6 +600,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(197, {	-- Majordomo Staghelm
+					dungeonEncounterID = 1185,	-- Majordomo Staghelm
 					journalEncounterID = 197,	-- Majordomo Staghelm
 					creatureID = 52571,
 					groups = {
@@ -610,6 +616,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(198, {	-- Ragnaros
+					dungeonEncounterID = 1203,	-- Ragnaros
 					journalEncounterID = 198,	-- Ragnaros
 					creatureID = 52409,
 					groups = {

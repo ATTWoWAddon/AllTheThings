@@ -21,6 +21,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2580, {	-- Speaker Shadowcrown
+					dungeonEncounterID = 2837,	-- Speaker Shadowcrown
 					journalEncounterID = 2580,	-- Speaker Shadowcrown
 					crs = { 211087 },	-- Speaker Shadowcrown
 					groups = {
@@ -33,6 +34,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2581, {	-- Anub'ikkaj
+					dungeonEncounterID = 2838,	-- Anub'ikkaj
 					journalEncounterID = 2581,	-- Anub'ikkaj
 					crs = { 211089 },	-- Anub'ikkaj
 					groups = {
@@ -47,6 +49,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2593, {	-- Rasha'nan
+					dungeonEncounterID = 2839,	-- Rasha'nan
 					journalEncounterID = 2593,	-- Rasha'nan
 					crs = { 213937 },	-- Rasha'nan
 					groups = {

@@ -771,6 +771,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			-- #endif
 			e(1553, {	-- Attumen The Huntsman
+				dungeonEncounterID = 652,	-- Attumen the Huntsman
 				-- #if RETAIL
 				journalEncounterID = 1553,	-- Attumen the Huntsman
 				-- #endif
@@ -800,6 +801,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1554, {	-- Moroes
+				dungeonEncounterID = 653,	-- Moroes
 				-- #if RETAIL
 				journalEncounterID = 1554,	-- Moroes
 				-- #endif
@@ -828,6 +830,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1555, {	-- Maiden of Virtue
+				dungeonEncounterID = 654,	-- Maiden of Virtue
 				-- #if RETAIL
 				journalEncounterID = 1555,	-- Maiden of Virtue
 				-- #endif
@@ -852,6 +855,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1556, {	-- Opera Hall
+				dungeonEncounterID = 655,	-- Opera Hall
 				-- #if RETAIL
 				journalEncounterID = 1556,	-- Opera Hall
 				-- #endif
@@ -973,6 +977,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1557, {	-- The Curator
+				dungeonEncounterID = 656,	-- The Curator
 				-- #if RETAIL
 				journalEncounterID = 1557,	-- The Curator
 				-- #endif
@@ -999,6 +1004,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1560, {	-- Terestian Illhoof
+				dungeonEncounterID = 657,	-- Terestian Illhoof
 				-- #if RETAIL
 				journalEncounterID = 1560,	-- Terestian Illhoof
 				-- #endif
@@ -1034,6 +1040,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1559, {	-- Shade of Aran
+				dungeonEncounterID = 658,	-- Shade of Aran
 				-- #if RETAIL
 				journalEncounterID = 1559,	-- Shade of Aran
 				-- #endif
@@ -1061,6 +1068,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1561, {	-- Netherspite
+				dungeonEncounterID = 659,	-- Netherspite
 				-- #if RETAIL
 				journalEncounterID = 1561,	-- Netherspite
 				-- #endif
@@ -1085,6 +1093,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1562, {	-- Chess Event
+				dungeonEncounterID = 660,	-- Chess Event
 				-- #if RETAIL
 				journalEncounterID = 1562,	-- Chess Event
 				-- #endif
@@ -1109,6 +1118,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1563, {	-- Prince Malchezaar
+				dungeonEncounterID = 661,	-- Prince Malchezaar
 				-- #if RETAIL
 				journalEncounterID = 1563,	-- Prince Malchezaar
 				-- #endif

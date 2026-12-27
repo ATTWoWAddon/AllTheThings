@@ -42,6 +42,12 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[VIGILANT] = 1686,	-- Vigilant Kaathar
+	[SOULBINDER] = 1685,	-- Soulbinder Nyami
+	[AZZAKEL] = 1678,	-- Azzakel, Vanguard of the Legion
+	[TERONGOR] = 1714,	-- Teron'gor
+}
 InstanceHelper.JournalEncounterIDs = {
 	[VIGILANT] = 1185,	-- Vigilant Kaathar
 	[SOULBINDER] = 1186,	-- Soulbinder Nyami

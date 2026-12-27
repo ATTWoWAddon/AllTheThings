@@ -20931,7 +20931,7 @@ i(174768,{b=1,cost={{"i",174758,6}},spellID=316387}),
 i(174758,{b=1,spellID=316373})})}}),
 m(1527,{awp=80300,cr=162419,icon=3196264,lvl=50,petBattleLvl=25,g={
 h(-61,{isRaid=1,g={
-e(2381,{coords=15270457001610,isRaid=1,isWeekly=1,journalEncounterID=2381,npcID=160970,questID=55466,g={
+e(2381,{coords=15270457001610,dungeonEncounterID=2353,isRaid=1,isWeekly=1,journalEncounterID=2381,npcID=160970,questID=55466,g={
 s(108510,174258,{b=1,f=7,loc=40,lvl=50}),
 s(108478,174250,{b=1,f=6,loc=40,lvl=50}),
 s(108426,174237,{b=1,f=4,loc=46,lvl=50}),
@@ -21390,7 +21390,7 @@ i(173376,{f=55,spellID=311647}),
 i(173377,{b=1,f=55,spellID=311647})})}}),
 m(1530,{awp=80300,cr=163463,icon=3196265,lvl=50,maps={1579},petBattleLvl=24,g={
 h(-61,{isRaid=1,g={
-e(2378,{coords=15300059005640,isRaid=1,isWeekly=1,journalEncounterID=2378,npcID=154638,questID=58705,g={
+e(2378,{coords=15300059005640,dungeonEncounterID=2351,isRaid=1,isWeekly=1,journalEncounterID=2378,npcID=154638,questID=58705,g={
 s(108450,174243,{b=1,f=5,loc=40,lvl=50}),
 s(108414,174234,{b=1,f=4,loc=40,lvl=50}),
 s(108534,174264,{b=1,f=7,loc=46,lvl=50}),

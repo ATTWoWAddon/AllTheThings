@@ -34,6 +34,9 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[NYMRISSA] = 3379,	-- Nymrissa Wavecaller
+}
 InstanceHelper.JournalEncounterIDs = {
 	[NYMRISSA] = 2849,	-- Nymrissa Wavecaller
 }

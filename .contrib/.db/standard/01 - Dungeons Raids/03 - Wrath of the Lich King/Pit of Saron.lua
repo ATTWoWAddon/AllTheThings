@@ -19,6 +19,21 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[GARFROST] = 1999,	-- Forgemaster Garfrost
+	[ICK_AND_KRICK] = 2001,	-- Ick and Krick
+	[TYRANNUS] = 2000,	-- Scourgelord Tyrannus
+	-- #elseif MOP
+	[GARFROST] = { [DIFFICULTY.DUNGEON.NORMAL] = 833 },	-- Forgemaster Garfrost
+	[ICK_AND_KRICK] = { [DIFFICULTY.DUNGEON.NORMAL] = 835 },	-- Krick
+	[TYRANNUS] = { [DIFFICULTY.DUNGEON.NORMAL] = 837 },	-- Scourgelord Tyrannus
+	-- #else
+	[GARFROST] = 833,	-- Forgemaster Garfrost
+	[ICK_AND_KRICK] = 835,	-- Krick
+	[TYRANNUS] = 837,	-- Overlrod Tyrannus
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[GARFROST] = 608,	-- Forgemaster Garfrost

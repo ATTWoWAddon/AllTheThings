@@ -112,6 +112,11 @@ local SARTH_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_
 		}),
 	}),
 	e(1616, {	-- Sartharion
+		-- #if WRATH
+		dungeonEncounterID = 742,	-- Sartharion
+		-- #else
+		dungeonEncounterID = 1090,	-- Sartharion
+		-- #endif
 		-- #if RETAIL
 		journalEncounterID = 1616,	-- Sartharion
 		-- #endif

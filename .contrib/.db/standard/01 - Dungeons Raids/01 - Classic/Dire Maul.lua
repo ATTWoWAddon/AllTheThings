@@ -1257,6 +1257,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						}),
 					}),
 					e(404, {	-- Lethtendris
+						dungeonEncounterID = 345,	-- Lethtendris
 						-- #if AFTER MOP
 						journalEncounterID = 404,	-- Lethtendris
 						-- #endif
@@ -1270,6 +1271,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(403, {	-- Hydrospawn
+						dungeonEncounterID = 344,	-- Hydrospawn
 						-- #if AFTER MOP
 						journalEncounterID = 403,	-- Hydrospawn
 						-- #endif
@@ -1285,6 +1287,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(402, {	-- Zevrim Thornhoof
+						dungeonEncounterID = 343,	-- Zevrim Thornhoof
 						-- #if AFTER MOP
 						journalEncounterID = 402,	-- Zevrim Thornhoof
 						-- #endif
@@ -1349,6 +1352,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					})),
 					e(405, {	-- Alzzin the Wildshaper
+						dungeonEncounterID = 346,	-- Alzzin the Wildshaper
 						-- #if AFTER MOP
 						journalEncounterID = 405,	-- Alzzin the Wildshaper
 						-- #endif
@@ -1456,6 +1460,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(411, {	-- Guard Mol'dar
+						dungeonEncounterID = 362,	-- Guard Mol'dar
 						-- #if AFTER MOP
 						journalEncounterID = 411,	-- Guard Mol'dar
 						-- #endif
@@ -1477,6 +1482,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(412, {	-- Stomper Kreeg
+						dungeonEncounterID = 363,	-- Stomper Kreeg
 						-- #if AFTER MOP
 						journalEncounterID = 412,	-- Stomper Kreeg
 						-- #endif
@@ -1498,6 +1504,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(413, {	-- Guard Fengus
+						dungeonEncounterID = 364,	-- Guard Fengus
 						-- #if AFTER MOP
 						journalEncounterID = 413,	-- Guard Fengus
 						-- #endif
@@ -1517,6 +1524,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						-- #endif
 					}),
 					e(414, {	-- Guard Slip'kik
+						dungeonEncounterID = 365,	-- Guard Slip'kik
 						-- #if AFTER MOP
 						journalEncounterID = 414,	-- Guard Slip'kik
 						-- #endif
@@ -1571,6 +1579,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(415, {	-- Captain Kromcrush
+						dungeonEncounterID = 366,	-- Captain Kromcrush
 						-- #if AFTER MOP
 						journalEncounterID = 415,	-- Captain Kromcrush
 						-- #endif
@@ -1598,6 +1607,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(416, {	-- Cho'Rush the Observer
+						dungeonEncounterID = 367,	-- Cho'Rush the Observer
 						-- #if AFTER MOP
 						journalEncounterID = 416,	-- Cho'Rush the Observer
 						-- #endif
@@ -1614,6 +1624,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(417, {	-- King Gordok
+						dungeonEncounterID = 368,	-- King Gordok
 						-- #if AFTER MOP
 						journalEncounterID = 417,	-- King Gordok
 						-- #endif
@@ -1736,6 +1747,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						}),
 					}),
 					e(408, {	-- Magister Kalendris
+						dungeonEncounterID = 348,	-- Magister Kalendris
 						-- #if AFTER MOP
 						journalEncounterID = 408,	-- Magister Kalendris
 						-- #endif
@@ -1757,6 +1769,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						}),
 					}),
 					e(407, {	-- Illyanna Ravenoak
+						dungeonEncounterID = 347,	-- Illyanna Ravenoak
 						-- #if AFTER MOP
 						journalEncounterID = 407,	-- Illyanna Ravenoak
 						-- #endif
@@ -1772,6 +1785,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(406, {	-- Tendris Warpwood
+						dungeonEncounterID = 350,	-- Tendris Warpwood
 						-- #if AFTER MOP
 						journalEncounterID = 406,	-- Tendris Warpwood
 						-- #endif
@@ -1784,6 +1798,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(409, {	-- Immol'thar
+						dungeonEncounterID = 349,	-- Immol'thar
 						-- #if AFTER MOP
 						journalEncounterID = 409,	-- Immol'thar
 						-- #endif
@@ -1845,6 +1860,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(410, {	-- Prince Tortheldrin
+						dungeonEncounterID = 361,	-- Prince Tortheldrin
 						-- #if AFTER MOP
 						journalEncounterID = 410,	-- Prince Tortheldrin
 						-- #endif

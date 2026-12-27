@@ -18,6 +18,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[SHA_OF_DOUBT] = 1439,	-- Sha of Doubt
+	[LIU_FLAMEHEART] = 1416,	-- Liu Flameheart
+	[STONESTEP] = 1417,	-- Lorewalker Stonestep
+	[WISE_MARI] = 1418,	-- Wise Mari
+}
 InstanceHelper.JournalEncounterIDs = {
 	[SHA_OF_DOUBT] = 335,	-- Sha of Doubt
 	[LIU_FLAMEHEART] = 658,	-- Liu Flameheart

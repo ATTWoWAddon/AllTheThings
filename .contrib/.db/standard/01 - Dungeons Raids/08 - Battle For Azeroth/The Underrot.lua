@@ -54,6 +54,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				e(2157, {	-- Elder Leaxa
+					dungeonEncounterID = 2111,	-- Elder Leaxa
 					journalEncounterID = 2157,	-- Elder Leaxa
 					crs = {
 						131318,	-- Elder Leaxa <Voice of G'huun>
@@ -68,6 +69,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2131, {	-- Cragmaw the Infested
+					dungeonEncounterID = 2118,	-- Cragmaw the Infested
 					journalEncounterID = 2131,	-- Cragmaw the Infested
 					crs = {
 						131817,	-- Cragmaw the Infested
@@ -86,6 +88,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2130, {	-- Sporecaller Zancha
+					dungeonEncounterID = 2112,	-- Sporecaller Zancha
 					journalEncounterID = 2130,	-- Sporecaller Zancha
 					crs = {
 						131383,	-- Sporecaller Zancha
@@ -102,6 +105,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2158, {	-- Unbound Abomination
+					dungeonEncounterID = 2123,	-- Unbound Abomination
 					journalEncounterID = 2158,	-- Unbound Abomination
 					crs = {
 						133007,	-- Unbound Abomination

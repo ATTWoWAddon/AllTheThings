@@ -824,6 +824,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(419, {	-- Grubbis
+				-- #if CLASSIC
+				dungeonEncounterID = 2768,	-- Grubbis
+				-- #else
+				dungeonEncounterID = 379,	-- Grubbis
+				-- #endif
 				-- #if AFTER MOP
 				journalEncounterID = 419,	-- Grubbis
 				-- #endif
@@ -850,6 +855,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(420, {	-- Viscous Fallout
+				-- #if CLASSIC
+				dungeonEncounterID = 2769,	-- Viscous Fallout
+				-- #else
+				dungeonEncounterID = 378,	-- Viscous Fallout
+				-- #endif
 				-- #if AFTER MOP
 				journalEncounterID = 420,	-- Viscous Fallout
 				-- #endif
@@ -870,6 +880,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(421, {	-- Electrocutioner 6000
+				-- #if CLASSIC
+				dungeonEncounterID = 2770,	-- Electrocutioner 6000
+				-- #else
+				dungeonEncounterID = 380,	-- Electrocutioner 6000
+				-- #endif
 				-- #if AFTER MOP
 				journalEncounterID = 421,	-- Electrocutioner 6000
 				-- #endif
@@ -892,6 +907,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			MATRIX_PUNCHOGRAPH_D,
 			e(418, {	-- Crowd Pummeler 9-60
+				-- #if CLASSIC
+				dungeonEncounterID = 2771,	-- Crowd Pummeler 9-60
+				-- #else
+				dungeonEncounterID = 381,	-- Crowd Pummeler 9-60
+				-- #endif
 				-- #if AFTER MOP
 				journalEncounterID = 418,	-- Crowd Pummeler 9-60
 				-- #endif
@@ -919,6 +939,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			e(422, {	-- Mekgineer Thermaplugg
+				-- #if CLASSIC
+				dungeonEncounterID = 2772,	-- Mekgineer Thermaplugg
+				-- #else
+				dungeonEncounterID = 382,	-- Mekgineer Thermaplugg
+				-- #endif
 				-- #if AFTER MOP
 				journalEncounterID = 422,	-- Mekgineer Thermaplugg
 				-- #endif

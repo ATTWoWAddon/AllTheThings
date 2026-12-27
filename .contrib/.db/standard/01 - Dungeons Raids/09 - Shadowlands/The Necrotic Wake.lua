@@ -47,6 +47,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2395, {	-- Blightbone
+					dungeonEncounterID = 2387,	-- Blightbone
 					journalEncounterID = 2395,	-- Blightbone
 					crs = { 162691 },	-- Blightbone
 					groups = {
@@ -69,6 +70,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2391, {	-- Amarth, The Harvester
+					dungeonEncounterID = 2388,	-- Amarth, The Harvester
 					journalEncounterID = 2391,	-- Amarth, The Harvester
 					crs = { 163157 },	-- Amarth, The Harvester
 					groups = {
@@ -90,6 +92,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2392, {	-- Surgeon Stitchflesh
+					dungeonEncounterID = 2389,	-- Surgeon Stitchflesh
 					journalEncounterID = 2392,	-- Surgeon Stitchflesh
 					crs = {
 						162689,	-- Surgeon Stitchflesh
@@ -116,6 +119,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2396, {	-- Nalthor the Rimebinder
+					dungeonEncounterID = 2390,	-- Nalthor the Rimebinder
 					journalEncounterID = 2396,	-- Nalthor the Rimebinder
 					crs = { 162693 },	-- Nalthor the Rimebinder
 					groups = {

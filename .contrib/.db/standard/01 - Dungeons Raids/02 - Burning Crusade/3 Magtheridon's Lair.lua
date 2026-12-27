@@ -86,6 +86,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				}),
 			}),
 			e(1566, {
+				dungeonEncounterID = 651,	-- Magtheridon
 				-- #if RETAIL
 				journalEncounterID = 1566,	-- Magtheridon
 				-- #endif

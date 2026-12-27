@@ -18,6 +18,24 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[TROLLGORE] = 1974,	-- Trollgore
+	[NOVOS] = 1976,	-- Novos the Summoner
+	[KING_DRED] = 1977,	-- King Dred
+	[THARONJA] = 1975,	-- The Prophet Tharon'ja
+	-- #elseif MOP
+	[TROLLGORE] = { [DIFFICULTY.DUNGEON.NORMAL] = 369 },	-- Trollgore
+	[NOVOS] = { [DIFFICULTY.DUNGEON.NORMAL] = 371 },	-- Novos the Summoner
+	[KING_DRED] = { [DIFFICULTY.DUNGEON.NORMAL] = 373 },	-- King Dred
+	[THARONJA] = { [DIFFICULTY.DUNGEON.NORMAL] = 375 },	-- The Prophet Tharon'ja
+	-- #else
+	[TROLLGORE] = 369,	-- Trollgore
+	[NOVOS] = 371,	-- Novos the Summoner
+	[KING_DRED] = 373,	-- King Dred
+	[THARONJA] = 375,	-- The Prophet Tharon'ja
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[TROLLGORE] = 588,	-- Trollgore

@@ -14,6 +14,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				n(VH_FINAL_WAVE_BOSS, {
 					cr(102387, e(1697, {	-- Sael'orn
+						dungeonEncounterID = 1851,	-- Sael'orn
 						journalEncounterID = 1697,	-- Sael'orn
 						groups = {
 							ach(10798),	-- Assault on Violet Hold
@@ -24,6 +25,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						},
 					})),
 					cr(102446, e(1711, {	-- Fel Lord Betrug
+						dungeonEncounterID = 1856,	-- Fel Lord Betrug
 						journalEncounterID = 1711,	-- Fel Lord Betrug
 						groups = {
 							ach(10798),	-- Assault on Violet Hold
@@ -38,6 +40,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				n(VH_WAVE_6_BOSS, {
 					cr(102431, e(1702, {	-- Blood-Princess Thal'ena
+						dungeonEncounterID = 1855,	-- Blood-Princess Thal'ena
 						journalEncounterID = 1702,	-- Blood-Princess Thal'ena
 						groups = {
 							i(137461),	-- Breathless Choker
@@ -52,6 +55,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						},
 					})),
 					cr(101995, e(1693, {	-- Festerface
+						dungeonEncounterID = 1848,	-- Festerface
 						journalEncounterID = 1693,	-- Festerface
 						groups = {
 							i(137438),	-- Band of Decaying Rubies
@@ -68,6 +72,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						},
 					})),
 					cr(101976, e(1688, {	-- Millificent Manastorm
+						dungeonEncounterID = 1847,	-- Millificent Manastorm
 						journalEncounterID = 1688,	-- Millificent Manastorm
 						groups = {
 							i(137442),	-- Compact Trifold Wristbands
@@ -87,6 +92,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				}),
 				n(VH_WAVE_12_BOSS, {
 					cr(101951, e(1694, {	-- Shivermaw
+						dungeonEncounterID = 1845,	-- Shivermaw
 						journalEncounterID = 1694,	-- Shivermaw
 						groups = {
 							i(134493),	-- Band of Crystalline Bone
@@ -101,6 +107,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						},
 					})),
 					cr(101950, e(1686, {	-- Mindflayer Kaahrj
+						dungeonEncounterID = 1846,	-- Mindflayer Kaahrj
 						journalEncounterID = 1686,	-- Mindflayer Kaahrj
 						groups = {
 							i(134498),	-- Chain of a Hundred Maws
@@ -114,6 +121,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						},
 					})),
 					cr(102246, e(1696, {	-- Anub'esset
+						dungeonEncounterID = 1852,	-- Anub'esset
 						journalEncounterID = 1696,	-- Anub'esset
 						groups = {
 							i(137424),	-- Burrow-Dweller Leggings

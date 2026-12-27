@@ -89,6 +89,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 			}),
 			-- #endif
 			e(1567, {	-- Hydross the Unstable
+				dungeonEncounterID = 623,	-- Hydross the Unstable
 				-- #if RETAIL
 				journalEncounterID = 1567,	-- Hydross the Unstable
 				-- #endif
@@ -123,6 +124,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1568, {	-- The Lurker Below
+				dungeonEncounterID = 624,	-- The Lurker Below
 				-- #if RETAIL
 				journalEncounterID = 1568,	-- The Lurker Below
 				-- #endif
@@ -157,6 +159,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1569, {	-- Leotheras the Blind
+				dungeonEncounterID = 625,	-- Leotheras the Blind
 				-- #if RETAIL
 				journalEncounterID = 1569,	-- Leotheras the Blind
 				-- #endif
@@ -180,6 +183,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1570, {	-- Fathom-Lord Karathress
+				dungeonEncounterID = 626,	-- Fathom-Lord Karathress
 				-- #if RETAIL
 				journalEncounterID = 1570,	-- Fathom-Lord Karathress
 				-- #endif
@@ -205,6 +209,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1571, {	-- Morogrim Tidewalker
+				dungeonEncounterID = 627,	-- Morogrim Tidewalker
 				-- #if RETAIL
 				journalEncounterID = 1571,	-- Morogrim Tidewalker
 				-- #endif
@@ -231,6 +236,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1572, {	-- Lady Vashj
+				dungeonEncounterID = 628,	-- Lady Vashj
 				-- #if RETAIL
 				journalEncounterID = 1572,	-- Lady Vashj
 				-- #endif

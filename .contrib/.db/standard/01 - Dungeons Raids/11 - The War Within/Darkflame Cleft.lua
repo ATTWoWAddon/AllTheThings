@@ -44,6 +44,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2569, {	-- Ol' Waxbeard
+					dungeonEncounterID = 2829,	-- Ol' Waxbeard
 					journalEncounterID = 2569,	-- Ol' Waxbeard
 					crs = { 210153 },	-- Ol' Waxbeard
 					groups = {
@@ -55,6 +56,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2559, {	-- Blazikon
+					dungeonEncounterID = 2826,	-- Blazikon
 					journalEncounterID = 2559,	-- Blazikon
 					crs = { 208743 },	-- Blazikon
 					groups = {
@@ -67,6 +69,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2560, {	-- The Candle King
+					dungeonEncounterID = 2787,	-- The Candle King
 					journalEncounterID = 2560,	-- The Candle King
 					crs = { 208745 },	-- The Candle King
 					groups = {
@@ -79,6 +82,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2561, {	-- The Darkness
+					dungeonEncounterID = 2788,	-- The Darkness
 					journalEncounterID = 2561,	-- The Darkness
 					crs = { 208747 },	-- The Darkness
 					groups = {

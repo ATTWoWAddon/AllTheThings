@@ -16,6 +16,11 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[CAPACITUS] = 1932,	-- Mechano-Lord Capacitus
+	[SEPETHREA] = 1930,	-- Nethermancer Sepethrea
+	[PATHALEON] = 1931,	-- Pathaleon the Calculator
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[CAPACITUS] = 563,	-- Mechano-Lord Capacitus

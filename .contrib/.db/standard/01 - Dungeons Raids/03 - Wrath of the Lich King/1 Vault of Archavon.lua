@@ -48,6 +48,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					},
 				})),
 				applyclassicphase(WRATH_PHASE_THREE, e(1599, {	-- Koralon the Flame Watcher
+					-- #if WRATH
+					dungeonEncounterID = 776,	-- Koralon the Flame Watcher
+					-- #else
+					dungeonEncounterID = 1128,	-- Koralon the Flame Watcher
+					-- #endif
 					-- #if RETAIL
 					journalEncounterID = 1599,	-- Koralon the Flame Watcher
 					-- #endif
@@ -219,6 +224,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					},
 				})),
 				applyclassicphase(WRATH_PHASE_TWO, e(1598, {	-- Emalon the Storm Watcher
+					-- #if WRATH
+					dungeonEncounterID = 774,	-- Emalon the Storm Watcher
+					-- #else
+					dungeonEncounterID = 1127,	-- Emalon the Storm Watcher
+					-- #endif
 					-- #if RETAIL
 					journalEncounterID = 1598,	-- Emalon the Storm Watcher
 					-- #endif
@@ -345,6 +355,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					},
 				})),
 				applyclassicphase(WRATH_PHASE_FOUR, e(1600, {	-- Toravon the Ice Watcher
+					-- #if WRATH
+					dungeonEncounterID = 885,	-- Toravon the Ice Watcher
+					-- #else
+					dungeonEncounterID = 1129,	-- Toravon the Ice Watcher
+					-- #endif
 					-- #if RETAIL
 					journalEncounterID = 1600,	-- Toravon the Ice Watcher
 					-- #endif
@@ -472,6 +487,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					},
 				})),
 				e(1597, {	-- Archavon the Stone Watcher
+					-- #if WRATH
+					dungeonEncounterID = 772,	-- Archavon the Stone Watcher
+					-- #else
+					dungeonEncounterID = 1126,	-- Archavon the Stone Watcher
+					-- #endif
 					-- #if RETAIL
 					journalEncounterID = 1597,	-- Archavon the Stone Watcher
 					-- #endif

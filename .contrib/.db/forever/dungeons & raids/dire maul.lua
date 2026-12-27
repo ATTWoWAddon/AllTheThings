@@ -860,6 +860,7 @@ instanceroot(230, {	-- Dire Maul
 					}),
 				}),
 				e(404, {	-- Lethtendris
+					dungeonEncounterID = 345,	-- Lethtendris
 					creatureID = 14327,
 					groups = {
 						i(18426),	-- Lethtendris's Web
@@ -870,6 +871,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(403, {	-- Hydrospawn
+					dungeonEncounterID = 344,	-- Hydrospawn
 					creatureID = 13280,
 					groups = {
 						i(18299),	-- Hydrospawn Essence
@@ -882,6 +884,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(402, {	-- Zevrim Thornhoof
+					dungeonEncounterID = 343,	-- Zevrim Thornhoof
 					creatureID = 11490,
 					groups = {
 						i(18308),	-- Clever Hat
@@ -916,6 +919,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(405, {	-- Alzzin the Wildshaper
+					dungeonEncounterID = 346,	-- Alzzin the Wildshaper
 					creatureID = 11492,
 					groups = {
 						i(18501, {	-- Felvine Shard
@@ -977,6 +981,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(411, {	-- Guard Mol'dar
+					dungeonEncounterID = 362,	-- Guard Mol'dar
 					creatureID = 14326,
 					description = "If you do not have a way to open the inner door, you can kill him for the Inner Door Key.\n\nDoing so will invalidate your Tribute Run.",
 					groups = {
@@ -989,6 +994,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(412, {	-- Stomper Kreeg
+					dungeonEncounterID = 363,	-- Stomper Kreeg
 					creatureID = 14322,
 					groups = {
 						i(18425),	-- Kreeg's Mug
@@ -1004,6 +1010,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(413, {	-- Guard Fengus
+					dungeonEncounterID = 364,	-- Guard Fengus
 					creatureID = 14321,
 					description = "Avoid him and loot his chest for a key to open the door.",
 					groups = {
@@ -1013,6 +1020,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(414, {	-- Guard Slip'kik
+					dungeonEncounterID = 365,	-- Guard Slip'kik
 					creatureID = 14323,
 					groups = {
 						i(18493),	-- Bulky Iron Spaulders
@@ -1047,6 +1055,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(415, {	-- Captain Kromcrush
+					dungeonEncounterID = 366,	-- Captain Kromcrush
 					creatureID = 14325,
 					description = "In order to get to this boss, you must use the Inner Door Key or have an engineer open the door using a Seaforium Charge.\n\nUse the Gordok Ogre Suit to skip him. (talk to him)",
 					cost = {
@@ -1061,6 +1070,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(416, {	-- Cho'Rush the Observer
+					dungeonEncounterID = 367,	-- Cho'Rush the Observer
 					creatureID = 14324,
 					groups = {
 						i(18484),	-- Cho'Rush's Blade
@@ -1070,6 +1080,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(417, {	-- King Gordok
+					dungeonEncounterID = 368,	-- King Gordok
 					creatureID = 11501,
 					groups = {
 						i(18780),	-- Top Half of Advanced Armorsmithing: Volume I
@@ -1196,6 +1207,7 @@ instanceroot(230, {	-- Dire Maul
 					}),
 				}),
 				e(408, {	-- Magister Kalendris
+					dungeonEncounterID = 348,	-- Magister Kalendris
 					creatureID = 11487,
 					groups = {
 						i(22309),	-- Pattern: Big Bag of Enchantment (RECIPE!)
@@ -1214,6 +1226,7 @@ instanceroot(230, {	-- Dire Maul
 					}),
 				}),
 				e(407, {	-- Illyanna Ravenoak
+					dungeonEncounterID = 347,	-- Illyanna Ravenoak
 					creatureID = 11488,
 					groups = {
 						i(18383),	-- Force Imbued Gauntlets
@@ -1223,6 +1236,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(406, {	-- Tendris Warpwood
+					dungeonEncounterID = 350,	-- Tendris Warpwood
 					creatureID = 11489,
 					groups = {
 						i(18352),	-- Petrified Bark Shield
@@ -1235,6 +1249,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(409, {	-- Immol'thar
+					dungeonEncounterID = 349,	-- Immol'thar
 					creatureID = 11496,
 					groups = {
 						i(18384),	-- Bile-Etched Spaulders
@@ -1283,6 +1298,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(410, {	-- Prince Tortheldrin
+					dungeonEncounterID = 361,	-- Prince Tortheldrin
 					creatureID = 11486,
 					groups = {
 						i(18336, {	-- Gauntlet of Gordok Might

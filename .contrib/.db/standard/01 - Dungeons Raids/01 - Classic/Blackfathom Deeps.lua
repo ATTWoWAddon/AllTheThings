@@ -556,6 +556,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			}),
 			e(368, {	-- Ghamoo-Ra
+				dungeonEncounterID = 1667,	-- Ghamoo-ra
 				-- #if AFTER MOP
 				journalEncounterID = 368,	-- Ghamoo-Ra
 				-- #endif
@@ -573,6 +574,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(436, {	-- Domina <Mistress of Shadows>
+				dungeonEncounterID = 1668,	-- Domina
 				-- #if AFTER MOP
 				journalEncounterID = 436,	-- Domina
 				-- #endif
@@ -594,6 +596,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(426, {	-- Subjugator Kor'ul
+				dungeonEncounterID = 1669,	-- Subjugator Kor'ul
 				-- #if AFTER MOP
 				journalEncounterID = 426,	-- Subjugator Kor'ul
 				-- #endif
@@ -609,6 +612,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1145, {	-- Thruk
+				dungeonEncounterID = 1675,	-- Thruk
 				-- #if RETAIL
 				journalEncounterID = 1145,	-- Thruk
 				-- #endif
@@ -624,6 +628,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(447, {	-- Guardian of the Deep
+				dungeonEncounterID = 1676,	-- Guardian of the Deep
 				-- #if AFTER MOP
 				journalEncounterID = 447,	-- Guardian of the Deep
 				-- #endif
@@ -642,6 +647,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1144, {	-- Executioner Gore
+				dungeonEncounterID = 1670,	-- Executioner Gore
 				-- #if RETAIL
 				journalEncounterID = 1144,	-- Executioner Gore
 				-- #endif
@@ -653,6 +659,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(437, {	-- Twilight Lord Bathiel
+				dungeonEncounterID = 1671,	-- Twilight Lord Bathiel
 				-- #if AFTER MOP
 				journalEncounterID = 437,	-- Twilight Lord Bathiel
 				-- #endif
@@ -673,6 +680,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(444, {	-- Aku'mai
+				dungeonEncounterID = 1672,	-- Aku'mai
 				-- #if AFTER MOP
 				journalEncounterID = 444,	-- Aku'mai
 				-- #endif

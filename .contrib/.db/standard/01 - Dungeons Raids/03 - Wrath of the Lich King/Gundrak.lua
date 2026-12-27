@@ -20,6 +20,29 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[SLADRAN] = 1978,	-- Slad'ran
+	[COLOSSUS] = 1983,	-- Drakkari Colossus
+	[MOORABI] = 1980,	-- Moorabi
+	-- #elseif MOP
+	[SLADRAN] = { [DIFFICULTY.DUNGEON.NORMAL] = 383 },	-- Slad'ran
+	[COLOSSUS] = { [DIFFICULTY.DUNGEON.NORMAL] = 385 },	-- Drakkari Colossus
+	[MOORABI] = { [DIFFICULTY.DUNGEON.NORMAL] = 387 },	-- Moorabi
+	-- #else
+	[SLADRAN] = 383,	-- Slad'ran
+	[COLOSSUS] = 385,	-- Drakkari Colossus
+	[MOORABI] = 387,	-- Moorabi
+	-- #endif
+	[ECK] = { [DIFFICULTY.DUNGEON.HEROIC] = 1988 },	-- Eck the Ferocious
+	-- #if RETAIL
+	[GALDARAH] = 1981,	-- Gal'darah
+	-- #elseif MOP
+	[GALDARAH] = { [DIFFICULTY.DUNGEON.NORMAL] = 390 },	-- Gal'darah
+	-- #else
+	[GALDARAH] = 390,	-- Gal'darah
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[SLADRAN] = 592,	-- Slad'ran

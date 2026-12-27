@@ -748,6 +748,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(443, {	-- Hearthsinger Forresten
+						dungeonEncounterID = 473,	-- Hearthsinger Forresten
 						-- #if AFTER MOP
 						journalEncounterID = 443,	-- Hearthsinger Forresten
 						-- #endif
@@ -767,6 +768,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(450, {	-- The Unforgiven
+						dungeonEncounterID = 472,	-- The Unforgiven
 						-- #if AFTER MOP
 						journalEncounterID = 450,	-- The Unforgiven
 						-- #endif
@@ -789,6 +791,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(445, {	-- Timmy the Cruel
+						dungeonEncounterID = 474,	-- Timmy the Cruel
 						-- #if AFTER MOP
 						journalEncounterID = 445,	-- Timmy the Cruel
 						-- #endif
@@ -837,6 +840,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(446, {	-- Cannon Master Willey [Classic] / Willey Hopebreaker [CATA+]
+						dungeonEncounterID = 475,	-- Cannon Master Willey
 						-- #if AFTER MOP
 						journalEncounterID = 446,	-- Willey Hopebreaker
 						-- #endif
@@ -861,6 +865,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(448, {	-- Archivist Galford [Classic] / Instructor Galford [CATA+]
+						dungeonEncounterID = 477,	-- Archivist Galford
 						-- #if AFTER MOP
 						journalEncounterID = 448,	-- Instructor Galford
 						-- #endif
@@ -891,6 +896,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(449, {	-- Balnazzar
+						dungeonEncounterID = 478,	-- Balnazzar
 						-- #if AFTER MOP
 						journalEncounterID = 449,	-- Balnazzar
 						-- #endif
@@ -1032,6 +1038,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						}),
 					}),
 					e(452, {	-- Nerub'enkan
+						dungeonEncounterID = 480,	-- Nerub'enkan
 						-- #if AFTER MOP
 						journalEncounterID = 452,	-- Nerub'enkan
 						-- #endif
@@ -1080,6 +1087,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(451, {	-- Baroness Anastari
+						dungeonEncounterID = 479,	-- Baroness Anastari
 						-- #if AFTER MOP
 						journalEncounterID = 451,	-- Baroness Anastari
 						-- #endif
@@ -1104,6 +1112,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(453, {	-- Maleki the Pallid
+						dungeonEncounterID = 481,	-- Maleki the Pallid
 						-- #if AFTER MOP
 						journalEncounterID = 453,	-- Maleki the Pallid
 						-- #endif
@@ -1125,6 +1134,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(454, {	-- Magistrate Barthilas
+						dungeonEncounterID = 482,	-- Magistrate Barthilas
 						-- #if AFTER MOP
 						journalEncounterID = 454,	-- Magistrate Barthilas
 						-- #endif
@@ -1143,6 +1153,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(455, {	-- Ramstein the Gorger
+						dungeonEncounterID = 483,	-- Ramstein the Gorger
 						-- #if AFTER MOP
 						journalEncounterID = 455,	-- Ramstein the Gorger
 						-- #endif
@@ -1161,6 +1172,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(456, {	-- Baron Rivendare [Classic] / Lord Aurius Rivendare [CATA+]
+						dungeonEncounterID = 484,	-- Baron Rivendare
 						-- #if AFTER MOP
 						journalEncounterID = 456,	-- Lord Aurius Rivendare
 						-- #endif

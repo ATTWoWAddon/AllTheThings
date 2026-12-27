@@ -214,6 +214,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					}),
 				}),
 				cr(122313, e(1979, {	-- Zuraal the Ascended
+					dungeonEncounterID = 2065,	-- Zuraal the Ascended
 					journalEncounterID = 1979,	-- Zuraal the Ascended
 					groups = {
 						i(213015, {	-- Grimoire of the Eredathian Darkglare (CI!)
@@ -223,12 +224,14 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				})),
 				cr(122316, e(1980, {	-- Saprish
+					dungeonEncounterID = 2066,	-- Saprish
 					journalEncounterID = 1980,	-- Saprish
 					groups = {
 						i(258516, {timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 }}),	-- Wand of Saprish's Gaze
 					},
 				})),
 				cr(122056, e(1981, {	-- Viceroy Nezhar
+					dungeonEncounterID = 2067,	-- Viceroy Nezhar
 					journalEncounterID = 1981,	-- Viceroy Nezhar
 					groups = {
 						i(258524, {timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 }}),	-- Grips of the Dark Viceroy
@@ -236,6 +239,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				})),
 				cr(122314, e(1982, {	-- L'ura
+					dungeonEncounterID = 2068,	-- L'ura
 					journalEncounterID = 1982,	-- L'ura
 					crs = { 124729 },	-- L'ura
 					groups = {

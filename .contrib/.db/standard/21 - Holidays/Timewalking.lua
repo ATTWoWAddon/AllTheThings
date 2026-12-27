@@ -524,6 +524,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				i(10402),	-- Blackened Defias Boots
 			}),
 			e(2613, {	-- Rhahk'Zor
+				dungeonEncounterID = 2967,	-- Rhahk'Zor
 				journalEncounterID = 2613,	-- Rhahk'Zor
 				crs = { 644 },
 				groups = {
@@ -536,6 +537,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2626, {	-- Sneed
+				dungeonEncounterID = 2968,	-- Sneed
 				journalEncounterID = 2626,	-- Sneed
 				crs = { 643 },
 				groups = {
@@ -550,6 +552,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2628, {	-- Gilned
+				dungeonEncounterID = 2969,	-- Gilnid
 				journalEncounterID = 2628,	-- Gilnid
 				crs = { 1763 },
 				groups = {
@@ -560,6 +563,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2629, {	-- Mr. Smite
+				dungeonEncounterID = 2970,	-- Mr. Smite
 				journalEncounterID = 2629,	-- Mr. Smite
 				crs = { 646 },
 				groups = {
@@ -574,6 +578,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2630, {	-- Captain Greenskin
+				dungeonEncounterID = 2971,	-- Captain Greenskin
 				journalEncounterID = 2630,	-- Captain Greenskin
 				crs = { 647 },
 				groups = {
@@ -586,6 +591,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2631, {	-- Edwin VanCleef
+				dungeonEncounterID = 2972,	-- Edwin VanCleef
 				journalEncounterID = 2631,	-- Edwin VanCleef
 				crs = { 639 },
 				groups = {
@@ -598,6 +604,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2632, {	-- Cookie
+				dungeonEncounterID = 2986,	-- Cookie
 				journalEncounterID = 2632,	-- Cookie
 				crs = { 645 },
 				groups = {
@@ -744,6 +751,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2633, {	-- Postmaster Malown
+				dungeonEncounterID = 1885,	-- Postmaster Malown
 				journalEncounterID = 2633,	-- Postmaster Malown
 				crs = { 11143 },	-- Postmaster Malown
 				groups = {
@@ -766,6 +774,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(749, {	-- Commander Malor
+				dungeonEncounterID = 476,	-- Commander Malor
 				journalEncounterID = 749,	-- Commander Malor
 				crs = { 11032 },	-- Commander Malor
 				groups = {
@@ -905,6 +914,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(482, {	-- Hydromancer Velratha
+				dungeonEncounterID = 593,	-- Hydromancer Velratha
 				journalEncounterID = 482,	-- Hydromancer Velratha
 				crs = { 7795 },	-- Hydromancer Velratha
 				groups = {
@@ -1558,6 +1568,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 				},
 			}),
 			e(536, {	-- Yor
+				_drop = { "dungeonEncounterID" },	-- The battle is specific to Heroic.
 				description =
 					-- #if AFTER 11.0.5
 					"Requires one of two keys unlocked via a quest chain in Blades Edge or a conjured one rarely dropped from Mana Tombs bosses to open.",
@@ -2907,15 +2918,18 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 					i(127612),	-- Gloves of the Blood Prince
 				})),
 				cr(30258, e(583, {	-- Amanitar
-					i(127643),	-- Amanitar Skullbow
-					i(127644),	-- Amulet of the Spell Flinger
-					i(127613),	-- Mantle of Echoing Bats
-					i(127617),	-- Spored Tendrils Spaulders
-					i(127646),	-- Silken Bridge Handwraps
-					i(127635),	-- Web Winder Gloves
-					i(127614),	-- Pyramid Embossed Belt
-					i(127645),	-- Legguards of Swarming Attacks
-					i(127615),	-- Volazj's Sabatons
+					_drop = { "dungeonEncounterID" },	-- The battle is specific to Heroic.
+					groups = {
+						i(127643),	-- Amanitar Skullbow
+						i(127644),	-- Amulet of the Spell Flinger
+						i(127613),	-- Mantle of Echoing Bats
+						i(127617),	-- Spored Tendrils Spaulders
+						i(127646),	-- Silken Bridge Handwraps
+						i(127635),	-- Web Winder Gloves
+						i(127614),	-- Pyramid Embossed Belt
+						i(127645),	-- Legguards of Swarming Attacks
+						i(127615),	-- Volazj's Sabatons
+					},
 				})),
 				cr(29310, e(582, {	-- Jedoga Shadowseeker
 					i(127640),	-- Edge of Oblivion
@@ -3013,10 +3027,13 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 				i(127554),	-- Hemorrhaging Circle
 			})),
 			cr(29932, e(595, {	-- Eck the Ferocious
-				i(127565),	-- Helmet of the Shrine
-				i(127564),	-- Engraved Chestplate of Eck
-				i(127567),	-- Leggings of the Ruins Dweller
-				i(127566),	-- Gorloc Muddy Footwraps
+				_drop = { "dungeonEncounterID" },	-- The battle is specific to Heroic.
+				groups = {
+					i(127565),	-- Helmet of the Shrine
+					i(127564),	-- Engraved Chestplate of Eck
+					i(127567),	-- Leggings of the Ruins Dweller
+					i(127566),	-- Gorloc Muddy Footwraps
+				},
 			})),
 			cr(29306, e(596, {	-- Gal'darah
 				i(127563),	-- Amulet of the Stampede

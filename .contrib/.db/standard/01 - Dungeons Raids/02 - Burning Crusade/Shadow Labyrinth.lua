@@ -18,6 +18,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[HELLMAW] = 1908,	-- Ambassador Hellmaw
+	[BLACKHEART] = 1909,	-- Blackheart the Inciter
+	[VORPIL] = 1911,	-- Grandmaster Vorpil
+	[MURMUR] = 1910,	-- Murmur
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[HELLMAW] = 544,	-- Ambassador Hellmaw

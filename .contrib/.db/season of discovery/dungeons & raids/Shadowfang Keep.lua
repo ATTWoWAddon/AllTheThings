@@ -187,6 +187,7 @@ instanceroot(64, {	-- Shadowfang Keep
 				},
 			}),
 			e(97, {	-- Baron Silverlaine
+				dungeonEncounterID = 2750,	-- Baron Silverlaine
 				creatureID = 3887,
 				groups = {
 					i(6323),	-- Baron's Scepter
@@ -194,6 +195,7 @@ instanceroot(64, {	-- Shadowfang Keep
 				},
 			}),
 			e(98, {	-- Commander Springvale
+				dungeonEncounterID = 2751,	-- Commander Springvale
 				creatureID = 4278,
 				groups = {
 					i(3191),	-- Arced War Axe

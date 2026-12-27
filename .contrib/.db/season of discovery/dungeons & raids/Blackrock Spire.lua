@@ -1231,6 +1231,7 @@ instanceroot(229, {	-- Blackrock Spire
 				}),
 			}),
 			e(388, {	-- Highlord Omokk
+				dungeonEncounterID = 267,	-- Highlord Omokk
 				creatureID = 9196,	-- Highlord Omokk
 				groups = {
 					i(12534),	-- Omokk's Head
@@ -1259,6 +1260,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(389, {	-- Shadow Hunter Vosh'gajin
+				dungeonEncounterID = 268,	-- Shadow Hunter Vosh'gajin
 				creatureID = 9236,	-- Shadow Hunter Vosh'gajin
 				groups = {
 					i(12740, {	-- Fifth Mosh'aru Tablet
@@ -1301,6 +1303,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(390, {	-- War Master Voone
+				dungeonEncounterID = 269,	-- War Master Voone
 				creatureID = 9237,	-- War Master Voone
 				groups = {
 					i(12741, {	-- Sixth Mosh'aru Tablet
@@ -1374,6 +1377,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			})),
 			e(391, {	-- Mother Smolderweb
+				dungeonEncounterID = 270,	-- Mother Smolderweb
 				creatureID = 10596,	-- Mother Smolderweb
 				groups = {
 					applyclassicphase(SOD_PHASE_FOUR, i(228573, {	-- Venomspitter
@@ -1403,6 +1407,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(392, {	-- Urok Doomhowl
+				dungeonEncounterID = 271,	-- Urok Doomhowl
 				creatureID = 10584,	-- Urok Doomhowl
 				provider = { "o", 175621 },	-- Urok's Tribute Pile
 				description = "Summonable Boss. Loot a Roughshod Pike, found on the left wall after crossing the second bridge before heading to Highlord Omokk. Kill Highlord Omokk and loot his head. After killing Mother Smolderweb, head up and use the pike at the pile of skulls located at the corner of the square platform. This will summon waves of enemies and finally the boss.",
@@ -1425,6 +1430,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(393, {	-- Quartermaster Zigris
+				dungeonEncounterID = 272,	-- Quartermaster Zigris
 				creatureID = 9736,	-- Quartermaster Zigris
 				groups = {
 					i(12835, {	-- Plans: Annihilator (RECIPE!)
@@ -1439,6 +1445,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(394, {	-- Halycon
+				dungeonEncounterID = 274,	-- Halycon
 				creatureID = 10220,	-- Halycon
 				groups = {
 					i(13212),	-- Halcyon's Spiked Collar
@@ -1458,6 +1465,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(395, {	-- Gizrul the Slavener
+				dungeonEncounterID = 273,	-- Gizrul the Slavener
 				creatureID = 10268,	-- Gizrul the Slavener
 				description = "Summoned immediately after Halycon is defeated.",
 				groups = {
@@ -1478,6 +1486,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(396, {	-- Overlord Wyrmthalak
+				dungeonEncounterID = 275,	-- Overlord Wyrmthalak
 				creatureID = 9568,	-- Overlord Wyrmthalak
 				groups = {
 					ach(643),	-- Lower Blackrock Spire

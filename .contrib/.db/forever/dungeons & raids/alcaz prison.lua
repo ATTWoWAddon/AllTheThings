@@ -365,6 +365,7 @@ instanceroot(2994, {	-- Alcaz Prison
 			}),
 		}),
 		e(3403, {	-- Overseer Wrex
+			dungeonEncounterID = 3403,	-- Overseer Wrex
 			creatureID = 255391,	-- Overseer Wrex
 			groups = {
 				i(276732),	-- Alcaz Willcrusher
@@ -374,6 +375,7 @@ instanceroot(2994, {	-- Alcaz Prison
 			},
 		}),
 		e(3410, {	-- Tidemistress Ca'zass
+			dungeonEncounterID = 3410,	-- Tidemistress Ca'zass
 			creatureID = 255997,	-- Tidemistress Ca'zass
 			groups = {
 				i(276737),	-- Cloak of the Tidemistress
@@ -382,6 +384,7 @@ instanceroot(2994, {	-- Alcaz Prison
 			},
 		}),
 		e(3418, {	-- Katerina the Cleaner
+			dungeonEncounterID = 3418,	-- Katerina the Cleaner
 			creatureID = 257016,	-- Katerina the Cleaner
 			groups = {
 				i(276739),	-- Cutthroat Chestguard
@@ -390,6 +393,7 @@ instanceroot(2994, {	-- Alcaz Prison
 			},
 		}),
 		e(3415, {	-- The Questioner
+			dungeonEncounterID = 3415,	-- The Questioner
 			creatureID = 256236,	-- The Questioner
 			groups = {
 				i(276741),	-- Defias Enforcer's Shoulderpads
@@ -398,6 +402,7 @@ instanceroot(2994, {	-- Alcaz Prison
 			},
 		}),
 		e(3409, {	-- Blazeroar
+			dungeonEncounterID = 3409,	-- Blazeroar
 			creatureID = 255702,	-- Blazeroar
 			groups = {
 				i(276745),	-- Beastbond Robe

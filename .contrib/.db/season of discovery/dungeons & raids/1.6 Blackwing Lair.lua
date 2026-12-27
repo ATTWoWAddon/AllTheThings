@@ -171,6 +171,7 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 			i(19183),	-- Hourglass Sand
 		}),
 		e(1529, {	-- Razorgore the Untamed
+			dungeonEncounterID = 610,	-- Razorgore the Untamed
 			creatureID = 12435,
 			groups = {
 				i(19334),	-- The Untamed Blade
@@ -191,6 +192,7 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 			},
 		}),
 		e(1530, {	-- Vaelastrasz the Corrupt
+			dungeonEncounterID = 611,	-- Vaelastrasz the Corrupt
 			creatureID = 13020,
 			groups = {
 				i(19346),	-- Dragonfang Blade
@@ -211,6 +213,7 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 			},
 		}),
 		e(1531, {	-- Broodlord Lashlayer
+			dungeonEncounterID = 612,	-- Broodlord Lashlayer
 			creatureID = 12017,
 			groups = {
 				i(19351),	-- Maladath, Runed Blade of the Black Flight
@@ -231,6 +234,7 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 			},
 		}),
 		e(1532, {	-- Firemaw
+			dungeonEncounterID = 613,	-- Firemaw
 			creatureID = 11983,
 			groups = {
 				i(19353),	-- Drake Talon Cleaver
@@ -263,6 +267,7 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 			groups = { r(22967) },	-- Smelt Elementium
 		}),
 		e(1533, {	-- Ebonroc
+			dungeonEncounterID = 614,	-- Ebonroc
 			creatureID = 14601,
 			groups = {
 				i(19353),	-- Drake Talon Cleaver
@@ -289,6 +294,7 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 			},
 		}),
 		e(1534, {	-- Flamegor
+			dungeonEncounterID = 615,	-- Flamegor
 			creatureID = 11981,
 			groups = {
 				i(19353),	-- Drake Talon Cleaver
@@ -315,6 +321,7 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 			},
 		}),
 		e(1535, {	-- Chromaggus
+			dungeonEncounterID = 616,	-- Chromaggus
 			creatureID = 14020,
 			groups = {
 				i(19352),	-- Chromatically Tempered Sword
@@ -342,6 +349,7 @@ instanceroot(742, applyclassicphase(PHASE_THREE, {	-- Blackwing Lair
 			},
 		}),
 		e(1536, {	-- Nefarian
+			dungeonEncounterID = 617,	-- Nefarian
 			crs = {
 				11583,	-- Nefarian
 				10162,	-- Lord Victor Nefarius

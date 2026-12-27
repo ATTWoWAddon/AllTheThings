@@ -49,6 +49,12 @@ local CommonDropSlots = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[RANJIT] = 1698,	-- Ranjit
+	[ARAKNATH] = 1699,	-- Araknath
+	[RUKHRAN] = 1700,	-- Rukhran
+	[VIRYX] = 1701,	-- High Sage Viryx
+}
 InstanceHelper.JournalEncounterIDs = {
 	[RANJIT] = 965,	-- Ranjit
 	[ARAKNATH] = 966,	-- Araknath

@@ -617,6 +617,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		e(467, {	-- Revelosh
+			dungeonEncounterID = 547,	-- Revelosh
 			creatureID = 6910,
 			groups = {
 				i(7741, {	-- The Shaft of Tsol
@@ -637,6 +638,7 @@ instanceroot(239, {	-- Uldaman
 					races = ALLIANCE_ONLY,
 				}),
 				e(469, {	-- Ironaya
+					dungeonEncounterID = 549,	-- Ironaya
 					creatureID = 7228,
 					groups = {
 						i(9408),	-- Ironshod Bludgeon
@@ -650,6 +652,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		e(748, {	-- Obsidian Sentinel
+			dungeonEncounterID = 1887,	-- Obsidian Sentinel
 			creatureID = 7023,
 			groups = {
 				i(8053),	-- Obsidian Power Source
@@ -668,6 +671,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		e(470, {	-- Ancient Stone Keeper
+			dungeonEncounterID = 551,	-- Ancient Stone Keeper
 			creatureID = 7206,
 			groups = {
 				i(9411),	-- Rockshard Pauldrons
@@ -678,6 +682,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		e(471, {	-- Galgann Firehammer
+			dungeonEncounterID = 552,	-- Galgann Firehammer
 			creatureID = 7291,
 			groups = {
 				i(9419),	-- Galgann's Firehammer
@@ -687,6 +692,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		e(472, {	-- Grimlok
+			dungeonEncounterID = 553,	-- Grimlok
 			creatureID = 4854,
 			groups = {
 				i(7670),	-- Shattered Necklace Sapphire
@@ -696,6 +702,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		e(473, {	-- Archaedas
+			dungeonEncounterID = 554,	-- Archaedas
 			creatureID = 2748,
 			groups = {
 				i(7672),	-- Shattered Necklace Power Source

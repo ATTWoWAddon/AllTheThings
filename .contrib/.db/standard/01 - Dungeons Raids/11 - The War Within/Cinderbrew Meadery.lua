@@ -28,6 +28,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2586, {	-- Brew Master Aldryr
+					dungeonEncounterID = 2900,	-- Brewmaster Aldryr
 					journalEncounterID = 2586,	-- Brew Master Aldryr
 					crs = { 210271 },	-- Brew Master Aldryr
 					groups = {
@@ -39,6 +40,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2588, {	-- Benk Buzzbee
+					dungeonEncounterID = 2931,	-- Benk Buzzbee
 					journalEncounterID = 2588,	-- Benk Buzzbee
 					crs = { 218002 },	-- Benk Buzzbee <Beekeeper>
 					groups = {
@@ -52,6 +54,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2587, {	-- I'pa
+					dungeonEncounterID = 2929,	-- I'pa
 					journalEncounterID = 2587,	-- I'pa
 					crs = { 210267 },	-- I'pa
 					groups = {
@@ -65,6 +68,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2589, {	-- Goldie Baronbottom
+					dungeonEncounterID = 2930,	-- Goldie Baronbottom
 					journalEncounterID = 2589,	-- Goldie Baronbottom
 					crs = { 214661 },	-- Goldie Baronbottom <BEE.E.O.>
 					groups = {

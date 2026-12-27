@@ -93,6 +93,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 			}),
 			-- #endif
 			e(1573, {	-- Al'ar
+				dungeonEncounterID = 730,	-- Al'ar
 				-- #if RETAIL
 				journalEncounterID = 1573,	-- Al'ar
 				-- #endif
@@ -121,6 +122,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1574, {	-- Void Reaver
+				dungeonEncounterID = 731,	-- Void Reaver
 				-- #if RETAIL
 				journalEncounterID = 1574,	-- Void Reaver
 				-- #endif
@@ -150,6 +152,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1575, {	-- High Astromancer Solarian
+				dungeonEncounterID = 732,	-- High Astromancer Solarian
 				-- #if RETAIL
 				journalEncounterID = 1575,	-- High Astromancer Solarian
 				-- #endif
@@ -178,6 +181,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1576, {	-- Kael'thas Sunstrider
+				dungeonEncounterID = 733,	-- Kael'thas Sunstrider
 				-- #if RETAIL
 				journalEncounterID = 1576,	-- Kael'thas Sunstrider
 				-- #endif

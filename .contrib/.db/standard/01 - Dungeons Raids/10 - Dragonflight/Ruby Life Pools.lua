@@ -38,6 +38,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2488, {	-- Melidrussa Chillworn
+					dungeonEncounterID = 2609,	-- Melidrussa Chillworn
 					journalEncounterID = 2488,	-- Melidrussa Chillworn
 					crs = { 188252 },	-- Melidrussa Chillworn
 					groups = {
@@ -49,6 +50,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2485, {	-- Kokia Blazehoof
+					dungeonEncounterID = 2606,	-- Kokia Blazehoof
 					journalEncounterID = 2485,	-- Kokia Blazehoof
 					crs = { 189232 },	-- Kokia Blazehoof
 					groups = {
@@ -61,6 +63,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2503, {	-- Kyrakka and Erkhart Stormvein
+					dungeonEncounterID = 2623,	-- Kyrakka and Erkhart Stormvein
 					journalEncounterID = 2503,	-- Kyrakka and Erkhart Stormvein
 					crs = {
 						190484,	-- Kyrakka

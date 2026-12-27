@@ -217,6 +217,18 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[TARRAGRUE] = 2423,	-- The Tarragrue
+	[EYE] = 2433,	-- The Eye of the Jailer
+	[NINE] = 2429,	-- The Nine
+	[NERZHUL] = 2432,	-- Remnant of Ner'zhul
+	[DORMAZAIN] = 2434,	-- Soulrender Dormazain
+	[PAINSMITH] = 2430,	-- Painsmith Raznal
+	[GUARDIAN] = 2436,	-- Guardian of the First Ones
+	[FATESCRIBE] = 2431,	-- Fatescribe Roh-Kalo
+	[KELTHUZAD] = 2422,	-- Kel'Thuzad
+	[SYLVANAS] = 2435,	-- Sylvanas Windrunner
+}
 InstanceHelper.JournalEncounterIDs = {
 	[TARRAGRUE] = 2435,	-- The Tarragrue
 	[EYE] = 2442,	-- The Eye of the Jailer

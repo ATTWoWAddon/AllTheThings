@@ -468,6 +468,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			},
 		}),
 		e(457, {	-- Avatar of Hakkar
+			dungeonEncounterID = 3583,	-- Avatar of Hakkar
 			description = "Requires the use of the Egg of Hakkar or Yeh'kinya's Scroll to summon.\n\nOnce you start the fight, the room will fill with a variety of creatures. You need to kill the 4 Wind Serpents that appear, and loot the blood off of them, and use it to douse one of the fires in each corner of the room.\n\nEvery time you douse a fire, a dragonkin will walk in and start channeling a spell on Hakkar. Do not let them complete this channel.\n\nThe boss spawns after all 4 flames are doused.",
 			crs = {
 				8443,	-- Avatar of Hakkar
@@ -522,6 +523,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			},
 		}),
 		e(463, {	-- Shade of Erankikus
+			dungeonEncounterID = 3584,	-- Shade of Eranikus
 			creatureID = 5709,
 			groups = {
 				i(10454),	-- Essence of Eranikus

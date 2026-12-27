@@ -65,6 +65,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			})),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				e(2082, {	-- Priestess Alun'za
+					dungeonEncounterID = 2084,	-- Priestess Alun'za
 					journalEncounterID = 2082,	-- Priestess Alun'za
 					crs = { 122967 },	-- Priestess Alun'za
 					groups = {
@@ -80,6 +81,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2036, {	-- Vol'kaal
+					dungeonEncounterID = 2085,	-- Vol'kaal
 					journalEncounterID = 2036,	-- Vol'kaal
 					crs = { 122965 },	-- Vol'kaal
 					groups = {
@@ -93,6 +95,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2083, {	-- Rezan
+					dungeonEncounterID = 2086,	-- Rezan
 					journalEncounterID = 2083,	-- Rezan
 					crs = { 122963 },	-- Rezan
 					groups = {
@@ -109,6 +112,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2030, {	-- Yazma
+					dungeonEncounterID = 2087,	-- Yazma
 					journalEncounterID = 2030,	-- Yazma
 					crs = { 122968 },	-- Yazma
 					groups = {

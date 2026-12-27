@@ -359,6 +359,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			})),
 			d(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS, {
 				e(1837, {	-- Moroes
+					dungeonEncounterID = 1961,	-- Moroes
 					journalEncounterID = 1837,	-- Moroes
 					creatureID = 114312,	-- Moroes
 					groups = {
@@ -369,11 +370,13 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1817, {	-- Shade of Medivh
+					dungeonEncounterID = 1965,	-- Shade of Medivh
 					journalEncounterID = 1817,	-- Shade of Medivh
 					creatureID = 114350,	-- Shade of Medivh
 					groups = { i(138798) },	-- Illusion: Sunfire (ILLUSION!)
 				}),
 				e(1838, {	-- Viz'aduum the Watcher
+					dungeonEncounterID = 2017,	-- Viz'aduum the Watcher
 					journalEncounterID = 1838,	-- Viz'aduum the Watcher
 					creatureID = 114790,	-- Viz'aduum the Watcher
 					groups = {
@@ -389,6 +392,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.HEROIC, {
 				e(1820, {	-- Opera Hall: Wikket
+					dungeonEncounterID = 1957,	-- Opera Hall
 					journalEncounterID = 1820,	-- Opera Hall: Wikket
 					crs = {
 						114339,	-- Barnes <The Stage Manager>
@@ -410,6 +414,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1826, {	-- Opera Hall: Westfall Story
+					dungeonEncounterID = 1957,	-- Opera Hall
 					journalEncounterID = 1826,	-- Opera Hall: Westfall Story
 					crs = {
 						114339,	-- Barnes <The Stage Manager>
@@ -429,6 +434,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1827, {	-- Opera Hall: Beautiful Beast
+					dungeonEncounterID = 1957,	-- Opera Hall
 					journalEncounterID = 1827,	-- Opera Hall: Beautiful Beast
 					crs = {
 						114339,	-- Barnes <The Stage Manager>
@@ -450,6 +456,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1825, {	-- Maiden of Virtue
+					dungeonEncounterID = 1954,	-- Maiden of Virtue
 					journalEncounterID = 1825,	-- Maiden of Virtue
 					creatureID = 113971,	-- Maiden of Virtue
 					groups = {
@@ -464,6 +471,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1835, {	-- Attumen the Huntsman
+					dungeonEncounterID = 1960,	-- Attumen the Huntsman
 					journalEncounterID = 1835,	-- Attumen the Huntsman
 					crs = {
 						114262,	-- Attumen the Huntsman
@@ -495,6 +503,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1836, {	-- The Curator
+					dungeonEncounterID = 1964,	-- The Curator
 					journalEncounterID = 1836,	-- The Curator
 					creatureID = 114247,	-- The Curator
 					groups = {
@@ -525,6 +534,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1818, {	-- Mana Devourer
+					dungeonEncounterID = 1959,	-- Mana Devourer
 					journalEncounterID = 1818,	-- Mana Devourer
 					creatureID = 114252,	-- Mana Devourer
 					groups = {

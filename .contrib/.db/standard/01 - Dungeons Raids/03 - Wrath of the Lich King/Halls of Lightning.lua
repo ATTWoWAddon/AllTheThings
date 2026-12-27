@@ -18,6 +18,24 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[BJARNGRIM] = 1987,	-- General Bjarngrim
+	[VOLKHAN] = 1985,	-- Volkhan
+	[IONAR] = 1984,	-- Ionar
+	[LOKEN] = 1986,	-- Loken
+	-- #elseif MOP
+	[BJARNGRIM] = { [DIFFICULTY.DUNGEON.NORMAL] = 555 },	-- General Bjarngrim
+	[VOLKHAN] = { [DIFFICULTY.DUNGEON.NORMAL] = 557 },	-- Volkhan
+	[IONAR] = { [DIFFICULTY.DUNGEON.NORMAL] = 559 },	-- Ionar
+	[LOKEN] = { [DIFFICULTY.DUNGEON.NORMAL] = 561 },	-- Loken
+	-- #else
+	[BJARNGRIM] = 555,	-- General Bjarngrim
+	[VOLKHAN] = 557,	-- Volkhan
+	[IONAR] = 559,	-- Ionar
+	[LOKEN] = 561,	-- Loken
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[BJARNGRIM] = 597,	-- General Bjarngrim

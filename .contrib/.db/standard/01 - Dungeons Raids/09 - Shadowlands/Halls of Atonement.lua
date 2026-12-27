@@ -18,6 +18,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[HALKIAS] = 2401,	-- Halkias, the Sin-Stained Goliath
+	[ECHELON] = 2380,	-- Echelon
+	[ALEEZ] = 2403,	-- High Adjudicator Aleez
+	[CHAMBERLAIN] = 2381,	-- Lord Chamberlain
+}
 InstanceHelper.JournalEncounterIDs = {
 	[HALKIAS] = 2406,	-- Halkias, the Sin-Stained Goliath
 	[ECHELON] = 2387,	-- Echelon

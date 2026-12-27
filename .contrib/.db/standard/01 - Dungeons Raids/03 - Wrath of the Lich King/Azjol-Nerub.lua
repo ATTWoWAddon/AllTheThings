@@ -16,6 +16,21 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[KRIKTHIR] = 1971,	-- Krik'thir the Gatewatcher
+	[HADRONOX] = 1972,	-- Hadronox
+	[ANUBARAK] = 1973,	-- Anub'arak
+	-- #elseif MOP
+	[KRIKTHIR] = { [DIFFICULTY.DUNGEON.NORMAL] = 216 },	-- Krik'thir the Gatewatcher
+	[HADRONOX] = { [DIFFICULTY.DUNGEON.NORMAL] = 217 },	-- Hadronox
+	[ANUBARAK] = { [DIFFICULTY.DUNGEON.NORMAL] = 218 },	-- Anub'arak
+	-- #else
+	[KRIKTHIR] = 216,	-- Krik'thir the Gatewatcher
+	[HADRONOX] = 217,	-- Hadronox
+	[ANUBARAK] = 218,	-- Anub'arak
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[KRIKTHIR] = 585,	-- Krik'thir the Gatewatcher

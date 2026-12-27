@@ -220,6 +220,7 @@ instanceroot(760, {	-- Onyxia's Lair
 			i(15410),	-- Scale of Onyxia
 		}),
 		e(1084, {	-- Onyxia
+			dungeonEncounterID = 1084,	-- Onyxia
 			creatureID = 10184,
 			groups = {
 				ach(684),	-- Onyxia's Lair

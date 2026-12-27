@@ -1584,6 +1584,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 		-- In Season of Discovery, this version of the instance has been deprecated and removed in favor of the raid.
 		d(DIFFICULTY.LEGACY_RAID.PLAYER40, bubbleDownTimelineEventSelf(REMOVED_1_15_5, {
 		e(1543, {	-- The Prophet Skeram
+			dungeonEncounterID = 709,	-- The Prophet Skeram
 			creatureID = 15263,
 			groups = {
 				i(22222),	-- Plans: Thick Obisidan Breastplate (RECIPE!)
@@ -1648,6 +1649,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 		e(1544, {	-- Battleguard Sartura
+			dungeonEncounterID = 711,	-- Battleguard Sartura
 			creatureID = 15516,
 			groups = {
 				i(21673),	-- Silithid Claw
@@ -1666,6 +1668,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 			},
 		}),
 		e(1545, {	-- Fankriss the Unyielding
+			dungeonEncounterID = 712,	-- Fankriss the Unyielding
 			creatureID = 15510,
 			groups = {
 				i(21635),	-- Barb of the Sand Reaver
@@ -1684,6 +1687,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 			},
 		}),
 		e(1548, {	-- Viscidus
+			dungeonEncounterID = 713,	-- Viscidus
 			description =
 				"This boss requires 200 frost hits to freeze. Once frozen, you need 75 melee hits to shatter him. Equipping barov peasant caller trinket and using it after boss freezes will help to do this.",
 			creatureID = 15299,
@@ -1700,6 +1704,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 			},
 		}),
 		e(1546, {	-- Princess Huhuran
+			dungeonEncounterID = 714,	-- Princess Huhuran
 			creatureID = 15509,
 			groups = {
 				i(20928),	-- Qiraji Bindings of Command
@@ -1734,6 +1739,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 				i(21609),	-- Regenerating Belt of Vek'nilash
 			}),
 		e(1550, {	-- Ouro
+			dungeonEncounterID = 716,	-- Ouro
 			creatureID = 15517,
 			groups = {
 				i(20927),	-- Ouro's Intact Hide
@@ -1747,6 +1753,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 			},
 		}),
 		e(1551, {	-- C'Thun
+			dungeonEncounterID = 717,	-- C'thun
 			creatureID = 15727,
 			groups = {
 				ach(687),	-- Temple of Ahn'Qiraj

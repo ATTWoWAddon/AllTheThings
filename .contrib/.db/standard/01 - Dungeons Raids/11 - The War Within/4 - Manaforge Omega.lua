@@ -262,6 +262,16 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[PLEXUS] = 3129,	-- Plexus Sentinel
+	[LOOMITHAR] = 3131,	-- Loom'ithar
+	[NAAZINDHRI] = 3130,	-- Soulbinder Naazindhri
+	[ARAZ] = 3132,	-- Forgeweaver Araz
+	[HUNTERS] = 3122,	-- The Soul Hunters
+	[FRACTILLUS] = 3133,	-- Fractillus
+	[SALHADAAR] = 3134,	-- Nexus-King Salhadaar
+	[DIMENSIUS] = 3135,	-- Dimensius, the All-Devouring
+}
 InstanceHelper.JournalEncounterIDs = {
 	[PLEXUS] = 2684,	-- Plexus Sentinel
 	[LOOMITHAR] = 2686,	-- Loom'ithar

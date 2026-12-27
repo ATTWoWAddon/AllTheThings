@@ -272,6 +272,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(466, {	-- Randolph Moloch
+				dungeonEncounterID = 1146,	-- Randolph Moloch
 				-- #if AFTER MOP
 				journalEncounterID = 466,	-- Randolph Moloch
 				-- #endif
@@ -290,6 +291,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(465, {	-- Lord Overheat
+				dungeonEncounterID = 1145,	-- Lord Overheat
 				-- #if AFTER MOP
 				journalEncounterID = 465,	-- Lord Overheat
 				-- #endif
@@ -310,6 +312,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(464, {	-- Hogger
+				dungeonEncounterID = 1144,	-- Hogger
 				-- #if AFTER MOP
 				journalEncounterID = 464,	-- Hogger
 				-- #endif

@@ -101,6 +101,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.HEROIC, {
 				cr(117193, e(1905, {	-- Agronox
+					dungeonEncounterID = 2055,	-- Agronox
 					journalEncounterID = 1905,	-- Agronox
 					groups = {
 						i(144469),	-- Caretaker's Budding Mantle
@@ -117,6 +118,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				})),
 				cr(117194, e(1906, {	-- Thrashbite the Scornful
+					dungeonEncounterID = 2057,	-- Thrashbite the Scornful
 					journalEncounterID = 1906,	-- Thrashbite the Scornful
 					groups = {
 						i(144492),	-- Chain-Draped Gauntlets
@@ -134,6 +136,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				})),
 				cr(119542, e(1904, {	-- Domatrax
+					dungeonEncounterID = 2053,	-- Domatrax
 					journalEncounterID = 1904,	-- Domatrax
 					groups = {
 						i(144496),	-- Burning Chain Waistguard
@@ -151,6 +154,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				})),
 				cr(120793, e(1878, {	-- Mephistroth
+					dungeonEncounterID = 2039,	-- Mephistroth
 					journalEncounterID = 1878,	-- Mephistroth
 					groups = {
 						ach(11700),	-- Cathedral of Eternal Night

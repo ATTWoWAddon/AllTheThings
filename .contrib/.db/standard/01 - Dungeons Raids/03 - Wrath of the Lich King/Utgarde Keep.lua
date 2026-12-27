@@ -19,6 +19,21 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[KELESETH] = 2026,	-- Prince Keleseth
+	[SKARVALD_AND_DALRONN] = 2024,	-- Skarvold & Dalronn
+	[INGVAR] = 2025,	-- Ingvar the Plunderer
+	-- #elseif MOP
+	[KELESETH] = { [DIFFICULTY.DUNGEON.NORMAL] = 571 },	-- Prince Keleseth
+	[SKARVALD_AND_DALRONN] = { [DIFFICULTY.DUNGEON.NORMAL] = 573 },	-- Skarvold & Dalronn
+	[INGVAR] = { [DIFFICULTY.DUNGEON.NORMAL] = 575 },	-- Ingvar the Plunderer
+	-- #else
+	[KELESETH] = 571,	-- Prince Keleseth
+	[SKARVALD_AND_DALRONN] = 573,	-- Skarvold & Dalronn
+	[INGVAR] = 575,	-- Ingvar the Plunderer
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[KELESETH] = 638,	-- Prince Keleseth

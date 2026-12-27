@@ -253,6 +253,16 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[ULGRAX] = 2902,	-- Ulgrax the Devourer
+	[BLOODBOUND_HORROR] = 2917,	-- The Bloodbound Horror
+	[SIKRAN] = 2898,	-- Sikran, Captain of the Sureki
+	[RASHANAN] = 2918,	-- Rasha'nan
+	[OVINAX] = 2919,	-- Broodtwister Ovi'nax
+	[KYVEZA] = 2920,	-- Nexus-Princess Ky'veza
+	[SILKEN_COURT] = 2921,	-- The Silken Court
+	[ANSUREK] = 2922,	-- Queen Ansurek
+}
 InstanceHelper.JournalEncounterIDs = {
 	[ULGRAX] = 2607,	-- Ulgrax the Devourer
 	[BLOODBOUND_HORROR] = 2611,	-- The Bloodbound Horror

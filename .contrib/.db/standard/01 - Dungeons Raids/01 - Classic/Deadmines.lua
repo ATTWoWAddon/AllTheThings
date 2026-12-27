@@ -687,6 +687,11 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				-- #endif
 			}),
 			e(89, {	-- Glubtok
+				-- #if AFTER 11.0.5
+				dungeonEncounterID = 2976,	-- Glubtok
+				-- #elseif AFTER CATA
+				dungeonEncounterID = 1064,	-- Glubtok
+				-- #endif
 				-- #if AFTER CATA
 				journalEncounterID = 89,	-- Glubtok
 				-- #endif
@@ -699,6 +704,11 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			e(90, {	-- Helix Gearbreaker
+				-- #if AFTER 11.0.5
+				dungeonEncounterID = 2977,	-- Helix Gearbreaker
+				-- #elseif AFTER CATA
+				dungeonEncounterID = 1065,	-- Helix Gearbreaker
+				-- #endif
 				-- #if AFTER CATA
 				journalEncounterID = 90,	-- Helix Gearbreaker
 				-- #endif
@@ -721,6 +731,11 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			e(91, {	-- Foe Reaper 5000
+				-- #if AFTER 11.0.5
+				dungeonEncounterID = 2975,	-- Foe Reaper 5000
+				-- #elseif AFTER CATA
+				dungeonEncounterID = 1063,	-- Foe Reaper 5000
+				-- #endif
 				-- #if AFTER CATA
 				journalEncounterID = 91,	-- Foe Reaper 5000
 				-- #endif
@@ -742,6 +757,11 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			e(92, {	-- Admiral Ripsnarl
+				-- #if AFTER 11.0.5
+				dungeonEncounterID = 2974,	-- Admiral Ripsnarl
+				-- #elseif AFTER CATA
+				dungeonEncounterID = 1062,	-- Admiral Ripsnarl
+				-- #endif
 				-- #if AFTER CATA
 				journalEncounterID = 92,	-- Admiral Ripsnarl
 				-- #endif
@@ -754,6 +774,11 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			e(93, {	-- "Captain" Cookie
+				-- #if AFTER 11.0.5
+				dungeonEncounterID = 2973,	-- "Captain" Cookie
+				-- #elseif AFTER CATA
+				dungeonEncounterID = 1060,	-- "Captain" Cookie
+				-- #endif
 				-- #if AFTER CATA
 				journalEncounterID = 93,	-- "Captain" Cookie
 				-- #endif
@@ -780,6 +805,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			lvl = 85,
 			groups = {
 				e(89, {	-- Glubtok
+					-- #if AFTER 11.0.5
+					dungeonEncounterID = 2981,	-- Glubtok
+					-- #endif
 					creatureID = 47162,	-- Glubtok
 					groups = {
 						ach(5366),	-- Ready for Raiding
@@ -809,6 +837,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 					},
 				}),
 				e(90, {	-- Helix Gearbreaker
+					-- #if AFTER 11.0.5
+					dungeonEncounterID = 2982,	-- Helix Gearbreaker
+					-- #endif
 					creatureID = 47296,	-- Helix Gearbreaker
 					groups = {
 						ach(5367),	-- Rat Pack
@@ -823,6 +854,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 					},
 				}),
 				e(91, {	-- Foe Reaper 5000
+					-- #if AFTER 11.0.5
+					dungeonEncounterID = 2980,	-- Foe Reaper 5000
+					-- #endif
 					creatureID = 43778,	-- Foe Reaper 5000
 					groups = {
 						ach(5368),	-- Prototype Prodigy
@@ -841,6 +875,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 					},
 				}),
 				e(92, {	-- Admiral Ripsnarl
+					-- #if AFTER 11.0.5
+					dungeonEncounterID = 2979,	-- Admiral Ripsnarl
+					-- #endif
 					creatureID = 47626,	-- Admiral Ripsnarl
 					groups = {
 						ach(5369),	-- It's Frost Damage
@@ -850,6 +887,9 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 					},
 				}),
 				e(93, {	-- "Captain" Cookie
+					-- #if AFTER 11.0.5
+					dungeonEncounterID = 2978,	-- "Captain" Cookie
+					-- #endif
 					creatureID = 47739,	-- "Captain" Cookie
 					groups = {
 						ach(5370),	-- I'm on a Diet
@@ -861,6 +901,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 					},
 				}),
 				e(95, {	-- Vanessa VanCleef
+					dungeonEncounterID = 1081,	-- Vanessa VanCleef
 					-- #if AFTER CATA
 					journalEncounterID = 95,	-- Vanessa VanCleef
 					-- #endif

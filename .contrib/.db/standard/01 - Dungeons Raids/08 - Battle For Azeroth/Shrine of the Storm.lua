@@ -56,6 +56,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2156, {	-- Vol'zith the Whisperer
+					dungeonEncounterID = 2133,	-- Vol'zith the Whisperer
 					journalEncounterID = 2156,	-- Vol'zith the Whisperer
 					crs = { 134069 },	-- Vol'zith the Whisperer
 					groups = {
@@ -67,6 +68,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				e(2153, {	-- Aqu'sirr
+					dungeonEncounterID = 2130,	-- Aqu'sirr
 					journalEncounterID = 2153,	-- Aqu'sirr
 					crs = {
 						134056,	-- Aqu'sirr
@@ -82,6 +84,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2154, {	-- Tidesage Council
+					dungeonEncounterID = 2131,	-- Tidesage Council
 					journalEncounterID = 2154,	-- Tidesage Council
 					crs = {
 						134063,	-- Brother Ironhull
@@ -98,6 +101,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2155, {	-- Lord Stormsong
+					dungeonEncounterID = 2132,	-- Lord Stormsong
 					journalEncounterID = 2155,	-- Lord Stormsong
 					crs = {
 						134060,	-- Lord Stormsong

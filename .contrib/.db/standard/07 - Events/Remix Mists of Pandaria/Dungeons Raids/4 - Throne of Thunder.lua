@@ -802,6 +802,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 						crs = { 68397 },	-- Lei Shen
 					}),
 					e(831, {	-- Ra-den
+						dungeonEncounterID = 1580,	-- Ra-den
 						crs = { 69473 },	-- Ra-den
 					}),
 				}),

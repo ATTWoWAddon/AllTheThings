@@ -116,6 +116,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				-- 	},
 				-- }),
 				e(2330, {	-- Loa Council / Conclave of the Chosen
+					dungeonEncounterID = 2268,	-- Conclave of the Chosen
 					journalEncounterID = 2330,	-- Conclave of the Chosen
 					crs = {
 						144941,	-- Akunda's Aspect
@@ -129,6 +130,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2335, {	-- King Rastakhan
+					dungeonEncounterID = 2272,	-- King Rastakhan
 					journalEncounterID = 2335,	-- King Rastakhan
 					crs = {
 						145644,	-- Bwonsamdi
@@ -142,6 +144,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2334, {	-- High Tinker Mekkatorque
+					dungeonEncounterID = 2276,	-- Mekkatorque
 					journalEncounterID = 2334,	-- High Tinker Mekkatorque
 					crs = { 144796 },	-- High Tinker Mekkatorque
 					groups = {
@@ -157,6 +160,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				-- 	},
 				-- })),
 				e(2343, {	-- Lady Jaina Proudmoore
+					dungeonEncounterID = 2281,	-- Lady Jaina Proudmoore
 					journalEncounterID = 2343,	-- Lady Jaina Proudmoore
 					crs = { 146409 },	-- Lady Jaina Proudmoore
 					groups = {
@@ -188,6 +192,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 				header(HEADERS.LFGDungeonByFaction, 1945.1948, {	-- Siege of Dazar'alor (A) / Defense of Dazar'alor (H)
 					e(2344, {	-- Champion of the Light	-- 2333 Horde
+						dungeonEncounterID = 2265,	-- Champion of the Light
 						journalEncounterID = 2344,	-- Champion of the Light
 						crs = {
 							144683,	-- Ra'wani Kanae (A)
@@ -284,6 +289,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 				header(HEADERS.LFGDungeonByFaction, 1946.1949, {	-- Empire's Fall (A) / Death's Bargain (H)
 					e(2342, {	-- Opulence
+						dungeonEncounterID = 2271,	-- Opulence
 						journalEncounterID = 2342,	-- Opulence
 						crs = {
 							145261,	-- Opulence
@@ -402,6 +408,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						},
 					}),
 					e(2337, cr(146256, {	-- Stormwall Blockade / Laminaria
+						dungeonEncounterID = 2280,	-- Stormwall Blockade
 						journalEncounterID = 2337,	-- Stormwall Blockade
 						crs = {
 							146253,	-- Brother Joseph

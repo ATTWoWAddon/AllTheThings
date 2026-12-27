@@ -347,6 +347,7 @@ instanceroot(741, {	-- Molten Core
 			i(16819),	-- Vambraces of Prophecy (Priest)
 		})),
 		e(1519, {	-- Lucifron
+			dungeonEncounterID = 663,	-- Lucifron
 			creatureID = 12118,
 			groups = {
 				i(18878),	-- Sorcerous Dagger
@@ -369,6 +370,7 @@ instanceroot(741, {	-- Molten Core
 			},
 		}),
 		e(1520, {	-- Magmadar
+			dungeonEncounterID = 664,	-- Magmadar
 			creatureID = 11982,
 			groups = {
 				i(17073),	-- Earthshaker
@@ -398,6 +400,7 @@ instanceroot(741, {	-- Molten Core
 			},
 		}),
 		e(1521, {	-- Gehennas
+			dungeonEncounterID = 665,	-- Gehennas
 			creatureID = 12259,
 			groups = {
 				i(18878),	-- Sorcerous Dagger
@@ -419,6 +422,7 @@ instanceroot(741, {	-- Molten Core
 			},
 		}),
 		e(1522, {	-- Garr
+			dungeonEncounterID = 666,	-- Garr
 			creatureID = 12057,
 			groups = {
 				i(18822),	-- Obsidian Edged Blade
@@ -448,6 +452,7 @@ instanceroot(741, {	-- Molten Core
 			},
 		}),
 		e(1524, {	-- Baron Geddon
+			dungeonEncounterID = 668,	-- Baron Geddon
 			creatureID = 12056,
 			groups = {
 				i(18822),	-- Obsidian Edged Blade
@@ -474,6 +479,7 @@ instanceroot(741, {	-- Molten Core
 			},
 		}),
 		e(1523, {	-- Shazzrah
+			dungeonEncounterID = 667,	-- Shazzrah
 			creatureID = 12264,
 			groups = {
 				i(18878),	-- Sorcerous Dagger
@@ -495,6 +501,7 @@ instanceroot(741, {	-- Molten Core
 			},
 		}),
 		e(1525, {	-- Sulfuron Harbinger
+			dungeonEncounterID = 669,	-- Sulfuron Harbinger
 			creatureID = 12098,
 			groups = {
 				i(17074),	-- Shadowstrike
@@ -519,6 +526,7 @@ instanceroot(741, {	-- Molten Core
 			},
 		}),
 		e(1526, {	-- Golemagg the Incinerator
+			dungeonEncounterID = 670,	-- Golemagg the Incinerator
 			creatureID = 11988,
 			groups = {
 				i(18822),	-- Obsidian Edged Blade
@@ -547,6 +555,7 @@ instanceroot(741, {	-- Molten Core
 			},
 		}),
 		e(1527, {	-- Majordomo Executus
+			dungeonEncounterID = 671,	-- Majordomo Executus
 			creatureID = 12018,
 			provider = { "o", 179703 },	-- Cache of the Firelord
 			groups = {
@@ -563,6 +572,7 @@ instanceroot(741, {	-- Molten Core
 			},
 		}),
 		e(1528, {	-- Ragnaros
+			dungeonEncounterID = 672,	-- Ragnaros
 			creatureID = 11502,
 			groups = {
 				i(17204, {	-- Eye of Sulfuras

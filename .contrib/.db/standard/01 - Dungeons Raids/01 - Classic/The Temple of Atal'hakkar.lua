@@ -599,6 +599,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(457, {	-- Avatar of Hakkar
+				dungeonEncounterID = 492,	-- Avatar of Hakkar
 				-- #if AFTER MOP
 				journalEncounterID = 457,	-- Avatar of Hakkar
 				-- #endif
@@ -649,6 +650,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #else
 			e(458, {	-- Jammal'an the Prophet & Ogom the Wretched
+				dungeonEncounterID = 488,	-- Jammal'an the Prophet
 				-- #if AFTER MOP
 				journalEncounterID = 458,	-- Jammal'an the Prophet
 				-- #endif
@@ -692,6 +694,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(463, {	-- Shade of Erankikus
+				dungeonEncounterID = 493,	-- Shade of Eranikus
 				-- #if AFTER MOP
 				journalEncounterID = 463,	-- Shade of Eranikus
 				-- #endif

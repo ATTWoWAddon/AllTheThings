@@ -34,6 +34,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2471, {	-- Hackclaw's War-Band
+					dungeonEncounterID = 2570,	-- Hackclaw's War-Band
 					journalEncounterID = 2471,	-- Hackclaw's War-Band
 					crs = {
 						186124,	-- Gashtooth
@@ -49,6 +50,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2473, {	-- Treemouth
+					dungeonEncounterID = 2568,	-- Treemouth
 					journalEncounterID = 2473,	-- Treemouth
 					crs = { 186120 },	-- Treemouth
 					groups = {
@@ -62,6 +64,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2472, {	-- Gutshot
+					dungeonEncounterID = 2567,	-- Gutshot
 					journalEncounterID = 2472,	-- Gutshot
 					crs = { 186116 },	-- Gutshot
 					groups = {
@@ -73,6 +76,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2474, {	-- Decatriarch Wratheye
+					dungeonEncounterID = 2569,	-- Decatriarch Wratheye
 					journalEncounterID = 2474,	-- Decatriarch Wratheye
 					crs = { 186121 },	-- Decatriarch Wratheye
 					groups = {

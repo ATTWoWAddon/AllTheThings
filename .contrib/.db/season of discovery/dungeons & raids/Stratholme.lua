@@ -607,6 +607,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(443, {	-- Hearthsinger Forresten
+					dungeonEncounterID = 473,	-- Hearthsinger Forresten
 					creatureID = 10558,	-- Hearthsinger Forresten
 					groups = {
 						applyclassicphase(SOD_PHASE_FOUR, i(228502, {	-- Piccolo of the Flaming Fire
@@ -642,6 +643,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(450, {	-- The Unforgiven
+					dungeonEncounterID = 472,	-- The Unforgiven
 					creatureID = 10516,	-- The Unforgiven
 					groups = {
 						i(13408),	-- Soul Breaker
@@ -662,6 +664,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(445, {	-- Timmy the Cruel
+					dungeonEncounterID = 474,	-- Timmy the Cruel
 					creatureID = 10808,	-- Timmy the Cruel
 					groups = {
 						i(13401),	-- The Cruel Hand of Timmy
@@ -714,6 +717,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(446, {	-- Cannon Master Willey [Classic] / Willey Hopebreaker [CATA+]
+					dungeonEncounterID = 475,	-- Cannon Master Willey
 					creatureID = 10997,	-- Cannon Master Willey [Classic] / Willey Hopebreaker [CATA+]
 					groups = {
 						applyclassicphase(SOD_PHASE_FOUR, i(228307, {	-- Plans: Deadly Heartseeker (RECIPE!)
@@ -756,6 +760,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(448, {	-- Archivist Galford [Classic] / Instructor Galford [CATA+]
+					dungeonEncounterID = 477,	-- Archivist Galford
 					creatureID = 10811,	-- Archivist Galford [Classic] / Instructor Galford [CATA+]
 					groups = {
 						i(14679, {	-- Of Love and Family
@@ -780,6 +785,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(449, {	-- Balnazzar
+					dungeonEncounterID = 478,	-- Balnazzar
 					creatureID = 10813,	-- Balnazzar
 					crs = { 10812 },	-- Grand Crusader Dathrohan
 					groups = {
@@ -921,6 +927,7 @@ instanceroot(236, {	-- Stratholme
 					}),
 				}),
 				e(452, {	-- Nerub'enkan
+					dungeonEncounterID = 480,	-- Nerub'enkan
 					creatureID = 10437,	-- Nerub'enkan
 					groups = {
 						i(13176, {	-- Scourge Data
@@ -970,6 +977,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(451, {	-- Baroness Anastari
+					dungeonEncounterID = 479,	-- Baroness Anastari
 					creatureID = 10436,	-- Baroness Anastari
 					groups = {
 						i(13534),	-- Banshee Finger
@@ -992,6 +1000,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(453, {	-- Maleki the Pallid
+					dungeonEncounterID = 481,	-- Maleki the Pallid
 					creatureID = 10438,	-- Maleki the Pallid
 					groups = {
 						i(12833),	-- Plans: Hammer of the Titans (RECIPE!)
@@ -1013,6 +1022,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(454, {	-- Magistrate Barthilas
+					dungeonEncounterID = 482,	-- Magistrate Barthilas
 					creatureID = 10435,	-- Magistrate Barthilas
 					description = "If you enter from the Main Gate side, you can fight this boss first, otherwise he runs to the Slaughter House.",
 					groups = {
@@ -1041,6 +1051,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(455, {	-- Ramstein the Gorger
+					dungeonEncounterID = 483,	-- Ramstein the Gorger
 					creatureID = 10439,	-- Ramstein the Gorger
 					groups = {
 						i(15880),	-- Head of Ramstein the Gorger
@@ -1064,6 +1075,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(456, {	-- Baron Rivendare [Classic] / Lord Aurius Rivendare [CATA+]
+					dungeonEncounterID = 484,	-- Baron Rivendare
 					crs = {
 						10440,	-- Baron Rivendare
 					},

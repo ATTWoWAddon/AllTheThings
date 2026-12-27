@@ -24,6 +24,23 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if BEFORE WOD
+	[EREKEM] = 2658,	-- Erekem
+	[MORAGG] = 2659,	-- Moragg
+	[ICHORON] = 2660,	-- Ichoron
+	[XEVOZZ] = 2661,	-- Xevozz
+	[LEVANTHOR] = 2662,	-- Lavanthor
+	[ZURAMAT] = 2663,	-- Zuramat
+	-- #endif
+	-- #if RETAIL
+	[CYANIGOSA] = 2020,	-- Cyanigosa
+	-- #elseif MOP
+	[CYANIGOSA] = { [DIFFICULTY.DUNGEON.NORMAL] = 545 },	-- Cyanigosa
+	-- #else
+	[CYANIGOSA] = 545,	-- Cyanigosa
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[EREKEM] = 626,	-- Erekem

@@ -67,6 +67,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS, {
 				e(2165, {	-- The Golden Serpent
+					dungeonEncounterID = 2139,	-- The Golden Serpent
 					journalEncounterID = 2165,	-- The Golden Serpent
 					crs = { 135322 },	-- The Golden Serpent
 					groups = {
@@ -84,6 +85,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2171, {	-- Mchimba the Embalmer
+					dungeonEncounterID = 2142,	-- Mchimba the Embalmer
 					journalEncounterID = 2171,	-- Mchimba the Embalmer
 					crs = { 134993 },	-- Mchimba the Embalmer
 					groups = {
@@ -97,6 +99,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2170, {	-- The Council of Tribes
+					dungeonEncounterID = 2140,	-- The Council of Tribes
 					journalEncounterID = 2170,	-- The Council of Tribes
 					crs = {
 						135470,	-- Aka'ali the Conqueror
@@ -115,6 +118,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2172, {	-- Dazar, The First King
+					dungeonEncounterID = 2143,	-- King Dazar
 					journalEncounterID = 2172,	-- Dazar, The First King
 					crs = { 136160 },	-- King Dazar <The First>
 					groups = {

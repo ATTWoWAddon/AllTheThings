@@ -85,6 +85,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				e(2125, {	-- Heartsbane Triad
+					dungeonEncounterID = 2113,	-- Heartsbane Triad
 					journalEncounterID = 2125,	-- Heartsbane Triad
 					crs = {
 						131825,	-- Sister Briar
@@ -104,6 +105,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2126, {	-- Soulbound Goliath
+					dungeonEncounterID = 2114,	-- Soulbound Goliath
 					journalEncounterID = 2126,	-- Soulbound Goliath
 					crs = {
 						131667,	-- Soulbound Goliath
@@ -119,6 +121,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2127, {	-- Raal the Gluttonous
+					dungeonEncounterID = 2115,	-- Raal the Gluttonous
 					journalEncounterID = 2127,	-- Raal the Gluttonous
 					crs = {
 						131863,	-- Raal the Gluttonous
@@ -137,6 +140,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2128, {	-- Lord and Lady Waycrest
+					dungeonEncounterID = 2116,	-- Lord and Lady Waycrest
 					journalEncounterID = 2128,	-- Lord and Lady Waycrest
 					crs = {
 						131527,	-- Lord Waycrest
@@ -153,6 +157,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2129, {	-- Gorak Tul
+					dungeonEncounterID = 2117,	-- Gorak Tul
 					journalEncounterID = 2129,	-- Gorak Tul
 					crs = { 131864 },	-- Gorak Tul
 					groups = {

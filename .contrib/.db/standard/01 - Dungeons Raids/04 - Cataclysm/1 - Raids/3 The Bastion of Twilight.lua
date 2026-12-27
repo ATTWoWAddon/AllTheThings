@@ -55,6 +55,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 			}),
 			d(DIFFICULTY.LEGACY_RAID.MULTI.NORMAL_HEROIC, {
 				e(156, {	-- Halfus Wyrmbreaker
+					dungeonEncounterID = 1030,	-- Halfus Wyrmbreaker
 					journalEncounterID = 156,	-- Halfus Wyrmbreaker
 					creatureID = 44600,
 					groups = {
@@ -62,6 +63,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(157, {	-- Theralion and Valiona
+					dungeonEncounterID = 1032,	-- Theralion and Valiona
 					journalEncounterID = 157,	-- Theralion and Valiona
 					crs = {
 						45992,	-- Valiona
@@ -80,6 +82,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(158, {	-- Ascendant Council
+					dungeonEncounterID = 1028,	-- Ascendant Council
 					journalEncounterID = 158,	-- Ascendant Council
 					crs = {
 						43735,	-- Elementium Monstrosity
@@ -96,6 +99,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(167, {	-- Cho'gall
+					dungeonEncounterID = 1029,	-- Cho'gall
 					journalEncounterID = 167,	-- Cho'gall
 					creatureID = 43324,
 					groups = {
@@ -289,6 +293,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(168, {	-- Sinestra
+					-- #if CATA
+					dungeonEncounterID = 1082,	-- Sinestra
+					-- #endif
 					journalEncounterID = 168,	-- Sinestra
 					creatureID = 45213,
 					-- #if AFTER 6.0.3

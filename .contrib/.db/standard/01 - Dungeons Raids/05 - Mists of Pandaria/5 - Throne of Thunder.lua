@@ -730,10 +730,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						}),
 					}),
 					e(827, {	-- Jin'rokh the Breaker
+						dungeonEncounterID = 1577,	-- Jin'rokh the Breaker
 						journalEncounterID = 827,	-- Jin'rokh the Breaker
 						crs = { 69465 },	-- Jin'rokh the Breaker
 					}),
 					e(819, {	-- Horridon
+						dungeonEncounterID = 1575,	-- Horridon
 						journalEncounterID = 819,	-- Horridon
 						crs = { 68476 },	-- Horridon
 						groups = {
@@ -741,6 +743,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(816, {	-- Council of Elders
+						dungeonEncounterID = 1570,	-- Council of Elders
 						journalEncounterID = 816,	-- Council of Elders
 						crs = {
 							69131,	-- Frost King Malakk
@@ -750,6 +753,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(825, {	-- Tortos
+						dungeonEncounterID = 1565,	-- Tortos
 						journalEncounterID = 825,	-- Tortos
 						crs = { 67977 },	-- Tortos
 						groups = {
@@ -760,6 +764,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(821, {	-- Megaera
+						dungeonEncounterID = 1578,	-- Megaera
 						journalEncounterID = 821,	-- Megaera
 						crs = {
 							70248,	-- Arcane Head <Head of Megaera>
@@ -770,6 +775,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(828, {	-- Ji-Kun
+						dungeonEncounterID = 1573,	-- Ji-Kun
 						journalEncounterID = 828,	-- Ji-Kun
 						crs = { 69712 },	-- Ji-Kun
 						groups = {
@@ -777,6 +783,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(818, {	-- Durumu the Forgotten
+						dungeonEncounterID = 1572,	-- Durumu the Forgotten
 						journalEncounterID = 818,	-- Durumu the Forgotten
 						crs = { 68036 },	-- Durumu the Forgotten
 						groups = {
@@ -797,6 +804,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(820, {	-- Primordius
+						dungeonEncounterID = 1574,	-- Primordius
 						journalEncounterID = 820,	-- Primordius
 						crs = { 69017 },	-- Primordius
 						groups = {
@@ -809,6 +817,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(824, {	-- Animus
+						dungeonEncounterID = 1576,	-- Dark Animus
 						journalEncounterID = 824,	-- Dark Animus
 						crs = {
 							69756,	-- Anima Orb
@@ -819,6 +828,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(817, {	-- Iron Qon
+						dungeonEncounterID = 1559,	-- Iron Qon
 						journalEncounterID = 817,	-- Iron Qon
 						crs = {
 							68081,	-- Dam'ren <The Frozen Sage>
@@ -828,6 +838,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(829, {	-- Twin Empyreans
+						dungeonEncounterID = 1560,	-- Twin Empyreans
 						journalEncounterID = 829,	-- Twin Empyreans
 						crs = {
 							68904,	-- Suen <Mistress of Anger>
@@ -835,6 +846,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(832, {	-- Lei Shen
+						dungeonEncounterID = 1579,	-- Lei Shen
 						journalEncounterID = 832,	-- Lei Shen
 						crs = { 68397 },	-- Lei Shen
 						groups = {
@@ -2790,6 +2802,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(831, {	-- Ra-den
+						_drop = { "dungeonEncounterID" },	-- The raid group covers both 10- and 25-player Heroic.
 						journalEncounterID = 831,	-- Ra-den
 						crs = { 69473 },	-- Ra-den
 						groups = {

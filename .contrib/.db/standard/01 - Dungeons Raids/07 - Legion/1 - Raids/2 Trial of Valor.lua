@@ -76,6 +76,11 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[ODYN] = 1958,	-- Odyn
+	[GUARM] = 1962,	-- Guarm
+	[HELYA] = 2008,	-- Helya
+}
 InstanceHelper.JournalEncounterIDs = {
 	[ODYN] = 1819,	-- Odyn
 	[GUARM] = 1830,	-- Guarm

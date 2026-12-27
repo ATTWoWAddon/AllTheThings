@@ -493,6 +493,7 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 					},
 				}),
 				e(3185, {	-- Balnazzar
+					dungeonEncounterID = 3185,	-- Balnazzar
 					creatureID = 240811,
 					groups = {
 						i(239719),	-- Consecrated Bindings
@@ -515,6 +516,7 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 					},
 				}),
 				e(3187, {	-- High Commander Beatrix
+					dungeonEncounterID = 3187,	-- Beatrix
 					creatureID = 240812,
 					groups = {
 						i(241026),	-- Cardinal's Shawl
@@ -545,6 +547,7 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 					},
 				}),
 				e(3186, {	-- Solidstraza
+					dungeonEncounterID = 3186,	-- Solistrasza
 					creatureID = 238954,
 					groups = {
 						i(239707),	-- Consecrated Helmet
@@ -567,6 +570,7 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 					},
 				}),
 				e(3196, {	-- Alexei the Beastlord
+					dungeonEncounterID = 3196,	-- Beastmaster
 					creatureID = 240794,
 					groups = {
 						i(241185),	-- Bear Training Boots
@@ -592,6 +596,7 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 					},
 				}),
 				e(3197, {	-- Mason the Echo <Grand Admiral>
+					dungeonEncounterID = 3197,	-- Mason
 					creatureID = 241021,
 					groups = {
 						i(241183),	-- Ashwalkers
@@ -614,6 +619,7 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 					},
 				}),
 				e(3188, {	-- Reborn Council
+					dungeonEncounterID = 3188,	-- Reborn Council
 					crs = {
 						240810,	-- Doan
 						240795,	-- Herod <The Scarlet Champion>
@@ -642,6 +648,7 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 					},
 				}),
 				e(3190, {	-- Lilian Voss
+					dungeonEncounterID = 3190,	-- Lillian Voss
 					creatureID = 243021,
 					groups = {
 						i(241037),	-- Abandoned Experiment
@@ -664,6 +671,7 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 					},
 				}),
 				e(3189, {	-- Grand Crusader Caldoran
+					dungeonEncounterID = 3189,	-- Caldoran
 					creatureID = 241006,
 					groups = {
 						i(241029),	-- Baelin's Band

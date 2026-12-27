@@ -66,6 +66,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 			}),
 			e(2197, {	-- Hailstone Construct
+				dungeonEncounterID = 2148,	-- Hailstone Construct
 				journalEncounterID = 2197,	-- Hailstone Construct
 				isWeekly = true,
 				questID = 52157,	-- A Chilling Encounter (WQ)
@@ -91,6 +92,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 			}),
 			e(2141, {	-- Ji'arak
+				dungeonEncounterID = 2149,	-- Ji'arak
 				journalEncounterID = 2141,	-- Ji'arak
 				isWeekly = true,
 				isWorldQuest = true,
@@ -121,6 +123,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 			}),
 			e(2139, {	-- T'zane <The Soul Terror>
+				dungeonEncounterID = 2121,	-- T'zane
 				journalEncounterID = 2139,	-- T'zane
 				isWeekly = true,
 				isWorldQuest = true,
@@ -147,6 +150,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 			}),
 			e(2362, {	-- Ulmath, the Soulbinder
+				dungeonEncounterID = 2317,	-- Ulmath, the Soulbinder
 				journalEncounterID = 2362,	-- Ulmath, the Soulbinder
 				isWeekly = true,
 				questID = 56057,
@@ -178,6 +182,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 			}),
 			e(2198, {	-- Warbringer Yenajz
+				dungeonEncounterID = 2147,	-- Warbringer Yenajz
 				journalEncounterID = 2198,	-- Warbringer Yenajz
 				isWeekly = true,
 				isWorldQuest = true,
@@ -204,6 +209,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 			}),
 			e(2363, {	-- Wekemara
+				dungeonEncounterID = 2318,	-- Wekemara
 				journalEncounterID = 2363,	-- Wekemara
 				isWeekly = true,
 				questID = 56056,

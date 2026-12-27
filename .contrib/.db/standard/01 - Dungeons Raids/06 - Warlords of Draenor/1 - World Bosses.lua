@@ -49,6 +49,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 				},
 			}),
 			e(1262, {	-- Rukhmar
+				dungeonEncounterID = 1755,	-- Rukhmar, Sun-God of the Arakkoa
 				journalEncounterID = 1262,	-- Rukhmar
 				creatureID = 83746,	-- Rukhmar
 				coord = { 37.0, 39.3, SPIRES_OF_ARAK },
@@ -79,6 +80,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 				},
 			}),
 			e(1452, {	-- Supreme Lord Kazzak
+				dungeonEncounterID = 1801,	-- Supreme Lord Kazzak
 				journalEncounterID = 1452,	-- Supreme Lord Kazzak
 				creatureID = 94015,	-- Supreme Lord Kazzak
 				coord = { 47.5, 22.1, TANAAN_JUNGLE },
@@ -107,6 +109,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 				},
 			}),
 			e(1211, {	-- Tarlna the Ageless
+				dungeonEncounterID = 1770,	-- Tarlna the Ageless
 				journalEncounterID = 1211,	-- Tarlna the Ageless
 				creatureID = 81535,	-- Tarlna the Ageless
 				coord = { 47.0, 86.7, GORGROND },

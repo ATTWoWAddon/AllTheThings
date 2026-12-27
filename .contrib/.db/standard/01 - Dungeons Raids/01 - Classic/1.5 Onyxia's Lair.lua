@@ -355,6 +355,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				lvl = 80,
 				groups = {
 					e(1651, {	-- Onyxia
+						dungeonEncounterID = 1084,	-- Onyxia
 						-- #if RETAIL
 						journalEncounterID = 1651,	-- Onyxia
 						-- #endif

@@ -27,6 +27,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				})),
 			}),
 			applyclassicphase(CATA_PHASE_ONE, e(139, {	-- Argaloth
+				dungeonEncounterID = 1033,	-- Argaloth
 				journalEncounterID = 139,	-- Argaloth
 				creatureID = 47120,
 				groups = {
@@ -170,6 +171,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				},
 			})),
 			applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, e(339, {	-- Alizabal, Mistress of Hate
+				dungeonEncounterID = 1332,	-- Alizabal
 				journalEncounterID = 339,	-- Alizabal, Mistress of Hate
 				creatureID = 55869,
 				timeline = { ADDED_4_3_0 },
@@ -329,6 +331,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				},
 			})),
 			applyclassicphase(CATA_PHASE_RAGE_OF_THE_FIRELANDS, e(140, {	-- Occu'thar
+				dungeonEncounterID = 1250,	-- Occu'thar
 				journalEncounterID = 140,	-- Occu'thar
 				creatureID = 52363,
 				timeline = { ADDED_4_2_0 },

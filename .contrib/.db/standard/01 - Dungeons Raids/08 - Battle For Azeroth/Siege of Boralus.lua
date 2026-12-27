@@ -267,6 +267,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				difficulties = { DIFFICULTY.DUNGEON.HEROIC, DIFFICULTY.DUNGEON.MYTHIC, DIFFICULTY.DUNGEON.KEYSTONE },
 				groups = {
 					e(2132, {	-- Chopper Redhook [1st Encounter - Alliance]
+						dungeonEncounterID = 2098,	-- Chopper Redhook
 						journalEncounterID = 2132,	-- Chopper Redhook
 						-- This fight is was Alliance-only. We are going to set the boss as such, but leave the items not marked Alliance due to the fact that Horde should be able to transmog them, and in the event Blizzard makes them available for the opposite faction later.
 						-- #if BEFORE 11.1.0
@@ -288,6 +289,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						},
 					}),
 					e(2133, {	-- Sergeant Bainbridge [1st Encounter - Horde]
+						dungeonEncounterID = 2097,	-- Sergeant Bainbridge
 						journalEncounterID = 2133,	-- Sergeant Bainbridge
 						-- This boss was removed in TWW season 1 and did not return when the season ended
 						-- This fight is Horde-only. We are going to set the boss as such, but leave the items not marked Horde due to the fact that Alliance should be able to transmog them, and in the event Blizzard makes them available for the opposite faction later.
@@ -306,6 +308,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						},
 					}),
 					e(2173, {	-- Dread Captain Lockwood [2nd Encounter - Both Factions]
+						dungeonEncounterID = 2109,	-- Dread Captain Lockwood
 						journalEncounterID = 2173,	-- Dread Captain Lockwood
 						crs = { 129208 },	-- Dread Captain Lockwood
 						groups = {
@@ -322,6 +325,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						},
 					}),
 					e(2134, {	-- Hadal Darkfathom [3rd Encounter - Both Factions]
+						dungeonEncounterID = 2099,	-- Hadal Darkfathom
 						journalEncounterID = 2134,	-- Hadal Darkfathom
 						crs = { 128651 },	-- Hadal Darkfathom
 						groups = {
@@ -334,6 +338,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						},
 					}),
 					e(2140, {	-- Viq'Goth [4th Encounter - Both Factions]
+						dungeonEncounterID = 2100,	-- Viq'Goth
 						journalEncounterID = 2140,	-- Viq'Goth
 						crs = { 128652 },	-- Viq'Goth
 						groups = {

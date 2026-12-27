@@ -20,6 +20,17 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[TYRANDE] = 1884,	-- Echo of Tyrande
+	[JAINA] = 1883,	-- Echo of Jaina
+	-- #endif
+	[MUROZOND] = 1271,	-- Murozond
+	-- #if RETAIL
+	[SYLVANAS] = 1882,	-- Echo of Sylvanas
+	[BAINE] = 1881,	-- Echo of Baine
+	-- #endif
+}
 InstanceHelper.JournalEncounterIDs = {
 	[TYRANDE] = 283,	-- Echo of Tyrande
 	[JAINA] = 285,	-- Echo of Jaina

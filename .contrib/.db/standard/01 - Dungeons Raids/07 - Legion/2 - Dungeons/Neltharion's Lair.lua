@@ -132,6 +132,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				cr(91003, e(1662, {	-- Rokmora
+					dungeonEncounterID = 1790,	-- Rokmora
 					journalEncounterID = 1662,	-- Rokmora
 					groups = {
 						i(205973, {	-- Rod of Crystalline Energies
@@ -140,9 +141,11 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				})),
 				cr(91004, e(1665, {	-- Ularogg Cragshaper
+					dungeonEncounterID = 1791,	-- Ularogg Cragshaper
 					journalEncounterID = 1665,	-- Ularogg Cragshaper
 				})),
 				cr(91005, e(1673, {	-- Naraxas
+					dungeonEncounterID = 1792,	-- Naraxas
 					journalEncounterID = 1673,	-- Naraxas
 					groups = {
 						i(205974, {	-- Monstrous Gluttony
@@ -228,6 +231,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS, {
 				cr(91007, e(1687, {	-- Dargrul
+					dungeonEncounterID = 1793,	-- Dargrul the Underking
 					journalEncounterID = 1687,	-- Dargrul the Underking
 					groups = {
 						ach(10796),	-- Heroic: Neltharion's Lair

@@ -394,6 +394,16 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[ROCCOR] = 3042,	-- Lord Roccor
+	[BAELGAR] = 3044,	-- Bael'Gar
+	[INCENDIUS] = 3043,	-- Lord Incendius
+	[ARGELMACH] = 3046,	-- Golem Lord Argelmach
+	[THE_SEVEN] = 3048,	-- The Seven
+	[ANGERFORGE] = 3045,	-- General Angerforge
+	[FLAMELASH] = 3047,	-- Ambassador Flamelash
+	[DAGRAN] = 3049,	-- Emperor Dagran Thaurissan
+}
 InstanceHelper.JournalEncounterIDs = {
 	[ROCCOR] = 2663,	-- Lord Roccor
 	[BAELGAR] = 2664,	-- Bael'Gar

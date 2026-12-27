@@ -20,6 +20,15 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[TRIAL_OF_THE_KING] = 1442,	-- Trial of the King
+	-- #if MOP
+	[GEKKAN] = { [DIFFICULTY.DUNGEON.NORMAL] = 1509, [DIFFICULTY.DUNGEON.HEROIC] = 1510 },	-- Gekkan
+	-- #else
+	[GEKKAN] = 2129,	-- Gekkan
+	-- #endif
+	[XIN] = 1441,	-- Xin the Weaponmaster
+}
 InstanceHelper.JournalEncounterIDs = {
 	[TRIAL_OF_THE_KING] = 708,	-- Trial of the King
 	[GEKKAN] = 690,	-- Gekkan

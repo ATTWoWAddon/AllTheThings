@@ -306,6 +306,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				coord = { 78.0, 55.7, MARAUDON_OUTDOOR_LEVEL1 },	-- Maraudon [Orange], The Wicked Grotto [Desolace]
 				groups = {
 					e(423, {	-- Noxxion
+						dungeonEncounterID = 422,	-- Noxxion
 						-- #if AFTER MOP
 						journalEncounterID = 423,	-- Noxxion
 						-- #endif
@@ -324,6 +325,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(424, {	-- Razorlash
+						dungeonEncounterID = 423,	-- Razorlash
 						-- #if AFTER MOP
 						journalEncounterID = 424,	-- Razorlash
 						-- #endif
@@ -351,6 +353,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				groups = {
 					-- #if AFTER 4.0.3
 					e(425, {	-- Tinkerer Gizlock
+						dungeonEncounterID = 427,	-- Tinkerer Gizlock
 						-- #if AFTER MOP
 						journalEncounterID = 425,	-- Tinkerer Gizlock
 						-- #endif
@@ -366,6 +369,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					-- #endif
 					e(427, {	-- Lord Vyletongue
+						dungeonEncounterID = 424,	-- Lord Vyletongue
 						-- #if AFTER MOP
 						journalEncounterID = 427,	-- Lord Vyletongue
 						-- #endif
@@ -403,6 +407,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 				groups = {
 					e(428, {	-- Celebras the Cursed
+						dungeonEncounterID = 425,	-- Celebras the Cursed
 						-- #if AFTER MOP
 						journalEncounterID = 428,	-- Celebras the Cursed
 						-- #endif
@@ -417,6 +422,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(429, {	-- Landslide
+						dungeonEncounterID = 426,	-- Landslide
 						-- #if AFTER MOP
 						journalEncounterID = 429,	-- Landslide
 						-- #endif
@@ -434,6 +440,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					-- #if BEFORE 4.0.3
 					e(425, {	-- Tinkerer Gizlock
+						dungeonEncounterID = 427,	-- Tinkerer Gizlock
 						creatureID = 13601,
 						groups = {
 							i(17719),	-- Inventor's Focal Sword
@@ -446,6 +453,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					-- #endif
 					e(430, {	-- Rotgrip
+						dungeonEncounterID = 428,	-- Rotgrip
 						-- #if AFTER MOP
 						journalEncounterID = 430,	-- Rotgrip
 						-- #endif
@@ -464,6 +472,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(431, {	-- Princess Theradras
+						dungeonEncounterID = 429,	-- Princess Theradras
 						-- #if AFTER MOP
 						journalEncounterID = 431,	-- Princess Theradras
 						-- #endif

@@ -14,6 +14,18 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[BRONJAHM] = 2006,	-- Bronjahm
+	[DEVOURER] = 2007,	-- Devourer of Souls
+	-- #elseif MOP
+	[BRONJAHM] = { [DIFFICULTY.DUNGEON.NORMAL] = 829 },	-- Bronjahm
+	[DEVOURER] = { [DIFFICULTY.DUNGEON.NORMAL] = 831 },	-- Devourer of Souls
+	-- #else
+	[BRONJAHM] = 829,	-- Bronjahm
+	[DEVOURER] = 831,	-- Devourer of Souls
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[BRONJAHM] = 615,	-- Bronjahm

@@ -30,6 +30,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			-- #endif
 			e(1564, {	-- High King Maulgar
+				dungeonEncounterID = 649,	-- High King Maulgar
 				-- #if RETAIL
 				journalEncounterID = 1564,	-- High King Maulgar
 				-- #endif
@@ -53,6 +54,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1565, {	-- Gruul the Dragonkiller
+				dungeonEncounterID = 650,	-- Gruul the Dragonkiller
 				-- #if RETAIL
 				journalEncounterID = 1565,	-- Gruul the Dragonkiller
 				-- #endif

@@ -18,6 +18,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[UMBRISS] = 1051,	-- General Umbriss
+	[THRONGUS] = 1050,	-- Forgemaster Throngus
+	[DRAHGA] = 1048,	-- Drahga Shadowburner
+	[ERUDAX] = 1049,	-- Erudax
+}
 InstanceHelper.JournalEncounterIDs = {
 	-- #if AFTER 11.0.0
 	-- The original rows still exist with no parent. These entries belong to Grim Batol.

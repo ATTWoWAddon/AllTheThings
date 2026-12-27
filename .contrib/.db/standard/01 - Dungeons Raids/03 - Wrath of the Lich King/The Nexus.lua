@@ -18,6 +18,24 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[TELESTRA] = 2010,	-- Grand Magus Telestra
+	[ANOMALUS] = 2009,	-- Anomalus
+	[ORMOROK] = 2012,	-- Ormorok the Tree-Shaper
+	[KERISTRASZA] = 2011,	-- Keristrasza
+	-- #elseif MOP
+	[TELESTRA] = { [DIFFICULTY.DUNGEON.NORMAL] = 520 },	-- Grand Magus Telestra
+	[ANOMALUS] = { [DIFFICULTY.DUNGEON.NORMAL] = 522 },	-- Anomalus
+	[ORMOROK] = { [DIFFICULTY.DUNGEON.NORMAL] = 524 },	-- Ormorok the Tree-Shaper
+	[KERISTRASZA] = { [DIFFICULTY.DUNGEON.NORMAL] = 526 },	-- Keristrasza
+	-- #else
+	[TELESTRA] = 520,	-- Grand Magus Telestra
+	[ANOMALUS] = 522,	-- Anomalus
+	[ORMOROK] = 524,	-- Ormorok the Tree-Shaper
+	[KERISTRASZA] = 526,	-- Keristrasza
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[TELESTRA] = 618,	-- Grand Magus Telestra

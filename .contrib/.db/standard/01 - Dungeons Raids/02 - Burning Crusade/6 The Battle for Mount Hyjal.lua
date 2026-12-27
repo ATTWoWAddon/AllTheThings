@@ -997,6 +997,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				i(32897),	-- Mark of the Illidari
 			}),
 			e(1577, {	-- Rage Winterchill
+				dungeonEncounterID = 618,	-- Rage Winterchill
 				-- #if RETAIL
 				journalEncounterID = 1577,	-- Rage Winterchill
 				-- #endif
@@ -1018,6 +1019,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				},
 			}),
 			e(1578, {	-- Anetheron
+				dungeonEncounterID = 619,	-- Anetheron
 				-- #if RETAIL
 				journalEncounterID = 1578,	-- Anetheron
 				-- #endif
@@ -1041,6 +1043,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				},
 			}),
 			e(1579, {	-- Kaz'rogal
+				dungeonEncounterID = 620,	-- Kaz'rogal
 				-- #if RETAIL
 				journalEncounterID = 1579,	-- Kaz'rogal
 				-- #endif
@@ -1061,6 +1064,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				},
 			}),
 			e(1580, {	-- Azgalor
+				dungeonEncounterID = 621,	-- Azgalor
 				-- #if RETAIL
 				journalEncounterID = 1580,	-- Azgalor
 				-- #endif
@@ -1087,6 +1091,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				},
 			}),
 			e(1581, {	-- Archimonde
+				dungeonEncounterID = 622,	-- Archimonde
 				-- #if RETAIL
 				journalEncounterID = 1581,	-- Archimonde
 				-- #endif

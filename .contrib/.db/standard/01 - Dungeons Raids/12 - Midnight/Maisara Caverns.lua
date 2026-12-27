@@ -19,6 +19,11 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[MUROJIN] = 3212,	-- Muro'jin and Nekraxx
+	[VORDAZA] = 3213,	-- Vordaza
+	[RAKTUL] = 3214,	-- Rak'tul, Vessel of Souls
+}
 InstanceHelper.JournalEncounterIDs = {
 	[MUROJIN] = 2810,	-- Muro'jin and Nekraxx
 	[VORDAZA] = 2811,	-- Vordaza

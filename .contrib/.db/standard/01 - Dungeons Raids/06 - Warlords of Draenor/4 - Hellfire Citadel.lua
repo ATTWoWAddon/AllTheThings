@@ -112,15 +112,19 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 			}),
 			d(DIFFICULTY.RAID.MULTI.ALL, {
 				cr(90284, e(1425, {	-- Iron Reaver
+					dungeonEncounterID = 1785,	-- Iron Reaver
 					journalEncounterID = 1425,	-- Iron Reaver
 				})),
 				cr(90378, e(1396, {	-- Kilrogg Deadeye
+					dungeonEncounterID = 1786,	-- Kilrogg Deadeye
 					journalEncounterID = 1396,	-- Kilrogg Deadeye
 				})),
 				cr(90316, e(1433, {	-- Shadow-Lord Iskar
+					dungeonEncounterID = 1788,	-- Shadow-Lord Iskar
 					journalEncounterID = 1433,	-- Shadow-Lord Iskar
 				})),
 				cr(91331, e(1438, {	-- Archimonde
+					dungeonEncounterID = 1799,	-- Archimonde
 					journalEncounterID = 1438,	-- Archimonde
 					groups = {
 						i(212780, {	-- Grimoire of the Felbrute Tyrant (CI!)
@@ -185,6 +189,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 				}),
 				header(HEADERS.Achievement, 10024, {	-- Halls of Blood
 					e(1432, {	-- Hellfire High Council
+						dungeonEncounterID = 1798,	-- Hellfire High Council
 						journalEncounterID = 1432,	-- Hellfire High Council
 						crs = {
 							92142,	-- Blademaster Jubei'thos
@@ -357,6 +362,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 			}),
 			d(DIFFICULTY.RAID.MULTI.NORMAL_PLUS, {
 				cr(95068, e(1426, {	-- Hellfire Assault (Siegemaster Mar'tak)
+					dungeonEncounterID = 1778,	-- Hellfire Assault
 					journalEncounterID = 1426,	-- Hellfire Assault
 					groups = {
 						ach(10026, {	-- Nearly Indestructible
@@ -374,6 +380,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 					}),
 				})),
 				cr(90435, e(1392, {	-- Kormrok
+					dungeonEncounterID = 1787,	-- Kormrok
 					journalEncounterID = 1392,	-- Kormrok
 					groups = {
 						ach(10013),	-- Waves Came Crashing Down All Around
@@ -401,6 +408,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 					}),
 				})),
 				cr(90199, e(1372, {	-- Gorefiend
+					dungeonEncounterID = 1783,	-- Gorefiend
 					journalEncounterID = 1372,	-- Gorefiend
 					groups = {
 						ach(9979, {	-- Get In My Belly!
@@ -419,6 +427,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 					})),
 				})),
 				cr(92330, e(1427, {	-- Socrethar the Eternal
+					dungeonEncounterID = 1794,	-- Socrethar the Eternal
 					journalEncounterID = 1427,	-- Socrethar the Eternal
 					groups = {
 						ach(10086, {	-- I'm a Soul Man
@@ -427,6 +436,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 					},
 				})),
 				cr(90269, e(1394, {	-- Tyrant Velhari
+					dungeonEncounterID = 1784,	-- Tyrant Velhari
 					journalEncounterID = 1394,	-- Tyrant Velhari
 					groups = {
 						ach(9989, {	-- Non-Lethal Enforcer
@@ -435,18 +445,21 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 					},
 				})),
 				cr(89890, e(1391, {	-- Fel Lord Zakuun
+					dungeonEncounterID = 1777,	-- Fel Lord Zakuun
 					journalEncounterID = 1391,	-- Fel Lord Zakuun
 					groups = {
 						ach(10012),	-- This Land Was Green and Good Until...
 					},
 				})),
 				cr(93068, e(1447, {	-- Xhul'horac
+					dungeonEncounterID = 1800,	-- Xhul'horac
 					journalEncounterID = 1447,	-- Xhul'horac
 					groups = {
 						ach(10087),	-- You Gotta Keep 'em Separated
 					},
 				})),
 				cr(91349, e(1395, {	-- Mannoroth
+					dungeonEncounterID = 1795,	-- Mannoroth
 					journalEncounterID = 1395,	-- Mannoroth
 					groups = {
 						ach(10030, {	-- Bad Manner(oth)

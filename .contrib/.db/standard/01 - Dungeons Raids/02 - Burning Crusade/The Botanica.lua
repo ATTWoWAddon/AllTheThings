@@ -20,6 +20,13 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[SARANNIS] = 1925,	-- Commander Sarannis
+	[FREYWINN] = 1926,	-- High Botanist Freywinn
+	[THORNGRIN] = 1928,	-- Thorngrin the Tender
+	[LAJ] = 1927,	-- Laj
+	[WARP_SPLINTER] = 1929,	-- Warp Splinter
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[SARANNIS] = 558,	-- Commander Sarannis

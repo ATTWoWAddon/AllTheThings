@@ -25,6 +25,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2583, {	-- Avanoxx
+					dungeonEncounterID = 2926,	-- Avanoxx
 					journalEncounterID = 2583,	-- Avanoxx
 					crs = { 213179 },
 					groups = {
@@ -36,6 +37,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2584, {	-- Anub'zekt
+					dungeonEncounterID = 2906,	-- Anub'zekt
 					journalEncounterID = 2584,	-- Anub'zekt
 					crs = { 215405 },
 					groups = {
@@ -50,6 +52,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2585, {	-- Ki'katal the Harvester
+					dungeonEncounterID = 2901,	-- Ki'katal the Harvester
 					journalEncounterID = 2585,	-- Ki'katal the Harvester
 					crs = { 215407 },
 					groups = {

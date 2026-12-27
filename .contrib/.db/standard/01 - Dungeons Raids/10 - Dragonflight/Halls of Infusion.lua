@@ -27,6 +27,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2504, {	-- Watcher Irideus
+					dungeonEncounterID = 2615,	-- Watcher Irideus
 					journalEncounterID = 2504,	-- Watcher Irideus
 					crs = { 189719 },	-- Watcher Irideus
 					groups = {
@@ -38,6 +39,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2507, {	-- Gulping Goliath
+					dungeonEncounterID = 2616,	-- Gulping Goliath
 					journalEncounterID = 2507,	-- Gulping Goliath
 					crs = { 189722 },	-- Gulping Goliath
 					groups = {
@@ -51,6 +53,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2510, {	-- Khajin the Unyielding
+					dungeonEncounterID = 2617,	-- Khajin the Unyielding
 					journalEncounterID = 2510,	-- Khajin the Unyielding
 					crs = { 189727 },	-- Khajin the Unyielding
 					groups = {
@@ -67,6 +70,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2511, {	-- Primal Tsunami
+					dungeonEncounterID = 2618,	-- Primal Tsunami
 					journalEncounterID = 2511,	-- Primal Tsunami
 					crs = { 189729 },	-- Primal Tsunami
 					groups = {

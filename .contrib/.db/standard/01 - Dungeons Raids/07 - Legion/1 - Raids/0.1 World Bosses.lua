@@ -119,6 +119,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1774, {	-- Calamir
+				dungeonEncounterID = 1952,	-- Calamir
 				journalEncounterID = 1774,	-- Calamir
 				coord = { 37.7, 83.6, AZSUNA },
 				creatureID = 109331,	-- Calamir
@@ -137,6 +138,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1789, {	-- Drugon the Frostblood
+				dungeonEncounterID = 1949,	-- Drugon the Frostblood
 				journalEncounterID = 1789,	-- Drugon the Frostblood
 				coord = { 58.4, 72.6, HIGHMOUNTAIN },
 				creatureID = 110378,	-- Drugon the Frostblood
@@ -157,6 +159,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1795, {	-- Flotsam
+				dungeonEncounterID = 1951,	-- Flotsam
 				journalEncounterID = 1795,	-- Flotsam
 				coord = { 49.2, 7.60, HIGHMOUNTAIN },
 				creatureID = 99929,	-- Flotsam
@@ -177,6 +180,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1770, {	-- Humongris <The Wizard>
+				dungeonEncounterID = 1917,	-- Humongris
 				journalEncounterID = 1770,	-- Humongris
 				coord = { 24.6, 69.6, VALSHARAH },
 				creatureID = 108879,	-- Humongris
@@ -195,6 +199,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1769, {	-- Levantus
+				dungeonEncounterID = 1953,	-- Levantus
 				journalEncounterID = 1769,	-- Levantus
 				coord = { 43.0, 67.6, AZSUNA },
 				creatureID = 108829,	-- Levantus
@@ -239,6 +244,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1783, {	-- Na'zak the Fiend
+				dungeonEncounterID = 1950,	-- Na'zak the Fiend
 				journalEncounterID = 1783,	-- Na'zak the Fiend
 				coord = { 36.0, 66.4, 685 },	-- Shattered Locus (Floor #2)
 				creatureID = 110321,	-- Na'zak the Fiend
@@ -260,6 +266,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1749, {	-- Nithogg
+				dungeonEncounterID = 1880,	-- Nithogg
 				journalEncounterID = 1749,	-- Nithogg
 				coord = { 46.6, 30.0, STORMHEIM },
 				creatureID = 107544,	-- Nithogg
@@ -283,6 +290,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1763, {	-- Shar'thos
+				dungeonEncounterID = 1888,	-- Shar'thos
 				journalEncounterID = 1763,	-- Shar'thos
 				coord = { 55.6, 43.2, VALSHARAH },
 				creatureID = 108678,	-- Shar'thos
@@ -323,6 +331,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(1756, {	-- The Soultakers
+				dungeonEncounterID = 1879,	-- The Soultakers
 				journalEncounterID = 1756,	-- The Soultakers
 				crs = {
 					106981,	-- Captain Hring

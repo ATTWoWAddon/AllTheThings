@@ -329,6 +329,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			e(485, {	-- Theka the Martyr
+				dungeonEncounterID = 596,	-- Theka the Martyr
 				-- #if AFTER MOP
 				journalEncounterID = 485,	-- Theka the Martyr
 				-- #endif
@@ -341,6 +342,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(484, {	-- Antu'sul
+				dungeonEncounterID = 595,	-- Antu'sul
 				-- #if AFTER MOP
 				journalEncounterID = 484,	-- Antu'sul
 				-- #endif
@@ -353,6 +355,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(486, {	-- Witch Doctor Zum'rah
+				dungeonEncounterID = 597,	-- Witch Doctor Zum'rah
 				-- #if AFTER MOP
 				journalEncounterID = 486,	-- Witch Doctor Zum'rah
 				-- #endif
@@ -428,6 +431,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				description = "He's linked to Chief Ukorz Sandscalp, and both are immune to CC. It's generally preferred to kill Ruuzlu first, however.",
 			}),
 			e(489, {	-- Chief Ukorz Sandscalp
+				dungeonEncounterID = 600,	-- Chief Ukorz Sandscalp
 				-- #if AFTER MOP
 				journalEncounterID = 489,	-- Chief Ukorz Sandscalp
 				-- #endif
@@ -455,6 +459,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				i(10661),	-- Second Mosh'aru Tablet
 			}),
 			e(483, {	-- Gahz'rilla
+				dungeonEncounterID = 594,	-- Gahz'rilla
 				-- #if AFTER MOP
 				journalEncounterID = 483,	-- Gahz'rilla
 				-- #endif

@@ -63,12 +63,14 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS, {
 				cr(98207, e(1500, {	-- Nal'tira
+					dungeonEncounterID = 1826,	-- Nal'tira
 					journalEncounterID = 1500,	-- Nal'tira
 					groups = {
 						i(136969),	-- Tome of Hex: Spider (CI!)
 					},
 				})),
 				cr(98208, e(1501, {	-- Advisor Vandros
+					dungeonEncounterID = 1829,	-- Advisor Vandros
 					journalEncounterID = 1501,	-- Advisor Vandros
 					groups = {
 						i(137897),	-- Pattern: Dreadleather Gloves [Rank 3] (RECIPE!)
@@ -79,6 +81,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.HEROIC, {
 				cr(98203, e(1497, {	-- Ivanyr
+					dungeonEncounterID = 1827,	-- Ivanyr
 					journalEncounterID = 1497,	-- Ivanyr
 					groups = {
 						i(134269),	-- Arcane Defender's Belt
@@ -95,6 +98,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				})),
 				cr(98205, e(1498, {	-- Corstilax
+					dungeonEncounterID = 1825,	-- Corstilax
 					journalEncounterID = 1498,	-- Corstilax
 					groups = {
 						i(134402),	-- Cape of Rigid Order
@@ -109,6 +113,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				})),
 				cr(98206, e(1499, {	-- General Xakal
+					dungeonEncounterID = 1828,	-- General Xakal
 					journalEncounterID = 1499,	-- General Xakal
 					groups = {
 						i(134449),	-- Bloodclaw Leggings

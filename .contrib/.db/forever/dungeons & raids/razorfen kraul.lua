@@ -231,6 +231,7 @@ instanceroot(234, {	-- Razorfen Kraul
 			i(6690),	-- Ferine Leggings
 		}),
 		e(901, {	-- Charlga Razorflank
+			dungeonEncounterID = 2778,	-- Charlga Razorflank
 			creatureID = 4421,	-- Charlga Razorflank
 			groups = {
 				i(5793),	-- Razorflank's Heart

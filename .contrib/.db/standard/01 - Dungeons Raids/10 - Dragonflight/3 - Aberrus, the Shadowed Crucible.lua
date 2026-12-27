@@ -280,6 +280,17 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[KAZZARA] = 2688,	-- Kazzara, the Hellforged
+	[AMALGAMATION] = 2687,	-- The Amalgamation Chamber
+	[EXPERIMENTS] = 2693,	-- The Forgotten Experiments
+	[ASSAULT] = 2682,	-- Assault of the Zaqali
+	[RASHOK] = 2680,	-- Rashok, the Elder
+	[ZSKARN] = 2689,	-- The Vigilant Steward, Zskarn
+	[MAGMORAX] = 2683,	-- Magmorax
+	[NELTHARION] = 2684,	-- Echo of Neltharion
+	[SARKARETH] = 2685,	-- Scalecommander Sarkareth
+}
 InstanceHelper.JournalEncounterIDs = {
 	[KAZZARA] = 2522,	-- Kazzara, the Hellforged
 	[AMALGAMATION] = 2529,	-- The Amalgamation Chamber

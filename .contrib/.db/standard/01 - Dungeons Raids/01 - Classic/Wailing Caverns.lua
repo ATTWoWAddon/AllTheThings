@@ -306,6 +306,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			e(474, {	-- Lady Anacondra
+				dungeonEncounterID = 585,	-- Lady Anacondra
 				-- #if AFTER MOP
 				journalEncounterID = 474,	-- Lady Anacondra
 				-- #endif
@@ -330,6 +331,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(477, {	-- Kresh
+				dungeonEncounterID = 587,	-- Kresh
 				-- #if AFTER MOP
 				journalEncounterID = 477,	-- Kresh
 				-- #endif
@@ -343,6 +345,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(476, {	-- Lord Pythas
+				dungeonEncounterID = 588,	-- Lord Pythas
 				-- #if AFTER MOP
 				journalEncounterID = 476,	-- Lord Pythas
 				-- #endif
@@ -363,6 +366,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(475, {	-- Lord Cobrahn
+				dungeonEncounterID = 586,	-- Lord Cobrahn
 				-- #if AFTER MOP
 				journalEncounterID = 475,	-- Lord Cobrahn
 				-- #endif
@@ -378,6 +382,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(478, {	-- Skum
+				dungeonEncounterID = 589,	-- Skum
 				-- #if AFTER MOP
 				journalEncounterID = 478,	-- Skum
 				-- #endif
@@ -394,6 +399,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			e(479, {	-- Lord Serpentis
+				dungeonEncounterID = 590,	-- Lord Serpentis
 				-- #if AFTER MOP
 				journalEncounterID = 479,	-- Lord Serpentis
 				-- #endif
@@ -410,6 +416,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(480, {	-- Verdan the Everliving
+				dungeonEncounterID = 591,	-- Verdan the Everliving
 				-- #if AFTER MOP
 				journalEncounterID = 480,	-- Verdan the Everliving
 				-- #endif
@@ -421,6 +428,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(481, {	-- Mutanus the Devourer
+				dungeonEncounterID = 592,	-- Mutanus the Devourer
 				-- #if AFTER MOP
 				journalEncounterID = 481,	-- Mutanus the Devourer
 				-- #endif

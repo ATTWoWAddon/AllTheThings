@@ -468,6 +468,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(694, {	-- Adarogg
+				dungeonEncounterID = 1443,	-- Adarogg
 				-- #if AFTER MOP
 				journalEncounterID = 694,	-- Adarogg
 				-- #endif
@@ -486,6 +487,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(695, {	-- Dark Shaman Koranthal
+				dungeonEncounterID = 1444,	-- Dark Shaman Koranthal
 				-- #if AFTER MOP
 				journalEncounterID = 695,	-- Dark Shaman Koranthal
 				-- #endif
@@ -501,6 +503,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(696, {	-- Slagmaw
+				dungeonEncounterID = 1445,	-- Slagmaw
 				-- #if AFTER MOP
 				journalEncounterID = 696,	-- Slagmaw
 				-- #endif
@@ -516,6 +519,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(697, {	-- Lava Guard Gordoth
+				dungeonEncounterID = 1446,	-- Lava Guard Gordoth
 				-- #if AFTER MOP
 				journalEncounterID = 697,	-- Lava Guard Gordoth
 				-- #endif

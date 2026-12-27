@@ -52,6 +52,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2095,	{	-- Harlan Sweete
+					dungeonEncounterID = 2096,	-- Lord Harlan Sweete
 					journalEncounterID = 2095,	-- Harlan Sweete
 					crs = { 126983 },	-- Harlan Sweete
 					groups = {
@@ -63,6 +64,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				e(2102, {	-- Skycap'n Kragg
+					dungeonEncounterID = 2093,	-- Skycap'n Kragg
 					journalEncounterID = 2102,	-- Skycap'n Kragg
 					crs = {
 						126832,	-- Skycap'n Kragg
@@ -78,6 +80,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2093, {	-- Council o' Captains
+					dungeonEncounterID = 2094,	-- Council o' Captains
 					journalEncounterID = 2093,	-- Council o' Captains
 					crs = {
 						126848,	-- Captain Eudora
@@ -96,6 +99,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2094, {	-- Ring of Booty
+					dungeonEncounterID = 2095,	-- Ring of Booty
 					journalEncounterID = 2094,	-- Ring of Booty
 					crs = {
 						130086,	-- Davey "Two Eyes"

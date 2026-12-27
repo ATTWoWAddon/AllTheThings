@@ -333,6 +333,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(1142, {	-- Aarux
+				dungeonEncounterID = 1662,	-- Aaurx
 				-- #if RETAIL
 				journalEncounterID = 1142,	-- Aarux
 				-- #endif
@@ -395,6 +396,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(433, {	-- Mordresh Fire Eye
+				dungeonEncounterID = 1663,	-- Mordresh Fire Eye
 				-- #if AFTER MOP
 				journalEncounterID = 433,	-- Mordresh Fire Eye
 				-- #endif
@@ -407,6 +409,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1143, {	-- Mushlump
+				dungeonEncounterID = 1664,	-- Mushlump
 				-- #if RETAIL
 				journalEncounterID = 1143,	-- Mushlump
 				-- #endif
@@ -454,6 +457,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(1146, {	-- Death Speaker Blackthorn
+				dungeonEncounterID = 1665,	-- Death Speaker Blackthorn
 				-- #if RETAIL
 				journalEncounterID = 1146,	-- Death Speaker Blackthorn
 				-- #endif
@@ -471,6 +475,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1141, {	-- Amnennar the Coldbringer
+				dungeonEncounterID = 1666,	-- Amnennar the Coldbringer
 				-- #if RETAIL
 				journalEncounterID = 1141,	-- Amnennar the Coldbringer
 				-- #endif

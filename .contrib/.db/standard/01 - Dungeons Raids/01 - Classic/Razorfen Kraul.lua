@@ -351,6 +351,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(896, {	-- Hunter Bonetusk
+				dungeonEncounterID = 1656,	-- Hunter Bonetusk
 				-- #if RETAIL
 				journalEncounterID = 896,	-- Hunter Bonetusk
 				-- #endif
@@ -367,6 +368,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(895, {	-- Roogug
+				dungeonEncounterID = 438,	-- Roogug
 				-- #if RETAIL
 				journalEncounterID = 895,	-- Roogug
 				-- #endif
@@ -397,6 +399,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(899, {	-- Warlord Ramtusk
+				dungeonEncounterID = 1659,	-- Warlord Ramtusk
 				-- #if RETAIL
 				journalEncounterID = 899,	-- Warlord Ramtusk
 				-- #endif
@@ -442,6 +445,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(900, {	-- Groyat, the Blind Hunter
+				dungeonEncounterID = 1660,	-- Groyat, the Blind Hunter
 				-- #if RETAIL
 				journalEncounterID = 900,	-- Groyat, the Blind Hunter
 				-- #endif
@@ -484,6 +488,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(901, {	-- Charlga Razorflank
+				-- #if CLASSIC
+				dungeonEncounterID = 2778,	-- Charlga Razorflank
+				-- #elseif RETAIL
+				dungeonEncounterID = 1661,	-- Charlga Razorflank
+				-- #else
+				dungeonEncounterID = 443,	-- Charlga Razorflank
+				-- #endif
 				-- #if MOP
 				journalEncounterID = 442,	-- Charlga Razorflank before the Warlords revamp
 				-- #elseif RETAIL

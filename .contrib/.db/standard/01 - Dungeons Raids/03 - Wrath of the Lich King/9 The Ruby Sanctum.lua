@@ -56,6 +56,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 			}),
 			d(DIFFICULTY.LEGACY_RAID.PLAYER10_NORMAL, {
 				e(1652, {	-- Halion
+					-- #if WRATH
+					dungeonEncounterID = 887,	-- Halion
+					-- #else
+					dungeonEncounterID = 1150,	-- Halion
+					-- #endif
 					-- #if RETAIL
 					journalEncounterID = 1652,	-- Halion
 					-- #endif

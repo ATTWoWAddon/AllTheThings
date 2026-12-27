@@ -180,6 +180,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				i(19183),	-- Hourglass Sand
 			}),
 			e(1529, {	-- Razorgore the Untamed
+				dungeonEncounterID = 610,	-- Razorgore the Untamed
 				-- #if RETAIL
 				journalEncounterID = 1529,	-- Razorgore the Untamed
 				-- #endif
@@ -206,6 +207,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				},
 			}),
 			e(1530, {	-- Vaelastrasz the Corrupt
+				dungeonEncounterID = 611,	-- Vaelastrasz the Corrupt
 				-- #if RETAIL
 				journalEncounterID = 1530,	-- Vaelastrasz the Corrupt
 				-- #endif
@@ -229,6 +231,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				},
 			}),
 			e(1531, {	-- Broodlord Lashlayer
+				dungeonEncounterID = 612,	-- Broodlord Lashlayer
 				-- #if RETAIL
 				journalEncounterID = 1531,	-- Broodlord Lashlayer
 				-- #endif
@@ -255,6 +258,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				},
 			}),
 			e(1532, {	-- Firemaw
+				dungeonEncounterID = 613,	-- Firemaw
 				-- #if RETAIL
 				journalEncounterID = 1532,	-- Firemaw
 				-- #endif
@@ -294,6 +298,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				-- #endif
 			}),
 			e(1533, {	-- Ebonroc
+				dungeonEncounterID = 614,	-- Ebonroc
 				-- #if RETAIL
 				journalEncounterID = 1533,	-- Ebonroc
 				-- #endif
@@ -323,6 +328,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				},
 			}),
 			e(1534, {	-- Flamegor
+				dungeonEncounterID = 615,	-- Flamegor
 				-- #if RETAIL
 				journalEncounterID = 1534,	-- Flamegor
 				-- #endif
@@ -352,6 +358,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				},
 			}),
 			e(1535, {	-- Chromaggus
+				dungeonEncounterID = 616,	-- Chromaggus
 				-- #if RETAIL
 				journalEncounterID = 1535,	-- Chromaggus
 				-- #endif
@@ -392,6 +399,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				},
 			}),
 			e(1536, {	-- Nefarian
+				dungeonEncounterID = 617,	-- Nefarian
 				-- #if RETAIL
 				journalEncounterID = 1536,	-- Nefarian
 				-- #endif

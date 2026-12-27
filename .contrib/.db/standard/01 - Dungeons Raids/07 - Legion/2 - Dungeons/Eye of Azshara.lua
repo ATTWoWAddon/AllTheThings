@@ -101,18 +101,21 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				cr(91784, e(1480, {	-- Warlord Parjesh
+					dungeonEncounterID = 1810,	-- Warlord Parjesh
 					journalEncounterID = 1480,	-- Warlord Parjesh
 					groups = {
 						i(139574),	-- Coil of the Drowned Queen (shaman appearance)
 					},
 				})),
 				cr(91789, e(1490, {	-- Lady Hatecoil
+					dungeonEncounterID = 1811,	-- Lady Hatecoil
 					journalEncounterID = 1490,	-- Lady Hatecoil
 					groups = {
 						i(139574),	-- Coil of the Drowned Queen (shaman appearance)
 					},
 				})),
 				cr(96028, e(1492, {	-- Wrath of Azshara
+					dungeonEncounterID = 1814,	-- Wrath of Azshara
 					journalEncounterID = 1492,	-- Wrath of Azshara
 					groups = {
 						ach(10780),	-- Eye of Azshara
@@ -153,6 +156,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					i(137366),	-- Gift of the Ocean Empress
 				})),
 				cr(91808, e(1479, {	-- Serpentrix
+					dungeonEncounterID = 1813,	-- Serpentrix
 					journalEncounterID = 1479,	-- Serpentrix
 					groups = {
 						i(134239),	-- Brinewashed Leather Grips
@@ -169,6 +173,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				})),
 				cr(91797, e(1491, {	-- King Deepbeard
+					dungeonEncounterID = 1812,	-- King Deepbeard
 					journalEncounterID = 1491,	-- King Deepbeard
 					groups = {
 						i(134539),	-- Braided Silver Ring

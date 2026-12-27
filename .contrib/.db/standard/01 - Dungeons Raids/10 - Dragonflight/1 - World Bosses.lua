@@ -101,6 +101,10 @@ local EncounterCoords = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[ELDERS] = 2696,	-- The Zaqali Elders
+	[AUROSTAR] = 2828,	-- Aurostor
+}
 InstanceHelper.JournalEncounterIDs = {
 	[STRUNRAAN] = 2515,	-- Strunraan, The Sky's Misery
 	[BASRIKRON] = 2506,	-- Basrikron, The Shale Wing

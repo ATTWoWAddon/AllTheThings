@@ -94,6 +94,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2498, {	-- Granyth
+					dungeonEncounterID = 2637,	-- Granyth
 					journalEncounterID = 2498,	-- Granyth
 					crs = { 186616 },	-- Granyth
 					groups = {
@@ -111,6 +112,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2497, {	-- The Raging Tempest
+					dungeonEncounterID = 2636,	-- The Raging Tempest
 					journalEncounterID = 2497,	-- The Raging Tempest
 					crs = { 186615 },	-- The Raging Tempest
 					groups = {
@@ -122,6 +124,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2478, {	-- Teera and Maruuk
+					dungeonEncounterID = 2581,	-- Teera and Maruuk
 					journalEncounterID = 2478,	-- Teera and Maruuk
 					crs = {
 						186338,	-- Maruuk
@@ -137,6 +140,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2477, {	-- Balakar Khan
+					dungeonEncounterID = 2580,	-- Balakar Khan
 					journalEncounterID = 2477,	-- Balakar Khan
 					crs = { 186151 },	-- Balakar Khan
 					groups = {

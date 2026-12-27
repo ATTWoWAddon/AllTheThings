@@ -208,6 +208,7 @@ instanceroot(234, {	-- Razorfen Kraul
 			},
 		}),
 		e(901, {	-- Charlga Razorflank
+			dungeonEncounterID = 2778,	-- Charlga Razorflank
 			creatureID = 4421,	-- Charlga Razorflank
 			groups = {
 				ach(635),	-- Razorfen Kraul

@@ -22,6 +22,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[TRINITY] = 3199,	-- Lightblossom Trinity
+	[IKUZZ] = 3200,	-- Ikuzz the Light Hunter
+	[RUIA] = 3201,	-- Lightwarden Ruia
+	[ZIEKKET] = 3202,	-- Ziekett
+}
 InstanceHelper.JournalEncounterIDs = {
 	[TRINITY] = 2769,	-- Lightblossom Trinity
 	[IKUZZ] = 2770,	-- Ikuzz the Light Hunter

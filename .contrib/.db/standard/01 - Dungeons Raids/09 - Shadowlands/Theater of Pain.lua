@@ -38,6 +38,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2397, {	-- An Affront of Challengers
+					dungeonEncounterID = 2391,	-- An Affront of Challengers
 					journalEncounterID = 2397,	-- An Affront of Challengers
 					crs = {
 						164451,	-- Dessia the Decapitator
@@ -63,6 +64,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2401, {	-- Gorechop
+					dungeonEncounterID = 2365,	-- Gorechop
 					journalEncounterID = 2401,	-- Gorechop
 					crs = { 162317 },	-- Gorechop
 					groups = {
@@ -79,6 +81,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2390, {	-- Xav the Unfallen
+					dungeonEncounterID = 2366,	-- Xav the Unfallen
 					journalEncounterID = 2390,	-- Xav the Unfallen
 					crs = { 162329 },	-- Xav the Unfallen
 					groups = {
@@ -101,6 +104,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2389, {	-- Kul'tharok
+					dungeonEncounterID = 2364,	-- Kul'tharok
 					journalEncounterID = 2389,	-- Kul'tharok
 					crs = { 162309 },	-- Kul'tharok
 					groups = {
@@ -121,6 +125,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2417, {	-- Mordretha, the Endless Empress
+					dungeonEncounterID = 2404,	-- Mordretha
 					journalEncounterID = 2417,	-- Mordretha, the Endless Empress
 					crs = { 165946 },	-- Mordretha, the Endless Empress
 					groups = {

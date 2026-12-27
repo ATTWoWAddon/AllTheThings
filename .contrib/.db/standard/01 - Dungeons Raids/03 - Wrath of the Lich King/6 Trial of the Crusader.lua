@@ -1379,6 +1379,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 			}),
 			d(DIFFICULTY.LEGACY_RAID.PLAYER10_NORMAL, {
 				e(1618, {	-- Northrend Beasts
+					-- #if WRATH
+					dungeonEncounterID = 629,	-- Northrend Beasts
+					-- #else
+					dungeonEncounterID = 1088,	-- Northrend Beasts
+					-- #endif
 					-- #if RETAIL
 					journalEncounterID = 1618,	-- The Northrend Beasts
 					-- #endif
@@ -1424,6 +1429,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1619, {	-- Lord Jaraxxus
+					-- #if WRATH
+					dungeonEncounterID = 633,	-- Lord Jaraxxus
+					-- #else
+					dungeonEncounterID = 1087,	-- Lord Jaraxxus
+					-- #endif
 					-- #if RETAIL
 					journalEncounterID = 1619,	-- Lord Jaraxxus
 					-- #endif
@@ -1459,6 +1469,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1620, {	-- Champions of the Alliance
+					-- #if WRATH
+					dungeonEncounterID = 637,	-- Faction Champions
+					-- #else
+					dungeonEncounterID = 1086,	-- Faction Champions
+					-- #endif
 					-- #if RETAIL
 					journalEncounterID = 1620,	-- Champions of the Alliance
 					-- #endif
@@ -1494,6 +1509,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1621, {	-- Champions of the Horde
+					-- #if WRATH
+					dungeonEncounterID = 637,	-- Faction Champions
+					-- #else
+					dungeonEncounterID = 1086,	-- Faction Champions
+					-- #endif
 					-- #if RETAIL
 					journalEncounterID = 1621,	-- Champions of the Horde
 					-- #endif
@@ -1529,6 +1549,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1622, {	-- Twin Val'kyr
+					-- #if WRATH
+					dungeonEncounterID = 641,	-- Val'kyr Twins
+					-- #else
+					dungeonEncounterID = 1089,	-- Val'kyr Twins
+					-- #endif
 					-- #if RETAIL
 					journalEncounterID = 1622,	-- Twin Val'kyr
 					-- #endif
@@ -1567,6 +1592,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1623, {	-- Anub'arak
+					-- #if WRATH
+					dungeonEncounterID = 645,	-- Anub'arak
+					-- #else
+					dungeonEncounterID = 1085,	-- Anub'arak
+					-- #endif
 					-- #if RETAIL
 					journalEncounterID = 1623,	-- Anub'arak
 					-- #endif

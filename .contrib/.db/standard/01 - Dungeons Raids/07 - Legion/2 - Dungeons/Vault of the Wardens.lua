@@ -51,12 +51,14 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				cr(95886, e(1468, {	-- Ash'golm
+					dungeonEncounterID = 1816,	-- Ash'Golm
 					journalEncounterID = 1468,	-- Ash'golm
 					groups = {
 						i(139468),	-- Bindings of the Windlord (rogue appearance)
 					},
 				})),
 				cr(95888, e(1470, {	-- Cordana Felsong
+					dungeonEncounterID = 1818,	-- Cordana Felsong
 					journalEncounterID = 1470,	-- Cordana Felsong
 					groups = {
 						ach(10801),	-- Vault of the Wardens
@@ -65,6 +67,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				cr(95885, e(1467, {	-- Tirathon Saltheril
+					dungeonEncounterID = 1815,	-- Tirathon Saltheril
 					journalEncounterID = 1467,	-- Tirathon Saltheril
 					groups = {
 						i(134369),	-- Felbat Leather Boots
@@ -81,6 +84,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				})),
 				cr(96015, e(1695, {	-- Inquisitor Tormentorum
+					dungeonEncounterID = 1850,	-- Inquisitor Tormentorum
 					journalEncounterID = 1695,	-- Inquisitor Tormentorum
 					groups = {
 						i(137503),	-- Amice of Cruel Laughter
@@ -108,6 +112,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					i(137546),	-- Molten Giant's Eye
 				})),
 				cr(95887, e(1469, {	-- Glazer
+					dungeonEncounterID = 1817,	-- Glazer
 					journalEncounterID = 1469,	-- Glazer
 					groups = {
 						i(137516),	-- Collar of Blindsight

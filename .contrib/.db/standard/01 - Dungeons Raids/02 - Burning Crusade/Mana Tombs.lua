@@ -18,6 +18,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[PANDEMONIUS] = 1900,	-- Pandemonius
+	[TAVAROK] = 1901,	-- Tavarok
+	[YOR] = { [DIFFICULTY.DUNGEON.HEROIC] = 250 },	-- Yor
+	[SHAFFAR] = 1899,	-- Nexus-Prince Shaffar
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[PANDEMONIUS] = 534,	-- Pandemonius
@@ -297,6 +303,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				}),
 				BossOnly(TAVAROK),
 				e(536, {	-- Yor
+					dungeonEncounterID = InstanceHelper.DungeonEncounterIDs[YOR][DIFFICULTY.DUNGEON.HEROIC],	-- Yor
 					-- #if AFTER MOP
 					journalEncounterID = InstanceHelper.JournalEncounterIDs[YOR],	-- Yor
 					-- #endif
@@ -420,6 +427,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(27823),	-- Shard Encrusted Breastplate
 				}),
 				e(536, {	-- Yor
+					dungeonEncounterID = InstanceHelper.DungeonEncounterIDs[YOR][DIFFICULTY.DUNGEON.HEROIC],	-- Yor
 					-- #if AFTER MOP
 					journalEncounterID = InstanceHelper.JournalEncounterIDs[YOR],	-- Yor
 					-- #endif

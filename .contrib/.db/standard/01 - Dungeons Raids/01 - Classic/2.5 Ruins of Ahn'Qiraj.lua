@@ -969,6 +969,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1537, {	-- Kurinnaxx
+				dungeonEncounterID = 718,	-- Kurinnaxx
 				-- #if RETAIL
 				journalEncounterID = 1537,	-- Kurinnaxx
 				-- #endif
@@ -1002,6 +1003,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1538, {	-- General Rajaxx
+				dungeonEncounterID = 719,	-- General Rajaxx
 				-- #if RETAIL
 				journalEncounterID = 1538,	-- General Rajaxx
 				-- #endif
@@ -1034,6 +1036,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1540, {	-- Buru the Gorger
+				dungeonEncounterID = 721,	-- Buru the Gorger
 				-- #if RETAIL
 				journalEncounterID = 1540,	-- Buru the Gorger
 				-- #endif
@@ -1049,6 +1052,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1541, {	-- Ayamiss the Hunter
+				dungeonEncounterID = 722,	-- Ayamiss the Hunter
 				-- #if RETAIL
 				journalEncounterID = 1541,	-- Ayamiss the Hunter
 				-- #endif
@@ -1084,6 +1088,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1539, {	-- Moam
+				dungeonEncounterID = 720,	-- Moam
 				-- #if RETAIL
 				journalEncounterID = 1539,	-- Moam
 				-- #endif
@@ -1106,6 +1111,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1542, {	-- Ossirian the Unscarred
+				dungeonEncounterID = 723,	-- Ossirian the Unscarred
 				-- #if RETAIL
 				journalEncounterID = 1542,	-- Ossirian the Unscarred
 				-- #endif

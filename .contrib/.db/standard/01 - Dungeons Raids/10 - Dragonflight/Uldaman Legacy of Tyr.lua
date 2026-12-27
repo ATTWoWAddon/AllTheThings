@@ -61,6 +61,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2475, {	-- The Lost Dwarves
+					dungeonEncounterID = 2555,	-- The Lost Dwarves
 					journalEncounterID = 2475,	-- The Lost Dwarves
 					crs = {
 						184581,	-- Baelog
@@ -77,6 +78,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2487, {	-- Bromach
+					dungeonEncounterID = 2556,	-- Bromach
 					journalEncounterID = 2487,	-- Bromach
 					crs = { 184018 },	-- Bromach
 					groups = {
@@ -89,6 +91,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2484, {	-- Sentinel Talondras
+					dungeonEncounterID = 2557,	-- Sentinel Talondras
 					journalEncounterID = 2484,	-- Sentinel Talondras
 					crs = { 184124 },	-- Sentinel Talondras
 					groups = {
@@ -105,6 +108,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2476, {	-- Emberon
+					dungeonEncounterID = 2558,	-- Emberon
 					journalEncounterID = 2476,	-- Emberon
 					crs = { 184422 },
 					groups = {
@@ -117,6 +121,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2479, {	-- Chrono-Lord Deios
+					dungeonEncounterID = 2559,	-- Chrono-Lord Deios
 					journalEncounterID = 2479,	-- Chrono-Lord Deios
 					crs = { 184125 },	-- Chrono-Lord Deios
 					groups = {

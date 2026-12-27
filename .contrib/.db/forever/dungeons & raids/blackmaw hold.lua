@@ -368,6 +368,7 @@ instanceroot(2974, {	-- Blackmaw Hold
 			}),
 		}),
 		e(3315, {	-- Withermaw
+			dungeonEncounterID = 3315,	-- Withermaw
 			creatureID = 247195,	-- Withermaw
 			groups = {
 				i(280062),	-- Cloak of the Fleshborer
@@ -376,6 +377,7 @@ instanceroot(2974, {	-- Blackmaw Hold
 			},
 		}),
 		e(3316, {	-- Impaan the Imprisoner
+			dungeonEncounterID = 3316,	-- Impaan the Imprisoner
 			creatureID = 247206,	-- Impaan the Imprisoner
 			groups = {
 				i(280056),	-- Flameslash Crescent
@@ -384,6 +386,7 @@ instanceroot(2974, {	-- Blackmaw Hold
 			},
 		}),
 		e(3327, {	-- Elder Shaman Bloodmane
+			dungeonEncounterID = 3327,	-- Elder Shaman Bloodmane
 			creatureID = 247209,	-- Elder Shaman Bloodmane
 			groups = {
 				i(280068),	-- Bloody Claws of Attack
@@ -392,6 +395,7 @@ instanceroot(2974, {	-- Blackmaw Hold
 			},
 		}),
 		e(3322, {	-- Bonesnout the Unbroken
+			dungeonEncounterID = 3322,	-- Bonesnout the Unbroken
 			creatureID = 247198,	-- Bonesnout the Unbroken
 			groups = {
 				i(280059),	-- Tuskblade Halberd
@@ -400,6 +404,7 @@ instanceroot(2974, {	-- Blackmaw Hold
 			},
 		}),
 		e(3334, {	-- Varrox Bleakhoof
+			dungeonEncounterID = 3334,	-- Varrox Bleakhoof
 			creatureID = 247234,	-- Varrox Bleakhoof
 			groups = {
 				i(280074),	-- Scalding Flamehoof
@@ -408,6 +413,7 @@ instanceroot(2974, {	-- Blackmaw Hold
 			},
 		}),
 		e(3323, {	-- Blackmaw Behemoth
+			dungeonEncounterID = 3323,	-- Blackmaw Behemoth
 			creatureID = 247207,	-- Blackmaw Behemoth
 			groups = {
 				i(280065),	-- Behemoth Bones
@@ -417,6 +423,7 @@ instanceroot(2974, {	-- Blackmaw Hold
 			},
 		}),
 		e(3336, {	-- Unbound Spirit
+			dungeonEncounterID = 3336,	-- Unbound Spirit
 			creatureID = 247231,	-- Unbound Spirit
 			groups = {
 				i(280071),	-- Flamebreak Talisman

@@ -49,6 +49,13 @@ local CommonDropSlots = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[OREBENDER] = 1761,	-- Orebender Gor'ashan
+	[KYRAK] = 1758,	-- Kyrak
+	[THARBECK] = 1759,	-- Commander Tharbek
+	[RAGEWING] = 1760,	-- Ragewing the Untamed
+	[ZAELA] = 1762,	-- Warlord Zaela
+}
 InstanceHelper.JournalEncounterIDs = {
 	[OREBENDER] = 1226,	-- Orebender Gor'ashan
 	[KYRAK] = 1227,	-- Kyrak

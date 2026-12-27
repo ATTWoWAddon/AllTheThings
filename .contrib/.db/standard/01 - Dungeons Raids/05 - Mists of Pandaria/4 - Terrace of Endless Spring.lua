@@ -431,6 +431,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						i(87413),	-- Plans: Gauntlets of Unbound Devotion (RECIPE!)
 					}),
 					e(683, {	-- Protectors of the Endless
+						dungeonEncounterID = 1409,	-- Protectors of the Endless
 						journalEncounterID = 683,	-- Protectors of the Endless
 						crs = {
 							60586,	-- Elder Asani
@@ -439,6 +440,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(742, {	-- Tsulong
+						dungeonEncounterID = 1505,	-- Tsulong
 						journalEncounterID = 742,	-- Tsulong
 						crs = { 62442 },	-- Tsulong
 						groups = {
@@ -448,6 +450,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(729, {	-- Lei Shi
+						dungeonEncounterID = 1506,	-- Lei Shi
 						journalEncounterID = 729,	-- Lei Shi
 						crs = { 62983 },	-- Lei Shi
 						groups = {
@@ -457,6 +460,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(709, {	-- Sha of Fear
+						dungeonEncounterID = 1431,	-- Sha of Fear
 						journalEncounterID = 709,	-- Sha of Fear
 						crs = { 60999 },	-- Sha of Fear
 						groups = {

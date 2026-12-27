@@ -16,6 +16,11 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[ERTAN] = 1043,	-- Grand Vizier Ertan
+	[ALTAIRUS] = 1041,	-- Altairus
+	[ASAAD] = 1042,	-- Asaad
+}
 InstanceHelper.JournalEncounterIDs = {
 	[ERTAN] = 114,	-- Grand Vizier Ertan
 	[ALTAIRUS] = 115,	-- Altairus

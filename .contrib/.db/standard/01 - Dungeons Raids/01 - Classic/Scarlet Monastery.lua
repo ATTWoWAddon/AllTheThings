@@ -601,6 +601,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			-- #if AFTER MOP
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC, {
 				e(674, {	-- High Inquisitor Whitemane
+					dungeonEncounterID = 1425,	-- High Inquisitor Whitemane
 					-- #if AFTER MOP
 					journalEncounterID = 674,	-- High Inquisitor Whitemane
 					-- #endif
@@ -786,6 +787,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					i(7757),	-- Windweaver Staff
 				}),
 				e(688, {	-- Thalnos the Soulrender
+					dungeonEncounterID = 1423,	-- Thalnos the Soulrender
 					-- #if AFTER MOP
 					journalEncounterID = 688,	-- Thalnos the Soulrender
 					-- #endif
@@ -800,6 +802,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(671, {	-- Brother Korloff
+					dungeonEncounterID = 1424,	-- Brother Korloff
 					-- #if AFTER MOP
 					journalEncounterID = 671,	-- Brother Korloff
 					-- #endif

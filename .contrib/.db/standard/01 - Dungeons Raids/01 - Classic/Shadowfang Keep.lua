@@ -1902,6 +1902,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(96, {	-- Baron Ashbury
+					dungeonEncounterID = 1069,	-- Baron Ashbury
 					-- #if AFTER CATA
 					journalEncounterID = 96,	-- Baron Ashbury
 					-- #endif
@@ -1926,6 +1927,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(97, {	-- Baron Silverlaine
+					-- #if CLASSIC
+					dungeonEncounterID = 2750,	-- Baron Silverlaine
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 466,	-- Baron Silverlaine
+					-- #else
+					dungeonEncounterID = 1070,	-- Baron Silverlaine
+					-- #endif
 					-- #if AFTER CATA
 					journalEncounterID = 97,	-- Baron Silverlaine
 					-- #endif
@@ -1978,6 +1986,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(98, {	-- Commander Springvale
+					-- #if CLASSIC
+					dungeonEncounterID = 2751,	-- Commander Springvale
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 467,	-- Commander Springvale
+					-- #else
+					dungeonEncounterID = 1071,	-- Commander Springvale
+					-- #endif
 					-- #if AFTER CATA
 					journalEncounterID = 98,	-- Commander Springvale
 					-- #endif
@@ -2025,6 +2040,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(99, {	-- Lord Walden
+					dungeonEncounterID = 1073,	-- Lord Walden
 					-- #if AFTER CATA
 					journalEncounterID = 99,	-- Lord Walden
 					-- #endif
@@ -2086,6 +2102,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(100, {	-- Lord Godfrey
+					dungeonEncounterID = 1072,	-- Lord Godfrey
 					-- #if AFTER CATA
 					journalEncounterID = 100,	-- Lord Godfrey
 					-- #endif

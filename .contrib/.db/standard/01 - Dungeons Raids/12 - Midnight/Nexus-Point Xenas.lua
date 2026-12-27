@@ -16,6 +16,11 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[KASRETH] = 3328,	-- Chief Corewright Kasreth
+	[NYSARRA] = 3332,	-- Corewarden Nysarra
+	[LOTHRAXION] = 3333,	-- Lothraxion
+}
 InstanceHelper.JournalEncounterIDs = {
 	[KASRETH] = 2813,	-- Chief Corewright Kasreth
 	[NYSARRA] = 2814,	-- Corewarden Nysarra

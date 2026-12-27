@@ -146,6 +146,15 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[KARGATH] = 1721,	-- Kargath Bladefist
+	[BUTCHER] = 1706,	-- The Butcher
+	[BRACKENSPORE] = 1720,	-- Brackenspore
+	[TECTUS] = 1722,	-- Tectus, The Living Mountain
+	[OGRON] = 1719,	-- Twin Ogron
+	[KORAGH] = 1723,	-- Ko'ragh
+	[MARGOK] = 1705,	-- Imperator Mar'gok
+}
 InstanceHelper.JournalEncounterIDs = {
 	[KARGATH] = 1128,	-- Kargath Bladefist
 	[BUTCHER] = 971,	-- The Butcher

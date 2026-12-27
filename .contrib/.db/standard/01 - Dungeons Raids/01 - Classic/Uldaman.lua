@@ -774,6 +774,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #if AFTER 6.0.2
 			e(468, {	-- The Lost Dwarves (Baelog)
+				dungeonEncounterID = 548,	-- The Lost Dwarves
 				-- #if AFTER MOP
 				journalEncounterID = 468,	-- The Lost Dwarves
 				-- #endif
@@ -840,6 +841,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(467, {	-- Revelosh
+				dungeonEncounterID = 547,	-- Revelosh
 				-- #if AFTER MOP
 				journalEncounterID = 467,	-- Revelosh
 				-- #endif
@@ -875,6 +877,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					-- #endif
 			-- #endif
 					e(469, {	-- Ironaya
+						dungeonEncounterID = 549,	-- Ironaya
 						-- #if AFTER MOP
 						journalEncounterID = 469,	-- Ironaya
 						-- #endif
@@ -899,6 +902,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(748, {	-- Obsidian Sentinel
+				-- #if CLASSIC
+				dungeonEncounterID = 1887,	-- Obsidian Sentinel
+				-- #elseif RETAIL
+				dungeonEncounterID = 1887,	-- Obsidian Sentinel
+				-- #endif
 				-- #if AFTER MOP
 				journalEncounterID = 748,	-- Obsidian Sentinel
 				-- #endif
@@ -914,6 +922,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(470, {	-- Ancient Stone Keeper
+				dungeonEncounterID = 551,	-- Ancient Stone Keeper
 				-- #if AFTER MOP
 				journalEncounterID = 470,	-- Ancient Stone Keeper
 				-- #endif
@@ -936,6 +945,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(471, {	-- Galgann Firehammer
+				dungeonEncounterID = 552,	-- Galgann Firehammer
 				-- #if AFTER MOP
 				journalEncounterID = 471,	-- Galgann Firehammer
 				-- #endif
@@ -948,6 +958,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(472, {	-- Grimlok
+				dungeonEncounterID = 553,	-- Grimlok
 				-- #if AFTER MOP
 				journalEncounterID = 472,	-- Grimlok
 				-- #endif
@@ -966,6 +977,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(473, {	-- Archaedas
+				dungeonEncounterID = 554,	-- Archaedas
 				-- #if AFTER MOP
 				journalEncounterID = 473,	-- Archaedas
 				-- #endif

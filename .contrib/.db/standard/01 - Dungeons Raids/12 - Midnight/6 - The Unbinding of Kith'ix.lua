@@ -32,6 +32,9 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[KITHIX] = 3513,	-- Kith'ix
+}
 InstanceHelper.JournalEncounterIDs = {
 	[KITHIX] = 2896,	-- Kith'ix
 }

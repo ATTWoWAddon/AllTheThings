@@ -16,6 +16,11 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[GARGOLMAR] = 1893,	-- Watchkeeper Gargolmar
+	[OMOR] = 1891,	-- Omor the Unscarred
+	[VAZRUDEN] = 1892,	-- Vazruden the Herald
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[GARGOLMAR] = 527,	-- Watchkeeper Gargolmar

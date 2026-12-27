@@ -14,6 +14,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 		groups = {
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2571, {	-- Captain Dailcry
+					dungeonEncounterID = 2847,	-- Captain Dailcry
 					journalEncounterID = 2571,	-- Captain Dailcry
 					crs = { 207946 },
 					groups = {
@@ -29,6 +30,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2570, {	-- Baron Braunpyke
+					dungeonEncounterID = 2835,	-- Baron Braunpyke
 					journalEncounterID = 2570,	-- Baron Braunpyke
 					crs = { 207939 },	-- Baron Braunpyke
 					groups = {
@@ -41,6 +43,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2573, {	-- Prioress Murrpray
+					dungeonEncounterID = 2848,	-- Prioress Murrpray
 					journalEncounterID = 2573,	-- Prioress Murrpray
 					crs = { 207940 },	-- Prioress Murrpray
 					groups = {

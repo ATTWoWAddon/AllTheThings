@@ -18,6 +18,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				isRaid = true,
 				groups = {
 					e(2378, {	-- Grand Empress Shek'zara
+						dungeonEncounterID = 2351,	-- Grand Empress Shek'zara
 						journalEncounterID = 2378,	-- Grand Empress Shek'zara
 						creatureID = 154638,
 						questID = 58705,	-- Grand Empress Shek'zara

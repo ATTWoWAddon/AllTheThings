@@ -23,6 +23,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2572, {	-- E.D.N.A.
+					dungeonEncounterID = 2854,	-- E.D.N.A.
 					journalEncounterID = 2572,	-- E.D.N.A.
 					crs = { 210108 },	-- E.D.N.A
 					groups = {
@@ -36,6 +37,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2579, {	-- Skarmorak
+					dungeonEncounterID = 2880,	-- Skarmorak
 					journalEncounterID = 2579,	-- Skarmorak
 					crs = { 210156 },	-- Skarmorak
 					groups = {
@@ -49,6 +51,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2590, {	-- Master Machinists Brokk and Dorlita
+					dungeonEncounterID = 2888,	-- Master Machinists
 					journalEncounterID = 2590,	-- Master Machinists
 					crs = {
 						213217,	-- Speaker Brokk
@@ -64,6 +67,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2582, {	-- Void Speaker Eirich
+					dungeonEncounterID = 2883,	-- Void Speaker Eirich
 					journalEncounterID = 2582,	-- Void Speaker Eirich
 					crs = { 213119 },	-- Void Speaker Eirich
 					groups = {

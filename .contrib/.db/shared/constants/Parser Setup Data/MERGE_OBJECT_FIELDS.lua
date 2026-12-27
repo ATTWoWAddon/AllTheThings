@@ -20,9 +20,9 @@ MERGE_OBJECT_FIELDS = {
 	-- Versions sharing an ATT key must declare different maps explicitly
 	-- and use _drop when a journal entry belongs only to the newer version.
 	instanceID = { "isRaid","gameMapID","journalInstanceID" },
-	-- Each difficulty and event inherits the encounter's journal entry for this build.
-	-- Use _drop on historical versions such as the Zul'Aman raid that reuse a boss key.
-	encounterID = { "journalEncounterID" },
+	-- Share verified IDs with repeated references in this build. Set a different
+	-- battle explicitly or use _drop for an incompatible difficulty or old raid.
+	encounterID = { "journalEncounterID","dungeonEncounterID" },
 	mapID = { "maps" },
 	mountID = { "itemID", "_drop" },
 	questID = { "type","sourceQuests","altQuests","isBreadcrumb","c","r","races","lvl","OnTooltip","_type","_area","_category","_text","name","description","nextQuests","isDaily","isMonthly","isYearly","repeatable","g","poiIDs","lc" },
@@ -37,7 +37,7 @@ MERGE_FROM_OBJECT_FIELDS = {
 	artifactID = { "races" },
 	speciesID = { "pb" },
 	instanceID = { "isRaid","gameMapID","journalInstanceID" },
-	encounterID = { "journalEncounterID" },
+	encounterID = { "journalEncounterID","dungeonEncounterID" },
 	mapID = { "maps" },
 	questID = { "sourceQuests", "isBreadcrumb", "nextQuests" },
 	itemID = { "collectible","c","customCollect","isWeekly","isYearly","isDaily","r","type","sourceQuests","sourceAchievements",},

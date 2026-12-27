@@ -16,6 +16,11 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[DEJA] = 1920,	-- Chrono Lord Deja
+	[TEMPORUS] = 1921,	-- Temporus
+	[AEONUS] = 1919,	-- Aeonus
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[DEJA] = 552,	-- Chrono Lord Deja

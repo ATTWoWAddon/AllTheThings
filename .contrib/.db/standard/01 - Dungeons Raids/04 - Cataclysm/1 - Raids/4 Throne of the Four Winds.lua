@@ -26,6 +26,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 			}),
 			d(DIFFICULTY.LEGACY_RAID.MULTI.NORMAL_HEROIC, {
 				e(154, {	-- The Conclave of Wind
+					dungeonEncounterID = 1035,	-- Conclave of Wind
 					journalEncounterID = 154,	-- The Conclave of Wind
 					creatureID = 45871,
 					groups = {
@@ -36,6 +37,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(155, {	-- Al'Akir
+					dungeonEncounterID = 1034,	-- Al'Akir
 					journalEncounterID = 155,	-- Al'Akir
 					creatureID = 46753,
 					groups = {

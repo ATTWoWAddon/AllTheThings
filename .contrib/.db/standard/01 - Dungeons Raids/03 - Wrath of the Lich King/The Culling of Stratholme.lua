@@ -18,6 +18,26 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[MEATHOOK] = 2002,	-- Meathook
+	[SALRAMM] = 2004,	-- Salram the Fleshcrafter
+	[CHRONOLORD] = 2003,	-- Chrono-Lord Epoch
+	-- #elseif MOP
+	[MEATHOOK] = { [DIFFICULTY.DUNGEON.NORMAL] = 293 },	-- Meathook
+	[SALRAMM] = { [DIFFICULTY.DUNGEON.NORMAL] = 294 },	-- Salram the Fleshcrafter
+	[CHRONOLORD] = { [DIFFICULTY.DUNGEON.NORMAL] = 295 },	-- Chrono-Lord Epoch
+	-- #else
+	[MEATHOOK] = 293,	-- Meathook
+	[SALRAMM] = 294,	-- Salram the Fleshcrafter
+	[CHRONOLORD] = 295,	-- Chrono-Lord Epoch
+	-- #endif
+	-- #if RETAIL
+	[MALGANIS] = 2005,	-- Mal'ganis
+	-- #else
+	[MALGANIS] = 296,	-- Mal'ganis
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[MEATHOOK] = 611,	-- Meathook

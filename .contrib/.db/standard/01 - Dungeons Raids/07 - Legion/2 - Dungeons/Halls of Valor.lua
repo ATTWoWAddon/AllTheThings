@@ -101,6 +101,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					}),
 				})),
 				e(1486, {	-- Hyrja
+					dungeonEncounterID = 1806,	-- Hyrja
 					journalEncounterID = 1486,	-- Hyrja
 					creatureID = 95833,	-- Hyrja
 					groups = {
@@ -118,6 +119,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					}),
 				})),
 				e(1489, {	-- Odyn
+					dungeonEncounterID = 1809,	-- Odyn
 					journalEncounterID = 1489,	-- Odyn
 					creatureID = 95676,	-- Odyn
 					groups = {
@@ -132,6 +134,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			})),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(1488, {	-- God-King Skovald
+					dungeonEncounterID = 1808,	-- God-King Skovald
 					journalEncounterID = 1488,	-- God-King Skovald
 					creatureID = 95675,	-- God-King Skovald
 					groups = {
@@ -147,6 +150,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				e(1485, {	-- Hymdall
+					dungeonEncounterID = 1805,	-- Hymdall
 					journalEncounterID = 1485,	-- Hymdall
 					creatureID = 94960,	-- Hymdall
 					groups = {
@@ -181,6 +185,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1487, {	-- Fenryr
+					dungeonEncounterID = 1807,	-- Fenryr
 					journalEncounterID = 1487,	-- Fenryr
 					creatureID = 99868,	-- Fenryr
 					groups = {

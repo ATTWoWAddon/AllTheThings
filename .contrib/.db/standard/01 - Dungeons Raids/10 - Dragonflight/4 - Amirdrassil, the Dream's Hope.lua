@@ -269,6 +269,17 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[GNARLROOT] = 2820,	-- Gnarlroot
+	[IGIRA] = 2709,	-- Igira the Cruel
+	[VOLCOROSS] = 2737,	-- Volcoross
+	[COUNCIL_OF_DREAMS] = 2728,	-- Council of Dreams
+	[LARODAR] = 2731,	-- Larodar, Keeper of the Flame
+	[NYMUE] = 2708,	-- Nymue, Weaver of the Cycle
+	[SMOLDERON] = 2824,	-- Smolderon
+	[TINDRAL] = 2786,	-- Tindral Sageswift, Seer of the Flame
+	[FYRAKK] = 2677,	-- Fyrakk the Blazing
+}
 InstanceHelper.JournalEncounterIDs = {
 	[GNARLROOT] = 2564,	-- Gnarlroot
 	[IGIRA] = 2554,	-- Igira the Cruel

@@ -1279,6 +1279,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 			d(DIFFICULTY.LEGACY_RAID.MULTI.NORMAL_HEROIC, {
 				n(STORMING_THE_CITADEL, {
 					e(1624, {	-- Lord Marrowgar
+						-- #if WRATH
+						dungeonEncounterID = 845,	-- Lord Marrowgar
+						-- #else
+						dungeonEncounterID = 1101,	-- Lord Marrowgar
+						-- #endif
 						-- #if RETAIL
 						journalEncounterID = 1624,	-- Lord Marrowgar
 						-- #endif
@@ -1290,6 +1295,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1628, {	-- Deathbringer Saurfang
+						-- #if WRATH
+						dungeonEncounterID = 848,	-- Deathbringer Saurfang
+						-- #else
+						dungeonEncounterID = 1096,	-- Deathbringer Saurfang
+						-- #endif
 						-- #if RETAIL
 						journalEncounterID = 1628,	-- Deathbringer Saurfang
 						-- #endif
@@ -1314,6 +1324,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 				}),
 				n(THE_PLAGUEWORKS, {
 					e(1631, {	-- Professor Putricide
+						-- #if WRATH
+						dungeonEncounterID = 851,	-- Professor Putricide
+						-- #else
+						dungeonEncounterID = 1102,	-- Professor Putricide
+						-- #endif
 						-- #if RETAIL
 						journalEncounterID = 1631,	-- Professor Putricide
 						-- #endif
@@ -1327,6 +1342,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 				}),
 				n(THE_FROSTWING_HALLS, {
 					e(1635, {	-- Sindragosa
+						-- #if WRATH
+						dungeonEncounterID = 855,	-- Sindragosa
+						-- #else
+						dungeonEncounterID = 1105,	-- Sindragosa
+						-- #endif
 						-- #if RETAIL
 						journalEncounterID = 1635,	-- Sindragosa
 						-- #endif
@@ -1338,6 +1358,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1636, {	-- The Lich King
+						-- #if WRATH
+						dungeonEncounterID = 856,	-- The Lich King
+						-- #else
+						dungeonEncounterID = 1106,	-- The Lich King
+						-- #endif
 						-- #if RETAIL
 						journalEncounterID = 1636,	-- The Lich King
 						-- #endif
@@ -1396,6 +1421,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1625, {	-- Lady Deathwhisper
+						-- #if WRATH
+						dungeonEncounterID = 846,	-- Lady Deathwhisper
+						-- #else
+						dungeonEncounterID = 1100,	-- Lady Deathwhisper
+						-- #endif
 						-- #if RETAIL
 						journalEncounterID = 1625,	-- Lady Deathwhisper
 						-- #endif
@@ -1417,6 +1447,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1626, {	-- Icecrown Gunship Battle [High Overlord Saurfang (A) / Muradin Bronzebeard (H)]
+						-- #if WRATH
+						dungeonEncounterID = 847,	-- Icecrown Gunship Battle
+						-- #else
+						dungeonEncounterID = 1099,	-- Icecrown Gunship Battle
+						-- #endif
 						-- #if RETAIL
 						journalEncounterID = 1626,	-- Icecrown Gunship Battle
 						-- #endif
@@ -1485,6 +1520,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						}),
 					}),
 					e(1629, {	-- Festergut
+						-- #if WRATH
+						dungeonEncounterID = 849,	-- Festergut
+						-- #else
+						dungeonEncounterID = 1097,	-- Festergut
+						-- #endif
 						-- #if RETAIL
 						journalEncounterID = 1629,	-- Festergut
 						-- #endif
@@ -1509,6 +1549,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1630, {	-- Rotface
+						-- #if WRATH
+						dungeonEncounterID = 850,	-- Rotface
+						-- #else
+						dungeonEncounterID = 1104,	-- Rotface
+						-- #endif
 						-- #if RETAIL
 						journalEncounterID = 1630,	-- Rotface
 						-- #endif
@@ -1557,6 +1602,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						}),
 					}),
 					e(1632, {	-- Blood Prince Council
+						-- #if WRATH
+						dungeonEncounterID = 852,	-- Blood Council
+						-- #else
+						dungeonEncounterID = 1095,	-- Blood Council
+						-- #endif
 						-- #if RETAIL
 						journalEncounterID = 1632,	-- Blood Prince Council
 						-- #endif
@@ -1582,6 +1632,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1633, {	-- Blood-Queen Lana'thel
+						-- #if WRATH
+						dungeonEncounterID = 853,	-- Queen Lana'thel
+						-- #else
+						dungeonEncounterID = 1103,	-- Queen Lana'thel
+						-- #endif
 						-- #if RETAIL
 						journalEncounterID = 1633,	-- Blood-Queen Lana'thel
 						-- #endif
@@ -1616,6 +1671,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						}),
 					}),
 					e(1634, {	-- Valithria Dreamwalker
+						-- #if WRATH
+						dungeonEncounterID = 854,	-- Valithria Dreamwalker
+						-- #else
+						dungeonEncounterID = 1098,	-- Valithria Dreamwalker
+						-- #endif
 						-- #if RETAIL
 						journalEncounterID = 1634,	-- Valithria Dreamwalker
 						-- #endif

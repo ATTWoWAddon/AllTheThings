@@ -64,9 +64,11 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS, {
 				cr(104215, e(1718, {	-- Patrol Captain Gerdo
+					dungeonEncounterID = 1868,	-- Patrol Captain Gerdo
 					journalEncounterID = 1718,	-- Patrol Captain Gerdo
 				})),
 				cr(104217, e(1719, {	-- Talixae Flamewreath
+					dungeonEncounterID = 1869,	-- Talixae Flamewreath
 					journalEncounterID = 1719,	-- Talixae Flamewreath
 					groups = {
 						i(201994, {	-- Felsworn Covenant Crossbow
@@ -75,6 +77,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				})),
 				cr(104218, e(1720, {	-- Advisor Melandrus
+					dungeonEncounterID = 1870,	-- Advisor Melandrus
 					journalEncounterID = 1720,	-- Advisor Melandrus
 					groups = {
 						i(137856),	-- Design: Righteous Dawnlight Medallion [Rank 3] (RECIPE!)

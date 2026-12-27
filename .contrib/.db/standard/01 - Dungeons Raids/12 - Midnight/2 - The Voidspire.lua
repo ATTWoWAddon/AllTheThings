@@ -201,6 +201,14 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[AVERZIAN] = 3176,	-- Imperator Averzian
+	[VORASIUS] = 3177,	-- Vorasius
+	[SALHADAAR] = 3179,	-- Fallen-King Salhadaar
+	[EZZORAK_VAELGOR] = 3178,	-- Vaelgor & Ezzorak
+	[VANGUARD] = 3180,	-- Lightblinded Vanguard
+	[COSMOS] = 3181,	-- Crown of the Cosmos
+}
 InstanceHelper.JournalEncounterIDs = {
 	[AVERZIAN] = 2733,	-- Imperator Averzian
 	[VORASIUS] = 2734,	-- Vorasius

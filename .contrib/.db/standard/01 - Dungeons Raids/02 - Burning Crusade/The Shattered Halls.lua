@@ -18,6 +18,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[NETHEKURSE] = 1936,	-- Grand Warlock Nethekurse
+	[OMROGG] = 1937,	-- Warbringer O'mrogg
+	[KARGATH] = 1938,	-- Warchief Kargath Bladefist
+	[PORUNG] = 1935,	-- Blood Guard Porung
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[NETHEKURSE] = 566,	-- Grand Warlock Nethekurse

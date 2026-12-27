@@ -1609,6 +1609,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1543, {	-- The Prophet Skeram
+				dungeonEncounterID = 709,	-- The Prophet Skeram
 				-- #if RETAIL
 				journalEncounterID = 1543,	-- The Prophet Skeram
 				-- #endif
@@ -1635,6 +1636,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 			}),
 			-- #if AFTER LEGION
 			e(1547, {	-- Silithid Royalty
+				dungeonEncounterID = 710,	-- Silithid Royalty
 				-- #if RETAIL
 				journalEncounterID = 1547,	-- Silithid Royalty
 				-- #endif
@@ -1703,6 +1705,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 			}),
 			-- #endif
 			e(1544, {	-- Battleguard Sartura
+				dungeonEncounterID = 711,	-- Battleguard Sartura
 				-- #if RETAIL
 				journalEncounterID = 1544,	-- Battleguard Sartura
 				-- #endif
@@ -1724,6 +1727,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1545, {	-- Fankriss the Unyielding
+				dungeonEncounterID = 712,	-- Fankriss the Unyielding
 				-- #if RETAIL
 				journalEncounterID = 1545,	-- Fankriss the Unyielding
 				-- #endif
@@ -1749,6 +1753,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1548, {	-- Viscidus
+				dungeonEncounterID = 713,	-- Viscidus
 				-- #if RETAIL
 				journalEncounterID = 1548,	-- Viscidus
 				-- #endif
@@ -1777,6 +1782,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1546, {	-- Princess Huhuran
+				dungeonEncounterID = 714,	-- Princess Huhuran
 				-- #if RETAIL
 				journalEncounterID = 1546,	-- Princess Huhuran
 				-- #endif
@@ -1794,6 +1800,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 			}),
 			-- #if AFTER LEGION
 			e(1549, {	-- The Twin Emperors
+				dungeonEncounterID = 715,	-- Twin Emperors
 				-- #if RETAIL
 				journalEncounterID = 1549,	-- The Twin Emperors
 				-- #endif
@@ -1828,6 +1835,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 			}),
 			-- #endif
 			e(1550, {	-- Ouro
+				dungeonEncounterID = 716,	-- Ouro
 				-- #if RETAIL
 				journalEncounterID = 1550,	-- Ouro
 				-- #endif
@@ -1847,6 +1855,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1551, {	-- C'Thun
+				dungeonEncounterID = 717,	-- C'thun
 				-- #if RETAIL
 				journalEncounterID = 1551,	-- C'Thun
 				-- #endif

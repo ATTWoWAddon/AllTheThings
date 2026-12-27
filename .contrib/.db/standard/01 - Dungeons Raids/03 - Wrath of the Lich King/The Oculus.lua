@@ -18,6 +18,24 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[DRAKOS] = { [DIFFICULTY.DUNGEON.HEROIC] = 529 },	-- Drakos the Interrogator
+	[VAROS] = { [DIFFICULTY.DUNGEON.HEROIC] = 531 },	-- Varos Cloudstrider
+	[UROM] = { [DIFFICULTY.DUNGEON.HEROIC] = 533 },	-- Mage-Lord Urom
+	[EREGOS] = { [DIFFICULTY.DUNGEON.HEROIC] = 535 },	-- Ley-Guardian Eregos
+	-- #elseif MOP
+	[DRAKOS] = { [DIFFICULTY.DUNGEON.NORMAL] = 528 },	-- Drakos the Interrogator
+	[VAROS] = { [DIFFICULTY.DUNGEON.NORMAL] = 530 },	-- Varos Cloudstrider
+	[UROM] = { [DIFFICULTY.DUNGEON.NORMAL] = 532 },	-- Mage-Lord Urom
+	[EREGOS] = { [DIFFICULTY.DUNGEON.NORMAL] = 534 },	-- Ley-Guardian Eregos
+	-- #else
+	[DRAKOS] = 528,	-- Drakos the Interrogator
+	[VAROS] = 530,	-- Varos Cloudstrider
+	[UROM] = 532,	-- Mage-Lord Urom
+	[EREGOS] = 534,	-- Ley-Guardian Eregos
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[DRAKOS] = 622,	-- Drakos the Interrogator

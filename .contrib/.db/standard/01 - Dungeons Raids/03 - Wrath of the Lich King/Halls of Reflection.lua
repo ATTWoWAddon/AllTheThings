@@ -16,6 +16,21 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[FALRIC] = 1992,	-- Falric
+	[MARWYN] = 1993,	-- Marwyn
+	[LICH_KING] = 1990,	-- Escaped from Arthas
+	-- #elseif MOP
+	[FALRIC] = { [DIFFICULTY.DUNGEON.NORMAL] = 841 },	-- Falric
+	[MARWYN] = { [DIFFICULTY.DUNGEON.NORMAL] = 839 },	-- Marwyn
+	[LICH_KING] = { [DIFFICULTY.DUNGEON.NORMAL] = 843 },	-- Escaped from Arthas
+	-- #else
+	[FALRIC] = 841,	-- Falric
+	[MARWYN] = 839,	-- Marwyn
+	[LICH_KING] = 843,	-- Escaped from Arthas
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[FALRIC] = 601,	-- Falric

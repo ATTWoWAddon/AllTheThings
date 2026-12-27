@@ -86,6 +86,13 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[VENOXIS] = 1178,	-- High Priest Venoxis
+	[MANDOKIR] = 1179,	-- Bloodlord Mandokir
+	[KILNARA] = 1180,	-- High Priestess Kilnara
+	[ZANZIL] = 1181,	-- Zanzil
+	[JINDO] = 1182,	-- Jin'do the Godbreaker
+}
 InstanceHelper.JournalEncounterIDs = {
 	[VENOXIS] = 175,	-- High Priest Venoxis
 	[MANDOKIR] = 176,	-- Bloodlord Mandokir

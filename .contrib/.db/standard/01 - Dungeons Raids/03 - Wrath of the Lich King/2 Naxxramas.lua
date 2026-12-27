@@ -99,6 +99,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 		-- #endif
 		n(NAXX_ARACHNID_QUARTER, {
 			e(1601, {	-- Anub'Rehkan
+				dungeonEncounterID = 1107,	-- Anub'Rekhan
 				-- #if RETAIL
 				journalEncounterID = 1601,	-- Anub'Rekhan
 				-- #endif
@@ -115,6 +116,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1602, {	-- Grand Widow Faerlina
+				dungeonEncounterID = 1110,	-- Grand Widow Faerlina
 				-- #if RETAIL
 				journalEncounterID = 1602,	-- Grand Widow Faerlina
 				-- #endif
@@ -139,6 +141,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1603, {	-- Maexxna
+				dungeonEncounterID = 1116,	-- Maexxna
 				-- #if RETAIL
 				journalEncounterID = 1603,	-- Maexxna
 				-- #endif
@@ -158,6 +161,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 		}),
 		n(NAXX_PLAGUE_QUARTER, {
 			e(1604, {	-- Noth the Plaguebringer
+				dungeonEncounterID = 1117,	-- Noth the Plaguebringer
 				-- #if RETAIL
 				journalEncounterID = 1604,	-- Noth the Plaguebringer
 				-- #endif
@@ -174,6 +178,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1605, {	-- Heigan the Unclean
+				dungeonEncounterID = 1112,	-- Heigan the Unclean
 				-- #if RETAIL
 				journalEncounterID = 1605,	-- Heigan the Unclean
 				-- #endif
@@ -198,6 +203,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1606, {	-- Loatheb
+				dungeonEncounterID = 1115,	-- Loatheb
 				-- #if RETAIL
 				journalEncounterID = 1606,	-- Loatheb
 				-- #endif
@@ -224,6 +230,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 		}),
 		n(NAXX_MILITARY_QUARTER, {
 			e(1607, {	-- Instructor Razuvious
+				dungeonEncounterID = 1113,	-- Instructor Razuvious
 				-- #if RETAIL
 				journalEncounterID = 1607,	-- Instructor Razuvious
 				-- #endif
@@ -247,6 +254,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1608, {	-- Gothik the Harvester
+				dungeonEncounterID = 1109,	-- Gothik the Harvester
 				-- #if RETAIL
 				journalEncounterID = 1608,	-- Gothik the Harvester
 				-- #endif
@@ -270,6 +278,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1609, {	-- The Four Horsemen
+				dungeonEncounterID = 1121,	-- The Four Horsemen
 				-- #if RETAIL
 				journalEncounterID = 1609,	-- The Four Horsemen
 				-- #endif
@@ -291,6 +300,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 		}),
 		n(NAXX_CONSTRUCT_QUARTER, {
 			e(1610, {	-- Patchwerk
+				dungeonEncounterID = 1118,	-- Patchwerk
 				-- #if RETAIL
 				journalEncounterID = 1610,	-- Patchwerk
 				-- #endif
@@ -308,6 +318,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1611, {	-- Grobbulus
+				dungeonEncounterID = 1111,	-- Grobbulus
 				-- #if RETAIL
 				journalEncounterID = 1611,	-- Grobbulus
 				-- #endif
@@ -331,6 +342,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1612, {	-- Gluth
+				dungeonEncounterID = 1108,	-- Gluth
 				-- #if RETAIL
 				journalEncounterID = 1612,	-- Gluth
 				-- #endif
@@ -354,6 +366,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1613, {	-- Thaddius
+				dungeonEncounterID = 1120,	-- Thaddius
 				-- #if RETAIL
 				journalEncounterID = 1613,	-- Thaddius
 				-- #endif
@@ -374,6 +387,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 		}),
 		n(NAXX_UPPER_NECROPOLIS, {
 			e(1614, {	-- Sapphiron
+				dungeonEncounterID = 1119,	-- Sapphiron
 				-- #if RETAIL
 				journalEncounterID = 1614,	-- Sapphiron
 				-- #endif
@@ -394,6 +408,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 				},
 			}),
 			e(1615, {	-- Kel'Thuzad
+				dungeonEncounterID = 1114,	-- Kel'Thuzad
 				-- #if RETAIL
 				journalEncounterID = 1615,	-- Kel'Thuzad
 				-- #endif

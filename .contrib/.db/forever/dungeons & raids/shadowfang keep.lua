@@ -139,6 +139,7 @@ instanceroot(64, {	-- Shadowfang Keep
 			i(6226),	-- Bloody Apron
 		}),
 		e(97, {	-- Baron Silverlaine
+			dungeonEncounterID = 2750,	-- Baron Silverlaine
 			creatureID = 3887,
 			groups = {
 				i(6323),	-- Baron's Scepter
@@ -149,6 +150,7 @@ instanceroot(64, {	-- Shadowfang Keep
 			},
 		}),
 		e(98, {	-- Commander Springvale
+			dungeonEncounterID = 2751,	-- Commander Springvale
 			creatureID = 4278,
 			groups = {
 				i(273105, {	-- Blueprint: Toxin Study (RECIPE!)

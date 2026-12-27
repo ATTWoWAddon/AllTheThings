@@ -72,6 +72,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						i(87413),	-- Plans: Gauntlets of Unbound Devotion (RECIPE!)
 					}),
 					e(679, {	-- The Stone Guard
+						dungeonEncounterID = 1395,	-- The Stone Guard
 						journalEncounterID = 679,	-- The Stone Guard
 						crs = {
 							60047,	-- Amethyst Guardian
@@ -86,10 +87,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(689, {	-- Feng the Accursed
+						dungeonEncounterID = 1390,	-- Feng the Accursed
 						journalEncounterID = 689,	-- Feng the Accursed
 						crs = { 60009 },	-- Feng the Accursed
 					}),
 					e(682, {	-- Gara'jal the Spiritbinder
+						dungeonEncounterID = 1434,	-- Gara'jal the Spiritbinder
 						journalEncounterID = 682,	-- Gara'jal the Spiritbinder
 						crs = { 60143 },	-- Gara'jal the Spiritbinder
 						groups = {
@@ -99,6 +102,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(687, {	-- The Spirit Kings
+						dungeonEncounterID = 1436,	-- The Spirit Kings
 						journalEncounterID = 687,	-- The Spirit Kings
 						crs = {
 							60708,	-- Meng the Demented
@@ -111,6 +115,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(726, {	-- Elegon
+						dungeonEncounterID = 1500,	-- Elegon
 						journalEncounterID = 726,	-- Elegon
 						crs = { 60410 },	-- Elegon
 						groups = {
@@ -120,6 +125,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(677, {	-- Will of the Emperor
+						dungeonEncounterID = 1407,	-- Will of the Emperor
 						journalEncounterID = 677,	-- Will of the Emperor
 						crs = {
 							60400,	-- Jan-xi <Emperor's Open Hand>

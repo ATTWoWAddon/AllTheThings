@@ -252,6 +252,7 @@ instanceroot(241, {	-- Zul'Farrak
 			}),
 		}),
 		e(485, {	-- Theka the Martyr
+			dungeonEncounterID = 596,	-- Theka the Martyr
 			creatureID = 7272,
 			groups = {
 				i(10660),	-- First Mosh'aru Tablet
@@ -267,6 +268,7 @@ instanceroot(241, {	-- Zul'Farrak
 			},
 		}),
 		e(484, {	-- Antu'sul
+			dungeonEncounterID = 595,	-- Antu'sul
 			creatureID = 8127,
 			groups = {
 				i(9379),	-- Sang'thraze the Deflector
@@ -276,6 +278,7 @@ instanceroot(241, {	-- Zul'Farrak
 			},
 		}),
 		e(486, {	-- Witch Doctor Zum'rah
+			dungeonEncounterID = 597,	-- Witch Doctor Zum'rah
 			creatureID = 7271,
 			groups = {
 				i(18082),	-- Zum'rah's Vexing Cane
@@ -286,6 +289,7 @@ instanceroot(241, {	-- Zul'Farrak
 			},
 		}),
 		e(482, {	-- Hydromancer Velratha
+			dungeonEncounterID = 593,	-- Hydromancer Velratha
 			creatureID = 7795,
 			groups = {
 				i(9234),	-- Tiara of the Deep
@@ -302,6 +306,7 @@ instanceroot(241, {	-- Zul'Farrak
 			},
 		}),
 		e(483, {	-- Gahz'rilla
+			dungeonEncounterID = 594,	-- Gahz'rilla
 			creatureID = 7273,
 			description = "Someone in your party must have the Mallet of Zul'Farrak to summon this boss!\n\nIf you have it, simply bang the Gong of Zul'Farrak. (after first confirming with your party...)",
 			provider = { "o", 141832 },	-- Gong of Zul'Farrak
@@ -377,6 +382,7 @@ instanceroot(241, {	-- Zul'Farrak
 			},
 		}),
 		e(489, {	-- Chief Ukorz Sandscalp
+			dungeonEncounterID = 600,	-- Chief Ukorz Sandscalp
 			creatureID = 7267,
 			groups = {
 				i(11086),	-- Jang'thraze the Protector

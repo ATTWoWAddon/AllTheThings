@@ -21,6 +21,12 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[HUSAM] = 1052,	-- General Husam
+	[LOCKMAW] = 1054,	-- Lockmaw
+	[BARIM] = 1053,	-- High Prophet Barim
+	[SIAMAT] = 1055,	-- Siamat
+}
 InstanceHelper.JournalEncounterIDs = {
 	[HUSAM] = 117,	-- General Husam
 	[LOCKMAW] = 118,	-- Lockmaw

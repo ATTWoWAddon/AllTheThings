@@ -38,6 +38,18 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[GRAND_CHAMPIONS] = 2022,	-- Grand Champions
+	[BLACK_KNIGHT] = 2021,	-- The Black Knight
+	-- #elseif MOP
+	[GRAND_CHAMPIONS] = { [DIFFICULTY.DUNGEON.NORMAL] = 334 },	-- Grand Champions
+	[BLACK_KNIGHT] = { [DIFFICULTY.DUNGEON.NORMAL] = 340 },	-- The Black Knight
+	-- #else
+	[GRAND_CHAMPIONS] = 334,	-- Grand Champions
+	[BLACK_KNIGHT] = 340,	-- The Black Knight
+	-- #endif
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[GRAND_CHAMPIONS] = 634,	-- Grand Champions

@@ -99,6 +99,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 				}),
 			}),
 			e(1591, {	-- Kalecgos
+				dungeonEncounterID = 724,	-- Kalecgos
 				-- #if RETAIL
 				journalEncounterID = 1591,	-- Kalecgos
 				-- #endif
@@ -126,6 +127,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 				},
 			}),
 			e(1592, {	-- Brutallus
+				dungeonEncounterID = 725,	-- Brutallus
 				-- #if RETAIL
 				journalEncounterID = 1592,	-- Brutallus
 				-- #endif
@@ -152,6 +154,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 				},
 			}),
 			e(1593, {	-- Felmyst
+				dungeonEncounterID = 726,	-- Felmyst
 				-- #if RETAIL
 				journalEncounterID = 1593,	-- Felmyst
 				-- #endif
@@ -175,6 +178,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 				},
 			}),
 			e(1594, {	-- The Eredar Twins
+				dungeonEncounterID = 727,	-- Eredar Twins
 				-- #if RETAIL
 				journalEncounterID = 1594,	-- The Eredar Twins
 				-- #endif
@@ -237,6 +241,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 				},
 			}),
 			e(1595, {	-- M'uru
+				dungeonEncounterID = 728,	-- M'uru
 				-- #if RETAIL
 				journalEncounterID = 1595,	-- M'uru
 				-- #endif
@@ -275,6 +280,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 				},
 			}),
 			e(1596, {	-- Kil'jaeden
+				dungeonEncounterID = 729,	-- Kil'jaeden
 				-- #if RETAIL
 				journalEncounterID = 1596,	-- Kil'jaeden
 				-- #endif

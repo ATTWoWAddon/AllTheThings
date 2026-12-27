@@ -51,6 +51,9 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[CHIMAERUS] = 3306,	-- Chimaerus the Undreamt God
+}
 InstanceHelper.JournalEncounterIDs = {
 	[CHIMAERUS] = 2795,	-- Chimaerus the Undreamt God
 }

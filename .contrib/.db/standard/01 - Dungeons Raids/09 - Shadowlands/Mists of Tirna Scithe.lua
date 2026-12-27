@@ -27,6 +27,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2400, {	-- Ingra Maloch
+					dungeonEncounterID = 2397,	-- Ingra Maloch
 					journalEncounterID = 2400,	-- Ingra Maloch
 					crs = {
 						164567,	-- Ingra Maloch
@@ -54,6 +55,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2402, {	-- Mistcaller
+					dungeonEncounterID = 2392,	-- Mistcaller
 					journalEncounterID = 2402,	-- Mistcaller
 					crs = { 164501 },	-- Mistcaller
 					groups = {
@@ -79,6 +81,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2405, {	-- Tred'ova
+					dungeonEncounterID = 2393,	-- Tred'ova
 					journalEncounterID = 2405,	-- Tred'ova
 					crs = { 164517 },	-- Tred'ova
 					groups = {

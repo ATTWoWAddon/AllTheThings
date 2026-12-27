@@ -34,6 +34,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2419, {	-- Globgrog
+					dungeonEncounterID = 2382,	-- Globgrog
 					journalEncounterID = 2419,	-- Globgrog
 					crs = { 164255 },	-- Globgrog
 					groups = {
@@ -52,6 +53,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2403, {	-- Doctor Ickus
+					dungeonEncounterID = 2384,	-- Doctor Ickus
 					journalEncounterID = 2403,	-- Doctor Ickus
 					crs = { 164967 },	-- Doctor Ickus
 					groups = {
@@ -72,6 +74,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2423, {	-- Domina Venomblade
+					dungeonEncounterID = 2385,	-- Domina Venomblade
 					journalEncounterID = 2423,	-- Domina Venomblade
 					crs = { 164266 },	-- Domina Venomblade
 					groups = {
@@ -93,6 +96,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2404, {	-- Margrave Stradama
+					dungeonEncounterID = 2386,	-- Stradama Margrave
 					journalEncounterID = 2404,	-- Margrave Stradama
 					crs = { 164267 },	-- Margrave Stradama
 					groups = {

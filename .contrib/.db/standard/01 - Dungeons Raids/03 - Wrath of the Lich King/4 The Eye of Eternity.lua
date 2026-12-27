@@ -43,6 +43,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					}),
 				}),
 				e(1617, {	-- Malygos
+					-- #if WRATH
+					dungeonEncounterID = 734,	-- Malygos
+					-- #else
+					dungeonEncounterID = 1094,	-- Malygos
+					-- #endif
 					-- #if RETAIL
 					journalEncounterID = 1617,	-- Malygos
 					-- #endif

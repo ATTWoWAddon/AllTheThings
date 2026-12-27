@@ -909,6 +909,7 @@ instanceroot(743, applyclassicphase(PHASE_FIVE, {	-- Ruins of Ahn'Qiraj
 		-- In Season of Discovery, this version of the instance has been deprecated and removed in favor of the raid.
 		d(DIFFICULTY.LEGACY_RAID.PLAYER20, bubbleDownTimelineEventSelf(REMOVED_1_15_5, {
 		e(1537, {	-- Kurinnaxx
+			dungeonEncounterID = 718,	-- Kurinnaxx
 			creatureID = 15348,
 			groups = {
 				i(22217, {	-- Kurinnaxx's Venom Sac
@@ -936,6 +937,7 @@ instanceroot(743, applyclassicphase(PHASE_FIVE, {	-- Ruins of Ahn'Qiraj
 			},
 		}),
 		e(1538, {	-- General Rajaxx
+			dungeonEncounterID = 719,	-- General Rajaxx
 			description = "Speak with Lieutenant General Andorov in order to start the encounter. Andorov must survive the fight in order to defeat the encounter.",
 			creatureID = 15341,
 			groups = {
@@ -963,6 +965,7 @@ instanceroot(743, applyclassicphase(PHASE_FIVE, {	-- Ruins of Ahn'Qiraj
 			},
 		}),
 		e(1540, {	-- Buru the Gorger
+			dungeonEncounterID = 721,	-- Buru the Gorger
 			creatureID = 15370,
 			groups = {
 				i(21485),	-- Buru's Skull Fragment
@@ -975,6 +978,7 @@ instanceroot(743, applyclassicphase(PHASE_FIVE, {	-- Ruins of Ahn'Qiraj
 			},
 		}),
 		e(1541, {	-- Ayamiss the Hunter
+			dungeonEncounterID = 722,	-- Ayamiss the Hunter
 			creatureID = 15369,
 			groups = {
 				i(21466),	-- Stinger of Ayamiss
@@ -997,6 +1001,7 @@ instanceroot(743, applyclassicphase(PHASE_FIVE, {	-- Ruins of Ahn'Qiraj
 			},
 		}),
 		e(1539, {	-- Moam
+			dungeonEncounterID = 720,	-- Moam
 			creatureID = 15340,
 			groups = {
 				i(21471),	-- Talon of Furious Concentration
@@ -1016,6 +1021,7 @@ instanceroot(743, applyclassicphase(PHASE_FIVE, {	-- Ruins of Ahn'Qiraj
 			},
 		}),
 		e(1542, {	-- Ossirian the Unscarred
+			dungeonEncounterID = 723,	-- Ossirian the Unscarred
 			creatureID = 15339,
 			groups = {
 				ach(689),	-- Ruins of Ahn'Qiraj

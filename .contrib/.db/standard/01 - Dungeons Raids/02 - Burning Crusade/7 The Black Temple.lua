@@ -233,6 +233,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				groups = {
 			-- #endif
 					e(1582, {	-- High Warlord Naj'entus
+						dungeonEncounterID = 601,	-- High Warlord Naj'entus
 						-- #if RETAIL
 						journalEncounterID = 1582,	-- High Warlord Naj'entus
 						-- #endif
@@ -258,6 +259,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1583, {	-- Supremus
+						dungeonEncounterID = 602,	-- Supremus
 						-- #if RETAIL
 						journalEncounterID = 1583,	-- Supremus
 						-- #endif
@@ -286,6 +288,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1584, {	-- Shade of Akama
+						dungeonEncounterID = 603,	-- Shade of Akama
 						-- #if RETAIL
 						journalEncounterID = 1584,	-- Shade of Akama
 						-- #endif
@@ -308,6 +311,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1585, {	-- Teron Gorefiend
+						dungeonEncounterID = 604,	-- Teron Gorefiend
 						-- #if RETAIL
 						journalEncounterID = 1585,	-- Teron Gorefiend
 						-- #endif
@@ -336,6 +340,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1586, {	-- Gurtogg Bloodboil
+						dungeonEncounterID = 605,	-- Gurtogg Bloodboil
 						-- #if RETAIL
 						journalEncounterID = 1586,	-- Gurtogg Bloodboil
 						-- #endif
@@ -357,6 +362,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1587, {	-- Reliquary of Souls
+						dungeonEncounterID = 606,	-- Reliquary of Souls
 						-- #if RETAIL
 						journalEncounterID = 1587,	-- Reliquary of Souls
 						-- #endif
@@ -387,6 +393,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1588, {	-- Mother Shahraz
+						dungeonEncounterID = 607,	-- Mother Shahraz
 						-- #if RETAIL
 						journalEncounterID = 1588,	-- Mother Shahraz
 						-- #endif
@@ -417,6 +424,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1589, {	-- The Illidari Council
+						dungeonEncounterID = 608,	-- The Illidari Council
 						-- #if RETAIL
 						journalEncounterID = 1589,	-- The Illidari Council
 						-- #endif
@@ -446,6 +454,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1590, {	-- Illidan Stormrage
+						dungeonEncounterID = 609,	-- Illidan Stormrage
 						-- #if RETAIL
 						journalEncounterID = 1590,	-- Illidan Stormrage
 						-- #endif

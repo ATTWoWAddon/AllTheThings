@@ -16,6 +16,11 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[SYTH] = 1903,	-- Darkweaver Syth
+	[ANZU] = 1904,	-- Anzu
+	[IKISS] = 1902,	-- Talon King Ikiss
+}
 -- #if AFTER MOP
 InstanceHelper.JournalEncounterIDs = {
 	[SYTH] = 541,	-- Darkweaver Syth
@@ -349,6 +354,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(25461, { timeline = { REMOVED_7_1_0 } }),	-- Book of Forgotten Names
 				}),
 				applyclassicphase(TBC_PHASE_TWO_SWIFTFLIGHTFORM, e(542, {	-- Anzu
+					dungeonEncounterID = InstanceHelper.DungeonEncounterIDs[ANZU],	-- Anzu
 					-- #if AFTER MOP
 					journalEncounterID = InstanceHelper.JournalEncounterIDs[ANZU],	-- Anzu
 					-- #endif
