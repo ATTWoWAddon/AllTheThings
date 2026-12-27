@@ -2783,6 +2783,19 @@ maproot(MAP.KALIMDOR, MAP.MOUNT_HYJAL, {
 					i(276336),	-- Yashiro's Spirit Bead
 				},
 			}),
+			q(96415, {	-- Your Aim is Always True
+				sourceQuest = 96414,	-- Choice Ammunition
+				qg = 264797,	-- Aisarra Nightmeadow <Keeper of Knowledge>
+				coord = { 71.0, 51.2, MAP.MOUNT_HYJAL },
+				-- TODO: Confirm which Guardians of Hyjal standing unlocks this. Friendly comes from Choice Ammunition.
+				minReputation = { FACTION_FOREVER_GUARDIANS_OF_HYJAL, FRIENDLY },	-- Guardians of Hyjal, Friendly.
+				requireSkill = ENGINEERING,
+				lvl = 60,
+				groups = {
+					i(274389),	-- Schematic: Swiftfeather Arrow
+					i(274390),	-- Schematic: Swiftstrike Shot
+				},
+			}),
 		}),
 		n(RARES, {
 			n(256830, {	-- Bannerwing Survivor
