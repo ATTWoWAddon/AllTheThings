@@ -222,12 +222,15 @@ REAL_MONEY = createPhase({
 		tw = "在遊戲的任何版本中，鼓勵使用真實貨幣的行為均不受認可。參與此類內容需自行承擔風險。",
 	},
 });
--- #if ANYCLASSIC
 -- In classic we don't care about the distinction between these two pieces of content.
-BLACK_MARKET = REAL_MONEY;
-TCG = REAL_MONEY;
--- #else
-BLACK_MARKET = createPhase({
+-- Forever has a Black Market Auction House which is paid with gold, so it gets its own phase there.
+local BLACK_MARKET_IS_REAL_MONEY = false;
+-- #if ANYCLASSIC
+-- #if NOT FOREVER
+BLACK_MARKET_IS_REAL_MONEY = true;
+-- #endif
+-- #endif
+BLACK_MARKET = BLACK_MARKET_IS_REAL_MONEY and REAL_MONEY or createPhase({
 	readable = "Black Market",
 	constant = "BLACK_MARKET",
 	export = true,
@@ -260,6 +263,9 @@ BLACK_MARKET = createPhase({
 		tw = "此物品可在黑市拍賣場購買。原始來源可能已被刪除。",
 	},
 });
+-- #if ANYCLASSIC
+TCG = REAL_MONEY;
+-- #else
 TCG = createPhase({
 	readable = "Trading Card Game",
 	constant = "TCG",

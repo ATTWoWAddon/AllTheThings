@@ -2500,5 +2500,6 @@ localize(ObjectNames, {
 })
 for key,value in pairs({
 	[3] = "Saldo Battle.net",
+	[9] = "Casa de Leilões do Mercado Negro [BMAH]",
 })
 do phases[key].name = value; end

@@ -2324,6 +2324,7 @@ for key,value in pairs({
 	[3] = "真實貨幣",
 	[4] = "PvP 精英／鬥士",
 	[5] = "不可學",
+	[9] = "黑市拍賣場 [BMAH]",
 })
 do phases[key].name = value; end
 for key,value in pairs({
@@ -2332,6 +2333,7 @@ for key,value in pairs({
 	[3] = "|cFFAAFFAA此內容需使用 Battle.net點數或真實貨幣付費才能解鎖。|r",
 	[4] = "|cFFFFAAAA除非你擁有所需的 PvP 頭銜、達到所需的 PvP 積分，或曾達到該賽季的排名門檻，否則無法再購買此內容或解鎖其塑形。|r",
 	[5] = "|cFFFFAAAA這不能永久收集、學習或用於塑形。|r",
+	[9] = "|cFFAAFFAA此物品可在黑市拍賣場購買。原始來源可能已被刪除。|r",
 })
 do phases[key].description = value; end
 for key,value in pairs({

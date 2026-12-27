@@ -4,7 +4,7 @@ _.AddEventHandler("OnBuildDataCache", function(categories)
 local cu,faction,flt,h,hqt,i,inst,mnt,n,p,prof,q,qo,r,s,title=_.CreateCurrencyClass,_.CreateFaction,_.CreateFilter,_.CreateCustomHeader,_.CreateHQT,_.CreateItem,_.CreateInstance,_.CreateMount,_.CreateNPC,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateTitle;
 categories.ExpansionFeatures=
 h(-735,{SortPriority=35,g={
-h(-554,{symselector=67,u=3,g={
+h(-554,{symselector=67,u=9,g={
 h(-88,{
 s(163035,16720,{b=1,f=5,loc=40,lvl=57}),
 s(163033,16718,{b=1,f=5,loc=41,lvl=55}),

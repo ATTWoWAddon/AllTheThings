@@ -2652,6 +2652,7 @@ for key,value in pairs({
 	[3] = "Кошелек Battle.net",
 	[4] = "ПвП Элита / Гладиатор",
 	[5] = "Неизучаемые",
+	[9] = "Аукцион черного рынка [BMAH]",
 })
 do phases[key].name = value; end
 for key,value in pairs({
