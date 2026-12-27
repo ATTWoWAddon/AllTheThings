@@ -2530,19 +2530,20 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				sourceQuest = 85,	-- Lost Necklace
 				qg = 247,	-- Billy Maclure
 				coord = { 43.1, 85.7, ELWYNN_FOREST },
-				-- #if BEFORE CATA
-				cost = { { "i", 769, 4 } },	-- Chunk of Boar Meat
-				-- #endif
 				races = ALLIANCE_ONLY,
 				lvl = lvlsquish(5, 5, 1),
-				-- #if AFTER CATA
 				groups = {
+					-- #if AFTER CATA
 					objective(1, {	-- 0/4 Tender Boar Meat
 						provider = { "i", 60401 },	-- Tender Board Meat (QI!)
 						cr = 113,	-- Stonetusk Boar
 					}),
+					-- #else
+					objective(1, {	-- 0/4 Chunk of Boar Meat
+						cost = {{ "i", 769, 4 }},	-- 4x Chunk of Boar Meat
+					}),
+					-- #endif
 				},
-				-- #endif
 			}),
 			q(88, {	-- Princess Must Die!
 				qg = 244,	-- Ma Stonefield

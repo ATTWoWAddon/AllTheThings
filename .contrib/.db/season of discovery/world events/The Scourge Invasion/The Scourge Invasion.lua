@@ -479,10 +479,12 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 			q(88744, {	-- Under the Shadow
 				qg = 16361,	-- Commander Thomas Helleran <The Argent Dawn>
 				coord = { 81.1, 60.6, EASTERN_PLAGUELANDS },
-				cost = { { "i", 22484, 10 } },	-- Necrotic Rune
 				isYearly = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/10 Necrotic Rune
+						cost = {{ "i", 22484, 10 }},	-- 10x Necrotic Rune
+					}),
 					i(238234),	-- Blessed Wizard Oil
 					i(238241),	-- Consecrated Sharpening Stone
 					i(237810),	-- Weighted Consecrated Sharpening Stone

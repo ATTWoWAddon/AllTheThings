@@ -608,15 +608,19 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 			q(418, {	-- Thelsamar Blood Sausages
 				qg = 1963,	-- Vidra Hearthstove
 				coord = { 34.8, 49.3, LOCH_MODAN },
-				cost = {
-					{ "i", 3172, 3 },	-- Boar Intestines
-					{ "i", 3173, 3 },	-- Bear Meat
-					{ "i", 3174, 3 },	-- Spider Ichor
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 7,
 				sym = {{ "select", "itemID", 3220 }},	-- Blood Sausage
 				groups = {
+					objective(1, {	-- 0/3 Boar Intestines
+						cost = {{ "i", 3172, 3 }},	-- 3x Boar Intestines
+					}),
+					objective(2, {	-- 0/3 Bear Meat
+						cost = {{ "i", 3173, 3 }},	-- 3x Bear Meat
+					}),
+					objective(3, {	-- 0/3 Spider Ichor
+						cost = {{ "i", 3174, 3 }},	-- 3x Spider Ichor
+					}),
 					i(3679),	-- Recipe: Blood Sausage (RECIPE!)
 				},
 			}),

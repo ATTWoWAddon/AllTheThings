@@ -195,8 +195,10 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 		q(38944, {	-- Sew It Begins
 			provider = { "n", 93542 },	-- Tanithria
 			coord = { 35.2, 34.2, LEGION_DALARAN },
-			cost = {{ "i", 124437, 10 }},	-- 10x Shal'dorei Silk
 			groups = {
+				objective(1, {	-- 0/10 Shal'dorei Silk
+					cost = {{ "i", 124437, 10 }},	-- 10x Shal'dorei Silk
+				}),
 				r(195126, {	-- Tailoring (Legion Master)
 					timeline = { REMOVED_8_0_1 },
 					collectible = false,
@@ -246,7 +248,11 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 			sourceQuests = { 38946 },	-- Consult the Locals
 			provider = { "n", 93967 },	-- Lyndras
 			coord = { 60.0, 34.6, AZSUNA },
-			cost = {{ "i", 127037, 3 }},	-- 3x Runic Catgut
+			groups = {
+				objective(1, {	-- 0/3 Runic Catgut
+					cost = {{ "i", 127037, 3 }},	-- 3x Runic Catgut
+				}),
+			},
 		}),
 		q(38948, {	-- Hard Times
 			sourceQuests = { 38946 },	-- Consult the Locals
@@ -944,9 +950,11 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 				sourceQuests = { 69979 },	-- A Worthy Hunt
 				provider = { "n", 193110 },	-- Khadin
 				coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
-				cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
 				isRepeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dragon Shard of Knowledge
+						cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
+					}),
 					i(190456),	-- Artisan's Mettle
 				},
 			}),

@@ -178,10 +178,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(STR
 					-- #endif
 				},
 				timeline = { ADDED_5_1_0, REMOVED_7_1_0 },
-				cost = { { "i", 19807, 40 } },	-- Speckled Tastyfish
 				requireSkill = FISHING,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/40 Speckled Tastyfish
+						cost = {{ "i", 19807, 40 }},	-- 40x Speckled Tastyfish
+					}),
 					i(50287, {	-- Boots of the Bay
 						timeline = { ADDED_5_1_0 },
 					}),
@@ -204,10 +206,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(STR
 					-- #endif
 				},
 				timeline = { ADDED_5_1_0, REMOVED_7_1_0 },
-				cost = { { "i", 19807, 40 } },	-- Speckled Tastyfish
 				requireSkill = FISHING,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/40 Speckled Tastyfish
+						cost = {{ "i", 19807, 40 }},	-- 40x Speckled Tastyfish
+					}),
 					i(19971),	-- High Test Eternium Fishing Line
 				},
 			}),

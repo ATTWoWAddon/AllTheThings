@@ -304,13 +304,13 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9487,	-- Arcane Reavers
 					qg = 16197,	-- Arcanist Vandril
 					coord = { 46.5, 28.4, GHOSTLANDS },
-					cost = {
-						{ "i", 2589, 15 },	-- Linen Cloth
-					},
 					classes = { MAGE },
 					races = { BLOODELF },
 					lvl = lvlsquish(15, 15, 1),
 					groups = {
+						objective(1, {	-- 0/15 Linen Cloth
+							cost = {{ "i", 2589, 15 }},	-- 15x Linen Cloth
+						}),
 						objective(2, {	-- 0/1 Spindleweb Silk Gland
 							provider = { "i", 23707 },	-- Spindleweb Silk Gland
 							crs = {

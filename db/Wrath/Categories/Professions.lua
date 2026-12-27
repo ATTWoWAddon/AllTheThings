@@ -22,14 +22,22 @@ prof(171,{awp=10100,g={
 x(1,{requireSkill=171}),
 x(2,{awp=20003,requireSkill=171,g={
 q(10906,{altQuests={10905,10907},awp=20005,coords={19440522003640,19440538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10902},qgs={16588,18802},requireSkill=171,rwp=40300}),
-q(10902,{altQuests={10897,10899},awp=20005,coords=19550458002040,cost={{"i",22831,5},{"i",28104,5},{"i",22834,5},{"i",31753,10}},description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,lvl=68,maps={273},qg=19052,requireSkill=171,rwp=40300,sourceQuest=10906,g={
+q(10902,{altQuests={10897,10899},awp=20005,coords=19550458002040,description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,lvl=68,maps={273},qg=19052,requireSkill=171,rwp=40300,sourceQuest=10906,g={
+qo(1,{cost={{"i",31753,10}},requireSkill=171}),
+qo(2,{cost={{"i",22834,5}},requireSkill=171}),
+qo(3,{cost={{"i",28104,5}},requireSkill=171}),
+qo(4,{cost={{"i",22831,5}},requireSkill=171}),
 r(28677,{requireSkill=28677})}}),
 q(10905,{altQuests={10906,10907},awp=20005,coords={19440522003640,19440538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10897},qgs={16588,18802},requireSkill=171,rwp=40300}),
-q(10897,{altQuests={10899,10902},awp=20005,coords=19460441003660,cost={{"i",22836,5},{"i",22832,5},{"i",22829,5}},description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,lvl=68,maps={266},qg=17909,requireSkill=171,rwp=40300,sourceQuest=10905,g={
+q(10897,{altQuests={10899,10902},awp=20005,coords=19460441003660,description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,lvl=68,maps={266},qg=17909,requireSkill=171,rwp=40300,sourceQuest=10905,g={
 qo(1,{cr=17975,providers={{"i",31744}},requireSkill=171}),
+qo(2,{cost={{"i",22829,5}},requireSkill=171}),
+qo(3,{cost={{"i",22832,5}},requireSkill=171}),
+qo(4,{cost={{"i",22836,5}},requireSkill=171}),
 r(28675,{requireSkill=28675})}}),
 q(10907,{altQuests={10905,10906},awp=20005,coords={19440522003640,19440538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10899},qgs={16588,18802},requireSkill=171,rwp=40300}),
-q(10899,{altQuests={10897,10902},awp=20005,coords=19530441003660,cost={{"i",23571,4}},description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,lvl=68,qg=22427,requireSkill=171,rwp=40300,sourceQuest=10907,g={
+q(10899,{altQuests={10897,10902},awp=20005,coords=19530441003660,description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,lvl=68,qg=22427,requireSkill=171,rwp=40300,sourceQuest=10907,g={
+qo(1,{cost={{"i",23571,4}},requireSkill=171}),
 r(28672,{requireSkill=28672})}})}}),
 x(3,{awp=30003,requireSkill=171,g={
 q(14151,{awp=30200,coords=1250424003200,phase=32,qg=28703,repeatable=1,requireSkill=171,g={

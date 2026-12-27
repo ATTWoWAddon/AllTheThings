@@ -234,12 +234,14 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 			q(39958, {	-- Skin Deep
 				provider = { "n", 93523 },	-- Namha Moonwater
 				coord = { 35.4, 29.6, LEGION_DALARAN },
-				cost = {
-					{ "i", 124113, 20 },	-- 20x Stonehide Leather
-					{ "i", 124115, 5 },	-- 5x Stormscale
-				},
 				_drop = { "g" },
 				groups = {
+					objective(1, {	-- 0/20 Stonehide Leather
+						cost = {{ "i", 124113, 20 }},	-- 20x Stonehide Leather
+					}),
+					objective(2, {	-- 0/5 Stormscale
+						cost = {{ "i", 124115, 5 }},	-- 5x Stormscale
+					}),
 					r(195119, {	-- Leatherworking (Legion Master)
 						timeline = { ADDED_7_0_3_LAUNCH, REMOVED_8_0_1 },
 						collectible = false,
@@ -282,7 +284,11 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				sourceQuests = { 40196 },	-- Adventuring Anxieties
 				provider = { "n", 93523 },	-- Namha Moonwater
 				coord = { 35.4, 29.6, LEGION_DALARAN },
-				cost = {{"i", 124113, 100 }},	-- 100x Stonehide Leather
+				groups = {
+					objective(1, {	-- 0/100 Stonehide Leather
+						cost = {{ "i", 124113, 100 }},	-- 100x Stonehide Leather
+					}),
+				},
 			}),
 			q(41889, {	-- Dazed of the Past
 				sourceQuests = { 40197 },	-- The Necessary Materials
@@ -895,16 +901,24 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				provider = { "n", 151173 },	-- Daniss Ghostdancer
 				coord = { 69.6, 29.8, BORALUS },
 				timeline = { ADDED_8_1_5 },
-				cost = {{ "i", 154167, 3 }},	-- 3x Drums of the Maelstrom
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Drums of the Maelstrom
+						cost = {{ "i", 154167, 3 }},	-- 3x Drums of the Maelstrom
+					}),
+				},
 			}),
 			q(55216, {	-- The Audition [H]
 				sourceQuests = { 53995 },	-- The Tauren Tanner
 				provider = { "n", 151162 },	-- Atikka "Ace" Moonchaser
 				coord = { 53.4, 92.5, DAZARALOR },
 				timeline = { ADDED_8_1_5 },
-				cost = {{ "i", 154167, 3 }},	-- 3x Drums of the Maelstrom
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Drums of the Maelstrom
+						cost = {{ "i", 154167, 3 }},	-- 3x Drums of the Maelstrom
+					}),
+				},
 			}),
 			q(55229, {	-- Repaying the Debt
 				sourceQuests = { 55228 },	-- The Audition [A]
@@ -1114,8 +1128,12 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 					{ 29.0, 61.0, VALDRAKKEN },			-- Samar
 					{ 39.4, 55.4, OHNAHRAN_PLAINS },	-- Ekhi
 				},
-				cost = {{ "i", 193386, 1 }},	-- Pioneer's Leather Boots
 				_drop = { "g" },
+				groups = {
+					objective(1, {	-- 0/1 Pioneer's Leather Boots
+						cost = {{ "i", 193386, 1 }},	-- Pioneer's Leather Boots
+					}),
+				},
 			}),
 			q(70256, {	-- Hidden Profession Master Leatherworking
 				name = "Hidden Profession Master: Leatherworking",
@@ -1126,9 +1144,11 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				sourceQuests = { 69979 },	-- A Worthy Hunt
 				provider = { "n", 193110 },	-- Khadin
 				coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
-				cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
 				isRepeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dragon Shard of Knowledge
+						cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
+					}),
 					i(190456),	-- Artisan's Mettle
 				},
 			}),
@@ -1223,7 +1243,11 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				provider = { "n", 210162 },	-- Magnolia Oaken
 				coord = { 36.8, 63.1, VALDRAKKEN },
 				timeline = { ADDED_10_2_0 },
-				cost = {{ "i", 193386, 3 }},	-- 3x Pioneer's Leather Boots
+				groups = {
+					objective(2, {	-- 0/3 Pioneer's Leather Boots
+						cost = {{ "i", 193386, 3 }},	-- 3x Pioneer's Leather Boots
+					}),
+				},
 			}),
 			q(77946, {	-- Fibrous Thread (TODO: didn't fire hqt as other one)
 				provider = { "n", 210162 },	-- Magnolia Oaken

@@ -1720,12 +1720,14 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					cl(PALADIN, bubbleDown({ classes = { PALADIN }, lvl = 58 }, {
 						q(85601, {	-- Syncretist's Sigil [Paladin]
 							qg = 15042,	-- Zanza the Restless
-							cost = {
-								{ "i", 231512, 1 },	-- Primal Hakkari Idol
-								{ "i", 19815, 1 },	-- Punctured Voodoo Doll [Paladin]
-							},
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Idol
+									cost = {{ "i", 231512, 1 }},	-- Primal Hakkari Idol
+								}),
+								objective(2, {	-- 0/1 Punctured Voodoo Doll [Paladin]
+									cost = {{ "i", 19815, 1 }},	-- Punctured Voodoo Doll [Paladin]
+								}),
 								i(231361),	-- Syncretist's Seal
 								i(231362),	-- Syncretist's Sigil
 								i(231363),	-- Syncretist's Crest
@@ -1796,12 +1798,14 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					cl(PRIEST, bubbleDown({ classes = { PRIEST }, lvl = 58 }, {
 						q(85598, {	-- Prophetic Aura [Priest]
 							qg = 15042,	-- Zanza the Restless
-							cost = {
-								{ "i", 231512, 1 },	-- Primal Hakkari Idol
-								{ "i", 19820, 1 },	-- Punctured Voodoo Doll [Priest]
-							},
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Idol
+									cost = {{ "i", 231512, 1 }},	-- Primal Hakkari Idol
+								}),
+								objective(2, {	-- 0/1 Punctured Voodoo Doll [Priest]
+									cost = {{ "i", 19820, 1 }},	-- Punctured Voodoo Doll [Priest]
+								}),
 								i(231366),	-- Prophetic Aura
 								i(231367),	-- Prophetic Curse
 							},
@@ -1870,12 +1874,14 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					cl(ROGUE, bubbleDown({ classes = { ROGUE }, lvl = 58 }, {
 						q(85596, {	-- Death's Embrace [Rogue]
 							qg = 15042,	-- Zanza the Restless
-							cost = {
-								{ "i", 231512, 1 },	-- Primal Hakkari Idol
-								{ "i", 19814, 1 },	-- Punctured Voodoo Doll [Rogue]
-							},
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Idol
+									cost = {{ "i", 231512, 1 }},	-- Primal Hakkari Idol
+								}),
+								objective(2, {	-- 0/1 Punctured Voodoo Doll [Rogue]
+									cost = {{ "i", 19814, 1 }},	-- Punctured Voodoo Doll [Rogue]
+								}),
 								i(231368),	-- Death's Embrace
 								i(231370),	-- Death's Advance
 							},
@@ -1944,12 +1950,14 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					cl(SHAMAN, bubbleDown({ classes = { SHAMAN }, lvl = 58 }, {
 						q(85603, {	-- Vodouisant's Vigilant Embrace [Shaman]
 							qg = 15042,	-- Zanza the Restless
-							cost = {
-								{ "i", 231512, 1 },	-- Primal Hakkari Idol
-								{ "i", 19817, 1 },	-- Punctured Voodoo Doll [Shaman]
-							},
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Idol
+									cost = {{ "i", 231512, 1 }},	-- Primal Hakkari Idol
+								}),
+								objective(2, {	-- 0/1 Punctured Voodoo Doll [Shaman]
+									cost = {{ "i", 19817, 1 }},	-- Punctured Voodoo Doll [Shaman]
+								}),
 								i(231371),	-- Vodouisant's Embrace
 								i(231372),	-- Vodouisant's Shroud
 								i(231373),	-- Vodouisant's Charm
@@ -2020,12 +2028,14 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					cl(WARLOCK, bubbleDown({ classes = { WARLOCK }, lvl = 58 }, {
 						q(85599, {	-- Hoodoo Hex [Warlock]
 							qg = 15042,	-- Zanza the Restless
-							cost = {
-								{ "i", 231512, 1 },	-- Primal Hakkari Idol
-								{ "i", 231520, 1 },	-- Punctured Voodoo Doll [Warlock]
-							},
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Idol
+									cost = {{ "i", 231512, 1 }},	-- Primal Hakkari Idol
+								}),
+								objective(2, {	-- 0/1 Punctured Voodoo Doll [Warlock]
+									cost = {{ "i", 231520, 1 }},	-- Punctured Voodoo Doll [Warlock]
+								}),
 								i(231376),	-- Hoodoo Hex
 								i(231377),	-- Hoodoo Curse
 							},
@@ -2094,12 +2104,14 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					cl(WARRIOR, bubbleDown({ classes = { WARRIOR }, lvl = 58 }, {
 						q(85595, {	-- Presence of Might [Warrior]
 							qg = 15042,	-- Zanza the Restless
-							cost = {
-								{ "i", 231512, 1 },	-- Primal Hakkari Idol
-								{ "i", 19813, 1 },	-- Punctured Voodoo Doll [Warrior]
-							},
 							repeatable = true,
 							groups = {
+								objective(1, {	-- 0/1 Primal Hakkari Idol
+									cost = {{ "i", 231512, 1 }},	-- Primal Hakkari Idol
+								}),
+								objective(2, {	-- 0/1 Punctured Voodoo Doll [Warrior]
+									cost = {{ "i", 19813, 1 }},	-- Punctured Voodoo Doll [Warrior]
+								}),
 								i(231379),	-- Presence of Might
 								i(231381),	-- Presence of Valor
 							},

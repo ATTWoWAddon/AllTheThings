@@ -643,17 +643,13 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				coords = {
 					{ 46.8, 52.4, DUN_MOROGH },
 				},
-				cost = {
-					{ "i", 2894, 1 },	-- Rhapsody Malt
-					{ "i", 2886, 6 },	-- Crag Boar Rib
-				},
 				requireSkill = COOKING,
 				races = ALLIANCE_ONLY,
 				lvl = 5,
 				sym = {{ "select", "itemID", 2888 }},	-- Beer Basted Boar Ribs
 				groups = {
 					objective(1, {	-- 0/6 Crag Boar Rib
-						provider = { "i", 2886 },	-- Tender Boar Ribs
+						cost = {{ "i", 2886, 6 }},	-- 6x Crag Boar Rib
 						crs = {
 							1125,	-- Crag Boar
 							1126,	-- Large Crag Boar
@@ -663,8 +659,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						},
 					}),
 					objective(2, {	-- 0/1 Rhapsody Malt
-						provider = { "i", 2894 },	-- Rhapsody Malt
-						cr = 1247,	-- Crag Boar
+						cost = {{ "i", 2894, 1 }},	-- Rhapsody Malt
+						cr = 1247,	-- Innkeeper Belm <Innkeeper>
 					}),
 					i(2889),	-- Recipe: Beer Basted Boar Ribs (RECIPE!)
 				},
@@ -983,12 +979,11 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			q(317, {	-- Stocking Jetsteam
 				qg = 1378,	-- Pilot Bellowfiz
 				coord = { 49.4, 48.4, DUN_MOROGH },
-				cost = { { "i", 769, 4 } },	-- Chunk of Boar Meat
 				races = ALLIANCE_ONLY,
 				lvl = 2,
 				groups = {
 					objective(1, {	-- 0/4 Chunk of Boar Meat
-						provider = { "i", 769 },	-- Chunk of Boar Meat
+						cost = {{ "i", 769, 4 }},	-- 4x Chunk of Boar Meat
 						crs = {
 							1125,	-- Crag Boar
 							1126,	-- Large Crag Boar

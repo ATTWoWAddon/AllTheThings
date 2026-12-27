@@ -1636,13 +1636,15 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				qg = 16926,	-- Vivica Starshot
 				coord = { 34.5, 70.8, ORGRIMMAR },
 				timeline = { ADDED_7_3_5 },
-				cost = { { "i", 4406, 1 } },	-- 1x Standard Scope
 				races = HORDE_ONLY,
 				lockCriteria = { 1, "toyID", 122674 },	-- S.E.L.F.I.E. Camera MkII
 				groups = {
 					objective(1, {	-- 0/1 Iron Box
 						provider = { "i", 155856 },	-- Iron Box
 						coord = { 63.9, 19.7, ORGRIMMAR },
+					}),
+					objective(2, {	-- 0/1 Standard Scope
+						cost = {{ "i", 4406, 1 }},	-- Standard Scope
 					}),
 					objective(3, {	-- 0/1 Russet Belt
 						provider = { "i", 3593 },	-- Russet Belt

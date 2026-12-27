@@ -46,21 +46,25 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				},
 				qg = 14437,	-- Gorzeeki Wildeyes
 				coord = { 12.4, 31.6, BURNING_STEPPES },
-				cost = {
-					{ "i", 12360, 3 },	-- Arcanite Bar
-				},
 				classes = { WARLOCK },
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/3 Arcanite Bar
+						cost = {{ "i", 12360, 3 }},	-- 3x Arcanite Bar
+					}),
+				},
 			}),
 			q(7626, {	-- Bell of Dethmoora
 				sourceQuest = 7564,	-- Wildeyes
 				qg = 14436,	-- Mor'zul Bloodbringer
 				coord = { 12.6, 31.6, BURNING_STEPPES },
-				cost = {
-					{ "i", 9264, 10 },	-- Elixir of Shadow Power
-				},
 				classes = { WARLOCK },
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/10 Elixir of Shadow Power
+						cost = {{ "i", 9264, 10 }},	-- 10x Elixir of Shadow Power
+					}),
+				},
 			}),
 			q(4726, {	-- Broodling Essence
 				qg = 10267,	-- Tinkee Steamboil
@@ -85,11 +89,13 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				sourceQuest = 7564,	-- Wildeyes
 				qg = 14436,	-- Mor'zul Bloodbringer
 				coord = { 12.6, 31.6, BURNING_STEPPES },
-				cost = {
-					{ "i", 15416, 35},	-- 35x Black Dragonscale
-				},
 				classes = { WARLOCK },
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/35 Black Dragonscale
+						cost = {{ "i", 15416, 35 }},	-- 35x Black Dragonscale
+					}),
+				},
 			}),
 			q(3823, {	-- Extinguish the Firegut
 				qg = 9177,	-- Oralius

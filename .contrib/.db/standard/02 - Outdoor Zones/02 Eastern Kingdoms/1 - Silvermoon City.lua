@@ -498,10 +498,6 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 25223,	-- Lord Solanar Bloodwrath
 					coord = { 92.0, 38.8, SILVERMOON_CITY },
 					timeline = { REMOVED_4_0_3 },
-					cost = {
-						{ "i", 12800, 1 },	-- Azerothian Diamond
-						{ "i", 18335, 1 },	-- Pristine Black Diamond
-					},
 					classes = { PALADIN },
 					races = { BLOODELF },
 					lvl = lvlsquish(60, 60, 1),
@@ -517,6 +513,12 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 							coord = { 80.4, 51.0, SILVERMOON_CITY },
 							cost = 1500000,	-- 150g
 							cr = 16683,	-- Darlia <Poison Supplies>
+						}),
+						objective(3, {	-- 0/1 Azerothian Diamond
+							cost = {{ "i", 12800, 1 }},	-- Azerothian Diamond
+						}),
+						objective(4, {	-- 0/1 Pristine Black Diamond
+							cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
 						}),
 					},
 				}),

@@ -1323,9 +1323,6 @@ root(ROOTS.Instances, {
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 								coord = { 71.6, 48.6, MAP.EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 14344, 3 },	-- Large Brilliant Shard
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
@@ -1337,6 +1334,9 @@ root(ROOTS.Instances, {
 									}),
 									objective(3, {	-- 0/3 Mooncloth
 										cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+									}),
+									objective(4, {	-- 0/3 Nexus Crystal
+										cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
 									}),
 									i(22506),	-- Plagueheart Circlet
 								},
@@ -2035,7 +2035,6 @@ root(ROOTS.Instances, {
 							coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
 							minReputation = { FACTION_ARGENT_DAWN, HONORED },
 							cost = {
-								{ "i", 14344, 2 },	-- Large Brilliant Shard
 								{ "g", 600000 },	-- 60g
 							},
 							lvl = 60,

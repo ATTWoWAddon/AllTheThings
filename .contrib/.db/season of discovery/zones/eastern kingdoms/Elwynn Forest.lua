@@ -826,9 +826,13 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				sourceQuest = 85,	-- Lost Necklace
 				qg = 247,	-- Billy Maclure
 				coord = { 43.1, 85.7, ELWYNN_FOREST },
-				cost = { { "i", 769, 4 } },	-- Chunk of Boar Meat
 				races = ALLIANCE_ONLY,
 				lvl = 5,
+				groups = {
+					objective(1, {	-- 0/4 Chunk of Boar Meat
+						cost = {{ "i", 769, 4 }},	-- 4x Chunk of Boar Meat
+					}),
+				},
 			}),
 			q(88, {	-- Princess Must Die!
 				qg = 244,	-- Ma Stonefield

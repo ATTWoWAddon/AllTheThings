@@ -102,14 +102,22 @@ q(29482,{coords={14530556008580,14540556004580,14550666005500,14560468003360,145
 r(28672,{requireSkill=28672})}})}})}}),
 x(2,{awp=20003,requireSkill=171,g={
 q(10906,{altQuests={10905,10907},awp=20005,coords={19440522003640,19440538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10902},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
-q(10902,{altQuests={10897,10899},awp=20005,coords=19550458002040,cost={{"i",22831,5},{"i",28104,5},{"i",22834,5},{"i",31753,10}},description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,lvl=68,maps={273},qg=19052,requireSkill=171,rwp=40300,sourceQuest=10906,u=2,g={
+q(10902,{altQuests={10897,10899},awp=20005,coords=19550458002040,description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,lvl=68,maps={273},qg=19052,requireSkill=171,rwp=40300,sourceQuest=10906,u=2,g={
+qo(1,{cost={{"i",31753,10}},requireSkill=171,u=2}),
+qo(2,{cost={{"i",22834,5}},requireSkill=171,u=2}),
+qo(3,{cost={{"i",28104,5}},requireSkill=171,u=2}),
+qo(4,{cost={{"i",22831,5}},requireSkill=171,u=2}),
 r(28677,{requireSkill=28677,u=2})}}),
 q(10905,{altQuests={10906,10907},awp=20005,coords={19440522003640,19440538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10897},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
-q(10897,{altQuests={10899,10902},awp=20005,coords=19460441003660,cost={{"i",22836,5},{"i",22832,5},{"i",22829,5}},description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,lvl=68,maps={266},qg=17909,requireSkill=171,rwp=40300,sourceQuest=10905,u=2,g={
+q(10897,{altQuests={10899,10902},awp=20005,coords=19460441003660,description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,lvl=68,maps={266},qg=17909,requireSkill=171,rwp=40300,sourceQuest=10905,u=2,g={
 qo(1,{cr=17975,providers={{"i",31744}},requireSkill=171,u=2}),
+qo(2,{cost={{"i",22829,5}},requireSkill=171,u=2}),
+qo(3,{cost={{"i",22832,5}},requireSkill=171,u=2}),
+qo(4,{cost={{"i",22836,5}},requireSkill=171,u=2}),
 r(28675,{requireSkill=28675,u=2})}}),
 q(10907,{altQuests={10905,10906},awp=20005,coords={19440522003640,19440538006580},isBreadcrumb=1,learnedAt=325,lvl=68,nextQuests={10899},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
-q(10899,{altQuests={10897,10902},awp=20005,coords=19530441003660,cost={{"i",23571,4}},description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,lvl=68,qg=22427,requireSkill=171,rwp=40300,sourceQuest=10907,u=2,g={
+q(10899,{altQuests={10897,10902},awp=20005,coords=19530441003660,description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,lvl=68,qg=22427,requireSkill=171,rwp=40300,sourceQuest=10907,u=2,g={
+qo(1,{cost={{"i",23571,4}},requireSkill=171,u=2}),
 r(28672,{requireSkill=28672,u=2})}})}}),
 x(3,{awp=30003,requireSkill=171,g={
 q(14151,{awp=30200,coords=1250424003200,phase=32,qg=28703,repeatable=1,requireSkill=171,g={
@@ -355,8 +363,14 @@ prof(333),
 prof(202,{awp=10100,g={
 x(1,{requireSkill=202,g={
 h(-45,{awp=40300,requireSkill=202,g={
-q(29477,{altQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29475},coords={14530628003200,14540568005640,14550688004520,14560368005960},cost={{"i",4407,1},{"i",4392,2},{"i",10559,6}},learnedAt=200,qgs={5174,5518,11017,52651},repeatable=1,requireSkill=202}),
-q(29475,{altQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29477},coords={14530628003200,14540568005640,14550688004520,14560368005960},cost={{"i",4384,5},{"i",10507,20},{"i",4394,20}},learnedAt=200,qgs={5174,5518,11017,52651},repeatable=1,requireSkill=202})}}),
+q(29477,{altQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29475},coords={14530628003200,14540568005640,14550688004520,14560368005960},learnedAt=200,qgs={5174,5518,11017,52651},repeatable=1,requireSkill=202,g={
+qo(1,{cost={{"i",10559,6}},requireSkill=202}),
+qo(2,{cost={{"i",4407,1}},requireSkill=202}),
+qo(3,{cost={{"i",4392,2}},requireSkill=202})}}),
+q(29475,{altQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29477},coords={14530628003200,14540568005640,14550688004520,14560368005960},learnedAt=200,qgs={5174,5518,11017,52651},repeatable=1,requireSkill=202,g={
+qo(1,{cost={{"i",4394,20}},requireSkill=202}),
+qo(2,{cost={{"i",10507,20}},requireSkill=202}),
+qo(3,{cost={{"i",4384,5}},requireSkill=202})}})}}),
 h(-47,{requireSkill=202,g={
 i(11423,{b=1,description="If you destroy your Gnome Engineer Membership Card, you can renew your membership for 2 Gold and will receive this gift in the mail in about a day.",providers={{"i",10790}},q=1,requireSkill=202,rwp=40003,u=2,g={
 r(12607,{itemID=10603,learnedAt=220,q=2,requireSkill=202,u=2}),

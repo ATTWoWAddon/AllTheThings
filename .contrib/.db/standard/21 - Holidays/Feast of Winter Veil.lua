@@ -2067,18 +2067,26 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 		q(29382, {	-- Thanks, But No Thanks (Alliance)
 			description = "Exchanges the Gaudy Winter Veil Sweater for gold at a Smokywood Pastures merchant.",
 			qs = 70928,	-- Gift Receipt (QS!)
-			cost = { { "i", 70923, 1 } },	-- Gaudy Winter Veil Sweater
 			timeline = { ADDED_4_2_0, REMOVED_4_2_0 },
 			races = ALLIANCE_ONLY,
-			groups = { i(70931) },	-- Scrooge's Payoff
+			groups = {
+				objective(1, {	-- 0/1 Gaudy Winter Veil Sweater
+					cost = {{ "i", 70923, 1 }},	-- Gaudy Winter Veil Sweater
+				}),
+				i(70931),	-- Scrooge's Payoff
+			},
 		}),
 		q(29383, {	-- Thanks, But No Thanks (Horde)
 			description = "Exchanges the Gaudy Winter Veil Sweater for gold at a Smokywood Pastures merchant.",
 			qs = 70932,	-- Gift Receipt (QS!)
-			cost = { { "i", 70923, 1 } },	-- Gaudy Winter Veil Sweater
 			timeline = { ADDED_4_2_0, REMOVED_4_2_0 },
 			races = HORDE_ONLY,
-			groups = { i(70931) },	-- Scrooge's Payoff
+			groups = {
+				objective(1, {	-- 0/1 Gaudy Winter Veil Sweater
+					cost = {{ "i", 70923, 1 }},	-- Gaudy Winter Veil Sweater
+				}),
+				i(70931),	-- Scrooge's Payoff
+			},
 		}),
 		q(7063, {	-- The Feast of Winter Veil (Alliance)
 			sourceQuest = 7062,	-- The Reason for the Season (Alliance)

@@ -284,21 +284,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						n(QUESTS, {
 							q(74696, {	-- Gurubashi, Vilebranch, and Witherbark Coins
 								qg = 143138,	-- Rin'wosho the Trader
-								cost = {
-									{ "i", GURUBASHI_COIN, 1 },
-									{ "i", VILEBRANCH_COIN, 1 },
-									{ "i", WITHERBARK_COIN, 1 },
-								},
 								repeatable = true,
 								groups = {
 									objective(1, {	-- 0/1 Gurubashi Coin
-										provider = { "i", 19701 },	-- Gurubashi Coin
+										cost = {{ "i", GURUBASHI_COIN, 1 }},	-- Gurubashi Coin
 									}),
 									objective(2, {	-- 0/1 Vilebranch Coin
-										provider = { "i", 19702 },	-- Vilebranch Coin
+										cost = {{ "i", VILEBRANCH_COIN, 1 }},	-- Vilebranch Coin
 									}),
 									objective(3, {	-- 0/1 Witherbark Coin
-										provider = { "i", 19703 },	-- Witherbark Coin
+										cost = {{ "i", WITHERBARK_COIN, 1 }},	-- Witherbark Coin
 										crs = {
 											52089,	-- Gurubashi Worker
 											52323,	-- Chosen of Hethiss
@@ -318,21 +313,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							}),
 							q(74697, {	-- Sandfury, Skullsplitter, and Bloodscalp Coins
 								qg = 143138,	-- Rin'wosho the Trader
-								cost = {
-									{ "i", BLOODSCALP_COIN, 1 },
-									{ "i", SANDFURY_COIN, 1 },
-									{ "i", SKULLSPLITTER_COIN, 1 },
-								},
 								repeatable = true,
 								groups = {
 									objective(1, {	-- 0/1 Sandfury Coin
-										provider = { "i", 19704 },	-- Sandfury Coin
+										cost = {{ "i", SANDFURY_COIN, 1 }},	-- Sandfury Coin
 									}),
 									objective(2, {	-- 0/1 Skullsplitter Coin
-										provider = { "i", 19705 },	-- Skullsplitter Coin
+										cost = {{ "i", SKULLSPLITTER_COIN, 1 }},	-- Skullsplitter Coin
 									}),
 									objective(3, {	-- 0/1 Bloodscalp Coin
-										provider = { "i", 19706 },	-- Bloodscalp Coin
+										cost = {{ "i", BLOODSCALP_COIN, 1 }},	-- Bloodscalp Coin
 										crs = {
 											52089,	-- Gurubashi Worker
 											52323,	-- Chosen of Hethiss
@@ -347,21 +337,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							}),
 							q(74695, {	-- Zulian, Razzashi, and Hakkari Coins
 								qg = 143138,	-- Rin'wosho the Trader
-								cost = {
-									{ "i", HAKKARI_COIN, 1 },
-									{ "i", RAZZASHI_COIN, 1 },
-									{ "i", ZULIAN_COIN, 1 },
-								},
 								repeatable = true,
 								groups = {
 									objective(1, {	-- 0/1 Zulian Coin
-										provider = { "i", 19698 },	-- Zulian Coin
+										cost = {{ "i", ZULIAN_COIN, 1 }},	-- Zulian Coin
 									}),
 									objective(2, {	-- 0/1 Razzashi Coin
-										provider = { "i", 19699 },	-- Razzashi Coin
+										cost = {{ "i", RAZZASHI_COIN, 1 }},	-- Razzashi Coin
 									}),
 									objective(3, {	-- 0/1 Hakkari Coin
-										provider = { "i", 19700 },	-- Hakkari Coin
+										cost = {{ "i", HAKKARI_COIN, 1 }},	-- Hakkari Coin
 										crs = {
 											52089,	-- Gurubashi Worker
 											52323,	-- Chosen of Hethiss

@@ -827,15 +827,19 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 						sourceQuest = 1791,	-- The Windwatcher
 						qg = 6176,	-- Bath'rah the Windwatcher
 						coord = { 80.4, 66.8, ALTERAC_MOUNTAINS },
-						cost = {
-							{ "i", 4479, 8 },	-- Burning Charm
-							{ "i", 4481, 8 },	-- Cresting Charm
-							{ "i", 4480, 8 },	-- Thundering Charm
-						},
 						classes = { WARRIOR },
 						repeatable = true,
 						lvl = 30,
 						groups = {
+							objective(1, {	-- 0/8 Thundering Charm
+								cost = {{ "i", 4480, 8 }},	-- 8x Thundering Charm
+							}),
+							objective(2, {	-- 0/8 Burning Charm
+								cost = {{ "i", 4479, 8 }},	-- 8x Burning Charm
+							}),
+							objective(3, {	-- 0/8 Cresting Charm
+								cost = {{ "i", 4481, 8 }},	-- 8x Cresting Charm
+							}),
 							objective(3, {	-- 0/1 Essence of the Exile
 								questID = 1712,	-- Cyclonian
 								provider = { "i", 6851 },	-- Essence of the Exile

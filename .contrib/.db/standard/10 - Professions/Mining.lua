@@ -4874,8 +4874,12 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 			q(70028, {	-- Artisan's Supply: Salt Deposits
 				provider = { "n", 187261 },	-- Grun Ashbeard
 				coord = { 76.3, 34.6, THE_WAKING_SHORES },
-				cost = {{ "i", 197754, 5 }},	-- 5x Salt Deposit
 				_drop = { "g" },
+				groups = {
+					objective(1, {	-- 0/5 Salt Deposit
+						cost = {{ "i", 197754, 5 }},	-- 5x Salt Deposit
+					}),
+				},
 			}),
 			q(70258, {	-- Hidden Profession Master Mining
 				name = "Hidden Profession Master: Mining",
@@ -4886,9 +4890,11 @@ root(ROOTS.Professions, prof(MINING, bubbleDownSelf({ requireSkill = MINING }, {
 				sourceQuests = { 69979 },	-- A Worthy Hunt
 				provider = { "n", 193110 },	-- Khadin
 				coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
-				cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
 				isRepeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dragon Shard of Knowledge
+						cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
+					}),
 					i(190456),	-- Artisan's Mettle
 				},
 			}),

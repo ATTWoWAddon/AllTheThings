@@ -729,8 +729,12 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 			q(70034, {	-- Artisan's Supply: Salamanther Scales
 				provider = { "n", 192558 },	-- Toninaar
 				coord = { 76.6, 34.8, THE_WAKING_SHORES },
-				cost = { { "i", 193252, 3 }, },	-- 3x Salamanther Scales
 				_drop = { "g" },
+				groups = {
+					objective(1, {	-- 0/3 Salamanther Scales
+						cost = {{ "i", 193252, 3 }},	-- 3x Salamanther Scales
+					}),
+				},
 			}),
 			q(70259, {	-- Hidden Profession Master Skinning
 				name = "Hidden Profession Master: Skinning",
@@ -741,9 +745,11 @@ root(ROOTS.Professions, prof(SKINNING, bubbleDownSelf({ requireSkill = SKINNING 
 				sourceQuests = { 69979 },	-- A Worthy Hunt
 				provider = { "n", 193110 },	-- Khadin
 				coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
-				cost = { { "i", 191784, 1 }, },	-- Dragon Shard of Knowledge
 				isRepeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dragon Shard of Knowledge
+						cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
+					}),
 					i(190456),	-- Artisan's Mettle
 				},
 			}),

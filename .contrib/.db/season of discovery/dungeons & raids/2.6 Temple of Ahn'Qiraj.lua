@@ -1827,12 +1827,14 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 				n(QUESTS, {
 					q(86672, {	-- Imperial Qiraji Armaments
 						qg = 15380,	-- Arygos
-						cost = {
-							{ "i", 235046, 1 },	-- Imperial Qiraji Armaments
-							{ "i", 18562, 3 },	-- Elementium Ore
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Imperial Qiraji Armaments
+								cost = {{ "i", 235046, 1 }},	-- Imperial Qiraji Armaments
+							}),
+							objective(2, {	-- 0/3 Elementium Ore
+								cost = {{ "i", 18562, 3 }},	-- 3x Elementium Ore
+							}),
 							i(234804),	-- Blessed Qiraji War Axe
 							i(234805),	-- Blessed Qiraji Musket
 							i(234806),	-- Blessed Qiraji Pugio
@@ -1841,12 +1843,14 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					}),
 					q(86671, {	-- Imperial Qiraji Regalia
 						qg = 15378,	-- Merithra of the Dream
-						cost = {
-							{ "i", 235045, 1 },	-- Imperial Qiraji Regalia
-							{ "i", 18562, 3 },	-- Elementium Ore
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Imperial Qiraji Regalia
+								cost = {{ "i", 235045, 1 }},	-- Imperial Qiraji Regalia
+							}),
+							objective(2, {	-- 0/3 Elementium Ore
+								cost = {{ "i", 18562, 3 }},	-- 3x Elementium Ore
+							}),
 							i(234808),	-- Blessed Qiraji Acolyte Staff
 							i(234809),	-- Blessed Qiraji Augur Staff
 							i(234810),	-- Blessed Qiraji War Hammer

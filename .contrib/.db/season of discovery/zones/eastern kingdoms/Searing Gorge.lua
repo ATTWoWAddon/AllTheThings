@@ -381,11 +381,13 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				maxReputation = {
 					FACTION_THORIUM_BROTHERHOOD, HONORED,
 				},
-				cost = {
-					{ "i", 18945, 4 },	-- Dark Iron Residue
-				},
 				repeatable = true,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/4 Dark Iron Residue
+						cost = {{ "i", 18945, 4 }},	-- 4x Dark Iron Residue
+					}),
+				},
 			}),
 			q(7727, {	-- Incendosaurs? Whateverosaur is More Like It
 				qg = 14627,	-- Hansel Heavyhands

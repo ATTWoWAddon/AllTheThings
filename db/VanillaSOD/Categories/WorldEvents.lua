@@ -561,7 +561,8 @@ s(165148,22999,{b=1,f=9,q=1})}}),
 q(9247,{coords=14230811006050,cr=16281,description="You should receive this in the mail at level 60.",isYearly=1,lvl=60,qs=22723,g={
 i(23123,{b=1,lvl=50,q=2}),
 i(23122,{b=1,lvl=50,q=2})}}),
-q(88744,{coords=14230811006060,cost={{"i",22484,10}},isYearly=1,lvl=50,qg=16361,g={
+q(88744,{coords=14230811006060,isYearly=1,lvl=50,qg=16361,g={
+qo(1,{cost={{"i",22484,10}}}),
 i(238234,{b=1,lvl=50,q=2}),
 i(238241,{b=1,lvl=50,q=2}),
 i(237810,{b=1,lvl=50,q=2})}})}),

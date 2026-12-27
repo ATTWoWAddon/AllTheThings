@@ -234,15 +234,19 @@ maproot(KALIMDOR, TANARIS, {
 				coords = {
 					{ 52.6, 28.1, TANARIS },
 				},
-				cost = {
-					{ "i", 12207, 12 },	-- Giant Egg
-					{ "i", 7974, 10 },	-- Zesty Clam Meat
-					{ "i", 8932, 20 },	-- Alterac Swiss
-				},
 				requireSkill = COOKING,
 				learnedAt = 225,
 				lvl = 35,
 				groups = {
+					objective(1, {	-- 0/12 Giant Egg
+						cost = {{ "i", 12207, 12 }},	-- 12x Giant Egg
+					}),
+					objective(2, {	-- 0/10 Zesty Clam Meat
+						cost = {{ "i", 7974, 10 }},	-- 10x Zesty Clam Meat
+					}),
+					objective(3, {	-- 0/20 Alterac Swiss
+						cost = {{ "i", 8932, 20 }},	-- 20x Alterac Swiss
+					}),
 					i(16971),	-- Clamlette Surprise
 					recipe(18260, {	-- Cooking (Artisan)
 						rank = 4,
@@ -254,7 +258,6 @@ maproot(KALIMDOR, TANARIS, {
 				qs = 9254,	-- Cuergo's Treasure Map (QS!)
 				coord = { 55.4, 92.2, TANARIS },
 				cost = {
-					{ "i", 9275, 1 },	-- Cuergo's Key
 					{ "i", 9251, 1 },	-- Upper Map Fragment
 					{ "i", 9253, 1 },	-- Middle Map Fragment
 					{ "i", 9252, 1 },	-- Lower Map Fragment
@@ -263,7 +266,7 @@ maproot(KALIMDOR, TANARIS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/1 Cuergo's Key
-						provider = { "i", 9275 },	-- Cuergo's Key
+						cost = {{ "i", 9275, 1 }},	-- Cuergo's Key
 						crs = {
 							7899,	-- Treasure Hunting Pirate
 							7901,	-- Treasure Hunting Swashbuckler
@@ -377,11 +380,13 @@ maproot(KALIMDOR, TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
-				cost = { { "i", 12359, 20 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Thorium Bar
+						cost = {{ "i", 12359, 20 }},	-- 20x Thorium Bar
+					}),
 					i(12688, {	-- Plans: Imperial Plate Belt (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),
@@ -391,11 +396,13 @@ maproot(KALIMDOR, TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
-				cost = { { "i", 12359, 40 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/40 Thorium Bar
+						cost = {{ "i", 12359, 40 }},	-- 40x Thorium Bar
+					}),
 					i(12700, {	-- Plans: Imperial Plate Boots (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),
@@ -405,11 +412,13 @@ maproot(KALIMDOR, TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
-				cost = { { "i", 12359, 20 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Thorium Bar
+						cost = {{ "i", 12359, 20 }},	-- 20x Thorium Bar
+					}),
 					i(12690, {	-- Plans: Imperial Plate Bracer (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),
@@ -419,11 +428,13 @@ maproot(KALIMDOR, TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
-				cost = { { "i", 12359, 60 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/60 Thorium Bar
+						cost = {{ "i", 12359, 60 }},	-- 60x Thorium Bar
+					}),
 					i(12705, {	-- Plans: Imperial Plate Chest (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),
@@ -433,11 +444,13 @@ maproot(KALIMDOR, TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
-				cost = { { "i", 12359, 50 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/50 Thorium Bar
+						cost = {{ "i", 12359, 50 }},	-- 50x Thorium Bar
+					}),
 					i(12701, {	-- Plans: Imperial Plate Helm (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),
@@ -447,11 +460,13 @@ maproot(KALIMDOR, TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
-				cost = { { "i", 12359, 60 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/60 Thorium Bar
+						cost = {{ "i", 12359, 60 }},	-- 60x Thorium Bar
+					}),
 					i(12715, {	-- Plans: Imperial Plate Leggings (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),
@@ -461,11 +476,13 @@ maproot(KALIMDOR, TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
-				cost = { { "i", 12359, 20 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Thorium Bar
+						cost = {{ "i", 12359, 20 }},	-- 20x Thorium Bar
+					}),
 					i(12687, {	-- Plans: Imperial Plate Shoulders (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),

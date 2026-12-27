@@ -101,14 +101,20 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 					{ 36.8, 59.6, THUNDER_BLUFF },	-- Engineer Palehoof
 				},
 				timeline = { ADDED_4_3_0 },
-				cost = {
-					{ "i", 10559, 6 },	-- Mithril Tube
-					{ "i", 4392, 2 },	-- Advanced Target Dummy
-					{ "i", 4407, 1 },	-- Accurate Scope
-				},
 				requireSkill = ENGINEERING,
 				learnedAt = 200,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/6 Mithril Tube
+						cost = {{ "i", 10559, 6 }},	-- 6x Mithril Tube
+					}),
+					objective(2, {	-- 0/1 Accurate Scope
+						cost = {{ "i", 4407, 1 }},	-- Accurate Scope
+					}),
+					objective(3, {	-- 0/2 Advanced Target Dummy
+						cost = {{ "i", 4392, 2 }},	-- 2x Advanced Target Dummy
+					}),
+				},
 			}),
 			q(29475, {	-- Goblin Engineering
 				altQuests = {
@@ -137,14 +143,20 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 					{ 36.8, 59.6, THUNDER_BLUFF },	-- Engineer Palehoof
 				},
 				timeline = { ADDED_4_3_0 },
-				cost = {
-					{ "i", 4394, 20 },	-- Big Iron Bomb
-					{ "i", 10507, 20 },	-- Solid Dynamite
-					{ "i", 4384, 5 },	-- Explosive Sheep
-				},
 				requireSkill = ENGINEERING,
 				learnedAt = 200,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/20 Big Iron Bomb
+						cost = {{ "i", 4394, 20 }},	-- 20x Big Iron Bomb
+					}),
+					objective(2, {	-- 0/20 Solid Dynamite
+						cost = {{ "i", 10507, 20 }},	-- 20x Solid Dynamite
+					}),
+					objective(3, {	-- 0/5 Explosive Sheep
+						cost = {{ "i", 4384, 5 }},	-- 5x Explosive Sheep
+					}),
+				},
 			}),
 		})),
 		n(REWARDS, {
@@ -401,8 +413,10 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 				provider = { "n", 93520 },	-- Didi the Wrench
 				coord = { 38.6, 25.0, LEGION_DALARAN },
 				maps = { 732 },	-- Assault on Violet Hold (Legion)
-				cost = {{ "i", 132515, 2 }},	-- 2x Failure Detection Pylon
 				groups = {
+					objective(1, {	-- 0/2 Failure Detection Pylon
+						cost = {{ "i", 132515, 2 }},	-- 2x Failure Detection Pylon
+					}),
 					r(198985),	-- Reaves Module: Failure Detection Mode (RECIPE!)
 				},
 			}),
@@ -780,8 +794,12 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 			q(70030, {	-- Artisan's Supply: Quality-Assured Optics
 				provider = { "n", 192165 },	-- Winnie Fingerspring <Engineering Trainer>
 				coord = { 43.0, 66.5, THE_WAKING_SHORES },
-				cost = {{ "i", 198328, 1 }},	-- 2x Quality-Assured Optics
 				_drop = { "g" },
+				groups = {
+					objective(1, {	-- 0/1 Quality-Assured Optics
+						cost = {{ "i", 198328, 1 }},	-- Quality-Assured Optics
+					}),
+				},
 			}),
 			q(70252, {	-- Hidden Profession Master Engineering
 				name = "Hidden Profession Master: Engineering",
@@ -792,9 +810,11 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 				sourceQuests = { 69979 },	-- A Worthy Hunt
 				provider = { "n", 193110 },	-- Khadin
 				coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
-				cost = {{ "i", 191784, 1 }},	-- 1x Dragon Shard of Knowledge
 				isRepeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dragon Shard of Knowledge
+						cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
+					}),
 					i(190456),	-- Artisan's Mettle
 				},
 			}),

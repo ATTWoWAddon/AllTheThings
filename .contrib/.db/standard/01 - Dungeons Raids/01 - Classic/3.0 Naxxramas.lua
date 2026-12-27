@@ -490,9 +490,6 @@ applyclassicphase(PHASE_SIX,
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 								coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
@@ -505,8 +502,8 @@ applyclassicphase(PHASE_SIX,
 									objective(3, {	-- 0/4 Arcanite Bar
 										cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
 									}),
-									objective(4, {	-- 0/2 Large Brilliant Shard
-										provider = { "i", 14344 },	-- Large Brilliant Shard
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
 									}),
 									i(22427),	-- Redemption Legguards
 								},
@@ -913,9 +910,6 @@ applyclassicphase(PHASE_SIX,
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 								coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 20725, 3 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
@@ -928,8 +922,8 @@ applyclassicphase(PHASE_SIX,
 									objective(3, {	-- 0/3 Mooncloth
 										cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
 									}),
-									objective(4, {	-- 0/3 Large Brilliant Shard
-										provider = { "i", 14344 },	-- Large Brilliant Shard
+									objective(4, {	-- 0/3 Nexus Crystal
+										cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
 									}),
 									i(22514),	-- Circlet of Faith
 								},
@@ -1455,8 +1449,8 @@ applyclassicphase(PHASE_SIX,
 									objective(3, {	-- 0/3 Mooncloth
 										cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
 									}),
-									objective(4, {	-- 0/3 Large Brilliant Shard
-										cost = {{ "i", 14344, 3 }},	-- 3x Large Brilliant Shard
+									objective(4, {	-- 0/3 Nexus Crystal
+										cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
 									}),
 									i(22506),	-- Plagueheart Circlet
 								},
@@ -1487,9 +1481,6 @@ applyclassicphase(PHASE_SIX,
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 								coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
@@ -1502,8 +1493,8 @@ applyclassicphase(PHASE_SIX,
 									objective(3, {	-- 0/4 Mooncloth
 										cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
 									}),
-									objective(4, {	-- 0/2 Large Brilliant Shard
-										provider = { "i", 14344 },	-- Large Brilliant Shard
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
 									}),
 									i(22504),	-- Plagueheart Robe
 								},
@@ -1512,9 +1503,6 @@ applyclassicphase(PHASE_SIX,
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 								coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 20725, 1 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
@@ -1527,8 +1515,8 @@ applyclassicphase(PHASE_SIX,
 									objective(3, {	-- 0/1 Arcane Crystal
 										cost = {{ "i", 12363, 1 }},	-- Arcane Crystal
 									}),
-									objective(4, {	-- 0/1 Large Brilliant Shard
-										provider = { "i", 14344 },	-- Large Brilliant Shard
+									objective(4, {	-- 0/1 Nexus Crystal
+										cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
 									}),
 									i(22511),	-- Plagueheart Bindings
 								},
@@ -1578,9 +1566,6 @@ applyclassicphase(PHASE_SIX,
 								sourceQuest = 9033,	-- Echoes of War
 								qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 								coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },
-								cost = {
-									{ "i", 20725, 2 },	-- Nexus Crystal
-								},
 								repeatable = true,
 								lvl = 60,
 								groups = {
@@ -1593,8 +1578,8 @@ applyclassicphase(PHASE_SIX,
 									objective(3, {	-- 0/4 Mooncloth
 										cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
 									}),
-									objective(4, {	-- 0/2 Large Brilliant Shard
-										provider = { "i", 14344 },	-- Large Brilliant Shard
+									objective(4, {	-- 0/2 Nexus Crystal
+										cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
 									}),
 									i(22505),	-- Plagueheart Leggings
 								},
@@ -2229,7 +2214,6 @@ applyclassicphase(PHASE_SIX,
 							coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
 							minReputation = { FACTION_ARGENT_DAWN, HONORED },
 							cost = {
-								{ "i", 20725, 2 },	-- Nexus Crystal
 								{ "g", 600000 },	-- 60g
 							},
 							lvl = 60,
@@ -2237,8 +2221,8 @@ applyclassicphase(PHASE_SIX,
 								objective(1, {	-- 0/5 Arcane Crystal
 									cost = {{ "i", 12363, 5 }},	-- 5x Arcane Crystal
 								}),
-								objective(2, {	-- 0/2 Large Brilliant Shard
-									cost = {{ "i", 14344, 2 }},	-- 2x Large Brilliant Shard
+								objective(2, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
 								}),
 								objective(3, {	-- 0/1 Righteous Orb
 									cost = {{ "i", 12811, 1 }},	-- Righteous Orb
@@ -2255,7 +2239,6 @@ applyclassicphase(PHASE_SIX,
 							coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
 							minReputation = { FACTION_ARGENT_DAWN, REVERED },
 							cost = {
-								{ "i", 20725, 1 },	-- Nexus Crystal
 								{ "g", 300000 },	-- 30g
 							},
 							lvl = 60,
@@ -2263,8 +2246,8 @@ applyclassicphase(PHASE_SIX,
 								objective(1, {	-- 0/2 Arcane Crystal
 									cost = {{ "i", 12363, 2 }},	-- 2x Arcane Crystal
 								}),
-								objective(2, {	-- 0/1 Large Brilliant Shard
-									provider = { "i", 14344 },	-- Large Brilliant Shard
+								objective(2, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
 								}),
 							},
 						}),

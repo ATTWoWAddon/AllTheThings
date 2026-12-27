@@ -1691,9 +1691,11 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 					q(26598, {	-- The Heart of Mokk
 						qg = 1449,	-- Witch Doctor Unbagwa
 						coord = { 54.1, 46.5, THE_CAPE_OF_STRANGLETHORN },
-						cost = { { "i", 2799, 1 } },	-- Gorilla Fang
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Gorilla Fang
+								cost = {{ "i", 2799, 1 }},	-- Gorilla Fang
+							}),
 							objective(1, {	-- 0/1 Heart of Mokk
 								questID = 26597,	-- Stranglethorn Fever
 								provider = { "i", 2797 },	-- Heart of Mokk

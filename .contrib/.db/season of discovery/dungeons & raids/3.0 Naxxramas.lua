@@ -1341,15 +1341,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 						coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22367, 1 },	-- Desecrated Circlet
-							{ "i", 22376, 15 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 3 },	-- Mooncloth
-							{ "i", 14344, 3 },	-- Large Brilliant Shard
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Circlet
+								cost = {{ "i", 22367, 1 }},	-- Desecrated Circlet
+							}),
+							objective(2, {	-- 0/15 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 15 }},	-- 15x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/3 Mooncloth
+								cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+							}),
+							objective(4, {	-- 0/3 Nexus Crystal
+								cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+							}),
 							i(22506),	-- Plagueheart Circlet
 						},
 					}),
@@ -2036,13 +2042,20 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
 					minReputation = { FACTION_ARGENT_DAWN, HONORED },
 					cost = {
-						{ "i", 12363, 5 },	-- Arcane Crystal
-						{ "i", 14344, 2 },	-- Large Brilliant Shard
-						{ "i", 20725, 2 },	-- Nexus Crystal
-						{ "i", 12811, 1 },	-- Righteous Orb
 						{ "g", 600000 },	-- 60g
 					},
 					lvl = 60,
+					groups = {
+						objective(1, {	-- 0/5 Arcane Crystal
+							cost = {{ "i", 12363, 5 }},	-- 5x Arcane Crystal
+						}),
+						objective(2, {	-- 0/2 Nexus Crystal
+							cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+						}),
+						objective(3, {	-- 0/1 Righteous Orb
+							cost = {{ "i", 12811, 1 }},	-- Righteous Orb
+						}),
+					},
 				}),
 				q(9122, {	-- The Dread Citadel - Naxxramas [Revered]
 					altQuests = {
@@ -3127,15 +3140,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
 							cost = {
-								{ "i", 22353, 1 },	-- Desecrated Helmet
-								{ "i", 22373, 15 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 8 },	-- Cured Rugged Hide
-								{ "i", 20725, 1 },	-- Nexus Crystal
 								{ "g", 750000 },	-- 75g
 							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Helmet
+									cost = {{ "i", 22353, 1 }},	-- Desecrated Helmet
+								}),
+								objective(2, {	-- 0/15 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 15 }},	-- 15x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/8 Cured Rugged Hide
+									cost = {{ "i", 15407, 8 }},	-- 8x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236025),	-- Bonescythe Helmet
 								i(236037),	-- Bonescythe Mask
 							},
@@ -3146,15 +3167,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
 							cost = {
-								{ "i", 22354, 1 },	-- Desecrated Pauldrons
-								{ "i", 22373, 12 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-								{ "i", 20725, 1 },	-- Nexus Crystal
 								{ "g", 500000 },	-- 50g
 							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Pauldrons
+									cost = {{ "i", 22354, 1 }},	-- Desecrated Pauldrons
+								}),
+								objective(2, {	-- 0/12 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 12 }},	-- 12x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236026),	-- Bonescythe Pauldrons
 								i(236035),	-- Bonescythe Mantle
 							},
@@ -3164,15 +3193,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22349, 1 },	-- Desecrated Breastplate
-								{ "i", 22373, 25 },	-- Wartorn Leather Scrap
-								{ "i", 12360, 2 },	-- Arcanite Bar
-								{ "i", 15407, 6 },	-- Cured Rugged Hide
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Breastplate
+									cost = {{ "i", 22349, 1 }},	-- Desecrated Breastplate
+								}),
+								objective(2, {	-- 0/25 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 25 }},	-- 25x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/2 Arcanite Bar
+									cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+								}),
+								objective(4, {	-- 0/6 Cured Rugged Hide
+									cost = {{ "i", 15407, 6 }},	-- 6x Cured Rugged Hide
+								}),
 								i(236023),	-- Bonescythe Breastplate
 								i(236039),	-- Bonescythe Chestguard
 							},
@@ -3183,15 +3218,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
 							cost = {
-								{ "i", 22355, 1 },	-- Desecrated Bracers
-								{ "i", 22373, 6 },	-- Wartorn Leather Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 2 },	-- Cured Rugged Hide
 								{ "g", 100000 },	-- 10g
 							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Bracers
+									cost = {{ "i", 22355, 1 }},	-- Desecrated Bracers
+								}),
+								objective(2, {	-- 0/6 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 6 }},	-- 6x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Cured Rugged Hide
+									cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+								}),
 								i(236030),	-- Bonescythe Bracers
 								i(236040),	-- Bonescythe Wristguards
 							},
@@ -3201,15 +3244,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22357, 1 },	-- Desecrated Gauntlets
-								{ "i", 22373, 8 },	-- Wartorn Leather Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Gauntlets
+									cost = {{ "i", 22357, 1 }},	-- Desecrated Gauntlets
+								}),
+								objective(2, {	-- 0/8 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 8 }},	-- 8x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
 								i(236028),	-- Bonescythe Gauntlets
 								i(236038),	-- Bonescythe Grips
 							},
@@ -3220,15 +3269,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
 							cost = {
-								{ "i", 22356, 1 },	-- Desecrated Waistguard
-								{ "i", 22373, 8 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-								{ "i", 20725, 1 },	-- Nexus Crystal
 								{ "g", 150000 },	-- 15g
 							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Waistguard
+									cost = {{ "i", 22356, 1 }},	-- Desecrated Waistguard
+								}),
+								objective(2, {	-- 0/8 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 8 }},	-- 8x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236029),	-- Bonescythe Waistguard
 								i(236032),	-- Bonescythe Belt
 							},
@@ -3239,15 +3296,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
 							cost = {
-								{ "i", 22352, 1 },	-- Desecrated Legplates
-								{ "i", 22373, 20 },	-- Wartorn Leather Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 8 },	-- Cured Rugged Hide
 								{ "g", 1000000 },	-- 100g
 							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Legplates
+									cost = {{ "i", 22352, 1 }},	-- Desecrated Legplates
+								}),
+								objective(2, {	-- 0/20 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 20 }},	-- 20x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/8 Cured Rugged Hide
+									cost = {{ "i", 15407, 8 }},	-- 8x Cured Rugged Hide
+								}),
 								i(236024),	-- Bonescythe Legplates
 								i(236036),	-- Bonescythe Leggings
 							},
@@ -3258,15 +3323,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
 							cost = {
-								{ "i", 22358, 1 },	-- Desecrated Sabatons
-								{ "i", 22373, 12 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-								{ "i", 20725, 2 },	-- Nexus Crystal
 								{ "g", 250000 },	-- 25g
 							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Sabatons
+									cost = {{ "i", 22358, 1 }},	-- Desecrated Sabatons
+								}),
+								objective(2, {	-- 0/12 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 12 }},	-- 12x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236027),	-- Bonescythe Sabatons
 								i(236033),	-- Bonescythe Treads
 							},
@@ -3852,15 +3925,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 							coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22367, 1 },	-- Desecrated Circlet
-								{ "i", 22376, 15 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 3 },	-- Mooncloth
-								{ "i", 14344, 3 },	-- Large Brilliant Shard
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Circlet
+									cost = {{ "i", 22367, 1 }},	-- Desecrated Circlet
+								}),
+								objective(2, {	-- 0/15 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 15 }},	-- 15x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/3 Mooncloth
+									cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+								}),
+								objective(4, {	-- 0/3 Nexus Crystal
+									cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+								}),
 								i(236064),	-- Plagueheart Circlet
 								i(236072),	-- Plagueheart Crown
 							},
@@ -4036,15 +4115,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22360, 1 },	-- Desecrated Headpiece
-								{ "i", 22373, 15 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 6 },	-- Cured Rugged Hide
-								{ "i", 20725, 2 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Headpiece
+									cost = {{ "i", 22360, 1 }},	-- Desecrated Headpiece
+								}),
+								objective(2, {	-- 0/15 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 15 }},	-- 15x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/6 Cured Rugged Hide
+									cost = {{ "i", 15407, 6 }},	-- 6x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236182),	-- Dreamwalker Headpiece
 								i(236196),	-- Dreamwalker Hood
 								i(236205),	-- Dreamwalker Headdress
@@ -4056,15 +4141,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22361, 1 },	-- Desecrated Spaulders
-								{ "i", 22373, 12 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-								{ "i", 20725, 1 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Spaulders
+									cost = {{ "i", 22361, 1 }},	-- Desecrated Spaulders
+								}),
+								objective(2, {	-- 0/12 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 12 }},	-- 12x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236189),	-- Dreamwalker Spaulders
 								i(236194),	-- Dreamwalker Mantle
 								i(236212),	-- Dreamwalker Shoulderpads
@@ -4076,15 +4167,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22350, 1 },	-- Desecrated Tunic
-								{ "i", 22373, 25 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 6 },	-- Cured Rugged Hide
-								{ "i", 20725, 2 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Tunic
+									cost = {{ "i", 22350, 1 }},	-- Desecrated Tunic
+								}),
+								objective(2, {	-- 0/25 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 25 }},	-- 25x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/6 Cured Rugged Hide
+									cost = {{ "i", 15407, 6 }},	-- 6x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236186),	-- Dreamwalker Tunic
 								i(236200),	-- Dreamwalker Leathers
 								i(236209),	-- Dreamwalker Armor
@@ -4096,15 +4193,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22362, 1 },	-- Desecrated Wristguards
-								{ "i", 22373, 6 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 2 },	-- Cured Rugged Hide
-								{ "i", 12363, 1 },	-- Arcane Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Wristguards
+									cost = {{ "i", 22362, 1 }},	-- Desecrated Wristguards
+								}),
+								objective(2, {	-- 0/6 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 6 }},	-- 6x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/1 Arcane Crystal
+									cost = {{ "i", 12363, 1 }},	-- Arcane Crystal
+								}),
+								objective(4, {	-- 0/2 Cured Rugged Hide
+									cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+								}),
 								i(236183),	-- Dreamwalker Wristguards
 								i(236192),	-- Dreamwalker Bindings
 								i(236201),	-- Dreamwalker Bracers
@@ -4116,15 +4219,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22364, 1 },	-- Desecrated Handguards
-								{ "i", 22373, 8 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-								{ "i", 20725, 1 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Handguards
+									cost = {{ "i", 22364, 1 }},	-- Desecrated Handguards
+								}),
+								objective(2, {	-- 0/8 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 8 }},	-- 8x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236184),	-- Dreamwalker Handguards
 								i(236197),	-- Dreamwalker Mitts
 								i(236206),	-- Dreamwalker Gauntlets
@@ -4136,15 +4245,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22363, 1 },	-- Desecrated Girdle
-								{ "i", 22373, 8 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 2 },	-- Cured Rugged Hide
-								{ "i", 14342, 3 },	-- Mooncloth
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Girdle
+									cost = {{ "i", 22363, 1 }},	-- Desecrated Girdle
+								}),
+								objective(2, {	-- 0/8 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 8 }},	-- 8x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/3 Mooncloth
+									cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+								}),
+								objective(4, {	-- 0/2 Cured Rugged Hide
+									cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+								}),
 								i(236187),	-- Dreamwalker Girdle
 								i(236193),	-- Dreamwalker Cord
 								i(236202),	-- Dreamwalker Waistguard
@@ -4156,15 +4271,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22359, 1 },	-- Desecrated Legguards
-								{ "i", 22373, 20 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 8 },	-- Cured Rugged Hide
-								{ "i", 20725, 1 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Legguards
+									cost = {{ "i", 22359, 1 }},	-- Desecrated Legguards
+								}),
+								objective(2, {	-- 0/20 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 20 }},	-- 20x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/8 Cured Rugged Hide
+									cost = {{ "i", 15407, 8 }},	-- 8x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236188),	-- Dreamwalker Legguards
 								i(236195),	-- Dreamwalker Kilt
 								i(236204),	-- Dreamwalker Leggings
@@ -4176,15 +4297,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22365, 1 },	-- Desecrated Boots
-								{ "i", 22373, 12 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 2 },	-- Cured Rugged Hide
-								{ "i", 14342, 3 },	-- Mooncloth
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Boots
+									cost = {{ "i", 22365, 1 }},	-- Desecrated Boots
+								}),
+								objective(2, {	-- 0/12 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 12 }},	-- 12x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/3 Mooncloth
+									cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+								}),
+								objective(4, {	-- 0/2 Cured Rugged Hide
+									cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+								}),
 								i(236185),	-- Dreamwalker Boots
 								i(236199),	-- Dreamwalker Sandals
 								i(236208),	-- Dreamwalker Sabatons
@@ -4580,13 +4707,20 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
 						minReputation = { FACTION_ARGENT_DAWN, HONORED },
 						cost = {
-							{ "i", 12363, 5 },	-- Arcane Crystal
-							{ "i", 14344, 2 },	-- Large Brilliant Shard
-							{ "i", 20725, 2 },	-- Nexus Crystal
-							{ "i", 12811, 1 },	-- Righteous Orb
 							{ "g", 600000 },	-- 60g
 						},
 						lvl = 60,
+						groups = {
+							objective(1, {	-- 0/5 Arcane Crystal
+								cost = {{ "i", 12363, 5 }},	-- 5x Arcane Crystal
+							}),
+							objective(2, {	-- 0/2 Nexus Crystal
+								cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+							}),
+							objective(3, {	-- 0/1 Righteous Orb
+								cost = {{ "i", 12811, 1 }},	-- Righteous Orb
+							}),
+						},
 					}),
 					q(9122, {	-- The Dread Citadel - Naxxramas [Revered]
 						altQuests = {

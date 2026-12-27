@@ -507,65 +507,97 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 33.4, 65.8, IRONFORGE },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24612, {	-- A Gift for the Warchief / A Gift for High Overlord Saurfang / A Gift for the Warchief's Advisor
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 52.8, 76.8, ORGRIMMAR },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24613, {	-- A Gift for the Banshee Queen
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 66.4, 38.2, UNDERCITY },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24614, {	-- A Gift for the High Chieftain
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 44.0, 52.8, THUNDER_BLUFF },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24610, {	-- A Gift for the High Priestess of Elune
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 45.2, 57.4, DARNASSUS },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24597, {	-- A Gift for the King of Stormwind
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 62.4, 75.0, STORMWIND_CITY },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24611, {	-- A Gift for the Prophet
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 73.8, 56.8, THE_EXODAR },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24615, {	-- A Gift for the Regent Lord of Quel'Thalas
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 64.2, 66.4, SILVERMOON_CITY },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24629, {	-- A Perfect Puff of Perfume
 				qg = 37675,	-- Public Relations Agent

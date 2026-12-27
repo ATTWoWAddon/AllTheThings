@@ -71,10 +71,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.3, 37.7, MULGORE },
 					{ 41.6, 68.8, ELWYNN_FOREST },
 				},
-				cost = { { "i", 19182, 5 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				lvl = 6,
 				groups = {
+					objective(1, {	-- 0/5 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 5 }},	-- 5x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19295),	-- Darkmoon Flower
 				},
 			}),
@@ -84,10 +86,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.3, 37.7, MULGORE },
 					{ 41.6, 68.8, ELWYNN_FOREST },
 				},
-				cost = { { "i", 19182, 5 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				lvl = 15,
 				groups = {
+					objective(1, {	-- 0/5 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 5 }},	-- 5x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19298, {	-- Minor Darkmoon Prize
 						description = "Contains a level 15-25 (usually uncommon quality) item.",
 					}),
@@ -99,9 +103,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.3, 37.7, MULGORE },
 					{ 41.6, 68.8, ELWYNN_FOREST },
 				},
-				cost = { { "i", 19182, 10 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/10 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 10 }},	-- 10x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19292),	-- Last Month's Mutton
 				},
 			}),
@@ -111,9 +117,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.3, 37.7, MULGORE },
 					{ 41.6, 68.8, ELWYNN_FOREST },
 				},
-				cost = { { "i", 19182, 12 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/12 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 12 }},	-- 12x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19297, {	-- Lesser Darkmoon Prize
 						description = "Contains a level 25-40 (usually uncommon quality) item.",
 					}),
@@ -125,9 +133,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.3, 37.7, MULGORE },
 					{ 41.6, 68.8, ELWYNN_FOREST },
 				},
-				cost = { { "i", 19182, 40 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/40 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 40 }},	-- 40x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19296, {	-- Greater Darkmoon Prize
 						description = "Contains a level 40-55 (usually uncommon quality) item.",
 					}),
@@ -139,9 +149,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.3, 37.7, MULGORE },
 					{ 41.6, 68.8, ELWYNN_FOREST },
 				},
-				cost = { { "i", 19182, 50 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/50 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 50 }},	-- 50x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19291),	-- Darkmoon Storage Box
 				},
 			}),
@@ -151,9 +163,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.3, 37.7, MULGORE },
 					{ 41.6, 68.8, ELWYNN_FOREST },
 				},
-				cost = { { "i", 19182, 50 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/50 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 50 }},	-- 50x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19293),	-- Last Year's Mutton
 				},
 			}),
@@ -163,9 +177,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.3, 37.7, MULGORE },
 					{ 41.6, 68.8, ELWYNN_FOREST },
 				},
-				cost = { { "i", 19182, 1200 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1200 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 1200 }},	-- 1200x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19491),	-- Amulet of the Darkmoon
 				},
 			}),
@@ -175,9 +191,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.3, 37.7, MULGORE },
 					{ 41.6, 68.8, ELWYNN_FOREST },
 				},
-				cost = { { "i", 19182, 1200 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1200 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 1200 }},	-- 1200x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19426),	-- Orb of the Darkmoon
 				},
 			}),
@@ -222,9 +240,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 36.2, 35.2, MULGORE },
 				},
 				maxReputation = TIER_ONE_MAX_REPUTATION,
-				cost = { { "i", 2309, 3 } },	-- Embossed Leather Boots
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/3 Embossed Leather Boots
+						cost = {{ "i", 2309, 3 }},	-- 3x Embossed Leather Boots
+					}),
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -237,10 +257,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 36.2, 35.2, MULGORE },
 				},
 				maxReputation = TIER_TWO_MAX_REPUTATION,
-				cost = { { "i", 2314, 3 } },	-- Toughened Leather Armor
 				repeatable = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/3 Toughened Leather Armor
+						cost = {{ "i", 2314, 3 }},	-- 3x Toughened Leather Armor
+					}),
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -253,9 +275,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.8, 39.8, MULGORE },
 				},
 				maxReputation = TIER_ONE_MAX_REPUTATION,
-				cost = { { "i", 3240, 10 } },	-- Coarse Weightstone
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/10 Coarse Weightstone
+						cost = {{ "i", 3240, 10 }},	-- 10x Coarse Weightstone
+					}),
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -268,9 +292,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.1, 37.2, MULGORE },
 				},
 				maxReputation = TIER_ONE_MAX_REPUTATION,
-				cost = { { "i", 4363, 5 } },	-- Copper Modulator
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/5 Copper Modulator
+						cost = {{ "i", 4363, 5 }},	-- 5x Copper Modulator
+					}),
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -483,10 +509,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.8, 39.8, MULGORE },
 				},
 				maxReputation = TIER_TWO_MAX_REPUTATION,
-				cost = { { "i", 3486, 7 } },	-- Heavy Grinding Stone
 				repeatable = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/7 Heavy Grinding Stone
+						cost = {{ "i", 3486, 7 }},	-- 7x Heavy Grinding Stone
+					}),
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -611,9 +639,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.5, 39.6, MULGORE },
 				},
 				maxReputation = TIER_ONE_MAX_REPUTATION,
-				cost = { { "i", 5134, 5 } },	-- Small Furry Paw
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/5 Small Furry Paw
+						cost = {{ "i", 5134, 5 }},	-- 5x Small Furry Paw
+					}),
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -715,10 +745,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.5, 39.6, MULGORE },
 				},
 				maxReputation = TIER_TWO_MAX_REPUTATION,
-				cost = { { "i", 11407, 5 } },	-- Torn Bear Pelt
 				repeatable = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/5 Torn Bear Pelt
+						cost = {{ "i", 11407, 5 }},	-- 5x Torn Bear Pelt
+					}),
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),
@@ -747,10 +779,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					{ 37.0, 37.4, MULGORE },
 				},
 				maxReputation = TIER_TWO_MAX_REPUTATION,
-				cost = { { "i", 4375, 7 } },	-- Whirring Bronze Gizmo
 				repeatable = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/7 Whirring Bronze Gizmo
+						cost = {{ "i", 4375, 7 }},	-- 7x Whirring Bronze Gizmo
+					}),
 					TATTERED_DARKMOON_PRIZE_TICKET,
 				},
 			}),

@@ -580,7 +580,6 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 43.5, 52.6, IRONFORGE },
 					maps = { WINTERSPRING, SCHOLOMANCE, STRATHOLME },
 					cost = {
-						{ "i", 16722, 1 },	-- Lightforge Bracers
 						{ "g", 200000 },	-- 20g
 					},
 					classes = { PALADIN },
@@ -589,6 +588,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						objective(1, {	-- 0/15 Winterspring Blood Sample
 							provider = { "i", 21928 },	-- Winterspring Blood Sample
+						}),
+						objective(2, {	-- 0/1 Lightforge Bracers
+							cost = {{ "i", 16722, 1 }},	-- Lightforge Bracers
 						}),
 						i(22088),	-- Soulforge Bracers
 					},
@@ -1105,7 +1107,6 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 35.0, 38.3, ORGRIMMAR },
 					maps = { SILITHUS, SCHOLOMANCE, STRATHOLME },
 					cost = {
-						{ "i", 16671, 1 },	-- Bindings of Elements
 						{ "g", 200000 },	-- 20g
 					},
 					classes = { SHAMAN },
@@ -1121,6 +1122,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								11736,	-- Stonelash Pincer
 								11735,	-- Stonelash Scorpid
 							},
+						}),
+						objective(2, {	-- 0/1 Bindings of Elements
+							cost = {{ "i", 16671, 1 }},	-- Bindings of Elements
 						}),
 						i(22095),	-- Bindings of The Five Thunders
 					},

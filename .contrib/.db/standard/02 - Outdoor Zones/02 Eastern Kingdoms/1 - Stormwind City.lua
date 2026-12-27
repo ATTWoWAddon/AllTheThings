@@ -2330,13 +2330,15 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				qg = 16908,	-- Arielle Snapflash
 				coord = { 61.2, 22.8, STORMWIND_CITY },
 				timeline = { ADDED_7_3_5 },
-				cost = { { "i", 4406, 1 } },	-- Standard Scope
 				races = ALLIANCE_ONLY,
 				lockCriteria = { 1, "toyID", 122674 },	-- S.E.L.F.I.E. Camera MkII
 				groups = {
 					objective(1, {	-- 0/1 Iron Box
 						provider = { "i", 155856 },	-- Iron Box
 						coord = { 68.1, 66.9, STORMWIND_CITY },
+					}),
+					objective(2, {	-- 0/1 Standard Scope
+						cost = {{ "i", 4406, 1 }},	-- Standard Scope
 					}),
 					objective(3, {	-- 0/1 Russet Belt
 						provider = { "i", 3593 },	-- Russet Belt

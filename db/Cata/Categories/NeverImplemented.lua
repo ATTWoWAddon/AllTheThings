@@ -1,7 +1,7 @@
 ---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
-local ach,cl,crit,cs,exp,faction,flt,fp,h,heir,i,m,mnt,p,prof,q,r,s,sp,title,toy,x=_.CreateAchievement,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateCharacterUnlockSpell,_.CreateExploration,_.CreateFaction,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateHeirloom,_.CreateItem,_.CreateMap,_.CreateMount,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateRecipe,_.CreateItemSource,_.CreateSpell,_.CreateTitle,_.CreateToy,_.CreateExpansion;
+local ach,cl,crit,cs,exp,faction,flt,fp,h,heir,i,m,mnt,p,prof,q,qo,r,s,sp,title,toy,x=_.CreateAchievement,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateCharacterUnlockSpell,_.CreateExploration,_.CreateFaction,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateHeirloom,_.CreateItem,_.CreateMap,_.CreateMount,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateSpell,_.CreateTitle,_.CreateToy,_.CreateExpansion;
 categories.NeverImplemented={
 h(-12,{awp=10100,g={
 x(1,{
@@ -6110,7 +6110,8 @@ s(204367,56064,{f=26,q=1}),
 s(202370,49396,{b=1,f=26,q=1})})})}})}}),
 h(-610,{
 q(63769),
-q(8226,{cost={{"i",19804,1}},repeatable=1,requireSkill=356,g={
+q(8226,{repeatable=1,requireSkill=356,g={
+qo(1,{cost={{"i",19804,1}},requireSkill=356}),
 s(122265,7996,{f=4,loc=40,lvl=15,q=1,requireSkill=356})}}),
 i(6130,{f=10,q=1}),
 flt(3,{

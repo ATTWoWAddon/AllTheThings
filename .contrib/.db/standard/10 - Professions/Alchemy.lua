@@ -123,14 +123,20 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			timeline = { ADDED_2_0_5, REMOVED_4_3_0 },
 			maps = { CAVERNS_OF_TIME_BLACK_MORASS },
 			learnedAt = 325,
-			cost = {
-				{ "i", 31753, 10 },	-- Essence of Infinity
-				{ "i", 22834, 5 },	-- Elixir of Major Defense
-				{ "i", 28104, 5 },	-- Elixir of Mastery
-				{ "i", 22831, 5 },	-- Elixir of Major Agility
-			},
 			lvl = 68,
 			groups = {
+				objective(1, {	-- 0/10 Essence of Infinity
+					cost = {{ "i", 31753, 10 }},	-- 10x Essence of Infinity
+				}),
+				objective(2, {	-- 0/5 Elixir of Major Defense
+					cost = {{ "i", 22834, 5 }},	-- 5x Elixir of Major Defense
+				}),
+				objective(3, {	-- 0/5 Elixir of Mastery
+					cost = {{ "i", 28104, 5 }},	-- 5x Elixir of Mastery
+				}),
+				objective(4, {	-- 0/5 Elixir of Major Agility
+					cost = {{ "i", 22831, 5 }},	-- 5x Elixir of Major Agility
+				}),
 				r(28677, {	-- Elixir Master
 					-- #if NOT ANYCLASSIC
 					collectible = false,
@@ -170,16 +176,20 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			timeline = { ADDED_2_0_5, REMOVED_4_3_0 },
 			learnedAt = 325,
 			maps = { TEMPEST_KEEP_BOTANICA },
-			cost = {
-				{ "i", 22829, 5 },	-- Super Healing Potion
-				{ "i", 22832, 5 },	-- Super Mana Potion
-				{ "i", 22836, 5 },	-- Major Dreamless Sleep Potion
-			},
 			lvl = 68,
 			groups = {
 				objective(1, {	-- 0/1 Botanist's Field Guide
 					provider = { "i", 31744 },	-- Botanist's Field Guide
 					cr = 17975,	-- High Botanist Freywinn
+				}),
+				objective(2, {	-- 0/5 Super Healing Potion
+					cost = {{ "i", 22829, 5 }},	-- 5x Super Healing Potion
+				}),
+				objective(3, {	-- 0/5 Super Mana Potion
+					cost = {{ "i", 22832, 5 }},	-- 5x Super Mana Potion
+				}),
+				objective(4, {	-- 0/5 Major Dreamless Sleep Potion
+					cost = {{ "i", 22836, 5 }},	-- 5x Major Dreamless Sleep Potion
 				}),
 				r(28675, {	-- Potion Master
 					-- #if NOT ANYCLASSIC
@@ -218,12 +228,12 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			qg = 22427,	-- Zarevhi
 			coord = { 44.1, 36.6, NETHERSTORM },
 			timeline = { ADDED_2_0_5, REMOVED_4_3_0 },
-			cost = {
-				{ "i", 23571, 4 },	-- Primal Might
-			},
 			lvl = 68,
 			learnedAt = 325,
 			groups = {
+				objective(1, {	-- 0/4 Primal Might
+					cost = {{ "i", 23571, 4 }},	-- 4x Primal Might
+				}),
 				r(28672, {	-- Transmutation Master
 					-- #if NOT ANYCLASSIC
 					collectible = false,
@@ -250,8 +260,10 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			qs = 80240,	-- Strange Spherical Stone (QS!)
 			timeline = { ADDED_5_0_4, REMOVED_5_2_0 },
 			maps = { PANDARIA },
-			cost = {{ "i", 72238, 3 }},	-- 3x Golden Lotus
 			groups = {
+				objective(2, {	-- 0/3 Golden Lotus
+					cost = {{ "i", 72238, 3 }},	-- 3x Golden Lotus
+				}),
 				i(80240),	-- Strange Spherical Stone (QI!)
 				i(75274),	-- Zen Alchemist Stone
 			},
@@ -392,11 +404,19 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			sourceQuests = { 39338 },	-- Return the Filter
 			provider = { "n", 92458 },	-- Deucus Valdera
 			coord = { 41.6, 32.8, LEGION_DALARAN },
-			cost = {
-				{ "i", 124124, 1 },	-- 1xBlood of Sargeras
-				{ "i", 124116, 1 },	-- 1xFelhide
-				{ "i", 124106, 2 },	-- 2xFelwort
-				{ "i", 128304, 100 },	-- 100xYseralline Seed
+			groups = {
+				objective(1, {	-- 0/1 1xBlood of Sargeras
+					cost = {{ "i", 124124, 1 }},	-- 1xBlood of Sargeras
+				}),
+				objective(2, {	-- 0/1 1xFelhide
+					cost = {{ "i", 124116, 1 }},	-- 1xFelhide
+				}),
+				objective(3, {	-- 0/2 2xFelwort
+					cost = {{ "i", 124106, 2 }},	-- 2x 2xFelwort
+				}),
+				objective(4, {	-- 0/100 100xYseralline Seed
+					cost = {{ "i", 128304, 100 }},	-- 100x 100xYseralline Seed
+				}),
 			},
 		}),
 		q(39341, {	-- Vault of the Wardens: Demon's Bile
@@ -408,7 +428,11 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			provider = { "n", 92458 },	-- Deucus Valdera
 			coord = { 41.6, 32.8, LEGION_DALARAN },
 			maps = { 710, 711, 712, },	-- Vault of the Wardens
-			cost = {{ "i", 127840, 1 }},	-- 1xSkaggldrynk
+			groups = {
+				objective(5, {	-- 0/1 1xSkaggldrynk
+					cost = {{ "i", 127840, 1 }},	-- 1xSkaggldrynk
+				}),
+			},
 		}),
 		q(39343, {	-- Vault of the Wardens: Bendy Glass Tubes
 			sourceQuests = {
@@ -428,10 +452,16 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			sourceQuests = { 39344 },	-- Going Underground
 			provider = { "n", 101492 },	-- Ms. Xiulan
 			coord = { 70.8, 19.8, LEGION_THE_UNDERBELLY },
-			cost = {
-				{ "i", 124124, 1 },	-- 1xBlood of Sargeras
-				{ "i", 128833, 5 },	-- 5xKaldorei Ginger Wine
-				{ "i", 128764, 5 },	-- 5xMoist Azsunian Feta
+			groups = {
+				objective(2, {	-- 0/1 1xBlood of Sargeras
+					cost = {{ "i", 124124, 1 }},	-- 1xBlood of Sargeras
+				}),
+				objective(3, {	-- 0/5 5xKaldorei Ginger Wine
+					cost = {{ "i", 128833, 5 }},	-- 5x 5xKaldorei Ginger Wine
+				}),
+				objective(4, {	-- 0/5 5xMoist Azsunian Feta
+					cost = {{ "i", 128764, 5 }},	-- 5x 5xMoist Azsunian Feta
+				}),
 			},
 		}),
 		q(39333, {	-- An Imprecise Burette
@@ -458,11 +488,19 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			},
 			provider = { "n", 92458 },	-- Deucus Valdera
 			coord = { 41.6, 32.8, LEGION_DALARAN },
-			cost = {
-				{ "i", 127846, 10 },	-- 10xLeytorrent Potion
-				{ "i", 127843, 10 },	-- 10xPotion of Deadly Grace
-				{ "i", 127844, 10 },	-- 10xPotion of the Old War
-				{ "i", 127845, 10 },	-- 10xUnbending Potion
+			groups = {
+				objective(1, {	-- 0/10 10xPotion of Deadly Grace
+					cost = {{ "i", 127843, 10 }},	-- 10x 10xPotion of Deadly Grace
+				}),
+				objective(2, {	-- 0/10 10xPotion of the Old War
+					cost = {{ "i", 127844, 10 }},	-- 10x 10xPotion of the Old War
+				}),
+				objective(3, {	-- 0/10 10xUnbending Potion
+					cost = {{ "i", 127845, 10 }},	-- 10x 10xUnbending Potion
+				}),
+				objective(4, {	-- 0/10 10xLeytorrent Potion
+					cost = {{ "i", 127846, 10 }},	-- 10x 10xLeytorrent Potion
+				}),
 			},
 		}),
 		q(39347, {	-- Channeling Our Efforts
@@ -476,7 +514,11 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			provider = { "n", 92183 },	-- Alard Schmied
 			coord = { 45.0, 29.6, LEGION_DALARAN},
 			maps = { 751, 752, 753, 754, 755, 756 },	-- The Black Rook Hold
-			cost = {{ "i", 127849, 1 }},	-- 1x Flask of the Countless Armies
+			groups = {
+				objective(2, {	-- 0/1 Flask of the Countless Armies
+					cost = {{ "i", 127849, 1 }},	-- Flask of the Countless Armies
+				}),
+			},
 		}),
 		q(39348, {	-- Halls of Valor: The Prime Ingredient
 			description = "The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",
@@ -484,7 +526,11 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			provider = { "n", 92183 },	-- Alard Schmied
 			coord = { 45.0, 29.6, LEGION_DALARAN},
 			maps = { 703, 704, 705 },	-- Halls of Valor
-			cost = {{ "i", 127850, 1 }},	-- 1x Flask of Ten Thousand Scars
+			groups = {
+				objective(2, {	-- 0/1 Flask of Ten Thousand Scars
+					cost = {{ "i", 127850, 1 }},	-- Flask of Ten Thousand Scars
+				}),
+			},
 		}),
 		q(39350, {	-- Maw of Souls: A Hope in Helheim
 			description = "The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",
@@ -806,8 +852,12 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			q(67080, {	-- Artisan's Supply: Dragon's Alchemical Solution
 				provider = { "n", 191893 },	-- Zherrak
 				coord = { 60.3, 72.2, THE_WAKING_SHORES },
-				cost = {{ "i", 191570, 2 }},	-- 2x Dragon's Alchemical Solution
 				_drop = { "g" },
+				groups = {
+					objective(1, {	-- 0/2 Dragon's Alchemical Solution
+						cost = {{ "i", 191570, 2 }},	-- 2x Dragon's Alchemical Solution
+					}),
+				},
 			}),
 			q(70247, {	-- Hidden Profession Master Alchemy
 				name = "Hidden Profession Master: Alchemy",
@@ -818,9 +868,11 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 				sourceQuests = { 69979 },	-- A Worthy Hunt
 				provider = { "n", 193110 },	-- Khadin
 				coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
-				cost = {{ "i", 191784, 1 }},	-- 1x Dragon Shard of Knowledge
 				isRepeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dragon Shard of Knowledge
+						cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
+					}),
 					i(190456),	-- Artisan's Mettle
 				},
 			}),

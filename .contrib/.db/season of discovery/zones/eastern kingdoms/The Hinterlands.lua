@@ -96,9 +96,13 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				qg = 14738,	-- Otho Moji'ko <Cooking Supplier>
 				coord = { 79.2, 79.0, THE_HINTERLANDS },
 				timeline = { ADDED_1_5_0 },
-				cost = { { "i", 4589, 10 } },	-- Long Elegant Feather
 				races = HORDE_ONLY,
 				lvl = 44,
+				groups = {
+					objective(1, {	-- 0/10 Long Elegant Feather
+						cost = {{ "i", 4589, 10 }},	-- 10x Long Elegant Feather
+					}),
+				},
 			}),
 			q(7830, {	-- Avenging the Fallen
 				qg = 14741,	-- Huntsman Markhor <Stable Master>

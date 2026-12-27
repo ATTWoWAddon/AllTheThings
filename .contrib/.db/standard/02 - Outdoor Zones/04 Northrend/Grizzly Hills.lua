@@ -280,18 +280,26 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27495,	-- Barblefink
 					coord = { 23.0, 80.0, GRIZZLY_HILLS },
 					timeline = { REMOVED_4_0_1 },
-					cost = { { "i", 37664, 1 } },	-- Element 115
 					races = ALLIANCE_ONLY,
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Element 115
+							cost = {{ "i", 37664, 1 }},	-- Element 115
+						}),
+					},
 				})),
 				pvp(q(12434, {	-- Always Seeking Solvent (H)
 					sourceQuest = 12433,	-- Seeking Solvent
 					qg = 27565,	-- Gurtor
 					coord = { 11.1, 76.6, GRIZZLY_HILLS },
 					timeline = { REMOVED_4_0_1 },
-					cost = { { "i", 37664, 1 } },	-- Element 115
 					races = HORDE_ONLY,
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Element 115
+							cost = {{ "i", 37664, 1 }},	-- Element 115
+						}),
+					},
 				})),
 				q(12295, {	-- An Exercise in Diplomacy
 					sourceQuest = 12294,	-- A Tentative Pact

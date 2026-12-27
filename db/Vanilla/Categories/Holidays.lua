@@ -45,25 +45,35 @@ h(-31,{e=1,g={
 faction(909,{e=1,icon=_.asset("Event_dmf"),OnTooltip=function(t,tooltipInfo)local reputation=t.reputation if reputation<42000 then	local addRepInfo=_.Modules.FactionData.AddReputationTooltipInfo local repPerTierTurnIn=100 local tierOneMaxRep=500 if reputation<tierOneMaxRep then	addRepInfo(tooltipInfo,reputation,"Complete Tier 1 Quests",repPerTierTurnIn,tierOneMaxRep)else	local tierTwoMaxRep=1050 if reputation<tierTwoMaxRep then	addRepInfo(tooltipInfo,reputation,"Complete Tier 2 Quests",repPerTierTurnIn,tierTwoMaxRep)else	local tierThreeMaxRep=1700 if reputation<tierThreeMaxRep then	addRepInfo(tooltipInfo,reputation,"Complete Tier 3 Quests",repPerTierTurnIn,tierThreeMaxRep)else	local tierFourMaxRep=2500 if reputation<tierFourMaxRep then	addRepInfo(tooltipInfo,reputation,"Complete Tier 4 Quests",repPerTierTurnIn,tierFourMaxRep)else	local tierFiveMaxRep=5001 if reputation<tierFiveMaxRep then	addRepInfo(tooltipInfo,reputation,"Complete Tier 5 Quests",repPerTierTurnIn,tierFiveMaxRep)end	end	end	end	end	local repPerDeckTurnIn=150 addRepInfo(tooltipInfo,reputation,"Turn in Decks.",repPerDeckTurnIn,42000)end	end,g={
 crit(8823,{achID=2336,id=8,phase=13})}})}}),
 h(-45,{e=1,g={
-q(7930,{coords={14120373003770,14290416006880},cost={{"i",19182,5}},e=1,lvl=6,qg=14828,repeatable=1,rwp=40300,g={
+q(7930,{coords={14120373003770,14290416006880},e=1,lvl=6,qg=14828,repeatable=1,rwp=40300,g={
+qo(1,{cost={{"i",19182,5}},e=1}),
 s(163847,19295,{e=1,f=1,q=1})}}),
-q(7931,{coords={14120373003770,14290416006880},cost={{"i",19182,5}},e=1,lvl=15,qg=14828,repeatable=1,rwp=40300,g={
+q(7931,{coords={14120373003770,14290416006880},e=1,lvl=15,qg=14828,repeatable=1,rwp=40300,g={
+qo(1,{cost={{"i",19182,5}},e=1}),
 i(19298,{description="Contains a level 15-25 (usually uncommon quality) item.",e=1,lvl=15,q=2})}}),
-q(7935,{coords={14120373003770,14290416006880},cost={{"i",19182,10}},e=1,qg=14828,repeatable=1,rwp=40300,g={
+q(7935,{coords={14120373003770,14290416006880},e=1,qg=14828,repeatable=1,rwp=40300,g={
+qo(1,{cost={{"i",19182,10}},e=1}),
 s(163844,19292,{e=1,f=23,lvl=29,q=1})}}),
-q(7932,{coords={14120373003770,14290416006880},cost={{"i",19182,12}},e=1,qg=14828,repeatable=1,rwp=40300,g={
+q(7932,{coords={14120373003770,14290416006880},e=1,qg=14828,repeatable=1,rwp=40300,g={
+qo(1,{cost={{"i",19182,12}},e=1}),
 i(19297,{description="Contains a level 25-40 (usually uncommon quality) item.",e=1,lvl=30,q=2})}}),
-q(7933,{coords={14120373003770,14290416006880},cost={{"i",19182,40}},e=1,qg=14828,repeatable=1,rwp=40300,g={
+q(7933,{coords={14120373003770,14290416006880},e=1,qg=14828,repeatable=1,rwp=40300,g={
+qo(1,{cost={{"i",19182,40}},e=1}),
 i(19296,{description="Contains a level 40-55 (usually uncommon quality) item.",e=1,lvl=45,q=2})}}),
-q(9249,{awp=20003,coords={14120373003770,14290416006880},cost={{"i",19182,40}},e=1,qg=14828,repeatable=1,u=1,g={
+q(9249,{awp=20003,coords={14120373003770,14290416006880},e=1,qg=14828,repeatable=1,u=1,g={
+qo(1,{cost={{"i",19182,40}},e=1,u=1}),
 r(28327,{b=1,e=1,itemID=22729,learnedAt=275,q=1,requireSkill=202,u=1})}}),
-q(7934,{coords={14120373003770,14290416006880},cost={{"i",19182,50}},e=1,qg=14828,repeatable=1,rwp=40300,g={
+q(7934,{coords={14120373003770,14290416006880},e=1,qg=14828,repeatable=1,rwp=40300,g={
+qo(1,{cost={{"i",19182,50}},e=1}),
 i(19291,{e=1,f=113,q=1})}}),
-q(7936,{coords={14120373003770,14290416006880},cost={{"i",19182,50}},e=1,qg=14828,repeatable=1,rwp=40300,g={
+q(7936,{coords={14120373003770,14290416006880},e=1,qg=14828,repeatable=1,rwp=40300,g={
+qo(1,{cost={{"i",19182,50}},e=1}),
 s(163845,19293,{e=1,f=23,lvl=50,q=1})}}),
-q(7981,{coords={14120373003770,14290416006880},cost={{"i",19182,1200}},e=1,qg=14828,repeatable=1,rwp=40300,g={
+q(7981,{coords={14120373003770,14290416006880},e=1,qg=14828,repeatable=1,rwp=40300,g={
+qo(1,{cost={{"i",19182,1200}},e=1}),
 i(19491,{b=1,e=1,f=51,lvl=60,q=4})}}),
-q(7940,{coords={14120373003770,14290416006880},cost={{"i",19182,1200}},e=1,qg=14828,repeatable=1,rwp=40300,g={
+q(7940,{coords={14120373003770,14290416006880},e=1,qg=14828,repeatable=1,rwp=40300,g={
+qo(1,{cost={{"i",19182,1200}},e=1}),
 i(19426,{b=1,e=1,f=51,lvl=60,q=4})}}),
 q(7885,{coords={14120362003520,14290435007110},e=1,lvl=40,maxReputation={909,5001},qg=14833,repeatable=1,rwp=40300,g={
 qo(1,{cost={{"i",15564,8}},e=1}),

@@ -155,11 +155,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 				maxReputation = {
 					FACTION_THORIUM_BROTHERHOOD, HONORED,
 				},
-				cost = {
-					{ "i", 18945, 4 },	-- Dark Iron Residue
-				},
 				repeatable = true,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/4 Dark Iron Residue
+						cost = {{ "i", 18945, 4 }},	-- 4x Dark Iron Residue
+					}),
+				},
 			}),
 			--]]
 			q(93162, {	-- Head of the Obliterator

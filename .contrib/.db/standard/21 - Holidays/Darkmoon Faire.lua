@@ -687,10 +687,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
-				cost = { { "i", 19182, 5 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				lvl = 6,
 				groups = {
+					objective(1, {	-- 0/5 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 5 }},	-- 5x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19295),	-- Darkmoon Flower
 				},
 			}),
@@ -708,10 +710,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
-				cost = { { "i", 19182, 5 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				lvl = 15,
 				groups = {
+					objective(1, {	-- 0/5 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 5 }},	-- 5x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19298, {	-- Minor Darkmoon Prize
 						description = "Contains a level 15-25 (usually uncommon quality) item.",
 					}),
@@ -731,9 +735,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
-				cost = { { "i", 19182, 10 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/10 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 10 }},	-- 10x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19292, {	-- Last Month's Mutton
 						timeline = { REMOVED_7_2_0 },
 					}),
@@ -753,9 +759,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
-				cost = { { "i", 19182, 12 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/12 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 12 }},	-- 12x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19297, {	-- Lesser Darkmoon Prize
 						description = "Contains a level 25-40 (usually uncommon quality) item.",
 					}),
@@ -775,9 +783,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
-				cost = { { "i", 19182, 40 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/40 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 40 }},	-- 40x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19296, {	-- Greater Darkmoon Prize
 						description = "Contains a level 40-55 (usually uncommon quality) item.",
 					}),
@@ -797,9 +807,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 				-- #endif
 				timeline = { CREATED_1_10_0, ADDED_2_0_3, REMOVED_4_3_0 },	-- This was not in WoW Classic.
-				cost = { { "i", 19182, 40 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/40 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 40 }},	-- 40x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(22729, {	-- Schematic: Steam Tonk Controller (RECIPE!)
 						timeline = { CREATED_1_10_0, ADDED_2_0_3 },	-- This was not in WoW Classic.
 					}),
@@ -819,9 +831,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
-				cost = { { "i", 19182, 50 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/50 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 50 }},	-- 50x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19291),	-- Darkmoon Storage Box
 				},
 			}),
@@ -839,9 +853,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
-				cost = { { "i", 19182, 50 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/50 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 50 }},	-- 50x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19293, {	-- Last Year's Mutton
 						timeline = { REMOVED_7_2_0 },
 					}),
@@ -861,9 +877,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
-				cost = { { "i", 19182, 1200 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1200 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 1200 }},	-- 1200x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19491),	-- Amulet of the Darkmoon
 				},
 			}),
@@ -881,9 +899,11 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 				-- #endif
 				timeline = { REMOVED_4_3_0 },
-				cost = { { "i", 19182, 1200 } },	-- Tattered Darkmoon Faire Prize Ticket
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1200 Tattered Darkmoon Faire Prize Ticket
+						cost = {{ "i", 19182, 1200 }},	-- 1200x Tattered Darkmoon Faire Prize Ticket
+					}),
 					i(19426),	-- Orb of the Darkmoon
 				},
 			}),

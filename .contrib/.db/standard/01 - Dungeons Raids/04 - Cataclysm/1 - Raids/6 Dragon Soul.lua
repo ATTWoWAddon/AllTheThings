@@ -91,7 +91,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						sourceQuest = 30106,	-- The Deed is Done
 						qg = 57777,	-- Wrathion <The Black Prince>
 						coord = { 71.4, 45.6, HILLSBRAD_FOOTHILLS },
-						cost = { { "i", 77951, 333 } },	-- Shadowy Gem
+						groups = {
+							objective(1, {	-- 0/333 Shadowy Gem
+								cost = {{ "i", 77951, 333 }},	-- 333x Shadowy Gem
+							}),
+						},
 					}),
 					q(30092, {	-- Our Man in Gilneas
 						sourceQuest = 29847,	-- To Catch a Thief

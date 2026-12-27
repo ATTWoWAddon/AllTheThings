@@ -40,12 +40,12 @@ root("NeverImplemented", n(CRIEVES_I_AM_TOO_LAZY_FOR_THIS_LIST, {
 	q(8226, {	-- Rare Fish - Pale Ghoulfish
 		-- qg = 15079,	-- Fishbot 5000
 		-- coord = { 27.4, 76.9, STRANGLETHORN_VALE },
-		cost = {
-			{ "i", 19804, 1 },	-- Pale Ghoulfish
-		},
 		requireSkill = FISHING,
 		repeatable = true,
 		groups = {
+			objective(1, {	-- 0/1 Pale Ghoulfish
+				cost = {{ "i", 19804, 1 }},	-- Pale Ghoulfish
+			}),
 			i(7996),	-- Worn Fishing Hat
 		},
 	}),

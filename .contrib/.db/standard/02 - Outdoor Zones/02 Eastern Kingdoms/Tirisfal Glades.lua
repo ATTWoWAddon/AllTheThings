@@ -925,7 +925,11 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				q(77644,{	-- The Scarlet Key
 					coord = { 46.9, 57.6, SCARLET_MONASTERY_ENTRANCE },
 					timeline = { ADDED_10_1_7 },
-					cost = { { "i", 208485, 1 } },	-- The Scarlet Key
+					groups = {
+						objective(1, {	-- 0/1 The Scarlet Key
+							cost = {{ "i", 208485, 1 }},	-- The Scarlet Key
+						}),
+					},
 				}),
 			}),
 			n(TREASURES, {

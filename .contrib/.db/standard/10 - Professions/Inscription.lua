@@ -5266,8 +5266,12 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 				q(70031, {	-- Artisan's Supply: Chef's Smooth Rolling Pin
 					qg = 198125,	-- Isarian Shadowplume
 					coord = { 57.1, 58.2, THE_WAKING_SHORES },
-					cost = { { "i", 191233, 1 } },	-- 1x Chef's Smooth Rolling Pin
 					_drop = { "g" },
+					groups = {
+						objective(1, {	-- 0/1 Chef's Smooth Rolling Pin
+							cost = {{ "i", 191233, 1 }},	-- Chef's Smooth Rolling Pin
+						}),
+					},
 				}),
 				q(70254, {	-- Hidden Profession Master Inscription
 					name = "Hidden Profession Master: Inscription",
@@ -5278,9 +5282,13 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 					sourceQuest = 69979,	-- A Worthy Hunt
 					qg = 193110,	-- Khadin
 					coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
-					cost = { { "i", 191784, 1 } },	-- 1x Dragon Shard of Knowledge
 					isRepeatable = true,
-					groups = { i(190456) },	-- Artisan's Mettle
+					groups = {
+						objective(1, {	-- 0/1 Dragon Shard of Knowledge
+							cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
+						}),
+						i(190456),	-- Artisan's Mettle
+					},
 				}),
 			}),
 			n(QUESTS, sharedData({

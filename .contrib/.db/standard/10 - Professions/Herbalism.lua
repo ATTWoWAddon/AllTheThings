@@ -2401,8 +2401,10 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			groups = {
 				q(40029, {	-- Fjarnskaggl Sample
 					qs = 129120,	-- Fjarnskaggl Sample (QS!)
-					cost = {{ "i", 124104, 20 }},	-- 20x Fjarnskaggl
 					groups = {
+						objective(1, {	-- 0/20 Fjarnskaggl
+							cost = {{ "i", 124104, 20 }},	-- 20x Fjarnskaggl
+						}),
 						r(193301),	-- Fjarnskaggl [Rank 1]
 					},
 				}),
@@ -2443,8 +2445,10 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			groups = {
 				q(40024, {	-- Foxflower Sample
 					qs = 129119,	-- Foxflower Sample (QS!)
-					cost = {{ "i", 124103, 20 }},	-- 20x Foxflower
 					groups = {
+						objective(1, {	-- 0/20 Foxflower
+							cost = {{ "i", 124103, 20 }},	-- 20x Foxflower
+						}),
 						r(193298),	-- Foxflower [Rank 1]
 					},
 				}),
@@ -3141,8 +3145,10 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					sourceQuestNumRequired = 1,
 					provider = { "n", 136141 },	-- Xun Xun Sweetflower
 					coord = { 20.61, 45.61, DRUSTVAR },
-					cost = {{ "i", 152546, 7 }},	-- 7x Lane Snapper
 					groups = {
+						objective(1, {	-- 0/7 Lane Snapper
+							cost = {{ "i", 152546, 7 }},	-- 7x Lane Snapper
+						}),
 						r(252416),	-- Winter's Kiss [Rank 2]
 					},
 				}),
@@ -5010,8 +5016,12 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			q(70026, {	-- Artisan's Supply: Lava Beetles
 				provider = { "n", 192549 },	-- Feilin Kuan
 				coord = { 76.8, 34.0, THE_WAKING_SHORES },
-				cost = {{ "i", 197755, 5 }},	-- 5x Lava Beetle
 				_drop = { "g" },
+				groups = {
+					objective(1, {	-- 0/5 Lava Beetle
+						cost = {{ "i", 197755, 5 }},	-- 5x Lava Beetle
+					}),
+				},
 			}),
 			q(70253, {	-- Hidden Profession Master Herbalism
 				name = "Hidden Profession Master: Herbalism",
@@ -5022,9 +5032,11 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				sourceQuests = { 69979 },	-- A Worthy Hunt
 				provider = { "n", 193110 },	-- Khadin
 				coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
-				cost = {{ "i", 191784, 1 }},	-- 1x Dragon Shard of Knowledge
 				isRepeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dragon Shard of Knowledge
+						cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
+					}),
 					i(190456),	-- Artisan's Mettle
 				},
 			}),

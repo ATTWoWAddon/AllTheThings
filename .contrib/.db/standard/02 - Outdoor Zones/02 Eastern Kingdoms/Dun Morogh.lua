@@ -2453,12 +2453,6 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					{ 46.8, 52.4, DUN_MOROGH },
 					-- #endif
 				},
-				cost = {
-					{ "i", 2894, 1 },	-- Rhapsody Malt
-					-- #if BEFORE CATA
-					{ "i", 2886, 6 },	-- Crag Boar Rib
-					-- #endif
-				},
 				-- #if BEFORE CATA
 				requireSkill = COOKING,
 				-- #endif
@@ -2470,7 +2464,14 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						provider = { "i", 60496 },	-- Tender Boar Ribs (QI!)
 						cr = 1125,	-- Crag Boar
 					}),
+					-- #else
+					objective(1, {	-- 0/6 Crag Boar Rib
+						cost = {{ "i", 2886, 6 }},	-- 6x Crag Boar Rib
+					}),
 					-- #endif
+					objective(2, {	-- 0/1 Rhapsody Malt
+						cost = {{ "i", 2894, 1 }},	-- Rhapsody Malt
+					}),
 					i(2888),	-- Beer Basted Boar Ribs
 					i(2889),	-- Recipe: Beer Basted Boar Ribs (RECIPE!)
 				},
@@ -3300,10 +3301,12 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				qg = 1378,	-- Pilot Bellowfiz
 				coord = { 49.4, 48.4, DUN_MOROGH },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 769, 4 } },	-- Chunk of Boar Meat
 				races = ALLIANCE_ONLY,
 				lvl = 2,
 				groups = {
+					objective(1, {	-- 0/4 Chunk of Boar Meat
+						cost = {{ "i", 769, 4 }},	-- 4x Chunk of Boar Meat
+					}),
 					objective(2, {	-- 0/2 Thick Bear Fur
 						provider = { "i", 6952 },	-- Thick Bear Fur (QI!)
 						crs = {
