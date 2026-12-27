@@ -6655,7 +6655,7 @@ qo(1,{crs={3276,3277,3278,3279,3280,3452},providers={{"i",5064}}})}}),
 q(1738,{c={9},coords=14130492005700,lvl=20,maps={1440},qg=6244,races={1,7},sourceQuest=1716,g={
 qo(1,{coords=14400310003100,providers={{"i",6912},{"o",93192}}})}}),
 q(95774,{awp=16001,coords=14130519503158,lvl=14,qg=3432,r=1,sourceQuest=4921,g={
-qo(1,{providers={{"i",277277}}})}}),
+qo(1,{cr=268624,providers={{"i",277277}}})}}),
 q(852,{coords=14130453402842,lvl=11,qg=3389,r=1,sourceQuest=851,g={
 qo(1,{coords=14130468003860,cr=3396,providers={{"i",5025}}}),
 i(5351,{b=1,f=52})}}),

@@ -1338,8 +1338,9 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				lvl = 14,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
-					objective(1, {	-- Olgra's Adornments
+					objective(1, {	-- 0/4 Olgra's Adornments
 						provider = { "i", 277277 },	-- Olgra's Adornments (QI!)
+						cr = 268624,	-- Razormane Raider
 					}),
 				},
 			}),
