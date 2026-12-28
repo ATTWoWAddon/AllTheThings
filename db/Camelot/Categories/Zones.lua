@@ -8122,7 +8122,7 @@ r(3321,{itemID=3609,learnedAt=30,requireSkill=164,skillID=2938})}}),
 q(3640,{altQuests={3638,3642},coords=14550698005020,learnedAt=200,lvl=30,qg=7944,r=2,requireSkill=202,sourceQuest=3630,g={
 qo(1,{providers={{"i",10793},{"i",11283}},requireSkill=202})}}),
 q(1715,{altQuests={1685},c={9},coords=14550476000960,isBreadcrumb=1,lvl=10,nextQuests={1688},qg=6120,races={1,7}}),
-q(1645,{altQuests={1646},c={2},coords=14550274001200,lvl=12,qg=6179,races={3},sourceQuests={2997,2999,3000},g={
+q(1645,{altQuests={1646},c={2},collectible=false,coords=14550274001200,lvl=12,qg=6179,races={3},sourceQuests={2997,2999,3000},g={
 i(6916,{b=1,lvl=12})}}),
 q(1646,{c={2},lvl=12,qs=6916,races={3},sourceQuest=1645}),
 q(1647,{c={2},coords=14550274001200,lvl=12,qg=6179,races={3},sourceQuest=1646}),

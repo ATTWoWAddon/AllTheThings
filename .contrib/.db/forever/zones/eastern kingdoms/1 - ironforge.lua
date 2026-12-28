@@ -1211,6 +1211,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.IRONFORGE, {
 				races = { DWARF },
 				classes = { PALADIN },
 				lvl = 12,
+				collectible = false,	-- the server clears this quest again after it's completed
 				groups = {
 					i(6916),	-- Tome of Divinity
 				},
