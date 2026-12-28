@@ -818,6 +818,9 @@ namespace ATT
 		/// </summary>
 		public static void ApplyConfigSettings()
 		{
+			// A new overlay can replace the entire tag list. Keep the preprocessor
+			// and ObjectDB selection on the same settings when reapplying a config.
+			_preprocessorTags = null;
 			CURRENT_RELEASE_PHASE_NAME = Config["DataPhase"] ?? "UNKNOWN";
 			if (CURRENT_RELEASE_PHASE_NAME == "UNKNOWN")
 			{
@@ -2912,6 +2915,17 @@ namespace ATT
 							modelIDs[key] = Convert.ToInt64(value);
 						}
 						CleanLocalizedField(key, "text", objectData, localizationForText);
+					}
+
+					// ObjectDBConditionals can nest readable beside the names. Keep it
+					// in the source data, but never treat it as a client language.
+					localizationForText.Remove("readable");
+					// Only validate assignments that survived reference and fallback
+					// filtering. Group consolidation below would lose the offending ID.
+					foreach (var locale in localizationForText)
+					{
+						if (locale.Key != "en" && !localizationByLocale.ContainsKey(locale.Key))
+							throw new InvalidDataException($"ObjectDB[{locale.Value.Keys.Min()}].text.{locale.Key} is not a supported locale.");
 					}
 
 					// Keep all IDs in numeric order for individual name assignments.

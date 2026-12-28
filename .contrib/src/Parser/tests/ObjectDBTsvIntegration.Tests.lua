@@ -82,4 +82,21 @@ assert(de[132] == "Group" and de[133] == "Zwei")
 assert(en[141] == "First" and en[142] == "Second")
 assert(de[141] == "Beide" and de[142] == "Beide")
 assert(tw[146] == "門" and tw[147] == "门" and tw[148] == "一樣")
+
+-- Equal source text can produce different Lua bytes. Only the TSV side is
+-- literal, including a backslash followed by t and brackets around quotes.
+local cn = loadNames("zhCN")
+local es = loadNames("esES")
+assert(cn[149] == "A\tB" and tw[149] == string.char(65, 92, 116, 66))
+assert(cn[150] == "A\\tB" and tw[150] == string.char(65, 9, 66))
+assert(es[151] == 'A "B"' and mx[151] == 'A "B"]')
+assert(es[152] == '[A "B"' and mx[152] == 'A "B"')
+assert(en[153] == "A\tB" and de[153] == "A\\tB" and de[154] == "A\\tB")
+
+-- Adjacent labels retain the complete name. Word fragments still allow TSV
+-- fills, and a nested readable label never replaces the actual translation.
+assert(tw[155] == "封印#2" and mx[155] == "Sello#2")
+assert(tw[156] == "第3步:門" and mx[156] == "Paso 3:Puerta")
+assert(de[157] == "Siegel" and de[158] == "Tor")
+assert(en[159] == "Title" and tw[159] == "標題" and de[159] == "Titel" and en[160] == "Only Lua")
 print("ObjectDB Lua 5.1 round trip passed.")

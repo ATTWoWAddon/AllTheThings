@@ -64,6 +64,8 @@ internal static class ObjectDBTsvIntegrationTests
 		}
 		apply.Invoke(config, new object[] { "target.config" });
 		Config.SetValue(null, config, null);
+		// Production derives the effective version and preprocessor flags before selection.
+		Framework.ApplyConfigSettings();
 	}
 
 	/** @brief A load failure must retain the diagnostic and publish neither the good prefix nor a file. */
@@ -100,17 +102,75 @@ internal static class ObjectDBTsvIntegrationTests
 		Check(Objects.Count == 0, "Explicit false did not start a fresh database");
 	}
 
+	/** @brief Check inherited versions, valid patch formats and edition flags for each Classic overlay. */
+	private static void CheckClassicTarget(string folder, string phase, string flags, string flavor, int[] patch)
+	{
+		string[] tags = ("ANYCLASSIC " + flags).Split(' ');
+		var target = new Fields {
+			{ "db-relative", folder + "/" }, { "DataPhase", phase }, { "PreProcessorTags", tags }
+		};
+		// Removing DataPatch silently inherits Retail from the base file.
+		Configure(Framework.ToJSON(target), true);
+		Reject<InvalidDataException>("UseObjectDBTsv", folder, phase, "12,0,0,1");
+		target["DataPatch"] = new[] { 120107 };
+		Configure(Framework.ToJSON(target), true);
+		Reject<InvalidDataException>(folder, phase, "120107");
+
+		// Both version formats must select the same single edition for this ID.
+		int shortPatch = patch[0] * 10000 + patch[1] * 100 + patch[2];
+		foreach (var version in new[] { patch, new[] { shortPatch } })
+		{
+			target["DataPatch"] = version;
+			Configure(Framework.ToJSON(target), true);
+			Load(Source);
+			Check(Framework.CURRENT_SHORT_RELEASE_VERSION == shortPatch && Objects.Count == 1 &&
+				Text(81).Count == 1 && (string)Text(81)["en"] == flavor, folder);
+		}
+
+		// An auxiliary flag (even CLASSIC on a special build) cannot replace the primary tag.
+		target["PreProcessorTags"] = tags.Where(tag => tag != phase).ToArray();
+		Configure(Framework.ToJSON(target), true);
+		Reject<InvalidDataException>(folder, phase);
+
+		// A foreign edition tag still changes Lua preprocessing even if the primary tag is valid.
+		foreach (string tag in EditionFlags.Except(tags))
+		{
+			target["PreProcessorTags"] = tags.Concat(new[] { tag }).ToArray();
+			Configure(Framework.ToJSON(target), true);
+			Reject<InvalidDataException>(folder, phase, tag);
+		}
+	}
+
+	// Each auxiliary flag is valid on just one of the supported build targets.
+	private static readonly string[] EditionFlags =
+		{ "CLASSICERA", "CLASSIC_ANNIVERSARY", "SEASON_OF_MASTERY", "CAMELOT", "MOP_BEFORE_SOO" };
+
 	/** @brief The same ID in each edition must have only that edition's fields. */
 	private static void CheckTargets()
 	{
+		// Contradictions take precedence over a missing file, even with IGNORE_ERRORS.
+		Configure("{\"db-relative\":\"Cata/\",\"DataPhase\":\"CATA\",\"DataPatch\":[5,5,4,1]," +
+			"\"PreProcessorTags\":[\"ANYCLASSIC\",\"CATA\",\"IGNORE_ERRORS\"]}", true);
+		Reject<InvalidDataException>("UseObjectDBTsv", "CATA", "5,5,4,1", "IGNORE_ERRORS");
+		Configure("{\"PreProcessorTags\":[\"RETAIL\",\"CLASSICERA\"]}", true);
+		Reject<InvalidDataException>("RETAIL", "CLASSICERA");
 		Directory.CreateDirectory(Source);
 		foreach (var flavor in new[] { "Retail", "Classic", "Burning Crusade", "Wrath", "Cataclysm", "Mists", "Forever" })
 			File.WriteAllText(Path.Combine(Source, flavor + " - ObjectDB.tsv"),
 				Header + Row(81, flavor, flavor == "Retail" ? "Retail only" : ""), Utf8);
 
-		Configure("{}", true);
+		// Ordinary feature flags do not select another edition.
+		Configure("{\"PreProcessorTags\":[\"RETAIL\",\"EXPLORATION\",\"OBJECTIVES\"]}", true);
 		Load(Source);
 		Check((string)Text(81)["en"] == "Retail" && Text(81).ContainsKey("de"), "Live Retail");
+		foreach (string patch in new[] { "12,1,7,1", "120107" })
+		{
+			Configure("{\"DataPatch\":[" + patch + "]}", true);
+			Load(Source);
+			Check(Framework.CURRENT_SHORT_RELEASE_VERSION == 120107 && (string)Text(81)["en"] == "Retail", patch);
+		}
+		Configure("{\"DataPatch\":[50504]}", true);
+		Reject<InvalidDataException>("MID", "50504");
 		// A new Retail expansion can keep its inherited folder and tags. A Classic
 		// phase or a mismatched patch must fail before opening even a valid file.
 		Configure("{\"DataPhase\":\"TLT\",\"DataPatch\":[13,0,0,1]}", true);
@@ -130,23 +190,14 @@ internal static class ObjectDBTsvIntegrationTests
 		Reject<InvalidDataException>("FOREVER", "12,0,0,1");
 		Configure("{\"DataPatch\":[2,5,6,71321]}", true);
 		Reject<InvalidDataException>("MID", "DataPatch", "2,5,6,71321");
-		foreach (var target in new[] {
-			new[] { "Vanilla", "CLASSIC", "CLASSIC CLASSICERA", "Classic" },
-			new[] { "VanillaSOD", "SEASON_OF_DISCOVERY", "CLASSIC SEASON_OF_DISCOVERY", "Classic" },
-			new[] { "TBC", "TBC", "TBC", "Burning Crusade" },
-			new[] { "Wrath", "WRATH", "WRATH", "Wrath" },
-			new[] { "Cata", "CATA", "CATA", "Cataclysm" },
-			new[] { "Mists", "MOP", "MOP", "Mists" },
-			new[] { "Camelot", "FOREVER", "FOREVER CAMELOT CLASSIC", "Forever" }
-		})
-		{
-			Configure(Framework.ToJSON(new Fields {
-				{ "db-relative", target[0] + "/" }, { "DataPhase", target[1] },
-				{ "PreProcessorTags", ("ANYCLASSIC " + target[2]).Split(' ') }
-			}), true);
-			Load(Source);
-			Check(Objects.Count == 1 && Text(81).Count == 1 && (string)Text(81)["en"] == target[3], target[0]);
-		}
+		CheckClassicTarget("Vanilla", "CLASSIC", "CLASSIC CLASSICERA", "Classic", new[] { 1, 15, 9, 1 });
+		CheckClassicTarget("VanillaSOD", "SEASON_OF_DISCOVERY", "CLASSIC SEASON_OF_DISCOVERY SEASON_OF_MASTERY",
+			"Classic", new[] { 1, 15, 9, 1 });
+		CheckClassicTarget("TBC", "TBC", "TBC CLASSIC_ANNIVERSARY", "Burning Crusade", new[] { 2, 5, 6, 1 });
+		CheckClassicTarget("Wrath", "WRATH", "WRATH", "Wrath", new[] { 3, 4, 5, 1 });
+		CheckClassicTarget("Cata", "CATA", "CATA", "Cataclysm", new[] { 4, 4, 5, 1 });
+		CheckClassicTarget("Mists", "MOP", "MOP MOP_BEFORE_SOO", "Mists", new[] { 5, 5, 4, 1 });
+		CheckClassicTarget("Camelot", "FOREVER", "FOREVER CAMELOT CLASSIC", "Forever", new[] { 1, 60, 1, 1 });
 
 		// Beta and Talebound only override the output folder. Unknown and
 		// contradictory targets must also fail before any edition is opened.
@@ -155,7 +206,7 @@ internal static class ObjectDBTsvIntegrationTests
 			Configure("{\"db-relative\":\"" + folder + "\"}", true);
 			Reject<InvalidDataException>("UseObjectDBTsv", folder.TrimEnd('/'));
 		}
-		foreach (string tag in new[] { "PTR", "PTR2", "BETA", "TALEBOUND", "WRATH", "MOP", "WOD", "ANYCLASSIC" })
+		foreach (string tag in EditionFlags.Concat(new[] { "PTR", "PTR2", "BETA", "TALEBOUND", "WRATH", "MOP", "WOD", "ANYCLASSIC" }))
 		{
 			Configure("{\"PreProcessorTags\":[\"RETAIL\",\"" + tag + "\"]}", true);
 			Reject<InvalidDataException>(tag);
@@ -225,6 +276,15 @@ internal static class ObjectDBTsvIntegrationTests
 			Row(146, "Group", "", "", "", "", "", "", "", "", "门", "門") +
 			Row(147, "Group", "", "", "", "", "", "", "", "", "门", "门") +
 			Row(148, "Base", "", "", "", "", "", "", "", "", "", "一樣") +
+			// Identical decoded fields can have different Lua quoting rules.
+			Row(149, "Base", "", "", "", "", "", "", "", "", "", @"A\\tB") +
+			Row(150, "Base", "", "", "", "", "", "", "", "", @"A\\tB") +
+			Row(151, "Base", "", "", "\"A \"\"B\"\"]\"") + Row(152, "Base", "", "\"[A \"\"B\"\"\"") +
+			Row(153, "Base", @"A\\tB") + Row(154, @"A\\tB", @"A\\tB") +
+			Row(155, "Seal", "", "", "Sello", "", "", "", "", "", "", "封印") +
+			Row(156, "Gate", "", "", "Puerta", "", "", "", "", "", "", "門") +
+			Row(157, "Seal", "Siegel") + Row(158, "Gate", "Tor") +
+			Row(159, "Title", "Titel") +
 			Row(long.MaxValue, "Large"), Utf8);
 		Load(Source);
 		Check(Objects[101].Count == 1 && (string)Text(101)["tw"] == "門", "TSV invented metadata");
@@ -309,15 +369,34 @@ internal static class ObjectDBTsvIntegrationTests
 		RejectText(123L);
 		RejectText(new List<object> { "unexpected" });
 		RejectText(new Fields { { "de", new List<object>() } });
+
+		// Keep both source orders. Lua's existing serializer can turn a literal
+		// backslash into an escape or trim brackets next to a quoted name.
+		Merge(new Dictionary<long, object> {
+			{ 149, new Fields { { "text", new Fields { { "cn", @"A\tB" } } } } },
+			{ 150, new Fields { { "text", new Fields { { "tw", @"A\tB" } } } } },
+			{ 151, new Fields { { "text", new Fields { { "es", "A \"B\"]" } } } } },
+			{ 152, new Fields { { "text", new Fields { { "mx", "[A \"B\"" } } } } },
+			{ 153, new Fields { { "text", @"A\tB" } } },
+			// A step or number may touch the complete name, but not a fragment of a longer word.
+			{ 155, new Fields { { "text", new Fields { { "en", "Seal#2" }, { "cn", "封印#2" }, { "es", "Sello#2" } } } } },
+			{ 156, new Fields { { "text", new Fields { { "en", "Step 3:Gate" }, { "cn", "第3步:門" }, { "es", "Paso 3:Puerta" } } } } },
+			{ 157, new Fields { { "text", "Sealed #2" } } },
+			{ 158, new Fields { { "text", "Step 3: Gateway" } } },
+			// The conditional layer can store readable inside text. It is never a locale.
+			{ 159, new Fields { { "text", new Fields { { "readable", "Metadata" }, { "tw", "標題" } } } } },
+			{ 160, new Fields { { "text", new Fields { { "en", "Only Lua" }, { "readable", "Other label" } } } } }
+		});
+		Check((string)Text(149)["cn"] == (string)Text(149)["tw"] && (string)Text(151)["es"] == (string)Text(151)["mx"],
+			"Expected identical raw values before quoting");
+		Check(!Text(155).ContainsKey("tw") && !Text(156).ContainsKey("mx") && Text(157).ContainsKey("de") &&
+			Text(158).ContainsKey("de"), "Adjacent step and number versus word fragments");
 	}
 
 	/** @brief Inspect actual release and debug files, including consolidated names and the Dynamic boundary. */
 	private static void CheckExport(string root)
 	{
-		Framework.SUPPORTED_LOCALES = Header.TrimEnd().Split('\t').Skip(1).ToArray();
-		Framework.Automated = true;
 		Framework.DebugMode = true;
-		Framework.ApplyConfigSettings();
 		foreach (long id in Objects.Keys)
 			if (id != 108 && id != long.MaxValue) Framework.OBJECTS_WITH_REFERENCES[id] = true;
 		string db = Path.Combine(root, "db", "Standard");
@@ -371,6 +450,14 @@ internal static class ObjectDBTsvIntegrationTests
 		Check(cn.Contains("ipairs(PORTALS) do ObjectNames[objectID] = \"门\"") &&
 			tw.Contains("[146] = \"門\"") && !tw.Contains("[147]") && !tw.Contains("[148]"),
 			"Shared parent, distinct child and ordinary duplicate across sources");
+		Check(tw.Contains("[149] = \"A\\\\tB\"") && tw.Contains("[150] = \"A\\tB\"") &&
+			de.Contains("[153] = \"A\\\\tB\"") && !de.Contains("[154]"), "Escapes and same-source deduplication");
+		Check(mx.Contains("[151] = \"A \\\"B\\\"]\"") && mx.Contains("[152] = [[A \"B\"]]"),
+			"Quoted names with boundary brackets");
+		Check(!tw.Contains("[155]") && !tw.Contains("[156]") && !mx.Contains("[155]") && !mx.Contains("[156]") &&
+			de.Contains("[157] = \"Siegel\"") && de.Contains("[158] = \"Tor\""), "Adjacent labels and partial names");
+		Check(en.Contains("[159] = \"Title\"") && tw.Contains("[159] = \"標題\"") && en.Contains("[160] = \"Only Lua\"") &&
+			(string)Text(159)["readable"] == "Metadata", "Keep nested readable out of locale output");
 		string debug = Path.Combine(root, ".contrib", "Debugging");
 		string objects = File.ReadAllText(Path.Combine(debug, "ObjectDB.lua"));
 		string dynamicObjects = File.ReadAllText(Path.Combine(debug, "ObjectDB (Dynamic).lua"));
@@ -379,15 +466,51 @@ internal static class ObjectDBTsvIntegrationTests
 		Check(!Directory.Exists("../.db/shared/objects/Dynamic"), "TSV produced a Dynamic file");
 	}
 
-	/** @brief Use the launcher's disposable root so the optional Lua 5.1 checks can open the generated files. */
+	/** @brief A referenced typo needs the object ID, whether Lua or TSV supplies English. */
+	private static void CheckInvalidLocale(string root, bool enabled)
+	{
+		Directory.CreateDirectory(Source);
+		File.WriteAllText(Path.Combine(Source, Retail), Header + Row(201, "Title"), Utf8);
+		Configure("{}", enabled);
+		Load(Source);
+		var typo = new Fields { { "zhTW", "錯誤" } };
+		if (!enabled) typo.Add("en", "Title");
+		// The first typo lacks English, the second is unreferenced. Neither is exported.
+		Merge(new Dictionary<long, object> {
+			{ 199, new Fields { { "text", new Fields { { "zhTW", "Skipped" } } } } },
+			{ 200, new Fields { { "text", new Fields { { "en", "Unused" }, { "zhTW", "Unused translation" } } } } },
+			{ 201, new Fields { { "text", typo } } }
+		});
+		Framework.OBJECTS_WITH_REFERENCES[199] = true;
+		Framework.OBJECTS_WITH_REFERENCES[201] = true;
+		var db = Directory.CreateDirectory(Path.Combine(root, "db", "Standard"));
+		try { Framework.Export(root, "Standard/", db); }
+		catch (InvalidDataException ex)
+		{
+			Check(ex.Message.Contains("ObjectDB[201].text.zhTW"), ex.Message);
+			Check(!File.Exists(Path.Combine(db.FullName, "NameDB.lua")), "Wrote names before validation");
+			return;
+		}
+		throw new InvalidOperationException("Missing ObjectDB locale diagnostic, TSV enabled: " + enabled);
+	}
+
+	/** @brief Each process exports once. The optional second argument selects a failing locale fixture. */
 	public static int Main(string[] args)
 	{
 		try
 		{
-			Check(args.Length == 1, "Expected an unused fixture path");
+			Check(args.Length == 1 || args.Length == 2, "Expected a fixture path and optional TSV flag");
 			string root = Path.GetFullPath(args[0]);
 			Check(!Directory.Exists(root), "Refusing to export over an existing directory");
 			Directory.SetCurrentDirectory(Directory.CreateDirectory(Path.Combine(root, ".contrib", ".tools")).FullName);
+			Framework.Automated = true;
+			Framework.SUPPORTED_LOCALES = Header.TrimEnd().Split('\t').Skip(1).ToArray();
+			if (args.Length == 2)
+			{
+				CheckInvalidLocale(root, bool.Parse(args[1]));
+				Console.WriteLine("ObjectDB invalid locale diagnostic passed, TSV enabled: " + args[1]);
+				return 0;
+			}
 			CheckDisabled();
 			CheckTargets();
 			CheckErrors();

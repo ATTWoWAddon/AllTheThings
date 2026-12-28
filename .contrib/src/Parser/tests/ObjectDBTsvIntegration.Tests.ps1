@@ -20,7 +20,7 @@ $parser = Get-Item -LiteralPath $ParserPath
 $compiler = Join-Path $env:WINDIR 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 if (!(Test-Path -LiteralPath $compiler -PathType Leaf)) { throw 'The x64 .NET Framework C# compiler was not found.' }
 
-# Bound both executable runs. An accidental interactive prompt must fail CI.
+# Bound every executable run. An accidental interactive prompt must fail CI.
 function Invoke-FixtureProcess([string] $Path, [string[]] $Arguments, [string] $Directory, [string] $Log) {
 	$process = Start-Process -FilePath $Path -ArgumentList $Arguments -WorkingDirectory $Directory -NoNewWindow -PassThru -RedirectStandardOutput $Log
 	try {
@@ -59,6 +59,14 @@ try {
 	Get-Content -LiteralPath $log
 	if ($code -ne 0) { throw "ObjectDB integration tests failed: $code" }
 
+	# The Parser advances through export stages only once. Isolate each bad
+	# locale fixture so the previous successful export cannot mask its error.
+	foreach ($enabled in 'true', 'false') {
+		$code = Invoke-FixtureProcess $testHost @("bad-locale-$enabled", $enabled) $fixture $log
+		Get-Content -LiteralPath $log
+		if ($code -ne 0) { throw "ObjectDB locale diagnostic failed with TSV=$enabled (exit $code)" }
+	}
+
 	$lua = Get-Command lua5.1 -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
 	if ($lua) {
 		& $lua.Source (Join-Path $PSScriptRoot 'ObjectDBTsvIntegration.Tests.lua') (Join-Path $fixture 'data') (Join-Path $PSScriptRoot '../../../.db/shared/.main.lua')
@@ -84,6 +92,22 @@ try {
 	if ($code -eq 0 -or !$message.Contains('Retail - ObjectDB.tsv, line 3: duplicate object ID') -or
 		(Test-Path -LiteralPath (Join-Path $fixture 'bad/db'))) {
 		throw "Parser did not stop before output on invalid TSV (exit $code). $message"
+	}
+
+	# The overlay inherits both the opt-in and Retail patch. Neither a missing
+	# Cataclysm file nor the corrupt Retail file may mask a target conflict.
+	$conflicts = @(
+		'{"db-relative":"Cata/","DataPhase":"CATA","PreProcessorTags":["ANYCLASSIC","CATA","IGNORE_ERRORS"]}'
+		'{"PreProcessorTags":["RETAIL","MOP_BEFORE_SOO","IGNORE_ERRORS"]}'
+	)
+	foreach ($overlay in $conflicts) {
+		[IO.File]::WriteAllText((Join-Path $tools 'overlay.config'), $overlay)
+		$code = Invoke-FixtureProcess $parserCopy @('auto', 'baseconfig=target.config', 'config=overlay.config') $tools $log
+		$message = [IO.File]::ReadAllText($log)
+		if ($code -eq 0 -or !$message.Contains('UseObjectDBTsv requires one supported build') -or
+			!$message.Contains('DataPatch=[12,0,0,1]') -or (Test-Path -LiteralPath (Join-Path $fixture 'bad/db'))) {
+			throw "Parser did not reject overlay $overlay before opening a TSV (exit $code). $message"
+		}
 	}
 } finally {
 	if (Test-Path -LiteralPath $fixture) { Remove-Item -LiteralPath $fixture -Recurse -Force }

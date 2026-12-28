@@ -39,38 +39,58 @@ namespace ATT
 		private static string ObjectDBFlavor()
 		{
 			string folder = ((string)Config["db-relative"])?.TrimEnd('/', '\\');
-			string phase = Config["DataPhase"];
-			int[] patch = Config["DataPatch"];
-			string[] tags = Config["PreProcessorTags"];
-			// Include unsupported expansion tags too. An inherited RETAIL tag
-			// must not hide a conflicting target such as WOD.
-			var targets = new HashSet<string>(tags);
-			targets.IntersectWith(FIRST_EXPANSION_PHASE.Keys.Concat(new[] { "RETAIL", "PTR", "PTR2", "BETA", "TALEBOUND" }));
-
-			// Both special Classic builds also define CLASSIC. Beta and Talebound
-			// inherit RETAIL, so only the live Standard output can select Retail.
-			if (targets.Contains("FOREVER") || targets.Contains("SEASON_OF_DISCOVERY"))
-				targets.Remove("CLASSIC");
-			string target = targets.Count == 1 ? targets.Single() : null;
-			// The project's Classic configs extend through TWW. From MID onward
-			// an expansion starts at ten times its patch major (MID 120, TLT 130).
-			// Check both inherited settings without pinning Retail to one expansion.
-			bool retailPhase = phase != null && FIRST_EXPANSION_PHASE.TryGetValue(phase, out int firstPhase)
-				&& firstPhase >= FIRST_EXPANSION_PHASE["MID"]
-				&& patch != null && patch.Length > 0 && firstPhase == 10L * patch[0];
-			return (target, folder, phase) switch
+			string phase = CURRENT_RELEASE_PHASE_NAME;
+			// ApplyConfigSettings normalizes both [12,1,7,build] and [120107] to
+			// 120107. The last four digits are the minor and patch components.
+			long major = CURRENT_SHORT_RELEASE_VERSION / 10000;
+			// Classic phase IDs do not encode a major version (TBC starts at 17).
+			// From MID onward, live Retail phases start at ten times the major.
+			string flavor = (folder, phase, major) switch
 			{
-				("RETAIL", "Standard", _) when retailPhase && !tags.Contains("ANYCLASSIC") => "Retail",
-				("CLASSIC", "Vanilla", "CLASSIC") => "Classic",
-				("SEASON_OF_DISCOVERY", "VanillaSOD", "SEASON_OF_DISCOVERY") => "Classic",
-				("FOREVER", "Camelot", "FOREVER") => "Forever",
-				("TBC", "TBC", "TBC") => "Burning Crusade",
-				("WRATH", "Wrath", "WRATH") => "Wrath",
-				("CATA", "Cata", "CATA") => "Cataclysm",
-				("MOP", "Mists", "MOP") => "Mists",
-				_ => throw new InvalidDataException($"UseObjectDBTsv requires one supported build. " +
-					$"db-relative='{folder}', DataPhase='{phase}', DataPatch=[{string.Join(",", patch ?? Array.Empty<int>())}], " +
-					$"PreProcessorTags=[{string.Join(", ", tags)}].")
+				("Standard", _, _) when CURRENT_RELEASE_PHASE >= FIRST_EXPANSION_PHASE["MID"]
+					&& CURRENT_RELEASE_PHASE == 10 * major => "Retail",
+				("Vanilla", "CLASSIC", 1) => "Classic",
+				("VanillaSOD", "SEASON_OF_DISCOVERY", 1) => "Classic",
+				("Camelot", "FOREVER", 1) => "Forever",
+				("TBC", "TBC", 2) => "Burning Crusade",
+				("Wrath", "WRATH", 3) => "Wrath",
+				("Cata", "CATA", 4) => "Cataclysm",
+				("Mists", "MOP", 5) => "Mists",
+				_ => null
+			};
+
+			// Auxiliary flags can enable another edition's Lua even when the
+			// primary tag is unambiguous. They cannot replace the primary tag.
+			string target = flavor == "Retail" ? "RETAIL" : phase;
+			var tags = PreProcessorTags;
+			if (flavor != null && tags.Contains(target) && tags.All(tag => IsObjectDBTagCompatible(tag, target)))
+				return flavor;
+
+			int[] patch = Config["DataPatch"];
+			throw new InvalidDataException($"UseObjectDBTsv requires one supported build. " +
+				$"db-relative='{folder}', DataPhase='{phase}', DataPatch=[{string.Join(",", patch ?? Array.Empty<int>())}], " +
+				$"PreProcessorTags=[{string.Join(", ", tags)}].");
+		}
+
+		/**
+		 * @brief Check a preprocessor tag against the selected primary build tag.
+		 * @note Both special Classic builds also define CLASSIC. Unrelated feature
+		 * flags are allowed, but a second expansion or a test client is not.
+		 */
+		private static bool IsObjectDBTagCompatible(string tag, string target)
+		{
+			if (tag == target) return true;
+			return tag switch
+			{
+				"RETAIL" or "PTR" or "PTR2" or "BETA" or "TALEBOUND" => false,
+				"ANYCLASSIC" => target != "RETAIL",
+				"CLASSIC" => target is "FOREVER" or "SEASON_OF_DISCOVERY",
+				"CLASSICERA" => target == "CLASSIC",
+				"SEASON_OF_MASTERY" => target == "SEASON_OF_DISCOVERY",
+				"CLASSIC_ANNIVERSARY" => target == "TBC",
+				"CAMELOT" => target == "FOREVER",
+				"MOP_BEFORE_SOO" => target == "MOP",
+				_ => !FIRST_EXPANSION_PHASE.ContainsKey(tag)
 			};
 		}
 
@@ -123,11 +143,9 @@ namespace ATT
 				string plain = Regex.Replace(english, @"\|c[0-9a-fA-F]{8}|\|r", "");
 				if (!ignoreWowhead && plain == english && !Regex.IsMatch(english, @"#[0-9]+|\bStep [0-9]+:"))
 					return false;
-				int index = plain.IndexOf(original, StringComparison.Ordinal);
-				if (index < 0) return false;
-				int end = index + original.Length;
-				return (index == 0 || char.IsWhiteSpace(plain[index - 1])) &&
-					(end == plain.Length || char.IsWhiteSpace(plain[end]));
+				// The markers themselves can delimit the name in Step 3:Gate or Seal#2.
+				// Still require a complete literal name, so Gate does not match Gateway.
+				return Regex.IsMatch(plain, @"(?:^|\s|\bStep [0-9]+:)" + Regex.Escape(original) + @"(?=$|\s|#[0-9])");
 			}
 
 			/** @brief Keep only actual Lua or harvested fields for opt-outs and source-like debug exports. */
@@ -139,11 +157,17 @@ namespace ATT
 			 * @param locale Child locale being considered for omission.
 			 * @param parent Locale the client would inherit.
 			 * @param name Their shared raw text, before quoting.
-			 * @return True for ordinary duplicates. Only Lua can supply an expression or placeholder.
+			 * @return True when omitting the child preserves the exported value.
 			 */
-			public bool CanInherit(string locale, string parent, string name) =>
-				IsLiteral(locale) == IsLiteral(parent) ||
-				(!IsExportStringRawAPI(name) && !IsExportStringVerbatim(name) && name != ObjectHarvester.TODO_NAME);
+			public bool CanInherit(string locale, string parent, string name)
+			{
+				if (IsLiteral(locale) == IsLiteral(parent)) return true;
+				if (IsExportStringRawAPI(name) || IsExportStringVerbatim(name) || name == ObjectHarvester.TODO_NAME)
+					return false;
+				// ExportStringValue can interpret Lua escapes or trim the outer
+				// brackets of a quoted name. ForExport preserves every TSV byte.
+				return !name.Contains("\\") && (!name.Contains("\"") || name.Trim('[', ']') == name);
+			}
 
 			/** @brief A later source owns this locale even when it supplies an empty or identical string. */
 			public void Override(string locale, object value)
