@@ -1524,10 +1524,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				i(227354, {	-- Corrupted Gloves and Belt Set
 					-- Ranged DPS
-					i(226918),	-- Deathmist Wraps
+					i(226911),	-- Deathmist Wraps
 					i(226905),	-- Deathmist Belt
 				}),
-				i(226911),	-- Deathmist Wraps
 			},
 		},
 		{	-- Saving the Best for Last

@@ -1202,7 +1202,6 @@ root(ROOTS.Instances, {
 							cost = {{ "i", 16703, 1 }},	-- Dreadmist Bracers
 						}),
 						i(226907),	-- Deathmist Bracers
-						i(226911),	-- Deathmist Wraps
 						i(226913),	-- Deathmist Bindings
 						i(226921),	-- Deathmist Wrists
 					},
@@ -1263,7 +1262,7 @@ root(ROOTS.Instances, {
 						}),
 						i(227354, {	-- Corrupted Gloves and Belt Set
 							-- Ranged DPS
-							i(226918),	-- Deathmist Wraps
+							i(226911),	-- Deathmist Wraps
 							i(226905),	-- Deathmist Belt
 						}),
 						i(227355, {	-- Wicked Gloves and Belt Set
