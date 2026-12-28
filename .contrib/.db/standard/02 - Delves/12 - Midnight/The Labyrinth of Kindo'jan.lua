@@ -641,12 +641,17 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 			groups = {
 				q(98842),	-- completion of 9 chambers in one run
 				q(99585),	-- Treasure Chest event
-				-- Completed right after opening a Sturdy Chest, next to the chest's own quest
-				-- TODO: find out what these track and whether they reset (100053-100055 might be more of them)
-				q(100051),	-- after Sturdy Chest 676639 (28.7, 23.1)
-				q(100052),	-- after Sturdy Chest 676648 (68.2, 34.1)
-				q(100056),	-- after Sturdy Chest 676586 (21.4, 36.7)
-				q(100057),	-- after Sturdy Chest 676641 (22.7, 12.2)
+				-- A second quest which some Sturdy Chests complete when opened, next to the chest's own quest
+				-- TODO: 100049 is probably one of these too, but nobody has reported it. Find out what they track and whether they reset
+				q(100050),	-- Sturdy Chest 676629 (26.4, 40.3)
+				q(100051),	-- Sturdy Chest 676639 (28.7, 23.1)
+				q(100052),	-- Sturdy Chest 676648 (68.2, 34.1)
+				q(100053),	-- Sturdy Chest 676585 (36.9, 69.9)
+				q(100054),	-- Sturdy Chest 676626 (27.3, 80.9) or 676627 (26.9, 80.9)
+				q(100055),	-- TODO: which Sturdy Chest? One of the five behind the Ice Wall, reported at 61.2, 44.0
+				q(100056),	-- Sturdy Chest 676586 (21.4, 36.7)
+				q(100057),	-- Sturdy Chest 676641 (22.7, 12.2)
+				q(100058),	-- TODO: which Sturdy Chest? One of the five behind the Ice Wall, reported at 61.2, 44.1
 			},
 		}),
 	}),
