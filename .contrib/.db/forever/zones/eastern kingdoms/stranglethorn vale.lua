@@ -33,7 +33,7 @@ local OnTooltipForBloodsail = [[function(t, tooltipInfo)
 		if reputation < 20999 then
 			addRepInfo(tooltipInfo, reputation, "Kill Booty Bay Bruisers.", 25, 20999, ]] .. HATED .. [[);
 		else
-			local repPerKill, remaining = addRepInfo(tooltipInfo, reputation, "Kill Jazzrik.", 5, 41999, 21000);
+			local repPerKill, remaining = addRepInfo(tooltipInfo, reputation, "Kill Jazzrik.", 1, 41999, 21000);
 			tooltipInfo[#tooltipInfo+1] = {
 				left = " 5.33 - 8.5 Minute respawn",
 				right = math.floor((remaining * 5.33) / 60.0) .. " - " .. math.ceil((remaining * 8.5) / 60.0) .. " Hours to go!",
