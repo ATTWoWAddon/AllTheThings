@@ -29,8 +29,8 @@ internal static class ObjectDBTsvTests
 		return string.Join("\t", fields) + "\n";
 	}
 
-	/** @brief Require the complete file to fail on the specified line and identify the reason. */
-	private static void Reject(byte[] bytes, int line, params string[] details)
+	/** @brief Require a failure on the specified line and return the diagnostic for field checks. */
+	private static string Reject(byte[] bytes, int line, params string[] details)
 	{
 		File.WriteAllBytes(FileName, bytes);
 		try
@@ -47,15 +47,23 @@ internal static class ObjectDBTsvTests
 				Check(ex.Message.IndexOf(detail, StringComparison.OrdinalIgnoreCase) >= 0,
 					"Missing '" + detail + "' in " + ex.Message);
 			++rejected;
-			return;
+			return ex.Message;
 		}
 		throw new InvalidOperationException("Accepted invalid input: " + string.Join(", ", details));
 	}
 
-	/** @brief Encode a malformed text fixture without adding a BOM or converting line endings. */
-	private static void Reject(string file, int line, params string[] details)
+	/** @brief Return the diagnostic for a text fixture encoded without a BOM or newline conversion. */
+	private static string Reject(string file, int line, params string[] details)
 	{
-		Reject(Utf8.GetBytes(file), line, details);
+		return Reject(Utf8.GetBytes(file), line, details);
+	}
+
+	/** @brief Match both field delimiters so ID 170 and locale deDE cannot pass for 17 and de. */
+	private static void RejectName(string file, int line, long id, string locale, params string[] details)
+	{
+		string message = Reject(file, line, details);
+		string context = "object ID " + id + ", locale " + locale + ":";
+		Check(message.Contains(context), "Missing '" + context + "' in " + message);
 	}
 
 	/** @brief Every edition can use the same ID. Each read must return only that edition's data. */
@@ -146,7 +154,7 @@ internal static class ObjectDBTsvTests
 		Reject("", 1, "header");
 		Reject(Row("2", "no header"), 1, "header");
 		Reject(Header.Replace("de\tes", "es\tde"), 1, "header");
-		Reject(Header.Replace("de", "en"), 1, "duplicate header", "en");
+		Reject(Header.Replace("de", "en"), 1, "duplicate header 'en'");
 		Reject(Header.Replace("en", "EN"), 1, "header");
 		Reject(Header.Replace("\ttw", ""), 1, "header");
 		Reject(Header.Replace("tw", "tw\textra"), 1, "header");
@@ -164,21 +172,22 @@ internal static class ObjectDBTsvTests
 	private static void CheckIds()
 	{
 		foreach (string id in new[] { "", "0", "-1", "+1", " 1", "1 ", "1.5", "1e2", "abc", "id", "２", "1\0", "9223372036854775808" })
-			Reject(Header + Row(id), 2, "invalid object ID");
-		Reject(Header + Row("2") + Row("02"), 3, "duplicate", "2");
-		Reject(Header + Row("10") + Row("2"), 3, "out of order", "10");
+			Reject(Header + Row(id), 2, "invalid object ID '" + id + "'");
+		Reject(Header + Row("2") + Row("02"), 3, "duplicate object ID 2.");
+		// The diagnostic must name the current ID first and the previous ID second.
+		Reject(Header + Row("10") + Row("2"), 3, "object ID 2 is out of order after 10.");
 	}
 
 	/** @brief Only escaped control characters are legal. Report the exact affected name. */
 	private static void CheckInvalidNames()
 	{
-		Reject(Header + Row("17", "ok", @"\q"), 2, "object ID 17", "locale de", "unknown escape", @"\q");
+		RejectName(Header + Row("17", "ok", @"\q"), 2, 17, "de", "unknown escape", @"\q");
 		// An unknown escape can span two UTF-16 code units. Report the whole character.
-		Reject(Header + Row("18", "ok", @"\😀"), 2, "object ID 18", "locale de", "unknown escape", "U+1F600");
-		Reject(Header + Row("21", "", "", "", "", "", "", "", "", "", "", "end\\"), 2, "object ID 21", "locale tw", "incomplete");
-		Reject(Header + Row("4", "\"a\tb\""), 2, "locale en", "U+0009");
+		RejectName(Header + Row("18", "ok", @"\😀"), 2, 18, "de", "unknown escape", "U+1F600");
+		RejectName(Header + Row("21", "", "", "", "", "", "", "", "", "", "", "end\\"), 2, 21, "tw", "incomplete");
+		RejectName(Header + Row("4", "\"a\tb\""), 2, 4, "en", "U+0009");
 		foreach (char control in new[] { '\0', '\u0001', '\u007f', '\u0085' })
-			Reject(Header + Row("7", "a" + control + "b"), 2, "object ID 7", "locale en", "control");
+			RejectName(Header + Row("7", "a" + control + "b"), 2, 7, "en", "control");
 	}
 
 	/** @brief A caller can stop after one row. A full read must reach the later error and release the file. */
@@ -189,7 +198,7 @@ internal static class ObjectDBTsvTests
 		Check(ObjectDBTsv.Read(".", "Retail").First().ObjectId == 1, "Eager validation");
 		// Opening exclusively is the assertion. A leaked reader would still hold the file.
 		using (File.Open(FileName, FileMode.Open, FileAccess.Read, FileShare.None)) { }
-		Reject(file, 3, "object ID 2", "locale en", "unknown escape");
+		RejectName(file, 3, 2, "en", "unknown escape");
 		Check(File.ReadAllText(FileName, Utf8) == file, "Input was rewritten");
 
 		// A byte error in a later row can arrive in the same read as the header.
