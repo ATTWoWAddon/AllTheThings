@@ -1745,6 +1745,9 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			}),
 			-- #if AFTER CATA
 			q(8249, {	-- Junkboxes Needed (Alterac Mountains)
+				-- #if AFTER TWW
+				description = "This is most efficiently done during Anniversary with Darkmoon Faire for 2x 10% rep buff. Might also stack with other reputation buffs from overlapping events like Pilgrim's Bounty and Winds of Mysterious Fortune. However, the 50% buff from Classic Timewalking WILL NOT apply.",
+				-- #endif
 				qgs = {
 					-- #if AFTER 4.3.0
 					7323,	-- Winstone Wolfe <The Wolf>
