@@ -5915,7 +5915,7 @@ q(3923,{coords=14130490501117,lvl=10,qg=9316,qi=11146,r=1,sourceQuest=3922}),
 q(5045,{coords=14130445505926,lvl=14,qg=3430,r=1,repeatable=1,sourceQuest=5052,g={
 qo(1,{cost={{"i",5075,4}}})}}),
 q(866,{coords=14130624003760,description="To access this quest, you must have at least 40 skill in Herbalism.",lvl=9,qg=3446,requireSkill=182,g={
-qo(1,{providers={{"i",5056}},requireSkill=182}),
+qo(1,{providers={{"i",5056},{"o",3724},{"o",3725},{"o",3726},{"o",3727},{"o",3729},{"o",3730}},requireSkill=182}),
 s(158141,5341,{b=1,f=5,loc=42,q=2,requireSkill=182})}}),
 q(78680,{c={9},coords=14130492005720,description="Climb each of the towers, you'll likely need a group or a friend capable of surviving long enough to give you about 3 seconds of uninterrupted looting time.",lvl=20,maps={1433,1439},phase=1605,qg=6247,sourceQuest=1740,g={
 qo(1,{coords=14330802004950,providers={{"i",210765},{"o",411710}}}),

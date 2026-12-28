@@ -1936,7 +1936,15 @@ maproot(KALIMDOR, THE_BARRENS, {
 				lvl = 9,
 				groups = {
 					objective(1, {	-- 0/8 Root Sample
-						provider = { "i", 5056 },	-- Root Sample
+						providers = {
+							{ "i", 5056 },	-- Root Sample
+							{ "o", 3724 },	-- Peacebloom
+							{ "o", 3725 },	-- Silverleaf
+							{ "o", 3726 },	-- Earthroot
+							{ "o", 3727 },	-- Mageroyal
+							{ "o", 3729 },	-- Briarthorn
+							{ "o", 3730 },	-- Bruiseweed
+						},
 					}),
 					i(5341),	-- Spore-Covered Tunic
 				},

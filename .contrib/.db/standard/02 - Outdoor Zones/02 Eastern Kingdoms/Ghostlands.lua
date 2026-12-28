@@ -1294,7 +1294,11 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(11, 11, 1),
 					groups = {
 						objective(1, {	-- 0/6 Underlight Ore
-							provider = { "i", 22634 },	-- Underlight Ore
+							providers = {
+								{ "i", 22634 },	-- Underlight Ore
+								{ "o", 181248 },	-- Copper Vein
+								{ "o", 181249 },	-- Tin Vein
+							},
 							-- Danny Donkey: Copper Vein (o:181248) and Tin Vein (o:181249) is also a provider of Underlight Ore.
 							crs = {
 								16334,	-- Blackpaw Gnoll

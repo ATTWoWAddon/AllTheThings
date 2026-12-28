@@ -6848,7 +6848,7 @@ q(3923,{coords=14130490501117,lvl=10,qg=9316,qi=11146,r=1,rwp=40003,sourceQuest=
 q(5045,{coords=14130445505926,lvl=14,qg=3430,r=1,repeatable=1,rwp=40003,sourceQuest=5052,g={
 qo(1,{cost={{"i",5075,4}}})}}),
 q(866,{coords=14130624003760,description="To access this quest, you must have at least 40 skill in Herbalism.",lvl=9,qg=3446,requireSkill=182,g={
-qo(1,{providers={{"i",5056}},requireSkill=182}),
+qo(1,{providers={{"i",5056},{"o",3724},{"o",3725},{"o",3726},{"o",3727},{"o",3729},{"o",3730}},requireSkill=182}),
 s(120387,5341,{b=1,f=5,loc=42,q=2,requireSkill=182})}}),
 q(894,{coords=14130629803721,lvl=10,qg=3442,qi=5088,rwp=40003}),
 q(900,{coords=14130524101160,lvl=10,providers={{"o",4141}},rwp=40003,sourceQuest=894,g={
@@ -12374,7 +12374,7 @@ qo(1,{providers={{"n",16334}}}),
 qo(2,{providers={{"n",16335}}}),
 qo(3,{providers={{"n",16337}}})}}),
 q(9207,{coords=19420314004830,lvl=11,qg=16293,r=1,g={
-qo(1,{crs={16334,16335,16337},providers={{"i",22634}}})}}),
+qo(1,{crs={16334,16335,16337},providers={{"i",22634},{"o",181248},{"o",181249}}})}}),
 q(9174,{coords=19420722001910,lvl=10,qg=16201,r=1,sourceQuest=9157,g={
 qo(1,{coords=19420713001490,cr=16292,providers={{"i",22675},{"o",181157}}})}}),
 q(9156,{coords=19420483003160,lvl=9,providers={{"o",181147}},r=1,g={
