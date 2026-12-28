@@ -1,6 +1,7 @@
 -- Run from the repository root: lua5.1 tests/battle-pet-progression.lua
 -- Exercises the Max Copies and Max Level & Rare battle pet rules without the game UI, including pets of the other
--- faction (the game doesn't tell their level), corrected copy limits and the count of species which aren't owned.
+-- faction (the game doesn't tell their level), corrected copy limits, the count of species which aren't owned and the
+-- progress shown behind the name of a species.
 assert(_VERSION == "Lua 5.1", "These tests require Lua 5.1")
 local root = arg[1] or "."
 local total = 0
@@ -21,6 +22,7 @@ local helpers = source:sub(first, last - 1) .. [[
 PetIDSpeciesIDHelper = KnownPets
 return { IsSpeciesSaved = IsSpeciesSaved, GetProgressionProgress = GetProgressionProgress, ScanMaxedCopies = ScanMaxedCopies,
 	OnSetVisibility = OnSetVisibilityForMissingCopies, GetCopyProgress = GetCopyProgress,
+	GetText = GetSpeciesProgressText,
 	ForgetOwned = function(id) CollectedSpeciesHelper[id] = nil end,	-- like PET_JOURNAL_PET_DELETED
 	SetKnown = function(known) KnownMaxedCounts = known end }
 ]]
@@ -32,7 +34,10 @@ local function fixture(settings, species, journal, listed)
 		KnownPets = {},
 		Enum = { PetJournalError = { None = 0, InvalidFaction = 3 } },
 		C_PetJournal = { GetPetSummonInfo = function(petID) local p = journal[petID]; return not p[4], p[4] and 3 or 0 end },
-		app = { Settings = { Get = function(_, key) return settings[key] end } },
+		app = { Settings = { Get = function(_, key) return settings[key] end },
+			Modules = { Color = { Colorize = function(text) return text end, GetProgressColor = function() end } } },
+		-- (by item quality: a level is shown as e.g. blue25)
+		ITEM_QUALITY_COLORS = { [0] = { hex = "gray" }, { hex = "white" }, { hex = "green" }, { hex = "blue" } },
 		C_PetJournal_GetNumCollectedInfo = function(id) local s = species[id]; if s then return s[1], s[2] end return 0, 3 end,
 		C_PetJournal_GetPetInfoBySpeciesID = function(id) local s = species[id]; return "Name", 1, 1, nil, nil, "", nil, s and s[3] end,
 		C_PetJournal_GetNumPets = function() return #listed end,
@@ -131,4 +136,36 @@ check(Copies(20) == "0/3" and Copies(21) == "0/1" and Copies(4811) == "0/1", "sp
 check(Copies(22) == nil and Copies(23) == nil, "nothing for 1/1, or without a known limit")
 h = fixture({}, limits, {}, {})
 check(Copies(20) == nil, "nothing with Max Copies off")
+
+-- The progress shown behind the name
+local shown = { [30] = { 2, 3, true }, [31] = { 3, 3, true }, [32] = { 1, 1, true }, [33] = { 2, 3, false }, [34] = { 0, 3, true }, [35] = { 6, 3, true }, [36] = { 1, 3, true } }
+local owned = {
+	a = { 30, 15, 4 }, b = { 30, 25, 4 },
+	c = { 31, 25, 4 }, d = { 31, 25, 4 }, e = { 31, 25, 4 },
+	f = { 32, 7, 1 },
+	g = { 35, 1, 2 }, h = { 35, 2, 2 }, i = { 35, 3, 2 }, j = { 35, 4, 2 }, k = { 35, 5, 2 }, l = { 35, 6, 2 },
+	m = { 36, nil, nil, true },
+}
+local ids = { "a", "b", "c", "d", "e", "f", "g", "h", "i", "j", "k", "l", "m" }
+local function Text(id) return ((h.GetText(id) or "nothing"):gsub("|r", "")) end
+h = fixture({ [PROGRESSION] = true, [COPIES] = true }, shown, owned, ids)
+check(Text(30) == "1/3 25 Rare: blue25, blue15", "both: one count, then the level of each copy in its quality color, highest first")
+check(Text(31) == "3/3 25 Rare", "both: no levels once every copy is done")
+check(Text(33) == "2/3" and Text(34) == "0/3", "both: the copies count for pets that can't battle or aren't owned")
+check(Text(35) == "0/3 25 Rare", "too many copies to list are only counted")
+check(Text(36) == "1/3", "a copy whose level can't be read isn't listed")
+owned.a[2] = 16
+local countsChanged, levelsChanged = h.ScanMaxedCopies()
+check(not countsChanged and levelsChanged and Text(30) == "1/3 25 Rare: blue25, blue16", "a level up is noticed without a count change")
+countsChanged, levelsChanged = h.ScanMaxedCopies()
+check(not countsChanged and not levelsChanged, "and nothing when all stayed the same")
+owned.b[2], owned.b[3], owned.a[2], owned.a[3] = 9, 3, 25, 2
+h.ScanMaxedCopies()
+check(Text(30) == "0/3 25 Rare: white25, green9", "each level has the color of its own quality")
+h = fixture({ [PROGRESSION] = true }, shown, owned, ids)
+check(Text(32) == "0/1 25 Rare: gray7" and Text(31) == "3/1 25 Rare", "Max Level & Rare alone")
+h = fixture({ [COPIES] = true }, shown, owned, ids)
+check(Text(30) == "2/3" and Text(32) == "nothing", "Max Copies alone only counts copies")
+h = fixture({}, shown, owned, ids)
+check(Text(30) == "nothing", "nothing without the options")
 print("Battle pet progression tests passed: " .. total .. " checks")

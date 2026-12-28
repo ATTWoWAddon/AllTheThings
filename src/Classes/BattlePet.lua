@@ -109,6 +109,27 @@ local PetIDSpeciesIDHelper
 local MaxedSpeciesHelper, MaxedSpeciesScanned = {}, nil
 -- [speciesID] = how many owned copies the game told level and quality of (filled by ScanMaxedCopies)
 local ReadableSpeciesHelper = {}
+-- [speciesID] = the level and quality of each of those copies, for the rows (filled by ScanMaxedCopies). Packed into
+-- one number instead of a table per species: 3 digits a copy, level * 10 + quality, highest first
+local CopyLevelsHelper = {}
+-- (a number holds 5 copies exactly; more than that aren't listed)
+local MAX_LISTED_COPIES = 5
+local function AddCopyLevel(packed, level, quality)
+	local code = level * 10 + quality
+	if not packed then return code end
+	-- keep them sorted, so the same copies always give the same number
+	local result, scale = 0, 1
+	while packed > 0 do
+		local other = packed % 1000
+		if code and code <= other then
+			result, scale, code = result + code * scale, scale * 1000, nil
+		end
+		result, scale = result + other * scale, scale * 1000
+		packed = (packed - other) / 1000
+	end
+	if code then result = result + code * scale end
+	return result
+end
 -- [speciesID] = the level 25 Rare count from the last time every owned copy could be read, on any character.
 -- The game doesn't tell the level of pets which are locked to the other faction (e.g. Horde Fanatic for the Alliance),
 -- so their count comes from here. Kept account-wide, see OnSavedVariablesAvailable.
@@ -120,7 +141,8 @@ local function IsPetOfOtherFaction(petID)
 	local _, reason = GetPetSummonInfo(petID)
 	return reason ~= nil and reason == PetJournalError.InvalidFaction
 end
--- Counts the level 25 Rare copies of every species; returns whether any count changed since the last scan.
+-- Counts the level 25 Rare copies of every species; returns whether any count changed since the last scan,
+-- and whether the level or quality of any copy did.
 -- The journal list only shows pets which pass its filters, so it only adds pet IDs; levels and quality are read by pet ID.
 local function ScanMaxedCopies()
 	local numPets = C_PetJournal_GetNumPets() or 0
@@ -130,7 +152,7 @@ local function ScanMaxedCopies()
 			PetIDSpeciesIDHelper[petID] = speciesID
 		end
 	end
-	local maxed, readable, released = {}, {}, nil
+	local maxed, readable, levels, released = {}, {}, {}, nil
 	for petID in pairs(PetIDSpeciesIDHelper) do
 		local speciesID, _, level, _, _, _, _, _, _, _, _, _, _, _, canBattle = C_PetJournal_GetPetInfoByPetID(petID)
 		if not speciesID then
@@ -139,11 +161,16 @@ local function ScanMaxedCopies()
 			released[#released + 1] = petID
 		elseif canBattle and level and level > 0 then
 			local rarity = select(5, C_PetJournal_GetPetStats(petID))
-			if level >= MAX_PET_LEVEL and rarity and rarity >= RARE_QUALITY then
+			local isMaxed = level >= MAX_PET_LEVEL and rarity and rarity >= RARE_QUALITY
+			if isMaxed then
 				maxed[speciesID] = (maxed[speciesID] or 0) + 1
-				readable[speciesID] = (readable[speciesID] or 0) + 1
-			elseif rarity and not IsPetOfOtherFaction(petID) then
-				readable[speciesID] = (readable[speciesID] or 0) + 1
+			end
+			if isMaxed or (rarity and not IsPetOfOtherFaction(petID)) then
+				local count = (readable[speciesID] or 0) + 1
+				readable[speciesID] = count
+				if count <= MAX_LISTED_COPIES then
+					levels[speciesID] = AddCopyLevel(levels[speciesID], level, rarity)
+				end
 			end
 		end
 	end
@@ -167,8 +194,15 @@ local function ScanMaxedCopies()
 			end
 		end
 	end
-	MaxedSpeciesHelper, ReadableSpeciesHelper, MaxedSpeciesScanned = maxed, readable, true
-	return changed
+	local levelsChanged = changed
+	if not levelsChanged then
+		-- (a copy which is gone changes the owned count, which refreshes the windows by itself)
+		for speciesID,packed in pairs(levels) do
+			if CopyLevelsHelper[speciesID] ~= packed then levelsChanged = true; break; end
+		end
+	end
+	MaxedSpeciesHelper, ReadableSpeciesHelper, CopyLevelsHelper, MaxedSpeciesScanned = maxed, readable, levels, true
+	return changed, levelsChanged
 end
 -- Returns the level 25 Rare count, or nil when copies can't be read here and no character has read them yet
 local function GetMaxedCount(speciesID)
@@ -207,6 +241,40 @@ end
 -- e.g. "1/3 25 Rare"
 local function GetProgressionText(maxed, needed)
 	return GetCopyProgressText(maxed, needed) .. " " .. MAX_PET_LEVEL .. " " .. (_G["BATTLE_PET_BREED_QUALITY" .. RARE_QUALITY] or "Rare")
+end
+-- Returns the level of each owned copy in the color of its quality, highest first (e.g. "25, 15").
+-- Nothing is returned when the level of a copy isn't known, or there are too many copies to list
+local function GetCopyLevelsText(speciesID)
+	local packed, count = CopyLevelsHelper[speciesID], ReadableSpeciesHelper[speciesID]
+	if not packed or count > MAX_LISTED_COPIES or count < CollectedSpeciesHelper[speciesID] then return end
+	local text
+	while packed > 0 do
+		local code = packed % 1000
+		local quality = code % 10
+		-- (pet qualities start at 1, item qualities at 0)
+		local color = ITEM_QUALITY_COLORS[quality - 1]
+		local level = (code - quality) / 10
+		level = color and (color.hex .. level .. "|r") or level
+		text = text and (level .. ", " .. text) or level
+		packed = (packed - code) / 1000
+	end
+	return text
+end
+-- Returns the progress shown behind the name of a species, if any.
+-- Max Copies: how many copies are owned (e.g. 2/3)
+-- Max Level & Rare: how many copies are level 25 and Rare, and until that is enough the level of each owned copy in the
+-- color of its quality (e.g. 0/1 25 Rare: 18). With both options on this replaces the owned count (e.g. 1/3 25 Rare: 25, 15)
+local function GetSpeciesProgressText(speciesID)
+	if CollectedSpeciesHelper[speciesID] > 0 then
+		local maxed, needed = GetProgressionProgress(speciesID)
+		if maxed then
+			local text = GetProgressionText(maxed, needed)
+			local levels = maxed < needed and GetCopyLevelsText(speciesID)
+			return levels and (text .. ": " .. levels) or text
+		end
+	end
+	local owned, limit = GetCopyProgress(speciesID)
+	if owned then return GetCopyProgressText(owned, limit) end
 end
 -- Whether an owned species counts as 'saved' under the Max Copies and Max Level & Rare options
 local function IsSpeciesSaved(speciesID)
@@ -281,21 +349,8 @@ app.CreateSpecies = app.CreateClass(CLASSNAME, KEY, {
 	text = function(t)
 		local text = t.link or cache.GetCachedField(t, "text", CacheInfo);
 		if not text then return text end
-		local id = t[KEY]
-		-- Show the owned count (e.g. 2/3), and once a copy is owned the level 25 Rare count (e.g. 1/3 25 Rare)
-		local parts
-		local owned, limit = GetCopyProgress(id)
-		if owned then parts = GetCopyProgressText(owned, limit) end
-		local maxed, needed
-		if CollectedSpeciesHelper[id] > 0 then maxed, needed = GetProgressionProgress(id) end
-		if maxed then
-			local progression = GetProgressionText(maxed, needed)
-			parts = parts and (parts .. ", " .. progression) or progression
-		end
-		if parts then
-			return text .. " (" .. parts .. ")"
-		end
-		return text
+		local progress = GetSpeciesProgressText(t[KEY])
+		return progress and (text .. " (" .. progress .. ")") or text
 	end,
 	OnSetVisibility = function(t)
 		if IsTrackingCopiesOrProgression() then
@@ -429,10 +484,15 @@ app.AddEventRegistration("PET_JOURNAL_PET_DELETED", function(petID, speciesID)
 end)
 -- Levels and quality change through battles, Battle-Stones and level-up items, which all update the journal.
 -- With level and quality tracked, re-scan shortly after and refresh the windows only when a level 25 Rare count changed.
+-- When only a level or quality did, the rows are just drawn again.
 if C_PetJournal_GetPetStats then
 	local function RescanMaxedCopies()
-		if IsTrackingMaxProgression() and MaxedSpeciesScanned and ScanMaxedCopies() then
+		if not IsTrackingMaxProgression() or not MaxedSpeciesScanned then return end
+		local countsChanged, levelsChanged = ScanMaxedCopies()
+		if countsChanged then
 			RefreshCopyCounts()
+		elseif levelsChanged then
+			app.CallbackEvent("OnRedrawWindows")
 		end
 	end
 	app.AddEventRegistration("PET_JOURNAL_LIST_UPDATE", function()

@@ -150,7 +150,7 @@ index.
 | [warband-cache.lua](../../tests/warband-cache.lua) | [Warband scans](../../src/Modules/WarbandCache.lua) exclude repeatable, account-wide, and already attributed quests. |
 | [auction-vendor-prices.lua](../../tests/auction-vendor-prices.lua) | The [Auctions window](../../src/UI/Windows/Auctions.lua) applies its price limits, and Hide Overpriced Vendor Items only limits what a vendor sells to everyone for gold. |
 | [battle-pet-coords.lua](../../tests/battle-pet-coords.lua) | The [Battle Pets window][pet-window] combines coordinates from sources and NPCs without duplicates or changes to the source records. |
-| [battle-pet-progression.lua](../../tests/battle-pet-progression.lua) | [Pet collection rules][pets] apply Max Copies and Max Level & Rare settings. |
+| [battle-pet-progression.lua](../../tests/battle-pet-progression.lua) | [Pet collection rules][pets] apply Max Copies and Max Level & Rare settings, and rows show the progress. |
 | [retail-profession-ranks.lua](../../tests/retail-profession-ranks.lua) | The [Tradeskills window](../../src/UI/Windows/Retail/Tradeskills.lua) [schedules refreshes][callback] for personal ranks, ignores other players' views, and handles missing recipe APIs. |
 | [rare-macro-world-bosses.lua](../../tests/rare-macro-world-bosses.lua) | The [Rare Target Macro](../../src/Modules/RareMacro.lua) lists the Rares of a zone and the world bosses from before Mists of Pandaria. |
 | [retail-learned-recipes.lua](../../tests/retail-learned-recipes.lua) | Opening a profession in the [Tradeskills window](../../src/UI/Windows/Retail/Tradeskills.lua) removes unlearned recipes, but keeps those whose spell the character still knows. |
