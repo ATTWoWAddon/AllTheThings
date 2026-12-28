@@ -2,6 +2,7 @@ using System;
 using System.IO;
 using System.Linq;
 using System.Text;
+using System.Text.RegularExpressions;
 using ATT;
 
 // The Windows suite compiles this host with the .NET Framework C# 5 compiler.
@@ -38,7 +39,8 @@ internal static class ObjectDBTsvTests
 		}
 		catch (InvalidDataException ex)
 		{
-			Check(ex.Message.Contains(FileName) && ex.Message.Contains("line " + line), ex.Message);
+			// Match the full line number so a report for line 20 cannot pass a check for line 2.
+			Check(ex.Message.Contains(FileName) && Regex.IsMatch(ex.Message, @"\bline " + line + @"\b"), ex.Message);
 			foreach (string detail in details)
 				Check(ex.Message.IndexOf(detail, StringComparison.OrdinalIgnoreCase) >= 0,
 					"Missing '" + detail + "' in " + ex.Message);
