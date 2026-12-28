@@ -102,7 +102,8 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				classes = { DRUID },
 				lvl = 10,
 			}),
-			q(98731, {	-- Blessings of the Great Cat Spirit
+			q(98731, {	-- Blessings of the Great Cat Spirit [A]
+				sourceQuest = 98396,	-- The Great Cat Spirit (3/3) [A]
 				qg = 11957,	-- Great Cat Spirit
 				coord = { 54.5, 74.8, MAP.MOONGLADE },
 				races = { NIGHTELF },
@@ -110,9 +111,10 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
-			q(98739, {	-- Blessings of the Great Cat Spirit
+			q(98739, {	-- Blessings of the Great Cat Spirit [H]
+				sourceQuest = 98342,	-- The Great Cat Spirit (3/3) [H]
 				qg = 11957,	-- Great Cat Spirit
-				coord = { 58.39, 73.52, MAP.MOONGLADE },
+				coord = { 54.5, 75.0, MAP.MOONGLADE },
 				races = { TAUREN },
 				classes = { DRUID },
 				lvl = 20,
@@ -142,8 +144,8 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 							{ "n", 12138 },	-- Lunaclaw
 							{ "n", 12144 },	-- Lunaclaw Spirit
 							{ "o", 177525 },	-- Moonkin Stone
+							{ "i", 15208 },	-- Cenarion Moondust
 						},
-						cost = { { "i", 15208, 1 } },	-- Cenarion Moondust
 						coord = { 43.0, 45.0, MAP.DARKSHORE },
 					}),
 					{
@@ -193,8 +195,8 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 							{ "n", 12138 },	-- Lunaclaw
 							{ "n", 12144 },	-- Lunaclaw Spirit
 							{ "o", 177525 },	-- Moonkin Stone
+							{ "i", 15710 },	-- Cenarion Lunardust
 						},
-						cost = { { "i", 15710, 1 } },	-- Cenarion Lunardust
 						coord = { 42.0, 60.0, MAP.THE_BARRENS },
 					}),
 					{
@@ -399,34 +401,7 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				races = HORDE_ONLY,
 				lvl = 54,
 			}),
-			q(98340, {	-- The Great Cat Spirit
-				qg = 3033,	-- Turak Runetotem <Druid Trainer>
-				coord = { 76.4, 27.6, MAP.THUNDER_BLUFF },
-				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = { TAUREN },
-				classes = { DRUID },
-				lvl = 20,
-			}),
-			q(98342, {	-- The Great Cat Spirit
-				qg = 11957,	-- Great Cat Spirit
-				coord = { 58.39, 73.52, MAP.MOONGLADE },
-				races = { TAUREN },
-				classes = { DRUID },
-				lvl = 20,
-				timeline = { TIMELINE.ADDED_1_60_1 },
-				groups = {
-					objective(1, {	-- Relic of the Fang
-						provider = { "i", 280502 },	-- Relic of the Fang (QI!)
-					}),
-					objective(2, {	-- Relic of the Claw
-						provider = { "i", 280679 },	-- Relic of the Claw (QI!)
-					}),
-					objective(3, {	-- Relic of the Silent Shadow
-						provider = { "i", 280680 },	-- Relic of the Silent Shadow (QI!)
-					}),
-				},
-			}),
-			q(98393, {	-- The Great Cat Spirit
+			q(98393, {	-- The Great Cat Spirit (1/3) [A]
 				qg = 4217,	-- Mathrengyl Bearwalker
 				coord = { 35.2, 8.0, MAP.DARNASSUS },
 				races = { NIGHTELF, SKYBORNE_ALLIANCE },
@@ -434,7 +409,8 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
-			q(98394, {	-- The Great Cat Spirit
+			q(98394, {	-- The Great Cat Spirit (2/3) [A]
+				sourceQuest = 98393,	-- The Great Cat Spirit (1/3) [A]
 				qg = 11802,	-- Dendrite Starblaze
 				coord = { 56.21, 30.64, MAP.MOONGLADE },
 				races = { NIGHTELF },
@@ -442,27 +418,51 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
-			q(98396, {	-- The Great Cat Spirit
-				sourceQuests = { 98394 },	-- The Great Cat Spirit
+			q(98396, {	-- The Great Cat Spirit (3/3) [A]
+				sourceQuest = 98394,	-- The Great Cat Spirit (2/3) [A]
 				qg = 11957,	-- Great Cat Spirit
-				coord = { 58.39, 73.52, MAP.MOONGLADE },
+				coord = { 54.5, 75.0, MAP.MOONGLADE },
 				races = { NIGHTELF },
 				classes = { DRUID },
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
-					objective(1, {	-- Relic of the Fang
-						provider = { "i", 280502 },	-- Relic of the Fang (QI!)
+					objective(1, {	-- 0/1 Relic of the Fang
+						providers = {
+							{ "i", 280502 },	-- Relic of the Fang (QI!)
+							{ "o", 672821 },	-- Relic of the Fang
+							{ "o", 673394 },	-- Great Cat Spirit Statue
+						},
+						coord = { 72.4, 66.0, MAP.MOONGLADE },
 					}),
-					objective(2, {	-- Relic of the Claw
-						provider = { "i", 280679 },	-- Relic of the Claw (QI!)
+					objective(2, {	-- 0/1 Relic of the Claw
+						providers = {
+							{ "i", 280679 },	-- Relic of the Claw (QI!)
+							{ "o", 673093 },	-- Relic of the Claw
+							{ "o", 673394 },	-- Great Cat Spirit Statue
+						},
+						coord = { 75.3, 67.3, MAP.MOONGLADE },
 					}),
-					objective(3, {	-- Relic of the Silent Shadow
-						provider = { "i", 280680 },	-- Relic of the Silent Shadow (QI!)
+					objective(3, {	-- 0/1 Relic of the Silent Shadow
+						providers = {
+							{ "i", 280680 },	-- Relic of the Silent Shadow (QI!)
+							{ "o", 673094 },	-- Relic of the Silent Shadow
+							{ "o", 673394 },	-- Great Cat Spirit Statue
+						},
+						coord = { 74.4, 65.4, MAP.MOONGLADE },
 					}),
 				},
 			}),
-			q(98405, {	-- The Great Cat Spirit
+			q(98340, {	-- The Great Cat Spirit (1/3) [H]
+				qg = 3033,	-- Turak Runetotem <Druid Trainer>
+				coord = { 76.4, 27.6, MAP.THUNDER_BLUFF },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				races = { TAUREN, SKYBORNE_HORDE },
+				classes = { DRUID },
+				lvl = 20,
+			}),
+			q(98405, {	-- The Great Cat Spirit (2/3) [H]
+				sourceQuest = 98340,	-- The Great Cat Spirit (1/3) [H]
 				qg = 11802,	-- Dendrite Starblaze
 				coord = { 56.21, 30.64, MAP.MOONGLADE },
 				races = { TAUREN },
@@ -470,8 +470,43 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
+			q(98342, {	-- The Great Cat Spirit (3/3) [H]
+				sourceQuest = 98405,	-- The Great Cat Spirit (2/3) [H]
+				qg = 11957,	-- Great Cat Spirit
+				coord = { 54.5, 75.0, MAP.MOONGLADE },
+				races = { TAUREN },
+				classes = { DRUID },
+				lvl = 20,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				groups = {
+					objective(1, {	-- 0/1 Relic of the Fang
+						providers = {
+							{ "i", 280502 },	-- Relic of the Fang (QI!)
+							{ "o", 672821 },	-- Relic of the Fang
+							{ "o", 673394 },	-- Great Cat Spirit Statue
+						},
+						coord = { 72.4, 66.0, MAP.MOONGLADE },
+					}),
+					objective(2, {	-- 0/1 Relic of the Claw
+						providers = {
+							{ "i", 280679 },	-- Relic of the Claw (QI!)
+							{ "o", 673093 },	-- Relic of the Claw
+							{ "o", 673394 },	-- Great Cat Spirit Statue
+						},
+						coord = { 75.3, 67.3, MAP.MOONGLADE },
+					}),
+					objective(3, {	-- 0/1 Relic of the Silent Shadow
+						providers = {
+							{ "i", 280680 },	-- Relic of the Silent Shadow (QI!)
+							{ "o", 673094 },	-- Relic of the Silent Shadow
+							{ "o", 673394 },	-- Great Cat Spirit Statue
+						},
+						coord = { 74.4, 65.4, MAP.MOONGLADE },
+					}),
+				},
+			}),
 			q(98341, {	-- The Great Windborne Cat Spirit
-				sourceQuest = 98340,	-- The Great Cat Spirit
+				sourceQuest = 98340,	-- The Great Cat Spirit (1/3) [H]
 				qg = 11802,	-- Dendrite Starblaze
 				coord = { 56.2, 30.4, MAP.MOONGLADE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -486,14 +521,29 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
-					objective(1, {	-- Relic of the Fang
-						provider = { "i", 280502 },	-- Relic of the Fang (QI!)
+					objective(1, {	-- 0/1 Relic of the Fang
+						providers = {
+							{ "i", 280502 },	-- Relic of the Fang (QI!)
+							{ "o", 672821 },	-- Relic of the Fang
+							{ "o", 673394 },	-- Great Cat Spirit Statue
+						},
+						coord = { 72.4, 66.0, MAP.MOONGLADE },
 					}),
-					objective(2, {	-- Relic of the Claw
-						provider = { "i", 280679 },	-- Relic of the Claw (QI!)
+					objective(2, {	-- 0/1 Relic of the Claw
+						providers = {
+							{ "i", 280679 },	-- Relic of the Claw (QI!)
+							{ "o", 673093 },	-- Relic of the Claw
+							{ "o", 673394 },	-- Great Cat Spirit Statue
+						},
+						coord = { 75.3, 67.3, MAP.MOONGLADE },
 					}),
-					objective(3, {	-- Relic of the Silent Shadow
-						provider = { "i", 280680 },	-- Relic of the Silent Shadow (QI!)
+					objective(3, {	-- 0/1 Relic of the Silent Shadow
+						providers = {
+							{ "i", 280680 },	-- Relic of the Silent Shadow (QI!)
+							{ "o", 673094 },	-- Relic of the Silent Shadow
+							{ "o", 673394 },	-- Great Cat Spirit Statue
+						},
+						coord = { 74.4, 65.4, MAP.MOONGLADE },
 					}),
 				},
 			}),
@@ -578,8 +628,10 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 14,
 				groups = {
 					objective(1, {	-- 0/1 Filled Cliffspring Falls Sampler
-						provider = { "i", 15845 },	-- Filled Cliffspring Falls Sampler
-						cost = { { "i", 15844, 1 } },	-- Empty Cliffspring Falls Sampler
+						providers = {
+							{ "i", 15845 },	-- Filled Cliffspring Falls Sampler
+							{ "i", 15844 },	-- Empty Cliffspring Falls Sampler
+						},
 						coord = { 54.9, 33.3, MAP.DARKSHORE },
 					}),
 				},
@@ -594,8 +646,10 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				lvl = 14,
 				groups = {
 					objective(1, {	-- 0/1 Filled Dreadmist Falls Sampler
-						provider = { "i", 15843 },	-- Filled Dreadmist Falls Sampler
-						cost = { { "i", 15842, 1 } },	-- Empty Dreadmist Falls Sampler
+						providers = {
+							{ "i", 15843 },	-- Filled Dreadmist Falls Sampler
+							{ "i", 15842 },	-- Empty Dreadmist Falls Sampler
+						},
 						coord = { 47.0, 18.0, MAP.THE_BARRENS },
 					}),
 				},
@@ -603,6 +657,7 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 			q(98397, {	-- To Darnassus
 				qg = 11802,	-- Dendrite Starblaze
 				coord = { 56.21, 30.64, MAP.MOONGLADE },
+				maps = { MAP.DARNASSUS },
 				races = { NIGHTELF, SKYBORNE_ALLIANCE },
 				classes = { DRUID },
 				lvl = 20,
@@ -611,6 +666,7 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 			q(98362, {	-- To Thunder Bluff
 				qg = 11802,	-- Dendrite Starblaze
 				coord = { 56.21, 30.64, MAP.MOONGLADE },
+				maps = { MAP.THUNDER_BLUFF },
 				races = { TAUREN, SKYBORNE_HORDE },
 				classes = { DRUID },
 				lvl = 20,
@@ -633,7 +689,6 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 							{ "i", 15877 },	-- Shrine Bauble
 							{ "o", 177785 },	-- Bauble Container
 						},
-						cost = { { "i", 15877, 1 } },	-- Shrine Bauble
 						coords = {
 							{ 54.1, 50.1, MAP.MOONGLADE },
 							{ 36.4, 40.2, MAP.MOONGLADE },
@@ -650,30 +705,46 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				}),
 				qg = 11799,	-- Tajarri
 				coord = { 36.4, 40.2, MAP.MOONGLADE },
+				maps = {
+					MAP.SILVERPINE_FOREST,
+					MAP.DARKSHORE,
+					MAP.THE_BARRENS,
+					MAP.WESTFALL,
+				},
 				classes = { DRUID },
 				lvl = 16,
 				groups = {
 					objective(1, {	-- 0/1 Pendant of the Sea Lion
-						provider = { "i", 15885 },	-- Pendant of the Sea Lion
-						cost = {
-							{ "i", 15882, 1 },	-- Half Pendant of Aquatic Endurance
-							{ "i", 15883, 1 },	-- Half Pendant of Aquatic Agility
+						providers = {
+							{ "i", 15885 },	-- Pendant of the Sea Lion
+							{ "i", 15882 },	-- Half Pendant of Aquatic Endurance
+							{ "i", 15883 },	-- Half Pendant of Aquatic Agility
 						},
 					}),
-					{
-						itemID = 15882,	-- Half Pendant of Aquatic Endurance
-						coords = {
-							{ 17.9, 33.0, MAP.WESTFALL },
-							{ 29.6, 29.5, MAP.SILVERPINE_FOREST },
+					o(177844, {	-- Strange Lockbox
+						coord = { 29.6, 29.5, MAP.SILVERPINE_FOREST },
+						groups = {
+							i(15882),	-- Half Pendant of Aquatic Endurance
 						},
-					},
-					{
-						itemID = 15883,	-- Half Pendant of Aquatic Agility
-						coords = {
-							{ 48.9, 11.3, MAP.DARKSHORE },
-							{ 56.7, 8.3, MAP.THE_BARRENS },
+					}),
+					o(177790, {	-- Strange Lockbox
+						coord = { 17.9, 33.0, MAP.WESTFALL },
+						groups = {
+							i(15882),	-- Half Pendant of Aquatic Endurance
 						},
-					},
+					}),
+					o(177792, {	-- Strange Lockbox
+						coord = { 48.9, 11.3, MAP.DARKSHORE },
+						groups = {
+							i(15883),	-- Half Pendant of Aquatic Agility
+						},
+					}),
+					o(177794, {	-- Strange Lockbox
+						coord = { 56.7, 8.3, MAP.THE_BARRENS },
+						groups = {
+							i(15883),	-- Half Pendant of Aquatic Agility
+						},
+					}),
 				},
 			},
 			q(6845, {	-- Uncovering Past Secrets
@@ -704,6 +775,17 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 			}),
 		}),
 		n(VENDORS, {
+			n(12021, {	-- Daeolyn Summerleaf <General Goods>
+				coord = { 45.0, 34.6, MAP.MOONGLADE },
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(7940, {	-- Darnall <Tailoring Supplies>
 				coord = { 51.6, 33.2, MAP.MOONGLADE },
 				groups = {
@@ -780,6 +862,14 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 			}),
 			n(12029, {	-- Narianna <Bowyer>
 				coord = { 53.2, 42.6, MAP.MOONGLADE },
+				sym = {{"select","itemID",
+					3027,	-- Heavy Recurve Bow
+					2506,	-- Hornwood Recurve Bow
+					2507,	-- Laminated Recurve Bow
+					2505,	-- Polished Shortbow
+					3026,	-- Reinforced Bow
+					2504,	-- Worn Shortbow
+				}},
 				groups = {
 					i(11308, {	-- Sylvan Shortbow
 						isLimited = true,

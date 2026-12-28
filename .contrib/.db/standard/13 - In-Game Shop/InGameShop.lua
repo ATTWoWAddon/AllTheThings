@@ -194,6 +194,19 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 				q(82809, {	-- Gryphons of a Feather
 					qg = 209681,	-- Squally
 					groups = {
+						objective(1, {	-- Speak with Kurdran Wildhammer
+							provider = { "n", 222277 },	-- Kurdran Wildhammer
+							coord = { 38.3, 94.9, VALDRAKKEN },
+						}),
+						objective(2, {	-- Flash found
+							provider = { "n", 224716 },	-- Flash
+						}),
+						objective(3, {	-- Gale found
+							provider = { "n", 224717 },	-- Gale
+						}),
+						objective(4, {	-- Thundo found
+							provider = { "n", 224718 },	-- Thundo
+						}),
 						i(224259),	-- Flash (PET!)
 						i(224261),	-- Gale (PET!)
 						i(224260),	-- Thundo (PET!)
@@ -218,6 +231,11 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		-- Battle.net 30th Anniversary bundle of old Recruit-a-Friend rewards, available until January 5th
 		i(46894, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Jade Tiger (PET!)
 		i(173296, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Rikki (PET!)
+
+		------ Build-A-Bundle ------
+		-- Choose 4 of 9 previously removed mounts and pets
+		i(72068, { timeline = { ADDED_12_1_7 } }),	-- Guardian Cub (PET!)
+		i(128426, { timeline = { ADDED_12_1_7 } }),	-- Nibbles (PET!)
 	}),
 	filter(BATTLE_PETS, bubbleDown({ u = REMOVED_FROM_GAME }, {	-- REMOVED --
 		pet(156, { timeline = { ADDED_9_0_5, REMOVED_9_1_5 } }),	-- Bananas (PET!)
@@ -420,8 +438,10 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 				q(81993, {	-- The Stormrider's Bond [Dragon Isle Version]
 					provider = { "n", 222277 },	-- Kurdran Wildhammer
 					coord = { 38.3, 94.9, VALDRAKKEN },
-					qi = 220737,	-- Storm Spirit (QI!)
 					groups = {
+						objective(1, {	-- 0/50 Storm Spirit
+							provider = { "i", 220737 },	-- Storm Spirit
+						}),
 						i(220710),	-- Champion Stormrider's Boots (COSMETIC!)
 						i(220709),	-- Champion Stormrider's Breastplate (COSMETIC!)
 						i(220716),	-- Champion Stormrider's Buckle (COSMETIC!)
@@ -459,7 +479,12 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 				q(83024, {	-- The Stormrider's Bond [Khaz Algar Version]
 					provider = { "n", 225347 },	-- Stormrider Bruelda
 					coord = { 35.3, 38.2, DORNOGAL },
-					sym = {{"select","questID",81993},{"pop"}},	-- The Stormrider's Bond [Dragon Isle Version]
+					sym = {{"select","questID",81993},{"pop"},{"is","itemID"}},	-- The Stormrider's Bond [Dragon Isle Version]
+					groups = {
+						objective(1, {	-- 0/50 Storm Spirit
+							provider = { "i", 220737 },	-- Storm Spirit
+						}),
+					},
 				}),
 				q(81994, {	-- A Sacred Connection [Dragon Isles Version]
 					sourceQuests = {
@@ -469,6 +494,9 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 					provider = { "n", 222277 },	-- Kurdran Wildhammer
 					coord = { 38.3, 94.9, VALDRAKKEN },
 					groups = {
+						objective(1, {	-- 0/500 Storm Spirit
+							provider = { "i", 220737 },	-- Storm Spirit
+						}),
 						i(220708),	-- Frenzied Stormrider's Breastplate (COSMETIC!)
 						i(220706),	-- Frenzied Stormrider's Buckle (COSMETIC!)
 						i(220705),	-- Frenzied Stormrider's Epaulets (COSMETIC!)
@@ -489,7 +517,12 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 				q(83025, {	-- A Sacred Connection [Khaz Algar Version]
 					provider = { "n", 225347 },	-- Stormrider Bruelda
 					coord = { 35.3, 38.2, DORNOGAL },
-					sym = {{"select","questID",81994},{"pop"}},	-- A Sacred Connection [Dragon Isle Version]
+					sym = {{"select","questID",81994},{"pop"},{"is","itemID"}},	-- A Sacred Connection [Dragon Isle Version]
+					groups = {
+						objective(1, {	-- 0/500 Storm Spirit
+							provider = { "i", 220737 },	-- Storm Spirit
+						}),
+					},
 				}),
 			},
 		}),
@@ -880,6 +913,16 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		-- Battle.net 30th Anniversary bundle of old Recruit-a-Friend rewards, available until January 5th
 		i(173297, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Explorer's Dunetrekker (MOUNT!)
 		i(173299, { timeline = { ADDED_12_1_7, "removed 12.1.7.99999" } }),	-- Explorer's Jungle Hopper (MOUNT!)
+
+		------ Build-A-Bundle ------
+		-- Choose 4 of 9 previously removed mounts and pets
+		i(258423, { timeline = { ADDED_12_1_7 } }),	-- Gargantuan Grrloc (MOUNT!)
+		i(203727, { timeline = { ADDED_12_1_7 } }),	-- Gleaming Moonbeast (MOUNT!)
+		i(258425, { timeline = { ADDED_12_1_7 } }),	-- Ginormous Grrloc (MOUNT!)
+		i(112327, { timeline = { ADDED_12_1_7 } }),	-- Grinning Reaver (MOUNT!)
+		i(258477, { timeline = { ADDED_12_1_7 } }),	-- Telix the Stormhorn (MOUNT!)
+		i(112326, { timeline = { ADDED_12_1_7 } }),	-- Warforged Nightmare (MOUNT!)
+		i(69846, { timeline = { ADDED_12_1_7 } }),	-- Winged Guardian (MOUNT!)
 	}),
 	filter(MOUNTS, bubbleDown({ u = REMOVED_FROM_GAME }, {	-- REMOVED --
 		i(207964, {	-- Alabaster Stormtalon (MOUNT!)

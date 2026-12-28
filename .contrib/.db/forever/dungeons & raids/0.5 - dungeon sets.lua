@@ -36,6 +36,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
@@ -59,11 +72,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { DRUID },
 			cost = {
-				{ "i", 16714, 1 },	-- Wildheart Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Wildheart Bracers
+					cost = {{ "i", 16714, 1 }},	-- Wildheart Bracers
+				}),
 				i(226796),	-- Feralheart Wristguards
 				i(226788),	-- Feralheart Bands
 				i(226782),	-- Feralheart Bindings
@@ -83,13 +98,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { DRUID },
-			cost = {
-				{ "i", 16715, 1 },	-- Wildheart Boots
-				{ "i", 16719, 1 },	-- Wildheart Kilt
-				{ "i", 16718, 1 },	-- Wildheart Spaulders
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Wildheart Boots
+					cost = {{ "i", 16715, 1 }},	-- Wildheart Boots
+				}),
+				objective(2, {	-- 0/1 Wildheart Kilt
+					cost = {{ "i", 16719, 1 }},	-- Wildheart Kilt
+				}),
+				objective(3, {	-- 0/1 Wildheart Spaulders
+					cost = {{ "i", 16718, 1 }},	-- Wildheart Spaulders
+				}),
 				i(227359, {	-- Feline Boots, Legs, and Shoulders Set
 					i(226794),	-- Feralheart Walkers
 					i(226791),	-- Feralheart Trousers
@@ -133,12 +152,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { DRUID },
-			cost = {
-				{ "i", 16716, 1 },	-- Wildheart Belt
-				{ "i", 16717, 1 },	-- Wildheart Gloves
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Wildheart Belt
+					cost = {{ "i", 16716, 1 }},	-- Wildheart Belt
+				}),
+				objective(2, {	-- 0/1 Wildheart Gloves
+					cost = {{ "i", 16717, 1 }},	-- Wildheart Gloves
+				}),
 				i(227337, {	-- Feline Gloves and Belt Set
 					-- Feral DPS
 					i(226793),	-- Feralheart Fists
@@ -178,12 +199,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { DRUID },
-			cost = {
-				{ "i", 16720, 1 },	-- Wildheart Cowl
-				{ "i", 16706, 1 },	-- Wildheart Vest
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Wildheart Cowl
+					cost = {{ "i", 16720, 1 }},	-- Wildheart Cowl
+				}),
+				objective(2, {	-- 0/1 Wildheart Vest
+					cost = {{ "i", 16706, 1 }},	-- Wildheart Vest
+				}),
 				i(227383, {	-- Feline Helm and Chestpiece Set
 					-- Feral DPS
 					i(226792),	-- Feralheart Cap
@@ -216,6 +239,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
@@ -239,11 +275,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { HUNTER },
 			cost = {
-				{ "i", 16681, 1 },	-- Beaststalker's Bindings
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Beaststalker's Bindings
+					cost = {{ "i", 16681, 1 }},	-- Beaststalker's Bindings
+				}),
 				i(226885),	-- Beastmaster's Bindings
 			},
 		},
@@ -260,13 +298,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { HUNTER },
-			cost = {
-				{ "i", 16675, 1 },	-- Beaststalker's Boots
-				{ "i", 16678, 1 },	-- Beaststalker's Pants
-				{ "i", 16679, 1 },	-- Beaststalker's Mantle
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Beaststalker's Boots
+					cost = {{ "i", 16675, 1 }},	-- Beaststalker's Boots
+				}),
+				objective(2, {	-- 0/1 Beaststalker's Pants
+					cost = {{ "i", 16678, 1 }},	-- Beaststalker's Pants
+				}),
+				objective(3, {	-- 0/1 Beaststalker's Mantle
+					cost = {{ "i", 16679, 1 }},	-- Beaststalker's Mantle
+				}),
 				i(227366, {	-- Pursuer's Boots, Legs, and Shoulders Set
 					-- Ranged DPS
 					i(226881),	-- Beastmaster's Treads
@@ -291,12 +333,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { HUNTER },
-			cost = {
-				{ "i", 16680, 1 },	-- Beaststalker's Belt
-				{ "i", 16676, 1 },	-- Beaststalker's Gloves
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Beaststalker's Belt
+					cost = {{ "i", 16680, 1 }},	-- Beaststalker's Belt
+				}),
+				objective(2, {	-- 0/1 Beaststalker's Gloves
+					cost = {{ "i", 16676, 1 }},	-- Beaststalker's Gloves
+				}),
 				i(227341, {	-- Pursuer's Gloves and Belt Set
 					-- Ranged DPS
 					i(226883),	-- Beastmaster's Gauntlets
@@ -321,12 +365,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { HUNTER },
-			cost = {
-				{ "i", 16677, 1 },	-- Beaststalker's Cap
-				{ "i", 16674, 1 },	-- Beaststalker's Tunic
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Beaststalker's Cap
+					cost = {{ "i", 16677, 1 }},	-- Beaststalker's Cap
+				}),
+				objective(2, {	-- 0/1 Beaststalker's Tunic
+					cost = {{ "i", 16674, 1 }},	-- Beaststalker's Tunic
+				}),
 				i(227388, {	-- Pursuer's Helm and Chestpiece Set
 					-- Ranged DPS
 					i(226887),	-- Beastmaster's Cap
@@ -344,6 +390,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
@@ -367,11 +426,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { MAGE },
 			cost = {
-				{ "i", 16683, 1 },	-- Magister's Bindings
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Magister's Bindings
+					cost = {{ "i", 16683, 1 }},	-- Magister's Bindings
+				}),
 				i(226929),	-- Sorcerer's Bindings
 			},
 		},
@@ -388,13 +449,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { MAGE },
-			cost = {
-				{ "i", 16682, 1 },	-- Magister's Boots
-				{ "i", 16687, 1 },	-- Magister's Leggings
-				{ "i", 16689, 1 },	-- Magister's Mantle
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Magister's Boots
+					cost = {{ "i", 16682, 1 }},	-- Magister's Boots
+				}),
+				objective(2, {	-- 0/1 Magister's Leggings
+					cost = {{ "i", 16687, 1 }},	-- Magister's Leggings
+				}),
+				objective(3, {	-- 0/1 Magister's Mantle
+					cost = {{ "i", 16689, 1 }},	-- Magister's Mantle
+				}),
 				i(226931),	-- Sorcerer's Sandals
 				i(226933),	-- Sorcerer's Leggings
 				i(226936),	-- Sorcerer's Mantle
@@ -418,12 +483,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { MAGE },
-			cost = {
-				{ "i", 16685, 1 },	-- Magister's Belt
-				{ "i", 16684, 1 },	-- Magister's Gloves
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Magister's Belt
+					cost = {{ "i", 16685, 1 }},	-- Magister's Belt
+				}),
+				objective(2, {	-- 0/1 Magister's Gloves
+					cost = {{ "i", 16684, 1 }},	-- Magister's Gloves
+				}),
 				i(226934),	-- Sorcerer's Belt
 				i(226930),	-- Sorcerer's Gauntlets
 			},
@@ -445,12 +512,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { MAGE },
-			cost = {
-				{ "i", 16686, 1 },	-- Magister's Crown
-				{ "i", 16688, 1 },	-- Magister's Robes
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Magister's Crown
+					cost = {{ "i", 16686, 1 }},	-- Magister's Crown
+				}),
+				objective(2, {	-- 0/1 Magister's Robes
+					cost = {{ "i", 16688, 1 }},	-- Magister's Robes
+				}),
 				i(226935),	-- Sorcerer's Crown
 				i(226932),	-- Sorcerer's Robes
 			},
@@ -465,13 +534,28 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			classes = { PALADIN },
 			races = ALLIANCE_ONLY,
 			cost = {
-				{ "i", 16722, 1 },	-- Lightforge Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/15 Winterspring Blood Sample
 					provider = { "i", 21928 },	-- Winterspring Blood Sample
+					crs = {
+						  7445,	-- Elder Shardtooth
+						  7431,	-- Frostsaber
+						  7430,	-- Frostsaber Cub
+						  7433,	-- Frostsaber Huntress
+						  7434,	-- Frostsaber Pride Watcher
+						  7432,	-- Frostsaber Stalker
+						269276,	-- Kamuro
+						269275,	-- Kuroma
+						  7446,	-- Rabid Shardtooth
+						  7444,	-- Shardtooth Bear
+						  7443,	-- Shardtooth Mauler
+					},
+				}),
+				objective(2, {	-- 0/1 Lightforge Bracers
+					cost = {{ "i", 16722, 1 }},	-- Lightforge Bracers
 				}),
 				i(226985),	-- Soulforge Wristguards
 				i(226977),	-- Soulforge Bindings
@@ -482,12 +566,20 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			qg = 230317,	-- Mokvar
 			coord = { 35.0, 38.0, MAP.ORGRIMMAR },
 			timeline = { TIMELINE.ADDED_1_60_1 },
+			maps = { MAP.SILITHUS, MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			races = HORDE_ONLY,
 			cost = { { "g", 200000 } },	-- 20g
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/15 Silithus Venom Sample
 					provider = { "i", 22381 },	-- Silithus Venom Sample
+					crs = {
+						11739,	-- Rock Stalker
+						11738,	-- Sand Skitterer
+						11737,	-- Stonelash Flayer
+						11736,	-- Stonelash Pincer
+						11735,	-- Stonelash Scorpid
+					},
 				}),
 				objective(2, {	-- 0/1 Lightforge Bracers
 					provider = { "i", 16722 },	-- Lightforge Bracers
@@ -509,13 +601,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			classes = { PALADIN },
 			races = ALLIANCE_ONLY,
-			cost = {
-				{ "i", 16725, 1 },	-- Lightforge Boots
-				{ "i", 16728, 1 },	-- Lightforge Legplates
-				{ "i", 16729, 1 },	-- Lightforge Spaulders
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Lightforge Boots
+					cost = {{ "i", 16725, 1 }},	-- Lightforge Boots
+				}),
+				objective(2, {	-- 0/1 Lightforge Legplates
+					cost = {{ "i", 16728, 1 }},	-- Lightforge Legplates
+				}),
+				objective(3, {	-- 0/1 Lightforge Spaulders
+					cost = {{ "i", 16729, 1 }},	-- Lightforge Spaulders
+				}),
 				i(227368, {	-- Merciful Boots, Legs, and Shoulders Set
 					-- Holy
 					i(226983),	-- Soulforge Treads
@@ -586,12 +682,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			maps = { MAP.BLACKROCK_DEPTHS, MAP.STRATHOLME },
 			classes = { PALADIN },
 			races = ALLIANCE_ONLY,
-			cost = {
-				{ "i", 16723, 1 },	-- Lightforge Belt
-				{ "i", 16724, 1 },	-- Lightforge Gauntlets
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Lightforge Belt
+					cost = {{ "i", 16723, 1 }},	-- Lightforge Belt
+				}),
+				objective(2, {	-- 0/1 Lightforge Gauntlets
+					cost = {{ "i", 16724, 1 }},	-- Lightforge Gauntlets
+				}),
 				i(227343, {	-- Merciful Gloves and Belt Set
 					-- Holy
 					i(226982),	-- Soulforge Fists
@@ -652,12 +750,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			classes = { PALADIN },
 			races = ALLIANCE_ONLY,
-			cost = {
-				{ "i", 16727, 1 },	-- Lightforge Helm
-				{ "i", 16726, 1 },	-- Lightforge Breastplate
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Lightforge Helm
+					cost = {{ "i", 16727, 1 }},	-- Lightforge Helm
+				}),
+				objective(2, {	-- 0/1 Lightforge Breastplate
+					cost = {{ "i", 16726, 1 }},	-- Lightforge Breastplate
+				}),
 				i(227390, {	-- Merciful Helm and Chestpiece Set
 					-- Holy
 					i(226981),	-- Soulforge Crown
@@ -720,6 +820,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
@@ -743,11 +856,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { PRIEST },
 			cost = {
-				{ "i", 16697, 1 },	-- Devout Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Devout Bracers
+					cost = {{ "i", 16697, 1 }},	-- Devout Bracers
+				}),
 				i(226953),	-- Virtuous Wraps
 				i(226949),	-- Virtuous Bracers
 			},
@@ -766,13 +881,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { PRIEST },
-			cost = {
-				{ "i", 16691, 1 },	-- Devout Sandals
-				{ "i", 16694, 1 },	-- Devout Skirt
-				{ "i", 16695, 1 },	-- Devout Mantle
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Devout Sandals
+					cost = {{ "i", 16691, 1 }},	-- Devout Sandals
+				}),
+				objective(2, {	-- 0/1 Devout Skirt
+					cost = {{ "i", 16694, 1 }},	-- Devout Skirt
+				}),
+				objective(3, {	-- 0/1 Devout Mantle
+					cost = {{ "i", 16695, 1 }},	-- Devout Mantle
+				}),
 				i(227371, {	-- Dawn Boots, Legs, and Shoulders Set
 					-- Healer
 					i(226952),	-- Virtuous Sandals
@@ -804,12 +923,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { PRIEST },
-			cost = {
-				{ "i", 16696, 1 },	-- Devout Belt
-				{ "i", 16692, 1 },	-- Devout Gloves
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Devout Belt
+					cost = {{ "i", 16696, 1 }},	-- Devout Belt
+				}),
+				objective(2, {	-- 0/1 Devout Gloves
+					cost = {{ "i", 16692, 1 }},	-- Devout Gloves
+				}),
 				i(227346, {	-- Dawn Gloves and Belt Set
 					-- Healer
 					i(226950),	-- Virtuous Mitts
@@ -839,12 +960,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { PRIEST },
-			cost = {
-				{ "i", 16693, 1 },	-- Devout Crown
-				{ "i", 16690, 1 },	-- Devout Robe
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Devout Crown
+					cost = {{ "i", 16693, 1 }},	-- Devout Crown
+				}),
+				objective(2, {	-- 0/1 Devout Robe
+					cost = {{ "i", 16690, 1 }},	-- Devout Robe
+				}),
 				i(227393, {	-- Dawn Helm and Chestpiece Set
 					-- Healer
 					i(226947),	-- Virtuous Crown
@@ -867,6 +990,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
@@ -890,11 +1026,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { ROGUE },
 			cost = {
-				{ "i", 16710, 1 },	-- Shadowcraft Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Shadowcraft Bracers
+					cost = {{ "i", 16710, 1 }},	-- Shadowcraft Bracers
+				}),
 				i(226830),	-- Darkmantle Bracers
 			},
 		},
@@ -908,13 +1046,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { ROGUE },
-			cost = {
-				{ "i", 16711, 1 },	-- Shadowcraft Boots
-				{ "i", 16709, 1 },	-- Shadowcraft Pants
-				{ "i", 16708, 1 },	-- Shadowcraft Spaulders
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Shadowcraft Boots
+					cost = {{ "i", 16711, 1 }},	-- Shadowcraft Boots
+				}),
+				objective(2, {	-- 0/1 Shadowcraft Pants
+					cost = {{ "i", 16709, 1 }},	-- Shadowcraft Pants
+				}),
+				objective(3, {	-- 0/1 Shadowcraft Spaulders
+					cost = {{ "i", 16708, 1 }},	-- Shadowcraft Spaulders
+				}),
 				i(227373, {	-- Thrill's Boots, Legs, and Shoulders Set
 					-- Melee DPS
 					i(226831),	-- Darkmantle Footpads
@@ -939,12 +1081,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { ROGUE },
-			cost = {
-				{ "i", 16713, 1 },	-- Shadowcraft Belt
-				{ "i", 16712, 1 },	-- Shadowcraft Gloves
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Shadowcraft Belt
+					cost = {{ "i", 16713, 1 }},	-- Shadowcraft Belt
+				}),
+				objective(2, {	-- 0/1 Shadowcraft Gloves
+					cost = {{ "i", 16712, 1 }},	-- Shadowcraft Gloves
+				}),
 				i(227348, {	-- Thrill's Gloves and Belt Set
 					-- Melee DPS
 					i(226828),	-- Darkmantle Grips
@@ -969,12 +1113,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { ROGUE },
-			cost = {
-				{ "i", 16707, 1 },	-- Shadowcraft Cap
-				{ "i", 16721, 1 },	-- Shadowcraft Tunic
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Shadowcraft Cap
+					cost = {{ "i", 16707, 1 }},	-- Shadowcraft Cap
+				}),
+				objective(2, {	-- 0/1 Shadowcraft Tunic
+					cost = {{ "i", 16721, 1 }},	-- Shadowcraft Tunic
+				}),
 				i(227395, {	-- Thrill's Helm and Chestpiece Set
 					-- Melee DPS
 					i(226829),	-- Darkmantle Cap
@@ -994,6 +1140,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			groups = {
 				objective(1, {	-- 0/15 Winterspring Blood Sample
 					provider = { "i", 21928 },	-- Winterspring Blood Sample
+					crs = {
+						  7445,	-- Elder Shardtooth
+						  7431,	-- Frostsaber
+						  7430,	-- Frostsaber Cub
+						  7433,	-- Frostsaber Huntress
+						  7434,	-- Frostsaber Pride Watcher
+						  7432,	-- Frostsaber Stalker
+						269276,	-- Kamuro
+						269275,	-- Kuroma
+						  7446,	-- Rabid Shardtooth
+						  7444,	-- Shardtooth Bear
+						  7443,	-- Shardtooth Mauler
+					},
 				}),
 				objective(2, {	-- 0/1 Bindings of Elements
 					provider = { "i", 16671 },	-- Bindings of Elements
@@ -1011,7 +1170,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			classes = { SHAMAN },
 			races = HORDE_ONLY,
 			cost = {
-				{ "i", 16671, 1 },	-- Bindings of Elements
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
@@ -1025,6 +1183,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 						11736,	-- Stonelash Pincer
 						11735,	-- Stonelash Scorpid
 					},
+				}),
+				objective(2, {	-- 0/1 Bindings of Elements
+					cost = {{ "i", 16671, 1 }},	-- Bindings of Elements
 				}),
 				i(227001),	-- Bindings of The Five Thunders
 				i(227009),	-- Bracers of The Five Thunders
@@ -1085,13 +1246,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			classes = { SHAMAN },
 			races = HORDE_ONLY,
-			cost = {
-				{ "i", 16670, 1 },	-- Boots of Elements
-				{ "i", 16668, 1 },	-- Kilt of Elements
-				{ "i", 16669, 1 },	-- Pauldrons of Elements
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Boots of Elements
+					cost = {{ "i", 16670, 1 }},	-- Boots of Elements
+				}),
+				objective(2, {	-- 0/1 Kilt of Elements
+					cost = {{ "i", 16668, 1 }},	-- Kilt of Elements
+				}),
+				objective(3, {	-- 0/1 Pauldrons of Elements
+					cost = {{ "i", 16669, 1 }},	-- Pauldrons of Elements
+				}),
 				i(227375, {	-- Relief's Boots, Legs, and Shoulders Set
 					-- Restoration
 					i(227015),	-- Greaves of The Five Thunders
@@ -1154,12 +1319,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			classes = { SHAMAN },
 			races = HORDE_ONLY,
-			cost = {
-				{ "i", 16673, 1 },	-- Cord of Elements
-				{ "i", 16672, 1 },	-- Gauntlets of Elements
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Cord of Elements
+					cost = {{ "i", 16673, 1 }},	-- Cord of Elements
+				}),
+				objective(2, {	-- 0/1 Gauntlets of Elements
+					cost = {{ "i", 16672, 1 }},	-- Gauntlets of Elements
+				}),
 				i(227350, {	-- Relief's Gloves and Belt Set
 					-- Restoration
 					i(227014),	-- Grasp of The Five Thunders
@@ -1223,12 +1390,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			classes = { SHAMAN },
 			races = HORDE_ONLY,
-			cost = {
-				{ "i", 16667, 1 },	-- Coif of Elements
-				{ "i", 16666, 1 },	-- Vest of Elements
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Coif of Elements
+					cost = {{ "i", 16667, 1 }},	-- Coif of Elements
+				}),
+				objective(2, {	-- 0/1 Vest of Elements
+					cost = {{ "i", 16666, 1 }},	-- Vest of Elements
+				}),
 				i(227397, {	-- Relief's Helm and Chestpiece Set
 					-- Restoration
 					i(227013),	-- Crown of The Five Thunders
@@ -1256,6 +1425,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
@@ -1279,11 +1461,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARLOCK },
 			cost = {
-				{ "i", 16703, 1 },	-- Dreadmist Bracers
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Dreadmist Bracers
+					cost = {{ "i", 16703, 1 }},	-- Dreadmist Bracers
+				}),
 				i(226907),	-- Deathmist Bracers
 			},
 		},
@@ -1297,13 +1481,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARLOCK },
-			cost = {
-				{ "i", 16704, 1 },	-- Dreadmist Sandals
-				{ "i", 16699, 1 },	-- Dreadmist Leggings
-				{ "i", 16701, 1 },	-- Dreadmist Mantle
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Dreadmist Sandals
+					cost = {{ "i", 16704, 1 }},	-- Dreadmist Sandals
+				}),
+				objective(2, {	-- 0/1 Dreadmist Leggings
+					cost = {{ "i", 16699, 1 }},	-- Dreadmist Leggings
+				}),
+				objective(3, {	-- 0/1 Dreadmist Mantle
+					cost = {{ "i", 16701, 1 }},	-- Dreadmist Mantle
+				}),
 				i(227379, {	-- Corrupted Boots, Legs, and Shoulders Set
 					-- Ranged DPS
 					i(226908),	-- Deathmist Sandals
@@ -1326,18 +1514,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARLOCK },
-			cost = {
-				{ "i", 16702, 1 },	-- Dreadmist Belt
-				{ "i", 16705, 1 },	-- Dreadmist Wraps
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Dreadmist Belt
+					cost = {{ "i", 16702, 1 }},	-- Dreadmist Belt
+				}),
+				objective(2, {	-- 0/1 Dreadmist Wraps
+					cost = {{ "i", 16705, 1 }},	-- Dreadmist Wraps
+				}),
 				i(227354, {	-- Corrupted Gloves and Belt Set
 					-- Ranged DPS
-					i(226918),	-- Deathmist Wraps
+					i(226911),	-- Deathmist Wraps
 					i(226905),	-- Deathmist Belt
 				}),
-				i(226911),	-- Deathmist Wraps
 			},
 		},
 		{	-- Saving the Best for Last
@@ -1357,12 +1546,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARLOCK },
-			cost = {
-				{ "i", 16698, 1 },	-- Dreadmist Mask
-				{ "i", 16700, 1 },	-- Dreadmist Robe
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Dreadmist Mask
+					cost = {{ "i", 16698, 1 }},	-- Dreadmist Mask
+				}),
+				objective(2, {	-- 0/1 Dreadmist Robe
+					cost = {{ "i", 16700, 1 }},	-- Dreadmist Robe
+				}),
 				i(227401, {	-- Corrupted Helm and Chestpiece Set
 					-- Ranged DPS
 					i(226909),	-- Deathmist Mask
@@ -1380,6 +1571,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				groups = {
 					objective(1, {	-- 0/15 Winterspring Blood Sample
 						provider = { "i", 21928 },	-- Winterspring Blood Sample
+						crs = {
+							  7445,	-- Elder Shardtooth
+							  7431,	-- Frostsaber
+							  7430,	-- Frostsaber Cub
+							  7433,	-- Frostsaber Huntress
+							  7434,	-- Frostsaber Pride Watcher
+							  7432,	-- Frostsaber Stalker
+							269276,	-- Kamuro
+							269275,	-- Kuroma
+							  7446,	-- Rabid Shardtooth
+							  7444,	-- Shardtooth Bear
+							  7443,	-- Shardtooth Mauler
+						},
 					}),
 				},
 			}),
@@ -1403,11 +1607,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARRIOR },
 			cost = {
-				{ "i", 16735, 1 },	-- Bracers of Valor
 				{ "g", 200000 },	-- 20g
 			},
 			lvl = 58,
 			groups = {
+				objective(2, {	-- 0/1 Bracers of Valor
+					cost = {{ "i", 16735, 1 }},	-- Bracers of Valor
+				}),
 				i(226865),	-- Wristguards of Heroism
 				i(226863),	-- Bracers of Heroism
 			},
@@ -1426,13 +1632,17 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARRIOR },
-			cost = {
-				{ "i", 16734, 1 },	-- Boots of Valor
-				{ "i", 16732, 1 },	-- Legplates of Valor
-				{ "i", 16733, 1 },	-- Spaulders of Valor
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Boots of Valor
+					cost = {{ "i", 16734, 1 }},	-- Boots of Valor
+				}),
+				objective(2, {	-- 0/1 Legplates of Valor
+					cost = {{ "i", 16732, 1 }},	-- Legplates of Valor
+				}),
+				objective(3, {	-- 0/1 Spaulders of Valor
+					cost = {{ "i", 16733, 1 }},	-- Spaulders of Valor
+				}),
 				i(227381, {	-- Immoveable Boots, Legs, and Shoulders Set
 					-- Tank
 					i(226871),	-- Sabatons of Heroism
@@ -1464,12 +1674,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARRIOR },
-			cost = {
-				{ "i", 16736, 1 },	-- Belt of Valor
-				{ "i", 16737, 1 },	-- Gauntlets of Valor
-			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Belt of Valor
+					cost = {{ "i", 16736, 1 }},	-- Belt of Valor
+				}),
+				objective(2, {	-- 0/1 Gauntlets of Valor
+					cost = {{ "i", 16737, 1 }},	-- Gauntlets of Valor
+				}),
 				i(227356, {	-- Immoveable Gloves and Belt Set
 					-- Protection
 					i(226870),	-- Handguards of Heroism
@@ -1497,14 +1709,16 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.SCHOLOMANCE,
 				MAP.BLACKROCK_SPIRE,
 			},
-			cost = {
-				{ "i", 16731, 1 },	-- Helm of Valor
-				{ "i", 16730, 1 },	-- Breastplate of Valor
-			},
 			timeline = { TIMELINE.ADDED_1_60_1 },
 			classes = { WARRIOR },
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Helm of Valor
+					cost = {{ "i", 16731, 1 }},	-- Helm of Valor
+				}),
+				objective(2, {	-- 0/1 Breastplate of Valor
+					cost = {{ "i", 16730, 1 }},	-- Breastplate of Valor
+				}),
 				i(227403, {	-- Immoveable Helm and Chestpiece Set
 					-- Protection
 					i(226869),	-- Faceguard of Heroism
@@ -1538,8 +1752,12 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			qg = 16014,	-- Mux Manascrambler
 			coord = { 52.4, 27.2, MAP.TANARIS },
 			maps = { MAP.WINTERSPRING },
-			cost = { { "i", 21939, 1 } },	-- Fel Elemental Rod
 			lvl = 58,
+			groups = {
+				objective(1, {	-- 0/1 Fel Elemental Rod
+					cost = {{ "i", 21939, 1 }},	-- Fel Elemental Rod
+				}),
+			},
 		}),
 		{	-- A Supernatural Device
 			allianceQuestData = q(8922, {	-- A Supernatural Device [A]
@@ -1601,13 +1819,21 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			sourceQuest = 8946,	-- Proof of Life
 			qg = 16016,	-- Anthion Harmon
 			coord = { 26.2, 11.3, MAP.EASTERN_PLAGUELANDS },
-			cost = {
-				{ "i", 11371, 3 },	-- Dark Iron Bar
-				{ "i", 12810, 20 },	-- Enchanted Leather
-				{ "i", 14342, 3 },	-- Mooncloth
-				{ "i", 15407, 4 },	-- Cured Rugged Hide
-			},
 			lvl = 58,
+			groups = {
+				objective(1, {	-- 0/3 Dark Iron Bar
+					cost = {{ "i", 11371, 3 }},	-- 3x Dark Iron Bar
+				}),
+				objective(2, {	-- 0/20 Enchanted Leather
+					cost = {{ "i", 12810, 20 }},	-- 20x Enchanted Leather
+				}),
+				objective(3, {	-- 0/3 Mooncloth
+					cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+				}),
+				objective(4, {	-- 0/4 Cured Rugged Hide
+					cost = {{ "i", 15407, 4 }},	-- 4x Cured Rugged Hide
+				}),
+			},
 		}),
 		{	-- Back to the Beginning
 			allianceQuestData = q(8997, {	-- Back to the Beginning [A]
@@ -1683,6 +1909,14 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			groups = {
 				objective(1, {	-- 0/1 Soul Ashes of the Banished
 					provider = { "i", 22229 },	-- Soul Ashes of the Banished
+					crs = {
+						7068,	-- Condemned Acolyte
+						7070,	-- Condemned Cleric
+						7069,	-- Condemned Monk
+						7072,	-- Cursed Justicar
+						7071,	-- Cursed Paladin
+						7075,	-- Writhing Mage
+					},
 				}),
 			},
 		}),
@@ -1749,6 +1983,31 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			groups = {
 				objective(1, {	-- 0/25 Ogre Warbeads
 					provider = { "i", 21982 },	-- Ogre Warbeads
+					crs = {
+						11441,	-- Gordok Brute
+						14351,	-- Gordok Bushwacker
+						11445,	-- Gordok Captain
+						11440,	-- Gordok Enforcer
+						11444,	-- Gordok Mage-Lord
+						11442,	-- Gordok Mauler
+						11443,	-- Gordok Ogre-Mage
+						11450,	-- Gordok Reaver
+						11448,	-- Gordok Warlock
+						 9196,	-- Highlord Omokk
+						11501,	-- King Gordok
+						 9218,	-- Spirestone Battle Lord
+						 9197,	-- Spirestone Battle Mage
+						 9219,	-- Spirestone Butcher
+						 9199,	-- Spirestone Enforcer
+						 9217,	-- Spirestone Lord Magus
+						 9198,	-- Spirestone Mystic
+						 9201,	-- Spirestone Ogre Magus
+						 9200,	-- Spirestone Reaver
+						 9216,	-- Spirestone Warlord
+						10584,	-- Urok Doomhowl
+						10601,	-- Urok Enforcer
+						10602,	-- Urok Ogre Magus
+					},
 				}),
 				i(22150),	-- Beads of Ogre Might
 				i(22149),	-- Beads of Ogre Mojo
@@ -1767,11 +2026,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.BLACKROCK_MOUNTAIN,
 				MAP.BLACKROCK_SPIRE,
 			},
-			cost = { { "i", 13512, 1 } },	-- Flask of Supreme Power
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/40 Blackrock Bracer
 					provider = { "i", 22138 },	-- Blackrock Bracer
+				}),
+				objective(2, {	-- 0/1 Flask of Supreme Power
+					cost = {{ "i", 13512, 1 }},	-- Flask of Supreme Power
 				}),
 			},
 		}),
@@ -1787,28 +2048,29 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 						{ "i", 21937 },	-- Scorched Ectoplasm
 						{ "i", 21946 },	-- Ectoplasmic Distiller
 					},
+					cost = {{ "i", 9061, 1 }},	-- Goblin Rocket Fuel
 					crs = {
 						12178,	-- Tortured Druid
 						12179,	-- Tortured Sentinel
 					},
-					cost = { { "i", 9061, 1 } },	-- Goblin Rocket Fuel
 				}),
 				objective(2, {	-- 0/12 Frozen Ectoplasm
 					providers = {
 						{ "i", 21936 },	-- Frozen Ectoplasm
 						{ "i", 21946 },	-- Ectoplasmic Distiller
 					},
+					cost = {{ "i", 9061, 1 }},	-- Goblin Rocket Fuel
 					crs = {
 						7524,	-- Anguished Highborne
 						7523,	-- Suffering Highborne
 					},
-					cost = { { "i", 9061, 1 } },	-- Goblin Rocket Fuel
 				}),
 				objective(3, {	-- 0/12 Stable Ectoplasm
 					providers = {
 						{ "i", 21935 },	-- Stable Ectoplasm
 						{ "i", 21946 },	-- Ectoplasmic Distiller
 					},
+					cost = {{ "i", 9061, 1 }},	-- Goblin Rocket Fuel
 					crs = {
 						8542,	-- Death Singer
 						8539,	-- Eyeless Watcher
@@ -1816,7 +2078,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 						8540,	-- Torn Screamer
 						8538,	-- Unseen Servant
 					},
-					cost = { { "i", 9061, 1 } },	-- Goblin Rocket Fuel
 				}),
 			},
 		}),
@@ -1891,9 +2152,13 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.BLACKROCK_MOUNTAIN,
 				MAP.BLACKROCK_SPIRE,
 			},
-			cost = { { "i", 22048, 1 } },	-- Lord Valthalak's Amulet
 			cr = 16042,	-- Lord Valthalak
 			lvl = 58,
+			groups = {
+				objective(2, {	-- 0/1 Lord Valthalak's Amulet
+					cost = {{ "i", 22048, 1 }},	-- Lord Valthalak's Amulet
+				}),
+			},
 		}),
 		q(8986, {	-- More Components of Importance [DRUID, PALADIN, SHAMAN]
 			sourceQuest = 8970,	-- I See Alcaz Island In Your Future...
@@ -1928,8 +2193,11 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				objective(1, {	-- 0/1 Soul Ashes of the Banished
 					provider = { "i", 22229 },	-- Soul Ashes of the Banished
 					crs = {
-						7071,	-- Cursed Paladin
+						7068,	-- Condemned Acolyte
+						7070,	-- Condemned Cleric
+						7069,	-- Condemned Monk
 						7072,	-- Cursed Justicar
+						7071,	-- Cursed Paladin
 						7075,	-- Writhing Mage
 					},
 				}),
@@ -1986,9 +2254,11 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.BLACKROCK_MOUNTAIN,
 				MAP.BLACKROCK_SPIRE,
 			},
-			cost = { { "i", 22056, 1 } },	-- Brazier of Beckoning [Lord Valthalak]
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Brazier of Beckoning [Lord Valthalak]
+					cost = {{ "i", 22056, 1 }},	-- Brazier of Beckoning [Lord Valthalak]
+				}),
 				i(22057),	-- Brazier of Invocation
 				i(22344),	-- Brazier of Invocation: User's Manual
 			},
@@ -2026,6 +2296,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				objective(2, {	-- Top Piece of Lord Valthalak's Amulet
 					provider = { "i", 22047 },	-- Top Piece of Lord Valthalak's Amulet
+					cr = 16059,	-- Theldren
 				}),
 				{
 					itemID = 21986,	-- Banner of Provocation
@@ -2042,13 +2313,19 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			coord = { 52.4, 27.2, MAP.TANARIS },
 			maps = { MAP.BURNING_STEPPES },
 			cost = {
-				{ "i", 16006, 1 },	-- Delicate Arcanite Converter
-				{ "i", 16203, 4 },	-- Greater Eternal Essence
-				{ "i", 13423, 10 },	-- Stonescale Oil
 				{ "g", 400000 },	-- 40g
 			},
 			lvl = 58,
 			groups = {
+				objective(1, {	-- 0/1 Delicate Arcanite Converter
+					cost = {{ "i", 16006, 1 }},	-- Delicate Arcanite Converter
+				}),
+				objective(2, {	-- 0/4 Greater Eternal Essence
+					cost = {{ "i", 16203, 4 }},	-- 4x Greater Eternal Essence
+				}),
+				objective(3, {	-- 0/10 Stonescale Oil
+					cost = {{ "i", 13423, 10 }},	-- 10x Stonescale Oil
+				}),
 				objective(4, {	-- 0/25 Volcanic Ash
 					providers = {
 						{ "i",  22338 },	-- Volcanic Ash
@@ -2070,14 +2347,26 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				237,	-- Court of the Highborne
 				238,	-- Prison of Immol'Thar
 			},
-			cost = {
-				{ "i", 20520, 4 },	-- Dark Rune
-				{ "i", 14344, 8 },	-- Large Brilliant Shard
-			},
 			lvl = 58,
 			groups = {
 				objective(1, {	-- 0/1 Jeering Spectre's Essence
 					provider = { "i", 22224 },	-- Jeering Spectre's Essence
+					crs = {
+						11471,	-- Eldreth Apparition
+						11475,	-- Eldreth Phantasm
+						11469,	-- Eldreth Seether
+						11470,	-- Eldreth Sorcerer
+						11473,	-- Eldreth Spectre
+						11472,	-- Eldreth Spirit
+						11474,	-- Eldreth Wraith
+						14690,	-- Revanchion
+					},
+				}),
+				objective(2, {	-- 0/4 Dark Rune
+					cost = {{ "i", 20520, 4 }},	-- 4x Dark Rune
+				}),
+				objective(3, {	-- 0/8 Large Brilliant Shard
+					cost = {{ "i", 14344, 8 }},	-- 8x Large Brilliant Shard
 				}),
 			},
 		}),
@@ -2189,10 +2478,12 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				objective(2, {	-- 0/1 Lord Valthalak's Amulet
 					provider = { "i", 22048 },	-- Lord Valthalak's Amulet
+				}),
+				i(22048, {	-- Lord Valthalak's Amulet (QI!)
 					cost = {
-						{ "i", 22047, 1 },	-- Top Piece of Lord Valthalak's Amulet
-						{ "i", 22046, 1 },	-- Right Piece of Lord Valthalak's Amulet
-						{ "i", 21984, 1 },	-- Left Piece of Lord Valthalak's Amulet
+						{ "i", 22047, 1 },	-- 1x Top Piece of Lord Valthalak's Amulet
+						{ "i", 22046, 1 },	-- 1x Right Piece of Lord Valthalak's Amulet
+						{ "i", 21984, 1 },	-- 1x Left Piece of Lord Valthalak's Amulet
 					},
 				}),
 			},
@@ -2213,10 +2504,12 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				objective(2, {	-- 0/1 Lord Valthalak's Amulet
 					provider = { "i", 22048 },	-- Lord Valthalak's Amulet
+				}),
+				i(22048, {	-- Lord Valthalak's Amulet (QI!)
 					cost = {
-						{ "i", 22047, 1 },	-- Top Piece of Lord Valthalak's Amulet
-						{ "i", 22046, 1 },	-- Right Piece of Lord Valthalak's Amulet
-						{ "i", 21984, 1 },	-- Left Piece of Lord Valthalak's Amulet
+						{ "i", 22047, 1 },	-- 1x Top Piece of Lord Valthalak's Amulet
+						{ "i", 22046, 1 },	-- 1x Right Piece of Lord Valthalak's Amulet
+						{ "i", 21984, 1 },	-- 1x Left Piece of Lord Valthalak's Amulet
 					},
 				}),
 			},
@@ -2243,10 +2536,12 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				objective(3, {	-- 0/1 Lord Valthalak's Amulet
 					provider = { "i", 22048 },	-- Lord Valthalak's Amulet
+				}),
+				i(22048, {	-- Lord Valthalak's Amulet (QI!)
 					cost = {
-						{ "i", 22047, 1 },	-- Top Piece of Lord Valthalak's Amulet
-						{ "i", 22046, 1 },	-- Right Piece of Lord Valthalak's Amulet
-						{ "i", 21984, 1 },	-- Left Piece of Lord Valthalak's Amulet
+						{ "i", 22047, 1 },	-- 1x Top Piece of Lord Valthalak's Amulet
+						{ "i", 22046, 1 },	-- 1x Right Piece of Lord Valthalak's Amulet
+						{ "i", 21984, 1 },	-- 1x Left Piece of Lord Valthalak's Amulet
 					},
 				}),
 			},
@@ -2271,10 +2566,12 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				objective(2, {	-- 0/1 Lord Valthalak's Amulet
 					provider = { "i", 22048 },	-- Lord Valthalak's Amulet
+				}),
+				i(22048, {	-- Lord Valthalak's Amulet (QI!)
 					cost = {
-						{ "i", 22047, 1 },	-- Top Piece of Lord Valthalak's Amulet
-						{ "i", 22046, 1 },	-- Right Piece of Lord Valthalak's Amulet
-						{ "i", 21984, 1 },	-- Left Piece of Lord Valthalak's Amulet
+						{ "i", 22047, 1 },	-- 1x Top Piece of Lord Valthalak's Amulet
+						{ "i", 22046, 1 },	-- 1x Right Piece of Lord Valthalak's Amulet
+						{ "i", 21984, 1 },	-- 1x Left Piece of Lord Valthalak's Amulet
 					},
 				}),
 			},
@@ -2289,8 +2586,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				MAP.BLACKROCK_MOUNTAIN,
 				MAP.BLACKROCK_DEPTHS,
 				MAP.BLACKROCK_SPIRE,
+				MAP.BURNING_STEPPES,
 				MAP.EASTERN_PLAGUELANDS,
-				MAP.SILITHUS,
 				MAP.WESTERN_PLAGUELANDS,
 				MAP.TIRISFAL_GLADES,
 			},
@@ -2299,12 +2596,16 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			groups = {
 				objective(1, {	-- 0/1 Incendicite of Incendius
 					provider = { "i", 21987 },	-- Incendicite of Incendius
+					cr = 9017,	-- Lord Incendius
 				}),
 				objective(2, {	-- 0/1 Ember of Emberseer
 					provider = { "i", 21988 },	-- Ember of Emberseer
+					cr = 9816,	-- Pyroguard Emberseer
 				}),
-				objective(3, {	-- 0/1 Cinder of Cynders
-					provider = { "i", 21989 },	-- Cinder of Cynders
+				objective(3, {	-- 0/1 Ash of Asharell
+					provider = { "i", 279415 },	-- Ash of Asharell
+					coord = { 72.6, 68.8, MAP.BURNING_STEPPES },
+					cr = 270451,	-- Executor Asharell
 				}),
 				objective(4, {	-- 0/1 Hallowed Brazier
 					provider = { "i", 22014 },	-- Hallowed Brazier
@@ -2337,6 +2638,174 @@ root(ROOTS.HiddenQuestTriggers, {
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
 	q(8912, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8913, {	-- An Earnest Proposition [H] (classic, Druid), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8914, {	-- An Earnest Proposition [H] (classic, Hunter), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8915, {	-- An Earnest Proposition [H] (classic, Mage), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8916, {	-- An Earnest Proposition [H] (classic, Priest), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8917, {	-- An Earnest Proposition [H] (classic, Rogue), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8918, {	-- An Earnest Proposition [H] (classic, Shaman), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8919, {	-- An Earnest Proposition [H] (classic, Warlock), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8920, {	-- An Earnest Proposition [H] (classic, Warrior), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8926, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8931, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8932, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8933, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8934, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8935, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8936, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8937, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8927, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8938, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8939, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8940, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8941, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8942, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8943, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8944, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8951, {	-- Anthion's Parting Words [A] (classic, Druid), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8952, {	-- Anthion's Parting Words [A] (classic, Hunter), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8953, {	-- Anthion's Parting Words [A] (classic, Mage), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8954, {	-- Anthion's Parting Words [A] (classic, Paladin), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8955, {	-- Anthion's Parting Words [A] (classic, Priest), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8956, {	-- Anthion's Parting Words [A] (classic, Rogue), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8958, {	-- Anthion's Parting Words [A] (classic, Warlock), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8959, {	-- Anthion's Parting Words [A] (classic, Warrior), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9016, {	-- Anthion's Parting Words [H] (classic, Druid), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9017, {	-- Anthion's Parting Words [H] (classic, Hunter), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9018, {	-- Anthion's Parting Words [H] (classic, Mage), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9019, {	-- Anthion's Parting Words [H] (classic, Priest), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9020, {	-- Anthion's Parting Words [H] (classic, Rogue), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8957, {	-- Anthion's Parting Words [H] (classic, Shaman), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9021, {	-- Anthion's Parting Words [H] (classic, Warlock), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9022, {	-- Anthion's Parting Words [H] (classic, Warrior), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(8999, {	-- Saving the Best for Last [A] (classic, Druid), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9000, {	-- Saving the Best for Last [A] (classic, Hunter), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9001, {	-- Saving the Best for Last [A] (classic, Mage), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9002, {	-- Saving the Best for Last [A] (classic, Paladin), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9003, {	-- Saving the Best for Last [A] (classic, Priest), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9004, {	-- Saving the Best for Last [A] (classic, Rogue), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9005, {	-- Saving the Best for Last [A] (classic, Warlock), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9006, {	-- Saving the Best for Last [A] (classic, Warrior), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9007, {	-- Saving the Best for Last [H] (classic, Druid), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9008, {	-- Saving the Best for Last [H] (classic, Hunter), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9014, {	-- Saving the Best for Last [H] (classic, Mage), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9009, {	-- Saving the Best for Last [H] (classic, Priest), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9010, {	-- Saving the Best for Last [H] (classic, Rogue), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9011, {	-- Saving the Best for Last [H] (classic, Shaman), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9012, {	-- Saving the Best for Last [H] (classic, Warlock), likely completed together with the Forever quest of the same name
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
+	q(9013, {	-- Saving the Best for Last [H] (classic, Warrior), likely completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
 });

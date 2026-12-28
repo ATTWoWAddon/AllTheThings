@@ -1094,19 +1094,13 @@ i(5047),	-- Skull Wrapping Paper
 i(5048),	-- Blue Ribboned Wrapping Paper
 i(5049),	-- Self-locking Ironpaper
 i(5053),	-- Deprecated Plain Brown Robe
-i(5066),	-- Fissure Plant
-i(5082),	-- Thin Kodo Leather
 i(5090),	-- Deprecated Torn Shirt
 i(5091),	-- test Eric Shirt
-i(5099),	-- Hoof of Lakota'mani
-i(5102),	-- Owatanka's Tailspike
-i(5103),	-- Washte Pawne's Feather
 i(5105),	-- Explosive Shell
 i(5106),	-- Deprecated Red Mask
 i(5113),	-- Mark of the Syndicate
 i(5114),	-- Severed Talon
 i(5115),	-- Broken Wishbone
-i(5117),	-- Vibrant Plume
 i(5118),	-- Large Flat Tooth
 i(5119),	-- Fine Loose Hair
 i(5120),	-- Long Tail Hair
@@ -1171,7 +1165,6 @@ i(5259),	-- Monster - Bow, Red
 i(5260),	-- Monster - Bow, Brown
 i(5261),	-- Monster - Bow, Gray
 i(5262),	-- Monster - Bow, Dark Brown
-i(5263),	-- Pocket Lint
 i(5264),	-- Complimentary Beer Token
 i(5265),	-- Watered-down Beer
 i(5268),	-- Cracked Silithid Shell
@@ -2315,9 +2308,6 @@ i(12617),	-- Savage Mail Shoulders
 i(12618),	-- Enchanted Thorium Breastplate
 i(12619),	-- Enchanted Thorium Leggings
 i(12629),	-- Monster - Axe, Horde Hatchet 01
-i(12725),	-- Plans: Enchanted Thorium Helm
-i(12726),	-- Plans: Enchanted Thorium Leggings
-i(12727),	-- Plans: Enchanted Thorium Breastplate
 i(12742),	-- Monster - Item, Book - Brown
 i(12743),	-- Monster - Item, Book - Brown Offhand
 i(12744),	-- Monster - Item, Bag - Brown
@@ -3039,7 +3029,6 @@ i(17482),	-- Monster - Shield, B01 WoodCopperCap
 i(17505),	-- Ichman's Beacon
 i(17506),	-- Vipore's Beacon
 i(17507),	-- Slidore's Beacon
-i(17522),	-- Irondeep Supplies
 i(17542),	-- Coldtooth Supplies
 i(17562),	-- Knight-Lieutenant's Dreadweave Boots
 i(17563),	-- Knight-Captain's Dreadweave Bracers
@@ -3164,10 +3153,7 @@ i(18236),	-- Gordok Chew Toy
 i(18237),	-- Mastiff Jawbone
 i(18251),	-- Core Armor Kit
 i(18252),	-- Pattern: Core Armor Kit
-i(18259),	-- Formula: Enchant Weapon - Spell Power
-i(18260),	-- Formula: Enchant Weapon - Healing Power
 i(18263),	-- Flarecore Wraps
-i(18264),	-- Plans: Elemental Sharpening Stone
 i(18265),	-- Pattern: Flarecore Wraps
 i(18282),	-- Core Marksman Rifle
 i(18283),	-- Biznicks 247x128 Accurascope
@@ -3207,7 +3193,6 @@ i(18635),	-- Bellara's Nutterbar
 i(18636),	-- Ruined Jumper Cables XL
 i(18644),	-- Monster - Staff, Ornate Jeweled Staff - Red Low Red Flame
 i(18646),	-- The Eye of Divinity
-i(18674),	-- Hardened Stone Band
 i(18675),	-- Military Ranks of the Horde & Alliance
 i(18685),	-- Shadowy Potion OLD
 i(18703),	-- Ancient Petrified Leaf
@@ -3216,9 +3201,6 @@ i(18763),	-- TEST GUN Alliance20
 i(18764),	-- TEST GUN Raid
 i(18765),	-- TEST GUN Horde50
 i(18768),	-- Reins of the Swift Dawnsaber
-i(18769),	-- Enchanted Thorium Platemail
-i(18770),	-- Enchanted Thorium Platemail
-i(18771),	-- Enchanted Thorium Platemail
 i(18800),	-- TEST 1H Amberseal Keeper
 i(18801),	-- TEST 1H Benediction
 i(18814),	-- Choker of the Fire Lord
@@ -5270,7 +5252,6 @@ i(215458),	-- Enclosed Message
 i(215459),	-- Enclosed Message
 i(215460),	-- Enclosed Message
 i(215468),	-- Orders from the Grand Crusader
-i(215824),	-- A Luddite's Guide to Caring for Your Demonic Pet
 i(216491),	-- Shipment of Stranglethorn Lumber
 i(216492),	-- Whistle of the Mottled Raptor
 i(216523),	-- Rusted Cage Key
@@ -6710,21 +6691,10 @@ i(273799),	-- Thomas's Ring
 i(273816),	-- Apprentice's Blouse
 i(273822),	-- Vengeance
 i(273878),	-- [DNT] Crafted Tier Piece Placeholder
-i(274020),	-- Seal of Armorcrafting
 i(274027),	-- Placeholder
 i(274030),	-- Malleable Essence of Nature
 i(274093),	-- Glowing Kaleidoscope
 i(274165),	-- Eternity Cloth
-i(274277),	-- Recipe: Flask of Natural Accuracy
-i(274278),	-- Recipe: Flask of Natural Aggression
-i(274279),	-- Recipe: Flask of Natural Precision
-i(274280),	-- Recipe: Flask of Natural Swiftness
-i(274389),	-- Schematic: Swiftfeather Arrow
-i(274390),	-- Schematic: Swiftstrike Shot
-i(274391),	-- Formula: Enchant Off Hand - Superior Intellect \\ Formula: Enchant Off-Hand - Superior Intellect
-i(274392),	-- Formula: Enchant Off Hand - Excellent Spirit \\ Formula: Enchant Off-Hand - Excellent Spirit
-i(274395),	-- Formula: Enchant Shield - Excellent Stamina
-i(274400),	-- Formula: Enchant Shield - Critical Strike
 i(274408),	-- Ashen Crystal Vial
 i(274413),	-- Bag of Ashen Warlock Bones
 i(274426),	-- Enchant Gloves - Lotus Claw
@@ -6810,7 +6780,6 @@ i(276725),	-- DNT LEGS
 i(276765),	-- Leafre's Ring of Precise Spell Power
 i(276897),	-- A Lesson in Destruction
 i(276909),	-- Corrupted Cat Figurine
-i(277136),	-- Brooch of the Wardens
 i(277154),	-- Corrupted Gemstone
 i(277190),	-- Fang of Githyiss
 i(277212),	-- Soulwoven Epaulets
@@ -6842,7 +6811,6 @@ i(277490),	-- Scroll of the Saber
 i(277503),	-- Scroll of Imbue Spellbreak
 i(277504),	-- Scroll of Wit
 i(277518),	-- Last Week's Ration
-i(277519),	-- Nelanna's Enchanted Jewel
 i(277555),	-- Monster - Shield, Skyborne (Gray)
 i(277648),	-- Stormwind Library Card
 i(277649),	-- Undercity Library Card
@@ -6866,35 +6834,8 @@ i(278797),	-- Crystallized Elemental Shard
 i(279023),	-- Inert Potion
 i(279046),	-- Cracked Crab Pincer
 i(279215),	-- Monster - Bow, Skyborne
-i(279295),	-- Formula: Torch of Light
-i(279296),	-- Formula: Steadfast Libram
-i(279298),	-- Formula: Totem of Urgency
-i(279299),	-- Formula: Idol of Swiftness
-i(279300),	-- Formula: Idol of the Ursine Twins
-i(279301),	-- Pattern: Elderwild Waistcord
-i(279302),	-- Pattern: Outlaw's Collar
-i(279303),	-- Pattern: Elderwild Pants
-i(279304),	-- Pattern: Eternity Pauldrons
-i(279305),	-- Pattern: Tranquil Wristguards
-i(279306),	-- Pattern: Mourning Handguards
-i(279307),	-- Pattern: Wild Leather Armor Kit
-i(279308),	-- Plans: Ironwood Blade
-i(279309),	-- Plans: Forest Defender's Axe
-i(279310),	-- Plans: Greenhammer
-i(279311),	-- Plans: Evergreen Shield
-i(279312),	-- Plans: Depleted Thorium Sabatons
-i(279313),	-- Plans: Heavy Thorium Gauntlets
-i(279314),	-- Plans: Azerothium Legplates
-i(279315),	-- Pattern: Robes of Fiery Devastation
-i(279316),	-- Pattern: Mana-infused Cord
-i(279318),	-- Pattern: Fel Cape
-i(279319),	-- Pattern: Cloak of Earth and Sky
-i(279320),	-- Pattern: Felblood Soul Bag
-i(279321),	-- Schematic: SAF-T Ultra Precision Scope
-i(279322),	-- Schematic: Hyper Deluxe Sniper Rifle Mk XVII
 i(279392),	-- Glimmer
 i(279393),	-- Frostfall
-i(279415),	-- Ash of Asharell
 i(279464),	-- Monster Shoulder (DNT)
 i(279465),	-- Monster Chest (DNT)
 i(279466),	-- Monster Waist (DNT)
@@ -7000,7 +6941,6 @@ i(284586),	-- Coin Pouch
 i(284597),	-- Monster - Mace, Thaurissan Hammer
 i(285242),	-- Monster - 2H Mace, Barrow Deeps - Red
 i(285326),	-- Leafre's Ring of Armor Piercing
-i(285872),	-- Mantle of the Grand Crusader
 i(285953),	-- Crown Jewels of Eldre'Thalas
 i(285963),	-- Mote of Corruption
 i(286076),	-- Schematic: Small Purple Rocket

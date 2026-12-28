@@ -227,19 +227,31 @@ instanceroot(231, {	-- Gnomeregan
 			header(HEADERS.Object, 142487, {	-- The Sparklematic 5200
 				q(2951, {	-- The Sparklematic 5200!
 					provider = { "o", 142487 },	-- The Sparklematic 5200
-					cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
+					groups = {
+						objective(1, {	-- 0/1 Grime-Encrusted Object
+							cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+						}),
+					},
 				}),
 				q(4601, {	-- The Sparklematic 5200!
 					providers = {
 						{ "o", 15084 },	-- The Sparklematic 5200
 					},
-					cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
+					groups = {
+						objective(1, {	-- 0/1 Grime-Encrusted Object
+							cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+						}),
+					},
 				}),
 				q(4602, {	-- The Sparklematic 5200!
 					providers = {
 						{ "o", 15085 },	-- The Sparklematic 5200
 					},
-					cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
+					groups = {
+						objective(1, {	-- 0/1 Grime-Encrusted Object
+							cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+						}),
+					},
 				}),
 				q(2952, {	-- The Sparklematic 5200!
 					sourceQuest = 2951,	-- The Sparklematic 5200!
@@ -272,9 +284,11 @@ instanceroot(231, {	-- Gnomeregan
 				q(2953, {	-- More Sparklematic Action
 					sourceQuest = 2952,	-- The Sparklematic 5200!
 					provider = { "o", 142487 },	-- The Sparklematic 5200
-					cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/1 Grime-Encrusted Object
+							cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+						}),
 						i(9363),	-- Sparklematic-Wrapped Box
 					},
 				}),
@@ -283,9 +297,11 @@ instanceroot(231, {	-- Gnomeregan
 					providers = {
 						{ "o", 15084 },	-- The Sparklematic 5200
 					},
-					cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/1 Grime-Encrusted Object
+							cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+						}),
 						i(9363),	-- Sparklematic-Wrapped Box
 					},
 				}),
@@ -294,9 +310,11 @@ instanceroot(231, {	-- Gnomeregan
 					providers = {
 						{ "o", 15085 },	-- The Sparklematic 5200
 					},
-					cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/1 Grime-Encrusted Object
+							cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+						}),
 						i(9363),	-- Sparklematic-Wrapped Box
 					},
 				}),
@@ -363,8 +381,10 @@ instanceroot(231, {	-- Gnomeregan
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Full Leaden Collection Phial
-						provider = { "i", 9284 },	-- Full Leaden Collection Phial
-						cost = { { "i", 9283, 1 } },	-- Empty Leaden Collection Phial
+						providers = {
+							{ "i", 9284 },	-- Full Leaden Collection Phial
+							{ "i", 9283 },	-- Empty Leaden Collection Phial
+						},
 						cr = 6329,	-- Irradiated Pillager
 					}),
 				},
@@ -375,13 +395,17 @@ instanceroot(231, {	-- Gnomeregan
 				coord = { 36.2, 3.8, IRONFORGE },
 				cost = {
 					{ "i", 9362, 1 },	-- Brilliant Gold Ring
-					{ "i", 2842, 1 },	-- Silver Bar
-					{ "i", 1206, 1 },	-- Moss Agate
 					{ "g", 3000 },	-- 30s
 				},
 				races = ALLIANCE_ONLY,
 				lvl = 28,
 				groups = {
+					objective(1, {	-- 0/1 Silver Bar
+						cost = {{ "i", 2842, 1 }},	-- Silver Bar
+					}),
+					objective(2, {	-- 0/1 Moss Agate
+						cost = {{ "i", 1206, 1 }},	-- Moss Agate
+					}),
 					i(9538),	-- Talvash's Gold Ring
 				},
 			}),
@@ -399,7 +423,7 @@ instanceroot(231, {	-- Gnomeregan
 			}),
 			q(2945, {	-- Grime-Encrusted Ring
 				description = "Take this to The Sparklematic 5200.",
-				provider = { "i", 9326 },	-- Grime-Encrusted Ring
+				qs = 9326,	-- Grime-Encrusted Ring (QS!)
 				lvl = 24,
 				groups = {
 					i(9362),	-- Brilliant Gold Ring
@@ -435,13 +459,17 @@ instanceroot(231, {	-- Gnomeregan
 				},
 				cost = {
 					{ "i", 9362, 1 },	-- Brilliant Gold Ring
-					{ "i", 2842, 1 },	-- Silver Bar
-					{ "i", 1206, 1 },	-- Moss Agate
 					{ "g", 3000 },	-- 30s
 				},
 				races = HORDE_ONLY,
 				lvl = 28,
 				groups = {
+					objective(1, {	-- 0/1 Silver Bar
+						cost = {{ "i", 2842, 1 }},	-- Silver Bar
+					}),
+					objective(2, {	-- 0/1 Moss Agate
+						cost = {{ "i", 1206, 1 }},	-- Moss Agate
+					}),
 					i(9588),	-- Nogg's Gold Ring
 				},
 			}),
@@ -528,8 +556,10 @@ instanceroot(231, {	-- Gnomeregan
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 High Potency Radioactive Fallout
-						provider = { "i", 9365 },	-- High Potency Radioactive Fallout
-						cost = { { "i", 9364, 1 } },	-- Heavy Leaden Collection Phial
+						providers = {
+							{ "i", 9365 },	-- High Potency Radioactive Fallout
+							{ "i", 9364 },	-- Heavy Leaden Collection Phial
+						},
 						cr = 6219,	-- Corrosive Lurker
 					}),
 				},
@@ -689,8 +719,10 @@ instanceroot(231, {	-- Gnomeregan
 						lvl = 40,
 						groups = {
 							objective(1, {	-- 0/1 Full Leaden Collection Phial
-								provider = { "i", 9284 },	-- Full Leaden Collection Phial
-								cost = { { "i", 9283, 1 } },	-- Empty Leaden Collection Phial
+								providers = {
+									{ "i", 9284 },	-- Full Leaden Collection Phial
+									{ "i", 9283 },	-- Empty Leaden Collection Phial
+								},
 								cr = 6329,	-- Irradiated Pillager
 							}),
 						},
@@ -701,13 +733,17 @@ instanceroot(231, {	-- Gnomeregan
 						coord = { 36.2, 3.8, IRONFORGE },
 						cost = {
 							{ "i", 216662, 1 },	-- Brilliant Gold Ring
-							{ "i", 2842, 1 },	-- Silver Bar
-							{ "i", 1206, 1 },	-- Moss Agate
 							{ "g", 3000 },	-- 30s
 						},
 						races = ALLIANCE_ONLY,
 						lvl = 40,
 						groups = {
+							objective(1, {	-- 0/1 Silver Bar
+								cost = {{ "i", 2842, 1 }},	-- Silver Bar
+							}),
+							objective(2, {	-- 0/1 Moss Agate
+								cost = {{ "i", 1206, 1 }},	-- Moss Agate
+							}),
 							i(216673),	-- Talvash's Brilliant Gold Ring
 						},
 					}),
@@ -725,7 +761,7 @@ instanceroot(231, {	-- Gnomeregan
 					}),
 					q(79986, {	-- Grime-Encrusted Ring
 						description = "Take this to The Sparklematic 5200.",
-						provider = { "i", 216661 },	-- Grime-Encrusted Ring
+						qs = 216661,	-- Grime-Encrusted Ring (QS!)
 						lvl = 40,
 						groups = {
 							i(216662),	-- Brilliant Gold Ring
@@ -756,18 +792,22 @@ instanceroot(231, {	-- Gnomeregan
 					q(80160, {	-- More Sparklematic Action
 						sourceQuest = 80153,	-- The Sparklematic 5200!
 						provider = { "o", 175084 },	-- The Sparklematic 5200
-						cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Grime-Encrusted Object
+								cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+							}),
 							i(9363),	-- Sparklematic-Wrapped Box
 						},
 					}),
 					q(80155, {	-- More Sparklematic Action
 						sourceQuest = 80158,	-- The Sparklematic 5200!
 						provider = { "o", 142487 },	-- The Sparklematic 5200
-						cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Grime-Encrusted Object
+								cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+							}),
 							i(9363),	-- Sparklematic-Wrapped Box
 						},
 					}),
@@ -779,13 +819,17 @@ instanceroot(231, {	-- Gnomeregan
 						},
 						cost = {
 							{ "i", 216662, 1 },	-- Brilliant Gold Ring
-							{ "i", 2842, 1 },	-- Silver Bar
-							{ "i", 1206, 1 },	-- Moss Agate
 							{ "g", 3000 },	-- 30s
 						},
 						races = HORDE_ONLY,
 						lvl = 40,
 						groups = {
+							objective(1, {	-- 0/1 Silver Bar
+								cost = {{ "i", 2842, 1 }},	-- Silver Bar
+							}),
+							objective(2, {	-- 0/1 Moss Agate
+								cost = {{ "i", 1206, 1 }},	-- Moss Agate
+							}),
 							i(216674),	-- Nogg's Brilliant Gold Ring
 						},
 					}),
@@ -822,20 +866,16 @@ instanceroot(231, {	-- Gnomeregan
 					}),
 					q(79987, {	-- Return of the Ring [Alliance]
 						sourceQuest = 79986,	-- Grime-Encrusted Ring
-						providers = {
-							{ "i", 216662 },	-- Brilliant Gold Ring
-							{ "o", 142487 },	-- The Sparklematic 5200
-						},
+						provider = { "o", 142487 },	-- The Sparklematic 5200
+						qs = 216662,	-- Brilliant Gold Ring (QS!)
 						maps = { IRONFORGE },
 						races = ALLIANCE_ONLY,
 						lvl = 40,
 					}),
 					q(80140, {	-- Return of the Ring [Horde]
 						sourceQuest = 79986,	-- Grime-Encrusted Ring
-						providers = {
-							{ "i", 216662 },	-- Brilliant Gold Ring
-							{ "o", 142487 },	-- The Sparklematic 5200
-						},
+						provider = { "o", 142487 },	-- The Sparklematic 5200
+						qs = 216662,	-- Brilliant Gold Ring (QS!)
 						maps = { ORGRIMMAR },
 						races = HORDE_ONLY,
 						lvl = 40,
@@ -864,13 +904,21 @@ instanceroot(231, {	-- Gnomeregan
 					q(79705, {	-- Salvaging the Salvagematic
 						sourceQuest = 79626,	-- The Salvagematic 9000!
 						qg = 217689,	-- Ziri "The Wrench" Littlesprocket <Gearhead>
-						cost = {
-							{ "i", 3860, 10 },	-- Mithril Bar
-							{ "i", 11135, 5 },	-- Greater Mystic Essence
-							{ "i", 216634, 3 },	-- GG12-082 Cartridge Fuse
-							{ "i", 213735, 1 },	-- Pristine G-7 C.O.R.E. Processor
-						},
 						lvl = 40,
+						groups = {
+							objective(1, {	-- 0/10 Mithril Bar
+								cost = {{ "i", 3860, 10 }},	-- 10x Mithril Bar
+							}),
+							objective(2, {	-- 0/5 Greater Mystic Essence
+								cost = {{ "i", 11135, 5 }},	-- 5x Greater Mystic Essence
+							}),
+							objective(3, {	-- 0/3 GG12-082 Cartridge Fuse
+								cost = {{ "i", 216634, 3 }},	-- 3x GG12-082 Cartridge Fuse
+							}),
+							objective(4, {	-- 0/1 Pristine G-7 C.O.R.E. Processor
+								cost = {{ "i", 213735, 1 }},	-- Pristine G-7 C.O.R.E. Processor
+							}),
+						},
 					}),
 					q(80137, {	-- Save Techbot's Brain!
 						sourceQuest = 80138,	-- Tinkmaster Overspark
@@ -885,10 +933,8 @@ instanceroot(231, {	-- Gnomeregan
 						},
 					}),
 					q(79981, {	-- The Corroded Core
-						providers = {
-							{ "i", 213736 },	-- Corroded G-7 C.O.R.E. Processor
-							{ "n", 218237 },	-- Wirdal Wondergear <Gnomeregan Refugee>
-						},
+						qg = 218237,	-- Wirdal Wondergear <Gnomeregan Refugee>
+						qs = 213736,	-- Corroded G-7 C.O.R.E. Processor (QS!)
 						maps = { FERALAS },
 						lvl = 40,
 					}),
@@ -907,10 +953,8 @@ instanceroot(231, {	-- Gnomeregan
 						},
 					}),
 					q(80324, {	-- The Mad King [Alliance]
-						providers = {
-							{ "i", 217350 },	-- Thermaplugg's Engineering Notes (A)
-							{ "n", 7937 },	-- High Tinker Mekkatorque <King of Gnomes>
-						},
+						qg = 7937,	-- High Tinker Mekkatorque <King of Gnomes>
+						qs = 217350,	-- Thermaplugg's Engineering Notes (A) (QS!)
 						coord = { 69.0, 49.0, IRONFORGE },
 						races = ALLIANCE_ONLY,
 						lvl = 40,
@@ -922,10 +966,8 @@ instanceroot(231, {	-- Gnomeregan
 						},
 					}),
 					q(80325, {	-- The Mad King [Horde]
-						providers = {
-							{ "i", 217351 },	-- Thermaplugg's Engineering Notes (B)
-							{ "n", 3412 },	-- Nogg <Expert Engineer>
-						},
+						qg = 3412,	-- Nogg <Expert Engineer>
+						qs = 217351,	-- Thermaplugg's Engineering Notes (B) (QS!)
 						coord = { 75.8, 25.2, ORGRIMMAR },
 						races = HORDE_ONLY,
 						lvl = 40,
@@ -944,8 +986,10 @@ instanceroot(231, {	-- Gnomeregan
 						lvl = 40,
 						groups = {
 							objective(1, {	-- 0/1 High Potency Radioactive Fallout
-								provider = { "i", 9365 },	-- High Potency Radioactive Fallout
-								cost = { { "i", 9364, 1 } },	-- Heavy Leaden Collection Phial
+								providers = {
+									{ "i", 9365 },	-- High Potency Radioactive Fallout
+									{ "i", 9364 },	-- Heavy Leaden Collection Phial
+								},
 								cr = 6219,	-- Corrosive Lurker
 							}),
 						},
@@ -953,21 +997,27 @@ instanceroot(231, {	-- Gnomeregan
 					q(79626, {	-- The Salvagematic 9000!
 						provider = { "o", 422483 },	-- The Salvagematic 9000
 						cost = {
-							{ "i", 213427, 1 },	-- Grime-Encrusted Salvage
 							{ "g", 3000 },	-- 30s
 						},
 						lvl = 40,
+						groups = {
+							objective(1, {	-- 0/1 Grime-Encrusted Salvage
+								cost = {{ "i", 213427, 1 }},	-- Grime-Encrusted Salvage
+							}),
+						},
 					}),
 					q(79704, {	-- The Salvagematic 9000!
 						sourceQuest = 79705,	-- Salvaging the Salvagematic
 						provider = { "o", 422483 },	-- The Salvagematic 9000
 						cost = {
-							{ "i", 213427, 1 },	-- Grime-Encrusted Salvage
 							{ "g", 3000 },	-- 30s
 						},
 						repeatable = true,	-- TODO: Confirm this?
 						lvl = 40,
 						groups = {
+							objective(1, {	-- 0/1 Grime-Encrusted Salvage
+								cost = {{ "i", 213427, 1 }},	-- Grime-Encrusted Salvage
+							}),
 							i(213641, {	-- Box of Gnomeregan Salvage
 								i(216637),	-- A Pile of Random Parts
 								i(213378),	-- Unstable Microfilament
@@ -989,9 +1039,11 @@ instanceroot(231, {	-- Gnomeregan
 					q(80153, {	-- The Sparklematic 5200!
 						sourceQuest = 80161,	-- The Sparklematic 5200!
 						provider = { "o", 175084 },	-- The Sparklematic 5200
-						cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
 						lvl = 40,
 						groups = {
+							objective(1, {	-- 0/1 Grime-Encrusted Object
+								cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+							}),
 							i(9363),	-- Sparklematic-Wrapped Box
 						},
 					}),
@@ -1006,9 +1058,11 @@ instanceroot(231, {	-- Gnomeregan
 					q(80158, {	-- The Sparklematic 5200!
 						sourceQuest = 80157,	-- The Sparklematic 5200!
 						provider = { "o", 142487 },	-- The Sparklematic 5200
-						cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
 						lvl = 40,
 						groups = {
+							objective(1, {	-- 0/1 Grime-Encrusted Object
+								cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+							}),
 							i(9363),	-- Sparklematic-Wrapped Box
 						},
 					}),
@@ -1029,10 +1083,10 @@ instanceroot(231, {	-- Gnomeregan
 						lvl = 40,
 						groups = {
 							objective(1, {	-- 0/1 Charged Voidcore
-								provider = { "i", 216636 },	-- Charged Voidcore
-								cost = {
-									{ "i", 216635, 1 },	-- Spent Voidcore
-									{ "i", 216645, 1 },	-- Mote of Darkness
+								providers = {
+									{ "i", 216636 },	-- Charged Voidcore
+									{ "i", 216635 },	-- Spent Voidcore
+									{ "i", 216645 },	-- Mote of Darkness
 								},
 							}),
 							i(213735),	-- Pristine G-7 C.O.R.E. Processor

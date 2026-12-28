@@ -51,7 +51,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 			n(QUESTS, {
 				q(11041, {	-- A Job Unfinished...
 					sourceQuest = 10870,	-- Ally of the Netherwing
-					provider = { "i", 32621 },	-- Partially Digested Hand
+					qs = 32621,	-- Partially Digested Hand (QS!)
 					minReputation = { FACTION_NETHERWING, NEUTRAL },
 					groups = {
 						objective(1, {	-- 0/10 Overmine Flayer slain
@@ -74,8 +74,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 					isDaily = true,
 					groups = {
 						objective(1, {	-- 0/12 Dragonmaw Peon Camp Poisoned
-							provider = { "i", 32503 },	-- Yarzill's Mutton
-							cost = { { "i", 32502, 12 } },	-- Fel Gland
+							providers = {
+								{ "i", 32503 },	-- Yarzill's Mutton
+								{ "i", 32502 },	-- Fel Gland
+							},
 							coord = { 72.8, 81.8, SHADOWMOON_VALLEY },
 							cr = 22252,	-- Dragonmaw Peon
 						}),
@@ -98,8 +100,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 					qg = 23141,	-- Yarzill the Merc
 					coord = { 65.9, 86.4, SHADOWMOON_VALLEY },
 					maxReputation = { FACTION_NETHERWING, EXALTED },
-					cost = { { "i", 32506, 1 } },	-- Netherwing Egg
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Netherwing Egg
+							cost = {{ "i", 32506, 1 }},	-- Netherwing Egg
+						}),
+					},
 				}),
 				q(11012, {	-- Blood Oath of the Netherwing
 					sourceQuest = 10870,	-- Ally of the Netherwing
@@ -236,6 +242,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 					sourceQuest = 11012,	-- Blood Oath of the Netherwing
 					qg = 22113,	-- Mordenai
 					coord = { 59.3, 58.7, SHADOWMOON_VALLEY },
+					qi = 32469,	-- Illidari Service Papers (PQI!)
 				}),
 				q(11109, {	-- Jorus the Cobalt Netherwing Drake
 					sourceQuest = 11107,	-- Bow to the Highlord
@@ -278,25 +285,37 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 					sourceQuest = 11014,	-- Enter the Taskmaster
 					qg = 23140,	-- Taskmaster Varkule Dragonbreath
 					maxReputation = { FACTION_NETHERWING, EXALTED },
-					cost = { { "i", 32464, 40 } },	-- Nethercite Ore
 					requireSkill = MINING,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/40 Nethercite Ore
+							cost = {{ "i", 32464, 40 }},	-- 40x Nethercite Ore
+						}),
+					},
 				}),
 				q(11017, {	-- Netherdust Pollen
 					sourceQuest = 11014,	-- Enter the Taskmaster
 					qg = 23140,	-- Taskmaster Varkule Dragonbreath
 					maxReputation = { FACTION_NETHERWING, EXALTED },
-					cost = { { "i", 32468, 40 } },	-- Netherdust Pollen
 					requireSkill = HERBALISM,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/40 Netherdust Pollen
+							cost = {{ "i", 32468, 40 }},	-- 40x Netherdust Pollen
+						}),
+					},
 				}),
 				q(11016, {	-- Nethermine Flayer Hide
 					sourceQuest = 11014,	-- Enter the Taskmaster
 					qg = 23140,	-- Taskmaster Varkule Dragonbreath
 					maxReputation = { FACTION_NETHERWING, EXALTED },
-					cost = { { "i", 32470, 35 } },	-- Nethermine Flayer Hide
 					requireSkill = SKINNING,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/35 Nethermine Flayer Hide
+							cost = {{ "i", 32470, 35 }},	-- 35x Nethermine Flayer Hide
+						}),
+					},
 				}),
 				q(11015, {	-- Netherwing Crystals
 					sourceQuest = 11014,	-- Enter the Taskmaster
@@ -426,6 +445,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
 					maxReputation = { FACTION_NETHERWING, EXALTED },
 					isDaily = true,
+					qi = 32853,	-- Aldor Medals (PQI!)
 				}),
 				q(11097, {	-- The Deadliest Trap Ever Laid (Scryers)
 					sourceQuest = 11095,	-- Commander Hobb
@@ -434,10 +454,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
 					maxReputation = { FACTION_NETHERWING, EXALTED },
 					isDaily = true,
+					qi = 32843,	-- Scryer Medals (PQI!)
 				}),
 				q(11081, {	-- The Great Murkblood Revolt
 					description = "The plans can be found inside Sludge-Covered Object, looted from Black Bloods inside the mines. You must be at least Friendly with Netherwing to loot them.",
-					provider = { "i", 32726 },	-- Murkblood Escape Plans
+					qs = 32726,	-- Murkblood Escape Plans (QS!)
 					minReputation = { FACTION_NETHERWING, FRIENDLY },
 				}),
 				q(11049, {	-- The Great Netherwing Egg Hunt

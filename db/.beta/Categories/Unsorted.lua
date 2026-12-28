@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
 local flt,h,i,q,s,x=_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateQuest,_.CreateItemSource,_.CreateExpansion;
@@ -831,7 +831,6 @@ i(151272),
 i(151848),
 i(151870,{b=1,f=55,spellID=248527}),
 i(153416,{f=55,spellID=11629}),
-i(153418),
 i(153543),
 i(153545),
 i(155006),
@@ -929,7 +928,6 @@ i(163065,{b=1}),
 i(163066,{b=1}),
 i(163067,{b=1}),
 i(163068,{b=1}),
-i(163070,{b=1}),
 i(163071,{b=1}),
 i(163074,{b=1}),
 i(163079,{b=1}),
@@ -2168,6 +2166,7 @@ q(92923,{description="Area: |cFFf09f26Amani'Zar Village|r"}),
 q(92924,{description="Area: |cFFf09f26Amani'Zar Village|r"}),
 q(93400,{isDaily=1}),
 q(93401,{isDaily=1}),
+q(93452,{description="Category: |cFFf09f26Brewfest|r",isDaily=1,r=1}),
 q(93586,{description="Area: |cFFf09f26Zul'Aman|r"}),
 q(93607,{description="Category: |cFFf09f26Weekly Event|r"}),
 q(93608,{description="Category: |cFFf09f26Weekly Event|r"}),

@@ -204,12 +204,36 @@ local INSTANCE_GROUPS = {
 	n(WORLD_QUESTS, {
 		q(52295, {	-- The MOTHERLODE!!: Elementals on the Payroll
 			isWorldQuest = true,
+			groups = {
+				objective(1, {	-- 0/1 Butchie slain
+					provider = { "n", 140615 },	-- Butchie <Azerite Shaper>
+				}),
+				objective(2, {	-- 0/1 Mogul Razdunk slain
+					provider = { "n", 132713 },	-- Mogul Razdunk
+				}),
+			},
 		}),
 		q(52302, {	-- The MOTHERLODE!!: He's Got Really Big Bombs
 			isWorldQuest = true,
+			groups = {
+				objective(1, {	-- 0/1 Rally Bigbombs slain
+					provider = { "n", 140912 },	-- Rally Bigbombs
+				}),
+				objective(2, {	-- 0/1 Mogul Razdunk slain
+					provider = { "n", 132713 },	-- Mogul Razdunk
+				}),
+			},
 		}),
 		q(52298, {	-- The MOTHERLODE!!: The Smarts Are In His Horn!
 			isWorldQuest = true,
+			groups = {
+				objective(1, {	-- 0/1 Vog'rish, the Ascended slain
+					provider = { "n", 140902 },	-- Vog'rish, the Ascended
+				}),
+				objective(2, {	-- 0/1 Mogul Razdunk slain
+					provider = { "n", 132713 },	-- Mogul Razdunk
+				}),
+			},
 		}),
 	}),
 	ZoneDrops(),

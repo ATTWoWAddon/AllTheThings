@@ -371,10 +371,10 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, { expansion(EXPANSION.CATA, { app
 					races = ALLIANCE_ONLY,
 					groups = {
 						objective(1, {	-- 0/20 Agitated Earth Spirit
-							provider = { "n", 39021 },	-- Agitated Earth Spirit
-							cost = {
-								{ "i", 52272, 1 },	-- Cleansing Totem
-								{ "i", 52189, 1 },	-- Elemental Sapta
+							providers = {
+								{ "n", 39021 },	-- Agitated Earth Spirit
+								{ "i", 52272 },	-- Cleansing Totem
+								{ "i", 52189 },	-- Elemental Sapta
 							},
 						}),
 						i(52274, {	-- Earthen Ring Supplies
@@ -389,10 +389,10 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, { expansion(EXPANSION.CATA, { app
 					races = HORDE_ONLY,
 					groups = {
 						objective(1, {	-- 0/20 Agitated Fire Spirit
-							provider = { "n", 39047 },	-- Agitated Fire Spirit
-							cost = {
-								{ "i", 52345, 1 },	-- Cleansing Totem
-								{ "i", 52202, 1 },	-- Elemental Sapta
+							providers = {
+								{ "n", 39047 },	-- Agitated Fire Spirit
+								{ "i", 52345 },	-- Cleansing Totem
+								{ "i", 52202 },	-- Elemental Sapta
 							},
 						}),
 						i(52344, {	-- Earthen Ring Supplies

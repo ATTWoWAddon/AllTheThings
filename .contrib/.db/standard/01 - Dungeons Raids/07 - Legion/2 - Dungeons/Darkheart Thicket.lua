@@ -12,22 +12,59 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(42745, {	-- Darkheart Thicket: A Burden to Bear
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(2, {	-- 0/1 Shade of Xavius defeated
+							provider = { "n", 99192 },	-- Shade of Xavius
+						}),
+					},
 				}),
 				q(42743, {	-- Darkheart Thicket: Kudzilla
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Kudzilla defeated
+							provider = { "n", 99362 },	-- Kudzilla
+						}),
+						objective(2, {	-- 0/1 Shade of Xavius defeated
+							provider = { "n", 99192 },	-- Shade of Xavius
+						}),
+					},
 				}),
 				q(42714, {	-- Darkheart Thicket: Mythana
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Mythana defeated
+							provider = { "n", 101641 },	-- Mythana
+						}),
+						objective(2, {	-- 0/1 Shade of Xavius defeated
+							provider = { "n", 99192 },	-- Shade of Xavius
+						}),
+					},
 				}),
 				q(42744, {	-- Darkheart Thicket: Preserving the Preservers
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/5 Revive Preservers
+							provider = { "n", 108460 },	-- Injured Preserver Druid
+						}),
+						objective(2, {	-- 0/1 Shade of Xavius defeated
+							provider = { "n", 99192 },	-- Shade of Xavius
+						}),
+					},
 				}),
 				q(42742, {	-- Darkheart Thicket: Rage Rot
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Rage Rot defeated
+							provider = { "n", 101660 },	-- Rage Rot
+						}),
+						objective(2, {	-- 0/1 Shade of Xavius defeated
+							provider = { "n", 99192 },	-- Shade of Xavius
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

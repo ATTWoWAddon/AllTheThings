@@ -68,7 +68,7 @@ local NAXX_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_N
 		}),
 		n(QUESTS, {
 			q(13372, {	-- The Key to the Focusing Iris (Quest)
-				provider = { "i", 44569 },	-- Key to the Focusing Iris (Item)
+				qs = 44569,	-- Key to the Focusing Iris (Item) (QS!)
 				lvl = lvlsquish(78, 78, 30),
 				-- #if ANYCLASSIC
 				OnUpdate = WOTLK_CLASSIC_TENMAN_KEY_ONUPDATE,
@@ -886,7 +886,7 @@ local NAXX_25MAN_LOOT = d(NAXX_25MAN_DIFFICULTY_ID, {
 	groups = {
 		n(QUESTS, {
 			q(13375, {	-- The Heroic Key to the Focusing Iris (Quest)
-				provider = { "i", 44577 },	-- Heroic Key to the Focusing Iris (Item)
+				qs = 44577,	-- Heroic Key to the Focusing Iris (Item) (QS!)
 				lvl = lvlsquish(78, 78, 30),
 				groups = {
 					i(44581, {	-- Heroic Key to the Focusing Iris
@@ -1652,9 +1652,11 @@ inst(754, {	-- Naxxramas
 								q(76395, {	-- Corruptor's Scourgestones
 									sourceQuests = { 76390 },	-- Inconvenience Fee
 									provider = { "n", 206572 },	-- Zackett Skullsmash
-									cost = { { "i", 206375, 1 } },	-- 1x Corruptor's Scourgestone
 									repeatable = true,
 									groups = {
+										objective(1, {	-- 0/1 Corruptor's Scourgestone
+											cost = {{ "i", 206375, 1 }},	-- Corruptor's Scourgestone
+										}),
 										i(DEATHS_BARGAINING_CHIP),
 									},
 								}),
@@ -1662,13 +1664,21 @@ inst(754, {	-- Naxxramas
 									sourceQuests = { 76307 },	-- Makeshift Grappling Hook
 									provider = { "n", 206572 },	-- Zackett Skullsmash
 									cost = {
-										{ "i", 206374, 20 },	-- 20x Invader's Scourgestone
-										{ "i", 206375, 5 },	-- 5x Corruptor's Scourgestone
-										{ "i", 20520, 3 },	-- 3x Dark Rune
-										{ "i", 33042, 1 },	-- 1x Black Coffee
 										{ "i", 13180, 2 },	-- 2x Stratholme Holy Water
 									},
 									groups = {
+										objective(1, {	-- 0/20 Invader's Scourgestone
+											cost = {{ "i", 206374, 20 }},	-- 20x Invader's Scourgestone
+										}),
+										objective(2, {	-- 0/5 Corruptor's Scourgestone
+											cost = {{ "i", 206375, 5 }},	-- 5x Corruptor's Scourgestone
+										}),
+										objective(3, {	-- 0/3 Dark Rune
+											cost = {{ "i", 20520, 3 }},	-- 3x Dark Rune
+										}),
+										objective(4, {	-- 0/1 Black Coffee
+											cost = {{ "i", 33042, 1 }},	-- Black Coffee
+										}),
 										i(206615),	-- Desecrated Cloth Bracers
 										i(206623),	-- Desecrated Leather Bracers
 										i(206631),	-- Desecrated Mail Bracers
@@ -1678,27 +1688,33 @@ inst(754, {	-- Naxxramas
 								q(76396, {	-- Invader's Scourgestones
 									sourceQuests = { 76390 },	-- Inconvenience Fee
 									provider = { "n", 206572 },	-- Zackett Skullsmash
-									cost = { { "i", 206374, 10 } },	-- 10x Invader's Scourgestone
 									repeatable = true,
 									groups = {
+										objective(1, {	-- 0/10 Invader's Scourgestone
+											cost = {{ "i", 206374, 10 }},	-- 10x Invader's Scourgestone
+										}),
 										i(DEATHS_BARGAINING_CHIP),
 									},
 								}),
 								q(77244, {	-- Many Corruptor's Scourgestones
 									sourceQuests = { 76390 },	-- Inconvenience Fee
 									provider = { "n", 206572 },	-- Zackett Skullsmash
-									cost = { { "i", 206375, 5 } },	-- 5x Corruptor's Scourgestone
 									repeatable = true,
 									groups = {
+										objective(1, {	-- 0/5 Corruptor's Scourgestone
+											cost = {{ "i", 206375, 5 }},	-- 5x Corruptor's Scourgestone
+										}),
 										i(DEATHS_BARGAINING_CHIP),
 									},
 								}),
 								q(77245, {	-- Many Invader's Scourgestones
 									sourceQuests = { 76390 },	-- Inconvenience Fee
 									provider = { "n", 206572 },	-- Zackett Skullsmash
-									cost = { { "i", 206374, 50 } },	-- 50x Invader's Scourgestone
 									repeatable = true,
 									groups = {
+										objective(1, {	-- 0/50 Invader's Scourgestone
+											cost = {{ "i", 206374, 50 }},	-- 50x Invader's Scourgestone
+										}),
 										i(DEATHS_BARGAINING_CHIP),
 									},
 								}),
@@ -1854,7 +1870,7 @@ inst(754, {	-- Naxxramas
 									76265,	-- The Dread Citadel - Naxxramas [Exalted]
 								},
 								sourceQuestNumRequired = 1,
-								provider = { "i", 206449 },	-- Omarion's Second Handbook
+								qs = 206449,	-- Omarion's Second Handbook (QS!)
 							}),
 						},
 					}),

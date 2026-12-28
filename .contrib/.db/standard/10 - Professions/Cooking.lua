@@ -323,91 +323,147 @@ root(ROOTS.Professions, prof(COOKING, bubbleDownSelf({ requireSkill = COOKING },
 			q(31281, {	-- So You Want to Be a Chef...
 				provider = { "n", 64231 },	-- Sungshin Ironpaw
 				coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
-				cost = { { "i", 86057, 5 } },	-- 5x Sliced Peaches
+				groups = {
+					objective(2, {	-- 0/5 Sliced Peaches
+						cost = {{ "i", 86057, 5 }},	-- 5x Sliced Peaches
+					}),
+				},
 			}),
 			q(31302, {	-- Ready for Greatness
 				sourceQuest = 31281,	-- So You Want to be a Chef...
 				provider = { "n", 64231 },	-- Sungshin Ironpaw
 				coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
-				cost = { { "i", 86069, 5 } },	-- 5x Rice Pudding
+				groups = {
+					objective(2, {	-- 0/5 Rice Pudding
+						cost = {{ "i", 86069, 5 }},	-- 5x Rice Pudding
+					}),
+				},
 			}),
 			q(31479, {	-- Way of the Brew
 				sourceQuest = 31302,	-- Ready for Greatness
 				provider = { "n", 64231 },	-- Sungshin Ironpaw
 				coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
-				cost = { { "i", 74845, 1 } },	-- 1x Ginseng
-				groups = { r(125589) },	-- Way of the Brew
+				groups = {
+					objective(1, {	-- 0/1 Ginseng
+						cost = {{ "i", 74845, 1 }},	-- Ginseng
+					}),
+					r(125589),	-- Way of the Brew
+				},
 			}),
 			q(31480, {	-- Have a Drink
 				sourceQuest = 31479,	-- Way of the Brew
 				provider = { "n", 58717 },	-- Bobo Ironpaw
 				coord = { 53.2, 52.2, VALLEY_OF_THE_FOUR_WINDS },
-				cost = { { "i", 75026, 1 } },	-- 1x Ginseng Tea
+				groups = {
+					objective(1, {	-- 0/1 Ginseng Tea
+						cost = {{ "i", 75026, 1 }},	-- Ginseng Tea
+					}),
+				},
 			}),
 			q(31311, {	-- Way of the Grill
 				sourceQuests = { 31302 },	-- Ready for Greatness
 				provider = { "n", 64231 },	-- Sungshin Ironpaw
 				coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
-				cost = {{ "i", 74833, 5 }},	-- 5x Raw Tiger Steak
-				groups = { r(124694) },	-- Way of the Grill
+				groups = {
+					objective(1, {	-- 0/5 Raw Tiger Steak
+						cost = {{ "i", 74833, 5 }},	-- 5x Raw Tiger Steak
+					}),
+					r(124694),	-- Way of the Grill
+				},
 			}),
 			q(31467, {	-- Strong as a Tiger
 				sourceQuest = 31311,	-- Way of the Grill
 				provider = { "n", 58712 },	-- Kol Ironpaw
 				coord = { 53.0, 51.3, VALLEY_OF_THE_FOUR_WINDS },
-				cost = { { "i", 74642, 5 } },	-- 5x Charbroiled Tiger Steak
+				groups = {
+					objective(2, {	-- 0/5 Charbroiled Tiger Steak
+						cost = {{ "i", 74642, 5 }},	-- 5x Charbroiled Tiger Steak
+					}),
+				},
 			}),
 			q(31478, {	-- Way of the Oven
 				sourceQuest = 31302,	-- Ready for Greatness
 				provider = { "n", 64231 },	-- Sungshin Ironpaw
 				coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
-				cost = { { "i", 74839, 5 } },	-- 5x Wildfowl Breast
-				groups = { r(125588) },	-- Way of the Oven
+				groups = {
+					objective(1, {	-- 0/5 Wildfowl Breast
+						cost = {{ "i", 74839, 5 }},	-- 5x Wildfowl Breast
+					}),
+					r(125588),	-- Way of the Oven
+				},
 			}),
 			q(31477, {	-- Endurance
 				sourceQuest = 31478,	-- Way of the Oven
 				provider = { "n", 58716 },	-- Jian Ironpaw
 				coord = { 53.4, 51.6, VALLEY_OF_THE_FOUR_WINDS },
-				cost = { { "i", 74654, 5 } },	-- 5x Wildfowl Roast
+				groups = {
+					objective(2, {	-- 0/5 Wildfowl Roast
+						cost = {{ "i", 74654, 5 }},	-- 5x Wildfowl Roast
+					}),
+				},
 			}),
 			q(31472, {	-- Way of the Pot
 				sourceQuests = { 31302 },	-- Ready for Greatness
 				provider = { "n", 64231 },	-- Sungshin Ironpaw
 				coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
-				cost = {{ "i", 74856, 5 }},	-- 5x Jade Lungfish
-				groups = { r(125586) },	-- Way of the Pot
+				groups = {
+					objective(1, {	-- 0/5 Jade Lungfish
+						cost = {{ "i", 74856, 5 }},	-- 5x Jade Lungfish
+					}),
+					r(125586),	-- Way of the Pot
+				},
 			}),
 			q(31474, {	-- The Soup of Contemplation
 				sourceQuest = 31472,	-- Way of the Pot
 				provider = { "n", 58714 },	-- Mei Mei Ironpaw
 				coord = { 52.5, 51.6, VALLEY_OF_THE_FOUR_WINDS },
-				cost = { { "i", 74644, 5 } },	-- 5x Swirling Mist Soup
+				groups = {
+					objective(2, {	-- 0/5 Swirling Mist Soup
+						cost = {{ "i", 74644, 5 }},	-- 5x Swirling Mist Soup
+					}),
+				},
 			}),
 			q(31475, {	-- Way of the Steamer
 				sourceQuest = 31302,	-- Ready for Greatness
 				provider = { "n", 64231 },	-- Sungshin Ironpaw
 				coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
-				cost = { { "i", 74857, 5 } },	-- 5x Giant Mantis Shrimp
-				groups = { r(125587) },	-- Way of the Steamer
+				groups = {
+					objective(1, {	-- 0/5 Giant Mantis Shrimp
+						cost = {{ "i", 74857, 5 }},	-- 5x Giant Mantis Shrimp
+					}),
+					r(125587),	-- Way of the Steamer
+				},
 			}),
 			q(31476, {	-- The Spirit of Cooking
 				sourceQuest = 31475,	-- Way of the Steamer
 				provider = { "n", 58715 },	-- Yan Ironpaw
 				coord = { 52.5, 51.7, VALLEY_OF_THE_FOUR_WINDS },
-				cost = { { "i", 74651, 5 } },	-- 5x Shrimp Dumplings
+				groups = {
+					objective(2, {	-- 0/5 Shrimp Dumplings
+						cost = {{ "i", 74651, 5 }},	-- 5x Shrimp Dumplings
+					}),
+				},
 			}),
 			q(31470, {	-- Way of the Wok
 				sourceQuest = 31302,	-- Ready for Greatness
 				provider = { "n", 64231 },	-- Sungshin Ironpaw
 				coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
-				cost = { { "i", 74841, 5 } },	-- 5x Juicycrunch Carrot
-				groups = { r(125584) },	-- Way of the Wok
+				groups = {
+					objective(1, {	-- 0/5 Juicycrunch Carrot
+						cost = {{ "i", 74841, 5 }},	-- 5x Juicycrunch Carrot
+					}),
+					r(125584),	-- Way of the Wok
+				},
 			}),
 			q(31471, {	-- Agile as a Tiger
 				sourceQuest = 31470,	-- Way of the Wok
 				provider = { "n", 58713 },	-- Anthea Ironpaw
 				coord = { 52.7, 52.0, VALLEY_OF_THE_FOUR_WINDS },
-				cost = { { "i", 74643, 5 } },	-- 5x Sauteed Carrots
+				groups = {
+					objective(2, {	-- 0/5 Sauteed Carrots
+						cost = {{ "i", 74643, 5 }},	-- 5x Sauteed Carrots
+					}),
+				},
 			}),
 			q(31536, {	-- Preserving Freshness
 				sourceQuests = {
@@ -420,7 +476,11 @@ root(ROOTS.Professions, prof(COOKING, bubbleDownSelf({ requireSkill = COOKING },
 				},
 				provider = { "n", 64395 },	-- Nam Ironpaw
 				coord = { 53.5, 51.2, VALLEY_OF_THE_FOUR_WINDS },
-				cost = { { "i", 87658, 1 } },	-- 1x Empty Raw Tiger Steak Container
+				groups = {
+					objective(1, {	-- 0/1 Empty Raw Tiger Steak Container
+						cost = {{ "i", 87658, 1 }},	-- Empty Raw Tiger Steak Container
+					}),
+				},
 			}),
 			header(HEADERS.Spell, 145062, applyclassicphase(MOP_PHASE_SIEGE_OF_ORGRIMMAR, {
 				timeline = { ADDED_5_4_0 },

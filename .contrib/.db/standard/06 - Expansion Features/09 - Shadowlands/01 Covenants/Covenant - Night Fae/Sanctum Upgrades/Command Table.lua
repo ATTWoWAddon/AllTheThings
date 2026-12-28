@@ -112,6 +112,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(61552, {	-- The Hunt Watches
 									provider = { "n", 165702 },	-- Zayhad, The Builder
 									coord = { 39.7, 55.7, THE_ROOTS },
+									groups = {
+										objective(1, {	-- 0/1 Adventures activated
+											provider = { "o", 364971 },	-- Fae Scroll
+											coord = { 44.8, 56.2, ARDENWEALD },
+										}),
+									},
 								}),
 							}),
 							n(REWARDS, {

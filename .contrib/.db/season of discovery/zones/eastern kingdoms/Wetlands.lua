@@ -365,10 +365,8 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 			}),
 			q(286, {	-- Return the Statuette
 				sourceQuest = 285,	-- Search More Hovels
-				providers = {
-					{ "o", 259 },	-- Half-buried Barrel
-					{ "i", 2625 },	-- Menethil Statuette
-				},
+				provider = { "o", 259 },	-- Half-buried Barrel
+				qi = 2625,	-- Menethil Statuette (PQI!)
 				coord = { 14.0, 34.8, WETLANDS },
 				races = ALLIANCE_ONLY,
 				lvl = 20,
@@ -539,10 +537,8 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 			}),
 			q(632, {	-- The Thandol Span (2/3)
 				sourceQuest = 631,	-- The Thandol Span (1/3)
-				providers = {
-					{ "o", 2652 },	-- Ebenezer Rustlocke's Corpse
-					{ "i", 4429 },	-- Deepfury's Orders
-				},
+				provider = { "o", 2652 },	-- Ebenezer Rustlocke's Corpse
+				qi = 4429,	-- Deepfury's Orders (PQI!)
 				coord = { 51.3, 8.0, WETLANDS },
 				races = ALLIANCE_ONLY,
 				lvl = 28,
@@ -570,7 +566,7 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				lvl = 22,
 				groups = {
 					objective(1, {	-- 0/1 Flagon of Dwarven Honeymead
-						cost = { { "i", 2594, 1 } },	-- Flagon of Dwarven Honeymead
+						cost = {{ "i", 2594, 1 }},	-- Flagon of Dwarven Honeymead
 						coord = { 10.6, 60.8, WETLANDS },
 						cr = 1464,	-- Innkeeper Helbrek <Innkeeper>
 					}),
@@ -761,8 +757,10 @@ maproot(EASTERN_KINGDOMS, WETLANDS, {
 				groups = { recipe(453689, { classes = { WARRIOR, PALADIN, PRIEST, SHAMAN, ROGUE, DRUID } }) },	-- Engrave Ring - Mace Specialization
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(210500, {	-- Rune of the Stars
-				provider = { "n", 212209 },	-- Vodyanoi
-				provider = { "i", 210499 },	-- Marshroom
+				providers = {
+					{ "n", 212209 },	-- Vodyanoi
+					{ "i", 210499 },	-- Marshroom
+				},
 				coord = { 31.0, 18.0, WETLANDS },
 				classes = { DRUID },
 				groups = { recipe(424718) },	-- Engrave Pants - Starsurge

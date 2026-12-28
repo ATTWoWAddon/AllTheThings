@@ -115,12 +115,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(227935),	-- Hammer of the Fallen Thane
 				},
 			}),
+			--[[ Requires The Eye of Divinity (18646) from Molten Core
 			q(7621, {	-- A Warning
 				qg = 14494,	-- Eris Havenfire
 				coord = { 17.1, 12.8, MAP.EASTERN_PLAGUELANDS },
 				classes = { PRIEST },
 				lvl = 60,
 			}),
+			--]]
 			q(84330, {	-- A Wee Bit O' Necromancy
 				sourceQuest = 84319,	-- Oh No Ye Don't!
 				qg = 228619,	-- Orthas <Dwarven Spirit>
@@ -175,9 +177,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(9131, {	-- Binding the Dreadnaught
 				qg = 16112,	-- Korfax, Champion of the Light
 				coord = { 72.0, 48.5, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 22528, 30 } },	-- Dark Iron Scraps
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/30 Dark Iron Scraps
+						cost = {{ "i", 22528, 30 }},	-- 30x Dark Iron Scraps
+					}),
 					i(22523),	-- Insignia of the Dawn
 				},
 			}),
@@ -204,6 +208,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				coord = { 70.3, 47.9, MAP.EASTERN_PLAGUELANDS },
 				races = HORDE_ONLY,
 				lvl = 55,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- not in the game yet
 				groups = {
 					objective(1, {	-- Capture Crown Guard Tower
 						coord = { 34.1, 64.1, MAP.EASTERN_PLAGUELANDS },
@@ -224,10 +229,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				sourceQuest = 9126,	-- Bonescythe Digs
 				qg = 16131,	-- Rohan the Assassin
 				coord = { 71.6, 48.9, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 22526, 30 } },	-- Bone Fragments
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/30 Bone Fragments
+						cost = {{ "i", 22526, 30 }},	-- 30x Bone Fragments
+					}),
 					i(22524),	-- Insignia of the Crusade
 				},
 			}),
@@ -236,9 +243,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(9126, {	-- Bonescythe Digs
 				qg = 16131,	-- Rohan the Assassin
 				coord = { 71.6, 48.9, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 22526, 30 } },	-- Bone Fragments
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/30 Bone Fragments
+						cost = {{ "i", 22526, 30 }},	-- 30x Bone Fragments
+					}),
 					i(22524),	-- Insignia of the Crusade
 				},
 			}),
@@ -267,9 +276,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
 				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
-				cost = { { "i", 12844, 25 } },	-- Argent Dawn Valor Token
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/25 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 25 }},	-- 25x Argent Dawn Valor Token
+					}),
 					i(18182),	-- Chromatic Mantle of the Dawn
 				},
 			}),
@@ -278,10 +289,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				sourceQuest = 9128,	-- The Elemental Equation
 				qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 				coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 22527, 30 } },	-- Core of Elements
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/30 Core of Elements
+						cost = {{ "i", 22527, 30 }},	-- 30x Core of Elements
+					}),
 					i(22523),	-- Insignia of the Dawn
 				},
 			}),
@@ -289,10 +302,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(5508, {	-- Corruptor's Scourgestones
 				qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
 				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 12843, 1 } },	-- Corruptor's Scourgestone
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/1 Corruptor's Scourgestone
+						cost = {{ "i", 12843, 1 }},	-- Corruptor's Scourgestone
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			}),
@@ -301,10 +316,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				sourceQuest = 9141,	-- They Call Me "The Rooster"
 				qg = 16212,	-- Dispatch Commander Metz <The Argent Dawn>
 				coord = { 71.3, 48.0, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 12844, 1 } },	-- Argent Dawn Valor Token
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/1 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 1 }},	-- Argent Dawn Valor Token
+					}),
 					i(22568),	-- Sealed Craftsman's Writ
 				},
 			}),
@@ -314,10 +331,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				sourceQuest = 9124,	-- Cryptstalker Armor Doesn't Make Itself...
 				qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 				coord = { 72.6, 49.0, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 22525, 30 } },	-- Crypt Fiend Parts
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/30 Crypt Fiend Parts
+						cost = {{ "i", 22525, 30 }},	-- 30x Crypt Fiend Parts
+					}),
 					i(22524),	-- Insignia of the Crusade
 				},
 			}),
@@ -326,9 +345,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(9124, {	-- Cryptstalker Armor Doesn't Make Itself...
 				qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 				coord = { 72.6, 49.0, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 22525, 30 } },	-- Crypt Fiend Parts
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/30 Crypt Fiend Parts
+						cost = {{ "i", 22525, 30 }},	-- 30x Crypt Fiend Parts
+					}),
 					i(22524),	-- Insignia of the Crusade
 				},
 			}),
@@ -338,10 +359,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				sourceQuest = 9131,	-- Binding the Dreadnaught
 				qg = 16112,	-- Korfax, Champion of the Light
 				coord = { 72.0, 48.5, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 22528, 30 } },	-- Dark Iron Scraps
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/30 Dark Iron Scraps
+						cost = {{ "i", 22528, 30 }},	-- 30x Dark Iron Scraps
+					}),
 					i(22523),	-- Insignia of the Dawn
 				},
 			}),
@@ -402,13 +425,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
 				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
-				cost = {
-					{ "i", 22524, 27 },	-- Insignia of the Crusade
-					{ "i", 22523, 27 },	-- Insignia of the Dawn
-				},
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/27 Insignia of the Dawn
+						cost = {{ "i", 22523, 27 }},	-- 27x Insignia of the Dawn
+					}),
+					objective(2, {	-- 0/27 Insignia of the Crusade
+						cost = {{ "i", 22524, 27 }},	-- 27x Insignia of the Crusade
+					}),
 					i(22657),	-- Amulet of the Dawn
 					i(22667),	-- Bracers of Hope
 					i(22668),	-- Bracers of Subterfuge
@@ -424,13 +449,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, FRIENDLY },	-- Argent Dawn
 				maxReputation = { FACTION_ARGENT_DAWN, HONORED },	-- Argent Dawn
-				cost = {
-					{ "i", 22524, 110 },	-- Insignia of the Crusade
-					{ "i", 22523, 110 },	-- Insignia of the Dawn
-				},
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/110 Insignia of the Dawn
+						cost = {{ "i", 22523, 110 }},	-- 110x Insignia of the Dawn
+					}),
+					objective(2, {	-- 0/110 Insignia of the Crusade
+						cost = {{ "i", 22524, 110 }},	-- 110x Insignia of the Crusade
+					}),
 					i(22657),	-- Amulet of the Dawn
 					i(22667),	-- Bracers of Hope
 					i(22668),	-- Bracers of Subterfuge
@@ -446,13 +473,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, HONORED },	-- Argent Dawn
 				maxReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
-				cost = {
-					{ "i", 22524, 75 },	-- Insignia of the Crusade
-					{ "i", 22523, 75 },	-- Insignia of the Dawn
-				},
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/75 Insignia of the Dawn
+						cost = {{ "i", 22523, 75 }},	-- 75x Insignia of the Dawn
+					}),
+					objective(2, {	-- 0/75 Insignia of the Crusade
+						cost = {{ "i", 22524, 75 }},	-- 75x Insignia of the Crusade
+					}),
 					i(22657),	-- Amulet of the Dawn
 					i(22667),	-- Bracers of Hope
 					i(22668),	-- Bracers of Subterfuge
@@ -468,13 +497,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
 				maxReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
-				cost = {
-					{ "i", 22524, 45 },	-- Insignia of the Crusade
-					{ "i", 22523, 45 },	-- Insignia of the Dawn
-				},
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/45 Insignia of the Dawn
+						cost = {{ "i", 22523, 45 }},	-- 45x Insignia of the Dawn
+					}),
+					objective(2, {	-- 0/45 Insignia of the Crusade
+						cost = {{ "i", 22524, 45 }},	-- 45x Insignia of the Crusade
+					}),
 					i(22657),	-- Amulet of the Dawn
 					i(22667),	-- Bracers of Hope
 					i(22668),	-- Bracers of Subterfuge
@@ -489,6 +520,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				coord = { 71.5, 49.7, MAP.EASTERN_PLAGUELANDS },
 				races = ALLIANCE_ONLY,
 				lvl = 55,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- not in the game yet
 				groups = {
 					objective(1, {	-- Capture Crown Guard Tower
 						coord = { 34.1, 64.1, MAP.EASTERN_PLAGUELANDS },
@@ -526,13 +558,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				qg = 10304,	-- Aurora Skycaller
 				coord = { 46.4, 16.0, MAP.EASTERN_PLAGUELANDS },
 				maps = { MAP.DIRE_MAUL, MAP.FERALAS, MAP.UNGORO_CRATER },
-				cost = {
-					{ "i", 12655, 1 },	-- Enchanted Thorium Bar
-					{ "i", 11562, 5 },	-- Crystal Restore
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 53,
 				groups = {
+					objective(1, {	-- 0/1 Enchanted Thorium Bar
+						cost = {{ "i", 12655, 1 }},	-- Enchanted Thorium Bar
+					}),
+					objective(2, {	-- 0/5 Crystal Restore
+						cost = {{ "i", 11562, 5 }},	-- 5x Crystal Restore
+					}),
 					objective(3, {	-- 0/1 Vial of Dire Water
 						providers = {
 							{ "i",  16973 },	-- Vial of Dire Water
@@ -588,11 +622,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 			q(5942, {	-- Hidden Treasures
 				sourceQuest = 5721,	-- The Battle of Darrowshire
-				providers = {
-					{ "n",  10926 },	-- Pamela Redpath
-					{ "o", 177544 },	-- Joseph's Chest
-					{ "i",  15328 },	-- Joseph's Key
-				},
+				qg = 10926,	-- Pamela Redpath
+				provider = { "o", 177544 },	-- Joseph's Chest
+				qi = 15328,	-- Joseph's Key (PQI!)
 				coord = { 31.1, 78.0, MAP.EASTERN_PLAGUELANDS },
 				lvl = 50,
 				groups = {
@@ -604,10 +636,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(5509, {	-- Invader's Scourgestones
 				qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
 				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 12841, 10 } },	-- Invader's Scourgestone
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/10 Invader's Scourgestone
+						cost = {{ "i", 12841, 10 }},	-- 10x Invader's Scourgestone
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			}),
@@ -615,8 +649,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
 				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
-				cost = { { "i", 12844, 10 } },	-- Argent Dawn Valor Token
 				lvl = 55,
+				groups = {
+					objective(1, {	-- 0/10 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 10 }},	-- 10x Argent Dawn Valor Token
+					}),
+				},
 			}),
 			q(5206, {	-- Marauders of Darrowshire
 				sourceQuests = {
@@ -642,10 +680,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(5510, {	-- Minion's Scourgestones
 				qg = 11039,	-- Duke Nicholas Zverenhoff <The Argent Dawn>
 				coord = { 71.6, 50.1, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 12840, 20 } },	-- Minion's Scourgestone
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Minion's Scourgestone
+						cost = {{ "i", 12840, 20 }},	-- 20x Minion's Scourgestone
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			}),
@@ -726,10 +766,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Pamela's Doll
 						provider = { "i", 12885 },	-- Pamela's Doll
+					}),
+					i(12885, {	-- Pamela's Doll (QI!)
 						cost = {
-							{ "i", 12886, 1 },	-- Pamela's Doll's Head
-							{ "i", 12887, 1 },	-- Pamela's Doll's Left Side
-							{ "i", 12888, 1 },	-- Pamela's Doll's Right Side
+							{ "i", 12886, 1 },	-- 1x Pamela's Doll's Head
+							{ "i", 12887, 1 },	-- 1x Pamela's Doll's Left Side
+							{ "i", 12888, 1 },	-- 1x Pamela's Doll's Right Side
 						},
 					}),
 				},
@@ -760,9 +802,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(9136, {	-- Savage Flora
 				qg = 16135,	-- Rayne <Cenarion Circle>
 				coord = { 71.4, 49.3, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 22529, 30 } },	-- Savage Frond
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/30 Savage Frond
+						cost = {{ "i", 22529, 30 }},	-- 30x Savage Frond
+					}),
 					i(22524),	-- Insignia of the Crusade
 					i(22523),	-- Insignia of the Dawn
 				},
@@ -773,10 +817,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				sourceQuest = 9136,	-- Savage Flora
 				qg = 16135,	-- Rayne <Cenarion Circle>
 				coord = { 71.4, 49.3, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 22529, 30 } },	-- Savage Frond
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/30 Savage Frond
+						cost = {{ "i", 22529, 30 }},	-- 30x Savage Frond
+					}),
 					i(22524),	-- Insignia of the Crusade
 					i(22523),	-- Insignia of the Dawn
 				},
@@ -813,13 +859,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				qg = 11536,	-- Quartermaster Miranda Breechlock <The Argent Dawn>
 				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
-				cost = {
-					{ "i", 22524, 6 },	-- Insignia of the Crusade
-					{ "i", 22523, 6 },	-- Insignia of the Dawn
-				},
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/6 Insignia of the Dawn
+						cost = {{ "i", 22523, 6 }},	-- 6x Insignia of the Dawn
+					}),
+					objective(2, {	-- 0/6 Insignia of the Crusade
+						cost = {{ "i", 22524, 6 }},	-- 6x Insignia of the Crusade
+					}),
 					i(22681),	-- Band of Piety
 					i(22680),	-- Band of Resolution
 					i(22688),	-- Verimonde's Last Resort
@@ -835,13 +883,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, FRIENDLY },	-- Argent Dawn
 				maxReputation = { FACTION_ARGENT_DAWN, HONORED },	-- Argent Dawn
-				cost = {
-					{ "i", 22524, 30 },	-- Insignia of the Crusade
-					{ "i", 22523, 30 },	-- Insignia of the Dawn
-				},
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/30 Insignia of the Dawn
+						cost = {{ "i", 22523, 30 }},	-- 30x Insignia of the Dawn
+					}),
+					objective(2, {	-- 0/30 Insignia of the Crusade
+						cost = {{ "i", 22524, 30 }},	-- 30x Insignia of the Crusade
+					}),
 					i(22681),	-- Band of Piety
 					i(22680),	-- Band of Resolution
 					i(22688),	-- Verimonde's Last Resort
@@ -857,13 +907,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, HONORED },	-- Argent Dawn
 				maxReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
-				cost = {
-					{ "i", 22524, 20 },	-- Insignia of the Crusade
-					{ "i", 22523, 20 },	-- Insignia of the Dawn
-				},
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/20 Insignia of the Dawn
+						cost = {{ "i", 22523, 20 }},	-- 20x Insignia of the Dawn
+					}),
+					objective(2, {	-- 0/20 Insignia of the Crusade
+						cost = {{ "i", 22524, 20 }},	-- 20x Insignia of the Crusade
+					}),
 					i(22681),	-- Band of Piety
 					i(22680),	-- Band of Resolution
 					i(22688),	-- Verimonde's Last Resort
@@ -879,13 +931,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				coord = { 71.8, 50.2, MAP.EASTERN_PLAGUELANDS },
 				minReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
 				maxReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
-				cost = {
-					{ "i", 22524, 7 },	-- Insignia of the Crusade
-					{ "i", 22523, 7 },	-- Insignia of the Dawn
-				},
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/7 Insignia of the Dawn
+						cost = {{ "i", 22523, 7 }},	-- 7x Insignia of the Dawn
+					}),
+					objective(2, {	-- 0/7 Insignia of the Crusade
+						cost = {{ "i", 22524, 7 }},	-- 7x Insignia of the Crusade
+					}),
 					i(22681),	-- Band of Piety
 					i(22680),	-- Band of Resolution
 					i(22688),	-- Verimonde's Last Resort
@@ -898,14 +952,23 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(6026, {	-- That's Asking A Lot
 				qg = 11033,	-- Smokey LaRue
 				coord = { 70.9, 48.4, MAP.EASTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 10562, 8 },	-- Hi-Explosive Bomb
-					{ "i", 10560, 8 },	-- Unstable Trigger
-					{ "i", 12359, 2 },	-- Thorium Bar
-					{ "i", 11128, 1 },	-- Golden Rod
-				},
 				lvl = 54,
+				groups = {
+					objective(1, {	-- 0/2 Thorium Bar
+						cost = {{ "i", 12359, 2 }},	-- 2x Thorium Bar
+					}),
+					objective(2, {	-- 0/1 Golden Rod
+						cost = {{ "i", 11128, 1 }},	-- Golden Rod
+					}),
+					objective(3, {	-- 0/8 Hi-Explosive Bomb
+						cost = {{ "i", 10562, 8 }},	-- 8x Hi-Explosive Bomb
+					}),
+					objective(4, {	-- 0/8 Unstable Trigger
+						cost = {{ "i", 10560, 8 }},	-- 8x Unstable Trigger
+					}),
+				},
 			}),
+			--[[ Requires The Eye of Divinity (18646) from Molten Core
 			q(7622, {	-- The Balance of Light and Shadow
 				sourceQuest = 7621,	-- A Warning
 				qg = 14494,	-- Eris Havenfire
@@ -922,6 +985,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(18608),	-- Benediction
 				},
 			}),
+			--]]
 			q(5721, {	-- The Battle of Darrowshire
 				sourceQuest = 5941,	-- Return to Chromie
 				qg = 10667,	-- Chromie
@@ -989,9 +1053,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(9128, {	-- The Elemental Equation
 				qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 				coord = { 71.7, 48.7, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 22527, 30 } },	-- Core of Elements
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/30 Core of Elements
+						cost = {{ "i", 22527, 30 }},	-- 30x Core of Elements
+					}),
 					i(22523),	-- Insignia of the Dawn
 				},
 			}),
@@ -1001,12 +1067,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 				coord = { 71.6, 48.6, MAP.EASTERN_PLAGUELANDS },
 				cost = {
-					{ "i", 22524, 10 },	-- Insignia of the Crusade
 					{ "g", 300000 },	-- 30g
 				},
 				repeatable = true,
 				lvl = 60,
 				groups = {
+					objective(1, {	-- 0/10 Insignia of the Crusade
+						cost = {{ "i", 22524, 10 }},	-- 10x Insignia of the Crusade
+					}),
 					i(22636),	-- Ice Guard
 				},
 			}),
@@ -1055,12 +1123,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 				coord = { 71.6, 48.6, MAP.EASTERN_PLAGUELANDS },
 				cost = {
-					{ "i", 22524, 10 },	-- Insignia of the Crusade
 					{ "g", 300000 },	-- 30g
 				},
 				repeatable = true,
 				lvl = 60,
 				groups = {
+					objective(1, {	-- 0/10 Insignia of the Crusade
+						cost = {{ "i", 22524, 10 }},	-- 10x Insignia of the Crusade
+					}),
 					i(22638),	-- Shadow Guard
 				},
 			}),
@@ -1069,9 +1139,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			q(9141, {	-- They Call Me "The Rooster"
 				qg = 16212,	-- Dispatch Commander Metz <The Argent Dawn>
 				coord = { 71.3, 48.0, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 12844, 1 } },	-- Argent Dawn Valor Token
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/1 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 1 }},	-- Argent Dawn Valor Token
+					}),
 					i(22568),	-- Sealed Craftsman's Writ
 				},
 			}),
@@ -1205,6 +1277,34 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 			}),
 		}),
 		n(RARES, {
+			n(10819, {	-- Baron Bloodbane
+				coords = {
+					{ 32.4, 20.1, MAP.EASTERN_PLAGUELANDS },
+					{ 33.6, 18.8, MAP.EASTERN_PLAGUELANDS },
+					{ 34.0, 21.6, MAP.EASTERN_PLAGUELANDS },
+					{ 34.4, 17.8, MAP.EASTERN_PLAGUELANDS },
+					{ 35.0, 18.6, MAP.EASTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(284100, {	-- Horseman's Unyielding Shroud
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
+			n(10818, {	-- Death Knight Soulbearer
+				coords = {
+					{ 32.6, 19.8, MAP.EASTERN_PLAGUELANDS },
+					{ 33.6, 20.5, MAP.EASTERN_PLAGUELANDS },
+					{ 34.4, 17.8, MAP.EASTERN_PLAGUELANDS },
+					{ 34.4, 22.8, MAP.EASTERN_PLAGUELANDS },
+					{ 35.2, 20.0, MAP.EASTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(284102, {	-- Signet of the Soulless Rider
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
 			n(10824, {	-- Death-Hunter Hawkspear [CATA+] / Ranger Lord Hawkspear
 				coord = { 46.4, 10.6, MAP.EASTERN_PLAGUELANDS },
 				groups = {
@@ -1237,6 +1337,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				races = HORDE_ONLY,
 				groups = {
 					i(284105, {	-- Wildhammer Soldier's Spaulders
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
+			n(10820, {	-- Duke Ragereaver
+				coords = {
+					{ 33.2, 19.2, MAP.EASTERN_PLAGUELANDS },
+					{ 34.2, 21.6, MAP.EASTERN_PLAGUELANDS },
+					{ 34.4, 17.8, MAP.EASTERN_PLAGUELANDS },
+					{ 36.0, 23.2, MAP.EASTERN_PLAGUELANDS },
+					{ 40.6, 20.2, MAP.EASTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(284101, {	-- Blade of Senseless Slaughter
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 				},
@@ -1576,6 +1690,20 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 						isLimited = true,
 					}),
 				},
+			}),
+			n(11038, {	-- Caretaker Alen <The Argent Dawn>
+				coords = {
+					{ 69.8, 53.6, MAP.EASTERN_PLAGUELANDS },
+					{ 79.4, 63.8, MAP.EASTERN_PLAGUELANDS },
+				},
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
 			}),
 			n(240604, {	-- Carrie Hearthfire <Head Chef>
 				coord = { 95.2, 78.4, MAP.EASTERN_PLAGUELANDS },

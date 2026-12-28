@@ -279,8 +279,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					lvl = 55,
 					groups = {
 						objective(1, {	-- 0/12 Discordant Bracers
-							provider = { "i", 17309 },	-- Discordant Bracers
-							cost = { { "i", 17310, 1 } },	-- Aspect of Neptulon
+							providers = {
+								{ "i", 17309 },	-- Discordant Bracers
+								{ "i", 17310 },	-- Aspect of Neptulon
+							},
 							crs = {
 								8521,	-- Blighted Horror
 								8519,	-- Blighted Surge

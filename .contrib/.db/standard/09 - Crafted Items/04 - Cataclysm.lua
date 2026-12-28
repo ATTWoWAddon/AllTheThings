@@ -350,6 +350,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			}),
 			-- Essences:
 			i(52719, {	-- Greater Celestial Essence
+				cost = { { "i", 52718, 3 } },	-- 3x Lesser Celestial Essence
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting uncommon (green) quality Cataclysm gear.",
 				-- #elseif BEFORE WOD
@@ -365,6 +366,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			}),
 			-- Shards and crystals:
 			i(52721, {	-- Heavenly Shard
+				cost = { { "i", 52720, 3 } },	-- 3x Small Heavenly Shard
 				-- #if AFTER 9.0.1
 				description = "Obtained from disenchanting rare (blue) quality Cataclysm gear.",
 				-- #elseif BEFORE WOD
@@ -716,26 +718,30 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 	prof(HERBALISM, {
 		header(HEADERS.Spell, 2366, {	-- Herb Gathering
 			i(52985, {	-- Azshara's Veil
+				-- #if AFTER WOD
+				cost = { { "i", 108362, 10 } },	-- 10x Azshara's Veil Stem
+				-- #endif
 				description = "Can be found near and in waters.",
 			}),
-			i(108362, {	-- Azshara's Veil Stem
-				groups = { i(52985) },	-- Azshara's Veil
-				timeline = { ADDED_6_0_2 },
-			}),
+			i(108362, { timeline = { ADDED_6_0_2 } }),	-- Azshara's Veil Stem
 			i(52983, {	-- Cinderbloom
+				-- #if AFTER WOD
+				cost = { { "i", 108360, 10 } },	-- 10x Cinderbloom Petal
+				-- #endif
 				description = "Mount Hyjal is the better place to look for these.",
 			}),
-			i(108360, {	-- Cinderbloom Petal
-				groups = { i(52983) },	-- Cinderbloom
-				timeline = { ADDED_6_0_2 },
+			i(108360, { timeline = { ADDED_6_0_2 } }),	-- Cinderbloom Petal
+			i(52986, {	-- Heartblossom
+				-- #if AFTER WOD
+				cost = { { "i", 108363, 10 } },	-- 10x Heartblossom Petal
+				-- #endif
 			}),
-			i(52986),	-- Heartblossom
-			i(108363, {	-- Heartblossom Petal
-				groups = { i(52986) },	-- Heartblossom
-				timeline = { ADDED_6_0_2 },
-			}),
+			i(108363, { timeline = { ADDED_6_0_2 } }),	-- Heartblossom Petal
 			i(63122),	-- Lifegiving Seed
 			i(52984, {	-- Stormvine
+				-- #if AFTER WOD
+				cost = { { "i", 108361, 10 } },	-- 10x Stormvine Stalk
+				-- #endif
 				coords = {
 					{ 22.7, 65.4, VASHJIR_ABYSSAL_DEPTHS },	-- Abandoned Reef
 					{ 41.0, 36.2, VASHJIR_ABYSSAL_DEPTHS },	-- The Scalding Chasm
@@ -744,22 +750,22 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				},
 				description = "Can be found near the base of vegetation and structures.",
 			}),
-			i(108361, {	-- Stormvine Stalk
-				groups = { i(52984) },	-- Stormvine
-				timeline = { ADDED_6_0_2 },
-			}),
+			i(108361, { timeline = { ADDED_6_0_2 } }),	-- Stormvine Stalk
 			i(52987, {	-- Twilight Jasmine
+				-- #if AFTER WOD
+				cost = { { "i", 108364, 10 } },	-- 10x Twilight Jasmine Petal
+				-- #endif
 				providers = {
 					-- #if AFTER 4.1.0
 					{ "i", 69817 },	-- Hive Queen's Honeycomb
 					-- #endif
 				},
 			}),
-			i(108364, {	-- Twilight Jasmine Petal
-				groups = { i(52987) },	-- Twilight Jasmine
-				timeline = { ADDED_6_0_2 },
-			}),
+			i(108364, { timeline = { ADDED_6_0_2 } }),	-- Twilight Jasmine Petal
 			i(52988, {	-- Whiptail
+				-- #if AFTER WOD
+				cost = { { "i", 108365, 10 } },	-- 10x Whiptail Stem
+				-- #endif
 				coords = {
 					{ 39.8, 49.2, TOL_BARAD },	-- Croc swamp
 					{ 56.2, 22.6, ULDUM },	-- Vir'naal Oasis, northeast of Ramkahen
@@ -768,10 +774,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					{ 62.0, 77.9, ULDUM },	-- Vir'naal River Delta
 				},
 			}),
-			i(108365, {	-- Whiptail Stem
-				groups = { i(52988) },	-- Whiptail
-				timeline = { ADDED_6_0_2 },
-			}),
+			i(108365, { timeline = { ADDED_6_0_2 } }),	-- Whiptail Stem
 		}),
 	}),
 	prof(INSCRIPTION, {
@@ -1612,34 +1615,29 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		-- #endif
 		header(HEADERS.Spell, 2575, {	-- Mining
 			i(52185, {	-- Elementium Ore
+				-- #if AFTER WOD
+				cost = { { "i", 108308, 10 } },	-- 10x Elementium Ore Nugget
+				-- #endif
 				providers = {
 					{ "i", 67539 },	-- Tiny Treasure Chest
 				},
 			}),
-			i(108308, {	-- Elementium Ore Nugget
-				timeline = {ADDED_6_0_2},
-				groups = {
-					i(52185),	-- Elementium Ore
-				},
+			i(108308, { timeline = {ADDED_6_0_2} }),	-- Elementium Ore Nugget
+			i(53038, {	-- Obsidium Ore
+				-- #if AFTER WOD
+				cost = { { "i", 108307, 10 } },	-- 10x Obsidium Ore Nugget
+				-- #endif
 			}),
-			i(53038),	-- Obsidium Ore
-			i(108307, {	-- Obsidium Ore Nugget
-				timeline = {ADDED_6_0_2},
-				groups = {
-					i(53038),	-- Obsidium Ore
-				},
-			}),
+			i(108307, { timeline = {ADDED_6_0_2} }),	-- Obsidium Ore Nugget
 			i(52183, {	-- Pyrite Ore
+				-- #if AFTER WOD
+				cost = { { "i", 108309, 10 } },	-- 10x Pyrite Ore Nugget
+				-- #endif
 				providers = {
 					{ "i", 67539 },	-- Tiny Treasure Chest
 				},
 			}),
-			i(108309, {	-- Pyrite Ore Nugget
-				timeline = {ADDED_6_0_2},
-				groups = {
-					i(52183),	-- Pyrite Ore
-				},
-			}),
+			i(108309, { timeline = {ADDED_6_0_2} }),	-- Pyrite Ore Nugget
 			-- Not Ore --
 			--[[	No need to list Tradegoods w/ many other sources
 			-- Uncommon gem

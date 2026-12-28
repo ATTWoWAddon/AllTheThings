@@ -4,6 +4,28 @@
 
 local MARK_OF_THE_WORLD_TREE = 416;
 
+-- Only the quest starter uses this note. Skip registration before the Molten Front opens.
+-- #if AFTER 4.2.0
+local SMOKE_STAINED_LOCKET_DESCRIPTION = createLocalizationString({
+	readable = "Smoke-Stained Locket (item 69854)",
+	constant = "SMOKE_STAINED_LOCKET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will be mailed to you after completing the achievement Legacy of Leyara.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		-- TODO: cn = "",
+		-- TODO: tw = "",
+	},
+});
+-- #endif
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_MOLTEN_FRONT, m(THE_MOLTEN_FRONT, {
 		provider = { "o", 208900 },	-- Portal to the Firelands
@@ -348,14 +370,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 				}),
 				q(29298, {	-- A Smoke-Stained Locket
 					sourceAchievement = 5859,	-- Legacy of Leyara
-					providers = {
-						{ "i", 69854 },	-- Smoke-Stained Locket
-						{ "n", 11801 },	-- Rabine Saturna
-					},
+					provider = { "n", 11801 },	-- Rabine Saturna
+					qs = 69854,	-- Smoke-Stained Locket (QS!)
 					maps = { MOONGLADE },
 					groups = {
 						i(69854, {	-- Smoke-Stained Locket
-							description = "This item will be mailed to you after completing the achievement Legacy of Leyara.",
+							-- #if AFTER 4.2.0
+							description = SMOKE_STAINED_LOCKET_DESCRIPTION,
+							-- #endif
 						}),
 					},
 				}),
@@ -497,6 +519,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 					sourceQuest = 29196,	-- To the Sanctuary!
 					qg = 52669,	-- Matoclaw
 					coord = { 27.1, 62.5, MOUNT_HYJAL },
+					groups = {
+						objective(1, {	-- 0/6 Kill elementals near Elderlimb
+							provider = { "n", 52906 },	-- Elderlimb <Ancient of Lore>
+							coord = { 26.0, 61.2, MOUNT_HYJAL },
+						}),
+						objective(2, {	-- 0/6 Kill elementals near Thisalee
+							provider = { "n", 52907 },	-- Thisalee Crow <Druid of the Talon>
+							coord = { 24.4, 55.8, MOUNT_HYJAL },
+						}),
+						objective(3, {	-- 0/6 Kill elementals near Tholo and Anren
+							provider = { "n", 52903 },	-- Tholo Whitehoof
+							coord = { 41.6, 56.4, MOUNT_HYJAL },
+						}),
+					},
 				}),
 				q(29181, {	-- Druids of the Talon
 					sourceQuest = 29201,	-- Through the Gates of Hell
@@ -816,6 +852,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 					sourceQuest = 29199,	-- Calling for Reinforcements
 					qg = 52838,	-- Archdruid Hamuul Runetotem
 					coord = { 27.1, 62.7, MOUNT_HYJAL },
+					groups = {
+						objective(1, {	-- 0/1 Find Leyara
+							provider = { "n", 53014 },	-- Leyara
+							coord = { 6.6, 33.8, MOUNT_HYJAL },
+						}),
+					},
 				}),
 				q(29254, {	-- Little Lasher
 					sourceQuest = 29249,	-- Planting Season
@@ -1388,10 +1430,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 				}),
 				q(29245, {	-- The Mysterious Seed
 					sourceQuest = 29214,	-- The Shadow Wardens
-					providers = {
-						{ "o", 208535 },	-- Dried Acorn
-						{ "i",  69675 },	-- Dried Acorn
-					},
+					provider = { "o", 208535 },	-- Dried Acorn
+					qi = 69675,	-- Dried Acorn (PQI!)
 					coord = { 70.1, 39.6, THE_MOLTEN_FRONT },
 				}),
 				q(29126, {	-- The Power of Malorne
@@ -1440,6 +1480,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 					sourceQuest = 29197,	-- Caught Unawares
 					qg = 52838,	-- Archdruid Hamuul Runetotem
 					coord = { 27.1, 62.5, MOUNT_HYJAL },
+					groups = {
+						objective(1, {	-- 0/1 Protect Malfurion
+							provider = { "n", 52845 },	-- Malfurion Stormrage
+							coord = { 27.0, 62.6, MOUNT_HYJAL },
+						}),
+					},
 				}),
 				q(29214, {	-- The Shadow Wardens
 					sourceQuest = 29201,	-- Through the Gates of Hell
@@ -1554,8 +1600,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, {
 				q(29302, {	-- Unlocking the Secrets Within
 					sourceQuest = 29298,	-- A Smoke-Stained Locket
 					qg = 11801,	-- Rabine Saturna
-					qi = 69855,	-- Smoke-Stained Locket
 					coord = { 51.6, 44.8, MOONGLADE },
+					groups = {
+						objective(1, {	-- 0/1 Look into Leyara's memories
+							provider = { "i", 69855 },	-- Smoke-Stained Locket
+						}),
+					},
 				}),
 				q(29282, {	-- Well Armed
 					sourceQuest = 29281,	-- Additional Armaments

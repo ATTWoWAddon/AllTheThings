@@ -284,14 +284,25 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				races = ALLIANCE_ONLY,
 				lvl = 52,
 			}),
+			q(97266, {	-- First One's Free
+				qg = 266861,	-- Nelanna Keeneye <Quartermaster>
+				coord = { 52.8, 40.4, MAP.WINTERSPRING },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					i(277519),	-- Nelanna's Enchanted Jewel
+				},
+			}),
 			q(4806, {	-- Frostmaul E'ko
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, MAP.WINTERSPRING },
-				cost = { { "i", 12436, 3 } },	-- Frostmaul E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Frostmaul E'ko
+						cost = {{ "i", 12436, 3 }},	-- 3x Frostmaul E'ko
+					}),
 					i(12460),	-- Juju Might
 				},
 			}),
@@ -299,10 +310,12 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, MAP.WINTERSPRING },
-				cost = { { "i", 12430, 3 } },	-- Frostsaber E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Frostsaber E'ko
+						cost = {{ "i", 12430, 3 }},	-- 3x Frostsaber E'ko
+					}),
 					i(12450),	-- Juju Flurry
 				},
 			}),
@@ -367,10 +380,12 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, MAP.WINTERSPRING },
-				cost = { { "i", 12435, 3 } },	-- Ice Thistle E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Ice Thistle E'ko
+						cost = {{ "i", 12435, 3 }},	-- 3x Ice Thistle E'ko
+					}),
 					i(12459),	-- Juju Escape
 				},
 			}),
@@ -389,7 +404,10 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 							7429,	-- Frostmaul Preserver
 							7428,	-- Frostmaul Giant
 						},
-						coord = { 61.8, 68.6, MAP.WINTERSPRING },
+						coords = {
+							{ 60.1, 71.4, MAP.WINTERSPRING },
+							{ 61.8, 68.6, MAP.WINTERSPRING },
+						},
 					}),
 				},
 			}),
@@ -397,12 +415,16 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				qg = 16416,	-- Bronn Fitzwrench
 				coord = { 59.8, 39.7, MAP.WINTERSPRING },
 				maxReputation = { FACTION_EVERLOOK, NEUTRAL },	-- Everlook, must be less than Neutral
-				cost = {
-					{ "i", 14047, 40 },	-- Runecloth
-					{ "i", 3857, 4 },	-- Coal
-				},
 				repeatable = true,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/40 Runecloth
+						cost = {{ "i", 14047, 40 }},	-- 40x Runecloth
+					}),
+					objective(2, {	-- 0/4 Coal
+						cost = {{ "i", 3857, 4 }},	-- 4x Coal
+					}),
+				},
 			}),
 			q(978, {	-- Moontouched Wildkin
 				sourceQuest = 3661,	-- Favored of Elune?
@@ -466,33 +488,50 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					i(15863),	-- Grave Scepter
 				},
 			}),
-			q(96265, {	-- Secret of the Barrow Deeps (1/2)
+			q(96265, {	-- Secret of the Barrow Deeps (1/3)
 				qs = 277154,	-- Corrupted Gemstone (QS!)
 				-- TODO: the quest text says the corrupted Barrow Deeps boss shards combine into the Corrupted Gemstone; how isn't known yet. Turned in to Thera Duskwhisper.
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
 			}),
-			q(96266, {	-- Secret of the Barrow Deeps (2/2)
-				sourceQuest = 96265,	-- Secret of the Barrow Deeps (1/2)
+			q(96266, {	-- Secret of the Barrow Deeps (2/3)
+				sourceQuest = 96265,	-- Secret of the Barrow Deeps (1/3)
 				qg = 268606,	-- Thera Duskwhisper
 				coord = { 52.8, 40.4, MAP.WINTERSPRING },
-				cost = {
-					{ "i", 12360, 2 },	-- Arcanite Bar
-					{ "i", 16203, 1 },	-- Greater Eternal Essence
-					{ "i", 277153, 1 },	-- Intricate Filigree
-				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = ALLIANCE_ONLY,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/2 Arcanite Bar
+						cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+					}),
+					objective(2, {	-- 0/1 Greater Eternal Essence
+						cost = {{ "i", 16203, 1 }},	-- Greater Eternal Essence
+					}),
+					objective(3, {	-- 0/1 Intricate Filigree
+						cost = {{ "i", 277153, 1 }},	-- Intricate Filigree
+					}),
+				},
+			}),
+			q(97252, {	-- Secret of the Barrow Deeps (3/3)
+				sourceQuest = 96266,	-- Secret of the Barrow Deeps (2/3)
+				qg = 268606,	-- Thera Duskwhisper
+				coord = { 52.8, 40.4, MAP.WINTERSPRING },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					i(277136),	-- Brooch of the Wardens
+				},
 			}),
 			q(4803, {	-- Shardtooth E'ko
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, MAP.WINTERSPRING },
-				cost = { { "i", 12432, 3 } },	-- Shardtooth E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Shardtooth E'ko
+						cost = {{ "i", 12432, 3 }},	-- 3x Shardtooth E'ko
+					}),
 					i(12455),	-- Juju Ember
 				},
 			}),
@@ -569,9 +608,9 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 						providers = {
 							{ "n", 10737 },	-- Shy-Rotam
 							{ "o", 177684 },	-- Stone of Shy-Rotam
+							{ "i", 12733 },	-- Sacred Frostsaber Meat
 						},
 						coord = { 49.8, 9.8, MAP.WINTERSPRING },
-						cost = { { "i", 12733, 1 } },	-- Sacred Frostsaber Meat
 					}),
 					i(12733, {	-- Sacred Frostsaber Meat
 						crs = {
@@ -835,10 +874,12 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, MAP.WINTERSPRING },
-				cost = { { "i", 12433, 3 } },	-- Wildkin E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Wildkin E'ko
+						cost = {{ "i", 12433, 3 }},	-- 3x Wildkin E'ko
+					}),
 					i(12458),	-- Juju Guile
 				},
 			}),
@@ -846,10 +887,12 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				sourceQuest = 975,	-- Cache of Mau'ari
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, MAP.WINTERSPRING },
-				cost = { { "i", 12431, 3 } },	-- Winterfall E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Winterfall E'ko
+						cost = {{ "i", 12431, 3 }},	-- 3x Winterfall E'ko
+					}),
 					i(12451),	-- Juju Power
 				},
 			}),
@@ -1046,6 +1089,18 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 					SymSelector.select("VENDOR_FOOD_DRINK"),	-- Drink
 					{ "pop" },
 				},
+			}),
+			n(2084, {	-- Natheril Raincaller <General Goods>
+				coord = { 51.4, 30.8, MAP.WINTERSPRING },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
 			}),
 			n(266861, {	-- Nelanna Keeneye <Quartermaster>
 				coord = { 52.8, 40.4, MAP.WINTERSPRING },

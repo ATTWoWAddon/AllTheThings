@@ -923,7 +923,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 					classes = { WARLOCK },
 				}),
 				q(76427, {	-- A Dark Summons (H)
-					provider = { "i", 208227 },	-- Mysterious Letter (QI!)
+					qs = 208227,	-- Mysterious Letter (QS!)
 					timeline = { ADDED_10_1_5 },
 					races = HORDE_ONLY,
 					classes = { WARLOCK },
@@ -937,7 +937,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 					classes = { WARLOCK },
 				}),
 				q(76410, {	-- A Dark Summons (A)
-					provider = { "i", 208226 },	-- Mysterious Letter (QI!)
+					qs = 208226,	-- Mysterious Letter (QS!)
 					timeline = { ADDED_10_1_5 },
 					races = ALLIANCE_ONLY,
 					classes = { WARLOCK },

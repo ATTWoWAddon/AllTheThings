@@ -1173,15 +1173,18 @@ i(275682, 5075);	-- Excitable Slime
 i(249897, 5203);	-- Flowery Lashling Bud
 i(249895, 5201);	-- Frosty Lashling Bud
 i(280703, 5153);	-- Jungle Boa
+i(284214, 5174);	-- Minfernal
 i(281168, 5161);	-- Mini Diablo
 i(268109, 5005);	-- Musical Gustjumper
 i(280614, 5138);	-- Pachimari
 i(281166, 5159);	-- Panda Cub
+i(284664, 5176);	-- Packmule Treat (Minimule)
 i(280697, 5151);	-- Plagued Cockroach
 i(277508, 5121);	-- Prairie Wolf Pup
 i(280795, 5155);	-- Red Ground Squirrel
 i(280347, 5135);	-- Shadowgale Squirrel
 i(282291, 5163);	-- Shen'dorei Wisp
+i(286604, 5183);	-- Spawn of Grubthor
 i(277714, 5122);	-- Spectral Bear Cub
 i(284176, 5172);	-- Tallstrider Hatchling
 i(280699, 5152);	-- Undercity Cockroach
@@ -4752,17 +4755,17 @@ i(284179, 5173);	-- Eyestalker
 ------------------
 i(277270, 5114);	-- Bewitching Familiar
 i(252199, 4899);	-- Festive Eve
+i(286654, 5186);	-- Grump
 i(284094, 5170);	-- Hex-Cursed Manifestation
 i(283378, 5169);	-- Inquisitor's Messenger
+i(286661, 5188);	-- Petite Snow Buddy
 i(283375, 5168);	-- Slayer's Faithful Tracker
 i(284103, 5171);	-- Zyg'ee <The Hadorable Tyrant>
 --- UNSORTED ---
 i(286652, 5184);	-- Bump
 i(286655, 5187);	-- Frump
-i(286654, 5186);	-- Grump
 i(285304, 5178);	-- Kabonk
 i(286653, 5185);	-- Lump
-i(286661, 5188);	-- Petite Snow Buddy
 
 ------------------
 -- PATCH 12.2.0 --

@@ -227,6 +227,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						q(31933, {	-- Okrut Dragonwaste
 							sourceAchievement = 6605,	-- Taming Northrend
 							isDaily = true,
+							groups = {
+								objective(1, {	-- 0/1 Defeat Okrut Dragonwaste
+									provider = { "n", 66638 },	-- Okrut Dragonwaste <Master Pet Tamer>
+									coord = { 59.0, 77.0, DRAGONBLIGHT },
+								}),
+							},
 						}),
 					},
 				}),
@@ -257,13 +263,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 				}),
 				q(12067, {	-- A Letter for Home (A)
-					provider = { "i", 36756 },	-- Captain Malin's Letter
+					qs = 36756,	-- Captain Malin's Letter (QS!)
 					coord = { 26.3, 64.9, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					crs = { 26762 },	-- Captain Emmy Malin
 				}),
 				q(12085, {	-- A Letter for Home (H)
-					provider = { "i", 36780 },	-- Lieutenant Ta'zinni's Letter
+					qs = 36780,	-- Lieutenant Ta'zinni's Letter (QS!)
 					coord = { 32.5, 71.7, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					crs = { 26815 },	-- Lieutenant Ta'zinni
@@ -301,7 +307,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(12055, {	-- A Strange Device (A)
 					description = "Must be on or have completed |cFFFFD700Prevent the Accord|r.",
 					sourceQuest = 12000,	-- Rifle the Bodies (A)
-					provider = { "i", 36742 },	-- Goramosh's Strange Device
+					qs = 36742,	-- Goramosh's Strange Device (QS!)
 					coord = { 19.5, 58.1, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					crs = { 26349 },	-- Goramosh
@@ -309,7 +315,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(12059, {	-- A Strange Device (H)
 					description = "Must be on or have completed |cFFFFD700Prevent the Accord|r.",
 					sourceQuest = 11999,	-- Rifle the Bodies (H)
-					provider = { "i", 36746 },	-- Goramosh's Strange Device
+					qs = 36746,	-- Goramosh's Strange Device (QS!)
 					coord = { 19.5, 58.1, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					crs = { 26349 },	-- Goramosh
@@ -332,7 +338,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26379,	-- Overlord Agmar
 					coord = { 38.0, 46.3, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 35784,	-- Blood Oath of the Horde (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Roanauk Icemist initiated
+							provider = { "n", 26810 },	-- Roanauk Icemist <High Chieftain of the Taunka>
+							coord = { 36.2, 45.4, DRAGONBLIGHT },
+						}),
 						i(38002),	-- Honorborn Cloak
 						i(37960),	-- Oath Signet
 						i(38106),	-- Petrified Bone Footguards
@@ -344,6 +355,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27857,	-- Legion Commander Yorik
 					coord = { 81.1, 50.6, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Thel'zan the Duskbringer slain
+							provider = { "n", 27383 },	-- Thel'zan the Duskbringer
+							coord = { 81.0, 50.6, DRAGONBLIGHT },
+						}),
+					},
 				}),
 				q(12040, {	-- An Enemy in Arthas
 					sourceQuest = 12034,	-- Victory Nears...
@@ -360,6 +377,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12076,	-- Messy Business
 					qg = 26659,	-- Zort
 					coord = { 59.3, 18.1, DRAGONBLIGHT },
+					qi = 36769,	-- Zort's Protective Elixir (PQI!)
 				}),
 				q(12083, {	-- Atop the Woodlands (A)
 					sourceQuest = 12065,	-- The Focus on the Beach
@@ -367,6 +385,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 29.0, 55.4, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 Ley Line Focus Control Amulet
+							provider = { "i", 36779 },	-- Ley Line Focus Control Amulet
+							crs = {
+								26280,	-- Dragonblight Mage Hunter
+								26322,	-- Arcane Wyrm
+								26815,	-- Lieutenant Ta'zinni
+							},
+						}),
 						i(38029),	-- Azurehunter Handguards
 						i(38093),	-- Dalaran Sentry Wristbraces
 						i(37942),	-- Kirin Tor Initiate's Sandals
@@ -379,6 +405,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 38.0, 46.2, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 Ley Line Focus Control Amulet
+							provider = { "i", 36779 },	-- Ley Line Focus Control Amulet
+							crs = {
+								26280,	-- Dragonblight Mage Hunter
+								26322,	-- Arcane Wyrm
+								26815,	-- Lieutenant Ta'zinni
+							},
+						}),
 						i(38029),	-- Azurehunter Handguards
 						i(38093),	-- Dalaran Sentry Wristbraces
 						i(37942),	-- Kirin Tor Initiate's Sandals
@@ -396,12 +430,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 28.9, 55.4, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					classes = { MAGE },
+					groups = {
+						objective(1, {	-- 0/1 Attuned to the Ley Lines of Northrend
+							provider = { "i", 37006 },	-- Ley Line Attunement Crystal
+						}),
+					},
 				}),
 				q(12173, {	-- Attunement to Dalaran (H)
 					qg = 26471,	-- Image of Archmage Aethas Sunreaver
 					coord = { 38.0, 46.2, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					classes = { MAGE },
+					groups = {
+						objective(1, {	-- 0/1 Attuned to the Ley Lines of Northrend
+							provider = { "i", 37006 },	-- Ley Line Attunement Crystal
+						}),
+					},
 				}),
 				q(12495, {	-- Audience With The Dragon Queen (A)
 					sourceQuest = 12474,	-- To Fordragon Hold!
@@ -479,12 +523,31 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27248,	-- Apothecary Vicky Levine
 					coord = { 76.9, 62.9, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Flask of Blight tested
+							provider = { "i", 37129 },	-- Flask of Blight
+						}),
+					},
 				}),
 				q(11983, {	-- Blood Oath of the Horde
 					sourceQuest = 11978,	-- Into the Fold
 					qg = 26181,	-- Emissary Brighthoof
 					coord = { 13.2, 48.3, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 35784,	-- Blood Oath of the Horde (PQI!)
+					groups = {
+						objective(1, {	-- 0/5 Taunka Admitted Into the Horde
+							providers = {
+								{ "n", 26179 },	-- Taunka'le Refugee
+								{ "n", 26184 },	-- Taunka'le Refugee
+								{ "n", 26433 },	-- Taunka'le Refugee
+							},
+							coords = {
+								{ 13.2, 49.6, DRAGONBLIGHT },
+								{ 13.4, 48.4, DRAGONBLIGHT },
+							},
+						}),
+					},
 				}),
 				q(12232, {	-- Bombard the Ballistae
 					sourceQuest = 12230,	-- Stealing from the Siegesmiths
@@ -492,6 +555,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 76.4, 62.5, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/5 New Hearthglen Ballista bombarded
+							provider = { "i", 37259 },	-- Siegesmith Bombs
+						}),
 						i(37992),	-- Ritual Neckguard
 						i(37949),	-- Saboteur's Wrap
 						i(38284),	-- Siegemaster's Torch Ring
@@ -712,13 +778,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12146, {	-- Disturbing Implications (A)
-					provider = { "i", 36855 },	-- Emblazoned Battle Horn
+					qs = 36855,	-- Emblazoned Battle Horn (QS!)
 					coord = { 72.3, 28.1, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					crs = { 27005 },	-- Chilltusk
 				}),
 				q(12147, {	-- Disturbing Implications (H)
-					provider = { "i", 36856 },	-- Emblazoned Battle Horn
+					qs = 36856,	-- Emblazoned Battle Horn (QS!)
 					coord = { 72.3, 28.1, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					crs = { 27005 },	-- Chilltusk
@@ -778,6 +844,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27136,	-- High Commander Halford Wyrmbane
 					coord = { 78.6, 48.1, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					qi = 37920,	-- Thel'zan's Phylactery (PQI!)
 				}),
 				q(12309, {	-- Find Durkon!
 					sourceQuest = 12253,	-- Rescue from Town Square
@@ -791,6 +858,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 77.0, 62.9, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Sails of the Sinner's Folly set afire
+							provider = { "i", 37304 },	-- Apothecary's Burning Water
+						}),
+						objective(2, {	-- 0/1 Captain Shely's Rutters
+							provider = { "i", 37305 },	-- Captain Shely's Rutters
+							crs = {
+								27232,	-- Captain Shely
+								27233,	-- Onslaught Deckhand
+							},
+						}),
 						i(37993),	-- Glade Wanderer Boots
 						i(37950),	-- Highseas Wristwraps
 						i(38068),	-- Sinner's Repentance
@@ -802,12 +879,36 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27317,	-- Gryphon Commander Urik
 					coord = { 77.0, 50.1, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Helpless Villager Rescued
+							providers = {
+								{ "n", 27315 },	-- Helpless Wintergarde Villager
+								{ "n", 27336 },	-- Helpless Wintergarde Villager
+								{ "n", 27345 },	-- Helpless Wintergarde Villager (Peasants)
+							},
+							coord = { 77.2, 49.8, DRAGONBLIGHT },
+						}),
+					},
 				}),
 				q(12031, {	-- Freedom for the Lingering
 					sourceQuest = 12030,	-- Elder Mana'loa
 					provider = { "o", 188419 },	-- Elder Mana'loa
 					coord = { 36.6, 65.1, DRAGONBLIGHT },
 					modelScale = 9.8,
+					groups = {
+						objective(1, {	-- 0/15 Indu'le spirits put to rest
+							providers = {
+								{ "n", 26336 },	-- Indu'le Mystic
+								{ "n", 26343 },	-- Indu'le Fisherman
+								{ "n", 26344 },	-- Indu'le Warrior
+							},
+							coords = {
+								{ 36.6, 66.8, DRAGONBLIGHT },
+								{ 36.2, 67.2, DRAGONBLIGHT },
+								{ 36.6, 65.4, DRAGONBLIGHT },
+							},
+						}),
+					},
 				}),
 				q(12214, {	-- Fresh Remounts
 					sourceQuests = {
@@ -817,6 +918,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27028,	-- Hansel Bauer
 					coord = { 75.9, 61.8, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					groups = {
+						objective(2, {	-- 0/3 Onslaught Riding Crop
+							provider = { "i", 37202 },	-- Onslaught Riding Crop
+							coord = { 69.4, 73.8, DRAGONBLIGHT },
+							cr = 27206,	-- Onslaught Knight
+						}),
+					},
 				}),
 				q(12036, {	-- From the Depths of Azjol-Nerub
 					sourceQuest = 12034,	-- Victory Nears...
@@ -827,10 +935,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(12478, {	-- Frostmourne Cavern
 					sourceQuest = 12475,	-- What Secrets Men Hide
 					qg = 27314,	-- Zelig the Visionary
-					qi = 37933,	-- Zelig's Scrying Orb (PQI!)
 					coord = { 79.1, 47.1, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Secrets of the Past revealed
+							provider = { "i", 37933 },	-- Zelig's Scrying Orb
+						}),
 						i(38532),	-- Belt of Vengeful Purification
 						i(38533),	-- Girdle of Forceful Annihilation
 						i(38531),	-- Links of Righteous Persecution
@@ -860,12 +970,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26673,	-- Image of Archmage Modera
 					coord = { 28.9, 55.4, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					qi = 36832,	-- Letter of Introduction to Wyrmrest Temple (PQI!)
 				}),
 				q(12122, {	-- Gaining an Audience (H)
 					sourceQuest = 12110,	-- The End of the Line
 					qg = 26471,	-- Image of Archmage Aethas Sunreaver
 					coord = { 38.0, 46.2, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 36833,	-- Letter of Introduction to Wyrmrest Temple (PQI!)
 				}),
 				q(12497, {	-- Galakrond and the Scourge
 					sourceQuests = {
@@ -962,6 +1074,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 29.2, 55.4, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
+					qi = 37003,	-- Alliance Missive (PQI!)
 				}),
 				q(12189, {	-- Imbeciles Abound!
 					qg = 26505,	-- Doctor Sintar Malefious
@@ -1006,30 +1119,50 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26581,	-- Koltira Deathweaver
 					coord = { 35.9, 46.9, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 36827,	-- Blood Gem (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Filled Blood Gem
+							provider = { "i", 36828 },	-- Filled Blood Gem
+						}),
+					},
 				}),
 				q(12127, {	-- In Service of Frost
 					sourceQuest = 12115,	-- Koltira and the Language of Death
 					qg = 26581,	-- Koltira Deathweaver
 					coord = { 35.9, 46.9, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 36847,	-- Frost Gem (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Filled Frost Gem
+							provider = { "i", 36846 },	-- Filled Frost Gem
+						}),
+					},
 				}),
 				q(12126, {	-- In Service of the Unholy
 					sourceQuest = 12115,	-- Koltira and the Language of Death
 					qg = 26581,	-- Koltira Deathweaver
 					coord = { 35.9, 46.9, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 36835,	-- Unholy Gem (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Filled Unholy Gem
+							provider = { "i", 36836 },	-- Filled Unholy Gem
+						}),
+					},
 				}),
 				q(12123, {	-- Informing the Queen (A)
 					sourceQuest = 12768,	-- The Steward of Wyrmrest Temple
 					qg = 26443,	-- Tariolstrasz
 					coord = { 57.9, 54.1, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					qi = 36832,	-- Letter of Introduction to Wyrmrest Temple (PQI!)
 				}),
 				q(12124, {	-- Informing the Queen (H)
 					sourceQuest = 12769,	-- The Steward of Wyrmrest Temple
 					qg = 26443,	-- Tariolstrasz
 					coord = { 57.9, 54.1, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 36833,	-- Letter of Introduction to Wyrmrest Temple (PQI!)
 				}),
 				q(12325, {	-- Into Hostile Territory
 					sourceQuests = {
@@ -1084,6 +1217,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26618,	-- Captain Gort
 					coord = { 35.8, 48.3, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 36820,	-- Flesh-Bound Tome (PQI!)
 				}),
 				q(12277, {	-- Leave Nothing to Chance
 					sourceQuest = 12276,	-- The Search for Slinkin
@@ -1091,9 +1225,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 81.5, 42.2, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					groups = {
-						o(189288, {	-- Wintergarde Mine Bomb
+						objective(3, {	-- 0/1 Wintergarde Mine Bomb
+							providers = {
+								{ "i", 37465 },	-- Wintergarde Mine Bomb
+								{ "o", 189288 },	-- Wintergarde Mine Bomb
+							},
 							coord = { 80.7, 41.5, DRAGONBLIGHT },
-							groups = { i(37465) },	-- Wintergarde Mine Bomb (QI!)
 						}),
 						--
 						i(38002),	-- Honorborn Cloak
@@ -1128,6 +1265,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 77.0, 62.9, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/15 Scarlet Onslaught corpses picked clean
+							provider = { "i", 37187 },	-- Container of Rats
+						}),
 						i(38118),	-- Bite-Proof Grips
 						i(38057),	-- Rodent-Proof Headguard
 						i(37971),	-- Sash of the Nibbling Plague
@@ -1138,7 +1278,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12047,	-- Something That Doesn't Melt
 					qg = 26660,	-- Xink
 					coord = { 55.0, 23.4, DRAGONBLIGHT },
+					qi = 36734,	-- Xink's Shredder Control Device (PQI!)
 					groups = {
+						objective(1, {	-- 0/50 Coldwind Lumber
+							provider = { "i", 36733 },	-- Coldwind Lumber
+						}),
 						i(38141),	-- Coldwind Scratching Pole
 						i(38191),	-- Compact Explosive Delivery Device
 						i(38143),	-- Composite Harpyspine Staff
@@ -1197,11 +1341,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26649,	-- Messenger Torvus
 					coord = { 37.3, 46.7, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Letter from Saurfang read and destroyed
+							provider = { "i", 35941 },	-- Letter from Saurfang
+						}),
+					},
 				}),
 				q(12076, {	-- Messy Business
 					sourceQuest = 12075,	-- Slim Pickings
 					qg = 26659,	-- Zort
 					coord = { 59.3, 18.1, DRAGONBLIGHT },
+					qi = 36775,	-- Zort's Scraper (PQI!)
+					groups = {
+						objective(1, {	-- 0/2 Vial of Corrosive Spit
+							provider = { "i", 36768 },	-- Vial of Corrosive Spit
+						}),
+					},
 				}),
 				q(12149, {	-- Mighty Magnataur
 					sourceQuest = 12148,	-- One of a Kind
@@ -1246,6 +1401,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27856,	-- Chromie
 					coord = { 60.0, 54.5, DRAGONBLIGHT },
 					groups = {
+						objective(1, {	-- 0/1 Hourglass of Eternity protected
+							provider = { "i", 37923 },	-- Hourglass of Eternity
+						}),
 						i(38173),	-- Dagger of the Returning Past
 						i(38174),	-- Time-Bending Smasher
 						i(38133),	-- Timeshattered Spire
@@ -1257,6 +1415,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27856,	-- Chromie
 					coord = { 60.0, 54.5, DRAGONBLIGHT },
 					groups = {
+						objective(1, {	-- 0/1 Hourglass of Eternity protected from the Infinite Dragonflight.
+							provider = { "i", 44450 },	-- Hourglass of Eternity
+						}),
 						i(38763),	-- Futuresight Rune
 						i(38764),	-- Rune of Finite Variation
 						i(38765),	-- Rune of Infinite Power
@@ -1267,6 +1428,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27318,	-- Cavalier Durkon
 					coord = { 79.0, 53.2, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					qi = 37607,	-- Flesh-Bound Tome (PQI!)
 				}),
 				q(12235, {	-- Naxxramas and the Fall of Wintergarde
 					sourceQuests = {
@@ -1308,6 +1470,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26593,	-- Serinar
 					coord = { 35.2, 30.0, DRAGONBLIGHT },
 					groups = {
+						objective(1, {	-- 0/1 Summoning Area Cleansed
+							provider = { "i", 37539 },	-- Neltharion's Flame
+						}),
+						objective(2, {	-- 0/1 Rothin the Decaying slain
+							provider = { "n", 27355 },	-- Rothin the Decaying <Cult of the Damned>
+							coord = { 31.4, 30.8, DRAGONBLIGHT },
+						}),
 						i(37944),	-- High Priest Forith's Robes
 						i(38095),	-- Legplates of the Conquered Knight
 						i(37988),	-- Lord Prestor's Drape
@@ -1354,6 +1523,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12447,	-- The Obsidian Dragonshrine
 					qg = 26593,	-- Serinar
 					coord = { 35.2, 30.0, DRAGONBLIGHT },
+					groups = {
+						objective(1, {	-- 0/1 Destructive Ward Fully Charged
+							provider = { "i", 37445 },	-- Destructive Wards
+						}),
+					},
 				}),
 				q(12269, {	-- Not In Our Mine
 					sourceQuest = 12275,	-- The Demo-gnome
@@ -1385,6 +1559,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 28.8, 56.0, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
+					qi = 37003,	-- Alliance Missive (PQI!)
 				}),
 				q(12498, {	-- On Ruby Wings
 					sourceQuest = 12497,	-- Galakrond and the Scourge
@@ -1614,12 +1789,22 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26673,	-- Image of Archmage Modera
 					coord = { 28.9, 55.4, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Object on the Surge Needle observed
+							provider = { "i", 36747 },	-- Surge Needle Teleporter
+						}),
+					},
 				}),
 				q(12061, {	-- Projections and Plans (H)
 					sourceQuest = 12059,	-- A Strange Device
 					qg = 26471,	-- Image of Archmage Aethas Sunreaver
 					coord = { 38.0, 46.2, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Object on the Surge Needle observed
+							provider = { "i", 36747 },	-- Surge Needle Teleporter
+						}),
+					},
 				}),
 				q(12080, {	-- Really Big Worm
 					sourceQuest = 12077,	-- Apply This Twice A Day
@@ -1662,6 +1847,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27136,	-- High Commander Halford Wyrmbane
 					coord = { 78.5, 48.2, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Trapped Wintergarde Villager Rescued
+							provider = { "n", 27359 },	-- Trapped Wintergarde Villager
+							coord = { 79.4, 50.4, DRAGONBLIGHT },
+						}),
+					},
 				}),
 				q(12069, {	-- Return of the High Chief
 					sourceQuest = 12064,	-- Chains of the Anub'ar
@@ -1693,12 +1884,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26896,	-- Nozzlerust Supply Runner
 					coord = { 48.4, 24.1, DRAGONBLIGHT },
 					isBreadcrumb = true,
+					qi = 37922,	-- Pack of Nozzlerust Explosives (PQI!)
 				}),
 				q(12104, {	-- Return to Soar
 					sourceQuest = 12102,	-- In Search of the Ruby Lilac
 					qg = 26505,	-- Doctor Sintar Malefious
 					coord = { 36.0, 48.8, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 36807,	-- Sintar's Vaccine (PQI!)
 				}),
 				q(12417, {	-- Return to the Earth (A)
 					sourceQuest = 12416,	-- Heated Battle
@@ -1706,8 +1899,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 52.2, 50.0, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					groups = {
-						o(189992, {	-- Ruby Acorn
-							groups = { i(37727) },	-- Ruby Acorn (QI!)
+						objective(1, {	-- 0/6 Ruby Keeper Returned to the Earth
+							provider = { "n", 27530 },	-- Ruby Keeper
+							coord = { 47.4, 52.4, DRAGONBLIGHT },
+						}),
+						objective(2, {	-- 0/6 Ruby Acorn
+							providers = {
+								{ "i", 37727 },	-- Ruby Acorn
+								{ "o", 189992 },	-- Ruby Acorn
+							},
 						}),
 					},
 				}),
@@ -1717,8 +1917,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 42.9, 50.8, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					groups = {
-						o(189992, {	-- Ruby Acorn
-							groups = { i(37727) },	-- Ruby Acorn (QI!)
+						objective(1, {	-- 0/6 Ruby Keeper Returned to the Earth
+							provider = { "n", 27530 },	-- Ruby Keeper
+							coord = { 47.4, 52.4, DRAGONBLIGHT },
+						}),
+						objective(2, {	-- 0/6 Ruby Acorn
+							providers = {
+								{ "i", 37727 },	-- Ruby Acorn
+								{ "o", 189992 },	-- Ruby Acorn
+							},
 						}),
 					},
 				}),
@@ -1746,6 +1953,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26673,	-- Image of Archmage Modera
 					coord = { 29.0, 55.4, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Moonrest Gardens Plans
+							provider = { "i", 35783 },	-- Moonrest Gardens Plans
+						}),
+					},
 				}),
 				q(11999, {	-- Rifle the Bodies (H)
 					sourceQuests = {
@@ -1757,6 +1969,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26471,	-- Image of Archmage Aethas Sunreaver
 					coord = { 38.0, 46.2, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Moonrest Gardens Plans
+							provider = { "i", 35783 },	-- Moonrest Gardens Plans
+						}),
+					},
 				}),
 				q(12097, {	-- Sarathstra, Scourge of the North
 					sourceQuest = 12095,	-- To Dragon's Fall
@@ -1827,6 +2044,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					provider = { "o", 189311 },	-- Flesh-bound Tome
 					coord = { 78.6, 52.2, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					qi = 37601,	-- Flesh-Bound Tome (PQI!)
 				}),
 				q(12458, {	-- Seeds of the Lashers
 					qg = 27785,	-- Lord Itharius
@@ -1857,6 +2075,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26194,	-- Elder Ko'nani
 					coord = { 48.0, 74.8, DRAGONBLIGHT },
 					groups = {
+						objective(2, {	-- 0/1 Blood of Loguhn
+							provider = { "i", 35688 },	-- Blood of Loguhn
+							crs = {
+								26196,	-- Loguhn <"Render of Flesh">
+								26199,	-- Snowfall Glade Den Mother
+							},
+						}),
 						i(37939),	-- Baleen Braided Collar
 						i(37982),	-- Gleaming Tuskring
 						i(38087),	-- Sea Rusted Gauntlets
@@ -1867,6 +2092,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12112,	-- Stiff Negotiations
 					qg = 26659,	-- Zort
 					coord = { 59.3, 18.1, DRAGONBLIGHT },
+					groups = {
+						objective(1, {	-- 0/1 Sample of Rockflesh
+							provider = { "i", 36765 },	-- Sample of Rockflesh
+						}),
+					},
 				}),
 				q(12046, {	-- Soft Packaging
 					sourceQuest = 12045,	-- Shaved Ice
@@ -1916,6 +2146,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 11959,	-- Slay Loguhn
 					qg = 26595,	-- Toalu'u the Mystic
 					coord = { 49.1, 75.6, DRAGONBLIGHT },
+					groups = {
+						objective(1, {	-- 0/1 Spiritual insight concerning Indu'le Village attained.
+							provider = { "i", 35907 },	-- Toalu'u's Spiritual Incense
+						}),
+					},
 				}),
 				q(12218, {	-- Spread the Good Word
 					sourceQuest = 12200,	-- Emerald Dragon Tears
@@ -1949,6 +2184,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 89.6, 46.3, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(2, {	-- 0/1 7th Legion Elite Safely Dropped Off
+							provider = { "n", 27588 },	-- 7th Legion Elite
+							coord = { 85.8, 51.0, DRAGONBLIGHT },
+						}),
 						i(37992),	-- Ritual Neckguard
 						i(37949),	-- Saboteur's Wrap
 						i(38284),	-- Siegemaster's Torch Ring
@@ -2001,6 +2240,17 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 28.7, 57.0, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/3 Lothalor Ancient strengthened
+							provider = { "n", 26321 },	-- Lothalor Ancient
+							coord = { 32.4, 62.2, DRAGONBLIGHT },
+						}),
+						objective(2, {	-- 0/3 Bark of the Walkers
+							provider = { "i", 36786 },	-- Bark of the Walkers
+							crs = {
+								26322,	-- Arcane Wyrm
+								26421,	-- Woodlands Walker
+							},
+						}),
 						i(38112),	-- Bark Covered Pauldrons
 						i(37966),	-- Bracers of Nature's Fury
 						i(38008),	-- Lothalar Woodwalker Belt
@@ -2013,6 +2263,17 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 36.5, 47.8, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/3 Lothalor Ancient strengthened
+							provider = { "n", 26321 },	-- Lothalor Ancient
+							coord = { 32.4, 62.2, DRAGONBLIGHT },
+						}),
+						objective(2, {	-- 0/3 Bark of the Walkers
+							provider = { "i", 36786 },	-- Bark of the Walkers
+							crs = {
+								26322,	-- Arcane Wyrm
+								26421,	-- Woodlands Walker
+							},
+						}),
 						i(38112),	-- Bark Covered Pauldrons
 						i(37966),	-- Bracers of Nature's Fury
 						i(38008),	-- Lothalar Woodwalker Belt
@@ -2156,6 +2417,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 1293,	-- Ambo Cash
 					coord = { 85.9, 50.8, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/8 Injured 7th Legion Soldier Saved
+							provider = { "n", 27788 },	-- Injured 7th Legion Soldier
+							coord = { 86.2, 51.0, DRAGONBLIGHT },
+						}),
+					},
 				}),
 				q(12545, {	-- The Cleansing Of Jintha'kalar
 					sourceQuest = 12542,	-- The Call of The Crusade
@@ -2240,20 +2507,20 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12419, {	-- The Fate of the Ruby Dragonshrine
-					provider = { "i", 37833 },	-- Ruby Brooch
+					qs = 37833,	-- Ruby Brooch (QS!)
 					coord = { 47.7, 49.2, DRAGONBLIGHT },
 					crs = { 27680 },	-- Dahlia Suntouch
 				}),
 				q(12168, {	-- The Favor of Zangus
 					description = "Must be on or have completed |cFFFFD700Kill the Cultists|r for the item to drop.",
 					sourceQuest = 12167,	-- Kill the Cultists
-					provider = { "i", 36958 },	-- The Favor of Zangus
+					qs = 36958,	-- The Favor of Zangus (QS!)
 					races = ALLIANCE_ONLY,
 					crs = { 26319 },	-- Anub'ar Cultist
 				}),
 				q(12057, {	-- The Flesh-Bound Tome
 					sourceQuest = 12056,	-- Marked For Death: High Cultist Zangus
-					provider = { "i", 36744 },	-- Flesh-Bound Tome
+					qs = 36744,	-- Flesh-Bound Tome (QS!)
 					coord = { 25.3, 41.4, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					crs = {
@@ -2266,12 +2533,32 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26673,	-- Image of Archmage Modera
 					coord = { 29.0, 55.4, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(2, {	-- 0/1 Ley Line Focus Control Ring
+							provider = { "i", 36751 },	-- Ley Line Focus Control Ring
+							crs = {
+								26280,	-- Dragonblight Mage Hunter
+								26762,	-- Captain Emmy Malin
+								26816,	-- Focus Wizard
+							},
+						}),
+					},
 				}),
 				q(12066, {	-- The Focus on the Beach (H)
 					sourceQuest = 12061,	-- Projections and Plans
 					qg = 26471,	-- Image of Archmage Aethas Sunreaver
 					coord = { 38.0, 46.2, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					groups = {
+						objective(2, {	-- 0/1 Ley Line Focus Control Ring
+							provider = { "i", 36751 },	-- Ley Line Focus Control Ring
+							crs = {
+								26280,	-- Dragonblight Mage Hunter
+								26762,	-- Captain Emmy Malin
+								26816,	-- Focus Wizard
+							},
+						}),
+					},
 				}),
 				q(12291, {	-- The Forgotten Tale
 					sourceQuest = 12290,	-- The Murkweed Elixir
@@ -2285,6 +2572,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27172,	-- Chief Plaguebringer Middleton
 					coord = { 77.6, 62.7, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 37233,	-- The Forsaken Blight (PQI!)
 					groups = {
 						i(38178),	-- Battlement Enforcer's Axe
 						i(38134),	-- Bloodtinged Spellblade
@@ -2326,6 +2614,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26504,	-- Soar Hawkfury
 					coord = { 37.0, 48.5, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 36800,	-- Rot Resistant Organ (PQI!)
 				}),
 				q(12169, {	-- The High Cultist
 					sourceQuest = 12168,	-- The Favor of Zangus
@@ -2380,6 +2669,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26653,	-- Kilix the Unraveler
 					coord = { 26.1, 50.7, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 36735,	-- Kilix's Battle Plan (PQI!)
 					groups = {
 						i(38040),	-- Iceshear Bindings
 						i(37996),	-- Snowfall Reaver Gloves
@@ -2393,6 +2683,9 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 36.6, 46.5, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Warsong Battle Standard Defended
+							provider = { "i", 36738 },	-- Warsong Battle Standard
+						}),
 						i(37956),	-- Frontrunner's Blessed Handwraps
 						i(37998),	-- Snowfall Reaver Boots
 						i(38102),	-- Stonepath Gauntlets
@@ -2453,6 +2746,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27350,	-- Agent Skully
 					coord = { 73.5, 73.5, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Onslaught Raven Priest's image stolen
+							provider = { "i", 37381 },	-- Banshee's Magic Mirror
+						}),
+					},
 				}),
 				q(12456, {	-- The Plume of Alystros
 					sourceQuest = 12454,	-- Cycle of Life
@@ -2506,7 +2804,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(12271, {	-- The Rod of Compulsion
 					description = "Must be on or have completed |cFFFFD700Torture the Torturer|r.",
 					sourceQuest = 12245,	-- No Mercy for the Captured
-					provider = { "i", 37432 },	-- Torturer's Rod
+					qs = 37432,	-- Torturer's Rod (QS!)
 					coord = { 69.7, 71.9, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					crs = { 27209 },	-- Torturer Alphonse
@@ -2522,6 +2820,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27337,	-- Spy Mistress Repine
 					coord = { 76.7, 63.0, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 37299,	-- Scarlet Onslaught Daily Orders (PQI!)
 				}),
 				q(12768, {	-- The Steward of Wyrmrest Temple (A)
 					sourceQuest = 12418,	-- Through Fields of Flame
@@ -2546,6 +2845,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 26581,	-- Koltira Deathweaver
 					coord = { 35.9, 46.9, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					qi = 36861,	-- Translated Flesh-Bound Tome (PQI!)
 					groups = {
 						i(38043),	-- Anub'ar-Husk Leggings
 						i(38000),	-- Snowfall Reaver Breastplate
@@ -2556,15 +2856,28 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				q(12301, {	-- The Truth Shall Set Us Free
 					sourceQuest = 12291,	-- The Forgotten Tale
 					qg = 27347,	-- Orik Trueheart
-					qi = 37577,	-- Orik's Crystalline Orb (PQI!)
 					coord = { 87.1, 57.4, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 The Forgotten Redeemed
+							provider = { "i", 37577 },	-- Orik's Crystalline Orb
+						}),
+					},
 				}),
 				q(12283, {	-- The Truth Will Out
 					sourceQuest = 12274,	-- A Fall From Grace
 					qg = 27350,	-- Agent Skully
 					coord = { 73.5, 73.5, DRAGONBLIGHT },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 The Diary of High General Abbendis
+							providers = {
+								{ "i", 37540 },	-- The Diary of High General Abbendis
+								{ "o", 189293 },	-- The Diary of High General Abbendis
+							},
+							coord = { 68.3, 76.9, DRAGONBLIGHT },
+						}),
+					},
 				}),
 				q(12418, {	-- Through Fields of Flame (A)
 					sourceQuest = 12417,	-- Return to the Earth
@@ -2572,6 +2885,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 52.2, 50.0, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/6 Frigid Necromancer slain
+							provider = { "n", 27539 },	-- Frigid Necromancer <Cult of the Damned>
+							coord = { 48.6, 48.8, DRAGONBLIGHT },
+						}),
 						i(38108),	-- Conscript's Ruby Waistguard
 						i(38004),	-- Scourgeslayer Belt
 						i(37962),	-- Treads of the Charred Canyon
@@ -2584,6 +2901,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 42.9, 50.8, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/6 Frigid Necromancer slain
+							provider = { "n", 27539 },	-- Frigid Necromancer <Cult of the Damned>
+							coord = { 48.6, 48.8, DRAGONBLIGHT },
+						}),
 						i(38108),	-- Conscript's Ruby Waistguard
 						i(38004),	-- Scourgeslayer Belt
 						i(37962),	-- Treads of the Charred Canyon
@@ -2637,6 +2958,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					coord = { 76.7, 63.2, DRAGONBLIGHT },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Torturer Alphonse fully questioned
+							provider = { "i", 37314 },	-- High Executor's Branding Iron
+						}),
+						objective(2, {	-- 0/1 Torturer Alphonse slain
+							provider = { "n", 27209 },	-- Torturer Alphonse
+							coord = { 69.6, 71.8, DRAGONBLIGHT },
+						}),
 						i(38100),	-- Crystalplate Gauntlets
 						i(38039),	-- Iceshear Pauldrons
 						i(37995),	-- Snowfall Reaver Hood
@@ -2661,6 +2989,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27136,	-- High Commander Halford Wyrmbane
 					coord = { 78.6, 48.1, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					qi = 37607,	-- Flesh-Bound Tome (PQI!)
 				}),
 				q(12281, {	-- Understanding the Scourge War Machine
 					sourceQuests = {
@@ -2670,6 +2999,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 27159,	-- Siege Engineer Quarterflash
 					coord = { 77.8, 50.2, DRAGONBLIGHT },
 					races = ALLIANCE_ONLY,
+					qi = 37502,	-- Quarterflash's Package (PQI!)
 				}),
 				q(12034, {	-- Victory Nears...
 					sourceQuest = 12008,	-- Agmar's Hammer
@@ -2863,6 +3193,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sourceQuest = 12077,	-- Apply This Twice A Day
 					qg = 26659,	-- Zort
 					coord = { 59.3, 18.1, DRAGONBLIGHT },
+					qi = 36771,	-- Sturdy Crates (PQI!)
+					groups = {
+						objective(1, {	-- 0/3 Captured Jormungar Spawn
+							provider = { "i", 36772 },	-- Captured Jormungar Spawn
+						}),
+					},
 				}),
 				q(11996, {	-- Your Presence is Required at Agmar's Hammer
 					qg = 26441,	-- Envoy Ripfang

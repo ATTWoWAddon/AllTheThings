@@ -42,11 +42,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, applyclassicphase(CATA_P
 				sourceQuest = 29336,	-- Into Coaxing Tides
 				qg = 53652,	-- Aggra
 				coord = { 69.8, 34.2, VASHJIR_ABYSSAL_DEPTHS },
+				groups = {
+					objective(2, {	-- 0/1 Protect Aggra from the elements
+						provider = { "n", 53670 },	-- Aggra
+						coord = { 69.8, 34.2, VASHJIR_ABYSSAL_DEPTHS },
+					}),
+				},
 			}),
 			q(29327, {	-- Elemental Bonds: Doubt
 				sourceQuest = 29335,	-- Into Slashing Winds
 				qg = 53524,	-- Cyclonas
 				coord = { 47.7, 88.9, ULDUM },
+				groups = {
+					objective(1, {	-- 0/1 Protect Thrall from the elements
+						provider = { "n", 53518 },	-- Thrall
+						coord = { 34.4, 78.0, ULDUM },
+					}),
+				},
 			}),
 			q(29330, {	-- Elemental Bonds: Fury
 				sourceQuest = 29338,	-- Into Unrelenting Flame

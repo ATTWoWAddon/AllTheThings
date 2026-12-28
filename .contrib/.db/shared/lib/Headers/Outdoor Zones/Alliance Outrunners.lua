@@ -12,7 +12,7 @@ THE_BARRENS_ALLIANCE_OUTRUNNERS = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "联盟斥候",
-		tw = "Alliance Outrunners",	-- TODO: verify it.
+		tw = "聯盟信差",
 	},
 	description = {
 		en = "The outrunners patrol all over the Barrens as a group terrorizing Horde players that get too close.",

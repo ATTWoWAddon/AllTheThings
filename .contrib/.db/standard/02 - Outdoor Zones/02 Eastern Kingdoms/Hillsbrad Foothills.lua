@@ -357,7 +357,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			}),
 			-- #if AFTER CATA
 			q(522, {	-- Assassin's Contract (Alterac Mountains)
-				provider = { "i", 3668 },	-- Assassin's Contract
+				qs = 3668,	-- Assassin's Contract (QS!)
 				coord = { 50.8, 58.8, HILLSBRAD_FOOTHILLS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -384,14 +384,18 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 				qg = 2438,	-- Bartolo Ginsetti
 				coord = { 49.4, 55.5, HILLSBRAD_FOOTHILLS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 2997, 1 },	-- Bolt of Woolen Cloth
-					{ "i", 2321, 1 },	-- Fine Thread
-					{ "i", 3719, 1 },	-- Hillman's Cloak
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 29,
 				groups = {
+					objective(1, {	-- 0/1 Bolt of Woolen Cloth
+						cost = {{ "i", 2997, 1 }},	-- Bolt of Woolen Cloth
+					}),
+					objective(2, {	-- 0/1 Fine Thread
+						cost = {{ "i", 2321, 1 }},	-- Fine Thread
+					}),
+					objective(3, {	-- 0/1 Hillman's Cloak
+						cost = {{ "i", 3719, 1 }},	-- Hillman's Cloak
+					}),
 					objective(4, {	-- 0/10 Yeti Fur
 						provider = { "i", 3720 },	-- Yeti Fur
 						crs = {
@@ -797,10 +801,12 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 				coord = { 80.4, 66.8, ALTERAC_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { ARATHI_HIGHLANDS, STRANGLETHORN_VALE },
-				cost = { { "i", 3357, 8 } },	-- Liferoot
 				classes = { WARRIOR },
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/8 Liferoot
+						cost = {{ "i", 3357, 8 }},	-- 8x Liferoot
+					}),
 					objective(2, {	-- 0/30 Bloodscalp Tusk
 						provider = { "i", 3901 },	-- Bloodscalp Tusk
 						crs = {
@@ -821,15 +827,19 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 						sourceQuest = 1791,	-- The Windwatcher
 						qg = 6176,	-- Bath'rah the Windwatcher
 						coord = { 80.4, 66.8, ALTERAC_MOUNTAINS },
-						cost = {
-							{ "i", 4479, 8 },	-- Burning Charm
-							{ "i", 4481, 8 },	-- Cresting Charm
-							{ "i", 4480, 8 },	-- Thundering Charm
-						},
 						classes = { WARRIOR },
 						repeatable = true,
 						lvl = 30,
 						groups = {
+							objective(1, {	-- 0/8 Thundering Charm
+								cost = {{ "i", 4480, 8 }},	-- 8x Thundering Charm
+							}),
+							objective(2, {	-- 0/8 Burning Charm
+								cost = {{ "i", 4479, 8 }},	-- 8x Burning Charm
+							}),
+							objective(3, {	-- 0/8 Cresting Charm
+								cost = {{ "i", 4481, 8 }},	-- 8x Cresting Charm
+							}),
 							objective(3, {	-- 0/1 Essence of the Exile
 								questID = 1712,	-- Cyclonian
 								provider = { "i", 6851 },	-- Essence of the Exile
@@ -1130,10 +1140,12 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 				qi = 3508,	-- Mudsnout Mixture
 				coord = { 48.89, 69.21, UNDERCITY },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 3388, 1 } },	-- Strong Troll's Blood Potion
 				races = HORDE_ONLY,
 				lvl = 24,
 				groups = {
+					objective(1, {	-- 0/1 Strong Troll's Blood Potion
+						cost = {{ "i", 3388, 1 }},	-- Strong Troll's Blood Potion
+					}),
 					objective(2, {	-- 0/5 Daggerspine Scale
 						provider = { "i", 3509 },	-- Daggerspine Scale
 						crs = {
@@ -1179,9 +1191,9 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 				sourceQuest = 517,	-- Elixir of Agony (4/5)
 				providers = {
 					{ "n", 2216 },	-- Apothecary Lydon
-					{ "i", 3520 },	-- Tainted Keg
 					{ "o", 1728 },	-- Dusty Rug
 				},
+				qi = 3520,	-- Tainted Keg (PQI!)
 				coord = { 61.45, 19.05, HILLSBRAD_FOOTHILLS },
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1278,8 +1290,8 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 					{ "o", 1738 },	-- Syndicate Documents
 					{ "o", 1739 },	-- Syndicate Documents
 					{ "o", 1740 },	-- Syndicate Documents
-					{ "i", 3521 },	-- Cleverly Encrypted Letter
 				},
+				qi = 3521,	-- Cleverly Encrypted Letter (PQI!)
 				coord = { 58.3, 68.0, ALTERAC_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1364,8 +1376,8 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 					{ "o", 1738 },	-- Syndicate Documents
 					{ "o", 1739 },	-- Syndicate Documents
 					{ "o", 1740 },	-- Syndicate Documents
-					{ "i", 3718 },	-- Foreboding Plans
 				},
+				qi = 3718,	-- Foreboding Plans (PQI!)
 				coord = { 58.3, 68.0, ALTERAC_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1733,6 +1745,9 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			}),
 			-- #if AFTER CATA
 			q(8249, {	-- Junkboxes Needed (Alterac Mountains)
+				-- #if AFTER TWW
+				description = "This is most efficiently done during Anniversary with Darkmoon Faire for 2x 10% rep buff. Might also stack with other reputation buffs from overlapping events like Pilgrim's Bounty and Winds of Mysterious Fortune. However, the 50% buff from Classic Timewalking WILL NOT apply.",
+				-- #endif
 				qgs = {
 					-- #if AFTER 4.3.0
 					7323,	-- Winstone Wolfe <The Wolf>
@@ -1748,10 +1763,12 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 					-- #endif
 				},
 				maxReputation = { FACTION_RAVENHOLDT, EXALTED },
-				cost = { { "i", 16885, 5 } },	-- Heavy Junkbox
 				repeatable = true,
 				lvl = lvlsquish(50, 50, 20),
 				groups = {
+					objective(1, {	-- 0/5 Heavy Junkbox
+						cost = {{ "i", 16885, 5 }},	-- 5x Heavy Junkbox
+					}),
 					i(20086, {	-- Dusksteel Throwing Knife [Classic] / Broken Dusksteel Throwing Knife [TBC]
 						timeline = {
 							ADDED_1_11_1,
@@ -1852,13 +1869,14 @@ Click Leave vehicle and repeat steps 3-8"]],
 			q(27480, {	-- Ley Energies
 				description = "Must complete part of the Silverpine Forest questline for the quest item to drop.",
 				sourceQuest = 27483,	-- Practical Vengeance
-				provider = { "i", 61310 },	-- Arcane Remnant
+				qs = 61310,	-- Arcane Remnant (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				cr = 45728,	-- Arcane Remnant
 				groups = {
 					objective(1, {	-- 0/8 Arcane Remnant
 						provider = { "i", 61311 },	-- Arcane Remnant
+						cr = 45728,	-- Arcane Remnant
 					}),
 				},
 			}),
@@ -1922,7 +1940,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 				},
 			}),
 			q(28154, {	-- Muckgill's Flipper or Something...
-				provider = { "i", 63090 },	-- Muckgill's Flipper
+				qs = 63090,	-- Muckgill's Flipper (QS!)
 				timeline = { ADDED_4_0_1 },
 				races = HORDE_ONLY,
 				cr = 47759,	-- Muckgill
@@ -1985,7 +2003,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 				},
 			}),
 			q(28356, {	-- Preemptive Strike
-				provider = { "i", 63686 },	-- Daggerspine Attack Plans
+				qs = 63686,	-- Daggerspine Attack Plans (QS!)
 				timeline = { ADDED_4_0_1 },
 				races = HORDE_ONLY,
 				crs = {
@@ -2120,10 +2138,8 @@ Click Leave vehicle and repeat steps 3-8"]],
 			}),
 			q(1067, {	-- Return to Thunder Bluff
 				sourceQuest = 1066,	-- Blood of Innocents
-				qgs = {
-					2216,	-- Apothecary Lydon
-					5588,	-- Lydon's Toxin
-				},
+				qg = 2216,	-- Apothecary Lydon
+				qi = 5588,	-- Lydon's Toxin (PQI!)
 				coord = { 61.4, 19.2, HILLSBRAD_FOOTHILLS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { THUNDER_BLUFF },
@@ -2183,14 +2199,16 @@ Click Leave vehicle and repeat steps 3-8"]],
 				}),
 				timeline = { REMOVED_4_0_3 },
 				requireSkill = COOKING,
-				cost = {
-					{ "i", 3712, 10 },	-- Turtle Meat
-					-- #if BEFORE WRATH
-					{ "i", 3713, 1 },	-- Soothing Spices
-					-- #endif
-				},
 				lvl = 28,
 				groups = {
+					objective(1, {	-- 0/10 Turtle Meat
+						cost = {{ "i", 3712, 10 }},	-- Turtle Meat
+					}),
+					-- #if BEFORE WRATH
+					objective(2, {	-- 0/1 Soothing Spices
+						cost = {{ "i", 3713, 1 }},	-- Soothing Spices
+					}),
+					-- #endif
 					i(3737, {	-- Recipe: Soothing Turtle Bisque (RECIPE!)
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -2400,10 +2418,14 @@ Click Leave vehicle and repeat steps 3-8"]],
 				coord = { 85.2, 79.4, ALTERAC_MOUNTAINS },
 				maxReputation = { FACTION_RAVENHOLDT, FRIENDLY },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 17124, 1 } },	-- Syndicate Emblem
 				classes = { ROGUE },
 				repeatable = true,
 				lvl = 24,
+				groups = {
+					objective(1, {	-- 0/1 Syndicate Emblem
+						cost = {{ "i", 17124, 1 }},	-- Syndicate Emblem
+					}),
+				},
 			}),
 			q(508, {	-- Taretha's Gift (Alterac Mountains)
 				sourceQuest = 507,	-- Lord Aliden Perenolde
@@ -2444,12 +2466,13 @@ Click Leave vehicle and repeat steps 3-8"]],
 				},
 			}),
 			q(28196, {	-- The Battle for Hillsbrad
-				provider = { "i", 63250 },	-- The Battle for Hillsbrad
+				qs = 63250,	-- The Battle for Hillsbrad (QS!)
 				coord = { 37.6, 63.7, HILLSBRAD_FOOTHILLS },
 				timeline = { ADDED_4_0_1 },
 				races = HORDE_ONLY,
 				cr = 47789,	-- Clerk Horrace Whitesteed
 				-- TODO: does this always drop or is it only available after "No One Here Gets Out Alive" ?
+				qi = 63249,	-- The Battle for Hillsbrad (PQI!)
 			}),
 			-- #if AFTER CATA
 			q(495, {	-- The Crown of Will (1/5) (Alterac Mountains)
@@ -2606,10 +2629,8 @@ Click Leave vehicle and repeat steps 3-8"]],
 			}),
 			-- #if AFTER CATA
 			q(551, {	-- The Ensorcelled Parchment (Alterac Mountains)
-				providers = {
-					{ "i", 3706 },	-- Ensorcelled Parchment
-					{ "o", 1765 },	-- Worn Wooden Chest
-				},
+				provider = { "o", 1765 },	-- Worn Wooden Chest
+				qi = 3706,	-- Ensorcelled Parchment (PQI!)
 				coord = { 39.2, 14.8, ALTERAC_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2640,13 +2661,16 @@ Click Leave vehicle and repeat steps 3-8"]],
 			-- #if AFTER CATA
 			q(6681, {	-- The Manor, Ravenholdt (Alterac Mountains)
 				description = "Speak with a Rogue Trainer and use select the chat option to receive the item that gives you this quest.\n\nDO NOT OPEN THE CHEST",
-				providers = {
-					{ "i", 17125 },	-- Seal of Ravenholdt
-					{ "i", 17126 },	-- Seal of Ravenholdt
-				},
+				qs = 17126,	-- Seal of Ravenholdt (QS!)
+				qi = 17125,	-- Seal of Ravenholdt (PQI!)
 				timeline = { REMOVED_4_0_3 },
 				classes = { ROGUE },
 				lvl = 24,
+				groups = {
+					objective(1, {	-- 0/1 Rite of Cunning
+						provider = { "i", 17125 },	-- Seal of Ravenholdt
+					}),
+				},
 			}),
 			-- #endif
 			q(498, {	-- The Rescue
@@ -2808,10 +2832,12 @@ Click Leave vehicle and repeat steps 3-8"]],
 				qg = 2333,	-- Henchman Valik
 				coord = { 57.15, 69.50, ALTERAC_MOUNTAINS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 3703, 1 } },	-- Southshore Stout
 				races = HORDE_ONLY,
 				lvl = 29,
 				groups = {
+					objective(1, {	-- 0/1 Southshore Stout
+						cost = {{ "i", 3703, 1 }},	-- Southshore Stout
+					}),
 					i(3601),	-- Syndicate Missive
 				},
 			}),

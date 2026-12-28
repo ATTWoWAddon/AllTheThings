@@ -12,22 +12,62 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(46867, {	-- Cathedral of Eternal Night: Fel Beast
 					sourceQuests = { 46773 },	-- The Command Center
 					isWorldQuest = true,
+					groups = {
+						objective(1, {	-- 0/1 Wa'glur Slain
+							provider = { "n", 120713 },	-- Wa'glur
+						}),
+						objective(2, {	-- 0/1 Mephistroth Slain
+							provider = { "n", 116944 },	-- Mephistroth
+						}),
+					},
 				}),
 				q(46868, {	-- Cathedral of Eternal Night: Infernal Dead
 					sourceQuests = { 46773 },	-- The Command Center
 					isWorldQuest = true,
+					groups = {
+						objective(1, {	-- 0/1 Serilis Slain
+							provider = { "n", 120716 },	-- Dreadspeaker Serilis
+						}),
+						objective(2, {	-- 0/1 Mephistroth Slain
+							provider = { "n", 116944 },	-- Mephistroth
+						}),
+					},
 				}),
 				q(46844, {	-- Cathedral of Eternal Night: Mistress of Blades
 					sourceQuests = { 46773 },	-- The Command Center
 					isWorldQuest = true,
+					groups = {
+						objective(1, {	-- 0/1 Larithia Slain
+							provider = { "n", 120712 },	-- Larithia
+						}),
+						objective(2, {	-- 0/1 Mephistroth Slain
+							provider = { "n", 116944 },	-- Mephistroth
+						}),
+					},
 				}),
 				q(46865, {	-- Cathedral of Eternal Night: Mother of Flame
 					sourceQuests = { 46773 },	-- The Command Center
 					isWorldQuest = true,
+					groups = {
+						objective(1, {	-- 0/1 Raga'yut Slain
+							provider = { "n", 120715 },	-- Raga'yut
+						}),
+						objective(2, {	-- 0/1 Mephistroth Slain
+							provider = { "n", 116944 },	-- Mephistroth
+						}),
+					},
 				}),
 				q(46869, {	-- Cathedral of Eternal Night: Temptress of Pain
 					sourceQuests = { 46773 },	-- The Command Center
 					isWorldQuest = true,
+					groups = {
+						objective(1, {	-- 0/1 Dominix Slain
+							provider = { "n", 120717 },	-- Mistress Dominix
+						}),
+						objective(2, {	-- 0/1 Mephistroth Slain
+							provider = { "n", 116944 },	-- Mephistroth
+						}),
+					},
 				}),
 			}),
 			n(ZONE_DROPS, {

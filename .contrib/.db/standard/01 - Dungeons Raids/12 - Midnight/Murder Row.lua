@@ -121,6 +121,11 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 							cost = { { "c", 3250, 1 } },	-- 1x Faceted Crystaline Fel
 						}),
 					}),
+					n(252858, {	-- Ra'lor the Reseller
+						i(153418),	-- Broken Bottle
+						i(253706),	-- Junk Mail
+						i(163070),	-- Rumpled Hat
+					}),
 					n(236080, {	-- Sleyin <Weapon Merchant>
 						i(235644, {	-- Concealed Pistol
 							cost = { { "c", 3250, 1 } },	-- 1x Faceted Crystaline Fel

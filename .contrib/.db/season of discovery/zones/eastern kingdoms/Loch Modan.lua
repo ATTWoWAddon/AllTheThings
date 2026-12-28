@@ -57,10 +57,8 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 			}),
 			q(199, {	-- A Dark Threat Looms (2/7)
 				sourceQuest = 250,	-- A Dark Threat Looms (1/7)
-				providers = {
-					{ "o", 257 },	-- Suspicious Barrel
-					{ "i", 2563 },	-- Strange Smelling Powder
-				},
+				provider = { "o", 257 },	-- Suspicious Barrel
+				qi = 2563,	-- Strange Smelling Powder (PQI!)
 				coord = { 56.1, 13.3, LOCH_MODAN },
 				races = ALLIANCE_ONLY,
 				lvl = 16,
@@ -237,8 +235,10 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/3 Vessel of Dragon's Blood
-						provider = { "i", 7867 },	-- Vessel of Dragon's Blood
-						cost = { { "i", 7866, 1 } },	-- Empty Thaumaturgy Vessel
+						providers = {
+							{ "i", 7867 },	-- Vessel of Dragon's Blood
+							{ "i", 7866 },	-- Empty Thaumaturgy Vessel
+						},
 						cr = 2726,	-- Scorched Guardian
 					}),
 					i(7870, {	-- Thaumaturgy Vessel Lockbox
@@ -292,7 +292,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/5 Crocolisk Meat
-						cost = { { "i", 2924, 5 } },	-- Crocolisk Meat
+						cost = {{ "i", 2924, 5 }},	-- 5x Crocolisk Meat
 						crs = {
 							5053,	-- Deviate Crocolisk
 							2476,	-- Large Loch Crocolisk
@@ -608,15 +608,19 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 			q(418, {	-- Thelsamar Blood Sausages
 				qg = 1963,	-- Vidra Hearthstove
 				coord = { 34.8, 49.3, LOCH_MODAN },
-				cost = {
-					{ "i", 3172, 3 },	-- Boar Intestines
-					{ "i", 3173, 3 },	-- Bear Meat
-					{ "i", 3174, 3 },	-- Spider Ichor
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 7,
 				sym = {{ "select", "itemID", 3220 }},	-- Blood Sausage
 				groups = {
+					objective(1, {	-- 0/3 Boar Intestines
+						cost = {{ "i", 3172, 3 }},	-- 3x Boar Intestines
+					}),
+					objective(2, {	-- 0/3 Bear Meat
+						cost = {{ "i", 3173, 3 }},	-- 3x Bear Meat
+					}),
+					objective(3, {	-- 0/3 Spider Ichor
+						cost = {{ "i", 3174, 3 }},	-- 3x Spider Ichor
+					}),
 					i(3679),	-- Recipe: Blood Sausage (RECIPE!)
 				},
 			}),

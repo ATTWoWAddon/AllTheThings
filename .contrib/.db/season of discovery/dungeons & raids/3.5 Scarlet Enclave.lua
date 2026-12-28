@@ -35,16 +35,24 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 							q(89447, {	-- Extravagant Tastes
 								sourceQuest = 89446,	-- The Lost Craftsman
 								qg = 16365,	-- Master Craftsman Omarion
-								cost = { { "i", 21023, 10 } },	-- Dirge's Kickin' Chimaerok Chops
 								classes = { HUNTER, PALADIN, WARRIOR },
 								maps = { NAXXRAMAS },
+								groups = {
+									objective(1, {	-- 0/10 Dirge's Kickin' Chimaerok Chops
+										cost = {{ "i", 21023, 10 }},	-- 10x Dirge's Kickin' Chimaerok Chops
+									}),
+								},
 							}),
 							q(89448, {	-- Gathering Light
 								sourceQuest = 89447,	-- Extravagant Tastes
 								qg = 16365,	-- Master Craftsman Omarion
-								cost = { { "i", 239216, 12 } },	-- Lightforged Iron
 								classes = { HUNTER, PALADIN, WARRIOR },
 								maps = { NAXXRAMAS },
+								groups = {
+									objective(1, {	-- 0/12 Lightforged Iron
+										cost = {{ "i", 239216, 12 }},	-- 12x Lightforged Iron
+									}),
+								},
 							}),
 							q(89449, {	-- The Radiant Forge
 								sourceQuest = 89448,	-- Gathering Light
@@ -55,15 +63,25 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 							q(89237, {	-- This Could Get Expensive...
 								sourceQuest = 89449,	-- The Radiant Forge
 								qg = 16365,	-- Master Craftsman Omarion
-								cost = {
-									{ "i", 12360, 20 },	-- Arcanite Bar
-									{ "i", 234003, 20 },	-- Obsidian-Infused Thorium Bar
-									{ "i", 6037, 120 },	-- Truesilver Bar
-									{ "i", 12364, 10 },	-- Huge Emerald
-									{ "i", 12811, 20 },	-- Righteous Orb
-								},
 								classes = { HUNTER, PALADIN, WARRIOR },
 								maps = { NAXXRAMAS },
+								groups = {
+									objective(1, {	-- 0/20 Arcanite Bar
+										cost = {{ "i", 12360, 20 }},	-- 20x Arcanite Bar
+									}),
+									objective(2, {	-- 0/20 Obsidian-Infused Thorium Bar
+										cost = {{ "i", 234003, 20 }},	-- 20x Obsidian-Infused Thorium Bar
+									}),
+									objective(3, {	-- 0/120 Truesilver Bar
+										cost = {{ "i", 6037, 120 }},	-- 120x Truesilver Bar
+									}),
+									objective(4, {	-- 0/10 Huge Emerald
+										cost = {{ "i", 12364, 10 }},	-- 10x Huge Emerald
+									}),
+									objective(5, {	-- 0/20 Righteous Orb
+										cost = {{ "i", 12811, 20 }},	-- 20x Righteous Orb
+									}),
+								},
 							}),
 							q(89304, {	-- The Perfect Metal
 								sourceQuest = 89237,	-- This Could Get Expensive...

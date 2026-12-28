@@ -58,8 +58,10 @@ public sealed class NormalizeToolXml : Task
 		return fileName.EndsWith(".exe.config", StringComparison.OrdinalIgnoreCase) ||
 			fileName.EndsWith(".dll.config", StringComparison.OrdinalIgnoreCase) ||
 			fileName == "Csv.xml" ||
+			fileName == "CsvHelper.xml" ||
 			fileName == "Database.xml" ||
-			fileName == "KeraLua.xml";
+			fileName == "KeraLua.xml" ||
+			fileName == "Microsoft.Bcl.AsyncInterfaces.xml";
 	}
 
 	/// <summary>Replaces a tool XML file when formatting changes its bytes.</summary>

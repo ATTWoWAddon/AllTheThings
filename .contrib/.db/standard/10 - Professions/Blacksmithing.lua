@@ -48,12 +48,18 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				},
 				qg = 5164,	-- Grumnus Steelshaper
 				coord = { 50.2, 42.6, IRONFORGE },
-				cost = {
-					{ "i", 7937, 4 },	-- Ornate Mithril Helm
-					{ "i", 7936, 2 },	-- Ornate Mithril Boots
-					{ "i", 7935, 1 },	-- Ornate Mithril Breastplate
-				},
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Ornate Mithril Helm
+						cost = {{ "i", 7937, 4 }},	-- 4x Ornate Mithril Helm
+					}),
+					objective(2, {	-- 0/2 Ornate Mithril Boots
+						cost = {{ "i", 7936, 2 }},	-- 2x Ornate Mithril Boots
+					}),
+					objective(3, {	-- 0/1 Ornate Mithril Breastplate
+						cost = {{ "i", 7935, 1 }},	-- Ornate Mithril Breastplate
+					}),
+				},
 			}),
 			q(5301, {	-- The Art of the Armorsmith [H]
 				description = "Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",
@@ -64,12 +70,18 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				},
 				qg = 11177,	-- Okothos Ironrager
 				coord = { 79.8, 23.8, ORGRIMMAR },
-				cost = {
-					{ "i", 7937, 4 },	-- Ornate Mithril Helm
-					{ "i", 7936, 2 },	-- Ornate Mithril Boots
-					{ "i", 7935, 1 },	-- Ornate Mithril Breastplate
-				},
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Ornate Mithril Helm
+						cost = {{ "i", 7937, 4 }},	-- 4x Ornate Mithril Helm
+					}),
+					objective(2, {	-- 0/2 Ornate Mithril Boots
+						cost = {{ "i", 7936, 2 }},	-- 2x Ornate Mithril Boots
+					}),
+					objective(3, {	-- 0/1 Ornate Mithril Breastplate
+						cost = {{ "i", 7935, 1 }},	-- Ornate Mithril Breastplate
+					}),
+				},
 			}),
 			q(5284, {	-- The Way of the Weaponsmith [A]
 				description = "Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
@@ -80,13 +92,21 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				},
 				qg = 11146,	-- Ironus Coldsteel
 				coord = { 49.8, 45.0, IRONFORGE },
-				cost = {
-					{ "i", 3853, 4 },	-- Moonsteel Broadsword
-					{ "i", 3855, 4 },	-- Massive Iron Axe
-					{ "i", 7941, 2 },	-- Heavy Mithril Axe
-					{ "i", 7945, 2 },	-- Big Black Mace
-				},
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Moonsteel Broadsword
+						cost = {{ "i", 3853, 4 }},	-- 4x Moonsteel Broadsword
+					}),
+					objective(2, {	-- 0/4 Massive Iron Axe
+						cost = {{ "i", 3855, 4 }},	-- 4x Massive Iron Axe
+					}),
+					objective(3, {	-- 0/2 Heavy Mithril Axe
+						cost = {{ "i", 7941, 2 }},	-- 2x Heavy Mithril Axe
+					}),
+					objective(4, {	-- 0/2 Big Black Mace
+						cost = {{ "i", 7945, 2 }},	-- 2x Big Black Mace
+					}),
+				},
 			}),
 			q(5302, {	-- The Way of the Weaponsmith [H]
 				description = "Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
@@ -97,13 +117,21 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				},
 				qg = 11178,	-- Borgosh Corebender
 				coord = { 79.6, 23.6, ORGRIMMAR },
-				cost = {
-					{ "i", 3853, 4 },	-- Moonsteel Broadsword
-					{ "i", 3855, 4 },	-- Massive Iron Axe
-					{ "i", 7941, 2 },	-- Heavy Mithril Axe
-					{ "i", 7945, 2 },	-- Big Black Mace
-				},
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Moonsteel Broadsword
+						cost = {{ "i", 3853, 4 }},	-- 4x Moonsteel Broadsword
+					}),
+					objective(2, {	-- 0/4 Massive Iron Axe
+						cost = {{ "i", 3855, 4 }},	-- 4x Massive Iron Axe
+					}),
+					objective(3, {	-- 0/2 Heavy Mithril Axe
+						cost = {{ "i", 7941, 2 }},	-- 2x Heavy Mithril Axe
+					}),
+					objective(4, {	-- 0/2 Big Black Mace
+						cost = {{ "i", 7945, 2 }},	-- 2x Big Black Mace
+					}),
+				},
 			}),
 		})),
 	}),
@@ -228,7 +256,11 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 			sourceQuests = { 38513 },	-- The Highmountain Smiths
 			provider = { "n", 92242 },	-- Barm Stonebreaker
 			coord = { 55.2, 84.2, HIGHMOUNTAIN },
-			cost = { { "i", 123893, 1 } },	-- 1x Leystone Gauntlets
+			groups = {
+				objective(1, {	-- 0/1 Leystone Gauntlets
+					cost = {{ "i", 123893, 1 }},	-- Leystone Gauntlets
+				}),
+			},
 		}),
 		q(39699, {	-- Ironhorn Leysmithing
 			sourceQuests = { 38514 },	-- You Are Not Worthy
@@ -374,9 +406,13 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 			sourceQuest = 38526,	-- Smith Under Fire
 			provider = { "n", 92264 },	-- Felsmith Nal'ryssa
 			coord = { 30.0, 53.4, SURAMAR },
-			cost = {
-				{ "i", 123918, 60 },	-- 60x Leystone Ore
-				{ "i", 123919, 60 },	-- 60x Felslate
+			groups = {
+				objective(1, {	-- 0/60 Leystone Ore
+					cost = {{ "i", 123918, 60 }},	-- 60x Leystone Ore
+				}),
+				objective(2, {	-- 0/60 Felslate
+					cost = {{ "i", 123919, 60 }},	-- 60x Felslate
+				}),
 			},
 		}),
 		q(38528, {	-- Leystone's Potential
@@ -850,8 +886,12 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 			q(70025, {	-- Artisan's Supply: Draconium Sickle
 				provider = { "n", 192164 },	-- Gringot Coldsteel
 				coord = { 25.8, 54.4, THE_WAKING_SHORES },
-				cost = { { "i", 191241, 1 } },	-- Draconium Sickle
 				_drop = { "g" },
+				groups = {
+					objective(1, {	-- 0/1 Draconium Sickle
+						cost = {{ "i", 191241, 1 }},	-- Draconium Sickle
+					}),
+				},
 			}),
 			q(70250, {	-- Hidden Profession Master Blacksmith
 				name = "Hidden Profession Master: Blacksmith",
@@ -862,9 +902,11 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				sourceQuests = { 69979 },	-- A Worthy Hunt
 				provider = { "n", 193110 },	-- Khadin
 				coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
-				cost = { { "i", 191784, 1 } },	-- 1x Dragon Shard of Knowledge
 				isRepeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dragon Shard of Knowledge
+						cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
+					}),
 					i(190456),	-- Artisan's Mettle
 				},
 			}),
@@ -960,7 +1002,11 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				provider = { "n", 210162 },	-- Magnolia Oaken
 				coord = { 36.8, 63.1, VALDRAKKEN },
 				timeline = { ADDED_10_2_0 },
-				cost = { { "i", 190484, 3 } },	-- 3x Draconium Sword
+				groups = {
+					objective(2, {	-- 0/3 Draconium Sword
+						cost = {{ "i", 190484, 3 }},	-- 3x Draconium Sword
+					}),
+				},
 			}),
 			q(77936, {	-- A Warm Harvest
 				provider = { "n", 210162 },	-- Magnolia Oaken

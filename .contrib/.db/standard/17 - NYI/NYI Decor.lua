@@ -304,7 +304,6 @@ root(ROOTS.NeverImplemented, n(DECOR, {
 			rawdecor(1149),	-- [DNT] [AUTOGEN] 11WE_WildElves_Decor_WallShelf01.m2
 			rawdecor(1151),	-- [DNT] [AUTOGEN] 12RU_Rutaani_Storage_SporeContainer01_Lightbloom.m2
 			rawdecor(1152),	-- [DNT] [AUTOGEN] 12RU_Rutaani_Storage_SporeContainer01.m2
-			rawdecor(1156),	-- [DNT] [AUTOGEN] 12BE_BloodElf_Graveyard_Gravestone05.m2
 			rawdecor(1158),	-- [DNT] [AUTOGEN] 11WE_WildElves_Furniture_Chair01_SitMedium.m2
 			rawdecor(1164),	-- [DNT] [AUTOGEN] 12PM_Primitive_Furniture_Table01.m2
 			rawdecor(1204),	-- Sunsmoke Censer DEPRICATED DONT USE \\ Sunsmoke Censer \\ [DNT] [AUTOGEN] 12BE_BloodElf_Decor_IncenseBurner01.m2

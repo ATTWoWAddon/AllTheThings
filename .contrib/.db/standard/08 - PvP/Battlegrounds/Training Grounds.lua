@@ -274,7 +274,11 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 		n(QUESTS, {
 			q(94788, {	-- First Daily Training Grounds Win
 				isDaily = true,
-				['timeline'] = { ADDED_12_0_0 },
+				timeline = { ADDED_12_0_0 },
+			}),
+			q(97947, {	-- First Daily Training Grounds Win (Arena)
+				isDaily = true,
+				timeline = { ADDED_12_1_0 },
 			}),
 		}),
 	}),

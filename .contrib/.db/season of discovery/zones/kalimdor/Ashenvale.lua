@@ -313,10 +313,10 @@ maproot(KALIMDOR, ASHENVALE, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Divined Scroll
-						provider = { "i", 5455 },	-- Divined Scroll
-						cost = {
-							{ "i", 5456, 1 },	-- Divining Scroll
-							{ "i", 12220, 5 },	-- Intact Elemental Bracer
+						providers = {
+							{ "i", 5455 },	-- Divined Scroll
+							{ "i", 5456 },	-- Divining Scroll
+							{ "i", 12220 },	-- Intact Elemental Bracer
 						},
 					}),
 					i(5456),	-- Divining Scroll
@@ -487,10 +487,8 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			q(824, {	-- Je'neu of the Earthen Ring
 				sourceQuest = 1918,	-- The Befouled Element
-				providers = {
-					{ "n", 12737 },	-- Mastok Wrilehiss
-					{ "i", 16408 },	-- Befouled Water Globe
-				},
+				qg = 12737,	-- Mastok Wrilehiss
+				qi = 16408,	-- Befouled Water Globe (PQI!)
 				coords = {
 					{ 73.6, 60.0, ASHENVALE },
 				},
@@ -534,9 +532,9 @@ maproot(KALIMDOR, ASHENVALE, {
 						providers = {
 							{ "i",  16976 },	-- Murgut's Totem
 							{ "o", 178227 },	-- Murgut's Totem Basket
+							{ "i", 16972 },	-- Karang's Banner
 						},
 						coord = { 56.5, 63.5, ASHENVALE },
-						cost = { { "i", 16972, 1 } },	-- Karang's Banner
 						cr = 12918,	-- Chief Murgut
 					}),
 					i(17005),	-- Boorguard Tunic
@@ -663,9 +661,9 @@ maproot(KALIMDOR, ASHENVALE, {
 						providers = {
 							{ "i", 5464 },	-- Iron Shaft
 							{ "o", 19022 },	-- Worn Chest
+							{ "i", 5475 },	-- Wooden Key
 						},
 						coord = { 54.4, 35.3, ASHENVALE },
-						cost = { { "i", 5475, 1 } },	-- Wooden Key
 						crs = {
 							3834,	-- Crazed Ancient
 							3919,	-- Withered Ancient
@@ -884,7 +882,7 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			q(24, {		-- Shadumbra's Head
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
-				provider = { "i", 16304 },	-- Shadumbra's Head
+				qs = 16304,	-- Shadumbra's Head (QS!)
 				coords = {
 					{ 59.8, 54.6, ASHENVALE },
 				},
@@ -894,7 +892,7 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			q(2, {		-- Sharptalon's Claw
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
-				provider = { "i", 16305 },	-- Sharptalon's Claw
+				qs = 16305,	-- Sharptalon's Claw (QS!)
 				coords = {
 					{ 75.8, 69.6, ASHENVALE },
 				},
@@ -996,7 +994,7 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			q(1918, {	-- The Befouled Element
 				sourceQuest = 25,	-- Stonetalon Standstill / Simmer Down Now [CATA]
-				provider = { "i", 16408 },	-- Befouled Water Globe
+				qs = 16408,	-- Befouled Water Globe (QS!)
 				coord = { 50.8, 71.6, ASHENVALE },
 				races = HORDE_ONLY,
 				cr = 12759,	-- Tideress
@@ -1051,30 +1049,30 @@ maproot(KALIMDOR, ASHENVALE, {
 				lvl = 23,
 				groups = {
 					objective(1, {	-- Shredder Operating Manual - Chapter 1
-						provider = { "i", 16642 },	-- Shredder Operating Manual - Chapter 1
-						cost = {
-							{ "i", 16645, 1 },	-- Shredder Operating Manual - Page 1
-							{ "i", 16646, 1 },	-- Shredder Operating Manual - Page 2
-							{ "i", 16647, 1 },	-- Shredder Operating Manual - Page 3
-							{ "i", 16648, 1 },	-- Shredder Operating Manual - Page 4
+						providers = {
+							{ "i", 16642 },	-- Shredder Operating Manual - Chapter 1
+							{ "i", 16645 },	-- Shredder Operating Manual - Page 1
+							{ "i", 16646 },	-- Shredder Operating Manual - Page 2
+							{ "i", 16647 },	-- Shredder Operating Manual - Page 3
+							{ "i", 16648 },	-- Shredder Operating Manual - Page 4
 						},
 					}),
 					objective(2, {	-- Shredder Operating Manual - Chapter 2
-						provider = { "i", 16643 },	-- Shredder Operating Manual - Chapter 2
-						cost = {
-							{ "i", 16649, 1 },	-- Shredder Operating Manual - Page 5
-							{ "i", 16650, 1 },	-- Shredder Operating Manual - Page 6
-							{ "i", 16651, 1 },	-- Shredder Operating Manual - Page 7
-							{ "i", 16652, 1 },	-- Shredder Operating Manual - Page 8
+						providers = {
+							{ "i", 16643 },	-- Shredder Operating Manual - Chapter 2
+							{ "i", 16649 },	-- Shredder Operating Manual - Page 5
+							{ "i", 16650 },	-- Shredder Operating Manual - Page 6
+							{ "i", 16651 },	-- Shredder Operating Manual - Page 7
+							{ "i", 16652 },	-- Shredder Operating Manual - Page 8
 						},
 					}),
 					objective(3, {	-- Shredder Operating Manual - Chapter 3
-						provider = { "i", 16644 },	-- Shredder Operating Manual - Chapter 3
-						cost = {
-							{ "i", 16653, 1 },	-- Shredder Operating Manual - Page 9
-							{ "i", 16654, 1 },	-- Shredder Operating Manual - Page 10
-							{ "i", 16655, 1 },	-- Shredder Operating Manual - Page 11
-							{ "i", 16656, 1 },	-- Shredder Operating Manual - Page 12
+						providers = {
+							{ "i", 16644 },	-- Shredder Operating Manual - Chapter 3
+							{ "i", 16653 },	-- Shredder Operating Manual - Page 9
+							{ "i", 16654 },	-- Shredder Operating Manual - Page 10
+							{ "i", 16655 },	-- Shredder Operating Manual - Page 11
+							{ "i", 16656 },	-- Shredder Operating Manual - Page 12
 						},
 					}),
 					i(16740),	-- Shredder Operating Gloves
@@ -1169,10 +1167,8 @@ maproot(KALIMDOR, ASHENVALE, {
 				lvl = 17,
 				groups = {
 					q(6546, {	-- Warsong Outrider Update
-						providers = {
-							{ "n", 12864 },	-- Warsong Outrider
-							{ "i", 16746 },	-- Warsong Report
-						},
+						qg = 12864,	-- Warsong Outrider
+						qi = 16746,	-- Warsong Report (PQI!)
 						coord = { 83.6, 51.4, ASHENVALE },
 						repeatable = true,
 						groups = {
@@ -1258,7 +1254,7 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			q(23, {		-- Ursangous's Paw
 				sourceQuest = 6383,	-- The Ashenvale Hunt (2/2)
-				provider = { "i", 16303 },	-- Ursangous's Paw
+				qs = 16303,	-- Ursangous's Paw (QS!)
 				coords = {
 					{ 41.6, 66.6, ASHENVALE },
 				},
@@ -1305,11 +1301,13 @@ maproot(KALIMDOR, ASHENVALE, {
 					q(6581, {	-- Warsong Saw Blades
 						qg = 12724,	-- Pixel
 						coord = { 73.0, 61.4, ASHENVALE },
-						cost = { { "i", 4369, 1 } },	-- Deadly Blunderbuss
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 22,
 						groups = {
+							objective(1, {	-- 0/1 Deadly Blunderbuss
+								cost = {{ "i", 4369, 1 }},	-- Deadly Blunderbuss
+							}),
 							objective(1, {	-- 0/1 Warsong Saw Blades
 								questID = 6571,	-- Warsong Supplies
 								provider = { "i", 16742 },	-- Warsong Saw Blades

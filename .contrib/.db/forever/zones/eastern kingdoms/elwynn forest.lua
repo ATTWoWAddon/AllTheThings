@@ -361,6 +361,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 					}),
 				}),
 				n(VENDORS, {
+					n(152, {	-- Brother Danil <General Supplies>
+						coord = { 47.4, 41.4, MAP.ELWYNN_FOREST },
+						races = ALLIANCE_ONLY,
+						sym = {{ "select", "itemID",
+							3111,	-- Crude Throwing Axe
+							2947,	-- Small Throwing Knife
+						}},
+					}),
 					n(190, {	-- Dermot Johns <Cloth & Leather Armor Merchant>
 						coord = { 47.6, 41.4, MAP.ELWYNN_FOREST },
 						races = ALLIANCE_ONLY,
@@ -670,10 +678,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				sourceQuest = 91736,	-- Applejack Still
 				qg = 955,	-- Sergeant De Vries <Morale Officer>
 				coord = { 24.0, 73.0, MAP.ELWYNN_FOREST },
-				cost = { { "i", 247824, 1 } },	-- Thunder Applejack
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 7,
+				groups = {
+					objective(1, {	-- 0/1 Thunder Applejack
+						cost = {{ "i", 247824, 1 }},	-- Thunder Applejack
+					}),
+				},
 			}),
 			q(91753, {	-- An Enchanting Lesson
 				qg = 11072,	-- Kitta Firewind <Artisan Enchanter>
@@ -685,7 +697,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				groups = {
 					objective(1, {	-- 0/3 Luminous Residue
 						provider = { "i", 247884 },	-- Luminous Residue
-						cost = {{ "i", 247883, 3 }},	-- Crude Wax Effigy
+						cost = {{ "i", 247883, 3 }},	-- 3x Crude Wax Effigy
 					}),
 				},
 			}),
@@ -726,12 +738,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 			q(91736, {	-- Applejack Still
 				provider = { "o", 562131 },	-- Applejack Still
 				coord = { 24.6, 58.0, MAP.ELWYNN_FOREST },
-				cost = { { "i", 4536, 4 } },	-- Shiny Red Apple
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				repeatable = true,
 				races = ALLIANCE_ONLY,
 				lvl = 7,
 				groups = {
+					objective(1, {	-- 0/4 Shiny Red Apple
+						cost = {{ "i", 4536, 4 }},	-- 4x Shiny Red Apple
+					}),
 					i(247824),	-- Thunder Applejack
 				},
 			}),
@@ -1153,8 +1167,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 						providers = {
 							{ "i",  6782 },	-- Marshal Haggard's Badge (QI!)
 							{ "o", 85563 },	-- Dead-tooth's Strongbox
+							{ "i", 6783 },	-- Dead-tooth's Key
 						},
-						cost = { { "i", 6783, 1 } },	-- Dead-tooth's Key
 						coord = { 89.2, 80.6, MAP.ELWYNN_FOREST },
 						cr = 6093,	-- Dead-Tooth Jack
 					}),
@@ -1312,10 +1326,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 			q(16, {	-- Give Gerard a Drink
 				qg = 255,	-- Gerard Tiller
 				coord = { 43.0, 85.6, MAP.ELWYNN_FOREST },
-				cost = { { "i", 159, 1 } },	-- Refreshing Spring Water
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				sym = {{ "select", "itemID", 4536 }},	-- Shiny Red Apple
+				groups = {
+					objective(1, {	-- 0/1 Refreshing Spring Water
+						cost = {{ "i", 159, 1 }},	-- Refreshing Spring Water
+					}),
+				},
 			}),
 			q(47, {	-- Gold Dust Exchange
 				qg = 241,	-- Remy "Two Times"
@@ -1948,12 +1966,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				},
 				races = ALLIANCE_ONLY,
 				groups = {
-					i(4777, {	-- Ironwood Maul
-						isLimited = true,
-					}),
-					i(4778, {	-- Heavy Spiked Mace
-						isLimited = true,
-					}),
 					i(4795, {	-- Bear Bracers
 						isLimited = true,
 					}),
@@ -1961,12 +1973,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 						isLimited = true,
 					}),
 					i(4794, {	-- Wolf Bracers
-						isLimited = true,
-					}),
-					i(4817, {	-- Blessed Claymore
-						isLimited = true,
-					}),
-					i(4818, {	-- Executioner's Sword
 						isLimited = true,
 					}),
 				},
@@ -1991,6 +1997,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				groups = {
 					i(1939),	-- Skin of Sweet Rum
 				},
+			}),
+			n(151, {	-- Brog Hamfist <General Supplies>
+				coord = { 43.8, 66.0, MAP.ELWYNN_FOREST },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
 			}),
 			n(54, {	-- Corina Steele <Weaponsmith>
 				coord = { 41.4, 65.8, MAP.ELWYNN_FOREST },
@@ -2030,6 +2046,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 					4498,	-- Brown Leather Satchel
 					2320,	-- Coarse Thread
 					6217,	-- Copper Rod
+					3111,	-- Crude Throwing Axe
 					3371,	-- Empty Vial
 					6256,	-- Fishing Pole
 					2516,	-- Light Shot
@@ -2044,6 +2061,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 					4470,	-- Simple Wood
 					7005,	-- Skinning Knife
 					4496,	-- Small Brown Pouch
+					2947,	-- Small Throwing Knife
 					2880,	-- Weak Flux
 					3131,	-- Weighted Throwing Axe
 				}},
@@ -2123,6 +2141,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 				races = ALLIANCE_ONLY,
 				sym = {{ "select", "itemID",
 					11303,	-- Fine Shortbow
+					2506,	-- Hornwood Recurve Bow
+					2507,	-- Laminated Recurve Bow
 				}},
 				groups = {
 					i(287063, {	-- Serrated Knife

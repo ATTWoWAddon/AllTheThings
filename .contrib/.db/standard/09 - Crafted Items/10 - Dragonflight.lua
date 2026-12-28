@@ -4,14 +4,18 @@
 root(ROOTS.Craftables, expansion(EXPANSION.DF, timelineSelf({ timeline = { ADDED_10_0_2_LAUNCH } }, {
 	i(190456),	-- Artisan's Mettle
 	-- Optional
-	i(198046),	-- Concentrated Primal Infusion
+	i(198046, {	-- Concentrated Primal Infusion
+		cost = { { "i", 190455, 10 } },	-- 10x Concentrated Primal Focus
+	}),
 	i(228368, {timeline = { ADDED_11_0_0 }}),	-- Relic of the Past VI
 	i(198048),	-- Titan Training Matrix I
 	i(198056),	-- Titan Training Matrix II
 	i(198058),	-- Titan Training Matrix III
 	i(198059),	-- Titan Training Matrix IV
 	i(190454, {timeline = {ADDED_10_0_2_LAUNCH, REMOVED_10_1_0}}),	-- Depleted Primal Chaos
-	i(197921),	-- Primal Infusion
+	i(197921, {	-- Primal Infusion
+		cost = { { "i", 200686, 10 } },	-- 10x Primal Focus
+	}),
 	-- VENDORS
 	i(201832),	-- Smudged Lens
 	-- Weekly Quest
@@ -32,7 +36,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.DF, timelineSelf({ timeline = { ADDED
 		timeline = { ADDED_10_2_6_SEASON_FOUR },
 	}),
 	-- Crafting
-	i(191529),	-- Illustrious Insight
+	i(191529, {	-- Illustrious Insight
+		cost = { { "i", 191526, 5 } },	-- 5x Lesser Illustrious Insight
+	}),
 	i(191526),	-- Lesser Illustrious Insight
 	i(204462, {timeline = {ADDED_10_1_0}}),	-- Dracothyst Shard
 	n(DECOR, {
@@ -2259,10 +2265,54 @@ root(ROOTS.Craftables, expansion(EXPANSION.DF, timelineSelf({ timeline = { ADDED
 			i(194872),	-- Darkmoon Deck Box: Inferno
 			i(198477),	-- Darkmoon Deck Box: Rime
 			i(198481),	-- Darkmoon Deck Box: Watcher
-			i(198088),	-- Darkmoon Deck: Dance
-			i(198086),	-- Darkmoon Deck: Inferno
-			i(198087),	-- Darkmoon Deck: Rime
-			i(198089),	-- Darkmoon Deck: Watcher
+			i(198088, {	-- Darkmoon Deck: Dance
+				cost = {
+					{ "i", 194801, 1 },	-- 1x Ace of Air
+					{ "i", 194802, 1 },	-- 1x Two of Air
+					{ "i", 194803, 1 },	-- 1x Three of Air
+					{ "i", 194804, 1 },	-- 1x Four of Air
+					{ "i", 194805, 1 },	-- 1x Five of Air
+					{ "i", 194806, 1 },	-- 1x Six of Air
+					{ "i", 194807, 1 },	-- 1x Seven of Air
+					{ "i", 194808, 1 },	-- 1x Eight of Air
+				},
+			}),
+			i(198086, {	-- Darkmoon Deck: Inferno
+				cost = {
+					{ "i", 194785, 1 },	-- 1x Ace of Fire
+					{ "i", 194786, 1 },	-- 1x Two of Fire
+					{ "i", 194787, 1 },	-- 1x Three of Fire
+					{ "i", 194788, 1 },	-- 1x Four of Fire
+					{ "i", 194789, 1 },	-- 1x Five of Fire
+					{ "i", 194790, 1 },	-- 1x Six of Fire
+					{ "i", 194792, 1 },	-- 1x Eight of Fire
+					{ "i", 194799, 1 },	-- 1x Seven of Fire
+				},
+			}),
+			i(198087, {	-- Darkmoon Deck: Rime
+				cost = {
+					{ "i", 194791, 1 },	-- 1x Seven of Frost
+					{ "i", 194793, 1 },	-- 1x Ace of Frost
+					{ "i", 194794, 1 },	-- 1x Two of Frost
+					{ "i", 194795, 1 },	-- 1x Three of Frost
+					{ "i", 194796, 1 },	-- 1x Four of Frost
+					{ "i", 194797, 1 },	-- 1x Five of Frost
+					{ "i", 194798, 1 },	-- 1x Six of Frost
+					{ "i", 194800, 1 },	-- 1x Eight of Frost
+				},
+			}),
+			i(198089, {	-- Darkmoon Deck: Watcher
+				cost = {
+					{ "i", 194809, 1 },	-- 1x Ace of Earth
+					{ "i", 194810, 1 },	-- 1x Two of Earth
+					{ "i", 194811, 1 },	-- 1x Three of Earth
+					{ "i", 194812, 1 },	-- 1x Four of Earth
+					{ "i", 194813, 1 },	-- 1x Five of Earth
+					{ "i", 194814, 1 },	-- 1x Six of Earth
+					{ "i", 194815, 1 },	-- 1x Seven of Earth
+					{ "i", 194816, 1 },	-- 1x Eight of Earth
+				},
+			}),
 			i(194827),	-- Bundle O' Cards: Dragon Isles
 			i(194785),	-- Ace of Fire
 			i(194786),	-- Two of Fire

@@ -152,14 +152,18 @@ instanceroot(230, {	-- Dire Maul
 		n(QUESTS, {
 			q(1193, {	-- A Broken Trap
 				description = "Use the items on the Broken Trap to trap Guard Slip'kik. It takes a few seconds to finish fixing the trap.\n\nYou must activate this trap in order to do the Tribute Run.",
-				cost = {
-					{ "i", 15994, 1 },	-- Thorium Widget
-					{ "i", 3829, 1 },	-- Frost Oil
-				},
 				provider = { "o", 179485 },	-- Broken Trap
 				maps = GORDOK_COMMONS_MAPS,
 				repeatable = true,
 				lvl = 56,
+				groups = {
+					objective(1, {	-- 0/1 Thorium Widget
+						cost = {{ "i", 15994, 1 }},	-- Thorium Widget
+					}),
+					objective(2, {	-- 0/1 Frost Oil
+						cost = {{ "i", 3829, 1 }},	-- Frost Oil
+					}),
+				},
 			}),
 			q(27118, {	-- A Broken Trap
 				description = "You must trap Guard Slip'kik in order to qualify for the full Tribute loot table.",
@@ -224,10 +228,8 @@ instanceroot(230, {	-- Dire Maul
 			}),
 			q(7631, {	-- Dreadsteed of Xoroth
 				sourceQuest = 7629,	-- Imp Delivery
-				providers = {
-					{ "n", 14436 },	-- Mor'zul Bloodbringer
-					{ "i", 18818 },	-- Mor'zul's Instructions
-				},
+				qg = 14436,	-- Mor'zul Bloodbringer
+				qi = 18818,	-- Mor'zul's Instructions (PQI!)
 				coord = { 12.6, 31.6, MAP.BURNING_STEPPES },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { WARLOCK },
@@ -259,7 +261,6 @@ instanceroot(230, {	-- Dire Maul
 					}),
 				},
 			},
-			--[[ Commented Out until Confirmed
 			q(7649, {	-- Enchanted Thorium Platemail: Volume I
 				qg = 14368,	-- Lorekeeper Lydros <House of Shen'dralar>
 				qs = 18769,	-- Enchanted Thorium Platemail (Volume I) (QS!)
@@ -309,7 +310,6 @@ instanceroot(230, {	-- Dire Maul
 					i(12725),	-- Plans: Enchanted Thorium Helm (RECIPE!)
 				},
 			}),
-			--]]
 			q(7494, {	-- Feathermoon Stronghold
 				qgs = {
 					2198,	-- Crier Goodman
@@ -329,19 +329,27 @@ instanceroot(230, {	-- Dire Maul
 			q(5525, {	-- Free Knot!
 				description = "Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",
 				qg = 14338,	-- Knot Thimblejack
-				cost = { { "i", 18250, 1 } },	-- Gordok Shackle Key
 				maps = GORDOK_COMMONS_MAPS,
 				lvl = 54,
+				groups = {
+					objective(1, {	-- 0/1 Gordok Shackle Key
+						cost = {{ "i", 18250, 1 }},	-- Gordok Shackle Key
+					}),
+				},
 			}),
 			q(7429, {	-- Free Knot! (Repeatable)
 				description = "Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",
 				sourceQuest = 5525,	-- Free Knot!
 				qg = 14338,	-- Knot Thimblejack
-				cost = { { "i", 18250, 1 } },	-- Gordok Shackle Key
 				maxReputation = { FACTION_STEAMWHEEDLE_CARTEL, EXALTED },
 				maps = GORDOK_COMMONS_MAPS,
 				repeatable = true,
 				lvl = 54,
+				groups = {
+					objective(1, {	-- 0/1 Gordok Shackle Key
+						cost = {{ "i", 18250, 1 }},	-- Gordok Shackle Key
+					}),
+				},
 			}),
 			q(7505, {	-- Frost Shock and You
 				qg = 14381,	-- Lorekeeper Javon
@@ -426,15 +434,21 @@ instanceroot(230, {	-- Dire Maul
 			q(98685, {	-- Libram of Binding
 				qg = 14368,	-- Lorekeeper Lydros
 				maps = CAPITAL_GARDENS_MAPS,
-				cost = {
-					{ "i", 282712, 1 },	-- Libram of Binding
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-					{ "i", 14344, 2 },	-- Large Brilliant Shard
-					{ "i", 12363, 1 },	-- Arcane Crystal
-				},
 				lvl = 54,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
+					objective(1, {	-- 0/1 Libram of Binding
+						cost = {{ "i", 282712, 1 }},	-- Libram of Binding
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+					objective(3, {	-- 0/2 Large Brilliant Shard
+						cost = {{ "i", 14344, 2 }},	-- 2x Large Brilliant Shard
+					}),
+					objective(4, {	-- 0/1 Arcane Crystal
+						cost = {{ "i", 12363, 1 }},	-- Arcane Crystal
+					}),
 					i(282707),	-- Arcanum of Binding
 				},
 			}),
@@ -446,15 +460,21 @@ instanceroot(230, {	-- Dire Maul
 				qg = 14368,	-- Lorekeeper Lydros
 				maxReputation = { FACTION_SHENDRALAR, EXALTED },
 				maps = CAPITAL_GARDENS_MAPS,
-				cost = {
-					{ "i", 18333, 1 },	-- Libram of Focus
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-					{ "i", 14344, 4 },	-- Large Brilliant Shard
-					{ "i", 12753, 2 },	-- Skin of Shadow
-				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Libram of Focus
+						cost = {{ "i", 18333, 1 }},	-- Libram of Focus
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+					objective(3, {	-- 0/4 Large Brilliant Shard
+						cost = {{ "i", 14344, 4 }},	-- 4x Large Brilliant Shard
+					}),
+					objective(4, {	-- 0/2 Skin of Shadow
+						cost = {{ "i", 12753, 2 }},	-- 2x Skin of Shadow
+					}),
 					i(18330),	-- Arcanum of Focus
 				},
 			}),
@@ -466,15 +486,21 @@ instanceroot(230, {	-- Dire Maul
 				qg = 14368,	-- Lorekeeper Lydros
 				maxReputation = { FACTION_SHENDRALAR, EXALTED },
 				maps = CAPITAL_GARDENS_MAPS,
-				cost = {
-					{ "i", 18334, 1 },	-- Libram of Protection
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-					{ "i", 14344, 2 },	-- Large Brilliant Shard
-					{ "i", 12735, 1 },	-- Frayed Abomination Stitching
-				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Libram of Protection
+						cost = {{ "i", 18334, 1 }},	-- Libram of Protection
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+					objective(3, {	-- 0/2 Large Brilliant Shard
+						cost = {{ "i", 14344, 2 }},	-- 2x Large Brilliant Shard
+					}),
+					objective(4, {	-- 0/1 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 1 }},	-- Frayed Abomination Stitching
+					}),
 					i(18331),	-- Arcanum of Protection
 				},
 			}),
@@ -486,15 +512,21 @@ instanceroot(230, {	-- Dire Maul
 				qg = 14368,	-- Lorekeeper Lydros
 				maxReputation = { FACTION_SHENDRALAR, EXALTED },
 				maps = CAPITAL_GARDENS_MAPS,
-				cost = {
-					{ "i", 18332, 1 },	-- Libram of Rapidity
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-					{ "i", 14344, 2 },	-- Large Brilliant Shard
-					{ "i", 12938, 2 },	-- Blood of Heroes
-				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Libram of Rapidity
+						cost = {{ "i", 18332, 1 }},	-- Libram of Rapidity
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+					objective(3, {	-- 0/2 Large Brilliant Shard
+						cost = {{ "i", 14344, 2 }},	-- 2x Large Brilliant Shard
+					}),
+					objective(4, {	-- 0/2 Blood of Heroes
+						cost = {{ "i", 12938, 2 }},	-- 2x Blood of Heroes
+					}),
 					i(18329),	-- Arcanum of Rapidity
 				},
 			}),
@@ -521,10 +553,10 @@ instanceroot(230, {	-- Dire Maul
 				lvl = 56,
 				groups = {
 					objective(1, {	-- 0/1 Sealed Reliquary of Purity
-						provider = { "i", 18540 },	-- Sealed Reliquary of Purity
-						cost = {
-							{ "i", 18539, 1 },	-- Reliquary of Purity
-							{ "i", 18501, 1 },	-- Felvine Shard
+						providers = {
+							{ "i", 18540 },	-- Sealed Reliquary of Purity
+							{ "i", 18539 },	-- Reliquary of Purity
+							{ "i", 18501 },	-- Felvine Shard
 						},
 					}),
 					i(18535),	-- Milli's Shield
@@ -560,14 +592,20 @@ instanceroot(230, {	-- Dire Maul
 			q(5518, {	-- The Gordok Ogre Suit
 				qg = 14338,	-- Knot Thimblejack
 				maps = GORDOK_COMMONS_MAPS,
-				cost = {
-					{ "i", 14048, 4 },	-- Bolt of Runecloth
-					{ "i", 8170, 8 },	-- Rugged Leather
-					{ "i", 14341, 2 },	-- Rune Thread
-					{ "i", 18240, 1 },	-- Ogre Tannin
-				},
 				lvl = 56,
 				groups = {
+					objective(1, {	-- 0/4 Bolt of Runecloth
+						cost = {{ "i", 14048, 4 }},	-- 4x Bolt of Runecloth
+					}),
+					objective(2, {	-- 0/8 Rugged Leather
+						cost = {{ "i", 8170, 8 }},	-- 8x Rugged Leather
+					}),
+					objective(3, {	-- 0/2 Rune Thread
+						cost = {{ "i", 14341, 2 }},	-- 2x Rune Thread
+					}),
+					objective(4, {	-- 0/1 Ogre Tannin
+						cost = {{ "i", 18240, 1 }},	-- Ogre Tannin
+					}),
 					--[[
 					r(22813, {	-- Gordok Ogre Suit
 						requireSkill = TAILORING,
@@ -586,15 +624,21 @@ instanceroot(230, {	-- Dire Maul
 				qg = 14338,	-- Knot Thimblejack
 				maxReputation = { FACTION_STEAMWHEEDLE_CARTEL, EXALTED },
 				maps = GORDOK_COMMONS_MAPS,
-				cost = {
-					{ "i", 14048, 4 },	-- Bolt of Runecloth
-					{ "i", 8170, 8 },	-- Rugged Leather
-					{ "i", 14341, 2 },	-- Rune Thread
-					{ "i", 18240, 1 },	-- Ogre Tannin
-				},
 				repeatable = true,
 				lvl = 56,
 				groups = {
+					objective(1, {	-- 0/4 Bolt of Runecloth
+						cost = {{ "i", 14048, 4 }},	-- 4x Bolt of Runecloth
+					}),
+					objective(2, {	-- 0/8 Rugged Leather
+						cost = {{ "i", 8170, 8 }},	-- 8x Rugged Leather
+					}),
+					objective(3, {	-- 0/2 Rune Thread
+						cost = {{ "i", 14341, 2 }},	-- 2x Rune Thread
+					}),
+					objective(4, {	-- 0/1 Ogre Tannin
+						cost = {{ "i", 18240, 1 }},	-- Ogre Tannin
+					}),
 					i(18258),	-- Gordok Ogre Suit
 				},
 			}),
@@ -643,10 +687,8 @@ instanceroot(230, {	-- Dire Maul
 			}),
 			q(7877, {	-- The Treasure of the Shen'dralar
 				sourceQuest = 7461,	-- The Madness Within
-				providers = {
-					{ "n",  14358 },	-- Shen'dralar Ancient
-					{ "o", 179517 },	-- Treasure of the Shen'dralar
-				},
+				qg = 14358,	-- Shen'dralar Ancient
+				provider = { "o", 179517 },	-- Treasure of the Shen'dralar
 				maps = CAPITAL_GARDENS_MAPS,
 				lvl = 57,
 				groups = {
@@ -696,6 +738,7 @@ instanceroot(230, {	-- Dire Maul
 						11443,	-- Gordok Ogre-Mage
 						11450,	-- Gordok Reaver
 						11448,	-- Gordok Warlock
+						11501,	-- King Gordok
 					},
 				}),
 				i(251452, {	-- Plans: Martyr's Legplates (RECIPE!)
@@ -1058,6 +1101,7 @@ instanceroot(230, {	-- Dire Maul
 						i(18475),	-- Oddly Magical Belt
 						i(18530),	-- Ogre Forged Hauberk
 						i(18482),	-- Ogre Toothpick Shooter
+						i(5263),	-- Pocket Lint
 						i(18495),	-- Redoubt Cloak
 						i(18534),	-- Rod of the Ogre Magi
 						i(18480),	-- Scarab Plate Helm
@@ -1111,6 +1155,8 @@ instanceroot(230, {	-- Dire Maul
 							11470,	-- Eldreth Sorcerer
 							11473,	-- Eldreth Spectre
 							11472,	-- Eldreth Spirit
+							11474,	-- Eldreth Wraith
+							14690,	-- Revanchion
 						},
 					}),
 					i(18337, {	-- Orphic Bracers

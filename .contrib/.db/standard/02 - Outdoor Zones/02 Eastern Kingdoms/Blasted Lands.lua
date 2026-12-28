@@ -140,13 +140,17 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7505,	-- Bloodmage Drazial
 				coord = { 50.6, 14.2, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 8392, 3 },	-- Blasted Boar Lung
-					{ "i", 8393, 2 },	-- Scorpok Pincer
-					{ "i", 8394, 1 },	-- Basilisk Brain
-				},
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/3 Blasted Boar Lung
+						cost = {{ "i", 8392, 3 }},	-- 3x Blasted Boar Lung
+					}),
+					objective(2, {	-- 0/2 Scorpok Pincer
+						cost = {{ "i", 8393, 2 }},	-- 2x Scorpok Pincer
+					}),
+					objective(3, {	-- 0/1 Basilisk Brain
+						cost = {{ "i", 8394, 1 }},	-- Basilisk Brain
+					}),
 					i(8411),	-- Lung Juice Cocktail
 				},
 			}),
@@ -297,9 +301,11 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Demoniac Vessel
 						provider = { "i", 57184 },	-- Demoniac Vessel
+					}),
+					i(57184, {	-- Demoniac Vessel (QI!)
 						cost = {
-							{ "i", 57180, 1 },	-- Tainted Hide Pouch
-							{ "i", 57183, 1 },	-- Demoniac Commixture
+							{ "i", 57180, 1 },	-- 1x Tainted Hide Pouch
+							{ "i", 57183, 1 },	-- 1x Demoniac Commixture
 						},
 					}),
 				},
@@ -313,9 +319,11 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Demoniac Vessel
 						provider = { "i", 57184 },	-- Demoniac Vessel
+					}),
+					i(57184, {	-- Demoniac Vessel (QI!)
 						cost = {
-							{ "i", 57180, 1 },	-- Tainted Hide Pouch
-							{ "i", 57183, 1 },	-- Demoniac Commixture
+							{ "i", 57180, 1 },	-- 1x Tainted Hide Pouch
+							{ "i", 57183, 1 },	-- 1x Demoniac Commixture
 						},
 					}),
 				},
@@ -341,9 +349,11 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7363,	-- Kum'isha the Collector
 				coord = { 51.8, 35.6, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 10593, 1 } },	-- Imperfect Draenethyst Fragment
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/1 Imperfect Draenethyst Fragment
+						cost = {{ "i", 10593, 1 }},	-- Imperfect Draenethyst Fragment
+					}),
 					i(12122),	-- Kum'isha's Junk
 				},
 			}),
@@ -433,13 +443,15 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7506,	-- Bloodmage Lynnore
 				coord = { 50.6, 14.3, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 8394, 10 },	-- Basilisk Brain
-					{ "i", 8396, 2 },	-- Vulture Gizzard
-				},
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/10 Basilisk Brain
+						cost = {{ "i", 8394, 10 }},	-- 10x Basilisk Brain
+					}),
+					objective(2, {	-- 0/2 Vulture Gizzard
+						cost = {{ "i", 8396, 2 }},	-- 2x Vulture Gizzard
+					}),
 					i(8423),	-- Cerebral Cortex Compound
 				},
 			}),
@@ -482,18 +494,18 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7363,	-- Kum'isha the Collector
 				coord = { 51.8, 35.6, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 8244, 1 } },	-- Flawless Draenethyst Sphere
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/1 Flawless Draenethyst Sphere
+						cost = {{ "i", 8244, 1 }},	-- Flawless Draenethyst Sphere
+					}),
 					i(10752),	-- Emerald Encrusted Chest
 				},
 			}),
 			q(25772, {	-- Kum'isha's Endeavors
-				providers = {
-					{ "i", 8244 },	-- Flawless Draenethyst Sphere
-					{ "n", 7363 },	-- Kum'isha the Collector
-				},
+				provider = { "n", 7363 },	-- Kum'isha the Collector
+				qs = 8244,	-- Flawless Draenethyst Sphere (QS!)
 				coord = { 48.8, 31.8, BLASTED_LANDS },
 				timeline = { ADDED_4_0_3 },
 				repeatable = true,
@@ -646,18 +658,18 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7363,	-- Kum'isha the Collector
 				coord = { 51.8, 35.6, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 10593, 1 } },	-- Imperfect Draenethyst Fragment
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/1 Imperfect Draenethyst Fragment
+						cost = {{ "i", 10593, 1 }},	-- Imperfect Draenethyst Fragment
+					}),
 					i(12122),	-- Kum'isha's Junk
 				},
 			}),
 			q(25771, {	-- One Draenei's Junk...
-				providers = {
-					{ "i", 10593 },	-- Imperfect Draenethyst Sphere
-					{ "n", 7363 },	-- Kum'isha the Collector
-				},
+				provider = { "n", 7363 },	-- Kum'isha the Collector
+				qs = 10593,	-- Imperfect Draenethyst Sphere (QS!)
 				coord = { 48.8, 31.8, BLASTED_LANDS },
 				timeline = { ADDED_4_0_3 },
 				repeatable = true,
@@ -748,14 +760,18 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7505,	-- Bloodmage Drazial
 				coord = { 50.6, 14.2, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 8391, 3 },	-- Snickerfang Jowl
-					{ "i", 8392, 2 },	-- Blasted Boar Lung
-					{ "i", 8393, 1 },	-- Scorpok Pincer
-				},
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/3 Snickerfang Jowl
+						cost = {{ "i", 8391, 3 }},	-- 3x Snickerfang Jowl
+					}),
+					objective(2, {	-- 0/2 Blasted Boar Lung
+						cost = {{ "i", 8392, 2 }},	-- 2x Blasted Boar Lung
+					}),
+					objective(3, {	-- 0/1 Scorpok Pincer
+						cost = {{ "i", 8393, 1 }},	-- Scorpok Pincer
+					}),
 					i(8410),	-- R.O.I.D.S.
 				},
 			}),
@@ -789,14 +805,18 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7505,	-- Bloodmage Drazial
 				coord = { 50.6, 14.2, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 8393, 3 },	-- Scorpok Pincer
-					{ "i", 8396, 2 },	-- Vulture Gizzard
-					{ "i", 8392, 1 },	-- Blasted Boar Lung
-				},
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/3 Scorpok Pincer
+						cost = {{ "i", 8393, 3 }},	-- 3x Scorpok Pincer
+					}),
+					objective(2, {	-- 0/2 Vulture Gizzard
+						cost = {{ "i", 8396, 2 }},	-- 2x Vulture Gizzard
+					}),
+					objective(3, {	-- 0/1 Blasted Boar Lung
+						cost = {{ "i", 8392, 1 }},	-- Blasted Boar Lung
+					}),
 					i(8412),	-- Ground Scorpok Assay
 				},
 			}),
@@ -804,13 +824,17 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7505,	-- Bloodmage Drazial
 				coord = { 50.6, 14.2, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 8391, 3 },	-- Snickerfang Jowl
-					{ "i", 8392, 2 },	-- Blasted Boar Lung
-					{ "i", 8393, 1 },	-- Scorpok Pincer
-				},
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/3 Snickerfang Jowl
+						cost = {{ "i", 8391, 3 }},	-- 3x Snickerfang Jowl
+					}),
+					objective(2, {	-- 0/2 Blasted Boar Lung
+						cost = {{ "i", 8392, 2 }},	-- 2x Blasted Boar Lung
+					}),
+					objective(3, {	-- 0/1 Scorpok Pincer
+						cost = {{ "i", 8393, 1 }},	-- Scorpok Pincer
+					}),
 					i(8410),	-- R.O.I.D.S.
 				},
 			}),
@@ -833,14 +857,18 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7505,	-- Bloodmage Drazial
 				coord = { 50.6, 14.2, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 8392, 3 },	-- Blasted Boar Lung
-					{ "i", 8393, 2 },	-- Scorpok Pincer
-					{ "i", 8394, 1 },	-- Basilisk Brain
-				},
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/3 Blasted Boar Lung
+						cost = {{ "i", 8392, 3 }},	-- 3x Blasted Boar Lung
+					}),
+					objective(2, {	-- 0/2 Scorpok Pincer
+						cost = {{ "i", 8393, 2 }},	-- 2x Scorpok Pincer
+					}),
+					objective(3, {	-- 0/1 Basilisk Brain
+						cost = {{ "i", 8394, 1 }},	-- Basilisk Brain
+					}),
 					i(8411),	-- Lung Juice Cocktail
 				},
 			}),
@@ -848,13 +876,15 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7506,	-- Bloodmage Lynnore
 				coord = { 50.6, 14.3, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 8396, 10 },	-- Vulture Gizzard
-					{ "i", 8391, 2 },	-- Snickerfang Jowl
-				},
 				repeatable = true,
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/10 Vulture Gizzard
+						cost = {{ "i", 8396, 10 }},	-- 10x Vulture Gizzard
+					}),
+					objective(2, {	-- 0/2 Snickerfang Jowl
+						cost = {{ "i", 8391, 2 }},	-- 2x Snickerfang Jowl
+					}),
 					i(8424),	-- Gizzard Gum
 				},
 			}),
@@ -873,8 +903,8 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 						providers = {
 							{ "i",  18605 },	-- Imprisoned Doomguard
 							{ "o", 179644 },	-- Imprisoned Doomguard
+							{ "i", 18601 },	-- Glowing Crystal Prison
 						},
-						cost = { { "i", 18601, 1 } },	-- Glowing Crystal Prison
 						cr = 12396,	-- Doomguard Commander
 					}),
 					-- #if BEFORE 4.0.3
@@ -1040,12 +1070,14 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7506,	-- Bloodmage Lynnore
 				coord = { 50.6, 14.3, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 8394, 10 },	-- Basilisk Brain
-					{ "i", 8396, 2 },	-- Vulture Gizzard
-				},
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/10 Basilisk Brain
+						cost = {{ "i", 8394, 10 }},	-- 10x Basilisk Brain
+					}),
+					objective(2, {	-- 0/2 Vulture Gizzard
+						cost = {{ "i", 8396, 2 }},	-- 2x Vulture Gizzard
+					}),
 					i(8423),	-- Cerebral Cortex Compound
 				},
 			}),
@@ -1083,13 +1115,17 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7505,	-- Bloodmage Drazial
 				coord = { 50.6, 14.2, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 8393, 3 },	-- Scorpok Pincer
-					{ "i", 8396, 2 },	-- Vulture Gizzard
-					{ "i", 8392, 1 },	-- Blasted Boar Lung
-				},
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/3 Scorpok Pincer
+						cost = {{ "i", 8393, 3 }},	-- 3x Scorpok Pincer
+					}),
+					objective(2, {	-- 0/2 Vulture Gizzard
+						cost = {{ "i", 8396, 2 }},	-- 2x Vulture Gizzard
+					}),
+					objective(3, {	-- 0/1 Blasted Boar Lung
+						cost = {{ "i", 8392, 1 }},	-- Blasted Boar Lung
+					}),
 					i(8412),	-- Ground Scorpok Assay
 				},
 			}),
@@ -1222,6 +1258,15 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				groups = {
 					objective(1, {	-- 0/15 Satyr Blood
 						provider = { "i", 18603 },	-- Satyr Blood
+						crs = {
+							11451,	-- Wildspawn Satyr
+							11452,	-- Wildspawn Rogue
+							11453,	-- Wildspawn Trickster
+							11454,	-- Wildspawn Betrayer
+							11455,	-- Wildspawn Felsworn
+							11456,	-- Wildspawn Shadowstalker
+							11457,	-- Wildspawn Hellcaller
+						},
 					}),
 				},
 			}),
@@ -1299,9 +1344,11 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7363,	-- Kum'isha the Collector
 				coord = { 51.8, 35.6, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 8244, 1 } },	-- Flawless Draenethyst Sphere
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/1 Flawless Draenethyst Sphere
+						cost = {{ "i", 8244, 1 }},	-- Flawless Draenethyst Sphere
+					}),
 					i(10752),	-- Emerald Encrusted Chest
 				},
 			}),
@@ -1309,12 +1356,14 @@ maproot(EASTERN_KINGDOMS, BLASTED_LANDS, {
 				qg = 7506,	-- Bloodmage Lynnore
 				coord = { 50.6, 14.3, BLASTED_LANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 8396, 10 },	-- Vulture Gizzard
-					{ "i", 8391, 2 },	-- Snickerfang Jowl
-				},
 				lvl = 45,
 				groups = {
+					objective(1, {	-- 0/10 Vulture Gizzard
+						cost = {{ "i", 8396, 10 }},	-- 10x Vulture Gizzard
+					}),
+					objective(2, {	-- 0/2 Snickerfang Jowl
+						cost = {{ "i", 8391, 2 }},	-- 2x Snickerfang Jowl
+					}),
 					i(8424),	-- Gizzard Gum
 				},
 			}),

@@ -6,7 +6,6 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 		filter(CONSUMABLES, {
 			i(250951),	-- Caustic Smog Potion
 			i(247240),	-- Discolored Healing Potion
-			i(250952),	-- Disorienting Smog Potion
 			i(250953),	-- Dragonfire Potion
 			i(250328),	-- Elixir of Cunning
 			i(250350),	-- Elixir of Ferocity
@@ -393,8 +392,12 @@ root(ROOTS.Craftables, sharedData({ timeline = { TIMELINE.ADDED_1_60_1 }}, {
 	prof(ENGINEERING, {
 		filter(AMMO, {
 			-- Unknown
-			i(274387),	-- Swiftfeather Arrow
-			i(274388),	-- Swiftstrike Shot
+			i(274387, {	-- Swiftfeather Arrow
+				collectible = false,	-- Its appearance can't be learned in Forever
+			}),
+			i(274388, {	-- Swiftstrike Shot
+				collectible = false,	-- Its appearance can't be learned in Forever
+			}),
 		}),
 		n(ARMOR, {
 			i(280311),	-- Bent Goggles

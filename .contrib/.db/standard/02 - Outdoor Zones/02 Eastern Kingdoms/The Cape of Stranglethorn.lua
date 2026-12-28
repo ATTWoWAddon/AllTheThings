@@ -114,6 +114,12 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Bill Buckler
+								provider = { "n", 65656 },	-- Bill Buckler <Master Pet Tamer>
+								coord = { 51.4, 73.2, THE_CAPE_OF_STRANGLETHORN },
+							}),
+						},
 					}),
 				},
 			}),
@@ -244,10 +250,8 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				},
 			}),
 			q(26617, {	-- An Old Sea Dog
-				providers = {
-					{ "i", 59143 },	-- Weather-Beaten Coin
-					{ "i", 59142 },	-- Weather-Beaten Coin
-				},
+				qs = 59143,	-- Weather-Beaten Coin (QS!)
+				qi = 59142,	-- Weather-Beaten Coin (PQI!)
 				coord = { 41.2, 61.3, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				cr = 43454,	-- "Good-Boy" Bruce
@@ -279,9 +283,11 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				sourceQuest = 7810,	-- Arena Master
 				qg = 14508,	-- Short John Mithril
 				coord = { 45.0, 25.4, THE_CAPE_OF_STRANGLETHORN },
-				cost = { { "i", 18706, 12 } },	-- Arena Master (trinket)
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/12 Arena Master (trinket)
+						cost = {{ "i", 18706, 12 }},	-- 12x Arena Master (trinket)
+					}),
 					ach(396, {	-- Arena Grandmaster
 						provider = { "i", 19024 },	-- Arena Grand Master
 					}),
@@ -635,10 +641,8 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			}),
 			q(26810, {	-- Eliminate the Outcast (A)
 				sourceQuest = 26809,	-- Backdoor Dealings
-				providers = {
-					{ "i", 60374 },	-- Maywiki's Fetish
-					{ "n", 44084 },	-- Maywiki
-				},
+				provider = { "n", 44084 },	-- Maywiki
+				qi = 60374,	-- Maywiki's Fetish (PQI!)
 				coord = { 55.7, 42.2, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -651,10 +655,8 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			}),
 			q(26551, {	-- Eliminate the Outcast (H)
 				sourceQuest = 26550,	-- Backdoor Dealings
-				providers = {
-					{ "i", 58964 },	-- Chabal's Fetish
-					{ "n", 43098 },	-- Chabal
-				},
+				provider = { "n", 43098 },	-- Chabal
+				qi = 58964,	-- Chabal's Fetish (PQI!)
 				coord = { 34.5, 27.9, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -698,12 +700,14 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 						-- #if AFTER CATA
 						coord = { 49.7, 81.2, STRANGLETHORN_VALE },
 						-- #endif
-						cost = {
-							{ "i", 4457, 10 },	-- Barbecued Buzzard Wing
-							{ "i", 4595, 5 },	-- Junglevine Wine
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/10 Barbecued Buzzard Wing
+								cost = {{ "i", 4457, 10 }},	-- 10x Barbecued Buzzard Wing
+							}),
+							objective(2, {	-- 0/5 Junglevine Wine
+								cost = {{ "i", 4595, 5 }},	-- 5x Junglevine Wine
+							}),
 							objective(1, {	-- 0/1 Smotts' Cutlass
 								questID = 8554,	-- Facing Negolash
 								provider = { "i", 3935 },	-- Smotts' Cutlass
@@ -719,18 +723,24 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				coord = { 26.95, 77.21, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				maps = { ARATHI_HIGHLANDS },
-				cost = { { "i", 4278, 4 } },	-- Lesser Bloodstone Ore
 				races = ALLIANCE_ONLY,
 				lvl = 32,
+				groups = {
+					objective(1, {	-- 0/4 Lesser Bloodstone Ore
+						cost = {{ "i", 4278, 4 }},	-- 4x Lesser Bloodstone Ore
+					}),
+				},
 			}),
 			q(38399, {	-- Fencing the Rose
 				qg = 2542,	-- Catelyn the Blade
 				coord = { 41.3, 74.1, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_6_2_0 },
-				cost = { { "i", 90561, 1 } },	-- Eternium Rose
 				requireSkill = ENGINEERING,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Eternium Rose
+						cost = {{ "i", 90561, 1 }},	-- Eternium Rose
+					}),
 					i(122677, {	-- Bag of Gold
 						description = "Contains 200g.",
 					}),
@@ -878,10 +888,8 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			},
 			q(26814, {	-- High Priest Venoxis (A)
 				sourceQuest = 26813,	-- Plunging Into Zul'Gurub
-				providers = {
-					{ "i", 60374 },	-- Maywiki's Fetish
-					{ "n", 44084 },	-- Maywiki
-				},
+				provider = { "n", 44084 },	-- Maywiki
+				qi = 60374,	-- Maywiki's Fetish (PQI!)
 				coord = { 82.1, 35.3, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -903,10 +911,8 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			}),
 			q(26555, {	-- High Priest Venoxis (H)
 				sourceQuest = 26554,	-- Plunging Into Zul'Gurub
-				providers = {
-					{ "i", 58964 },	-- Chabal's Fetish
-					{ "n", 43098 },	-- Chabal
-				},
+				provider = { "n", 43098 },	-- Chabal
+				qi = 58964,	-- Chabal's Fetish (PQI!)
 				coord = { 82.1, 35.3, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -944,10 +950,8 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 					26592,	-- Diffractory Chromascope
 					26434,	-- Primal Reagents of Power
 				},
-				providers = {
-					{ "n", 43096 },	-- Flem Gizzix
-					{ "i", 58490 },	-- Opened Mosh'Ogg Bounty
-				},
+				provider = { "n", 43096 },	-- Flem Gizzix
+				qi = 58490,	-- Opened Mosh'Ogg Bounty (PQI!)
 				coord = { 33.6, 29.1, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1188,7 +1192,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				},
 			}),
 			q(594, {	-- Message in a Bottle (1/2)
-				provider = { "i", 4098 },	-- Carefully Folded Note
+				qs = 4098,	-- Carefully Folded Note (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 45,
 			}),
@@ -1318,24 +1322,34 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			q(26813, {	-- Plunging Into Zul'Gurub (A)
 				sourceQuest = 26812,	-- High Priestess Jeklik
 				providers = {
-					{ "i",  60374 },	-- Maywiki's Fetish
 					{ "n",  44084 },	-- Maywiki
 					{ "o", 204386 },	-- Zanzil's Portal
 				},
+				qi = 60374,	-- Maywiki's Fetish (PQI!)
 				coord = { 77.9, 44.1, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Pass through Zanzil's Portal
+						provider = { "i", 60374 },	-- Maywiki's Fetish
+					}),
+				},
 			}),
 			q(26554, {	-- Plunging Into Zul'Gurub (H)
 				sourceQuest = 26553,	-- High Priestess Jeklik
 				providers = {
-					{ "i",  58964 },	-- Chabal's Fetish
 					{ "n",  43098 },	-- Chabal
 					{ "o", 204386 },	-- Zanzil's Portal
 				},
+				qi = 58964,	-- Chabal's Fetish (PQI!)
 				coord = { 78.0, 44.2, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Pass through Zanzil's Portal
+						provider = { "i", 58964 },	-- Chabal's Fetish
+					}),
+				},
 			}),
 			q(26818, {	-- Plush Pelts
 				sourceQuest = 26823,	-- Too Big For His Britches
@@ -1476,12 +1490,10 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			}),
 			q(26679, {	-- Return to Revilgaz
 				sourceQuest = 26678,	-- Doublerum
-				providers = {
-					{ "o", 204578 },	-- Barrel of Doublerum
-					{ "i",  59523 },	-- Doublerum
-				},
+				provider = { "o", 204578 },	-- Barrel of Doublerum
 				coord = { 40.6, 73.2, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
+				qi = 59523,	-- Doublerum (PQI!)
 			}),
 			q(606, {	-- Scaring Shaky
 				qg = 2501,	-- "Sea Wolf" MacKinley
@@ -1535,6 +1547,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 							objective(1, {	-- 0/1 Head of Fleet Master Seahorn
 								questID = 26629,	-- Seeing Where Your Loyalties Lie
 								provider = { "i", 59146 },	-- Head of Fleet Master Seahorn
+								cr = 2487,	-- Fleet Master Seahorn <Blackwater Raiders>
 							}),
 						},
 					}),
@@ -1552,16 +1565,20 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				qg = 7406,	-- Oglethorpe Obnoticus <Master Gnome Engineer>
 				coord = { 43.0, 72.0, STRANGLETHORN_VALE },
 				timeline = { REMOVED_3_0_2 },	-- Originally supposed to be removed in 4.0.3, but Wrath Classic was weird.
-				cost = {
-					{ "i", 4392, 2 },	-- Advanced Target Dummy
-					{ "i", 4407, 1 },	-- Accurate Scope
-					{ "i", 10559, 6 },	-- Mithril Tube
-				},
 				requireSkill = ENGINEERING,
 				learnedAt = 200,
 				races = HORDE_ONLY,
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/6 Mithril Tube
+						cost = {{ "i", 10559, 6 }},	-- 6x Mithril Tube
+					}),
+					objective(2, {	-- 0/1 Accurate Scope
+						cost = {{ "i", 4407, 1 }},	-- Accurate Scope
+					}),
+					objective(3, {	-- 0/2 Advanced Target Dummy
+						cost = {{ "i", 4392, 2 }},	-- 2x Advanced Target Dummy
+					}),
 					i(10790),	-- Gnome Engineer Membership Card
 				},
 			}),
@@ -1649,10 +1666,12 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 					q(349, {	-- Stranglethorn Fever
 						qg = 1449,	-- Witch Doctor Unbagwa
 						coord = { 35.2, 60.4, STRANGLETHORN_VALE },
-						cost = { { "i", 2799, 10 } },	-- Gorilla Fang
 						repeatable = true,
 						lvl = 32,
 						groups = {
+							objective(1, {	-- 0/10 Gorilla Fang
+								cost = {{ "i", 2799, 10 }},	-- 10x Gorilla Fang
+							}),
 							objective(1, {	-- 0/1 Heart of Mokk
 								questID = 348,	-- Stranglethorn Fever
 								provider = { "i", 2797 },	-- Heart of Mokk
@@ -1672,9 +1691,11 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 					q(26598, {	-- The Heart of Mokk
 						qg = 1449,	-- Witch Doctor Unbagwa
 						coord = { 54.1, 46.5, THE_CAPE_OF_STRANGLETHORN },
-						cost = { { "i", 2799, 1 } },	-- Gorilla Fang
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Gorilla Fang
+								cost = {{ "i", 2799, 1 }},	-- Gorilla Fang
+							}),
 							objective(1, {	-- 0/1 Heart of Mokk
 								questID = 26597,	-- Stranglethorn Fever
 								provider = { "i", 2797 },	-- Heart of Mokk
@@ -2044,7 +2065,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			}),
 			q(8552, {	-- The Monogrammed Sash
 				altQuests = { 620 },	-- The Monogrammed Sash [Old]
-				provider = { "i", 3985 },	-- Monogrammed Sash
+				qs = 3985,	-- Monogrammed Sash (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 35,
 			}),
@@ -2073,7 +2094,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			q(578, {	-- The Stone of the Tides
 				sourceQuest = 616,	-- The Haunted Isle
 				qg = 2496,	-- Baron Revilgaz
-				qi = 3898,	-- Library Scrip
+				qi = 3898,	-- Library Scrip (PQI!)
 				coord = { 27.2, 76.9, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2104,25 +2125,35 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				description = "If you abandon this quest, talk to |cFFFFD700Maywiki|r at |cFFFFD700Explorers' League Digsite|r.",
 				sourceQuest = 26810,	-- Eliminate the Outcast
 				providers = {
-					{ "i",  60374 },	-- Maywiki's Fetish
 					{ "n",  44084 },	-- Maywiki
 					{ "o", 204372 },	-- Zanzil's Portal
 				},
+				qi = 60374,	-- Maywiki's Fetish (PQI!)
 				coord = { 61.2, 44.3, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Pass through Zanzil's Portal
+						provider = { "i", 60374 },	-- Maywiki's Fetish
+					}),
+				},
 			}),
 			q(26552, {	-- Through the Troll Hole (H)
 				description = "If you abandon this quest, talk to |cFFFFD700Chabal|r in |cFFFFD700Hardwrench Hideaway|r.",
 				sourceQuest = 26551,	-- Eliminate the Outcast
 				providers = {
-					{ "i",  58964 },	-- Chabal's Fetish
 					{ "n",  43098 },	-- Chabal
 					{ "o", 204372 },	-- Zanzil's Portal
 				},
+				qi = 58964,	-- Chabal's Fetish (PQI!)
 				coord = { 61.1, 44.2, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Pass through Zanzil's Portal
+						provider = { "i", 58964 },	-- Chabal's Fetish
+					}),
+				},
 			}),
 			q(26823, {	-- Too Big For His Britches
 				sourceQuests = { 26825, 26826 },	-- Dask "The Flask" Gobfizzle (two different versions)
@@ -2142,12 +2173,16 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				qg = 16399,	-- Bloodsail Traitor
 				coord = { 48.4, 63.2, THE_CAPE_OF_STRANGLETHORN },
 				maxReputation = { FACTION_BOOTY_BAY, NEUTRAL },	-- Booty Bay, must be less than Neutral
-				cost = {
-					{ "i", 4306, 40 },	-- Silk Cloth
-					{ "i", 2604, 4 },	-- Red Dye
-				},
 				repeatable = true,
 				lvl = lvlsquish(30, 30, 1),
+				groups = {
+					objective(1, {	-- 0/40 Silk Cloth
+						cost = {{ "i", 4306, 40 }},	-- 40x Silk Cloth
+					}),
+					objective(2, {	-- 0/4 Red Dye
+						cost = {{ "i", 2604, 4 }},	-- 4x Red Dye
+					}),
+				},
 			}),
 			q(26699, {	-- Turning the Brashtide
 				sourceQuest = 26698,	-- Seeking Seahorn

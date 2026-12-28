@@ -18,6 +18,20 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					provider = { "n", 159689 },	-- Overseer Kalvaros
 					coord = { 54.0, 50.8, MALDRAXXUS },
 					_drop = { "g" },	-- Anima Trash
+					groups = {
+						objective(1, {	-- 0/1 Gorechop slain
+							provider = { "n", 162317 },	-- Gorechop
+						}),
+						objective(2, {	-- 0/1 Xav the Unfallen slain
+							provider = { "n", 162329 },	-- Xav the Unfallen
+						}),
+						objective(3, {	-- 0/1 Kul'tharok slain
+							provider = { "n", 162309 },	-- Kul'tharok
+						}),
+						objective(4, {	-- 0/1 Mordretha, the Endless Empress slain
+							provider = { "n", 165946 },	-- Mordretha, the Endless Empress
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

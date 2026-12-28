@@ -256,9 +256,13 @@ battleground(ALTERAC_VALLEY, {
 				qg = 13236,	-- Primalist Thurloga
 				coord = { 50.1, 85.1, ALTERAC_VALLEY },
 				maxReputation = { FACTION_FROSTWOLF_CLAN, EXALTED },
-				cost = { { "i", 17306, 5 } },	-- Stormpike Soldier's Blood
 				races = HORDE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/5 Stormpike Soldier's Blood
+						cost = {{ "i", 17306, 5 }},	-- 5x Stormpike Soldier's Blood
+					}),
+				},
 			}),
 			q(7362, {	-- Ally of the Tauren
 				qg = 14186,	-- Ravak Grimtotem <Bounty Hunter>
@@ -280,8 +284,12 @@ battleground(ALTERAC_VALLEY, {
 			q(7223, {	-- Armor Scraps
 				qg = 13257,	-- Murgot Deepforge
 				coord = { 43.5, 15.5, ALTERAC_VALLEY },
-				cost = { { "i", 17422, 20 } },	-- Armor Scraps
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/20 Armor Scraps
+						cost = {{ "i", 17422, 20 }},	-- 20x Armor Scraps
+					}),
+				},
 			}),
 			q(6846, {	-- Begin the Attack!
 				qg = 13446,	-- Field Marshal Teravaine
@@ -316,49 +324,73 @@ battleground(ALTERAC_VALLEY, {
 				qg = 13179,	-- Wing Commander Guse
 				coord = { 50.0, 32.0, ALTERAC_VALLEY },
 				maxReputation = { FACTION_FROSTWOLF_CLAN, EXALTED },
-				cost = { { "i", 17326, 1 } },	-- Stormpike Soldier's Flesh
 				races = HORDE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Stormpike Soldier's Flesh
+						cost = {{ "i", 17326, 1 }},	-- Stormpike Soldier's Flesh
+					}),
+				},
 			}),
 			q(6943, {	-- Call of Air - Ichman's Fleet
 				qg = 13437,	-- Wing Commander Ichman
 				coord = { 48.3, 84.3, ALTERAC_VALLEY },
 				maxReputation = { FACTION_STORMPIKE_GUARD, EXALTED },
-				cost = { { "i", 17504, 1 } },	-- Frostwolf Commander's Medal
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Frostwolf Commander's Medal
+						cost = {{ "i", 17504, 1 }},	-- Frostwolf Commander's Medal
+					}),
+				},
 			}),
 			q(6826, {	-- Call of Air - Jeztor's Fleet
 				qg = 13180,	-- Wing Commander Jeztor
 				coord = { 54.2, 25.4, ALTERAC_VALLEY },
 				maxReputation = { FACTION_FROSTWOLF_CLAN, EXALTED },
-				cost = { { "i", 17327, 1 } },	-- Stormpike Lieutenant's Flesh
 				races = HORDE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Stormpike Lieutenant's Flesh
+						cost = {{ "i", 17327, 1 }},	-- Stormpike Lieutenant's Flesh
+					}),
+				},
 			}),
 			q(6827, {	-- Call of Air - Mulverick's Fleet
 				qg = 13181,	-- Wing Commander Mulverick
 				coord = { 45.1, 14.0, ALTERAC_VALLEY },
 				maxReputation = { FACTION_FROSTWOLF_CLAN, EXALTED },
-				cost = { { "i", 17328, 1 } },	-- Stormpike Commander's Flesh
 				races = HORDE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Stormpike Commander's Flesh
+						cost = {{ "i", 17328, 1 }},	-- Stormpike Commander's Flesh
+					}),
+				},
 			}),
 			q(6942, {	-- Call of Air - Slidore's Fleet
 				qg = 13438,	-- Wing Commander Slidore
 				coord = { 50.6, 65.8, ALTERAC_VALLEY },
 				maxReputation = { FACTION_STORMPIKE_GUARD, EXALTED },
-				cost = { { "i", 17502, 1 } },	-- Frostwolf Soldier's Medal
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Frostwolf Soldier's Medal
+						cost = {{ "i", 17502, 1 }},	-- Frostwolf Soldier's Medal
+					}),
+				},
 			}),
 			q(6941, {	-- Call of Air - Vipore's Fleet
 				qg = 13439,	-- Wing Commander Vipore
 				coord = { 50.3, 81.6, ALTERAC_VALLEY },
 				maxReputation = { FACTION_STORMPIKE_GUARD, EXALTED },
-				cost = { { "i", 17503, 1 } },	-- Frostwolf Lieutenant's Medal
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Frostwolf Lieutenant's Medal
+						cost = {{ "i", 17503, 1 }},	-- Frostwolf Lieutenant's Medal
+					}),
+				},
 			}),
 			q(7122, {	-- Capture a Mine (Alliance)
 				qg = 13777,	-- Sergeant Durgen Stormpike
@@ -393,25 +425,37 @@ battleground(ALTERAC_VALLEY, {
 				qg = 12096,	-- Stormpike Quartermaster
 				coord = { 43.1, 17.6, ALTERAC_VALLEY },
 				maxReputation = { FACTION_STORMPIKE_GUARD, EXALTED },
-				cost = { { "i", 17542, 10 } },	-- Coldtooth Supplies
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/10 Coldtooth Supplies
+						cost = {{ "i", 17542, 10 }},	-- 10x Coldtooth Supplies
+					}),
+				},
 			}),
 			q(5893, {	-- Coldtooth Supplies (Horde)
 				qg = 12097,	-- Frostwolf Quartermaster
 				coord = { 46.6, 84.2, ALTERAC_VALLEY },
 				maxReputation = { FACTION_FROSTWOLF_CLAN, EXALTED },
-				cost = { { "i", 17542, 10 } },	-- Coldtooth Supplies
 				races = HORDE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/10 Coldtooth Supplies
+						cost = {{ "i", 17542, 10 }},	-- 10x Coldtooth Supplies
+					}),
+				},
 			}),
 			q(7386, {	-- Crystal Cluster
 				qg = 13442,	-- Arch Druid Renferal
 				coord = { 43.9, 12.6, ALTERAC_VALLEY },
 				maxReputation = { FACTION_STORMPIKE_GUARD, EXALTED },
-				cost = { { "i", 17423, 5 } },	-- Storm Crystal
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/5 Storm Crystal
+						cost = {{ "i", 17423, 5 }},	-- 5x Storm Crystal
+					}),
+				},
 			}),
 			q(7421, {	-- Darkspear Defense
 				qg = 14185,	-- Najak Hexxen <Bounty Hunter>
@@ -495,8 +539,12 @@ battleground(ALTERAC_VALLEY, {
 			q(7224, {	-- Enemy Booty
 				qg = 13176,	-- Smith Regzar
 				coord = { 49.5, 82.7, ALTERAC_VALLEY },
-				cost = { { "i", 17422, 20 } },	-- Armor Scraps
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/20 Armor Scraps
+						cost = {{ "i", 17422, 20 }},	-- 20x Armor Scraps
+					}),
+				},
 			}),
 			q(7301, {	-- Fallen Sky Lords (Alliance)
 				qg = 13319,	-- Commander Duffy
@@ -612,42 +660,62 @@ battleground(ALTERAC_VALLEY, {
 			q(8369, {	-- Invaders of Alterac Valley
 				qg = 15350,	-- Horde Warbringer
 				timeline = { REMOVED_2_0_1 },
-				cost = { { "i", 20560, 3 } },	-- Alterac Valley Mark of Honor
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Alterac Valley Mark of Honor
+						cost = {{ "i", 20560, 3 }},	-- 3x Alterac Valley Mark of Honor
+					}),
+				},
 			}),
 			q(8387, {	-- Invaders of Alterac Valley
 				sourceQuest = 8369,	-- Invaders of Alterac Valley
 				qg = 15350,	-- Horde Warbringer
 				maxReputation = { FACTION_FROSTWOLF_CLAN, EXALTED },
 				timeline = { REMOVED_2_0_1 },
-				cost = { { "i", 20560, 3 } },	-- Alterac Valley Mark of Honor
 				races = HORDE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/3 Alterac Valley Mark of Honor
+						cost = {{ "i", 20560, 3 }},	-- 3x Alterac Valley Mark of Honor
+					}),
+				},
 			}),
 			q(5892, {	-- Irondeep Supplies (Alliance)
 				sourceQuest = 7121,	-- The Quartermaster
 				qg = 12096,	-- Stormpike Quartermaster
 				coord = { 43.1, 17.6, ALTERAC_VALLEY },
 				maxReputation = { FACTION_STORMPIKE_GUARD, EXALTED },
-				cost = { { "i", 17522, 10 } },	-- Irondeep Supplies
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/10 Irondeep Supplies
+						cost = {{ "i", 17522, 10 }},	-- 10x Irondeep Supplies
+					}),
+				},
 			}),
 			q(6985, {	-- Irondeep Supplies (Horde)
 				qg = 12097,	-- Frostwolf Quartermaster
 				coord = { 46.6, 84.2, ALTERAC_VALLEY },
 				maxReputation = { FACTION_FROSTWOLF_CLAN, EXALTED },
-				cost = { { "i", 17522, 10 } },	-- Irondeep Supplies
 				races = HORDE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/10 Irondeep Supplies
+						cost = {{ "i", 17522, 10 }},	-- 10x Irondeep Supplies
+					}),
+				},
 			}),
 			q(6881, {	-- Ivus the Forest Lord
 				qg = 13442,	-- Arch Druid Renferal
 				coord = { 43.9, 12.6, ALTERAC_VALLEY },
 				maxReputation = { FACTION_STORMPIKE_GUARD, EXALTED },
-				cost = { { "i", 17423, 1 } },	-- Storm Crystal
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Storm Crystal
+						cost = {{ "i", 17423, 1 }},	-- Storm Crystal
+					}),
+				},
 			}),
 			q(7202, {	-- Korrak the Bloodrager
 				qg = 13841,	-- Lieutenant Haggerdin
@@ -712,9 +780,13 @@ battleground(ALTERAC_VALLEY, {
 				qg = 13236,	-- Primalist Thurloga
 				coord = { 50.1, 85.1, ALTERAC_VALLEY },
 				maxReputation = { FACTION_FROSTWOLF_CLAN, EXALTED },
-				cost = { { "i", 17306, 1 } },	-- Stormpike Soldier's Blood
 				races = HORDE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Stormpike Soldier's Blood
+						cost = {{ "i", 17306, 1 }},	-- Stormpike Soldier's Blood
+					}),
+				},
 			}),
 			q(6848, {	-- Master Ryson's All Seeing Eye (Alliance)
 				qg = 13151,	-- Syndicate Master Ryson
@@ -731,18 +803,26 @@ battleground(ALTERAC_VALLEY, {
 				qg = 13257,	-- Murgot Deepforge
 				coord = { 43.5, 15.5, ALTERAC_VALLEY },
 				maxReputation = { FACTION_STORMPIKE_GUARD, EXALTED },
-				cost = { { "i", 17422, 20 } },	-- Armor Scraps
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/20 Armor Scraps
+						cost = {{ "i", 17422, 20 }},	-- 20x Armor Scraps
+					}),
+				},
 			}),
 			q(6741, {	-- More Booty!
 				sourceQuest = 7224,	-- Enemy Booty
 				qg = 13176,	-- Smith Regzar
 				coord = { 49.5, 82.7, ALTERAC_VALLEY },
 				maxReputation = { FACTION_FROSTWOLF_CLAN, EXALTED },
-				cost = { { "i", 17422, 20 } },	-- Armor Scraps
 				races = HORDE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/20 Armor Scraps
+						cost = {{ "i", 17422, 20 }},	-- 20x Armor Scraps
+					}),
+				},
 			}),
 			q(7426, {	-- One Man's Love
 				qg = 13320,	-- Commander Karl Philips
@@ -794,24 +874,36 @@ battleground(ALTERAC_VALLEY, {
 				qg = 13441,	-- Frostwolf Wolf Rider Commander
 				coord = { 57.0, 82.8, ALTERAC_VALLEY },
 				maxReputation = { FACTION_FROSTWOLF_CLAN, EXALTED },
-				cost = { { "i", 17642, 1 } },	-- Alterac Ram Hide
 				races = HORDE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Alterac Ram Hide
+						cost = {{ "i", 17642, 1 }},	-- Alterac Ram Hide
+					}),
+				},
 			}),
 			q(7026, {	-- Ram Riding Harnesses
 				qg = 13577,	-- Stormpike Ram Rider Commander
 				coord = { 42.1, 17.2, ALTERAC_VALLEY },
 				maxReputation = { FACTION_STORMPIKE_GUARD, EXALTED },
-				cost = { { "i", 17643, 1 } },	-- Frostwolf Hide
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Frostwolf Hide
+						cost = {{ "i", 17643, 1 }},	-- Frostwolf Hide
+					}),
+				},
 			}),
 			q(8375, {	-- Remember Alterac Valley!
 				qg = 15351,	-- Alliance Brigadier General
 				coord = { 79.4, 18.2, STORMWIND_CITY },
 				timeline = { REMOVED_2_0_1 },
-				cost = { { "i", 20560, 3 } },	-- Alterac Valley Mark of Honor
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Alterac Valley Mark of Honor
+						cost = {{ "i", 20560, 3 }},	-- 3x Alterac Valley Mark of Honor
+					}),
+				},
 			}),
 			q(8383, {	-- Remember Alterac Valley!
 				sourceQuest = 8375,	-- Remember Alterac Valley!
@@ -819,9 +911,13 @@ battleground(ALTERAC_VALLEY, {
 				coord = { 79.4, 18.2, STORMWIND_CITY },
 				maxReputation = { FACTION_STORMPIKE_GUARD, EXALTED },
 				timeline = { REMOVED_2_0_1 },
-				cost = { { "i", 20560, 3 } },	-- Alterac Valley Mark of Honor
 				races = ALLIANCE_ONLY,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/3 Alterac Valley Mark of Honor
+						cost = {{ "i", 20560, 3 }},	-- 3x Alterac Valley Mark of Honor
+					}),
+				},
 			}),
 			q(7168, {	-- Rise and Be Recognized (Alliance)
 				sourceQuest = 7162,	-- Proving Grounds (Alliance)

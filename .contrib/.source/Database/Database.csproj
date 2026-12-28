@@ -7,6 +7,13 @@
     <RootNamespace>ATT</RootNamespace>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <AttJsonLegacyApiOnly>true</AttJsonLegacyApiOnly>
+    <!--
+      Libraries need both switches to generate redirects when NLua targets
+      an older KeraLua assembly. Keep app.config so builds without a
+      conflict still replace the deployed Database.dll.config.
+    -->
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
     <OutputPath>bin\$(Platform)\$(Configuration)\</OutputPath>
     <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
   </PropertyGroup>
@@ -20,8 +27,8 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="KeraLua" Version="[1.4.11]" />
-    <PackageReference Include="NLua" Version="[1.7.9]" />
+    <PackageReference Include="KeraLua" />
+    <PackageReference Include="NLua" />
   </ItemGroup>
   <Import Project="..\..\src\Shared\ToolJson.props" />
 </Project>

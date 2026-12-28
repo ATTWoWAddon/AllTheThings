@@ -1083,9 +1083,13 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 7763,	-- Curgle Cranklehop
 				coord = { 52.2, 26.8, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 8646, 1 } },	-- Bad Egg
 				repeatable = true,
 				lvl = 42,
+				groups = {
+					objective(1, {	-- 0/1 Bad Egg
+						cost = {{ "i", 8646, 1 }},	-- Bad Egg
+					}),
+				},
 			}),
 			q(7652, {	-- A Blue Light Bargain
 				-- #if AFTER TBC
@@ -1124,10 +1128,12 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 7763,	-- Curgle Cranklehop
 				coord = { 52.2, 26.8, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 8644, 1 } },	-- Fine Egg
 				repeatable = true,
 				lvl = 42,
 				groups = {
+					objective(1, {	-- 0/1 Fine Egg
+						cost = {{ "i", 8644, 1 }},	-- Fine Egg
+					}),
 					i(9540),	-- Box of Spells
 				},
 			}),
@@ -1136,14 +1142,16 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 7804,	-- Trenton Lighthammer
 				coord = { 51.4, 28.7, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 7931, 2 },	-- Mithril Coif
-					{ "i", 7928, 1 },	-- Ornate Mithril Shoulder
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/2 Mithril Coif
+						cost = {{ "i", 7931, 2 }},	-- 2x Mithril Coif
+					}),
+					objective(2, {	-- 0/1 Ornate Mithril Shoulder
+						cost = {{ "i", 7928, 1 }},	-- Ornate Mithril Shoulder
+					}),
 					recipe(9980),	-- Ornate Mithril Helm
 				},
 			}),
@@ -1171,10 +1179,12 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 7763,	-- Curgle Cranklehop
 				coord = { 52.2, 26.8, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 8643, 1 } },	-- Extraordinary Egg
 				repeatable = true,
 				lvl = 42,
 				groups = {
+					objective(1, {	-- 0/1 Extraordinary Egg
+						cost = {{ "i", 8643, 1 }},	-- Extraordinary Egg
+					}),
 					i(9541),	-- Box of Goodies
 				},
 			}),
@@ -1183,10 +1193,12 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 7763,	-- Curgle Cranklehop
 				coord = { 52.2, 26.8, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 8645, 1 } },	-- Ordinary Egg
 				repeatable = true,
 				lvl = 42,
 				groups = {
+					objective(1, {	-- 0/1 Ordinary Egg
+						cost = {{ "i", 8645, 1 }},	-- Ordinary Egg
+					}),
 					i(9539),	-- Box of Rations
 				},
 			}),
@@ -1237,11 +1249,13 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 7407,	-- Chief Engineer Bilgewhizzle <Gadgetzan Water Co.>
 				coord = { 52.4, 28.4, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 8483, 10 } },	-- Wastewander Water Pouch
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 38,
 				groups = {
+					objective(1, {	-- 0/10 Wastewander Water Pouch
+						cost = {{ "i", 8483, 10 }},	-- 10x Wastewander Water Pouch
+					}),
 					i(8524),	-- Model 4711-FTZ Power Source
 				},
 			}),
@@ -1250,6 +1264,11 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 39178,	-- Driz Plunkbow
 				coord = { 52.3, 28.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/10 Blisterpaw Hyenas Harvested
+						provider = { "i", 52715 },	-- Butcherbot Control Gizmo
+					}),
+				},
 			}),
 			q(25021, {	-- Blood to Thrive
 				qg = 38927,	-- Mazoga
@@ -1321,6 +1340,11 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 39178,	-- Driz Plunkbow
 				coord = { 52.3, 28.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/10 Glasshide Basilisks Harvested
+						provider = { "i", 52715 },	-- Butcherbot Control Gizmo
+					}),
+				},
 			}),
 			{
 				allianceQuestData = q(4508, {	-- Calm Before the Storm (1/2) [A]
@@ -1410,19 +1434,31 @@ maproot(KALIMDOR, TANARIS, {
 					{ 52.6, 28.1, TANARIS },
 					-- #endif
 				},
-				cost = {
-					{ "i", 12207, 12 },	-- Giant Egg
-					{ "i", 7974, 10 },	-- Zesty Clam Meat
-					-- #if AFTER CATA
-					{ "i", 3927, 20 },	-- Fine Aged Cheddar
-					-- #else
-					{ "i", 8932, 20 },	-- Alterac Swiss
-					-- #endif
-				},
 				requireSkill = COOKING,
 				learnedAt = 225,
 				lvl = 35,
 				groups = {
+					objective(1, {	-- 0/10 or 0/12 Giant Egg
+						cost = {
+							-- #if AFTER WRATH
+							{ "i", 12207, 10 },	-- 10x Giant Egg
+							-- #else
+							{ "i", 12207, 12 },	-- 12x Giant Egg
+							-- #endif
+						},
+					}),
+					objective(2, {	-- 0/10 Zesty Clam Meat
+						cost = {{ "i", 7974, 10 }},	-- 10x Zesty Clam Meat
+					}),
+					-- #if AFTER CATA
+					objective(3, {	-- 0/20 Fine Aged Cheddar
+						cost = {{ "i", 3927, 20 }},	-- 20x Fine Aged Cheddar
+					}),
+					-- #else
+					objective(3, {	-- 0/20 Alterac Swiss
+						cost = {{ "i", 8932, 20 }},	-- 20x Alterac Swiss
+					}),
+					-- #endif
 					i(16971),	-- Clamlette Surprise
 					recipe(18260, {	-- Cooking (Artisan)
 						timeline = { REMOVED_3_1_0 },
@@ -1461,7 +1497,6 @@ maproot(KALIMDOR, TANARIS, {
 				coord = { 55.4, 92.2, TANARIS },
 				timeline = { REMOVED_4_0_3 },
 				cost = {
-					{ "i", 9275, 1 },	-- Cuergo's Key
 					{ "i", 9251, 1 },	-- Upper Map Fragment
 					{ "i", 9253, 1 },	-- Middle Map Fragment
 					{ "i", 9252, 1 },	-- Lower Map Fragment
@@ -1470,7 +1505,7 @@ maproot(KALIMDOR, TANARIS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/1 Cuergo's Key
-						provider = { "i", 9275 },	-- Cuergo's Key
+						cost = {{ "i", 9275, 1 }},	-- Cuergo's Key
 						crs = {
 							7899,	-- Treasure Hunting Pirate
 							7901,	-- Treasure Hunting Swashbuckler
@@ -1652,7 +1687,7 @@ maproot(KALIMDOR, TANARIS, {
 			}),
 			q(351, {	-- Find OOX-17/TN!
 				description = "The item that starts this quest can be found as a zone drop in Tanaris or in Zul'Farrak.",
-				provider = { "i", 8623 },	-- OOX-17/TN Distress Beacon
+				qs = 8623,	-- OOX-17/TN Distress Beacon (QS!)
 				lvl = lvlsquish(43, 43, 15),
 			}),
 			q(25565, {	-- Fragments of Language (A)
@@ -1804,6 +1839,9 @@ maproot(KALIMDOR, TANARIS, {
 				races = HORDE_ONLY,
 				lvl = 120,
 				groups = {
+					objective(1, {	-- 0/1 Speak with Gallywix
+						provider = { "n", 136683 },	-- Trade Prince Gallywix
+					}),
 					i(165845),	-- Feathers (PET!)
 				},
 			}),
@@ -1856,11 +1894,13 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12359, 20 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Thorium Bar
+						cost = {{ "i", 12359, 20 }},	-- 20x Thorium Bar
+					}),
 					i(12688, {	-- Plans: Imperial Plate Belt (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),
@@ -1871,11 +1911,13 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12359, 40 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/40 Thorium Bar
+						cost = {{ "i", 12359, 40 }},	-- 40x Thorium Bar
+					}),
 					i(12700, {	-- Plans: Imperial Plate Boots (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),
@@ -1886,11 +1928,13 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12359, 20 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Thorium Bar
+						cost = {{ "i", 12359, 20 }},	-- 20x Thorium Bar
+					}),
 					i(12690, {	-- Plans: Imperial Plate Bracer (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),
@@ -1901,11 +1945,13 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12359, 60 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/60 Thorium Bar
+						cost = {{ "i", 12359, 60 }},	-- 60x Thorium Bar
+					}),
 					i(12705, {	-- Plans: Imperial Plate Chest (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),
@@ -1916,11 +1962,13 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12359, 50 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/50 Thorium Bar
+						cost = {{ "i", 12359, 50 }},	-- 50x Thorium Bar
+					}),
 					i(12701, {	-- Plans: Imperial Plate Helm (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),
@@ -1931,11 +1979,13 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12359, 60 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/60 Thorium Bar
+						cost = {{ "i", 12359, 60 }},	-- 60x Thorium Bar
+					}),
 					i(12715, {	-- Plans: Imperial Plate Leggings (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),
@@ -1946,11 +1996,13 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12359, 20 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Thorium Bar
+						cost = {{ "i", 12359, 20 }},	-- 20x Thorium Bar
+					}),
 					i(12687, {	-- Plans: Imperial Plate Shoulders (RECIPE!)
 						-- Now taught by trainer, recipe removed from the game.
 					}),
@@ -2025,14 +2077,12 @@ maproot(KALIMDOR, TANARIS, {
 			}),
 			q(3914, {	-- Linken's Sword
 				sourceQuest = 3913,	-- A Grave Situation
-				providers = {
-					{ "o", 148504 },	-- A Conspicuous Gravestone
-					{ "i",  11162 },	-- Linken's Superior Sword
-				},
+				provider = { "o", 148504 },	-- A Conspicuous Gravestone
 				coord = { 53.9, 29.0, TANARIS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { UNGORO_CRATER },
 				lvl = 47,
+				qi = 11162,	-- Linken's Superior Sword (PQI!)
 			}),
 			q(25054, {	-- Lootin' Plunder
 				sourceQuest = 25050,	-- Rocket Rescue (A)
@@ -2295,6 +2345,10 @@ maproot(KALIMDOR, TANARIS, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/40 Southsea Blockader slain
+						provider = { "n", 40583 },	-- Southsea Blockader
+						coord = { 62.4, 29.4, TANARIS },
+					}),
 					i(56859),	-- Nasmira's Soup Stirrer
 					i(56860),	-- Dud Bomb
 					i(56861),	-- Salvaged Steamwheedle Helm
@@ -2311,6 +2365,10 @@ maproot(KALIMDOR, TANARIS, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/40 Southsea Blockader slain
+						provider = { "n", 40583 },	-- Southsea Blockader
+						coord = { 62.4, 29.4, TANARIS },
+					}),
 					i(56863),	-- Nasmira's Soup Stirrer
 					i(56864),	-- Dud Bomb
 					i(56865),	-- Salvaged Steamwheedle Helm
@@ -2341,7 +2399,7 @@ maproot(KALIMDOR, TANARIS, {
 				coord = { 41.8, 57.4, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(52047) },	-- Sandscraper's Scarab (QI!)
+				qi = 52047,	-- Sandscraper's Scarab (PQI!)
 			}),
 			q(25091, {	-- Sandsorrow Watch
 				sourceQuest = 25115,	-- Blisterpaw Butchery
@@ -2372,6 +2430,11 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 39178,	-- Driz Plunkbow
 				coord = { 52.3, 28.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/12 Fire Rocs Harvested
+						provider = { "i", 52715 },	-- Butcherbot Control Gizmo
+					}),
+				},
 			}),
 			q(3520, {	-- Screecher Spirits
 				qg = 8579,	-- Yeh'kinya
@@ -2452,7 +2515,7 @@ maproot(KALIMDOR, TANARIS, {
 				},
 			}),
 			q(2876, {	-- Ship Schedules
-				provider = { "i", 9250 },	-- Ship Schedule
+				qs = 9250,	-- Ship Schedule (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 40,
 			}),
@@ -2465,24 +2528,32 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 8126,	-- Nixx Sprocketspring <Master Goblin Engineer>
 				coord = { 54.4, 27.2, TANARIS },
 				timeline = { REMOVED_3_0_2 },	-- Originally supposed to be removed in 4.0.3, but Wrath Classic was weird.
-				cost = {
-					{ "i", 4392, 2 },	-- Advanced Target Dummy
-					{ "i", 4407, 1 },	-- Accurate Scope
-					{ "i", 10559, 6 },	-- Mithril Tube
-				},
 				requireSkill = ENGINEERING,
 				learnedAt = 200,
 				lvl = 30,
+				groups = {
+					objective(1, {	-- 0/20 Big Iron Bomb
+						cost = {{ "i", 4394, 20 }},	-- 20x Big Iron Bomb
+					}),
+					objective(2, {	-- 0/20 Solid Dynamite
+						cost = {{ "i", 10507, 20 }},	-- 20x Solid Dynamite
+					}),
+					objective(3, {	-- 0/5 Explosive Sheep
+						cost = {{ "i", 4384, 5 }},	-- 5x Explosive Sheep
+					}),
+				},
 			}),
 			q(379, {	-- Slake That Thirst
 				sourceQuest = 243,	-- Into the Field
 				qg = 7407,	-- Chief Engineer Bilgewhizzle <Gadgetzan Water Co.>
 				coord = { 52.4, 28.4, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 8483, 5 } },	-- Wastewander Water Pouch
 				races = HORDE_ONLY,
 				lvl = 38,
 				groups = {
+					objective(1, {	-- 0/5 Wastewander Water Pouch
+						cost = {{ "i", 8483, 5 }},	-- 5x Wastewander Water Pouch
+					}),
 					i(8524),	-- Model 4711-FTZ Power Source
 				},
 			}),
@@ -2701,13 +2772,11 @@ maproot(KALIMDOR, TANARIS, {
 				},
 			}),
 			q(25421, {	-- The Grand Tablet (A)
-				providers = {
-					{ "o", 202474 },	-- Antediluvean Chest
-					{ "i",  52470 },	-- The Grand Tablet (QI!)
-				},
+				provider = { "o", 202474 },	-- Antediluvean Chest
 				coord = { 37.8, 84.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 52470,	-- The Grand Tablet (PQI!)
 				groups = {
 					i(56897),	-- Hieroglyphic Helm
 					i(56898),	-- Translation Boots
@@ -2715,13 +2784,11 @@ maproot(KALIMDOR, TANARIS, {
 				},
 			}),
 			q(25107, {	-- The Grand Tablet (H)
-				providers = {
-					{ "o", 202474 },	-- Antediluvean Chest
-					{ "i",  52470 },	-- The Grand Tablet (QI!)
-				},
+				provider = { "o", 202474 },	-- Antediluvean Chest
 				coord = { 37.8, 84.1, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 52470,	-- The Grand Tablet (PQI!)
 				groups = {
 					i(56900),	-- Hieroglyphic Helm
 					i(56901),	-- Translation Boots
@@ -2733,14 +2800,16 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 7804,	-- Trenton Lighthammer
 				coord = { 51.4, 28.7, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 7930, 2 },	-- Heavy Mithril Breastplate
-					{ "i", 7927, 1 },	-- Ornate Mithril Gloves
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/2 Heavy Mithril Breastplate
+						cost = {{ "i", 7930, 2 }},	-- 2x Heavy Mithril Breastplate
+					}),
+					objective(2, {	-- 0/1 Ornate Mithril Gloves
+						cost = {{ "i", 7927, 1 }},	-- Ornate Mithril Gloves
+					}),
 					recipe(9972),	-- Ornate Mithril Breastplate
 				},
 			}),
@@ -2763,8 +2832,10 @@ maproot(KALIMDOR, TANARIS, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Nixx's Pledge of Secrecy
-						provider = { "i", 11270 },	-- Nixx's Pledge of Secrecy
-						cost = { { "i", 10792, 1 } },	-- Nixx's Pledge of Secrecy
+						providers = {
+							{ "i", 11270 },	-- Nixx's Pledge of Secrecy
+							{ "i", 10792 },	-- Nixx's Pledge of Secrecy
+						},
 					}),
 				},
 			}),
@@ -2839,9 +2910,11 @@ maproot(KALIMDOR, TANARIS, {
 				coord = { 52.4, 27.0, TANARIS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { FERALAS },
-				cost = { { "i", 8564, 1 } },	-- Hippogryph Egg
 				lvl = 42,
 				groups = {
+					objective(1, {	-- 0/1 Hippogryph Egg
+						cost = {{ "i", 8564, 1 }},	-- Hippogryph Egg
+					}),
 					i(8647, {	-- Egg Crate
 						timeline = { DELETED_4_0_3 },
 						groups = {
@@ -2858,10 +2931,12 @@ maproot(KALIMDOR, TANARIS, {
 				provider = { "o", 142071 },	-- Egg-O-Matic
 				timeline = { REMOVED_4_0_3 },
 				maps = { FERALAS },
-				cost = { { "i", 8564, 1 } },	-- Hippogryph Egg
 				repeatable = true,
 				lvl = 42,
 				groups = {
+					objective(1, {	-- 0/1 Hippogryph Egg
+						cost = {{ "i", 8564, 1 }},	-- Hippogryph Egg
+					}),
 					i(8647, {	-- Egg Crate
 						timeline = { DELETED_4_0_3 },
 						groups = {
@@ -2924,13 +2999,15 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 7804,	-- Trenton Lighthammer
 				coord = { 51.4, 28.7, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 7933, 2 },	-- Heavy Mithril Boots
-					{ "i", 7926, 1 },	-- Ornate Mithril Pants
-				},
 				requireSkill = BLACKSMITHING,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/2 Heavy Mithril Boots
+						cost = {{ "i", 7933, 2 }},	-- 2x Heavy Mithril Boots
+					}),
+					objective(2, {	-- 0/1 Ornate Mithril Pants
+						cost = {{ "i", 7926, 1 }},	-- Ornate Mithril Pants
+					}),
 					recipe(9979),	-- Ornate Mithril Boots
 				},
 			}),
@@ -3042,7 +3119,11 @@ maproot(KALIMDOR, TANARIS, {
 				coord = { 44.5, 52.6, TANARIS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
-				groups = { i(52038) },	-- Refurbished Ogre Suit (QI!)
+				groups = {
+					objective(1, {	-- 0/10 "Signatures" Obtained
+						provider = { "i", 52038 },	-- Refurbished Ogre Suit
+					}),
+				},
 			}),
 			q(2875, {	-- WANTED: Andre Firebeard
 				providers = {
@@ -3096,14 +3177,18 @@ maproot(KALIMDOR, TANARIS, {
 					-- #endif
 				},
 				maxReputation = { FACTION_GADGETZAN, NEUTRAL },	-- Gadgetzan, must be less than Neutral
-				cost = {
-					{ "i", 4338, 40 },	-- Mageweave Cloth
-					{ "i", 3466, 4 },	-- Strong Flux
-				},
 				repeatable = true,
 				-- #if BEFORE CATA
 				lvl = 40,
 				-- #endif
+				groups = {
+					objective(1, {	-- 0/40 Mageweave Cloth
+						cost = {{ "i", 4338, 40 }},	-- 40x Mageweave Cloth
+					}),
+					objective(2, {	-- 0/4 Strong Flux
+						cost = {{ "i", 3466, 4 }},	-- 4x Strong Flux
+					}),
+				},
 			}),
 			warchiefscommand(q(28509, {	-- Warchief's Command: Tanaris!
 				timeline = { ADDED_4_0_3, REMOVED_10_2_6, ADDED_11_1_0 },	-- possibly earlier, but currently unable to be obtained
@@ -3133,9 +3218,11 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 7408,	-- Spigot Operator Luglunket
 				coord = { 52.4, 28.4, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 8483, 5 } },	-- Wastewander Water Pouch
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/5 Wastewander Water Pouch
+						cost = {{ "i", 8483, 5 }},	-- 5x Wastewander Water Pouch
+					}),
 					i(8484),	-- Gadgetzan Water Co. Care Package
 				},
 			}),
@@ -3144,10 +3231,12 @@ maproot(KALIMDOR, TANARIS, {
 				qg = 7408,	-- Spigot Operator Luglunket
 				coord = { 52.4, 28.4, TANARIS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 8483, 5 } },	-- Wastewander Water Pouch
 				repeatable = true,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/5 Wastewander Water Pouch
+						cost = {{ "i", 8483, 5 }},	-- 5x Wastewander Water Pouch
+					}),
 					i(8484),	-- Gadgetzan Water Co. Care Package
 				},
 			}),

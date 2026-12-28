@@ -38,7 +38,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				cost = { { "i", 203407, 1 } },	-- 1x Draconic Suppression Powder
 				groups = {
 					bo(74331, true),
-					i(204226),	-- Blazehoof Ashes
+					dailyReward(74935, {
+						i(204226),	-- Blazehoof Ashes
+					}),
 				},
 			}),
 			n(200743, {	-- Amephyst
@@ -47,7 +49,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				cost = { { "i", 203413, 1 } },	-- 1x Crystal Tuning Fork
 				groups = {
 					bo(74333, true),
-					i(204222),	-- Conductive Ametrine Shard
+					dailyReward(74936, {
+						i(204222),	-- Conductive Ametrine Shard
+					}),
 					i(204219),	-- Design: Unstable Elementium (RECIPE!)
 				},
 			}),
@@ -57,7 +61,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				cost = { { "i", 203412, 1 } },	-- 1x Arcane Dispelling Rune
 				groups = {
 					bo(74328, true),
-					i(204229),	-- Glimmering Rune of Arcantrix
+					dailyReward(74932, {
+						i(204229),	-- Glimmering Rune of Arcantrix
+					}),
 				},
 			}),
 			n(200681, {	-- Bonesifter Marwak
@@ -82,7 +88,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				cost = { { "i", 203417, 1 } },	-- 1x Razor-Sharp Animal Bone
 				groups = {
 					bo(74322, true),
-					i(204231),	-- Kingly Sheepskin Pelt
+					dailyReward(74930, {
+						i(204231),	-- Kingly Sheepskin Pelt
+					}),
 				},
 			}),
 			n(200739, {	-- Fimbol
@@ -91,7 +99,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				cost = { { "i", 203411, 1 } },	-- 1x Gnomish Voicebox
 				groups = {
 					bo(74330, true),
-					i(204227),	-- Everflowing Antifreeze
+					dailyReward(74934, {
+						i(204227),	-- Everflowing Antifreeze
+					}),
 				},
 			}),
 			n(200537, {	-- Gahz'raxes
@@ -118,7 +128,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				cost = { { "i", 203415, 1 } },	-- 1x Traditional Morqut Kite
 				groups = {
 					bo(74321, true),
-					i(204225),	-- Perfect Windfeather
+					dailyReward(74929, {
+						i(204225),	-- Perfect Windfeather
+					}),
 				},
 			}),
 			n(200721, {	-- Grugoth the Hullcrusher <Scourge of the Coast>
@@ -141,7 +153,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				cost = { { "i", 203416, 1 } },	-- 1x Dormant Lifebloom Seeds
 				groups = {
 					bo(74329, true),
-					i(204228),	-- Undigested Hochenblume Petal
+					dailyReward(74933, {
+						i(204228),	-- Undigested Hochenblume Petal
+					}),
 				},
 			}),
 			n(200885, {	-- Lady Shaz'ra
@@ -186,7 +200,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				cost = { { "i", 203410, 1 } },	-- 1x Glowing Crystal Bookmark
 				groups = {
 					bo(74306, true),
-					i(204224),	-- Speck of Arcane Awareness
+					dailyReward(74927, {
+						i(204224),	-- Speck of Arcane Awareness
+					}),
 				},
 			}),
 			n(200956, {	-- Ookbeard <Irontide "Captain">
@@ -228,7 +244,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				cost = { { "i", 203414, 1 } },	-- 1x Reinforced Pristine Leather
 				groups = {
 					bo(74307, true),
-					i(204232),	-- Slyvern Alpha Claw
+					dailyReward(74928, {
+						i(204232),	-- Slyvern Alpha Claw
+					}),
 					i(204636),	-- Snarfang's Stomach Sac
 				},
 			}),
@@ -238,7 +256,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				cost = { { "i", 203418, 1 } },	-- 1x Amplified Quaking Stone
 				groups = {
 					bo(74300, true),
-					i(204233),	-- Impenetrable Elemental Core
+					dailyReward(74926, {
+						i(204233),	-- Impenetrable Elemental Core
+					}),
 				},
 			}),
 			n(200730, {	-- Tidesmith Zarviss
@@ -247,7 +267,9 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				cost = { { "i", 203408, 1 } },	-- 1x Ancient Ceremonial Trident
 				groups = {
 					bo(74325, true),
-					i(204230),	-- Dense Seaforged Javelin
+					dailyReward(74931, {
+						i(204230),	-- Dense Seaforged Javelin
+					}),
 				},
 			}),
 			n(200904, {	-- Veltrax
@@ -305,17 +327,6 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.DF, {
 			n(RARES, {
 				timeline = { ADDED_10_0_7 },
 				groups = {
-					q(74926),	-- Tectonus secondary kill questID
-					q(74927),	-- Manathema secondary kill questID
-					q(74928),	-- Snarfang secondary kill questID
-					q(74929),	-- Gareed secondary kill questID
-					q(74930),	-- Faunos <Lord of Fleece> secondary kill questID
-					q(74931),	-- Tidesmith Zarviss secondary kill questID
-					q(74932),	-- Arcantrix secondary kill questID
-					q(74933),	-- Kangalo secondary kill questID
-					q(74934),	-- Fimbol secondary kill questID
-					q(74935),	-- Agni Blazehoof secondary kill questID
-					q(74936),	-- Amephyst secondary kill questID
 					q(74937),	-- Sir Pinchalot secondary kill questID
 					q(74938),	-- Luttrok secondary kill questID
 				},

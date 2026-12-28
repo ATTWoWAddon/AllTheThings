@@ -714,7 +714,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18538,	-- Ishanah
 					coord = { 24.2, 29.8, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
-					cost = { { "i", 29740, 1 } },	-- Fel Armament
+					groups = {
+						objective(1, {	-- 0/1 Fel Armament
+							cost = {{ "i", 29740, 1 }},	-- Fel Armament
+						}),
+					},
 				}),
 				q(10020, {	-- A Cure for Zahlia
 					sourceQuest = 10551,	-- Allegiance to the Aldor
@@ -749,8 +753,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 42.6, 91.4, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
 					maxReputation = { FACTION_THE_SCRYERS, EXALTED },
-					cost = { { "i", 29739, 1 } },	-- Arcane Tome
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Arcane Tome
+							cost = {{ "i", 29739, 1 }},	-- Arcane Tome
+						}),
+					},
 				}),
 				q(10211, {	-- City of Light
 					sourceQuest = 10210,	-- A'dal
@@ -763,12 +771,24 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					timeline = { CREATED_7_0_3, ADDED_7_1_5 },
 					requireSkill = BLACKSMITHING,
 					groups = {
+						objective(1, {	-- 0/1 Cardinal Sky Core
+							provider = { "i", 142272 },	-- Cardinal Sky Core
+							coord = { 69.6, 70.2, TEROKKAR_FOREST },
+							cr = 115661,	-- Kal'okkar
+						}),
+						objective(2, {	-- 0/1 Cardinal Storm Core
+							provider = { "i", 142271 },	-- Cardinal Storm Core
+							coord = { 30.2, 68.6, NAGRAND },
+							cr = 115655,	-- Ohme
+						}),
+						objective(3, {	-- 0/1 Cardinal Wind Core
+							provider = { "i", 142270 },	-- Cardinal Wind Core
+							coord = { 67.8, 73.2, BLADES_EDGE_MOUNTAINS },
+							cr = 115644,	-- Scalewing Queen
+						}),
 						i(142279),	-- Plans: Windforged Rapier (RECIPE!)
 						i(142283),	-- Plans: Skyforged Great Axe (RECIPE!)
 						i(142282),	-- Plans: Stormforged Axe (RECIPE!)
-						i(142272),	-- Cardinal Sky Core (QI!)
-						i(142271),	-- Cardinal Storm Core (QI!)
-						i(142270),	-- Cardinal Wind Core (QI!)
 					},
 				}),
 				applyclassicphase(TBC_PHASE_FIVE, q(11481, {	-- Crisis at the Sunwell
@@ -818,15 +838,23 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 24.2, 29.8, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
 					maxReputation = { FACTION_THE_ALDOR, EXALTED },
-					cost = { { "i", 29740, 1 } },	-- Fel Armament
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Fel Armament
+							cost = {{ "i", 29740, 1 }},	-- Fel Armament
+						}),
+					},
 				}),
 				q(10412, {	-- Firewing Signets
 					sourceQuest = 10552,	-- Allegiance to the Scryers
 					qg = 18531,	-- Magistrix Fyalenn
 					coord = { 45.1, 81.4, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
-					cost = { { "i", 29426, 10 } },	-- Firewing Signet
+					groups = {
+						objective(1, {	-- 0/10 Firewing Signet
+							cost = {{ "i", 29426, 10 }},	-- 10x Firewing Signet
+						}),
+					},
 				}),
 				applyclassicphase(TBC_PHASE_FIVE, q(11875, {	-- Gaining the Advantage
 					description = "This daily quest is only available to characters with Herbalism, Mining, or Skinning.",
@@ -858,8 +886,8 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							providers = {
 								{ "i",  34246 },	-- Smuggled Mana Cell
 								{ "o", 187039 },	-- Smuggled Mana Cell
+								{ "i", 34248 },	-- Bash'ir Phasing Device
 							},
-							cost = { { "i", 34248, 1 } },	-- Bash'ir Phasing Device
 							coord = { 51.0, 19.3, BLADES_EDGE_MOUNTAINS },
 							crs = {
 								22243,	-- Bash'ir Arcanist
@@ -881,6 +909,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 19485,	-- Magister Falris
 					coord = { 47.0, 83.5, SHATTRATH_CITY },
 					timeline = { REMOVED_2_4_0 },
+					qi = 28287,	-- Vial of Sedative Serum (PQI!)
 				}),
 				applyclassicphase(TBC_PHASE_FIVE_OFFENSIVE_PHASE_TWO_B, q(11514, {	-- Maintaining the Sunwell Portal
 					sourceQuest = 11534,	-- Report to Nasuun
@@ -895,8 +924,8 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							providers = {
 								{ "i",  34246 },	-- Smuggled Mana Cell
 								{ "o", 187039 },	-- Smuggled Mana Cell
+								{ "i", 34248 },	-- Bash'ir Phasing Device
 							},
-							cost = { { "i", 34248, 1 } },	-- Bash'ir Phasing Device
 							coord = { 51.0, 19.3, BLADES_EDGE_MOUNTAINS },
 							crs = {
 								22243,	-- Bash'ir Arcanist
@@ -929,14 +958,22 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18537,	-- Adyen the Lightwarden
 					coord = { 30.7, 34.6, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
-					cost = { { "i", 29425, 10 } },	-- Mark of Kil'jaeden
+					groups = {
+						objective(1, {	-- 0/10 Mark of Kil'jaeden
+							cost = {{ "i", 29425, 10 }},	-- 10x Mark of Kil'jaeden
+						}),
+					},
 				}),
 				q(10653, {	-- Marks of Sargeras
 					sourceQuest = 10551,	-- Allegiance to the Aldor
 					qg = 18537,	-- Adyen the Lightwarden
 					coord = { 30.7, 34.6, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
-					cost = { { "i", 30809, 10 } },	-- Mark of Sargeras
+					groups = {
+						objective(1, {	-- 0/10 Mark of Sargeras
+							cost = {{ "i", 30809, 10 }},	-- 10x Mark of Sargeras
+						}),
+					},
 				}),
 				q(10025, {	-- More Basilisk Eyes
 					description = "If you want to switch from Aldor to Scryers, use this quest to regain lost Scryers reputation.",
@@ -944,20 +981,26 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18596,	-- Arcanist Adyria
 					coord = { 54.8, 22.6, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
-					cost = { { "i", 25744, 8 } },	-- Dampscale Basilisk Eye
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/8 Dampscale Basilisk Eye
+							cost = {{ "i", 25744, 8 }},	-- 8x Dampscale Basilisk Eye
+						}),
+					},
 				}),
 				q(10918, {	-- More Feathers
 					sourceQuest = 10917,	-- The Outcast's Plight
 					qg = 22429,	-- Vekax
 					coord = { 47.7, 18.8, SHATTRATH_CITY },
 					maxReputation = { FACTION_LOWER_CITY, HONORED },
-					cost = { { "i", 25719, 30 } },	-- 30x Arakkoa Feather
 					-- #if NOT ANYCLASSIC
 					lockCriteria = { 1, "factionID", 1011.6 },	-- Lower City, Honored
 					-- #endif
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/30 Arakkoa Feather
+							cost = {{ "i", 25719, 30 }},	-- 30x Arakkoa Feather
+						}),
 						i(31800),	-- Outcast's Cache
 					},
 				}),
@@ -967,8 +1010,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 45.1, 81.4, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
 					maxReputation = { FACTION_THE_SCRYERS, HONORED },
-					cost = { { "i", 29426, 10 } },	-- Firewing Signet
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/10 Firewing Signet
+							cost = {{ "i", 29426, 10 }},	-- 10x Firewing Signet
+						}),
+					},
 				}),
 				q(10326, {	-- More Marks of Kil'jaeden
 					sourceQuest = 10325,	-- Marks of Kil'jaeden
@@ -976,8 +1023,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 30.7, 34.6, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
 					maxReputation = { FACTION_THE_ALDOR, HONORED },
-					cost = { { "i", 29425, 10 } },	-- Mark of Kil'jaeden
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/10 Mark of Kil'jaeden
+							cost = {{ "i", 29425, 10 }},	-- 10x Mark of Kil'jaeden
+						}),
+					},
 				}),
 				q(10654, {	-- More Marks of Sargeras
 					sourceQuests = { 10826, 10653 },	-- Marks of Sargeras (SMV or Shattrath)
@@ -985,8 +1036,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 30.7, 34.6, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
 					maxReputation = { FACTION_THE_ALDOR, EXALTED },
-					cost = { { "i", 30809, 10 } },	-- Mark of Sargeras
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/10 Mark of Sargeras
+							cost = {{ "i", 30809, 10 }},	-- 10x Mark of Sargeras
+						}),
+					},
 				}),
 				q(10658, {	-- More Sunfury Signets
 					sourceQuests = { 10824, 10656 },	-- Sunfury Signets (SMV or Shattrath)
@@ -994,8 +1049,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 45.1, 81.4, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
 					maxReputation = { FACTION_THE_SCRYERS, EXALTED },
-					cost = { { "i", 30810, 10 } },	-- Sunfury Signet
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/10 Sunfury Signet
+							cost = {{ "i", 30810, 10 }},	-- 10x Sunfury Signet
+						}),
+					},
 				}),
 				q(10019, {	-- More Venom Sacs
 					description = "If you want to switch from Scryers to Aldor, use this quest to regain lost Aldor reputation.",
@@ -1003,17 +1062,23 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18597,	-- Sha'nir
 					coord = { 64.2, 15.4, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
-					cost = { { "i", 25802, 8 } },	-- Dreadfang Venom Sac
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/8 Dreadfang Venom Sac
+							cost = {{ "i", 25802, 8 }},	-- 8x Dreadfang Venom Sac
+						}),
+					},
 				}),
 				q(57581, {	-- Plucking Plumes
 					qg = 22429,	-- Vekax
 					coord = { 47.7, 18.8, SHATTRATH_CITY },
 					minReputation = { FACTION_LOWER_CITY, EXALTED },
 					timeline = { ADDED_8_2_5 },
-					cost = { { "i", 25719, 30 } },	-- 30x Arakkoa Feather
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/30 Arakkoa Feather
+							cost = {{ "i", 25719, 30 }},	-- 30x Arakkoa Feather
+						}),
 						i(31800),	-- Outcast's Cache
 					},
 				}),
@@ -1069,14 +1134,14 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = 70,
 					groups = {
 						objective(1, {	-- 0/1 Kaliri Stew
-							provider = { "i", 33839 },	-- Kaliri Stew
+							providers = {
+								{ "i", 33839 },	-- Kaliri Stew
+								{ "i", 33837 },	-- Cooking Pot
+								{ "i", 33838 },	-- Giant Kaliri Wing
+							},
+							cost = {{ "i", 27659, 3 }},	-- 3x Warp Burger
 							coord = { 68.4, 79.0, TEROKKAR_FOREST },
 							cr = 23051,	-- Monstrous Kaliri
-							cost = {
-								{ "i", 33837, 1 },	-- Cooking Pot
-								{ "i", 27659, 3 },	-- Warp Burger
-								{ "i", 33838, 1 },	-- Giant Kaliri Wing
-							},
 						}),
 						i(33844),	-- Barrel of Fish
 						i(33857),	-- Crate of Meat
@@ -1088,8 +1153,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 45.1, 81.4, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
 					maxReputation = { FACTION_THE_SCRYERS, HONORED },
-					cost = { { "i", 29426, 1 } },	-- Firewing Signet
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Firewing Signet
+							cost = {{ "i", 29426, 1 }},	-- Firewing Signet
+						}),
+					},
 				}),
 				q(10327, {	-- Single Mark of Kil'jaeden
 					sourceQuest = 10325,	-- Marks of Kil'jaeden
@@ -1097,8 +1166,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 30.7, 34.6, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
 					maxReputation = { FACTION_THE_ALDOR, HONORED },
-					cost = { { "i", 29425, 1 } },	-- Mark of Kil'jaeden
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Mark of Kil'jaeden
+							cost = {{ "i", 29425, 1 }},	-- Mark of Kil'jaeden
+						}),
+					},
 				}),
 				q(10655, {	-- Single Mark of Sargeras
 					sourceQuests = { 10826, 10653 },	-- Marks of Sargeras (SMV or Shattrath)
@@ -1106,8 +1179,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 30.7, 34.6, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
 					maxReputation = { FACTION_THE_ALDOR, EXALTED },
-					cost = { { "i", 30809, 1 } },	-- Mark of Sargeras
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Mark of Sargeras
+							cost = {{ "i", 30809, 1 }},	-- Mark of Sargeras
+						}),
+					},
 				}),
 				q(10659, {	-- Single Sunfury Signet
 					sourceQuests = { 10824, 10656 },	-- Sunfury Signets (SMV or Shattrath)
@@ -1115,8 +1192,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 45.1, 81.4, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
 					maxReputation = { FACTION_THE_SCRYERS, EXALTED },
-					cost = { { "i", 30810, 1 } },	-- Sunfury Signet
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Sunfury Signet
+							cost = {{ "i", 30810, 1 }},	-- Sunfury Signet
+						}),
+					},
 				}),
 				q(11381, {	-- Soup for the Soul
 					qg = 24393,	-- The Rokk <Master of Cooking>
@@ -1127,12 +1208,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = 70,
 					groups = {
 						objective(1, {	-- 0/1 Spiritual Soup
-							provider = { "i", 33850 },	-- Spiritual Soup
-							coord = { 25.81, 59.40, NAGRAND },
-							cost = {
-								{ "i", 33851, 1 },	-- Cooking Pot
-								{ "i", 27658, 4 },	-- Roasted Clefthoof
+							providers = {
+								{ "i", 33850 },	-- Spiritual Soup
+								{ "i", 33851 },	-- Cooking Pot
 							},
+							cost = {{ "i", 27658, 4 }},	-- 4x Roasted Clefthoof
+							coord = { 25.81, 59.40, NAGRAND },
 						}),
 						i(33844),	-- Barrel of Fish
 						i(33857),	-- Crate of Meat
@@ -1143,7 +1224,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18597,	-- Sha'nir
 					coord = { 64.2, 15.4, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
-					cost = { { "i", 25802, 8 } },	-- Dreadfang Venom Sac
+					groups = {
+						objective(1, {	-- 0/8 Dreadfang Venom Sac
+							cost = {{ "i", 25802, 8 }},	-- 8x Dreadfang Venom Sac
+						}),
+					},
 				}),
 				applyclassicphase(TBC_PHASE_FIVE, q(11877, {	-- Sunfury Attack Plans
 					qg = 25140,	-- Lord Torvos
@@ -1182,7 +1267,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18531,	-- Magistrix Fyalenn
 					coord = { 45.1, 81.4, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
-					cost = { { "i", 30810, 10 } },	-- Sunfury Signet
+					groups = {
+						objective(1, {	-- 0/10 Sunfury Signet
+							cost = {{ "i", 30810, 10 }},	-- 10x Sunfury Signet
+						}),
+					},
 				}),
 				q(11379, {	-- Super Hot Stew
 					qg = 24393,	-- The Rokk <Master of Cooking>
@@ -1193,14 +1282,16 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = 70,
 					groups = {
 						objective(1, {	-- 0/1 Demon Broiled Surprise
-							provider = { "i", 33848 },	-- Demon Broiled Surprise
-							coord = { 28.0, 82.2, BLADES_EDGE_MOUNTAINS },
-							cr = 19973,	-- Abyssal Flamebringer
+							providers = {
+								{ "i", 33848 },	-- Demon Broiled Surprise
+								{ "i", 33852 },	-- Cooking Pot
+							},
 							cost = {
-								{ "i", 33852, 1 },	-- Cooking Pot
 								{ "i", 31672, 2 },	-- Mok'Nathal Shortribs
 								{ "i", 31673, 1 },	-- Crunchy Serpent
 							},
+							coord = { 28.0, 82.2, BLADES_EDGE_MOUNTAINS },
+							cr = 19973,	-- Abyssal Flamebringer
 						}),
 						i(33844),	-- Barrel of Fish
 						i(33857),	-- Crate of Meat
@@ -1211,7 +1302,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18530,	-- Voren'thal the Seer
 					coord = { 42.6, 91.4, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_SCRYERS, NEUTRAL },
-					cost = { { "i", 29739, 1 } },	-- Arcane Tome
+					groups = {
+						objective(1, {	-- 0/1 Arcane Tome
+							cost = {{ "i", 29739, 1 }},	-- Arcane Tome
+						}),
+					},
 				}),
 				q(10251, {	-- The Master's Grand Design?
 					sourceQuest = 10231,	-- What Book? I Don't See Any Book.
@@ -1236,8 +1331,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(10917, {	-- The Outcast's Plight
 					qg = 22429,	-- Vekax
 					coord = { 47.7, 18.8, SHATTRATH_CITY },
-					cost = { { "i", 25719, 30 } },	-- 30x Arakkoa Feather
 					groups = {
+						objective(1, {	-- 0/30 Arakkoa Feather
+							cost = {{ "i", 25719, 30 }},	-- 30x Arakkoa Feather
+						}),
 						i(31800),	-- Outcast's Cache
 					},
 				}),
@@ -1257,7 +1354,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 18596,	-- Arcanist Adyria
 					coord = { 54.8, 22.6, SHATTRATH_CITY },
 					minReputation = { FACTION_THE_ALDOR, NEUTRAL },
-					cost = { { "i", 25744, 8 } },	-- Dampscale Basilisk Eye
+					groups = {
+						objective(1, {	-- 0/8 Dampscale Basilisk Eye
+							cost = {{ "i", 25744, 8 }},	-- 8x Dampscale Basilisk Eye
+						}),
+					},
 				}),
 				q(11369, {	-- WANTED: A Black Stalker Egg
 					qg = 24369,	-- Wind Trader Zhareem
@@ -1268,6 +1369,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Black Stalker Egg
 							provider = { "i", 33826 },	-- Black Stalker Egg
+							cr = 17882,	-- The Black Stalker
 						}),
 					},
 				}),
@@ -1280,6 +1382,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Warp Splinter Clipping
 							provider = { "i", 33859 },	-- Warp Splinter Clipping
+							cr = 17977,	-- Warp Splinter
 						}),
 					},
 				}),
@@ -1292,6 +1395,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Aeonus' Hourglass
 							provider = { "i", 33858 },	-- Aeonus' Hourglass
+							cr = 17881,	-- Aeonus
 						}),
 					},
 				}),
@@ -1317,6 +1421,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Bladefist's Seal
 							provider = { "i", 33815 },	-- Bladefist's Seal
+							cr = 16808,	-- Warchief Kargath Bladefist
 						}),
 					},
 				}),
@@ -1342,6 +1447,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Keli'dan's Feathered Stave
 							provider = { "i", 33814 },	-- Keli'dan's Feathered Stave
+							cr = 17377,	-- Keli'dan the Breaker
 						}),
 					},
 				}),
@@ -1367,6 +1473,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Murmur's Whisper
 							provider = { "i", 33840 },	-- Murmur's Whisper
+							cr = 18708,	-- Murmur
 						}),
 					},
 				}),
@@ -1379,6 +1486,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Nazan's Riding Crop
 							provider = { "i", 33833 },	-- Nazan's Riding Crop
+							cr = 17307,	-- Vazruden the Herald
 						}),
 					},
 				}),
@@ -1391,6 +1499,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Pathaleon's Projector
 							provider = { "i", 33860 },	-- Pathaleon's Projector
+							cr = 19220,	-- Pathaleon the Calculator
 						}),
 					},
 				}),
@@ -1416,6 +1525,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Shaffar's Wondrous Amulet
 							provider = { "i", 33835 },	-- Shaffar's Wondrous Amulet
+							cr = 18344,	-- Nexus-Prince Shaffar
 						}),
 					},
 				}),
@@ -1480,6 +1590,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Epoch Hunter's Head
 							provider = { "i", 33847 },	-- Epoch Hunter's Head
+							cr = 18096,	-- Epoch Hunter
 						}),
 					},
 				}),
@@ -1492,6 +1603,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 The Exarch's Soul Gem
 							provider = { "i", 33836 },	-- The Exarch's Soul Gem
+							cr = 18373,	-- Exarch Maladaar
 						}),
 					},
 				}),
@@ -1504,6 +1616,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 The Headfeathers of Ikiss
 							provider = { "i", 33834 },	-- The Headfeathers of Ikiss
+							cr = 18473,	-- Talon King Ikiss
 						}),
 					},
 				}),
@@ -1516,6 +1629,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 The Heart of Quagmirran
 							provider = { "i", 33821 },	-- The Heart of Quagmirran
+							cr = 17942,	-- Quagmirran
 						}),
 					},
 				}),
@@ -1528,6 +1642,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 The Scroll of Skyriss
 							provider = { "i", 33861 },	-- The Scroll of Skyriss
+							cr = 20912,	-- Harbinger Skyriss
 						}),
 					},
 				}),
@@ -1540,6 +1655,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 The Signet Ring of Prince Kael'thas
 							provider = { "i", 34160 },	-- The Signet Ring of Prince Kael'thas
+							cr = 24664,	-- Kael'thas Sunstrider
 						}),
 					},
 				})),
@@ -1552,6 +1668,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 The Warlord's Treatise
 							provider = { "i", 33827 },	-- The Warlord's Treatise
+							cr = 17798,	-- Warlord Kalithresh
 						}),
 					},
 				}),

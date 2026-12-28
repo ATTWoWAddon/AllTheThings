@@ -730,7 +730,9 @@ root(ROOTS.WorldDrops, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSION.MOP,
 		i(74849, {	-- Pink Turnip
 			description = "Pink Turnip drops off any Yaungol in Pandaria. Located mostly in Kun-Lai Summit and Townlong Steppes.",
 		}),
-		i(76061),	-- Spirit of Harmony
+		i(76061, {	-- Spirit of Harmony
+			cost = { { "i", 89112, 10 } },	-- 10x Mote of Harmony
+		}),
 		i(74844, {	-- Red Blossom Leek
 			description = "Drops from Jinyu, Sprites or Zandalari. Located in almost every zone.",
 		}),

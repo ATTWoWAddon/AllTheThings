@@ -230,7 +230,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 				lvl = { 50 },
 			}),
 			q(61112, {	-- A Hunger for Flesh (A)
-				provider = { "i", 180712 },	-- Partially Digested Cloth
+				qs = 180712,	-- Partially Digested Cloth (QS!)
 				maps = { STORMWIND_CITY },
 				crs = {
 					174621,	-- Bloodthirsty Ghoul
@@ -247,7 +247,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 				lvl = { 50 },
 			}),
 			q(61114, {	-- A Hunger for Flesh (H)
-				provider = { "i", 180719 },	-- Partially Digested Leather
+				qs = 180719,	-- Partially Digested Leather (QS!)
 				maps = { ORGRIMMAR },
 				crs = {
 					174621,	-- Bloodthirsty Ghoul
@@ -408,10 +408,12 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 				sourceQuest = 62401,	-- Strange Scourgestones
 				qg = 169718,	-- Veteran Crusader Aliocha Segard
 				coord = { 71.0, 21.6, ICECROWN },
-				cost = { { "i", 180720, 25 } },	-- 25x Darkened Scourgestone
 				repeatable = true,
 				lvl = { 50 },
 				groups = {
+					objective(1, {	-- 0/25 Darkened Scourgestone
+						cost = {{ "i", 180720, 25 }},	-- 25x Darkened Scourgestone
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			}),
@@ -419,10 +421,12 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 				sourceQuest = 62401,	-- Strange Scourgestones
 				qg = 169718,	-- Veteran Crusader Aliocha Segard
 				coord = { 71.0, 21.6, ICECROWN },
-				cost = { { "i", 183200, 25 } },	-- 25x Pitch Black Scourgestone
 				repeatable = true,
 				lvl = { 50 },
 				groups = {
+					objective(1, {	-- 0/25 Pitch Black Scourgestone
+						cost = {{ "i", 183200, 25 }},	-- 25x Pitch Black Scourgestone
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			}),

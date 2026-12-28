@@ -26,7 +26,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 					isWeekly = true,
 				}),
 				q(75622, {	-- Calling All Competitors!
-					provider = { "i", 205187 },	-- Artisan's Consortium Flier (QI!)
+					qs = 205187,	-- Artisan's Consortium Flier (QS!)
 					timeline = { ADDED_10_1_0, REMOVED_10_2_0 },
 					groups = {
 						i(204186),	-- Greater Obsidian Trophy of Conquest
@@ -34,7 +34,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 					},
 				}),
 				q(77681, {	-- Alerting All Adversaries!
-					provider = { "i", 208571 },	-- Artisan's Consortium Leaflet (QI!)
+					qs = 208571,	-- Artisan's Consortium Leaflet (QS!)
 					timeline = { ADDED_10_2_0, REMOVED_10_2_6_SEASON_FOUR },
 					groups = {
 						i(212537),	-- Verdant Trophy of Conquest
@@ -42,7 +42,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 					},
 				}),
 				q(79074, {	-- Summoning All Soldiers!
-					provider = { "i", 211690 },	-- Artisan's Consortium Brochure (QI!)
+					qs = 211690,	-- Artisan's Consortium Brochure (QS!)
 					timeline = { ADDED_10_2_6_SEASON_FOUR, REMOVED_TWW_LAUNCH },
 					groups = {
 						i(211685),	-- Draconic Trophy of Conquest
@@ -107,6 +107,19 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				q(74871, {	-- Sparks of Life: The Forbidden Reach
 					provider = { "n", 202662 },	-- Kazure
 					timeline = { ADDED_10_0_7 },
+					groups = {
+						objective(1, {	-- 0/50 Spark of Life
+							providers = {
+								{ "i", 202023 },	-- Spark of Life
+								{ "o", 376587 },	-- Expedition Scout's Pack
+								{ "o", 383734 },	-- Disturbed Dirt
+							},
+							coords = {
+								{ 15.3, 51.9, VALDRAKKEN },
+								{ 13.2, 63.2, VALDRAKKEN },
+							},
+						}),
+					},
 				}),
 				q(72646, {	-- Sparks of Life: The Waking Shores
 					provider = { "n", 199376 },	-- Ailith Stonebreeze

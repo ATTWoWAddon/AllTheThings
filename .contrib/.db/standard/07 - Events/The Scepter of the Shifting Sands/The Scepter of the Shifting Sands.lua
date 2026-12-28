@@ -60,7 +60,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 				}),
 				q(8575, {	-- Azuregos's Magical Ledger
 					sourceQuest = 8555,	-- The Charge of the Dragonflights
-					provider = { "i", 20949 },	-- Magical Ledger
+					qs = 20949,	-- Magical Ledger (QS!)
 					qg = 15481,	-- Spirit of Azuregos
 					coord = { 57.0, 85.6, AZSHARA },
 					lvl = 60,
@@ -120,12 +120,14 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					sourceQuest = 8585,	-- The Isle of Dread!
 					qg = 8125,	-- Dirge Quikcleave <Butcher>
 					coord = { 52.6, 28.1, TANARIS },
-					cost = {
-						{ "i", 9061, 20 },	-- Goblin Rocket Fuel
-						{ "i", 8150, 20 },	-- Deeprock Salt
-					},
 					lvl = 60,
 					groups = {
+						objective(1, {	-- 0/20 Goblin Rocket Fuel
+							cost = {{ "i", 9061, 20 }},	-- 20x Goblin Rocket Fuel
+						}),
+						objective(2, {	-- 0/20 Deeprock Salt
+							cost = {{ "i", 8150, 20 }},	-- 20x Deeprock Salt
+						}),
 						i(21025),	-- Recipe: Dirge's Kickin' Chimaerok Chops (RECIPE!)
 					},
 				}),
@@ -192,10 +194,8 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 				q(8598, {	-- rAnS0m
 					description = "The dirt is on an island waaaaaay south of Tanaris. You'll need to speak to Meridith to get a buff to swim fast enough to reach the island without dying to Fatigue.",
 					sourceQuest = 8599,	-- Love Song for Narain
-					providers = {
-						{ "o", 180652 },	-- Freshly Dug Dirt
-						{ "i",  21029 },	-- Ransom Letter
-					},
+					provider = { "o", 180652 },	-- Freshly Dug Dirt
+					qi = 21029,	-- Ransom Letter (PQI!)
 					coord = { 59.4, 96.0, TANARIS },
 					lvl = 60,
 				}),
@@ -216,6 +216,7 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					groups = {
 						objective(1, {	-- 0/1 Narain's Scrying Goggles
 							provider = { "i", 20951 },	-- Narain's Scrying Goggles
+							cr = 11658,	-- Molten Giant
 						}),
 					},
 				}),
@@ -249,23 +250,33 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					},
 					qg = 11811,	-- Narain Soothfancy
 					coord = { 65.2, 18.6, TANARIS },
-					cost = {
-						{ "i", 12360, 20 },	-- Arcanite Bar
-						{ "i", 18562, 10 },	-- Elementium Ore
-						{ "i", 12800, 10 },	-- Azerothian Diamond
-						{ "i", 12361, 10 },	-- Blue Sapphire
-					},
 					lvl = 60,
+					groups = {
+						objective(1, {	-- 0/20 Arcanite Bar
+							cost = {{ "i", 12360, 20 }},	-- 20x Arcanite Bar
+						}),
+						objective(2, {	-- 0/10 Elementium Ore
+							cost = {{ "i", 18562, 10 }},	-- 10x Elementium Ore
+						}),
+						objective(3, {	-- 0/10 Azerothian Diamond
+							cost = {{ "i", 12800, 10 }},	-- 10x Azerothian Diamond
+						}),
+						objective(4, {	-- 0/10 Blue Sapphire
+							cost = {{ "i", 12361, 10 }},	-- 10x Blue Sapphire
+						}),
+					},
 				}),
 				q(8302, {	-- The Hand of the Righteous
 					sourceQuest = 8301,	-- The Path of the Righteous
 					qg = 15180,	-- Baristolth of the Shifting Sands
 					coord = { 49.5, 36.4, SILITHUS },
 					maxReputation = { FACTION_BROOD_OF_NOZDORMU, NEUTRAL },
-					cost = { { "i", 20384, 200 } },	-- Silithid Carapace Fragment
 					repeatable = true,
 					lvl = 60,
 					groups = {
+						objective(1, {	-- 0/200 Silithid Carapace Fragment
+							cost = {{ "i", 20384, 200 }},	-- 200x Silithid Carapace Fragment
+						}),
 						i(20403),	-- Proxy of Nozdormu
 					},
 				}),
@@ -274,13 +285,15 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					qg = 8125,	-- Dirge Quikcleave <Butcher>
 					coord = { 52.6, 28.1, TANARIS },
 					maps = { FERALAS },
-					cost = { { "i", 21024, 20 } },	-- Chimaerok Tenderloin
 					lvl = 60,
 					groups = {
 						objective(1, {	-- 0/1 Lakmaeran's Carcass
 							provider = { "i", 21027 },	-- Lakmaeran's Carcass
 							coord = { 29.8, 72.6, FERALAS },
 							cr = 12803,	-- Lord Lakmaeran
+						}),
+						objective(2, {	-- 0/20 Chimaerok Tenderloin
+							cost = {{ "i", 21024, 20 }},	-- 20x Chimaerok Tenderloin
 						}),
 					},
 				}),
@@ -371,8 +384,10 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 						objective(1, {	-- 0/1 Draconic For Dummies: Volume II
 							provider = { "i", 21111 },	-- Draconic For Dummies: Volume II
 						}),
-						i(21112, {	-- Magical Book Binding
+						i(21112),	-- Magical Book Binding
+						i(21111, {	-- Draconic For Dummies: Volume II
 							cost = {
+								{ "i", 21112, 1 },	-- Magical Book Binding
 								{ "i", 21103, 1 },	-- Draconic for Dummies [Chapter I] (Doctor Weavil)
 								{ "i", 21104, 1 },	-- Draconic for Dummies [Chapter II] (Blasted Lands Demons)
 								{ "i", 21105, 1 },	-- Draconic for Dummies [Chapter III] (Winterspring Demons)
@@ -382,9 +397,6 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 								{ "i", 21109, 1 },	-- Draconic for Dummies [Chapter VII] (Blackwing Lair)
 								{ "i", 21110, 1 },	-- Draconic for Dummies [Chapter VIII] (Ragnaros)
 							},
-							groups = {
-								i(21111),	-- Draconic For Dummies: Volume II
-							},
 						}),
 						i(21517),	-- Gnomish Turban of Psychic Might
 					},
@@ -393,9 +405,11 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 					sourceQuest = 8288,	-- Only One May Rise
 					qg = 15180,	-- Baristolth of the Shifting Sands
 					coord = { 49.5, 36.4, SILITHUS },
-					cost = { { "i", 20384, 200 } },	-- Silithid Carapace Fragment
 					lvl = 60,
 					groups = {
+						objective(1, {	-- 0/200 Silithid Carapace Fragment
+							cost = {{ "i", 20384, 200 }},	-- 200x Silithid Carapace Fragment
+						}),
 						i(20402),	-- Agent of Nozdormu
 						i(20403),	-- Proxy of Nozdormu
 					},
@@ -411,9 +425,9 @@ root(ROOTS.WorldEvents, n(THE_SCEPTER_OF_THE_SHIFTING_SANDS,
 							providers = {
 								{ "i",  21137 },	-- Blue Scepter Shard
 								{ "o", 180669 },	-- Swirling Maelstrom
+								{ "i", 21136 },	-- Arcanite Buoy
 							},
 							description = "This summons a 40 man raid boss.",
-							cost = { { "i", 21136, 1 } },	-- Arcanite Buoy
 							coord = { 65.0, 55.0, AZSHARA },
 							cr = 15571,	-- Maws
 						}),

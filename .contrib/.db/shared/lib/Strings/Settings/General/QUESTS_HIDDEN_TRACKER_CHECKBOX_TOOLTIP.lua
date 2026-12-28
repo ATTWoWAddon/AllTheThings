@@ -1,3 +1,4 @@
+-- Explain what the compact +HQT option tracks when the pointer enters the checkbox.
 createLocalizationString({
 	readable = "Enable this option to specifically include Hidden Quest Tracking (HQT) completion.\n\nHQT are those QuestIDs which are invisible to Players and used behind-the-scenes to monitor character/account progress or status in various situations.\n\nYou probably don't care to track these. Right? I mean you're not crazy, I'm sure ...",
 	constant = "QUESTS_HIDDEN_TRACKER_CHECKBOX_TOOLTIP",
@@ -12,7 +13,7 @@ createLocalizationString({
 		ko = "숨겨진 퀘스트 추적(HQT) 완료를 따로 포함하려면 이 옵션을 활성화하세요.\n\nHQT는 플레이어에게 보이지 않는 퀘스트 ID로, 여러 상황에서 캐릭터/계정의 진행이나 상태를 뒤에서 확인하는 데 쓰입니다.\n\n아마 이걸 추적하고 싶진 않으시겠죠? 설마 그렇게 제정신이 아닌 건 아니겠죠 ...",	-- TODO: verify it.
 		pt = "Ative esta opção para incluir especificamente a conclusão de Rastreamento de Missões Ocultas (HQT).\n\nHQT são aqueles QuestIDs invisíveis aos Jogadores e usados nos bastidores para monitorar o progresso ou estado do personagem/conta em várias situações.\n\nVocê provavelmente não quer acompanhar isso. Certo? Quer dizer, você não é louco, tenho certeza ...",	-- TODO: verify it.
 		ru = "Включите для специального отслеживания выполнения Скрытых Триггеров Заданий (HQT).\n\nHQT — это ID заданий, невидимые для игроков и используемые за кулисами для отслеживания прогресса или статуса персонажа/аккаунта в различных ситуациях.\n\nВероятно, Вам не нужно их отслеживать. Верно? Вы же не сумасшедший, я уверен ...",	-- TODO: verify it.
-		cn = "启用此选项可专门包含隐藏任务追踪（HQT）的完成情况。\n\nHQT 是对玩家不可见的任务 ID，游戏在后台用于监控角色/账号在各种情况下的进度或状态。\n\n你大概并不关心追踪这些，对吧？我想你应该没问题的。",
+		cn = "HQT 是 Hidden Quest Tracking（隐藏任务追踪）的缩写。启用后，ATT 会将隐藏任务计入完成度。\n\n这些任务 ID 对玩家不可见。游戏用它们在后台记录角色或账号的进度和状态。\n\n你大概并不关心追踪这些，对吧？我想你应该没问题的。",
 		tw = "啟用此選項將包含隱藏任務追蹤（HQT）的完成情況。\n\nHQT 是對玩家不可見的任務 ID，遊戲在後台用於監控角色/帳號在各種情況下的進度或狀態。\n\n你大概並不關心追蹤這些，對吧？我想你應該沒問題的。",
 	},
 })

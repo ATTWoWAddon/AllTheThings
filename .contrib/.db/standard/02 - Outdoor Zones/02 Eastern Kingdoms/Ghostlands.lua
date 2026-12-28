@@ -304,13 +304,13 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9487,	-- Arcane Reavers
 					qg = 16197,	-- Arcanist Vandril
 					coord = { 46.5, 28.4, GHOSTLANDS },
-					cost = {
-						{ "i", 2589, 15 },	-- Linen Cloth
-					},
 					classes = { MAGE },
 					races = { BLOODELF },
 					lvl = lvlsquish(15, 15, 1),
 					groups = {
+						objective(1, {	-- 0/15 Linen Cloth
+							cost = {{ "i", 2589, 15 }},	-- 15x Linen Cloth
+						}),
 						objective(2, {	-- 0/1 Spindleweb Silk Gland
 							provider = { "i", 23707 },	-- Spindleweb Silk Gland
 							crs = {
@@ -467,13 +467,13 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9138,	-- Suncrown Village
 					qg = 16253,	-- Master Chef Mouldier
 					coord = { 48.4, 30.9, GHOSTLANDS },
-					cost = {
-						{ "i", 22644, 5 },	-- Crunchy Spider Leg
-					},
 					races = HORDE_ONLY,
 					lvl = lvlsquish(12, 12, 1),
 					sym = {{ "select", "itemID", 22645 }},	-- Crunchy Spider Surprise
 					groups = {
+						objective(1, {	-- 0/5 Crunchy Spider Leg
+							cost = {{ "i", 22644, 5 }},	-- 5x Crunchy Spider Leg
+						}),
 						i(22647),	-- Recipe: Crunchy Spider Surprise (RECIPE!)
 					},
 				}),
@@ -686,7 +686,6 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 						9329,	-- The Forsaken [Non-Blood Elf Only]
 					},
 					qg = 16187,	-- Quartermaster Lymel <General Goods>
-					qg = 16187,	-- Quartermaster Lymel <General Goods>
 					qi = 22549,	-- Quartermaster Lymel's Bill of Lading
 					coord = { 47.3, 29.3, GHOSTLANDS },
 					races = { BLOODELF },
@@ -742,10 +741,8 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9162, {	-- Hints of the Past
 					sourceQuest = 9161,	-- The Traitor's Shadow
-					providers = {
-						{ "o", 181150 },	-- Dusty Journal
-						{ "i",  22706 },	-- Dar'Khan's Journal
-					},
+					provider = { "o", 181150 },	-- Dusty Journal
+					qi = 22706,	-- Dar'Khan's Journal (PQI!)
 					coord = { 79.6, 17.5, GHOSTLANDS },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
@@ -861,13 +858,13 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9216,	-- Rotting Hearts
 					qg = 16205,	-- Magistrix Aminel
 					coord = { 48.9, 31.3, GHOSTLANDS },
-					cost = {
-						{ "i", 22641, 10 },	-- Rotting Heart
-					},
 					races = HORDE_ONLY,
 					repeatable = true,
 					lvl = lvlsquish(15, 15, 1),
 					groups = {
+						objective(1, {	-- 0/10 Rotting Heart
+							cost = {{ "i", 22641, 10 }},	-- 10x Rotting Heart
+						}),
 						i(22779),	-- Scourgebane Draught
 					},
 				}),
@@ -875,13 +872,13 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9218,	-- Spinal Dust
 					qg = 16205,	-- Magistrix Aminel
 					coord = { 48.9, 31.3, GHOSTLANDS },
-					cost = {
-						{ "i", 22642, 10 },	-- Spinal Dust
-					},
 					races = HORDE_ONLY,
 					repeatable = true,
 					lvl = lvlsquish(15, 15, 1),
 					groups = {
+						objective(1, {	-- 0/10 Spinal Dust
+							cost = {{ "i", 22642, 10 }},	-- 10x Spinal Dust
+						}),
 						i(22778),	-- Scourgebane Infusion
 					},
 				}),
@@ -963,12 +960,12 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9155,	-- Down the Dead Scar
 					qg = 16205,	-- Magistrix Aminel
 					coord = { 48.9, 31.3, GHOSTLANDS },
-					cost = {
-						{ "i", 22641, 10 },	-- Rotting Heart
-					},
 					races = HORDE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
 					groups = {
+						objective(1, {	-- 0/10 Rotting Heart
+							cost = {{ "i", 22641, 10 }},	-- 10x Rotting Heart
+						}),
 						i(22779),	-- Scourgebane Draught
 					},
 				}),
@@ -1022,12 +1019,12 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9155,	-- Down the Dead Scar
 					qg = 16205,	-- Magistrix Aminel
 					coord = { 48.9, 31.3, GHOSTLANDS },
-					cost = {
-						{ "i", 22642, 10 },	-- Spinal Dust
-					},
 					races = HORDE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
 					groups = {
+						objective(1, {	-- 0/10 Spinal Dust
+							cost = {{ "i", 22642, 10 }},	-- 10x Spinal Dust
+						}),
 						i(22778),	-- Scourgebane Infusion
 					},
 				}),
@@ -1089,7 +1086,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(9, 9, 1),
 				}),
 				q(9175, {	-- The Lady's Necklace
-					provider = { "i", 22597 },	-- The Lady's Necklace
+					qs = 22597,	-- The Lady's Necklace (QS!)
 					races = HORDE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
 				}),

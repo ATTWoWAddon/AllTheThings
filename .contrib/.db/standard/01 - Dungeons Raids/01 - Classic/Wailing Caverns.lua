@@ -62,7 +62,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					q(1487, {	-- Deviate Eradication
 						qg = 5768,	-- Ebru <Disciple of Naralex>
-						coord = { 46.0, 35.7, THE_BARRENS },
+						coords = {
+							{ 46.0, 35.7, THE_BARRENS },
+							-- #if BEFORE CATA
+							{ 51.9, 55.4, KALIMDOR },	-- The cave reports the Kalimdor map
+							-- #endif
+						},
 						timeline = { REMOVED_4_0_3 },
 						lvl = 15,
 						groups = {
@@ -85,7 +90,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					q(1486, {	-- Deviate Hides
 						qg = 5767,	-- Nalpak <Disciple of Naralex>
-						coord = { 46.0, 35.7, THE_BARRENS },
+						coords = {
+							{ 46.0, 35.7, THE_BARRENS },
+							-- #if BEFORE CATA
+							{ 51.9, 55.4, KALIMDOR },	-- The cave reports the Kalimdor map
+							-- #endif
+						},
 						timeline = { REMOVED_4_0_3 },
 						lvl = 13,
 						groups = {
@@ -174,7 +184,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					q(1490, {	-- Nara Wildmane
 						sourceQuest = 1489,	-- Hamuul Runetotem
 						qg = 5769,	-- Arch Druid Hamuul Runetotem
-						coord = { 74.7, 30.2, THUNDER_BLUFF },
+						coord = { 78.4, 28.4, THUNDER_BLUFF },
 						timeline = { REMOVED_4_0_3 },
 						races = HORDE_ONLY,
 						lvl = 10,
@@ -226,16 +236,26 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					q(6981, {	-- The Glowing Shard
-						provider = { "i", 10441 },	-- Glowing Shard
+						qs = 10441,	-- Glowing Shard (QS!)
 						qg = 3442,	-- Sputtervalve <Tinkers' Union>
 						coord = { 63.0, 37.2, THE_BARRENS },
 						timeline = { REMOVED_4_0_3 },
+						groups = {
+							objective(1, {	-- 0/1 Speak with someone in Ratchet about the Glowing Shard
+								provider = { "i", 10441 },	-- Glowing Shard
+							}),
+						},
 					}),
 				},
 			}),
 			n(VENDORS, {
 				n(5783, {	-- Kalldan Felmoon <Specialist Leatherworking Supplies>
-					coord = { 45.9, 35.7, THE_BARRENS },
+					coords = {
+						{ 45.9, 35.7, THE_BARRENS },
+						-- #if BEFORE CATA
+						{ 51.8, 55.4, KALIMDOR },	-- The cave reports the Kalimdor map
+						-- #endif
+					},
 					timeline = { REMOVED_4_0_3 },
 					groups = {
 						i(6474),	-- Pattern: Deviate Scale Cloak (RECIPE!)

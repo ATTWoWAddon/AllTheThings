@@ -389,6 +389,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				},
 			}),
 			q(95327, {	-- All's Well That Ends Well
+				sourceQuest = 95326,	-- The Big Payback
 				qg = 3945,	-- Caravaneer Ruzzgot
 				qi = 268810,	-- Ruzzgot's Shipment (PQI!)
 				coord = { 27.4, 74.1, MAP.STRANGLETHORN_VALE },
@@ -1577,10 +1578,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 			q(95162, {	-- Paletusk Harvesting
 				qg = 256728,	-- Na'zok
 				coord = { 70.6, 28.0, MAP.RIVERGLADES },
-				cost = { { "i", 769, 10 } },	-- Chunk of Boar Meat
 				races = HORDE_ONLY,
 				lvl = 38,
 				groups = {
+					objective(1, {	-- 0/10 Chunk of Boar Meat
+						cost = {{ "i", 769, 10 }},	-- 10x Chunk of Boar Meat
+					}),
 					i(274977),	-- Recipe: Plain Ol' Paletusk
 				},
 			}),
@@ -1980,10 +1983,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				sourceQuestNumRequired = 1,
 				qg = 263440,	-- Hamur
 				coord = { 67.2, 21.6, MAP.RIVERGLADES },
-				cost = { { "i", 3241, 10 } },	-- Heavy Weightstone
 				races = HORDE_ONLY,
 				lvl = 38,
 				groups = {
+					objective(1, {	-- 0/10 Heavy Weightstone
+						cost = {{ "i", 3241, 10 }},	-- 10x Heavy Weightstone
+					}),
 					i(251460),	-- Plans: Mithril Warhammer
 				},
 			}),
@@ -2064,17 +2069,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				provider = { "o", 629761 },	-- Painted Hide
 				coord = { 72.3, 61.8, MAP.RIVERGLADES },
 				lvl = 38,
-			}),
-			q(95326, {	-- The Big Payback
-				provider = { "o", 630887 },	-- Venture Co. Ledger
-				coord = { 42.7, 18.5, MAP.STRANGLETHORN_VALE },
-				lvl = 36,
-				groups = {
-					objective(1, {	-- 0/1 Ruzzgot's Shipment
-						provider = { "i", 268810 },	-- Ruzzgot's Shipment
-						cr = 260429,	-- Venture Co. Agent
-					}),
-				},
 			}),
 			q(93976, {	-- The Goblin Trader
 				sourceQuest = 93788,	-- Borrowed Blades
@@ -2559,6 +2553,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 					2521,	-- Flamberge
 					2522,	-- Crescent Axe
 					2523,	-- Bullova
+					3108,	-- Heavy Throwing Dagger
 					2524,	-- Truncheon
 					2525,	-- War Hammer
 					2526,	-- Main Gauche
@@ -2641,6 +2636,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 					15326,	-- Gleaming Throwing Axe
 					4497,	-- Heavy Brown Bag
 					2519,	-- Heavy Shot
+					3108,	-- Heavy Throwing Dagger
 					1179,	-- Ice Cold Milk
 					11285,	-- Jagged Arrow
 					3107,	-- Keen Throwing Knife
@@ -2767,6 +2763,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				coord = { 78.3, 51.8, MAP.RIVERGLADES },
 				sym = { SymSelector.select("BMAH") },	-- Select BMAH header
 			}),
+			n(260343, {	-- Maka <General Goods>
+				coord = { 58.2, 45.8, MAP.RIVERGLADES },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(259860, {	-- Martha Wellsworth <General Goods>
 				coord = { 64.2, 84.0, MAP.RIVERGLADES },
 				races = ALLIANCE_ONLY,
@@ -2777,6 +2785,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 					15326,	-- Gleaming Throwing Axe
 					4497,	-- Heavy Brown Bag
 					2519,	-- Heavy Shot
+					3108,	-- Heavy Throwing Dagger
 					1179,	-- Ice Cold Milk
 					11285,	-- Jagged Arrow
 					3107,	-- Keen Throwing Knife

@@ -133,9 +133,13 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 2741,	-- The Super Egg-O-Matic
 				qg = 7763,	-- Curgle Cranklehop
 				coord = { 52.2, 26.8, MAP.TANARIS },
-				cost = { { "i", 8646, 1 } },	-- Bad Egg
 				repeatable = true,
 				lvl = 42,
+				groups = {
+					objective(1, {	-- 0/1 Bad Egg
+						cost = {{ "i", 8646, 1 }},	-- Bad Egg
+					}),
+				},
 			}),
 			q(7652, {	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
@@ -148,10 +152,12 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 2741,	-- The Super Egg-O-Matic
 				qg = 7763,	-- Curgle Cranklehop
 				coord = { 52.2, 26.8, MAP.TANARIS },
-				cost = { { "i", 8644, 1 } },	-- Fine Egg
 				repeatable = true,
 				lvl = 42,
 				groups = {
+					objective(1, {	-- 0/1 Fine Egg
+						cost = {{ "i", 8644, 1 }},	-- Fine Egg
+					}),
 					i(9540),	-- Box of Spells
 				},
 			}),
@@ -159,14 +165,16 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 2764,	-- Galvan's Finest Pupil
 				qg = 7804,	-- Trenton Lighthammer
 				coord = { 51.4, 28.7, MAP.TANARIS },
-				cost = {
-					{ "i", 7931, 2 },	-- Mithril Coif
-					{ "i", 7928, 1 },	-- Ornate Mithril Shoulders
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/2 Mithril Coif
+						cost = {{ "i", 7931, 2 }},	-- 2x Mithril Coif
+					}),
+					objective(2, {	-- 0/1 Ornate Mithril Shoulders
+						cost = {{ "i", 7928, 1 }},	-- Ornate Mithril Shoulders
+					}),
 					recipe(9980),	-- Ornate Mithril Helm
 				},
 			}),
@@ -174,10 +182,12 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 2741,	-- The Super Egg-O-Matic
 				qg = 7763,	-- Curgle Cranklehop
 				coord = { 52.2, 26.8, MAP.TANARIS },
-				cost = { { "i", 8643, 1 } },	-- Extraordinary Egg
 				repeatable = true,
 				lvl = 42,
 				groups = {
+					objective(1, {	-- 0/1 Extraordinary Egg
+						cost = {{ "i", 8643, 1 }},	-- Extraordinary Egg
+					}),
 					i(9541),	-- Box of Goodies
 				},
 			}),
@@ -185,21 +195,25 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 2741,	-- The Super Egg-O-Matic
 				qg = 7763,	-- Curgle Cranklehop
 				coord = { 52.2, 26.8, MAP.TANARIS },
-				cost = { { "i", 8645, 1 } },	-- Ordinary Egg
 				repeatable = true,
 				lvl = 42,
 				groups = {
+					objective(1, {	-- 0/1 Ordinary Egg
+						cost = {{ "i", 8645, 1 }},	-- Ordinary Egg
+					}),
 					i(9539),	-- Box of Rations
 				},
 			}),
 			q(841, {	-- Another Power Source?
 				qg = 7407,	-- Chief Engineer Bilgewhizzle <Gadgetzan Water Co.>
 				coord = { 52.4, 28.4, MAP.TANARIS },
-				cost = { { "i", 8483, 10 } },	-- Wastewander Water Pouch
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 38,
 				groups = {
+					objective(1, {	-- 0/10 Wastewander Water Pouch
+						cost = {{ "i", 8483, 10 }},	-- 10x Wastewander Water Pouch
+					}),
 					i(8524),	-- Model 4711-FTZ Power Source
 				},
 			}),
@@ -259,15 +273,19 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 					8125,	-- Dirge Quikcleave
 				},
 				coord = { 52.6, 28.1, MAP.TANARIS },
-				cost = {
-					{ "i", 12207, 12 },	-- Giant Egg
-					{ "i", 7974, 10 },	-- Zesty Clam Meat
-					{ "i", 8932, 20 },	-- Alterac Swiss
-				},
 				requireSkill = COOKING,
 				learnedAt = 225,
 				lvl = 35,
 				groups = {
+					objective(1, {	-- 0/12 Giant Egg
+						cost = {{ "i", 12207, 12 }},	-- 12x Giant Egg
+					}),
+					objective(2, {	-- 0/10 Zesty Clam Meat
+						cost = {{ "i", 7974, 10 }},	-- 10x Zesty Clam Meat
+					}),
+					objective(3, {	-- 0/20 Alterac Swiss
+						cost = {{ "i", 8932, 20 }},	-- 20x Alterac Swiss
+					}),
 					i(16971),	-- Clamlette Surprise
 					recipe(18260, {	-- Cooking (Artisan)
 						rank = 4,
@@ -279,7 +297,6 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				provider = { "o", 142189 },	-- Inconspicuous Landmark
 				coord = { 55.4, 92.2, MAP.TANARIS },
 				cost = {
-					{ "i", 9275, 1 },	-- Cuergo's Key
 					{ "i", 9251, 1 },	-- Upper Map Fragment
 					{ "i", 9253, 1 },	-- Middle Map Fragment
 					{ "i", 9252, 1 },	-- Lower Map Fragment
@@ -288,7 +305,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/1 Cuergo's Key
-						provider = { "i", 9275 },	-- Cuergo's Key
+						cost = {{ "i", 9275, 1 }},	-- Cuergo's Key
 						crs = {
 							7899,	-- Treasure Hunting Pirate
 							7901,	-- Treasure Hunting Swashbuckler
@@ -455,11 +472,13 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, MAP.TANARIS },
-				cost = { { "i", 12359, 20 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Thorium Bar
+						cost = {{ "i", 12359, 20 }},	-- 20x Thorium Bar
+					}),
 					i(12688),	-- Plans: Imperial Plate Belt (RECIPE!)
 				},
 			}),
@@ -467,11 +486,13 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, MAP.TANARIS },
-				cost = { { "i", 12359, 40 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/40 Thorium Bar
+						cost = {{ "i", 12359, 40 }},	-- 40x Thorium Bar
+					}),
 					i(12700),	-- Plans: Imperial Plate Boots (RECIPE!)
 				},
 			}),
@@ -479,11 +500,13 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, MAP.TANARIS },
-				cost = { { "i", 12359, 20 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Thorium Bar
+						cost = {{ "i", 12359, 20 }},	-- 20x Thorium Bar
+					}),
 					i(12690),	-- Plans: Imperial Plate Bracers (RECIPE!)
 				},
 			}),
@@ -491,11 +514,13 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, MAP.TANARIS },
-				cost = { { "i", 12359, 60 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/60 Thorium Bar
+						cost = {{ "i", 12359, 60 }},	-- 60x Thorium Bar
+					}),
 					i(12705),	-- Plans: Imperial Plate Chest (RECIPE!)
 				},
 			}),
@@ -503,11 +528,13 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, MAP.TANARIS },
-				cost = { { "i", 12359, 50 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/50 Thorium Bar
+						cost = {{ "i", 12359, 50 }},	-- 50x Thorium Bar
+					}),
 					i(12701),	-- Plans: Imperial Plate Helm (RECIPE!)
 				},
 			}),
@@ -515,11 +542,13 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, MAP.TANARIS },
-				cost = { { "i", 12359, 60 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/60 Thorium Bar
+						cost = {{ "i", 12359, 60 }},	-- 60x Thorium Bar
+					}),
 					i(12715),	-- Plans: Imperial Plate Leggings (RECIPE!)
 				},
 			}),
@@ -527,11 +556,13 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 7652,	-- A Blue Light Bargain
 				qg = 14567,	-- Derotain Mudsipper
 				coord = { 51.4, 28.7, MAP.TANARIS },
-				cost = { { "i", 12359, 20 } },	-- Thorium Bar
 				requireSkill = BLACKSMITHING,
 				learnedAt = 265,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Thorium Bar
+						cost = {{ "i", 12359, 20 }},	-- 20x Thorium Bar
+					}),
 					i(12687),	-- Plans: Imperial Plate Shoulders (RECIPE!)
 				},
 			}),
@@ -557,10 +588,8 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			}),
 			q(3914, {	-- Linken's Sword
 				sourceQuest = 3913,	-- A Grave Situation
-				providers = {
-					{ "o", 148504 },	-- A Conspicuous Gravestone
-					{ "i",  11162 },	-- Linken's Superior Sword
-				},
+				provider = { "o", 148504 },	-- A Conspicuous Gravestone
+				qi = 11162,	-- Linken's Superior Sword (PQI!)
 				coord = { 53.9, 29.0, MAP.TANARIS },
 				maps = { MAP.UNGORO_CRATER },
 				lvl = 47,
@@ -822,10 +851,12 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 243,	-- Into the Field
 				qg = 7407,	-- Chief Engineer Bilgewhizzle <Gadgetzan Water Co.>
 				coord = { 52.4, 28.4, MAP.TANARIS },
-				cost = { { "i", 8483, 5 } },	-- Wastewander Water Pouch
 				races = HORDE_ONLY,
 				lvl = 38,
 				groups = {
+					objective(1, {	-- 0/5 Wastewander Water Pouch
+						cost = {{ "i", 8483, 5 }},	-- 5x Wastewander Water Pouch
+					}),
 					i(8524),	-- Model 4711-FTZ Power Source
 				},
 			}),
@@ -974,14 +1005,16 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 2764,	-- Galvan's Finest Pupil
 				qg = 7804,	-- Trenton Lighthammer
 				coord = { 51.4, 28.7, MAP.TANARIS },
-				cost = {
-					{ "i", 7930, 2 },	-- Heavy Mithril Breastplate
-					{ "i", 7927, 1 },	-- Ornate Mithril Gloves
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/2 Heavy Mithril Breastplate
+						cost = {{ "i", 7930, 2 }},	-- 2x Heavy Mithril Breastplate
+					}),
+					objective(2, {	-- 0/1 Ornate Mithril Gloves
+						cost = {{ "i", 7927, 1 }},	-- Ornate Mithril Gloves
+					}),
 					recipe(9972),	-- Ornate Mithril Breastplate
 				},
 			}),
@@ -1003,8 +1036,10 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Nixx's Pledge of Secrecy
-						provider = { "i", 11270 },	-- Nixx's Pledge of Secrecy
-						cost = { { "i", 10792, 1 } },	-- Nixx's Pledge of Secrecy
+						providers = {
+							{ "i", 11270 },	-- Nixx's Pledge of Secrecy
+							{ "i", 10792 },	-- Nixx's Pledge of Secrecy
+						},
 					}),
 				},
 			}),
@@ -1058,9 +1093,11 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				provider = { "o", 142071 },	-- Egg-O-Matic
 				coord = { 52.4, 27.0, MAP.TANARIS },
 				maps = { MAP.FERALAS },
-				cost = { { "i", 8564, 1 } },	-- Hippogryph Egg
 				lvl = 42,
 				groups = {
+					objective(1, {	-- 0/1 Hippogryph Egg
+						cost = {{ "i", 8564, 1 }},	-- Hippogryph Egg
+					}),
 					i(8647, {	-- Egg Crate
 						groups = {
 							i(8646),	-- Bad Egg
@@ -1076,10 +1113,12 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				provider = { "o", 142071 },	-- Egg-O-Matic
 				coord = { 52.4, 27.0, MAP.TANARIS },
 				maps = { MAP.FERALAS },
-				cost = { { "i", 8564, 1 } },	-- Hippogryph Egg
 				repeatable = true,
 				lvl = 42,
 				groups = {
+					objective(1, {	-- 0/1 Hippogryph Egg
+						cost = {{ "i", 8564, 1 }},	-- Hippogryph Egg
+					}),
 					i(8647, {	-- Egg Crate
 						groups = {
 							i(8646),	-- Bad Egg
@@ -1124,13 +1163,15 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 2764,	-- Galvan's Finest Pupil
 				qg = 7804,	-- Trenton Lighthammer
 				coord = { 51.4, 28.7, MAP.TANARIS },
-				cost = {
-					{ "i", 7933, 2 },	-- Heavy Mithril Boots
-					{ "i", 7926, 1 },	-- Ornate Mithril Pants
-				},
 				requireSkill = BLACKSMITHING,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/2 Heavy Mithril Boots
+						cost = {{ "i", 7933, 2 }},	-- 2x Heavy Mithril Boots
+					}),
+					objective(2, {	-- 0/1 Ornate Mithril Pants
+						cost = {{ "i", 7926, 1 }},	-- Ornate Mithril Pants
+					}),
 					recipe(9979),	-- Ornate Mithril Boots
 				},
 			}),
@@ -1214,12 +1255,16 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				qg = 16417,	-- Rumsen Fizzlebrack
 				coord = { 50.4, 26.2, MAP.TANARIS },
 				maxReputation = { FACTION_GADGETZAN, NEUTRAL },	-- Gadgetzan, must be less than Neutral
-				cost = {
-					{ "i", 4338, 40 },	-- Mageweave Cloth
-					{ "i", 3466, 4 },	-- Strong Flux
-				},
 				repeatable = true,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/40 Mageweave Cloth
+						cost = {{ "i", 4338, 40 }},	-- 40x Mageweave Cloth
+					}),
+					objective(2, {	-- 0/4 Strong Flux
+						cost = {{ "i", 3466, 4 }},	-- 4x Strong Flux
+					}),
+				},
 			}),
 			q(1690, {	-- Wastewander Justice
 				qg = 7407,	-- Chief Engineer Bilgewhizzle
@@ -1237,9 +1282,11 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			q(1707, {	-- Water Pouch Bounty
 				qg = 7408,	-- Spigot Operator Luglunket
 				coord = { 52.4, 28.4, MAP.TANARIS },
-				cost = { { "i", 8483, 5 } },	-- Wastewander Water Pouch
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/5 Wastewander Water Pouch
+						cost = {{ "i", 8483, 5 }},	-- 5x Wastewander Water Pouch
+					}),
 					i(8484),	-- Gadgetzan Water Co. Care Package
 				},
 			}),
@@ -1247,10 +1294,12 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				sourceQuest = 1707,	-- Water Pouch Bounty
 				qg = 7408,	-- Spigot Operator Luglunket
 				coord = { 52.4, 28.4, MAP.TANARIS },
-				cost = { { "i", 8483, 5 } },	-- Wastewander Water Pouch
 				repeatable = true,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/5 Wastewander Water Pouch
+						cost = {{ "i", 8483, 5 }},	-- 5x Wastewander Water Pouch
+					}),
 					i(8484),	-- Gadgetzan Water Co. Care Package
 				},
 			}),
@@ -1367,6 +1416,21 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 					}),
 				},
 			}),
+			n(8206, {	-- Soul of Tanaris
+				coords = {
+					{ 49.8, 33.6, MAP.TANARIS },
+					{ 50.6, 40.4, MAP.TANARIS },
+					{ 52.6, 44.4, MAP.TANARIS },
+					{ 52.8, 49.6, MAP.TANARIS },
+					{ 55.6, 45.4, MAP.TANARIS },
+					{ 57.6, 49.2, MAP.TANARIS },
+				},
+				groups = {
+					i(286556, {	-- Winds of Tanaris
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
 			n(8199, {	-- Warleader Krazzilak
 				coords = {
 					{ 37.0, 24.2, MAP.TANARIS },
@@ -1380,6 +1444,17 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 				},
+			}),
+			n(222243, {	-- Zopilote
+				coords = {
+					{ 43.0, 32.6, MAP.TANARIS },
+					{ 46.3, 30.5, MAP.TANARIS },
+					{ 47.4, 31.7, MAP.TANARIS },
+					{ 51.0, 35.0, MAP.TANARIS },
+					{ 55.6, 40.0, MAP.TANARIS },
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				isBounty = true,
 			}),
 		}),
 		n(TREASURES, {
@@ -1478,6 +1553,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 					15326,	-- Gleaming Throwing Axe
 					4497,	-- Heavy Brown Bag
 					2519,	-- Heavy Shot
+					3108,	-- Heavy Throwing Dagger
 					1179,	-- Ice Cold Milk
 					11285,	-- Jagged Arrow
 					3107,	-- Keen Throwing Knife

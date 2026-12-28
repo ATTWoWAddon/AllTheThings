@@ -69,11 +69,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 			q(4449, {	-- Caught!
 				provider = { "o", 173265 },	-- Wooden Outhouse
 				coord = { 65.5, 62.2, MAP.SEARING_GORGE },
-				cost = { { "i", 4306, 15 } },	-- Silk Cloth
 				lvl = 43,
 				groups = {
 					objective(1, {	-- 0/8 Dark Iron Geologist
 						provider = { "n", 5839 },	-- Dark Iron Geologist
+					}),
+					objective(2, {	-- 0/15 Silk Cloth
+						cost = {{ "i", 4306, 15 }},	-- 15x Silk Cloth
 					}),
 				},
 			}),
@@ -153,11 +155,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 				maxReputation = {
 					FACTION_THORIUM_BROTHERHOOD, HONORED,
 				},
-				cost = {
-					{ "i", 18945, 4 },	-- Dark Iron Residue
-				},
 				repeatable = true,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/4 Dark Iron Residue
+						cost = {{ "i", 18945, 4 }},	-- 4x Dark Iron Residue
+					}),
+				},
 			}),
 			--]]
 			q(93162, {	-- Head of the Obliterator
@@ -288,10 +292,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 			}),
 			q(3372, {	-- Release Them
 				sourceQuest = 3371,	-- Dwarven Justice
-				providers = {
-					{ "o", 148498 },	-- Altar of Suntara
-					{ "n",   8417 },	-- Dying Archaeologist
-				},
+				qg = 8417,	-- Dying Archaeologist
+				provider = { "o", 148498 },	-- Altar of Suntara
 				coord = { 41.2, 25.6, MAP.SEARING_GORGE },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
@@ -312,13 +314,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 				coord = { 38.8, 28.5, MAP.SEARING_GORGE },
 				minReputation = { FACTION_THORIUM_BROTHERHOOD, NEUTRAL },
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, FRIENDLY },
-				cost = {
-					{ "i", 18944, 2 },	-- Incendosaur Scale
-					{ "i", 4234, 10 },	-- Heavy Leather
-					{ "i", 3857, 1 },	-- Coal
-				},
 				repeatable = true,
 				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/2 Incendosaur Scale
+						cost = {{ "i", 18944, 2 }},	-- 2x Incendosaur Scale
+					}),
+					objective(2, {	-- 0/10 Heavy Leather
+						cost = {{ "i", 4234, 10 }},	-- 10x Heavy Leather
+					}),
+					objective(3, {	-- 0/1 Coal
+						cost = {{ "i", 3857, 1 }},	-- Coal
+					}),
+				},
 			}),
 			q(8241, {	-- Restoring Fiery Flux Supplies via Iron
 				sourceQuest = 7722,	-- What the Flux?
@@ -326,13 +334,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 				coord = { 38.8, 28.5, MAP.SEARING_GORGE },
 				minReputation = { FACTION_THORIUM_BROTHERHOOD, NEUTRAL },
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, FRIENDLY },
-				cost = {
-					{ "i", 18944, 2 },	-- Incendosaur Scale
-					{ "i", 3575, 4 },	-- Iron Bar
-					{ "i", 3857, 1 },	-- Coal
-				},
 				repeatable = true,
 				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/2 Incendosaur Scale
+						cost = {{ "i", 18944, 2 }},	-- 2x Incendosaur Scale
+					}),
+					objective(2, {	-- 0/4 Iron Bar
+						cost = {{ "i", 3575, 4 }},	-- 4x Iron Bar
+					}),
+					objective(3, {	-- 0/1 Coal
+						cost = {{ "i", 3857, 1 }},	-- Coal
+					}),
+				},
 			}),
 			q(7736, {	-- Restoring Fiery Flux Supplies via Kingsblood
 				sourceQuest = 7722,	-- What the Flux?
@@ -340,13 +354,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 				coord = { 38.8, 28.5, MAP.SEARING_GORGE },
 				minReputation = { FACTION_THORIUM_BROTHERHOOD, NEUTRAL },
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, FRIENDLY },
-				cost = {
-					{ "i", 18944, 2 },	-- Incendosaur Scale
-					{ "i", 3356, 4 },	-- Kingsblood
-					{ "i", 3857, 1 },	-- Coal
-				},
 				repeatable = true,
 				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/2 Incendosaur Scale
+						cost = {{ "i", 18944, 2 }},	-- 2x Incendosaur Scale
+					}),
+					objective(2, {	-- 0/4 Kingsblood
+						cost = {{ "i", 3356, 4 }},	-- 4x Kingsblood
+					}),
+					objective(3, {	-- 0/1 Coal
+						cost = {{ "i", 3857, 1 }},	-- Coal
+					}),
+				},
 			}),
 			--]]
 			q(3566, {	-- Rise, Obsidion!
@@ -382,28 +402,28 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 							{ "i",  10515 },	-- Torch of Retribution
 							{ "o", 149025 },	-- Sentry Brazier
 						},
-						coord = { 33.0, 60.0, MAP.SEARING_GORGE },
+						coord = { 35.7, 60.7, MAP.SEARING_GORGE },
 					}),
 					objective(2, {	-- Southern Tower Ablaze
 						providers = {
 							{ "i",  10515 },	-- Torch of Retribution
 							{ "o", 149030 },	-- Sentry Brazier
 						},
-						coord = { 44.0, 60.0, MAP.SEARING_GORGE },
+						coord = { 43.8, 61.0, MAP.SEARING_GORGE },
 					}),
 					objective(3, {	-- Eastern Tower Ablaze
 						providers = {
 							{ "i",  10515 },	-- Torch of Retribution
 							{ "o", 149031 },	-- Sentry Brazier
 						},
-						coord = { 50.0, 55.0, MAP.SEARING_GORGE },
+						coord = { 49.8, 54.8, MAP.SEARING_GORGE },
 					}),
 					objective(4, {	-- Northern Tower Ablaze
 						providers = {
 							{ "i",  10515 },	-- Torch of Retribution
 							{ "o", 149032 },	-- Sentry Brazier
 						},
-						coord = { 33.0, 54.0, MAP.SEARING_GORGE },
+						coord = { 33.4, 54.5, MAP.SEARING_GORGE },
 					}),
 					i(10742),	-- Dragonflight Leggings
 					i(10743),	-- Drakefire Headguard
@@ -457,10 +477,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 			q(3368, {	-- Suntara Stones (2/2)
 				description = "The Singed Letter will be on the ground after you finish escorting Dorius Stonetender.",
 				sourceQuest = 3367,	-- Suntara Stones (1/2)
-				providers = {
-					{ "i",  10443 },	-- Singed Letter
-					{ "o", 175704 },	-- Singed Letter
-				},
+				provider = { "o", 175704 },	-- Singed Letter
+				qs = 10443,	-- Singed Letter (QS!)
 				coord = { 74.5, 19.3, MAP.SEARING_GORGE },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
@@ -530,11 +548,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 			}),
 			q(3454, {	-- The Torch of Retribution (2/2)
 				sourceQuest = 3453,	-- The Torch of Retribution (1/2)
-				providers = {
-					{ "n",   8479 },	-- Velarok Windblade
-					{ "o", 149047 },	-- Torch of Retribution
-					{ "i",  10515 },	-- Torch of Retribution
-				},
+				qg = 8479,	-- Velarok Windblade
+				provider = { "o", 149047 },	-- Torch of Retribution
+				qi = 10515,	-- Torch of Retribution (PQI!)
 				coord = { 39.1, 39.0, MAP.SEARING_GORGE },
 				lvl = 40,
 			}),
@@ -574,10 +590,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 			}),
 			q(3481, {	-- Trinkets...
 				sourceQuest = 3463,	-- Set Them Ablaze!
-				providers = {
-					{ "o", 149502 },	-- Hoard of the Black Dragonflight
-					{ "i",  10569 },	-- Hoard of the Black Dragonflight
-				},
+				provider = { "o", 149502 },	-- Hoard of the Black Dragonflight
+				qi = 10569,	-- Hoard of the Black Dragonflight (PQI!)
 				coord = { 39.0, 38.9, MAP.SEARING_GORGE },
 				lvl = 40,
 				groups = {

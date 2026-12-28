@@ -21,8 +21,10 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					sourceQuest = 38286,	-- Eye of Azshara: Wrath of Azshara
 					qg = 106780,	-- Tidestone of Golganneth
 					modelScale = 3,
-					qi = 137206,	-- Tidestone of Golganneth (QI!)
 					groups = {
+						objective(1, {	-- 0/1 Central Dalaran teleport used
+							provider = { "i", 137206 },	-- Tidestone of Golganneth
+						}),
 						i(140624),	-- Bitterbrine Binding
 						i(140623),	-- Brightscale Waistguard
 						i(140622),	-- Hardshell Greatbelt
@@ -34,27 +36,65 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(42723, {	-- Eye of Azshara: A Tough Shell
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Jaggen-Ra
+							provider = { "n", 101467 },	-- Jaggen-Ra <Stepping Stone>
+						}),
+						objective(2, {	-- 0/1 Wrath of Azshara slain
+							provider = { "n", 96028 },	-- Wrath of Azshara
+						}),
+					},
 				}),
 				q(42755, {	-- Eye of Azshara: Azsunian Pearls
 					isWorldQuest = true,
 					lvl = 110,
 					groups = {
-						o(251287, {	-- Massive Azsunian Pearl
-							i(138398),	-- Massive Azsunian Pearl (QI!)
+						objective(1, {	-- 0/5 Massive Azsunian Pearl
+							providers = {
+								{ "i", 138398 },	-- Massive Azsunian Pearl
+								{ "o", 251287 },	-- Massive Azsunian Pearl
+							},
+						}),
+						objective(2, {	-- 0/1 Wrath of Azshara slain
+							provider = { "n", 96028 },	-- Wrath of Azshara
 						}),
 					},
 				}),
 				q(42746, {	-- Eye of Azshara: Dread End
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Dread Captain Thedon
+							provider = { "n", 108543 },	-- Dread Captain Thedon
+						}),
+						objective(2, {	-- 0/1 Wrath of Azshara slain
+							provider = { "n", 96028 },	-- Wrath of Azshara
+						}),
+					},
 				}),
 				q(42713, {	-- Eye of Azshara: Slug It Out
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Shellmaw slain
+							provider = { "n", 91788 },	-- Shellmaw <Maw in a Shell>
+						}),
+						objective(2, {	-- 0/1 Wrath of Azshara slain
+							provider = { "n", 96028 },	-- Wrath of Azshara
+						}),
+					},
 				}),
 				q(42712, {	-- Eye of Azshara: Termination Claws
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Gom Crabbar slain
+							provider = { "n", 101411 },	-- Gom Crabbar <One Huge Claw>
+						}),
+						objective(2, {	-- 0/1 Wrath of Azshara slain
+							provider = { "n", 96028 },	-- Wrath of Azshara
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

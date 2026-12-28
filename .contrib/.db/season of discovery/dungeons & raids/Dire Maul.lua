@@ -171,14 +171,18 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 		n(QUESTS, {
 			q(1193, {	-- A Broken Trap
 				description = "Use the items on the Broken Trap to trap Guard Slip'kik. It takes a few seconds to finish fixing the trap.\n\nYou must activate this trap in order to do the Tribute Run.",
-				cost = {
-					{ "i", 15994, 1 },	-- Thorium Widget
-					{ "i", 3829, 1 },	-- Frost Oil
-				},
 				provider = { "o", 179485 },	-- Broken Trap
 				maps = GORDOK_COMMONS_MAPS,
 				repeatable = true,
 				lvl = 56,
+				groups = {
+					objective(1, {	-- 0/1 Thorium Widget
+						cost = {{ "i", 15994, 1 }},	-- Thorium Widget
+					}),
+					objective(2, {	-- 0/1 Frost Oil
+						cost = {{ "i", 3829, 1 }},	-- Frost Oil
+					}),
+				},
 			}),
 			q(7463, {	-- Arcane Refreshment
 				qg = 14368,	-- Lorekeeper Lydros
@@ -231,10 +235,10 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				lvl = 56,
 				groups = {
 					objective(1, {	-- 0/1 Sealed Reliquary of Purity
-						provider = { "i", 18540 },	-- Sealed Reliquary of Purity
-						cost = {
-							{ "i", 18539, 1 },	-- Reliquary of Purity
-							{ "i", 18501, 1 },	-- Felvine Shard
+						providers = {
+							{ "i", 18540 },	-- Sealed Reliquary of Purity
+							{ "i", 18539 },	-- Reliquary of Purity
+							{ "i", 18501 },	-- Felvine Shard
 						},
 					}),
 					i(18535),	-- Milli's Shield
@@ -242,10 +246,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(84550, {	-- Codex of Defense
-				providers = {
-					{ "i", 228692 },	-- Codex of Defense
-					{ "n",  14383 },	-- Lorekeeper Kildrath
-				},
+				qg = 14383,	-- Lorekeeper Kildrath
+				qs = 228692,	-- Codex of Defense (QS!)
 				timeline = { ADDED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { WARRIOR },
@@ -255,10 +257,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7499, {	-- Codex of Defense
-				providers = {
-					{ "i", 18357 },	-- Codex of Defense
-					{ "n", 14383 },	-- Lorekeeper Kildrath
-				},
+				qg = 14383,	-- Lorekeeper Kildrath
+				qs = 18357,	-- Codex of Defense (QS!)
 				timeline = { REMOVED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { WARRIOR },
@@ -393,26 +393,32 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 			}),
 			q(5525, {	-- Free Knot!
 				description = "Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",
-				cost = { { "i", 18250, 1 } },	-- Gordok Shackle Key
 				qg = 14338,	-- Knot Thimblejack
 				maps = GORDOK_COMMONS_MAPS,
 				lvl = 54,
+				groups = {
+					objective(1, {	-- 0/1 Gordok Shackle Key
+						cost = {{ "i", 18250, 1 }},	-- Gordok Shackle Key
+					}),
+				},
 			}),
 			q(7429, {	-- Free Knot! (repeatable)
 				description = "Freeing him gets you access to his Cache.\n\nNOTE: Do not free him until after you have finished your Tribute Run!",
-				cost = { { "i", 18250, 1 } },	-- Gordok Shackle Key
 				sourceQuest = 5525,	-- Free Knot!
 				qg = 14338,	-- Knot Thimblejack
 				maxReputation = { FACTION_STEAMWHEEDLE_CARTEL, EXALTED },
 				maps = GORDOK_COMMONS_MAPS,
 				repeatable = true,
 				lvl = 54,
+				groups = {
+					objective(1, {	-- 0/1 Gordok Shackle Key
+						cost = {{ "i", 18250, 1 }},	-- Gordok Shackle Key
+					}),
+				},
 			}),
 			q(7505, {	-- Frost Shock and You
-				providers = {
-					{ "i", 18363 },	-- Frost Shock and You
-					{ "n", 14381 },	-- Lorekeeper Javon
-				},
+				qg = 14381,	-- Lorekeeper Javon
+				qs = 18363,	-- Frost Shock and You (QS!)
 				maps = CAPITAL_GARDENS_MAPS,
 				races = HORDE_ONLY,
 				classes = { SHAMAN },
@@ -422,10 +428,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(84548, {	-- Garona: A Study on Stealth and Treachery
-				providers = {
-					{ "i", 228691 },	-- Garona: A Study on Stealth and Treachery
-					{ "n",  14383 },	-- Lorekeeper Kildrath
-				},
+				qg = 14383,	-- Lorekeeper Kildrath
+				qs = 228691,	-- Garona: A Study on Stealth and Treachery (QS!)
 				timeline = { ADDED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { ROGUE },
@@ -435,10 +439,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7498, {	-- Garona: A Study on Stealth and Treachery
-				providers = {
-					{ "i", 18356 },	-- Garona: A Study on Stealth and Treachery
-					{ "n", 14383 },	-- Lorekeeper Kildrath
-				},
+				qg = 14383,	-- Lorekeeper Kildrath
+				qs = 18356,	-- Garona: A Study on Stealth and Treachery (QS!)
 				timeline = { REMOVED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { ROGUE },
@@ -448,10 +450,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7502, {	-- Harnessing Shadows
-				providers = {
-					{ "i", 18360 },	-- Harnessing Shadows
-					{ "n", 14382 },	-- Lorekeeper Mykos
-				},
+				qg = 14382,	-- Lorekeeper Mykos
+				qs = 18360,	-- Harnessing Shadows (QS!)
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { WARLOCK },
 				lvl = 54,
@@ -460,10 +460,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7504, {	-- Holy Bologna: What the Light Won't Tell You
-				providers = {
-					{ "i", 18362 },	-- Holy Bologna: What the Light Won't Tell You
-					{ "n", 14381 },	-- Lorekeeper Javon
-				},
+				qg = 14381,	-- Lorekeeper Javon
+				qs = 18362,	-- Holy Bologna: What the Light Won't Tell You (QS!)
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { PRIEST },
 				lvl = 54,
@@ -507,15 +505,21 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				qg = 14368,	-- Lorekeeper Lydros
 				maxReputation = { FACTION_SHENDRALAR, EXALTED },
 				maps = CAPITAL_GARDENS_MAPS,
-				cost = {
-					{ "i", 18333, 1 },	-- Libram of Focus
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-					{ "i", 14344, 4 },	-- Large Brilliant Shard
-					{ "i", 12753, 2 },	-- Skin of Shadow
-				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Libram of Focus
+						cost = {{ "i", 18333, 1 }},	-- Libram of Focus
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+					objective(3, {	-- 0/4 Large Brilliant Shard
+						cost = {{ "i", 14344, 4 }},	-- 4x Large Brilliant Shard
+					}),
+					objective(4, {	-- 0/2 Skin of Shadow
+						cost = {{ "i", 12753, 2 }},	-- 2x Skin of Shadow
+					}),
 					i(18330),	-- Arcanum of Focus
 				},
 			}),
@@ -527,15 +531,21 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				qg = 14368,	-- Lorekeeper Lydros
 				maxReputation = { FACTION_SHENDRALAR, EXALTED },
 				maps = CAPITAL_GARDENS_MAPS,
-				cost = {
-					{ "i", 18334, 1 },	-- Libram of Protection
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-					{ "i", 14344, 2 },	-- Large Brilliant Shard
-					{ "i", 12735, 1 },	-- Frayed Abomination Stitching
-				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Libram of Protection
+						cost = {{ "i", 18334, 1 }},	-- Libram of Protection
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+					objective(3, {	-- 0/2 Large Brilliant Shard
+						cost = {{ "i", 14344, 2 }},	-- 2x Large Brilliant Shard
+					}),
+					objective(4, {	-- 0/1 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 1 }},	-- Frayed Abomination Stitching
+					}),
 					i(18331),	-- Arcanum of Protection
 				},
 			}),
@@ -547,15 +557,21 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				qg = 14368,	-- Lorekeeper Lydros
 				maxReputation = { FACTION_SHENDRALAR, EXALTED },
 				maps = CAPITAL_GARDENS_MAPS,
-				cost = {
-					{ "i", 18332, 1 },	-- Libram of Rapidity
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-					{ "i", 14344, 2 },	-- Large Brilliant Shard
-					{ "i", 12938, 2 },	-- Blood of Heroes
-				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Libram of Rapidity
+						cost = {{ "i", 18332, 1 }},	-- Libram of Rapidity
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+					objective(3, {	-- 0/2 Large Brilliant Shard
+						cost = {{ "i", 14344, 2 }},	-- 2x Large Brilliant Shard
+					}),
+					objective(4, {	-- 0/2 Blood of Heroes
+						cost = {{ "i", 12938, 2 }},	-- 2x Blood of Heroes
+					}),
 					i(18329),	-- Arcanum of Rapidity
 				},
 			}),
@@ -573,10 +589,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(84549, {	-- The Arcanist's Cookbook
-				providers = {
-					{ "i", 228693 },	-- The Arcanist's Cookbook
-					{ "n",  14383 },	-- Lorekeeper Kildrath
-				},
+				qg = 14383,	-- Lorekeeper Kildrath
+				qs = 228693,	-- The Arcanist's Cookbook (QS!)
 				timeline = { ADDED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { MAGE },
@@ -586,10 +600,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7500, {	-- The Arcanist's Cookbook
-				providers = {
-					{ "i", 18358 },	-- The Arcanist's Cookbook
-					{ "n", 14383 },	-- Lorekeeper Kildrath
-				},
+				qg = 14383,	-- Lorekeeper Kildrath
+				qs = 18358,	-- The Arcanist's Cookbook (QS!)
 				timeline = { REMOVED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { MAGE },
@@ -599,10 +611,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7506, {	-- The Emerald Dream...
-				providers = {
-					{ "i", 18364 },	-- The Emerald Dream
-					{ "n", 14381 },	-- Lorekeeper Javon
-				},
+				qg = 14381,	-- Lorekeeper Javon
+				qs = 18364,	-- The Emerald Dream (QS!)
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { DRUID },
 				lvl = 54,
@@ -613,14 +623,20 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 			q(5518, {	-- The Gordok Ogre Suit
 				qg = 14338,	-- Knot Thimblejack
 				maps = GORDOK_COMMONS_MAPS,
-				cost = {
-					{ "i", 14048, 4 },	-- Bolt of Runecloth
-					{ "i", 8170, 8 },	-- Rugged Leather
-					{ "i", 14341, 2 },	-- Rune Thread
-					{ "i", 18240, 1 },	-- Ogre Tannin
-				},
 				lvl = 56,
 				groups = {
+					objective(1, {	-- 0/4 Bolt of Runecloth
+						cost = {{ "i", 14048, 4 }},	-- 4x Bolt of Runecloth
+					}),
+					objective(2, {	-- 0/8 Rugged Leather
+						cost = {{ "i", 8170, 8 }},	-- 8x Rugged Leather
+					}),
+					objective(3, {	-- 0/2 Rune Thread
+						cost = {{ "i", 14341, 2 }},	-- 2x Rune Thread
+					}),
+					objective(4, {	-- 0/1 Ogre Tannin
+						cost = {{ "i", 18240, 1 }},	-- Ogre Tannin
+					}),
 					r(22813, {	-- Gordok Ogre Suit
 						requireSkill = TAILORING,
 					}),
@@ -637,15 +653,23 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				qg = 14338,	-- Knot Thimblejack
 				maxReputation = { FACTION_STEAMWHEEDLE_CARTEL, EXALTED },
 				maps = GORDOK_COMMONS_MAPS,
-				cost = {
-					{ "i", 14048, 4 },	-- Bolt of Runecloth
-					{ "i", 8170, 8 },	-- Rugged Leather
-					{ "i", 14341, 2 },	-- Rune Thread
-					{ "i", 18240, 1 },	-- Ogre Tannin
-				},
 				repeatable = true,
 				lvl = 56,
 				sym = {{ "select", "itemID", 18258 }},	-- Gordok Ogre Suit
+				groups = {
+					objective(1, {	-- 0/4 Bolt of Runecloth
+						cost = {{ "i", 14048, 4 }},	-- 4x Bolt of Runecloth
+					}),
+					objective(2, {	-- 0/8 Rugged Leather
+						cost = {{ "i", 8170, 8 }},	-- 8x Rugged Leather
+					}),
+					objective(3, {	-- 0/2 Rune Thread
+						cost = {{ "i", 14341, 2 }},	-- 2x Rune Thread
+					}),
+					objective(4, {	-- 0/1 Ogre Tannin
+						cost = {{ "i", 18240, 1 }},	-- Ogre Tannin
+					}),
+				},
 			}),
 			q(5528, {	-- The Gordok Taste Test
 				description = "With Stomper Kreeg left alive, kill |cFFFFD700King Gordok|r to become king, and then return to the courtyard.\n\nHe sells these items after you have completed the quest and if you are Friendly with him.",
@@ -658,10 +682,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				}},
 			}),
 			q(7503, {	-- The Greatest Race of Hunters
-				providers = {
-					{ "i", 18361 },	-- The Greatest Race of Hunters
-					{ "n", 14382 },	-- Lorekeeper Mykos
-				},
+				qg = 14382,	-- Lorekeeper Mykos
+				qs = 18361,	-- The Greatest Race of Hunters (QS!)
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { HUNTER },
 				lvl = 54,
@@ -670,10 +692,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(84551, {	-- The Light and How To Swing It
-				providers = {
-					{ "i", 228690 },	-- The Light and How to Swing It
-					{ "n",  14382 },	-- Lorekeeper Mykos
-				},
+				qg = 14382,	-- Lorekeeper Mykos
+				qs = 228690,	-- The Light and How to Swing It (QS!)
 				timeline = { ADDED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { PALADIN },
@@ -683,10 +703,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 				},
 			}),
 			q(7501, {	-- The Light and How To Swing It
-				providers = {
-					{ "i", 18359 },	-- The Light and How to Swing It
-					{ "n", 14382 },	-- Lorekeeper Mykos
-				},
+				qg = 14382,	-- Lorekeeper Mykos
+				qs = 18359,	-- The Light and How to Swing It (QS!)
 				timeline = { REMOVED_1_15_3 },
 				maps = CAPITAL_GARDENS_MAPS,
 				classes = { PALADIN },
@@ -710,10 +728,8 @@ instanceroot(230, applyclassicphase(PHASE_ONE_DIREMAUL, {	-- Dire Maul
 			}),
 			q(7877, {	-- The Treasure of the Shen'dralar
 				sourceQuest = 7461,	-- The Madness Within
-				providers = {
-					{ "n",  14358 },	-- Shen'dralar Ancient
-					{ "o", 179517 },	-- Treasure of the Shen'dralar
-				},
+				qg = 14358,	-- Shen'dralar Ancient
+				provider = { "o", 179517 },	-- Treasure of the Shen'dralar
 				maps = CAPITAL_GARDENS_MAPS,
 				lvl = 57,
 				groups = {

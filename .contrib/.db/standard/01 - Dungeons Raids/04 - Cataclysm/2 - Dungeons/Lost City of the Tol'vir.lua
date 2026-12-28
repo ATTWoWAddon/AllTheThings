@@ -41,6 +41,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					sourceQuest = 28870,	-- Return to the Lost City
 					qg = 50038,	-- Captain Hadan
 					groups = {
+						objective(1, {	-- 0/1 General Husam slain
+							provider = { "n", 44577 },	-- General Husam
+						}),
+						objective(2, {	-- 0/2 Oathsworn Captain slain
+							provider = { "n", 45122 },	-- Oathsworn Captain
+						}),
 						i(66905),	-- Clandestine Spaulders
 						i(66906),	-- Bracers of the Lost City
 						i(66907),	-- Captain Hadan's Pauldrons
@@ -50,6 +56,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					sourceQuest = 28870,	-- Return to the Lost City
 					qg = 50038,	-- Captain Hadan
 					groups = {
+						objective(1, {	-- 0/1 Siamat slain
+							provider = { "n", 44819 },	-- Siamat <Lord of the South Wind>
+						}),
 						i(66910),	-- Blight-Lifter's Mantle
 						i(66908),	-- Treads of the Neferset
 						i(66909),	-- Ramkahen Front Boots
@@ -59,6 +68,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					provider = { "o", 207409 },	-- Tol'vir Grave
 					requireSkill = ARCHAEOLOGY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Tol'vir Hieroglyphic
+							provider = { "i", 64397 },	-- Tol'vir Hieroglyphic
+						}),
+					},
 				}),
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.NORMAL, { timeline = { REMOVED_7_3_5 } }).AddGroups({

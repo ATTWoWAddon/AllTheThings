@@ -33,16 +33,25 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			q(61619, {	-- Alchemy: Elixir of Humility
 				requireSkill = ALCHEMY,
 				groups = {
+					objective(2, {	-- 0/1 Elixir of Humility
+						provider = { "i", 181857 },	-- Elixir of Humility
+					}),
+					objective(3, {	-- 0/1 Refined Submission
+						provider = { "i", 182071 },	-- Refined Submission
+					}),
+					objective(4, {	-- 0/1 Bramblethorn Juice
+						provider = { "i", 182072 },	-- Bramblethorn Juice
+					}),
+					objective(5, {	-- 0/1 Fresh Bramblethorn Trimmings
+						providers = {
+							{ "i", 182073 },	-- Fresh Bramblethorn Trimmings
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
 					r(338204, {u=TRAINING}),	-- Bramblethorn Juice
 					r(338202, {u=TRAINING}),	-- Elixir of Humility
 					r(338203, {u=TRAINING}),	-- Refined Submission
-					o(356880, {	-- Crafter's Crate
-						coord = { 32.6, 49.0, REVENDRETH },
-						groups = { i(182073) },	-- Fresh Bramblethorn Trimmings (QI!)
-					}),
-					i(182072),	-- Bramblethorn Juice (QI!)
-					i(181857),	-- Elixir of Humility (QI!)
-					i(182071),	-- Refined Submission (QI!)
 				},
 			}),
 			q(60658),	-- An Endless Appetite
@@ -51,45 +60,93 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			q(61620, {	-- Blacksmithing: Prideful Manacles
 				requireSkill = BLACKSMITHING,
 				groups = {
+					objective(2, {	-- 0/1 Prideful Manacles
+						provider = { "i", 181378 },	-- Prideful Manacles
+					}),
+					objective(3, {	-- 0/1 Enchanted Rivets
+						providers = {
+							{ "i", 182089 },	-- Enchanted Rivets
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
+					objective(4, {	-- 0/1 Borrowed Sinvyr Rod
+						providers = {
+							{ "i", 182094 },	-- Borrowed Sinvyr Rod
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
+					objective(5, {	-- 0/1 Borrowed Sinvyr Bar
+						providers = {
+							{ "i", 182091 },	-- Borrowed Sinvyr Bar
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
+					objective(6, {	-- 0/1 Tempered Manacle Chains
+						provider = { "i", 182092 },	-- Tempered Manacle Chains
+					}),
 					r(338097, {u=TRAINING}),	-- Binding Cuffs
 					r(338094, {u=TRAINING}),	-- Prideful Manacles
 					r(338096, {u=TRAINING}),	-- Soft Manacle Chains
 					r(338095, {u=TRAINING}),	-- Tempered Manacle Chains
-					o(356880, {	-- Crafter's Crate
-						coord = { 32.6, 49.0, REVENDRETH },
-						groups = {
-							i(182091),	-- Borrowed Sinvyr Bar (QI!)
-							i(182094),	-- Borrowed Sinvyr Rod (QI!)
-							i(182089),	-- Enchanted Rivets (QI!)
-						},
-					}),
 					i(182090),	-- Binding Cuffs (QI!)
-					i(181378),	-- Prideful Manacles (QI!)
 					i(182093),	-- Soft Manacle Chains (QI!)
-					i(182092),	-- Tempered Manacle Chains (QI!)
 				},
 			}),
 			q(61621, {	-- Cooking: Skewered Meats
 				requireSkill = COOKING,
 				groups = {
+					objective(2, {	-- 0/1 Skewered Meats
+						provider = { "i", 181947 },	-- Skewered Meats
+					}),
+					objective(3, {	-- 0/1 Ember Sauce
+						provider = { "i", 182068 },	-- Ember Sauce
+					}),
+					objective(4, {	-- 0/1 Ember Chilis
+						providers = {
+							{ "i", 182096 },	-- Ember Chilis
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
+					objective(5, {	-- 0/1 Seared Cutlets
+						provider = { "i", 182069 },	-- Seared Cutlets
+					}),
+					objective(6, {	-- 0/1 Fresh Beast Steak
+						providers = {
+							{ "i", 182070 },	-- Fresh Beast Steak
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
 					r(338115, {u=TRAINING}),	-- Ember Sauce
 					r(338117, {u=TRAINING}),	-- Seared Cutlets
 					r(338116, {u=TRAINING}),	-- Skewered Meats
-					o(356880, {	-- Crafter's Crate
-						coord = { 32.6, 49.0, REVENDRETH },
-						groups = {
-							i(182096),	-- Ember Chilis (QI!)
-							i(182070),	-- Fresh Beast Steak (QI!)
-						},
-					}),
-					i(182068),	-- Ember Sauce (QI!)
-					i(182069),	-- Seared Cutlets (QI!)
-					i(181947),	-- Skewered Meats (QI!)
 				},
 			}),
 			q(60532, {	-- Destroy the Dominant
 				groups = {
-					i(174110),	-- Disassembly Flag (QI!)
+					objective(1, {	-- 0/100% Dominance Keep disrupted
+						providers = {
+							{ "n", 158930 },	-- Gor'vul
+							{ "n", 159113 },	-- Harbinger Raan'kul
+							{ "n", 159174 },	-- Towering Tombcarver
+							{ "n", 159441 },	-- Rockbreaker <Carved of Many>
+							{ "n", 159112 },	-- Second Talon Eviscera
+							{ "n", 159134 },	-- Voryis Soulbreaker
+							{ "n", 159407 },	-- Iryna the Disciplined
+							{ "n", 167526 },	-- Nurgash Muckformed
+							{ "n", 158924 },	-- Essence of Desperation
+							{ "n", 158988 },	-- Living Blade
+							{ "n", 159104 },	-- Dominance Dreadblade
+							{ "n", 159233 },	-- Sinstone Construct
+						},
+					}),
+					objective(2, {	-- 0/1 Disassembly Flag
+						provider = { "i", 174110 },	-- Disassembly Flag
+					}),
 				},
 			}),
 			q(57443),	-- Dirty Job: Demolition Detail
@@ -97,63 +154,100 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			q(61630, {	-- Enchanting: Everburning Brand
 				requireSkill = ENCHANTING,
 				groups = {
-					r(338125, {u=TRAINING}),	-- Everburning Brand
-					o(356880, {	-- Crafter's Crate
-						coord = { 32.6, 49.0, REVENDRETH },
-						groups = { i(182067) },	-- Antique Duelist's Rapier (QI!)
+					objective(3, {	-- 0/1 Everburning Brand
+						provider = { "i", 181950 },	-- Everburning Brand
 					}),
-					i(181950),	-- Everburning Brand (QI!)
-					i(182066),	-- Sanguine Crystal (QI!)
+					objective(4, {	-- 0/1 Sanguine Crystal
+						provider = { "i", 182066 },	-- Sanguine Crystal
+					}),
+					objective(5, {	-- 0/1 Antique Duelist's Rapier
+						providers = {
+							{ "i", 182067 },	-- Antique Duelist's Rapier
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
+					r(338125, {u=TRAINING}),	-- Everburning Brand
 				},
 			}),
 			q(61622, {	-- Engineering: Duelist's Pistol
 				requireSkill = ENGINEERING,
 				groups = {
+					objective(2, {	-- 0/1 Duelist's Pistol
+						provider = { "i", 181953 },	-- Duelist's Pistol
+					}),
+					objective(3, {	-- 0/1 Sinvyr Barrel
+						provider = { "i", 182062 },	-- Sinvyr Barrel
+					}),
+					objective(4, {	-- 0/1 Sinvyr Trigger Mechanism
+						provider = { "i", 182063 },	-- Sinvyr Trigger Mechanism
+					}),
+					objective(5, {	-- 0/1 Machined Sinvyr Bar
+						providers = {
+							{ "i", 182064 },	-- Machined Sinvyr Bar
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
 					r(338220, {u=TRAINING}),-- Duelist's Pistol
 					r(338222, {u=TRAINING}),-- Sinvyr Barrel
 					r(338223, {u=TRAINING}),-- Sinvyr Trigger Mechanism
-					o(356880, {	-- Crafter's Crate
-						coord = { 32.6, 49.0, REVENDRETH },
-						groups = { i(182064) },	-- Machined Sinvyr Bar (QI!)
-					}),
-					i(181953),	-- Duelist's Pistol (QI!)
-					i(182062),	-- Sinvyr Barrel (QI!)
-					i(182063),	-- Sinvyr Trigger Mechanism (QI!)
 				},
 			}),
 			petbattle(q(61885)),	-- Eyegor's Special Friends
 			q(61623, {	-- Fishing: Bloodthroated Grouper
 				requireSkill = FISHING,
 				groups = {
-					i(181956),	-- Bloodthroated Grouper (QI!)
+					objective(1, {	-- 0/5 Bloodthroated Grouper
+						provider = { "i", 181956 },	-- Bloodthroated Grouper
+					}),
 				},
 			}),
 			q(59803),	-- For Honor
 			q(61544, {	-- Herbalism: Lush Widowbloom
 				requireSkill = HERBALISM,
 				groups = {
-					i(181762),	-- Lush Widowbloom (QI!)
+					objective(1, {	-- 0/10 Lush Widowbloom
+						provider = { "i", 181762 },	-- Lush Widowbloom
+					}),
 				},
 			}),
 			q(61624, {	-- Inscription: Catalog of Sins
 				requireSkill = INSCRIPTION,
 				groups = {
+					objective(2, {	-- 0/1 Catalog of Sins
+						provider = { "i", 181959 },	-- Catalog of Sins
+					}),
+					objective(3, {	-- 0/1 Scroll of Castigation
+						provider = { "i", 182059 },	-- Scroll of Castigation
+					}),
+					objective(4, {	-- 0/1 Prideful Ink
+						provider = { "i", 182060 },	-- Prideful Ink
+					}),
+					objective(5, {	-- 0/1 Prideful Pigment
+						providers = {
+							{ "i", 182061 },	-- Prideful Pigment
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
+					objective(6, {	-- 0/1 Rigid Vellum
+						providers = {
+							{ "i", 182309 },	-- Rigid Vellum
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
 					r(338234, {u=TRAINING}),	-- Catalog of Sins
 					r(338236, {u=TRAINING}),	-- Prideful Ink
 					r(338235, {u=TRAINING}),	-- Scroll of Calming Lyrics
-					o(356880, {	-- Crafter's Crate
-						coord = { 32.6, 49.0, REVENDRETH },
-						groups = {
-							i(182061),	-- Prideful Pigment (QI!)
-							i(182309),	-- Rigid Vellum (QI!)
-						},
-					}),
-					i(181959),	-- Catalog of Sins (QI!)
-					i(182060),	-- Prideful Ink (QI!)
-					i(182059),	-- Scroll of Castigation (QI!)
 				},
 			}),
 			q(59643, {	-- It's Race Day in the Ramparts!
+				objective(1, {	-- 0/1 Speak to Grand Marshal Mudrag
+					provider = { "n", 165419 },	-- Grand Marshal Mudrag
+					coord = { 40.6, 46.8, REVENDRETH },
+				}),
 				ach(14765),	-- Ramparts Racer
 				i(177239, {	-- Racing Permit (EC!)
 					customCollect = "SL_COV_VEN",
@@ -162,34 +256,56 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			q(61625, {	-- Jewelcrafting: Sinister Choker
 				requireSkill = JEWELCRAFTING,
 				groups = {
+					objective(2, {	-- 0/1 Sinister Choker
+						provider = { "i", 181964 },	-- Sinister Choker
+					}),
+					objective(3, {	-- 0/1 Brilliant Bauble
+						provider = { "i", 182056 },	-- Brilliant Bauble
+					}),
+					objective(4, {	-- 0/1 Fine Sinvyr Chain
+						provider = { "i", 182057 },	-- Fine Sinvyr Chain
+					}),
+					objective(5, {	-- 0/1 Polished Sinvyr Bar
+						providers = {
+							{ "i", 182058 },	-- Polished Sinvyr Bar
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
+					objective(6, {	-- 0/1 Garnet Shard
+						providers = {
+							{ "i", 182308 },	-- Garnet Shard
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
 					r(338247, {u=TRAINING}),	-- Sinister Choker
 					r(338248, {u=TRAINING}),	-- Brilliant Bauble
 					r(338249, {u=TRAINING}),	-- Fine Sinvyr Chain
-					o(356880, {	-- Crafter's Crate
-						coord = { 32.6, 49.0, REVENDRETH },
-						groups = {
-							i(182308),	-- Garnet Shard (QI!)
-							i(182058),	-- Polished Sinvyr Bar (QI!)
-						},
-					}),
-					i(182056),	-- Brilliant Bauble (QI!)
-					i(182057),	-- Fine Sinvyr Chain (QI!)
-					i(181964),	-- Sinister Choker (QI!)
 				},
 			}),
 			q(61626, {	-- Leatherworking: Courtly Leather Boots
 				requireSkill = LEATHERWORKING,
 				groups = {
+					objective(2, {	-- 0/1 Courtly Leather Boots
+						provider = { "i", 181967 },	-- Courtly Leather Boots
+					}),
+					objective(3, {	-- 0/1 Tortured Sole
+						provider = { "i", 182053 },	-- Tortured Sole
+					}),
+					objective(4, {	-- 0/1 Softened Leather
+						provider = { "i", 182054 },	-- Softened Leather
+					}),
+					objective(5, {	-- 0/1 Ragged Sinrunner Leather
+						providers = {
+							{ "i", 182055 },	-- Ragged Sinrunner Leather
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
 					r(338263, {u=TRAINING}),	-- Courtly Leather Boots
 					r(338265, {u=TRAINING}),	-- Softened Leather
 					r(338264, {u=TRAINING}),	-- Tortured Sole
-					o(356880, {	-- Crafter's Crate
-						coord = { 32.6, 49.0, REVENDRETH },
-						groups = { i(182055) },	-- Ragged Sinrunner Leather (QI!)
-					}),
-					i(181967),	-- Courtly Leather Boots (QI!)
-					i(182054),	-- Softened Leather (QI!)
-					i(182053),	-- Tortured Sole (QI!)
 				},
 			}),
 			q(60659),	-- Light Defense
@@ -199,15 +315,42 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			q(61538, {	-- Mining: Menacing Sinvyr Cluster
 				requireSkill = MINING,
 				groups = {
-					i(181720),	-- Menacing Sinvyr Ore (QI!)
+					objective(1, {	-- 0/10 Menacing Sinvyr Ore
+						provider = { "i", 181720 },	-- Menacing Sinvyr Ore
+					}),
 				},
 			}),
 			q(60653, {	-- Mirror Restoration
 				groups = {
-					i(175384),	-- Glass Shard (QI!)
+					objective(1, {	-- 0/10 Glass Shard
+						providers = {
+							{ "i", 175384 },	-- Glass Shard
+							{ "o", 344792 },	-- Mirror Trap
+							{ "o", 348520 },	-- Anima Stores
+						},
+						coords = {
+							{ 22.5, 52.1, REVENDRETH },
+							{ 24.9, 54.2, REVENDRETH },
+						},
+					}),
+					objective(4, {	-- 0/1 Shrouded Assailant slain
+						providers = {
+							{ "n", 169885 },	-- Torval <Shrouded Alchemist>
+							{ "n", 169886 },	-- Kovich <Shrouded Bladesmith>
+							{ "n", 169887 },	-- Marisol <Shrouded Lapidary>
+						},
+						coord = { 31.8, 45.2, REVENDRETH },
+					}),
 				},
 			}),
 			q(59808, {	-- Muck It Up
+				objective(2, {	-- 0/8 Primordial Sludge slain
+					providers = {
+						{ "n", 166206 },	-- Primordial Sludge
+						{ "n", 166305 },	-- Primordial Sludge
+					},
+					coord = { 36.0, 32.2, REVENDRETH },
+				}),
 				n(166292, {	-- Bog Beast
 					questID = 59823,
 					description = "Only available when the |cFFFFD700Muck It Up|r world quest is active. Loot Primordial Muck from the quest mobs and throw it into the mire for a chance to summon the rare.",
@@ -221,6 +364,10 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				}),
 			}),
 			q(59718, {	-- Parasol Peril
+				objective(1, {	-- 0/1 Land safely with parasol
+					provider = { "o", 349278 },	-- "Totally Safe" Anima-Draining Parasol
+					coord = { 57.6, 55.5, REVENDRETH },
+				}),
 				ach(14766, {	-- Parasoling
 					i(182695),	-- Weathered Purple Parasol (TOY!)
 				}),
@@ -228,12 +375,22 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			petbattle(q(61883)),	-- Resilient Survivors
 			q(59599),	-- Retaining the Court
 			q(60602, {	-- Secret Service
+				objective(1, {	-- 0/1 Servant's Basic Kit acquired
+					provider = { "o", 353017 },	-- Servant's Basic Kit
+					coord = { 56.8, 32.5, REVENDRETH },
+				}),
 				ach(14772),	-- Caught in a Bat Romance
 			}),
 			q(61627, {	-- Skinning: Horrific Leather Hide
 				requireSkill = SKINNING,
 				groups = {
-					i(181970),	-- Horrific Leather Hide (QI!)
+					objective(1, {	-- 0/10 Horrific Leather Hide
+						provider = { "i", 181970 },	-- Horrific Leather Hide
+						crs = {
+							156596,	-- Horrific Bonemauler
+							157332,	-- Bonemauler Alpha
+						},
+					}),
 				},
 			}),
 			q(58084),	-- Soul Snares
@@ -241,6 +398,31 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				i(176582),	-- Stolen Missive (QI!)
 			}),
 			q(60656, {	-- Summon Your Sins
+				objective(1, {	-- 0/20 Sinstone Fragment
+					provider = { "i", 180283 },	-- Sinstone Fragment
+					coord = { 66.0, 33.2, REVENDRETH },
+					cr = 170434,	-- Amalgamation of Sin
+				}),
+				objective(2, {	-- 0/20 Sinstone Fragment
+					provider = { "i", 180281 },	-- Sinstone Fragment
+					coord = { 66.0, 33.2, REVENDRETH },
+					cr = 170434,	-- Amalgamation of Sin
+				}),
+				objective(3, {	-- 0/20 Sinstone Fragment
+					provider = { "i", 180282 },	-- Sinstone Fragment
+					coord = { 66.0, 33.2, REVENDRETH },
+					cr = 170434,	-- Amalgamation of Sin
+				}),
+				objective(4, {	-- 0/20 Sinstone Fragment
+					provider = { "i", 180284 },	-- Sinstone Fragment
+					coord = { 66.0, 33.2, REVENDRETH },
+					cr = 170434,	-- Amalgamation of Sin
+				}),
+				objective(5, {	-- 0/20 Sinstone Fragment
+					provider = { "i", 180279 },	-- Sinstone Fragment
+					coord = { 66.0, 33.2, REVENDRETH },
+					cr = 170434,	-- Amalgamation of Sin
+				}),
 				n(170434, {	-- Amalgamation of Sin
 					questID = 60836,
 					description = "At the end of the world quest, you will receive either an |cFFFFFFFFAmalgamation of Sin|r or an |cFF0070ddAmalgamation of Sin|r. The white version summons a guardian elemental, and the blue version will summon the rare.\n\nSo far, there doesn't seem to be a surefire way to get the rare-summoning item.",
@@ -249,11 +431,6 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					isDaily = true,
 					groups = {
 						o(353655, {	-- Sinstone Fragment
-							i(180279),	-- Sinstone Fragment (QI!)
-							i(180281),	-- Sinstone Fragment (QI!)
-							i(180282),	-- Sinstone Fragment (QI!)
-							i(180283),	-- Sinstone Fragment (QI!)
-							i(180284),	-- Sinstone Fragment (QI!)
 						}),
 						--
 						i(183730),	-- Sinstone-Studded Greathelm
@@ -289,6 +466,20 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				i(180376),	-- Amalgamation of Sin (QI!)
 			}),
 			q(60654, {	-- Swarming Souls
+				objective(1, {	-- 0/6 Lost Souls recovered
+					provider = { "n", 169916 },	-- Lost Soul
+					coord = { 50.2, 29.6, REVENDRETH },
+				}),
+				objective(2, {	-- 0/12 Manifestations slain
+					providers = {
+						{ "n", 164084 },	-- Manifestation of Rage
+						{ "n", 170048 },	-- Manifestation of Wrath
+						{ "n", 172956 },	-- Manifestation of Avarice
+						{ "n", 164232 },	-- Manifestation of Hate
+						{ "n", 169981 },	-- Manifestation of Dread
+						{ "n", 172955 },	-- Manifestation of Desire
+					},
+				}),
 				n(170048, {	-- Manifestation of Wrath
 					questID = 60729,
 					description = "Only available when the |cFFFFD700Swarming Souls|r world quest is active. When turning Lost Souls in to the Avowed Ritualist, there is a chance to spawn the rare.",
@@ -303,16 +494,25 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			q(61628, {	-- Tailoring: Looming Tapestry
 				requireSkill = TAILORING,
 				groups = {
+					objective(2, {	-- 0/1 Looming Tapestry
+						provider = { "i", 181973 },	-- Looming Tapestry
+					}),
+					objective(3, {	-- 0/1 Thread of Pride
+						providers = {
+							{ "i", 182052 },	-- Thread of Pride
+							{ "o", 356880 },	-- Crafter's Crate
+						},
+						coord = { 32.6, 49.0, REVENDRETH },
+					}),
+					objective(4, {	-- 0/1 Prideweave Cloth
+						provider = { "i", 182050 },	-- Prideweave Cloth
+					}),
+					objective(5, {	-- 0/1 Bolt of Prideweave
+						provider = { "i", 182051 },	-- Bolt of Prideweave
+					}),
 					r(338279, {u=TRAINING}),	-- Bolt of Prideweave
 					r(338278, {u=TRAINING}),	-- Looming Tapestry
 					r(338280, {u=TRAINING}),	-- Prideweave Cloth
-					o(356880, {	-- Crafter's Crate
-						coord = { 32.6, 49.0, REVENDRETH },
-						groups = { i(182052) },	-- Thread of Pride (QI!)
-					}),
-					i(182051),	-- Bolt of Prideweave (QI!)
-					i(181973),	-- Looming Tapestry (QI!)
-					i(182050),	-- Prideweave Cloth (QI!)
 				},
 			}),
 			q(59852, {	-- Tea Tales: Gubbins and Tubbins
@@ -327,11 +527,44 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			q(59581),	-- The Strength of Sinfall
 			q(59789, {	-- Tithe and Taxes
 				groups = {
+					objective(2, {	-- 0/3 Callous Peacekeeper slain
+						provider = { "n", 165830 },	-- Callous Peacekeeper
+						coord = { 74.2, 66.0, REVENDRETH },
+					}),
+					objective(3, {	-- 0/12 Manor Guests slain
+						providers = {
+							{ "n", 165821 },	-- Manor Leecher
+							{ "n", 166087 },	-- Privileged Contributor
+							{ "n", 166196 },	-- Manor Guests
+						},
+						coords = {
+							{ 74.2, 68.0, REVENDRETH },
+							{ 75.6, 66.8, REVENDRETH },
+						},
+					}),
+					objective(4, {	-- 0/5 Cruel Collector slain
+						provider = { "n", 165831 },	-- Cruel Collector
+						coord = { 75.6, 66.8, REVENDRETH },
+					}),
 					i(177839),	-- Anima Siphon (QI!)
 				},
 			}),
 			q(57328, {	-- Trashin' the Camp
 				groups = {
+					objective(1, {	-- 0/100% Stalker's Lodge assaulted
+						providers = {
+							{ "n", 157463 },	-- Loyalist Fearleacher
+							{ "n", 157464 },	-- Malevolent Stonekeeper
+							{ "n", 157504 },	-- Begrudging Stonewhacker
+							{ "n", 157444 },	-- Lodge Watcher
+							{ "n", 157493 },	-- Malicious Hopebreaker
+							{ "n", 157477 },	-- Inert Stonestalker
+						},
+					}),
+					objective(2, {	-- 0/1 Sara Wight slain
+						provider = { "n", 157405 },	-- Sara Wight
+						coord = { 45.6, 57.2, REVENDRETH },
+					}),
 					i(171310),	-- Ring of Stonebound Control (QI!)
 					i(171249),	-- Soul Cage Key (QI!)
 				},

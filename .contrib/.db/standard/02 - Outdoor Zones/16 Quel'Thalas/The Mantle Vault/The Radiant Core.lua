@@ -70,6 +70,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 							i(289305, { cost = { { "c", ARTISAN_MOXIE.TAILORING, 150 } } }),	-- Pattern: Drogbar Shellmonger's Stall (RECIPE!)
 							i(289307, { cost = { { "c", ARTISAN_MOXIE.LEATHERWORKING, 150 } } }),	-- Pattern: Wide Deepskar Leather Awning (RECIPE!)
 							i(289301, { cost = { { "c", ARTISAN_MOXIE.BLACKSMITHING, 150 } } }),	-- Plans: Clay Deepskar Kiln (RECIPE!)
+							i(289317, { cost = { { "c", VOIDLIGHT_MARL, 500 } } }),	-- Recipe: Deepskar Campfire Grill (RECIPE!)
 							i(289299, { cost = { { "c", ARTISAN_MOXIE.ALCHEMY, 150 } } }),	-- Recipe: Mortar of Pulverized Azerite (RECIPE!)
 							i(288947, { cost = { { "c", ARTISAN_MOXIE.ALCHEMY, 150 } } }),	-- Recipe: Transcendent Silvermoon Health Potion (RECIPE!)
 							i(288944, { cost = { { "c", ARTISAN_MOXIE.INSCRIPTION, 150 } } }),	-- Technique: Contract: The Radiant Core (RECIPE!)

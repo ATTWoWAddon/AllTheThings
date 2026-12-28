@@ -1600,6 +1600,12 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					qg = 58919,	-- Anji Autumnlight
 					coord = { 21.4, 71.5, VALE_OF_ETERNAL_BLOSSOMS },
 					-- #endif
+					groups = {
+						objective(1, {	-- 0/1 Milau slain
+							provider = { "n", 64965 },	-- Milau <Child of Alani>
+							coord = { 22.2, 14.8, VALE_OF_ETERNAL_BLOSSOMS },
+						}),
+					},
 				}),
 				RemovedWithSOO(q(30228, {	-- Troubling the Troublemakers
 					qg = 58503,	-- Anji Autumnlight

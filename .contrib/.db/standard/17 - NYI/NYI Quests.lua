@@ -3338,7 +3338,7 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 			}),
 			q(48653, {	-- A Bejeweled Prison
 				description = "Area: |cFFf09f26Nazmir|r",
-				provider = { "i", 152655 },	-- Restored Eye of Obsidian (QS!)
+				qs = 152655,	-- Restored Eye of Obsidian (QS!)
 				cost = {{ "i", 152656, 5 },},	-- Eye of Obsidian Fragment
 				races = HORDE_ONLY,
 				lvl = 20,
@@ -9853,7 +9853,6 @@ root(ROOTS.NeverImplemented, n(QUESTS, {
 			q(93879),	-- Conditional Objectives - Conditional After Sequence
 			q(86905),	-- No More Sick Days
 			q(87000),	-- No Wood Left Behind
-			q(93452),	-- Retrieved Crumpled Present
 			q(86960),	-- The Key to Good Health
 			q(85017),	-- Tracking Quest to Send Mailer [DNT]
 			q(86936),	-- Warped Wood

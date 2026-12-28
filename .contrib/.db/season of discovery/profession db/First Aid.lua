@@ -21,6 +21,7 @@ i(16112, 7929);		-- Heavy Silk Bandage [TRAINER: 3.1.0]
 i(16113, 10840);	-- Mageweave Bandage [TRAINER: 3.1.0]
 i(19442, 23787);	-- Powerful Anti-Venom
 i(6454, 7935);		-- Strong Anti-Venom
+i(232434, 470349);	-- Dense Runecloth Bandage [ADDED: 1.15.5]
 --- QUEST ---
 i(0, 10846);		-- First Aid (Artisan) [TRAINER: 3.1.0]
 --- NYI ---

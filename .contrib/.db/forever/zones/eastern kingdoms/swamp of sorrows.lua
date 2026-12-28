@@ -224,10 +224,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 				},
 			}),
 			q(1393, {	-- Galen's Escape
-				providers = {
-					{ "n", 5391 },	-- Galen Goodward
-					{ "o", 32569 },	-- Galen's Strongbox
-				},
+				qg = 5391,	-- Galen Goodward
+				provider = { "o", 32569 },	-- Galen's Strongbox
 				coords = {
 					{ 65.4, 18.1, MAP.SWAMP_OF_SORROWS },
 					{ 47.9, 39.8, MAP.SWAMP_OF_SORROWS },
@@ -245,10 +243,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 			}),
 			q(2701, {	-- Heroes of Old (2/2)
 				sourceQuest = 2702,	-- Heroes of Old (1/2)
-				providers = {
-					{ "n",   7750 },	-- Corporal Thund Splithoof
-					{ "o", 141980 },	-- Spectral Lockbox
-				},
+				qg = 7750,	-- Corporal Thund Splithoof
+				provider = { "o", 141980 },	-- Spectral Lockbox
 				coord = { 33.5, 66.0, MAP.SWAMP_OF_SORROWS },
 				lvl = 45,
 				groups = {
@@ -483,9 +479,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 							{ "o", 141812 },	-- Stone of Binding
 						},
 						coords = {
-							{ 51.8, 56.8, MAP.BLASTED_LANDS },
-							{ 58.0, 49.8, MAP.BLASTED_LANDS },
-							{ 63.8, 55.8, MAP.BLASTED_LANDS },
+							{ 51.4, 57.6, MAP.BLASTED_LANDS },
+							{ 53.2, 59.6, MAP.BLASTED_LANDS },
+							{ 53.9, 53.5, MAP.BLASTED_LANDS },
+							{ 55.4, 50.5, MAP.BLASTED_LANDS },
+							{ 57.9, 49.5, MAP.BLASTED_LANDS },
+							{ 60.1, 50.0, MAP.BLASTED_LANDS },
+							{ 62.3, 51.5, MAP.BLASTED_LANDS },
+							{ 63.2, 57.2, MAP.BLASTED_LANDS },
+							{ 63.8, 55.9, MAP.BLASTED_LANDS },
 						},
 					}),
 					objective(2, {	-- 0/3 Servant of Grol slain
@@ -494,8 +496,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 							{ "o", 141857 },	-- Stone of Binding
 						},
 						coords = {
-							{ 41.6, 14.2, MAP.BLASTED_LANDS },
-							{ 49.8, 43.8, MAP.BLASTED_LANDS },
+							{ 41.5, 13.3, MAP.BLASTED_LANDS },
+							{ 43.6, 11.7, MAP.BLASTED_LANDS },
+							{ 49.7, 43.8, MAP.BLASTED_LANDS },
 						},
 					}),
 					objective(3, {	-- 0/3 Servant of Allistarj slain
@@ -504,8 +507,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 							{ "o", 141858 },	-- Stone of Binding
 						},
 						coords = {
-							{ 64.8, 34.6, MAP.BLASTED_LANDS },
-							{ 64.0, 40.6, MAP.BLASTED_LANDS },
+							{ 62.7, 33.9, MAP.BLASTED_LANDS },
+							{ 63.9, 40.4, MAP.BLASTED_LANDS },
 							{ 64.6, 46.6, MAP.BLASTED_LANDS },
 						},
 					}),
@@ -515,8 +518,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 							{ "o", 141859 },	-- Stone of Binding
 						},
 						coords = {
-							{ 38.6, 34.0, MAP.BLASTED_LANDS },
-							{ 42.8, 41.4, MAP.BLASTED_LANDS },
+							{ 38.2, 33.7, MAP.BLASTED_LANDS },
+							{ 41.2, 39.7, MAP.BLASTED_LANDS },
+							{ 42.7, 41.3, MAP.BLASTED_LANDS },
 						},
 					}),
 				},
@@ -741,8 +745,38 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 					{ 35.4, 44.0, MAP.SWAMP_OF_SORROWS },
 				},
 			}),
+			n(5399, {	-- Veyzhak the Cannibal
+				coords = {
+					{ 78.4, 44.4, MAP.SWAMP_OF_SORROWS },
+					{ 79.0, 43.8, MAP.SWAMP_OF_SORROWS },
+					{ 79.2, 43.4, MAP.SWAMP_OF_SORROWS },
+				},
+				groups = {
+					i(286641, {	-- Cannibal's Cleaver
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
+			n(5400, {	-- Zekkis
+				coords = {
+					{ 77.6, 39.2, MAP.SWAMP_OF_SORROWS },
+					{ 77.6, 40.0, MAP.SWAMP_OF_SORROWS },
+				},
+				groups = {
+					i(286644, {	-- Shattered Atal'ai Spear
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
+			}),
 		}),
 		n(TREASURES, {
+			o(423901, {	-- Book
+				coord = { 61.4, 22.4, MAP.SWAMP_OF_SORROWS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				groups = {
+					i(215824),	-- A Luddite's Guide to Caring for Your Demonic Pet
+				},
+			}),
 			o(424265, {	-- Grave
 				coord = { 16.3, 53.1, MAP.SWAMP_OF_SORROWS },
 				timeline = { TIMELINE.ADDED_1_60_1 },

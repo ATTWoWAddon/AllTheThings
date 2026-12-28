@@ -44,11 +44,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { DRUID },
 					cost = {
-						{ "i", 16714, 1 },	-- Wildheart Bracers
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22108) },	-- Feralheart Bracers
+					groups = {
+						objective(2, {	-- 0/1 Wildheart Bracers
+							cost = {{ "i", 16714, 1 }},	-- Wildheart Bracers
+						}),
+						i(22108),	-- Feralheart Bracers
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8951),	-- Anthion's Parting Words [A]
@@ -66,13 +70,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { DRUID },
-					cost = {
-						{ "i", 16715, 1 },	-- Wildheart Boots
-						{ "i", 16719, 1 },	-- Wildheart Kilt
-						{ "i", 16718, 1 },	-- Wildheart Spaulders
-					},
 					lvl = 58,
+					qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Wildheart Boots
+							cost = {{ "i", 16715, 1 }},	-- Wildheart Boots
+						}),
+						objective(2, {	-- 0/1 Wildheart Kilt
+							cost = {{ "i", 16719, 1 }},	-- Wildheart Kilt
+						}),
+						objective(3, {	-- 0/1 Wildheart Spaulders
+							cost = {{ "i", 16718, 1 }},	-- Wildheart Spaulders
+						}),
 						i(22107),	-- Feralheart Boots
 						i(22111),	-- Feralheart Kilt
 						i(22112),	-- Feralheart Spaulders
@@ -100,12 +109,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { DRUID },
-					cost = {
-						{ "i", 16716, 1 },	-- Wildheart Belt
-						{ "i", 16717, 1 },	-- Wildheart Gloves
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Wildheart Belt
+							cost = {{ "i", 16716, 1 }},	-- Wildheart Belt
+						}),
+						objective(2, {	-- 0/1 Wildheart Gloves
+							cost = {{ "i", 16717, 1 }},	-- Wildheart Gloves
+						}),
 						i(22106),	-- Feralheart Belt
 						i(22110),	-- Feralheart Gloves
 					},
@@ -131,12 +142,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { DRUID },
-					cost = {
-						{ "i", 16720, 1 },	-- Wildheart Cowl
-						{ "i", 16706, 1 },	-- Wildheart Vest
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Wildheart Cowl
+							cost = {{ "i", 16720, 1 }},	-- Wildheart Cowl
+						}),
+						objective(2, {	-- 0/1 Wildheart Vest
+							cost = {{ "i", 16706, 1 }},	-- Wildheart Vest
+						}),
 						i(22109),	-- Feralheart Cowl
 						i(22113),	-- Feralheart Vest
 					},
@@ -177,11 +190,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { HUNTER },
 					cost = {
-						{ "i", 16681, 1 },	-- Beaststalker's Bindings
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22011) },	-- Beastmaster's Bindings
+					groups = {
+						objective(2, {	-- 0/1 Beaststalker's Bindings
+							cost = {{ "i", 16681, 1 }},	-- Beaststalker's Bindings
+						}),
+						i(22011),	-- Beastmaster's Bindings
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8952),	-- Anthion's Parting Words [A]
@@ -199,13 +216,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { HUNTER },
-					cost = {
-						{ "i", 16675, 1 },	-- Beaststalker's Boots
-						{ "i", 16678, 1 },	-- Beaststalker's Pants
-						{ "i", 16679, 1 },	-- Beaststalker's Mantle
-					},
 					lvl = 58,
+					qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Beaststalker's Boots
+							cost = {{ "i", 16675, 1 }},	-- Beaststalker's Boots
+						}),
+						objective(2, {	-- 0/1 Beaststalker's Pants
+							cost = {{ "i", 16678, 1 }},	-- Beaststalker's Pants
+						}),
+						objective(3, {	-- 0/1 Beaststalker's Mantle
+							cost = {{ "i", 16679, 1 }},	-- Beaststalker's Mantle
+						}),
 						i(22061),	-- Beastmaster's Boots
 						i(22017),	-- Beastmaster's Pants
 						i(22016),	-- Beastmaster's Mantle
@@ -231,12 +253,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { HUNTER },
-					cost = {
-						{ "i", 16680, 1 },	-- Beaststalker's Belt
-						{ "i", 16676, 1 },	-- Beaststalker's Gloves
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Beaststalker's Belt
+							cost = {{ "i", 16680, 1 }},	-- Beaststalker's Belt
+						}),
+						objective(2, {	-- 0/1 Beaststalker's Gloves
+							cost = {{ "i", 16676, 1 }},	-- Beaststalker's Gloves
+						}),
 						i(22010),	-- Beastmaster's Belt
 						i(22015),	-- Beastmaster's Gloves
 					},
@@ -262,12 +286,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { HUNTER },
-					cost = {
-						{ "i", 16677, 1 },	-- Beaststalker's Cap
-						{ "i", 16674, 1 },	-- Beaststalker's Tunic
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Beaststalker's Cap
+							cost = {{ "i", 16677, 1 }},	-- Beaststalker's Cap
+						}),
+						objective(2, {	-- 0/1 Beaststalker's Tunic
+							cost = {{ "i", 16674, 1 }},	-- Beaststalker's Tunic
+						}),
 						i(22013),	-- Beastmaster's Cap
 						i(22060),	-- Beastmaster's Tunic
 					},
@@ -308,11 +334,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { MAGE },
 					cost = {
-						{ "i", 16683, 1 },	-- Magister's Bindings
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22063) },	-- Sorcerer's Bindings
+					groups = {
+						objective(2, {	-- 0/1 Magister's Bindings
+							cost = {{ "i", 16683, 1 }},	-- Magister's Bindings
+						}),
+						i(22063),	-- Sorcerer's Bindings
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8953),	-- Anthion's Parting Words [A]
@@ -322,13 +352,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 30.9, 16.8, EASTERN_PLAGUELANDS },
 					maps = { SCHOLOMANCE, STRATHOLME },
 					classes = { MAGE },
-					cost = {
-						{ "i", 16682, 1 },	-- Magister's Boots
-						{ "i", 16687, 1 },	-- Magister's Leggings
-						{ "i", 16689, 1 },	-- Magister's Mantle
-					},
 					lvl = 58,
+					qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Magister's Boots
+							cost = {{ "i", 16682, 1 }},	-- Magister's Boots
+						}),
+						objective(2, {	-- 0/1 Magister's Leggings
+							cost = {{ "i", 16687, 1 }},	-- Magister's Leggings
+						}),
+						objective(3, {	-- 0/1 Magister's Mantle
+							cost = {{ "i", 16689, 1 }},	-- Magister's Mantle
+						}),
 						i(22064),	-- Sorcerer's Boots
 						i(22067),	-- Sorcerer's Leggings
 						i(22068),	-- Sorcerer's Mantle
@@ -356,12 +391,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { MAGE },
-					cost = {
-						{ "i", 16685, 1 },	-- Magister's Belt
-						{ "i", 16684, 1 },	-- Magister's Gloves
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Magister's Belt
+							cost = {{ "i", 16685, 1 }},	-- Magister's Belt
+						}),
+						objective(2, {	-- 0/1 Magister's Gloves
+							cost = {{ "i", 16684, 1 }},	-- Magister's Gloves
+						}),
 						i(22062),	-- Sorcerer's Belt
 						i(22066),	-- Sorcerer's Gloves
 					},
@@ -387,12 +424,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { MAGE },
-					cost = {
-						{ "i", 16686, 1 },	-- Magister's Crown
-						{ "i", 16688, 1 },	-- Magister's Robes
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Magister's Crown
+							cost = {{ "i", 16686, 1 }},	-- Magister's Crown
+						}),
+						objective(2, {	-- 0/1 Magister's Robes
+							cost = {{ "i", 16688, 1 }},	-- Magister's Robes
+						}),
 						i(22065),	-- Sorcerer's Crown
 						i(22069),	-- Sorcerer's Robes
 					},
@@ -434,11 +473,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { PALADIN },
 					cost = {
-						{ "i", 16722, 1 },	-- Lightforge Bracers
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22088) },	-- Soulforge Bracers
+					groups = {
+						objective(2, {	-- 0/1 Lightforge Bracers
+							cost = {{ "i", 16722, 1 }},	-- Lightforge Bracers
+						}),
+						i(22088),	-- Soulforge Bracers
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8954),	-- Anthion's Parting Words [A]
@@ -456,13 +499,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { PALADIN },
-					cost = {
-						{ "i", 16725, 1 },	-- Lightforge Boots
-						{ "i", 16728, 1 },	-- Lightforge Legplates
-						{ "i", 16729, 1 },	-- Lightforge Spaulders
-					},
 					lvl = 58,
+					qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Lightforge Boots
+							cost = {{ "i", 16725, 1 }},	-- Lightforge Boots
+						}),
+						objective(2, {	-- 0/1 Lightforge Legplates
+							cost = {{ "i", 16728, 1 }},	-- Lightforge Legplates
+						}),
+						objective(3, {	-- 0/1 Lightforge Spaulders
+							cost = {{ "i", 16729, 1 }},	-- Lightforge Spaulders
+						}),
 						i(22087),	-- Soulforge Boots
 						i(22092),	-- Soulforge Legplates
 						i(22093),	-- Soulforge Spaulders
@@ -481,12 +529,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					maps = { BLACKROCK_DEPTHS, STRATHOLME },
 					classes = { PALADIN },
-					cost = {
-						{ "i", 16723, 1 },	-- Lightforge Belt
-						{ "i", 16724, 1 },	-- Lightforge Gauntlets
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Lightforge Belt
+							cost = {{ "i", 16723, 1 }},	-- Lightforge Belt
+						}),
+						objective(2, {	-- 0/1 Lightforge Gauntlets
+							cost = {{ "i", 16724, 1 }},	-- Lightforge Gauntlets
+						}),
 						i(22086),	-- Soulforge Belt
 						i(22090),	-- Soulforge Gauntlets
 					},
@@ -512,12 +562,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { PALADIN },
-					cost = {
-						{ "i", 16727, 1 },	-- Lightforge Helm
-						{ "i", 16726, 1 },	-- Lightforge Breastplate
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Lightforge Helm
+							cost = {{ "i", 16727, 1 }},	-- Lightforge Helm
+						}),
+						objective(2, {	-- 0/1 Lightforge Breastplate
+							cost = {{ "i", 16726, 1 }},	-- Lightforge Breastplate
+						}),
 						i(22091),	-- Soulforge Helm
 						i(22089),	-- Soulforge Breastplate
 					},
@@ -528,7 +580,6 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 43.5, 52.6, IRONFORGE },
 					maps = { WINTERSPRING, SCHOLOMANCE, STRATHOLME },
 					cost = {
-						{ "i", 16722, 1 },	-- Lightforge Bracers
 						{ "g", 200000 },	-- 20g
 					},
 					classes = { PALADIN },
@@ -537,6 +588,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						objective(1, {	-- 0/15 Winterspring Blood Sample
 							provider = { "i", 21928 },	-- Winterspring Blood Sample
+						}),
+						objective(2, {	-- 0/1 Lightforge Bracers
+							cost = {{ "i", 16722, 1 }},	-- Lightforge Bracers
 						}),
 						i(22088),	-- Soulforge Bracers
 					},
@@ -554,15 +608,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_HALYCONS_LAIR,
 						LBRS_CHAMBER_OF_BATTLE,
 					},
-					cost = {
-						{ "i", 16725, 1 },	-- Lightforge Boots
-						{ "i", 16728, 1 },	-- Lightforge Legplates
-						{ "i", 16729, 1 },	-- Lightforge Spaulders
-					},
 					classes = { PALADIN },
 					races = ALLIANCE_ONLY,
 					lvl = 58,
+					qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Lightforge Boots
+							cost = {{ "i", 16725, 1 }},	-- Lightforge Boots
+						}),
+						objective(2, {	-- 0/1 Lightforge Legplates
+							cost = {{ "i", 16728, 1 }},	-- Lightforge Legplates
+						}),
+						objective(3, {	-- 0/1 Lightforge Spaulders
+							cost = {{ "i", 16729, 1 }},	-- Lightforge Spaulders
+						}),
 						i(22087),	-- Soulforge Boots
 						i(22092),	-- Soulforge Legplates
 						i(22093),	-- Soulforge Spaulders
@@ -573,14 +632,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					qg = 16013,	-- Deliana
 					coord = { 43.5, 52.6, IRONFORGE },
 					maps = { BLACKROCK_DEPTHS, STRATHOLME },
-					cost = {
-						{ "i", 16723, 1 },	-- Lightforge Belt
-						{ "i", 16724, 1 },	-- Lightforge Gauntlets
-					},
 					classes = { PALADIN },
 					races = ALLIANCE_ONLY,
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Lightforge Belt
+							cost = {{ "i", 16723, 1 }},	-- Lightforge Belt
+						}),
+						objective(2, {	-- 0/1 Lightforge Gauntlets
+							cost = {{ "i", 16724, 1 }},	-- Lightforge Gauntlets
+						}),
 						i(22086),	-- Soulforge Belt
 						i(22090),	-- Soulforge Gauntlets
 					},
@@ -598,14 +659,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_HALYCONS_LAIR,
 						LBRS_CHAMBER_OF_BATTLE,
 					},
-					cost = {
-						{ "i", 16727, 1 },	-- Lightforge Helm
-						{ "i", 16726, 1 },	-- Lightforge Breastplate
-					},
 					classes = { PALADIN },
 					races = ALLIANCE_ONLY,
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Lightforge Helm
+							cost = {{ "i", 16727, 1 }},	-- Lightforge Helm
+						}),
+						objective(2, {	-- 0/1 Lightforge Breastplate
+							cost = {{ "i", 16726, 1 }},	-- Lightforge Breastplate
+						}),
 						i(22091),	-- Soulforge Helm
 						i(22089),	-- Soulforge Breastplate
 					},
@@ -647,11 +710,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { PRIEST },
 					cost = {
-						{ "i", 16697, 1 },	-- Devout Bracers
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22079) },	-- Virtuous Bracers
+					groups = {
+						objective(2, {	-- 0/1 Devout Bracers
+							cost = {{ "i", 16697, 1 }},	-- Devout Bracers
+						}),
+						i(22079),	-- Virtuous Bracers
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8955),	-- Anthion's Parting Words [A]
@@ -670,13 +737,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { PRIEST },
-					cost = {
-						{ "i", 16691, 1 },	-- Devout Sandals
-						{ "i", 16694, 1 },	-- Devout Skirt
-						{ "i", 16695, 1 },	-- Devout Mantle
-					},
 					lvl = 58,
+					qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Devout Sandals
+							cost = {{ "i", 16691, 1 }},	-- Devout Sandals
+						}),
+						objective(2, {	-- 0/1 Devout Skirt
+							cost = {{ "i", 16694, 1 }},	-- Devout Skirt
+						}),
+						objective(3, {	-- 0/1 Devout Mantle
+							cost = {{ "i", 16695, 1 }},	-- Devout Mantle
+						}),
 						i(22084),	-- Virtuous Sandals
 						i(22085),	-- Virtuous Skirt
 						i(22082),	-- Virtuous Mantle
@@ -703,12 +775,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { PRIEST },
-					cost = {
-						{ "i", 16696, 1 },	-- Devout Belt
-						{ "i", 16692, 1 },	-- Devout Gloves
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Devout Belt
+							cost = {{ "i", 16696, 1 }},	-- Devout Belt
+						}),
+						objective(2, {	-- 0/1 Devout Gloves
+							cost = {{ "i", 16692, 1 }},	-- Devout Gloves
+						}),
 						i(22078),	-- Virtuous Belt
 						i(22081),	-- Virtuous Gloves
 					},
@@ -734,12 +808,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { PRIEST },
-					cost = {
-						{ "i", 16693, 1 },	-- Devout Crown
-						{ "i", 16690, 1 },	-- Devout Robe
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Devout Crown
+							cost = {{ "i", 16693, 1 }},	-- Devout Crown
+						}),
+						objective(2, {	-- 0/1 Devout Robe
+							cost = {{ "i", 16690, 1 }},	-- Devout Robe
+						}),
 						i(22080),	-- Virtuous Crown
 						i(22083),	-- Virtuous Robe
 					},
@@ -780,11 +856,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { ROGUE },
 					cost = {
-						{ "i", 16710, 1 },	-- Shadowcraft Bracers
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22004) },	-- Darkmantle Bracers
+					groups = {
+						objective(2, {	-- 0/1 Shadowcraft Bracers
+							cost = {{ "i", 16710, 1 }},	-- Shadowcraft Bracers
+						}),
+						i(22004),	-- Darkmantle Bracers
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8956),	-- Anthion's Parting Words [A]
@@ -794,13 +874,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 30.9, 16.8, EASTERN_PLAGUELANDS },
 					maps = { SCHOLOMANCE, STRATHOLME },
 					classes = { ROGUE },
-					cost = {
-						{ "i", 16711, 1 },	-- Shadowcraft Boots
-						{ "i", 16709, 1 },	-- Shadowcraft Pants
-						{ "i", 16708, 1 },	-- Shadowcraft Spaulders
-					},
 					lvl = 58,
+					qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Shadowcraft Boots
+							cost = {{ "i", 16711, 1 }},	-- Shadowcraft Boots
+						}),
+						objective(2, {	-- 0/1 Shadowcraft Pants
+							cost = {{ "i", 16709, 1 }},	-- Shadowcraft Pants
+						}),
+						objective(3, {	-- 0/1 Shadowcraft Spaulders
+							cost = {{ "i", 16708, 1 }},	-- Shadowcraft Spaulders
+						}),
 						i(22003),	-- Darkmantle Boots
 						i(22007),	-- Darkmantle Pants
 						i(22008),	-- Darkmantle Spaulders
@@ -826,12 +911,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { ROGUE },
-					cost = {
-						{ "i", 16713, 1 },	-- Shadowcraft Belt
-						{ "i", 16712, 1 },	-- Shadowcraft Gloves
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Shadowcraft Belt
+							cost = {{ "i", 16713, 1 }},	-- Shadowcraft Belt
+						}),
+						objective(2, {	-- 0/1 Shadowcraft Gloves
+							cost = {{ "i", 16712, 1 }},	-- Shadowcraft Gloves
+						}),
 						i(22006),	-- Darkmantle Gloves
 						i(22002),	-- Darkmantle Belt
 					},
@@ -857,12 +944,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { ROGUE },
-					cost = {
-						{ "i", 16707, 1 },	-- Shadowcraft Cap
-						{ "i", 16721, 1 },	-- Shadowcraft Tunic
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Shadowcraft Cap
+							cost = {{ "i", 16707, 1 }},	-- Shadowcraft Cap
+						}),
+						objective(2, {	-- 0/1 Shadowcraft Tunic
+							cost = {{ "i", 16721, 1 }},	-- Shadowcraft Tunic
+						}),
 						i(22005),	-- Darkmantle Cap
 						i(22009),	-- Darkmantle Tunic
 					},
@@ -904,11 +993,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { SHAMAN },
 					cost = {
-						{ "i", 16671, 1 },	-- Bindings of Elements
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22095) },	-- Bindings of The Five Thunders
+					groups = {
+						objective(2, {	-- 0/1 Bindings of Elements
+							cost = {{ "i", 16671, 1 }},	-- Bindings of Elements
+						}),
+						i(22095),	-- Bindings of The Five Thunders
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(10496),	-- Anthion's Parting Words [A]
@@ -926,13 +1019,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { SHAMAN },
-					cost = {
-						{ "i", 16670, 1 },	-- Boots of Elements
-						{ "i", 16668, 1 },	-- Kilt of Elements
-						{ "i", 16669, 1 },	-- Pauldrons of Elements
-					},
 					lvl = 58,
+					qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Boots of Elements
+							cost = {{ "i", 16670, 1 }},	-- Boots of Elements
+						}),
+						objective(2, {	-- 0/1 Kilt of Elements
+							cost = {{ "i", 16668, 1 }},	-- Kilt of Elements
+						}),
+						objective(3, {	-- 0/1 Pauldrons of Elements
+							cost = {{ "i", 16669, 1 }},	-- Pauldrons of Elements
+						}),
 						i(22096),	-- Boots of The Five Thunders
 						i(22100),	-- Kilt of The Five Thunders
 						i(22101),	-- Pauldrons of The Five Thunders
@@ -958,12 +1056,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { SHAMAN },
-					cost = {
-						{ "i", 16673, 1 },	-- Cord of Elements
-						{ "i", 16672, 1 },	-- Gauntlets of Elements
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Cord of Elements
+							cost = {{ "i", 16673, 1 }},	-- Cord of Elements
+						}),
+						objective(2, {	-- 0/1 Gauntlets of Elements
+							cost = {{ "i", 16672, 1 }},	-- Gauntlets of Elements
+						}),
 						i(22098),	-- Cord of The Five Thunders
 						i(22099),	-- Gauntlets of The Five Thunders
 					},
@@ -989,12 +1089,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { SHAMAN },
-					cost = {
-						{ "i", 16667, 1 },	-- Coif of Elements
-						{ "i", 16666, 1 },	-- Vest of Elements
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Coif of Elements
+							cost = {{ "i", 16667, 1 }},	-- Coif of Elements
+						}),
+						objective(2, {	-- 0/1 Vest of Elements
+							cost = {{ "i", 16666, 1 }},	-- Vest of Elements
+						}),
 						i(22097),	-- Coif of The Five Thunders
 						i(22102),	-- Vest of The Five Thunders
 					},
@@ -1005,7 +1107,6 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 35.0, 38.3, ORGRIMMAR },
 					maps = { SILITHUS, SCHOLOMANCE, STRATHOLME },
 					cost = {
-						{ "i", 16671, 1 },	-- Bindings of Elements
 						{ "g", 200000 },	-- 20g
 					},
 					classes = { SHAMAN },
@@ -1021,6 +1122,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								11736,	-- Stonelash Pincer
 								11735,	-- Stonelash Scorpid
 							},
+						}),
+						objective(2, {	-- 0/1 Bindings of Elements
+							cost = {{ "i", 16671, 1 }},	-- Bindings of Elements
 						}),
 						i(22095),	-- Bindings of The Five Thunders
 					},
@@ -1038,15 +1142,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_HALYCONS_LAIR,
 						LBRS_CHAMBER_OF_BATTLE,
 					},
-					cost = {
-						{ "i", 16670, 1 },	-- Boots of Elements
-						{ "i", 16668, 1 },	-- Kilt of Elements
-						{ "i", 16669, 1 },	-- Pauldrons of Elements
-					},
 					classes = { SHAMAN },
 					races = HORDE_ONLY,
 					lvl = 58,
+					qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Boots of Elements
+							cost = {{ "i", 16670, 1 }},	-- Boots of Elements
+						}),
+						objective(2, {	-- 0/1 Kilt of Elements
+							cost = {{ "i", 16668, 1 }},	-- Kilt of Elements
+						}),
+						objective(3, {	-- 0/1 Pauldrons of Elements
+							cost = {{ "i", 16669, 1 }},	-- Pauldrons of Elements
+						}),
 						i(22096),	-- Boots of The Five Thunders
 						i(22100),	-- Kilt of The Five Thunders
 						i(22101),	-- Pauldrons of The Five Thunders
@@ -1064,14 +1173,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_HALYCONS_LAIR,
 						LBRS_CHAMBER_OF_BATTLE,
 					},
-					cost = {
-						{ "i", 16673, 1 },	-- Cord of Elements
-						{ "i", 16672, 1 },	-- Gauntlets of Elements
-					},
 					classes = { SHAMAN },
 					races = HORDE_ONLY,
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Cord of Elements
+							cost = {{ "i", 16673, 1 }},	-- Cord of Elements
+						}),
+						objective(2, {	-- 0/1 Gauntlets of Elements
+							cost = {{ "i", 16672, 1 }},	-- Gauntlets of Elements
+						}),
 						i(22098),	-- Cord of The Five Thunders
 						i(22099),	-- Gauntlets of The Five Thunders
 					},
@@ -1089,14 +1200,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_HALYCONS_LAIR,
 						LBRS_CHAMBER_OF_BATTLE,
 					},
-					cost = {
-						{ "i", 16667, 1 },	-- Coif of Elements
-						{ "i", 16666, 1 },	-- Vest of Elements
-					},
 					classes = { SHAMAN },
 					races = HORDE_ONLY,
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Coif of Elements
+							cost = {{ "i", 16667, 1 }},	-- Coif of Elements
+						}),
+						objective(2, {	-- 0/1 Vest of Elements
+							cost = {{ "i", 16666, 1 }},	-- Vest of Elements
+						}),
 						i(22097),	-- Coif of The Five Thunders
 						i(22102),	-- Vest of The Five Thunders
 					},
@@ -1138,11 +1251,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { WARLOCK },
 					cost = {
-						{ "i", 16703, 1 },	-- Dreadmist Bracers
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(22071) },	-- Deathmist Bracers
+					groups = {
+						objective(2, {	-- 0/1 Dreadmist Bracers
+							cost = {{ "i", 16703, 1 }},	-- Dreadmist Bracers
+						}),
+						i(22071),	-- Deathmist Bracers
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8958),	-- Anthion's Parting Words [A]
@@ -1152,13 +1269,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 30.9, 16.8, EASTERN_PLAGUELANDS },
 					maps = { SCHOLOMANCE, STRATHOLME },
 					classes = { WARLOCK },
-					cost = {
-						{ "i", 16704, 1 },	-- Dreadmist Sandals
-						{ "i", 16699, 1 },	-- Dreadmist Leggings
-						{ "i", 16701, 1 },	-- Dreadmist Mantle
-					},
 					lvl = 58,
+					qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Dreadmist Sandals
+							cost = {{ "i", 16704, 1 }},	-- Dreadmist Sandals
+						}),
+						objective(2, {	-- 0/1 Dreadmist Leggings
+							cost = {{ "i", 16699, 1 }},	-- Dreadmist Leggings
+						}),
+						objective(3, {	-- 0/1 Dreadmist Mantle
+							cost = {{ "i", 16701, 1 }},	-- Dreadmist Mantle
+						}),
 						i(22076),	-- Deathmist Sandals
 						i(22072),	-- Deathmist Leggings
 						i(22073),	-- Deathmist Mantle
@@ -1177,12 +1299,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					maps = { SCHOLOMANCE, STRATHOLME },
 					classes = { WARLOCK },
-					cost = {
-						{ "i", 16702, 1 },	-- Dreadmist Belt
-						{ "i", 16705, 1 },	-- Dreadmist Wraps
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Dreadmist Belt
+							cost = {{ "i", 16702, 1 }},	-- Dreadmist Belt
+						}),
+						objective(2, {	-- 0/1 Dreadmist Wraps
+							cost = {{ "i", 16705, 1 }},	-- Dreadmist Wraps
+						}),
 						i(22070),	-- Deathmist Belt
 						i(22077),	-- Deathmist Wraps
 					},
@@ -1208,12 +1332,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { WARLOCK },
-					cost = {
-						{ "i", 16698, 1 },	-- Dreadmist Mask
-						{ "i", 16700, 1 },	-- Dreadmist Robe
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Dreadmist Mask
+							cost = {{ "i", 16698, 1 }},	-- Dreadmist Mask
+						}),
+						objective(2, {	-- 0/1 Dreadmist Robe
+							cost = {{ "i", 16700, 1 }},	-- Dreadmist Robe
+						}),
 						i(22074),	-- Deathmist Mask
 						i(22075),	-- Deathmist Robe
 					},
@@ -1254,11 +1380,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					classes = { WARRIOR },
 					cost = {
-						{ "i", 16735, 1 },	-- Bracers of Valor
 						{ "g", 200000 },	-- 20g
 					},
 					lvl = 58,
-					groups = { i(21996) },	-- Bracers of Heroism
+					groups = {
+						objective(2, {	-- 0/1 Bracers of Valor
+							cost = {{ "i", 16735, 1 }},	-- Bracers of Valor
+						}),
+						i(21996),	-- Bracers of Heroism
+					},
 				},
 				{	-- Anthion's Parting Words
 					allianceQuestData = q(8959),	-- Anthion's Parting Words [A]
@@ -1277,13 +1407,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { WARRIOR },
-					cost = {
-						{ "i", 16734, 1 },	-- Boots of Valor
-						{ "i", 16732, 1 },	-- Legplates of Valor
-						{ "i", 16733, 1 },	-- Spaulders of Valor
-					},
 					lvl = 58,
+					qi = 22047,	-- Top Piece of Lord Valthalak's Amulet (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Boots of Valor
+							cost = {{ "i", 16734, 1 }},	-- Boots of Valor
+						}),
+						objective(2, {	-- 0/1 Legplates of Valor
+							cost = {{ "i", 16732, 1 }},	-- Legplates of Valor
+						}),
+						objective(3, {	-- 0/1 Spaulders of Valor
+							cost = {{ "i", 16733, 1 }},	-- Spaulders of Valor
+						}),
 						i(21995),	-- Boots of Heroism
 						i(22000),	-- Legplates of Heroism
 						i(22001),	-- Spaulders of Heroism
@@ -1310,12 +1445,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_CHAMBER_OF_BATTLE,
 					},
 					classes = { WARRIOR },
-					cost = {
-						{ "i", 16736, 1 },	-- Belt of Valor
-						{ "i", 16737, 1 },	-- Gauntlets of Valor
-					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Belt of Valor
+							cost = {{ "i", 16736, 1 }},	-- Belt of Valor
+						}),
+						objective(2, {	-- 0/1 Gauntlets of Valor
+							cost = {{ "i", 16737, 1 }},	-- Gauntlets of Valor
+						}),
 						i(21994),	-- Belt of Heroism
 						i(21998),	-- Gauntlets of Heroism
 					},
@@ -1340,13 +1477,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_HALYCONS_LAIR,
 						LBRS_CHAMBER_OF_BATTLE,
 					},
-					cost = {
-						{ "i", 16731, 1 },	-- Helm of Valor
-						{ "i", 16730, 1 },	-- Breastplate of Valor
-					},
 					classes = { WARRIOR },
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Helm of Valor
+							cost = {{ "i", 16731, 1 }},	-- Helm of Valor
+						}),
+						objective(2, {	-- 0/1 Breastplate of Valor
+							cost = {{ "i", 16730, 1 }},	-- Breastplate of Valor
+						}),
 						i(21999),	-- Helm of Heroism
 						i(21997),	-- Breastplate of Heroism
 					},
@@ -1372,8 +1511,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					qg = 16014,	-- Mux Manascrambler
 					coord = { 52.4, 27.2, TANARIS },
 					maps = { WINTERSPRING },
-					cost = { { "i", 21939, 1 } },	-- Fel Elemental Rod
 					lvl = 58,
+					groups = {
+						objective(1, {	-- 0/1 Fel Elemental Rod
+							cost = {{ "i", 21939, 1 }},	-- Fel Elemental Rod
+						}),
+					},
 				}),
 				{	-- A Supernatural Device
 					allianceQuestData = q(8922, {	-- A Supernatural Device [A]
@@ -1433,13 +1576,21 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					sourceQuest = 8946,	-- Proof of Life
 					qg = 16016,	-- Anthion Harmon
 					coord = { 30.9, 16.8, EASTERN_PLAGUELANDS },
-					cost = {
-						{ "i", 11371, 3 },	-- Dark Iron Bar
-						{ "i", 12810, 20 },	-- Enchanted Leather
-						{ "i", 14342, 3 },	-- Mooncloth
-						{ "i", 15407, 4 },	-- Cured Rugged Hide
-					},
 					lvl = 58,
+					groups = {
+						objective(1, {	-- 0/3 Dark Iron Bar
+							cost = {{ "i", 11371, 3 }},	-- 3x Dark Iron Bar
+						}),
+						objective(2, {	-- 0/20 Enchanted Leather
+							cost = {{ "i", 12810, 20 }},	-- 20x Enchanted Leather
+						}),
+						objective(3, {	-- 0/3 Mooncloth
+							cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+						}),
+						objective(4, {	-- 0/4 Cured Rugged Hide
+							cost = {{ "i", 15407, 4 }},	-- 4x Cured Rugged Hide
+						}),
+					},
 				}),
 				{	-- Back to the Beginning
 					allianceQuestData = q(8997, {	-- Back to the Beginning [A]
@@ -1573,7 +1724,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 30.85, 16.75, EASTERN_PLAGUELANDS },
 					maps = { STRATHOLME },
 					lvl = 58,
-					groups = { i(22137) },	-- Ysida's Satchel
+					groups = {
+						objective(1, {	-- 0/1 Ysida Freed
+							provider = { "n", 16031 },	-- Ysida Harmon
+						}),
+						i(22137),	-- Ysida's Satchel
+					},
 				}),
 				q(8949, {	-- Falrin's Vendetta
 					sourceQuest = 8948,	-- Anthion's Old Friend
@@ -1618,11 +1774,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_HALYCONS_LAIR,
 						LBRS_CHAMBER_OF_BATTLE,
 					},
-					cost = { { "i", 13512, 1 } },	-- Flask of Supreme Power
 					lvl = 58,
 					groups = {
 						objective(1, {	-- 0/40 Blackrock Bracer
 							provider = { "i", 22138 },	-- Blackrock Bracer
+						}),
+						objective(2, {	-- 0/1 Flask of Supreme Power
+							cost = {{ "i", 13512, 1 }},	-- Flask of Supreme Power
 						}),
 					},
 				}),
@@ -1638,28 +1796,29 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								{ "i", 21937 },	-- Scorched Ectoplasm
 								{ "i", 21946 },	-- Ectoplasmic Distiller
 							},
+							cost = {{ "i", 9061, 1 }},	-- Goblin Rocket Fuel
 							crs = {
 								12178,	-- Tortured Druid
 								12179,	-- Tortured Sentinel
 							},
-							cost = { { "i", 9061, 1 } },	-- Goblin Rocket Fuel
 						}),
 						objective(2, {	-- 0/12 Frozen Ectoplasm
 							providers = {
 								{ "i", 21936 },	-- Frozen Ectoplasm
 								{ "i", 21946 },	-- Ectoplasmic Distiller
 							},
+							cost = {{ "i", 9061, 1 }},	-- Goblin Rocket Fuel
 							crs = {
 								7524,	-- Anguished Highborne
 								7523,	-- Suffering Highborne
 							},
-							cost = { { "i", 9061, 1 } },	-- Goblin Rocket Fuel
 						}),
 						objective(3, {	-- 0/12 Stable Ectoplasm
 							providers = {
 								{ "i", 21935 },	-- Stable Ectoplasm
 								{ "i", 21946 },	-- Ectoplasmic Distiller
 							},
+							cost = {{ "i", 9061, 1 }},	-- Goblin Rocket Fuel
 							crs = {
 								8542,	-- Death Singer
 								8539,	-- Eyeless Watcher
@@ -1667,7 +1826,6 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								8540,	-- Torn Screamer
 								8538,	-- Unseen Servant
 							},
-							cost = { { "i", 9061, 1 } },	-- Goblin Rocket Fuel
 						}),
 					},
 				}),
@@ -1751,9 +1909,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_HALYCONS_LAIR,
 						LBRS_CHAMBER_OF_BATTLE,
 					},
-					cost = { { "i", 22048, 1 } },	-- Lord Valthalak's Amulet
-					cr = 16042,	-- Lord Valthalak
 					lvl = 58,
+					groups = {
+						objective(1, {	-- 0/1 Lord Valthalak slain
+							provider = { "n", 16042 },	-- Lord Valthalak
+						}),
+						objective(2, {	-- 0/1 Lord Valthalak's Amulet
+							cost = {{ "i", 22048, 1 }},	-- Lord Valthalak's Amulet
+						}),
+					},
 				}),
 				q(8985, {	-- More Components of Importance [WARRIOR, ROGUE]
 					sourceQuest = 8970,	-- I See Alcaz Island In Your Future...
@@ -1851,9 +2015,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						LBRS_HALYCONS_LAIR,
 						LBRS_CHAMBER_OF_BATTLE,
 					},
-					cost = { { "i", 22056, 1 } },	-- Brazier of Beckoning [Lord Valthalak]
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Brazier of Beckoning
+							cost = {{ "i", 22056, 1 }},	-- Brazier of Beckoning [Lord Valthalak]
+						}),
 						i(22057, {	-- Brazier of Invocation
 							-- #if AFTER CATA
 							description = "If you did complete the quest before the Cataclysm, you can request a new Brazier from Bodley.\nYou must have the Extra-Dimensional Ghost Revealer In order to see him outside UBRS Entrance in Black Rock Mountain.\nMux Manascrambler in Gadgetzan in Tanaris can assist you in getting the Ghost Revealer.",
@@ -1873,6 +2039,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					sourceQuest = 8928,	-- A Shifty Merchant
 					coord = { 52.4, 27.2, TANARIS },
 					lvl = 58,
+					qi = 22115,	-- Extra-Dimensional Ghost Revealer (PQI!)
 					groups = {
 						i(22115),	-- Extra-Dimensional Ghost Revealer
 					},
@@ -1911,13 +2078,19 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 52.4, 27.2, TANARIS },
 					maps = { BURNING_STEPPES },
 					cost = {
-						{ "i", 16006, 1 },	-- Delicate Arcanite Converter
-						{ "i", 16203, 4 },	-- Greater Eternal Essence
-						{ "i", 13423, 10 },	-- Stonescale Oil
 						{ "g", 400000 },	-- 40g
 					},
 					lvl = 58,
 					groups = {
+						objective(1, {	-- 0/1 Delicate Arcanite Converter
+							cost = {{ "i", 16006, 1 }},	-- Delicate Arcanite Converter
+						}),
+						objective(2, {	-- 0/4 Greater Eternal Essence
+							cost = {{ "i", 16203, 4 }},	-- 4x Greater Eternal Essence
+						}),
+						objective(3, {	-- 0/10 Stonescale Oil
+							cost = {{ "i", 13423, 10 }},	-- 10x Stonescale Oil
+						}),
 						objective(4, {	-- 0/25 Volcanic Ash
 							providers = {
 								{ "i",  22338 },	-- Volcanic Ash
@@ -1939,14 +2112,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						237,	-- Court of the Highborne
 						238,	-- Prison of Immol'Thar
 					},
-					cost = {
-						{ "i", 20520, 4 },	-- Dark Rune
-						{ "i", 14344, 8 },	-- Large Brilliant Shard
-					},
 					lvl = 58,
 					groups = {
 						objective(1, {	-- 0/1 Jeering Spectre's Essence
 							provider = { "i", 22224 },	-- Jeering Spectre's Essence
+						}),
+						objective(2, {	-- 0/4 Dark Rune
+							cost = {{ "i", 20520, 4 }},	-- 4x Dark Rune
+						}),
+						objective(3, {	-- 0/8 Large Brilliant Shard
+							cost = {{ "i", 14344, 8 }},	-- 8x Large Brilliant Shard
 						}),
 					},
 				}),
@@ -2064,10 +2239,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						}),
 						objective(2, {	-- 0/1 Lord Valthalak's Amulet
 							provider = { "i", 22048 },	-- Lord Valthalak's Amulet
+						}),
+						i(22048, {	-- Lord Valthalak's Amulet (QI!)
 							cost = {
-								{ "i", 22047, 1 },	-- Top Piece of Lord Valthalak's Amulet
-								{ "i", 22046, 1 },	-- Right Piece of Lord Valthalak's Amulet
-								{ "i", 21984, 1 },	-- Left Piece of Lord Valthalak's Amulet
+								{ "i", 22047, 1 },	-- 1x Top Piece of Lord Valthalak's Amulet
+								{ "i", 22046, 1 },	-- 1x Right Piece of Lord Valthalak's Amulet
+								{ "i", 21984, 1 },	-- 1x Left Piece of Lord Valthalak's Amulet
 							},
 						}),
 					},
@@ -2096,10 +2273,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						}),
 						objective(2, {	-- 0/1 Lord Valthalak's Amulet
 							provider = { "i", 22048 },	-- Lord Valthalak's Amulet
+						}),
+						i(22048, {	-- Lord Valthalak's Amulet (QI!)
 							cost = {
-								{ "i", 22047, 1 },	-- Top Piece of Lord Valthalak's Amulet
-								{ "i", 22046, 1 },	-- Right Piece of Lord Valthalak's Amulet
-								{ "i", 21984, 1 },	-- Left Piece of Lord Valthalak's Amulet
+								{ "i", 22047, 1 },	-- 1x Top Piece of Lord Valthalak's Amulet
+								{ "i", 22046, 1 },	-- 1x Right Piece of Lord Valthalak's Amulet
+								{ "i", 21984, 1 },	-- 1x Left Piece of Lord Valthalak's Amulet
 							},
 						}),
 					},
@@ -2126,10 +2305,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						}),
 						objective(3, {	-- 0/1 Lord Valthalak's Amulet
 							provider = { "i", 22048 },	-- Lord Valthalak's Amulet
+						}),
+						i(22048, {	-- Lord Valthalak's Amulet (QI!)
 							cost = {
-								{ "i", 22047, 1 },	-- Top Piece of Lord Valthalak's Amulet
-								{ "i", 22046, 1 },	-- Right Piece of Lord Valthalak's Amulet
-								{ "i", 21984, 1 },	-- Left Piece of Lord Valthalak's Amulet
+								{ "i", 22047, 1 },	-- 1x Top Piece of Lord Valthalak's Amulet
+								{ "i", 22046, 1 },	-- 1x Right Piece of Lord Valthalak's Amulet
+								{ "i", 21984, 1 },	-- 1x Left Piece of Lord Valthalak's Amulet
 							},
 						}),
 					},
@@ -2150,10 +2331,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						}),
 						objective(2, {	-- 0/1 Lord Valthalak's Amulet
 							provider = { "i", 22048 },	-- Lord Valthalak's Amulet
+						}),
+						i(22048, {	-- Lord Valthalak's Amulet (QI!)
 							cost = {
-								{ "i", 22047, 1 },	-- Top Piece of Lord Valthalak's Amulet
-								{ "i", 22046, 1 },	-- Right Piece of Lord Valthalak's Amulet
-								{ "i", 21984, 1 },	-- Left Piece of Lord Valthalak's Amulet
+								{ "i", 22047, 1 },	-- 1x Top Piece of Lord Valthalak's Amulet
+								{ "i", 22046, 1 },	-- 1x Right Piece of Lord Valthalak's Amulet
+								{ "i", 21984, 1 },	-- 1x Left Piece of Lord Valthalak's Amulet
 							},
 						}),
 					},

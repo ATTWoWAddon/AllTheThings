@@ -627,7 +627,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				races = HORDE_PALADINS,
 				classes = { PALADIN },
 				lvl = 12,
-				cost = { { "i", 2589, 10 } },	-- 10x Linen Cloth
+				groups = {
+					objective(1, {	-- 0/10 Linen Cloth
+						cost = {{ "i", 2589, 10 }},	-- 10x Linen Cloth
+					}),
+				},
 			}),
 			q(94435, {	-- A Lesson in Divinity
 				qg = 257648,	-- Tanis Alderwood
@@ -879,7 +883,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				},
 			}),
 			q(97182, {	-- An Offering of Vengeance
-				sourceQuest = 97176,	-- Exorcising Terrordale
+				sourceQuests = {
+					97176,	-- Exorcising Terrordale
+					97180,	-- Ott's Finest Work
+				},
 				qg = 246378,	-- Danitha Morr
 				qi = 18753,	-- Arcanite Barding (PQI!)
 				coord = { 22.0, 44.6, MAP.TIRISFAL_GLADES },
@@ -896,10 +903,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 						qg = 11878,	-- Nathanos Blightcaller <Champion of the Banshee Queen>
 						coord = { 22.2, 63.4, MAP.EASTERN_PLAGUELANDS },
 						cost = {
-							{ "i", 13724, 20 },	-- Enriched Manna Biscuit
 							{ "g", 500000 },	-- 50g
 						},
 						groups = {
+							objective(1, {	-- 0/20 Enriched Manna Biscuit
+								cost = {{ "i", 13724, 20 }},	-- 20x Enriched Manna Biscuit
+							}),
 							i(18775),	-- Manna-Enriched Horse Feed
 						},
 					}),
@@ -1309,25 +1318,57 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				qi = 286176,	-- Executor's Motivator (QI!)
 				groups = {
-					objective(1, {	-- Deathguards motivated
+					objective(1, {	-- 0/5 Deathguards motivated
 						providers = {
 							{ "i", 286176 },	-- Executor's Motivator (QI!)
+							{ "n",   1495 },	-- Deathguard Linnea
+							{ "n",   1496 },	-- Deathguard Dillinger
+							{ "n",   1519 },	-- Deathguard Simmer
+							{ "n",   1652 },	-- Deathguard Burgess
+							{ "n",   1735 },	-- Deathguard Abraham
+							{ "n",   1736 },	-- Deathguard Randolph
+							{ "n",   1737 },	-- Deathguard Oliver
+							{ "n",   1738 },	-- Deathguard Terrence
+							{ "n",   1739 },	-- Deathguard Phillip
+							{ "n",   1740 },	-- Deathguard Saltain
+							{ "n",   1741 },	-- Deathguard Bartrand
+							{ "n",   1742 },	-- Deathguard Bartholomew
+							{ "n",   1743 },	-- Deathguard Lawrence
+							{ "n",   1744 },	-- Deathguard Mort
+							{ "n",   1745 },	-- Deathguard Morris
+							{ "n",   1746 },	-- Deathguard Cyrus
+							{ "n",   2209 },	-- Deathguard Gavin
+							{ "n",   2210 },	-- Deathguard Royann
+							{ "n",   5725 },	-- Deathguard Lundmark
+							{ "n", 251001 },	-- Deathguard Kristof
 							{ "n", 257655 },	-- Deathguard Billmuth
-							{ "n", 1737 },	-- Deathguard Oliver
+							{ "n", 272101 },	-- Deathguard Lizabetha
 							{ "n", 275103 },	-- Deathguard Veteran
-							{ "n", 1519 },	-- Deathguard Simmer
-							{ "n", 5725 },	-- Deathguard Lundmark
-							{ "n", 1742 },	-- Deathguard Bartholomew
-							{ "n", 1738 },	-- Deathguard Terrence
 						},
 						coords = {
-							{ 22.0, 44.4, MAP.TIRISFAL_GLADES },	-- Deathguard Billmuth
-							{ 30.9, 66.6, MAP.TIRISFAL_GLADES },	-- Deathguard Oliver
-							{ 38.6, 55.6, MAP.TIRISFAL_GLADES },	-- Deathguard Veteran
+							{ 65.4, 60.2, MAP.TIRISFAL_GLADES },	-- Deathguard Linnea
+							{ 58.2, 51.4, MAP.TIRISFAL_GLADES },	-- Deathguard Dillinger
 							{ 40.8, 54.2, MAP.TIRISFAL_GLADES },	-- Deathguard Simmer
-							{ 52.9, 55.7, MAP.TIRISFAL_GLADES },	-- Deathguard Lundmark
-							{ 57.4, 49.2, MAP.TIRISFAL_GLADES },	-- Deathguard Bartholomew
+							{ 60.8, 52.0, MAP.TIRISFAL_GLADES },	-- Deathguard Burgess
+							{ 53.8, 53.0, MAP.TIRISFAL_GLADES },	-- Deathguard Abraham
+							{ 31.9, 64.7, MAP.TIRISFAL_GLADES },	-- Deathguard Randolph
+							{ 30.9, 66.6, MAP.TIRISFAL_GLADES },	-- Deathguard Oliver
 							{ 61.4, 53.4, MAP.TIRISFAL_GLADES },	-- Deathguard Terrence
+							{ 32.0, 66.0, MAP.TIRISFAL_GLADES },	-- Deathguard Phillip
+							{ 31.6, 65.6, MAP.TIRISFAL_GLADES },	-- Deathguard Saltain
+							{ 32.0, 64.4, MAP.TIRISFAL_GLADES },	-- Deathguard Bartrand
+							{ 57.4, 49.2, MAP.TIRISFAL_GLADES },	-- Deathguard Bartholomew
+							{ 58.6, 51.4, MAP.TIRISFAL_GLADES },	-- Deathguard Lawrence
+							{ 61.4, 53.0, MAP.TIRISFAL_GLADES },	-- Deathguard Mort
+							{ 60.2, 52.2, MAP.TIRISFAL_GLADES },	-- Deathguard Morris
+							{ 60.6, 52.0, MAP.TIRISFAL_GLADES },	-- Deathguard Cyrus
+							{ 61.8, 51.2, MAP.TIRISFAL_GLADES },	-- Deathguard Gavin
+							{ 61.6, 51.2, MAP.TIRISFAL_GLADES },	-- Deathguard Royann
+							{ 52.9, 55.7, MAP.TIRISFAL_GLADES },	-- Deathguard Lundmark
+							{ 65.2, 60.2, MAP.TIRISFAL_GLADES },	-- Deathguard Kristof
+							{ 22.0, 44.4, MAP.TIRISFAL_GLADES },	-- Deathguard Billmuth
+							{ 52.4, 54.6, MAP.TIRISFAL_GLADES },	-- Deathguard Lizabetha
+							{ 38.6, 55.6, MAP.TIRISFAL_GLADES },	-- Deathguard Veteran
 						},
 					}),
 				},
@@ -1672,10 +1713,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 						},
 					}),
 					q(410, {	-- The Dormant Shade
-						providers = {
-							{ "i", 3080 },	-- Candle of Beckoning
-							{ "o", 1557 },	-- Lillith's Dinner Table
-						},
+						provider = { "o", 1557 },	-- Lillith's Dinner Table
+						qs = 3080,	-- Candle of Beckoning (QS!)
 						coord = { 66.6, 44.8, MAP.TIRISFAL_GLADES },
 						races = HORDE_ONLY,
 						repeatable = true,
@@ -1804,15 +1843,30 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				qi = 279937,	-- Collecting Basket (QI!)
 				groups = {
-					objective(1, {	-- Dry Branch
+					objective(1, {	-- 0/6 Dry Branch
 						providers = {
 							{ "i", 279991 },	-- Dry Branch (QI!)
 							{ "o", 671154 },	-- Dry Branch
 						},
-					}),
-					objective(2, {	-- Deliver Dry Branches to Eleanor Shackleton
-						provider = { "n", 265812 },	-- Eleanor Shackleton <Adventurer>
-						coord = { 57.3, 55.5, MAP.TIRISFAL_GLADES },
+						coords = {
+							{ 53.8, 51.6, MAP.TIRISFAL_GLADES },
+							{ 54.4, 53.3, MAP.TIRISFAL_GLADES },
+							{ 55.0, 55.5, MAP.TIRISFAL_GLADES },
+							{ 55.2, 53.6, MAP.TIRISFAL_GLADES },
+							{ 55.4, 51.0, MAP.TIRISFAL_GLADES },
+							{ 55.9, 52.0, MAP.TIRISFAL_GLADES },
+							{ 56.0, 53.5, MAP.TIRISFAL_GLADES },
+							{ 56.0, 57.9, MAP.TIRISFAL_GLADES },
+							{ 56.2, 50.4, MAP.TIRISFAL_GLADES },
+							{ 57.0, 52.5, MAP.TIRISFAL_GLADES },
+							{ 57.4, 58.3, MAP.TIRISFAL_GLADES },
+							{ 57.8, 51.2, MAP.TIRISFAL_GLADES },
+							{ 58.0, 59.2, MAP.TIRISFAL_GLADES },
+							{ 58.8, 52.2, MAP.TIRISFAL_GLADES },
+							{ 59.9, 51.4, MAP.TIRISFAL_GLADES },
+							{ 60.3, 55.0, MAP.TIRISFAL_GLADES },
+							{ 61.8, 53.7, MAP.TIRISFAL_GLADES },
+						},
 					}),
 					i(279939),	-- Collecting Basket
 				},
@@ -1853,7 +1907,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 			q(375, {	-- The Chill of Death
 				qg = 1521,	-- Gretchen Dedmar
 				coord = { 61.9, 52.7, MAP.TIRISFAL_GLADES },
-				cost = { { "i", 2320, 1 } },	-- Coarse Thread
 				races = HORDE_ONLY,
 				lvl = 7,
 				groups = {
@@ -1863,6 +1916,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 							1553,	-- Greater Duskbat
 							1554,	-- Vampiric Duskbat
 						},
+					}),
+					objective(2, {	-- 0/1 Coarse Thread
+						cost = {{ "i", 2320, 1 }},	-- Coarse Thread
 					}),
 					i(3833),	-- Adept's Cloak
 					i(5939),	-- Sewing Gloves
@@ -1890,13 +1946,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 				qg = 246378,	-- Danitha Morr
 				coord = { 22.0, 44.6, MAP.TIRISFAL_GLADES },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {
-					{ "i", 12800, 1 },	-- Azerothian Diamond
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-				},
 				classes = { PALADIN },
 				races = HORDE_PALADINS,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Azerothian Diamond
+						cost = {{ "i", 12800, 1 }},	-- Azerothian Diamond
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+				},
 			}),
 			q(408, {	-- The Family Crypt
 				sourceQuest = 355,	-- Speak with Sevren
@@ -2463,6 +2523,28 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 					{ "pop" },
 				},
 			}),
+			n(2117, {	-- Harold Raims <Apprentice Weaponsmith>
+				coord = { 32.4, 66.4, MAP.TIRISFAL_GLADES },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					1194,	-- Bastard Sword
+					2479,	-- Broad Axe
+					2130,	-- Club
+					2139,	-- Dirk
+					2134,	-- Hand Axe
+					2480,	-- Large Club
+					2132,	-- Short Staff
+					2131,	-- Shortsword
+				}},
+			}),
+			n(2115, {	-- Joshua Kien <General Supplies>
+				coord = { 32.2, 65.4, MAP.TIRISFAL_GLADES },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+				}},
+			}),
 			n(3550, {	-- Martine Tramblay <Fishing Supplies>
 				coord = { 65.8, 59.6, MAP.TIRISFAL_GLADES },
 				races = HORDE_ONLY,
@@ -2470,6 +2552,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.TIRISFAL_GLADES, {
 					i(6325),	-- Recipe: Brilliant Smallfish (RECIPE!)
 					i(6326),	-- Recipe: Slitherskin Mackerel (RECIPE!)
 				},
+			}),
+			n(2134, {	-- Mrs. Winters <General Supplies>
+				coord = { 61.0, 52.4, MAP.TIRISFAL_GLADES },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
 			}),
 			n(2136, {	-- Oliver Dwor <Apprentice Weaponsmith>
 				coord = { 60.2, 53.3, MAP.TIRISFAL_GLADES },

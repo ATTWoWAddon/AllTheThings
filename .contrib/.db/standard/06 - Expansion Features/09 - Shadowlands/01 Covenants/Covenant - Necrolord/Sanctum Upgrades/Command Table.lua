@@ -103,6 +103,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(63054, {	-- Strength in Numbers
 									provider = { "n", 161909 },	-- Arkadia Moa
 									coord = { 52.4, 38.4, SEAT_OF_THE_PRIMUS },
+									groups = {
+										objective(1, {	-- 0/1 Command Table activated
+											provider = { "o", 364975 },	-- Prime Scroll
+											coord = { 41.5, 46.3, SEAT_OF_THE_PRIMUS },
+										}),
+									},
 								}),
 							}),
 							n(REWARDS, {

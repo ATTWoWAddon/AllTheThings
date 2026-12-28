@@ -6,7 +6,7 @@ createLocalizationString({
 		en = "Current Only",
 		de = "Nur Aktuell",
 		es = "Solo Actual",
-		-- TODO: mx = "",
+		mx = "Solo actual",	-- TODO: verify it.
 		fr = "Actuel Uniquement",
 		it = "Solo Attuale",
 		ko = "현재만",

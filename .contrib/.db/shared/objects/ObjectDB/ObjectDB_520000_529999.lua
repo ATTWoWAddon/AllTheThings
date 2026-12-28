@@ -16,6 +16,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "隱沒的貨物",
 		},
 	},
+[520359] = {
+		readable = "Smuggled Cargo",
+		model = 1349031,
+		text = {
+			en = "Smuggled Cargo",
+		},
+	},
+[521829] = {
+		readable = "Ethereal Console",
+		model = 5928055,
+		text = {
+			en = "Ethereal Console",
+		},
+	},
 [522157] = {
 		readable = "Bomb Pile",
 		model = 254423,
@@ -63,7 +77,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "富耀辉铜矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -97,7 +111,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "光注耀辉铜矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -114,7 +128,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "原始耀辉铜矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -148,7 +162,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "虚缚耀辉铜矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -165,7 +179,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "幽影锡矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -182,7 +196,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "富幽影锡矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -199,7 +213,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "幽影锡矿层",
 			-- TODO: tw = "",
 		},
 	},
@@ -216,7 +230,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "原始幽影锡矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -233,7 +247,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "狂野幽影锡矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -250,7 +264,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "虚缚幽影锡矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -267,7 +281,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "光注幽影锡矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -284,7 +298,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "辉熠银矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -301,7 +315,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "富辉熠银矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -318,7 +332,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "辉熠银矿层",
 			-- TODO: tw = "",
 		},
 	},
@@ -335,7 +349,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "原始辉熠银矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -352,7 +366,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "狂野辉熠银矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -369,7 +383,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "虚缚辉熠银矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -386,7 +400,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "光注辉熠银矿",
 			-- TODO: tw = "",
 		},
 	},
@@ -473,6 +487,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Врачебный набор Утера",
 			cn = "乌瑟尔的治疗工具",
 			tw = "烏瑟的治療包",
+		},
+	},
+[523393] = {
+		readable = "Ethereal Console",
+		model = 5928055,
+		text = {
+			en = "Ethereal Console",
+		},
+	},
+[523395] = {
+		readable = "Ethereal Console",
+		model = 5928055,
+		text = {
+			en = "Ethereal Console",
 		},
 	},
 [523409] = {
@@ -628,6 +656,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "火炬",
 		},
 	},
+[523539] = {
+		readable = "Toxin Cannister",
+		model = 5876741,
+		text = {
+			en = "Toxin Cannister",
+		},
+	},
 [523589] = {
 		readable = "Slain Beast",
 		model = 124640,
@@ -713,6 +748,41 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "醫療補給",
 		},
 	},
+[523779] = {
+		readable = "Plant Platter",
+		model = 3870813,
+		text = {
+			en = "Plant Platter",
+		},
+	},
+[523780] = {
+		readable = "Plant Platter",
+		model = 3870813,
+		text = {
+			en = "Plant Platter",
+		},
+	},
+[523783] = {
+		readable = "Condenser Control Console",
+		model = 5928055,
+		text = {
+			en = "Condenser Control Console",
+		},
+	},
+[523794] = {
+		readable = "Energy Condenser",
+		model = 5928063,
+		text = {
+			en = "Energy Condenser",
+		},
+	},
+[523801] = {
+		readable = "Na'bala Bloom",
+		model = 6079362,
+		text = {
+			en = "Na'bala Bloom",
+		},
+	},
 [523827] = {
 		readable = "Comfy Snake Bed",
 		model = 5006773,
@@ -762,6 +832,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Уютная обогревательная лампа",
 			cn = "舒适的加热灯",
 			tw = "溫暖的保溫燈",
+		},
+	},
+[523866] = {
+		readable = "Shield Control",
+		model = 5928055,
+		text = {
+			en = "Shield Control",
 		},
 	},
 [524223] = {
@@ -883,6 +960,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[524860] = {
+		readable = "Portal to Suramar",
+		model = 1858369,
+		text = {
+			en = "Portal to Suramar",
+		},
+	},
 [525100] = {
 		readable = "Fragrant Dreaming Glory",
 		model = 219446,
@@ -985,6 +1069,26 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "懸賞：解放幽坑城",
 		},
 	},
+[525441] = {
+		readable = "Wasp Nest",
+		text = {
+			en = "Wasp Nest",
+		},
+	},
+[525458] = {
+		readable = "Trash Pile",
+		model = 3930676,
+		text = {
+			en = "Trash Pile",
+		},
+	},
+[525459] = {
+		readable = "Charred Rubble",
+		model = 1029330,
+		text = {
+			en = "Charred Rubble",
+		},
+	},
 [525492] = {
 		readable = "Forgotten Skullcleaver",
 		model = 1015733,
@@ -1017,6 +1121,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Оскверненный длинный меч",
 			cn = "遗落的长剑",
 			tw = "墮落長劍",
+		},
+	},
+[525659] = {
+		readable = "Lightbloom-Infected Bitterbloom",
+		model = 6437978,
+		text = {
+			en = "Lightbloom-Infected Bitterbloom",
 		},
 	},
 [525677] = {
@@ -2539,6 +2650,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "園藝鏟",
 		},
 	},
+[526025] = {
+		readable = "Exotic Tissue Samples",
+		model = 4254402,
+		text = {
+			en = "Exotic Tissue Samples",
+		},
+	},
 [526075] = {
 		readable = "Torentia",
 		model = 6891198,
@@ -2743,6 +2861,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "挑戰者的儲物箱",
 		},
 	},
+[527030] = {
+		readable = "Vandalized Cart",
+		model = 4543419,
+		text = {
+			en = "Vandalized Cart",
+		},
+	},
+[527094] = {
+		readable = "Strange Shipment",
+		model = 6005278,
+		text = {
+			en = "Strange Shipment",
+		},
+	},
+[527099] = {
+		readable = "Welcoming Brochure",
+		model = 5975122,
+		text = {
+			en = "Welcoming Brochure",
+		},
+	},
+[527101] = {
+		readable = "Recruitment Flyer",
+		model = 6103388,
+		text = {
+			en = "Recruitment Flyer",
+		},
+	},
 [527117] = {
 		readable = "Iceberry Bush",
 		model = 4764674,
@@ -2843,6 +2989,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Чародейский меч",
 			cn = "奥术利剑",
 			tw = "秘法之劍",
+		},
+	},
+[527392] = {
+		readable = "Coalescing Soul Shard",
+		model = 1687835,
+		text = {
+			en = "Coalescing Soul Shard",
 		},
 	},
 [527398] = {
@@ -3032,6 +3185,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "光木堆",
 		},
 	},
+[527744] = {
+		readable = "K'areshi Fragment",
+		model = 6026258,
+		text = {
+			en = "K'areshi Fragment",
+		},
+	},
+[527765] = {
+		readable = "Damaged Transmogrifier",
+		model = 3308593,
+		text = {
+			en = "Damaged Transmogrifier",
+		},
+	},
 [527827] = {
 		readable = "Trampled Bush",
 		model = 5898776,
@@ -3151,6 +3318,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "鬼靈戰鬥寶箱",
 		},
 	},
+[527969] = {
+		readable = "Vulnerable Piping",
+		model = 5916196,
+		text = {
+			en = "Vulnerable Piping",
+		},
+	},
 [528004] = {
 		readable = "Weeping Caps",
 		model = 5890375,
@@ -3200,6 +3374,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Фрагмент святилища",
 			cn = "神殿部件",
 			tw = "聖壇部件",
+		},
+	},
+[528072] = {
+		readable = "Bonfire",
+		model = 7109397,
+		text = {
+			en = "Bonfire",
 		},
 	},
 [528074] = {
@@ -3353,6 +3534,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Загадочный труп",
 			cn = "神秘的尸骸",
 			tw = "神秘屍體",
+		},
+	},
+[528315] = {
+		readable = "Vulnerable Piping",
+		model = 6438277,
+		text = {
+			en = "Vulnerable Piping",
+		},
+	},
+[528316] = {
+		readable = "Vulnerable Piping",
+		model = 5916196,
+		text = {
+			en = "Vulnerable Piping",
 		},
 	},
 [528358] = {
@@ -3606,6 +3801,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Тальвар Золотой Стражи",
 			cn = "黄金守卫的曲剑",
 			tw = "黃金守衛曲刀",
+		},
+	},
+[529644] = {
+		readable = "Ve'nari's Reshii Ribbon",
+		model = 6404185,
+		text = {
+			en = "Ve'nari's Reshii Ribbon",
 		},
 	},
 [529664] = {

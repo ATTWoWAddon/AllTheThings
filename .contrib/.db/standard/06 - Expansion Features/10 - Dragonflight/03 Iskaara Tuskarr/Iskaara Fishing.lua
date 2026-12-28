@@ -195,7 +195,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "n", 197700 },	-- Gruff Fisher
 					coord = { 58.6, 34.4, THE_AZURE_SPAN },
 					groups = {
-						i(200646),	-- Gruff Fisher's Net (QI!)
+						objective(1, {	-- 0/1 Gruff Fisher's Net
+							provider = { "i", 200646 },	-- Gruff Fisher's Net
+						}),
 					},
 				}),
 				q(72069, {	-- Subglacial Refill
@@ -207,7 +209,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "n", 197597 },	-- Cautious Fisher
 					coord = { 57.2, 65.3, THALDRASZUS },
 					groups = {
-						i(200667),	-- Grim Morsel (QI!)
+						objective(1, {	-- 0/1 Grim Morsel
+							provider = { "i", 200667 },	-- Grim Morsel
+							crs = {
+								193634,	-- Swog'ranka <Lunker>
+								193710,	-- Seereel, the Spring <Lunker>
+								193735,	-- Moth'go Deeploom <Lunker>
+								197411,	-- Astray Splasher <Lunker>
+							},
+						}),
 					},
 				}),
 				q(72074, {	-- Highland Habitat
@@ -245,22 +255,46 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}},
 			}, {
 				q(70201, {	-- Catch and Release: Aileron Seamoth
-					cost = { { "i", 194967, 20 } },	-- Aileron Seamoth
+					groups = {
+						objective(1, {	-- 0/20 Aileron Seamoth
+							cost = {{ "i", 194967, 20 }},	-- 20x Aileron Seamoth
+						}),
+					},
 				}),
 				q(70202, {	-- Catch and Release: Cerulean Spinefish
-					cost = { { "i", 194968, 20 } },	-- Cerulean Spinefish
+					groups = {
+						objective(1, {	-- 0/20 Cerulean Spinefish
+							cost = {{ "i", 194968, 20 }},	-- 20x Cerulean Spinefish
+						}),
+					},
 				}),
 				q(70935, {	-- Catch and Release: Islefin Dorado
-					cost = { { "i", 194970, 20 } },	-- Islefin Dorado
+					groups = {
+						objective(1, {	-- 0/20 Islefin Dorado
+							cost = {{ "i", 194970, 20 }},	-- 20x Islefin Dorado
+						}),
+					},
 				}),
 				q(70199, {	-- Catch and Release: Scalebelly Mackerel
-					cost = { { "i", 194730, 20 } },	-- Scalebelly Mackerel
+					groups = {
+						objective(1, {	-- 0/20 Scalebelly Mackerel
+							cost = {{ "i", 194730, 20 }},	-- 20x Scalebelly Mackerel
+						}),
+					},
 				}),
 				q(70203, {	-- Catch and Release: Temporal Dragonhead
-					cost = { { "i", 194969, 20 } },	-- Temporal Dragonhead
+					groups = {
+						objective(1, {	-- 0/20 Temporal Dragonhead
+							cost = {{ "i", 194969, 20 }},	-- 20x Temporal Dragonhead
+						}),
+					},
 				}),
 				q(70200, {	-- Catch and Release: Thousandbite Piranha
-					cost = { { "i", 194966, 20 } },	-- Thousandbite Piranha
+					groups = {
+						objective(1, {	-- 0/20 Thousandbite Piranha
+							cost = {{ "i", 194966, 20 }},	-- 20x Thousandbite Piranha
+						}),
+					},
 				}),
 			})),
 			n(QUESTS, sharedData({

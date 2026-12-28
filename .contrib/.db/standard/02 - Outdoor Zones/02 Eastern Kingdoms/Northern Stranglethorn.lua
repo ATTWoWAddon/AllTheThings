@@ -130,6 +130,12 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Steven Lisbane
+								provider = { "n", 63194 },	-- Steven Lisbane <Master Pet Tamer>
+								coord = { 46.0, 40.4, NORTHERN_STRANGLETHORN },
+							}),
+						},
 					}),
 				},
 			}),
@@ -182,10 +188,8 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(26325, {	-- A Nose for This Sort of Thing (H)
 				sourceQuest = 26323,	-- Favored Skull
-				providers = {
-					{ "o", 2076 },	-- Bubbling Cauldron
-					{ "i", 58165 },	-- Lashtail Raptor Egg Fragment
-				},
+				provider = { "o", 2076 },	-- Bubbling Cauldron
+				qi = 58165,	-- Lashtail Raptor Egg Fragment (PQI!)
 				coord = { 38.5, 48.7, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -266,10 +270,12 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				qg = 733,	-- Sergeant Yohwa
 				coord = { 38.0, 3.3, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2633, 7 } },	-- Jungle Remedy
 				races = ALLIANCE_ONLY,
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/7 Jungle Remedy
+						cost = {{ "i", 2633, 7 }},	-- 7x Jungle Remedy
+					}),
 					objective(2, {	-- 0/1 Venom Fern Extract
 						providers = {
 							{ "i", 2634 },	-- Venom Fern Extract
@@ -567,14 +573,20 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				qg = 716,	-- Barnil Stonepot
 				coord = { 35.7, 10.5, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 2725, 1 },	-- Green Hills of Stranglethorn - Page 1
-					{ "i", 2728, 1 },	-- Green Hills of Stranglethorn - Page 4
-					{ "i", 2730, 1 },	-- Green Hills of Stranglethorn - Page 6
-					{ "i", 2732, 1 },	-- Green Hills of Stranglethorn - Page 8
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Green Hills of Stranglethorn - Page 1
+						cost = {{ "i", 2725, 1 }},	-- Green Hills of Stranglethorn - Page 1
+					}),
+					objective(2, {	-- 0/1 Green Hills of Stranglethorn - Page 4
+						cost = {{ "i", 2728, 1 }},	-- Green Hills of Stranglethorn - Page 4
+					}),
+					objective(3, {	-- 0/1 Green Hills of Stranglethorn - Page 6
+						cost = {{ "i", 2730, 1 }},	-- Green Hills of Stranglethorn - Page 6
+					}),
+					objective(4, {	-- 0/1 Green Hills of Stranglethorn - Page 8
+						cost = {{ "i", 2732, 1 }},	-- Green Hills of Stranglethorn - Page 8
+					}),
 					i(2756),	-- Green Hills of Stranglethorn - Chapter I
 				},
 			}),
@@ -582,14 +594,20 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				qg = 716,	-- Barnil Stonepot
 				coord = { 35.7, 10.5, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 2734, 1 },	-- Green Hills of Stranglethorn - Page 10
-					{ "i", 2735, 1 },	-- Green Hills of Stranglethorn - Page 11
-					{ "i", 2738, 1 },	-- Green Hills of Stranglethorn - Page 14
-					{ "i", 2740, 1 },	-- Green Hills of Stranglethorn - Page 16
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Green Hills of Stranglethorn - Page 10
+						cost = {{ "i", 2734, 1 }},	-- Green Hills of Stranglethorn - Page 10
+					}),
+					objective(2, {	-- 0/1 Green Hills of Stranglethorn - Page 11
+						cost = {{ "i", 2735, 1 }},	-- Green Hills of Stranglethorn - Page 11
+					}),
+					objective(3, {	-- 0/1 Green Hills of Stranglethorn - Page 14
+						cost = {{ "i", 2738, 1 }},	-- Green Hills of Stranglethorn - Page 14
+					}),
+					objective(4, {	-- 0/1 Green Hills of Stranglethorn - Page 16
+						cost = {{ "i", 2740, 1 }},	-- Green Hills of Stranglethorn - Page 16
+					}),
 					i(2757),	-- Green Hills of Stranglethorn - Chapter II
 				},
 			}),
@@ -597,14 +615,20 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				qg = 716,	-- Barnil Stonepot
 				coord = { 35.7, 10.5, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 2742, 1 },	-- Green Hills of Stranglethorn - Page 18
-					{ "i", 2744, 1 },	-- Green Hills of Stranglethorn - Page 20
-					{ "i", 2745, 1 },	-- Green Hills of Stranglethorn - Page 21
-					{ "i", 2748, 1 },	-- Green Hills of Stranglethorn - Page 24
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Green Hills of Stranglethorn - Page 18
+						cost = {{ "i", 2742, 1 }},	-- Green Hills of Stranglethorn - Page 18
+					}),
+					objective(2, {	-- 0/1 Green Hills of Stranglethorn - Page 20
+						cost = {{ "i", 2744, 1 }},	-- Green Hills of Stranglethorn - Page 20
+					}),
+					objective(3, {	-- 0/1 Green Hills of Stranglethorn - Page 21
+						cost = {{ "i", 2745, 1 }},	-- Green Hills of Stranglethorn - Page 21
+					}),
+					objective(4, {	-- 0/1 Green Hills of Stranglethorn - Page 24
+						cost = {{ "i", 2748, 1 }},	-- Green Hills of Stranglethorn - Page 24
+					}),
 					i(2758),	-- Green Hills of Stranglethorn - Chapter III
 				},
 			}),
@@ -612,13 +636,17 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				qg = 716,	-- Barnil Stonepot
 				coord = { 35.7, 10.5, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 2749, 1 },	-- Green Hills of Stranglethorn - Page 25
-					{ "i", 2750, 1 },	-- Green Hills of Stranglethorn - Page 26
-					{ "i", 2751, 1 },	-- Green Hills of Stranglethorn - Page 27
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Green Hills of Stranglethorn - Page 25
+						cost = {{ "i", 2749, 1 }},	-- Green Hills of Stranglethorn - Page 25
+					}),
+					objective(2, {	-- 0/1 Green Hills of Stranglethorn - Page 26
+						cost = {{ "i", 2750, 1 }},	-- Green Hills of Stranglethorn - Page 26
+					}),
+					objective(3, {	-- 0/1 Green Hills of Stranglethorn - Page 27
+						cost = {{ "i", 2751, 1 }},	-- Green Hills of Stranglethorn - Page 27
+					}),
 					i(2759),	-- Green Hills of Stranglethorn - Chapter IV
 				},
 			}),
@@ -679,9 +707,9 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 						providers = {
 							{ "i", 5852 },	-- Fuel Regulator Blueprints
 							{ "o", 20691 },	-- Cozzle's Footlocker
+							{ "i", 5851 },	-- Cozzle's Key
 						},
 						coord = { 55.8, 37.3, NORTHERN_STRANGLETHORN },
-						cost = { { "i", 5851, 1 } },	-- Cozzle's Key
 					}),
 					objective(2, {	-- 0/1 Cozzle's Key
 						provider = { "i", 5851 },	-- Cozzle's Key
@@ -804,12 +832,12 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- Place the grim message.
-						provider = { "i", 9319 },	-- Nimboya's Laden Pike
-						coord = { 32.0, 58.0, THE_HINTERLANDS },
-						cost = {
-							{ "i", 15002, 1 },	-- Nimboya's Pike
-							{ "i", 9320, 20 },	-- Witherbark Skull x20
+						providers = {
+							{ "i", 9319 },	-- Nimboya's Laden Pike
+							{ "i", 15002 },	-- Nimboya's Pike
+							{ "i", 9320 },	-- Witherbark Skull
 						},
+						coord = { 32.0, 58.0, THE_HINTERLANDS },
 					}),
 					i(9320, {	-- Witherbark Skull
 						crs = {
@@ -1177,13 +1205,14 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(26407, {	-- Mosh'Ogg Handiwork
 				description = "Typically drops during |cFFFFD700The Defense of Grom'gol: Ogre Oppression|r.",
-				provider = { "i", 58491 },	-- Disfigured Mosh'Ogg Hand
+				qs = 58491,	-- Disfigured Mosh'Ogg Hand (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				crs = {
 					1142,	-- Mosh'Ogg Brute
 					1144,	-- Mosh'Ogg Witch Doctor
 				},
+				qi = 58492,	-- Disfigured Mosh'Ogg Hand (PQI!)
 			}),
 			q(26300, {	-- Nezzliok Will Know
 				sourceQuest = 26299,	-- Headhunting
@@ -1571,9 +1600,11 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 					q(593, {	-- Filling the Soul Gem
 						qg = 2530,	-- Yenniku <Darkspear Hostage>
 						coord = { 39.0, 58.2, STRANGLETHORN_VALE },
-						cost = { { "i", 3912, 1 } },	-- Soul Gem
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Soul Gem
+								cost = {{ "i", 3912, 1 }},	-- Soul Gem
+							}),
 							objective(1, {	-- 0/1 Filled Soul Gem
 								questID = 592,	-- Saving Yenniku
 								provider = { "i", 3913 },	-- Filled Soul Gem
@@ -1623,10 +1654,8 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(26332, {	-- Skullsplitter Mojo
 				sourceQuest = 26330,	-- Who's a Big Troll?
-				providers = {
-					{ "o", 2076 },	-- Bubbling Cauldron
-					{ "i", 58165 },	-- Lashtail Raptor Egg Fragment
-				},
+				provider = { "o", 2076 },	-- Bubbling Cauldron
+				qi = 58165,	-- Lashtail Raptor Egg Fragment (PQI!)
 				coord = { 38.5, 48.7, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -1646,14 +1675,16 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				qg = 7802,	-- Galvan the Ancient
 				coord = { 50.6, 20.4, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 3575, 40 },	-- Iron Bar
-					{ "i", 3860, 40 },	-- Mithril Bar
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/40 Iron Bar
+						cost = {{ "i", 3575, 40 }},	-- 40x Iron Bar
+					}),
+					objective(2, {	-- 0/40 Mithril Bar
+						cost = {{ "i", 3860, 40 }},	-- 40x Mithril Bar
+					}),
 					i(7983),	-- Plans: Ornate Mithril Pants (RECIPE!)
 				},
 			}),
@@ -1900,14 +1931,16 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				qg = 7802,	-- Galvan the Ancient
 				coord = { 50.6, 20.4, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 3860, 40 },	-- Iron Bar
-					{ "i", 3864, 4 },	-- Citrine
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/40 Iron Bar
+						cost = {{ "i", 3860, 40 }},	-- 40x Iron Bar
+					}),
+					objective(2, {	-- 0/4 Citrine
+						cost = {{ "i", 3864, 4 }},	-- 4x Citrine
+					}),
 					i(7985),	-- Plans: Ornate Mithril Shoulder (RECIPE!)
 				},
 			}),
@@ -2062,14 +2095,16 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				qg = 7802,	-- Galvan the Ancient
 				coord = { 50.6, 20.4, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 3860, 40 },	-- Iron Bar
-					{ "i", 6037, 5 },	-- Truesilver Bar
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/40 Iron Bar
+						cost = {{ "i", 3860, 40 }},	-- 40x Iron Bar
+					}),
+					objective(2, {	-- 0/5 Truesilver Bar
+						cost = {{ "i", 6037, 5 }},	-- 5x Truesilver Bar
+					}),
 					i(7984),	-- Plans: Ornate Mithril Gloves (RECIPE!)
 				},
 			}),
@@ -2078,14 +2113,20 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				qg = 716,	-- Barnil Stonepot
 				coord = { 35.7, 10.5, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 2756, 1 },	-- Green Hills of Stranglethorn - Chapter I
-					{ "i", 2757, 1 },	-- Green Hills of Stranglethorn - Chapter II
-					{ "i", 2758, 1 },	-- Green Hills of Stranglethorn - Chapter III
-					{ "i", 2759, 1 },	-- Green Hills of Stranglethorn - Chapter IV
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Green Hills of Stranglethorn - Chapter I
+						cost = {{ "i", 2756, 1 }},	-- Green Hills of Stranglethorn - Chapter I
+					}),
+					objective(2, {	-- 0/1 Green Hills of Stranglethorn - Chapter II
+						cost = {{ "i", 2757, 1 }},	-- Green Hills of Stranglethorn - Chapter II
+					}),
+					objective(3, {	-- 0/1 Green Hills of Stranglethorn - Chapter III
+						cost = {{ "i", 2758, 1 }},	-- Green Hills of Stranglethorn - Chapter III
+					}),
+					objective(4, {	-- 0/1 Green Hills of Stranglethorn - Chapter IV
+						cost = {{ "i", 2759, 1 }},	-- Green Hills of Stranglethorn - Chapter IV
+					}),
 					i(4116, {	-- Olmann Sewar
 						timeline = { REMOVED_1_2_0 },
 					}),
@@ -2304,10 +2345,8 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(328, {	-- The Hidden Key
 				sourceQuest = 200,	-- Bookie Herod
-				providers = {
-					{ "o", 287 },	-- Bookie Herod's Records
-					{ "i", 2719 },	-- Small Brass Key
-				},
+				provider = { "o", 287 },	-- Bookie Herod's Records
+				qi = 2719,	-- Small Brass Key (PQI!)
 				coord = { 43.7, 9.4, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2470,10 +2509,8 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(329, {	-- The Spy Revealed!
 				sourceQuest = 328,	-- The Hidden Key
-				providers = {
-					{ "o", 288 },	-- Bookie Herod's Strongbox
-					{ "i", 2720 },	-- Muddy Note
-				},
+				provider = { "o", 288 },	-- Bookie Herod's Strongbox
+				qi = 2720,	-- Muddy Note (PQI!)
 				coord = { 32.2, 27.8, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2727,10 +2764,8 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(26330, {	-- Who's a Big Troll
 				sourceQuest = 26325,	-- A Nose for This Sort of Thing
-				providers = {
-					{ "o", 2076 },	-- Bubbling Cauldron
-					{ "i", 58165 },	-- Lashtail Raptor Egg Fragment
-				},
+				provider = { "o", 2076 },	-- Bubbling Cauldron
+				qi = 58165,	-- Lashtail Raptor Egg Fragment (PQI!)
 				coord = { 38.5, 48.7, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,

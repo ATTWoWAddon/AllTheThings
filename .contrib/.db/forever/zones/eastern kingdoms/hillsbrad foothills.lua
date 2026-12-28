@@ -108,14 +108,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 			q(565, {	-- Bartolo's Yeti Fur Cloak
 				qg = 2438,	-- Bartolo Ginsetti
 				coord = { 49.4, 55.5, MAP.HILLSBRAD_FOOTHILLS },
-				cost = {
-					{ "i", 2997, 1 },	-- Bolt of Woolen Cloth
-					{ "i", 2321, 1 },	-- Fine Thread
-					{ "i", 3719, 1 },	-- Hillman's Cloak
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 29,
 				groups = {
+					objective(1, {	-- 0/1 Bolt of Woolen Cloth
+						cost = {{ "i", 2997, 1 }},	-- Bolt of Woolen Cloth
+					}),
+					objective(2, {	-- 0/1 Fine Thread
+						cost = {{ "i", 2321, 1 }},	-- Fine Thread
+					}),
+					objective(3, {	-- 0/1 Hillman's Cloak
+						cost = {{ "i", 3719, 1 }},	-- Hillman's Cloak
+					}),
 					objective(4, {	-- 0/10 Yeti Fur
 						provider = { "i", 3720 },	-- Yeti Fur
 						crs = {
@@ -457,10 +461,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 				qg = 2055,	-- Master Apothecary Faranell
 				qi = 3508,	-- Mudsnout Mixture
 				coord = { 48.89, 69.21, MAP.UNDERCITY },
-				cost = { { "i", 3388, 1 } },	-- Lesser Troll's Blood Elixir
 				races = HORDE_ONLY,
 				lvl = 24,
 				groups = {
+					objective(1, {	-- 0/1 Lesser Troll's Blood Elixir
+						cost = {{ "i", 3388, 1 }},	-- Lesser Troll's Blood Elixir
+					}),
 					objective(2, {	-- 0/5 Daggerspine Scale
 						provider = { "i", 3509 },	-- Daggerspine Scale
 						crs = {
@@ -506,11 +512,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 			}),
 			q(524, {	-- Elixir of Agony (5/5)
 				sourceQuest = 517,	-- Elixir of Agony (4/5)
-				providers = {
-					{ "n", 2216 },	-- Apothecary Lydon
-					{ "i", 3520 },	-- Tainted Keg
-					{ "o", 1728 },	-- Dusty Rug
-				},
+				qg = 2216,	-- Apothecary Lydon
+				provider = { "o", 1728 },	-- Dusty Rug
+				qi = 3520,	-- Tainted Keg (PQI!)
 				coord = { 61.45, 19.05, MAP.HILLSBRAD_FOOTHILLS },
 				races = HORDE_ONLY,
 				lvl = 24,
@@ -812,10 +816,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 			}),
 			q(1067, {	-- Return to Thunder Bluff
 				sourceQuest = 1066,	-- Blood of Innocents
-				qgs = {
-					2216,	-- Apothecary Lydon
-					5588,	-- Lydon's Toxin
-				},
+				qg = 2216,	-- Apothecary Lydon
+				qi = 5588,	-- Lydon's Toxin
 				coord = { 61.4, 19.2, MAP.HILLSBRAD_FOOTHILLS },
 				maps = { MAP.THUNDER_BLUFF },
 				races = HORDE_ONLY,
@@ -840,13 +842,15 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 					coord = { 62.30, 19.05, MAP.HILLSBRAD_FOOTHILLS },
 				}),
 				requireSkill = COOKING,
-				cost = {
-					{ "i", 3712, 10 },	-- Turtle Meat
-					{ "i", 3713, 1 },	-- Soothing Spices
-				},
 				lvl = 28,
 				sym = {{ "select", "itemID", 3729 }},	-- Soothing Turtle Bisque
 				groups = {
+					objective(1, {	-- 0/10 Turtle Meat
+						cost = {{ "i", 3712, 10 }},	-- Turtle Meat
+					}),
+					objective(2, {	-- 0/1 Soothing Spices
+						cost = {{ "i", 3713, 1 }},	-- Soothing Spices
+					}),
 					i(3737),	-- Recipe: Soothing Turtle Bisque (RECIPE!)
 				},
 			},
@@ -1149,6 +1153,23 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 					}),
 				},
 			}),
+			n(2265, {	-- Hillsbrad Apprentice Blacksmith
+				coords = {
+					{ 31.6, 46.9, MAP.HILLSBRAD_FOOTHILLS },
+					{ 32.4, 44.3, MAP.HILLSBRAD_FOOTHILLS },
+				},
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2492,	-- Cudgel
+					2488,	-- Gladius
+					2491,	-- Large Axe
+					2494,	-- Stiletto
+					2490,	-- Tomahawk
+					2489,	-- Two-handed Sword
+					2495,	-- Walking Stick
+					2493,	-- Wooden Mallet
+				}},
+			}),
 			n(2264, {	-- Hillsbrad Tailor
 				coords = {
 					{ 35.4, 43.6, MAP.HILLSBRAD_FOOTHILLS },
@@ -1177,6 +1198,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 				groups = {
 					i(3703),	-- Southshore Stout
 				},
+			}),
+			n(2401, {	-- Kayren Soothallow <General Goods>
+				coord = { 62.4, 19.8, MAP.HILLSBRAD_FOOTHILLS },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
 			}),
 			n(3536, {	-- Kris Legace <Freewheeling Tradeswoman>
 				coord = { 80.0, 39.0, MAP.HILLSBRAD_FOOTHILLS },
@@ -1307,6 +1340,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 				coord = { 60.4, 26.0, MAP.HILLSBRAD_FOOTHILLS },
 				races = HORDE_ONLY,
 				sym = {{ "select", "itemID",
+					926,	-- Battle Axe
+					922,	-- Dacian Falx
+					927,	-- Double Axe
+					925,	-- Flail
+					2209,	-- Kris
+					928,	-- Long Staff
+					923,	-- Longsword
+					924,	-- Maul
 					12249,	-- Merciless Axe
 				}},
 				groups = {
@@ -1360,6 +1401,18 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 						isLimited = true,
 					}),
 				},
+			}),
+			n(3541, {	-- Sarah Raycroft <General Goods>
+				coord = { 49.0, 55.2, MAP.HILLSBRAD_FOOTHILLS },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
 			}),
 			n(3537, {	-- Zixil <Merchant Supreme>
 				coords = {

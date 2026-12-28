@@ -74,7 +74,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 						altQuests = { 1516 },	-- Call of Earth (1/3 Durotar)
 						qg = 5888,	-- Seer Ravenfeather
 						coord = { 44.8, 76.2, MAP.MULGORE },
-						races = HORDE_ONLY,
+						races = { ORC, TAUREN },
 						classes = { SHAMAN },
 						lvl = 4,
 						groups = {
@@ -90,7 +90,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 						qg = 5888,	-- Seer Ravenfeather
 						qi = 6635,	-- Earth Sapta
 						coord = { 44.8, 76.2, MAP.MULGORE },
-						races = HORDE_ONLY,
+						races = { ORC, TAUREN },
 						classes = { SHAMAN },
 						lvl = 4,
 					}),
@@ -100,7 +100,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 						qg = 5891,	-- Minor Manifestation of Earth
 						qi = 6656,	-- Rough Quartz
 						coord = { 53.8, 80.4, MAP.MULGORE },
-						races = HORDE_ONLY,
+						races = { ORC, TAUREN },
 						classes = { SHAMAN },
 						lvl = 4,
 						groups = {
@@ -115,7 +115,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 						altQuests = { 1463 },	-- Earth Sapta (Durotar)
 						qg = 5888,	-- Seer Ravenfeather
 						coord = { 44.8, 76.2, MAP.MULGORE },
-						races = HORDE_ONLY,
+						races = { ORC, TAUREN },
 						classes = { SHAMAN },
 						repeatable = true,
 						lvl = 4,
@@ -437,33 +437,49 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				qg = 276171,	-- Oura Stormspinner
 				coord = { 34.2, 22.4, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 4338, 60 }},	-- Mageweave Cloth
 				races = HORDE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(99199, {	-- A Donation of Runecloth
 				qg = 276171,	-- Oura Stormspinner
 				coord = { 34.2, 22.4, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 14047, 60 }},	-- Runecloth
 				races = HORDE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(99197, {	-- A Donation of Silk
 				qg = 276171,	-- Oura Stormspinner
 				coord = { 34.2, 22.4, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 4306, 60 }},	-- Silk Cloth
 				races = HORDE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(99196, {	-- A Donation of Wool
 				qg = 276171,	-- Oura Stormspinner
 				coord = { 34.2, 22.4, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 2592, 60 }},	-- Wool Cloth
 				races = HORDE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(833, {	-- A Sacred Burial
 				qg = 3233,	-- Lorekeeper Raintotem
@@ -489,10 +505,14 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				coord = { 34.2, 22.4, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				maxReputation = { FACTION_WINDSHAPERS, EXALTED },
-				cost = {{ "i", 14047, 20 }},	-- Runecloth
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(97927, {	-- Camping 101: Alchemy [Mulgore]
 				sourceQuest = 96605,	-- The Great Outdoors [Mulgore]
@@ -853,8 +873,8 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 						providers = {
 							{ "i", 4703 },	-- Broken Tools
 							{ "o", 1685 },	-- Forge
+							{ "i", 4702 },	-- Prospector's Pick
 						},
-						cost = { { "i", 4702, 5 } },	-- Prospector's Pick
 						coord = { 34.0, 46.0, MAP.MULGORE },
 						crs = {
 							2990,	-- Bael'dun Appraiser
@@ -1186,7 +1206,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 			q(76156, {	-- Stalk With The Earthmother 1/3
 				qg = 205729,	-- Boarton Shadetotem <Rogue Trainer?>
 				coord = { 39.6, 65.6, MAP.THUNDER_BLUFF },
-				races = { ORC, TAUREN, TROLL },
+				races = { TAUREN },
 				classes = { WARRIOR, SHAMAN, DRUID },
 				lvl = 4,
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1203,7 +1223,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				qi = 206176,	-- Mortar and Pestle
 				coord = { 39.6, 65.6, MAP.THUNDER_BLUFF },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = { ORC, TAUREN, TROLL },
+				races = { TAUREN },
 				classes = { WARRIOR, SHAMAN, DRUID },
 				lvl = 4,
 				groups = {
@@ -1225,7 +1245,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				qg = 205729,	-- Boarton Shadetotem <Rogue Trainer?>
 				qi = 206344,	-- Knife Set (QI!)
 				coord = { 39.6, 65.6, MAP.THUNDER_BLUFF },
-				races = { ORC, TAUREN, TROLL },
+				races = { TAUREN },
 				classes = { WARRIOR, SHAMAN, DRUID },
 				lvl = 4,
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1847,6 +1867,66 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 					i(6325),	-- Recipe: Brilliant Smallfish (RECIPE!)
 					i(6328),	-- Recipe: Longjaw Mud Snapper (RECIPE!)
 				},
+			}),
+			n(3072, {	-- Kawnie Softbreeze <General Goods>
+				coord = { 44.8, 77.0, MAP.MULGORE },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+				}},
+			}),
+			n(3078, {	-- Kennah Hawkseye <Gunsmith>
+				coord = { 45.4, 58.4, MAP.MULGORE },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2509,	-- Ornate Blunderbuss
+					2510,	-- Solid Blunderbuss
+				}},
+			}),
+			n(3077, {	-- Mahnott Roughwound <Weaponsmith>
+				coords = {
+					{ 45.2, 62.0, MAP.MULGORE },
+					{ 45.6, 58.4, MAP.MULGORE },
+				},
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2492,	-- Cudgel
+					2488,	-- Gladius
+					2491,	-- Large Axe
+					2494,	-- Stiletto
+					2490,	-- Tomahawk
+					2489,	-- Two-handed Sword
+					2495,	-- Walking Stick
+					2493,	-- Wooden Mallet
+				}},
+			}),
+			n(3073, {	-- Marjak Keenblade <Weaponsmith>
+				coord = { 43.8, 77.8, MAP.MULGORE },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					1194,	-- Bastard Sword
+					2479,	-- Broad Axe
+					2130,	-- Club
+					2139,	-- Dirk
+					2134,	-- Hand Axe
+					2480,	-- Large Club
+					2132,	-- Short Staff
+					2131,	-- Shortsword
+				}},
+			}),
+			n(3076, {	-- Moorat Longstride <General Goods>
+				coords = {
+					{ 45.2, 61.4, MAP.MULGORE },
+					{ 45.8, 57.6, MAP.MULGORE },
+				},
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
 			}),
 			n(264078, {	-- Sutara Plainstalker <Quartermaster>
 				coord = { 34.6, 22.8, MAP.MULGORE },

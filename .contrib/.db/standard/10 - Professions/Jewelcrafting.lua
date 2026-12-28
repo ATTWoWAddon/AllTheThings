@@ -68,7 +68,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 	expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ONE, {
 		n(QUESTS, {
 			q(28778, {	-- Broken Boar Figurine
-				provider = { "i", 65895 },	-- Figurine - King of Boars
+				qs = 65895,	-- Figurine - King of Boars (QS!)
 				-- #if BEFORE 10.2.
 				classes = { DEATHKNIGHT, PALADIN, WARRIOR },
 				-- #endif
@@ -77,7 +77,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 				},
 			}),
 			q(28776, {	-- Broken Earthen Figurine
-				provider = { "i", 65897 },	-- Figurine - Earthen Guardian
+				qs = 65897,	-- Figurine - Earthen Guardian (QS!)
 				-- #if BEFORE 10.2.
 				classes = { DEATHKNIGHT, PALADIN, WARRIOR, DRUID, DEMONHUNTER, MONK },
 				-- #endif
@@ -86,7 +86,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 				},
 			}),
 			q(28777, {	-- Broken Owl Figurine
-				provider = { "i", 65894 },	-- Figurine - Dream Owl
+				qs = 65894,	-- Figurine - Dream Owl (QS!)
 				-- #if BEFORE 10.2.
 				classes = { PALADIN, SHAMAN, DRUID, MONK, PRIEST },
 				-- #endif
@@ -95,7 +95,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 				},
 			}),
 			q(25047, {	-- Broken Panther Figurine
-				provider = { "i", 52197 },	-- Figurine - Demon Panther
+				qs = 52197,	-- Figurine - Demon Panther (QS!)
 				-- #if BEFORE 10.2.
 				classes = { HUNTER, SHAMAN, MONK, DEMONHUNTER, DRUID, ROGUE },
 				-- #endif
@@ -104,7 +104,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 				},
 			}),
 			q(28775, {	-- Broken Serpent Figurine
-				provider = { "i", 65896 },	-- Figurine - Jeweled Serpent
+				qs = 65896,	-- Figurine - Jeweled Serpent (QS!)
 				-- #if BEFORE 10.2.
 				classes = { SHAMAN, DRUID, MONK, PALADIN, PRIEST, MAGE, WARLOCK },
 				-- #endif
@@ -131,8 +131,10 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 			sourceQuests = { 40523 },	-- Facet-nating Friends
 			provider = { "n", 93526 },	-- Tiffany Cartier
 			coord = { 40.2, 34.6, LEGION_DALARAN },
-			cost = {{"i", 129100, 5}},	-- 5x Gem Chip
 			groups = {
+				objective(1, {	-- 0/5 Gem Chip
+					cost = {{ "i", 129100, 5 }},	-- 5x Gem Chip
+				}),
 				r(195850),	-- Versatile Skystone
 			},
 		}),
@@ -779,8 +781,12 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 					{ 25.4, 54.2, THE_WAKING_SHORES },
 					{ 65.3, 25.3, OHNAHRAN_PLAINS },
 				},
-				cost = {{ "i", 193037, 1 }},	-- Sundered Onyx Loupe
 				_drop = { "g" },
+				groups = {
+					objective(1, {	-- 0/1 Sundered Onyx Loupe
+						cost = {{ "i", 193037, 1 }},	-- Sundered Onyx Loupe
+					}),
+				},
 			}),
 			q(70255, {	-- Hidden Profession Master Jewelcrafting
 				name = "Hidden Profession Master: Jewelcrafting",
@@ -791,9 +797,11 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 				sourceQuests = { 69979 },	-- A Worthy Hunt
 				provider = { "n", 193110 },	-- Khadin
 				coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
-				cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
 				isRepeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dragon Shard of Knowledge
+						cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
+					}),
 					i(190456),	-- Artisan's Mettle
 				},
 			}),

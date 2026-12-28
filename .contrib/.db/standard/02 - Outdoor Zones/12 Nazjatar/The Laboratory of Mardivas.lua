@@ -13,6 +13,24 @@ maproot(NAZJATAR, {
 			coord = { 60.7, 32.4, NAZJATAR },
 			isWeekly = true,
 			groups = {
+				objective(1, {	-- 0/1 Elemental Essence Amalgamator activated
+					provider = { "n", 155101 },	-- Elemental Essence Amalgamator
+				}),
+				objective(2, {	-- 0/1 Elemental Creation Killed
+					providers = {
+						{ "n", 150846 },	-- Watery Amalgamation
+						{ "n", 150862 },	-- Dusty Amalgamation
+						{ "n", 150926 },	-- Burning Amalgamation
+						{ "n", 150848 },	-- Zomera
+						{ "n", 150863 },	-- Spawn of Salgos
+						{ "n", 151154 },	-- Salgos the Eternal
+						{ "n", 155139 },	-- Arcane Amalgamation
+						{ "n", 150856 },	-- Osgen <Shifter of Tides>
+						{ "n", 150864 },	-- Herald of Salgos
+						{ "n", 150928 },	-- Moghiea
+						{ "n", 151155 },	-- Ungormath <The Malevolent>
+					},
+				}),
 				currency(1721),	-- Prismatic Manapearl x5
 				n(155139, {	-- Arcane Amalgamation
 					description = "Activate no crystals.",

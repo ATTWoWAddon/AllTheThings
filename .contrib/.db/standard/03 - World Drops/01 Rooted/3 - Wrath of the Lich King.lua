@@ -1313,7 +1313,9 @@ root(ROOTS.WorldDrops, applyclassicphase(WRATH_PHASE_ONE, expansion(EXPANSION.WR
 				description = "Most of the given maps, coordinates and sources applies for how to obtain this element's crystallised form.",
 			}, {
 				i(37700),	-- Crystallized Air
-				i(35623),	-- Eternal Air
+				i(35623, {	-- Eternal Air
+					cost = { { "i", 37700, 10 } },	-- 10x Crystallized Air
+				}),
 			}),
 			sharedData({	-- Earth
 				coords = {
@@ -1340,7 +1342,9 @@ root(ROOTS.WorldDrops, applyclassicphase(WRATH_PHASE_ONE, expansion(EXPANSION.WR
 				},
 			}, {
 				i(37701),	-- Crystallized Earth
-				i(35624),	-- Eternal Earth
+				i(35624, {	-- Eternal Earth
+					cost = { { "i", 37701, 10 } },	-- 10x Crystallized Earth
+				}),
 			}),
 			sharedData({	-- Fire
 				coords = {
@@ -1361,7 +1365,9 @@ root(ROOTS.WorldDrops, applyclassicphase(WRATH_PHASE_ONE, expansion(EXPANSION.WR
 				description = "Most of the given maps, coordinates and sources applies for how to obtain this element's crystallised form.",
 			}, {
 				i(37702),	-- Crystallized Fire
-				i(36860),	-- Eternal Fire
+				i(36860, {	-- Eternal Fire
+					cost = { { "i", 37702, 10 } },	-- 10x Crystallized Fire
+				}),
 			}),
 			sharedData({	-- Life
 				coords = {
@@ -1390,7 +1396,9 @@ root(ROOTS.WorldDrops, applyclassicphase(WRATH_PHASE_ONE, expansion(EXPANSION.WR
 				},
 			}, {
 				i(37704),	-- Crystallized Life
-				i(35625),	-- Eternal Life
+				i(35625, {	-- Eternal Life
+					cost = { { "i", 37704, 10 } },	-- 10x Crystallized Life
+				}),
 			}),
 			sharedData({	-- Shadow
 				coords = {
@@ -1409,7 +1417,9 @@ root(ROOTS.WorldDrops, applyclassicphase(WRATH_PHASE_ONE, expansion(EXPANSION.WR
 				description = "Most of the given maps, coordinates and sources applies for how to obtain this element's crystallised form.",
 			}, {
 				i(37703),	-- Crystallized Shadow
-				i(35627),	-- Eternal Shadow
+				i(35627, {	-- Eternal Shadow
+					cost = { { "i", 37703, 10 } },	-- 10x Crystallized Shadow
+				}),
 			}),
 			sharedData({	-- Water
 				coords = {
@@ -1450,7 +1460,9 @@ root(ROOTS.WorldDrops, applyclassicphase(WRATH_PHASE_ONE, expansion(EXPANSION.WR
 				},
 			}, {
 				i(37705),	-- Crystallized Water
-				i(35622),	-- Eternal Water
+				i(35622, {	-- Eternal Water
+					cost = { { "i", 37705, 10 } },	-- 10x Crystallized Water
+				}),
 			}),
 			{
 			-- _________________________________

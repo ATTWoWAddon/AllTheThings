@@ -246,17 +246,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								{ 12.8, 59.1, TIRISFAL_GLADES },
 								-- #endif
 							},
+							groups = {
+								objective(1, {	-- 0/1 Brother Larry slain
+									provider = { "n", 105769 },	-- Brother Larry
+									coord = { 78.4, 41.0, TIRISFAL_GLADES },
+								}),
+							},
 						}),
 						q(41966, {	-- House Call
 							sourceQuests = { 41957 },	-- The Vindicator's Plea
 							provider = { "n", 105602 },	-- Vindicator Boros
 							coord = { 37.7, 36.7, LEGION_DALARAN },
-							groups = { i(173379) },	-- Purify Stone (QI!)
+							qi = 173379,	-- Purify Stone (PQI!)
+							groups = {
+								objective(1, {	-- 0/1 Defender Barrem cured
+									provider = { "n", 105586 },	-- Defender Barrem
+									coord = { 36.4, 37.0, LEGION_DALARAN },
+								}),
+							},
 						}),
 						q(41967, {	-- Out of the Darkness
 							sourceQuests = { 41966 },	-- House Call
 							provider = { "n", 105603 },	-- Defender Barrem
 							coord = { 37.5, 35.5, LEGION_DALARAN },
+							groups = {
+								objective(2, {	-- 0/1 Alora resurrected
+									provider = { "n", 105649 },	-- Alora
+									coord = { 34.0, 33.8, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(41993, {	-- Salvation From On High
 							sourceQuests = { 41967 },	-- Out of the Darkness
@@ -265,6 +283,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 								{ 34.0, 33.9, BROKEN_SHORE },
 								{ 50.4, 64.8, BROKEN_ISLES },
 							},
+							groups = {
+								objective(1, {	-- 0/1 Assist Jace Darkweaver
+									provider = { "n", 105890 },	-- Jace Darkweaver <Illidari>
+									coord = { 33.6, 33.4, BROKEN_SHORE },
+								}),
+								objective(2, {	-- 0/1 Subjugator Valith slain
+									provider = { "n", 105887 },	-- Subjugator Valith
+									coord = { 33.6, 33.4, BROKEN_SHORE },
+								}),
+							},
 						}),
 						q(42074, {	-- Return of the Light
 							sourceQuests = { 41993 },	-- Salvation From On High
@@ -272,6 +300,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							coord = { 33.5, 33.1, BROKEN_SHORE },
 							maps = { 714 },	-- Niskara
 							groups = {
+								objective(3, {	-- 0/1 Niskara Portal Key slain
+									provider = { "n", 106076 },	-- Niskara Portal Key
+								}),
 								o(249705, {	-- T'uure
 									coord = { 65.5, 59.4, 714 },	-- Niskara
 									groups = {
@@ -303,11 +334,28 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 41625 },	-- The Light's Wrath
 							provider = { "n", 105081 },	-- Archmage Kalec
 							coord = { 28.7, 49.9, LEGION_DALARAN },
+							qi = 136410,	-- Kalec's Image Crystal (PQI!)
+							groups = {
+								objective(3, {	-- 0/3 Clues Found
+									providers = {
+										{ "n", 104551 },	-- Void Siphon
+										{ "n", 104570 },	-- Void-Tainted Blade
+										{ "o", 248375 },	-- Strange Portal
+									},
+									coord = { 56.4, 65.7, DRAGONBLIGHT },
+								}),
+							},
 						}),
 						q(41627, {	-- A Forgotten Enemy
 							sourceQuests = { 41626 },	-- A New Threat
 							provider = { "o", 248398 },	-- Ethereal Communication Device
 							coord = { 56.7, 69.1, DRAGONBLIGHT },
+							groups = {
+								objective(1, {	-- 0/1 Activate the communication device
+									provider = { "o", 248476 },	-- Communication Device Switch
+									coord = { 56.7, 69.1, DRAGONBLIGHT },
+								}),
+							},
 						}),
 						q(41628, {	-- Eyes of the Dragon
 							sourceQuests = { 41626 },	-- A Forgotten Enemy
@@ -327,6 +375,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							provider = { "n", 105917 },	-- Image of Kalec
 							maps = { 736 },	-- The Nexus Vault
 							groups = {
+								objective(1, {	-- 0/1 Nexus-Prince Bilaal slain
+									provider = { "n", 104502 },	-- Nexus-Prince Bilaal <The Ethereum>
+								}),
 								o(248572, {	-- Light's Wrath
 									i(128868, {	-- Light's Wrath
 										ItemAppearanceModifierID = 9,
@@ -339,6 +390,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 41630 },	-- The Nexus Vault
 							provider = { "n", 105081 },	-- Archmage Kalec
 							coord = { 28.6, 49.9, LEGION_DALARAN },
+							groups = {
+								objective(1, {	-- 0/1 Kalec's Image Crystal
+									provider = { "i", 136410 },	-- Kalec's Image Crystal
+								}),
+							},
 						}),
 					}),
 					-- intro
@@ -415,6 +471,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 43273 },	-- Spread the Word
 						provider = { "n", 110564 },	-- Alonsus Faol
 						coord = { 51.1, 48.5, NETHERLIGHT_TEMPLE },
+						groups = {
+							objective(1, {	-- 0/1 Train Acolytes
+								provider = { "n", 106404 },	-- Group of Acolytes
+								coord = { 41.8, 27.6, NETHERLIGHT_TEMPLE },
+							}),
+						},
 					}),
 					q(43276, {	-- Troops in the Field
 						sourceQuests = { 43275 },	-- Recruiting the Troops
@@ -434,6 +496,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							111191,	-- Mariella the Heretic
 						},
 						coord = { 71.4, 71.8, DRAGONBLIGHT },
+						groups = {
+							objective(1, {	-- 0/6 Onslaught Apostates rescued
+								provider = { "n", 111160 },	-- Onslaught Apostate
+								coord = { 71.0, 73.0, DRAGONBLIGHT },
+							}),
+						},
 					}),
 					q(43387, {	-- Scarlet Redemption
 						sourceQuests = { 43386 },	-- Onslaught Envoy
@@ -442,6 +510,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							111191,	-- Mariella the Heretic
 						},
 						coord = { 71.4, 71.8, DRAGONBLIGHT },
+						groups = {
+							objective(1, {	-- 0/20 Scarlet Onslaught members slain
+								providers = {
+									{ "n", 111024 },	-- Onslaught Raven Priest
+									{ "n", 111026 },	-- Onslaught Executioner
+									{ "n", 111029 },	-- Onslaught Knight
+									{ "n", 111025 },	-- Onslaught Footman
+									{ "n", 111028 },	-- Onslaught Workman
+									{ "n", 111185 },	-- Onslaught Zealot
+									{ "n", 111159 },	-- Inquisitor Ward
+								},
+							}),
+						},
 					}),
 					q(43389, {	-- Unexpected Guests
 						sourceQuests = {
@@ -470,12 +551,24 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 43390 },	-- Forgotten Shadows
 						provider = { "n", 111041 },	-- Micah Belford
 						coord = { 24.2, 37.8, DUSKWOOD },
-						groups = { i(139772) },	-- Natalie's Journal (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Natalie's Journal
+								provider = { "i", 139772 },	-- Natalie's Journal
+								coord = { 58.2, 29.8, DUSKWOOD },
+								cr = 111284,	-- Twilight Lord Urgrok
+							}),
+						},
 					}),
 					q(43392, {	-- Into the Void
 						sourceQuest = 43391,	-- Secrets of the Void
 						provider = { "n", 111041 },	-- Micah Belford
 						coord = { 24.4, 37.8, DUSKWOOD },
+						groups = {
+							objective(3, {	-- 0/1 Free Natalie Seline's spirit
+								provider = { "n", 111308 },	-- Natalie Seline <Cult of Forgotten Shadows>
+								coord = { 16.2, 31.0, DUSKWOOD },
+							}),
+						},
 					}),
 					q(43382, {	-- Champion: Natalie Seline
 						sourceQuest = 43392,	-- Into the Void
@@ -493,16 +586,46 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 111044 },	-- Lord Maxwell Tyrosus
 						coord = { 49.8, 59.5, NETHERLIGHT_TEMPLE },
 						maps = { 748 },	-- Niskara
+						groups = {
+							objective(2, {	-- 0/1 Aponi Brightmane freed
+								provider = { "n", 110749 },	-- Aponi Brightmane <Sunwalker Chieftain>
+							}),
+						},
 					}),
 					q(43396, {	-- The Mind of the Enemy
 						sourceQuests = { 43394 },	-- Crossing Legion Lines
 						provider = { "n", 110969 },	-- Aponi Brightmane
 						coord = { 48.9, 63.6, 748 },	-- Niskara
+						groups = {
+							objective(3, {	-- 0/1 Image of Velen discovered
+								provider = { "n", 111015 },	-- Projected Image
+							}),
+							objective(4, {	-- 0/1 Brood Queen Aramis slain
+								provider = { "n", 110972 },	-- Brood Queen Aramis
+							}),
+						},
 					}),
 					q(43395, {	-- Allies of the Light
 						sourceQuests = { 43394 },	-- Crossing Legion Lines
 						provider = { "n", 110969 },	-- Aponi Brightmane
 						coord = { 48.9, 63.6, 748 },	-- Niskara
+						groups = {
+							objective(1, {	-- 0/15 Allies rescued
+								providers = {
+									{ "n", 110939 },	-- Diseased Silver Hand Knight
+									{ "n", 110977 },	-- Injured Conclave Priest
+									{ "n", 110978 },	-- Fallen Conclave Priest
+									{ "n", 110979 },	-- Trapped Silver Hand Knight
+								},
+							}),
+							objective(2, {	-- 0/1 Arator the Redeemer rescued
+								provider = { "n", 110980 },	-- Arator
+							}),
+							objective(3, {	-- 0/1 Delas Moonfang rescued
+								provider = { "n", 110866 },	-- Delas Moonfang <Priestess of the Moon>
+								coord = { 76.4, 50.2, EASTERN_PLAGUELANDS },
+							}),
+						},
 					}),
 					q(43397, {	-- United As One
 						sourceQuests = {
@@ -527,18 +650,35 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 110564 },	-- Alonsus Faol
 						coord = { 50.9, 46.8, NETHERLIGHT_TEMPLE },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/5 Starlight Rose
+								provider = { "i", 124105 },	-- Starlight Rose
+								coord = { 34.2, 48.8, SURAMAR },
+								cr = 98233,	-- Withered Hungerer
+							}),
+						},
 					}),
 					q(43925, {	-- Runescale Koi
 						sourceQuests = { 43832 },	-- Elixirs of Aid
 						provider = { "n", 110564 },	-- Alonsus Faol
 						coord = { 50.9, 46.8, NETHERLIGHT_TEMPLE },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/5 Runescale Koi
+								provider = { "i", 124111 },	-- Runescale Koi
+							}),
+						},
 					}),
 					q(43924, {	-- Leyblood
 						sourceQuests = { 43832 },	-- Elixirs of Aid
 						provider = { "n", 110564 },	-- Alonsus Faol
 						coord = { 50.9, 46.8, NETHERLIGHT_TEMPLE },
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/5 Leyblood
+								provider = { "i", 124120 },	-- Leyblood
+							}),
+						},
 					}),
 					q(43399, {	-- Fortifying the Temple
 						sourceQuests = { 43797 },	-- Aiding the Conclave
@@ -549,7 +689,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 43797 },	-- Aiding the Conclave
 						provider = { "n", 109776 },	-- Moira Thaurissan
 						coord = { 51.3, 47.8, NETHERLIGHT_TEMPLE },
-						groups = { i(140191) },	-- Lumenstone (QI!)
+						groups = {
+							objective(1, {	-- 0/50 Lumenstone
+								provider = { "i", 140191 },	-- Lumenstone
+							}),
+						},
 					}),
 					q(43401, {	-- A Light in the Darkness
 						sourceQuests = {
@@ -559,6 +703,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 110564 },	-- Alonsus Faol <Bishop of Secrets>
 						coord = { 51.0, 48.4, NETHERLIGHT_TEMPLE },
+						groups = {
+							objective(1, {	-- 0/1 Speak to Lord Maxwell Tyrosus
+								provider = { "n", 111044 },	-- Lord Maxwell Tyrosus
+								coord = { 72.4, 43.0, LEGION_DALARAN },
+							}),
+							objective(2, {	-- 0/1 Speak to Prophet Velen
+								provider = { "n", 110557 },	-- Prophet Velen
+								coord = { 50.0, 46.0, LEGION_DALARAN },
+							}),
+							objective(3, {	-- 0/1 Use the portal to Netherlight Temple
+								provider = { "n", 113620 },	-- Portal to Netherlight Temple
+								coord = { 39.2, 57.4, LEGION_DALARAN },
+							}),
+						},
 					}),
 					q(43398, {	-- Champion: Alonsus Faol
 						sourceQuests = { 43401 },	-- A Light in the Darkness
@@ -606,7 +764,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 118528 },	-- Aelthalyste
 						coord = { 30.0, 55.9, HIGHMOUNTAIN },
 						groups = {
-							o(267641, {	-- Fel Contagion
+							objective(1, {	-- 0/6 Contaminated Specimen
+								providers = {
+									{ "i", 143654 },	-- Contaminated Specimen
+									{ "o", 267641 },	-- Fel Contagion
+								},
 								coords = {
 									{ 25.2, 37.2, HIGHMOUNTAIN },
 									{ 26.0, 36.5, HIGHMOUNTAIN },
@@ -623,7 +785,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									{ 28.0, 35.6, HIGHMOUNTAIN },
 									{ 28.2, 30.7, HIGHMOUNTAIN },
 								},
-								groups = { i(143654) },	-- Contaminated Specimen (QI!)
 							}),
 						},
 					}),
@@ -631,13 +792,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 45343 },	-- A Curious Contagion
 						provider = { "n", 118528 },	-- Aelthalyste
 						coord = { 30.0, 55.9, HIGHMOUNTAIN },
-						groups = { i(143718) },	-- Corpse Collector (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Shambling Corpses collected
+								provider = { "i", 143718 },	-- Corpse Collector
+							}),
+						},
 					}),
 					q(45345, {	-- Mischievous Sprites
 						sourceQuests = { 45343 },	-- A Curious Contagion
 						provider = { "n", 118528 },	-- Aelthalyste
 						coord = { 30.0, 55.9, HIGHMOUNTAIN },
-						groups = { i(143678) },	-- Shimmering Dust (QI!)
+						groups = {
+							objective(1, {	-- 0/25 Shimmering Dust
+								provider = { "i", 143678 },	-- Shimmering Dust
+								coord = { 30.0, 50.6, HIGHMOUNTAIN },
+								cr = 116975,	-- Soothoof Hillstrider
+							}),
+						},
 					}),
 					q(45347, {	-- Crafting a Cure
 						sourceQuests = {
@@ -647,12 +818,30 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 118528 },	-- Aelthalyste
 						coord = { 30.0, 55.9, HIGHMOUNTAIN },
+						groups = {
+							objective(1, {	-- 0/1 Add Holy magic to the Untested Cure
+								provider = { "n", 117006 },	-- Untested Cure
+								coord = { 29.8, 55.8, HIGHMOUNTAIN },
+							}),
+							objective(3, {	-- 0/1 Add Shadow magic to the Untested Cure
+								provider = { "n", 117010 },	-- Untested Cure
+								coord = { 30.0, 55.8, HIGHMOUNTAIN },
+							}),
+							objective(5, {	-- 0/1 Roland Abernathy resurrected
+								provider = { "n", 117030 },	-- Roland Abernathy
+								coord = { 30.0, 55.8, HIGHMOUNTAIN },
+							}),
+						},
 					}),
 					q(45348, {	-- Safekeeping
 						sourceQuests = { 45347 },	-- Crafting a Cure
 						provider = { "n", 118528 },	-- Aelthalyste
 						coord = { 30.0, 55.9, HIGHMOUNTAIN },
-						groups = { i(143736) },	-- Contagion Counteragent (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Contagion Counteragent
+								provider = { "i", 143736 },	-- Contagion Counteragent
+							}),
+						},
 					}),
 					q(45349, {	-- To the Broken Shore
 						sourceQuests = { 45348 },	-- Safekeeping
@@ -663,12 +852,49 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 45349 },	-- To the Broken Shore
 						provider = { "n", 118528 },	-- Aelthalyste
 						coord = { 33.6, 49.7, BROKEN_SHORE },
-						groups = { i(143773) },	-- Contagion Counteragent (QI!)
+						groups = {
+							objective(1, {	-- 0/8 Legionfall Fighters cured
+								providers = {
+									{ "n", 117196 },	-- Legionfall Fighter
+									{ "n", 117205 },	-- Legionfall Fighter
+								},
+								coords = {
+									{ 28.2, 57.2, BROKEN_SHORE },
+									{ 31.8, 56.8, BROKEN_SHORE },
+								},
+							}),
+							i(143773),	-- Contagion Counteragent (QI!)
+						},
 					}),
 					q(45350, {	-- Countering the Contagion
 						sourceQuests = { 45349 },	-- To the Broken Shore
 						provider = { "n", 118528 },	-- Aelthalyste
 						coord = { 33.6, 49.7, BROKEN_SHORE },
+						groups = {
+							objective(1, {	-- 0/5 Fel Spreaders destroyed
+								provider = { "o", 267003 },	-- Fel Spreader
+								coord = { 32.2, 56.0, BROKEN_SHORE },
+							}),
+							objective(2, {	-- 0/1 Ozzuk the Corrupter slain
+								provider = { "n", 117170 },	-- Ozzuk the Corrupter
+								coord = { 29.2, 63.6, BROKEN_SHORE },
+							}),
+							objective(3, {	-- 0/1 Fel Creep 01 slain
+								provider = { "n", 117209 },	-- Fel Creep 01
+							}),
+							objective(4, {	-- 0/1 Fel Creep 02 slain
+								provider = { "n", 117215 },	-- Fel Creep 02
+							}),
+							objective(5, {	-- 0/1 Fel Creep 03 slain
+								provider = { "n", 117216 },	-- Fel Creep 03
+							}),
+							objective(6, {	-- 0/1 Fel Creep 04 slain
+								provider = { "n", 118863 },	-- Fel Creep 04
+							}),
+							objective(7, {	-- 0/1 Fel Creep 05 slain
+								provider = { "n", 118864 },	-- Fel Creep 05
+							}),
+						},
 					}),
 					q(46145, {	-- Sterile Surroundings
 						sourceQuests = {
@@ -692,6 +918,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 109776 },	-- Moira Thaurissan
 						coord = { 51.3, 47.8, NETHERLIGHT_TEMPLE },
 						timeline = { ADDED_7_2_0 },
+						groups = {
+							objective(1, {	-- 0/1 Talk to Archon Torias
+								provider = { "n", 110725 },	-- Archon Torias <Class Hall Upgrades>
+								coord = { 55.6, 40.8, NETHERLIGHT_TEMPLE },
+							}),
+						},
 					}),
 					q(45788, {	-- The Speaker Awaits
 						sourceQuests = { 46034 },	-- Champion: Aelthalyste
@@ -716,7 +948,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						provider = { "n", 110686 },	-- Zabra Hexx
 						coord = { 58.5, 37.2, AZSUNA },
 						groups = {
-							o(252167, {	-- Supply Crate
+							objective(1, {	-- 0/12 Felbat Toxin Salve
+								providers = {
+									{ "i", 139458 },	-- Felbat Toxin Salve
+									{ "o", 252167 },	-- Supply Crate
+								},
 								coords = {
 									{ 49.3, 37.1, AZSUNA },
 									{ 49.9, 35.2, AZSUNA },
@@ -727,7 +963,6 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 									{ 51.9, 33.4, AZSUNA },
 									{ 52.5, 34.2, AZSUNA },
 								},
-								groups = { i(139458) },	-- Felbat Toxin Salve (QI!)
 							}),
 						},
 					}),
@@ -735,7 +970,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 43377 },	-- Halls of Valor: The Light Within
 						provider = { "n", 110864 },	-- Spark of Light
 						coord = { 75.7, 40.7, NETHERLIGHT_TEMPLE },
-						groups = { i(139368) },	-- Pure Holy Light (QI!)
+						groups = {
+							objective(1, {	-- 0/5 Pure Holy Light
+								provider = { "i", 139368 },	-- Pure Holy Light
+							}),
+						},
 					}),
 					q(43380, {	-- Champion: Sol
 						sourceQuests = { 43383 },	-- Awakening the Light
@@ -759,7 +998,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 43379 },	-- Velen's Vision
 						provider = { "n", 110571 },	-- Delas Moonfang
 						coord = { 48.9, 48.7, NETHERLIGHT_TEMPLE },
-						groups = { i(138817) },	-- Demonic Runestone (QI!)
+						groups = {
+							objective(1, {	-- 0/50 Demonic Runestone
+								provider = { "i", 138817 },	-- Demonic Runestone
+							}),
+						},
 					}),
 					q(43378, {	-- Eye of Azshara: Looking Through the Lens
 						sourceQuests = {
@@ -768,13 +1011,26 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 110687 },	-- Yalia Sagewhisper
 						coord = { 47.1, 43.9, AZSUNA },
-						groups = { i(139464) },	-- Lens of the Tides (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Lens of the Tides
+								provider = { "i", 139464 },	-- Lens of the Tides
+								cr = 91789,	-- Lady Hatecoil
+							}),
+							objective(2, {	-- 0/1 Wrath of Azshara slain
+								provider = { "n", 96028 },	-- Wrath of Azshara
+							}),
+						},
 					}),
 					q(43377, {	-- Halls of Valor: The Light Within
 						sourceQuests = { 43379 },	-- Velen's Vision
 						provider = { "n", 110564 },	-- Alonsus Faol
 						coord = { 51.6, 48.2, NETHERLIGHT_TEMPLE },
-						groups = { i(139485) },	-- Spark of Light (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Spark of Light
+								provider = { "i", 139485 },	-- Spark of Light
+								cr = 95833,	-- Hyrja
+							}),
+						},
 					}),
 					q(43385, {	-- Infiltrating Our Enemies
 						sourceQuests = {
@@ -788,6 +1044,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 43373 },	-- The Best and Brightest
 						provider = { "n", 110686 },	-- Zabra Hexx
 						coord = { 58.5, 37.2, AZSUNA },
+						groups = {
+							objective(1, {	-- 0/1 Rescue Yalia Sagewhisper
+								provider = { "o", 252158 },	-- Murloc Cage
+							}),
+						},
 					}),
 					q(43376, {	-- Problem Salver
 						sourceQuests = {
@@ -796,7 +1057,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 						provider = { "n", 112487 },	-- Yalia Sagewhisper
 						coord = { 58.5, 37.2, AZSUNA },
-						groups = { i(139463) },	-- Felbat Toxin Salve (QI!)
+						qi = 139463,	-- Felbat Toxin Salve (PQI!)
+						groups = {
+							objective(1, {	-- 0/8 Demon Hunters cured
+								provider = { "n", 110818 },	-- Demon Hunter <Illidari>
+								coord = { 41.2, 43.4, AZSUNA },
+							}),
+						},
 					}),
 					q(43851, {	-- Recruiting More Troops
 						sourceQuests = { 43379 },	-- Velen's Vision
@@ -817,6 +1084,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 43372 },	-- Whispers in the Void
 						provider = { "n", 110557 },	-- Prophet Velen
 						coord = { 48.2, 48.2, NETHERLIGHT_TEMPLE },
+						groups = {
+							objective(1, {	-- 0/1 Find Zabra Hexx in Azsuna.
+								provider = { "n", 110751 },	-- Zabra Hexx
+								coord = { 57.8, 35.4, AZSUNA },
+							}),
+						},
 					}),
 					q(43379, {	-- Velen's Vision
 						sourceQuests = { 43378 },	-- Eye of Azshara: Through the Lens
@@ -827,6 +1100,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sourceQuests = { 43371 },	-- Relieving the Front Lines
 						provider = { "n", 110564 },	-- Alonsus Faol
 						coord = { 51.2, 48.7, NETHERLIGHT_TEMPLE },
+						groups = {
+							objective(1, {	-- 0/1 Speak to Gilner Greymoss
+								provider = { "n", 110691 },	-- Gilner Greymoss
+								coord = { 20.6, 42.0, NETHERLIGHT_TEMPLE },
+							}),
+						},
 					}),
 					-- Artifact Research
 					q(43884, {	-- Hitting the Books

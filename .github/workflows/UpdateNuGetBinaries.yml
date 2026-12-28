@@ -1,0 +1,50 @@
+# Add rebuilt tools to the same Dependabot NuGet PR for manual review.
+# Only a successful Build Tools PR run can supply binaries. The default
+# branch's nuget_binaries.py selects the files for .contrib/.tools and
+# .contrib/Harvesters and commits changes only to the tested PR branch.
+#
+# Skip the write if files match, the PR closes or its head changes. Request a
+# Dependabot rebase if tool inputs or deployed files changed on master.
+# For expired or incomplete artifacts, rerun all jobs in Build Tools so the
+# script receives a complete set from one attempt.
+
+name: Update NuGet binaries
+
+on:
+  workflow_run:
+    # GitHub matches the workflow name in BuildTools.yml, including the space.
+    workflows: ["Build Tools"]
+    types: [completed]
+
+permissions: {}
+
+jobs:
+  update:
+    # Filter completed runs here. The script checks the live PR author, target,
+    # commit and version diff before it accepts any build output.
+    if: >-
+      github.event.workflow_run.conclusion == 'success' &&
+      github.event.workflow_run.event == 'pull_request' &&
+      github.event.workflow_run.actor.login == 'dependabot[bot]' &&
+      github.event.workflow_run.head_repository.full_name == github.repository &&
+      startsWith(github.event.workflow_run.head_branch, 'dependabot/nuget/')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      actions: read
+      contents: write
+      pull-requests: read
+    steps:
+      # On workflow_run, github.sha selects the default branch's trusted script.
+      # Single-file checkout and isolated Python keep PR code out of this job.
+      # The script reads artifacts as data and never executes their contents.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: ${{ github.sha }}
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: /.github/scripts/nuget_binaries.py
+      - name: Commit changed tool outputs to the tested PR head
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 -I .github/scripts/nuget_binaries.py

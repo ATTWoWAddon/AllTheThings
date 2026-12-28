@@ -164,8 +164,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/10 Miniaturization Residue
-						provider = { "i", 18956 },	-- Miniaturization Residue
-						cost = { { "i", 18904, 1 } },	-- Zorbin's Ultra-Shrinker
+						providers = {
+							{ "i", 18956 },	-- Miniaturization Residue
+							{ "i", 18904 },	-- Zorbin's Ultra-Shrinker
+						},
 						crs = {
 							5358,	-- Cliff Giant
 							5360,	-- Deep Strider
@@ -242,10 +244,8 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(4127, {	-- Boat Wreckage
 				sourceQuest = 4125,	-- The Missing Courier (2)
-				providers = {
-					{ "o", 164909 },	-- Wrecked Row Boat
-					{ "i", 11462 },	-- Discarded Knife
-				},
+				provider = { "o", 164909 },	-- Wrecked Row Boat
+				qi = 11462,	-- Discarded Knife (PQI!)
 				coord = { 45.4, 65.0, FERALAS },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
@@ -271,8 +271,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/1 Edana's Dark Heart
-						provider = { "i", 9528 },	-- Edana's Dark Heart
-						cost = { { "i", 9530, 1 } },	-- Horn of Hatetalon
+						providers = {
+							{ "i", 9528 },	-- Edana's Dark Heart
+							{ "i", 9530 },	-- Horn of Hatetalon
+						},
 						coord = { 40.6, 8.6, FERALAS },
 						cr = 8075,	-- Edana Hatetalon
 					}),
@@ -290,10 +292,8 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(2871, {	-- Delivering the Relic
 				sourceQuest = 2870,	-- Against Lord Shalzaru
-				providers = {
-					{ "n", 7877 },	-- Latronicus Moonspear
-					{ "i", 9248 }	-- Mysterious Relic
-				},
+				qg = 7877,	-- Latronicus Moonspear
+				qi = 9248,	-- Mysterious Relic (PQI!)
 				coord = { 30.4, 46.2, FERALAS },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
@@ -341,8 +341,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/8 Faerie Dragon Muisek
-						provider = { "i", 9596 },	-- Faerie Dragon Muisek
-						cost = { { "i", 9620, 1 } },	-- Faerie Dragon Muisek Vessel
+						providers = {
+							{ "i", 9596 },	-- Faerie Dragon Muisek
+							{ "i", 9620 },	-- Faerie Dragon Muisek Vessel
+						},
 						crs = {
 							5278,	-- Sprite Darter
 							5276,	-- Sprite Dragon
@@ -351,7 +353,7 @@ maproot(KALIMDOR, FERALAS, {
 				},
 			}),
 			q(2766, {	-- Find OOX-22/FE!
-				provider = { "i", 8705 },	-- OOX-22/FE Distress Beacon
+				qs = 8705,	-- OOX-22/FE Distress Beacon (QS!)
 				lvl = 40,
 			}),
 			q(4265, {	-- Freed from the Hive
@@ -371,8 +373,8 @@ maproot(KALIMDOR, FERALAS, {
 						providers = {
 							{ "n", 7997 },	-- Captured Sprite Darter
 							{ "n", 5278 },	-- Sprite Darter
+							{ "i", 12301 },	-- Bamboo Cage Key
 						},
-						cost = { { "i", 12301, 1 } },	-- Bamboo Cage Key
 					}),
 				},
 			}),
@@ -401,8 +403,8 @@ maproot(KALIMDOR, FERALAS, {
 						providers = {
 							{ "i",   9463 },	-- Gordunni Cobalt
 							{ "o", 144064 },	-- Gordunni Dirt Mound
+							{ "i", 9466 },	-- Orwin's Shovel
 						},
-						cost = { { "i", 9466, 1 } },	-- Orwin's Shovel
 					}),
 					i(9658),	-- Boots of the Maharishi
 					i(9660),	-- Stargazer Cloak
@@ -419,8 +421,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/10 Hippogryph Muisek
-						provider = { "i", 9595 },	-- Hippogryph Muisek
-						cost = { { "i", 9619, 1 } },	-- Hippogryph Muisek Vessel
+						providers = {
+							{ "i", 9595 },	-- Hippogryph Muisek
+							{ "i", 9619 },	-- Hippogryph Muisek Vessel
+						},
 						crs = {
 							5347,	-- Antilus the Soarer
 							5300,	-- Frayfeather Hippogryph
@@ -526,10 +530,14 @@ maproot(KALIMDOR, FERALAS, {
 				sourceQuest = 3791,	-- The Mystery of Morrowgrain
 				qg = 7879,	-- Quintis Jonespyre
 				coord = { 32.4, 43.8, FERALAS },
-				cost = { { "i", 11040, 5 } },	-- Morrowgrain
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 47,
+				groups = {
+					objective(1, {	-- 0/5 Morrowgrain
+						cost = {{ "i", 11040, 5 }},	-- 5x Morrowgrain
+					}),
+				},
 			}),
 			q(3127, {	-- Mountain Giant Muisek
 				sourceQuest = 3126,	-- Treant Muisek
@@ -539,8 +547,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/7 Mountain Giant Muisek
-						provider = { "i", 9597 },	-- Mountain Giant Muisek
-						cost = { { "i", 9621, 1 } },	-- Mountain Giant Muisek Vessel
+						providers = {
+							{ "i", 9597 },	-- Mountain Giant Muisek
+							{ "i", 9621 },	-- Mountain Giant Muisek Vessel
+						},
 						crs = {
 							5358,	-- Cliff Giant
 							5357,	-- Land Walker
@@ -603,7 +613,7 @@ maproot(KALIMDOR, FERALAS, {
 				},
 			}),
 			q(7738, {	-- Perfect Yeti Hide
-				provider = { "i", 18972 },	-- Perfect Yeti Hide
+				qs = 18972,	-- Perfect Yeti Hide (QS!)
 				coord = { 55.6, 56.2, FERALAS },
 				races = HORDE_ONLY,
 				repeatable = true,
@@ -615,7 +625,7 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 40,
 			}),
 			q(7735, {	-- Pristine Yeti Hide
-				provider = { "i", 18969 },	-- Pristine Yeti Hide
+				qs = 18969,	-- Pristine Yeti Hide (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				crs = {
@@ -705,25 +715,29 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/10 Wildkin Muisek
-						provider = { "i", 9594 },	-- Wildkin Muisek
-						cost = { { "i", 9618, 1 } },	-- Wildkin Muisek Vessel
-						cr = 2927,	-- Vicious Owlbeast
+						providers = {
+							{ "i", 9594 },	-- Wildkin Muisek
+							{ "i", 9618 },	-- Wildkin Muisek Vessel
+						},
+						crs = {
+							2928,	-- Primitive Owlbeast
+							2929,	-- Savage Owlbeast
+							2927,	-- Vicious Owlbeast
+						},
 					}),
 				},
 			}),
 			q(4281, {	-- Thalanaar Delivery
 				sourceQuest = 4135,	-- The Writhing Deep
-				provider = { "i", 11463 },	-- Undelivered Parcel
+				qs = 11463,	-- Undelivered Parcel (QS!)
 				coord = { 73.3, 56.3, FERALAS },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
 			}),
 			q(2903, {	-- The Battle Plans
 				sourceQuest = 2902,	-- Woodpaw Investigation
-				providers = {
-					{ "o", 142195 },	-- Woodpaw Battle Map
-					{ "i",   9266 },	-- Woodpaw Battle Plans
-				},
+				provider = { "o", 142195 },	-- Woodpaw Battle Map
+				qi = 9266,	-- Woodpaw Battle Plans (PQI!)
 				coord = { 71.6, 55.9, FERALAS },
 				races = HORDE_ONLY,
 				lvl = 39,
@@ -748,10 +762,8 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 38,
 			}),
 			q(2978, {	-- The Gordunni Scroll
-				providers = {
-					{ "i",   9370 },	-- Gordunni Scroll
-					{ "o", 143980 },	-- Gordunni Scroll
-				},
+				provider = { "o", 143980 },	-- Gordunni Scroll
+				qs = 9370,	-- Gordunni Scroll (QS!)
 				coords = {
 					{ 75.2, 28.7, FERALAS },
 					{ 80.8, 35.0, FERALAS },
@@ -841,10 +853,10 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(2942, {	-- The Morrow Stone
 				sourceQuest = 2879,	-- The Stave of Equinex
-				providers = {
-					{ "o", 144063 },	-- Equinex Monolith
-					{ "i", 9306 },	-- Stave of Equinex
-					{ "i", 9307 },	-- A Sparkling Stone
+				provider = { "o", 144063 },	-- Equinex Monolith
+				qis = {
+					9306,	-- Stave of Equinex
+					9307,	-- A Sparkling Stone
 				},
 				coord = { 38.9, 13.2, FERALAS },
 				races = ALLIANCE_ONLY,
@@ -860,11 +872,14 @@ maproot(KALIMDOR, FERALAS, {
 					3788,	-- Jonespyre's Request
 				},
 				qg = 7879,	-- Quintis Jonespyre
+				qi = 11020,	-- Evergreen Pouch (PQI!)
 				coord = { 32.4, 43.8, FERALAS },
-				cost = { { "i", 11040, 10 } },	-- Morrowgrain
 				races = ALLIANCE_ONLY,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11888),	-- Quintis' Research Gloves
 					i(11889),	-- Bark Iron Pauldrons
 				},
@@ -919,13 +934,13 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 42,
 				groups = {
 					objective(1, {	-- 0/1 Stave of Equinex
-						provider = { "i", 9306 },	-- Stave of Equinex
-						cost = {
-							{ "i", 9263, 1 },	-- Troyas' Stave
-							{ "i", 9258, 1 },	-- Byltan Essence
-							{ "i", 9256, 1 },	-- Imbel Essence
-							{ "i", 9255, 1 },	-- Lahassa Essence
-							{ "i", 9257, 1 },	-- Samha Essence
+						providers = {
+							{ "i", 9306 },	-- Stave of Equinex
+							{ "i", 9263 },	-- Troyas' Stave
+							{ "i", 9258 },	-- Byltan Essence
+							{ "i", 9256 },	-- Imbel Essence
+							{ "i", 9255 },	-- Lahassa Essence
+							{ "i", 9257 },	-- Samha Essence
 						},
 					}),
 					i(9258, {	-- Byltan Essence
@@ -974,10 +989,8 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(4135, {	-- The Writhing Deep
 				sourceQuest = 4131,	-- The Woodpaw Gnolls
-				providers = {
-					{ "o", 164953 },	-- Large Leather Backpacks
-					{ "i", 11463 },	-- Undelivered Parcel
-				},
+				provider = { "o", 164953 },	-- Large Leather Backpacks
+				qi = 11463,	-- Undelivered Parcel (PQI!)
 				coord = { 73.3, 56.3, FERALAS },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
@@ -996,8 +1009,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/3 Treant Muisek
-						provider = { "i", 9593 },	-- Treant Muisek
-						cost = { { "i", 9606, 1 } },	-- Treant Muisek Vessel
+						providers = {
+							{ "i", 9593 },	-- Treant Muisek
+							{ "i", 9606 },	-- Treant Muisek Vessel
+						},
 						cr = 7584,	-- Wandering Forest Walker
 					}),
 				},
@@ -1088,10 +1103,14 @@ maproot(KALIMDOR, FERALAS, {
 					qg = 7854,	-- Jangdor Swiftstrider
 					coord = { 74.43, 42.91, FERALAS },
 				}),
-				cost = { { "i", 4304, 10 } },	-- Thick Leather
 				requireSkill = LEATHERWORKING,
 				learnedAt = 200,
 				lvl = 30,
+				groups = {
+					objective(1, {	-- 0/10 Thick Leather
+						cost = {{ "i", 4304, 10 }},	-- Thick Leather
+					}),
+				},
 			},
 			{	-- Wild Leather Boots
 				allianceQuestData = q(2851, {	-- Wild Leather Boots [A]
@@ -1106,13 +1125,17 @@ maproot(KALIMDOR, FERALAS, {
 				}),
 				requireSkill = LEATHERWORKING,
 				learnedAt = 200,
-				cost = {
-					{ "i", 8193, 2 },	-- Nightscape Pants
-					{ "i", 8197, 2 },	-- Nightscape Boots
-					{ "i", 8153, 2 },	-- Wildvine
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/2 Nightscape Pants
+						cost = {{ "i", 8193, 2 }},	-- Nightscape Pants
+					}),
+					objective(2, {	-- 0/2 Nightscape Boots
+						cost = {{ "i", 8197, 2 }},	-- Nightscape Boots
+					}),
+					objective(3, {	-- 0/2 Wildvine
+						cost = {{ "i", 8153, 2 }},	-- Wildvine
+					}),
 					i(8406),	-- Pattern: Wild Leather Boots
 				},
 			},
@@ -1129,13 +1152,17 @@ maproot(KALIMDOR, FERALAS, {
 				}),
 				requireSkill = LEATHERWORKING,
 				learnedAt = 200,
-				cost = {
-					{ "i", 8175, 2 },	-- Nightscape Tunic
-					{ "i", 8176, 2 },	-- Nightscape Headband
-					{ "i", 8153, 1 },	-- Wildvine
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/2 Nightscape Tunic
+						cost = {{ "i", 8175, 2 }},	-- Nightscape Tunic
+					}),
+					objective(2, {	-- 0/2 Nightscape Headband
+						cost = {{ "i", 8176, 2 }},	-- Nightscape Headband
+					}),
+					objective(3, {	-- 0/1 Wildvine
+						cost = {{ "i", 8153, 1 }},	-- Wildvine
+					}),
 					i(8405),	-- Pattern: Wild Leather Helmet (RECIPE!)
 				},
 			},
@@ -1152,13 +1179,17 @@ maproot(KALIMDOR, FERALAS, {
 				}),
 				requireSkill = LEATHERWORKING,
 				learnedAt = 200,
-				cost = {
-					{ "i", 8191, 2 },	-- Turtle Scale Helm
-					{ "i", 8198, 2 },	-- Turtle Scale Bracers
-					{ "i", 8153, 2 },	-- Wildvine
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/2 Turtle Scale Helm
+						cost = {{ "i", 8191, 2 }},	-- Turtle Scale Helm
+					}),
+					objective(2, {	-- 0/2 Turtle Scale Bracers
+						cost = {{ "i", 8198, 2 }},	-- Turtle Scale Bracers
+					}),
+					objective(3, {	-- 0/2 Wildvine
+						cost = {{ "i", 8153, 2 }},	-- Wildvine
+					}),
 					i(8407),	-- Pattern: Wild Leather Leggings (RECIPE!)
 				},
 			},
@@ -1175,12 +1206,14 @@ maproot(KALIMDOR, FERALAS, {
 				}),
 				requireSkill = LEATHERWORKING,
 				learnedAt = 200,
-				cost = {
-					{ "i", 8173, 6 },	-- Thick Armor Kit
-					{ "i", 8153, 1 },	-- Wildvine
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/6 Thick Armor Kit
+						cost = {{ "i", 8173, 6 }},	-- Thick Armor Kit
+					}),
+					objective(2, {	-- 0/1 Wildvine
+						cost = {{ "i", 8153, 1 }},	-- Wildvine
+					}),
 					i(8403),	-- Pattern: Wild Leather Shoulders (RECIPE!)
 				},
 			},
@@ -1197,13 +1230,17 @@ maproot(KALIMDOR, FERALAS, {
 				}),
 				requireSkill = LEATHERWORKING,
 				learnedAt = 200,
-				cost = {
-					{ "i", 8189, 2 },	-- Turtle Scale Breastplate
-					{ "i", 8187, 2 },	-- Turtle Scale Gloves
-					{ "i", 8153, 1 },	-- Wildvine
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/2 Turtle Scale Breastplate
+						cost = {{ "i", 8189, 2 }},	-- Turtle Scale Breastplate
+					}),
+					objective(2, {	-- 0/2 Turtle Scale Gloves
+						cost = {{ "i", 8187, 2 }},	-- Turtle Scale Gloves
+					}),
+					objective(3, {	-- 0/1 Wildvine
+						cost = {{ "i", 8153, 1 }},	-- Wildvine
+					}),
 					i(8404),	-- Pattern: Wild Leather Vest (RECIPE!)
 				},
 			},
@@ -1264,8 +1301,10 @@ maproot(KALIMDOR, FERALAS, {
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/15 Miniaturization Residue
-						provider = { "i", 18956 },	-- Miniaturization Residue
-						cost = { { "i", 18904, 1 } },	-- Zorbin's Ultra-Shrinker
+						providers = {
+							{ "i", 18956 },	-- Miniaturization Residue
+							{ "i", 18904 },	-- Zorbin's Ultra-Shrinker
+						},
 						crs = {
 							5358,	-- Cliff Giant
 							5360,	-- Deep Strider
@@ -1489,6 +1528,28 @@ maproot(KALIMDOR, FERALAS, {
 					i(8385, {	-- Pattern: Turtle Scale Gloves (RECIPE!)
 						isLimited = true,
 					}),
+				},
+			}),
+			n(7879, {	-- Quintis Jonespyre
+				sourceQuest = 3791,	-- The Mystery of Morrowgrain
+				coord = { 32.4, 43.8, FERALAS },
+				races = ALLIANCE_ONLY,
+				groups = {
+					i(11020, {	-- Evergreen Pouch
+						groups = {
+							i(11024, {	-- Evergreen Herb Casing
+								cost = {
+									{ "i", 11020, 1 },	-- Evergreen Pouch
+									{ "i", 11018, 2 },	-- Un'Goro Soil
+									{ "i", 11022, 1 },	-- Packet of Tharlendris Seeds
+								},
+								groups = {
+									i(11040),	-- Morrowgrain
+								},
+							}),
+						},
+					}),
+					i(11022),	-- Packet of Tharlendris Seeds
 				},
 			}),
 			n(8145, {	-- Sheendra Tallgrass <Trade Supplies>

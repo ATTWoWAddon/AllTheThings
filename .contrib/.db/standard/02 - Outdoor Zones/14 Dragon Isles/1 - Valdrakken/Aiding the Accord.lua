@@ -39,6 +39,19 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				}),
 				q(77254, {	-- Aiding the Accord: Time Rift
 					timeline = { ADDED_10_1_5, REMOVED_10_2_6_SEASON_FOUR },
+					groups = {
+						objective(1, {	-- 0/1 Complete a Time Rift
+							providers = {
+								{ "n", 207330 },	-- Gill'dan
+								{ "n", 208202 },	-- The Lich King
+								{ "n", 208205 },	-- Varian Wrynn <High King of the Great Glorious Alliance>
+								{ "n", 207170 },	-- Illidan Stormrage <Lord-Regent of Kalimdor>
+								{ "n", 208201 },	-- Freya <Planetary Overseer>
+								{ "n", 208203 },	-- Fury of N'zoth
+								{ "n", 208206 },	-- Overlord Mechagon
+							},
+						}),
+					},
 				}),
 				q(77976, {	-- Aiding the Accord: Dreamsurge
 					timeline = { ADDED_10_1_7, REMOVED_10_2_6_SEASON_FOUR },
@@ -52,6 +65,9 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				q(80388, {	-- Last Hurrah: Emerald Dream
 					timeline = { ADDED_10_2_6_SEASON_FOUR, REMOVED_TWW_LAUNCH },
 					groups = {
+						objective(1, {	-- 0/1 Dreamsurge Coalescence
+							provider = { "i", 207026 },	-- Dreamsurge Coalescence
+						}),
 						TempForceMisc(i(218269, {	-- Draconic Tome of Awakening (RECIPE!)
 							r(429947),	-- Enchanted Aspect's Awakened Crest (RECIPE!)
 							r(429948),	-- Enchanted Whelpling's Awakened Crest (RECIPE!)
@@ -64,6 +80,17 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				q(80386, {	-- Last Hurrah: Zaralek Caverns and Time Rifts
 					timeline = { ADDED_10_2_6_SEASON_FOUR, REMOVED_TWW_LAUNCH },
 					groups = {
+						objective(2, {	-- 0/100% Loot a Secured Shipment
+							providers = {
+								{ "n", 207330 },	-- Gill'dan
+								{ "n", 208202 },	-- The Lich King
+								{ "n", 208205 },	-- Varian Wrynn <High King of the Great Glorious Alliance>
+								{ "n", 207170 },	-- Illidan Stormrage <Lord-Regent of Kalimdor>
+								{ "n", 208201 },	-- Freya <Planetary Overseer>
+								{ "n", 208203 },	-- Fury of N'zoth
+								{ "n", 208206 },	-- Overlord Mechagon
+							},
+						}),
 						TempForceMisc(i(218269, {	-- Draconic Tome of Awakening (RECIPE!)
 							r(429947),	-- Enchanted Aspect's Awakened Crest (RECIPE!)
 							r(429948),	-- Enchanted Whelpling's Awakened Crest (RECIPE!)

@@ -46,6 +46,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 		n(PROFESSIONS, {
 			prof(ALCHEMY, {
 				n(1937, {	-- Apothecary Renferrel <Royal Apothecary Society>
+					sourceQuest = 91921,	-- Return to Quinn (Again)
 					coord = { 42.8, 40.8, MAP.SILVERPINE_FOREST },
 					sym = {
 						SymSelector.select("ALCHEMY_DISCOLORED_POTIONS"),
@@ -402,10 +403,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				},
 			}),
 			q(477, {	-- Border Crossings
-				providers = {
-					{ "n", 2121 },	-- Shadow Priest Allister
-					{ "o", 1627 },	-- Dalaran Crate
-				},
+				qg = 2121,	-- Shadow Priest Allister
+				provider = { "o", 1627 },	-- Dalaran Crate
 				coord = { 44.0, 41.0, MAP.SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 10,
@@ -441,6 +440,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				races = HORDE_ONLY,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/1 Erland must reach Rane Yorick
+						provider = { "n", 1978 },	-- Deathstalker Erland
+					}),
 					i(3455),	-- Deathstalker Shortsword
 				},
 			}),
@@ -504,10 +506,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 			}),
 			q(478, {	-- Maps and Runes
 				sourceQuest = 477,	-- Border Crossings
-				providers = {
-					{ "o", 1627 },	-- Dalaran Crate
-					{ "i", 3353 },	-- Rune-inscribed Pendant
-				},
+				provider = { "o", 1627 },	-- Dalaran Crate
+				qi = 3353,	-- Rune-inscribed Pendant (PQI!)
 				coord = { 49.9, 60.4, MAP.SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 10,
@@ -614,10 +614,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 			}),
 			q(439, {	-- Rot Hide Clues
 				sourceQuest = 438,	-- The Decrepit Ferry
-				providers = {
-					{ "o", 1593 },	-- Corpse Laden Boat
-					{ "i", 3234 },	-- Deliah's Ring
-				},
+				provider = { "o", 1593 },	-- Corpse Laden Boat
+				qi = 3234,	-- Deliah's Ring (PQI!)
 				coord = { 58.4, 34.9, MAP.SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 10,
@@ -686,7 +684,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Essence of Nightlash
-						provider = { "i", 3622 },	-- Essence of Nightlash
+						providers = {
+							{ "i", 3622 },	-- Essence of Nightlash
+							{ "n", 1773 },	-- Rot Hide Mystic
+							{ "n", 1772 },	-- Rot Hide Gladerunner
+						},
+						description = "You must kill Rot Hide Mystics and Rot Hide Gladerunners until Nightlash spawns.",
 						coord = { 45.8, 20.4, MAP.SILVERPINE_FOREST },
 						cr = 1983,	-- Nightlash
 					}),
@@ -758,10 +761,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 			}),
 			q(461, {	-- The Hidden Niche
 				sourceQuest = 460,	-- Resting in Pieces
-				providers = {
-					{ "o", 1599 },	-- Shallow Grave
-					{ "i", 3318 },	-- Alaric's Remains
-				},
+				provider = { "o", 1599 },	-- Shallow Grave
+				qi = 3318,	-- Alaric's Remains (PQI!)
 				coord = { 67.8, 24.8, MAP.SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 12,
@@ -804,15 +805,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				races = HORDE_ONLY,
 				lvl = 20,
 				groups = {
-					objective(1, {	-- Willingly offer blood
-						provider = { "o", 645153 },	-- Offering Stone
-						coord = { 58.1, 69.8, MAP.SILVERPINE_FOREST },
-					}),
-					objective(2, {	-- Release Tortured Soul
-						provider = { "i", 210713 },	-- Tortured Soul
-					}),
-					objective(3, {	-- 0/1 Tortured Soul slain
-						provider = { "n", 212753 },	-- Tortured Soul
+					objective(1, {	-- 0/1 Tortured Soul slain
+						providers = {
+							{ "n", 212753 },	-- Tortured Soul
+							{ "i", 210713 },	-- Tortured Soul
+						},
 						coord = { 58.0, 69.8, MAP.SILVERPINE_FOREST },
 					}),
 					i(281673),	-- Loop of Sacrifice
@@ -824,15 +821,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				races = HORDE_ONLY,
 				lvl = 20,
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				groups = {
-					objective(1, {	-- 0/1 Note Scrap
-						provider = { "i", 271343 },	-- Note Scrap
-						crs = {
-							1974,	-- Ravenclaw Drudger
-							1973,	-- Ravenclaw Guardian
-						},
-					}),
-				},
 			}),
 			q(95883, {	-- The Tortured Soul
 				sourceQuest = 95884,	-- The Offering Stone
@@ -895,10 +883,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 			}),
 			q(491, {	-- Wand to Bethor
 				sourceQuest = 461,	-- The Hidden Niche
-				providers = {
-					{ "o", 112888 },	-- Dusty Shelf
-					{ "i", 3425 },	-- Woven Wand
-				},
+				provider = { "o", 112888 },	-- Dusty Shelf
+				qi = 3425,	-- Woven Wand (PQI!)
 				coord = { 65.3, 24.8, MAP.SILVERPINE_FOREST },
 				maps = { MAP.UNDERCITY },
 				races = HORDE_ONLY,
@@ -930,11 +916,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				qg = 1951,	-- Quinn Yorick <Deathstalker>
 				coord = { 53.43, 12.59, MAP.SILVERPINE_FOREST },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 730, 3 }},	-- 3x Murloc Eye
 				races = HORDE_ONLY,
 				lvl = 10,
 				sym = {{ "select", "itemID", 4596 }},	-- Minor Discolored Healing Potion
 				groups = {
+					objective(1, {	-- Murloc Eye (3)
+						cost = {{ "i", 730, 3 }},	-- 3x Murloc Eye
+					}),
 					i(4597),	-- Recipe: Minor Discolored Healing Potion (RECIPE!)
 				},
 			}),
@@ -959,7 +947,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 			q(1359, {	-- Zinge's Delivery
 				sourceQuest = 3221,	-- Speak with Renferrel
 				qg = 1937,	-- Apothecary Renferrel
-				qi = 6016,	-- Wolf Heart Sample
+				qi = 10283,	-- Wolf Heart Sample
 				coord = { 43.4, 40.8, MAP.SILVERPINE_FOREST },
 				maps = { MAP.UNDERCITY },
 				races = HORDE_ONLY,
@@ -1121,6 +1109,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				sym = {{ "select", "itemID",
 					2946,	-- Balanced Throwing Dagger
 					4498,	-- Brown Leather Satchel
+					3111,	-- Crude Throwing Axe
 					2519,	-- Heavy Shot
 					1179,	-- Ice Cold Milk
 					2516,	-- Light Shot
@@ -1129,6 +1118,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 					2515,	-- Sharp Arrow
 					4470,	-- Simple Wood
 					4496,	-- Small Brown Pouch
+					2947,	-- Small Throwing Knife
 					3131,	-- Weighted Throwing Axe
 				}},
 			}),
@@ -1211,6 +1201,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 			n(9553, {	-- Nadia Vernon <Bowyer>
 				coord = { 45.0, 39.4, MAP.SILVERPINE_FOREST },
 				races = HORDE_ONLY,
+				sym = {{"select","itemID",
+					2507,	-- Laminated Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11304, {	-- Fine Longbow
 						isLimited = true,
@@ -1271,6 +1265,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 			}),
 			n(3534, {	-- Wallace the Blind <Weaponsmith>
 				coord = { 46.4, 86.4, MAP.SILVERPINE_FOREST },
+				sym = {{ "select", "itemID",
+					1198,	-- Claymore
+					851,	-- Cutlass
+					1197,	-- Giant Mace
+					853,	-- Hatchet
+					2207,	-- Jambiya
+					852,	-- Mace
+					854,	-- Quarter Staff
+					1196,	-- Tabar
+				}},
 				groups = {
 					i(4817, {	-- Blessed Claymore
 						isLimited = true,
@@ -1326,6 +1330,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 					1913,	-- Dalaran Warder
 					1888,	-- Dalaran Watcher
 					1889,	-- Dalaran Wizard
+				},
+			}),
+			i(271343, {	-- Note Scrap
+				crs = {
+					1974,	-- Ravenclaw Drudger
+					1973,	-- Ravenclaw Guardian
 				},
 			}),
 			i(5771, {	-- Pattern: Red Linen Bag (RECIPE!)

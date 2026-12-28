@@ -1,0 +1,26 @@
+<Project>
+  <!--
+    All contributor tools get their NuGet versions here. For an upgrade, edit
+    only the version on the existing line. Brackets pin the exact version.
+    The PR check in nuget_binaries.py expects one package per line in this format.
+
+    For a new dependency, add a pin here and a versionless PackageReference
+    in both ToolPackages.csproj and the consuming project or shared props.
+    Putting Version on a PackageReference causes NuGet error NU1008.
+    If the tool ships a new file, check it into Git and add its path to
+    release_files() in .github/scripts/nuget_binaries.py.
+  -->
+  <PropertyGroup>
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageVersion Include="CsvHelper" Version="[34.1.0]" />
+    <PackageVersion Include="KeraLua" Version="[1.4.11]" />
+    <PackageVersion Include="Microsoft.Bcl.AsyncInterfaces" Version="[10.0.16]" />
+    <PackageVersion Include="NLua" Version="[1.7.9]" />
+    <PackageVersion Include="Newtonsoft.Json" Version="[13.0.4]" />
+    <PackageVersion Include="System.Memory" Version="[4.6.3]" />
+    <PackageVersion Include="System.Text.Json" Version="[10.0.16]" />
+    <PackageVersion Include="System.Threading.Tasks.Extensions" Version="[4.6.3]" />
+  </ItemGroup>
+</Project>

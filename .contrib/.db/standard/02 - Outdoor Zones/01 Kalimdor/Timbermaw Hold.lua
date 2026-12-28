@@ -110,9 +110,13 @@ maproot(KALIMDOR, {
 					coord = { 27.8, 34.6, WINTERSPRING },
 					maxReputation = { FACTION_TIMBERMAW_HOLD, EXALTED },
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 21383, 5 } },	-- Winterfall Spirit Beads
 					repeatable = true,
 					lvl = 50,
+					groups = {
+						objective(1, {	-- 0/5 Winterfall Spirit Beads
+							cost = {{ "i", 21383, 5 }},	-- 5x Winterfall Spirit Beads
+						}),
+					},
 				}),
 				q(28338, {	-- Deadwood of the North
 					sourceQuests = {
@@ -140,12 +144,24 @@ maproot(KALIMDOR, {
 					timeline = { REMOVED_4_0_3 },
 					lvl = 45,
 					groups = {
+						objective(1, {	-- 0/6 Deadwood Den Watcher slain
+							provider = { "n", 7156 },	-- Deadwood Den Watcher
+							coord = { 62.0, 12.0, FELWOOD },
+						}),
+						objective(2, {	-- 0/6 Deadwood Avenger slain
+							provider = { "n", 7157 },	-- Deadwood Avenger
+							coord = { 62.0, 12.0, FELWOOD },
+						}),
+						objective(3, {	-- 0/6 Deadwood Shaman slain
+							provider = { "n", 7158 },	-- Deadwood Shaman
+							coord = { 61.4, 9.4, FELWOOD },
+						}),
 						i(21317),	-- Helm of the Pathfinder
 						i(21316),	-- Leggings of the Ursa
 					},
 				}),
 				q(8470, {	-- Deadwood Ritual Totem
-					provider = { "i", 20741 },	-- Deadwood Ritual Totem
+					qs = 20741,	-- Deadwood Ritual Totem (QS!)
 					minReputation = { FACTION_TIMBERMAW_HOLD, NEUTRAL },
 					crs = {
 						7157,	-- Deadwood Avenger
@@ -161,6 +177,7 @@ maproot(KALIMDOR, {
 					minReputation = { FACTION_TIMBERMAW_HOLD, NEUTRAL },
 					timeline = { ADDED_4_0_3 },
 					isBreadcrumb = true,
+					qi = 64446,	-- Salfa's Basket (PQI!)
 				}),
 				q(28366, {	-- Disarming Bears
 					sourceQuest = 28392,	-- The Timbermaw Tribe
@@ -187,9 +204,13 @@ maproot(KALIMDOR, {
 					coord = { 50.9, 85.0, FELWOOD },
 					maxReputation = { FACTION_TIMBERMAW_HOLD, EXALTED },
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 21377, 5 } },	-- Deadwood Headdress Feather
 					repeatable = true,
 					lvl = 45,
+					groups = {
+						objective(1, {	-- 0/5 Deadwood Headdress Feather
+							cost = {{ "i", 21377, 5 }},	-- 5x Deadwood Headdress Feather
+						}),
+					},
 				}),
 				q(28395, {	-- Feathers for Nafien
 					sourceQuests = {
@@ -200,8 +221,12 @@ maproot(KALIMDOR, {
 					coord = { 64.0, 10.3, FELWOOD },
 					maxReputation = { FACTION_TIMBERMAW_HOLD, EXALTED },
 					timeline = { ADDED_4_0_3 },
-					cost = { { "i", 21377, 5 } },	-- Deadwood Headdress Feather
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/5 Deadwood Headdress Feather
+							cost = {{ "i", 21377, 5 }},	-- 5x Deadwood Headdress Feather
+						}),
+					},
 				}),
 				q(8467, {	-- Feathers for Nafien
 					sourceQuest = 8460,	-- Timbermaw Ally
@@ -209,9 +234,13 @@ maproot(KALIMDOR, {
 					coord = { 64.8, 8.2, FELWOOD },
 					maxReputation = { FACTION_TIMBERMAW_HOLD, EXALTED },
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 21377, 5 } },	-- Deadwood Headdress Feather
 					repeatable = true,
 					lvl = 45,
+					groups = {
+						objective(1, {	-- 0/5 Deadwood Headdress Feather
+							cost = {{ "i", 21377, 5 }},	-- 5x Deadwood Headdress Feather
+						}),
+					},
 				}),
 				q(28523, {	-- More Beads for Salfa
 					sourceQuest = 28522,	-- Winterfall Activity
@@ -219,8 +248,12 @@ maproot(KALIMDOR, {
 					coord = { 21.0, 46.1, WINTERSPRING },
 					maxReputation = { FACTION_TIMBERMAW_HOLD, EXALTED },
 					timeline = { ADDED_4_0_3 },
-					cost = { { "i", 21383, 5 } },	-- Winterfall Spirit Beads
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/5 Winterfall Spirit Beads
+							cost = {{ "i", 21383, 5 }},	-- 5x Winterfall Spirit Beads
+						}),
+					},
 				}),
 				q(6031, {	-- Runecloth
 					qg = 11557,	-- Meilosh
@@ -232,9 +265,11 @@ maproot(KALIMDOR, {
 						-- #endif
 					},
 					minReputation = { FACTION_TIMBERMAW_HOLD, FRIENDLY },
-					cost = { { "i", 14047, 30 } },	-- Runecloth
 					lvl = lvlsquish(40, 40, 15),
 					groups = {
+						objective(1, {	-- 0/30 Runecloth
+							cost = {{ "i", 14047, 30 }},	-- 30x Runecloth
+						}),
 						i(15822),	-- Shadowskin Spaulders
 						i(15823),	-- Bricksteel Gauntlets
 					},
@@ -249,10 +284,12 @@ maproot(KALIMDOR, {
 						-- #endif
 					},
 					minReputation = { FACTION_TIMBERMAW_HOLD, FRIENDLY },
-					cost = { { "i", 14342, 2 } },	-- Mooncloth
 					requireSkill = TAILORING,
 					lvl = lvlsquish(40, 40, 15),
 					groups = {
+						objective(1, {	-- 0/2 Mooncloth
+							cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+						}),
 						recipe(19435),	-- Mooncloth Boots
 					},
 				}),
@@ -335,9 +372,11 @@ maproot(KALIMDOR, {
 					lvl = lvlsquish(45, 45, 15),
 					groups = {
 						objective(1, {	-- 0/1 Essence of Xandivious
-							provider = { "i", 21145 },	-- Essence of Xandivious
+							providers = {
+								{ "i", 21145 },	-- Essence of Xandivious
+								{ "i", 21144 },	-- Demon Summoning Torch
+							},
 							coord = { 68.0, 37.6, WINTERSPRING },
-							cost = { { "i", 21144, 1 } },	-- Demon Summoning Torch
 							cr = 15623,	-- Xandivious
 						}),
 						i(21326),	-- Defender of the Timbermaw
@@ -376,8 +415,10 @@ maproot(KALIMDOR, {
 					qg = 11556,	-- Salfa
 					coord = { 21.0, 46.1, WINTERSPRING },
 					timeline = { ADDED_4_0_3 },
-					cost = { { "i", 21383, 10 } },	-- Winterfall Spirit Beads
 					groups = {
+						objective(1, {	-- 0/10 Winterfall Spirit Beads
+							cost = {{ "i", 21383, 10 }},	-- 10x Winterfall Spirit Beads
+						}),
 						i(21318),	-- Earth Warder's Gloves
 						i(21319),	-- Gloves of the Pathfinder
 						i(21320),	-- Vest of the Den Watcher
@@ -406,7 +447,7 @@ maproot(KALIMDOR, {
 					},
 				}),
 				q(8471, {	-- Winterfall Ritual Totem
-					provider = { "i", 20742 },	-- Winterfall Ritual Totem
+					qs = 20742,	-- Winterfall Ritual Totem (QS!)
 					minReputation = { FACTION_TIMBERMAW_HOLD, NEUTRAL },	-- Timbermaw Hold
 					timeline = { REMOVED_4_0_3 },
 					crs = {

@@ -4,8 +4,8 @@ local _, app = ...;
 -- Global locals
 local print, rawget, select, tonumber
 	= print, rawget, select, tonumber
-local C_ChatInfo, GetRealmName, IsInGuild, IsInGroup, IsInInstance, IsInRaid, UnitGUID, UnitInParty, UnitInRaid, UnitIsPlayer, UnitName,GetNumGroupMembers
-	= C_ChatInfo, GetRealmName, IsInGuild, IsInGroup, IsInInstance, IsInRaid, UnitGUID, UnitInParty, UnitInRaid, UnitIsPlayer, UnitName,GetNumGroupMembers
+local C_ChatInfo, GetRealmName, IsInGuild, IsInGroup, IsInInstance, IsInRaid, UnitGUID, UnitInParty, UnitInRaid, UnitIsPlayer, GetUnitName, GetNumGroupMembers
+	= C_ChatInfo, GetRealmName, IsInGuild, IsInGroup, IsInInstance, IsInRaid, UnitGUID, UnitInParty, UnitInRaid, UnitIsPlayer, GetUnitName, GetNumGroupMembers
 local LE_PARTY_CATEGORY_INSTANCE, LE_PARTY_CATEGORY_HOME
 	= LE_PARTY_CATEGORY_INSTANCE, LE_PARTY_CATEGORY_HOME;
 local GetProgressColorText = app.Modules.Color.GetProgressColorText;
@@ -30,9 +30,19 @@ local function SendGuildMessage(msg)
 		return true
 	end
 end
+--- Resolve a local recipient, leaving remote addresses for cross-realm routing.
+---@param player string # Full regional name or a traditional name with an optional realm.
+---@return string? name # Local whisper target. Nil indicates a different realm.
+local function GetLocalPlayerName(player)
+	-- Regional names can contain a hyphen as part of the surname.
+	if app.HasRegionalUniqueNames then return player; end
+	local name, realm = player:match("^([^-]+)%-(.*)$");
+	if not realm then return player; end
+	if realm == "" or realm == GetRealmName() or realm == GetNormalizedRealmName() then return name; end
+end
 local function SendResponseMessage(msg, player)
-	local name,server = ("-"):split(player);
-	if not server or server == "" or server == GetRealmName() then
+	local name = GetLocalPlayerName(player);
+	if name then
 		C_ChatInfo.SendAddonMessage("ATTC", msg, "WHISPER", name);
 	elseif UnitInRaid(player) or UnitInParty(player) then
 		SendGroupMessage("to\t" .. player .. "\t" .. msg);
@@ -169,10 +179,9 @@ local function CHAT_MSG_ADDON(prefix, text, channel, sender, target, ...)
 				end
 			end
 		end
-	elseif cmd == "to" then	-- To Command
-		local myName = UnitName("player");
-		local name,server = ("-"):split(a);
-		if myName == name and (not server or server == "" or GetRealmName() == server) then
+	elseif cmd == "to" and a then	-- To Command
+		local name = GetLocalPlayerName(a);
+		if name and name == GetUnitName("player") then
 			CHAT_MSG_ADDON(prefix, text:sub(5 + a:len()), "WHISPER", sender);
 		end
 	elseif cmd == "A" then -- Version Command
@@ -259,10 +268,9 @@ SlashCmdList.ALLTHETHINGSRAID = function(cmd)
 end
 SLASH_ALLTHETHINGSYOU1 = "/attu";
 SlashCmdList.ALLTHETHINGSYOU = function(cmd)
-	local name,server = UnitName("target");
-	if name then
+	local player = GetUnitName("target", true);
+	if player then
 		if UnitIsPlayer("target") then
-			local player = (server and server ~= "" and (name .. "-" .. server)) or name
 			for _,query in ipairs(BuildQueries(cmd)) do
 				SendResponseMessage(query, player);
 			end

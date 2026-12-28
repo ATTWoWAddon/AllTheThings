@@ -281,9 +281,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					sourceQuest = 3444,	-- The Stone Circle
 					providers = {
 						{ "n",  7771 },	-- Marvon Rivetseeker
-						{ "i",  10466 },	-- Atal'ai Stone Circle
 						{ "o", 148836 },	-- Altar of Hakkar
 					},
+					qi = 10466,	-- Atal'ai Stone Circle (PQI!)
 					coord = { 52.6, 45.8, TANARIS },
 					timeline = { REMOVED_4_0_3 },
 					lvl = 46,
@@ -356,17 +356,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							providers = {
 								{ "n", 8443 },	-- Avatar of Hakkar
 								{ "n", 8440 },	-- Shade of Hakkar
+								{ "i", 10465 },	-- Egg of Hakkar
 							},
-							cost = { { "i", 10465, 1 } },	-- Egg of Hakkar
 						}),
 					},
 				}),
 				q(3373, {	-- The Essence of Eranikus
 					description = "Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",
-					providers = {
-						{ "i",  10454 },	-- Essence of Eranikus
-						{ "o", 148512 },	-- Essence Font
-					},
+					provider = { "o", 148512 },	-- Essence Font
+					qs = 10454,	-- Essence of Eranikus (QS!)
 					timeline = { REMOVED_4_0_3 },
 					lvl = 48,
 					groups = {
@@ -377,14 +375,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					description = "You get the Oathstone by talking to Itharius, at the cave in the SW part of Swamp of Sorrows. You must have the Chained Essence first.",
 					sourceQuest = 3373,	-- The Essence of Eranikus
 					qg = 5353,	-- Itharius
-					provider = { "i", 10589 },	-- Oathstone of Ysera's Dragonflight
+					qs = 10589,	-- Oathstone of Ysera's Dragonflight (QS!)
 					coord = { 13.7, 71.7, SWAMP_OF_SORROWS },
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 10455, 1 } },	-- Chained Essence of Eranikus
 					lvl = 48,
 					-- #if BEFORE 4.0.3
 					OnUpdate = ESSENCE_OF_ERANIKUS_PART_TWO_OnUpdate,
 					-- #endif
+					groups = {
+						objective(1, {	-- 0/1 Chained Essence of Eranikus
+							cost = {{ "i", 10455, 1 }},	-- Chained Essence of Eranikus
+						}),
+					},
 				}),
 				q(3528, {	-- The God Hakkar
 					sourceQuest = 4787,	-- The Ancient Egg
@@ -396,9 +398,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						objective(1, {	-- 0/1 Filled Egg of Hakkar
 							provider = { "i", 10662 },	-- Filled Egg of Hakkar
 							cr = 8443,	-- Avatar of Hakkar
+						}),
+						i(10662, {	-- Filled Egg of Hakkar (QI!)
 							cost = {
-								{ "i", 10465, 1 },	-- Egg of Hakkar
-								{ "i", 10663, 1 },	-- Essence of Hakkar
+								{ "i", 10465, 1 },	-- 1x Egg of Hakkar
+								{ "i", 10663, 1 },	-- 1x Essence of Hakkar
 							},
 						}),
 						i(10749),	-- Avenguard Helm
@@ -433,6 +437,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						objective(1, {	-- 0/20 Fetish of Hakkar
 							provider = { "i", 6181 },	-- Fetish of Hakkar
+							crs = {
+								5243,	-- Cursed Atal'ai
+								5261,	-- Enthralled Atal'ai
+								5263,	-- Mummified Atal'ai
+								5269,	-- Atal'ai Priest
+								5270,	-- Atal'ai Corpse Eater
+								5271,	-- Atal'ai Deathwalker
+								5273,	-- Atal'ai High Priest
+								5710,	-- Jammal'an the Prophet
+								5711,	-- Ogom the Wretched
+								8317,	-- Atal'ai Deathwalker's Spirit
+							},
 						}),
 						i(1490),	-- Guardian Talisman
 					},

@@ -1516,7 +1516,7 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6267,"La flamme qui nous anime","Exécutez les dernières volontés d’un paladin décédé.",0,72,0,157182,0
 6268,"La Plaie de la terre",,0,72,0,157182,0
 6269,Porty,"Quêtes de suivi des trésors de Porty",0,0,0,0,0
-5375,"Bienvenue à Nazjatar",,0,8,0,0,0
+126,"La fin de Gul’dan",,0,8,0,0,0
 6270,"Assauts du Vide","Plusieurs forces du Vide rivalisent pour s’imposer alors que leurs attaques se multiplient sur le bois des Chants éternels et Zul’Aman.",0,8,0,0,0
 6271,"L’équipage de Tokka",,0,72,0,0,0
 6272,"Blitz ombreux",,0,8,0,0,0
@@ -1541,14 +1541,15 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 6329,"Un lien fraternel","Aidez deux vétérans trolls à trouver et secourir une recrue en quête de vengeance",0,72,0,160871,0
 6343,"Une longue route sanglante",,0,8,0,0,0
 6352,"Les caveaux d’Atal’Utek",,0,72,0,0,0
-6355,"Radiant Screams",,0,0,0,0,0
+6355,"Cris radieux",,0,0,0,0,0
 6385,"Le labyrinthe de Kindo’jan","Suite de quêtes hebdomadaires en 6 étapes à débloquer pour obtenir 2 pièces d’armure mythiques de votre choix.",0,0,0,0,0
 6392,"Par le sang et l’honneur nous servons",,0,72,0,0,0
 6395,"Introduction de la Horde à Nazjatar",,0,0,0,0,0
 6396,"Introduction de l’Alliance à Nazjatar",,0,0,0,0,0
 6397,"Histoires de Magni de Nazjatar",,0,0,0,0,0
-6401,Azerite,,0,0,0,0,0
+6401,Azérite,,0,0,0,0,0
 6407,"Déblocage des expéditions des îles Brisées",,0,0,0,0,0
+6429,"Mantle Vault Hunts",,0,0,0,0,0
 39,"Premiers pas sur une terre inconnue",,0,8,0,0,0
 33,"Établir votre avant-poste",,0,8,0,0,0
 32,"La bataille de Shattrath",,0,8,0,0,0
@@ -1595,7 +1596,6 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 357,"Alchimie de Legion",,0,8,0,0,0
 122,Fielsang,,0,8,0,0,0
 125,"À la recherche d’Iskar",,0,8,0,0,0
-126,"La fin de Gul’dan",,0,8,0,0,0
 131,"Le stratagème de Grisetête",,0,8,0,0,0
 133,"L’épreuve de la volonté",,0,8,0,0,0
 137,"Le secret des vierges guerrières",,0,8,0,0,0
@@ -1672,6 +1672,7 @@ ID,Name_lang,Description_lang,CompletionPlayerConditionID,Flags,QuestID,PlayerCo
 941,"Expédition à Mécagone",,0,8,0,0,0
 943,"Les secrets des flots",,0,8,0,0,0
 1022,"Bienvenue à Nazjatar",,0,8,0,0,0
+5375,"Bienvenue à Nazjatar",,0,8,0,0,0
 5385,"Bienvenue à Nazjatar",,0,8,0,0,0
 982,"Du rififi à Mécagone",,0,8,0,0,0
 1202,"Introduction du domaine de congrégation",,0,8,0,0,0

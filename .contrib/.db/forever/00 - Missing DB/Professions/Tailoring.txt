@@ -104,11 +104,6 @@ r(1257489),	-- Ghostweave Mantle
 r(1257490),	-- Ghostweave Boots
 r(1257493),	-- Ghostweave Hood
 r(1277784),	--
-r(1306540),	-- Robes of Fiery Devastation
-r(1306541),	-- Mana-infused Cord
-r(1306543),	-- Fel Cape
-r(1306544),	-- Cloak of Earth and Sky
-r(1306545),	-- Felblood Soul Bag
 
 
 
@@ -187,8 +182,3 @@ r(1257489),	-- Ghostweave Mantle
 r(1257490),	-- Ghostweave Boots
 r(1257493),	-- Ghostweave Hood
 r(1277784),	--
-r(1306540),	-- Robes of Fiery Devastation
-r(1306541),	-- Mana-infused Cord
-r(1306543),	-- Fel Cape
-r(1306544),	-- Cloak of Earth and Sky
-r(1306545),	-- Felblood Soul Bag

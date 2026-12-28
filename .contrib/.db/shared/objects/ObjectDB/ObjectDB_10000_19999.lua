@@ -1072,7 +1072,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			ru = "Яйца мохового паука",
-			-- TODO: cn = "",
+			cn = "深苔蜘蛛的卵",
 			-- TODO: tw = "",
 		},
 	},

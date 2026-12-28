@@ -114,7 +114,12 @@ maproot(ARCANTINA, {
 				coord = { 45.0, 81.4, ARCANTINA },
 				groups = {
 					i(257758),	-- Empty Pouch (PQI!)
-					i(257757),	-- Sack of Fragrant Sands (QI!)
+					i(257757, {	-- Sack of Fragrant Sands (QI!)
+						cost = {
+							{ "i", 257756, 20 },	-- 20x Handful of Sand
+							{ "i", 257758, 1 },	-- 1x Empty Pouch
+						},
+					}),
 					o(607115, {	-- Loosened Sand
 						coords = {
 							{ 43.0, 50.9, VOLDUN },

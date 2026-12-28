@@ -25,7 +25,6 @@ local function ShowColorPicker(callback, color)
 			newR, newG, newB = ColorPickerFrame:GetColorRGB();
 		end
 		callback({r = newR, g = newG, b = newB, a = newA});
-		app.CallbackEvent("OnRedrawWindows")
 		settings:Refresh();
 	end
 	picker.func, picker.opacityFunc, picker.cancelFunc, picker.swatchFunc
@@ -96,7 +95,6 @@ local function CreateTextColorOption(text, key)
 		end,
 		reset = function()
 			app.Colors[key] = nil;
-			app.CallbackEvent("OnRedrawWindows")
 			settings:Refresh();
 		end,
 	};
@@ -121,7 +119,6 @@ settings.CreateColorOption = function(text, tooltip, key, usable)
 		reset = function()
 			local default = GetDefault();
 			settings:Set(key, { r = default.r, g = default.g, b = default.b, a = default.a });
-			app.CallbackEvent("OnRedrawWindows")
 		end,
 	};
 end

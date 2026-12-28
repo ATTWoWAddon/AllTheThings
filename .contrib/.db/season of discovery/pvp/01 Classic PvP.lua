@@ -614,13 +614,19 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.CLASSIC, {
 					{ 61.8, 83.8, ASHENVALE },
 				},
 				timeline = { ADDED_1_8_0 },
-				cost = {
-					{ "i", 20560, 3 },	-- Alterac Valley Mark of Honor
-					{ "i", 20559, 3 },	-- Arathi Basin Mark of Honor
-					{ "i", 20558, 3 },	-- Warsong Gulch Mark of Honor
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 51,
+				groups = {
+					objective(1, {	-- 0/3 Alterac Valley Mark of Honor
+						cost = {{ "i", 20560, 3 }},	-- 3x Alterac Valley Mark of Honor
+					}),
+					objective(2, {	-- 0/3 Arathi Basin Mark of Honor
+						cost = {{ "i", 20559, 3 }},	-- 3x Arathi Basin Mark of Honor
+					}),
+					objective(3, {	-- 0/3 Warsong Gulch Mark of Honor
+						cost = {{ "i", 20558, 3 }},	-- 3x Warsong Gulch Mark of Honor
+					}),
+				},
 			}),
 			q(8385, {	-- Concerted Efforts
 				sourceQuest = 8371,	-- Concerted Efforts
@@ -634,14 +640,20 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.CLASSIC, {
 					{ 61.8, 83.8, ASHENVALE },
 				},
 				timeline = { ADDED_1_8_0 },
-				cost = {
-					{ "i", 20560, 3 },	-- Alterac Valley Mark of Honor
-					{ "i", 20559, 3 },	-- Arathi Basin Mark of Honor
-					{ "i", 20558, 3 },	-- Warsong Gulch Mark of Honor
-				},
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 51,
+				groups = {
+					objective(1, {	-- 0/3 Alterac Valley Mark of Honor
+						cost = {{ "i", 20560, 3 }},	-- 3x Alterac Valley Mark of Honor
+					}),
+					objective(2, {	-- 0/3 Arathi Basin Mark of Honor
+						cost = {{ "i", 20559, 3 }},	-- 3x Arathi Basin Mark of Honor
+					}),
+					objective(3, {	-- 0/3 Warsong Gulch Mark of Honor
+						cost = {{ "i", 20558, 3 }},	-- 3x Warsong Gulch Mark of Honor
+					}),
+				},
 			}),
 			q(8367, {	-- For Great Honor
 				qg = 15350,	-- Horde Warbringer
@@ -654,13 +666,19 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.CLASSIC, {
 					{ 46.7, 8.4, THE_BARRENS },
 				},
 				timeline = { ADDED_1_8_0 },
-				cost = {
-					{ "i", 20560, 3 },	-- Alterac Valley Mark of Honor
-					{ "i", 20559, 3 },	-- Arathi Basin Mark of Honor
-					{ "i", 20558, 3 },	-- Warsong Gulch Mark of Honor
-				},
 				races = HORDE_ONLY,
 				lvl = 51,
+				groups = {
+					objective(1, {	-- 0/3 Warsong Gulch Mark of Honor
+						cost = {{ "i", 20558, 3 }},	-- 3x Warsong Gulch Mark of Honor
+					}),
+					objective(2, {	-- 0/3 Arathi Basin Mark of Honor
+						cost = {{ "i", 20559, 3 }},	-- 3x Arathi Basin Mark of Honor
+					}),
+					objective(3, {	-- 0/3 Alterac Valley Mark of Honor
+						cost = {{ "i", 20560, 3 }},	-- 3x Alterac Valley Mark of Honor
+					}),
+				},
 			}),
 			q(8388, {	-- For Great Honor
 				sourceQuest = 8367,	-- For Great Honor
@@ -674,14 +692,20 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.CLASSIC, {
 					{ 46.7, 8.4, THE_BARRENS },
 				},
 				timeline = { ADDED_1_8_0 },
-				cost = {
-					{ "i", 20560, 3 },	-- Alterac Valley Mark of Honor
-					{ "i", 20559, 3 },	-- Arathi Basin Mark of Honor
-					{ "i", 20558, 3 },	-- Warsong Gulch Mark of Honor
-				},
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 51,
+				groups = {
+					objective(1, {	-- 0/3 Alterac Valley Mark of Honor
+						cost = {{ "i", 20560, 3 }},	-- 3x Alterac Valley Mark of Honor
+					}),
+					objective(2, {	-- 0/3 Arathi Basin Mark of Honor
+						cost = {{ "i", 20559, 3 }},	-- 3x Arathi Basin Mark of Honor
+					}),
+					objective(3, {	-- 0/3 Warsong Gulch Mark of Honor
+						cost = {{ "i", 20558, 3 }},	-- 3x Warsong Gulch Mark of Honor
+					}),
+				},
 			}),
 		}),
 	},

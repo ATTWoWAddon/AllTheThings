@@ -8,9 +8,9 @@ createLocalizationString({
 		es = "Toma un selfie usando tu ",
 		mx = "Toma un selfie usando tu ",
 		fr = "Prenez un selfie en utilisant votre ",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
+		it = "Scatta un selfie usando il tuo ",	-- TODO: verify it.
+		ko = "다음을 사용하여 셀카 찍기: ",	-- TODO: verify it.
+		pt = "Tire uma selfie usando sua ",	-- TODO: verify it.
 		ru = "Сделайте селфи, используя вашу ",
 		cn = "使用您的自拍 ",
 		tw = "拍攝自拍照：使用你的 ",

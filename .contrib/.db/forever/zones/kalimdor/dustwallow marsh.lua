@@ -368,14 +368,18 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				qi = 7516,	-- Tabetha's Instructions
 				coord = { 46.0, 57.0, MAP.DUSTWALLOW_MARSH },
 				maps = { MAP.ARATHI_HIGHLANDS },
-				cost = { { "i", 1529, 1 } },	-- Jade
 				classes = { MAGE },
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Jade
+						cost = {{ "i", 1529, 1 }},	-- Jade
+					}),
 					objective(2, {	-- 0/1 Bolt Charged Bramble
-						provider = { "i", 7272 },	-- Bolt Charged Bramble
+						providers = {
+							{ "i", 7272 },	-- Bolt Charged Bramble
+							{ "i", 7273 },	-- Witherbark Totem Stick
+						},
 						coord = { 52.0, 51.0, MAP.ARATHI_HIGHLANDS },
-						cost = { { "i", 7273, 10 } },	-- Witherbark Totem Stick
 						crs = {
 							2554,	-- Witherbark Axe Thrower
 							2558,	-- Witherbark Berserker
@@ -410,9 +414,11 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				sourceQuest = 1206,	-- Jarl Needs Eyes
 				qg = 4792,	-- "Swamp Eye" Jarl
 				coord = { 55.4, 26.2, MAP.DUSTWALLOW_MARSH },
-				cost = { { "i", 3853, 1 } },	-- Moonsteel Broadsword
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Moonsteel Broadsword
+						cost = {{ "i", 3853, 1 }},	-- Moonsteel Broadsword
+					}),
 					i(5016),	-- Artisan's Trousers
 					i(9622),	-- Reedknot Ring
 					i(270052, {	-- Swamp Ring
@@ -467,10 +473,8 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				lvl = 30,
 			}),
 			q(1252, {	-- Lieutenant Paval Reethe (1/2) [A]
-				providers = {
-					{ "o", 21042 },	-- Theramore Guard Badge
-					{ "i", 5950 },	-- Reethe's Badge
-				},
+				provider = { "o", 21042 },	-- Theramore Guard Badge
+				qi = 5950,	-- Reethe's Badge (PQI!)
 				coord = { 29.8, 48.2, MAP.DUSTWALLOW_MARSH },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
@@ -483,10 +487,8 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				lvl = 30,
 			}),
 			q(1269, {	-- Lieutenant Paval Reethe [H]
-				providers = {
-					{ "o", 21042 },	-- Theramore Guard Badge
-					{ "i", 5950 },	-- Reethe's Badge (QI!) not prov
-				},
+				provider = { "o", 21042 },	-- Theramore Guard Badge
+				qi = 5950,	-- Reethe's Badge (QI!) not prov (PQI!)
 				coord = { 29.8, 48.2, MAP.DUSTWALLOW_MARSH },
 				races = HORDE_ONLY,
 				lvl = 30,
@@ -710,9 +712,13 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 			q(1218, {	-- Soothing Spices (Classic) / Marsh Frog Legs (TBC+)
 				qg = 4792,	-- "Swamp Eye" Jarl
 				coord = { 55.4, 26.2, MAP.DUSTWALLOW_MARSH },
-				cost = { { "i", 3713, 3 } },	-- Soothing Spices
 				lvl = 30,
-				groups = { i(6807) },	-- Frog Leg Stew
+				groups = {
+					objective(1, {	-- 0/3 Soothing Spices
+						cost = {{ "i", 3713, 3 }},	-- 3x Soothing Spices
+					}),
+					i(6807),	-- Frog Leg Stew
+				},
 			}),
 			{	-- Stinky's Escape
 				allianceQuestData = q(1222),	-- Stinky's Escape [A]
@@ -756,19 +762,15 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				},
 			}),
 			q(1253, {	-- The Black Shield (1/3) [A]
-				providers = {
-					{ "o", 20992 },	-- Black Shield
-					{ "i", 5919 },	-- Blackened Iron Shield (QI!) not prov
-				},
+				provider = { "o", 20992 },	-- Black Shield
+				qi = 5919,	-- Blackened Iron Shield (QI!) not prov (PQI!)
 				coord = { 29.6, 48.5, MAP.DUSTWALLOW_MARSH },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
 			}),
 			q(1251, {	-- The Black Shield (1/4) [H]
-				providers = {
-					{ "o", 20992 },	-- Black Shield
-					{ "i", 5919 },	-- Blackened Iron Shield (QI!) not prov
-				},
+				provider = { "o", 20992 },	-- Black Shield
+				qi = 5919,	-- Blackened Iron Shield (QI!) not prov (PQI!)
 				coord = { 29.6, 48.5, MAP.DUSTWALLOW_MARSH },
 				races = HORDE_ONLY,
 				lvl = 30,
@@ -914,10 +916,8 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				},
 			}),
 			q(1238, {	-- The Lost Report
-				providers = {
-					{ "o", 20985 },	-- Loose Dirt
-					{ "i", 5917 },	-- Spy's Report (QI!) not prov
-				},
+				provider = { "o", 20985 },	-- Loose Dirt
+				qi = 5917,	-- Spy's Report (QI!) not prov (PQI!)
 				coord = { 55.4, 26.0, MAP.DUSTWALLOW_MARSH },
 				races = HORDE_ONLY,
 				lvl = 30,
@@ -974,20 +974,16 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				},
 			}),
 			q(1219, {	-- The Orc Report
-				providers = {
-					{ "o", 20985 },	-- Loose Dirt
-					{ "i", 5917 },	-- Spy's Report (QI!) not prov
-				},
+				provider = { "o", 20985 },	-- Loose Dirt
+				qi = 5917,	-- Spy's Report (QI!) not prov (PQI!)
 				coord = { 55.4, 26.0, MAP.DUSTWALLOW_MARSH },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
 			}),
 			q(1239, {	-- The Severed Head
 				sourceQuest = 1238,	-- The Lost Report
-				providers = {
-					{ "o", 20985 },	-- Loose Dirt
-					{ "i", 5918 },	-- Defiant Orc Head
-				},
+				provider = { "o", 20985 },	-- Loose Dirt
+				qi = 5918,	-- Defiant Orc Head (PQI!)
 				coord = { 55.4, 26.0, MAP.DUSTWALLOW_MARSH },
 				races = HORDE_ONLY,
 				lvl = 30,
@@ -1096,6 +1092,9 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					{ 64.4, 28.6, MAP.DUSTWALLOW_MARSH },
 				},
 				groups = {
+					i(285283, {	-- Serrated Axes
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(285095, {	-- Twitching Eye
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
@@ -1119,6 +1118,9 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					i(285100, {	-- Serrated Raptor Teeth
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
+					i(285283, {	-- Serrated Axes
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(14231, {	-- Drogoth the Roamer
@@ -1130,6 +1132,9 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					{ 42.8, 22.0, MAP.DUSTWALLOW_MARSH },
 				},
 				groups = {
+					i(285283, {	-- Serrated Axes
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(285089, {	-- Swamp Roamer's Band
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
@@ -1220,6 +1225,18 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					i(16113),	-- Manual: Mageweave Bandage (RECIPE!)
 				},
 			}),
+			n(4896, {	-- Charity Mipsy <General Goods>
+				coord = { 67.4, 51.4, MAP.DUSTWALLOW_MARSH },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(6567, {	-- Ghok'kah <Tailoring Supplies>
 				coord = { 35.2, 30.8, MAP.DUSTWALLOW_MARSH, },
 				races = HORDE_ONLY,
@@ -1283,6 +1300,10 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 			n(4892, {	-- Jensen Farran <Hunter Trainer & Bowyer> [CATA+] / <Bowyer>
 				coord = { 67.8, 49.8, MAP.DUSTWALLOW_MARSH },
 				races = ALLIANCE_ONLY,
+				sym = {{"select","itemID",
+					3027,	-- Heavy Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11305, {	-- Dense Shortbow
 						isLimited = true,
@@ -1379,6 +1400,14 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 					}),
 				},
 			}),
+			n(4889, {	-- Torq Ironblast <Gunsmith>
+				coord = { 67.4, 48.0, MAP.DUSTWALLOW_MARSH },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3024,	-- BKP 2700 "Enforcer"
+					3023,	-- Large Bore Blunderbuss
+				}},
+			}),
 			n(4899, {	-- Uma Bartulm <Herbalism & Alchemy Supplies>
 				coord = { 64.0, 47.6, MAP.DUSTWALLOW_MARSH },
 				races = ALLIANCE_ONLY,
@@ -1389,6 +1418,10 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 			n(9552, {	-- Zanara <Bowyer>
 				coord = { 35.6, 30.2, MAP.DUSTWALLOW_MARSH, },
 				races = HORDE_ONLY,
+				sym = {{"select","itemID",
+					3027,	-- Heavy Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11305, {	-- Dense Shortbow
 						isLimited = true,

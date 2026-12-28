@@ -6,6 +6,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			en = "Centaur Supplies",
 		},
 	},
+[602732] = {
+		readable = "Crystalline Vessel",
+		model = 5770750,
+		text = {
+			en = "Crystalline Vessel",
+		},
+	},
 [602759] = {
 		readable = "Ka'dani Spear",
 		model = 6252866,
@@ -57,6 +64,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "鬧鬼的武器架",
 		},
 	},
+[605196] = {
+		readable = "Mature Blood Petal",
+		model = 6210875,
+		text = {
+			en = "Mature Blood Petal",
+		},
+	},
+[605198] = {
+		readable = "Specialized Liver",
+		model = 337613,
+		text = {
+			en = "Specialized Liver",
+		},
+	},
 [607115] = {
 		readable = "Loosened Sand",
 		model = 2059166,
@@ -86,6 +107,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 		model = 195052,
 		text = {
 			en = "Pylon Shard",
+		},
+	},
+[609858] = {
+		readable = "Budget Friendly",
+		model = 1694534,
+		text = {
+			en = "Budget Friendly",
 		},
 	},
 [609862] = {

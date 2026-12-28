@@ -689,7 +689,10 @@ root(ROOTS.Holidays, skyriding(applyevent(EVENTS.DRAGONRIDING_CUP, n(DRAGONRIDIN
 			n(QUESTS, {
 				q(77840, {	-- The Eastern Kingdoms Cup Begins
 					provider = { "n", 199261 },	-- Holiday Enthusiast
-					coord = { 55.0, 37.7, VALDRAKKEN },
+					coords = {
+						{ 31.3, 65.9, VALDRAKKEN },
+						{ 55.0, 37.7, VALDRAKKEN },
+					},
 					isBreadcrumb = true,
 					repeatable = true,
 				}),

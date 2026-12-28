@@ -90,6 +90,8 @@ i(18160, 9513);		-- Thistle Tea [REMOVED: 6.0.2, ADDED: 7.1.0]
 i(16767, 20626);	-- Undermine Clam Chowder
 i(728, 2543);		-- Westfall Stew
 i(17201, 21144);	-- Winter Veil Egg Nog[5.4.1+] / Egg Nog
+i(232437, 470359);	-- Darkclaw Bisque [ADDED: 1.15.5]
+i(232443, 470370);	-- Smoked Redgill [ADDED: 1.15.5]
 --- QUEST ---
 i(0, 24801);		-- Smoked Desert Dumplings
 --- SPECIAL ---

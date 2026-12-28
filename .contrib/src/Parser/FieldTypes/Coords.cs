@@ -173,34 +173,64 @@ namespace ATT.FieldTypes
 			}
 		}
 
+		/// <summary>
+		/// Exports the points without tables for their maps: each point is one number which holds its map as well
+		/// (see <see cref="Coord.TryPack"/>), sorted by map, X and Y. A single point exports the number itself, more export a list.
+		/// A point which can't be packed exports as { X, Y, MapID }, always within a list.
+		/// The addon reads all of these through app.EachCoord (lib/Table.lua), so change both together.
+		/// </summary>
 		public object AsExportType()
 		{
 			var sortedList = new List<Coord>(_coords);
 			sortedList.Sort();
 
-			var coordsByMapID = new Dictionary<long, object>();
+			var points = new List<object>(sortedList.Count);
 			foreach (var coord in sortedList)
 			{
-				if (!coordsByMapID.TryGetValue(coord.MapID, out var coordsObj))
-				{
-					coordsByMapID[coord.MapID] = coordsObj = new List<object>();
-				}
-				if (coordsObj is List<object> coordsForMapID)
-				{
-					coordsForMapID.Add(new List<object> { coord.X, coord.Y });
-				}
+				points.Add(coord.TryPack(out long packed) ? (object)packed : new List<object> { coord.X, coord.Y, coord.MapID });
 			}
-			return coordsByMapID;
+			return points.Count == 1 && points[0] is long ? points[0] : points;
+		}
 
-			/*
-			// Old Format
-			var list = new List<object>();
-			foreach (var coord in sortedList)
+		/// <summary>
+		/// Converts one area of ExportDB.ExplorationAreaPositionDB, { [mapID] = { { X, Y }, ... } }, to the format of <see cref="AsExportType"/>.
+		/// The harvested source files stay by map; only the compiled database is packed.
+		/// </summary>
+		public static object PackExplorationArea(object area)
+		{
+			var coords = new Coords(new Dictionary<string, object>());
+			if (area is Dictionary<long, object> byMap)
 			{
-				list.Add(new List<object> { coord.X, coord.Y, coord.MapID });
+				foreach (var pair in byMap) coords.MergePoints((int)pair.Key, pair.Value);
 			}
-			return list;
-			*/
+			else if (area is List<object> list)
+			{
+				// Lua keys which start at 1 arrive as a list, which here means map 1
+				for (int i = 0; i < list.Count; i++) coords.MergePoints(i + 1, list[i]);
+			}
+			else
+			{
+				LogError($"Invalid Format for exploration positions: {ToJSON(area)}");
+			}
+			return coords.AsExportType();
+		}
+
+		private void MergePoints(int mapID, object points)
+		{
+			if (points is List<object> list && list.All(p => p is List<object> xy && xy.Count == 2))
+			{
+				foreach (List<object> xy in list)
+				{
+					if (xy[0].TryConvert(out double x) && xy[1].TryConvert(out double y))
+					{
+						Merge(new Coord { X = (float)x, Y = (float)y, MapID = mapID });
+						continue;
+					}
+					LogError($"Invalid exploration position on map {mapID}: {ToJSON(xy)}");
+				}
+				return;
+			}
+			LogError($"Invalid exploration positions on map {mapID}: {ToJSON(points)}");
 		}
 
 		public void Validate()
@@ -282,6 +312,22 @@ namespace ATT.FieldTypes
 		}
 
 		public override string ToString() => $"[{X},{Y},{MapID}]";
+
+		/// <summary>
+		/// Packs the point into one number: MapID, then X * 100 and Y * 100 with 5 digits each.
+		/// { 51.84, 48.53, 2393 } is 2393 05184 04853, so 23930518404853.
+		/// Fails without losing anything for values outside of 0 to 100 or with more than 2 decimals.
+		/// </summary>
+		public bool TryPack(out long packed)
+		{
+			packed = 0;
+			// decimal keeps the digits the source has (a float of 51.84 is 51.8400001...)
+			decimal x = (decimal)X * 100, y = (decimal)Y * 100;
+			if (x < 0 || y < 0 || x > 10000 || y > 10000 || x != decimal.Truncate(x) || y != decimal.Truncate(y)) return false;
+
+			packed = MapID * 10000000000L + (long)x * 100000 + (long)y;
+			return true;
+		}
 
 		public bool Validate() =>
 			// apparently we have a couple valid use cases of negative coords

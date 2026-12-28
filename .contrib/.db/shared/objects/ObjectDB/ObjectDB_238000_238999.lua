@@ -284,7 +284,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "상자",
 			pt = "Caixote",
 			ru = "Ящик",
-			-- TODO: cn = "",
+			cn = "板条箱",
 			-- TODO: tw = "",
 		},
 	},

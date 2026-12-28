@@ -367,30 +367,68 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(46503, {	-- Tomb of Sargeras: A Lesson in Pain
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Erdu'val slain
+							provider = { "n", 120020 },	-- Erdu'val
+						}),
+					},
 				}),
 				q(46508, {	-- Tomb of Sargeras: Azshara's Reach
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Warlord Darjah slain
+							provider = { "n", 120003 },	-- Warlord Darjah
+						}),
+					},
 				}),
 				q(46504, {	-- Tomb of Sargeras: Crushing Depths
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Kelpfist slain
+							provider = { "n", 120021 },	-- Kelpfist
+						}),
+					},
 				}),
 				q(46502, {	-- Tomb of Sargeras: Hand of the Legion
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Dresanoth slain
+							providers = {
+								{ "n", 120012 },	-- Dresanoth
+								{ "n", 121236 },	-- Dresanoth
+							},
+						}),
+					},
 				}),
 				q(46500, {	-- Tomb of Sargeras: Legend of the Deep
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Deepmaw slain
+							provider = { "n", 120022 },	-- Deepmaw
+						}),
+					},
 				}),
 				q(46506, {	-- Tomb of Sargeras: Life After Death
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Ryul the Fading slain
+							provider = { "n", 120019 },	-- Ryul the Fading
+						}),
+					},
 				}),
 				q(46505, {	-- Tomb of Sargeras: Lost But Not Forgotten
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Naisha slain
+							provider = { "n", 120009 },	-- Naisha
+						}),
+					},
 				}),
 				q(46507, {	-- Tomb of Sargeras: The Dread Stalker
 					isWorldQuest = true,
@@ -504,7 +542,12 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 							47727,	-- Tomb of Sargeras: Aegwynn's Path (Mythic)
 						},
 						qg = 119723,	-- Image of Aegwynn
-						qi = 151248,	-- Fragment of the Guardian's Seal (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Fragment of the Guardian's Seal
+								provider = { "i", 151248 },	-- Fragment of the Guardian's Seal
+								cr = 118289,	-- Maiden of Vigilance
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({}),
@@ -531,7 +574,12 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						description = "Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
 						altQuests = { 47727 },	-- Tomb of Sargeras: Aegwynn's Path (Mythic)
 						qg = 119723,	-- Image of Aegwynn
-						qi = 151249,	-- Fragment of the Guardian's Seal (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Fragment of the Guardian's Seal
+								provider = { "i", 151249 },	-- Fragment of the Guardian's Seal
+								cr = 118289,	-- Maiden of Vigilance
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({}),
@@ -551,7 +599,12 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						description = "Finishing this quest will grant you access to Maiden of Vigilance after killing Goroth on Mythic difficulty each week.\n",
 						altQuests = { 47727 },	-- Tomb of Sargeras: Aegwynn's Path (Mythic)
 						qg = 119723,	-- Image of Aegwynn
-						qi = 151250,	-- Fragment of the Guardian's Seal (QI!)
+						groups = {
+							objective(1, {	-- 0/4 Fragment of the Guardian's Seal
+								provider = { "i", 151250 },	-- Fragment of the Guardian's Seal
+								cr = 118289,	-- Maiden of Vigilance
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({}),

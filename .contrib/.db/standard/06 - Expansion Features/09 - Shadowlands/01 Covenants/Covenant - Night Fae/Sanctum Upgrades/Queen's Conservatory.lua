@@ -178,22 +178,47 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									q(62624, {	-- The Queen's Conservatory
 										provider = { "n", 173171 },	-- Conservator Starry Night
 										coord = { 56.0, 68.2, THE_ROOTS },
+										groups = {
+											objective(2, {	-- 0/1 Queen's Conservatory activated
+												provider = { "o", 364973 },	-- Fae Scroll
+												coord = { 52.6, 66.8, THE_ROOTS },
+											}),
+										},
 									}),
 									q(63046, {	-- The End and the Beginning
 										sourceQuests = { 62624 },	-- The Queen's Conservatory
 										provider = { "n", 173171 },	-- Conservator Starry Night
 										coord = { 56.0, 68.2, THE_ROOTS },
+										groups = {
+											objective(1, {	-- 0/1 Speak to the Winter Queen
+												provider = { "n", 156634 },	-- Winter Queen
+												coord = { 45.4, 65.6, ARDENWEALD },
+											}),
+											objective(2, {	-- 0/1 Speak with Starry Night
+												provider = { "n", 173171 },	-- Conservator Starry Night <Queen's Conservatory>
+												coord = { 55.6, 67.8, THE_ROOTS },
+											}),
+										},
 									}),
 									q(59862, {	-- A Savior for Lost Souls
 										sourceQuests = { 63046 },	-- The End and the Beginning
 										provider = { "n", 166476 },	-- Warden Casad
 										coord = { 69.9, 44.7, 1662 },	-- Queen's Conservatory
+										groups = {
+											objective(1, {	-- 0/1 Walk with the Warden to the grove
+												provider = { "n", 166476 },	-- Warden Casad <Queen's Conservatory>
+											}),
+										},
 									}),
 									q(59872, {	-- How to Save a God
 										sourceQuests = { 59862 },	-- A Savior for Lost Souls
 										provider = { "n", 166476 },	-- Warden Casad
 										coord = { 33.4, 62.0, 1662 },	-- Queen's Conservatory
+										qi = 177953,	-- Untamed Spirit (PQI!)
 										groups = {
+											objective(1, {	-- 0/1 Plant the seed in the Wildseed
+												provider = { "n", 165466 },	-- Wildseed of Regrowth
+											}),
 											i(177953),	-- Untamed Spirit
 										},
 									}),
@@ -201,6 +226,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										sourceQuests = { 59872 },	-- How to Save a God
 										provider = { "n", 166476 },	-- Warden Casad
 										coord = { 33.4, 62.0, 1662 },	-- Queen's Conservatory
+										groups = {
+											objective(1, {	-- 0/1 Release the spirit from the wildseed
+												provider = { "n", 165466 },	-- Wildseed of Regrowth
+											}),
+										},
 									}),
 									q(59999, {	-- Rebirth of the Grove
 										sourceQuests = { 59873 },	-- Greeting a God
@@ -242,12 +272,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										provider = { "n", 174329 },	-- Falir the Shifting
 										coord = { 24.0, 53.3, 1662 },
 										cost = { { "i", 183704, 1 } },	-- Shifting Spirit of Knowledge
+										groups = {
+											objective(1, {	-- 0/1 Speak to Falir
+												provider = { "n", 174274 },	-- Falir the Shifting <Ancient Deity>
+											}),
+											objective(2, {	-- 0/1 Sample an Essence of Bastion
+												provider = { "n", 166785 },	-- Essence of Bastion
+											}),
+											objective(3, {	-- 0/1 Sample an Essence of Maldraxxus
+												provider = { "n", 166790 },	-- Essence of Maldraxxus
+											}),
+											objective(4, {	-- 0/1 Sample an Essence of Revendreth
+												provider = { "n", 166789 },	-- Essence of Revendreth
+											}),
+											objective(5, {	-- 0/1 Sample an Essence of Ardenweald
+												provider = { "n", 166781 },	-- Essence of Ardenweald
+											}),
+										},
 									}),
 									q(59871, {	-- Catalyze This
 										sourceQuests = { 59999 },	-- Rebirth of the Grove
 										provider = { "n", 166476 },	-- Warden Casad
 										coord = { 33.4, 62.0, 1662 },
+										qi = 184779,	-- Temporal Leaves (PQI!)
 										groups = {
+											objective(1, {	-- 0/1 Use the catalyst on the catalyst plot
+												provider = { "n", 165480 },	-- Anima Catalyst Plot
+											}),
 											i(184779),	-- Temporal Leaves
 										},
 									}),
@@ -439,6 +490,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										provider = { "n", 174508 },	-- Ohm of Meditation
 										coord = { 25.6, 47.5, 1662 },
 										groups = {
+											objective(1, {	-- 0/1 Find the new meditation spot in the Garden
+												provider = { "n", 174507 },	-- Ohm of Meditation <Ancient Deity>
+											}),
 											i(183856),	-- Mystical Orb of Meditation (TOY!)
 										},
 									}),
@@ -477,18 +531,36 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 26.0, 63.8, 1662 },
 										maps = { FROSTFIRE_RIDGE },
 										cost = { { "i", 183806, 1 } },	-- 1x Energetic Spirit of Curiosity
+										groups = {
+											objective(1, {	-- 0/1 Commune with the remains in Frostfire
+												provider = { "o", 358566 },	-- Remains
+												coord = { 51.7, 30.0, FROSTFIRE_RIDGE },
+											}),
+										},
 									}),
 									q(62629, {	-- All Spirits Great and Small (2)
 										sourceQuests = { 62627 },	-- All Spirits Great and Small (1)
 										provider = { "n", 174511 },	-- Lia the Curious
 										coord = { 26.0, 63.8, 1662 },
 										maps = { KUN_LAI_SUMMIT },
+										groups = {
+											objective(1, {	-- 0/1 Commune with the remains in Kun-Lai Summit
+												provider = { "o", 358567 },	-- Remains
+												coord = { 62.7, 79.3, KUN_LAI_SUMMIT },
+											}),
+										},
 									}),
 									q(62630, {	-- All Spirits Great and Small (3)
 										sourceQuests = { 62629 },	-- All Spirits Great and Small (2)
 										provider = { "n", 174511 },	-- Lia the Curious
 										coord = { 26.0, 63.8, 1662 },
 										maps = { TIRAGARDE_SOUND },
+										groups = {
+											objective(1, {	-- 0/1 Commune with the remains in Tiragarde Sound
+												provider = { "o", 358568 },	-- Remains
+												coord = { 62.4, 23.7, TIRAGARDE_SOUND },
+											}),
+										},
 									}),
 								}),
 							},

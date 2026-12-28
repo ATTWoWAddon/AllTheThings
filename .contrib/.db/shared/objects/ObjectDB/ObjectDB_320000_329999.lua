@@ -5243,7 +5243,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ko = "억제 수정",
 			pt = "Cristal Inibidor",
 			ru = "Кристалл-подавитель",
-			-- TODO: cn = "",
+			cn = "抑制水晶",
 			-- TODO: tw = "",
 		},
 	},

@@ -61,7 +61,7 @@ namespace ATT
 				CollectionState state;
 				for (long i = Math.Max(2, currentKey), count = keys.Last() + 1; i < count; ++i)
 				{
-					builder.AppendLine().Append(TryGetValue(i, out state) ? (int)state : 0);
+					builder.Append(CsvExport.NewLine).Append(TryGetValue(i, out state) ? (int)state : 0);
 				}
 			}
 			else
@@ -70,8 +70,7 @@ namespace ATT
 				builder.Append(0).Append(',').Append(PartialTotal.Value).Append(',').Append(Total.Value);
 			}
 
-			// Write the Data to a file.
-			System.IO.File.WriteAllText(filename, builder.ToString());
+			CsvExport.WriteFile(filename, builder.ToString());
 		}
 
 		/// <summary>
@@ -144,7 +143,7 @@ namespace ATT
 				CollectionState state;
 				for (long i = Math.Max(2, currentKey), count = keys.Last() + 1; i < count; ++i)
 				{
-					builder.AppendLine().Append(TryGetValue(i, out state) ? (int)state : 0);
+					builder.Append(CsvExport.NewLine).Append(TryGetValue(i, out state) ? (int)state : 0);
 				}
 			}
 			else

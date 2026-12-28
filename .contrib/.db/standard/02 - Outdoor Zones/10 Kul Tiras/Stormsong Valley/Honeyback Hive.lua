@@ -27,7 +27,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				}),
 				n(QUESTS, {
 					q(56473, {	-- Envenomed Spider Fang
-						provider = { "i", 169656 },	-- Envenomed Spider Fang
+						qs = 169656,	-- Envenomed Spider Fang (QS!)
 						races = ALLIANCE_ONLY,
 						isWeekly = true,
 						-- cr = 155172,	-- Trapdoor Bee Hunter
@@ -36,7 +36,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						},
 					}),
 					q(56474, {	-- Hivekiller Stinger
-						provider = { "i", 169655 },	-- Hivekiller Stinger
+						qs = 169655,	-- Hivekiller Stinger (QS!)
 						races = ALLIANCE_ONLY,
 						isWeekly = true,
 						-- cr = 155171,	-- The Hivekiller
@@ -45,7 +45,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						},
 					}),
 					q(56092, {	-- Hivethief's Jelly Stash
-						provider = { "i", 169657 },	-- Hivethief's Jelly Stash
+						qs = 169657,	-- Hivethief's Jelly Stash (QS!)
 						races = ALLIANCE_ONLY,
 						isWeekly = true,
 						-- cr = 155055,	-- Gurg the Hivethief
@@ -58,13 +58,17 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						coord = { 62.5, 26.3, STORMSONG_VALLEY },
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/1 Speak to Barry
+								provider = { "n", 153393 },	-- Barry <Beekeeper>
+								coord = { 62.8, 26.8, STORMSONG_VALLEY },
+							}),
 							i(170069, {	-- Honeyback Harvester (MOUNT!)
 								races = ALLIANCE_ONLY,
 							}),
 						},
 					}),
 					q(56144, {	-- Old Nasha's Paw
-						provider = { "i", 169659 },	-- Old Nasha's Paw
+						qs = 169659,	-- Old Nasha's Paw (QS!)
 						races = ALLIANCE_ONLY,
 						isWeekly = true,
 						-- cr = 155176,	-- Old Nasha
@@ -73,7 +77,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						},
 					}),
 					q(56475, {	-- Spiral Yeti Horn
-						provider = { "i", 169654 },	-- Spiral Yeti Horn
+						qs = 169654,	-- Spiral Yeti Horn (QS!)
 						races = ALLIANCE_ONLY,
 						isWeekly = true,
 						-- cr = 155059,	-- Yorag the Jelly Feaster
@@ -82,15 +86,13 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 						},
 					}),
 					q(57670, {	-- Unbeelievable Quality
-						providers = {
-							{ "i", 173533 },	-- Collected Tidebloom Honey
-							{ "i", 172383 },	-- Collected Tidebloom Honey (changes to this version after you get your mount)
-						},
+						provider = { "i", 173533 },	-- Collected Tidebloom Honey
+						qs = 172383,	-- Collected Tidebloom Honey (changes to this version after you get your mount) (QS!)
 						races = ALLIANCE_ONLY,
 						isWeekly = true,
 					}),
 					q(56091, {	-- Usurper's Scent Gland
-						provider = { "i", 169658 },	-- Usurper's Scent Gland
+						qs = 169658,	-- Usurper's Scent Gland (QS!)
 						races = ALLIANCE_ONLY,
 						isWeekly = true,
 						-- cr = 155173,	-- Honeyback Usurper

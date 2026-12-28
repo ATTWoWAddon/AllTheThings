@@ -81,7 +81,7 @@ namespace ATT
 			var builder = new StringBuilder();
 			Export(builder);
 			Directory.CreateDirectory(directory);
-			File.WriteAllText(Path.Combine(directory, "Summary.csv"), builder.ToString());
+			CsvExport.WriteFile(Path.Combine(directory, "Summary.csv"), builder.ToString());
 
 			// Export all of the associated Data tables.
 			foreach (var fieldInfo in GetType().GetFields())
@@ -90,7 +90,7 @@ namespace ATT
 				{
 					builder.Clear();
 					((Container)fieldInfo.GetValue(this)).Export(builder);
-					File.WriteAllText(Path.Combine(directory, fieldInfo.Name + ".csv"), builder.ToString());
+					CsvExport.WriteFile(Path.Combine(directory, fieldInfo.Name + ".csv"), builder.ToString());
 				}
 			}
 		}
@@ -114,7 +114,7 @@ namespace ATT
 			var i = 0;
 			foreach (var key in keys)
 			{
-				if (i++ > 0) builder.AppendLine();
+				if (i++ > 0) builder.Append(CsvExport.NewLine);
 				var container = (Container)temp[key].GetValue(this);
 				builder.Append(key).Append(',').Append(container.PartialTotal.Value).Append(',').Append(container.Total.Value);
 			}

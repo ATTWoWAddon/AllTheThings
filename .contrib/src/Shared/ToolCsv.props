@@ -1,0 +1,28 @@
+<Project>
+  <!--
+    Parser and CSVCleaner install into the same .tools directory. Both need
+    identical CsvHelper and Microsoft.Bcl.AsyncInterfaces DLLs and XML files
+    regardless of build order. The NuGet workflow ships the MiniJson Parser
+    copies after the Wago checks verify that the two tools agree.
+  -->
+  <ItemGroup>
+    <Compile Include="$(MSBuildThisFileDirectory)CsvInput.cs" Link="Shared\CsvInput.cs" />
+    <!--
+      Restore the packages to get their paths, then select netstandard2.0
+      explicitly. NuGet's default selection would give the two target
+      frameworks different assemblies with the same file names.
+    -->
+    <PackageReference Include="CsvHelper" GeneratePathProperty="true" ExcludeAssets="compile;runtime;analyzers" />
+    <Reference Include="CsvHelper" HintPath="$(PkgCsvHelper)/lib/netstandard2.0/CsvHelper.dll" Private="true" />
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" GeneratePathProperty="true" ExcludeAssets="compile;runtime" />
+    <Reference Include="Microsoft.Bcl.AsyncInterfaces" HintPath="$(PkgMicrosoft_Bcl_AsyncInterfaces)/lib/netstandard2.0/Microsoft.Bcl.AsyncInterfaces.dll" Private="true" />
+  </ItemGroup>
+  <!--
+    Excluding the framework-specific assets also excludes their transitive libraries.
+    Only the .NET Framework Parser needs these two packages at runtime.
+  -->
+  <ItemGroup Condition="'$(TargetFramework)' == 'net481'">
+    <PackageReference Include="System.Memory" />
+    <PackageReference Include="System.Threading.Tasks.Extensions" />
+  </ItemGroup>
+</Project>

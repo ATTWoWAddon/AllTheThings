@@ -32,10 +32,7 @@ pet(5147),	-- Blue Ent Pet
 pet(5148),	-- Gray Ent Pet
 pet(5149),	-- Orange Ent Pet
 pet(5150),	-- Yellow Ent Pet
-pet(5174),	-- Minfernal
-pet(5176),	-- Minimule
 1.60.1.70009
-pet(5183),	-- Spawn of Grubthor
 1.60.1.70245
 pet(5179),	-- Azurky
 1.60.1.70425
@@ -75,10 +72,7 @@ pet(5147),	-- Blue Ent Pet
 pet(5148),	-- Gray Ent Pet
 pet(5149),	-- Orange Ent Pet
 pet(5150),	-- Yellow Ent Pet
-pet(5174),	-- Minfernal
-pet(5176),	-- Minimule
 1.60.1.70009
-pet(5183),	-- Spawn of Grubthor
 1.60.1.70245
 pet(5179),	-- Azurky
 1.60.1.70425

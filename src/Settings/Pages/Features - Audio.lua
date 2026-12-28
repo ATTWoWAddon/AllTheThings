@@ -15,6 +15,7 @@ local function GetSoundpacks()
 end
 
 -- Each type of sound can be turned off, and has a button which plays its sounds one after another
+-- (TEST_WIDTH is the least width of that button: longer translations make it wider, see RefreshTests)
 local TEST_X, TEST_WIDTH = 190, 90;
 local SoundRows = {};
 local function UpdateTestText(row, soundType)
@@ -45,9 +46,9 @@ end
 local function RefreshTests(row, soundType)
 	if not row.TestButton then
 		local button = CreateFrame("Button", nil, row:GetParent(), "UIPanelButtonTemplate");
-		button:SetSize(TEST_WIDTH, 19);
 		button:SetPoint("LEFT", row, "LEFT", TEST_X, 0);
 		button:SetText(L.AUDIO_PLAY_NEXT);
+		button:SetSize(math.max(TEST_WIDTH, button:GetFontString():GetUnboundedStringWidth() + 20), 19);
 		button:SetScript("OnClick", function()
 			local sounds = app.Audio:GetActiveSounds(soundType);
 			if #sounds == 0 then return; end

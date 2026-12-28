@@ -1199,7 +1199,9 @@ root(ROOTS.WorldDrops, applyclassicphase(TBC_PHASE_ONE, expansion(EXPANSION.TBC,
 				description = "The given maps, coordinates and sources applies for how to obtain this element's motes.",
 			}, {
 				i(22572),	-- Mote of Air
-				i(22451),	-- Primal Air
+				i(22451, {	-- Primal Air
+					cost = { { "i", 22572, 10 } },	-- 10x Mote of Air
+				}),
 			}),
 			sharedData({	-- Earth
 				coords = {
@@ -1227,7 +1229,9 @@ root(ROOTS.WorldDrops, applyclassicphase(TBC_PHASE_ONE, expansion(EXPANSION.TBC,
 				},
 			}, {
 				i(22573),	-- Mote of Earth
-				i(22452),	-- Primal Earth
+				i(22452, {	-- Primal Earth
+					cost = { { "i", 22573, 10 } },	-- 10x Mote of Earth
+				}),
 			}),
 			sharedData({	-- Fire
 				coords = {
@@ -1252,7 +1256,9 @@ root(ROOTS.WorldDrops, applyclassicphase(TBC_PHASE_ONE, expansion(EXPANSION.TBC,
 				},
 			}, {
 				i(22574),	-- Mote of Fire
-				i(21884),	-- Primal Fire
+				i(21884, {	-- Primal Fire
+					cost = { { "i", 22574, 10 } },	-- 10x Mote of Fire
+				}),
 			}),
 			sharedData({	-- Life
 				crs = {
@@ -1279,7 +1285,9 @@ root(ROOTS.WorldDrops, applyclassicphase(TBC_PHASE_ONE, expansion(EXPANSION.TBC,
 				},
 			}, {
 				i(22575),	-- Mote of Life
-				i(21886),	-- Primal Life
+				i(21886, {	-- Primal Life
+					cost = { { "i", 22575, 10 } },	-- 10x Mote of Life
+				}),
 			}),
 			sharedData({	-- Mana
 				coords = {
@@ -1318,7 +1326,9 @@ root(ROOTS.WorldDrops, applyclassicphase(TBC_PHASE_ONE, expansion(EXPANSION.TBC,
 				provider = { "o", 181279 },	-- Netherbloom
 			}, {
 				i(22576),	-- Mote of Mana
-				i(22457),	-- Primal Mana
+				i(22457, {	-- Primal Mana
+					cost = { { "i", 22576, 10 } },	-- 10x Mote of Mana
+				}),
 			}),
 			sharedData({	-- Shadow
 				coords = {
@@ -1340,7 +1350,9 @@ root(ROOTS.WorldDrops, applyclassicphase(TBC_PHASE_ONE, expansion(EXPANSION.TBC,
 				description = "The given maps, coordinates and sources applies for how to obtain this element's motes.",
 			}, {
 				i(22577),	-- Mote of Shadow
-				i(22456),	-- Primal Shadow
+				i(22456, {	-- Primal Shadow
+					cost = { { "i", 22577, 10 } },	-- 10x Mote of Shadow
+				}),
 			}),
 			sharedData({	-- Water
 				coords = {
@@ -1373,7 +1385,9 @@ root(ROOTS.WorldDrops, applyclassicphase(TBC_PHASE_ONE, expansion(EXPANSION.TBC,
 				provider = { "o", 182951 },	-- Pure Water (fishing school)
 			}, {
 				i(22578),	-- Mote of Water
-				i(21885),	-- Primal Water
+				i(21885, {	-- Primal Water
+					cost = { { "i", 22578, 10 } },	-- 10x Mote of Water
+				}),
 			}),
 			{
 			-- _________________________________

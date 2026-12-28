@@ -1,8 +1,8 @@
-﻿if not (C_Seasons and C_Seasons.GetActiveSeason() == 2) then return end
+if not (C_Seasons and C_Seasons.GetActiveSeason() == 2) then return end
 ---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
-local cl,cs,faction,flt,fp,h,i,mnt,p,prof,q,r,s,sp,x=_.CreateCharacterClass,_.CreateCharacterUnlockSpell,_.CreateFaction,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateItem,_.CreateMount,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateRecipe,_.CreateItemSource,_.CreateSpell,_.CreateExpansion;
+local cl,cs,faction,flt,fp,h,i,mnt,p,prof,q,qo,r,s,sp,x=_.CreateCharacterClass,_.CreateCharacterUnlockSpell,_.CreateFaction,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateItem,_.CreateMount,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateSpell,_.CreateExpansion;
 categories.NeverImplemented={
 h(-88,{
 h(-232,{
@@ -1346,7 +1346,8 @@ i(5235,{b=1,f=27,q=1}),
 i(4902,{f=27,q=1})})})}),
 h(-610,{
 q(63769),
-q(8226,{cost={{"i",19804,1}},repeatable=1,requireSkill=356,g={
+q(8226,{repeatable=1,requireSkill=356,g={
+qo(1,{cost={{"i",19804,1}},requireSkill=356}),
 s(159083,7996,{f=4,loc=40,lvl=15,q=1,requireSkill=356})}}),
 i(6130,{f=10,q=1}),
 flt(3,{

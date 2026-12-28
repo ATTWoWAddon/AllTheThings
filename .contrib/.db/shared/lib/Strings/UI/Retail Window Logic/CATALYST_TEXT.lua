@@ -6,14 +6,14 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Catalyst",
-		-- TODO: de = "",
+		de = "Katalysator",	-- TODO: verify it.
 		es = "Catalizador",
 		mx = "Catalizador",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
-		-- TODO: ru = "",
+		fr = "Catalyseur",	-- TODO: verify it.
+		it = "Catalizzatore",	-- TODO: verify it.
+		ko = "촉매",	-- TODO: verify it.
+		pt = "Catalisador",	-- TODO: verify it.
+		ru = "Катализатор",	-- TODO: verify it.
 		cn = "化生台",
 		tw = "催化器",
 	},

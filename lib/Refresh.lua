@@ -403,7 +403,22 @@ OneTimeFixFunctions.MoveSoundPacksToProfiles = function()
 		end
 	end
 end
+--- Read the saved links before Account Management builds its window and replaces old identifiers.
+---@param currentCharacter ATTAccountCharacter # Current player, already refreshed by GUID.
+---@param accountWideData table # Account data containing the fix markers.
+---@param characterData table<string, ATTAccountCharacter> # Saved characters by GUID.
+local function MigrateForeverCharacterLinks(currentCharacter, accountWideData, characterData)
+	local windows = AllTheThingsSavedVariables and AllTheThingsSavedVariables.Windows
+	local settings = windows and windows["Account Management"]
+	local links = settings and settings.LinkedCharacters
+	if type(links) == "table" then app.MigrateForeverCharacterLinks(characterData, links) end
+end
+
 local function OneTimeFixes(currentCharacter, accountWideData, characterData)
+	-- Registration marks a fix as applied, so wait for the first login with hidden realms.
+	if app.IsForever and app.HasRegionalUniqueNames and currentCharacter.realm == "" then
+		OneTimeFixFunctions.MigrateForeverCharacterLinks = MigrateForeverCharacterLinks
+	end
 	if not accountWideData.OneTimeFixes then accountWideData.OneTimeFixes = {} end
 	local appliedFixes = accountWideData.OneTimeFixes
 
@@ -426,12 +441,15 @@ local print = app.EmptyFunction;
 app.__FirstRefresh = true;
 local IsRefreshing
 
--- [Event]Done is called automatically when processed by a Runner and it completes the set of functions
-app.AddEventHandler("OnRefreshCollectionsDone", function()
+-- OnRefreshComplete ends every Recalculate, a change of settings included: only one which follows a refresh of the
+-- collections (app.RefreshCollections) reports it
+app.AddEventHandler("OnRefreshComplete", function()
+	if not IsRefreshing then return end
 	-- Report success once refresh is done
 	print(app.L.DONE_REFRESHING);
 	if app.__FirstRefresh then
 		app.__FirstRefresh = nil;
+		-- app.PrintDebug("First Refresh Complete")
 		print = app.print;
 	end
 	IsRefreshing = nil

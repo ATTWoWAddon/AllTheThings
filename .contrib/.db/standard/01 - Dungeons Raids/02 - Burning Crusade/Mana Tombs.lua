@@ -68,10 +68,14 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					coord = { 52.8, 15.0, BLADES_EDGE_MOUNTAINS },
 					minReputation = { FACTION_THE_CONSORTIUM, REVERED },
 					maxReputation = { FACTION_THE_CONSORTIUM, EXALTED },
-					cost = { { "i", 31941, 1 } },	-- Mark of the Nexus-King
 					repeatable = true,
 					lvl = lvlsquish(70, 70, 25),
-					groups = { i(32079) },	-- Shaffar's Stasis Chamber Key
+					groups = {
+						objective(1, {	-- 0/1 Mark of the Nexus-King
+							cost = {{ "i", 31941, 1 }},	-- Mark of the Nexus-King
+						}),
+						i(32079),	-- Shaffar's Stasis Chamber Key
+					},
 				}),
 				q(10216, {	-- Safety is Job One
 					providers = {

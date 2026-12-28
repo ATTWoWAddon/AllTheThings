@@ -2,12 +2,12 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
--- WoWHead doesn't list specific colors on all of the vendors, but if you visit on the opposite faction, they sell both. It's based on the character's faction. Putting this in here in case its different and we need two separate distinctions.
+-- The Horde vendors sell the green pattern and the Alliance vendors the red one, no matter which faction you play.
 local HOLIDAY_VENDOR_GROUPS_GREEN = {
-	-- Nothing yet
+	i(34261, { timeline = { TIMELINE.ADDED_1_60_1 } }),	-- Pattern: Green Winter Clothes (RECIPE!)
 };
 local HOLIDAY_VENDOR_GROUPS_RED = {
-	-- Nothing yet
+	i(34319, { timeline = { TIMELINE.ADDED_1_60_1 } }),	-- Pattern: Red Winter Clothes (RECIPE!)
 };
 
 root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
@@ -58,105 +58,87 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 			}),
 		}),
 		n(MAILBOX, {
-			description = "These recipes are mailed to characters with the corresponding profession(s) at the start of the event.",
-			groups = {
-				i(17724),	-- Pattern: Green Holiday Shirt (RECIPE!)
-				-- TODO: Wowhead doesn't list a source for these in Forever yet; this follows how they were mailed in TBC. Confirm during the first Winter Veil.
-				i(34261, {	-- Pattern: Green Winter Clothes (RECIPE!)
-					description = "Horde Tailors receive this pattern in the mail.",
-					timeline = { TIMELINE.ADDED_1_60_1 },
-				}),
-				i(34319, {	-- Pattern: Red Winter Clothes (RECIPE!)
-					description = "Alliance Tailors receive this pattern in the mail.",
-					timeline = { TIMELINE.ADDED_1_60_1 },
-				}),
-				i(34262, {	-- Pattern: Winter Boots (RECIPE!)
-					timeline = { TIMELINE.ADDED_1_60_1 },
-				}),
-				i(17712, {	-- Winter Veil Disguise Kit (TOY!)
-					description = "Greatfather Winter will mail this to you 24 hours after you complete the 'A Smokywood Pastures Thank You!' quest.",
-					sourceQuests = {
-						7045,	-- A Smokywood Pastures Thank You! (Alliance)
-						6984,	-- A Smokywood Pastures Thank You! (Horde)
-					},
-				}),
-			},
+			i(17712, {	-- Winter Veil Disguise Kit (TOY!)
+				description = "Greatfather Winter will mail this to you 24 hours after you complete the 'A Smokywood Pastures Thank You!' quest.",
+				sourceQuests = {
+					7045,	-- A Smokywood Pastures Thank You! (Alliance)
+					6984,	-- A Smokywood Pastures Thank You! (Horde)
+				},
+			}),
 		}),
 		n(QUESTS, {
 			q(8744, {	-- A Carefully Wrapped Present
-				providers = {
-					{ "o", 180743 },	-- Carefully Wrapped Present
-					{ "i", 21191 },	-- Carefully Wrapped Present
-				},
+				provider = { "o", 180743 },	-- Carefully Wrapped Present
 				coords = {
-					{ 33.5, 66.5, MAP.IRONFORGE },
-					{ 49.5, 78.5, MAP.ORGRIMMAR },
+					{ 33.5, 66.0, MAP.IRONFORGE },
+					{ 52.0, 69.2, MAP.ORGRIMMAR },
 				},
 				isYearly = true,
 				_drop = { "g" },
 				groups = {
-					i(21254),	-- Winter Veil Cookie
+					i(21191, {	-- Carefully Wrapped Present
+						i(21254),	-- Winter Veil Cookie
+					}),
 				},
 			}),
 			q(8803, {	-- A Festive Gift
-				providers = {
-					{ "o", 180793 },	-- Festive Gift
-					{ "i", 21363 },	-- Festive Gift
-				},
+				provider = { "o", 180793 },	-- Festive Gift
 				coords = {
 					{ 33.6, 66.1, MAP.IRONFORGE },
-					{ 49.6, 77.7, MAP.ORGRIMMAR },
+					{ 52.3, 68.9, MAP.ORGRIMMAR },
 				},
 				isYearly = true,
 				lvl = 10,
 				_drop = { "g" },
-				groups = { i(21328) },	-- Wand of Holiday Cheer
+				groups = {
+					i(21363, {	-- Festive Gift
+						i(21328),	-- Wand of Holiday Cheer
+					}),
+				},
 			}),
 			q(8768, {	-- A Gaily Wrapped Present
-				providers = {
-					{ "o", 180747 },	-- Gaily Wrapped Present
-					{ "i", 21310 },	-- Gaily Wrapped Present
-				},
+				provider = { "o", 180747 },	-- Gaily Wrapped Present
 				coords = {
 					{ 33.6, 66.3, MAP.IRONFORGE },
-					{ 49.6, 78.2, MAP.ORGRIMMAR },
+					{ 52.1, 70.0, MAP.ORGRIMMAR },
 				},
 				isYearly = true,
 				lvl = 20,
 				_drop = { "g" },
 				groups = {
-					i(21301),	-- Father Winter's Helper (PET!)
-					i(21308),	-- Winter Reindeer (PET!)
-					i(21305),	-- Winter's Little Helper (PET!)
-					i(21309),	-- Tiny Snowman (PET!)
+					i(21310, {	-- Gaily Wrapped Present
+						i(21301),	-- Father Winter's Helper (PET!)
+						i(21308),	-- Winter Reindeer (PET!)
+						i(21305),	-- Winter's Little Helper (PET!)
+						i(21309),	-- Tiny Snowman (PET!)
+					}),
 				},
 			}),
-			q(8767, {	-- A Gently Shaken Gift [Non-Spell Casters Only] (Before 2015)
-				description = "Given prior to 2015 exclusively to non-spell casters.",
-				providers = {
-					{ "o", 180746 },	-- Gently Shaken Gift
-					{ "i", 21270 },	-- Gently Shaken Gift
+			q(8767, {	-- A Gently Shaken Gift
+				provider = { "o", 180746 },	-- Gently Shaken Gift
+				coords = {
+					{ 33.5, 65.9, MAP.IRONFORGE },
+					{ 51.9, 69.5, MAP.ORGRIMMAR },
 				},
-				maps = { MAP.IRONFORGE, MAP.ORGRIMMAR },
-				classes = exclude({ PRIEST, MAGE, WARLOCK, SHAMAN, DRUID }, ALL_CLASSES),
 				isYearly = true,
 				_drop = { "g" },
 				groups = {
-					i(21235),	-- Winter Veil Roast
+					i(21270, {	-- Gently Shaken Gift
+						i(21241),	-- Winter Veil Eggnog
+						i(21235),	-- Winter Veil Roast
+					}),
 				},
 			}),
-			q(8788, {	-- A Gently Shaken Gift [Spell Casters Only] (Before 2015)
-				description = "Given prior to 2015 exclusively to spell casters.",
-				providers = {
-					{ "o", 180746 },	-- Gently Shaken Gift
-					{ "i", 21271 },	-- Gently Shaken Gift
-				},
+			q(8788, {	-- A Gently Shaken Gift [Spell Casters Only]
+				-- Spell casters get 8767 like everyone else in Forever (its gift holds the Eggnog too), and the item of this version is named "DEPRECATED ITEM".
+				provider = { "o", 180746 },	-- Gently Shaken Gift
 				maps = { MAP.IRONFORGE, MAP.ORGRIMMAR },
 				classes = { PRIEST, MAGE, WARLOCK, SHAMAN, DRUID },
+				timeline = { TIMELINE.CREATED_1_60_1 },
 				isYearly = true,
 				_drop = { "g" },
 				groups = {
-					i(21241),	-- Winter Veil Eggnog
+					i(21271),	-- Gently Shaken Gift
 				},
 			}),
 			{	-- A Smokywood Pastures' Thank You!
@@ -187,33 +169,39 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				},
 			},
 			q(8769, {	-- A Ticking Present
-				providers = {
-					{ "o", 180748 },	-- Ticking Present
-					{ "i", 21327 },	-- Ticking Present
-				},
+				provider = { "o", 180748 },	-- Ticking Present
 				coords = {
 					{ 33.6, 66.5, MAP.IRONFORGE },
-					{ 49.5, 78.7, MAP.ORGRIMMAR },
+					{ 52.0, 69.5, MAP.ORGRIMMAR },
 				},
 				isYearly = true,
 				lvl = 40,
 				_drop = { "g" },
 				groups = {
-					i(17725),	-- Formula: Enchant Weapon - Winter's Might (RECIPE!)
-					i(17722),	-- Pattern: Gloves of the Greatfather (RECIPE!)
-					i(17724),	-- Pattern: Green Holiday Shirt (RECIPE!)
-					i(17706),	-- Plans: Edge of Winter (RECIPE!)
-					i(17709),	-- Recipe: Elixir of Frost Power (RECIPE!)
-					i(17720),	-- Schematic: Snowmaster 9000 (RECIPE!)
-					i(21325),	-- Mechanical Greench
-					i(21213),	-- Preserved Holly
+					i(21327, {	-- Ticking Present
+						i(17725),	-- Formula: Enchant Weapon - Winter's Might (RECIPE!)
+						i(17722),	-- Pattern: Gloves of the Greatfather (RECIPE!)
+						i(17724),	-- Pattern: Green Holiday Shirt (RECIPE!)
+						i(17706),	-- Plans: Edge of Winter (RECIPE!)
+						i(17709),	-- Recipe: Elixir of Frost Power (RECIPE!)
+						i(17720),	-- Schematic: Snowmaster 9000 (RECIPE!)
+						i(21325),	-- Mechanical Greench
+						i(21213),	-- Preserved Holly
+					}),
 				},
 			}),
 			q(99145, {	-- A Winter Veil Gift
-				-- TODO: Wowhead doesn't list the quest giver or objectives yet.
-				timeline = { TIMELINE.CREATED_1_60_1 },
+				provider = { "o", 694801 },	-- Winter Veil Gift
+				coords = {
+					{ 33.5, 66.1, MAP.IRONFORGE },
+					{ 52.5, 69.5, MAP.ORGRIMMAR },
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				isYearly = true,
 				groups = {
-					i(286210),	-- A Winter Veil Gift
+					i(286210, {	-- A Winter Veil Gift
+						i(286203),	-- Festive Mystery Gift (TOY!)
+					}),
 				},
 			}),
 			q(6961, {	-- Great-father Winter is Here! (Horde)
@@ -276,11 +264,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 					i(21213),	-- Preserved Holly
 				},
 			}),
-			q(8746, {	-- Metzen the Reindeer (Horde)
+			q(8746, {	-- Metzen the Reindeer (Orgrimmar; Alliance characters can do it too)
 				qg = 13418,	-- Kaymard Copperpinch <Smokywood Pastures>
 				coord = { 53.2, 66.6, MAP.ORGRIMMAR },
 				maps = { MAP.SEARING_GORGE, MAP.TANARIS },
-				races = HORDE_ONLY,
 				isYearly = true,
 				lvl = 40,
 				groups = {
@@ -375,29 +362,36 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				qg = 13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
 				coord = { 33.4, 67.0, MAP.IRONFORGE },
 				cost = {
-					{ "i", 8150, 1 },	-- Deeprock Salt
 					{ "g", 50000 },	-- 5g
 				},
 				requireSkill = COOKING,
 				races = ALLIANCE_ONLY,
 				isYearly = true,
 				lvl = 40,
-				groups = { i(21213) },	-- Preserved Holly
+				groups = {
+					objective(1, {	-- 0/1 Deeprock Salt
+						cost = {{ "i", 8150, 1 }},	-- Deeprock Salt
+					}),
+					i(21213),	-- Preserved Holly
+				},
 			}),
-			q(8799, {	-- The Hero of the Day (Horde)
+			q(8799, {	-- The Hero of the Day (Orgrimmar; Alliance characters can do it too)
 				description = 'Requires Cooking Skill Level 300',
-				sourceQuest = 8746,	-- Metzen the Reindeer (Horde)
+				sourceQuest = 8746,	-- Metzen the Reindeer (Orgrimmar)
 				qg = 13418,	-- Kaymard Copperpinch <Smokywood Pastures>
 				coord = { 53.2, 66.6, MAP.ORGRIMMAR },
 				cost = {
-					{ "i", 8150, 1 },	-- Deeprock Salt
 					{ "g", 50000 },	-- 5g
 				},
 				requireSkill = COOKING,
-				races = HORDE_ONLY,
 				isYearly = true,
 				lvl = 40,
-				groups = { i(21213) },	-- Preserved Holly
+				groups = {
+					objective(1, {	-- 0/1 Deeprock Salt
+						cost = {{ "i", 8150, 1 }},	-- Deeprock Salt
+					}),
+					i(21213),	-- Preserved Holly
+				},
 			}),
 			q(7062, {	-- The Reason for the Season (Alliance)
 				qg = 1365,	-- Goli Krumn
@@ -409,7 +403,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 			}),
 			q(6964, {	-- The Reason for the Season (Horde)
 				qg = 9550,	-- Furmund
-				coord = { 51.0, 71.1, MAP.ORGRIMMAR },
+				coord = { 50.7, 65.3, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				isYearly = true,
 				lvl = 10,
@@ -432,17 +426,21 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 					--7024,	-- Great-father Winter is Here! (Horde)
 					--},
 					qg = 13445,	-- Great-father Winter
-					coord = { 49.9, 78.4, MAP.ORGRIMMAR },
+					coord = { 52.5, 68.7, MAP.ORGRIMMAR },
 					races = HORDE_ONLY,
 				}),
-				cost = {
-					{ "i", 17197, 5 },	-- Gingerbread Cookie
-					{ "i", 1179, 1 },	-- Ice Cold Milk
-				},
 				isYearly = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/5 Gingerbread Cookie
+						cost = {{ "i", 17197, 5 }},	-- Gingerbread Cookie
+					}),
+					objective(2, {	-- 0/1 Ice Cold Milk
+						cost = {{ "i", 1179, 1 }},	-- Ice Cold Milk
+					}),
 					i(17727, {	-- Smokywood Pastures Gift Pack
+						-- Its reagents are used for so much that every Ice Cold Milk vendor would list them in the Mini List.
+						skipFill = true,
 						sym = {{ "select", "itemID",
 							2996,	-- Bolt of Linen Cloth
 							2840,	-- Copper Bar
@@ -518,16 +516,19 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				crs = {
 					13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
 					13420,	-- Penney Copperpinch <Smokywood Pastures>
-					13432,	-- Seersa Jinglepocket <Smokywood Pastures>
+					13435,	-- Khole Jinglepocket <Smokywood Pastures>
+					13432,	-- Seersa Copperpinch <Smokywood Pastures>
 					13429,	-- Nardstrum Copperpinch <Smokywood Pastures>
 				},
 				maps = {
 					MAP.IRONFORGE,
 					MAP.ORGRIMMAR,
+					MAP.STORMWIND_CITY,
 					MAP.THUNDER_BLUFF,
 					MAP.UNDERCITY,
 				},
 				groups = {
+					i(34262, { timeline = { TIMELINE.ADDED_1_60_1 } }),	-- Pattern: Winter Boots (RECIPE!)
 					i(17201),	-- Recipe: Egg Nog / Recipe: Winter Veil Egg Nog[5.4.1+] (RECIPE!)
 					i(17200),	-- Recipe: Gingerbread Cookie (RECIPE!)
 					i(17303),	-- Blue Ribboned Wrapping Paper
@@ -550,7 +551,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				coord = { 53.0, 66.0, MAP.ORGRIMMAR },
 				groups = HOLIDAY_VENDOR_GROUPS_GREEN,
 			}),
-			n(13432, {	-- Seersa Jinglepocket <Smokywood Pastures>
+			n(13432, {	-- Seersa Copperpinch <Smokywood Pastures>
 				coord = { 43.8, 59.2, MAP.THUNDER_BLUFF },
 				groups = HOLIDAY_VENDOR_GROUPS_GREEN,
 			}),

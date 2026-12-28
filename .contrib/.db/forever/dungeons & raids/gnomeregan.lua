@@ -283,8 +283,10 @@ instanceroot(231, {	-- Gnomeregan
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Full Leaden Collection Phial
-						provider = { "i", 9284 },	-- Full Leaden Collection Phial
-						cost = { { "i", 9283, 1 } },	-- Empty Leaden Collection Phial
+						providers = {
+							{ "i", 9284 },	-- Full Leaden Collection Phial
+							{ "i", 9283 },	-- Empty Leaden Collection Phial
+						},
 						cr = 6329,	-- Irradiated Pillager
 					}),
 				},
@@ -295,13 +297,17 @@ instanceroot(231, {	-- Gnomeregan
 				coord = { 36.2, 3.8, MAP.IRONFORGE },
 				cost = {
 					{ "i", 9362, 1 },	-- Brilliant Gold Ring
-					{ "i", 2842, 1 },	-- Silver Bar
-					{ "i", 1206, 1 },	-- Moss Agate
 					{ "g", 3000 },	-- 30s
 				},
 				races = ALLIANCE_ONLY,
 				lvl = 28,
 				groups = {
+					objective(1, {	-- 0/1 Silver Bar
+						cost = {{ "i", 2842, 1 }},	-- Silver Bar
+					}),
+					objective(2, {	-- 0/1 Moss Agate
+						cost = {{ "i", 1206, 1 }},	-- Moss Agate
+					}),
 					i(9538),	-- Talvash's Gold Ring
 				},
 			}),
@@ -354,13 +360,17 @@ instanceroot(231, {	-- Gnomeregan
 				coord = { 75.8, 25.2, MAP.ORGRIMMAR },
 				cost = {
 					{ "i", 9362, 1 },	-- Brilliant Gold Ring
-					{ "i", 2842, 1 },	-- Silver Bar
-					{ "i", 1206, 1 },	-- Moss Agate
 					{ "g", 3000 },	-- 30s
 				},
 				races = HORDE_ONLY,
 				lvl = 28,
 				groups = {
+					objective(1, {	-- 0/1 Silver Bar
+						cost = {{ "i", 2842, 1 }},	-- Silver Bar
+					}),
+					objective(2, {	-- 0/1 Moss Agate
+						cost = {{ "i", 1206, 1 }},	-- Moss Agate
+					}),
 					i(9588),	-- Nogg's Gold Ring
 				},
 			}),
@@ -447,8 +457,10 @@ instanceroot(231, {	-- Gnomeregan
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 High Potency Radioactive Fallout
-						provider = { "i", 9365 },	-- High Potency Radioactive Fallout
-						cost = { { "i", 9364, 1 } },	-- Heavy Leaden Collection Phial
+						providers = {
+							{ "i", 9365 },	-- High Potency Radioactive Fallout
+							{ "i", 9364 },	-- Heavy Leaden Collection Phial
+						},
 						cr = 6219,	-- Corrosive Lurker
 					}),
 				},
@@ -456,15 +468,27 @@ instanceroot(231, {	-- Gnomeregan
 			header(HEADERS.Object, 142487, {	-- The Sparklematic 5200
 				q(2951, {	-- The Sparklematic 5200!
 					provider = { "o", 142487 },	-- The Sparklematic 5200
-					cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
+					groups = {
+						objective(1, {	-- 0/1 Grime-Encrusted Object
+							cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+						}),
+					},
 				}),
 				q(4601, {	-- The Sparklematic 5200!
 					provider = { "o", 15084 },	-- The Sparklematic 5200
-					cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
+					groups = {
+						objective(1, {	-- 0/1 Grime-Encrusted Object
+							cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+						}),
+					},
 				}),
 				q(4602, {	-- The Sparklematic 5200!
 					provider = { "o", 15085 },	-- The Sparklematic 5200
-					cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
+					groups = {
+						objective(1, {	-- 0/1 Grime-Encrusted Object
+							cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+						}),
+					},
 				}),
 				q(2952, {	-- The Sparklematic 5200!
 					sourceQuest = 2951,	-- The Sparklematic 5200!
@@ -493,27 +517,33 @@ instanceroot(231, {	-- Gnomeregan
 				q(2953, {	-- More Sparklematic Action
 					sourceQuest = 2952,	-- The Sparklematic 5200!
 					provider = { "o", 142487 },	-- The Sparklematic 5200
-					cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/1 Grime-Encrusted Object
+							cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+						}),
 						i(9363),	-- Sparklematic-Wrapped Box
 					},
 				}),
 				q(4603, {	-- More Sparklematic Action
 					sourceQuest = 4605,	-- The Sparklematic 5200!
 					provider = { "o", 15084 },	-- The Sparklematic 5200
-					cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/1 Grime-Encrusted Object
+							cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+						}),
 						i(9363),	-- Sparklematic-Wrapped Box
 					},
 				}),
 				q(4604, {	-- More Sparklematic Action
 					sourceQuest = 4606,	-- The Sparklematic 5200!
 					provider = { "o", 15085 },	-- The Sparklematic 5200
-					cost = { { "i", 9308, 1 } },	-- Grime-Encrusted Object
 					repeatable = true,
 					groups = {
+						objective(1, {	-- 0/1 Grime-Encrusted Object
+							cost = {{ "i", 9308, 1 }},	-- Grime-Encrusted Object
+						}),
 						i(9363),	-- Sparklematic-Wrapped Box
 					},
 				}),

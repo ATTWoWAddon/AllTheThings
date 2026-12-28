@@ -584,21 +584,29 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			})),
 			n(QUESTS, {
 				q(72261, {	-- More Than a Prison?
-					provider = { "i", 201412 },	-- Ancient Vault Artifact
+					qs = 201412,	-- Ancient Vault Artifact (QS!)
 				}),
 				q(72259, {	-- Vault Artifacts
 					provider = { "n", 197095 },	-- Lillian Brightmoon
 					coord = { 35.2, 24.6, VALDRAKKEN },
 					maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
-					cost = { { "i", 201411, 1 } },	-- 1x Ancient Vault Artifact
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ancient Vault Artifact
+							cost = {{ "i", 201411, 1 }},	-- Ancient Vault Artifact
+						}),
+					},
 				}),
 				q(72260, {	-- Vault Artifacts
 					provider = { "n", 197095 },	-- Lillian Brightmoon
 					coord = { 35.2, 24.6, VALDRAKKEN },
 					maxReputation = { FACTION_DRAGONSCALE_EXPEDITION, 25 },
-					cost = { { "i", 201411, 5 } },	-- 5x Ancient Vault Artifact
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/5 Ancient Vault Artifact
+							cost = {{ "i", 201411, 5 }},	-- 5x Ancient Vault Artifact
+						}),
+					},
 				}),
 			}),
 			n(ZONE_DROPS, {
@@ -671,7 +679,10 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					q(71018, {	-- Vault of the Incarnates: Break a Few Eggs (N)
 						provider = { "n", 193460 },	-- Kalecgos
 						groups = {
-							i(200225),	-- Shard of the Greatstaff
+							objective(1, {	-- 0/3 Shard of the Greatstaff
+								provider = { "i", 200225 },	-- Shard of the Greatstaff
+								cr = 190245,	-- Broodkeeper Diurna
+							}),
 						},
 					}),
 				}),
@@ -714,7 +725,10 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					q(71019, {	-- Vault of the Incarnates: Break a Few Eggs (H)
 						provider = { "n", 193460 },	-- Kalecgos
 						groups = {
-							i(200226),	-- Shard of the Greatstaff
+							objective(1, {	-- 0/3 Shard of the Greatstaff
+								provider = { "i", 200226 },	-- Shard of the Greatstaff
+								cr = 190245,	-- Broodkeeper Diurna
+							}),
 						},
 					}),
 				}),
@@ -740,7 +754,10 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					q(71020, {	-- Vault of the Incarnates: Break a Few Eggs (M)
 						provider = { "n", 193460 },	-- Kalecgos
 						groups = {
-							i(200227),	-- Shard of the Greatstaff
+							objective(1, {	-- 0/3 Shard of the Greatstaff
+								provider = { "i", 200227 },	-- Shard of the Greatstaff
+								cr = 190245,	-- Broodkeeper Diurna
+							}),
 						},
 					}),
 				}),

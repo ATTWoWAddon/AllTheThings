@@ -8,9 +8,9 @@ createLocalizationString({
 		es = " con |cffff8000",
 		mx = " con |cffff8000",
 		fr = " avec |cffff8000",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
+		it = " con |cffff8000",	-- TODO: verify it.
+		ko = ", 함께: |cffff8000",	-- TODO: verify it.
+		pt = " com |cffff8000",	-- TODO: verify it.
 		ru = " с |cffff8000",
 		cn = " 和 |cffff8000",
 		tw = "，與 |cffff8000",

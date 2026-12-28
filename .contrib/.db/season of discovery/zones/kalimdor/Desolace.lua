@@ -170,9 +170,9 @@ maproot(KALIMDOR, DESOLACE, {
 						providers = {
 							{ "i",  15803 },	-- Book of the Ancients
 							{ "o", 177673 },	-- Serpent Statue
+							{ "i", 15766 },	-- Gem of the Serpent
 						},
 						coord = { 28.2, 6.4, DESOLACE },
-						cost = { { "i", 15766, 1 } },	-- Gem of the Serpent
 						cr = 12369,	-- Lord Kragaru
 					}),
 					i(16791),	-- Silkstream Cuffs
@@ -219,10 +219,12 @@ maproot(KALIMDOR, DESOLACE, {
 			q(5386, {	-- Catch of the Day
 				qg = 11259,	-- Nataka Longhorn
 				coord = { 55.4, 55.8, DESOLACE },
-				cost = { { "i", 13546, 2 } },	-- Bloodbelly Fish
 				races = HORDE_ONLY,
 				lvl = 32,
 				groups = {
+					objective(1, {	-- 0/2 Bloodbelly Fish
+						cost = {{ "i", 13546, 2 }},	-- 2x Bloodbelly Fish
+					}),
 					i(3858),	-- Mithril Ore
 					i(4304),	-- Thick Leather
 					i(4338),	-- Mageweave Cloth
@@ -381,9 +383,11 @@ maproot(KALIMDOR, DESOLACE, {
 				lvl = 34,
 				groups = {
 					objective(1, {	-- 0/8 Ghost-o-plasm
-						provider = { "i", 15849 },	-- Ghost-o-plasm
+						providers = {
+							{ "i", 15849 },	-- Ghost-o-plasm
+							{ "i", 15848 },	-- Crate of Ghost Magnets
+						},
 						coord = { 65.0, 91.0, DESOLACE },
-						cost = { { "i", 15848, 1 } },	-- Crate of Ghost Magnets
 						cr = 11560,	-- Magrami Spectre
 					}),
 					i(15864),	-- Condor Bracers
@@ -405,8 +409,12 @@ maproot(KALIMDOR, DESOLACE, {
 				qg = 5398,	-- Warug
 				coord = { 74.8, 68.0, DESOLACE },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
-				cost = { { "i", 4392, 1 } },	-- Advanced Target Dummy
 				lvl = 30,
+				groups = {
+					objective(1, {	-- 0/1 Advanced Target Dummy
+						cost = {{ "i", 4392, 1 }},	-- Advanced Target Dummy
+					}),
+				},
 			}),
 			q(5381, {	-- Hand of Iruxos
 				qg = 11624,	-- Taiga Wisemane
@@ -463,8 +471,10 @@ maproot(KALIMDOR, DESOLACE, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Maraudine Key Fragment
-						provider = { "i", 6077 },	-- Maraudine Key Fragment
-						cost = { { "i", 6074, 1 } },	-- War Horn Mouthpiece
+						providers = {
+							{ "i", 6077 },	-- Maraudine Key Fragment
+							{ "i", 6074 },	-- War Horn Mouthpiece
+						},
 						coord = { 29.8, 52.8, DESOLACE },
 						cr = 5402,	-- Khan Hratha
 					}),
@@ -480,8 +490,10 @@ maproot(KALIMDOR, DESOLACE, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Maraudine Key Fragment
-						provider = { "i", 6077 },	-- Maraudine Key Fragment
-						cost = { { "i", 6074, 1 } },	-- War Horn Mouthpiece
+						providers = {
+							{ "i", 6077 },	-- Maraudine Key Fragment
+							{ "i", 6074 },	-- War Horn Mouthpiece
+						},
 						coord = { 29.8, 52.8, DESOLACE },
 						cr = 5402,	-- Khan Hratha
 					}),
@@ -860,7 +872,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(1480, {	-- The Corrupter (1/5)
-				provider = { "i", 20310 },	-- Flayed Demon Skin
+				qs = 20310,	-- Flayed Demon Skin (QS!)
 				races = HORDE_ONLY,
 				crs = {
 					4665,	-- Burning Blade Adept
@@ -987,10 +999,8 @@ maproot(KALIMDOR, DESOLACE, {
 			}),
 			q(1465, {	-- Vahlarriel's Search (2/3)
 				sourceQuest = 1437,	-- Vahlarriel's Search (1/3)
-				providers = {
-					{ "o", 50961 },	-- Malem Chest
-					{ "i", 6479 },	-- Malem Pendant
-				},
+				provider = { "o", 50961 },	-- Malem Chest
+				qi = 6479,	-- Malem Pendant (PQI!)
 				coord = { 56.6, 17.8, DESOLACE },
 				races = ALLIANCE_ONLY,
 				lvl = 30,

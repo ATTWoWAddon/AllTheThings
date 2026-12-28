@@ -507,65 +507,97 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 33.4, 65.8, IRONFORGE },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24612, {	-- A Gift for the Warchief / A Gift for High Overlord Saurfang / A Gift for the Warchief's Advisor
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 52.8, 76.8, ORGRIMMAR },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24613, {	-- A Gift for the Banshee Queen
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 66.4, 38.2, UNDERCITY },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24614, {	-- A Gift for the High Chieftain
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 44.0, 52.8, THUNDER_BLUFF },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24610, {	-- A Gift for the High Priestess of Elune
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 45.2, 57.4, DARNASSUS },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24597, {	-- A Gift for the King of Stormwind
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 62.4, 75.0, STORMWIND_CITY },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24611, {	-- A Gift for the Prophet
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 73.8, 56.8, THE_EXODAR },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = ALLIANCE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24615, {	-- A Gift for the Regent Lord of Quel'Thalas
 				qg = 37887,	-- Kwee Q. Peddlefeet
 				coord = { 64.2, 66.4, SILVERMOON_CITY },
 				timeline = { ADDED_3_3_0, REMOVED_10_2_5 },
-				cost = { { "i", 49916, 1 } },	-- Lovely Charm Bracelet
 				races = HORDE_ONLY,
 				isDaily = true,
+				groups = {
+					objective(1, {	-- 0/1 Lovely Charm Bracelet
+						cost = {{ "i", 49916, 1 }},	-- Lovely Charm Bracelet
+					}),
+				},
 			}),
 			q(24629, {	-- A Perfect Puff of Perfume
 				qg = 37675,	-- Public Relations Agent
@@ -623,8 +655,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				isDaily = true,
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/12 Crown Chemical Co. Employees Slain
 						providers = {
@@ -648,8 +682,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 5, 13 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Lackey slain
 						provider = { "n", 37214 },	-- Crown Lackey
@@ -668,8 +704,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 14, 22 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Thug slain
 						provider = { "n", 37917 },	-- Crown Thug
@@ -688,8 +726,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 23, 31 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Duster slain
 						provider = { "n", 37984 },	-- Crown Duster
@@ -708,8 +748,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 32, 40 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Hoodlum slain
 						provider = { "n", 38006 },	-- Crown Hoodlum
@@ -728,8 +770,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 41, 50 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Agent slain
 						provider = { "n", 38016 },	-- Crown Agent
@@ -748,8 +792,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 51, 60 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Sprinkler slain
 						provider = { "n", 38023 },	-- Crown Sprinkler
@@ -768,8 +814,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 61, 70 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Underling slain
 						provider = { "n", 38030 },	-- Crown Underling
@@ -788,8 +836,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 71, 80 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Sprayer slain
 						provider = { "n", 38032 },	-- Crown Sprayer
@@ -808,8 +858,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = 81,
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Technician slain
 						provider = { "n", 51613 },	-- Crown Technician
@@ -827,8 +879,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				isDaily = true,
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/12 Crown Chemical Co. Employees Slain
 						providers = {
@@ -852,8 +906,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 5, 13 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Lackey slain
 						provider = { "n", 37214 },	-- Crown Lackey
@@ -872,8 +928,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 14, 22 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Thug slain
 						provider = { "n", 37917 },	-- Crown Thug
@@ -892,8 +950,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 23, 31 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Duster slain
 						provider = { "n", 37984 },	-- Crown Duster
@@ -912,8 +972,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 32, 40 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Hoodlum slain
 						provider = { "n", 38006 },	-- Crown Hoodlum
@@ -932,8 +994,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 41, 50 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Agent slain
 						provider = { "n", 38016 },	-- Crown Agent
@@ -952,8 +1016,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 51, 60 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Sprinkler slain
 						provider = { "n", 38023 },	-- Crown Sprinkler
@@ -972,8 +1038,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 61, 70 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Underling slain
 						provider = { "n", 38030 },	-- Crown Underling
@@ -992,8 +1060,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = { 71, 80 },
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Sprayer slain
 						provider = { "n", 38032 },	-- Crown Sprayer
@@ -1012,8 +1082,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				lvl = 81,
 				groups = {
 					objective(1, {	-- Chemical Wagon Destroyed
-						provider = { "n", 38035 },	-- Chemical Wagon
-						cost = { { "i", 50130, 1 } },	-- Snagglebolt's Khorium Bomb
+						providers = {
+							{ "n", 38035 },	-- Chemical Wagon
+							{ "i", 50130 },	-- Snagglebolt's Khorium Bomb
+						},
 					}),
 					objective(2, {	-- 0/5 Crown Technician slain
 						provider = { "n", 51613 },	-- Crown Technician
@@ -1247,13 +1319,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.LOVE_IS_IN_THE_AIR, n(LOVE_IS_IN_THE_AIR_
 				races = HORDE_ONLY,
 			}),
 			q(24745, {	-- Something is in the Air (and it Ain't Love) (A)
-				provider = { "i", 50320 },	-- Faded Lovely Greeting Card (A)
+				qs = 50320,	-- Faded Lovely Greeting Card (A) (QS!)
 				timeline = { ADDED_3_3_2, REMOVED_10_2_5 },
 				maps = { SHADOWFANG_KEEP },
 				races = ALLIANCE_ONLY,
 			}),
 			q(14483, {	-- Something is in the Air (and it Ain't Love) (H)
-				provider = { "i", 49641 },	-- Faded Lovely Greeting Card (H)
+				qs = 49641,	-- Faded Lovely Greeting Card (H) (QS!)
 				timeline = { ADDED_3_3_2, REMOVED_10_2_5 },
 				maps = { SHADOWFANG_KEEP },
 				races = HORDE_ONLY,

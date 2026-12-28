@@ -832,9 +832,10 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.MID, {
 					timeline = { REMOVED_12_1_0 },
 					description = "Rewarded within the first few wins in queued PvP Content.",
 				}),
-				i(271341, {	-- Galactic Voidsliver
+				i(271341, { timeline = { ADDED_12_0_5, REMOVED_12_0_7 } }),	-- Galactic Voidsliver
+				i(271342, {	-- Galactic Void Matrix
 					timeline = { ADDED_12_0_5, REMOVED_12_0_7 },
-					groups = { i(271342) },	-- Galactic Void Matrix
+					cost = { { "i", 271341, 5 } },	-- 5x Galactic Voidsliver
 				}),
 			}),
 		},

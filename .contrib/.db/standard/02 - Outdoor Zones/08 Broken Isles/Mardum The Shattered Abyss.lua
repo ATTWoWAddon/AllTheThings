@@ -29,6 +29,32 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 		n(BONUS_OBJECTIVES, {
 			q(39279, {	-- Assault on Mardum
 				sourceQuests = { 40077 },	-- The Invasion Begins
+				groups = {
+					objective(1, {	-- 0/100% Assault the Legion in the lowlands
+						providers = {
+							{ "n", 93105 },	-- Inquisitor Baleful
+							{ "n", 93115 },	-- Foul Felstalker
+							{ "n", 94654 },	-- Doomguard Eradicator
+							{ "n", 95226 },	-- Anguish Jailer
+							{ "n", 102714 },	-- Eredar Summoner
+							{ "n", 93112 },	-- Felguard Sentry
+							{ "n", 93221 },	-- Doom Commander Beliash
+							{ "n", 95046 },	-- Eredar Summoner
+							{ "n", 97026 },	-- Wrath Warrior
+							{ "n", 96400 },	-- Mo'arg Brute
+							{ "o", 244439 },	-- Legion Communicator
+						},
+					}),
+					objective(3, {	-- 0/7 Legion Communicator #2
+						provider = { "o", 244440 },	-- Legion Communicator
+					}),
+					objective(5, {	-- 0/7 Legion Communicator #3
+						provider = { "o", 244441 },	-- Legion Communicator
+					}),
+					objective(7, {	-- 0/20 Fel Spreader Destroyed
+						provider = { "n", 97142 },	-- Fel Spreader
+					}),
+				},
 			}),
 		}),
 		n(QUESTS, {
@@ -36,6 +62,18 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 				qg = 93011,	-- Kayn Sunfury
 				coord = { 22.1, 55.8, 672 },
 				groups = {
+					objective(1, {	-- 0/15 Demons slain
+						providers = {
+							{ "n", 98482 },	-- Foul Felstalker
+							{ "n", 98484 },	-- Mo'arg Brute
+							{ "n", 98497 },	-- Imp Mother
+							{ "n", 98483 },	-- Hellish Imp
+							{ "n", 98486 },	-- Wrath Warrior
+						},
+					}),
+					objective(2, {	-- 0/1 Change the Legion banner
+						provider = { "o", 250560 },	-- Legion Banner
+					}),
 					i(128953, { races = ALLIANCE_ONLY }),	-- Treads of Illidari Supremacy
 					i(133317, { races = HORDE_ONLY }),	-- Treads of Illidari Supremacy
 				},
@@ -45,6 +83,9 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 				qg = 98229,	-- Kayn Sunfury
 				coord = { 28.6, 63.1, 672 },
 				groups = {
+					objective(4, {	-- 0/1 Find Allari to the southeast
+						provider = { "n", 94410 },	-- Allari the Souleater <Illidari>
+					}),
 					mount(200175, {	-- Felsaber (MOUNT!)
 						classes = { DEMONHUNTER },
 					}),
@@ -55,7 +96,22 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 				qg = 94410,	-- Allari the Souleater
 				coord = { 33.9, 70.0, 672 },
 				groups = {
-					i(128227),	-- Soulwrought Key (QI!)
+					objective(1, {	-- 0/1 Soulwrought Key
+						provider = { "i", 128227 },	-- Soulwrought Key
+						cr = 95226,	-- Anguish Jailer
+					}),
+					objective(2, {	-- 0/1 Belath Dawnblade freed
+						provider = { "n", 94400 },	-- Belath Dawnblade <Illidari>
+					}),
+					objective(3, {	-- 0/1 Cyana Nightglaive freed
+						provider = { "n", 94377 },	-- Cyana Nightglaive <Illidari>
+					}),
+					objective(4, {	-- 0/1 Izal Whitemoon freed
+						provider = { "n", 93117 },	-- Izal Whitemoon <Illidari>
+					}),
+					objective(5, {	-- 0/1 Mannethrel Darkstar freed
+						provider = { "n", 93230 },	-- Mannethrel Darkstar <Illidari>
+					}),
 					i(128952, { races = ALLIANCE_ONLY }),	-- Torment Ender's Chestguard
 					i(133312, { races = HORDE_ONLY }),	-- Torment Ender's Chestguard
 				},
@@ -64,6 +120,11 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 				sourceQuests = { 40378 },	-- Enter the Illidari: Ashtongue
 				qg = 94410,	-- Allari the Souleater
 				coord = { 33.9, 70.0, 672 },
+				groups = {
+					objective(2, {	-- 0/1 Colossal Infernal slain
+						provider = { "n", 96159 },	-- Colossal Infernal
+					}),
+				},
 			}),
 			q(40379, {	-- Enter the Illidari: Coilskar
 				sourceQuests = { 40378 },	-- Enter the Illidari: Ashtongue
@@ -100,11 +161,27 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 				},
 				qg = 93127,	-- Kayn Sunfury
 				coord = { 60.5, 44.7, 672 },
+				groups = {
+					objective(1, {	-- 0/1 Battlelord Gaardoun briefed
+						provider = { "n", 90247 },	-- Battlelord Gaardoun <Ashtongue Captain>
+					}),
+					objective(2, {	-- 0/1 Lady S'theno briefed
+						provider = { "n", 93693 },	-- Lady S'theno <Coilskar Captain>
+					}),
+					objective(3, {	-- 0/1 Matron Mother Malevolence briefed
+						provider = { "n", 94435 },	-- Matron Mother Malevolence <Shivarra Captain>
+					}),
+				},
 			}),
 			q(39262, {	-- Give Me Sight Beyond Sight
 				sourceQuests = { 38813 },	-- Orders For Your Captains
 				qg = 93127,	-- Kayn Sunfury
 				coord = { 60.5, 44.7, 672 },
+				groups = {
+					objective(1, {	-- 0/1 Speak with Jace Darkweaver
+						provider = { "n", 96436 },	-- Jace Darkweaver <Illidari>
+					}),
+				},
 			}),
 			q(39495, {	-- Hidden No More
 				sourceQuests = { 39262 },	-- Give Me Sight Beyond Sight
@@ -115,6 +192,17 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 				sourceQuests = { 39495 },	-- Hidden No More
 				qg = 93127,	-- Kayn Sunfury
 				coord = { 60.5, 44.7, 672 },
+				groups = {
+					objective(2, {	-- 0/1 Doom Fortress Devastator
+						provider = { "n", 96732 },	-- Legion Devastator
+					}),
+					objective(4, {	-- 0/1 Forge of Corruption Devastator
+						provider = { "n", 96731 },	-- Legion Devastator
+					}),
+					objective(6, {	-- 0/1 Soul Engine Devastator
+						provider = { "n", 93762 },	-- Legion Devastator
+					}),
+				},
 			}),
 			q(38725, {	-- Into the Foul Creche
 				sourceQuests = { 39495 },	-- Hidden No More
@@ -127,6 +215,36 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 				qg = 96420,	-- Cyana Nightglaive
 				coord = { 60.5, 44.8, 672 },
 				groups = {
+					objective(1, {	-- 0/100% War progress
+						provider = { "n", 97382 },	-- Soul Harvester
+					}),
+					objective(3, {	-- 0/5 Named Bosses
+						providers = {
+							{ "n", 97057 },	-- Overseer Brutarg
+							{ "n", 97058 },	-- Count Nefarious
+							{ "n", 97059 },	-- King Voras <Brood Queen Tyranna's Consort>
+							{ "n", 97370 },	-- General Volroth
+						},
+					}),
+					objective(5, {	-- 0/40 Doom Fortress Stabilizer
+						provider = { "n", 101947 },	-- Doom Fortress Stabilizer
+					}),
+					objective(7, {	-- 0/40 Normal Mobs
+						providers = {
+							{ "n", 93716 },	-- Doom Slayer
+							{ "n", 97014 },	-- Vile Soulmaster
+							{ "n", 97059 },	-- King Voras <Brood Queen Tyranna's Consort>
+							{ "n", 99759 },	-- Fiendish Creeper
+							{ "n", 96277 },	-- Queen's Centurion
+							{ "n", 97034 },	-- Fury Champion
+							{ "n", 97370 },	-- General Volroth
+							{ "n", 102724 },	-- Vile Soulmaster
+							{ "n", 96278 },	-- Burning Soulstalker
+							{ "n", 97057 },	-- Overseer Brutarg
+							{ "n", 97706 },	-- Fel Weaver
+							{ "n", 103432 },	-- Queen's Centurion
+						},
+					}),
 					i(128950, { races = ALLIANCE_ONLY }),	-- Demon-Rend Shoulderblades
 					i(133311, { races = HORDE_ONLY }),	-- Demon-Rend Shoulderblades
 				},
@@ -139,7 +257,10 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 				qg = 98711,	-- Kor'vas Bloodthorn
 				coord = { 73.1, 33.8, 672 },
 				groups = {
-					i(129957),	-- Tome of Fel Secrets (QI!)
+					objective(1, {	-- 0/1 Tome of Fel Secrets
+						provider = { "i", 129957 },	-- Tome of Fel Secrets
+						cr = 98986,	-- Prolifica
+					}),
 					i(128954, { races = ALLIANCE_ONLY }),	-- Power Handler's Gloves
 					i(133314, { races = HORDE_ONLY }),	-- Power Handler's Gloves
 				},
@@ -153,11 +274,45 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 				sourceQuests = { 40051 },	-- Fel Secrets
 				qg = 93127,	-- Kayn Sunfury
 				coord = { 60.5, 44.7, 672 },
+				groups = {
+					objective(1, {	-- 0/1 Allari taught
+						provider = { "n", 96655 },	-- Allari the Souleater <Illidari>
+					}),
+					objective(2, {	-- 0/1 Cyana taught
+						provider = { "n", 96420 },	-- Cyana Nightglaive <Illidari>
+					}),
+					objective(3, {	-- 0/1 Kayn taught
+						provider = { "n", 93127 },	-- Kayn Sunfury <Illidari>
+					}),
+					objective(4, {	-- 0/1 Kor'vas taught
+						provider = { "n", 99045 },	-- Kor'vas Bloodthorn <Illidari>
+					}),
+					objective(5, {	-- 0/1 Mannethrel taught
+						provider = { "n", 96652 },	-- Mannethrel Darkstar <Illidari>
+					}),
+				},
 			}),
 			q(39516, {	-- Cry Havoc and Let Slip the Illidari! [Only if you choose Havoc Spec]
 				sourceQuests = { 40051 },	-- Fel Secrets
 				qg = 93127,	-- Kayn Sunfury
 				coord = { 60.5, 44.7, 672 },
+				groups = {
+					objective(1, {	-- 0/1 Allari taught
+						provider = { "n", 96655 },	-- Allari the Souleater <Illidari>
+					}),
+					objective(2, {	-- 0/1 Cyana taught
+						provider = { "n", 96420 },	-- Cyana Nightglaive <Illidari>
+					}),
+					objective(3, {	-- 0/1 Kayn taught
+						provider = { "n", 93127 },	-- Kayn Sunfury <Illidari>
+					}),
+					objective(4, {	-- 0/1 Kor'vas taught
+						provider = { "n", 99045 },	-- Kor'vas Bloodthorn <Illidari>
+					}),
+					objective(5, {	-- 0/1 Mannethrel taught
+						provider = { "n", 96652 },	-- Mannethrel Darkstar <Illidari>
+					}),
+				},
 			}),
 			q(39663, {	-- On Felbat Wings
 				sourceQuests = {
@@ -172,7 +327,13 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 				qg = 97297,	-- Cyana Nightglaive
 				coord = { 69.9, 44.2, 672 },
 				groups = {
-					i(124672),	-- Sargerite Keystone (QI!)
+					objective(1, {	-- 0/1 Sargerite Keystone
+						provider = { "i", 124672 },	-- Sargerite Keystone
+						cr = 93802,	-- Brood Queen Tyranna <Leader of Mardum, the Shattered Abyss>
+					}),
+					objective(2, {	-- 0/1 Brood Queen Tyranna slain
+						provider = { "n", 93802 },	-- Brood Queen Tyranna <Leader of Mardum, the Shattered Abyss>
+					}),
 					i(128955, { races = ALLIANCE_ONLY }),	-- The Brood Queen's Veil
 					i(133310, { races = HORDE_ONLY }),	-- The Brood Queen's Veil
 				},
@@ -356,6 +517,24 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 				n(BONUS_OBJECTIVES, {
 					q(39742, {	-- Vault of the Wardens
 						sourceQuests = { 38672 },	-- Breaking Out
+						groups = {
+							objective(1, {	-- 0/100% Repel the Legion attackers
+								providers = {
+									{ "n", 92776 },	-- Fel Shocktrooper
+									{ "n", 97044 },	-- Inquisitor
+									{ "n", 101507 },	-- Wrathguard Legate
+									{ "n", 92782 },	-- Savage Felstalker
+									{ "n", 97069 },	-- Wrath-Lord Lekos
+									{ "n", 101505 },	-- Savage Felstalker
+									{ "n", 101508 },	-- Doomguard
+									{ "n", 96997 },	-- Kethrazor
+									{ "n", 97225 },	-- Wrathguard Legate
+									{ "n", 101506 },	-- Fel Shocktrooper
+									{ "n", 92990 },	-- Sledge
+									{ "n", 96682 },	-- Immolanth
+								},
+							}),
+						},
 					}),
 				}),
 				n(QUESTS, {
@@ -363,6 +542,14 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 						sourceQuests = { 38729 },	-- Return to the Black Temple
 						qg = 92718,	-- Maiev Shadowsong
 						coord = { 80.1, 36.6, 677 },
+						groups = {
+							objective(1, {	-- 0/1 Altruis freed
+								provider = { "n", 92849 },	-- Altruis the Sufferer <Illidari>
+							}),
+							objective(2, {	-- 0/1 Kayn freed
+								provider = { "n", 92848 },	-- Kayn Sunfury <Illidari>
+							}),
+						},
 					}),
 					q(38689, {	-- Fel Infusion
 						sourceQuests = { 38672 },	-- Breaking Out
@@ -373,6 +560,35 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 						sourceQuests = { 38672 },	-- Breaking Out
 						qg = 92980,	-- Kayn Sunfury
 						coord = { 74.4, 35.9, 677 },
+						groups = {
+							objective(1, {	-- 0/8 Imprisoned Illidari freed
+								provider = { "n", 96762 },	-- Illidari Prisoner
+							}),
+							objective(2, {	-- 0/1 Allari the Souleater
+								provider = { "n", 97614 },	-- Allari the Souleater <Illidari>
+							}),
+							objective(3, {	-- 0/1 Kor'vas
+								provider = { "n", 97622 },	-- Kor'vas Bloodthorn <Illidari>
+							}),
+							objective(4, {	-- 0/1 Falara Nightsong
+								provider = { "n", 97618 },	-- Falara Nightsong <Illidari>
+							}),
+							objective(5, {	-- 0/1 Cyana Nightglaive
+								provider = { "n", 97616 },	-- Cyana Nightglaive <Illidari>
+							}),
+							objective(6, {	-- 0/1 Jace Darkweaver
+								provider = { "n", 97615 },	-- Jace Darkweaver <Illidari>
+							}),
+							objective(7, {	-- 0/1 Lyana Darksorrow
+								provider = { "n", 97620 },	-- Lyana Darksorrow <Illidari>
+							}),
+							objective(8, {	-- 0/1 Asha Ravensong
+								provider = { "n", 97617 },	-- Asha Ravensong <Illidari>
+							}),
+							objective(9, {	-- 0/1 Marius Felbane
+								provider = { "n", 97619 },	-- Marius Felbane <Illidari>
+							}),
+						},
 					}),
 					q(38723, {	-- Stop Gul'dan! [Havoc Version]
 						sourceQuests = {
@@ -394,6 +610,11 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 						sourceQuests = { 38723, 40253 },	-- Stop Gul'dan!
 						qg = 96665,	-- Kayn Sunfury
 						coord = { 50.8, 72.8, 677 },
+						groups = {
+							objective(1, {	-- 0/1 Ride a Vampiric Felbat to the Upper Vault
+								provider = { "n", 96659 },	-- Vampiric Felbat
+							}),
+						},
 					}),
 					q(39683, {	-- Forged in Fire [Havoc Only]
 						sourceQuests = { 39682 },	-- Grand Theft Felbat
@@ -410,6 +631,15 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 						qg = 97643,	-- Kor'vas Bloodthorn
 						coord = { 41.3, 47.4, 678 },
 						groups = {
+							objective(1, {	-- 0/1 Eastern Countermeasure activated
+								provider = { "n", 99709 },	-- Countermeasures
+							}),
+							objective(2, {	-- 0/1 Southern Countermeasure activated
+								provider = { "n", 99731 },	-- Countermeasures
+							}),
+							objective(3, {	-- 0/1 Western Countermeasure activated
+								provider = { "n", 99732 },	-- Countermeasures
+							}),
 							i(128949, { races = ALLIANCE_ONLY }),	-- Infernal Firecord Sash
 							i(133315, { races = HORDE_ONLY }),	-- Infernal Firecord Sash
 						},
@@ -443,7 +673,11 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 						qg = 97644,	-- Kor'vas Bloodthorn
 						coord = { 24.4, 55.8, 679 },
 						timeline = { ADDED_12_0_0 },
-						qi = 268551,	-- Scroll of Reflection (QI!)
+						groups = {
+							objective(1, {	-- 0/1 Use the Scroll of Reflection to choose between Kayn and Altruis
+								provider = { "i", 268551 },	-- Scroll of Reflection
+							}),
+						},
 					}),
 					q(39688, {	-- Between Us and Freedom / Nightelf [Havoc]
 						sourceQuests = { 40373 },	-- A New Direction
@@ -468,6 +702,12 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 						qg = 97644,	-- Kor'vas Bloodthorn
 						coord = { 24.5, 56.2, 679 },	-- Vault of the Wardens
 						races = { BLOODELF },
+						groups = {
+							objective(2, {	-- 0/1 Randall Goldsprocket slain
+								provider = { "n", 113812 },	-- Randall Goldsprocket
+								coord = { 53.6, 19.8, LEGION_DALARAN },
+							}),
+						},
 					}),
 					q(39690, {	-- Illidari, We Are Leaving / Horde
 						sourceQuests = { 39694, 40256 },	-- Between Us and Freedom

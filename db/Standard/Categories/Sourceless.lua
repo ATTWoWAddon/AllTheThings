@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
 local flt,h,i,mm,q,s,x=_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateMountMod,_.CreateQuest,_.CreateItemSource,_.CreateExpansion;
@@ -189,7 +189,7 @@ x(10.02,{awp=100200,g={
 mm(207775,{b=1,questID=77146})}})}),
 x(11,{awp=110002,g={
 x(11.0000001,{awp=110000,g={
-mm(223510,{b=1,qis={235692},questID=82177})}})}})}}),
+mm(223510,{b=1,qi=235692,questID=82177})}})}})}}),
 h(-101,{awp=60003,sharedDescription="If you obtain this item, please provide as much information as you can about how and where you got it.",g={
 x(6,{
 x(6.0002,{awp=60002,g={
@@ -222,7 +222,6 @@ s(90962,153401,{b=1,f=29,r=2}),
 s(94503,158509,{b=1,f=28}),
 s(94500,158506,{b=1,f=26,r=2}),
 s(97184,161295,{f=22}),
-s(97191,161302,{b=1,f=23,r=1}),
 s(91909,154985,{b=1,f=8,lvl=35,r=1}),
 s(94548,158576,{b=1,f=8,lvl=35}),
 s(91906,154976,{b=1,f=25,r=1}),
@@ -339,7 +338,7 @@ q(57193),
 q(57408)}}),
 x(8.0205,{awp=80205,g={
 q(57550),
-q(57640,{description="Type: |cFFf09f26PvP|r\nCategory: |cFFf09f26Korrak's Revenge|r",lvl=10,maps={1537},qgs={13151}})}}),
+q(57640,{description="Type: |cFFf09f26PvP|r\nCategory: |cFFf09f26Korrak's Revenge|r",lvl=10,maps={1537},qg=13151})}}),
 x(8.03,{awp=80300,g={
 q(58576),
 q(59038),
@@ -407,9 +406,7 @@ x(11,{awp=110002,g={
 x(11.0000001,{awp=110000,g={
 q(79187),
 q(81466),
-q(81696),
-q(83214),
-q(83034)}}),
+q(81696)}}),
 x(11.0002,{
 q(84255),
 q(84584)}),
@@ -432,8 +429,5 @@ q(92813)}}),
 x(11.0205,{awp=110205,g={
 q(93516)}}),
 x(11.0207,{awp=110207,g={
-q(84833)}})}}),
-x(12,{awp=120001,g={
-x(12.0000001,{awp=120000,g={
-q(94747)}})}})}})}
+q(84833)}})}})}})}
 end)

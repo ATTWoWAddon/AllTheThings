@@ -10,9 +10,9 @@ createLocalizationString({
 		es = "No adquirido",
 		mx = "No coleccionado",
 		fr = "Pas Collecté",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
+		it = "Non raccolto",	-- TODO: verify it.
+		ko = "미수집",	-- TODO: verify it.
+		pt = "Não coletado",	-- TODO: verify it.
 		ru = "Не Собрано",
 		cn = "未收藏",
 		tw = "未收集",

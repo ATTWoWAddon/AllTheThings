@@ -550,10 +550,12 @@ battleground(1478, {	-- Ashran
 					82909,	-- Chris Clarkie <SI:7 Operative>
 					-- #endif
 				},
-				cost = { { "i", 112128, 1 } },	-- Blood Elf Ear
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Blood Elf Ear
+						cost = {{ "i", 112128, 1 }},	-- Blood Elf Ear
+					}),
 					i(170073),	-- Dented Ashmaul Strongbox
 					i(128216, {	-- Dented Ashmaul Strongbox
 						races = ALLIANCE_ONLY,
@@ -564,10 +566,12 @@ battleground(1478, {	-- Ashran
 			}),
 			q(36041, {	-- Draenei Tail
 				qg = 83869,	-- Angry Zurge
-				cost = { { "i", 112121, 1 } },	-- Draenei Tail
 				races = HORDE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Draenei Tail
+						cost = {{ "i", 112121, 1 }},	-- Draenei Tail
+					}),
 					i(128215, {	-- Dented Ashmaul Strongbox
 						races = HORDE_ONLY,
 						sym = { {"sub", "pvp_gear_faction_base", EXPANSION.WOD, SEASON_WARMONGERING, FACTION_HEADER_HORDE, PVP_COMBATANT }, },
@@ -577,10 +581,12 @@ battleground(1478, {	-- Ashran
 			}),
 			q(36034, {	-- Dwarf Spine
 				qg = 83869,	-- Angry Zurge
-				cost = { { "i", 112126, 1 } },	-- Dwarf Spine
 				races = HORDE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dwarf Spine
+						cost = {{ "i", 112126, 1 }},	-- Dwarf Spine
+					}),
 					i(128215, {	-- Dented Ashmaul Strongbox
 						races = HORDE_ONLY,
 						sym = { {"sub", "pvp_gear_faction_base", EXPANSION.WOD, SEASON_WARMONGERING, FACTION_HEADER_HORDE, PVP_COMBATANT }, },
@@ -596,10 +602,12 @@ battleground(1478, {	-- Ashran
 					82909,	-- Chris Clarkie <SI:7 Operative>
 					-- #endif
 				},
-				cost = { { "i", 112015, 1 } },	-- Forsaken Brains
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Forsaken Brains
+						cost = {{ "i", 112015, 1 }},	-- Forsaken Brains
+					}),
 					i(170073),	-- Dented Ashmaul Strongbox
 					i(128216, {	-- Dented Ashmaul Strongbox
 						races = ALLIANCE_ONLY,
@@ -616,10 +624,12 @@ battleground(1478, {	-- Ashran
 					82909,	-- Chris Clarkie <SI:7 Operative>
 					-- #endif
 				},
-				cost = { { "i", 112125, 1 } },	-- Goblin Nose
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Goblin Nose
+						cost = {{ "i", 112125, 1 }},	-- Goblin Nose
+					}),
 					i(170073),	-- Dented Ashmaul Strongbox
 					i(128216, {	-- Dented Ashmaul Strongbox
 						races = ALLIANCE_ONLY,
@@ -630,10 +640,12 @@ battleground(1478, {	-- Ashran
 			}),
 			q(36042, {	-- Human Bone Chip
 				qg = 83869,	-- Angry Zurge
-				cost = { { "i", 112131, 1 } },	-- Human Bone Chip
 				races = HORDE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Human Bone Chip
+						cost = {{ "i", 112131, 1 }},	-- Human Bone Chip
+					}),
 					i(128215, {	-- Dented Ashmaul Strongbox
 						races = HORDE_ONLY,
 						sym = { {"sub", "pvp_gear_faction_base", EXPANSION.WOD, SEASON_WARMONGERING, FACTION_HEADER_HORDE, PVP_COMBATANT }, },
@@ -649,10 +661,12 @@ battleground(1478, {	-- Ashran
 					82909,	-- Chris Clarkie <SI:7 Operative>
 					-- #endif
 				},
-				cost = { { "i", 112122, 1 } },	-- Orc Tooth
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Orc Tooth
+						cost = {{ "i", 112122, 1 }},	-- Orc Tooth
+					}),
 					i(170073),	-- Dented Ashmaul Strongbox
 					i(128216, {	-- Dented Ashmaul Strongbox
 						races = ALLIANCE_ONLY,
@@ -669,10 +683,12 @@ battleground(1478, {	-- Ashran
 					82909,	-- Chris Clarkie <SI:7 Operative>
 					-- #endif
 				},
-				cost = { { "i", 112113, 1 } },	-- Pandaren Hide
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Pandaren Hide
+						cost = {{ "i", 112113, 1 }},	-- Pandaren Hide
+					}),
 					i(170073),	-- Dented Ashmaul Strongbox
 					i(128216, {	-- Dented Ashmaul Strongbox
 						races = ALLIANCE_ONLY,
@@ -683,10 +699,12 @@ battleground(1478, {	-- Ashran
 			}),
 			q(36038, {	-- Pandaren Hide [H]
 				qg = 83869,	-- Angry Zurge
-				cost = { { "i", 112113, 1 } },	-- Pandaren Hide
 				races = HORDE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Pandaren Hide
+						cost = {{ "i", 112113, 1 }},	-- Pandaren Hide
+					}),
 					i(170073),	-- Dented Ashmaul Strongbox
 					i(128215, {	-- Dented Ashmaul Strongbox
 						races = HORDE_ONLY,
@@ -697,10 +715,12 @@ battleground(1478, {	-- Ashran
 			}),
 			q(36033, {	-- Severed Night Elf Head
 				qg = 83869,	-- Angry Zurge
-				cost = { { "i", 112124, 1 } },	-- Severed Night Elf Head
 				races = HORDE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Severed Night Elf Head
+						cost = {{ "i", 112124, 1 }},	-- Severed Night Elf Head
+					}),
 					i(128215, {	-- Dented Ashmaul Strongbox
 						races = HORDE_ONLY,
 						sym = { {"sub", "pvp_gear_faction_base", EXPANSION.WOD, SEASON_WARMONGERING, FACTION_HEADER_HORDE, PVP_COMBATANT }, },
@@ -716,10 +736,12 @@ battleground(1478, {	-- Ashran
 					82909,	-- Chris Clarkie <SI:7 Operative>
 					-- #endif
 				},
-				cost = { { "i", 112123, 1 } },	-- Tauren Hoof
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Tauren Hoof
+						cost = {{ "i", 112123, 1 }},	-- Tauren Hoof
+					}),
 					i(170073),	-- Dented Ashmaul Strongbox
 					i(128216, {	-- Dented Ashmaul Strongbox
 						races = ALLIANCE_ONLY,
@@ -736,10 +758,12 @@ battleground(1478, {	-- Ashran
 					82909,	-- Chris Clarkie <SI:7 Operative>
 					-- #endif
 				},
-				cost = { { "i", 112120, 1 } },	-- Troll Feet
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Troll Feet
+						cost = {{ "i", 112120, 1 }},	-- Troll Feet
+					}),
 					i(170073),	-- Dented Ashmaul Strongbox
 					i(128216, {	-- Dented Ashmaul Strongbox
 						races = ALLIANCE_ONLY,
@@ -750,10 +774,12 @@ battleground(1478, {	-- Ashran
 			}),
 			q(36040, {	-- Tuft of Gnome Hair
 				qg = 83869,	-- Angry Zurge
-				cost = { { "i", 112127, 1 } },	-- Tuft of Gnome Hair
 				races = HORDE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Tuft of Gnome Hair
+						cost = {{ "i", 112127, 1 }},	-- Tuft of Gnome Hair
+					}),
 					i(128215, {	-- Dented Ashmaul Strongbox
 						races = HORDE_ONLY,
 						sym = { {"sub", "pvp_gear_faction_base", EXPANSION.WOD, SEASON_WARMONGERING, FACTION_HEADER_HORDE, PVP_COMBATANT }, },
@@ -763,10 +789,12 @@ battleground(1478, {	-- Ashran
 			}),
 			q(36884, {	-- Worgen Snout
 				qg = 83869,	-- Angry Zurge
-				cost = { { "i", 112119, 1 } },	-- Worgen Snout
 				races = HORDE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Worgen Snout
+						cost = {{ "i", 112119, 1 }},	-- Worgen Snout
+					}),
 					i(128215, {	-- Dented Ashmaul Strongbox
 						races = HORDE_ONLY,
 						sym = { {"sub", "pvp_gear_faction_base", EXPANSION.WOD, SEASON_WARMONGERING, FACTION_HEADER_HORDE, PVP_COMBATANT }, },
@@ -2049,6 +2077,13 @@ battleground(1478, {	-- Ashran
 			i(114845),	-- Tome of Blink [Mage]
 			i(118333),	-- Universal Language Compensator [Part 1 of 3]
 			i(118334),	-- Universal Language Filter [Part 2 of 3]
+			i(118377, {	-- Universal Language Module
+				cost = {
+					{ "i", 118333, 1 },	-- 1x Universal Language Compensator
+					{ "i", 118334, 1 },	-- 1x Universal Language Filter
+					{ "i", 118335, 1 },	-- 1x Universal Language Repository
+				},
+			}),
 			i(118335),	-- Universal Language Repository [Part 3 of 3]
 			i(117016),	-- Wand of Arcane Imprisonment
 			i(117013),	-- Wand of Lightning Shield

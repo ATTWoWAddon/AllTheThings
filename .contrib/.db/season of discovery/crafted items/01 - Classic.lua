@@ -1,10 +1,6 @@
 ---------------------------------------------
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
-local function ClassicCost(cost)
-	-- This data is provided by ReagentsDB in Retail
-	return cost
-end
 root(ROOTS.Craftables, {
 	prof(ALCHEMY, {
 		filter(CONSUMABLES, {
@@ -536,6 +532,7 @@ root(ROOTS.Craftables, {
 		i(3664),	-- Crocolisk Gumbo
 		i(3662),	-- Crocolisk Steak
 		i(3665),	-- Curiously Tasty Omelet
+		applyclassicphase(SOD_PHASE_SIX, i(232436, {timeline = { ADDED_1_15_5 }})),	-- Darkclaw Bisque
 		i(5478),	-- Dig Rat Stew
 		applyclassicphase(PHASE_FIVE, i(21023)),	-- Dirge's Kickin' Chimaerok Chops
 		i(12217),	-- Dragonbreath Chili
@@ -584,6 +581,7 @@ root(ROOTS.Craftables, {
 		i(787),	-- Slitherskin Mackerel
 		i(6890),	-- Smoked Bear Meat
 		applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20452)),	-- Smoked Desert Dumplings
+		applyclassicphase(SOD_PHASE_SIX, i(232438, {timeline = { ADDED_1_15_5 }})),	-- Smoked Redgill
 		i(21072),	-- Smoked Sagefish
 		i(3729),	-- Soothing Turtle Bisque
 		i(12216),	-- Spiced Chili Crab
@@ -1018,6 +1016,7 @@ root(ROOTS.Craftables, {
 	}),
 	prof(FIRST_AID, {
 		i(6452),	-- Anti-Venom
+		applyclassicphase(SOD_PHASE_SIX, i(232433, {timeline = { ADDED_1_15_5 }})),	-- Dense Runecloth Bandage
 		i(2581),	-- Heavy Linen Bandage
 		i(8545),	-- Heavy Mageweave Bandage
 		i(14530),	-- Heavy Runecloth Bandage
@@ -1439,8 +1438,7 @@ root(ROOTS.Craftables, {
 				i(3821),	-- Goldthorn
 				i(3369),	-- Grave Moss
 				i(8846),	-- Gromsblood
-				applyclassicphase(SOD_PHASE_SIX, i(234012, {	-- Hive Thistle
-				})),
+				applyclassicphase(SOD_PHASE_SIX, i(234012)),	-- Hive Thistle
 				i(13467),	-- Icecap
 				i(3358),	-- Khadgar's Whisker
 				i(3356),	-- Kingsblood
@@ -1881,14 +1879,12 @@ root(ROOTS.Craftables, {
 						i(11370),	-- Dark Iron Ore
 						i(2776),	-- Gold Ore
 						i(2772),	-- Iron Ore
-						applyclassicphase(PHASE_FIVE, i(22203, {	-- Large Obsidian Shard
-						})),
+						applyclassicphase(PHASE_FIVE, i(22203)),	-- Large Obsidian Shard
 						i(3858),	-- Mithril Ore
 						i(2775, {	-- Silver Ore
 							description = "Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits.",
 						}),
-						applyclassicphase(PHASE_FIVE, i(22202, {	-- Small Obsidian Shard
-						})),
+						applyclassicphase(PHASE_FIVE, i(22202)),	-- Small Obsidian Shard
 						i(10620),	-- Thorium Ore
 						i(2771),	-- Tin Ore
 						i(7911, {	-- Truesilver Ore
@@ -1919,8 +1915,7 @@ root(ROOTS.Craftables, {
 						i(8150, {	-- Deeprock Salt
 							description = "Can drop from any highlevel earth elemental and construct creatures, and miners can get additional yield from mining the corpse.",
 						}),
-						applyclassicphase(PHASE_FOUR, i(19774, {	-- Souldarite
-						})),
+						applyclassicphase(PHASE_FOUR, i(19774)),	-- Souldarite
 					},
 					-- ____________________________________________
 					-- Gems (obtainable from prospecting):
@@ -1950,61 +1945,23 @@ root(ROOTS.Craftables, {
 				}),
 			}),
 			header(HEADERS.Spell, 2656, {	-- Smelting
-				i(2841, {	-- Bronze Bar
-					cost = ClassicCost({
-						{ "i", 2840, 1 },	-- Copper Bar
-						{ "i", 3576, 1 },	-- Tin Bar
-					}),
-				}),
-				i(2840, {	-- Copper Bar
-					cost = ClassicCost({ { "i", 2770, 1 } }),	-- Copper Ore
-				}),
+				i(2841),	-- Bronze Bar
+				i(2840),	-- Copper Bar
 				i(11371, {	-- Dark Iron Bar
-					cost = ClassicCost({ { "i", 11370, 8 } }),	-- Dark Iron Ore
 					description = "Learning how to melt Dark Iron Ore from Gloom'rel costs 2 Star Ruby, 20 Gold Bars, and 10 Truesilver Bars.\n\nThe Black Forge can be found in Blackrock Depths, just past the Summoner's Tomb. Head right into The Molten Bridge, and the forge will be on the left side.\nThe Black Anvil can be found by Lord Incendius in the same dungeon.",
 				}),
-				applyclassicphase(PHASE_THREE, i(17771, {	-- Enchanted / Elementium Bar
-					cost = ClassicCost({
-						{ "i", 18562, 1 },	-- Elementium Ore
-						{ "i", 12360, 10 },	-- Arcanite Bar
-						{ "i", 17010, 1 },	-- Fiery Core
-						{ "i", 18567, 3 },	-- Elemental Flux
-					}),
-				})),
-				i(3577, {	-- Gold Bar
-					cost = ClassicCost({ { "i", 2776, 1 } }),	-- Gold Ore
-				}),
-				i(3575, {	-- Iron Bar
-					cost = ClassicCost({ { "i", 2772, 1 } }),	-- Iron Ore
-				}),
-				i(3860, {	-- Mithril Bar
-					cost = ClassicCost({ { "i", 3858, 1 } }),	-- Mithril Ore
-				}),
+				applyclassicphase(PHASE_THREE, i(17771)),	-- Enchanted / Elementium Bar
+				i(3577),	-- Gold Bar
+				i(3575),	-- Iron Bar
+				i(3860),	-- Mithril Bar
 				applyclassicphase(SOD_PHASE_SIX, i(234003, {	-- Obsidian-Infused Thorium Bar
 					timeline = { ADDED_1_15_5 },
-					cost = ClassicCost({
-						{ "i", 12655, 2 },	-- Enchanted Thorium Bar
-						{ "i", 22203, 2 },	-- Large Obsidian Shard
-					}),
 				})),
-				i(2842, {	-- Silver Bar
-					cost = ClassicCost({ { "i", 2775, 1 } }),	-- Silver Ore
-				}),
-				i(3859, {	-- Steel Bar
-					cost = ClassicCost({
-						{ "i", 3575, 1 },	-- Iron Bar
-						{ "i", 3857, 1 },	-- Coal
-					}),
-				}),
-				i(12359, {	-- Thorium Bar
-					cost = ClassicCost({ { "i", 10620, 1 } }),	-- Thorium Ore
-				}),
-				i(3576, {	-- Tin Bar
-					cost = ClassicCost({ { "i", 2771, 1 } }),	-- Tin Ore
-				}),
-				i(6037, {	-- Truesilver Bar
-					cost = ClassicCost({ { "i", 7911, 1 } }),	-- Truesilver Ore
-				}),
+				i(2842),	-- Silver Bar
+				i(3859),	-- Steel Bar
+				i(12359),	-- Thorium Bar
+				i(3576),	-- Tin Bar
+				i(6037),	-- Truesilver Bar
 			}),
 		},
 	}),

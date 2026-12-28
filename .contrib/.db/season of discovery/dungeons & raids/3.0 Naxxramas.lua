@@ -119,7 +119,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 				}),
 				q(9250, {	-- Frame of Atiesh
 					description = "Collect 40 of the Splinters to craft the Frame of Atiesh. This starts the quest chain for Atiesh. You will need to coordinate with your guild to get priority on Splinters.",
-					provider = { "i", 22727 },	-- Frame of Atiesh
+					qs = 22727,	-- Frame of Atiesh (QS!)
 					cost = { { "i", 22726, 40 } },	-- Splinter of Atiesh
 					classes = { PRIEST, MAGE, WARLOCK, DRUID },
 					lvl = 60,
@@ -144,15 +144,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 						coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22353, 1 },	-- Desecrated Helmet
-							{ "i", 22375, 15 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 5 },	-- Arcanite Bar
-							{ "i", 20725, 1 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Helmet
+								cost = {{ "i", 22353, 1 }},	-- Desecrated Helmet
+							}),
+							objective(2, {	-- 0/15 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 15 }},	-- 15x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/5 Arcanite Bar
+								cost = {{ "i", 12360, 5 }},	-- 5x Arcanite Bar
+							}),
+							objective(4, {	-- 0/1 Nexus Crystal
+								cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+							}),
 							i(22418),	-- Dreadnaught Helmet
 						},
 					}),
@@ -160,15 +166,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 						coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22354, 1 },	-- Desecrated Pauldrons
-							{ "i", 22375, 12 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 2 },	-- Arcanite Bar
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Pauldrons
+								cost = {{ "i", 22354, 1 }},	-- Desecrated Pauldrons
+							}),
+							objective(2, {	-- 0/12 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 12 }},	-- 12x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/2 Arcanite Bar
+								cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22419),	-- Dreadnaught Pauldrons
 						},
 					}),
@@ -176,15 +188,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 						coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22349, 1 },	-- Desecrated Breastplate
-							{ "i", 22375, 25 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 4 },	-- Arcanite Bar
-							{ "i", 20725, 2 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Breastplate
+								cost = {{ "i", 22349, 1 }},	-- Desecrated Breastplate
+							}),
+							objective(2, {	-- 0/25 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 25 }},	-- 25x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/4 Arcanite Bar
+								cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+							}),
+							objective(4, {	-- 0/2 Nexus Crystal
+								cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+							}),
 							i(22416),	-- Dreadnaught Breastplate
 						},
 					}),
@@ -192,15 +210,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 						coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22355, 1 },	-- Desecrated Bracers
-							{ "i", 22375, 6 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 20725, 1 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Bracers
+								cost = {{ "i", 22355, 1 }},	-- Desecrated Bracers
+							}),
+							objective(2, {	-- 0/6 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 6 }},	-- 6x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/1 Nexus Crystal
+								cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+							}),
 							i(22423),	-- Dreadnaught Bracers
 						},
 					}),
@@ -208,15 +232,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 						coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22357, 1 },	-- Desecrated Gauntlets
-							{ "i", 22375, 8 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 15407, 5 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Gauntlets
+								cost = {{ "i", 22357, 1 }},	-- Desecrated Gauntlets
+							}),
+							objective(2, {	-- 0/8 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 8 }},	-- 8x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/5 Cured Rugged Hide
+								cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+							}),
 							i(22421),	-- Dreadnaught Gauntlets
 						},
 					}),
@@ -224,15 +254,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 						coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22356, 1 },	-- Desecrated Waistguard
-							{ "i", 22375, 8 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 15407, 5 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Waistguard
+								cost = {{ "i", 22356, 1 }},	-- Desecrated Waistguard
+							}),
+							objective(2, {	-- 0/8 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 8 }},	-- 8x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/5 Cured Rugged Hide
+								cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+							}),
 							i(22422),	-- Dreadnaught Waistguard
 						},
 					}),
@@ -240,15 +276,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 						coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22352, 1 },	-- Desecrated Legplates
-							{ "i", 22375, 20 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 4 },	-- Arcanite Bar
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Legplates
+								cost = {{ "i", 22352, 1 }},	-- Desecrated Legplates
+							}),
+							objective(2, {	-- 0/20 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 20 }},	-- 20x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/4 Arcanite Bar
+								cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22417),	-- Dreadnaught Legplates
 						},
 					}),
@@ -256,15 +298,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 						coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22358, 1 },	-- Desecrated Sabatons
-							{ "i", 22375, 12 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 2 },	-- Arcanite Bar
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Sabatons
+								cost = {{ "i", 22358, 1 }},	-- Desecrated Sabatons
+							}),
+							objective(2, {	-- 0/12 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 12 }},	-- 12x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/2 Arcanite Bar
+								cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22420),	-- Dreadnaught Sabatons
 						},
 					}),
@@ -274,15 +322,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22360, 1 },	-- Desecrated Headpiece
-							{ "i", 22375, 15 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 5 },	-- Arcanite Bar
-							{ "i", 15407, 2 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Headpiece
+								cost = {{ "i", 22360, 1 }},	-- Desecrated Headpiece
+							}),
+							objective(2, {	-- 0/15 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 15 }},	-- 15x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/5 Arcanite Bar
+								cost = {{ "i", 12360, 5 }},	-- 5x Arcanite Bar
+							}),
+							objective(4, {	-- 0/2 Cured Rugged Hide
+								cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+							}),
 							i(22428),	-- Redemption Headpiece
 						},
 					}),
@@ -290,15 +344,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22361, 1 },	-- Desecrated Spaulders
-							{ "i", 22375, 12 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 2 },	-- Arcanite Bar
-							{ "i", 20725, 2 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Spaulders
+								cost = {{ "i", 22361, 1 }},	-- Desecrated Spaulders
+							}),
+							objective(2, {	-- 0/12 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 12 }},	-- 12x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/2 Arcanite Bar
+								cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+							}),
+							objective(4, {	-- 0/2 Nexus Crystal
+								cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+							}),
 							i(22429),	-- Redemption Spaulders
 						},
 					}),
@@ -306,15 +366,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22350, 1 },	-- Desecrated Tunic
-							{ "i", 22375, 25 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 4 },	-- Arcanite Bar
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Tunic
+								cost = {{ "i", 22350, 1 }},	-- Desecrated Tunic
+							}),
+							objective(2, {	-- 0/25 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 25 }},	-- 25x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/4 Arcanite Bar
+								cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22425),	-- Redemption Tunic
 						},
 					}),
@@ -322,15 +388,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22362, 1 },	-- Desecrated Wristguards
-							{ "i", 22375, 6 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 15407, 2 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Wristguards
+								cost = {{ "i", 22362, 1 }},	-- Desecrated Wristguards
+							}),
+							objective(2, {	-- 0/6 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 6 }},	-- 6x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/2 Cured Rugged Hide
+								cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+							}),
 							i(22424),	-- Redemption Wristguards
 						},
 					}),
@@ -338,15 +410,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22364, 1 },	-- Desecrated Handguards
-							{ "i", 22375, 8 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 15407, 5 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Handguards
+								cost = {{ "i", 22364, 1 }},	-- Desecrated Handguards
+							}),
+							objective(2, {	-- 0/8 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 8 }},	-- 8x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/5 Cured Rugged Hide
+								cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+							}),
 							i(22426),	-- Redemption Handguards
 						},
 					}),
@@ -354,15 +432,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22363, 1 },	-- Desecrated Girdle
-							{ "i", 22375, 8 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 20725, 3 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Girdle
+								cost = {{ "i", 22363, 1 }},	-- Desecrated Girdle
+							}),
+							objective(2, {	-- 0/8 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 8 }},	-- 8x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/3 Nexus Crystal
+								cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+							}),
 							i(22431),	-- Redemption Girdle
 						},
 					}),
@@ -370,15 +454,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22359, 1 },	-- Desecrated Legguards
-							{ "i", 22375, 20 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 4 },	-- Arcanite Bar
-							{ "i", 20725, 2 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Legguards
+								cost = {{ "i", 22359, 1 }},	-- Desecrated Legguards
+							}),
+							objective(2, {	-- 0/20 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 20 }},	-- 20x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/4 Arcanite Bar
+								cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+							}),
+							objective(4, {	-- 0/2 Nexus Crystal
+								cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+							}),
 							i(22427),	-- Redemption Legguards
 						},
 					}),
@@ -386,15 +476,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22365, 1 },	-- Desecrated Boots
-							{ "i", 22375, 12 },	-- Wartorn Plate Scrap
-							{ "i", 12360, 2 },	-- Arcanite Bar
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Boots
+								cost = {{ "i", 22365, 1 }},	-- Desecrated Boots
+							}),
+							objective(2, {	-- 0/12 Wartorn Plate Scrap
+								cost = {{ "i", 22375, 12 }},	-- 12x Wartorn Plate Scrap
+							}),
+							objective(3, {	-- 0/2 Arcanite Bar
+								cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22430),	-- Redemption Boots
 						},
 					}),
@@ -404,15 +500,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 						coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22360, 1 },	-- Desecrated Headpiece
-							{ "i", 22374, 15 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 4 },	-- Arcanite Bar
-							{ "i", 20725, 2 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Headpiece
+								cost = {{ "i", 22360, 1 }},	-- Desecrated Headpiece
+							}),
+							objective(2, {	-- 0/15 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 15 }},	-- 15x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/4 Arcanite Bar
+								cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+							}),
+							objective(4, {	-- 0/2 Nexus Crystal
+								cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+							}),
 							i(22438),	-- Cryptstalker Headpiece
 						},
 					}),
@@ -420,15 +522,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 						coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22361, 1 },	-- Desecrated Spaulders
-							{ "i", 22374, 12 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 2 },	-- Arcanite Bar
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Spaulders
+								cost = {{ "i", 22361, 1 }},	-- Desecrated Spaulders
+							}),
+							objective(2, {	-- 0/12 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 12 }},	-- 12x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/2 Arcanite Bar
+								cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22439),	-- Cryptstalker Spaulders
 						},
 					}),
@@ -436,15 +544,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 						coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22350, 1 },	-- Desecrated Tunic
-							{ "i", 22374, 25 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 4 },	-- Arcanite Bar
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Tunic
+								cost = {{ "i", 22350, 1 }},	-- Desecrated Tunic
+							}),
+							objective(2, {	-- 0/25 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 25 }},	-- 25x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/4 Arcanite Bar
+								cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22436),	-- Cryptstalker Tunic
 						},
 					}),
@@ -452,15 +566,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 						coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22362, 1 },	-- Desecrated Wristguards
-							{ "i", 22374, 6 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 15407, 2 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Wristguards
+								cost = {{ "i", 22362, 1 }},	-- Desecrated Wristguards
+							}),
+							objective(2, {	-- 0/6 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 6 }},	-- 6x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/2 Cured Rugged Hide
+								cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+							}),
 							i(22443),	-- Cryptstalker Wristguards
 						},
 					}),
@@ -468,15 +588,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 						coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22364, 1 },	-- Desecrated Handguards
-							{ "i", 22374, 8 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 15407, 5 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Handguards
+								cost = {{ "i", 22364, 1 }},	-- Desecrated Handguards
+							}),
+							objective(2, {	-- 0/8 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 8 }},	-- 8x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/5 Cured Rugged Hide
+								cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+							}),
 							i(22441),	-- Cryptstalker Handguards
 						},
 					}),
@@ -484,15 +610,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 						coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22363, 1 },	-- Desecrated Girdle
-							{ "i", 22374, 8 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 20725, 3 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Girdle
+								cost = {{ "i", 22363, 1 }},	-- Desecrated Girdle
+							}),
+							objective(2, {	-- 0/8 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 8 }},	-- 8x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/3 Nexus Crystal
+								cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+							}),
 							i(22442),	-- Cryptstalker Girdle
 						},
 					}),
@@ -500,15 +632,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 						coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22359, 1 },	-- Desecrated Legguards
-							{ "i", 22374, 20 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 3 },	-- Arcanite Bar
-							{ "i", 15407, 5 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Legguards
+								cost = {{ "i", 22359, 1 }},	-- Desecrated Legguards
+							}),
+							objective(2, {	-- 0/20 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 20 }},	-- 20x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/3 Arcanite Bar
+								cost = {{ "i", 12360, 3 }},	-- 3x Arcanite Bar
+							}),
+							objective(4, {	-- 0/5 Cured Rugged Hide
+								cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+							}),
 							i(22437),	-- Cryptstalker Legguards
 						},
 					}),
@@ -516,15 +654,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 						coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22365, 1 },	-- Desecrated Boots
-							{ "i", 22374, 12 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 20725, 3 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Boots
+								cost = {{ "i", 22365, 1 }},	-- Desecrated Boots
+							}),
+							objective(2, {	-- 0/12 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 12 }},	-- 12x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/3 Nexus Crystal
+								cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+							}),
 							i(22440),	-- Cryptstalker Boots
 						},
 					}),
@@ -670,15 +814,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22367, 1 },	-- Desecrated Circlet
-							{ "i", 22376, 15 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 3 },	-- Mooncloth
-							{ "i", 20725, 3 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Circlet
+								cost = {{ "i", 22367, 1 }},	-- Desecrated Circlet
+							}),
+							objective(2, {	-- 0/15 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 15 }},	-- 15x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/3 Mooncloth
+								cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+							}),
+							objective(4, {	-- 0/3 Nexus Crystal
+								cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+							}),
 							i(22514),	-- Circlet of Faith
 						},
 					}),
@@ -686,15 +836,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22368, 1 },	-- Desecrated Shoulderpads
-							{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 2 },	-- Mooncloth
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Shoulderpads
+								cost = {{ "i", 22368, 1 }},	-- Desecrated Shoulderpads
+							}),
+							objective(2, {	-- 0/12 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/2 Mooncloth
+								cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22515),	-- Shoulderpads of Faith
 						},
 					}),
@@ -702,15 +858,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22351, 1 },	-- Desecrated Robe
-							{ "i", 22376, 25 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 4 },	-- Mooncloth
-							{ "i", 20725, 2 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Robe
+								cost = {{ "i", 22351, 1 }},	-- Desecrated Robe
+							}),
+							objective(2, {	-- 0/25 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 25 }},	-- 25x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/4 Mooncloth
+								cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+							}),
+							objective(4, {	-- 0/2 Nexus Crystal
+								cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+							}),
 							i(22512),	-- Robe of Faith
 						},
 					}),
@@ -718,29 +880,39 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22369, 1 },	-- Desecrated Bindings
-							{ "i", 22376, 6 },	-- Wartorn Cloth Scrap
-							{ "i", 12363, 1 },	-- Arcane Crystal
-							{ "i", 20725, 1 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Bindings
+								cost = {{ "i", 22369, 1 }},	-- Desecrated Bindings
+							}),
+							objective(2, {	-- 0/6 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 6 }},	-- 6x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/1 Arcane Crystal
+								cost = {{ "i", 12363, 1 }},	-- Arcane Crystal
+							}),
+							objective(4, {	-- 0/1 Nexus Crystal
+								cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+							}),
 							i(22519),	-- Bindings of Faith
 						},
 					}),
 					q(9116, {	-- Gloves of Faith
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
-						cost = {
-							{ "i", 22371, 1 },	-- Desecrated Gloves
-							{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 4 },	-- Mooncloth
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Gloves
+								cost = {{ "i", 22371, 1 }},	-- Desecrated Gloves
+							}),
+							objective(2, {	-- 0/8 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/4 Mooncloth
+								cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+							}),
 							i(22517),	-- Gloves of Faith
 						},
 					}),
@@ -748,15 +920,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22370, 1 },	-- Desecrated Belt
-							{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-							{ "i", 12363, 2 },	-- Arcane Crystal
-							{ "i", 14342, 2 },	-- Mooncloth
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Belt
+								cost = {{ "i", 22370, 1 }},	-- Desecrated Belt
+							}),
+							objective(2, {	-- 0/8 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/2 Arcane Crystal
+								cost = {{ "i", 12363, 2 }},	-- 2x Arcane Crystal
+							}),
+							objective(4, {	-- 0/2 Mooncloth
+								cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+							}),
 							i(22518),	-- Belt of Faith
 						},
 					}),
@@ -764,15 +942,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22366, 1 },	-- Desecrated Leggings
-							{ "i", 22376, 20 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 4 },	-- Mooncloth
-							{ "i", 20725, 2 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Leggings
+								cost = {{ "i", 22366, 1 }},	-- Desecrated Leggings
+							}),
+							objective(2, {	-- 0/20 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 20 }},	-- 20x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/4 Mooncloth
+								cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+							}),
+							objective(4, {	-- 0/2 Nexus Crystal
+								cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+							}),
 							i(22513),	-- Leggings of Faith
 						},
 					}),
@@ -780,15 +964,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 						coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22372, 1 },	-- Desecrated Sandals
-							{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 2 },	-- Mooncloth
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Sandals
+								cost = {{ "i", 22372, 1 }},	-- Desecrated Sandals
+							}),
+							objective(2, {	-- 0/12 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/2 Mooncloth
+								cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22516),	-- Sandals of Faith
 						},
 					}),
@@ -798,15 +988,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 						coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22360, 1 },	-- Desecrated Headpiece
-							{ "i", 22374, 15 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 4 },	-- Arcanite Bar
-							{ "i", 20725, 2 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Headpiece
+								cost = {{ "i", 22360, 1 }},	-- Desecrated Headpiece
+							}),
+							objective(2, {	-- 0/15 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 15 }},	-- 15x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/4 Arcanite Bar
+								cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+							}),
+							objective(4, {	-- 0/2 Nexus Crystal
+								cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+							}),
 							i(22466),	-- Earthshatter Headpiece
 						},
 					}),
@@ -814,15 +1010,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 						coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22361, 1 },	-- Desecrated Spaulders
-							{ "i", 22374, 12 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 2 },	-- Arcanite Bar
-							{ "i", 14342, 2 },	-- Mooncloth
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Spaulders
+								cost = {{ "i", 22361, 1 }},	-- Desecrated Spaulders
+							}),
+							objective(2, {	-- 0/12 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 12 }},	-- 12x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/2 Arcanite Bar
+								cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+							}),
+							objective(4, {	-- 0/2 Mooncloth
+								cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+							}),
 							i(22467),	-- Earthshatter Spaulders
 						},
 					}),
@@ -830,15 +1032,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 						coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22350, 1 },	-- Desecrated Tunic
-							{ "i", 22374, 25 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 4 },	-- Arcanite Bar
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Tunic
+								cost = {{ "i", 22350, 1 }},	-- Desecrated Tunic
+							}),
+							objective(2, {	-- 0/25 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 25 }},	-- 25x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/4 Arcanite Bar
+								cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22464),	-- Earthshatter Tunic
 						},
 					}),
@@ -846,15 +1054,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 						coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22362, 1 },	-- Desecrated Wristguards
-							{ "i", 22374, 6 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 15407, 2 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Wristguards
+								cost = {{ "i", 22362, 1 }},	-- Desecrated Wristguards
+							}),
+							objective(2, {	-- 0/6 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 6 }},	-- 6x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/2 Cured Rugged Hide
+								cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+							}),
 							i(22471),	-- Earthshatter Wristguards
 						},
 					}),
@@ -862,15 +1076,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 						coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22364, 1 },	-- Desecrated Handguards
-							{ "i", 22374, 8 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 15407, 5 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Handguards
+								cost = {{ "i", 22364, 1 }},	-- Desecrated Handguards
+							}),
+							objective(2, {	-- 0/8 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 8 }},	-- 8x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/5 Cured Rugged Hide
+								cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+							}),
 							i(22469),	-- Earthshatter Handguards
 						},
 					}),
@@ -878,15 +1098,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 						coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22363, 1 },	-- Desecrated Girdle
-							{ "i", 22374, 8 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 20725, 3 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Girdle
+								cost = {{ "i", 22363, 1 }},	-- Desecrated Girdle
+							}),
+							objective(2, {	-- 0/8 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 8 }},	-- 8x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/3 Nexus Crystal
+								cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+							}),
 							i(22470),	-- Earthshatter Girdle
 						},
 					}),
@@ -894,15 +1120,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 						coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22359, 1 },	-- Desecrated Legguards
-							{ "i", 22374, 20 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 3 },	-- Arcanite Bar
-							{ "i", 15407, 5 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Legguards
+								cost = {{ "i", 22359, 1 }},	-- Desecrated Legguards
+							}),
+							objective(2, {	-- 0/20 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 20 }},	-- 20x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/3 Arcanite Bar
+								cost = {{ "i", 12360, 3 }},	-- 3x Arcanite Bar
+							}),
+							objective(4, {	-- 0/5 Cured Rugged Hide
+								cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+							}),
 							i(22465),	-- Earthshatter Legguards
 						},
 					}),
@@ -910,15 +1142,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 						coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22365, 1 },	-- Desecrated Boots
-							{ "i", 22374, 12 },	-- Wartorn Chain Scrap
-							{ "i", 12360, 1 },	-- Arcanite Bar
-							{ "i", 20725, 3 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Boots
+								cost = {{ "i", 22365, 1 }},	-- Desecrated Boots
+							}),
+							objective(2, {	-- 0/12 Wartorn Chain Scrap
+								cost = {{ "i", 22374, 12 }},	-- 12x Wartorn Chain Scrap
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
+							objective(4, {	-- 0/3 Nexus Crystal
+								cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+							}),
 							i(22468),	-- Earthshatter Boots
 						},
 					}),
@@ -928,15 +1166,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 						coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22367, 1 },	-- Desecrated Circlet
-							{ "i", 22376, 15 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 3 },	-- Mooncloth
-							{ "i", 20725, 3 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Circlet
+								cost = {{ "i", 22367, 1 }},	-- Desecrated Circlet
+							}),
+							objective(2, {	-- 0/15 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 15 }},	-- 15x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/3 Mooncloth
+								cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+							}),
+							objective(4, {	-- 0/3 Nexus Crystal
+								cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+							}),
 							i(22498),	-- Frostfire Circlet
 						},
 					}),
@@ -944,15 +1188,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 						coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22368, 1 },	-- Desecrated Shoulderpads
-							{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 2 },	-- Mooncloth
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Shoulderpads
+								cost = {{ "i", 22368, 1 }},	-- Desecrated Shoulderpads
+							}),
+							objective(2, {	-- 0/12 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/2 Mooncloth
+								cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22499),	-- Frostfire Shoulderpads
 						},
 					}),
@@ -960,15 +1210,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 						coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22351, 1 },	-- Desecrated Robe
-							{ "i", 22376, 25 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 4 },	-- Mooncloth
-							{ "i", 20725, 2 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Robe
+								cost = {{ "i", 22351, 1 }},	-- Desecrated Robe
+							}),
+							objective(2, {	-- 0/25 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 25 }},	-- 25x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/4 Mooncloth
+								cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+							}),
+							objective(4, {	-- 0/2 Nexus Crystal
+								cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+							}),
 							i(22496),	-- Frostfire Robe
 						},
 					}),
@@ -976,15 +1232,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 						coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22369, 1 },	-- Desecrated Bindings
-							{ "i", 22376, 6 },	-- Wartorn Cloth Scrap
-							{ "i", 12363, 1 },	-- Arcane Crystal
-							{ "i", 20725, 1 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Bindings
+								cost = {{ "i", 22369, 1 }},	-- Desecrated Bindings
+							}),
+							objective(2, {	-- 0/6 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 6 }},	-- 6x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/1 Arcane Crystal
+								cost = {{ "i", 12363, 1 }},	-- Arcane Crystal
+							}),
+							objective(4, {	-- 0/1 Nexus Crystal
+								cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+							}),
 							i(22503),	-- Frostfire Bindings
 						},
 					}),
@@ -992,14 +1254,18 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 						coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22371, 1 },	-- Desecrated Gloves
-							{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 4 },	-- Mooncloth
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Gloves
+								cost = {{ "i", 22371, 1 }},	-- Desecrated Gloves
+							}),
+							objective(2, {	-- 0/8 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/4 Mooncloth
+								cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+							}),
 							i(22501),	-- Frostfire Gloves
 						},
 					}),
@@ -1007,15 +1273,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 						coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22370, 1 },	-- Desecrated Belt
-							{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-							{ "i", 12363, 2 },	-- Arcane Crystal
-							{ "i", 14342, 2 },	-- Mooncloth
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Belt
+								cost = {{ "i", 22370, 1 }},	-- Desecrated Belt
+							}),
+							objective(2, {	-- 0/8 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/2 Arcane Crystal
+								cost = {{ "i", 12363, 2 }},	-- 2x Arcane Crystal
+							}),
+							objective(4, {	-- 0/2 Mooncloth
+								cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+							}),
 							i(22502),	-- Frostfire Belt
 						},
 					}),
@@ -1023,15 +1295,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 						coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22366, 1 },	-- Desecrated Leggings
-							{ "i", 22376, 20 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 4 },	-- Mooncloth
-							{ "i", 20725, 2 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Leggings
+								cost = {{ "i", 22366, 1 }},	-- Desecrated Leggings
+							}),
+							objective(2, {	-- 0/20 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 20 }},	-- 20x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/4 Mooncloth
+								cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+							}),
+							objective(4, {	-- 0/2 Nexus Crystal
+								cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+							}),
 							i(22497),	-- Frostfire Leggings
 						},
 					}),
@@ -1039,15 +1317,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 						coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22372, 1 },	-- Desecrated Sandals
-							{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 2 },	-- Mooncloth
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Sandals
+								cost = {{ "i", 22372, 1 }},	-- Desecrated Sandals
+							}),
+							objective(2, {	-- 0/12 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/2 Mooncloth
+								cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22500),	-- Frostfire Sandals
 						},
 					}),
@@ -1057,15 +1341,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 						coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22367, 1 },	-- Desecrated Circlet
-							{ "i", 22376, 15 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 3 },	-- Mooncloth
-							{ "i", 14344, 3 },	-- Large Brilliant Shard
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Circlet
+								cost = {{ "i", 22367, 1 }},	-- Desecrated Circlet
+							}),
+							objective(2, {	-- 0/15 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 15 }},	-- 15x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/3 Mooncloth
+								cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+							}),
+							objective(4, {	-- 0/3 Nexus Crystal
+								cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+							}),
 							i(22506),	-- Plagueheart Circlet
 						},
 					}),
@@ -1073,15 +1363,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 						coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22368, 1 },	-- Desecrated Shoulderpads
-							{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 2 },	-- Mooncloth
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Shoulderpads
+								cost = {{ "i", 22368, 1 }},	-- Desecrated Shoulderpads
+							}),
+							objective(2, {	-- 0/12 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/2 Mooncloth
+								cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22507),	-- Plagueheart Shoulderpads
 						},
 					}),
@@ -1089,15 +1385,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 						coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22351, 1 },	-- Desecrated Robe
-							{ "i", 22376, 25 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 4 },	-- Mooncloth
-							{ "i", 20725, 2 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Robe
+								cost = {{ "i", 22351, 1 }},	-- Desecrated Robe
+							}),
+							objective(2, {	-- 0/25 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 25 }},	-- 25x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/4 Mooncloth
+								cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+							}),
+							objective(4, {	-- 0/2 Nexus Crystal
+								cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+							}),
 							i(22504),	-- Plagueheart Robe
 						},
 					}),
@@ -1105,15 +1407,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 						coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22369, 1 },	-- Desecrated Bindings
-							{ "i", 22376, 6 },	-- Wartorn Cloth Scrap
-							{ "i", 12363, 1 },	-- Arcane Crystal
-							{ "i", 20725, 1 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Bindings
+								cost = {{ "i", 22369, 1 }},	-- Desecrated Bindings
+							}),
+							objective(2, {	-- 0/6 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 6 }},	-- 6x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/1 Arcane Crystal
+								cost = {{ "i", 12363, 1 }},	-- Arcane Crystal
+							}),
+							objective(4, {	-- 0/1 Nexus Crystal
+								cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+							}),
 							i(22511),	-- Plagueheart Bindings
 						},
 					}),
@@ -1121,14 +1429,18 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 						coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22371, 1 },	-- Desecrated Gloves
-							{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 4 },	-- Mooncloth
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Gloves
+								cost = {{ "i", 22371, 1 }},	-- Desecrated Gloves
+							}),
+							objective(2, {	-- 0/8 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/4 Mooncloth
+								cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+							}),
 							i(22509),	-- Plagueheart Gloves
 						},
 					}),
@@ -1136,15 +1448,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 						coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22370, 1 },	-- Desecrated Belt
-							{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 2 },	-- Mooncloth
-							{ "i", 12363, 2 },	-- Arcane Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Belt
+								cost = {{ "i", 22370, 1 }},	-- Desecrated Belt
+							}),
+							objective(2, {	-- 0/8 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/2 Arcane Crystal
+								cost = {{ "i", 12363, 2 }},	-- 2x Arcane Crystal
+							}),
+							objective(4, {	-- 0/2 Mooncloth
+								cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+							}),
 							i(22510),	-- Plagueheart Belt
 						},
 					}),
@@ -1152,15 +1470,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 						coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22366, 1 },	-- Desecrated Leggings
-							{ "i", 22376, 20 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 4 },	-- Mooncloth
-							{ "i", 20725, 2 },	-- Nexus Crystal
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Leggings
+								cost = {{ "i", 22366, 1 }},	-- Desecrated Leggings
+							}),
+							objective(2, {	-- 0/20 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 20 }},	-- 20x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/4 Mooncloth
+								cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+							}),
+							objective(4, {	-- 0/2 Nexus Crystal
+								cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+							}),
 							i(22505),	-- Plagueheart Leggings
 						},
 					}),
@@ -1168,15 +1492,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9033,	-- Echoes of War
 						qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 						coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 22372, 1 },	-- Desecrated Sandals
-							{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-							{ "i", 14342, 2 },	-- Mooncloth
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-						},
 						repeatable = true,
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Desecrated Sandals
+								cost = {{ "i", 22372, 1 }},	-- Desecrated Sandals
+							}),
+							objective(2, {	-- 0/12 Wartorn Cloth Scrap
+								cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+							}),
+							objective(3, {	-- 0/2 Mooncloth
+								cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(22508),	-- Plagueheart Sandals
 						},
 					}),
@@ -1341,15 +1671,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 					cost = {
-						{ "i", 22682, 5 },	-- Frozen Rune
-						{ "i",  7080, 2 },	-- Essence of Water
-						{ "i", 14048, 4 },	-- Bolt of Runecloth
-						{ "i", 14227, 4 },	-- Ironweb Spider Silk
 						{ "g", 2000000 },	-- 200g
 					},
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 					groups = {
+						objective(1, {	-- 0/5 Frozen Rune
+							cost = {{ "i", 22682, 5 }},	-- 5x Frozen Rune
+						}),
+						objective(2, {	-- 0/4 Bolt of Runecloth
+							cost = {{ "i", 14048, 4 }},	-- 4x Bolt of Runecloth
+						}),
+						objective(3, {	-- 0/2 Essence of Water
+							cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+						}),
+						objective(4, {	-- 0/4 Ironweb Spider Silk
+							cost = {{ "i", 14227, 4 }},	-- 4x Ironweb Spider Silk
+						}),
 						i(22658),	-- Glacial Cloak
 					},
 				}),
@@ -1358,16 +1696,24 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					cost = {
-						{ "i", 22682, 5 },	-- Frozen Rune
-						{ "i",  7080, 4 },	-- Essence of Water
-						{ "i", 14048, 4 },	-- Bolt of Runecloth
-						{ "i", 14227, 2 },	-- Ironweb Spider Silk
 						{ "g", 2000000 },	-- 200g
 					},
 					classes = { PRIEST, MAGE, WARLOCK },
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 					groups = {
+						objective(1, {	-- 0/5 Frozen Rune
+							cost = {{ "i", 22682, 5 }},	-- 5x Frozen Rune
+						}),
+						objective(2, {	-- 0/4 Bolt of Runecloth
+							cost = {{ "i", 14048, 4 }},	-- 4x Bolt of Runecloth
+						}),
+						objective(3, {	-- 0/4 Essence of Water
+							cost = {{ "i", 7080, 4 }},	-- 4x Essence of Water
+						}),
+						objective(4, {	-- 0/2 Ironweb Spider Silk
+							cost = {{ "i", 14227, 2 }},	-- 2x Ironweb Spider Silk
+						}),
 						i(22654),	-- Glacial Gloves
 					},
 				}),
@@ -1377,16 +1723,24 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 					cost = {
-						{ "i", 22682, 8 },	-- Frozen Rune
-						{ "i",  7080, 6 },	-- Essence of Water
-						{ "i", 14048, 8 },	-- Bolt of Runecloth
-						{ "i", 14227, 4 },	-- Ironweb Spider Silk
 						{ "g", 3000000 },	-- 300g
 					},
 					classes = { PRIEST, MAGE, WARLOCK },
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 					groups = {
+						objective(1, {	-- 0/8 Frozen Rune
+							cost = {{ "i", 22682, 8 }},	-- 8x Frozen Rune
+						}),
+						objective(2, {	-- 0/8 Bolt of Runecloth
+							cost = {{ "i", 14048, 8 }},	-- 8x Bolt of Runecloth
+						}),
+						objective(3, {	-- 0/6 Essence of Water
+							cost = {{ "i", 7080, 6 }},	-- 6x Essence of Water
+						}),
+						objective(4, {	-- 0/4 Ironweb Spider Silk
+							cost = {{ "i", 14227, 4 }},	-- 4x Ironweb Spider Silk
+						}),
 						i(22652),	-- Glacial Vest
 					},
 				}),
@@ -1395,16 +1749,24 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					cost = {
-						{ "i", 22682, 4 },	-- Frozen Rune
-						{ "i",  7080, 2 },	-- Essence of Water
-						{ "i", 14048, 2 },	-- Bolt of Runecloth
-						{ "i", 14227, 2 },	-- Ironweb Spider Silk
 						{ "g", 2000000 },	-- 200g
 					},
 					classes = { PRIEST, MAGE, WARLOCK },
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 					groups = {
+						objective(1, {	-- 0/4 Frozen Rune
+							cost = {{ "i", 22682, 4 }},	-- 4x Frozen Rune
+						}),
+						objective(2, {	-- 0/2 Bolt of Runecloth
+							cost = {{ "i", 14048, 2 }},	-- 2x Bolt of Runecloth
+						}),
+						objective(3, {	-- 0/2 Essence of Water
+							cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+						}),
+						objective(4, {	-- 0/2 Ironweb Spider Silk
+							cost = {{ "i", 14227, 2 }},	-- 2x Ironweb Spider Silk
+						}),
 						i(22655),	-- Glacial Wrists
 					},
 				}),
@@ -1413,16 +1775,24 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					cost = {
-						{ "i", 22682, 4 },	-- Frozen Rune
-						{ "i", 7080, 2 },	-- Essence of Water
-						{ "i", 12359, 12 },	-- Thorium Bar
-						{ "i", 12360, 2 },	-- Arcanite Bar
 						{ "g", 2000000 },	-- 200g
 					},
 					classes = { WARRIOR, PALADIN },
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 					groups = {
+						objective(1, {	-- 0/4 Frozen Rune
+							cost = {{ "i", 22682, 4 }},	-- 4x Frozen Rune
+						}),
+						objective(2, {	-- 0/12 Thorium Bar
+							cost = {{ "i", 12359, 12 }},	-- 12x Thorium Bar
+						}),
+						objective(3, {	-- 0/2 Arcanite Bar
+							cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+						}),
+						objective(4, {	-- 0/2 Essence of Water
+							cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+						}),
 						i(22671),	-- Icebane Bracers
 					},
 				}),
@@ -1432,16 +1802,24 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 					cost = {
-						{ "i", 22682, 8 },	-- Frozen Rune
-						{ "i", 7080, 4 },	-- Essence of Water
-						{ "i", 12359, 16 },	-- Thorium Bar
-						{ "i", 12360, 2 },	-- Arcanite Bar
 						{ "g", 3000000 },	-- 300g
 					},
 					classes = { WARRIOR, PALADIN },
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 					groups = {
+						objective(1, {	-- 0/8 Frozen Rune
+							cost = {{ "i", 22682, 8 }},	-- 8x Frozen Rune
+						}),
+						objective(2, {	-- 0/16 Thorium Bar
+							cost = {{ "i", 12359, 16 }},	-- 16x Thorium Bar
+						}),
+						objective(3, {	-- 0/2 Arcanite Bar
+							cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+						}),
+						objective(4, {	-- 0/4 Essence of Water
+							cost = {{ "i", 7080, 4 }},	-- 4x Essence of Water
+						}),
 						i(22669),	-- Icebane Breastplate
 					},
 				}),
@@ -1450,16 +1828,24 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					cost = {
-						{ "i", 22682, 5 },	-- Frozen Rune
-						{ "i", 7080, 2 },	-- Essence of Water
-						{ "i", 12359, 12 },	-- Thorium Bar
-						{ "i", 12360, 2 },	-- Arcanite Bar
 						{ "g", 2000000 },	-- 200g
 					},
 					classes = { WARRIOR, PALADIN },
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 					groups = {
+						objective(1, {	-- 0/5 Frozen Rune
+							cost = {{ "i", 22682, 5 }},	-- 5x Frozen Rune
+						}),
+						objective(2, {	-- 0/12 Thorium Bar
+							cost = {{ "i", 12359, 12 }},	-- 12x Thorium Bar
+						}),
+						objective(3, {	-- 0/2 Arcanite Bar
+							cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+						}),
+						objective(4, {	-- 0/2 Essence of Water
+							cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+						}),
 						i(22670),	-- Icebane Gauntlets
 					},
 				}),
@@ -1468,16 +1854,24 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					cost = {
-						{ "i", 22682, 4 },	-- Frozen Rune
-						{ "i",  7080, 5 },	-- Essence of Water
-						{ "i", 15407, 3 },	-- Cured Rugged Hide
-						{ "i", 15408, 16 },	-- Heavy Scorpid Scale
 						{ "g", 2000000 },	-- 200g
 					},
 					classes = { HUNTER, SHAMAN },
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 					groups = {
+						objective(1, {	-- 0/4 Frozen Rune
+							cost = {{ "i", 22682, 4 }},	-- 4x Frozen Rune
+						}),
+						objective(2, {	-- 0/16 Heavy Scorpid Scale
+							cost = {{ "i", 15408, 16 }},	-- 16x Heavy Scorpid Scale
+						}),
+						objective(3, {	-- 0/5 Essence of Water
+							cost = {{ "i", 7080, 5 }},	-- 5x Essence of Water
+						}),
+						objective(4, {	-- 0/3 Cured Rugged Hide
+							cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+						}),
 						i(22665),	-- Icy Scale Bracers
 					},
 				}),
@@ -1487,16 +1881,24 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 					cost = {
-						{ "i", 22682, 8 },	-- Frozen Rune
-						{ "i",  7080, 7 },	-- Essence of Water
-						{ "i", 15407, 5 },	-- Cured Rugged Hide
-						{ "i", 15408, 24 },	-- Heavy Scorpid Scale
 						{ "g", 3000000 },	-- 300g
 					},
 					classes = { HUNTER, SHAMAN },
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 					groups = {
+						objective(1, {	-- 0/8 Frozen Rune
+							cost = {{ "i", 22682, 8 }},	-- 8x Frozen Rune
+						}),
+						objective(2, {	-- 0/24 Heavy Scorpid Scale
+							cost = {{ "i", 15408, 24 }},	-- 24x Heavy Scorpid Scale
+						}),
+						objective(3, {	-- 0/7 Essence of Water
+							cost = {{ "i", 7080, 7 }},	-- 7x Essence of Water
+						}),
+						objective(4, {	-- 0/5 Cured Rugged Hide
+							cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+						}),
 						i(22664),	-- Icy Scale Breastplate
 					},
 				}),
@@ -1505,22 +1907,30 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					cost = {
-						{ "i", 22682, 5 },	-- Frozen Rune
-						{ "i",  7080, 5 },	-- Essence of Water
-						{ "i", 15407, 3 },	-- Cured Rugged Hide
-						{ "i", 15408, 16 },	-- Heavy Scorpid Scale
 						{ "g", 2000000 },	-- 200g
 					},
 					classes = { HUNTER, SHAMAN },
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 					groups = {
+						objective(1, {	-- 0/5 Frozen Rune
+							cost = {{ "i", 22682, 5 }},	-- 5x Frozen Rune
+						}),
+						objective(2, {	-- 0/16 Heavy Scorpid Scale
+							cost = {{ "i", 15408, 16 }},	-- 16x Heavy Scorpid Scale
+						}),
+						objective(3, {	-- 0/5 Essence of Water
+							cost = {{ "i", 7080, 5 }},	-- 5x Essence of Water
+						}),
+						objective(4, {	-- 0/3 Cured Rugged Hide
+							cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+						}),
 						i(22666),	-- Icy Scale Gauntlets
 					},
 				}),
 				q(9233, {	-- Omarion's Handbook
 					description = "You must not have a profession above 270 skill for you to get this item from Omarion.",
-					provider = { "i", 22719 },	-- Omarion's Handbook
+					qs = 22719,	-- Omarion's Handbook (QS!)
 					minReputation = { FACTION_ARGENT_DAWN, REVERED },
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
@@ -1530,16 +1940,24 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					cost = {
-						{ "i", 22682, 4 },	-- Frozen Rune
-						{ "i",  7080, 3 },	-- Essence of Water
-						{ "i", 12810, 12 },	-- Enchanted Leather
-						{ "i", 15407, 3 },	-- Cured Rugged Hide
 						{ "g", 2000000 },	-- 200g
 					},
 					classes = { ROGUE, DRUID },
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 					groups = {
+						objective(1, {	-- 0/4 Frozen Rune
+							cost = {{ "i", 22682, 4 }},	-- 4x Frozen Rune
+						}),
+						objective(2, {	-- 0/12 Enchanted Leather
+							cost = {{ "i", 12810, 12 }},	-- 12x Enchanted Leather
+						}),
+						objective(3, {	-- 0/3 Essence of Water
+							cost = {{ "i", 7080, 3 }},	-- 3x Essence of Water
+						}),
+						objective(4, {	-- 0/3 Cured Rugged Hide
+							cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+						}),
 						i(22663),	-- Polar Bracers
 					},
 				}),
@@ -1548,16 +1966,24 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					cost = {
-						{ "i", 22682, 5 },	-- Frozen Rune
-						{ "i",  7080, 3 },	-- Essence of Water
-						{ "i", 15407, 3 },	-- Cured Rugged Hide
-						{ "i", 12810, 12 },	-- Enchanted Leather
 						{ "g", 2000000 },	-- 200g
 					},
 					classes = { ROGUE, DRUID },
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 					groups = {
+						objective(1, {	-- 0/5 Frozen Rune
+							cost = {{ "i", 22682, 5 }},	-- 5x Frozen Rune
+						}),
+						objective(2, {	-- 0/12 Enchanted Leather
+							cost = {{ "i", 12810, 12 }},	-- 12x Enchanted Leather
+						}),
+						objective(3, {	-- 0/3 Essence of Water
+							cost = {{ "i", 7080, 3 }},	-- 3x Essence of Water
+						}),
+						objective(4, {	-- 0/3 Cured Rugged Hide
+							cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+						}),
 						i(22662),	-- Polar Gloves
 					},
 				}),
@@ -1567,16 +1993,24 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 					cost = {
-						{ "i", 22682, 8 },	-- Frozen Rune
-						{ "i",  7080, 5 },	-- Essence of Water
-						{ "i", 15407, 5 },	-- Cured Rugged Hide
-						{ "i", 12810, 16 },	-- Enchanted Leather
 						{ "g", 3000000 },	-- 300g
 					},
 					classes = { ROGUE, DRUID },
 					lvl = 60,
 					OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
 					groups = {
+						objective(1, {	-- 0/8 Frozen Rune
+							cost = {{ "i", 22682, 8 }},	-- 8x Frozen Rune
+						}),
+						objective(2, {	-- 0/16 Enchanted Leather
+							cost = {{ "i", 12810, 16 }},	-- 16x Enchanted Leather
+						}),
+						objective(3, {	-- 0/5 Essence of Water
+							cost = {{ "i", 7080, 5 }},	-- 5x Essence of Water
+						}),
+						objective(4, {	-- 0/5 Cured Rugged Hide
+							cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+						}),
 						i(22661),	-- Polar Tunic
 					},
 				}),
@@ -1584,13 +2018,17 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					sourceQuest = 9229,	-- The Fate of Ramaladni
 					qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 					coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-					cost = {
-						{ "i", 22682, 1 },	-- Frozen Rune
-						{ "i", 12361, 1 },	-- Blue Sapphire
-						{ "i", 12360, 1 },	-- Arcanite Bar
-					},
 					lvl = 60,
 					groups = {
+						objective(1, {	-- 0/1 Frozen Rune
+							cost = {{ "i", 22682, 1 }},	-- Frozen Rune
+						}),
+						objective(2, {	-- 0/1 Blue Sapphire
+							cost = {{ "i", 12361, 1 }},	-- Blue Sapphire
+						}),
+						objective(3, {	-- 0/1 Arcanite Bar
+							cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+						}),
 						i(22707),	-- Ramaladni's Icy Grasp
 					},
 				}),
@@ -1604,13 +2042,20 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
 					minReputation = { FACTION_ARGENT_DAWN, HONORED },
 					cost = {
-						{ "i", 12363, 5 },	-- Arcane Crystal
-						{ "i", 14344, 2 },	-- Large Brilliant Shard
-						{ "i", 20725, 2 },	-- Nexus Crystal
-						{ "i", 12811, 1 },	-- Righteous Orb
 						{ "g", 600000 },	-- 60g
 					},
 					lvl = 60,
+					groups = {
+						objective(1, {	-- 0/5 Arcane Crystal
+							cost = {{ "i", 12363, 5 }},	-- 5x Arcane Crystal
+						}),
+						objective(2, {	-- 0/2 Nexus Crystal
+							cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+						}),
+						objective(3, {	-- 0/1 Righteous Orb
+							cost = {{ "i", 12811, 1 }},	-- Righteous Orb
+						}),
+					},
 				}),
 				q(9122, {	-- The Dread Citadel - Naxxramas [Revered]
 					altQuests = {
@@ -1622,11 +2067,17 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
 					minReputation = { FACTION_ARGENT_DAWN, REVERED },
 					cost = {
-						{ "i", 12363, 2 },	-- Arcane Crystal
-						{ "i", 20725, 1 },	-- Nexus Crystal
 						{ "g", 300000 },	-- 30g
 					},
 					lvl = 60,
+					groups = {
+						objective(1, {	-- 0/2 Arcane Crystal
+							cost = {{ "i", 12363, 2 }},	-- 2x Arcane Crystal
+						}),
+						objective(2, {	-- 0/1 Nexus Crystal
+							cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+						}),
+					},
 				}),
 				q(9123, {	-- The Dread Citadel - Naxxramas [Exalted]
 					altQuests = {
@@ -1640,7 +2091,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					lvl = 60,
 				}),
 				q(9120, {	-- The Fall of Kel'Thuzad
-					provider = { "i", 22520 },	-- The Phylactery of Kel'Thuzad
+					qs = 22520,	-- The Phylactery of Kel'Thuzad (QS!)
 					lvl = 60,
 					groups = {
 						i(23206),	-- Mark of the Champion
@@ -1663,13 +2114,19 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 					coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 					cost = {
-						{ "i", 22682, 2 },	-- Frozen Rune
-						{ "i",  7080, 2 },	-- Essence of Water
-						{ "i", 12361, 2 },	-- Blue Sapphire
 						{ "g", 300000 },	-- 30g
 					},
 					lvl = 60,
 					groups = {
+						objective(1, {	-- 0/2 Frozen Rune
+							cost = {{ "i", 22682, 2 }},	-- 2x Frozen Rune
+						}),
+						objective(2, {	-- 0/2 Essence of Water
+							cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+						}),
+						objective(3, {	-- 0/2 Blue Sapphire
+							cost = {{ "i", 12361, 2 }},	-- 2x Blue Sapphire
+						}),
 						i(22700),	-- Glacial Leggings
 						i(22699),	-- Icebane Leggings
 						i(22702),	-- Icy Scale Leggings
@@ -2094,15 +2551,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 							coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22353, 1 },	-- Desecrated Helmet
-								{ "i", 22375, 15 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 5 },	-- Arcanite Bar
-								{ "i", 20725, 1 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Helmet
+									cost = {{ "i", 22353, 1 }},	-- Desecrated Helmet
+								}),
+								objective(2, {	-- 0/15 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 15 }},	-- 15x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/5 Arcanite Bar
+									cost = {{ "i", 12360, 5 }},	-- 5x Arcanite Bar
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236007),	-- Dreadnaught Helmet
 								i(236016),	-- Dreadnaught Horns
 							},
@@ -2111,15 +2574,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 							coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22354, 1 },	-- Desecrated Pauldrons
-								{ "i", 22375, 12 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 2 },	-- Arcanite Bar
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Pauldrons
+									cost = {{ "i", 22354, 1 }},	-- Desecrated Pauldrons
+								}),
+								objective(2, {	-- 0/12 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 12 }},	-- 12x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/2 Arcanite Bar
+									cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236008),	-- Dreadnaught Pauldrons
 								i(236017),	-- Dreadnaught Shoulders
 							},
@@ -2128,15 +2597,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 							coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22349, 1 },	-- Desecrated Breastplate
-								{ "i", 22375, 25 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 4 },	-- Arcanite Bar
-								{ "i", 20725, 2 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Breastplate
+									cost = {{ "i", 22349, 1 }},	-- Desecrated Breastplate
+								}),
+								objective(2, {	-- 0/25 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 25 }},	-- 25x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/4 Arcanite Bar
+									cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236005),	-- Dreadnaught Breastplate
 								i(236014),	-- Dreadnaught Cuirass
 							},
@@ -2145,15 +2620,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 							coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22355, 1 },	-- Desecrated Bracers
-								{ "i", 22375, 6 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 20725, 1 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Bracers
+									cost = {{ "i", 22355, 1 }},	-- Desecrated Bracers
+								}),
+								objective(2, {	-- 0/6 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 6 }},	-- 6x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236012),	-- Dreadnaught Bracers
 								i(236021),	-- Dreadnaught Wrists
 							},
@@ -2162,15 +2643,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 							coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22357, 1 },	-- Desecrated Gauntlets
-								{ "i", 22375, 8 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Gauntlets
+									cost = {{ "i", 22357, 1 }},	-- Desecrated Gauntlets
+								}),
+								objective(2, {	-- 0/8 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 8 }},	-- 8x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
 								i(236010),	-- Dreadnaught Gauntlets
 								i(236019),	-- Dreadnaught Grips
 							},
@@ -2179,15 +2666,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 							coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22356, 1 },	-- Desecrated Waistguard
-								{ "i", 22375, 8 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Waistguard
+									cost = {{ "i", 22356, 1 }},	-- Desecrated Waistguard
+								}),
+								objective(2, {	-- 0/8 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 8 }},	-- 8x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
 								i(236011),	-- Dreadnaught Waistguard
 								i(236020),	-- Dreadnaught Belt
 							},
@@ -2196,15 +2689,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 							coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22352, 1 },	-- Desecrated Legplates
-								{ "i", 22375, 20 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 4 },	-- Arcanite Bar
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Legplates
+									cost = {{ "i", 22352, 1 }},	-- Desecrated Legplates
+								}),
+								objective(2, {	-- 0/20 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 20 }},	-- 20x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/4 Arcanite Bar
+									cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236006),	-- Dreadnaught Legplates
 								i(236015),	-- Dreadnaught Tassets
 							},
@@ -2213,15 +2712,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 							coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22358, 1 },	-- Desecrated Sabatons
-								{ "i", 22375, 12 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 2 },	-- Arcanite Bar
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Sabatons
+									cost = {{ "i", 22358, 1 }},	-- Desecrated Sabatons
+								}),
+								objective(2, {	-- 0/12 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 12 }},	-- 12x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/2 Arcanite Bar
+									cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236009),	-- Dreadnaught Sabatons
 								i(236018),	-- Dreadnaught Greaves
 							},
@@ -2233,15 +2738,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22360, 1 },	-- Desecrated Headpiece
-								{ "i", 22375, 15 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 5 },	-- Arcanite Bar
-								{ "i", 15407, 2 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Headpiece
+									cost = {{ "i", 22360, 1 }},	-- Desecrated Headpiece
+								}),
+								objective(2, {	-- 0/15 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 15 }},	-- 15x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/5 Arcanite Bar
+									cost = {{ "i", 12360, 5 }},	-- 5x Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Cured Rugged Hide
+									cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+								}),
 								i(236117),	-- Redemption Headpiece
 								i(236128),	-- Redemption Helmet
 								i(236137),	-- Redemption Crown
@@ -2253,15 +2764,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22361, 1 },	-- Desecrated Spaulders
-								{ "i", 22375, 12 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 2 },	-- Arcanite Bar
-								{ "i", 20725, 2 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Spaulders
+									cost = {{ "i", 22361, 1 }},	-- Desecrated Spaulders
+								}),
+								objective(2, {	-- 0/12 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 12 }},	-- 12x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/2 Arcanite Bar
+									cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236122),	-- Redemption Spaulders
 								i(236126),	-- Redemption Shoulderplates
 								i(236135),	-- Redemption Pauldrons
@@ -2273,15 +2790,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22350, 1 },	-- Desecrated Tunic
-								{ "i", 22375, 25 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 4 },	-- Arcanite Bar
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Tunic
+									cost = {{ "i", 22350, 1 }},	-- Desecrated Tunic
+								}),
+								objective(2, {	-- 0/25 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 25 }},	-- 25x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/4 Arcanite Bar
+									cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236115),	-- Redemption Tunic
 								i(236132),	-- Redemption Breastplate
 								i(236141),	-- Redemption Chestguard
@@ -2293,15 +2816,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22362, 1 },	-- Desecrated Wristguards
-								{ "i", 22375, 6 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 2 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Wristguards
+									cost = {{ "i", 22362, 1 }},	-- Desecrated Wristguards
+								}),
+								objective(2, {	-- 0/6 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 6 }},	-- 6x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Cured Rugged Hide
+									cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+								}),
 								i(236119),	-- Redemption Wristguards
 								i(236124),	-- Redemption Vambraces
 								i(236133),	-- Redemption Bracers
@@ -2313,15 +2842,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22364, 1 },	-- Desecrated Handguards
-								{ "i", 22375, 8 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Handguards
+									cost = {{ "i", 22364, 1 }},	-- Desecrated Handguards
+								}),
+								objective(2, {	-- 0/8 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 8 }},	-- 8x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
 								i(236118),	-- Redemption Handguards
 								i(236129),	-- Redemption Gloves
 								i(236138),	-- Redemption Gauntlets
@@ -2333,15 +2868,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22363, 1 },	-- Desecrated Girdle
-								{ "i", 22375, 8 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 20725, 3 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Girdle
+									cost = {{ "i", 22363, 1 }},	-- Desecrated Girdle
+								}),
+								objective(2, {	-- 0/8 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 8 }},	-- 8x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/3 Nexus Crystal
+									cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+								}),
 								i(236120),	-- Redemption Girdle
 								i(236125),	-- Redemption Belt
 								i(236134),	-- Redemption Waistguard
@@ -2353,15 +2894,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22359, 1 },	-- Desecrated Legguards
-								{ "i", 22375, 20 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 4 },	-- Arcanite Bar
-								{ "i", 20725, 2 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Legguards
+									cost = {{ "i", 22359, 1 }},	-- Desecrated Legguards
+								}),
+								objective(2, {	-- 0/20 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 20 }},	-- 20x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/4 Arcanite Bar
+									cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236121),	-- Redemption Legguards
 								i(236127),	-- Redemption Leggings
 								i(236136),	-- Redemption Legplates
@@ -2373,15 +2920,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16115,	-- Commander Eligor Dawnbringer <Brotherhood of the Light>
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22365, 1 },	-- Desecrated Boots
-								{ "i", 22375, 12 },	-- Wartorn Plate Scrap
-								{ "i", 12360, 2 },	-- Arcanite Bar
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Boots
+									cost = {{ "i", 22365, 1 }},	-- Desecrated Boots
+								}),
+								objective(2, {	-- 0/12 Wartorn Plate Scrap
+									cost = {{ "i", 22375, 12 }},	-- 12x Wartorn Plate Scrap
+								}),
+								objective(3, {	-- 0/2 Arcanite Bar
+									cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236123),	-- Redemption Boots
 								i(236131),	-- Redemption Greaves
 								i(236140),	-- Redemption Sabatons
@@ -2393,15 +2946,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 							coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22360, 1 },	-- Desecrated Headpiece
-								{ "i", 22374, 15 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 4 },	-- Arcanite Bar
-								{ "i", 20725, 2 },	-- Nexus Crystal
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Headpiece
+									cost = {{ "i", 22360, 1 }},	-- Desecrated Headpiece
+								}),
+								objective(2, {	-- 0/15 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 15 }},	-- 15x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/4 Arcanite Bar
+									cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236046),	-- Cryptstalker Headpiece
 								i(236054),	-- Cryptstalker Visor
 							},
@@ -2411,15 +2970,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 							coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22361, 1 },	-- Desecrated Spaulders
-								{ "i", 22374, 12 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 2 },	-- Arcanite Bar
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Spaulders
+									cost = {{ "i", 22361, 1 }},	-- Desecrated Spaulders
+								}),
+								objective(2, {	-- 0/12 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 12 }},	-- 12x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/2 Arcanite Bar
+									cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236044),	-- Cryptstalker Spaulders
 								i(236052),	-- Cryptstalker Pauldrons
 							},
@@ -2429,15 +2994,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 							coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22350, 1 },	-- Desecrated Tunic
-								{ "i", 22374, 25 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 4 },	-- Arcanite Bar
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Tunic
+									cost = {{ "i", 22350, 1 }},	-- Desecrated Tunic
+								}),
+								objective(2, {	-- 0/25 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 25 }},	-- 25x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/4 Arcanite Bar
+									cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236043),	-- Cryptstalker Tunic
 								i(236058),	-- Cryptstalker Breastplate
 							},
@@ -2447,15 +3018,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 							coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22362, 1 },	-- Desecrated Wristguards
-								{ "i", 22374, 6 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 2 },	-- Cured Rugged Hide
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Wristguards
+									cost = {{ "i", 22362, 1 }},	-- Desecrated Wristguards
+								}),
+								objective(2, {	-- 0/6 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 6 }},	-- 6x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Cured Rugged Hide
+									cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+								}),
 								i(236042),	-- Cryptstalker Wristguards
 								i(236050),	-- Cryptstalker Vambraces
 							},
@@ -2465,15 +3042,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 							coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22364, 1 },	-- Desecrated Handguards
-								{ "i", 22374, 8 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Handguards
+									cost = {{ "i", 22364, 1 }},	-- Desecrated Handguards
+								}),
+								objective(2, {	-- 0/8 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 8 }},	-- 8x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
 								i(236047),	-- Cryptstalker Handguards
 								i(236055),	-- Cryptstalker Gauntlets
 							},
@@ -2483,15 +3066,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 							coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22363, 1 },	-- Desecrated Girdle
-								{ "i", 22374, 8 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 20725, 3 },	-- Nexus Crystal
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Girdle
+									cost = {{ "i", 22363, 1 }},	-- Desecrated Girdle
+								}),
+								objective(2, {	-- 0/8 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 8 }},	-- 8x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/3 Nexus Crystal
+									cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+								}),
 								i(236048),	-- Cryptstalker Girdle
 								i(236051),	-- Cryptstalker Belt
 							},
@@ -2501,15 +3090,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 							coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22359, 1 },	-- Desecrated Legguards
-								{ "i", 22374, 20 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 3 },	-- Arcanite Bar
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Legguards
+									cost = {{ "i", 22359, 1 }},	-- Desecrated Legguards
+								}),
+								objective(2, {	-- 0/20 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 20 }},	-- 20x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/3 Arcanite Bar
+									cost = {{ "i", 12360, 3 }},	-- 3x Arcanite Bar
+								}),
+								objective(4, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
 								i(236045),	-- Cryptstalker Legguards
 								i(236053),	-- Cryptstalker Leggings
 							},
@@ -2519,15 +3114,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16132,	-- Huntsman Leopold <The Scarlet Crusade>
 							coord = { 82.5, 58.6, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22365, 1 },	-- Desecrated Boots
-								{ "i", 22374, 12 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 20725, 3 },	-- Nexus Crystal
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Boots
+									cost = {{ "i", 22365, 1 }},	-- Desecrated Boots
+								}),
+								objective(2, {	-- 0/12 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 12 }},	-- 12x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/3 Nexus Crystal
+									cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+								}),
 								i(236049),	-- Cryptstalker Boots
 								i(236057),	-- Cryptstalker Greaves
 							},
@@ -2539,15 +3140,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
 							cost = {
-								{ "i", 22353, 1 },	-- Desecrated Helmet
-								{ "i", 22373, 15 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 8 },	-- Cured Rugged Hide
-								{ "i", 20725, 1 },	-- Nexus Crystal
 								{ "g", 750000 },	-- 75g
 							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Helmet
+									cost = {{ "i", 22353, 1 }},	-- Desecrated Helmet
+								}),
+								objective(2, {	-- 0/15 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 15 }},	-- 15x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/8 Cured Rugged Hide
+									cost = {{ "i", 15407, 8 }},	-- 8x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236025),	-- Bonescythe Helmet
 								i(236037),	-- Bonescythe Mask
 							},
@@ -2558,15 +3167,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
 							cost = {
-								{ "i", 22354, 1 },	-- Desecrated Pauldrons
-								{ "i", 22373, 12 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-								{ "i", 20725, 1 },	-- Nexus Crystal
 								{ "g", 500000 },	-- 50g
 							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Pauldrons
+									cost = {{ "i", 22354, 1 }},	-- Desecrated Pauldrons
+								}),
+								objective(2, {	-- 0/12 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 12 }},	-- 12x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236026),	-- Bonescythe Pauldrons
 								i(236035),	-- Bonescythe Mantle
 							},
@@ -2576,15 +3193,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22349, 1 },	-- Desecrated Breastplate
-								{ "i", 22373, 25 },	-- Wartorn Leather Scrap
-								{ "i", 12360, 2 },	-- Arcanite Bar
-								{ "i", 15407, 6 },	-- Cured Rugged Hide
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Breastplate
+									cost = {{ "i", 22349, 1 }},	-- Desecrated Breastplate
+								}),
+								objective(2, {	-- 0/25 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 25 }},	-- 25x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/2 Arcanite Bar
+									cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+								}),
+								objective(4, {	-- 0/6 Cured Rugged Hide
+									cost = {{ "i", 15407, 6 }},	-- 6x Cured Rugged Hide
+								}),
 								i(236023),	-- Bonescythe Breastplate
 								i(236039),	-- Bonescythe Chestguard
 							},
@@ -2595,15 +3218,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
 							cost = {
-								{ "i", 22355, 1 },	-- Desecrated Bracers
-								{ "i", 22373, 6 },	-- Wartorn Leather Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 2 },	-- Cured Rugged Hide
 								{ "g", 100000 },	-- 10g
 							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Bracers
+									cost = {{ "i", 22355, 1 }},	-- Desecrated Bracers
+								}),
+								objective(2, {	-- 0/6 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 6 }},	-- 6x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Cured Rugged Hide
+									cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+								}),
 								i(236030),	-- Bonescythe Bracers
 								i(236040),	-- Bonescythe Wristguards
 							},
@@ -2613,15 +3244,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22357, 1 },	-- Desecrated Gauntlets
-								{ "i", 22373, 8 },	-- Wartorn Leather Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Gauntlets
+									cost = {{ "i", 22357, 1 }},	-- Desecrated Gauntlets
+								}),
+								objective(2, {	-- 0/8 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 8 }},	-- 8x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
 								i(236028),	-- Bonescythe Gauntlets
 								i(236038),	-- Bonescythe Grips
 							},
@@ -2632,15 +3269,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
 							cost = {
-								{ "i", 22356, 1 },	-- Desecrated Waistguard
-								{ "i", 22373, 8 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-								{ "i", 20725, 1 },	-- Nexus Crystal
 								{ "g", 150000 },	-- 15g
 							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Waistguard
+									cost = {{ "i", 22356, 1 }},	-- Desecrated Waistguard
+								}),
+								objective(2, {	-- 0/8 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 8 }},	-- 8x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236029),	-- Bonescythe Waistguard
 								i(236032),	-- Bonescythe Belt
 							},
@@ -2651,15 +3296,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
 							cost = {
-								{ "i", 22352, 1 },	-- Desecrated Legplates
-								{ "i", 22373, 20 },	-- Wartorn Leather Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 8 },	-- Cured Rugged Hide
 								{ "g", 1000000 },	-- 100g
 							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Legplates
+									cost = {{ "i", 22352, 1 }},	-- Desecrated Legplates
+								}),
+								objective(2, {	-- 0/20 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 20 }},	-- 20x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/8 Cured Rugged Hide
+									cost = {{ "i", 15407, 8 }},	-- 8x Cured Rugged Hide
+								}),
 								i(236024),	-- Bonescythe Legplates
 								i(236036),	-- Bonescythe Leggings
 							},
@@ -2670,15 +3323,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							qg = 16131,	-- Rohan the Assassin
 							coord = { 81.4, 58.5, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
 							cost = {
-								{ "i", 22358, 1 },	-- Desecrated Sabatons
-								{ "i", 22373, 12 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-								{ "i", 20725, 2 },	-- Nexus Crystal
 								{ "g", 250000 },	-- 25g
 							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Sabatons
+									cost = {{ "i", 22358, 1 }},	-- Desecrated Sabatons
+								}),
+								objective(2, {	-- 0/12 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 12 }},	-- 12x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236027),	-- Bonescythe Sabatons
 								i(236033),	-- Bonescythe Treads
 							},
@@ -2689,15 +3350,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16113,	-- Father Inigo Montoy <Brotherhood of the Light>
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22367, 1 },	-- Desecrated Circlet
-								{ "i", 22376, 15 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 3 },	-- Mooncloth
-								{ "i", 20725, 3 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Circlet
+									cost = {{ "i", 22367, 1 }},	-- Desecrated Circlet
+								}),
+								objective(2, {	-- 0/15 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 15 }},	-- 15x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/3 Mooncloth
+									cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+								}),
+								objective(4, {	-- 0/3 Nexus Crystal
+									cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+								}),
 								i(236103),	-- Circlet of Faith
 								i(236110),	-- Crown of Faith
 							},
@@ -2706,15 +3373,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,
 							qg = 16113,
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22368, 1 },
-								{ "i", 22376, 12 },
-								{ "i", 14342, 2 },
-								{ "i", 15407, 3 },
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Shoulderpads
+									cost = {{ "i", 22368, 1 }},	-- Desecrated Shoulderpads
+								}),
+								objective(2, {	-- 0/12 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/2 Mooncloth
+									cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236102),	-- Shoulderpads of Faith
 								i(236108),	-- Mantle of Faith
 							},
@@ -2723,15 +3396,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,
 							qg = 16113,
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22351, 1 },
-								{ "i", 22376, 25 },
-								{ "i", 14342, 4 },
-								{ "i", 20725, 2 },
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Robe
+									cost = {{ "i", 22351, 1 }},	-- Desecrated Robe
+								}),
+								objective(2, {	-- 0/25 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 25 }},	-- 25x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/4 Mooncloth
+									cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236097),	-- Robe of Faith
 								i(236114),	-- Garb of Faith
 							},
@@ -2740,15 +3419,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,
 							qg = 16113,
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22369, 1 },
-								{ "i", 22376, 6 },
-								{ "i", 12363, 1 },
-								{ "i", 20725, 1 },
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Bindings
+									cost = {{ "i", 22369, 1 }},	-- Desecrated Bindings
+								}),
+								objective(2, {	-- 0/6 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 6 }},	-- 6x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/1 Arcane Crystal
+									cost = {{ "i", 12363, 1 }},	-- Arcane Crystal
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236100),	-- Bindings of Faith
 								i(236106),	-- Wrists of Faith
 							},
@@ -2757,14 +3442,18 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,
 							qg = 16113,
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22371, 1 },
-								{ "i", 22376, 8 },
-								{ "i", 14342, 4 },
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Gloves
+									cost = {{ "i", 22371, 1 }},	-- Desecrated Gloves
+								}),
+								objective(2, {	-- 0/8 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/4 Mooncloth
+									cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+								}),
 								i(236104),	-- Gloves of Faith
 								i(236111),	-- Hands of Faith
 							},
@@ -2773,15 +3462,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,
 							qg = 16113,
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22370, 1 },
-								{ "i", 22376, 8 },
-								{ "i", 12363, 2 },
-								{ "i", 14342, 2 },
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Belt
+									cost = {{ "i", 22370, 1 }},	-- Desecrated Belt
+								}),
+								objective(2, {	-- 0/8 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/2 Arcane Crystal
+									cost = {{ "i", 12363, 2 }},	-- 2x Arcane Crystal
+								}),
+								objective(4, {	-- 0/2 Mooncloth
+									cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+								}),
 								i(236098),	-- Belt of Faith
 								i(236107),	-- Girdle of Faith
 							},
@@ -2790,15 +3485,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,
 							qg = 16113,
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22366, 1 },
-								{ "i", 22376, 20 },
-								{ "i", 14342, 4 },
-								{ "i", 20725, 2 },
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Leggings
+									cost = {{ "i", 22366, 1 }},	-- Desecrated Leggings
+								}),
+								objective(2, {	-- 0/20 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 20 }},	-- 20x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/4 Mooncloth
+									cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236101),	-- Leggings of Faith
 								i(236109),	-- Pants of Faith
 							},
@@ -2807,15 +3508,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,
 							qg = 16113,
 							coord = { 81.5, 58.2, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22372, 1 },
-								{ "i", 22376, 12 },
-								{ "i", 14342, 2 },
-								{ "i", 15407, 3 },
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Sandals
+									cost = {{ "i", 22372, 1 }},	-- Desecrated Sandals
+								}),
+								objective(2, {	-- 0/12 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/2 Mooncloth
+									cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236099),	-- Sandals of Faith
 								i(236113),	-- Boots of Faith
 							},
@@ -2826,15 +3533,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 							coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22360, 1 },	-- Desecrated Headpiece
-								{ "i", 22374, 15 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 4 },	-- Arcanite Bar
-								{ "i", 20725, 2 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Headpiece
+									cost = {{ "i", 22360, 1 }},	-- Desecrated Headpiece
+								}),
+								objective(2, {	-- 0/15 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 15 }},	-- 15x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/4 Arcanite Bar
+									cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236144),	-- Earthshatter Headpiece
 								i(236155),	-- Earthshatter Crown
 								i(236165),	-- Earthshatter Faceguard
@@ -2845,15 +3558,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 							coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22361, 1 },	-- Desecrated Spaulders
-								{ "i", 22374, 12 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 2 },	-- Arcanite Bar
-								{ "i", 14342, 2 },	-- Mooncloth
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Spaulders
+									cost = {{ "i", 22361, 1 }},	-- Desecrated Spaulders
+								}),
+								objective(2, {	-- 0/12 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 12 }},	-- 12x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/2 Arcanite Bar
+									cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Mooncloth
+									cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+								}),
 								i(236145),	-- Earthshatter Spaulders
 								i(236153),	-- Earthshatter Mantle
 								i(236163),	-- Earthshatter Pauldrons
@@ -2864,15 +3583,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 							coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22350, 1 },	-- Desecrated Tunic
-								{ "i", 22374, 25 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 4 },	-- Arcanite Bar
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Tunic
+									cost = {{ "i", 22350, 1 }},	-- Desecrated Tunic
+								}),
+								objective(2, {	-- 0/25 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 25 }},	-- 25x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/4 Arcanite Bar
+									cost = {{ "i", 12360, 4 }},	-- 4x Arcanite Bar
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236147),	-- Earthshatter Tunic
 								i(236154),	-- Earthshatter Kilt
 								i(236169),	-- Earthshatter Chestguard
@@ -2883,15 +3608,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 							coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22362, 1 },	-- Desecrated Wristguards
-								{ "i", 22374, 6 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 2 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Wristguards
+									cost = {{ "i", 22362, 1 }},	-- Desecrated Wristguards
+								}),
+								objective(2, {	-- 0/6 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 6 }},	-- 6x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/2 Cured Rugged Hide
+									cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+								}),
 								i(236149),	-- Earthshatter Wristguards
 								i(236151),	-- Earthshatter Bindings
 								i(236160),	-- Earthshatter Bracers
@@ -2902,15 +3633,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 							coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22364, 1 },	-- Desecrated Handguards
-								{ "i", 22374, 8 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Handguards
+									cost = {{ "i", 22364, 1 }},	-- Desecrated Handguards
+								}),
+								objective(2, {	-- 0/8 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 8 }},	-- 8x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
 								i(236142),	-- Earthshatter Handguards
 								i(236156),	-- Earthshatter Mitts
 								i(236166),	-- Earthshatter Gloves
@@ -2921,15 +3658,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 							coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22363, 1 },	-- Desecrated Girdle
-								{ "i", 22374, 8 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 20725, 3 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Girdle
+									cost = {{ "i", 22363, 1 }},	-- Desecrated Girdle
+								}),
+								objective(2, {	-- 0/8 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 8 }},	-- 8x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/3 Nexus Crystal
+									cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+								}),
 								i(236148),	-- Earthshatter Girdle
 								i(236152),	-- Earthshatter Cord
 								i(236162),	-- Earthshatter Waistguard
@@ -2940,15 +3683,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 							coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22359, 1 },	-- Desecrated Legguards
-								{ "i", 22374, 20 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 3 },	-- Arcanite Bar
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Legguards
+									cost = {{ "i", 22359, 1 }},	-- Desecrated Legguards
+								}),
+								objective(2, {	-- 0/20 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 20 }},	-- 20x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/3 Arcanite Bar
+									cost = {{ "i", 12360, 3 }},	-- 3x Arcanite Bar
+								}),
+								objective(4, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
 								i(236143),	-- Earthshatter Legguards
 								i(236164),	-- Earthshatter Legplates
 								i(236173),	-- Earthshatter Leggings
@@ -2959,15 +3708,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16134,	-- Rimblat Earthshatter <The Earthen Ring>
 							coord = { 81.1, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22365, 1 },	-- Desecrated Boots
-								{ "i", 22374, 12 },	-- Wartorn Chain Scrap
-								{ "i", 12360, 1 },	-- Arcanite Bar
-								{ "i", 20725, 3 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Boots
+									cost = {{ "i", 22365, 1 }},	-- Desecrated Boots
+								}),
+								objective(2, {	-- 0/12 Wartorn Chain Scrap
+									cost = {{ "i", 22374, 12 }},	-- 12x Wartorn Chain Scrap
+								}),
+								objective(3, {	-- 0/1 Arcanite Bar
+									cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+								}),
+								objective(4, {	-- 0/3 Nexus Crystal
+									cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+								}),
 								i(236146),	-- Earthshatter Boots
 								i(236168),	-- Earthshatter Sabatons
 								i(236177),	-- Earthshatter Treads
@@ -2980,15 +3735,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 							coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22367, 1 },	-- Desecrated Circlet
-								{ "i", 22376, 15 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 3 },	-- Mooncloth
-								{ "i", 20725, 3 },	-- Nexus Crystal
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Circlet
+									cost = {{ "i", 22367, 1 }},	-- Desecrated Circlet
+								}),
+								objective(2, {	-- 0/15 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 15 }},	-- 15x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/3 Mooncloth
+									cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+								}),
+								objective(4, {	-- 0/3 Nexus Crystal
+									cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+								}),
 								i(236083),	-- Frostfire Circlet
 								i(236091),	-- Frostfire Hood
 							},
@@ -2998,15 +3759,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 							coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22368, 1 },	-- Desecrated Shoulderpads
-								{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 2 },	-- Mooncloth
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Shoulderpads
+									cost = {{ "i", 22368, 1 }},	-- Desecrated Shoulderpads
+								}),
+								objective(2, {	-- 0/12 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/2 Mooncloth
+									cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236084),	-- Frostfire Shoulderpads
 								i(236089),	-- Frostfire Mantle
 							},
@@ -3016,15 +3783,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 							coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22351, 1 },	-- Desecrated Robe
-								{ "i", 22376, 25 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 4 },	-- Mooncloth
-								{ "i", 20725, 2 },	-- Nexus Crystal
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Robe
+									cost = {{ "i", 22351, 1 }},	-- Desecrated Robe
+								}),
+								objective(2, {	-- 0/25 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 25 }},	-- 25x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/4 Mooncloth
+									cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236081),	-- Frostfire Robe
 								i(236095),	-- Frostfire Garb
 							},
@@ -3034,15 +3807,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 							coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22369, 1 },	-- Desecrated Bindings
-								{ "i", 22376, 6 },	-- Wartorn Cloth Scrap
-								{ "i", 12363, 1 },	-- Arcane Crystal
-								{ "i", 20725, 1 },	-- Nexus Crystal
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Bindings
+									cost = {{ "i", 22369, 1 }},	-- Desecrated Bindings
+								}),
+								objective(2, {	-- 0/6 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 6 }},	-- 6x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/1 Arcane Crystal
+									cost = {{ "i", 12363, 1 }},	-- Arcane Crystal
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236077),	-- Frostfire Bindings
 								i(236087),	-- Frostfire Wristwraps
 							},
@@ -3052,14 +3831,18 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 							coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22371, 1 },	-- Desecrated Gloves
-								{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 4 },	-- Mooncloth
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Gloves
+									cost = {{ "i", 22371, 1 }},	-- Desecrated Gloves
+								}),
+								objective(2, {	-- 0/8 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/4 Mooncloth
+									cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+								}),
 								i(236082),	-- Frostfire Gloves
 								i(236092),	-- Frostfire Mitts
 							},
@@ -3069,15 +3852,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 							coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22370, 1 },	-- Desecrated Belt
-								{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-								{ "i", 12363, 2 },	-- Arcane Crystal
-								{ "i", 14342, 2 },	-- Mooncloth
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Belt
+									cost = {{ "i", 22370, 1 }},	-- Desecrated Belt
+								}),
+								objective(2, {	-- 0/8 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/2 Arcane Crystal
+									cost = {{ "i", 12363, 2 }},	-- 2x Arcane Crystal
+								}),
+								objective(4, {	-- 0/2 Mooncloth
+									cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+								}),
 								i(236078),	-- Frostfire Belt
 								i(236088),	-- Frostfire Waistguard
 							},
@@ -3087,15 +3876,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 							coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22366, 1 },	-- Desecrated Leggings
-								{ "i", 22376, 20 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 4 },	-- Mooncloth
-								{ "i", 20725, 2 },	-- Nexus Crystal
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Leggings
+									cost = {{ "i", 22366, 1 }},	-- Desecrated Leggings
+								}),
+								objective(2, {	-- 0/20 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 20 }},	-- 20x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/4 Mooncloth
+									cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236079),	-- Frostfire Leggings
 								i(236090),	-- Frostfire Pants
 							},
@@ -3105,15 +3900,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16116,	-- Archmage Angela Dosantos <Brotherhood of the Light>
 							coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22372, 1 },	-- Desecrated Sandals
-								{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 2 },	-- Mooncloth
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Sandals
+									cost = {{ "i", 22372, 1 }},	-- Desecrated Sandals
+								}),
+								objective(2, {	-- 0/12 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/2 Mooncloth
+									cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236080),	-- Frostfire Sandals
 								i(236094),	-- Frostfire Boots
 							},
@@ -3124,15 +3925,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 							coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22367, 1 },	-- Desecrated Circlet
-								{ "i", 22376, 15 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 3 },	-- Mooncloth
-								{ "i", 14344, 3 },	-- Large Brilliant Shard
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Circlet
+									cost = {{ "i", 22367, 1 }},	-- Desecrated Circlet
+								}),
+								objective(2, {	-- 0/15 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 15 }},	-- 15x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/3 Mooncloth
+									cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+								}),
+								objective(4, {	-- 0/3 Nexus Crystal
+									cost = {{ "i", 20725, 3 }},	-- 3x Nexus Crystal
+								}),
 								i(236064),	-- Plagueheart Circlet
 								i(236072),	-- Plagueheart Crown
 							},
@@ -3142,15 +3949,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 							coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22368, 1 },	-- Desecrated Shoulderpads
-								{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 2 },	-- Mooncloth
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Shoulderpads
+									cost = {{ "i", 22368, 1 }},	-- Desecrated Shoulderpads
+								}),
+								objective(2, {	-- 0/12 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/2 Mooncloth
+									cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236065),	-- Plagueheart Shoulderpads
 								i(236070),	-- Plagueheart Mantle
 							},
@@ -3160,15 +3973,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 							coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22351, 1 },	-- Desecrated Robe
-								{ "i", 22376, 25 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 4 },	-- Mooncloth
-								{ "i", 20725, 2 },	-- Nexus Crystal
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Robe
+									cost = {{ "i", 22351, 1 }},	-- Desecrated Robe
+								}),
+								objective(2, {	-- 0/25 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 25 }},	-- 25x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/4 Mooncloth
+									cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236062),	-- Plagueheart Robe
 								i(236076),	-- Plagueheart Garb
 							},
@@ -3178,15 +3997,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 							coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22369, 1 },	-- Desecrated Bindings
-								{ "i", 22376, 6 },	-- Wartorn Cloth Scrap
-								{ "i", 12363, 1 },	-- Arcane Crystal
-								{ "i", 20725, 1 },	-- Nexus Crystal
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Bindings
+									cost = {{ "i", 22369, 1 }},	-- Desecrated Bindings
+								}),
+								objective(2, {	-- 0/6 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 6 }},	-- 6x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/1 Arcane Crystal
+									cost = {{ "i", 12363, 1 }},	-- Arcane Crystal
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236061),	-- Plagueheart Bindings
 								i(236068),	-- Plagueheart Wristguards
 							},
@@ -3196,14 +4021,18 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 							coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22371, 1 },	-- Desecrated Gloves
-								{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 4 },	-- Mooncloth
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Gloves
+									cost = {{ "i", 22371, 1 }},	-- Desecrated Gloves
+								}),
+								objective(2, {	-- 0/8 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/4 Mooncloth
+									cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+								}),
 								i(236063),	-- Plagueheart Gloves
 								i(236073),	-- Plagueheart Handguards
 							},
@@ -3213,15 +4042,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 							coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22370, 1 },	-- Desecrated Belt
-								{ "i", 22376, 8 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 2 },	-- Mooncloth
-								{ "i", 12363, 2 },	-- Arcane Crystal
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Belt
+									cost = {{ "i", 22370, 1 }},	-- Desecrated Belt
+								}),
+								objective(2, {	-- 0/8 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 8 }},	-- 8x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/2 Arcane Crystal
+									cost = {{ "i", 12363, 2 }},	-- 2x Arcane Crystal
+								}),
+								objective(4, {	-- 0/2 Mooncloth
+									cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+								}),
 								i(236066),	-- Plagueheart Belt
 								i(236069),	-- Plagueheart Waistguard
 							},
@@ -3231,15 +4066,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 							coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22366, 1 },	-- Desecrated Leggings
-								{ "i", 22376, 20 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 4 },	-- Mooncloth
-								{ "i", 20725, 2 },	-- Nexus Crystal
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Leggings
+									cost = {{ "i", 22366, 1 }},	-- Desecrated Leggings
+								}),
+								objective(2, {	-- 0/20 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 20 }},	-- 20x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/4 Mooncloth
+									cost = {{ "i", 14342, 4 }},	-- 4x Mooncloth
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236060),	-- Plagueheart Leggings
 								i(236071),	-- Plagueheart Pants
 							},
@@ -3249,15 +4090,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16133,	-- Mataus the Wrathcaster <The Scarlet Crusade>
 							coord = { 81.4, 58.2, EASTERN_PLAGUELANDS },	-- Eastern Plaguelands
-							cost = {
-								{ "i", 22372, 1 },	-- Desecrated Sandals
-								{ "i", 22376, 12 },	-- Wartorn Cloth Scrap
-								{ "i", 14342, 2 },	-- Mooncloth
-								{ "i", 15407, 3 },	-- Cured Rugged Hide
-							},
 							repeatable = true,	-- Can be repeated
 							lvl = 60,	-- Required level
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Sandals
+									cost = {{ "i", 22372, 1 }},	-- Desecrated Sandals
+								}),
+								objective(2, {	-- 0/12 Wartorn Cloth Scrap
+									cost = {{ "i", 22376, 12 }},	-- 12x Wartorn Cloth Scrap
+								}),
+								objective(3, {	-- 0/2 Mooncloth
+									cost = {{ "i", 14342, 2 }},	-- 2x Mooncloth
+								}),
+								objective(4, {	-- 0/3 Cured Rugged Hide
+									cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+								}),
 								i(236059),	-- Plagueheart Sandals
 								i(236075),	-- Plagueheart Boots
 							},
@@ -3268,15 +4115,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22360, 1 },	-- Desecrated Headpiece
-								{ "i", 22373, 15 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 6 },	-- Cured Rugged Hide
-								{ "i", 20725, 2 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Headpiece
+									cost = {{ "i", 22360, 1 }},	-- Desecrated Headpiece
+								}),
+								objective(2, {	-- 0/15 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 15 }},	-- 15x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/6 Cured Rugged Hide
+									cost = {{ "i", 15407, 6 }},	-- 6x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236182),	-- Dreamwalker Headpiece
 								i(236196),	-- Dreamwalker Hood
 								i(236205),	-- Dreamwalker Headdress
@@ -3288,15 +4141,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22361, 1 },	-- Desecrated Spaulders
-								{ "i", 22373, 12 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-								{ "i", 20725, 1 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Spaulders
+									cost = {{ "i", 22361, 1 }},	-- Desecrated Spaulders
+								}),
+								objective(2, {	-- 0/12 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 12 }},	-- 12x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236189),	-- Dreamwalker Spaulders
 								i(236194),	-- Dreamwalker Mantle
 								i(236212),	-- Dreamwalker Shoulderpads
@@ -3308,15 +4167,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22350, 1 },	-- Desecrated Tunic
-								{ "i", 22373, 25 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 6 },	-- Cured Rugged Hide
-								{ "i", 20725, 2 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Tunic
+									cost = {{ "i", 22350, 1 }},	-- Desecrated Tunic
+								}),
+								objective(2, {	-- 0/25 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 25 }},	-- 25x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/6 Cured Rugged Hide
+									cost = {{ "i", 15407, 6 }},	-- 6x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/2 Nexus Crystal
+									cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+								}),
 								i(236186),	-- Dreamwalker Tunic
 								i(236200),	-- Dreamwalker Leathers
 								i(236209),	-- Dreamwalker Armor
@@ -3328,15 +4193,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22362, 1 },	-- Desecrated Wristguards
-								{ "i", 22373, 6 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 2 },	-- Cured Rugged Hide
-								{ "i", 12363, 1 },	-- Arcane Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Wristguards
+									cost = {{ "i", 22362, 1 }},	-- Desecrated Wristguards
+								}),
+								objective(2, {	-- 0/6 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 6 }},	-- 6x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/1 Arcane Crystal
+									cost = {{ "i", 12363, 1 }},	-- Arcane Crystal
+								}),
+								objective(4, {	-- 0/2 Cured Rugged Hide
+									cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+								}),
 								i(236183),	-- Dreamwalker Wristguards
 								i(236192),	-- Dreamwalker Bindings
 								i(236201),	-- Dreamwalker Bracers
@@ -3348,15 +4219,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22364, 1 },	-- Desecrated Handguards
-								{ "i", 22373, 8 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 5 },	-- Cured Rugged Hide
-								{ "i", 20725, 1 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Handguards
+									cost = {{ "i", 22364, 1 }},	-- Desecrated Handguards
+								}),
+								objective(2, {	-- 0/8 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 8 }},	-- 8x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/5 Cured Rugged Hide
+									cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236184),	-- Dreamwalker Handguards
 								i(236197),	-- Dreamwalker Mitts
 								i(236206),	-- Dreamwalker Gauntlets
@@ -3368,15 +4245,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22363, 1 },	-- Desecrated Girdle
-								{ "i", 22373, 8 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 2 },	-- Cured Rugged Hide
-								{ "i", 14342, 3 },	-- Mooncloth
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Girdle
+									cost = {{ "i", 22363, 1 }},	-- Desecrated Girdle
+								}),
+								objective(2, {	-- 0/8 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 8 }},	-- 8x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/3 Mooncloth
+									cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+								}),
+								objective(4, {	-- 0/2 Cured Rugged Hide
+									cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+								}),
 								i(236187),	-- Dreamwalker Girdle
 								i(236193),	-- Dreamwalker Cord
 								i(236202),	-- Dreamwalker Waistguard
@@ -3388,15 +4271,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22359, 1 },	-- Desecrated Legguards
-								{ "i", 22373, 20 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 8 },	-- Cured Rugged Hide
-								{ "i", 20725, 1 },	-- Nexus Crystal
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Legguards
+									cost = {{ "i", 22359, 1 }},	-- Desecrated Legguards
+								}),
+								objective(2, {	-- 0/20 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 20 }},	-- 20x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/8 Cured Rugged Hide
+									cost = {{ "i", 15407, 8 }},	-- 8x Cured Rugged Hide
+								}),
+								objective(4, {	-- 0/1 Nexus Crystal
+									cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+								}),
 								i(236188),	-- Dreamwalker Legguards
 								i(236195),	-- Dreamwalker Kilt
 								i(236204),	-- Dreamwalker Leggings
@@ -3408,15 +4297,21 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							sourceQuest = 9033,	-- Echoes of War
 							qg = 16135,	-- Rayne <Cenarion Circle>
 							coord = { 81.2, 59.0, EASTERN_PLAGUELANDS },
-							cost = {
-								{ "i", 22365, 1 },	-- Desecrated Boots
-								{ "i", 22373, 12 },	-- Wartorn Leather Scrap
-								{ "i", 15407, 2 },	-- Cured Rugged Hide
-								{ "i", 14342, 3 },	-- Mooncloth
-							},
 							repeatable = true,
 							lvl = 60,
 							groups = {
+								objective(1, {	-- 0/1 Desecrated Boots
+									cost = {{ "i", 22365, 1 }},	-- Desecrated Boots
+								}),
+								objective(2, {	-- 0/12 Wartorn Leather Scrap
+									cost = {{ "i", 22373, 12 }},	-- 12x Wartorn Leather Scrap
+								}),
+								objective(3, {	-- 0/3 Mooncloth
+									cost = {{ "i", 14342, 3 }},	-- 3x Mooncloth
+								}),
+								objective(4, {	-- 0/2 Cured Rugged Hide
+									cost = {{ "i", 15407, 2 }},	-- 2x Cured Rugged Hide
+								}),
 								i(236185),	-- Dreamwalker Boots
 								i(236199),	-- Dreamwalker Sandals
 								i(236208),	-- Dreamwalker Sabatons
@@ -3454,14 +4349,22 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 						cost = {
-							{ "i", 236656, 5 },	-- Frozen Rune
-							{ "i",  7080, 2 },	-- Essence of Water
-							{ "i", 14048, 4 },	-- Bolt of Runecloth
-							{ "i", 14227, 4 },	-- Ironweb Spider Silk
 							{ "g", 2000000 },	-- 200g
 						},
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/5 Frozen Rune
+								cost = {{ "i", 236656, 5 }},	-- 5x Frozen Rune
+							}),
+							objective(2, {	-- 0/4 Bolt of Runecloth
+								cost = {{ "i", 14048, 4 }},	-- 4x Bolt of Runecloth
+							}),
+							objective(3, {	-- 0/2 Essence of Water
+								cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+							}),
+							objective(4, {	-- 0/4 Ironweb Spider Silk
+								cost = {{ "i", 14227, 4 }},	-- 4x Ironweb Spider Silk
+							}),
 							i(236690),	-- Glacial Cloak
 						},
 					}),
@@ -3470,15 +4373,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						cost = {
-							{ "i", 236656, 5 },	-- Frozen Rune
-							{ "i",  7080, 4 },	-- Essence of Water
-							{ "i", 14048, 4 },	-- Bolt of Runecloth
-							{ "i", 14227, 2 },	-- Ironweb Spider Silk
 							{ "g", 2000000 },	-- 200g
 						},
 						classes = { PRIEST, MAGE, WARLOCK },
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/5 Frozen Rune
+								cost = {{ "i", 236656, 5 }},	-- 5x Frozen Rune
+							}),
+							objective(2, {	-- 0/4 Bolt of Runecloth
+								cost = {{ "i", 14048, 4 }},	-- 4x Bolt of Runecloth
+							}),
+							objective(3, {	-- 0/4 Essence of Water
+								cost = {{ "i", 7080, 4 }},	-- 4x Essence of Water
+							}),
+							objective(4, {	-- 0/2 Ironweb Spider Silk
+								cost = {{ "i", 14227, 2 }},	-- 2x Ironweb Spider Silk
+							}),
 							i(236692),	-- Glacial Gloves
 						},
 					}),
@@ -3488,15 +4399,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 						cost = {
-							{ "i", 236656, 8 },	-- Frozen Rune
-							{ "i",  7080, 6 },	-- Essence of Water
-							{ "i", 14048, 8 },	-- Bolt of Runecloth
-							{ "i", 14227, 4 },	-- Ironweb Spider Silk
 							{ "g", 3000000 },	-- 300g
 						},
 						classes = { PRIEST, MAGE, WARLOCK },
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/8 Frozen Rune
+								cost = {{ "i", 236656, 8 }},	-- 8x Frozen Rune
+							}),
+							objective(2, {	-- 0/8 Bolt of Runecloth
+								cost = {{ "i", 14048, 8 }},	-- 8x Bolt of Runecloth
+							}),
+							objective(3, {	-- 0/6 Essence of Water
+								cost = {{ "i", 7080, 6 }},	-- 6x Essence of Water
+							}),
+							objective(4, {	-- 0/4 Ironweb Spider Silk
+								cost = {{ "i", 14227, 4 }},	-- 4x Ironweb Spider Silk
+							}),
 							i(236694),	-- Glacial Vest
 						},
 					}),
@@ -3505,15 +4424,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						cost = {
-							{ "i", 236656, 4 },	-- Frozen Rune
-							{ "i",  7080, 2 },	-- Essence of Water
-							{ "i", 14048, 2 },	-- Bolt of Runecloth
-							{ "i", 14227, 2 },	-- Ironweb Spider Silk
 							{ "g", 2000000 },	-- 200g
 						},
 						classes = { PRIEST, MAGE, WARLOCK },
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/4 Frozen Rune
+								cost = {{ "i", 236656, 4 }},	-- 4x Frozen Rune
+							}),
+							objective(2, {	-- 0/2 Bolt of Runecloth
+								cost = {{ "i", 14048, 2 }},	-- 2x Bolt of Runecloth
+							}),
+							objective(3, {	-- 0/2 Essence of Water
+								cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+							}),
+							objective(4, {	-- 0/2 Ironweb Spider Silk
+								cost = {{ "i", 14227, 2 }},	-- 2x Ironweb Spider Silk
+							}),
 							i(236693),	-- Glacial Wrists
 						},
 					}),
@@ -3522,15 +4449,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						cost = {
-							{ "i", 236656, 4 },	-- Frozen Rune
-							{ "i", 7080, 2 },	-- Essence of Water
-							{ "i", 12359, 12 },	-- Thorium Bar
-							{ "i", 12360, 2 },	-- Arcanite Bar
 							{ "g", 2000000 },	-- 200g
 						},
 						classes = { WARRIOR, PALADIN },
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/4 Frozen Rune
+								cost = {{ "i", 236656, 4 }},	-- 4x Frozen Rune
+							}),
+							objective(2, {	-- 0/12 Thorium Bar
+								cost = {{ "i", 12359, 12 }},	-- 12x Thorium Bar
+							}),
+							objective(3, {	-- 0/2 Arcanite Bar
+								cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+							}),
+							objective(4, {	-- 0/2 Essence of Water
+								cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+							}),
 							i(236696),	-- Icebane Bracers
 						},
 					}),
@@ -3540,15 +4475,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 						cost = {
-							{ "i", 236656, 8 },	-- Frozen Rune
-							{ "i", 7080, 4 },	-- Essence of Water
-							{ "i", 12359, 16 },	-- Thorium Bar
-							{ "i", 12360, 2 },	-- Arcanite Bar
 							{ "g", 3000000 },	-- 300g
 						},
 						classes = { WARRIOR, PALADIN },
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/8 Frozen Rune
+								cost = {{ "i", 236656, 8 }},	-- 8x Frozen Rune
+							}),
+							objective(2, {	-- 0/16 Thorium Bar
+								cost = {{ "i", 12359, 16 }},	-- 16x Thorium Bar
+							}),
+							objective(3, {	-- 0/2 Arcanite Bar
+								cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+							}),
+							objective(4, {	-- 0/4 Essence of Water
+								cost = {{ "i", 7080, 4 }},	-- 4x Essence of Water
+							}),
 							i(236695),	-- Icebane Breastplate
 						},
 					}),
@@ -3557,15 +4500,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						cost = {
-							{ "i", 236656, 5 },	-- Frozen Rune
-							{ "i", 7080, 2 },	-- Essence of Water
-							{ "i", 12359, 12 },	-- Thorium Bar
-							{ "i", 12360, 2 },	-- Arcanite Bar
 							{ "g", 2000000 },	-- 200g
 						},
 						classes = { WARRIOR, PALADIN },
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/5 Frozen Rune
+								cost = {{ "i", 236656, 5 }},	-- 5x Frozen Rune
+							}),
+							objective(2, {	-- 0/12 Thorium Bar
+								cost = {{ "i", 12359, 12 }},	-- 12x Thorium Bar
+							}),
+							objective(3, {	-- 0/2 Arcanite Bar
+								cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+							}),
+							objective(4, {	-- 0/2 Essence of Water
+								cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+							}),
 							i(236697),	-- Icebane Gauntlets
 						},
 					}),
@@ -3574,15 +4525,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						cost = {
-							{ "i", 236656, 4 },	-- Frozen Rune
-							{ "i",  7080, 5 },	-- Essence of Water
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-							{ "i", 15408, 16 },	-- Heavy Scorpid Scale
 							{ "g", 2000000 },	-- 200g
 						},
 						classes = { HUNTER, SHAMAN },
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/4 Frozen Rune
+								cost = {{ "i", 236656, 4 }},	-- 4x Frozen Rune
+							}),
+							objective(2, {	-- 0/16 Heavy Scorpid Scale
+								cost = {{ "i", 15408, 16 }},	-- 16x Heavy Scorpid Scale
+							}),
+							objective(3, {	-- 0/5 Essence of Water
+								cost = {{ "i", 7080, 5 }},	-- 5x Essence of Water
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(236698),	-- Icy Scale Bracers
 						},
 					}),
@@ -3592,15 +4551,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 						cost = {
-							{ "i", 236656, 8 },	-- Frozen Rune
-							{ "i",  7080, 7 },	-- Essence of Water
-							{ "i", 15407, 5 },	-- Cured Rugged Hide
-							{ "i", 15408, 24 },	-- Heavy Scorpid Scale
 							{ "g", 3000000 },	-- 300g
 						},
 						classes = { HUNTER, SHAMAN },
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/8 Frozen Rune
+								cost = {{ "i", 236656, 8 }},	-- 8x Frozen Rune
+							}),
+							objective(2, {	-- 0/24 Heavy Scorpid Scale
+								cost = {{ "i", 15408, 24 }},	-- 24x Heavy Scorpid Scale
+							}),
+							objective(3, {	-- 0/7 Essence of Water
+								cost = {{ "i", 7080, 7 }},	-- 7x Essence of Water
+							}),
+							objective(4, {	-- 0/5 Cured Rugged Hide
+								cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+							}),
 							i(236699),	-- Icy Scale Breastplate
 						},
 					}),
@@ -3609,21 +4576,29 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						cost = {
-							{ "i", 236656, 5 },	-- Frozen Rune
-							{ "i",  7080, 5 },	-- Essence of Water
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-							{ "i", 15408, 16 },	-- Heavy Scorpid Scale
 							{ "g", 2000000 },	-- 200g
 						},
 						classes = { HUNTER, SHAMAN },
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/5 Frozen Rune
+								cost = {{ "i", 236656, 5 }},	-- 5x Frozen Rune
+							}),
+							objective(2, {	-- 0/16 Heavy Scorpid Scale
+								cost = {{ "i", 15408, 16 }},	-- 16x Heavy Scorpid Scale
+							}),
+							objective(3, {	-- 0/5 Essence of Water
+								cost = {{ "i", 7080, 5 }},	-- 5x Essence of Water
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(236700),	-- Icy Scale Gauntlets
 						},
 					}),
 					q(9233, {	-- Omarion's Handbook
 						description = "You must not have a profession above 270 skill for you to get this item from Omarion.",
-						provider = { "i", 22719 },	-- Omarion's Handbook
+						qs = 22719,	-- Omarion's Handbook (QS!)
 						minReputation = { FACTION_ARGENT_DAWN, REVERED },
 						lvl = 60,
 						OnUpdate = [[_.OnUpdateDB.OMARIONS_HANDBOOK]],
@@ -3633,15 +4608,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						cost = {
-							{ "i", 236656, 4 },	-- Frozen Rune
-							{ "i",  7080, 3 },	-- Essence of Water
-							{ "i", 12810, 12 },	-- Enchanted Leather
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
 							{ "g", 2000000 },	-- 200g
 						},
 						classes = { ROGUE, DRUID },
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/4 Frozen Rune
+								cost = {{ "i", 236656, 4 }},	-- 4x Frozen Rune
+							}),
+							objective(2, {	-- 0/12 Enchanted Leather
+								cost = {{ "i", 12810, 12 }},	-- 12x Enchanted Leather
+							}),
+							objective(3, {	-- 0/3 Essence of Water
+								cost = {{ "i", 7080, 3 }},	-- 3x Essence of Water
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(236701),	-- Polar Bracers
 						},
 					}),
@@ -3650,15 +4633,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						cost = {
-							{ "i", 236656, 5 },	-- Frozen Rune
-							{ "i",  7080, 3 },	-- Essence of Water
-							{ "i", 15407, 3 },	-- Cured Rugged Hide
-							{ "i", 12810, 12 },	-- Enchanted Leather
 							{ "g", 2000000 },	-- 200g
 						},
 						classes = { ROGUE, DRUID },
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/5 Frozen Rune
+								cost = {{ "i", 236656, 5 }},	-- 5x Frozen Rune
+							}),
+							objective(2, {	-- 0/12 Enchanted Leather
+								cost = {{ "i", 12810, 12 }},	-- 12x Enchanted Leather
+							}),
+							objective(3, {	-- 0/3 Essence of Water
+								cost = {{ "i", 7080, 3 }},	-- 3x Essence of Water
+							}),
+							objective(4, {	-- 0/3 Cured Rugged Hide
+								cost = {{ "i", 15407, 3 }},	-- 3x Cured Rugged Hide
+							}),
 							i(236703),	-- Polar Gloves
 						},
 					}),
@@ -3668,15 +4659,23 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						minReputation = { FACTION_ARGENT_DAWN, EXALTED },
 						cost = {
-							{ "i", 236656, 8 },	-- Frozen Rune
-							{ "i",  7080, 5 },	-- Essence of Water
-							{ "i", 15407, 5 },	-- Cured Rugged Hide
-							{ "i", 12810, 16 },	-- Enchanted Leather
 							{ "g", 3000000 },	-- 300g
 						},
 						classes = { ROGUE, DRUID },
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/8 Frozen Rune
+								cost = {{ "i", 236656, 8 }},	-- 8x Frozen Rune
+							}),
+							objective(2, {	-- 0/16 Enchanted Leather
+								cost = {{ "i", 12810, 16 }},	-- 16x Enchanted Leather
+							}),
+							objective(3, {	-- 0/5 Essence of Water
+								cost = {{ "i", 7080, 5 }},	-- 5x Essence of Water
+							}),
+							objective(4, {	-- 0/5 Cured Rugged Hide
+								cost = {{ "i", 15407, 5 }},	-- 5x Cured Rugged Hide
+							}),
 							i(236702),	-- Polar Tunic
 						},
 					}),
@@ -3684,13 +4683,17 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						sourceQuest = 9229,	-- The Fate of Ramaladni
 						qg = 16112,	-- Korfax, Champion of the Light <Brotherhood of the Light>
 						coord = { 81.8, 58.1, EASTERN_PLAGUELANDS },
-						cost = {
-							{ "i", 236656, 1 },	-- Frozen Rune
-							{ "i", 12361, 1 },	-- Blue Sapphire
-							{ "i", 12360, 1 },	-- Arcanite Bar
-						},
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/1 Frozen Rune
+								cost = {{ "i", 236656, 1 }},	-- Frozen Rune
+							}),
+							objective(2, {	-- 0/1 Blue Sapphire
+								cost = {{ "i", 12361, 1 }},	-- Blue Sapphire
+							}),
+							objective(3, {	-- 0/1 Arcanite Bar
+								cost = {{ "i", 12360, 1 }},	-- Arcanite Bar
+							}),
 							i(237294),	-- Ramaladni's Icy Grasp
 						},
 					}),
@@ -3704,13 +4707,20 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
 						minReputation = { FACTION_ARGENT_DAWN, HONORED },
 						cost = {
-							{ "i", 12363, 5 },	-- Arcane Crystal
-							{ "i", 14344, 2 },	-- Large Brilliant Shard
-							{ "i", 20725, 2 },	-- Nexus Crystal
-							{ "i", 12811, 1 },	-- Righteous Orb
 							{ "g", 600000 },	-- 60g
 						},
 						lvl = 60,
+						groups = {
+							objective(1, {	-- 0/5 Arcane Crystal
+								cost = {{ "i", 12363, 5 }},	-- 5x Arcane Crystal
+							}),
+							objective(2, {	-- 0/2 Nexus Crystal
+								cost = {{ "i", 20725, 2 }},	-- 2x Nexus Crystal
+							}),
+							objective(3, {	-- 0/1 Righteous Orb
+								cost = {{ "i", 12811, 1 }},	-- Righteous Orb
+							}),
+						},
 					}),
 					q(9122, {	-- The Dread Citadel - Naxxramas [Revered]
 						altQuests = {
@@ -3722,11 +4732,17 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						coord = { 81.5, 58.3, EASTERN_PLAGUELANDS },
 						minReputation = { FACTION_ARGENT_DAWN, REVERED },
 						cost = {
-							{ "i", 12363, 2 },	-- Arcane Crystal
-							{ "i", 20725, 1 },	-- Nexus Crystal
 							{ "g", 300000 },	-- 30g
 						},
 						lvl = 60,
+						groups = {
+							objective(1, {	-- 0/2 Arcane Crystal
+								cost = {{ "i", 12363, 2 }},	-- 2x Arcane Crystal
+							}),
+							objective(2, {	-- 0/1 Nexus Crystal
+								cost = {{ "i", 20725, 1 }},	-- Nexus Crystal
+							}),
+						},
 					}),
 					q(9123, {	-- The Dread Citadel - Naxxramas [Exalted]
 						altQuests = {
@@ -3740,7 +4756,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						lvl = 60,
 					}),
 					q(9120, {	-- The Fall of Kel'Thuzad
-						provider = { "i", 236350 },	-- The Phylactery of Kel'Thuzad
+						qs = 236350,	-- The Phylactery of Kel'Thuzad (QS!)
 						lvl = 60,
 						groups = {
 							i(236351),	-- Mark of the Champion
@@ -3763,13 +4779,19 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						qg = 16376,	-- Craftsman Wilhelm <Brotherhood of the Light>
 						coord = { 81.0, 59.6, EASTERN_PLAGUELANDS },
 						cost = {
-							{ "i", 236656, 2 },	-- Frozen Rune
-							{ "i",  7080, 2 },	-- Essence of Water
-							{ "i", 12361, 2 },	-- Blue Sapphire
 							{ "g", 300000 },	-- 30g
 						},
 						lvl = 60,
 						groups = {
+							objective(1, {	-- 0/2 Frozen Rune
+								cost = {{ "i", 236656, 2 }},	-- 2x Frozen Rune
+							}),
+							objective(2, {	-- 0/2 Essence of Water
+								cost = {{ "i", 7080, 2 }},	-- 2x Essence of Water
+							}),
+							objective(3, {	-- 0/2 Blue Sapphire
+								cost = {{ "i", 12361, 2 }},	-- 2x Blue Sapphire
+							}),
 							i(237290),	-- Icebane Leggings
 							i(237291),	-- Glacial Leggings
 							i(237292),	-- Polar Leggings

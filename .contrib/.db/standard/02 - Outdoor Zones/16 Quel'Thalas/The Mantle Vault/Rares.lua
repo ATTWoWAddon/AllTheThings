@@ -11,7 +11,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 			groups = {
 			},
 		}),--]]
-		-- Aurak the Earthen-Bane
+		n(262574, {	-- Aurak the Earthen-Bane
+			coord = { 23.0, 46.4, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			questID = 99293,
+			groups = {
+				i(288653),	-- Titan Attendant's Enforcer
+				hqt_bonusRenown(99762, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Aurak the Earthen-Bane
+			},
+		}),
 		--n(XXXXXX, {	-- Deep-Lost Captive	// Currently bugged. Requires 25 skill of Midnight Mining, Mine is maxed
 		--	coord = { 84.6, 63.3, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 		--	questID = XXXXX,
@@ -72,6 +79,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 			coord = { 31.4, 55.1, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 			questID = 99299,
 			groups = {
+				i(288636),	-- Azerite-Soaked Shoulderpads
 				i(288633),	-- Remains of Lombercrysh
 				hqt_bonusRenown(99765, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Lombercrysh
 			},
@@ -84,7 +92,14 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				hqt_bonusRenown(99732, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Obsid the Fractured
 			},
 		}),
-		-- Pressurewrought
+		n(262581, {	-- Pressurewrought
+			coord = { 24.3, 36.4, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			questID = 99305,
+			groups = {
+				i(288649),	-- Mantleglass Labrys
+				hqt_bonusRenown(99769, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Pressurewrought
+			},
+		}),
 		n(262571, {	-- Protocrystallis <Mother of Quartz>
 			description = "Attack nearby Protoshards in order to provoke the Mother into attacking you.",
 			coord = { 55.9, 67.6, MAP.MIDNIGHT.THE_MANTLE_VAULT },

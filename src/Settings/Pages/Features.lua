@@ -109,12 +109,47 @@ settings.CreateOptionSections(child, {
 		-- Note: rawget avoids the Localization table's MISSING LOCALE fallback until the strings are exported
 		{ type = "check", key = "Feature:RareMacro",
 			text = rawget(L, "RARE_MACRO_CHECKBOX") or "Rare Target Macro",
-			tooltip = rawget(L, "RARE_MACRO_CHECKBOX_TOOLTIP") or "Enable this option to keep an account macro named 'ATT Rares' with a /tar line for each Rare that ATT lists in your current zone. It updates when you change zones; drag it from the macro window to an action bar. Macros hold 255 characters, so names are shortened when needed and Rares you haven't finished come first. If they still don't fit, the rest go into a second macro, 'ATT Rares 2'. Turning this off leaves the macros in place.",
+			tooltip = rawget(L, "RARE_MACRO_CHECKBOX_TOOLTIP") or "Enable this option to keep an account macro named 'ATT Rares' with a /tar line for each Rare that ATT lists in your current zone, and each world boss from before Mists of Pandaria. It updates when you change zones; drag it from the macro window to an action bar. Macros hold 255 characters, so names are shortened when needed and Rares you haven't finished come first. If they still don't fit, the rest go into a second macro, 'ATT Rares 2'. Turning this off leaves the macros in place.",
 			OnChanged = function()
 				if app.UpdateRareMacro then app.UpdateRareMacro(); end
 			end,
 		},
 	} },
+	-- Retail can ask the game which quests are completed on the Warband
+	app.Modules.WarbandCache and { title = rawget(L, "WARBAND_CACHE_LABEL") or "Warband Cache", options = {
+		-- Note: rawget avoids the Localization table's MISSING LOCALE fallback until the strings are exported
+		{ type = "check", key = "WarbandCache:Scan",
+			text = rawget(L, "WARBAND_CACHE_SCAN_CHECKBOX") or "Scan Warband Quests",
+			tooltip = rawget(L, "WARBAND_CACHE_SCAN_CHECKBOX_TOOLTIP") or "Enable this option to have ATT check once per session which quests the game reports as completed on your Warband, but that none of the characters ATT knows about has completed. They are kept as a 'Warband (game only)' entry in your character list, so you can compare them with ATT's own data (/att warband list).",
+		},
+		{ type = "check", key = "WarbandCache:Count", indent = 1, requires = { "WarbandCache:Scan" },
+			text = rawget(L, "WARBAND_CACHE_COUNT_CHECKBOX") or "Count Toward Progress",
+			tooltip = rawget(L, "WARBAND_CACHE_COUNT_CHECKBOX_TOOLTIP") or "Enable this option to count the Warband Cache like another character when tracking Quests Account-Wide.\n\nThe game sometimes reports quests as completed that were never done, so this is off by default.",
+			OnChanged = function()
+				app.Modules.WarbandCache.OnCountChanged();
+			end,
+		},
+		{ type = "buttons", perRow = 3, buttons = {
+			{ text = rawget(L, "WARBAND_CACHE_SCAN_BUTTON") or "Scan Now",
+				tooltip = rawget(L, "WARBAND_CACHE_SCAN_BUTTON_TOOLTIP") or "Check the Warband quests again now (/att warband).",
+				OnClick = function()
+					app.Modules.WarbandCache.Scan(true);
+				end,
+			},
+			{ text = rawget(L, "WARBAND_CACHE_LIST_BUTTON") or "Show List",
+				tooltip = rawget(L, "WARBAND_CACHE_LIST_BUTTON_TOOLTIP") or "Show the quests in the Warband Cache (/att warband list).",
+				OnClick = function()
+					app.Modules.WarbandCache.ShowList();
+				end,
+			},
+			{ text = rawget(L, "WARBAND_CACHE_CLEAR_BUTTON") or "Clear",
+				tooltip = rawget(L, "WARBAND_CACHE_CLEAR_BUTTON_TOOLTIP") or "Remove the Warband Cache entry (/att warband clear).",
+				OnClick = function()
+					app.Modules.WarbandCache.Clear();
+				end,
+			},
+		} },
+	} } or false,
 	{ title = rawget(L, "CACHE_LABEL") or "Cache", options = {
 		{ type = "buttons", perRow = 3, buttons = {
 			{ text = rawget(L, "CACHE_QUEST_NAMES") or "Quest Names",

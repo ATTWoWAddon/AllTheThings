@@ -1127,7 +1127,6 @@ root(ROOTS.NeverImplemented, filter(MISC, {
 			i(187637),	-- Navarro's Backpack
 			i(200948),	-- Obsidian Hunting Hook
 			i(191032),	-- Oily Fat
-			i(200844),	-- Overly Bent Bow
 			i(191787),	-- Partially Digested Hand
 			i(190318),	-- Perception!
 			i(198653),	-- PH Profession Drop
@@ -2197,7 +2196,6 @@ root(ROOTS.NeverImplemented, filter(MISC, {
 			i(255682),	-- Huge Bag of Midnight Skins
 			i(255691),	-- Huge Bag of Midnight Tailoring Goods
 			i(267487),	-- Ignited Torch
-			i(253706),	-- Junk Mail
 			i(252648),	-- Key Shard Cluster
 			i(245257),	-- Magical Marble
 			i(243608),	-- Magisters Reputation

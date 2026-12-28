@@ -49,11 +49,13 @@ instanceroot(760, {	-- Onyxia's Lair
 				sourceQuest = 7633,	-- An Introduction
 				qg = 14525,	-- Stoma the Ancient
 				coord = { 47.0, 24.48, FELWOOD },
-				cost = { { "i", 18705, 1 } },	-- Mature Black Dragon Sinew
 				timeline = REMOVED_WITH_CATA,
 				classes = { HUNTER },
 				lvl = 60,
 				groups = {
+					objective(1, {	-- 0/1 Mature Black Dragon Sinew
+						cost = {{ "i", 18705, 1 }},	-- Mature Black Dragon Sinew
+					}),
 					i(18724),	-- Enchanted Black Dragon Sinew
 				},
 			}),
@@ -63,10 +65,14 @@ instanceroot(760, {	-- Onyxia's Lair
 				coord = { 47.0, 24.48, FELWOOD },
 				timeline = REMOVED_WITH_CATA,
 				maps = { WINTERSPRING },
-				cost = { { "i", 18704, 1 } },	-- Mature Blue Dragon Sinew
 				classes = { HUNTER },
 				lvl = 60,
-				groups = { i(18714) },	-- Ancient Sinew Wrapped Lamina
+				groups = {
+					objective(1, {	-- 0/1 Mature Blue Dragon Sinew
+						cost = {{ "i", 18704, 1 }},	-- Mature Blue Dragon Sinew
+					}),
+					i(18714),	-- Ancient Sinew Wrapped Lamina
+				},
 			}),
 			applyclassicphase(SOD_PHASE_FOUR, q(84560, {	-- Celebrating Good Times
 				sourceQuest = 7495,	-- Victory for the Alliance
@@ -143,7 +149,7 @@ instanceroot(760, {	-- Onyxia's Lair
 			})),
 			q(7507, {	-- Nostro's Compendium
 				description = "You get this quest by looting Nostro's Compendium from bosses in Dire Maul.\n\nYou can also buy it on the Auction House for a hefty price!",
-				provider = { "i", 18401 },	-- Nostro's Compendium of Dragon Slaying
+				qs = 18401,	-- Nostro's Compendium of Dragon Slaying (QS!)
 				timeline = { REMOVED_1_15_3 },
 				maps = { DIRE_MAUL },
 				classes = { WARRIOR, PALADIN },
@@ -267,10 +273,12 @@ instanceroot(760, {	-- Onyxia's Lair
 				lvl = 60,
 				groups = {
 					objective(1, {	-- 0/1 Treated Ancient Blade
-						provider = { "i", 18492 },	-- Treated Ancient Blade
+						providers = {
+							{ "i", 18492 },	-- Treated Ancient Blade
+							{ "i", 18488 },	-- Heated Ancient Blade
+						},
 						description = "Drops from Onyxia when you use the Heated Ancient Blade on her corpse.",
 						cr = 10184,	-- Onyxia
-						cost = { { "i", 18488, 1 } },	-- Heated Ancient Blade
 					}),
 					{
 						itemID = 18488,	-- Heated Ancient Blade

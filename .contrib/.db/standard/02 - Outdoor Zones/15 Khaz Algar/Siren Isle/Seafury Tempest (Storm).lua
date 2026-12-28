@@ -14,6 +14,22 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 				provider = { "n", 231937 },	-- Sally Boltwrench
 				coord = { 63.4, 66.4, SIREN_ISLE },
 				isWeekly = true,
+				groups = {
+					objective(1, {	-- 0/12 Seafury Eggtenders
+						providers = {
+							{ "n", 231986 },	-- Deepwater Matriarch
+							{ "n", 232080 },	-- Deepwater Eggtender
+						},
+						coords = {
+							{ 57.4, 73.6, SIREN_ISLE },
+							{ 67.2, 78.4, SIREN_ISLE },
+						},
+					}),
+					objective(2, {	-- 0/12 Spawning Clutch destroyed using equipment
+						provider = { "n", 231811 },	-- Spawning Clutch
+						coord = { 62.0, 67.0, SIREN_ISLE },
+					}),
+				},
 			}),
 			q(84241, {	-- Shoreline Stand
 				sourceQuests = { 84725 },	-- The Circlet Calls
@@ -21,6 +37,16 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 				coord = { 43.7, 23.9, SIREN_ISLE },
 				maps = { 2375 },	-- The Forgotten Vault
 				isWeekly = true,
+				groups = {
+					objective(1, {	-- 0/15 Brinebound Wraith slain
+						provider = { "n", 232303 },	-- Brinebound Wraith
+						coord = { 43.4, 23.8, SIREN_ISLE },
+					}),
+					objective(2, {	-- 0/1 Tide-Champion Korval slain
+						provider = { "n", 232368 },	-- Tide-Champion Korval
+						coord = { 55.2, 29.4, 2375 },	-- The Forgotten Vault
+					}),
+				},
 			}),
 			-- Birdy (move to special?)
 			hqt(85802, {	-- Use the Whirling Runekey in The Forgotten Vault
@@ -145,8 +171,8 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					q(85113, {	-- Special Assignment: Storm's a Brewin
 						provider = { "n", 227815 },	-- Suzie Boltwrench
 						coord = { 69.0, 49.2, SIREN_ISLE },
+						qi = 232466,	-- Leave the Storm (PQI!)
 						groups = {
-							i(232466),	-- Leave the Storm (QI!)
 							i(235548),	-- Earthen Landlubber's Cache
 							-- ^ contain isle drop/vendor stuff
 						},

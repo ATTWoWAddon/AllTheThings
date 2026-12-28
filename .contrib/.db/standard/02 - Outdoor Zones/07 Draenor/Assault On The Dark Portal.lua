@@ -58,6 +58,9 @@ maproot(DRAENOR, {
 					coord = { 73.0, 38.1, 577 },
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Exarch Maladaar freed
+							provider = { "i", 110799 },	-- Frostflurry Focus
+						}),
 						i(112442),	-- Slavebreaker Chainmail
 						i(112443),	-- Slavebreaker Chestguard
 						i(112440),	-- Slavebreaker Robes
@@ -70,6 +73,9 @@ maproot(DRAENOR, {
 					coord = { 73.0, 38.1, 577 },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Farseer Drek'Thar freed
+							provider = { "i", 110799 },	-- Frostflurry Focus
+						}),
 						i(112442),	-- Slavebreaker Chainmail
 						i(112443),	-- Slavebreaker Chestguard
 						i(112440),	-- Slavebreaker Robes
@@ -80,6 +86,12 @@ maproot(DRAENOR, {
 					sourceQuest = 35747,	-- Taking a Trip to the Top of the Tank
 					qg = 80521,	-- Thaelin Darkanvil
 					coord = { 40.1, 48.4, 577 },
+					groups = {
+						objective(1, {	-- 0/1 Enter the Worldbreaker Side Turret
+							provider = { "o", 232538 },	-- Main Cannon Trigger
+							coord = { 40.2, 48.7, 577 },
+						}),
+					},
 				}),
 				q(34423, {	-- Altar Altercation
 					sourceQuests = {
@@ -99,12 +111,25 @@ maproot(DRAENOR, {
 					},
 					qg = 78558,	-- Archmage Khadgar
 					coord = { 54.7, 48.2, 577 },
+					groups = {
+						objective(1, {	-- 0/1 Iron Horde Missive
+							provider = { "i", 113579 },	-- Iron Horde Missive
+							crs = {
+								78883,	-- Iron Grunt
+								81711,	-- Shadowmoon Ritualist
+								83538,	-- Warsong Commander
+							},
+						}),
+					},
 				}),
 				q(34422, {	-- Blaze of Glory
 					sourceQuest = 34420,	-- The Cost of War
 					qg = 78559,	-- Archmage Khadgar
 					coord = { 60.2, 56.3, 577 },
 					groups = {
+						objective(1, {	-- 0/8 Bleeding Hollow huts burned
+							provider = { "i", 113191 },	-- Lucifrium Bead
+						}),
 						i(112432),	-- Hollowheart Chain Leggings
 						i(112431),	-- Hollowheart Legguards
 						i(112434),	-- Hollowheart Pantaloons
@@ -137,6 +162,12 @@ maproot(DRAENOR, {
 					qg = 79537,	-- Exarch Maladaar
 					coord = { 50.0, 48.1, 578 },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Keli'dan the Breaker slain
+							provider = { "n", 79702 },	-- Keli'dan the Breaker
+							coord = { 57.2, 20.6, 577 },
+						}),
+					},
 				}),
 				q(34741, {	-- Keli'dan the Breaker (H)
 					sourceQuests = {
@@ -147,6 +178,12 @@ maproot(DRAENOR, {
 					qg = 79675,	-- Lady Liadrin
 					coord = { 50.0, 48.1, 578 },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Keli'dan the Breaker slain
+							provider = { "n", 79702 },	-- Keli'dan the Breaker
+							coord = { 57.2, 20.6, 577 },
+						}),
+					},
 				}),
 				q(34429, {	-- Kill Your Hundred
 					sourceQuest = 34427,	-- A Potential Ally
@@ -158,12 +195,40 @@ maproot(DRAENOR, {
 					qg = 79661,	-- Luuka
 					coord = { 82.8, 44.2, 578 },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Ungra slain
+							provider = { "n", 79583 },	-- Ungra
+							coord = { 58.6, 25.2, 577 },
+						}),
+						objective(2, {	-- 0/1 Taskmaster Gurran slain
+							provider = { "n", 79585 },	-- Taskmaster Gurran
+							coord = { 60.0, 16.0, 577 },
+						}),
+						objective(3, {	-- 0/1 Ankova the Fallen slain
+							provider = { "n", 79593 },	-- Ankova the Fallen
+							coord = { 58.8, 14.0, 577 },
+						}),
+					},
 				}),
 				q(34737, {	-- Masters of Shadow (H)
 					sourceQuest = 34429,	-- Kill Your Hundred
 					qg = 79661,	-- Luuka
 					coord = { 82.8, 44.2, 578 },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Ungra slain
+							provider = { "n", 79583 },	-- Ungra
+							coord = { 58.6, 25.2, 577 },
+						}),
+						objective(2, {	-- 0/1 Taskmaster Gurran slain
+							provider = { "n", 79585 },	-- Taskmaster Gurran
+							coord = { 60.0, 16.0, 577 },
+						}),
+						objective(3, {	-- 0/1 Ankova the Fallen slain
+							provider = { "n", 79593 },	-- Ankova the Fallen
+							coord = { 58.8, 14.0, 577 },
+						}),
+					},
 				}),
 				q(34392, {	-- Onslaught's End
 					sourceQuest = 35933,	-- Azeroth's Last Stand
@@ -174,6 +239,13 @@ maproot(DRAENOR, {
 					sourceQuest = 34442,	-- Ga'nar of the Frostwolf
 					qg = 79917,	-- Ga'nar
 					coord = { 41.8, 41.6, 577 },
+					groups = {
+						objective(1, {	-- 0/1 Ga'nar's Shackle Key
+							provider = { "i", 112243 },	-- Ga'nar's Shackle Key
+							coord = { 45.6, 39.2, 577 },
+							cr = 80574,	-- Overseer Gotrigg
+						}),
+					},
 				}),
 				q(35019, {	-- Prepare for Battle (A)
 					sourceQuest = 34436,	-- Keli'dan the Breaker
@@ -181,21 +253,21 @@ maproot(DRAENOR, {
 					coord = { 48.6, 14.2, 577 },
 					races = ALLIANCE_ONLY,
 					groups = {
-						o_repeated({	-- Iron Horde Weapon
-							groups = {
-								i(112337),	-- Blackrock Weapon (QI!)
-								o(231160),	-- Iron Horde Weapon Rack
-								o(231163),	-- Iron Horde Weapon Rack
-								o(231164),	-- Iron Horde Weapon Rack
-								o(231166),	-- Iron Horde Weapon
-								o(231167),	-- Iron Horde Weapon
-								o(231168),	-- Iron Horde Weapon
-								o(231815),	-- Iron Horde Weapon Rack
-								o(231816),	-- Iron Horde Weapon Rack
-								o(231817),	-- Iron Horde Weapon Rack
-								o(231818),	-- Iron Horde Weapon
-								o(231819),	-- Iron Horde Weapon
-								o(231820),	-- Iron Horde Weapon
+						objective(1, {	-- 0/30 Blackrock Weapon
+							providers = {
+								{ "i", 112337 },	-- Blackrock Weapon
+								{ "o", 231160 },	-- Iron Horde Weapon Rack
+								{ "o", 231163 },	-- Iron Horde Weapon Rack
+								{ "o", 231164 },	-- Iron Horde Weapon Rack
+								{ "o", 231166 },	-- Iron Horde Weapon
+								{ "o", 231167 },	-- Iron Horde Weapon
+								{ "o", 231168 },	-- Iron Horde Weapon
+								{ "o", 231815 },	-- Iron Horde Weapon Rack
+								{ "o", 231816 },	-- Iron Horde Weapon Rack
+								{ "o", 231817 },	-- Iron Horde Weapon Rack
+								{ "o", 231818 },	-- Iron Horde Weapon
+								{ "o", 231819 },	-- Iron Horde Weapon
+								{ "o", 231820 },	-- Iron Horde Weapon
 							},
 						}),
 						--
@@ -211,21 +283,21 @@ maproot(DRAENOR, {
 					coord = { 50.0, 13.3, 577 },
 					races = HORDE_ONLY,
 					groups = {
-						o_repeated({	-- Iron Horde Weapon
-							groups = {
-								i(112337),	-- Blackrock Weapon (QI!)
-								o(231160),	-- Iron Horde Weapon Rack
-								o(231163),	-- Iron Horde Weapon Rack
-								o(231164),	-- Iron Horde Weapon Rack
-								o(231166),	-- Iron Horde Weapon
-								o(231167),	-- Iron Horde Weapon
-								o(231168),	-- Iron Horde Weapon
-								o(231815),	-- Iron Horde Weapon Rack
-								o(231816),	-- Iron Horde Weapon Rack
-								o(231817),	-- Iron Horde Weapon Rack
-								o(231818),	-- Iron Horde Weapon
-								o(231819),	-- Iron Horde Weapon
-								o(231820),	-- Iron Horde Weapon
+						objective(1, {	-- 0/30 Blackrock Weapon
+							providers = {
+								{ "i", 112337 },	-- Blackrock Weapon
+								{ "o", 231160 },	-- Iron Horde Weapon Rack
+								{ "o", 231163 },	-- Iron Horde Weapon Rack
+								{ "o", 231164 },	-- Iron Horde Weapon Rack
+								{ "o", 231166 },	-- Iron Horde Weapon
+								{ "o", 231167 },	-- Iron Horde Weapon
+								{ "o", 231168 },	-- Iron Horde Weapon
+								{ "o", 231815 },	-- Iron Horde Weapon Rack
+								{ "o", 231816 },	-- Iron Horde Weapon Rack
+								{ "o", 231817 },	-- Iron Horde Weapon Rack
+								{ "o", 231818 },	-- Iron Horde Weapon
+								{ "o", 231819 },	-- Iron Horde Weapon
+								{ "o", 231820 },	-- Iron Horde Weapon
 							},
 						}),
 						--
@@ -243,6 +315,12 @@ maproot(DRAENOR, {
 					},
 					qg = 78563,	-- Archmage Khadgar
 					coord = { 43.1, 28.7, 577 },
+					groups = {
+						objective(2, {	-- 0/1 Gogluk slain
+							provider = { "n", 86039 },	-- Gogluk
+							coord = { 37.2, 47.8, 577 },
+						}),
+					},
 				}),
 				q(34439, {	-- The Battle of the Forge
 					sourceQuests = {
@@ -251,6 +329,12 @@ maproot(DRAENOR, {
 					},
 					qg = 78430,	-- Cordana Felsong
 					coord = { 49.5, 14.2, 577 },
+					groups = {
+						objective(1, {	-- 0/15 Blackrock Grunt slain
+							provider = { "n", 80786 },	-- Blackrock Grunt
+							coord = { 47.4, 14.0, 577 },
+						}),
+					},
 				}),
 				q(34420, {	-- The Cost of War
 					sourceQuest = 34393,	-- The Portal's Power
@@ -262,9 +346,12 @@ maproot(DRAENOR, {
 					qg = 78569,	-- Hansel Heavyhands
 					coord = { 44.0, 29.5, 577 },
 					groups = {
-						o(231119, {	-- Blackrock Powder Keg
+						objective(1, {	-- 0/1 Blackrock Powder Keg
+							providers = {
+								{ "i", 112323 },	-- Blackrock Powder Keg
+								{ "o", 231119 },	-- Blackrock Powder Keg
+							},
 							coord = { 46.9, 32.0, 577 },
-							groups = { i(112323) },	-- Blackrock Powder Keg (QI!)
 						}),
 					},
 				}),
@@ -309,6 +396,15 @@ maproot(DRAENOR, {
 					sourceQuest = 34439,	-- The Battle of the Forge
 					qg = 78568,	-- Thaelin Darkanvil
 					coord = { 44.0, 29.6, 577 },
+					groups = {
+						objective(1, {	-- 0/1 Worldbreaker Schematics
+							provider = { "i", 117978 },	-- Worldbreaker Schematics
+							crs = {
+								80468,	-- Blackrock Machinist
+								81063,	-- Blackrock Laborer
+							},
+						}),
+					},
 				}),
 				q(34432, {	-- The Shadowmoon Clan (A)
 					sourceQuest = 34429,	-- Kill Your Hundred

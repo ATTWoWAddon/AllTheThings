@@ -33,6 +33,22 @@ maproot(KUL_TIRAS, MECHAGON, {
 			}),
 			q(56141, {	-- Security First
 				groups = {
+					objective(1, {	-- 0/3 Rare Enemies slain in Mechagon
+						providers = {
+							{ "n", 149847 },	-- Crazed Trogg
+							{ "n", 150937 },	-- Seaspit
+							{ "n", 151308 },	-- Boggac Skullbash
+							{ "n", 151672 },	-- Mecharantula
+							{ "n", 151933 },	-- Malfunctioning Beastbot
+							{ "n", 152007 },	-- Killsaw
+							{ "n", 152570 },	-- Crazed Trogg
+							{ "n", 153205 },	-- Gemicide
+							{ "n", 154153 },	-- Enforcer KX-T57
+							{ "n", 154701 },	-- Gorged Gear-Cruncher
+							{ "n", 150342 },	-- Earthbreaker Gulroc
+							{ "n", 151124 },	-- Mechagonian Nullifier
+						},
+					}),
 					i(168832),	-- Galvanic Oscillator
 				},
 			}),

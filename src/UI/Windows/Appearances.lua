@@ -63,8 +63,14 @@ local function Classify(o)
 	return OTHER;
 end
 
--- A copy of the most accessible of the sources of an appearance, for the list. Nothing for one without an item
-local function CloneMostAccessibleSource(sources)
+-- A copy of the most accessible of the sources of an appearance, for the list. Nothing for one without an item, or
+-- for one which is only in Unsorted, Never Implemented or another hidden list (the cache holds those as well)
+local function CloneMostAccessibleSource(cached)
+	local sources = {};
+	for i=1,#cached do
+		if app.IsInDatabase(cached[i]) then sources[#sources + 1] = cached[i]; end
+	end
+	if #sources < 1 then return; end
 	local things;
 	if #sources > 1 then
 		-- The Things themselves, where there are any among what is cached for the ID

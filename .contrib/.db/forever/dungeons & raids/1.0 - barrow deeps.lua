@@ -89,9 +89,101 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278656),	-- Snowrunners
 			i(278616),	-- Winterhide Cinch
 		}),
+		n(259911, {	-- Del'lynar Songwood
+			i(278940),	-- Circlet of Preserved Moments
+		}),
+		o(665113, {	-- Del'lynar's Effects
+			i(278943),	-- Bracers of Elsewhere
+			i(278937),	-- Flickerstep Treads
+			i(278971),	-- Gloves of Distant Self
+			i(278975),	-- Inverted Stopwatch
+			i(279499),	-- Paradox Band
+			i(278671),	-- Parallax
+			i(278665),	-- Riftbite
+			i(278941),	-- Songwood Grasps
+			i(278945),	-- The Uncertain Circle
+		}),
+		n(259905, {	-- Ravus
+			i(279036),	-- Corrupted Gloves of the Harbinger
+			i(279035),	-- Corrupted Gloves of the Sentinel
+			i(279034),	-- Corrupted Gloves of the Warden
+		}),
+		n(259906, {	-- Darlissa
+			i(278964),	-- Darlissa's Embrace
+			i(278670),	-- Edge of Obsession
+			i(278966),	-- Footpads of Secret Trysts
+			i(278969),	-- Idol of Primal Attraction
+			i(278967),	-- Kilt of Eternal Devotion
+			i(279498),	-- Locket of Forbidden Love
+			i(278965),	-- Lover's Guile
+			i(278968),	-- Mantle of Desire
+			i(278556),	-- Sayaadstep Sandals
+			i(278916),	-- Waistguard of Hidden Splendor
+		}),
+		n(259913, {	-- Umbrinoth
+			i(278951),	-- Darklash Girdle
+			i(278986),	-- Defiance Waistcord
+			i(278926),	-- Fallen World Girdle
+			i(278988),	-- Legionmaster's Handgrips
+			i(278970),	-- Legwraps of Gathering Flame
+			i(278973),	-- Warhide Vest
+		}),
+		o(651023, {	-- Cache of the Warden
+			i(278957),	-- Buriza-Do Kyanon
+			i(279039),	-- Corrupted Leggings of the Harbinger
+			i(279038),	-- Corrupted Leggings of the Sentinel
+			i(279037),	-- Corrupted Leggings of the Warden
+			i(278976),	-- Footpads of Final Judgment
+			i(278980),	-- Hunter's Trophy
+			i(278977),	-- Nightwarden Bindings
+			i(278981),	-- Signet of Darkhallow
+			i(269027),	-- Sonya's Darkened Glaive
+			i(278979),	-- Warden's Resolve
+		}),
 		n(ZONE_DROPS, {
+			i(278991, {	-- Ancient Verdict
+				crs = {
+					267967,	-- Vor'danaar Huntress
+					267968,	-- Vor'danaar Sentinel
+					267969,	-- Vor'danaar Priestess
+					267979,	-- Vor'danaar Sentry
+					268017,	-- Vor'danaar Wildkin
+					268252,	-- Nightsaber
+					269090,	-- Hungering Felhound
+					271413,	-- Enslaved Felhunter
+					271494,	-- Vor'danaar Jailer
+				},
+			}),
+			i(278992),	-- Barrow Bastion
+			i(18260),	-- Formula: Enchant Weapon - Healing Power (RECIPE!)
+			i(18259),	-- Formula: Enchant Weapon - Spell Power (RECIPE!)
+			i(279299),	-- Formula: Idol of Swiftness (RECIPE!)
+			i(279300),	-- Formula: Idol of the Ursine Twins (RECIPE!)
 			i(279297),	-- Formula: Libram of Infusion (RECIPE!)
+			i(279296),	-- Formula: Steadfast Libram (RECIPE!)
+			i(279295),	-- Formula: Torch of Light (RECIPE!)
+			i(279298),	-- Formula: Totem of Urgency (RECIPE!)
+			i(279319),	-- Pattern: Cloak of Earth and Sky (RECIPE!)
+			i(279303),	-- Pattern: Elderwild Pants (RECIPE!)
+			i(279301),	-- Pattern: Elderwild Waistcord (RECIPE!)
+			i(279304),	-- Pattern: Eternity Pauldrons (RECIPE!)
+			i(279318),	-- Pattern: Fel Cape (RECIPE!)
+			i(279320),	-- Pattern: Felblood Soul Bag (RECIPE!)
+			i(279316),	-- Pattern: Mana-infused Cord (RECIPE!)
+			i(279306),	-- Pattern: Mourning Handguards (RECIPE!)
+			i(279302),	-- Pattern: Outlaw's Collar (RECIPE!)
 			i(279317),	-- Pattern: Rime-encrusted Boots (RECIPE!)
+			i(279315),	-- Pattern: Robes of Fiery Devastation (RECIPE!)
+			i(279305),	-- Pattern: Tranquil Wristguards (RECIPE!)
+			i(279307),	-- Pattern: Wild Leather Armor Kit (RECIPE!)
+			i(279314),	-- Plans: Azerothium Legplates (RECIPE!)
+			i(279312),	-- Plans: Depleted Thorium Sabatons (RECIPE!)
+			i(18264),	-- Plans: Elemental Sharpening Stone (RECIPE!)
+			i(279311),	-- Plans: Evergreen Shield (RECIPE!)
+			i(279309),	-- Plans: Forest Defender's Axe (RECIPE!)
+			i(279310),	-- Plans: Greenhammer (RECIPE!)
+			i(279313),	-- Plans: Heavy Thorium Gauntlets (RECIPE!)
+			i(279308),	-- Plans: Ironwood Blade (RECIPE!)
 			i(18257, {	-- Recipe: Major Rejuvenation Potion (RECIPE!)
 				crs = {
 					260152,	-- Frost Elemental
@@ -111,17 +203,11 @@ instanceroot(78790, {	-- Barrow Deeps
 					267535,	-- Blackmaw Ursa
 				},
 			}),
+			i(279322),	-- Schematic: Hyper Deluxe Sniper Rifle Mk XVII (RECIPE!)
+			i(279321),	-- Schematic: SAF-T Ultra Precision Scope (RECIPE!)
 			i(275985, {	-- Unsullied Owl Statuette (QS!)
 				crs = { 260152 },	-- Frost Elemental
 			}),
 		}),
-		--[[
-		e(, {	--
-			creatureID = ,	--
-			groups = {
-				--i(),	--
-			},
-		}),
-		]]--
 	},
 });

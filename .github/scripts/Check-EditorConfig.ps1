@@ -7,7 +7,7 @@ param(
 		'github-yaml', 'github-python', 'powershell', 'parser-test-sources',
 		'csharp-sources',
 		'db-sync', 'contributor-tools',
-		'harvesters', 'dotnet-projects', 'database-scripts',
+		'harvesters', 'dotnet-projects', 'database-scripts', 'database-csv',
 		'standard-addon', 'raw-itemdb', 'forever-database', 'sod-database',
 		'standard-database-core', 'standard-dungeons', 'standard-delves',
 		'standard-zones', 'standard-expansion-features', 'standard-other',
@@ -20,6 +20,16 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+
+# Tool documentation may contain literal code. Use one list to check each file
+# only in the documentation group and fail if a tracked copy is missing.
+$toolXmlDocumentation = @(
+	'.contrib/.tools/Csv.xml',
+	'.contrib/.tools/CsvHelper.xml',
+	'.contrib/.tools/Database.xml',
+	'.contrib/.tools/KeraLua.xml',
+	'.contrib/.tools/Microsoft.Bcl.AsyncInterfaces.xml'
+)
 
 # Check only explicitly scoped text files; legacy sections and binary assets are
 # outside this workflow, and this does not claim to validate every repository file.
@@ -46,16 +56,13 @@ $groups = @{
 			':(glob)**/App.config',
 			':(glob)**/app.config',
 			':(glob)**/*.exe.config',
-			':(glob)**/*.dll.config',
-			':(exclude,literal).contrib/.tools/Csv.xml',
-			':(exclude,literal).contrib/.tools/Database.xml',
-			':(exclude,literal).contrib/.tools/KeraLua.xml'
-		)
+			':(glob)**/*.dll.config'
+		) + @($toolXmlDocumentation | ForEach-Object { ":(exclude,literal)$_" })
 		Required = @('Bindings.xml', 'src/Settings/Settings.xml', 'src/UI/Windows/Windows.xml')
 	}
 	'xml-documentation' = @{
-		Pathspecs = @('.contrib/.tools/Csv.xml', '.contrib/.tools/Database.xml', '.contrib/.tools/KeraLua.xml')
-		Required = @('.contrib/.tools/Csv.xml', '.contrib/.tools/Database.xml', '.contrib/.tools/KeraLua.xml')
+		Pathspecs = $toolXmlDocumentation
+		Required = $toolXmlDocumentation
 	}
 	'documentation' = @{
 		Pathspecs = @(':(glob)**/*.md')
@@ -121,7 +128,7 @@ $groups = @{
 		Required = @(
 			'.contrib/src/Parser/Program.cs',
 			'.contrib/src/MiniJSON/MiniJSON.cs',
-			'.contrib/.source/ATT Sync Tool/MainForm.Designer.cs'
+			'.contrib/.source/ATT Sync Tool/MainForm.cs'
 		)
 		Minimum = 3
 	}
@@ -173,6 +180,13 @@ $groups = @{
 			':(glob).contrib/.db/**/*.py'
 		)
 		Minimum = 1
+	}
+	'database-csv' = @{
+		Pathspecs = @(':(glob)**/*.csv')
+		Required = @(
+			'.contrib/.db/standard/.config/.wago/PTR/Item.csv',
+			'.contrib/.db/standard/00 - Item DB/Conduits/chrspecialization.csv'
+		)
 	}
 	'standard-addon' = @{
 		Pathspecs = @('.contrib/Standard.md')
@@ -407,17 +421,24 @@ function Get-XmlDocumentationForCheck {
 	}
 }
 
-function Assert-TextFilesWithoutBom {
-	param([Parameter(Mandatory = $true)][string[]]$Pathspecs)
+function Assert-Utf8WithoutBom {
+	param(
+		[Parameter(Mandatory = $true)][string[]]$Paths,
+		[switch]$RequireContent
+	)
 
-	# EditorConfig Checker can skip files that contain only a BOM.
-	# Honor the byte-preservation exceptions marked -text in .gitattributes.
-	$paths = @(Get-TrackedPaths -Pathspecs ($Pathspecs + ':(exclude,glob,attr:-text)**/*.txt'))
-	foreach ($path in $paths) {
+	# EditorConfig Checker can skip empty files and files containing only a BOM.
+	foreach ($path in $Paths) {
 		$stream = [System.IO.File]::OpenRead((Resolve-Path -LiteralPath $path).ProviderPath)
 		try {
-			if ($stream.ReadByte() -eq 0xEF -and $stream.ReadByte() -eq 0xBB -and $stream.ReadByte() -eq 0xBF) {
+			$firstByte = $stream.ReadByte()
+			if ($firstByte -eq 0xEF -and $stream.ReadByte() -eq 0xBB -and $stream.ReadByte() -eq 0xBF) {
 				throw "'$path' must be UTF-8 without a BOM."
+			}
+			if ($RequireContent) {
+				# An editor can add a final newline to an empty CSV. Spaces are field data.
+				while ($firstByte -in 0x0A, 0x0D) { $firstByte = $stream.ReadByte() }
+				if ($firstByte -eq -1) { throw "'$path' must not be empty." }
 			}
 		}
 		finally {
@@ -522,7 +543,13 @@ try {
 		throw "Group '$Group' selected $($allPaths.Count) tracked files; at least $minimum are required."
 	}
 	if ($Group -eq 'text-files') {
-		Assert-TextFilesWithoutBom -Pathspecs $definition.Pathspecs
+		# Keep the TXT byte-preservation exceptions marked -text in .gitattributes.
+		$paths = @(Get-TrackedPaths -Pathspecs ($definition.Pathspecs + ':(exclude,glob,attr:-text)**/*.txt'))
+		if ($paths.Count -gt 0) { Assert-Utf8WithoutBom -Paths $paths }
+	}
+	if ($Group -eq 'database-csv') {
+		# CSV uses -text to retain CRLF in Git. Every CSV still needs a record.
+		Assert-Utf8WithoutBom -Paths $allPaths -RequireContent
 	}
 	if ($Group.StartsWith('shared-', [System.StringComparison]::OrdinalIgnoreCase)) {
 		Assert-SharedGroupCoverage

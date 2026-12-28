@@ -17,7 +17,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 		groups = {
 			n(QUESTS, {
 				q(11002, {	-- The Fall of Magtheridon (A)
-					provider = { "i", 32385 },	-- Magtheridon's Head
+					qs = 32385,	-- Magtheridon's Head (QS!)
 					maps = { HELLFIRE_PENINSULA },
 					races = ALLIANCE_ONLY,
 					groups = {
@@ -28,7 +28,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 				}),
 				q(11003, {	-- The Fall of Magtheridon (H)
-					provider = { "i", 32386 },	-- Magtheridon's Head
+					qs = 32386,	-- Magtheridon's Head (QS!)
 					maps = { HELLFIRE_PENINSULA },
 					races = HORDE_ONLY,
 					groups = {

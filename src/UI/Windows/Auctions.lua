@@ -2,6 +2,7 @@
 local _, app = ...;
 local L = app.L;
 local GetItemInfo = app.WOWAPI.GetItemInfo;
+local GetItemInfoInstant = app.WOWAPI.GetItemInfoInstant;
 local GetCoinTextureString = app.WOWAPI.GetCoinTextureString;
 
 -- Global locals
@@ -304,18 +305,29 @@ local function ParseAboveVendorCommand(self, cmd)
 		self:Update(true);
 	end
 end
--- Items which aren't in the item cache yet have no vendor price, so the Maximum Above Vendor Price can't be
--- applied to them until they load: the window refreshes once they have.
+-- Items which aren't in the item cache yet have no vendor price, so the Maximum Above Vendor Price and Hide Overpriced
+-- Vendor Items can't be applied to them until they load: the window refreshes once they have.
 local AuctionsWindow;
 -- Each item is only waited for once: items the game can't load (it answers with success = false, or loads them
 -- without a vendor price) would otherwise queue a refresh on every Update and keep the window refreshing forever.
 local PendingVendorPrices, RequestedVendorPrices, VendorPriceRefreshQueued = {}, {}, nil;
+-- The game can drop an item from its cache again after loading it (a scan asks for thousands of them), which would make
+-- a price that was already known unknown later on: remember every vendor price once it was seen.
+local VendorPrices = {};
+local function GetVendorPrice(itemID)
+	local vendorPrice = VendorPrices[itemID];
+	if not vendorPrice then
+		vendorPrice = select(11, GetItemInfo(itemID));
+		VendorPrices[itemID] = vendorPrice;
+	end
+	return vendorPrice;
+end
 local VendorPriceFrame = CreateFrame("Frame");
 VendorPriceFrame:RegisterEvent("GET_ITEM_INFO_RECEIVED");
 VendorPriceFrame:SetScript("OnEvent", function(_, _, itemID, success)
 	if not itemID or not PendingVendorPrices[itemID] then return end
 	PendingVendorPrices[itemID] = nil;
-	if not success or not select(11, GetItemInfo(itemID)) then return end
+	if not success or not GetVendorPrice(itemID) then return end
 	if VendorPriceRefreshQueued or not AuctionsWindow then return end
 	VendorPriceRefreshQueued = true;
 	C_Timer.After(0.5, function()
@@ -323,19 +335,96 @@ VendorPriceFrame:SetScript("OnEvent", function(_, _, itemID, success)
 		AuctionsWindow:Update(true);
 	end);
 end);
--- Returns the highest buyout allowed for an item, from both the Maximum Price and the
--- Maximum Above Vendor Price, and whether that limit is known. Items without a vendor price count their full price.
+
+-- Hide Overpriced Vendor Items: whether to leave out auctions which cost more than the vendor who sells the item
+local HideOverpricedVendorItems;
+-- The price of an item which that vendor sells for gold: ATT's own cost where it has one, true where the price has to be
+-- estimated, or false when no vendor sells it to this character. Remembered for each item until the option is toggled.
+local SoldByVendor = {};
+-- Whether any player can walk up to a vendor and buy the given source of an item for nothing but gold.
+-- Limited stock, reputation and PvP requirements, other currencies, removed or inactive content and the vendors of the
+-- other faction don't count: the Auction House can be the only way to get those.
+local function IsGoldVendorSource(source)
+	local cost = source.cost;
+	if cost and type(cost) ~= "number" then return false; end
+	if source.isLimited then return false; end
+	local HeaderConstants, Filters = app.HeaderConstants, app.Modules.Filter.Filters;
+	local VENDORS, COMMON_VENDOR_ITEMS = rawget(HeaderConstants, "VENDORS"), rawget(HeaderConstants, "COMMON_VENDOR_ITEMS");
+	local sold, headerID;
+	local group = source;
+	while group do
+		if group.u or group.minReputation or group.pvp or not Filters.Phase(group) or not Filters.Event(group) then return false; end
+		if group ~= source then
+			if not Filters.Race(group) then return false; end
+			if not sold then
+				-- (what is listed below another item, a currency or a quest isn't sold by the vendor itself)
+				if group.itemID or group.currencyID or group.questID then return false; end
+				headerID = group.headerID;
+				sold = headerID and (headerID == VENDORS or headerID == COMMON_VENDOR_ITEMS);
+			end
+		end
+		group = group.sourceParent or group.parent;
+	end
+	return sold and true or false;
+end
+local function GetSoldByVendor(itemID)
+	local sold = SoldByVendor[itemID];
+	if sold == nil then
+		sold = false;
+		local sources = app.SearchForField("itemID", itemID);
+		if sources then
+			for i=1,#sources do
+				local source = sources[i];
+				if IsGoldVendorSource(source) then
+					local cost = source.cost;
+					if cost then
+						-- the cheapest vendor counts
+						sold = type(sold) == "number" and math_min(sold, cost) or cost;
+					elseif not sold then
+						sold = true;
+					end
+				end
+			end
+		end
+		SoldByVendor[itemID] = sold;
+	end
+	return sold;
+end
+-- The game only tells addons what a vendor pays for an item. In its item data the price vendors charge is 5 times that for
+-- weapons and armor, and 4 times for nearly everything else. Recipes and jewelry, shirts and tabards (armor as well) come
+-- with either, so they use the higher one: that shows an auction which costs a little more, but never hides a cheaper one.
+-- The game rounds the sell price down, which the extra copper makes up for.
+local ITEM_CLASS_WEAPON, ITEM_CLASS_ARMOR, ITEM_CLASS_RECIPE = 2, 4, 9;
+local function EstimateVendorCost(itemID, sellPrice)
+	-- Without a sell price there is nothing to estimate from
+	if sellPrice <= 0 then return GoldCap; end
+	local classID = select(6, GetItemInfoInstant(itemID));
+	local multiplier = (classID == ITEM_CLASS_WEAPON or classID == ITEM_CLASS_ARMOR or classID == ITEM_CLASS_RECIPE) and 5 or 4;
+	return (sellPrice + 1) * multiplier - 1;
+end
+-- Returns the highest buyout allowed for an item, from the Maximum Price, the Maximum Above Vendor Price and Hide
+-- Overpriced Vendor Items, and whether that limit is known. Items without a vendor price count their full price.
 local function GetMaximumPriceForItem(itemID)
-	if MaximumAboveVendor >= GoldCap or not itemID then return MaximumPrice, true; end
-	local vendorPrice = select(11, GetItemInfo(itemID));
+	if not itemID then return MaximumPrice, true; end
+	local sold = HideOverpricedVendorItems and GetSoldByVendor(itemID);
+	local maxPrice = MaximumPrice;
+	if type(sold) == "number" then
+		maxPrice = math_min(maxPrice, sold);
+		sold = nil;
+	end
+	if MaximumAboveVendor >= GoldCap and not sold then return maxPrice, true; end
+	local vendorPrice = GetVendorPrice(itemID);
 	if not vendorPrice then
 		if not RequestedVendorPrices[itemID] then
 			RequestedVendorPrices[itemID] = true;
 			PendingVendorPrices[itemID] = true;
 		end
-		return math_min(MaximumPrice, MaximumAboveVendor), false;
+		-- Nothing may be bought before the vendor's price is known, unless the game can't load the item
+		if sold and PendingVendorPrices[itemID] then return 0, false; end
+		return math_min(maxPrice, MaximumAboveVendor), false;
 	end
-	return math_min(MaximumPrice, vendorPrice + MaximumAboveVendor), true;
+	if sold then maxPrice = math_min(maxPrice, EstimateVendorCost(itemID, vendorPrice)); end
+	return math_min(maxPrice, vendorPrice + MaximumAboveVendor), true;
 end
 
 -- Buy All
@@ -359,14 +448,14 @@ end
 if QueryAuctionItems and PlaceAuctionBid and GetAuctionItemInfo and GetNumAuctionItems then
 	-- Classic Auction House: search by name (not exact, so random-suffix variants match), keep only this itemID,
 	-- page through the results, buy by list index.
-	local CanSendAuctionQuery, GetAuctionItemInfo, GetNumAuctionItems, PlaceAuctionBid, QueryAuctionItems, UnitName
-		= CanSendAuctionQuery, GetAuctionItemInfo, GetNumAuctionItems, PlaceAuctionBid, QueryAuctionItems, UnitName;
+	local CanSendAuctionQuery, GetAuctionItemInfo, GetNumAuctionItems, PlaceAuctionBid, QueryAuctionItems, GetUnitName
+		= CanSendAuctionQuery, GetAuctionItemInfo, GetNumAuctionItems, PlaceAuctionBid, QueryAuctionItems, GetUnitName;
 	local PAGE_SIZE = NUM_AUCTION_ITEMS_PER_PAGE or 50;
 	local MAX_PAGES = 20;
 	-- Returns the buyout of the auction at index if it is an active, buyout-able auction of itemID that isn't ours
 	local function GetBuyout(index, itemID)
 		local _, _, _, _, _, _, _, _, _, buyoutPrice, _, _, _, owner, _, saleStatus, id = GetAuctionItemInfo("list", index);
-		if id == itemID and saleStatus == 0 and buyoutPrice and buyoutPrice > 0 and (not owner or owner ~= UnitName("player")) then
+		if id == itemID and saleStatus == 0 and buyoutPrice and buyoutPrice > 0 and (not owner or owner ~= GetUnitName("player")) then
 			return buyoutPrice;
 		end
 	end
@@ -759,14 +848,8 @@ if BuyAllBackend then
 			if myToken == token then OnSettled(); end
 		end);
 	end);
-	-- Searches for the job's item, unless it turns out to be over its price limit once loaded
+	-- Searches for the job's item
 	SearchJob = function(job)
-		if job.checkLimit and job.price > GetMaximumPriceForItem(job.itemID) then
-			total = total - 1;
-			-- No query was sent, so move on right away: waiting 0.3 seconds for each of these made the end of a
-			-- long run (where most queued items turn out to be over the limit) take 20+ seconds
-			return ProcessNext();
-		end
 		Query(function() Backend.Search(job) end);
 	end
 	ProcessNext = function()
@@ -812,34 +895,39 @@ if BuyAllBackend then
 			end
 		end);
 	end
-	StartBuyAll = function(group)
-		if running then
-			app.print(L.AUCTIONS_BUY_ALL_RUNNING or "Buy All is already running.");
-			return;
-		end
-		if not Backend.IsOpen() then
-			app.print(L.AUCTIONS_BUY_ALL_OPEN_AH or "Open the Auction House to use Buy All.");
-			return;
-		end
+	-- Fills the queue with the missing appearances the Appearances list shows: the same price limits and filters,
+	-- checked here instead of using the rows' visibility, which is only right once the window refreshed
+	-- (like in UpdateGroup, an item which is needed as a cost isn't filtered).
+	-- Returns how many candidates still wait for their vendor price, which the vendor price options need.
+	local function BuildQueue(group)
 		wipe(queue);
-		local seen = {};
-		local maxPrice, known;
+		local seen, pending = {}, 0;
+		local itemID, price, maxPrice, known;
 		for _,o in ipairs(group.g or app.EmptyTable) do
-			local itemID, price = o.itemID, o.price;
+			itemID, price = o.itemID, o.price;
 			-- Only things ATT tracks as collectible and still missing (some items have an appearance
 			-- but aren't collectible, e.g. profession tools like the Arclight Spanner).
-			-- Items whose vendor price isn't loaded yet are checked against their limit once they load.
-			if itemID and price and price > 0 then
+			if itemID and price and price > 0 and o.collectible and not o.collected and not o.saved and not seen[itemID] then
 				maxPrice, known = GetMaximumPriceForItem(itemID);
-				if (price <= maxPrice or (not known and price <= MaximumPrice)) and o.collectible and not o.collected
-					and not o.saved and (o.visible ~= false or not known) and not seen[itemID] then
-					seen[itemID] = true;
-					queue[#queue + 1] = { itemID = itemID, link = o.link, row = o, price = price, checkLimit = not known };
+				if price <= maxPrice then
+					-- (without a vendor price the limit is the lowest it can be, so these are fine either way)
+					if o.isCost or app.GroupFilter(o) then
+						seen[itemID] = true;
+						queue[#queue + 1] = { itemID = itemID, link = o.link, row = o, price = price };
+					end
+				elseif not known and price <= MaximumPrice and (o.isCost or app.GroupFilter(o)) then
+					pending = pending + 1;
 				end
 			end
 		end
+		return pending;
+	end
+	local function BeginBuyAll()
+		-- Show the same items in the list
+		if AuctionsWindow then AuctionsWindow:Update(true); end
 		total, bought = #queue, 0;
 		if total < 1 then
+			running = false;
 			app.print(L.AUCTIONS_BUY_ALL_NOTHING or "There are no uncollected appearances within your Maximum Price to buy.");
 			return;
 		end
@@ -854,6 +942,48 @@ if BuyAllBackend then
 		running = true;
 		ProcessNext();
 	end
+	-- Buy All waits for missing vendor prices as long as they keep arriving, and starts without the rest once none did for
+	-- PRICE_WAIT seconds (some items never load). While waiting, it says how many are left every PRICE_WAIT seconds.
+	local PRICE_WAIT, PRICE_WAIT_STEP = 10, 0.5;
+	StartBuyAll = function(group)
+		if running then
+			app.print(L.AUCTIONS_BUY_ALL_RUNNING or "Buy All is already running.");
+			return;
+		end
+		if not Backend.IsOpen() then
+			app.print(L.AUCTIONS_BUY_ALL_OPEN_AH or "Open the Auction House to use Buy All.");
+			return;
+		end
+		-- Items whose vendor price isn't loaded yet aren't in the list until it loads (the window then refreshes),
+		-- so wait for those first: Buy All must only buy what the list shows.
+		local pending = BuildQueue(group);
+		if pending < 1 then return BeginBuyAll(); end
+		running = true;
+		local function PrintLoading()
+			app.print((rawget(L, "AUCTIONS_BUY_ALL_LOADING") or "Loading the vendor prices of %d items first..."):format(pending));
+		end
+		PrintLoading();
+		-- waited: seconds since the last price arrived, sincePrint: seconds since the last message
+		local waited, sincePrint, lastPending = 0, 0, pending;
+		local function Wait()
+			if not running then return end
+			if not Backend.IsOpen() then return Finish() end
+			waited, sincePrint = waited + PRICE_WAIT_STEP, sincePrint + PRICE_WAIT_STEP;
+			pending = BuildQueue(group);
+			if pending ~= lastPending then
+				waited, lastPending = 0, pending;
+			end
+			if pending > 0 and waited < PRICE_WAIT then
+				if sincePrint >= PRICE_WAIT then
+					sincePrint = 0;
+					PrintLoading();
+				end
+				return C_Timer_After(PRICE_WAIT_STEP, Wait);
+			end
+			BeginBuyAll();
+		end
+		C_Timer_After(PRICE_WAIT_STEP, Wait);
+	end
 	-- Stop if the Auction House closes mid-run.
 	local closer = CreateFrame("Frame");
 	pcall(closer.RegisterEvent, closer, "AUCTION_HOUSE_CLOSED");
@@ -865,11 +995,25 @@ end
 do	-- Auction Item Type
 	local KEY = "itemID"
 	-- Only update an Auction Item if it's within the price limits
+	-- Learned appearances which are still needed as a cost for something else are listed under Miscellaneous (a second
+	-- Auction Item with 'learnedCost') instead of Appearances ('isAppearance'), which is about what is left to learn.
+	-- Hidden rows need visible = false: a nil reads the wrapped database entry's own visibility, which is true for a cost.
 	local function OnUpdateAuctionItem(t, parent, UpdateGroup)
-		local price = t.price
-		if price <= GetMaximumPriceForItem(t.itemID) then return end
-
-		return true
+		if t.price > GetMaximumPriceForItem(t.itemID) then
+			t.visible = false
+			return true
+		end
+		if t.learnedCost then
+			if t.collected and t.isCost then return end
+			t.visible = false
+			return true
+		end
+		if t.isAppearance and t.isCost and t.collected and not app.CollectedItemVisibilityFilter(t) then
+			-- still counts toward the progress of Appearances
+			if UpdateGroup then UpdateGroup(t, parent) end
+			t.visible = false
+			return true
+		end
 	end
 	local function SummaryForAuctionItem(t)
 		return t.price and GetCoinTextureString(t.price) or ""
@@ -1288,6 +1432,23 @@ app:CreateWindow("Auctions", {
 						return app.AlwaysShowUpdate(data);
 					end,
 				}),
+				app.CreateRawText(rawget(L, "AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS") or "Hide Overpriced Vendor Items", {
+					icon = 133784,
+					description = rawget(L, "AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS_DESC")
+						or "Hide auctions of items a vendor sells for gold when they cost more than at the vendor. Buy All skips them too.\n\nThe vendor's price is estimated from the item's sell price. Items with limited stock or other requirements, such as reputation, stay listed.",
+					SortPriority = 1.7,
+					OnClick = function(row, button)
+						HideOverpricedVendorItems = not HideOverpricedVendorItems or nil;
+						wipe(SoldByVendor);
+						self:Update(true);
+						return true;
+					end,
+					OnUpdate = function(data)
+						data.trackable = HideOverpricedVendorItems;
+						data.saved = HideOverpricedVendorItems;
+						return app.AlwaysShowUpdate(data);
+					end,
+				}),
 				app.CreateRawText(L.ACHIEVEMENT, {	-- Achievements
 					Metas = { "Achievement", "AchievementCriteria" },
 					icon = app.asset("Category_Achievements"),
@@ -1350,11 +1511,11 @@ app:CreateWindow("Auctions", {
 					description = L.ALL_THE_RECIPES_DESC,
 					SortPriority = 2,
 				}),
-				app.CreateRawText(L.AUCTIONS_UNSOURCED or "Unsourced", {	-- Unsourced
+				app.CreateRawText(rawget(L, "AUCTIONS_UNSOURCED") or "Unsourced", {	-- Unsourced
 					Metas = { "Unsourced" },
 					icon = app.asset("WindowIcon_Unsorted"),
 					Export = true,
-					description = L.AUCTIONS_UNSOURCED_DESC or "Items on the Auction House that have no source in the ATT database yet. If one of them is collectible, please report it to the ATT Discord so it can be sourced.",
+					description = rawget(L, "AUCTIONS_UNSOURCED_DESC") or "Items on the Auction House that have no source in the ATT database yet. If one of them is collectible, please report it to the ATT Discord so it can be sourced.",
 					SortPriority = 3,
 				}),
 				app.CreateRawText(L.TOYS, {	-- Toys
@@ -1442,7 +1603,25 @@ app:CreateWindow("Auctions", {
 
 							-- First time this key value was used.
 							if not keys[value] then
-								keys[value] = app.CreateAuctionItem(searchResult, tonumber(price))
+								local auctionItem = app.CreateAuctionItem(searchResult, tonumber(price))
+								keys[value] = auctionItem
+								local option = data.metas[__type]
+								if option and option.BuyAll then
+									auctionItem.isAppearance = true
+									-- used as a cost: also list it under Miscellaneous, where it only shows once its appearance is learned
+									local usedAsCost = app.SearchForField("itemIDAsCost", itemID)
+									if usedAsCost and #usedAsCost > 0 then
+										local costItem = app.CreateAuctionItem(searchResult, tonumber(price))
+										costItem.learnedCost = true
+										costItem.skipParentTotal = true
+										local costItems = searchResultsByKey.Item
+										if not costItems then
+											costItems = {}
+											searchResultsByKey.Item = costItems
+										end
+										costItems["cost" .. itemID] = costItem
+									end
+								end
 							end
 						end
 
@@ -1522,7 +1701,7 @@ app:CreateWindow("Auctions", {
 										for i,itemID in ipairs(lines) do
 											lines[i] = "i(" .. itemID .. "),\t-- " .. items[itemID]
 										end
-										app:ShowPopupDialogWithMultiLineEditBox(table.concat(lines, "\n"), nil, (L.AUCTIONS_UNSOURCED or "Unsourced") .. " (" .. #lines .. ")")
+										app:ShowPopupDialogWithMultiLineEditBox(table.concat(lines, "\n"), nil, (rawget(L, "AUCTIONS_UNSOURCED") or "Unsourced") .. " (" .. #lines .. ")")
 										return true
 									end,
 									OnUpdate = app.AlwaysShowUpdate,
@@ -1595,9 +1774,14 @@ app:CreateWindow("Auctions", {
 		if settings.LastCmd then
 			ParseCommand(self, settings.LastCmd, true);
 		end
+		MaximumAboveVendor = settings.MaximumAboveVendor or GoldCap;
+		HideOverpricedVendorItems = settings.HideOverpricedVendorItems or nil;
 	end,
 	OnSave = function(self, settings)
 		settings.LastCmd = LastCmd;
+		-- Saved in copper, 0 included; no limit is saved as nothing
+		settings.MaximumAboveVendor = MaximumAboveVendor < GoldCap and MaximumAboveVendor or nil;
+		settings.HideOverpricedVendorItems = HideOverpricedVendorItems;
 	end,
 	OnRebuild = function(self)
 		self:UpdatePosition();

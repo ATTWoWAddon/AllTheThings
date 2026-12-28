@@ -838,13 +838,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							},
 						}),
 						q(13845, {	-- Sealed Vial of Poison
-							providers = {
-								{ "i", 46004 },	-- Sealed Vial of Poison
-								{ "i", 46004 },	-- Sealed Vial of Poison
-								{ "n", 29535 },	-- Alchemist Cinesra <Poison Vendor>
-							},
+							qs = 46004,	-- Sealed Vial of Poison (QS!)
+							provider = { "n", 29535 },	-- Alchemist Cinesra <Poison Vendor>
 							coord = { 63.6, 12.0, NORTHREND_THE_UNDERBELLY },
 							repeatable = true,
+							qi = 46005,	-- Sealed Vial of Poison (PQI!)
 						}),
 					}),
 					n(VENDORS, {
@@ -1691,11 +1689,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 					groups = {
 						objective(1, {	-- 0/1 Wine and Cheese Platter
-							provider = { "i", 43136 },	-- Wine and Cheese Platter
-							cost = {
-								{ "i", 43139, 1 },	-- Empty Cheese Serving Platter
-								{ "i", 43137, 1 },	-- Aged Dalaran Limburger
-								{ "i", 43138, 6 },	-- Half Full Dalaran Wine Glass
+							providers = {
+								{ "i", 43136 },	-- Wine and Cheese Platter
+								{ "i", 43139 },	-- Empty Cheese Serving Platter
+								{ "i", 43137 },	-- Aged Dalaran Limburger
+								{ "i", 43138 },	-- Half Full Dalaran Wine Glass
 							},
 						}),
 						-- #if ANYCLASSIC
@@ -1846,12 +1844,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sym = {{ "select", "itemID", 44113 }},	-- Small Spice Bag
 					groups = {
 						objective(1, {	-- 0/1 Infused Mushroom Meatloaf
-							provider = { "i", 43099 },	-- Infused Mushroom Meatloaf
-							cost = {
-								{ "i", 43101, 1 },	-- Meatloaf Pan
-								{ "i", 43100, 4 },	-- Infused Mushroom
-								{ "i", 43013, 2 },	-- Chilled Meat
+							providers = {
+								{ "i", 43099 },	-- Infused Mushroom Meatloaf
+								{ "i", 43101 },	-- Meatloaf Pan
+								{ "i", 43100 },	-- Infused Mushroom
 							},
+							cost = {{ "i", 43013, 2 }},	-- 2x Chilled Meat
 						}),
 						currency(81),	-- Epicurean's Award
 					},
@@ -1893,6 +1891,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qg = 29156,	-- Archmage Celindra
 					coord = { 56.3, 46.7, NORTHREND_DALARAN },
 					maps = { CRYSTALSONG_FOREST },
+					groups = {
+						objective(1, {	-- 0/1 Teleport to Violet Stand Crystal used
+							provider = { "o", 191229 },	-- Teleport to Violet Stand Crystal
+							coord = { 56.1, 46.8, NORTHREND_DALARAN },
+						}),
+						objective(2, {	-- 0/1 Teleport to Dalaran Crystal used
+							provider = { "o", 191230 },	-- Teleport to Dalaran Crystal
+							coord = { 15.8, 42.6, CRYSTALSONG_FOREST },
+						}),
+					},
 				}),
 				applyclassicphase(WRATH_PHASE_FOUR, q(24589, {	-- Lord Jaraxxus Must Die!
 					qg = 20735,	-- Archmage Lan'dalock
@@ -1975,12 +1983,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sym = {{ "select", "itemID", 44113 }},	-- Small Spice Bag
 					groups = {
 						objective(1, {	-- 0/1 Mustard Dog Basket
-							provider = { "i", 43144 },	-- Mustard Dog Basket
-							cost = {
-								{ "i", 43142, 1 },	-- Empty Picnic Basket
-								{ "i", 34752, 4 },	-- Rhino Dogs
-								{ "i", 43143, 4 },	-- Wild Mustard
+							providers = {
+								{ "i", 43144 },	-- Mustard Dog Basket
+								{ "i", 43142 },	-- Empty Picnic Basket
+								{ "i", 43143 },	-- Wild Mustard
 							},
+							cost = {{ "i", 34752, 4 }},	-- 4x Rhino Dogs
 						}),
 						currency(81),	-- Epicurean's Award
 					},
@@ -1996,11 +2004,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					lvl = lvlsquish(77, 77, 10),
 					groups = {
 						objective(1, {	-- 0/1 Beautiful Chalcedony Necklace
-							provider = { "i", 43298 },	-- Beautiful Chalcedony Necklace
-							cost = {
-								{ "i", 43299, 1 },	-- Damaged Necklace
-								{ "i", 36923, 1 },	-- Chalcedony
+							providers = {
+								{ "i", 43298 },	-- Beautiful Chalcedony Necklace
+								{ "i", 43299 },	-- Damaged Necklace
 							},
+							cost = {{ "i", 36923, 1 }},	-- Chalcedony
 						}),
 						currency(61),	-- Dalaran Jewelcrafter's Token
 					},
@@ -2056,6 +2064,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Head of Cyanigosa
 							provider = { "i", 43823 },	-- Head of Cyanigosa
+							cr = 31134,	-- Cyanigosa
 						}),
 					},
 				}),
@@ -2120,6 +2129,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Keristrasza's Broken Heart
 							provider = { "i", 43665 },	-- Keristrasza's Broken Heart
+							cr = 26723,	-- Keristrasza
 						}),
 					},
 				}),
@@ -2184,6 +2194,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					groups = {
 						objective(1, {	-- 0/1 Artifact from the Nathrezim Homeworld
 							provider = { "i", 43697 },	-- Artifact from the Nathrezim Homeworld
+							cr = 26533,	-- Mal'Ganis
 						}),
 					},
 				}),
@@ -2344,12 +2355,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					sym = {{ "select", "itemID", 44113 }},	-- Small Spice Bag
 					groups = {
 						objective(1, {	-- 0/1 Vegetable Stew
-							provider = { "i", 43149 },	-- Vegetable Stew
-							cost = {
-								{ "i", 43147, 1 },	-- Stew Cookpot
-								{ "i", 43148, 4 },	-- Crystalsong Carrot
-								{ "i", 43013, 4 },	-- Chilled Meat
+							providers = {
+								{ "i", 43149 },	-- Vegetable Stew
+								{ "i", 43147 },	-- Stew Cookpot
+								{ "i", 43148 },	-- Crystalsong Carrot
 							},
+							cost = {{ "i", 43013, 4 }},	-- 4x Chilled Meat
 						}),
 						currency(81),	-- Epicurean's Award
 					},
@@ -2364,9 +2375,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					lvl = lvlsquish(65, 65, 10),
 					groups = {
 						objective(1, {	-- 0/1 Blood Jade Amulet
-							provider = { "i", 43269 },	-- Blood Jade Amulet
+							providers = {
+								{ "i", 43269 },	-- Blood Jade Amulet
+								{ "i", 41989 },	-- Vrykul Amulet
+							},
 							cost = {
-								{ "i", 41989, 1 },	-- Vrykul Amulet
 								{ "i", 36932, 1 },	-- Dark Jade
 								{ "i", 36917, 1 },	-- Bloodstone
 							},
@@ -2384,9 +2397,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					lvl = lvlsquish(65, 65, 10),
 					groups = {
 						objective(1, {	-- 0/1 Bright Armor Relic
-							provider = { "i", 43275 },	-- Bright Armor Relic
+							providers = {
+								{ "i", 43275 },	-- Bright Armor Relic
+								{ "i", 42107 },	-- Elemental Armor Scrap
+							},
 							cost = {
-								{ "i", 42107, 1 },	-- Elemental Armor Scrap
 								{ "i", 36929, 1 },	-- Huge Citrine
 								{ "i", 36917, 1 },	-- Bloodstone
 							},
@@ -2404,9 +2419,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					lvl = lvlsquish(65, 65, 10),
 					groups = {
 						objective(1, {	-- 0/1 Glowing Ivory Figurine
-							provider = { "i", 43270 },	-- Glowing Ivory Figurine
+							providers = {
+								{ "i", 43270 },	-- Glowing Ivory Figurine
+								{ "i", 42104 },	-- Northern Ivory
+							},
 							cost = {
-								{ "i", 42104, 1 },	-- Northern Ivory
 								{ "i", 36923, 1 },	-- Chalcedony
 								{ "i", 36926, 1 },	-- Shadow Crystal
 							},
@@ -2424,9 +2441,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					lvl = lvlsquish(65, 65, 10),
 					groups = {
 						objective(1, {	-- 0/1 Intricate Bone Figurine
-							provider = { "i", 43274 },	-- Intricate Bone Figurine
+							providers = {
+								{ "i", 43274 },	-- Intricate Bone Figurine
+								{ "i", 42106 },	-- Proto Dragon Bone
+							},
 							cost = {
-								{ "i", 42106, 1 },	-- Proto Dragon Bone
 								{ "i", 36920, 1 },	-- Sun Crystal
 								{ "i", 36932, 1 },	-- Dark Jade
 							},
@@ -2444,9 +2463,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					lvl = lvlsquish(65, 65, 10),
 					groups = {
 						objective(1, {	-- 0/1 Shifting Sun Curio
-							provider = { "i", 43276 },	-- Shifting Sun Curio
+							providers = {
+								{ "i", 43276 },	-- Shifting Sun Curio
+								{ "i", 42108 },	-- Scourge Curio
+							},
 							cost = {
-								{ "i", 42108, 1 },	-- Scourge Curio
 								{ "i", 36920, 1 },	-- Sun Crystal
 								{ "i", 36926, 1 },	-- Shadow Crystal
 							},
@@ -2464,9 +2485,11 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					lvl = lvlsquish(65, 65, 10),
 					groups = {
 						objective(1, {	-- 0/1 Wicked Sun Brooch
-							provider = { "i", 43272 },	-- Wicked Sun Brooch
+							providers = {
+								{ "i", 43272 },	-- Wicked Sun Brooch
+								{ "i", 42105 },	-- Wicked Sun Brooch
+							},
 							cost = {
-								{ "i", 42105, 1 },	-- Wicked Sun Brooch
 								{ "i", 36929, 1 },	-- Huge Citrine
 								{ "i", 36920, 1 },	-- Sun Crystal
 							},
@@ -2489,7 +2512,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isDaily = true,
 					groups = {
 						objective(1, {	-- 0/1 Discover the Ghostfish mystery
-							provider = { "i", 45902 },	-- Phantom Ghostfish
+							providers = {
+								{ "i", 45902 },	-- Phantom Ghostfish
+								{ "o", 192057 },	-- Nettlefish School
+							},
 						}),
 						i(46007),	-- Bag of Fishing Treasures
 					},
@@ -2509,6 +2535,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
+					qi = 39740,	-- Kirin Tor Signet (PQI!)
 				}),
 				q(12791, {	-- The Magical Kingdom of Dalaran (H)
 					qgs = {
@@ -2525,11 +2552,13 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 					races = HORDE_ONLY,
 					isBreadcrumb = true,
+					qi = 39740,	-- Kirin Tor Signet (PQI!)
 				}),
 				q(12796, {	-- The Magical Kingdom of Dalaran (Zul'Drak)
 					qg = 29169,	-- Magister Teronus III
 					coord = { 40.6, 66.9, ZULDRAK },
 					isBreadcrumb = true,
+					qi = 39740,	-- Kirin Tor Signet (PQI!)
 				}),
 				q(39210, {	-- The Magical Kingdom of Dalaran (Adventure Guide)
 					description = "Can be acquired through the Adventure Guide.",
@@ -2675,7 +2704,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				})),
 				q(24431, {	-- Waterlogged Recipe
-					provider = { "i", 49667 },	-- Waterlogged Recipe
+					qs = 49667,	-- Waterlogged Recipe (QS!)
 					requireSkill = COOKING,
 					repeatable = true,
 					groups = {
@@ -2683,9 +2712,10 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(14160, {	-- Writ of Merit
-					provider = { "i", 47246 },	-- Writ of Merit
+					qs = 47246,	-- Writ of Merit (QS!)
 					timeline = { ADDED_3_2_0, REMOVED_3_2_2 },	-- This was a one-time ever quest sent out to JCs during 3.2.0 when they changed Dragon's Eyes.
 					requireSkill = JEWELCRAFTING,
+					qi = 47247,	-- Writ of Merit (PQI!)
 				}),
 				applyclassicphase(WRATH_PHASE_FOUR, q(24588, {	-- XT-002 Deconstructor Must Die!
 					qg = 20735,	-- Archmage Lan'dalock
@@ -4215,6 +4245,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				-- #endif
+				n(29261, {	-- Windle Sparkshine
+					coord = { 44.8, 57.8, NORTHREND_DALARAN },
+					groups = {
+						i(44435),	-- Windle's Lighter
+					},
+				}),
 			}),
 			-- #if NOT ANYCLASSIC
 			-- CRIEVE NOTE: I'm going to solve this a different way eventually.

@@ -44,6 +44,11 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				requireSkill = ALCHEMY,
 				isWorldQuest = true,
 				lvl = { 45 },
+				groups = {
+					objective(1, {	-- 0/1 Ancient Rejuvenation Potion
+						provider = { "i", 127836 },	-- Ancient Rejuvenation Potion
+					}),
+				},
 			}),
 		}),
 		prof(BLACKSMITHING, {
@@ -52,6 +57,9 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				isWorldQuest = true,
 				lvl = { 45 },
 				groups = {
+					objective(1, {	-- 0/1 Leystone Gauntlets
+						provider = { "i", 123893 },	-- Leystone Gauntlets
+					}),
 					i(137606),	-- Plans: Leystone Gauntlets [Rank 3] (RECIPE!)
 				},
 			}),
@@ -63,6 +71,9 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				isWorldQuest = true,
 				lvl = { 45 },
 				groups = {
+					objective(1, {	-- 0/1 Enchant Cloak - Word of Intellect
+						provider = { "i", 128547 },	-- Enchant Cloak - Word of Intellect
+					}),
 					i(128606),	-- Formula: Enchant CLoak - Word of Intellect [Rank 3] (RECIPE!)
 				},
 			}),
@@ -74,6 +85,9 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				isWorldQuest = true,
 				lvl = { 45 },
 				groups = {
+					objective(1, {	-- 0/1 Failure Detection Pylon
+						provider = { "i", 132515 },	-- Failure Detection Pylon
+					}),
 					i(137724),	-- Schematic: Failure Detection Pylon [Rank 3] (RECIPE!)
 				},
 			}),
@@ -113,6 +127,9 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				isWorldQuest = true,
 				lvl = { 45 },
 				groups = {
+					objective(1, {	-- 0/1 Azsunite Loop
+						provider = { "i", 130225 },	-- Azsunite Loop
+					}),
 					i(137840),	-- Design: Azsunite Loop [Rank 3] (RECIPE!)
 				},
 			}),
@@ -124,6 +141,9 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				isWorldQuest = true,
 				lvl = { 45 },
 				groups = {
+					objective(1, {	-- 0/1 Warhide Gloves
+						provider = { "i", 128878 },	-- Warhide Gloves
+					}),
 					i(137879),	-- Pattern: Warhide Gloves [Rank 3] (RECIPE!)
 				},
 			}),
@@ -134,6 +154,9 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 				isWorldQuest = true,
 				lvl = { 45 },
 				groups = {
+					objective(1, {	-- 0/1 Silkweave Hood
+						provider = { "i", 126990 },	-- Silkweave Hood
+					}),
 					i(138013),	-- Pattern: Silkweave Hood [Rank 3] (RECIPE!)
 				},
 			}),

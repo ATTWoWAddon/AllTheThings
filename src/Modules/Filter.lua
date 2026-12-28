@@ -263,14 +263,16 @@ local function ItemUnbound(item)	-- FilterItemBind
 	return item.itemID and item.b ~= 1;
 end
 api.Filters.ItemUnbound = ItemUnbound
-api.Set.ItemUnbound = function(active, nested)
-	if active then
-		SettingsFilterItemUnbound = api.Filters.ItemUnbound;
-	elseif nested then
-		SettingsFilterItemUnbound = NoFilter;
-	else
-		SettingsFilterItemUnbound = Filter;
-	end
+-- What the setting asks for, whatever an Update has switched the filter to for the content of an unbound Item
+local ItemUnboundFromSettings = Filter
+api.Set.ItemUnbound = function(active)
+	ItemUnboundFromSettings = active and api.Filters.ItemUnbound or Filter
+	SettingsFilterItemUnbound = ItemUnboundFromSettings
+end
+-- For an Update which reaches the content of an unbound Item (true: skip the Character filters for all of it), and
+-- which leaves it again (back to what the setting asks for by then: the player can change it in the meantime)
+api.Set.InsideUnboundItem = function(inside)
+	SettingsFilterItemUnbound = inside and NoFilter or ItemUnboundFromSettings
 end
 api.Get.ItemUnbound = function() return SettingsFilterItemUnbound == api.Filters.ItemUnbound end
 
@@ -764,10 +766,16 @@ local WeakKeys = { __mode = "k" }
 -- The results for the filter (with those extra filters), by group. 'raw': the way up is the 'sourceParent' the group
 -- has itself (rawget), instead of any it is given (GetRecursiveFilterRequirement goes up that way)
 local function GetChainCache(filter, extraFilters, raw)
-	local byFilter = ChainCache[filter]
+	-- (what passes inside of an unbound Item does not have to pass outside of it: not the same results)
+	local byUnbound = ChainCache[SettingsFilterItemUnbound]
+	if not byUnbound then
+		byUnbound = {}
+		ChainCache[SettingsFilterItemUnbound] = byUnbound
+	end
+	local byFilter = byUnbound[filter]
 	if not byFilter then
 		byFilter = {}
-		ChainCache[filter] = byFilter
+		byUnbound[filter] = byFilter
 	end
 	local key = extraFilters or NoExtraFilters
 	local byExtra = byFilter[key]

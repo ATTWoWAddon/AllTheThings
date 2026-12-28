@@ -190,15 +190,23 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				timeline = { REMOVED_4_0_3 },
 				maps = { SCHOLOMANCE, STRATHOLME },
 				cost = {
-					{ "i", 12731, 1 },	-- Pristine Hide of the Beast
-					{ "i", 12735, 10 },	-- Frayed Abomination Stitching
-					{ "i", 12360, 5 },	-- Arcanite Bar
-					{ "i", 12753, 5 },	-- Skin of Shadow
 					{ "g", 500000 },	-- 50 Gold
 				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Pristine Hide of the Beast
+						cost = {{ "i", 12731, 1 }},	-- Pristine Hide of the Beast
+					}),
+					objective(2, {	-- 0/10 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 10 }},	-- 10x Frayed Abomination Stitching
+					}),
+					objective(3, {	-- 0/5 Arcanite Bar
+						cost = {{ "i", 12360, 5 }},	-- 5x Arcanite Bar
+					}),
+					objective(4, {	-- 0/5 Skin of Shadow
+						cost = {{ "i", 12753, 5 }},	-- 5x Skin of Shadow
+					}),
 					i(12757),	-- Breastplate of Bloodthirst
 				},
 			}),
@@ -208,14 +216,20 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				coord = { 39.4, 66.7, WESTERN_PLAGUELANDS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { STRATHOLME, EASTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 12871, 1 },	-- Chromatic Carapace
-					{ "i", 12607, 10 },	-- Brilliant Chromatic Scale
-					{ "i", 12735, 10 },	-- Frayed Abomination Stitching
-					{ "i", 12938, 10 },	-- Blood of Heroes
-				},
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Chromatic Carapace
+						cost = {{ "i", 12871, 1 }},	-- Chromatic Carapace
+					}),
+					objective(2, {	-- 0/10 Brilliant Chromatic Scale
+						cost = {{ "i", 12607, 10 }},	-- 10x Brilliant Chromatic Scale
+					}),
+					objective(3, {	-- 0/10 Blood of Heroes
+						cost = {{ "i", 12938, 10 }},	-- 10x Blood of Heroes
+					}),
+					objective(4, {	-- 0/10 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 10 }},	-- 10x Frayed Abomination Stitching
+					}),
 					i(12895),	-- Breastplate of the Chromatic Flight
 				},
 			}),
@@ -226,15 +240,23 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				timeline = { REMOVED_4_0_3 },
 				maps = { STRATHOLME },
 				cost = {
-					{ "i", 12731, 1 },	-- Pristine Hide of the Beast
-					{ "i", 12735, 5 },	-- Frayed Abomination Stitching
-					{ "i", 12363, 8 },	-- Arcanite Crystal
-					{ "i", 12734, 5 },	-- Enchanted Scarlet Thread
 					{ "g", 500000 },	-- 50 Gold
 				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Pristine Hide of the Beast
+						cost = {{ "i", 12731, 1 }},	-- Pristine Hide of the Beast
+					}),
+					objective(2, {	-- 0/5 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 5 }},	-- 5x Frayed Abomination Stitching
+					}),
+					objective(3, {	-- 0/8 Arcane Crystal
+						cost = {{ "i", 12363, 8 }},	-- 8x Arcanite Crystal
+					}),
+					objective(4, {	-- 0/5 Enchanted Scarlet Thread
+						cost = {{ "i", 12734, 5 }},	-- 5x Enchanted Scarlet Thread
+					}),
 					i(12752),	-- Cap of the Scarlet Savant
 				},
 			}),
@@ -284,7 +306,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					}),
 					o(175382, {	-- Doomrigger's Coffer
 						-- #if BEFORE 4.0.3
-						description = "Can be found in a coffer in the Whelp Room behind a fallen column to the left of the ramp leading to the next room.\nNOTE: Most groups skip this room, so ask your group to clear to the column.",
+						description = [[~L.DOOMRIGGERS_COFFER_DESCRIPTION]],
 						-- #endif
 						groups = {
 							i(12352),	-- Doomrigger's Clasp
@@ -317,10 +339,8 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 						providers = {
 							{ "i",  12241 },	-- Collected Dragon Egg
 							{ "o", 175124 },	-- Rookery Egg
-						},
-						cost = {
-							{ "i", 12144, 1 },	-- Eggscilloscope
-							{ "i", 12287, 1 },	-- Collectronic Module
+							{ "i", 12144 },	-- Eggscilloscope
+							{ "i", 12287 },	-- Collectronic Module
 						},
 					}),
 				},
@@ -394,12 +414,6 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				qg = 10637,	-- Malyfous Darkhammer <The Thorium Brotherhood>
 				coord = { 61.0, 38.8, WINTERSPRING },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 12812, 1 },	-- Unfired Plate Gauntlets
-					{ "i", 12655, 6 },	-- Enchanted Thorium Bar
-					{ "i", 7078, 2 },	-- Essence of Fire
-					{ "i", 7910, 4 },	-- Star Ruby
-				},
 				requireSkill =
 					-- #if AFTER TBC
 					BLACKSMITHING,
@@ -408,6 +422,18 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					-- #endif
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/1 Unfired Plate Gauntlets
+						cost = {{ "i", 12812, 1 }},	-- Unfired Plate Gauntlets
+					}),
+					objective(2, {	-- 0/6 Enchanted Thorium Bar
+						cost = {{ "i", 12655, 6 }},	-- 6x Enchanted Thorium Bar
+					}),
+					objective(3, {	-- 0/2 Essence of Fire
+						cost = {{ "i", 7078, 2 }},	-- 2x Essence of Fire
+					}),
+					objective(4, {	-- 0/4 Star Ruby
+						cost = {{ "i", 7910, 4 }},	-- 4x Star Ruby
+					}),
 					i(12699),	-- Plans: Fiery Plate Gauntlets (RECIPE!)
 					i(12631),	-- Fiery Plate Gauntlets
 				},
@@ -436,7 +462,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				lvl = lvlsquish(57, 57, 20),
 			}),
 			q(5089, {	-- General Drakkisath's Command
-				provider = { "i", 12780 },	-- General Drakkisath's Command
+				qs = 12780,	-- General Drakkisath's Command (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 55,
@@ -500,9 +526,11 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Caged Worg Pup
-						provider = { "i", 12263 },	-- Caged Worg Pup
+						providers = {
+							{ "i", 12263 },	-- Caged Worg Pup
+							{ "i", 12262 },	-- Empty Worg Pup Cage
+						},
 						description = "Can be pulled outside of the room without engaging the boss.",
-						cost = { { "i", 12262, 1 } },	-- Empty Worg Pup Cage
 						cr = 10221,	-- Bloodaxe Worg Pup
 					}),
 					i(12264),	-- Worg Pup (PET!)
@@ -515,15 +543,23 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				timeline = { REMOVED_4_0_3 },
 				maps = { SCHOLOMANCE, STRATHOLME },
 				cost = {
-					{ "i", 12731, 1 },	-- Pristine Hide of the Beast
-					{ "i", 12735, 5 },	-- Frayed Abomination Stitching
-					{ "i", 12360, 5 },	-- Arcanite Bar
-					{ "i", 12736, 5 },	-- Frostwhisper's Embalming Fluid
 					{ "g", 500000 },	-- 50 Gold
 				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Pristine Hide of the Beast
+						cost = {{ "i", 12731, 1 }},	-- Pristine Hide of the Beast
+					}),
+					objective(2, {	-- 0/5 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 5 }},	-- 5x Frayed Abomination Stitching
+					}),
+					objective(3, {	-- 0/5 Arcanite Bar
+						cost = {{ "i", 12360, 5 }},	-- 5x Arcanite Bar
+					}),
+					objective(4, {	-- 0/5 Frostwhisper's Embalming Fluid
+						cost = {{ "i", 12736, 5 }},	-- 5x Frostwhisper's Embalming Fluid
+					}),
 					i(12756),	-- Leggings of Arcana
 				},
 			}),
@@ -533,14 +569,20 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				coord = { 39.4, 66.7, WESTERN_PLAGUELANDS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { SCHOLOMANCE, STRATHOLME, EASTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 12871, 1 },	-- Chromatic Carapace
-					{ "i", 12607, 10 },	-- Brilliant Chromatic Scale
-					{ "i", 12938, 10 },	-- Blood of Heroes
-					{ "i", 12753, 5 },	-- Skin of Shadow
-				},
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Chromatic Carapace
+						cost = {{ "i", 12871, 1 }},	-- Chromatic Carapace
+					}),
+					objective(2, {	-- 0/10 Brilliant Chromatic Scale
+						cost = {{ "i", 12607, 10 }},	-- 10x Brilliant Chromatic Scale
+					}),
+					objective(3, {	-- 0/10 Blood of Heroes
+						cost = {{ "i", 12938, 10 }},	-- 10x Blood of Heroes
+					}),
+					objective(4, {	-- 0/5 Skin of Shadow
+						cost = {{ "i", 12753, 5 }},	-- 5x Skin of Shadow
+					}),
 					i(12903),	-- Legguards of the Chromatic Defier
 					i(12945),	-- Legplates of the Chromatic Defier
 				},
@@ -623,6 +665,11 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				groups = {
 					objective(1, {	-- 0/20 Black Dragonspawn Eye
 						provider = { "i", 16786 },	-- Black Dragonspawn Eye
+						crs = {
+							9568,	-- Overlord Wyrmthalak
+							12739,	-- Onyxia's Elite Guard
+							49405,	-- Blackwing Descent Transform
+						},
 					}),
 				},
 			}),
@@ -665,13 +712,21 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				-- #endif
 				qg = 10299,	-- Scarshield Infiltrator <Scarshield Legion>
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 12336, 1 },	-- Gemstone of Spirestone
-					{ "i", 12335, 1 },	-- Gemstone of Smolderthorn
-					{ "i", 12337, 1 },	-- Gemstone of Bloodaxe
-					{ "i", 12219, 1 },	-- Unadorned Seal of Ascension
-				},
 				lvl = 57,
+				groups = {
+					objective(1, {	-- 0/1 Gemstone of Spirestone
+						cost = {{ "i", 12336, 1 }},	-- Gemstone of Spirestone
+					}),
+					objective(2, {	-- 0/1 Gemstone of Smolderthorn
+						cost = {{ "i", 12335, 1 }},	-- Gemstone of Smolderthorn
+					}),
+					objective(3, {	-- 0/1 Gemstone of Bloodaxe
+						cost = {{ "i", 12337, 1 }},	-- Gemstone of Bloodaxe
+					}),
+					objective(4, {	-- 0/1 Unadorned Seal of Ascension
+						cost = {{ "i", 12219, 1 }},	-- Unadorned Seal of Ascension
+					}),
+				},
 			}),
 			q(4743, {	-- Seal of Ascension (2/2)
 				-- #if BEFORE 4.0.3
@@ -684,10 +739,10 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				lvl = 57,
 				groups = {
 					objective(1, {	-- 0/1 Forged Seal of Ascension
-						provider = { "i", 12324 },	-- Forged Seal of Ascension
-						cost = {
-							{ "i", 12323, 1 },	-- Unforged Seal of Ascension
-							{ "i", 12300, 1 },	-- Orb of Draconic Energy
+						providers = {
+							{ "i", 12324 },	-- Forged Seal of Ascension
+							{ "i", 12323 },	-- Unforged Seal of Ascension
+							{ "i", 12300 },	-- Orb of Draconic Energy
 						},
 						cr = 10321,	-- Emberstrife
 					}),
@@ -701,7 +756,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					}),
 					i(12344, {	-- Seal of Ascension
 						-- #if BEFORE 3.0.8
-						description = "This item must be in your bags to open the door to UBRS.",
+						description = [[~L.SEAL_OF_ASCENSION_DESCRIPTION]],
 						-- #endif
 					}),
 				},
@@ -755,12 +810,17 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Soul Stained Pike
-						provider = { "i", 12847 },	-- Soul Stained Pike
-						cost = { { "i", 12848, 1 } },	-- Blood Stained Pike
+						providers = {
+							{ "i", 12847 },	-- Soul Stained Pike
+							{ "i", 12848 },	-- Blood Stained Pike
+						},
 						cr = 10899,	-- Goraluk Anvilcrack
 					}),
 					objective(2, {	-- 0/1 Unforged Rune Covered Breastplate
-						provider = { "i", 12806 },	-- Unforged Rune Covered Breastplate
+						providers = {
+							{ "i", 12806 },	-- Unforged Rune Covered Breastplate
+							{ "o", 175970 },	-- Unforged Runic Breastplate
+						},
 					}),
 					i(12696),	-- Plans: Demon Forged Breastplate (RECIPE!)
 					i(9224),	-- Elixir of Demonslaying
@@ -905,7 +965,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					objective(1, {	-- 0/1 The Skull of Chronalis
 						provider = { "i", 16871 },	-- The Skull of Chronalis
 						coord = { 64.4, 50.6, TANARIS },
-						qg = 8197,	-- Chronalis
+						cr = 8197,	-- Chronalis
 					}),
 				},
 			}),
@@ -921,7 +981,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					objective(1, {	-- 0/1 The Skull of Scryer
 						provider = { "i", 16869 },	-- The Skull of Scryer
 						coord = { 53.6, 55.8, WINTERSPRING },
-						qg = 10664,	-- Scryer
+						cr = 10664,	-- Scryer
 					}),
 				},
 			}),
@@ -937,7 +997,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					objective(1, {	-- 0/1 The Skull of Somnus
 						provider = { "i", 16870 },	-- The Skull of Somnus
 						coord = { 80.2, 57.2, SWAMP_OF_SORROWS },
-						qg = 12900,	-- Somnus
+						cr = 12900,	-- Somnus
 					}),
 				},
 			}),
@@ -1392,10 +1452,20 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					objective(2, {	-- 0/1 Left Piece of Lord Valthalak's Amulet
 						questID = 8966,	-- The Left Piece of Lord Valthalak's Amulet [WARRIOR, MAGE]
 						provider = { "i", 21984 },	-- Left Piece of Lord Valthalak's Amulet
+						crs = {
+							16080,	-- Mor Grayhoof
+							16118,	-- Kormok
+						},
 					}),
 					objective(2, {	-- 0/1 Right Piece of Lord Valthalak's Amulet
 						questID = 8989,	-- The Right Piece of Lord Valthalak's Amulet [DRUID, PALADIN, SHAMAN]
 						provider = { "i", 22046 },	-- Right Piece of Lord Valthalak's Amulet
+						crs = {
+							16080,	-- Mor Grayhoof
+							16097,	-- Isalien
+							16101,	-- Jarien
+							16118,	-- Kormok
+						},
 					}),
 					i(22322),	-- The Jaw Breaker
 					i(22319),	-- Tome of Divine Right

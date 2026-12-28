@@ -86,7 +86,9 @@ maproot(DRAGON_ISLES, AMIRDRASSIL, {
 				coord = { 33.6, 18.8, AMIRDRASSIL },
 				timeline = { ADDED_10_2_7 },
 				groups = {
-					i(217003),	-- Koroleth's Necklace (QI!)
+					objective(3, {	-- 0/1 Koroleth's Necklace
+						provider = { "i", 217003 },	-- Koroleth's Necklace
+					}),
 				},
 			}),
 			q(80075, {	-- A Barrow Den Burial

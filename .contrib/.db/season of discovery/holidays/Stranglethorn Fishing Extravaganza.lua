@@ -43,9 +43,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(STR
 				coords = {
 					{ 27.4, 76.9, STRANGLETHORN_VALE },
 				},
-				cost = { { "i", 19807, 5 } },	-- Speckled Tastyfish
 				requireSkill = FISHING,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/5 Speckled Tastyfish
+						cost = {{ "i", 19807, 5 }},	-- 5x Speckled Tastyfish
+					}),
+				},
 			}),
 			q(8229, {	-- Could I get a Fishing Flier?
 				qg = 15119,	-- Barrus <Fishing Promoter>
@@ -74,11 +78,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(STR
 				coords = {
 					{ 27.4, 76.9, STRANGLETHORN_VALE },
 				},
-				cost = { { "i", 19807, 40 } },	-- Speckled Tastyfish
 				_drop = { "g" },	-- API lists all quest rewards despite not being available in classic
 				requireSkill = FISHING,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/40 Speckled Tastyfish
+						cost = {{ "i", 19807, 40 }},	-- 40x Speckled Tastyfish
+					}),
 					i(19970),	-- Arcanite Fishing Pole
 					i(19979),	-- Hook of the Master Angler
 				},
@@ -88,10 +94,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(STR
 				coords = {
 					{ 27.4, 76.9, STRANGLETHORN_VALE },
 				},
-				cost = { { "i", 19803, 1 } },	-- Brownell's Blue Striped Racer
 				requireSkill = FISHING,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Brownell's Blue Striped Racer
+						cost = {{ "i", 19803, 1 }},	-- Brownell's Blue Striped Racer
+					}),
 					i(19969),	-- Nat Pagle's Extreme Anglin' Boots
 				},
 			}),
@@ -100,10 +108,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(STR
 				coords = {
 					{ 27.4, 76.9, STRANGLETHORN_VALE },
 				},
-				cost = { { "i", 19806, 1 } },	-- Dezian Angelfish
 				requireSkill = FISHING,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dezian Angelfish
+						cost = {{ "i", 19806, 1 }},	-- Dezian Angelfish
+					}),
 					i(19971),	-- High Test Eternium Fishing Line
 				},
 			}),
@@ -112,10 +122,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(STR
 				coords = {
 					{ 27.4, 76.9, STRANGLETHORN_VALE },
 				},
-				cost = { { "i", 19805, 1 } },	-- Keefer's Angelfish
 				requireSkill = FISHING,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Keefer's Angelfish
+						cost = {{ "i", 19805, 1 }},	-- Keefer's Angelfish
+					}),
 					i(19972),	-- Lucky Fishing Hat
 				},
 			}),

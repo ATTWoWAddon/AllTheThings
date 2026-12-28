@@ -47,7 +47,9 @@ local settingsSource = read("src/Settings/Settings.lua")
 local defaultsSource = assert(settingsSource:match("local TooltipSettingsBase = (%b{})"))
 local getterSource = assert(settingsSource:match("(settings%.GetTooltipSetting = function%(self, setting%).-\nend)"))
 local setterSource = assert(settingsSource:match("(settings%.SetTooltipSetting = function%(self, setting, value%).-\nend)"))
-local unitConsumerSource = assert(read("src/Modules/Tooltip.lua"):match("(local function TryShowUnitTooltipInfo.-)\n\n%-%- Tooltip API Differences"))
+local tooltipSource = read("src/Modules/Tooltip.lua")
+local serverSource = assert(tooltipSource:match("(local ServerUID = [^\n]+)"))
+local unitConsumerSource = assert(tooltipSource:match("(local function TryShowUnitTooltipInfo.-)\n\n%-%- Tooltip API Differences"))
 
 local Frame = {}
 Frame.__index = Frame
@@ -431,26 +433,46 @@ local function verifyModifiers(fixture)
 		GetPlayerInfoByGUID=function() end,
 	}, {__index=fixture.env})
 	fixture.app.PlayerProgressCacheByGUID = {["Player-fixture"]={3,10,"Fixture Player"}}
-	local preamble = [[local app = ...; local L = app.L; local PLAYER_TOOLTIPS = {}; local ServerUID = "different";
+	-- (the keybinding for quest items has its own test: quest-items.lua)
+	fixture.app.AddTargetQuestItemToTooltip = function() end
+	local preamble = [[local app = ...; local L = app.L; local PLAYER_TOOLTIPS = {};
 local timeFormatter = {Format=function() return "Fixture age" end};
 local AttachTypicalSearchResults = function() end;
 ]]
-	local process = compile(preamble .. unitConsumerSource .. "\nreturn TryShowUnitTooltipInfo", "actual-unit-tooltip-modifier-consumer", env)(fixture.app)
+	-- An opaque Forever GUID has no server component available for comparison.
+	fixture.app.GUID = fixture.app.IsForever and "Opaque" or "Player-123-ABC"
+	local process = compile(preamble .. serverSource .. "\n" .. unitConsumerSource .. "\nreturn TryShowUnitTooltipInfo", "actual-unit-tooltip-modifier-consumer", env)(fixture.app)
 	local tooltip = {AddDoubleLine=function(_,left,right) captured[left]=right end}
 	local npcGUID = "Creature-0-123-4-55-66-000001"
 	local npcModifiers = {"Alive","Spawned","Layer"}
 	local modifiers = {"SocialProgress"}
 	if fixture.app.SpawnGUIDsObfuscated then
-		-- Older profiles can retain overrides for the NPC settings hidden on Forever and retail 12.1.7+.
+		-- Forever and retail 12.1.7+ keep the NPC spawn settings as Debug-only types (to check in game whether
+		-- Blizzard reverts the obfuscation). They use their own "Debug" setting keys, so a toggle saved under the
+		-- old keys can't turn them back on while their checkbox is hidden.
 		local types = fixture:Types()
 		for _,key in ipairs(npcModifiers) do
-			equal(types[key], nil, "Obfuscated GUIDs omit the " .. key .. " information type")
-			equal(controls[key], nil, "Obfuscated GUIDs hide the " .. key .. " checkbox")
+			check(types["Debug" .. key] ~= nil, "Obfuscated GUIDs keep the " .. key .. " information type")
+			check(types[key] == nil, "Obfuscated GUIDs move " .. key .. " to its Debug key")
+			equal(types["Debug" .. key].text, "DEBUG: " .. fixture.app.L[key:upper()], "Obfuscated GUIDs label " .. key .. " as debug")
 			settings:SetTooltipSetting(key, true)
 		end
+		wipe(captured)
 		process(tooltip, npcGUID)
 		for _,key in ipairs(npcModifiers) do
-			equal(captured[fixture.app.L[key:upper()]], nil, "Obfuscated GUIDs suppress the " .. key .. " row")
+			equal(captured[fixture.app.L[key:upper()]], nil, "A saved " .. key .. " toggle doesn't enable the Debug type")
+		end
+		if fixture.debug then
+			for _,key in ipairs(npcModifiers) do modifiers[#modifiers + 1] = "Debug" .. key end
+		else
+			for _,key in ipairs(npcModifiers) do
+				equal(controls["Debug" .. key], nil, "Obfuscated GUIDs hide the " .. key .. " checkbox")
+				settings:SetTooltipSetting("Debug" .. key, true)
+			end
+			process(tooltip, npcGUID)
+			for _,key in ipairs(npcModifiers) do
+				equal(captured[fixture.app.L[key:upper()]], nil, "Obfuscated GUIDs suppress the " .. key .. " row")
+			end
 		end
 	else
 		for _,key in ipairs(npcModifiers) do modifiers[#modifiers + 1] = key end
@@ -461,9 +483,15 @@ local AttachTypicalSearchResults = function() end;
 			controls[key]:Click(value)
 			wipe(captured)
 			process(tooltip, key == "SocialProgress" and "Player-fixture" or npcGUID)
-			local label = key == "SocialProgress" and "Fixture Player" or fixture.app.L[key:upper()]
+			local baseKey = key:gsub("^Debug", "")
+			local label = key == "SocialProgress" and "Fixture Player" or fixture.app.L[baseKey:upper()]
 			equal(captured[label] ~= nil, value, "Actual unit-tooltip consumer: " .. key
 				.. " (build " .. fixture.app.GameBuildVersion .. ")")
+			if baseKey == "Layer" and value then
+				equal(captured[label], "55", "A local or unknown player server adds no layer prefix")
+				process(tooltip, "Creature-0-999-4-55-66-000001")
+				equal(captured[label], fixture.app.IsForever and "55" or "999-55", "Only comparable servers identify a remote layer")
+			end
 		end
 		controls[key]:Click(false)
 	end
@@ -488,6 +516,13 @@ for _,profile in ipairs(profiles) do
 	for _,debugging in ipairs({false,true}) do
 		local fixture = makeFixture(profile[2], debugging)
 		fixture:Initialize()
+		local regionKey = "Show:CharacterRegion"
+		local showRegionByDefault = profile[1] == "Forever"
+		equal(fixture.settings:GetTooltipSetting(regionKey), showRegionByDefault, "Character region default for " .. profile[1])
+		fixture.settings:SetTooltipSetting(regionKey, not showRegionByDefault)
+		equal(fixture.settings:GetTooltipSetting(regionKey), not showRegionByDefault, "Character region profile override")
+		fixture.settings:SetTooltipSetting(regionKey, nil)
+		equal(fixture.settings:GetTooltipSetting(regionKey), showRegionByDefault, "Reset restores character region default")
 		local initialCreated = #fixture:Checkboxes()
 		fixture:Flush()
 		equal(#fixture:Checkboxes(), initialCreated, "Repeated startup callbacks must reuse controls")

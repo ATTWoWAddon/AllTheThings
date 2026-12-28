@@ -116,6 +116,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				sourceQuest = 91497,	-- Seals of the Sin'dorei
 				qg = 247449,	-- Sin'dorei Tome of Summoning
 				qi = 249390,	-- Seals of the Sin'dorei (PQI!)
+				coord = { 59.5, 31.4, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 44,
@@ -178,10 +179,10 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				races = HORDE_ONLY,
 				lvl = 44,
 				groups = {
-					objective(1, {	-- 0/10 Blood Elf Reclaimer slain
+					objective(1, {	-- 0/6 Blood Elf Reclaimer slain
 						provider = { "n", 6199 },	-- Blood Elf Reclaimer
 					}),
-					objective(2, {	-- 0/10 Blood Elf Surveyor slain
+					objective(2, {	-- 0/6 Blood Elf Surveyor slain
 						provider = { "n", 6198 },	-- Blood Elf Surveyor
 					}),
 				},
@@ -263,6 +264,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			q(89015, {	-- Deadliest Catch [A]
+				sourceQuest = 89228,	-- Winter Frontier Fishery [A]
 				qg = 240482,	-- Berdun Cliffbrew
 				coord = { 12.6, 77.2, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -287,6 +289,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			q(91611, {	-- Deadliest Catch [H]
+				sourceQuest = 91610,	-- Winter Frontier Fishery [H]
 				qg = 3621,	-- Kurll
 				coord = { 21.8, 52.0, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -404,8 +407,8 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			q(89013, {	-- Gettin' Buzzed [A]
+				sourceQuest = 89001,	-- Home on the Range [A]
 				qg = 240482,	-- Berdun Cliffbrew <Innkeeper>
-				qi = 238501,	-- Pellet Gun (PQI!)
 				coord = { 12.4, 77.2, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
@@ -413,7 +416,15 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				sym = {{ "select", "itemID", 250955 }},	-- Potion of Beast Slaying
 				groups = {
 					objective(1, {	-- 0/5 Wild Honey
-						provider = { "i", 238503 },	-- Wild Honey
+						providers = {
+							{ "i", 238503 },	-- Wild Honey
+							{ "o", 525441 },	-- Wasp Nest
+							{ "i", 238501 },	-- Pellet Gun
+						},
+						coords = {
+							{ 17.6, 51.5, MAP.AZSHARA },
+							{ 19.4, 53.7, MAP.AZSHARA },
+						},
 						cr = 236028,	-- Honey Wasp
 					}),
 					i(290333),	-- Berdun's Trusty Rifle
@@ -421,16 +432,24 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			q(91608, {	-- Gettin' Buzzed [H]
+				sourceQuest = 91488,	-- Home on the Range [H]
 				qg = 3621,	-- Kurll
 				coord = { 21.8, 52.0, MAP.AZSHARA },
-				qi = 238501,	-- Pellet Gun (PQI!)
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 45,
 				sym = {{ "select", "itemID", 250955 }},	-- Potion of Beast Slaying
 				groups = {
 					objective(1, {	-- 0/5 Wild Honey
-						provider = { "i", 238503 },	-- Wild Honey
+						providers = {
+							{ "i", 238503 },	-- Wild Honey
+							{ "o", 525441 },	-- Wasp Nest
+							{ "i", 238501 },	-- Pellet Gun
+						},
+						coords = {
+							{ 17.6, 51.5, MAP.AZSHARA },
+							{ 19.4, 53.7, MAP.AZSHARA },
+						},
 						cr = 236028,	-- Honey Wasp
 					}),
 					i(290333),	-- Berdun's Trusty Rifle
@@ -578,7 +597,8 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			}),
 			q(86747, {	-- Legashi Horns
 				sourceQuest = 86746,	-- The Legashi Threat
-				-- TODO: Giver unknown. Wowhead lists only the turn-in, Ekkal (235903) at 42.0, 38.8; a Contributor Report completed it there right after The Legashi Threat.
+				qg = 235903,	-- Ekkal
+				coord = { 42.0, 38.8, MAP.AZSHARA },
 				maxReputation = { FACTION_TIMBERMAW_HOLD, EXALTED },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 47,
@@ -905,6 +925,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			q(91497, {	-- Seals of the Sin'dorei
 				sourceQuest = 3505,	-- Betrayed
 				qg = 247449,	-- Sin'dorei Tome of Summoning
+				coord = { 59.5, 31.4, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 44,
@@ -929,6 +950,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			q(91538, {	-- Sin'dorei Tome of Summoning
 				qg = 247449,	-- Sin'dorei Tome of Summoning
 				qi = 246770,	-- Sin'dorei Tome of Summoning (PQI!)
+				coord = { 59.5, 31.4, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 44,
@@ -1088,15 +1110,11 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				sourceQuest = 8255,	-- Of Coursers We Know
 				qg = 8405,	-- Ogtinc
 				coord = { 42.2, 42.6, MAP.AZSHARA },
-				cost = { { "i", 7972, 1 } },	-- Ichor of Undeath
 				classes = { PRIEST },
 				lvl = 50,
 				groups = {
-					objective(1, {	-- 0/1 Keystone Shard
-						providers = {
-							{ "i", 49094 },	-- Keystone Shard
-							{ "o", 201579 },	-- Keystone Shard
-						},
+					objective(1, {	-- 0/1 Ichor of Undeath
+						cost = {{ "i", 7972, 1 }},	-- Ichor of Undeath
 					}),
 				},
 			}),
@@ -1104,7 +1122,6 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				qg = 235903,	-- Ekkal
 				coord = { 42.0, 38.8, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = ALLIANCE_ONLY,
 				lvl = 47,
 				groups = {
 					objective(1, {	-- 0/5 Legashi Satyr slain
@@ -1215,12 +1232,13 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			q(86812, {	-- Transmuted Tincture
 				sourceQuest = 86927,	-- Running Firewater
 				qg = 235906,	-- Elder Bramblesnap
-				qi = 235509,	-- Satyrweed Tincture (PQI!)
 				coord = { 41.6, 19.6, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 47,
 				groups = {
-					objective(1),	-- 0/3 Satyrweed Tincture tested
+					objective(1, {	-- 0/3 Satyrweed Tincture tested
+						provider = { "i", 235509 },	-- Satyrweed Tincture
+					}),
 					i(255731),	-- Manual: Powerful Poultice
 				},
 			}),
@@ -1255,6 +1273,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			q(89228, {	-- Winter Frontier Fishery [A]
+				sourceQuest = 89001,	-- Home on the Range [A]
 				qg = 240482,	-- Berdun Cliffbrew
 				coord = { 12.6, 77.2, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1267,6 +1286,7 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			q(91610, {	-- Winter Frontier Fishery [H]
+				sourceQuest = 91488,	-- Home on the Range [H]
 				qg = 3621,	-- Kurll
 				coord = { 21.8, 52.0, MAP.AZSHARA },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1448,6 +1468,10 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			n(14301, {	-- Brinna Valanaar <Bowyer>
 				coord = { 12.0, 78.4, MAP.AZSHARA },
 				races = ALLIANCE_ONLY,
+				sym = {{"select","itemID",
+					3027,	-- Heavy Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11305),	-- Dense Shortbow
 				},

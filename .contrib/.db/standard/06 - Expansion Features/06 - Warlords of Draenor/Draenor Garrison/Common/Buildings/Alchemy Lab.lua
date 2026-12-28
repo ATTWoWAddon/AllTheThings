@@ -16,12 +16,12 @@ root(ROOTS.ExpansionFeatures,
 							isDaily = true,
 						}),
 						q(35342, {	-- The Mysterious Flask
-							provider = { "i", 113103 },	-- Mysterious Flask
+							qs = 113103,	-- Mysterious Flask (QS!)
 							requireSkill = ALCHEMY,
 							races = ALLIANCE_ONLY,
 						}),
 						q(35058, {	-- The Mysterious Flask
-							provider = { "i", 112566 },	-- Mysterious Flask
+							qs = 112566,	-- Mysterious Flask (QS!)
 							requireSkill = ALCHEMY,
 							races = HORDE_ONLY,
 						}),
@@ -42,10 +42,26 @@ root(ROOTS.ExpansionFeatures,
 						q(36641, {	-- Your First Alchemy Work Order
 							qg = 77363,	-- Mary Kearie
 							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Alchemy Work Order Started
+									provider = { "n", 86114 },	-- Alchemy Work Order
+								}),
+								objective(2, {	-- 0/1 Alchemy Work Order
+									provider = { "i", 116842 },	-- Alchemy Work Order
+								}),
+							},
 						}),
 						q(37568, {	-- Your First Alchemy Work Order
 							qg = 79813,	-- Albert de Hyde
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Alchemy Work Order Started
+									provider = { "n", 86114 },	-- Alchemy Work Order
+								}),
+								objective(2, {	-- 0/1 Alchemy Work Order
+									provider = { "i", 116842 },	-- Alchemy Work Order
+								}),
+							},
 						}),
 					}),
 					n(VENDORS, {

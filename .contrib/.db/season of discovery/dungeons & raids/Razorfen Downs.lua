@@ -30,9 +30,7 @@ instanceroot(233, {	-- Razorfen Downs
 			}),
 			q(6521, {	-- An Unholy Alliance (2/2) (Before Wrathgate)
 				sourceQuest = 6522,	-- An Unholy Alliance (1/2) (Before Wrathgate)
-				providers = {
-					{ "n", 2425 },	-- Varimathras
-				},
+				qg = 2425,	-- Varimathras
 				coord = { 56.3, 92.2, UNDERCITY },
 				maps = { THE_BARRENS },
 				races = HORDE_ONLY,
@@ -76,10 +74,8 @@ instanceroot(233, {	-- Razorfen Downs
 			}),
 			q(3525, {	-- Extinguishing the Idol
 				sourceQuest = 3523,	-- Scourge of the Downs (Before Cataclysm)
-				providers = {
-					{ "n",   8516 },	-- Belnistrasz
-					{ "o", 152097 },	-- Belnistrasz's Brazier
-				},
+				qg = 8516,	-- Belnistrasz
+				provider = { "o", 152097 },	-- Belnistrasz's Brazier
 				lvl = 32,
 				groups = {
 					i(10710),	-- Dragonclaw Ring

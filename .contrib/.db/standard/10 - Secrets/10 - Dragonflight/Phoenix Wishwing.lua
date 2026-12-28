@@ -38,12 +38,18 @@ root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 				sourceQuests = { 70779 },	-- Tarjin's Tales [Guessed, will see if error reports]
 				provider = { "n", 196214 },	-- Tarjin the Blind
 				coord = { 16.1, 62.6, THE_WAKING_SHORES },
-				cost = {
-					{ "i", 202062, 20 },	-- 20x Ash Feather
-					{ "i", 199080, 15 },	-- 15x Smoldering Phoenix Ash
-					{ "i", 199203,  1 },	-- Phoenix Ash Talisman
+				groups = {
+					objective(1, {	-- 0/20 Ash Feather
+						cost = {{ "i", 202062, 20 }},	-- 20x Ash Feather
+					}),
+					objective(2, {	-- 0/15 Smoldering Phoenix Ash
+						cost = {{ "i", 199080, 15 }},	-- 15x Smoldering Phoenix Ash
+					}),
+					objective(3, {	-- 0/1 Phoenix Ash Talisman
+						cost = {{ "i", 199203, 1 }},	-- Phoenix Ash Talisman
+					}),
+					i(193373),	-- Phoenix Wishwing
 				},
-				groups = { i(193373) },	-- Phoenix Wishwing
 			}),
 		},
 	}),

@@ -163,16 +163,7 @@ APPRENTICE_JOURNEYMAN_EXPERT_TAILORING = {
 	}),
 	-- #if AFTER BFA
 	filter(MISC, {
-		r(3276),	-- Heavy Linen Bandage
-		r(10841),	-- Heavy Mageweave Bandage
-		r(18630),	-- Heavy Runecloth Bandage
-		r(7929),	-- Heavy Silk Bandage
-		r(3278),	-- Heavy Wool Bandage
 		r(3275),	-- Linen Bandage
-		r(10840),	-- Mageweave Bandage
-		r(18629),	-- Runecloth Bandage
-		r(7928),	-- Silk Bandage
-		r(3277),	-- Wool Bandage
 	}),
 	-- #endif
 	filter(REAGENTS, {
@@ -264,10 +255,6 @@ TBC_TAILORING = applyclassicphase(TBC_PHASE_ONE, bubbleDownFiltered({ timeline =
 		r(1263669),	-- Grand Drape of the Exiles
 	})),
 	filter(MISC, {
-		-- #if AFTER BFA
-		r(27033),	-- Heavy Netherweave Bandage
-		r(27032),	-- Netherweave Bandage
-		-- #endif
 		r(31460),	-- Netherweave Net
 	}),
 	filter(REAGENTS, {
@@ -385,13 +372,7 @@ WRATH_TAILORING = applyclassicphase(WRATH_PHASE_ONE, bubbleDownFiltered({ timeli
 		r(1263627),	-- Kirin Tor Skyline Banner
 	})),
 	filter(MISC, {
-		-- #if AFTER BFA
-		r(45545),	-- Frostweave Bandage
-		-- #endif
 		r(55898),	-- Frostweave Net
-		-- #if AFTER BFA
-		r(45546),	-- Heavy Frostweave Bandage
-		-- #endif
 	}),
 	filter(MOUNTS, {
 		r(60969),	-- Flying Carpet
@@ -522,15 +503,7 @@ CATA_TAILORING = applyclassicphase(CATA_PHASE_ONE, bubbleDownFiltered({ timeline
 		r(1261317),	-- Surwich Expedition Tent
 	})),
 	filter(MISC, {
-		-- #if AFTER BFA
-		r(88893),	-- Dense Embersilk Bandage
-		r(74556),	-- Embersilk Bandage
-		-- #endif
 		r(75247),	-- Embersilk Net
-		-- #if AFTER BFA
-		r(74558),	-- Field Bandage: Dense Embersilk
-		r(74557),	-- Heavy Embersilk Bandage
-		-- #endif
 	}),
 	filter(REAGENTS, {
 		r(74964),	-- Bolt of Embersilk Cloth

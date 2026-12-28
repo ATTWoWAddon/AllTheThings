@@ -21,10 +21,12 @@ instanceroot(760, {	-- Onyxia's Lair
 				--sourceQuest = 7633,	-- An Introduction (requires Molten Core)
 				qg = 14525,	-- Stoma the Ancient
 				coord = { 47.0, 24.48, MAP.FELWOOD },
-				cost = {{ "i", 18705, 1 }},	-- Mature Black Dragon Sinew
 				classes = { HUNTER },
 				lvl = 60,
 				groups = {
+					objective(1, {	-- 0/1 Mature Black Dragon Sinew
+						cost = {{ "i", 18705, 1 }},	-- Mature Black Dragon Sinew
+					}),
 					i(18724),	-- Enchanted Black Dragon Sinew
 				},
 			}),
@@ -33,10 +35,12 @@ instanceroot(760, {	-- Onyxia's Lair
 				qg = 14526,	-- Hastat the Ancient
 				coord = { 47.0, 24.48, MAP.FELWOOD },
 				maps = { MAP.WINTERSPRING },
-				cost = {{ "i", 18704, 1 }},	-- Mature Blue Dragon Sinew
 				classes = { HUNTER },
 				lvl = 60,
 				groups = {
+					objective(1, {	-- 0/1 Mature Blue Dragon Sinew
+						cost = {{ "i", 18704, 1 }},	-- Mature Blue Dragon Sinew
+					}),
 					i(18714),	-- Ancient Sinew Wrapped Lamina
 				},
 			}),
@@ -79,10 +83,8 @@ instanceroot(760, {	-- Onyxia's Lair
 			q(7636, {	-- Stave of the Ancients
 				description = "You must defeat the 4 demons listed below by yourself with no pet in order to complete this quest.",
 				--sourceQuest = 7633,	-- An Introduction (requires Molten Core)
-				providers = {
-					{ "n", 14524 },	-- Vartrus the Ancient
-					{ "i", 18708 },	-- Petrified Bark
-				},
+				qg = 14524,	-- Vartrus the Ancient
+				qi = 18708,	-- Petrified Bark (PQI!)
 				coord = { 47.0, 24.48, MAP.FELWOOD },
 				maps = { MAP.UNGORO_CRATER, MAP.BURNING_STEPPES, MAP.SILITHUS, MAP.WINTERSPRING },
 				classes = { HUNTER },
@@ -158,10 +160,12 @@ instanceroot(760, {	-- Onyxia's Lair
 				lvl = 60,
 				groups = {
 					objective(1, {	-- 0/1 Treated Ancient Blade
-						provider = { "i", 18492 },	-- Treated Ancient Blade
+						providers = {
+							{ "i", 18492 },	-- Treated Ancient Blade
+							{ "i", 18488 },	-- Heated Ancient Blade
+						},
 						description = "Drops from Onyxia when you use the Heated Ancient Blade on her corpse.",
 						cr = 10184,	-- Onyxia
-						cost = {{ "i", 18488, 1 }},	-- Heated Ancient Blade
 					}),
 					i(18488, {	-- Heated Ancient Blade
 						provider = { "o", 179562 },	-- Ancient Heated Blade

@@ -35,6 +35,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					sourceQuest = 28738,	-- The Twilight Forge
 					qg = 49476,	-- Pip Quickwit
 					groups = {
+						objective(1, {	-- 0/1 Ascendant Lord Obsidius slain
+							provider = { "n", 39705 },	-- Ascendant Lord Obsidius
+						}),
 						i(66886),	-- Acid-Eaten Vest
 						i(66885),	-- Diamond-Studded Helm
 						i(66884),	-- Raz's Breastplate
@@ -44,6 +47,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					sourceQuest = 28738,	-- The Twilight Forge
 					qg = 49476,	-- Pip Quickwit
 					groups = {
+						objective(1, {	-- 0/1 Beauty slain
+							provider = { "n", 39700 },	-- Beauty
+						}),
 						i(66889),	-- Beauty's Cootie-Ridden Blankie
 						i(66887),	-- Beauty Jr.'s Collar
 						i(66890),	-- Auto-Decoding Band
@@ -52,6 +58,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				q(28738, {	-- The Twilight Forge
 					sourceQuest = 28737,	-- What Is This Place?
 					qg = 49476,	-- Pip Quickwit
+					groups = {
+						objective(1, {	-- 0/1 Karsh Steelbender slain
+							provider = { "n", 39698 },	-- Karsh Steelbender <Twilight Armorer>
+						}),
+					},
 				}),
 				q(28732, {	-- This Can Only Mean One Thing...
 					qg = 49444,	-- Pip Quickwit
@@ -66,15 +77,30 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				q(28735, {	-- To the Chamber of Incineration!
 					sourceQuest = 28732,	-- This Can Only Mean One Thing...
 					qg = 49476,	-- Pip Quickwit
+					groups = {
+						objective(1, {	-- 0/1 Rom'ogg Bonecrusher slain
+							provider = { "n", 39665 },	-- Rom'ogg Bonecrusher
+						}),
+					},
 				}),
 				q(28737, {	-- What Is This Place?
 					sourceQuest = 28735,	-- To the Chamber of Incineration!
 					qg = 49476,	-- Pip Quickwit
+					groups = {
+						objective(1, {	-- 0/1 Corla, Herald of Twilight slain
+							provider = { "n", 39679 },	-- Corla, Herald of Twilight
+						}),
+					},
 				}),
 				q(28804, {	-- Dark Iron Contingency Plan
 					provider = { "o", 207412 },	-- Stone Tablet
 					requireSkill = ARCHAEOLOGY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Dwarf Rune Stone
+							provider = { "i", 52843 },	-- Dwarf Rune Stone
+						}),
+					},
 				}),
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.NORMAL, { timeline = { REMOVED_7_3_5 } }).AddGroups({

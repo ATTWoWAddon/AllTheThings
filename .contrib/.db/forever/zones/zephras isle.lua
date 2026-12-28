@@ -600,9 +600,35 @@ maproot(MAP.ZEPHRAS_ISLE, {
 					i(5175),	-- Earth Totem
 				},
 			}),
+			q(98517, {	-- Call of Fire (Breadcrumb)
+				qgs = {
+					3032,	-- Beram Skychaser <Shaman Trainer>
+					3344,	-- Kardris Dreamseeker <Shaman Trainer>
+					3066,	-- Narm Skychaser <Shaman Trainer>
+					3173,	-- Swart <Shaman Trainer>
+				},
+				coords = {
+					{ 22.8, 19.4, MAP.THUNDER_BLUFF },
+					{ 38.8, 36.4, MAP.ORGRIMMAR },
+					{ 48.4, 59.2, MAP.MULGORE },
+					{ 54.4, 42.6, MAP.DUROTAR },
+				},
+				classes = { SHAMAN },
+				races = { SKYBORNE_HORDE },
+				isBreadcrumb = true,
+				lvl = 10,
+			}),
 			q(97243, {	-- Call of Fire
-				qg = 252382,	-- Sessaria Skystride
-				coord = { 58.2, 78.4, MAP.ZEPHRAS_ISLE },
+				sourceQuest = 98517,	-- Call of Fire (Breadcrumb)
+				qgs = {
+					254082,	-- Aarnor Galestrike <Shaman Trainer>
+					252382,	-- Sessaria Skystride <Shaman Trainer>
+				},
+				qi = 6653,	-- Torch of the Dormant Flame (PQI!)
+				coords = {
+					{ 43.4, 44.8, MAP.ZEPHRAS_ISLE },
+					{ 58.2, 78.4, MAP.ZEPHRAS_ISLE },
+				},
 				classes = { SHAMAN },
 				races = { SKYBORNE_HORDE },
 				lvl = 10,
@@ -633,6 +659,7 @@ maproot(MAP.ZEPHRAS_ISLE, {
 				lvl = 10,
 				groups = {
 					i(5176),	-- Fire Totem
+					i(263412),	-- Totem of Charged Flames
 				},
 			}),
 			q(97963, {	-- Camping 101: Alchemy
@@ -1282,7 +1309,7 @@ maproot(MAP.ZEPHRAS_ISLE, {
 				lvl = 4,
 				groups = {
 					i(263411),	-- Windcharged Leaf
-					i(263412),	-- Windcarved Effigy
+					i(263412),	-- Totem of Charged Flames
 				},
 			}),
 			q(93165, {	-- Mercy Falls on Deaf Ears
@@ -2169,6 +2196,24 @@ maproot(MAP.ZEPHRAS_ISLE, {
 			}),
 		}),
 		n(VENDORS, {
+			n(252390, {	-- Antelariaa Cloudgaze <General Goods>
+				coord = { 63.0, 77.8, MAP.ZEPHRAS_ISLE },
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
+			n(256507, {	-- Belann Windwood <Staff Merchant>
+				coord = { 62.8, 77.4, MAP.ZEPHRAS_ISLE },
+				sym = {{ "select", "itemID",
+					2030,	-- Gnarled Staff
+					928,	-- Long Staff
+					854,	-- Quarter Staff
+					2495,	-- Walking Stick
+				}},
+			}),
 			n(254089, {	-- Coriella Calmbreeze <Innkeeper>
 				coord = { 43.0, 43.2, MAP.ZEPHRAS_ISLE },
 				sym = {
@@ -2372,6 +2417,13 @@ maproot(MAP.ZEPHRAS_ISLE, {
 					2507,	-- Laminated Recurve Bow
 				}},
 			}),
+			n(251537, {	-- Uualia Suncrest <General Goods>
+				coord = { 42.8, 24.4, MAP.ZEPHRAS_ISLE },
+				sym = {{ "select", "itemID",
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+				}},
+			}),
 			n(254151, {	-- Vayn Moongaze
 				coord = { 63.8, 36.0, MAP.ZEPHRAS_ISLE },
 				groups = bubbleDownClassicRep(FACTION_NIGHTCLAW_DRUIDS, {
@@ -2447,6 +2499,15 @@ maproot(MAP.ZEPHRAS_ISLE, {
 					3713,	-- Soothing Spices
 					11291,	-- Star Wood
 					272941,	-- Thick Logs
+				}},
+			}),
+			n(254358, {	-- Veena Vericloud <General Goods>
+				coord = { 44.6, 45.4, MAP.ZEPHRAS_ISLE },
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
 				}},
 			}),
 		}),

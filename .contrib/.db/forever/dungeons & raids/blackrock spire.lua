@@ -52,10 +52,8 @@ instanceroot(229, {	-- Blackrock Spire
 		n(QUESTS, {
 			q(6601, {	-- Ascension...
 				sourceQuest = 6585,	-- The Test of Skulls, Axtroz
-				providers = {
-					{ "n", 10321 },	-- Emberstrife
-					{ "i", 16888 },	-- Dull Drakefire Amulet
-				},
+				qg = 10321,	-- Emberstrife
+				qi = 16888,	-- Dull Drakefire Amulet (PQI!)
 				coord = { 56.8, 87.4, MAP.DUSTWALLOW_MARSH },
 				maps = { MAP.DESOLACE },
 				races = HORDE_ONLY,
@@ -79,10 +77,8 @@ instanceroot(229, {	-- Blackrock Spire
 			},
 			q(4983, {	-- Bijou's Reconnaissance Report
 				sourceQuest = 4982,	-- Bijou's Belongings (H)
-				providers = {
-					{ "n", 10257 },	-- Bijou
-					{ "i", 12652 },	-- Bijou's Reconnaissance Report
-				},
+				qg = 10257,	-- Bijou
+				qi = 12652,	-- Bijou's Reconnaissance Report (PQI!)
 				maps = { MAP.BADLANDS },
 				races = HORDE_ONLY,
 				lvl = 55,
@@ -138,15 +134,23 @@ instanceroot(229, {	-- Blackrock Spire
 				coord = { 61.0, 38.8, MAP.WINTERSPRING },
 				maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				cost = {
-					{ "i", 12731, 1 },	-- Pristine Hide of the Beast
-					{ "i", 12735, 10 },	-- Frayed Abomination Stitching
-					{ "i", 12360, 5 },	-- Arcanite Bar
-					{ "i", 12753, 5 },	-- Skin of Shadow
 					{ "g", 500000 },	-- 50 Gold
 				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Pristine Hide of the Beast
+						cost = {{ "i", 12731, 1 }},	-- Pristine Hide of the Beast
+					}),
+					objective(2, {	-- 0/10 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 10 }},	-- 10x Frayed Abomination Stitching
+					}),
+					objective(3, {	-- 0/5 Arcanite Bar
+						cost = {{ "i", 12360, 5 }},	-- 5x Arcanite Bar
+					}),
+					objective(4, {	-- 0/5 Skin of Shadow
+						cost = {{ "i", 12753, 5 }},	-- 5x Skin of Shadow
+					}),
 					i(12757),	-- Breastplate of Bloodthirst
 				},
 			}),
@@ -155,14 +159,20 @@ instanceroot(229, {	-- Blackrock Spire
 				provider = { "o", 176192 },	-- Catalogue of the Wayward
 				coord = { 39.4, 66.7, MAP.WESTERN_PLAGUELANDS },
 				maps = { MAP.STRATHOLME, MAP.EASTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 12871, 1 },	-- Chromatic Carapace
-					{ "i", 12607, 10 },	-- Brilliant Chromatic Scale
-					{ "i", 12735, 10 },	-- Frayed Abomination Stitching
-					{ "i", 12938, 10 },	-- Blood of Heroes
-				},
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Chromatic Carapace
+						cost = {{ "i", 12871, 1 }},	-- Chromatic Carapace
+					}),
+					objective(2, {	-- 0/10 Brilliant Chromatic Scale
+						cost = {{ "i", 12607, 10 }},	-- 10x Brilliant Chromatic Scale
+					}),
+					objective(3, {	-- 0/10 Blood of Heroes
+						cost = {{ "i", 12938, 10 }},	-- 10x Blood of Heroes
+					}),
+					objective(4, {	-- 0/10 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 10 }},	-- 10x Frayed Abomination Stitching
+					}),
 					i(12895),	-- Breastplate of the Chromatic Flight
 				},
 			}),
@@ -172,15 +182,23 @@ instanceroot(229, {	-- Blackrock Spire
 				coord = { 61.0, 38.8, MAP.WINTERSPRING },
 				maps = { MAP.STRATHOLME },
 				cost = {
-					{ "i", 12731, 1 },	-- Pristine Hide of the Beast
-					{ "i", 12735, 5 },	-- Frayed Abomination Stitching
-					{ "i", 12363, 8 },	-- Arcanite Crystal
-					{ "i", 12734, 5 },	-- Enchanted Scarlet Thread
 					{ "g", 500000 },	-- 50 Gold
 				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Pristine Hide of the Beast
+						cost = {{ "i", 12731, 1 }},	-- Pristine Hide of the Beast
+					}),
+					objective(2, {	-- 0/5 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 5 }},	-- 5x Frayed Abomination Stitching
+					}),
+					objective(3, {	-- 0/8 Arcanite Crystal
+						cost = {{ "i", 12363, 8 }},	-- 8x Arcanite Crystal
+					}),
+					objective(4, {	-- 0/5 Enchanted Scarlet Thread
+						cost = {{ "i", 12734, 5 }},	-- 5x Enchanted Scarlet Thread
+					}),
 					i(12752),	-- Cap of the Scarlet Savant
 				},
 			}),
@@ -218,10 +236,8 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			q(4765, {	-- Delivery to Ridgewell
 				sourceQuest = 4764,	-- Doomrigger's Clasp
-				providers = {
-					{ "n", 9565 },	-- Mayara Brightwing
-					{ "i", 12437 },	-- Ridgewell's Crate
-				},
+				qg = 9565,	-- Mayara Brightwing
+				qi = 12437,	-- Ridgewell's Crate (PQI!)
 				coord = { 84.8, 69.0, MAP.BURNING_STEPPES },
 				races = ALLIANCE_ONLY,
 				lvl = 57,
@@ -243,7 +259,7 @@ instanceroot(229, {	-- Blackrock Spire
 						},
 					}),
 					o(175382, {	-- Doomrigger's Coffer
-						description = "Can be found in a coffer in the Whelp Room behind a fallen column to the left of the ramp leading to the next room.\nNOTE: Most groups skip this room, so ask your group to clear to the column.",
+						description = [[~L.DOOMRIGGERS_COFFER_DESCRIPTION]],
 						groups = {
 							i(12352),	-- Doomrigger's Clasp
 						},
@@ -273,10 +289,8 @@ instanceroot(229, {	-- Blackrock Spire
 						providers = {
 							{ "i",  12241 },	-- Collected Dragon Egg
 							{ "o", 175124 },	-- Rookery Egg
-						},
-						cost = {
-							{ "i", 12144, 1 },	-- Eggscilloscope
-							{ "i", 12287, 1 },	-- Collectronic Module
+							{ "i", 12144 },	-- Eggscilloscope
+							{ "i", 12287 },	-- Collectronic Module
 						},
 					}),
 				},
@@ -314,10 +328,8 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			q(6570, {	-- Emberstrife
 				sourceQuest = 6569,	-- Oculus Illusions
-				providers = {
-					{ "n", 11872 },	-- Myranda the Hag
-					{ "i", 16787 },	-- Amulet of Draconic Subversion
-				},
+				qg = 11872,	-- Myranda the Hag
+				qi = 16787,	-- Amulet of Draconic Subversion (PQI!)
 				coord = { 50.8, 77.8, MAP.WESTERN_PLAGUELANDS },
 				maps = { MAP.DUSTWALLOW_MARSH },
 				races = HORDE_ONLY,
@@ -362,15 +374,21 @@ instanceroot(229, {	-- Blackrock Spire
 				sourceQuest = 5103,	-- Hot Fiery Death
 				qg = 10637,	-- Malyfous Darkhammer <The Thorium Brotherhood>
 				coord = { 61.0, 38.8, MAP.WINTERSPRING },
-				cost = {
-					{ "i", 12812, 1 },	-- Unfired Plate Gauntlets
-					{ "i", 12655, 6 },	-- Enchanted Thorium Bar
-					{ "i", 7078, 2 },	-- Essence of Fire
-					{ "i", 7910, 4 },	-- Star Ruby
-				},
 				requireSkill = ARMORSMITH,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/1 Unfired Plate Gauntlets
+						cost = {{ "i", 12812, 1 }},	-- Unfired Plate Gauntlets
+					}),
+					objective(2, {	-- 0/6 Enchanted Thorium Bar
+						cost = {{ "i", 12655, 6 }},	-- 6x Enchanted Thorium Bar
+					}),
+					objective(3, {	-- 0/2 Essence of Fire
+						cost = {{ "i", 7078, 2 }},	-- 2x Essence of Fire
+					}),
+					objective(4, {	-- 0/4 Star Ruby
+						cost = {{ "i", 7910, 4 }},	-- 4x Star Ruby
+					}),
 					i(12699),	-- Plans: Fiery Plate Gauntlets (RECIPE!)
 					i(12631),	-- Fiery Plate Gauntlets
 				},
@@ -427,9 +445,11 @@ instanceroot(229, {	-- Blackrock Spire
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Caged Worg Pup
-						provider = { "i", 12263 },	-- Caged Worg Pup
+						providers = {
+							{ "i", 12263 },	-- Caged Worg Pup
+							{ "i", 12262 },	-- Empty Worg Pup Cage
+						},
 						description = "Can be pulled outside of the room without engaging the boss.",
-						cost = { { "i", 12262, 1 } },	-- Empty Worg Pup Cage
 						cr = 10221,	-- Bloodaxe Worg Pup
 					}),
 					i(12264),	-- Worg Pup (PET!)
@@ -441,15 +461,23 @@ instanceroot(229, {	-- Blackrock Spire
 				coord = { 61.0, 38.8, MAP.WINTERSPRING },
 				maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME },
 				cost = {
-					{ "i", 12731, 1 },	-- Pristine Hide of the Beast
-					{ "i", 12735, 5 },	-- Frayed Abomination Stitching
-					{ "i", 12360, 5 },	-- Arcanite Bar
-					{ "i", 12736, 5 },	-- Frostwhisper's Embalming Fluid
 					{ "g", 500000 },	-- 50 Gold
 				},
 				repeatable = true,
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Pristine Hide of the Beast
+						cost = {{ "i", 12731, 1 }},	-- Pristine Hide of the Beast
+					}),
+					objective(2, {	-- 0/5 Frayed Abomination Stitching
+						cost = {{ "i", 12735, 5 }},	-- 5x Frayed Abomination Stitching
+					}),
+					objective(3, {	-- 0/5 Arcanite Bar
+						cost = {{ "i", 12360, 5 }},	-- 5x Arcanite Bar
+					}),
+					objective(4, {	-- 0/5 Frostwhisper's Embalming Fluid
+						cost = {{ "i", 12736, 5 }},	-- 5x Frostwhisper's Embalming Fluid
+					}),
 					i(12756),	-- Leggings of Arcana
 				},
 			}),
@@ -458,24 +486,28 @@ instanceroot(229, {	-- Blackrock Spire
 				provider = { "o", 176192 },	-- Catalogue of the Wayward
 				coord = { 39.4, 66.7, MAP.WESTERN_PLAGUELANDS },
 				maps = { MAP.SCHOLOMANCE, MAP.STRATHOLME, MAP.EASTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 12871, 1 },	-- Chromatic Carapace
-					{ "i", 12607, 10 },	-- Brilliant Chromatic Scale
-					{ "i", 12938, 10 },	-- Blood of Heroes
-					{ "i", 12753, 5 },	-- Skin of Shadow
-				},
 				lvl = 57,
 				groups = {
+					objective(1, {	-- 0/1 Chromatic Carapace
+						cost = {{ "i", 12871, 1 }},	-- Chromatic Carapace
+					}),
+					objective(2, {	-- 0/10 Brilliant Chromatic Scale
+						cost = {{ "i", 12607, 10 }},	-- 10x Brilliant Chromatic Scale
+					}),
+					objective(3, {	-- 0/10 Blood of Heroes
+						cost = {{ "i", 12938, 10 }},	-- 10x Blood of Heroes
+					}),
+					objective(4, {	-- 0/5 Skin of Shadow
+						cost = {{ "i", 12753, 5 }},	-- 5x Skin of Shadow
+					}),
 					i(12903),	-- Legguards of the Chromatic Defier
 					i(12945),	-- Legplates of the Chromatic Defier
 				},
 			}),
 			q(5126, {	-- Lorax's Tale
 				description = "Have an Unforged Rune Covered Breastplate in your bags to make his dialog available.",
-				providers = {
-					{ "n", 10918 },	-- Lorax
-					{ "i", 12806 },	-- Unforged Rune Covered Breastplate
-				},
+				qg = 10918,	-- Lorax
+				qi = 12806,	-- Unforged Rune Covered Breastplate (PQI!)
 				coord = { 63.8, 73.8, MAP.WINTERSPRING },
 				requireSkill = BLACKSMITHING,
 				learnedAt = 275,
@@ -516,10 +548,8 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			q(5002, {	-- Message to Maxwell
 				sourceQuest = 5001,	-- Bijou's Belongings (A)
-				providers = {
-					{ "n", 10257 },	-- Bijou
-					{ "i", 12770 },	-- Bijou's Information
-				},
+				qg = 10257,	-- Bijou
+				qi = 12770,	-- Bijou's Information (PQI!)
 				maps = { MAP.BURNING_STEPPES },
 				races = ALLIANCE_ONLY,
 				lvl = 55,
@@ -556,10 +586,8 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			q(5047, {	-- Pip Quickwit, At Your Service!
 				description = "Kill The Beast in UBRS. Using Pip's Skinner and a 300 Skill Skinner, skin the boss and Pip Quickwit will appear. Everyone in the raid can pick up this quest at that time.",
-				providers = {
-					{ "n", 10776 },	-- Pip Quickwit
-					{ "i", 12710 },	-- Glowing Hunk of the Beast's Flesh
-				},
+				qg = 10776,	-- Pip Quickwit
+				qi = 12710,	-- Glowing Hunk of the Beast's Flesh (PQI!)
 				maps = { MAP.WINTERSPRING },
 				cr = 10430,	-- The Beast
 				lvl = 57
@@ -581,13 +609,21 @@ instanceroot(229, {	-- Blackrock Spire
 			q(4742, {	-- Seal of Ascension (1/2)
 				description = "Pickup this quest by going up to the hidden ledge in LBRS and speaking to the Infiltrator.",
 				qg = 10299,	-- Scarshield Infiltrator <Scarshield Legion>
-				cost = {
-					{ "i", 12336, 1 },	-- Gemstone of Spirestone
-					{ "i", 12335, 1 },	-- Gemstone of Smolderthorn
-					{ "i", 12337, 1 },	-- Gemstone of Bloodaxe
-					{ "i", 12219, 1 },	-- Unadorned Seal of Ascension
-				},
 				lvl = 57,
+				groups = {
+					objective(1, {	-- 0/1 Gemstone of Spirestone
+						cost = {{ "i", 12336, 1 }},	-- Gemstone of Spirestone
+					}),
+					objective(2, {	-- 0/1 Gemstone of Smolderthorn
+						cost = {{ "i", 12335, 1 }},	-- Gemstone of Smolderthorn
+					}),
+					objective(3, {	-- 0/1 Gemstone of Bloodaxe
+						cost = {{ "i", 12337, 1 }},	-- Gemstone of Bloodaxe
+					}),
+					objective(4, {	-- 0/1 Unadorned Seal of Ascension
+						cost = {{ "i", 12219, 1 }},	-- Unadorned Seal of Ascension
+					}),
+				},
 			}),
 			q(4743, {	-- Seal of Ascension (2/2)
 				description = "Ask your party to come with you to Dustwallow Marsh. You will not be able to solo this quest.\n\nOnly one person can complete this quest per Emberstrife cooldown. Your party will need to kill Emberstrife to reset the cooldown. (Respawn is about 5 minutes.)",
@@ -597,10 +633,10 @@ instanceroot(229, {	-- Blackrock Spire
 				lvl = 57,
 				groups = {
 					objective(1, {	-- 0/1 Forged Seal of Ascension
-						provider = { "i", 12324 },	-- Forged Seal of Ascension
-						cost = {
-							{ "i", 12323, 1 },	-- Unforged Seal of Ascension
-							{ "i", 12300, 1 },	-- Orb of Draconic Energy
+						providers = {
+							{ "i", 12324 },	-- Forged Seal of Ascension
+							{ "i", 12323 },	-- Unforged Seal of Ascension
+							{ "i", 12300 },	-- Orb of Draconic Energy
 						},
 						cr = 10321,	-- Emberstrife
 					}),
@@ -613,7 +649,7 @@ instanceroot(229, {	-- Blackrock Spire
 						}),
 					}),
 					i(12344, {	-- Seal of Ascension
-						description = "This item must be in your bags to open the door to UBRS.",
+						description = [[~L.SEAL_OF_ASCENSION_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -657,8 +693,10 @@ instanceroot(229, {	-- Blackrock Spire
 				sym = {{ "select", "itemID", 9224 }},	-- Potion of Demon Slaying
 				groups = {
 					objective(1, {	-- 0/1 Soul Stained Pike
-						provider = { "i", 12847 },	-- Soul Stained Pike
-						cost = { { "i", 12848, 1 } },	-- Blood Stained Pike
+						providers = {
+							{ "i", 12847 },	-- Soul Stained Pike
+							{ "i", 12848 },	-- Blood Stained Pike
+						},
 						cr = 10899,	-- Goraluk Anvilcrack
 					}),
 					objective(2, {	-- 0/1 Unforged Rune Covered Breastplate
@@ -719,10 +757,8 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			q(5160, {	-- The Matron Protectorate
 				description = "Speak with Awbee in UBRS to accept this quest. Most tanks skip the two mobs near Awbee, so you should mention it to them.",
-				providers = {
-					{ "n", 10740 },	-- Awbee
-					{ "i", 12923 },	-- Awbee's Scale
-				},
+				qg = 10740,	-- Awbee
+				qi = 12923,	-- Awbee's Scale (PQI!)
 				maps = { MAP.WINTERSPRING },
 				lvl = 57,
 			}),
@@ -806,10 +842,8 @@ instanceroot(229, {	-- Blackrock Spire
 			}),
 			q(6568, {	-- The Testament of Rexxar
 				sourceQuest = 6567,	-- The Champion of the Horde
-				providers = {
-					{ "n", 10182 },	-- Rexxar <Champion of the Horde>
-					{ "i", 16785 },	-- Rexxar's Testament/Rokaro's Letter
-				},
+				qg = 10182,	-- Rexxar <Champion of the Horde>
+				qi = 16785,	-- Rexxar's Testament/Rokaro's Letter (PQI!)
 				coords = {
 					{ 54.0, 3.2, MAP.DESOLACE },
 					{ 62.8, 22.6, MAP.DESOLACE },
@@ -833,10 +867,8 @@ instanceroot(229, {	-- Blackrock Spire
 				lvl = 57,
 			}),
 			q(4867, {	-- Urok Doomhowl
-				providers = {
-					{ "n", 10799 },	-- Warosh <The Cursed>
-					{ "i", 12730 },	-- Warosh's Scroll
-				},
+				qg = 10799,	-- Warosh <The Cursed>
+				qi = 12730,	-- Warosh's Scroll (PQI!)
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Warosh's Mojo
@@ -969,16 +1001,19 @@ instanceroot(229, {	-- Blackrock Spire
 				}),
 				i(21982, {	-- Ogre Warbeads
 					crs = {
-						9196,	-- Highlord Omokk
+						 9196,	-- Highlord Omokk
+						 9218,	-- Spirestone Battle Lord
+						 9197,	-- Spirestone Battle Mage
+						 9219,	-- Spirestone Butcher
+						 9199,	-- Spirestone Enforcer
+						 9217,	-- Spirestone Lord Magus
+						 9198,	-- Spirestone Mystic
+						 9201,	-- Spirestone Ogre Magus
+						 9200,	-- Spirestone Reaver
+						 9216,	-- Spirestone Warlord
 						10584,	-- Urok Doomhowl
-						9218,	-- Spirestone Battle Lord
-						9197,	-- Spirestone Battle Mage
-						9199,	-- Spirestone Enforcer
-						9217,	-- Spirestone Lord Magus
-						9198,	-- Spirestone Mystic
-						9201,	-- Spirestone Ogre Magus
-						9200,	-- Spirestone Reaver
-						9216,	-- Spirestone Warlord
+						10601,	-- Urok Enforcer
+						10602,	-- Urok Ogre Magus
 					},
 				}),
 				i(12219),	-- Unadorned Seal of Ascension

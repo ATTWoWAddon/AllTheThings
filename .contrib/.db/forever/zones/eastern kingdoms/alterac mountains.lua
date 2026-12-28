@@ -189,33 +189,49 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				qg = 276170,	-- Belanaa Windveil
 				coord = { 11.6, 57.8, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 4338, 60 }},	-- Mageweave Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(99194, {	-- A Donation of Runecloth
 				qg = 276170,	-- Belanaa Windveil
 				coord = { 11.6, 57.8, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 14047, 60 }},	-- Runecloth
 				races = ALLIANCE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(99192, {	-- A Donation of Silk
 				qg = 276170,	-- Belanaa Windveil
 				coord = { 11.6, 57.9, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 4306, 60 }},	-- Silk Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(99191, {	-- A Donation of Wool
 				qg = 276170,	-- Belanaa Windveil
 				coord = { 11.6, 57.9, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				cost = {{ "i", 2592, 60 }},	-- Wool Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(8233, {	-- A Simple Request
 				allianceQuestData = {
@@ -400,10 +416,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				qi = 6929,	-- Bath'rah's Parchment
 				coord = { 80.4, 66.8, MAP.ALTERAC_MOUNTAINS },
 				maps = { MAP.ARATHI_HIGHLANDS, MAP.STRANGLETHORN_VALE },
-				cost = { { "i", 3357, 8 } },	-- Liferoot
 				classes = { WARRIOR },
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/8 Liferoot
+						cost = {{ "i", 3357, 8 }},	-- 8x Liferoot
+					}),
 					objective(2, {	-- 0/30 Bloodscalp Tusk
 						provider = { "i", 3901 },	-- Bloodscalp Tusk
 						crs = {
@@ -424,15 +442,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 						sourceQuest = 1791,	-- The Windwatcher
 						qg = 6176,	-- Bath'rah the Windwatcher
 						coord = { 80.4, 66.8, MAP.ALTERAC_MOUNTAINS },
-						cost = {
-							{ "i", 4479, 8 },	-- Burning Charm
-							{ "i", 4481, 8 },	-- Cresting Charm
-							{ "i", 4480, 8 },	-- Thundering Charm
-						},
 						classes = { WARRIOR },
 						repeatable = true,
 						lvl = 30,
 						groups = {
+							objective(1, {	-- 0/8 Thundering Charm
+								cost = {{ "i", 4480, 8 }},	-- 8x Thundering Charm
+							}),
+							objective(2, {	-- 0/8 Burning Charm
+								cost = {{ "i", 4479, 8 }},	-- 8x Burning Charm
+							}),
+							objective(3, {	-- 0/8 Cresting Charm
+								cost = {{ "i", 4481, 8 }},	-- 8x Cresting Charm
+							}),
 							objective(3, {	-- 0/1 Essence of the Exile
 								questID = 1712,	-- Cyclonian
 								provider = { "i", 6851 },	-- Essence of the Exile
@@ -468,14 +490,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					{ 22.8, 19.4, MAP.THUNDER_BLUFF },	-- Beram Skychaser
 				},
 				races = HORDE_SHAMANS,
-				cost = {
-					{ "i", 7067, 1 },	-- Elemental Earth
-					{ "i", 7068, 1 },	-- Elemental Fire
-					{ "i", 7069, 1 },	-- Elemental Air
-					{ "i", 7070, 1 },	-- Elemental Water
-				},
 				classes = { SHAMAN },
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Elemental Air
+						cost = {{ "i", 7069, 1 }},	-- Elemental Air
+					}),
+					objective(2, {	-- 0/1 Elemental Fire
+						cost = {{ "i", 7068, 1 }},	-- Elemental Fire
+					}),
+					objective(3, {	-- 0/1 Elemental Earth
+						cost = {{ "i", 7067, 1 }},	-- Elemental Earth
+					}),
+					objective(4, {	-- 0/1 Elemental Water
+						cost = {{ "i", 7070, 1 }},	-- Elemental Water
+					}),
+				},
 			}),
 			q(8235, {	-- Encoded Fragments
 				sourceQuest = 8234,	-- Sealed Azure Bag
@@ -564,9 +594,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 			q(8249, {	-- Junkboxes Needed (1/2)
 				qg = 6707,	-- Fahrad <Grand Master Rogue>
 				coord = { 84.4, 80.3, MAP.ALTERAC_MOUNTAINS },
-				cost = {{ "i", 16885, 5 }},	-- Heavy Junkbox
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/5 Heavy Junkbox
+						cost = {{ "i", 16885, 5 }},	-- 5x Heavy Junkbox
+					}),
 					i(20086),	-- Dusksteel Throwing Knife
 				},
 			}),
@@ -576,9 +608,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				coord = { 84.4, 80.3, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				maxReputation = { FACTION_RAVENHOLDT, EXALTED },
-				cost = {{ "i", 16885, 5 }},	-- Heavy Junkbox
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/5 Heavy Junkbox
+						cost = {{ "i", 16885, 5 }},	-- 5x Heavy Junkbox
+					}),
+				},
 			}),
 			q(514, {	-- Letter to Stormpike
 				sourceQuest = 511,	-- Encrypted Letter
@@ -598,6 +634,27 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					objective(1, {	-- 0/1 Lord Aliden Perenolde slain
 						provider = { "n", 2423 },	-- Lord Aliden Perenolde
 						coord = { 39.2, 14.4, MAP.ALTERAC_MOUNTAINS },
+					}),
+				},
+			}),
+			q(8411, {	-- Mastering the Elements
+				qg = 6176,	-- Bath'rah the Windwatcher
+				coord = { 80.4, 66.8, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_SHAMANS,
+				classes = { SHAMAN },
+				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Elemental Air
+						cost = {{ "i", 7069, 1 }},	-- Elemental Air
+					}),
+					objective(2, {	-- 0/1 Elemental Earth
+						cost = {{ "i", 7067, 1 }},	-- Elemental Earth
+					}),
+					objective(3, {	-- 0/1 Elemental Fire
+						cost = {{ "i", 7068, 1 }},	-- Elemental Fire
+					}),
+					objective(4, {	-- 0/1 Elemental Water
+						cost = {{ "i", 7070, 1 }},	-- Elemental Water
 					}),
 				},
 			}),
@@ -688,11 +745,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				},
 			}),
 			q(8412, {	-- Spirit Totem
-				sourceQuest = 8410,	-- Elemental Mastery
+				sourceQuests = {
+					8410,	-- Elemental Mastery
+					8411,	-- Mastering the Elements
+				},
 				qg = 6176,	-- Bath'rah the Windwatcher
 				coord = { 80.4, 66.8, MAP.ALTERAC_MOUNTAINS },
 				maps = { MAP.WESTERN_PLAGUELANDS },
-				races = HORDE_SHAMANS,
 				classes = { SHAMAN },
 				lvl = 50,
 				groups = {
@@ -755,10 +814,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				qg = 6766,	-- Ravenholdt Guard <Assassin's League>
 				coord = { 85.2, 79.4, MAP.ALTERAC_MOUNTAINS },
 				maxReputation = { FACTION_RAVENHOLDT, FRIENDLY },
-				cost = {{ "i", 17124, 1 }},	-- Syndicate Emblem
 				classes = { ROGUE },
 				repeatable = true,
 				lvl = 24,
+				groups = {
+					objective(1, {	-- 0/1 Syndicate Emblem
+						cost = {{ "i", 17124, 1 }},	-- Syndicate Emblem
+					}),
+				},
 			}),
 			q(96779, {	-- Syndicate Sabotage
 				qg = 13085,	-- Myrokos Silentform
@@ -925,10 +988,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				lockCriteria = { 1, "questID", 533 },	-- Infiltration (Can only be completed while on this quest)
 				qg = 2333,	-- Henchman Valik
 				coord = { 57.15, 69.50, MAP.ALTERAC_MOUNTAINS },
-				cost = { { "i", 3703, 1 } },	-- Southshore Stout
 				races = HORDE_ONLY,
 				lvl = 29,
 				groups = {
+					objective(1, {	-- 0/1 Southshore Stout
+						cost = {{ "i", 3703, 1 }},	-- Southshore Stout
+					}),
 					i(3601),	-- Syndicate Missive
 				},
 			}),
@@ -1069,6 +1134,33 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 			}),
 		}),
 		n(VENDORS, {
+			n(252019, {	-- Abra Cadabra <Wands>
+				coord = { 12.0, 70.2, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					5239,	-- Blackbone Wand
+					5210,	-- Burning Wand
+					5236,	-- Combustible Wand
+					5211,	-- Dusk Wand
+					5209,	-- Gloom Wand
+					5347,	-- Pestilent Wand
+					5238,	-- Pitchwood Wand
+					5208,	-- Smoldering Wand
+				}},
+			}),
+			n(28989, {	-- Aemara <Bowyer>
+				coord = { 17.2, 71.4, MAP.ALTERAC_MOUNTAINS },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					3027,	-- Heavy Recurve Bow
+					2506,	-- Hornwood Recurve Bow
+					2507,	-- Laminated Recurve Bow
+					2505,	-- Polished Shortbow
+					3026,	-- Reinforced Bow
+					2504,	-- Worn Shortbow
+				}},
+			}),
 			n(28990, {	-- Anthony Durain <Shields>
 				coords = {
 					{ 20.0, 63.4, MAP.ALTERAC_MOUNTAINS },
@@ -1118,6 +1210,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					},
 				}),
 			}),
+			n(275625, {	-- Bartram Haller <Dagger & Fist Weapon Merchant>
+				coord = { 14.6, 71.2, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					2207,	-- Jambiya
+					2209,	-- Kris
+					15909,	-- Left-Handed Blades
+					15906,	-- Left-Handed Brass Knuckles
+					15907,	-- Left-Handed Claw
+					2208,	-- Poniard
+					15904,	-- Right-Handed Blades
+					15905,	-- Right-Handed Brass Knuckles
+					15903,	-- Right-Handed Claw
+				}},
+			}),
 			n(30885, {	-- Blazik Fireclaw <Armor Quartermaster>
 				coord = { 16.0, 71.0, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1143,6 +1251,25 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					},
 					{ "pop" },
 				},
+			}),
+			n(252000, {	-- Brammold Deepmine <Antiques>
+				coord = { 15.8, 68.6, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					2361,	-- Battleworn Hammer
+					35,	-- Bent Staff
+					3661,	-- Handcrafted Staff
+					2508,	-- Old Blunderbuss
+					37,	-- Worn Axe
+					12282,	-- Worn Battleaxe
+					2092,	-- Worn Dagger
+					36,	-- Worn Mace
+					2504,	-- Worn Shortbow
+					25,	-- Worn Shortsword
+					876,	-- Worn Wooden Buckler
+					2362,	-- Worn Wooden Shield
+				}},
 			}),
 			n(2480, {	-- Bro'kin <Alchemy Supplies>
 				coord = { 38.0, 38.0, MAP.ALTERAC_MOUNTAINS },
@@ -1203,6 +1330,29 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					7338,	-- Mood Ring
 					7342,	-- Silver Piffeny Band
 					7337,	-- The Rock
+				}},
+			}),
+			n(275622, {	-- Kerta the Bold <Axe & Polearm Merchant>
+				coord = { 14.6, 70.8, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					926,	-- Battle Axe
+					2025,	-- Bearded Axe
+					2029,	-- Cleaver
+					927,	-- Double Axe
+					853,	-- Hatchet
+					15811,	-- Heavy Spear
+					15810,	-- Short Spear
+					1196,	-- Tabar
+				}},
+			}),
+			n(251955, {	-- Lucian Trias <Bread & Cheese Vendor>
+				coord = { 20.2, 67.4, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					2209,	-- Kris
 				}},
 			}),
 			n(32334, {	-- Nixi Fireclaw <Weapons Quartermaster>
@@ -1283,6 +1433,22 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					7337,	-- The Rock
 				}},
 			}),
+			n(275623, {	-- Valaden Silverblade <Sword Merchant>
+				coord = { 14.6, 71.2, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					1198,	-- Claymore
+					851,	-- Cutlass
+					922,	-- Dacian Falx
+					2024,	-- Espadon
+					2207,	-- Jambiya
+					2209,	-- Kris
+					923,	-- Longsword
+					2208,	-- Poniard
+					2027,	-- Scimitar
+				}},
+			}),
 			n(275598, {	-- Valerie Langrom <Leather Armor Merchant>
 				coord = { 12.6, 71.0, MAP.ALTERAC_MOUNTAINS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1294,6 +1460,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 					},
 					{ "pop" },
 				},
+			}),
+			n(275626, {	-- Walther Whiteford <Mace Merchant>
+				coord = { 14.6, 71.2, MAP.ALTERAC_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				sym = {{ "select", "itemID",
+					925,	-- Flail
+					1197,	-- Giant Mace
+					2028,	-- Hammer
+					852,	-- Mace
+					924,	-- Maul
+					2026,	-- Rock Hammer
+				}},
 			}),
 			n(256372, {	-- Windle Sparkshine
 				coord = { 14.4, 66.4, MAP.ALTERAC_MOUNTAINS },

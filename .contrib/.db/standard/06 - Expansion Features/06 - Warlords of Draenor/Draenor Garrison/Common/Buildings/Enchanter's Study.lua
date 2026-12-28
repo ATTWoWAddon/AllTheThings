@@ -16,8 +16,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							{ 35.2, 34.0, LUNARFALL },
 							{ 40.8, 54.8, FROSTWALL },
 						},
-						cost = { { "i", 109693, 50 } },	-- 50x Draenic Dust
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/50 Draenic Dust
+								cost = {{ "i", 109693, 50 }},	-- 50x Draenic Dust
+							}),
+						},
 					}),
 					q(36310, {	-- The Arakkoan Enchanter [A]
 						sourceQuest = 36308,	-- Enchanted Highmaul Bracer
@@ -25,7 +29,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						coord = { 45.4, 53.4, LUNARFALL },
 						requireSkill = ENCHANTING,
 						races = ALLIANCE_ONLY,
-						groups = { i(115350) },	-- Enchanted Highmaul Bracer (QI!)
+						qi = 115350,	-- Enchanted Highmaul Bracer (PQI!)
 					}),
 					q(36256, {	-- The Arakkoan Enchanter [H]
 						sourceQuest = 36255,	-- Enchanted Highmaul Bracer
@@ -33,17 +37,33 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						coord = { 47.6, 38.7, FROSTWALL },
 						requireSkill = ENCHANTING,
 						races = HORDE_ONLY,
-						groups = { i(115350) },	-- Enchanted Highmaul Bracer (QI!)
+						qi = 115350,	-- Enchanted Highmaul Bracer (PQI!)
 					}),
 					q(36645, {	-- Your First Enchanting Work Order
 						qg = 77354,	-- Ayada the White
 						cost = { { "i", 109693, 5 } },	-- 5x Draenic Dust
 						races = ALLIANCE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Enchanting Work Order Started
+								provider = { "n", 86116 },	-- Enchanting Work Order
+							}),
+							objective(2, {	-- 0/1 Enchanting Work Order
+								provider = { "i", 116844 },	-- Enchanting Work Order
+							}),
+						},
 					}),
 					q(37570, {	-- Your First Enchanting Work Order
 						qg = 79821,	-- Yukla Greenshadow
 						cost = { { "i", 109693, 5 } },	-- 5x Draenic Dust
 						races = HORDE_ONLY,
+						groups = {
+							objective(1, {	-- 0/1 Enchanting Work Order Started
+								provider = { "n", 86116 },	-- Enchanting Work Order
+							}),
+							objective(2, {	-- 0/1 Enchanting Work Order
+								provider = { "i", 116844 },	-- Enchanting Work Order
+							}),
+						},
 					}),
 				}),
 				filter(RECIPES, {

@@ -424,6 +424,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "花縛巢穴",
 		},
 	},
+[536306] = {
+		readable = "Twilight's Blade Obelisk",
+		model = 5975183,
+		text = {
+			en = "Twilight's Blade Obelisk",
+		},
+	},
 [536867] = {
 		readable = "Swoopwing Eggs",
 		model = 4254405,
@@ -524,6 +531,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Странный побег светоцвета",
 			cn = "奇怪的光绽植物",
 			tw = "奇怪的光綻植物",
+		},
+	},
+[537190] = {
+		readable = "Cage",
+		model = 6210896,
+		text = {
+			en = "Cage",
 		},
 	},
 [537690] = {
@@ -711,6 +725,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Целительные воды Ахл'уа",
 			cn = "奥露阿的治愈之水",
 			tw = "阿魯雅的治療之水",
+		},
+	},
+[539214] = {
+		readable = "Gnarldin Head",
+		model = 6212425,
+		text = {
+			en = "Gnarldin Head",
 		},
 	},
 [539728] = {

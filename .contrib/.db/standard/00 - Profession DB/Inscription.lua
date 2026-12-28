@@ -1926,3 +1926,9 @@ i(0, 1315335);	-- Fae Moonbough Scroll
 i(0, 1316306);	-- Levitating Lich Library
 --- ITEM ---
 i(284212, 1315433);	-- Apple Bobbing Bucket
+
+------------------
+-- PATCH 12.1.7 --
+------------------
+--- TRAINER ---
+i(0, 1317428);	-- Arcanist's Research Board

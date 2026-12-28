@@ -212,8 +212,8 @@ do
 	app.AddEventHandler("OnRefreshCollections", app.CreateSlicedHandler(function()
 		-- app.PrintDebug("OnRefreshCollections.Artifact")
 		saved, none = {}, {}
-		return app.GetRawFieldContainer(KEY)
-	end, function(id)
+		return app.GetCachedFieldIDList(KEY), true
+	end, function(_, id)
 		local info = ArtifactInfoStatic[id]
 		local class = info.class
 		-- This artifact is listed for the current class

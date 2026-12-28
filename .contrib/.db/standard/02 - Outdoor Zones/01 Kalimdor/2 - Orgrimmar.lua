@@ -639,6 +639,14 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				}),
 			}),
 			prof(TAILORING, {
+				-- #if AFTER BFA
+				n(133109, {	-- Mender Jessara <Bandage Trainer>
+					coord = { 38.2, 86.6, ORGRIMMAR },
+					timeline = { ADDED_7_3_5 },
+					races = HORDE_ONLY,
+					groups = RETAIL_BANDAGE_TRAINER,
+				}),
+				-- #endif
 				n(3363, {	-- Magar <Tailoring Trainer>
 					coords = {
 						-- #if AFTER CATA
@@ -663,81 +671,113 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				qg = 14726,	-- Rashona Straglash <Horde Cloth Quartermaster>
 				coord = { 63.4, 51.0, ORGRIMMAR },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4338, 60 } },	-- 60x Mageweave Cloth
 				races = HORDE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7835, {	-- A Donation of Mageweave
 				qg = 14727,	-- Vehena <Horde Cloth Quartermaster>
 				coord = { 37.8, 87.6, ORGRIMMAR },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4338, 60 } },	-- 60x Mageweave Cloth
 				races = HORDE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7824, {	-- A Donation of Runecloth
 				qg = 14726,	-- Rashona Straglash <Horde Cloth Quartermaster>
 				coord = { 63.4, 51.0, ORGRIMMAR },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 60 } },	-- 60x Runecloth
 				races = HORDE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7836, {	-- A Donation of Runecloth
 				qg = 14727,	-- Vehena <Horde Cloth Quartermaster>
 				coord = { 37.8, 87.6, ORGRIMMAR },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 60 } },	-- 60x Runecloth
 				races = HORDE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7827, {	-- A Donation of Silk
 				qg = 14726,	-- Rashona Straglash <Horde Cloth Quartermaster>
 				coord = { 63.4, 51.0, ORGRIMMAR },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4306, 60 } },	-- 60x Silk Cloth
 				races = HORDE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7834, {	-- A Donation of Silk
 				qg = 14727,	-- Vehena <Horde Cloth Quartermaster>
 				coord = { 37.8, 87.6, ORGRIMMAR },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4306, 60 } },	-- 60x Silk Cloth
 				races = HORDE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7826, {	-- A Donation of Wool
 				qg = 14726,	-- Rashona Straglash <Horde Cloth Quartermaster>
 				coord = { 63.4, 51.0, ORGRIMMAR },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2592, 60 } },	-- 60x Wool Cloth
 				races = HORDE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(7833, {	-- A Donation of Wool
 				qg = 14727,	-- Vehena <Horde Cloth Quartermaster>
 				coord = { 37.8, 87.6, ORGRIMMAR },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2592, 60 } },	-- 60x Wool Cloth
 				races = HORDE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(7341, {	-- A Fair Trade
 				qg = 14182,	-- Bounty Hunter Kolark
 				coord = { 74.4, 26.4, ORGRIMMAR },
 				timeline = { REMOVED_4_0_3 },
-				-- #if BEFORE 4.0.1
-				cost = { { "i", 15997, 200 } },	-- 200x Thorium Shells
-				-- #endif
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 52,
-				-- #if BEFORE 4.0.1
 				groups = {
+					-- #if BEFORE 4.0.1
+					objective(1, {	-- 0/200 Thorium Shells
+						cost = {{ "i", 15997, 200 }},	-- 200x Thorium Shells
+					}),
 					i(18042),	-- Thorium Headed Arrow
+					-- #endif
 				},
-				-- #endif
 			}),
 			q(26588, {	-- A Furious Catch
 				qg = 43239,	-- Razgar
@@ -748,6 +788,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/1 Giant Furious Pike
+						provider = { "i", 58951 },	-- Giant Furious Pike
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -759,7 +802,16 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				lvl = 10,
+				qi = 58955,	-- Razgar's Fillet Knife (PQI!)
 				groups = {
+					objective(1, {	-- 0/3 Golden Stonefish
+						provider = { "i", 58960 },	-- Golden Stonefish
+						coord = { 41.0, 24.2, DUROTAR },
+						cr = 43331,	-- Golden Stonefish
+					}),
+					objective(2, {	-- 0/1 Drowned Thunder Lizard Tail
+						provider = { "i", 58958 },	-- Drowned Thunder Lizard Tail
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -768,7 +820,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { CREATED_9_0_2, ADDED_10_0_2 },
 				races = HORDE_ONLY,
 				lockCriteria = { 1, "lvl", 61 },	-- either level or some HQT probably locks this... good luck
-				qi = 183188,	-- Chromie's Scroll (H) (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Return to Orgrimmar
+						provider = { "i", 183188 },	-- Chromie's Scroll
+					}),
+				},
 			}),
 			warchiefscommand(q(28790, {	-- A Personal Summons (Vashj'ir Starter Quest)
 				qg = 45244,	-- Farseer Krogar
@@ -784,7 +840,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
+					objective(2, {	-- 0/3 Timeless Nightstone
+						provider = { "i", 52098 },	-- Timeless Nightstone
+					}),
+				}),
 			}),
 			q(50341, {	-- A Recent Discovery
 				sourceQuest = 49977,	-- Summons to Orgrimmar
@@ -802,7 +862,16 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
-					i(58949),	-- Stag Eye
+					objective(1, {	-- 0/1 Sandy Carp
+						provider = { "i", 58946 },	-- Sandy Carp
+					}),
+					objective(2, {	-- 0/1 Stag Eye
+						provider = { "i", 58949 },	-- Stag Eye
+						crs = {
+							35096,	-- Weakened Mosshoof Stag
+							99119,	-- Weakened Mosshoof Stag
+						},
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -812,10 +881,14 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				coord = { 63.4, 51.0, ORGRIMMAR },
 				maxReputation = { FACTION_DARKSPEAR_TROLLS, EXALTED },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 20 } },	-- 20x Runecloth
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(7837, {	-- Additional Runecloth [Orgrimmar]
 				sourceQuest = 7836,	-- A Donation of Runecloth
@@ -823,10 +896,14 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				coord = { 37.8, 87.6, ORGRIMMAR },
 				maxReputation = { FACTION_ORGRIMMAR, EXALTED },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 20 } },	-- 20x Runecloth
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(62568, {	-- Adventurers Wanted: Chromie's Call
 				qg = 168431,	-- Warlord Breka Grimaxe
@@ -883,16 +960,20 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					{ 79.4, 22.4, ORGRIMMAR },
 					-- #endif
 				},
-				cost = {
-					{ "i", 2868, 2 },	-- 2x Patterned Bronze Bracers
-					{ "i", 7957, 2 },	-- 2x Bronze Greatsword
-					{ "i", 5635, 2 },	-- 2x Sharp Claw
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 140,
 				races = HORDE_ONLY,
 				lvl = lvlsquish(32, 32, 15),
 				groups = {
+					objective(1, {	-- 0/2 Patterned Bronze Bracers
+						cost = {{ "i", 2868, 2 }},	-- 2x Patterned Bronze Bracers
+					}),
+					objective(2, {	-- 0/2 Bronze Greatsword
+						cost = {{ "i", 7957, 2 }},	-- 2x Bronze Greatsword
+					}),
+					objective(3, {	-- 0/2 Sharp Claw
+						cost = {{ "i", 5635, 2 }},	-- 2x Sharp Claw
+					}),
 					i(7979, {	-- Plans: Barbaric Iron Breastplate (RECIPE!)
 						description =
 							-- #if AFTER 9.2.5
@@ -1016,6 +1097,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 50,
+				qi = 11843,	-- Bank Voucher (PQI!)
 				groups = {
 					i(11870),	-- Oblivion Orb
 					i(11871),	-- Snarkshaw Spaulders
@@ -1038,10 +1120,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
-					COOKING_AWARD,
-					o(203969, {	-- Prickly Pear Fruit
-						i(57766),	-- Prickly Pear Fruit
+					objective(1, {	-- 0/8 Prickly Pear Fruit
+						providers = {
+							{ "i", 57766 },	-- Prickly Pear Fruit
+							{ "o", 203969 },	-- Prickly Pear Fruit
+						},
 					}),
+					COOKING_AWARD,
 				},
 			}),
 			q(26543, {	-- Clammy Hands
@@ -1053,6 +1138,12 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/10 Monstrous Clam Meat
+						providers = {
+							{ "i", 58934 },	-- Monstrous Clam Meat
+							{ "o", 204360 },	-- Monstrous Clam
+						},
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -1064,6 +1155,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/10 Muddy Crawfish
+						provider = { "i", 57765 },	-- Muddy Crawfish
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -1094,8 +1188,12 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_7_3_5 },
 				races = HORDE_ONLY,
 				lockCriteria = { 1, "toyID", 122674 },	-- S.E.L.F.I.E. Camera MkII
-				qi = 155832,	-- Pristine Crystal Shard (QI!)
 				groups = {
+					objective(1, {	-- 0/1 Pristine Crystal Shard
+						provider = { "i", 155832 },	-- Pristine Crystal Shard
+						coord = { 12.0, 30.4, NORTHERN_STRANGLETHORN },
+						cr = 130598,	-- Crystal Spine Matriarch
+					}),
 					i(122661, {	-- S.E.L.F.I.E. Lens Upgrade Kit
 						timeline = { ADDED_6_1_0 },
 						groups = {
@@ -1141,6 +1239,12 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_7_3_5 },
 				races = HORDE_ONLY,
 				isBreadcrumb = true,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Cenarion Emissary Blackhoof
+						provider = { "n", 15188 },	-- Cenarion Emissary Blackhoof
+						coord = { 39.8, 50.6, ORGRIMMAR },
+					}),
+				},
 			}),
 			q(13842, {	-- Dread Head Redemption
 				sourceQuest = 13841,	-- All Apologies
@@ -1149,6 +1253,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Durak Persuaded
+						provider = { "n", 44416 },	-- Durak
+					}),
+					objective(2, {	-- 0/1 Durak slain
+						provider = { "n", 44414 },	-- Durak
+						coord = { 72.2, 57.6, ASHENVALE },
+					}),
 					i(56708, {	-- Bow of Ire (old version)
 						timeline = { REMOVED_6_0_2 },
 					}),
@@ -1185,7 +1296,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			q(27686, {	-- Forged Documents
 				description = "After creating Forged Documents with Inscription, search the city for an NPC to accept them - the quest can end in a variety of different places.",
-				provider = { "i", 63276 },	-- Forged Documents
+				qs = 63276,	-- Forged Documents (QS!)
 				timeline = { ADDED_4_0_3 },
 				requireSkill = INSCRIPTION,
 				races = HORDE_ONLY,
@@ -1198,7 +1309,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
+					objective(1, {	-- 0/10 Elemental Goo
+						provider = { "i", 52506 },	-- Elemental Goo
+					}),
+				}),
 			}),
 			q(26235, {	-- Even Thieves Get Hungry
 				qg = 42506,	-- Marogg
@@ -1208,6 +1323,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/3 Horde Infantry Rations
+						provider = { "i", 57879 },	-- Horde Infantry Rations
+						coord = { 58.4, 64.0, ORGRIMMAR },
+						cr = 42594,	-- Orgrimmar Thief
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -1219,6 +1339,13 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/6 Swine Belly
+						provider = { "i", 57758 },	-- Swine Belly
+						crs = {
+							42504,	-- Mature Swine
+							42859,	-- Wild Mature Swine
+						},
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -1345,16 +1472,20 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					{ 79.4, 22.4, ORGRIMMAR },
 					-- #endif
 				},
-				cost = {
-					{ "i", 3851, 2 },	-- 2x Solid Iron Maul
-					{ "i", 3482, 2 },	-- 2x Silvered Bronze Boots
-					{ "i", 3483, 2 },	-- 2x Silvered Bronze Gauntlets
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 140,
 				races = HORDE_ONLY,
 				lvl = lvlsquish(32, 32, 15),
 				groups = {
+					objective(1, {	-- 0/2 Solid Iron Maul
+						cost = {{ "i", 3851, 2 }},	-- 2x Solid Iron Maul
+					}),
+					objective(2, {	-- 0/2 Silvered Bronze Boots
+						cost = {{ "i", 3482, 2 }},	-- 2x Silvered Bronze Boots
+					}),
+					objective(3, {	-- 0/2 Silvered Bronze Gauntlets
+						cost = {{ "i", 3483, 2 }},	-- 2x Silvered Bronze Gauntlets
+					}),
 					i(7980, {	-- Plans: Barbaric Iron Helm (RECIPE!)
 						description =
 							-- #if AFTER 9.2.5
@@ -1481,7 +1612,7 @@ maproot(KALIMDOR, ORGRIMMAR, {
 			}),
 			q(14086, {	-- Learn to Ride in Orgrimmar
 				description = "The pamphlet that starts this quest is sent to Orcs in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46880 },	-- Riding Training Pamphlet
+				qs = 46880,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_3 },
 				races = { ORC },
 				lockCriteria = { 1,
@@ -1505,13 +1636,15 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				qg = 16926,	-- Vivica Starshot
 				coord = { 34.5, 70.8, ORGRIMMAR },
 				timeline = { ADDED_7_3_5 },
-				cost = { { "i", 4406, 1 } },	-- 1x Standard Scope
 				races = HORDE_ONLY,
 				lockCriteria = { 1, "toyID", 122674 },	-- S.E.L.F.I.E. Camera MkII
 				groups = {
 					objective(1, {	-- 0/1 Iron Box
 						provider = { "i", 155856 },	-- Iron Box
 						coord = { 63.9, 19.7, ORGRIMMAR },
+					}),
+					objective(2, {	-- 0/1 Standard Scope
+						cost = {{ "i", 4406, 1 }},	-- Standard Scope
 					}),
 					objective(3, {	-- 0/1 Russet Belt
 						provider = { "i", 3593 },	-- Russet Belt
@@ -1589,7 +1722,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
+					objective(2, {	-- 0/3 Solid Zephyrite
+						provider = { "i", 52086 },	-- Solid Zephyrite
+					}),
+				}),
 			}),
 			q(26556, {	-- No Dumping Allowed
 				qg = 43239,	-- Razgar
@@ -1600,6 +1737,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/6 Toxic Puddlefish
+						provider = { "i", 58945 },	-- Toxic Puddlefish
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -1610,7 +1750,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
+					objective(2, {	-- 0/3 Jagged Jasper
+						provider = { "i", 52121 },	-- Jagged Jasper
+					}),
+				}),
 			}),
 			q(2752, {	-- On Iron Pauldrons
 				description =
@@ -1628,15 +1772,17 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					{ 79.4, 22.4, ORGRIMMAR },
 					-- #endif
 				},
-				cost = {
-					{ "i", 7958, 4 },	-- 4x Bronze Battle Axe
-					{ "i", 7956, 4 },	-- 4x Bronze Warhammer
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 140,
 				races = HORDE_ONLY,
 				lvl = lvlsquish(32, 32, 15),
 				groups = {
+					objective(1, {	-- 0/4 Bronze Battle Axe
+						cost = {{ "i", 7958, 4 }},	-- 4x Bronze Battle Axe
+					}),
+					objective(2, {	-- 0/4 Bronze Warhammer
+						cost = {{ "i", 7956, 4 }},	-- 4x Bronze Warhammer
+					}),
 					i(7978, {	-- Plans: Barbaric Iron Shoulders (RECIPE!)
 					description =
 						-- #if AFTER 9.2.5
@@ -1671,6 +1817,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = HORDE_ONLY,
 				isBreadcrumb = true,
 				lvl = 20,
+				groups = {
+					objective(1, {	-- 0/1 Iron Joker
+						provider = { "i", 113135 },	-- Iron Joker
+					}),
+				},
 			}),
 			q(28909, {	-- Sauranok Will Point the Way
 				sourceQuest = 26294,	-- Weapons of Mass Dysfunction
@@ -1717,6 +1868,24 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = exclude(TROLL, HORDE_ONLY),
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/6 Barrel of Darkspear Rice
+						providers = {
+							{ "i", 57877 },	-- Barrel of Darkspear Rice
+							{ "o", 203977 },	-- Barrel of Darkspear Rice
+						},
+						coords = {
+							{ 27.4, 65.4, ORGRIMMAR },
+							{ 27.7, 60.4, ORGRIMMAR },
+							{ 32.3, 69.1, ORGRIMMAR },
+							{ 32.4, 64.4, ORGRIMMAR },
+							{ 33.4, 65.5, ORGRIMMAR },
+							{ 34.4, 64.4, ORGRIMMAR },
+							{ 34.9, 69.4, ORGRIMMAR },
+							{ 35.0, 67.4, ORGRIMMAR },
+							{ 35.4, 65.2, ORGRIMMAR },
+							{ 36.3, 73.0, ORGRIMMAR },
+						},
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -1728,6 +1897,23 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				races = { TROLL },
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/6 Barrel of Kezan Rice
+						providers = {
+							{ "i", 57878 },	-- Barrel of Kezan Rice
+							{ "o", 203979 },	-- Barrel of Kezan Rice
+						},
+						coords = {
+							{ 35.4, 82.4, ORGRIMMAR },
+							{ 35.8, 86.1, ORGRIMMAR },
+							{ 36.1, 85.0, ORGRIMMAR },
+							{ 36.6, 87.2, ORGRIMMAR },
+							{ 36.9, 78.8, ORGRIMMAR },
+							{ 38.4, 87.1, ORGRIMMAR },
+							{ 39.3, 80.4, ORGRIMMAR },
+							{ 39.3, 84.7, ORGRIMMAR },
+							{ 40.7, 78.4, ORGRIMMAR },
+						},
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -1769,8 +1955,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Incubus slain
-						provider = { "n", 185335 },	-- Summoned Incubus
-						cost = { { "i", 190187, 1 } },	-- 1x Withered Scarf
+						providers = {
+							{ "n", 185335 },	-- Summoned Incubus
+							{ "i", 190187 },	-- Withered Scarf
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(713),	-- Summon Incubus
@@ -1790,8 +1978,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Succubus slain
-						provider = { "n", 5677 },	-- Summoned Succubus
-						cost = { { "i", 6626, 1 } },	-- 1x Dogran's Pendant
+						providers = {
+							{ "n", 5677 },	-- Summoned Succubus
+							{ "i", 6626 },	-- Dogran's Pendant
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(712),	-- Summon Succubus
@@ -1810,8 +2000,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Voidwalker slain
-						provider = { "n", 5676 },	-- Summoned Voidwalker
-						cost = { { "i", 7464, 1 } },	-- 1x Glyphs of Summoning
+						providers = {
+							{ "n", 5676 },	-- Summoned Voidwalker
+							{ "i", 7464 },	-- Glyphs of Summoning
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(697),	-- Summon Voidwalker
@@ -1838,7 +2030,11 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				requireSkill = JEWELCRAFTING,
 				races = HORDE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
+					objective(1, {	-- 0/10 Stardust No. 2 Tested
+						provider = { "i", 52507 },	-- Stardust No. 2
+					}),
+				}),
 			}),
 			q(53779, {	-- The Lies of a Loa
 				sourceQuest = 53777,	-- Where He Died
@@ -1869,15 +2065,17 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				qg = 7792,	-- Aturk the Anvil
 				coord = { 80.6, 23.2, ORGRIMMAR },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 7963, 4 },	-- 4x Steel Breastplate
-					{ "i", 7922, 4 },	-- 4x Steel Plate Helm
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				races = HORDE_ONLY,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/4 Steel Breastplate
+						cost = {{ "i", 7963, 4 }},	-- 4x Steel Breastplate
+					}),
+					objective(2, {	-- 0/4 Steel Plate Helm
+						cost = {{ "i", 7922, 4 }},	-- 4x Steel Plate Helm
+					}),
 					recipe(9957),	-- Orcish War Leggings
 				},
 			}),
@@ -1944,7 +2142,19 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					1013,	-- The Stockade (Scenario)
 				},
 				races = HORDE_ONLY,
-				qi = 160251,	-- Blightcaller's Easy Death (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Blightcaller's Easy Death
+						providers = {
+							{ "i", 160251 },	-- Blightcaller's Easy Death
+							{ "o", 289645 },	-- Blightcaller's Easy Death
+						},
+						coord = { 54.4, 78.3, ORGRIMMAR },
+					}),
+					objective(2, {	-- 0/1 Skyhorn Eagle taken
+						provider = { "n", 135211 },	-- Skyhorn Eagle
+						coord = { 49.2, 93.6, ORGRIMMAR },
+					}),
+				},
 			}),
 			q(6611, {	-- To Gadgetzan You Go!
 				coords = {
@@ -2000,6 +2210,10 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Sauranok the Mystic slain
+						provider = { "n", 44120 },	-- Sauranok the Mystic
+						coord = { 43.8, 63.6, ORGRIMMAR },
+					}),
 					i(63916),	-- Belt of Mystical Betrayal
 					i(63914),	-- Mindsliced Chestguard
 					i(63913),	-- Twilight-Heart Shoulderplates
@@ -2029,16 +2243,20 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					{ 79.4, 22.4, ORGRIMMAR },
 					-- #endif
 				},
-				cost = {
-					{ "i", 3836, 4 },	-- 4x Green Iron Helm
-					{ "i", 3835, 4 },	-- 4x Green Iron Bracers
-					{ "i", 3842, 2 },	-- 2x Green Iron Leggings
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 140,
 				races = HORDE_ONLY,
 				lvl = 32,
 				groups = {
+					objective(1, {	-- 0/4 Green Iron Helm
+						cost = {{ "i", 3836, 4 }},	-- 4x Green Iron Helm
+					}),
+					objective(2, {	-- 0/4 Green Iron Bracers
+						cost = {{ "i", 3835, 4 }},	-- 4x Green Iron Bracers
+					}),
+					objective(3, {	-- 0/2 Green Iron Leggings
+						cost = {{ "i", 3842, 2 }},	-- 2x Green Iron Leggings
+					}),
 					i(7981, {	-- Plans: Barbaric Iron Boots (RECIPE!)
 					description =
 						-- #if AFTER 9.2.5
@@ -2058,6 +2276,9 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_4_0_1 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Twilight Highlands Coastal Chart
+						provider = { "i", 58141 },	-- Twilight Highlands Coastal Chart
+					}),
 					i(63922, {	-- Awestruck Bracers
 						timeline = { ADDED_4_0_3 },
 					}),
@@ -2171,11 +2392,15 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					-- #endif
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 12351, 1 } },	-- 1x Arctic Wolf
 				races = HORDE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18796, 18798, 18797 } },
+				groups = {
+					objective(1, {	-- 0/1 Arctic Wolf
+						cost = {{ "i", 12351, 1 }},	-- Arctic Wolf
+					}),
+				},
 			}),
 			q(7661, {	-- Wolf Swapping - Red Wolf
 				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
@@ -2188,11 +2413,15 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					-- #endif
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 12330, 1 } },	-- 1x Red Wolf (MOUNT!)
 				races = HORDE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18796, 18798, 18797 } },
+				groups = {
+					objective(1, {	-- 0/1 Red Wolf (MOUNT!)
+						cost = {{ "i", 12330, 1 }},	-- Red Wolf (MOUNT!)
+					}),
+				},
 			}),
 			q(60963, {	-- Wrath of the Lich King: Onward to Adventure in Northrend
 				description = "Complete the prerequisite quest, switch to another timeline, then switch back to Wrath of the Lich King and you will get this quest.",
@@ -2401,8 +2630,6 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_4_3_0 },
 				races = HORDE_ONLY,
 				u = REMOVED_FROM_GAME,
-				groups = {
-				},
 			}),
 			n(3364, {	-- Borya <Tailoring Supplies>
 				coords = {
@@ -2536,8 +2763,6 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				timeline = { ADDED_2_3_0 },
 				races = HORDE_ONLY,
 				u = REMOVED_FROM_GAME,
-				groups = {
-				},
 			}),
 			n(46593, {	-- Doris Volanthius Original CATA S9 ELITE VENDOR Horde
 				coord = { 38.8, 69.8, ORGRIMMAR },

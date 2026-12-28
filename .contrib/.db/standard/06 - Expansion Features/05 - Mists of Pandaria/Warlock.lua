@@ -31,7 +31,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 					},
 				}),
 				q(32295, {	-- An Unusual Tome
-					provider = { "i", 92441 },	-- The Codex of Xerrath
+					qs = 92441,	-- The Codex of Xerrath (QS!)
 					maps = { ISLE_OF_THUNDER },
 				}),
 				q(32307, {	-- Reader for the Dead Tongue
@@ -45,6 +45,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						{ 53.8, 35.8, ORGRIMMAR },	-- Kranosh
 					},
 					isBreadcrumb = true,
+					groups = {
+						objective(1, {	-- 0/1 The Codex of Xerrath
+							provider = { "i", 92441 },	-- The Codex of Xerrath
+						}),
+					},
 				}),
 				q(32310, {	-- A Tale of Six Masters (A)
 					sourceQuests = { 32307 },	-- Reader for the Dead Tongue
@@ -58,6 +63,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 					},
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Read Part 1 of Legacy of the Masters
+							provider = { "o", 212212 },	-- Legacy of the Masters (Part 1)
+							coord = { 40.2, 84.9, STORMWIND_CITY },
+						}),
 						i(83078),	-- Legacy of the Masters (Part 1)
 					},
 				}),
@@ -67,6 +76,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 					coord = { 53.8, 35.8, ORGRIMMAR },
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Read Part 1 of Legacy of the Masters
+							provider = { "o", 212212 },	-- Legacy of the Masters (Part 1)
+						}),
 						i(83078),	-- Legacy of the Masters (Part 1)
 					},
 				}),
@@ -85,7 +97,39 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						{ 50.2, 6.8, IRONFORGE },
 						{ 53.8, 35.8, ORGRIMMAR },
 					},
-					groups = { i(92471) },	-- Jubeka's Journal (PQI!)
+					qi = 92471,	-- Jubeka's Journal (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Hellfire Fragment
+							providers = {
+								{ "i", 92494 },	-- Hellfire Fragment
+								{ "o", 216325 },	-- Soulstone Fragment
+								{ "o", 216327 },	-- Soulstone Fragment
+							},
+						}),
+						objective(2, {	-- 0/1 Netherstorm Fragment
+							providers = {
+								{ "i", 92495 },	-- Netherstorm Fragment
+								{ "o", 216327 },	-- Soulstone Fragment
+								{ "o", 216325 },	-- Soulstone Fragment
+								{ "o", 216328 },	-- Soulstone Fragment
+							},
+						}),
+						objective(3, {	-- 0/1 Blade's Edge Fragment
+							providers = {
+								{ "i", 92496 },	-- Blade's Edge Fragment
+								{ "o", 216327 },	-- Soulstone Fragment
+								{ "o", 216325 },	-- Soulstone Fragment
+								{ "o", 216326 },	-- Soulstone Fragment
+							},
+						}),
+						objective(4, {	-- 0/1 Shadowmoon Fragment
+							providers = {
+								{ "i", 92497 },	-- Shadowmoon Fragment
+								{ "o", 216327 },	-- Soulstone Fragment
+								{ "o", 216325 },	-- Soulstone Fragment
+							},
+						}),
+					},
 				}),
 				q(32324, {	-- Seek the Signal
 					sourceQuests = { 32317 },	-- Seeking the Soulstones

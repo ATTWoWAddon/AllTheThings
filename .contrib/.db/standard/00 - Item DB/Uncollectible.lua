@@ -1726,6 +1726,7 @@ i(200831);	-- Opalescent Figure
 i(192181);	-- Order to Elements
 i(200773);	-- Otherworldly Artifact
 i(192712);	-- Otherworldly Essence
+i(200844);	-- Overly Bent Bow
 i(201203);	-- Painted Gnoll Band
 i(200553);	-- Panthis Nectar
 i(201219);	-- Parchment Cards
@@ -2961,6 +2962,7 @@ i(284578);	-- Untainted Wicker
 ------------------
 i(287079);	-- Ashes of a Dead World
 i(289566);	-- Azerite-Hardened Chitin
+i(289570);	-- Crushed Earthen Keepsake
 i(289571);	-- Dust of Memory
 i(289577);	-- Fading Elemental Nucleus
 i(289564);	-- Flickering Ethereal Essence

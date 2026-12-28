@@ -194,9 +194,9 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, { expansion(EXPANSION.CATA, { app
 				sourceQuest = 25500,	-- Words for Delivery (1/2)
 				providers = {
 					{ "n", 39675 },	-- Captain Tread Sparknozzle
-					{ "i", 52731 },	-- Mekkatorque's Speech
 					{ "n", 39396 },	-- 'Thunderflash'
 				},
+				qi = 52731,	-- Mekkatorque's Speech (PQI!)
 				coord = { 50.16, 48.35, DUN_MOROGH },
 			}),
 		},

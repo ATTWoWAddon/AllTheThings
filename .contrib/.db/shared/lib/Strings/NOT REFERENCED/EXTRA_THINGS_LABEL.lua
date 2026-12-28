@@ -4,12 +4,12 @@ createLocalizationString({
 	export = true,
 	text = {
 		en = "Additional Resources",
-		-- TODO: de = "",
+		de = "Zusätzliche Ressourcen",	-- TODO: verify it.
 		es = "Recursos adicionales",
 		mx = "Recursos adicionales",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
+		fr = "Ressources supplémentaires",	-- TODO: verify it.
+		it = "Risorse aggiuntive",	-- TODO: verify it.
+		ko = "추가 자료",	-- TODO: verify it.
 		pt = "Recursos Adicionais",
 		ru = "Дополнительные Штучки",
 		cn = "其他资源",

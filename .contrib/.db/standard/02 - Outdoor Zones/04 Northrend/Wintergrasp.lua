@@ -458,6 +458,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Horde Herb Pouch
+							provider = { "i", 44809 },	-- Horde Herb Pouch
+							crs = {
+								30845,	-- Living Lasher
+								34300,	-- Mature Lasher
+							},
+						}),
+					},
 				}),
 				q(13195, {	-- A Rare Herb
 					qg = 31054,	-- Anchorite Tessa
@@ -465,6 +474,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Horde Herb Pouch
+							provider = { "i", 44809 },	-- Horde Herb Pouch
+							crs = {
+								30845,	-- Living Lasher
+								34300,	-- Mature Lasher
+							},
+						}),
+					},
 				}),
 				q(13196, {	-- Bones and Arrows (A)
 					qg = 31052,	-- Bowyer Randolph
@@ -472,6 +490,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Quiver of Dragonbone Arrows
+							provider = { "i", 43323 },	-- Quiver of Dragonbone Arrows
+							crs = {
+								30842,	-- Wandering Shadow
+								30872,	-- Shadow Revenant
+							},
+						}),
+					},
 				}),
 				q(13154, {	-- Bones and Arrows (A)
 					qg = 31052,	-- Bowyer Randolph
@@ -479,6 +506,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Quiver of Dragonbone Arrows
+							provider = { "i", 43323 },	-- Quiver of Dragonbone Arrows
+							crs = {
+								30842,	-- Wandering Shadow
+								30872,	-- Shadow Revenant
+							},
+						}),
+					},
 				}),
 				q(13193, {	-- Bones and Arrows (H)
 					qg = 31102,	-- Vieron Blazefeather
@@ -486,6 +522,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Quiver of Dragonbone Arrows
+							provider = { "i", 43323 },	-- Quiver of Dragonbone Arrows
+							crs = {
+								30842,	-- Wandering Shadow
+								30872,	-- Shadow Revenant
+							},
+						}),
+					},
 				}),
 				q(13199, {	-- Bones and Arrows (H)
 					qg = 31102,	-- Vieron Blazefeather
@@ -493,6 +538,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Quiver of Dragonbone Arrows
+							provider = { "i", 43323 },	-- Quiver of Dragonbone Arrows
+							crs = {
+								30842,	-- Wandering Shadow
+								30872,	-- Shadow Revenant
+							},
+						}),
+					},
 				}),
 				q(13222, {	-- Defend the Siege (A)
 					qg = 31109,	-- Senior Demolitionist Legoso
@@ -514,6 +568,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Eternal Ember
+							provider = { "i", 43314 },	-- Eternal Ember
+							crs = {
+								30847,	-- Raging Flame
+								30873,	-- Flame Revenant
+							},
+						}),
+					},
 				}),
 				q(13191, {	-- Fueling the Demolishers (H)
 					qg = 31106,	-- Siegesmith Stronghoof
@@ -521,6 +584,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Eternal Ember
+							provider = { "i", 43314 },	-- Eternal Ember
+							crs = {
+								30847,	-- Raging Flame
+								30873,	-- Flame Revenant
+							},
+						}),
+					},
 				}),
 				q(13200, {	-- Fueling the Demolishers (H)
 					qg = 31106,	-- Siegesmith Stronghoof
@@ -528,6 +600,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Eternal Ember
+							provider = { "i", 43314 },	-- Eternal Ember
+							crs = {
+								30847,	-- Raging Flame
+								30873,	-- Flame Revenant
+							},
+						}),
+					},
 				}),
 				q(13194, {	-- Healing with Roses
 					qg = 31053,	-- Primalist Mulfort
@@ -535,6 +616,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Alliance Herb Pouch
+							provider = { "i", 43324 },	-- Alliance Herb Pouch
+							crs = {
+								30845,	-- Living Lasher
+								34300,	-- Mature Lasher
+							},
+						}),
+					},
 				}),
 				q(13201, {	-- Healing with Roses
 					qg = 31053,	-- Primalist Mulfort
@@ -542,6 +632,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Alliance Herb Pouch
+							provider = { "i", 43324 },	-- Alliance Herb Pouch
+							crs = {
+								30845,	-- Living Lasher
+								34300,	-- Mature Lasher
+							},
+						}),
+					},
 				}),
 				q(13202, {	-- Jinxing the Walls
 					qg = 31101,	-- Hoodoo Master Fu'jin
@@ -549,6 +648,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Enchanted Alliance Breastplate
+							provider = { "i", 43322 },	-- Enchanted Alliance Breastplate
+							crs = {
+								30846,	-- Glacial Spirit
+								30877,	-- Water Revenant
+							},
+						}),
+					},
 				}),
 				q(13179, {	-- No Mercy for the Merciless
 					qg = 31036,	-- Commander Zanneth
@@ -626,6 +734,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Imbued Horde Armor
+							provider = { "i", 44808 },	-- Imbued Horde Armor
+							crs = {
+								30846,	-- Glacial Spirit
+								30877,	-- Water Revenant
+							},
+						}),
+					},
 				}),
 				q(13198, {	-- Warding the Warriors (A)
 					qg = 31051,	-- Sorceress Kaylana
@@ -633,6 +750,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = ALLIANCE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Imbued Horde Armor
+							provider = { "i", 44808 },	-- Imbued Horde Armor
+							crs = {
+								30846,	-- Glacial Spirit
+								30877,	-- Water Revenant
+							},
+						}),
+					},
 				}),
 				q(13192, {	-- Warding the Walls (H)
 					qg = 31101,	-- Hoodoo Master Fu'jin
@@ -640,6 +766,15 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 					isWeekly = true,
 					lvl = 75,
+					groups = {
+						objective(1, {	-- 0/10 Enchanted Alliance Breastplate
+							provider = { "i", 43322 },	-- Enchanted Alliance Breastplate
+							crs = {
+								30846,	-- Glacial Spirit
+								30877,	-- Water Revenant
+							},
+						}),
+					},
 				}),
 			}),
 			n(REWARDS, {

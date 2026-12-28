@@ -216,10 +216,9 @@ root(ROOTS.WorldEvents, {
 					q(93190),	-- Her Brews Are Alchemical
 					q(95382),	-- Tales of the Storyteller
 				}),
-				q(93191, {	-- Unspeaking Witnesses of History
-				}),
-				q(93194, {	-- Half-Finished Tales
-				}),
+				q(93191),	-- Unspeaking Witnesses of History
+				q(93194),	-- Half-Finished Tales
+				--
 				q(98835, { isWeekly = true }),	-- A Daunting Final Tale
 				q(98825, { isWeekly = true }),	-- A Tale Yet Told
 				q(98826, { isDaily = true }),	-- The Alchemist's Gambit
@@ -298,7 +297,7 @@ root(ROOTS.WorldEvents, {
 					i(234601, { cost = { { "c", BOUND_SILVER, 1000 } } }),	-- Wings of the Fae Courier
 					i(287098, { cost = { { "c", BOUND_SILVER, 1500 } } }),	-- Witch-Scribe's Haunted Scroll
 				}),
-				n(DECOR, {	-- Exo Note: TODO: Quillgrave decor has no items currently (30-Oct-26)
+				n(DECOR, {
 					i(287902, { cost = { { "c", BOUND_SILVER, 200 } } }),	-- Drust-Carved Rune Marker (DECOR!)
 					i(287904, { cost = { { "c", BOUND_SILVER, 500 } } }),	-- Drust-Carved Rune Pillar (DECOR!)
 					i(288745, { cost = { { "c", BOUND_SILVER, 500 } } }),	-- Eldritch Looking Glass (DECOR!)
@@ -312,12 +311,12 @@ root(ROOTS.WorldEvents, {
 					i(287906, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Heartsbane Wicker Effigy (DECOR!)
 					i(288749, { cost = { { "c", BOUND_SILVER, 500 } } }),	-- Hexed Looking Glass (DECOR!)
 					i(281596, { cost = { { "c", BOUND_SILVER, 500 } } }),	-- Ominous Ritual Wall Scroll (DECOR!)
-					rawdecor(15295, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Arcanist's Alembic (DECOR!)
-					rawdecor(15254, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Craftsman's Workmill (DECOR!)
-					rawdecor(21103, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Outfitter's Loom (DECOR!)
-					rawdecor(15296, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Scribe's Gemstation (DECOR!)
-					rawdecor(20937, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Storyteller's Lectern (DECOR!)
-					rawdecor(15294, { cost = { { "c", BOUND_SILVER, 1000 } } }),	-- Quillgrave Talebound Shadowtome (DECOR!)
+					i(263885, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Arcanist's Alembic (DECOR!)
+					i(263490, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Craftsman's Workmill (DECOR!)
+					i(269638, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Outfitter's Loom (DECOR!)
+					i(263886, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Scribe's Gemstation (DECOR!)
+					i(269576, { cost = { { "c", BOUND_SILVER, 800 } } }),	-- Quillgrave Storyteller's Lectern (DECOR!)
+					i(263884, { cost = { { "c", BOUND_SILVER, 1000 } } }),	-- Quillgrave Talebound Shadowtome (DECOR!)
 					i(288747, { cost = { { "c", BOUND_SILVER, 500 } } }),	-- Sanguine Looking Glass (DECOR!)
 					i(287862, { cost = { { "c", BOUND_SILVER, 200 } } }),	-- Sealight Sconce (DECOR!)
 					i(288733, { cost = { { "c", BOUND_SILVER, 500 } } }),	-- Storyteller's Cursed Looking Glass (DECOR!)
@@ -395,6 +394,7 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288986, {	-- Cache of Heroic Treasures
 							sourceAchievement = 64431,	-- The Comprehensive Final Confrontation
+							questID = 100331,
 						}),
 						i(288987, {	-- Cache of Heroic Treasures
 							sourceAchievement = 64432,	-- Veteran: The Comprehensive Final Confrontation
@@ -408,12 +408,14 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288980, {	-- Cache of Heroic Treasures
 							sourceAchievement = 64425,	-- Stepping up to a Heroic Tale
+							questID = 100328,
 						}),
 						i(288982, {	-- Cache of Mythic Treasures
 							sourceAchievement = 64433,	-- Heroic: The Comprehensive Final Confrontation
 						}),
 						i(288979, {	-- Champion Mistcrest Pouch
 							sourceAchievement = 64435,	-- Traveler's Coin Exchanged
+							questID = 100347,
 						}),
 						i(288972, {	-- Court of Night Wisdom
 							sourceAchievement = 64422,	-- The Fae Puzzlemaster's Reward
@@ -426,6 +428,7 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288977, {	-- Hero Mistcrest Pouch
 							sourceAchievement = 64436,	-- Traveler's Purse Exchanged
+							questID = 100348,
 						}),
 						i(288978, {	-- Hero Mistcrest Pouch
 							sourceAchievement = 64437,	-- Traveler's Cache Exchanged (60000 Ducats)
@@ -447,6 +450,7 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288961, {	-- Nebulous Voidcache
 							sourceAchievement = 64445,	-- The Witch and the Scribe Complete
+							questID = 100346,
 						}),
 						i(288974, {	-- Outfitter's Crate
 							sourceAchievement = 64441,	-- The Outfitter's Story Complete
@@ -458,6 +462,7 @@ root(ROOTS.WorldEvents, {
 						i(288965),	-- Venomstone Cache
 						i(288964, {	-- Venomstone Cache
 							sourceAchievement = 64429,	-- Heroic: The Final Confrontation's Conclusion
+							questID = 100338,
 						}),
 						i(288962, {	-- Venomstone Cache
 							sourceAchievement = 64427,	-- The Final Confrontation's Conclusion
@@ -465,6 +470,7 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288963, {	-- Venomstone Cache
 							sourceAchievement = 64428,	-- Veteran: The Final Confrontation's Conclusion
+							questID = 100337,
 						}),
 						i(288968, {	-- Voidlight Marl Crystal
 							sourceAchievement = 64440,	-- The Antiquarian's Chapter Complete
@@ -487,6 +493,7 @@ root(ROOTS.WorldEvents, {
 				i(260554),	-- Arcanist's Potion
 				i(289780),	-- Arcanist's Potion
 				i(288471),	-- Barrier Potion
+				i(238676),	-- Energy Potion
 				i(238669),	-- Focus Potion
 			}),
 		},

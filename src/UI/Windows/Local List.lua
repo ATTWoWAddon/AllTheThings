@@ -7,6 +7,7 @@ local contains = app.contains;
 local ipairs, setmetatable
 	= ipairs, setmetatable;
 local C_Map_GetMapInfo = C_Map.GetMapInfo;
+local HasCoordOnMap = app.HasCoordOnMap;
 
 -- Local variables
 local __currentMapID;
@@ -15,7 +16,7 @@ function LocalMapFilter(group)
 		if group.mapID == __currentMapID then
 			return true;
 		end
-	elseif group.coords and group.coords[__currentMapID] then
+	elseif group.coords and HasCoordOnMap(group.coords, __currentMapID) then
 		return true;
 	end
 	if group.maps and contains(group.maps, __currentMapID) then

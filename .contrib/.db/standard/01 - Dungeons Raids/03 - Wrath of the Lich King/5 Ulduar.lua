@@ -33,7 +33,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						classes = { PALADIN, PRIEST, SHAMAN, MONK, DRUID, EVOKER },
 					}),
 					q(13622, {	-- Ancient History
-						provider = { "i", 45039 },	-- Shattered Fragments of Val'anyr
+						qs = 45039,	-- Shattered Fragments of Val'anyr (QS!)
 						cost = { { "i", 45038, 30 } },	-- Fragment of Val'anyr
 					}),
 					q(13629, {	-- Val'anyr, Hammer of Ancient Kings
@@ -41,8 +41,10 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						provider = { "o", 194555 },	-- Archivum Console
 						groups = {
 							objective(1, {	-- 0/1 Reforged Hammer of Ancient Kings
-								provider = { "i", 45897 },	-- Reforged Hammer of Ancient Kings
-								cost = { { "i", 45896, 1 } },	-- Unbound Fragments of Val'anyr
+								providers = {
+									{ "i", 45897 },	-- Reforged Hammer of Ancient Kings
+									{ "i", 45896 },	-- Unbound Fragments of Val'anyr
+								},
 								cr = 33288,	-- Yogg-Saron
 							}),
 							i(46017)	-- Val'anyr, Hammer of Ancient Kings
@@ -427,7 +429,6 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 								13610,	-- Thorim's Sigil
 							},
 							qg = 33957,	-- Prospector Loren
-							qg = 33957,	-- Prospector Loren
 							qi = 45791,	-- Sigils of the Watchers
 							groups = {
 								i(45796, {	-- Celestial Planetarium Key
@@ -439,10 +440,8 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 							},
 						}),
 						q(13631, {	-- All Is Well That Ends Well
-							providers = {
-								{ "i", 46052 },	-- Reply-Code Alpha
-								{ "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
-							},
+							provider = { "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
+							qs = 46052,	-- Reply-Code Alpha (QS!)
 							maps = { NORTHREND_DALARAN },
 							groups = {
 								i(46320),	-- Drape of the Skyherald
@@ -452,7 +451,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 							},
 						}),
 						q(13604, {	-- Archivum Data Disc
-							provider = { "i", 45506 },	-- Archivum Data Disc
+							qs = 45506,	-- Archivum Data Disc (QS!)
 						}),
 						q(13606, {	-- Freya's Sigil
 							sourceQuest = 13607,	-- The Celestial Planetarium
@@ -1237,7 +1236,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 								classes = { PALADIN, PRIEST, SHAMAN, MONK, DRUID, EVOKER },
 							}),
 							q(13622, {	-- Ancient History
-								provider = { "i", 45039 },	-- Shattered Fragments of Val'anyr
+								qs = 45039,	-- Shattered Fragments of Val'anyr (QS!)
 								cost = { { "i", 45038, 30 } },	-- Fragment of Val'anyr
 							}),
 							q(13629, {	-- Val'anyr, Hammer of Ancient Kings
@@ -1245,8 +1244,10 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 								provider = { "o", 194555 },	-- Archivum Console
 								groups = {
 									objective(1, {	-- 0/1 Reforged Hammer of Ancient Kings
-										provider = { "i", 45897 },	-- Reforged Hammer of Ancient Kings
-										cost = { { "i", 45896, 1 } },	-- Unbound Fragments of Val'anyr
+										providers = {
+											{ "i", 45897 },	-- Reforged Hammer of Ancient Kings
+											{ "i", 45896 },	-- Unbound Fragments of Val'anyr
+										},
 										cr = 33288,	-- Yogg-Saron
 									}),
 									i(46017)	-- Val'anyr, Hammer of Ancient Kings
@@ -1278,10 +1279,8 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 							},
 						}),
 						q(13819, {	-- Heroic: All Is Well That Ends Well
-							providers = {
-								{ "i", 46053 },	-- Reply-Code Alpha
-								{ "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
-							},
+							provider = { "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
+							qs = 46053,	-- Reply-Code Alpha (QS!)
 							maps = { NORTHREND_DALARAN },
 							groups = {
 								i(45588),	-- Drape of the Skyborn
@@ -1291,7 +1290,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 							},
 						}),
 						q(13817, {	-- Heroic: Archivum Data Disc
-							provider = { "i", 45857 },	-- Heroic: Archivum Data Disc
+							qs = 45857,	-- Heroic: Archivum Data Disc (QS!)
 						}),
 						q(13821, {	-- Heroic: Freya's Sigil
 							sourceQuest = 13816,	-- Heroic: The Celestial Planetarium
@@ -1931,7 +1930,6 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 							13610,	-- Thorim's Sigil
 						},
 						qg = 33957,	-- Prospector Loren
-						qg = 33957,	-- Prospector Loren
 						qi = 45791,	-- Sigils of the Watchers
 						timeline = { REMOVED_7_3_5 },
 						groups = {
@@ -1944,10 +1942,8 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						},
 					}),
 					q(13631, {	-- All Is Well That Ends Well
-						providers = {
-							{ "i", 46052 },	-- Reply-Code Alpha
-							{ "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
-						},
+						provider = { "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
+						qs = 46052,	-- Reply-Code Alpha (QS!)
 						maps = { NORTHREND_DALARAN },
 						groups = {
 							i(46320),	-- Drape of the Skyherald
@@ -1957,7 +1953,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						},
 					}),
 					q(13604, {	-- Archivum Data Disc
-						provider = { "i", 45506 },	-- Archivum Data Disc
+						qs = 45506,	-- Archivum Data Disc (QS!)
 					}),
 					q(13606, {	-- Freya's Sigil
 						sourceQuest = 13607,	-- The Celestial Planetarium
@@ -2032,10 +2028,8 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						},
 					}),
 					q(13819, {	-- Heroic: All Is Well That Ends Well
-						providers = {
-							{ "i", 46053 },	-- Reply-Code Alpha
-							{ "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
-						},
+						provider = { "n", 16128 },	-- Rhonin <Leader of the Kirin Tor>
+						qs = 46053,	-- Reply-Code Alpha (QS!)
 						maps = { NORTHREND_DALARAN },
 						groups = {
 							i(45588),	-- Drape of the Skyborn
@@ -2045,7 +2039,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 						},
 					}),
 					q(13817, {	-- Heroic: Archivum Data Disc
-						provider = { "i", 45857 },	-- Heroic: Archivum Data Disc
+						qs = 45857,	-- Heroic: Archivum Data Disc (QS!)
 					}),
 					q(13821, {	-- Heroic: Freya's Sigil
 						sourceQuest = 13816,	-- Heroic: The Celestial Planetarium

@@ -8,8 +8,36 @@ local rawget, next, pairs, rawset, type, tinsert, tremove, setmetatable, print,m
 	= rawget, next, pairs, rawset, type, tinsert, tremove, setmetatable, print,math.sqrt,math.floor,getmetatable
 -- This is a hidden frame that intercepts all of the event notifications that we have registered for.
 local appName, app = ...;
+-- ReagentsDB[reagentItemID][recipeID] = craftedItemID * 10000 + reagentCount
+-- Both are in one number, since a table for each pair costs a lot of memory. Read and write them with these functions.
+-- The source files have { craftedItemID, reagentCount }: the Parser packs them (FieldTypes/ReagentPairs.cs, keep it the same)
+app.PackReagent = function(craftedItemID, reagentCount)
+	return (craftedItemID or 0) * 10000 + reagentCount;
+end
+-- Returns: craftedItemID (nil if the recipe doesn't craft an item), reagentCount
+app.UnpackReagent = function(info)
+	local reagentCount = info % 10000;
+	local craftedItemID = (info - reagentCount) / 10000;
+	return craftedItemID > 0 and craftedItemID or nil, reagentCount;
+end
 if not app.ReagentsDB then
 	app.ReagentsDB = {};
+end
+-- Season of Discovery is played on the Classic Era client and uses its ReferenceDB: add the recipes which only exist there
+if app.SeasonOfDiscoveryReagentsDB then
+	if C_Seasons and C_Seasons.GetActiveSeason() == 2 then
+		for reagent,recipes in pairs(app.SeasonOfDiscoveryReagentsDB) do
+			local known = app.ReagentsDB[reagent];
+			if known then
+				for recipeID,info in pairs(recipes) do
+					known[recipeID] = info;
+				end
+			else
+				app.ReagentsDB[reagent] = recipes;
+			end
+		end
+	end
+	app.SeasonOfDiscoveryReagentsDB = nil;
 end
 if not app.ForceFillDB then
 	app.ForceFillDB = {};
@@ -77,6 +105,12 @@ app.ResolveQuestData = function(t)
 		end
 
 		-- Apply the common data to the faction group
+		-- (what it has a single ID of isn't filled up with a list of the common data, or the other way around)
+		for one,many in pairs(app.SINGLE_ID_FIELDS) do
+			if questData[one] or questData[many] then
+				t[one] = nil; t[many] = nil;
+			end
+		end
 		for key,value in pairs(t) do
 			if not questData[key] then
 				questData[key] = value;
@@ -185,7 +219,7 @@ local function GetBestMapForGroup(group, currentMapID)
 			return mapID;
 		end
 
-		if group.coords and group.coords[currentMapID] then return currentMapID; end
+		if group.coords and app.HasCoordOnMap(group.coords, currentMapID) then return currentMapID; end
 		local maps = group.maps;
 		if maps then
 			local mapCount = #maps
@@ -282,6 +316,14 @@ app.GetRelativeField = GetRelativeField;
 app.GetRawRelativeField = GetRawRelativeField
 app.GetAllNestedGroupsByFunc = GetAllNestedGroupsByFunc
 app.GetRelativeValue = GetRelativeValue;
+-- Returns both fields of the closest group which has an ID in either of them, for app.EachID (see app.SINGLE_ID_FIELDS)
+app.GetRelativeIDs = function(group, one, many)
+	while group do
+		local id, ids = group[one], group[many];
+		if id or ids then return id, ids; end
+		group = rawget(group, "sourceParent") or group.parent;
+	end
+end
 app.IsComplete = function(o)
 	local total = o.total
 	if total and total > 0 then return total == o.progress; end
@@ -293,9 +335,9 @@ end
 local GetItemIcon = app.WOWAPI.GetItemIcon;
 local GetSpellIcon = app.WOWAPI.GetSpellIcon
 app.GetIconFromProviders = function(group)
-	local qss = group.qss;
-	if qss then
-		local icon = GetItemIcon(qss[1]);
+	local qs = app.FirstID(group.qs, group.qss);
+	if qs then
+		local icon = GetItemIcon(qs);
 		if icon then return icon; end
 	end
 	local providers = group.providers
@@ -485,7 +527,8 @@ local name = GetUnitName("player");
 local realm = GetRealmName();
 local className, classFile, classID = UnitClass("player");
 local classColorPrefix = "|c".. (RAID_CLASS_COLORS[classFile].colorStr or "ff1eff00");
-app.Me = classColorPrefix .. name .. "-" .. realm .. "|r";
+local fullName = realm and realm ~= "" and name .. "-" .. realm or name;
+app.Me = classColorPrefix .. fullName .. "|r";
 app.ClassName = classColorPrefix..className.."|r";
 app.ClassIndex = classID;
 app.Class = classFile;

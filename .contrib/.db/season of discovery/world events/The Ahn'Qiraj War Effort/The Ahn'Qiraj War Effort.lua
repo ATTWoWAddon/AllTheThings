@@ -53,9 +53,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 55.2, 64.7, STORMWIND_CITY },
 							{ 59.3, 64.1, IRONFORGE },
 						},
-						cost = { { "i", 21436, 1 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Alliance Commendation Signet
+								cost = {{ "i", 21436, 1 }},	-- Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8830, {	-- One Commendation Signet (2/2) [Stormwind]
 						description = "Grants 5 reputation with Stormwind",
@@ -68,9 +72,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 55.2, 64.7, STORMWIND_CITY },
 							{ 59.3, 64.1, IRONFORGE },
 						},
-						cost = { { "i", 21436, 1 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Alliance Commendation Signet
+								cost = {{ "i", 21436, 1 }},	-- Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8812, {	-- One Commendation Signet (1/2) [Ironforge]
 						description = "Grants 5 reputation with Ironforge",
@@ -82,9 +90,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 43.2, 46.5, IRONFORGE },
 							{ 61.0, 77.1, IRONFORGE },
 						},
-						cost = { { "i", 21436, 1 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Alliance Commendation Signet
+								cost = {{ "i", 21436, 1 }},	-- Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8834, {	-- One Commendation Signet (2/2) [Ironforge]
 						description = "Grants 5 reputation with Ironforge",
@@ -97,9 +109,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 43.2, 46.5, IRONFORGE },
 							{ 61.0, 77.1, IRONFORGE },
 						},
-						cost = { { "i", 21436, 1 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Alliance Commendation Signet
+								cost = {{ "i", 21436, 1 }},	-- Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8813, {	-- One Commendation Signet (1/2) [Darnassus]
 						description = "Grants 5 reputation with Darnassus",
@@ -111,9 +127,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 38.2, 38.7, DARNASSUS },
 							{ 59.1, 65.5, IRONFORGE },
 						},
-						cost = { { "i", 21436, 1 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Alliance Commendation Signet
+								cost = {{ "i", 21436, 1 }},	-- Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8836, {	-- One Commendation Signet (2/2) [Darnassus]
 						description = "Grants 5 reputation with Darnassus",
@@ -126,9 +146,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 38.2, 38.7, DARNASSUS },
 							{ 59.1, 65.5, IRONFORGE },
 						},
-						cost = { { "i", 21436, 1 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Alliance Commendation Signet
+								cost = {{ "i", 21436, 1 }},	-- Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8814, {	-- One Commendation Signet (1/2) [Gnomeregan]
 						description = "Grants 5 reputation with Gnomeregan",
@@ -140,9 +164,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 63.3, 73.7, IRONFORGE },
 							{ 69.7, 46.0, IRONFORGE },
 						},
-						cost = { { "i", 21436, 1 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Alliance Commendation Signet
+								cost = {{ "i", 21436, 1 }},	-- Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8838, {	-- One Commendation Signet (2/2) [Gnomeregan]
 						description = "Grants 5 reputation with Gnomeregan",
@@ -155,9 +183,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 63.3, 73.7, IRONFORGE },
 							{ 69.7, 46.0, IRONFORGE },
 						},
-						cost = { { "i", 21436, 1 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Alliance Commendation Signet
+								cost = {{ "i", 21436, 1 }},	-- Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8819, {	-- Ten Commendation Signets (1/2) [Stormwind]
 						description = "Grants 150 reputation with Stormwind",
@@ -169,9 +201,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 55.2, 64.7, STORMWIND_CITY },
 							{ 59.3, 64.1, IRONFORGE },
 						},
-						cost = { { "i", 21436, 10 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Alliance Commendation Signet
+								cost = {{ "i", 21436, 10 }},	-- 10x Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8831, {	-- Ten Commendation Signets (2/2) [Stormwind]
 						description = "Grants 150 reputation with Stormwind",
@@ -184,9 +220,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 55.2, 64.7, STORMWIND_CITY },
 							{ 59.3, 64.1, IRONFORGE },
 						},
-						cost = { { "i", 21436, 10 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Alliance Commendation Signet
+								cost = {{ "i", 21436, 10 }},	-- 10x Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8820, {	-- Ten Commendation Signets (1/2) [Ironforge]
 						description = "Grants 150 reputation with Ironforge",
@@ -198,9 +238,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 43.2, 46.5, IRONFORGE },
 							{ 61.0, 77.1, IRONFORGE },
 						},
-						cost = { { "i", 21436, 10 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Alliance Commendation Signet
+								cost = {{ "i", 21436, 10 }},	-- 10x Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8835, {	-- Ten Commendation Signets (2/2) [Ironforge]
 						description = "Grants 150 reputation with Ironforge",
@@ -213,9 +257,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 43.2, 46.5, IRONFORGE },
 							{ 61.0, 77.1, IRONFORGE },
 						},
-						cost = { { "i", 21436, 10 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Alliance Commendation Signet
+								cost = {{ "i", 21436, 10 }},	-- 10x Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8821, {	-- Ten Commendation Signets (1/2) [Darnassus]
 						description = "Grants 150 reputation with Darnassus",
@@ -227,9 +275,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 38.2, 38.7, DARNASSUS },
 							{ 59.1, 65.5, IRONFORGE },
 						},
-						cost = { { "i", 21436, 10 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Alliance Commendation Signet
+								cost = {{ "i", 21436, 10 }},	-- 10x Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8837, {	-- Ten Commendation Signets (2/2) [Darnassus]
 						description = "Grants 150 reputation with Darnassus",
@@ -242,9 +294,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 38.2, 38.7, DARNASSUS },
 							{ 59.1, 65.5, IRONFORGE },
 						},
-						cost = { { "i", 21436, 10 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Alliance Commendation Signet
+								cost = {{ "i", 21436, 10 }},	-- 10x Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8822, {	-- Ten Commendation Signets (1/2) [Gnomeregan]
 						description = "Grants 150 reputation with Gnomeregan",
@@ -256,9 +312,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 63.3, 73.7, IRONFORGE },
 							{ 69.7, 46.0, IRONFORGE },
 						},
-						cost = { { "i", 21436, 10 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Alliance Commendation Signet
+								cost = {{ "i", 21436, 10 }},	-- 10x Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8839, {	-- Ten Commendation Signets (2/2) [Gnomeregan]
 						description = "Grants 150 reputation with Gnomeregan",
@@ -271,73 +331,87 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 63.3, 73.7, IRONFORGE },
 							{ 69.7, 46.0, IRONFORGE },
 						},
-						cost = { { "i", 21436, 10 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Alliance Commendation Signet
+								cost = {{ "i", 21436, 10 }},	-- 10x Alliance Commendation Signet
+							}),
+						},
 					}),
 					q(8846, {	-- Five Signets for War Supplies
 						qg = 15701,	-- Field Marshal Snowfall <War Effort Commander>
 						coord = { 61.3, 74.2, IRONFORGE },
-						cost = {
-							{ "i", 21436, 5 },	-- Alliance Commendation Signet
-						},
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						lvl = 10,
 						groups = {
+							objective(1, {	-- 0/5 Alliance Commendation Signet
+								cost = {{ "i", 21436, 5 }},	-- 5x Alliance Commendation Signet
+							}),
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
 					}),
 					q(8847, {	-- Ten Signets for War Supplies
 						qg = 15701,	-- Field Marshal Snowfall <War Effort Commander>
 						coord = { 61.3, 74.2, IRONFORGE },
-						cost = { { "i", 21436, 10 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						lvl = 20,
 						groups = {
+							objective(1, {	-- 0/10 Alliance Commendation Signet
+								cost = {{ "i", 21436, 10 }},	-- 10x Alliance Commendation Signet
+							}),
 							i(21510),	-- Ahn'Qiraj War Effort Supplies [Level 20]
 						},
 					}),
 					q(8848, {	-- Fifteen Signets for War Supplies
 						qg = 15701,	-- Field Marshal Snowfall <War Effort Commander>
 						coord = { 61.3, 74.2, IRONFORGE },
-						cost = { { "i", 21436, 15 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						lvl = 30,
 						groups = {
+							objective(1, {	-- 0/15 Alliance Commendation Signet
+								cost = {{ "i", 21436, 15 }},	-- 15x Alliance Commendation Signet
+							}),
 							i(21511),	-- Ahn'Qiraj War Effort Supplies [Level 30]
 						},
 					}),
 					q(8849, {	-- Twenty Signets for War Supplies
 						qg = 15701,	-- Field Marshal Snowfall <War Effort Commander>
 						coord = { 61.3, 74.2, IRONFORGE },
-						cost = { { "i", 21436, 20 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						lvl = 40,
 						groups = {
+							objective(1, {	-- 0/20 Alliance Commendation Signet
+								cost = {{ "i", 21436, 20 }},	-- 20x Alliance Commendation Signet
+							}),
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
 					}),
 					q(8850, {	-- Thirty Signets for War Supplies
 						qg = 15701,	-- Field Marshal Snowfall <War Effort Commander>
 						coord = { 61.3, 74.2, IRONFORGE },
-						cost = { { "i", 21436, 30 } },	-- Alliance Commendation Signet
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						lvl = 50,
 						groups = {
+							objective(1, {	-- 0/30 Alliance Commendation Signet
+								cost = {{ "i", 21436, 30 }},	-- 30x Alliance Commendation Signet
+							}),
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
 					}),
 					q(8509, {	-- The Alliance Needs Arthas' Tears!
 						qg = 15445,	-- Sergeant Major Germaine <Arthas' Tears Collector>
 						coord = { 71.3, 71.4, IRONFORGE },
-						cost = { { "i", 8836, 20 } },	-- Arthas' Tears
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Arthas' Tears
+								cost = {{ "i", 8836, 20 }},	-- 20x Arthas' Tears
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
@@ -346,10 +420,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8509,	-- The Alliance Needs Arthas' Tears!
 						qg = 15445,	-- Sergeant Major Germaine <Arthas' Tears Collector>
 						coord = { 71.3, 71.4, IRONFORGE },
-						cost = { { "i", 8836, 20 } },	-- Arthas' Tears
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Arthas' Tears
+								cost = {{ "i", 8836, 20 }},	-- 20x Arthas' Tears
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
@@ -357,9 +433,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8492, {	-- The Alliance Needs Copper Bars!
 						qg = 15383,	-- Sergeant Stonebrow <Copper Bar Collector>
 						coord = { 64.1, 65.5, IRONFORGE },
-						cost = { { "i", 2840, 20 } },	-- Copper Bar
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Copper Bar
+								cost = {{ "i", 2840, 20 }},	-- 20x Copper Bar
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
@@ -368,10 +446,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8492,	-- The Alliance Needs Copper Bars!
 						qg = 15383,	-- Sergeant Stonebrow <Copper Bar Collector>
 						coord = { 64.1, 65.5, IRONFORGE },
-						cost = { { "i", 2840, 20 } },	-- Copper Bar
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Copper Bar
+								cost = {{ "i", 2840, 20 }},	-- 20x Copper Bar
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
@@ -379,9 +459,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8494, {	-- The Alliance Needs Iron Bars!
 						qg = 15431,	-- Corporal Carnes <Iron Bar Collector>
 						coord = { 65.5, 63.9, IRONFORGE },
-						cost = { { "i", 3575, 20 } },	-- Iron Bar
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Iron Bar
+								cost = {{ "i", 3575, 20 }},	-- 20x Iron Bar
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21511),	-- Ahn'Qiraj War Effort Supplies [Level 30]
 						},
@@ -390,10 +472,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8494,	-- The Alliance Needs Iron Bars!
 						qg = 15431,	-- Corporal Carnes <Iron Bar Collector>
 						coord = { 65.5, 63.9, IRONFORGE },
-						cost = { { "i", 3575, 20 } },	-- Iron Bar
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Iron Bar
+								cost = {{ "i", 3575, 20 }},	-- 20x Iron Bar
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21511),	-- Ahn'Qiraj War Effort Supplies [Level 30]
 						},
@@ -401,9 +485,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8511, {	-- The Alliance Needs Light Leather!
 						qg = 15446,	-- Bonnie Stoneflayer <Light Leather Collector>
 						coord = { 58.0, 75.9, IRONFORGE },
-						cost = { { "i", 2318, 10 } },	-- Light Leather
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/10 Light Leather
+								cost = {{ "i", 2318, 10 }},	-- 10x Light Leather
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
@@ -412,10 +498,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8511,	-- The Alliance Needs Light Leather!
 						qg = 15446,	-- Bonnie Stoneflayer <Light Leather Collector>
 						coord = { 58.0, 75.9, IRONFORGE },
-						cost = { { "i", 2318, 10 } },	-- Light Leather
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/10 Light Leather
+								cost = {{ "i", 2318, 10 }},	-- 10x Light Leather
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
@@ -423,9 +511,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8517, {	-- The Alliance Needs Linen Bandages!
 						qg = 15451,	-- Sentinel Silversky <Linen Bandage Collector>
 						coord = { 55.4, 76.2, IRONFORGE },
-						cost = { { "i", 1251, 20 } },	-- Linen Bandage
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Linen Bandage
+								cost = {{ "i", 1251, 20 }},	-- 20x Linen Bandage
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
@@ -434,10 +524,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8517,	-- The Alliance Needs Linen Bandages!
 						qg = 15451,	-- Sentinel Silversky <Linen Bandage Collector>
 						coord = { 55.4, 76.2, IRONFORGE },
-						cost = { { "i", 1251, 20 } },	-- Linen Bandage
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Linen Bandage
+								cost = {{ "i", 1251, 20 }},	-- 20x Linen Bandage
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
@@ -445,9 +537,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8513, {	-- The Alliance Needs Medium Leather!
 						qg = 15448,	-- Private Porter <Medium Leather Collector>
 						coord = { 58.7, 75.0, IRONFORGE },
-						cost = { { "i", 2319, 10 } },	-- Medium Leather
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/10 Medium Leather
+								cost = {{ "i", 2319, 10 }},	-- 10x Medium Leather
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21510),	-- Ahn'Qiraj War Effort Supplies [Level 20]
 						},
@@ -456,10 +550,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8513,	-- The Alliance Needs Medium Leather!
 						qg = 15448,	-- Private Porter <Medium Leather Collector>
 						coord = { 58.7, 75.0, IRONFORGE },
-						cost = { { "i", 2319, 10 } },	-- Medium Leather
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/10 Medium Leather
+								cost = {{ "i", 2319, 10 }},	-- 10x Medium Leather
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21510),	-- Ahn'Qiraj War Effort Supplies [Level 20]
 						},
@@ -467,9 +563,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8505, {	-- The Alliance Needs Purple Lotus!
 						qg = 15437,	-- Master Nightsong <Purple Lotus Collector>
 						coord = { 71.9, 70.4, IRONFORGE },
-						cost = { { "i", 8831, 20 } },	-- Purple Lotus
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Purple Lotus
+								cost = {{ "i", 8831, 20 }},	-- 20x Purple Lotus
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -478,10 +576,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8505,	-- The Alliance Needs Purple Lotus!
 						qg = 15437,	-- Master Nightsong <Purple Lotus Collector>
 						coord = { 71.9, 70.4, IRONFORGE },
-						cost = { { "i", 8831, 20 } },	-- Purple Lotus
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Purple Lotus
+								cost = {{ "i", 8831, 20 }},	-- 20x Purple Lotus
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -489,9 +589,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8524, {	-- The Alliance Needs Rainbow Fin Albacore!
 						qg = 15455,	-- Slicky Gastronome <Rainbow Fin Albacore Collector>
 						coord = { 71.6, 69.2, IRONFORGE },
-						cost = { { "i", 5095, 20 } },	-- Rainbow Fin Albacore
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Rainbow Fin Albacore
+								cost = {{ "i", 5095, 20 }},	-- 20x Rainbow Fin Albacore
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
@@ -500,10 +602,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8524,	-- The Alliance Needs Rainbow Fin Albacore!
 						qg = 15455,	-- Slicky Gastronome <Rainbow Fin Albacore Collector>
 						coord = { 71.6, 69.2, IRONFORGE },
-						cost = { { "i", 5095, 20 } },	-- Rainbow Fin Albacore
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Rainbow Fin Albacore
+								cost = {{ "i", 5095, 20 }},	-- 20x Rainbow Fin Albacore
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
@@ -511,9 +615,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8526, {	-- The Alliance Needs Roast Raptor!
 						qg = 15456,	-- Sarah Sadwhistle <Roast Raptor Collector>
 						coord = { 72.1, 69.6, IRONFORGE },
-						cost = { { "i", 12210, 20 } },	-- Roast Raptor
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Roast Raptor
+								cost = {{ "i", 12210, 20 }},	-- 20x Roast Raptor
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21511),	-- Ahn'Qiraj War Effort Supplies [Level 30]
 						},
@@ -522,10 +628,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8526,	-- The Alliance Needs Roast Raptor!
 						qg = 15456,	-- Sarah Sadwhistle <Roast Raptor Collector>
 						coord = { 72.1, 69.6, IRONFORGE },
-						cost = { { "i", 12210, 20 } },	-- Roast Raptor
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Roast Raptor
+								cost = {{ "i", 12210, 20 }},	-- 20x Roast Raptor
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21511),	-- Ahn'Qiraj War Effort Supplies [Level 30]
 						},
@@ -533,9 +641,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8522, {	-- The Alliance Needs Runecloth Bandages!
 						qg = 15453,	-- Keeper Moonshade <Runecloth Bandage Collector>
 						coord = { 55.7, 75.9, IRONFORGE },
-						cost = { { "i", 14529, 20 } },	-- Runecloth Bandage
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Runecloth Bandage
+								cost = {{ "i", 14529, 20 }},	-- 20x Runecloth Bandage
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
@@ -544,10 +654,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8522,	-- The Alliance Needs Runecloth Bandages!
 						qg = 15453,	-- Keeper Moonshade <Runecloth Bandage Collector>
 						coord = { 55.7, 75.9, IRONFORGE },
-						cost = { { "i", 14529, 20 } },	-- Runecloth Bandage
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Runecloth Bandage
+								cost = {{ "i", 14529, 20 }},	-- 20x Runecloth Bandage
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
@@ -555,9 +667,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8520, {	-- The Alliance Needs Silk Bandages!
 						qg = 15452,	-- Nurse Stonefield <Silk Bandage Collector>
 						coord = { 57.6, 75.8, IRONFORGE },
-						cost = { { "i", 6450, 20 } },	-- Silk Bandage
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Silk Bandage
+								cost = {{ "i", 6450, 20 }},	-- 20x Silk Bandage
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21511),	-- Ahn'Qiraj War Effort Supplies [Level 30]
 						},
@@ -566,10 +680,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8520,	-- The Alliance Needs Silk Bandages!
 						qg = 15452,	-- Nurse Stonefield <Silk Bandage Collector>
 						coord = { 57.6, 75.8, IRONFORGE },
-						cost = { { "i", 6450, 20 } },	-- Silk Bandage
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Silk Bandage
+								cost = {{ "i", 6450, 20 }},	-- 20x Silk Bandage
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21511),	-- Ahn'Qiraj War Effort Supplies [Level 30]
 						},
@@ -577,9 +693,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8528, {	-- The Alliance Needs Spotted Yellowtail!
 						qg = 15457,	-- Huntress Swiftriver <Spotted Yellowtail Collector>
 						coord = { 73.0, 68.5, IRONFORGE },
-						cost = { { "i", 6887, 20 } },	-- Spotted Yellowtail
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Spotted Yellowtail
+								cost = {{ "i", 6887, 20 }},	-- 20x Spotted Yellowtail
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -588,10 +706,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8528,	-- The Alliance Needs Spotted Yellowtail!
 						qg = 15457,	-- Huntress Swiftriver <Spotted Yellowtail Collector>
 						coord = { 73.0, 68.5, IRONFORGE },
-						cost = { { "i", 6887, 20 } },	-- Spotted Yellowtail
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Spotted Yellowtail
+								cost = {{ "i", 6887, 20 }},	-- 20x Spotted Yellowtail
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -599,9 +719,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8503, {	-- The Alliance Needs Stranglekelp!
 						qg = 15434,	-- Private Draxlegauge <Stranglekelp Collector>
 						coord = { 70.3, 74.3, IRONFORGE },
-						cost = { { "i", 3820, 20 } },	-- Stranglekelp
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Stranglekelp
+								cost = {{ "i", 3820, 20 }},	-- 20x Stranglekelp
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21510),	-- Ahn'Qiraj War Effort Supplies [Level 20]
 						},
@@ -610,10 +732,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8503,	-- The Alliance Needs Stranglekelp!
 						qg = 15434,	-- Private Draxlegauge <Stranglekelp Collector>
 						coord = { 70.3, 74.3, IRONFORGE },
-						cost = { { "i", 3820, 20 } },	-- Stranglekelp
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Stranglekelp
+								cost = {{ "i", 3820, 20 }},	-- 20x Stranglekelp
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21510),	-- Ahn'Qiraj War Effort Supplies [Level 20]
 						},
@@ -621,9 +745,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8515, {	-- The Alliance Needs Thick Leather!
 						qg = 15450,	-- Marta Finespindle <Thick Leather Collector>
 						coord = { 57.1, 75.0, IRONFORGE },
-						cost = { { "i", 4304, 10 } },	-- Thick Leather
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/10 Thick Leather
+								cost = {{ "i", 4304, 10 }},	-- 10x Thick Leather
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -632,10 +758,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8515,	-- The Alliance Needs Thick Leather!
 						qg = 15450,	-- Marta Finespindle <Thick Leather Collector>
 						coord = { 57.1, 75.0, IRONFORGE },
-						cost = { { "i", 4304, 10 } },	-- Thick Leather
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/10 Thick Leather
+								cost = {{ "i", 4304, 10 }},	-- 10x Thick Leather
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -643,9 +771,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8499, {	-- The Alliance Needs Thorium Bars!
 						qg = 15432,	-- Dame Twinbraid <Thorium Bar Collector>
 						coord = { 63.9, 68.2, IRONFORGE },
-						cost = { { "i", 12359, 20 } },	-- Thorium Bar
 						races = ALLIANCE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Thorium Bar
+								cost = {{ "i", 12359, 20 }},	-- 20x Thorium Bar
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
@@ -654,10 +784,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8499,	-- The Alliance Needs Thorium Bars!
 						qg = 15432,	-- Dame Twinbraid <Thorium Bar Collector>
 						coord = { 63.9, 68.2, IRONFORGE },
-						cost = { { "i", 12359, 20 } },	-- Thorium Bar
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Thorium Bar
+								cost = {{ "i", 12359, 20 }},	-- 20x Thorium Bar
+							}),
 							i(21436),	-- Alliance Commendation Signet
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
@@ -695,9 +827,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 42.5, 38.7, ORGRIMMAR },
 							{ 30.0, 72.2, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 1 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Horde Commendation Signet
+								cost = {{ "i", 21438, 1 }},	-- Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8840, {	-- One Commendation Signet (2/2) [Orgrimmar]
 						description = "Grants 5 reputation with Orgrimmar",
@@ -710,9 +846,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 42.5, 38.7, ORGRIMMAR },
 							{ 30.0, 72.2, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 1 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Horde Commendation Signet
+								cost = {{ "i", 21438, 1 }},	-- Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8816, {	-- One Commendation Signet (1/2) [Undercity]
 						description = "Grants 5 reputation with Undercity",
@@ -724,9 +864,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 61.9, 45.3, UNDERCITY },
 							{ 28.8, 65.7, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 1 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Horde Commendation Signet
+								cost = {{ "i", 21438, 1 }},	-- Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8832, {	-- One Commendation Signet (2/2) [Undercity]
 						description = "Grants 5 reputation with Undercity",
@@ -739,9 +883,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 61.9, 45.3, UNDERCITY },
 							{ 28.8, 65.7, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 1 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Horde Commendation Signet
+								cost = {{ "i", 21438, 1 }},	-- Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8817, {	-- One Commendation Signet (1/2) [Thunder Bluff]
 						description = "Grants 5 reputation with Thunder Bluff",
@@ -753,9 +901,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 42.4, 57.0, THUNDER_BLUFF },
 							{ 33.1, 71.5, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 1 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Horde Commendation Signet
+								cost = {{ "i", 21438, 1 }},	-- Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8842, {	-- One Commendation Signet (2/2) [Thunder Bluff]
 						description = "Grants 5 reputation with Thunder Bluff",
@@ -768,9 +920,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 42.4, 57.0, THUNDER_BLUFF },
 							{ 33.1, 71.5, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 1 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Horde Commendation Signet
+								cost = {{ "i", 21438, 1 }},	-- Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8818, {	-- One Commendation Signet (1/2) [Darkspear]
 						description = "Grants 5 reputation with Darkspear",
@@ -782,9 +938,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 33.4, 75.4, ORGRIMMAR },
 							{ 46.3, 35.1, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 1 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Horde Commendation Signet
+								cost = {{ "i", 21438, 1 }},	-- Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8844, {	-- One Commendation Signet (2/2) [Darkspear]
 						description = "Grants 5 reputation with Darkspear",
@@ -797,9 +957,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 33.4, 75.4, ORGRIMMAR },
 							{ 46.3, 35.1, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 1 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Horde Commendation Signet
+								cost = {{ "i", 21438, 1 }},	-- Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8823, {	-- Ten Commendation Signets (1/2) [Orgrimmar]
 						description = "Grants 150 reputation with Orgrimmar",
@@ -811,9 +975,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 42.5, 38.7, ORGRIMMAR },
 							{ 30.0, 72.2, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 10 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Horde Commendation Signet
+								cost = {{ "i", 21438, 10 }},	-- 10x Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8841, {	-- Ten Commendation Signets (2/2) [Orgrimmar]
 						description = "Grants 150 reputation with Orgrimmar",
@@ -826,9 +994,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 42.5, 38.7, ORGRIMMAR },
 							{ 30.0, 72.2, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 10 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Horde Commendation Signet
+								cost = {{ "i", 21438, 10 }},	-- 10x Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8824, {	-- Ten Commendation Signets (1/2) [Undercity]
 						description = "Grants 150 reputation with Undercity",
@@ -840,9 +1012,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 61.9, 45.3, UNDERCITY },
 							{ 28.8, 65.7, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 10 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Horde Commendation Signet
+								cost = {{ "i", 21438, 10 }},	-- 10x Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8833, {	-- Ten Commendation Signets (2/2) [Undercity]
 						description = "Grants 150 reputation with Undercity",
@@ -855,9 +1031,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 61.9, 45.3, UNDERCITY },
 							{ 28.8, 65.7, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 10 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Horde Commendation Signet
+								cost = {{ "i", 21438, 10 }},	-- 10x Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8825, {	-- Ten Commendation Signets (1/2) [Thunder Bluff]
 						description = "Grants 150 reputation with Thunder Bluff",
@@ -869,9 +1049,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 42.4, 57.0, THUNDER_BLUFF },
 							{ 33.1, 71.5, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 10 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Horde Commendation Signet
+								cost = {{ "i", 21438, 10 }},	-- 10x Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8843, {	-- Ten Commendation Signets (2/2) [Thunder Bluff]
 						description = "Grants 150 reputation with Thunder Bluff",
@@ -884,9 +1068,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 42.4, 57.0, THUNDER_BLUFF },
 							{ 33.1, 71.5, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 10 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Horde Commendation Signet
+								cost = {{ "i", 21438, 10 }},	-- 10x Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8826, {	-- Ten Commendation Signets (1/2) [Darkspear]
 						description = "Grants 150 reputation with Darkspear",
@@ -898,9 +1086,13 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 33.4, 75.4, ORGRIMMAR },
 							{ 46.3, 35.1, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 10 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Horde Commendation Signet
+								cost = {{ "i", 21438, 10 }},	-- 10x Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8845, {	-- Ten Commendation Signets (2/2) [Darkspear]
 						description = "Grants 150 reputation with Darkspear",
@@ -913,71 +1105,87 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 							{ 33.4, 75.4, ORGRIMMAR },
 							{ 46.3, 35.1, ORGRIMMAR },
 						},
-						cost = { { "i", 21438, 10 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
+						groups = {
+							objective(1, {	-- 0/10 Horde Commendation Signet
+								cost = {{ "i", 21438, 10 }},	-- 10x Horde Commendation Signet
+							}),
+						},
 					}),
 					q(8851, {	-- Five Signets for War Supplies
 						qg = 15700,	-- Warlord Gorchuk <War Effort Commander>
 						coord = { 30.3, 67.6, ORGRIMMAR },
-						cost = { { "i", 21438, 5 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 10,
 						groups = {
+							objective(1, {	-- 0/5 Horde Commendation Signet
+								cost = {{ "i", 21438, 5 }},	-- 5x Horde Commendation Signet
+							}),
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
 					}),
 					q(8852, {	-- Ten Signets for War Supplies
 						qg = 15700,	-- Warlord Gorchuk <War Effort Commander>
 						coord = { 30.3, 67.6, ORGRIMMAR },
-						cost = { { "i", 21438, 10 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 20,
 						groups = {
+							objective(1, {	-- 0/10 Horde Commendation Signet
+								cost = {{ "i", 21438, 10 }},	-- 10x Horde Commendation Signet
+							}),
 							i(21510),	-- Ahn'Qiraj War Effort Supplies [Level 20]
 						},
 					}),
 					q(8853, {	-- Fifteen Signets for War Supplies
 						qg = 15700,	-- Warlord Gorchuk <War Effort Commander>
 						coord = { 30.3, 67.6, ORGRIMMAR },
-						cost = { { "i", 21438, 15 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 30,
 						groups = {
+							objective(1, {	-- 0/15 Horde Commendation Signet
+								cost = {{ "i", 21438, 15 }},	-- 15x Horde Commendation Signet
+							}),
 							i(21511),	-- Ahn'Qiraj War Effort Supplies [Level 30]
 						},
 					}),
 					q(8854, {	-- Twenty Signets for War Supplies
 						qg = 15700,	-- Warlord Gorchuk <War Effort Commander>
 						coord = { 30.3, 67.6, ORGRIMMAR },
-						cost = { { "i", 21438, 20 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 40,
 						groups = {
+							objective(1, {	-- 0/20 Horde Commendation Signet
+								cost = {{ "i", 21438, 20 }},	-- 20x Horde Commendation Signet
+							}),
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
 					}),
 					q(8855, {	-- Thirty Signets for War Supplies
 						qg = 15700,	-- Warlord Gorchuk <War Effort Commander>
 						coord = { 30.3, 67.6, ORGRIMMAR },
-						cost = { { "i", 21438, 30 } },	-- Horde Commendation Signet
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 50,
 						groups = {
+							objective(1, {	-- 0/30 Horde Commendation Signet
+								cost = {{ "i", 21438, 30 }},	-- 30x Horde Commendation Signet
+							}),
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
 					}),
 					q(8615, {	-- The Horde Needs Baked Salmon!
 						qg = 15535,	-- Chief Sharpclaw <Baked Salmon Collector>
 						coord = { 28.8, 67.8, ORGRIMMAR },
-						cost = { { "i", 13935, 20 } },	-- Baked Salmon
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Baked Salmon
+								cost = {{ "i", 13935, 20 }},	-- 20x Baked Salmon
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
@@ -986,10 +1194,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8615,	-- The Horde Needs Baked Salmon!
 						qg = 15535,	-- Chief Sharpclaw <Baked Salmon Collector>
 						coord = { 28.8, 67.8, ORGRIMMAR },
-						cost = { { "i", 13935, 20 } },	-- Baked Salmon
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Baked Salmon
+								cost = {{ "i", 13935, 20 }},	-- 20x Baked Salmon
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
@@ -997,9 +1207,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8532, {	-- The Horde Needs Copper Bars!
 						qg = 15459,	-- Miner Cromwell <Copper Bar Collector>
 						coord = { 31.1, 66.1, ORGRIMMAR },
-						cost = { { "i", 2840, 20 } },	-- Copper Bar
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Copper Bar
+								cost = {{ "i", 2840, 20 }},	-- 20x Copper Bar
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
@@ -1008,10 +1220,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8532,	-- The Horde Needs Copper Bars!
 						qg = 15459,	-- Miner Cromwell <Copper Bar Collector>
 						coord = { 31.1, 66.1, ORGRIMMAR },
-						cost = { { "i", 2840, 20 } },	-- Copper Bar
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Copper Bar
+								cost = {{ "i", 2840, 20 }},	-- 20x Copper Bar
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
@@ -1019,9 +1233,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8580, {	-- The Horde Needs Firebloom!
 						qg = 15508,	-- Batrider Pele'keiki <Firebloom Collector>
 						coord = { 32.8, 70.4, ORGRIMMAR },
-						cost = { { "i", 4625, 20 } },	-- Firebloom
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Firebloom
+								cost = {{ "i", 4625, 20 }},	-- 20x Firebloom
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21511),	-- Ahn'Qiraj War Effort Supplies [Level 30]
 						},
@@ -1030,10 +1246,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8580,	-- The Horde Needs Firebloom!
 						qg = 15508,	-- Batrider Pele'keiki <Firebloom Collector>
 						coord = { 32.8, 70.4, ORGRIMMAR },
-						cost = { { "i", 4625, 20 } },	-- Firebloom
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Firebloom
+								cost = {{ "i", 4625, 20 }},	-- 20x Firebloom
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21511),	-- Ahn'Qiraj War Effort Supplies [Level 30]
 						},
@@ -1041,9 +1259,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8588, {	-- The Horde Needs Heavy Leather!
 						qg = 15515,	-- Skinner Jamani <Heavy Leather Collector>
 						coord = { 36.0, 73.4, ORGRIMMAR },
-						cost = { { "i", 4234, 10 } },	-- Heavy Leather
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/10 Heavy Leather
+								cost = {{ "i", 4234, 10 }},	-- 10x Heavy Leather
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21511),	-- Ahn'Qiraj War Effort Supplies [Level 30]
 						},
@@ -1052,10 +1272,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8588,	-- The Horde Needs Heavy Leather!
 						qg = 15515,	-- Skinner Jamani <Heavy Leather Collector>
 						coord = { 36.0, 73.4, ORGRIMMAR },
-						cost = { { "i", 4234, 10 } },	-- Heavy Leather
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/10 Heavy Leather
+								cost = {{ "i", 4234, 10 }},	-- 10x Heavy Leather
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21511),	-- Ahn'Qiraj War Effort Supplies [Level 30]
 						},
@@ -1063,9 +1285,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8611, {	-- The Horde Needs Lean Wolf Steaks!
 						qg = 15533,	-- Bloodguard Rawtar <Lean Wolf Steak Collector>
 						coord = { 29.5, 68.8, ORGRIMMAR },
-						cost = { { "i", 12209, 20 } },	-- Lean Wolf Steak
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Lean Wolf Steak
+								cost = {{ "i", 12209, 20 }},	-- 20x Lean Wolf Steak
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21510),	-- Ahn'Qiraj War Effort Supplies [Level 20]
 						},
@@ -1074,10 +1298,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8611,	-- The Horde Needs Lean Wolf Steaks!
 						qg = 15533,	-- Bloodguard Rawtar <Lean Wolf Steak Collector>
 						coord = { 29.5, 68.8, ORGRIMMAR },
-						cost = { { "i", 12209, 20 } },	-- Lean Wolf Steak
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Lean Wolf Steak
+								cost = {{ "i", 12209, 20 }},	-- 20x Lean Wolf Steak
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21510),	-- Ahn'Qiraj War Effort Supplies [Level 20]
 						},
@@ -1085,9 +1311,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8607, {	-- The Horde Needs Mageweave Bandages!
 						qg = 15529,	-- Lady Callow <Mageweave Bandage Collector>
 						coord = { 31.3, 75.1, ORGRIMMAR },
-						cost = { { "i", 8544, 20 } },	-- Mageweave Bandage
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Mageweave Bandage
+								cost = {{ "i", 8544, 20 }},	-- 20x Mageweave Bandage
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -1096,10 +1324,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8607,	-- The Horde Needs Mageweave Bandages!
 						qg = 15529,	-- Lady Callow <Mageweave Bandage Collector>
 						coord = { 31.3, 75.1, ORGRIMMAR },
-						cost = { { "i", 8544, 20 } },	-- Mageweave Bandage
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Mageweave Bandage
+								cost = {{ "i", 8544, 20 }},	-- 20x Mageweave Bandage
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -1107,9 +1337,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8545, {	-- The Horde Needs Mithril Bars!
 						qg = 15469,	-- Senior Sergeant T'kelah <Mithril Bar Collector>
 						coord = { 31.5, 66.8, ORGRIMMAR },
-						cost = { { "i", 3860, 20 } },	-- Mithril Bar
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Mithril Bar
+								cost = {{ "i", 3860, 20 }},	-- 20x Mithril Bar
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -1118,10 +1350,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8545,	-- The Horde Needs Mithril Bars!
 						qg = 15469,	-- Senior Sergeant T'kelah <Mithril Bar Collector>
 						coord = { 31.5, 66.8, ORGRIMMAR },
-						cost = { { "i", 3860, 20 } },	-- Mithril Bar
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Mithril Bar
+								cost = {{ "i", 3860, 20 }},	-- 20x Mithril Bar
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -1129,9 +1363,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8549, {	-- The Horde Needs Peacebloom!
 						qg = 15477,	-- Herbalist Proudfeather <Peacebloom Collector>
 						coord = { 33.3, 69.6, ORGRIMMAR },
-						cost = { { "i", 2447, 20 } },	-- Peacebloom
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Peacebloom
+								cost = {{ "i", 2447, 20 }},	-- 20x Peacebloom
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
@@ -1140,10 +1376,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8549,	-- The Horde Needs Peacebloom!
 						qg = 15477,	-- Herbalist Proudfeather <Peacebloom Collector>
 						coord = { 33.3, 69.6, ORGRIMMAR },
-						cost = { { "i", 2447, 20 } },	-- Peacebloom
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Peacebloom
+								cost = {{ "i", 2447, 20 }},	-- 20x Peacebloom
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21509),	-- Ahn'Qiraj War Effort Supplies [Level 10]
 						},
@@ -1151,9 +1389,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8582, {	-- The Horde Needs Purple Lotus!
 						qg = 15512,	-- Apothecary Jezel <Purple Lotus Collector>
 						coord = { 32.8, 68.7, ORGRIMMAR },
-						cost = { { "i", 8831, 20 } },	-- Purple Lotus
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Purple Lotus
+								cost = {{ "i", 8831, 20 }},	-- 20x Purple Lotus
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -1162,10 +1402,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8582,	-- The Horde Needs Purple Lotus!
 						qg = 15512,	-- Apothecary Jezel <Purple Lotus Collector>
 						coord = { 32.8, 68.7, ORGRIMMAR },
-						cost = { { "i", 8831, 20 } },	-- Purple Lotus
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Purple Lotus
+								cost = {{ "i", 8831, 20 }},	-- 20x Purple Lotus
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -1173,9 +1415,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8600, {	-- The Horde Needs Rugged Leather!
 						qg = 15525,	-- Doctor Serratus <Rugged Leather Collector>
 						coord = { 35.1, 72.6, ORGRIMMAR },
-						cost = { { "i", 8170, 10 } },	-- Rugged Leather
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/10 Rugged Leather
+								cost = {{ "i", 8170, 10 }},	-- 10x Rugged Leather
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
@@ -1184,10 +1428,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8600,	-- The Horde Needs Rugged Leather!
 						qg = 15525,	-- Doctor Serratus <Rugged Leather Collector>
 						coord = { 35.1, 72.6, ORGRIMMAR },
-						cost = { { "i", 8170, 10 } },	-- Rugged Leather
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/10 Rugged Leather
+								cost = {{ "i", 8170, 10 }},	-- 10x Rugged Leather
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
@@ -1195,9 +1441,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8609, {	-- The Horde Needs Runecloth Bandages!
 						qg = 15532,	-- Stoneguard Clayhoof <Runecloth Bandage Collector>
 						coord = { 32.2, 75.3, ORGRIMMAR },
-						cost = { { "i", 14529, 20 } },	-- Runecloth Bandage
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Runecloth Bandage
+								cost = {{ "i", 14529, 20 }},	-- 20x Runecloth Bandage
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
@@ -1206,10 +1454,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8609,	-- The Horde Needs Runecloth Bandages!
 						qg = 15532,	-- Stoneguard Clayhoof <Runecloth Bandage Collector>
 						coord = { 32.2, 75.3, ORGRIMMAR },
-						cost = { { "i", 14529, 20 } },	-- Runecloth Bandage
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Runecloth Bandage
+								cost = {{ "i", 14529, 20 }},	-- 20x Runecloth Bandage
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21513),	-- Ahn'Qiraj War Effort Supplies [Level 50]
 						},
@@ -1217,9 +1467,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8613, {	-- The Horde Needs Spotted Yellowtail!
 						qg = 15534,	-- Fisherman Lin'do <Spotted Yellowtail Collector>
 						coord = { 29.0, 68.5, ORGRIMMAR },
-						cost = { { "i", 6887, 20 } },	-- Spotted Yellowtail
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Spotted Yellowtail
+								cost = {{ "i", 6887, 20 }},	-- 20x Spotted Yellowtail
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -1228,10 +1480,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8613,	-- The Horde Needs Spotted Yellowtail!
 						qg = 15534,	-- Fisherman Lin'do <Spotted Yellowtail Collector>
 						coord = { 29.0, 68.5, ORGRIMMAR },
-						cost = { { "i", 6887, 20 } },	-- Spotted Yellowtail
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Spotted Yellowtail
+								cost = {{ "i", 6887, 20 }},	-- 20x Spotted Yellowtail
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -1239,9 +1493,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8590, {	-- The Horde Needs Thick Leather!
 						qg = 15522,	-- Sergeant Umala <Thick Leather Collector>
 						coord = { 34.0, 72.7, ORGRIMMAR },
-						cost = { { "i", 4304, 10 } },	-- Thick Leather
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/10 Thick Leather
+								cost = {{ "i", 4304, 10 }},	-- 10x Thick Leather
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -1250,10 +1506,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8590,	-- The Horde Needs Thick Leather!
 						qg = 15522,	-- Sergeant Umala <Thick Leather Collector>
 						coord = { 34.0, 72.7, ORGRIMMAR },
-						cost = { { "i", 4304, 10 } },	-- Thick Leather
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/10 Thick Leather
+								cost = {{ "i", 4304, 10 }},	-- 10x Thick Leather
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21512),	-- Ahn'Qiraj War Effort Supplies [Level 40]
 						},
@@ -1261,9 +1519,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8542, {	-- The Horde Needs Tin Bars!
 						qg = 15460,	-- Grunt Maug <Tin Bar Collector>
 						coord = { 30.9, 65.4, ORGRIMMAR },
-						cost = { { "i", 3576, 20 } },	-- Tin Bar
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Tin Bar
+								cost = {{ "i", 3576, 20 }},	-- 20x Tin Bar
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21510),	-- Ahn'Qiraj War Effort Supplies [Level 20]
 						},
@@ -1272,10 +1532,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8542,	-- The Horde Needs Tin Bars!
 						qg = 15460,	-- Grunt Maug <Tin Bar Collector>
 						coord = { 30.9, 65.4, ORGRIMMAR },
-						cost = { { "i", 3576, 20 } },	-- Tin Bar
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Tin Bar
+								cost = {{ "i", 3576, 20 }},	-- 20x Tin Bar
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21510),	-- Ahn'Qiraj War Effort Supplies [Level 20]
 						},
@@ -1283,9 +1545,11 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					q(8604, {	-- The Horde Needs Wool Bandages!
 						qg = 15528,	-- Healer Longrunner <Wool Bandage Collector>
 						coord = { 31.2, 74.1, ORGRIMMAR },
-						cost = { { "i", 3530, 20 } },	-- Wool Bandage
 						races = HORDE_ONLY,
 						groups = {
+							objective(1, {	-- 0/20 Wool Bandage
+								cost = {{ "i", 3530, 20 }},	-- 20x Wool Bandage
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21510),	-- Ahn'Qiraj War Effort Supplies [Level 20]
 						},
@@ -1294,10 +1558,12 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 						sourceQuest = 8604,	-- The Horde Needs Wool Bandages!
 						qg = 15528,	-- Healer Longrunner <Wool Bandage Collector>
 						coord = { 31.2, 74.1, ORGRIMMAR },
-						cost = { { "i", 3530, 20 } },	-- Wool Bandage
 						races = HORDE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Wool Bandage
+								cost = {{ "i", 3530, 20 }},	-- 20x Wool Bandage
+							}),
 							i(21438),	-- Horde Commendation Signet
 							i(21510),	-- Ahn'Qiraj War Effort Supplies [Level 20]
 						},
@@ -1324,7 +1590,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 			}),
 			applyclassicphase(PHASE_FIVE_WAR, n(QUESTS, {
 				q(8857, {	-- Secrets of the Colossus - Ashi
-					provider = { "i", 21534 },	-- Colossus of Ashi's Husk
+					qs = 21534,	-- Colossus of Ashi's Husk (QS!)
 					cr = 15742,	-- Colossus of Ashi
 					lvl = 51,
 					groups = {
@@ -1332,7 +1598,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					},
 				}),
 				q(8858, {	-- Secrets of the Colossus - Regal
-					provider = { "i", 21535 },	-- Colossus of Regal's Husk
+					qs = 21535,	-- Colossus of Regal's Husk (QS!)
 					cr = 15741,	-- Colossus of Regal
 					lvl = 51,
 					groups = {
@@ -1340,7 +1606,7 @@ root(ROOTS.WorldEvents, n(THE_AHNQIRAJ_WAR_EFFORT,
 					},
 				}),
 				q(8859, {	-- Secrets of the Colossus - Zora
-					provider = { "i", 21533 },	-- Colossus of Zora's Husk
+					qs = 21533,	-- Colossus of Zora's Husk (QS!)
 					cr = 15740,	-- Colossus of Zora
 					lvl = 51,
 					groups = {

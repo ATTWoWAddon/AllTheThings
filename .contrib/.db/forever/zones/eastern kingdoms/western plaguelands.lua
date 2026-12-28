@@ -241,10 +241,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 			},
 			q(5021, {	-- Better Late Than Never (1/2)
-				providers = {
-					{ "n",  10778 },	-- Janice Felstone
-					{ "o", 175894 },	-- Janice's Parcel
-				},
+				qg = 10778,	-- Janice Felstone
+				provider = { "o", 175894 },	-- Janice's Parcel
 				coord = { 38.4, 54.0, MAP.WESTERN_PLAGUELANDS },
 				lvl = 50,
 			}),
@@ -301,9 +299,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 					5524,	-- Chromatic Mantle of the Dawn
 				},
 				minReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
-				cost = { { "i", 12844, 25 } },	-- Argent Dawn Valor Token
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/25 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 25 }},	-- Argent Dawn Valor Token
+					}),
 					i(18182),	-- Chromatic Mantle of the Dawn
 				},
 			},
@@ -335,10 +335,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 					qg = 10839,	-- Argent Officer Garush
 					coord = { 83.2, 68.4, MAP.TIRISFAL_GLADES },
 				}),
-				cost = { { "i", 12843, 1 } },	-- Corruptor's Scourgestone
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/1 Corruptor's Scourgestone
+						cost = {{ "i", 12843, 1 }},	-- Corruptor's Scourgestone
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			},
@@ -353,7 +355,28 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 							{ "i",  12638 },	-- Andorhal Watch
 							{ "o", 175802 },	-- Small Lockbox
 						},
-						coord = { 41.3, 69.8, MAP.WESTERN_PLAGUELANDS },
+						coords = {
+							{ 38.3, 69.4, MAP.WESTERN_PLAGUELANDS },
+							{ 38.8, 68.1, MAP.WESTERN_PLAGUELANDS },
+							{ 40.3, 68.2, MAP.WESTERN_PLAGUELANDS },
+							{ 40.4, 66.4, MAP.WESTERN_PLAGUELANDS },
+							{ 40.9, 67.2, MAP.WESTERN_PLAGUELANDS },
+							{ 41.3, 69.8, MAP.WESTERN_PLAGUELANDS },
+							{ 41.8, 73.4, MAP.WESTERN_PLAGUELANDS },
+							{ 41.9, 72.3, MAP.WESTERN_PLAGUELANDS },
+							{ 42.3, 68.8, MAP.WESTERN_PLAGUELANDS },
+							{ 42.7, 69.7, MAP.WESTERN_PLAGUELANDS },
+							{ 42.8, 73.9, MAP.WESTERN_PLAGUELANDS },
+							{ 42.9, 68.4, MAP.WESTERN_PLAGUELANDS },
+							{ 43.5, 73.6, MAP.WESTERN_PLAGUELANDS },
+							{ 44.7, 70.4, MAP.WESTERN_PLAGUELANDS },
+							{ 44.8, 72.8, MAP.WESTERN_PLAGUELANDS },
+							{ 45.0, 65.8, MAP.WESTERN_PLAGUELANDS },
+							{ 45.1, 73.7, MAP.WESTERN_PLAGUELANDS },
+							{ 46.4, 73.1, MAP.WESTERN_PLAGUELANDS },
+							{ 46.7, 66.4, MAP.WESTERN_PLAGUELANDS },
+							{ 48.7, 69.7, MAP.WESTERN_PLAGUELANDS },
+						},
 					}),
 					i(12650),	-- Attuned Dampener
 				},
@@ -370,7 +393,28 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 							{ "i",  12638 },	-- Andorhal Watch
 							{ "o", 175802 },	-- Small Lockbox
 						},
-						coord = { 41.3, 69.8, MAP.WESTERN_PLAGUELANDS },
+						coords = {
+							{ 38.3, 69.4, MAP.WESTERN_PLAGUELANDS },
+							{ 38.8, 68.1, MAP.WESTERN_PLAGUELANDS },
+							{ 40.3, 68.2, MAP.WESTERN_PLAGUELANDS },
+							{ 40.4, 66.4, MAP.WESTERN_PLAGUELANDS },
+							{ 40.9, 67.2, MAP.WESTERN_PLAGUELANDS },
+							{ 41.3, 69.8, MAP.WESTERN_PLAGUELANDS },
+							{ 41.8, 73.4, MAP.WESTERN_PLAGUELANDS },
+							{ 41.9, 72.3, MAP.WESTERN_PLAGUELANDS },
+							{ 42.3, 68.8, MAP.WESTERN_PLAGUELANDS },
+							{ 42.7, 69.7, MAP.WESTERN_PLAGUELANDS },
+							{ 42.8, 73.9, MAP.WESTERN_PLAGUELANDS },
+							{ 42.9, 68.4, MAP.WESTERN_PLAGUELANDS },
+							{ 43.5, 73.6, MAP.WESTERN_PLAGUELANDS },
+							{ 44.7, 70.4, MAP.WESTERN_PLAGUELANDS },
+							{ 44.8, 72.8, MAP.WESTERN_PLAGUELANDS },
+							{ 45.0, 65.8, MAP.WESTERN_PLAGUELANDS },
+							{ 45.1, 73.7, MAP.WESTERN_PLAGUELANDS },
+							{ 46.4, 73.1, MAP.WESTERN_PLAGUELANDS },
+							{ 46.7, 66.4, MAP.WESTERN_PLAGUELANDS },
+							{ 48.7, 69.7, MAP.WESTERN_PLAGUELANDS },
+						},
 					}),
 					i(12650),	-- Attuned Dampener
 				},
@@ -382,22 +426,32 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 				provider = { "o", 177289 },	-- Scourge Cauldron
 				coord = { 46.2, 52.0, MAP.WESTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13356, 5 },	-- Somatic Intensifier
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/5 Somatic Intensifier
+						cost = {{ "i", 13356, 5 }},	-- 5x Somatic Intensifier
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			q(8414, {	-- Dispelling Evil
 				sourceQuest = 8415,	-- Chillwind Point [TBC+] / Chillwind Camp
 				qg = 10838,	-- Commander Ashlam Valorfist
 				coord = { 42.8, 84.0, MAP.WESTERN_PLAGUELANDS },
-				cost = { { "i", 12840, 20 } },	-- Minion's Scourgestone
 				classes = { PALADIN },
 				races = ALLIANCE_PALADINS,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Minion's Scourgestone
+						cost = {{ "i", 12840, 20 }},	-- 20x Minion's Scourgestone
+					}),
+				},
 			}),
 			q(5218, {	-- Felstone Field Cauldron
 				sourceQuests = {
@@ -406,13 +460,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 				provider = { "o", 176361 },	-- Scourge Cauldron
 				coord = { 37.2, 56.9, MAP.WESTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13357, 6 },	-- Osseous Agitator
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/6 Osseous Agitator
+						cost = {{ "i", 13357, 6 }},	-- 6x Osseous Agitator
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			q(5227, {	-- Gahrron's Withering Cauldron
 				sourceQuests = {
@@ -421,13 +481,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 				provider = { "o", 176392 },	-- Scourge Cauldron
 				coord = { 62.5, 58.6, MAP.WESTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13354, 4 },	-- Ectoplasmic Resonator
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/4 Ectoplasmic Resonator
+						cost = {{ "i", 13354, 4 }},	-- 4x Ectoplasmic Resonator
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			{	-- Glyphed Oaken Branch
 				allianceQuestData = q(4986, {	-- Glyphed Oaken Branch [A]
@@ -492,10 +558,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 					qg = 10839,	-- Argent Officer Garush
 					coord = { 83.2, 68.4, MAP.TIRISFAL_GLADES },
 				}),
-				cost = { { "i", 12841, 10 } },	-- Invader's Scourgestone
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/10 Invader's Scourgestone
+						cost = {{ "i", 12841, 10 }},	-- Invader's Scourgestone
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			},
@@ -541,8 +609,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 					coord = { 83.2, 68.2, MAP.TIRISFAL_GLADES },
 				}),
 				minReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
-				cost = { { "i", 12844, 10 } },	-- Argent Dawn Valor Token
 				lvl = 55,
+				groups = {
+					objective(1, {	-- 0/10 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 10 }},	-- Argent Dawn Valor Token
+					}),
+				},
 			},
 			{	-- Minion's Scourgestones
 				allianceQuestData = q(5402, {	-- Minion's Scourgestones [A]
@@ -553,10 +625,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 					qg = 10839,	-- Argent Officer Garush
 					coord = { 83.2, 68.4, MAP.TIRISFAL_GLADES },
 				}),
-				cost = { { "i", 12840, 20 } },	-- Minion's Scourgestone
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Minion's Scourgestone
+						cost = {{ "i", 12840, 20 }},	-- Minion's Scourgestone
+					}),
 					i(12844),	-- Argent Dawn Valor Token
 				},
 			},
@@ -872,9 +946,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Good Luck Charm
 						provider = { "i", 12723 },	-- Good Luck Charm
+					}),
+					i(12723, {	-- Good Luck Charm (QI!)
 						cost = {
-							{ "i", 12721, 1 },	-- Good Luck Half-Charm
-							{ "i", 12722, 1 },	-- Good Luck Other-Half-Charm
+							{ "i", 12721, 1 },	-- 1x Good Luck Half-Charm
+							{ "i", 12722, 1 },	-- 1x Good Luck Other-Half-Charm
 						},
 					}),
 					i(13473),	-- Felstone Good Luck Charm
@@ -928,18 +1004,38 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 				provider = { "o", 176393 },	-- Scourge Cauldron
 				coord = { 53.0, 65.7, MAP.WESTERN_PLAGUELANDS },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13356, 5 },	-- Somatic Intensifier
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/5 Somatic Intensifier
+						cost = {{ "i", 13356, 5 }},	-- 5x Somatic Intensifier
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 		}),
 		n(RARES, {
 			i(12843, {	-- Corruptor's Scourgestone / Inert Corruptor's Scourgestone
 				description = "Can drop from any Undead rare mob or boss in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+			}),
+			n(1849, {	-- Dreadwhisper
+				coords = {
+					{ 60.8, 59.9, MAP.WESTERN_PLAGUELANDS },
+					{ 62.2, 57.4, MAP.WESTERN_PLAGUELANDS },
+					{ 63.0, 57.4, MAP.WESTERN_PLAGUELANDS },
+					{ 63.4, 58.2, MAP.WESTERN_PLAGUELANDS },
+					{ 63.8, 60.2, MAP.WESTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(284070, {	-- Dreadwhisper's Touch
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(1843, {	-- Foreman Jerris
 				coords = {
@@ -1210,10 +1306,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				coord = { 48.0, 49.8, MAP.WESTERN_PLAGUELANDS },
 				sourceQuest = 5058,	-- Mrs. Dalson's Diary
 				cr = 10816,	-- Wandering Skeleton
-			}),
-			i(284070, {	-- Dreadwhisper's Touch
-				cr = 1849,	-- Dreadwhisper
-				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(13354, {	-- Ectoplasmic Resonator
 				description = "These only drop from ghostly mobs in Western Plaguelands while you have Vitreous Focuser in your inventory.",

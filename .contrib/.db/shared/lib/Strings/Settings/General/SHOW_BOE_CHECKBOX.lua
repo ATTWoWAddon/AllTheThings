@@ -13,6 +13,6 @@ createLocalizationString({
 		pt = "Itens Vinculados ao Equipar/Bando de Guerra",	-- TODO: verify it.
 		ru = "БоЕ/БоА Предметы",
 		cn = "装备绑定/战团绑定物品",
-		tw = "裝備綁定/拾取綁定物品",
+		tw = "裝備綁定／戰隊綁定物品",
 	},
 })

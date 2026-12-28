@@ -99,7 +99,6 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 				sourceQuest = 8412,	-- Spirit Totem
 				qg = 6176,	-- Bath'rah the Windwatcher
 				coord = { 80.4, 66.8, MAP.ALTERAC_MOUNTAINS },
-				races = HORDE_SHAMANS,
 				classes = { SHAMAN },
 				lvl = 50,
 				groups = {
@@ -180,11 +179,9 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			}),
 			q(3446, {	-- Into the Depths
 				sourceQuest = 3444,	-- The Stone Circle
-				providers = {
-					{ "n",  7771 },	-- Marvon Rivetseeker
-					{ "i",  10466 },	-- Atal'ai Stone Circle
-					{ "o", 148836 },	-- Altar of Hakkar
-				},
+				qg = 7771,	-- Marvon Rivetseeker
+				provider = { "o", 148836 },	-- Altar of Hakkar
+				qi = 10466,	-- Atal'ai Stone Circle (PQI!)
 				coord = { 52.6, 45.8, MAP.TANARIS },
 				lvl = 46,
 			}),
@@ -239,10 +236,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			}),
 			q(3373, {	-- The Essence of Eranikus
 				description = "Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",
-				providers = {
-					{ "i",  10454 },	-- Essence of Eranikus
-					{ "o", 148512 },	-- Essence Font
-				},
+				provider = { "o", 148512 },	-- Essence Font
+				qs = 10454,	-- Essence of Eranikus (QS!)
 				lvl = 48,
 				groups = {
 					i(10455),	-- Chained Essence of Eranikus
@@ -254,9 +249,13 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 				qg = 5353,	-- Itharius
 				qs = 10589,	-- Oathstone of Ysera's Dragonflight (QS!)
 				coord = { 13.7, 71.7, MAP.SWAMP_OF_SORROWS },
-				cost = { { "i", 10455, 1 } },	-- Chained Essence of Eranikus
 				lvl = 48,
 				OnUpdate = ESSENCE_OF_ERANIKUS_PART_TWO_OnUpdate,
+				groups = {
+					objective(1, {	-- 0/1 Chained Essence of Eranikus
+						cost = {{ "i", 10455, 1 }},	-- Chained Essence of Eranikus
+					}),
+				},
 			}),
 			q(3528, {	-- The God Hakkar
 				sourceQuest = 4787,	-- The Ancient Egg
@@ -267,9 +266,11 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					objective(1, {	-- 0/1 Filled Egg of Hakkar
 						provider = { "i", 10662 },	-- Filled Egg of Hakkar
 						cr = 8443,	-- Avatar of Hakkar
+					}),
+					i(10662, {	-- Filled Egg of Hakkar (QI!)
 						cost = {
-							{ "i", 10465, 1 },	-- Egg of Hakkar
-							{ "i", 10663, 1 },	-- Essence of Hakkar
+							{ "i", 10465, 1 },	-- 1x Egg of Hakkar
+							{ "i", 10663, 1 },	-- 1x Essence of Hakkar
 						},
 					}),
 					i(10749),	-- Avenguard Helm
@@ -353,10 +354,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			}),
 			q(4146, {	-- Zapper Fuel
 				sourceQuest = 4147,	-- Marvon's Workshop
-				providers = {
-					{ "n", 8496 },	-- Liv Rizzlefix <Workshop Assistant>
-					{ "i", 11319 },	-- Unloaded Zapper
-				},
+				qg = 8496,	-- Liv Rizzlefix <Workshop Assistant>
+				qi = 11319,	-- Unloaded Zapper (PQI!)
 				coord = { 62.5, 38.7, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
 				lvl = 47,
@@ -424,10 +423,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			groups = {
 				q(3447, {	-- Secret of the Circle
 					sourceQuest = 3444,	-- The Stone Circle
-					providers = {
-						{ "n",   7771 },	-- Marvon Rivetseeker
-						{ "o", 148838 },	-- Idol of Hakkar
-					},
+					qg = 7771,	-- Marvon Rivetseeker
+					provider = { "o", 148838 },	-- Idol of Hakkar
 					coord = { 52.6, 45.8, MAP.TANARIS },
 					lvl = 46,
 					groups = {

@@ -101,6 +101,9 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/6 "Magic" Mushroom
+						provider = { "i", 69994 },	-- "Magic" Mushroom
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -127,33 +130,49 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				qg = 14728,	-- Rumstag Proudstrider
 				coord = { 43.2, 42.8, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4338, 60 } },	-- 60x Mageweave Cloth
 				races = HORDE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7823, {	-- A Donation of Runecloth
 				qg = 14728,	-- Rumstag Proudstrider
 				coord = { 43.2, 42.8, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 60 } },	-- 60x Runecloth
 				races = HORDE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7821, {	-- A Donation of Silk
 				qg = 14728,	-- Rumstag Proudstrider
 				coord = { 43.2, 42.8, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4306, 60 } },	-- 60x Silk Cloth
 				races = HORDE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7820, {	-- A Donation of Wool
 				qg = 14728,	-- Rumstag Proudstrider
 				coord = { 43.2, 42.8, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2592, 60 } },	-- 60x Wool Cloth
 				races = HORDE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(7825, {	-- Additional Runecloth [Thunder Bluff]
 				sourceQuest = 7823,	-- A Donation of Runecloth
@@ -161,10 +180,14 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				coord = { 43.2, 42.8, THUNDER_BLUFF },
 				maxReputation = { FACTION_THUNDER_BLUFF, EXALTED },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 20 } },	-- 20x Runecloth
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(936, {	-- Assisting Arch Druid Runetotem [Orgrimmar]
 				qg = 6929,	-- Innkeeper Gryshka
@@ -227,6 +250,10 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/6 Grind Corn Kernels
+						provider = { "o", 208880 },	-- Grind Corn Kernels
+						coord = { 49.6, 48.7, THUNDER_BLUFF },
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -239,6 +266,9 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/10 Stonebull Crayfish
+						provider = { "i", 69977 },	-- Stonebull Crayfish
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -325,11 +355,13 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 					-- #endif
 				qg = 3050,	-- Veren Tallstrider
 				coord = { 44.0, 44.6, THUNDER_BLUFF },
-				cost = { { "i", 2318, 12 } },	-- 12x Light Leather
 				requireSkill = SKINNING,
 				races = HORDE_ONLY,
 				lvl = 4,
 				groups = {
+					objective(1, {	-- 0/12 Light Leather
+						cost = {{ "i", 2318, 12 }},	-- 12x Light Leather
+					}),
 					i(131214, {	-- Animal Scale Belt
 						timeline = { ADDED_7_0_3 },
 					}),
@@ -375,6 +407,12 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				races = HORDE_ONLY,
 				lvl = 5,
 				groups = {
+					objective(1, {	-- 0/4 Light Leather
+						provider = { "i", 2318 },	-- Light Leather
+					}),
+					objective(2, {	-- 0/4 Coarse Thread
+						provider = { "i", 2320 },	-- Coarse Thread
+					}),
 					i(5083, {	-- Pattern: Kodo Hide Bag (RECIPE!)
 						description =
 							-- #if AFTER 9.2.5
@@ -405,12 +443,15 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 			q(3786, {	-- Morrowgrain Research (2/2)
 				sourceQuest = 3782,	-- Morrowgrain Research (1/2)
 				qg = 9087,	-- Bashana Runetotem
+				qi = 11020,	-- Evergreen Pouch (PQI!)
 				coord = { 70.8, 33.8, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11040, 10 } },	-- 10x Morrowgrain
 				races = HORDE_ONLY,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11887),	-- Cenarion Circle Cache
 				},
 			}),
@@ -419,11 +460,13 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				qg = 9087,	-- Bashana Runetotem
 				coord = { 70.8, 33.8, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11040, 10 } },	-- 10x Morrowgrain
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11887),	-- Cenarion Circle Cache
 				},
 			}),
@@ -435,7 +478,11 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				lvl = 10,
+				qi = 69997,	-- Mulgore Spices (PQI!)
 				groups = {
+					objective(1, {	-- 0/5 Fresh Mulgore Spice Bread
+						provider = { "i", 69996 },	-- Fresh Mulgore Spice Bread
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -448,6 +495,18 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/1 Succulent Sweet Potatoes
+						provider = { "i", 70000 },	-- Succulent Sweet Potatoes
+					}),
+					objective(2, {	-- 0/1 Savory Spices
+						provider = { "i", 70001 },	-- Savory Spices
+					}),
+					objective(3, {	-- 0/1 Fresh-Caught Fish
+						provider = { "i", 70002 },	-- Fresh-Caught Fish
+					}),
+					objective(4, {	-- 0/1 Fresh-Hunted Fowl
+						provider = { "i", 70003 },	-- Fresh-Hunted Fowl
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -460,6 +519,12 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/30 Pine Nut
+						provider = { "i", 69988 },	-- Pine Nut
+					}),
+					objective(2, {	-- 0/10 Mulgore Pine Cone
+						provider = { "i", 69990 },	-- Mulgore Pine Cone
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -472,6 +537,9 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/8 Azshara Snakehead
+						provider = { "i", 69934 },	-- Azshara Snakehead
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -564,8 +632,11 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
-					o(208867, {	-- Shiny Stones
-						i(69983),	-- Shiny Stone (QI!)
+					objective(1, {	-- 0/20 Shiny Stone
+						providers = {
+							{ "i", 69983 },	-- Shiny Stone
+							{ "o", 208867 },	-- Shiny Stones
+						},
 					}),
 					--
 					i(67414),	-- Bag of Shiny Things
@@ -626,6 +697,12 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/2 Randy Smallfish
+						provider = { "i", 69964 },	-- Randy Smallfish
+					}),
+					objective(2, {	-- 0/2 Amorous Mud Snapper
+						provider = { "i", 69967 },	-- Amorous Mud Snapper
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -638,8 +715,13 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				isDaily = true,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/1 Poshken's Ring
+						provider = { "i", 69935 },	-- Poshken's Ring
+					}),
+					objective(2, {	-- 0/1 Blind Cavefish
+						provider = { "i", 69956 },	-- Blind Cavefish
+					}),
 					i(67414),	-- Bag of Shiny Things
-					i(69956),	-- Blind Cavefish
 				},
 			}),
 			q(1195, {	-- The Sacred Flame (1/3)
@@ -651,9 +733,11 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Filled Etched Phial
-						provider = { "i", 5868 },	-- Filled Etched Phial
+						providers = {
+							{ "i", 5868 },	-- Filled Etched Phial
+							{ "i", 5867 },	-- Etched Phial
+						},
 						coord = { 60.0, 72.0, ASHENVALE },
-						cost = { { "i", 5867, 1 } },	-- 1x Etched Phial
 					}),
 					-- #if BEFORE 4.0.3
 					i(5867, {	-- Etched Phial
@@ -725,9 +809,13 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				coord = { 78.4, 28.4, THUNDER_BLUFF },
 				timeline = { REMOVED_4_0_3 },
 				maps = { UNGORO_CRATER },
-				cost = { { "i", 11018, 20 } },	-- 20x Un'Goro Soil
 				races = HORDE_ONLY,
 				lvl = 47,
+				groups = {
+					objective(1, {	-- 0/20 Un'Goro Soil
+						cost = {{ "i", 11018, 20 }},	-- 20x Un'Goro Soil
+					}),
+				},
 			}),
 			q(264, {	-- Until Death Do Us Part
 				qg = 5543,	-- Clarice Foster
@@ -744,6 +832,7 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				coord = { 60.3, 51.7, THUNDER_BLUFF },
 				timeline = { ADDED_4_0_3 },
 				races = { TAUREN },
+				qi = 58366,	-- Mark of Bloodhoof (PQI!)
 				groups = {
 					i(243335, {	-- Tauren Bluff Rug (DECOR!)
 						timeline = { ADDED_11_2_7 },
@@ -757,6 +846,10 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				timeline = { ADDED_4_0_3 },
 				races = { TAUREN },
 				groups = {
+					objective(1, {	-- 0/1 Orno Grimtotem slain
+						provider = { "n", 36931 },	-- Orno Grimtotem
+						coord = { 37.0, 12.2, MULGORE },
+					}),
 					i(57241),	-- Dreamwalking Staff
 					i(57230),	-- Kodo Mallet
 					i(57214),	-- Stunted Tree Root
@@ -778,6 +871,29 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 						SymSelector.VENDOR_TANNED_LEATHER,	-- Tanned Leather
 					},
 					{ "pop" },
+				},
+			}),
+			n(9087, {	-- Bashana Runetotem
+				sourceQuest = 3786,	-- Morrowgrain Research
+				coord = { 70.8, 33.8, THUNDER_BLUFF },
+				races = HORDE_ONLY,
+				timeline = { REMOVED_5_0_4 },
+				groups = {
+					i(11020, {	-- Evergreen Pouch
+						groups = {
+							i(11024, {	-- Evergreen Herb Casing
+								cost = {
+									{ "i", 11020, 1 },	-- Evergreen Pouch
+									{ "i", 11018, 2 },	-- Un'Goro Soil
+									{ "i", 11022, 1 },	-- Packet of Tharlendris Seeds
+								},
+								groups = {
+									i(11040),	-- Morrowgrain
+								},
+							}),
+						},
+					}),
+					i(11022),	-- Packet of Tharlendris Seeds
 				},
 			}),
 			n(50483, {	-- Brave Tuho <Thunder Bluff Quartermaster>
@@ -1053,6 +1169,7 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 					4498,	-- Brown Leather Satchel
 					4497,	-- Heavy Brown Bag
 					4499,	-- Huge Brown Sack
+					1179,	-- Ice Cold Milk
 					4496,	-- Small Brown Pouch
 				}},
 			}),

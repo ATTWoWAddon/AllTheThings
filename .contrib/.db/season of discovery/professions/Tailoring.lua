@@ -14,7 +14,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 })));
 root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORING }, applyclassicphase(SOD_PHASE_EIGHT, {
 	q(90116, {	-- Holy Threads
-		provider = { "n", 240631 },	-- Taylor Stitchings <Tailoring Supplies>
+		qg = 240631,	-- Taylor Stitchings <Tailoring Supplies>
 		coord = { 94.6, 83.6, EASTERN_PLAGUELANDS },
 		timeline = { ADDED_1_15_7 },
 		groups = {
@@ -22,7 +22,7 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 		},
 	}),
 	q(90120, {	-- Red is Not Dead
-		provider = { "n", 240631 },	-- Taylor Stitchings <Tailoring Supplies>
+		qg = 240631,	-- Taylor Stitchings <Tailoring Supplies>
 		coord = { 94.6, 83.6, EASTERN_PLAGUELANDS },
 		timeline = { ADDED_1_15_7 },
 		groups = {

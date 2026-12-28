@@ -1,7 +1,7 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
-local ach,cl,crit,cs,exp,faction,flt,fp,h,heir,i,m,mnt,n,p,prof,q,r,s,sp,title,toy,x=_.CreateAchievement,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateCharacterUnlockSpell,_.CreateExploration,_.CreateFaction,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateHeirloom,_.CreateItem,_.CreateMap,_.CreateMount,_.CreateNPC,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateRecipe,_.CreateItemSource,_.CreateSpell,_.CreateTitle,_.CreateToy,_.CreateExpansion;
+local ach,cl,crit,cs,exp,faction,flt,fp,h,heir,i,m,mnt,n,p,prof,q,qo,r,s,sp,title,toy,x=_.CreateAchievement,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateCharacterUnlockSpell,_.CreateExploration,_.CreateFaction,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateHeirloom,_.CreateItem,_.CreateMap,_.CreateMount,_.CreateNPC,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateSpell,_.CreateTitle,_.CreateToy,_.CreateExpansion;
 categories.NeverImplemented={
 h(-12,{awp=10100,g={
 x(1,{
@@ -2426,9 +2426,9 @@ x(4,{awp=40003,g={
 x(4.0001,{awp=40001,g={
 i(67417,{b=1,displayID=28456,f=101,q=3}),
 i(44972,{b=1,displayID=14473,f=101,q=3}),
-sp(89929,{crs={48376},displayID=36129}),
-sp(89930,{crs={48377},displayID=36130}),
-sp(89931,{crs={48378},displayID=36131})}}),
+sp(89929,{cr=48376,displayID=36129}),
+sp(89930,{cr=48377,displayID=36130}),
+sp(89931,{cr=48378,displayID=36131})}}),
 x(4.0003,{
 i(66075,{b=1,displayID=38311,f=101,q=1}),
 i(62769,{b=1,displayID=15393,f=101,q=3}),
@@ -9569,7 +9569,8 @@ flt(26,{
 s(267146,72041,{f=26,q=1})})})}})}}),
 h(-610,{
 q(63769),
-q(8226,{cost={{"i",19804,1}},repeatable=1,requireSkill=356,g={
+q(8226,{repeatable=1,requireSkill=356,g={
+qo(1,{cost={{"i",19804,1}},requireSkill=356}),
 s(122265,7996,{f=4,loc=40,lvl=15,q=1,requireSkill=356})}}),
 i(6130,{f=10,q=1}),
 flt(3,{

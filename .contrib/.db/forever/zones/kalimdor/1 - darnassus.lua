@@ -196,30 +196,46 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 			q(7799, {	-- A Donation of Mageweave
 				qg = 14725,	-- Raedon Duskstriker
 				coord = { 64.0, 23.0, MAP.DARNASSUS },
-				cost = { { "i", 4338, 60 } },	-- 60x Mageweave Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7800, {	-- A Donation of Runecloth
 				qg = 14725,	-- Raedon Duskstriker
 				coord = { 64.0, 23.0, MAP.DARNASSUS },
-				cost = { { "i", 14047, 60 } },	-- 60x Runecloth
 				races = ALLIANCE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7798, {	-- A Donation of Silk
 				qg = 14725,	-- Raedon Duskstriker
-				cost = { { "i", 4306, 60 } },	-- 60x Silk Cloth
 				coord = { 64.0, 23.0, MAP.DARNASSUS },
 				races = ALLIANCE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7792, {	-- A Donation of Wool
 				qg = 14725,	-- Raedon Duskstriker
-				cost = { { "i", 2592, 60 } },	-- 60x Wool Cloth
 				coord = { 64.0, 23.0, MAP.DARNASSUS },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(5647, {	-- A Lack of Fear
 				altQuests = {
@@ -241,10 +257,14 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 				qg = 14725,	-- Raedon Duskstriker
 				coord = { 64.0, 23.0, MAP.DARNASSUS },
 				maxReputation = { FACTION_DARNASSUS, EXALTED },
-				cost = { { "i", 14047, 20 } },	-- 20x Runecloth
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(5678, {	-- Arcane Feedback [Stormwind City]
 				altQuests = {
@@ -424,15 +444,19 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 			q(1582, {	-- Moonglow Vest
 				qg = 6034,	-- Lotherias
 				coord = { 64.4, 22.2, MAP.DARNASSUS },
-				cost = {
-					{ "i", 2309, 5 },	-- 5x Embossed Leather Boots
-					{ "i", 2310, 5 },	-- 5x Embossed Leather Cloak
-					{ "i", 4239, 1 },	-- 1x Embossed Leather Gloves
-				},
 				requireSkill = LEATHERWORKING,
 				races = ALLIANCE_ONLY,
 				lvl = 8,
 				groups = {
+					objective(1, {	-- 0/1 Embossed Leather Gloves
+						cost = {{ "i", 4239, 1 }},	-- Embossed Leather Gloves
+					}),
+					objective(2, {	-- 0/5 Embossed Leather Boots
+						cost = {{ "i", 2309, 5 }},	-- 5x Embossed Leather Boots
+					}),
+					objective(3, {	-- 0/5 Embossed Leather Cloak
+						cost = {{ "i", 2310, 5 }},	-- 5x Embossed Leather Cloak
+					}),
 					i(6710),	-- Pattern: Moonglow Vest (RECIPE!)
 				},
 			}),
@@ -450,11 +474,14 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 			q(3785, {	-- Morrowgrain Research (2/2)
 				sourceQuest = 3781,	-- Morrowgrain Research (1/2)
 				qg = 4217,	-- Mathrengyl Bearwalker
+				qi = 11020,	-- Evergreen Pouch (PQI!)
 				coord = { 35.2, 8.0, MAP.DARNASSUS },
-				cost = { { "i", 11040, 10 } },	-- 10x Morrowgrain
 				races = ALLIANCE_ONLY,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11887),	-- Cenarion Circle Cache
 				},
 			}),
@@ -462,11 +489,13 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 				sourceQuest = 3785,	-- Morrowgrain Research (2/2)
 				qg = 4217,	-- Mathrengyl Bearwalker
 				coord = { 35.2, 8.0, MAP.DARNASSUS },
-				cost = { { "i", 11040, 10 } },	-- 10x Morrowgrain
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11887),	-- Cenarion Circle Cache
 				},
 			}),
@@ -649,9 +678,13 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 				qg = 3516,	-- Arch Druid Fandral Staghelm
 				coord = { 35.2, 9.0, MAP.DARNASSUS },
 				maps = { MAP.UNGORO_CRATER },
-				cost = { { "i", 11018, 20 } },	-- 20x Un'Goro Soil
 				races = ALLIANCE_ONLY,
 				lvl = 47,
+				groups = {
+					objective(1, {	-- 0/20 Un'Goro Soil
+						cost = {{ "i", 11018, 20 }},	-- 20x Un'Goro Soil
+					}),
+				},
 			}),
 			q(1038, {	-- Velinde's Effects
 				sourceQuest = 1037,	-- Velinde Starsong (Ashenvale)
@@ -760,35 +793,48 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 				races = ALLIANCE_ONLY,
 				sym = {{ "select", "itemID",
 				-- all done
+					2946,	-- Balanced Throwing Dagger
+					926,	-- Battle Axe
 					2025,	-- Bearded Axe
 					15905,	-- Brass Knuckles
 					1198,	-- Claymore
 					2029,	-- Cleaver
+					3111,	-- Crude Throwing Axe
 					851,	-- Cutlass
 					922,	-- Dacian Falx
 					15904,	-- Deadly Fist Blades
+					3137,	-- Deadly Throwing Axe
 					927,	-- Double Axe
 					2024,	-- Espadon
 					925,	-- Flail
 					1197,	-- Giant Mace
+					15326,	-- Gleaming Throwing Axe
 					2030,	-- Gnarled Staff
 					2028,	-- Hammer
 					853,	-- Hatchet
+					3108,	-- Heavy Throwing Dagger
 					2207,	-- Jambiya
+					3107,	-- Keen Throwing Knife
 					2209,	-- Kris
 					2507,	-- Laminated Recurve Bow
 				15909,	-- Left-Handed Blades
 				15906,	-- Left-Handed Brass Knuckles
 				15907,	-- Left-Handed Claw
 					928,	-- Long Staff
+					923,	-- Longsword
 					852,	-- Mace
 					924,	-- Maul
+					2208,	-- Poniard
 					854,	-- Quarter Staff
 					3026,	-- Reinforced Bow
 					2026,	-- Rock Hammer
 					2027,	-- Scimitar
+					3135,	-- Sharp Throwing Axe
 					15903,	-- Slicing Claw
+					2947,	-- Small Throwing Knife
 					1196,	-- Tabar
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
 				}},
 			}),
 			n(4240, {	-- Caynrus
@@ -860,6 +906,20 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 					2525,	-- War Hammer
 					2533,	-- War Maul
 					2529,	-- Zweihander
+				}},
+			}),
+			n(4170, {	-- Ellandrieth <General Goods Vendor>
+				coord = { 64.4, 53.0, MAP.DARNASSUS },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					3137,	-- Deadly Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
 				}},
 			}),
 			n(4168, {	-- Elynna <Tailoring Supplies>
@@ -961,6 +1021,7 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 					2494,	-- Stiletto
 					1196,	-- Tabar
 					2490,	-- Tomahawk
+					2489,	-- Two-handed Sword
 					2495,	-- Walking Stick
 					2493,	-- Wooden Mallet
 				}},
@@ -1011,6 +1072,28 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 					i(18902),	-- Swift Stormsaber (MOUNT!)
 				},
 			}),
+			n(4217, {	-- Mathrengyl Bearwalker <Druid Trainer>
+				sourceQuest = 3785,	-- Morrowgrain Research
+				coord = { 35.2, 8.0, MAP.DARNASSUS },
+				races = ALLIANCE_ONLY,
+				groups = {
+					i(11020, {	-- Evergreen Pouch
+						groups = {
+							i(11024, {	-- Evergreen Herb Casing
+								cost = {
+									{ "i", 11020, 1 },	-- Evergreen Pouch
+									{ "i", 11018, 2 },	-- Un'Goro Soil
+									{ "i", 11022, 1 },	-- Packet of Tharlendris Seeds
+								},
+								groups = {
+									i(11040),	-- Morrowgrain
+								},
+							}),
+						},
+					}),
+					i(11022),	-- Packet of Tharlendris Seeds
+				},
+			}),
 			n(4177, {	-- Melea
 				coord = { 55.6, 75.0, MAP.DARNASSUS },
 				races = ALLIANCE_ONLY,
@@ -1052,6 +1135,16 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 					2208,	-- Poniard
 					2534,	-- Rondel
 					2027,	-- Scimitar
+				}},
+			}),
+			n(4241, {	-- Mydrannul <General Goods Vendor>
+				coord = { 70.0, 44.4, MAP.DARNASSUS },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
 				}},
 			}),
 			n(4233, {	-- Mythidan
@@ -1125,6 +1218,18 @@ maproot(MAP.KALIMDOR, MAP.DARNASSUS, {
 			n(4235, {	-- Turian <Thrown Weapons Merchant>
 				coord = { 62.7, 65.6, MAP.DARNASSUS },
 				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
 				groups = {
 					i(12247, {	-- Broad Bladed Knife
 						isLimited = true,

@@ -33,7 +33,10 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 			-- Cracked Titan Orb
 			o(642616, {	-- Hidden Deepskar Hoard
 				description = "Avoid the wax.",
-				coord = { 2.5, 56.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				coords = {
+					{ 5.5, 57.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },	-- Cave Entrance
+					{ 2.5, 56.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },	-- Treasure
+				},
 				questID = 95637,
 				groups = { i(223500) },	-- Waxter (MOUNT!)
 			}),

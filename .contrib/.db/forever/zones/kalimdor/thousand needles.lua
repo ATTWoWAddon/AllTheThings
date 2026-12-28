@@ -52,9 +52,13 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 				sourceQuest = 3841,	-- An Orphan Looking For a Home
 				qg = 9238,	-- Quentin
 				coord = { 78.4, 74.7, MAP.THOUSAND_NEEDLES },
-				cost = { { "i", 3825, 2 } },	-- Elixir of Lesser Fortitude
 				races = ALLIANCE_ONLY,
 				lvl = 38,
+				groups = {
+					objective(1, {	-- 0/2 Elixir of Lesser Fortitude
+						cost = {{ "i", 3825, 2 }},	-- 2x Elixir of Lesser Fortitude
+					}),
+				},
 			}),
 			q(4821, {	-- Alien Egg
 				qg = 10539,	-- Hagar Lightninghoof
@@ -296,9 +300,9 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 						providers = {
 							{ "i", 5852 },	-- Fuel Regulator Blueprints
 							{ "o", 20691 },	-- Cozzle's Footlocker
+							{ "i", 5851 },	-- Cozzle's Key
 						},
 						coord = { 43.33, 20.33, MAP.STRANGLETHORN_VALE },
-						cost = { { "i", 5851, 1 } },	-- Cozzle's Key
 					}),
 					i(5851, {	-- Cozzle's Key
 						coord = { 42.6, 18.6, MAP.STRANGLETHORN_VALE },
@@ -412,9 +416,13 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 				sourceQuest = 1194,	-- Rizzle's Schematics
 				qg = 4630,	-- Pozzik
 				coord = { 80.0, 75.8, MAP.THOUSAND_NEEDLES },
-				cost = { { "i", 5833, 4 } },	-- Indurium Ore
 				repeatable = true,
 				lvl = 29,
+				groups = {
+					objective(1, {	-- 0/4 Indurium Ore
+						cost = {{ "i", 5833, 4 }},	-- 4x Indurium Ore
+					}),
+				},
 			}),
 			q(1190, {	-- Keeping Pace
 				sourceQuest = 1137,	-- News for Frizzle
@@ -550,10 +558,8 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 			}),
 			q(1194, {	-- Rizzle's Schematics
 				sourceQuest = 1190,	-- Keeping Pace
-				providers = {
-					{ "o", 20805 },	-- Rizzle's Unguarded Plans
-					{ "i", 5866 },	-- Sample of Indurium Ore
-				},
+				provider = { "o", 20805 },	-- Rizzle's Unguarded Plans
+				qi = 5866,	-- Sample of Indurium Ore (PQI!)
 				coord = { 77.22, 77.39, MAP.THOUSAND_NEEDLES },
 				lvl = 29,
 			}),
@@ -565,7 +571,17 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 					objective(1, {	-- 0/30 Rocket Car Parts
 						providers = {
 							{ "i", 5798 },	-- Rocket Car Parts
+							{ "o", 19868 },	-- Rocket Car Rubble
 							{ "o", 19869 },	-- Rocket Car Rubble
+							{ "o", 19870 },	-- Rocket Car Rubble
+							{ "o", 19871 },	-- Rocket Car Rubble
+							{ "o", 19872 },	-- Rocket Car Rubble
+							{ "o", 19873 },	-- Rocket Car Rubble
+						},
+						coords = {
+							{ 83.1, 64.7, MAP.THOUSAND_NEEDLES },
+							{ 83.6, 56.2, MAP.THOUSAND_NEEDLES },
+							{ 85.9, 59.6, MAP.THOUSAND_NEEDLES },
 						},
 					}),
 				},
@@ -942,6 +958,8 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_SHAMANS,
 				classes = { SHAMAN },
+				lockCriteria = { 1, "questID", 79366 },	-- Heed My Call
+				isBreadcrumb = true,
 				-- TODO: Wowhead Forever lists "Requires level 100" (changed from 30), yet Data for Azeroth shows Forever players completing it (seen Nov 27, 2026). Find out when Bath'rah offers it.
 			}),
 			q(1191, {	-- Zamek's Distraction
@@ -1039,6 +1057,9 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 					{ 65.6, 85.6, MAP.THOUSAND_NEEDLES },
 				},
 				groups = {
+					i(285283, {	-- Serrated Axes
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 					i(8224),	-- Silithid Ripper
 				},
 			}),
@@ -1089,6 +1110,16 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 					}),
 				},
 			}),
+			n(4876, {	-- Jawn Highmesa <General Goods>
+				coord = { 46.0, 51.4, MAP.THOUSAND_NEEDLES },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+				}},
+			}),
 			n(6730, {	-- Jinky Twizzlefixxit <Engineering Supplies>
 				-- NOTE: There is still a Jinky Twizzlefixxit, but she doesn't sell things anymore. New ID and everything.
 				coord = { 77.7, 77.8, MAP.THOUSAND_NEEDLES },
@@ -1116,6 +1147,14 @@ maproot(MAP.KALIMDOR, MAP.THOUSAND_NEEDLES, {
 			n(9551, {	-- Starn <Gunsmith & Bowyer>
 				coord = { 45.0, 50.6, MAP.THOUSAND_NEEDLES },
 				races = HORDE_ONLY,
+				sym = {{"select","itemID",
+					3024,	-- BKP 2700 "Enforcer"
+					3027,	-- Heavy Recurve Bow
+					2511,	-- Hunter's Boomstick
+					3023,	-- Large Bore Blunderbuss
+					2509,	-- Ornate Blunderbuss
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11305, {	-- Dense Shortbow
 						isLimited = true,

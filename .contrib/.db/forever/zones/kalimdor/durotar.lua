@@ -568,7 +568,7 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 				groups = {
 					objective(1, {	-- 0/3 Luminous Residue
 						provider = { "i", 247884 },	-- Luminous Residue
-						cost = {{ "i", 275724, 3 }},	-- Hexed Pendant
+						cost = {{ "i", 275724, 3 }},	-- 3x Hexed Pendant
 					}),
 				},
 			}),
@@ -995,7 +995,7 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 				sourceQuest = 1525,	-- Call of Fire (3/5)
 				qg = 5900,	-- Telf Joolam
 				coord = { 38.6, 58.8, MAP.DUROTAR },
-				races = HORDE_ONLY,
+				races = { ORC, TAUREN, TROLL },
 				classes = { SHAMAN },
 				repeatable = true,
 				lvl = 10,
@@ -1220,7 +1220,7 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 						lvl = 7,
 						groups = {
 							objective(1, {	-- 0/4 Venomtail Poison Sac
-								cost = { { "i", 4886, 4 } },	-- Venomtail Poison Sac
+								provider = { "i", 4886 },	-- Venomtail Poison Sac
 								crs = {
 									3226,	-- Corrupted Scorpid
 									5823,	-- Death Flayer
@@ -1434,7 +1434,10 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 				groups = {
 					q(926, {	-- Flawed Power Stone
 						sourceQuest = 924,	-- The Demon Seed
-						provider = { "o", 5620 },	-- Flawed Power Stones
+						providers = {
+							{ "o", 5620 },	-- Flawed Power Stones
+							{ "o", 5621 },	-- Flawed Power Stones
+						},
 						coord = { 62.4, 20.0, MAP.THE_BARRENS },
 						races = HORDE_ONLY,
 						repeatable = true,
@@ -1857,6 +1860,14 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 					{ "pop" },
 				},
 			}),
+			n(3158, {	-- Duokna <General Goods>
+				coord = { 42.6, 67.4, MAP.DUROTAR },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+				}},
+			}),
 			n(3165, {	-- Ghrawt <Bowyer>
 				coord = { 52.0, 41.1, MAP.DUROTAR },
 				races = HORDE_ONLY,
@@ -1891,6 +1902,26 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 					},
 					{ "pop" },
 				},
+			}),
+			n(3164, {	-- Jark <General Goods>
+				coord = { 54.2, 42.2, MAP.DUROTAR },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
+			n(3186, {	-- K'waii <General Goods>
+				coord = { 56.2, 73.4, MAP.DUROTAR },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
 			}),
 			n(3159, {	-- Kzan Thornslash <Weaponsmith>
 				coord = { 40.4, 68.0, MAP.DUROTAR },

@@ -252,6 +252,10 @@ maproot(PANDARIA, {
 							sourceAchievement = 6606,	-- Taming Pandaria
 							isDaily = true,
 							groups = {
+								objective(1, {	-- 0/1 Defeat Hyuna of the Shrines
+									provider = { "n", 66730 },	-- Hyuna of the Shrines <Grand Master Pet Tamer>
+									coord = { 48.0, 54.0, THE_JADE_FOREST },
+								}),
 								i(89125),	-- Sack of Pet Supplies
 							},
 						}),
@@ -267,6 +271,10 @@ maproot(PANDARIA, {
 							timeline = { ADDED_5_1_0 },
 							isDaily = true,
 							groups = {
+								objective(1, {	-- 0/1 Defeat Whispering Pandaren Spirit
+									provider = { "n", 68464 },	-- Whispering Pandaren Spirit <Grand Master Pet Tamer>
+									coord = { 28.8, 36.0, THE_JADE_FOREST },
+								}),
 								i(93148, {	-- Pandaren Spirit Pet Supplies
 									sym = {{"select","itemID",
 										89139,	-- Chain Pet Leash
@@ -372,6 +380,9 @@ maproot(PANDARIA, {
 						requireSkill = INSCRIPTION,
 						-- #if BEFORE 5.2.0
 						groups = {
+							objective(1, {	-- 0/1 Inscribed Crane Staff
+								provider = { "i", 79340 },	-- Inscribed Crane Staff
+							}),
 							i(79731),	-- Scroll of Wisdom
 						},
 						-- #endif
@@ -383,6 +394,9 @@ maproot(PANDARIA, {
 						requireSkill = INSCRIPTION,
 						-- #if BEFORE 5.2.0
 						groups = {
+							objective(1, {	-- 0/1 Inscribed Serpent Staff
+								provider = { "i", 79341 },	-- Inscribed Serpent Staff
+							}),
 							i(79731),	-- Scroll of Wisdom
 						},
 						-- #endif
@@ -394,6 +408,9 @@ maproot(PANDARIA, {
 						requireSkill = INSCRIPTION,
 						-- #if BEFORE 5.2.0
 						groups = {
+							objective(1, {	-- 0/1 Inscribed Tiger Staff
+								provider = { "i", 79343 },	-- Inscribed Tiger Staff
+							}),
 							i(79731),	-- Scroll of Wisdom
 						},
 						-- #endif
@@ -697,8 +714,8 @@ maproot(PANDARIA, {
 				q(29925, {	-- All We Can Spare
 					sourceQuest = 29723,	-- The Jade Witch
 					qg = 56348,	-- Toya
-					qi = 76483,	-- Scavenged Jade (QI!)
 					coord = { 47.1, 46.1, THE_JADE_FOREST },
+					qi = 76483,	-- Scavenged Jade (PQI!)
 				}),
 				q(29576, {	-- An Air of Worry
 					qg = 59383,	-- Old Man Misteye
@@ -823,6 +840,11 @@ maproot(PANDARIA, {
 					qg = 56485,	-- Anduin Wrynn <Prince of Stormwind>
 					coord = { 65.8, 79.2, THE_JADE_FOREST },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Speak to Anduin
+							provider = { "n", 56485 },	-- Anduin Wrynn <Prince of Stormwind>
+						}),
+					},
 				}),
 				q(31775, {	-- Assault on the Airstrip
 					sourceQuest = 29804,	-- Seein' Red
@@ -1059,7 +1081,7 @@ maproot(PANDARIA, {
 					},
 				}),
 				q(31261, {	-- Captain Jack's Dead
-					provider = { "i", 85783 },	-- Captain Jack's Head
+					qs = 85783,	-- Captain Jack's Head (QS!)
 					coord = { 30.8, 41.3, THE_JADE_FOREST },
 					races = HORDE_ONLY,
 					cr = 63809,	-- Jack Arrow
@@ -1501,9 +1523,9 @@ maproot(PANDARIA, {
 								{ "n",  55201 },	-- Jinyu Prisoner
 								{ "n",  55490 },	-- Alliance Prisoner
 								{ "o", 209586 },	-- Hozen Cage
+								{ "i", 74260 },	-- Bamboo Key
 							},
 							coord = { 54.2, 82.6, THE_JADE_FOREST },
-							cost = { { "i", 74260, 6 } },	-- Bamboo Key (QI!)
 						}),
 						i(74260, {	-- Bamboo Key (QI!)
 							coord = { 54.6, 81.4, THE_JADE_FOREST },
@@ -1577,7 +1599,6 @@ maproot(PANDARIA, {
 				}),
 				q(30499, {	-- Get Back Here! (H)
 					sourceQuest = 30000,	-- The Jade Serpent
-					qg = 57242,	-- Elder Sage Wind-Yi
 					qg = 57242,	-- Elder Sage Wind-Yi
 					qi = 86067,	-- Horde Missive
 					coord = { 55.8, 57.0, THE_JADE_FOREST },
@@ -1807,9 +1828,9 @@ maproot(PANDARIA, {
 							providers = {
 								{ "n", 59434 },	-- Sha Remnant
 								{ "n", 59454 },	-- Sha Remnant
+								{ "i", 80074 },	-- Celestial Jade
 							},
 							coord = { 48.8, 61.8, THE_JADE_FOREST },
-							cost = { { "i", 80074, 6 } },	-- Celestial Jade (QI!)
 						}),
 						o(210921, {	-- Celestial Jade
 							coord = { 48.4, 60.6, THE_JADE_FOREST },
@@ -3281,8 +3302,12 @@ maproot(PANDARIA, {
 				q(29932, {	-- The Temple of the Jade Serpent
 					sourceQuest = 30495,	-- Love's Labor
 					qg = 59391,	-- Foreman Raike
-					qi = 74030,	-- Scroll of Introduction (QI!)
 					coord = { 48.3, 61.3, THE_JADE_FOREST },
+					groups = {
+						objective(1, {	-- 0/1 Elder Sage Wind-Yi spoken to
+							provider = { "i", 74030 },	-- Scroll of Introduction
+						}),
+					},
 				}),
 				q(29866, {	-- The Threads that Stick
 					sourceQuest = 31230,	-- Welcome to Dawn's Blossom

@@ -172,6 +172,12 @@ maproot(KUL_TIRAS, BORALUS, {
 					provider = { "n", 143559 },	-- Grand Marshal Tremblade
 					coord = { 56.3, 26.0, BORALUS },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Speak to a bouncer at the Dueler's Guild.
+							provider = { "n", 142238 },	-- Bouncer
+							coord = { 57.6, 24.4, BORALUS },
+						}),
+					},
 				}),
 				q(53073, {	-- Hook Point Investigation
 					provider = { "n", 135614 },	-- Master Mathias Shaw
@@ -204,6 +210,7 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 165882,	-- Mission Report (PQI!)
 									}),
 								},
 							}),
@@ -227,6 +234,7 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 165838,	-- Mission Report (PQI!)
 									}),
 								},
 							}),
@@ -250,6 +258,7 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 165875,	-- Mission Report (PQI!)
 									}),
 								},
 							}),
@@ -273,9 +282,9 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 162977,	-- Mission Report (PQI!)
 										groups = {
 											i(162975),	-- Grimwatt's Crash (CI!)
-											i(162977),	-- Mission Report (QI!)
 										},
 									}),
 								},
@@ -285,6 +294,12 @@ maproot(KUL_TIRAS, BORALUS, {
 								provider = { "n", 135612 },	-- Halford Wyrmbane
 								coord = { 69.4, 27.0, BORALUS },
 								races = ALLIANCE_ONLY,
+								groups = {
+									objective(1, {	-- 0/1 Outpost claimed
+										provider = { "o", 294329 },	-- Alliance Banner
+										coord = { 34.1, 63.6, NAZMIR },
+									}),
+								},
 							}),
 							mi(2096, {	-- Ambush at Grimwatt's Crash
 								races = ALLIANCE_ONLY,
@@ -294,9 +309,9 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 163547,	-- Mission Report (PQI!)
 										groups = {
 											i(163535),	-- Outpost Upgrade
-											i(163547),	-- Mission Report (QI!)
 										},
 									}),
 								},
@@ -321,8 +336,8 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 162646,	-- Mission Report (PQI!)
 										groups = {
-											i(162646),	-- Mission Report (QI!)
 											i(162645),	-- Mistvine Ledge (CI!)
 										},
 									}),
@@ -333,6 +348,12 @@ maproot(KUL_TIRAS, BORALUS, {
 								provider = { "n", 135612 },	-- Halford Wyrmbane
 								coord = { 69.4, 27.0, BORALUS },
 								races = ALLIANCE_ONLY,
+								groups = {
+									objective(1, {	-- 0/1 Outpost claimed
+										provider = { "o", 294150 },	-- Alliance Banner
+										coord = { 64.4, 47.4, ZULDAZAR },
+									}),
+								},
 							}),
 							mi(2100, {	-- Jungle Escort
 								sourceQuests = { 52963 },	-- Mistvine Ledge
@@ -342,9 +363,9 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 163622,	-- Mission Report (PQI!)
 										groups = {
 											i(163610),	-- Outpost Upgrade
-											i(163622),	-- Mission Report (QI!)
 										},
 									}),
 								},
@@ -369,9 +390,9 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 162577,	-- Mission Report (PQI!)
 										groups = {
 											i(162576),	-- Mugamba Overlook (CI!)
-											i(162577),	-- Mission Report (QI!)
 										},
 									}),
 								},
@@ -381,6 +402,12 @@ maproot(KUL_TIRAS, BORALUS, {
 								provider = { "n", 135612 },	-- Halford Wyrmbane
 								coord = { 69.4, 27.0, BORALUS },
 								races = ALLIANCE_ONLY,
+								groups = {
+									objective(1, {	-- 0/1 Outpost claimed
+										provider = { "o", 293899 },	-- Alliance Banner
+										coord = { 44.8, 27.4, ZULDAZAR },
+									}),
+								},
 							}),
 							mi(2099, {	-- Spare Parts
 								sourceQuests = { 52852 },	-- Mugamba Overlook
@@ -390,9 +417,9 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 163602,	-- Mission Report (PQI!)
 										groups = {
 											i(163600),	-- Outpost Upgrade
-											i(163602),	-- Mission Report (QI!)
 										},
 									}),
 								},
@@ -417,9 +444,9 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 162553,	-- Mission Report (PQI!)
 										groups = {
 											i(162543),	-- Veiled Grotto (CI!)
-											i(162553),	-- Mission Report (QI!)
 										},
 									}),
 								},
@@ -429,6 +456,12 @@ maproot(KUL_TIRAS, BORALUS, {
 								provider = { "n", 135612 },	-- Halford Wyrmbane
 								coord = { 69.4, 27.0, BORALUS },
 								races = ALLIANCE_ONLY,
+								groups = {
+									objective(1, {	-- 0/1 Outpost claimed
+										provider = { "o", 293826 },	-- Alliance Banner
+										coord = { 44.5, 36.8, ZULDAZAR },
+									}),
+								},
 							}),
 						},
 					}),
@@ -444,9 +477,9 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 162604,	-- Mission Report (PQI!)
 										groups = {
 											i(162603),	-- Verdant Hollow (CI!)
-											i(162604),	-- Mission Report (QI!)
 										},
 									}),
 								},
@@ -456,6 +489,12 @@ maproot(KUL_TIRAS, BORALUS, {
 								provider = { "n", 135612 },	-- Halford Wyrmbane
 								coord = { 69.4, 27.0, BORALUS },
 								races = ALLIANCE_ONLY,
+								groups = {
+									objective(1, {	-- 0/1 Outpost claimed
+										provider = { "o", 294033 },	-- Alliance Banner
+										coord = { 55.3, 25.2, ZULDAZAR },
+									}),
+								},
 							}),
 							mi(2098, {	-- Dino Research
 								sourceQuests = { 52888 },	-- Verdant Hollow
@@ -465,9 +504,9 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 163597,	-- Mission Report (PQI!)
 										groups = {
 											i(163594),	-- Outpost Upgrade
-											i(163597),	-- Mission Report (QI!)
 										},
 									}),
 								},
@@ -492,9 +531,9 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 163039,	-- Mission Report (PQI!)
 										groups = {
 											i(163038),	-- Vulture's Nest (CI!)
-											i(163039),	-- Mission Report (QI!)
 										},
 									}),
 								},
@@ -504,6 +543,12 @@ maproot(KUL_TIRAS, BORALUS, {
 								provider = { "n", 135612 },	-- Halford Wyrmbane
 								coord = { 69.4, 27.0, BORALUS },
 								races = ALLIANCE_ONLY,
+								groups = {
+									objective(1, {	-- 0/1 Outpost claimed
+										provider = { "o", 294405 },	-- Alliance Banner
+										coord = { 53.7, 37.8, VOLDUN },
+									}),
+								},
 							}),
 							mi(2097, {	-- Missing Supplies
 								sourceQuests = { 53044 },	-- Vulture's Nest
@@ -513,9 +558,9 @@ maproot(KUL_TIRAS, BORALUS, {
 										provider = { "n", 138704 },	-- Mission Command Table
 										coord = { 70.5, 27.2, BORALUS },
 										races = ALLIANCE_ONLY,
+										qi = 163572,	-- Mission Report (PQI!)
 										groups = {
 											i(163571),	-- Outpost Upgrade
-											i(163572),	-- Mission Report (QI!)
 										},
 									}),
 								},
@@ -535,15 +580,18 @@ maproot(KUL_TIRAS, BORALUS, {
 				provider = { "n", 150633 },	-- Lady Jaina Proudmoore
 				coord = { 69.5, 27.1, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Find Calia Menethil
+						provider = { "n", 156589 },	-- Calia Talks
+					}),
+				},
 			}),
 			q(51144, {	-- A Bundle of Furs
 				sourceQuests = { 47189 },	-- A Nation Divided
 				provider = { "n", 124289 },	-- "Risky" Liz Seminario <Fur Trader>
 				coord = { 72.2, 16.2, BORALUS },
 				races = ALLIANCE_ONLY,
-				groups = {
-					i(159751),	-- Bundle of Warm Furs (QI!)
-				},
+				qi = 159751,	-- Bundle of Warm Furs (PQI!)
 			}),
 			q(52453, {	-- A Forlorn Hope
 				sourceQuests = { 52449 },	-- The Mysterious Island
@@ -564,10 +612,12 @@ maproot(KUL_TIRAS, BORALUS, {
 				provider = { "n", 141274 },	-- Crenzo Sparkshatter
 				coord = { 77.1, 16.4, BORALUS },
 				races = ALLIANCE_ONLY,
+				qi = 160267,	-- Tattered Pants (PQI!)
 				groups = {
+					objective(1, {	-- 0/1 Scrapped Cloth
+						provider = { "i", 160266 },	-- Scrapped Cloth
+					}),
 					a(ach(12741)),	-- Giving a Scrap (A)
-					i(160266),	-- Scrapped Cloth (QI!)
-					i(160267),	-- Tattered Pants (QI!)
 				},
 			}),
 			q(52762, {	-- A Local Guide
@@ -587,6 +637,31 @@ maproot(KUL_TIRAS, BORALUS, {
 				provider = { "n", 151100 },	-- Gila Crosswires
 				coord = { 67.3, 15.7, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Sapphronetta Flivvers recruited
+						provider = { "n", 150117 },	-- Sapphronetta Flivvers
+						coord = { 64.8, 32.8, BORALUS },
+					}),
+					objective(3, {	-- 0/1 Grizzek Fizzwrench recruited
+						provider = { "n", 150121 },	-- Grizzek Fizzwrench
+						coord = { 65.0, 32.6, BORALUS },
+					}),
+					objective(4, {	-- 0/1 Cog Captain Winklespring recruited
+						provider = { "n", 151102 },	-- Cog Captain Winklespring
+						coord = { 51.2, 19.0, BORALUS },
+					}),
+					objective(6, {	-- 0/1 Expedition Transport slain
+						provider = { "n", 150272 },	-- Expedition Transport
+					}),
+					objective(7, {	-- 0/1 Expedition Scout slain
+						provider = { "n", 150215 },	-- Expedition Scout
+						coord = { 50.2, 17.6, BORALUS },
+					}),
+					objective(8, {	-- 0/1 Expedition Scout slain
+						provider = { "n", 152410 },	-- Expedition Scout
+						coord = { 50.8, 17.6, BORALUS },
+					}),
+				},
 			}),
 			q(52252, {	-- An Explosive Entrance
 				sourceQuests = { 52762 },	-- A Local Guide
@@ -607,18 +682,40 @@ maproot(KUL_TIRAS, BORALUS, {
 				coord = { 60.1, 85.4, BORALUS },
 				maps = { STORMSONG_VALLEY },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Brother Alen questioned
+						provider = { "n", 133951 },	-- Brother Alen
+						coord = { 73.6, 39.4, TIRAGARDE_SOUND },
+					}),
+					objective(3, {	-- 0/1 Lieutenant Wade slain
+						provider = { "n", 138318 },	-- Lieutenant Wade
+						coord = { 73.6, 39.4, TIRAGARDE_SOUND },
+					}),
+				},
 			}),
 			q(50789, {	-- Clear the Air
 				sourceQuests = { 50787 },	-- Make Our Case
 				provider = { "n", 135259 },	-- Taelia
 				coord = { 49.9, 87.3, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Smoking Payload destroyed
+						provider = { "o", 282639 },	-- Smoking Payload
+						coord = { 49.7, 87.2, BORALUS },
+					}),
+				},
 			}),
 			q(51341, {	-- Daughter of the Sea
 				sourceQuests = { 46728 },	-- The Nation of Kul Tiras
 				provider = { "n", 120922 },	-- Lady Jaina Proudmoore
 				coord = { 65.7, 50.6, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Audience with Katherine Proudmoore
+						provider = { "n", 120922 },	-- Lady Jaina Proudmoore
+						coord = { 65.6, 50.6, BORALUS },
+					}),
+				},
 			}),
 			q(47961, {	-- Drustvar
 				sourceQuests = { 47189 },	-- A Nation Divided
@@ -631,6 +728,19 @@ maproot(KUL_TIRAS, BORALUS, {
 				provider = { "n", 135259 },	-- Taelia
 				coord = { 49.9, 87.3, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Ashvane combatant slain
+						providers = {
+							{ "n", 135065 },	-- Ashvane Bodyguard <Ashvane Trading Co.>
+							{ "n", 135325 },	-- Ashvane Conspirator <Ashvane Trading Co.>
+							{ "n", 139557 },	-- Ashvane Bodyguard <Ashvane Trading Co.>
+						},
+						coords = {
+							{ 49.4, 87.0, BORALUS },
+							{ 48.2, 82.6, BORALUS },
+						},
+					}),
+				},
 			}),
 			q(54495, {	-- Expanding Our Influence
 				provider = { "n", 135446 },	-- Vindicator Jaelaana
@@ -650,6 +760,16 @@ maproot(KUL_TIRAS, BORALUS, {
 				},
 				provider = { "n", 135259 },	-- Taelia
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Proudmoore Charger mounted
+						provider = { "n", 135672 },	-- Proudmoore Charger
+						coord = { 47.8, 81.4, BORALUS },
+					}),
+					objective(2, {	-- 0/1 Priscilla Ashvane pursued
+						provider = { "n", 121360 },	-- Priscilla Ashvane
+						coord = { 39.8, 51.2, BORALUS },
+					}),
+				},
 			}),
 			q(52246, {	-- Lost Shipment
 				sourceQuests = { 52194 },	-- Lost Shipment
@@ -657,6 +777,10 @@ maproot(KUL_TIRAS, BORALUS, {
 				coord = { 67.0, 36.2, TIRAGARDE_SOUND },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Emery Camden slain
+						provider = { "n", 140744 },	-- Emery Camden <Company Accountant>
+						coord = { 53.4, 35.2, BORALUS },
+					}),
 					i(161437),	-- Shipping Contract (QI!)
 				},
 			}),
@@ -684,6 +808,12 @@ maproot(KUL_TIRAS, BORALUS, {
 				provider = { "n", 135259 },	-- Taelia
 				coord = { 48.9, 75.5, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/4 Proudmoore Guard rallied
+						provider = { "n", 135075 },	-- Proudmoore Guard
+						coord = { 49.2, 76.4, BORALUS },
+					}),
+				},
 			}),
 			q(50972, {	-- Proudmoore's Parley
 				sourceQuests = { 50790 },	-- Hot Pursuit
@@ -717,6 +847,11 @@ maproot(KUL_TIRAS, BORALUS, {
 				provider = { "n", 150633 },	-- Lady Jaina Proudmoore
 				coord = { 69.34, 27.15, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Meet Calia Menethil
+						provider = { "n", 157234 },	-- Calia Bye
+					}),
+				},
 			}),
 			n(QUESTS, sharedData({
 				qgs = {
@@ -741,12 +876,32 @@ maproot(KUL_TIRAS, BORALUS, {
 				provider = { "n", 137866 },	-- Taelia
 				coord = { 65.2, 68.7, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Sister Adrianna questioned
+						provider = { "n", 133974 },	-- Sister Adrianna
+						coord = { 68.2, 74.0, BORALUS },
+					}),
+					objective(2, {	-- 0/1 Brother Darrel questioned
+						provider = { "n", 133976 },	-- Brother Darrel
+						coord = { 60.4, 85.4, BORALUS },
+					}),
+					objective(3, {	-- 0/1 Sister Celicia questioned
+						provider = { "n", 134033 },	-- Sister Celicia
+						coord = { 66.2, 84.8, BORALUS },
+					}),
+				},
 			}),
 			q(56043, {	-- Send the Fleet	-- also triggered 56881
 				sourceQuests = { 56031 },	-- The Wolf's Offensive
 				provider = { "n", 153932 },	-- Genn Greymane
 				coord = { 70.6, 27.2, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak to Harbormaster Cyrus Crestfall to set sail
+						provider = { "n", 122370 },	-- Cyrus Crestfall <Harbormaster>
+						coord = { 68.0, 22.0, BORALUS },
+					}),
+				},
 			}),
 			q(52153, {	-- Siege of Boralus: Lady Ashvane's Return
 				sourceQuests = { 51445 },	-- Thros, the Blighted Lands
@@ -774,18 +929,36 @@ maproot(KUL_TIRAS, BORALUS, {
 				provider = { "n", 150208 },	-- Tinkmaster Overspark
 				coord = { 67.2, 15.6, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Tinkmaster Overspark slain
+						provider = { "n", 150208 },	-- Tinkmaster Overspark <Chief Architect of Gnomish Engineering>
+						coord = { 67.4, 15.6, BORALUS },
+					}),
+				},
 			}),
 			q(49223, {	-- The Long Con
 				sourceQuests = { 49523 },	-- A Bad Deal
 				provider = { "n", 129940 },	-- Roko <Wandering Merchant> (mobileNPC)
 				coord = { 70.3, 8.4, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Carentan slain
+						provider = { "n", 142644 },	-- Carentan
+						coord = { 61.4, 39.4, BORALUS },
+					}),
+				},
 			}),
 			q(52449, {	-- The Mysterious Island
 				sourceQuests = { 52445 },	-- Tol Dagor: The Fourth Key
 				provider = { "n", 140732 },	-- Flynn Fairwind
 				coord = { 68.0, 22.6, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Report to Katherine Proudmoore in Boralus
+						provider = { "n", 140495 },	-- Katherine Proudmoore <Lord Admiral of Kul Tiras>
+						coord = { 67.0, 36.2, TIRAGARDE_SOUND },
+					}),
+				},
 			}),
 			q(56378, {	-- The Missing Crew
 				-- sourceQuests = {  },	-- UNKNOWN
@@ -793,6 +966,18 @@ maproot(KUL_TIRAS, BORALUS, {
 				coord = { 67.9, 26.4, BORALUS },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Captain Stonestare found
+						provider = { "n", 154901 },	-- Captain Stonestare <Airship Command>
+						coord = { 82.8, 42.6, NAZJATAR },
+					}),
+					objective(2, {	-- 0/1 Captain Greensails found
+						provider = { "n", 154896 },	-- Captain Greensails
+						coord = { 39.6, 75.0, NAZJATAR },
+					}),
+					objective(3, {	-- 0/1 Thermospark found
+						provider = { "n", 154899 },	-- Skycaptain Thermospark
+						coord = { 25.6, 30.6, NAZJATAR },
+					}),
 					follower(1182),	-- Grand Admiral Jes-Tereth
 				},
 			}),
@@ -807,12 +992,23 @@ maproot(KUL_TIRAS, BORALUS, {
 				provider = { "n", 121239 },	-- Flynn Fairwind
 				coord = { 67.7, 22.0, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Water Barrel shot
+						provider = { "n", 124859 },	-- Water Barrel
+					}),
+				},
 			}),
 			q(54992, {	-- The Start of Something Bigger
 				sourceQuests = { 54947 },	-- A Small Team
 				provider = { "n", 150145 },	-- Gila Crosswires
 				coord = { 43.3, 32.0, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Expedition Gyrocopter boarded
+						provider = { "n", 150199 },	-- Expedition Gyrocopter
+						coord = { 43.0, 31.4, BORALUS },
+					}),
+				},
 			}),
 			q(48622, {	-- The Vanishing Lord
 				sourceQuests = { 47961 },	-- Drustvar
@@ -820,6 +1016,12 @@ maproot(KUL_TIRAS, BORALUS, {
 				provider = { "n", 121235 },	-- Taelia
 				coord = { 68.0, 22.0, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Meet with Cyril White
+						provider = { "n", 130419 },	-- Cyril White <Mayor of Fallhaven>
+						coord = { 56.2, 35.2, DRUSTVAR },
+					}),
+				},
 			}),
 			q(56031, {	-- The Wolf's Offensive
 				description = "If not encountered the regular way, this can be obtained via party sync. You need to sync with a character which has just started BFA and gotten the portals unlocked in Boralus, but hasn't proceeded further. You then need to pick up the quest A Dying World and run it again. Continue up to and finish the quest Infusing the Heart. Then this quest should pop up for you.",
@@ -845,7 +1047,13 @@ maproot(KUL_TIRAS, BORALUS, {
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				groups = {
-					i(163161),	-- Tol Dagor Master Key (QI!)
+					objective(1, {	-- 0/1 Tol Dagor Master Key
+						provider = { "i", 163161 },	-- Tol Dagor Master Key
+						cr = 127503,	-- Overseer Korgus <Ashvane Company>
+					}),
+					objective(2, {	-- 0/1 Overseer Korgus slain
+						provider = { "n", 127503 },	-- Overseer Korgus <Ashvane Company>
+					}),
 				},
 			}),
 			q(49715, {	-- Trouble at Greystone Keep
@@ -859,6 +1067,12 @@ maproot(KUL_TIRAS, BORALUS, {
 				provider = { "n", 122370 },	-- Cyrus Crestfall
 				coord = { 67.9, 22.0, BORALUS },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Genn Greymane
+						provider = { "n", 140649 },	-- Genn Greymane <King of Gilneas>
+						coord = { 67.2, 36.2, TIRAGARDE_SOUND },
+					}),
+				},
 			}),
 			q(53815, {	-- Whatever Happened to Saffy Flivvers?
 				sourceQuests = { 55119 },	-- Reporting In!

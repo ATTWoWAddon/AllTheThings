@@ -184,6 +184,10 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 						timeline = { ADDED_5_1_0 },
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Aki the Chosen
+								provider = { "n", 66741 },	-- Aki the Chosen <Grand Master Pet Tamer>
+								coord = { 31.2, 74.2, VALE_OF_ETERNAL_BLOSSOMS },
+							}),
 							i(89125),	-- Sack of Pet Supplies
 						},
 					}),

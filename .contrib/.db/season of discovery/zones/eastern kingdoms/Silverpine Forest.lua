@@ -270,10 +270,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				},
 			}),
 			q(477, {	-- Border Crossings
-				providers = {
-					{ "n", 2121 },	-- Shadow Priest Allister
-					{ "o", 1627 },	-- Dalaran Crate
-				},
+				qg = 2121,	-- Shadow Priest Allister
+				provider = { "o", 1627 },	-- Dalaran Crate
 				coord = { 44.0, 41.0, SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 10,
@@ -299,6 +297,9 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				races = HORDE_ONLY,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/1 Erland must reach Rane Yorick
+						provider = { "n", 1978 },	-- Deathstalker Erland
+					}),
 					i(3455),	-- Deathstalker Shortsword
 				},
 			}),
@@ -334,10 +335,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			}),
 			q(478, {	-- Maps and Runes
 				sourceQuest = 477,	-- Border Crossings
-				providers = {
-					{ "o", 1627 },	-- Dalaran Crate
-					{ "i", 3353 },	-- Rune-inscribed Pendant
-				},
+				provider = { "o", 1627 },	-- Dalaran Crate
+				qi = 3353,	-- Rune-inscribed Pendant (PQI!)
 				coord = { 49.9, 60.4, SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 10,
@@ -386,10 +385,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				},
 			}),
 			q(460, {	-- Resting in Pieces
-				providers = {
-					{ "i", 3317 },	-- A Talking Head
-					{ "o", 1599 },	-- Shallow Grave
-				},
+				provider = { "o", 1599 },	-- Shallow Grave
+				qs = 3317,	-- A Talking Head (QS!)
 				coord = { 65.2, 32.8, SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 12,
@@ -412,10 +409,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			}),
 			q(439, {	-- Rot Hide Clues
 				sourceQuest = 438,	-- The Decrepit Ferry
-				providers = {
-					{ "o", 1593 },	-- Corpse Laden Boat
-					{ "i", 3234 },	-- Deliah's Ring
-				},
+				provider = { "o", 1593 },	-- Corpse Laden Boat
+				qi = 3234,	-- Deliah's Ring (PQI!)
 				coord = { 58.4, 34.9, SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 10,
@@ -468,7 +463,12 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Essence of Nightlash
-						provider = { "i", 3622 },	-- Essence of Nightlash
+						providers = {
+							{ "i", 3622 },	-- Essence of Nightlash
+							{ "n", 1773 },	-- Rot Hide Mystic
+							{ "n", 1772 },	-- Rot Hide Gladerunner
+						},
+						description = "You must kill Rot Hide Mystics and Rot Hide Gladerunners until Nightlash spawns.",
 						coord = { 45.8, 20.4, SILVERPINE_FOREST },
 						cr = 1983,	-- Nightlash
 					}),
@@ -500,10 +500,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			}),
 			q(461, {	-- The Hidden Niche
 				sourceQuest = 460,	-- Resting in Pieces
-				providers = {
-					{ "o", 1599 },	-- Shallow Grave
-					{ "i", 3318 },	-- Alaric's Remains
-				},
+				provider = { "o", 1599 },	-- Shallow Grave
+				qi = 3318,	-- Alaric's Remains (PQI!)
 				coord = { 67.8, 24.8, SILVERPINE_FOREST },
 				races = HORDE_ONLY,
 				lvl = 12,
@@ -542,10 +540,8 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			}),
 			q(491, {	-- Wand to Bethor
 				sourceQuest = 461,	-- The Hidden Niche
-				providers = {
-					{ "o", 112888 },	-- Dusty Shelf
-					{ "i", 3425 },	-- Woven Wand
-				},
+				provider = { "o", 112888 },	-- Dusty Shelf
+				qi = 3425,	-- Woven Wand (PQI!)
 				coord = { 65.3, 24.8, SILVERPINE_FOREST },
 				maps = { UNDERCITY },
 				races = HORDE_ONLY,
@@ -560,11 +556,13 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				sourceQuest = 428,	-- Lost Deathstalkers
 				qg = 1950,	-- Rane Yorick
 				coord = { 53.4, 13.4, SILVERPINE_FOREST },
-				cost = { { "i", 3164, 6 } },	-- Discolored Worg Heart
 				races = HORDE_ONLY,
 				lvl = 10,
 				sym = {{ "select", "itemID", 4596 }},	-- Discolored Healing Potion
 				groups = {
+					objective(1, {	-- 0/6 Discolored Worg Heart
+						cost = {{ "i", 3164, 6 }},	-- 6x Discolored Worg Heart
+					}),
 					i(4597, {	-- Recipe: Discolored Healing Potion (RECIPE!)
 						description = "This item can be sold on the Neutral Auction House to Alliance Alchemists for a... nominal fee.\n\nOnly naturally accessible to Horde Alchemists.",
 					}),
@@ -573,7 +571,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			q(1359, {	-- Zinge's Delivery
 				sourceQuest = 3221,	-- Speak with Renferrel
 				qg = 1937,	-- Apothecary Renferrel
-				qi = 6016,	-- Wolf Heart Sample
+				qi = 10283,	-- Wolf Heart Sample
 				coord = { 43.4, 40.8, SILVERPINE_FOREST },
 				maps = { UNDERCITY },
 				races = HORDE_ONLY,

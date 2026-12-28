@@ -68,14 +68,18 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			q(565, {	-- Bartolo's Yeti Fur Cloak
 				qg = 2438,	-- Bartolo Ginsetti
 				coord = { 49.4, 55.5, HILLSBRAD_FOOTHILLS },
-				cost = {
-					{ "i", 2997, 1 },	-- Bolt of Woolen Cloth
-					{ "i", 2321, 1 },	-- Fine Thread
-					{ "i", 3719, 1 },	-- Hillman's Cloak
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 29,
 				groups = {
+					objective(1, {	-- 0/1 Bolt of Woolen Cloth
+						cost = {{ "i", 2997, 1 }},	-- Bolt of Woolen Cloth
+					}),
+					objective(2, {	-- 0/1 Fine Thread
+						cost = {{ "i", 2321, 1 }},	-- Fine Thread
+					}),
+					objective(3, {	-- 0/1 Hillman's Cloak
+						cost = {{ "i", 3719, 1 }},	-- Hillman's Cloak
+					}),
 					objective(4, {	-- 0/10 Yeti Fur
 						provider = { "i", 3720 },	-- Yeti Fur
 						crs = {
@@ -373,10 +377,12 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 				qg = 2055,	-- Master Apothecary Faranell
 				qi = 3508,	-- Mudsnout Mixture
 				coord = { 48.89, 69.21, UNDERCITY },
-				cost = { { "i", 3388, 1 } },	-- Strong Troll's Blood Potion
 				races = HORDE_ONLY,
 				lvl = 24,
 				groups = {
+					objective(1, {	-- 0/1 Strong Troll's Blood Potion
+						cost = {{ "i", 3388, 1 }},	-- Strong Troll's Blood Potion
+					}),
 					objective(2, {	-- 0/5 Daggerspine Scale
 						provider = { "i", 3509 },	-- Daggerspine Scale
 						crs = {
@@ -419,11 +425,9 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			}),
 			q(524, {	-- Elixir of Agony (5/5)
 				sourceQuest = 517,	-- Elixir of Agony (4/5)
-				providers = {
-					{ "n", 2216 },	-- Apothecary Lydon
-					{ "i", 3520 },	-- Tainted Keg
-					{ "o", 1728 },	-- Dusty Rug
-				},
+				qg = 2216,	-- Apothecary Lydon
+				provider = { "o", 1728 },	-- Dusty Rug
+				qi = 3520,	-- Tainted Keg (PQI!)
 				coord = { 61.45, 19.05, HILLSBRAD_FOOTHILLS },
 				races = HORDE_ONLY,
 				lvl = 24,
@@ -711,13 +715,15 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 					coord = { 62.30, 19.05, HILLSBRAD_FOOTHILLS },
 				}),
 				requireSkill = COOKING,
-				cost = {
-					{ "i", 3712, 10 },	-- Turtle Meat
-					{ "i", 3713, 1 },	-- Soothing Spices
-				},
 				lvl = 28,
 				sym = {{ "select", "itemID", 3729 }},	-- Soothing Turtle Bisque
 				groups = {
+					objective(1, {	-- 0/10 Turtle Meat
+						cost = {{ "i", 3712, 10 }},	-- Turtle Meat
+					}),
+					objective(2, {	-- 0/1 Soothing Spices
+						cost = {{ "i", 3713, 1 }},	-- Soothing Spices
+					}),
 					i(3737),	-- Recipe: Soothing Turtle Bisque (RECIPE!)
 				},
 			},

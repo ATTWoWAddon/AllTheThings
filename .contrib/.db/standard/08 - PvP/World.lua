@@ -137,7 +137,7 @@ root(ROOTS.PVP, pvp(n(WORLD_PVP, {
 					crit(55956, {	-- Nezascar the Sightless
 						_quests = { 72019 },	-- Seeing through the Enemy: Nezascar
 					}),
-					crit(55957, {	-- Rhuzast the Tempest
+					crit(55958, {	-- Rhuzast the Tempest
 						_quests = { 71225 },	-- Blown Through Wind: Rhuzast
 					}),
 				}),

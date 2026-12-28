@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    Dependabot restores this project to discover every direct tool dependency
+    in one place. Keep its references in sync with Directory.Packages.props,
+    including JSON backends that a normal build would skip.
+
+    Run "dotnet restore .contrib/ToolPackages.csproj" from the repository root
+    to check the package set. Each tool builds separately. No files from this
+    project are deployed.
+  -->
+  <PropertyGroup>
+    <TargetFramework>net481</TargetFramework>
+    <!-- The SDK would otherwise include source files from every tool below .contrib. -->
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="CsvHelper" />
+    <PackageReference Include="KeraLua" />
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" />
+    <PackageReference Include="NLua" />
+    <PackageReference Include="Newtonsoft.Json" />
+    <PackageReference Include="System.Memory" />
+    <PackageReference Include="System.Text.Json" />
+    <PackageReference Include="System.Threading.Tasks.Extensions" />
+  </ItemGroup>
+</Project>

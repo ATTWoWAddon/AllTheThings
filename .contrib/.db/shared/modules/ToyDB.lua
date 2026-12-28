@@ -73,13 +73,14 @@ i(276242);	-- Replica Dartol's Rod of Transformation
 i(276896);	-- Everlasting Silvermoon Shimmerwine
 i(288185);	-- Adventurer's Tent
 i(279471);	-- Alcaz Operative Insignia
-i(279519);	-- TODO: name (listed in Forever's Toy table)
+i(279519);	-- Gift of Cenarius
 i(284164);	-- Scarlet Hearthstone
-i(286203);	-- TODO: name (listed in Forever's Toy table)
+i(286203);	-- Festive Mystery Gift
 i(286573);	-- Unleashed Swarm
 -- #if FOREVER
 -- Older items that Forever's Toy table lists as toys; gated so they stay items in the other flavours.
 -- i(5462);	-- Dartol's Rod of Transformation (no longer a toy in Forever; the toy is the Replica, 276242)
+i(5263);	-- Pocket Lint
 i(22728);	-- Steam Tonk Controller
 i(221315);	-- Traveler's Symbols (Rainbow Generator in Season of Discovery)
 -- #endif
@@ -1676,9 +1677,8 @@ i(280821);	-- Trail of Halazzi
 -- PATCH 12.1.7 --
 ------------------
 i(288899);	-- Hexed Tiny Tome
-i(288912);	-- Wood-Cursed Hearthstone
---- UNSORTED ---
 i(286660);	-- Throw Bow
+i(288912);	-- Wood-Cursed Hearthstone
 
 ------------------
 -- PATCH 12.2.0 --
@@ -1687,10 +1687,12 @@ i(286718);	-- Peculiar Pocket Portal
 i(288332);	-- Resonant Azerite Matrix
 i(286763);	-- Reusable Azerite Geode
 --- UNSORTED ---
+i(293961);	-- Anguish Incarnate
 i(288349);	-- Anguished Victory
 i(289563);	-- Astalor's Personal Crystal
 i(288298);	-- Azerite Embracer
 i(288359);	-- Delver's Harrowing Portal
+i(294477);	-- Devouring Champion's Illustrious Banner
 i(289218);	-- Hacked Titan Scanner
 i(291979);	-- Rocky's Secret Handshake
 i(286474);	-- Shan Hai Hearthstone

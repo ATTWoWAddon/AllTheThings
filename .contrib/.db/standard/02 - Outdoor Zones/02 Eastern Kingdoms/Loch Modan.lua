@@ -118,10 +118,8 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 			}),
 			q(199, {	-- A Dark Threat Looms (2/7)
 				sourceQuest = 250,	-- A Dark Threat Looms (1/7)
-				providers = {
-					{ "o", 257 },	-- Suspicious Barrel
-					{ "i", 2563 },	-- Strange Smelling Powder
-				},
+				provider = { "o", 257 },	-- Suspicious Barrel
+				qi = 2563,	-- Strange Smelling Powder (PQI!)
 				coord = { 56.1, 13.3, LOCH_MODAN },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -344,6 +342,25 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/1 Mosshide Tagged
+						provider = { "i", 60681 },	-- Cannary's Cache
+					}),
+					objective(2, {	-- 0/1 Clever Plant Disguise Kit
+						provider = { "i", 60502 },	-- Clever Plant Disguise Kit
+						crs = {
+							44262,	-- Mosshide Representative
+							44263,	-- Bluegill Representative
+							44264,	-- Tunnel Rat Lackey
+						},
+					}),
+					objective(3, {	-- 0/1 Potent Murloc Pheromones
+						provider = { "i", 60503 },	-- Potent Murloc Pheromones
+						crs = {
+							44262,	-- Mosshide Representative
+							44263,	-- Bluegill Representative
+							44264,	-- Tunnel Rat Lackey
+						},
+					}),
 					i(246422, {	-- Thelsamar Hanging Lantern (DECOR!)
 						timeline = { ADDED_11_2_7 },
 					}),
@@ -399,8 +416,10 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/3 Vessel of Dragon's Blood
-						provider = { "i", 7867 },	-- Vessel of Dragon's Blood
-						cost = { { "i", 7866, 1 } },	-- Empty Thaumaturgy Vessel
+						providers = {
+							{ "i", 7867 },	-- Vessel of Dragon's Blood
+							{ "i", 7866 },	-- Empty Thaumaturgy Vessel
+						},
 						cr = 2726,	-- Scorched Guardian
 					}),
 					i(7870, {	-- Thaumaturgy Vessel Lockbox
@@ -527,7 +546,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/5 Crocolisk Meat
-						cost = { { "i", 2924, 5 } },	-- Crocolisk Meat
+						cost = {{ "i", 2924, 5 }},	-- 5x Crocolisk Meat
 						crs = {
 							5053,	-- Deviate Crocolisk
 							2476,	-- Large Loch Crocolisk
@@ -1006,6 +1025,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				isBreadcrumb = true,
+				qi = 60495,	-- Rugelfuss's Status Report (PQI!)
 			}),
 			q(26842, {	-- Out of Gnoll-where
 				sourceQuest = 26176,	-- Onward to Thelsamar
@@ -1267,6 +1287,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				coord = { 25.4, 17.9, LOCH_MODAN },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 60500,	-- Foreman Sharpsneer's Head (PQI!)
 			}),
 			q(27016, {	-- The Joy of Boar Hunting
 				qg = 1187,	-- Daryl the Youngling
@@ -1334,15 +1355,19 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				qg = 1963,	-- Vidra Hearthstove
 				coord = { 34.8, 49.3, LOCH_MODAN },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 3172, 3 },	-- Boar Intestines
-					{ "i", 3173, 3 },	-- Bear Meat
-					{ "i", 3174, 3 },	-- Spider Ichor
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 7,
 				sym = {{ "select", "itemID", 3220 }},	-- Blood Sausage
 				groups = {
+					objective(1, {	-- 0/3 Boar Intestines
+						cost = {{ "i", 3172, 3 }},	-- 3x Boar Intestines
+					}),
+					objective(2, {	-- 0/3 Bear Meat
+						cost = {{ "i", 3173, 3 }},	-- 3x Bear Meat
+					}),
+					objective(3, {	-- 0/3 Spider Ichor
+						cost = {{ "i", 3174, 3 }},	-- 3x Spider Ichor
+					}),
 					i(3679),	-- Recipe: Blood Sausage (RECIPE!)
 				},
 			}),
@@ -1423,6 +1448,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				coord = { 83.4, 65.4, LOCH_MODAN },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 2713,	-- Ol' Sooty's Head (PQI!)
 				groups = {
 					i(59010),	-- Swiftwind Blade
 					i(59008),	-- Unsanitary Gloves

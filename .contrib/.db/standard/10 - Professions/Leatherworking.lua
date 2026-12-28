@@ -60,14 +60,20 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				},
 				qg = 7866,	-- Peter Galen
 				coord = { 37.4, 65.4, AZSHARA },
-				cost = {
-					{ "i", 8203, 2 },	-- Tough Scorpid Breastplate
-					{ "i", 8204, 2 },	-- Tough Scorpid Gloves
-					{ "i", 8165, 10 },	-- Worn Dragonscale
-				},
 				requireSkill = LEATHERWORKING,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/2 Tough Scorpid Breastplate
+						cost = {{ "i", 8203, 2 }},	-- 2x Tough Scorpid Breastplate
+					}),
+					objective(2, {	-- 0/2 Tough Scorpid Gloves
+						cost = {{ "i", 8204, 2 }},	-- 2x Tough Scorpid Gloves
+					}),
+					objective(3, {	-- 0/10 Worn Dragonscale
+						cost = {{ "i", 8165, 10 }},	-- 10x Worn Dragonscale
+					}),
+				},
 			}),
 			q(5145, {	-- Dragonscale Leatherworking [H]
 				altQuests = {
@@ -76,14 +82,20 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				},
 				qg = 7867,	-- Thorkaf Dragoneye
 				coord = { 62.6, 57.4, BADLANDS },
-				cost = {
-					{ "i", 8203, 2 },	-- Tough Scorpid Breastplate
-					{ "i", 8204, 2 },	-- Tough Scorpid Gloves
-					{ "i", 8165, 10 },	-- Worn Dragonscale
-				},
 				requireSkill = LEATHERWORKING,
 				learnedAt = 225,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/2 Tough Scorpid Breastplate
+						cost = {{ "i", 8203, 2 }},	-- 2x Tough Scorpid Breastplate
+					}),
+					objective(2, {	-- 0/2 Tough Scorpid Gloves
+						cost = {{ "i", 8204, 2 }},	-- 2x Tough Scorpid Gloves
+					}),
+					objective(3, {	-- 0/10 Worn Dragonscale
+						cost = {{ "i", 8165, 10 }},	-- 10x Worn Dragonscale
+					}),
+				},
 			}),
 			q(5144, {	-- Elemental Leatherworking [A]
 				altQuests = {
@@ -92,15 +104,23 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				},
 				qg = 7868,	-- Sarah Tanner
 				coord = { 63.6, 76.0, SEARING_GORGE },
-				cost = {
-					{ "i", 7081, 2 },	-- Breath of Wind
-					{ "i", 7075, 2 },	-- Core of Earth
-					{ "i", 7079, 2 },	-- Globe of Water
-					{ "i", 7077, 2 },	-- Heart of Fire
-				},
 				requireSkill = LEATHERWORKING,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/2 Heart of Fire
+						cost = {{ "i", 7077, 2 }},	-- 2x Heart of Fire
+					}),
+					objective(2, {	-- 0/2 Globe of Water
+						cost = {{ "i", 7079, 2 }},	-- 2x Globe of Water
+					}),
+					objective(3, {	-- 0/2 Core of Earth
+						cost = {{ "i", 7075, 2 }},	-- 2x Core of Earth
+					}),
+					objective(4, {	-- 0/2 Breath of Wind
+						cost = {{ "i", 7081, 2 }},	-- 2x Breath of Wind
+					}),
+				},
 			}),
 			q(5146, {	-- Elemental Leatherworking [H]
 				altQuests = {
@@ -109,15 +129,23 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				},
 				qg = 7869,	-- Brumn Winterhoof
 				coord = { 28.2, 45.0, ARATHI_HIGHLANDS },
-				cost = {
-					{ "i", 7081, 2 },	-- Breath of Wind
-					{ "i", 7075, 2 },	-- Core of Earth
-					{ "i", 7079, 2 },	-- Globe of Water
-					{ "i", 7077, 2 },	-- Heart of Fire
-				},
 				requireSkill = LEATHERWORKING,
 				learnedAt = 225,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/2 Heart of Fire
+						cost = {{ "i", 7077, 2 }},	-- 2x Heart of Fire
+					}),
+					objective(2, {	-- 0/2 Globe of Water
+						cost = {{ "i", 7079, 2 }},	-- 2x Globe of Water
+					}),
+					objective(3, {	-- 0/2 Core of Earth
+						cost = {{ "i", 7075, 2 }},	-- 2x Core of Earth
+					}),
+					objective(4, {	-- 0/2 Breath of Wind
+						cost = {{ "i", 7081, 2 }},	-- 2x Breath of Wind
+					}),
+				},
 			}),
 			q(5143, {	-- Tribal Leatherworking [A]
 				sourceQuest = 2853,	-- Master of the Wild Leather [A]
@@ -127,13 +155,17 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				},
 				qg = 7870,	-- Caryssia Moonhunter
 				coord = { 89.4, 46.5, FERALAS },
-				cost = {
-					{ "i", 8214, 1 },	-- Wild Leather Helmet
-					{ "i", 8211, 1 },	-- Wild Leather Vest
-				},
 				requireSkill = LEATHERWORKING,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Wild Leather Vest
+						cost = {{ "i", 8211, 1 }},	-- Wild Leather Vest
+					}),
+					objective(2, {	-- 0/1 Wild Leather Helmet
+						cost = {{ "i", 8214, 1 }},	-- Wild Leather Helmet
+					}),
+				},
 			}),
 			q(5148, {	-- Tribal Leatherworking [H]
 				sourceQuest = 2860,	-- Master of the Wild Leather [H]
@@ -143,13 +175,17 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				},
 				qg = 7871,	-- Se'Jib
 				coord = { 36.6, 34.2, STRANGLETHORN_VALE },
-				cost = {
-					{ "i", 8214, 1 },	-- Wild Leather Helmet
-					{ "i", 8211, 1 },	-- Wild Leather Vest
-				},
 				requireSkill = LEATHERWORKING,
 				learnedAt = 225,
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Wild Leather Vest
+						cost = {{ "i", 8211, 1 }},	-- Wild Leather Vest
+					}),
+					objective(2, {	-- 0/1 Wild Leather Helmet
+						cost = {{ "i", 8214, 1 }},	-- Wild Leather Helmet
+					}),
+				},
 			}),
 		})),
 	}),
@@ -162,10 +198,8 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 		n(QUESTS, {
 			q(36176, {	-- A Call for Huntsman
 				description = "This item can drop from any Draenor mob.",
-				providers = {
-					{ "i", 114877 },	-- Dirty Note
-					{ "n", 75043 },	-- Karnoth
-				},
+				provider = { "n", 75043 },	-- Karnoth
+				qs = 114877,	-- Dirty Note (QS!)
 				timeline = { ADDED_6_0_2 },
 				maps = {
 					FROSTFIRE_RIDGE,
@@ -180,7 +214,7 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 			}),
 			q(36505, {	-- A Warrior's Shroud
 				description = "This item can drop from any Draenor mob.",
-				provider = { "i", 116173 },	-- Tattered Frostwolf Shroud
+				qs = 116173,	-- Tattered Frostwolf Shroud (QS!)
 				timeline = { ADDED_6_0_2 },
 				maps = {
 					FROSTFIRE_RIDGE,
@@ -200,12 +234,14 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 			q(39958, {	-- Skin Deep
 				provider = { "n", 93523 },	-- Namha Moonwater
 				coord = { 35.4, 29.6, LEGION_DALARAN },
-				cost = {
-					{ "i", 124113, 20 },	-- 20x Stonehide Leather
-					{ "i", 124115, 5 },	-- 5x Stormscale
-				},
 				_drop = { "g" },
 				groups = {
+					objective(1, {	-- 0/20 Stonehide Leather
+						cost = {{ "i", 124113, 20 }},	-- 20x Stonehide Leather
+					}),
+					objective(2, {	-- 0/5 Stormscale
+						cost = {{ "i", 124115, 5 }},	-- 5x Stormscale
+					}),
 					r(195119, {	-- Leatherworking (Legion Master)
 						timeline = { ADDED_7_0_3_LAUNCH, REMOVED_8_0_1 },
 						collectible = false,
@@ -248,7 +284,11 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				sourceQuests = { 40196 },	-- Adventuring Anxieties
 				provider = { "n", 93523 },	-- Namha Moonwater
 				coord = { 35.4, 29.6, LEGION_DALARAN },
-				cost = {{"i", 124113, 100 }},	-- 100x Stonehide Leather
+				groups = {
+					objective(1, {	-- 0/100 Stonehide Leather
+						cost = {{ "i", 124113, 100 }},	-- 100x Stonehide Leather
+					}),
+				},
 			}),
 			q(41889, {	-- Dazed of the Past
 				sourceQuests = { 40197 },	-- The Necessary Materials
@@ -508,7 +548,9 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				groups = {
 					r(194709),	-- Warhide Footpads [Rank 2] (RECIPE!)
 					r(194705),	-- Warhide Shoulderguard [Rank 2] (RECIPE!)
-					i(130077),	-- Highmountain Leatherworking Pattern (QI!)
+					i(130077, {	-- Highmountain Leatherworking Pattern (QI!)
+						cost = { { "i", 130078, 3 } },	-- 3x Leatherworking Pattern Scrap
+					}),
 					i(130078),	-- Leatherworking Pattern Scrap (QI!)
 				},
 			}),
@@ -859,16 +901,24 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				provider = { "n", 151173 },	-- Daniss Ghostdancer
 				coord = { 69.6, 29.8, BORALUS },
 				timeline = { ADDED_8_1_5 },
-				cost = {{ "i", 154167, 3 }},	-- 3x Drums of the Maelstrom
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Drums of the Maelstrom
+						cost = {{ "i", 154167, 3 }},	-- 3x Drums of the Maelstrom
+					}),
+				},
 			}),
 			q(55216, {	-- The Audition [H]
 				sourceQuests = { 53995 },	-- The Tauren Tanner
 				provider = { "n", 151162 },	-- Atikka "Ace" Moonchaser
 				coord = { 53.4, 92.5, DAZARALOR },
 				timeline = { ADDED_8_1_5 },
-				cost = {{ "i", 154167, 3 }},	-- 3x Drums of the Maelstrom
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/3 Drums of the Maelstrom
+						cost = {{ "i", 154167, 3 }},	-- 3x Drums of the Maelstrom
+					}),
+				},
 			}),
 			q(55229, {	-- Repaying the Debt
 				sourceQuests = { 55228 },	-- The Audition [A]
@@ -1078,8 +1128,12 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 					{ 29.0, 61.0, VALDRAKKEN },			-- Samar
 					{ 39.4, 55.4, OHNAHRAN_PLAINS },	-- Ekhi
 				},
-				cost = {{ "i", 193386, 1 }},	-- Pioneer's Leather Boots
 				_drop = { "g" },
+				groups = {
+					objective(1, {	-- 0/1 Pioneer's Leather Boots
+						cost = {{ "i", 193386, 1 }},	-- Pioneer's Leather Boots
+					}),
+				},
 			}),
 			q(70256, {	-- Hidden Profession Master Leatherworking
 				name = "Hidden Profession Master: Leatherworking",
@@ -1090,9 +1144,11 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				sourceQuests = { 69979 },	-- A Worthy Hunt
 				provider = { "n", 193110 },	-- Khadin
 				coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
-				cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
 				isRepeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dragon Shard of Knowledge
+						cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
+					}),
 					i(190456),	-- Artisan's Mettle
 				},
 			}),
@@ -1187,7 +1243,11 @@ root(ROOTS.Professions, prof(LEATHERWORKING, bubbleDownSelf({ requireSkill = LEA
 				provider = { "n", 210162 },	-- Magnolia Oaken
 				coord = { 36.8, 63.1, VALDRAKKEN },
 				timeline = { ADDED_10_2_0 },
-				cost = {{ "i", 193386, 3 }},	-- 3x Pioneer's Leather Boots
+				groups = {
+					objective(2, {	-- 0/3 Pioneer's Leather Boots
+						cost = {{ "i", 193386, 3 }},	-- 3x Pioneer's Leather Boots
+					}),
+				},
 			}),
 			q(77946, {	-- Fibrous Thread (TODO: didn't fire hqt as other one)
 				provider = { "n", 210162 },	-- Magnolia Oaken

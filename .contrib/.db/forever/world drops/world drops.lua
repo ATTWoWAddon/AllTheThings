@@ -3573,6 +3573,22 @@ root(ROOTS.WorldDrops, {
 			i(273085, {timeline = {TIMELINE.ADDED_1_60_1}}),	-- Blueprint: Fermenter (RECIPE!)
 			i(13518),	-- Flask of Petrification (RECIPE!)
 			i(3832),	-- Recipe: Draught of Detect Lesser Invisibility (RECIPE!)
+			i(288206, {	-- Recipe: Draught of Water Walking (RECIPE!)
+				description = "Rarely fished up in high-level zones.",
+				maps = {
+					MAP.AZSHARA,
+					MAP.DEADWIND_PASS,
+					MAP.EASTERN_PLAGUELANDS,
+					MAP.FERALAS,
+					MAP.MOONGLADE,
+					MAP.MOUNT_HYJAL,
+					MAP.RIVERGLADES,
+					MAP.STRANGLETHORN_VALE,
+					MAP.TANARIS,
+					MAP.WINTERSPRING,
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(9297),	-- Recipe: Draught of Dream Vision (RECIPE!)
 			i(9298),	-- Recipe: Elixir of Greater Strength (RECIPE!)
 			i(3396),	-- Recipe: Elixir of Lesser Agility (RECIPE!)
@@ -5170,10 +5186,24 @@ root(ROOTS.WorldDrops, {
 				{ 39.5, 63.6, MAP.ASHENVALE },	-- Talondeep Vale
 				{ 69.9, 62.7, MAP.ASHENVALE },	-- Splintertree Post, west of
 			},
+			maps = {
+				MAP.AZSHARA,
+				MAP.MOUNT_HYJAL,
+				MAP.STONETALON_MOUNTAINS,
+			},
 			crs = {
-				3818,	-- Elder Shadowhorn Stag
-				3817,	-- Shadowhorn Stag
-				3816,	-- Wild Buck
+				  4018,	-- Antlered Courser
+				222580,	-- Child of Apa'ro
+				  3818,	-- Elder Shadowhorn Stag
+				  4019,	-- Great Courser
+				248041,	-- Hyjal Stag
+				  8761,	-- Mosshoof Courser
+				  8759,	-- Mosshoof Runner
+				  8760,	-- Mosshoof Stag
+				256809,	-- Predatory Hyjal Stag
+				  3817,	-- Shadowhorn Stag
+				248042,	-- Tainted Hyjal Stag
+				  3816,	-- Wild Buck
 			},
 		}),
 		i(5469, {	-- Strider Meat
@@ -5586,6 +5616,100 @@ root(ROOTS.WorldDrops, {
 				879,	-- Saltscale Hunter
 				875,	-- Saltscale Tide Lord
 				871,	-- Saltscale Warrior
+			},
+		}),
+		i(5082, {	-- Thin Kodo Leather
+			maps = {
+				MAP.MULGORE,
+				MAP.THE_BARRENS,
+			},
+			crs = {
+				3058,	-- Arra'chea
+				3236,	-- Barrens Kodo
+				5827,	-- Brontus
+				3235,	-- Greater Barrens Kodo
+				2973,	-- Kodo Bull
+				2972,	-- Kodo Calf
+				2974,	-- Kodo Matriarch
+				3474,	-- Lakota'mani
+				3234,	-- Lost Barrens Kodo
+				3237,	-- Wooly Kodo
+			},
+		}),
+		i(5117, {	-- Vibrant Plume
+			maps = {
+				MAP.ALTERAC_VALLEY,
+				MAP.AZSHARA,
+				MAP.BADLANDS,
+				MAP.BLASTED_LANDS,
+				MAP.DEADWIND_PASS,
+				MAP.DUSKWOOD,
+				MAP.FELWOOD,
+				MAP.FERALAS,
+				MAP.MOONGLADE,
+				MAP.MOUNT_HYJAL,
+				MAP.STONETALON_MOUNTAINS,
+				MAP.TANARIS,
+				MAP.THE_HINTERLANDS,
+				MAP.THOUSAND_NEEDLES,
+				MAP.TIRISFAL_GLADES,
+				MAP.WESTERN_PLAGUELANDS,
+				MAP.WINTERSPRING,
+			},
+			crs = {
+				6648,	-- Antilos
+				5347,	-- Antilus the Soarer
+				5982,	-- Black Slayer
+				12579,	-- Bloodfury Ripper
+				1809,	-- Carrion Vulture
+				8075,	-- Edana Hatetalon
+				5429,	-- Fire Roc
+				5300,	-- Frayfeather Hippogryph
+				5306,	-- Frayfeather Patriarch
+				5305,	-- Frayfeather Skystormer
+				5304,	-- Frayfeather Stagwing
+				272392,	-- Giant Moonstrider
+				8207,	-- Greater Firebird
+				4490,	-- Grenka Bloodscreech
+				7099,	-- Ironbeak Hunter
+				7097,	-- Ironbeak Owl
+				7098,	-- Ironbeak Screecher
+				7808,	-- Marauding Owlbeast
+				272391,	-- Moonstrider
+				249491,	-- Mountain Squallclimber
+				5362,	-- Northspring Harpy
+				5363,	-- Northspring Roguefeather
+				5364,	-- Northspring Slayer
+				5366,	-- Northspring Windcaller
+				14343,	-- Olm the Wise
+				1811,	-- Plaguewing Vulture
+				2928,	-- Primitive Owlbeast
+				8210,	-- Razortalon
+				5428,	-- Roc
+				2929,	-- Savage Owlbeast
+				4100,	-- Screeching Harpy
+				4101,	-- Screeching Roguefeather
+				4104,	-- Screeching Windcaller
+				5430,	-- Searing Roc
+				5930,	-- Sister Riven
+				7376,	-- Sky Shadow
+				8299,	-- Spiteflayer
+				14283,	-- Stormpike Owl
+				6380,	-- Thunderhead Consort
+				6375,	-- Thunderhead Hippogryph
+				6379,	-- Thunderhead Patriarch
+				6378,	-- Thunderhead Skystormer
+				6377,	-- Thunderhead Stagwing
+				2927,	-- Vicious Owlbeast
+				7455,	-- Winterspring Owl
+				7456,	-- Winterspring Screecher
+				249222,	-- Wormwing Ambusher
+				249223,	-- Wormwing Fledgling
+				249220,	-- Wormwing Harpy
+				249221,	-- Wormwing Windwitch
+				2931,	-- Zaricotl
+				260826,	-- Zarrat Wormwing
+				222243,	-- Zopilote
 			},
 		}),
 		i(9260, {	-- Volatile Rum

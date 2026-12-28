@@ -319,6 +319,28 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							sourceQuest = 96080,	-- Void Strike
 							qg = 257411,	-- Ranger Captain Lilatha
 							coord = { 48.1, 49.7, MAP.MIDNIGHT.SILVERMOON_CITY },
+							groups = {
+								objective(1, {	-- 0/1 Speak to Maren Silverwing
+									provider = { "n", 255473 },	-- Maren Silverwing <Quartermaster>
+									coord = { 48.0, 49.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+								objective(2, {	-- 0/1 Speak to Kul'amara the Fierce
+									provider = { "n", 257415 },	-- Kul'amara the Fierce <Witherbark Tribe>
+									coord = { 48.0, 49.8, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+								objective(3, {	-- 0/1 Speak to Triam Dawnsetter
+									provider = { "n", 255476 },	-- Triam Dawnsetter <Cosmetic Equipment Salvager>
+									coord = { 48.2, 49.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+								objective(4, {	-- 0/1 Speak to Rae'ana
+									provider = { "n", 255495 },	-- Rae'ana <Historian and Research Supplier>
+									coord = { 47.8, 50.4, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+								objective(5, {	-- 0/1 Speak to Sergeant Vornin
+									provider = { "n", 255503 },	-- Sergeant Vornin <Animal Handler>
+									coord = { 48.6, 50.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+								}),
+							},
 						}),
 						q(94383, {	-- Ritual Interest (Unlocks the 'Ritual Sites' faction)
 							description = "Becomes available after accepting 'Outfitting and Allies' (94381).",
@@ -350,15 +372,42 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						header(HEADERS.Achievement, 62569, {	-- Traces in the Dark
 							q(94920, {	-- Hal'hadar Battery Core
 								qs = 266448,	-- Hal'hadar Battery Core (QS!)
+								groups = {
+									objective(1, {	-- 0/100% Speak to an ethereal in the Howling Ridge
+										providers = {
+											{ "n", 261474 },	-- Kifaan <The Consortium>
+											{ "n", 265559 },	-- Kifaan <The Consortium>
+										},
+										coords = {
+											{ 53.8, 70.0, MAP.MIDNIGHT.VOIDSTORM },
+											{ 47.8, 81.2, NAIGTAL },
+										},
+									}),
+								},
 							}),
 							q(95071, {	-- Enchanted Naga Scroll
 								qs = 268809,	-- Enchanted Naga Scroll (QS!)
+								groups = {
+									objective(1, {	-- 0/1 Speak to a Mage in Silvermoon about the Enchanted Scroll
+										provider = { "i", 268809 },	-- Enchanted Naga Scroll
+									}),
+								},
 							}),
 							q(95070, {	-- Permafrosted Keystone
 								qs = 268808,	-- Permafrosted Keystone (QS!)
 							}),
 							q(95069, {	-- Torn Twilight Missive
 								qs = 268807,	-- Torn Twilight Missive (QS!)
+								groups = {
+									objective(1, {	-- 0/1 Speak to Ranger Captain Lilatha
+										provider = { "n", 257411 },	-- Ranger Captain Lilatha
+										coord = { 48.0, 49.6, MAP.MIDNIGHT.SILVERMOON_CITY },
+									}),
+									objective(2, {	-- 0/1 Speak to Riftblade Maella
+										provider = { "n", 255368 },	-- Riftblade Maella
+										coord = { 27.4, 76.6, MAP.MIDNIGHT.SILVERMOON_CITY },
+									}),
+								},
 							}),
 						}),
 						header(HEADERS.Achievement, 62606, {	-- The Sunstrider Omnium
@@ -401,6 +450,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 									},
 									qg = 264065,	-- Magister Umbric
 									coord = { 61.8, 15.0, 2649 },	-- The Lycaneum, Magister's Terrace
+									groups = {
+										objective(1, {	-- 0/3 Omnial Anomalies confronted
+											providers = {
+												{ "n", 264357 },	-- Image of Dar'Khan Drathir <Omnial Echo>
+												{ "n", 264361 },	-- Image of Dath'Remar Sunstrider <Omnial Echo>
+												{ "n", 264309 },	-- Image of Kael'thas Sunstrider <Omnial Echo>
+											},
+											coords = {
+												{ 63.2, 22.6, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
+												{ 64.2, 22.9, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
+											},
+										}),
+									},
 								}),
 								q(96228, {	-- The Shadowed Spire
 									sourceQuests = {
@@ -425,13 +487,29 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 									sourceQuest = 96230,	-- Unravelling the Wards
 									qg = 264945,	-- Grand Magister Rommath
 									coord = { 58.9, 57.3, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
-									groups = { i(274261) },	-- Grand Magister's Key-Cipher (QI!)
+									groups = {
+										objective(3, {	-- 0/1 Grand Magister's Key-Cipher
+											provider = { "i", 274261 },	-- Grand Magister's Key-Cipher
+											coord = { 59.0, 59.4, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
+											cr = 264915,	-- Mirror Image of Belo'vir Salonar <Grand Magister>
+										}),
+									},
 								}),
 								q(96229, {	-- The Void Reveals
 									sourceQuest = 96228,	-- The Shadowed Spire
 									qg = 264067,	-- Magister Umbric
 									coord = { 62.6, 63.1, MAP.MIDNIGHT.EVERSONG_WOODS },
-									groups = { i(274036) },	-- Void Magicule (QI!)
+									groups = {
+										objective(2, {	-- 0/1 Void Magicule inspected
+											provider = { "n", 264791 },	-- Bound Horror from Beyond <Shadow of Dar'khan>
+											coord = { 62.5, 62.6, MAP.MIDNIGHT.EVERSONG_WOODS },
+										}),
+										objective(3, {	-- 0/1 Void Magicule
+											provider = { "i", 274036 },	-- Void Magicule
+											coord = { 62.5, 62.6, MAP.MIDNIGHT.EVERSONG_WOODS },
+											cr = 264791,	-- Bound Horror from Beyond <Shadow of Dar'khan>
+										}),
+									},
 								}),
 								q(96232, {	-- Return to the Omnium
 									sourceQuests = {
@@ -512,7 +590,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 									},
 									qg = 264070,	-- Grand Magister Rommath
 									coord = { 59.7, 10.9, 2649 },	-- The Lycaneum, Magister's Terrace
-									qi = 274577,	-- Dark-Ley Coalescence (QI!)
+									groups = {
+										objective(1, {	-- 0/5 Dark-Ley Coalescence
+											provider = { "i", 274577 },	-- Dark-Ley Coalescence
+										}),
+									},
 								}),
 								q(96443, {	-- Seeking Knowledge Week 4 of 5: Magical Primessence
 									sourceQuests = {
@@ -521,13 +603,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 									},
 									qg = 264070,	-- Grand Magister Rommath
 									coord = { 59.7, 10.9, 2649 },	-- The Lycaneum, Magister's Terrace
-									qis = {
-										274583,	-- Primessence of Arcane (QI!)
-										274585,	-- Primessence of Death (QI!)
-										274580,	-- Primessence of Fel (QI!)
-										274582,	-- Primessence of Life (QI!)
-										274584,	-- Primessence of Light (QI!)
-										274581,	-- Primessence of Shadow (QI!)
+									groups = {
+										objective(2, {	-- 0/1 Primessence of Shadow
+											provider = { "i", 274581 },	-- Primessence of Shadow
+										}),
+										objective(3, {	-- 0/1 Primessence of Death
+											provider = { "i", 274585 },	-- Primessence of Death
+										}),
+										objective(4, {	-- 0/1 Primessence of Arcane
+											provider = { "i", 274583 },	-- Primessence of Arcane
+										}),
+										objective(5, {	-- 0/1 Primessence of Life
+											provider = { "i", 274582 },	-- Primessence of Life
+										}),
+										objective(6, {	-- 0/1 Primessence of Light
+											provider = { "i", 274584 },	-- Primessence of Light
+										}),
+										objective(7, {	-- 0/1 Primessence of Fel
+											provider = { "i", 274580 },	-- Primessence of Fel
+										}),
 									},
 								}),
 								q(96444, {	-- Seeking Knowledge Week 5 of 5: Off-World Magic
@@ -537,9 +631,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 									},
 									qg = 264069,	-- Magister Umbric
 									coord = { 60.5, 11.4, 2649 },	-- The Lycaneum, Magister's Terrace
-									qis = {
-										274640,	-- Arcfluxion Hydrospore (QI!)
-										274620,	-- Singularian Cryocore (QI!)
+									groups = {
+										objective(2, {	-- 0/1 Singularian Cryocore
+											provider = { "i", 274620 },	-- Singularian Cryocore
+										}),
+										objective(3, {	-- 0/1 Arcfluxion Hydrospore
+											provider = { "i", 274640 },	-- Arcfluxion Hydrospore
+										}),
 									},
 								}),
 								q(99509, {	-- Seeking Knowledge: Archival Logic
@@ -547,7 +645,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 									qg = 264070,	-- Grand Magister Rommath
 									coord = { 59.7, 10.9, 2649 },	-- The Lycaneum, Magister's Terrace
 									timeline = { ADDED_12_1_7 },
-									qi = 288353,	-- Runic Archive Orb (QI!)
+									groups = {
+										objective(3, {	-- 0/1 Runic Archive Orb
+											provider = { "i", 288355 },	-- Runic Archive Orb
+										}),
+										objective(4, {	-- 0/1 Runic Archive Orb
+											provider = { "i", 288353 },	-- Runic Archive Orb
+										}),
+									},
 								}),
 								q(99647, {	-- Seeking Knowledge: Coreway Rune Fragment
 									qs = 288355,	-- Runic Archive Orb (QS!)

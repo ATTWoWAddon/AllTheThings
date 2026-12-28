@@ -54,8 +54,54 @@ local function AssignAPIWrapper(name, ...)
 	app.print("No valid function for", name)  -- If no valid function is found, print an error message.
 end
 
+-- On regional clients UnitName's second return is a surname.
+app.HasRegionalUniqueNames = RegionalUniqueNamesEnabled and RegionalUniqueNamesEnabled();
+
 -- System Level APIs
 AssignAPIWrapper("issecretvalue", issecretvalue, function() return false; end);
+
+if app.IsForever then
+	local regionCodes = { "US", "KR", "EU", "TW", "CN" };
+
+	--- Prefer the game account's region. A TW player can connect through the KR portal.
+	---@param guid string? # Player GUID for the Battle.net query.
+	---@return string? region # Region code, test region ID, or nil when unavailable.
+	function lib.GetPlayerRegion(guid)
+		local lookup = C_BattleNet and C_BattleNet.GetGameAccountInfoByGUID;
+		local account = guid and lookup and lookup(guid);
+		local id = account and account.regionID;
+		if regionCodes[id] then return regionCodes[id]; end
+
+		local clientID = GetCurrentRegion and GetCurrentRegion();
+		-- An unnamed PTR region must not inherit a different portal's code.
+		if type(id) == "number" and id > 0 and id ~= clientID then return "ID " .. id; end
+		local code = GetCurrentRegionName and GetCurrentRegionName();
+		if type(code) == "string" and code ~= "" then return code:upper(); end
+		if type(clientID) == "number" and clientID > 0 then
+			return regionCodes[clientID] or ("ID " .. clientID);
+		end
+	end
+
+	--- Read the ruleset without guessing PvE when the client has no PvP information.
+	---@return "Hardcore"|"RP-PvP"|"RP-PvE"|"PvP"|"PvE"|nil ruleset
+	function lib.GetPlayerRuleset()
+		if not C_GameRules then return; end
+		---@type { HardcoreRuleset: Enum.GameRule?, PvPRuleset: Enum.GameRule?, RPRuleset: Enum.GameRule? }?
+		local rules = Enum and Enum.GameRule;
+		local active = C_GameRules.IsGameRuleActive;
+		-- Hardcore has its own entry in AvailableSuperDistrict, with no PvE or RP suffix.
+		local hardcore = active and rules and rules.HardcoreRuleset and active(rules.HardcoreRuleset);
+		if hardcore == nil and C_GameRules.IsHardcoreActive then hardcore = C_GameRules.IsHardcoreActive(); end
+		if hardcore then return "Hardcore"; end
+		if not active or not rules or not rules.PvPRuleset then return; end
+
+		local pvp = active(rules.PvPRuleset);
+		if type(pvp) ~= "boolean" then return; end
+		local mode = pvp and "PvP" or "PvE";
+		if rules.RPRuleset and active(rules.RPRuleset) then return "RP-" .. mode; end
+		return mode;
+	end
+end
 
 -- Battle.net APIs
 local C_BattleNet = C_BattleNet;

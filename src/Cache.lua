@@ -1,13 +1,77 @@
 local _, app = ...;
 
 -- Global locals
-local next, rawget
-	= next, rawget
+local next, rawget, rawset, setmetatable
+	= next, rawget, rawset, setmetatable
+
+-- App locals (used by several of the blocks below)
+local EachCoordMap = app.EachCoordMap
 
 -- CRIEVE NOTE: This might look weird, but keeping this out of the scope made it run really quite fast.
 local CacheFields;
 -- Finishes a pausable CacheFields which is currently paused (see app.CacheFieldsPausable)
 local FinishPausedCacheFields;
+
+-- A cache is 'cache[field][id] = { Things }'. Most ids have one Thing, and most of those lists are never asked for,
+-- so a Thing which is alone under its id is kept without a list: in a table of its own beside the field's table
+-- ('LoneThings'), from where it becomes a list in the field's table the first time something asks for that id.
+-- Whoever indexes a field's table by id gets a list as always. Whoever goes through the whole table of a field
+-- (pairs/next) would miss the lone Things, so the functions which hand out a whole table give every lone Thing of
+-- that field its list first, and from then on that field keeps lists only ('ListsOnly').
+local LoneThings, ListsOnly = setmetatable({}, { __mode = "k" }), setmetatable({}, { __mode = "k" })
+local FieldTableMeta = {
+	__index = function(t, id)
+		local lone = LoneThings[t]
+		local thing = lone[id]
+		local list
+		if thing ~= nil then
+			lone[id] = nil
+			list = { thing }
+		else
+			list = {}
+		end
+		rawset(t, id, list)
+		return list
+	end
+}
+local CacheMeta = {
+	__index = function(t, field)
+		local fieldTable = setmetatable({}, FieldTableMeta)
+		LoneThings[fieldTable] = {}
+		rawset(t, field, fieldTable)
+		return fieldTable
+	end
+}
+-- Gives every lone Thing of a field's table its list, and has that table keep lists only from then on
+local function UseListsOnly(fieldTable)
+	if ListsOnly[fieldTable] then return end
+	ListsOnly[fieldTable] = true
+	local lone = LoneThings[fieldTable]
+	if lone then
+		for id,thing in next,lone do
+			lone[id] = nil
+			rawset(fieldTable, id, { thing })
+		end
+	end
+end
+-- Adds a group to the list of an id in a field's table
+local function AddToFieldTable(fieldTable, id, group)
+	local list = rawget(fieldTable, id)
+	if list then
+		list[#list + 1] = group
+		return
+	end
+	local lone = LoneThings[fieldTable]
+	local thing = lone[id]
+	if thing ~= nil then
+		lone[id] = nil
+		rawset(fieldTable, id, { thing, group })
+	elseif ListsOnly[fieldTable] then
+		rawset(fieldTable, id, { group })
+	else
+		lone[id] = group
+	end
+end
 
 -- Cache a given group into the current cache for the provided field and value
 local currentCache;
@@ -16,8 +80,7 @@ local AllCaches = setmetatable({}, {
 		local cache = { name = name, skipMapCaching = false };
 		t[name] = cache;
 		cache.CacheField = function(group, field, value)
-			local c = cache[field][value]
-			c[#c + 1] = group
+			AddToFieldTable(cache[field], value, group)
 		end
 		cache.CacheFields = function(groups, skipMapCaching)
 			-- a paused caching belongs to the cache which was current when it paused
@@ -27,11 +90,17 @@ local AllCaches = setmetatable({}, {
 			CacheFields(groups, skipMapCaching or cache.skipMapCaching);
 			currentCache = oldCache;
 		end
-		setmetatable(cache, app.MetaTable.AutoTableOfTables);
+		setmetatable(cache, CacheMeta);
 		cache.npcID = cache.creatureID;	-- identical cache as creatureID (probably deprecate creatureID use eventually)
 		return cache;
 	end,
 });
+app.Memory.AddRoot("search caches", AllCaches)
+app.Memory.AddRoot("search caches: lone Things", LoneThings, "search caches")
+-- The lone Things of a field's table, by id (for the memory report)
+app.GetCacheLoneThings = function(fieldTable)
+	return LoneThings[fieldTable]
+end
 currentCache = AllCaches.default;
 
 do	-- Cache & Search Functions
@@ -39,23 +108,35 @@ local ipairs, print, type, math_floor
 	= ipairs, print, type, math.floor
 local ArrayAppend = app.ArrayAppend
 
+-- Only assigned while '/att memory reads' is recording (see lib/Memory.lua): the lists which were asked for by id,
+-- and how often the whole table of a field was asked for
+local ReadLists, ReadContainers
+app.SetCacheReadTracking = function(lists, containers)
+	ReadLists, ReadContainers = lists, containers
+end
+
 -- All Cache Searching
 app.SearchForFieldInAllCaches = function(field, id)
 	-- Returns: A table containing all groups which contain the provided id for a given field from all established data caches.
 	local groups = {};
+	local list
 	for _,cache in next,AllCaches do
-		ArrayAppend(groups, cache[field][id]);
+		list = cache[field][id]
+		if ReadLists then ReadLists[list] = true end
+		ArrayAppend(groups, list);
 	end
 	return groups;
 end;
 app.SearchForManyInAllCaches = function(field, ids)
 	-- Returns: A table containing all groups which contain the provided each of the provided ids for a given field from all established data caches.
 	local groups = {};
-	local fieldCache;
+	local fieldCache, list;
 	for _,cache in next,AllCaches do
 		fieldCache = cache[field];
 		for i=1,#ids do
-			ArrayAppend(groups, fieldCache[ids[i]]);
+			list = fieldCache[ids[i]]
+			if ReadLists then ReadLists[list] = true end
+			ArrayAppend(groups, list);
 		end
 	end
 	return groups;
@@ -68,23 +149,86 @@ end
 -- Cache-Based Searching
 app.GetField = function(field, id)
 	-- Returns: A table containing all groups which contain the provided id for a given field.
-	return currentCache[field][id];
+	local list = currentCache[field][id];
+	if ReadLists then ReadLists[list] = true end
+	return list;
 end
 app.GetFieldContainer = function(field)
 	-- Returns: A table containing all groups which contain a given field.
-	return currentCache[field];
+	-- (to go through all of it: every id has a list from here on. See HasCachedField and CachedFieldIDs otherwise)
+	if ReadContainers then ReadContainers[field] = (ReadContainers[field] or 0) + 1 end
+	local container = currentCache[field];
+	UseListsOnly(container)
+	return container;
 end
 local function GetRawField(field, id)
 	-- Returns: A table containing all groups which contain the provided id for a given field.
 	-- NOTE: Can be nil for simplicity in use
 	local container = rawget(currentCache, field)
-	if container then return rawget(container, id) end
+	if container then
+		local list = rawget(container, id)
+		-- (a lone Thing gets its list by being asked for)
+		if list == nil and LoneThings[container][id] ~= nil then list = container[id] end
+		if ReadLists and list then ReadLists[list] = true end
+		return list
+	end
 end
 app.GetRawField = GetRawField;
 app.GetRawFieldContainer = function(field)
 	-- Returns: The actual table containing all groups which contain a given field
 	-- NOTE: Can be nil for simplicity in use
-	return rawget(currentCache, field);
+	-- (to go through all of it: every id has a list from here on. See HasCachedField and CachedFieldIDs otherwise)
+	if ReadContainers then ReadContainers[field] = (ReadContainers[field] or 0) + 1 end
+	local container = rawget(currentCache, field);
+	if container then UseListsOnly(container) end
+	return container;
+end
+-- The ids cached under the field, as a list of their own
+app.GetCachedFieldIDList = function(field)
+	local ids, count = {}, 0
+	for id in app.CachedFieldIDs(field) do
+		count = count + 1
+		ids[count] = id
+	end
+	return ids
+end
+-- What is cached under an id of the field, without making a list for a Thing which is alone there:
+-- returns the list (or nil), or nil and the lone Thing
+app.GetRawFieldThings = function(field, id)
+	local container = rawget(currentCache, field)
+	if container then
+		local list = rawget(container, id)
+		if list then return list end
+		return nil, LoneThings[container][id]
+	end
+end
+-- Whether anything was ever cached or asked for under the field (what 'GetRawFieldContainer(field) ~= nil' tells,
+-- without asking for the whole table)
+app.HasCachedField = function(field)
+	return rawget(currentCache, field) ~= nil
+end
+-- Whether any id is cached under the field
+app.HasCachedFieldIDs = function(field)
+	local container = rawget(currentCache, field)
+	return container ~= nil and (next(container) ~= nil or next(LoneThings[container]) ~= nil)
+end
+-- Goes through the ids cached under the field, without their Things: 'for id in app.CachedFieldIDs(field) do'
+-- (nothing may be cached under the field meanwhile)
+app.CachedFieldIDs = function(field)
+	local container = rawget(currentCache, field)
+	if not container then return next, app.EmptyTable end
+	local lone = LoneThings[container]
+	-- (the lone ones first: asking for one of them by id meanwhile moves it into the other table)
+	local inLone, id = true, nil
+	return function()
+		if inLone then
+			id = next(lone, id)
+			if id ~= nil then return id end
+			inLone = false
+		end
+		id = next(container, id)
+		return id
+	end
 end
 
 -- NOTE: Planning on repurposing these to build the results if they're missing.
@@ -103,17 +247,50 @@ local function BuildFieldContainerRecursively(group, field, cache)
 end
 app.SearchForFieldContainer = function(field)
 	-- Returns: A table containing all groups which contain a given field.
+	if ReadContainers then ReadContainers[field] = (ReadContainers[field] or 0) + 1 end
 	local cache = rawget(currentCache, field);
 	if not cache then
 		-- Build the cache now, this will create and store it in the current cache
 		cache = currentCache[field];
 		BuildFieldContainerRecursively(app:GetDatabaseRoot(), field, cache);
 	end
+	UseListsOnly(cache)
 	return cache;
+end
+-- Whether the group is a part of the main list (app:GetDatabaseRoot()): not only of a hidden list such as Unsorted,
+-- Never Implemented or the Hidden Quest Triggers, and not a copy made for another window.
+-- The field caches above hold the groups of every one of those lists, so windows which build their content from a
+-- cache (and show as Dynamic Categories in the main list) use this to list only the real Things.
+-- The answer is kept for every group it walks through (they share most of their parents, and groups don't move
+-- once loaded); all of it is dropped when the database root is another one than before.
+local InDatabase, InDatabaseRoot = setmetatable({}, { __mode = "k" }), nil
+app.IsInDatabase = function(group)
+	local root = app:GetDatabaseRoot()
+	if root ~= InDatabaseRoot then
+		InDatabase = setmetatable({}, { __mode = "k" })
+		InDatabaseRoot = root
+		if root then InDatabase[root] = true end
+	end
+	-- walk up until a group with a known answer, or the top of its list
+	local path, count, known = {}, 0, nil
+	while group do
+		known = InDatabase[group]
+		if known ~= nil then break end
+		count = count + 1
+		-- (nothing is that deep: a loop in the parents)
+		if count > 64 then return false end
+		path[count] = group
+		group = rawget(group, "parent")
+	end
+	known = known or false
+	for i=1,count do InDatabase[path[i]] = known end
+	return known
 end
 app.SearchForField = function(field, id)
 	-- Returns: A table containing all groups which contain the provided id for a given field.
-	return currentCache[field][id];
+	local list = currentCache[field][id];
+	if ReadLists then ReadLists[list] = true end
+	return list;
 end
 
 -- Recursive Searching
@@ -344,8 +521,7 @@ do	-- Field Caching & Converters
 local function CacheField(group, field, value)
 	-- comment this in for testing if some caching issue happens
 	-- if not (field and value) then print("Attempting to cache invalid data", field, value, group.text); end
-	local c = currentCache[field][value]
-	c[#c + 1] = group
+	AddToFieldTable(currentCache[field], value, group)
 end
 local fieldConverters, runners = {}, {};
 local mapKeyUncachers;
@@ -402,26 +578,30 @@ end
 
 -- MapID Caching
 local currentMapGroup = {}
+-- Returns true only if the group became the caching group of the map, which its uncacher has to undo.
+-- (a group without sub-groups never does, so most Things with coords or maps have nothing to undo)
 local function cacheMapID(group, mapID)
 	-- already are within a caching group for this mapID or not allowing map caching, don't cache
 	if currentMapGroup[mapID] or not allowMapCaching then return end
 	-- this group should not be map-cached into its coord map
 	-- if the group has no sub-groups, then we allow caching for this new mapID, but don't capture it as a mapgroup
-	if rawget(group, "g") then
+	local captured = rawget(group, "g") and true
+	if captured then
 		-- otherwise capture this group as the containing cache group of this mapID
 		-- app.PrintDebug(">>>map:",mapID,group.key,group[group.key])
 		currentMapGroup[mapID] = group
 	end
 
 	CacheField(group, "mapID", mapID);
-	return true
+	return captured
 end
 fieldConverters.mapID = cacheMapID;
 fieldConverters.maps = function(group, value)
+	local captured
 	for i=1,#value do
-		cacheMapID(group, value[i]);
+		captured = cacheMapID(group, value[i]) or captured
 	end
-	return true;
+	return captured
 end
 fieldConverters.flightpathID = function(group, value)
 	CacheField(group, "flightpathID", value);
@@ -431,10 +611,11 @@ fieldConverters.flightpathID = function(group, value)
 end
 fieldConverters.coords = function(group, coords)
 	if not IsKeyIgnoredForCoord[group.key](group) then
-		for mapID,_ in next,coords do
-			cacheMapID(group, mapID);
+		local captured
+		for _,mapID in EachCoordMap(coords) do
+			captured = cacheMapID(group, mapID) or captured
 		end
-		return true;
+		return captured
 	end
 end
 fieldConverters.explorationID = function(group, value)
@@ -457,7 +638,7 @@ mapKeyUncachers = {
 		end
 	end,
 	["coords"] = function(group, coords)
-		for mapID,_ in next,coords do
+		for _,mapID in EachCoordMap(coords) do
 			uncacheMap(group, mapID);
 		end
 	end,
@@ -533,7 +714,7 @@ local function zoneTextAreasRunner(group, value)
 	local mapIDs, info = {}, nil;
 	local coords = group.coords
 	if coords then
-		for parentMapID,_ in next,coords do
+		for _,parentMapID in EachCoordMap(coords) do
 			if not mapIDs[parentMapID] then
 				mapIDs[parentMapID] = 1;
 				info = C_Map_GetMapInfo(parentMapID);
@@ -589,7 +770,7 @@ local function zoneTextNamesRunner(group, value)
 
 	-- Remap the original mapID to the new mapID when it encounters any of these artIDs.
 	if group.coords then
-		for originalMapID,_ in next,group.coords do
+		for _,originalMapID in EachCoordMap(group.coords) do
 			local names = MapRemapping[originalMapID].names;
 			for i=1,#value do
 				names[value[i]] = mapID;
@@ -812,6 +993,9 @@ local function cacheQuestStarterItem(group, qsItemID)
 end
 fieldConverters.creatureID = cacheCreatureID;
 fieldConverters.npcID = cacheCreatureID;
+fieldConverters.cr = cacheCreatureID;
+fieldConverters.qg = cacheCreatureID;
+fieldConverters.qs = cacheQuestStarterItem;
 fieldConverters.crs = function(group, value)
 	for i=1,#value do
 		cacheCreatureID(group, value[i]);
@@ -952,6 +1136,9 @@ fieldConverters.lc = function(group, value)
 		end
 	end
 end
+fieldConverters.sourceQuest = function(group, value)
+	CacheField(group, "sourceQuestID", value);
+end
 fieldConverters.sourceQuests = function(group, value)
 	for i=1,#value do
 		CacheField(group, "sourceQuestID", value[i]);
@@ -1013,6 +1200,9 @@ fieldConverters.poiIDs = function(group, value)		-- Referenced in World Quests W
 		CacheField(group, "poiID", value[i])
 	end
 end
+fieldConverters.qi = function(group, value)
+	CacheField(group, "qItemID", value);
+end
 fieldConverters.qis = function(group, value)		-- Referenced in Modules/Search
 	for i=1,#value do
 		CacheField(group, "qItemID", value[i])
@@ -1068,13 +1258,13 @@ do	-- Async Runner keys
 local Runner = app.FunctionRunner
 app.AddEventHandler("OnInit", function() Runner.Run() end)
 local function CheckGroupSourceQuestsForUnlock(group)
-	local sqs = group.sourceQuests
-	if not sqs then return end	-- this should be verified by parser
+	local sq, sqs = group.sourceQuest, group.sourceQuests
+	if not sq and not sqs then return end	-- this should be verified by parser
 
 	local IsQuestFlaggedCompleted = app.IsQuestFlaggedCompleted
-	local req = group.sqreq or #sqs
-	for i=1,#sqs do
-		if IsQuestFlaggedCompleted(sqs[i]) then
+	local req = group.sqreq or app.CountIDs(sq, sqs)
+	for _,questID in app.EachID(sq, sqs) do
+		if IsQuestFlaggedCompleted(questID) then
 			req = req - 1
 		end
 	end

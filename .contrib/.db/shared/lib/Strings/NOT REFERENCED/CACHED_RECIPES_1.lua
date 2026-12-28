@@ -7,10 +7,10 @@ createLocalizationString({
 		de = "Gespeichert ",
 		es = "Cargada ",
 		mx = "Guardada ",
-		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
+		fr = "Mise en cache de ",	-- TODO: verify it.
+		it = "Memorizzate ",	-- TODO: verify it.
+		ko = "캐시됨: ",	-- TODO: verify it.
+		pt = "Armazenadas ",	-- TODO: verify it.
 		ru = "Кэшировано ",
 		cn = "缓存 ",
 		tw = "快取 ",

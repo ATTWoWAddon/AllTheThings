@@ -152,25 +152,13 @@ local function ConvertCoordsForGroup(group)
 	end
 	local coords = group.coords;
 	if coords then
-		-- Check to see if it has the old format.
-		if #coords > 0 then
-			-- Yup, it sure is. let's update that.
-			local newCoords = {};
-			for i,coord in ipairs(coords) do
-				local coordsForMap = newCoords[coord[3]];
-				if not coordsForMap then
-					coordsForMap = {};
-					newCoords[coord[3]] = coordsForMap;
-				end
-				coordsForMap[#coordsForMap+1] = { coord[1], coord[2] }
+		-- Data saved by earlier versions has its points by map: { [mapID] = points }, where points were { x, y } pairs.
+		-- Now it's a list of points. (map 1 looks like a list as well, but its first entry is a list of pairs)
+		if type(coords) == "table" then
+			local first = coords[1];
+			if first == nil or (type(first) == "table" and type(first[1]) == "table") then
+				group.coords = app.CoordsFromMaps(coords);
 			end
-			group.coords = newCoords;
-			--[[
-			print("OLD COORDS:");
-			DevTools_Dump(coords);
-			print("NEW COORDS:");
-			DevTools_Dump(newCoords);
-			]]--
 		end
 	end
 end
@@ -230,11 +218,11 @@ local ExportRawKeyValueHandlers = {
 	end,
 	coords = function(key, value)
 		local lines = {"{"};
-		for mapID,coordsForMap in pairs(value) do
+		for mapID,points in pairs(app.CoordsByMap(value)) do
 			lines[#lines + 1] = "\t[" .. mapID .. "] = {"
-			for i,o in ipairs(coordsForMap) do
+			for _,point in ipairs(points) do
 				-- floor coords to nearest tenth
-				lines[#lines + 1] = "\t\t{ " .. ("%.1f"):format(app.round(o[1], 1)) .. ", " .. ("%.1f"):format(app.round(o[2], 1)) .. " },";
+				lines[#lines + 1] = "\t\t{ " .. ("%.1f"):format(app.round(point[1], 1)) .. ", " .. ("%.1f"):format(app.round(point[2], 1)) .. " },";
 			end
 			lines[#lines + 1] = "\t},";
 		end
@@ -324,11 +312,11 @@ local ExportKeyValueHandlers = {
 	end,
 	coords = function(key, value)
 		local lines = {"{"};
-		for mapID,coordsForMap in pairs(value) do
+		for mapID,points in pairs(app.CoordsByMap(value)) do
 			lines[#lines + 1] = "\t[" .. mapID .. "] = {\t-- " .. (app.GetMapName(mapID) or UNKNOWN)
-			for i,o in ipairs(coordsForMap) do
+			for _,point in ipairs(points) do
 				-- floor coords to nearest tenth
-				lines[#lines + 1] = "\t\t{ " .. ("%.1f"):format(app.round(o[1], 1)) .. ", " .. ("%.1f"):format(app.round(o[2], 1)) .. " },";
+				lines[#lines + 1] = "\t\t{ " .. ("%.1f"):format(app.round(point[1], 1)) .. ", " .. ("%.1f"):format(app.round(point[2], 1)) .. " },";
 			end
 			lines[#lines + 1] = "\t},";
 		end
@@ -371,6 +359,13 @@ local ExportKeyValueHandlers = {
 	end
 }
 ExportKeyValueHandlers.qgs = ExportKeyValueHandlers.crs
+ExportKeyValueHandlers.cr = function(key, value)
+	return key .. " = " .. value .. ",\t-- " .. (app.NPCNameFromID[value] or UNKNOWN);
+end
+ExportKeyValueHandlers.qg = ExportKeyValueHandlers.cr
+ExportKeyValueHandlers.sourceQuest = function(key, value)
+	return key .. " = " .. value .. ",\t-- " .. (app.GetQuestName(value) or UNKNOWN);
+end
 ExportKeyValueHandlers.nextQuests = ExportKeyValueHandlers.sourceQuests
 local function ExportRawDataToString(data, depth)
 	-- ignore string-keyed entries; they should not be exported
@@ -640,7 +635,7 @@ app:CreateWindow("Debugger", {
 			local pos = C_Map_GetPlayerMapPosition(mapID, "player");
 			if pos then
 				local px, py = pos:GetXY();
-				info.coords = { [mapID] = { { px * 100, py * 100 } } };
+				info.coords = { { px * 100, py * 100, mapID } };
 			end
 			if mapInfo then
 				while mapID and mapID ~= 0 do
@@ -1122,7 +1117,7 @@ app:CreateWindow("Debugger", {
 				if ot == "GameObject" then
 					providers[#providers+1] = { "o", npcID }
 				else
-					info.qgs = {npcID};
+					info.qg = npcID;
 				end
 				local faction = UnitFactionGroup(npc);
 				if faction then

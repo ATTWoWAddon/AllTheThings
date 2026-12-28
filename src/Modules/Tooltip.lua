@@ -20,6 +20,7 @@ timeFormatter:Init(1, SecondsFormatter.Abbreviation.Truncate);
 -- App locals
 local GetRelativeValue, SearchForField, SearchForObject = app.GetRelativeValue, app.SearchForField, app.SearchForObject
 local distance = app.distance
+local EachCoord = app.EachCoord
 local Callback = app.CallbackHandlers.Callback
 local function CleanColor(text)
 	return text:gsub("|c%x%x%x%x%x%x%x%x",""):gsub("|r","")
@@ -73,9 +74,9 @@ if app.IsRetail then
 				-- app.PrintDebug("Checking results",#searchResults,objectID)
 				for j,searchResult in ipairs(searchResults) do
 					if InGame(searchResult) then
-						if searchResult.coords and searchResult.coords[mapID] then
-							for _,coord in ipairs(searchResult.coords[mapID]) do
-								dist = distance(px, py, coord[1], coord[2]);
+						if searchResult.coords then
+							for _,x,y,coordMapID in EachCoord(searchResult.coords) do
+								dist = coordMapID == mapID and distance(px, py, x, y);
 								if dist and dist < closestDistance then
 									closestDistance = dist;
 									closestObjectID = objectID;
@@ -135,9 +136,9 @@ else
 				searchResults = SearchForField("objectID", objectID);
 				if searchResults and #searchResults > 0 then
 					for j,searchResult in ipairs(searchResults) do
-						if searchResult.coords and searchResult.coords[mapID] then
-							for _,coord in ipairs(searchResult.coords[mapID]) do
-								dist = distance(px, py, coord[1], coord[2]);
+						if searchResult.coords then
+							for _,x,y,coordMapID in EachCoord(searchResult.coords) do
+								dist = coordMapID == mapID and distance(px, py, x, y);
 								if dist and dist < closestDistance then
 									closestDistance = dist;
 									closestInstance = searchResult;
@@ -194,7 +195,7 @@ else
 						-- An objective's object is placed by its quest's coords (the Parser drops maps those coords cover)
 						local relativeCoords = GetRelativeValue(searchResult, "coords");
 						if relativeCoords then
-							if relativeCoords[mapID] then return objectID; end
+							if app.HasCoordOnMap(relativeCoords, mapID) then return objectID; end
 							located = true;
 						end
 						local relativeMapID = GetRelativeValue(searchResult, "mapID");
@@ -229,8 +230,8 @@ local function SafeGetName(tooltip)
 	return ""
 end
 
--- Server GUID
-local ServerUID = select(2, ("-"):split(app.GUID));
+-- Forever hides player realms. Keep the debug layer without inferring a realm from the player GUID.
+local ServerUID = not app.IsForever and select(2, ("-"):split(app.GUID));
 
 -- Player Tooltip Functions
 local PLAYER_TOOLTIPS = {
@@ -834,8 +835,9 @@ local TooltipInfoCache = setmetatable({}, { __mode = "k", __index = function(t,g
 	local started = Timing and Timing.Enabled and Timing.Begin()
 	app.ProcessInformationTypesForExternalTooltips(tooltipInfo, group)
 	if started then Timing.End("tooltip: build text", started) end
-	-- only save the cached tooltip info for this group if it is not working
-	if not group.working then
+	-- only save the cached tooltip info for this group if it is not working, and never info built in the context of
+	-- an ATT window row: some Information Types read the row instead of the group, so that info belongs to the row
+	if not group.working and not app.ActiveRowReference then
 		-- app.PrintDebug("TIC.__index.cached")
 		t[group] = tooltipInfo
 	end
@@ -846,6 +848,8 @@ local function WipeTooltipInfoCache()
 	-- app.PrintDebug("WipeTooltipInfoCache")
 end
 app.WipeTooltipInfoCache = WipeTooltipInfoCache
+-- (for '/att memory': the lines made for the tooltip of each group, which only this file holds)
+app.Memory.AddRoot("tooltip lines", TooltipInfoCache)
 -- app.AddEventHandler("OnCurrentDifficultiesChanged", WipeTooltipInfoCache);
 -- app.AddEventHandler("OnRefreshComplete", WipeTooltipInfoCache);
 -- app.AddEventHandler("OnThingCollected", WipeTooltipInfoCache);
@@ -854,6 +858,16 @@ app.WipeTooltipInfoCache = WipeTooltipInfoCache
 -- The tooltips which show a search result whose contents are still being put together (see the Background Search Results)
 -- Not every tooltip asks again by itself (e.g. one for a link, or one shown by a script), so they are told once it is done
 local TooltipsLoadingContents = setmetatable({}, { __mode = "k" })
+-- Whether the game can't put a tooltip together again from addon code: any unit (its unit, GUID and name can be
+-- secret, in instances and outdoors alike, and Blizzard's unit line handlers then error), or anything whose data is secret.
+local function CannotRefreshTooltip(tooltip)
+	local data = tooltip.GetPrimaryTooltipData and tooltip:GetPrimaryTooltipData()
+	if not data then return end
+	local ttType = data.type
+	if issecretvalue(ttType) or issecretvalue(data.guid) then return true end
+	local types = Enum.TooltipDataType
+	return types and ttType == types.Unit
+end
 app.RefreshTooltipsLoadingContents = function()
 	-- (refreshing one can put it back into the table)
 	local tooltips = {}
@@ -864,7 +878,9 @@ app.RefreshTooltipsLoadingContents = function()
 	for _,tooltip in ipairs(tooltips) do
 		if tooltip:IsVisible() then
 			tooltip.ATT_AttachComplete = nil
-			if tooltip.RefreshData then
+			if CannotRefreshTooltip(tooltip) then
+				-- leave it be: the next time it is shown, the finished result is attached
+			elseif tooltip.RefreshData then
 				-- has the game put together what the tooltip shows again, which attaches the result anew
 				tooltip:RefreshData()
 			else
@@ -875,10 +891,37 @@ app.RefreshTooltipsLoadingContents = function()
 end
 local function AttachTooltipSearchResults(tooltip, method, ...)
 	-- app.PrintDebug("AttachTooltipSearchResults",SafeGetName(tooltip),...)
+	-- The ATT window row being hovered only applies to its own tooltip. Other tooltips shown at the same time (e.g. the
+	-- comparison tooltips of the equipped item) would otherwise read the row's Item ID, description and PvP note.
+	local row = app.ActiveRowReference
+	---@type ATTQuestRow?
+	local questRow
+	if row then
+		local owner = tooltip.GetOwner and tooltip:GetOwner()
+		if not (owner and owner.ref == row) then
+			app.ActiveRowReference = nil
+		elseif row.isOneTimeQuestUnavailable or app.IsQuestChainRow(row) then
+			questRow = row
+		end
+	end
 	app.SetSkipLevel(1);
 	local status, group, working = pcall(app.GetCachedSearchResultsForTooltip, method, ...)
 	app.SetSkipLevel(0);
 	if status then
+		if questRow then
+			-- An ID-only placeholder lacks the prerequisites. Let RowOnEnter
+			-- supply the details if the search did not find the quest.
+			if not group or group.missing then return end
+			-- Keep the link's rewards for Contains. The chain rearranges
+			-- them for display, and the cached link belongs to all windows.
+			group = app.CloneObject(group, true)
+			-- An explicit false also overrides the search class's status getter.
+			group.isOneTimeQuestUnavailable = questRow.isOneTimeQuestUnavailable or false
+			if group.isOneTimeQuestUnavailable and app.IsQuestChainRow(questRow) then
+				-- Only the chain calculated its totals with account tracking off.
+				group.progress, group.total = questRow.progress, questRow.total
+			end
+		end
 		if group then
 			-- If nothing was put into the tooltip initially, mark the text of the source.
 			if tooltip:NumLines() == 0 then
@@ -901,6 +944,7 @@ local function AttachTooltipSearchResults(tooltip, method, ...)
 	end
 	tooltip.ATT_AttachComplete = not (working or (group and group.working));
 	-- app.PrintDebug("AttachTooltipSearchResults.Complete",app:SearchLink(group),tooltip.ATT_AttachComplete,working,group.working)
+	app.ActiveRowReference = row
 end
 
 local AttachTypicalSearchResults
@@ -1070,9 +1114,22 @@ do
 				-- "Object #123" is the placeholder for an Object without a known name
 				if name and not name:find("^Object #") then return name end
 			end,
+			-- Objects often share a name on one map (e.g. the four Stones of Binding in Blasted Lands). Out of combat only
+			-- the one nearest to the player is shown, so do the same here; ATT's own names aren't secret.
+			GetBestID = GetBestObjectIDForName,
 			Candidates = {}, Builds = {}, Retry = {},
 		},
 	}
+	-- The text to show for a candidate. When several IDs share its name, that's the block of the best of them right now
+	-- (the player moves between hovers, so it can't be decided when the candidates are built), or every ID's rows if the
+	-- kind can't tell which one is best.
+	local function GetBlock(kind, candidate)
+		local blocks = candidate.blocks
+		if blocks and kind.GetBestID then
+			return blocks[kind.GetBestID(candidate.names[1])] or candidate
+		end
+		return candidate
+	end
 	-- Builds still in progress, per map. Each hover only searches NPCs for BUILD_BUDGET_MS and continues on the next
 	-- hover: the tooltip runs inside Blizzard's tooltip handler, where a full build of a large instance (e.g. right after
 	-- a boss kill refreshed the collection data) runs into the "script ran too long" limit.
@@ -1139,6 +1196,8 @@ do
 						local right = #rights > 0 and table_concat(rights, "\n") or nil
 						local secretName = issecretvalue(name)
 						local named = not secretName and byName[name]
+						-- This ID's own text, for names that end up shared by IDs with different text (see GetBlock)
+						if named then named.ownBlocks[npcID] = { left = left, right = right, summary = summary } end
 						if candidate then
 							-- A second ID with the same text: show the shared text without any one Creature ID
 							-- (a block merged by name already holds this text, so it stays as it is)
@@ -1152,6 +1211,7 @@ do
 							named.left = named.left and left and (named.left .. "\n" .. left) or named.left or left
 							named.right = named.right and right and (named.right .. "\n" .. right) or named.right or right
 							named.merged = true
+							named.blocks = named.ownBlocks
 							named.progress = named.progress + (group.progress or 0)
 							named.total = named.total + (group.total or 0)
 							if named.total > 0 then
@@ -1168,6 +1228,7 @@ do
 								summary = summary,
 								progress = group.progress or 0,
 								total = group.total or 0,
+								ownBlocks = { [npcID] = { left = left, right = right, summary = summary } },
 								-- A secret name can't be merged with others of the same name, so several blocks may show
 								-- for one unit; start each on its own line so they don't run together
 								separator = secretName and "\n" or "",
@@ -1194,6 +1255,9 @@ do
 	end
 	app.AddEventHandler("OnCurrentMapIDChanged", WipeCandidates)
 	app.AddEventHandler("OnRefreshComplete", WipeCandidates)
+	-- The candidates hold finished tooltip text, so quest log and bag changes (objective progress like "4/8") must
+	-- rebuild them too, or a hover in combat keeps showing the counts from when they were built
+	app.WipeSecretTooltipCandidates = WipeCandidates
 
 	-- A single refused comparison can come from a tainted tooltip path, but a client which refuses every time (as retail
 	-- does since 12.1.7) would make each hover build candidates for nothing. After this many refusals in a row, with
@@ -1231,14 +1295,15 @@ do
 				return
 			end
 			CompareRefusals = 0
-			if candidate.left then
+			local block = GetBlock(kind, candidate)
+			if block.left then
 				anyText = true
-				leftOutput = leftOutput .. DisplayFragment(gate, candidate.separator .. candidate.left)
-				rightOutput = rightOutput .. DisplayFragment(gate, candidate.separator .. (candidate.right or " "))
+				leftOutput = leftOutput .. DisplayFragment(gate, candidate.separator .. block.left)
+				rightOutput = rightOutput .. DisplayFragment(gate, candidate.separator .. (block.right or " "))
 			end
-			if candidate.summary then
+			if block.summary then
 				anySummary = true
-				summaryOutput = summaryOutput .. DisplayFragment(gate, (candidate.separator ~= "" and " " or "") .. candidate.summary)
+				summaryOutput = summaryOutput .. DisplayFragment(gate, (candidate.separator ~= "" and " " or "") .. block.summary)
 			end
 		end
 		-- Progress on the first row, next to the unit name (the name row's own text is secret, so it isn't measured).
@@ -1290,23 +1355,28 @@ local function TryShowUnitTooltipInfo(self, guid, unitName)
 	elseif t == "Creature" or t == "Vehicle" then
 		if InCombatLockdown() and app.Settings:GetTooltipSetting("DisplayInCombatExceptNPCs") then return end
 		-- Forever and retail 12.1.7+ obfuscate the spawn timestamp and the layer in NPC GUIDs, so Alive/Spawned/Layer give nonsense there
-		if not app.SpawnGUIDsObfuscated then
-			if spawn_uid then
-				local showAliveTime = app.Settings:GetTooltipSetting("Alive");
-				local showSpawnTime = app.Settings:GetTooltipSetting("Spawned");
+		-- (still shown while debugging, to check whether Blizzard ever reverts it)
+		if not app.SpawnGUIDsObfuscated or app.Debugging then
+			-- the Debug-only versions use their own setting keys (see Interface - Information.lua)
+			local spawnKeyPrefix = app.SpawnGUIDsObfuscated and "Debug" or "";
+			local spawnBits = spawn_uid and tonumber(spawn_uid:sub(5), 16);
+			if spawnBits then
+				local showAliveTime = app.Settings:GetTooltipSetting(spawnKeyPrefix .. "Alive");
+				local showSpawnTime = app.Settings:GetTooltipSetting(spawnKeyPrefix .. "Spawned");
 				if showAliveTime or showSpawnTime then
 					local serverTime = GetServerTime();
-					local spawnTime = (serverTime - (serverTime % 2^23)) + bit.band(tonumber(spawn_uid:sub(5), 16), 0x7fffff);
+					local spawnTime = (serverTime - (serverTime % 2^23)) + bit.band(spawnBits, 0x7fffff);
 					if spawnTime > serverTime then spawnTime = spawnTime - ((2^23) - 1); end
 					if showAliveTime then self:AddDoubleLine(L.ALIVE, app.Modules.Color.Colorize(timeFormatter:Format(serverTime - spawnTime), app.Colors.White)); end
 					if showSpawnTime then self:AddDoubleLine(L.SPAWNED, app.Modules.Color.Colorize(date(app.Settings:GetTooltipSetting("DateFormat"), spawnTime), app.Colors.White)); end
 				end
 			end
-			if server_id and zone_uid and app.Settings:GetTooltipSetting("Layer") then
-				self:AddDoubleLine(L.LAYER, app.Modules.Color.Colorize((ServerUID ~= server_id and (server_id .. "-") or "") .. zone_uid, app.Colors.White));
+			if server_id and zone_uid and app.Settings:GetTooltipSetting(spawnKeyPrefix .. "Layer") then
+				self:AddDoubleLine(L.LAYER, app.Modules.Color.Colorize((ServerUID and ServerUID ~= server_id and (server_id .. "-") or "") .. zone_uid, app.Colors.White));
 			end
 		end
 		AttachTypicalSearchResults(self, "npcID", npc_id)
+		app.AddTargetQuestItemToTooltip(self, guid)
 	end
 	return true;
 end

@@ -7,7 +7,7 @@ createLocalizationString({
 		de = "Modifikator",	-- TODO: verify it.
 		es = "Modificador",
 		mx = "Modificador",
-		-- TODO: fr = "",
+		fr = "Modificateur",	-- TODO: verify it.
 		it = "Modificatore",	-- TODO: verify it.
 		ko = "보조 키",	-- TODO: verify it.
 		pt = "Modificador",	-- TODO: verify it.

@@ -467,7 +467,8 @@ if GetCategoryInfo and (GetCategoryInfo(92) ~= "" and GetCategoryInfo(92) ~= nil
 			end
 		end
 	end
-	app.AddEventHandler("OnRecalculate", refreshAchievementCollection);
+	-- (on every refresh of the collections: what the game says is earned does not change with the settings)
+	app.AddEventHandler("OnRefreshCollections", refreshAchievementCollection);
 	app:RegisterEvent("ADDON_LOADED");
 	app:RegisterEvent("ACHIEVEMENT_EARNED");
 	app.events.ACHIEVEMENT_EARNED = CheckAchievementCollectionStatus;

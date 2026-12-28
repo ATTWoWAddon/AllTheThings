@@ -18,11 +18,12 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					coord = { 69.3, 43.4, SIREN_ISLE },
 					isWeekly = true,
 					groups = {
-						o(499551,{	-- Blacksteel Cannonballs
-							coord = { 47.8, 64.8, SIREN_ISLE },
-							groups = {
-								i(226133),	-- Blacksteel Cannonball (QI!)
+						objective(2, {	-- 0/1 Blacksteel Cannonball
+							providers = {
+								{ "i", 226133 },	-- Blacksteel Cannonball
+								{ "o", 499551 },	-- Blacksteel Cannonballs
 							},
+							coord = { 47.8, 64.8, SIREN_ISLE },
 						}),
 					},
 				}),
@@ -32,8 +33,21 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					coord = { 48.5, 53.0, SIREN_ISLE },
 					isWeekly = true,
 					groups = {
-						o(456665, {	-- Ore Sample
-							i(226853),	-- Ore Sample (QI!)
+						objective(2, {	-- 0/5 Crashed Mine Carts cleared
+							providers = {
+								{ "o", 456290 },	-- Crashed Ore Cart
+								{ "o", 456482 },	-- Crashed Ore Cart
+							},
+							coords = {
+								{ 50.7, 58.3, SIREN_ISLE },
+								{ 55.5, 61.0, SIREN_ISLE },
+							},
+						}),
+						objective(3, {	-- 0/12 Ore Sample
+							providers = {
+								{ "i", 226853 },	-- Ore Sample
+								{ "o", 456665 },	-- Ore Sample
+							},
 						}),
 					},
 				}),
@@ -43,31 +57,47 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					coord = { 71.0, 39.6, SIREN_ISLE },
 					isWeekly = true,
 					groups = {
-						i(231812),	-- Hozen Poetry (QI!)
-						n(232825, {	-- First Mate Dat-Dat
-							i(231809),	-- First Mate Dat-Dat's Key (QI!)
-						}),
-						o(477098, {	-- Bilge Rat Trunk
-							coords = {
-								{ 53.7, 88.8, SIREN_ISLE },
-								{ 54.9, 83.7, SIREN_ISLE },
+						objective(1, {	-- 0/1 Ashvane Co. Survey Report
+							providers = {
+								{ "i", 231802 },	-- Ashvane Co. Survey Report
+								{ "o", 477366 },	-- Dat-Dat's Book Stash
 							},
-							groups = { i(231786) },	-- Ookler's Diary (QI!)
-						}),
-						o(477366, {	-- Dat-Dat's Book Stash
 							coord = { 60.6, 97.6, SIREN_ISLE },
-							groups = { i(231802) },	-- Ashvane Co. Survey Report (QI!)
 						}),
-						o(477612, {	-- Siren Isle Manifest
+						objective(2, {	-- 0/1 Siren Isle Manifest
+							providers = {
+								{ "i", 231813 },	-- Siren Isle Manifest
+								{ "o", 477612 },	-- Siren Isle Manifest
+							},
 							coords = {
 								{ 55.2, 93.1, SIREN_ISLE },
 								{ 68.3, 94.3, SIREN_ISLE },
 							},
-							groups = { i(231813) },	-- Siren Isle Manifest (QI!)
 						}),
-						o(477248, {	-- Songs of the Siren
+						objective(3, {	-- 0/1 Hozen Poetry
+							provider = { "i", 231812 },	-- Hozen Poetry
+						}),
+						objective(4, {	-- 0/1 Ookler's Diary
+							providers = {
+								{ "i", 231786 },	-- Ookler's Diary
+								{ "o", 477098 },	-- Bilge Rat Trunk
+							},
+							coords = {
+								{ 53.7, 88.8, SIREN_ISLE },
+								{ 54.9, 83.7, SIREN_ISLE },
+							},
+						}),
+						objective(5, {	-- 0/1 Songs of the Siren
+							providers = {
+								{ "i", 231788 },	-- Songs of the Siren
+								{ "o", 477248 },	-- Songs of the Siren
+							},
 							coord = { 62.8, 97.2, SIREN_ISLE },
-							groups = { i(231788) },	-- Songs of the Siren (QI!)
+						}),
+						objective(6, {	-- 0/1 First Mate Dat-Dat's Key
+							provider = { "i", 231809 },	-- First Mate Dat-Dat's Key
+							coord = { 62.8, 96.8, SIREN_ISLE },
+							cr = 232825,	-- First Mate Dat-Dat <The Bilge Rats>
 						}),
 					},
 				}),
@@ -77,15 +107,16 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					coord = { 69.3, 43.4, SIREN_ISLE },
 					isWeekly = true,
 					groups = {
-						o(456869, {	-- Kaja'Cola Stash
+						objective(1, {	-- 0/100% Bilge Rat forced disrupted
+							providers = {
+								{ "i", 227453 },	-- Kaja'Cola Stash
+								{ "o", 456869 },	-- Kaja'Cola Stash
+								{ "i", 227670 },	-- Kaja'Cola Can
+								{ "o", 457143 },	-- Kaja'Cola Can
+							},
 							coords = {
 								{ 56.9, 85.5, SIREN_ISLE },
 								{ 64.6, 63.8, SIREN_ISLE },
-							},
-							groups = { i(227453) },	-- Kaja'Cola Stash (QI!)
-						}),
-						o(457143, {	-- Kaja'Cola Can
-							coords = {
 								{ 49.3, 63.2, SIREN_ISLE },
 								{ 51.9, 72.9, SIREN_ISLE },
 								{ 56.5, 71.1, SIREN_ISLE },
@@ -93,7 +124,6 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 								{ 65.9, 59.0, SIREN_ISLE },
 								{ 69.3, 58.9, SIREN_ISLE },
 							},
-							groups = { i(227670) },	-- Kaja'Cola Can (QI!)
 						}),
 					},
 				}),
@@ -103,7 +133,13 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 					coord = { 45.2, 67.7, SIREN_ISLE },
 					isWeekly = true,
 					groups = {
-						i(226261),	-- Sonic Scrambler (QI!)
+						objective(1, {	-- 0/1 Macabea The Sea Banshee slain
+							provider = { "n", 227717 },	-- Macabea The Sea Banshee
+							coord = { 33.2, 73.6, SIREN_ISLE },
+						}),
+						objective(2, {	-- 0/7 Charmed Troops dispelled
+							provider = { "i", 226261 },	-- Sonic Scrambler
+						}),
 					},
 				}),
 			}),

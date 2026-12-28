@@ -1,12 +1,12 @@
 -- Account whisper transport integration tests.
--- Run from the repository root: lua tests/character-whispers.lua [repository-root]
+-- Run from the repository root: lua5.1 tests/character-whispers.lua [repository-root]
 --
 -- Test architecture:
 -- Account Management supplies the production transport, check/ACK/event handlers,
 -- and linked-character popup, queue, progress, and cancellation callbacks loaded here.
 -- Probe handlers expose reassembled payloads and queued replies to assertions.
--- Each fixture selects a client mode and independently mocks regional-name
--- capability, with fresh characters, linked senders, messages, and queues.
+-- Each fixture has fresh characters, linked senders, messages, and queues.
+-- Regional names can be enabled or disabled on Forever.
 -- Mock chat and Battle.net APIs record calls; window rebuilds are counted and
 -- popup confirmations run immediately. A fixed clock and manually resumed
 -- coroutine control the production scheduler without a WoW client.
@@ -77,6 +77,7 @@
 --- Minimal window used by production rebuild and parent-chain calls.
 ---@class ATTWhisperTestWindow
 ---@field Rebuild fun(self: ATTWhisperTestWindow) # Count a requested queue rebuild.
+---@field Update fun(self: ATTWhisperTestWindow) # Accept refresh requests from the sync handler.
 ---@field GetParent fun(self: ATTWhisperTestWindow): ATTWhisperTestWindow # Return this mock window.
 
 --- Raw queue item returned by the production queue builder through CreateRawText.
@@ -117,6 +118,10 @@
 
 --- Production transport functions and queues exposed by the generated module.
 ---@class ATTWhisperTestAPI
+---@field loadWindow fun(enableBattleNet?: boolean) # Run the window load callback against the saved links.
+---@field click fun(key: ATTAccountTransportKey) # Select a linked-character row by its saved name or Battle.net ID.
+---@field broadcast fun() # Issue the production account check to saved recipients.
+---@field sendCharacter fun(character: ATTNameTestCharacter, detail: string, message: string) # Send via a saved character's available transport.
 ---@field send fun(target: string, detail: string?, message: string|string[]) # Send a character whisper before or through chunking.
 ---@field bnet fun(target: number, detail: string?, message: string|string[]) # Send to a numeric Battle.net game-account ID.
 ---@field target fun(identifier: ATTAccountTransportKey): ATTAccountTransportKey # Resolve regionally unique native full names.
@@ -131,7 +136,9 @@
 
 --- Addon services required by the extracted transport and queue code.
 ---@class ATTWhisperTestApp
----@field IsForever boolean # Whether the fixture represents Forever, independently of regional-name capability.
+---@field CurrentCharacter ATTNameTestCharacter # Logged-in character supplied to the loaded account window.
+---@field IsForever boolean # Whether the fixture represents Forever.
+---@field HasRegionalUniqueNames? boolean # Whether native names are regionally unique.
 ---@field IsRetail boolean # Retail flag used by the selected fixture mode.
 ---@field WOWAPI { SendGameData: fun(target: number, prefix: string, message: string) } # Battle.net send wrapper mock.
 ---@field print fun(...: ATTWhisperTestPrintedValue) # Discard addon chat output.
@@ -153,9 +160,12 @@
 
 --- Fully initialized state and controls for one isolated transport scenario.
 ---@class ATTWhisperTestFixture
+---@field login fun(realm?: string): table<string,integer> # Run the SavedVariables callbacks and return persistent one-time markers.
+---@field accounts table<string, integer> # Online game-account IDs indexed by character GUID.
+---@field current ATTNameTestCharacter # Local character whose game region can change on reconnect.
 ---@field outgoing ATTWhisperTestAddonMessage[] # Captured character whispers.
 ---@field battleNet ATTWhisperTestBattleNetMessage[] # Captured Battle.net game-data messages.
----@field linked table<ATTAccountTransportKey, boolean> # Explicit allowed or disabled logical links.
+---@field linked table<ATTAccountTransportKey, boolean|string> # Explicit allowed or disabled logical links.
 ---@field characters table<string, ATTNameTestCharacter> # Saved records keyed by fixture label or GUID.
 ---@field rebuilds integer # Number of requested mock-window rebuilds.
 ---@field now number # Fixture clock returned to production cooldown logic.
@@ -167,13 +177,25 @@
 ---@field bn fun(self: ATTWhisperTestFixture, sender: number, message: string) # Deliver a Battle.net event with a numeric sender.
 ---@field row fun(self: ATTWhisperTestFixture, target: ATTAccountTransportKey): ATTWhisperTestParentedQueueItem # Build and select the actual queue item for a transport key.
 
+assert(_VERSION == "Lua 5.1", "These tests require Lua 5.1");
 local root = arg[1] or ".";
+local migration = "MigrateForeverCharacterLinks";
+local refreshFile = assert(io.open(root .. "/lib/Refresh.lua", "rb"));
+local refreshSource = refreshFile:read("*a");
+refreshFile:close();
 local file = assert(io.open(root .. "/src/UI/Windows/Account Management.lua", "rb"));
 local source = file:read("*a"):gsub("\r\n", "\n");
 file:close();
+local characterFile = assert(io.open(root .. "/src/Classes/CharacterClass.lua", "rb"));
+local selectCharacter = assert(characterFile:read("*a"):match("(function app%.SelectRegionalCharacter.-\nend)"));
+characterFile:close();
 local sendGameDataCache = assert(source:match('(local SendGameData = app%.WOWAPI%.SendGameData%;)'));
 local transport = assert(source:match("(local AddonMessagePrefix, MESSAGE_HANDLERS, EnableBattleNet.-)%-%- Account Wide Data handlers"));
 local messages = assert(source:match("(MESSAGE_HANDLERS%.ack = function.-)\nMESSAGE_HANDLERS%.char ="));
+local linkHandlers = assert(source:match("(MESSAGE_HANDLERS%.link = function.-)MESSAGE_HANDLERS%.uptodate ="));
+local serialization = assert(source:match("(%-%- Data Handling.-)local function ReceiveCharacterSummary"));
+local onLoad = assert(source:match("(OnLoad = function%(self, settings%).-)\n\tOnSave ="));
+local clickLinked = assert(source:match("(local function OnClickForLinkedAccount.-)%-%-%- Pending synchronization item"));
 local events = assert(source:match("(handlers%.BN_CHAT_MSG_ADDON = function.-)\n\t\tlocal options ="));
 local cancel = assert(source:match("(local function OnClickForSyncQueue.-)local function OnTooltipForCharacter"));
 local progress = assert(source:match("(local function OnTooltipForSyncQueue.-)%-%- Implementation"));
@@ -181,8 +203,17 @@ local queueOption = assert(source:match("(app.CreateRawText%(L%.ACCOUNT_MANAGEME
 local linkPopup = source:sub((assert(source:find("app:ShowPopupDialogWithEditBox(L.ACCOUNT_MANAGEMENT_LINK_CHARACTER_POPUP", 1, true))));
 local linkCallback = assert(linkPopup:match("(function%(cmd%).-self:Rebuild%(%)%;%s*end%s*end)"));
 local program = [[
----@type ATTWhisperTestApp, ATTWhisperTestChatAPI, ATTNameTestCharacter, table<string, ATTNameTestCharacter>, table<ATTAccountTransportKey, boolean>, ATTWhisperTestLocale, fun(): number, (fun(): boolean)?
-local app, C_ChatInfo, CurrentCharacter, CharacterData, LinkedCharacters, L, time, RegionalUniqueNamesEnabled = ...;
+---@type ATTWhisperTestApp, ATTWhisperTestChatAPI, ATTNameTestCharacter, table<string, ATTNameTestCharacter>, table<ATTAccountTransportKey, boolean|string>, ATTWhisperTestLocale, table<string, integer>, fun(): number
+local app, C_ChatInfo, CurrentCharacter, CharacterData, LinkedCharacters, L, accounts, time = ...;
+local C_BattleNet = {};
+--- Expose only the fixture's currently connected game accounts.
+---@param guid string
+---@return {gameAccountID: integer}?
+function C_BattleNet.GetGameAccountInfoByGUID(guid)
+	if accounts[guid] then return {gameAccountID=accounts[guid]}; end
+end
+local OnlineAccounts, SilentlyLinkedCharacters = {}, {};
+local RecalculateAccountWideData = function() end;
 --- Discard production debug messages in the isolated module.
 ---@type fun(...: ATTWhisperTestPrintedValue)
 local DebugPrint = function() end;
@@ -192,7 +223,7 @@ local UNKNOWN = "Unknown";
 ---@generic K, V
 ---@param t table<K, V> Mutable collection to empty.
 local wipe = function(t) for k in pairs(t) do t[k] = nil; end end;
-]] .. sendGameDataCache .. "\n" .. transport .. "\n" .. messages .. "\n" .. cancel .. "\n" .. progress .. [[
+]] .. selectCharacter .. "\n" .. sendGameDataCache .. "\n" .. transport .. "\n" .. serialization .. "\n" .. messages .. "\n" .. linkHandlers .. "\n" .. clickLinked .. "\n" .. cancel .. "\n" .. progress .. [[
 ---@type ATTWhisperTestEvents
 local eventHandlers = {};
 do
@@ -203,36 +234,44 @@ end
 local queueOption = ]] .. queueOption .. [[
 ---@type ATTWhisperTestWindow
 local self = app:GetWindow("Account Management");
+local loader = { RegisterEvent = function() end, ]] .. onLoad .. [[ };
 --- Store the popup's normalized logical link and initiate its production link request.
 ---@type fun(input: string)
 local link = ]] .. linkCallback .. "\n" .. [[
 return {
+	sendCharacter = SendCharacterMessage,
 	send = SendAddonMessage, bnet = SendBattleNetMessage, target = GetCharacterWhisperTarget, normalize = NormalizeLinkedCharacterIdentifier, link = link,
 	events = eventHandlers, handlers = MESSAGE_HANDLERS, queueOption = queueOption,
+	loadWindow = function(enabled) loader:OnLoad({LinkedCharacters=LinkedCharacters,EnableBattleNet=enabled}); end,
+	broadcast = function() BroadcastMessage("test","check,current"); end,
+	click = function(key) OnClickForLinkedAccount({ref={datalink=key},GetParent=function() return self; end}, "LeftButton"); end,
 	sending = pendingSendChunksForUser, receiving = pendingReceiveChunksForUser, responses = pendingSendResponsesForUser,
 }
 ]];
 --- Load extracted production code with the fixture's services and identity tables.
----@type fun(app: ATTWhisperTestApp, chat: ATTWhisperTestChatAPI, current: ATTNameTestCharacter, characters: table<string, ATTNameTestCharacter>, linked: table<ATTAccountTransportKey, boolean>, locale: ATTWhisperTestLocale, clock: fun(): number, regionalNames: (fun(): boolean)?): ATTWhisperTestAPI
+---@type fun(app: ATTWhisperTestApp, chat: ATTWhisperTestChatAPI, current: ATTNameTestCharacter, characters: table<string, ATTNameTestCharacter>, linked: table<ATTAccountTransportKey, boolean|string>, locale: ATTWhisperTestLocale, accounts: table<string, integer>, clock: fun(): number): ATTWhisperTestAPI
 local chunk = assert((loadstring or load)(program, "@actual-account-whisper-transport"));
 local logicalTarget, nativeTarget = "First Last-Remote Realm", "First Last";
 --- Create independent transport state, API mocks, and coroutine controls for one client mode.
 ---@param mode ATTWhisperTestMode # Flavor behavior to exercise.
 ---@param regionalNames? boolean # Capability result; nil enables it only for the default Forever fixture.
----@param regionalAPIAvailable? boolean # Whether the feature API exists; nil defaults to true.
+---@param realm? string # A blank realm models the current Forever client.
 ---@return ATTWhisperTestFixture fixture # Initialized production transport and captured effects.
-local function fixture(mode, regionalNames, regionalAPIAvailable)
-	local h = { outgoing = {}, battleNet = {}, linked = {}, characters = {}, rebuilds = 0, now = 1000 };
+local function fixture(mode, regionalNames, realm)
+	local h = { outgoing = {}, battleNet = {}, accounts = {}, linked = {}, characters = {}, rebuilds = 0, now = 1000 };
 	local window = {};
 	--- Count rebuilds requested by the production queue code.
 	---@param self ATTWhisperTestWindow # Fixture window receiving the rebuild request.
 	function window:Rebuild() h.rebuilds = h.rebuilds + 1; end
+	--- Allow sync handlers to refresh the window without constructing a WoW frame.
+	---@param self ATTWhisperTestWindow
+	function window:Update() end
 	--- Keep parent traversal on the shared window without constructing real frames.
 	---@param self ATTWhisperTestWindow # Fixture window receiving the parent query.
 	---@return ATTWhisperTestWindow parent # This same window.
 	function window:GetParent() return self; end
 	---@cast window ATTWhisperTestWindow
-	local app = { IsForever = mode == "forever", IsRetail = mode ~= "classic", print = function() end, asset = function(name) return name; end };
+	local app = { IsForever = mode == "forever", IsRetail = mode == "retail", EmptyFunction = function() end, print = function() end, asset = function(name) return name; end };
 	--- Return the shared window for all named-window requests.
 	---@param self ATTWhisperTestApp # Fixture addon services.
 	---@return ATTWhisperTestWindow window # Fixture queue window.
@@ -256,7 +295,7 @@ local function fixture(mode, regionalNames, regionalAPIAvailable)
 	function app:ShowPopupDialog(_, callback) callback(); end
 	---@cast app ATTWhisperTestApp
 	---@type ATTWhisperTestChatAPI
-	local chat = { SendAddonMessage = function(prefix, message, channel, target)
+	local chat = { RegisterAddonMessagePrefix=function() end, SendAddonMessage = function(prefix, message, channel, target)
 		h.outgoing[#h.outgoing+1] = { prefix=prefix, message=message, channel=channel, target=target };
 	end };
 	--- Record native Battle.net calls without contacting a game account.
@@ -273,18 +312,38 @@ local function fixture(mode, regionalNames, regionalAPIAvailable)
 		---@return string label # The key itself.
 		function(_, key) return key; end});
 	---@type ATTNameTestCharacter
-	local current = { realm="Local Realm", name="Current Player", guid="current", lastPlayed=1000 };
-	---@type (fun(): boolean)?
-	local regionalAPI;
-	if regionalAPIAvailable ~= false then
-		--- Report regional-name capability independently of the client flavor flags.
-		---@return boolean enabled # Whether this fixture uses regionally unique native names.
-		regionalAPI = function() return regionalNames == nil and mode == "forever" or regionalNames == true; end;
-	end
-	h.api = chunk(app, chat, current, h.characters, h.linked, locale,
+	local current = { realm=realm or "Local Realm", name="Current Player", guid="current", lastPlayed=1000 };
+	app.CurrentCharacter = current;
+	h.current = current;
+	if app.IsForever then app.HasRegionalUniqueNames = regionalNames ~= false; end
+	h.api = chunk(app, chat, current, h.characters, h.linked, locale, h.accounts,
 		--- Read the fixture clock without advancing it during production cooldown checks.
 		---@return number now # Current simulated time.
-		function() return h.now; end, regionalAPI);
+		function() return h.now; end);
+	-- Only the linked-character migration is pending. The account and settings persist across logins.
+	local applied = { ResetSavedCharacterIdentifiers = 1 };
+	for key in refreshSource:gmatch("OneTimeFixFunctions%.([%w_]+)%s*=") do
+		if key ~= migration then applied[key] = 1; end
+	end
+	local saved = { Windows = { ["Account Management"] = { LinkedCharacters = h.linked } } };
+	--- Start a fresh SavedVariables event cycle with the same account markers and linked characters.
+	---@param loginRealm? string # Override the current realm for this login.
+	---@return table<string,integer> applied # Account-wide one-time fix markers after login.
+	function h.login(loginRealm)
+		if loginRealm ~= nil then current.realm = loginRealm; end
+		local callbacks = {};
+		local refreshApp = setmetatable({
+			AddEventHandler = function(event, fn)
+				if event == "OnSavedVariablesAvailable" then callbacks[#callbacks+1] = fn; end
+			end,
+			GetWindow = function() error("the migration should run before windows load"); end,
+		}, { __index = app });
+		local refresh = assert(loadstring(refreshSource, "@lib/Refresh.lua"));
+		setfenv(refresh, setmetatable({AllTheThingsSavedVariables=saved}, {__index=_G}));
+		refresh("AllTheThings", refreshApp);
+		for _,callback in ipairs(callbacks) do callback(current, {OneTimeFixes=applied}, h.characters); end
+		return applied;
+	end
 	--- Resume one synchronization step and clear the handle when the coroutine ends.
 	---@param self ATTWhisperTestFixture # Fixture with an active synchronization coroutine.
 	function h:step()
@@ -368,8 +427,8 @@ local function acknowledgeAll(h, target, sender, battleNet)
 	h:step(); h:finish(); assert(h.api.sending[target] == nil, "Acknowledged queue remained");
 end
 
-test("Regional names work independently of the Forever flag", function()
-	local h=fixture("retail",true); h.linked[logicalTarget]=true;
+test("Forever uses native names when the client reports a realm", function()
+	local h=fixture("forever"); h.linked[logicalTarget]=true;
 	h.api.send(logicalTarget,"big",string.rep("x",600));
 	local id,data=pending(h,nativeTarget);
 	assert(h.api.sending[logicalTarget]==nil and h.api.target(logicalTarget)==nativeTarget);
@@ -377,20 +436,375 @@ test("Regional names work independently of the Forever flag", function()
 	h:chat("Other Surname","ack,"..id..",1"); assert(data.acks[1]==nil);
 	h:chat(nativeTarget,"ack,"..id..",1"); assert(data.acks[1],"Regional native sender must match the allowed logical link");
 end);
-for _,apiAvailable in ipairs({true,false}) do
-	test(apiAvailable and "Disabled regional names preserve realm-qualified transport" or "Missing regional API preserves realm-qualified transport", function()
-		local h=fixture("forever",false,apiAvailable); h.linked[logicalTarget]=true;
-		h.api.send(logicalTarget,"big",string.rep("x",600));
-		local id,data=pending(h,logicalTarget);
-		assert(h.api.sending[nativeTarget]==nil and h.api.target(logicalTarget)==logicalTarget);
-		h:step(); assert(h.outgoing[1].target==logicalTarget);
-		h:chat(nativeTarget,"ack,"..id..",1"); assert(data.acks[1]==nil);
-		h:chat(logicalTarget,"ack,"..id..",1"); assert(data.acks[1],"Original realm-qualified sender must remain authorized");
-	end);
-end
+test("Disabled regional names preserve realm-qualified transport", function()
+	local h=fixture("forever",false); h.linked[logicalTarget]=true;
+	h.api.send(logicalTarget,"big",string.rep("x",600));
+	local id,data=pending(h,logicalTarget);
+	assert(h.api.sending[nativeTarget]==nil and h.api.target(logicalTarget)==logicalTarget);
+	h:step(); assert(h.outgoing[1].target==logicalTarget);
+	h:chat(nativeTarget,"ack,"..id..",1"); assert(data.acks[1]==nil);
+	h:chat(logicalTarget,"ack,"..id..",1"); assert(data.acks[1],"Original realm-qualified sender must remain authorized");
+end);
+
+test("Realm-less Forever links preserve an uncached native surname and reply to its sender", function()
+	local h=fixture("forever",true,"");
+	local native="Émily River-Song";
+	h.api.link(native);
+	assert(h.linked[h.api.normalize(native)]==native and h.outgoing[1].target==native);
+	h.api.link("Émily river-song"); assert(h.outgoing[2].target==native and next(h.linked,next(h.linked))==nil);
+	for _,other in ipairs({"Émily","Émily River","Émily River-Stone"}) do
+		h:chat(other,"linked,other,wrong,42");
+		assert(not h.characters.other and not h.api.responses[other]);
+	end
+	h:chat(native,"linked,new,display text,42");
+	assert(h.characters.new.guid=="new" and not h.characters.new.name);
+	h:finish();
+	assert(h.outgoing[3].target==native and h.outgoing[3].message=="check,current");
+end);
+test("Optional region and ruleset round-trip on the source GUID without changing the Summary", function()
+	local sender, receiver = fixture("forever",true,""), fixture("forever",true,"");
+	local peer, guid, name = "Linked Peer", "known", "Asha Brightvale";
+	sender.linked[peer], receiver.linked[peer] = true, true;
+	sender.characters[guid] = { guid=guid, name=name, text=name, realm="", region="EU", ruleset="RP-PvP", build=16001 };
+	--- Ask for the saved character and let the sender finish serializing its reply.
+	---@param client ATTWhisperTestFixture
+	---@return string payload # Captured rawchar response for the linked peer.
+	local function request(client)
+		client:chat(peer,"request,"..guid);
+		client:finish();
+		local message = client.outgoing[#client.outgoing];
+		assert(message.target==peer);
+		return message.message;
+	end
+	local wire = request(sender);
+	local legacy = "rawchar,"..guid..",Summary;TAG;"..name..";"..name..";;1;1;1;CLASS;1;0;0;16001";
+	assert(wire:sub(1,#legacy+1)==legacy..",");
+	assert(wire:find(",region;3:EU",1,true) and wire:find(",ruleset;3:RP-PvP",1,true));
+	receiver:chat(peer,wire);
+	local cached = receiver.characters[guid];
+	assert(cached.guid==guid and cached.name==name and cached.realm=="");
+	assert(cached.region=="EU" and cached.ruleset=="RP-PvP");
+	receiver:chat(peer,legacy);
+	assert(receiver.characters[guid]==cached and cached.region=="EU" and cached.ruleset=="RP-PvP");
+	local relayed = request(receiver);
+	assert(relayed:find(",region;3:EU",1,true) and relayed:find(",ruleset;3:RP-PvP",1,true));
+	receiver:chat(peer,"rawchar,older,"..legacy:match("(Summary;.*)"));
+	assert(receiver.characters.older.region==nil and receiver.characters.older.ruleset==nil);
+end);
+
+test("A known character from another region cannot receive a local sync by name", function()
+	local h = fixture("forever", true, "");
+	local name = "Asha Brightvale";
+	h.current.region = "TW";
+	h.characters.remote = {guid="remote", name=name, realm="", region="EU"};
+	h.linked[name] = true;
+	h.api.loadWindow();
+	h.api.broadcast();
+	h.api.click(name);
+	h:chat(name, "linked,unexpected,unknown,42");
+	assert(#h.outgoing == 0 and not h.characters.unexpected, "A foreign link alone cannot identify a local player");
+	h.characters.localAlt = {guid="localAlt", name=name, realm="", region="TW"};
+	h.api.broadcast();
+	assert(#h.outgoing == 1 and h.outgoing[1].target == name);
+	h:chat(name, "check,current,1");
+	assert(h.api.responses[name], "The local character must remain reachable");
+end);
+
+test("An online foreign namesake never suppresses the linked local character", function()
+	for _,enabled in ipairs({false,true}) do
+		local h = fixture("forever", true, "");
+		local name = "Asha River";
+		h.current.region = "TW";
+		h.linked[name] = true;
+		h.characters.other = {guid="other", name=name, realm="", region="EU"};
+		h.characters.near = {guid="near", name=name, realm="", region="TW"};
+		h.accounts.other = 17;
+		h.api.loadWindow(enabled);
+		h.api.broadcast();
+		assert(#h.outgoing == 1 and h.outgoing[1].target == name);
+		assert(#h.battleNet == (enabled and 1 or 0));
+		if enabled then assert(h.battleNet[1].target == 17); end
+	end
+end);
+
+test("A disconnected game account loses its implicit link and falls back to a single whisper", function()
+	local h = fixture("forever", true, "");
+	local name = "Asha River";
+	h.current.region = "TW";
+	h.linked[name] = true;
+	h.characters.near = {guid="near", name=name, realm="", region="TW"};
+	h.accounts.near = 42;
+	h.api.loadWindow(true);
+	h.api.broadcast();
+	assert(#h.battleNet == 1 and h.battleNet[1].target == 42 and #h.outgoing == 0);
+	assert(h.linked[42] and not rawget(h.linked,42));
+	h.accounts.near = nil;
+	h.api.broadcast();
+	assert(not h.linked[42] and #h.battleNet == 1);
+	assert(#h.outgoing == 1 and h.outgoing[1].target == name);
+	h:bn(42,"linked,unknown,wrong,42");
+	assert(not h.characters.unknown);
+end);
+
+test("Ambiguous names wait for a region before accepting a sender", function()
+	local h = fixture("forever", true, "");
+	local name = "Asha River";
+	h.linked[name] = true;
+	h.characters.one = {guid="one", name=name, realm="", region="EU"};
+	h.characters.two = {guid="two", name=name, realm="", region="TW"};
+	h.accounts.one = 88;
+	h.api.loadWindow(false);
+	h.api.broadcast();
+	h.api.click(name);
+	h:chat(name,"check,peer,1");
+	assert(#h.outgoing == 0 and not next(h.api.responses));
+	h.current.region = "TW";
+	h:chat(name,"check,peer,1");
+	assert(h.api.responses[name]);
+end);
+
+test("Battle.net fallback cannot redirect a whisper across regions", function()
+	local h = fixture("forever", true, "");
+	h.current.region = "TW";
+	local remote = {guid="remote", name="Asha River", realm="", region="EU"};
+	h.characters.remote = remote;
+	h.api.loadWindow();
+	h.api.sendCharacter(remote, "check", "check,current");
+	assert(#h.outgoing == 0 and #h.battleNet == 0, "A remote account needs an explicit numeric transport");
+	h.current.region = "EU";
+	h.api.sendCharacter(remote, "check", "check,current");
+	assert(#h.outgoing == 1 and h.outgoing[1].target == remote.name);
+end);
+
+test("A damaged stored whisper address never redirects a linked name", function()
+	local h = fixture("forever", true, "");
+	h.linked["Asha River"] = "Asha Stone";
+	h.api.broadcast();
+	h.api.click("Asha River");
+	h:chat("Asha River", "linked,wrong,unknown,42");
+	assert(#h.outgoing == 0 and not h.characters.wrong);
+	h.api.link("Asha River");
+	assert(h.outgoing[1].target == "Asha River");
+end);
+
+test("The initial link check replies to the same numeric Battle.net sender", function()
+	local h = fixture("forever", true, "");
+	h.linked[88] = true;
+	h:bn(88, "linked,first,Display Name,42");
+	h:finish();
+	assert(h.characters.first and h.characters.first.name == nil);
+	assert(#h.outgoing == 0 and #h.battleNet == 1);
+	assert(h.battleNet[1].target == 88 and h.battleNet[1].message == "check,current");
+end);
+
+test("Only verified legacy links survive a blank-realm Summary and reload as native links", function()
+	local h=fixture("forever",true,"");
+	local native,oldKey="Asha Brightvale","Asha Brightvale-OldRealm";
+	local progress={[123]=true};
+	h.characters.known={guid="known",name=native,realm="Old Realm",Identifier=oldKey,Spells=progress};
+	h.characters.legacy={guid="legacy",name="Milo",realm="Song"};
+	h.linked[oldKey]=true; h.linked["Milo-Song"]=true; h.linked["Uncached River-Song"]=true;
+	assert(h.login()[migration] == 1);
+	assert(h.linked[native] and not h.linked[oldKey] and h.linked["Milo-Song"]==true);
+	h:chat(native,"rawchar,known,Summary;TAG;Asha Brightvale;Asha Brightvale;;1;30;1;WARRIOR;1;45;0;16001");
+	assert(h.characters.known.realm=="" and h.characters.known.Spells==progress);
+	h.api.loadWindow(); h.api.broadcast();
+	assert(#h.outgoing==1 and h.outgoing[1].target==native);
+	for _,dormant in ipairs({"Milo-Song","Uncached River-Song"}) do
+		h.api.click(dormant); h:chat(dormant,"check,player,1");
+		assert(#h.outgoing==1 and not next(h.api.responses));
+	end
+	for _,wrong in ipairs({"Asha","Milo",oldKey}) do h:chat(wrong,"check,player,1"); assert(not next(h.api.responses)); end
+	h:chat(native,"check,player,1"); assert(h.api.responses[native]);
+	h.api.link("Uncached River-Song");
+	assert(h.linked["Uncached River-Song"]=="Uncached River-Song");
+	h:chat("Uncached River-Song","check,player,1"); assert(h.api.responses["Uncached River-Song"]);
+end);
+
+test("The migration uses the same GUID's saved identifier once, before window load", function()
+	local h=fixture("forever",true,"");
+	local name,key="Asha Brightvale","Asha Brightvale-OldRealm";
+	h.characters.known={guid="known",name=name,realm="",Identifier=key};
+	h.linked[key]=true;
+	local applied=h.login();
+	assert(applied[migration]==1 and applied.ResetSavedCharacterIdentifiers==1);
+	assert(h.linked[name]==true and h.linked[key]==nil);
+
+	-- Reintroduce a valid old entry to distinguish the marker from an idempotent second pass.
+	h.linked[name]=nil; h.linked[key]=true;
+	h.login();
+	assert(h.linked[name]==nil and h.linked[key]==true);
+	h.api.loadWindow(); h.api.loadWindow();
+	assert(h.linked[name]==nil and h.linked[key]==true);
+end);
+
+test("The migration respects disabled links, native name collisions, and Battle.net IDs", function()
+	local h=fixture("forever",true,"");
+	h.characters.disabled={name="Asha Brightvale",realm="Old Realm"};
+	h.linked["Asha Brightvale"]=false; h.linked["Asha Brightvale-OldRealm"]=true;
+	local name,key="Milo Stone","Milo Stone-OldRealm";
+	h.characters.known={name=name,realm="Old Realm"};
+	h.characters.collision={name=key,realm=""};
+	h.linked[key]=true; h.linked[88]=true;
+	-- Two different full names and realms can produce the same old name-realm key.
+	h.characters.one={name="Tess Fox",realm="Moon-River"};
+	h.characters.two={name="Tess Fox-Moon",realm="River"};
+	h.linked["Tess Fox-Moon-River"]=true;
+	h.login();
+	assert(h.linked["Tess Fox-Moon-River"]==true and h.linked["Tess Fox"]==nil and h.linked["Tess Fox-Moon"]==nil);
+	assert(h.linked["Asha Brightvale"]==false, "an explicitly disabled destination must stay disabled");
+	assert(h.linked["Asha Brightvale-OldRealm"], "a disabled destination blocks the whole move");
+	assert(h.linked[key]==true and h.linked[name]==nil, "a native name matching the old link is ambiguous");
+	h.api.loadWindow(); h.api.click(88); h.api.broadcast();
+	assert(h.linked[88]==true, "preserve numeric Battle.net links");
+	assert(#h.outgoing==0, "character whispers must skip ambiguous names and numeric Battle.net IDs");
+end);
+
+test("Only realm-less Forever with regional names migrates saved links", function()
+	local name,key="Asha Brightvale","Asha Brightvale-OldRealm";
+	for _,mode in ipairs({{"retail"},{"classic"},{"forever",false,""},{"forever",true,"Named Realm"}}) do
+		local h=fixture(unpack(mode));
+		h.characters.known={name=name,realm="Old Realm"}; h.linked[key]=true;
+		assert(h.login()[migration]==nil, "an ineligible login must leave the migration pending");
+		assert(h.linked[key]==true and h.linked[name]==nil);
+		if mode[3]=="Named Realm" then
+			assert(h.login("")[migration]==1 and h.linked[name]==true and h.linked[key]==nil);
+		end
+	end
+end);
+
+test("A legacy Summary received after the migration can identify an outstanding link", function()
+	local h=fixture("forever",true,"");
+	local peer,name,key="Linked Peer","Asha Brightvale","Asha Brightvale-OldRealm";
+	h.linked[peer]=true; h.linked[key]=true;
+	h.login(); h.api.loadWindow();
+	assert(h.linked[key]==true and h.linked[name]==nil);
+	h:chat(peer,"rawchar,late,Summary;TAG;"..name..";"..name..";Old Realm;1;30;1;WARRIOR;1;45;0;16001");
+	assert(h.characters.late.guid=="late" and h.linked[name]==true and h.linked[key]==nil);
+end);
+
+test("A repaired surname needs the same GUID's previous identifier", function()
+	local h = fixture("forever", true, "");
+	h.characters.known = {guid="known", name="Asha Brightvale", realm="", Identifier="Asha-Brightvale"};
+	h.characters.unknown = {guid="unknown", name="Milo River", realm=""};
+	h.linked["Asha-Brightvale"], h.linked["Milo-River"] = true, true;
+	h.login();
+	assert(h.linked["Asha Brightvale"] == true and not h.linked["Asha-Brightvale"]);
+	assert(h.linked["Milo-River"] == true and not h.linked["Milo River"]);
+end);
+
+test("A legacy key with normalized realm casing migrates only once", function()
+	local h = fixture("forever", true, "");
+	h.characters.known = {name="Émily River-Song", realm="Old Realm"};
+	h.linked["ÉMily River-Song-Oldrealm"] = true;
+	h.login();
+	assert(h.linked["ÉMily River-Song"] == "Émily River-Song");
+	assert(not h.linked["ÉMily River-Song-Oldrealm"]);
+	h.api.loadWindow();
+	h.api.broadcast();
+	assert(#h.outgoing == 1 and h.outgoing[1].target == "Émily River-Song");
+end);
+
+test("Two regions sharing a full name cannot claim a legacy link", function()
+	local h = fixture("forever", true, "");
+	h.characters.one = {guid="one", name="Asha River", realm="Old Realm", region="TW"};
+	h.characters.two = {guid="two", name="Asha River", realm="", region="EU"};
+	h.linked["Asha River-OldRealm"] = true;
+	h.login();
+	assert(h.linked["Asha River-OldRealm"] == true and not h.linked["Asha River"]);
+end);
+
+test("Later sync recovers the exact prior pair without authorizing a rename", function()
+	local h = fixture("forever", true, "");
+	local sender = "Linked Peer";
+	h.linked[sender], h.linked["Asha-River"], h.linked["Milo-Stone"] = true, true, true;
+	h.characters.known = {guid="known", name="Asha", realm="River"};
+	h.characters.other = {guid="other", name="Milo", realm="Stone"};
+	h.login();
+	h.api.loadWindow();
+	assert(not h.linked["Asha River"] and not h.linked["Milo Stone"]);
+	h:chat(sender, "rawchar,known,Summary;TAG;Asha River;Asha River;;1;30;1;WARRIOR;1;45;0;16002");
+	h:chat(sender, "rawchar,other,Summary;TAG;Milo Brook;Milo Brook;;1;30;1;WARRIOR;1;45;0;16002");
+	assert(h.linked["Asha River"] == true and not h.linked["Asha-River"]);
+	assert(h.linked["Milo-Stone"] == true and not h.linked["Milo Brook"]);
+end);
+
+test("A still-split surname on a different GUID blocks migration", function()
+	local h = fixture("forever", true, "");
+	h.characters.one = {name="Asha River", realm="", Identifier="Asha-River"};
+	h.characters.two = {name="Asha", realm="River"};
+	h.linked["Asha-River"] = true;
+	h.login();
+	assert(h.linked["Asha-River"] == true and not h.linked["Asha River"]);
+end);
+
+test("Conflicting aliases and disabled sources stay untouched", function()
+	local h = fixture("forever", true, "");
+	h.characters.one = {name="Milo Stone", realm="Old Realm"};
+	h.characters.two = {name="Asha River", realm="Old Realm"};
+	h.linked["Milo Stone-OldRealm"] = true;
+	h.linked["Milo Stone-Oldrealm"] = false;
+	h.linked["Asha River-OldRealm"] = false;
+	h.login();
+	assert(h.linked["Milo Stone-OldRealm"] and h.linked["Milo Stone-Oldrealm"] == false);
+	assert(h.linked["Asha River-OldRealm"] == false);
+	assert(not h.linked["Milo Stone"] and not h.linked["Asha River"]);
+end);
+
+test("A sync without a new identity does not rerun the migration", function()
+	local h = fixture("forever", true, "");
+	h.characters.one = {guid="one", name="Milo Stone", realm="Old Realm"};
+	h.linked["Linked Peer"] = true;
+	h.login();
+	h.api.loadWindow();
+	h.linked["Milo Stone-OldRealm"] = true;
+	h:chat("Linked Peer", "rawchar,one,region;3:EU");
+	assert(h.characters.one.region == "EU");
+	assert(h.linked["Milo Stone-OldRealm"] and not h.linked["Milo Stone"]);
+end);
+
+test("A truncated Summary cannot change a character or claim a pending link", function()
+	local h = fixture("forever", true, "");
+	h.linked["Linked Peer"], h.linked["Milo-River"] = true, true;
+	local record = {guid="alt", name="Milo", realm="River", Spells={[7]=true}};
+	h.characters.alt = record;
+	h.login();
+	h.api.loadWindow();
+	h:chat("Linked Peer","rawchar,alt,Summary;TAG;Milo River;Milo River;");
+	assert(record.name == "Milo" and record.realm == "River" and record.Spells[7]);
+	assert(h.linked["Milo-River"] and not h.linked["Milo River"]);
+	h:chat("Linked Peer","rawchar,alt,Summary;TAG;Milo River;Milo River;;1;30;1;WARRIOR;1;45;0;16002");
+	assert(h.characters.alt == record and record.Spells[7] and h.linked["Milo River"]);
+end);
+
+test("Legacy aliases respect surname spaces and disabled destination spelling", function()
+	local h = fixture("forever", true, "");
+	h.characters.one = {name="Tess de Luna",realm="",Identifier="Tess-DeLuna"};
+	h.characters.two = {name="Asha River",realm="Old Realm"};
+	h.linked["Tess-DeLuna"], h.linked["Asha River-OldRealm"] = true, true;
+	h.linked["asha river"] = false;
+	h.login();
+	assert(h.linked["Tess De Luna"] == "Tess de Luna" and not h.linked["Tess-DeLuna"]);
+	assert(h.linked["asha river"] == false and not h.linked["Asha River"]);
+	assert(h.linked["Asha River-OldRealm"], "A conflicting destination must leave the source intact");
+end);
+
+test("A later Summary migrates just its own link and ignores the sync realm placeholder", function()
+	local h = fixture("forever", true, "");
+	h.linked["Linked Peer"] = true;
+	h.login();
+	h.api.loadWindow();
+	h.characters.other = {name="Tess Moon",realm="Old Realm"};
+	h.linked["Tess Moon-OldRealm"], h.linked["Asha River-OldRealm"], h.linked["Milo River-Realm"] = true, true, true;
+	h:chat("Linked Peer","rawchar,alt,Summary;TAG;Asha River;Asha River;Old Realm;1;30;1;WARRIOR;1;45;0;16002");
+	h:chat("Linked Peer","rawchar,new,Summary;TAG;Milo River;Milo River;REALM;1;30;1;WARRIOR;1;45;0;16002");
+	assert(h.linked["Asha River"] and not h.linked["Asha River-OldRealm"]);
+	assert(h.linked["Tess Moon-OldRealm"] and not h.linked["Tess Moon"]);
+	assert(h.linked["Milo River-Realm"] and not h.linked["Milo River"]);
+end);
 
 test("First sync preserves an uncached accented native sender", function()
-	local h=fixture("retail",true);
+	local h=fixture("forever");
 	local native="Émily Star";
 	local logical=assert(h.api.normalize(native));
 	h.linked[logical]=true;
@@ -412,7 +826,7 @@ test("First sync preserves an uncached accented native sender", function()
 	assert(h.linked[logical] and h.linked[native]==nil and next(h.linked)==logical,"First sync must preserve the original logical link key");
 end);
 test("An explicit remote link authorizes an uncached accented native sender", function()
-	local h=fixture("retail",true);
+	local h=fixture("forever");
 	local native="Émily Star";
 	local target=native.."-Remote Realm";
 	local logical=assert(h.api.normalize(target));
@@ -523,7 +937,7 @@ for _,name in ipairs({"Solo", "Dash-Name", "Milo River-Song"}) do
 	end);
 end
 test("Known hyphenated native names do not authorize a different suffix", function()
-	local h=fixture("retail",true);
+	local h=fixture("forever");
 	local native="Milo River-Song";
 	h.characters.known={name=native,realm="Remote Realm"};
 	local logical=assert(h.api.normalize(native,"Remote Realm"));
@@ -552,6 +966,40 @@ test("255-byte messages send directly; larger messages queue", function()
 	h.api.send(logicalTarget,"queued",string.rep("q",256));local _,data=pending(h,nativeTarget);assert(#data.chunks==2);
 end);
 for _,mode in ipairs({"retail","classic"}) do
+	test(mode .. " resolves saved realm aliases before sending a sync check", function()
+		-- The same account can be online and explicitly linked by a short or unnormalized name.
+		for _,key in ipairs({"Petra", "Petra-Moon Guard", "Petra-MoonGuard", "Petra-Moonguard"}) do
+			local h = fixture(mode, false, "Moon Guard");
+			h.characters.alt = {guid="alt", name="Petra", realm="Moon Guard"};
+			h.accounts.alt = 42;
+			h.linked[key] = true;
+			h.api.loadWindow(true);
+			h.api.broadcast();
+			assert(#h.battleNet == 1 and h.battleNet[1].target == 42 and #h.outgoing == 0, key);
+			h.api.click(key);
+			assert(#h.battleNet == 2 and h.battleNet[2].target == 42 and #h.outgoing == 0, key);
+			h.accounts.alt = nil;
+			h.api.broadcast();
+			assert(#h.outgoing == 1 and h.outgoing[1].target == "Petra-MoonGuard", key);
+			h.accounts.alt = 42;
+			h.api.loadWindow(false);
+			h.api.broadcast();
+			assert(#h.battleNet == 2 and #h.outgoing == 2 and h.outgoing[2].target == "Petra-MoonGuard", key);
+			assert(h.linked[key] == true, "Resolving a link must not rewrite its saved key");
+		end
+	end);
+	test(mode .. " keeps a namesake on another realm separate from a local link", function()
+		local h = fixture(mode, false, "Moon Guard");
+		h.characters.remote = {guid="remote", name="Petra", realm="Outland"};
+		h.characters.near = {guid="near", name="Petra", realm="MoonGuard"};
+		h.accounts.remote = 17;
+		h.api.loadWindow(true);
+		h.api.link("Petra");
+		assert(h.outgoing[1].target == "Petra-MoonGuard");
+		h.api.broadcast();
+		assert(#h.battleNet == 1 and h.battleNet[1].target == 17);
+		assert(#h.outgoing == 2 and h.outgoing[2].target == h.api.normalize("Petra", "MoonGuard"));
+	end);
 	test(mode .. " target and sender realm syntax is unchanged", function()
 		local h=fixture(mode);local target="Alice-Remote Realm";h.linked[target]=true;
 		h.api.send(target,"direct","small");assert(h.outgoing[1].target==target);

@@ -32,9 +32,13 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					coord = { 70.9, 39.0, KRASARANG_WILDS },
 					requireSkill = FISHING,
 					isDaily = true,
+					qi = 80403,	-- Angler's Fishing Spear (PQI!)
 					groups = {
-						i(80403),	-- Angler's Fishing Spear (QI!)
-						i(80437),	-- Armored Carp (QI!)
+						objective(1, {	-- 0/5 Armored Carp
+							provider = { "i", 80437 },	-- Armored Carp
+							coord = { 68.4, 47.8, KRASARANG_WILDS },
+							cr = 59936,	-- Armored Carp
+						}),
 					},
 				}),
 				q(30754, {	-- Bright Bait
@@ -43,7 +47,9 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					requireSkill = FISHING,
 					isDaily = true,
 					groups = {
-						i(81116),	-- Suncrawler (QI!)
+						objective(1, {	-- 0/7 Suncrawler
+							provider = { "i", 81116 },	-- Suncrawler
+						}),
 					},
 				}),
 				q(30588, {	-- Fishing for a Bruising
@@ -51,15 +57,25 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					coord = { 70.8, 40.1, KRASARANG_WILDS },
 					requireSkill = FISHING,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/8 Riverblade Raider slain
+							provider = { "n", 59714 },	-- Riverblade Raider
+							coord = { 63.0, 40.4, KRASARANG_WILDS },
+						}),
+					},
 				}),
 				q(30658, {	-- Huff & Puff
 					qg = 60135,	-- Trawler Yotimo
 					coord = { 70.9, 39.0, KRASARANG_WILDS },
 					requireSkill = FISHING,
 					isDaily = true,
+					qi = 80403,	-- Angler's Fishing Spear (PQI!)
 					groups = {
-						i(80403),	-- Angler's Fishing Spear (QI!)
-						i(80529),	-- Prickly Puffer Spine (QI!)
+						objective(1, {	-- 0/5 Prickly Puffer Spine
+							provider = { "i", 80529 },	-- Prickly Puffer Spine
+							coord = { 51.0, 60.6, KRASARANG_WILDS },
+							cr = 60037,	-- Prickly Puffer
+						}),
 					},
 				}),
 				q(30586, {	-- Jagged Abalone
@@ -68,7 +84,24 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					requireSkill = FISHING,
 					isDaily = true,
 					groups = {
-						i(80277),	-- Jagged Abalone Meat (QI!)
+						objective(1, {	-- 0/9 Jagged Abalone Meat
+							providers = {
+								{ "i", 80277 },	-- Jagged Abalone Meat
+								{ "o", 211118 },	-- Jagged Abalone
+							},
+							coords = {
+								{ 68.4, 40.1, KRASARANG_WILDS },
+								{ 68.9, 36.4, KRASARANG_WILDS },
+								{ 69.4, 37.9, KRASARANG_WILDS },
+								{ 69.5, 39.5, KRASARANG_WILDS },
+								{ 70.1, 41.1, KRASARANG_WILDS },
+								{ 70.5, 36.4, KRASARANG_WILDS },
+								{ 70.6, 38.8, KRASARANG_WILDS },
+								{ 71.6, 36.5, KRASARANG_WILDS },
+								{ 71.7, 39.4, KRASARANG_WILDS },
+								{ 71.7, 40.5, KRASARANG_WILDS },
+							},
+						}),
 					},
 				}),
 				q(30753, {	-- Jumping the Shark
@@ -76,15 +109,25 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					coord = { 71.6, 40.0, KRASARANG_WILDS },
 					requireSkill = FISHING,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/1 Frenzied Reef Shark slain
+							provider = { "n", 60408 },	-- Frenzied Reef Shark
+							coord = { 68.2, 43.2, KRASARANG_WILDS },
+						}),
+					},
 				}),
 				q(30678, {	-- Like Bombing Fish In A Barrel
 					qg = 60136,	-- Fiznix
 					coord = { 70.8, 41.3, KRASARANG_WILDS },
 					requireSkill = FISHING,
 					isDaily = true,
+					qi = 80599,	-- Goblin Fishing Bomb (PQI!)
 					groups = {
-						i(80599),	-- Goblin Fishing Bomb (QI!)
-						i(80600),	-- Stinger (QI!)
+						objective(1, {	-- 0/3 Stinger
+							provider = { "i", 80600 },	-- Stinger
+							coord = { 61.0, 50.2, KRASARANG_WILDS },
+							cr = 60278,	-- Sting Ray
+						}),
 					},
 				}),
 				q(30763, {	-- Piranha!
@@ -93,7 +136,9 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					requireSkill = FISHING,
 					isDaily = true,
 					groups = {
-						i(81122),	-- Wolf Piranha (QI!)
+						objective(1, {	-- 0/5 Wolf Piranha
+							provider = { "i", 81122 },	-- Wolf Piranha
+						}),
 					},
 				}),
 				q(30698, {	-- Scavenger Hunt
@@ -102,7 +147,16 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					requireSkill = FISHING,
 					isDaily = true,
 					groups = {
-						i(80830),	-- Rusty Shipwreck Debris (QI!)
+						objective(1, {	-- 0/15 Rusty Shipwreck Debris
+							providers = {
+								{ "i", 80830 },	-- Rusty Shipwreck Debris
+								{ "o", 214547 },	-- Shipwreck Debris
+							},
+							coords = {
+								{ 56.4, 53.9, KRASARANG_WILDS },
+								{ 63.3, 48.7, KRASARANG_WILDS },
+							},
+						}),
 					},
 				}),
 				q(30584, {	-- Shocking!
@@ -111,7 +165,9 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					requireSkill = FISHING,
 					isDaily = true,
 					groups = {
-						i(80260),	-- Dojani Eel (QI!)
+						objective(1, {	-- 0/7 Dojani Eel
+							provider = { "i", 80260 },	-- Dojani Eel
+						}),
 						i(81175),	-- Crispy Dojani Eel
 					},
 				}),
@@ -121,7 +177,11 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					requireSkill = FISHING,
 					isDaily = true,
 					groups = {
-						i(80831),	-- Snapclaw's Claw (QI!)
+						objective(1, {	-- 0/1 Snapclaw's Claw
+							provider = { "i", 80831 },	-- Snapclaw's Claw
+							coord = { 73.6, 38.2, KRASARANG_WILDS },
+							cr = 60401,	-- Snapclaw
+						}),
 					},
 				}),
 				q(30701, {	-- Viseclaw Soup
@@ -130,7 +190,16 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					requireSkill = FISHING,
 					isDaily = true,
 					groups = {
-						i(80832),	-- Viseclaw Fisher Eye (QI!)
+						objective(1, {	-- 0/16 Viseclaw Fisher Eye
+							provider = { "i", 80832 },	-- Viseclaw Fisher Eye
+							crs = {
+								58880,	-- Viseclaw Fisher
+								58881,	-- Viseclaw Scuttler
+								61090,	-- Viseclaw Fry
+								61091,	-- Elder Viseclaw
+								66748,	-- Venerable Viseclaw
+							},
+						}),
 					},
 				}),
 				q(30585, {	-- What Lurks Below
@@ -139,7 +208,15 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					requireSkill = FISHING,
 					isDaily = true,
 					groups = {
-						i(80262),	-- Beloved Ring (QI!)
+						objective(1, {	-- 0/1 Narjon the Gulper slain
+							provider = { "n", 59689 },	-- Narjon the Gulper
+							coord = { 34.2, 31.6, KRASARANG_WILDS },
+						}),
+						objective(2, {	-- 0/1 Beloved Ring
+							provider = { "i", 80262 },	-- Beloved Ring
+							coord = { 34.2, 31.6, KRASARANG_WILDS },
+							cr = 59689,	-- Narjon the Gulper
+						}),
 					},
 				}),
 				q(30598, {	-- Who Knew Fish Liked Eggs?
@@ -148,34 +225,96 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					requireSkill = FISHING,
 					isDaily = true,
 					groups = {
-						i(80303),	-- Pristine Crane Egg (QI!)
-						i(80310),	-- Silver Goby (QI!)
+						objective(2, {	-- 0/1 Silver Goby
+							providers = {
+								{ "i", 80310 },	-- Silver Goby
+								{ "o", 211169 },	-- Crane Yolk Pool
+							},
+						}),
+						objective(3, {	-- 0/1 Pristine Crane Egg
+							provider = { "i", 80303 },	-- Pristine Crane Egg
+							crs = {
+								59765,	-- Boar
+								79344,	-- Boar Armored
+							},
+						}),
 					},
 				}),
 			}),
 			n(QUESTS, {	-- Nat Pagle Repeatable Quests
 				q(31664, {	-- An Angler's Quest
-					provider = { "i", 88563 },	-- Nat's Fishing Journal
+					qs = 88563,	-- Nat's Fishing Journal (QS!)
 					collectible = false,
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Read Nat's Journal
+							provider = { "i", 88604 },	-- Nat's Fishing Journal
+						}),
+					},
 				}),
 				q(31443, {	-- Flying Tiger Gourami
 					description = "Found while fishing in any inland body of water on Pandaria.\n\n",
-					provider = { "i", 86542 },	-- Flying Tiger Gourami
+					qs = 86542,	-- Flying Tiger Gourami (QS!)
 					requireSkill = FISHING,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/1 Flying Tiger Gourami
+							providers = {
+								{ "i", 86542 },	-- Flying Tiger Gourami
+								{ "o", 212171 },	-- Jade Lungfish School
+								{ "o", 218629 },	-- Glowing Jade Lungfish
+								{ "o", 218630 },	-- Large Pool of Glowing Jade Lungfish
+							},
+							coords = {
+								{ 22.9, 33.3, THE_JADE_FOREST },
+								{ 50.7, 21.3, THE_JADE_FOREST },
+							},
+							cr = 70323,	-- Krakkanon
+						}),
+					},
 				}),
 				q(31446, {	-- Mimic Octopus
 					description = "Found while fishing in any inland body of water on Pandaria.",
-					provider = { "i", 86545 },	-- Mimic Octopus
+					qs = 86545,	-- Mimic Octopus (QS!)
 					requireSkill = FISHING,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/1 Mimic Octopus
+							providers = {
+								{ "i", 86545 },	-- Mimic Octopus
+								{ "o", 212169 },	-- Giant Mantis Shrimp Swarm
+								{ "o", 212174 },	-- Reef Octopus Swarm
+								{ "o", 218539 },	-- Large Swarm of Migrated Reef Octopus
+							},
+							coords = {
+								{ 38.2, 77.0, THE_JADE_FOREST },
+								{ 56.0, 20.3, THE_JADE_FOREST },
+							},
+							cr = 70323,	-- Krakkanon
+						}),
+					},
 				}),
 				q(31444, {	-- Spinefish Alpha
 					description = "Found while fishing in inland water near Sha-touched land.",
-					provider = { "i", 86544 },	-- Spinefish Alpha
+					qs = 86544,	-- Spinefish Alpha (QS!)
 					requireSkill = FISHING,
 					isDaily = true,
+					groups = {
+						objective(1, {	-- 0/1 Spinefish Alpha
+							providers = {
+								{ "i", 86544 },	-- Spinefish Alpha
+								{ "o", 212177 },	-- Spinefish School
+								{ "o", 218650 },	-- Sha-Touched Spinefish
+								{ "o", 218651 },	-- Large Pool of Sha-Touched Spinefish
+							},
+							coords = {
+								{ 41.4, 84.8, KUN_LAI_SUMMIT },
+								{ 69.3, 85.4, KUN_LAI_SUMMIT },
+								{ 70.7, 85.6, KUN_LAI_SUMMIT },
+							},
+							cr = 70323,	-- Krakkanon
+						}),
+					},
 				}),
 			}),
 			n(RARES, {

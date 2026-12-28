@@ -52,6 +52,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						{ "n", 54968 },	-- Asira Dawnslayer (apparently can drop from this boss if someone queues into the dungeon with the first boss dead)
 					},
 					groups = {
+						objective(2, {	-- 0/1 Urgent Twilight Missive
+							provider = { "i", 77957 },	-- Urgent Twilight Missive
+							crs = {
+								54590,	-- Arcurion
+								54968,	-- Asira Dawnslayer
+							},
+						}),
 						i(72884),	-- Writhing Wand
 						i(72886),	-- Thrall's Gratitude
 						i(76153),	-- Signet of the Twilight Prophet

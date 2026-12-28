@@ -1007,10 +1007,54 @@ root(ROOTS.Craftables, expansion(EXPANSION.BFA, applyclassicphase(BFA_PHASE_ONE,
 			i(153613),	-- Eight of the Tides
 		}),
 		filter(TRINKET_F, {
-			i(159128),	-- Darkmoon Deck: Blockades
-			i(159125),	-- Darkmoon Deck: Fathoms
-			i(159126),	-- Darkmoon Deck: Squalls
-			i(159127),	-- Darkmoon Deck: Tides
+			i(159128, {	-- Darkmoon Deck: Blockades
+				cost = {
+					{ "i", 153606, 1 },	-- 1x Ace of Blockades
+					{ "i", 153628, 1 },	-- 1x Two of Blockades
+					{ "i", 153629, 1 },	-- 1x Three of Blockades
+					{ "i", 153630, 1 },	-- 1x Four of Blockades
+					{ "i", 153631, 1 },	-- 1x Five of Blockades
+					{ "i", 153632, 1 },	-- 1x Six of Blockades
+					{ "i", 153633, 1 },	-- 1x Seven of Blockades
+					{ "i", 153634, 1 },	-- 1x Eight of Blockades
+				},
+			}),
+			i(159125, {	-- Darkmoon Deck: Fathoms
+				cost = {
+					{ "i", 153605, 1 },	-- 1x Ace of Fathoms
+					{ "i", 153621, 1 },	-- 1x Two of Fathoms
+					{ "i", 153622, 1 },	-- 1x Three of Fathoms
+					{ "i", 153623, 1 },	-- 1x Four of Fathoms
+					{ "i", 153624, 1 },	-- 1x Five of Fathoms
+					{ "i", 153625, 1 },	-- 1x Six of Fathoms
+					{ "i", 153626, 1 },	-- 1x Seven of Fathoms
+					{ "i", 153627, 1 },	-- 1x Eight of Fathoms
+				},
+			}),
+			i(159126, {	-- Darkmoon Deck: Squalls
+				cost = {
+					{ "i", 153604, 1 },	-- 1x Ace of Squalls
+					{ "i", 153614, 1 },	-- 1x Two of Squalls
+					{ "i", 153615, 1 },	-- 1x Three of Squalls
+					{ "i", 153616, 1 },	-- 1x Four of Squalls
+					{ "i", 153617, 1 },	-- 1x Five of Squalls
+					{ "i", 153618, 1 },	-- 1x Six of Squalls
+					{ "i", 153619, 1 },	-- 1x Seven of Squalls
+					{ "i", 153620, 1 },	-- 1x Eight of Squalls
+				},
+			}),
+			i(159127, {	-- Darkmoon Deck: Tides
+				cost = {
+					{ "i", 153603, 1 },	-- 1x Ace of the Tides
+					{ "i", 153607, 1 },	-- 1x Two of the Tides
+					{ "i", 153608, 1 },	-- 1x Three of the Tides
+					{ "i", 153609, 1 },	-- 1x Four of the Tides
+					{ "i", 153610, 1 },	-- 1x Five of the Tides
+					{ "i", 153611, 1 },	-- 1x Six of the Tides
+					{ "i", 153612, 1 },	-- 1x Seven of the Tides
+					{ "i", 153613, 1 },	-- 1x Eight of the Tides
+				},
+			}),
 			i(169302, { timeline = { ADDED_8_2_0 } }),	-- Highborne Compendium of Mystical Bulwark
 			i(169328, { timeline = { ADDED_8_2_0 } }),	-- Highborne Compendium of Storms
 			i(169321, { timeline = { ADDED_8_2_0 } }),	-- Highborne Compendium of Sundering

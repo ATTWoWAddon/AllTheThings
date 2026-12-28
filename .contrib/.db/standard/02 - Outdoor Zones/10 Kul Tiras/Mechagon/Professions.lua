@@ -11,34 +11,34 @@ maproot(KUL_TIRAS, MECHAGON, {
 					isDaily = true,
 				},{
 					q(55311, {	-- Energized Lightning Cod
-						provider = { "i", 167661 },	-- Energized Lightning Cod
+						qs = 167661,	-- Energized Lightning Cod (QS!)
 					}),
 					q(55312, {	-- Solarsprocket Barbel
-						provider = { "i", 167662 },	-- Solarsprocket Barbel
+						qs = 167662,	-- Solarsprocket Barbel (QS!)
 					}),
 					q(55305, {	-- Bolted Steelhead
-						provider = { "i", 167655 },	-- Bolted Steelhead
+						qs = 167655,	-- Bolted Steelhead (QS!)
 					}),
 					q(55313, {	-- Tasty Steelfin
-						provider = { "i", 167663 },	-- Tasty Steelfin
+						qs = 167663,	-- Tasty Steelfin (QS!)
 					}),
 					q(55299, {	-- Bottom Feeding Stinkfish
-						provider = { "i", 167654 },	-- Bottom Feeding Stinkfish
+						qs = 167654,	-- Bottom Feeding Stinkfish (QS!)
 					}),
 					q(55306, {	-- Pond Hopping Springfish
-						provider = { "i", 167656 },	-- Pond Hopping Springfish
+						qs = 167656,	-- Pond Hopping Springfish (QS!)
 					}),
 					q(55307, {	-- Shadowy Cave Eel
-						provider = { "i", 167657 },	-- Shadowy Cave Eel
+						qs = 167657,	-- Shadowy Cave Eel (QS!)
 					}),
 					q(55310, {	-- Sludge-fouled Carp
-						provider = { "i", 167660 },	-- Sludge-fouled Carp
+						qs = 167660,	-- Sludge-fouled Carp (QS!)
 					}),
 					q(55309, {	-- Spitting Clownfish
-						provider = { "i", 167659 },	-- Spitting Clownfish
+						qs = 167659,	-- Spitting Clownfish (QS!)
 					}),
 					q(55308, {	-- Mechanical Blowfish
-						provider = { "i", 167658 },	-- Mechanical Blowfish
+						qs = 167658,	-- Mechanical Blowfish (QS!)
 					}),
 				})),
 				n(ZONE_DROPS, {

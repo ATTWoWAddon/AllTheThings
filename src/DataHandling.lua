@@ -42,21 +42,42 @@ local PauseCheck
 local PauseRestoresFilters, InsideUnboundItem
 local RecursiveGroupRequirementsFilter, GroupFilter, GroupVisibilityFilter, ThingVisibilityFilter, TrackableFilter
 local WipeFilterCache
+-- Whether Bounties are listed (the Show Bounties setting)
+local ShowBounties
 local FilterSet, FilterGet, Filters_ItemUnbound, ItemUnboundSetting
+-- Entering a BoE Item turns the Character filters off for what is inside of it (and ItemUnboundSetting, so that nothing
+-- in there does it again). Leaving it goes back to the setting as it is by then, never simply to 'on': the setting can
+-- be turned off while ItemUnboundSetting still has the old value (until OnSettingsRefreshed), and turning the filter
+-- 'on' again here would keep it on until the next change of settings
+local function EnterUnboundItem()
+	InsideUnboundItem = true
+	ItemUnboundSetting = nil
+	FilterSet.InsideUnboundItem(true)
+end
+local function LeaveUnboundItem()
+	InsideUnboundItem = nil
+	FilterSet.InsideUnboundItem()
+	ItemUnboundSetting = FilterGet.ItemUnbound()
+end
 --- @type function,function,function,function
 local SetGroupVisibility, SetThingVisibility, BaseSetGroupVisibility, BaseSetThingVisibility
 local function SetDefaultVisibility(parent, group)
 	group.visible = true
 end
--- Visibility Checks
--- nil - the check doesn't result in a visible outcome
--- true - the check resulted in a visible outcome
--- 2 - the check resulted in a visible outcome and should force the parent to also persist visibility
+-- Visibility checks, including OnSetVisibility, return nil to try the next check.
+-- A row without progress can also keep its parents visible up to the root.
+---@enum ATTVisibility
+local Visibility = {
+	Show = true,
+	ShowWithParents = 2,
+}
+app.Visibility = Visibility
+
 local function Visibility_ForceShow(group)
 	if group.forceShow then
 		group.forceShow = nil
 		-- Continue the forceShow visibility outward
-		return 2
+		return Visibility.ShowWithParents
 	end
 end
 local function Visibility_Total_Group(group)
@@ -72,7 +93,7 @@ local function Visibility_Total_Thing(group)
 	end
 end
 local function Visibility_Cost(group)
-	if group.costTotal > 0 then
+	if (group.costTotal or 0) > 0 then
 		-- app.PrintDebug("SGV.cost",group.hash,visible,group.costTotal)
 		return true
 	end
@@ -86,13 +107,25 @@ end
 local function Visibility_Trackable_Group(group)
 	if TrackableFilter(group) then
 		local visible = not group.saved or GroupVisibilityFilter(group)
-		return visible and 2 or nil
+		return visible and Visibility.ShowWithParents or nil
 	end
 end
 local function Visibility_Trackable_Thing(group)
 	if TrackableFilter(group) then
 		local visible = not group.saved or ThingVisibilityFilter(group)
-		return visible and 2 or nil
+		return visible and Visibility.ShowWithParents or nil
+	end
+end
+-- A Bounty (isBounty) is listed like an Objective: it shows (and keeps what it is inside of in the list) without
+-- counting toward any total, so players can find it and report what it drops
+local function Visibility_Bounty_Group(group)
+	if ShowBounties and group.isBounty then
+		return (not group.saved or GroupVisibilityFilter(group)) and Visibility.ShowWithParents or nil
+	end
+end
+local function Visibility_Bounty_Thing(group)
+	if ShowBounties and group.isBounty then
+		return (not group.saved or ThingVisibilityFilter(group)) and Visibility.ShowWithParents or nil
 	end
 end
 local function Visibility_Custom(group)
@@ -102,7 +135,7 @@ local function Visibility_Custom(group)
 end
 local function Visibility_LootMode(group)
 	if ((group.itemID and group.f) or group.sym) then
-		return 2
+		return Visibility.ShowWithParents
 	end
 end
 if app.__perf then
@@ -114,6 +147,8 @@ if app.__perf then
 	Visibility_Trackable_Group = app.__perf.CaptureFunction(Visibility_Trackable_Group, "Visibility_Trackable_Group", "app.Modules.DataHandling")
 	Visibility_Trackable_Thing = app.__perf.CaptureFunction(Visibility_Trackable_Thing, "Visibility_Trackable_Thing", "app.Modules.DataHandling")
 	Visibility_Custom = app.__perf.CaptureFunction(Visibility_Custom, "Visibility_Custom", "app.Modules.DataHandling")
+	Visibility_Bounty_Group = app.__perf.CaptureFunction(Visibility_Bounty_Group, "Visibility_Bounty_Group", "app.Modules.DataHandling")
+	Visibility_Bounty_Thing = app.__perf.CaptureFunction(Visibility_Bounty_Thing, "Visibility_Bounty_Thing", "app.Modules.DataHandling")
 	Visibility_LootMode = app.__perf.CaptureFunction(Visibility_LootMode, "Visibility_LootMode", "app.Modules.DataHandling")
 end
 local GroupVisibilityChecks = {
@@ -122,6 +157,7 @@ local GroupVisibilityChecks = {
 	Visibility_Cost,
 	Visibility_Upgrade,
 	Visibility_Trackable_Group,
+	Visibility_Bounty_Group,
 	Visibility_Custom,
 }
 local ThingVisibilityChecks = {
@@ -130,6 +166,7 @@ local ThingVisibilityChecks = {
 	Visibility_Cost,
 	Visibility_Upgrade,
 	Visibility_Trackable_Thing,
+	Visibility_Bounty_Thing,
 	Visibility_Custom,
 }
 -- Local caches for some heavily used functions within updates
@@ -145,6 +182,7 @@ local function CacheFilterFunctions()
 	GroupFilter = app.GroupFilter
 	GroupVisibilityFilter, ThingVisibilityFilter = app.GroupVisibilityFilter, app.CollectedItemVisibilityFilter
 	TrackableFilter = app.ShowTrackableThings
+	ShowBounties = app.Settings:Get("Show:Bounties")
 	DefaultGroupVisibility, DefaultThingVisibility = app.DefaultGroupFilter(), app.DefaultThingFilter()
 	-- app.PrintDebug("CacheFilterFunctions","DG",DefaultGroupVisibility,"DT",DefaultThingVisibility)
 	-- app.PrintDebug("ItemUnboundSetting",ItemUnboundSetting)
@@ -175,6 +213,35 @@ app.AddEventHandler("OnStartup", function()
 	CacheFilterFunctions()
 	app.AddEventHandler("OnSettingsRefreshed", CacheFilterFunctions)
 end)
+
+---@alias ATTUpdateGroup fun(group: ATTVisibilityRow, parent?: ATTVisibilityRow)
+
+--- Fields used to keep a visible row's path open during incremental updates.
+---@class ATTVisibilityRow
+---@field parent? ATTVisibilityRow
+---@field g? ATTVisibilityRow[]
+---@field visible? boolean
+---@field forceShow? boolean
+---@field sourceIgnored? boolean
+---@field OnUpdate? fun(self: ATTVisibilityRow, parent?: ATTVisibilityRow, updateGroup?: ATTUpdateGroup): boolean?
+
+-- forceShow is consumed during each pass. Remember which rows asked to keep
+-- their parents visible. Weak keys let closed windows release their rows.
+---@type table<ATTVisibilityRow, boolean>
+local KeepsParentsVisible = setmetatable({}, { __mode = "k" })
+
+--- A visible source-ignored row also needs its path because it adds no progress.
+---@param parent? ATTVisibilityRow
+---@param group ATTVisibilityRow
+---@param visibility ATTVisibility
+local function ShowRow(parent, group, visibility)
+	group.visible = true
+	if visibility == Visibility.ShowWithParents or group.sourceIgnored then
+		KeepsParentsVisible[group] = true
+		if parent then parent.forceShow = true end
+	end
+end
+
 BaseSetGroupVisibility = function(parent, group)
 	-- Set visible initially based on the global 'default' visibility, or whether the group should inherently be shown
 	local visible
@@ -182,15 +249,7 @@ BaseSetGroupVisibility = function(parent, group)
 		visible = GroupVisibilityChecks[i](group)
 		-- Apply the visibility to the group
 		if visible then
-			group.visible = true
-			if not parent then return end
-
-			-- source ignored group which is determined to be visible should ensure the parent is also visible
-			if visible == 2 or group.sourceIgnored then
-				parent.forceShow = true
-				-- app.PrintDebug("SGV:ForceParent",parent.text,group.sourceIgnored and "via Source Ignored" or "via Hierarchy",group.text)
-			end
-			return
+			return ShowRow(parent, group, visible)
 		end
 	end
 end
@@ -200,20 +259,22 @@ BaseSetThingVisibility = function(parent, group)
 		visible = ThingVisibilityChecks[i](group)
 		-- Apply the visibility to the group
 		if visible then
-			group.visible = true
-			if not parent then return end
-
-			-- source ignored group which is determined to be visible should ensure the parent is also visible
-			if visible == 2 or group.sourceIgnored then
-				parent.forceShow = true
-				-- app.PrintDebug("STV:ForceParent",parent.text,"via Source Ignored",group.text)
-			end
-			return
+			return ShowRow(parent, group, visible)
 		end
 	end
 end
+-- Whether a missing 'progress' and 'total' read as 0 for Things with this metatable, which is so unless their Class
+-- has its own functions for them. For those Things a 0 is not kept on the Thing: nearly every Thing has one or both
+-- at 0, and a field on each of them costs memory
+local ReadsZeroWhenMissing = setmetatable({}, { __mode = "k", __index = function(t, meta)
+	local class, zero = meta.__class, app.BaseClass.__class.total
+	local result = class and class.progress == zero and class.total == zero or false
+	t[meta] = result
+	return result
+end })
 local function UpdateGroup(group, parent)
 	group.visible = nil
+	if KeepsParentsVisible[group] then KeepsParentsVisible[group] = nil end
 
 	-- local debug = group.itemID == 202183
 	-- if debug then app.PrintDebug("UG",group.hash,parent and parent.hash) end
@@ -254,10 +315,18 @@ local function UpdateGroup(group, parent)
 
 		-- Set the total/progress on the group
 		-- if debug then print("UG.prog",progress,total,group.collectible) end
-		group.progress = progress
-		group.total = total
-		group.costTotal = isCost and 1 or 0
-		group.upgradeTotal = group.isUpgrade and 1 or 0
+		local meta = getmetatable(group)
+		if meta and ReadsZeroWhenMissing[meta] then
+			group.progress = progress > 0 and progress or nil
+			group.total = total > 0 and total or nil
+		else
+			group.progress = progress
+			group.total = total
+		end
+		-- (the cost and upgrade counters are only kept on the group while above 0: a missing one reads as 0,
+		-- and most groups have neither, so a field on each of them costs memory)
+		group.costTotal = isCost and 1 or nil
+		group.upgradeTotal = group.isUpgrade and 1 or nil
 
 		-- Check if this is a group
 		local g = group.g
@@ -266,25 +335,22 @@ local function UpdateGroup(group, parent)
 
 			-- skip Character filtering for sub-groups if this Item meets the Ignore BoE filter logic, since it can be moved to the designated character
 			-- local ItemBindFilter, NoFilter = app.ItemBindFilter, app.NoFilter
-			if ItemUnboundSetting and Filters_ItemUnbound(group) then
+			-- (ItemUnboundSetting is out of date between a change of the setting and OnSettingsRefreshed)
+			if ItemUnboundSetting and Filters_ItemUnbound(group) and FilterGet.ItemUnbound() then
 				-- app.ItemBindFilter = NoFilter
 				-- Toggle only Account-level filtering within this Item and turn off the ItemUnboundSetting to ignore sub-checks for the same logic
-				ItemUnboundSetting = nil
-				FilterSet.ItemUnbound(nil, true)
+				EnterUnboundItem()
 				-- app.PrintDebug("Within BoE",group.hash,group.link)
 				-- Update the subgroups recursively...
 				-- (only pause in here if the pause puts the filter back meanwhile: otherwise the changed filter would be
 				-- seen by everything else which runs until it continues)
 				local pause = PauseCheck
 				if not PauseRestoresFilters then PauseCheck = nil end
-				InsideUnboundItem = true
 				UpdateGroups(group, g)
-				InsideUnboundItem = nil
 				PauseCheck = pause
 				-- reapply the previous BoE filter
 				-- app.PrintDebug("Leaving BoE",group.hash,group.link)
-				FilterSet.ItemUnbound(true)
-				ItemUnboundSetting = true
+				LeaveUnboundItem()
 				-- app.ItemBindFilter = ItemBindFilter
 			else
 				UpdateGroups(group, g)
@@ -300,11 +366,13 @@ local function UpdateGroup(group, parent)
 		if parent and not group.sourceIgnored then
 			-- (a group can show its own progress without adding it to its parent's, e.g. a popout's Quest Chain)
 			if not group.skipParentTotal then
-				parent.total = parent.total + group.total
-				parent.progress = parent.progress + group.progress
+				local groupTotal, groupProgress = group.total, group.progress
+				if groupTotal > 0 then parent.total = parent.total + groupTotal end
+				if groupProgress > 0 then parent.progress = parent.progress + groupProgress end
 			end
-			parent.costTotal = parent.costTotal + group.costTotal
-			parent.upgradeTotal = parent.upgradeTotal + group.upgradeTotal
+			local cost, upgrade = group.costTotal or 0, group.upgradeTotal or 0
+			if cost > 0 then parent.costTotal = (parent.costTotal or 0) + cost end
+			if upgrade > 0 then parent.upgradeTotal = (parent.upgradeTotal or 0) + upgrade end
 		-- else
 			-- print("Ignoring progress/total",group.progress,"/",group.total,"for group",group.text)
 		end
@@ -461,26 +529,67 @@ end
 app.TopLevelUpdateGroup = TopLevelUpdateGroup;
 ]]--
 
+--- A direct update skips siblings, including +Locked quests. Reuse their
+--- last visibility checks only if the parent previously needed them.
+---@param parent ATTVisibilityRow
+---@return boolean?
+local function HasChildKeepingParentVisible(parent)
+	local children = parent.g
+	if not children then return end
+	for i=1,#children do
+		local child = children[i]
+		if KeepsParentsVisible[child] and child.visible then return true end
+	end
+end
+
+--- Rebuild a single level of the path without recounting any sibling.
+---@param parent ATTVisibilityRow
+---@param changed ATTVisibilityRow
+local function UpdateParentVisibility(parent, changed)
+	local wasForced = KeepsParentsVisible[parent]
+	if wasForced then KeepsParentsVisible[parent] = nil end
+
+	-- The Tracker keeps log headers and active quests visible even when the
+	-- last follow-up reward is collected. Don't rerun other OnUpdate handlers.
+	local onUpdate = parent.OnUpdate
+	if (onUpdate and onUpdate == app.ForceShowUpdate)
+		or KeepsParentsVisible[changed]
+		or (wasForced and HasChildKeepingParentVisible(parent)) then
+		parent.forceShow = true
+	end
+	parent.visible = nil
+	SetGroupVisibility(rawget(parent, "parent"), parent)
+end
+
 -- Adjusts the progress/total of the group's parent chain, and refreshes visibility based on the new values
 local function AdjustParentProgress(group, progChange, totalChange, costChange, upgradeChange)
 	-- rawget, .parent will default to sourceParent in some cases
-	local parent = group and not group.sourceIgnored and rawget(group, "parent")
+	local parent = group and rawget(group, "parent")
 	if not parent then return end
 
 	-- app.PrintDebug("APP:",parent.progress,progChange,parent.total,totalChange,costChange,upgradeChange,app:SearchLink(parent))
-	if group.skipParentTotal then
+	-- The tracker lists follow-up quests under a source-ignored header.
+	-- They can keep the path visible without contributing any counters.
+	if group.sourceIgnored then
+		totalChange, progChange, costChange, upgradeChange = 0, 0, 0, 0
+	elseif group.skipParentTotal then
 		totalChange, progChange = 0, 0
 	end
-	parent.total = parent.total + totalChange
-	parent.progress = parent.progress + progChange
-	parent.costTotal = parent.costTotal + costChange
-	parent.upgradeTotal = parent.upgradeTotal + upgradeChange
+	if totalChange ~= 0 then parent.total = parent.total + totalChange end
+	if progChange ~= 0 then parent.progress = parent.progress + progChange end
+	if costChange ~= 0 then
+		local cost = (parent.costTotal or 0) + costChange
+		parent.costTotal = cost ~= 0 and cost or nil
+	end
+	if upgradeChange ~= 0 then
+		local upgrade = (parent.upgradeTotal or 0) + upgradeChange
+		parent.upgradeTotal = upgrade ~= 0 and upgrade or nil
+	end
 	-- Assign cost cache
 	-- app.PrintDebug("END:",parent.progress,parent.total)
 	-- verify visibility of the group, always a 'group' since it is already a parent of another group, as long as it's not the root window data
 	if not parent.window then
-		parent.visible = nil
-		SetGroupVisibility(rawget(parent, "parent"), parent)
+		UpdateParentVisibility(parent, group)
 	end
 	AdjustParentProgress(parent, progChange, totalChange, costChange, upgradeChange)
 end
@@ -575,12 +684,14 @@ local function DirectGroupUpdate(group)
 		return
 	end
 	local prevTotal, prevProg, prevCost, prevUpgrade
-		= group.total, group.progress, group.costTotal, group.upgradeTotal
+		= group.total, group.progress, group.costTotal or 0, group.upgradeTotal or 0
+	local keptParentsVisible = KeepsParentsVisible[group]
 	TopLevelUpdateGroup(group)
 	local progChange, totalChange, costChange, upgradeChange
-		= group.progress - prevProg, group.total - prevTotal, group.costTotal - prevCost, group.upgradeTotal - prevUpgrade
-	-- Something to change for a visible group prior to the DGU or changed in visibility
-	if progChange ~= 0 or totalChange ~= 0 or costChange ~= 0 or upgradeChange ~= 0 then
+		= group.progress - prevProg, group.total - prevTotal, (group.costTotal or 0) - prevCost, (group.upgradeTotal or 0) - prevUpgrade
+	-- A +Locked row can appear or disappear without changing any totals.
+	if keptParentsVisible ~= KeepsParentsVisible[group]
+		or progChange ~= 0 or totalChange ~= 0 or costChange ~= 0 or upgradeChange ~= 0 then
 		local isHidden = not group.visible
 		-- app.PrintDebug("DGU:Change",window.Suffix,wasHidden,"=>",isHidden,app:SearchLink(group),progChange, totalChange, costChange, upgradeChange)
 		if not isHidden or isHidden ~= wasHidden then
@@ -628,12 +739,18 @@ app.AdjustParentProgress = AdjustParentProgress
 --   * the totals and visibility inside the group are incomplete
 --   * a DirectGroupUpdate inside the group's window is kept in 'update.deferred' for the caller to run afterwards
 local SliceStarted, SliceBudget, SliceCalls, CancellingUpdate = 0, 0, 0, nil
+-- The pausable Update which is running right now: counts the groups it has reached (in steps of 50)
+local SliceUpdate
+-- How many groups the last complete pausable Update of a top-level group reached, which is what the progress of
+-- its next one is measured against
+local LastGroupCounts = setmetatable({}, { __mode = "k" })
 local function CheckPause()
 	if CancellingUpdate then return true end
 	-- only look at the clock every so often
 	SliceCalls = SliceCalls + 1
 	if SliceCalls >= 50 then
 		SliceCalls = 0
+		SliceUpdate.count = SliceUpdate.count + 50
 		if debugprofilestop() - SliceStarted >= SliceBudget then
 			c_yield()
 			return CancellingUpdate
@@ -704,17 +821,9 @@ app.TopLevelUpdateGroupPausable = function(group, forceShow, isDue)
 		-- Nothing else which Updates while this is paused may use this pause, or see the BoE filter as it is inside of a BoE Item
 		PauseCheck, PauseRestoresFilters = nil, nil
 		local unbound = InsideUnboundItem
-		if unbound then
-			InsideUnboundItem = nil
-			FilterSet.ItemUnbound(true)
-			ItemUnboundSetting = true
-		end
+		if unbound then LeaveUnboundItem() end
 		c_yield()
-		if unbound then
-			ItemUnboundSetting = nil
-			FilterSet.ItemUnbound(nil, true)
-			InsideUnboundItem = true
-		end
+		if unbound then EnterUnboundItem() end
 		PauseCheck, PauseRestoresFilters = check, true
 	end
 	PauseCheck, PauseRestoresFilters = check, true
@@ -725,11 +834,7 @@ end
 app.ClearCoroutinePauses = function()
 	PauseCheck, PauseRestoresFilters = nil, nil
 	NestPause = nil
-	if InsideUnboundItem then
-		InsideUnboundItem = nil
-		FilterSet.ItemUnbound(true)
-		ItemUnboundSetting = true
-	end
+	if InsideUnboundItem then LeaveUnboundItem() end
 end
 -- Prepares a pausable Update of the top-level data group of a window. Nothing runs until ContinuePausableUpdate
 app.StartPausableUpdate = function(group)
@@ -740,10 +845,18 @@ app.StartPausableUpdate = function(group)
 		window = window,
 		group = group,
 		co = c_create(function() TopLevelUpdateGroup(group) end),
+		count = 0,
 	}
 	PausedUpdates[window] = update
 	PausedUpdateCount = PausedUpdateCount + 1
 	return update
+end
+-- Returns about how far along a pausable Update is, as a whole number from 0 to 99, or nil when that isn't known
+-- (no earlier Update of the same group to measure it against). Changed filters or content can make it jump.
+app.GetPausableUpdatePercent = function(update)
+	local last = LastGroupCounts[update.group]
+	if not last then return end
+	return math.min(99, math.floor(100 * update.count / last))
 end
 -- Runs a pausable Update for 'budgetMs' milliseconds, or to its end without a budget.
 -- Returns true once the Update is complete
@@ -753,10 +866,15 @@ app.ContinuePausableUpdate = function(update, budgetMs)
 	if c_running() == update.co then return end
 	local check
 	if budgetMs then
-		SliceStarted, SliceBudget, SliceCalls = debugprofilestop(), budgetMs, 0
+		-- (SliceCalls carries over from the last slice, so that no groups are missing from the count)
+		SliceStarted, SliceBudget, SliceUpdate = debugprofilestop(), budgetMs, update
 		check = CheckPause
+	else
+		-- (the rest is done without counting)
+		update.uncounted = true
 	end
 	if ResumeUpdate(update, check) then
+		if not update.uncounted and update.count > 0 then LastGroupCounts[update.group] = update.count end
 		ReleaseUpdate(update)
 		return true
 	end
@@ -858,6 +976,11 @@ local function UpdateSearchResults(searchResults, updateFunc, keepSearchCache)
 			-- app.PrintDebug(window.Suffix)
 			SearchForSpecificGroups(found, window.data, hashes)
 		end
+	end
+	-- and the copies in the Shortcuts of the Main list, which aren't the groups in the database
+	local shortcuts = app.GetShortcutsGroup and app.GetShortcutsGroup()
+	if shortcuts and shortcuts.visible then
+		SearchForSpecificGroups(found, shortcuts, hashes)
 	end
 
 	-- apply direct updates to all found groups
@@ -1121,6 +1244,19 @@ local MergeFuncByKeyClone = setmetatable({
 }, { __index = function(t,key)
 	return Assign_Direct
 end})
+-- The two fields of a single ID and of a list of them are one property (see app.SINGLE_ID_FIELDS): when merging one of
+-- them, the other can't stay next to it (or isn't missing when the other one is there)
+for one,many in pairs(app.SINGLE_ID_FIELDS) do
+	for field,other in pairs({ [one] = many, [many] = one }) do
+		MergeFuncByKey[field] = function(g, k, v)
+			g[k] = v
+			if rawget(g, other) ~= nil then g[other] = nil end
+		end
+		MergeFuncByKeyNoReplace[field] = function(g, k, v)
+			if rawget(g, k) == nil and rawget(g, other) == nil then g[k] = v end
+		end
+	end
+end
 -- have merge skip fields do nothing
 for k,v in pairs(MergeSkipFields) do
 	MergeFuncByKey[k] = app.EmptyFunction

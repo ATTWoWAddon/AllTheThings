@@ -157,6 +157,12 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 						sourceAchievement = 6602,	-- Taming Kalimdor
 						races = HORDE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Cassandra Kaboom
+								provider = { "n", 66422 },	-- Cassandra Kaboom <Master Pet Tamer>
+								coord = { 39.6, 79.2, SOUTHERN_BARRENS },
+							}),
+						},
 					}),
 				},
 			}),
@@ -306,20 +312,28 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(5042, {	-- Agamaggan's Strength
 				sourceQuest = 5052,	-- Blood Shards of Agamaggan
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(24944, {	-- Back in the Fight
 				sourceQuest = 24941,	-- Langridge Shot
@@ -438,7 +452,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(24606, {	-- Blood of the Barrens
-				provider = { "i", 49932 },	-- Carved Boar Idol
+				qs = 49932,	-- Carved Boar Idol (QS!)
 				coord = { 42.2, 83.4, SOUTHERN_BARRENS },
 				crs = {
 					37560,	-- Razormane Pathfinder
@@ -461,9 +475,13 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 1 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/1 Blood Shard
+						cost = {{ "i", 5075, 1 }},	-- Blood Shard
+					}),
+				},
 			}),
 			q(24863, {	-- Breaking the Siege
 				qg = 38378,	-- Commander Walpole
@@ -561,6 +579,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				coord = { 45.1, 85.4, SOUTHERN_BARRENS },
 				races = HORDE_ONLY,
 				isBreadcrumb = true,
+				qi = 50383,	-- Mahka's Gift (PQI!)
 			}),
 			q(913, {	-- Cry of the Thunderhawk
 				sourceQuest = 907,	-- Enraged Thunder Lizards
@@ -614,12 +633,14 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3443,	-- Grub
 				coord = { 55.31, 31.79, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5051, 8 } },	-- Dig Rat
 				requireSkill = COOKING,
 				races = HORDE_ONLY,
 				lvl = 15,
 				sym = {{ "select", "itemID", 5478 }},	-- Dig Rat Stew
 				groups = {
+					objective(1, {	-- 0/8 Dig Rat
+						cost = {{ "i", 5051, 8 }},	-- 8x Dig Rat
+					}),
 					i(10919),	-- Apothecary Gloves
 					i(5487, {	-- Recipe: Dig Rat Stew (RECIPE!)
 						timeline = { REMOVED_4_3_0 },
@@ -793,9 +814,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 37910,	-- Crawgol
 				coord = { 41.6, 69.4, SOUTHERN_BARRENS },
 				races = HORDE_ONLY,
-				groups = {
-					i(50162),	-- Crawgol's Silithid Field Guide (QI!)
-				},
+				qi = 50162,	-- Crawgol's Silithid Field Guide (PQI!)
 			}),
 			q(24631, {	-- Flightmare
 				qg = 37909,	-- Tomusa
@@ -1003,9 +1022,11 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Ishamuhale's Fang
-						provider = { "i", 5101 },	-- Ishamuhale's Fang
+						providers = {
+							{ "i", 5101 },	-- Ishamuhale's Fang
+							{ "i", 10338 },	-- Fresh Zhevra Carcass
+						},
 						coord = { 59.8, 30.6, THE_BARRENS },
-						cost = { { "i", 10338, 1 } },	-- Fresh Zhevra Carcass
 						cr = 3257,	-- Ishamuhale
 					}),
 					-- #if BEFORE 4.0.3
@@ -1041,11 +1062,9 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(883, {	-- Lakota'mani
-				provider = { "i", 5099 },	-- Hoof of Lakota'mani
-				coord = { 47.6, 51.6, THE_BARRENS },
+				qs = 5099,	-- Hoof of Lakota'mani (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
-				cr = 3474,	-- Lakota'mani
 				lvl = 10,
 			}),
 			q(24941, {	-- Langridge Shot
@@ -1248,7 +1267,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				coord = { 49.2, 82.1, SOUTHERN_BARRENS },
 				races = HORDE_ONLY,
 				lvl = 35,
-				groups = { i(52714) },	-- Dwarven Slug (QI!)
+				qi = 52714,	-- Dwarven Slug (PQI!)
 			}),
 			q(25102, {	-- No Bull
 				qg = 39154,	-- Hurlston Stonesthrow
@@ -1270,11 +1289,9 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(884, {	-- Owatanka
-				provider = { "i", 5102 },	-- Owatanka's Tailspike
-				coord = { 49.6, 59.6, THE_BARRENS },
+				qs = 5102,	-- Owatanka's Tailspike (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
-				cr = 3473,	-- Owatanka
 				lvl = 10,
 			}),
 			q(24619, {	-- Parts-is-Parts
@@ -1355,10 +1372,14 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(26687, {	-- Reinforcements From Theramore
 				sourceQuest = 25182,	-- Kill 'em All!
@@ -1469,10 +1490,14 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(24862, {	-- Running the Gauntlet
 				qg = 38378,	-- Commander Walpole
@@ -1645,10 +1670,14 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 10 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/10 Blood Shard
+						cost = {{ "i", 5075, 10 }},	-- 10x Blood Shard
+					}),
+				},
 			}),
 			q(24519, {	-- Stalling the Survey
 				sourceQuest = 24518,	-- The Low Road
@@ -1776,13 +1805,13 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(897, {	-- The Harvester
-				provider = { "i", 5138 },	-- Harvester's Head
+				qs = 5138,	-- Harvester's Head (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 10,
 			}),
 			q(24518, {	-- The Low Road
-				provider = { "i", 49776 },	-- Roadway Plans
+				qs = 49776,	-- Roadway Plans (QS!)
 				races = HORDE_ONLY,
 				crs = { 37216 },	-- Honor's Stand Officer
 			}),
@@ -1791,6 +1820,10 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 37570,	-- Naralex
 				coord = { 50.4, 40.7, SOUTHERN_BARRENS },
 				groups = {
+					objective(1, {	-- 0/1 Nightmare Scar Sealed
+						provider = { "n", 37753 },	-- Nightmare Mass
+						coord = { 48.2, 38.6, SOUTHERN_BARRENS },
+					}),
 					i(53161),	-- Wailing Ring
 					i(53160),	-- Vest of the Nightmare Rift
 					i(53159),	-- Naralex's Slippers
@@ -1806,7 +1839,7 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(3513, {	-- The Runed Scroll
-				provider = { "i", 10621 },	-- Runed Scroll
+				qs = 10621,	-- Runed Scroll (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 15,
@@ -1936,11 +1969,9 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				},
 			}),
 			q(885, {	-- Washte Pawne
-				provider = { "i", 5103 },	-- Washte Pawne's Feather
-				coord = { 44.8, 78.8, THE_BARRENS },
+				qs = 5103,	-- Washte Pawne's Feather (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
-				cr = 3472,	-- Washte Pawne
 				lvl = 10,
 			}),
 			q(893, {	-- Weapons of Choice
@@ -1952,12 +1983,25 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				groups = {
 					objective(1, {	-- 0/1 Razormane Backstabber
 						provider = { "i", 5093 },	-- Razormane Backstabber
+						crs = {
+							3456,	-- Razormane Pathfinder
+							3457,	-- Razormane Stalker
+							37560,	-- Razormane Pathfinder
+						},
 					}),
 					objective(2, {	-- 0/1 Charred Razormane Wand
 						provider = { "i", 5092 },	-- Charred Razormane Wand
+						crs = {
+							3458,	-- Razormane Seer
+							37661,	-- Razormane Seer
+						},
 					}),
 					objective(3, {	-- 0/1 Razormane War Shield
 						provider = { "i", 5094 },	-- Razormane War Shield
+						crs = {
+							3459,	-- Razormane Warfrenzy
+							37660,	-- Razormane Warfrenzy
+						},
 					}),
 					i(5322),	-- Demolition Hammer
 					i(5323),	-- Everglow Lantern
@@ -1990,10 +2034,14 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, THE_BARRENS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(25082, {	-- Working the Bugs Out
 				qg = 39085,	-- Logan Talonstrike
@@ -2318,6 +2366,18 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 				coord = { 49.4, 88.2, SOUTHERN_BARRENS },
 				cr = 3444,	-- Dig Rat
 			}),
+			i(5099, {	-- Hoof of Lakota'mani (QS!)
+				coord = { 47.6, 51.6, THE_BARRENS },
+				timeline = { REMOVED_4_0_3 },
+				races = HORDE_ONLY,
+				cr = 3474,	-- Lakota'mani
+			}),
+			i(5102, {	-- Owatanka's Tailspike (QS!)
+				coord = { 49.6, 59.6, THE_BARRENS },
+				timeline = { REMOVED_4_0_3 },
+				races = HORDE_ONLY,
+				cr = 3473,	-- Owatanka
+			}),
 			i(5093, {	-- Razormane Backstabber
 				timeline = { EXPANSION_DEFAULT_TIMELINES[EXPANSION.CLASSIC], REMOVED_4_0_3, ADDED_10_1_7 },
 				crs = {
@@ -2376,6 +2436,12 @@ maproot(KALIMDOR, SOUTHERN_BARRENS, {
 			}),
 			i(5052, {	-- Unconscious Dig Rat
 				cr = 3444,	-- Dig Rat
+			}),
+			i(5103, {	-- Washte Pawne's Feather (QS!)
+				coord = { 44.8, 78.8, THE_BARRENS },
+				timeline = { REMOVED_4_0_3 },
+				races = HORDE_ONLY,
+				cr = 3472,	-- Washte Pawne
 			}),
 		}),
 	},

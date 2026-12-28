@@ -1,3 +1,23 @@
+-- #if FOREVER
+createLocalizationString({
+	readable = "Link a character of the same faction by full name. Select the linked character below to start syncing.",
+	constant = "ACCOUNT_MANAGEMENT_ADD_LINKED_DESC",
+	export = true,
+	text = {
+		en = "Link a character of the same faction by full name. Select the linked character below to start syncing.",
+		de = "Verknüpfe einen Charakter derselben Fraktion über seinen vollständigen Namen. Wähle ihn unten aus, um die Synchronisierung zu starten.",	-- TODO: verify it.
+		es = "Vincula por su nombre completo a un personaje de tu facción. Selecciónalo en la lista de abajo para iniciar la sincronización.",	-- TODO: verify it.
+		mx = "Vincula por su nombre completo a un personaje de tu facción. Selecciónalo en la lista de abajo para iniciar la sincronización.",	-- TODO: verify it.
+		fr = "Associez un personnage de votre faction en saisissant son nom complet. Sélectionnez-le dans la liste ci-dessous pour lancer la synchronisation.",	-- TODO: verify it.
+		it = "Collega un personaggio della tua fazione usando il nome completo. Selezionalo nell’elenco qui sotto per avviare la sincronizzazione.",	-- TODO: verify it.
+		ko = "같은 진영 캐릭터의 전체 이름을 입력해 연결합니다. 아래 목록에서 연결한 캐릭터를 선택하면 동기화를 시작합니다.",	-- TODO: verify it.
+		pt = "Vincule um personagem da mesma facção pelo nome completo. Selecione-o na lista abaixo para iniciar a sincronização.",	-- TODO: verify it.
+		ru = "Укажите полное имя персонажа своей фракции для привязки. Выберите его в списке ниже, чтобы начать синхронизацию.",	-- TODO: verify it.
+		cn = "输入同阵营角色的完整姓名进行关联。选择下方列表中已关联的角色即可开始同步。",	-- TODO: verify it.
+		tw = "輸入同陣營角色的完整姓名以建立連結。選取下方清單中已連結的角色即可開始同步。",	-- TODO: verify it.
+	},
+})
+-- #else
 createLocalizationString({
 	readable = "Click here to link a character to your account.\n\nOnce Linked, click on the Linked Character in the list below to initiate a sync with that character.\n\nNOTE: Your character must be on the same faction (and server when not using Battle.net sync) as your current character to sync.",
 	constant = "ACCOUNT_MANAGEMENT_ADD_LINKED_DESC",
@@ -16,3 +36,4 @@ createLocalizationString({
 		tw = "點擊此處將角色連結至你的帳號。\n\n連結後，點擊下方列表中的已連結角色，即可與該角色開始同步。\n\n注意：你的角色必須與目前角色位於同一陣營；若未使用 Battle.net 同步，還必須位於同一伺服器，才能同步。",
 	},
 })
+-- #endif

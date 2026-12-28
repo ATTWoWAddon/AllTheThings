@@ -248,6 +248,10 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 						isDaily = true,
 						_drop = { "g" },	-- Drops Polished Pet Charm
 						groups = {
+							objective(1, {	-- 0/1 Defeat Vesharr
+								provider = { "n", 87123 },	-- Vesharr <Grand Master Pet Tamer>
+								coord = { 46.4, 45.2, SPIRES_OF_ARAK },
+							}),
 							-- #if BEFORE 10.2.5
 							i(116415, {	-- Shiny Pet Charm
 								timeline = { REMOVED_10_2_5 },
@@ -267,6 +271,11 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 						sourceQuest = 35915,	-- Attempted Murder
 						qg = 83609,
 						coord = { 52.0, 23.5, SPIRES_OF_ARAK },
+						groups = {
+							objective(1, {	-- 0/1 Assassin's Mark
+								provider = { "i", 113577 },	-- Assassin's Mark
+							}),
+						},
 					}),
 					q(35915, {	-- Attempted Murder
 						sourceQuest = 37329,	-- Not Here, Not Now
@@ -282,12 +291,32 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 						sourceQuest = 36165,	-- No Time to Waste
 						qg = 84291,	-- Kolrigg Stoktron
 						coord = { 39.5, 61.7, SPIRES_OF_ARAK },
-						groups = { i(119001) },	-- Mystery Keg (TOY!)
+						groups = {
+							objective(1, {	-- 0/1 Jacob Anders slain
+								provider = { "n", 88229 },	-- Jacob Anders
+								coord = { 38.4, 62.6, SPIRES_OF_ARAK },
+							}),
+							i(119001),	-- Mystery Keg (TOY!)
+						},
 					}),
 					q(36023, {	-- Extrinsic Motivation
 						sourceQuest = 35926,	-- Assassin's Mask
 						qg = 83773,	-- Hulda Shadowblade
 						coord = { 53.5, 27.5, SPIRES_OF_ARAK },
+						groups = {
+							objective(1, {	-- 0/4 Shattered Hand Sightless slain
+								provider = { "n", 83749 },	-- Shattered Hand Sightless
+								coord = { 56.0, 28.2, SPIRES_OF_ARAK },
+							}),
+							objective(2, {	-- 0/3 Shattered Hand Harvester slain
+								provider = { "n", 83706 },	-- Shattered Hand Harvester
+								coord = { 56.0, 28.6, SPIRES_OF_ARAK },
+							}),
+							objective(3, {	-- 0/1 Shattered Hand Blood-Singer slain
+								provider = { "n", 83760 },	-- Shattered Hand Blood-Singer
+								coord = { 56.0, 28.6, SPIRES_OF_ARAK },
+							}),
+						},
 					}),
 					q(36029, {	-- Gardul Venomshiv
 						sourceQuests = {
@@ -296,11 +325,22 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 						},
 						qg = 83773,	-- Hulda Shadowblade
 						coord = { 53.5, 27.5, SPIRES_OF_ARAK },
+						groups = {
+							objective(1, {	-- 0/1 Gardul Venomshiv defeated
+								provider = { "n", 83834 },	-- Gardul Venomshiv
+								coord = { 56.0, 33.8, SPIRES_OF_ARAK },
+							}),
+						},
 					}),
 					q(36165, {	-- No Time to Waste
 						sourceQuest = 36048,	-- We Have Him Now
 						qg = 83900,	-- Hulda Shadowblade
 						coord = { 57.1, 34.4, SPIRES_OF_ARAK },
+						groups = {
+							objective(1, {	-- 0/1 Spiresalve administered
+								provider = { "i", 114820 },	-- Spiresalve
+							}),
+						},
 					}),
 					q(37329, {	-- Not Here, Not Now
 						sourceQuest = 37296,	-- A Lack of Wasps
@@ -322,6 +362,21 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 						sourceQuest = 36029,	-- Gardul Venomshiv
 						qg = 83900,	-- Hulda Shadowblade
 						coord = { 57.1, 34.4, SPIRES_OF_ARAK },
+						groups = {
+							objective(1, {	-- 0/1 Venomshiv's Secret Formula
+								provider = { "i", 113635 },	-- Venomshiv's Secret Formula
+								coord = { 58.2, 33.4, SPIRES_OF_ARAK },
+								cr = 83923,	-- Gardul Venomshiv
+							}),
+							objective(2, {	-- 0/6 Poison Barrel
+								providers = {
+									{ "i", 113630 },	-- Poison Barrel
+									{ "o", 233599 },	-- Poison Barrel
+								},
+								coord = { 59.1, 36.4, SPIRES_OF_ARAK },
+								cr = 83940,	-- Shattered Hand Brewer
+							}),
+						},
 					}),
 				},
 			})),
@@ -333,6 +388,11 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 						sourceQuest = 35907,	-- Attempted Murder
 						qg = 83608,	-- Dark Ranger Velonara
 						coord = { 52.0, 23.5, SPIRES_OF_ARAK },
+						groups = {
+							objective(1, {	-- 0/1 Assassin's Mark
+								provider = { "i", 113573 },	-- Assassin's Mark
+							}),
+						},
 					}),
 					q(35907, {	-- Attempted Murder
 						sourceQuests = {
@@ -351,6 +411,20 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 						sourceQuest = 35924,	-- Assassin's Mask
 						qg = 83772,	-- Dark Ranger Velonara
 						coord = { 53.5, 27.5, SPIRES_OF_ARAK },
+						groups = {
+							objective(1, {	-- 0/4 Shattered Hand Sightless slain
+								provider = { "n", 83749 },	-- Shattered Hand Sightless
+								coord = { 56.0, 28.2, SPIRES_OF_ARAK },
+							}),
+							objective(2, {	-- 0/3 Shattered Hand Harvester slain
+								provider = { "n", 83706 },	-- Shattered Hand Harvester
+								coord = { 56.0, 28.6, SPIRES_OF_ARAK },
+							}),
+							objective(3, {	-- 0/1 Shattered Hand Blood-Singer slain
+								provider = { "n", 83760 },	-- Shattered Hand Blood-Singer
+								coord = { 56.0, 28.6, SPIRES_OF_ARAK },
+							}),
+						},
 					}),
 					q(36028, {	-- Gardul Venomshiv
 						sourceQuests = {
@@ -359,11 +433,22 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 						},
 						qg = 83772,	-- Dark Ranger Velonara
 						coord = { 53.5, 27.5, SPIRES_OF_ARAK },
+						groups = {
+							objective(1, {	-- 0/1 Gardul Venomshiv defeated
+								provider = { "n", 83834 },	-- Gardul Venomshiv
+								coord = { 56.0, 33.8, SPIRES_OF_ARAK },
+							}),
+						},
 					}),
 					q(36166, {	-- No Time to Waste
 						sourceQuest = 36047,	-- We Have Him Now
 						qg = 83903,	-- Dark Ranger Velonara
 						coord = { 57.1, 34.4, SPIRES_OF_ARAK },
+						groups = {
+							objective(1, {	-- 0/1 Spiresalve administered
+								provider = { "i", 114820 },	-- Spiresalve
+							}),
+						},
 					}),
 					q(37328, {	-- Not Here, Not Now
 						sourceQuest = 37296,	-- A Lack of Wasps
@@ -374,7 +459,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 						sourceQuest = 36166,	-- No Time to Waste
 						qg = 84292,	-- Lunzul
 						coord = { 40.1, 42.6, SPIRES_OF_ARAK },
-						groups = { i(119001) },	-- Mystery Keg (TOY!)
+						groups = {
+							objective(1, {	-- 0/1 Rorka slain
+								provider = { "n", 88234 },	-- Rorka
+								coord = { 39.4, 41.6, SPIRES_OF_ARAK },
+							}),
+							i(119001),	-- Mystery Keg (TOY!)
+						},
 					}),
 					q(37276, {	-- Standing United
 						sourceQuest = 36166,	-- No Time to Waste
@@ -391,6 +482,21 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 						sourceQuest = 36028,	-- Gardul Venomshiv
 						qg = 83899,	-- Dark Ranger Velonara
 						coord = { 57.1, 34.4, SPIRES_OF_ARAK },
+						groups = {
+							objective(1, {	-- 0/1 Venomshiv's Secret Formula
+								provider = { "i", 113635 },	-- Venomshiv's Secret Formula
+								coord = { 58.2, 33.4, SPIRES_OF_ARAK },
+								cr = 83923,	-- Gardul Venomshiv
+							}),
+							objective(2, {	-- 0/6 Poison Barrel
+								providers = {
+									{ "i", 113630 },	-- Poison Barrel
+									{ "o", 233599 },	-- Poison Barrel
+								},
+								coord = { 59.1, 36.4, SPIRES_OF_ARAK },
+								cr = 83940,	-- Shattered Hand Brewer
+							}),
+						},
 					}),
 				},
 			})),
@@ -400,12 +506,30 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 					qg = 82788,	-- Dilbert Tinkertoss
 					coord = { 60.2, 53.1, SPIRES_OF_ARAK },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/30 Fresh Charcoal
+							provider = { "i", 113404 },	-- Fresh Charcoal
+							crs = {
+								82800,	-- Ignited Ancient
+								82805,	-- Smoldering Ancient
+							},
+						}),
+					},
 				}),
 				q(35738, {	-- All Natural
 					sourceQuest = 35718,	-- Back on Track
 					qg = 82786,	-- Trixxy Weldblast
 					coord = { 60.1, 53.1, SPIRES_OF_ARAK },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/30 Fresh Charcoal
+							provider = { "i", 113404 },	-- Fresh Charcoal
+							crs = {
+								82800,	-- Ignited Ancient
+								82805,	-- Smoldering Ancient
+							},
+						}),
+					},
 				}),
 				q(35719, {	-- Back on Track
 					sourceQuests = {
@@ -436,12 +560,26 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 					qg = 82788,	-- Dilbert Tinkertoss
 					coord = { 60.2, 53.1, SPIRES_OF_ARAK },
 					races = ALLIANCE_ONLY,
+					qi = 113438,	-- Ghostogrifier 12000 (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Talonpriest Zekk slain
+							provider = { "n", 82886 },	-- Talonpriest Zekk
+							coord = { 61.0, 57.8, SPIRES_OF_ARAK },
+						}),
+					},
 				}),
 				q(35766, {	-- I See Dead Arakkoa
 					sourceQuest = 35718,	-- Back on Track
 					qg = 82786,	-- Trixxy Weldblast
 					coord = { 60.1, 53.1, SPIRES_OF_ARAK },
 					races = HORDE_ONLY,
+					qi = 113438,	-- Ghostogrifier 12000 (PQI!)
+					groups = {
+						objective(1, {	-- 0/1 Talonpriest Zekk slain
+							provider = { "n", 82886 },	-- Talonpriest Zekk
+							coord = { 61.0, 57.8, SPIRES_OF_ARAK },
+						}),
+					},
 				}),
 				q(37331, {	-- Not Here, Not Now
 					sourceQuest = 37296,	-- A Lack of Wasps
@@ -460,36 +598,102 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 					qg = 82709,	-- Milly Osworth
 					coord = { 39.5, 61.2, SPIRES_OF_ARAK },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Peace offering delivered
+							provider = { "i", 113333 },	-- Crate of Northshire Port
+						}),
+					},
 				}),
 				q(35697, {	-- Peace Offering (Horde)
 					sourceQuest = 35277,	-- Orders, Commander?
 					qg = 82691,	-- Provisioner Galgar
 					coord = { 40.0, 43.1, SPIRES_OF_ARAK },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Peace offering delivered
+							provider = { "i", 113320 },	-- Crate of Cactus Apple Surprise
+						}),
+					},
 				}),
 				q(35878, {	-- Safety Measures
 					sourceQuest = 35713,	-- The Tinkertoss Twins
 					qg = 82759,	-- Filbert Tinkertoss
 					coord = { 56.2, 42.4, SPIRES_OF_ARAK },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/15 Bog denizens slain
+							providers = {
+								{ "n", 82722 },	-- Putrid Mandragora
+								{ "n", 82728 },	-- Agitated Piglet
+								{ "n", 83444 },	-- Electrified Stingtail
+								{ "n", 82726 },	-- Surly Bogwallow
+								{ "n", 83436 },	-- Putrid Axebeak
+							},
+						}),
+					},
 				}),
 				q(35879, {	-- Safety Measures
 					sourceQuest = 35705,	-- Best Deals Anywhere
 					qg = 82713,	-- Mixxy Weldblast
 					coord = { 56.0, 40.8, SPIRES_OF_ARAK },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/15 Bog denizens slain
+							providers = {
+								{ "n", 82722 },	-- Putrid Mandragora
+								{ "n", 82728 },	-- Agitated Piglet
+								{ "n", 83444 },	-- Electrified Stingtail
+								{ "n", 82726 },	-- Surly Bogwallow
+								{ "n", 83436 },	-- Putrid Axebeak
+							},
+						}),
+					},
 				}),
 				q(35716, {	-- Sticky Situation
 					sourceQuest = 35713,	-- The Tinkertoss Twins
 					qg = 82759,	-- Filbert Tinkertoss
 					coord = { 56.2, 42.4, SPIRES_OF_ARAK },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Goblin Battery
+							providers = {
+								{ "i", 113339 },	-- Goblin Battery
+								{ "o", 233147 },	-- Submerged Battery
+							},
+							coords = {
+								{ 54.4, 36.7, SPIRES_OF_ARAK },
+								{ 54.8, 39.2, SPIRES_OF_ARAK },
+								{ 55.1, 42.1, SPIRES_OF_ARAK },
+								{ 55.5, 36.9, SPIRES_OF_ARAK },
+								{ 56.4, 45.0, SPIRES_OF_ARAK },
+								{ 56.4, 48.0, SPIRES_OF_ARAK },
+								{ 57.0, 49.0, SPIRES_OF_ARAK },
+							},
+						}),
+					},
 				}),
 				q(35706, {	-- Sticky Situation
 					sourceQuest = 35705,	-- Best Deals Anywhere
 					qg = 82713,	-- Mixxy Weldblast
 					coord = { 56.0, 40.8, SPIRES_OF_ARAK },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Goblin Battery
+							providers = {
+								{ "i", 113339 },	-- Goblin Battery
+								{ "o", 233147 },	-- Submerged Battery
+							},
+							coords = {
+								{ 54.4, 36.7, SPIRES_OF_ARAK },
+								{ 54.8, 39.2, SPIRES_OF_ARAK },
+								{ 55.1, 42.1, SPIRES_OF_ARAK },
+								{ 55.5, 36.9, SPIRES_OF_ARAK },
+								{ 56.4, 45.0, SPIRES_OF_ARAK },
+								{ 56.4, 48.0, SPIRES_OF_ARAK },
+								{ 57.0, 49.0, SPIRES_OF_ARAK },
+							},
+						}),
+					},
 				}),
 				q(35835, {	-- The Ebon Hunter
 					sourceQuests = {
@@ -499,7 +703,14 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 					qg = 82788,	-- Dilbert Tinkertoss
 					coord = { 60.2, 53.1, SPIRES_OF_ARAK },
 					races = ALLIANCE_ONLY,
-					groups = { i(116394) },	-- Outpost Building Assembly Notes
+					groups = {
+						objective(1, {	-- 0/1 Organic Laser Apparatus
+							provider = { "i", 113441 },	-- Organic Laser Apparatus
+							coord = { 65.0, 61.2, SPIRES_OF_ARAK },
+							cr = 82933,	-- The Ebon Hunter
+						}),
+						i(116394),	-- Outpost Building Assembly Notes
+					},
 				}),
 				q(35797, {	-- The Ebon Hunter
 					sourceQuests = {
@@ -509,7 +720,14 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 					qg = 82786,	-- Trixxy Weldblast
 					coord = { 60.1, 53.1, SPIRES_OF_ARAK },
 					races = HORDE_ONLY,
-					groups = { i(116394) },	-- Outpost Building Assembly Notes
+					groups = {
+						objective(1, {	-- 0/1 Organic Laser Apparatus
+							provider = { "i", 113441 },	-- Organic Laser Apparatus
+							coord = { 65.0, 61.2, SPIRES_OF_ARAK },
+							cr = 82933,	-- The Ebon Hunter
+						}),
+						i(116394),	-- Outpost Building Assembly Notes
+					},
 				}),
 				q(35713, {	-- The Tinkertoss Twins
 					sourceQuest = 37331,	-- Not Here, Not Now
@@ -535,6 +753,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				qg = 80508,	-- Talonpriest Zellek
 				coord = { 44.4, 24.0, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/10 Shadow Dust
+						provider = { "i", 112195 },	-- Shadow Dust
+						crs = {
+							79973,	-- Face-Stealer
+							80512,	-- Essence Fiend
+						},
+					}),
 					i(114723),	-- Cragplate Helm
 					i(114725),	-- Ravenchain Helm
 					i(114724),	-- Shadowveil Hood
@@ -550,6 +775,10 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				qg = 81770,	-- Reshad
 				coord = { 48.5, 44.4, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/1 Enter Veil Terokk with Reshad
+						provider = { "n", 82704 },	-- Reshad <Scrollkeeper>
+						coord = { 48.4, 44.4, SPIRES_OF_ARAK },
+					}),
 					i(258741, {	-- Writings of Reshad the Outcast (DECOR!)
 						timeline = { ADDED_12_0_0 },
 					}),
@@ -563,6 +792,18 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuestNumRequired = 1,
 				qg = 83463,	-- Dusk-Seer Irizzar
 				coord = { 43.9, 48.8, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/8 Widow Wasp slain
+						providers = {
+							{ "n", 84865 },	-- Widow Wasp
+							{ "n", 84866 },	-- Widow Wasp
+						},
+						coords = {
+							{ 44.0, 49.8, SPIRES_OF_ARAK },
+							{ 44.2, 49.8, SPIRES_OF_ARAK },
+						},
+					}),
+				},
 			}),
 			q(35339, {	-- A Parting Favor
 				sourceQuests = {
@@ -574,27 +815,63 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 					82101,	-- Bryan Finn
 				},
 				coord = { 38.9, 48.8, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/6 Spectral Essence
+						provider = { "i", 113106 },	-- Spectral Essence
+						crs = {
+							82027,	-- Tormented Villager
+							82028,	-- Ghastly Guard
+							82029,	-- Lingering Rifleman
+							82038,	-- Ghastly Nightwatch
+							82040,	-- Haunted Hound
+							82143,	-- Haunted Hound
+							82146,	-- Michael Mueller <Scribe>
+							82147,	-- Smithy <Repairs>
+							82235,	-- Complicit Guard
+							82240,	-- Coerced Villager
+						},
+					}),
+				},
 			}),
 			q(35353, {	-- A Piece of the Puzzle
 				sourceQuest = 35339,	-- A Parting Favor
 				qg = 82124,	-- Alice Finn
 				coord = { 37.6, 51.0, SPIRES_OF_ARAK },
-				groups = { i(114958) },	-- Watch Commander Branson's Lapel
+				groups = {
+					objective(1, {	-- 0/1 Horrific Aberration slain
+						provider = { "n", 82136 },	-- Watch Commander Branson
+						coord = { 37.6, 51.0, SPIRES_OF_ARAK },
+					}),
+					i(114958),	-- Watch Commander Branson's Lapel
+				},
 			}),
 			q(35245, {	-- A Sentimental Relic
 				sourceQuest = 35013,	-- Lithic's Gift
 				qg = 80834,	-- Memory of Lithic
 				coord = { 60.5, 38.8, SPIRES_OF_ARAK },
+				qi = 113010,	-- Lithic's Gift (PQI!)
 			}),
 			q(36059, {	-- A Worthy Vessel
 				sourceQuest = 35895,	-- Terokk's Fall
 				qg = 80153,	-- Shadow-Sage Iskar
 				coord = { 46.5, 46.5, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Terokk subdued
+						provider = { "n", 83960 },	-- Terokk <The Talon King>
+						coord = { 46.6, 46.4, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(34657, {	-- Adherents of the Sun God
 				sourceQuest = 34655,	-- The Shadows of Skettis
 				qg = 79519,	-- Reshad
 				coord = { 43.6, 12.9, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/8 Adherent Bladewing slain
+						provider = { "n", 79598 },	-- Adherent Bladewing
+						coord = { 50.2, 36.6, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35482, {	-- Admiral Taylor [A]
 				sourceQuests = {
@@ -605,6 +882,14 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				coord = { 37.6, 53.7, SPIRES_OF_ARAK },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Soulscythe slain
+						provider = { "n", 82314 },	-- Soulscythe
+						coord = { 36.8, 56.8, SPIRES_OF_ARAK },
+					}),
+					objective(3, {	-- 0/1 Ephial slain
+						provider = { "n", 82320 },	-- Ephial
+						coord = { 36.8, 57.2, SPIRES_OF_ARAK },
+					}),
 					i(118082),	-- Admiral Taylor's Boot Knife
 					i(118079),	-- Admiral Taylor's Ceremonial Sword
 					i(118083),	-- Admiral Taylor's Cutlass
@@ -625,6 +910,14 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				coord = { 37.6, 53.8, SPIRES_OF_ARAK },
 				races = HORDE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Soulscythe slain
+						provider = { "n", 82314 },	-- Soulscythe
+						coord = { 36.8, 56.8, SPIRES_OF_ARAK },
+					}),
+					objective(3, {	-- 0/1 Ephial slain
+						provider = { "n", 82320 },	-- Ephial
+						coord = { 36.8, 57.2, SPIRES_OF_ARAK },
+					}),
 					i(118082),	-- Admiral Taylor's Boot Knife
 					i(118079),	-- Admiral Taylor's Ceremonial Sword
 					i(118083),	-- Admiral Taylor's Cutlass
@@ -640,11 +933,25 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 34659,	-- The Crone
 				qg = 79890,	-- Ornekka
 				coord = { 51.6, 31.2, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Feather of Syth
+						provider = { "i", 111850 },	-- Feather of Syth
+					}),
+					objective(2, {	-- 0/1 The Saga of Terokk
+						provider = { "i", 111892 },	-- The Saga of Terokk
+						cr = 80522,	-- Sticky Spew Thrasher
+					}),
+				},
 			}),
 			q(34886, {	-- Baby Bird
 				sourceQuest = 34838,	-- Ikky's Egg
 				qg = 80469,	-- Ikky
 				coord = { 45.4, 36.6, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/8 Ravager Grub
+						provider = { "i", 111934 },	-- Ravager Grub
+					}),
+				},
 			}),
 			q(34942, {	-- Back from Beyond
 				sourceQuests = {
@@ -658,16 +965,34 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 34998,	-- Talon Watch
 				qg = 80758,	-- Talon Guard Kurekk
 				coord = { 62.1, 42.6, SPIRES_OF_ARAK },
+				qi = 116977,	-- The Eye of Anzu (PQI!)
+				groups = {
+					objective(1, {	-- 0/8 Cursed Arakkoa rescued
+						provider = { "n", 80759 },	-- Cursed Arakkoa
+						coord = { 62.2, 42.6, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(34830, {	-- Behind the Veil
 				sourceQuest = 34828,	-- Ishaal's Orb
 				qg = 80232,	-- Talonpriest Ishaal
 				coord = { 47.9, 34.6, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Major Elixir of Shadows imbibed
+						provider = { "i", 112099 },	-- Major Elixir of Shadows
+					}),
+				},
 			}),
 			q(34882, {	-- Blades in the Dark
 				sourceQuest = 34830,	-- Behind the Veil
 				qg = 80508,	-- Talonpriest Zellek
 				coord = { 44.4, 24.0, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Malrok Thornscar slain
+						provider = { "n", 80509 },	-- Malrok Thornscar
+						coord = { 42.6, 26.6, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35009, {	-- Call of the Raven Mother
 				sourceQuests = {
@@ -677,6 +1002,16 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 80481,	-- High Ravenspeaker Krikka
 				coord = { 52.0, 49.9, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Speak to Krikka
+						provider = { "n", 80481 },	-- High Ravenspeaker Krikka
+						coord = { 52.0, 49.8, SPIRES_OF_ARAK },
+					}),
+					objective(3, {	-- 0/1 Ka'alu slain
+						provider = { "n", 83710 },	-- Ka'alu <Raven Mother>
+						coord = { 51.2, 50.4, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(37177, {	-- Call of the Talon King
 				description = "Granted automatically. If you're in the zone when you hit exalted, leave the zone and return.",
@@ -688,6 +1023,15 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 35080,	-- The Mother Lode
 				qg = 81784,	-- Engineer Gazwitz
 				coord = { 59.1, 79.2, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/8 Crimsonwing Wasps slain
+						providers = {
+							{ "n", 81168 },	-- Crimsonwing Wasp
+							{ "n", 85403 },	-- Crimsonwing Wasp
+						},
+						coord = { 59.6, 81.2, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35634, {	-- Control is King
 				sourceQuests = {
@@ -697,6 +1041,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 80157,	-- Darkscryer Raastok
 				coord = { 36.8, 24.5, SPIRES_OF_ARAK },
+				qi = 115444,	-- Apexis Interface (PQI!)
 			}),
 			q(34921, {	-- Cult of the Ravenspeakers
 				sourceQuests = {
@@ -705,6 +1050,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 80648,	-- Anzu
 				coord = { 46.8, 46.0, SPIRES_OF_ARAK },
+				qi = 112343,	-- Plume of Anzu (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 Offering Placed
+						provider = { "o", 231118 },	-- Offering Basket
+						coord = { 48.9, 49.0, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(36428, {	-- Curing With Force
 				sourceQuests = {
@@ -714,7 +1066,12 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 81443,	-- Krixel Pinchwhistle
 				coord = { 58.4, 92.2, SPIRES_OF_ARAK },
-				groups = { i(115533) },	-- Vial of Refined Serum (QI!)
+				qi = 115533,	-- Vial of Refined Serum (PQI!)
+				groups = {
+					objective(1, {	-- 0/6 Infected Goblins Cured
+						provider = { "n", 85421 },	-- Infected Goblin
+					}),
+				},
 			}),
 			q(34939, {	-- Declawing The Bloodmane
 				sourceQuests = {
@@ -724,6 +1081,11 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				qg = 80860,	-- High Ravenspeaker Krikka
 				coord = { 54.8, 54.2, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/6 Bloodmane Earthbinder Paw
+						provider = { "i", 112204 },	-- Bloodmane Earthbinder Paw
+						coord = { 48.2, 56.6, SPIRES_OF_ARAK },
+						cr = 80448,	-- Bloodmane Earthbinder
+					}),
 					i(114720),	-- Cragplate Gauntlets
 					i(114722),	-- Ravenchain Gauntlets
 					i(114721),	-- Shadowveil Gloves
@@ -734,7 +1096,12 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuests = { 35619, 35620, 36862 },	-- Pinchwhistle Gearworks (Alliance and 2 Horde versions)
 				qg = 81109,	-- Kimzee Pinchwhistle
 				coord = { 61.4, 72.8, SPIRES_OF_ARAK },
+				qi = 112683,	-- QR58 Flame Blaster (PQI!)
 				groups = {
+					objective(1, {	-- 0/20 Spore Pustules Burned
+						provider = { "n", 81288 },	-- Spore Pustule
+						coord = { 63.0, 73.8, SPIRES_OF_ARAK },
+					}),
 					i(118071),	-- "Fireproof" Venture Co. Blastplate
 					i(118072),	-- "Fireproof" Venture Co. Chainmail
 					i(118074),	-- "Fireproof" Venture Co. Robes
@@ -748,17 +1115,32 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 					80265,	-- Reshad
 				},
 				coord = { 51.6, 31.2, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/10 Echo Hunter slain
+						provider = { "n", 79895 },	-- Echo Hunter
+						coord = { 51.2, 36.2, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(36425, {	-- Egg Punt
 				sourceQuest = 34827,	-- Last of the Talonpriests
 				qg = 85425,	-- Ravager Egg
 				coord = { 47.1, 31.6, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/10 Ravager Egg kicked
+						provider = { "n", 85422 },	-- Ravager Egg
+					}),
+				},
 			}),
 			q(36384, {	-- Field Trial
 				sourceQuest = 35285,	-- Follow that Hotrod!
 				qg = 81443,	-- Krixel Pinchwhistle
 				coord = { 58.4, 92.2, SPIRES_OF_ARAK },
-				groups = { i(115475) },	-- Vial of Untested Serum (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Serum Tested
+						provider = { "i", 115475 },	-- Vial of Untested Serum
+					}),
+				},
 			}),
 			q(35298, {	-- Flame On
 				sourceQuests = {
@@ -768,7 +1150,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 81443,	-- Krixel Pinchwhistle
 				coord = { 58.4, 92.2, SPIRES_OF_ARAK },
-				groups = { i(111957) },	-- Salvage Yard, Level 1
+				groups = {
+					objective(2, {	-- 0/1 Ride on Kimzee's Flying Machine
+						provider = { "n", 81567 },	-- Repaired Flying Machine
+						coord = { 58.8, 92.8, SPIRES_OF_ARAK },
+					}),
+					i(111957),	-- Salvage Yard, Level 1
+				},
 			}),
 			q(35285, {	-- Follow that Hotrod!
 				sourceQuests = {
@@ -789,6 +1177,12 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 35000,	-- Banished From the Sky
 				qg = 80758,	-- Talon Guard Kurekk
 				coord = { 62.1, 42.6, SPIRES_OF_ARAK },
+				qi = 117396,	-- The Eye of Anzu (PQI!)
+				groups = {
+					objective(1, {	-- 0/4 Wind Serpent Nest destroyed
+						provider = { "n", 86435 },	-- Sethekk Wind Serpent Nest
+					}),
+				},
 			}),
 			q(35082, {	-- Getting the Crew Back Together
 				sourceQuest = 35080,	-- The Mother Lode
@@ -802,7 +1196,12 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 80157,	-- Darkscryer Raastok
 				coord = { 36.9, 24.5, SPIRES_OF_ARAK },
+				qi = 113084,	-- Illusion Effigies (PQI!)
 				groups = {
+					objective(1, {	-- 0/10 Enslaved Outcasts freed
+						provider = { "n", 81873 },	-- Enslaved Outcast
+						coord = { 35.4, 25.6, SPIRES_OF_ARAK },
+					}),
 					i(114950),	-- Skywatch Adherent Choker
 					i(119089),	-- Skywatch Adherant Gorget
 					i(114951),	-- Skywatch Adherent Locket
@@ -815,6 +1214,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				qg = 81514,	-- Kazu
 				coord = { 61.9, 42.2, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/15 Congealed Blood of Sethe
+						provider = { "i", 112335 },	-- Congealed Blood of Sethe
+						crs = {
+							80637,	-- Spiteful Animate
+							80763,	-- Bubbling Blood
+						},
+					}),
 					i(114715),	-- Cragplate Warboots
 					i(114717),	-- Ravenchain Sabatons
 					i(114716),	-- Shadowveil Treads
@@ -831,6 +1237,20 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				qg = 79519,	-- Reshad
 				coord = { 43.6, 12.9, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/1 Weathered Wingblades
+						providers = {
+							{ "i", 111485 },	-- Weathered Wingblades
+							{ "o", 230529 },	-- Weathered Wingblades
+						},
+						coord = { 41.3, 16.3, SPIRES_OF_ARAK },
+					}),
+					objective(2, {	-- 0/1 Ragged Mask
+						providers = {
+							{ "i", 111524 },	-- Ragged Mask
+							{ "o", 230568 },	-- Ragged Mask
+						},
+						coord = { 44.9, 15.1, SPIRES_OF_ARAK },
+					}),
 					i(114733),	-- Cragplate Shoulders
 					i(114735),	-- Ravenchain Spaulders
 					i(114734),	-- Shadowveil Mantle
@@ -849,6 +1269,14 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				provider = { "o", 232353 },	-- Overseer's Chair
 				coord = { 35.5, 32.1, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/20 Apexis Destroyer slain
+						provider = { "n", 82229 },	-- Apexis Destroyer
+						coord = { 77.2, 34.2, SPIRES_OF_ARAK },
+					}),
+					objective(2, {	-- 0/30 Adherent Sol-Shaper slain
+						provider = { "n", 82245 },	-- Adherent Sol-Shaper
+						coord = { 37.1, 32.7, SPIRES_OF_ARAK },
+					}),
 					i(258748, {	-- "Rising Glory of Rukhmar" Statue (DECOR!)
 						timeline = { ADDED_12_0_0 },
 					}),
@@ -887,28 +1315,69 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				qg = 81960,	-- Jasper Fel
 				coord = { 39.1, 48.8, SPIRES_OF_ARAK },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Bryan Finn's Schematic
+						provider = { "i", 113095 },	-- Bryan Finn's Schematic
+						crs = {
+							82046,	-- Restless Foreman
+							82055,	-- Spectral Laborer
+							82083,	-- Restless Foreman
+							85391,	-- Lazy Spectral Laborer
+						},
+					}),
+				},
 			}),
 			q(35322, {	-- I See Dead People (H)
 				sourceQuest = 35295,	-- What's Theirs is Ours
 				qg = 81961,	-- Shadow Hunter Ukambe
 				coord = { 39.1, 48.9, SPIRES_OF_ARAK },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Bryan Finn's Schematic
+						provider = { "i", 113095 },	-- Bryan Finn's Schematic
+						crs = {
+							82046,	-- Restless Foreman
+							82055,	-- Spectral Laborer
+							82083,	-- Restless Foreman
+							85391,	-- Lazy Spectral Laborer
+						},
+					}),
+				},
 			}),
 			q(34828, {	-- Ishaal's Orb
 				sourceQuest = 34827,	-- Last of the Talonpriests
 				qg = 80232,	-- Talonpriest Ishaal
 				coord = { 47.9, 34.6, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Ishaal's Orb
+						providers = {
+							{ "i", 112101 },	-- Ishaal's Orb
+							{ "o", 230988 },	-- Ishaal's Orb
+						},
+						coord = { 48.1, 28.4, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(36062, {	-- Kimzee Pinchwhistle
 				sourceQuest = 35298,	-- Flame On
 				qg = 82468,	-- Kimzee Pinchwhistle
 				coord = { 61.5, 72.7, SPIRES_OF_ARAK },
-				groups = { follower(192) },	-- Kimzee Pinchwhistle
+				groups = {
+					objective(1, {	-- 0/1 Emergency Rocket Pack
+						provider = { "i", 112307 },	-- Emergency Rocket Pack
+					}),
+					follower(192),	-- Kimzee Pinchwhistle
+				},
 			}),
 			q(34827, {	-- Last of the Talonpriests
 				sourceQuest = 35611,	-- Return to Veil Terokk
 				qg = 80153,	-- Shadow-Sage Iskar
 				coord = { 45.9, 45.7, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Elixir of Shadows imbibed
+						provider = { "i", 112100 },	-- Elixir of Shadows
+					}),
+				},
 			}),
 			q(35258, {	-- Legacy of the Apexis
 				sourceQuests = {
@@ -918,6 +1387,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 80157,	-- Darkscryer Raastok
 				coord = { 36.9, 24.5, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/5 Apexis Core
+						provider = { "i", 113081 },	-- Apexis Core
+						coord = { 34.2, 28.2, SPIRES_OF_ARAK },
+						cr = 81875,	-- Apexis Guardian
+					}),
+				},
 			}),
 			q(37168, {	-- Leorajh, the Enlightened
 				qg = 87561,	-- Leorajh
@@ -935,6 +1411,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 86475,	-- Talon Guard Kurekk
 				coord = { 64.1, 37.0, SPIRES_OF_ARAK },
+				qi = 117493,	-- Scuffed Bangle (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 Travel to Lithic's Rest
+						provider = { "n", 80834 },	-- Memory of Lithic
+						coord = { 60.4, 38.8, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(34885, {	-- Mother of Thorns
 				description = "Available once you pick up the gavel during |cFFFFD700The Kaliri Whisperer|r.",
@@ -942,6 +1425,14 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				qg = 80233,	-- Skizzik
 				coord = { 45.4, 36.3, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/5 Shadeback Ravager slain
+						provider = { "n", 78931 },	-- Shadeback Ravager
+						coord = { 45.6, 37.4, SPIRES_OF_ARAK },
+					}),
+					objective(2, {	-- 0/1 Shadeback Thornmother slain
+						provider = { "n", 80224 },	-- Shadeback Thornmother
+						coord = { 44.6, 38.4, SPIRES_OF_ARAK },
+					}),
 					i(114957),	-- Oversized Shadeback Talon
 					i(114959),	-- Prickly Shadeback Thorn
 					i(114961),	-- Thornmother Eye
@@ -952,6 +1443,16 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				qg = 80232,	-- Talonpriest Ishaal
 				coord = { 47.9, 34.6, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/15 Shattered Hand orcs slain
+						providers = {
+							{ "n", 80178 },	-- Shattered Hand Cutthroat
+							{ "n", 80430 },	-- Shattered Hand Flayer
+						},
+						coords = {
+							{ 47.8, 28.8, SPIRES_OF_ARAK },
+							{ 48.0, 28.6, SPIRES_OF_ARAK },
+						},
+					}),
 					i(114736),	-- Cragplate Girdle
 					i(114738),	-- Ravenchain Belt
 					i(114737),	-- Shadowveil Cord
@@ -1000,30 +1501,73 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 35009,	-- Call of the Raven Mother
 				qg = 84276,	-- Reshad
 				coord = { 51.3, 50.3, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Speak to Ka'alu
+						provider = { "n", 77857 },	-- Ka'alu <Raven Mother>
+						coord = { 51.2, 50.4, SPIRES_OF_ARAK },
+					}),
+					objective(2, {	-- 0/8 Adherents slain
+						providers = {
+							{ "n", 84106 },	-- Dawnguard Champion
+							{ "n", 84111 },	-- Adherent Skystriker
+							{ "n", 84158 },	-- Adherent Stormblade
+							{ "n", 84001 },	-- Windkeeper Koreyx
+						},
+						coords = {
+							{ 46.6, 54.0, SPIRES_OF_ARAK },
+							{ 46.2, 53.4, SPIRES_OF_ARAK },
+							{ 45.8, 53.2, SPIRES_OF_ARAK },
+						},
+					}),
+				},
 			}),
 			q(35274, {	-- One of Our Own (Alliance)
 				sourceQuest = 35671,	-- A Gathering of Shadows
 				qg = 81891,	-- Jasper Fel
 				coord = { 45.9, 46.3, SPIRES_OF_ARAK },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Shadow-Sage Iskar convinced
+						provider = { "n", 80153 },	-- Shadow-Sage Iskar
+						coord = { 45.8, 45.6, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35272, {	-- One of Our Own (Horde)
 				sourceQuest = 35671,	-- A Gathering of Shadows
 				qg = 81890,	-- Shadow Hunter Ukambe
 				coord = { 45.9, 46.3, SPIRES_OF_ARAK },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Shadow-Sage Iskar convinced
+						provider = { "n", 80153 },	-- Shadow-Sage Iskar
+						coord = { 45.8, 45.6, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35286, {	-- Orders, Commander? (Alliance)
 				sourceQuest = 35276,	-- Inspecting the Troops (Alliance)
 				qg = 81929,	-- Lieutenant Willem
 				coord = { 39.9, 60.7, SPIRES_OF_ARAK },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Use the Drafting Table
+						provider = { "o", 232089 },	-- Drafting Table
+						coord = { 39.8, 60.8, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35277, {	-- Orders, Commander? (Horde)
 				sourceQuest = 35275,	-- Inspecting the Troops (Horde)
 				qg = 81920,	-- Taskmaster Gornek
 				coord = { 40.1, 43.4, SPIRES_OF_ARAK },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Use the Drafting Table
+						provider = { "o", 232062 },	-- Drafting Table
+						coord = { 40.2, 43.5, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(34658, {	-- Orders From On High
 				sourceQuests = {
@@ -1032,6 +1576,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 79519,	-- Reshad
 				coord = { 43.6, 12.9, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Adherent Proclamation
+						provider = { "i", 111575 },	-- Adherent Proclamation
+						coord = { 45.8, 15.4, SPIRES_OF_ARAK },
+						cr = 79516,	-- Sun-Sage Rathyx <Herald of Rukhmar>
+					}),
+				},
 			}),
 			q(35619, {	-- Pinchwhistle Gearworks (Alliance)
 				sourceQuest = 35286,	-- Orders, Commander?
@@ -1062,6 +1613,9 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				qg = 81443,	-- Krixel Pinchwhistle
 				coord = { 58.4, 92.2, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/5 Firebombs Placed
+						provider = { "n", 81632 },	-- Firebomb
+					}),
 					i(118090),	-- "Super Sterilized" Blastguard Britches
 					i(118089),	-- "Super Sterilized" Blastguard Leggings
 					i(118087),	-- "Super Sterilized" Blastguard Legplates
@@ -1072,11 +1626,43 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 35380,	-- Second in Command
 				qg = 82212,	-- Lady Claudia
 				coord = { 37.6, 53.8, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/10 Armory Cannonball
+						providers = {
+							{ "i", 113122 },	-- Armory Cannonball
+							{ "o", 232360 },	-- Cannonball
+							{ "o", 232361 },	-- Pile of Cannonballs
+						},
+						coords = {
+							{ 36.1, 52.6, SPIRES_OF_ARAK },
+							{ 38.0, 54.5, SPIRES_OF_ARAK },
+						},
+					}),
+					objective(2, {	-- 0/1 Armory Cannon
+						providers = {
+							{ "i", 113127 },	-- Armory Cannon
+							{ "o", 232401 },	-- Armory Cannon
+						},
+						coord = { 36.4, 53.4, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35407, {	-- Punishable by Death
 				sourceQuest = 35380,	-- Second in Command
 				qg = 82194,	-- Sir Edward
 				coord = { 37.6, 53.8, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/8 Traitors slain
+						providers = {
+							{ "n", 82230 },	-- Traitorous Champion
+							{ "n", 82235 },	-- Complicit Guard
+							{ "n", 82244 },	-- Dorald Kilnheart <Forgemaster>
+							{ "n", 82232 },	-- Renegade Cannoneer
+							{ "n", 82240 },	-- Coerced Villager
+							{ "n", 82247 },	-- Nas Dunberlin <Executioner>
+						},
+					}),
+				},
 			}),
 			q(34938, {	-- Ralshiara's Demise
 				sourceQuests = {
@@ -1085,6 +1671,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 80740,	-- Ravenspeaker Sekara
 				coord = { 54.8, 54.2, SPIRES_OF_ARAK },
+				qi = 112681,	-- Strange Crystal Shard (PQI!)
+				groups = {
+					objective(1, {	-- 0/1 Ralshiara slain
+						provider = { "n", 80502 },	-- Ralshiara <Bloodmane Matriarch>
+						coord = { 49.8, 59.8, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35007, {	-- Rendezvous with the Ritualists
 				sourceQuest = 35010,	-- The High Ravenspeaker
@@ -1138,6 +1731,14 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				qg = 80648,	-- Anzu
 				coord = { 66.7, 51.6, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/6 Sethekk Chosen slain
+						provider = { "n", 80640 },	-- Sethekk Chosen
+						coord = { 67.0, 38.2, SPIRES_OF_ARAK },
+					}),
+					objective(2, {	-- 0/6 Sethekk Prophet slain
+						provider = { "n", 80638 },	-- Sethekk Prophet
+						coord = { 68.8, 42.4, SPIRES_OF_ARAK },
+					}),
 					i(114955),	-- Hollowblood Cloak
 					i(114949),	-- Hollowblood Drape
 					i(114954),	-- Hollowblood Greatcloak
@@ -1154,6 +1755,10 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				qg = 86355,	-- Anzu
 				coord = { 64.1, 37.0, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/1 Sethe slain
+						provider = { "n", 80644 },	-- Sethe
+						coord = { 62.2, 34.2, SPIRES_OF_ARAK },
+					}),
 					i(114712),	-- Cragplate Chestplate
 					i(114713),	-- Ravenchain Vest
 					i(114731),	-- Shadowveil Robe
@@ -1167,11 +1772,25 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 					{ 31.9, 25.5, SPIRES_OF_ARAK },
 					{ 32.6, 29.0, SPIRES_OF_ARAK },
 				},
+				groups = {
+					objective(1, {	-- 0/1 Apexis Interface
+						provider = { "i", 113121 },	-- Apexis Interface
+						coord = { 33.4, 30.0, SPIRES_OF_ARAK },
+						cr = 82145,	-- Overseer Akrath
+					}),
+				},
 			}),
 			q(35089, {	-- Skimming Off the Top
 				sourceQuest = 35285,	-- Follow that Hotrod!
 				qg = 81972,	-- Kimzee Pinchwhistle
 				coord = { 58.4, 92.2, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/4 Volatile Oil
+						provider = { "i", 112906 },	-- Volatile Oil
+						coord = { 59.0, 90.4, SPIRES_OF_ARAK },
+						cr = 81524,	-- Volatile Sludge
+					}),
+				},
 			}),
 			q(35259, {	-- Sol Sisters
 				sourceQuests = {
@@ -1180,15 +1799,38 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 80155,	-- Kura the Blind
 				coord = { 36.9, 24.5, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Sol-Shaper Veoryx slain
+						provider = { "n", 81933 },	-- Sol-Shaper Veoryx
+						coord = { 32.8, 28.6, SPIRES_OF_ARAK },
+					}),
+					objective(2, {	-- 0/1 Sol-Shaper Krashyx slain
+						provider = { "n", 81934 },	-- Sol-Shaper Krashyx
+						coord = { 32.2, 25.6, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35002, {	-- Sons of Sethe
 				sourceQuest = 35000,	-- Banished From the Sky
 				qg = 80758,	-- Talon Guard Kurekk
 				coord = { 62.1, 42.6, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/6 Wind Serpent Wing
+						provider = { "i", 112336 },	-- Wind Serpent Wing
+						coord = { 67.0, 44.4, SPIRES_OF_ARAK },
+						cr = 80643,	-- Sethekk Wind Serpent
+					}),
+				},
 			}),
 			q(35079, {	-- Spore-be-Gone
 				qg = 81128,	-- Engineer Gazwitz
 				coord = { 61.4, 72.8, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/6 Turret Activated
+						provider = { "n", 81135 },	-- Spore-be-Gone Turret
+						coord = { 62.7, 75.6, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35091, {	-- Sporicide
 				sourceQuests = {
@@ -1197,6 +1839,15 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 81978,	-- Kimzee Pinchwhistle
 				coord = { 58.7, 92.7, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/6 Spore Shambler slain
+						providers = {
+							{ "n", 82265 },	-- Spore Shambler
+							{ "n", 85316 },	-- Windswept Spore Drifter
+						},
+						coord = { 56.6, 89.4, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35550, {	-- Surviving in a Savage Land
 				sourceQuest = 36183,	-- Admiral Taylor
@@ -1208,6 +1859,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 35636,	-- All Due Respect
 				qg = 82621,	-- Reshad
 				coord = { 50.3, 36.6, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 The Eye of Anzu
+						provider = { "i", 113282 },	-- The Eye of Anzu
+						coord = { 48.4, 42.6, SPIRES_OF_ARAK },
+						cr = 82623,	-- Sun-Talon Oberyx
+					}),
+				},
 			}),
 			q(37144, {	-- Talon Guard Kurekk
 				qg = 80758,	-- Talon Guard Kurekk
@@ -1219,6 +1877,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 35611,	-- Return to Veil Terokk
 				qg = 81770,	-- Reshad
 				coord = { 45.9, 45.7, SPIRES_OF_ARAK },
+				qi = 115273,	-- The Eye of Anzu (PQI!)
 			}),
 			q(37141, {	-- Talonpriest Ishaal
 				sourceQuests = {	-- all "Between Arak and a Hard Place" criteria
@@ -1245,12 +1904,46 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 35897,	-- The Missing Piece
 				qg = 82813,	-- Effigy of Terokk
 				coord = { 46.6, 46.6, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Lithic found
+						provider = { "n", 83599 },	-- Lithic
+						coord = { 64.0, 40.4, SPIRES_OF_ARAK },
+					}),
+					objective(2, {	-- 0/5 Talon Guard rallied
+						provider = { "n", 83647 },	-- Outcast Talon Guard
+						coord = { 64.0, 42.0, SPIRES_OF_ARAK },
+					}),
+					objective(3, {	-- 0/20 Crazed Outcast slain
+						provider = { "n", 83600 },	-- Crazed Outcast
+						coord = { 64.2, 41.6, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35896, {	-- The Avatar of Terokk
 				sourceQuest = 36059,	-- A Worthy Vessel
 				qg = 84122,	-- Shade of Terokk
 				coord = { 46.6, 46.6, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/25 Shattered Hand combatant slain
+						providers = {
+							{ "n", 84032 },	-- Shattered Hand Gladiator
+							{ "n", 84086 },	-- Shattered Hand Reaper
+							{ "n", 84087 },	-- Shattered Hand Slayer
+						},
+						coords = {
+							{ 30.8, 27.4, SPIRES_OF_ARAK },
+							{ 31.0, 27.8, SPIRES_OF_ARAK },
+							{ 30.0, 27.6, SPIRES_OF_ARAK },
+						},
+					}),
+					objective(2, {	-- 0/4 Bladefist Ravager slain
+						provider = { "n", 84058 },	-- Bladefist Ravager
+						coord = { 31.2, 28.4, SPIRES_OF_ARAK },
+					}),
+					objective(3, {	-- 0/1 Kargath Bladefist confronted
+						provider = { "n", 84053 },	-- Kargath Bladefist <Warlord of the Shattered Hand>
+						coord = { 30.4, 27.2, SPIRES_OF_ARAK },
+					}),
 					i(119073),	-- Talon Guard Bloodsworn Band
 					i(118070),	-- Talon Guard Bloodsworn Loop
 					i(118069),	-- Talon Guard Bloodsworn Ring
@@ -1266,6 +1959,17 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				qg = 80740,	-- Ravenspeaker Sekara
 				coord = { 54.8, 54.1, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/10 Bloodmane Razorclaw slain
+						providers = {
+							{ "n", 80455 },	-- Bloodmane Razorclaw
+							{ "n", 80573 },	-- Bloodmane Ambusher
+							{ "n", 83896 },	-- Huntmaster Sorrowfang
+						},
+						coords = {
+							{ 54.8, 55.8, SPIRES_OF_ARAK },
+							{ 56.6, 56.4, SPIRES_OF_ARAK },
+						},
+					}),
 					i(114741),	-- Cragplate Wristwraps
 					i(114742),	-- Ravenchain Wristwraps
 					i(114740),	-- Shadowveil Wristwraps
@@ -1276,6 +1980,12 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 34658,	-- Orders From On High
 				qg = 79519,	-- Reshad
 				coord = { 45.4, 18.2, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Password spoken to Ornekka
+						provider = { "n", 79890 },	-- Ornekka
+						coord = { 51.6, 31.2, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(34924, {	-- The Egg Thieves
 				sourceQuests = {
@@ -1284,6 +1994,26 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 80863,	-- Vakora of the Flock
 				coord = { 54.8, 54.2, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/8 Dread Raven Egg
+						providers = {
+							{ "i", 112135 },	-- Dread Raven Egg
+							{ "o", 231016 },	-- Dread Raven Egg
+						},
+						coords = {
+							{ 48.2, 60.6, SPIRES_OF_ARAK },
+							{ 48.4, 56.8, SPIRES_OF_ARAK },
+							{ 48.8, 58.2, SPIRES_OF_ARAK },
+							{ 48.8, 61.8, SPIRES_OF_ARAK },
+							{ 49.6, 63.9, SPIRES_OF_ARAK },
+							{ 49.8, 61.9, SPIRES_OF_ARAK },
+							{ 50.0, 58.3, SPIRES_OF_ARAK },
+							{ 50.0, 60.0, SPIRES_OF_ARAK },
+							{ 50.8, 56.3, SPIRES_OF_ARAK },
+							{ 51.1, 58.4, SPIRES_OF_ARAK },
+						},
+					}),
+				},
 			}),
 			q(35011, {	-- The False Talon King
 				sourceQuests = {
@@ -1292,11 +2022,24 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 86475,	-- Talon Guard Kurekk
 				coord = { 66.7, 51.6, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Scuffed Bangle
+						provider = { "i", 112444 },	-- Scuffed Bangle
+						coord = { 69.8, 41.0, SPIRES_OF_ARAK },
+						cr = 80815,	-- Talon King Ikiss
+					}),
+				},
 			}),
 			q(35010, {	-- The High Ravenspeaker
 				sourceQuest = 34991,	-- To the... Rescue?
 				qg = 80639,	-- Iktis of the Flock
 				coord = { 48.9, 49.0, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Locate High Ravenspeaker Krikka
+						provider = { "n", 80481 },	-- High Ravenspeaker Krikka
+						coord = { 52.0, 49.8, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(36790, {	-- The Initiate's Revenge
 				sourceQuests = {
@@ -1305,11 +2048,27 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 86381,	-- Mortally Wounded Initiate
 				coord = { 50.9, 55.8, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/18 Bloodmane Saberon slain
+						providers = {
+							{ "n", 80447 },	-- Bloodmane Raider
+							{ "n", 80450 },	-- Bloodmane Gutripper
+							{ "n", 86147 },	-- Bloodmane Terrorclaw
+							{ "n", 80448 },	-- Bloodmane Earthbinder
+							{ "n", 80502 },	-- Ralshiara <Bloodmane Matriarch>
+						},
+					}),
+				},
 			}),
 			q(34884, {	-- The Kaliri Whisperer
 				sourceQuest = 35611,	-- Return to Veil Terokk
 				qg = 81770,	-- Reshad
 				coord = { 45.9, 45.7, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Worn Gavel
+						provider = { "i", 115482 },	-- Worn Gavel
+					}),
+				},
 			}),
 			q(35897, {	-- The Missing Piece
 				sourceQuests = {
@@ -1327,13 +2086,24 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 81109,	-- Kimzee Pinchwhistle
 				coord = { 61.4, 72.9, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Meet up with Kimzee Pinchwhistle
+						provider = { "n", 81773 },	-- Kimzee Pinchwhistle
+						coord = { 59.0, 79.2, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35090, {	-- The Right Parts for the Job
 				sourceQuest = 35285,	-- Follow that Hotrod!
 				qg = 81972,	-- Kimzee Pinchwhistle
 				coord = { 58.4, 92.2, SPIRES_OF_ARAK },
+				qi = 112698,	-- G-14 Buster Rocket (PQI!)
 				groups = {
-					o(231811, {	-- Serviceable Gear
+					objective(1, {	-- 0/16 Serviceable Gear
+						providers = {
+							{ "i", 112634 },	-- Serviceable Gear
+							{ "o", 231811 },	-- Serviceable Gear
+						},
 						coords = {
 							{ 57.9, 90.5, SPIRES_OF_ARAK },
 							{ 58.3, 89.7, SPIRES_OF_ARAK },
@@ -1343,9 +2113,7 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 							{ 60.0, 89.4, SPIRES_OF_ARAK },
 							{ 60.6, 88.7, SPIRES_OF_ARAK },
 						},
-						groups = { i(112634 ) },	-- Serviceable Gear (QI!)
 					}),
-					i(112698),	-- G-14 Buster Rocket (QI!)
 					--
 					i(118077),	-- Fungal Resistant Chainmail Boots
 					i(118075),	-- Fungal Resistant Plate Boots
@@ -1364,11 +2132,37 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				},
 				qg = 79539,	-- Azik
 				coord = { 37.8, 18.0, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Password spoken to Reshad
+						provider = { "n", 79519 },	-- Reshad <Scrollkeeper>
+						coord = { 43.6, 13.0, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35734, {	-- The Talon King
 				sourceQuest = 35733,	-- Rites of the Talonpriests
 				qg = 82813,	-- Effigy of Terokk
 				coord = { 46.6, 46.6, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/30 Bloodmane Shortfang slain
+						provider = { "n", 82946 },	-- Bloodmane Shortfang
+						coord = { 52.2, 77.0, SPIRES_OF_ARAK },
+					}),
+					objective(2, {	-- 0/20 Mature Bloodmane saberon slain
+						providers = {
+							{ "n", 82938 },	-- Bloodmane Hunter
+							{ "n", 82944 },	-- Bloodmane Earthbinder
+							{ "n", 82947 },	-- Bloodmane Bonereaver
+							{ "n", 82950 },	-- Pridelord Karash
+						},
+						coords = {
+							{ 52.2, 76.4, SPIRES_OF_ARAK },
+							{ 46.0, 67.0, SPIRES_OF_ARAK },
+							{ 48.2, 71.2, SPIRES_OF_ARAK },
+							{ 45.8, 66.4, SPIRES_OF_ARAK },
+						},
+					}),
+				},
 			}),
 			q(36864, {	-- Three Feet Under
 				qg = 86597,	-- Benjamin Gibb
@@ -1380,15 +2174,48 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 34921,	-- Cult of the Ravenspeakers
 				qg = 80639,	-- Iktis of the Flock
 				coord = { 48.9, 49.0, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 "Tillik" of the Flock
+						provider = { "i", 112331 },	-- "Tillik" of the Flock
+						coord = { 48.6, 51.2, SPIRES_OF_ARAK },
+						cr = 80694,	-- Stonescale
+					}),
+				},
 			}),
 			q(36179, {	-- Unwanted Pests
 				qg = 85062,	-- Exterminator Lemmy
 				coord = { 62.5, 73.8, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/10 Spore Creatures Slain
+						providers = {
+							{ "n", 81138 },	-- Spore Drifter
+							{ "n", 82243 },	-- Fungal Hulk
+						},
+						coords = {
+							{ 63.6, 76.4, SPIRES_OF_ARAK },
+							{ 63.6, 74.0, SPIRES_OF_ARAK },
+						},
+					}),
+				},
 			}),
 			q(36316, {	-- Victory is Within Reach
 				sourceQuest = 35704,	-- When All is Aligned
 				qg = 81770,	-- Reshad
 				coord = { 46.5, 46.5, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/1 Ranjit slain
+						provider = { "n", 75964 },	-- Ranjit <Master of the Four Winds>
+					}),
+					objective(2, {	-- 0/1 Araknath slain
+						provider = { "n", 76141 },	-- Araknath <Construct of the Sun>
+					}),
+					objective(3, {	-- 0/1 Rukhran slain
+						provider = { "n", 76143 },	-- Rukhran
+					}),
+					objective(4, {	-- 0/1 High Sage Viryx slain
+						provider = { "n", 76266 },	-- High Sage Viryx
+					}),
+				},
 			}),
 			q(35674, {	-- Wanted: Keeho's Severed Paw (Alliance)
 				icon = 632821,
@@ -1396,6 +2223,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				provider = { "o", 233100 },	-- Wanted Poster
 				coord = { 39.6, 61.3, SPIRES_OF_ARAK },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Keeho's Severed Paw
+						provider = { "i", 113292 },	-- Keeho's Severed Paw
+						coord = { 50.2, 78.2, SPIRES_OF_ARAK },
+						cr = 82631,	-- Keeho the Savage <Prideland Alpha>
+					}),
+				},
 			}),
 			q(35669, {	-- Wanted: Keeho's Severed Paw (Horde)
 				icon = 632821,
@@ -1403,6 +2237,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				provider = { "o", 233099 },	-- Wanted Poster
 				coord = { 40.1, 43.0, SPIRES_OF_ARAK },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Keeho's Severed Paw
+						provider = { "i", 113292 },	-- Keeho's Severed Paw
+						coord = { 50.2, 78.2, SPIRES_OF_ARAK },
+						cr = 82631,	-- Keeho the Savage <Prideland Alpha>
+					}),
+				},
 			}),
 			q(35675, {	-- Wanted: Spineslicer's Husk (Alliance)
 				icon = 632821,
@@ -1410,6 +2251,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				provider = { "o", 233100 },	-- Wanted Poster
 				coord = { 39.6, 61.3, SPIRES_OF_ARAK },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Spineslicer's Husk
+						provider = { "i", 113293 },	-- Spineslicer's Husk
+						coord = { 53.2, 69.4, SPIRES_OF_ARAK },
+						cr = 82632,	-- Spineslicer
+					}),
+				},
 			}),
 			q(35670, {	-- Wanted: Spineslicer's Husk (Horde)
 				icon = 632821,
@@ -1417,6 +2265,13 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				provider = { "o", 233099 },	-- Wanted Poster
 				coord = { 40.1, 43.0, SPIRES_OF_ARAK },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Spineslicer's Husk
+						provider = { "i", 113293 },	-- Spineslicer's Husk
+						coord = { 53.2, 69.4, SPIRES_OF_ARAK },
+						cr = 82632,	-- Spineslicer
+					}),
+				},
 			}),
 			q(35676, {	-- Wanted: Venombarb (Alliance)
 				icon = 632821,
@@ -1424,6 +2279,12 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				provider = { "o", 233100 },	-- Wanted Poster
 				coord = { 39.6, 61.3, SPIRES_OF_ARAK },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Venombarb slain
+						provider = { "n", 82646 },	-- Venombarb
+						coord = { 61.0, 19.0, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			q(35672, {	-- Wanted: Venombarb (Horde)
 				icon = 632821,
@@ -1431,6 +2292,12 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				provider = { "o", 233099 },	-- Wanted Poster
 				coord = { 40.1, 43.0, SPIRES_OF_ARAK },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Venombarb slain
+						provider = { "n", 82646 },	-- Venombarb
+						coord = { 61.0, 19.0, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			warchiefscommand(q(49548, {	-- Warchief's Command: Spires of Arak!
 				timeline = { ADDED_7_3_5 },
@@ -1449,6 +2316,19 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				qg = 84262,	-- Reshad
 				coord = { 46.5, 54.3, SPIRES_OF_ARAK },
 				groups = {
+					objective(1, {	-- 0/80 Adherents slain
+						providers = {
+							{ "n", 82803 },	-- Adherent Razorwing
+							{ "n", 82806 },	-- Adherent Radiant Blade
+							{ "n", 83487 },	-- Adherent Colossus
+							{ "n", 88250 },	-- Adherent Wind-Thrasher
+							{ "n", 82804 },	-- Adherent Suncaller
+							{ "n", 82817 },	-- Adherent Wind-Thrasher
+							{ "n", 86287 },	-- Adherent Stormblade
+							{ "n", 88648 },	-- Adherent Wind-Thrasher
+							{ "n", 82651 },	-- Ka'alu
+						},
+					}),
 					i(258745, {	-- High Arakkoan Library Shelf (DECOR!)
 						timeline = { ADDED_12_0_0 },
 					}),
@@ -1466,6 +2346,15 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 				sourceQuest = 35007,	-- Rendezvous with the Ritualists
 				qg = 80740,	-- Ravenspeaker Sekara
 				coord = { 54.8, 54.1, SPIRES_OF_ARAK },
+				groups = {
+					objective(1, {	-- 0/8 Ravenspeaker Scroll Fragment
+						providers = {
+							{ "i", 112199 },	-- Ravenspeaker Scroll Fragment
+							{ "o", 231065 },	-- Ravenspeaker Scroll
+						},
+						coord = { 55.9, 56.5, SPIRES_OF_ARAK },
+					}),
+				},
 			}),
 			n(BONUS_OBJECTIVES, {
 				-- TODO: Check SQ
@@ -1473,38 +2362,269 @@ maproot(DRAENOR, SPIRES_OF_ARAK, {
 					coord = { 73.0, 43.0, SPIRES_OF_ARAK },
 					isRepeatable = true,
 					-- This is the only bonus objective without A/H difference
+					groups = {
+						objective(1, {	-- 0/100% Fight, Explore, Consume, Evolve
+							providers = {
+								{ "n", 88260 },	-- Kills While Evolved
+								{ "n", 86144 },	-- Amorphic Cognitor
+								{ "n", 86204 },	-- Forgotten Sentinel
+								{ "n", 86211 },	-- Apexis Sentinel
+								{ "n", 86620 },	-- Amorph Annihilator
+								{ "n", 87027 },	-- Shadow Hulk
+								{ "n", 89125 },	-- Vigilant Dreadtalon
+								{ "n", 89144 },	-- Infected Mechanic
+								{ "n", 86155 },	-- Highmaul Relic-Seeker
+								{ "n", 86205 },	-- Befuddled Relic-Seeker
+								{ "n", 86215 },	-- Infected Plunderer
+								{ "n", 86621 },	-- Morphed Sentient
+							},
+						}),
+					},
 				}),
 				q(36490, {	-- Assault on Pillars of Fate (A)
 					coord = { 72.0, 26.0, SPIRES_OF_ARAK },
 					races = ALLIANCE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Pillars of Fate Disrupted
+							providers = {
+								{ "n", 86550 },	-- Void Remnant
+								{ "n", 85043 },	-- Reanimated Bones
+								{ "n", 85073 },	-- Shadowmoon Voidtwister
+								{ "n", 85204 },	-- Shadowmoon Peon
+								{ "n", 85697 },	-- Coalesced Void Fragment
+								{ "n", 86198 },	-- Reanimated Bones
+								{ "n", 85066 },	-- Shadowmoon Void Augur
+								{ "n", 85075 },	-- Shadowmoon Defiler
+								{ "n", 85515 },	-- Reanimated Bones
+								{ "n", 86059 },	-- Void Aberration
+								{ "n", 86323 },	-- Reanimated Bones
+								{ "n", 85068 },	-- Shadowmoon Warrior
+							},
+						}),
+					},
 				}),
 				q(36491, {	-- Assault on Pillars of Fate (H)
 					coord = { 72.0, 26.0, SPIRES_OF_ARAK },
 					races = HORDE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Pillars of Fate Disrupted
+							providers = {
+								{ "n", 86550 },	-- Void Remnant
+								{ "n", 85043 },	-- Reanimated Bones
+								{ "n", 85073 },	-- Shadowmoon Voidtwister
+								{ "n", 85204 },	-- Shadowmoon Peon
+								{ "n", 85697 },	-- Coalesced Void Fragment
+								{ "n", 86198 },	-- Reanimated Bones
+								{ "n", 85066 },	-- Shadowmoon Void Augur
+								{ "n", 85075 },	-- Shadowmoon Defiler
+								{ "n", 85515 },	-- Reanimated Bones
+								{ "n", 86059 },	-- Void Aberration
+								{ "n", 86323 },	-- Reanimated Bones
+								{ "n", 85068 },	-- Shadowmoon Warrior
+							},
+						}),
+					},
 				}),
 				q(36069, {	-- Assault on Skettis (A)
 					coord = { 56.0, 10.0, SPIRES_OF_ARAK },
 					races = ALLIANCE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Arakkoa Forces Thwarted
+							providers = {
+								{ "n", 84010 },	-- Arakkoa Forces Thwarted
+								{ "n", 83973 },	-- Skyreach Sunseeker
+								{ "n", 83977 },	-- Skyreach Scytheclaw
+								{ "n", 83981 },	-- Dread Raven
+								{ "n", 83987 },	-- Glowing Energizer
+								{ "n", 83991 },	-- Skyreach Solar Priest
+								{ "n", 84013 },	-- Darting Swift Feather
+								{ "n", 84083 },	-- Dread Raven
+								{ "n", 84298 },	-- Skyreach Sunseeker
+								{ "n", 87656 },	-- Kirox the Wind Dancer
+								{ "n", 89083 },	-- Skyreach Dawnbreaker
+								{ "n", 91934 },	-- Apexis Sunweaver
+							},
+						}),
+					},
 				}),
 				q(36070, {	-- Assault on Skettis (H)
 					coord = { 56.0, 10.0, SPIRES_OF_ARAK },
 					races = HORDE_ONLY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/100% Arakkoa Forces Thwarted
+							providers = {
+								{ "n", 84010 },	-- Arakkoa Forces Thwarted
+								{ "n", 83973 },	-- Skyreach Sunseeker
+								{ "n", 83977 },	-- Skyreach Scytheclaw
+								{ "n", 83981 },	-- Dread Raven
+								{ "n", 83987 },	-- Glowing Energizer
+								{ "n", 83991 },	-- Skyreach Solar Priest
+								{ "n", 84013 },	-- Darting Swift Feather
+								{ "n", 84083 },	-- Dread Raven
+								{ "n", 84298 },	-- Skyreach Sunseeker
+								{ "n", 87656 },	-- Kirox the Wind Dancer
+								{ "n", 89083 },	-- Skyreach Dawnbreaker
+								{ "n", 91934 },	-- Apexis Sunweaver
+							},
+						}),
+					},
 				}),
 				q(36792, {	-- Bladefist Hold
 					coord = { 29.2, 30.0, SPIRES_OF_ARAK },
+					groups = {
+						objective(1, {	-- 0/25 Shattered Hand Orc slain
+							providers = {
+								{ "n", 86285 },	-- Shattered Hand Brawler
+								{ "n", 86295 },	-- Shattered Hand Blood-Twister
+								{ "n", 86399 },	-- Shattered Hand Orc
+								{ "n", 86461 },	-- Bagdoth Goredrinker
+								{ "n", 86286 },	-- Bladefist Ravager
+								{ "n", 86296 },	-- Shattered Hand Cutter
+								{ "n", 86416 },	-- Shattered Hand Dominator
+								{ "n", 86482 },	-- Val'dune Fleshcrafter
+							},
+						}),
+						objective(2, {	-- 0/12 Bladefist Skitterer slain
+							provider = { "n", 86294 },	-- Bladefist Skitterer
+							coord = { 30.4, 30.4, SPIRES_OF_ARAK },
+						}),
+						objective(3, {	-- 0/6 Detonate Iron Grenades
+							provider = { "n", 86524 },	-- Iron Grenade
+							coord = { 29.4, 25.8, SPIRES_OF_ARAK },
+						}),
+						objective(4, {	-- 0/1 Brood Mother Xylax slain
+							provider = { "n", 86455 },	-- Brood Mother Xylax
+							coord = { 30.6, 29.8, SPIRES_OF_ARAK },
+						}),
+						objective(5, {	-- 0/1 Bagdoth Goredrinker slain
+							provider = { "n", 86461 },	-- Bagdoth Goredrinker
+							coord = { 30.4, 27.8, SPIRES_OF_ARAK },
+						}),
+						objective(6, {	-- 0/1 Val'dune Fleshcrafter slain
+							provider = { "n", 86482 },	-- Val'dune Fleshcrafter
+							coord = { 27.8, 27.0, SPIRES_OF_ARAK },
+						}),
+					},
 				}),
 				q(36660, {	-- Bloodmane Pridelands
 					coord = { 48.0, 71.4, SPIRES_OF_ARAK },
+					groups = {
+						objective(1, {	-- 0/15 Bloodmane Saberon slain
+							providers = {
+								{ "n", 85892 },	-- Bloodmane Shortfang
+								{ "n", 85897 },	-- Bloodmane Earthbinder
+								{ "n", 86135 },	-- Ralshira
+								{ "n", 86149 },	-- Bloodmane Saberon
+								{ "n", 85896 },	-- Bloodmane Bonereaver
+								{ "n", 85900 },	-- Bloodmane Longclaw
+								{ "n", 86138 },	-- Shadowclaw
+							},
+						}),
+						objective(3, {	-- 0/1 Brokenfang slain
+							provider = { "n", 86076 },	-- Brokenfang
+							coord = { 44.6, 65.2, SPIRES_OF_ARAK },
+						}),
+						objective(4, {	-- 0/1 Ralshira slain
+							provider = { "n", 86135 },	-- Ralshira
+							coord = { 49.2, 70.2, SPIRES_OF_ARAK },
+						}),
+						objective(5, {	-- 0/1 Shadowclaw slain
+							provider = { "n", 86138 },	-- Shadowclaw
+							coord = { 50.4, 77.2, SPIRES_OF_ARAK },
+						}),
+					},
 				}),
 				q(36590, {	-- The Howling Crag
 					coord = { 65.0, 25.9, SPIRES_OF_ARAK },
+					groups = {
+						objective(1, {	-- 0/15 Pale Orcs slain
+							providers = {
+								{ "n", 85883 },	-- Pale Orcs Slain
+								{ "n", 85894 },	-- Twisted Bilecaster
+								{ "n", 85901 },	-- Crazed Obliterator <Ritualist>
+								{ "n", 86044 },	-- Irradiated Jawbreaker
+								{ "n", 85893 },	-- Raving Venomslasher
+								{ "n", 85898 },	-- Vile Siphonmaster <Ritualist>
+								{ "n", 85902 },	-- Insane Nullifier <Ritualist>
+							},
+						}),
+						objective(2, {	-- 0/5 Rylak Eggs destroyed
+							provider = { "n", 85877 },	-- Rylak Egg Destroyed
+						}),
+						objective(3, {	-- 0/1 Ritual of Siphoning Disrupted
+							providers = {
+								{ "n", 85884 },	-- Ritual of Siphoning
+								{ "n", 85898 },	-- Vile Siphonmaster <Ritualist>
+							},
+							coord = { 68.6, 26.2, SPIRES_OF_ARAK },
+						}),
+						objective(4, {	-- 0/1 Ritual of the Void Disrupted
+							providers = {
+								{ "n", 85885 },	-- Ritual of the Void
+								{ "n", 85902 },	-- Insane Nullifier <Ritualist>
+							},
+							coord = { 63.0, 23.2, SPIRES_OF_ARAK },
+						}),
+						objective(5, {	-- 0/1 Ritual of Destruction Disrupted
+							providers = {
+								{ "n", 85886 },	-- Ritual of Destruction
+								{ "n", 85901 },	-- Crazed Obliterator <Ritualist>
+							},
+							coord = { 63.6, 26.2, SPIRES_OF_ARAK },
+						}),
+						objective(6, {	-- 0/1 Stored Projection Slain
+							provider = { "n", 85887 },	-- Stored Projection
+							coord = { 64.0, 27.6, SPIRES_OF_ARAK },
+						}),
+						objective(7, {	-- 0/4 Apexis Keystone
+							provider = { "i", 116766 },	-- Apexis Keystone
+							crs = {
+								85893,	-- Raving Venomslasher
+								85894,	-- Twisted Bilecaster
+								85898,	-- Vile Siphonmaster <Ritualist>
+								85901,	-- Crazed Obliterator <Ritualist>
+								85902,	-- Insane Nullifier <Ritualist>
+								86035,	-- Apexis Assault Construct
+								86044,	-- Irradiated Jawbreaker
+								88943,	-- Empowered Obliterator
+								88944,	-- Empowered Siphonmaster
+								88945,	-- Empowered Nullifier
+							},
+						}),
+					},
 				}),
 				q(35649, {	-- The Writhing Mire
 					coord = { 33.2, 43.3, SPIRES_OF_ARAK },
+					groups = {
+						objective(1, {	-- 0/1 Taskmaster Banegore slain
+							provider = { "n", 85219 },	-- Taskmaster Banegore
+							coord = { 32.4, 47.2, SPIRES_OF_ARAK },
+						}),
+						objective(2, {	-- 0/3 Barrel of Harvested Toxin destroyed
+							provider = { "o", 233035 },	-- Barrel of Harvested Toxin
+							coord = { 32.2, 46.9, SPIRES_OF_ARAK },
+						}),
+						objective(3, {	-- 0/5 Varashian Vilefang slain
+							provider = { "n", 85429 },	-- Varashian Vilefang
+							coord = { 32.4, 44.4, SPIRES_OF_ARAK },
+						}),
+						objective(4, {	-- 0/20 Shattered Hand Slain
+							providers = {
+								{ "n", 82130 },	-- Shattered Hand Blade Dancer
+								{ "n", 85214 },	-- Shattered Hand Flesh-Sculpter
+								{ "n", 85219 },	-- Taskmaster Banegore
+								{ "n", 85461 },	-- Shattered Hand Grunt
+							},
+							coords = {
+								{ 32.4, 44.4, SPIRES_OF_ARAK },
+								{ 32.4, 47.2, SPIRES_OF_ARAK },
+							},
+						}),
+					},
 				}),
 			}),
 		}),

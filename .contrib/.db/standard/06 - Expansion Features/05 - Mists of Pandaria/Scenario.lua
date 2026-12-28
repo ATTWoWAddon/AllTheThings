@@ -64,6 +64,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 							qg = 59569,	-- Brewmaster Blanche
 							coord = { 38.8, 31.1, THE_JADE_FOREST },
 							lvl = lvlsquish(90, 90, 35),
+							groups = {
+								objective(1, {	-- 0/1 Scenario Complete
+									provider = { "n", 58739 },	-- Borokhula the Destroyer
+								}),
+							},
 						}),
 						q(30442, {	-- Blanche's Boomer Brew
 							qg = 59569,	-- Brewmaster Blanche
@@ -71,6 +76,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 							timeline = { ADDED_5_0_4, REMOVED_6_0_2 },
 							isDaily = true,
 							lvl = lvlsquish(90, 90, 35),
+							groups = {
+								objective(3, {	-- 0/1 Borokhula the Destroyer slain
+									provider = { "n", 58739 },	-- Borokhula the Destroyer
+								}),
+							},
 						}),
 					}),
 				},
@@ -109,6 +119,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 						coord = { 68.6, 48.3, KUN_LAI_SUMMIT },
 						lvl = 90,
 						groups = {
+							objective(1, {	-- 0/1 Complete "The Arena of Annihilation"
+								providers = {
+									{ "n", 63316 },	-- Cloudbender Kobo <Monkey Monk>
+									{ "n", 64281 },	-- Satay Byu <Jinyu Jinja>
+									{ "n", 64894 },	-- Final Challenger
+									{ "n", 64280 },	-- Maki Waterblade <Saurok Samurai>
+									{ "n", 64286 },	-- Satay Byu <Jinyu Jinja>
+								},
+							}),
 							i(90466),	-- Maki's Mashing Mace
 							i(90465),	-- Scar-Shell's Scintillating Staff
 							i(90464),	-- Satay's Stabbing Sword
@@ -391,6 +410,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 						coord = { 54.4, 75.2, KRASARANG_WILDS },
 						maps = { 450 },	-- Unga Ingoo
 						lvl = lvlsquish(90, 90, 35),
+						groups = {
+							objective(1, {	-- 0/1 Captain Ook slain
+								provider = { "n", 62465 },	-- Captain Ook
+							}),
+						},
 					}),
 				}),
 				n(TREASURES, {

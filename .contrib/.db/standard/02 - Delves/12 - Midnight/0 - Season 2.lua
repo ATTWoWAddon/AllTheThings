@@ -256,15 +256,40 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 				q(97454, {	-- Seasonal Refresher: Midnight
 					qg = 242381,	-- Valeera Sanguinar
 					coord = { 52.5, 78.3, MAP.MIDNIGHT.SILVERMOON_CITY },
+					groups = {
+						objective(1, {	-- 0/1 Delver's Guide reviewed
+							provider = { "n", 254565 },	-- Delver's Guide
+							coord = { 52.4, 78.2, MAP.MIDNIGHT.SILVERMOON_CITY },
+						}),
+					},
 				}),
 				q(97321, {	-- Slithering Spoils
 					sourceQuest = 97454,	-- Seasonal Refresher: Midnight
 					qg = 242381,	-- Valeera Sanguinar
 					coord = { 52.5, 78.3, MAP.MIDNIGHT.SILVERMOON_CITY },
 					groups = {
-						i(277949),	-- Sizzling Venom (QI!)
-						o(661347, {	-- Slithersoul Spoils
-							i(277934),	-- Slithersoul Spoils (QI!)
+						objective(1, {	-- 0/1 Listen to Valeera's story
+							provider = { "n", 242381 },	-- Valeera Sanguinar
+							coord = { 52.4, 78.0, MAP.MIDNIGHT.SILVERMOON_CITY },
+						}),
+						objective(2, {	-- 0/6 Slithersoul Spoils
+							providers = {
+								{ "i", 277934 },	-- Slithersoul Spoils
+								{ "o", 661347 },	-- Slithersoul Spoils
+							},
+						}),
+						objective(3, {	-- 0/6 Sizzling Venom
+							provider = { "i", 277949 },	-- Sizzling Venom
+							crs = {
+								268908,	-- Coiling Writhewatcher
+								268909,	-- Crushcoil Warrior
+								268910,	-- Venomcaller Acolyte
+								268911,	-- Frilled Spitter
+								268912,	-- Steelscale Defender
+							},
+						}),
+						objective(4, {	-- 0/1 Venomfall Font sample
+							provider = { "o", 661396 },	-- Venomfall Font
 						}),
 					},
 				}),
@@ -273,25 +298,41 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 					qg = 242381,	-- Valeera Sanguinar
 					coord = { 52.5, 78.3, MAP.MIDNIGHT.SILVERMOON_CITY },
 					maps = { VENOMFALL_DEEPS },
-					groups = { i(275988) },	-- Corrosive Victory (TOY!)
+					groups = {
+						objective(1, {	-- 0/1 Azta'rec slain in Venomfall Deeps
+							providers = {
+								{ "n", 262455 },	-- Azta'rec
+								{ "n", 265500 },	-- Azta'rec
+							},
+						}),
+						i(275988),	-- Corrosive Victory (TOY!)
+					},
 				}),
 				q(96612, {	-- Ancient Curiosity: Combat
-					provider = { "i", 274965 },	-- Ancient Curio (QI!/QS!)
+					qs = 274965,	-- Ancient Curio (QI!/QS!) (QS!)
 					maps = ALL_REGULAR_DELVES_MID,
 				}),
 				q(96615, {	-- Ancient Curiosity: Utility
-					provider = { "i", 274970 },	-- Ancient Curio (QI!/QS!)
+					qs = 274970,	-- Ancient Curio (QI!/QS!) (QS!)
 					maps = ALL_REGULAR_DELVES_MID,
 				}),
 				q(97616, {	-- Corrosive Gifts: Corrosive Power
-					provider = { "i", 277506 },	-- Codex of the Soul Coilers (QS!)
+					qs = 277506,	-- Codex of the Soul Coilers (QS!)
 					maps = ALL_REGULAR_DELVES_MID,
 				--	While the reward is correct, its a 1time quest reward and you need like 500+ of them if you all trade them in for corrosive coins. ~Gold Aug 2026
 				--	groups = { i(273000) },	-- Corrosive Soul
 				}),
 				q(97910, {	-- Cracked Keystone
-					provider = { "i", 279012 },	-- Cracked Keystone (QS!)
+					qs = 279012,	-- Cracked Keystone (QS!)
 					maps = ALL_REGULAR_DELVES_MID,
+					groups = {
+						objective(3, {	-- 0/1 Cracked Keystone
+							providers = {
+								{ "i", 279012 },	-- Cracked Keystone
+								{ "o", 584518 },	-- Bountiful Heavy Trunk
+							},
+						}),
+					},
 				}),
 			}),
 			n(REWARDS, sharedDataSelf({timeline = { ADDED_12_1_5, REMOVED_12_2_0 }}, {

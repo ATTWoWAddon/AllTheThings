@@ -13,9 +13,21 @@
     <NormalizeToolXml Files="@(_AttToolBuildXml)" OutputDirectory="$(TargetDir)" Condition="'@(_AttToolBuildXml)' != ''" />
   </Target>
 
+  <!--
+    Publish copies XML from NuGet again, bypassing the normalized build output.
+    Only process documentation selected for this publish.
+  -->
+  <Target Name="NormalizeAttPublishedToolXml" AfterTargets="Publish" Condition="'$(DesignTimeBuild)' != 'true' And '$(PublishDir)' != ''">
+    <ItemGroup>
+      <_AttPublishedXml Include="@(ResolvedFileToPublish->'$(PublishDir)%(RelativePath)')" Condition="'%(ResolvedFileToPublish.Extension)' == '.xml'" />
+    </ItemGroup>
+    <NormalizeToolXml Files="@(_AttPublishedXml)" OutputDirectory="$(PublishDir)" Condition="'@(_AttPublishedXml)' != ''" />
+  </Target>
+
   <Target Name="NormalizeAttDeployedToolXml">
     <ItemGroup>
-      <_AttToolFile Include="ATT Sync Tool.exe.config;Database.dll.config;Item Database Consolidator.exe.config;Parser.exe.config;Csv.xml;Database.xml;KeraLua.xml" />
+      <_AttToolFile Include="ATT Sync Tool.exe.config;Database.dll.config;Item Database Consolidator.exe.config;Parser.exe.config" />
+      <_AttToolFile Include="Csv.xml;CsvHelper.xml;Database.xml;KeraLua.xml;Microsoft.Bcl.AsyncInterfaces.xml" />
       <_AttHarvesterFile Include="Blizzard API Harvester.exe.config;Classic Item Detector.exe.config;DBs/Item DB Compare Tool.exe.config" />
       <_AttDeployedXml Include="@(_AttToolFile->'$(MSBuildThisFileDirectory).tools/%(Identity)')" />
       <_AttDeployedXml Include="@(_AttHarvesterFile->'$(MSBuildThisFileDirectory)Harvesters/%(Identity)')" />

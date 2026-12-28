@@ -22,14 +22,29 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(42924, {	-- Vault of the Wardens: A Grim Matter
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(2, {	-- 0/1 Cordana defeated
+							provider = { "n", 95888 },	-- Cordana Felsong
+						}),
+					},
 				}),
 				q(42926, {	-- Vault of the Wardens: How'd He Get Up There?
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(2, {	-- 0/1 Cordana defeated
+							provider = { "n", 95888 },	-- Cordana Felsong
+						}),
+					},
 				}),
 				q(42922, {	-- Vault of the Wardens: Startup Sequence
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Cordana defeated
+							provider = { "n", 95888 },	-- Cordana Felsong
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

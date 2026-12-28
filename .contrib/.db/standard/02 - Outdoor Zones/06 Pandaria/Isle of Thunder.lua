@@ -178,13 +178,38 @@ maproot(PANDARIA, {
 							q(32599, {	-- Securing A Future
 								qg = 67992,	-- Lady Jaina Proudmoore
 								minReputation = { FACTION_KIRIN_TOR_OFFENSIVE, EXALTED },	-- Kirin Tor Offensive
+								qi = 94155,	-- Staff of Antonidas (PQI!)
 								groups = {
+									objective(1, {	-- 0/1 Staff of Antonidas charged
+										provider = { "n", 69902 },	-- Staff of Antonidas
+									}),
+									objective(2, {	-- 0/1 Storm-Stave of Antonidas
+										provider = { "i", 94153 },	-- Storm-Stave of Antonidas
+									}),
 									i(95589),	-- Glorious Standard of the Kirin Tor Offensive (TOY!)
 								},
 							}),
 							q(32549, {	-- Skin of the Saurok (A)
 								qg = 69678,	-- Image of Archmage Vargoth
 								coord = { 55.6, 74.4, ISLE_OF_THUNDER },
+								groups = {
+									objective(1, {	-- 0/1 Skumblade saurok slain
+										providers = {
+											{ "n", 69210 },	-- Skumblade Fleshripper
+											{ "n", 69228 },	-- Skumblade Filthmonger
+											{ "n", 69348 },	-- Skumblade Shortfang
+											{ "n", 69400 },	-- Gokkar
+											{ "n", 69226 },	-- Skumblade Seadragon
+											{ "n", 69229 },	-- Skumblade Saur-Priest
+											{ "n", 69362 },	-- Skumblade Saurok
+											{ "n", 69401 },	-- Akolik
+											{ "n", 69227 },	-- Skumblade Scavenger
+											{ "n", 69338 },	-- Skumblade Brute
+											{ "n", 69399 },	-- Siakann
+											{ "n", 69402 },	-- Tomma
+										},
+									}),
+								},
 							}),
 							q(32654, {	-- Tear Down This Wall! (A)
 								qg = 67992,	-- Lady Jaina Proudmoore
@@ -196,6 +221,11 @@ maproot(PANDARIA, {
 									70370,	-- Lady Jaina Proudmoore <Leader of the Kirin Tor>
 								},
 								coord = { 34.7, 89.5, ISLE_OF_THUNDER },
+								groups = {
+									objective(1, {	-- 0/1 Speak to Jaina Proudmoore
+										provider = { "n", 69599 },	-- Lady Jaina Proudmoore <Leader of the Kirin Tor>
+									}),
+								},
 							}),
 							q(32656),	-- The Fall of Shan Bu (A)
 							q(32652),	-- To the Skies! (A)
@@ -240,11 +270,30 @@ maproot(PANDARIA, {
 							q(32724, {	-- Forge Ahead! (A)
 								classes = { PALADIN, WARLOCK },
 								races = { DRAENEI, WORGEN },
+								groups = {
+									objective(1, {	-- 0/1 Itoka slain
+										provider = { "n", 69461 },	-- Itoka <Master of the Forge>
+										coord = { 57.6, 33.8, ISLE_OF_THUNDER },
+									}),
+									objective(2, {	-- 0/1 Mogu Codex Fragment
+										provider = { "i", 93731 },	-- Mogu Codex Fragment
+										coord = { 55.6, 38.2, ISLE_OF_THUNDER },
+										cr = 69435,	-- Fleshcrafter Hoku
+									}),
+								},
 							}),
 							q(32587, {	-- Forge Ahead! (A)
 							-- possibly races other than Draenei / Worgen and classes other than Paladin and Warlock?
 								groups = {
-									i(93731),	-- Mogu Codex Fragment (QI!)
+									objective(1, {	-- 0/1 Itoka slain
+										provider = { "n", 69461 },	-- Itoka <Master of the Forge>
+										coord = { 57.6, 33.8, ISLE_OF_THUNDER },
+									}),
+									objective(2, {	-- 0/1 Mogu Codex Fragment
+										provider = { "i", 93731 },	-- Mogu Codex Fragment
+										coord = { 55.6, 38.2, ISLE_OF_THUNDER },
+										cr = 69435,	-- Fleshcrafter Hoku
+									}),
 								},
 							}),
 							q(32527),	-- Grave Circumstances (A)
@@ -266,16 +315,34 @@ maproot(PANDARIA, {
 							q(32568),	-- No Time To Rest (A)
 							q(32301),	-- Old Enemies (A)
 							q(32588, {	-- On Her Magic-ey Secret Service (A)
+								qi = 93761,	-- Arcane Emancipator (PQI!)
 								groups = {
-									i(93761),	-- Arcane Emancipator (QI!)
+									objective(1, {	-- 0/1 Agent Reginald rescued
+										provider = { "n", 69751 },	-- Agent Reginald <Kirin Tor>
+										coord = { 49.4, 30.4, ISLE_OF_THUNDER },
+									}),
+									objective(2, {	-- 0/1 Agent Grisel rescued
+										provider = { "n", 69752 },	-- Agent Grisel <Kirin Tor>
+										coord = { 50.4, 28.8, ISLE_OF_THUNDER },
+									}),
+									objective(3, {	-- 0/1 Agent Crowley rescued
+										provider = { "n", 69754 },	-- Agent Crowley <Kirin Tor>
+										coord = { 51.2, 27.4, ISLE_OF_THUNDER },
+									}),
+									objective(4, {	-- 0/1 Metal Lord Mono-Han slain
+										provider = { "n", 69326 },	-- Metal Lord Mono-Han
+										coord = { 54.6, 31.6, ISLE_OF_THUNDER },
+									}),
 								},
 							}),
 							q(32557, {	-- Out of Enemy Hands (A)
 								groups = {
-									o_repeated({
-										i(93736),	-- Loa-Infused Blade (QI!)
-										o(218055),	-- Loa-Infused Blade
-										o(218056),	-- Loa-Infused Blade
+									objective(1, {	-- 0/7 Loa-Infused Blade
+										providers = {
+											{ "i", 93736 },	-- Loa-Infused Blade
+											{ "o", 218055 },	-- Loa-Infused Blade
+											{ "o", 218056 },	-- Loa-Infused Blade
+										},
 									}),
 								},
 							}),
@@ -284,9 +351,15 @@ maproot(PANDARIA, {
 							q(32544),	-- Pterrible Ptorment (A)
 							q(32608, {	-- Raiding the Vault (A)
 								groups = {
-									i(95374),	-- Hoard-Keeper's Key (QI!)
-									o(218853, {	-- Stormy Chest
-										i(95372),	-- Choker of Storms (QI!)
+									objective(1, {	-- 0/1 Choker of Storms
+										providers = {
+											{ "i", 95372 },	-- Choker of Storms
+											{ "o", 218853 },	-- Stormy Chest
+										},
+									}),
+									objective(2, {	-- 0/1 Hoard-Keeper's Key
+										provider = { "i", 95374 },	-- Hoard-Keeper's Key
+										cr = 69274,	-- Lu-Shero <The Hoard Keeper>
 									}),
 								},
 							}),
@@ -390,13 +463,35 @@ maproot(PANDARIA, {
 								qg = 67990,	-- Lor'themar Theron
 								coord = { 32.6, 35.5, ISLE_OF_THUNDER },
 								minReputation = { FACTION_SUNREAVER_ONSLAUGHT, EXALTED },	-- Sunreaver Onslaught
+								qi = 94123,	-- Attuned Crystal (PQI!)
 								groups = {
+									objective(1, {	-- 0/1 Remnants of the Animus
+										provider = { "i", 94116 },	-- Remnants of the Animus
+									}),
 									i(95590),	-- Glorious Standard of the Sunreaver Onslaught (TOY!)
 								},
 							}),
 							q(32507, {	-- Skin of the Saurok (H)
 								qg = 69433,	-- Magistrix Saia
 								coord = { 46.9, 66.8, ISLE_OF_THUNDER },
+								groups = {
+									objective(1, {	-- 0/1 Skumblade saurok slain
+										providers = {
+											{ "n", 69210 },	-- Skumblade Fleshripper
+											{ "n", 69228 },	-- Skumblade Filthmonger
+											{ "n", 69348 },	-- Skumblade Shortfang
+											{ "n", 69400 },	-- Gokkar
+											{ "n", 69226 },	-- Skumblade Seadragon
+											{ "n", 69229 },	-- Skumblade Saur-Priest
+											{ "n", 69362 },	-- Skumblade Saurok
+											{ "n", 69401 },	-- Akolik
+											{ "n", 69227 },	-- Skumblade Scavenger
+											{ "n", 69338 },	-- Skumblade Brute
+											{ "n", 69399 },	-- Siakann
+											{ "n", 69402 },	-- Tomma
+										},
+									}),
+								},
 							}),
 							q(32276, {	-- Tear Down This Wall! (H)
 								groups = {
@@ -423,6 +518,12 @@ maproot(PANDARIA, {
 								sourceQuest = 32278,	-- Decisive Action (H)
 								qg = 6799,	-- Lor'themar Theron
 								coord = { 32.5, 35.5, ISLE_OF_THUNDER },
+								groups = {
+									objective(1, {	-- 0/1 Speak to Lor'themar Theron
+										provider = { "n", 67990 },	-- Lor'themar Theron <Regent Lord of Quel'Thalas>
+										coord = { 32.6, 35.4, ISLE_OF_THUNDER },
+									}),
+								},
 							}),
 						})),
 						-- Weekly
@@ -433,6 +534,44 @@ maproot(PANDARIA, {
 							q(32641, {	-- Champions of the Thunder King (H)
 								qg = 70160,	-- Taran Zhu
 								coord = { 51.4, 46.1, ISLE_OF_THUNDER },
+								groups = {
+									objective(1, {	-- 0/1 Summon and Defeat a Spirit Champion
+										providers = {
+											{ "n", 69341 },	-- Echo of Kros
+											{ "n", 69471 },	-- Spirit of Warlord Teng
+											{ "n", 69633 },	-- Kor'dok
+										},
+										coords = {
+											{ 55.0, 87.6, ISLE_OF_THUNDER },
+											{ 35.0, 64.0, ISLE_OF_THUNDER },
+											{ 30.8, 58.4, ISLE_OF_THUNDER },
+										},
+									}),
+									objective(2, {	-- 0/1 Summon and Defeat a Lightning Champion
+										providers = {
+											{ "n", 69339 },	-- Electromancer Ju'le
+											{ "n", 69749 },	-- Qi'nor <Mogu Slave Master>
+											{ "n", 69767 },	-- Ancient Mogu Guardian
+										},
+										coords = {
+											{ 44.6, 60.6, ISLE_OF_THUNDER },
+											{ 48.0, 25.4, ISLE_OF_THUNDER },
+											{ 53.2, 47.6, ISLE_OF_THUNDER },
+										},
+									}),
+									objective(3, {	-- 0/1 Summon and Defeat a Primal Champion
+										providers = {
+											{ "n", 69347 },	-- Incomplete Drakkari Colossus
+											{ "n", 69396 },	-- Cera
+											{ "n", 70080 },	-- Windweaver Akil'amon
+										},
+										coords = {
+											{ 49.6, 20.8, ISLE_OF_THUNDER },
+											{ 33.6, 45.6, ISLE_OF_THUNDER },
+											{ 69.0, 39.2, ISLE_OF_THUNDER },
+										},
+									}),
+								},
 							}),
 						})),
 						-- Daily
@@ -468,6 +607,17 @@ maproot(PANDARIA, {
 							q(32676),	-- Extended Shore Leave (H)
 							q(32722, {	-- Forge Ahead! (H)
 								races = { BLOODELF, ORC, UNDEAD },
+								groups = {
+									objective(1, {	-- 0/1 Itoka slain
+										provider = { "n", 69461 },	-- Itoka <Master of the Forge>
+										coord = { 57.6, 33.8, ISLE_OF_THUNDER },
+									}),
+									objective(2, {	-- 0/1 Mogu Codex Fragment
+										provider = { "i", 93731 },	-- Mogu Codex Fragment
+										coord = { 55.6, 38.2, ISLE_OF_THUNDER },
+										cr = 69435,	-- Fleshcrafter Hoku
+									}),
+								},
 							}),
 							q(32292, {	-- Forge Ahead! (H)
 								sourceQuests = {
@@ -477,7 +627,15 @@ maproot(PANDARIA, {
 								sourceQuestNumRequired = 1,
 								-- possibly Horde races other than Blood Elf, Orc, and Undead? Vupera
 								groups = {
-									i(93731),	-- Mogu Codex Fragment (QI!)
+									objective(1, {	-- 0/1 Itoka slain
+										provider = { "n", 69461 },	-- Itoka <Master of the Forge>
+										coord = { 57.6, 33.8, ISLE_OF_THUNDER },
+									}),
+									objective(2, {	-- 0/1 Mogu Codex Fragment
+										provider = { "i", 93731 },	-- Mogu Codex Fragment
+										coord = { 55.6, 38.2, ISLE_OF_THUNDER },
+										cr = 69435,	-- Fleshcrafter Hoku
+									}),
 								},
 							}),
 							q(32201),	-- Grave Circumstances (H)
@@ -496,6 +654,12 @@ maproot(PANDARIA, {
 							q(32491, {	-- Left To Rot (H)
 								qg = 69371,	-- Amalia Penshire
 								coord = { 47.0, 66.7, ISLE_OF_THUNDER },
+								groups = {
+									objective(1, {	-- 0/3 Fetid Meat Pile destroyed
+										provider = { "n", 69247 },	-- Fetid Meat Pile
+										coord = { 49.4, 83.2, ISLE_OF_THUNDER },
+									}),
+								},
 							}),
 							q(32283),	-- Loa-saur (H)
 							q(32303),	-- Made for War (H)
@@ -506,8 +670,16 @@ maproot(PANDARIA, {
 							q(32305),	-- Overpowered (H)
 							q(32494, {	-- Power Play (H)
 								groups = {
-									i(93733),	-- Mask of the Spirit-Caller (QI!)
-									i(93734),	-- Mask of the Dark Mystic (QI!)
+									objective(1, {	-- 0/1 Mask of the Spirit-Caller
+										provider = { "i", 93733 },	-- Mask of the Spirit-Caller
+										coord = { 59.2, 56.4, ISLE_OF_THUNDER },
+										cr = 69301,	-- Spiritbinder Tu'chek
+									}),
+									objective(2, {	-- 0/1 Mask of the Dark Mystic
+										provider = { "i", 93734 },	-- Mask of the Dark Mystic
+										coord = { 56.6, 46.4, ISLE_OF_THUNDER },
+										cr = 69300,	-- Arcanital Ra'kul
+									}),
 								},
 							}),
 							q(32227),	-- Preventing a Future Threat (H)
@@ -515,9 +687,15 @@ maproot(PANDARIA, {
 							q(32677, {	-- Raiding the Vault (H)
 								sourceQuest = 32292,	-- Forge Ahead (H)
 								groups = {
-									i(95374),	-- Hoard-Keeper's Key (QI!)
-									o(218853, {	-- Stormy Chest
-										i(95372),	-- Choker of Storms (QI!)
+									objective(1, {	-- 0/1 Choker of Storms
+										providers = {
+											{ "i", 95372 },	-- Choker of Storms
+											{ "o", 218853 },	-- Stormy Chest
+										},
+									}),
+									objective(2, {	-- 0/1 Hoard-Keeper's Key
+										provider = { "i", 95374 },	-- Hoard-Keeper's Key
+										cr = 69274,	-- Lu-Shero <The Hoard Keeper>
 									}),
 								},
 							}),
@@ -526,8 +704,24 @@ maproot(PANDARIA, {
 							q(32207),	-- Saur Loser (H)
 							q(32209, {	-- Save Our Scouts! (H)
 								qg = 67986,	-- Magister Edien Sunhollow
+								qi = 93761,	-- Arcane Emancipator (PQI!)
 								groups = {
-									i(93761),	-- Arcane Emancipator (QI!)
+									objective(1, {	-- 0/1 Scout Elearis rescued
+										provider = { "n", 69357 },	-- Scout Elearis <The Sunreavers>
+										coord = { 50.6, 28.8, ISLE_OF_THUNDER },
+									}),
+									objective(2, {	-- 0/1 Scout Merior rescued
+										provider = { "n", 69356 },	-- Scout Merior <The Sunreavers>
+										coord = { 51.8, 26.8, ISLE_OF_THUNDER },
+									}),
+									objective(3, {	-- 0/1 Scout Alaine rescued
+										provider = { "n", 69355 },	-- Scout Alaine <The Sunreavers>
+										coord = { 48.8, 29.8, ISLE_OF_THUNDER },
+									}),
+									objective(4, {	-- 0/1 Metal Lord Mono-Han slain
+										provider = { "n", 69326 },	-- Metal Lord Mono-Han
+										coord = { 54.6, 31.6, ISLE_OF_THUNDER },
+									}),
 								},
 							}),
 							q(32220),	-- Soul Surrender (H)
@@ -546,14 +740,52 @@ maproot(PANDARIA, {
 							q(32274, {	-- The Residents of Ihgaluk (H)
 								qg = 69425,	-- Sunwalker Dezco
 								coord = { 46.7, 66.7, ISLE_OF_THUNDER },
+								groups = {
+									objective(1, {	-- 0/1 Skumblade Brute slain
+										provider = { "n", 69338 },	-- Skumblade Brute
+										coord = { 50.4, 79.0, ISLE_OF_THUNDER },
+									}),
+									objective(2, {	-- 0/1 Skumblade Saur-Priest slain
+										provider = { "n", 69229 },	-- Skumblade Saur-Priest
+										coord = { 49.8, 76.0, ISLE_OF_THUNDER },
+									}),
+									objective(3, {	-- 0/1 Skumblade Seadragon slain
+										provider = { "n", 69226 },	-- Skumblade Seadragon
+										coord = { 47.8, 88.0, ISLE_OF_THUNDER },
+									}),
+								},
 							}),
 							q(32228, {	-- The Shuddering Moor (H)
 								qg = 67673,	-- Girana the Blooded
 								coord = { 32.4, 35.2, ISLE_OF_THUNDER },
+								groups = {
+									objective(1, {	-- 0/1 Mighty Devilsaur slain
+										provider = { "n", 69406 },	-- Mighty Devilsaur
+										coord = { 50.2, 51.8, ISLE_OF_THUNDER },
+									}),
+								},
 							}),
 							q(32204, {	-- The Skumblade Threat (H)
 								qg = 67660,	-- Archmage Aethas Sunreaver
 								coord = { 46.8, 66.9, ISLE_OF_THUNDER },
+								groups = {
+									objective(1, {	-- 0/10 Skumblade saurok slain
+										providers = {
+											{ "n", 69210 },	-- Skumblade Fleshripper
+											{ "n", 69228 },	-- Skumblade Filthmonger
+											{ "n", 69348 },	-- Skumblade Shortfang
+											{ "n", 69400 },	-- Gokkar
+											{ "n", 69226 },	-- Skumblade Seadragon
+											{ "n", 69229 },	-- Skumblade Saur-Priest
+											{ "n", 69362 },	-- Skumblade Saurok
+											{ "n", 69401 },	-- Akolik
+											{ "n", 69227 },	-- Skumblade Scavenger
+											{ "n", 69338 },	-- Skumblade Brute
+											{ "n", 69399 },	-- Siakann
+											{ "n", 69402 },	-- Tomma
+										},
+									}),
+								},
 							}),
 							q(32285),	-- The Sleepless Legion (H)
 							q(32230),	-- The Zandalari Colossus (H)
@@ -561,10 +793,12 @@ maproot(PANDARIA, {
 							q(32206),	-- This Just Won't Do
 							q(32233, {	-- Very Disarming
 								groups = {
-									o_repeated({
-										i(93736),	-- Loa-Infused Blade (QI!)
-										o(218055),	-- Loa-Infused Blade
-										o(218056),	-- Loa-Infused Blade
+									objective(1, {	-- 0/7 Loa-Infused Blade
+										providers = {
+											{ "i", 93736 },	-- Loa-Infused Blade
+											{ "o", 218055 },	-- Loa-Infused Blade
+											{ "o", 218056 },	-- Loa-Infused Blade
+										},
 									}),
 								},
 							}),
@@ -577,7 +811,7 @@ maproot(PANDARIA, {
 			}),
 			n(QUESTS, {
 				q(32621, {	-- Lightning Steel
-					provider = { "i", 94721 },	-- Strange Metal Ingot
+					qs = 94721,	-- Strange Metal Ingot (QS!)
 					coord = { 57.6, 33.8, ISLE_OF_THUNDER },
 					requireSkill = BLACKSMITHING,
 					groups = {
@@ -599,15 +833,72 @@ maproot(PANDARIA, {
 					},
 					qg = 70160,	-- Taran Zhu <Lord of the Shado-Pan>
 					coord = { 51.4, 46.0, ISLE_OF_THUNDER },
+					groups = {
+						objective(1, {	-- 0/3 Shan'ze Ritual Stone
+							providers = {
+								{ "i", 94221 },	-- Shan'ze Ritual Stone
+								{ "o", 218593 },	-- Trove of the Thunder King
+							},
+							coords = {
+								{ 47.7, 25.7, ISLE_OF_THUNDER },
+								{ 21.8, 58.6, ISLE_OF_THUNDER },
+								{ 60.1, 29.6, ISLE_OF_THUNDER },
+							},
+							crs = {
+								50358,	-- Haywire Sunreaver Construct
+								69664,	-- Mumta <Thief of Souls>
+								69996,	-- Ku'lai the Skyclaw <Ward of Beasts>
+								69997,	-- Progenitus <The Firstborn>
+								69998,	-- Goda
+								69999,	-- God-Hulk Ramuk
+								70000,	-- Al'tabim the All-Seeing
+								70001,	-- Backbreaker Uru
+								70002,	-- Lu-Ban <The War Crafter>
+								70003,	-- Molthor <The Gatekeeper>
+								70530,	-- Ra'sha <Tender of Sacrifices>
+							},
+						}),
+					},
 				}),
 				q(32708, {	-- Setting the Trap
 					qg = 70160,	-- Taran Zhu <Lord of the Shado-Pan>
 					coord = { 51.4, 46.0, ISLE_OF_THUNDER },
+					groups = {
+						objective(2, {	-- 0/1 Echo of Kros slain
+							provider = { "n", 69341 },	-- Echo of Kros
+							coord = { 55.0, 87.6, ISLE_OF_THUNDER },
+						}),
+					},
 				}),
 				q(32505, {	-- The Crumbled Chamberlain
 					provider = { "o", 218072 },	-- Head of the Chamberlain
 					isWeekly = true,
+					qi = 93792,	-- Head of the Chamberlain (PQI!)
 					groups = {
+						objective(1, {	-- 0/1 Hair of the Chamberlain
+							providers = {
+								{ "i", 93795 },	-- Hair of the Chamberlain
+								{ "o", 218075 },	-- Hair of the Chamberlain
+							},
+						}),
+						objective(2, {	-- 0/1 Shoulder of the Chamberlain
+							providers = {
+								{ "i", 93793 },	-- Shoulder of the Chamberlain
+								{ "o", 218073 },	-- Shoulder of the Chamberlain
+							},
+						}),
+						objective(3, {	-- 0/1 Staff of the Chamberlain
+							providers = {
+								{ "i", 93794 },	-- Staff of the Chamberlain
+								{ "o", 218074 },	-- Staff of the Chamberlain
+							},
+						}),
+						objective(4, {	-- 0/1 Torso of the Chamberlain
+							providers = {
+								{ "i", 93796 },	-- Torso of the Chamberlain
+								{ "o", 218076 },	-- Torso of the Chamberlain
+							},
+						}),
 						ach(8105),	-- The Crumble Bundle
 						i(94221),	-- Shan'ze Ritual Stone
 					},
@@ -620,6 +911,9 @@ maproot(PANDARIA, {
 					isWeekly = true,
 					_drop = { "g" },	-- unnecessary API data
 					groups = {
+						objective(1, {	-- 0/1 Speak to Taoshi in Bleak Hollow
+							provider = { "n", 70316 },	-- Taoshi
+						}),
 						ach(8106, {	-- In the Hall of the Thunder King
 							crit(22910, {	-- Obtain a Handful of Stolen Gems from the Treasure Saurok
 								provider = { "i", 95342 },	-- Handful of Stolen Gems

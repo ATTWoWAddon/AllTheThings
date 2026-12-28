@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,ah,cl,crit,faction,flt,gach,h,heir,i,mnt,p,q,r,s,title,x=_.CreateAchievement,_.CreateHeader,_.CreateCharacterClass,_.CreateAchievementCriteria,_.CreateFaction,_.CreateFilter,_.CreateGuildAchievement,_.CreateCustomHeader,_.CreateHeirloom,_.CreateItem,_.CreateMount,_.CreateSpecies,_.CreateQuest,_.CreateRecipe,_.CreateItemSource,_.CreateTitle,_.CreateExpansion;
@@ -875,21 +875,21 @@ q(64028,{description="Offered automatically to characters boosted to level 58.",
 i(185964,{u=3})}}),
 q(64047,{c={11},description="Offered automatically to characters boosted to level 58.",lvl=58,maps={1456},r=1,u=3,g={
 i(185964,{u=3})}}),
-q(64050,{c={1,2,3,4,5,7,8,9},lvl=58,maps={1454},qgs={3324,3328,3344,3353,3406,5885,5994,23128},r=1,sourceQuests={64048},u=3}),
-q(64034,{lvl=58,maps={1453},qgs={376,914,928,5495,5497,5505,5515,13283,20407},r=2,sourceQuests={64031},u=3}),
-q(64051,{c={11},lvl=58,maps={1456},qgs={3036},r=1,sourceQuests={64049},u=3}),
-q(64064,{c={1,2,3,4,5,7,8,9},lvl=58,maps={1454},qgs={3324,3328,3344,3353,3406,5885,5994,23128},r=1,rwp=20501,sourceQuests={64052},u=2}),
-q(64037,{lvl=58,maps={1453},qgs={376,914,928,5495,5497,5505,5515,13283,20407},r=2,rwp=20501,sourceQuests={64035},u=2}),
-q(64128,{c={11},lvl=58,maps={1456},qgs={3036},r=1,rwp=20501,sourceQuests={64053},u=2}),
-q(64052,{c={1,2,3,4,5,7,8,9},lvl=58,maps={1454},qgs={3324,3328,3344,3353,3406,5885,5994,23128},r=1,sourceQuests={64050},u=3}),
-q(64035,{lvl=58,maps={1453},qgs={376,914,928,5495,5497,5505,5515,13283,20407},r=2,sourceQuests={64034},u=3}),
-q(64053,{c={11},lvl=58,maps={1456},qgs={3036},r=1,sourceQuests={64051},u=3}),
-q(64063,{awp=20501,c={1,2,3,4,5,7,8,9},lvl=58,maps={1454},qgs={3324,3328,3344,3353,3406,5885,5994,23128},r=1,sourceQuests={64052},u=3}),
-q(64038,{awp=20501,lvl=58,maps={1453},qgs={331,376,914,928,5495,5497,5505,5515,13283,20407},r=2,sourceQuests={64035},u=3}),
-q(64217,{awp=20501,c={11},lvl=58,maps={1456},qgs={3036},r=1,sourceQuests={64053},u=3}),
-q(64048,{c={1,2,3,4,5,7,8,9},lvl=58,maps={1454},qgs={3324,3328,3344,3353,3406,5885,5994,23128},r=1,sourceQuests={64046},u=3}),
-q(64031,{lvl=58,maps={1453},qgs={376,914,928,5495,5497,5505,5515,13283,20407},r=2,sourceQuests={64028},u=3}),
-q(64049,{c={11},lvl=58,maps={1456},qgs={3036},r=1,sourceQuests={64047},u=3}),
+q(64050,{c={1,2,3,4,5,7,8,9},lvl=58,maps={1454},qgs={3324,3328,3344,3353,3406,5885,5994,23128},r=1,sourceQuest=64048,u=3}),
+q(64034,{lvl=58,maps={1453},qgs={376,914,928,5495,5497,5505,5515,13283,20407},r=2,sourceQuest=64031,u=3}),
+q(64051,{c={11},lvl=58,maps={1456},qg=3036,r=1,sourceQuest=64049,u=3}),
+q(64064,{c={1,2,3,4,5,7,8,9},lvl=58,maps={1454},qgs={3324,3328,3344,3353,3406,5885,5994,23128},r=1,rwp=20501,sourceQuest=64052,u=2}),
+q(64037,{lvl=58,maps={1453},qgs={376,914,928,5495,5497,5505,5515,13283,20407},r=2,rwp=20501,sourceQuest=64035,u=2}),
+q(64128,{c={11},lvl=58,maps={1456},qg=3036,r=1,rwp=20501,sourceQuest=64053,u=2}),
+q(64052,{c={1,2,3,4,5,7,8,9},lvl=58,maps={1454},qgs={3324,3328,3344,3353,3406,5885,5994,23128},r=1,sourceQuest=64050,u=3}),
+q(64035,{lvl=58,maps={1453},qgs={376,914,928,5495,5497,5505,5515,13283,20407},r=2,sourceQuest=64034,u=3}),
+q(64053,{c={11},lvl=58,maps={1456},qg=3036,r=1,sourceQuest=64051,u=3}),
+q(64063,{awp=20501,c={1,2,3,4,5,7,8,9},lvl=58,maps={1454},qgs={3324,3328,3344,3353,3406,5885,5994,23128},r=1,sourceQuest=64052,u=3}),
+q(64038,{awp=20501,lvl=58,maps={1453},qgs={331,376,914,928,5495,5497,5505,5515,13283,20407},r=2,sourceQuest=64035,u=3}),
+q(64217,{awp=20501,c={11},lvl=58,maps={1456},qg=3036,r=1,sourceQuest=64053,u=3}),
+q(64048,{c={1,2,3,4,5,7,8,9},lvl=58,maps={1454},qgs={3324,3328,3344,3353,3406,5885,5994,23128},r=1,sourceQuest=64046,u=3}),
+q(64031,{lvl=58,maps={1453},qgs={376,914,928,5495,5497,5505,5515,13283,20407},r=2,sourceQuest=64028,u=3}),
+q(64049,{c={11},lvl=58,maps={1456},qg=3036,r=1,sourceQuest=64047,u=3}),
 i(185964,{u=3,g={
 cl(11,{u=3,g={
 s(145543,186055,{b=1,f=28,lvl=58,q=2,u=3}),
@@ -1710,20 +1710,8 @@ h(-31,{
 faction(1169,{collectible=false,description="This is a hidden reputation. It might not count towards reputation achievements."}),
 faction(1168,{providers={{"i",69209},{"i",69210}}})}),
 h(-511,_.ResolveQuestData({aqd=
-{coords={
-[125]={{52.5,54.9}},
-[1453]={{64.1,77}},
-[1455]={{36.3,85.7}},
-[1457]={{64.7,37.6}},
-[1947]={{53.6,69.6}},
-[1955]={{58.7,46.4}}},crs={46602,51495,51501,51504,51512,52268}},hqd=
-{coords={
-[125]={{52.5,54.9}},
-[1454]={{48.4,75.5}},
-[1456]={{37.1,63.3}},
-[1458]={{69.8,43.7}},
-[1954]={{78.3,85.2}},
-[1955]={{58.7,46.4}}},crs={46572,51496,51502,51503,51512,52268}},g={
+{coords={1250525005490,14530641007700,14550363008570,14570647003760,19470536006960,19550587004640},crs={46602,51495,51501,51504,51512,52268}},hqd=
+{coords={1250525005490,14540484007550,14560371006330,14580698004370,19540783008520,19550587004640},crs={46572,51496,51502,51503,51512,52268}},g={
 heir(62040,{b=1,f=3,minReputation={1168,3000},q=7,rwp=60100,sourceID=207978}),
 heir(62039,{b=2,f=3,minReputation={1168,3000},q=7,rwp=60100,sourceID=207977}),
 heir(69892,{awp=40100,b=1,f=3,minReputation={1168,3000},q=7,rwp=60100,sourceID=212438}),

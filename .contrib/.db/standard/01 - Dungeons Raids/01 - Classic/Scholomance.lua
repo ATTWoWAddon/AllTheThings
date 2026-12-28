@@ -300,18 +300,18 @@ local SCHOLOMANCE_LEGACY_DATA = {
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Unfinished Skeleton Key
-						provider = { "i", 14645 },	-- Unfinished Skeleton Key
-						coord = { 49.6, 47.6, UNGORO_CRATER },
-						cost = {
-							{ "i", 14644, 1 },	-- Skeleton Key Mold
-							{ "i", 12359, 2 },	-- Thorium Bar
+						providers = {
+							{ "i", 14645 },	-- Unfinished Skeleton Key
+							{ "i", 14644 },	-- Skeleton Key Mold
 						},
+						cost = {{ "i", 12359, 2 }},	-- 2x Thorium Bar
+						coord = { 49.6, 47.6, UNGORO_CRATER },
 					}),
 				},
 			},
 			q(5582, {	-- Healthy Dragon Scale
 				sourceQuest = 5529,	-- Plagued Hatchlings
-				provider = { "i", 13920 },	-- Healthy Dragon Scale
+				qs = 13920,	-- Healthy Dragon Scale (QS!)
 				maxReputation = { FACTION_ARGENT_DAWN, EXALTED },
 				timeline = { REMOVED_4_0_3 },
 				repeatable = true,
@@ -371,8 +371,10 @@ local SCHOLOMANCE_LEGACY_DATA = {
 				lvl = 60,
 				groups = {
 					objective(1, {	-- 0/1 Charger's Redeemed Soul
-						provider = { "i", 18799 },	-- Charger's Redeemed Soul
-						cost = { { "i", 18749, 1 } },	-- Charger's Lost Soul
+						providers = {
+							{ "i", 18799 },	-- Charger's Redeemed Soul
+							{ "i", 18749 },	-- Charger's Lost Soul
+						},
 						crs = {
 							14516,	-- Death Knight Darkreaver
 							14568,	-- Darkreaver's Fallen Charger
@@ -400,13 +402,17 @@ local SCHOLOMANCE_LEGACY_DATA = {
 				qg = 13417,	-- Sagorne Creststrider
 				coord = { 39.2, 48.4, ORGRIMMAR },
 				timeline = { ADDED_1_4_0, REMOVED_4_0_3 },
-				cost = {
-					{ "i", 12800, 1 },	-- Azerothian Diamond
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-				},
 				classes = { SHAMAN },
 				races = HORDE_ONLY,
 				lvl = 58,
+				groups = {
+					objective(1, {	-- 0/1 Azerothian Diamond
+						cost = {{ "i", 12800, 1 }},	-- Azerothian Diamond
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+				},
 			}),
 			q(76249, name(HEADERS.Achievement, 18368, {	-- Memory of Scholomance
 				description = "It's recommended to activate the Debug Mode to properly see every step and description.\n\nTo start unlocking old Scholomance, you must first do a clear of Heroic Scholomance. Once done, go to the room that used to be Doctor Theolen Krastinov's room in the original Scholomance (top center room). At the top left portion of the room, use the Krastinov's Bag of Horrors toy. When you do, the ghost of Eva Sarkhoff will spawn, afraid of you (as the toy transforms you into the Butcher himself). Removing the toy's buff will make Eva realize you're not her murderer, and she will talk to you, giving you the old Spectral Essence trinket and allowing you to loot Eva's Femur on the ground. This allows you to see ghosts in Caer Darrow.\n\nOnce you do, you can talk to Eva at her old spot outside Scholomance, where she will request you to look for her journal, as well as five candles, to perform a horrible ritual. The candles are traded from citizens in Caer Darrow, and require items they treasured when alive. Below, we have the locations for all items:",
@@ -434,10 +440,8 @@ local SCHOLOMANCE_LEGACY_DATA = {
 			}),
 			q(5464, {	-- Menethil's Gift (2/2)
 				sourceQuest = 5463,	-- Menethil's Gift (1/2)
-				providers = {
-					{ "o", 176631 },	-- Menethil's Gift
-					{ "i", 13624 },	-- Soulbound Keepsake
-				},
+				provider = { "o", 176631 },	-- Menethil's Gift
+				qi = 13624,	-- Soulbound Keepsake (PQI!)
 				timeline = { REMOVED_4_0_3 },
 				maps = { STRATHOLME },
 				lvl = 57,
@@ -460,6 +464,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 					{ "g", 150000 },	-- 15g
 				},
 				lvl = 55,
+				qi = 14628,	-- Imbued Skeletal Fragments (PQI!)
 			},
 			q(5529, {	-- Plagued Hatchlings
 				qg = 11035,	-- Betina Bigglezink <The Argent Dawn>
@@ -591,8 +596,8 @@ local SCHOLOMANCE_LEGACY_DATA = {
 				providers = {
 					{ "n", 11286 },	-- Magistrate Marduke
 					{ "i", 13544 },	-- Spectral Essence
-					{ "i", 13585 },	-- Keepsake of Remembrance
 				},
+				qi = 13585,	-- Keepsake of Remembrance (PQI!)
 				coord = { 70.6, 74.1, WESTERN_PLAGUELANDS },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 57,
@@ -1439,6 +1444,9 @@ table.insert(SCHOLOMANCE_GROUPS, d(DIFFICULTY.DUNGEON.HEROIC, {
 			q(31448, {	-- An End to the Suffering
 				qg = 64563,	-- Talking Skull
 				groups = {
+					objective(1, {	-- 0/1 Darkmaster Gandling slain
+						provider = { "n", 59080 },	-- Darkmaster Gandling
+					}),
 					i(87379),	-- Runed Deathbone Chestplate
 					i(87380),	-- Carver's Bloodspattered Chestpiece
 					i(87381),	-- Coldforge Carapace

@@ -231,19 +231,27 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				sourceQuest = 5052,	-- Blood Shards of Agamaggan
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, MAP.THE_BARRENS },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(5042, {	-- Agamaggan's Strength
 				sourceQuest = 5052,	-- Blood Shards of Agamaggan
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, MAP.THE_BARRENS },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(880, {	-- Altered Beings
 				sourceQuest = 877,	-- The Stagnant Oasis
@@ -316,9 +324,13 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				sourceQuest = 878,	-- Tribes at War
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, MAP.THE_BARRENS },
-				cost = { { "i", 5075, 1 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/1 Blood Shard
+						cost = {{ "i", 5075, 1 }},	-- Blood Shard
+					}),
+				},
 			}),
 			q(95494, {	-- Bruised Pride and Lion Hides
 				qg = 3682,	-- Vrang Wildgore <Weaponsmith & Armorcrafter>
@@ -338,7 +350,6 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				qi = 7587,	-- Thun'grim's Instructions
 				coord = { 57.23, 30.34, MAP.THE_BARRENS },
 				maps = { MAP.HILLSBRAD_FOOTHILLS, MAP.RAZORFEN_KRAUL, MAP.STONETALON_MOUNTAINS },
-				cost = { { "i", 3575, 10 } },	-- Iron Bar
 				classes = { WARRIOR },
 				races = HORDE_ONLY,
 				lvl = 20,
@@ -357,6 +368,9 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 					objective(2, {	-- 0/10 Powdered Azurite
 						provider = { "i", 7127 },	-- Powdered Azurite
 						cr = 2269,	-- Hillsbrad Miner
+					}),
+					objective(3, {	-- 0/10 Iron Bar
+						cost = {{ "i", 3575, 10 }},	-- 10x Iron Bar
 					}),
 					objective(4, {	-- 0/1 Vial of Phlogiston
 						provider = { "i", 6841 },	-- Vial of Phlogiston
@@ -379,14 +393,14 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				qg = 3173,	-- Swart <Shaman Trainer>
 				coord = { 54.4, 42.6, MAP.DUROTAR },
 				classes = { SHAMAN },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				isBreadcrumb = true,
 				lvl = 10,
 			}),
 			q(2984, {	-- Call of Fire (1/5) [Mulgore]
 				qg = 3066,	-- Narm Skychaser <Shaman Trainer>
 				coord = { 48.4, 59.2, MAP.MULGORE },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN },
 				classes = { SHAMAN },
 				isBreadcrumb = true,
 				lvl = 10,
@@ -395,7 +409,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				qg = 5892,	-- Searn Firewarder
 				coord = { 37.8, 37.4, MAP.ORGRIMMAR },
 				classes = { SHAMAN },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				isBreadcrumb = true,
 				lvl = 10,
 			}),
@@ -403,7 +417,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				qg = 5906,	-- Xanis Flameweaver
 				coord = { 25.2, 21.0, MAP.THUNDER_BLUFF },
 				classes = { SHAMAN },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				isBreadcrumb = true,
 				lvl = 10,
 			}),
@@ -416,7 +430,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 				qg = 5907,	-- Kranal Fiss
 				coord = { 55.8, 20.0, MAP.THE_BARRENS },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				classes = { SHAMAN },
 				lvl = 10,
 				groups = {
@@ -427,7 +441,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				sourceQuest = 1524,	-- Call of Fire (2/5)
 				qg = 5900,	-- Telf Joolam
 				coord = { 38.6, 58.8, MAP.DUROTAR },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				classes = { SHAMAN },
 				lvl = 10,
 				groups = {
@@ -452,7 +466,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				qg = 5900,	-- Telf Joolam
 				qi = 6653,	-- Torch of the Dormant Flame
 				coord = { 38.6, 58.8, MAP.DUROTAR },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				classes = { SHAMAN },
 				lvl = 10,
 				groups = {
@@ -470,7 +484,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				sourceQuest = 1526,	-- Call of Fire (4/5)
 				provider = { "o", 61934 },	-- Brazier of the Dormant Flame
 				coord = { 38.9, 58.2, MAP.DUROTAR },
-				races = HORDE_SHAMANS,
+				races = { ORC, TAUREN, TROLL },
 				classes = { SHAMAN },
 				lvl = 10,
 				groups = {
@@ -479,6 +493,9 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 						description = "You must keep this in your bags forever.",
 					}),
 					i(6654),	-- Torch of the Eternal Flame
+					i(263412, {	-- Totem of Charged Flames
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			q(2985, {	-- Call of Water (1/9) [Durotar]
@@ -814,17 +831,25 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 				qg = 6266,	-- Menara Voidrender
 				coord = { 62.4, 35.4, MAP.THE_BARRENS },
-				cost = { { "i", 5770, 1 } },	-- Robes of Arcana
 				classes = { WARLOCK },
 				lvl = 31,
+				groups = {
+					objective(1, {	-- 0/1 Robes of Arcana
+						cost = {{ "i", 5770, 1 }},	-- Robes of Arcana
+					}),
+				},
 			}),
 			q(4781, {	-- Components for the Enchanted Gold Bloodrobe (2/5)
 				sourceQuest = 1796,	-- Components for the Enchanted Gold Bloodrobe (1/5)
 				qg = 6266,	-- Menara Voidrender
 				coord = { 62.4, 35.4, MAP.THE_BARRENS },
-				cost = { { "i", 3577, 1 } },	-- Gold Bar
 				classes = { WARLOCK },
 				lvl = 31,
+				groups = {
+					objective(1, {	-- 0/1 Gold Bar
+						cost = {{ "i", 3577, 1 }},	-- Gold Bar
+					}),
+				},
 			}),
 			q(4782, {	-- Components for the Enchanted Gold Bloodrobe (3/5)
 				sourceQuest = 4781,	-- Components for the Enchanted Gold Bloodrobe (2/5)
@@ -864,7 +889,6 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				qg = 6266,	-- Menara Voidrender
 				coord = { 62.4, 35.4, MAP.THE_BARRENS },
 				maps = { MAP.ARATHI_HIGHLANDS },
-				cost = { { "i", 6265, 1 } },	-- Soul Shard
 				classes = { WARLOCK },
 				lvl = 31,
 				groups = {
@@ -874,6 +898,9 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 					objective(2, {	-- 0/2 Smoldering Coal
 						provider = { "i", 6991 },	-- Smoldering Coal
 						cr = 2760,	-- Burning Exile
+					}),
+					objective(3, {	-- 0/1 Soul Shard
+						cost = {{ "i", 6265, 1 }},	-- Soul Shard
 					}),
 				},
 			}),
@@ -970,12 +997,14 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			q(862, {	-- Dig Rat Stew
 				qg = 3443,	-- Grub
 				coord = { 55.31, 31.79, MAP.THE_BARRENS },
-				cost = { { "i", 5051, 8 } },	-- Dig Rat
 				requireSkill = COOKING,
 				races = HORDE_ONLY,
 				lvl = 15,
 				sym = {{ "select", "itemID", 5478 }},	-- Dig Rat Stew
 				groups = {
+					objective(1, {	-- 0/8 Dig Rat
+						cost = {{ "i", 5051, 8 }},	-- 8x Dig Rat
+					}),
 					i(10919),	-- Apothecary Gloves
 					i(5487),	-- Recipe: Dig Rat Stew (RECIPE!)
 				},
@@ -1175,11 +1204,13 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				sourceQuest = 6127,	-- The Principal Source [H]
 				qg = 3448,	-- Tonga Runetotem
 				coord = { 52.2, 31.8, MAP.THE_BARRENS },
-				cost = { { "i", 2449, 5 } },	-- Earthroot
 				races = HORDE_ONLY,
 				classes = { DRUID },
 				lvl = 14,
 				groups = {
+					objective(1, {	-- 0/5 Earthroot
+						cost = {{ "i", 2449, 5 }},	-- 5x Earthroot
+					}),
 					objective(2, {	-- 0/5 Kodo Horn
 						provider = { "i", 15852 },	-- Kodo Horn
 						crs = {
@@ -1307,8 +1338,9 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				lvl = 14,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
-					objective(1, {	-- Olgra's Adornments
+					objective(1, {	-- 0/4 Olgra's Adornments
 						provider = { "i", 277277 },	-- Olgra's Adornments (QI!)
+						cr = 268624,	-- Razormane Raider
 					}),
 				},
 			}),
@@ -1422,9 +1454,11 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Ishamuhale's Fang
-						provider = { "i", 5101 },	-- Ishamuhale's Fang
+						providers = {
+							{ "i", 5101 },	-- Ishamuhale's Fang
+							{ "i", 10338 },	-- Fresh Zhevra Carcass
+						},
 						coord = { 59.8, 30.6, MAP.THE_BARRENS },
-						cost = { { "i", 10338, 1 } },	-- Fresh Zhevra Carcass
 						cr = 3257,	-- Ishamuhale
 					}),
 					i(10338, {	-- Fresh Zhevra Carcass
@@ -1505,9 +1539,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 			q(883, {	-- Lakota'mani
 				qs = 5099,	-- Hoof of Lakota'mani (QS!)
-				coord = { 47.6, 51.6, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
-				cr = 3474,	-- Lakota'mani
 				lvl = 10,
 			}),
 			q(96339, {	-- Legacy Reward: Replica Ironforge Air Rifle
@@ -1610,12 +1642,16 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				qg = 16418,	-- Mupsi Shacklefridd
 				coord = { 61.22, 37.86, MAP.THE_BARRENS },
 				lockCriteria = { 1, "factionID", 470.4 },	-- Ratchet, Neutral
-				cost = {
-					{ "i", 2589, 40 },	-- Linen Cloth
-					{ "i", 3371, 4 },	-- Empty Vial
-				},
 				repeatable = true,
 				lvl = 10,
+				groups = {
+					objective(1, {	-- 0/40 Linen Cloth
+						cost = {{ "i", 2589, 40 }},	-- 40x Linen Cloth
+					}),
+					objective(2, {	-- 0/4 Empty Vial
+						cost = {{ "i", 3371, 4 }},	-- 4x Empty Vial
+					}),
+				},
 			}),
 			q(896, {	-- Miner's Fortune
 				qg = 3453,	-- Wharfmaster Dizzywig
@@ -1725,9 +1761,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 			q(884, {	-- Owatanka
 				qs = 5102,	-- Owatanka's Tailspike (QS!)
-				coord = { 49.6, 59.6, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
-				cr = 3473,	-- Owatanka
 				lvl = 10,
 			}),
 			q(97253, {	-- Parts and Pieces
@@ -1855,10 +1889,14 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				sourceQuest = 5052,	-- Blood Shards of Agamaggan
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, MAP.THE_BARRENS },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(6542, {	-- Report to Kadrak (Stonetalon Mountains)
 				qg = 11821,	-- Darn Talongrip
@@ -1960,10 +1998,14 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				sourceQuest = 5052,	-- Blood Shards of Agamaggan
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, MAP.THE_BARRENS },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(866, {	-- Root Samples
 				qg = 3446,	-- Mebok Mizzyrix
@@ -2019,10 +2061,8 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 			q(902, {	-- Samophlange (4/4)
 				sourceQuest = 901,	-- Samophlange (3/4)
-				providers = {
-					{ "o", 4141 },	-- Control Console
-					{ "i", 5054 },	-- Samophlange
-				},
+				provider = { "o", 4141 },	-- Control Console
+				qi = 5054,	-- Samophlange (PQI!)
 				coord = { 52.41, 11.60, MAP.THE_BARRENS },
 				lvl = 10,
 				groups = {
@@ -2038,10 +2078,10 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Samophlange Manual
-						provider = { "i", 11149 },	-- Samophlange Manual
-						cost = {
-							{ "i", 11147, 1 },	-- Samophlange Manual Cover
-							{ "i", 11148, 5 },	-- Samophlange Manual Page
+						providers = {
+							{ "i", 11149 },	-- Samophlange Manual
+							{ "i", 11147 },	-- Samophlange Manual Cover
+							{ "i", 11148 },	-- Samophlange Manual Page
 						},
 					}),
 					i(11854),	-- Samophlange Screwdriver
@@ -2189,10 +2229,14 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				sourceQuest = 5052,	-- Blood Shards of Agamaggan
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, MAP.THE_BARRENS },
-				cost = { { "i", 5075, 10 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/10 Blood Shard
+						cost = {{ "i", 5075, 10 }},	-- 10x Blood Shard
+					}),
+				},
 			}),
 			q(79192, {	-- Stepping Stones
 				sourceQuests = {
@@ -2346,19 +2390,25 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- Visit Blue Raptor Nest
-						provider = { "o", 6907 },	-- Blue Raptor Nest
+						providers = {
+							{ "o", 6907 },	-- Blue Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 52.59, 46.10, MAP.THE_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					objective(2, {	-- Visit Yellow Raptor Nest
-						provider = { "o", 6908 },	-- Yellow Raptor Nest
+						providers = {
+							{ "o", 6908 },	-- Yellow Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 52.46, 46.57, MAP.THE_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 					objective(3, {	-- Visit Red Raptor Nest
-						provider = { "o", 6906 },	-- Red Raptor Nest
+						providers = {
+							{ "o", 6906 },	-- Red Raptor Nest
+							{ "i", 5165 },	-- Sunscale Feather
+						},
 						coord = { 52.03, 46.48, MAP.THE_BARRENS },
-						cost = { { "i", 5165, 1 } },	-- Sunscale Feather
 					}),
 				},
 			}),
@@ -2382,8 +2432,10 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- Summoned Felhunter slain
-						provider = { "n", 6268 },	-- Summoned Felhunter
-						cost = { { "i", 6999, 1 } },	-- Tome of the Cabal
+						providers = {
+							{ "n", 6268 },	-- Summoned Felhunter
+							{ "i", 6999 },	-- Tome of the Cabal
+						},
 					}),
 					recipe(691),	-- Summon Felhunter
 					i(22244),	-- Box of Souls
@@ -2467,6 +2519,11 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				coord = { 52.26, 31.92, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
 				lvl = 10,
+				groups = {
+					objective(1, {	-- Explore the waters of the Forgotten Pools
+						coord = { 45.0, 22.6, MAP.THE_BARRENS },
+					}),
+				},
 			}),
 			q(891, {	-- The Guns of Northwatch
 				qg = 3339,	-- Captain Thalo'thas Brightsun
@@ -2866,9 +2923,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 			q(885, {	-- Washte Pawne
 				qs = 5103,	-- Washte Pawne's Feather (QS!)
-				coord = { 44.8, 78.8, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
-				cr = 3472,	-- Washte Pawne
 				lvl = 10,
 			}),
 			q(972, {	-- Water Sapta [The Barrens]
@@ -2921,10 +2976,14 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				sourceQuest = 5052,	-- Blood Shards of Agamaggan
 				qg = 3430,	-- Mangletooth
 				coord = { 44.55, 59.26, MAP.THE_BARRENS },
-				cost = { { "i", 5075, 4 } },	-- Blood Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- 0/4 Blood Shard
+						cost = {{ "i", 5075, 4 }},	-- 4x Blood Shard
+					}),
+				},
 			}),
 			q(97250, {	-- Wrongly Blamed, Justly Corrected
 				qg = 5911,	-- Grunt Logmar
@@ -3312,6 +3371,13 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 		}),
 		n(TREASURES, {
+			o(3743, {	-- Fissure Plant
+				description = "Appears for about two minutes after the Dried Seeds are used on the Bubbling Fissure during The Stagnant Oasis.",
+				coord = { 55.6, 42.7, MAP.THE_BARRENS },
+				groups = {
+					i(5066),	-- Fissure Plant
+				},
+			}),
 			o(3642, {	-- Kolkars' Booty
 				description = "Contains random low level greens.",
 				coords = {
@@ -3337,6 +3403,16 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 		}),
 		n(VENDORS, {
+			n(3481, {	-- Barg <General Supplies>
+				coord = { 51.6, 30.0, MAP.THE_BARRENS },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
 			n(3495, {	-- Gagsprocket <Engineering Goods>
 				coord = { 62.7, 36.3, MAP.THE_BARRENS },
 				groups = {
@@ -3448,6 +3524,15 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 					{ "pop" },
 				},
 			}),
+			n(3498, {	-- Jazzik <General Supplies>
+				coord = { 61.8, 38.8, MAP.THE_BARRENS },
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
 			n(3683, {	-- Kiknikle <Stylish Clothier>
 				coord = { 41.8, 38.6, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
@@ -3487,6 +3572,16 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 					{ 61.8, 38.2, MAP.THE_BARRENS },
 				},
 				description = "Travels on the road between Ratchet and The Crossroads.",
+				sym = {{ "select", "itemID",
+					1198,	-- Claymore
+					851,	-- Cutlass
+					1197,	-- Giant Mace
+					853,	-- Hatchet
+					2207,	-- Jambiya
+					852,	-- Mace
+					854,	-- Quarter Staff
+					1196,	-- Tabar
+				}},
 				groups = {
 					i(4765, {	-- Enamelled Broadsword
 						isLimited = true,
@@ -3505,6 +3600,16 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			n(3479, {	-- Nargal Deatheye <Weaponsmith>
 				coord = { 51.2, 29.2, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					1198,	-- Claymore
+					851,	-- Cutlass
+					1197,	-- Giant Mace
+					853,	-- Hatchet
+					2207,	-- Jambiya
+					852,	-- Mace
+					854,	-- Quarter Staff
+					1196,	-- Tabar
+				}},
 				groups = {
 					i(4765, {	-- Enamelled Broadsword
 						isLimited = true,
@@ -3584,6 +3689,12 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			n(3488, {	-- Uthrok <Bowyer & Gunsmith>
 				coord = { 51.0, 29.0, MAP.THE_BARRENS },
 				races = HORDE_ONLY,
+				sym = {{"select","itemID",
+					2511,	-- Hunter's Boomstick
+					2507,	-- Laminated Recurve Bow
+					2509,	-- Ornate Blunderbuss
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11304, {	-- Fine Longbow
 						isLimited = true,
@@ -3737,6 +3848,11 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				coord = { 48.8, 84.8, MAP.THE_BARRENS },	-- Bael Modan Excavation
 				cr = 3444,	-- Dig Rat
 			}),
+			i(5099, {	-- Hoof of Lakota'mani (QS!)
+				coord = { 47.6, 51.6, MAP.THE_BARRENS },
+				races = HORDE_ONLY,
+				cr = 3474,	-- Lakota'mani
+			}),
 			i(5020, {	-- Kolkar Booty Key
 				coords = {
 					{ 44.4, 23.6, MAP.THE_BARRENS },
@@ -3748,6 +3864,11 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 					3273,	-- Kolkar Stormer
 					3394,	-- Barak Kodobane
 				},
+			}),
+			i(5102, {	-- Owatanka's Tailspike (QS!)
+				coord = { 49.6, 59.6, MAP.THE_BARRENS },
+				races = HORDE_ONLY,
+				cr = 3473,	-- Owatanka
 			}),
 			i(5093, {	-- Razormane Backstabber
 				crs = {
@@ -3786,6 +3907,11 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 			i(5052, {	-- Unconscious Dig Rat
 				cr = 3444,	-- Dig Rat
+			}),
+			i(5103, {	-- Washte Pawne's Feather (QS!)
+				coord = { 44.8, 78.8, MAP.THE_BARRENS },
+				races = HORDE_ONLY,
+				cr = 3472,	-- Washte Pawne
 			}),
 		}),
 	},

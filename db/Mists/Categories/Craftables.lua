@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,ah,cat,crit,flt,h,i,mnt,n,o,p,prof,q,r,s,sp,toy,x=_.CreateAchievement,_.CreateHeader,_.CreateCategory,_.CreateAchievementCriteria,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateRecipe,_.CreateItemSource,_.CreateSpell,_.CreateToy,_.CreateExpansion;
@@ -572,9 +572,9 @@ i(10940,{description="Obtained from disenchanting uncommon (green) quality garme
 i(11137,{description="Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 36-45.",q=1,rwp=70305}),
 i(11082,{description="Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 26-30.",q=2,rwp=70305}),
 i(10998,{description="Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 21-25.",q=2,rwp=70305}),
-i(16203,{description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 56-65, except shields and off-hand frills.",q=2}),
+i(16203,{cost={{"i",16202,3}},description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 56-65, except shields and off-hand frills.",q=2}),
 i(16202,{description="Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 51-55.",q=2}),
-i(10939,{description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 16-30, except shields and off-hand frills.",q=2}),
+i(10939,{cost={{"i",10938,3}},description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 16-30, except shields and off-hand frills.",q=2}),
 i(10938,{description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 11-15, except shields and off-hand frills.",q=2}),
 i(11135,{description="Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 36-40.",q=2,rwp=70305}),
 i(11134,{description="Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 31-35.",q=2,rwp=70305}),
@@ -1829,19 +1829,19 @@ i(818,{description="This gem is most reliably obtained from prospecting ores wit
 flt(57,{
 s(118338,2901,{collectible=false,f=2,q=1,requireSkill=186})}),
 ah(2656,{type="s",g={
-i(2841,{cost={{"i",3576,1},{"i",2840,1}},q=1}),
-i(2840,{cost={{"i",2770,1}},q=1}),
-i(11371,{cost={{"i",11370,8}},description="Learning how to melt Dark Iron Ore from Gloom'rel costs 2 Star Ruby, 20 Gold Bars, and 10 Truesilver Bars.\n\nThe Black Forge can be found in Blackrock Depths, just past the Summoner's Tomb. Head right into The Molten Bridge, and the forge will be on the left side.\nThe Black Anvil can be found by Lord Incendius in the same dungeon.",q=1}),
-i(17771,{cost={{"i",18567,3},{"i",17010,1},{"i",12360,10},{"i",18562,1}},phase=13,q=5}),
-i(12655,{awp=30303,cost={{"i",11176,3},{"i",12359,1}},q=1}),
-i(3577,{cost={{"i",2776,1}},q=2}),
-i(3575,{cost={{"i",2772,1}},q=1}),
-i(3860,{cost={{"i",3858,1}},q=1}),
-i(2842,{cost={{"i",2775,1}},q=2}),
-i(3859,{cost={{"i",3857,1},{"i",3575,1}},q=1}),
-i(12359,{cost={{"i",10620,1}},q=1}),
-i(3576,{cost={{"i",2771,1}},q=1}),
-i(6037,{cost={{"i",7911,1}},q=2})}})}}),
+i(2841,{q=1}),
+i(2840,{q=1}),
+i(11371,{description="Learning how to melt Dark Iron Ore from Gloom'rel costs 2 Star Ruby, 20 Gold Bars, and 10 Truesilver Bars.\n\nThe Black Forge can be found in Blackrock Depths, just past the Summoner's Tomb. Head right into The Molten Bridge, and the forge will be on the left side.\nThe Black Anvil can be found by Lord Incendius in the same dungeon.",q=1}),
+i(17771,{phase=13,q=5}),
+i(12655,{awp=30303,q=1}),
+i(3577,{q=2}),
+i(3575,{q=1}),
+i(3860,{q=1}),
+i(2842,{q=2}),
+i(3859,{q=1}),
+i(12359,{q=1}),
+i(3576,{q=1}),
+i(6037,{q=2})}})}}),
 prof(40,{c={4},rwp=30002,u=2,g={
 i(5530,{c={4},rwp=20001,u=2}),
 i(3775,{c={4},f=55,lvl=20,u=2}),
@@ -1879,8 +1879,7 @@ i(8171,{description="Is a rare drop in place of Rugged Leather.",maps_disp={17},
 i(8169,{description="Is a rare drop in place of Thick Leather.",maps_disp={15,64,77,78,83},q=1}),
 i(15423,{crs={7447,7448,7449,8763,8764,10807},maps_disp={76,83},rwp=30100,u=2}),
 i(17012,{crs={11673,11982,53134},maps_disp={232,367},q=1}),
-i(15419,{coords={
-[83]={{55.1,37.8},{58.1,89.4}}},crs={7443,7446,42336},q=1}),
+i(15419,{coords={830551003780,830581008940},crs={7443,7446,42336},q=1}),
 i(7428,{crs={684,768,1713},maps_disp={51,224},rwp=30100,u=2}),
 i(8368,{maps_disp={36},rwp=30100,u=2}),
 i(15416,{maps_disp={250,287},q=1}),
@@ -2409,7 +2408,7 @@ i(27659,{f=55,lvl=55,q=1})}}),
 prof(333,{awp=20005,phase=17,g={
 ah(13262,{type="s",g={
 i(22445,{description="Obtained from disenchanting uncommon (green) quality TBC garments, amulets, rings, shields and off-hand frills within the ilvl bracket 87-120.",q=1}),
-i(22446,{description="Obtained from disenchanting uncommon (green) quality TBC weapons within the ilvl bracket 102-120, except shields and off-hand frills.",q=2}),
+i(22446,{cost={{"i",22447,3}},description="Obtained from disenchanting uncommon (green) quality TBC weapons within the ilvl bracket 102-120, except shields and off-hand frills.",q=2}),
 i(22447,{description="Obtained from disenchanting uncommon (green) quality TBC weapons within the ilvl bracket 80-98, except shields and off-hand frills.",q=2}),
 i(22449,{description="Obtained from disenchanting all rare (blue) quality TBC gear within the ilvl bracket 100-115.",q=3}),
 i(22448,{description="Obtained from disenchanting all rare (blue) quality TBC gear within the ilvl bracket 68-97.",q=3}),
@@ -2622,14 +2621,9 @@ i(22793,{q=1}),
 i(35229,{awp=20400,q=1}),
 i(22791,{q=1}),
 i(22797,{lvl=60,q=1,rwp=30300,u=2}),
-i(22792,{coords={
-[100]={{62.7,19.5}},
-[105]={{29.2,81.3},{34.8,40.4},{63.9,68.3}}},description="Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",q=1}),
+i(22792,{coords={1000627001950,1050292008130,1050348004040,1050639006830},description="Although it can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",q=1}),
 i(22787,{q=1}),
-i(22789,{coords={
-[100]={{62.7,19.5}},
-[104]={{36.5,32.5},{43.4,55.8}},
-[105]={{29.2,81.3}}},description="Found near the base of trees.",q=1}),
+i(22789,{coords={1000627001950,1040365003250,1040434005580,1050292008130},description="Found near the base of trees.",q=1}),
 i(24401,{q=1})}})}}),
 prof(773,{awp=20005,phase=17,g={
 ah(51005,{type="s",g={
@@ -3056,13 +3050,13 @@ i(23424,{q=1}),
 i(23426,{q=2}),
 i(35229,{awp=20400,q=1})}}),
 ah(2656,{type="s",g={
-i(23446,{cost={{"i",23425,2}},q=1}),
-i(23447,{cost={{"i",23427,2}},q=2}),
-i(23445,{cost={{"i",23424,2}},q=1}),
-i(23448,{cost={{"i",23447,2},{"i",23445,3}},q=2}),
-i(23573,{cost={{"i",23446,10}},q=1}),
-i(35128,{awp=20400,cost={{"i",23573,1},{"i",23449,3}},phase=21,q=2}),
-i(23449,{cost={{"i",23426,2}},q=2})}})}}),
+i(23446,{q=1}),
+i(23447,{q=2}),
+i(23445,{q=1}),
+i(23448,{q=2}),
+i(23573,{q=1}),
+i(35128,{awp=20400,phase=21,q=2}),
+i(23449,{q=2})}})}}),
 prof(40,{awp=20005,c={4},phase=17,rwp=30002,u=2,g={
 i(21835,{c={4},f=55,lvl=68,q=1,u=2}),
 i(22053,{c={4},u=2}),
@@ -3070,40 +3064,16 @@ i(22054,{c={4},f=55,lvl=70,u=2}),
 i(21927,{c={4},f=55,lvl=68,u=2}),
 i(22055,{c={4},f=55,lvl=64,u=2})}}),
 prof(393,{awp=20005,description="The following items can be gathered by skinning creatures on Outland. Note that Knothide Leather is the most common reagent to get from skinning. All other skinned reagents have a lower than 100% drop chance from skinning the respective mobs, thus you must expect having to skin multiple creatures to obtain the reagent.\n\nThis header will often not show everything uncollected it contains, even when enabling 'Debug Mode'. The best way to track specific reagents is to do /att item:[itemID] or pop out this header.",phase=17,g={
-i(29539,{coords={
-[104]={{45.5,13},{45.8,28.6},{53.05,25.55},{65.25,22.5},{66.1,30},{71.8,30}},
-[107]={{11.4,39.3},{19.4,34.6}}},crs={19784,23020,23026},q=1}),
-i(25699,{coords={
-[100]={{8.7,50.8},{22.9,67.2},{38.5,88.3}},
-[102]={{8.3,52.7},{14.9,28.9},{24.7,19.1},{34.7,18},{78.1,30},{88.1,33.6}},
-[104]={{63,7.8},{73,85.4}},
-[105]={{29.5,67},{32.1,55},{40.2,18.4},{61,11},{64.5,33},{67.5,11.7},{72.4,20.2}},
-[108]={{39.3,9.7},{44.6,34.3},{62.4,49},{68.7,30.5}},
-[109]={{68.5,44.4}}},crs={16932,16933,16934,18461,18463,19189,19349,19350,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854,22180,23169,23264,23326},description="Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning most mobs can also give Fel Scales",q=1}),
-i(25707,{coords={
-[100]={{20.3,55.8},{49.5,31.3},{49.5,71.5},{63.1,70.7},{72.1,57},{72.8,42.4}},
-[105]={{34.8,40.4},{61,11},{67.5,11.7}},
-[108]={{20.6,73.5},{60.3,38.7},{65.9,85}},
-[109]={{40.8,72.5},{56.4,60},{66.3,61.8}}},crs={16176,16177,16178,16863,16880,16950,18464,18465,18884,19852,20557,22255,23219},q=1}),
-i(25700,{coords={
-[100]={{8.7,50.8},{22.9,67.2},{38.5,88.3}},
-[102]={{8.3,52.7},{14.9,28.9},{24.7,19.1},{34.7,18},{78.1,30},{88.1,33.6}},
-[105]={{29.5,67},{32.1,55},{40.2,18.4},{61,11},{64.5,33},{67.5,11.7},{72.4,20.2}},
-[108]={{39.3,9.7},{44.6,34.3},{62.4,49},{68.7,30.5}},
-[109]={{68.5,44.4}}},crs={16932,16933,16934,18461,18463,19189,19349,19350,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854,22180},description="Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning all mobs can also give Crystal-Infused Leather.",q=1}),
-i(21887,{description="Can be skinned from any skinnable TBC mobs.",q=1}),
-i(25649,{q=1,g={
-i(21887,{q=1})}}),
-i(29548,{coords={
-[104]={{68.35,61}},
-[105]={{62.3,77}},
-[109]={{72.5,38.4}}},crs={18877,20332,21004,21722},description="Is skinned from Netherwing drakes in Outland. Characters who have started the Netherwing questline can only kill Netherwing drakes in Blade's Edge Nountains and Netherstorm, and then it requires the player to toggle 'At War' with the Netherwing in the reputation panel. Killing Netherwing drakes does not lower the reputation with the faction.",q=1}),
+i(29539,{coords={1040455001300,1040458002860,1040530502555,1040652502250,1040661003000,1040718003000,1070114003930,1070194003460},crs={19784,23020,23026},q=1}),
+i(25699,{coords={1000087005080,1000229006720,1000385008830,1020083005270,1020149002890,1020247001910,1020347001800,1020781003000,1020881003360,1040630000780,1040730008540,1050295006700,1050321005500,1050402001840,1050610001100,1050645003300,1050675001170,1050724002020,1080393000970,1080446003430,1080624004900,1080687003050,1090685004440},crs={16932,16933,16934,18461,18463,19189,19349,19350,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854,22180,23169,23264,23326},description="Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning most mobs can also give Fel Scales",q=1}),
+i(25707,{coords={1000203005580,1000495003130,1000495007150,1000631007070,1000721005700,1000728004240,1050348004040,1050610001100,1050675001170,1080206007350,1080603003870,1080659008500,1090408007250,1090564006000,1090663006180},crs={16176,16177,16178,16863,16880,16950,18464,18465,18884,19852,20557,22255,23219},q=1}),
+i(25700,{coords={1000087005080,1000229006720,1000385008830,1020083005270,1020149002890,1020247001910,1020347001800,1020781003000,1020881003360,1050295006700,1050321005500,1050402001840,1050610001100,1050645003300,1050675001170,1050724002020,1080393000970,1080446003430,1080624004900,1080687003050,1090685004440},crs={16932,16933,16934,18461,18463,19189,19349,19350,19706,19729,19730,20279,20280,20283,20924,20925,20987,21816,21854,22180},description="Can be efficiently farmed in Blade's Edge Mountains and Zangarmarsh using a route from the southwestern end of Zangarmarsh following the western edge northwards and later eastwards to Blade's Edge Mountains. Then fly up to and follow the Vortex Summit, down again to Grishnath, and east up again following the Crystal Spine, over to Skald, and down to Veil Ruuan.\n\nCan also be found on basilisks all over Terokkar Forest, most of them dropping Dampscale Basilisk Eye.\n\nSkinning all mobs can also give Crystal-Infused Leather.",q=1}),
+i(21887,{cost={{"i",25649,5}},description="Can be skinned from any skinnable TBC mobs.",q=1}),
+i(25649,{q=1}),
+i(29548,{coords={1040683506100,1050623007700,1090725003840},crs={18877,20332,21004,21722},description="Is skinned from Netherwing drakes in Outland. Characters who have started the Netherwing questline can only kill Netherwing drakes in Blade's Edge Nountains and Netherstorm, and then it requires the player to toggle 'At War' with the Netherwing in the reputation panel. Killing Netherwing drakes does not lower the reputation with the faction.",q=1}),
 i(35229,{q=1}),
 i(25708,{crs={17132,17133,18205,19183},description="Clefthoofs can be found all over Nagrand.",maps_disp={107},q=1}),
-i(29547,{coords={
-[104]={{47,64.5}},
-[105]={{66,52.6},{68.5,70.55},{71.5,30.1}},
-[109]={{56.4,60},{66.3,61.8}}},crs={20502,20673,20749,21123},q=1})}}),
+i(29547,{coords={1040470006450,1050660005260,1050685007055,1050715003010,1090564006000,1090663006180},crs={20502,20673,20749,21123},q=1})}}),
 prof(197,{awp=20005,phase=17,g={
 h(-88,{
 s(132270,21867,{f=4,loc=47,lvl=70,q=3}),
@@ -3190,15 +3160,8 @@ flt(56,{
 i(21842,{q=2}),
 i(21840,{q=1}),
 i(21844,{q=1}),
-i(21845,{coords={
-[47]={{49.06,33.58}},
-[56]={{57.11,37.52}},
-[76]={{10.77,74.71}},
-[89]={{43.1,80.27},{48.05,18.54}},
-[95]={{13.13,26.23}},
-[108]={{45.02,23.54}}},description="Coordinates are for select Moonwells around the world.",q=3}),
-i(24272,{coords={
-[104]={{58.3,70.9}}},q=3}),
+i(21845,{coords={470490603358,560571103752,760107707471,890431008027,890480501854,950131302623,1080450202354},description="Coordinates are for select Moonwells around the world.",q=3}),
+i(24272,{coords=1040583007090,q=3}),
 i(24271,{maps_disp={109},q=3})})}})}}),
 x(3,{awp=30003,g={
 prof(171,{phase=30,g={
@@ -3500,10 +3463,10 @@ i(34750,{f=55,lvl=70,q=1})}}),
 prof(333,{phase=30,g={
 ah(13262,{type="s",g={
 i(34054,{description="Obtained from disenchanting uncommon (green) quality WotLK garments, amulets, rings, shields and off-hand frills within the ilvl bracket 130-182.",q=1}),
-i(34055,{description="Obtained from disenchanting uncommon (green) quality WotLK weapons within the ilvl bracket 154-182, except shields and off-hand frills.",q=2}),
+i(34055,{cost={{"i",34056,3}},description="Obtained from disenchanting uncommon (green) quality WotLK weapons within the ilvl bracket 154-182, except shields and off-hand frills.",q=2}),
 i(34056,{description="Obtained from disenchanting uncommon (green) quality WotLK weapons within the ilvl bracket 130-150, except shields and off-hand frills.",q=2}),
 i(34057,{description="Obtained from disenchanting all epic (purple) quality WotLK gear within the ilvl bracket 200-225.",q=4}),
-i(34052,{description="Obtained from disenchanting all rare (blue) quality WotLK gear within the ilvl bracket 167-200.",q=3}),
+i(34052,{cost={{"i",34053,3}},description="Obtained from disenchanting all rare (blue) quality WotLK gear within the ilvl bracket 167-200.",q=3}),
 i(34053,{description="Obtained from disenchanting all rare (blue) quality WotLK gear within the ilvl bracket 130-166.",q=3})}}),
 h(-243,{
 i(44449,{awp=30100,q=1}),
@@ -3612,6 +3575,8 @@ i(40892,{q=1}),
 i(37567,{q=1}),
 i(41164,{f=37,lvl=72,q=0,rwp=40001,u=2}),
 i(42546,{q=1}),
+i(41166,{cost={{"i",37567,1},{"i",33447,20}},f=55,lvl=70,q=1}),
+i(42545,{cost={{"i",42546,1},{"i",33448,20}},f=55,lvl=70,q=1}),
 i(41165,{f=37,lvl=72,q=0,rwp=40001,u=2}),
 i(40769,{q=1}),
 i(23775,{awp=30008,f=113,q=3})}),
@@ -3642,12 +3607,8 @@ i(41167,{lvl=70,q=3}),
 i(41146,{lvl=70,q=3})}),
 toy(23821,{q=1,g={
 n(24879,{description="Too few and far between to be reliably farmed on it's own.",maps={115,118,120},requireSkill=202}),
-n(32522,{coords={
-[115]={{38.4,32.3}},
-[119]={{45.65,24.6}},
-[123]={{84,71.5}}},description="Too few and far between to be reliably farmed on it's own.",requireSkill=202}),
-n(32544,{coords={
-[114]={{66,27}}},description="Too few and far between to be reliably farmed on it's own.",maps={119},requireSkill=202})}})}}),
+n(32522,{coords={1150384003230,1190456502460,1230840007150},description="Too few and far between to be reliably farmed on it's own.",requireSkill=202}),
+n(32544,{coords=1140660002700,description="Too few and far between to be reliably farmed on it's own.",maps={119},requireSkill=202})}})}}),
 prof(129,{phase=30,g={
 i(34721,{f=55,lvl=50,q=1,requireSkill=129}),
 i(34722,{f=55,lvl=65,q=1,requireSkill=129})}}),
@@ -3691,17 +3652,13 @@ prof(182,{phase=30,g={
 ah(2366,{type="s",g={
 i(36903,{q=1}),
 i(37921,{description="Is obtained from gathering other herbs.",q=1}),
-i(39970,{coords={
-[114]={{70.6,33.7}}},q=1}),
+i(39970,{coords=1140706003370,q=1}),
 i(36908,{description="Can uncommonly be looted when gathering WotLK herbs.",q=2}),
-i(36901,{coords={
-[115]={{48.8,48.4},{63.5,72.5}}},description="Found on grassy terrain.",q=1}),
+i(36901,{coords={1150488004840,1150635007250},description="Found on grassy terrain.",q=1}),
 i(36906,{q=1}),
 i(36905,{q=1}),
-i(36907,{coords={
-[121]={{33.2,66.7}}},description="Found around the lower tiers of Zul'Drak.",q=1}),
-i(36904,{coords={
-[114]={{51.6,45}}},description="Found around inland waters and waterways.",q=1})}})}}),
+i(36907,{coords=1210332006670,description="Found around the lower tiers of Zul'Drak.",q=1}),
+i(36904,{coords=1140516004500,description="Found around inland waters and waterways.",q=1})}})}}),
 prof(773,{phase=30,g={
 ah(51005,{type="s",g={
 i(39343,{providers={{"i",36901},{"i",36903},{"i",36904},{"i",36905},{"i",36906},{"i",36907},{"i",37921},{"i",39970}},q=1}),
@@ -4346,28 +4303,17 @@ i(36909,{q=1}),
 i(36912,{q=1}),
 i(36910,{q=2})}}),
 ah(2656,{type="s",g={
-i(36916,{cost={{"i",36909,1}},q=1}),
-i(36913,{cost={{"i",36912,2}},q=1}),
-i(41163,{cost={{"i",36910,2}},q=2}),
-i(37663,{cost={{"i",35627,1},{"i",36860,1},{"i",35624,1},{"i",41163,3}},OnTooltip=_.OnTooltipDB.IsSpellOnCooldown_55208,q=2})}})}}),
+i(36916,{q=1}),
+i(36913,{q=1}),
+i(41163,{q=2}),
+i(37663,{OnTooltip=_.OnTooltipDB.IsSpellOnCooldown_55208,q=2})}})}}),
 prof(393,{description="The following items can be gathered by skinning creatures on Northrend. Note that Borean Leather is the most common reagent to get from skinning. All other skinned reagents have a lower than 100% drop chance from skinning the respective mobs, thus you must expect having to skin multiple creatures to obtain the reagent.\n\nThis header will often not show everything uncollected it contains, even when enabling 'Debug Mode'. The best way to track specific reagents is to do /att item:[itemID] or pop out this header.",phase=30,g={
 i(44128,{description="Arctic Fur is a rare skinned drop from any skinnable creatures.",q=3}),
-i(33568,{description="Can be skinned from any skinnable WotLK mobs.",q=1}),
-i(33567,{q=1,g={
-i(33568,{q=1})}}),
-i(38557,{coords={
-[114]={{23.9,29.9}},
-[115]={{19.4,61.1}},
-[119]={{46.5,26.7}},
-[127]={{28.5,62.6}}},crs={25713,28378,31402,31403,32572},maps_disp={155,200},q=1}),
-i(38561,{coords={
-[114]={{82.2,31.3}},
-[115]={{51.3,23.9},{57.3,12.3}},
-[120]={{27.6,46.7},{47.1,54.9},{55.9,64.2}}},crs={25454,26293,26358,26359,26467,29390,30148,30291,30422},q=1}),
-i(38558,{coords={
-[114]={{41.1,58.2},{54.9,70.4},{67.4,32}},
-[115]={{17.1,49.5},{26.2,49.5}},
-[118]={{53.4,76},{79.1,67.2}}},crs={24562,24563,24566,25294,25582,25619,25622,26402,26413,26445,26605,26606,30204,30205,30333,30541,30543,31037,31039,31747,31780},maps_disp={132,157},q=1})}}),
+i(33568,{cost={{"i",33567,5}},description="Can be skinned from any skinnable WotLK mobs.",q=1}),
+i(33567,{q=1}),
+i(38557,{coords={1140239002990,1150194006110,1190465002670,1270285006260},crs={25713,28378,31402,31403,32572},maps_disp={155,200},q=1}),
+i(38561,{coords={1140822003130,1150513002390,1150573001230,1200276004670,1200471005490,1200559006420},crs={25454,26293,26358,26359,26467,29390,30148,30291,30422},q=1}),
+i(38558,{coords={1140411005820,1140549007040,1140674003200,1150171004950,1150262004950,1180534007600,1180791006720},crs={24562,24563,24566,25294,25582,25619,25622,26402,26413,26445,26605,26606,30204,30205,30333,30541,30543,31037,31039,31747,31780},maps_disp={132,157},q=1})}}),
 prof(197,{phase=30,g={
 h(-88,{
 s(174127,42096,{f=4,loc=47,lvl=80,q=3}),
@@ -4702,9 +4648,9 @@ i(62656,{f=55,lvl=80,q=1})}}),
 prof(333,{phase=40,g={
 ah(13262,{type="s",g={
 i(52555,{description="Obtained from disenchanting uncommon (green) quality Cataclysm garments, amulets, rings, shields and off-hand frills within the ilvl bracket 272-312.",q=1}),
-i(52719,{description="Obtained from disenchanting uncommon (green) quality Cataclysm weapons within the ilvl bracket 306-318, except shields and off-hand frills.",q=2}),
+i(52719,{cost={{"i",52718,3}},description="Obtained from disenchanting uncommon (green) quality Cataclysm weapons within the ilvl bracket 306-318, except shields and off-hand frills.",q=2}),
 i(52718,{description="Obtained from disenchanting uncommon (green) quality Cataclysm weapons within the ilvl bracket 272-305, except shields and off-hand frills.",q=2}),
-i(52721,{description="Obtained from disenchanting all rare (blue) quality Cataclysm gear within the ilvl bracket 318-346.",q=3}),
+i(52721,{cost={{"i",52720,3}},description="Obtained from disenchanting all rare (blue) quality Cataclysm gear within the ilvl bracket 318-346.",q=3}),
 i(52722,{description="Obtained from disenchanting all epic (purple) quality Cataclysm gear within the ilvl bracket 353-410.",q=4}),
 i(52720,{description="Obtained from disenchanting all rare (blue) quality Cataclysm gear within the ilvl bracket 288-316.",q=3})}}),
 h(-243,{
@@ -4839,13 +4785,9 @@ i(52985,{description="Can be found near and in waters.",q=1}),
 i(52983,{description="Mount Hyjal is the better place to look for these.",q=1}),
 i(52986,{q=1}),
 i(63122,{f=55,q=1,requireSkill=182}),
-i(52984,{coords={
-[204]={{22.7,65.4},{41,36.2}},
-[205]={{38.3,64.1},{50.4,35.4}}},description="Can be found near the base of vegetation and structures.",q=1}),
+i(52984,{coords={2040227006540,2040410003620,2050383006410,2050504003540},description="Can be found near the base of vegetation and structures.",q=1}),
 i(52987,{providers={{"i",69817}},q=1}),
-i(52988,{coords={
-[244]={{39.8,49.2}},
-[249]={{49.7,32.2},{56.2,22.6},{56.6,48.9},{62,77.9}}},q=1})}})}}),
+i(52988,{coords={2440398004920,2490497003220,2490562002260,2490566004890,2490620007790},q=1})}})}}),
 prof(773,{phase=40,g={
 ah(51005,{type="s",g={
 i(61979,{providers={{"o",202747},{"o",202748},{"o",202749},{"o",202750},{"o",202751},{"o",202752}},q=1}),
@@ -6040,10 +5982,10 @@ i(81401,{f=55,lvl=85,q=1})}}),
 prof(333,{phase=50,g={
 ah(13262,{type="s",g={
 i(80433,{description="Can be obtained by disenchanting epics from Mogu'shan Vaults, Heart of Fear, or Terrace of Endless Spring",q=3}),
-i(74247,{q=3}),
+i(74247,{cost={{"i",74252,3}},q=3}),
 i(94289,{awp=50200,description="Can be obtained by disenchanting epics from Throne of Thunder",phase=52,q=3}),
 i(74250,{q=2}),
-i(74248,{q=4}),
+i(74248,{cost={{"i",105718,3}},q=4}),
 i(105718,{awp=50400,phase=51,q=4}),
 i(74252,{q=3}),
 i(74249,{q=1})}}),
@@ -6168,17 +6110,17 @@ flt(200,{
 r(43308,{b=1,description="Can be fished from schools.",itemID=34109,learnedAt=100,q=1,requireSkill=356})})}}),
 prof(182,{phase=50,g={
 ah(2366,{type="s",g={
-i(89639,{q=1}),
+i(89639,{cost={{"i",97624,10}},q=1}),
 i(97624,{awp=50300,q=1}),
-i(79011,{q=1}),
+i(79011,{cost={{"i",97623,10}},q=1}),
 i(97623,{awp=50300,q=1}),
 i(72238,{q=2}),
-i(72234,{q=1}),
-i(72237,{q=1}),
+i(72234,{cost={{"i",97619,10}},q=1}),
+i(72237,{cost={{"i",97620,10}},q=1}),
 i(97620,{awp=50300,q=1}),
-i(72235,{q=1}),
+i(72235,{cost={{"i",97621,10}},q=1}),
 i(97621,{awp=50300,q=1}),
-i(79010,{q=1}),
+i(79010,{cost={{"i",97622,10}},q=1}),
 i(97622,{awp=50300,q=1}),
 i(97619,{awp=50300,q=1})}})}}),
 prof(773,{phase=50,g={
@@ -6237,13 +6179,13 @@ flt(53,{
 i(102483,{f=53,lvl=90,q=3})}),
 flt(1,{
 s(267451,79333,{f=1,lvl=86,q=3}),
-s(267452,79334,{cost={{"i",79333,1}},f=1,lvl=90,q=4}),
-s(267453,79335,{cost={{"i",79333,1}},f=1,lvl=90,q=4})}),
+s(267452,79334,{f=1,lvl=90,q=4}),
+s(267453,79335,{f=1,lvl=90,q=4})}),
 flt(28,{
 s(267457,79342,{f=28,lvl=85,q=3}),
-s(267455,79340,{b=1,cost={{"i",79339,1}},f=28,lvl=90,q=4}),
-s(267456,79341,{b=1,cost={{"i",79339,1}},f=28,lvl=90,q=4}),
-s(267458,79343,{b=1,cost={{"i",79342,1}},f=28,lvl=90,q=4}),
+s(267455,79340,{b=1,f=28,lvl=90,q=4}),
+s(267456,79341,{b=1,f=28,lvl=90,q=4}),
+s(267458,79343,{b=1,f=28,lvl=90,q=4}),
 s(267454,79339,{f=28,lvl=85,q=3})})}}),
 prof(755,{phase=50,g={
 ah(31252,{type="s",g={
@@ -7042,8 +6984,8 @@ prof(186,{phase=50,g={
 ah(2575,{type="s",g={
 i(72094,{q=2}),
 i(97512,{awp=50300,q=1}),
-i(72092,{q=1}),
-i(72093,{q=1}),
+i(72092,{cost={{"i",97512,10}},q=1}),
+i(72093,{cost={{"i",97546,10}},q=1}),
 i(97546,{awp=50300,q=1}),
 i(72103,{q=2})}}),
 ah(2656,{type="s",g={
@@ -7269,7 +7211,7 @@ flt(56,{
 i(82441,{q=1}),
 i(82447,{b=1,q=3})})}}),
 h(-45,{phase=50,g={
-q(31752,{isDaily=1,qgs={43929},g={
+q(31752,{isDaily=1,qg=43929,g={
 i(86623,{b=1,q=2,sym={{"select","itemID",87250,87251,41508,44413,15996,11826,4401,11825,21277}},g={
 i(97985,{awp=50300,b=1,lvl=90,phase=53,q=1,rwp=70003}),
 p(1320,{b=1,itemID=103670,npcID=73011,q=3,spellID=147124}),

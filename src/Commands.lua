@@ -297,6 +297,29 @@ end, {
 	"report: prints the largest totals. Add a number for more rows, 'memory' to sort by memory allocated, and any other text to only see the rows with it in their name.",
 	"reload: reloads the UI and records from the start of loading.",
 })
+-- Allows a user to use /att memory [rows]
+-- to see an estimate of where ATT's memory sits (see lib/Memory.lua)
+app.ChatCommands.Add("memory", function(args)
+	if args[1] and args[1]:lower() == "reads" then
+		app.Memory.TrackReadsOnNextLoad()
+		ReloadUI()
+		return true
+	end
+	if args[1] and (args[1]:lower() == "holders" or args[1]:lower() == "leaked") then
+		app.Memory.Holders(args[1]:lower() == "leaked")
+		return true
+	end
+	app.Memory.Report(tonumber(args[1]))
+	return true
+end, {
+	Category = "Debugging",
+	"Usage : /att memory [rows|reads|holders|leaked]",
+	"Estimates where ATT's memory sits and shows it in a box to copy from. The game may stutter for a few seconds.",
+	"Add a number for more rows in each section.",
+	"reads: reloads the UI and records which search cache lists get asked for, which the next report then shows.",
+	"holders: shows what still refers to the Mini Lists kept for maps which are no longer shown.",
+	"leaked: the same, and takes apart the Mini Lists which were released but are still in memory, to show which of their Things something holds. Reload the UI afterwards.",
+})
 -- Add a Command that lets players toggle how ATT loads to potentially facilitate script timeout restrictions
 app.ChatCommands.Add("use-progressive-loading", function(args)
 	-- Progressive is the default, so anything other than Instant (0) switches to Instant

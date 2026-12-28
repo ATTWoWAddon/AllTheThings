@@ -523,12 +523,16 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					maxReputation = { FACTION_CENARION_EXPEDITION, EXALTED },
 					timeline = { REMOVED_4_3_0 },
 					maps = { COILFANG_RESERVOIR_STEAMVAULT },
-					cost = { { "i", 24368, 1 } },	-- Coilfang Armaments
 					-- #if NOT ANYCLASSIC
 					lockCriteria = { 1, "factionID", 942.8 },	-- Cenarion Expedition, Exalted
 					-- #endif
 					repeatable = true,
 					lvl = lvlsquish(67, 67, 20),
+					groups = {
+						objective(1, {	-- 0/1 Coilfang Armaments
+							cost = {{ "i", 24368, 1 }},	-- Coilfang Armaments
+						}),
+					},
 				}),
 				q(10115, {	-- Daggerfen Deviance
 					qg = 18008,	-- Ikuti
@@ -579,7 +583,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9731, {	-- Drain Schematics
 					sourceQuest = 9718,	-- Balance Must Be Preserved
-					provider = { "i", 24330 },	-- Drain Schematics (QS!)
+					qs = 24330,	-- Drain Schematics (QS!)
 					coords = {	-- Areas where QS! can drop
 						{ 25.5, 42.9, ZANGARMARSH },
 						{ 62.1, 40.7, ZANGARMARSH },
@@ -588,6 +592,17 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 					lvl = lvlsquish(59, 59, 10),
 					groups = {
+						objective(1, {	-- 0/1 Drain Located
+							provider = { "i", 24330 },	-- Drain Schematics
+							crs = {
+								18088,	-- Bloodscale Enchantress
+								18089,	-- Bloodscale Slavedriver
+								18123,	-- Wrekt Slave
+								18340,	-- Steam Pump Overseer
+								20088,	-- Bloodscale Overseer
+								20089,	-- Bloodscale Wavecaller
+							},
+						}),
 						i(27734),	-- Expedition Caster's Band
 						i(27735),	-- Pendant of the Marsh
 						i(27733),	-- Warden's Ring of Precision
@@ -701,11 +716,15 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 19.7, 52.1, ZANGARMARSH },
 					minReputation = { FACTION_SPOREGGAR, NEUTRAL },
 					maxReputation = { FACTION_SPOREGGAR, FRIENDLY },
-					cost = { { "i", 24245, 10 } },	-- Glowcap
 					-- #if NOT ANYCLASSIC
 					lockCriteria = { 1, "factionID", 970.5 },	-- Sporeggar, Friendly
 					-- #endif
 					lvl = lvlsquish(62, 62, 10),
+					groups = {
+						objective(1, {	-- 0/10 Glowcap
+							cost = {{ "i", 24245, 10 }},	-- 10x Glowcap
+						}),
+					},
 				}),
 				q(9816, {	-- Have You Ever Seen One of These?
 					sourceQuest = 9814,	-- Burstcap Mushrooms, Mon!
@@ -733,13 +752,15 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 17909,	-- Lauranna Thar'well
 					coord = { 80.3, 64.2, ZANGARMARSH },
 					maxReputation = { FACTION_CENARION_EXPEDITION, HONORED },
-					cost = { { "i", 24401, 10 } },	-- Unidentified Plant Parts
 					-- #if NOT ANYCLASSIC
 					lockCriteria = { 1, "factionID", 942.6 },	-- Cenarion Expedition, Honored
 					-- #endif
 					repeatable = true,
 					lvl = lvlsquish(60, 60, 10),
 					groups = {
+						objective(1, {	-- 0/10 Unidentified Plant Parts
+							cost = {{ "i", 24401, 10 }},	-- 10x Unidentified Plant Parts
+						}),
 						i(24402, {	-- Package of Identified Plants
 							i(24405),	-- Common Azerothian Species
 							i(24403),	-- Common Fern
@@ -931,25 +952,33 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 19.1, 49.4, ZANGARMARSH },
 					minReputation = { FACTION_SPOREGGAR, FRIENDLY },
 					maxReputation = { FACTION_SPOREGGAR, EXALTED },
-					cost = { { "i", 24449, 6 } },	-- Fertile Spores
 					-- #if NOT ANYCLASSIC
 					lockCriteria = { 1, "factionID", 970.8 },	-- Sporeggar, Exalted
 					-- #endif
 					repeatable = true,
 					lvl = lvlsquish(62, 62, 10),
 					_drop = { "g" },	-- Glowcap added from API
+					groups = {
+						objective(1, {	-- 0/6 Fertile Spores
+							cost = {{ "i", 24449, 6 }},	-- 6x Fertile Spores
+						}),
+					},
 				}),
 				q(9809, {	-- More Glowcaps
 					sourceQuest = 9808,	-- Glowcap Mushrooms
 					qg = 17924,	-- Mshii'fn
 					coord = { 19.7, 52.1, ZANGARMARSH },
 					maxReputation = { FACTION_SPOREGGAR, FRIENDLY },	-- Sporeggar, Friendly.
-					cost = { { "i", 24245, 10 } },	-- Glowcap
 					-- #if NOT ANYCLASSIC
 					lockCriteria = { 1, "factionID", 970.5 },	-- Sporeggar, Friendly
 					-- #endif
 					repeatable = true,
 					lvl = lvlsquish(62, 62, 10),
+					groups = {
+						objective(1, {	-- 0/10 Glowcap
+							cost = {{ "i", 24245, 10 }},	-- 10x Glowcap
+						}),
+					},
 				}),
 				q(9742, {	-- More Spore Sacs
 					sourceQuest = 9739,	-- The Sporelings' Plight
@@ -961,18 +990,31 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					-- #endif
 					repeatable = true,
 					lvl = lvlsquish(61, 61, 10),
+					groups = {
+						objective(1, {	-- 0/10 Mature Spore Sac
+							providers = {
+								{ "i",  24290 },	-- Mature Spore Sac
+								{ "o", 182069 },	-- Mature Spore Sac
+							},
+							coord = { 15.3, 61.9, ZANGARMARSH },
+						}),
+					},
 				}),
 				q(9744, {	-- More Tendrils!
 					sourceQuest = 9743,	-- Natural Enemies
 					qg = 17923,	-- Fahssn
 					coord = { 19.0, 63.4, ZANGARMARSH },
 					maxReputation = { FACTION_SPOREGGAR, FRIENDLY },	-- Sporeggar, Friendly.
-					cost = { { "i", 24291, 6 } },	-- Bog Lord Tendril
 					-- #if NOT ANYCLASSIC
 					lockCriteria = { 1, "factionID", 970.5 },	-- Sporeggar, Friendly
 					-- #endif
 					repeatable = true,
 					lvl = lvlsquish(61, 61, 10),
+					groups = {
+						objective(1, {	-- 0/6 Bog Lord Tendril
+							cost = {{ "i", 24291, 6 }},	-- 6x Bog Lord Tendril
+						}),
+					},
 				}),
 				q(9834, {	-- Natural Armor
 					qg = 18010,	-- Maktu
@@ -994,8 +1036,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(9743, {	-- Natural Enemies
 					qg = 17923,	-- Fahssn
 					coord = { 19.0, 62.6, ZANGARMARSH },
-					cost = { { "i", 24291, 6 } },	-- Bog Lord Tendril
 					lvl = lvlsquish(61, 61, 10),
+					groups = {
+						objective(1, {	-- 0/6 Bog Lord Tendril
+							cost = {{ "i", 24291, 6 }},	-- 6x Bog Lord Tendril
+						}),
+					},
 				}),
 				q(10105, {	-- News for Rakoria
 					description = "Only one of News from Zangarmarsh(9796) and News for Rakoria(10105) can be picked up",
@@ -1105,9 +1151,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(9802, {	-- Plants of Zangarmarsh
 					qg = 17909,	-- Lauranna Thar'well
 					coord = { 80.3, 64.2, ZANGARMARSH },
-					cost = { { "i", 24401, 10 } },	-- Unidentified Plant Parts
 					lvl = lvlsquish(60, 60, 10),
 					groups = {
+						objective(1, {	-- 0/10 Unidentified Plant Parts
+							cost = {{ "i", 24401, 10 }},	-- 10x Unidentified Plant Parts
+						}),
 						i(24402, {	-- Package of Identified Plants
 							i(24405),	-- Common Azerothian Species
 							i(24403),	-- Common Fern
@@ -1124,8 +1172,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 17841,	-- Ysiel Windsinger
 					timeline = { REMOVED_4_3_0 },
 					maps = { COILFANG_RESERVOIR_STEAMVAULT },
-					cost = { { "i", 24368, 1 } },	-- Coilfang Armaments
 					lvl = lvlsquish(67, 67, 20),
+					groups = {
+						objective(1, {	-- 0/1 Coilfang Armaments
+							cost = {{ "i", 24368, 1 }},	-- Coilfang Armaments
+						}),
+					},
 				}),
 				q(9904, {	-- Pursuing Terrorclaw
 					sourceQuest = 9845,	-- Angling to Beat the Competition
@@ -1314,13 +1366,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(11531, {	-- Strange Engine Part
 					providers = {
 						{ "i",  34469 },	-- Strange Engine Part
-						{ "i",  34474 },	-- Strange Engine Part
 						{ "o", 182952 },	-- Steam Pump Flotsam
 					},
 					requireSkill = FISHING,
 					races = ALLIANCE_ONLY,
 					repeatable = true,
 					lvl = lvlsquish(67, 67, 10),
+					qi = 34474,	-- Strange Engine Part (PQI!)
 				}),
 				q(9903, {	-- The Biggest of Them All
 					sourceQuest = 9845,	-- Angling to Beat the Competition
@@ -1353,7 +1405,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(61, 61, 10),
 				}),
 				q(9911,	{	-- The Count of the Marshes
-					provider = { "i", 25459 },	-- "Count" Ungula's Mandible (QS!)
+					qs = 25459,	-- "Count" Ungula's Mandible (QS!)
 					coord = { 32.8, 59.5, ZANGARMARSH },
 					lvl = lvlsquish(62, 62, 10),
 				}),
@@ -1614,7 +1666,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9875, {	-- Uncatalogued Species
 					sourceQuest = 9784,	-- Identify Plant Parts
-					provider = { "i", 24407 },	-- Uncatalogued Species
+					qs = 24407,	-- Uncatalogued Species (QS!)
 					maxReputation = { FACTION_CENARION_EXPEDITION, HONORED },	-- Cenarion Expedition, Honored.
 					-- #if NOT ANYCLASSIC
 					lockCriteria = { 1, "factionID", 942.5 },	-- Cenarion Expedition, Honored
@@ -1733,13 +1785,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(61, 61, 10),
 				}),
 				q(9827,	{	-- Withered Basidium [Alliance]
-					provider = { "i", 24483 },	-- Withered Basidium
+					qs = 24483,	-- Withered Basidium (QS!)
 					races = ALLIANCE_ONLY,
 					cr = 18124,	-- Withered Giant
 					lvl = lvlsquish(60, 60, 10),
 				}),
 				q(9828, {	-- Withered Basidium [Horde]
-					provider = { "i", 24484 },	-- Withered Basidium
+					qs = 24484,	-- Withered Basidium (QS!)
 					races = HORDE_ONLY,
 					cr = 18124,	-- Withered Giant
 					lvl = lvlsquish(60, 60, 10),

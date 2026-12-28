@@ -65,13 +65,18 @@ end
 local groups;
 if app.IsClassic or app.GameBuildVersion < 20000 then
 	-- The ids are different in classic.
+	local conditions = {
+		1,	-- Never Implemented
+		2,	-- Removed From Game
+		3,	-- Real Money
+		4,	-- PvP Elite / Gladiator
+	};
+	-- Only Forever has its own phase for the Black Market, the others count it as Real Money.
+	if phases[9] then
+		conditions[#conditions + 1] = 9;	-- Black Market AH
+	end
 	groups = {
-		{ title = L.UNOBTAINABLE_LABEL, items = CreateItems({
-			1,	-- Never Implemented
-			2,	-- Removed From Game
-			3,	-- Real Money
-			4,	-- PvP Elite / Gladiator
-		}) },
+		{ title = L.UNOBTAINABLE_LABEL, items = CreateItems(conditions) },
 	};
 else
 	groups = {

@@ -21,40 +21,42 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 				questID = 61065,
 				groups = { i(180642) },	-- Cloudfeather Fledgling (PET!)
 			}),
-			o(355041, {		-- Cache of the Moon
-				description = "Combine the |cff1eff00Diary of the Night|r, |cff1eff00Gardener's Basket|r, |cff1eff00Gardener's Hammer|r, |cff1eff00Gardener's Flute|r, and |cff1eff00Gardener's Wand|r to create |cff0070ddTwinklestar's Gardening Toolkit|r. Take the toolkit to Twinklestar at |cFFFFFFFF63.8, 37.5|r. He will grant you the \"Moonsight\" buff, allowing you to see the treasure behind him.",
-				crs = { 171349 },	-- Twinklestar
-				coord = { 63.8, 37.5, ARDENWEALD },	-- Twinklestar & Treasure
-				questID = 61074,
-				cost = { { "i", 180753, 1 } },	-- Twinklestar's Gardening Toolkit
-				groups = {
-					i(180759, {	-- Diary of the Night
-						coord = { 39.0, 56.9, ARDENWEALD },
-					}),
-					i(180758, {	-- Gardener's Basket
-						coord = { 40.3, 52.6, ARDENWEALD },
-					}),
-					i(180756, {	-- Gardener's Flute
-						coord = { 38.4, 58.0, ARDENWEALD },
-					}),
-					i(180754, {	-- Gardener's Hammer
-						coord = { 39.7, 54.3, ARDENWEALD },
-					}),
-					i(180757, {	-- Gardener's Wand
-						coord = { 38.8, 60.1, ARDENWEALD },
-					}),
-					i(180753, {		-- Twinklestar's Gardening Toolkit
-						coord = { 63.8, 37.5, ARDENWEALD },
-						cost = {
-							{ "i", 180759, 1 },	-- Diary of the Night
-							{ "i", 180758, 1 },	-- Gardener's Basket
-							{ "i", 180756, 1 },	-- Gardener's Flute
-							{ "i", 180754, 1 },	-- Gardener's Hammer
-							{ "i", 180757, 1 },	-- Gardener's Wand
-						},
-					}),
-					i(180731),	-- Wildseed Cradle (MOUNT!)
-				},
+			header(HEADERS.Object, 355041, {	-- Cache of the Moon
+				o(355041, {		-- Cache of the Moon
+					description = "Combine the |cff1eff00Diary of the Night|r, |cff1eff00Gardener's Basket|r, |cff1eff00Gardener's Hammer|r, |cff1eff00Gardener's Flute|r, and |cff1eff00Gardener's Wand|r to create |cff0070ddTwinklestar's Gardening Toolkit|r. Take the toolkit to Twinklestar at |cFFFFFFFF63.8, 37.5|r. He will grant you the \"Moonsight\" buff, allowing you to see the treasure behind him.",
+					crs = { 171349 },	-- Twinklestar
+					coord = { 63.8, 37.5, ARDENWEALD },	-- Twinklestar & Treasure
+					questID = 61074,
+					cost = { { "i", 180753, 1 } },	-- Twinklestar's Gardening Toolkit
+					groups = {
+						i(180731),	-- Wildseed Cradle (MOUNT!)
+					},
+				}),
+				i(180759, {	-- Diary of the Night
+					coord = { 39.0, 56.9, ARDENWEALD },
+				}),
+				i(180758, {	-- Gardener's Basket
+					coord = { 40.3, 52.6, ARDENWEALD },
+				}),
+				i(180756, {	-- Gardener's Flute
+					coord = { 38.4, 58.0, ARDENWEALD },
+				}),
+				i(180754, {	-- Gardener's Hammer
+					coord = { 39.7, 54.3, ARDENWEALD },
+				}),
+				i(180757, {	-- Gardener's Wand
+					coord = { 38.8, 60.1, ARDENWEALD },
+				}),
+				i(180753, {		-- Twinklestar's Gardening Toolkit
+					coord = { 63.8, 37.5, ARDENWEALD },
+					cost = {
+						{ "i", 180759, 1 },	-- Diary of the Night
+						{ "i", 180758, 1 },	-- Gardener's Basket
+						{ "i", 180756, 1 },	-- Gardener's Flute
+						{ "i", 180754, 1 },	-- Gardener's Hammer
+						{ "i", 180757, 1 },	-- Gardener's Wand
+					},
+				}),
 			}),
 			o(355000, {		-- Cache of the Night
 				description = "You need to dispel the barrier with |cff0070ddFae Dreamcatcher|r, which you create by combining |cff1eff00Enchanted Bough|r, and |cff1eff00Fae Ornament|r, and |cff1eff00Raw Dream Fibers|r.",

@@ -641,6 +641,14 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				}),
 			}),
 			prof(TAILORING, {
+				-- #if AFTER BFA
+				n(56796, {	-- Angela Leifeld <Bandage Trainer>
+					coord = { 52.2, 45.4, STORMWIND_CITY },
+					timeline = { ADDED_4_3_0 },
+					races = ALLIANCE_ONLY,
+					groups = RETAIL_BANDAGE_TRAINER,
+				}),
+				-- #endif
 				n(1346, {	-- Georgio Bolero <Tailoring Trainer>
 					coords = {
 						-- #if AFTER CATA
@@ -682,9 +690,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4338, 60 } },	-- Mageweave Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7795, {	-- A Donation of Runecloth
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
@@ -696,9 +708,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 60 } },	-- Runecloth
 				races = ALLIANCE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7793, {	-- A Donation of Silk
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
@@ -710,9 +726,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4306, 60 } },	-- Silk Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7791, {	-- A Donation of Wool
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
@@ -724,9 +744,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2592, 60 } },	-- Wool Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(26190, {	-- A Fisherman's Feast
 				qg = 42288,	-- Robby Flay
@@ -868,7 +892,9 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				races = ALLIANCE_ONLY,
 				lockCriteria = { 1, "lvl", 61 },	-- either level or some HQT probably locks this... good luck
 				groups = {
-					i(183185),	-- Chromie's Scroll (A) (QI!)
+					objective(1, {	-- 0/1 Return to Stormwind
+						provider = { "i", 183185 },	-- Chromie's Scroll
+					}),
 				},
 			}),
 			q(47202, {	-- A Personal Message
@@ -892,7 +918,11 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				requireSkill = JEWELCRAFTING,
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
+					objective(2, {	-- 0/3 Timeless Nightstone
+						provider = { "i", 52098 },	-- Timeless Nightstone
+					}),
+				}),
 			}),
 			q(27106, {	-- A Villain Unmasked
 				sourceQuest = 27092,	-- Cataclysm in the Catacombs
@@ -901,6 +931,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				timeline = { ADDED_4_0_3, REMOVED_7_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(2, {	-- 0/1 Major Samuelson slain
+						providers = {
+							{ "n", 2439 },	-- Major Samuelson <Stormwind City Guard>
+							{ "n", 45014 },	-- Samuelson Unmasked
+						},
+						coord = { 85.0, 31.2, STORMWIND_CITY },
+					}),
 					i(63919),	-- Corruption-Seeking Chestguard
 					i(63918),	-- Detective's Shoulderplates
 					i(63920),	-- Treads of Revelation
@@ -954,10 +991,14 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 				maxReputation = { FACTION_STORMWIND, EXALTED },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 20 } },	-- Runecloth
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(62567, {	-- Adventurers Wanted: Chromie's Call
 				qg = 167032,	-- Chromie <Emissary of the Bronze Dragonflight>
@@ -1015,9 +1056,9 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				sourceQuest = 7642,	-- Collection of Goods
 				providers = {
 					{ "n", 928 },	-- Lord Grayson Shadowbreaker <Paladin Trainer>
-					{ "i", 18753 },	-- Arcanite Barding
 					{ "n", 14566 },	-- Ancient Equine Spirit
 				},
+				qi = 18753,	-- Arcanite Barding (PQI!)
 				coords = {
 					-- #if AFTER WRATH
 					{ 48.6, 50.0, STORMWIND_CITY },
@@ -1035,11 +1076,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 						qg = 2357,	-- Merideth Carlson <Horse Breeder>
 						coord = { 52.0, 55.6, HILLSBRAD_FOOTHILLS },
 						cost = {
-							{ "i", 13724, 20 },	-- Enriched Manna Biscuit
 							{ "g", 500000 },	-- 50g
 						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Enriched Manna Biscuit
+								cost = {{ "i", 13724, 20 }},	-- 20x Enriched Manna Biscuit
+							}),
 							objective(1, {	-- 0/1 Manna-Enriched Horse Feed
 								questID = 7643,	-- Ancient Equine Spirit
 								provider = { "i", 18775 },	-- Manna-Enriched Horse Feed
@@ -1193,6 +1236,11 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 				timeline = { ADDED_8_0_1 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(2, {	-- 0/1 Vision of Sailor's Memory
+						provider = { "n", 139645 },	-- Vision of Sailor's Memory
+					}),
+				},
 			}),
 			q(1640, {	-- Beat Bartleby
 				sourceQuest = 1639,	-- Bartleby the Drunk
@@ -1217,6 +1265,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				races = ALLIANCE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Precious Locket
+						provider = { "i", 58864 },	-- Precious Locket
+					}),
+					objective(2, {	-- 0/1 Royal Monkfish
+						provider = { "i", 58856 },	-- Royal Monkfish
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -1224,9 +1278,9 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				sourceQuest = 7643,	-- Ancient Equine Spirit
 				providers = {
 					{ "n", 14566 },	-- Ancient Equine Spirit
-					{ "i", 18792 },	-- Blessed Arcanite Barding
 					{ "n", 928 },	-- Lord Grayson Shadowbreaker <Paladin Trainer>
 				},
+				qi = 18792,	-- Blessed Arcanite Barding (PQI!)
 				coords = {
 					-- #if AFTER WRATH
 					{ 48.6, 50.0, STORMWIND_CITY },
@@ -1348,6 +1402,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coord = { 37.2, 56.4, STORMWIND_CITY },
 				timeline = { ADDED_4_0_3, REMOVED_7_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 The Black Bishop slain
+						provider = { "n", 44816 },	-- The Black Bishop
+						coord = { 51.0, 41.6, STORMWIND_CITY },
+					}),
+				},
 			}),
 			q(7642, {	-- Collection of Goods
 				sourceQuest = 7641,	-- The Work of Grimand Elmore
@@ -1362,15 +1422,25 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				timeline = { REMOVED_4_0_3 },
 				maps = { STRATHOLME },
 				cost = {
-					{ "i", 13180, 5 },	-- Stratholme Holy Water
-					{ "i", 8836, 10 },	-- Arthas' Tears
-					{ "i", 14047, 40 },	-- Runecloth
-					{ "i", 12360, 6 },	-- Arcanite Bar
 					{ "g", 1500000 },	-- 150g
 				},
 				classes = { PALADIN },
 				races = ALLIANCE_ONLY,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/5 Stratholme Holy Water
+						cost = {{ "i", 13180, 5 }},	-- 5x Stratholme Holy Water
+					}),
+					objective(2, {	-- 0/10 Arthas' Tears
+						cost = {{ "i", 8836, 10 }},	-- 10x Arthas' Tears
+					}),
+					objective(3, {	-- 0/40 Runecloth
+						cost = {{ "i", 14047, 40 }},	-- 40x Runecloth
+					}),
+					objective(4, {	-- 0/6 Arcanite Bar
+						cost = {{ "i", 12360, 6 }},	-- 6x Arcanite Bar
+					}),
+				},
 			}),
 			q(46274, {	-- Consoling the King
 				sourceQuest = 46272,	-- Summons to the Keep
@@ -1387,7 +1457,11 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				races = ALLIANCE_ONLY,
 				lockCriteria = { 1, "toyID", 122674 },	-- S.E.L.F.I.E. Camera MkII
 				groups = {
-					i(155832),	-- Pristine Crystal Shard (QI!)
+					objective(1, {	-- 0/1 Pristine Crystal Shard
+						provider = { "i", 155832 },	-- Pristine Crystal Shard
+						coord = { 12.0, 30.4, NORTHERN_STRANGLETHORN },
+						cr = 130598,	-- Crystal Spine Matriarch
+					}),
 					i(122661, {	-- S.E.L.F.I.E. Lens Upgrade Kit
 						timeline = { ADDED_6_1_0 },
 						groups = {
@@ -1404,6 +1478,10 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				races = ALLIANCE_ONLY,
 				classes = { DEMONHUNTER },
 				groups = {
+					objective(2, {	-- 0/5 Demons slain
+						provider = { "n", 100993 },	-- Felblade Assassin
+						coord = { 83.8, 34.0, STORMWIND_CITY },
+					}),
 					i(128959),	-- Seal of House Wrynn
 				},
 			}),
@@ -1414,6 +1492,10 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				timeline = { ADDED_7_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(3, {	-- 0/1 Destroy the Courtyard Legion Portal
+						provider = { "o", 246706 },	-- Demon Portal
+						coord = { 82.7, 28.2, STORMWIND_CITY },
+					}),
 					i(128959),	-- Seal of House Wrynn
 					i(138774),	-- Accolade of House Wrynn
 					i(138773),	-- Favor of House Wrynn
@@ -1525,7 +1607,11 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				requireSkill = JEWELCRAFTING,
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
+					objective(1, {	-- 0/10 Elemental Goo
+						provider = { "i", 52506 },	-- Elemental Goo
+					}),
+				}),
 			}),
 			q(5673, {	-- Elune's Grace [Stormwind City]
 				altQuests = {
@@ -1605,6 +1691,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coord = { 85.7, 31.6, STORMWIND_CITY },
 				timeline = { ADDED_4_0_3, REMOVED_7_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 65732,	-- Suspicious Badges (PQI!)
 			}),
 			q(58708, {	-- Fame Waits for Gnome One
 				qg = 162393,	-- Gila Crosswires
@@ -1694,7 +1781,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			}),
 			q(27675, {	-- Forged Documents
 				description = "After creating Forged Documents with Inscription, search the city for an NPC to accept them - the quest can end in a variety of different places.",
-				provider = { "i", 62056 },	-- Forged Documents
+				qs = 62056,	-- Forged Documents (QS!)
 				timeline = { ADDED_4_0_3 },
 				requireSkill = INSCRIPTION,
 				races = ALLIANCE_ONLY,
@@ -1768,11 +1855,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 				timeline = { REMOVED_4_0_3 },
 				maps = { LOCH_MODAN },
-				cost = { { "i", 2589, 10 } },	-- Linen Cloth
 				races = { HUMAN, GNOME },
 				classes = { MAGE },
 				lvl = 15,
 				groups = {
+					objective(1, {	-- 0/10 Linen Cloth
+						cost = {{ "i", 2589, 10 }},	-- 10x Linen Cloth
+					}),
 					objective(2, {	-- 0/6 Charged Rift Gem
 						providers = {
 							{ "i", 7249 },	-- Charged Rift Gem
@@ -1868,7 +1957,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				races = ALLIANCE_ONLY,
+				races = { HUMAN },
 				classes = { WARRIOR },
 				isBreadcrumb = true,
 				lvl = 20,
@@ -1963,6 +2052,9 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				races = ALLIANCE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/8 Hardened Walleye
+						provider = { "i", 58503 },	-- Hardened Walleye
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -2138,10 +2230,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 				timeline = { REMOVED_4_0_3 },
 				maps = { ELWYNN_FOREST },
-				cost = { { "i", 4306, 3 } },	-- Silk Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 16,
 				groups = {
+					objective(1, {	-- 0/3 Silk Cloth
+						cost = {{ "i", 4306, 3 }},	-- 3x Silk Cloth
+					}),
 					objective(2, {	-- 0/2 Clara's Fresh Apple
 						providers = {
 							{ "i",   8683 },	-- Clara's Fresh Apple
@@ -2216,18 +2310,35 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				timeline = { ADDED_10_0_2 },
 				races = { DRACTHYR_ALLIANCE },
 				classes = { EVOKER },
+				groups = {
+					objective(1, {	-- 0/1 Speak to Knight-Captain Sanine
+						provider = { "n", 190956 },	-- Knight-Captain Sanine <Veteran of the Fourth War>
+						coord = { 45.0, 62.8, STORMWIND_CITY },
+					}),
+					objective(3, {	-- 0/1 Speak to a Teldrassil Refugee
+						providers = {
+							{ "n", 187459 },	-- Theridran
+							{ "n", 194423 },	-- Sylista <Stable Master>
+							{ "n", 194422 },	-- Telonis <Leatherworking Trainer>
+							{ "n", 194424 },	-- Shailiea
+						},
+						coord = { 40.8, 62.2, STORMWIND_CITY },
+					}),
+				},
 			}),
 			q(32470, {	-- Light Camera Action (A)
 				qg = 16908,	-- Arielle Snapflash
 				coord = { 61.2, 22.8, STORMWIND_CITY },
 				timeline = { ADDED_7_3_5 },
-				cost = { { "i", 4406, 1 } },	-- Standard Scope
 				races = ALLIANCE_ONLY,
 				lockCriteria = { 1, "toyID", 122674 },	-- S.E.L.F.I.E. Camera MkII
 				groups = {
 					objective(1, {	-- 0/1 Iron Box
 						provider = { "i", 155856 },	-- Iron Box
 						coord = { 68.1, 66.9, STORMWIND_CITY },
+					}),
+					objective(2, {	-- 0/1 Standard Scope
+						cost = {{ "i", 4406, 1 }},	-- Standard Scope
 					}),
 					objective(3, {	-- 0/1 Russet Belt
 						provider = { "i", 3593 },	-- Russet Belt
@@ -2282,6 +2393,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coord = { 18.8, 42.6, STORMWIND_CITY },
 				timeline = { ADDED_7_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(3, {	-- 0/1 Speak with Genn Greymane
+						provider = { "n", 96663 },	-- Genn Greymane
+						coord = { 18.6, 50.8, STORMWIND_CITY },
+					}),
+				},
 			}),
 			q(1941, {	-- Manaweave Robe
 				sourceQuest = 1921,	-- Gathering Materials
@@ -2453,6 +2570,24 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				timeline = { ADDED_4_0_3, REMOVED_7_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/5 Missing Parts
+						providers = {
+							{ "i", 60757 },	-- Missing Parts
+							{ "o", 205144 },	-- Missing Parts
+						},
+						coords = {
+							{ 27.4, 14.2, STORMWIND_CITY },
+							{ 27.4, 20.6, STORMWIND_CITY },
+							{ 27.4, 24.2, STORMWIND_CITY },
+							{ 27.4, 31.4, STORMWIND_CITY },
+							{ 28.4, 7.1, STORMWIND_CITY },
+							{ 28.4, 28.2, STORMWIND_CITY },
+							{ 28.4, 38.4, STORMWIND_CITY },
+							{ 28.9, 34.2, STORMWIND_CITY },
+							{ 29.3, 39.5, STORMWIND_CITY },
+							{ 29.4, 22.4, STORMWIND_CITY },
+						},
+					}),
 					i(63927),	-- Machine-Linker Girdle
 					i(63926),	-- Reconstructing Hauberk
 					i(63925),	-- Scavenger Bracers
@@ -2487,7 +2622,11 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				requireSkill = JEWELCRAFTING,
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
+					objective(2, {	-- 0/3 Solid Zephyrite
+						provider = { "i", 52086 },	-- Solid Zephyrite
+					}),
+				}),
 			}),
 			q(25155, {	-- Ogrezonians in the Mood
 				qg = 50480,	-- Isabel Jones
@@ -2496,7 +2635,11 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				requireSkill = JEWELCRAFTING,
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				groups = JEWELCRAFTING_AWARD_GROUPS,
+				groups = appendGroups(JEWELCRAFTING_AWARD_GROUPS, {
+					objective(2, {	-- 0/3 Jagged Jasper
+						provider = { "i", 52121 },	-- Jagged Jasper
+					}),
+				}),
 			}),
 			q(6187, {	-- Order Must Be Restored
 				sourceQuest = 6186,	-- The Blightcaller Cometh
@@ -2678,9 +2821,16 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				timeline = { ADDED_8_3_0 },
 				races = ALLIANCE_ONLY,
 				groups = {
-					o(344604, {	-- Fearbreaker
+					objective(1, {	-- 0/1 Walk with Magni
+						provider = { "n", 154532 },	-- Magni Bronzebeard <The Speaker>
+						coord = { 87.4, 35.2, STORMWIND_CITY },
+					}),
+					objective(2, {	-- 0/1 Fearbreaker
+						providers = {
+							{ "i", 175151 },	-- Fearbreaker
+							{ "o", 344604 },	-- Fearbreaker
+						},
 						coord = { 87.6, 35.1, STORMWIND_CITY },
-						groups = { i(175151) },	-- Fearbreaker (QI!)
 					}),
 				},
 			}),
@@ -2853,7 +3003,6 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			}),
 			q(579, {	-- Stormwind Library
 				qg = 2504,	-- Donyal Tovald <Librarian>
-				qi = 3898,	-- Library Scrip
 				coords = {
 					-- #if AFTER WRATH
 					{ 84.6, 24.2, STORMWIND_CITY },
@@ -2865,6 +3014,9 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Library Scrip
+						provider = { "i", 3898 },	-- Library Scrip
+					}),
 					i(3899),	-- Legends of the Gurubashi, Volume 3
 					i(2154),	-- The Story of Morgan Ladimore
 				},
@@ -2986,8 +3138,10 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Incubus slain
-						provider = { "n", 185335 },	-- Summoned Incubus
-						cost = { { "i", 190186, 1 } },	-- Wooden Figurine
+						providers = {
+							{ "n", 185335 },	-- Summoned Incubus
+							{ "i", 190186 },	-- Wooden Figurine
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(713),	-- Summon Incubus
@@ -3012,8 +3166,10 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Succubus slain
-						provider = { "n", 5677 },	-- Summoned Succubus
-						cost = { { "i", 6913, 1 } },	-- Heartswood Core
+						providers = {
+							{ "n", 5677 },	-- Summoned Succubus
+							{ "i", 6913 },	-- Heartswood Core
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(712),	-- Summon Succubus
@@ -3037,8 +3193,10 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Voidwalker slain
-						provider = { "n", 5676 },	-- Summoned Voidwalker
-						cost = { { "i", 6928, 1 } },	-- Bloodstone Choker
+						providers = {
+							{ "n", 5676 },	-- Summoned Voidwalker
+							{ "i", 6928 },	-- Bloodstone Choker
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(697),	-- Summon Voidwalker
@@ -3078,13 +3236,17 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 12800, 1 },	-- Azerothian Diamond
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-				},
 				classes = { PALADIN },
 				races = ALLIANCE_ONLY,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Azerothian Diamond
+						cost = {{ "i", 12800, 1 }},	-- Azerothian Diamond
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+				},
 			}),
 			q(28826, {	-- The Eye of the Storm
 				sourceQuest = 28825,	-- A Personal Summons
@@ -3106,8 +3268,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coord = { 19.8, 34.9, STORMWIND_CITY },
 				timeline = { ADDED_7_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 132251,	-- Letter to Anduin (PQI!)
 				groups = {
-					i(132251),	-- Letter to Anduin (QI!)
+					objective(1, {	-- 0/1 Ride a gryphon to Stormwind Keep
+						provider = { "n", 100696 },	-- Gilnean Gryphon
+						coord = { 21.2, 33.8, STORMWIND_CITY },
+					}),
 				},
 			}),
 			q(6182, {	-- The First and the Last
@@ -3175,6 +3341,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				races = ALLIANCE_ONLY,
 				isDaily = true,
 				groups = JEWELCRAFTING_AWARD_GROUPS,
+				qi = 52507,	-- Stardust No. 2 (PQI!)
 			}),
 			heroscall(q(40519, {	-- The Legion Returns (Alliance)
 				provider = { "n", 167032 },	-- Chromie <Emissary of the Bronze Dragonflight>
@@ -3334,6 +3501,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 				timeline = { ADDED_8_0_1 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Speak with Lady Jaina Proudmoore
+						provider = { "n", 120590 },	-- Lady Jaina Proudmoore
+						coord = { 22.8, 24.8, STORMWIND_CITY },
+					}),
+				},
 			}),
 			q(27072, {	-- The Old Barracks
 				sourceQuest = 28807,	-- Expert Opinion
@@ -3341,6 +3514,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coord = { 81.2, 63.2, STORMWIND_CITY },
 				timeline = { ADDED_4_0_3, REMOVED_7_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/6 Crazed Cultist slain
+						provider = { "n", 44814 },	-- Crazed Cultist
+						coord = { 36.4, 57.6, STORMWIND_CITY },
+					}),
+				},
 			}),
 			q(2758, {	-- The Origins of Smithing
 				qg = 7798,	-- Hank the Hammer
@@ -3352,12 +3531,14 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 6040, 6 } },	-- Golden Scale Bracers
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				races = ALLIANCE_ONLY,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/6 Golden Scale Bracers
+						cost = {{ "i", 6040, 6 }},	-- 6x Golden Scale Bracers
+					}),
 					i(9367, {	-- Plans: Golden Scale Gauntlets (RECIPE!)
 						-- #if BEFORE 4.0.3
 						description = "This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",
@@ -3495,10 +3676,14 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2589, 10 } },	-- Linen Cloth
 				races = { HUMAN },
 				classes = { PALADIN },
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/10 Linen Cloth
+						cost = {{ "i", 2589, 10 }},	-- 10x Linen Cloth
+					}),
+				},
 			}),
 			q(1780, {	-- The Tome of Divinity (6/10)
 				sourceQuest = 1644,	-- The Tome of Divinity (5/10)
@@ -3781,10 +3966,6 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					-- #endif
 				},
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 3372, 1 },	-- Leaded Vial
-					{ "i", 4371, 1 },	-- Bronze Tube
-				},
 				races = ALLIANCE_ONLY,
 				classes = { ROGUE },
 				lvl = 20,
@@ -3802,6 +3983,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 							1302,	-- Bernard Gump <Florist>
 							1303,	-- Felicia Gump <Herbalism Supplies>
 						},
+					}),
+					objective(2, {	-- 0/1 Leaded Vial
+						cost = {{ "i", 3372, 1 }},	-- Leaded Vial
+					}),
+					objective(3, {	-- 0/1 Bronze Tube
+						cost = {{ "i", 4371, 1 }},	-- Bronze Tube
 					}),
 					objective(4, {	-- 0/1 Spool of Light Chartreuse Silk Thread
 						providers = {
@@ -3867,6 +4054,22 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				timeline = { ADDED_7_0_3 },
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(4, {	-- 0/1 Warmed up with a duel
+						providers = {
+							{ "n", 108722 },	-- Ramall Trueoak
+							{ "n", 108744 },	-- Tessa Wybroff
+							{ "n", 108748 },	-- Audra Stoneshield
+							{ "n", 108752 },	-- Ciarra Neil
+							{ "n", 108756 },	-- Navea the Purifier
+							{ "n", 108765 },	-- Seona Fireweaver
+							{ "n", 113544 },	-- Neejala
+							{ "n", 113946 },	-- Karn Steelhoof
+							{ "n", 113950 },	-- Lonan
+							{ "n", 113954 },	-- Argonis Solheart
+							{ "n", 113959 },	-- Shappa
+							{ "n", 108723 },	-- Kihra
+						},
+					}),
 					i(138450),	-- Signet of Stormwind
 				},
 			}),
@@ -3992,9 +4195,9 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 									tw = "考古學家的推車",
 								},
 							}) },
+							{ "i", 190308 },	-- Burning Torch
 						},
 						coord = { 26.0, 22.0, ASHENVALE },
-						cost = { { "i", 190308, 1 } },	-- Burning Torch
 					}),
 					i(190308, {	-- 0/1 Burning Torch
 						description = "You can light the torch using a campfire. If you don't have the cooking skill (or mats), you can go to the campfire near Talen at 15,31. Once lit, toss the torch on to the Archaeologist's Cart.",
@@ -5040,6 +5243,9 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 				description = "Elly is walking around in the Tavern.",
 				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					1179,	-- Ice Cold Milk
+				}},
 			}),
 			n(5483, {	-- Erika Tate <Cooking Supplies> [TBC+] / Erika Tate <Cooking Supplier>
 				coords = {
@@ -5495,8 +5701,6 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coord = { 74.8, 67.6, STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				u = REMOVED_FROM_GAME,
-				groups = {
-				},
 			}),
 			-- #endif
 			n(1295, {	-- Lara Moore <Leather Armor Merchant>

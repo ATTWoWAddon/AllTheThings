@@ -57,11 +57,12 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 						}),
 						objective(3, {	-- 0/1 Irradiated Gear
 							provider = { "i", 72574 },	-- Irradiated Gear
+							cr = 17796,	-- Mekgineer Steamrigger
 						}),
 					},
 				}),
 				q(9764, {	-- Orders from Lady Vashj
-					provider = { "i", 24367 },	-- Orders from Lady Vashj
+					qs = 24367,	-- Orders from Lady Vashj (QS!)
 					timeline = { REMOVED_4_3_0 },
 					maps = { ZANGARMARSH },
 					lvl = lvlsquish(67, 67, 20),
@@ -98,6 +99,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- 0/1 Vial of Underworld Loam
 							provider = { "i", 30828 },	-- Vial of Underworld Loam
+							cr = 17797,	-- Hydromancer Thespia
 						}),
 					},
 				}),

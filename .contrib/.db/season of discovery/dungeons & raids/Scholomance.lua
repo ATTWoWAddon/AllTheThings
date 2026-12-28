@@ -173,18 +173,18 @@ local SCHOLOMANCE_LEGACY_DATA = {
 				lvl = 55,
 				groups = {
 					objective(1, {	-- 0/1 Unfinished Skeleton Key
-						provider = { "i", 14645 },	-- Unfinished Skeleton Key
-						coord = { 49.6, 47.6, UNGORO_CRATER },
-						cost = {
-							{ "i", 14644, 1 },	-- Skeleton Key Mold
-							{ "i", 12359, 2 },	-- Thorium Bar
+						providers = {
+							{ "i", 14645 },	-- Unfinished Skeleton Key
+							{ "i", 14644 },	-- Skeleton Key Mold
 						},
+						cost = {{ "i", 12359, 2 }},	-- 2x Thorium Bar
+						coord = { 49.6, 47.6, UNGORO_CRATER },
 					}),
 				},
 			},
 			q(5582, {	-- Healthy Dragon Scale
 				sourceQuest = 5529,	-- Plagued Hatchlings
-				provider = { "i", 13920 },	-- Healthy Dragon Scale
+				qs = 13920,	-- Healthy Dragon Scale (QS!)
 				maxReputation = { FACTION_ARGENT_DAWN, EXALTED },
 				repeatable = true,
 				lvl = 55,
@@ -226,8 +226,10 @@ local SCHOLOMANCE_LEGACY_DATA = {
 				lvl = 60,
 				groups = {
 					objective(1, {	-- 0/1 Charger's Redeemed Soul
-						provider = { "i", 18799 },	-- Charger's Redeemed Soul
-						cost = { { "i", 18749, 1 } },	-- Charger's Lost Soul
+						providers = {
+							{ "i", 18799 },	-- Charger's Redeemed Soul
+							{ "i", 18749 },	-- Charger's Lost Soul
+						},
 						crs = {
 							14516,	-- Death Knight Darkreaver
 							14568,	-- Darkreaver's Fallen Charger
@@ -254,13 +256,17 @@ local SCHOLOMANCE_LEGACY_DATA = {
 				qg = 13417,	-- Sagorne Creststrider
 				coord = { 39.2, 48.4, ORGRIMMAR },
 				timeline = { ADDED_1_4_0 },
-				cost = {
-					{ "i", 12800, 1 },	-- Azerothian Diamond
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-				},
 				classes = { SHAMAN },
 				races = HORDE_ONLY,
 				lvl = 58,
+				groups = {
+					objective(1, {	-- 0/1 Azerothian Diamond
+						cost = {{ "i", 12800, 1 }},	-- Azerothian Diamond
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+				},
 			}),
 			q(5463, {	-- Menethil's Gift (1/2)
 				description = "Take the Keepsake to the symbol on the floor in Baron Rivendare's room in Stratholme.",
@@ -273,10 +279,8 @@ local SCHOLOMANCE_LEGACY_DATA = {
 			}),
 			q(5464, {	-- Menethil's Gift (2/2)
 				sourceQuest = 5463,	-- Menethil's Gift (1/2)
-				providers = {
-					{ "o", 176631 },	-- Menethil's Gift
-					{ "i", 13624 },	-- Soulbound Keepsake
-				},
+				provider = { "o", 176631 },	-- Menethil's Gift
+				qi = 13624,	-- Soulbound Keepsake (PQI!)
 				maps = { STRATHOLME },
 				lvl = 57,
 			}),
@@ -393,10 +397,10 @@ local SCHOLOMANCE_LEGACY_DATA = {
 			})),
 			q(5462, {	-- The Dying, Ras Frostwhisper
 				sourceQuest = 5461,	-- The Human, Ras Frostwhisper
-				providers = {
-					{ "n", 11286 },	-- Magistrate Marduke
-					{ "i", 13544 },	-- Spectral Essence
-					{ "i", 13585 },	-- Keepsake of Remembrance
+				qg = 11286,	-- Magistrate Marduke
+				qis = {
+					13544,	-- Spectral Essence
+					13585,	-- Keepsake of Remembrance
 				},
 				coord = { 70.6, 74.1, WESTERN_PLAGUELANDS },
 				lvl = 57,

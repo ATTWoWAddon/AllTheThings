@@ -830,10 +830,14 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					5524,	-- Chromatic Mantle of the Dawn
 				},
 				minReputation = { FACTION_ARGENT_DAWN, EXALTED },	-- Argent Dawn
-				cost = { { "i", 12844, 25 } },	-- Argent Dawn Valor Token
 				timeline = { REMOVED_4_0_3 },
 				lvl = 55,
 				sym = {{ "select", "itemID", 18182 }},	-- Chromatic Mantle of the Dawn
+				groups = {
+					objective(1, {	-- 0/25 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 25 }},	-- Argent Dawn Valor Token
+					}),
+				},
 			},
 			q(5092, {	-- Clear the Way
 				sourceQuests = {
@@ -915,11 +919,13 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					qg = 10839,	-- Argent Officer Garush
 					coord = { 83.2, 68.4, TIRISFAL_GLADES },
 				}),
-				cost = { { "i", 12843, 1 } },	-- Corruptor's Scourgestone
 				timeline = { REMOVED_4_0_3 },
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/1 Corruptor's Scourgestone
+						cost = {{ "i", 12843, 1 }},	-- Corruptor's Scourgestone
+					}),
 					i(12844, {	-- Argent Dawn Valor Token
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -937,7 +943,28 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 							{ "i",  12638 },	-- Andorhal Watch
 							{ "o", 175802 },	-- Small Lockbox
 						},
-						coord = { 41.3, 69.8, WESTERN_PLAGUELANDS },
+						coords = {
+							{ 38.3, 69.6, WESTERN_PLAGUELANDS },
+							{ 38.9, 68.1, WESTERN_PLAGUELANDS },
+							{ 40.3, 68.2, WESTERN_PLAGUELANDS },
+							{ 40.4, 66.4, WESTERN_PLAGUELANDS },
+							{ 40.9, 67.2, WESTERN_PLAGUELANDS },
+							{ 41.3, 69.8, WESTERN_PLAGUELANDS },
+							{ 41.8, 73.4, WESTERN_PLAGUELANDS },
+							{ 41.9, 72.3, WESTERN_PLAGUELANDS },
+							{ 42.3, 68.8, WESTERN_PLAGUELANDS },
+							{ 42.7, 69.7, WESTERN_PLAGUELANDS },
+							{ 42.8, 73.9, WESTERN_PLAGUELANDS },
+							{ 42.9, 68.4, WESTERN_PLAGUELANDS },
+							{ 43.5, 73.6, WESTERN_PLAGUELANDS },
+							{ 44.7, 70.4, WESTERN_PLAGUELANDS },
+							{ 44.8, 72.8, WESTERN_PLAGUELANDS },
+							{ 45.0, 65.8, WESTERN_PLAGUELANDS },
+							{ 45.1, 73.7, WESTERN_PLAGUELANDS },
+							{ 46.4, 73.1, WESTERN_PLAGUELANDS },
+							{ 46.7, 66.4, WESTERN_PLAGUELANDS },
+							{ 48.7, 69.7, WESTERN_PLAGUELANDS },
+						},
 					}),
 					i(12650),	-- Attuned Dampener
 				},
@@ -955,7 +982,28 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 							{ "i",  12638 },	-- Andorhal Watch
 							{ "o", 175802 },	-- Small Lockbox
 						},
-						coord = { 41.3, 69.8, WESTERN_PLAGUELANDS },
+						coords = {
+							{ 38.3, 69.6, WESTERN_PLAGUELANDS },
+							{ 38.9, 68.1, WESTERN_PLAGUELANDS },
+							{ 40.3, 68.2, WESTERN_PLAGUELANDS },
+							{ 40.4, 66.4, WESTERN_PLAGUELANDS },
+							{ 40.9, 67.2, WESTERN_PLAGUELANDS },
+							{ 41.3, 69.8, WESTERN_PLAGUELANDS },
+							{ 41.8, 73.4, WESTERN_PLAGUELANDS },
+							{ 41.9, 72.3, WESTERN_PLAGUELANDS },
+							{ 42.3, 68.8, WESTERN_PLAGUELANDS },
+							{ 42.7, 69.7, WESTERN_PLAGUELANDS },
+							{ 42.8, 73.9, WESTERN_PLAGUELANDS },
+							{ 42.9, 68.4, WESTERN_PLAGUELANDS },
+							{ 43.5, 73.6, WESTERN_PLAGUELANDS },
+							{ 44.7, 70.4, WESTERN_PLAGUELANDS },
+							{ 44.8, 72.8, WESTERN_PLAGUELANDS },
+							{ 45.0, 65.8, WESTERN_PLAGUELANDS },
+							{ 45.1, 73.7, WESTERN_PLAGUELANDS },
+							{ 46.4, 73.1, WESTERN_PLAGUELANDS },
+							{ 46.7, 66.4, WESTERN_PLAGUELANDS },
+							{ 48.7, 69.7, WESTERN_PLAGUELANDS },
+						},
 					}),
 					i(12650),	-- Attuned Dampener
 				},
@@ -968,13 +1016,19 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				provider = { "o", 177289 },	-- Scourge Cauldron
 				coord = { 46.2, 52.0, WESTERN_PLAGUELANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13356, 5 },	-- Somatic Intensifier
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/5 Somatic Intensifier
+						cost = {{ "i", 13356, 5 }},	-- 5x Somatic Intensifier
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			q(9444, {	-- Defiling Uther's Tomb
 				sourceQuest = 9443,	-- The So-Called Mark of the Lightbringer
@@ -1033,13 +1087,19 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				provider = { "o", 176361 },	-- Scourge Cauldron
 				coord = { 37.2, 56.9, WESTERN_PLAGUELANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13357, 6 },	-- Osseous Agitator
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/6 Osseous Agitator
+						cost = {{ "i", 13357, 6 }},	-- 6x Osseous Agitator
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			q(26933, {	-- Foes Before Hoes
 				sourceQuest = 26931,	-- Foxes and Hounds
@@ -1087,13 +1147,19 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				provider = { "o", 176392 },	-- Scourge Cauldron
 				coord = { 62.5, 58.6, WESTERN_PLAGUELANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13354, 4 },	-- Ectoplasmic Resonator
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/4 Ectoplasmic Resonator
+						cost = {{ "i", 13354, 4 }},	-- 4x Ectoplasmic Resonator
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			q(27053, {	-- Gahrron's Withering Cauldron
 				sourceQuests = {
@@ -1152,18 +1218,17 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 			q(5050, {	-- Good Luck Charm
 				allianceQuestData = {
 					qg = 3520,	-- Ol' Emma
-					qi = 12721,	-- Good Luck Half-Charm (QI!)
 					sourceQuest = 5048,	-- Good Natured Emma
 					coord = { 52.4, 41.8, STORMWIND_CITY },
 				},
 				hordeQuestData = {
 					qg = 8403,	-- Jeremiah Payson <Cockroach Vendor>
-					qi = 12721,	-- Good Luck Half-Charm (QI!)
 					sourceQuest = 5049,	-- The Jeremiah Blues
 					coord = { 67.4, 43.8, UNDERCITY },
 				},
 				timeline = { REMOVED_4_0_3 },
 				lvl = 50,
+				qi = 12721,	-- Good Luck Half-Charm (PQI!)
 			}),
 			q(5048, {	-- Good Natured Emma
 				sourceQuest = 5022,	-- Better Late Than Never (2/2) [A]
@@ -1231,11 +1296,13 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					qg = 10839,	-- Argent Officer Garush
 					coord = { 83.2, 68.4, TIRISFAL_GLADES },
 				}),
-				cost = { { "i", 12841, 10 } },	-- Invader's Scourgestones
 				timeline = { REMOVED_4_0_3 },
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/10 Invader's Scourgestones
+						cost = {{ "i", 12841, 10 }},	-- Invader's Scourgestones
+					}),
 					i(12844, {	-- Argent Dawn Valor Token
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -1356,9 +1423,13 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					coord = { 83.2, 68.2, TIRISFAL_GLADES },
 				}),
 				minReputation = { FACTION_ARGENT_DAWN, REVERED },	-- Argent Dawn
-				cost = { { "i", 12844, 10 } },	-- Argent Dawn Valor Token
 				timeline = { REMOVED_4_0_3 },
 				lvl = 55,
+				groups = {
+					objective(1, {	-- 0/10 Argent Dawn Valor Token
+						cost = {{ "i", 12844, 10 }},	-- Argent Dawn Valor Token
+					}),
+				},
 			},
 			q(27017, {	-- Memories from a Lost Past
 				sourceQuest = 26957,	-- The Long Trip Home
@@ -1401,11 +1472,13 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					qg = 10839,	-- Argent Officer Garush
 					coord = { 83.2, 68.4, TIRISFAL_GLADES },
 				}),
-				cost = { { "i", 12840, 20 } },	-- Minion's Scourgestone
 				timeline = { REMOVED_4_0_3 },
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/20 Minion's Scourgestone
+						cost = {{ "i", 12840, 20 }},	-- Minion's Scourgestone
+					}),
 					i(12844, {	-- Argent Dawn Valor Token
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -1455,10 +1528,14 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				coord = { 83.2, 71.2, TIRISFAL_GLADES },
 				timeline = { ADDED_2_0_1, REMOVED_4_0_3 },
 				maps = { UNDERCITY },
-				cost = { { "i", 12840, 20 } },	-- Minion's Scourgestone
 				classes = { PALADIN },
 				races = HORDE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Minion's Scourgestone
+						cost = {{ "i", 12840, 20 }},	-- 20x Minion's Scourgestone
+					}),
+				},
 			}),
 			q(27011, {	-- Redpine Thievery
 				sourceQuest = 27013,	-- Too Close for Comfort
@@ -1537,12 +1614,10 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 			},
 			q(27057, {	-- Return to the Stead
 				sourceQuest = 27053,	-- Gahrron's Withering Cauldron
-				providers = {
-					{ "o", 176392 },	-- Scourge Cauldron
-					{ "i",  13193 },	-- Filled Gahrron's Withering Bottle
-				},
+				provider = { "o", 176392 },	-- Scourge Cauldron
 				coord = { 62.5, 58.5, WESTERN_PLAGUELANDS },
 				timeline = { ADDED_4_0_3 },
+				qi = 13193,	-- Filled Gahrron's Withering Bottle (PQI!)
 			}),
 			q(5096, {	-- Scarlet Diversions
 				sourceQuests = {
@@ -2290,9 +2365,11 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Good Luck Charm
 						provider = { "i", 12723 },	-- Good Luck Charm
+					}),
+					i(12723, {	-- Good Luck Charm (QI!)
 						cost = {
-							{ "i", 12721, 1 },	-- Good Luck Half-Charm
-							{ "i", 12722, 1 },	-- Good Luck Other-Half-Charm
+							{ "i", 12721, 1 },	-- 1x Good Luck Half-Charm
+							{ "i", 12722, 1 },	-- 1x Good Luck Other-Half-Charm
 						},
 					}),
 					i(13473),	-- Felstone Good Luck Charm
@@ -2518,13 +2595,19 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				provider = { "o", 176393 },	-- Scourge Cauldron
 				coord = { 53.0, 65.7, WESTERN_PLAGUELANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 13320, 1 },	-- Arcane Quickener
-					{ "i", 13356, 5 },	-- Somatic Intensifier
-					{ "i", 14047, 4 },	-- Runecloth
-				},
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Arcane Quickener
+						cost = {{ "i", 13320, 1 }},	-- Arcane Quickener
+					}),
+					objective(2, {	-- 0/5 Somatic Intensifier
+						cost = {{ "i", 13356, 5 }},	-- 5x Somatic Intensifier
+					}),
+					objective(3, {	-- 0/4 Runecloth
+						cost = {{ "i", 14047, 4 }},	-- 4x Runecloth
+					}),
+				},
 			}),
 			q(26953, {	-- Zen'Kiki, the Druid
 				qg = 44456,	-- Adrine Towhide

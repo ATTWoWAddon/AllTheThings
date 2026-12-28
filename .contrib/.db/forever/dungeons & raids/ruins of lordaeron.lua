@@ -192,12 +192,13 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 			q(97292, {	-- Unending Torment (5/5)
 				sourceQuest = 97291,	-- Unending Torment (4/5)
 				qg = 2055,	-- Master Apothecary Faranell <Royal Apothecary Society>
-				qi = 281327,	-- Hissing Serum (PQI!)
 				coord = { 48.4, 69.4, MAP.UNDERCITY },
 				races = HORDE_ONLY,
 				lvl = 16,
 				groups = {
-					objective(1),	-- 0/1 Hissing Serum administered
+					objective(1, {	-- 0/1 Hissing Serum administered
+						provider = { "i", 281327 },	-- Hissing Serum
+					}),
 				},
 			}),
 		}),
@@ -212,12 +213,15 @@ instanceroot(2999, {	-- Ruins of Lordaeron
 		}),
 		n(TREASURES, {
 			o(614679, {	-- Crest of Lordaeron
-				i(268579, {	-- Crest of Lordaeron (QS!)
-					races = ALLIANCE_ONLY,
-				}),
-				i(275521, {	-- Crest of Lordaeron (QS!)
-					races = HORDE_ONLY,
-				}),
+				description = "Found in one of these spots, random per instance:\n\n- Top of the east tower, left of the doors. Enter it from the alley at the dungeon entrance.\n- Inside the closed crypt next to that tower. Opening it can spawn a banshee.\n- Top of the west tower, left of the doors, by the Abandoned's courtyard.\n- Bottom of the northwest tower, by the split staircase.\n- The gazebo in the far northwest, where Bjork patrols.",
+				groups = {
+					i(268579, {	-- Crest of Lordaeron (QS!)
+						races = ALLIANCE_ONLY,
+					}),
+					i(275521, {	-- Crest of Lordaeron (QS!)
+						races = HORDE_ONLY,
+					}),
+				},
 			}),
 		}),
 		n(ZONE_DROPS, {

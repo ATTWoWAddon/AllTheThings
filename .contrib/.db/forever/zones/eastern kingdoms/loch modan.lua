@@ -98,10 +98,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 			}),
 			q(199, {	-- A Dark Threat Looms (2/7)
 				sourceQuest = 250,	-- A Dark Threat Looms (1/7)
-				providers = {
-					{ "o", 257 },	-- Suspicious Barrel
-					{ "i", 2563 },	-- Strange Smelling Powder
-				},
+				provider = { "o", 257 },	-- Suspicious Barrel
+				qi = 2563,	-- Strange Smelling Powder (PQI!)
 				coord = { 56.1, 13.3, MAP.LOCH_MODAN },
 				races = ALLIANCE_ONLY,
 				lvl = 16,
@@ -284,8 +282,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/3 Vessel of Dragon's Blood
-						provider = { "i", 7867 },	-- Vessel of Dragon's Blood
-						cost = {{ "i", 7866, 1 }},	-- Empty Thaumaturgy Vessel
+						providers = {
+							{ "i", 7867 },	-- Vessel of Dragon's Blood
+							{ "i", 7866 },	-- Empty Thaumaturgy Vessel
+						},
 						cr = 2726,	-- Scorched Guardian
 					}),
 					i(7870, {	-- Thaumaturgy Vessel Lockbox
@@ -422,7 +422,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/5 Crocolisk Meat
-						cost = {{ "i", 2924, 5 }},	-- Crocolisk Meat
+						cost = {{ "i", 2924, 5 }},	-- 5x Crocolisk Meat
 						crs = {
 							5053,	-- Deviate Crocolisk
 							2476,	-- Large Loch Crocolisk
@@ -628,11 +628,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 				coord = { 34.0, 46.6, LOCH_MODAN },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				maps = { ARATHI_HIGHLANDS },
-				cost = {{ "i", 2841, 10 }},	-- Bronze Bar
 				requireSkill = MINING,
 				races = ALLIANCE_ONLY,
 				lvl = 15,
 				groups = {
+					objective(1, {	-- 0/10 Bronze Bar
+						cost = {{ "i", 2841, 10 }},	-- 10x Bronze Bar
+					}),
 					i(3576),	-- Tin Bar
 				},
 			}),
@@ -810,15 +812,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 			q(418, {	-- Thelsamar Blood Sausages
 				qg = 1963,	-- Vidra Hearthstove
 				coord = { 34.8, 49.3, MAP.LOCH_MODAN },
-				cost = {
-					{ "i", 3172, 3 },	-- Boar Intestines
-					{ "i", 3173, 3 },	-- Bear Meat
-					{ "i", 3174, 3 },	-- Spider Ichor
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 7,
 				sym = {{ "select", "itemID", 3220 }},	-- Blood Sausage
 				groups = {
+					objective(1, {	-- 0/3 Boar Intestines
+						cost = {{ "i", 3172, 3 }},	-- 3x Boar Intestines
+					}),
+					objective(2, {	-- 0/3 Bear Meat
+						cost = {{ "i", 3173, 3 }},	-- 3x Bear Meat
+					}),
+					objective(3, {	-- 0/3 Spider Ichor
+						cost = {{ "i", 3174, 3 }},	-- 3x Spider Ichor
+					}),
 					i(3679),	-- Recipe: Blood Sausage (RECIPE!)
 				},
 			}),
@@ -932,6 +938,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 					i(2284),	-- Rat Cloth Cloak
 					i(6195),	-- Wax-polished Armor
 				},
+			}),
+			n(210107, {	-- Kackle
+				coords = {
+					{ 49.8, 60.4, MAP.LOCH_MODAN },
+					{ 50.2, 53.8, MAP.LOCH_MODAN },
+					{ 52.8, 56.8, MAP.LOCH_MODAN },
+					{ 54.4, 52.4, MAP.LOCH_MODAN },
+					{ 55.6, 57.0, MAP.LOCH_MODAN },
+					{ 57.2, 64.4, MAP.LOCH_MODAN },
+					{ 58.0, 56.0, MAP.LOCH_MODAN },
+				},
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				isBounty = true,
 			}),
 			n(2476, {	-- Large Loch Crocolisk
 				coords = {
@@ -1150,6 +1169,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 				sym = {{ "select", "itemID",
 					2946,	-- Balanced Throwing Dagger
 					4498,	-- Brown Leather Satchel
+					3111,	-- Crude Throwing Axe
 					2519,	-- Heavy Shot
 					1179,	-- Ice Cold Milk
 					2516,	-- Light Shot
@@ -1158,6 +1178,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 					2515,	-- Sharp Arrow
 					4470,	-- Simple Wood
 					4496,	-- Small Brown Pouch
+					2947,	-- Small Throwing Knife
 					3131,	-- Weighted Throwing Axe
 				}},
 				groups = {
@@ -1168,6 +1189,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.LOCH_MODAN, {
 						isLimited = true,
 					}),
 				},
+			}),
+			n(1682, {	-- Yanni Stoutheart <General Supplies>
+				coord = { 34.8, 48.4, MAP.LOCH_MODAN },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
 			}),
 		}),
 		n(ZONE_DROPS, {

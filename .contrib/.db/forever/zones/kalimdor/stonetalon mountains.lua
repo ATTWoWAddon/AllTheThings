@@ -626,13 +626,15 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 				sourceQuest = 79192,	-- Stepping Stones
 				provider = { "o", 424082 },	-- Firepit
 				coord = { 40.6, 52.4, STONETALON_MOUNTAINS },
-				cost = {
-					{ "i", 4470, 1 },	-- Simple Wood
-					{ "i", 4471, 1 },	-- Flint and Tinder
-				},
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Simple Wood
+						cost = {{ "i", 4470, 1 }},	-- Simple Wood
+					}),
+					objective(2, {	-- 0/1 Flint and Tinder
+						cost = {{ "i", 4471, 1 }},	-- Flint and Tinder
+					}),
 					i(4471),	-- Flint and Tinder
 				},
 			}),
@@ -721,11 +723,9 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 			}),
 			q(1089, {	-- The Den
 				sourceQuest = 1088,	-- Ordanus
-				providers = {
-					{ "n", 4198 },	-- Braelyn Firehand
-					{ "i", 5687 },	-- Gatekeeper's Key
-					{ "o", 19599 },	-- Talon Den Hoard
-				},
+				qg = 4198,	-- Braelyn Firehand
+				provider = { "o", 19599 },	-- Talon Den Hoard
+				qi = 5687,	-- Gatekeeper's Key (PQI!)
 				coord = { 45.91, 60.35, MAP.STONETALON_MOUNTAINS },
 				races = HORDE_ONLY,
 				lvl = 20,
@@ -965,11 +965,35 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 					{ 45.2, 59.2, MAP.STONETALON_MOUNTAINS },
 				},
 				races = HORDE_ONLY,
+				sym = {{"select","itemID",
+					2507,	-- Laminated Recurve Bow
+					3026,	-- Reinforced Bow
+				}},
 				groups = {
 					i(11304, {	-- Fine Longbow
 						isLimited = true,
 					}),
 				},
+			}),
+			n(4084, {	-- Chylina <General Supplies>
+				coord = { 35.4, 6.2, MAP.STONETALON_MOUNTAINS },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
+			n(4082, {	-- Grawnal <General Goods>
+				coord = { 45.8, 58.6, MAP.STONETALON_MOUNTAINS },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					3131,	-- Weighted Throwing Axe
+				}},
 			}),
 			n(4188, {	-- Illyanie <Cloth Armor Merchant>
 				coord = { 35.4, 7.0, MAP.STONETALON_MOUNTAINS },
@@ -1030,8 +1054,18 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 			}),
 			n(4086, {	-- Veenix <Venture Co. Merchant>
 				coord = { 58.2, 51.6, MAP.STONETALON_MOUNTAINS },
+				sym = {{ "select", "itemID",
+					926,	-- Battle Axe
+					922,	-- Dacian Falx
+					927,	-- Double Axe
+					925,	-- Flail
+					2209,	-- Kris
+					928,	-- Long Staff
+					923,	-- Longsword
+					924,	-- Maul
+				}},
 				groups = {
-					i(4817),	-- Orb of Power
+					i(4817),	-- Blessed Claymore
 					i(4818, {	-- Executioner's Sword
 						isLimited = true,
 					}),

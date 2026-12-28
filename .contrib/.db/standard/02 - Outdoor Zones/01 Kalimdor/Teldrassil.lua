@@ -310,8 +310,8 @@ maproot(KALIMDOR, TELDRASSIL, {
 						providers = {
 							{ "n", 2077 },	-- Melithar Staghelm
 							{ "n", 2079 },	-- Conservator Ilthalaine
-							{ "i", 60400 },	-- Forbidden Sigil
 						},
+						qi = 60400,	-- Forbidden Sigil (PQI!)
 						coords = {
 							-- #if AFTER MOP
 							{ 45.9, 72.9, SHADOWGLEN },
@@ -1152,17 +1152,20 @@ maproot(KALIMDOR, TELDRASSIL, {
 					{ 56.0, 57.8, TELDRASSIL },
 					-- #endif
 				},
-				cost = {
-					{ "i", 2454, 6 },	-- Elixir of Lion's Strength
-					{ "i", 5997, 2 },	-- Elixir of Minor Defense
-				},
 				requireSkill = ALCHEMY,
 				races = ALLIANCE_ONLY,
 				lvl = lvlsquish(4, 4, 1),
 				_drop = { "g" },	-- Earthroot and Mageroyal
+				groups = {
+					objective(1, {	-- 0/6 Elixir of Lion's Strength
+						cost = {{ "i", 2454, 6 }},	-- 6x Elixir of Lion's Strength
+					}),
+					objective(2, {	-- 0/2 Elixir of Minor Defense
+						cost = {{ "i", 5997, 2 }},	-- 2x Elixir of Minor Defense
+					}),
+				},
 			}),
 			q(2259, {	-- Erion Shadewhisper
-				sourceQuest = 2241,	-- The Apple Falls
 				qg = 3599,	-- Jannok Breezesong
 				coord = { 56.4, 60.1, TELDRASSIL },
 				timeline = { REMOVED_4_0_3 },
@@ -1273,6 +1276,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 				timeline = { ADDED_4_0_3 },
 				maps = { DARNASSUS },
 				races = ALLIANCE_ONLY,
+				qi = 5188,	-- Filled Vessel (PQI!)
 			}),
 			q(938, {	-- Mist
 				qg = 3568,	-- Mist
@@ -1330,6 +1334,11 @@ maproot(KALIMDOR, TELDRASSIL, {
 				coord = { 55.8, 50.4, TELDRASSIL },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/12 Fel Rock grellkin killed with Ireroot Seeds
+						provider = { "i", 46716 },	-- Ireroot Seeds
+					}),
+				},
 			}),
 			q(2499, {	-- Oakenscowl
 				sourceQuests = {
@@ -1368,7 +1377,6 @@ maproot(KALIMDOR, TELDRASSIL, {
 			q(941, {	-- Planting the Heart
 				sourceQuest = 927,	-- The Moss-twined Heart
 				qg = 2080,	-- Denalan
-				qg = 2080,	-- Denalan
 				qi = 5217,	-- Tainted Heart
 				coords = {
 					-- #if AFTER CATA
@@ -1387,10 +1395,12 @@ maproot(KALIMDOR, TELDRASSIL, {
 				qg = 6286,	-- Zarrin
 				coord = { 57.0, 61.2, TELDRASSIL },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 5465, 7 } },	-- Small Spider Leg
 				requireSkill = COOKING,
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/7 Small Spider Leg
+						cost = {{ "i", 5465, 7 }},	-- 7x Small Spider Leg
+					}),
 					i(5482),	-- Recipe: Kaldorei Spider Kabob (RECIPE!)
 				},
 			}),
@@ -1414,6 +1424,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 				coord = { 56.7, 53.5, TELDRASSIL },
 				races = { NIGHTELF },
 				isBreadcrumb = true,
+				qi = 16262,	-- Dolanaar Recipe Book (PQI!)
 			}),
 			-- #endif
 			q(13945, {	-- Resident Danger
@@ -1422,6 +1433,20 @@ maproot(KALIMDOR, TELDRASSIL, {
 				coord = { 55.7, 52.0, TELDRASSIL },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/20 Ban'ethil Gnarlpine slain
+						providers = {
+							{ "n", 2009 },	-- Gnarlpine Shaman
+							{ "n", 2010 },	-- Gnarlpine Defender
+							{ "n", 2011 },	-- Gnarlpine Augur
+						},
+						coords = {
+							{ 45.8, 48.8, TELDRASSIL },
+							{ 46.4, 51.0, TELDRASSIL },
+							{ 47.0, 50.0, TELDRASSIL },
+						},
+					}),
+				},
 			}),
 			q(2498, {	-- Return to Denalan
 				sourceQuest = 923,	-- Tumors / Mossy Tumors [CATA+]
@@ -1701,10 +1726,8 @@ maproot(KALIMDOR, TELDRASSIL, {
 				},
 			}),
 			q(930, {	-- The Glowing Fruit
-				providers = {
-					{ "o", 6751 },	-- Strange Fruited Plant
-					{ "i", 5189 },	-- Glowing Fruit
-				},
+				provider = { "o", 6751 },	-- Strange Fruited Plant
+				qi = 5189,	-- Glowing Fruit (PQI!)
 				coords = {
 					-- #if AFTER CATA
 					{ 57.6, 63.0, TELDRASSIL },
@@ -1768,7 +1791,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 				lvl = 10,
 			}),
 			q(927, {	-- The Moss-twined Heart
-				provider = { "i", 5179 },	-- Moss-twined Heart
+				qs = 5179,	-- Moss-twined Heart (QS!)
 				coord = { 52.0, 63.6, DARNASSUS },
 				races = ALLIANCE_ONLY,
 				cr = 3535,	-- Blackmoss the Fetid
@@ -1878,10 +1901,8 @@ maproot(KALIMDOR, TELDRASSIL, {
 				-- #if AFTER CATA
 				description = "Give the Shimmering Frond to Denalan at the east end of Lake Al'Ameth (59.9, 59.8) to ensure you get the next quest.",
 				-- #endif
-				providers = {
-					{ "o", 6752 },	-- Strange Fronded Plant
-					{ "i", 5190 },	-- Shimmering Frond
-				},
+				provider = { "o", 6752 },	-- Strange Fronded Plant
+				qi = 5190,	-- Shimmering Frond (PQI!)
 				coords = {
 					-- #if AFTER CATA
 					{ 37.3, 25.5, TELDRASSIL },

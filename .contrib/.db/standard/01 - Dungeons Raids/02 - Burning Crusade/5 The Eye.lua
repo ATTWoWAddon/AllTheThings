@@ -27,7 +27,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 		groups = {
 			n(QUESTS, {
 				q(11007, {	-- Kael'thas and the Verdant Sphere
-					provider = { "i", 32405 },	-- Verdant Sphere
+					qs = 32405,	-- Verdant Sphere (QS!)
 					groups = {
 						i(30018),	-- Lord Sanguinar's Claim
 						i(30017),	-- Telonicus' Pendant of Mayhem

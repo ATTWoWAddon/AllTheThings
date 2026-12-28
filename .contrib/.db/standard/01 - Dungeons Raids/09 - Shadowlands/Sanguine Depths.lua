@@ -13,6 +13,11 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			n(QUESTS, {
 				q(60502,{	-- Sanguine Depths: An Ally Within
 					provider = { "n", 166689 },	-- General Draven
+					groups = {
+						objective(2, {	-- 0/1 General Kaal defeated
+							provider = { "n", 162099 },	-- General Kaal <Commander of the Stone Legion>
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

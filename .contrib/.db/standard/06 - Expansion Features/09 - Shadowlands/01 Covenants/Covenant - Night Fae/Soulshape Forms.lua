@@ -6,10 +6,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 	n(NIGHT_FAE, {
 		n(SOULSHAPES, {
 			q(65010, {	-- Alpaca Soul
-				provider = { "i", 187882 },	-- Alpaca Soul
+				qs = 187882,	-- Alpaca Soul (QS!)
 			}),
 			q(62422, {	-- Ardenmoth Soul
-				provider = { "i", 182165 },	-- Ardenmoth Soul
+				qs = 182165,	-- Ardenmoth Soul (QS!)
 			}),
 			applyevent(EVENTS.TIMEWALKING_WARLORDS_OF_DRAENOR_DUNGEON_EVENT, q(65025, {	-- Boar Soul
 				provider = { "i", 187905 },	-- Boar Soul
@@ -18,7 +18,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "i", 187858 },	-- Bunny Soul
 			})),
 			q(64961, {	-- Cat Soul
-				provider = { "i", 187819 },	-- Cat Soul
+				qs = 187819,	-- Cat Soul (QS!)
 			}),
 			q(64982, {	-- Cat (Well-Fed) Soul
 				name = "Cat (Well-Fed) Soul",
@@ -30,7 +30,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				cost = { { "i", 187811, 1 } },	-- Spectral Feed
 			}),
 			q(64941, {	-- Chicken Soul
-				provider = { "i", 187813 },	-- Chicken Soul
+				qs = 187813,	-- Chicken Soul (QS!)
 			}),
 			q(64939, {	-- Choofa/Squirrel Soul
 				name = "Choofa/Squirrel Soul",
@@ -51,42 +51,42 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				crs = { 174608 },	-- Sparkle
 			}),
 			q(62424, {	-- Crane Soul
-				provider = { "i", 182168 },	-- Crane Soul
+				qs = 182168,	-- Crane Soul (QS!)
 			}),
 			q(64990, {	-- Cricket Soul
-				provider = { "i", 187871 },	-- Cricket Soul
+				qs = 187871,	-- Cricket Soul (QS!)
 			}),
 			q(63607, {	-- Direhorn Soul
-				provider = { "i", 185051 },	-- Direhorn Soul
+				qs = 185051,	-- Direhorn Soul (QS!)
 			}),
 			q(65021, {	-- Eagle Soul
-				provider = { "i", 187901 },	-- Eagle Soul
+				qs = 187901,	-- Eagle Soul (QS!)
 			}),
 			q(62428, {	-- Equine Soul
-				provider = { "i", 182172 },	-- Equine Soul
+				qs = 182172,	-- Equine Soul (QS!)
 			}),
 			q(64994, {	-- Frog Soul
-				provider = { "i", 187877 },	-- Frog Soul
+				qs = 187877,	-- Frog Soul (QS!)
 			}),
 			q(65008, {	-- Goat Soul
-				provider = { "i", 187880 },	-- Goat Soul
+				qs = 187880,	-- Goat Soul (QS!)
 			}),
 			pvp(q(62426, {	-- Gryphon Soul
 				description = "Drops from rated PvP.",
 				provider = { "i", 182170 },	-- Gryphon Soul
 			})),
 			q(62421, {	-- Gulper Soul
-				provider = { "i", 181314 },	-- Gulper Soul
+				qs = 181314,	-- Gulper Soul (QS!)
 			}),
 			q(63608, {	-- Hippo Soul
-				provider = { "i", 185052 },	-- Hippo Soul
+				qs = 185052,	-- Hippo Soul (QS!)
 			}),
 			q(62427, {	-- Hippogryph Soul
-				provider = { "i", 182171 },	-- Hippogryph Soul
+				qs = 182171,	-- Hippogryph Soul (QS!)
 			}),
 			q(64650, {	-- Hyena Soul
 				description = "Drops from Mythic Dungeons.",
-				provider = { "i", 182173 },	-- Hyena Soul
+				qs = 182173,	-- Hyena Soul (QS!)
 			}),
 			applyevent(EVENTS.TIMEWALKING_NORTHREND_DUNGEON_EVENT, q(65023, {	-- Jormungar Soul
 				provider = { "i", 187903 },	-- Jormungar Soul
@@ -95,58 +95,58 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "i", 185053 },	-- Kodo Soul
 			})),
 			q(62429, {	-- Leonine Soul
-				provider = { "i", 182174 },	-- Leonine Soul
+				qs = 182174,	-- Leonine Soul (QS!)
 			}),
 			q(62438, {	-- Lupine Soul
-				provider = { "i", 182182 },	-- Lupine Soul
+				qs = 182182,	-- Lupine Soul (QS!)
 			}),
 			q(63610, {	-- Mammoth Soul
-				provider = { "i", 185054 },	-- Mammoth Soul
+				qs = 185054,	-- Mammoth Soul (QS!)
 			}),
 			q(62430, {	-- Moose Soul
-				provider = { "i", 182175 },	-- Moose Soul
+				qs = 182175,	-- Moose Soul (QS!)
 			}),
 			q(64959, {	-- Otter Soul
-				provider = { "i", 187818 },	-- Otter Soul
+				qs = 187818,	-- Otter Soul (QS!)
 			}),
 			applyevent(EVENTS.TIMEWALKING_LEGION_DUNGEON_EVENT, q(65026, {	-- Owl Soul
 				provider = { "i", 187906 },	-- Owl Soul
 			})),
 			q(62432, {	-- Owlcat Soul
-				provider = { "i", 182177 },	-- Owlcat Soul
+				qs = 182177,	-- Owlcat Soul (QS!)
 				-- crs = { 175732 },	-- Sylvanas Windrunner
 			}),
 			q(64989, {	-- Porcupine Soul
-				provider = { "i", 187870 },	-- Porcupine Soul
+				qs = 187870,	-- Porcupine Soul (QS!)
 			}),
 			q(64992, {	-- Prairie Dog Soul
-				provider = { "i", 187873 },	-- Prairie Dog Soul
+				qs = 187873,	-- Prairie Dog Soul (QS!)
 			}),
 			q(65009, {	-- Ram Soul
-				provider = { "i", 187881 },	-- Ram Soul
+				qs = 187881,	-- Ram Soul (QS!)
 			}),
 			q(62433, {	-- Raptor Soul
-				provider = { "i", 182178 },	-- Raptor Soul
+				qs = 182178,	-- Raptor Soul (QS!)
 				-- crs = { 169769 },	-- Mueh'zala
 			}),
 			q(64985, {	-- Rat Soul
-				provider = { "i", 187859 },	-- Rat Soul
+				qs = 187859,	-- Rat Soul (QS!)
 			}),
 			q(62434, {	-- Runestag Soul
-				provider = { "i", 182179 },	-- Runestag Soul
+				qs = 182179,	-- Runestag Soul (QS!)
 				-- crs = { 164547 },	-- Mystic Rainbowhorn
 			}),
 			q(64995, {	-- Saurid Soul
-				provider = { "i", 187878 },	-- Saurid Soul
+				qs = 187878,	-- Saurid Soul (QS!)
 			}),
 			q(63605, {	-- Saurolisk Soul
-				provider = { "i", 185049 },	-- Saurolisk Soul
+				qs = 185049,	-- Saurolisk Soul (QS!)
 			}),
 			q(64993, {	-- Saurolisk Hatchling Soul
-				provider = { "i", 187876 },	-- Saurolisk Hatchling Soul
+				qs = 187876,	-- Saurolisk Hatchling Soul (QS!)
 			}),
 			q(62431, {	-- Shadowstalker Soul
-				provider = { "i", 182176 },	-- Shadowstalker Soul
+				qs = 182176,	-- Shadowstalker Soul (QS!)
 				-- crs = { 168647 },	-- Valfir the Unrelenting
 			}),
 			pvp(q(63604, {	-- Shoveltusk Soul
@@ -154,38 +154,38 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "i", 185048 },	-- Shoveltusk Soul
 			})),
 			q(62436, {	-- Shrieker Soul
-				provider = { "i", 182185 },	-- Shrieker Soul
+				qs = 182185,	-- Shrieker Soul (QS!)
 				-- crs = { 164501 },	-- Mistcaller
 			}),
 			q(64988, {	-- Snake Soul
-				provider = { "i", 187862 },	-- Snake Soul
+				qs = 187862,	-- Snake Soul (QS!)
 			}),
 			q(62420, {	-- Snapper Soul
-				provider = { "i", 181313 },	-- Snapper Soul
+				qs = 181313,	-- Snapper Soul (QS!)
 			}),
 			q(63606, {	-- Spider Soul
-				provider = { "i", 185050 },	-- Spider Soul
+				qs = 185050,	-- Spider Soul (QS!)
 			}),
 			applyevent(EVENTS.TIMEWALKING_OUTLAND_DUNGEON_EVENT, q(65022, {	-- Sporebat Soul
 				provider = { "i", 187902 },	-- Sporebat Soul
 			})),
 			q(62435, {	-- Stag Soul
-				provider = { "i", 182180 },	-- Stag Soul
+				qs = 182180,	-- Stag Soul (QS!)
 			}),
 			q(62437, {	-- Tiger Soul
-				provider = { "i", 182181 },	-- Tiger Soul
+				qs = 182181,	-- Tiger Soul (QS!)
 			}),
 			applyevent(EVENTS.PILGRIMS_BOUNTY, q(65467, {	-- Turkey Soul
 				provider = { "i", 189705 },	-- Turkey Soul
 			})),
 			q(62423, {	-- Ursine Soul
-				provider = { "i", 182166 },	-- Ursine Soul
+				qs = 182166,	-- Ursine Soul (QS!)
 			}),
 			q(62425, {	-- Veilwing Soul
-				provider = { "i", 182169 },	-- Veilwing Soul
+				qs = 182169,	-- Veilwing Soul (QS!)
 			}),
 			q(62439, {	-- Wolfhawk Soul
-				provider = { "i", 182183 },	-- Wolfhawk Soul
+				qs = 182183,	-- Wolfhawk Soul (QS!)
 				-- crs = { 164415 },	-- Skuld Vit
 			}),
 			pvp(q(62440, {	-- Wyvern Soul
@@ -193,56 +193,56 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 				provider = { "i", 182184 },	-- Wyvern Soul
 			})),
 			q(63603, {	-- Yak Soul
-				provider = { "i", 185047 },	-- Yak Soul
+				qs = 185047,	-- Yak Soul (QS!)
 			}),
 			-- #if AFTER 9.2.0
 			q(65514, {	-- Armadillo Soul
-				provider = { "i", 189986 },	-- Armadillo Soul
+				qs = 189986,	-- Armadillo Soul (QS!)
 			}),
 			q(65509, {	-- Bat Soul
-				provider = { "i", 189977 },	-- Bat Soul
+				qs = 189977,	-- Bat Soul (QS!)
 			}),
 			q(65518, {	-- Bee Soul
-				provider = { "i", 189990 },	-- Bee Soul
+				qs = 189990,	-- Bee Soul (QS!)
 			}),
 			q(65510, {	-- Brutosaur Soul
-				provider = { "i", 189980 },	-- Brutosaur Soul
+				qs = 189980,	-- Brutosaur Soul (QS!)
 			}),
 			q(65640, {	-- Cervid Soul
-				provider = { "i", 190337 },	-- Cervid Soul
+				qs = 190337,	-- Cervid Soul (QS!)
 			}),
 			q(65504, {	-- Dragonhawk Soul
-				provider = { "i", 189971 },	-- Dragonhawk Soul
+				qs = 189971,	-- Dragonhawk Soul (QS!)
 			}),
 			q(65507, {	-- Elekk Soul
-				provider = { "i", 189975 },	-- Elekk Soul
+				qs = 189975,	-- Elekk Soul (QS!)
 			}),
 			q(65513, {	-- Gromit Soul
-				provider = { "i", 189983 },	-- Gromit Soul
+				qs = 189983,	-- Gromit Soul (QS!)
 			}),
 			q(65517, {	-- Penguin Soul
-				provider = { "i", 189989 },	-- Penguin Soul
+				qs = 189989,	-- Penguin Soul (QS!)
 			}),
 			q(65515, {	-- Pig Soul
-				provider = { "i", 189987 },	-- Pig Soul
+				qs = 189987,	-- Pig Soul (QS!)
 			}),
 			q(65506, {	-- Ray Soul
-				provider = { "i", 189973 },	-- Ray Soul
+				qs = 189973,	-- Ray Soul (QS!)
 			}),
 			q(65505, {	-- Scorpid Soul
-				provider = { "i", 189972 },	-- Scorpid Soul
+				qs = 189972,	-- Scorpid Soul (QS!)
 			}),
 			q(65516, {	-- Sheep Soul
-				provider = { "i", 189988 },	-- Sheep Soul
+				qs = 189988,	-- Sheep Soul (QS!)
 			}),
 			q(65512, {	-- Silithid Soul
-				provider = { "i", 189982 },	-- Silithid Soul
+				qs = 189982,	-- Silithid Soul (QS!)
 			}),
 			q(65519, {	-- Snail Soul
-				provider = { "i", 189991 },	-- Snail Soul
+				qs = 189991,	-- Snail Soul (QS!)
 			}),
 			q(65508, {	-- Tallstrider Soul
-				provider = { "i", 189976 },	-- Tallstrider Soul
+				qs = 189976,	-- Tallstrider Soul (QS!)
 			}),
 			-- #endif
 		}),

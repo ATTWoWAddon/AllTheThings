@@ -22,6 +22,7 @@ root(ROOTS.Secrets, expansion(EXPANSION.MID, {
 				questID = 97099,
 			}),
 			i(276465, {	-- Specimen Container Key
+				sourceQuest = 97099,	-- Odd Smelling Crate
 				cr = 265891,	-- Hal'hadar Manatech
 			}),
 			o(658801, {	-- Specimen Container

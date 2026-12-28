@@ -80,7 +80,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 		q(36308, {	-- Enchanted Highmaul Bracer (A)
 			description = "This item can drop from any Draenor mob.",
 			altQuests = { 36255 },	-- Enchanted Highmaul Bracer (H)
-			provider = { "i", 115281 },	-- Enchanted Highmaul Bracer
+			qs = 115281,	-- Enchanted Highmaul Bracer (QS!)
 			maps = {
 				FROSTFIRE_RIDGE,
 				GORGROND,
@@ -94,7 +94,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 		q(36255, {	-- Enchanted Highmaul Bracer (H)
 			description = "This item can drop from any Draenor mob.",
 			altQuests = { 36308 },	-- Enchanted Highmaul Bracer (A)
-			provider = { "i", 115008 },	-- Enchanted Highmaul Bracer
+			qs = 115008,	-- Enchanted Highmaul Bracer (QS!)
 			maps = {
 				FROSTFIRE_RIDGE,
 				GORGROND,
@@ -127,7 +127,11 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 			sourceQuests = { 39874 },	-- Some Enchanted Evening
 			provider = { "n", 93530 },	-- Ildine Sorrowspear
 			coord = { 38.6, 41.6, LEGION_DALARAN },
-			cost = { { "i", 128540, 2 } },	-- 2x Enchant Ring - Word of Versatility
+			groups = {
+				objective(1, {	-- 0/2 Enchant Ring - Word of Versatility
+					cost = {{ "i", 128540, 2 }},	-- 2x Enchant Ring - Word of Versatility
+				}),
+			},
 		}),
 		q(39876, {	-- Helping the Hunters
 			sourceQuests = { 39875 },	-- The Last Few
@@ -280,10 +284,16 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 			sourceQuests = { 39891 },	-- Cursed, But Convenient
 			provider = { "n", 98159 },	-- Alynblaze <The Sentinel>
 			coord = { 46.8, 40.8, AZSUNA },
-			cost = {
-				{ "i", 128545, 1 },	-- 1x Enchant Cloak - Word of Strength
-				{ "i", 128537, 1 },	-- 1x Enchant Ring - Word of Critical Strike
-				{ "i", 128539, 1 },	-- 1x Enchant Ring - Word of Mastery
+			groups = {
+				objective(1, {	-- 0/1 Enchant Cloak - Word of Strength
+					cost = {{ "i", 128545, 1 }},	-- Enchant Cloak - Word of Strength
+				}),
+				objective(2, {	-- 0/1 Enchant Ring - Word of Critical Strike
+					cost = {{ "i", 128537, 1 }},	-- Enchant Ring - Word of Critical Strike
+				}),
+				objective(3, {	-- 0/1 Enchant Ring - Word of Mastery
+					cost = {{ "i", 128539, 1 }},	-- Enchant Ring - Word of Mastery
+				}),
 			},
 		}),
 		q(39914, {	-- Sentinel's Final Duty
@@ -528,8 +538,12 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 					{ 41.4, 61.0, OHNAHRAN_PLAINS },
 					{ 56.8, 75.6, OHNAHRAN_PLAINS },
 				},
-				cost = { { "i", 201601, 2 } },	-- 2x Runed Serevite Rod
 				_drop = { "g" },
+				groups = {
+					objective(1, {	-- 0/2 Runed Serevite Rod
+						cost = {{ "i", 201601, 2 }},	-- 2x Runed Serevite Rod
+					}),
+				},
 			}),
 			q(70251, {	-- Hidden Profession Master Enchanting
 				name = "Hidden Profession Master: Enchanting",
@@ -540,9 +554,11 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 				sourceQuests = { 69979 },	-- A Worthy Hunt
 				provider = { "n", 193110 },	-- Khadin
 				coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
-				cost = { { "i", 191784, 1 } },	-- 1x Dragon Shard of Knowledge
 				isRepeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dragon Shard of Knowledge
+						cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
+					}),
 					i(190456),	-- Artisan's Mettle
 				},
 			}),

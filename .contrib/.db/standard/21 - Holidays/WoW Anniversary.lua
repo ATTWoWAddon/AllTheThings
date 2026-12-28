@@ -1460,9 +1460,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						q(56258, {	-- Ivus the Forest Lord
 							qg = 154476,	-- Archdruid Renferal
 							coord = { 43.9, 12.6, 1537 },
-							cost = { { "i", 17423, 1 } },	-- Storm Crystal
 							races = ALLIANCE_ONLY,
 							isWeekly = true,
+							groups = {
+								objective(1, {	-- 0/1 Storm Crystal
+									cost = {{ "i", 17423, 1 }},	-- Storm Crystal
+								}),
+							},
 						}),
 						q(57638, {	-- Korrak the Bloodrager
 							qg = 158515,	-- Lieutenant Haggerdin
@@ -1496,9 +1500,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 						q(56259, {	-- Lokholar the Ice Lord
 							qg = 154474,	-- Primalist Thurloga
 							coord = { 50.1, 85.1, 1537 },
-							cost = { { "i", 17306, 1 } },	-- Stormpike Soldier's Blood
 							races = HORDE_ONLY,
 							isWeekly = true,
+							groups = {
+								objective(1, {	-- 0/1 Stormpike Soldier's Blood
+									cost = {{ "i", 17306, 1 }},	-- Stormpike Soldier's Blood
+								}),
+							},
 						}),
 						q(57641, {	-- Master Ryson's All Seeing Eye
 							repeatable = true,	-- presumably
@@ -2429,7 +2437,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							timeline = { REMOVED_11_0_7 },
 							isWeekly = true,
 							qi = 224278,	-- Timewarped Ironforge Blueprints (QI!)
-							groups = { i(232471, { sym = SYM_ALL_BRD_DROPS }) },	-- Cache of Dark Iron Treasures
+							groups = {
+								i(232471, { sym = SYM_ALL_BRD_DROPS }),	-- Cache of Dark Iron Treasures
+								i(289484, {	-- Cache of Dark Iron Treasures
+									timeline = { ADDED_12_1_7 },
+									sym = SYM_ALL_BRD_DROPS,
+								}),
+							},
 						}),
 						q(84735, {	-- Truth of the Dark Irons
 							provider = { "n", 229494 },	-- Moira Thaurissan <Queen of the Dark Iron>
@@ -3082,23 +3096,39 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 							description = "Acquire the required ingredients then talk to Bottlenose in Tanaris. Visit Hrothgar's Landing to grab the last ingredient.",
 							sourceQuest = 85208,	-- A Pirate Missive
 							qg = 105637,	-- Scowling Rosa <Texts and Specialty Goods>
-							cost = {
-								{ "i", 160711, 2 },	-- Aromatic Fish Oil
-								{ "i", 33823, 5 },	-- Bloodfin Catfish
-								{ "i", 41800, 1 },	-- Deep Sea Monsterbelly
-								{ "i", 6522, 4 },	-- Deviate Fish
-								{ "i", 27439, 3 },	-- Furious Crawdad
-								{ "i", 41813, 2 },	-- Nettlefish
-								{ "i", 4402, 1 },	-- Small Flame Sac
-								{ "i", 2452, 2 },	-- Swiftthistle
-								{ "i", 74846, 2 },	-- Witchberries
-							},
 							qis = {
 								229968,	-- Boonful Banquet (QI!)
 								230235,	-- Rosa's Notes on Boonful Banquet (QI!)
 								231263,	-- The Case of the Superstitious and Hungry Pirates (QI!)
 							},
 							groups = {
+								objective(2, {	-- 0/2 Swiftthistle
+									cost = {{ "i", 2452, 2 }},	-- 2x Swiftthistle
+								}),
+								objective(3, {	-- 0/2 Witchberries
+									cost = {{ "i", 74846, 2 }},	-- 2x Witchberries
+								}),
+								objective(4, {	-- 0/1 Small Flame Sac
+									cost = {{ "i", 4402, 1 }},	-- Small Flame Sac
+								}),
+								objective(5, {	-- 0/2 Aromatic Fish Oil
+									cost = {{ "i", 160711, 2 }},	-- 2x Aromatic Fish Oil
+								}),
+								objective(6, {	-- 0/5 Bloodfin Catfish
+									cost = {{ "i", 33823, 5 }},	-- 5x Bloodfin Catfish
+								}),
+								objective(7, {	-- 0/4 Deviate Fish
+									cost = {{ "i", 6522, 4 }},	-- 4x Deviate Fish
+								}),
+								objective(8, {	-- 0/2 Nettlefish
+									cost = {{ "i", 41813, 2 }},	-- 2x Nettlefish
+								}),
+								objective(9, {	-- 0/3 Furious Crawdad
+									cost = {{ "i", 27439, 3 }},	-- 3x Furious Crawdad
+								}),
+								objective(12, {	-- 0/1 Deep Sea Monsterbelly
+									cost = {{ "i", 41800, 1 }},	-- Deep Sea Monsterbelly
+								}),
 								n(231413, { coord = { 60.9, 44.7, TANARIS } }),	-- Bottlenose
 								o(469985, {	-- Ice Block
 									description = "In the mountains of Hrothgar's Landing in Icecrown, contains the secret ingredient fish and must be visited for quest completion, even if you grab the fish elsewhere.",
@@ -3325,6 +3355,16 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 									coord = { 63.6, 48.8, TANARIS },
 									groups = {
 										i(226242, {	-- Green Hills of Stranglethorn (QI!)
+											cost = {
+												{ "i", 226232, 1 },	-- 1x Green Hills of Stranglethorn - Page 6
+												{ "i", 226233, 1 },	-- 1x Green Hills of Stranglethorn - Page 11
+												{ "i", 226234, 1 },	-- 1x Green Hills of Stranglethorn - Page 16
+												{ "i", 226235, 1 },	-- 1x Green Hills of Stranglethorn - Page 18
+												{ "i", 226236, 1 },	-- 1x Green Hills of Stranglethorn - Page 21
+												{ "i", 226237, 1 },	-- 1x Green Hills of Stranglethorn - Page 25
+												{ "i", 226238, 1 },	-- 1x Green Hills of Stranglethorn - Page 27
+												{ "i", 226241, 1 },	-- 1x Shredded Green Hills of Stranglethorn
+											},
 											description = "Ultimately, if you could not be bothered to search for the scattered pages,\nyou can buy this item from a vendor... |CFFFF0000Cheater...|r",
 										}),
 									},

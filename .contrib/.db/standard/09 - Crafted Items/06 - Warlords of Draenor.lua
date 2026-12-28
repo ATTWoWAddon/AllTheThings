@@ -485,9 +485,13 @@ root(ROOTS.Craftables, expansion(EXPANSION.WOD, applyclassicphase(WOD_PHASE_ONE,
 		header(HEADERS.Spell, 13262, {	-- Disenchant
 			i(109693),	-- Draenic Dust
 			i(115504),	-- Fractured Temporal Crystal
-			i(111245),	-- Luminous Shard
+			i(111245, {	-- Luminous Shard
+				cost = { { "i", 115502, 10 } },	-- 10x Small Luminous Shard
+			}),
 			i(115502),	-- Small Luminous Shard
-			i(113588),	-- Temporal Crystal
+			i(113588, {	-- Temporal Crystal
+				cost = { { "i", 115504, 10 } },	-- 10x Fractured Temporal Crystal
+			}),
 		}),
 		n(ARMOR_ENCHANTMENTS, {
 			i(110631),	-- Enchant Cloak - Breath of Critical Strike
@@ -711,13 +715,23 @@ root(ROOTS.Craftables, expansion(EXPANSION.WOD, applyclassicphase(WOD_PHASE_ONE,
 			i(109625),	-- Broken Fireweed Stem
 			i(109624),	-- Broken Frostweed Stem
 			i(116053),	-- Draenic Seeds
-			i(109125),	-- Fireweed
-			i(109124),	-- Frostweed
-			i(109126),	-- Gorgrond Flytrap
+			i(109125, {	-- Fireweed
+				cost = { { "i", 109625, 10 } },	-- 10x Broken Fireweed Stem
+			}),
+			i(109124, {	-- Frostweed
+				cost = { { "i", 109624, 10 } },	-- 10x Broken Frostweed Stem
+			}),
+			i(109126, {	-- Gorgrond Flytrap
+				cost = { { "i", 109626, 10 } },	-- 10x Gorgrond Flytrap Ichor
+			}),
 			i(109626),	-- Gorgrond Flytrap Ichor
-			i(109128),	-- Nagrand Arrowbloom
+			i(109128, {	-- Nagrand Arrowbloom
+				cost = { { "i", 109628, 10 } },	-- 10x Nagrand Arrowbloom Petal
+			}),
 			i(109628),	-- Nagrand Arrowbloom Petal
-			i(109127),	-- Starflower
+			i(109127, {	-- Starflower
+				cost = { { "i", 109627, 10 } },	-- 10x Starflower Petal
+			}),
 			i(109627),	-- Starflower Petal
 		}),
 	}),
@@ -725,16 +739,64 @@ root(ROOTS.Craftables, expansion(EXPANSION.WOD, applyclassicphase(WOD_PHASE_ONE,
 		category(106, {	-- Tarot Cards
 			sp(163294, {	-- Darkmoon Card of Draenor
 				i(112303, {	-- Iron Deck
-					WOD_CRAFTED_ITEM(112319),	-- Knight's Badge
+					cost = {
+						{ "i", 112271, 1 },	-- 1x Eight of Iron
+						{ "i", 112272, 1 },	-- 1x Seven of Iron
+						{ "i", 112273, 1 },	-- 1x Six of Iron
+						{ "i", 112274, 1 },	-- 1x Four of Iron
+						{ "i", 112275, 1 },	-- 1x Five of Iron
+						{ "i", 112276, 1 },	-- 1x Three of Iron
+						{ "i", 112277, 1 },	-- 1x Two of Iron
+						{ "i", 112278, 1 },	-- 1x Ace of Iron
+					},
+					groups = {
+						WOD_CRAFTED_ITEM(112319),	-- Knight's Badge
+					},
 				}),
 				i(112304, {	-- Moon Deck
-					WOD_CRAFTED_ITEM(112320),	-- Sandman's Pouch
+					cost = {
+						{ "i", 112295, 1 },	-- 1x Eight of the Moon
+						{ "i", 112296, 1 },	-- 1x Seven of the Moon
+						{ "i", 112297, 1 },	-- 1x Six of the Moon
+						{ "i", 112298, 1 },	-- 1x Five of the Moon
+						{ "i", 112299, 1 },	-- 1x Four of the Moon
+						{ "i", 112300, 1 },	-- 1x Three of the Moon
+						{ "i", 112301, 1 },	-- 1x Two of the Moon
+						{ "i", 112302, 1 },	-- 1x Ace of the Moon
+					},
+					groups = {
+						WOD_CRAFTED_ITEM(112320),	-- Sandman's Pouch
+					},
 				}),
 				i(112305, {	-- Visions Deck
-					WOD_CRAFTED_ITEM(112317),	-- Winged Hourglass
+					cost = {
+						{ "i", 112279, 1 },	-- 1x Eight of Visions
+						{ "i", 112280, 1 },	-- 1x Seven of Visions
+						{ "i", 112281, 1 },	-- 1x Six of Visions
+						{ "i", 112282, 1 },	-- 1x Five of Visions
+						{ "i", 112283, 1 },	-- 1x Four of Visions
+						{ "i", 112284, 1 },	-- 1x Three of Visions
+						{ "i", 112285, 1 },	-- 1x Two of Visions
+						{ "i", 112286, 1 },	-- 1x Ace of Visions
+					},
+					groups = {
+						WOD_CRAFTED_ITEM(112317),	-- Winged Hourglass
+					},
 				}),
 				i(112306, {	-- War Deck
-					WOD_CRAFTED_ITEM(112318),	-- Skull of War
+					cost = {
+						{ "i", 112287, 1 },	-- 1x Eight of War
+						{ "i", 112288, 1 },	-- 1x Seven of War
+						{ "i", 112289, 1 },	-- 1x Six of War
+						{ "i", 112290, 1 },	-- 1x Five of War
+						{ "i", 112291, 1 },	-- 1x Four of War
+						{ "i", 112292, 1 },	-- 1x Three of War
+						{ "i", 112293, 1 },	-- 1x Two of War
+						{ "i", 112294, 1 },	-- 1x Ace of War
+					},
+					groups = {
+						WOD_CRAFTED_ITEM(112318),	-- Skull of War
+					},
 				}),
 			}),
 		}),
@@ -1005,16 +1067,22 @@ root(ROOTS.Craftables, expansion(EXPANSION.WOD, applyclassicphase(WOD_PHASE_ONE,
 		header(HEADERS.Spell, 2575, {	-- Mining
 			DRAENOR_MINING,
 			i(109992),	-- Blackrock Fragment
-			i(109118),	-- Blackrock Ore
+			i(109118, {	-- Blackrock Ore
+				cost = { { "i", 109992, 10 } },	-- 10x Blackrock Fragment
+			}),
 			i(115508),	-- Draenic Stone
 			i(109991),	-- True Iron Nugget
-			i(109119),	-- True Iron Ore
+			i(109119, {	-- True Iron Ore
+				cost = { { "i", 109991, 10 } },	-- 10x True Iron Nugget
+			}),
 		}),
 	}),
 	prof(SKINNING, {
 		header(HEADERS.Spell, 8613, {	-- Skinning
 			DRAENOR_SKINNING,
-			i(110609),	-- Raw Beast Hide
+			i(110609, {	-- Raw Beast Hide
+				cost = { { "i", 110610, 10 } },	-- 10x Raw Beast Hide Scraps
+			}),
 			i(110610),	-- Raw Beast Hide Scraps
 		}),
 	}),

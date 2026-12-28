@@ -38,11 +38,19 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 							77887,	-- 'World Quest Unlock' (spellID 421687)
 						},
 						sourceQuestNumRequired = 1,
-						cost = { { "i", 210041, 1 } },	-- Shipment of Goods
+						groups = {
+							objective(1, {	-- 0/1 Shipment of Goods
+								cost = {{ "i", 210041, 1 }},	-- Shipment of Goods
+							}),
+						},
 					}),
 					q(78428, {	-- Crate of the Art
 						sourceQuests = { 78427 },	-- Great Crates!
-						cost = { { "i", 210041, 5 } },	-- Shipment of Goods
+						groups = {
+							objective(1, {	-- 0/5 Shipment of Goods
+								cost = {{ "i", 210041, 5 }},	-- 5x Shipment of Goods
+							}),
+						},
 					}),
 				})),
 			},

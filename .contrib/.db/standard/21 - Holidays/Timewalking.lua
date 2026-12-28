@@ -266,7 +266,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.TIMEWALKING, n(TIMEWALKING_HEADER, {
 		}),
 		n(QUESTS, {
 			q(92857, {	-- Ta'readon's Mount Voucher
-				provider = { "i", 254694 },	-- Ta'readon's Mount Voucher
+				qs = 254694,	-- Ta'readon's Mount Voucher (QS!)
 				timeline = { ADDED_11_2_7, REMOVED_12_0_0 },
 				sym = {{"select","itemID",
 					-- You can choose 1 mount from this quest and buy the rest from the vendor
@@ -385,10 +385,13 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 				timeline = { ADDED_11_2_7 },
 				isWeekly = true,
-				groups = { i(232471) },	-- Cache of Dark Iron Treasures
+				groups = {
+					i(232471),	-- Cache of Dark Iron Treasures
+					i(289484, { timeline = { ADDED_12_1_7 } }),	-- Cache of Dark Iron Treasures
+				},
 			}),
 			q(83285, {	-- The Ancient Scroll
-				provider = { "i", 225348 },	-- Ancient Timewarped Scroll
+				qs = 225348,	-- Ancient Timewarped Scroll (QS!)
 				isWeekly = true,
 				groups = { currency(TIMEWARPED_BADGE) },
 			}),
@@ -449,10 +452,29 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 						i(227703, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Farstrider's Huntsblade
 						i(227714, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- Gilded Drakecrest Shield
 						i(227709, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Kirin Tor Adept's Stave
+						i(234624, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Longsword of the Knight's Pledge
 						i(227705, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Runed-Ice Dirk
 						i(227717, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Sermons of the Naaru
 						i(227711, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Tusked Branch of War
 					})),
+					n(DECOR, {
+						i(287665, {	-- Scarlet Cathedral Altar (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+						i(287662, {	-- Scarlet Crusade Banner (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+						i(287649, {	-- Scarlet Crusade Cannon (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 150 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+						i(287652, {	-- Scarlet Crusader's Shield (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+					}),
 					filter(MISC, sharedData({
 						cost = { { "c", TIMEWARPED_BADGE, 50 } },
 						modID = 0,
@@ -488,7 +510,6 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 						i(225191, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Gut Ripper
 						i(225188, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Lefty's Brass Knuckle
 						i(225189, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Lightforged Blade
-						i(234624, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Longsword of the Knight's Pledge
 						i(225190, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Pendulum of Doom
 						i(225201, { cost = { { "c", TIMEWARPED_BADGE, 100 } } }),	-- Precisely Calibrated Rifle
 						i(225194, { cost = { { "c", TIMEWARPED_BADGE, 35 } } }),	-- Redbeard Crest
@@ -2211,7 +2232,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 				},
 			}),
 			q(40173, {	-- The Unstable Prism
-				provider = { "i", 129928 },	-- Frigid Timewarped Prism
+				qs = 129928,	-- Frigid Timewarped Prism (QS!)
 				isWeekly = true,
 				groups = { currency(TIMEWARPED_BADGE) },
 			}),
@@ -4044,36 +4065,30 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 					43614,	-- Lockmaw
 					49045,	-- Augh
 				},
+				-- Timewalking drops per Wowhead (Dec 2026): the loot is on Augh; each item also drops rarely from Barim
 				groups = {
-					i(133261),	-- Balkar's Waders
-					i(133259),	-- Resonant Kris
-					i(133260),	-- Tauntka's Necklace
-					i(133280),	-- Oasis Bracers
-					i(133263),	-- Ring of the Darkest Day
-					i(133281),	-- Impetuous Query
+					i(133265),	-- Barim's Main Gauche
+					i(133268),	-- Heart of Solace
+					i(133276),	-- Leggings of the Path
+					i(133279),	-- Mirage Ring
+					i(133267),	-- Sand Dune Belt
+					i(133264),	-- Sand Silk Wristband
 					i(133266),	-- Veneficial Band
-					-- Swapped/Confirmed Drops
-					i(133267),	-- Sand Dune Belt (8.3.7, confirmed dropping here too on 11.08.2020)
-					-- i(133262),	-- Greaves of Wu the Younger (moved to Barim)
-					-- i(133278),	-- Evelyn's Belt (moved to Siamat)
+					i(133277),	-- Zora's Ward
 				},
 			}),
 			e(119, {	-- High Prophet Barim
 				crs = { 43612 },	-- High Prophet Barim
+				-- Timewalking drops per Wowhead (Dec 2026); each item also drops rarely from Augh
 				groups = {
-					i(133265),	-- Barim's Main Gauche
-					i(133277),	-- Zora's Ward
-					i(133264),	-- Sand Silk Wristband
-					i(133276),	-- Leggings of the Path
-					i(133279),	-- Mirage Ring
-					i(133268),	-- Heart of Solace
-					-- Swapped/Confirmed Drops
-					i(133261),	-- Balkar's Waders	-- 10.0.7, confirmed dropping here too on 04.04.2023
-					i(133259),	-- Resonant Kris	-- 8.3.7, confirmed dropping here too on 18.08.2020
-					i(133278),	-- Evelyn's Belt	-- 9.1, confirmed dropping here too on 27.09.2021
-					i(133262),	-- Greaves of Wu the Younger	-- 9.1, confirmed dropping here too on 27.09.2021
-					-- i(133267),	-- Sand Dune Belt (movd to Lockmaw))
-					-- i(133266),	-- Veneficial Band (moved to Lockmaw)
+					i(133261),	-- Balkar's Waders
+					i(133278),	-- Evelyn's Belt
+					i(133262),	-- Greaves of Wu the Younger
+					i(133281),	-- Impetuous Query
+					i(133280),	-- Oasis Bracers
+					i(133259),	-- Resonant Kris
+					i(133263),	-- Ring of the Darkest Day
+					i(133260),	-- Tauntka's Necklace
 				},
 			}),
 			e(122, {	-- Siamat
@@ -4083,7 +4098,6 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 					i(133376),	-- Hammer of Swirling Winds
 					i(133274),	-- Mantle of Master Cho
 					i(133272),	-- Geordan's Cloak
-					i(133278),	-- Evelyn's Belt (erroneously listed on Lockmaw in DJ	-- drops from this boss)
 					i(133270),	-- Crafty's Gaiters
 					i(133273),	-- Ring of Three Lights
 					i(133275),	-- Sorrowsong
@@ -4258,7 +4272,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_MISTS_O
 				groups = { i(232877) },	-- Timely Goodie Bag
 			}),
 			q(45563, {	-- The Shrouded Coin
-				provider = { "i", 143776 },	-- Shrouded Timewarped Coin
+				qs = 143776,	-- Shrouded Timewarped Coin (QS!)
 				isWeekly = true,
 				groups = { currency(TIMEWARPED_BADGE) },
 			}),
@@ -6924,7 +6938,17 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 				},
 				isWeekly = true,
 				lvl = 80,
-				groups = { i(250116) },	-- Cache of Quel'Thalas Treasures
+				groups = {
+					i(250116, {	-- Cache of Quel'Thalas Treasures
+						timeline = { ADDED_12_0_1_SEASONSTART, REMOVED_12_1_0 },
+					}),
+					i(274714, {	-- Cache of Amani Treasures
+						timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
+					}),
+					i(288232, {	-- Cache of Worldcore Treasures
+						timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
+					}),
+				},
 			}),
 			q(93852, {	-- Lost Iridescent Flightstone
 				qs = 262918,	-- Lost Iridescent Flightstone (QS!)
@@ -6964,7 +6988,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 					}),
 					filter(COSMETIC, {
 						i(260920, { cost = { { "c", TIMEWARPED_BADGE, 600 } } }),	-- Emergency Landing Kit
-						i(260917, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Infinite Broodkeeper's Greatstaff
+						i(260917, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Infinite Broodkeeper's Greatstaff
 						i(260923, { cost = { { "c", TIMEWARPED_BADGE, 1000 } } }),	-- Infinite Timeslicer
 						i(260921, { cost = { { "c", TIMEWARPED_BADGE, 1500 } } }),	-- Khan's Ceremonial Crossbow
 						i(260919, { cost = { { "c", TIMEWARPED_BADGE, 600 } } }),	-- Scavenger's Banner
@@ -6976,6 +7000,40 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 						iensemble(260926, { cost = { { "c", TIMEWARPED_BADGE, 4000 } } }),	-- Ensemble: Shadowflame-Seared Druidic Garb
 						iensemble(260899, { cost = { { "c", TIMEWARPED_BADGE, 2500 } } }),	-- Ensemble: Time-Lost Earthwarden's Battlegear
 						iensemble(260941, { cost = { { "c", TIMEWARPED_BADGE, 2000 } } }),	-- Ensemble: Winter's Dreaming Garb
+					}),
+					n(DECOR, {
+						i(287726, {	-- Decorative Black Dragon Egg (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+						}),
+						i(287732, {	-- Decorative Blue Dragon Egg (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+						}),
+						i(287724, {	-- Decorative Bronze Dragon Egg (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+						}),
+						i(287728, {	-- Decorative Green Dragon Egg (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+						}),
+						i(287730, {	-- Decorative Red Dragon Egg (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+						}),
+						i(287751, {	-- Gardens Of Unity Glass Arch (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 150 } },
+						}),
+						i(287722, {	-- Valdrakken Dragon Egg Cradle (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 60 } },
+						}),
+						i(287749, {	-- Valdrakken Walkway Arch (DECOR!)
+							timeline = { ADDED_12_1_7 },
+							cost = { { "c", TIMEWARPED_BADGE, 150 } },
+						}),
 					}),
 					filter(MISC, {
 						i(258841, { cost = { { "c", TIMEWARPED_BADGE, 50 } } }),	-- Commendation of the Dragonscale Expedition

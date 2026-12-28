@@ -16,7 +16,7 @@ root(ROOTS.WorldEvents, {
 			-- TODO: pt = "",
 			-- TODO: ru = "",
 			cn = "元素入侵",
-			-- TODO: tw = "",
+			tw = "元素入侵",
 		},
 		description = {
 			en = "Reports of elemental incursions in different parts of Kalimdor are increasing. Every few days, a new wave of elementals blasts its way into the regions of Silithus, Un'Goro Crater, Azshara, and Winterspring - ostensibly, for the sole reason of seeing just how far into these territories they can penetrate before being beaten back by the forces of the Horde or the Alliance. Investigate these regions and aid your allies in countering these mysterious invasions.",
@@ -29,12 +29,13 @@ root(ROOTS.WorldEvents, {
 		groups = {
 			n(COMMON_BOSS_DROPS, {
 				crs = {
+					14464,	-- Avalanchion
+					14461,	-- Baron Charr
 					14457,	-- Princess Tempestria
 					14454,	-- The Windreaver
 				},
 				groups = { i(19268) },	-- Ace of Elementals
 			}),
-			--[[ Commented out until confirmed
 			n(14464, {	-- Avalanchion
 				description = "This is only available during an Elemental Invasion.",
 				coords = {
@@ -49,8 +50,6 @@ root(ROOTS.WorldEvents, {
 					i(18674),	-- Hardened Stone Band
 				},
 			}),
-			--]]
-			--[[ Commented out until confirmed
 			n(14461, {	-- Baron Charr
 				description = "This is only available during an Elemental Invasion.",
 				coords = {
@@ -68,7 +67,6 @@ root(ROOTS.WorldEvents, {
 					i(18672),	-- Elemental Ember
 				},
 			}),
-			--]]
 			n(14457, {	-- Princess Tempestria
 				description = "This is only available during an Elemental Invasion.",
 				coord = { 54.6, 42.6, MAP.WINTERSPRING },

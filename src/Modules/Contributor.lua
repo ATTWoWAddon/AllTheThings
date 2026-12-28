@@ -459,7 +459,7 @@ local function Check_coords(objRef, maxCoordDistance)
 	-- app.RealMapID only refreshes after zone events, so right after a map change it can still hold the previous map
 	-- check the live map as well, in addition to the real map
 	local liveMapID = C_Map.GetBestMapForUnit("player")
-	if not coords[mapID] and liveMapID and liveMapID ~= mapID and coords[liveMapID] then
+	if not app.HasCoordOnMap(coords, mapID) and liveMapID ~= mapID and app.HasCoordOnMap(coords, liveMapID) then
 		local pos = C_Map.GetPlayerMapPosition(liveMapID, "player")
 		if pos then
 			px, py = pos:GetXY()
@@ -470,10 +470,10 @@ local function Check_coords(objRef, maxCoordDistance)
 	local dist, sameMap
 	local closest = 9999
 	maxCoordDistance = maxCoordDistance or MapPrecisionOverrides[mapID] or 1
-	if coords[mapID] then
-		sameMap = mapID
-		for i,coord in ipairs(coords[mapID]) do
-			dist = app.distance(px, py, coord[1], coord[2])
+	for _,x,y,coordMapID in app.EachCoord(coords) do
+		if coordMapID == mapID then
+			sameMap = mapID
+			dist = app.distance(px, py, x, y)
 			-- app.PrintDebug("coords @",dist)
 			if dist < closest then closest = dist end
 		end
@@ -500,6 +500,20 @@ local function Check_coords(objRef, maxCoordDistance)
 		return 1
 	end
 	return true
+end
+
+-- Returns the sourced Object to check, or nil when it isn't sourced itself. An Object can be sourced in several zones, each
+-- with only the coords of that zone (e.g. in both Plaguelands), so the one with coords on the current map is preferred.
+local function GetObjectForCurrentMap(id)
+	local objects = SearchForObject("objectID", id, "field", true)
+	if #objects > 1 then
+		local mapID = app.GetPlayerPosition()
+		for i=1,#objects do
+			local coords = objects[i].coords
+			if coords and app.HasCoordOnMap(coords, mapID) then return objects[i] end
+		end
+	end
+	return objects[1]
 end
 
 local function Check_ingame(objRef, reportData)
@@ -531,8 +545,15 @@ MobileDB.Creature = {
 	   [718] = true,	-- Sir S. J. Erlgadin
 	   [951] = true,	-- Brother Paxton
 	  [2079] = true,	-- Ilthalaine
+	  [2151] = true,	-- Moon Priestess Amara
+	  [2155] = true,	-- Sentinel Shayla Nightbreeze
 	  [2545] = true,	-- "Pretty Boy" Duncan
 	  [2608] = true,	-- Commander Amaren
+	  [7777] = true,	-- Rok Orhan
+	  [8256] = true,	-- Curator Thorius
+	 [10665] = true,	-- Junior Apothecary Holland
+	 [10666] = true,	-- Gordo
+	 [10881] = true,	-- Bluff Runner Windstrider
 	 [14305] = true,	-- Human Orphan
 	 [14444] = true,	-- Orcish Orphan
 	 [14626] = true,	-- Taskmaster Scrange
@@ -920,6 +941,7 @@ MobileDB.Creature = {
 	[244093] = true,	-- Arator
 	[245944] = true,	-- Salandria
 	[247425] = true,	-- Chana
+	[248567] = true,	-- Valeera
 	[249106] = true,	-- Witherbark Scout (Dak'zor)
 	[249130] = true,	-- Ren'dorei Ghostblade (Riftblade Astre)
 	[250295] = true,	-- Valeera Sanguinar
@@ -974,9 +996,12 @@ MobileDB.GameObject = {
 	  [2716] = true,	-- Trelane's Chest (q:26038)
 	  [2717] = true,	-- Trelane's Footlocker (q:26038)
 	  [2718] = true,	-- Trelane's Lockbox (q:26038)
+	  [2843] = true,	-- Battered Chest
 	  [2844] = true,	-- Tattered Chest
 	  [2845] = true,	-- Tattered Chest
 	  [2849] = true,	-- Battered Chest
+	  [2852] = true,	-- Solid Chest
+	  [2855] = true,	-- Solid Chest
 	  [2857] = true,	-- Solid Chest
 	  [2866] = true,	-- Firebloom
 	  [3659] = true,	-- Barrel of Melon Juice
@@ -987,7 +1012,9 @@ MobileDB.GameObject = {
 	  [3704] = true,	-- Weapon Crate
 	  [3707] = true,	-- Food Crate
 	  [3719] = true,	-- Food Crate
+	  [4149] = true,	-- Solid Chest
 	  [4608] = true,	-- Timberling Sprout (q:919)
+	 [10076] = true,	-- Scrying Bowl (q:944, q:949)
 	 [16398] = true,	-- Defias Cannon (Deadmines)
 	 [17154] = true,	-- Heavy Door (Deadmines)
 	 [17155] = true,	-- Large Battered Chest (Deadmines)
@@ -1029,10 +1056,13 @@ MobileDB.GameObject = {
 	[142143] = true,	-- Blindweed
 	[142145] = true,	-- Gromsblood
 	[143981] = true,	-- Brightly Colored Egg
+	[152094] = true,	-- Hyacinth Mushroom (q:3521)
 	[152620] = true,	-- Azsharite Formation (q:14370)
 	[152621] = true,	-- Azsharite Formation (q:14370)
 	[152622] = true,	-- Azsharite Formation (q:14370)
 	[152631] = true,	-- Azsharite Formation (q:14370)
+	[153451] = true,	-- Solid Chest
+	[153453] = true,	-- Solid Chest
 	[153454] = true,	-- Solid Chest
 	[153464] = true,	-- Large Solid Chest
 	[154357] = true,	-- Glinting Mud (q:26508)
@@ -1056,8 +1086,10 @@ MobileDB.GameObject = {
 	[174563] = true,	-- Relic Coffer
 	[175356] = true,	-- Gauntlet Gate
 	[175404] = true,	-- Rich Thorium Vein
+	[176151] = true,	-- Musty Tome (decoys for q:5154, loot Ruined Tome)
 	[176208] = true,	-- Horgus' Skull (q:27387)
 	[176209] = true,	-- Shattered Sword of Marduk (q:27387)
+	[176213] = true,	-- Blood of Heroes (over 250 spawns in the Plaguelands)
 	[176224] = true,	-- Supply Crate (Stratholme)
 	[176248] = true,	-- Premium Grimm Tobacco (q:27192)
 	[176582] = true,	-- Shellfish Trap (q:5421)
@@ -1069,7 +1101,9 @@ MobileDB.GameObject = {
 	[177217] = true,	-- Gordok Courtyard Door
 	[177219] = true,	-- Gordok Inner Door
 	[177221] = true,	-- Door
+	[177241] = true,	-- Araj's Phylactery (q:105, q:211)
 	[177243] = true,	-- Demon Portal (q:5581)
+	[177464] = true,	-- Large Termite Mound
 	[177789] = true,	-- Augustus' Receipt Book (q:27534)
 	[177928] = true,	-- Onyxia's Gate
 	[178144] = true,	-- Troll Chest (q:13874 [A], q:6462 [H])
@@ -1388,6 +1422,7 @@ MobileDB.GameObject = {
 	[206017] = true,	-- Water Portal Controller
 	[206018] = true,	-- Earth Portal Controller
 	[206019] = true,	-- Air Portal Controller
+	[206085] = true,	-- Frozen Herb
 	[206111] = true,	-- Hero's Call Board
 	[206313] = true,	-- Twilight Rune of Fire (q:27744)
 	[206314] = true,	-- Twilight Rune of Water (q:27744)
@@ -1621,6 +1656,7 @@ MobileDB.GameObject = {
 	[236262] = true,	-- Finalize Garrison Plot
 	[236263] = true,	-- Finalize Garrison Plot
 	[236645] = true,	-- Engineering Work Order
+	[236684] = true,	-- Leatherworking Work Order
 	[237017] = true,	-- Soul Gem (q:37660)
 	[237027] = true,	-- Trading Post Work Order
 	[237039] = true,	-- Crate of Surplus Materials (q:37087, 37060)
@@ -1632,6 +1668,7 @@ MobileDB.GameObject = {
 	[237730] = true,	-- Pillar of Rejuvenation
 	[238761] = true,	-- Barn Work Order
 	[238979] = true,	-- Tidestone Vault Door
+	[239066] = true,	-- Dwarven Bunker Work Order
 	[239067] = true,	-- War Mill Work Order
 	[239143] = true,	-- Glass of Warm Milk [H]
 	[239171] = true,	-- Glass of Warm Milk [A]
@@ -1748,6 +1785,7 @@ MobileDB.GameObject = {
 	[244867] = true,	-- Fish Barrel
 	[244935] = true,	-- Dry Timber
 	[244994] = true,	-- Weapon Rack
+	[245190] = true,	-- Fishing Bobber
 	[245212] = true,	-- Magic Harpoon
 	[245221] = true,	-- Crate of Mail Armor (q:40194)
 	[245234] = true,	-- Barrier Control (q:40729)
@@ -2161,6 +2199,7 @@ MobileDB.GameObject = {
 	[272689] = true,	-- Challenger's Cache (Seat of the Triumvirate)
 	[272692] = true,	-- Sigil of Awakening
 	[272768] = true,	-- Empyrium Deposit
+	[272770] = true,	-- Eredar War Supplies
 	[272778] = true,	-- Rich Empyrium Deposit
 	[272780] = true,	-- Empyrium Seam
 	[272782] = true,	-- Astral Glory
@@ -2501,6 +2540,7 @@ MobileDB.GameObject = {
 	[340839] = true,	-- Skewering Needle (q:58680)
 	[340843] = true,	-- Razorthread Spool (q:58680)
 	[341808] = true,	-- Gersahl Shrub
+	[341820] = true,	-- Vault of the Black Empire
 	[342366] = true,	-- Veil Blossom (q:59002)
 	[342375] = true,	-- Sands of Shifting Visions (q:56472)
 	[343668] = true,	-- Concentrated Royal Jelly (q:58825)
@@ -2539,6 +2579,7 @@ MobileDB.GameObject = {
 	[352089] = true,	-- Supply Baskets (q:60475)
 	[352095] = true,	-- Soulbreaker Trap
 	[352180] = true,	-- Rubble Pile
+	[352239] = true,	-- Ripe Purian
 	[352433] = true,	-- Cache of Eyes
 	[352452] = true,	-- Dredger Chisel (q:60487)
 	[352453] = true,	-- Mailbox
@@ -3033,6 +3074,7 @@ MobileDB.GameObject = {
 	[444866] = true,	-- Overflowing Kobyss Ritual Cache
 	[445609] = true,	-- Portal to the Surface
 	[446146] = true,	-- Recovered Nightfall Relics [Rasha'nan]
+	[446347] = true,	-- Loose Crystal Shard
 	[446351] = true,	-- Loose Crystal Shard
 	[446357] = true,	-- Chest of Dynamite (q:82615)
 	[446366] = true,	-- The Great Vault
@@ -3450,6 +3492,7 @@ MobileDB.GameObject = {
 	[568428] = true,	-- Sky's Hope (q:91509)
 	[568477] = true,	-- Ghostland Pepper (q:91989)
 	[568528] = true,	-- Coldwind Lumber
+	[569209] = true,	-- Candy Cane Dispenser
 	[569408] = true,	-- Coldwind Lumber
 	[569722] = true,	-- Coldwind Lumber
 	[569785] = true,	-- Coldwind Lumber
@@ -3717,10 +3760,12 @@ MobileDB.GameObject = {
 	[661548] = true,	-- Shimmering Vase (q:94802)
 	[667734] = true,	-- Venom Fountain
 	[668269] = true,	-- Amani Skeleton
+	[672536] = true,	-- Thalassian Lumber
 	[673112] = true,	-- Small Trunk [The Labyrinth of Kindo'jan]
 	[673863] = true,	-- Ossified Relic
 	[676747] = true,	-- Mislaid Treasure [The Labyrinth of Kindo'jan]
 	[677411] = true,	-- Mislaid Treasure [The Labyrinth of Kindo'jan]
+	[706918] = true,	-- A Wintery Fresh Gift
 }
 
 -- Represents content which will trigger the 'not in game' contrib check, but only because it is available from a 'not in game' source (i.e. an NPC spawned from a removed Item used by a Player; an Object which spawns during a Quest which is removed but accessible if a Player still has it, etc.) Or perhaps an object/npc which is actually in the game but whose entire use has been made obsolete and is thus marked in ATT
@@ -3772,12 +3817,9 @@ local ProviderTypeChecks = {
 		-- app.PrintTable(providers)
 		-- app.PrintTable(objRef.qgs)
 		local found
-		-- n providers are turned into qgs on quest objects
-		local qgs = objRef.qgs
-		if qgs then
-			for _,qg in ipairs(qgs) do
-				if qg == providerID then found = 1 break end
-			end
+		-- n providers are turned into qg/qgs on quest objects
+		for _,qg in app.EachID(objRef.qg, objRef.qgs) do
+			if qg == providerID then found = 1 break end
 		end
 		if not found and providers then
 			for _,provider in ipairs(providers) do
@@ -3965,7 +4007,7 @@ local function OnPLAYER_SOFT_INTERACT_CHANGED(previousGuid, newGuid)
 
 	-- commenting out the fallback search for now
 	-- don't really see a reason this logic should run on 'items' or anything else marked with an object provider
-	local objRef = SearchForObject("objectID", id, "field") -- or SearchForObject("objectID", id)
+	local objRef = GetObjectForCurrentMap(id)
 	-- an Object only listed as a provider on quest objectives is checked by the coords of those objectives
 	if not objRef then
 		local refs, objectives = app.SearchForField("objectID", id)
@@ -4211,6 +4253,15 @@ RegisterOnLOOT_READY = function()
 end
 api:AddEventFunc("LOOT_READY", OnLOOT_READY)
 
+-- The name shown by the tooltip, but only when it shows an Object: the tooltip can still show something else when the
+-- loot opens (e.g. the spell button that was clicked just before looting), and its name would end up in the report
+local function GetLootObjectTooltipName()
+	local text = GameTooltipTextLeft1 and GameTooltipTextLeft1:GetText()
+	if not text or app.WOWAPI.issecretvalue(text) then return end
+	local data = GameTooltip.GetPrimaryTooltipData and GameTooltip:GetPrimaryTooltipData()
+	if data and Enum.TooltipDataType and data.type ~= Enum.TooltipDataType.Object then return end
+	return text
+end
 -- Should be called when a LOOT_READY event is fired to pick up and translate the raw loot into usable simple tables
 api.ParseLoot = function(doDebugPrints)
 	local loot, source, kind, lootID, info, dropLink
@@ -4221,7 +4272,7 @@ api.ParseLoot = function(doDebugPrints)
 	local tonumber,select,GetLootSlotLink,GetLootSourceInfo
 		= tonumber,select,GetLootSlotLink,GetLootSourceInfo
 	local slots = GetNumLootItems();
-	local tooltipName = GameTooltipTextLeft1:GetText() or UNKNOWN
+	local tooltipName = GetLootObjectTooltipName() or UNKNOWN
 	-- technically this can be wrong in aoe-loot situations if you loot a rare and it includes loot from
 	-- regular mobs, etc.
 	local classification = UnitClassification("target") or ""

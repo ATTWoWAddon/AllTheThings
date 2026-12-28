@@ -21,6 +21,11 @@ root(ROOTS.ExpansionFeatures,
 							races = ALLIANCE_ONLY,
 							isDaily = true,
 							_drop = { "g" },	-- Drop Shiny Pet Charm
+							groups = {
+								objective(1, {	-- 0/1 Mark of Pet Mastery
+									provider = { "i", 116378 },	-- Mark of Pet Mastery
+								}),
+							},
 						}),
 						q(40329, {	-- Battle Pet Tamers: Warlords
 							sourceQuests = {
@@ -89,8 +94,10 @@ root(ROOTS.ExpansionFeatures,
 							},
 							races = ALLIANCE_ONLY,
 							isDaily = true,
-							qi = 116378,	-- Mark of Pet Mastery (QI!)
 							groups = {
+								objective(1, {	-- 0/1 Mark of Pet Mastery
+									provider = { "i", 116378 },	-- Mark of Pet Mastery
+								}),
 								i(118697, {	-- Big Bag of Pet Supplies
 									i(119434),	-- Albino Chimaeraling (PET!)
 									i(118578),	-- Firewing (PET!)
@@ -107,8 +114,10 @@ root(ROOTS.ExpansionFeatures,
 							coord = { 32.6, 39.8, FROSTWALL },
 							races = HORDE_ONLY,
 							isDaily = true,
-							qi = 116378,	-- Mark of Pet Mastery (QI!)
 							groups = {
+								objective(1, {	-- 0/1 Mark of Pet Mastery
+									provider = { "i", 116378 },	-- Mark of Pet Mastery
+								}),
 								i(118697, {	-- Big Bag of Pet Supplies
 									i(119434),	-- Albino Chimaeraling (PET!)
 									i(118578),	-- Firewing (PET!)
@@ -128,14 +137,36 @@ root(ROOTS.ExpansionFeatures,
 								{ 29.2, 40.4, LUNARFALL },
 							},
 							races = ALLIANCE_ONLY,
-							groups = { garrisonBuilding(42) },	-- Menagerie
+							groups = {
+								objective(1, {	-- 0/1 Carrotus Maximus defeated
+									provider = { "n", 85420 },	-- Carrotus Maximus <Battle Pet>
+								}),
+								objective(2, {	-- 0/1 Gorefu defeated
+									provider = { "n", 85463 },	-- Gorefu <Battle Pet>
+								}),
+								objective(3, {	-- 0/1 Gnawface defeated
+									provider = { "n", 85419 },	-- Gnawface <Battle Pet>
+								}),
+								garrisonBuilding(42),	-- Menagerie
+							},
 						}),
 						q(36469, {	-- Pets Versus Pests
 							sourceQuest = 38242,	-- Unearthed Magic
 							qg = 79858,	-- Serr'ah
 							coord = { 32.6, 39.8, FROSTWALL },
 							races = HORDE_ONLY,
-							groups = { garrisonBuilding(42) },	-- Menagerie
+							groups = {
+								objective(1, {	-- 0/1 Carrotus Maximus defeated
+									provider = { "n", 89129 },	-- Carrotus Maximus <Battle Pet>
+								}),
+								objective(2, {	-- 0/1 Gorefu defeated
+									provider = { "n", 89130 },	-- Gorefu <Battle Pet>
+								}),
+								objective(3, {	-- 0/1 Gnawface defeated
+									provider = { "n", 89131 },	-- Gnawface <Battle Pet>
+								}),
+								garrisonBuilding(42),	-- Menagerie
+							},
 						}),
 						q(36662, {	-- Scrappin'
 							sourceQuest = 36469,	-- Pets Versus Pests
@@ -144,6 +175,11 @@ root(ROOTS.ExpansionFeatures,
 							races = HORDE_ONLY,
 							isDaily = true,
 							_drop = { "g" },	-- Drop Shiny Pet Charm
+							groups = {
+								objective(1, {	-- 0/1 Mark of Pet Mastery
+									provider = { "i", 116378 },	-- Mark of Pet Mastery
+								}),
+							},
 						}),
 						q(38241, {	-- Unearthed Magic
 							sourceQuest = 36615,	-- My Very Own Castle
@@ -155,9 +191,12 @@ root(ROOTS.ExpansionFeatures,
 							races = ALLIANCE_ONLY,
 							sym = {{ "select", "itemID", 122457 }},	-- Ultimate Battle-Training Stone
 							groups = {
-								o(240357, {	-- Strange Stone
+								objective(1, {	-- 0/1 Strange Stone
+									providers = {
+										{ "i", 122458 },	-- Strange Stone
+										{ "o", 240357 },	-- Strange Stone
+									},
 									coord = { 66.2, 42.9, LUNARFALL },
-									groups = { i(122458) },	-- Strange Stone (QI!)
 								}),
 								--
 							},
@@ -169,9 +208,12 @@ root(ROOTS.ExpansionFeatures,
 							races = HORDE_ONLY,
 							sym = {{ "select", "itemID", 122457 }},	-- Ultimate Battle-Training Stone
 							groups = {
-								o(240358, {	-- Strange Stone
+								objective(1, {	-- 0/1 Strange Stone
+									providers = {
+										{ "i", 122467 },	-- Strange Stone
+										{ "o", 240358 },	-- Strange Stone
+									},
 									coord = { 62.5, 71.1, FROSTWALL },
-									groups = { i(122467) },	-- Strange Stone (QI!)
 								}),
 								--
 							},

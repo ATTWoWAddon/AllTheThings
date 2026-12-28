@@ -174,6 +174,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 					q(24912, {	-- Empowerment
 						sourceQuest = 24548,	-- The Splintered Throne
 						qg = 37120,	-- Highlord Darion Mograine
+						groups = {
+							objective(1, {	-- 0/1 Shadow's Edge
+								provider = { "i", 49888 },	-- Shadow's Edge
+							}),
+						},
 					}),
 					q(24549, {	-- Shadowmourne...
 						sourceQuest = 24548,	-- The Splintered Throne
@@ -210,8 +215,10 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						description = "Alexandros: Darion, my son. At last I am able to lay my eyes upon you again. The Lich King tormented me without end, Darion. Endlessly he sought to break my will, to force me to serve him, to bind me to his blade. Finally, when events demanded his full attention, he left me. The one memory I clung to Darion, the one thought that kept me from giving in, it was your sacrifice, my son. That again saved me from eternal peril.\n\nDarion: Father, father, I… I feared for your sanity, father, for you, I would give my life a thousand times.",
 						sourceQuest = 24914,	-- Personal Property
 						qg = 37120,	-- Highlord Darion Mograine
-						cost = { { "i", 51317, 1 } },	-- 1x Alexandros' Soul Shard
 						groups = {
+							objective(1, {	-- 0/1 Alexandros' Soul Shard
+								cost = {{ "i", 51317, 1 }},	-- Alexandros' Soul Shard
+							}),
 							i(52200, {	-- Crimson Deathcharger (MOUNT!)
 								b = 2,	-- Mounts don't inherently assign themselves as BoE, so the Ignore Filters for BoEs trigger wasn't picking this up.
 							}),
@@ -221,8 +228,10 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						description = "Jaina: What's this?\nHe... he kept it.. all this time he kept it!\n<Cries> I knew!\n<Cries> I sensed a part of him still alive... trapped... struggling. Oh Arthas!\nPerhaps he might someday remember from what he once was...\nBy the Light may he at last find rest, free from the icy grip of that terrible blade!",
 						sourceQuest = 24914,	-- Personal Property
 						qg = 38606,	-- Lady Jaina Proudmoore
-						cost = { { "i", 51318, 1 } },	-- 1x Jaina's Locket
 						groups = {
+							objective(1, {	-- 0/1 Jaina's Locket
+								cost = {{ "i", 51318, 1 }},	-- Jaina's Locket
+							}),
 							i(52251, {	-- Jaina's Locket
 								-- #if NOT ANYCLASSIC
 								ignoreSource = true,
@@ -235,22 +244,34 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						description = "Muradin: Oh lad, how I missed those endless days in Lordaeron, sharpening your skill with this dull blade. Forging you into a weapon meant to withstand the demands of a great destiny. Heh… You sure put them skills to use, didn't you lad?\n\nIf only I'd been able to stop you that day, how different things migha' been. If only I'da never discovered that accursed blade. Farewell, Arthas, my brother.",
 						sourceQuest = 24914,	-- Personal Property
 						qg = 38607,	-- Muradin Bronzebeard
-						cost = { { "i", 51319, 1 } },	-- 1x Arthas' Training Sword
-						groups = { i(52201) },	-- Muradin's Favor (TOY!)
+						groups = {
+							objective(1, {	-- 0/1 Arthas' Training Sword
+								cost = {{ "i", 51319, 1 }},	-- Arthas' Training Sword
+							}),
+							i(52201),	-- Muradin's Favor (TOY!)
+						},
 					}),
 					q(24918, {	-- Sylvanas' Vengeance
 						description = "Sylvanas: So, it is done. I had not dared to trust my senses. Too many times has the Lich King made me to be a fool. Finally, he has been made to pay for the atrocities he imposed upon my people.\n\nMay Azeroth never fail to remember the horrible price we paid for our weakness, for our pride. But what now, Hero? What of those freed from his grasp but still shackled to their mortal coils?\n\nLeave me. I have much to ponder.",
 						sourceQuest = 24914,	-- Personal Property
 						qg = 38609,	-- Lady Sylvanas Windrunner
-						cost = { { "i", 51321, 1 } },	-- 1x Blood of Sylvanas
-						groups = { i(52253) },	-- Sylvanas' Music Box (TOY!)
+						groups = {
+							objective(1, {	-- 0/1 Blood of Sylvanas
+								cost = {{ "i", 51321, 1 }},	-- Blood of Sylvanas
+							}),
+							i(52253),	-- Sylvanas' Music Box (TOY!)
+						},
 					}),
 					q(24919, {	-- The Lightbringer's Redemption
 						description = "Uther: Arthas... Alas, hero of Azeroth. You give me a greater gift than you know. Long have I struggled to forgive the prince for his terrible transgressions. My soul has been wracked with unbearable anxiety, dark thoughts, distancing me from the light.\n\nI recall clearly... the gleam of pride in his eye as he stood before me, eager to defeat the enemies of the light... eager to defend his people, no matter the cost. It is this memory of Arthas that I choose to keep in my heart.\n\nI shall always be in your debt, friend. Thank you.",
 						sourceQuest = 24914,	-- Personal Property
 						qg = 38608,	-- Uther the Lightbringer
-						cost = { { "i", 51320, 1 } },	-- 1x Badge of the Silver Hand
-						groups = { i(52252) },	-- Tabard of the Lightbringer
+						groups = {
+							objective(1, {	-- 0/1 Badge of the Silver Hand
+								cost = {{ "i", 51320, 1 }},	-- Badge of the Silver Hand
+							}),
+							i(52252),	-- Tabard of the Lightbringer
+						},
 					}),
 				},
 			})),
@@ -372,21 +393,36 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, HONORED },	-- The Ashen Verdict
 					classes = { WARRIOR, PALADIN, DEATHKNIGHT },
-					groups = { i(50388, { classes = { WARRIOR, PALADIN, DEATHKNIGHT } }) },	-- Ashen Band of Greater Courage
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Courage
+							provider = { "i", 50375 },	-- Ashen Band of Courage
+						}),
+						i(50388, { classes = { WARRIOR, PALADIN, DEATHKNIGHT } }),	-- Ashen Band of Greater Courage
+					},
 				}),
 				q(24834, {	-- Path of Courage (Revered)
 					sourceQuest = 24827,	-- Path of Courage (Honored)
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, REVERED },	-- The Ashen Verdict
 					classes = { WARRIOR, PALADIN, DEATHKNIGHT },
-					groups = { i(50403, { classes = { WARRIOR, PALADIN, DEATHKNIGHT } }) },	-- Ashen Band of Unmatched Courage
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Greater Courage
+							provider = { "i", 50388 },	-- Ashen Band of Greater Courage
+						}),
+						i(50403, { classes = { WARRIOR, PALADIN, DEATHKNIGHT } }),	-- Ashen Band of Unmatched Courage
+					},
 				}),
 				q(24835, {	-- Path of Courage (Exalted)
 					sourceQuest = 24834,	-- Path of Courage (Revered)
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, EXALTED },	-- The Ashen Verdict
 					classes = { WARRIOR, PALADIN, DEATHKNIGHT },
-					groups = { i(50404, { classes = { WARRIOR, PALADIN, DEATHKNIGHT } }) },	-- Ashen Band of Endless Courage
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Unmatched Courage
+							provider = { "i", 50403 },	-- Ashen Band of Unmatched Courage
+						}),
+						i(50404, { classes = { WARRIOR, PALADIN, DEATHKNIGHT } }),	-- Ashen Band of Endless Courage
+					},
 				}),
 				-- Quest Chain: Path of Destruction
 				q(24828, {	-- Path of Destruction (Honored)
@@ -394,21 +430,36 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, HONORED },	-- The Ashen Verdict
 					classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER },
-					groups = { i(50384, { classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER } }) },	-- Ashen Band of Greater Destruction
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Destruction
+							provider = { "i", 50377 },	-- Ashen Band of Destruction
+						}),
+						i(50384, { classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER } }),	-- Ashen Band of Greater Destruction
+					},
 				}),
 				q(24823, {	-- Path of Destruction (Revered)
 					sourceQuest = 24828,	-- Path of Destruction [Honored]
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, REVERED },	-- The Ashen Verdict
 					classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER },
-					groups = { i(50397, { classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER } }) },	-- Ashen Band of Unmatched Destruction
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Greater Destruction
+							provider = { "i", 50384 },	-- Ashen Band of Greater Destruction
+						}),
+						i(50397, { classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER } }),	-- Ashen Band of Unmatched Destruction
+					},
 				}),
 				q(24829, {	-- Path of Destruction (Exalted)
 					sourceQuest = 24823,	-- Path of Destruction (Revered)
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, EXALTED },	-- The Ashen Verdict
 					classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER },
-					groups = { i(50398, { classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER } }) },	-- Ashen Band of Endless Destruction
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Unmatched Destruction
+							provider = { "i", 50397 },	-- Ashen Band of Unmatched Destruction
+						}),
+						i(50398, { classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER } }),	-- Ashen Band of Endless Destruction
+					},
 				}),
 				-- Quest Chain: Path of Might
 				q(25239, {	-- Path of Might (Honored)
@@ -416,21 +467,36 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, HONORED },	-- The Ashen Verdict
 					classes = { WARRIOR, PALADIN, DEATHKNIGHT },
-					groups = { i(52570, { classes = { WARRIOR, PALADIN, DEATHKNIGHT } }) },	-- Ashen Band of Greater Might
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Might
+							provider = { "i", 52569 },	-- Ashen Band of Might
+						}),
+						i(52570, { classes = { WARRIOR, PALADIN, DEATHKNIGHT } }),	-- Ashen Band of Greater Might
+					},
 				}),
 				q(25240, {	-- Path of Might [Revered]
 					sourceQuest = 25239,	-- Path of Might [Honored]
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, REVERED },	-- The Ashen Verdict
 					classes = { WARRIOR, PALADIN, DEATHKNIGHT },
-					groups = { i(52571, { classes = { WARRIOR, PALADIN, DEATHKNIGHT } }) },	-- Ashen Band of Unmatched Might
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Greater Might
+							provider = { "i", 52570 },	-- Ashen Band of Greater Might
+						}),
+						i(52571, { classes = { WARRIOR, PALADIN, DEATHKNIGHT } }),	-- Ashen Band of Unmatched Might
+					},
 				}),
 				q(25242, {	-- Path of Might [Exalted]
 					sourceQuest = 25240,	-- Path of Might [Revered]
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, EXALTED },	-- The Ashen Verdict
 					classes = { WARRIOR, PALADIN, DEATHKNIGHT },
-					groups = { i(52572, { classes = { WARRIOR, PALADIN, DEATHKNIGHT } }) },	-- Ashen Band of Endless Might
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Unmatched Might
+							provider = { "i", 52571 },	-- Ashen Band of Unmatched Might
+						}),
+						i(52572, { classes = { WARRIOR, PALADIN, DEATHKNIGHT } }),	-- Ashen Band of Endless Might
+					},
 				}),
 				-- Quest Chain: Path of Vengeance
 				q(24826, {	-- Path of Vengeance [Honored]
@@ -438,7 +504,12 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, HONORED },	-- The Ashen Verdict
 					classes = { DRUID, HUNTER, ROGUE, SHAMAN, MONK, DEMONHUNTER },
-					groups = { i(50387, { classes = { DRUID, HUNTER, ROGUE, SHAMAN, MONK, DEMONHUNTER } }) },	-- Ashen Band of Greater Vengeance
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Vengeance
+							provider = { "i", 50376 },	-- Ashen Band of Vengeance
+						}),
+						i(50387, { classes = { DRUID, HUNTER, ROGUE, SHAMAN, MONK, DEMONHUNTER } }),	-- Ashen Band of Greater Vengeance
+					},
 				}),
 				q(24832, {	-- Path of Vengeance [Revered]
 					sourceQuest = 24826,	-- Path of Vengeance [Honored]
@@ -446,6 +517,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 					minReputation = { FACTION_THE_ASHEN_VERDICT, REVERED },	-- The Ashen Verdict
 					classes = { DRUID, HUNTER, ROGUE, SHAMAN, MONK, DEMONHUNTER },
 					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Greater Vengeance
+							provider = { "i", 50387 },	-- Ashen Band of Greater Vengeance
+						}),
 						i(50401, { classes = { DRUID, HUNTER, ROGUE, SHAMAN, MONK, DEMONHUNTER } }),	-- Ashen Band of Unmatched Vengeance
 					},
 				}),
@@ -454,7 +528,12 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, EXALTED },	-- The Ashen Verdict
 					classes = { DRUID, HUNTER, ROGUE, SHAMAN, MONK, DEMONHUNTER },
-					groups = { i(50402, { classes = { DRUID, HUNTER, ROGUE, SHAMAN, MONK, DEMONHUNTER } }) },	-- Ashen Band of Endless Vengeance
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Unmatched Vengeance
+							provider = { "i", 50401 },	-- Ashen Band of Unmatched Vengeance
+						}),
+						i(50402, { classes = { DRUID, HUNTER, ROGUE, SHAMAN, MONK, DEMONHUNTER } }),	-- Ashen Band of Endless Vengeance
+					},
 				}),
 				-- Quest Chain: Path of Wisdom
 				q(24825, {	-- Path of Wisdom [Honored]
@@ -462,101 +541,216 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, HONORED },	-- The Ashen Verdict
 					classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER },
-					groups = { i(50386, { classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER } }) },	-- Ashen Band of Greater Wisdom
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Wisdom
+							provider = { "i", 50378 },	-- Ashen Band of Wisdom
+						}),
+						i(50386, { classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER } }),	-- Ashen Band of Greater Wisdom
+					},
 				}),
 				q(24830, {	-- Path of Wisdom [Revered]
 					sourceQuest = 24825,	-- Path of Wisdom [Honored]
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, REVERED },	-- The Ashen Verdict
 					classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER },
-					groups = { i(50399, { classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER } }) },	-- Ashen Band of Unmatched Wisdom
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Greater Wisdom
+							provider = { "i", 50386 },	-- Ashen Band of Greater Wisdom
+						}),
+						i(50399, { classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER } }),	-- Ashen Band of Unmatched Wisdom
+					},
 				}),
 				q(24831, {	-- Path of Wisdom [Exalted]
 					sourceQuest = 24830,	-- Path of Wisdom [Revered]
 					qg = 38316,	-- Ormus the Penitent
 					minReputation = { FACTION_THE_ASHEN_VERDICT, EXALTED },	-- The Ashen Verdict
 					classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER },
-					groups = { i(50400, { classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER } }) },	-- Ashen Band of Endless Wisdom
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Unmatched Wisdom
+							provider = { "i", 50399 },	-- Ashen Band of Unmatched Wisdom
+						}),
+						i(50400, { classes = { PALADIN, MAGE, DRUID, PRIEST, SHAMAN, WARLOCK, MONK, EVOKER } }),	-- Ashen Band of Endless Wisdom
+					},
 				}),
 				q(24819, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Destruction
+							provider = { "i", 50377 },	-- Ashen Band of Destruction
+						}),
+					},
 				}),
 				q(24820, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Vengeance
+							provider = { "i", 50376 },	-- Ashen Band of Vengeance
+						}),
+					},
 				}),
 				q(24821, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Courage
+							provider = { "i", 50375 },	-- Ashen Band of Courage
+						}),
+					},
 				}),
 				q(24822, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Wisdom
+							provider = { "i", 50378 },	-- Ashen Band of Wisdom
+						}),
+					},
 				}),
 				q(24836, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Greater Destruction
+							provider = { "i", 50384 },	-- Ashen Band of Greater Destruction
+						}),
+					},
 				}),
 				q(24837, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Greater Wisdom
+							provider = { "i", 50386 },	-- Ashen Band of Greater Wisdom
+						}),
+					},
 				}),
 				q(24838, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Greater Vengeance
+							provider = { "i", 50387 },	-- Ashen Band of Greater Vengeance
+						}),
+					},
 				}),
 				q(24839, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Greater Courage
+							provider = { "i", 50388 },	-- Ashen Band of Greater Courage
+						}),
+					},
 				}),
 				q(24840, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Unmatched Destruction
+							provider = { "i", 50397 },	-- Ashen Band of Unmatched Destruction
+						}),
+					},
 				}),
 				q(24841, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Unmatched Wisdom
+							provider = { "i", 50399 },	-- Ashen Band of Unmatched Wisdom
+						}),
+					},
 				}),
 				q(24842, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Unmatched Vengeance
+							provider = { "i", 50401 },	-- Ashen Band of Unmatched Vengeance
+						}),
+					},
 				}),
 				q(24843, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Unmatched Courage
+							provider = { "i", 50403 },	-- Ashen Band of Unmatched Courage
+						}),
+					},
 				}),
 				q(24844, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Endless Destruction
+							provider = { "i", 50398 },	-- Ashen Band of Endless Destruction
+						}),
+					},
 				}),
 				q(24845, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Endless Wisdom
+							provider = { "i", 50400 },	-- Ashen Band of Endless Wisdom
+						}),
+					},
 				}),
 				q(24846, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Endless Vengeance
+							provider = { "i", 50402 },	-- Ashen Band of Endless Vengeance
+						}),
+					},
 				}),
 				q(24847, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Endless Courage
+							provider = { "i", 50404 },	-- Ashen Band of Endless Courage
+						}),
+					},
 				}),
 				q(25246, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Endless Might
+							provider = { "i", 52572 },	-- Ashen Band of Endless Might
+						}),
+					},
 				}),
 				q(25247, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Might
+							provider = { "i", 52569 },	-- Ashen Band of Might
+						}),
+					},
 				}),
 				q(25248, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Greater Might
+							provider = { "i", 52570 },	-- Ashen Band of Greater Might
+						}),
+					},
 				}),
 				q(25249, {	-- A Change of Heart
 					qg = 39509,	-- Aronen <Apprentice to Ormus>
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Ashen Band of Unmatched Might
+							provider = { "i", 52571 },	-- Ashen Band of Unmatched Might
+						}),
+					},
 				}),
 				-- Weekly Raid Quests
 				q(24874, {	-- Blood Quickening [10]

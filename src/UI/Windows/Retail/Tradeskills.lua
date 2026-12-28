@@ -219,6 +219,22 @@ app:CreateWindow("Tradeskills", {
 		}))
 
 		local MissingRecipes = {}
+		-- The harvested ReagentsDB in the Saved Variables, to replace the content of ReagentsDB.Retail.lua. It uses the readable
+		-- format of that file, [reagentItemID][recipeID] = { craftedItemID, reagentCount }, and starts with everything already known.
+		-- nil until a profession is opened while debugging. ReagentsDB.py writes that file, this is a way to compare it with the game
+		local HarvestedReagents
+		local function StartReagentHarvest()
+			if HarvestedReagents then return end
+			HarvestedReagents = {}
+			for reagentItemID,recipes in pairs(app.ReagentsDB) do
+				local harvested = {}
+				for recipeID,info in pairs(recipes) do
+					harvested[recipeID] = { app.UnpackReagent(info) }
+				end
+				HarvestedReagents[reagentItemID] = harvested
+			end
+			app.LocalizeGlobal("AllTheThingsHarvestItems", true).ReagentsDB = HarvestedReagents
+		end
 		-- Adds the pertinent information about a given recipeID to the reagentcache
 		local function CacheRecipeSchematic(recipeID)
 			local schematic = C_TradeSkillUI_GetRecipeSchematic(recipeID, false);
@@ -264,7 +280,7 @@ app:CreateWindow("Tradeskills", {
 						-- 	reagentItemID = salvageItemID
 						-- 	-- only requirement is Reagent -> Recipe -> Crafted | Reagent Count
 						-- 	-- Minimum Structure
-						-- 	-- reagentCache[reagentItemID][<recipeID>] = { craftedItemID, reagentCount }
+						-- 	-- reagentCache[reagentItemID][<recipeID>] = app.PackReagent(craftedItemID, reagentCount)
 						-- 	if reagentItemID then
 						-- 		itemRecipes = reagentCache[reagentItemID];
 						-- 		if not itemRecipes then
@@ -273,7 +289,7 @@ app:CreateWindow("Tradeskills", {
 						-- 		end
 						-- 		-- app.PrintDebug("Reagent",reagentItemID,"x 5 =>",craftedItemID,"via",app:SearchLink(cachedRecipe))
 						-- 		-- Salvage recipes are always '5' per
-						-- 		itemRecipes[recipeID] = { craftedItemID, 5 };
+						-- 		itemRecipes[recipeID] = app.PackReagent(craftedItemID, 5);
 						-- 	end
 						-- end
 						return
@@ -298,7 +314,7 @@ app:CreateWindow("Tradeskills", {
 						reagentItemID = reagentSlotSchematic.itemID;
 						-- only requirement is Reagent -> Recipe -> Crafted | Reagent Count
 						-- Minimum Structure
-						-- reagentCache[reagentItemID][<recipeID>] = { craftedItemID, reagentCount }
+						-- reagentCache[reagentItemID][<recipeID>] = app.PackReagent(craftedItemID, reagentCount)
 						if reagentItemID then
 							itemRecipes = reagentCache[reagentItemID];
 							if not itemRecipes then
@@ -306,34 +322,20 @@ app:CreateWindow("Tradeskills", {
 								reagentCache[reagentItemID] = itemRecipes;
 							end
 							-- app.PrintDebug("Reagent",reagentItemID,"x",reagentCount,"=>",craftedItemID,"via",recipeID)
-							itemRecipes[recipeID] = { craftedItemID, reagentCount };
+							itemRecipes[recipeID] = app.PackReagent(craftedItemID, reagentCount);
+							if HarvestedReagents then
+								itemRecipes = HarvestedReagents[reagentItemID];
+								if not itemRecipes then
+									itemRecipes = { };
+									HarvestedReagents[reagentItemID] = itemRecipes;
+								end
+								itemRecipes[recipeID] = { craftedItemID, reagentCount };
+							end
 						end
 					end
 				end
 			end
 		end
-		local function HarvestRecipes()
-			local reagentsDB = app.LocalizeGlobal("AllTheThingsHarvestItems", true)
-			reagentsDB.ReagentsDB = app.ReagentsDB
-			local Runner = self:GetRunner()
-			Runner.SetPerFrame(100);
-			local Run = Runner.Run;
-			for spellID,data in pairs(app.GetFieldContainer("spellID")) do
-				Run(CacheRecipeSchematic, spellID);
-			end
-			Runner.OnEnd(function()
-				app.print("Harvested all Sourced Recipes & Reagents => [Reagents]")
-			end);
-		end
-		-- Allows using /att harvest-reagents to collect all recipe data for ReagentDB
-		app.ChatCommands.Add("harvest-reagents", function(args)
-			HarvestRecipes()
-			return true
-		end, {
-			Category = "Maintenance",
-			"Usage : /att harvest-reagents",
-			L.TRADESKILLS_HARVEST_REAGENTS_DESC,
-		})
 		local function UpdateLocalizedCategories(self, updates)
 			if not updates.Categories then
 				-- app.PrintDebug("UpdateLocalizedCategories",self.lastTradeSkillID)
@@ -358,8 +360,7 @@ app:CreateWindow("Tradeskills", {
 			if not updates.Recipes then
 				-- app.PrintDebug("UpdateLearnedRecipes",self.lastTradeSkillID)
 				if app.Debugging then
-					local reagentsDB = app.LocalizeGlobal("AllTheThingsHarvestItems", true)
-					reagentsDB.ReagentsDB = app.ReagentsDB
+					StartReagentHarvest()
 				end
 				updates.Recipes = true;
 				wipe(MissingRecipes)
@@ -367,8 +368,9 @@ app:CreateWindow("Tradeskills", {
 				local learned, recipeID = {}, nil;
 				local recipeIDs = C_TradeSkillUI.GetAllRecipeIDs();
 				local acctSpells, charSpells = ATTAccountWideData.Spells, app.CurrentCharacter.Spells;
-				local spellRecipeInfo, currentCategoryID;
+				local spellRecipeInfo, currentCategoryID, isNextRank;
 				local categories = AllTheThingsAD.LocalizedCategoryNames;
+				local IsSpellKnownHelper = app.IsSpellKnownHelper;
 				-- app.PrintDebug("Scanning recipes",#recipeIDs)
 				for i = 1,#recipeIDs do
 					spellRecipeInfo = C_TradeSkillUI_GetRecipeInfo(recipeIDs[i]);
@@ -384,6 +386,7 @@ app:CreateWindow("Tradeskills", {
 							end
 						end
 						-- recipe is learned, so cache that it's learned regardless of being craftable
+						isNextRank = nil;
 						if spellRecipeInfo.learned then
 							-- Shadowlands recipes are weird...
 							local rank = spellRecipeInfo.unlockedRecipeLevel or 0;
@@ -391,6 +394,7 @@ app:CreateWindow("Tradeskills", {
 								-- when the recipeID specifically is available, it will show as available for ALL possible ranks
 								-- so we can check if the next known rank is also considered available for this recipeID
 								spellRecipeInfo = C_TradeSkillUI_GetRecipeInfo(recipeID, rank + 1);
+								isNextRank = true;
 								-- app.PrintDebug("NextRankCheck",recipeID,rank + 1, spellRecipeInfo.learned)
 							end
 						end
@@ -426,7 +430,10 @@ app:CreateWindow("Tradeskills", {
 									-- app.PrintDebug("Unlearned Enable-Type Recipe", link);
 								else
 									-- non-disabled, unlearned recipes shouldn't be marked as known by the character
-									if charSpells[recipeID] then
+									-- unless the game says the character knows the spell: the old First Aid bandages are listed as
+									-- unlearned under Tailoring for characters who learned them before 8.0, and trainers won't teach them again
+									-- (a recipe with ranks is checked for its next rank here, which knowing the spell says nothing about)
+									if charSpells[recipeID] and (isNextRank or not IsSpellKnownHelper(recipeID)) then
 										charSpells[recipeID] = nil;
 										-- local link = app:Linkify(recipeID, app.Colors.ChatLink, "search:spellID:"..recipeID);
 										-- app.PrintDebug("Unlearned Recipe", link);

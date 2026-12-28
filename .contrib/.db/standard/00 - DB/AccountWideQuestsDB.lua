@@ -2679,6 +2679,7 @@ local AccountWideQuestsDB = {
 	93945,	-- Ancient Curiosity: Utility
 	93965,	-- Pet Wranglin'
 	93965,	-- Pet Wranglin'
+	93998,	-- Guardian of the Tree
 	94000,	-- Sturdy Chest
 	94001,	-- Sturdy Chest
 	94002,	-- Sturdy Chest

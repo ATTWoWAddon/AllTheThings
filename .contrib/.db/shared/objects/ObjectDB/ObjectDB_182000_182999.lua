@@ -2733,9 +2733,9 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 		},
 	},
 [182939] = {
-		readable = "Telaar Bulletin Board",
+		readable = "Mailbox",
 		text = {
-			en = "Telaar Bulletin Board",
+			en = "Mailbox",
 			-- TODO: de = "",
 			-- TODO: es = "",
 			-- TODO: mx = "",
@@ -2744,7 +2744,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "邮箱",
 			-- TODO: tw = "",
 		},
 	},

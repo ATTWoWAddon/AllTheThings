@@ -41,6 +41,22 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						122421,	-- Umbral War-Adept
 						122056,	-- Viceroy Nezhar
 					},
+					groups = {
+						objective(1, {	-- 0/1 Glowing Key Fragment
+							provider = { "i", 152204 },	-- Glowing Key Fragment
+							crs = {
+								122056,	-- Viceroy Nezhar
+								122316,	-- Saprish <Ethereum-Lord of the Shadowguard>
+								122401,	-- Shadowguard Trickster
+								122403,	-- Shadowguard Champion
+								122404,	-- Dire Voidbender
+								122413,	-- Ruthless Riftstalker
+								122421,	-- Umbral War-Adept
+								122423,	-- Grand Shadow-Weaver
+								124171,	-- Merciless Subjugator
+							},
+						}),
+					},
 				}),
 				q(48864, {	-- The Broken Blacksmith
 					sourceQuest = 48230,	-- Fragment of the Past
@@ -56,13 +72,21 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					sourceQuest = 48864,	-- The Broken Blacksmith
 					qg = 125246,	-- Gaal <Blacksmith>
 					coord = { 56.9, 68.6, KROKUUN },
-					qi = 152201,	-- Armory Key Fragment (QI!)
+					groups = {
+						objective(1, {	-- 0/10 Armory Key Fragment
+							provider = { "i", 152201 },	-- Armory Key Fragment
+						}),
+					},
 				}),
 				q(48261, {	-- The Power to Reforge
 					sourceQuest = 48864,	-- The Broken Blacksmith
 					qg = 125246,	-- Gaal <Blacksmith>
 					coord = { 56.9, 68.6, KROKUUN },
-					qi = 152200,	-- Dendrite Cluster (QI!)
+					groups = {
+						objective(1, {	-- 0/15 Dendrite Cluster
+							provider = { "i", 152200 },	-- Dendrite Cluster
+						}),
+					},
 				}),
 				q(48803, {	-- Forging a Key to the Past
 					sourceQuests = {
@@ -76,10 +100,16 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					sourceQuest = 48803,	-- Forging a Key to the Past
 					qg = 125246,	-- Gaal <Blacksmith>
 					coord = { 56.9, 68.6, KROKUUN },
-					qi = 152203,	-- Reforged Armory Key (QI!)
+					qi = 152203,	-- Reforged Armory Key (PQI!)
 					groups = {
-						o(272918, {	-- Gilded Triumvirate Chest
-							i(152202),	-- Armor of the Triumvirate (QI!)
+						objective(3, {	-- 0/1 Armor of the Triumvirate
+							providers = {
+								{ "i", 152202 },	-- Armor of the Triumvirate
+								{ "o", 272918 },	-- Gilded Triumvirate Chest
+							},
+						}),
+						objective(4, {	-- 0/1 Defeat L'ura
+							provider = { "n", 124729 },	-- L'ura
 						}),
 						--
 						iensemble(152242),	-- Ensemble: Burnished Triumvirate Armor
@@ -93,22 +123,62 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(48959, {	-- Seat of the Triumvirate: Dark Fissures
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/4 Dark Fissure closed
+							provider = { "n", 127767 },	-- Dark Fissure
+						}),
+						objective(2, {	-- 0/1 L'ura slain
+							provider = { "n", 124729 },	-- L'ura
+						}),
+					},
 				}),
 				q(48953, {	-- Seat of the Triumvirate: Darkcaller
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Darkcaller slain
+							provider = { "n", 122457 },	-- Darkcaller
+						}),
+						objective(2, {	-- 0/1 L'ura slain
+							provider = { "n", 124729 },	-- L'ura
+						}),
+					},
 				}),
 				q(48985, {	-- Seat of the Triumvirate: Twilight-Harbinger Tharuul
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Twilight-Harbinger Tharuul slain
+							provider = { "n", 127906 },	-- Twilight-Harbinger Tharuul
+						}),
+						objective(2, {	-- 0/1 L'ura slain
+							provider = { "n", 124729 },	-- L'ura
+						}),
+					},
 				}),
 				q(48957, {	-- Seat of the Triumvirate: Void-Blade Zedaat
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Void-Blade Zedaat slain
+							provider = { "n", 127911 },	-- Void-Blade Zedaat
+						}),
+						objective(2, {	-- 0/1 L'ura slain
+							provider = { "n", 124729 },	-- L'ura
+						}),
+					},
 				}),
 				q(48951, {	-- Seat of the Triumvirate: Voidmaw
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Voidmaw slain
+							provider = { "n", 122456 },	-- Voidmaw
+						}),
+						objective(2, {	-- 0/1 L'ura slain
+							provider = { "n", 124729 },	-- L'ura
+						}),
+					},
 				}),
 			}),
 			n(ZONE_DROPS, {

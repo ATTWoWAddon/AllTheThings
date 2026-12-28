@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
 local ach,crit,de,en,flt,h,i,mnt,p,q,s,toy=_.CreateAchievement,_.CreateAchievementCriteria,_.CreateDecor,_.CreateEnsemble,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateMount,_.CreateSpecies,_.CreateQuest,_.CreateItemSource,_.CreateToy;
@@ -47,7 +47,7 @@ p(4862,{awp=110207,itemID=248073,npcID=248495,spellID=1246166,u=3}),
 p(347,{awp=40300,b=1,itemID=78916,npcID=58163,spellID=110029,u=3}),
 p(4266,{awp=110207,b=1,itemID=208751,npcID=209681,spellID=420759,u=3,g={
 ach(19030,{u=3}),
-q(82809,{qgs={209681},u=3,g={
+q(82809,{qg=209681,u=3,g={
 p(4590,{b=1,itemID=224259,npcID=224716,spellID=452222,u=3}),
 p(4589,{b=1,itemID=224261,npcID=224717,spellID=452221,u=3}),
 p(4591,{b=1,itemID=224260,npcID=224718,spellID=452223,u=3})}})}}),
@@ -56,13 +56,15 @@ p(2051,{awp=70300,b=1,itemID=147900,npcID=122033,spellID=243499,u=3}),
 p(2184,{awp=80001,b=1,itemID=160587,npcID=138742,spellID=272771,u=3}),
 p(4568,{awp=110105,b=1,itemID=223498,npcID=223691,spellID=449280,u=3}),(_.OnInitDB.RegionExclusiveCN)(
 p(4717,{awp=110007,itemID=233190,npcID=234439,spellID=473300,u=3})),
+p(311,{awp=120107,itemID=72068,npcID=53283,pb=1,rwp=50407,spellID=98736,u=2,g={
+crit(23740,{achID=8397,id=12,pb=1})}}),
+p(1691,{awp=120107,itemID=128426,npcID=95841,rwp=100107,spellID=190020,u=2,g={
+crit(28787,{achID=10321,id=1,u=2})}}),
 p(156,{awp=90005,b=1,itemID=32588,npcID=23234,rwp=90105,spellID=40549,u=2}),
 p(2185,{awp=80001,b=1,itemID=160588,npcID=138741,rwp=100107,spellID=272772,u=2}),
 p(316,{awp=40100,b=1,itemID=70099,npcID=53623,rwp=80300,spellID=99578,u=2}),
 p(2623,{awp=80300,itemID=258414,npcID=151788,rwp=100107,spellID=294231,u=2}),
 i(69847,{awp=40100,b=1,f=101,rwp=40200,spellID=98736,u=2}),
-p(311,{awp=40200,itemID=72068,npcID=53283,pb=1,rwp=50407,spellID=98736,u=2,g={
-crit(23740,{achID=8397,awp=50400,id=12,pb=1})}}),
 p(245,{awp=30302,b=1,description="This item is available only if you purchase the Plush Toy and redeem the code.",itemID=49662,npcID=36908,rwp=80300,spellID=69535,u=2}),
 p(4421,{awp=100205,b=1,itemID=213556,npcID=217530,rwp=100205,spellID=434792,u=2}),
 p(249,{b=1,itemID=49693,npcID=36979,rwp=100002,spellID=69677,u=2}),
@@ -72,8 +74,6 @@ p(1936,{awp=70100,b=1,itemID=141893,npcID=113527,rwp=100107,spellID=225761,u=2})
 i(68384,{awp=40003,b=1,f=101,rwp=80300,u=2}),
 p(296,{awp=40003,b=1,itemID=68618,npcID=51601,r=2,rwp=80300,spellID=95786,u=2}),
 p(298,{awp=40003,b=1,itemID=68619,npcID=51649,r=1,rwp=80300,spellID=95909,u=2}),
-p(1691,{awp=60202,itemID=128426,npcID=95841,rwp=100107,spellID=190020,u=2,g={
-crit(28787,{achID=10321,awp=90100,id=1,u=2})}}),
 p(248,{b=1,itemID=49665,npcID=36911,rwp=100002,spellID=69541,u=2}),
 p(4682,{awp=110005,b=1,itemID=231294,npcID=232502,rwp=110007,spellID=468186,u=2}),
 p(2890,{awp=100105,b=1,itemID=190601,npcID=171025,rwp=100107,spellID=333570,u=2}),
@@ -334,10 +334,8 @@ s(106580,172377,{f=2,loc=45}),
 s(106577,172374,{f=2,loc=42}),
 s(106583,172380,{f=2,loc=46})}}),
 en(209336,{awp=110207,questID=78048,spellID=422666,tmogSetID=3128,u=3,g={
-q(77813,{coords={
-[2112]={{45.4,55.2}}},DisablePartySync=1,isBreadcrumb=1,lvl=10,nextQuests={77815},qgs={197478},u=3}),
-q(77815,{coords={
-[2022]={{75.2,55}}},lvl=10,qgs={193359},sourceQuests={77813},u=3,g={
+q(77813,{coords=21120454005520,DisablePartySync=1,isBreadcrumb=1,lvl=10,nextQuests={77815},qg=197478,u=3}),
+q(77815,{coords=20220752005500,lvl=10,qg=193359,sourceQuest=77813,u=3,g={
 en(209417,{questID=78049,spellID=422722,tmogSetID=3129,u=3,g={
 s(190677,209321,{f=2,loc=47}),
 s(190683,209331,{f=3}),
@@ -348,8 +346,7 @@ s(190687,209335,{f=2,loc=45}),
 s(190686,209334,{f=2,loc=41}),
 s(191197,210020,{f=2,loc=44}),
 s(190685,209333,{f=2,loc=40})}})}}),
-q(81993,{coords={
-[2112]={{38.3,94.9}}},lvl=10,qgs={222277},qis={220737},u=3,g={
+q(81993,{coords=21120383009490,lvl=10,qg=222277,qi=220737,u=3,g={
 s(218742,220710,{f=2,loc=47,u=3}),
 s(218741,220709,{f=2,loc=42,u=3}),
 s(218748,220716,{f=2,loc=45,u=3}),
@@ -378,10 +375,8 @@ s(218754,220722,{f=2,loc=40,u=3}),
 s(218755,220723,{f=2,loc=46,u=3}),
 s(218758,220726,{f=2,loc=43,u=3})}}),
 q(84908,{DisablePartySync=1,lc={1,"questID",83024},lvl=70,u=3}),
-q(83024,{coords={
-[2339]={{35.3,38.2}}},lvl=70,qgs={225347},sym={{"select","questID",81993},{"pop"}},u=3}),
-q(81994,{coords={
-[2112]={{38.3,94.9}}},lvl=10,qgs={222277},sourceQuests={81993,83024},u=3,g={
+q(83024,{coords=23390353003820,lvl=70,qg=225347,sym={{"select","questID",81993},{"pop"}},u=3}),
+q(81994,{coords=21120383009490,lvl=10,qg=222277,sourceQuests={81993,83024},u=3,g={
 s(218740,220708,{f=2,loc=42,u=3}),
 s(218738,220706,{f=2,loc=45,u=3}),
 s(218737,220705,{f=2,loc=41,u=3}),
@@ -397,8 +392,7 @@ s(218761,220729,{f=2,loc=45,u=3}),
 s(218760,220728,{f=2,loc=41,u=3}),
 s(218762,220730,{f=2,loc=44,u=3}),
 s(218759,220727,{f=2,loc=40,u=3})}}),
-q(83025,{coords={
-[2339]={{35.3,38.2}}},lvl=70,qgs={225347},sym={{"select","questID",81994},{"pop"}},u=3}),
+q(83025,{coords=23390353003820,lvl=70,qg=225347,sym={{"select","questID",81994},{"pop"}},u=3}),
 s(190677,209321,{f=2,loc=47}),
 s(190676,209320,{f=2,loc=42}),
 s(190682,209330,{f=2,loc=45}),
@@ -611,6 +605,10 @@ mnt(1244260,{awp=110205,b=1,itemID=246920,rwp=110207,u=2}),
 mnt(290133,{awp=80100,b=1,itemID=166775,lvl=10,u=3}),
 mnt(359317,{awp=90105,u=3}),
 mnt(397406,{awp=100100,b=1,itemID=206167,lvl=10,u=3}),
+mnt(163025,{awp=120107,b=1,itemID=112327,lvl=10,rwp=80300,u=2}),
+mnt(163024,{awp=120107,b=1,itemID=112326,lvl=10,rwp=100107,u=2,g={
+toy(112324,{b=1,u=2})}}),
+mnt(98727,{awp=120107,b=1,itemID=69846,lvl=10,rwp=100002,u=2}),
 mnt(302361,{awp=80205,itemID=207964,lvl=10,r=2,rwp=100100,u=2}),
 mnt(302362,{awp=80205,itemID=207963,lvl=10,r=1,rwp=100100,u=2}),
 mnt(139595,{awp=50200,b=1,itemID=95341,lvl=10,rwp=80300,u=2}),
@@ -622,7 +620,6 @@ mnt(466812,{awp=110005,b=1,itemID=230185,lvl=10,rwp=110007,u=2}),
 mnt(466845,{awp=110005,b=1,itemID=230201,lvl=10,rwp=110007,u=2}),
 mnt(419345,{awp=110002,itemID=208598,lvl=10,rwp=110005,u=2}),
 mnt(1226851,{awp=110105,b=1,itemID=238966,rwp=110107,u=2}),
-mnt(163025,{awp=60002,b=1,itemID=112327,lvl=10,rwp=80300,u=2}),
 mnt(255696,{awp=70305,b=1,itemID=153540,lvl=10,r=1,rwp=100100,u=2}),
 mnt(153489,{awp=50402,b=1,itemID=107951,lvl=10,rwp=100107,u=2}),
 mnt(189998,{awp=90100,b=1,itemID=128425,lvl=10,rwp=100107,u=2}),
@@ -634,10 +631,7 @@ mnt(431359,{awp=110005,b=1,itemID=212228,lvl=10,rwp=110100,u=2}),
 mnt(272770,{awp=80001,b=1,itemID=160589,lvl=10,rwp=100107,u=2}),
 mnt(431360,{awp=100205,b=1,itemID=212229,lvl=10,rwp=100205,u=2}),
 mnt(472488,{awp=110007,b=1,itemID=233020,lvl=10,rwp=110100,u=2}),
-mnt(107203,{awp=100002,b=1,itemID=76755,lvl=10,rwp=100002,u=2}),
-mnt(163024,{awp=60002,b=1,itemID=112326,lvl=10,rwp=100107,u=2,g={
-toy(112324,{b=1,u=2})}}),
-mnt(98727,{awp=40100,b=1,itemID=69846,lvl=10,rwp=100002,u=2})}}),
+mnt(107203,{awp=100002,b=1,itemID=76755,lvl=10,rwp=100002,u=2})}}),
 flt(102,{awp=80105,u=3,g={
 toy(208704,{awp=110207,b=1,u=3}),
 toy(172179,{awp=100200,b=1,u=3}),

@@ -118,6 +118,12 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Old MacDonald
+								provider = { "n", 65648 },	-- Old MacDonald <Master Pet Tamer>
+								coord = { 60.8, 18.6, WESTFALL },
+							}),
+						},
 					}),
 				},
 			}),
@@ -200,26 +206,22 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			q(136, {	-- Captain Sanders' Hidden Treasure (1/4)
-				provider = { "i", 1357 },	-- Captain Sanders' Treasure Map (QS!)
+				qs = 1357,	-- Captain Sanders' Treasure Map (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 10,
 			}),
 			q(138, {	-- Captain Sanders' Hidden Treasure (2/4)
 				sourceQuest = 136,	-- Captain Sanders' Hidden Treasure (1/4)
-				providers = {
-					{ "o",   35 },	-- Captain's Footlocker
-					{ "i", 1358 },	-- A Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 35 },	-- Captain's Footlocker
+				qi = 1358,	-- A Clue to Sander's Treasure (PQI!)
 				coord = { 25.9, 47.77, WESTFALL },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 10,
 			}),
 			q(139, {	-- Captain Sanders' Hidden Treasure (3/4)
 				sourceQuest = 138,	-- Captain Sanders' Hidden Treasure (2/4)
-				providers = {
-					{ "o",   36 },	-- Broken Barrel
-					{ "i", 1361 },	-- Another Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 36 },	-- Broken Barrel
+				qi = 1361,	-- Another Clue to Sander's Treasure (PQI!)
 				coord = { 40.50, 47.82, WESTFALL },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 10,
@@ -228,9 +230,9 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				sourceQuest = 139,	-- Captain Sanders' Hidden Treasure (3/4)
 				providers = {
 					{ "o",   34 },	-- Old Jug
-					{ "i", 1362 },	-- Final Clue to Sanders' Treasure (PQI!)
 					{ "o",   33 },	-- Locked Chest
 				},
+				qi = 1362,	-- Final Clue to Sanders' Treasure (PQI!)
 				coords = {
 					{ 40.62, 17.01, WESTFALL },
 					{ 25.97, 16.90, WESTFALL },
@@ -245,7 +247,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			q(26353, {	-- Captain Sanders' Hidden Treasure (1/4)
-				provider = { "i", 1357 },	-- Captain Sanders' Treasure Map (QS!)
+				qs = 1357,	-- Captain Sanders' Treasure Map (QS!)
 				coord = { 49.2, 9.80, WESTFALL },
 				timeline = { ADDED_4_0_3 },
 				crs = {
@@ -263,30 +265,24 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 			}),
 			q(26354, {	-- Captain Sanders' Hidden Treasure (2/4)
 				sourceQuest = 26353,	-- Captain Sanders' Hidden Treasure (1/4)
-				providers = {
-					{ "o", 307330 },	-- Captain's Footlocker
-					{ "i",   1358 },	-- A Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 307330 },	-- Captain's Footlocker
 				coord = { 25.9, 47.8, WESTFALL },
 				timeline = { ADDED_4_0_3 },
+				qi = 1358,	-- A Clue to Sanders' Treasure (PQI!)
 			}),
 			q(26355, {	-- Captain Sanders' Hidden Treasure (3/4)
 				sourceQuest = 26354,	-- Captain Sanders' Hidden Treasure (2/4)
-				providers = {
-					{ "o", 307307 },	-- Broken Barrel
-					{ "i",   1361 },	-- Another Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 307307 },	-- Broken Barrel
 				coord = { 40.5, 47.8, WESTFALL },
 				timeline = { ADDED_4_0_3 },
+				qi = 1361,	-- Another Clue to Sanders' Treasure (PQI!)
 			}),
 			q(26356, {	-- Captain Sanders' Hidden Treasure (4/4)
 				sourceQuest = 26355,	-- Captain Sanders' Hidden Treasure (3/4)
-				providers = {
-					{ "o", 307277 },	-- Old Jug
-					{ "i",   1362 },	-- Final Clue to Sander's Treasure (PQI!)
-				},
+				provider = { "o", 307277 },	-- Old Jug
 				coord = { 40.6, 17.0, WESTFALL },
 				timeline = { ADDED_4_0_3 },
+				qi = 1362,	-- Final Clue to Sanders' Treasure (PQI!)
 				groups = {
 					i(3343),	-- Captain Sanders' Booty Bag
 					i(3344),	-- Captain Sanders' Sash
@@ -314,12 +310,14 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 					TIRISFAL_GLADES,
 					WESTFALL,
 				},
-				cost = { { "i", 11109, 1 } },	-- Special Chicken Feed
 				-- #if BEFORE 3.1.0
 				races = ALLIANCE_ONLY,
 				-- #endif
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Special Chicken Feed
+						cost = {{ "i", 11109, 1 }},	-- Special Chicken Feed
+					}),
 					i(11110, {	-- Westfall Chicken (PET!)
 						-- #if BEFORE 3.1.0
 						description = "A Horde player can get this pet if they have an Alliance character complete the quest itself and allow the Horde player to loot the egg.",
@@ -370,7 +368,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 			}),
 			q(26296, {	-- Evidence Collection
 				sourceQuest = 26292,	-- To Moonbrook
-				provider = { "i", 58117 },	-- Red Bandana (QS!)
+				qs = 58117,	-- Red Bandana (QS!)
 				coord = { 42.6, 69.4, WESTFALL },	-- center of area where Moonbrook Thugs spawn
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -457,6 +455,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				races = ALLIANCE_ONLY,
 				lvl = 8,
 				-- #if BEFORE CATA
+				qi = 1971,	-- Furlbrow's Deed (PQI!)
 				groups = {
 					i(5057),	-- Ripe Watermelon
 					i(4656),	-- Small Pumpkin
@@ -467,17 +466,19 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				qg = 235,	-- Salma Saldean
 				coord = { 56.4, 30.6, WESTFALL },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 723, 8 } },	-- Goretusk Liver
 				races = ALLIANCE_ONLY,
 				lvl = 9,
 				sym = {{ "select", "itemID", 724 }},	-- Goretusk Liver Pie
 				groups = {
+					objective(1, {	-- 0/8 Goretusk Liver
+						cost = {{ "i", 723, 8 }},	-- 8x Goretusk Liver
+					}),
 					i(2697),	-- Recipe: Goretusk Liver Pie (RECIPE!)
 				},
 			}),
 			q(26252, {	-- Heart of the Watcher
 				sourceQuest = 26236,	-- Shakedown at the Saldean's
-				provider = { "i", 57935 },	-- Harvest Watcher Heart
+				qs = 57935,	-- Harvest Watcher Heart (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				cr = 114,	-- Harvest Watcher
@@ -1059,9 +1060,13 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				qg = 239,	-- Grimbooze Thunderbrew
 				coord = { 44.6, 80.2, WESTFALL },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 6037, 1 } },	-- Truesilver Bar
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/1 Truesilver Bar
+						cost = {{ "i", 6037, 1 }},	-- Truesilver Bar
+					}),
+				},
 			}),
 			q(51, {		-- Sweet Amber (4/5)
 				sourceQuest = 50,	-- Sweet Amber (3/5)
@@ -1360,10 +1365,12 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				qg = 239,	-- Grimbooze Thunderbrew
 				coord = { 44.6, 80.2, WESTFALL },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 1274, 5 } },	-- Hops
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/5 Hops
+						cost = {{ "i", 1274, 5 }},	-- 5x Hops
+					}),
 					i(1262),	-- Keg of Thunderbrew
 				},
 			}),
@@ -1404,12 +1411,14 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 					{ "i", 729, 3 },	-- Stringy Vulture Meat
 					{ "i", 730, 3 },	-- Murloc Eye
 					{ "i", 731, 3 },	-- Goretusk Snout
-					{ "i", 732, 3 },	-- Okra
 				},
 				races = ALLIANCE_ONLY,
 				lvl = 9,
 				sym = {{ "select", "itemID", 733 }},	-- Westfall Stew
 				groups = {
+					objective(1, {	-- 0/3 Okra
+						cost = {{ "i", 732, 3 }},	-- 3x Okra
+					}),
 					i(728),	-- Recipe: Westfall Stew (RECIPE!)
 					i(1479),	-- Salma's Oven Mitts
 					i(2225),	-- Sharp Kitchen Knife
@@ -2013,16 +2022,6 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 					-- #endif
 				},
 			}),
-			-- #if BEFORE 10.1.7
-			i(1933, {	-- Staff of Conjuring
-				coords = {
-					{ 44.6, 69.4, WESTFALL },
-					{ 42.6, 71.6, WESTFALL },
-				},
-				timeline = { REMOVED_4_0_3 },	-- Moved to Brainwashed Noble in 10.1.7
-				cr = 619,	-- Defias Conjurer
-			}),
-			-- #endif
 			-- #if BEFORE CATA
 			i(729, {	-- Stringy Vulture Meat
 				timeline = { REMOVED_4_0_3 },

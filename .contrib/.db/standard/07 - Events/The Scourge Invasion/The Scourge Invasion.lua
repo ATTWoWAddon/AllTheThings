@@ -142,10 +142,12 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				sourceQuest =
 					9153,	-- Under the Shadow
 				timeline = { REMOVED_WITH_NAXX_RELEASE_OR_SOD },
-				cost = { { "i", 22484, 30 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/30 Necrotic Rune
+						cost = {{ "i", 22484, 30 }},	-- Necrotic Rune
+					}),
 					i(23084, {	-- Gloves of Undead Cleansing
 						timeline = { REMOVED_WITH_NAXX_RELEASE_OR_SOD },
 					}),
@@ -182,10 +184,12 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				sourceQuest =
 					9153,	-- Under the Shadow
 				timeline = { REMOVED_WITH_NAXX_RELEASE_OR_SOD },
-				cost = { { "i", 22484, 8 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/8 Necrotic Rune
+						cost = {{ "i", 22484, 8 }},	-- Necrotic Rune
+					}),
 					i(23123),	-- Blessed Wizard Oil
 				},
 			}),
@@ -220,10 +224,12 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				sourceQuest =
 					9153,	-- Under the Shadow
 				timeline = { REMOVED_WITH_NAXX_RELEASE_OR_SOD },
-				cost = { { "i", 22484, 8 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/8 Necrotic Rune
+						cost = {{ "i", 22484, 8 }},	-- Necrotic Rune
+					}),
 					i(23122),	-- Consecrated Sharpening Stone
 				},
 			}),
@@ -275,17 +281,13 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				lvl = 65,
 			}),
 			q(9304, {	-- Document from the Front
-				providers = {
-					{ "i", 22975 },	-- A Smudged Document
-					{ "i", 22948 },	-- A Smudged Document
-				},
+				qs = 22975,	-- A Smudged Document (QS!)
+				qi = 22948,	-- A Smudged Document (PQI!)
 				lvl = 45,
 			}),
 			q(9301, {	-- Envelope from the Front
-				providers = {
-					{ "i", 22970 },	-- A Bloodstained Envelope
-					{ "i", 22930 },	-- A Bloodstained Envelope
-				},
+				qs = 22970,	-- A Bloodstained Envelope (QS!)
+				qi = 22930,	-- A Bloodstained Envelope (PQI!)
 				lvl = 45,
 			}),
 			q(9310, {	-- Faint Necrotic Crystal
@@ -434,18 +436,16 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				lvl = 65,
 			}),
 			q(9295, {	-- Letter from the Front
-				providers = {
-					{ "i", 22977 },	-- A Torn Letter
-					{ "i", 22932 },	-- A Torn Letter
-				},
+				qs = 22977,	-- A Torn Letter (QS!)
+				qi = 22932,	-- A Torn Letter (PQI!)
 				lvl = 45,
 			}),
 			q(9154, {	-- Light's Hope Chapel
 				providers = {
 					{ "n", 16241 },	-- Argent Recruiter <The Argent Dawn>
 					{ "n", 16255 },	-- Argent Scout <The Argent Dawn>
-					{ "i", 22595 },	-- Call to Arms Announcement
 				},
+				qi = 22595,	-- Call to Arms Announcement (PQI!)
 				coords = {
 					{ 64.5, 44.2, DARNASSUS },
 					{ 77.3, 42.8, DARNASSUS },
@@ -485,10 +485,12 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				sourceQuest =
 					9153,	-- Under the Shadow
 				timeline = { REMOVED_WITH_NAXX_RELEASE },
-				cost = { { "i", 22484, 15 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/15 Necrotic Rune
+						cost = {{ "i", 22484, 15 }},	-- Necrotic Rune
+					}),
 					i(13446),	-- Major Healing Potion
 				},
 			}),
@@ -514,25 +516,23 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				sourceQuest =
 					9153,	-- Under the Shadow
 				timeline = { REMOVED_WITH_NAXX_RELEASE },
-				cost = { { "i", 22484, 15 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/15 Necrotic Rune
+						cost = {{ "i", 22484, 15 }},	-- Necrotic Rune
+					}),
 					i(13444),	-- Major Mana Potion
 				},
 			}),
 			q(9302, {	-- Missive from the Front
-				providers = {
-					{ "i", 22973 },	-- A Crumpled Missive
-					{ "i", 22944 },	-- A Crumpled Missive
-				},
+				qs = 22973,	-- A Crumpled Missive (QS!)
+				qi = 22944,	-- A Crumpled Missive (PQI!)
 				lvl = 45,
 			}),
 			q(9299, {	-- Note from the Front
-				providers = {
-					{ "i", 22972 },	-- A Careworn Note
-					{ "i", 22945 },	-- A Careworn Note
-				},
+				qs = 22972,	-- A Careworn Note (QS!)
+				qi = 22945,	-- A Careworn Note (PQI!)
 				lvl = 45,
 			}),
 			q(12785, {	-- Orgrimmar (Troll)
@@ -554,10 +554,8 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				lvl = 65,
 			}),
 			q(9300, {	-- Page from the Front
-				providers = {
-					{ "i", 22974 },	-- A Ragged Page
-					{ "i", 22946 },	-- A Ragged Page
-				},
+				qs = 22974,	-- A Ragged Page (QS!)
+				qi = 22946,	-- A Ragged Page (PQI!)
 				lvl = 45,
 			}),
 			q(9085, {	-- Shadows of Doom
@@ -615,10 +613,12 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 				sourceQuest =
 					9153,	-- Under the Shadow
 				timeline = { REMOVED_WITH_NAXX_RELEASE },
-				cost = { { "i", 22484, 10 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/10 Necrotic Rune
+						cost = {{ "i", 22484, 10 }},	-- Necrotic Rune
+					}),
 					i(22999),	-- Tabard of the Argent Dawn
 				},
 			}),
@@ -664,13 +664,17 @@ local invasion = n(THE_SCOURGE_INVASION, bubbleDownFiltered({
 			q(9153, {	-- Under the Shadow
 				qg = 16361,	-- Commander Thomas Helleran <The Argent Dawn>
 				coord = { 81.1, 60.6, EASTERN_PLAGUELANDS },
-				cost = { { "i", 22484, 10 } },	-- Necrotic Rune
 				isYearly = true,
 				lvl = 50,
 				sym = {{ "select", "itemID",
 					23123,	-- Blessed Wizard Oil
 					23122,	-- Consecrated Sharpening Stone
 				}},
+				groups = {
+					objective(1, {	-- 0/10 Necrotic Rune
+						cost = {{ "i", 22484, 10 }},	-- 10x Necrotic Rune
+					}),
+				},
 			}),
 		}),
 		n(14684, {	-- Balzaphon

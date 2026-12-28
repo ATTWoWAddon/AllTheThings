@@ -718,7 +718,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(60, 60, 10),
 				}),
 				q(9418, {	-- Avruu's Orb
-					provider = { "i", 23580 },	-- Avruu's Orb
+					qs = 23580,	-- Avruu's Orb (QS!)
 					lvl = lvlsquish(60, 60, 10),
 					groups = {
 						i(25489),	-- Windtalker's Cloak
@@ -925,7 +925,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10134, {	-- Crimson Crystal Clue
-					provider = { "i", 29476 },	-- Crimson Crystal Shard
+					qs = 29476,	-- Crimson Crystal Shard (QS!)
 					lvl = lvlsquish(61, 61, 10),
 				}),
 				q(9399, {	-- Cruel Taskmasters
@@ -991,7 +991,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10229, {	-- Decipher the Tome
-					provider = { "i", 28552 },	-- A Mysterious Tome
+					qs = 28552,	-- A Mysterious Tome (QS!)
 					races = HORDE_ONLY,
 					lvl = lvlsquish(58, 58, 10),
 				}),
@@ -1219,11 +1219,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						{ "o", 185302 },	-- Fei Fei's Cache
 					},
 					coord = { 56.4, 62.9, HELLFIRE_PENINSULA },
-					cost = { { "i", 31799, 1 } },	-- Fei Fei Doggy Treat
 					races = ALLIANCE_ONLY,
 					repeatable = true,
 					lvl = lvlsquish(58, 58, 10),
 					groups = {
+						objective(1, {	-- 0/1 Fei Fei Doggy Treat
+							cost = {{ "i", 31799, 1 }},	-- Fei Fei Doggy Treat
+						}),
 						i(31795),	-- Draenei Prayer Beads
 					},
 				}),
@@ -1344,9 +1346,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				q(9563, {	-- Gaining Mirren's Trust
 					qg = 16851,	-- Mirren Longbeard
 					coord = { 23.9, 72.3, HELLFIRE_PENINSULA },
-					cost = { { "i", 23848, 1 } },	-- Nethergarde Bitter
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(60, 60, 10),
+					groups = {
+						objective(1, {	-- 0/1 Nethergarde Bitter
+							cost = {{ "i", 23848, 1 }},	-- Nethergarde Bitter
+						}),
+					},
 				}),
 				q(10382, {	-- Go to the Front
 					sourceQuest = 10163,	-- Mission: The Abyssal Shelf
@@ -1381,10 +1387,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(58, 58, 10),
 					groups = {
 						objective(1, {	-- 0/8 Purified Helboar Meat
-							provider = { "i", 23248 },	-- Purified Helboar Meat
-							cost = {
-								{ "i", 23268, 1 },	-- Purification Mixture
-								{ "i", 23270, 1 },	-- Tainted Helboar Meat
+							providers = {
+								{ "i", 23248 },	-- Purified Helboar Meat
+								{ "i", 23268 },	-- Purification Mixture
+								{ "i", 23270 },	-- Tainted Helboar Meat
 							},
 							crs = {
 								16863,	-- Deranged Helboar
@@ -1792,11 +1798,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					description = "Only available during |cFFFFD700Arelion's Mistress|r.",
 					qg = 17226,	-- Viera Sunwhisper
 					coord = { 27.2, 62.0, HELLFIRE_PENINSULA },
-					cost = { { "i", 29112, 1 } },	-- Cenarion Spirits
 					races = HORDE_ONLY,
 					repeatable = true,
 					lvl = lvlsquish(60, 60, 10),
 					groups = {
+						objective(1, {	-- 0/1 Cenarion Spirits
+							cost = {{ "i", 29112, 1 }},	-- Cenarion Spirits
+						}),
 						objective(1, {	-- Carinda's Scroll of Retribution used
 							questID = 9472,	-- Arelion's Mistress
 							provider = { "i", 23693 },	-- Carinda's Scroll of Retribution
@@ -1920,7 +1928,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(60, 60, 10),
 				}),
 				q(9373, {	-- Missing Missive
-					provider = { "i", 23338 },	-- Eroded Leather Case
+					qs = 23338,	-- Eroded Leather Case (QS!)
 					lvl = lvlsquish(58, 58, 10),
 				}),
 				q(10146, {	-- Mission: Gateways Murketh and Shaadraz [Alliance]
@@ -2418,10 +2426,8 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10395, {	-- The Dark Missive
-					providers = {
-						{ "i", 29588 },	-- Burning Legion Missive
-						{ "i", 29589 },	-- Burning Legion Missive
-					},
+					qs = 29588,	-- Burning Legion Missive (QS!)
+					qi = 29589,	-- Burning Legion Missive (PQI!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(58, 58, 10),
 				}),
@@ -2837,10 +2843,8 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10393, {	-- Vile Plans
-					providers = {
-						{ "i", 29590 },	-- Burning Legion Missive
-						{ "i", 29589 },	-- Burning Legion Missive
-					},
+					qs = 29590,	-- Burning Legion Missive (QS!)
+					qi = 29589,	-- Burning Legion Missive (PQI!)
 					races = HORDE_ONLY,
 					lvl = lvlsquish(58, 58, 10),
 				}),

@@ -12,7 +12,8 @@ L.ABBREVIATIONS[L.UNSORTED .. " %> " .. L.UNSORTED] = "|T" .. app.asset("WindowI
 
 -- Binding Localizations
 -- Each group of keybindings is a section of its own, since the game's keybinding list doesn't show headers inside a section.
--- The names of the Window keybindings and of windows which a game version doesn't have are set in Features - Keybindings.lua.
+-- The names of the Window keybindings and of windows which a game version doesn't have are set in Features - Keybindings.lua,
+-- the one which uses a quest item on the target in Quest Items.lua.
 BINDING_HEADER_ALLTHETHINGS = L.TITLE
 BINDING_NAME_ALLTHETHINGS_OPENSETTINGS = L.KEYBIND_OPEN_SETTINGS
 BINDING_NAME_ALLTHETHINGS_TOGGLEMAINLIST = L.TOGGLE_MAINLIST
@@ -92,6 +93,11 @@ for i=2,MaxLayer do
 end
 local ContainsTypesIndicators
 app.AddEventHandler("OnStartup", function() ContainsTypesIndicators = app.Modules.Fill.Settings.Icons end)
+-- Quest Objectives which the 'Objectives' Information Type already showed in this tooltip (on the quest's own
+-- objective lines), keyed by the Objective group. The Contains list skips them (their children still show), and
+-- the table is cleared once the Contains list is built so nothing carries over to the next tooltip.
+local MergedObjectives = setmetatable({}, { __mode = "k" })
+app.TooltipMergedObjectives = MergedObjectives
 local function BuildContainsInfo(root, entries, indent, layer)
 	local subgroups = root and root.g
 	if not subgroups or #subgroups == 0 then return end
@@ -100,7 +106,8 @@ local function BuildContainsInfo(root, entries, indent, layer)
 		-- If there's progress to display for a non-sourceIgnored group, then let's summarize a bit better.
 		if group.visible and not group.sourceIgnored and not group.skipContains then
 			-- Special case to ignore 'container' layers where the container is a Header which matches the ItemID of the parent
-			if group.headerID and group.headerID == root.itemID then
+			-- (and Objectives already shown on the quest's objective lines)
+			if (group.headerID and group.headerID == root.itemID) or MergedObjectives[group] then
 				BuildContainsInfo(group, entries, indent, layer)
 			else
 				-- Count it, but don't actually add it to entries if it meets the limit
@@ -164,6 +171,24 @@ local function GenerateSourcePath(group, l)
 	end
 	return group.text or RETRIEVING_DATA;
 end
+-- Tooltips whose content has more than this many entries are shown without sorting (sorting tens of thousands of
+-- entries, e.g. all the Things a currency buys, stalls the game for many seconds)
+local MaxSortedContainsEntries = 250
+-- Counts the entries within the groups (as deep as the Contains lines go), stopping once the limit is passed
+local function CountContainsEntries(g, limit, count, layer)
+	if not g then return count end
+	for i=1,#g do
+		count = count + 1
+		if count > limit then return count end
+		if layer < MaxLayer then
+			count = CountContainsEntries(g[i].g, limit, count, layer + 1)
+			if count > limit then return count end
+		end
+	end
+	return count
+end
+app.CountContainsEntries = function(g) return CountContainsEntries(g, MaxSortedContainsEntries, 0, 1) end
+app.MaxSortedContainsEntries = MaxSortedContainsEntries
 local function AddContainsData(group, tooltipInfo)
 	local key = group.key
 	local thingCheck = app.ThingKeys[key]
@@ -173,7 +198,9 @@ local function AddContainsData(group, tooltipInfo)
 	local working = group.working
 	-- Sort by the hierarchy of the group if not the raw group of an ATT list
 	-- (a search result which was built in the background has been sorted there)
-	if not working and not app.ActiveRowReference and not group.sortedForTooltip then
+	-- (a very large one is shown as it is: only the first few entries are shown anyway)
+	if not working and not app.ActiveRowReference and not group.sortedForTooltip
+		and CountContainsEntries(group.g, MaxSortedContainsEntries, 0, 1) <= MaxSortedContainsEntries then
 		app.Sort(group.g, app.SortDefaults.Hierarchy, true);
 	end
 	-- app.PrintDebug("SummarizeThings",app:SearchLink(group),group.g and #group.g,working)
@@ -182,6 +209,7 @@ local function AddContainsData(group, tooltipInfo)
 	ContainsLimit = app.Settings:GetTooltipSetting("ContainsCount") or 25;
 	ContainsExceeded = 0;
 	BuildContainsInfo(group, entries, 1, 1)
+	wipe(MergedObjectives)
 	-- app.Debugging = nil;
 	-- app.PrintDebug(entries and #entries,"contains entries")
 	if #entries > 0 then
@@ -614,6 +642,8 @@ local UpdatedAtGeneration = setmetatable({}, { __mode = "k" })
 app.MarkSearchResultsForUpdate = function()
 	SearchUpdateGeneration = SearchUpdateGeneration + 1
 	app.WipeTooltipInfoCache()
+	local WipeSecretTooltipCandidates = app.WipeSecretTooltipCandidates
+	if WipeSecretTooltipCandidates then WipeSecretTooltipCandidates() end
 end
 local function EnsureCurrentUpdate(group, working)
 	if group and UpdatedAtGeneration[group] ~= SearchUpdateGeneration then
@@ -632,7 +662,7 @@ end
 -- an Item would list them a second time under itself (they use it as a cost)
 local function CreateObjectFromProviderReferences(objectID, refs)
 	if not refs then return end
-	local root, coords, hasCoords, maps, itemID, sourceParent
+	local root, coords, maps, itemID, sourceParent
 	local o, providers, p, refCoords, refMaps
 	for i=1,#refs do
 		o = refs[i]
@@ -649,14 +679,8 @@ local function CreateObjectFromProviderReferences(objectID, refs)
 						-- used in more than one place: no single source to show
 						sourceParent = false
 					end
-					-- (coords are kept by map: { [mapID] = { { x, y }, ... } })
 					refCoords = o.coords
-					if refCoords then
-						for mapID,coordsForMap in pairs(refCoords) do
-							coords[mapID] = app.ArrayAppend(coords[mapID] or {}, coordsForMap)
-							hasCoords = true
-						end
-					end
+					if refCoords then app.AppendCoords(coords, refCoords) end
 					refMaps = o.maps
 					if refMaps then app.ArrayAppend(maps, refMaps) end
 					if not itemID then
@@ -674,7 +698,7 @@ local function CreateObjectFromProviderReferences(objectID, refs)
 		end
 	end
 	if not root then return end
-	if hasCoords then root.coords = coords end
+	if #coords > 0 then root.coords = coords end
 	if #maps > 0 then root.maps = maps end
 	if itemID and not app.ObjectIcons[objectID] then
 		root.icon = app.WOWAPI.GetItemIcon(itemID)
@@ -1032,24 +1056,6 @@ local function GetSearchResults(method, paramA, paramB, options, background)
 		-- app.PrintDebug("Final Group",group.key,group[group.key],group.collectible,group.collected,app:SearchLink(group.sourceParent),options and options.SkipFill and "SKIPFILL" or "FILL");
 		-- app.PrintDebug("Group Type",group.__type)
 
-		-- Special cases
-		-- This was added in https://github.com/ATTWoWAddon/AllTheThings/commit/97dfc7dd9d228f149635e7fcbccd1c22549316a4
-		-- in Dec 2020. I'm trying to figure out why other than forcibly reducing some Achievement tooltip size...
-		-- Going to remove this and see if any complaints since showing more accurate Achievement information than Blizz
-		-- default tooltip is probably a nicety - Runaway 2025-10-18
-		-- Don't show nested criteria of achievements (unless loading popout/row content)
-		-- if group.g and group.key == "achievementID" and app.GetSkipLevel() < 2 then
-		-- 	local noCrits = {};
-		-- 	-- print("achieve group",#group.g)
-		-- 	for i=1,#group.g do
-		-- 		if group.g[i].key ~= "criteriaID" then
-		-- 			noCrits[#noCrits+1] = group.g[i]
-		-- 		end
-		-- 	end
-		-- 	group.g = noCrits;
-		-- 	-- print("achieve nocrits",#group.g)
-		-- end
-
 		-- Fill the search result but not if the search itself was skipped (Mark of Honor) or indicated to skip
 		if not options or not options.SkipFill then
 			-- Fill up the group
@@ -1245,7 +1251,10 @@ local function BuildSearchResultsInBackground(method, paramA, paramB, options)
 	if group then
 		group.builtInBackground = true
 		if group.g then
-			SortForTooltipPausable(group.g, app.SortDefaults.Hierarchy)
+			-- (a very large result is shown as it is, see AddContainsData)
+			if app.CountContainsEntries(group.g) <= app.MaxSortedContainsEntries then
+				SortForTooltipPausable(group.g, app.SortDefaults.Hierarchy)
+			end
 			group.sortedForTooltip = true
 		end
 	end
@@ -1438,7 +1447,7 @@ local function GetCraftingOutputRecipes(thing)
 	local itemID = thing.itemID
 	for reagent,recipes in pairs(app.ReagentsDB) do
 		for recipeID,info in pairs(recipes) do
-			if info[1] == itemID then
+			if app.UnpackReagent(info) == itemID then
 				if recipeIDs then recipeIDs[#recipeIDs + 1] = recipeID
 				else recipeIDs = { recipeID } end
 			end
@@ -1469,7 +1478,7 @@ local function BuildSourceParent(group)
 	end
 	-- group with some Source-able data can be treated as specific Source
 	if not specificSource and (
-		group.npcID or group.crs or group.providers
+		group.npcID or group.cr or group.crs or group.providers
 	) then
 		specificSource = true;
 	end
@@ -1564,10 +1573,9 @@ local function BuildSourceParent(group)
 							end
 							break
 						-- or a header with tagged NCPs
-						elseif parent.headerID and parent.crs then
-							local npcs = parent.crs
-							for i=1,#npcs do
-								parents[#parents + 1] = CreateObject(SearchForObject("npcID", npcs[i], "field") or {["npcID"] = npcs[i]}, true)
+						elseif parent.headerID and (parent.cr or parent.crs) then
+							for _,npcID in app.EachID(parent.cr, parent.crs) do
+								parents[#parents + 1] = CreateObject(SearchForObject("npcID", npcID, "field") or {["npcID"] = npcID}, true)
 							end
 							break
 						end
@@ -1585,10 +1593,9 @@ local function BuildSourceParent(group)
 					end
 				end
 				-- Things tagged with many npcIDs should show all those NPCs as a Source
-				if thing.crs then
-					-- app.PrintDebug("thing.crs",#thing.crs)
+				if thing.cr or thing.crs then
 					local parentNPC;
-					for _,npcID in ipairs(thing.crs) do
+					for _,npcID in app.EachID(thing.cr, thing.crs) do
 						parentNPC = CreateObject(SearchForObject("npcID", npcID, "field") or {["npcID"] = npcID}, true)
 						parents[#parents + 1] = parentNPC
 						-- achievement criteria can nest inside their Source for clarity
@@ -1624,9 +1631,9 @@ local function BuildSourceParent(group)
 						end
 					end
 				end
-				-- Things tagged with qgs should show the quest givers as a Source
-				if thing.qgs then
-					for _,id in ipairs(thing.qgs) do
+				-- Things tagged with qg/qgs should show the quest givers as a Source
+				if thing.qg or thing.qgs then
+					for _,id in app.EachID(thing.qg, thing.qgs) do
 						-- app.PrintDebug("Root Provider",type,id);
 						local pRef = SearchForObject("npcID", id, "field");
 						if pRef then
@@ -1638,11 +1645,11 @@ local function BuildSourceParent(group)
 						end
 					end
 				end
-				-- Things tagged with qss should show where the quest starters are obtained as a Source
+				-- Things tagged with qs/qss should show where the quest starters are obtained as a Source
 				-- (e.g. the object a book is looted from, with the book nested inside),
 				-- or the quest starter itself when it has no known source
-				if thing.qss then
-					for _,id in ipairs(thing.qss) do
+				if thing.qs or thing.qss then
+					for _,id in app.EachID(thing.qs, thing.qss) do
 						local found
 						local items = SearchForField("itemID", id)
 						if items then
@@ -1973,21 +1980,19 @@ app:RegisterFuncEvent("PLAYER_LOGIN", function(addonName)
 	app.AddEventHandler("OnLoad", function()
 		local myGUID = app.GUID;
 		local myName, myRealm = currentCharacter.name, currentCharacter.realm;
-		local myRegex = "%|cff[A-z0-9][A-z0-9][A-z0-9][A-z0-9][A-z0-9][A-z0-9]"..myName.."%-"..myRealm.."%|r";
-		local otherName, otherRealm, otherText;
 		local toClean;
-		for guid,character in pairs(characterData) do
-			-- simple check on name/realm first
-			otherName = character.name;
-			otherRealm = character.realm;
-			otherText = character.text;
-			if guid ~= myGUID then
-				if otherName == myName and otherRealm == myRealm then
-					if toClean then toClean[#toClean+1] = guid
-					else toClean = { guid } end
-				elseif otherText and otherText:match(myRegex) then
-					if toClean then toClean[#toClean+1] = guid
-					else toClean = { guid } end
+		-- Names can repeat across regions. Without a realm only the current GUID is reliable.
+		if myName and myName ~= "" and myRealm and myRealm ~= "" then
+			local fullName = myName .. "-" .. myRealm;
+			for guid,character in pairs(characterData) do
+				local matches = character.name == myName and character.realm == myRealm;
+				-- A stale label can outlive a transfer. Use it only if both saved fields are missing.
+				if not character.name and not character.realm and character.text then
+					matches = character.text:match("^|cff%x%x%x%x%x%x(.*)|r$") == fullName;
+				end
+				if matches and guid ~= myGUID then
+					toClean = toClean or {};
+					toClean[#toClean+1] = guid;
 				end
 			end
 		end

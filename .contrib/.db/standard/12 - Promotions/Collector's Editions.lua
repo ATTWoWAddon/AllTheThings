@@ -397,58 +397,58 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 				groups = {
 					-- #if NOT ANYCLASSIC
 					q(8547, {	-- Welcome! (Blood Elf)
-						provider = { "i", 20938 },	-- Falconwing Square [Wrath+] / Sunstrider Isle Gift Voucher
+						qs = 20938,	-- Falconwing Square [Wrath+] / Sunstrider Isle Gift Voucher (QS!)
 						timeline = { ADDED_2_0_3 },
 						maps = { EVERSONG_WOODS },
 						races = { BLOODELF },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(12781, {	-- Welcome! (Death Knight)
-						provider = { "i", 39713 },	-- Ebon Hold Gift Voucher
+						qs = 39713,	-- Ebon Hold Gift Voucher (QS!)
 						timeline = { ADDED_3_0_2 },
 						maps = { EASTERN_PLAGUELANDS },
 						classes = { DEATHKNIGHT },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(9278, {	-- Welcome! (Draenei)
-						provider = { "i", 22888 },	-- Azure Watch Gift Voucher
+						qs = 22888,	-- Azure Watch Gift Voucher (QS!)
 						timeline = { ADDED_2_0_3 },
 						maps = { AZUREMYST_ISLE },
 						classes = { DRAENEI },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(5841, {	-- Welcome! (Dwarf, Gnome)
-						provider = { "i", 14647 },	-- Kharanos [Wrath+] / Coldridge Valley Gift Voucher
+						qs = 14647,	-- Kharanos [Wrath+] / Coldridge Valley Gift Voucher (QS!)
 						maps = { DUN_MOROGH },
 						races = { DWARF, GNOME },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(5805, {	-- Welcome! (Human)
-						provider = { "i", 14646 },	-- Goldshire [Wrath+] / Northshire Gift Voucher
+						qs = 14646,	-- Goldshire [Wrath+] / Northshire Gift Voucher (QS!)
 						maps = { ELWYNN_FOREST },
 						races = { HUMAN },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(5842, {	-- Welcome! (Night Elf)
-						provider = { "i", 14648 },	-- Dolanaar [Wrath+] / Shadowglen Gift Voucher
+						qs = 14648,	-- Dolanaar [Wrath+] / Shadowglen Gift Voucher (QS!)
 						maps = { TELDRASSIL },
 						races = { NIGHTELF },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(5843, {	-- Welcome! (Orc & Troll)
-						provider = { "i", 14649 },	-- Razor Hill [Wrath+] / Valley of Trials Gift Voucher
+						qs = 14649,	-- Razor Hill [Wrath+] / Valley of Trials Gift Voucher (QS!)
 						maps = { DUROTAR },
 						races = { ORC, TROLL },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(5844, {	-- Welcome! (Tauren)
-						provider = { "i", 14650 },	-- Bloodhoof Village [Wrath+] / Camp Narache Gift Voucher
+						qs = 14650,	-- Bloodhoof Village [Wrath+] / Camp Narache Gift Voucher (QS!)
 						maps = { MULGORE },
 						races = { TAUREN },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
 					}),
 					q(5847, {	-- Welcome! (Undead)
-						provider = { "i", 14651 },	-- Brill [Wrath+] / Deathknell Gift Voucher
+						qs = 14651,	-- Brill [Wrath+] / Deathknell Gift Voucher (QS!)
 						maps = { TIRISFAL_GLADES },
 						races = { UNDEAD },
 						_drop = { "g" },	-- API includes the pets and they are listed below separately
@@ -970,8 +970,9 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 						qg = 158635,	-- Xolartios <Eternal Traveler>
 						timeline = { ADDED_8_3_7 },	-- Still available to players that have the mount, able to share quest with others etc.
 						groups = {
-							i(172954),	-- Echo of Mortality (QI!)
-							--
+							objective(1, {	-- 0/40 Echo of Mortality
+								provider = { "i", 172954 },	-- Echo of Mortality
+							}),
 							i(172078),	-- Eternal Traveler's Cloak (COSMETIC!)
 							i(172079),	-- Eternal Traveler's Cuffs (COSMETIC!)
 							i(172080),	-- Eternal Traveler's Gauntlets (COSMETIC!)
@@ -1100,8 +1101,9 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 							coord = { 38.3, 94.9, VALDRAKKEN },
 							timeline = { ADDED_11_0_0, REMOVED_11_2_0 },
 							groups = {
-								i(220737),	-- Storm Spirit (QI!)
-								--
+								objective(1, {	-- 0/50 Storm Spirit
+									provider = { "i", 220737 },	-- Storm Spirit
+								}),
 								i(220710),	-- Champion Stormrider's Boots (COSMETIC!)
 								i(220709),	-- Champion Stormrider's Breastplate (COSMETIC!)
 								i(220716),	-- Champion Stormrider's Buckle (COSMETIC!)
@@ -1141,7 +1143,12 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 							provider = { "n", 225347 },	-- Stormrider Bruelda
 							coord = { 35.3, 38.2, DORNOGAL },
 							timeline = { ADDED_11_0_0, REMOVED_11_2_0 },
-							sym = {{"select","questID",81993},{"pop"}},	-- The Stormrider's Bond [Dragon Isle Version]
+							sym = {{"select","questID",81993},{"pop"},{"is","itemID"}},	-- The Stormrider's Bond [Dragon Isle Version]
+							groups = {
+								objective(1, {	-- 0/50 Storm Spirit
+									provider = { "i", 220737 },	-- Storm Spirit
+								}),
+							},
 						}),
 						q(81994, {	-- A Sacred Connection [Dragon Isles Version]
 							sourceQuests = {
@@ -1152,6 +1159,9 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 							coord = { 38.3, 94.9, VALDRAKKEN },
 							timeline = { ADDED_11_0_0, REMOVED_11_2_0 },
 							groups = {
+								objective(1, {	-- 0/500 Storm Spirit
+									provider = { "i", 220737 },	-- Storm Spirit
+								}),
 								i(220708),	-- Frenzied Stormrider's Breastplate (COSMETIC!)
 								i(220706),	-- Frenzied Stormrider's Buckle (COSMETIC!)
 								i(220705),	-- Frenzied Stormrider's Epaulets (COSMETIC!)
@@ -1173,7 +1183,12 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 							provider = { "n", 225347 },	-- Stormrider Bruelda
 							coord = { 35.3, 38.2, DORNOGAL },
 							timeline = { ADDED_11_0_0, REMOVED_11_2_0 },
-							sym = {{"select","questID",81994},{"pop"}},	-- A Sacred Connection [Dragon Isle Version]
+							sym = {{"select","questID",81994},{"pop"},{"is","itemID"}},	-- A Sacred Connection [Dragon Isle Version]
+							groups = {
+								objective(1, {	-- 0/500 Storm Spirit
+									provider = { "i", 220737 },	-- Storm Spirit
+								}),
+							},
 						}),
 						dragonridingrace(77793, {	-- Crystal Circuit - Storm Gryphon
 							provider = { "n", 202524 },	-- Bronze Timekeeper
@@ -1245,6 +1260,19 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 					provider = { "n", 209681 },	-- Squally
 					timeline = { ADDED_11_0_0 },
 					groups = {
+						objective(1, {	-- Speak with Kurdran Wildhammer
+							provider = { "n", 222277 },	-- Kurdran Wildhammer
+							coord = { 38.3, 94.9, VALDRAKKEN },
+						}),
+						objective(2, {	-- Flash found
+							provider = { "n", 224716 },	-- Flash
+						}),
+						objective(3, {	-- Gale found
+							provider = { "n", 224717 },	-- Gale
+						}),
+						objective(4, {	-- Thundo found
+							provider = { "n", 224718 },	-- Thundo
+						}),
 						i(224259),	-- Flash (PET!)
 						i(224261),	-- Gale (PET!)
 						i(224260),	-- Thundo (PET!)

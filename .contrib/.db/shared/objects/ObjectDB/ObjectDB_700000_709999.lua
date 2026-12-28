@@ -32,6 +32,22 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[702445] = {
+		readable = "Tiny, Fragile Gift",
+		text = {
+			en = "Tiny, Fragile Gift",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			mx = "Obsequio pequeño y frágil",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [705929] = {
 		readable = "Mislaid Treasure",
 		text = {

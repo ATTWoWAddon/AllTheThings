@@ -207,10 +207,8 @@ maproot(EASTERN_KINGDOMS, SWAMP_OF_SORROWS, {
 				},
 			}),
 			q(1393, {	-- Galen's Escape
-				providers = {
-					{ "n", 5391 },	-- Galen Goodward
-					{ "o", 32569 },	-- Galen's Strongbox
-				},
+				qg = 5391,	-- Galen Goodward
+				provider = { "o", 32569 },	-- Galen's Strongbox
 				coords = {
 					{ 65.4, 18.1, SWAMP_OF_SORROWS },
 					{ 47.9, 39.8, SWAMP_OF_SORROWS },
@@ -228,10 +226,8 @@ maproot(EASTERN_KINGDOMS, SWAMP_OF_SORROWS, {
 			}),
 			q(2701, {	-- Heroes of Old (2/2)
 				sourceQuest = 2702,	-- Heroes of Old (1/2)
-				providers = {
-					{ "n",   7750 },	-- Corporal Thund Splithoof
-					{ "o", 141980 },	-- Spectral Lockbox
-				},
+				qg = 7750,	-- Corporal Thund Splithoof
+				provider = { "o", 141980 },	-- Spectral Lockbox
 				coord = { 33.5, 66.0, SWAMP_OF_SORROWS },
 				lvl = 45,
 				groups = {
@@ -281,7 +277,7 @@ maproot(EASTERN_KINGDOMS, SWAMP_OF_SORROWS, {
 				lvl = 30,
 			}),
 			q(1392, {	-- Noboru the Cudgel
-				provider = { "i", 6196 },	-- Noboru's Cudgel
+				qs = 6196,	-- Noboru's Cudgel (QS!)
 				cr = 5477,	-- Noboru the Cudgel
 				lvl = 29,
 			}),
@@ -354,10 +350,8 @@ maproot(EASTERN_KINGDOMS, SWAMP_OF_SORROWS, {
 				},
 			}),
 			q(1423, {	-- The Lost Supplies
-				providers = {
-					{ "i", 6172 },	-- Lost Supplies
-					{ "o", 28604 },	-- Scattered Crate
-				},
+				provider = { "o", 28604 },	-- Scattered Crate
+				qs = 6172,	-- Lost Supplies (QS!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 30,

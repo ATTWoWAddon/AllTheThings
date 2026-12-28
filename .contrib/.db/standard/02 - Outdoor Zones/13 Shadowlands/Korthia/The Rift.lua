@@ -14,7 +14,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 			groups = {
 				n(QUESTS, {
 					q(64522, {	-- Stolen Korthian Supplies
-						provider = { "i", 187276 },	-- Stolen Korthian Supplies
+						qs = 187276,	-- Stolen Korthian Supplies (QS!)
 						minReputation = { FACTION_THE_ARCHIVISTS_CODEX, 3 },	-- Tier 3
 						isWeekly = true,
 						groups = {

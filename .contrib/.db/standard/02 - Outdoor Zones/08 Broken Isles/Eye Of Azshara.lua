@@ -24,6 +24,20 @@ maproot(BROKEN_ISLES, EYE_OF_AZSHARA, {
 			q(43805, {	-- Aquatic Assassination
 				isWorldQuest = true,
 				lvl = 110,
+				groups = {
+					objective(1, {	-- 0/6 Hatecoil Naga slain
+						providers = {
+							{ "n", 111632 },	-- Hatecoil Crusher
+							{ "n", 111636 },	-- Hatecoil Oracle
+							{ "n", 111638 },	-- Hatecoil Stormweaver
+							{ "n", 111635 },	-- Hatecoil Wrangler
+							{ "n", 111637 },	-- Hatecoil Warrior
+						},
+					}),
+					objective(2, {	-- 0/6 Wandering Shellback slain
+						provider = { "n", 111633 },	-- Wandering Shellback
+					}),
+				},
 			}),
 		}),
 	},

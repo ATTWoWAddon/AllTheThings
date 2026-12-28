@@ -95,9 +95,6 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					-- #if AFTER WRATH
 					maps = { BURNING_STEPPES },
 					-- #endif
-					-- #if BEFORE WRATH
-					cost = { { "i", 18705, 1 } },	-- Mature Black Dragon Sinew
-					-- #endif
 					timeline = REMOVED_WITH_CATA,
 					classes = { HUNTER },
 					lvl = lvlsquish(60, 60, 30),
@@ -121,6 +118,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								7046,	-- Searscale Drake
 							},
 						}),
+						-- #else
+						objective(1, {	-- 0/1 Mature Black Dragon Sinew
+							cost = {{ "i", 18705, 1 }},	-- Mature Black Dragon Sinew
+						}),
 						-- #endif
 						i(18724),	-- Enchanted Black Dragon Sinew
 					},
@@ -131,10 +132,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					coord = { 47.0, 24.48, FELWOOD },
 					timeline = REMOVED_WITH_CATA,
 					maps = { WINTERSPRING },
-					cost = { { "i", 18704, 1 } },	-- Mature Blue Dragon Sinew
 					classes = { HUNTER },
 					lvl = lvlsquish(60, 60, 30),
-					groups = { i(18714) },	-- Ancient Sinew Wrapped Lamina
+					groups = {
+						objective(1, {	-- 0/1 Mature Blue Dragon Sinew
+							cost = {{ "i", 18704, 1 }},	-- Mature Blue Dragon Sinew
+						}),
+						i(18714),	-- Ancient Sinew Wrapped Lamina
+					},
 				}),
 				q(7496, bubbleDownFiltered(ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_CONTENTS, ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_FILTER, {	-- Celebrating Good Times
 					sourceQuest = 7495,	-- Victory for the Alliance
@@ -162,7 +167,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				})),
 				q(7507, {	-- Nostro's Compendium
 					description = "You get this quest by looting Nostro's Compendium from bosses in Dire Maul.\n\nYou can also buy it on the Auction House for a hefty price!",
-					provider = { "i", 18401 },	-- Nostro's Compendium of Dragon Slaying
+					qs = 18401,	-- Nostro's Compendium of Dragon Slaying (QS!)
 					timeline = { REMOVED_3_3_0 },
 					maps = { DIRE_MAUL },
 					classes = { WARRIOR, PALADIN },
@@ -255,10 +260,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					lvl = lvlsquish(60, 60, 30),
 					groups = {
 						objective(1, {	-- 0/1 Treated Ancient Blade
-							provider = { "i", 18492 },	-- Treated Ancient Blade
+							providers = {
+								{ "i", 18492 },	-- Treated Ancient Blade
+								{ "i", 18488 },	-- Heated Ancient Blade
+							},
 							description = "Drops from Onyxia when you use the Heated Ancient Blade on her corpse.",
 							cr = 10184,	-- Onyxia
-							cost = { { "i", 18488, 1 } },	-- Heated Ancient Blade
 						}),
 						{
 							itemID = 18488,	-- Heated Ancient Blade
@@ -324,13 +331,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				q(7495, bubbleDownFiltered(ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_CONTENTS, ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_FILTER, {	-- Victory for the Alliance
-					provider = { "i", 18423 },	-- Head of Onyxia (A)
+					qs = 18423,	-- Head of Onyxia (A) (QS!)
 					maps = { STORMWIND_CITY },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(60, 60, 30),
 				})),
 				q(7490, bubbleDownFiltered(ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_CONTENTS, ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_FILTER, {	-- Victory for the Horde
-					provider = { "i", 18422 },	-- Head of Onyxia (H)
+					qs = 18422,	-- Head of Onyxia (H) (QS!)
 					maps = { ORGRIMMAR },
 					races = HORDE_ONLY,
 					lvl = lvlsquish(60, 60, 30),

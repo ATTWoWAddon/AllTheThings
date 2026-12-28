@@ -31,7 +31,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 			n(QUESTS,
 			{
 				q(7781, {	-- The Lord of Blackrock [A] (1/2)
-					provider = { "i", 19003 },	-- Head of Nefarian
+					qs = 19003,	-- Head of Nefarian (QS!)
 					maps = { STORMWIND_CITY },
 					races = ALLIANCE_ONLY,
 				}),
@@ -65,7 +65,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 					},
 				}),
 				q(7783, {	-- The Lord of Blackrock [H] (1/2)
-					provider = { "i", 19002 },	-- Head of Nefarian
+					qs = 19002,	-- Head of Nefarian (QS!)
 					maps = { ORGRIMMAR },
 					races = HORDE_ONLY,
 				}),

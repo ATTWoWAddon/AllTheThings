@@ -98,6 +98,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				q(10282, {	-- Old Hillsbrad
 					sourceQuest = 10277,	-- The Caverns of Time
 					qg = 20130,	-- Andormu <Keepers of Time>
+					-- #if BEFORE CATA
+					maps = { CAVERNS_OF_TIME },
+					-- #endif
 					coords = {
 						-- #if AFTER CATA
 						{ 41.6, 38.5, CAVERNS_OF_TIME },
@@ -131,6 +134,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				q(10285, {	-- Return to Andormu
 					sourceQuest = 10284,	-- Escape from Durnholde
 					qg = 18723,	-- Erozion
+					-- #if BEFORE CATA
+					maps = { CAVERNS_OF_TIME },
+					-- #endif
 					timeline = { REMOVED_4_3_0 },
 					lvl = lvlsquish(66, 66, 15),
 					groups = {

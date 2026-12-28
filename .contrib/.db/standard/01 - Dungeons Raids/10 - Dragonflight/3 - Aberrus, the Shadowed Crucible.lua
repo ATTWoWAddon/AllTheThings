@@ -345,23 +345,36 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					classes = { EVOKER },
 				}, {
 					q(74912, {	-- Neltharion's Legacy
-						provider = { "i", 204255 },	-- Cracked Titan Gem
+						qs = 204255,	-- Cracked Titan Gem (QS!)
 					}),
 					q(74913, {	-- Memories of an Artifact
 						sourceQuests = { 74912 },	-- Neltharion's Legacy
 						provider = { "n", 187669 },	-- Nozdormu
 						coord = { 60.8, 39.2, VALDRAKKEN },
+						groups = {
+							objective(1, {	-- 0/1 Speak to Nozdormu within Zaralek Cavern
+								provider = { "n", 202729 },	-- Nozdormu
+								coord = { 63.4, 74.4, ZARALEK_CAVERN },
+							}),
+						},
 					}),
 					q(74923, {	-- It Takes a Village to Make an Artifact
 						sourceQuests = { 74913 },	-- Memories of an Artifact
 						provider = { "n", 187669 },	-- Nozdormu
 						coord = { 60.8, 39.2, VALDRAKKEN },
-						cost = {
-							{ "i", 204854, 1 },	-- 1x Immaculate Coalescing Dracothyst
-							{ "i", 204856, 1 },	-- 1x Inspired Order Recalibrator
-							{ "i", 204832, 1 },	-- 1x Reclaimed Gauntlet Chassis
-						},
 						groups = {
+							objective(1, {	-- 0/1 Reclaimed Gauntlet Chassis
+								cost = {{ "i", 204832, 1 }},	-- Reclaimed Gauntlet Chassis
+							}),
+							objective(2, {	-- 0/1 Immaculate Coalescing Dracothyst
+								cost = {{ "i", 204854, 1 }},	-- Immaculate Coalescing Dracothyst
+							}),
+							objective(3, {	-- 0/1 Inspired Order Recalibrator
+								cost = {{ "i", 204856, 1 }},	-- Inspired Order Recalibrator
+							}),
+							objective(4, {	-- 0/1 Legendary recipes taught with Memories of the Oathbinder
+								provider = { "i", 204274 },	-- Ancient Memories
+							}),
 							i(204274, {	-- Ancient Memories
 								i(206163),	-- Temporal Gossamer
 							}),
@@ -369,7 +382,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					}),
 					q(76158, {	-- Temporal Gossamer
 						sourceQuests = { 74913 },	-- Memories of an Artifact
-						provider = { "i", 206163 },	-- Temporal Gossamer
+						qs = 206163,	-- Temporal Gossamer (QS!)
 						timeline = { REMOVED_10_2_7 },
 						qis = {
 							206165,	-- Major Resonating Vestigial (QI!)
@@ -872,7 +885,10 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					q(76083, {	-- Aberrus, the Shadowed Crucible: Echoes of the Earth-Warder (N)
 						provider = { "n", 201574 },	-- Wrathion
 						groups = {
-							i(205994),	-- Tome of the Earth-Warder (N)
+							objective(1, {	-- 0/3 Tome of the Earth-Warder
+								provider = { "i", 205994 },	-- Tome of the Earth-Warder
+								cr = 201668,	-- Neltharion
+							}),
 						},
 					}),
 				}),
@@ -920,7 +936,10 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					q(76085, {	-- Aberrus, the Shadowed Crucible: Echoes of the Earth-Warder (H)
 						provider = { "n", 201574 },	-- Wrathion
 						groups = {
-							i(205996),	-- Tome of the Earth-Warder (H)
+							objective(1, {	-- 0/3 Tome of the Earth-Warder
+								provider = { "i", 205996 },	-- Tome of the Earth-Warder
+								cr = 201668,	-- Neltharion
+							}),
 						},
 					}),
 				}),
@@ -954,7 +973,10 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					q(76086, {	-- Aberrus, the Shadowed Crucible: Echoes of the Earth-Warder (M)
 						provider = { "n", 201574 },	-- Wrathion
 						groups = {
-							i(205997),	-- Tome of the Earth-Warder
+							objective(1, {	-- 0/3 Tome of the Earth-Warder
+								provider = { "i", 205997 },	-- Tome of the Earth-Warder
+								cr = 201668,	-- Neltharion
+							}),
 						},
 					}),
 				}),

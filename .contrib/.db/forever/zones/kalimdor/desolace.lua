@@ -181,8 +181,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 30,
-				cost = { { "i", 13459, 3 } },	-- Greater Shadow Protection Potion
 				groups = {
+					objective(1, {	-- 0/3 Greater Shadow Protection Potion
+						cost = {{ "i", 13459, 3 }},	-- 3x Greater Shadow Protection Potion
+					}),
 					i(250979),	-- Recipe: Greater Spellblasting Potion
 					i(250985),	-- Recipe: Greater Frenzy Potion
 				},
@@ -277,8 +279,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 30,
-				cost = { { "i", 3855, 2 } },	-- Massive Iron Axe
 				groups = {
+					objective(1, {	-- 0/2 Massive Iron Axe
+						cost = {{ "i", 3855, 2 }},	-- 2x Massive Iron Axe
+					}),
 					i(251390),	-- Plans: Hard Gold Gauntlet
 					i(251458),	-- Plans: Iron Morningstar
 				},
@@ -318,9 +322,9 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 						providers = {
 							{ "i",  15803 },	-- Book of the Ancients
 							{ "o", 177673 },	-- Serpent Statue
+							{ "i", 15766 },	-- Gem of the Serpent
 						},
 						coord = { 28.2, 6.4, MAP.DESOLACE },
-						cost = { { "i", 15766, 1 } },	-- Gem of the Serpent
 						cr = 12369,	-- Lord Kragaru
 					}),
 					i(16791),	-- Silkstream Cuffs
@@ -451,7 +455,6 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			q(5386, {	-- Catch of the Day
 				qg = 11259,	-- Nataka Longhorn
 				coord = { 55.4, 55.8, MAP.DESOLACE },
-				cost = { { "i", 13546, 2 } },	-- Bloodbelly Fish
 				races = HORDE_ONLY,
 				lvl = 32,
 				sym = {{ "select", "itemID",
@@ -459,6 +462,11 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 					4304,	-- Thick Leather
 					4338,	-- Mageweave Cloth
 				}},
+				groups = {
+					objective(1, {	-- 0/2 Bloodbelly Fish
+						cost = {{ "i", 13546, 2 }},	-- 2x Bloodbelly Fish
+					}),
+				},
 			}),
 			q(1387, {	-- Centaur Bounty [A]
 				qg = 5752,	-- Corporal Melkins
@@ -581,17 +589,25 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				qg = 253140,	-- Molkar <Gelkis Clan Quartermaster>
 				coord = { 35.6, 92.0, MAP.DESOLACE },
 				maxReputation = { FACTION_GELKIS_CLAN_CENTAUR, EXALTED },
-				cost = { { "i", 254432, 5 } },	-- 5x Carved Centaur Totem
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/5 Carved Centaur Totem
+						cost = {{ "i", 254432, 5 }},	-- 5x Carved Centaur Totem
+					}),
+				},
 			}),
 			q(92811, {	-- Economic Warfare (Magram)
 				qg = 253139,	-- Gorhak <Magram Clan Quartermaster>
 				coord = { 66.2, 79.4, MAP.DESOLACE },
 				maxReputation = { FACTION_MAGRAM_CLAN_CENTAUR, EXALTED },
-				cost = { { "i", 254432, 5 } },	-- 5x Carved Centaur Totem
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/5 Carved Centaur Totem
+						cost = {{ "i", 254432, 5 }},	-- 5x Carved Centaur Totem
+					}),
+				},
 			}),
 			q(5421, {	-- Fish in a Bucket
 				description =
@@ -629,9 +645,11 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				lvl = 34,
 				groups = {
 					objective(1, {	-- 0/8 Ghost-o-plasm
-						provider = { "i", 15849 },	-- Ghost-o-plasm
+						providers = {
+							{ "i", 15849 },	-- Ghost-o-plasm
+							{ "i", 15848 },	-- Crate of Ghost Magnets
+						},
 						coord = { 65.0, 91.0, MAP.DESOLACE },
-						cost = { { "i", 15848, 1 } },	-- Crate of Ghost Magnets
 						cr = 11560,	-- Magrami Spectre
 					}),
 					i(15864),	-- Condor Bracers
@@ -659,9 +677,11 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				qg = 5398,	-- Warug
 				coord = { 74.8, 68.0, MAP.DESOLACE },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
-				cost = { { "i", 4392, 1 } },	-- Advanced Target Dummy
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Advanced Target Dummy
+						cost = {{ "i", 4392, 1 }},	-- Advanced Target Dummy
+					}),
 					i(269901, {	-- Schematic: Centaur Banner Deployment Device (RECIPE!)
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
@@ -733,8 +753,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, FRIENDLY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 30,
-				cost = { { "i", 10008, 1 } },	-- White Bandit Mask
 				groups = {
+					objective(1, {	-- 0/1 White Bandit Mask
+						cost = {{ "i", 10008, 1 }},	-- White Bandit Mask
+					}),
 					i(254682),	-- Pattern: Stormcloth Gloves
 					i(253974),	-- Pattern: Silk Reagent Bag
 				},
@@ -764,8 +786,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Maraudine Key Fragment
-						provider = { "i", 6077 },	-- Maraudine Key Fragment
-						cost = { { "i", 6074, 1 } },	-- War Horn Mouthpiece
+						providers = {
+							{ "i", 6077 },	-- Maraudine Key Fragment
+							{ "i", 6074 },	-- War Horn Mouthpiece
+						},
 						coord = { 29.8, 52.8, MAP.DESOLACE },
 						cr = 5402,	-- Khan Hratha
 					}),
@@ -782,8 +806,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 Maraudine Key Fragment
-						provider = { "i", 6077 },	-- Maraudine Key Fragment
-						cost = { { "i", 6074, 1 } },	-- War Horn Mouthpiece
+						providers = {
+							{ "i", 6077 },	-- Maraudine Key Fragment
+							{ "i", 6074 },	-- War Horn Mouthpiece
+						},
 						coord = { 29.8, 52.8, MAP.DESOLACE },
 						cr = 5402,	-- Khan Hratha
 					}),
@@ -801,8 +827,8 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 						providers = {
 							{ "i", 6077 },	-- Maraudine Key Fragment
 							{ "o", 138497 },	-- Mouthpiece Mount
+							{ "i", 6074 },	-- War Horn Mouthpiece
 						},
-						cost = { { "i", 6074, 1 } },	-- War Horn Mouthpiece
 						coords = {
 							{ 29.6, 50.6, MAP.DESOLACE },
 							{ 29.7, 53.4, MAP.DESOLACE },
@@ -911,8 +937,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				minReputation = { FACTION_GELKIS_CLAN_CENTAUR, FRIENDLY },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 30,
-				cost = { { "i", 5739, 1 } },	-- Barbaric Harness
 				groups = {
+					objective(1, {	-- 0/1 Barbaric Harness
+						cost = {{ "i", 5739, 1 }},	-- Barbaric Harness
+					}),
 					i(252833),	-- Pattern: Mystic Thick Armor Kit
 					i(252883),	-- Pattern: Blue Suede Armor
 				},
@@ -930,8 +958,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
-				cost = { { "i", 11135, 3 } },	-- Greater Mystic Essence
 				groups = {
+					objective(1, {	-- 0/3 Greater Mystic Essence
+						cost = {{ "i", 11135, 3 }},	-- 3x Greater Mystic Essence
+					}),
 					i(249486),	-- Formula: Enchant Bracer - Lesser Agility
 					i(249489),	-- Formula: Enchant Bracer - Lesser Healing Power
 				},
@@ -1400,10 +1430,8 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			}),
 			q(1465, {	-- Vahlarriel's Search (2/3)
 				sourceQuest = 1437,	-- Vahlarriel's Search (1/3)
-				providers = {
-					{ "o", 50961 },	-- Malem Chest
-					{ "i", 6479 },	-- Malem Pendant
-				},
+				provider = { "o", 50961 },	-- Malem Chest
+				qi = 6479,	-- Malem Pendant (PQI!)
 				coord = { 56.6, 17.8, MAP.DESOLACE },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
@@ -1545,6 +1573,20 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 			}),
 		}),
 		n(VENDORS, {
+			n(12960, {	-- Christi Galvanis <General Goods>
+				coord = { 66.4, 6.8, MAP.DESOLACE },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
+			}),
 			n(253139, {	-- Gorhak <Magram Clan Quartermaster>
 				coord = { 66.2, 79.4, MAP.DESOLACE },
 				minReputation = { FACTION_MAGRAM_CLAN_CENTAUR, FRIENDLY },
@@ -1652,6 +1694,10 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				},
 				races = HORDE_ONLY,
 				sym = {{ "select", "itemID",
+					2523,	-- Bullova
+					2522,	-- Crescent Axe
+					2530,	-- Francisca
+					2531,	-- Great Axe
 					12249,	-- Merciless Axe
 				}},
 				groups = {
@@ -1747,6 +1793,20 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 					i(7561),	-- Schematic: Goblin Jumper Cables (RECIPE!)
 					i(13308),	-- Schematic: Ice Deflector (RECIPE!)
 				},
+			}),
+			n(12027, {	-- Tukk <General Goods Vendor>
+				coord = { 25.0, 71.8, MAP.DESOLACE },
+				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3137,	-- Deadly Throwing Axe
+					15326,	-- Gleaming Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					3131,	-- Weighted Throwing Axe
+					15327,	-- Wicked Throwing Dagger
+				}},
 			}),
 			n(12245, {	-- Vendor-Tron 1000
 				coord = { 60.2, 38.0, MAP.DESOLACE },

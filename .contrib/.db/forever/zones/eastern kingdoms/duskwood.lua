@@ -71,11 +71,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 		n(QUESTS, {
 			q(231, {	-- A Daughter's Love
 				sourceQuest = 229,	-- The Daughter Who Lived
-				providers = {
-					{ "n", 576 },	-- Watcher Ladimore
-					{ "i", 2162 },	-- Sarah's Ring
-					{ "o", 61 },	-- A Weathered Grave
-				},
+				qg = 576,	-- Watcher Ladimore
+				provider = { "o", 61 },	-- A Weathered Grave
+				qi = 2162,	-- Sarah's Ring (PQI!)
 				coord = { 73.6, 46.8, MAP.DUSKWOOD },
 				races = ALLIANCE_ONLY,
 				lvl = 28,
@@ -213,10 +211,12 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				sourceQuest = 5,	-- Jitters' Growling Gut
 				qg = 272,	-- Chef Grual
 				coord = { 73.8, 43.5, MAP.DUSKWOOD },
-				cost = { { "i", 2251, 6 } },	-- Gooey Spider Leg
 				races = ALLIANCE_ONLY,
 				lvl = 17,
 				groups = {
+					objective(1, {	-- 0/6 Gooey Spider Leg
+						cost = {{ "i", 2251, 6 }},	-- 6x Gooey Spider Leg
+					}),
 					i(3683),	-- Recipe: Gooey Spider Cake (RECIPE!)
 				},
 			}),
@@ -351,9 +351,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 			q(174, {	-- Look To The Stars (1/4)
 				qg = 276,	-- Viktori Prism'Antras
 				coord = { 79.8, 48.0, MAP.DUSKWOOD },
-				cost = { { "i", 4371, 1 } },	-- Bronze Tube
 				races = ALLIANCE_ONLY,
 				lvl = 20,
+				groups = {
+					objective(1, {	-- 0/1 Bronze Tube
+						cost = {{ "i", 4371, 1 }},	-- Bronze Tube
+					}),
+				},
 			}),
 			q(175, {	-- Look To The Stars (2/4)
 				sourceQuest = 174,	-- Look To The Stars (1/4)
@@ -575,13 +579,13 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 			q(90, {	-- Seasoned Wolf Kabobs
 				qg = 272,	-- Chef Grual
 				coord = { 73.8, 43.5, MAP.DUSKWOOD },
-				cost = {
-					{ "i", 1015, 10 },	-- Lean Wolf Flank
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 18,
 				sym = {{ "select", "itemID", 1017 }},	-- Seasoned Wolf Kabob
 				groups = {
+					objective(1, {	-- 0/10 Lean Wolf Flank
+						cost = {{ "i", 1015, 10 }},	-- 10x Lean Wolf Flank
+					}),
 					i(2701),	-- Recipe: Seasoned Wolf Kabob (RECIPE!)
 				},
 			}),
@@ -627,10 +631,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 			}),
 			q(230, {	-- Sven's Camp
 				sourceQuest = 95,	-- Sven's Revenge
-				providers = {
-					{ "o", 59 },	-- Mound of loose dirt
-					{ "i", 2161 },	-- Book from Sven's Farm
-				},
+				provider = { "o", 59 },	-- Mound of loose dirt
+				qi = 2161,	-- Book from Sven's Farm (PQI!)
 				coord = { 49.9, 77.7, MAP.DUSKWOOD },
 				races = ALLIANCE_ONLY,
 				lvl = 20,
@@ -1178,7 +1180,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				coord = { 73.6, 49.8, MAP.DUSKWOOD },
 				races = ALLIANCE_ONLY,
 				sym = {{"select","itemID",
-					929,	-- Battle Axe
+					926,	-- Battle Axe
 					2025,	-- Bearded Axe
 					2029,	-- Cleaver
 					922,	-- Dacian Falx
@@ -1242,6 +1244,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 						isLimited = true,
 					}),
 				},
+			}),
+			n(227, {	-- Mabel Solaj <General Goods Vendor>
+				coord = { 73.8, 45.6, MAP.DUSKWOOD },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+				}},
 			}),
 			n(226, {	-- Morg Gnarltree <Armorer>
 				coord = { 73.8, 48.6, MAP.DUSKWOOD },

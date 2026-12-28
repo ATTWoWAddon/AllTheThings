@@ -40,10 +40,28 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					}),
 					q(29217, {	-- The Captive Scouts
 						qg = 52933,	-- Blood Guard Hakkuz
+						groups = {
+							objective(1, {	-- 0/1 Hazlek rescued
+								provider = { "n", 52939 },	-- Hazlek
+							}),
+							objective(2, {	-- 0/1 Bakkalzu rescued
+								provider = { "n", 52941 },	-- Bakkalzu
+							}),
+							objective(3, {	-- 0/1 Norkani rescued
+								provider = { "n", 52943 },	-- Norkani
+							}),
+							objective(4, {	-- 0/1 Kasha rescued
+								provider = { "n", 52945 },	-- Kasha
+							}),
+						},
 					}),
 					q(29186, {	-- The Hex Lord's Fetish
 						qg = 52925,	-- Witch Doctor T'wansi
 						groups = {
+							objective(1, {	-- 0/1 The Hex Lord's Fetish
+								provider = { "i", 69264 },	-- The Hex Lord's Fetish
+								cr = 24239,	-- Hex Lord Malacrass
+							}),
 							i(69595),	-- Fetish Greaves
 							i(69594),	-- T'wansi's Handwraps
 							i(69748),	-- Tattered Hexcloth Bag
@@ -53,6 +71,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					q(11196, {	-- Warlord of the Amani
 						qg = 52924,	-- Vol'jin
 						groups = {
+							objective(1, {	-- 0/1 Daakara slain
+								provider = { "n", 23863 },	-- Daakara <The Invincible>
+							}),
 							i(69599),	-- Pauldrons of Ambition
 							i(69598),	-- Robes of Dissention
 							i(69597, { timeline = { REMOVED_5_0_4 } }),	-- Zulian Throwing Axe
@@ -62,6 +83,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						provider = { "o", 208549 },	-- Voodoo Pile
 						requireSkill = ARCHAEOLOGY,
 						isRepeatable = true,
+						groups = {
+							objective(1, {	-- 0/1 Troll Tablet
+								provider = { "i", 63128 },	-- Troll Tablet
+							}),
+						},
 					}),
 				}),
 				n(TREASURES, {

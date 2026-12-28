@@ -48,6 +48,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					115640,	-- Fuming Imp
 				},
 				groups = {
+					objective(1, {	-- 0/1 Agatha slain
+						provider = { "n", 115638 },	-- Agatha
+						coord = { 33.6, 49.2, AZSUNA },
+					}),
 					artifact(947, {	-- Apocalypse
 						classes = { DEATHKNIGHT },
 					}),
@@ -81,8 +85,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					115244,	-- Archmage Xylem
 					116839,	-- Corrupting Shadows
 				},
+				qi = 142502,	-- Empowered Portal Stone (PQI!)
 				groups = {
-					i(142502),	-- Empowered Portal Stone (QI!)
+					objective(1, {	-- 0/1 Archmage Xylem slain
+						provider = { "n", 115244 },	-- Archmage Xylem
+					}),
 					artifact(383, {	-- Blades of the Fallen Prince
 						classes = { DEATHKNIGHT },
 					}),
@@ -178,6 +185,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					116496,	-- Runeseer Faljar
 				},
 				groups = {
+					objective(1, {	-- 0/1 Sigryn defeated
+						provider = { "n", 116484 },	-- Sigryn
+					}),
 					artifact(144, {	-- Aluneth
 						classes = { MAGE },
 					}),
@@ -213,6 +223,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					117198,	-- Highlord Kruul
 				},
 				groups = {
+					objective(1, {	-- 0/1 Highlord Kruul destroyed
+						provider = { "n", 117198 },	-- Highlord Kruul
+					}),
 					artifact(364, {	-- Maw of the Damned
 						classes = { DEATHKNIGHT },
 					}),
@@ -249,6 +262,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					119098,	-- Thing of Nightmare
 				},
 				groups = {
+					objective(1, {	-- 0/1 Raest Magespear slain
+						provider = { "n", 116409 },	-- Raest Magespear
+					}),
 					artifact(929, {	-- Scythe of Elune
 						classes = { DRUID },
 					}),

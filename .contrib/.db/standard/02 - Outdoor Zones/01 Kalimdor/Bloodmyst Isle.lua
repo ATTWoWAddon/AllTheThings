@@ -106,7 +106,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9550, {	-- A Map to Where?
 					sourceQuest = 9549,	-- Artifacts of the Blacksilt
-					provider = { "i", 23837 },	-- Weathered Treasure Map
+					qs = 23837,	-- Weathered Treasure Map (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(13, 13, 1),
 				}),
@@ -168,18 +168,18 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 17825,	-- Interrogator Elysia
 					coord = { 54.4, 54.4, BLOODMYST_ISLE },
 					maps = { THE_EXODAR },
-					cost = { { "i", 24323, 1 } },	-- Translated Sunhawk Missive
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(14, 14, 1),
+					qi = 24323,	-- Translated Sunhawk Missive (PQI!)
 				}),
 				-- #if BEFORE CATA
 				-- This quest was moved from Azuremyst Isle after Cataclysm.
 				q(9603, {	-- Beds, Bandages, and Beyond
 					qg = 17553,	-- Caregiver Topher Loaal
 					coord = { 55.8, 59.8, BLOODMYST_ISLE },
-					cost = { { "i", 23902, 1 } },	-- Topher's List
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 10, 1),
+					qi = 23902,	-- Chellan's List (PQI!)
 				}),
 				-- #endif
 				q(9694, {	-- Blood Watch
@@ -266,8 +266,10 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = 20,
 					groups = {
 						objective(1, {	-- 0/1 Filled Bota Bag
-							provider = { "i", 23750 },	-- Filled Bota Bag
-							cost = { { "i", 23749, 1 } },	-- Empty Bota Bag
+							providers = {
+								{ "i", 23750 },	-- Filled Bota Bag
+								{ "i", 23749 },	-- Empty Bota Bag
+							},
 							coord = { 33.0, 37.0, ASHENVALE },
 						}),
 					},
@@ -282,9 +284,11 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = 20,
 					groups = {
 						objective(1, {	-- 0/1 Head of Tel'athion
-							provider = { "i", 23997 },	-- Head of Tel'athion
+							providers = {
+								{ "i", 23997 },	-- Head of Tel'athion
+								{ "i", 23751 },	-- Skin of Purest Water
+							},
 							coord = { 25.8, 40.8, BLOODMYST_ISLE },
-							cost = { { "i", 23751, 1 } },	-- Skin of Purest Water
 							cr = 17359,	-- Tel'athion the Impure
 						}),
 					},
@@ -383,7 +387,23 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 							provider = { "n", 17342 },	-- Axxarien Hellcaller
 						}),
 						objective(4, {	-- 0/5 Corrupted Crystal
-							provider = { "i", 23863 },	-- Corrupted Crystal
+							providers = {
+								{ "i", 23863 },	-- Corrupted Crystal
+								{ "o", 181771 },	-- Corrupted Crystal
+								{ "o", 181770 },	-- Corrupted Crystal
+							},
+							coords = {
+								{ 37.0, 37.3, BLOODMYST_ISLE },
+								{ 37.8, 36.3, BLOODMYST_ISLE },
+								{ 38.3, 38.1, BLOODMYST_ISLE },
+								{ 39.0, 36.3, BLOODMYST_ISLE },
+								{ 39.4, 34.0, BLOODMYST_ISLE },
+								{ 40.3, 32.9, BLOODMYST_ISLE },
+								{ 40.3, 36.9, BLOODMYST_ISLE },
+								{ 41.6, 33.4, BLOODMYST_ISLE },
+								{ 41.7, 29.7, BLOODMYST_ISLE },
+								{ 42.4, 35.6, BLOODMYST_ISLE },
+							},
 						}),
 						i(27402),	-- Huntsman's Crossbow
 						i(27404),	-- Lightspark
@@ -402,7 +422,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(9576, {	-- Cruelfin's Necklace
-					provider = { "i", 23870 },	-- Red Crystal Pendant
+					qs = 23870,	-- Red Crystal Pendant (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(9, 9, 1),
 				}),
@@ -440,13 +460,11 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(9557, {	-- Deciphering the Book
 					sourceQuest = 9550,	-- A Map to Where?
-					providers = {
-						{ "o", 181756 },	-- Battered Ancient Book
-						{ "i",  23851 },	-- Battered Journal
-					},
+					provider = { "o", 181756 },	-- Battered Ancient Book
 					coord = { 61.1, 41.8, BLOODMYST_ISLE },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(13, 13, 1),
+					qi = 23851,	-- Battered Journal (PQI!)
 				}),
 				q(9666, {	-- Declaration of Power
 					sourceQuest = 9663,	-- The Kessel Run
@@ -476,8 +494,10 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(16, 16, 1),
 					groups = {
 						objective(1, {	-- 0/1 Bloodmyst Water Sample
-							provider = { "i", 24317 },	-- Bloodmyst Water Sample
-							cost = { { "i", 24318, 1 } },	-- Water Sample Flask
+							providers = {
+								{ "i", 24317 },	-- Bloodmyst Water Sample
+								{ "i", 24318 },	-- Water Sample Flask
+							},
 							coord = { 34.0, 33.0, BLOODMYST_ISLE },
 						}),
 					},
@@ -602,13 +622,11 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 						9694,	-- Blood Watch
 						-- #endif
 					},
-					providers = {
-						{ "o", 182032 },	-- Galaen's Journal
-						{ "i",  24237 },	-- Galaen's Journal
-					},
+					provider = { "o", 182032 },	-- Galaen's Journal
 					coord = { 37.5, 61.2, BLOODMYST_ISLE },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
+					qi = 24237,	-- Galaen's Journal (PQI!)
 				}),
 				heroscall(q(28559, {	-- Hero's Call: Bloodmyst Isle
 					timeline = { ADDED_4_0_3 },
@@ -676,10 +694,12 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				q(9641, {	-- Irradiated Crystal Shards
 					qg = 17684,	-- Vindicator Boros
 					coord = { 55.4, 55.2, BLOODMYST_ISLE },
-					cost = { { "i", 23984, 10 } },	-- Irradiated Crystal Shard
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(13, 13, 1),
 					groups = {
+						objective(1, {	-- 0/10 Irradiated Crystal Shard
+							cost = {{ "i", 23984, 10 }},	-- 10x Irradiated Crystal Shard
+						}),
 						i(23985),	-- Crystal of Vitality
 						i(23986),	-- Crystal of Insight
 						i(23989),	-- Crystal of Ferocity
@@ -710,9 +730,9 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 							providers = {
 								{ "i",  23878 },	-- Impact Site Crystal Sample
 								{ "o", 181779 },	-- Impact Site Crystal
+								{ "i", 23875 },	-- Crystal Mining Pick
 							},
 							coord = { 58.0, 83.0, BLOODMYST_ISLE },
-							cost = { { "i", 23875, 1 } },	-- Crystal Mining Pick
 						}),
 						i(26006),	-- Crystal-Flecked Pants
 						i(26032),	-- Crystal-Studded Legguards
@@ -790,8 +810,10 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(15, 15, 1),
 					groups = {
 						objective(1, {	-- Matis the Cruel captured
-							provider = { "n", 17664 },	-- Matis the Cruel
-							cost = { { "i", 24278, 1 } },	-- Flare Gun
+							providers = {
+								{ "n", 17664 },	-- Matis the Cruel
+								{ "i", 24278 },	-- Flare Gun
+							},
 							coord = { 27.4, 51.4, BLOODMYST_ISLE },
 						}),
 						-- #if AFTER LEGION
@@ -806,11 +828,13 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9641,	-- Irradiated Crystal Shards
 					qg = 17684,	-- Vindicator Boros
 					coord = { 55.4, 55.2, BLOODMYST_ISLE },
-					cost = { { "i", 23984, 10 } },	-- Irradiated Crystal Shard
 					races = ALLIANCE_ONLY,
 					repeatable = true,
 					lvl = lvlsquish(13, 13, 1),
 					groups = {
+						objective(1, {	-- 0/10 Irradiated Crystal Shard
+							cost = {{ "i", 23984, 10 }},	-- 10x Irradiated Crystal Shard
+						}),
 						i(23985),	-- Crystal of Vitality
 						i(23986),	-- Crystal of Insight
 						i(23989),	-- Crystal of Ferocity
@@ -820,9 +844,9 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 17424,	-- Anchorite Paetheus
 					coord = { 54.6, 53.9, BLOODMYST_ISLE },
 					maps = { AZUREMYST_ISLE },
-					cost = { { "i", 23937, 1 } },	-- Letter of Introduction
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
+					qi = 23937,	-- Letter of Introduction (PQI!)
 				}),
 				q(9561, {	-- Nolkai's Words
 					sourceQuest = 9557,	-- Deciphering the Book
@@ -868,9 +892,9 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9603,	-- Beds, Bandages, and Beyond
 					qg = 17554,	-- Laando
 					coord = { 57.7, 53.9, BLOODMYST_ISLE },
-					cost = { { "i", 23902, 1 } },	-- Topher's List
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 10, 1),
+					qi = 23902,	-- Chellan's List (PQI!)
 				}),
 				-- #endif
 				q(9548, {	-- Pilfered Equipment
@@ -899,9 +923,11 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(19, 19, 1),
 					groups = {
 						objective(1, {	-- Razormaw slain
-							provider = { "n", 17592 },	-- Razormaw
+							providers = {
+								{ "n", 17592 },	-- Razormaw
+								{ "i", 24221 },	-- Bundle of Dragon Bones
+							},
 							coord = { 72.8, 20.8, BLOODMYST_ISLE },
-							cost = { { "i", 24221, 1 } },	-- Bundle of Dragon Bones
 						}),
 						i(24348),	-- Breastplate of the Dragon Slayer
 						-- #if AFTER LEGION
@@ -963,9 +989,11 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(10, 10, 1),
 					groups = {
 						objective(1, {	-- Princess Stillpine Saved
-							provider = { "n", 17682 },	-- Princess Stillpine
+							providers = {
+								{ "n", 17682 },	-- Princess Stillpine
+								{ "i", 24099 },	-- The High Chief's Key
+							},
 							coord = { 64.2, 76.7, BLOODMYST_ISLE },
-							cost = { { "i", 24099, 1 } },	-- The High Chief's Key
 							cr = 17702,	-- High Chief Bristlelimb
 						}),
 						-- #if AFTER LEGION
@@ -982,7 +1010,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(15, 15, 1),
 				}),
 				q(9594, {	-- Signs of the Legion
-					provider = { "i", 23900 },	-- Tzerak's Armor Plate
+					qs = 23900,	-- Tzerak's Armor Plate (QS!)
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(10, 10, 1),
 					groups = {
@@ -1016,7 +1044,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					description = "The letter is mailed to you when you complete the |cFFFFD700Urgent Delivery|r quest. If you abandon it, you can get it at |cFFFFD700Odesyus' Landing|r in |cFFFFD700Azuremyst Isle|r.",
 					sourceQuest = 9671,	-- Urgent Delivery
 					altQuests = { 9751 },	-- The Bloodcurse Legacy [Abandoned Other Quest]
-					provider = { "i", 24132 },	-- A Letter from the Admiral
+					qs = 24132,	-- A Letter from the Admiral (QS!)
 					maps = { AZUREMYST_ISLE },
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
@@ -1069,8 +1097,10 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(10, 10, 1),
 					groups = {
 						objective(1, {	-- 0/1 Axxarien Crystal Sample
-							provider = { "i", 23880 },	-- Axxarien Crystal Sample
-							cost = { { "i", 23877, 1 } },	-- Crystal Mining Pick
+							providers = {
+								{ "i", 23880 },	-- Axxarien Crystal Sample
+								{ "i", 23877 },	-- Crystal Mining Pick
+							},
 							coord = { 41.0, 29.0, BLOODMYST_ISLE },
 						}),
 					},
@@ -1145,8 +1175,8 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 							providers = {
 								{ "i",  23879 },	-- Altered Crystal Sample
 								{ "o", 181780 },	-- Altered Bloodmyst Crystal
+								{ "i", 23876 },	-- Crystal Mining Pick
 							},
-							cost = { { "i", 23876, 1 } },	-- Crystal Mining Pick
 							coord = { 45.0, 47.0, BLOODMYST_ISLE },
 						}),
 					},
@@ -1184,9 +1214,9 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 54.6, 53.9, AZUREMYST_ISLE },
 					timeline = { REMOVED_4_0_3 },
 					maps = { DARKSHORE },
-					cost = { { "i", 23937, 1 } },	-- Letter of Introduction
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(15, 15, 1),
+					qi = 23937,	-- Letter of Introduction (PQI!)
 				}),
 				q(9670, {	-- They're Alive! Maybe...
 					altQuests = { 9749 },	-- They're Alive! Maybe... (duplicate, never went live)
@@ -1206,17 +1236,17 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					sourceQuest = 9779,	-- Intercepting the Message
 					qg = 17684,	-- Vindicator Boros
 					coord = { 55.4, 55.2, BLOODMYST_ISLE },
-					cost = { { "i", 24399, 1 } },	-- Sunhawk Missive
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(14, 14, 1),
+					qi = 24399,	-- Sunhawk Missive (PQI!)
 				}),
 				q(9699, {	-- Truth or Fiction
 					sourceQuest = 9698,	-- Audience with the Prophet
 					qg = 17468,	-- Prophet Velen
 					coord = { 32.6, 54.2, THE_EXODAR },
-					cost = { { "i", 24230, 1 } },	-- Velen's Orders
 					races = ALLIANCE_ONLY,
 					lvl = lvlsquish(14, 14, 1),
+					qi = 24230,	-- Velen's Orders (PQI!)
 				}),
 				q(9671, {	-- Urgent Delivery
 					-- #if BEFORE CATA

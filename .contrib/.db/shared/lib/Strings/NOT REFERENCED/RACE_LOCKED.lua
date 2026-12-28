@@ -8,8 +8,8 @@ createLocalizationString({
 		es = "Bloqueo de raza",
 		mx = "Limitado a un(as) raza(s)",
 		fr = "Race bloquée",
-		-- TODO: it = "",
-		-- TODO: ko = "",
+		it = "Limitato alla razza",	-- TODO: verify it.
+		ko = "종족 제한",	-- TODO: verify it.
 		pt = "Travado por raça",
 		ru = "Ограничено Расой",
 		cn = "种族锁定",

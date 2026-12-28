@@ -30,6 +30,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 								q(63064, {	-- Sanctum Upgrade: Adventures Scouting Map
 									provider = { "n", 172605 },	-- Foreman Flatfinger
 									coord = { 55.4, 27.0, SINFALL_REACHES },
+									groups = {
+										objective(1, {	-- 0/1 Command Table activated
+											provider = { "o", 364983 },	-- Scroll of Dark Empowerment
+											coord = { 56.0, 57.3, SINFALL_REACHES },
+										}),
+									},
 								}),
 								q(61792, {	-- Adventurer: Bogdan
 									description = "Requires Renown 38.",

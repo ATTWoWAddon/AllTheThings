@@ -286,7 +286,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 					objective(1, {	-- 0/1 Ambassador Infernus' Bracer
 						provider = { "i", 4621 },	-- Ambassador Infernus' Bracer
 						coord = { 42.1, 28.9, BADLANDS },
-						qg = 2745,	-- Ambassador Infernus
+						cr = 2745,	-- Ambassador Infernus
 					}),
 					i(4987),	-- Dwarf Captain's Sword
 				},
@@ -381,8 +381,10 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/3 Vessel of Dragon's Blood
-						provider = { "i", 7867 },	-- Vessel of Dragon's Blood
-						cost = { { "i", 7866, 1 } },	-- Empty Thaumaturgy Vessel
+						providers = {
+							{ "i", 7867 },	-- Vessel of Dragon's Blood
+							{ "i", 7866 },	-- Empty Thaumaturgy Vessel
+						},
 						cr = 2726,	-- Scorched Guardian
 					}),
 					i(7870, {	-- Thaumaturgy Vessel Lockbox
@@ -402,10 +404,12 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				qg = 2817,	-- Rigglefuzz
 				coord = { 42.39, 52.93, BADLANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 3404, 4 } },	-- Buzzard Wing
 				lvl = 33,
 				sym = {{ "select", "itemID", 4457 }},	-- Barbecued Buzzard Wing
 				groups = {
+					objective(1, {	-- 0/4 Buzzard Wing
+						cost = {{ "i", 3404, 4 }},	-- 4x Buzzard Wing
+					}),
 					i(4609),	-- Recipe: Barbecued Buzzard Wing (available from a vendor still) (RECIPE!)
 				},
 			}),
@@ -425,6 +429,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Sign of the Earth
 						provider = { "i", 4640 },	-- Sign of the Earth
+						cr = 2944,	-- Boss Tho'grun
 					}),
 				},
 			}),
@@ -438,9 +443,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Blacklash's Bindings
 						provider = { "i", 4615 },	-- Blacklash's Bindings
+						cr = 2757,	-- Blacklash
 					}),
 					objective(2, {	-- 0/1 Chains of Hematus
 						provider = { "i", 4645 },	-- Chains of Hematus
+						cr = 2759,	-- Hematus
 					}),
 					i(11193),	-- Blazewind Breastplate
 					i(11196),	-- Mindburst Medallion
@@ -452,8 +459,12 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				qg = 2921,	-- Lotwil Veriatus
 				coord = { 26.0, 44.9, BADLANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 3829, 1 } },	-- Frost Oil
 				lvl = 35,
+				groups = {
+					objective(1, {	-- 0/1 Frost Oil
+						cost = {{ "i", 3829, 1 }},	-- Frost Oil
+					}),
+				},
 			}),
 			q(1419, {	-- Coyote Thieves
 				qg = 5394,	-- Neeka Bloodscar
@@ -577,19 +588,20 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 			q(737, {	-- Forbidden Knowledge
 				allianceQuestData = {
 					qg = 2786,	-- Gerrig Bonegrip
-					qi = 4647,	-- Yagyin's Digest (QI!)
 					sourceQuest = 735,	-- The Star, the Hand and the Heart [A]
 					coord = { 50.8, 5.6, IRONFORGE },
 				},
 				hordeQuestData = {
 					qg = 2934,	-- Keeper Bel'dugur
-					qi = 4647,	-- Yagyin's Digest (QI!)
 					sourceQuest = 736,	-- The Star, the Hand and the Heart [H]
 					coord = { 53.7, 54.5, UNDERCITY },
 				},
 				timeline = { REMOVED_4_0_3 },
 				lvl = 30,
-				groups = { i(4984) },	-- Skull of Impending Doom
+				qi = 4647,	-- Yagyin's Digest (PQI!)
+				groups = {
+					i(4984),	-- Skull of Impending Doom
+				},
 			}),
 			q(27878, {	-- Forcible Acquisition
 				qg = 46758,	-- Aoren Sunglow
@@ -632,8 +644,12 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				qg = 2921,	-- Lotwil Veriatus
 				coord = { 26.0, 44.9, BADLANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4389, 1 } },	-- Gyrochronatom
 				lvl = 35,
+				groups = {
+					objective(1, {	-- 0/1 Gyrochronatom
+						cost = {{ "i", 4389, 1 }},	-- Gyrochronatom
+					}),
+				},
 			}),
 			q(27833, {	-- Half-Ton Holdouts
 				qg = 46972,	-- Terrance Storm
@@ -786,12 +802,14 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				qg = 2920,	-- Lucien Tosselwrench
 				coord = { 25.8, 44.2, BADLANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 929, 1 },	-- Healing Potion
-					{ "i", 3823, 1 },	-- Lesser Invisibility Potion
-				},
 				lvl = 35,
 				groups = {
+					objective(1, {	-- 0/1 Healing Potion
+						cost = {{ "i", 929, 1 }},	-- Healing Potion
+					}),
+					objective(2, {	-- 0/1 Lesser Invisibility Potion
+						cost = {{ "i", 3823, 1 }},	-- Lesser Invisibility Potion
+					}),
 					i(4624),	-- Recipe: Lesser Stoneshield Potion (RECIPE!)
 					i(4623),	-- Lesser Stoneshield Potion
 				},
@@ -878,9 +896,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				coord = { 42.39, 52.93, BADLANDS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { STRANGLETHORN_VALE },
-				cost = { { "i", 4611, 9 } },	-- Blue Pearl
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/9 Blue Pearl
+						cost = {{ "i", 4611, 9 }},	-- 9x Blue Pearl
+					}),
 					i(4086),	-- Flash Rifle
 					i(5248),	-- Flash Wand
 					-- #if BEFORE 4.0.3
@@ -918,13 +938,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 			}),
 			q(27794, {	-- Return to Blam (A)
 				sourceQuest = 27912,	-- The Titans' Trove
-				providers = {
-					{ "o", 206374 },	-- Trove of the Watchers
-					{ "i",  62497 },	-- Eye of the Watchers
-				},
+				provider = { "o", 206374 },	-- Trove of the Watchers
 				coord = { 50.3, 53.3, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				qi = 62497,	-- Eye of the Watchers (PQI!)
 				groups = {
 					i(63176),	-- Well Cushioned Boots
 					i(63175),	-- Hieronymus' Belt
@@ -936,13 +954,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 			}),
 			q(27888, {	-- Return to Blam (H)
 				sourceQuest = 27913,	-- The Titans' Trove
-				providers = {
-					{ "o", 206374 },	-- Trove of the Watchers
-					{ "i",  62497 },	-- Eye of the Watchers
-				},
+				provider = { "o", 206374 },	-- Trove of the Watchers
 				coord = { 50.2, 53.2, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				qi = 62497,	-- Eye of the Watchers (PQI!)
 				groups = {
 					i(63179),	-- Well Cushioned Boots
 					i(63178),	-- Hieronymus' Belt
@@ -954,6 +970,12 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				qg = 46654,	-- Rhea
 				coord = { 66.4, 55.5, BADLANDS },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/1 Discover Rhea's true identity
+						provider = { "n", 46654 },	-- Rhea
+						coord = { 66.4, 55.4, BADLANDS },
+					}),
+				},
 			}),
 			q(27858, {	-- Rheastrasza's Gift (A)
 				sourceQuest = 27832,	-- The Hidden Clutch
@@ -961,6 +983,12 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				coord = { 16.0, 33.4, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Wait for Rhea to retrieve the egg
+						provider = { "n", 46654 },	-- Rhea
+						coord = { 66.4, 55.4, BADLANDS },
+					}),
+				},
 			}),
 			q(27898, {	-- Rheastrasza's Gift (H)
 				sourceQuest = 27897,	-- The Hidden Clutch
@@ -968,6 +996,12 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				coord = { 15.9, 33.3, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Wait for Rhea to retrieve the egg
+						provider = { "n", 46654 },	-- Rhea
+						coord = { 66.4, 55.4, BADLANDS },
+					}),
+				},
 			}),
 			q(733, {	-- Scrounging
 				sourceQuest = 718,	-- Mirages
@@ -1009,15 +1043,19 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				hordeQuestData = q(795),	-- Seal of the Earth [H]
 				timeline = { REMOVED_4_0_3 },
 				--[[
-				cost = {
-					{ "i", 4845, 1 },	-- Diamond Runestone
-					{ "i", 4844, 1 },	-- Opal Runestone
-					{ "i", 4843, 1 },	-- Amethyst Runestone
-				},
 				]]--
 				repeatable = true,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/1 Diamond Runestone
+						cost = {{ "i", 4845, 1 }},	-- Diamond Runestone
+					}),
+					objective(2, {	-- 0/1 Opal Runestone
+						cost = {{ "i", 4844, 1 }},	-- Opal Runestone
+					}),
+					objective(3, {	-- 0/1 Amethyst Runestone
+						cost = {{ "i", 4843, 1 }},	-- Amethyst Runestone
+					}),
 					i(4615, {	-- Blacklash's Bindings
 						coord = { 82.6, 48.8, BADLANDS },
 						cr = 2757,	-- Blacklash
@@ -1049,9 +1087,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				qg = 2920,	-- Lucien Tosselwrench
 				coord = { 25.8, 44.4, BADLANDS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2868, 1 } },	-- Patterned Bronze Bracers
 				lvl = 35,
 				groups = {
+					objective(1, {	-- 0/1 Patterned Bronze Bracers
+						cost = {{ "i", 2868, 1 }},	-- Patterned Bronze Bracers
+					}),
 					i(4979),	-- Enchanted Stonecloth Bracers
 				},
 			}),
@@ -1270,6 +1310,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				coord = { 47.9, 50.9, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Sentinel's Game Completed
+						provider = { "n", 46398 },	-- Sentinel's Pawn
+					}),
+				},
 			}),
 			q(27886, {	-- The Sentinel's Game (H)
 				sourceQuest = 27884,	-- The Sentinel's Pawn
@@ -1277,6 +1322,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				coord = { 47.9, 50.9, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Sentinel's Game Completed
+						provider = { "n", 46398 },	-- Sentinel's Pawn
+					}),
+				},
 			}),
 			q(27797, {	-- The Sentinel's Pawn (A)
 				sourceQuest = 27792,	-- All's Fair in Love, War, and Archaeology
@@ -1289,10 +1339,14 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 			q(27884, {	-- The Sentinel's Pawn (H)
 				sourceQuest = 27882,	-- It's Not About History, It's About Power
 				qg = 46757,	-- High Examiner Tae'thelan Bloodwatcher
-				qi = 62490,	-- Sentinel's Pawn
 				coord = { 52.0, 51.2, BADLANDS },
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1, {	-- 0/1 Sentinel's Pawn
+						provider = { "i", 62490 },	-- Sentinel's Pawn
+					}),
+				},
 			}),
 			{	-- The Sorrow and the Fury
 				qg = 46654,	-- Rhea
@@ -1339,9 +1393,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 						cr = 2417,	-- Grel'borg the Miser
 					}),
 					objective(2, {	-- 0/1 Hand of Dagun
-						provider = { "i", 4641 },	-- Hand of Dagun
+						providers = {
+							{ "i", 4641 },	-- Hand of Dagun
+							{ "i", 4639 },	-- Enchanted Sea Kelp
+						},
 						coord = { 60.4, 12.2, DUSTWALLOW_MARSH },
-						cost = { { "i", 4639, 1 } },	-- Enchanted Sea Kelp
 						cr = 2937,	-- Dagun the Ravenous
 					}),
 					objective(3, {	-- 0/1 The Legacy Heart
@@ -1591,6 +1647,7 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Sign of the Earth
 						provider = { "i", 4640 },	-- Sign of the Earth
+						cr = 2944,	-- Boss Tho'grun
 					}),
 				},
 			}),
@@ -1604,9 +1661,11 @@ maproot(EASTERN_KINGDOMS, BADLANDS, {
 				groups = {
 					objective(1, {	-- 0/1 Blacklash's Bindings
 						provider = { "i", 4615 },	-- Blacklash's Bindings
+						cr = 2757,	-- Blacklash
 					}),
 					objective(2, {	-- 0/1 Chains of Hematus
 						provider = { "i", 4645 },	-- Chains of Hematus
+						cr = 2759,	-- Hematus
 					}),
 					i(11193),	-- Blazewind Breastplate
 					i(11194),	-- Prismscale Hauberk

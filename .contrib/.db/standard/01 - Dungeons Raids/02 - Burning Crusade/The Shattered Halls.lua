@@ -44,6 +44,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- O'mrogg's Warcloth
 							provider = { "i", 72597 },	-- O'mrogg's Warcloth
+							cr = 16809,	-- Warbringer O'mrogg
 						}),
 					},
 				}),
@@ -81,7 +82,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 				}),
 				q(10754, {	-- Entry Into the Citadel [Alliance]
-					provider = { "i", 31239 },	-- Primed Key Mold
+					qs = 31239,	-- Primed Key Mold (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = { SHADOWMOON_VALLEY },
 					races = ALLIANCE_ONLY,
@@ -89,7 +90,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					lvl = lvlsquish(68, 68, 10),
 				}),
 				q(10755, {	-- Entry Into the Citadel [Horde]
-					provider = { "i", 31241 },	-- Primed Key Mold
+					qs = 31241,	-- Primed Key Mold (QS!)
 					timeline = { REMOVED_4_0_3 },
 					maps = { SHADOWMOON_VALLEY },
 					races = HORDE_ONLY,
@@ -226,6 +227,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					timeline = { REMOVED_4_3_0 },
 					races = ALLIANCE_ONLY,
 					lvl = 70,
+					groups = {
+						objective(1, {	-- 0/1 Captain Alina Rescued
+							provider = { "n", 17290 },	-- Captain Alina
+						}),
+					},
 				})),
 				applyclassicphase(TBC_PHASE_FOUR, q(9525, {	-- Imprisoned in the Citadel [Horde]
 					description = "This quest can only be completed on Heroic Difficulty.",
@@ -233,6 +239,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					timeline = { REMOVED_4_3_0 },
 					races = HORDE_ONLY,
 					lvl = 70,
+					groups = {
+						objective(1, {	-- 0/1 Captain Boneshatter Rescued
+							provider = { "n", 17296 },	-- Captain Boneshatter
+						}),
+					},
 				})),
 				q(29656, {	-- O'mrogg's Warcloth
 					qg = 54933,	-- Advance Scout Chadwick
@@ -242,6 +253,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- O'mrogg's Warcloth
 							provider = { "i", 72597 },	-- O'mrogg's Warcloth
+							cr = 16809,	-- Warbringer O'mrogg
 						}),
 					},
 				}),
@@ -328,6 +340,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- Tear of the Earthmother
 							provider = { "i", 30829 },	-- Tear of the Earthmother
+							cr = 16809,	-- Warbringer O'mrogg
 						}),
 					},
 				}),
@@ -341,6 +354,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- Warchief Kargath's Fist
 							provider = { "i", 23723 },	-- Warchief Kargath's Fist
+							cr = 16808,	-- Warchief Kargath Bladefist
 						}),
 						i(25808),	-- Rod of Dire Shadows
 						i(25809),	-- Maimfist's Choker
@@ -357,6 +371,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- Warchief Kargath's Fist
 							provider = { "i", 23723 },	-- Warchief Kargath's Fist
+							cr = 16808,	-- Warchief Kargath Bladefist
 						}),
 						i(25808),	-- Rod of Dire Shadows
 						i(25809),	-- Maimfist's Choker
@@ -385,6 +400,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- Warchief Kargath's Fist
 							provider = { "i", 23723 },	-- Warchief Kargath's Fist
+							cr = 16808,	-- Warchief Kargath Bladefist
 						}),
 						i(25806),	-- Nethekurse's Rod of Torment
 						i(25803),	-- Medallion of the Valiant Guardian
@@ -401,6 +417,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					groups = {
 						objective(1, {	-- Warchief Kargath's Fist
 							provider = { "i", 23723 },	-- Warchief Kargath's Fist
+							cr = 16808,	-- Warchief Kargath Bladefist
 						}),
 						i(25806),	-- Nethekurse's Rod of Torment
 						i(25803),	-- Medallion of the Valiant Guardian

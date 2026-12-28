@@ -93,10 +93,8 @@ instanceroot(236, {	-- Stratholme
 			}),
 			q(5861, {	-- Find Myranda
 				sourceQuest = 5848,	-- Of Love and Family (2/2)
-				providers = {
-					{ "n", 1855 },	-- Tirion Fordring
-					{ "i", 14872 },	-- Tirion's Gift
-				},
+				qg = 1855,	-- Tirion Fordring
+				qi = 14872,	-- Tirion's Gift (PQI!)
 				coord = { 5.2, 35.5, MAP.EASTERN_PLAGUELANDS },
 				lvl = 52,
 			}),
@@ -104,13 +102,15 @@ instanceroot(236, {	-- Stratholme
 				description = "When mousing over the crates, look for 'Requires: Disarm Trap'. If you see this, it's a trap and shouldn't be touched.\n\nIf you are a dwarf, use find treasure and on the mini map it will show a dot for the holy water in the crate. It will only show crates with items in it on the mini map and not bad crates.",
 				qg = 11036,	-- Leonid Barthalomew the Revered <The Argent Dawn>
 				coord = { 71.8, 48.3, MAP.EASTERN_PLAGUELANDS },
-				cost = { { "i", 13180, 5 } },	-- Stratholme Holy Water
 				lvl = 55,
 				sym = {{ "select", "itemID",
 					6149,	-- Greater Mana Potion
 					3928,	-- Superior Healing Potion
 				}},
 				groups = {
+					objective(1, {	-- 0/5 Stratholme Holy Water
+						cost = {{ "i", 13180, 5 }},	-- 5x Stratholme Holy Water
+					}),
 					i(13216),	-- Crown of the Penitent
 					i(13217),	-- Band of the Penitent
 				},
@@ -212,10 +212,8 @@ instanceroot(236, {	-- Stratholme
 			}),
 			q(5862, {	-- Scarlet Subterfuge
 				sourceQuest = 5861,	-- Find Myranda
-				providers = {
-					{ "n", 11872 },	-- Myranda the Hag
-					{ "i", 14872 },	-- Tirion's Gift
-				},
+				qg = 11872,	-- Myranda the Hag
+				qi = 14872,	-- Tirion's Gift (PQI!)
 				coord = { 50.8, 77.8, MAP.WESTERN_PLAGUELANDS },
 				lvl = 52,
 			}),
@@ -250,10 +248,8 @@ instanceroot(236, {	-- Stratholme
 			}),
 			q(5265, {	-- The Argent Hold
 				sourceQuest = 5264,	-- Lord Maxwell Tyrosus
-				providers = {
-					{ "n",  11034 },	-- Lord Maxwell Tyrosus <The Argent Dawn>
-					{ "o", 176317 },	-- The Argent Hold
-				},
+				qg = 11034,	-- Lord Maxwell Tyrosus <The Argent Dawn>
+				provider = { "o", 176317 },	-- The Argent Hold
 				coord = { 71.8, 48.4, MAP.EASTERN_PLAGUELANDS },
 				lvl = 55,
 				groups = {
@@ -286,8 +282,12 @@ instanceroot(236, {	-- Stratholme
 			}),
 			q(5122, {	-- The Medallion of Faith
 				qg = 10917,	-- Aurius
-				cost = { { "i", 12845, 1 } },	-- Medallion of Faith
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Medallion of Faith
+						cost = {{ "i", 12845, 1 }},	-- Medallion of Faith
+					}),
+				},
 			}),
 			q(5281, {	-- The Restless Souls (1/2)
 				qg = 11038,	-- Caretaker Alen <The Argent Dawn>
@@ -632,6 +632,9 @@ instanceroot(236, {	-- Stratholme
 						i(13358),	-- Wyrmtongue Shoulders
 						i(13369),	-- Fire Striders
 						i(16725),	-- Lightforge Boots
+						i(285872, {	-- Mantle of the Grand Crusader
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
 					},
 				}),
 				n(16102, {	-- Sothos

@@ -239,7 +239,7 @@ maproot(KALIMDOR, FELWOOD, {
 				},
 			}),
 			q(5202, {	-- A Strange Red Key
-				provider = { "i", 13140 },	-- Blood Red Key
+				qs = 13140,	-- Blood Red Key (QS!)
 				timeline = { REMOVED_4_0_3 },
 				crs = {
 					7118,	-- Jaedenar Darkweaver
@@ -483,37 +483,53 @@ maproot(KALIMDOR, FELWOOD, {
 				provider = { "o", 164885 },	-- Corrupted Night Dragon
 				coord = { 40.7, 78.3, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 4 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11952) },	-- Night Dragon's Breath
+				groups = {
+					objective(1, {	-- 0/4 Cenarion Plant Salve
+						cost = {{ "i", 11516, 4 }},	-- 4x Cenarion Plant Salve
+					}),
+					i(11952),	-- Night Dragon's Breath
+				},
 			}),
 			q(4447, {	-- Corrupted Night Dragon
 				provider = { "o", 173324 },	-- Corrupted Night Dragon
 				coord = { 50.6, 30.4, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 4 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11952) },	-- Night Dragon's Breath
+				groups = {
+					objective(1, {	-- 0/4 Cenarion Plant Salve
+						cost = {{ "i", 11516, 4 }},	-- 4x Cenarion Plant Salve
+					}),
+					i(11952),	-- Night Dragon's Breath
+				},
 			}),
 			q(4448, {	-- Corrupted Night Dragon
 				provider = { "o", 174608 },	-- Corrupted Night Dragon
 				coord = { 42.5, 13.9, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 4 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11952) },	-- Night Dragon's Breath
+				groups = {
+					objective(1, {	-- 0/4 Cenarion Plant Salve
+						cost = {{ "i", 11516, 4 }},	-- 4x Cenarion Plant Salve
+					}),
+					i(11952),	-- Night Dragon's Breath
+				},
 			}),
 			q(4462, {	-- Corrupted Night Dragon
 				provider = { "o", 174684 },	-- Corrupted Night Dragon
 				coord = { 35.1, 59.0, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 4 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11952) },	-- Night Dragon's Breath
+				groups = {
+					objective(1, {	-- 0/4 Cenarion Plant Salve
+						cost = {{ "i", 11516, 4 }},	-- 4x Cenarion Plant Salve
+					}),
+					i(11952),	-- Night Dragon's Breath
+				},
 			}),
 			q(4506, {	-- Corrupted Sabers
 				sourceQuest = 4505,	-- Well of Corruption
@@ -537,225 +553,329 @@ maproot(KALIMDOR, FELWOOD, {
 				provider = { "o", 171942 },	-- Corrupted Songflower
 				coord = { 48.3, 75.6, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(2878, {	-- Corrupted Songflower
 				provider = { "o", 174594 },	-- Corrupted Songflower
 				coord = { 63.3, 22.6, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(3363, {	-- Corrupted Songflower
 				provider = { "o", 174595 },	-- Corrupted Songflower
 				coord = { 63.9, 6.1, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4113, {	-- Corrupted Songflower
 				provider = { "o", 164886 },	-- Corrupted Songflower
 				coord = { 52.9, 87.8, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4114, {	-- Corrupted Songflower
 				provider = { "o", 174596 },	-- Corrupted Songflower
 				coord = { 55.8, 10.5, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4116, {	-- Corrupted Songflower
 				provider = { "o", 174597 },	-- Corrupted Songflower
 				coord = { 50.6, 13.9, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4118, {	-- Corrupted Songflower
 				provider = { "o", 174598 },	-- Corrupted Songflower
 				coord = { 34.4, 52.2, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4401, {	-- Corrupted Songflower
 				provider = { "o", 171939 },	-- Corrupted Songflower
 				coord = { 46.0, 85.2, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4464, {	-- Corrupted Songflower
 				provider = { "o", 174712 },	-- Corrupted Songflower
 				coord = { 40.2, 56.6, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4465, {	-- Corrupted Songflower
 				provider = { "o", 174713 },	-- Corrupted Songflower
 				coord = { 40.1, 44.4, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+				},
 			}),
 			q(4117, {	-- Corrupted Whipper Root
 				provider = { "o", 164888 },	-- Corrupted Whipper Root
 				coord = { 40.2, 85.2, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 3 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11951) },	-- Whipper Root Tuber
+				groups = {
+					objective(1, {	-- 0/3 Cenarion Plant Salve
+						cost = {{ "i", 11516, 3 }},	-- 3x Cenarion Plant Salve
+					}),
+					i(11951),	-- Whipper Root Tuber
+				},
 			}),
 			q(4443, {	-- Corrupted Whipper Root
 				provider = { "o", 173284 },	-- Corrupted Whipper Root
 				coord = { 50.6, 18.2, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 3 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11951) },	-- Whipper Root Tuber
+				groups = {
+					objective(1, {	-- 0/3 Cenarion Plant Salve
+						cost = {{ "i", 11516, 3 }},	-- 3x Cenarion Plant Salve
+					}),
+					i(11951),	-- Whipper Root Tuber
+				},
 			}),
 			q(4444, {	-- Corrupted Whipper Root
 				provider = { "o", 174605 },	-- Corrupted Whipper Root
 				coord = { 49.4, 12.2, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 3 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11951) },	-- Whipper Root Tuber
+				groups = {
+					objective(1, {	-- 0/3 Cenarion Plant Salve
+						cost = {{ "i", 11516, 3 }},	-- 3x Cenarion Plant Salve
+					}),
+					i(11951),	-- Whipper Root Tuber
+				},
 			}),
 			q(4445, {	-- Corrupted Whipper Root
 				provider = { "o", 174606 },	-- Corrupted Whipper Root
 				coord = { 40.7, 19.2, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 3 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11951) },	-- Whipper Root Tuber
+				groups = {
+					objective(1, {	-- 0/3 Cenarion Plant Salve
+						cost = {{ "i", 11516, 3 }},	-- 3x Cenarion Plant Salve
+					}),
+					i(11951),	-- Whipper Root Tuber
+				},
 			}),
 			q(4446, {	-- Corrupted Whipper Root
 				provider = { "o", 174607 },	-- Corrupted Whipper Root
 				coord = { 43.0, 46.9, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 3 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11951) },	-- Whipper Root Tuber
+				groups = {
+					objective(1, {	-- 0/3 Cenarion Plant Salve
+						cost = {{ "i", 11516, 3 }},	-- 3x Cenarion Plant Salve
+					}),
+					i(11951),	-- Whipper Root Tuber
+				},
 			}),
 			q(4461, {	-- Corrupted Whipper Root
 				provider = { "o", 174686 },	-- Corrupted Whipper Root
 				coord = { 34.1, 60.3, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 3 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11951) },	-- Whipper Root Tuber
+				groups = {
+					objective(1, {	-- 0/3 Cenarion Plant Salve
+						cost = {{ "i", 11516, 3 }},	-- 3x Cenarion Plant Salve
+					}),
+					i(11951),	-- Whipper Root Tuber
+				},
 			}),
 			q(996, {	-- Corrupted Windblossom
 				provider = { "o", 174600 },	-- Corrupted Windblossom
 				coord = { 57.5, 20.0, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(998, {	-- Corrupted Windblossom
 				provider = { "o", 174599 },	-- Corrupted Windblossom
 				coord = { 55.8, 7.0, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(1514, {	-- Corrupted Windblossom
 				provider = { "o", 173327 },	-- Corrupted Windblossom
 				coord = { 55.2, 23.5, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4115, {	-- Corrupted Windblossom
 				provider = { "o", 164887 },	-- Corrupted Windblossom
 				coord = { 50.0, 80.0, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4221, {	-- Corrupted Windblossom
 				provider = { "o", 174604 },	-- Corrupted Windblossom
 				coord = { 39.0, 59.1, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4222, {	-- Corrupted Windblossom
 				provider = { "o", 174603 },	-- Corrupted Windblossom
 				coord = { 34.4, 48.8, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4343, {	-- Corrupted Windblossom
 				provider = { "o", 174602 },	-- Corrupted Windblossom
 				coord = { 38.8, 21.9, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4403, {	-- Corrupted Windblossom
 				provider = { "o", 174601 },	-- Corrupted Windblossom
 				coord = { 45.4, 18.3, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4466, {	-- Corrupted Windblossom
 				provider = { "o", 174708 },	-- Corrupted Windblossom
 				coord = { 36.5, 61.9, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(4467, {	-- Corrupted Windblossom
 				provider = { "o", 174709 },	-- Corrupted Windblossom
 				coord = { 44.8, 41.7, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11516, 2 } },	-- Cenarion Plant Salve
 				repeatable = true,
 				lvl = 48,
-				groups = { i(11950) },	-- Windblossom Berries
+				groups = {
+					objective(1, {	-- 0/2 Cenarion Plant Salve
+						cost = {{ "i", 11516, 2 }},	-- 2x Cenarion Plant Salve
+					}),
+					i(11950),	-- Windblossom Berries
+				},
 			}),
 			q(28116, {	-- Crying Violet
 				sourceQuest = 28152,	-- Jaedenar Awaits
@@ -828,6 +948,11 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 47341,	-- Arcanist Delaris
 				coord = { 41.9, 72.0, FELWOOD },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/1 Impsy captured
+						provider = { "i", 62899 },	-- Enchanted Imp Sack
+					}),
+				},
 			}),
 			q(28126, {	-- Dousing the Flames of Protection
 				sourceQuest = 28119,	-- Purity from Corruption
@@ -921,8 +1046,12 @@ maproot(KALIMDOR, FELWOOD, {
 				coord = { 51.4, 80.4, FELWOOD },
 				maxReputation = { FACTION_TIMBERMAW_HOLD, EXALTED },
 				timeline = { ADDED_4_0_3 },
-				cost = { { "i", 21377, 5 } },	-- Deadwood Headdress Feather
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/5 Deadwood Headdress Feather
+						cost = {{ "i", 21377, 5 }},	-- 5x Deadwood Headdress Feather
+					}),
+				},
 			}),
 			q(28342, {	-- Fel To Pieces
 				qg = 48339,	-- Elessa Starbreeze
@@ -1011,7 +1140,7 @@ maproot(KALIMDOR, FELWOOD, {
 			}),
 			q(939, {	-- Flute of Xavaric
 				sourceQuest = 4906,	-- Further Corruption
-				provider = { "i", 11668 },	-- Flute of Xavaric
+				qs = 11668,	-- Flute of Xavaric (QS!)
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 49,
@@ -1133,9 +1262,13 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 14470,	-- Impsy <Niby's Minion>
 				coord = { 41.6, 45.0, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14256, 1 } },	-- Felcloth
 				classes = { WARLOCK },
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/1 Felcloth
+						cost = {{ "i", 14256, 1 }},	-- Felcloth
+					}),
+				},
 			}),
 			q(28358, {	-- Hunting the Damned
 				qg = 48349,	-- Hurak Wildhorn
@@ -1179,6 +1312,12 @@ maproot(KALIMDOR, FELWOOD, {
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/7 Shredder oiled
+						provider = { "i", 63513 },	-- Darla's Grapple
+					}),
+					objective(2, {	-- 0/1 Irontree Oilcan
+						provider = { "i", 63515 },	-- Irontree Oilcan
+					}),
 					i(65344),	-- Overworked Shoulders
 					i(65347),	-- Shredder Operator's Helmet
 					i(65350),	-- Efficiency Spell Mace
@@ -1191,6 +1330,7 @@ maproot(KALIMDOR, FELWOOD, {
 				coord = { 42.0, 71.7, FELWOOD },
 				timeline = { ADDED_4_0_3 },
 				isBreadcrumb = true,
+				qi = 63091,	-- Arcanist's Herbs (PQI!)
 			}),
 			q(7603, {	-- Kroshius' Infernal Core
 				sourceQuest = 7602,	-- Flawless Fel Essence
@@ -1234,10 +1374,8 @@ maproot(KALIMDOR, FELWOOD, {
 			}),
 			q(5085, {	-- Mystery Goo
 				sourceQuest = 5084,	-- Falling to Corruption
-				providers = {
-					{ "o", 176091 },	-- Deadwood Cauldron
-					{ "i", 12813 },	-- Flask of Mystery Goo
-				},
+				provider = { "o", 176091 },	-- Deadwood Cauldron
+				qi = 12813,	-- Flask of Mystery Goo (PQI!)
 				coord = { 60.2, 5.9, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
 				lvl = 52,
@@ -1328,9 +1466,11 @@ maproot(KALIMDOR, FELWOOD, {
 					{ 47.5, 30.3, KALIMDOR },
 				},
 				timeline = { ADDED_4_0_3 },
+				qi = 12922,	-- Empty Canteen (PQI!)
 				groups = {
-					i(12907),	-- Corrupt Moonwell Water (QI!)
-					i(12922),	-- Empty Canteen (QI!)
+					objective(1, {	-- 0/1 Corrupt Moonwell Water
+						provider = { "i", 12907 },	-- Corrupt Moonwell Water
+					}),
 				},
 			}),
 			q(28228, {	-- Rejoining the Forest
@@ -1395,6 +1535,12 @@ maproot(KALIMDOR, FELWOOD, {
 				provider = { "o", 206585 },	-- Totem of Ruumbo
 				coord = { 51.4, 83.7, FELWOOD },
 				timeline = { ADDED_4_0_3 },
+				qi = 62819,	-- Ruumbo's Honey Stick (PQI!)
+				groups = {
+					objective(1, {	-- 0/10 Deadwood Honey Glob
+						provider = { "i", 62820 },	-- Deadwood Honey Glob
+					}),
+				},
 			}),
 			q(27994, {	-- Ruumbo Demands Justice
 				sourceQuest = 28100,	-- A Talking Totem
@@ -1474,12 +1620,14 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11514, 4 } },	-- Fel Creep
 				requireSkill = HERBALISM,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Fel Creep
+						cost = {{ "i", 11514, 4 }},	-- 4x Fel Creep
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1488,13 +1636,15 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11514, 4 } },	-- Fel Creep
 				requireSkill = HERBALISM,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Fel Creep
+						cost = {{ "i", 11514, 4 }},	-- 4x Fel Creep
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1503,12 +1653,14 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11514, 4 } },	-- Fel Creep
 				requireSkill = HERBALISM,
 				learnedAt = 225,
 				races = HORDE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Fel Creep
+						cost = {{ "i", 11514, 4 }},	-- 4x Fel Creep
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1517,13 +1669,15 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11514, 4 } },	-- Fel Creep
 				requireSkill = HERBALISM,
 				learnedAt = 225,
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Fel Creep
+						cost = {{ "i", 11514, 4 }},	-- 4x Fel Creep
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1532,10 +1686,12 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11515, 6 } },	-- Corrupted Soul Shard
 				races = ALLIANCE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/6 Corrupted Soul Shard
+						cost = {{ "i", 11515, 6 }},	-- 6x Corrupted Soul Shard
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1544,11 +1700,13 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11515, 6 } },	-- Corrupted Soul Shard
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/6 Corrupted Soul Shard
+						cost = {{ "i", 11515, 6 }},	-- 6x Corrupted Soul Shard
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1557,10 +1715,12 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11515, 6 } },	-- Corrupted Soul Shard
 				races = HORDE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/6 Corrupted Soul Shard
+						cost = {{ "i", 11515, 6 }},	-- 6x Corrupted Soul Shard
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1569,11 +1729,13 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11515, 6 } },	-- Corrupted Soul Shard
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/6 Corrupted Soul Shard
+						cost = {{ "i", 11515, 6 }},	-- 6x Corrupted Soul Shard
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1582,12 +1744,14 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11513, 4 } },	-- Tainted Vitriol
 				requireSkill = MINING,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Tainted Vitriol
+						cost = {{ "i", 11513, 4 }},	-- 4x Tainted Vitriol
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1596,13 +1760,15 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11513, 4 } },	-- Tainted Vitriol
 				requireSkill = MINING,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Tainted Vitriol
+						cost = {{ "i", 11513, 4 }},	-- 4x Tainted Vitriol
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1611,12 +1777,14 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11513, 4 } },	-- Tainted Vitriol
 				requireSkill = MINING,
 				learnedAt = 225,
 				races = HORDE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Tainted Vitriol
+						cost = {{ "i", 11513, 4 }},	-- 4x Tainted Vitriol
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1625,13 +1793,15 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11513, 4 } },	-- Tainted Vitriol
 				requireSkill = MINING,
 				learnedAt = 225,
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/4 Tainted Vitriol
+						cost = {{ "i", 11513, 4 }},	-- 4x Tainted Vitriol
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1640,12 +1810,14 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11512, 5 } },	-- Patch of Tainted Skin
 				requireSkill = SKINNING,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/5 Patch of Tainted Skin
+						cost = {{ "i", 11512, 5 }},	-- 5x Patch of Tainted Skin
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1654,13 +1826,15 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9528,	-- Arathandris Silversky
 				coord = { 54.2, 86.7, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11512, 5 } },	-- Patch of Tainted Skin
 				requireSkill = SKINNING,
 				learnedAt = 225,
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/5 Patch of Tainted Skin
+						cost = {{ "i", 11512, 5 }},	-- 5x Patch of Tainted Skin
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1669,12 +1843,14 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11512, 5 } },	-- Patch of Tainted Skin
 				requireSkill = SKINNING,
 				learnedAt = 225,
 				races = HORDE_ONLY,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/5 Patch of Tainted Skin
+						cost = {{ "i", 11512, 5 }},	-- 5x Patch of Tainted Skin
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1683,13 +1859,15 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 9529,	-- Maybess Riverbreeze
 				coord = { 46.8, 83.0, FELWOOD },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11512, 5 } },	-- Patch of Tainted Skin
 				requireSkill = SKINNING,
 				learnedAt = 225,
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 48,
 				groups = {
+					objective(1, {	-- 0/5 Patch of Tainted Skin
+						cost = {{ "i", 11512, 5 }},	-- 5x Patch of Tainted Skin
+					}),
 					i(11516),	-- Cenarion Plant Salve
 				},
 			}),
@@ -1960,6 +2138,12 @@ maproot(KALIMDOR, FELWOOD, {
 				qg = 48044,	-- Flourishing Protector (mobileNPC)
 				coord = { 48.7, 25.2, FELWOOD },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/1 Withered Protector slain
+						provider = { "n", 7149 },	-- Withered Protector
+						coord = { 53.0, 24.0, FELWOOD },
+					}),
+				},
 			}),
 			q(5385, {	-- The Remains of Trey Lightforge
 				sourceQuest = 5204,	-- Retribution of the Light
@@ -2283,10 +2467,14 @@ maproot(KALIMDOR, FELWOOD, {
 				timeline = { REMOVED_4_0_3 },
 				cost = {
 					{ "i", 18802, 1 },	-- Shadowy Potion
-					{ "i", 18687, 1 },	-- Xorothian Stardust
 				},
 				classes = { WARLOCK },
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Xorothian Stardust
+						cost = {{ "i", 18687, 1 }},	-- Xorothian Stardust
+					}),
+				},
 			}),
 		}),
 		n(RARES, {

@@ -70,9 +70,11 @@ maproot(KALIMDOR, DARKSHORE, {
 				lvl = 12,
 				groups = {
 					objective(1, {	-- 0/1 Moonwell Water Tube
-						provider = { "i", 14339 },	-- Moonwell Water Tube
+						providers = {
+							{ "i", 14339 },	-- Moonwell Water Tube
+							{ "i", 14338 },	-- Empty Water Tube
+						},
 						coord = { 37.0, 43.0, DARKSHORE },
-						cost = { { "i", 14338, 1 } },	-- Empty Water Tube
 					}),
 				},
 			}),
@@ -132,90 +134,72 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(4723, {	-- Beached Sea Creature (1/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 175233 },	-- Beached Sea Creature
-					{ "i",  12242 },	-- Sea Creature Bones
-				},
+				provider = { "o", 175233 },	-- Beached Sea Creature
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 				coord = { 42.0, 31.6, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 11,
 			}),
 			q(4728, {	-- Beached Sea Creature (2/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 175226 },	-- Beached Sea Creature
-					{ "i",  12242 },	-- Sea Creature Bones
-				},
+				provider = { "o", 175226 },	-- Beached Sea Creature
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 				coord = { 36.0, 70.8, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
 			}),
 			q(4730, {	-- Beached Sea Creature (3/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 175227 },	-- Beached Sea Creature
-					{ "i",  12242 },	-- Sea Creature Bones
-				},
+				provider = { "o", 175227 },	-- Beached Sea Creature
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 				coord = { 32.7, 80.9, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
 			}),
 			q(4733, {	-- Beached Sea Creature (4/4)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 175230 },	-- Beached Sea Creature
-					{ "i",  12242 },	-- Sea Creature Bones
-				},
+				provider = { "o", 175230 },	-- Beached Sea Creature
+				qi = 12242,	-- Sea Creature Bones (PQI!)
 				coord = { 31.2, 87.4, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 13,
 			}),
 			q(4722, {	-- Beached Sea Turtle (1/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176190 },	-- Beached Sea Turtle
-					{ "i",  12289 },	-- Sea Turtle Remains
-				},
+				provider = { "o", 176190 },	-- Beached Sea Turtle
+				qi = 12289,	-- Sea Turtle Remains (PQI!)
 				coord = { 37.2, 62.2, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 11,
 			}),
 			q(4725, {	-- Beached Sea Turtle (2/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176197 },	-- Beached Sea Turtle
-					{ "i",  12292 },	-- Strangely Marked Box
-				},
+				provider = { "o", 176197 },	-- Beached Sea Turtle
+				qi = 12292,	-- Strangely Marked Box (PQI!)
 				coord = { 44.2, 20.7, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
 			}),
 			q(4727, {	-- Beached Sea Turtle (3/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176196 },	-- Beached Sea Turtle
-					{ "i",  12289 },	-- Sea Turtle Remains
-				},
+				provider = { "o", 176196 },	-- Beached Sea Turtle
+				qi = 12289,	-- Sea Turtle Remains (PQI!)
 				coord = { 53.1, 18.1, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
 			}),
 			q(4731, {	-- Beached Sea Turtle (4/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176198 },	-- Beached Sea Turtle
-					{ "i",  12292 },	-- Strangely Marked Box
-				},
+				provider = { "o", 176198 },	-- Beached Sea Turtle
+				qi = 12292,	-- Strangely Marked Box (PQI!)
 				coord = { 31.7, 83.7, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 13,
 			}),
 			q(4732, {	-- Beached Sea Turtle (5/5)
 				sourceQuest = 4681,	-- Washed Ashore (2/2)
-				providers = {
-					{ "o", 176191 },	-- Beached Sea Turtle
-					{ "i",  12289 },	-- Sea Turtle Remains
-				},
+				provider = { "o", 176191 },	-- Beached Sea Turtle
+				qi = 12289,	-- Sea Turtle Remains (PQI!)
 				coord = { 31.2, 85.6, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 13,
@@ -368,12 +352,14 @@ maproot(KALIMDOR, DARKSHORE, {
 			q(2178, {	-- Easy Strider Living
 				qg = 3702,	-- Alanndarian Nightsong
 				coord = { 37.7, 40.7, DARKSHORE },
-				cost = { { "i", 5469, 5 } },	-- Strider Meat
 				requireSkill = COOKING,
 				races = ALLIANCE_ONLY,
 				lvl = 9,
 				sym = {{ "select", "itemID", 5477 }},	-- Strider Stew
 				groups = {
+					objective(1, {	-- 0/5 Strider Meat
+						cost = {{ "i", 5469, 5 }},	-- 5x Strider Meat
+					}),
 					i(5486),	-- Recipe: Strider Stew (RECIPE!)
 				},
 			}),
@@ -467,11 +453,13 @@ maproot(KALIMDOR, DARKSHORE, {
 				sourceQuest = 6122,	-- The Principal Source [A]
 				qg = 3702,	-- Alanndarian Nightsong
 				coord = { 37.6, 40.6, DARKSHORE },
-				cost = { { "i", 2449, 5 } },	-- Earthroot
 				races = ALLIANCE_ONLY,
 				classes = { DRUID },
 				lvl = 14,
 				groups = {
+					objective(1, {	-- 0/5 Earthroot
+						cost = {{ "i", 2449, 5 }},	-- 5x Earthroot
+					}),
 					objective(2, {	-- 0/12 Lunar Fungus
 						providers = {
 							{ "i",  15851 },	-- Lunar Fungus
@@ -632,10 +620,8 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(950, {	-- Return to Onu
 				sourceQuest = 949,	-- The Twilight Camp
-				providers = {
-					{ "o", 12666 },	-- Twilight Tome
-					{ "i", 5272 },	-- Insane Scribbles
-				},
+				provider = { "o", 12666 },	-- Twilight Tome
+				qi = 5272,	-- Insane Scribbles (PQI!)
 				coord = { 38.7, 86.1, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
@@ -693,15 +679,13 @@ maproot(KALIMDOR, DARKSHORE, {
 						providers = {
 							{ "i",  12355 },	-- Talisman of Corruption
 							{ "o", 177624 },	-- Xabraxxis' Demon Bag
+							{ "i", 12347 },	-- Filled Cleansing Bowl
+							{ "i", 12341 },	-- Blackwood Fruit Sample
+							{ "i", 12342 },	-- Blackwood Grain Sample
+							{ "i", 12343 },	-- Blackwood Nut Sample
 						},
 						coords = {
 							{ 52.5, 33.5, DARKSHORE },
-						},
-						cost = {
-							{ "i", 12347, 1 },	-- Filled Cleansing Bowl
-							{ "i", 12341, 1 },	-- Blackwood Fruit Sample
-							{ "i", 12342, 1 },	-- Blackwood Grain Sample
-							{ "i", 12343, 1 },	-- Blackwood Nut Sample
 						},
 						cr = 10373,	-- Xabraxxis
 					}),
@@ -737,9 +721,11 @@ maproot(KALIMDOR, DARKSHORE, {
 				lvl = 11,
 				groups = {
 					objective(1, {	-- 0/1 Cliffspring River Sample
-						provider = { "i", 12349 },	-- Cliffspring River Sample
+						providers = {
+							{ "i", 12349 },	-- Cliffspring River Sample
+							{ "i", 12350 },	-- Empty Sampling Tube
+						},
 						coord = { 50.76, 25.56, DARKSHORE },
-						cost = { { "i", 12350, 1 } },	-- Empty Sampling Tube
 					}),
 				},
 			}),
@@ -763,11 +749,13 @@ maproot(KALIMDOR, DARKSHORE, {
 				description = "Talk to Gubber Blump after accepting the quest to learn Fishing. Buy a Fishing Pole for 23c and a Shiny Bauble for 50c from Gubber Blump. Start fishing next to Gubber Blump to catch the fish required for the quest.",
 				qg = 10216,	-- Gubber Blump
 				coord = { 36.1, 44.9, DARKSHORE },
-				cost = { { "i", 12238, 6 } },	-- Darkshore Grouper
 				requireSkill = FISHING,
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- 0/6 Darkshore Grouper
+						cost = {{ "i", 12238, 6 }},	-- 6x Darkshore Grouper
+					}),
 					i(12225),	-- Blump Family Fishing Pole
 				},
 			}),
@@ -785,17 +773,15 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(944, {	-- The Master's Glaive
 				sourceQuest = 948,	-- Onu
-				providers = {
-					{ "n", 3616 },	-- Onu
-					{ "i", 5251 },	-- Phial of Scrying
-					{ "o", 10076 },	-- Scrying Bowl
-				},
+				qg = 3616,	-- Onu
+				provider = { "o", 10076 },	-- Scrying Bowl
+				qi = 5251,	-- Phial of Scrying (PQI!)
 				coord = { 43.5, 76.3, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,
 			}),
 			q(968, {	-- The Powers Below
-				provider = { "i", 5352 },	-- Book: The Powers Below
+				qs = 5352,	-- Book: The Powers Below (QS!)
 				maps = { IRONFORGE },
 				races = ALLIANCE_ONLY,
 				lvl = 10,
@@ -880,10 +866,8 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(949, {	-- The Twilight Camp
 				sourceQuest = 944,	-- The Master's Glaive
-				providers = {
-					{ "i", 5251 },	-- Phial of Scrying
-					{ "o", 10076 },	-- Scrying Bowl
-				},
+				provider = { "o", 10076 },	-- Scrying Bowl
+				qs = 5251,	-- Phial of Scrying (QS!)
 				coord = { 38.6, 86.2, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 12,

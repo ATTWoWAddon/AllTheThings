@@ -173,36 +173,52 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coords = {
 					{ 44.2, 73.6, STORMWIND_CITY },
 				},
-				cost = { { "i", 4338, 60 } },	-- Mageweave Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7795, {	-- A Donation of Runecloth
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
 				coords = {
 					{ 44.2, 73.6, STORMWIND_CITY },
 				},
-				cost = { { "i", 14047, 60 } },	-- Runecloth
 				races = ALLIANCE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7793, {	-- A Donation of Silk
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
 				coords = {
 					{ 44.2, 73.6, STORMWIND_CITY },
 				},
-				cost = { { "i", 4306, 60 } },	-- Silk Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7791, {	-- A Donation of Wool
 				qg = 14722,	-- Clavicus Knavingham <Alliance Cloth Quartermaster>
 				coords = {
 					{ 44.2, 73.6, STORMWIND_CITY },
 				},
-				cost = { { "i", 2592, 60 } },	-- Wool Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(5645, {	-- A Lack of Fear
 				altQuests = {
@@ -314,10 +330,14 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					{ 44.2, 73.6, STORMWIND_CITY },
 				},
 				maxReputation = { FACTION_STORMWIND, EXALTED },
-				cost = { { "i", 14047, 20 } },	-- Runecloth
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(396, {	-- An Audience with the King
 				sourceQuest = 395,	-- Brotherhood's End
@@ -334,11 +354,11 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			}),
 			q(7643, {	-- Ancient Equine Spirit
 				sourceQuest = 7642,	-- Collection of Goods
-				providers = {
-					{ "n", 928 },	-- Lord Grayson Shadowbreaker <Paladin Trainer>
-					{ "i", 18753 },	-- Arcanite Barding
-					{ "n", 14566 },	-- Ancient Equine Spirit
+				qgs = {
+					928,	-- Lord Grayson Shadowbreaker <Paladin Trainer>
+					14566,	-- Ancient Equine Spirit
 				},
+				qi = 18753,	-- Arcanite Barding (PQI!)
 				coords = {
 					{ 37.6, 32.6, STORMWIND_CITY },
 				},
@@ -351,11 +371,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 						qg = 2357,	-- Merideth Carlson <Horse Breeder>
 						coord = { 52.0, 55.6, HILLSBRAD_FOOTHILLS },
 						cost = {
-							{ "i", 13724, 20 },	-- Enriched Manna Biscuit
 							{ "g", 500000 },	-- 50g
 						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/20 Enriched Manna Biscuit
+								cost = {{ "i", 13724, 20 }},	-- 20x Enriched Manna Biscuit
+							}),
 							objective(1, {	-- 0/1 Manna-Enriched Horse Feed
 								questID = 7643,	-- Ancient Equine Spirit
 								provider = { "i", 18775 },	-- Manna-Enriched Horse Feed
@@ -442,11 +464,11 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 			}),
 			q(7644, {	-- Blessed Arcanite Barding
 				sourceQuest = 7643,	-- Ancient Equine Spirit
-				providers = {
-					{ "n", 14566 },	-- Ancient Equine Spirit
-					{ "i", 18792 },	-- Blessed Arcanite Barding
-					{ "n", 928 },	-- Lord Grayson Shadowbreaker <Paladin Trainer>
+				qgs = {
+					14566,	-- Ancient Equine Spirit
+					928,	-- Lord Grayson Shadowbreaker <Paladin Trainer>
 				},
+				qi = 18792,	-- Blessed Arcanite Barding (PQI!)
 				coords = {
 					{ 37.6, 32.6, STORMWIND_CITY },
 				},
@@ -534,15 +556,25 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 				maps = { STRATHOLME },
 				cost = {
-					{ "i", 13180, 5 },	-- Stratholme Holy Water
-					{ "i", 8836, 10 },	-- Arthas' Tears
-					{ "i", 14047, 40 },	-- Runecloth
-					{ "i", 12360, 6 },	-- Arcanite Bar
 					{ "g", 1500000 },	-- 150g
 				},
 				classes = { PALADIN },
 				races = ALLIANCE_ONLY,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/5 Stratholme Holy Water
+						cost = {{ "i", 13180, 5 }},	-- 5x Stratholme Holy Water
+					}),
+					objective(2, {	-- 0/10 Arthas' Tears
+						cost = {{ "i", 8836, 10 }},	-- 10x Arthas' Tears
+					}),
+					objective(3, {	-- 0/40 Runecloth
+						cost = {{ "i", 14047, 40 }},	-- 40x Runecloth
+					}),
+					objective(4, {	-- 0/6 Arcanite Bar
+						cost = {{ "i", 12360, 6 }},	-- 6x Arcanite Bar
+					}),
+				},
 			}),
 			q(5634, {	-- Desperate Prayer
 				altQuests = {
@@ -751,11 +783,13 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					{ 38.6, 79.6, STORMWIND_CITY },
 				},
 				maps = { LOCH_MODAN },
-				cost = { { "i", 2589, 10 } },	-- Linen Cloth
 				races = { HUMAN, GNOME },
 				classes = { MAGE },
 				lvl = 15,
 				groups = {
+					objective(1, {	-- 0/10 Linen Cloth
+						cost = {{ "i", 2589, 10 }},	-- 10x Linen Cloth
+					}),
 					objective(2, {	-- 0/6 Charged Rift Gem
 						providers = {
 							{ "i", 7249 },	-- Charged Rift Gem
@@ -812,7 +846,7 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coords = {
 					{ 58.0, 16.8, STORMWIND_CITY },
 				},
-				races = ALLIANCE_ONLY,
+				races = { HUMAN },
 				classes = { WARRIOR },
 				isBreadcrumb = true,
 				lvl = 20,
@@ -992,10 +1026,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					{ 69.2, 14.6, STORMWIND_CITY },
 				},
 				maps = { ELWYNN_FOREST },
-				cost = { { "i", 4306, 3 } },	-- Silk Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 16,
 				groups = {
+					objective(1, {	-- 0/3 Silk Cloth
+						cost = {{ "i", 4306, 3 }},	-- 3x Silk Cloth
+					}),
 					objective(2, {	-- 0/2 Clara's Fresh Apple
 						providers = {
 							{ "i",   8683 },	-- Clara's Fresh Apple
@@ -1469,8 +1505,10 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Incubus slain
-						provider = { "n", 185335 },	-- Summoned Incubus
-						cost = { { "i", 190186, 1 } },	-- Wooden Figurine
+						providers = {
+							{ "n", 185335 },	-- Summoned Incubus
+							{ "i", 190186 },	-- Wooden Figurine
+						},
 					}),
 					recipe(713),	-- Summon Incubus
 					i(22243),	-- Small Soul Pouch
@@ -1487,8 +1525,10 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Succubus slain
-						provider = { "n", 5677 },	-- Summoned Succubus
-						cost = { { "i", 6913, 1 } },	-- Heartswood Core
+						providers = {
+							{ "n", 5677 },	-- Summoned Succubus
+							{ "i", 6913 },	-- Heartswood Core
+						},
 					}),
 					recipe(712),	-- Summon Succubus
 					i(22243),	-- Small Soul Pouch
@@ -1505,8 +1545,10 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Voidwalker slain
-						provider = { "n", 5676 },	-- Summoned Voidwalker
-						cost = { { "i", 6928, 1 } },	-- Bloodstone Choker
+						providers = {
+							{ "n", 5676 },	-- Summoned Voidwalker
+							{ "i", 6928 },	-- Bloodstone Choker
+						},
 					}),
 					recipe(697),	-- Summon Voidwalker
 				},
@@ -1527,13 +1569,17 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coords = {
 					{ 37.6, 32.6, STORMWIND_CITY },
 				},
-				cost = {
-					{ "i", 12800, 1 },	-- Azerothian Diamond
-					{ "i", 18335, 1 },	-- Pristine Black Diamond
-				},
 				classes = { PALADIN },
 				races = ALLIANCE_ONLY,
 				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/1 Azerothian Diamond
+						cost = {{ "i", 12800, 1 }},	-- Azerothian Diamond
+					}),
+					objective(2, {	-- 0/1 Pristine Black Diamond
+						cost = {{ "i", 18335, 1 }},	-- Pristine Black Diamond
+					}),
+				},
 			}),
 			q(6182, {	-- The First and the Last
 				qgs = {
@@ -1674,12 +1720,14 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 					{ 56.0, 16.0, STORMWIND_CITY },
 				},
 				timeline = { REMOVED_1_15_1 },
-				cost = { { "i", 6040, 6 } },	-- Golden Scale Bracers
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				races = ALLIANCE_ONLY,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/6 Golden Scale Bracers
+						cost = {{ "i", 6040, 6 }},	-- 6x Golden Scale Bracers
+					}),
 					i(9367, {	-- Plans: Golden Scale Gauntlets (RECIPE!)
 						description = "This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",
 					}),
@@ -1783,10 +1831,14 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coords = {
 					{ 57.0, 61.8, STORMWIND_CITY },
 				},
-				cost = { { "i", 2589, 10 } },	-- Linen Cloth
 				races = { HUMAN },
 				classes = { PALADIN },
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/10 Linen Cloth
+						cost = {{ "i", 2589, 10 }},	-- 10x Linen Cloth
+					}),
+				},
 			}),
 			q(1780, {	-- The Tome of Divinity (6/10)
 				sourceQuest = 1644,	-- The Tome of Divinity (5/10)
@@ -1987,10 +2039,6 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				coords = {
 					{ 78.0, 59.0, STORMWIND_CITY },
 				},
-				cost = {
-					{ "i", 3372, 1 },	-- Leaded Vial
-					{ "i", 4371, 1 },	-- Bronze Tube
-				},
 				races = ALLIANCE_ONLY,
 				classes = { ROGUE },
 				lvl = 20,
@@ -2004,6 +2052,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 							1302,	-- Bernard Gump <Florist>
 							1303,	-- Felicia Gump <Herbalism Supplies>
 						},
+					}),
+					objective(2, {	-- 0/1 Leaded Vial
+						cost = {{ "i", 3372, 1 }},	-- Leaded Vial
+					}),
+					objective(3, {	-- 0/1 Bronze Tube
+						cost = {{ "i", 4371, 1 }},	-- Bronze Tube
 					}),
 					objective(4, {	-- 0/1 Spool of Light Chartreuse Silk Thread
 						providers = {
@@ -2102,9 +2156,9 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 									tw = "考古學家的推車",
 								},
 							}) },
+							{ "i", 190308 },	-- Burning Torch
 						},
 						coord = { 26.0, 22.0, ASHENVALE },
-						cost = { { "i", 190308, 1 } },	-- Burning Torch
 					}),
 					i(190308, {	-- 0/1 Burning Torch
 						description = "You can light the torch using a campfire. If you don't have the cooking skill (or mats), you can go to the campfire near Talen at 15,31. Once lit, toss the torch on to the Archaeologist's Cart.",
@@ -2517,6 +2571,9 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				},
 				description = "Elly is walking around in the Tavern.",
 				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					1179,	-- Ice Cold Milk
+				}},
 			}),
 			n(5483, {	-- Erika Tate <Cooking Supplies> [TBC+] / Erika Tate <Cooking Supplier>
 				coords = {

@@ -173,6 +173,11 @@ Presets.SHAMAN[CLOTH] = true;
 Presets.SHAMAN[LEATHER] = true;
 Presets.WARRIOR[LEATHER] = true;
 Presets.WARRIOR[MAIL] = true;
+
+-- Ammo was only a thing until Cataclysm, for the classes which use bows, crossbows and guns.
+Presets.HUNTER[AMMO] = true;
+Presets.ROGUE[AMMO] = true;
+Presets.WARRIOR[AMMO] = true;
 -- #endif
 
 -- #if BEFORE 5.0.0

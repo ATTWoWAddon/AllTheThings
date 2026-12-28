@@ -92,6 +92,14 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 							},
 							isWeekly = true,
 							groups = {
+								objective(1, {	-- 0/1 Speak with Speaker Kuldas to begin Awakening the Machine
+									provider = { "n", 217128 },	-- Speaker Kuldas <Awakener>
+									coord = { 43.2, 32.0, THE_RINGING_DEEPS },
+									_nocoordshift = true,
+								}),
+								objective(2, {	-- 0/20 Waves cleared
+									provider = { "n", 229782 },	-- Awakened Phalanx
+								}),
 								container(226273, {	-- Awakened Mechanical Cache
 									providers = {
 										-- future season versions
@@ -334,19 +342,39 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 				n(QUESTS, {
 					q(80378, {	-- A Light of the Dark
 						description = "Quest Item drops from Nerubian enemies in the area.\nYou may need to get a few stacks of Unseeming Shift by standing in Blood Pools.",
-						provider = { "i", 217390 },	-- Coagulated Black Blood Clot
+						qs = 217390,	-- Coagulated Black Blood Clot (QS!)
 						coord = { 64.8, 80.8, AZJ_KAHET },
+						qi = 217390,	-- Coagulated Black Blood Clot (PQI!)
 						groups = {
-							i(217391),	-- Coagulated Black Blood (QI!)
+							objective(1, {	-- 0/8 Coagulated Black Blood
+								provider = { "i", 217391 },	-- Coagulated Black Blood
+								crs = {
+									220653,	-- Aberrant Deepwalker
+									220655,	-- Warped Sapling
+									220656,	-- Tentacle Slime
+									223115,	-- Discordant Harvester
+									223116,	-- Discordant Skitterling
+									223117,	-- Discordant Swarmite
+									223118,	-- Discordant Hulk
+									223119,	-- Faceless One
+								},
+							}),
 							i(220161),	-- Coagulated Sticks of Blood
 						},
 					}),
 					q(79555, {	-- Deep Wax Galactic
 						description = "Quest Item drops from Nerubian enemies in the area.",
-						provider = { "i", 217385 },	-- Clump of Waxy Excretion
+						qs = 217385,	-- Clump of Waxy Excretion (QS!)
 						coord = { 79.4, 76.5, AZJ_KAHET },
+						qi = 217385,	-- Clump of Waxy Excretion (PQI!)
 						groups = {
-							i(212980),	-- Waxy Excretion (QI!)
+							objective(1, {	-- 0/8 Waxy Excretion
+								provider = { "i", 212980 },	-- Waxy Excretion
+								crs = {
+									218380,	-- Vigilant Nestguard
+									218725,	-- Arachnoid Scrounger
+								},
+							}),
 						},
 					}),
 					q(82957, {	-- Thanks for the Wax

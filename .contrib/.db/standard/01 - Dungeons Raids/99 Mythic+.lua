@@ -19,11 +19,13 @@ root(ROOTS.Instances, {
 					coord = { 42.1, 58.8, MAP.MIDNIGHT.SILVERMOON_CITY },
 					groups = {
 						filter(MOUNTS, bubbleDownFiltered({
-							-- #if BEFORE 12.1.5
-							cost = { { "i", 275436, 1 } },	-- Timelost Saddle
-							-- #else
-							cost = { { "i", 279396, 1 } },	-- Timelost Saddle
-							-- #endif
+							cost = {
+								-- #if AFTER 12.1.5
+								{ "i", 279396, 1 },	-- Timelost Saddle
+								-- #else
+								{ "i", 275436, 1 },	-- Timelost Saddle
+								-- #endif
+							},
 							timeline = { ADDED_12_0_5 },
 						}, FILTERFUNC_itemID, {
 							-- 'Keystone Master', and 'Keystone Legend' Mounts from previous seasons

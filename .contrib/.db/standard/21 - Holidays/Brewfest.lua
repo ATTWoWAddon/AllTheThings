@@ -73,7 +73,7 @@ local BREWFEST_TOKEN_COST = function(cost)
 end
 -- #endif
 local BREWFEST_RIDING_RAMS_ONUPDATE = [[function(t)
-	if not (_.IsQuestFlaggedCompleted(t.sourceQuests[1])) then
+	if not (_.IsQuestFlaggedCompleted(t.sourceQuest)) then
 -- #if NOT ANYCLASSIC
 		t.description = "You are unable to purchase the rams from the vendor because you did not complete the 'Brewfest Riding Rams' quest back in 2007. :(";
 		if t.g then
@@ -1568,7 +1568,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 					isYearly = true,
 				}),
 				q(11400, {	-- Brewfest Riding Rams (A)
-					provider = { "i", 33978 },	-- "Honorary Brewer" Hand Stamp (A)
+					qs = 33978,	-- "Honorary Brewer" Hand Stamp (A) (QS!)
 					timeline = {
 						-- #if AFTER WRATH
 						ADDED_2_2_2, REMOVED_2_4_3,
@@ -1581,7 +1581,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 					lvl = lvlsquish(40, 40, 1),
 				}),
 				q(11419, {	-- Brewfest Riding Rams (H)
-					provider = { "i", 34028 },	-- "Honorary Brewer" Hand Stamp (H)
+					qs = 34028,	-- "Honorary Brewer" Hand Stamp (H) (QS!)
 					timeline = {
 						-- #if AFTER WRATH
 						ADDED_2_2_2, REMOVED_2_4_3,
@@ -1667,7 +1667,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 				-- #if NOT ANYCLASSIC
 				q(12420, {	-- Brew of the Month Club (A)
 					altQuests = { 12278 },	-- Brew of the Month Club (A)
-					provider = { "i", 37736 },	-- "Brew of the Month" Club Membership Form (original)
+					qs = 37736,	-- "Brew of the Month" Club Membership Form (original) (QS!)
 					timeline = { ADDED_2_2_2 },	-- Originally added 3.0.2, but in TBC Classic?!
 					maps = { DUN_MOROGH },
 					races = ALLIANCE_ONLY,
@@ -1713,7 +1713,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 				-- #if NOT ANYCLASSIC
 				q(12421, {	-- Brew of the Month Club (H)
 					altQuests = { 12306 },	-- Brew of the Month Club (H)
-					provider = { "i", 37737 },	-- "Brew of the Month" Club Membership Form (original)
+					qs = 37737,	-- "Brew of the Month" Club Membership Form (original) (QS!)
 					timeline = { ADDED_2_2_2 },	-- Originally added 3.0.2, but in TBC Classic?!
 					maps = { DUROTAR },
 					races = HORDE_ONLY,
@@ -1952,7 +1952,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 					},
 				}),
 				q(12491, {	-- Direbrew's Dire Brew (A)
-					provider = { "i", 38280 },	-- Direbrew's Dire Brew
+					qs = 38280,	-- Direbrew's Dire Brew (QS!)
 					races = ALLIANCE_ONLY,
 					isYearly = true,
 					lvl =
@@ -1966,7 +1966,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 					groups = BREWFEST_TOKEN,
 				}),
 				q(12492, {	-- Direbrew's Dire Brew (H)
-					provider = { "i", 38281 },	-- Direbrew's Dire Brew
+					qs = 38281,	-- Direbrew's Dire Brew (QS!)
 					races = HORDE_ONLY,
 					isYearly = true,
 					lvl =
@@ -2285,7 +2285,6 @@ root(ROOTS.Holidays, applyevent(EVENTS.BREWFEST, n(BREWFEST_HEADER, {
 					},
 					races = HORDE_ONLY,
 					isYearly = true,
-					groups = BREWFEST_TOKEN,
 					groups = appendGroups(BREWFEST_TOKEN, {
 						objective(1, {	-- 0/3 Kegs Delivered
 							provider = { "i", 33797 },	-- Portable Brewfest Keg

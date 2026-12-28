@@ -146,13 +146,19 @@ body:
     validations:
       required: true
 
+  # Keep source priority and citation details aligned with "Sources for Data Changes" in AGENTS.md.
   - type: textarea
     id: data_evidence
     attributes:
       label: "Data Evidence / Sources"
       description: |
-        Attach or link an in-game screenshot, an ATT Contribute export (`Contributor Report`), or a direct Wowhead page. Explain which entity/ID and correction each source supports; include location, observation date, and version context where relevant.
-        If evidence is unavailable, mark the affected correction "Unverified / pending verification" and obtain evidence before presenting the data change as ready for review. AI explanations or inferred values do not replace source evidence; see [AGENTS.md](https://github.com/ATTWoWAddon/AllTheThings/blob/master/AGENTS.md).
+        Attach or link an in-game screenshot or ATT Contribute export (`Contributor Report`), or link directly to a Wago DB2 record or Wowhead page.
+        Prefer Wago DB2 over Wowhead for the relevant WoW flavor and build.
+        For Wago, give the DB2 table, record ID, and client build. Include the locale for localized data.
+
+        List the affected IDs or names and explain which corrections each source supports. Include location, observation date, and version context where relevant.
+        If evidence is unavailable, mark the affected correction "Unverified / pending verification" and obtain evidence before presenting the data change as ready for review.
+        AI explanations or inferred values do not replace [source evidence](https://github.com/ATTWoWAddon/AllTheThings/blob/master/AGENTS.md#sources-for-data-changes).
       placeholder: "Drop screenshots/reports here or link sources; explain what each supports, or mark unverified/pending verification"
     validations:
       required: true

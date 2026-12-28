@@ -1,10 +1,22 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
-local ach,cl,flt,fp,h,i,q,s=_.CreateAchievement,_.CreateCharacterClass,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateItem,_.CreateQuest,_.CreateItemSource;
+local ach,cl,flt,fp,h,i,q,r,s=_.CreateAchievement,_.CreateCharacterClass,_.CreateFilter,_.CreateFlightPath,_.CreateCustomHeader,_.CreateItem,_.CreateQuest,_.CreateRecipe,_.CreateItemSource;
 categories.NeverImplemented={
 h(-12,{
-ach(64283)}),
+ach(64283),
+ach(64021),
+ach(64022),
+ach(64023),
+ach(64024),
+ach(64025),
+ach(64026),
+ach(64027),
+ach(64028),
+ach(64029),
+ach(64031),
+ach(64032),
+ach(64033)}),
 h(-811,{
 flt(55,{
 i(288896,{f=55,spellID=4042}),
@@ -138,6 +150,8 @@ h(-32,{
 fp(3206,{collectible=false}),
 fp(3207,{collectible=false}),
 fp(3208,{collectible=false})}),
+i(250952,{f=55,lvl=45,spellID=1252544}),
+r(1251750,{b=1,itemID=250996,requireSkill=171}),
 s(302227,260704,{b=1,f=4,loc=40}),
 i(262887,{f=55,lvl=10,spellID=1269670}),
 s(313005,281693,{b=1,f=5,loc=40}),
@@ -524,6 +538,5 @@ i(18834,{b=1,c={1},f=53,spellID=5579}),
 s(162120,15197,{b=1,f=9})}}),
 h(-45,{
 q(785,{description="A Classic beta quest that is still in the client's quest data but has no quest giver in WoW Forever."}),
-q(93928,{coords={
-[1436]={{32.2,51.2}}},description="A quest that worked during the WoW Forever beta but was removed before it went live.",lvl=15,maps={1434},qgs={6271},r=2})})}
+q(93928,{coords=14360322005120,description="A quest that worked during the WoW Forever beta but was removed before it went live.",lvl=15,maps={1434},qg=6271,r=2})})}
 end)

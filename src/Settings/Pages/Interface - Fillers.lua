@@ -173,5 +173,43 @@ app.AddEventHandler("Fill.DefinedSettings", function(fillSettings)
 	checkboxSimpleZoneDrops.SettingsOption.tooltip = L.SIMPLE_ZONE_DROPS_CHECKBOX_TOOLTIP
 	checkboxSimpleZoneDrops.SettingsOption.IsChanged = function() return settings.IsTooltipSettingChanged("Fill:SimpleZoneDrops") end
 	checkboxSimpleZoneDrops:SetPoint("TOPLEFT", content, "TOPLEFT", NAME_X - 4, y - 12)
-	content:SetHeight(-y + 44)
+	y = y - 44
+
+	-- Things which the Tooltip Fillers never fill, as "key:value" text
+	local ignoreTooltip = rawget(L, "FILL_TOOLTIP_IGNORE_TOOLTIP") or "Things which the Tooltip Fillers never fill, as key:value separated by commas or spaces, e.g. item:137642, currency:1166, npc:12345.\n\nUseful for Things whose filled tooltip is huge (like a currency which buys thousands of items).\n\nPress Enter to apply."
+	local ignoreLabel = content:CreateFontString(nil, "ARTWORK", "GameFontNormal")
+	ignoreLabel:SetText(rawget(L, "FILL_TOOLTIP_IGNORE_LABEL") or "Ignore in Tooltip Fillers")
+	ignoreLabel:SetPoint("TOPLEFT", content, "TOPLEFT", NAME_X, y)
+	y = y - 18
+	local ignoreBox = content:CreateTextbox({ name = "FillTooltipIgnore", width = content.SectionWidth - NAME_X - 16 })
+	ignoreBox:SetMaxLetters(1000)
+	ignoreBox:SetPoint("TOPLEFT", content, "TOPLEFT", NAME_X + 6, y)
+	ignoreBox:SetATTTooltip(ignoreTooltip)
+	local function ApplyIgnore(self)
+		local text = (self:GetText() or ""):match("^%s*(.-)%s*$")
+		if text ~= (settings:GetTooltipSetting("Fill:TooltipIgnore") or "") then
+			settings:SetTooltipSetting("Fill:TooltipIgnore", text)
+			-- tooltips cache their filled content
+			app.WipeSearchCache()
+		end
+	end
+	ignoreBox:SetScript("OnEnterPressed", function(self) ApplyIgnore(self); self:ClearFocus() end)
+	ignoreBox:SetScript("OnEditFocusLost", ApplyIgnore)
+	ignoreBox:SetScript("OnEscapePressed", function(self)
+		self:SetText(settings:GetTooltipSetting("Fill:TooltipIgnore") or "")
+		self:ClearFocus()
+	end)
+	ignoreBox.OnRefresh = function(self)
+		if not self:HasFocus() then self:SetText(settings:GetTooltipSetting("Fill:TooltipIgnore") or "") end
+	end
+	ignoreBox:OnRefresh()
+	settings.AddOptionProvider(function(add)
+		add({
+			page = child,
+			text = rawget(L, "FILL_TOOLTIP_IGNORE_LABEL") or "Ignore in Tooltip Fillers",
+			tooltip = ignoreTooltip,
+			IsChanged = function() return (settings:GetTooltipSetting("Fill:TooltipIgnore") or "") ~= "" end,
+		})
+	end)
+	content:SetHeight(-y + 32)
 end)

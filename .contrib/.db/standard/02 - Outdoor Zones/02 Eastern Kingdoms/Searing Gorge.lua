@@ -95,6 +95,12 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Kortas Darkhammer
+								provider = { "n", 66515 },	-- Kortas Darkhammer <Master Pet Tamer>
+								coord = { 35.4, 27.8, SEARING_GORGE },
+							}),
+						},
 					}),
 				},
 			}),
@@ -180,11 +186,13 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				provider = { "o", 173265 },	-- Wooden Outhouse
 				coord = { 65.5, 62.2, SEARING_GORGE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4306, 15 } },	-- Silk Cloth
 				lvl = 43,
 				groups = {
 					objective(1, {	-- 0/8 Dark Iron Geologist
 						provider = { "n", 5839 },	-- Dark Iron Geologist
+					}),
+					objective(2, {	-- 0/15 Silk Cloth
+						cost = {{ "i", 4306, 15 }},	-- 15x Silk Cloth
 					}),
 				},
 			}),
@@ -225,11 +233,13 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				timeline = { ADDED_4_0_3 },
 				groups = {
 					objective(1, {	-- 0/1 Twilight Tripetricine
-						providers = {
-							{ "i", 62828 },	-- Twilight Tripetricine
-							{ "i", 62824 },	-- Finister's Spherule
-							{ "i", 62825 },	-- Kiyuubi's Spherule
-							{ "i", 62823 },	-- Letherio's Spherule
+						provider = { "i", 62828 },	-- Twilight Tripetricine
+					}),
+					i(62828, {	-- Twilight Tripetricine (QI!)
+						cost = {
+							{ "i", 62824, 1 },	-- 1x Finister's Spherule
+							{ "i", 62825, 1 },	-- 1x Kiyuubi's Spherule
+							{ "i", 62823, 1 },	-- 1x Letherio's Spherule
 						},
 					}),
 					i(62824, {	-- Finister's Spherule
@@ -368,9 +378,13 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 					-- #endif
 				},
 				timeline = { ADDED_3_3_0 },
-				cost = { { "i", 18945, 4 } },	-- Dark Iron Residue
 				repeatable = true,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/4 Dark Iron Residue
+						cost = {{ "i", 18945, 4 }},	-- 4x Dark Iron Residue
+					}),
+				},
 			}),
 			q(7737, {	-- Gaining Acceptance [Classic] / Gaining Even More Acceptance [Wrath+]
 				sourceQuests = {
@@ -396,15 +410,19 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 					FACTION_THORIUM_BROTHERHOOD, HONORED,
 					-- #endif
 				},
-				cost = {
-					-- #if AFTER WRATH
-					{ "i", 18945, 100 },	-- Dark Iron Residue
-					-- #else
-					{ "i", 18945, 4 },	-- Dark Iron Residue
-					-- #endif
-				},
 				repeatable = true,
 				lvl = lvlsquish(40, 40, 15),
+				groups = {
+					objective(1, {	-- 0/4 or 0/100 Dark Iron Residue
+						cost = {
+							-- #if AFTER WRATH
+							{ "i", 18945, 100 },	-- Dark Iron Residue
+							-- #else
+							{ "i", 18945, 4 },	-- Dark Iron Residue
+							-- #endif
+						},
+					}),
+				},
 			}),
 			q(27981, {	-- Heat That Just Don't Quit
 				sourceQuest = 27965,	-- Thorium Point: The Seat of the Brotherhood
@@ -546,12 +564,12 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 			}),
 			q(7704, {	-- Look at the Size of It!
 				providers = {
-					{ "i",  18950 },	-- Chambermaid Pillaclencher's Pillow
 					{ "o", 179832 },	-- Pillamaster's Ornate Pillow
 					{ "n",  14636 },	-- Chambermaid Pillaclencher
 				},
 				timeline = { CREATED_1_12_1, ADDED_3_3_0, REMOVED_4_0_3 },
 				lvl = 45,
+				qi = 18950,	-- Pillamaster's Pillow (PQI!)
 				groups = {
 					i(18951, {	-- Evonice's Landin' Pilla
 						timeline = { CREATED_1_12_1, ADDED_3_3_0 },
@@ -572,6 +590,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				},
 				coord = { 46.0, 29.8, SEARING_GORGE },
 				timeline = { ADDED_4_0_3 },
+				qi = 18950,	-- Pillamaster's Pillow (PQI!)
 				groups = {
 					i(18951, {	-- Evonice's Landin' Pilla
 						timeline = { CREATED_1_12_1, ADDED_3_3_0 },
@@ -822,13 +841,19 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				minReputation = { FACTION_THORIUM_BROTHERHOOD, NEUTRAL },
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, FRIENDLY },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 18944, 2 },	-- Incendosaur Scale
-					{ "i", 4234, 10 },	-- Heavy Leather
-					{ "i", 3857, 1 },	-- Coal
-				},
 				repeatable = true,
 				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/2 Incendosaur Scale
+						cost = {{ "i", 18944, 2 }},	-- 2x Incendosaur Scale
+					}),
+					objective(2, {	-- 0/10 Heavy Leather
+						cost = {{ "i", 4234, 10 }},	-- 10x Heavy Leather
+					}),
+					objective(3, {	-- 0/1 Coal
+						cost = {{ "i", 3857, 1 }},	-- Coal
+					}),
+				},
 			}),
 			q(8241, {	-- Restoring Fiery Flux Supplies via Iron
 				sourceQuest = 7722,	-- What the Flux?
@@ -837,13 +862,19 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				minReputation = { FACTION_THORIUM_BROTHERHOOD, NEUTRAL },
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, FRIENDLY },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 18944, 2 },	-- Incendosaur Scale
-					{ "i", 3575, 4 },	-- Iron Bar
-					{ "i", 3857, 1 },	-- Coal
-				},
 				repeatable = true,
 				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/2 Incendosaur Scale
+						cost = {{ "i", 18944, 2 }},	-- 2x Incendosaur Scale
+					}),
+					objective(2, {	-- 0/4 Iron Bar
+						cost = {{ "i", 3575, 4 }},	-- 4x Iron Bar
+					}),
+					objective(3, {	-- 0/1 Coal
+						cost = {{ "i", 3857, 1 }},	-- Coal
+					}),
+				},
 			}),
 			q(7736, {	-- Restoring Fiery Flux Supplies via Kingsblood
 				sourceQuest = 7722,	-- What the Flux?
@@ -852,13 +883,19 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				minReputation = { FACTION_THORIUM_BROTHERHOOD, NEUTRAL },
 				maxReputation = { FACTION_THORIUM_BROTHERHOOD, FRIENDLY },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 18944, 2 },	-- Incendosaur Scale
-					{ "i", 3356, 4 },	-- Kingsblood
-					{ "i", 3857, 1 },	-- Coal
-				},
 				repeatable = true,
 				lvl = 45,
+				groups = {
+					objective(1, {	-- 0/2 Incendosaur Scale
+						cost = {{ "i", 18944, 2 }},	-- 2x Incendosaur Scale
+					}),
+					objective(2, {	-- 0/4 Kingsblood
+						cost = {{ "i", 3356, 4 }},	-- 4x Kingsblood
+					}),
+					objective(3, {	-- 0/1 Coal
+						cost = {{ "i", 3857, 1 }},	-- Coal
+					}),
+				},
 			}),
 			q(3566, {	-- Rise, Obsidion!
 				sourceQuest = 3372,	-- Release Them
@@ -918,28 +955,28 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 							{ "i",  10515 },	-- Torch of Retribution
 							{ "o", 149025 },	-- Sentry Brazier
 						},
-						coord = { 33.0, 60.0, SEARING_GORGE },
+						coord = { 35.7, 60.7, SEARING_GORGE },
 					}),
 					objective(2, {	-- Southern Tower Ablaze
 						providers = {
 							{ "i",  10515 },	-- Torch of Retribution
 							{ "o", 149030 },	-- Sentry Brazier
 						},
-						coord = { 44.0, 60.0, SEARING_GORGE },
+						coord = { 43.8, 61.0, SEARING_GORGE },
 					}),
 					objective(3, {	-- Eastern Tower Ablaze
 						providers = {
 							{ "i",  10515 },	-- Torch of Retribution
 							{ "o", 149031 },	-- Sentry Brazier
 						},
-						coord = { 50.0, 55.0, SEARING_GORGE },
+						coord = { 49.8, 54.8, SEARING_GORGE },
 					}),
 					objective(4, {	-- Northern Tower Ablaze
 						providers = {
 							{ "i",  10515 },	-- Torch of Retribution
 							{ "o", 149032 },	-- Sentry Brazier
 						},
-						coord = { 33.0, 54.0, SEARING_GORGE },
+						coord = { 33.4, 54.5, SEARING_GORGE },
 					}),
 					i(10742),	-- Dragonflight Leggings
 					i(10743),	-- Drakefire Headguard
@@ -1058,14 +1095,12 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				description = "The Singed Letter will be on the ground after you finish escorting Dorius Stonetender.",
 				-- #endif
 				sourceQuest = 3367,	-- Suntara Stones (1/2)
-				providers = {
-					{ "i",  10443 },	-- Singed Letter
-					{ "o", 175704 },	-- Singed Letter
-				},
+				provider = { "o", 175704 },	-- Singed Letter
 				coord = { 74.5, 19.3, SEARING_GORGE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				qi = 10443,	-- Singed Letter (PQI!)
 			}),
 			q(28055, {	-- Sweet, Horrible Freedom
 				sourceQuest = 28052,	-- Operation: Stir the Cauldron
@@ -1137,10 +1172,8 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				},
 			}),
 			q(3181, {	-- The Horn of the Beast
-				providers = {
-					{ "i", 10000 },	-- Margol's Horn
-					{ "i", 10005 },	-- Margol's Gigantic Horn
-				},
+				qs = 10000,	-- Margol's Horn (QS!)
+				qi = 10005,	-- Margol's Gigantic Horn (PQI!)
 				coord = { 73.0, 77.2, SEARING_GORGE },
 				timeline = { REMOVED_4_0_3 },
 				maps = { LOCH_MODAN },

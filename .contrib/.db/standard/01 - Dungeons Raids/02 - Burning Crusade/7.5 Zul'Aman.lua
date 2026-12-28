@@ -27,7 +27,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 						-- #endif
 					}),
 					q(11178, {	-- Blood of the Warlord
-						provider = { "i", 33102 },	-- Blood of Zul'jin
+						qs = 33102,	-- Blood of Zul'jin (QS!)
 						maps = { GHOSTLANDS },
 						-- #if BEFORE CATA
 						lvl = 70,

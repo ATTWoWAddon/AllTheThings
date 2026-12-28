@@ -16,7 +16,13 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 					modelScale = 2,
 					lvl = 50,
 					groups = {
-						i(155648),	-- Jewel of the Tides
+						objective(2, {	-- 0/1 Jewel of the Tides
+							provider = { "i", 155648 },	-- Jewel of the Tides
+							cr = 127484,	-- Jes Howlis <The Salty Dog>
+						}),
+						objective(3, {	-- 0/1 Overseer Korgus slain
+							provider = { "n", 127503 },	-- Overseer Korgus <Ashvane Company>
+						}),
 					},
 				}),
 			}),

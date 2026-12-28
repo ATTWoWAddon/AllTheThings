@@ -30,9 +30,15 @@ end
 
 api.FACTION_RACES = FACTION_RACES
 
-local isHuman, remainingTurnIns, totalTurnIns = app.RaceIndex == 1, nil, nil;
+local remainingTurnIns, totalTurnIns;
+-- Diplomacy (Human racial, +10% reputation) only exists in some game versions,
+-- so check for the spell itself instead of the race.
+local IsPlayerSpell = IsPlayerSpell;
+local function HasDiplomacy()
+	return app.RaceIndex == 1 and IsPlayerSpell and IsPlayerSpell(20599) or false;
+end
 api.CalculateRemainingTurnIns = function(reputation, repPerTurnIn, maxReputation)
-	if isHuman then repPerTurnIn = repPerTurnIn + (repPerTurnIn * 0.1); end
+	if HasDiplomacy() then repPerTurnIn = repPerTurnIn + (repPerTurnIn * 0.1); end
 	return repPerTurnIn,	-- Adjusted Reputation Per Turn In
 		math_ceil((maxReputation - reputation) / repPerTurnIn),	-- Remaining Turn Ins
 		math_ceil(maxReputation / repPerTurnIn);				-- Total Turn Ins
@@ -74,7 +80,7 @@ api.AddQuestTooltip = function(tooltipInfo, formatter, quest)
 	};
 end
 api.AddQuestTooltipWithReputation = function(tooltipInfo, formatter, quest, repPerTurnIn)
-	if isHuman then repPerTurnIn = repPerTurnIn + (repPerTurnIn * 0.1); end
+	if HasDiplomacy() then repPerTurnIn = repPerTurnIn + (repPerTurnIn * 0.1); end
 	local questText = quest.text or RETRIEVING_DATA;
 	tooltipInfo[#tooltipInfo + 1] = {
 		left = formatter and (formatter):format(questText) or questText,
@@ -83,7 +89,7 @@ api.AddQuestTooltipWithReputation = function(tooltipInfo, formatter, quest, repP
 	return repPerTurnIn;
 end
 api.AddQuestsTooltipWithReputation = function(tooltipInfo, text, quests, repPerTurnIn)
-	if isHuman then repPerTurnIn = repPerTurnIn + (repPerTurnIn * 0.1); end
+	if HasDiplomacy() then repPerTurnIn = repPerTurnIn + (repPerTurnIn * 0.1); end
 	local completedAny = false;
 	for i,quest in ipairs(quests) do if quest.saved then completedAny = true; break; end end
 	local count = #tooltipInfo + 1;

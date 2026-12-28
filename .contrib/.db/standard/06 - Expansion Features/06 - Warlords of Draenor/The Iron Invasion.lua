@@ -124,6 +124,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 84928,	-- Thrall
 					coord = { 48.7, 31.7, BLASTED_LANDS },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Flag planted at Nethergarde entrance
+							provider = { "o", 233201 },	-- Horde Flag
+							coord = { 62.9, 22.3, BLASTED_LANDS },
+						}),
+						objective(2, {	-- 0/1 Flag planted in the center of Nethergarde
+							provider = { "o", 233202 },	-- Horde Flag
+							coord = { 61.6, 18.3, BLASTED_LANDS },
+						}),
+						objective(3, {	-- 0/1 Flag planted outside of the main keep
+							provider = { "o", 233203 },	-- Horde Flag
+							coord = { 59.8, 16.0, BLASTED_LANDS },
+						}),
+					},
 				}),
 				q(35488, {	-- Death to the Dreadmaul (A)
 					sourceQuests = {
@@ -224,6 +238,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					qg = 84929,	-- Vindicator Maraad
 					coord = { 52.0, 28.6, BLASTED_LANDS },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Flag planted at Nethergarde entrance
+							provider = { "o", 232526 },	-- Alliance Flag
+							coord = { 62.8, 22.3, BLASTED_LANDS },
+						}),
+						objective(2, {	-- 0/1 Flag planted in the center of Nethergarde
+							provider = { "o", 232531 },	-- Alliance Flag
+							coord = { 61.6, 18.2, BLASTED_LANDS },
+						}),
+						objective(3, {	-- 0/1 Flag planted outside of the main keep
+							provider = { "o", 232532 },	-- Alliance Flag
+							coord = { 59.8, 16.1, BLASTED_LANDS },
+						}),
+					},
 				}),
 				q(35500, {	-- Gar'mak Bladetwist (A)
 					sourceQuests = {

@@ -176,6 +176,13 @@ maproot(SHADOWLANDS, BASTION, {
 				},
 				groups = { i(173973) },	-- Purian
 			}),
+			o(352239, {	-- Ripe Purian
+				sourceQuest = 62730,	-- Fruit of the Gods
+				description = "Found scattered around the zone. The Ripe Purian is used to open Silver Strongboxes and the Steward's Golden Chest.",
+				groups = {
+					i(178915),	-- Ripe Purian
+				},
+			}),
 			o(339601, {	-- Scroll of Aeons
 				description = "Take the |cFFFFFFFFPurian|r from the bench at |cFFFFFFFF54.3, 81.8|r, place them in the tribute bowls at |cFFFFFFFF54.4, 83.8|r and |cFFFFFFFF56.1, 83.0|r, and follow the light to the treasure at |cFFFFFFFF53.5, 80.4|r.",
 				coords = {
@@ -187,6 +194,16 @@ maproot(SHADOWLANDS, BASTION, {
 				cost = { { "i", 173973, 2 } },	-- 2x Purian
 				groups = {
 					i(173984),	-- Scroll of Aeons (TOY!)
+				},
+			}),
+			o(363825, {	-- Silver Strongbox
+				description = "Opened during The Sweetest Tribute.",
+				sourceQuests = { 62730 },	-- Fruit of the Gods
+				coord = { 52.8, 45.1, BASTION },
+				questID = 62734,
+				cost = { { "i", 180049, 1 } },	-- 1x Steward's Silver Key
+				groups = {
+					i(184418),	-- Acrobatic Steward (TOY!)
 				},
 			}),
 			o_repeated({	-- Silver Strongbox

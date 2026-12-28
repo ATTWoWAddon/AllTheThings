@@ -66,6 +66,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[462179] = {
+		readable = "Boat",
+		model = 1659376,
+		text = {
+			en = "Boat",
+		},
+	},
+[462180] = {
+		readable = "Boat",
+		model = 1659376,
+		text = {
+			en = "Boat",
+		},
+	},
+[462181] = {
+		readable = "Boat",
+		model = 1659376,
+		text = {
+			en = "Boat",
+		},
+	},
 [462225] = {
 		readable = "Human Tent Medium",
 		model = 197795,
@@ -474,6 +495,18 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "污鼠會補給箱",
 		},
 	},
+[464729] = {
+		readable = "Bountiful Heavy Trunk",
+		text = {
+			en = "Bountiful Heavy Trunk",
+		},
+	},
+[464761] = {
+		readable = "Bountiful Heavy Trunk",
+		text = {
+			en = "Bountiful Heavy Trunk",
+		},
+	},
 [464911] = {
 		readable = "Candy Bucket",
 		model = 200946,
@@ -814,6 +847,34 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[465114] = {
+		readable = "Scroll of Permanent Polymorph",
+		model = 968334,
+		text = {
+			en = "Scroll of Permanent Polymorph",
+		},
+	},
+[465118] = {
+		readable = "Wand of Permafrost",
+		model = 2133342,
+		text = {
+			en = "Wand of Permafrost",
+		},
+	},
+[465120] = {
+		readable = "Staff of a Thousand Meteors",
+		model = 523700,
+		text = {
+			en = "Staff of a Thousand Meteors",
+		},
+	},
+[465121] = {
+		readable = "Half-formed Meteor",
+		model = 4034321,
+		text = {
+			en = "Half-formed Meteor",
+		},
+	},
 [465161] = {
 		readable = "Water-Resistant Receipt of Sale",
 		model = 936411,
@@ -865,6 +926,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[465190] = {
+		readable = "Block of Ice",
+		model = 365199,
+		text = {
+			en = "Block of Ice",
+		},
+	},
 [465208] = {
 		readable = "Crystal Chunk",
 		model = 5869303,
@@ -880,6 +948,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Кристальная глыба",
 			cn = "水晶块",
 			tw = "水晶碎塊",
+		},
+	},
+[465210] = {
+		readable = "Scroll of Permanent Polymorph",
+		model = 968334,
+		text = {
+			en = "Scroll of Permanent Polymorph",
 		},
 	},
 [465234] = {
@@ -965,6 +1040,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Пустая банка из-под \"Каджа-Колы\"",
 			cn = "空卡亚可乐罐",
 			tw = "卡迦可樂空罐",
+		},
+	},
+[465274] = {
+		readable = "Staff of a Thousand Meteors",
+		model = 523700,
+		text = {
+			en = "Staff of a Thousand Meteors",
+		},
+	},
+[465275] = {
+		readable = "Wand of Permafrost",
+		model = 2133342,
+		text = {
+			en = "Wand of Permafrost",
 		},
 	},
 [465277] = {
@@ -1288,6 +1377,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "加密箱子",
 		},
 	},
+[466482] = {
+		readable = "Scattered Bolt",
+		model = 2929744,
+		text = {
+			en = "Scattered Bolt",
+		},
+	},
 [466484] = {
 		readable = "Encrypted Chest",
 		model = 2907353,
@@ -1371,6 +1467,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Кристаллизованный ящик с праздника",
 			cn = "结晶的庆典箱子",
 			tw = "晶化的節慶木箱",
+		},
+	},
+[466602] = {
+		readable = "Dusty Metal Band",
+		text = {
+			en = "Dusty Metal Band",
 		},
 	},
 [466704] = {
@@ -1577,6 +1679,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "暗月命運卡片",
 		},
 	},
+[467175] = {
+		readable = "Coalesced Void Energy",
+		model = 4737026,
+		text = {
+			en = "Coalesced Void Energy",
+		},
+	},
+[467190] = {
+		readable = "Prototype Smellersweller",
+		model = 5721315,
+		text = {
+			en = "Prototype Smellersweller",
+		},
+	},
 [467191] = {
 		readable = "Encrypted Chest",
 		model = 2907352,
@@ -1764,6 +1880,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "暗月命運卡片",
 		},
 	},
+[467357] = {
+		readable = "Invasive Wurm Egg",
+		model = 1785804,
+		text = {
+			en = "Invasive Wurm Egg",
+		},
+	},
 [467403] = {
 		readable = "Darkmoon Fortune Card",
 		model = 5334402,
@@ -1796,6 +1919,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Бутон заранита",
 			cn = "翠镍蕾",
 			tw = "扎拉尼花苞",
+		},
+	},
+[467439] = {
+		readable = "Vial",
+		model = 3525443,
+		text = {
+			en = "Vial",
 		},
 	},
 [467447] = {
@@ -2018,6 +2148,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "普通的羽毛",
 		},
 	},
+[469575] = {
+		readable = "Bait",
+		model = 365002,
+		text = {
+			en = "Bait",
+		},
+	},
 [469681] = {
 		readable = "Footprints",
 		model = 1567098,
@@ -2035,6 +2172,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "足跡",
 		},
 	},
+[469720] = {
+		readable = "Earthen Pylon",
+		model = 4903094,
+		text = {
+			en = "Earthen Pylon",
+		},
+	},
+[469721] = {
+		readable = "Earthen Pylon",
+		model = 4903094,
+		text = {
+			en = "Earthen Pylon",
+		},
+	},
+[469722] = {
+		readable = "Earthen Pylon",
+		model = 4903094,
+		text = {
+			en = "Earthen Pylon",
+		},
+	},
 [469724] = {
 		readable = "Damaged Echo Surveyor",
 		model = 4079148,
@@ -2050,6 +2208,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Поврежденный инспектор отголосков",
 			cn = "受损的回响勘测者",
 			tw = "受損的回音勘測裝置",
+		},
+	},
+[469759] = {
+		readable = "Bait",
+		model = 4500571,
+		text = {
+			en = "Bait",
+		},
+	},
+[469765] = {
+		readable = "Bait",
+		model = 4885565,
+		text = {
+			en = "Bait",
 		},
 	},
 [469857] = {

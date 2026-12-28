@@ -307,8 +307,25 @@ instanceroot(2970, {	-- The Drowned City
 		}),
 		n(RARES, {
 			n(260468, {	-- "Pyromancer" Braxton
-				i(286650),	-- Pyromancer's Baton
-				i(286651),	-- Flamestarter's Signet
+				description = "One of the 3 rares can appear randomly after killing the first boss.",
+				groups = {
+					i(286650),	-- Pyromancer's Baton
+					i(286651),	-- Flamestarter's Signet
+				},
+			}),
+			n(264177, {	-- Gill
+				description = "One of the 3 rares can appear randomly after killing the first boss.",
+				groups = {
+					i(286646),	-- Gill's Gills
+					i(286649),	-- Tidebound Dagger
+				},
+			}),
+			n(264172, {	-- Umbra
+				description = "One of the 3 rares can appear randomly after killing the first boss.",
+				groups = {
+					i(286662),	-- Deep-Dweller's Grips
+					i(286658),	-- Umbral Scaled Belt
+				},
 			}),
 		}),
 		n(COMMON_BOSS_DROPS, {
@@ -383,20 +400,6 @@ instanceroot(2970, {	-- The Drowned City
 			i(274606),	-- Bloodspine Staff
 			i(274614),	-- Knucklebone Ring
 			i(274607),	-- Viscera Spaulders
-		}),
-		n(264177, {	-- Gill
-			description = "This is a rare spawn that is not always present.",
-			groups = {
-				i(286646),	-- Gill's Gills
-				i(286649),	-- Tidebound Dagger
-			},
-		}),
-		n(264172, {	-- Umbra
-			description = "This is a rare spawn that is not always present.",
-			groups = {
-				i(286662),	-- Deep-Dweller's Grips
-				i(286658),	-- Umbral Scaled Belt
-			},
 		}),
 	},
 });

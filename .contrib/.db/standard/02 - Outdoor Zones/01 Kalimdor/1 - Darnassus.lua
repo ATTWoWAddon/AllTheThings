@@ -109,17 +109,25 @@ maproot(KALIMDOR, DARNASSUS, {
 				qg = 14725,	-- Raedon Duskstriker
 				coord = { 64.0, 23.0, DARNASSUS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4338, 60 } },	-- 60x Mageweave Cloth
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7800, {	-- A Donation of Runecloth
 				qg = 14725,	-- Raedon Duskstriker
 				coord = { 64.0, 23.0, DARNASSUS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 60 } },	-- 60x Runecloth
 				races = ALLIANCE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			{	-- A Donation of Silk
 				qg = 14725,	-- Raedon Duskstriker
@@ -195,10 +203,14 @@ maproot(KALIMDOR, DARNASSUS, {
 				coord = { 64.0, 23.0, DARNASSUS },
 				maxReputation = { FACTION_DARNASSUS, EXALTED },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 20 } },	-- 20x Runecloth
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			applyclassicphase(CATA_PHASE_ONE, q(29359, {	-- An Old Favorite
 				qg = 4156,	-- Astaia
@@ -221,7 +233,7 @@ maproot(KALIMDOR, DARNASSUS, {
 			q(6342, {	-- An Unexpected Gift [CATA+] / Flight to Auberdine
 				sourceQuest = 6341,	-- To Darnassus [CATA+] / The Bounty of Teldrassil
 				qg = 7316,	-- Sister Aquinne
-				qi = 16262,	-- Sister Aquinne's Note
+				qi = 16263,	-- Sister Aquinne's Note (PQI!)
 				coord = { 36.0, 53.4, DARNASSUS },
 				races = { NIGHTELF },
 			}),
@@ -407,7 +419,6 @@ maproot(KALIMDOR, DARNASSUS, {
 					-- #endif
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 12302, 1 } },	-- 1x Ancient Frostsaber (MOUNT!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
@@ -416,6 +427,11 @@ maproot(KALIMDOR, DARNASSUS, {
 					18767,
 					18902
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Ancient Frostsaber (MOUNT!)
+						cost = {{ "i", 12302, 1 }},	-- Ancient Frostsaber (MOUNT!)
+					}),
+				},
 			}),
 			q(952, {	-- Grove of the Ancients
 				sourceQuest = 940,	-- Teldrassil
@@ -469,7 +485,7 @@ maproot(KALIMDOR, DARNASSUS, {
 			}),
 			q(14085, {	-- Learn to Ride in Darnassus
 				description = "The pamphlet that starts this quest is sent to Night Elves in their Mailbox upon reaching the specified level.",
-				provider = { "i", 46876 },	-- Riding Training Pamphlet
+				qs = 46876,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_5_2_0 },
 				races = { NIGHTELF },
 				lockCriteria = { 1,
@@ -511,15 +527,19 @@ maproot(KALIMDOR, DARNASSUS, {
 					{ 64.4, 22.2, DARNASSUS },
 					-- #endif
 				},
-				cost = {
-					{ "i", 2309, 5 },	-- 5x Embossed Leather Boots
-					{ "i", 2310, 5 },	-- 5x Embossed Leather Cloak
-					{ "i", 4239, 1 },	-- 1x Embossed Leather Gloves
-				},
 				requireSkill = LEATHERWORKING,
 				races = ALLIANCE_ONLY,
 				lvl = 8,
 				groups = {
+					objective(1, {	-- 0/1 Embossed Leather Gloves
+						cost = {{ "i", 4239, 1 }},	-- Embossed Leather Gloves
+					}),
+					objective(2, {	-- 0/5 Embossed Leather Boots
+						cost = {{ "i", 2309, 5 }},	-- 5x Embossed Leather Boots
+					}),
+					objective(3, {	-- 0/5 Embossed Leather Cloak
+						cost = {{ "i", 2310, 5 }},	-- 5x Embossed Leather Cloak
+					}),
 					i(6710),	-- Pattern: Moonglow Vest (RECIPE!)
 				},
 			}),
@@ -538,12 +558,15 @@ maproot(KALIMDOR, DARNASSUS, {
 			q(3785, {	-- Morrowgrain Research (2/2)
 				sourceQuest = 3781,	-- Morrowgrain Research (1/2)
 				qg = 4217,	-- Mathrengyl Bearwalker
+				qi = 11020,	-- Evergreen Pouch (PQI!)
 				coord = { 35.2, 8.0, DARNASSUS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11040, 10 } },	-- 10x Morrowgrain
 				races = ALLIANCE_ONLY,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11887),	-- Cenarion Circle Cache
 				},
 			}),
@@ -552,11 +575,13 @@ maproot(KALIMDOR, DARNASSUS, {
 				qg = 4217,	-- Mathrengyl Bearwalker
 				coord = { 35.2, 8.0, DARNASSUS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 11040, 10 } },	-- 10x Morrowgrain
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 47,
 				groups = {
+					objective(1, {	-- 0/10 Morrowgrain
+						cost = {{ "i", 11040, 10 }},	-- 10x Morrowgrain
+					}),
 					i(11887),	-- Cenarion Circle Cache
 				},
 			}),
@@ -568,6 +593,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				races = { NIGHTELF },
 				isBreadcrumb = true,
 				lvl = 10,
+				qi = 16262,	-- Dolanaar Recipe Book (PQI!)
 			}),
 			-- #endif
 			q(7672, {	-- Nightsaber Replacement
@@ -581,7 +607,6 @@ maproot(KALIMDOR, DARNASSUS, {
 					-- #endif
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 12303, 1 } },	-- 1x Nightsaber (MOUNT!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
@@ -590,6 +615,11 @@ maproot(KALIMDOR, DARNASSUS, {
 					18767,
 					18902
 				}},
+				groups = {
+					objective(1, {	-- 0/1 Nightsaber (MOUNT!)
+						cost = {{ "i", 12303, 1 }},	-- Nightsaber (MOUNT!)
+					}),
+				},
 			}),
 			applyclassicphase(CATA_PHASE_ONE, q(29314, {	-- Remembering the Ancestors
 				providers = {
@@ -623,6 +653,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				coord = { 36.5, 47.8, DARNASSUS },
 				maps = { TELDRASSIL },
 				races = { NIGHTELF },
+				qi = 16263,	-- Sister Aquinne's Note (PQI!)
 			}),
 			-- #endif
 			applyclassicphase(CATA_PHASE_ONE, q(29318, {	-- Ribs for the Sentinels
@@ -883,9 +914,13 @@ maproot(KALIMDOR, DARNASSUS, {
 				coord = { 35.2, 9.0, DARNASSUS },
 				timeline = { REMOVED_4_0_3 },
 				maps = { UNGORO_CRATER },
-				cost = { { "i", 11018, 20 } },	-- 20x Un'Goro Soil
 				races = ALLIANCE_ONLY,
 				lvl = 47,
+				groups = {
+					objective(1, {	-- 0/20 Un'Goro Soil
+						cost = {{ "i", 11018, 20 }},	-- 20x Un'Goro Soil
+					}),
+				},
 			}),
 			q(1038, {	-- Velinde's Effects
 				sourceQuest = 1037,	-- Velinde Starsong (Ashenvale)
@@ -1244,6 +1279,9 @@ maproot(KALIMDOR, DARNASSUS, {
 					-- #endif
 				},
 				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					1179,	-- Ice Cold Milk
+				}},
 			}),
 			n(4231, {	-- Kieran <Weapon Merchant>
 				coord = { 61.0, 63.6, DARNASSUS },
@@ -1405,6 +1443,29 @@ maproot(KALIMDOR, DARNASSUS, {
 						}),
 					},
 				}),
+			}),
+			n(4217, {	-- Mathrengyl Bearwalker <Druid Trainer>
+				sourceQuest = 3785,	-- Morrowgrain Research
+				coord = { 35.2, 8.0, DARNASSUS },
+				timeline = { REMOVED_5_0_4 },
+				races = ALLIANCE_ONLY,
+				groups = {
+					i(11020, {	-- Evergreen Pouch
+						groups = {
+							i(11024, {	-- Evergreen Herb Casing
+								cost = {
+									{ "i", 11020, 1 },	-- Evergreen Pouch
+									{ "i", 11018, 2 },	-- Un'Goro Soil
+									{ "i", 11022, 1 },	-- Packet of Tharlendris Seeds
+								},
+								groups = {
+									i(11040),	-- Morrowgrain
+								},
+							}),
+						},
+					}),
+					i(11022),	-- Packet of Tharlendris Seeds
+				},
 			}),
 			n(4177, {	-- Melea
 				coord = { 55.6, 75.0, DARNASSUS },

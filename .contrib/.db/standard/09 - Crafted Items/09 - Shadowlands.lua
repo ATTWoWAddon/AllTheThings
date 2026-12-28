@@ -380,18 +380,28 @@ root(ROOTS.Craftables, expansion(EXPANSION.SL, {
 	}),
 	prof(HERBALISM, {
 		header(HEADERS.Spell, 2366, {	-- Herb Gathering
-			i(169701),	-- Death Blossom
+			i(169701, {	-- Death Blossom
+				cost = { { "i", 169700, 10 } },	-- 10x Death Blossom Petal
+			}),
 			i(169700),	-- Death Blossom Petal
 			i(187699, {timeline = {ADDED_9_2_0}}),	-- First Flower
-			i(168589),	-- Marrowroot
+			i(168589, {	-- Marrowroot
+				cost = { { "i", 168591, 10 } },	-- 10x Marrowroot Petal
+			}),
 			i(168591),	-- Marrowroot Petal
 			i(171315),	-- Nightshade
 			i(169697),	-- Nightshade Petal
-			i(168586),	-- Rising Glory
+			i(168586, {	-- Rising Glory
+				cost = { { "i", 169550, 10 } },	-- 10x Rising Glory Petal
+			}),
 			i(169550),	-- Rising Glory Petal
-			i(170554),	-- Vigil's Torch
+			i(170554, {	-- Vigil's Torch
+				cost = { { "i", 169699, 10 } },	-- 10x Vigil's Torch Petal
+			}),
 			i(169699),	-- Vigil's Torch Petal
-			i(168583),	-- Widowbloom
+			i(168583, {	-- Widowbloom
+				cost = { { "i", 169698, 10 } },	-- 10x Widowbloom Petal
+			}),
 			i(169698),	-- Widowbloom Petal
 		}),
 	}),
@@ -486,10 +496,54 @@ root(ROOTS.Craftables, expansion(EXPANSION.SL, {
 			i(173095),	-- Eight of Voracity
 		}),
 		filter(TRINKET_F, {
-			i(173087),	-- Darkmoon Deck: Voracity
-			i(173069),	-- Darkmoon Deck: Putrescence
-			i(173096),	-- Darkmoon Deck: Indomitable
-			i(173078),	-- Darkmoon Deck: Repose
+			i(173087, {	-- Darkmoon Deck: Voracity
+				cost = {
+					{ "i", 173088, 1 },	-- 1x Ace of Voracity
+					{ "i", 173089, 1 },	-- 1x Two of Voracity
+					{ "i", 173090, 1 },	-- 1x Three of Voracity
+					{ "i", 173091, 1 },	-- 1x Four of Voracity
+					{ "i", 173092, 1 },	-- 1x Five of Voracity
+					{ "i", 173093, 1 },	-- 1x Six of Voracity
+					{ "i", 173094, 1 },	-- 1x Seven of Voracity
+					{ "i", 173095, 1 },	-- 1x Eight of Voracity
+				},
+			}),
+			i(173069, {	-- Darkmoon Deck: Putrescence
+				cost = {
+					{ "i", 173070, 1 },	-- 1x Ace of Putrescence
+					{ "i", 173071, 1 },	-- 1x Two of Putrescence
+					{ "i", 173072, 1 },	-- 1x Three of Putrescence
+					{ "i", 173073, 1 },	-- 1x Four of Putrescence
+					{ "i", 173074, 1 },	-- 1x Five of Putrescence
+					{ "i", 173075, 1 },	-- 1x Six of Putrescence
+					{ "i", 173076, 1 },	-- 1x Seven of Putrescence
+					{ "i", 173077, 1 },	-- 1x Eight of Putrescence
+				},
+			}),
+			i(173096, {	-- Darkmoon Deck: Indomitable
+				cost = {
+					{ "i", 173097, 1 },	-- 1x Ace of the Indomitable
+					{ "i", 173098, 1 },	-- 1x Two of the Indomitable
+					{ "i", 173099, 1 },	-- 1x Three of the Indomitable
+					{ "i", 173100, 1 },	-- 1x Four of the Indomitable
+					{ "i", 173101, 1 },	-- 1x Five of the Indomitable
+					{ "i", 173102, 1 },	-- 1x Six of the Indomitable
+					{ "i", 173103, 1 },	-- 1x Seven of the Indomitable
+					{ "i", 173104, 1 },	-- 1x Eight of the Indomitable
+				},
+			}),
+			i(173078, {	-- Darkmoon Deck: Repose
+				cost = {
+					{ "i", 173079, 1 },	-- 1x Ace of Repose
+					{ "i", 173080, 1 },	-- 1x Two of Repose
+					{ "i", 173081, 1 },	-- 1x Three of Repose
+					{ "i", 173082, 1 },	-- 1x Four of Repose
+					{ "i", 173083, 1 },	-- 1x Five of Repose
+					{ "i", 173084, 1 },	-- 1x Six of Repose
+					{ "i", 173085, 1 },	-- 1x Seven of Repose
+					{ "i", 173086, 1 },	-- 1x Eight of Repose
+				},
+			}),
 		}),
 		n(WEAPONS, {
 			i(173050),	-- Newly Departed Codex

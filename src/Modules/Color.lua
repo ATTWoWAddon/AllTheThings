@@ -153,12 +153,11 @@ app.AddEventHandler("Settings.OnSet", function(container, key, value)
 	if container == "Tooltips" then
 		local func = TooltipSettingsSwaps[key]
 		if func then
+			-- (the settings refresh which follows every change of a setting redraws the windows)
 			func(value)
-			app.CallbackEvent("OnRedrawWindows")
 		end
 	elseif container == "General" and (key == "Progress:LowColor" or key == "Progress:HighColor") then
 		UpdateProgressColors();
-		app.CallbackEvent("OnRedrawWindows")
 	end
 end)
 

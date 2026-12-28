@@ -23,14 +23,44 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				q(51502, {	-- Kings' Rest: Kingsguard
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/1 Lord Azi slain
+							provider = { "n", 141890 },	-- Lord Azi <Commander of the Kingsguard>
+						}),
+						objective(2, {	-- 0/1 Lady Ha'ti slain
+							provider = { "n", 141896 },	-- Lady Ha'ti <Kingsguard Scout>
+						}),
+						objective(3, {	-- 0/1 Wise Tu'aka slain
+							provider = { "n", 141929 },	-- Wise Tu'aka <Kingsguard Seer>
+						}),
+						objective(4, {	-- 0/1 King Dazar slain
+							provider = { "n", 136160 },	-- King Dazar <The First>
+						}),
+					},
 				}),
 				q(51501, {	-- Kings' Rest: Malfunction Junction
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/1 Malfunctioning Construct slain
+							provider = { "n", 141806 },	-- Malfunctioning Construct
+						}),
+						objective(2, {	-- 0/1 King Dazar slain
+							provider = { "n", 136160 },	-- King Dazar <The First>
+						}),
+					},
 				}),
 				q(51500, {	-- Kings' Rest: The Weaponmaster Walks Again
 					isWorldQuest = true,
 					lvl = 120,
+					groups = {
+						objective(1, {	-- 0/1 Weaponmaster Halu slain
+							provider = { "n", 140123 },	-- Weaponmaster Halu
+						}),
+						objective(2, {	-- 0/1 King Dazar slain
+							provider = { "n", 136160 },	-- King Dazar <The First>
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS, {

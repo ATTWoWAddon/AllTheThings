@@ -68,5 +68,17 @@ root(ROOTS.Holidays, applyevent(EVENTS.THOUSAND_BOAT_BASH, n(THOUSAND_BOAT_BASH_
 				groups = { i(144073) },	-- Ship Mast
 			}),
 		})),
+		i(143931, {	-- Small Boat
+			cost = {
+				{ "i", 144073, 1 },	-- 1x Ship Mast
+				{ "i", 144074, 1 },	-- 1x Mainsail
+				{ "i", 144075, 1 },	-- 1x Waxy Reeds
+				{ "i", 144076, 1 },	-- 1x Rigging Rope
+				{ "i", 144077, 20 },	-- 20x Submarine Tar
+			},
+		}),
+		n(ZONE_DROPS, {
+			i(144077),	-- Submarine Tar
+		}),
 	},
 })));

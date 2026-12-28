@@ -4,6 +4,9 @@
 
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 	n(ACHIEVEMENTS, {
+		ach(64758, {	-- Boulderdash!
+			i(293595),	-- Fractalite Pillar (DECOR!)
+		}),
 		ach(64484),	-- Data Recovery
 		ach(62397),	-- Eclipsed
 		ach(63387),	-- Explore the Mantle Vault

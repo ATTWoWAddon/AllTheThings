@@ -219,7 +219,8 @@ local function BuildAttunements()
 	if groups then
 		for _,group in ipairs(groups) do
 			-- Faction-specific data caches the same group for each faction.
-			if not seen[group] then
+			-- (only the ones in the main list: the cache holds Unsorted and the other hidden lists as well)
+			if not seen[group] and app.IsInDatabase(group) then
 				seen[group] = true;
 				attunements[#attunements + 1] = CreateAttunementEntry(group);
 			end
@@ -231,7 +232,12 @@ end
 -- Whether the loaded DB has any attunements. The window is only available when it does.
 local function HasAttunements()
 	local groups = app.SearchForField("attunement", true);
-	return groups and #groups > 0;
+	if groups then
+		for _,group in ipairs(groups) do
+			if app.IsInDatabase(group) then return true; end
+		end
+	end
+	return false;
 end
 
 -- Implementation

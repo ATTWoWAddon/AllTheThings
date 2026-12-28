@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 if not (not C_Seasons or C_Seasons.GetActiveSeason() ~= 2) then return end
 -----------------------------------------------------------------
 --           N A M E   D A T A B A S E   M O D U L E           --
@@ -894,6 +894,7 @@ local ObjectNames = {
 	[3729] = "Briarthorn",
 	[3730] = "Bruiseweed",
 	[3737] = "Bubbling Fissure",
+	[3743] = "Fissure Plant",
 	[3763] = "Copper Vein",
 	[3764] = "Tin Vein",
 	[3767] = "Drizzlik's Emporium",
@@ -904,6 +905,7 @@ local ObjectNames = {
 	[4406] = "Webwood Eggs",
 	[4608] = "Timberling Sprout",
 	[5620] = "Flawed Power Stones",
+	[5621] = "Flawed Power Stones",
 	[6751] = "Strange Fruited Plant",
 	[6752] = "Strange Fronded Plant",
 	[6906] = "Red Raptor Nest",
@@ -1010,6 +1012,7 @@ local ObjectNames = {
 	[93192] = "Heartswood",
 	[102984] = "Bink's Toolbox",
 	[102985] = "Balnir Snapdragons",
+	[102986] = "Ju-Ju Heap",
 	[103574] = "Filled Containment Coffer",
 	[103628] = "Ur's Treatise on Shadow Magic",
 	[103711] = "Tin Vein",
@@ -1384,9 +1387,13 @@ local ObjectNames = {
 	[177786] = "Rackmore's Chest",
 	[177787] = "Rackmore's Log",
 	[177789] = "Augustus' Receipt Book",
+	[177790] = "Strange Lockbox",
+	[177792] = "Strange Lockbox",
+	[177794] = "Strange Lockbox",
 	[177804] = "Mangled Human Remains",
 	[177805] = "Mangled Human Remains",
 	[177806] = "Mangled Human Remains",
+	[177844] = "Strange Lockbox",
 	[177904] = "Wanted Poster: Besseleth",
 	[177926] = "Gaea Seed",
 	[177929] = "Gaea Dirt Mound",
@@ -1535,7 +1542,6 @@ local ObjectNames = {
 	[181672] = "Wickerman Effigy",
 	[190483] = "Document Chest",
 	[190484] = "Document Chest",
-	[201579] = "Keystone Shard",
 	[207724] = "Shipwreck Debris",
 	[375544] = "Wooden Figurine",
 	[100000000] = "Sentinax Portal",
@@ -2046,6 +2052,7 @@ local ObjectModels = {
 	[3729] = 219502,
 	[3730] = 219440,
 	[3737] = 201001,
+	[3743] = 189772,
 	[3763] = 219514,
 	[3764] = 219568,
 	[3767] = 198168,
@@ -2056,6 +2063,7 @@ local ObjectModels = {
 	[4406] = 200974,
 	[4608] = 201087,
 	[5620] = 198947,
+	[5621] = 198947,
 	[6751] = 190381,
 	[6752] = 190380,
 	[6906] = 199223,
@@ -2162,6 +2170,7 @@ local ObjectModels = {
 	[93192] = 203691,
 	[102984] = 196976,
 	[102985] = 203732,
+	[102986] = 200638,
 	[103574] = 201015,
 	[103628] = 198022,
 	[103711] = 219568,
@@ -2529,9 +2538,13 @@ local ObjectModels = {
 	[177786] = 196987,
 	[177787] = 200910,
 	[177789] = 198030,
+	[177790] = 196976,
+	[177792] = 196976,
+	[177794] = 196976,
 	[177804] = 199671,
 	[177805] = 199671,
 	[177806] = 199671,
+	[177844] = 196976,
 	[177904] = 191094,
 	[177926] = 202297,
 	[177929] = 202605,
@@ -2677,7 +2690,6 @@ local ObjectModels = {
 	[181672] = 199787,
 	[190483] = 196976,
 	[190484] = 196976,
-	[201579] = 125452,
 	[207724] = 219411,
 	[375544] = 201094,
 	[100000001] = 201129,
@@ -10526,20 +10538,20 @@ L.QUEST_NAMES = {
 end
 -- Add a Header & Filter debugger
 setmetatable(_.FilterConstants, {
-    __index = function(t, key)
-	    if key == "ToDebugString" then return end
-        _.print("MISSING FilterConstant:", key);
-        rawset(t, key, -9999999999);
-        return -9999999999;
-    end
+	__index = function(t, key)
+		if key == "ToDebugString" then return end
+		_.print("MISSING FilterConstant:", key);
+		rawset(t, key, -9999999999);
+		return -9999999999;
+	end
 })
 setmetatable(_.HeaderConstants, {
-    __index = function(t, key)
-	    if key == "ToDebugString" then return end
-        _.print("MISSING HeaderConstant:", key);
-        rawset(t, key, -9999999999);
-        return -9999999999;
-    end
+	__index = function(t, key)
+		if key == "ToDebugString" then return end
+		_.print("MISSING HeaderConstant:", key);
+		rawset(t, key, -9999999999);
+		return -9999999999;
+	end
 })
 -- Tables which the language files (Locales) add their translations to
 _.LocalizationTables = { ObjectNames = ObjectNames, phases = phases, achievements = achievements, achievementCategories = achievementCategories, achievementCriterias = achievementCriterias }

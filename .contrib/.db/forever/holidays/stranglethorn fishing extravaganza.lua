@@ -27,9 +27,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(cre
 			q(8194, {	-- Apprentice Angler
 				qg = 15078,	-- Jang <Fishmaster Apprentice>
 				coord = { 27.4, 76.9, MAP.STRANGLETHORN_VALE },
-				cost = { { "i", 19807, 5 } },	-- Speckled Tastyfish
 				requireSkill = FISHING,
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/5 Speckled Tastyfish
+						cost = {{ "i", 19807, 5 }},	-- 5x Speckled Tastyfish
+					}),
+				},
 			}),
 			q(8229, {	-- Could I get a Fishing Flier?
 				qg = 15119,	-- Barrus <Fishing Promoter>
@@ -56,11 +60,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(cre
 			q(8193, {	-- Master Angler / Grand Prize (after 5.1.0)
 				qg = 15077,	-- Riggle Bassbait <Fishmaster>
 				coord = { 27.4, 76.9, MAP.STRANGLETHORN_VALE },
-				cost = { { "i", 19807, 40 } },	-- Speckled Tastyfish
 				_drop = { "g" },	-- API lists all quest rewards despite not being available in classic
 				requireSkill = FISHING,
 				isWeekly = true,
 				groups = {
+					objective(1, {	-- 0/40 Speckled Tastyfish
+						cost = {{ "i", 19807, 40 }},	-- 40x Speckled Tastyfish
+					}),
 					i(19970),	-- Arcanite Fishing Pole
 					i(274026, {	-- Extravagant Extravaganza Coin
 						timeline = { TIMELINE.ADDED_1_60_1 },
@@ -75,60 +81,72 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(cre
 			q(8225, {	-- Rare Fish - Brownell's Blue Striped Racer
 				qg = 15079,	-- Fishbot 5000
 				coord = { 27.4, 76.9, MAP.STRANGLETHORN_VALE },
-				cost = { { "i", 19803, 1 } },	-- Brownell's Blue Striped Racer
 				requireSkill = FISHING,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Brownell's Blue Striped Racer
+						cost = {{ "i", 19803, 1 }},	-- Brownell's Blue Striped Racer
+					}),
 					i(19969),	-- Nat Pagle's Extreme Anglin' Boots
 				},
 			}),
 			q(8224, {	-- Rare Fish - Dezian Angelfish
 				qg = 15079,	-- Fishbot 5000
 				coord = { 27.4, 76.9, MAP.STRANGLETHORN_VALE },
-				cost = { { "i", 19806, 1 } },	-- Dezian Angelfish
 				requireSkill = FISHING,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Dezian Angelfish
+						cost = {{ "i", 19806, 1 }},	-- Dezian Angelfish
+					}),
 					i(19971),	-- High Test Eternium Fishing Line
 				},
 			}),
 			q(8221, {	-- Rare Fish - Keefer's Angelfish
 				qg = 15079,	-- Fishbot 5000
 				coord = { 27.4, 76.9, MAP.STRANGLETHORN_VALE },
-				cost = { { "i", 19805, 1 } },	-- Keefer's Angelfish
 				requireSkill = FISHING,
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/1 Keefer's Angelfish
+						cost = {{ "i", 19805, 1 }},	-- Keefer's Angelfish
+					}),
 					i(19972),	-- Lucky Fishing Hat
 				},
 			}),
 			q(97066, {	-- Tip the Scales - Brownell's Blue Striped Racer
 				qg = 267806,	-- "Flipfin"
 				coord = { 27.7, 76.9, MAP.STRANGLETHORN_VALE },
-				cost = { { "i", 19803, 1 } },	-- Brownell's Blue Striped Racer
 				requireSkill = FISHING,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
+					objective(1, {	-- 0/1 Brownell's Blue Striped Racer
+						cost = {{ "i", 19803, 1 }},	-- Brownell's Blue Striped Racer
+					}),
 					i(19807),	-- Speckled Tastyfish (x3)
 				},
 			}),
 			q(97067, {	-- Tip the Scales - Dezian Queenfish
 				qg = 267806,	-- "Flipfin"
 				coord = { 27.7, 76.9, MAP.STRANGLETHORN_VALE },
-				cost = { { "i", 19806, 1 } },	-- Dezian Queenfish
 				requireSkill = FISHING,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
+					objective(1, {	-- 0/1 Dezian Queenfish
+						cost = {{ "i", 19806, 1 }},	-- Dezian Queenfish
+					}),
 					i(19807),	-- Speckled Tastyfish (x3)
 				},
 			}),
 			q(97065, {	-- Tip the Scales - Keefer's Angelfish
 				qg = 267806,	-- "Flipfin"
 				coord = { 27.7, 76.9, MAP.STRANGLETHORN_VALE },
-				cost = { { "i", 19805, 1 } },	-- Keefer's Angelfish
 				requireSkill = FISHING,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
+					objective(1, {	-- 0/1 Keefer's Angelfish
+						cost = {{ "i", 19805, 1 }},	-- Keefer's Angelfish
+					}),
 					i(19807),	-- Speckled Tastyfish (x3)
 				},
 			}),

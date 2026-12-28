@@ -29,6 +29,7 @@ local function BuildReagents(group)
 		sourceIgnored = true,
 		skipFull = true,
 		SortPriority = -2.35,
+		OnUpdate = app.Modules.Costs.UpdateTotalsHeader,
 		g = {},
 		OnClick = app.UI.OnClick.OnlySortingRightClick,
 	});
@@ -47,7 +48,8 @@ local function BuildReagents(group)
 		-- if the Window itself has it assigned, instead of trying to determine if the Window matches the Event Window
 		local function RefreshIfExisting(window, suffix)
 			-- app.PrintDebug("Reagent.TC.Refresh?",window and window.Suffix,window and window.__RefreshReagentCollector,window and window.data._fillcomplete)
-			if window and window.__RefreshReagentCollector then
+			-- (nothing to work out while the header is hidden, see the Total Cost header)
+			if window and window.__RefreshReagentCollector and app.Modules.Costs.ShowPopoutTotals() then
 				window.__RefreshReagentCollector:BeginNewScan()
 			end
 		end
@@ -69,30 +71,41 @@ do
 	-- RecipeDB => [RecipeID][ReagentID]=ReagentCount
 	-- local RecipeReagentDB = setmetatable({}, app.MetaTable.AutoTable)
 	-- TODO: probably have parser generate CraftedItemDB for simpler use
-	local function GetFirstCraftingOutputRecipe(thing)
-		local itemID = type(thing) == "table" and thing.itemID or tonumber(thing)
-		if not itemID then end
-
+	-- Reading all of the ReagentsDB for every scanned group takes milliseconds per group, so it is read once per scan
+	-- into these lookups: CraftedItemRecipes[itemID] = recipeID, RecipeReagents[recipeID][reagentID] = count
+	local CraftedItemRecipes, RecipeReagents
+	local function BuildRecipeLookups()
+		CraftedItemRecipes, RecipeReagents = {}, {}
+		local UnpackReagent = app.UnpackReagent
+		local itemID, count, reagents
 		for reagent,recipes in pairs(app.ReagentsDB) do
 			for recipeID,info in pairs(recipes) do
-				if info[1] == itemID then
-					-- TODO: some potential to prioritize recipes known by the current character
-					return recipeID
+				itemID, count = UnpackReagent(info)
+				-- TODO: some potential to prioritize recipes known by the current character
+				if itemID and not CraftedItemRecipes[itemID] then
+					CraftedItemRecipes[itemID] = recipeID
 				end
+				reagents = RecipeReagents[recipeID]
+				if not reagents then
+					reagents = {}
+					RecipeReagents[recipeID] = reagents
+				end
+				reagents[reagent] = count
 			end
 		end
 	end
+	local function GetFirstCraftingOutputRecipe(thing)
+		local itemID = type(thing) == "table" and thing.itemID or tonumber(thing)
+		if not itemID then return end
+
+		if not CraftedItemRecipes then BuildRecipeLookups() end
+		return CraftedItemRecipes[itemID]
+	end
 	-- TODO: probably have parser generate RecipeDB for simpler use
+	local EmptyReagents = {}
 	local function GetRecipeReagents(findRecipeID)
-		local recipeInfo = {}
-		for reagent,recipes in pairs(app.ReagentsDB) do
-			for recipeID,info in pairs(recipes) do
-				if recipeID == findRecipeID then
-					recipeInfo[reagent] = info[2]
-				end
-			end
-		end
-		return recipeInfo
+		if not RecipeReagents then BuildRecipeLookups() end
+		return RecipeReagents[findRecipeID] or EmptyReagents
 	end
 
 	local function AddGroupRecipe(o, Collector)
@@ -263,6 +276,8 @@ do
 		if not Collector:CheckStatusForScan() then return end
 
 		Collector:UpdateStatus()
+		-- the ReagentsDB may have changed since the last scan (opening a profession while debugging)
+		CraftedItemRecipes, RecipeReagents = nil, nil
 		wipe(Collector.InfoGroup.g)
 		local runner = Collector.Runner
 		runner.Run(StartUpdating, Collector)

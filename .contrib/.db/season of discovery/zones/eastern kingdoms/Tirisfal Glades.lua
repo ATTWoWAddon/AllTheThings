@@ -926,10 +926,8 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						},
 					}),
 					q(410, {	-- The Dormant Shade
-						providers = {
-							{ "i", 3080 },	-- Candle of Beckoning
-							{ "o", 1557 },	-- Lillith's Dinner Table
-						},
+						provider = { "o", 1557 },	-- Lillith's Dinner Table
+						qs = 3080,	-- Candle of Beckoning (QS!)
 						coord = { 66.6, 44.8, TIRISFAL_GLADES },
 						races = HORDE_ONLY,
 						repeatable = true,
@@ -1000,7 +998,6 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 			q(375, {	-- The Chill of Death
 				qg = 1521,	-- Gretchen Dedmar
 				coord = { 61.9, 52.7, TIRISFAL_GLADES },
-				cost = { { "i", 2320, 1 } },	-- Coarse Thread
 				races = HORDE_ONLY,
 				lvl = 7,
 				groups = {
@@ -1010,6 +1007,9 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 							1553,	-- Greater Duskbat
 							1554,	-- Vampiric Duskbat
 						},
+					}),
+					objective(2, {	-- 0/1 Coarse Thread
+						cost = {{ "i", 2320, 1 }},	-- Coarse Thread
 					}),
 					i(3833),	-- Adept's Cloak
 					i(5939),	-- Sewing Gloves

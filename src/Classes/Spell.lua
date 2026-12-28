@@ -205,18 +205,29 @@ do
 	end
 	-- Classic flavours and Forever teach professions and other spells in ranks
 	local UsesSpellRanks = app.IsClassic or app.IsForever
+	-- Ranks which have a name of their own, so they can't be matched by name like the others: [lower rank] = next rank
+	-- The game no longer reports the lower rank as known once the next one is trained (SkillLineAbility.SupercedesSpell)
+	local ReplacedByRank = app.IsForever and {
+		[33388] = 33391,	-- Apprentice Riding -> Journeyman Riding
+	}
 	-- Asks the game about every spell in the database (tens of thousands of recipes in Retail), so it is done over
 	-- as many frames as that takes (see app.CreateSlicedHandler). What comes after the list is one last step.
 	local saved, none, IsAccountCached
 	app.AddEventHandler("OnRefreshCollections", app.CreateSlicedHandler(function()
 		saved, none = {}, {}
 		IsAccountCached = app.IsAccountCached
-		return app.GetRawFieldContainer(KEY)
-	end, function(id, g)
+		-- (by the ids alone: asking for the whole table of the field would give every spell a list of its own)
+		return app.GetCachedFieldIDList(KEY), true
+	end, function(_, id)
 		if UsesSpellRanks then
 			-- Cache Spell Names
-			for i=1,#g do
-				CacheRankForSpell(id, g[i].rank)
+			local g, lone = app.GetRawFieldThings(KEY, id)
+			if g then
+				for i=1,#g do
+					CacheRankForSpell(id, g[i].rank)
+				end
+			elseif lone then
+				CacheRankForSpell(id, lone.rank)
 			end
 		end
 
@@ -320,6 +331,16 @@ do
 			end
 		end
 
+		if ReplacedByRank then
+			-- Knowing the next rank means the replaced one was trained before it
+			local IsCached = app.IsCached
+			for spellID,nextSpellID in pairs(ReplacedByRank) do
+				if saved[nextSpellID] or IsCached(CACHE, nextSpellID) then
+					saved[spellID] = true
+				end
+			end
+		end
+
 		-- Character Cache
 		app.SetBatchCached(CACHE, saved, 1)
 		app.SetBatchCached(CACHE, none)
@@ -380,17 +401,26 @@ do
 	local function GetTeachSpellsByRecipe()
 		if TeachSpellsByRecipe then return TeachSpellsByRecipe end
 		local recipes = {}
-		for id,groups in pairs(app.GetRawFieldContainer(KEY) or app.EmptyTable) do
-			for i=1,#groups do
-				local teachSpellID = groups[i].teachSpellID
-				if teachSpellID then
-					local teachSpells = recipes[id]
-					if teachSpells then
-						teachSpells[#teachSpells + 1] = teachSpellID
-					else
-						recipes[id] = { teachSpellID }
-					end
+		local function Add(id, group)
+			local teachSpellID = group.teachSpellID
+			if teachSpellID then
+				local teachSpells = recipes[id]
+				if teachSpells then
+					teachSpells[#teachSpells + 1] = teachSpellID
+				else
+					recipes[id] = { teachSpellID }
 				end
+			end
+		end
+		-- (by the ids: asking for the whole table of the field would give every recipe a list of its own)
+		local ids = app.GetCachedFieldIDList(KEY)
+		for index=1,#ids do
+			local id = ids[index]
+			local groups, lone = app.GetRawFieldThings(KEY, id)
+			if groups then
+				for i=1,#groups do Add(id, groups[i]) end
+			elseif lone then
+				Add(id, lone)
 			end
 		end
 		-- the list is only complete once all of the data has been cached

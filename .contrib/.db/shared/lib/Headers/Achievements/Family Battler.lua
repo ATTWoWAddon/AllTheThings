@@ -12,6 +12,6 @@ FAMILY_BATTLER = createHeader({
 		pt = "Batalha familiar",
 		ru = "Укротитель питомцев",
 		cn = "全谱系宠物斗士",
-		tw = "的家族對戰者",
+		tw = "家族對戰高手",
 	},
 });

@@ -6,7 +6,7 @@ createLocalizationString({
 		en = "Toggle visibility of %s content",
 		de = "Sichtbarkeit von %s-Inhalten umschalten",
 		es = "Alternar visibilidad del contenido de %s",
-		-- TODO: mx = "",
+		mx = "Alternar la visibilidad del contenido de %s",	-- TODO: verify it.
 		fr = "Basculer la visibilité du contenu de %s",
 		it = "Attiva/disattiva la visibilità del contenuto di %s",
 		ko = "%s 콘텐츠 표시 전환",

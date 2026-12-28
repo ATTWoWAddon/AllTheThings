@@ -28,15 +28,54 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}, {
 				q(52761, {	-- Siege of Boralus: Blood Money
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Tara Swiftblade slain
+							provider = { "n", 141589 },	-- Tara Swiftblade
+						}),
+						objective(2, {	-- 0/1 Viq'Goth slain
+							provider = { "n", 128652 },	-- Viq'Goth <Terror of the Deep>
+						}),
+					},
 				}),
 				q(52771, {	-- Siege of Boralus: Breaking Irons
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(2, {	-- 0/1 Viq'Goth slain
+							provider = { "n", 128652 },	-- Viq'Goth <Terror of the Deep>
+						}),
+					},
 				}),
 				q(52778, {	-- Siege of Boralus: Crushing the Horde
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Horde Heroes slain
+							providers = {
+								{ "n", 118571 },	-- Murgly
+								{ "n", 118578 },	-- Bubbles
+								{ "n", 118582 },	-- Lrmrgrmr
+								{ "n", 118586 },	-- Plunker
+								{ "n", 118590 },	-- Loco
+								{ "n", 118594 },	-- Steve
+								{ "n", 118598 },	-- Bjorrgl
+								{ "n", 118602 },	-- Glrglia
+								{ "n", 141625 },	-- Thrak Ironfang
+								{ "n", 141633 },	-- Mance Sunfury
+								{ "n", 141637 },	-- Krowl Darkmane
+								{ "n", 118575 },	-- Birbit
+							},
+						}),
+					},
 				}),
 				q(52775, {	-- Siege of Boralus: What's Yours is Mine
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Collect Azerite Caches
+							provider = { "o", 293727 },	-- Azerite Cache
+						}),
+						objective(2, {	-- 0/1 Viq'Goth slain
+							provider = { "n", 128652 },	-- Viq'Goth <Terror of the Deep>
+						}),
+					},
 				}),
 			})),
 			-- #if BEFORE 8.1.0

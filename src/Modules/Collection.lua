@@ -3,6 +3,15 @@ local L = app.L
 
 -- Dependencies: Locales, Modules.RetrievingData
 
+-- Character collection results distinguish direct credit (including Blizzard
+-- account-wide credit) from credit shared through ATT's tracking settings.
+---@enum ATTCollectionState
+local CollectionState = {
+	Direct = 1,
+	CollectedByAnyCharacter = 2,
+}
+app.CollectionState = CollectionState
+
 --- @type function,function,function,
 local pairs,type,tonumber
 	= pairs,type,tonumber
@@ -353,14 +362,20 @@ app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, acco
 	app.SetBatchCached = SetBatchCached
 	app.SetBatchCachedAndTrackChanges = SetBatchCachedAndTrackChanges;
 	-- Consolidated Functions
-	app.TypicalCharacterCollected = function(CACHE, id, SETTING)
-		-- character collected
-		if IsCached(CACHE, id) then return 1; end
-		-- account-wide direct
-		if IsAccountCached(CACHE, id) == 1 then return 1; end
-		-- account-wide collected
-		if IsAccountTracked(CACHE, id, SETTING) then return 2; end
+	--- Look up credit for a character, optionally using a different tracking setting.
+	---@param cache string
+	---@param id integer|string
+	---@param setting? string
+	---@return ATTCollectionState?
+	local function TypicalCharacterCollected(cache, id, setting)
+		if IsCached(cache, id) or IsAccountCached(cache, id) == CollectionState.Direct then
+			return CollectionState.Direct
+		end
+		if IsAccountTracked(cache, id, setting) then
+			return CollectionState.CollectedByAnyCharacter
+		end
 	end
+	app.TypicalCharacterCollected = TypicalCharacterCollected
 	app.TypicalAccountCollected = function(CACHE, id)
 		-- account-wide collected
 		if IsAccountCached(CACHE, id) then return 1; end

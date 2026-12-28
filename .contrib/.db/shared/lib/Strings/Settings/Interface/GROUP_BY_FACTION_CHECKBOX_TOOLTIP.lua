@@ -1,3 +1,23 @@
+-- #if FOREVER
+createLocalizationString({
+	readable = "Group characters in tooltips by faction. You can also group them by ruleset.",
+	constant = "GROUP_BY_FACTION_CHECKBOX_TOOLTIP",
+	export = true,
+	text = {
+		en = "Group characters in tooltips by faction. You can also group them by ruleset.",
+		de = "Gruppiert Charaktere in Tooltips nach Fraktion. Du kannst sie zusätzlich nach Regelwerk gruppieren.",	-- TODO: verify it.
+		es = "Agrupa a los personajes en las descripciones por facción. También puedes agruparlos por conjunto de reglas.",	-- TODO: verify it.
+		mx = "Agrupa a los personajes en las descripciones por facción. También puedes agruparlos por conjunto de reglas.",	-- TODO: verify it.
+		fr = "Regroupe les personnages des infobulles par faction. Vous pouvez aussi les regrouper par ensemble de règles.",	-- TODO: verify it.
+		it = "Raggruppa i personaggi nei suggerimenti per fazione. Puoi anche raggrupparli per set di regole.",	-- TODO: verify it.
+		ko = "툴팁에서 캐릭터를 진영별로 묶습니다. 규칙별 묶기도 함께 사용할 수 있습니다.",	-- TODO: verify it.
+		pt = "Agrupa os personagens nas dicas de tela por facção. Você também pode agrupá-los por conjunto de regras.",	-- TODO: verify it.
+		ru = "Группировать персонажей в подсказках по фракциям. Можно также включить группировку по набору правил.",	-- TODO: verify it.
+		cn = "在鼠标提示中按阵营分组角色。可同时按游戏规则分组。",	-- TODO: verify it.
+		tw = "在指標提示中依陣營將角色分組，也可以同時依遊戲規則分組。",	-- TODO: verify it.
+	},
+})
+-- #else
 createLocalizationString({
 	readable = "Group character lists in Known By, Completed By, Owned By, and Useful For tooltip information by faction. This option can be used together with Group Characters by Realm.",
 	constant = "GROUP_BY_FACTION_CHECKBOX_TOOLTIP",
@@ -16,3 +36,4 @@ createLocalizationString({
 		tw = "將指標提示中「已知」、「已完成」、「已擁有」和「適用角色」的角色列表依陣營分組。此選項可與「依伺服器分組角色」同時啟用。",
 	},
 })
+-- #endif

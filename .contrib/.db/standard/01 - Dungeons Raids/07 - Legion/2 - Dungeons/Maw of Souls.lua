@@ -51,14 +51,38 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				q(42780, {	-- Maw of Souls: From Hell's Mouth
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Plaguemaw slain
+							provider = { "n", 103045 },	-- Plaguemaw
+						}),
+						objective(2, {	-- 0/1 Helya defeated.
+							provider = { "n", 96759 },	-- Helya
+						}),
+					},
 				}),
 				q(42757, {	-- Maw of Souls: Menace of the Seas
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Soulfiend Tagerma slain
+							provider = { "n", 108494 },	-- Soulfiend Tagerma <Corruptor of the Seas>
+						}),
+						objective(2, {	-- 0/1 Helya defeated.
+							provider = { "n", 96759 },	-- Helya
+						}),
+					},
 				}),
 				q(42788, {	-- Maw of Souls: Return of the Beast
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Shroudseeker slain
+							provider = { "n", 103605 },	-- Shroudseeker
+						}),
+						objective(2, {	-- 0/1 Helya defeated.
+							provider = { "n", 96759 },	-- Helya
+						}),
+					},
 				}),
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS).AddGroups({

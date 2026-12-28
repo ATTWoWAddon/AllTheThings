@@ -130,6 +130,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					coord = { 35.6, 35.2, HALLS_OF_STONE },
 					timeline = { ADDED_4_3_0 },
 					lvl = lvlsquish(75, 75, 20),
+					groups = {
+						objective(1, {	-- 0/3 Dark Rune Giant slain
+							provider = { "n", 27969 },	-- Dark Rune Giant
+						}),
+						objective(2, {	-- 0/1 Krystallus slain
+							provider = { "n", 27977 },	-- Krystallus
+						}),
+					},
 				}),
 				q(13207, {	-- Halls of Stone
 					qg = 28070,	-- Brann Bronzebeard
@@ -147,6 +155,12 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					coord = { 35.6, 35.2, HALLS_OF_STONE },
 					timeline = { ADDED_4_3_0 },
 					lvl = lvlsquish(75, 75, 20),
+					groups = {
+						objective(1, {	-- 0/1 Crystal Tear of Grief
+							provider = { "i", 74830 },	-- Crystal Tear of Grief
+							cr = 27975,	-- Maiden of Grief
+						}),
+					},
 				}),
 			}),
 			-- #if AFTER 7.3.5

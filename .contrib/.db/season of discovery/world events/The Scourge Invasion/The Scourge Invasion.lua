@@ -71,10 +71,12 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 				}),
 				sourceQuest =
 					88744,	-- Under the Shadow
-				cost = { { "i", 22484, 30 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/30 Necrotic Rune
+						cost = {{ "i", 22484, 30 }},	-- Necrotic Rune
+					}),
 					i(236713),	-- Handwraps of Undead Slaying
 					i(236714),	-- Gauntlets of Undead Slaying
 					i(236715),	-- Handguards of Undead Slaying
@@ -112,10 +114,12 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 				}),
 				sourceQuest =
 					88744,	-- Under the Shadow
-				cost = { { "i", 22484, 8 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/8 Necrotic Rune
+						cost = {{ "i", 22484, 8 }},	-- Necrotic Rune
+					}),
 					i(23123),	-- Blessed Wizard Oil
 				},
 			},
@@ -140,10 +144,12 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 				}),
 				sourceQuest =
 					88744,	-- Under the Shadow
-				cost = { { "i", 22484, 8 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/8 Necrotic Rune
+						cost = {{ "i", 22484, 8 }},	-- Necrotic Rune
+					}),
 					i(238241),	-- Consecrated Sharpening Stone
 					i(237810),	-- Weighted Consecrated Sharpening Stone
 				},
@@ -312,11 +318,11 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 				lvl = 45,
 			}),
 			q(9154, {	-- Light's Hope Chapel
-				providers = {
-					{ "n", 16241 },	-- Argent Recruiter <The Argent Dawn>
-					{ "n", 16255 },	-- Argent Scout <The Argent Dawn>
-					{ "i", 22595 },	-- Call to Arms Announcement
+				qgs = {
+					16241,	-- Argent Recruiter <The Argent Dawn>
+					16255,	-- Argent Scout <The Argent Dawn>
 				},
+				qi = 22595,	-- Call to Arms Announcement (PQI!)
 				coords = {
 					{ 64.5, 44.2, DARNASSUS },
 					{ 77.3, 42.8, DARNASSUS },
@@ -355,10 +361,14 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 				}),
 				sourceQuest =
 					88744,	-- Under the Shadow
-				cost = { { "i", 22484, 15 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				sym = {{ "select", "itemID", 13446 }},	-- Major Healing Potion
+				groups = {
+					objective(1, {	-- 0/15 Necrotic Rune
+						cost = {{ "i", 22484, 15 }},	-- Necrotic Rune
+					}),
+				},
 			},
 			{	-- Major Mana Potion
 				allianceQuestData = q(9337, {	-- Major Mana Potion [A]
@@ -381,10 +391,14 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 				}),
 				sourceQuest =
 					88744,	-- Under the Shadow
-				cost = { { "i", 22484, 15 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				sym = {{ "select", "itemID", 13444 }},	-- Major Mana Potion
+				groups = {
+					objective(1, {	-- 0/15 Necrotic Rune
+						cost = {{ "i", 22484, 15 }},	-- Necrotic Rune
+					}),
+				},
 			},
 			q(9302, {	-- Missive from the Front
 				providers = {
@@ -441,10 +455,12 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 				}),
 				sourceQuest =
 					88744,	-- Under the Shadow
-				cost = { { "i", 22484, 10 } },	-- Necrotic Rune
 				repeatable = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/10 Necrotic Rune
+						cost = {{ "i", 22484, 10 }},	-- Necrotic Rune
+					}),
 					i(22999),	-- Tabard of the Argent Dawn
 				},
 			},
@@ -463,10 +479,12 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 			q(88744, {	-- Under the Shadow
 				qg = 16361,	-- Commander Thomas Helleran <The Argent Dawn>
 				coord = { 81.1, 60.6, EASTERN_PLAGUELANDS },
-				cost = { { "i", 22484, 10 } },	-- Necrotic Rune
 				isYearly = true,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- 0/10 Necrotic Rune
+						cost = {{ "i", 22484, 10 }},	-- 10x Necrotic Rune
+					}),
 					i(238234),	-- Blessed Wizard Oil
 					i(238241),	-- Consecrated Sharpening Stone
 					i(237810),	-- Weighted Consecrated Sharpening Stone

@@ -1019,10 +1019,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 			}),
 			q(632, {	-- The Thandol Span (2/3)
 				sourceQuest = 631,	-- The Thandol Span (1/3)
-				providers = {
-					{ "o", 2652 },	-- Ebenezer Rustlocke's Corpse
-					{ "i", 4429 },	-- Deepfury's Orders
-				},
+				provider = { "o", 2652 },	-- Ebenezer Rustlocke's Corpse
+				qi = 4429,	-- Deepfury's Orders (PQI!)
 				coord = { 51.3, 8.0, MAP.WETLANDS },
 				races = ALLIANCE_ONLY,
 				lvl = 28,
@@ -1050,7 +1048,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 				lvl = 22,
 				groups = {
 					objective(1, {	-- 0/1 Flagon of Dwarven Honeymead
-						cost = { { "i", 2594, 1 } },	-- Flagon of Dwarven Honeymead
+						cost = {{ "i", 2594, 1 }},	-- Flagon of Dwarven Honeymead
 						coord = { 10.6, 60.8, MAP.WETLANDS },
 						cr = 1464,	-- Innkeeper Helbrek <Innkeeper>
 					}),
@@ -1435,6 +1433,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 					}),
 				},
 			}),
+			n(1452, {	-- Gruham Rumdnul <General Supplies>
+				coord = { 12.0, 57.8, MAP.WETLANDS },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					3137,	-- Deadly Throwing Axe
+					3108,	-- Heavy Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+				}},
+			}),
 			n(1454, {	-- Jennabink Powerseam <Tailoring Supplies & Specialty Goods>
 				coord = { 8.1, 55.8, MAP.WETLANDS },
 				races = ALLIANCE_ONLY,
@@ -1496,6 +1504,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 					4497,	-- Heavy Brown Bag
 					2519,	-- Heavy Shot
 					4400,	-- Heavy Stock
+					3108,	-- Heavy Throwing Dagger
 					1179,	-- Ice Cold Milk
 					3107,	-- Keen Throwing Knife
 					1205,	-- Melon Juice

@@ -107,11 +107,13 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 					q(4561, {	-- Testing for Impurities - Un'Goro Crater
 						provider = { "o", 174848 },	-- Testing Equipment
 						coord = { 47.7, 73.3, UNDERCITY },
-						cost = { { "i", 12235, 1 } },	-- Un'Goro Slime Sample
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 48,
 						groups = {
+							objective(1, {	-- 0/1 Un'Goro Slime Sample
+								cost = {{ "i", 12235, 1 }},	-- Un'Goro Slime Sample
+							}),
 							i(15102, {	-- Un'Goro Tested Sample
 								description = "Might contain nothing. Bring way more slime samples than you need.",
 								groups = {
@@ -146,6 +148,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				},
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/25 Misprinted Draenic Coin
+						provider = { "i", 122618 },	-- Misprinted Draenic Coin
+					}),
 					i(122339, {	-- Ancient Heirloom Scabbard
 						timeline = { ADDED_6_1_0 },
 					}),
@@ -155,33 +160,49 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				qg = 14729,	-- Ralston Farnsley
 				coord = { 71.8, 29.0, UNDERCITY },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4338, 60 } },	-- Mageweave Cloth
 				races = HORDE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/60 Mageweave Cloth
+						cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+					}),
+				},
 			}),
 			q(7818, {	-- A Donation of Runecloth
 				qg = 14729,	-- Ralston Farnsley
 				coord = { 71.8, 29.0, UNDERCITY },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 60 } },	-- Runecloth
 				races = HORDE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/60 Runecloth
+						cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+					}),
+				},
 			}),
 			q(7814, {	-- A Donation of Silk
 				qg = 14729,	-- Ralston Farnsley
 				coord = { 71.8, 29.0, UNDERCITY },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 4306, 60 } },	-- Silk Cloth
 				races = HORDE_ONLY,
 				lvl = 26,
+				groups = {
+					objective(1, {	-- 0/60 Silk Cloth
+						cost = {{ "i", 4306, 60 }},	-- 60x Silk Cloth
+					}),
+				},
 			}),
 			q(7813, {	-- A Donation of Wool
 				qg = 14729,	-- Ralston Farnsley
 				coord = { 71.8, 29.0, UNDERCITY },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2592, 60 } },	-- Wool Cloth
 				races = HORDE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- 0/60 Wool Cloth
+						cost = {{ "i", 2592, 60 }},	-- 60x Wool Cloth
+					}),
+				},
 			}),
 			q(4293, {	-- A Sample of Slime...
 				qg = 10136,	-- Chemist Fuely
@@ -194,11 +215,13 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 					q(4661, {	-- Testing for Corruption - Felwood
 						provider = { "o", 174848 },	-- Testing Equipment
 						coord = { 47.7, 73.3, UNDERCITY },
-						cost = { { "i", 12230, 1 } },	-- Felwood Slime Sample
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 48,
 						groups = {
+							objective(1, {	-- 0/1 Felwood Slime Sample
+								cost = {{ "i", 12230, 1 }},	-- Felwood Slime Sample
+							}),
 							i(15103, {	-- Corrupt Tested Sample
 								description = "Might contain nothing. Bring way more slime samples than you need.",
 								groups = {
@@ -231,10 +254,14 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				coord = { 71.8, 29.0, UNDERCITY },
 				maxReputation = { FACTION_UNDERCITY, EXALTED },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 14047, 20 } },	-- Runecloth
 				races = HORDE_ONLY,
 				repeatable = true,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+				},
 			}),
 			q(1847, {	-- Brutal Legguards
 				sourceQuest = 1846,	-- Dragonmaw Shinbones
@@ -261,6 +288,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				},
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/10 Misprinted Draenic Coin
+						provider = { "i", 122618 },	-- Misprinted Draenic Coin
+					}),
 					i(122340, {	-- Timeworn Heirloom Armor Casing
 						timeline = { ADDED_6_1_0 },
 					}),
@@ -342,8 +372,10 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/8 Sturdy Dragonmaw Shinbone
-						provider = { "i", 7134 },	-- Sturdy Dragonmaw Shinbone
-						cost = { { "i", 7131, 1 } },	-- Dragonmaw Shinbone
+						providers = {
+							{ "i", 7134 },	-- Sturdy Dragonmaw Shinbone
+							{ "i", 7131 },	-- Dragonmaw Shinbone
+						},
 						crs = {
 							2091,	-- Chieftain Nek'rosh
 							1037,	-- Dragonmaw Battlemaster
@@ -381,6 +413,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/8 Brightwater Snail
+						provider = { "i", 69918 },	-- Brightwater Snail
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -408,6 +443,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/1 Severed Abomination Head
+						provider = { "i", 69901 },	-- Severed Abomination Head
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -419,6 +457,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/12 Sewer Cap
+						provider = { "i", 69899 },	-- Sewer Cap
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -428,11 +469,13 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				coord = { 85.0, 10.2, UNDERCITY },
 				timeline = { REMOVED_4_0_3 },
 				maps = { SILVERPINE_FOREST },
-				cost = { { "i", 2589, 10 } },	-- Linen Cloth
 				races = HORDE_ONLY,
 				classes = { MAGE },
 				lvl = 15,
 				groups = {
+					objective(1, {	-- 0/10 Linen Cloth
+						cost = {{ "i", 2589, 10 }},	-- 10x Linen Cloth
+					}),
 					objective(2, {	-- 0/6 Dalaran Mana Gem
 						provider = { "i", 7293 },	-- Dalaran Mana Gem
 						crs = {
@@ -632,7 +675,12 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
-					i(69907),	-- Corpse Worm
+					objective(1, {	-- 0/1 Corpse-Fed Pike
+						provider = { "i", 69909 },	-- Corpse-Fed Pike
+					}),
+					objective(2, {	-- 0/1 Corpse Worm
+						provider = { "i", 69907 },	-- Corpse Worm
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -644,6 +692,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/10 Stillwater Lily
+						provider = { "i", 69917 },	-- Stillwater Lily
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -679,8 +730,10 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				lvl = 48,
 				groups = {
 					objective(1, {	-- 0/1 Merged Ooze Sample
-						provider = { "i", 12291 },	-- Merged Ooze Sample
-						cost = { { "i", 12288, 1 } },	-- Encased Corrupt Ooze
+						providers = {
+							{ "i", 12291 },	-- Merged Ooze Sample
+							{ "i", 12288 },	-- Encased Corrupt Ooze
+						},
 						crs = {
 							6557,	-- Primal Ooze
 							9621,	-- Gargantuan Ooze
@@ -716,6 +769,15 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/10 Feed Bloated Frogs to the Moat Monster
+						provider = { "i", 69999 },	-- Moat Monster Feeding Kit
+					}),
+					objective(2, {	-- 0/1 Alliance Decoy Kit
+						provider = { "i", 69998 },	-- Alliance Decoy Kit
+					}),
+					objective(3, {	-- 0/1 Bloated Frog
+						provider = { "i", 69995 },	-- Bloated Frog
+					}),
 					i(69999, {	-- Moat Monster Feeding Kit
 						i(69995),	-- Bloated Frog
 						i(69998),	-- Alliance Decoy Kit
@@ -736,6 +798,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				},
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/5 Misprinted Draenic Coin
+						provider = { "i", 122618 },	-- Misprinted Draenic Coin
+					}),
 					i(122338, {	-- Ancient Heirloom Armor Casing
 						timeline = { ADDED_6_1_0 },
 					}),
@@ -794,6 +859,24 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/20 Plump Cockroach
+						providers = {
+							{ "i", 69919 },	-- Plump Cockroach
+							{ "o", 208839 },	-- Cockroach Cabin
+						},
+						coords = {
+							{ 59.3, 42.1, UNDERCITY },
+							{ 60.1, 45.5, UNDERCITY },
+							{ 60.2, 46.7, UNDERCITY },
+							{ 60.4, 43.0, UNDERCITY },
+							{ 60.4, 44.1, UNDERCITY },
+							{ 60.9, 41.4, UNDERCITY },
+							{ 61.4, 34.4, UNDERCITY },
+							{ 61.4, 53.4, UNDERCITY },
+							{ 62.3, 54.5, UNDERCITY },
+							{ 63.1, 34.8, UNDERCITY },
+						},
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -820,23 +903,31 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				lvl = 45,
 				groups = {
 					objective(1, {	-- 0/1 Filled Vial Labeled #1
-						provider = { "i", 10691 },	-- Filled Vial Labeled #1
-						cost = { { "i", 10687, 1 } },	-- Empty Vial Labeled #1
+						providers = {
+							{ "i", 10691 },	-- Filled Vial Labeled #1
+							{ "i", 10687 },	-- Empty Vial Labeled #1
+						},
 						coord = { 48.0, 60.0, AZSHARA },
 					}),
 					objective(2, {	-- 0/1 Filled Vial Labeled #2
-						provider = { "i", 10692 },	-- Filled Vial Labeled #2
-						cost = { { "i", 10688, 1 } },	-- Empty Vial Labeled #2
+						providers = {
+							{ "i", 10692 },	-- Filled Vial Labeled #2
+							{ "i", 10688 },	-- Empty Vial Labeled #2
+						},
 						coord = { 47.0, 51.0, AZSHARA },
 					}),
 					objective(3, {	-- 0/1 Filled Vial Labeled #3
-						provider = { "i", 10693 },	-- Filled Vial Labeled #3
-						cost = { { "i", 10689, 1 } },	-- Empty Vial Labeled #3
+						providers = {
+							{ "i", 10693 },	-- Filled Vial Labeled #3
+							{ "i", 10689 },	-- Empty Vial Labeled #3
+						},
 						coord = { 48.0, 48.0, AZSHARA },
 					}),
 					objective(4, {	-- 0/1 Filled Vial Labeled #4
-						provider = { "i", 10694 },	-- Filled Vial Labeled #4
-						cost = { { "i", 10690, 1 } },	-- Empty Vial Labeled #4
+						providers = {
+							{ "i", 10694 },	-- Filled Vial Labeled #4
+							{ "i", 10690 },	-- Empty Vial Labeled #4
+						},
 						coord = { 47.0, 46.0, AZSHARA },
 					}),
 					i(10695, {	-- Box of Empty Vials
@@ -914,6 +1005,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/8 Giant Flesh-Eating Tadpole
+						provider = { "i", 69905 },	-- Giant Flesh-Eating Tadpole
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -953,8 +1047,10 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Incubus slain
-						provider = { "n", 185335 },	-- Summoned Incubus
-						cost = { { "i", 190181, 1 } },	-- Lovers' Hearts
+						providers = {
+							{ "n", 185335 },	-- Summoned Incubus
+							{ "i", 190181 },	-- Lovers' Hearts
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(713),	-- Summon Incubus
@@ -974,8 +1070,10 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				lvl = 20,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Succubus slain
-						provider = { "n", 5677 },	-- Summoned Succubus
-						cost = { { "i", 6286, 1 } },	-- Pure Hearts
+						providers = {
+							{ "n", 5677 },	-- Summoned Succubus
+							{ "i", 6286 },	-- Pure Hearts
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(712),	-- Summon Succubus
@@ -994,8 +1092,10 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Summoned Voidwalker slain
-						provider = { "n", 5676 },	-- Summoned Voidwalker
-						cost = { { "i", 6284, 1 } },	-- Runes of Summoning
+						providers = {
+							{ "n", 5676 },	-- Summoned Voidwalker
+							{ "i", 6284 },	-- Runes of Summoning
+						},
 					}),
 					-- #if BEFORE 4.0.3
 					recipe(697),	-- Summon Voidwalker
@@ -1139,6 +1239,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				},
 				races = HORDE_ONLY,
 				groups = {
+					objective(1, {	-- 0/50 Misprinted Draenic Coin
+						provider = { "i", 122618 },	-- Misprinted Draenic Coin
+					}),
 					i(122341, {	-- Timeworn Heirloom Scabbard
 						timeline = { ADDED_6_1_0 },
 					}),
@@ -1152,6 +1255,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/10 Squirming Slime Mold
+						provider = { "i", 69911 },	-- Squirming Slime Mold
+					}),
 					i(67414),	-- Bag of Shiny Things
 				},
 			}),
@@ -1236,6 +1342,25 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				isDaily = true,
 				groups = {
+					objective(1, {	-- 0/25 Bloated Fly
+						providers = {
+							{ "i", 69989 },	-- Bloated Fly
+							{ "o", 208876 },	-- Fly Covered &quot;Meat&quot;
+							{ "o", 208874 },	-- Fly Covered &quot;Meat&quot;
+						},
+						coords = {
+							{ 51.4, 72.4, UNDERCITY },
+							{ 52.3, 73.6, UNDERCITY },
+							{ 52.4, 70.9, UNDERCITY },
+							{ 56.4, 15.9, UNDERCITY },
+							{ 56.7, 17.0, UNDERCITY },
+							{ 68.2, 53.3, UNDERCITY },
+							{ 69.3, 52.1, UNDERCITY },
+							{ 82.4, 65.3, UNDERCITY },
+							{ 82.7, 66.6, UNDERCITY },
+							{ 83.7, 64.7, UNDERCITY },
+						},
+					}),
 					COOKING_AWARD,
 				},
 			}),
@@ -1383,6 +1508,9 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 			n(4555, {	-- Eleanor Rusk <General Goods>
 				coord = { 69.2, 48.9, UNDERCITY },	-- Trade Quarter
 				races = HORDE_ONLY,
+				sym = {{ "select", "itemID",
+					1179,	-- Ice Cold Milk
+				}},
 			}),
 			-- #if AFTER 6.1.0
 			n(6566, {	-- Estelle Gendry <Heirloom "Curator">

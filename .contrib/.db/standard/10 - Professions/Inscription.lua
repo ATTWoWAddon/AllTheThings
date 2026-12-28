@@ -4840,14 +4840,24 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 						qg = 97736,	-- Baric Stormrunner <Illidari>
 						coord = { 54.0, 15.4, AZSUNA },
 						classes = { DEMONHUNTER },
-						groups = { i(129105) },	-- Ley Dust
+						groups = {
+							i(129105),	-- Ley Dust
+							i(136821, {	-- Ley Pigment (QI!)
+								cost = { { "i", 129105, 10 } },	-- 10x Ley Dust
+							}),
+						},
 					}),
 					q(39937, {	-- Opposites Repel (non-DH)
 						sourceQuest = 39936,	-- Inscription of the Body (non-DH)
 						qg = 97736,	-- Baric Stormrunner <Illidari>
 						coord = { 54.0, 15.4, AZSUNA },
 						classes = exclude(DEMONHUNTER, ALL_CLASSES),
-						groups = { i(129105) },	-- Ley Dust
+						groups = {
+							i(129105),	-- Ley Dust
+							i(136821, {	-- Ley Pigment (QI!)
+								cost = { { "i", 129105, 10 } },	-- 10x Ley Dust
+							}),
+						},
 					}),
 					q(40060, {	-- Containing the Demon Within (DH)
 						sourceQuest = 40059,	-- Opposites Repel (DH)
@@ -5015,38 +5025,41 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 						coord = { 41.6, 37.2, LEGION_DALARAN },
 						cost = { { "i", 124124, 1 } },	-- 1x Blood of Sargeras
 						groups = {
-							i(129204),	-- Vial of Felsoul Blood (RECIPE!)
+							i(129204),	-- Vial of Felsoul Blood (QI!)
+							i(137187, {	-- Felsoul Ink (QI!)
+								cost = { { "i", 129204, 25 } },	-- 25x Vial of Felsoul Blood (and the Blood of Sargeras of the quest)
+							}),
 							r(191659),	-- Darkmoon Card of the Legion [Rank 1] (RECIPE!)
 						},
 					}),
 					q(39942, {	-- Aethrem Crystal
 						description = "There is a chance of getting this quest when milling Aethril.",
-						provider = { "i", 136909 },	-- Aethrem Crystal
+						qs = 136909,	-- Aethrem Crystal (QS!)
 						groups = { r(209658) },	-- Mass Mill Aethril (RECIPE!)
 					}),
 					q(40062, {	-- Bulging Nightmare Pod
 						description = "There is a chance of getting this quest when milling Dreamleaf.",
-						provider = { "i", 136912 },	-- Bulging Nightmare Pod
+						qs = 136912,	-- Bulging Nightmare Pod (QS!)
 						groups = { r(209659) },	-- Mass Mill Dreamleaf (RECIPE!)
 					}),
 					q(40065, {	-- Fjarnsk
 						description = "There is a chance of getting this quest when milling Fjarnskaggl.",
-						provider = { "i", 136916 },	-- Fjarnsk
+						qs = 136916,	-- Fjarnsk (QS!)
 						groups = { r(209661) },	-- Mass Mill Fjarnskaggl (RECIPE!)
 					}),
 					q(39951, {	-- Roseate Essence
 						description = "There is a chance of getting this quest when milling Starlight Rose.",
-						provider = { "i", 136917 },	-- Roseate Essence
+						qs = 136917,	-- Roseate Essence (QS!)
 						groups = { r(209662) },	-- Mass Mill Starlight Rose (RECIPE!)
 					}),
 					q(39952, {	-- Sallow Essence
 						description = "There is a chance of getting this quest when milling Felwort.",
-						provider = { "i", 136918 },	-- Sallow Essence
+						qs = 136918,	-- Sallow Essence (QS!)
 						groups = { r(209664) },	-- Mass Mill Felwort (RECIPE!)
 					}),
 					q(40064, {	-- Woody Seed Cluster
 						description = "There is a chance of getting this quest when milling Foxflower.",
-						provider = { "i", 136915 },	-- Woody Seed Cluster
+						qs = 136915,	-- Woody Seed Cluster (QS!)
 						groups = { r(209660) },	-- Mass Mill Foxflower (RECIPE!)
 					}),
 					q(43929, {	-- Vantus Mastery
@@ -5253,8 +5266,12 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 				q(70031, {	-- Artisan's Supply: Chef's Smooth Rolling Pin
 					qg = 198125,	-- Isarian Shadowplume
 					coord = { 57.1, 58.2, THE_WAKING_SHORES },
-					cost = { { "i", 191233, 1 } },	-- 1x Chef's Smooth Rolling Pin
 					_drop = { "g" },
+					groups = {
+						objective(1, {	-- 0/1 Chef's Smooth Rolling Pin
+							cost = {{ "i", 191233, 1 }},	-- Chef's Smooth Rolling Pin
+						}),
+					},
 				}),
 				q(70254, {	-- Hidden Profession Master Inscription
 					name = "Hidden Profession Master: Inscription",
@@ -5265,9 +5282,13 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 					sourceQuest = 69979,	-- A Worthy Hunt
 					qg = 193110,	-- Khadin
 					coord = { 51.8, 33.0, OHNAHRAN_PLAINS },
-					cost = { { "i", 191784, 1 } },	-- 1x Dragon Shard of Knowledge
 					isRepeatable = true,
-					groups = { i(190456) },	-- Artisan's Mettle
+					groups = {
+						objective(1, {	-- 0/1 Dragon Shard of Knowledge
+							cost = {{ "i", 191784, 1 }},	-- Dragon Shard of Knowledge
+						}),
+						i(190456),	-- Artisan's Mettle
+					},
 				}),
 			}),
 			n(QUESTS, sharedData({

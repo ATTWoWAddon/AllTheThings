@@ -182,6 +182,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					qg = 56072,	-- Image of Argent Confessor Paletress
 					timeline = { ADDED_4_3_0 },
 					lvl = lvlsquish(78, 78, 20),
+					groups = {
+						objective(1, {	-- 0/1 Svala Sorrowgrave slain
+							provider = { "n", 26668 },	-- Svala Sorrowgrave
+						}),
+					},
 				}),
 			}),
 			-- #if AFTER 7.3.5

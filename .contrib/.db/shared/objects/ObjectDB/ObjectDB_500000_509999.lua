@@ -49,6 +49,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "非表象生長物",
 		},
 	},
+[500161] = {
+		readable = "Stolen Research Crates",
+		model = 3450717,
+		text = {
+			en = "Stolen Research Crates",
+		},
+	},
 [500203] = {
 		readable = "Resold Goods",
 		text = {
@@ -63,6 +70,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Перепроданный товар",
 			cn = "倒卖的商品",
 			tw = "轉售的商品",
+		},
+	},
+[500234] = {
+		readable = "Arcane Infuser",
+		model = 5916228,
+		text = {
+			en = "Arcane Infuser",
 		},
 	},
 [500345] = {
@@ -80,6 +94,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Предупреждение об эфириалах",
 			cn = "虚灵警告信",
 			tw = "以太族警告信",
+		},
+	},
+[500376] = {
+		readable = "Siphoning Stave",
+		model = 5916222,
+		text = {
+			en = "Siphoning Stave",
 		},
 	},
 [500407] = {
@@ -667,6 +688,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "分析節杖",
 		},
 	},
+[500815] = {
+		readable = "Rod of Analysis",
+		model = 3997999,
+		text = {
+			en = "Rod of Analysis",
+		},
+	},
 [500844] = {
 		readable = "Portal to K'aresh",
 		model = 3540722,
@@ -682,6 +710,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Портал в К'ареш",
 			cn = "通往卡雷什的传送门",
 			tw = "凱瑞西傳送門",
+		},
+	},
+[500871] = {
+		readable = "Black Blood Shipment",
+		model = 5758936,
+		text = {
+			en = "Black Blood Shipment",
 		},
 	},
 [502375] = {
@@ -905,6 +940,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "粗製濫造的袋子",
 		},
 	},
+[502891] = {
+		readable = "Empty Crate",
+		model = 1694525,
+		text = {
+			en = "Empty Crate",
+		},
+	},
 [502893] = {
 		readable = "First Half of Noggenfogger's Journal",
 		model = 936411,
@@ -920,6 +962,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Первая половина дневника Гогельмогеля",
 			cn = "马林·诺格弗格日记的前半本",
 			tw = "諾格弗格的日誌(前半)",
+		},
+	},
+[502901] = {
+		readable = "Rod of Activation",
+		model = 3997999,
+		text = {
+			en = "Rod of Activation",
 		},
 	},
 [502902] = {
@@ -1022,6 +1071,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Потерянный наряд на работу",
 			cn = "错放的工作指令",
 			tw = "遺落的訂單",
+		},
+	},
+[502959] = {
+		readable = "Unstable Energy Matrix",
+		model = 6159176,
+		text = {
+			en = "Unstable Energy Matrix",
+		},
+	},
+[502960] = {
+		readable = "Shadowguard Energy Reserves",
+		model = 5917539,
+		text = {
+			en = "Shadowguard Energy Reserves",
+		},
+	},
+[502991] = {
+		readable = "Reshii Ribbons",
+		model = 6404182,
+		text = {
+			en = "Reshii Ribbons",
 		},
 	},
 [502995] = {
@@ -1363,6 +1433,19 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "工具箱",
 		},
 	},
+[503745] = {
+		readable = "Heat-Beater 2001",
+		text = {
+			en = "Heat-Beater 2001",
+		},
+	},
+[503797] = {
+		readable = "A Dimmed Crystal",
+		model = 6026258,
+		text = {
+			en = "A Dimmed Crystal",
+		},
+	},
 [503823] = {
 		readable = "Mailroom Distribution",
 		model = 3920034,
@@ -1684,6 +1767,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "裂開的全息鑰匙",
 		},
 	},
+[504639] = {
+		readable = "Overcharged Manacell",
+		model = 5928068,
+		text = {
+			en = "Overcharged Manacell",
+		},
+	},
+[504645] = {
+		readable = "Vault Seal",
+		model = 6224354,
+		text = {
+			en = "Vault Seal",
+		},
+	},
+[504666] = {
+		readable = "Cauldron",
+		model = 6036466,
+		text = {
+			en = "Cauldron",
+		},
+	},
 [504669] = {
 		readable = "Mouthwash Bottle",
 		text = {
@@ -1731,6 +1835,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Деревянная бочка",
 			cn = "木桶",
 			-- TODO: tw = "",
+		},
+	},
+[504769] = {
+		readable = "Void Gate",
+		model = 6224353,
+		text = {
+			en = "Void Gate",
 		},
 	},
 [504788] = {
@@ -1953,6 +2064,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "嵌滿藤壺的箱子",
 		},
 	},
+[505577] = {
+		readable = "Religious Leaflet",
+		model = 5975118,
+		text = {
+			en = "Religious Leaflet",
+		},
+	},
 [505680] = {
 		readable = "Animatronic Gear",
 		model = 2067157,
@@ -2004,6 +2122,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "鍍金儲物箱",
 		},
 	},
+[506504] = {
+		readable = "Hastily Packed Belongings",
+		model = 6075563,
+		text = {
+			en = "Hastily Packed Belongings",
+		},
+	},
 [506525] = {
 		readable = "Plundered Artifacts",
 		model = 5689833,
@@ -2019,6 +2144,41 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Награбленные артефакты",
 			cn = "掠夺的神器",
 			tw = "搜刮來的神器",
+		},
+	},
+[506539] = {
+		readable = "Weapon Rack",
+		model = 5975141,
+		text = {
+			en = "Weapon Rack",
+		},
+	},
+[506541] = {
+		readable = "Twilight Banner",
+		model = 5975114,
+		text = {
+			en = "Twilight Banner",
+		},
+	},
+[506592] = {
+		readable = "Abductor Gate",
+		model = 6210893,
+		text = {
+			en = "Abductor Gate",
+		},
+	},
+[506623] = {
+		readable = "Twilight's Blade Supplies",
+		model = 5975169,
+		text = {
+			en = "Twilight's Blade Supplies",
+		},
+	},
+[506624] = {
+		readable = "Profane Knowledge",
+		model = 5975146,
+		text = {
+			en = "Profane Knowledge",
 		},
 	},
 [506640] = {
@@ -2053,6 +2213,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Зарытое сокровище",
 			cn = "埋藏的宝藏",
 			tw = "地底藏寶",
+		},
+	},
+[506721] = {
+		readable = "Pterrordax Egg",
+		model = 1706432,
+		text = {
+			en = "Pterrordax Egg",
 		},
 	},
 [507026] = {
@@ -2358,6 +2525,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "日祝弩砲",
 		},
 	},
+[507956] = {
+		readable = "Phase Bomb",
+		model = 5928068,
+		text = {
+			en = "Phase Bomb",
+		},
+	},
 [507966] = {
 		readable = "Profane Research",
 		model = 6025931,
@@ -2373,6 +2547,20 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Оккультные исследования",
 			cn = "渎神的研究报告",
 			tw = "褻瀆研究",
+		},
+	},
+[508124] = {
+		readable = "Phase Rift",
+		model = 1624366,
+		text = {
+			en = "Phase Rift",
+		},
+	},
+[508145] = {
+		readable = "S.P.H.E.R.E.",
+		model = 6159176,
+		text = {
+			en = "S.P.H.E.R.E.",
 		},
 	},
 [508350] = {
@@ -2443,6 +2631,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "哈拉尼爾傳家寶",
 		},
 	},
+[508414] = {
+		readable = "Lightbloom Spreader",
+		model = 511490,
+		text = {
+			en = "Lightbloom Spreader",
+		},
+	},
 [508705] = {
 		readable = "Lena's Stein",
 		model = 2918348,
@@ -2508,6 +2703,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Выброшенная батарея",
 			cn = "丢弃的电池",
 			tw = "丟棄的電池",
+		},
+	},
+[508743] = {
+		readable = "Rotting Refuse",
+		model = 4238921,
+		text = {
+			en = "Rotting Refuse",
 		},
 	},
 [509426] = {
@@ -2611,6 +2813,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "下水道乳酪",
 		},
 	},
+[509555] = {
+		readable = "Lightfrenzy Spore-Pod",
+		model = 6055086,
+		text = {
+			en = "Lightfrenzy Spore-Pod",
+		},
+	},
 [509560] = {
 		readable = "Barrel of Fireworks",
 		model = 198273,
@@ -2644,6 +2853,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			cn = "安德麦正宗烹饪法指南",
 			tw = "道地幽坑城料理指南",
 		},
+[509568] = {
+		readable = "Unstable Collector",
+		model = 5928062,
+		text = {
+			en = "Unstable Collector",
+		},
+	},
 	},
 })
 do ObjectDB[objectID] = objectData; end

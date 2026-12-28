@@ -1,3 +1,23 @@
+-- #if FOREVER
+createLocalizationString({
+	readable = "Review an older character record before merging its saved progress into your current character.",
+	constant = "ACCOUNT_MANAGEMENT_MERGE_CHARACTER_DESC",
+	export = true,
+	text = {
+		en = "Review an older character record before merging its saved progress into your current character.",
+		de = "Prüfe einen älteren Charaktereintrag, bevor du dessen Fortschritt mit dem deines aktuellen Charakters zusammenführst.",	-- TODO: verify it.
+		es = "Revisa un registro anterior antes de combinar su progreso guardado con el de tu personaje actual.",	-- TODO: verify it.
+		mx = "Revisa un registro anterior antes de combinar su progreso guardado con el de tu personaje actual.",	-- TODO: verify it.
+		fr = "Vérifiez les anciennes données d’un personnage avant de les fusionner avec la progression de votre personnage actuel.",	-- TODO: verify it.
+		it = "Controlla i dati precedenti di un personaggio prima di unirne i progressi salvati a quelli del personaggio attuale.",	-- TODO: verify it.
+		ko = "이전 캐릭터 기록을 확인한 후 저장된 진행 상황을 현재 캐릭터에 병합합니다.",	-- TODO: verify it.
+		pt = "Confira um registro anterior antes de mesclar o progresso salvo com o do personagem atual.",	-- TODO: verify it.
+		ru = "Проверьте старую запись персонажа перед объединением сохранённого прогресса с прогрессом текущего персонажа.",	-- TODO: verify it.
+		cn = "查看旧角色记录，确认后将已保存的进度合并到当前角色。",	-- TODO: verify it.
+		tw = "檢視舊角色的紀錄，確認後將進度合併到目前的角色。",	-- TODO: verify it.
+	},
+})
+-- #else
 createLocalizationString({
 	readable = "Click here to initiate a process to merge old data from your current character's old server. This will merge most of the larger cached tables. (Spells, Quests, Flight Paths, Exploration, etc)",
 	constant = "ACCOUNT_MANAGEMENT_MERGE_CHARACTER_DESC",
@@ -16,3 +36,4 @@ createLocalizationString({
 		tw = "點擊此處，將目前角色舊伺服器上的舊資料合併至目前角色。這會合併大部分較大的快取資料表（法術、任務、飛行路線、探索等）。",
 	},
 })
+-- #endif

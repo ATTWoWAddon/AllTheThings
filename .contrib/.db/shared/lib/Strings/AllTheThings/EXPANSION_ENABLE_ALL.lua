@@ -6,7 +6,7 @@ createLocalizationString({
 		en = "Enable All",
 		de = "Alle aktivieren",
 		es = "Habilitar Todo",
-		-- TODO: mx = "",
+		mx = "Activar todo",	-- TODO: verify it.
 		fr = "Activer Tout",
 		it = "Abilita Tutto",
 		ko = "모두 활성화",

@@ -507,6 +507,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "雷霆妖術面具",
 		},
 	},
+[672821] = {
+		readable = "Relic of the Fang",
+		model = 201095,
+		text = {
+			en = "Relic of the Fang",
+			de = "Relikt des Fangzahns",
+			es = "Reliquia del colmillo",
+			mx = "Reliquia del colmillo",
+			fr = "Relique du Croc",
+			-- TODO: it = "",
+			ko = "송곳니의 성물",
+			pt = "Relíquia da Presa",
+			ru = "Реликвия клыка",
+			cn = "尖牙圣物",
+			tw = "尖牙聖物",
+		},
+	},
 [673085] = {
 		readable = "Tarantula Egg",
 		model = 200974,
@@ -522,6 +539,40 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Яйцо тарантула",
 			cn = "狼蛛卵",
 			tw = "狼蛛卵",
+		},
+	},
+[673093] = {
+		readable = "Relic of the Claw",
+		model = 201095,
+		text = {
+			en = "Relic of the Claw",
+			de = "Relikt der Klaue",
+			es = "Reliquia de la garra",
+			mx = "Reliquia de la garra",
+			fr = "Relique de la Griffe",
+			-- TODO: it = "",
+			ko = "발톱의 성물",
+			pt = "Relíquia da Garra",
+			ru = "Реликвия когтя",
+			cn = "利爪圣物",
+			tw = "利爪聖物",
+		},
+	},
+[673094] = {
+		readable = "Relic of the Silent Shadow",
+		model = 201095,
+		text = {
+			en = "Relic of the Silent Shadow",
+			de = "Relikt des stillen Schattens",
+			es = "Reliquia de la sombra silenciosa",
+			mx = "Reliquia de la sombra silenciosa",
+			fr = "Relique de l’ombre furtive",
+			-- TODO: it = "",
+			ko = "고요한 어둠의 성물",
+			pt = "Relíquia da Sombra Silenciosa",
+			ru = "Реликвия тихой тени",
+			cn = "静影圣物",
+			tw = "寂靜暗影聖物",
 		},
 	},
 [673101] = {
@@ -675,11 +726,11 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 		},
 	},
 [673385] = {
-		readable = "Grain Sack",
+		readable = "Blackrock Supplies",
 		model = 199100,
 		ignorewowhead = true,
 		text = {
-			en = "Grain Sack",
+			en = "Blackrock Supplies",
 			-- TODO: de = "",
 			-- TODO: es = "",
 			-- TODO: mx = "",
@@ -688,7 +739,7 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ko = "",
 			-- TODO: pt = "",
 			-- TODO: ru = "",
-			-- TODO: cn = "",
+			cn = "黑石补给品",
 			-- TODO: tw = "",
 		},
 	},
@@ -707,6 +758,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Оружейная стойка",
 			cn = "武器架",
 			tw = "武器架",
+		},
+	},
+[673394] = {
+		readable = "Great Cat Spirit Statue",
+		model = 126171,
+		text = {
+			en = "Great Cat Spirit Statue",
+			de = "Statue des großen Katzengeists",
+			es = "Estatua de gran espíritu felino",
+			mx = "Estatua de gran espíritu felino",
+			fr = "Statue d’esprit du Grand félin",
+			-- TODO: it = "",
+			ko = "거대한 살쾡이의 혼 조각상",
+			pt = "Estátua do Espírito do Grande Felino",
+			ru = "Статуя духа Великой Кошки",
+			cn = "巨豹之灵雕像",
+			-- TODO: tw = "",
 		},
 	},
 [673399] = {
@@ -897,6 +965,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "蛇之庫藏",
 		},
 	},
+[673725] = {
+		readable = "Dreambound Cache",
+		model = 219372,
+		text = {
+			en = "Dreambound Cache",
+		},
+	},
 [673863] = {
 		readable = "Ossified Relic",
 		model = 6153817,
@@ -963,6 +1038,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: ru = "",
 			-- TODO: cn = "",
 			tw = "隱密藏匿物",
+		},
+	},
+[674213] = {
+		readable = "Stolen Artifacts",
+		model = 6379069,
+		text = {
+			en = "Stolen Artifacts",
 		},
 	},
 [675629] = {
@@ -1689,6 +1771,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "結實的箱子",
 		},
 	},
+[676747] = {
+		readable = "Mislaid Treasure",
+		text = {
+			en = "Mislaid Treasure",
+		},
+	},
 [676759] = {
 		readable = "Sturdy Chest",
 		text = {
@@ -1735,6 +1823,12 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Прочный сундук",
 			cn = "坚固宝箱",
 			tw = "結實的箱子",
+		},
+	},
+[677411] = {
+		readable = "Mislaid Treasure",
+		text = {
+			en = "Mislaid Treasure",
 		},
 	},
 [677414] = {
@@ -1970,6 +2064,27 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: cn = "",
 			-- TODO: tw = "",
 		},
+[679038] = {
+		readable = "Mural",
+		model = 7498516,
+		text = {
+			en = "Mural",
+		},
+[679039] = {
+		readable = "Mural",
+		model = 7498518,
+		text = {
+			en = "Mural",
+		},
+[679040] = {
+		readable = "Mural",
+		model = 7498517,
+		text = {
+			en = "Mural",
+		},
+	},
+	},
+	},
 	},
 })
 do ObjectDB[objectID] = objectData; end

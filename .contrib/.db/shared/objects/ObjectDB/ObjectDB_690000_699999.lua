@@ -168,6 +168,24 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "垃圾堆",
 		},
 	},
+[694801] = {
+		readable = "Winter Veil Gift",
+		icon = 133202,
+		model = 199607,
+		text = {
+			en = "Winter Veil Gift",
+			-- TODO: de = "",
+			-- TODO: es = "",
+			mx = "Obsequio del Festival de Invierno",
+			-- TODO: fr = "",
+			-- TODO: it = "",
+			-- TODO: ko = "",
+			-- TODO: pt = "",
+			-- TODO: ru = "",
+			-- TODO: cn = "",
+			-- TODO: tw = "",
+		},
+	},
 [694821] = {
 		readable = "Cozy Fire",
 		model = 198197,
@@ -388,6 +406,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			ru = "Винтовка Камнегорна",
 			cn = "石砧的步枪",
 			tw = "石砧的步槍",
+		},
+	},
+[696084] = {
+		readable = "Small Trunk",
+		model = 5128194,
+		text = {
+			en = "Small Trunk",
 		},
 	},
 [696116] = {

@@ -48,10 +48,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				558,	-- Jaina's Autograph [Alliance - Human] (removed)
 				4822,	-- You Scream, I Scream... [Alliance - Human] (removed)
 			},
-			providers = {
-				{ "i", 18598 },	-- Human Orphan Whistle
-				{ "n", 14305 },	-- Human Orphan
-			},
+			qg = 14305,	-- Human Orphan
+			qs = 18598,	-- Human Orphan Whistle (QS!)
 			coords = {
 				{ 47.2, 38.4, STORMWIND_CITY },	-- Orphan Matron Nightingale
 			},
@@ -67,10 +65,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				925,	-- Cairne's Hoofprint [Horde - Orc] (removed)
 				915,	-- You Scream, I Scream... [Horde - Orc] (removed)
 			},
-			providers = {
-				{ "i", 18597 },	-- Orcish Orphan Whistle
-				{ "n", 14444 },	-- Orcish Orphan
-			},
+			qg = 14444,	-- Orcish Orphan
+			qs = 18597,	-- Orcish Orphan Whistle (QS!)
 			coords = {
 				{ 70.8, 25.6, ORGRIMMAR },	-- Orphan Matron Battlewail
 			},
@@ -87,10 +83,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				911,	-- Gateway to the Frontier [Horde - Orc] (removed)
 				1800,	-- Lordaeron Throne Room [Horde - Orc] (removed)
 			},
-			providers = {
-				{ "i", 18597 },	-- Orcish Orphan Whistle
-				{ "n", 14444 },	-- Orcish Orphan
-			},
+			qg = 14444,	-- Orcish Orphan
+			qs = 18597,	-- Orcish Orphan Whistle (QS!)
 			timeline = { ADDED_1_4_0 },
 			maps = { THUNDER_BLUFF },
 			races = HORDE_ONLY,
@@ -105,9 +99,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 			},
 		}),
 		q(1468, {	-- Children's Week [Alliance - Human - START]
-			providers = {
-				{ "n", 14450 },	-- Orphan Matron Nightingale
-			},
+			qg = 14450,	-- Orphan Matron Nightingale
 			coords = {
 				{ 47.4, 38.6, STORMWIND_CITY },	-- Orphan Matron Nightingale
 			},
@@ -117,9 +109,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 			lvl = 10,
 		}),
 		q(172, {	-- Children's Week [Horde - Orc - START]
-			providers = {
-				{ "n", 14451 },	-- Orphan Matron Battlewail
-			},
+			qg = 14451,	-- Orphan Matron Battlewail
 			coords = {
 				{ 70.8, 25.6, ORGRIMMAR },	-- Orphan Matron Battlewail
 			},
@@ -133,10 +123,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(910, {	-- Down at the Docks [Horde - Orc] (removed)
 			sourceQuest = 172,	-- Children's Week [Horde - Orc]
-			providers = {
-				{ "i", 18597 },	-- Orcish Orphan Whistle
-				{ "n", 14444 },	-- Orcish Orphan
-			},
+			qg = 14444,	-- Orcish Orphan
+			qs = 18597,	-- Orcish Orphan Whistle (QS!)
 			timeline = { ADDED_1_4_0 },
 			maps = { THE_BARRENS },
 			races = HORDE_ONLY,
@@ -151,10 +139,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(911, {	-- Gateway to the Frontier [Horde - Orc] (removed)
 			sourceQuest = 172,	-- Children's Week [Horde - Orc]
-			providers = {
-				{ "i", 18597 },	-- Orcish Orphan Whistle
-				{ "n", 14444 },	-- Orcish Orphan
-			},
+			qg = 14444,	-- Orcish Orphan
+			qs = 18597,	-- Orcish Orphan Whistle (QS!)
 			timeline = { ADDED_1_4_0 },
 			maps = { THE_BARRENS },
 			races = HORDE_ONLY,
@@ -172,10 +158,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				1479,	-- The Bough of the Eternals [Alliance - Human] (removed)
 				1558,	-- The Stonewrought Dam [Alliance - Human] (removed)
 			},
-			providers = {
-				{ "i", 18598 },	-- Human Orphan Whistle
-				{ "n", 14305 },	-- Human Orphan
-			},
+			qg = 14305,	-- Human Orphan
+			qs = 18598,	-- Human Orphan Whistle (QS!)
 			timeline = { ADDED_1_4_0 },
 			maps = { DUSTWALLOW_MARSH },
 			races = ALLIANCE_ONLY,
@@ -191,10 +175,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(1800, {	-- Lordaeron Throne Room [Horde - Orc] (removed)
 			sourceQuest = 172,	-- Children's Week [Horde - Orc]
-			providers = {
-				{ "i", 18597 },	-- Orcish Orphan Whistle
-				{ "n", 14444 },	-- Orcish Orphan
-			},
+			qg = 14444,	-- Orcish Orphan
+			qs = 18597,	-- Orcish Orphan Whistle (QS!)
 			timeline = { ADDED_1_4_0 },
 			maps = { UNDERCITY },
 			races = HORDE_ONLY,
@@ -208,10 +190,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(1687, {	-- Spooky Lighthouse [Alliance - Human] (removed)
 			sourceQuest = 1468,	-- Children's Week [Alliance - Human]
-			providers = {
-				{ "i", 18598 },	-- Human Orphan Whistle
-				{ "n", 14305 },	-- Human Orphan
-			},
+			qg = 14305,	-- Human Orphan
+			qs = 18598,	-- Human Orphan Whistle (QS!)
 			timeline = { ADDED_1_4_0 },
 			maps = { WESTFALL },
 			races = ALLIANCE_ONLY,
@@ -226,10 +206,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(1479, {	-- The Bough of the Eternals [Alliance - Human] (removed)
 			sourceQuest = 1468,	-- Children's Week [Alliance - Human]
-			providers = {
-				{ "i", 18598 },	-- Human Orphan Whistle
-				{ "n", 14305 },	-- Human Orphan
-			},
+			qg = 14305,	-- Human Orphan
+			qs = 18598,	-- Human Orphan Whistle (QS!)
 			timeline = { ADDED_1_4_0 },
 			maps = { DARNASSUS },
 			races = ALLIANCE_ONLY,
@@ -243,10 +221,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 		}),
 		q(1558, {	-- The Stonewrought Dam [Alliance - Human] (removed)
 			sourceQuest = 1468,	-- Children's Week [Alliance - Human]
-			providers = {
-				{ "i", 18598 },	-- Human Orphan Whistle
-				{ "n", 14305 },	-- Human Orphan
-			},
+			qg = 14305,	-- Human Orphan
+			qs = 18598,	-- Human Orphan Whistle (QS!)
 			timeline = { ADDED_1_4_0 },
 			maps = { LOCH_MODAN },
 			races = ALLIANCE_ONLY,
@@ -264,10 +240,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				1479,	-- The Bough of the Eternals [Alliance - Human] (removed)
 				1558,	-- The Stonewrought Dam [Alliance - Human] (removed)
 			},
-			providers = {
-				{ "i", 18598 },	-- Human Orphan Whistle
-				{ "n", 14305 },	-- Human Orphan
-			},
+			qg = 14305,	-- Human Orphan
+			qs = 18598,	-- Human Orphan Whistle (QS!)
 			timeline = { ADDED_1_4_0 },
 			maps = { STORMWIND_CITY },
 			races = ALLIANCE_ONLY,
@@ -289,10 +263,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.CHILDRENS_WEEK, n(CHILDRENS_WEEK_HEADER, 
 				911,	-- Gateway to the Frontier [Horde - Orc] (removed)
 				1800,	-- Lordaeron Throne Room [Horde - Orc] (removed)
 			},
-			providers = {
-				{ "i", 18597 },	-- Orcish Orphan Whistle
-				{ "n", 14444 },	-- Orcish Orphan
-			},
+			qg = 14444,	-- Orcish Orphan
+			qs = 18597,	-- Orcish Orphan Whistle (QS!)
 			timeline = { ADDED_1_4_0 },
 			maps = { ORGRIMMAR },
 			races = HORDE_ONLY,

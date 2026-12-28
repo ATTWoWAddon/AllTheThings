@@ -8,9 +8,9 @@ createLocalizationString({
 		es = "Secretos",
 		mx = "Secretos",
 		-- TODO: fr = "",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
+		it = "Segreti",	-- TODO: verify it.
+		ko = "비밀",	-- TODO: verify it.
+		pt = "Segredos",	-- TODO: verify it.
 		ru = "Секреты",
 		cn = "解密",
 		tw = "秘密",

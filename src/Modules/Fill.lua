@@ -78,7 +78,7 @@ local function DetermineRecipeOutputGroups(group, FillData)
 	local craftedItems = FillData.CraftedItems
 
 	local recipeMod = recipeID / RECIPEMOD_THRESHOLD
-	local craftedItemID = info[1];
+	local craftedItemID = app.UnpackReagent(info);
 	if craftedItemID and not craftedItems[craftedItemID]
 		and not craftedItems[craftedItemID + recipeMod] and skipLevel > 1 then
 		craftedItems[craftedItemID + recipeMod] = true
@@ -146,8 +146,8 @@ local FillFunctions = {
 		local groups = {};
 		-- find recipe(s) which creates this item
 		for recipeID,info in pairs(itemRecipes) do
-			craftedItemID = info[1];
-			-- app.PrintDebug(app:RawSearchLink("itemID",itemID),"x",info[2],"=>",app:RawSearchLink("itemID",craftedItemID),"via",app:RawSearchLink("spellID",recipeID));
+			craftedItemID = app.UnpackReagent(info);
+			-- app.PrintDebug(app:RawSearchLink("itemID",itemID),"x",info % 10000,"=>",app:RawSearchLink("itemID",craftedItemID),"via",app:RawSearchLink("spellID",recipeID));
 			if craftedItemID and not craftableItemIDs[craftedItemID] and (expandedNesting or not craftedItems[craftedItemID]) then
 				-- app.PrintDebug("recipeID",recipeID);
 				recipe = SearchForObject("recipeID",recipeID,"key") or app.CreateRecipe(recipeID)
@@ -523,9 +523,41 @@ local function FillGroupDirect(group, FillData, doDGU)
 		end
 	end
 end
+-- Things the player chose to never fill in tooltips (the 'Fill:TooltipIgnore' setting), as "key:value" text such as
+-- "item:12345, currency:1166": each becomes [keyID..":"..value] = true, e.g. ["itemID:12345"] = true
+local TooltipIgnored
+local function ParseTooltipIgnore(text)
+	local ignored = {}
+	if type(text) == "string" then
+		for prefix, value in text:gmatch("([%a_]+)%s*:%s*(%d+)") do
+			prefix = prefix:lower():gsub("id$", "")
+			ignored[prefix .. "ID:" .. value] = true
+		end
+	end
+	return ignored
+end
+local function IsTooltipIgnored(group)
+	local key = group.key
+	if not key then return end
+	local value = group[key]
+	return value and TooltipIgnored[key .. ":" .. value]
+end
+app.AddEventHandler("OnStartup", function()
+	local settings = app.Settings
+	TooltipIgnored = ParseTooltipIgnore(settings and settings.GetTooltipSetting and settings:GetTooltipSetting("Fill:TooltipIgnore"))
+	app.AddEventHandler("Settings.OnSet", function(container, key, value)
+		if key == "Fill:TooltipIgnore" then
+			TooltipIgnored = ParseTooltipIgnore(value)
+		end
+	end)
+end)
+api.ParseTooltipIgnore = ParseTooltipIgnore
 local function SkipFillingGroup(group, FillData)
 	local skipFill = group.skipFull
 	if skipFill then return true end
+
+	-- the player chose to never fill this Thing in tooltips
+	if FillData.InTooltip and TooltipIgnored and IsTooltipIgnored(group) then return true end
 
 	skipFill = group.skipFill
 	if (skipFill and FillData.InMinilist) or skipFill == 2 then return true; end
@@ -692,6 +724,7 @@ local function FillGroups(group, options)
 		-- CurrentLayer = 0,	-- debugging
 		InWindow = groupWindow and true or nil,
 		InMinilist = groupWindow and groupWindow.Suffix == "MiniList" and true or nil,
+		InTooltip = not groupWindow and not (options and options.Fillers) or nil,
 		-- TODO: Fillers can provide context requirements for themselves to be utilized for a given
 		-- fill operation.
 		-- i.e. provided the Root/Window/Instance/Combat -- the Filler may return that it should not be included

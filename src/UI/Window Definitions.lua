@@ -150,7 +150,15 @@ local function GetCatalystIcon(data, iconOnly)
 		return L[iconOnly and "CATALYST_ICON" or "CATALYST_TEXT"];
 	end
 end
+-- The legend reserves texture index zero for content unavailable to this
+-- character. Quest tooltips also use it when listing related quests.
+app.UI.UnavailableOnCharacterIcon = "|T" .. L.UNOBTAINABLE_ITEM_TEXTURES[0] .. ":0|t"
 local function GetCollectibleIcon(data, iconOnly)
+	if data.isOneTimeQuestUnavailable then
+		if iconOnly then return app.UI.UnavailableOnCharacterIcon end
+		-- Before the Parser exports this label, indexing L would cache UNKNOWN.
+		return rawget(L, "QUEST_UNAVAILABLE_ON_CHARACTER") or "Unavailable to this character"
+	end
 	if data.collectible then
 		local collected = data.collected
 		if not collected and data.collectedwarband then
@@ -161,7 +169,7 @@ local function GetCollectibleIcon(data, iconOnly)
 end
 local function GetCostIconForRow(data, iconOnly)
 	-- cost only if itself is a cost
-	if data.isCost or data.isOwnedCost or (data.progress == data.total and data.costTotal > 0) then
+	if data.isCost or data.isOwnedCost or (data.progress == data.total and (data.costTotal or 0) > 0) then
 		return L[iconOnly and "COST_ICON" or "COST_TEXT"];
 	end
 end
@@ -187,6 +195,18 @@ local function GetIndicatorIcon(group)
 	end
 	return GetUnobtainableTexture(group);
 end
+-- Bounty (marks a Thing which players are asked to report on; uses the Bounty window's icon)
+local BountyIcon, BountyText
+local function GetBountyIcon(data, iconOnly)
+	if data.isBounty then
+		if not BountyIcon then
+			local header = app.CreateCustomHeader(app.HeaderConstants.UI_BOUNTY_WINDOW)
+			BountyIcon = "|T" .. (header and header.icon or 236188) .. ":0|t"
+			BountyText = BountyIcon .. " |cffdedade" .. (L.BOUNTY or "Bounty") .. "|r"
+		end
+		return iconOnly and BountyIcon or BountyText
+	end
+end
 local function GetReagentIcon(data, iconOnly)
 	if data.filledReagent then
 		return L[iconOnly and "REAGENT_ICON" or "REAGENT_TEXT"];
@@ -194,7 +214,7 @@ local function GetReagentIcon(data, iconOnly)
 end
 local function GetUpgradeIconForRow(data, iconOnly)
 	-- upgrade only for filled groups, or if itself is an upgrade
-	if data.isUpgrade or (data.progress == data.total and data.upgradeTotal > 0) then
+	if data.isUpgrade or (data.progress == data.total and (data.upgradeTotal or 0) > 0) then
 		return L[iconOnly and "UPGRADE_ICON" or "UPGRADE_TEXT"];
 	end
 end
@@ -285,6 +305,12 @@ local function GetProgressTextForRow(data, forceTracking)
 		end
 	end
 
+	-- Bounty
+	icon = GetBountyIcon(data, true)
+	if icon then
+		__Text[#__Text + 1] = icon
+	end
+
 	return app.TableConcat(__Text, nil, "", " ");
 end
 local function GetProgressTextForTooltip(data)
@@ -324,9 +350,9 @@ local function GetProgressTextForTooltip(data)
 			__Text[#__Text + 1] = stateIcon
 		end
 	end
-	-- Container
-	local isContainer = data.isContainer
-	if isContainer then
+	-- After a chain redraw the account setting can make the quest look
+	-- collectible again. A single remaining reward still needs its count.
+	if data.isContainer or (data.total == 1 and data.isOneTimeQuestUnavailable) then
 		__Text[#__Text + 1] = GetProgressColorText(data.progress or 0, data.total)
 	end
 
@@ -336,6 +362,12 @@ local function GetProgressTextForTooltip(data)
 		if stateIcon then
 			__Text[#__Text + 1] = stateIcon
 		end
+	end
+
+	-- Bounty
+	icon = GetBountyIcon(data, iconOnly)
+	if icon then
+		__Text[#__Text + 1] = icon
 	end
 
 	return app.TableConcat(__Text, nil, "", " ");
@@ -647,11 +679,41 @@ app.AddEventHandler("OnRefreshComplete", function()
 end, true)
 
 -- Expand / Collapse Functions
-local HeaderSkipKeys = {
-	[app.HeaderConstants.ZONE_DROPS] = true,
-	[app.HeaderConstants.COMMON_BOSS_DROPS] = true,
-	[app.HeaderConstants.HOLIDAYS] = true,
+-- Headers which stay collapsed when a list expands, unless their own setting says to expand them too
+local HeaderSkipSettings = {};
+for name,setting in pairs({
+	ACHIEVEMENTS = "Expand:Achievements",
+	COMMON_BOSS_DROPS = "Expand:CommonBossDrops",
+	EXPLORATION = "Expand:Exploration",
+	FACTIONS = "Expand:Factions",
+	HOLIDAYS = "Expand:Holidays",
+	PROFESSIONS = "Expand:Professions",
+	PET_BATTLES = "Expand:BattlePets",
+	QUESTS = "Expand:Quests",
+	RARES = "Expand:Rares",
+	VENDORS = "Expand:Vendors",
+	ZONE_DROPS = "Expand:ZoneDrops",
+}) do
+	local headerID = rawget(app.HeaderConstants, name)
+	if headerID then HeaderSkipSettings[headerID] = setting end
+end
+-- (zones list their Battle Pets under the Battle Pets filter as well)
+local FilterSkipSettings = {
+	[101] = "Expand:BattlePets",
 };
+local ExpandHeaderSettings = {};
+for _,setting in pairs(HeaderSkipSettings) do ExpandHeaderSettings[setting] = true end
+for _,setting in pairs(FilterSkipSettings) do ExpandHeaderSettings[setting] = true end
+local HeaderSkipKeys, FilterSkipKeys = {}, {};
+local function UpdateHeaderSkipKeys()
+	local GetTooltipSetting = app.Settings.GetTooltipSetting
+	for id,setting in pairs(HeaderSkipSettings) do
+		HeaderSkipKeys[id] = not GetTooltipSetting(app.Settings, setting) or nil
+	end
+	for id,setting in pairs(FilterSkipSettings) do
+		FilterSkipKeys[id] = not GetTooltipSetting(app.Settings, setting) or nil
+	end
+end
 local ObjectSkipKeys = {
 	[375368] = true,	-- Creation Catalyst Console
 	[382621] = true,	-- Revival Catalyst Console
@@ -667,6 +729,7 @@ end
 local ShouldSkipAutoExpandForKey = setmetatable({
 	def_headerID = function(group) return HeaderSkipKeys[group.headerID]; end,
 	def_objectID = function(group) return ObjectSkipKeys[group.objectID]; end,
+	def_filterID = function(group) return FilterSkipKeys[group.filterID]; end,
 	-- Item/Difficulty as Headers should not expand
 	itemID = app.ReturnTrue,
 	def_difficultyID = function(group)
@@ -708,17 +771,23 @@ app.AddEventHandler("Settings.OnSet", function(container,key,val)
 	if key == "Expand:Difficulty" then
 		ShouldSkipAutoExpandForKey.difficultyID = val and ShouldSkipAutoExpandForKey.def_difficultyID or nil
 	elseif key == "Expand:MiniList" then
+		DoExpansion = val
 		ShouldSkipAutoExpandForKey.headerID = val and ShouldSkipAutoExpandForKey.def_headerID or nil
 		ShouldSkipAutoExpandForKey.objectID = val and ShouldSkipAutoExpandForKey.def_objectID or nil
+		ShouldSkipAutoExpandForKey.filterID = val and ShouldSkipAutoExpandForKey.def_filterID or nil
+	elseif ExpandHeaderSettings[key] then
+		UpdateHeaderSkipKeys()
 	end
 end)
 app.AddEventHandler("OnLoad", function()
+	UpdateHeaderSkipKeys()
 	local doDiffExpand = app.Settings:GetTooltipSetting("Expand:Difficulty")
 	ShouldSkipAutoExpandForKey.difficultyID = doDiffExpand and ShouldSkipAutoExpandForKey.def_difficultyID or nil
 
 	DoExpansion = app.Settings:GetTooltipSetting("Expand:MiniList")
 	ShouldSkipAutoExpandForKey.headerID = DoExpansion and ShouldSkipAutoExpandForKey.def_headerID or nil
 	ShouldSkipAutoExpandForKey.objectID = DoExpansion and ShouldSkipAutoExpandForKey.def_objectID or nil
+	ShouldSkipAutoExpandForKey.filterID = DoExpansion and ShouldSkipAutoExpandForKey.def_filterID or nil
 end)
 -- Returns true if any subgroup of the provided group is currently expanded, otherwise nil
 local function HasExpandedSubgroup(group)
@@ -827,7 +896,7 @@ local PortaitSettingsCache = setmetatable({}, {__index = app.ReturnTrue });
 local function SetPortraitIcon(self, data)
 	local icon = data.icon;
 	-- Quests started by an item show that item's icon rather than the quest giver's portrait
-	if PortaitSettingsCache.ALL and (not icon or PortaitSettingsCache[data.key]) and not (icon and data.qss) then
+	if PortaitSettingsCache.ALL and (not icon or PortaitSettingsCache[data.key]) and not (icon and (data.qs or data.qss)) then
 		local displayID = app.GetDisplayID(data);
 		if displayID then
 			if self.context ~= "displayID" or self.texture ~= displayID then
@@ -915,11 +984,15 @@ local function SetPortraitIcon(self, data)
 	end
 	return true
 end
-app.AddEventHandler("OnSettingsRefreshed", function()
+-- Caches the settings used to draw the rows. Filled on OnStartup as well: the settings are first refreshed
+-- (OnSettingsRefreshed) only once one changes, so the rows drawn after login would go without them until then
+local function CacheWindowSettings()
 	AdjustRowIndents = app.Settings:GetTooltipSetting("Adjust:RowIndents");
 	PortaitSettingsCache.ALL = app.Settings:GetTooltipSetting("IconPortraits");
 	PortaitSettingsCache.questID = app.Settings:GetTooltipSetting("IconPortraitsForQuests");
-end);
+end
+app.AddEventHandler("OnStartup", CacheWindowSettings)
+app.AddEventHandler("OnSettingsRefreshed", CacheWindowSettings)
 
 -- Row & Group Processing Functions
 local function CalculateRowBack(data)
@@ -941,7 +1014,6 @@ end
 local function SetRowData(self, row, data)
 	if row.ref ~= data then
 		-- New data, update everything
-		row.__ref = row.ref;
 		row.ref = data;
 		if not data then
 			row.back = 0;
@@ -1185,6 +1257,60 @@ local function HandleLeftClickDefault(self, reference, window)
 	end
 end
 
+-- Finds the deepest Auction House category which contains the item, as the path Auctionator names it, like
+-- "Armor/Leather/Hands". Nothing for items without a category (tabards aren't listed under Armor, for example).
+-- A category for the slot of the item goes first: cloaks have their own, next to the one for all Cloth.
+-- Also returns whether the category is for that slot.
+local function GetAuctionCategoryPath(categories, parentFilters, classID, subClassID, inventoryType)
+	local otherPath;
+	for _,category in ipairs(categories) do
+		-- A sub category which shares the filters of its parent is only another way to show all of it
+		local filters, subCategories = category.filters, category.subCategories;
+		if filters and filters ~= parentFilters then
+			for _,filter in ipairs(filters) do
+				if filter.classID == classID and (not filter.subClassID or filter.subClassID == subClassID)
+					and (not filter.inventoryType or filter.inventoryType == inventoryType) then
+					local path, isSlot;
+					if subCategories then
+						path, isSlot = GetAuctionCategoryPath(subCategories, filters, classID, subClassID, inventoryType);
+					end
+					if path then
+						path = category.name .. "/" .. path;
+					else
+						path, isSlot = category.name, filter.inventoryType ~= nil;
+					end
+					if isSlot then return path, true; end
+					otherPath = otherPath or path;
+					break;
+				end
+			end
+		end
+	end
+	return otherPath, false;
+end
+
+-- Builds the Auctionator search for an item. Auctions of weapons and armor of Uncommon quality or better can have a random
+-- suffix like "of the Eagle", so these can't be searched by their exact name: their category and quality keep out
+-- other items (like the recipe to craft it) instead. Everything else is an exact search.
+local function CreateAuctionatorSearch(item)
+	local itemID = item.itemID;
+	local classID, subClassID = select(6, app.WOWAPI.GetItemInfoInstant(itemID));
+	-- Without a known quality, assume it can have a suffix
+	local quality = select(3, app.WOWAPI.GetItemInfo(itemID)) or item.q;
+	local isGear = classID == 2 or classID == 4;
+	if classID and (not isGear or (quality and quality < 2)) then
+		return { searchString = item.name, isExact = true };
+	end
+	return {
+		searchString = item.name,
+		isExact = false,
+		categoryKey = isGear and AuctionCategories and GetAuctionCategoryPath(AuctionCategories, nil, classID, subClassID,
+			C_Item and C_Item.GetItemInventoryTypeByID and C_Item.GetItemInventoryTypeByID(itemID)) or nil,
+		-- Bonus IDs (added in 6.0) can upgrade the quality of an item, so only the older versions can rely on it
+		quality = app.GameBuildVersion < 60000 and quality or nil,
+	};
+end
+
 local function HandleLeftClickShift(self, reference, window)
 	-- If we're at the Auction House
 	local isTSMOpen = TSM_API and TSM_API.IsUIVisible("AUCTION");
@@ -1220,19 +1346,28 @@ local function HandleLeftClickShift(self, reference, window)
 				app:ShowPopupDialogWithMultiLineEditBox(search, nil, rawget(L, "TSM_IMPORT_POPUP") or "Copy this to your TSM Import Group Popup");
 				return true;
 			elseif Auctionator and Auctionator.API and (AuctionatorShoppingFrame and (AuctionatorShoppingFrame:IsVisible() or count > 1)) then
-				-- Auctionator needs unique Item Names. Nothing else.
-				local uniqueNames = {}
+				-- Auctionator needs unique Item Names. Items which share a name share one search, which has to find all of them.
+				-- The searches keep the order of the rows. Older versions of Auctionator only take names.
+				local MultiSearchAdvanced = Auctionator.API.v1.MultiSearchAdvanced;
+				local searchByName, arr = {}, {};
 				for i=1,#missingItems do
-					local name = missingItems[i].name;
-					if name then uniqueNames[name] = 1; end
+					local item = missingItems[i];
+					local name = item.name;
+					if name then
+						local search = CreateAuctionatorSearch(item);
+						local other = searchByName[name];
+						if not other then
+							searchByName[name] = search;
+							arr[#arr + 1] = MultiSearchAdvanced and search or name;
+						else
+							other.isExact = other.isExact and search.isExact;
+							if other.categoryKey ~= search.categoryKey then other.categoryKey = nil; end
+							if other.quality ~= search.quality then other.quality = nil; end
+						end
+					end
 				end
 
-				-- Build the array of names.
-				local arr = {};
-				for key,value in pairs(uniqueNames) do
-					arr[#arr + 1] = key
-				end
-				Auctionator.API.v1.MultiSearch(L.TITLE, arr);
+				(MultiSearchAdvanced or Auctionator.API.v1.MultiSearch)(L.TITLE, arr);
 				return;
 			elseif TSMAPI and TSMAPI.Auction then
 				-- This was the old, better, TSM API that made sense.
@@ -1320,12 +1455,12 @@ local function HandleLeftClickControl(self, reference, window)
 			window.fullCollapsed = HasExpandedSubgroup(reference);
 		end
 		-- the header: expand if all immediate subgroups are collapsed, otherwise collapse.
-		-- any other group: expand everything unless that is what it does already, otherwise collapse
+		-- any other group: the opposite of how it shows: expand everything in it if collapsed, otherwise collapse
 		local expand
 		if self.index < 1 then
 			expand = not window.fullCollapsed
 		else
-			expand = GetExpandedState(reference) ~= EXPAND_ALL
+			expand = not GetExpandedState(reference)
 		end
 		ExpandGroupsRecursively(reference, expand, true);
 		window:Update();
@@ -1353,11 +1488,17 @@ end
 local function HandleRightClickAlt(self, reference, window)
 	app.AddTomTomWaypoint(reference)
 end
+local function HandleRightClickControl(self, reference, window)
+	-- Ctrl Right Click on a data row adds it to (or removes it from) the Shortcuts at the top of the Main list
+	if self.index > 0 and app.ToggleShortcut then
+		return app.ToggleShortcut(reference)
+	end
+end
 
 ClickHandlers = {
 	RightButton = {
 		{handler = HandleRightClickDefault},
-		-- {ctrl = 1, handler = nil},
+		{ctrl = 1, handler = HandleRightClickControl},
 		-- {shift = 1, ctrl = 1, handler = nil},
 		{shift = 1, handler = HandleRightClickShift},
 		{alt = 1, handler = HandleRightClickAlt},
@@ -1427,6 +1568,8 @@ local function AddQuestInfoToTooltip(info, quests, reference)
 end
 local function RowOnEnter(self)
 	local reference = self.ref;
+	-- Lets a click on an Objective use its quest item (see Quest Items.lua)
+	local questItemID = app.UpdateQuestItemButton(self);
 	-- app.PrintDebug("RowOnEnter",app:SearchLink(reference),reference and reference.working,GameTooltip.ATT_IsRefreshing,GameTooltip.ATT_AttachComplete,GameTooltip.ATT_IsModifierKeyDown)
 	if not reference then return; end
 	reference.working = nil;
@@ -1525,6 +1668,12 @@ local function RowOnEnter(self)
 		if reference.questID then
 			tooltipInfo[#tooltipInfo + 1] = {
 				left = L.QUEST_ROW_INSTRUCTIONS,
+			}
+		end
+		if questItemID then
+			-- (rawget: databases which aren't rebuilt yet don't have this text)
+			tooltipInfo[#tooltipInfo + 1] = {
+				left = (rawget(L, "QUEST_ITEM_ROW_INSTRUCTIONS") or "Left Click to use %s"):format(select(2, app.WOWAPI.GetItemInfo(questItemID)) or ("item:" .. questItemID)),
 			}
 		end
 	end
@@ -1639,6 +1788,8 @@ local function RowOnEnter(self)
 	end
 end
 local function RowOnLeave(self, redraw)
+	-- The mouse is still on the row, only the button for its quest item is in between (see Quest Items.lua)
+	if redraw ~= "redraw" and app.IsQuestItemButtonOver(self) then return; end
 	local reference = self.ref;
 	if reference then reference.working = nil; end
 	app.ActiveRowReference = nil;
@@ -1650,6 +1801,7 @@ local function RowOnLeave(self, redraw)
 		GameTooltip.ATT_RedrawReference = reference;
 		return;
 	end
+	app.HideQuestItemButton();
 	GameTooltip.ATT_RedrawReference = nil;
 	GameTooltip:ClearATTReferenceTexture();
 	GameTooltip:ClearLines();
@@ -2104,6 +2256,41 @@ local function BuildEarlyRows(self, rowData, data)
 	end
 end
 local PausedUpdateRunner
+-- While the Update of a window is spread over many frames, the totals of its root group are incomplete. Until it is
+-- done, that group has a 'summaryText' of its own instead, which says how far along the Update is once that is known
+-- (see GetPausableUpdatePercent in DataHandling).
+-- Called for each step of the Update. The row is only drawn anew when the text changes.
+local function ShowPausedUpdateProgress(self, update)
+	-- (replaced by another one during its own step: nothing would give the group its text back)
+	if self.__pausedUpdate ~= update then return end
+	local percent = app.GetPausableUpdatePercent(update)
+	-- (the game's own localized "Processing...")
+	local text = "|TInterface\\Icons\\INV_Misc_PocketWatch_01:0|t " .. (BLIZZARD_STORE_PROCESSING or "...")
+	if percent then text = text .. " " .. percent .. "%" end
+	local group = update.group
+	local current = rawget(group, "summaryText")
+	if current == text then return end
+	-- (a text the group had by itself, or was given by its OnUpdate meanwhile, is kept for afterwards)
+	if current ~= update.progressText then update.priorSummaryText = current end
+	update.progressText = text
+	group.summaryText = text
+	if self:IsShown() then
+		local row = self.Container.rows[1]
+		if row.ref == group then SetRowData(self, row, group) end
+	end
+end
+-- Forgets the Update of the window which is spread over many frames, if any, and gives its root group back the
+-- 'summaryText' it had (usually none of its own, so that the one of its Class shows again).
+-- Has to be used wherever such an Update ends, is cancelled or is replaced by another
+local function ClearPausedUpdate(self)
+	local update = self.__pausedUpdate
+	if not update then return end
+	self.__pausedUpdate = nil
+	local text = update.progressText
+	if text and rawget(update.group, "summaryText") == text then
+		update.group.summaryText = update.priorSummaryText
+	end
+end
 local function ReplayDeferredUpdates(deferred, from)
 	local DirectGroupUpdate = app.DirectGroupUpdate
 	for i=from,math.min(#deferred, from + 9) do
@@ -2111,7 +2298,7 @@ local function ReplayDeferredUpdates(deferred, from)
 	end
 end
 local function CompletePausedUpdate(self, update)
-	self.__pausedUpdate = nil
+	ClearPausedUpdate(self)
 	EndEarlyRows(self)
 	-- the remaining part of the Update (rows, events, OnUpdate of the window) happens as usual
 	self.__pausedUpdateDone = true
@@ -2142,13 +2329,16 @@ local function AwaitWindowUpdate(window)
 	AwaitedWindow, AwaitedUntil = window, GetTimePreciseSec() + AWAITED_SECONDS
 	if window.UpdateInBackground then window:UpdateInBackground() end
 end
+-- The last window other than the Main list which started such an Update while it was shown. The Main list takes far
+-- longer than any of them, so it lets that one go first instead of keeping it waiting (the Mini List, usually)
+local ShownWindow
 local function ContinuePausedUpdate(self, update)
 	-- replaced or finished in the meantime
 	if self.__pausedUpdate ~= update then return end
 	-- the window got other data in the meantime (a Mini List in another zone): that one has yet to be Updated
 	if update.group ~= self.data then
 		app.CancelPausableUpdate(update)
-		self.__pausedUpdate = nil
+		ClearPausedUpdate(self)
 		EndEarlyRows(self)
 		return
 	end
@@ -2158,6 +2348,14 @@ local function ContinuePausedUpdate(self, update)
 		local awaitedUpdate = awaited.__pausedUpdate
 		if awaitedUpdate and IsWindowAwaited(awaited) then
 			ContinuePausedUpdate(awaited, awaitedUpdate)
+			PausedUpdateRunner.RepeatNextFrame()
+			return
+		end
+	end
+	if self.IsTopLevel and ShownWindow and not IsWindowAwaited(self) then
+		local shownUpdate = ShownWindow.__pausedUpdate
+		if shownUpdate and ShownWindow:IsShown() then
+			ContinuePausedUpdate(ShownWindow, shownUpdate)
 			PausedUpdateRunner.RepeatNextFrame()
 			return
 		end
@@ -2175,31 +2373,45 @@ local function ContinuePausedUpdate(self, update)
 	end
 	-- (the rows are built in a frame of their own: together with the last part of the Update that frame would be too long)
 	if update.walked then
+		-- app.PrintDebug("PU:Complete",self.Suffix,"after",GetTimePreciseSec() - update.dbgStart)
 		CompletePausedUpdate(self, update)
 		return
 	end
 	local Timing = app.Timing
 	local started = Timing and Timing.Enabled and Timing.Begin()
+	-- if not update.dbgSteps then
+	-- 	update.dbgSteps = 0
+	-- 	app.PrintDebug("PU:FirstStep",self.Suffix,"waited",GetTimePreciseSec() - update.dbgStart)
+	-- end
+	-- update.dbgSteps = update.dbgSteps + 1
 	self:ToggleExtraFilters(true)
 	local done = app.ContinuePausableUpdate(update, budget)
 	self:ToggleExtraFilters()
 	-- (which window a long step belongs to: one which builds what it lists in one go shows up here)
 	if started then Timing.End("window sliced update: " .. tostring(self.Suffix), started) end
 	if done then
+		-- app.PrintDebug("PU:Walked",self.Suffix,"steps",update.dbgSteps,"groups",update.count,"after",GetTimePreciseSec() - update.dbgStart)
 		update.walked = true
 	elseif self.__earlyRows and self:IsShown() then
 		-- the Update is done with another of the groups which are shown as early rows: show that group itself now
 		local g = update.group.g
 		if g and GetLastStartedEarlyRow(g) ~= self.__earlyRowsLast then self:Update() end
 	end
+	ShowPausedUpdateProgress(self, update)
 	PausedUpdateRunner.RepeatNextFrame()
 end
 local function StartPausedUpdate(self)
 	if not PausedUpdateRunner then PausedUpdateRunner = app.CreateRunner("window-update") end
 	-- (this also cancels a previous one for the window)
 	local update = app.StartPausableUpdate(self.data)
+	-- (for debugging how long these Updates wait and take: enable all of the 'dbg' and 'PU:' lines together)
+	-- update.dbgStart = GetTimePreciseSec()
+	-- app.PrintDebug("PU:Start",self.Suffix,self.__pausedUpdate and "RESTARTED" or "NEW")
+	ClearPausedUpdate(self)
 	self.__pausedUpdate = update
+	if not self.IsTopLevel and self:IsShown() then ShownWindow = self end
 	self.HasPendingUpdate = true
+	ShowPausedUpdateProgress(self, update)
 	-- Early rows, where the window has them and no rows of an earlier Update to keep showing meanwhile
 	local rowData = self.rowData
 	if self.GetEarlyRow and (self.__earlyRows or not rowData or #rowData <= 1) then
@@ -2532,7 +2744,7 @@ local FieldDefaults = {
 				elseif self.__pausedUpdate then
 					-- being updated in one go instead
 					app.CancelPausableUpdate(self.__pausedUpdate)
-					self.__pausedUpdate = nil
+					ClearPausedUpdate(self)
 					EndEarlyRows(self)
 				end
 			end
@@ -2826,9 +3038,15 @@ local FieldDefaults = {
 local function CheckOpenWindowsForCompletion()
 	for suffix,window in pairs(app.Windows) do
 		-- app.PrintDebug("check window complete",suffix,window:IsVisible(),window.AllowCompleteSound,window.PlayCompleteSound,window.data.total,app.IsComplete(window.data))
-		if not window.PlayCompleteSound and window:IsVisible() and window.data.total > 0 and app.IsComplete(window.data) then
+		-- a window can be shown before it has data (e.g. a popout still being built)
+		local data = window.data
+		if data and not window.PlayCompleteSound and window:IsVisible() and (data.total or 0) > 0 and app.IsComplete(data) then
 			if window.AllowCompleteSound then
 				app.Audio:PlayCompleteSound()
+				if app.Settings:GetTooltipSetting("Report:CompletedCategories") then
+					local text = data.text or window.Suffix
+					app.print((rawget(app.L, "REPORT_COMPLETED_CATEGORY") or "%s is now complete!"):format(tostring(text)))
+				end
 			end
 			window.PlayCompleteSound = true
 		end
@@ -3877,36 +4095,31 @@ OnInitForPopout = function(self, group)
 
 	app.HandleEvent("OnNewPopoutGroup", self.data)
 	-- Sort any content added to the Popout data by the Global sort (not for popped out difficulty groups)
-	if not (self.data.difficultyID or self.data.instanceID) then
+	-- 'skipPopoutSort': the group's content is already in the order it should show (sorting very large lists lags)
+	if not (self.data.difficultyID or self.data.instanceID or self.data.skipPopoutSort) then
 		app.Sort(self.data.g, app.SortDefaults.Global)
 	end
 
-	-- Adjust some update/refresh logic if this is a Quest Chain window
+	-- Adjust some update/redraw logic if this is a Quest Chain window
 	if self.isQuestChain then
-		local oldUpdate = self.Update;
-		self.Update = function(self, ...)
-			-- app.PrintDebug("Update.isQuestChain", self.Suffix, ...)
-			local oldQuestAccountWide = app.Settings.AccountWide.Quests;
-			local oldQuestCollection = app.Settings.Collectibles.Quests;
-			app.Settings.Collectibles.Quests = true;
-			app.Settings.AccountWide.Quests = false;
-			local result = oldUpdate(self, ...);
-			app.Settings.Collectibles.Quests = oldQuestCollection;
-			app.Settings.AccountWide.Quests = oldQuestAccountWide;
-			return result;
-		end;
-		local oldRefresh = self.Refresh;
-		self.Refresh = function(self, ...)
-			-- app.PrintDebug("Refresh.isQuestChain", self.Suffix, ...)
-			local oldQuestAccountWide = app.Settings.AccountWide.Quests;
-			local oldQuestCollection = app.Settings.Collectibles.Quests;
-			app.Settings.Collectibles.Quests = true;
-			app.Settings.AccountWide.Quests = false;
-			local result = oldRefresh(self, ...);
-			app.Settings.Collectibles.Quests = oldQuestCollection;
-			app.Settings.AccountWide.Quests = oldQuestAccountWide;
-			return result;
-		end;
+		-- A Quest Chain shows what this character has done, whatever the Account-Wide Quests and Quests settings are.
+		-- The settings are swapped while the window works out its groups (Update) and while it draws its rows (Redraw).
+		-- A Refresh draws its rows through Redraw, so it needs no swap of its own.
+		local function WithQuestChainSettings(method)
+			return function(self, ...)
+				local Settings = app.Settings
+				local oldQuestAccountWide = Settings.AccountWide.Quests;
+				local oldQuestCollection = Settings.Collectibles.Quests;
+				Settings.Collectibles.Quests = true;
+				Settings.AccountWide.Quests = false;
+				local result = method(self, ...);
+				Settings.Collectibles.Quests = oldQuestCollection;
+				Settings.AccountWide.Quests = oldQuestAccountWide;
+				return result;
+			end
+		end
+		self.Update = WithQuestChainSettings(self.Update);
+		self.Redraw = WithQuestChainSettings(self.Redraw);
 		-- Populate the Quest Rewards
 		-- think this causes quest popouts to somehow break...
 		-- app.TryPopulateQuestRewards(group)
@@ -4229,17 +4442,7 @@ local function CollectSourcesForField(key, groupBy)
 	local sourcesByID = {};
 	local container = app.GetRawFieldContainer(key);
 	if not container then return sourcesByID; end
-	-- whether each group is in the database, by the groups which were looked at (they share most of their parents)
-	local root = app:GetDatabaseRoot();
-	local inDatabase = { [root] = true };
-	local function IsInDatabase(group)
-		local known = inDatabase[group];
-		if known ~= nil then return known; end
-		local parent = rawget(group, "parent");
-		known = parent and IsInDatabase(parent) or false;
-		inDatabase[group] = known;
-		return known;
-	end
+	local IsInDatabase = app.IsInDatabase;
 	local source, id, list, things
 	for cacheID,sources in pairs(container) do
 		-- The Things themselves, where there are any among what is cached for the ID

@@ -1291,9 +1291,6 @@ root(ROOTS.PVP, applyclassicphase(TBC_PHASE_ONE, run(MarkOfWHOOOWHATNow, pvp(exp
 					i(33068, {	-- Veteran's Pendant of Salvation
 						timeline = { ADDED_2_0_3, REMOVED_2_5_4 },
 					}),
-					i(33067, {	-- Veteran's Pendant of Conquest
-						timeline = { ADDED_2_0_3, REMOVED_2_5_4 },
-					}),
 					i(33066, {	-- Veteran's Pendant of Triumph
 						timeline = { ADDED_2_0_3, REMOVED_2_5_4 },
 					}),

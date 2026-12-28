@@ -10,9 +10,9 @@ createLocalizationString({
 		es = "Incompleto",
 		mx = "Incompleto",
 		fr = "Incomplet",
-		-- TODO: it = "",
-		-- TODO: ko = "",
-		-- TODO: pt = "",
+		it = "Incompleto",	-- TODO: verify it.
+		ko = "미완료",	-- TODO: verify it.
+		pt = "Incompleto",	-- TODO: verify it.
 		ru = "Не Выполнено",
 		cn = "未完成",
 		tw = "未完成",

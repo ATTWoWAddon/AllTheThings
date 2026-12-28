@@ -535,17 +535,15 @@ local function RunRecursiveFilterCriteria(groups)
 	end
 end
 -- Builds ClonedHierarchyGroups from the cached container using groups which match a particular key and value
-local function BuildSearchResponseViaCacheContainer(cacheContainer, value)
+local function BuildSearchResponseViaCacheContainer(field, value)
 	-- app.PrintDebug("BSR:Cached",value)
-	if cacheContainer then
-		if value then
-			local sources = cacheContainer[value];
+	if value then
+		-- (by the id alone: asking for the whole table of the field would give every id of it a list)
+		BuildClonedHierarchy(app.GetRawField(field, value));
+	else
+		for id,sources in pairs(app.GetRawFieldContainer(field)) do
+			-- each Thing's Sources need to be built
 			BuildClonedHierarchy(sources);
-		else
-			for id,sources in pairs(cacheContainer) do
-				-- each Thing's Sources need to be built
-				BuildClonedHierarchy(sources);
-			end
 		end
 	end
 end
@@ -612,7 +610,7 @@ function app:BuildTargettedSearchResponse(groups, field, value, drop, criteria, 
 	-- The part which goes through every group, where it can pause: before anything of this search is in the
 	-- variables every search shares
 	local collected
-	if pause and not (not criteria and UseCached and app.GetRawFieldContainer(field)) then
+	if pause and not (not criteria and UseCached and app.HasCachedField(field)) then
 		local valueCriteria = {}
 		local svc = criteria and criteria.SearchValueCriteria or __SearchValueCriteria
 		for i=1,#svc do valueCriteria[i] = svc[i] end
@@ -624,15 +622,14 @@ function app:BuildTargettedSearchResponse(groups, field, value, drop, criteria, 
 		MainRoot = app:GetDatabaseRoot()
 	elseif pause then
 		-- (the Sources are known already. As one list, so that building their hierarchy can pause)
-		local cacheContainer = app.GetRawFieldContainer(field)
 		collected = {}
 		if value then
-			local sources = cacheContainer[value]
+			local sources = app.GetRawField(field, value)
 			if sources then
 				for i=1,#sources do collected[#collected + 1] = sources[i] end
 			end
 		else
-			for _,sources in pairs(cacheContainer) do
+			for _,sources in pairs(app.GetRawFieldContainer(field)) do
 				for i=1,#sources do collected[#collected + 1] = sources[i] end
 			end
 		end
@@ -660,15 +657,15 @@ function app:BuildTargettedSearchResponse(groups, field, value, drop, criteria, 
 	-- app.PrintTable(SearchCriteria)
 	-- app.PrintTable(SearchValueCriteria)
 	-- can only do cache searches if there isn't custom criteria provided if we are actually searching MainRoot
-	local cacheContainer = not criteria and UseCached and app.GetRawFieldContainer(field)
+	local useCache = not criteria and UseCached and app.HasCachedField(field)
 	if collected then
 		if pause then
 			if not BuildClonedHierarchyPausable(collected, pause) then return end
 		else
 			BuildClonedHierarchy(collected);
 		end
-	elseif cacheContainer then
-		BuildSearchResponseViaCacheContainer(cacheContainer, value);
+	elseif useCache then
+		BuildSearchResponseViaCacheContainer(field, value);
 	elseif value ~= nil then
 		-- allow searching specifically for a nil field
 		if value == api.SearchNil then

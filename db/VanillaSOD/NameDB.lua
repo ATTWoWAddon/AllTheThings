@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 if not (C_Seasons and C_Seasons.GetActiveSeason() == 2) then return end
 -----------------------------------------------------------------
 --           N A M E   D A T A B A S E   M O D U L E           --
@@ -529,8 +529,6 @@ _.Modules.Events.SetEventInformation(13, {
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=5,monthDay=1,weekday=7,year=2027},{hour=23,minute=59,month=5,monthDay=7,weekday=6,year=2027})
 })
 _.Modules.Events.SetEventInformation(1, {
-	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=11,monthDay=30,weekday=2,year=2026},{hour=0,minute=0,month=12,monthDay=7,weekday=2,year=2026},{remappedID=375}),
-	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=12,monthDay=14,weekday=2,year=2026},{hour=0,minute=0,month=12,monthDay=21,weekday=2,year=2026},{remappedID=374}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=12,monthDay=28,weekday=2,year=2026},{hour=0,minute=0,month=1,monthDay=4,weekday=2,year=2027},{remappedID=375}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=1,monthDay=11,weekday=2,year=2027},{hour=0,minute=0,month=1,monthDay=18,weekday=2,year=2027},{remappedID=374}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=1,monthDay=25,weekday=2,year=2027},{hour=0,minute=0,month=2,monthDay=1,weekday=2,year=2027},{remappedID=375}),
@@ -555,7 +553,9 @@ _.Modules.Events.SetEventInformation(1, {
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=10,monthDay=18,weekday=2,year=2027},{hour=0,minute=0,month=10,monthDay=25,weekday=2,year=2027},{remappedID=374}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=11,monthDay=1,weekday=2,year=2027},{hour=0,minute=0,month=11,monthDay=8,weekday=2,year=2027},{remappedID=375}),
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=11,monthDay=15,weekday=2,year=2027},{hour=0,minute=0,month=11,monthDay=22,weekday=2,year=2027},{remappedID=374}),
-	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=11,monthDay=29,weekday=2,year=2027},{hour=0,minute=0,month=12,monthDay=6,weekday=2,year=2027},{remappedID=375})
+	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=11,monthDay=29,weekday=2,year=2027},{hour=0,minute=0,month=12,monthDay=6,weekday=2,year=2027},{remappedID=375}),
+	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=12,monthDay=13,weekday=2,year=2027},{hour=0,minute=0,month=12,monthDay=20,weekday=2,year=2027},{remappedID=374}),
+	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=12,monthDay=27,weekday=2,year=2027},{hour=0,minute=0,month=1,monthDay=3,weekday=2,year=2028},{remappedID=375})
 })
 -- Filter Database Module
 _.FilterConstants = {
@@ -985,6 +985,7 @@ local ObjectNames = {
 	[3729] = "Briarthorn",
 	[3730] = "Bruiseweed",
 	[3737] = "Bubbling Fissure",
+	[3743] = "Fissure Plant",
 	[3763] = "Copper Vein",
 	[3764] = "Tin Vein",
 	[3767] = "Drizzlik's Emporium",
@@ -995,6 +996,7 @@ local ObjectNames = {
 	[4406] = "Webwood Eggs",
 	[4608] = "Timberling Sprout",
 	[5620] = "Flawed Power Stones",
+	[5621] = "Flawed Power Stones",
 	[6751] = "Strange Fruited Plant",
 	[6752] = "Strange Fronded Plant",
 	[6906] = "Red Raptor Nest",
@@ -1478,9 +1480,13 @@ local ObjectNames = {
 	[177786] = "Rackmore's Chest",
 	[177787] = "Rackmore's Log",
 	[177789] = "Augustus' Receipt Book",
+	[177790] = "Strange Lockbox",
+	[177792] = "Strange Lockbox",
+	[177794] = "Strange Lockbox",
 	[177804] = "Mangled Human Remains",
 	[177805] = "Mangled Human Remains",
 	[177806] = "Mangled Human Remains",
+	[177844] = "Strange Lockbox",
 	[177904] = "Wanted Poster: Besseleth",
 	[177926] = "Gaea Seed",
 	[177929] = "Gaea Dirt Mound",
@@ -2304,6 +2310,7 @@ local ObjectModels = {
 	[3729] = 219502,
 	[3730] = 219440,
 	[3737] = 201001,
+	[3743] = 189772,
 	[3763] = 219514,
 	[3764] = 219568,
 	[3767] = 198168,
@@ -2314,6 +2321,7 @@ local ObjectModels = {
 	[4406] = 200974,
 	[4608] = 201087,
 	[5620] = 198947,
+	[5621] = 198947,
 	[6751] = 190381,
 	[6752] = 190380,
 	[6906] = 199223,
@@ -2790,9 +2798,13 @@ local ObjectModels = {
 	[177786] = 196987,
 	[177787] = 200910,
 	[177789] = 198030,
+	[177790] = 196976,
+	[177792] = 196976,
+	[177794] = 196976,
 	[177804] = 199671,
 	[177805] = 199671,
 	[177806] = 199671,
+	[177844] = 196976,
 	[177904] = 191094,
 	[177926] = 202297,
 	[177929] = 202605,
@@ -11113,20 +11125,20 @@ L.QUEST_NAMES = {
 end
 -- Add a Header & Filter debugger
 setmetatable(_.FilterConstants, {
-    __index = function(t, key)
-	    if key == "ToDebugString" then return end
-        _.print("MISSING FilterConstant:", key);
-        rawset(t, key, -9999999999);
-        return -9999999999;
-    end
+	__index = function(t, key)
+		if key == "ToDebugString" then return end
+		_.print("MISSING FilterConstant:", key);
+		rawset(t, key, -9999999999);
+		return -9999999999;
+	end
 })
 setmetatable(_.HeaderConstants, {
-    __index = function(t, key)
-	    if key == "ToDebugString" then return end
-        _.print("MISSING HeaderConstant:", key);
-        rawset(t, key, -9999999999);
-        return -9999999999;
-    end
+	__index = function(t, key)
+		if key == "ToDebugString" then return end
+		_.print("MISSING HeaderConstant:", key);
+		rawset(t, key, -9999999999);
+		return -9999999999;
+	end
 })
 -- Tables which the language files (Locales) add their translations to
 _.LocalizationTables = { ObjectNames = ObjectNames, phases = phases, achievements = achievements, achievementCategories = achievementCategories, achievementCriterias = achievementCriterias }

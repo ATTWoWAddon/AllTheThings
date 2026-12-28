@@ -348,9 +348,11 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 					{ 29.6, 47.4, STRANGLETHORN_VALE },
 					-- #endif
 				},
-				cost = { { "i", 18706, 12 } },	-- Arena Master (trinket)
 				repeatable = true,
 				groups = {
+					objective(1, {	-- 0/12 Arena Master (trinket)
+						cost = {{ "i", 18706, 12 }},	-- 12x Arena Master (trinket)
+					}),
 					ach(396, {	-- Arena Grandmaster
 						provider = { "i", 19024 },	-- Arena Grand Master
 					}),
@@ -385,6 +387,22 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				minReputation = { FACTION_BLOODSAIL_BUCCANEERS, FRIENDLY },
 				lvl = lvlsquish(55, 55, 10),
 				groups = {
+					objective(1, {	-- 0/1 Baron Revilgaz slain
+						provider = { "n", 2496 },	-- Baron Revilgaz
+						-- #if AFTER CATA
+						coord = { 41.0, 73.0, THE_CAPE_OF_STRANGLETHORN },
+						-- #else
+						coord = { 27.2, 76.9, STRANGLETHORN_VALE },
+						-- #endif
+					}),
+					objective(2, {	-- 0/1 Fleet Master Seahorn slain
+						provider = { "n", 2487 },	-- Fleet Master Seahorn <Blackwater Raiders>
+						-- #if AFTER CATA
+						coord = { 41.0, 73.2, THE_CAPE_OF_STRANGLETHORN },
+						-- #else
+						coord = { 27.2, 77.0, STRANGLETHORN_VALE },
+						-- #endif
+					}),
 					i(12185),	-- Bloodsail Admiral's Hat
 				},
 			}),
@@ -405,10 +423,12 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				qg = 733,	-- Sergeant Yohwa
 				coord = { 38.0, 3.3, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 2633, 7 } },	-- Jungle Remedy
 				races = ALLIANCE_ONLY,
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/7 Jungle Remedy
+						cost = {{ "i", 2633, 7 }},	-- 7x Jungle Remedy
+					}),
 					objective(2, {	-- 0/1 Venom Fern Extract
 						providers = {
 							{ "i", 2634 },	-- Venom Fern Extract
@@ -582,14 +602,20 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				qg = 716,	-- Barnil Stonepot
 				coord = { 35.7, 10.5, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 2725, 1 },	-- Green Hills of Stranglethorn - Page 1
-					{ "i", 2728, 1 },	-- Green Hills of Stranglethorn - Page 4
-					{ "i", 2730, 1 },	-- Green Hills of Stranglethorn - Page 6
-					{ "i", 2732, 1 },	-- Green Hills of Stranglethorn - Page 8
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Green Hills of Stranglethorn - Page 1
+						cost = {{ "i", 2725, 1 }},	-- Green Hills of Stranglethorn - Page 1
+					}),
+					objective(2, {	-- 0/1 Green Hills of Stranglethorn - Page 4
+						cost = {{ "i", 2728, 1 }},	-- Green Hills of Stranglethorn - Page 4
+					}),
+					objective(3, {	-- 0/1 Green Hills of Stranglethorn - Page 6
+						cost = {{ "i", 2730, 1 }},	-- Green Hills of Stranglethorn - Page 6
+					}),
+					objective(4, {	-- 0/1 Green Hills of Stranglethorn - Page 8
+						cost = {{ "i", 2732, 1 }},	-- Green Hills of Stranglethorn - Page 8
+					}),
 					i(2756),	-- Green Hills of Stranglethorn - Chapter I
 				},
 			}),
@@ -597,14 +623,20 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				qg = 716,	-- Barnil Stonepot
 				coord = { 35.7, 10.5, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 2734, 1 },	-- Green Hills of Stranglethorn - Page 10
-					{ "i", 2735, 1 },	-- Green Hills of Stranglethorn - Page 11
-					{ "i", 2738, 1 },	-- Green Hills of Stranglethorn - Page 14
-					{ "i", 2740, 1 },	-- Green Hills of Stranglethorn - Page 16
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Green Hills of Stranglethorn - Page 10
+						cost = {{ "i", 2734, 1 }},	-- Green Hills of Stranglethorn - Page 10
+					}),
+					objective(2, {	-- 0/1 Green Hills of Stranglethorn - Page 11
+						cost = {{ "i", 2735, 1 }},	-- Green Hills of Stranglethorn - Page 11
+					}),
+					objective(3, {	-- 0/1 Green Hills of Stranglethorn - Page 14
+						cost = {{ "i", 2738, 1 }},	-- Green Hills of Stranglethorn - Page 14
+					}),
+					objective(4, {	-- 0/1 Green Hills of Stranglethorn - Page 16
+						cost = {{ "i", 2740, 1 }},	-- Green Hills of Stranglethorn - Page 16
+					}),
 					i(2757),	-- Green Hills of Stranglethorn - Chapter II
 				},
 			}),
@@ -612,14 +644,20 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				qg = 716,	-- Barnil Stonepot
 				coord = { 35.7, 10.5, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 2742, 1 },	-- Green Hills of Stranglethorn - Page 18
-					{ "i", 2744, 1 },	-- Green Hills of Stranglethorn - Page 20
-					{ "i", 2745, 1 },	-- Green Hills of Stranglethorn - Page 21
-					{ "i", 2748, 1 },	-- Green Hills of Stranglethorn - Page 24
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Green Hills of Stranglethorn - Page 18
+						cost = {{ "i", 2742, 1 }},	-- Green Hills of Stranglethorn - Page 18
+					}),
+					objective(2, {	-- 0/1 Green Hills of Stranglethorn - Page 20
+						cost = {{ "i", 2744, 1 }},	-- Green Hills of Stranglethorn - Page 20
+					}),
+					objective(3, {	-- 0/1 Green Hills of Stranglethorn - Page 21
+						cost = {{ "i", 2745, 1 }},	-- Green Hills of Stranglethorn - Page 21
+					}),
+					objective(4, {	-- 0/1 Green Hills of Stranglethorn - Page 24
+						cost = {{ "i", 2748, 1 }},	-- Green Hills of Stranglethorn - Page 24
+					}),
 					i(2758),	-- Green Hills of Stranglethorn - Chapter III
 				},
 			}),
@@ -627,13 +665,17 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				qg = 716,	-- Barnil Stonepot
 				coord = { 35.7, 10.5, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 2749, 1 },	-- Green Hills of Stranglethorn - Page 25
-					{ "i", 2750, 1 },	-- Green Hills of Stranglethorn - Page 26
-					{ "i", 2751, 1 },	-- Green Hills of Stranglethorn - Page 27
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Green Hills of Stranglethorn - Page 25
+						cost = {{ "i", 2749, 1 }},	-- Green Hills of Stranglethorn - Page 25
+					}),
+					objective(2, {	-- 0/1 Green Hills of Stranglethorn - Page 26
+						cost = {{ "i", 2750, 1 }},	-- Green Hills of Stranglethorn - Page 26
+					}),
+					objective(3, {	-- 0/1 Green Hills of Stranglethorn - Page 27
+						cost = {{ "i", 2751, 1 }},	-- Green Hills of Stranglethorn - Page 27
+					}),
 					i(2759),	-- Green Hills of Stranglethorn - Chapter IV
 				},
 			}),
@@ -820,12 +862,14 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 					q(619, {	-- Enticing Negolash
 						description = "This quest is repeatable, but can only be completed while you have the quest \"Facing Negolash\" in your quest log.",
 						provider = { "o", 2289 },	-- Ruined Lifeboat
-						cost = {
-							{ "i", 4457, 10 },	-- Barbecued Buzzard Wing
-							{ "i", 4595, 5 },	-- Junglevine Wine
-						},
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/10 Barbecued Buzzard Wing
+								cost = {{ "i", 4457, 10 }},	-- 10x Barbecued Buzzard Wing
+							}),
+							objective(2, {	-- 0/5 Junglevine Wine
+								cost = {{ "i", 4595, 5 }},	-- 5x Junglevine Wine
+							}),
 							objective(1, {	-- 0/1 Smotts' Cutlass
 								questID = 8554,	-- Facing Negolash
 								provider = { "i", 3935 },	-- Smotts' Cutlass
@@ -842,9 +886,13 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				coord = { 26.95, 77.21, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				maps = { ARATHI_HIGHLANDS },
-				cost = { { "i", 4278, 4 } },	-- Lesser Bloodstone Ore
 				races = ALLIANCE_ONLY,
 				lvl = 32,
+				groups = {
+					objective(1, {	-- 0/4 Lesser Bloodstone Ore
+						cost = {{ "i", 4278, 4 }},	-- 4x Lesser Bloodstone Ore
+					}),
+				},
 			}),
 			q(4785, {	-- Fine Gold Thread
 				qg = 2670,	-- Xizk Goodstitch <Tailoring Supplies>
@@ -879,12 +927,12 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- Place the grim message.
-						provider = { "i", 9319 },	-- Nimboya's Laden Pike
-						coord = { 32.0, 58.0, THE_HINTERLANDS },
-						cost = {
-							{ "i", 15002, 1 },	-- Nimboya's Pike
-							{ "i", 9320, 20 },	-- Witherbark Skull x20
+						providers = {
+							{ "i", 9319 },	-- Nimboya's Laden Pike
+							{ "i", 15002 },	-- Nimboya's Pike
+							{ "i", 9320 },	-- Witherbark Skull
 						},
+						coord = { 32.0, 58.0, THE_HINTERLANDS },
 					}),
 					i(9320, {	-- Witherbark Skull
 						crs = {
@@ -1089,7 +1137,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				},
 			}),
 			q(594, {	-- Message in a Bottle (1/2)
-				provider = { "i", 4098 },	-- Carefully Folded Note
+				qs = 4098,	-- Carefully Folded Note (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 45,
 			}),
@@ -1409,9 +1457,11 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 					q(593, {	-- Filling the Soul Gem
 						qg = 2530,	-- Yenniku <Darkspear Hostage>
 						coord = { 39.0, 58.2, STRANGLETHORN_VALE },
-						cost = { { "i", 3912, 1 } },	-- Soul Gem
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Soul Gem
+								cost = {{ "i", 3912, 1 }},	-- Soul Gem
+							}),
 							objective(1, {	-- 0/1 Filled Soul Gem
 								questID = 592,	-- Saving Yenniku
 								provider = { "i", 3913 },	-- Filled Soul Gem
@@ -1440,16 +1490,20 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				qg = 7406,	-- Oglethorpe Obnoticus <Master Gnome Engineer>
 				coord = { 28.2, 76.2, STRANGLETHORN_VALE },
 				timeline = { REMOVED_3_0_2 },	-- Originally supposed to be removed in 4.0.3, but Wrath Classic was weird.
-				cost = {
-					{ "i", 4392, 2 },	-- Advanced Target Dummy
-					{ "i", 4407, 1 },	-- Accurate Scope
-					{ "i", 10559, 6 },	-- Mithril Tube
-				},
 				requireSkill = ENGINEERING,
 				learnedAt = 200,
 				races = HORDE_ONLY,
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/6 Mithril Tube
+						cost = {{ "i", 10559, 6 }},	-- 6x Mithril Tube
+					}),
+					objective(2, {	-- 0/1 Accurate Scope
+						cost = {{ "i", 4407, 1 }},	-- Accurate Scope
+					}),
+					objective(3, {	-- 0/2 Advanced Target Dummy
+						cost = {{ "i", 4392, 2 }},	-- 2x Advanced Target Dummy
+					}),
 					i(10790),	-- Gnome Engineer Membership Card
 				},
 			}),
@@ -1501,14 +1555,16 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				qg = 7802,	-- Galvan the Ancient
 				coord = { 50.6, 20.4, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 3575, 40 },	-- Iron Bar
-					{ "i", 3860, 40 },	-- Mithril Bar
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/40 Iron Bar
+						cost = {{ "i", 3575, 40 }},	-- 40x Iron Bar
+					}),
+					objective(2, {	-- 0/40 Mithril Bar
+						cost = {{ "i", 3860, 40 }},	-- 40x Mithril Bar
+					}),
 					i(7983),	-- Plans: Ornate Mithril Pants (RECIPE!)
 				},
 			}),
@@ -1638,10 +1694,12 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 					q(349, {	-- Stranglethorn Fever
 						qg = 1449,	-- Witch Doctor Unbagwa
 						coord = { 35.2, 60.4, STRANGLETHORN_VALE },
-						cost = { { "i", 2799, 10 } },	-- Gorilla Fang
 						repeatable = true,
 						lvl = 32,
 						groups = {
+							objective(1, {	-- 0/10 Gorilla Fang
+								cost = {{ "i", 2799, 10 }},	-- 10x Gorilla Fang
+							}),
 							objective(1, {	-- 0/1 Heart of Mokk
 								questID = 348,	-- Stranglethorn Fever
 								provider = { "i", 2797 },	-- Heart of Mokk
@@ -1678,14 +1736,16 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				qg = 7802,	-- Galvan the Ancient
 				coord = { 50.6, 20.4, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 3860, 40 },	-- Iron Bar
-					{ "i", 3864, 4 },	-- Citrine
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/40 Iron Bar
+						cost = {{ "i", 3860, 40 }},	-- 40x Iron Bar
+					}),
+					objective(2, {	-- 0/4 Citrine
+						cost = {{ "i", 3864, 4 }},	-- 4x Citrine
+					}),
 					i(7985),	-- Plans: Ornate Mithril Shoulder (RECIPE!)
 				},
 			}),
@@ -1859,14 +1919,16 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				qg = 7802,	-- Galvan the Ancient
 				coord = { 50.6, 20.4, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 3860, 40 },	-- Iron Bar
-					{ "i", 6037, 5 },	-- Truesilver Bar
-				},
 				requireSkill = BLACKSMITHING,
 				learnedAt = 210,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- 0/40 Iron Bar
+						cost = {{ "i", 3860, 40 }},	-- 40x Iron Bar
+					}),
+					objective(2, {	-- 0/5 Truesilver Bar
+						cost = {{ "i", 6037, 5 }},	-- 5x Truesilver Bar
+					}),
 					i(7984),	-- Plans: Ornate Mithril Gloves (RECIPE!)
 				},
 			}),
@@ -1875,14 +1937,20 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				qg = 716,	-- Barnil Stonepot
 				coord = { 35.7, 10.5, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 2756, 1 },	-- Green Hills of Stranglethorn - Chapter I
-					{ "i", 2757, 1 },	-- Green Hills of Stranglethorn - Chapter II
-					{ "i", 2758, 1 },	-- Green Hills of Stranglethorn - Chapter III
-					{ "i", 2759, 1 },	-- Green Hills of Stranglethorn - Chapter IV
-				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- 0/1 Green Hills of Stranglethorn - Chapter I
+						cost = {{ "i", 2756, 1 }},	-- Green Hills of Stranglethorn - Chapter I
+					}),
+					objective(2, {	-- 0/1 Green Hills of Stranglethorn - Chapter II
+						cost = {{ "i", 2757, 1 }},	-- Green Hills of Stranglethorn - Chapter II
+					}),
+					objective(3, {	-- 0/1 Green Hills of Stranglethorn - Chapter III
+						cost = {{ "i", 2758, 1 }},	-- Green Hills of Stranglethorn - Chapter III
+					}),
+					objective(4, {	-- 0/1 Green Hills of Stranglethorn - Chapter IV
+						cost = {{ "i", 2759, 1 }},	-- Green Hills of Stranglethorn - Chapter IV
+					}),
 					i(4116, {	-- Olmann Sewar
 						timeline = { REMOVED_1_2_0 },
 					}),
@@ -1902,10 +1970,8 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			q(328, {	-- The Hidden Key
 				sourceQuest = 200,	-- Bookie Herod
-				providers = {
-					{ "o", 287 },	-- Bookie Herod's Records
-					{ "i", 2719 },	-- Small Brass Key
-				},
+				provider = { "o", 287 },	-- Bookie Herod's Records
+				qi = 2719,	-- Small Brass Key (PQI!)
 				coord = { 43.7, 9.4, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -1943,7 +2009,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			q(8552, {	-- The Monogrammed Sash
 				altQuests = { 620 },	-- The Monogrammed Sash [Old]
-				provider = { "i", 3985 },	-- Monogrammed Sash
+				qs = 3985,	-- Monogrammed Sash (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 35,
 			}),
@@ -1997,10 +2063,8 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			q(329, {	-- The Spy Revealed!
 				sourceQuest = 328,	-- The Hidden Key
-				providers = {
-					{ "o", 288 },	-- Bookie Herod's Strongbox
-					{ "i", 2720 },	-- Muddy Note
-				},
+				provider = { "o", 288 },	-- Bookie Herod's Strongbox
+				qi = 2720,	-- Muddy Note (PQI!)
 				coord = { 32.2, 27.8, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2009,7 +2073,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			q(578, {	-- The Stone of the Tides
 				sourceQuest = 616,	-- The Haunted Isle
 				qg = 2496,	-- Baron Revilgaz
-				qi = 3898,	-- Library Scrip
+				qi = 3898,	-- Library Scrip (PQI!)
 				coord = { 27.2, 76.9, STRANGLETHORN_VALE },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -2132,12 +2196,16 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 					-- #endif
 				},
 				maxReputation = { FACTION_BOOTY_BAY, NEUTRAL },	-- Booty Bay, must be less than Neutral
-				cost = {
-					{ "i", 4306, 40 },	-- Silk Cloth
-					{ "i", 2604, 4 },	-- Red Dye
-				},
 				repeatable = true,
 				lvl = lvlsquish(30, 30, 1),
+				groups = {
+					objective(1, {	-- 0/40 Silk Cloth
+						cost = {{ "i", 4306, 40 }},	-- 40x Silk Cloth
+					}),
+					objective(2, {	-- 0/4 Red Dye
+						cost = {{ "i", 2604, 4 }},	-- 4x Red Dye
+					}),
+				},
 			}),
 			q(205, {	-- Troll Witchery
 				sourceQuest = 207,	-- Kurzen's Mystery
@@ -2503,8 +2571,8 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 					-- #endif
 				},
 				sym = {{"select", "itemID",
-					2846,	-- Pattern: Thick Murloc Armor (RECIPE!)
-					5788,	-- Pattern: Murloc Scale Bracers (RECIPE!)
+					5789,	-- Pattern: Murloc Scale Bracers (RECIPE!)
+					5788,	-- Pattern: Thick Murloc Armor (RECIPE!)
 				}},
 			}),
 			n(734, {	-- Corporal Bluth <Camp Trader>

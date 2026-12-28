@@ -1247,27 +1247,65 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				}, {
 					q(32711, {	-- Agony and Anima
 						provider = { "n", 70243 },	-- Archritualist Kelada
+						groups = {
+							objective(1, {	-- 0/1 Archritualist Kelada slain
+								provider = { "n", 70243 },	-- Archritualist Kelada
+							}),
+						},
 					}),
 					q(32716, {	-- Eyes of the Thunder King
 						qgs = {
 							70249,	-- Focused Eye
 							70238,	-- Unblinking Eye
 						},
+						groups = {
+							objective(1, {	-- 0/2 Unblinking Eye slain
+								provider = { "n", 70238 },	-- Unblinking Eye
+							}),
+							objective(2, {	-- 0/2 Focused Eye slain
+								provider = { "n", 70249 },	-- Focused Eye
+							}),
+						},
 					}),
 					q(32715, {	-- Requiem for a Queen
 						provider = { "n", 70440 },	-- Monara <The Last Queen>
+						groups = {
+							objective(1, {	-- 0/1 Monara slain
+								provider = { "n", 70440 },	-- Monara <The Last Queen>
+							}),
+						},
 					}),
 					q(32713, {	-- Rocks Fall, People Die
 						provider = { "n", 70430 },	-- Rocky Horror
+						groups = {
+							objective(1, {	-- 0/1 Rocky Horror slain
+								provider = { "n", 70430 },	-- Rocky Horror
+							}),
+						},
 					}),
 					q(32710, {	-- Something Fouls is Afoot
 						provider = { "n", 70429 },	-- Flesh'rok the Diseased <Primordial Saurok Horror>
+						groups = {
+							objective(1, {	-- 0/1 Flesh'rok the Diseased slain
+								provider = { "n", 70429 },	-- Flesh'rok the Diseased <Primordial Saurok Horror>
+							}),
+						},
 					}),
 					q(32714, {	-- Taming the Tempest
 						provider = { "n", 70276 },	-- No'ku Stormsayer <Lord of Tempest>
+						groups = {
+							objective(1, {	-- 0/1 No'ku Stormsayer slain
+								provider = { "n", 70276 },	-- No'ku Stormsayer <Lord of Tempest>
+							}),
+						},
 					}),
 					q(32712, {	-- Zao'cho the Wicked
 						provider = { "n", 69843 },	-- Zao'cho <The Emperor's Shield>
+						groups = {
+							objective(1, {	-- 0/1 Zao'cho slain
+								provider = { "n", 69843 },	-- Zao'cho <The Emperor's Shield>
+							}),
+						},
 					}),
 				})),
 				n(ZONE_DROPS, {

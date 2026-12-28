@@ -96,9 +96,13 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				qg = 14738,	-- Otho Moji'ko <Cooking Supplier>
 				coord = { 79.2, 79.0, THE_HINTERLANDS },
 				timeline = { ADDED_1_5_0 },
-				cost = { { "i", 4589, 10 } },	-- Long Elegant Feather
 				races = HORDE_ONLY,
 				lvl = 44,
+				groups = {
+					objective(1, {	-- 0/10 Long Elegant Feather
+						cost = {{ "i", 4589, 10 }},	-- 10x Long Elegant Feather
+					}),
+				},
 			}),
 			q(7830, {	-- Avenging the Fallen
 				qg = 14741,	-- Huntsman Markhor <Stable Master>
@@ -169,7 +173,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			}),
 			q(485, {	-- Find OOX-09/HL!
 				description = "The item that starts this quest has a chance to drop from any killed creature in The Hinterlands.",
-				provider = { "i", 8704 },	-- OOX-09/HL Distress Beacon
+				qs = 8704,	-- OOX-09/HL Distress Beacon (QS!)
 				lvl = 43,
 			}),
 			q(4297, {	-- Food for Baby
@@ -388,10 +392,8 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			}),
 			q(2782, {	-- Rin'ji's Secret
 				sourceQuest = 2742,	-- Rin'ji is Trapped!
-				providers = {
-					{ "o", 142127 },	-- Rin'ji's Secret
-					{ "i", 8724 },	-- Rin'ji's Secret
-				},
+				provider = { "o", 142127 },	-- Rin'ji's Secret
+				qi = 8724,	-- Rin'ji's Secret (PQI!)
 				coord = { 86.3, 59.1, THE_HINTERLANDS },
 				races = HORDE_ONLY,
 				lvl = 42,
@@ -559,9 +561,13 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			q(2880, {	-- Troll Necklace Bounty
 				qg = 7884,	-- Fraggar Thundermantle
 				coord = { 14.8, 44.6, THE_HINTERLANDS },
-				cost = { { "i", 9259, 5 } },	-- Troll Tribal Necklace
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/5 Troll Tribal Necklace
+						cost = {{ "i", 9259, 5 }},	-- 5x Troll Tribal Necklace
+					}),
+				},
 			}),
 			q(2881, {	-- Troll Necklace Bounty
 				sourceQuest = 2880,	-- Troll Necklace Bounty
@@ -570,10 +576,14 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				maxReputation = {
 					471, REVERED,	-- Wildhammer Clan, Revered.
 				},
-				cost = { { "i", 9259, 5 } },	-- Troll Tribal Necklace
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/5 Troll Tribal Necklace
+						cost = {{ "i", 9259, 5 }},	-- 5x Troll Tribal Necklace
+					}),
+				},
 			}),
 			q(2934, {	-- Undamaged Venom Sac
 				sourceQuest = 2933,	-- Venom Bottles

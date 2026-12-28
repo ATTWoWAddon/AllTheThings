@@ -16,12 +16,26 @@ instanceroot(240, {	-- Wailing Caverns
 	},
 	lvl = 10,
 	groups = {
+		n(PROFESSIONS, {
+			prof(LEATHERWORKING, {
+				n(5784, {	-- Waldor <Journeyman Leatherworker>
+					coord = { 51.9, 55.5, MAP.KALIMDOR },	-- The cave reports the Kalimdor map
+					sym = {
+						SymSelector.select("LEATHERWORKING_APPRENTICE"),
+						{"pop"},
+					},
+				}),
+			}),
+		}),
 		n(QUESTS, {
 			description = "To get to the quest giver hub outside the instance:\n\nWhen facing the mouth of the cave, you should see that the entrance looks like a skull. The questgivers are in the left eye. To get there, climb up the mountain, drop onto the head, drop onto the brow, drop onto the nose, face the instance, and go into the eye on the left",
 			groups = {
 				q(1487, {	-- Deviate Eradication
 					qg = 5768,	-- Ebru <Disciple of Naralex>
-					coord = { 46.0, 35.7, MAP.THE_BARRENS },
+					coords = {
+						{ 46.0, 35.7, MAP.THE_BARRENS },
+						{ 51.9, 55.4, MAP.KALIMDOR },	-- The cave reports the Kalimdor map
+					},
 					lvl = 15,
 					groups = {
 						objective(1, {	-- 0/7 Deviate Ravager slain
@@ -43,7 +57,10 @@ instanceroot(240, {	-- Wailing Caverns
 				}),
 				q(1486, {	-- Deviate Hides
 					qg = 5767,	-- Nalpak <Disciple of Naralex>
-					coord = { 46.0, 35.7, MAP.THE_BARRENS },
+					coords = {
+						{ 46.0, 35.7, MAP.THE_BARRENS },
+						{ 51.9, 55.4, MAP.KALIMDOR },	-- The cave reports the Kalimdor map
+					},
 					lvl = 13,
 					groups = {
 						objective(1, {	-- 0/20 Deviate Hide
@@ -120,7 +137,7 @@ instanceroot(240, {	-- Wailing Caverns
 				q(1490, {	-- Nara Wildmane
 					sourceQuest = 1489,	-- Hamuul Runetotem
 					qg = 5769,	-- Arch Druid Hamuul Runetotem
-					coord = { 74.7, 30.2, MAP.THUNDER_BLUFF },
+					coord = { 78.4, 28.4, MAP.THUNDER_BLUFF },
 					races = HORDE_ONLY,
 					lvl = 10,
 				}),
@@ -179,7 +196,10 @@ instanceroot(240, {	-- Wailing Caverns
 		}),
 		n(VENDORS, {
 			n(5783, {	-- Kalldan Felmoon <Specialist Leatherworking Supplies>
-				coord = { 45.9, 35.7, MAP.THE_BARRENS },
+				coords = {
+					{ 45.9, 35.7, MAP.THE_BARRENS },
+					{ 51.8, 55.4, MAP.KALIMDOR },	-- The cave reports the Kalimdor map
+				},
 				sym = {
 					SymSelector.select("VENDOR_CURED_LEATHER"),	-- Cured Leather
 					{ "pop" },

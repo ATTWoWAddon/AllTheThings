@@ -105,9 +105,13 @@ instanceroot(239, {	-- Uldaman
 				sourceQuest = 2198,	-- The Shattered Necklace
 				qg = 6826,	-- Talvash del Kissel
 				coord = { 36.4, 3.6, IRONFORGE },
-				cost = { { "i", 2842, 5 } },	-- Silver Bar (x5)
 				races = ALLIANCE_ONLY,
 				lvl = 37,
+				groups = {
+					objective(1, {	-- 0/5 Silver Bar (x5)
+						cost = {{ "i", 2842, 5 }},	-- 5x Silver Bar (x5)
+					}),
+				},
 			}),
 			q(2283, {	-- Necklace Recovery
 				qg = 6986,	-- Dran Droffers <Droffers and Son Salvage>
@@ -237,21 +241,25 @@ instanceroot(239, {	-- Uldaman
 				sourceQuest = 2199,	-- Lore for a Price
 				qg = 6826,	-- Talvash del Kissel
 				coord = { 36.4, 3.6, IRONFORGE },
-				cost = {
-					{ "i", 3827, 1 },	-- Mana Potion
-					{ "i", 3857, 1 },	-- Coal
-					{ "i", 1708, 1 },	-- Sweet Nectar
-				},
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				lvl = 37,
 				groups = {
+					objective(1, {	-- 0/1 Mana Potion
+						cost = {{ "i", 3827, 1 }},	-- Mana Potion
+					}),
+					objective(2, {	-- 0/1 Coal
+						cost = {{ "i", 3857, 1 }},	-- Coal
+					}),
+					objective(3, {	-- 0/1 Sweet Nectar
+						cost = {{ "i", 1708, 1 }},	-- Sweet Nectar
+					}),
 					i(7667),	-- Talvash's Phial of Scrying
 				},
 			}),
 			q(2204, {	-- Restoring the Necklace (1/2)
 				sourceQuest = 2201,	-- Find the Gems
-				provider = { "i", 7667 },	-- Talvash's Phial of Scrying
+				qs = 7667,	-- Talvash's Phial of Scrying (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 37,
 				groups = {
@@ -272,10 +280,8 @@ instanceroot(239, {	-- Uldaman
 			}),
 			q(2977, {	-- Return to Ironforge
 				sourceQuest = 2954,	-- The Stone Watcher
-				providers = {
-					{ "o", 142343 },	-- Uldum Pedestal
-					{ "i", 6064 },	-- Miniature Platinum Discs
-				},
+				provider = { "o", 142343 },	-- Uldum Pedestal
+				qi = 6064,	-- Miniature Platinum Discs (PQI!)
 				coord = { 37.7, 81.5, TANARIS },
 				maps = { IRONFORGE },
 				races = ALLIANCE_ONLY,
@@ -283,10 +289,8 @@ instanceroot(239, {	-- Uldaman
 			}),
 			q(2967, {	-- Return to Thunder Bluff
 				sourceQuest = 2954,	-- The Stone Watcher
-				providers = {
-					{ "o", 142343 },	-- Uldum Pedestal
-					{ "i", 6064 },	-- Miniature Platinum Discs
-				},
+				provider = { "o", 142343 },	-- Uldum Pedestal
+				qi = 6064,	-- Miniature Platinum Discs (PQI!)
 				coord = { 37.7, 81.5, TANARIS },
 				maps = { THUNDER_BLUFF },
 				races = HORDE_ONLY,
@@ -359,13 +363,13 @@ instanceroot(239, {	-- Uldaman
 				lvl = 40,
 			}),
 			q(2279, {	-- The Platinum Discs (2/3) [Alliance]
-				provider = { "i", 6064 },	-- Miniature Platinum Discs
+				qs = 6064,	-- Miniature Platinum Discs (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 40,
 			}),
 			-- apparently there used to be A/H versions of these quests, then changed to one shared version in Cata?
 			q(2280, {	-- The Platinum Discs (2/3) [Horde]
-				provider = { "i", 6064 },	-- Miniature Platinum Discs
+				qs = 6064,	-- Miniature Platinum Discs (QS!)
 				races = HORDE_ONLY,
 				lvl = 40,
 			}),
@@ -392,7 +396,7 @@ instanceroot(239, {	-- Uldaman
 				},
 			}),
 			q(2198, {	-- The Shattered Necklace
-				provider = { "i", 7666 },	-- Shattered Necklace
+				qs = 7666,	-- Shattered Necklace (QS!)
 				races = ALLIANCE_ONLY,
 				lvl = 37,
 			}),

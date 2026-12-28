@@ -219,11 +219,9 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			}),
 			q(3446, {	-- Into the Depths
 				sourceQuest = 3444,	-- The Stone Circle
-				providers = {
-					{ "n",  7771 },	-- Marvon Rivetseeker
-					{ "i",  10466 },	-- Atal'ai Stone Circle
-					{ "o", 148836 },	-- Altar of Hakkar
-				},
+				qg = 7771,	-- Marvon Rivetseeker
+				provider = { "o", 148836 },	-- Altar of Hakkar
+				qi = 10466,	-- Atal'ai Stone Circle (PQI!)
 				coord = { 52.6, 45.8, TANARIS },
 				lvl = 46,
 			}),
@@ -275,10 +273,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			})),
 			q(3373, {	-- The Essence of Eranikus
 				description = "Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",
-				providers = {
-					{ "i",  10454 },	-- Essence of Eranikus
-					{ "o", 148512 },	-- Essence Font
-				},
+				provider = { "o", 148512 },	-- Essence Font
+				qs = 10454,	-- Essence of Eranikus (QS!)
 				lvl = 48,
 				groups = {
 					i(10455),	-- Chained Essence of Eranikus
@@ -290,9 +286,13 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 				qg = 5353,	-- Itharius
 				provider = { "i", 10589 },	-- Oathstone of Ysera's Dragonflight
 				coord = { 13.7, 71.7, SWAMP_OF_SORROWS },
-				cost = { { "i", 10455, 1 } },	-- Chained Essence of Eranikus
 				lvl = 48,
 				OnUpdate = ESSENCE_OF_ERANIKUS_PART_TWO_OnUpdate,
+				groups = {
+					objective(1, {	-- 0/1 Chained Essence of Eranikus
+						cost = {{ "i", 10455, 1 }},	-- Chained Essence of Eranikus
+					}),
+				},
 			}),
 			q(3528, {	-- The God Hakkar
 				sourceQuest = 4787,	-- The Ancient Egg
@@ -301,12 +301,12 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 				lvl = 40,
 				groups = {
 					objective(1, {	-- 0/1 Filled Egg of Hakkar
-						provider = { "i", 10662 },	-- Filled Egg of Hakkar
-						cr = 8443,	-- Avatar of Hakkar
-						cost = {
-							{ "i", 10465, 1 },	-- Egg of Hakkar
-							{ "i", 10663, 1 },	-- Essence of Hakkar
+						providers = {
+							{ "i", 10662 },	-- Filled Egg of Hakkar
+							{ "i", 10465 },	-- Egg of Hakkar
+							{ "i", 10663 },	-- Essence of Hakkar
 						},
+						cr = 8443,	-- Avatar of Hakkar
 					}),
 					i(10749),	-- Avenguard Helm
 					i(10750),	-- Lifeforce Dirk
@@ -409,10 +409,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			groups = {
 				q(3447, {	-- Secret of the Circle
 					sourceQuest = 3444,	-- The Stone Circle
-					providers = {
-						{ "n",   7771 },	-- Marvon Rivetseeker
-						{ "o", 148838 },	-- Idol of Hakkar
-					},
+					qg = 7771,	-- Marvon Rivetseeker
+					provider = { "o", 148838 },	-- Idol of Hakkar
 					coord = { 52.6, 45.8, TANARIS },
 					lvl = 46,
 					groups = {
@@ -542,10 +540,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 						},
 					}),
 					q(82081, {	-- A Broken Ritual (A)
-						providers = {
-							{ "i", 221346 },	-- Scapula of the Fallen Avatar (A)
-							{ "n",  14875 },	-- Molthor <Hand of Rastakhan>
-						},
+						qg = 14875,	-- Molthor <Hand of Rastakhan>
+						qs = 221346,	-- Scapula of the Fallen Avatar (A) (QS!)
 						coord = { 15.0, 15.2, STRANGLETHORN_VALE },
 						races = ALLIANCE_ONLY,
 						lvl = 50,
@@ -558,10 +554,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 						},
 					}),
 					q(82083, {	-- A Broken Ritual (H)
-						providers = {
-							{ "i", 221363 },	-- Scapula of the Fallen Avatar (H)
-							{ "n",  14875 },	-- Molthor <Hand of Rastakhan>
-						},
+						qg = 14875,	-- Molthor <Hand of Rastakhan>
+						qs = 221363,	-- Scapula of the Fallen Avatar (H) (QS!)
 						coord = { 15.0, 15.2, STRANGLETHORN_VALE },
 						races = HORDE_ONLY,
 						lvl = 50,
@@ -606,7 +600,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 							-- TODO: pt = "",
 							-- TODO: ru = "",
 							cn = "痹体恐惧氛围",
-							tw = "Aura of Paralyzing Dread",	-- TODO: verify it.
+							tw = "麻痺恐懼光環",
 						},
 						description = {
 							en = "You need to be debuffed from the Nightmare Amalgam to proc this quest. (do not engage it, just run away)",
@@ -747,11 +741,9 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 						},
 					}),
 					q(82096, {	-- Into the Depths
-						providers = {
-							{ "n",  7771 },	-- Marvon Rivetseeker
-							{ "i",  10466 },	-- Atal'ai Stone Circle
-							{ "o", 148836 },	-- Altar of Hakkar
-						},
+						qg = 7771,	-- Marvon Rivetseeker
+						provider = { "o", 148836 },	-- Altar of Hakkar
+						qi = 10466,	-- Atal'ai Stone Circle (PQI!)
 						coord = { 52.6, 45.8, TANARIS },
 						lvl = 50,
 					}),
@@ -810,10 +802,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 						},
 					}),
 					q(82097, {	-- Secret of the Circle
-						providers = {
-							{ "n",   7771 },	-- Marvon Rivetseeker
-							{ "o", 148838 },	-- Idol of Hakkar
-						},
+						qg = 7771,	-- Marvon Rivetseeker
+						provider = { "o", 148838 },	-- Idol of Hakkar
 						coord = { 52.6, 45.8, TANARIS },
 						lvl = 50,
 						groups = {
@@ -874,12 +864,12 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 						lvl = 50,
 						groups = {
 							objective(1, {	-- 0/1 Filled Egg of Hakkar
-								provider = { "i", 10662 },	-- Filled Egg of Hakkar
-								cr = 8443,	-- Avatar of Hakkar
-								cost = {
-									{ "i", 10465, 1 },	-- Egg of Hakkar
-									{ "i", 10663, 1 },	-- Essence of Hakkar
+								providers = {
+									{ "i", 10662 },	-- Filled Egg of Hakkar
+									{ "i", 10465 },	-- Egg of Hakkar
+									{ "i", 10663 },	-- Essence of Hakkar
 								},
+								cr = 8443,	-- Avatar of Hakkar
 							}),
 							i(221781),	-- Avenguard Helm
 							i(223329),	-- Lifeforce Dirk
@@ -904,10 +894,8 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					}),
 					q(82102, {	-- The Essence of Eranikus
 						description = "Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",
-						providers = {
-							{ "i", 221475 },	-- Essence of Eranikus
-							{ "o", 148512 },	-- Essence Font
-						},
+						provider = { "o", 148512 },	-- Essence Font
+						qs = 221475,	-- Essence of Eranikus (QS!)
 						lvl = 50,
 						groups = {
 							i(221474),	-- Chained Essence of Eranikus

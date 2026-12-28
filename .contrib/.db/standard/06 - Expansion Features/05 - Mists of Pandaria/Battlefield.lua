@@ -69,12 +69,31 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, bubbleDown({
 					qg = 71027,	-- Amber Kearnen
 					coord = { 54.4, 9.8, DUROTAR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Kor'kron Supply Lines
+							provider = { "i", 98002 },	-- Kor'kron Supply Lines
+						}),
+						objective(2, {	-- 0/1 Operation: Darkspear Destruction
+							provider = { "i", 98003 },	-- Operation: Darkspear Destruction
+						}),
+						objective(3, {	-- 0/1 Kor'kron Command Posts
+							provider = { "i", 98004 },	-- Kor'kron Command Posts
+						}),
+						objective(4, {	-- 0/1 Rescue Zen'tabra
+							provider = { "n", 71362 },	-- Zen'tabra
+						}),
+					},
 				}),
 				q(32810, {	-- The Darkspear Rebellion
 					sourceQuests = { 32809 },	-- Gathering Intelligence
 					qg = 71027,	-- Amber Kearnen
 					coord = { 54.4, 9.8, DUROTAR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Find Zen'tabra in Razor Hill
+							provider = { "n", 71320 },	-- Zen'tabra
+						}),
+					},
 				}),
 				q(32871, {	-- Vol'jin of the Darkspear
 					sourceQuests = { 32810 },	-- The Darkspear Rebellion
@@ -87,6 +106,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, bubbleDown({
 					qg = 70978,	-- Vol'jin
 					coord = { 49.7, 40.1, DUROTAR },
 					races = ALLIANCE_ONLY,
+					groups = {
+						objective(1, {	-- 0/15 Kor'kron Lumber
+							provider = { "i", 97530 },	-- Kor'kron Lumber
+						}),
+						objective(2, {	-- 0/15 Kor'kron Stone
+							provider = { "i", 97543 },	-- Kor'kron Stone
+						}),
+						objective(3, {	-- 0/15 Kor'kron Oil
+							provider = { "i", 97544 },	-- Kor'kron Oil
+						}),
+						objective(4, {	-- 0/15 Kor'kron Meat
+							provider = { "i", 97545 },	-- Kor'kron Meat
+						}),
+					},
 				}),
 				q(32895, {	-- The Road to War
 					sourceQuests = { 32811 },	-- Battlefield: Barrens
@@ -120,24 +153,53 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, bubbleDown({
 					qg = 71333,	-- Ki'ta Arrowtusk
 					coord = { 49.8, 40.0, DUROTAR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/1 Listen to Ki'ta Arrowtusk
+							provider = { "n", 71310 },	-- Ki'ta Arrowtusk
+						}),
+					},
 				}),
 				q(32819, {	-- Battlefield: Barrens
 					sourceQuests = { 32867 },	-- Vol'jin of the Darkspear
 					qg = 70978,	-- Vol'jin
 					coord = { 49.7, 40.1, DUROTAR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/15 Kor'kron Lumber
+							provider = { "i", 97530 },	-- Kor'kron Lumber
+						}),
+						objective(2, {	-- 0/15 Kor'kron Oil
+							provider = { "i", 97544 },	-- Kor'kron Oil
+						}),
+						objective(3, {	-- 0/15 Kor'kron Meat
+							provider = { "i", 97545 },	-- Kor'kron Meat
+						}),
+						objective(4, {	-- 0/15 Kor'kron Stone
+							provider = { "i", 97543 },	-- Kor'kron Stone
+						}),
+					},
 				}),
 				q(32813, {	-- Battle of Sen'jin Village
 					sourceQuests = { 32819 },	-- Battlefield: Barrens
 					qg = 70978,	-- Vol'jin
 					coord = { 49.7, 40.1, DUROTAR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/5 Kor'kron Mortar sabotaged
+							provider = { "n", 71043 },	-- Kor'kron Mortar
+						}),
+					},
 				}),
 				q(32814, {	-- Battle of Razor Hill
 					sourceQuests = { 32813 },	-- Battle of Sen'jin Village
 					qg = 70978,	-- Vol'jin
 					coord = { 49.7, 40.1, DUROTAR },
 					races = HORDE_ONLY,
+					groups = {
+						objective(1, {	-- 0/6 Captives freed from cages
+							provider = { "o", 219391 },	-- Kor'kron Cage
+						}),
+					},
 				}),
 				q(32896, {	-- The Road to War
 					sourceQuests = { 32814 },	-- Battle of Razor Hill

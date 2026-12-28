@@ -176,14 +176,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						-- #if BEFORE 4.0.3
 						objective(1, {	-- 0/1 Amulet of Union
-							provider = { "i", 17758 },	-- Amulet of Union
-							cost = {
-								{ "i", 17757, 1 },	-- Amulet of Spirits
-								{ "i", 17761, 1 },	-- Gem of the First Khan
-								{ "i", 17762, 1 },	-- Gem of the Second Kahn
-								{ "i", 17763, 1 },	-- Gem of the Third Kahn
-								{ "i", 17764, 1 },	-- Gem of the Fourth Kahn
-								{ "i", 17765, 1 },	-- Gem of the Fifth Kahn
+							providers = {
+								{ "i", 17758 },	-- Amulet of Union
+								{ "i", 17757 },	-- Amulet of Spirits
+								{ "i", 17761 },	-- Gem of the First Khan
+								{ "i", 17762 },	-- Gem of the Second Kahn
+								{ "i", 17763 },	-- Gem of the Third Kahn
+								{ "i", 17764 },	-- Gem of the Fourth Kahn
+								{ "i", 17765 },	-- Gem of the Fifth Kahn
 							},
 						}),
 						i(17757, {	-- Amulet of Spirits
@@ -272,8 +272,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					groups = {
 						-- #if BEFORE 4.0.3
 						objective(1, {	-- 0/8 Vylestem Vines healed
-							provider = { "n", 13696 },	-- Noxxious Scion
-							cost = { { "i", 17696, 1 } },	-- Filled Cerulean Vial
+							providers = {
+								{ "n", 13696 },	-- Noxxious Scion
+								{ "i", 17696 },	-- Filled Cerulean Vial
+							},
 							description = "Use the Filled Cerulean Vial on the vines and then kill the Scions that are spawned.",
 						}),
 						i(17696, {	-- Filled Cerulean Vial

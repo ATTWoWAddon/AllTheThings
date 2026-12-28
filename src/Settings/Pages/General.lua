@@ -22,7 +22,7 @@ local Groups = {
 		-- Heirlooms aren't in the game until late Wrath Classic.
 		C_Heirloom and GameBuildVersion >= 30000 and { "HEIRLOOMS", "Heirlooms", icon = "Expansion_WOTLK", iconBuild = 30000, extras = {
 			-- Heirloom Upgrades added with WOD
-			GameBuildVersion >= 60000 and { "HEIRLOOMS_UPGRADES", "HeirloomUpgrades", icon = "Expansion_WOD", iconBuild = 60000, parent = "Heirlooms" },
+			GameBuildVersion >= 60000 and { "HEIRLOOMS_UPGRADES", "HeirloomUpgrades", icon = "Expansion_WOD", iconBuild = 60000 },
 		} } or false,
 		-- Illusions were added with the Transmog API during Legion
 		C_TransmogCollection and GameBuildVersion >= 70000 and { "ILLUSIONS", "Illusions", icon = "Expansion_LEGION", iconBuild = 70000 } or false,
@@ -46,7 +46,7 @@ local Groups = {
 		{ "QUESTS", "Quests", extras = {
 			{ "QUESTS_LOCKED", "QuestsLocked" },
 			{ "QUESTS_HIDDEN_TRACKER", "QuestsHidden" },
-			app.SupportsObjectives and { "OBJECTIVES", "QuestObjectives", parent = "Quests" },
+			app.SupportsObjectives and { "OBJECTIVES", "QuestObjectives" },
 		} },
 		{ "RECIPES", "Recipes", extras = {
 			GameBuildVersion >= 100000 and { "FIRST_CRAFTS", "FirstCrafts", icon = "Expansion_DF", iconBuild = 100000 },
@@ -94,7 +94,9 @@ local function CreateTrackingCheckbox(thing)
 		tooltip = tooltip .. "\n\n" .. L.ACC_WIDE_DEFAULT;
 	end
 	local trackingOption = "Thing:"..key
-	local parentTrackingOption = thing.parent and "Thing:"..thing.parent
+	-- Things which belong to another Thing can only be changed while that one is tracked
+	local parent = settings.ThingParents[key]
+	local parentTrackingOption = parent and "Thing:"..parent
 	local cb = content:CreateCheckBox(name,
 		function(self)
 			self:SetChecked(settings:Get(trackingOption))
@@ -204,6 +206,27 @@ local function CreateBattlePetExtras(previous)
 	cb.SettingsOption.tooltip = tooltip;
 	cb.SettingsOption.IsChanged = function() return settings.IsSettingChanged(setting) end
 	AlignAfter(cb, previous);
+
+	-- Battle Pets can also be tracked until a copy (or with Max Copies, every copy) is level 25 and Rare
+	if not (C_PetJournal and C_PetJournal.GetPetStats) then return end
+	local progressionSetting = "Track:BattlePetMaxProgression";
+	local progressionLabel = rawget(L, "BATTLE_PETS_MAX_PROGRESSION_CHECKBOX") or "Max Level & Rare";
+	local progressionTooltip = rawget(L, "BATTLE_PETS_MAX_PROGRESSION_CHECKBOX_TOOLTIP")
+		or "Enable this to also track whether your battle pets are level 25 and Rare.\n\nOn its own, a species is done once one copy is level 25 and Rare. Together with Max Copies, every copy up to the most the game allows has to be level 25 and Rare.\n\nA species still counts once toward your progress as soon as you own one copy, so your totals and mode don't change. Pets which can't battle only count copies.";
+	local progressionCB = content:CreateCheckBox(progressionLabel,
+	function(self)
+		self:SetChecked(settings:Get(progressionSetting))
+		settings.SetUsable(self, settings:Get("Thing:BattlePets") or app.MODE_DEBUG)
+	end,
+	function(self)
+		settings:Set(progressionSetting, self:GetChecked())
+		settings:UpdateMode(1)
+	end)
+	settings.StyleCheckBox(progressionCB, LABEL_WIDTH);
+	progressionCB:SetATTTooltip(progressionTooltip)
+	progressionCB.SettingsOption.tooltip = progressionTooltip;
+	progressionCB.SettingsOption.IsChanged = function() return settings.IsSettingChanged(progressionSetting) end
+	AlignAfter(progressionCB, cb);
 end
 
 local function DimInDebugMode(self)
@@ -318,7 +341,7 @@ for _,group in ipairs(Groups) do
 				local cb = CreateTrackingCheckbox(thing);
 				cb:SetPoint("TOPLEFT", content, "TOPLEFT", TRACK_X, y);
 				if thing.isTransmog then CreateTransmogExtras(cb); end
-				if thing.isBattlePets then CreateBattlePetExtras(cb); end
+				if thing.isBattlePets and not app.IsForever then CreateBattlePetExtras(cb); end
 				if thing.extras then
 					for _,extra in ipairs(thing.extras) do
 						if extra then

@@ -207,46 +207,38 @@ i(249524, 1248599);	-- Enchant Bracer - Superior Agility
 i(22392, 27837);	-- Enchant 2H Weapon - Agility
 i(19445, 23800);	-- Enchant Weapon - Agility
 i(279297, 1306522);	-- Libram of Infusion
+i(279295, 1306520);	-- Torch of Light
+i(279296, 1306521);	-- Steadfast Libram
+i(279298, 1306523);	-- Totem of Urgency
+i(279299, 1306524);	-- Idol of Swiftness
+i(279300, 1306525);	-- Idol of the Ursine Twins
+i(18259, 22749);	-- Enchant Weapon - Spell Power
+i(18260, 22750);	-- Enchant Weapon - Healing Power
 i(19446, 23801);	-- Enchant Bracer - Mana Regeneration
 i(19447, 23802);	-- Enchant Bracer - Healing Power
+i(274391, 1219577);	-- Enchant Off-Hand - Superior Intellect
+i(274392, 1219578);	-- Enchant Off-Hand - Excellent Spirit
+i(274395, 1219581);	-- Enchant Shield - Excellent Stamina
+i(274400, 1220623);	-- Enchant Shield - Critical Strike
 --- UNKNOWN ---
 --[[
 r(1217189),	-- Enchant Bracer - Spell Power
 i(235526),	-- TODO: Item name not known yet.
 i(273596),	-- Enchant Bracer - Spell Power
-r(1219577),	-- Enchant Off-Hand - Superior Intellect
 i(273598),	-- Enchant Off-Hand - Superior Intellect
-i(274391),	-- Formula: Enchant Off-Hand - Superior Intellect
-r(1219578),	-- Enchant Off-Hand - Excellent Spirit
 i(273599),	-- Enchant Off-Hand - Excellent Spirit
-i(274392),	-- Formula: Enchant Off-Hand - Excellent Spirit
 r(1219579),	-- Enchant Off-Hand - Wisdom
 i(273600),	-- Enchant Off-Hand - Wisdom
 r(1219580),	-- Enchant 2H Weapon - Spellblasting
 i(273601),	-- Enchant 2H Weapon - Spellblasting
-r(1219581),	-- Enchant Shield - Excellent Stamina
 i(273602),	-- Enchant Shield - Excellent Stamina
-i(274395),	-- Formula: Enchant Shield - Excellent Stamina
-r(1220623),	-- Enchant Shield - Critical Strike
 i(273605),	-- Enchant Shield - Critical Strike
-i(274400),	-- Formula: Enchant Shield - Critical Strike
 r(1231164),	-- Enchant Weapon - Grand Sorcerer
 i(241201),	-- Formula: Enchant Weapon - Grand Sorcerer
 i(273609),	-- Enchant Weapon - Grand Sorcerer
 i(273614),	-- Enchant Bracer - Agility
 r(1248515),	-- Greater Eternal Wand
 i(249522),	-- Formula: Greater Eternal Wand
--- new raid?
-r(1306520),	-- Torch of Light
-r(1306521),	-- Steadfast Libram
-r(1306523),	-- Totem of Urgency
-r(1306524),	-- Idol of Swiftness
-r(1306525),	-- Idol of the Ursine Twins
-i(279295),	-- Formula: Torch of Light
-i(279296),	-- Formula: Steadfast Libram
-i(279298),	-- Formula: Totem of Urgency
-i(279299),	-- Formula: Idol of Swiftness
-i(279300),	-- Formula: Idol of the Ursine Twins
 --- UNRELEASED CONTENT ---
 -- BRD
 i(19444, 23799);	-- Enchant Weapon - Strength
@@ -254,8 +246,6 @@ i(19444, 23799);	-- Enchant Weapon - Strength
 i(19448, 23803);	-- Enchant Weapon - Mighty Spirit
 i(19449, 23804);	-- Enchant Weapon - Mighty Intellect
 -- MC
-i(18260, 22750);	-- Enchant Weapon - Healing Power
-i(18259, 22749);	-- Enchant Weapon - Spell Power
 -- Argent Dawn P3
 -- Silithus P4
 -- ZG

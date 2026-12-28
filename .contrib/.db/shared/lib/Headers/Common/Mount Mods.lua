@@ -16,6 +16,6 @@ MOUNT_MODS = createHeader({
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "坐骑定制",
-		tw = "坐騎修飾",
+		tw = "坐騎自訂選項",
 	},
 });

@@ -14,6 +14,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 				q(83166, {	-- Ara-Kara, the City of Echoes: Harvest's End
 					provider = { "n", 224733 },	-- Tulumun
 					coord = { 56.2, 42.3, AZJ_KAHET },
+					groups = {
+						objective(1, {	-- 0/1 Ki'katal, the Harvester defeated
+							provider = { "n", 215407 },	-- Ki'katal the Harvester
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

@@ -244,9 +244,11 @@ maproot(KALIMDOR, SILITHUS, {
 				qg = 15306,	-- Bor Wildmane
 				coord = { 48.6, 37.8, SILITHUS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 20513, 1 } },	-- Abyssal Crest
 				lvl = 60,
 				groups = {
+					objective(1, {	-- 0/1 Abyssal Crest
+						cost = {{ "i", 20513, 1 }},	-- Abyssal Crest
+					}),
 					i(20603, {	-- Bag of Spoils
 						i(20694),	-- Glowing Black Orb
 						i(20693),	-- Weighted Cloak
@@ -259,10 +261,12 @@ maproot(KALIMDOR, SILITHUS, {
 				qg = 15306,	-- Bor Wildmane
 				coord = { 48.6, 37.8, SILITHUS },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 20513, 3 } },	-- Abyssal Crest
 				repeatable = true,
 				lvl = 60,
 				groups = {
+					objective(1, {	-- 0/3 Abyssal Crest
+						cost = {{ "i", 20513, 3 }},	-- 3x Abyssal Crest
+					}),
 					i(20603, {	-- Bag of Spoils
 						i(20694),	-- Glowing Black Orb
 						i(20693),	-- Weighted Cloak
@@ -293,10 +297,12 @@ maproot(KALIMDOR, SILITHUS, {
 				coord = { 48.6, 37.8, SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 20514, 3 } },	-- Abyssal Signet
 				repeatable = true,
 				lvl = 54,
 				groups = {
+					objective(1, {	-- 0/3 Abyssal Signet
+						cost = {{ "i", 20514, 3 }},	-- 3x Abyssal Signet
+					}),
 					i(20601, {	-- Sack of Spoils
 						i(20695),	-- Abyssal War Beads
 						i(20696),	-- Crystal Spiked Maul
@@ -563,26 +569,7 @@ maproot(KALIMDOR, SILITHUS, {
 				lvl = 54,
 			})),
 			applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, q(8308, {	-- Brann Bronzebeard's Lost Letter
-				provider = { "i", 20461 },	-- Brann Bronzebeard's Lost Letter
-				crs = {
-					13301,	-- Hive'Ashi Ambusher
-					11722,	-- Hive'Ashi Defender
-					13136,	-- Hive'Ashi Drone
-					11723,	-- Hive'Ashi Sandstalker
-					11698,	-- Hive'Ashi Stinger
-					11724,	-- Hive'Ashi Swarmer
-					11721,	-- Hive'Ashi Worker
-					11730,	-- Hive'Regal Ambusher
-					11731,	-- Hive'Regal Burrower
-					11734,	-- Hive'Regal Hive Lord
-					11733,	-- Hive'Regal Slavemaker
-					11732,	-- Hive'Regal Spitfire
-					11729,	-- Hive'Zora Hive Sister
-					11728,	-- Hive'Zora Reaver
-					11726,	-- Hive'Zora Tunneler
-					11727,	-- Hive'Zora Wasp
-					11725,	-- Hive'Zora Waywatcher
-				},
+				qs = 20461,	-- Brann Bronzebeard's Lost Letter (QS!)
 				lvl = lvlsquish(58, 58, 15),
 				groups = {
 					i(20723),	-- Brann's Trusty Pick
@@ -810,12 +797,14 @@ maproot(KALIMDOR, SILITHUS, {
 				coord = { 52.0, 38.2, SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 14344, 1 },	-- Large Brilliant Shard
-					{ "i", 20513, 3 },	-- Abyssal Crest
-				},
 				lvl = 54,
 				groups = {
+					objective(1, {	-- 0/1 Large Brilliant Shard
+						cost = {{ "i", 14344, 1 }},	-- Large Brilliant Shard
+					}),
+					objective(2, {	-- 0/3 Abyssal Crest
+						cost = {{ "i", 20513, 3 }},	-- 3x Abyssal Crest
+					}),
 					i(20422),	-- Twilight Cultist Medallion of Station
 				},
 			}),
@@ -1166,13 +1155,15 @@ maproot(KALIMDOR, SILITHUS, {
 				qg = 15282,	-- Aurel Goldleaf
 				coord = { 52.0, 38.2, SILITHUS },
 				timeline = { REMOVED_4_0_3 },
-				cost = {
-					{ "i", 14344, 1 },	-- Large Brilliant Shard
-					{ "i", 20513, 3 },	-- Abyssal Crest
-				},
 				repeatable = true,
 				lvl = 54,
 				groups = {
+					objective(1, {	-- 0/1 Large Brilliant Shard
+						cost = {{ "i", 14344, 1 }},	-- Large Brilliant Shard
+					}),
+					objective(2, {	-- 0/3 Abyssal Crest
+						cost = {{ "i", 20513, 3 }},	-- 3x Abyssal Crest
+					}),
 					i(20422),	-- Twilight Cultist Medallion of Station
 				},
 			}),
@@ -1413,9 +1404,11 @@ maproot(KALIMDOR, SILITHUS, {
 				coord = { 48.6, 37.8, SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 20514, 1 } },	-- Abyssal Signet
 				lvl = 54,
 				groups = {
+					objective(1, {	-- 0/1 Abyssal Signet
+						cost = {{ "i", 20514, 1 }},	-- Abyssal Signet
+					}),
 					i(20601, {	-- Sack of Spoils
 						i(20695),	-- Abyssal War Beads
 						i(20696),	-- Crystal Spiked Maul
@@ -2918,6 +2911,27 @@ maproot(KALIMDOR, SILITHUS, {
 			}),
 		}),
 		n(ZONE_DROPS, {
+			applyclassicphase(PHASE_THREE_SILITHUS_EXPEDITION_QUESTS, i(20461, {	-- Brann Bronzebeard's Lost Letter
+				crs = {
+					13301,	-- Hive'Ashi Ambusher
+					11722,	-- Hive'Ashi Defender
+					13136,	-- Hive'Ashi Drone
+					11723,	-- Hive'Ashi Sandstalker
+					11698,	-- Hive'Ashi Stinger
+					11724,	-- Hive'Ashi Swarmer
+					11721,	-- Hive'Ashi Worker
+					11730,	-- Hive'Regal Ambusher
+					11731,	-- Hive'Regal Burrower
+					11734,	-- Hive'Regal Hive Lord
+					11733,	-- Hive'Regal Slavemaker
+					11732,	-- Hive'Regal Spitfire
+					11729,	-- Hive'Zora Hive Sister
+					11728,	-- Hive'Zora Reaver
+					11726,	-- Hive'Zora Tunneler
+					11727,	-- Hive'Zora Wasp
+					11725,	-- Hive'Zora Waywatcher
+				},
+			})),
 			i(20404, {	-- Encrypted Twilight Text
 				crs = {
 					15308,	-- Twilight Prophet <Twilight's Hammer>

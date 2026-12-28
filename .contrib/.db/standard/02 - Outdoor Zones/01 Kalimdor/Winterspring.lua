@@ -245,6 +245,10 @@ maproot(KALIMDOR, WINTERSPRING, {
 						sourceAchievement = 6602,	-- Taming Kalimdor
 						isDaily = true,
 						groups = {
+							objective(1, {	-- 0/1 Defeat Stone Cold Trixxy
+								provider = { "n", 66466 },	-- Stone Cold Trixxy <Grand Master Pet Tamer>
+								coord = { 65.6, 64.4, WINTERSPRING },
+							}),
 							i(89125),	-- Sack of Pet Supplies
 						},
 					}),
@@ -510,12 +514,26 @@ maproot(KALIMDOR, WINTERSPRING, {
 				timeline = { ADDED_7_1_5 },
 				requireSkill = 2477,	-- Classic Blacksmithing
 				groups = {
+					objective(1, {	-- 0/1 Core of Bael'Gar
+						provider = { "i", 142352 },	-- Core of Bael'Gar
+						cr = 9016,	-- Bael'Gar
+					}),
+					objective(2, {	-- 0/1 Core of Roccor
+						provider = { "i", 142353 },	-- Core of Roccor
+						cr = 9025,	-- Lord Roccor
+					}),
+					objective(3, {	-- 0/1 Essence of Incendius
+						provider = { "i", 142354 },	-- Essence of Incendius
+						cr = 9017,	-- Lord Incendius
+					}),
+					objective(4, {	-- 0/1 Essence of Magmus
+						provider = { "i", 142355 },	-- Essence of Magmus
+						cr = 9938,	-- Magmus
+					}),
+					objective(5, {	-- 0/1 Blackrock Ruby
+						provider = { "i", 142351 },	-- Blackrock Ruby
+					}),
 					i(142357),	-- Plans: Dawn's Edge (RECIPE!)
-					i(142351),	-- Blackrock Ruby (QI!)
-					i(142352),	-- Core of Bael'Gar (QI!)
-					i(142353),	-- Core of Roccor (QI!)
-					i(142354),	-- Essence of Incendius (QI!)
-					i(142355),	-- Essence of Magmus (QI!)
 				},
 			}),
 			q(28618, {	-- Boulder Delivery
@@ -523,7 +541,10 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 48965,	-- Deez Rocksnitch
 				coord = { 59.7, 49.6, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
-				groups = { i(64638) },	-- Boulder-in-a-Box (PQI!)
+				qi = 64638,	-- Boulder-in-a-Box (PQI!)
+				groups = {
+					i(64638),	-- Boulder-in-a-Box (PQI!)
+				},
 			}),
 			q(5055, {	-- Brumeran of the Chillwind
 				sourceQuest = 5054,	-- Ursius of the Shardtooth
@@ -559,6 +580,11 @@ maproot(KALIMDOR, WINTERSPRING, {
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Chillwind E'ko
+						provider = { "i", 12434 },	-- Chillwind E'ko
+						coord = { 56.8, 24.4, WINTERSPRING },
+						cr = 7448,	-- Chillwind Chimaera
+					}),
 					i(12457),	-- Juju Chill
 				},
 			}),
@@ -628,9 +654,11 @@ maproot(KALIMDOR, WINTERSPRING, {
 				groups = {
 					objective(1, {	-- Try out Winterspring Cat Toy
 						provider = { "i", 68668 },	-- Winterspring Cat Toy
+					}),
+					i(68668, {	-- Winterspring Cat Toy (QI!)
 						cost = {
-							{ "i", 68663, 1 },	-- Tough Yeti Hide
-							{ "i", 68662, 5 },	-- Wildkin Feather
+							{ "i", 68662, 5 },	-- 5x Wildkin Feather
+							{ "i", 68663, 1 },	-- 1x Tough Yeti Hide
 						},
 					}),
 					i(68663, {	-- Tough Yeti Hide
@@ -797,6 +825,11 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 48965,	-- Deez Rocksnitch
 				coord = { 59.7, 49.6, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
+				groups = {
+					objective(1, {	-- 0/7 Pure Glacier Ice
+						provider = { "i", 64662 },	-- Pure Glacier Ice
+					}),
+				},
 			}),
 			q(28640, {	-- Fresh Frostsabers
 				sourceQuest = 28718,	-- Where There's Smoke, There's Delicious Meat
@@ -817,10 +850,12 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, WINTERSPRING },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12436, 3 } },	-- Frostmaul E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Frostmaul E'ko
+						cost = {{ "i", 12436, 3 }},	-- 3x Frostmaul E'ko
+					}),
 					i(12460),	-- Juju Might
 				},
 			}),
@@ -829,10 +864,12 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, WINTERSPRING },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12430, 3 } },	-- Frostsaber E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Frostsaber E'ko
+						cost = {{ "i", 12430, 3 }},	-- 3x Frostsaber E'ko
+					}),
 					i(12450),	-- Juju Flurry
 				},
 			}),
@@ -870,6 +907,11 @@ maproot(KALIMDOR, WINTERSPRING, {
 				coord = { 46.6, 17.6, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
+				groups = {
+					objective(1, {	-- 0/8 Frostsaber Cub
+						provider = { "i", 68638 },	-- Frostsaber Cub
+					}),
+				},
 			}),
 			q(4901, {	-- Guardians of the Altar
 				sourceQuest = 979,	-- Find Ranshalla
@@ -881,7 +923,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 			}),
 			q(4882, {	-- Guarding Secrets (1/2)
 				sourceQuest = 4741,	-- Wild Guardians (2/3)
-				provider = { "i", 12558 },	-- Blue-feathered Necklace
+				qs = 12558,	-- Blue-feathered Necklace (QS!)
 				timeline = { REMOVED_4_0_3 },
 				maps = { FELWOOD },
 				races = HORDE_ONLY,
@@ -951,6 +993,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 48965,	-- Deez Rocksnitch
 				coord = { 59.7, 49.6, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
+				qi = 64665,	-- Instant Ice Block (PQI!)
 				groups = {
 					i(64665),	-- Instant Ice Block (PQI!)
 					--
@@ -965,10 +1008,12 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, WINTERSPRING },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12435, 3 } },	-- Ice Thistle E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Ice Thistle E'ko
+						cost = {{ "i", 12435, 3 }},	-- 3x Ice Thistle E'ko
+					}),
 					i(12459),	-- Juju Escape
 				},
 			}),
@@ -1060,12 +1105,16 @@ maproot(KALIMDOR, WINTERSPRING, {
 					-- #endif
 				},
 				maxReputation = { FACTION_EVERLOOK, NEUTRAL },	-- Everlook, must be less than Neutral
-				cost = {
-					{ "i", 14047, 40 },	-- Runecloth
-					{ "i", 3857, 4 },	-- Coal
-				},
 				repeatable = true,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- 0/40 Runecloth
+						cost = {{ "i", 14047, 40 }},	-- 40x Runecloth
+					}),
+					objective(2, {	-- 0/4 Coal
+						cost = {{ "i", 3857, 4 }},	-- 4x Coal
+					}),
+				},
 			}),
 			q(978, {	-- Moontouched Wildkin
 				sourceQuest = 3661,	-- Favored of Elune?
@@ -1088,7 +1137,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 				provider = { "o", 207179 },	-- Winterfall Cauldron
 				coord = { 24.4, 47.6, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
-				groups = { i(12813) },	-- Flask of Mystery Goo (QI!)
+				qi = 12813,	-- Flask of Mystery Goo (PQI!)
 			}),
 			q(28701, {	-- Out of Harm's Way
 				sourceQuest = 28674,	-- Starfall Village
@@ -1272,10 +1321,12 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, WINTERSPRING },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12432, 3 } },	-- Shardtooth E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Shardtooth E'ko
+						cost = {{ "i", 12432, 3 }},	-- 3x Shardtooth E'ko
+					}),
 					i(12455),	-- Juju Ember
 				},
 			}),
@@ -1309,9 +1360,9 @@ maproot(KALIMDOR, WINTERSPRING, {
 						providers = {
 							{ "n", 10737 },	-- Shy-Rotam
 							{ "o", 177684 },	-- Stone of Shy-Rotam
+							{ "i", 12733 },	-- Sacred Frostsaber Meat
 						},
 						coord = { 49.8, 9.8, WINTERSPRING },
-						cost = { { "i", 12733, 1 } },	-- Sacred Frostsaber Meat
 					}),
 					-- #if BEFORE 4.0.3
 					i(12733, {	-- Sacred Frostsaber Meat
@@ -1370,7 +1421,10 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 49399,	-- Remma Curtainfire
 				coord = { 45.6, 41.5, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
-				groups = { i(64677) },	-- Box of Bugkill Fumigators (PQI!)
+				qi = 64677,	-- Box of Bugkill Fumigators (PQI!)
+				groups = {
+					i(64677),	-- Box of Bugkill Fumigators (PQI!)
+				},
 			}),
 			q(28706, {	-- Spray it Forward
 				qg = 49407,	-- Rinno Curtainfire
@@ -1383,6 +1437,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 49400,	-- Marcy Curtainfire
 				coord = { 46.2, 42.5, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
+				qi = 64677,	-- Box of Bugkill Fumigators (PQI!)
 				groups = {
 					i(64677),	-- Box of Bugkill Fumigators (PQI!)
 					--
@@ -1481,7 +1536,12 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 10929,	-- Haleh
 				coord = { 58.0, 63.7, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
-				groups = { i(66060) },	-- Empowered Dreamcatcher (PQI!)
+				qi = 66060,	-- Empowered Dreamcatcher (PQI!)
+				groups = {
+					objective(1, {	-- 0/5 Arcane Tesseract closed
+						provider = { "n", 50291 },	-- Arcane Tesseract
+					}),
+				},
 			}),
 			q(5253, {	-- The Crystal of Zin-Malor
 				sourceQuest = 5252,	-- Remorseful Highborne
@@ -1519,14 +1579,14 @@ maproot(KALIMDOR, WINTERSPRING, {
 			},
 			q(28471, {	-- The Final Piece
 				sourceQuest = 28469,	-- Winterfall Runners
-				provider = { "i", 12842 },	-- Crudely-Written Log
+				qs = 12842,	-- Crudely-Written Log (QS!)
 				coord = { 36.9, 55.6, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
 				cr = 10738,	-- High Chief Winterfall
 			}),
 			q(5123, {	-- The Final Piece
 				sourceQuest = 5087,	-- Winterfall Runners
-				provider = { "i", 12842 },	-- Crudely-Written Log
+				qs = 12842,	-- Crudely-Written Log (QS!)
 				coord = { 69.6, 38.2, WINTERSPRING },
 				timeline = { REMOVED_4_0_3 },
 				cr = 10738,	-- High Chief Winterfall
@@ -1605,13 +1665,19 @@ maproot(KALIMDOR, WINTERSPRING, {
 				coord = { 46.6, 17.6, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
 				cost = {
-					{ "i", 68644, 20 },	-- Winterspring Cub Whisker
-					{ "i", 14047, 20 },	-- Runecloth
-					{ "i", 8170, 20 },	-- Rugged Leather
 					{ "g", 800000 },	-- 80g
 				},
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/20 Winterspring Cub Whisker
+						cost = {{ "i", 68644, 20 }},	-- 20x Winterspring Cub Whisker
+					}),
+					objective(2, {	-- 0/20 Runecloth
+						cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+					}),
+					objective(3, {	-- 0/20 Rugged Leather
+						cost = {{ "i", 8170, 20 }},	-- 20x Rugged Leather
+					}),
 					i(13086),	-- Winterspring Frostsaber (MOUNT!)
 				},
 			}),
@@ -1691,7 +1757,10 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 48965,	-- Deez Rocksnitch
 				coord = { 59.7, 49.6, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
-				groups = { i(64661) },	-- Super-Gro Insta-Tree (PQI!)
+				qi = 64661,	-- Super-Gro Insta-Tree (PQI!)
+				groups = {
+					i(64661),	-- Super-Gro Insta-Tree (PQI!)
+				},
 			}),
 			q(6603, {	-- Trouble in Winterspring!
 				qg = 11754,	-- Meggi Peppinrocker
@@ -1747,7 +1816,11 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 48723,	-- Tanrir
 				coord = { 65.3, 46.2, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
-				groups = { i(64637) },	-- Tanrir's Overcharged Totem (PQI!)
+				groups = {
+					objective(1, {	-- 0/4 Winterfall Earth Totem overloaded
+						provider = { "i", 64637 },	-- Tanrir's Overcharged Totem
+					}),
+				},
 			}),
 			q(28842, {	-- Umbranse's Deliverance
 				sourceQuest = 28840,	-- Winterwater
@@ -1819,10 +1892,12 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, WINTERSPRING },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12433, 3 } },	-- Wildkin E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Wildkin E'ko
+						cost = {{ "i", 12433, 3 }},	-- 3x Wildkin E'ko
+					}),
 					i(12458),	-- Juju Guile
 				},
 			}),
@@ -1831,15 +1906,17 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 10307,	-- Witch Doctor Mau'ari
 				coord = { 61.8, 38.2, WINTERSPRING },
 				timeline = { REMOVED_4_0_3 },
-				cost = { { "i", 12431, 3 } },	-- Winterfall E'ko
 				repeatable = true,
 				lvl = 55,
 				groups = {
+					objective(1, {	-- 0/3 Winterfall E'ko
+						cost = {{ "i", 12431, 3 }},	-- 3x Winterfall E'ko
+					}),
 					i(12451),	-- Juju Power
 				},
 			}),
 			q(5083, {	-- Winterfall Firewater
-				provider = { "i", 12771 },	-- Empty Firewater Flask
+				qs = 12771,	-- Empty Firewater Flask (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 52,
 			}),
@@ -1910,6 +1987,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 				qg = 9298,	-- Donova Snowden
 				coord = { 25.1, 58.5, WINTERSPRING },
 				timeline = { ADDED_4_0_3 },
+				qi = 12842,	-- Crudely-Written Log (PQI!)
 				groups = {
 					i(13158),	-- Words of the High Chief
 					i(34424, {	-- Power of the High Chief
@@ -1927,6 +2005,7 @@ maproot(KALIMDOR, WINTERSPRING, {
 				timeline = { REMOVED_4_0_3 },
 				maps = { FELWOOD },
 				lvl = 52,
+				qi = 12842,	-- Crudely-Written Log (PQI!)
 				groups = {
 					i(13158),	-- Words of the High Chief
 					i(34424, {	-- Power of the High Chief

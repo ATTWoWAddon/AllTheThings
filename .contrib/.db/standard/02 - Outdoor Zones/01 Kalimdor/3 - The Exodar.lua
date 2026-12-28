@@ -63,17 +63,25 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 20604,	-- Dugiru <Alliance Cloth Quartermaster>
 					coord = { 63.5, 67.7, THE_EXODAR },
 					timeline = { REMOVED_4_0_3},
-					cost = { { "i", 4338, 60 } },	-- 60x Mageweave Cloth
 					races = ALLIANCE_ONLY,
 					lvl = 40,
+					groups = {
+						objective(1, {	-- 0/60 Mageweave Cloth
+							cost = {{ "i", 4338, 60 }},	-- 60x Mageweave Cloth
+						}),
+					},
 				}),
 				q(10357, {	-- A Donation of Runecloth
 					qg = 20604,	-- Dugiru <Alliance Cloth Quartermaster>
 					coord = { 63.5, 67.7, THE_EXODAR },
 					timeline = { REMOVED_4_0_3},
-					cost = { { "i", 14047, 60 } },	-- 60x Runecloth
 					races = ALLIANCE_ONLY,
 					lvl = 50,
+					groups = {
+						objective(1, {	-- 0/60 Runecloth
+							cost = {{ "i", 14047, 60 }},	-- 60x Runecloth
+						}),
+					},
 				}),
 				{	-- A Donation of Silk
 					qg = 20604,	-- Dugiru <Alliance Cloth Quartermaster>
@@ -111,10 +119,14 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 63.5, 67.7, THE_EXODAR },
 					maxReputation = { FACTION_EXODAR, EXALTED },
 					timeline = { REMOVED_4_0_3},
-					cost = { { "i", 14047, 20 } },	-- 20x Runecloth
 					races = ALLIANCE_ONLY,
 					repeatable = true,
 					lvl = 50,
+					groups = {
+						objective(1, {	-- 0/20 Runecloth
+							cost = {{ "i", 14047, 20 }},	-- 20x Runecloth
+						}),
+					},
 				}),
 				q(9551, {	-- Call of Air (1/4) [The Exodar]
 					qg = 17219,	-- Sulaa <Shaman Trainer>
@@ -192,9 +204,9 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 						BLOODMYST_ISLE,
 						-- #endif
 					},
-					cost = { { "i", 23903, 1 } },	-- 1x Nurguni's Supplies
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 5, 1),
+					qi = 23903,	-- Nurguni's Supplies (PQI!)
 				}),
 				q(10366, {	-- Jol
 					qg = 17483,	-- Tullas <Paladin Trainer>
@@ -224,7 +236,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				q(14082, {	-- Learn to Ride at the Exodar
 					description = "The pamphlet that starts this quest is sent to Draenei in their Mailbox upon reaching the specified level.",
-					provider = { "i", 46879 },	-- Riding Training Pamphlet
+					qs = 46879,	-- Riding Training Pamphlet (QS!)
 					timeline = { ADDED_3_3_0, REMOVED_5_2_0 },
 					races = { DRAENEI },
 					lockCriteria = { 1,
@@ -241,10 +253,10 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					qg = 17509,	-- Jol <Paladin Trainer>
 					coord = { 38.4, 82.2, THE_EXODAR },
 					timeline = { REMOVED_4_0_3 },
-					cost = { { "i", 23926, 1 } },	-- 1x Tome of Divinity
 					classes = { PALADIN },
 					races = { DRAENEI },
 					lvl = lvlsquish(12, 12, 10),
+					qi = 23926,	-- Tome of Divinity (PQI!)
 				}),
 				q(9600, {	-- Redemption (2/2)
 					sourceQuest = 9598,	-- Redemption (1/2)
@@ -277,9 +289,9 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 						BLOODMYST_ISLE,
 						-- #endif
 					},
-					cost = { { "i", 23903, 1 } },	-- 1x Nurguni's Supplies
 					races = { DRAENEI },
 					lvl = lvlsquish(10, 5, 1),
+					qi = 23903,	-- Nurguni's Supplies (PQI!)
 				}),
 			}),
 			n(VENDORS, {

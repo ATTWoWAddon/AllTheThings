@@ -286,40 +286,7 @@ local knownBy = {};
 ---@field factionID integer? # Horde or Alliance faction ID used for the localized group label.
 ---@field ignored boolean? # Excludes the character from tooltip lists.
 
---- Shortens local or realm-grouped character names while preserving colors and quantities.
----@param character ATTCharacterIdentity? # Saved UI text and actual realm to format; nil yields "???".
----@param realmName string # Exact local realm name returned by GetRealmName.
----@param normalizedRealmName string # Normalized local realm name returned by GetNormalizedRealmName.
----@param stripRealm boolean? # Also remove a remote saved realm when it is already shown by a group heading.
----@return string displayName # Saved UI text with the matching realm suffix omitted, retaining colors and quantities.
-local function GetCharacterDisplayName(character, realmName, normalizedRealmName, stripRealm)
-	if not character then return "???"; end
-	local text = character.text or "???";
-	local realm = character.realm;
-	if stripRealm and realm ~= realmName and realm ~= normalizedRealmName then
-		realmName, normalizedRealmName = realm, realm;
-	end
-	if not realm then return text; end
-	if realm ~= "" and realm ~= realmName and realm ~= normalizedRealmName then return text; end
-	local ending = text:match(" %(x%d+%)$") or "";
-	local display = text:sub(1, #text - #ending);
-	if display:sub(-2) == "|r" then
-		display = display:sub(1, -3);
-		ending = "|r" .. ending;
-	end
-	-- Realmless clients (WoW Forever) save names as "Name-"; drop the empty realm suffix.
-	if realm == "" then
-		if display:sub(-1) == "-" then return display:sub(1, -2) .. ending; end
-		return text;
-	end
-	-- Compare suffixes literally so spaces and realm punctuation retain their meaning.
-	local suffix = "-" .. realmName;
-	if display:sub(-#suffix) ~= suffix then suffix = "-" .. normalizedRealmName; end
-	if suffix ~= "-" and display:sub(-#suffix) == suffix then
-		return display:sub(1, -#suffix - 1) .. ending;
-	end
-	return text;
-end
+local GetCharacterDisplayName = app.GetCharacterDisplayName;
 --- Return the localized faction label for a character.
 ---@param character ATTTooltipCharacter # Character record whose faction is displayed.
 ---@return string factionName # Localized Horde or Alliance label, or Unknown when no faction is saved.
@@ -328,24 +295,14 @@ local function GetCharacterFactionName(character)
 	if character.factionID == Enum.FlightPathFaction.Alliance then return FACTION_ALLIANCE; end
 	return UNKNOWN;
 end
---- Return the saved realm label or Unknown.
----@param character ATTTooltipCharacter # Character record whose realm is displayed.
----@return string realmName # Saved realm, or Unknown when it is missing.
-local function GetCharacterRealmName(character)
-	local realm = character.realm;
-	return realm and realm ~= "" and realm or UNKNOWN;
-end
 --- Compare characters by enabled realm and faction groups, then by plain name.
 ---@param a ATTTooltipCharacter # First character record.
 ---@param b ATTTooltipCharacter # Second character record.
----@param groupByRealm boolean # Whether to group characters by realm.
+---@param labels table<ATTTooltipCharacter, string>? # Visible realm or ruleset headings for this list.
 ---@param groupByFaction boolean # Whether to group characters by faction.
 ---@return boolean precedes # Whether the first character sorts before the second.
-local function SortCharactersForGrouping(a, b, groupByRealm, groupByFaction)
-	if groupByRealm then
-		local realmA, realmB = GetCharacterRealmName(a), GetCharacterRealmName(b);
-		if realmA ~= realmB then return realmA < realmB; end
-	end
+local function SortCharactersForGrouping(a, b, labels, groupByFaction)
+	if labels and labels[a] ~= labels[b] then return labels[a] < labels[b]; end
 	if groupByFaction then
 		local factionA, factionB = GetCharacterFactionName(a), GetCharacterFactionName(b);
 		if factionA ~= factionB then return factionA < factionB; end
@@ -368,13 +325,24 @@ local function BuildKnownByInfoForKind(tooltipInfo, kind)
 		local groupByRealm = settings:GetTooltipSetting("GroupByRealm");
 		local groupByFaction = settings:GetTooltipSetting("GroupByFaction");
 		if groupByRealm or groupByFaction then
+			-- Compute the visible heading once per row and reuse it for sorting and grouping.
+			local labels;
+			if groupByRealm then
+				labels = {};
+				local hidden = app.IsForever and realmName == "";
+				for _,character in ipairs(knownBy) do
+					local label = character.realm;
+					if hidden then label = app.GetCharacterPartitionLabel(character); end
+					labels[character] = label and label ~= "" and label or UNKNOWN;
+				end
+			end
 			app.Sort(knownBy,
 				--- Apply the current grouping settings when sorting character records.
 				---@param a ATTTooltipCharacter # First character record.
 				---@param b ATTTooltipCharacter # Second character record.
 				---@return boolean precedes # Whether the first character sorts before the second.
 				function(a, b)
-					return SortCharactersForGrouping(a, b, groupByRealm, groupByFaction);
+					return SortCharactersForGrouping(a, b, labels, groupByFaction);
 				end);
 			local names, realm, faction, titleAdded = {}, nil, nil, nil;
 			--- Append the current group header and names, then clear its name buffer.
@@ -396,13 +364,13 @@ local function BuildKnownByInfoForKind(tooltipInfo, kind)
 						tooltipInfo[#tooltipInfo+1] = { left = kind:format(""), r = 1, g = 0.82, b = 0 }
 						titleAdded = true;
 					end
-					local characterRealm = groupByRealm and GetCharacterRealmName(character) or nil;
+					local characterRealm = labels and labels[character];
 					local characterFaction = groupByFaction and GetCharacterFactionName(character) or nil;
 					if characterRealm ~= realm or characterFaction ~= faction then
 						FlushGroup();
 						realm, faction = characterRealm, characterFaction;
 					end
-					tinsert(names, GetCharacterDisplayName(character, realmName, normalizedRealmName, groupByRealm));
+					tinsert(names, GetCharacterDisplayName(character, realmName, normalizedRealmName, groupByRealm and realmName ~= ""));
 				end
 			end
 			FlushGroup();
@@ -846,22 +814,20 @@ local function AppendCoordinates(tooltipInfo, label, maxcoords, sources, icon, i
 	local currentMapID = app.CurrentMapID;
 	local showMapID = app.Settings:GetTooltipSetting("mapID");
 	for _,coords in ipairs(sources) do
-		for mapID,coordsForMap in pairs(coords) do
-			for _,coord in ipairs(coordsForMap) do
-				local str = GetCoordString(coord[1], coord[2]);
-				local hash = mapID .. ":" .. str;
-				if not found[hash] then
-					found[hash] = true;
-					-- an exploration area doesn't need its own name repeated
-					local area = not isExploration and app.GetNearestExplorationName(mapID, coord[1], coord[2]);
-					if area then str = str .. " (" .. area .. ")"; end
-					if mapID == currentMapID then
-						here[#here+1] = str;
-					else
-						local mapName = app.GetMapName(mapID);
-						if showMapID then mapName = mapName .. " (" .. mapID .. ")"; end
-						elsewhere[#elsewhere+1] = mapName .. ": " .. str;
-					end
+		for _,x,y,mapID in app.EachCoord(coords) do
+			local str = GetCoordString(x, y);
+			local hash = mapID .. ":" .. str;
+			if not found[hash] then
+				found[hash] = true;
+				-- an exploration area doesn't need its own name repeated
+				local area = not isExploration and app.GetNearestExplorationName(mapID, x, y);
+				if area then str = str .. " (" .. area .. ")"; end
+				if mapID == currentMapID then
+					here[#here+1] = str;
+				else
+					local mapName = app.GetMapName(mapID);
+					if showMapID then mapName = mapName .. " (" .. mapID .. ")"; end
+					elsewhere[#elsewhere+1] = mapName .. ": " .. str;
 				end
 			end
 		end
@@ -1033,39 +999,30 @@ local InformationTypes = {
 			local label = L.QUEST_GIVER;
 
 			-- Quests started by an item show the item as the giver first; their quest givers are where they get turned in.
-			local qss = reference.qss;
-			if qss then
-				for _,itemID in ipairs(qss) do
-					tooltipInfo[#tooltipInfo+1] = {
-						left = label,
-						right = ConversionMethods.qs(itemID, reference),
-					}
-					label = nil;
-				end
+			for _,itemID in app.EachID(reference.qs, reference.qss) do
+				tooltipInfo[#tooltipInfo+1] = {
+					left = label,
+					right = ConversionMethods.qs(itemID, reference),
+				}
+				label = nil;
 			end
 
-			local qgs = reference.qgs;
-			if qgs then
-				for _,creatureID in ipairs(qgs) do
-					tooltipInfo[#tooltipInfo+1] = {
-						left = label,
-						right = ConversionMethods.creatureName(creatureID, reference),
-					}
-					label = nil;
-				end
+			for _,creatureID in app.EachID(reference.qg, reference.qgs) do
+				tooltipInfo[#tooltipInfo+1] = {
+					left = label,
+					right = ConversionMethods.creatureName(creatureID, reference),
+				}
+				label = nil;
 			end
 		end,
 	}),
 	CreateInformationType("qis", { text = L.QUEST_ITEMS, priority = 2.06, ShouldDisplayInExternalTooltips = false,
 		Process = function(t, reference, tooltipInfo)
-			local qis = reference.qis
-			if qis then
-				for i=1,#qis do
-					tooltipInfo[#tooltipInfo+1] = {
-						left = (i == 1 and L.QUEST_ITEMS),
-						right = ConversionMethods.itemNameAndIcon(qis[i], reference),
-					}
-				end
+			for i,itemID in app.EachID(reference.qi, reference.qis) do
+				tooltipInfo[#tooltipInfo+1] = {
+					left = (i == 1 and L.QUEST_ITEMS),
+					right = ConversionMethods.itemNameAndIcon(itemID, reference),
+				}
 			end
 		end,
 	}),
@@ -1074,12 +1031,9 @@ local InformationTypes = {
 			local label = t.text;
 
 			-- Quests started by an item show where that item is obtained first, marked with the item's icon.
-			local qss = reference.qss;
-			if qss then
-				for _,itemID in ipairs(qss) do
-					if AppendCoordinates(tooltipInfo, label, t.maxcoords, GetItemSourceCoords(itemID, reference), GetItemIcon(itemID)) then
-						label = nil;
-					end
+			for _,itemID in app.EachID(reference.qs, reference.qss) do
+				if AppendCoordinates(tooltipInfo, label, t.maxcoords, GetItemSourceCoords(itemID, reference), GetItemIcon(itemID)) then
+					label = nil;
 				end
 			end
 
@@ -1154,7 +1108,7 @@ local InformationTypes = {
 			if not maps or #maps == 0 then
 				if reference.coords then
 					maps = {}
-					for mapID,_ in pairs(reference.coords) do
+					for _,mapID in app.EachCoordMap(reference.coords) do
 						maps[#maps + 1] = mapID;
 					end
 				end
@@ -1387,7 +1341,7 @@ local InformationTypes = {
 		GetValue = (app.GameBuildVersion >= 30000 or app.IsForever) and GetValueForInformationType or function(t, reference)
 			local value = GetValueForInformationType(t, reference);
 			if value then
-				if reference.sourceQuests then
+				if reference.sourceQuest or reference.sourceQuests then
 					AppendInformationTextEntry({
 						left = L.ACHIEVEMENT_PRE_WRATH_SOURCE_QUEST_INFO,
 						wrap = true,
@@ -1422,21 +1376,20 @@ local InformationTypes = {
 	CreateInformationType("crs", { text = L.CREATURES_LIST, ShouldDisplayInExternalTooltips = false,
 		limit = 25,
 		Process = function(t, reference, tooltipInfo)
-			local crs = reference.crs;
-			if crs then
-				-- extreme amounts of creatures tagged, then only list a summary of how many...
-				if #crs > t.limit then
+			local cr, crs = reference.cr, reference.crs;
+			local count = app.CountIDs(cr, crs);
+			-- extreme amounts of creatures tagged, then only list a summary of how many...
+			if count > t.limit then
+				tooltipInfo[#tooltipInfo+1] = {
+					left = CREATURE,
+					right = L.CREATURES_COUNT:format(count),
+				}
+			else
+				for i,creatureID in app.EachID(cr, crs) do
 					tooltipInfo[#tooltipInfo+1] = {
-						left = CREATURE,
-						right = L.CREATURES_COUNT:format(#crs),
+						left = (i == 1 and CREATURE),
+						right = ConversionMethods.creatureName(creatureID, reference),
 					}
-				else
-					for i,creatureID in ipairs(crs) do
-						tooltipInfo[#tooltipInfo+1] = {
-							left = (i == 1 and CREATURE),
-							right = ConversionMethods.creatureName(creatureID, reference),
-						}
-					end
 				end
 			end
 		end,
@@ -1718,7 +1671,7 @@ local InformationTypes = {
 			end
 
 			-- Description for Unobtainable Things
-			if reference.u and (not reference.crs or reference.itemID or reference.sourceID) then
+			if reference.u and (not (reference.cr or reference.crs) or reference.itemID or reference.sourceID) then
 				-- specifically-tagged NYI groups which are under 'Unsorted' should show a slightly different message
 				if reference.u == app.PhaseConstants.NEVER_IMPLEMENTED and app.GetRelativeValue(reference, "_missing") then
 					tooltipInfo[#tooltipInfo+1] = { left = L.UNSORTED_DESC, wrap = true, color = app.Colors.ChatLinkError }
@@ -1785,12 +1738,26 @@ local InformationTypes = {
 		end,
 	}),
 };
-if not app.SpawnGUIDsObfuscated then
+do
 	-- Only displayed in NPC Tooltips that are alive and exist in the world.
-	-- Forever and retail 12.1.7+ obfuscate the spawn time and layer in NPC GUIDs, so these are hidden there.
-	tinsert(InformationTypes, CreateInformationType("Alive", { text = L.ALIVE, priority = 0, IsStandaloneProperty = false }));
-	tinsert(InformationTypes, CreateInformationType("Spawned", { text = L.SPAWNED, priority = 0, IsStandaloneProperty = false }));
-	tinsert(InformationTypes, CreateInformationType("Layer", { text = L.LAYER, priority = 1, IsStandaloneProperty = false }));
+	-- Forever and retail 12.1.7+ obfuscate the spawn time and layer in NPC GUIDs, so there these are Debug-only
+	-- (shown while debugging, to check in game whether Blizzard ever reverts it).
+	local obfuscated = app.SpawnGUIDsObfuscated;
+	-- Debug-only versions use their own setting keys (DebugAlive etc.), so a toggle saved before they moved
+	-- doesn't turn them back on with no checkbox to turn them off. Tooltip.lua reads the same keys.
+	local keyPrefix = obfuscated and "Debug" or "";
+	local function SpawnInfoType(key, text, priority)
+		return CreateInformationType(keyPrefix .. key, {
+			text = obfuscated and ("DEBUG: " .. text) or text,
+			priority = priority,
+			IsStandaloneProperty = false,
+			SettingsGroup = obfuscated and "Debug" or nil,
+			HideCheckBox = obfuscated and not app.Debugging or nil,
+		});
+	end
+	tinsert(InformationTypes, SpawnInfoType("Alive", L.ALIVE, 0));
+	tinsert(InformationTypes, SpawnInfoType("Spawned", L.SPAWNED, 0));
+	tinsert(InformationTypes, SpawnInfoType("Layer", L.LAYER, 1));
 end
 if app.GameBuildVersion >= 70000 then
 	tinsert(InformationTypes, CreateInformationType("artifactID", { text = L.ARTIFACT_ID }));

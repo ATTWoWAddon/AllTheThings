@@ -119,6 +119,12 @@ maproot(EASTERN_KINGDOMS, SWAMP_OF_SORROWS, {
 						sourceAchievement = 6603,	-- Taming Eastern Kingdoms
 						races = ALLIANCE_ONLY,
 						isDaily = true,
+						groups = {
+							objective(1, {	-- 0/1 Defeat Everessa
+								provider = { "n", 66518 },	-- Everessa <Master Pet Tamer>
+								coord = { 76.6, 41.4, SWAMP_OF_SORROWS },
+							}),
+						},
 					}),
 				},
 			}),
@@ -777,7 +783,7 @@ maproot(EASTERN_KINGDOMS, SWAMP_OF_SORROWS, {
 				isBreadcrumb = true,
 			}),
 			q(1392, {	-- Noboru the Cudgel
-				provider = { "i", 6196 },	-- Noboru's Cudgel
+				qs = 6196,	-- Noboru's Cudgel (QS!)
 				timeline = { REMOVED_4_0_3 },
 				cr = 5477,	-- Noboru the Cudgel
 				lvl = 29,

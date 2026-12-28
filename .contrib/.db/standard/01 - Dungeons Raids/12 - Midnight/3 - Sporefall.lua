@@ -62,7 +62,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 				q(96746, {	-- Sporefall: Rotmire
 					qg = 266165,	-- Sporomir
 					coord = { 36.8, 68.7, MAP.MIDNIGHT.SILVERMOON_CITY },
-					groups = { i(269258) },	-- Void-Twisted Sporbit
+					groups = {
+						objective(1, {	-- 0/1 Rotmire slain
+							provider = { "n", 254176 },	-- Rotmire
+						}),
+						i(269258),	-- Void-Twisted Sporbit
+					},
 				}),
 			}),
 			Difficulty(DIFFICULTY.RAID.MULTI.ALL).AddGroups({

@@ -25,6 +25,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 					provider = { "n", 160037 },	-- Polemarch Adrestes
 					coord = { 55.4, 42.3, ARCHONS_RISE },
 					groups = {
+						objective(1, {	-- 0/100% Ardenweald Defended
+							providers = {
+								{ "n", 160448 },	-- Hunter Vivanna <The Wild Hunt>
+								{ "n", 164093 },	-- Macabre
+								{ "n", 164391 },	-- Old Ardeite
+								{ "n", 166139 },	-- Glimmerdust, As Kil'jaeden <of The Burning Legion>
+								{ "n", 166146 },	-- Niya, As Xavius <Some Kind of Evil Sylvar>
+								{ "n", 167851 },	-- Egg-Tender Leh'go
+								{ "n", 161481 },	-- Vinyeti <Vignette Placeholder>
+								{ "n", 164107 },	-- Gormtamer Tizo
+								{ "n", 165053 },	-- Mymaen
+								{ "n", 166140 },	-- Senthii, As Gul'dan <From an Alternate Timeline>
+								{ "n", 167721 },	-- The Slumbering Emperor
+								{ "n", 163188 },	-- Gormboar
+							},
+						}),
 						i(181475),	-- Bounty of the Grove Wardens
 					},
 				}),
@@ -32,6 +48,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 					provider = { "n", 160037 },	-- Polemarch Adrestes
 					coord = { 55.5, 42.1, ARCHONS_RISE },
 					groups = {
+						objective(1, {	-- 0/100% Revendreth Defended
+							providers = {
+								{ "n", 155779 },	-- Tomb Burster <Dread Crawler Queen>
+								{ "n", 160393 },	-- Soulstalker Doina
+								{ "n", 161310 },	-- Executioner Adrastia
+								{ "n", 165152 },	-- Leeched Soul
+								{ "n", 165786 },	-- High Inquisitor Vetar
+								{ "n", 166993 },	-- Huntmaster Petrus
+								{ "n", 171705 },	-- Court Crusher
+								{ "n", 171749 },	-- Sloppy
+								{ "n", 158060 },	-- Vinyeti <Vignette Placeholder>
+								{ "n", 160640 },	-- Innervus
+								{ "n", 161825 },	-- Vinyeti <Vignette Placeholder>
+								{ "n", 165206 },	-- Endlurker
+							},
+						}),
 						i(181556),	-- Tribute of the Court
 					},
 				}),
@@ -39,6 +71,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 					provider = { "n", 160037 },	-- Polemarch Adrestes
 					coord = { 55.5, 42.2, ARCHONS_RISE },
 					groups = {
+						objective(1, {	-- 0/100% Maldraxxus Defended
+							providers = {
+								{ "n", 157058 },	-- Corpsecutter Moroc
+								{ "n", 157308 },	-- Corrupted Sediment
+								{ "n", 157312 },	-- Oily Invertebrate
+								{ "n", 160059 },	-- Taskmaster Xox <Master Taskmaster>
+								{ "n", 162528 },	-- Smorgas the Feaster
+								{ "n", 162690 },	-- Nerissa Heartless
+								{ "n", 162797 },	-- Deepscar <Pit Hound>
+								{ "n", 260900 },	-- Soulfused Champion
+								{ "n", 157125 },	-- Zargox the Reborn
+								{ "n", 157309 },	-- Violet Mistake
+								{ "n", 158406 },	-- Scunner
+								{ "n", 161105 },	-- Indomitable Schmitd
+							},
+						}),
 						i(181732),	-- Tribute of the Ambitious
 					},
 				}),
@@ -117,7 +165,21 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 					provider = { "n", 168519 },	-- Sika
 					coord = { 33.6, 44.7, ARCHONS_RISE },
 					groups = {
-						i(179327),	-- Coin of Brokerage (QI!)
+						objective(1, {	-- 0/3 Coin of Brokerage
+							providers = {
+								{ "i", 179327 },	-- Coin of Brokerage
+								{ "o", 334343 },	-- Treasure of Wisdom
+								{ "o", 334344 },	-- Treasure of Humility
+								{ "o", 334345 },	-- Treasure of Courage
+								{ "o", 334346 },	-- Treasure of Purity
+							},
+							coords = {
+								{ 23.6, 25.4, BASTION },
+								{ 24.7, 20.5, BASTION },
+								{ 27.1, 19.4, BASTION },
+								{ 26.8, 24.7, BASTION },
+							},
+						}),
 						i(181372),	-- Tribute of the Ascended
 					},
 				}),
@@ -160,6 +222,22 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 					provider = { "n", 160037 },	-- Polemarch Adrestes
 					coord = { 55.3, 42.4, ARCHONS_RISE },
 					groups = {
+						objective(1, {	-- 0/100% Bastion Defended
+							providers = {
+								{ "n", 158659 },	-- Herculon <Aspirant Assessor>
+								{ "n", 161527 },	-- Sigilback
+								{ "n", 163460 },	-- Dionae
+								{ "n", 170659 },	-- Basilofos, King of the Hill
+								{ "n", 171010 },	-- Corrupted Clawguard
+								{ "n", 171040 },	-- Xixin the Ravening
+								{ "n", 171300 },	-- Malfunctioning Clawguard
+								{ "n", 160629 },	-- Baedos
+								{ "n", 161528 },	-- Aethon
+								{ "n", 167078 },	-- Wingflayer the Cruel
+								{ "n", 170932 },	-- Cloudfeather Guardian
+								{ "n", 171011 },	-- Demi the Relic Hoarder
+							},
+						}),
 						i(181372),	-- Tribute of the Ascended
 					},
 				}),

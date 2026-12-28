@@ -7,7 +7,7 @@ createLocalizationString({
 		de = "Zufall - Los holt's Euch!",
 		es = "Aleatorio - ¡Ve a por ello!",
 		mx = "Aleatorio - ¡Ve a buscarlos!",
-		-- TODO: fr = "",
+		fr = "Aléatoire - Allez les chercher !",	-- TODO: verify it.
 		it = "Casuale - Vai a prenderli!",	-- TODO: verify it.
 		ko = "무작위 - 가서 얻으세요!",	-- TODO: verify it.
 		pt = "Aleatório - Vá Pegar!",	-- TODO: verify it.

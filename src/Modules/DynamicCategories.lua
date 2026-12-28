@@ -408,8 +408,7 @@ end)
 -- (only asked outside of Retail, where every field has content)
 local function HasContentForField(field)
 	if type(field) ~= "string" or field:sub(-2) ~= "ID" then return true end
-	local container = app.GetRawFieldContainer(field)
-	return container and next(container) ~= nil
+	return app.HasCachedFieldIDs(field)
 end
 
 -- General Dynamic Categories: a header at the end of the list whose groups fill themselves when they are clicked.

@@ -49,6 +49,9 @@ GameTooltipModel:SetBackdrop({
 });
 GameTooltipModel:SetBackdropBorderColor(1, 1, 1, 1);
 GameTooltipModel:SetBackdropColor(0, 0, 0, 1);
+-- The frame keeps a fixed size, so the backdrop never needs to recompute its texture coordinates.
+-- Midnight can hand this child of GameTooltip a secret width, which errors in Backdrop.lua while ATT taints it.
+GameTooltipModel:SetScript("OnSizeChanged", nil);
 local GameTooltipModelModel = CreateFrame("PlayerModel", nil, GameTooltipModel);
 GameTooltipModel.Model = GameTooltipModelModel
 GameTooltipModelModel:SetPoint("TOPLEFT", GameTooltipModel, "TOPLEFT", 4, -4)
@@ -83,7 +86,7 @@ local function CalculateModelRotation(number)
 	return number and ((number * pi) / 180) or MODELFRAME_DEFAULT_ROTATION;
 end
 local function GetCreatureID(reference)
-	local creatureID = reference.npcID or (reference.qgs and reference.qgs[1]);
+	local creatureID = reference.npcID or app.FirstID(reference.qg, reference.qgs);
 	if creatureID then return creatureID; end
 
 	if reference.providers then

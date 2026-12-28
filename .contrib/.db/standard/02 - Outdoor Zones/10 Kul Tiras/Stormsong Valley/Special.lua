@@ -36,7 +36,15 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				qg = 131793,	-- Ancel Mildenhall
 				coord = { 68.8, 65.2, STORMSONG_VALLEY },
 				races = ALLIANCE_ONLY,
-				groups = { i(163780) },	-- Raimond's Secret Ingredient (QI!)
+				groups = {
+					objective(1, {	-- 0/1 Raimond's Secret Ingredient
+						providers = {
+							{ "i", 163780 },	-- Raimond's Secret Ingredient
+							{ "o", 298774 },	-- Raimond's Secret Ingredient
+						},
+						coord = { 74.1, 72.7, STORMSONG_VALLEY },
+					}),
+				},
 			}),
 			q(53371, {	-- Let's Bee Friends
 				description = "Complete this daily quest 7 times to receive the Bumbles pet in your mailbox.",
@@ -45,11 +53,11 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				coord = { 71.0, 69.2, STORMSONG_VALLEY },
 				races = ALLIANCE_ONLY,
 				isDaily = true,
-				qis = {
-					163720,	-- Mildenhall Growth Formula (QI!)
-					156825,	-- Vial of Honey Slime (QI!)
-				},
+				qi = 156825,	-- Vial of Honey Slime (QI!)
 				groups = {
+					objective(3, {	-- 0/1 Mildenhall Growth Formula
+						provider = { "i", 163720 },	-- Mildenhall Growth Formula
+					}),
 					a(ach(13062)),	-- Let's Bee Friends
 					i(163776),	-- Bumbles (PET!)
 				},

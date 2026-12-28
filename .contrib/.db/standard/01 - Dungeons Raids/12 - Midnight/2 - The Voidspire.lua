@@ -481,7 +481,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 				n(QUESTS, {
 					q(94475, {	-- The Voidspire: Flicker in the Hollow [N]
 						qg = 241076,	-- Riftblade Maella
-						groups = { i(265014) },	-- Echo of Radiance (QI!)
+						groups = {
+							objective(1, {	-- 0/3 Echo of Radiance
+								provider = { "i", 265014 },	-- Echo of Radiance
+								cr = 240431,	-- General Amias Bellamy
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({}),
@@ -512,7 +517,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 				n(QUESTS, {
 					q(94476, {	-- The Voidspire: Flicker in the Hollow [H]
 						qg = 241076,	-- Riftblade Maella
-						groups = { i(265015) },	-- Echo of Radiance (QI!)
+						groups = {
+							objective(1, {	-- 0/3 Echo of Radiance
+								provider = { "i", 265015 },	-- Echo of Radiance
+								cr = 240431,	-- General Amias Bellamy
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({}),
@@ -532,7 +542,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 				n(QUESTS, {
 					q(94477, {	-- The Voidspire: Flicker in the Hollow [M]
 						qg = 241076,	-- Riftblade Maella
-						groups = { i(265016) },	-- Echo of Radiance (QI!)
+						groups = {
+							objective(1, {	-- 0/3 Echo of Radiance
+								provider = { "i", 265016 },	-- Echo of Radiance
+								cr = 240431,	-- General Amias Bellamy
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({}),

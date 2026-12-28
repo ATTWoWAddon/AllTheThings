@@ -46,7 +46,7 @@ do
 	app.AddGenericFieldConverter(KEY);
 	app.AddEventHandler("OnRefreshCollections", function()
 		local saved, none = {}, {}
-		for id,_ in pairs(app.GetRawFieldContainer(KEY)) do
+		for id in app.CachedFieldIDs(KEY) do
 			if C_WarbandScene_HasWarbandScene(id) then
 				saved[id] = true
 			else

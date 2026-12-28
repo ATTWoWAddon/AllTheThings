@@ -144,7 +144,6 @@ maproot(KALIMDOR, DUROTAR, {
 						sourceQuest = 1517,	-- Call of Earth (2/3)
 						altQuests = { 1521 },	-- Call to Earth (3/3 Mulgore)
 						qg = 5891,	-- Minor Manifestation of Earth
-						qg = 5891,	-- Minor Manifestation of Earth
 						qi = 6656,	-- Rough Quartz
 						coord = { 44.0, 76.0, DUROTAR },
 						races = HORDE_ONLY,
@@ -431,7 +430,6 @@ maproot(KALIMDOR, DUROTAR, {
 					})),
 					q(3090, {	-- Tainted Parchment
 						sourceQuest = 788,	-- Cutting Teeth
-						qg = 3143,	-- Gornek
 						qg = 3143,	-- Gornek
 						qi = 9579,	-- Tainted Parchment
 						coords = {
@@ -726,7 +724,7 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			}),
 			q(832, {	-- Burning Shadows
-				provider = { "i", 4903 },	-- Eye of Burning Shadow
+				qs = 4903,	-- Eye of Burning Shadow (QS!)
 				maps = { ORGRIMMAR },
 				races = HORDE_ONLY,
 				lvl = 4,
@@ -876,11 +874,15 @@ maproot(KALIMDOR, DUROTAR, {
 				qg = 7952,	-- Zjolnir
 				coord = { 55.2, 75.6, DUROTAR },
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 13317, 1 } },	-- Ivory Raptor (MOUNT!)
 				races = HORDE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18788, 18789, 18790 } },
+				groups = {
+					objective(1, {	-- 0/1 Ivory Raptor (MOUNT!)
+						cost = {{ "i", 13317, 1 }},	-- Ivory Raptor (MOUNT!)
+					}),
+				},
 			}),
 			q(1884, {	-- Ju-Ju Heaps
 				sourceQuests = {
@@ -952,7 +954,7 @@ maproot(KALIMDOR, DUROTAR, {
 						lvl = 7,
 						groups = {
 							objective(1, {	-- 0/4 Venomtail Poison Sac
-								cost = { { "i", 4886, 4 } },	-- Venomtail Poison Sac
+								provider = { "i", 4886 },	-- Venomtail Poison Sac
 								crs = {
 									3226,	-- Corrupted Scorpid
 									5823,	-- Death Flayer
@@ -994,11 +996,15 @@ maproot(KALIMDOR, DUROTAR, {
 				qg = 7952,	-- Zjolnir
 				coord = { 55.2, 75.6, DUROTAR },
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 8586, 1 } },	-- Mottled Red Raptor (MOUNT!)
 				races = HORDE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18788, 18789, 18790 } },
+				groups = {
+					objective(1, {	-- 0/1 Mottled Red Raptor (MOUNT!)
+						cost = {{ "i", 8586, 1 }},	-- Mottled Red Raptor (MOUNT!)
+					}),
+				},
 			}),
 			q(823, {	-- Report to Orgnil
 				sourceQuest = 805,	-- Report to Sen'jin Village
@@ -1141,7 +1147,7 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			}),
 			q(830, {	-- The Admiral's Orders (1/2)
-				provider = { "i", 4881 },	-- Aged Envelope
+				qs = 4881,	-- Aged Envelope (QS!)
 				races = HORDE_ONLY,
 			}),
 			q(831, {	-- The Admiral's Orders (2/2)
@@ -1160,7 +1166,10 @@ maproot(KALIMDOR, DUROTAR, {
 				groups = {
 					q(926, {	-- Flawed Power Stone
 						sourceQuest = 924,	-- The Demon Seed
-						provider = { "o", 5620 },	-- Flawed Power Stones
+						providers = {
+							{ "o", 5620 },	-- Flawed Power Stones
+							{ "o", 5621 },	-- Flawed Power Stones
+						},
 						coord = { 62.4, 20.0, THE_BARRENS },
 						races = HORDE_ONLY,
 						repeatable = true,

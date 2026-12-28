@@ -1,3 +1,23 @@
+-- #if FOREVER
+createLocalizationString({
+	readable = "Enter the full character name, including the surname. Leave out the realm.",
+	constant = "ACCOUNT_MANAGEMENT_LINK_CHARACTER_POPUP",
+	export = true,
+	text = {
+		en = "Enter the full character name, including the surname. Leave out the realm.",
+		de = "Gib den vollständigen Charakternamen einschließlich des Nachnamens ein. Lass den Realmnamen weg.",	-- TODO: verify it.
+		es = "Escribe el nombre completo del personaje, incluido el apellido. Omite el reino.",	-- TODO: verify it.
+		mx = "Escribe el nombre completo del personaje, incluido el apellido. Omite el reino.",	-- TODO: verify it.
+		fr = "Saisissez le nom complet du personnage, prénom et nom de famille compris. N’ajoutez pas le royaume.",	-- TODO: verify it.
+		it = "Inserisci il nome completo del personaggio, incluso il cognome. Ometti il reame.",	-- TODO: verify it.
+		ko = "이름과 성을 포함한 캐릭터의 전체 이름을 입력하세요. 서버 이름은 생략하세요.",	-- TODO: verify it.
+		pt = "Digite o nome completo do personagem, incluindo o sobrenome. Omita o reino.",	-- TODO: verify it.
+		ru = "Введите полное имя персонажа, включая фамилию. Не указывайте игровой мир.",	-- TODO: verify it.
+		cn = "请输入角色的完整姓名，包含姓氏。无需填写服务器名称。",	-- TODO: verify it.
+		tw = "請輸入角色的完整姓名，包含姓氏。無須填寫伺服器名稱。",	-- TODO: verify it.
+	},
+})
+-- #else
 createLocalizationString({
 	readable = "Please type the name of the character to link to. You can use Name or Name-Realm as the format. This is case-sensitive!",
 	constant = "ACCOUNT_MANAGEMENT_LINK_CHARACTER_POPUP",
@@ -16,3 +36,4 @@ createLocalizationString({
 		tw = "請輸入要連結的角色名稱。格式可為「角色名稱」或「角色名稱-伺服器」。此欄位區分大小寫！",
 	},
 })
+-- #endif

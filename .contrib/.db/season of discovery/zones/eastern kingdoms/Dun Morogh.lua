@@ -118,10 +118,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3107, {	-- Consecrated Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9563 },	-- Consecrated Rune (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9563,	-- Consecrated Rune (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -147,10 +145,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3113, {	-- Encrypted Memorandum
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9558 },	-- Encrypted Memorandum (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9558,	-- Encrypted Memorandum (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -159,10 +155,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3109, {	-- Encrypted Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9550 },	-- Encrypted Rune (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9550,	-- Encrypted Rune (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -171,10 +165,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3108, {	-- Etched Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9566 },	-- Etched Rune (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9566,	-- Etched Rune (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -183,10 +175,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3114, {	-- Glyphic Memorandum
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9573 },	-- Glyphic Memorandum (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9573,	-- Glyphic Memorandum (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -195,10 +185,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3110, {	-- Hallowed Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9556 },	-- Hallowed Rune (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9556,	-- Hallowed Rune (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -266,10 +254,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3112, {	-- Simple Memorandum
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9544 },	-- Simple Memorandum (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9544,	-- Simple Memorandum (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -278,10 +264,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					}),
 					q(3106, {	-- Simple Rune
 						sourceQuest = 179,	-- Dwarven Outfitters
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9543 },	-- Simple Rune (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9543,	-- Simple Rune (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -328,10 +312,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						sourceQuests = {
 							179,	-- Dwarven Outfitters
 						},
-						providers = {
-							{ "n",   658 },	-- Sten Stoutarm
-							{ "i",  9577 },	-- Tainted Memorandum (PQI!)
-						},
+						qg = 658,	-- Sten Stoutarm
+						qi = 9577,	-- Tainted Memorandum (PQI!)
 						coords = {
 							{ 29.8, 71.2, DUN_MOROGH },
 						},
@@ -641,10 +623,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			}),
 			q(417, {	-- A Pilot's Revenge
 				sourceQuest = 419,	-- The Lost Pilot
-				providers = {
-					{ "o", 2059 },	-- A Dwarven Corpse
-					{ "i", 3117 },	-- Hildelve's Journal (PQI!)
-				},
+				provider = { "o", 2059 },	-- A Dwarven Corpse
+				qi = 3117,	-- Hildelve's Journal (PQI!)
 				coord = { 79.7, 36.2, DUN_MOROGH },
 				races = ALLIANCE_ONLY,
 				lvl = 8,
@@ -663,17 +643,13 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				coords = {
 					{ 46.8, 52.4, DUN_MOROGH },
 				},
-				cost = {
-					{ "i", 2894, 1 },	-- Rhapsody Malt
-					{ "i", 2886, 6 },	-- Crag Boar Rib
-				},
 				requireSkill = COOKING,
 				races = ALLIANCE_ONLY,
 				lvl = 5,
 				sym = {{ "select", "itemID", 2888 }},	-- Beer Basted Boar Ribs
 				groups = {
 					objective(1, {	-- 0/6 Crag Boar Rib
-						provider = { "i", 2886 },	-- Tender Boar Ribs
+						cost = {{ "i", 2886, 6 }},	-- 6x Crag Boar Rib
 						crs = {
 							1125,	-- Crag Boar
 							1126,	-- Large Crag Boar
@@ -683,8 +659,8 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 						},
 					}),
 					objective(2, {	-- 0/1 Rhapsody Malt
-						provider = { "i", 2894 },	-- Rhapsody Malt
-						cr = 1247,	-- Crag Boar
+						cost = {{ "i", 2894, 1 }},	-- Rhapsody Malt
+						cr = 1247,	-- Innkeeper Belm <Innkeeper>
 					}),
 					i(2889),	-- Recipe: Beer Basted Boar Ribs (RECIPE!)
 				},
@@ -699,16 +675,16 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					q(308, {	-- Distracting Jarven
 						qg = 1373,	-- Jarven Thunderbrew
 						coord = { 47.6, 52.6, DUN_MOROGH },
-						cost = { { "i", 2686, 1 } },	-- Thunder Ale
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						groups = {
+							objective(1, {	-- 0/1 Thunder Ale
+								cost = {{ "i", 2686, 1 }},	-- Thunder Ale
+							}),
 							q(311, {	-- Return to Marleth
 								sourceQuest = 310,	-- Bitter Rivals
-								providers = {
-									{ "o",  270 },	-- Unguarded Thunder Ale Barrel
-									{ "i", 2666 },	-- Barrel of Thunder Ale (QI!)
-								},
+								provider = { "o", 270 },	-- Unguarded Thunder Ale Barrel
+								qi = 2666,	-- Barrel of Thunder Ale (QI!) (PQI!)
 								coord = { 47.7, 52.7, DUN_MOROGH },
 								races = ALLIANCE_ONLY,
 								lvl = 2,
@@ -730,11 +706,15 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					{ 63.4, 50.6, DUN_MOROGH },
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 13328, 1 } },	-- Black Ram
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18785, 18786, 18787 } },
+				groups = {
+					objective(1, {	-- 0/1 Black Ram
+						cost = {{ "i", 13328, 1 }},	-- Black Ram
+					}),
+				},
 			}),
 			q(5637, {	-- Desperate Prayer
 				altQuests = {
@@ -771,11 +751,15 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					{ 63.4, 50.6, DUN_MOROGH },
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 13329, 1 } },	-- Frost Ram
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18785, 18786, 18787 } },
+				groups = {
+					objective(1, {	-- 0/1 Frost Ram
+						cost = {{ "i", 13329, 1 }},	-- Frost Ram
+					}),
+				},
 			}),
 			q(287, {	-- Frostmane Hold
 				sourceQuest = 420,	-- Senir's Observations (2/2)
@@ -813,11 +797,15 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					{ 49.0, 48.0, DUN_MOROGH },
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 13327, 1 } },	-- Icy Blue Mechanostrider Mod A
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18772, 18773, 18774 } },
+				groups = {
+					objective(1, {	-- 0/1 Icy Blue Mechanostrider Mod A
+						cost = {{ "i", 13327, 1 }},	-- Icy Blue Mechanostrider Mod A
+					}),
+				},
 			}),
 			q(5626, {	-- In Favor of the Light
 				qg = 837,	-- Branstock Khalder <Priest Trainer>
@@ -959,10 +947,12 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 				qg = 1377,	-- Pilot Stonegear
 				coord = { 49.6, 48.4, DUN_MOROGH },
 				maps = { WETLANDS },
-				cost = { { "i", 3340, 6 } },	-- Incendicite Ore
 				races = ALLIANCE_ONLY,
 				lvl = 20,
 				groups = {
+					objective(1, {	-- 0/6 Incendicite Ore
+						cost = {{ "i", 3340, 6 }},	-- 6x Incendicite Ore
+					}),
 					i(3565),	-- Beerstained Gloves
 				},
 			}),
@@ -989,12 +979,11 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			q(317, {	-- Stocking Jetsteam
 				qg = 1378,	-- Pilot Bellowfiz
 				coord = { 49.4, 48.4, DUN_MOROGH },
-				cost = { { "i", 769, 4 } },	-- Chunk of Boar Meat
 				races = ALLIANCE_ONLY,
 				lvl = 2,
 				groups = {
 					objective(1, {	-- 0/4 Chunk of Boar Meat
-						provider = { "i", 769 },	-- Chunk of Boar Meat
+						cost = {{ "i", 769, 4 }},	-- 4x Chunk of Boar Meat
 						crs = {
 							1125,	-- Crag Boar
 							1126,	-- Large Crag Boar
@@ -1158,9 +1147,7 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 			}),
 			q(433, {	-- The Public Servant
 				description = "The quest 'The Public Servant' gets flagged as not completed on a yearly basis, thus is unintentionally repeatable. This does not affect the collected state of the quest rewards.",
-				providers = {
-					{ "n", 1977 },	-- Senator Mehr Stonehallow
-				},
+				qg = 1977,	-- Senator Mehr Stonehallow
 				coords = {
 					{ 68.6, 56.0, DUN_MOROGH },
 				},
@@ -1337,11 +1324,15 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 					{ 49.0, 48.0, DUN_MOROGH },
 				},
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 13326, 1 } },	-- White Mechanostrider Mod A
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18772, 18773, 18774 } },
+				groups = {
+					objective(1, {	-- 0/1 White Mechanostrider Mod A
+						cost = {{ "i", 13326, 1 }},	-- White Mechanostrider Mod A
+					}),
+				},
 			}),
 		}),
 		n(RARES, {

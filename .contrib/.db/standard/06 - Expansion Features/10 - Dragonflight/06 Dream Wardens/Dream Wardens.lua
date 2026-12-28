@@ -50,6 +50,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				provider = { "n", 211209 },	-- Elianna
 				coord = { 50.2, 61.8, EMERALD_DREAM },
 				groups = {
+					objective(1, {	-- 0/6 Dream Infusion extracted
+						providers = {
+							{ "n", 207809 },	-- Sickly Lasher
+							{ "n", 221028 },	-- Sickly Lasher
+							{ "n", 207997 },	-- Meddling Podling
+							{ "n", 221025 },	-- Meddling Podling
+						},
+						coords = {
+							{ 59.0, 71.8, EMERALD_DREAM },
+							{ 59.6, 71.2, EMERALD_DREAM },
+							{ 58.2, 74.4, EMERALD_DREAM },
+						},
+					}),
 					i(205160),	-- Rithro (PET!)
 				},
 			}),

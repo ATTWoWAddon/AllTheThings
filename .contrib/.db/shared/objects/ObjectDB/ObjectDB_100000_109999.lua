@@ -101,6 +101,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "巴尼爾金魚草",
 		},
 	},
+[102986] = {
+		readable = "Ju-Ju Heap",
+		model = 200638,
+		text = {
+			en = "Ju-Ju Heap",
+		},
+	},
 [103574] = {
 		readable = "Filled Containment Coffer",
 		model = 201015,

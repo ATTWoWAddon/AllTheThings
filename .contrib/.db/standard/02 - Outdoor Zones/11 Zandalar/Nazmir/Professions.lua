@@ -14,6 +14,11 @@ maproot(ZANDALAR, NAZMIR, {
 					requireSkill = JEWELCRAFTING,
 					races = ALLIANCE_ONLY,
 					modelScale = 2,
+					groups = {
+						objective(1, {	-- 0/4 Natant Rubellite
+							provider = { "i", 153714 },	-- Natant Rubellite
+						}),
+					},
 				}),
 			}),
 		}),

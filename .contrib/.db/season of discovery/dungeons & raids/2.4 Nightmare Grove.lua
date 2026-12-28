@@ -49,7 +49,7 @@ instanceroot(2832, applyclassicphase(SOD_PHASE_SIX, {	-- Nightmare Grove
 			groups = {
 				n(QUESTS, {
 					q(8446, {	-- Shrouded in Nightmare
-						provider = { "i", 20644 },
+						qs = 20644,
 						lvl = 60,
 					}),
 					q(8447, {	-- Waking Legends
@@ -129,7 +129,7 @@ instanceroot(2832, applyclassicphase(SOD_PHASE_SIX, {	-- Nightmare Grove
 		}),
 		n(QUESTS, {
 			q(86679, {	-- Shrouded in Nightmare
-				provider = { "i", 235049 },	-- Nightmare Engulfed Object
+				qs = 235049,	-- Nightmare Engulfed Object (QS!)
 				maps = { MOONGLADE },
 			}),
 			q(86680, {	-- Waking Legends

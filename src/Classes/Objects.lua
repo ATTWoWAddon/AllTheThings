@@ -4,7 +4,7 @@ do
 local app = select(2, ...);
 
 -- App locals
-local ArrayAppend = app.ArrayAppend;
+local ArrayAppend, AppendCoords = app.ArrayAppend, app.AppendCoords;
 
 -- Global locals
 local setmetatable,rawget
@@ -131,14 +131,7 @@ app.CreateObject = app.CreateClass("Object", "objectID", {
 			if o.objectID and not o.saved then
 				local coords = o.coords;
 				if coords then
-					for mapID,coordsForMap in pairs(coords) do
-						local unsavedByMap = unsaved[mapID];
-						if not unsavedByMap then
-							unsavedByMap = {};
-							unsaved[mapID] = unsavedByMap;
-						end
-						ArrayAppend(unsavedByMap, coordsForMap)
-					end
+					AppendCoords(unsaved, coords)
 				end
 			end
 		end
@@ -175,8 +168,9 @@ app.CreateObject = app.CreateClass("Object", "objectID", {
 function(t) return t.type == "AsGenericObjectContainer" end,
 "AsSubGenericObjectWithQuest", {
 	CACHE = function() return "Quests" end,
+	-- Both object variants track hidden quests, including once-per-account limits.
 	ImportFrom = "Quest",
-	ImportFields = { "repeatable", "trackable", "saved" },
+	ImportFields = { "repeatable", "trackable", "saved", "isOneTimeQuestUnavailable", "OnSetVisibility" },
 	CollectibleType = function() return "QuestsHidden" end,
 	collectible = app.GlobalVariants.AndLockCriteria.collectible,
 	collected = function(t)
@@ -195,7 +189,7 @@ function(t) return t.type == "AsSubGenericObject" end,
 "WithQuest", {
 	CACHE = function() return "Quests" end,
 	ImportFrom = "Quest",
-	ImportFields = { "repeatable", "trackable", "saved" },
+	ImportFields = { "repeatable", "trackable", "saved", "isOneTimeQuestUnavailable", "OnSetVisibility" },
 	CollectibleType = function() return "QuestsHidden" end,
 	collectible = app.GlobalVariants.AndLockCriteria.collectible,
 	collected = function(t)

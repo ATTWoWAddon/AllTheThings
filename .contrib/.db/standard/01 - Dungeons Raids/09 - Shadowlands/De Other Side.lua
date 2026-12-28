@@ -22,6 +22,11 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					sourceQuests = { 62458 },	-- De Other Side
 					provider = { "n", 174327 },	-- Mask of Bwonsamdi
 					_drop = { "g" },	-- Anima Trash
+					groups = {
+						objective(1, {	-- 0/1 Mueh'zala defeated
+							provider = { "n", 166608 },	-- Mueh'zala
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

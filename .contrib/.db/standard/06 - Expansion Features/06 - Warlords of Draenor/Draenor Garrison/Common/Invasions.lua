@@ -132,6 +132,17 @@ root(ROOTS.ExpansionFeatures,
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						lvl = 100,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Sergeant Crowler
+								provider = { "n", 78564 },	-- Sergeant Crowler <Garrison Quartermaster>
+							}),
+							objective(2, {	-- 0/1 Repel the Invasion
+								providers = {
+									{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+									{ "n", 88597 },	-- Primordial Horror
+								},
+							}),
+						},
 					}),
 					q(36653, {	-- Botani Invasion!
 						qg = 79774,	-- Sergeant Grimjaw
@@ -139,6 +150,17 @@ root(ROOTS.ExpansionFeatures,
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 100,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Sergeant Grimjaw
+								provider = { "n", 79774 },	-- Sergeant Grimjaw <Garrison Quartermaster>
+							}),
+							objective(2, {	-- 0/1 Repel the Invasion
+								providers = {
+									{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+									{ "n", 88597 },	-- Primordial Horror
+								},
+							}),
+						},
 					}),
 					q(36376, {	-- Goren Invasion!
 						qg = 78564,	-- Sergeant Crowler
@@ -146,6 +168,17 @@ root(ROOTS.ExpansionFeatures,
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						lvl = 100,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Sergeant Crowler
+								provider = { "n", 78564 },	-- Sergeant Crowler <Garrison Quartermaster>
+							}),
+							objective(2, {	-- 0/1 Repel the Invasion
+								providers = {
+									{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+									{ "n", 88597 },	-- Primordial Horror
+								},
+							}),
+						},
 					}),
 					q(35142, {	-- Goren Invasion!
 						qg = 79774,	-- Sergeant Grimjaw
@@ -153,6 +186,17 @@ root(ROOTS.ExpansionFeatures,
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 100,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Sergeant Grimjaw
+								provider = { "n", 79774 },	-- Sergeant Grimjaw <Garrison Quartermaster>
+							}),
+							objective(2, {	-- 0/1 Repel the Invasion
+								providers = {
+									{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+									{ "n", 88597 },	-- Primordial Horror
+								},
+							}),
+						},
 					}),
 					q(36655, {	-- Iron Horde Invasion!
 						qg = 78564,	-- Sergeant Crowler
@@ -160,6 +204,17 @@ root(ROOTS.ExpansionFeatures,
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						lvl = 100,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Sergeant Crowler
+								provider = { "n", 78564 },	-- Sergeant Crowler <Garrison Quartermaster>
+							}),
+							objective(2, {	-- 0/1 Repel the Invasion
+								providers = {
+									{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+									{ "n", 88597 },	-- Primordial Horror
+								},
+							}),
+						},
 					}),
 					q(35935, {	-- Iron Horde Invasion!
 						qg = 79774,	-- Sergeant Grimjaw
@@ -167,6 +222,17 @@ root(ROOTS.ExpansionFeatures,
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 100,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Sergeant Grimjaw
+								provider = { "n", 79774 },	-- Sergeant Grimjaw <Garrison Quartermaster>
+							}),
+							objective(2, {	-- 0/1 Repel the Invasion
+								providers = {
+									{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+									{ "n", 88597 },	-- Primordial Horror
+								},
+							}),
+						},
 					}),
 					q(36650, {	-- Ogre Invasion!
 						qg = 78564,	-- Sergeant Crowler
@@ -174,6 +240,17 @@ root(ROOTS.ExpansionFeatures,
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						lvl = 100,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Sergeant Crowler
+								provider = { "n", 78564 },	-- Sergeant Crowler <Garrison Quartermaster>
+							}),
+							objective(2, {	-- 0/1 Repel the Invasion
+								providers = {
+									{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+									{ "n", 88597 },	-- Primordial Horror
+								},
+							}),
+						},
 					}),
 					q(36623, {	-- Ogre Invasion!
 						qg = 79774,	-- Sergeant Grimjaw
@@ -181,6 +258,17 @@ root(ROOTS.ExpansionFeatures,
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 100,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Sergeant Grimjaw
+								provider = { "n", 79774 },	-- Sergeant Grimjaw <Garrison Quartermaster>
+							}),
+							objective(2, {	-- 0/1 Repel the Invasion
+								providers = {
+									{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+									{ "n", 88597 },	-- Primordial Horror
+								},
+							}),
+						},
 					}),
 					q(36830, {	-- Shadow Council Invasion!
 						qg = 78564,	-- Sergeant Crowler
@@ -188,6 +276,17 @@ root(ROOTS.ExpansionFeatures,
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						lvl = 100,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Sergeant Crowler
+								provider = { "n", 78564 },	-- Sergeant Crowler <Garrison Quartermaster>
+							}),
+							objective(2, {	-- 0/1 Repel the Invasion
+								providers = {
+									{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+									{ "n", 88597 },	-- Primordial Horror
+								},
+							}),
+						},
 					}),
 					q(36831, {	-- Shadow Council Invasion!
 						qg = 79774,	-- Sergeant Grimjaw
@@ -195,6 +294,17 @@ root(ROOTS.ExpansionFeatures,
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 100,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Sergeant Grimjaw
+								provider = { "n", 79774 },	-- Sergeant Grimjaw <Garrison Quartermaster>
+							}),
+							objective(2, {	-- 0/1 Repel the Invasion
+								providers = {
+									{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+									{ "n", 88597 },	-- Primordial Horror
+								},
+							}),
+						},
 					}),
 					q(36412, {	-- Shadowmoon Invasion!
 						qg = 78564,	-- Sergeant Crowler
@@ -202,6 +312,17 @@ root(ROOTS.ExpansionFeatures,
 						races = ALLIANCE_ONLY,
 						repeatable = true,
 						lvl = 100,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Sergeant Crowler
+								provider = { "n", 78564 },	-- Sergeant Crowler <Garrison Quartermaster>
+							}),
+							objective(2, {	-- 0/1 Repel the Invasion
+								providers = {
+									{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+									{ "n", 88597 },	-- Primordial Horror
+								},
+							}),
+						},
 					}),
 					q(36414, {	-- Shadowmoon Invasion!
 						qg = 79774,	-- Sergeant Grimjaw
@@ -209,6 +330,17 @@ root(ROOTS.ExpansionFeatures,
 						races = HORDE_ONLY,
 						repeatable = true,
 						lvl = 100,
+						groups = {
+							objective(1, {	-- 0/1 Speak with Sergeant Grimjaw
+								provider = { "n", 79774 },	-- Sergeant Grimjaw <Garrison Quartermaster>
+							}),
+							objective(2, {	-- 0/1 Repel the Invasion
+								providers = {
+									{ "n", 79609 },	-- Aggar Thunder-Reaver <Thunderlord Champion>
+									{ "n", 88597 },	-- Primordial Horror
+								},
+							}),
+						},
 					}),
 				}),
 				n(EVENT_COMPLETION, {

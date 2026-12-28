@@ -25,7 +25,7 @@ createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		-- TODO: cn = "",
+		cn = "如果想在游戏中显示需要驭龙术的内容，请启用此设置。",
 		-- TODO: tw = "",
 		-- #endif
 	},

@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 -----------------------------------------------------------------
 --   L O C A L I Z A T I O N :   esMX
 -----------------------------------------------------------------
@@ -10,14 +10,12 @@ local shared = _.LocalizationTables or {}
 local ObjectNames, phases, achievements, achievementCategories, achievementCriterias = shared.ObjectNames, shared.phases, shared.achievements, shared.achievementCategories, shared.achievementCriterias
 L.ABOUT_TOP = "|cFFFFFFFF  es un addon de rastreo de colecciones que te muestra dónde y cómo conseguirlo todo en el juego! Tenemos una gran comunidad de usuarios en nuestro Discord (enlace abajo) donde puedes preguntar, enviar sugerencias y también reportar errores o objetos que falten. Si encuentras algún coleccionable que no está documentado, puedes decirnos en el Discord, o para los que tengan más conocimiento técnico, tenemos un Git donde puedes contribuir directamente.\n\nSi bien nos esforzamos mucho por el completado, hay muchas cosas que se añaden al juego en cada parche, así que si nos dejamos algo, por favor entiende que somos un equipo pequeño intentando seguir el ritmo de cambios e intentando coleccionar cosas nosotros también. :D\n\nPuedes preguntarme dudas cuando esté haciendo directos e intentaré responderte lo mejor que pueda, incluso si no está relacionado directamente con ATT (programación de addons del WoW también).\n\n- |r|cffff8000Crieve|r"
 L.ACCOUNT_MANAGEMENT_ADD_LINKED = "Agregar personaje vinculado"
-L.ACCOUNT_MANAGEMENT_ADD_LINKED_DESC = "Haz click aquí para conectar un personaje a tu cuenta.\n\nUna vez conectado, haz click en el personaje conectado en la lista de abajo para iniciar una sincronización con él.\n\nNOTA: Tu personaje debe ser de la misma facción (y del mismo servidor si no usas la sincronización de Battle.net) que tu personaje actual para sincronizar."
 L.ACCOUNT_MANAGEMENT_BATTLE_NET_DESC = "Haz click aquí para permitir o no Battle.net. A veces BNET falla. ¡Si pasa, puedes enviar los mensajes a la antigua desactivando esto!"
 L.ACCOUNT_MANAGEMENT_DEBUG_OUTPUT = "Mostrar salida de debug"
 L.ACCOUNT_MANAGEMENT_DEBUG_OUTPUT_DESC = "SOLO activa esto si necesitas la salida de debug (muy abundante) para solucionar problemas."
 L.ACCOUNT_MANAGEMENT_DELETE_SYNC_TARGET_HINT = "Click derecho para eliminar este destino de sincronización"
 L.ACCOUNT_MANAGEMENT_IGNORE_CHARACTER_HINT = "Alt-click derecho para ignorar este personaje"
 L.ACCOUNT_MANAGEMENT_LINKED_CHARACTERS_DESC = "Aquí se muestran todos los personajes conectados que definiste hasta ahora.\n\nHaz click en un personaje conectado en la lista de abajo para iniciar una sincronización con él. El personaje de tu otra cuenta también debe agregar este personaje como personaje conectado.\n\nNOTA: Tu personaje debe poder enviar susurros a los otros personajes conectados (si no usas la sincronización de Battle.net) para sincronizar correctamente."
-L.ACCOUNT_MANAGEMENT_MERGE_CHARACTER_DESC = "Haz click aquí para iniciar la fusión de los datos antiguos del servidor anterior de tu personaje actual. Esto fusiona la mayoría de las tablas en caché más grandes. (Hechizos, misiones, rutas de vuelo, exploración, etc.)"
 L.ACCOUNT_MANAGEMENT_RECALCULATE_DESC = "Haz click aquí para obligar a ATT a recalcular sus estadísticas de toda la cuenta. Esto ocurre automáticamente después de una sincronización o actualización, pero si alguna vez ATT ve que otro personaje hizo algo y tu personaje actual no, y no te da el crédito parcial, puedes hacer click aquí para iniciar ese recálculo manualmente."
 L.ACCOUNT_MANAGEMENT_SERIALIZATION_DEBUGGER_TITLE = "Debugger de serialización"
 L.ACCOUNT_MANAGEMENT_SYNC_ALL_DESC = "Haz click aquí para sincronizar todos tus personajes.\n\nAlt+click para activar o desactivar la sincronización automática de personajes con tus otras cuentas.\n\nPrimero debes tener el personaje guardado en esta cuenta conectando un personaje e iniciando manualmente una sincronización con él. El personaje de tu otra cuenta también debe agregar este personaje como personaje conectado.\n\nNOTA: Tu personaje debe poder enviar susurros a los otros personajes conectados (si no usas la sincronización de Battle.net) para sincronizar correctamente."
@@ -37,6 +35,7 @@ L.ADHOC_UNIQUE_COLLECTED_INFO = "Este objeto es Único-Coleccionado pero no se p
 L.AFTER_REFRESH = "Después de actualizar "
 L.AH_SCAN_SUCCESSFUL_1 = ": Escaneo exitoso"
 L.ALL_BUTTON_TOOLTIP = "Haz click en este botón para activar todas las opciones a la vez."
+L.ALL_INSTANCES_TOOLTIP = "Todos los calabozos y bandas en una sola lista, sin dividir por expansión. La instancia menos completada aparece primero y las completadas, al final."
 L.APPEARANCE_OUTLINE_THIN = "Delgado"
 L.APPEARANCE_SCROLL_BAR_TOOLTIP = "Muestra las barras de desplazamiento de las ventanas de ATT. Sin ellas puedes seguir desplazándote con la rueda del mouse y arrastrar el borde inferior para cambiar el tamaño."
 L.APPLY_SEARCH_FILTER_DESC = "Por favor seleccione una opción de filtro de búsqueda."
@@ -53,6 +52,8 @@ L.AUCTIONS_MAX_ABOVE_VENDOR_POPUP = "Ingresa cuánto más que su precio de venta
 L.AUCTIONS_MAX_PRICE_DESC = "Presiona este botón para cambiar el precio máximo de las subastas mostradas.\n\nAl cambiar este valor se filtran los objetos que superen esta cantidad."
 L.AUCTIONS_MAX_PRICE_POPUP = "Ingresa un nuevo precio máximo\n(all / cap / warband) también son valores aceptados"
 L.AUCTIONS_SCAN_CLICK_DESC = "Haz click en este botón para hacer un escaneo completo de la casa de subastas. Esta información aparecerá en esta ventana y borrará los datos existentes."
+L.AUCTIONS_UNSOURCED = "Sin origen"
+L.AUCTIONS_UNSOURCED_DESC = "Objetos de la casa de subastas que todavía no tienen origen en la base de datos de ATT. Si alguno es coleccionable, repórtalo en el Discord de ATT para que se le pueda asignar un origen."
 L.AUDIO_SOUND_FANFARE = "Cosa coleccionada"
 L.AUDIO_SOUND_MOUNTFANFARE = "Montura coleccionada"
 L.AUDIO_SOUND_TOOLTIP = "Si se reproduce este tipo de sonido. Haz click en Reproducir siguiente para escuchar sus sonidos uno tras otro."
@@ -103,6 +104,7 @@ L.COMMANDS_DEBUG_EVENTS_HELP = "Permite activar o desactivar la impresión de de
 L.COMMANDS_DEBUG_PRINT_HELP = "Permite activar o desactivar la impresión de debug en ATT"
 L.COMMANDS_DEBUGGING = "Debug"
 L.COMMANDS_PART_2 = "|cffFFFFFFComo ejemplo, usar |cff00FF98/att achievement:9547|r te mostrará algo increíble.|r"
+L.COMMANDS_REMOVE_DELETED_CHARACTER_BACKUPS_HELP = "Permite eliminar de forma permanente todos los respaldos de personajes borrados.\n\nATT elimina y limpia los datos en caché propios de un personaje que tiene el mismo Nombre-Reino que el personaje conectado pero un GUID de personaje distinto. Si sueles crear y borrar muchos personajes con el mismo nombre, esto limpiará los respaldos de esos personajes."
 L.COMMANDS_SETTINGS_HELP = "Abre la configuración de ATT en la página indicada o buscando el texto indicado"
 L.COMPLETIONIST_MODE = "+Origenes"
 L.CONDUIT_ID = "ID de conducto"
@@ -134,11 +136,20 @@ L.DUNGEON_DIFF_DESC_2 = "Este ajuste te permite personalizar la dificultad de un
 L.ENCOUNTER_ID = "ID de Encuentro"
 L.EVENT_ID = "ID de Evento"
 L.EXPAND_DIFFICULTY_CHECKBOX_TOOLTIP = "Activa esta opción si deseas expandir automáticamente solo los encabezados de dificultad coincidentes en la mini lista que corresponden a la dificultad activa al ingresar a un calabozo o banda.\n\nEjemplo: expande solo el encabezado Heroico al ingresar a un calabozo de dificultad Heroica."
+L.EXPANSION_CURRENT_ONLY = "Solo actual"
+L.EXPANSION_DISABLE_ALL = "Desactivar todo"
+L.EXPANSION_ENABLE_ALL = "Activar todo"
+L.EXPANSION_EXPLAIN_LABEL = "Selecciona el contenido de qué expansiones quieres ver en tus ventanas de colección."
+L.EXPANSION_FILTER_ENABLE = "Activar filtrado por expansión"
+L.EXPANSION_FILTER_ENABLE_TOOLTIP = "|cffff0000Advertencia:|r La información de la línea de tiempo en las bases de datos actuales de Classic/WoD/Legion/BfA está incompleta y puede ser muy inexacta. Úsalo con precaución."
+L.EXPANSION_FILTER_LABEL = "Filtrar por expansión"
+L.EXPANSION_FILTER_TOOLTIP = "Alternar la visibilidad del contenido de %s"
 L.EXPANSION_ID = "ID de Expansión"
 L.EXPLORATION_ID = "ID de Exploración"
 L.FACTION_DESC = "Haz click en este botón para seleccionar una facción aleatoria en función de lo que te falta."
 L.FACTION_ID = "ID de Facción"
 L.FILL_COST_DATA_CHECKBOX_TOOLTIP = "Rellena cualquier compra que se pueda hacer con un costo determinado |T".._.asset("Moneda")..":0|t\n\nNOTA: Una 'compra' es un término amplio que esencialmente significa que requiere/consume/usa/agota/etc. el 'costo' para poder obtenerse."
+L.FILL_TOOLTIP_IGNORE_TOOLTIP = "Cosas que los rellenos de descripciones emergentes nunca rellenan, como clave:valor separados por comas o espacios, p. ej. item:137642, currency:1166, npc:12345.\n\nÚtil para cosas cuya descripción rellenada es enorme (como una moneda con la que se compran miles de objetos).\n\nPresiona Enter para aplicarlo."
 L.FILTER_ID = "ID de Filtro"
 L.FILTER_MINI_LIST_FOR_TIMERUNNING_CHECKBOX = "Filtro mini lista Cronoaventurero"
 L.FILTER_MINI_LIST_FOR_TIMERUNNING_CHECKBOX_TOOLTIP = "Habilita esta opción para filtrar el contenido de Cronoaventurero de manera adecuada (solo de la mini lista) cuando juegues con un personaje Retail o Cronoaventurero.\n\nNOTA: ¡Esta opción solo estará disponible durante los eventos de Cronoaventurero!"
@@ -205,7 +216,8 @@ L.LORE = "Historia"
 L.MAIN_LIST_REQUIRES_REFRESH = "[Haga click para actualizar el progreso]"
 L.MAP_ID = "ID de mapa"
 L.MARKS_OF_HONOR_DESC = "Las Marcas de Honor deben visualizarse en una ventana emergente para ver todo el contenido normal de \"Contiene\".\n(Escribe '/att ' en el chat entonces " .. SHIFT_KEY_TEXT .. " click para linkear el objeto)\n\n|cFFfe040fDespués de comprar y usar un conjunto, vuelve a iniciar sesión y realizar una actualización forzada de ATT (en este orden)\npuede ser necesario para registrar todos los artículos correctamente.|r"
-L.MERCH_BUTTON_TOOLTIP = "Haz click en este botón para copiar el enlace a la tienda de mercancía de All The Things.\n\n¡Aquí puedes dar soporte financiero al Addon y conseguir artículos chulos a cambio!"
+L.MERGE_INSTANCES_CHECKBOX = "Combinar calabozos y bandas"
+L.MERGE_INSTANCES_CHECKBOX_TOOLTIP = "Activa esta opción para mostrar las cosas de calabozos y bandas que aparecen en tu Mini Lista fuera de ellos bajo sus propios encabezados (Misiones, Botín de zona, ...) en lugar de bajo Calabozos y bandas y la instancia."
 L.MINI_LIST = "Mini lista"
 L.MINIMAP_BUTTON_CHECKBOX_TOOLTIP = "Activa esta opción si quieres ver el botón del minimapa. Este botón te permite acceder rápidamente a la Lista Principal, que muestra tu progreso total de colección, y acceder a los Ajustes haciendo click derecho.\n\nA algunas personas no les gusta el desorden. Como alternativa, puedes acceder a la Lista Principal escribiendo '/att' en el chat. Desde allí, puedes hacer click derecho en el título para ir al menú de ajustes."
 L.MINIMAP_LABEL = "Botón del mini mapa"
@@ -243,9 +255,13 @@ L.PATREON_BUTTON_TOOLTIP = "Haz click en este botón para copiar el enlace a la 
 L.PERSONAL_LOOT_DESC = "Cada jugador tiene una probabilidad independiente de despojar un objeto útil para su clase ...\n\n ... O inútil como los anillos.\n\nHaz click dos veces para crear un grupo automáticamente si estás sólo."
 L.PET_DESC = "Haz click en este botón para seleccionar una mascota aleatoria basado en lo que te falta."
 L.PLEASE_REPORT_MESSAGE = "¡Por favor, reporta esto al Discord de ATT en #forever-reports! ¡gracias!"
+L.POPOUT_TOTALS_CHECKBOX = "Mostrar costo total y componentes"
+L.POPOUT_TOTALS_CHECKBOX_TOOLTIP = "Activa esta opción si quieres que las ventanas emergentes muestren el costo total y los componentes totales de todo lo que contienen.\n\nNo afecta al costo de la Cosa en sí."
 L.PRESET_INSANE = "|c" .. _.DefaultColors.Insane .. "Modo Enfermo|r ¡Activa todas |c" .. _.DefaultColors.Insane .. "las opciones coloreadas|r y te da un verdadero desafío!"
 L.PRESET_NONE = "El modo Ninguna de las Cosas desactiva el seguimiento de todos los coleccionables. ¡Vaya reto!"
 L.PREVIEW_DISABLED = "ATT no agrega nada a las descripciones emergentes del juego."
+L.PREVIEW_DUNGEON = "Calabozo de ejemplo"
+L.PREVIEW_DUNGEON_QUEST = "Misión de calabozo"
 L.PREVIEW_UNOBTAINABLE_ITEM = "Objeto no obtenible"
 L.PROFESSION_TAB_CHECKBOX_TOOLTIP = "Activa esta opción para mostrar la pestaña de ATT junto a las pestañas de la ventana de profesiones, que abre la Lista de profesiones. Desactívala si tapa la pestaña de otro addon; la Lista de profesiones se sigue abriendo con /attskills o su atajo de teclado. Las pestañas propias de la ventana de profesiones vuelven a su lugar tras un /reload."
 L.PROFILE_AUTO_DUNGEON = "Calabozos"
@@ -333,6 +349,7 @@ L.SOURCES = "Origen(es)"
 L.SPECIES_ID = "ID de las Especies"
 L.SPELL_ID = "ID del Hechizo"
 L.SYM_ROW_INFORMATION = "click derecho para ver contenido adicional que su fuente está en otra zona"
+L.TARGET_QUEST_ITEM_TOOLTIP = "Presiona %s para usar %s"
 L.TELEPORT_TO_FROM_DUNGEON = "Teletransporte a/desde el calabozo"
 L.TELEPORT_TO_FROM_DUNGEON_DESC = "Haz clic aquí para teletransportarte a/desde tu instancia actual al usar el buscador de calabozos."
 L.THIS_IS_BREADCRUMB = "Esta es una misión de exploración optativa."
@@ -352,10 +369,10 @@ L.TOP_ROW_INSTRUCTIONS = "|cff3399ffclick izquierdo y arrastra para mover\nclick
 L.TOP_ROW_INSTRUCTIONS_AH = "|cff3399ffclick izquierdo y arrastra para mover\nclick derecho para abrir el menú de ajustes\n" .. SHIFT_KEY_TEXT .. " + click para buscar en la Casa de Subastas|r"
 L.TOP_ROW_TO_LOCK = "|cff3399ff" .. ALT_KEY_TEXT .. " + click para bloquear esta ventana|r"
 L.TOP_ROW_TO_UNLOCK = "|cffcf0000" .. ALT_KEY_TEXT .. " + click para desbloquear esta ventana|r"
+L.TOTAL_REAGENTS_DESC = "Muestra el desglose de los componentes totales necesarios para fabricar todos los objetos fabricados de esta ventana emergente, según los requisitos de fabricación encadenados y los coleccionables visibles.\n\nNota: Cualquier cosa coleccionable que se necesite para fabricar después otra cosa coleccionable se considerará obtenida al usarla para esa otra cosa.\n\nNota: Los componentes con varias calidades mostrarán todos la misma cantidad, pero normalmente las recetas no requieren componentes de una calidad específica."
 L.TOY_DESC = "Haz click en este botón para seleccionar un juguete aleatorio basado en lo que te falta."
 L.TOY_ID = "ID del Juguete"
 L.TOYS_CHECKBOX_TOOLTIP = "Activa esta opción para rastrar juguetes.\n\nLa mayoría de juguetes hacen algo divertido. Otros, como los juguetes de Piedra de Hogar, pueden usarse en vez de tu Piedra de Hogar y ahorrarte un hueco en tus bolsas! También tienen efectos interesantes ... Genial!"
-L.TRADESKILLS_HARVEST_REAGENTS_DESC = "Pensado para que los colaboradores recopilen información de los materiales de las recetas"
 L.TWITCH_BUTTON_TOOLTIP = "Haz click en este botón para copiar el enlace a mi canal de Twitch.\n\n¡Puedes preguntarme dudas cuando esté haciendo directos e intentaré responderte lo mejor que pueda!"
 L.UNCHECK_ALL_BUTTON_TOOLTIP = "Haz click en este botón para desactivar todas las opciones a la vez."
 L.UNOBTAINABLE_LABEL = "Contenido no obtenible"
@@ -380,6 +397,8 @@ localize(L.HEADER_NAMES, {
 	[-367] = "Defensores de Atal'ai",
 	[-723] = "Invasiones elementales",
 	[-727] = "Ancestros de los calabozos",
+	[-810] = "Cajones arrebatados",
+	[-824] = "Monedas",
 	[-840] = "Travesía de temporada de JcJ",
 })
 localize(L.HEADER_DESCRIPTIONS, {
@@ -392,8 +411,12 @@ localize(L.HEADER_DESCRIPTIONS, {
 	[-357] = "Se puede acceder a esta parte del calabozo desde el portal más al oeste. (lado izquierdo)",
 	[-365] = "Stratholme está dividida en dos partes.\n\nEsta parte se conoce comúnmente como la parte \"Viva\" o \"Escarlata\", que ha sido tomado por la Cruzada Escarlata.",
 	[-366] = "Stratholme está dividida en dos partes.\n\nEste lado se conoce comúnmente como la parte de los 'No Muertos' o de la 'Plaga', que la Plaga ha tomado.",
+	[-554] = "A diferencia de la Casa de Subastas habitual, donde se compran objetos a otros jugadores, en el Mercado Negro los artículos son generados y puestos a la venta por PNJ. Estos objetos permanecen disponibles durante un único día. La oferta es variada: abarca desde objetos difíciles de conseguir hasta objetos provenientes del TCG que no se pueden obtener por ninguna otro metodo. Dado que estos objetos aparecen con poca frecuencia, no debe considerarse un método fiable para farmear objetos raros.",
 	[-723] = "Aumentan los informes de invasiones elementales en diferentes partes de Kalimdor. Cada pocos días, una nueva oleada de elementales se abre paso a la fuerza en las regiones de Silithus, el Cráter de Un'Goro, Azshara y Cuna del Invierno, aparentemente con el único propósito de ver hasta dónde pueden penetrar en estos territorios antes de ser repelidos por las fuerzas de la Horda o la Alianza. Investiga estas regiones y ayuda a tus aliados a contrarrestar estas misteriosas invasiones.",
 	[-736] = "Esta sección está para promociones del mundo real que introdujeron contenido extremadamente raro en el juego antes de que algunos de ellos aparecieran en la tienda del juego.",
+	[-808] = "La Autoridad Comercial de Azeroth y Logística y suministros de Durotar pagan por ayudar a transportar mercancías por todo Azeroth. Completa Órdenes de Artesano y Cajones arrebatado para obtener reputación y Favor del mercader; después, utiliza dicho favor con sus vendedores.",
+	[-809] = "Las Libranza lacradas de oficial, de experto y de artesano se pueden encontrar por todo Azeroth y contienen una orden de trabajo aleatoria del rango correspondiente. Cada libranzas inicia una misión de uso único que consiste en entregar un objeto fabricado a un cliente señalado en el mapa; al completarla, obtendrás reputación con la Autoridad Comercial de Azeroth o con Logística y suministros de Durotar. No es necesario que poseas la profesión en cuestión.",
+	[-810] = "Los Cajones arrebatados se obtienen de criaturas de nivel 10 o superior por todo Azeroth. Lee la etiqueta para identificar el envío, llénalo con uno de los lotes indicados para crear un Cajón sellado y entrégalo al representante comercial de tu facción para obtener el Favor del mercader.",
 })
 localize(ObjectNames, {
 	[76] = "Un tarro vacío",
@@ -417,11 +440,16 @@ localize(ObjectNames, {
 	[2743] = "Urna de piedra grabada",
 	[2867] = "Cajón de suministros de excavación",
 	[3642] = "Botín de Kolkar",
+	[3743] = "Planta de fisura",
 	[13359] = "Figurilla de gato",
 	[17282] = "Fardo de plantas",
 	[19015] = "Lágrima de Elune cubierta de hollín",
 	[19599] = "Tesoro de El Cubil del Espolón",
 	[19869] = "Escombros de coche cohete",
+	[19870] = "Escombros de coche cohete",
+	[19871] = "Escombros de coche cohete",
+	[19872] = "Escombros de coche cohete",
+	[19873] = "Escombros de coche cohete",
 	[19904] = "Barril de tabaco de Mok'Morokk",
 	[20985] = "Porquería blanda",
 	[21015] = "Huellas de pezuñas",
@@ -505,8 +533,11 @@ localize(ObjectNames, {
 	[649094] = "Pila de rocas",
 	[649232] = "Corriente de gases de pantano",
 	[653847] = "Tabla de piso suelta",
+	[654126] = "Ancla deteriorada",
 	[656366] = "Trozo de cristal de Naxxramas",
 	[656789] = "Cajón de embalaje perdido",
+	[657392] = "Mostacho de Khadgar",
+	[657393] = "Invernalia",
 	[658115] = "Cajón de embalaje perdido",
 	[658116] = "Cajón de embalaje perdido",
 	[658117] = "Cajón de embalaje perdido",
@@ -538,17 +569,16 @@ localize(ObjectNames, {
 	[673497] = [[Un "Gerenzo", de Espolón]],
 	[673515] = "Memoria de los Valor",
 	[693669] = "Parte de arma",
+	[694801] = "Obsequio del Festival de Invierno",
 	[694855] = "Floraocaso sobrecrecida",
 	[695277] = "Rifle de Yunque de Piedra",
 	[697118] = "Formación de piedra de viento",
 })
 for key,value in pairs({
 	[2] = "Removido del juego",
-	[7] = "Puesto de venta",
 })
 do phases[key].name = value; end
 for key,value in pairs({
 	[2] = "|cFFFF0000Esto ha sido removido del juego.|r",
-	[7] = "|cFFAAFFAAEste artículo está disponible en el puesto de venta|r",
 })
 do phases[key].description = value; end

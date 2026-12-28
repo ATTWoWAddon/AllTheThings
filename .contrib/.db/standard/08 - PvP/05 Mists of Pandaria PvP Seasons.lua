@@ -921,7 +921,6 @@ root(ROOTS.PVP, {
 						moh(5, i(91486)),	-- Malevolent Gladiator's Battle Staff
 						moh(5, i(91759)),	-- Malevolent Gladiator's Bonecracker
 						moh(5, i(91442)),	-- Malevolent Gladiator's Bonegrinder
-						moh(5, i(91442)),	-- Malevolent Gladiator's Bonegrinder
 						moh(5, i(91446)),	-- Malevolent Gladiator's Cleaver
 						moh(5, i(91440)),	-- Malevolent Gladiator's Decapitator
 						moh(2, i(91480)),	-- Malevolent Gladiator's Endgame

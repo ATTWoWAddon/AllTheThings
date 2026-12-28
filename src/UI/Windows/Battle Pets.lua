@@ -6,12 +6,13 @@ local _, app = ...;
 local L = app.L;
 
 -- Global locals
-local ipairs, pairs, rawget, tinsert, tonumber, unpack
-	= ipairs, pairs, rawget, tinsert, tonumber, unpack;
+local ipairs, pairs, rawget, tinsert, tonumber
+	= ipairs, pairs, rawget, tinsert, tonumber;
 
 -- ATT locals
 local contains = app.contains;
 local CloneArray = app.CloneArray;
+local EachCoord = app.EachCoord;
 local GetRelativeValue = app.GetRelativeValue;
 
 -- Note: rawget avoids the Localization table's MISSING LOCALE fallback until the strings are exported
@@ -87,6 +88,21 @@ local function AddSourceQuest(battlepet, questID)
 		tinsert(sourceQuests, questID);
 	end
 end
+-- Adds the points of a source's coords (see app.EachCoord) to those of a battle pet.
+-- Sources often share the same NPC, so a point which is already listed is skipped.
+-- The list is always a new table, so the coords of the source itself never change.
+local function MergeCoords(merged, coords)
+	for _,x,y,mapID in EachCoord(coords) do
+		local found;
+		for _,mergedX,mergedY,mergedMapID in EachCoord(merged) do
+			if mergedX == x and mergedY == y and mergedMapID == mapID then
+				found = true;
+				break;
+			end
+		end
+		if not found then tinsert(merged, { x, y, mapID }); end
+	end
+end
 -- ('flat': every species right under the data, instead of under its pet family)
 local function BuildBattlePets(data, flat)
 	local g = data.g;
@@ -101,50 +117,57 @@ local function BuildBattlePets(data, flat)
 			tinsert(g, petType);
 		end
 	end
-	for speciesID,sourceObjects in pairs(app.SearchForFieldContainer("speciesID")) do
-		local battlepet = app.CreateSpecies(tonumber(speciesID));
-		local sources = {};
-		for _,o in ipairs(sourceObjects) do
-			MergeClone(sources, o);
-			local coords = GetRelativeValue(o, "coords");
-			if coords then
-				if not battlepet.coords then
-					battlepet.coords = { unpack(coords) };
-				elseif battlepet.coords ~= coords then
-					for _,coord in ipairs(coords) do
-						tinsert(battlepet.coords, coord);
-					end
+	local IsInDatabase = app.IsInDatabase;
+	for speciesID,cachedObjects in pairs(app.SearchForFieldContainer("speciesID")) do
+		-- Only the sources in the main list: the cache holds those of Unsorted and the other hidden lists as well.
+		-- A species which is only in those isn't listed at all
+		local sourceObjects = {};
+		for _,o in ipairs(cachedObjects) do
+			if IsInDatabase(o) then sourceObjects[#sourceObjects + 1] = o; end
+		end
+		if #sourceObjects > 0 then
+			local battlepet = app.CreateSpecies(tonumber(speciesID));
+			local sources = {};
+			for _,o in ipairs(sourceObjects) do
+				MergeClone(sources, o);
+				local coords = GetRelativeValue(o, "coords");
+				if coords then
+					if not battlepet.coords then battlepet.coords = {}; end
+					MergeCoords(battlepet.coords, coords);
 				end
-			end
-			if o.parent and not o.sourceQuests then
-				local questID = GetRelativeValue(o, "questID");
-				if questID then
-					AddSourceQuest(battlepet, questID);
-				else
-					local sourceQuests = GetRelativeValue(o, "sourceQuests");
-					if sourceQuests then
-						for _,sourceQuestID in ipairs(sourceQuests) do
+				if o.parent and not o.sourceQuest and not o.sourceQuests then
+					local questID = GetRelativeValue(o, "questID");
+					if questID then
+						AddSourceQuest(battlepet, questID);
+					else
+						for _,sourceQuestID in app.EachID(app.GetRelativeIDs(o, "sourceQuest", "sourceQuests")) do
 							AddSourceQuest(battlepet, sourceQuestID);
 						end
 					end
 				end
 			end
-		end
-		if #sources > 1 then
-			-- Find the most accessible version of the thing.
-			app.Sort(sources, app.SortDefaults.Accessibility);
-		end
-		if sources[1] then
-			for key,value in pairs(sources[1]) do
-				battlepet[key] = value;
+			if #sources > 1 then
+				-- Find the most accessible version of the thing.
+				app.Sort(sources, app.SortDefaults.Accessibility);
 			end
-		end
-		battlepet.progress = nil;
-		battlepet.total = nil;
-		battlepet.g = nil;
-		battlepet.parent = battlepet.petTypeID and petTypes[battlepet.petTypeID] or data;
-		if not battlepet.u or battlepet.u ~= 1 then
-			tinsert(battlepet.parent.g, battlepet);
+			if sources[1] then
+				-- (its own source quest replaces those of the other sources, like a list of them does)
+				if sources[1].sourceQuest then battlepet.sourceQuests = nil; end
+				for key,value in pairs(sources[1]) do
+					-- the coords of every source are already merged. Merging also leaves the parent of the last source as the
+					-- 'sourceParent', which the filters go up from: hiding that source would hide the pet with every other source
+					if key ~= "coords" and key ~= "sourceParent" then
+						battlepet[key] = value;
+					end
+				end
+			end
+			battlepet.progress = nil;
+			battlepet.total = nil;
+			battlepet.g = nil;
+			battlepet.parent = battlepet.petTypeID and petTypes[battlepet.petTypeID] or data;
+			if not battlepet.u or battlepet.u ~= 1 then
+				tinsert(battlepet.parent.g, battlepet);
+			end
 		end
 	end
 	data.SortType = "name";

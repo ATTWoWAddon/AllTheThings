@@ -440,23 +440,15 @@ i(8388, 10550);		-- Nightscape Cloak
 i(18514, 22921);	-- Girdle of Insight
 i(18515, 22922);	-- Mongoose Boots
 i(18516, 22923);	-- Swift Flight Bracers
+i(279301, 1306526);	-- Elderwild Waistcord
+i(279302, 1306527);	-- Outlaw's Collar
+i(279303, 1306528);	-- Elderwild Pants
+i(279304, 1306529);	-- Eternity Pauldrons
+i(279305, 1306530);	-- Tranquil Wristguards
+i(279306, 1306531);	-- Mourning Handguards
+i(279307, 1306532);	-- Wild Leather Armor Kit
 --- UNKNOWN ---
 --[[
-r(1306527),	-- Outlaw's Collar
-i(279302),	-- Pattern: Outlaw's Collar
-i(279307),	-- Pattern: Wild Leather Armor Kit
-r(1306532),	-- Wild Leather Armor Kit
--- new raid
-r(1306528),	-- Elderwild Pants
-r(1306526),	-- Elderwild Waistcord
-r(1306529),	-- Eternity Pauldrons
-r(1306531),	-- Mourning Handguards
-i(279303),	-- Pattern: Elderwild Pants
-i(279301),	-- Pattern: Elderwild Waistcord
-i(279304),	-- Pattern: Eternity Pauldrons
-i(279306),	-- Pattern: Mourning Handguards
-i(279305),	-- Pattern: Tranquil Wristguards
-r(1306530),	-- Tranquil Wristguards
 --- UNRELEASED CONTENT ---
 -- Dire Maul
 i(0, 22815);		-- Gordok Ogre Suit

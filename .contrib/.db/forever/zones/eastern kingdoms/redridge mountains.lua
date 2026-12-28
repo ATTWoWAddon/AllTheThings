@@ -229,7 +229,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 						providers = {
 							{ "i", 280839 },	-- Stolen Supplies (QI!)
 							{ "o", 673384 },	-- Water Barrel
-							{ "o", 673385 },	-- Grain Sack
+							{ "o", 673385 },	-- Blackrock Supplies
 							{ "o", 673399 },	-- Meat Haunch
 						},
 						coords = {
@@ -305,15 +305,21 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 					MAP.STORMWIND_CITY,
 					MAP.WESTFALL,
 				},
-				cost = {
-					{ "i", 1942, 1 },	-- Bottle of Moonshine
-					{ "i", 1941, 1 },	-- Cask of Merlot
-					{ "i", 1262, 1 },	-- Keg of Thunderbrew
-					{ "i", 1939, 1 },	-- Skin of Sweet Rum
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 12,
 				groups = {
+					objective(1, {	-- 0/1 Keg of Thunderbrew
+						cost = {{ "i", 1262, 1 }},	-- Keg of Thunderbrew
+					}),
+					objective(2, {	-- 0/1 Cask of Merlot
+						cost = {{ "i", 1941, 1 }},	-- Cask of Merlot
+					}),
+					objective(3, {	-- 0/1 Bottle of Moonshine
+						cost = {{ "i", 1942, 1 }},	-- Bottle of Moonshine
+					}),
+					objective(4, {	-- 0/1 Skin of Sweet Rum
+						cost = {{ "i", 1939, 1 }},	-- Skin of Sweet Rum
+					}),
 					i(1270),	-- Finely Woven Cloak
 					i(10456),	-- A Bulging Coin Purse
 				},
@@ -429,10 +435,8 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 			}),
 			q(249, {	-- Morganth
 				sourceQuest = 248,	-- Looking Further
-				providers = {
-					{ "o",  31 },	-- Old Lion Statue
-					{ "n", 313 },	-- Theocritus <Mage of Tower Azora>
-				},
+				qg = 313,	-- Theocritus <Mage of Tower Azora>
+				provider = { "o", 31 },	-- Old Lion Statue
 				coords = {
 					{ 79.2, 46.7, MAP.REDRIDGE_MOUNTAINS },
 					{ 65.2, 69.8, MAP.ELWYNN_FOREST },
@@ -457,25 +461,31 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 			q(150, {	-- Murloc Poachers
 				qg = 381,	-- Dockmaster Baren
 				coord = { 22.6, 47.4, MAP.REDRIDGE_MOUNTAINS },
-				cost = { { "i", 1468, 8 } },	-- Murloc Fin
 				races = ALLIANCE_ONLY,
 				lvl = 20,
 				groups = {
+					objective(1, {	-- 0/8 Murloc Fin
+						cost = {{ "i", 1468, 8 }},	-- 8x Murloc Fin
+					}),
 					i(3567),	-- Dwarven Fishing Pole
 				},
 			}),
 			q(92, {	-- Redridge Goulash
 				qg = 343,	-- Chef Breanna
 				coord = { 17.6, 43.8, MAP.REDRIDGE_MOUNTAINS },
-				cost = {
-					{ "i", 2296, 5 },	-- Great Goretusk Snout
-					{ "i", 1080, 5 },	-- Tough Condor Meat
-					{ "i", 1081, 5 },	-- Crisp Spider Meat
-				},
 				races = ALLIANCE_ONLY,
 				lvl = 15,
 				sym = {{ "select", "itemID", 1082 }},	-- Redridge Goulash
 				groups = {
+					objective(1, {	-- 0/5 Great Goretusk Snout
+						cost = {{ "i", 2296, 5 }},	-- 5x Great Goretusk Snout
+					}),
+					objective(2, {	-- 0/5 Tough Condor Meat
+						cost = {{ "i", 1080, 5 }},	-- 5x Tough Condor Meat
+					}),
+					objective(3, {	-- 0/5 Crisp Spider Meat
+						cost = {{ "i", 1081, 5 }},	-- 5x Crisp Spider Meat
+					}),
 					i(2699),	-- Recipe: Redridge Goulash (RECIPE!)
 				},
 			}),
@@ -1001,6 +1011,19 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 						isLimited = true,
 					}),
 				},
+			}),
+			n(791, {	-- Lindsay Ashlock <General Supplies>
+				coords = {
+					{ 23.4, 47.4, MAP.REDRIDGE_MOUNTAINS },
+					{ 28.4, 47.4, MAP.REDRIDGE_MOUNTAINS },
+				},
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3107,	-- Keen Throwing Knife
+					3135,	-- Sharp Throwing Axe
+					3131,	-- Weighted Throwing Axe
+				}},
 			}),
 		}),
 		n(ZONE_DROPS, {

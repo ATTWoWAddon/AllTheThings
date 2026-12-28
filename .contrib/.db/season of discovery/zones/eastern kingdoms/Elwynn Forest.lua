@@ -560,9 +560,7 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 			}),
 			q(46, {	-- Bounty on Murlocs
 				sourceQuest = 39,	-- Deliver Thomas' Report
-				providers = {
-					{ "n", 261 },	-- Guard Thomas
-				},
+				qg = 261,	-- Guard Thomas
 				coord = { 74.0, 72.3, ELWYNN_FOREST },
 				races = ALLIANCE_ONLY,
 				lvl = 7,
@@ -583,10 +581,8 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				sourceQuests = {
 					39,	-- Deliver Thomas' Report
 				},
-				providers = {
-					{ "n", 240 },	-- Marshal Dughan
-					{ "i", 748 },	-- Stormwind Armor Marker (PQI!)
-				},
+				qg = 240,	-- Marshal Dughan
+				qi = 748,	-- Stormwind Armor Marker (PQI!)
 				coords = {
 					{ 42.2, 65.8, ELWYNN_FOREST },
 				},
@@ -625,8 +621,8 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 						providers = {
 							{ "i",  6782 },	-- Marshal Haggard's Badge (QI!)
 							{ "o", 85563 },	-- Dead-tooth's Strongbox
+							{ "i", 6783 },	-- Dead-tooth's Key
 						},
-						cost = { { "i", 6783, 1 } },	-- Dead-tooth's Key
 						coord = { 89.2, 80.6, ELWYNN_FOREST },
 						cr = 6093,	-- Dead-Tooth Jack
 					}),
@@ -713,10 +709,14 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 			q(16, {	-- Give Gerard a Drink
 				qg = 255,	-- Gerard Tiller
 				coord = { 43.0, 85.6, ELWYNN_FOREST },
-				cost = { { "i", 159, 1 } },	-- Refreshing Spring Water
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				sym = {{ "select", "itemID", 4536 }},	-- Shiny Red Apple
+				groups = {
+					objective(1, {	-- 0/1 Refreshing Spring Water
+						cost = {{ "i", 159, 1 }},	-- Refreshing Spring Water
+					}),
+				},
 			}),
 			q(47, {	-- Gold Dust Exchange
 				qg = 241,	-- Remy "Two Times"
@@ -812,19 +812,27 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				qg = 384,	-- Katie Hunter
 				coord = { 84.0, 65.4, ELWYNN_FOREST },
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 12354, 1 } },	-- Palomino (MOUNT!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18777, 18776, 18778 } },
+				groups = {
+					objective(1, {	-- 0/1 Palomino (MOUNT!)
+						cost = {{ "i", 12354, 1 }},	-- Palomino (MOUNT!)
+					}),
+				},
 			}),
 			q(86, {	-- Pie for Billy
 				sourceQuest = 85,	-- Lost Necklace
 				qg = 247,	-- Billy Maclure
 				coord = { 43.1, 85.7, ELWYNN_FOREST },
-				cost = { { "i", 769, 4 } },	-- Chunk of Boar Meat
 				races = ALLIANCE_ONLY,
 				lvl = 5,
+				groups = {
+					objective(1, {	-- 0/4 Chunk of Boar Meat
+						cost = {{ "i", 769, 4 }},	-- 4x Chunk of Boar Meat
+					}),
+				},
 			}),
 			q(88, {	-- Princess Must Die!
 				qg = 244,	-- Ma Stonefield
@@ -907,10 +915,8 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 			}),
 			q(71, {	-- Report to Thomas
 				sourceQuest = 45,	-- Discover Rolf's Fate
-				providers = {
-					{ "o",  56 },	-- Rolf's corpse
-					{ "i", 735 },	-- Rolf and Malakai's Medallions (PQI!)
-				},
+				provider = { "o", 56 },	-- Rolf's corpse
+				qi = 735,	-- Rolf and Malakai's Medallions (PQI!)
 				coord = { 79.8, 55.5, ELWYNN_FOREST },
 				races = ALLIANCE_ONLY,
 				lvl = 7,
@@ -1046,11 +1052,15 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 				qg = 384,	-- Katie Hunter
 				coord = { 84.0, 65.4, ELWYNN_FOREST },
 				timeline = { REMOVED_1_4_0 },
-				cost = { { "i", 12353, 1 } },	-- White Stallion (MOUNT!)
 				races = ALLIANCE_ONLY,
 				repeatable = true,
 				_drop = { "g" },
 				sym = { { "select", "itemID", 18777, 18776, 18778 } },
+				groups = {
+					objective(1, {	-- 0/1 White Stallion (MOUNT!)
+						cost = {{ "i", 12353, 1 }},	-- White Stallion (MOUNT!)
+					}),
+				},
 			}),
 			q(106, {	-- Young Lovers
 				qg = 251,	-- Maybell Maclure

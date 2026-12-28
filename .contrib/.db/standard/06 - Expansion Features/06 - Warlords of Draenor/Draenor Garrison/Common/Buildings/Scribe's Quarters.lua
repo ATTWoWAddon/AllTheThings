@@ -10,11 +10,27 @@ root(ROOTS.ExpansionFeatures,
 					n(QUESTS, {
 						q(36647, {	-- Your First Inscription Work Order
 							qg = 77372,	-- Eric Broadoak
-							races = ALLIANCE_ONLY
+							races = ALLIANCE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Inscription Work Order Started
+									provider = { "n", 86118 },	-- Inscription Work Order
+								}),
+								objective(2, {	-- 0/1 Inscription Work Order
+									provider = { "i", 116846 },	-- Inscription Work Order
+								}),
+							},
 						}),
 						q(37572, {	-- Your First Inscription Work Order
 							qg = 79829,	-- Urgra
 							races = HORDE_ONLY,
+							groups = {
+								objective(1, {	-- 0/1 Inscription Work Order Started
+									provider = { "n", 86118 },	-- Inscription Work Order
+								}),
+								objective(2, {	-- 0/1 Inscription Work Order
+									provider = { "i", 116846 },	-- Inscription Work Order
+								}),
+							},
 						}),
 					}),
 					n(VENDORS, {

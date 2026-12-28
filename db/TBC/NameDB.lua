@@ -1,4 +1,4 @@
-﻿---@diagnostic disable: deprecated
+---@diagnostic disable: deprecated
 -----------------------------------------------------------------
 --           N A M E   D A T A B A S E   M O D U L E           --
 -----------------------------------------------------------------
@@ -380,6 +380,7 @@ localize(L.HEADER_ICONS, {
 	[-318] = 132738,
 	[-341] = 132874,
 	[-342] = 132873,
+	[-343] = 132212,
 	[-350] = 132264,
 	[-354] = 134153,
 	[-357] = 134162,
@@ -1070,6 +1071,7 @@ local ObjectNames = {
 	[3729] = "Briarthorn",
 	[3730] = "Bruiseweed",
 	[3737] = "Bubbling Fissure",
+	[3743] = "Fissure Plant",
 	[3763] = "Copper Vein",
 	[3764] = "Tin Vein",
 	[3767] = "Drizzlik's Emporium",
@@ -1080,6 +1082,7 @@ local ObjectNames = {
 	[4406] = "Webwood Eggs",
 	[4608] = "Timberling Sprout",
 	[5620] = "Flawed Power Stones",
+	[5621] = "Flawed Power Stones",
 	[6751] = "Strange Fruited Plant",
 	[6752] = "Strange Fronded Plant",
 	[6906] = "Red Raptor Nest",
@@ -1187,6 +1190,7 @@ local ObjectNames = {
 	[93192] = "Heartswood",
 	[102984] = "Bink's Toolbox",
 	[102985] = "Balnir Snapdragons",
+	[102986] = "Ju-Ju Heap",
 	[103574] = "Filled Containment Coffer",
 	[103628] = "Ur's Treatise on Shadow Magic",
 	[103711] = "Tin Vein",
@@ -1561,9 +1565,13 @@ local ObjectNames = {
 	[177786] = "Rackmore's Chest",
 	[177787] = "Rackmore's Log",
 	[177789] = "Augustus' Receipt Book",
+	[177790] = "Strange Lockbox",
+	[177792] = "Strange Lockbox",
+	[177794] = "Strange Lockbox",
 	[177804] = "Mangled Human Remains",
 	[177805] = "Mangled Human Remains",
 	[177806] = "Mangled Human Remains",
+	[177844] = "Strange Lockbox",
 	[177904] = "Wanted Poster: Besseleth",
 	[177926] = "Gaea Seed",
 	[177929] = "Gaea Dirt Mound",
@@ -1792,8 +1800,14 @@ local ObjectNames = {
 	[181748] = "Blood Crystal",
 	[181756] = "Battered Ancient Book",
 	[181757] = "Stillpine Grain",
+	[181770] = "Corrupted Crystal",
+	[181771] = "Corrupted Crystal",
 	[181779] = "Impact Site Crystal",
 	[181780] = "Altered Bloodmyst Crystal",
+	[181845] = "Sealed Tome",
+	[181846] = "Sealed Tome",
+	[181847] = "Sealed Tome",
+	[181848] = "Sealed Tome",
 	[181854] = "Sand Pear",
 	[181871] = "Steam Pump Part",
 	[181872] = "Steam Pump Part",
@@ -1838,6 +1852,7 @@ local ObjectNames = {
 	[182198] = "Arcane Container",
 	[182199] = "Keanna's Log",
 	[182256] = "Discarded Nutriment",
+	[182258] = "Oshu'gun Crystal Fragment",
 	[182265] = "Bleeding Hollow Supply Crate",
 	[182349] = "Corki's Prison",
 	[182350] = "Corki's Prison",
@@ -1987,6 +2002,7 @@ local ObjectNames = {
 	[185119] = "Dust Covered Chest",
 	[185124] = "Fertile Volcanic Soil",
 	[185126] = "Crystal Prison",
+	[185128] = "Lianthe's Strongbox",
 	[185130] = "Sketh'lon Feather",
 	[185147] = "Fertile Volcanic Soil",
 	[185148] = "Fertile Volcanic Soil",
@@ -2065,7 +2081,6 @@ local ObjectNames = {
 	[190483] = "Document Chest",
 	[190484] = "Document Chest",
 	[194092] = "Blackened Urn",
-	[201579] = "Keystone Shard",
 	[207724] = "Shipwreck Debris",
 	[375544] = "Wooden Figurine",
 	[100000000] = "Sentinax Portal",
@@ -2618,6 +2633,7 @@ local ObjectModels = {
 	[3729] = 219502,
 	[3730] = 219440,
 	[3737] = 201001,
+	[3743] = 189772,
 	[3763] = 219514,
 	[3764] = 219568,
 	[3767] = 198168,
@@ -2628,6 +2644,7 @@ local ObjectModels = {
 	[4406] = 200974,
 	[4608] = 201087,
 	[5620] = 198947,
+	[5621] = 198947,
 	[6751] = 190381,
 	[6752] = 190380,
 	[6906] = 199223,
@@ -2735,6 +2752,7 @@ local ObjectModels = {
 	[93192] = 203691,
 	[102984] = 196976,
 	[102985] = 203732,
+	[102986] = 200638,
 	[103574] = 201015,
 	[103628] = 198022,
 	[103711] = 219568,
@@ -3102,9 +3120,13 @@ local ObjectModels = {
 	[177786] = 196987,
 	[177787] = 200910,
 	[177789] = 198030,
+	[177790] = 196976,
+	[177792] = 196976,
+	[177794] = 196976,
 	[177804] = 199671,
 	[177805] = 199671,
 	[177806] = 199671,
+	[177844] = 196976,
 	[177904] = 191094,
 	[177926] = 202297,
 	[177929] = 202605,
@@ -3329,8 +3351,14 @@ local ObjectModels = {
 	[181748] = 191579,
 	[181756] = 198027,
 	[181757] = 190300,
+	[181770] = 191580,
+	[181771] = 191581,
 	[181779] = 201845,
 	[181780] = 201845,
+	[181845] = 200905,
+	[181846] = 200901,
+	[181847] = 200908,
+	[181848] = 200909,
 	[181854] = 199732,
 	[181871] = 197755,
 	[181872] = 197756,
@@ -3375,6 +3403,7 @@ local ObjectModels = {
 	[182198] = 199744,
 	[182199] = 198028,
 	[182256] = 193909,
+	[182258] = 202130,
 	[182265] = 199099,
 	[182349] = 200938,
 	[182350] = 200938,
@@ -3520,6 +3549,7 @@ local ObjectModels = {
 	[185119] = 199748,
 	[185124] = 202606,
 	[185126] = 192011,
+	[185128] = 196982,
 	[185130] = 199708,
 	[185147] = 202606,
 	[185148] = 202606,
@@ -3593,7 +3623,6 @@ local ObjectModels = {
 	[190394] = 198361,
 	[190483] = 196976,
 	[190484] = 196976,
-	[201579] = 125452,
 	[207724] = 219411,
 	[375544] = 201094,
 	[100000001] = 201129,
@@ -3774,7 +3803,7 @@ local phases = {
 	},
 	[17] = {
 		name = "Phase 1",
-		description = "|cFFAAFFAAThis was not available until Phase 1 of TBC Classic.|r",
+		description = "|cFFAAFFAAThis was not available until Phase 1 of Burning Crusade Classic.|r",
 		lore = "|cFFFFAAAAIncluded Karazhan, Magtheridon's Lair, and Gruul's Lair.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 20505,
@@ -3789,7 +3818,7 @@ local phases = {
 	},
 	[18] = {
 		name = "Phase 2",
-		description = "|cFFAAFFAAThis was not available until Phase 2 of TBC Classic.|r",
+		description = "|cFFAAFFAAThis was not available until Phase 2 of Burning Crusade Classic.|r",
 		lore = "|cFFFFAAAAIncluded Serpentshrine Cavern, Tempest Keep: The Eye, and Swift Druid Flight Forms.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 20505,
@@ -3813,7 +3842,7 @@ local phases = {
 	},
 	[19] = {
 		name = "Phase 3",
-		description = "|cFFAAFFAAThis was not available until Phase 3 of TBC Classic.|r",
+		description = "|cFFAAFFAAThis was not available until Phase 3 of Burning Crusade Classic.|r",
 		lore = "|cFFFFAAAAIncluded Hyjal Summit and the Black Temple in addition to the vast majority of end game daily / faction content.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 20506,
@@ -3837,7 +3866,7 @@ local phases = {
 	},
 	[20] = {
 		name = "Phase 4",
-		description = "|cFFAAFFAAThis was not available until Phase 4 of TBC Classic.|r",
+		description = "|cFFAAFFAAThis was not available until Phase 4 of Burning Crusade Classic.|r",
 		lore = "|cFFFFAAAAIncluded Zul'Aman.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 20506,
@@ -3845,7 +3874,7 @@ local phases = {
 	},
 	[21] = {
 		name = "Phase 5",
-		description = "|cFFAAFFAAThis was not available until Phase 5 of TBC Classic.|r",
+		description = "|cFFAAFFAAThis was not available until Phase 5 of Burning Crusade Classic.|r",
 		lore = "|cFFFFAAAAIncluded Sunwell Plateau and the Isle of Quel'Danas daily content.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 20508,
@@ -3853,7 +3882,7 @@ local phases = {
 	},
 	[2101] = {
 		name = "Sanctum",
-		description = "|cFFAAFFAAThis was not available until the Sanctum on the Isle of Quel'Danas was completed.|r",
+		description = "|cFFAAFFAAThis became available after the Shattered Sun Offensive retook the Sanctum on the Isle of Quel'Danas.|r",
 		lore = "|cFFFFAAAAIf the Shattered Sun Offensive has retaken the Sanctum and begun retaking the Armory and setting up the Portal on your realm, turn this on.|r",
 		minimumBuildVersion = 20501,
 		buildVersion = 30400,
@@ -16288,20 +16317,20 @@ L.QUEST_NAMES = {
 }
 -- Add a Header & Filter debugger
 setmetatable(_.FilterConstants, {
-    __index = function(t, key)
-	    if key == "ToDebugString" then return end
-        _.print("MISSING FilterConstant:", key);
-        rawset(t, key, -9999999999);
-        return -9999999999;
-    end
+	__index = function(t, key)
+		if key == "ToDebugString" then return end
+		_.print("MISSING FilterConstant:", key);
+		rawset(t, key, -9999999999);
+		return -9999999999;
+	end
 })
 setmetatable(_.HeaderConstants, {
-    __index = function(t, key)
-	    if key == "ToDebugString" then return end
-        _.print("MISSING HeaderConstant:", key);
-        rawset(t, key, -9999999999);
-        return -9999999999;
-    end
+	__index = function(t, key)
+		if key == "ToDebugString" then return end
+		_.print("MISSING HeaderConstant:", key);
+		rawset(t, key, -9999999999);
+		return -9999999999;
+	end
 })
 -- Tables which the language files (Locales) add their translations to
 _.LocalizationTables = { ObjectNames = ObjectNames, phases = phases, achievements = achievements, achievementCategories = achievementCategories, achievementCriterias = achievementCriterias, ALLIANCE_BONFIRES = ALLIANCE_BONFIRES, CANDY_BUCKETS = CANDY_BUCKETS, HORDE_BONFIRES = HORDE_BONFIRES }

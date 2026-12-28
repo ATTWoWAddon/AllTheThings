@@ -17,6 +17,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 						{ 50.0, 50.0, 2335 },	-- Cinderbrew Meadery
 						{ 75.6, 43.5, ISLE_OF_DORN },
 					},
+					groups = {
+						objective(1, {	-- 0/1 Goldie Baronbottom slain
+							provider = { "n", 214661 },	-- Goldie Baronbottom <BEE.E.O.>
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

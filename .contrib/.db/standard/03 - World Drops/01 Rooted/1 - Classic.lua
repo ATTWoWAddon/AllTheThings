@@ -5455,12 +5455,10 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 				{ 52.0, 38.8, REDRIDGE_MOUNTAINS },
 				{ 54.6, 60.6, TELDRASSIL },
 				{ 61.2, 59.8, WESTFALL },
-			},
-			-- #endif
-			-- #if AFTER TBC
-			maps = {
-				AZUREMYST_ISLE,
-				EVERSONG_WOODS,
+				-- #if AFTER TBC
+				{ 17.6, 78.2, AZUREMYST_ISLE },
+				{ 46.0, 52.6, EVERSONG_WOODS },
+				-- #endif
 			},
 			-- #endif
 			crs = {
@@ -6148,6 +6146,118 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.CLASSIC, {
 			},
 			-- #endif
 		}),
+		i(5082, {	-- Thin Kodo Leather
+			maps = {
+				MULGORE,
+				-- #if AFTER 4.0.3
+				SOUTHERN_BARRENS,
+				-- #endif
+				THE_BARRENS,
+			},
+			crs = {
+				3058,	-- Arra'chea
+				3236,	-- Barrens Kodo
+				2973,	-- Kodo Bull
+				2972,	-- Kodo Calf
+				2974,	-- Kodo Matriarch
+				3234,	-- Lost Barrens Kodo
+				-- #if BEFORE 4.0.3
+				5827,	-- Brontus
+				3235,	-- Greater Barrens Kodo
+				3474,	-- Lakota'mani
+				3237,	-- Wooly Kodo
+				-- #endif
+			},
+		}),
+		-- #if BEFORE 4.0.3
+		i(5117, {	-- Vibrant Plume
+			maps = {
+				AZSHARA,
+				BADLANDS,
+				BLASTED_LANDS,
+				DEADWIND_PASS,
+				FELWOOD,
+				FERALAS,
+				STONETALON_MOUNTAINS,
+				TANARIS,
+				THE_HINTERLANDS,
+				THOUSAND_NEEDLES,
+				TIRISFAL_GLADES,
+				WESTERN_PLAGUELANDS,
+				WINTERSPRING,
+			},
+			crs = {
+				6648,	-- Antilos
+				5347,	-- Antilus the Soarer
+				5982,	-- Black Slayer
+				12579,	-- Bloodfury Ripper
+				1809,	-- Carrion Vulture
+				8075,	-- Edana Hatetalon
+				5429,	-- Fire Roc
+				5300,	-- Frayfeather Hippogryph
+				5306,	-- Frayfeather Patriarch
+				5305,	-- Frayfeather Skystormer
+				5304,	-- Frayfeather Stagwing
+				8207,	-- Greater Firebird
+				4490,	-- Grenka Bloodscreech
+				7099,	-- Ironbeak Hunter
+				7097,	-- Ironbeak Owl
+				7098,	-- Ironbeak Screecher
+				7808,	-- Marauding Owlbeast
+				5362,	-- Northspring Harpy
+				5363,	-- Northspring Roguefeather
+				5364,	-- Northspring Slayer
+				5366,	-- Northspring Windcaller
+				14343,	-- Olm the Wise
+				2928,	-- Primitive Owlbeast
+				8210,	-- Razortalon
+				5428,	-- Roc
+				2929,	-- Savage Owlbeast
+				4100,	-- Screeching Harpy
+				4101,	-- Screeching Roguefeather
+				4104,	-- Screeching Windcaller
+				5430,	-- Searing Roc
+				5930,	-- Sister Riven
+				7376,	-- Sky Shadow
+				8299,	-- Spiteflayer
+				14283,	-- Stormpike Owl
+				6380,	-- Thunderhead Consort
+				6375,	-- Thunderhead Hippogryph
+				6379,	-- Thunderhead Patriarch
+				6378,	-- Thunderhead Skystormer
+				6377,	-- Thunderhead Stagwing
+				2927,	-- Vicious Owlbeast
+				7455,	-- Winterspring Owl
+				7456,	-- Winterspring Screecher
+				2931,	-- Zaricotl
+			},
+		}),
+		-- #else
+		i(5117, {	-- Vibrant Plume
+			maps = {
+				BADLANDS,
+				DEADWIND_PASS,
+				FELWOOD,
+				TANARIS,
+				THE_HINTERLANDS,
+				THOUSAND_NEEDLES,
+			},
+			crs = {
+				48138,	-- Brilliant Clayscraper
+				8207,	-- Emberwing
+				5429,	-- Fire Roc
+				7097,	-- Ironbeak Owl
+				7808,	-- Marauding Owlbeast
+				48137,	-- Monstrous Macaw
+				2830,	-- Parched Buzzard
+				2659,	-- Razorbeak Skylord
+				8210,	-- Razortalon
+				48155,	-- Saltspray Gull
+				7376,	-- Sky Shadow
+				2829,	-- Starving Buzzard
+			},
+		}),
+		-- #endif
 		i(9260, {	-- Volatile Rum
 			coords = {
 				-- #if BEFORE 4.0.3

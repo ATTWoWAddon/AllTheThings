@@ -432,8 +432,9 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 				}),
 				BossOnly(COILED_ALTAR, {
 					i(275938),	-- Hex Lord's Gaze (COSMETIC!)
-					i(279449, {	-- Hex Troll Mask Fragment
-						i(275937),	-- Hex Lord's Visage (COSMETIC!)
+					i(279449),	-- Hex Troll Mask Fragment
+					i(275937, {	-- Hex Lord's Visage (COSMETIC!)
+						cost = { { "i", 279449, 4 } },	-- 4x Hex Troll Mask Fragment
 					}),
 					i(278290, { timeline = { REMOVED_12_2_0 } }),	-- Nebulous Voidcache: The Coiled Altar
 					i(279131),	-- Pillar of the Coiled Isle (DECOR!)
@@ -516,7 +517,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 				n(QUESTS, {
 					q(98226, {	-- The Venomous Abyss: Deception Unmasked [N]
 						qg = 262667,	-- Zul'jarra
-						qi = 280007,	-- Mask Fragment (QI!)
+						groups = {
+							objective(1, {	-- 0/3 Mask Fragment
+								provider = { "i", 280007 },	-- Mask Fragment
+								cr = 259854,	-- Hex Lord Malacrass
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({}),
@@ -556,7 +562,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 				n(QUESTS, {
 					q(98228, {	-- The Venomous Abyss: Deception Unmasked [H]
 						qg = 262667,	-- Zul'jarra
-						qi = 280089,	-- Mask Fragment (QI!)
+						groups = {
+							objective(1, {	-- 0/3 Mask Fragment
+								provider = { "i", 280089 },	-- Mask Fragment
+								cr = 259854,	-- Hex Lord Malacrass
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({}),
@@ -583,7 +594,12 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 				n(QUESTS, {
 					q(98229, {	-- The Venomous Abyss: Deception Unmasked [M]
 						qg = 262667,	-- Zul'jarra
-						qi = 280090,	-- Mask Fragment (QI!)
+						groups = {
+							objective(1, {	-- 0/3 Mask Fragment
+								provider = { "i", 280090 },	-- Mask Fragment
+								cr = 259854,	-- Hex Lord Malacrass
+							}),
+						},
 					}),
 				}),
 				ZoneDrops({}),

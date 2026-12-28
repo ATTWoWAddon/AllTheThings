@@ -560,6 +560,11 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 					q(42911, {	-- Drowned Mana
 						provider = { "n", 108825 },	-- Conjurer Margoss
 						coord = { 44.7, 62.0, BROKEN_ISLES },
+						groups = {
+							objective(1, {	-- 0/1 Drowned Mana
+								provider = { "i", 138777 },	-- Drowned Mana
+							}),
+						},
 					}),
 					i(138811, {	-- Brinedeep Bottom Feeder (MOUNT!)
 						cost = { { "i", 138777, 100 } },	-- 100x Drowned Mana
@@ -596,13 +601,23 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			q(43726, {	-- Tales of the Broken Isles
 				provider = { "n", 97362 },	-- Dazzik "Proudmoore"
 				repeatable = true,
+				groups = {
+					objective(1, {	-- 0/1 Tales of the Broken Isles
+						provider = { "i", 139785 },	-- Tales of the Broken Isles
+					}),
+				},
 			}),
 			n(WORLD_QUESTS, {
 				q(41668, {	-- Vantus Rune Work Order: Il'gynoth, The Heart of Corruption
 					requireSkill = INSCRIPTION,
 					isWorldQuest = true,
 					lvl = { 45 },
-					groups = { i(137769) },	-- Vantus Rune Technique: Il'gynoth, The Heart of Corruption [Rank 3] (RECIPE!)
+					groups = {
+						objective(1, {	-- 0/1 Vantus Rune: Il'gynoth, The Heart of Corruption
+							provider = { "i", 128989 },	-- Vantus Rune: Il'gynoth, The Heart of Corruption
+						}),
+						i(137769),	-- Vantus Rune Technique: Il'gynoth, The Heart of Corruption [Rank 3] (RECIPE!)
+					},
 				}),
 			}),
 		}),

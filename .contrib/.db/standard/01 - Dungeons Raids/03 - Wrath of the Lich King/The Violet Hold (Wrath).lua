@@ -85,6 +85,9 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					timeline = { ADDED_4_3_0 },
 					lvl = lvlsquish(75, 75, 15),
 					groups = {
+						objective(1, {	-- 0/1 Cyanigosa Slain
+							provider = { "n", 31134 },	-- Cyanigosa
+						}),
 						i(44343),	-- Conferred Pantaloons
 						i(44345),	-- Dalaran Warden's Legplates
 						i(44344),	-- Labyrinthine Legguards

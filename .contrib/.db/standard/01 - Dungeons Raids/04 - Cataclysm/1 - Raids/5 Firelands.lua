@@ -222,6 +222,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						sourceQuest = 29239,	-- Nordrassil's Bough
 						qg = 53009,	-- Kalecgos
 						coord = { 46.4, 35.4, BOREAN_TUNDRA },
+						groups = {
+							objective(1, {	-- 0/1 Accompanied Kalecgos to Coldarra
+								provider = { "n", 53047 },	-- Kalecgos
+							}),
+						},
 					}),
 					q(29269, {	-- At One
 						sourceQuest = 29240,	-- Emergency Extraction

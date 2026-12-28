@@ -52,6 +52,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					qg = 50270,	-- Captain Taylor
 					races = ALLIANCE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Lady Naz'jar Slain
+							provider = { "n", 40586 },	-- Lady Naz'jar
+						}),
 						i(65657),	-- Deepmist Robes
 						i(65659),	-- Kelp Forest Vest
 						i(65658),	-- Stonespeaker's Belt
@@ -61,6 +64,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					qg = 50272,	-- Legionnaire Nazgrim
 					races = HORDE_ONLY,
 					groups = {
+						objective(1, {	-- 0/1 Lady Naz'jar slain
+							provider = { "n", 40586 },	-- Lady Naz'jar
+						}),
 						i(65657),	-- Deepmist Robes
 						i(65659),	-- Kelp Forest Vest
 						i(65658),	-- Stonespeaker's Belt
@@ -70,6 +76,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					provider = { "o", 207406 },	-- Strange Fountain
 					requireSkill = ARCHAEOLOGY,
 					isRepeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Highborne Scroll
+							provider = { "i", 63127 },	-- Highborne Scroll
+						}),
+					},
 				}),
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.NORMAL, { timeline = { REMOVED_7_3_5 } }).AddGroups({

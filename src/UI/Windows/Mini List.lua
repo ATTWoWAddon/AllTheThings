@@ -121,9 +121,21 @@ local DataCloner = (app.IsRetail or app.IsForever) and app.__CreateObject or app
 -- a coroutine which is continued each frame (see StartBuild). 'AsyncPause' is only set while that coroutine is
 -- running: it yields once its time for the frame is up. (true: now, whatever the time: a long step follows)
 local AsyncPause
+-- Returns whether map 'id' has an instance or map group which isn't one of 'results', the groups found for another map
+-- e.g. the old raid Zul'Gurub is on maps 233 and 337, but the dungeon which replaced it only on 337
+local function HasOtherRootGroups(id, results)
+	local others = app.SearchForField("mapID", id)
+	local other
+	for i=1,#others do
+		other = others[i]
+		if (other.instanceID or other.key == "mapID") and not contains(results, other) then
+			return true
+		end
+	end
+end
 local BuildMapData
 local RetailMapDataStyleMetatable = {
-	__mode = "kv",
+	-- (not weak: a list is kept until it wasn't shown for a while, see ReleaseUnusedMapData)
 	__index = function(cachedMapData, mapID)
 		-- Asked for in one go (e.g. by another addon) while one is being built over frames: both use the same
 		-- locals of this file, so that one is dropped, and started over by its next step
@@ -137,7 +149,7 @@ BuildMapData = function(cachedMapData, mapID)
 			app.print("Invalid mapID for MiniList cache!",mapID)
 			return
 		end
-		local mapData;
+		local mapData, cacheIDs;
 
 		-- Get all results for this map
 		local results = app.SearchForField("mapID", mapID)
@@ -394,9 +406,14 @@ BuildMapData = function(cachedMapData, mapID)
 				mapData.SortType = "Global";
 			end
 
-			-- Cache all of the Current Maps with the same data.
+			-- Cache all of the Current Maps with the same data (e.g. the floors of an instance), except for a map which
+			-- has more than what was found for this one: that one is built by itself once it is needed
+			-- (kept only once the list is complete, see the end of this function)
+			cacheIDs = {};
 			for id,_ in pairs(currentMaps) do
-				cachedMapData[id] = mapData;
+				if id == mapID or not HasOtherRootGroups(id, results) then
+					cacheIDs[#cacheIDs + 1] = id;
+				end
 			end
 		else
 			-- If we don't have any data cached for this mapID and it exists in game, report it to the chat window.
@@ -422,12 +439,26 @@ BuildMapData = function(cachedMapData, mapID)
 					}),
 				},
 			});
-			cachedMapData[mapID] = mapData;
+			cacheIDs = { mapID };
 		end
+		-- The locals of this file which the build worked with still refer to what it made: the copies in 'rootGroups'
+		-- and 'mapGroups' are inside of the list now, and each leads to the whole list through its 'parent'. Left as
+		-- they are, the list which was built last stayed in memory after it was released, until the next build
+		wipearray(rootGroups);
+		wipearray(mapGroups);
+		groups, nested, difficultyGroup, nextParent, topheader = nil, nil, nil, nil, nil
 		if AsyncPause then AsyncPause(true) end
 		app.AssignChildren(mapData);
 		mapData._lastshown = GetTimePreciseSec()
 		mapData._firstshow = true
+		-- The list is only kept for its maps now that it is complete. A build over frames can be given up at any of its
+		-- pauses (the map changed again, or another build restarted it): a list kept before the last pause stayed
+		-- without its parents and '_lastshown' then, and showing that map again failed in TrySwapFromCache
+		for i=1,#cacheIDs do
+			cachedMapData[cacheIDs[i]] = mapData;
+		end
+		-- (for '/att memory': how many of the lists which were built are still in memory, kept here or not)
+		if app.Memory then app.Memory.Track("Mini List built", mapData) end
 		-- app.PrintDebug("Built new map data for",mapID)
 		return mapData;
 	end
@@ -437,6 +468,32 @@ end
 -- CRIEVE NOTE: I want to do some fancy Settings Menu Style thing to make it configurable,
 -- maybe have a couple more styles or have them be extensible via an addon extension
 local CachedMapData = setmetatable({}, RetailMapDataStyleMetatable);
+-- (for '/att memory': the maps which were shown lately keep the list built for them here, and only this file holds them)
+app.Memory.AddRoot("Mini Lists kept per map", CachedMapData, nil, true)
+-- Kept lists
+-- The list of a map stays for a while after another map is shown, so that moving back and forth over the border of
+-- two zones doesn't build both of them again each time. One which wasn't shown for KEEP_MAP_DATA_SEC is released.
+-- The check runs once that long after a map change, and then every RECHECK_MAP_DATA_SEC while other lists are kept.
+local KEEP_MAP_DATA_SEC, RECHECK_MAP_DATA_SEC = 300, 30
+local ReleaseUnusedMapData
+ReleaseUnusedMapData = function()
+	local window = app:GetWindow("MiniList", true)
+	-- (the list which is shown has the time it was last swapped in, not how long it has been shown since)
+	local shown = window and window.data
+	local expired = GetTimePreciseSec() - KEEP_MAP_DATA_SEC
+	local waiting
+	for mapID,mapData in next,CachedMapData do
+		if mapData ~= shown then
+			if (mapData._lastshown or 0) <= expired then
+				mapData.window = nil
+				CachedMapData[mapID] = nil
+			else
+				waiting = true
+			end
+		end
+	end
+	if waiting then app.CallbackHandlers.DelayedCallback(ReleaseUnusedMapData, RECHECK_MAP_DATA_SEC) end
+end
 app.GetCachedDataForMapID = function(mapID)
 	return CachedMapData[mapID];
 end
@@ -539,7 +596,6 @@ local function ContinueBuild(self, build)
 		TimingEnd("minilist build in one go", timed)
 	end
 	if mapData then
-		-- (the cache doesn't keep what nothing else refers to)
 		rawset(CachedMapData, build.mapID, mapData)
 		self:ShowMapData(build.mapID)
 	end
@@ -611,6 +667,8 @@ app:CreateWindow("MiniList", {
 		end
 		-- app.PrintDebug("new map",self.mapID,"=>",mapID);
 		self.mapID = mapID;
+		-- (the list which is replaced, and any other still kept, goes once it wasn't shown for a while)
+		app.CallbackHandlers.DelayedCallback(ReleaseUnusedMapData, KEEP_MAP_DATA_SEC + 1)
 
 		-- Not built yet (or no longer kept): build it over a few frames first, see ShowMapData
 		ActiveBuild = nil

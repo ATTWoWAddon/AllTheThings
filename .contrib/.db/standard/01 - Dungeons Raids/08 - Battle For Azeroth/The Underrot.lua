@@ -20,10 +20,26 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				q(52237, {	-- The Underrot: Restless Horror
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/1 Restless Horror slain
+							provider = { "n", 140593 },	-- Restless Horror
+						}),
+						objective(2, {	-- 0/1 Unbound Abomination slain
+							provider = { "n", 133007 },	-- Unbound Abomination
+						}),
+					},
 				}),
 				q(52238, {	-- The Underrot: Mysterious Spores
 					isWorldQuest = true,
 					lvl = 110,
+					groups = {
+						objective(1, {	-- 0/5 Mysterious Spores collected
+							provider = { "n", 140753 },	-- Mysterious Spore
+						}),
+						objective(2, {	-- 0/1 Unbound Abomination slain
+							provider = { "n", 133007 },	-- Unbound Abomination
+						}),
+					},
 				}),
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {

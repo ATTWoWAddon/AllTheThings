@@ -1,4 +1,4 @@
-﻿if not (not C_Seasons or C_Seasons.GetActiveSeason() ~= 2) then return end
+if not (not C_Seasons or C_Seasons.GetActiveSeason() ~= 2) then return end
 ---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
@@ -456,9 +456,9 @@ i(10940,{description="Obtained from disenchanting uncommon (green) quality garme
 i(11137,{description="Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 36-45.",q=1,rwp=70305}),
 i(11082,{description="Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 26-30.",q=2,rwp=70305}),
 i(10998,{description="Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 21-25.",q=2,rwp=70305}),
-i(16203,{description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 56-65, except shields and off-hand frills.",q=2}),
+i(16203,{cost={{"i",16202,3}},description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 56-65, except shields and off-hand frills.",q=2}),
 i(16202,{description="Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 51-55.",q=2}),
-i(10939,{description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 16-30, except shields and off-hand frills.",q=2}),
+i(10939,{cost={{"i",10938,3}},description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 16-30, except shields and off-hand frills.",q=2}),
 i(10938,{description="Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 11-15, except shields and off-hand frills.",q=2}),
 i(11135,{description="Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 36-40.",q=2,rwp=70305}),
 i(11134,{description="Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 31-35.",q=2,rwp=70305}),
@@ -1106,18 +1106,18 @@ i(818,{description="This gem is most reliably obtained from mining veins, althou
 flt(57,{
 s(157024,2901,{collectible=false,f=2,q=1})}),
 ah(2656,{type="s",g={
-i(2841,{cost={{"i",3576,1},{"i",2840,1}},q=1}),
-i(2840,{cost={{"i",2770,1}},q=1}),
-i(11371,{cost={{"i",11370,8}},description="Learning how to melt Dark Iron Ore from Gloom'rel costs 2 Star Ruby, 20 Gold Bars, and 10 Truesilver Bars.\n\nThe Black Forge can be found in Blackrock Depths, just past the Summoner's Tomb. Head right into The Molten Bridge, and the forge will be on the left side.\nThe Black Anvil can be found by Lord Incendius in the same dungeon.",q=1}),
-i(17771,{cost={{"i",18567,3},{"i",17010,1},{"i",12360,10},{"i",18562,1}},phase=13,q=5}),
-i(3577,{cost={{"i",2776,1}},q=2}),
-i(3575,{cost={{"i",2772,1}},q=1}),
-i(3860,{cost={{"i",3858,1}},q=1}),
-i(2842,{cost={{"i",2775,1}},q=2}),
-i(3859,{cost={{"i",3857,1},{"i",3575,1}},q=1}),
-i(12359,{cost={{"i",10620,1}},q=1}),
-i(3576,{cost={{"i",2771,1}},q=1}),
-i(6037,{cost={{"i",7911,1}},q=2})}})}}),
+i(2841,{q=1}),
+i(2840,{q=1}),
+i(11371,{description="Learning how to melt Dark Iron Ore from Gloom'rel costs 2 Star Ruby, 20 Gold Bars, and 10 Truesilver Bars.\n\nThe Black Forge can be found in Blackrock Depths, just past the Summoner's Tomb. Head right into The Molten Bridge, and the forge will be on the left side.\nThe Black Anvil can be found by Lord Incendius in the same dungeon.",q=1}),
+i(17771,{phase=13,q=5}),
+i(3577,{q=2}),
+i(3575,{q=1}),
+i(3860,{q=1}),
+i(2842,{q=2}),
+i(3859,{q=1}),
+i(12359,{q=1}),
+i(3576,{q=1}),
+i(6037,{q=2})}})}}),
 prof(40,{c={4},rwp=30002,g={
 i(5530,{c={4},q=1,rwp=20001}),
 i(3775,{c={4},f=55,lvl=20,q=1}),
@@ -1155,20 +1155,16 @@ i(8171,{description="Is a rare drop in place of Rugged Leather.",maps_disp={1419
 i(8169,{description="Is a rare drop in place of Thick Leather.",maps_disp={1418,1441,1448,1449,1452},q=1}),
 i(15423,{crs={7447,7448,7449,8763,8764,10807},maps_disp={1447,1452},q=1,rwp=30100}),
 i(17012,{crs={11673,11982},maps_disp={232},q=1}),
-i(15419,{coords={
-[1452]={{55.1,37.8},{58.1,89.4}}},crs={1815,1816,7443,7444,7445,7446,8957},q=1}),
+i(15419,{coords={14520551003780,14520581008940},crs={1815,1816,7443,7444,7445,7446,8957},q=1}),
 i(7428,{crs={684,768,1713},maps_disp={1434,1435},q=1,rwp=30100}),
 i(8368,{maps_disp={1428},q=1,rwp=30100}),
 i(15416,{maps_disp={250,287,1428},q=1}),
 i(7286,{q=1}),
-i(15415,{coords={
-[1447]={{38,75}},
-[1452]={{57.2,65.9}}},description="Can be skinned from elite creatures of the Blue Dragonflight, though is a pain to farm in regards to drop rate.",q=1}),
+i(15415,{coords={14470380007500,14520572006590},description="Can be skinned from elite creatures of the Blue Dragonflight, though is a pain to farm in regards to drop rate.",q=1}),
 i(12607,{q=3}),
 i(15412,{maps_disp={220},q=1}),
 i(15408,{description="Can be skinned from scorpids in the level bracket 50-60.",maps_disp={1428,1451},q=1}),
-i(15414,{coords={
-[1437]={{80,48}}},description="Can be skinned from elite creatures of the Red Dragonflight around the world.",q=1}),
+i(15414,{coords=14370800004800,description="Can be skinned from elite creatures of the Red Dragonflight around the world.",q=1}),
 i(8154,{maps_disp={1446},q=1}),
 i(8167,{maps_disp={1445},q=1}),
 i(8165,{maps_disp={220},q=1})})}}),

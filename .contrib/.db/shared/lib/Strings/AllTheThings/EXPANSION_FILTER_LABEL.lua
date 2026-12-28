@@ -6,7 +6,7 @@ createLocalizationString({
 		en = "Filter by Expansion",
 		de = "Nach Erweiterung filtern",
 		es = "Filtrar por Expansión",
-		-- TODO: mx = "",
+		mx = "Filtrar por expansión",	-- TODO: verify it.
 		fr = "Filtrer par Extension",
 		it = "Filtra per Espansione",
 		ko = "확장팩별 필터",

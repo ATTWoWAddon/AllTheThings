@@ -316,9 +316,6 @@ root(ROOTS.ExpansionFeatures, {
 								cost = {{ "c", MERCHANTS_FAVOR, 45 }},
 							}),
 						}, {	-- Friendly
-							i(250996, {	-- Recipe: Disorienting Smog Potion (RECIPE!)
-								cost = {{ "c", MERCHANTS_FAVOR, 120 }},
-							}),
 							i(250371, {	-- Recipe: Elixir of Greater Fortitude (RECIPE!)
 								cost = {{ "c", MERCHANTS_FAVOR, 120 }},
 							}),
@@ -1803,9 +1800,6 @@ root(ROOTS.ExpansionFeatures, {
 								cost = {{ "c", MERCHANTS_FAVOR, 45 }},
 							}),
 						}, {	-- Friendly
-							i(250996, {	-- Recipe: Disorienting Smog Potion (RECIPE!)
-								cost = {{ "c", MERCHANTS_FAVOR, 120 }},
-							}),
 							i(250371, {	-- Recipe: Elixir of Greater Fortitude (RECIPE!)
 								cost = {{ "c", MERCHANTS_FAVOR, 120 }},
 							}),

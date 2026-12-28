@@ -34,6 +34,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 201752 },	-- Briggul
 						coord = { 44.2, 80.0, ZARALEK_CAVERN },
 						groups = {
+							objective(1, {	-- 0/1 Slick met
+								provider = { "n", 202731 },	-- Big Slick in the City
+								coord = { 44.2, 80.0, ZARALEK_CAVERN },
+							}),
 							i(203708),	-- Conch Whistle
 						},
 					}),
@@ -80,21 +84,40 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					q(74517),	-- All Terrain Snail
 					q(74519),	-- Good for Goo
 					q(74520, {	-- Less Cargo
-						i(204273),	-- Stolen Supplies (QI!)
+						objective(1, {	-- 0/10 Stolen Supplies
+							provider = { "i", 204273 },	-- Stolen Supplies
+							crs = {
+								199865,	-- Zaqali Infernoblade
+								199866,	-- Zaqali Cragrunner
+								201117,	-- Zaqali Farseer
+							},
+						}),
 					}),
 					q(74518, {	-- Resistance Training
-						o(387725, {	-- Glowing Crystal
-							i(204067),	-- Glowing Crystal (QI!)
+						objective(1, {	-- 0/5 Glowing Crystal
+							providers = {
+								{ "i", 204067 },	-- Glowing Crystal
+								{ "o", 387725 },	-- Glowing Crystal
+							},
 						}),
-						o(387729, {	-- Magma Crystal
-							i(204070),	-- Magma Crystal (QI!)
+						objective(2, {	-- 0/5 Sulfuric Crystal
+							providers = {
+								{ "i", 204069 },	-- Sulfuric Crystal
+								{ "o", 387727 },	-- Sulfuric Crystal
+							},
 						}),
-						o(387727, {	-- Sulfuric Crystal
-							i(204069),	-- Sulfuric Crystal (QI!)
+						objective(3, {	-- 0/5 Magma Crystal
+							providers = {
+								{ "i", 204070 },	-- Magma Crystal
+								{ "o", 387729 },	-- Magma Crystal
+							},
 						}),
 					}),
 					q(74515),	-- Snail Mail
 					q(74514, {	-- The Slowest Fan Club
+						objective(1, {	-- 0/8 Aimless Snail captured
+							provider = { "i", 204178 },	-- Snailcatcher Net
+						}),
 						n(201875),	-- Aimless Snail
 						i(204178),	-- Snailcatcher Net
 					}),
@@ -112,18 +135,30 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					q(75662, {	-- A Race To The Finish
 						repeatable = true,
 						groups = {
+							objective(3, {	-- 0/1 Bashful wins a race
+								provider = { "n", 204614 },	-- Bashful <Racing Snail>
+								coord = { 44.4, 80.2, ZARALEK_CAVERN },
+							}),
 							i(205119),	-- Bashful (PET!)
 						},
 					}),
 					q(75707, {	-- A Race To The Finish
 						repeatable = true,
 						groups = {
+							objective(3, {	-- 0/1 Brulee wins a race
+								provider = { "n", 204615 },	-- Brulee <Racing Snail>
+								coord = { 44.4, 80.2, ZARALEK_CAVERN },
+							}),
 							i(205123),	-- Brulee (PET!)
 						},
 					}),
 					q(75706, {	-- A Race To The Finish
 						repeatable = true,
 						groups = {
+							objective(3, {	-- 0/1 Tricky wins a race
+								provider = { "n", 204616 },	-- Tricky <Racing Snail>
+								coord = { 44.4, 80.2, ZARALEK_CAVERN },
+							}),
 							i(205121),	-- Tricky (PET!)
 						},
 					}),

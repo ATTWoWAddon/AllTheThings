@@ -359,6 +359,14 @@ i(19205, 23633);	-- Gloves of the Dawn
 i(20553, 24912);	-- Darkrune Gauntlets
 i(20554, 24914);	-- Darkrune Breastplate
 i(20555, 24913);	-- Darkrune Helm
+i(279308, 1306533);	-- Ironwood Blade
+i(279309, 1306534);	-- Forest Defender's Axe
+i(279310, 1306535);	-- Greenhammer
+i(279311, 1306536);	-- Evergreen Shield
+i(279312, 1306537);	-- Depleted Thorium Sabatons
+i(279313, 1306538);	-- Heavy Thorium Gauntlets
+i(279314, 1306539);	-- Azerothium Legplates
+i(18264, 22757);	-- Elemental Sharpening Stone
 --- UNKNOWN ---
 --[[
 r(1224636),	-- Scarlet Soldier's Grips
@@ -394,24 +402,8 @@ r(1252342),	-- Blessed Plate Helm
 i(251445),	-- Plans: Blessed Plate Helm
 r(1252343),	-- Blessed Plate Chest
 i(251446),	-- Plans: Blessed Plate Chest
--- new raid?
-r(1306535),	-- Greenhammer
-i(279310),	-- Plans: Greenhammer
-r(1306533),	-- Ironwood Blade
-i(279308),	-- Plans: Ironwood Blade
-r(1306534),	-- Forest Defender's Axe
-i(279309),	-- Plans: Forest Defender's Axe
-r(1306536),	-- Evergreen Shield
-i(279311),	-- Plans: Evergreen Shield
-r(1306538),	-- Heavy Thorium Gauntlets
-i(279313),	-- Plans: Heavy Thorium Gauntlets
-r(1306539),	-- Azerothium Legplates
-i(279314),	-- Plans: Azerothium Legplates
-r(1306537),	-- Depleted Thorium Sabatons
-i(279312),	-- Plans: Depleted Thorium Sabatons
 --- UNRELEASED CONTENT ---
 -- MC
-i(18264, 22757);	-- Elemental Sharpening Stone
 i(18592, 21161);	-- Sulfuron Hammer
 --ZG
 i(19776, 24136);	-- Bloodsoul Breastplate
@@ -450,6 +442,9 @@ i(12720, 16741, nil, ARMORSMITH);	-- Stronghold Gauntlets
 i(12711, 16724, nil, ARMORSMITH);	-- Whitesoul Helm
 i(19206, 23636, nil, ARMORSMITH);	-- Dark Iron Helm
 i(19207, 23637, nil, ARMORSMITH);	-- Dark Iron Gauntlets
+i(12727, 16745, nil, ARMORSMITH);	-- Enchanted Thorium Breastplate
+i(12725, 16742, nil, ARMORSMITH);	-- Enchanted Thorium Helm
+i(12726, 16744, nil, ARMORSMITH);	-- Enchanted Thorium Leggings
 --[[
 --- UNRELEASED CONTENT ---
 -- BRD
@@ -457,10 +452,6 @@ i(17051, 20874, nil, ARMORSMITH);	-- Dark Iron Bracers
 i(17049, 20872, nil, ARMORSMITH);	-- Fiery Chain Girdle
 i(17052, 20876, nil, ARMORSMITH);	-- Dark Iron Leggings
 i(17053, 20873, nil, ARMORSMITH);	-- Fiery Chain Shoulders
---- DM
-i(12727, 16745, nil, ARMORSMITH);	-- Enchanted Thorium Breastplate
-i(12725, 16742, nil, ARMORSMITH);	-- Enchanted Thorium Helm
-i(12726, 16744, nil, ARMORSMITH);	-- Enchanted Thorium Leggings
 -- BRD P4
 i(20040, 24399, nil, ARMORSMITH);	-- Dark Iron Boots
 -- WD P4

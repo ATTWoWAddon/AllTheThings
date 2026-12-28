@@ -1,4 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
+  <!--
+    The tool is one executable without NuGet packages or a Lua runtime, so
+    players can download it and run it on its own.
+  -->
   <PropertyGroup>
     <Platforms>x64</Platforms>
     <Platform>x64</Platform>
@@ -18,9 +22,4 @@
   <PropertyGroup Condition="'$(Configuration)' == 'Classic Era' Or '$(Configuration)' == 'Classic TBC' Or '$(Configuration)' == 'Classic Wrath'">
     <Optimize>true</Optimize>
   </PropertyGroup>
-  <ItemGroup>
-    <PackageReference Include="KeraLua" Version="[1.4.11]" />
-    <PackageReference Include="NLua" Version="[1.7.9]" />
-    <ProjectReference Include="..\Database\Database.csproj" />
-  </ItemGroup>
 </Project>

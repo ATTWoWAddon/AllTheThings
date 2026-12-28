@@ -119,6 +119,18 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 									{ "i", 10641 },	-- Moonpetal Lily
 									{ "o", 152095 },	-- Moonpetal Lily
 								},
+								coords = {
+									{ 56.4, 38.9, MAP.TELDRASSIL },
+									{ 56.8, 37.6, MAP.TELDRASSIL },
+									{ 57.4, 36.0, MAP.TELDRASSIL },
+									{ 57.4, 39.7, MAP.TELDRASSIL },
+									{ 57.8, 37.1, MAP.TELDRASSIL },
+									{ 58.0, 38.4, MAP.TELDRASSIL },
+									{ 58.2, 35.4, MAP.TELDRASSIL },
+									{ 58.5, 36.4, MAP.TELDRASSIL },
+									{ 58.7, 38.1, MAP.TELDRASSIL },
+									{ 58.9, 37.4, MAP.TELDRASSIL },
+								},
 							}),
 							objective(3, {	-- 0/1 Webwood Ichor
 								provider = { "i", 10640 },	-- Webwood Ichor
@@ -150,6 +162,17 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 									{ "i", 279082 },	-- Gnarlpine Totem (QI!)
 									{ "o", 668482 },	-- Gnarlpine Totem
 									{ "o", 668493 },	-- Gnarlpine Totem
+								},
+								coords = {
+									{ 54.0, 38.3, MAP.TELDRASSIL },
+									{ 54.2, 39.4, MAP.TELDRASSIL },
+									{ 54.4, 44.2, MAP.TELDRASSIL },
+									{ 55.1, 39.5, MAP.TELDRASSIL },
+									{ 55.5, 37.6, MAP.TELDRASSIL },
+									{ 55.6, 45.3, MAP.TELDRASSIL },
+									{ 55.8, 44.3, MAP.TELDRASSIL },
+									{ 56.0, 46.0, MAP.TELDRASSIL },
+									{ 56.2, 39.5, MAP.TELDRASSIL },
 								},
 							}),
 						},
@@ -377,6 +400,14 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 							2480,	-- Large Club
 							2132,	-- Short Staff
 							2131,	-- Shortsword
+						}},
+					}),
+					n(3587, {	-- Lyrai <General Supplies>
+						coord = { 59.4, 41.0, MAP.TELDRASSIL },
+						races = ALLIANCE_ONLY,
+						sym = {{ "select", "itemID",
+							3111,	-- Crude Throwing Axe
+							2947,	-- Small Throwing Knife
 						}},
 					}),
 					n(3613, {	-- Meri Ironweave <Armorer & Shieldcrafter>
@@ -1071,18 +1102,21 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 			q(1581, {	-- Elixirs for the Bladeleafs
 				qg = 2083,	-- Syral Bladeleaf
 				coord = { 56.0, 57.8, MAP.TELDRASSIL },
-				cost = {
-					{ "i", 2454, 6 },	-- Elixir of Minor Strength
-					{ "i", 5997, 2 },	-- Elixir of Minor Defense
-				},
 				learnedAt = 20,	-- TODO: Check that this is true in Forever.
 				requireSkill = ALCHEMY,
 				races = ALLIANCE_ONLY,
 				lvl = 4,
 				_drop = { "g" },	-- Earthroot and Mageroyal
+				groups = {
+					objective(1, {	-- 0/6 Elixir of Minor Strength
+						cost = {{ "i", 2454, 6 }},	-- 6x Elixir of Minor Strength
+					}),
+					objective(2, {	-- 0/2 Elixir of Minor Defense
+						cost = {{ "i", 5997, 2 }},	-- 2x Elixir of Minor Defense
+					}),
+				},
 			}),
 			q(2259, {	-- Erion Shadewhisper
-				sourceQuest = 2241,	-- The Apple Falls
 				qg = 3599,	-- Jannok Breezesong
 				coord = { 56.4, 60.1, MAP.TELDRASSIL },
 				races = ALLIANCE_ONLY,
@@ -1225,10 +1259,12 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 			q(4161, {	-- Recipe of the Kaldorei
 				qg = 6286,	-- Zarrin
 				coord = { 57.0, 61.2, MAP.TELDRASSIL },
-				cost = { { "i", 5465, 7 } },	-- Small Spider Leg
 				requireSkill = COOKING,
 				races = ALLIANCE_ONLY,
 				groups = {
+					objective(1, {	-- 0/7 Small Spider Leg
+						cost = {{ "i", 5465, 7 }},	-- 7x Small Spider Leg
+					}),
 					i(5482),	-- Recipe: Kaldorei Spider Kabob (RECIPE!)
 				},
 			}),
@@ -1259,7 +1295,7 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 			q(489, {	-- Seek Redemption!
 				sourceQuest = 488,	-- Zenn's Bidding
 				qg = 2083,	-- Syral Bladeleaf
-				coords = { 56.0, 59.4, MAP.TELDRASSIL },
+				coord = { 56.0, 57.8, MAP.TELDRASSIL },
 				races = ALLIANCE_ONLY,
 				lvl = 4,
 				groups = {
@@ -1422,10 +1458,8 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 				},
 			}),
 			q(930, {	-- The Glowing Fruit
-				providers = {
-					{ "o", 6751 },	-- Strange Fruited Plant
-					{ "i", 5189 },	-- Glowing Fruit
-				},
+				provider = { "o", 6751 },	-- Strange Fruited Plant
+				qi = 5189,	-- Glowing Fruit (PQI!)
 				coord = { 42.6, 76.1, MAP.TELDRASSIL },
 				races = ALLIANCE_ONLY,
 				lvl = 4,
@@ -1582,10 +1616,8 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 				},
 			}),
 			q(931, {	-- The Shimmering Frond
-				providers = {
-					{ "o", 6752 },	-- Strange Fronded Plant
-					{ "i", 5190 },	-- Shimmering Frond
-				},
+				provider = { "o", 6752 },	-- Strange Fronded Plant
+				qi = 5190,	-- Shimmering Frond (PQI!)
 				coord = { 34.7, 28.8, MAP.TELDRASSIL },
 				races = ALLIANCE_ONLY,
 				lvl = 4,
@@ -1889,6 +1921,24 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 			}),
 		}),
 		n(VENDORS, {
+			n(3608, {	-- Aldia <General Supplies>
+				coord = { 55.4, 57.2, MAP.TELDRASSIL },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2946,	-- Balanced Throwing Dagger
+					3111,	-- Crude Throwing Axe
+					2947,	-- Small Throwing Knife
+					3131,	-- Weighted Throwing Axe
+				}},
+			}),
+			n(3610, {	-- Jeena Featherbow <Bowyer>
+				coord = { 55.8, 59.2, MAP.TELDRASSIL },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2506,	-- Hornwood Recurve Bow
+					2507,	-- Laminated Recurve Bow
+				}},
+			}),
 			n(10118, {	-- Nessa Shadowsong <Fishing Supplies>
 				coord = { 56.2, 92.4, MAP.TELDRASSIL },
 				races = ALLIANCE_ONLY,
@@ -1919,6 +1969,20 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 					i(6325),	-- Recipe: Brilliant Smallfish (RECIPE!)
 					i(6328),	-- Recipe: Longjaw Mud Snapper (RECIPE!)
 				},
+			}),
+			n(3609, {	-- Shalomon <Weaponsmith>
+				coord = { 56.2, 59.4, MAP.TELDRASSIL },
+				races = ALLIANCE_ONLY,
+				sym = {{ "select", "itemID",
+					2492,	-- Cudgel
+					2488,	-- Gladius
+					2491,	-- Large Axe
+					2494,	-- Stiletto
+					2490,	-- Tomahawk
+					2489,	-- Two-handed Sword
+					2495,	-- Walking Stick
+					2493,	-- Wooden Mallet
+				}},
 			}),
 		}),
 		n(ZONE_DROPS, {

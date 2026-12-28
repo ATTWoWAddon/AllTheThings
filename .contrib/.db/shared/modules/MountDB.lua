@@ -71,6 +71,7 @@ i(277718, 1302661);	-- Reins of the Spectral Bear
 i(277960, 1303075);	-- Lavender Kodo
 i(280544, 1309208);	-- Cerulean Prideclaw
 i(280579, 1309271);	-- Gray Warden Saber Mount
+i(280603, 1309381);	-- Mossmane Groverunner
 i(280611, 1309405);	-- Veteran Adventurer's Loyal Companion
 -- #endif
 
@@ -2616,7 +2617,9 @@ i(275255, 1296315);	-- Shadowbound Storybook
 i(282278, 1313363);	-- Shadowpaw Wood Watcher
 i(282271, 1313280);	-- Stone-Carved Crusher
 i(223284, 448849);	-- The Watcher in the Waves
+i(286635, 1320803);	-- Thundering Primal Stegodon
 i(250105, 1250285);	-- Whaletested Crest-Horn
+i(287092, 1321944);	-- Winterrrgl's Pine-Powered Candy Cane Contraption
 --- UNSORTED ---
 i(274262, 1293485);	-- [PH] Dino Size Test
 i(286632, 1320798);	-- Attuned Ancient Stegodon
@@ -2624,8 +2627,6 @@ i(286633, 1320801);	-- Crackling Ancient Stegodon
 i(285296, 1318030);	-- Qi Yang, the Gallant Guide
 i(288214, 1325226);	-- Reanimated Skeletal Raptor
 i(286634, 1320802);	-- Rumbling Jungle Stegodon
-i(286635, 1320803);	-- Thundering Primal Stegodon
-i(287092, 1321944);	-- Winterrrgl's Pine-Powered Candy Cane Contraption
 
 ------------------
 -- PATCH 12.2.0 --
@@ -2639,6 +2640,7 @@ i(287533, 1299728);	-- Remade Crystalline Elemental
 i(223500, 449260);	-- Waxter
 --- UNSORTED ---
 i(0, 1329673);	-- Azerite Comet
+i(277520, 1302225);	-- Discordant Core Drake
 i(291497, 1332375);	-- Fractalite Flyer
 i(284388, 1316061);	-- Fragment of Midnight
 i(281138, 1310212);	-- Frost Drake
@@ -2650,15 +2652,16 @@ i(284387, 1316059);	-- Midnight Singularity
 i(286143, 1319277);	-- Preystalker's Agony
 i(286105, 1319118);	-- Preystalker's Ire
 i(286142, 1319276);	-- Preystalker's Rage
-i(0, 1329211);	-- Primeval Azerite Golem
+i(289443, 1329211);	-- Primeval Azerite Golem
 i(284389, 1316063);	-- Primeval Venomwing
 i(277524, 1302232);	-- Radiant Core Drake
 i(276463, 1299729);	-- Raging Bloodshard
+i(289689, 1329334);	-- Resonating Worldshard
 i(0, 1299731);	-- Sanctified Bonewarden
 i(276422, 1299648);	-- Soulfire Pegasus
 i(288956, 1327233);	-- Spawn of Quicksilver
 i(0, 1328057);	-- Sunblessed War Raptor
 i(260362, 1266216);	-- Twilight Gladiator's Goredrake
-i(0, 1329206);	-- Unmarred Crystal Golem
+i(289444, 1329206);	-- Unmarred Crystal Golem
 i(277516, 1302214);	-- Vicious Geode Worm [H]
 i(277517, 1302215);	-- Vicious Geode Worm [H]
