@@ -515,14 +515,10 @@ maproot(KALIMDOR, DESOLACE, {
 					objective(1, {	-- 0/5 Enraged Kodo calmed
 						provider = { "i", 49144 },	-- Soothing Broth
 					}),
-					i(55904),	-- The Tranquilizer
-					i(55902),	-- Kodo-Wrangler Cover
 					i(55903),	-- Dusty Lasso
-					i(131344, {	-- Kodo Lead Chain
-						timeline = { ADDED_7_0_3 },
-					}),
-					--
-					n(36094),	-- Enraged Kodo
+					i(131344, { timeline = { ADDED_7_0_3 } }),	-- Kodo Lead Chain
+					i(55902),	-- Kodo-Wrangler Cover
+					i(55904),	-- The Tranquilizer
 				},
 			}),
 			q(5386, {	-- Catch of the Day
@@ -764,7 +760,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(14318, {	-- Delicate Negotiations
-        description = "To progress this quest, you must talk to & ride Khan Leh'Prah.",
+				description = "To progress this quest, you must talk to & ride Khan Leh'Prah.",
 				sourceQuests = {
 					14314,	-- Breakout!
 					14316,	-- Cenarion Property
@@ -776,13 +772,10 @@ maproot(KALIMDOR, DESOLACE, {
 					objective(1, {	-- 0/1 Will of the Magram Broken
 						provider = { "i", 49166 },	-- Spear of the Kolkar Khan
 					}),
-					i(55909),	-- Drape of Centaur Dreams
 					i(55910),	-- Defiant Spire Shoulderguard
-					i(131345, {	-- Rebellious Epaulets
-						timeline = { ADDED_7_0_3 },
-					}),
+					i(55909),	-- Drape of Centaur Dreams
+					i(131345, { timeline = { ADDED_7_0_3 } }),	-- Rebellious Epaulets
 					i(55911),	-- Stubborn Legguards
-					--
 				},
 			}),
 			q(14339, {	-- Delivery Device

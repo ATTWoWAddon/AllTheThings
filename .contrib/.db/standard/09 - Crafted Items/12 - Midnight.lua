@@ -14,6 +14,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 				MAP.MIDNIGHT.SLAYERS_RISE_OUTDOOR,
 				MAP.MIDNIGHT.ZULAMAN,
 				MAP.MIDNIGHT.ATAL_AMAN_OUTDOOR,
+				-- #if AFTER 12.1.0
+				MAP.MIDNIGHT.THE_COILED_ISLE
+				-- #endif
 			},
 			groups = {
 				-- Objects
@@ -21,7 +24,9 @@ root(ROOTS.Craftables, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDE
 				o(618520),	-- [Harandar]
 				o(618519),	-- [Voidstorm/Masters' Perch]
 				o(618518),	-- [Zul'Aman/Atal'Aman]
+				-- #if AFTER 12.1.0
 				o(672536),	-- [The Coiled Isle]
+				-- #endif
 				-- Drops
 				i(256963),	-- Thalassian Lumber
 			},

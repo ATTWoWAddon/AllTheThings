@@ -1781,7 +1781,8 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			q(61432, {	-- Lost Journals
-				provider = { "i", 180834 },	-- Renathal's Journal Pages
+				qg = 156822,	-- Mistress Mihaela <Court of Harvesters Quartermaster>
+				coord = { 61.4, 63.8, REVENDRETH },
 				repeatable = true,
 				groups = {
 					objective(1, {	-- 0/1 Renathal's Journal Pages

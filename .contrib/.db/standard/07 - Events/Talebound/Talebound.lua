@@ -412,6 +412,7 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288982, {	-- Cache of Mythic Treasures
 							sourceAchievement = 64433,	-- Heroic: The Comprehensive Final Confrontation
+							--questID = 100333,
 						}),
 						i(288979, {	-- Champion Mistcrest Pouch
 							sourceAchievement = 64435,	-- Traveler's Coin Exchanged
@@ -454,9 +455,11 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288974, {	-- Outfitter's Crate
 							sourceAchievement = 64441,	-- The Outfitter's Story Complete
+							--questID = 100335,
 						}),
 						i(288973, {	-- Packed Alchemy Crate
 							sourceAchievement = 64442,	-- The Arcanist's Account Complete
+							--questID = 100341,
 						}),
 						i(288442, { questID = 99666 }),	-- Satchel of Unread Stories
 						i(288965),	-- Venomstone Cache
@@ -474,6 +477,7 @@ root(ROOTS.WorldEvents, {
 						}),
 						i(288968, {	-- Voidlight Marl Crystal
 							sourceAchievement = 64440,	-- The Antiquarian's Chapter Complete
+							--questID = 100343,
 						}),
 						i(288969, {	-- Voidlight Marl Crystal
 							sourceAchievement = 64418,	-- The Tale of the Puzzle Master Rewarded

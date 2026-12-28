@@ -141,18 +141,21 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.HARANDAR, {
 							{ "i", 256138 },	-- Har'old
 							{ "o", 587388 },	-- Petalwing Nest
 						},
+						coord = { 30.2, 86.7, MAP.MIDNIGHT.HARANDAR },
 					}),
 					objective(3, {	-- 0/1 Wooden Spoon
 						providers = {
 							{ "i", 256143 },	-- Wooden Spoon
 							{ "o", 587411 },	-- Petalwing Nest
 						},
+						coord = { 32.0, 87.5, MAP.MIDNIGHT.HARANDAR },
 					}),
 					objective(4, {	-- 0/1 Bone Comb
 						providers = {
 							{ "i", 256144 },	-- Bone Comb
 							{ "o", 587412 },	-- Petalwing Nest
 						},
+						coord = { 33.0, 84.7, MAP.MIDNIGHT.HARANDAR },
 					}),
 					objective(5, {	-- 0/1 Bird Whistle
 						providers = {

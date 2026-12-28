@@ -601,6 +601,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.LEGION, applyclassicphase(LEGION_PHAS
 			i(139339),	-- Glyph of Yu'lon's Grace (CI!)
 		}),
 		n(DECOR, sharedDataSelf({timeline = { ADDED_11_2_7 }}, {
+			i(284644, { timeline = { ADDED_12_1_7 } }),	-- Arcanist's Research Board (DECOR!)
 			i(247916),	-- Covered Square Suramar Table (DECOR!)
 			i(258224),	-- Dalaran Display Shelves (DECOR!)
 			i(282132, { timeline = { ADDED_12_1_5 } }),	-- Eredath Artisan's Workbench (DECOR!)
