@@ -1014,6 +1014,7 @@ MobileDB.GameObject = {
 	  [3719] = true,	-- Food Crate
 	  [4149] = true,	-- Solid Chest
 	  [4608] = true,	-- Timberling Sprout (q:919)
+	 [10076] = true,	-- Scrying Bowl (q:944, q:949)
 	 [16398] = true,	-- Defias Cannon (Deadmines)
 	 [17154] = true,	-- Heavy Door (Deadmines)
 	 [17155] = true,	-- Large Battered Chest (Deadmines)
