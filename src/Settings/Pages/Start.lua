@@ -23,7 +23,6 @@ local StoredSettings = {
 	"AccountWide:Quests", "AccountWide:Recipes", "AccountWide:Reputations", "AccountWide:Titles",
 	"AccountWide:Followers", "AccountWide:AzeriteEssences", "AccountWide:Conduits",
 };
-local MAX_FILTER_ID = 113;	-- 113 = Bags, highest filterID in our Settings
 -- group: presets which belong together (1: what's tracked, None and the Core > Ranked > Insane progression;
 -- 2: Account or Solo; 3: Unique or Completionist). slot: the card's place in its row. level: the progression step.
 local Presets = {
@@ -126,12 +125,7 @@ local function StoreSettings()
 	for _,key in ipairs(StoredSettings) do
 		stored[key] = settings:Get(key);
 	end
-	for filterID=1,MAX_FILTER_ID do
-		local setting = settings:GetFilter(filterID);
-		if app.EquipmentFilters[filterID] and setting ~= nil then
-			stored[filterID] = setting;
-		end
-	end
+	stored.Filters = settings:CopyProfileFilters();
 	settings:Set("PresetRestore", stored);
 end
 local function RestoreSettings()
@@ -139,9 +133,8 @@ local function RestoreSettings()
 	for _,key in ipairs(StoredSettings) do
 		settings:Set(key, stored[key]);
 	end
-	for filterID=1,MAX_FILTER_ID do
-		if stored[filterID] ~= nil then settings:SetFilter(filterID, stored[filterID], true); end
-	end
+	-- (stored by an older version: without Filters, but its presets didn't change those of the profile either)
+	settings:RestoreProfileFilters(stored.Filters);
 	settings:Set("PresetRestore", {});
 	settings:UpdateMode(1);
 end
@@ -158,9 +151,9 @@ local function ApplyPreset(preset)
 		for key,value in pairs(preset.other) do settings:Set(key, value); end
 	end
 	if preset.filters == "all" then
-		for filterID=1,MAX_FILTER_ID do settings:SetFilter(filterID, true, true); end
+		settings:SetAllFilters(true);
 	elseif preset.filters == "reset" then
-		settings:ResetFilters();
+		settings:SetAllFilters(false);
 	end
 	settings:UpdateMode(1);
 end

@@ -26,6 +26,32 @@ app.AddEventHandler("Settings.OnApplyProfile", function()
 	settings:Set("Profile:Filters", ProfileFilters)
 	app.HandleEvent("Settings.UpdateFilters")
 end)
+-- For the presets: checks every filter (all), or goes back to the class defaults. The profile keeps this, otherwise the
+-- next Settings.UpdateFilters (a change of Debug or Account Mode, or a login) would bring back the filters from before.
+-- While the profile uses the class defaults, its own filters aren't used and stay as they are.
+settings.SetAllFilters = function(self, all)
+	if not self:Get("Profile:DefaultFilters") then
+		wipe(ProfileFilters)
+		if all then
+			for filterID in pairs(AllFilters) do ProfileFilters[filterID] = true end
+		end
+	end
+	self:ResetFilters(all and AllFilters)
+end
+-- A copy of the profile's own filters, to be given to RestoreProfileFilters later
+settings.CopyProfileFilters = function()
+	local copy = {}
+	for filterID,value in pairs(ProfileFilters) do copy[filterID] = value end
+	return copy
+end
+-- filters: from CopyProfileFilters, or nil to only apply the profile's current filters
+settings.RestoreProfileFilters = function(self, filters)
+	if filters then
+		wipe(ProfileFilters)
+		for filterID,value in pairs(filters) do ProfileFilters[filterID] = value end
+	end
+	app.HandleEvent("Settings.UpdateFilters")
+end
 
 app.EquipmentFilters = {
 	[21] = true,  -- 1H Axes

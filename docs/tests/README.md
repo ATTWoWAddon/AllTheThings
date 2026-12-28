@@ -139,6 +139,7 @@ index.
 | [information-pets.lua](../../tests/information-pets.lua) | [Owned Pets rows][pets] handle journal order, missing stats, and an empty collection. |
 | [information-prerequisites.lua](../../tests/information-prerequisites.lua) | Tooltips list required quests only until enough of them are completed, and say how many are left when any of them count. |
 | [information-quests.lua](../../tests/information-quests.lua) | Reading [quest text][quests] restores the previous log selection. [Lore][info] and Objectives can be toggled independently. |
+| [preset-filters.lua](../../tests/preset-filters.lua) | [Presets](../../src/Settings/Pages/Start.lua) keep their item filters when Debug or Account Mode is toggled or the profile loads again, and Restore brings back the previous ones. |
 | [tracked-thing-parents.lua](../../tests/tracked-thing-parents.lua) | [Tracking settings][settings] retain a child's preference while its parent is disabled. |
 
 ### Quests, pets, and professions
