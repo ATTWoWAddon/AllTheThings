@@ -60,8 +60,6 @@ r(1266943),	-- SAF-T Teleport
 r(1277782),	--
 r(1293849),	-- Swiftfeather Arrow
 r(1293850),	-- Swiftstrike Shot
-r(1306546),	-- SAF-T Ultra Precision Scope
-r(1306547),	-- Hyper Deluxe Sniper Rifle Mk XVII
 r(1308182),	-- Serrated Strap
 r(1319154),	-- Small Purple Rocket
 r(1319155),	-- Small White Rocket
@@ -139,8 +137,6 @@ r(1266943),	-- SAF-T Teleport
 r(1277782),	--
 r(1293849),	-- Swiftfeather Arrow
 r(1293850),	-- Swiftstrike Shot
-r(1306546),	-- SAF-T Ultra Precision Scope
-r(1306547),	-- Hyper Deluxe Sniper Rifle Mk XVII
 r(1308182),	-- Serrated Strap
 r(1319154),	-- Small Purple Rocket
 r(1319155),	-- Small White Rocket

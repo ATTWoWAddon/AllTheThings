@@ -3153,10 +3153,7 @@ i(18236),	-- Gordok Chew Toy
 i(18237),	-- Mastiff Jawbone
 i(18251),	-- Core Armor Kit
 i(18252),	-- Pattern: Core Armor Kit
-i(18259),	-- Formula: Enchant Weapon - Spell Power
-i(18260),	-- Formula: Enchant Weapon - Healing Power
 i(18263),	-- Flarecore Wraps
-i(18264),	-- Plans: Elemental Sharpening Stone
 i(18265),	-- Pattern: Flarecore Wraps
 i(18282),	-- Core Marksman Rifle
 i(18283),	-- Biznicks 247x128 Accurascope
@@ -6837,32 +6834,6 @@ i(278797),	-- Crystallized Elemental Shard
 i(279023),	-- Inert Potion
 i(279046),	-- Cracked Crab Pincer
 i(279215),	-- Monster - Bow, Skyborne
-i(279295),	-- Formula: Torch of Light
-i(279296),	-- Formula: Steadfast Libram
-i(279298),	-- Formula: Totem of Urgency
-i(279299),	-- Formula: Idol of Swiftness
-i(279300),	-- Formula: Idol of the Ursine Twins
-i(279301),	-- Pattern: Elderwild Waistcord
-i(279302),	-- Pattern: Outlaw's Collar
-i(279303),	-- Pattern: Elderwild Pants
-i(279304),	-- Pattern: Eternity Pauldrons
-i(279305),	-- Pattern: Tranquil Wristguards
-i(279306),	-- Pattern: Mourning Handguards
-i(279307),	-- Pattern: Wild Leather Armor Kit
-i(279308),	-- Plans: Ironwood Blade
-i(279309),	-- Plans: Forest Defender's Axe
-i(279310),	-- Plans: Greenhammer
-i(279311),	-- Plans: Evergreen Shield
-i(279312),	-- Plans: Depleted Thorium Sabatons
-i(279313),	-- Plans: Heavy Thorium Gauntlets
-i(279314),	-- Plans: Azerothium Legplates
-i(279315),	-- Pattern: Robes of Fiery Devastation
-i(279316),	-- Pattern: Mana-infused Cord
-i(279318),	-- Pattern: Fel Cape
-i(279319),	-- Pattern: Cloak of Earth and Sky
-i(279320),	-- Pattern: Felblood Soul Bag
-i(279321),	-- Schematic: SAF-T Ultra Precision Scope
-i(279322),	-- Schematic: Hyper Deluxe Sniper Rifle Mk XVII
 i(279392),	-- Glimmer
 i(279393),	-- Frostfall
 i(279464),	-- Monster Shoulder (DNT)

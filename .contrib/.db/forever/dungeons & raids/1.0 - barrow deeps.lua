@@ -141,9 +141,49 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278979),	-- Warden's Resolve
 		}),
 		n(ZONE_DROPS, {
+			i(278991, {	-- Ancient Verdict
+				crs = {
+					267967,	-- Vor'danaar Huntress
+					267968,	-- Vor'danaar Sentinel
+					267969,	-- Vor'danaar Priestess
+					267979,	-- Vor'danaar Sentry
+					268017,	-- Vor'danaar Wildkin
+					268252,	-- Nightsaber
+					269090,	-- Hungering Felhound
+					271413,	-- Enslaved Felhunter
+					271494,	-- Vor'danaar Jailer
+				},
+			}),
 			i(278992),	-- Barrow Bastion
+			i(18260),	-- Formula: Enchant Weapon - Healing Power (RECIPE!)
+			i(18259),	-- Formula: Enchant Weapon - Spell Power (RECIPE!)
+			i(279299),	-- Formula: Idol of Swiftness (RECIPE!)
+			i(279300),	-- Formula: Idol of the Ursine Twins (RECIPE!)
 			i(279297),	-- Formula: Libram of Infusion (RECIPE!)
+			i(279296),	-- Formula: Steadfast Libram (RECIPE!)
+			i(279295),	-- Formula: Torch of Light (RECIPE!)
+			i(279298),	-- Formula: Totem of Urgency (RECIPE!)
+			i(279319),	-- Pattern: Cloak of Earth and Sky (RECIPE!)
+			i(279303),	-- Pattern: Elderwild Pants (RECIPE!)
+			i(279301),	-- Pattern: Elderwild Waistcord (RECIPE!)
+			i(279304),	-- Pattern: Eternity Pauldrons (RECIPE!)
+			i(279318),	-- Pattern: Fel Cape (RECIPE!)
+			i(279320),	-- Pattern: Felblood Soul Bag (RECIPE!)
+			i(279316),	-- Pattern: Mana-infused Cord (RECIPE!)
+			i(279306),	-- Pattern: Mourning Handguards (RECIPE!)
+			i(279302),	-- Pattern: Outlaw's Collar (RECIPE!)
 			i(279317),	-- Pattern: Rime-encrusted Boots (RECIPE!)
+			i(279315),	-- Pattern: Robes of Fiery Devastation (RECIPE!)
+			i(279305),	-- Pattern: Tranquil Wristguards (RECIPE!)
+			i(279307),	-- Pattern: Wild Leather Armor Kit (RECIPE!)
+			i(279314),	-- Plans: Azerothium Legplates (RECIPE!)
+			i(279312),	-- Plans: Depleted Thorium Sabatons (RECIPE!)
+			i(18264),	-- Plans: Elemental Sharpening Stone (RECIPE!)
+			i(279311),	-- Plans: Evergreen Shield (RECIPE!)
+			i(279309),	-- Plans: Forest Defender's Axe (RECIPE!)
+			i(279310),	-- Plans: Greenhammer (RECIPE!)
+			i(279313),	-- Plans: Heavy Thorium Gauntlets (RECIPE!)
+			i(279308),	-- Plans: Ironwood Blade (RECIPE!)
 			i(18257, {	-- Recipe: Major Rejuvenation Potion (RECIPE!)
 				crs = {
 					260152,	-- Frost Elemental
@@ -163,6 +203,8 @@ instanceroot(78790, {	-- Barrow Deeps
 					267535,	-- Blackmaw Ursa
 				},
 			}),
+			i(279322),	-- Schematic: Hyper Deluxe Sniper Rifle Mk XVII (RECIPE!)
+			i(279321),	-- Schematic: SAF-T Ultra Precision Scope (RECIPE!)
 			i(275985, {	-- Unsullied Owl Statuette (QS!)
 				crs = { 260152 },	-- Frost Elemental
 			}),

@@ -19,7 +19,6 @@ r(20876),	-- Dark Iron Leggings
 r(20890),	-- Dark Iron Reaver
 r(20897),	-- Dark Iron Destroyer
 r(21161),	-- Sulfuron Hammer
-r(22757),	-- Elemental Sharpening Stone
 r(23632),	-- Girdle of the Dawn
 r(23633),	-- Gloves of the Dawn
 r(23636),	-- Dark Iron Helm
@@ -135,13 +134,6 @@ r(1253001),	-- Earthweaver's Adaptive Plate
 r(1253002),	-- Earthweaver's Adaptive Links
 r(1253003),	-- Earthweaver's Adaptive Waistguard
 r(1277780),	--
-r(1306533),	-- Ironwood Blade
-r(1306534),	-- Forest Defender's Axe
-r(1306535),	-- Greenhammer
-r(1306536),	-- Evergreen Shield
-r(1306537),	-- Depleted Thorium Sabatons
-r(1306538),	-- Heavy Thorium Gauntlets
-r(1306539),	-- Azerothium Legplates
 
 
 
@@ -248,10 +240,3 @@ r(1253001),	-- Earthweaver's Adaptive Plate
 r(1253002),	-- Earthweaver's Adaptive Links
 r(1253003),	-- Earthweaver's Adaptive Waistguard
 r(1277780),	--
-r(1306533),	-- Ironwood Blade
-r(1306534),	-- Forest Defender's Axe
-r(1306535),	-- Greenhammer
-r(1306536),	-- Evergreen Shield
-r(1306537),	-- Depleted Thorium Sabatons
-r(1306538),	-- Heavy Thorium Gauntlets
-r(1306539),	-- Azerothium Legplates

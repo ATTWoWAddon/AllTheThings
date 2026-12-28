@@ -387,6 +387,11 @@ i(19217, 23665);	-- Argent Shoulders
 i(19215, 23662);	-- Wisdom of the Timbermaw
 i(19218, 23663);	-- Mantle of the Timbermaw
 i(279317, 1306542);	-- Rime-encrusted Boots
+i(279315, 1306540);	-- Robes of Fiery Devastation
+i(279316, 1306541);	-- Mana-infused Cord
+i(279318, 1306543);	-- Fel Cape
+i(279319, 1306544);	-- Cloak of Earth and Sky
+i(279320, 1306545);	-- Felblood Soul Bag
 i(254128, 1257489);	-- Ghostweave Mantle
 i(254130, 1257490);	-- Ghostweave Boots
 i(254136, 1257493);	-- Ghostweave Hood
@@ -403,8 +408,6 @@ i(20547, 24903);	-- Runed Stygian Boots
 --- UNSURE ---
 --[[
 -- unknown
-r(1306545),	-- Felblood Soul Bag
-i(279320),	-- Pattern: Felblood Soul Bag
 i(254683),	-- Pattern: Stormcloth Vest
 i(10324, 12090);	-- Stormcloth Boots
 i(10304, 12063);	-- Stormcloth Gloves
@@ -412,15 +415,6 @@ i(10319, 12083);	-- Stormcloth Headband
 i(10303, 12062);	-- Stormcloth Pants
 i(10322, 12087);	-- Stormcloth Shoulders
 i(10313, 12068);	-- Stormcloth Vest
--- new raid
-i(279318),	-- Pattern: Fel Cape
-i(279319),	-- Pattern: Cloak of Earth and Sky
-r(1306543),	-- Fel Cape
-r(1306544),	-- Cloak of Earth and Sky
-i(279316),	-- Pattern: Mana-infused Cord
-r(1306541),	-- Mana-infused Cord
-i(279315),	-- Pattern: Robes of Fiery Devastation
-r(1306540),	-- Robes of Fiery Devastation
 --- UNRELEASED CONTENT ---
 -- Dire Maul
 i(0, 22813);		-- Gordok Ogre Suit

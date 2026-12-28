@@ -156,13 +156,6 @@ r(1297134),	-- Scalegut Treaders
 r(1297135),	-- Broodwatcher's Clenchers
 r(1297136),	-- Broodwatcher's Belt
 r(1297137),	-- Broodwatcher's Treaders
-r(1306526),	-- Elderwild Waistcord
-r(1306527),	-- Outlaw's Collar
-r(1306528),	-- Elderwild Pants
-r(1306529),	-- Eternity Pauldrons
-r(1306530),	-- Tranquil Wristguards
-r(1306531),	-- Mourning Handguards
-r(1306532),	-- Wild Leather Armor Kit
 
 
 
@@ -290,10 +283,3 @@ r(1297134),	-- Scalegut Treaders
 r(1297135),	-- Broodwatcher's Clenchers
 r(1297136),	-- Broodwatcher's Belt
 r(1297137),	-- Broodwatcher's Treaders
-r(1306526),	-- Elderwild Waistcord
-r(1306527),	-- Outlaw's Collar
-r(1306528),	-- Elderwild Pants
-r(1306529),	-- Eternity Pauldrons
-r(1306530),	-- Tranquil Wristguards
-r(1306531),	-- Mourning Handguards
-r(1306532),	-- Wild Leather Armor Kit
