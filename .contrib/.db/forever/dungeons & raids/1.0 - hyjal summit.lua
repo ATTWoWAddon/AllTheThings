@@ -97,6 +97,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				263564,	-- Time-Lost Battalion Controller
 				250081,	-- Vaelorian
 				250080,	-- Basaltus
+				261790,	-- Astraea
 			},
 			groups = {
 				i(278498),	-- Astraea's Promise

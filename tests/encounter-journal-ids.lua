@@ -118,9 +118,9 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 		if not classic then members[536] = 22930 end -- Yor has a distinct ID from the Ethereum Prisoner
 		if retail then members[900] = 75247 end -- Groyat replaced the old Blind Hunter
 		if flavor == "Camelot" then
-			-- Keep Basaltus with the Battalion and its controller. The Council
-			-- starts with Elder Sendariel and retains all three Baelin entries.
-			members[3339] = "250080,250081,263564"
+			-- The Battalion has three combatants and a controller. Keep
+			-- Basaltus first and leave all three Baelin entries on the Council.
+			members[3339] = "250080,250081,261790,263564"
 			members[3347] = "250082,250083,250084,250085,263142,263143"
 		end
 	elseif category == "Holidays" then
@@ -406,7 +406,7 @@ checkCategory("Wrath", "Instances", nil, { [191] = 1194, [622] = 528, [1641] = 7
 -- sources on Forever, where e(487) contains only Shadowpriest Sezz'ziz.
 checkCategory("Camelot", "Instances", nil, {
 	[1084] = 1084, [3403] = 3403, [459] = false, [482] = 593, [487] = 599,
-	[3301] = 3301, [3355] = 3355, [3495] = 3495,
+	[3301] = 3301, [3339] = 3339, [3347] = 3347, [3355] = 3355, [3495] = 3495,
 })
 -- Cataclysm has Grim Batol. Mists adds the faction-specific Nexus bosses,
 -- Ribbly and Charlga. Garalon and Sha of Anger have battle rows even though

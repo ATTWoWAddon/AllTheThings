@@ -370,6 +370,7 @@ end
 local function checkDirectSources(flavor, build, season)
 	local app = client(build, error, error)
 	local rows, byID = {}, {}
+	local battalion, council
 	C_Seasons.GetActiveSeason = function() return season end
 	local function item(id) return { itemID = id } end
 	local function keep(kind, id, data, create)
@@ -391,8 +392,16 @@ local function checkDirectSources(flavor, build, season)
 		WOWAPI = { GetItemCount = function() return 0 end }, ResolveQuestData = identity,
 		AddEventHandler = function(_, load) load({}) end,
 		CreateItem = item, CreateItemSource = function(_, id) return item(id) end,
-		-- Gunship selects its faction-specific chest after construction.
-		CreateEncounter = function(_, data) return data or {} end,
+		-- Cache the two Hyjal fights together to catch misplaced members.
+		-- Leave other encounters raw for wrappers like Gunship's faction chest.
+		CreateEncounter = function(id, data)
+			if flavor == "Camelot" and (id == 3339 or id == 3347) then
+				local boss = app.CreateEncounter(id, data)
+				rows[#rows + 1] = boss
+				if id == 3339 then battalion = boss else council = boss end
+			end
+			return data or {}
+		end,
 		CreateNPC = function(id, data) return keep("npcID", id, data, app.CreateNPC) end,
 		CreateObject = function(id, data) return keep("objectID", id, data, app.CreateObject) end,
 		CreateCustomHeader = function(_, data)
@@ -407,6 +416,18 @@ local function checkDirectSources(flavor, build, season)
 	assert(loadfile(root .. "/db/" .. flavor .. "/Categories/Instances.lua"))("ATT", source)
 	app.CacheFields({ g = rows })
 	if flavor == "Camelot" then
+		-- Basaltus and Astraea can both find the Battalion's drops, never
+		-- the Council. The first NPC still supplies each Classic name.
+		assert(battalion.hash == "npcID250080" and council.hash == "npcID250082", "Hyjal source path changed")
+		assert(hasDrop(battalion, 278498) and hasDrop(battalion, 278269), "missing Battalion drops")
+		for _, npc in ipairs({ 250080, 261790 }) do
+			local found
+			for _, row in ipairs(app.SearchForField("creatureID", npc)) do
+				assert(row ~= council, "Battalion member found the Council")
+				if row == battalion then found = true end
+			end
+			assert(found, "missing Battalion member " .. npc)
+		end
 		assert(hasDrop(byID[259905], 279036) and hasDrop(byID[259906], 278964), "Sayaad drops merged")
 		assert(hasDrop(byID[259911], 278940) and hasDrop(byID[665113], 278943), "Del'lynar drops merged")
 		assert(hasDrop(byID[651023], 269027), "Sonya lost her cache")
