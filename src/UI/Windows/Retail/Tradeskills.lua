@@ -368,8 +368,9 @@ app:CreateWindow("Tradeskills", {
 				local learned, recipeID = {}, nil;
 				local recipeIDs = C_TradeSkillUI.GetAllRecipeIDs();
 				local acctSpells, charSpells = ATTAccountWideData.Spells, app.CurrentCharacter.Spells;
-				local spellRecipeInfo, currentCategoryID;
+				local spellRecipeInfo, currentCategoryID, isNextRank;
 				local categories = AllTheThingsAD.LocalizedCategoryNames;
+				local IsSpellKnownHelper = app.IsSpellKnownHelper;
 				-- app.PrintDebug("Scanning recipes",#recipeIDs)
 				for i = 1,#recipeIDs do
 					spellRecipeInfo = C_TradeSkillUI_GetRecipeInfo(recipeIDs[i]);
@@ -385,6 +386,7 @@ app:CreateWindow("Tradeskills", {
 							end
 						end
 						-- recipe is learned, so cache that it's learned regardless of being craftable
+						isNextRank = nil;
 						if spellRecipeInfo.learned then
 							-- Shadowlands recipes are weird...
 							local rank = spellRecipeInfo.unlockedRecipeLevel or 0;
@@ -392,6 +394,7 @@ app:CreateWindow("Tradeskills", {
 								-- when the recipeID specifically is available, it will show as available for ALL possible ranks
 								-- so we can check if the next known rank is also considered available for this recipeID
 								spellRecipeInfo = C_TradeSkillUI_GetRecipeInfo(recipeID, rank + 1);
+								isNextRank = true;
 								-- app.PrintDebug("NextRankCheck",recipeID,rank + 1, spellRecipeInfo.learned)
 							end
 						end
@@ -427,7 +430,10 @@ app:CreateWindow("Tradeskills", {
 									-- app.PrintDebug("Unlearned Enable-Type Recipe", link);
 								else
 									-- non-disabled, unlearned recipes shouldn't be marked as known by the character
-									if charSpells[recipeID] then
+									-- unless the game says the character knows the spell: the old First Aid bandages are listed as
+									-- unlearned under Tailoring for characters who learned them before 8.0, and trainers won't teach them again
+									-- (a recipe with ranks is checked for its next rank here, which knowing the spell says nothing about)
+									if charSpells[recipeID] and (isNextRank or not IsSpellKnownHelper(recipeID)) then
 										charSpells[recipeID] = nil;
 										-- local link = app:Linkify(recipeID, app.Colors.ChatLink, "search:spellID:"..recipeID);
 										-- app.PrintDebug("Unlearned Recipe", link);
