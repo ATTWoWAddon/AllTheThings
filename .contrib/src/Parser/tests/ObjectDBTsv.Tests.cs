@@ -39,6 +39,8 @@ internal static class ObjectDBTsvTests
 		}
 		catch (InvalidDataException ex)
 		{
+			// Tracer must be able to write the diagnostic and its inner exception as strict UTF-8.
+			Utf8.GetByteCount(ex.ToString());
 			// Match the full line number so a report for line 20 cannot pass a check for line 2.
 			Check(ex.Message.Contains(FileName) && Regex.IsMatch(ex.Message, @"\bline " + line + @"\b"), ex.Message);
 			foreach (string detail in details)
@@ -170,7 +172,9 @@ internal static class ObjectDBTsvTests
 	/** @brief Only escaped control characters are legal. Report the exact affected name. */
 	private static void CheckInvalidNames()
 	{
-		Reject(Header + Row("17", "ok", @"\q"), 2, "object ID 17", "locale de", "unknown escape");
+		Reject(Header + Row("17", "ok", @"\q"), 2, "object ID 17", "locale de", "unknown escape", @"\q");
+		// An unknown escape can span two UTF-16 code units. Report the whole character.
+		Reject(Header + Row("18", "ok", @"\😀"), 2, "object ID 18", "locale de", "unknown escape", "U+1F600");
 		Reject(Header + Row("21", "", "", "", "", "", "", "", "", "", "", "end\\"), 2, "object ID 21", "locale tw", "incomplete");
 		Reject(Header + Row("4", "\"a\tb\""), 2, "locale en", "U+0009");
 		foreach (char control in new[] { '\0', '\u0001', '\u007f', '\u0085' })

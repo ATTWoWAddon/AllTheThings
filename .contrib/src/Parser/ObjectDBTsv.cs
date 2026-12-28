@@ -201,6 +201,9 @@ namespace ATT
 					't' => '\t',
 					'n' => '\n',
 					'r' => '\r',
+					// A lone high surrogate would make the UTF-8 logger fail on this diagnostic.
+					var c when char.IsHighSurrogate(c) =>
+						throw new InvalidDataException($"Unknown escape character U+{char.ConvertToUtf32(name, i):X4}."),
 					_ => throw new InvalidDataException($"Unknown escape '\\{name[i]}'.")
 				});
 			}
