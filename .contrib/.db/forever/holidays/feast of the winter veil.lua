@@ -439,6 +439,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 						cost = {{ "i", 1179, 1 }},	-- Ice Cold Milk
 					}),
 					i(17727, {	-- Smokywood Pastures Gift Pack
+						-- Its reagents are used for so much that every Ice Cold Milk vendor would list them in the Mini List.
+						skipFill = true,
 						sym = {{ "select", "itemID",
 							2996,	-- Bolt of Linen Cloth
 							2840,	-- Copper Bar
