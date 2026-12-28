@@ -1971,15 +1971,16 @@ app.AddEventHandler("OnInit", function()
 	end
 
 	-- Load settings for all of the windows other than Prime.
+	-- (it stays available meanwhile: a window which is open already asks it to Update while loading its Flat setting)
 	local primeWindow = app.Windows.Prime;
-	app.Windows.Prime = nil;
 	for name, window in pairs(app.Windows) do
-		LoadSettingsForWindow(window);
-		dynamicWindows[name] = nil;
+		if window ~= primeWindow then
+			LoadSettingsForWindow(window);
+			dynamicWindows[name] = nil;
+		end
 	end
 
 	-- Okay, now load Prime settings last since Prime Load triggers Classic Dynamic window stuff
-	app.Windows.Prime = primeWindow;
 	LoadSettingsForWindow(primeWindow);
 	AllSettingsApplied = true;
 
@@ -2494,7 +2495,8 @@ local FieldDefaults = {
 	end,
 	RecordSettings = function(self)
 		local windowSettings = self.Settings;
-		if windowSettings then
+		-- (until its settings were applied the frame has none of them yet, e.g. it isn't movable)
+		if windowSettings and self.SettingsApplied then
 			local point, relativeTo, relativePoint, xOfs, yOfs = self:GetPoint()
 			if xOfs then
 				windowSettings.width = self:GetWidth();
@@ -2593,8 +2595,15 @@ local FieldDefaults = {
 		-- Hierarchy: self.Settings -> self.Defaults -> DefaultWindowSettings
 		if self.Defaults then setmetatable(self.Defaults, { __index = DefaultWindowSettings }) end
 		setmetatable(windowSettings, { __index = self.Defaults or DefaultWindowSettings })
+		-- A window which failed to load used to be saved as one that can't be moved, and those aren't given a position:
+		-- it was open, but nowhere on the screen. Only the windows whose own default says so really can't be moved
+		if rawget(windowSettings, "movable") == false then
+			windowSettings.movable = nil
+			if windowSettings.movable then windowSettings.resizable = nil end
+		end
 		if self.OnLoad then self:OnLoad(windowSettings) end
 		self:ApplyWindowSettings()
+		self.SettingsApplied = true
 		self:ApplyGlobalSettings()
 	end,
 	Save = function(self)
