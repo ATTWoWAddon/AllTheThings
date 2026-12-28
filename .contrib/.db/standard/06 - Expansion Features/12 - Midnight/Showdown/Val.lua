@@ -592,7 +592,6 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 				q(96944),	-- Completes with 'Showdown on Val' (questID 96713)
 				q(97218),	-- Completes with 'Showdown on Val (Heroic)' (questID 96714) or 'Showdown on Naigtal (Heroic)' (questID 96718)
 				q(96943),	-- Completes with 'Showdown on Val' (questID 96713)
-				q(96787, { isWeekly = true }),	-- Killing 'Imperator Pertinax' (npcID 261072), reported on Heroic. TODO: does it also complete on Normal?
 				q(96788, { isWeekly = true }),	-- Killing 'Imperator Pertinax' (npcID 261072) on Heroic
 			}),
 		},

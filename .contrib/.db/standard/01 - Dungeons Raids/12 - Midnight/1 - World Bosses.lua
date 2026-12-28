@@ -105,6 +105,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 			BossWorldQuest(THORMBELAN, 92034),	-- Thormbelan WQ
 			n(260875, {	-- Nexus-Captain Leth'ir
 				timeline = { ADDED_12_0_7 },
+				questID = 96790,
 				isRaid = true,
 				isWeekly = true,
 				coord = { 78.4, 69.2, NAIGTAL },
@@ -141,7 +142,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 			}),
 			n(261072, {	-- Imperator Pertinax
 				timeline = { ADDED_12_0_7 },
-				questID = 98292,	-- + 96787/96788/98587/98588 (Heroic)
+				questID = 96787,	-- TODO: reported on Heroic only, does it also complete on Normal?
 				isRaid = true,
 				isWeekly = true,
 				coord = { 40.2, 77.5, 2618 },	-- Void Acropolis (Lower)

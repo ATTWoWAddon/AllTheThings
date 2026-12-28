@@ -885,7 +885,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 				q(97475),	-- Looting 3rd 'Void Commander's Emblem' (itemID 277554) for 'Knocking Off the Top' (questID 97256)
 				q(97476),	-- Looting 4th 'Void Commander's Emblem' (itemID 277554) for 'Knocking Off the Top' (questID 97256)
 				q(97320),	-- Completes with 'Vilaldoun Valediction' (questID 97031)
-				q(96790),	-- Killing 'Nexus-Captain Leth'ir' (npcID 260875) on Normal or Heroic
+				q(98292),	-- Killing 'Nexus-Captain Leth'ir' (npcID 260875) or 'Imperator Pertinax' (npcID 261072) on Heroic
 				q(96791),	-- Killing 'Nexus-Captain Leth'ir' (npcID 260875) on Heroic
 				q(98588),	-- Killing 'Nexus-Captain Leth'ir' (npcID 260875) on Normal or Heroic, or 'Imperator Pertinax' (npcID 261072) on Heroic
 				q(98587),	-- Killing 'Nexus-Captain Leth'ir' (npcID 260875) or 'Imperator Pertinax' (npcID 261072) on Heroic
