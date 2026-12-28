@@ -2558,6 +2558,9 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 						crs = {
 							3385,	-- Theramore Marine
 							3386,	-- Theramore Preserver
+							3393,	-- Captain Fairmount
+							3454,	-- Cannoneer Smythe
+							3455,	-- Cannoneer Whessan
 						},
 					}),
 					i(5309),	-- Privateer Musket
