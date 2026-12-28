@@ -2024,11 +2024,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				lvl = 10,
 				groups = {
 					objective(1, {	-- 0/1 Samophlange Manual
-						providers = {
-							{ "i", 11149 },	-- Samophlange Manual
-							{ "i", 11147 },	-- Samophlange Manual Cover
-							{ "i", 11148 },	-- Samophlange Manual Page
-						},
+						provider = { "i", 11149 },	-- Samophlange Manual
 					}),
 					i(11854),	-- Samophlange Screwdriver
 					i(11855),	-- Tork Wrench

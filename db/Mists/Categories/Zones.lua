@@ -7547,11 +7547,12 @@ q(1369,{coords=660748006800,lvl=30,minReputation={93,3000},qg=5398,rwp=40003,sou
 qo(1,{crs={4649,4651,4661},providers={{"i",6083},{"o",22246}},u=2})}}),
 q(6141,{coords=840424002440,isBreadcrumb=1,lvl=34,nextQuests={261},qg=12336,r=2,rwp=40003,u=2}),
 q(1385,{coords=660667001100,lvl=30,qg=5396,r=2,rwp=40003,u=2}),
-q(14309,{awp=40003,coords=660588004640,qg=36048,sourceQuest=14304,g={
+q(14309,{awp=40003,coords=660588004640,description="If there aren't any more kodos spawning, you may have luck killing the spawns around Shok'thokar (65, 68), (64, 77) and Shadowbreak Ravine (78, 76).",qg=36048,qi=49144,sourceQuest=14304,g={
 qo(1,{providers={{"i",49144}}}),
 s(204299,55904,{b=1,f=26,q=2}),
 s(204297,55902,{b=1,f=4,loc=40,q=2}),
-s(204298,55903,{b=1,f=5,loc=45,q=2})}}),
+s(204298,55903,{b=1,f=5,loc=45,q=2}),
+n(36094)}}),
 q(5386,{coords=660554005580,lvl=32,qg=11259,r=1,rwp=40003,u=2,g={
 qo(1,{cost={{"i",13546,2}},u=2})}}),
 q(14316,{awp=40003,coords=660584004980,qg=36052,sourceQuest=14312,g={
@@ -7598,7 +7599,7 @@ s(204312,55917,{b=1,f=22,q=3})}}),
 q(14268,{awp=40003,coords=660309003090,qg=35827,qi=49092,sourceQuest=14264,g={
 qo(1,{providers={{"i",49104}}}),
 qo(2,{coords={660292001330,660296001540,660331001110,660337000910,660348001220,660354001600,660362001250,660364002340,660366001540,660374001390},providers={{"i",49102},{"o",195656},{"o",195659}}})}}),
-q(14318,{awp=40003,coords=660583005010,qg=36056,sourceQuests={14314,14316},g={
+q(14318,{awp=40003,coords=660583005010,description="To progress this quest, you must talk to & ride Khan Leh'Prah.",qg=36056,sourceQuests={14314,14316},g={
 qo(1,{providers={{"i",49166}}}),
 s(204304,55909,{b=1,f=3,q=3}),
 s(204305,55910,{b=1,f=5,loc=41,q=3}),
@@ -12056,7 +12057,7 @@ q(902,{awp=40003,coords=100524101160,lvl=10,providers={{"o",4141}},qi=5054,rwp=4
 s(120372,5324,{b=1,f=23,q=2,u=2}),
 s(120373,5325,{b=1,f=8,q=2,u=2})}}),
 q(3924,{awp=40003,coords=850764902447,lvl=10,qg=9317,r=1,rwp=40003,sourceQuest=3923,u=2,g={
-qo(1,{providers={{"i",11147},{"i",11148},{"i",11149}},u=2}),
+qo(1,{providers={{"i",11149}},u=2}),
 s(124500,11854,{b=1,f=26,q=2,u=2}),
 s(124501,11855,{b=1,f=1,q=2,u=2})}}),
 q(14003,{awp=40003,coords=100623001750,qg=3442,qi=11142,r=1,sourceQuest=29024}),
