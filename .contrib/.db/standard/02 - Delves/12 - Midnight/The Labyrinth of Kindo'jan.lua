@@ -641,6 +641,12 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 			groups = {
 				q(98842),	-- completion of 9 chambers in one run
 				q(99585),	-- Treasure Chest event
+				-- Completed right after opening a Sturdy Chest, next to the chest's own quest
+				-- TODO: find out what these track and whether they reset (100053-100055 might be more of them)
+				q(100051),	-- after Sturdy Chest 676639 (28.7, 23.1)
+				q(100052),	-- after Sturdy Chest 676648 (68.2, 34.1)
+				q(100056),	-- after Sturdy Chest 676586 (21.4, 36.7)
+				q(100057),	-- after Sturdy Chest 676641 (22.7, 12.2)
 			},
 		}),
 	}),
