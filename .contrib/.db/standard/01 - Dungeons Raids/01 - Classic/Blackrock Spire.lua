@@ -1705,6 +1705,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					-- #elseif BEFORE WOD
 					dungeonEncounterID = 276,	-- Pyroguard Emberseer
 					-- #endif
+					-- #if MOP
+					journalEncounterID = 397,	-- Pyroguard Emberseer
+					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
 						applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, i(21988, {	-- Ember of Emberseer
@@ -1749,6 +1752,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					-- #if BEFORE 6.0.2
 					-- #if AFTER TBC
 					dungeonEncounterID = 277,	-- Solakar Flamewreath
+					-- #endif
+					-- #if MOP
+					journalEncounterID = 398,	-- Solakar Flamewreath
 					-- #endif
 					description = "This is spawned by clicking on the Father Flame and killing 8 waves of drake adds in the Leeroy Jenkins room.",
 					-- #endif
@@ -1827,6 +1833,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					},
 				}),
 				n(10339, {	-- Gyth <Rend Blackhand's Mount>
+					-- #if MOP
+					journalEncounterID = 399,	-- Warchief Rend Blackhand. The guide lists Gyth's drops under Rend.
+					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
 						i(13522, {	-- Recipe: Flask of Chromatic Resistance (RECIPE!)
@@ -1857,6 +1866,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					dungeonEncounterID = 3063,	-- Warchief Rend Blackhand
 					-- #elseif BEFORE WOD
 					dungeonEncounterID = 278,	-- Warchief Rend Blackhand
+					-- #endif
+					-- #if MOP
+					journalEncounterID = 399,	-- Warchief Rend Blackhand
 					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
@@ -1912,6 +1924,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					dungeonEncounterID = 3068,	-- The Beast
 					-- #elseif BEFORE WOD
 					dungeonEncounterID = 279,	-- The Beast
+					-- #endif
+					-- #if MOP
+					journalEncounterID = 400,	-- The Beast
 					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
@@ -2014,6 +2029,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					dungeonEncounterID = 3069,	-- General Drakkisath
 					-- #elseif BEFORE WOD
 					dungeonEncounterID = 280,	-- General Drakkisath
+					-- #endif
+					-- #if MOP
+					journalEncounterID = 401,	-- General Drakkisath
 					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {

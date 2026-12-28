@@ -316,6 +316,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #elseif BEFORE WOD
 				dungeonEncounterID = 434,	-- Tuten'kash
 				-- #endif
+				-- #if MOP
+				journalEncounterID = 432,	-- Tuten'kash
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(10776),	-- Silky Spider Cape
@@ -400,6 +403,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #elseif BEFORE WOD
 				dungeonEncounterID = 435,	-- Mordresh Fire Eye
 				-- #endif
+				-- #if MOP
+				journalEncounterID = 433,	-- Mordresh Fire Eye
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(10770),	-- Mordresh's Lifeless Skull
@@ -443,6 +449,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #elseif BEFORE WOD
 				dungeonEncounterID = 436,	-- Glutton
 				-- #endif
+				-- #if MOP
+				journalEncounterID = 434,	-- Glutton
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(10772),	-- Glutton's Cleaver
@@ -466,6 +475,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				dungeonEncounterID = 2785,	-- Amnennar the Coldbringer
 				-- #elseif BEFORE WOD
 				dungeonEncounterID = 437,	-- Amnennar the Coldbringer
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 435,	-- Amnennar the Coldbringer
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {

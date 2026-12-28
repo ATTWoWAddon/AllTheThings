@@ -478,6 +478,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #if AFTER TBC
 				dungeonEncounterID = 219,	-- Ghamoo-ra
 				-- #endif
+				-- #if MOP
+				journalEncounterID = 368,	-- Ghamoo-Ra
+				-- #endif
 				groups = {
 					i(6907),	-- Tortoise Armor
 					i(6908),	-- Ghamoo-ra's Bind
@@ -489,6 +492,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #if BEFORE 6.0.1.18322
 				-- #if AFTER TBC
 				dungeonEncounterID = 220,	-- Lady Sarevess
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 436,	-- Lady Sarevess
 				-- #endif
 				groups = {
 					i(11121),	-- Darkwater Talwar
@@ -524,6 +530,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #if AFTER TBC
 				dungeonEncounterID = 221,	-- Gelihast
 				-- #endif
+				-- #if MOP
+				journalEncounterID = 426,	-- Gelihast
+				-- #endif
 				groups = {
 					i(6906),	-- Algae Fists
 					i(1470),	-- Murloc Skin Bag
@@ -536,6 +545,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #if BEFORE 6.0.1.18322
 				-- #if AFTER TBC
 				dungeonEncounterID = 224,	-- Old Serra'kis
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 447,	-- Old Serra'kis
 				-- #endif
 				groups = {
 					i(6904),	-- Bite of Serra'kis
@@ -550,6 +562,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #if AFTER TBC
 				dungeonEncounterID = 225,	-- Twilight Lord Kelris
 				-- #endif
+				-- #if MOP
+				journalEncounterID = 437,	-- Twilight Lord Kelris
+				-- #endif
 				groups = {
 					i(1155),	-- Rod of the Sleepwalker
 					i(6903),	-- Gaze Dreamer Pants
@@ -561,6 +576,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #if BEFORE 6.0.1.18322
 				-- #if AFTER TBC
 				dungeonEncounterID = 226,	-- Aku'mai
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 444,	-- Aku'mai
 				-- #endif
 				groups = {
 					ach(632),	-- Blackfathom Deeps

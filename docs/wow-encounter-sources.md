@@ -1236,13 +1236,41 @@ returns all NPCs tagged with that entry in the current build. The map
 column uses `Map.ID`. A dash means there is no journal tag on this NPC
 in that output.
 
+In Mists, the original versions of Blackfathom Deeps, Upper Blackrock
+Spire, Razorfen Downs and Razorfen Kraul have 19 guide entries with a zero
+battle pointer. The map, journal creatures and all 77 journal items identify
+21 NPC sources. Entry **399** returns Rend and Gyth (10339). Entry **440**
+returns Ramtusk and Razorfen Spearhide (4438). Each member keeps its own
+drops. Battle **278** stays on Rend and battle **441** stays on Ramtusk.
+
 | Source | Map | Journal entry | Cata | Mists | Retail | PTR | Beta |
 | --- | --- | --- | --- | --- | --- | --- | --- |
+| `n(4420)` | 47 | Overlord Ramtusk | — | [440](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=440) | — | — | — |
+| `n(4422)` | 47 | Agathelos the Raging | — | [441](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=441) | — | — | — |
+| `n(4424)` | 47 | Aggem Thorncurse | — | [439](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=439) | — | — | — |
+| `n(4428)` | 47 | Death Speaker Jargba | — | [438](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=438) | — | — | — |
+| `n(4438)` | 47 | Overlord Ramtusk | — | [440](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=440) | — | — | — |
+| `n(4829)` | 48 | Aku'mai | — | [444](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=444) | — | — | — |
+| `n(4830)` | 48 | Old Serra'kis | — | [447](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=447) | — | — | — |
+| `n(4831)` | 48 | Lady Sarevess | — | [436](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=436) | — | — | — |
+| `n(4832)` | 48 | Twilight Lord Kelris | — | [437](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=437) | — | — | — |
+| `n(4887)` | 48 | Ghamoo-Ra | — | [368](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=368) | — | — | — |
+| `n(6243)` | 48 | Gelihast | — | [426](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=426) | — | — | — |
 | `n(6906)` | 70 | The Lost Dwarves | — | [468](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=468) | — | — | — |
 | `n(6907)` | 70 | The Lost Dwarves | — | [468](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=468) | — | — | — |
 | `n(6908)` | 70 | The Lost Dwarves | — | [468](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=468) | — | — | — |
 | `n(5710)` | 109 | Jammal'an the Prophet | — | [458](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=458) | — | — | — |
+| `n(7355)` | 129 | Tuten'kash | — | [432](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=432) | — | — | — |
+| `n(7357)` | 129 | Mordresh Fire Eye | — | [433](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=433) | — | — | — |
+| `n(7358)` | 129 | Amnennar the Coldbringer | — | [435](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=435) | — | — | — |
+| `n(8567)` | 129 | Glutton | — | [434](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=434) | — | — | — |
 | `n(7795)` | 209 | Hydromancer Velratha | — | [482](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=482) | [482](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=482) | [482](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=482) | [482](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=482) |
+| `n(9816)` | 229 | Pyroguard Emberseer | — | [397](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=397) | — | — | — |
+| `n(10264)` | 229 | Solakar Flamewreath | — | [398](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=398) | — | — | — |
+| `n(10339)` | 229 | Warchief Rend Blackhand | — | [399](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=399) | — | — | — |
+| `n(10363)` | 229 | General Drakkisath | — | [401](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=401) | — | — | — |
+| `n(10429)` | 229 | Warchief Rend Blackhand | — | [399](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=399) | — | — | — |
+| `n(10430)` | 229 | The Beast | — | [400](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=400) | — | — | — |
 | `n(11032)` | 329 | Commander Malor | — | [749](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=749) | [749](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=749) | [749](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=749) | [749](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=749) |
 | `n(11143)` | 329 | Postmaster Malown | — | — | [2633](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=2633) | [2633](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=2633) | [2633](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=2633) |
 | `n(52258)` | 859 | Cache of Madness - Gri'lek | [177](https://wago.tools/db2/JournalEncounter?build=4.4.2.60895&filter%5BID%5D=177) | [177](https://wago.tools/db2/JournalEncounter?build=5.5.4.71317&filter%5BID%5D=177) | [177](https://wago.tools/db2/JournalEncounter?build=12.1.7.71586&filter%5BID%5D=177) | [177](https://wago.tools/db2/JournalEncounter?build=12.2.0.71601&filter%5BID%5D=177) | [177](https://wago.tools/db2/JournalEncounter?build=12.0.1.66220&filter%5BID%5D=177) |

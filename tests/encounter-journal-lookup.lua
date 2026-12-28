@@ -444,6 +444,47 @@ local function checkDirectSources(flavor, build, season)
 				local dwarf = assert(byID[npc], "lost dwarf " .. npc)
 				assert(dwarf.r == 1 and #dwarf.g == 3 and hasDrop(dwarf, itemID), "mixed dwarf loot")
 			end
+			-- These Mists entries have a zero battle pointer. Check the guide
+			-- search, the independent battle and each member's journal drops.
+			local function boss(npc, battle, ...)
+				local row = assert(byID[npc], "missing Mists boss " .. npc)
+				assert(row.dungeonEncounterID == battle, "wrong battle on NPC " .. npc)
+				for _, id in ipairs({ ... }) do
+					assert(hasDrop(row, id), "missing item " .. id .. " on NPC " .. npc)
+				end
+				return row
+			end
+			local function guide(id, ...)
+				matches(app, "journal:1:" .. id, "journalEncounterID", id, ...)
+			end
+			-- Blackfathom Deeps and the original Upper Blackrock Spire.
+			guide(368, boss(4887, 219, 6907, 6908))
+			guide(436, boss(4831, 220, 888, 11121, 3078))
+			guide(426, boss(6243, 221, 6905, 6906))
+			guide(447, boss(4830, 224, 6904, 6901, 6902))
+			guide(437, boss(4832, 225, 1155, 6903))
+			guide(444, boss(4829, 226, 6909, 6910, 6911))
+			guide(397, boss(9816, 276, 12905, 12929, 12926, 12927))
+			guide(398, boss(10264, 277, 12609, 12603, 12589, 12606))
+			local gyth = boss(10339, nil, 12960, 22225, 12952, 12953)
+			local rend = boss(10429, 278, 12583, 12935, 22247, 12936, 12587, 12939, 12940, 12590, 18102, 18103, 18104)
+			guide(399, gyth, rend)
+			assert(not hasDrop(gyth, 12583) and not hasDrop(rend, 12960), "mixed Gyth and Rend loot")
+			guide(400, boss(10430, 279, 12963, 12964, 12709, 12965, 12966, 12967, 12968, 12969))
+			guide(401, boss(10363, 280, 12592, 13141, 13142, 12602, 13098, 22267, 22268, 22269, 22253))
+			-- Razorfen Downs and Razorfen Kraul. Guide entry 440 belongs
+			-- to Ramtusk and Spearhide, while battle 440 belongs to Jargba.
+			guide(432, boss(7355, 434, 10776, 10777, 10775))
+			guide(433, boss(7357, 435, 10769, 10770, 10771))
+			guide(434, boss(8567, 436, 10772, 10774))
+			guide(435, boss(7358, 437, 10761, 10762, 10763, 10764, 10765))
+			guide(439, boss(4424, 439, 6681))
+			guide(438, boss(4428, 440, 2816, 6682, 6685))
+			local spearhide = boss(4438, nil, 6679)
+			local ramtusk = boss(4420, 441, 6686, 6687)
+			guide(440, spearhide, ramtusk)
+			assert(not hasDrop(spearhide, 6686) and not hasDrop(ramtusk, 6679), "mixed Ramtusk and Spearhide loot")
+			guide(441, boss(4422, 883, 6690, 6691))
 		end
 		-- Each dungeon guide link returns its original NPC, never the raid battle.
 		for journal, npc in pairs({ [177] = 52258, [178] = 52271, [179] = 52269, [180] = 52286 }) do

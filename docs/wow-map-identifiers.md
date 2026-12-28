@@ -642,7 +642,7 @@ explains why a matching number alone cannot identify a journal entry.
 | Client build | Tagged `e()` rows / total | Distinct entries on `e()` | Tagged NPC rows |
 | --- | ---: | ---: | ---: |
 | Cataclysm 4.4.2.60895 | 207 / 970 | 95 | 4 |
-| Mists 5.5.4.71317 | 1,008 / 1,257 | 401 | 10 |
+| Mists 5.5.4.71317 | 1,008 / 1,257 | 401 | 31 |
 | Retail 12.1.7.71586 | 4,173 / 4,181 | 1,137 | 7 |
 | PTR 12.2.0.71601 | 4,173 / 4,181 | 1,137 | 7 |
 | Beta 12.0.1.66220 | 4,070 / 4,078 | 1,123 | 7 |
@@ -675,6 +675,7 @@ no matches, even when the bosses share a name or a battle ID.
 | `journal:1:89` or `journal:1:2624` | In Retail 11.0.5 and later the first link selects Normal Glubtok and the second selects Heroic. `encounterID:89` finds both. |
 | `journal:1:2617` or `journalEncounterID:2617` | Retail's Grim Batol `e(131)`, including its Timewalking copy. |
 | `journal:1:382` | Mists' Ribbly Screwspigot, `e(9543)`. |
+| `journal:1:440` | Mists' Overlord Ramtusk and Razorfen Spearhide. Battle **440** belongs to Death Speaker Jargba, whose journal entry is **438**. |
 | `journal:1:191` | Daakara in the Zul'Aman dungeon. Only this version has journal entry **191**. |
 | `encounterID:191` | Both Zul'jin in the retired raid and Daakara in the dungeon. This search uses the ATT key. |
 

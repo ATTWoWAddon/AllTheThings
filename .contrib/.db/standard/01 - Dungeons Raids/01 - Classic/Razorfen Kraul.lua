@@ -347,6 +347,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #elseif BEFORE WOD
 				dungeonEncounterID = 439,	-- Aggem Thorncurse
 				-- #endif
+				-- #if MOP
+				journalEncounterID = 439,	-- Aggem Thorncurse
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(6681),	-- Thornspike
@@ -357,6 +360,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				dungeonEncounterID = 2775,	-- Death Speaker Jargba
 				-- #elseif BEFORE WOD
 				dungeonEncounterID = 440,	-- Death Speaker Jargba
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 438,	-- Death Speaker Jargba
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
@@ -401,6 +407,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(4438, {	-- Razorfen Spearhide
+				-- #if MOP
+				journalEncounterID = 440,	-- Overlord Ramtusk. The guide lists Spearhide's Armor Piercer under Ramtusk.
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(6679),	-- Armor Piercer
@@ -411,6 +420,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				dungeonEncounterID = 2776,	-- Overlord Ramtusk
 				-- #elseif BEFORE WOD
 				dungeonEncounterID = 441,	-- Overlord Ramtusk
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 440,	-- Overlord Ramtusk
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
@@ -462,6 +474,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				dungeonEncounterID = 2777,	-- Agathelos the Raging
 				-- #elseif BEFORE WOD
 				dungeonEncounterID = 883,	-- Agathelos the Raging
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 441,	-- Agathelos the Raging
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
