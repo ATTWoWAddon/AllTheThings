@@ -208,6 +208,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				coord = { 70.3, 47.9, MAP.EASTERN_PLAGUELANDS },
 				races = HORDE_ONLY,
 				lvl = 55,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- not in the game yet
 				groups = {
 					objective(1, {	-- Capture Crown Guard Tower
 						coord = { 34.1, 64.1, MAP.EASTERN_PLAGUELANDS },
@@ -519,6 +520,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 				coord = { 71.5, 49.7, MAP.EASTERN_PLAGUELANDS },
 				races = ALLIANCE_ONLY,
 				lvl = 55,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- not in the game yet
 				groups = {
 					objective(1, {	-- Capture Crown Guard Tower
 						coord = { 34.1, 64.1, MAP.EASTERN_PLAGUELANDS },
