@@ -38,6 +38,10 @@ Parser.exe auto config="%TEMP%\retail-tsv.config"
 
 The final build settings select exactly one export. Classic Era and Season of Discovery share `Classic`. Live Retail, Burning Crusade, Wrath, Cataclysm, Mists and Forever each use their own file. PTR, PTR2, Beta, Talebound and ambiguous or unsupported targets stop an opted-in build before output. A missing or malformed file also stops the build. Set `UseObjectDBTsv` to `false` to override an inherited opt-in.
 
-Each nonempty TSV field supplies a literal name. The final Lua record overrides only the locales it supplies, including explicit empty strings. A single Lua `text` string sets English. A Lua API expression for English still handles all client languages. An existing Lua translation can therefore take precedence over a newer edition-specific name.
+Each nonempty TSV field supplies a literal name. The final Lua record overrides the locales it supplies, including explicit empty strings. A single Lua `text` string sets English. An empty `text = {}` supplies no names. A Lua API expression for English still handles all client languages. Identically spelled TSV names stay literal even when the parent locale uses a Lua expression.
+
+An object can rely on inherited labels to distinguish steps, numbered objects or colored names. Set `ignoretsv = true` on the Lua object, alongside `text`, to keep its Lua names and the usual client inheritance. For example, a missing `tw` can then inherit `cn`, and a missing `mx` can inherit `es`. This setting only controls the local TSV source. The separate `ignorewowhead` flag controls network retrieval.
+
+The Parser also preserves existing labels when Lua adds a color code, a step such as `Step 3:` or a number such as `#2` to the complete TSV English name. With `ignorewowhead = true`, added qualifiers such as a fishing school's density also count. An unchanged English name still allows TSV translations. For consolidated objects the Parser shares a name only when every member has the same assignment in that locale.
 
 TSV names are invisible to Lua while it runs. They add no icons, models or `readable` fields. The addon still receives only referenced objects, and locale inheritance still happens at export. The Parser omits TSV-sourced names from both ObjectDB debug files and never marks them as harvested changes.

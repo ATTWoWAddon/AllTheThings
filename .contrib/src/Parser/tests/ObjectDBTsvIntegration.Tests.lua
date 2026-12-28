@@ -12,10 +12,15 @@ ObjectDB[116] = { text = { tw = "Shard" } }
 ObjectDB[118] = { text = { de = "Shard" } }
 ObjectDB[118].text.de = "Conditional"
 ObjectDB[101] = { text = {} }
+-- Match the three parser inputs below before Lua's empty table crosses into C#.
+ObjectDB[125] = { model = 761, text = {} }
+ObjectDB[126] = { text = "" }
+ObjectDB[127] = { text = { en = "" } }
 POST_PROCESSING_FUNCTIONS[1] = function() ObjectDB[101].text.tw = "閘門" end
 for _, finish in ipairs(POST_PROCESSING_FUNCTIONS) do finish() end
 local objects = GlobalDBs.ObjectDB
 assert(objects[116].text.tw == "Dynamic" and objects[118].text.de == "Conditional")
+assert(next(objects[125].text) == nil and objects[126].text == "" and objects[127].text.en == "")
 
 -- Missing unrelated NameDB tables are normal for an objects-only build.
 -- Keep the addon's globals separate from the Parser's strict shared globals.
@@ -52,4 +57,29 @@ assert(tw[101] == objects[101].text.tw and tw[102] == "箱" and tw[116] == objec
 assert(loadNames("esES")[111] == "GetItemName(2)")
 local mx = loadNames("esMX", "esES")
 assert(mx[101] == "Puerta" and mx[102] == "Chest" and mx[111] == "_.literal")
+
+-- Annotated parents keep their clues. Explicit children and ordinary TSV gaps still work.
+assert(tw[122] == "|cFFFFFFFF第3步:|r 石子 III" and mx[122] == "|cFFFFFFFFStep 3:|r Piedra III")
+assert(tw[123] == "封印 #2" and mx[123] == "Sello propio #2")
+assert(tw[124] == "|cff1EFF00Chest" and loadNames("koKR")[124] == en[124])
+assert(de[138] == "Sparse School" and mx[138] == "Banco escaso")
+assert(tw[139] == "大門" and mx[139] == "Puerta" and de[139] == "Tor")
+assert(tw[143] == "入口" and de[143] == "Gate" and de[144] == "Tor" and de[145] == "Tor")
+
+-- An empty table keeps the original English name. Explicit blanks clear it alone.
+assert(en[125] == "Open" and en[126] == "" and en[127] == "")
+assert(de[125] == "Offen" and de[126] == "Offen" and de[127] == "Offen")
+
+-- The API and the literal have the same source bytes but different runtime values.
+assert(tw[134] == "~GetItemInfo(8)" and tw[135] == "Item")
+assert(mx[136] == "GetItemInfo(8)" and mx[137] == "Item")
+assert(en[140] == "GetItemInfo(8)" and de[140] == "Item")
+
+-- A missing group translation leaves each ID's previous locale intact.
+assert(de[128] == "Eins" and de[129] == "Group")
+assert(de[130] == "Eins" and de[131] == "Zwei" and mx[130] == "Igual" and mx[131] == "Igual")
+assert(de[132] == "Group" and de[133] == "Zwei")
+assert(en[141] == "First" and en[142] == "Second")
+assert(de[141] == "Beide" and de[142] == "Beide")
+assert(tw[146] == "門" and tw[147] == "门" and tw[148] == "一樣")
 print("ObjectDB Lua 5.1 round trip passed.")
