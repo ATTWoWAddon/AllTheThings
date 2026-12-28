@@ -115,12 +115,14 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(227935),	-- Hammer of the Fallen Thane
 				},
 			}),
+			--[[ Requires The Eye of Divinity (18646) from Molten Core
 			q(7621, {	-- A Warning
 				qg = 14494,	-- Eris Havenfire
 				coord = { 17.1, 12.8, MAP.EASTERN_PLAGUELANDS },
 				classes = { PRIEST },
 				lvl = 60,
 			}),
+			--]]
 			q(84330, {	-- A Wee Bit O' Necromancy
 				sourceQuest = 84319,	-- Oh No Ye Don't!
 				qg = 228619,	-- Orthas <Dwarven Spirit>
@@ -964,6 +966,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					}),
 				},
 			}),
+			--[[ Requires The Eye of Divinity (18646) from Molten Core
 			q(7622, {	-- The Balance of Light and Shadow
 				sourceQuest = 7621,	-- A Warning
 				qg = 14494,	-- Eris Havenfire
@@ -980,6 +983,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.EASTERN_PLAGUELANDS, {
 					i(18608),	-- Benediction
 				},
 			}),
+			--]]
 			q(5721, {	-- The Battle of Darrowshire
 				sourceQuest = 5941,	-- Return to Chromie
 				qg = 10667,	-- Chromie
