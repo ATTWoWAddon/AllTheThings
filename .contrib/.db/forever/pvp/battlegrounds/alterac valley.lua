@@ -314,6 +314,11 @@ battleground(MAP.ALTERAC_VALLEY, {
 				qg = 13153,	-- Commander Mulfort
 				coord = { 49.5, 88.2, MAP.ALTERAC_VALLEY },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1),	-- Guse's Location Discovered
+					objective(2),	-- Jeztor's Location Discovered
+					objective(3),	-- Mulverick's Location Discovered
+				},
 			}),
 			q(8272, {	-- Hero of the Frostwolf
 				sourceQuest = 7142,	-- The Battle for Alterac (Horde)

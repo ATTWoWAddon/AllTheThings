@@ -1229,6 +1229,17 @@ maproot(MAP.ZEPHRAS_ISLE, {
 				qg = 251906,	-- Teeri Wellwind
 				coord = { 44.4, 45.0, MAP.ZEPHRAS_ISLE },
 				lvl = 4,
+				groups = {
+					objective(1, {	-- 0/8 Hippogryph Youth slain
+						provider = { "n", 251291 },	-- Hippogryph Youth
+					}),
+					objective(2, {	-- 0/6 Hippogryph Protector slain
+						provider = { "n", 251284 },	-- Hippogryph Protector
+					}),
+					objective(3, {	-- 0/1 Hippogryph Matriarch slain
+						provider = { "n", 251261 },	-- Hippogryph Matriarch
+					}),
+				},
 			}),
 			q(94901, {	-- Hopping Helpers
 				-- TODO: Wowhead doesn't list the quest giver or objectives yet (collect Gustjumper frogs).
@@ -1654,6 +1665,12 @@ maproot(MAP.ZEPHRAS_ISLE, {
 				coord = { 66.6, 79.8, MAP.ZEPHRAS_ISLE },
 				races = ALLIANCE_ONLY,
 				lvl = 7,
+				groups = {
+					objective(1, {	-- Speak with Talaanis Shadowsong
+						provider = { "n", 252476 },	-- Talaanis Shadowsong <High Elder of Zephras Isle>
+						coord = { 66.2, 76.6, MAP.ZEPHRAS_ISLE },
+					}),
+				},
 			}),
 			q(93160, {	-- The Forest's Bounty
 				sourceQuest = 93159,	-- The Strange Hermit
@@ -1875,6 +1892,12 @@ maproot(MAP.ZEPHRAS_ISLE, {
 				qg = 251523,	-- Constable Aonda
 				coord = { 45.6, 45.4, MAP.ZEPHRAS_ISLE },
 				lvl = 5,
+				groups = {
+					objective(1, {	-- Check in on the Western Watchtower in the Shen'dar Highlands
+						provider = { "n", 252155 },	-- Peacekeeper Vaaniel
+						coord = { 42.4, 62.0, MAP.ZEPHRAS_ISLE },
+					}),
+				},
 			}),
 			q(92595, {	-- The Windshapers
 				races = HORDE_ONLY,

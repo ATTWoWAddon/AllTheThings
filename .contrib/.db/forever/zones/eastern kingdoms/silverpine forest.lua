@@ -868,7 +868,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SILVERPINE_FOREST, {
 				races = HORDE_PALADINS,
 				classes = { PALADIN },
 				lvl = 18,
-				-- TODO: Escort Lumina Windsinger out of Fenris Keep; Wowhead has no IDs for the escort yet.
+				groups = {
+					objective(1, {	-- Escort Lumina Windsinger to safety
+						provider = { "n", 248755 },	-- Lumina Windsinger
+					}),
+				},
 			}),
 			q(446, {	-- Thule Ravenclaw
 				sourceQuest = 444,	-- Rot Hide Origins

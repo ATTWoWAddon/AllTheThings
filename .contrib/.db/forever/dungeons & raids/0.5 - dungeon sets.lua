@@ -1966,7 +1966,12 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 			coord = { 26.11, 11.30, MAP.EASTERN_PLAGUELANDS },
 			maps = { MAP.STRATHOLME },
 			lvl = 58,
-			groups = { i(22137) },	-- Ysida's Satchel
+			groups = {
+				objective(1, {	-- Ysida freed
+					provider = { "n", 16031 },	-- Ysida Harmon
+				}),
+				i(22137),	-- Ysida's Satchel
+			},
 		}),
 		q(8949, {	-- Falrin's Vendetta
 			sourceQuest = 8948,	-- Anthion's Old Friend

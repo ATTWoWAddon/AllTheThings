@@ -1648,6 +1648,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				coord = { 53.4, 66.4, MAP.RIVERGLADES },
 				races = ALLIANCE_ONLY,
 				lvl = 36,
+				groups = {
+					objective(1, {	-- Escort the lost horse to Wheeler's Grange
+						provider = { "n", 259254 },	-- Lost Horse
+					}),
+				},
 			}),
 			q(95432, {	-- Rise Up!
 				sourceQuest = 95431,	-- Rumblings of Discontent

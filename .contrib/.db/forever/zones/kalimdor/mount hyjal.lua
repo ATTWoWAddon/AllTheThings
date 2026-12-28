@@ -3521,6 +3521,9 @@ root(ROOTS.HiddenQuestTriggers, {
 	q(99064, {	-- completed with The Weight of the World (Warden) (99004) turned in by a Hunter (Contributor Report)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
+	q(99067, {	-- completed with A Kingly Tribute (Warden) (99033) turned in by a Hunter (Contributor Report)
+		timeline = { TIMELINE.ADDED_1_60_1 },
+	}),
 	q(99068, {	-- completed with The Path of Frost (Sentinel) (99039) when choosing the Holy/Discipline Priest Boots of Conviction (Contributor Report)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),

@@ -2848,8 +2848,10 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = HORDE_ONLY,
 				lvl = 14,
-				-- Objective: help Walton survive the encounter with Terry Longdrink and the Kul Tiras marines.
 				groups = {
+					objective(1, {	-- Assist Walton
+						provider = { "n", 261367 },	-- Walton
+					}),
 					i(269716),	-- Keen Skinning Knife
 					i(269742),	-- Walton's Second-Favorite Gun
 					i(269717),	-- Wildgore Greatsword

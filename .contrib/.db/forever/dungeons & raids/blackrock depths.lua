@@ -552,6 +552,11 @@ instanceroot(228, {	-- Blackrock Depths
 				coord = { 73.4, 90.7, MAP.STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- Reginald's March
+						provider = { "n", 12580 },	-- Reginald Windsor
+					}),
+				},
 			}),
 			q(4123, {	-- The Heart of the Mountain
 				qg = 9536,	-- Maxwort Uberglint
@@ -705,6 +710,11 @@ instanceroot(228, {	-- Blackrock Depths
 				coord = { 38.37, 55.31, MAP.IRONFORGE },
 				races = ALLIANCE_ONLY,
 				lvl = 50,
+				groups = {
+					objective(1, {	-- Story of Thaurissan
+						provider = { "n", 8879 },	-- Royal Historian Archesonus
+					}),
+				},
 			}),
 			q(3701, {	-- The Smoldering Ruins of Thaurissan (2/2)
 				sourceQuest = 3702,	-- The Smoldering Ruins of Thaurissan (1/2)

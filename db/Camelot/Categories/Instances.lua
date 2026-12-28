@@ -685,6 +685,7 @@ qo(1,{crs={7428,7429},providers={{"i",22227}}})}}),
 q(8962,{c={1,8},cost={{"i",22115,1}},lvl=58,maps={33,1451},qg=16033,sourceQuest=8961,g={
 qo(1,{crs={11730,11731,11732,11733,11734},providers={{"i",22226}}})}}),
 q(8945,{coords=14230261101130,lvl=58,maps={317},qg=16016,sourceQuests={8929,8930},g={
+qo(1,{providers={{"n",16031}}}),
 i(22137,{b=1})}}),
 q(8949,{lvl=58,maps={234,235,236,237,238,250},qg=16032,sourceQuest=8948,g={
 qo(1,{crs={9196,9197,9198,9199,9200,9201,9216,9217,9218,9219,10584,10601,10602,11440,11441,11442,11443,11444,11445,11448,11450,11501,14351},providers={{"i",21982}}}),
@@ -1682,7 +1683,8 @@ qo(1,{providers={{"n",9019}}})}}),
 q(4286,{coords=14280846006870,lvl=50,qg=9177,r=2,g={
 qo(1,{providers={{"i",11468}}}),
 i(11883,{b=1})}}),
-q(6403,{coords=14530734009070,description="This quest can be solo'd. Do NOT touch anything and let Bolvar take care of the dragons. They do heavy AOE, you will likely die unless you're in a raid group of 20+.",lvl=50,qg=12580,r=2,sourceQuest=6402}),
+q(6403,{coords=14530734009070,description="This quest can be solo'd. Do NOT touch anything and let Bolvar take care of the dragons. They do heavy AOE, you will likely die unless you're in a raid group of 20+.",lvl=50,qg=12580,r=2,sourceQuest=6402,g={
+qo(1,{providers={{"n",12580}}})}}),
 q(4123,{coords=14280652002390,lvl=50,qg=9536,g={
 qo(1,{providers={{"i",11309}}})}}),
 q(7201,{coords=14180029004776,lvl=50,qg=9078,r=1,sourceQuest=3906,g={
@@ -1714,7 +1716,8 @@ s(160442,12111,{f=7,loc=44}),
 s(160439,12108,{f=6,loc=42})}}),
 q(4003,{coords=14540316103783,lvl=48,qg=4949,r=1,sourceQuest=4002,g={
 qo(1,{providers={{"n",9019}}})}}),
-q(3702,{coords=14550383705531,lvl=50,qg=8879,r=2}),
+q(3702,{coords=14550383705531,lvl=50,qg=8879,r=2,g={
+qo(1,{providers={{"n",8879}}})}}),
 q(3701,{coords=14550383705531,lvl=50,maps={1428},qg=8879,r=2,sourceQuest=3702,g={
 qo(1,{providers={{"o",153556}}}),
 i(12102,{b=1,f=52})}}),
