@@ -325,6 +325,20 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						},
 						provider = { "n", 187323 },	-- Tutaqan
 						coord = { 53.7, 38.0, THE_WAKING_SHORES },
+						groups = {
+							objective(1, {	-- 0/1 Ipko found
+								provider = { "n", 188639 },	-- Ipko
+								coord = { 56.2, 35.5, THE_WAKING_SHORES },
+							}),
+							objective(2, {	-- 0/1 Ipko returned
+								providers = {
+									{ "n", 189808 },	-- Ipko
+									{ "n", 187323 },	-- Tutaqan
+								},
+								coord = { 54.9, 36.4, THE_WAKING_SHORES },	-- Tutaqan
+								cr = 197351,	-- Carrion Phoenix
+							}),
+						},
 					}),
 					q(66440, {	-- Closure
 						sourceQuests = { 66414 },	-- All But One
