@@ -119,12 +119,17 @@ local function FindShortcutObject(key, id, entry)
 	end
 	if not ambiguous then return best end
 end
+-- Resolve only the saved location. A search by ID could find the same
+-- item under a different boss and give the migration a false match.
+local function FindShortcutPath(path)
+	local hashes = { (">"):split(path) }
+	return app.SearchForSourcePath(app:GetDatabaseRoot().g, hashes, 2, #hashes)
+end
 -- The group in the database which the saved shortcut is
 local function FindShortcutSource(entry)
 	local path = entry.path
 	if path then
-		local hashes = { (">"):split(path) }
-		local ref = app.SearchForSourcePath(app:GetDatabaseRoot().g, hashes, 2, #hashes)
+		local ref = FindShortcutPath(path)
 		-- The shared lookup starts at segment two. After a removal a
 		-- matching tail under a different root cannot prove an exact hit.
 		if ref and (not entry.removedPaths or (not entry.removedPaths[path] and app.GenerateSourceHash(ref) == path)) then
@@ -190,7 +195,11 @@ local function CreateShortcut(source, entry)
 	end
 	return o
 end
+local PrepareShortcutPaths
 local function BuildShortcuts()
+	-- Nonempty lists may need the cached boss drops to identify their
+	-- original paths. Empty lists can be marked before the first click.
+	if SavedShortcuts and (ShortcutsHeader or #SavedShortcuts == 0) then PrepareShortcutPaths() end
 	if not ShortcutsHeader then return end
 	-- (the ones which are already listed stay as they are, e.g. as expanded as they were)
 	local old = {}
@@ -323,6 +332,8 @@ app.ToggleShortcut = function(o)
 		app.print(ShortcutText("SHORTCUT_NOT_FOUND", "This can't be added as a Shortcut."))
 		return true
 	end
+	-- A click from another window can precede the Main list header.
+	if not ShortcutsHeader then PrepareShortcutPaths() end
 	local path = app.GenerateSourceHash(source)
 	-- On a group which is already a shortcut: remove it as well
 	for i=#SavedShortcuts,1,-1 do
@@ -338,21 +349,36 @@ end
 app.GetShortcutsGroup = function()
 	return ShortcutsHeader
 end
--- Upgrade the unversioned list before the first lookup or click. Only the
--- root hash is needed, so the database need not have finished loading.
+-- Upgrade the unversioned list before the first lookup or click.
 local function UpgradeEncounterShortcuts(shortcuts)
 	if #shortcuts == 0 then return end
 	local root = app.GenerateSourceHash(app:GetDatabaseRoot()) .. ">"
 	local hyjal = root .. "headerID-75>instanceID2981>npcID"
 	local moves = {}
+	-- A saved drop includes the boss path. Require the separator so a
+	-- longer NPC ID cannot identify a boss or inherit its replacement.
+	local function IsBelowBoss(path, boss)
+		return path and path:sub(1, #boss + 1) == boss .. ">"
+	end
 	-- On Forever the first NPC is also the key. The released Council path
-	-- now opens Battalion. A list already containing the new Council path
-	-- uses 250080 for Battalion and must not move it a second time.
+	-- now opens Battalion. Check the whole list before moving any paths.
+	local shared, oldBattalion, newCouncil = hyjal .. 250080, hyjal .. 250081, hyjal .. 250082
 	local hyjalIDs = { [250080] = 250082, [250081] = 250080 }
-	local hasOldBattalion
+	local hasOldLayout
 	for _,entry in ipairs(shortcuts) do
-		if entry.path == hyjal .. 250082 then hyjalIDs[250080] = nil end
-		if entry.path == hyjal .. 250081 then hasOldBattalion = true end
+		local path = entry.path
+		if path == newCouncil or IsBelowBoss(path, newCouncil) then
+			hyjalIDs[250080] = nil
+		elseif path == oldBattalion or IsBelowBoss(path, oldBattalion) then
+			hasOldLayout = true
+		elseif IsBelowBoss(path, shared) then
+			-- A child of 250080 is evidence only if its full suffix exists
+			-- under exactly one of the two bosses in the current tree.
+			local battalion = FindShortcutPath(path)
+			local council = FindShortcutPath(newCouncil .. path:sub(#shared + 1))
+			if battalion and not council then hyjalIDs[250080] = nil end
+			if council and not battalion then hasOldLayout = true end
+		end
 	end
 	for before,after in pairs(hyjalIDs) do
 		moves[hyjal .. before] = hyjal .. after
@@ -383,7 +409,7 @@ local function UpgradeEncounterShortcuts(shortcuts)
 		if not path then return end
 		if moves[path] then return moves[path] end
 		for before,after in pairs(moves) do
-			if path:sub(1, #before + 1) == before .. ">" then
+			if IsBelowBoss(path, before) then
 				return after .. path:sub(#before + 1)
 			end
 		end
@@ -393,7 +419,7 @@ local function UpgradeEncounterShortcuts(shortcuts)
 		if entry.key == "npcID" and hyjalIDs[entry.id] and entry.path == hyjal .. entry.id then
 			-- A lone unversioned 250080 from a development build can be
 			-- indistinguishable from a released Council shortcut.
-			if entry.id == 250080 and not hasOldBattalion then
+			if entry.id == 250080 and not hasOldLayout then
 				app.print(ShortcutText("SHORTCUT_HYJAL_COUNCIL",
 					"Restored your Hyjal Summit shortcut to Council of Thorns. If you meant Time-Lost Battalion, add it again with Ctrl + Right Click."))
 			end
@@ -409,14 +435,16 @@ local function UpgradeEncounterShortcuts(shortcuts)
 		end
 	end
 end
-app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, accountWideData)
-	if not accountWideData.Shortcuts then accountWideData.Shortcuts = {} end
-	SavedShortcuts = accountWideData.Shortcuts
-	-- Mark empty lists too, before any new Battalion shortcut can be saved.
+-- Record the version only after the saved paths have been translated.
+PrepareShortcutPaths = function()
 	if not SavedShortcuts.encounterPathVersion then
 		UpgradeEncounterShortcuts(SavedShortcuts)
 		SavedShortcuts.encounterPathVersion = 1
 	end
+end
+app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, accountWideData)
+	if not accountWideData.Shortcuts then accountWideData.Shortcuts = {} end
+	SavedShortcuts = accountWideData.Shortcuts
 	LoadShortcutsExpanded()
 	BuildShortcuts()
 end)

@@ -332,10 +332,12 @@ local function loginWithBosses(data, setup, late)
 		row.encounterID = encounterID
 		return row
 	end
+	-- Progressive loading can deliver the account before any bosses exist.
+	-- Also exercise the reverse order with an already cached tree.
+	if not late then f.events.OnSavedVariablesAvailable({}, data) end
 	setup(add)
-	if late then f.api.Add(f.root) end
-	f.events.OnSavedVariablesAvailable({}, data)
-	if not late then f.api.Add(f.root) end
+	f.api.Add(f.root)
+	if late then f.events.OnSavedVariablesAvailable({}, data) end
 	return f.app, rows, f.root.g[1].g, f.printed
 end
 
@@ -345,6 +347,8 @@ local function addHyjal(add)
 	add(hyjal .. "npcID250080", "npcID", 250080, 3339)
 	add(hyjal .. "npcID250082", "npcID", 250082, 3347)
 	add(hyjal .. "npcID250080>itemID278498", "itemID", 278498)
+	add(hyjal .. "npcID250082>itemID278460", "itemID", 278460)
+	add(hyjal .. "npcID250082>itemID278506", "itemID", 278506)
 end
 for _,ids in ipairs({ { 250080 }, { 250081 }, { 250080, 250081 }, { 250081, 250080 } }) do
 	local data = { Shortcuts = { collapsed = true } }
@@ -368,6 +372,65 @@ for _,ids in ipairs({ { 250080 }, { 250081 }, { 250080, 250081 }, { 250081, 2500
 		end
 	end
 end
+
+-- A boss and a drop may come from different encounters. Restore both
+-- saved orders, then log in again with the opposite cache loading order.
+local function checkHyjalDrop(savedParent, itemID, expectedBoss, expectedParent)
+	local suffix = ">itemID" .. itemID
+	local bossPath = hyjal .. "npcID" .. expectedBoss
+	local itemPath = hyjal .. "npcID" .. expectedParent .. suffix
+	for _,itemFirst in ipairs({ false, true }) do
+		local boss = { path = hyjal .. "npcID250080", key = "npcID", id = 250080 }
+		local item = { path = hyjal .. "npcID" .. savedParent .. suffix, key = "itemID", id = itemID }
+		local data = { Shortcuts = itemFirst and { item, boss } or { boss, item } }
+		for _,late in ipairs({ itemFirst, not itemFirst }) do
+			local _, rows, copies, printed = loginWithBosses(data, addHyjal, late)
+			check(#printed == 0 and data.Shortcuts.encounterPathVersion == 1, "the drop resolves the Hyjal layout")
+			check(boss.id == expectedBoss and boss.path == bossPath and item.id == itemID and item.path == itemPath,
+				"preserve the boss and drop keys and locations for item " .. itemID)
+			check(#copies == 2 and copies[1].__shortcutSource == rows[data.Shortcuts[1].path]
+				and copies[2].__shortcutSource == rows[data.Shortcuts[2].path], "show both Hyjal sources in saved order")
+		end
+	end
+end
+-- A Council child proves that 250080 already means Battalion.
+checkHyjalDrop(250082, 278460, 250080, 250082)
+checkHyjalDrop(250082, 278506, 250080, 250082)
+-- When both paths use 250080, only the exclusive drop distinguishes them.
+checkHyjalDrop(250080, 278498, 250080, 250080)
+checkHyjalDrop(250080, 278460, 250082, 250082)
+checkHyjalDrop(250081, 278498, 250082, 250080)
+
+-- A longer NPC number, a missing drop and a drop shared between both
+-- bosses cannot identify the layout. The two item IDs are fixture-only.
+do
+	local data = { Shortcuts = {
+		{ path = hyjal .. "npcID250080", key = "npcID", id = 250080 },
+		{ path = hyjal .. "npcID2500820", key = "npcID", id = 2500820 },
+		{ path = hyjal .. "npcID250080>itemID41", key = "itemID", id = 41 },
+		{ path = hyjal .. "npcID250080>itemID42", key = "itemID", id = 42 },
+	} }
+	local _, rows, copies, printed = loginWithBosses(data, function(add)
+		addHyjal(add)
+		add(hyjal .. "npcID250080>itemID42", "itemID", 42)
+		add(hyjal .. "npcID250082>itemID42", "itemID", 42)
+	end)
+	check(#printed == 1 and copies[1].__shortcutSource == rows[hyjal .. "npcID250082"],
+		"retain the Council fallback when the other shortcuts are inconclusive")
+end
+
+-- An early click must compare against the migrated list. Otherwise the
+-- new Battalion shortcut would coexist with the old copy of the same boss.
+do
+	local f = fixture()
+	local data = { Shortcuts = { { path = hyjal .. "npcID250081", key = "npcID", id = 250081 } } }
+	f.events.OnSavedVariablesAvailable({}, data)
+	local instance = { hash = "instanceID2981", parent = { hash = "headerID-75", parent = f.root } }
+	local boss = { parent = instance, hash = "npcID250080", key = "npcID", npcID = 250080, text = "Battalion" }
+	check(f.app.ToggleShortcut(boss) and #data.Shortcuts == 0 and data.Shortcuts.encounterPathVersion == 1,
+		"remove the old Battalion shortcut before the Main list header exists")
+end
+
 do
 	local data = {}
 	local app, rows = loginWithBosses(data, addHyjal)
