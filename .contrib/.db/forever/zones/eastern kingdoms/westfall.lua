@@ -684,6 +684,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTFALL, {
 				coord = { 55.6, 47.5, MAP.WESTFALL },
 				races = ALLIANCE_ONLY,
 				lvl = 14,
+				groups = {
+					objective(1, {	-- Escort the Defias Traitor to discover where VanCleef is hiding
+						provider = { "n", 467 },	-- The Defias Traitor
+					}),
+				},
 			}),
 			q(64, {	-- The Forgotten Heirloom
 				qg = 237,	-- Farmer Furlbrow

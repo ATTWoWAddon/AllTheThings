@@ -473,6 +473,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 				coord = { 63.8, 60.8, MAP.SEARING_GORGE },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- Dorius Escort
+						provider = { "n", 8284 },	-- Dorius Stonetender
+					}),
+				},
 			}),
 			q(3368, {	-- Suntara Stones (2/2)
 				description = "The Singed Letter will be on the ground after you finish escorting Dorius Stonetender.",

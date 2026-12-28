@@ -232,6 +232,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 				},
 				lvl = 30,
 				groups = {
+					objective(1, {	-- Escort Galen out of the Fallow Sanctuary
+						provider = { "n", 5391 },	-- Galen Goodward
+					}),
 					i(6828),	-- Visionary Buckler
 				},
 			}),
@@ -552,7 +555,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
-				-- TODO: Escort Father Tuttle to The Harborage (turned in to Magtoor); Wowhead has no IDs for the escort yet.
+				groups = {
+					objective(1, {	-- Escort Father Tuttle to The Harborage
+						provider = { "n", 255597 },	-- Father Tuttle
+					}),
+				},
 			}),
 			q(1422, {	-- Threat From the Sea (1/3)
 				sourceQuest = 699,	-- Lack of Surplus (2/2)

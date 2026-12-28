@@ -175,6 +175,9 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 				races = ALLIANCE_ONLY,
 				lvl = 49,
 				groups = {
+					objective(1, {	-- Help Arei get to Safety
+						provider = { "n", 9598 },	-- Arei
+					}),
 					i(11873),	-- Ethereal Mist Cape
 					i(11874),	-- Clouddrift Mantle
 				},
@@ -910,6 +913,11 @@ maproot(MAP.KALIMDOR, MAP.FELWOOD, {
 				qg = 11016,	-- Captured Arko'narin
 				coord = { 36.2, 55.4, MAP.FELWOOD },
 				lvl = 49,
+				groups = {
+					objective(1, {	-- Protect Arko'narin out of Shadow Hold
+						provider = { "n", 11016 },	-- Captured Arko'narin
+					}),
+				},
 			}),
 			q(5204, {	-- Retribution of the Light
 				sourceQuest = 5203,	-- Rescue from Jaedenar

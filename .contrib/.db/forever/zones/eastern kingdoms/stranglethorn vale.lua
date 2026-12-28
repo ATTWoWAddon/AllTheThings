@@ -2359,6 +2359,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 				coord = { 23.4, 12.6, MAP.STRANGLETHORN_VALE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 30,
+				groups = {
+					objective(1, {	-- Escort Zimmix Sputterspark to safety
+						provider = { "n", 268992 },	-- Zimmix Sputterspark
+					}),
+				},
 			}),
 		}),
 		n(RARES, {

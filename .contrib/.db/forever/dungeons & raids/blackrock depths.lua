@@ -341,6 +341,9 @@ instanceroot(228, {	-- Blackrock Depths
 				races = ALLIANCE_ONLY,
 				lvl = 50,
 				groups = {
+					objective(1, {	-- Jail Break!
+						provider = { "n", 9023 },	-- Marshal Windsor
+					}),
 					i(12061),	-- Blade of Reckoning
 					i(12062),	-- Skilled Fighting Blade
 					i(12065),	-- Ward of the Elements
@@ -805,6 +808,11 @@ instanceroot(228, {	-- Blackrock Depths
 				qg = 9020,	-- Commander Gor'shak <Kargath Expeditionary Force>
 				races = HORDE_ONLY,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- Survive the Onslaught
+						provider = { "n", 9020 },	-- Commander Gor'shak <Kargath Expeditionary Force>
+					}),
+				},
 			}),
 			q(4001, {	-- What Is Going On? (2/2)
 				sourceQuest = 3982,	-- What Is Going On? (1/2)

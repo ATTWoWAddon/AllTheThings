@@ -504,6 +504,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ARATHI_HIGHLANDS, {
 				coord = { 60.2, 53.8, MAP.ARATHI_HIGHLANDS },
 				races = ALLIANCE_ONLY,
 				lvl = 30,
+				groups = {
+					objective(1, {	-- Protect Kinelory
+						provider = { "n", 2713 },	-- Kinelory
+					}),
+				},
 			}),
 			q(661, {	-- Hints of a New Plague? (5/5)
 				sourceQuest = 660,	-- Hints of a New Plague? (4/5)

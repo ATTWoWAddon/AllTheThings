@@ -1216,6 +1216,9 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 				races = ALLIANCE_ONLY,
 				lvl = 7,
 				groups = {
+					objective(1, {	-- Lead Mist safely to Sentinel Arynia Cloudsbreak
+						provider = { "n", 3568 },	-- Mist
+					}),
 					i(5590),	-- Cord Bracers
 					i(5593),	-- Crag Buckler
 					i(5618),	-- Scout's Cloak

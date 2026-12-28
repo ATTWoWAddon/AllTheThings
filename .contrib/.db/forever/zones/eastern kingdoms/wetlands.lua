@@ -825,6 +825,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				races = ALLIANCE_ONLY,
 				lvl = 27,
+				groups = {
+					objective(1, {	-- Escort the fire elemental out of Dun Modr
+						provider = { "n", 271481 },	-- Captive Fire Elemental
+					}),
+				},
 			}),
 			q(98197, {	-- Spoils of War
 				qg = 2086,	-- Valstag Ironjaw

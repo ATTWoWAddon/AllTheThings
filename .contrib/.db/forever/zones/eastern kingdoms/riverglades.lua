@@ -1373,6 +1373,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 				races = HORDE_ONLY,
 				lvl = 36,
 				groups = {
+					objective(1, {	-- Help Jom-jom reach Bolder'ok
+						provider = { "n", 258048 },	-- Jom-jom
+					}),
 					i(274955),	-- Clobrok's Block Rock
 					i(274952),	-- Jom-jom's Gabbar
 				},

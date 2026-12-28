@@ -77,6 +77,12 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 				coord = { 52.0, 50.0, MAP.UNGORO_CRATER },
 				lvl = 50,
 				groups = {
+					objective(1, {	-- Escort Ringo to Spraggle Frock at Marshal's Refuge
+						providers = {
+							{ "n",  9999 },	-- Ringo
+							{ "i", 11804 },	-- Spraggle's Canteen
+						},
+					}),
 					i(11910),	-- Bejeweled Legguards
 					i(11911),	-- Treetop Leggings
 					i(11913),	-- Clayridge Helm
@@ -196,6 +202,11 @@ maproot(MAP.KALIMDOR, MAP.UNGORO_CRATER, {
 				qg = 9623,	-- A-Me 01
 				coord = { 67.6, 16.8, MAP.UNGORO_CRATER },
 				lvl = 48,
+				groups = {
+					objective(1, {	-- Protect A-Me 01 until you reach Karna Remtravel
+						provider = { "n", 9623 },	-- A-Me 01
+					}),
+				},
 			}),
 			q(4385, {	-- Crystal Charge
 				sourceQuest = 4321,	-- Making Sense of It

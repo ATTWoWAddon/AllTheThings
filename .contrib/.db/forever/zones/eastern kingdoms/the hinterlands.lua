@@ -390,6 +390,9 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				coord = { 49.4, 37.6, MAP.THE_HINTERLANDS },
 				lvl = 43,
 				groups = {
+					objective(1, {	-- Escort OOX-09/HL to the shoreline beyond Overlook Cliff
+						provider = { "n", 7806 },	-- Homing Robot OOX-09/HL
+					}),
 					i(270101, {	-- Gnomish Floatation Device
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
@@ -465,6 +468,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				coord = { 30.6, 47.0, MAP.THE_HINTERLANDS },
 				races = HORDE_ONLY,
 				lvl = 42,
+				groups = {
+					objective(1, {	-- Escort Rin'ji to safety
+						provider = { "n", 7780 },	-- Rin'ji <Witherbark Troll>
+					}),
+				},
 			}),
 			q(2782, {	-- Rin'ji's Secret
 				sourceQuest = 2742,	-- Rin'ji is Trapped!

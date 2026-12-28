@@ -353,6 +353,11 @@ maproot(MAP.KALIMDOR, MAP.WINTERSPRING, {
 				coord = { 63.0, 59.4, MAP.WINTERSPRING },
 				races = ALLIANCE_ONLY,
 				lvl = 52,
+				groups = {
+					objective(1, {	-- Discover the secret of the Altar of Elune
+						provider = { "n", 10300 },	-- Ranshalla
+					}),
+				},
 			}),
 			q(4882, {	-- Guarding Secrets (1/2)
 				sourceQuest = 4741,	-- Wild Guardians (2/3)

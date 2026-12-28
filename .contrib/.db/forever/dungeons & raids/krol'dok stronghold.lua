@@ -122,6 +122,9 @@ instanceroot(3039, {	-- Krol'dok Stronghold
 				races = ALLIANCE_ONLY,
 				lvl = 40,
 				groups = {
+					objective(1, {	-- Escort Marcus Tilwell to safety
+						provider = { "n", 259253 },	-- Marcus Tilwell
+					}),
 					i(279851),	-- TODO: Item name not known yet.
 					i(279929),	-- TODO: Item name not known yet.
 				},

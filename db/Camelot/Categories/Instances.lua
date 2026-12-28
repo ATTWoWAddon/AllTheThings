@@ -1637,6 +1637,7 @@ s(160445,12114,{f=5,loc=44}),
 s(160446,12115,{f=7,loc=45}),
 s(160444,12113,{f=3})}}),
 q(4322,{lvl=50,qg=9023,r=2,sourceQuest=4282,g={
+qo(1,{providers={{"n",9023}}}),
 s(160428,12061,{f=25}),
 s(160429,12062,{f=20}),
 i(12065,{f=53})}}),
@@ -1731,7 +1732,8 @@ q(4223,{coords=14330249004440,lvl=48,qg=344,r=2,sourceQuest=4186}),
 q(4224,{coords=14280847406902,lvl=48,qg=9560,r=2,sourceQuest=4223,g={
 qo(1,{coords=14280650002380,providers={{"n",9563}}})}}),
 q(4133,{coords=14580501006800,isBreadcrumb=1,lvl=50,nextQuests={4134},qg=5204,r=1}),
-q(3982,{lvl=48,qg=9020,r=1,sourceQuest=3981}),
+q(3982,{lvl=48,qg=9020,r=1,sourceQuest=3981,g={
+qo(1,{providers={{"n",9020}}})}}),
 q(4001,{lvl=48,qg=9020,r=1,sourceQuest=3982,g={
 qo(1,{providers={{"n",9021}}})}}),
 q(4324,{coords=14460670002400,isBreadcrumb=1,lvl=48,nextQuests={4136},qg=9706})}),
@@ -2982,6 +2984,7 @@ s(159394,9485,{crs={6206,6207,6212,6220,6223,6226,6227,6230,6232,6233,6234,6329,
 i(9279,{b=1,description="This can be looted from creatures outside of the instance.",rwp=50004})}),
 h(-45,{
 q(2904,{lvl=20,maps={1434},qg=7850,g={
+qo(1,{providers={{"n",7850}}}),
 s(159421,9536,{f=4,loc=41}),
 s(159420,9535,{f=6,loc=43}),
 s(304894,270042,{awp=16001,b=1,f=5,loc=43})}}),
@@ -3186,6 +3189,7 @@ i(267089,{b=1,spellID=3366})}}),
 q(94980,{lvl=38,qs=267138,r=2}),
 q(94973,{lvl=38,qs=267137,r=1}),
 q(94969,{lvl=40,r=2,u=1,g={
+qo(1,{providers={{"n",259253}}}),
 s(311695,279851,{f=5,loc=42,spellID=1319427}),
 s(311696,279929,{f=6,loc=40,spellID=1319426})}}),
 q(95056,{lvl=40,r=1,u=1,g={
@@ -3291,6 +3295,7 @@ i(17764,{b=1,crs={12242,13739},description="Maraudos is located inside the purpl
 i(17765,{b=1,crs={12243,13738},description="Veng is located inside the orange path of Maraudon, wandering by the end of the path.\n\nTo attack him, use the Amulet of Spirits that you got from The Nameless Prophet.",spellID=21957}),
 i(17774,{f=53,spellID=21969})}}),
 q(7046,{lvl=41,qg=13716,sourceQuest=7044,g={
+qo(1,{providers={{"n",13716}}}),
 i(17191,{b=1,description="This item is used to open the portal to the Inner Falls just after Celebras the Cursed in Maraudon.",spellID=21127})}}),
 q(7028,{coords=14430622003960,lvl=41,qg=13656,g={
 qo(1,{providers={{"i",17684}}}),
@@ -3433,6 +3438,7 @@ s(160191,10823,{f=25}),
 i(10824,{f=51}),
 i(270081,{awp=16001,b=1,f=52})}}),
 q(3525,{lvl=32,providers={{"o",152097}},qg=8516,sourceQuest=3523,g={
+qo(1,{providers={{"n",8516}}}),
 i(10710,{f=52})}}),
 q(3523,{lvl=32,qg=8516,qi=10682}),
 q(96773,{awp=16001,coords=14160154007380,lvl=34,qg=20735,r=2,g={
@@ -3518,6 +3524,7 @@ s(158671,6742,{f=6,loc=45}),
 s(157107,3041,{f=31,lvl=26}),
 s(308676,274084,{awp=16001,b=1,f=31})}}),
 q(1144,{lvl=22,qg=4508,g={
+qo(1,{providers={{"n",4508}}}),
 i(6748,{f=52}),
 i(6750,{f=52}),
 i(6749,{f=52}),
@@ -4183,6 +4190,7 @@ qo(1,{cost={{"i",13180,5}}}),
 s(160898,13216,{f=4,loc=40}),
 i(13217,{f=52})}}),
 q(5944,{coords=14220420001480,lvl=52,qg=1842,sourceQuest=5862,g={
+qo(1,{providers={{"n",1842}}}),
 s(162314,15418,{f=24}),
 i(15411,{f=51}),
 s(162315,15421,{f=3}),
@@ -4777,7 +4785,10 @@ qo(1,{providers={{"i",3628}}}),
 s(157029,2906,{f=6,loc=46}),
 s(156577,2033,{f=5,loc=47}),
 s(304883,270029,{awp=16001,b=1,f=4,loc=44})}}),
-q(387,{coords=14530516006940,lvl=22,qg=1719,r=2}),
+q(387,{coords=14530516006940,lvl=22,qg=1719,r=2,g={
+qo(1,{providers={{"n",1706}}}),
+qo(2,{providers={{"n",1711}}}),
+qo(3,{providers={{"n",1715}}})}}),
 q(388,{coords=14530766006040,lvl=22,qg=1721,r=2,g={
 qo(1,{crs={1663,1706,1707,1708,1711,1715,1716,1720},providers={{"i",2909}}})}}),
 q(378,{coords=14370498001820,lvl=25,qg=1074,r=2,sourceQuest=303,g={

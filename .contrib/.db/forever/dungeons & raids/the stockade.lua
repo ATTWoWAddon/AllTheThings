@@ -41,6 +41,17 @@ instanceroot(238, {	-- The Stockade
 				coord = { 51.6, 69.4, MAP.STORMWIND_CITY },
 				races = ALLIANCE_ONLY,
 				lvl = 22,
+				groups = {
+					objective(1, {	-- 0/10 Defias Prisoner slain
+						provider = { "n", 1706 },	-- Defias Prisoner
+					}),
+					objective(2, {	-- 0/8 Defias Convict slain
+						provider = { "n", 1711 },	-- Defias Convict
+					}),
+					objective(3, {	-- 0/8 Defias Insurgent slain
+						provider = { "n", 1715 },	-- Defias Insurgent
+					}),
+				},
 			}),
 			q(388, {	-- The Color of Blood
 				qg = 1721,	-- Nikova Raskol

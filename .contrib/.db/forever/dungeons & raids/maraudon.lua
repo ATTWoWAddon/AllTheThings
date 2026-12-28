@@ -197,6 +197,9 @@ instanceroot(232, {	-- Maraudon
 				qg = 13716,	-- Celebras the Redeemed
 				lvl = 41,
 				groups = {
+					objective(1, {	-- Create the Scepter of Celebras
+						provider = { "n", 13716 },	-- Celebras the Redeemed
+					}),
 					i(17191, {	-- Scepter of Celebras
 						description = "This item is used to open the portal to the Inner Falls just after Celebras the Cursed in Maraudon.",
 					}),

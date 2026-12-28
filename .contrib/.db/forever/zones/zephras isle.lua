@@ -1846,6 +1846,13 @@ maproot(MAP.ZEPHRAS_ISLE, {
 				qg = 252476,	-- Talaanis Shadowsong
 				coord = { 66.2, 76.6, MAP.ZEPHRAS_ISLE },
 				lvl = 6,
+				groups = {
+					objective(1),	-- Find the secluded house in Shen'dar Highlands
+					objective(2, {	-- Find the Al'Aketh Turncoat
+						provider = { "n", 253372 },	-- Dead Cultist
+						coord = { 56.0, 58.8, MAP.ZEPHRAS_ISLE },
+					}),
+				},
 			}),
 			q(92532, {	-- The Warrior's Path
 				sourceQuest = 92461,	-- Harmony in Balance

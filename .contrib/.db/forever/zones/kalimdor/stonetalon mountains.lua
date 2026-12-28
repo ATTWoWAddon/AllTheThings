@@ -571,6 +571,11 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 				coord = { 73.51, 85.68, MAP.STONETALON_MOUNTAINS },
 				races = HORDE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- Kaya Escorted to Camp Aparaje
+						provider = { "n", 11856 },	-- Kaya Flathoof
+					}),
+				},
 			}),
 			q(1081, {	-- Reception from Tyrande
 				sourceQuest = 1082,	-- Update for Sentinel Thenysil

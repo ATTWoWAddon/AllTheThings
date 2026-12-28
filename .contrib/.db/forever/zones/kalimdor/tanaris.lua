@@ -762,6 +762,9 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				coord = { 60.2, 64.6, MAP.TANARIS },
 				lvl = 43,
 				groups = {
+					objective(1, {	-- Escort OOX-17/TN to Steamwheedle Port
+						provider = { "n", 7784 },	-- Homing Robot OOX-17/TN
+					}),
 					i(9643),	-- Optomatic Deflector
 					i(270102, {	-- Projectile Redirectors
 						timeline = { TIMELINE.ADDED_1_60_1 },

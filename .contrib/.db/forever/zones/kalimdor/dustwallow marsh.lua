@@ -651,6 +651,9 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				races = HORDE_ONLY,
 				lvl = 30,
 				groups = {
+					objective(1, {	-- Question Reethe with Ogron
+						provider = { "n", 4983 },	-- Ogron
+					}),
 					i(6797),	-- Eyepoker
 					i(6798),	-- Blasting Hackbut
 				},
@@ -727,6 +730,11 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				coord = { 46.9, 17.5, MAP.DUSTWALLOW_MARSH },
 				lvl = 30,
 				sym = {{ "select", "itemID", 3825 }},	-- Elixir of Lesser Fortitude
+				groups = {
+					objective(1, {	-- Help Stinky find Bogbean Leaves
+						provider = { "n", 4880 },	-- "Stinky" Ignatz
+					}),
+				},
 			},
 			q(1284, {	-- Suspicious Hoofprints [A]
 				providers = {
