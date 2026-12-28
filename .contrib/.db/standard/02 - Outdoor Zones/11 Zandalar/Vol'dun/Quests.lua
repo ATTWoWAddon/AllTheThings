@@ -934,7 +934,7 @@ maproot(ZANDALAR, VOLDUN, {
 			}),
 			q(56250, {	-- I Am the Trashmaster
 				description = "You need to get Trashmaster's Mantle from K.U.-J.0. boss in Mechagon for this quest.",
-				-- sourceQuests = { },
+				sourceQuest = 51145,	-- Curse of Jani
 				provider = { "n", 136559 },	-- Jani <Loa of Scavengers>
 				coord = { 36.2, 36.8, VOLDUN },
 				races = ALLIANCE_ONLY,

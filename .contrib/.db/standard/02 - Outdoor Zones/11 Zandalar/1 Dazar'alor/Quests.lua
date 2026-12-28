@@ -602,7 +602,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 			}),
 			q(56249, {	-- I Am the Trashmaster
 				description = "You need to get Trashmaster's Mantle from K.U.-J.0. boss in Mechagon for this quest.",
-				-- sourceQuests = { },
+				sourceQuest = 47442,	-- Curse of Jani
 				provider = { "n", 126334 },	-- Jani <Loa of Scavengers>
 				coord = { 35.3, 7.70, DAZARALOR },
 				races = HORDE_ONLY,
