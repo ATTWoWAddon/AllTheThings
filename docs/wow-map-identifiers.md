@@ -1832,7 +1832,7 @@ used above.
 [swap-categories]: https://github.com/ATTWoWAddon/AllTheThings/tree/f12031290806659d5ffc3af056cb3216a3dcb954/db/Standard/Categories
 [swap-journal]: https://wago.tools/db2/JournalInstance/csv?build=12.1.7.71586
 [swap-spire]: https://github.com/ATTWoWAddon/AllTheThings/blob/f12031290806659d5ffc3af056cb3216a3dcb954/db/Standard/Categories/Instances.lua#L4970
-[swap-shortcut]: ../src/UI/Windows/Prime.lua#L312-L324
+[swap-shortcut]: ../src/UI/Windows/Prime.lua#L320-L332
 [swap-path]: ../src/Cache.lua#L432-L458
 [swap-root]: ../.contrib/.db/shared/functions/Shortcuts.lua#L3602-L3607
 [swap-search]: ../src/UI/Windows/Attunements.lua#L183-L206
