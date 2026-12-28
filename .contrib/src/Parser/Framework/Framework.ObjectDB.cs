@@ -63,11 +63,16 @@ namespace ATT
 			// primary tag is unambiguous. They cannot replace the primary tag.
 			string target = flavor == "Retail" ? "RETAIL" : phase;
 			var tags = PreProcessorTags;
-			if (flavor != null && tags.Contains(target) && tags.All(tag => IsObjectDBTagCompatible(tag, target)))
+			// ANYCLASSIC controls both the phase cap and Lua conditions. Checking
+			// only the tags that are present would miss a Classic overlay without it.
+			bool matchesFamily = tags.Contains("ANYCLASSIC") == (target != "RETAIL");
+			if (flavor != null && matchesFamily && tags.Contains(target) &&
+				tags.All(tag => IsObjectDBTagCompatible(tag, target)))
 				return flavor;
 
 			int[] patch = Config["DataPatch"];
-			throw new InvalidDataException($"UseObjectDBTsv requires one supported build. " +
+			string hint = flavor != null && !matchesFamily ? "Set ANYCLASSIC for Classic builds only. " : "";
+			throw new InvalidDataException("UseObjectDBTsv requires one supported build. " + hint +
 				$"db-relative='{folder}', DataPhase='{phase}', DataPatch=[{string.Join(",", patch ?? Array.Empty<int>())}], " +
 				$"PreProcessorTags=[{string.Join(", ", tags)}].");
 		}
@@ -83,7 +88,6 @@ namespace ATT
 			return tag switch
 			{
 				"RETAIL" or "PTR" or "PTR2" or "BETA" or "TALEBOUND" => false,
-				"ANYCLASSIC" => target != "RETAIL",
 				"CLASSIC" => target is "FOREVER" or "SEASON_OF_DISCOVERY",
 				"CLASSICERA" => target == "CLASSIC",
 				"SEASON_OF_MASTERY" => target == "SEASON_OF_DISCOVERY",

@@ -1,7 +1,7 @@
 ﻿#Requires -Version 5.1
 <#
 .SYNOPSIS
-Checks opt-in ObjectDB TSV selection, merge, export and startup errors.
+Checks ObjectDB TSV selection, merge, export, diagnostics and process exit codes.
 .EXAMPLE
 .\ObjectDBTsvIntegration.Tests.ps1 -ParserPath ..\..\..\.tools\Parser.exe
 .NOTES
@@ -34,6 +34,73 @@ function Invoke-FixtureProcess([string] $Path, [string[]] $Arguments, [string] $
 		$process.WaitForExit()
 		return $process.ExitCode
 	} finally { $process.Dispose() }
+}
+
+# Exercise Main in a fresh process and output directory for every combination.
+# The C# export tests alone cannot detect a failure hidden by the exit code.
+function Test-ObjectDBBuilds([string] $Parser, [string] $Root, [string] $TsvFile) {
+	$tools = [IO.Directory]::CreateDirectory((Join-Path $Root '.contrib/.tools')).FullName
+	$raw = [IO.Directory]::CreateDirectory((Join-Path $Root '.contrib/.raw/ObjectDB')).FullName
+	$base = [IO.Directory]::CreateDirectory((Join-Path $Root '.contrib/.db/shared/.config')).FullName
+	$shared = [IO.Directory]::CreateDirectory((Join-Path $Root '.contrib/.db/fixture')).FullName
+	$data = [IO.Directory]::CreateDirectory((Join-Path $Root '.contrib/.db/standard')).FullName
+
+	# A custom shared directory needs no shard store. Reuse the C# fixture's
+	# TSV, where object 101 has a German name that only enabled builds export.
+	Copy-Item -LiteralPath $TsvFile -Destination $raw
+	Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'ObjectDBTsvIntegration.Fixture.lua') -Destination $shared
+	[IO.File]::WriteAllText((Join-Path $base 'root.config'), '{"shared-data":"../.db/fixture","root-data":"../.db/standard","SINGULAR_PLURAL_FIELDS_LONG":{},"IgnoreWowheadRetrieval":true}')
+	$log = Join-Path $Root 'parser.log'
+
+	# Change only the middle record. A logged diagnostic without an exception
+	# remains recoverable under IGNORE_ERRORS, unlike an aborted merge or export.
+	$cases = @(
+		@{ Name = 'valid'; Lua = ''; Expected = '' }
+		@{ Name = 'type'; Lua = 'GlobalDBs.ObjectDB[102].text.tw = 123'; Expected = 'ObjectDB[102].text.tw must be a string' }
+		@{ Name = 'key'; Lua = 'GlobalDBs.ObjectDB[102].text.zhTW = "Typo"'; Expected = 'ObjectDB[102].text.zhTW is not a supported locale' }
+		@{ Name = 'logged'; Lua = 'print("ERROR: fixture diagnostic")'; Expected = 'fixture diagnostic' }
+	)
+	foreach ($enabled in $false, $true) {
+		foreach ($ignore in $false, $true) {
+			$tags = @('RETAIL')
+			if ($ignore) { $tags += 'IGNORE_ERRORS' }
+			foreach ($case in $cases) {
+				$name = "$($case.Name)-tsv-$enabled-ignore-$ignore"
+				$settings = @{
+					'root-addon' = "../../$name"
+					'db-relative' = 'Standard/'
+					DataPhase = 'MID'
+					DataPatch = @(12, 0, 0, 1)
+					PreProcessorTags = $tags
+					UseObjectDBTsv = $enabled
+				}
+				[IO.File]::WriteAllText((Join-Path $tools 'target.config'), (ConvertTo-Json $settings -Compress))
+				[IO.File]::WriteAllText((Join-Path $data 'change.lua'), $case.Lua)
+				$code = Invoke-FixtureProcess $Parser @('auto', 'config=target.config') $tools $log
+				$message = [IO.File]::ReadAllText($log)
+				$output = Join-Path $Root "$name/db"
+				if ($case.Expected -and !$message.Contains($case.Expected)) { throw "$name missing diagnostic. $message" }
+
+				if ($case.Name -in 'type', 'key' -or ($case.Name -eq 'logged' -and !$ignore)) {
+					# A failed build may create an empty output directory during startup.
+					if ($code -eq 0 -or ((Test-Path -LiteralPath $output) -and
+						(Get-ChildItem -LiteralPath $output -File -Recurse))) {
+						throw "$name should fail without exporting files (exit $code). $message"
+					}
+					continue
+				}
+
+				if ($code -ne 0) { throw "$name failed (exit $code). $message" }
+				$names = [IO.File]::ReadAllText((Join-Path $output 'Standard/NameDB.lua'))
+				$de = [IO.File]::ReadAllText((Join-Path $output 'Standard/Locales/deDE.lua'))
+				if (!$names.Contains('[101] = "First Lua"') -or !$names.Contains('[102] = "Middle Lua"') -or
+					!$names.Contains('[103] = "Last Lua"') -or $de.Contains('[101] = "Tor"') -ne $enabled) {
+					throw "$name did not preserve all Lua names and the expected TSV translation."
+				}
+			}
+		}
+	}
+	Write-Host 'ObjectDB merge and export exit codes passed with TSV and IGNORE_ERRORS on and off.'
 }
 
 # Isolate the compiled host, binding redirects and every writable output from the checkout.
@@ -75,6 +142,9 @@ try {
 		Write-Host 'Lua 5.1 unavailable. Skipping the interpreter round trip.'
 	}
 
+	$inputFile = Join-Path $fixture 'data/.contrib/.raw/ObjectDB/Retail - ObjectDB.tsv'
+	Test-ObjectDBBuilds $parserCopy (Join-Path $fixture 'cli') $inputFile
+
 	# Run the real entry point with a corrupt last row. IGNORE_ERRORS must not
 	# turn a missing required input into a successful or partially written build.
 	$tools = [IO.Directory]::CreateDirectory((Join-Path $fixture 'bad/.contrib/.tools')).FullName
@@ -82,7 +152,6 @@ try {
 	$base = [IO.Directory]::CreateDirectory((Join-Path $fixture 'bad/.contrib/.db/shared/.config')).FullName
 	[IO.File]::WriteAllText((Join-Path $base 'root.config'), '{"SINGULAR_PLURAL_FIELDS_LONG":{},"IgnoreWowheadRetrieval":true}')
 	[IO.File]::WriteAllText((Join-Path $tools 'target.config'), '{"UseObjectDBTsv":true,"db-relative":"Standard/","PreProcessorTags":["RETAIL","IGNORE_ERRORS"],"DataPhase":"MID","DataPatch":[12,0,0,1]}')
-	$inputFile = Join-Path $fixture 'data/.contrib/.raw/ObjectDB/Retail - ObjectDB.tsv'
 	$firstRows = [IO.File]::ReadAllLines($inputFile)[0..1]
 	$badFile = Join-Path $raw 'Retail - ObjectDB.tsv'
 	[IO.File]::WriteAllText($badFile, (($firstRows + $firstRows[1]) -join [char]10) + [char]10)

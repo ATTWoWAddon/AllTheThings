@@ -38,11 +38,15 @@ Parser.exe auto config="%TEMP%\retail-tsv.config"
 
 The final build settings select exactly one export. Classic Era and Season of Discovery share `Classic`. Live Retail, Burning Crusade, Wrath, Cataclysm, Mists and Forever each use their own file. PTR, PTR2, Beta, Talebound and ambiguous or unsupported targets stop an opted-in build before output. A missing or malformed file also stops the build. Set `UseObjectDBTsv` to `false` to override an inherited opt-in.
 
-Keep the target's `db-relative`, `DataPhase`, `DataPatch` and `PreProcessorTags` together. An overlay that omits `DataPatch` inherits the base version. The Parser accepts both `[12,1,7,71319]` and `[120107]` for Midnight and checks the parsed major version for every target. Classic Era, Season of Discovery and Forever all use major version 1, with different phases and tags. Flags such as `CLASSICERA`, `CLASSIC_ANNIVERSARY`, `CAMELOT` and `MOP_BEFORE_SOO` can change which Lua data runs. Mixing these flags into a different target stops selection before the file opens, even with `IGNORE_ERRORS`.
+Keep the target's `db-relative`, `DataPhase`, `DataPatch` and `PreProcessorTags` together. An overlay that omits `DataPatch` inherits the base version. The Parser accepts both `[12,1,7,71319]` and `[120107]` for Midnight and checks the parsed major version for every target. Classic Era, Season of Discovery and Forever all use major version 1, with different phases and tags.
+
+When TSV is enabled, include `ANYCLASSIC` alongside the primary tag for all seven Classic targets, including Forever. Omit it for Retail. This tag controls the phase limit and which Lua conditions run. Keep edition flags such as `CLASSICERA`, `CLASSIC_ANNIVERSARY`, `CAMELOT` and `MOP_BEFORE_SOO` on their own targets. Conflicting settings stop selection before the file opens, even with `IGNORE_ERRORS`.
 
 Each nonempty TSV field supplies a literal name. The final Lua record overrides the locales it supplies, including explicit empty strings. A single Lua `text` string sets English. An empty `text = {}` supplies no names. A Lua API expression for English still handles all client languages. Identically spelled TSV names stay literal even when the parent locale uses a Lua expression, an escape such as `\t` or a quoted name with outer brackets.
 
 Use the [short locale keys](../.contrib/.db/shared/constants/Parser%20Setup%20Data/SUPPORTED_LOCALES.lua) in Lua. For example, use `tw` for Traditional Chinese. If a referenced name would export an unsupported key, the Parser identifies the field, such as `ObjectDB[201].text.zhTW`. The `color` and `readable` fields inside `text` are metadata.
+
+With TSV on or off, a malformed name that interrupts the final Lua database merge stops the build before export. A failed merge or export returns a nonzero exit code even with `IGNORE_ERRORS`. That flag still allows a build to finish after a recoverable diagnostic.
 
 An object can rely on inherited labels to distinguish steps, numbered objects or colored names. Set `ignoretsv = true` on the Lua object, alongside `text`, to keep its Lua names and the usual client inheritance. For example, a missing `tw` can then inherit `cn`, and a missing `mx` can inherit `es`. This setting only controls the local TSV source. The separate `ignorewowhead` flag controls network retrieval.
 

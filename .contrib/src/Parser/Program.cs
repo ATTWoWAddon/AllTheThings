@@ -10,6 +10,10 @@ using System.Text;
 
 namespace ATT
 {
+	/// <summary>
+	/// Load, merge and export one configured database. A failed final merge
+	/// or export is fatal even when IGNORE_ERRORS allows logged diagnostics.
+	/// </summary>
 	class Program
 	{
 		private static bool _Errored;
@@ -797,18 +801,17 @@ namespace ATT
 				}
 				while (!Framework.Automated);
 
-				// finally load in any Global Databases which were part of prior parsed files so that we only have to load & parse them one time
+				// Merge the shared databases once, after Lua post-processing.
+				// Propagate exceptions so Process and Export never see a partially
+				// merged ObjectDB, even when IGNORE_ERRORS is set.
 				try
 				{
 					Framework.Merge(lua.GetTable("GlobalDBs"));
 				}
-				catch (Exception e)
+				finally
 				{
-					Framework.LogException(e);
-					Framework.WaitForUser();
+					lua.Close();
 				}
-
-				lua.Close();
 
 				// Step 5: Prevent further database execution until errors are resolved.
 				if (Errored && Framework.Automated)
@@ -882,6 +885,8 @@ namespace ATT
 				Framework.LogException(e);
 				Trace.WriteLine("-- Exception encountered during Parse. Please fix them to allow exporting addon DB properly.");
 				Framework.WaitForUser("Press any key to close...");
+				// Returning ErrorCode here would let IGNORE_ERRORS hide the abort.
+				return -1;
 			}
 
 			return ErrorCode;

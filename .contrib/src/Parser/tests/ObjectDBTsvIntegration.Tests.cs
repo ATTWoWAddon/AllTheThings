@@ -68,11 +68,17 @@ internal static class ObjectDBTsvIntegrationTests
 		Framework.ApplyConfigSettings();
 	}
 
-	/** @brief A load failure must retain the diagnostic and publish neither the good prefix nor a file. */
+	/** @brief Check a failed load against the fixture's normal TSV directory. */
 	private static void Reject<T>(params string[] details) where T : Exception
 	{
+		RejectFrom<T>(Source, details);
+	}
+
+	/** @brief A load failure must retain the diagnostic and publish neither the good prefix nor a file. */
+	private static void RejectFrom<T>(string directory, params string[] details) where T : Exception
+	{
 		var before = Objects;
-		try { Load(Source); }
+		try { Load(directory); }
 		catch (T ex)
 		{
 			foreach (string detail in details) Check(ex.Message.Contains(detail), ex.Message);
@@ -131,6 +137,19 @@ internal static class ObjectDBTsvIntegrationTests
 		target["PreProcessorTags"] = tags.Where(tag => tag != phase).ToArray();
 		Configure(Framework.ToJSON(target), true);
 		Reject<InvalidDataException>(folder, phase);
+
+		// Keep the primary tag but omit ANYCLASSIC. Selection must fail before
+		// opening the missing file, even when ordinary diagnostics are ignored.
+		foreach (string suffix in new[] { "", " IGNORE_ERRORS" })
+		{
+			target["PreProcessorTags"] = (flags + suffix).Split(' ');
+			string overlay = Framework.ToJSON(target);
+			Configure(overlay, true);
+			RejectFrom<InvalidDataException>("missing", "UseObjectDBTsv", folder, phase, "ANYCLASSIC");
+			Configure(overlay, false);
+			Load(null);
+			Check(Objects.Count == 0, "Disabled TSV must bypass target validation for " + folder);
+		}
 
 		// A foreign edition tag still changes Lua preprocessing even if the primary tag is valid.
 		foreach (string tag in EditionFlags.Except(tags))
