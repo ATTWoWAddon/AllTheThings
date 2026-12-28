@@ -104,6 +104,19 @@ local function checkZulAman(data, file)
 	for id = 186, 191 do assert(found[id], file .. " lost Zul'Aman boss " .. id) end
 end
 
+-- These Retail NPCs own the battle field directly. The original Visions
+-- use different NPCs and battles from the Revisited quests. The assault
+-- NPC Tashara still lacks a confirmed battle on this map.
+local npcBattles = {
+	Zones = { [157300] = 2325 },
+	Holidays = { [36296] = 2879, [25740] = 3317 },
+	ExpansionFeatures = {
+		[152089] = 2332, [155098] = 2370, [153244] = 2372, [152874] = 2373,
+		[152718] = 2338, [156577] = 2374, [158157] = 2376, [158035] = 2377,
+		[155958] = false,
+	},
+}
+
 -- No expectations means the client has no journal. A false value requires
 -- a specific ATT key to survive without an entry in an otherwise valid guide.
 local function checkCategory(flavor, category, expected, battles, byDifficulty)
@@ -179,7 +192,8 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 	end
 	C_Seasons = { GetActiveSeason = function() return flavor == "VanillaSOD" and 2 or 1 end }
 	local app = setmetatable({
-		L = {}, Settings = {}, OnTooltipDB = {}, OnUpdateDB = {},
+		-- Zones reads localized header names while building unrelated rares.
+		L = { HEADER_NAMES = {} }, Settings = {}, OnTooltipDB = {}, OnUpdateDB = {},
 		OnInitDB = setmetatable({}, { __index = function() return identity end }),
 		WOWAPI = { GetItemCount = function() return 0 end },
 		ResolveQuestData = identity,
@@ -367,7 +381,26 @@ local function checkCategory(flavor, category, expected, battles, byDifficulty)
 	end
 	local unexpected, reason = next(pending)
 	assert(not unexpected, reason)
-	assert(next(seen), file .. " did not load encounters")
+	-- Zones and Delves have no e() in these exports. Check the original
+	-- NPC keys instead, including the Beta build before Kindo'jan existed.
+	local direct = retail and npcBattles[category]
+	if retail and category == "Delves" then
+		direct = { [266500] = flavor ~= ".beta" and 3548 }
+	end
+	for npc, battle in pairs(direct or {}) do
+		local label = file .. " n(" .. npc .. ")"
+		local rows = sources["n" .. npc]
+		if battle then
+			assert(rows and #rows == 1, label .. " missing or duplicated")
+			checkBattle(rows[1], battle, label)
+			assert(not rows[1].journalEncounterID, label .. " unexpected journal")
+		else
+			assert(not rows, label .. " unexpected encounter ID")
+		end
+	end
+	if category ~= "Zones" and category ~= "Delves" then
+		assert(next(seen), file .. " did not load encounters")
+	end
 	for id in pairs(members) do
 		local count = category == "WorldEvents" and 4 or 1
 		assert(seen[id] == count, file .. " expected " .. count .. " placements of e(" .. id .. ")")
@@ -459,5 +492,7 @@ for _, flavor in ipairs({ "Standard", ".ptr", ".beta" }) do
 	})
 	checkCategory(flavor, "WorldEvents", { [713] = 713, [861] = 861 }, { [713] = 1463, [831] = 1580 })
 	checkCategory(flavor, "ExpansionFeatures", { [2212] = 2212 })
+	checkCategory(flavor, "Zones")
+	checkCategory(flavor, "Delves")
 end
 print("Encounter keys, journal entries and battles passed for all flavors.")

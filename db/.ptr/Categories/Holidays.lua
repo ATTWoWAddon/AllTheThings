@@ -6524,7 +6524,7 @@ toy(116651,{b=1,e=9})}}),
 ach(9393,{awp=60002,e=9,providers={{"i",116648}}}),
 ach(9392,{awp=60002,e=9,providers={{"i",116648}}})}}),
 h(-16,{awp=30003,e=9,g={
-n(36296,{awp=30300,e=9,maps={310,311,312,313,314,315,316},sym={{"selectparent",2},{"pop"},{"where","headerID",-47},{"pop"},{"exclude","itemID",22218}},g={
+n(36296,{awp=30300,dungeonEncounterID=2879,e=9,maps={310,311,312,313,314,315,316},sym={{"selectparent",2},{"pop"},{"where","headerID",-47},{"pop"},{"exclude","itemID",22218}},g={
 ach(4624,{awp=30002,e=9}),
 o(202947,{e=9,g={
 i(49352,{b=1,e=9,spellID=68530})}}),
@@ -8241,7 +8241,7 @@ q(46062,{e=253,isWeekly=1,maps={114},qg=118590}),
 q(46061,{e=253,isWeekly=1,maps={114},qg=25197}),
 q(46064,{e=253,isWeekly=1,maps={114},qg=118590})}})}}),
 h(-582,{e=11,g={
-n(25740,{awp=20400,description="You can loot one satchel per character per day by queueing for 'The Frost Lord Ahune' via the Dungeon Finder.",e=11,isDaily=1,maps={265},providers={{"o",188192}},g={
+n(25740,{awp=20400,description="You can loot one satchel per character per day by queueing for 'The Frost Lord Ahune' via the Dungeon Finder.",dungeonEncounterID=3317,e=11,isDaily=1,maps={265},providers={{"o",188192}},g={
 ach(263,{awp=30002,e=11,g={
 crit(7339,{achID=1038,e=11,id=3,r=2}),
 crit(7339,{achID=1039,e=11,id=4,r=1})}}),

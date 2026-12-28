@@ -39,17 +39,20 @@ maproot(EXILES_REACH, bubbleDownSelf({
 			},
 			groups = {
 				n(157300, {	-- Tunk
-					i(179362, {	-- Tunk's Backscratcher
-						timeline = { CREATED_9_0_1 }
-					}),
-					i(178163),	-- Tunk's Shinguard
-					i(178167),	-- Tunk's Lil' Whomper
-					i(178164),	-- Tunk's Needle
-					i(179360),	-- Tunk's Tiny Bow
-					i(178165),	-- Tunk's Tooth
-					i(178166),	-- Tunk's Toothpick
-					i(178162),	-- Tunk's Whomper
-					i(178176),	-- Tunk's Trunk
+					dungeonEncounterID = 2325,	-- Tunk
+					groups = {
+						i(179362, {	-- Tunk's Backscratcher
+							timeline = { CREATED_9_0_1 }
+						}),
+						i(178163),	-- Tunk's Shinguard
+						i(178167),	-- Tunk's Lil' Whomper
+						i(178164),	-- Tunk's Needle
+						i(179360),	-- Tunk's Tiny Bow
+						i(178165),	-- Tunk's Tooth
+						i(178166),	-- Tunk's Toothpick
+						i(178162),	-- Tunk's Whomper
+						i(178176),	-- Tunk's Trunk
+					},
 				}),
 				n(156501, {	-- Ravnyr / Kalecgos (Post 11.2.7)
 					-- Exo Note: No item drops from this encounter Post 11.2.7

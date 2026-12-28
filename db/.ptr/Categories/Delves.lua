@@ -3522,7 +3522,7 @@ ach(63728,{providers={{"s",1314984}},g={
 crit(119576,{achID=64483,awp=120200,id=6})}}),
 ach(63722,{providers={{"s",1314979}},g={
 title(799)}})}),
-n(266500,{questID=98967}),
+n(266500,{dungeonEncounterID=3548,questID=98967}),
 h(-24,{
 i(285807),
 i(285875),

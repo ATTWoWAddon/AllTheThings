@@ -20659,19 +20659,19 @@ crit(47025,{achID=13994,id=2})}}),
 ach(14142,{providers={{"s",316332}},rwp=90001,u=2,g={
 crit(47106,{achID=14140,id=2,u=2})}})}),
 h(-446,{
-n(153244,{coords=14690398007920,g={
+n(153244,{coords=14690398007920,dungeonEncounterID=2372,g={
 p(2796,{b=1,itemID=173726,npcID=160187,spellID=312029}),
 toy(174924,{b=1})}}),
 o(342098,{coords=14690405006030,description="Requires entering the Valley of Spirits. The chest is inside the barber shop on the right.",g={
 toy(174920,{b=1})}})}),
 h(-445,{
-n(155098,{coords=14690646003280,g={
+n(155098,{coords=14690646003280,dungeonEncounterID=2370,g={
 p(2838,{b=1,itemID=174457,npcID=161959,spellID=315290}),
 i(174082,{b=1}),
 s(108784,174855,{description="Has only been received on a Hunter character (so far).\nCan be traded to party members within the same Vision.",f=32,lvl=50})}}),
-n(152874,{coords=14690456004860,g={
+n(152874,{coords=14690456004860,dungeonEncounterID=2373,g={
 i(174083,{b=1})}})}),
-n(152089,{coords=14690488007120,g={
+n(152089,{coords=14690488007120,dungeonEncounterID=2332,g={
 p(2797,{b=1,itemID=174646,npcID=160196,spellID=312030})}})}}),
 ah(14062,{maps={1470},type="a",g={
 h(-12,{
@@ -20689,16 +20689,16 @@ o(343698,{coords=14700589005290,description="Behind the orphanage in Cathedral S
 toy(174921,{b=1,g={
 i(174922,{b=1,spellID=318407})}})}}),
 h(-446,{
-n(156577,{coords=14700676004320,g={
+n(156577,{coords=14700676004320,dungeonEncounterID=2374,g={
 p(2841,{b=1,itemID=174460,npcID=161963,spellID=315301})}})}),
 h(-445,{
-n(158157,{coords=14700788006540,g={
+n(158157,{coords=14700788006540,dungeonEncounterID=2376,g={
 ill(6174,{b=1,itemID=174932,questID=58927}),
 i(174079,{b=1})}}),
-n(158035,{coords=14700500008640,g={
+n(158035,{coords=14700500008640,dungeonEncounterID=2377,g={
 p(2839,{b=1,itemID=174458,npcID=161961,spellID=315297}),
 i(174081,{b=1})}})}),
-n(152718,{coords=14700504004760,g={
+n(152718,{coords=14700504004760,dungeonEncounterID=2338,g={
 p(2840,{b=1,itemID=174459,npcID=161962,spellID=315298})}})}})}}),
 h(-143,{awp=80300,maps={1527,1530},g={
 h(-12,{
