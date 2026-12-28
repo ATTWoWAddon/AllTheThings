@@ -27,3 +27,17 @@ The Parser loads the listed shards where it previously loaded the single base fi
 Run the GameObjectCache script in PowerShell Core (`pwsh`) or x64 Windows PowerShell 5.1. Windows PowerShell loads the x64 reader from the bundled `Parser.exe`.
 
 If a Retail configuration enables `DoConsolidateObjectDB`, the Parser reports that consolidation is disabled. Any fields collected by the harvester go to a `Dynamic/DynamicObjectDB_*.lua` file. Review those fields before applying them to the appropriate base shard.
+
+## Try the optional Wowhead names
+
+The Parser skips [ObjectDB TSV exports](../.contrib/.raw/ObjectDB/README.md) by default. To try them, copy the target's main config outside the repository, add `"UseObjectDBTsv": true` to that copy and pass its path as `config=`. Keep the build script's usual `baseconfig=` if present. Run from `.contrib/.tools` so the Parser can find `../.raw/ObjectDB`. For example, with a copy of `retail.config` in your temporary directory, run the following in Command Prompt.
+
+```bat
+Parser.exe auto config="%TEMP%\retail-tsv.config"
+```
+
+The final build settings select exactly one export. Classic Era and Season of Discovery share `Classic`. Live Retail, Burning Crusade, Wrath, Cataclysm, Mists and Forever each use their own file. PTR, PTR2, Beta, Talebound and ambiguous or unsupported targets stop an opted-in build before output. A missing or malformed file also stops the build. Set `UseObjectDBTsv` to `false` to override an inherited opt-in.
+
+Each nonempty TSV field supplies a literal name. The final Lua record overrides only the locales it supplies, including explicit empty strings. A single Lua `text` string sets English. A Lua API expression for English still handles all client languages. An existing Lua translation can therefore take precedence over a newer edition-specific name.
+
+TSV names are invisible to Lua while it runs. They add no icons, models or `readable` fields. The addon still receives only referenced objects, and locale inheritance still happens at export. The Parser omits TSV-sourced names from both ObjectDB debug files and never marks them as harvested changes.

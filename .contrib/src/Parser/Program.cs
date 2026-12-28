@@ -402,6 +402,20 @@ namespace ATT
 				return ErrorCode;
 			}
 
+			// The build scripts run in .contrib/.tools. Validate the selected export
+			// before creating any output or letting JSON or Lua merge into ObjectDB.
+			try
+			{
+				Framework.InitializeObjectDB("../.raw/ObjectDB");
+			}
+			catch (Exception ex)
+			{
+				Framework.LogException(ex);
+				Framework.WaitForUser("Press any key to close...");
+				// A requested source is mandatory even for builds with IGNORE_ERRORS.
+				return -1;
+			}
+
 			// Default is relative to where the executable is. (.contrib/.tools)
 			string addonRootFolder = Framework.Config["root-addon"] ?? "../..";
 			string dbRootFolder = Framework.Config["db-relative"] ?? Framework.GetBaseDBRootFolder();

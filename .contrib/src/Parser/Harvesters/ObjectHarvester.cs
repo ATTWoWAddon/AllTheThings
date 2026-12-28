@@ -606,7 +606,7 @@ namespace ATT
 				{
 					Trace.Write(" text.en = ");
 					Trace.WriteLine(name);
-					textLocalizations["en"] = name;
+					Framework.SetObjectName(textLocalizations, "en", name);
 					dirtyTextFields["en"] = name;
 					dirtyFields["text"] = dirtyTextFields;
 					dirty = true;
@@ -686,7 +686,8 @@ namespace ATT
 
 					if (name != oldValue)
 					{
-						textLocalizations[locale] = name;
+						// A newly harvested replacement no longer belongs to the TSV base.
+						Framework.SetObjectName(textLocalizations, locale, name);
 						dirtyTextFields[locale] = name;
 						dirtyFields["text"] = dirtyTextFields;
 						dirty = true;

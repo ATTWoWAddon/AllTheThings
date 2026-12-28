@@ -481,57 +481,9 @@ namespace ATT
 							break;
 						}
 					case "ObjectDB":
-						{
-							// The format of the Object DB is a dictionary of Object ID <-> Object pairs.
-							if (pair.Value is Dictionary<long, object> db)
-							{
-								foreach (var keyValuePair in db)
-								{
-									if (keyValuePair.Value is Dictionary<string, object> data)
-									{
-										if (!ObjectDB.TryGetValue(keyValuePair.Key, out IDictionary<string, object> dataEntry))
-										{
-											ObjectDB[keyValuePair.Key] = dataEntry = new Dictionary<string, object>();
-										}
-
-										// Merge over the complex text data.
-										if (data.TryGetValue("text", out object textObject))
-										{
-											data.Remove("text");
-											if (textObject is Dictionary<string, object> textLocales)
-											{
-												if (dataEntry.TryGetValue("text", out textObject) && textObject is Dictionary<string, object> currentTextLocales)
-												{
-													foreach (var textObjectPair in textLocales)
-													{
-														currentTextLocales[textObjectPair.Key] = textObjectPair.Value;
-													}
-												}
-												else dataEntry["text"] = textLocales;
-											}
-											else
-											{
-												dataEntry["text"] = new Dictionary<string, object>
-												{
-													{ "en", textObject }
-												};
-											}
-										}
-
-										// Merge over simple data. (a simple replace is fine)
-										foreach (var dataPair in data)
-										{
-											dataEntry[dataPair.Key] = dataPair.Value;
-										}
-									}
-									else
-									{
-										ThrowBadFormatDB("ObjectDB", keyValuePair);
-									}
-								}
-							}
-							break;
-						}
+						// Apply Lua's final fields over any names loaded for this build.
+						if (pair.Value is Dictionary<long, object> objects) MergeObjectDB(objects);
+						break;
 					case "AchievementDB":
 						MergeAchievementDB(pair.Value);
 						break;

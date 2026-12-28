@@ -18,6 +18,9 @@ namespace ATT
 		private static readonly string[] Columns =
 			{ "id", "en", "de", "es", "mx", "fr", "it", "ko", "pt", "ru", "cn", "tw" };
 
+		/** @brief Return the one-based name column for a locale, or -1 for non-locale Lua fields. */
+		internal static int LocaleColumn(string locale) => Array.IndexOf(Columns, locale, 1);
+
 		/** @brief A validated row whose names remain available after the reader advances or closes. */
 		public sealed class Record
 		{

@@ -2063,6 +2063,15 @@ namespace ATT
 						["en"] = value
 					};
 				}
+				// Only ObjectDB's TSV dictionaries contain literal names. Compare
+				// raw locale values before quoting, unless the colorizer itself
+				// must build an expression first. Its copy is already quoted.
+				var tsv = localeData as TsvObjectText;
+				if (tsv != null && tsv.ContainsKey("color"))
+				{
+					localeData = tsv.ForColorization();
+					tsv = null;
+				}
 				TryColorizeDictionary(localeData);
 				if (localeData.TryGetValue("en", out string englishValue))
 				{
@@ -2070,7 +2079,7 @@ namespace ATT
 					{
 						localizationData["en"] = sublocale = new Dictionary<T, string>();
 					}
-					sublocale[key] = englishValue;
+					sublocale[key] = tsv?.ForExport("en", englishValue) ?? englishValue;
 
 					foreach (var locale in localeData)
 					{
@@ -2083,7 +2092,7 @@ namespace ATT
 						{
 							localizationData[locale.Key] = sublocale = new Dictionary<T, string>();
 						}
-						sublocale[key] = localizedValue;
+						sublocale[key] = tsv?.ForExport(locale.Key, localizedValue) ?? localizedValue;
 					}
 				}
 			}
@@ -2842,10 +2851,11 @@ namespace ATT
 						// Check to see if ObjectDB has any information on our object.
 						if (ObjectDB.TryGetValue(key, out IDictionary<string, object> objectData))
 						{
-							// Does this object have an automatic 'en' value?
+							// Only Lua can supply an expression that replaces every translation.
 							if (objectData.TryGetValue("text", out var textObj) && textObj is Dictionary<string, object> textLocales)
 							{
 								if (textLocales.TryGetValue("en", out string enText)
+									&& !(textLocales is TsvObjectText tsv && tsv.IsLiteral("en"))
 									&& (IsExportStringRawAPI(enText) || IsExportStringVerbatim(enText)))
 								{
 									objectIsOk = true;
@@ -4150,14 +4160,26 @@ namespace ATT
 					var dynamicbuilder = new StringBuilder(dbbuilder.ToString());
 					foreach (var key in keys)
 					{
-						// We export dynamic object data to a different file.
 						IDictionary<string, object> objectData = ObjectDB[key];
+						objectData.TryGetValue("text", out object textLocaleObject);
+						var textLocales = textLocaleObject as Dictionary<string, object>;
+						// These debug files resemble source records. Do not suggest copying
+						// TSV values into Lua or deriving a new readable field from them.
+						bool hasTsvEnglish = false;
+						if (textLocales is TsvObjectText tsv)
+						{
+							hasTsvEnglish = tsv.IsLiteral("en");
+							textLocales = tsv.Where(name => !tsv.IsLiteral(name.Key)).ToDictionary(p => p.Key, p => p.Value);
+							if (textLocales.Count == 0)
+							{
+								if (objectData.Count == 1) continue;
+								textLocales = null;
+							}
+						}
+
+						// We export dynamic object data to a different file.
 						var builder = objectData.TryGetValue("dynamic", out bool isDynamic) && isDynamic ? dynamicbuilder : dbbuilder;
 						builder.Append("\t[").Append(key).AppendLine("] = {");
-
-						// Attempt to get the text locale data object.
-						objectData.TryGetValue("text", out object textLocaleObject);
-						Dictionary<string, object> textLocales = textLocaleObject as Dictionary<string, object>;
 
 						// Export the "readable" field. (database only, not exported to game)
 						if (objectData.TryGetValue("readable", out string treadable))
@@ -4211,9 +4233,13 @@ namespace ATT
 							}
 							else
 							{
-								Trace.WriteLine(ToolJson.Data.SerializeForParser(objectData));
-								Trace.WriteLine("Uhhh, you missing an english locale here");
-								Framework.WaitForUser();
+								// A Lua correction may deliberately supply just one translation.
+								if (!hasTsvEnglish)
+								{
+									Trace.WriteLine(ToolJson.Data.SerializeForParser(objectData));
+									Trace.WriteLine("Uhhh, you missing an english locale here");
+									Framework.WaitForUser();
+								}
 								foreach (var localeKey in supportedLocales)
 								{
 									builder.Append("\t\t\t").Append(localeKey).Append(" = ");
