@@ -307,6 +307,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 188285 },	-- Crafter Kuliqa
 						coord = { 54.3, 38.7, THE_WAKING_SHORES },
 						groups = {
+							objective(1, {	-- 0/1 Uktulut Bone Spear taken
+								provider = { "o", 376884 },	-- Uktulut Bone Spear
+								coord = { 54.2, 38.6, THE_WAKING_SHORES },
+							}),
+							objective(2, {	-- 0/4 Tuskarr Training Dummies destroyed
+								provider = { "n", 188352 },	-- Tuskarr Training Dummy
+								coord = { 54.0, 37.0, THE_WAKING_SHORES },
+							}),
 							i(199830),	-- Tuskarr Training Dummy (TOY!)
 						},
 					}),
