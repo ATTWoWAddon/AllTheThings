@@ -122,6 +122,9 @@ MiniJSON.cs text eol=crlf
 /.contrib/.raw/ItemDB/*.lua text eol=crlf
 /.contrib/.raw/ItemDB/README.txt text eol=lf
 
+# Allow trailing tabs for empty ObjectDB TSV fields.
+/.contrib/.raw/ObjectDB/*.tsv text eol=lf whitespace=-blank-at-eol
+
 /.contrib/.db/forever/*.lua text eol=lf
 /.contrib/.db/forever/**/*.lua text eol=lf
 
