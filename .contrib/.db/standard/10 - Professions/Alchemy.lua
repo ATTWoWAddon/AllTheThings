@@ -1262,6 +1262,22 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 		})),
 	}),
 	expansion(EXPANSION.MID, {
+		currency(PROFESSION_KNOWLEDGE.MID.ALCHEMY, {
+			-- One-time items which give this knowledge: they stay visible as a cost of the specializations without tracking hidden quests
+			-- TODO: add Directive Dissertation: Alchemy (287339) once it is in the live game
+			providers = {
+				{ "i", 262645 },	-- Beyond the Event Horizon: Alchemy
+				{ "i", 274500 },	-- Demystifyin': Alchemy
+				{ "i", 238539 },	-- Failed Experiment
+				{ "i", 238536 },	-- Freshly Plucked Peacebloom
+				{ "i", 238537 },	-- Measured Ladle
+				{ "i", 238538 },	-- Pristine Potion
+				{ "i", 238532 },	-- Vial of Eversong Oddities
+				{ "i", 238534 },	-- Vial of Harandar Oddities
+				{ "i", 238533 },	-- Vial of Voidstorm Oddities
+				{ "i", 238535 },	-- Vial of Zul'Aman Oddities
+			},
+		}),
 		n(ACHIEVEMENTS, {
 			ach(42788, {	-- Alchemy at Midnight
 				i(263997),	-- Midnight Alchemist's Shop Sign (DECOR!)
