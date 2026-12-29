@@ -324,6 +324,9 @@ instanceroot(231, {	-- Gnomeregan
 				maps = { STRANGLETHORN_VALE },
 				lvl = 20,
 				groups = {
+					objective(1, {	-- Kernobee Rescue
+						provider = { "n", 7850 },	-- Kernobee
+					}),
 					i(9536),	-- Fairywing Mantle
 					i(9535),	-- Fire-welded Bracers
 				},

@@ -1386,6 +1386,9 @@ maproot(KALIMDOR, FERALAS, {
 				timeline = { REMOVED_4_0_3 },
 				lvl = 40,
 				groups = {
+					objective(1, {	-- Escort OOX-22/FE to the dock along the Forgotten Coast
+						provider = { "n", 7807 },	-- Homing Robot OOX-22\/FE
+					}),
 					i(9647),	-- Failed Flying Experiment
 					i(9648),	-- Chainlink Towel
 				},

@@ -504,6 +504,9 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- Escort Miran to the excavation site
+						provider = { "n", 1379 },	-- Miran
+					}),
 					i(3217),	-- Foreman Belt
 					i(6188),	-- Mud Stompers
 				},

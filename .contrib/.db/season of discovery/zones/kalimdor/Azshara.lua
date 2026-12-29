@@ -69,6 +69,11 @@ maproot(KALIMDOR, AZSHARA, {
 				coord = { 53.0, 87.8, AZSHARA },
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- Protect Captain Vanessa Beltis from the naga attack
+						provider = { "n", 8380 },	-- Captain Vanessa Beltis
+					}),
+				},
 			}),
 			q(5536, {	-- A Land Filled with Hatred
 				qg = 11548,	-- Loh'atu

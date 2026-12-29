@@ -1077,6 +1077,13 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				groups = {
+					-- #if AFTER CATA
+					objective(1),	-- Protect the Ironband Caravan
+					-- #else
+					objective(1, {	-- Escort Miran to the excavation site
+						provider = { "n", 1379 },	-- Miran
+					}),
+					-- #endif
 					i(3217, {	-- Foreman Belt
 						timeline = { REMOVED_4_0_3 },
 					}),

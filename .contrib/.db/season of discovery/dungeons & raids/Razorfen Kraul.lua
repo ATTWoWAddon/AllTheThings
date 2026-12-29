@@ -122,6 +122,9 @@ instanceroot(234, {	-- Razorfen Kraul
 				qg = 4508,	-- Willix the Importer
 				lvl = 22,
 				groups = {
+					objective(1, {	-- Help Willix the Importer escape from Razorfen Kraul
+						provider = { "n", 4508 },	-- Willix the Importer
+					}),
 					i(6748),	-- Monkey Ring
 					i(6750),	-- Snake Hoop
 					i(6749),	-- Tiger Band

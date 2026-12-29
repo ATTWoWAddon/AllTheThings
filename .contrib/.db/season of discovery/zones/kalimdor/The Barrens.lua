@@ -1081,6 +1081,9 @@ maproot(KALIMDOR, THE_BARRENS, {
 				races = HORDE_ONLY,
 				lvl = 13,
 				groups = {
+					objective(1, {	-- Escort Gilthares Firebough back to Ratchet
+						provider = { "n", 3465 },	-- Gilthares Firebough
+					}),
 					i(5311),	-- Buckled Boots
 					i(5312),	-- Riveted Gauntlets
 				},
@@ -2595,6 +2598,9 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 				lvl = 13,
 				groups = {
+					objective(1, {	-- Escort Wizzlecrank out of the Venture Co. drill site
+						provider = { "n", 3439 },	-- Wizzlecrank's Shredder
+					}),
 					i(5326),	-- Flaring Baton
 					i(5327),	-- Greasy Tinker's Pants
 				},

@@ -938,6 +938,9 @@ maproot(KALIMDOR, DARKSHORE, {
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- Help Volcor to the road
+						provider = { "n", 3692 },	-- Volcor
+					}),
 					i(5609),	-- Steadfast Cinch
 				},
 			}),
@@ -953,6 +956,9 @@ maproot(KALIMDOR, DARKSHORE, {
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- Help Volcor escape the cave
+						provider = { "n", 3692 },	-- Volcor
+					}),
 					i(6659),	-- Scarab Trousers
 				},
 			}),
@@ -1373,6 +1379,11 @@ maproot(KALIMDOR, DARKSHORE, {
 				},
 				races = ALLIANCE_ONLY,
 				lvl = lvlsquish(10, 10, 5),
+				groups = {
+					objective(1, {	-- Protect Aynasha
+						provider = { "n", 11711 },	-- Sentinel Aynasha
+					}),
+				},
 			}),
 			q(948, {	-- Onu
 				sourceQuest = 947,	-- Cave Mushrooms
@@ -1769,6 +1780,11 @@ maproot(KALIMDOR, DARKSHORE, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 15,
+				groups = {
+					objective(1, {	-- Escort Prospector Remtravel
+						provider = { "n", 2917 },	-- Prospector Remtravel
+					}),
+				},
 			}),
 			q(741, {	-- The Absent Minded Prospector (3/5)
 				sourceQuest = 731,	-- The Absent Minded Prospector (2/5)
@@ -2536,6 +2552,11 @@ maproot(KALIMDOR, DARKSHORE, {
 				maps = { ASHENVALE },
 				races = ALLIANCE_ONLY,
 				lvl = 10,
+				groups = {
+					objective(1, {	-- Escort Therylune away from the Master's Glaive
+						provider = { "n", 3584 },	-- Therylune
+					}),
+				},
 			}),
 			q(13522, {	-- Threat from the Water
 				qg = 32971,	-- Ranger Glynda Nal'Shea

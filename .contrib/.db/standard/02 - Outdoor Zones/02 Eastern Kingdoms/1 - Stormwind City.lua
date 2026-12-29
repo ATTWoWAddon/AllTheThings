@@ -3898,6 +3898,11 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				races = ALLIANCE_ONLY,
 				classes = { PALADIN },
 				lvl = 20,
+				groups = {
+					objective(1, {	-- Protect Daphne Stilwell
+						provider = { "n", 6182 },	-- Daphne Stilwell
+					}),
+				},
 			}),
 			q(1652, {	-- The Tome of Valor (4/4)
 				sourceQuest = 1651,	-- The Tome of Valor (3/4)

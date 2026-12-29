@@ -375,6 +375,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					races = ALLIANCE_ONLY,
 					lvl = 50,
 					groups = {
+						objective(1, {	-- Jail Break!
+							provider = { "n", 9023 },	-- Marshal Windsor
+						}),
 						i(12061),	-- Blade of Reckoning
 						i(12062),	-- Skilled Fighting Blade
 						i(12065),	-- Ward of the Elements
@@ -1264,6 +1267,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { REMOVED_3_0_2 },
 					races = ALLIANCE_ONLY,
 					lvl = 50,
+					groups = {
+						objective(1, {	-- Reginald's March
+							provider = { "n", 12580 },	-- Reginald Windsor
+						}),
+					},
 				}),
 				q(28394, {	-- The Golem Lord's Creations (A)
 					sourceQuest = 28260,	-- Meet with Wulf Hansreim / Meet with Dalgrun Steelpine [SL+]
@@ -1560,6 +1568,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { REMOVED_4_0_3 },
 					races = ALLIANCE_ONLY,
 					lvl = 50,
+					groups = {
+						objective(1, {	-- Story of Thaurissan
+							provider = { "n", 8879 },	-- Royal Historian Archesonus
+						}),
+					},
 				}),
 				q(3701, {	-- The Smoldering Ruins of Thaurissan (2/2)
 					sourceQuest = 3702,	-- The Smoldering Ruins of Thaurissan (1/2)
@@ -1750,6 +1763,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { REMOVED_4_0_3 },
 					races = HORDE_ONLY,
 					lvl = 48,
+					groups = {
+						objective(1, {	-- Survive the Onslaught
+							provider = { "n", 9020 },	-- Commander Gor'shak <Kargath Expeditionary Force>
+						}),
+					},
 				}),
 				q(4001, {	-- What Is Going On? (2/2)
 					sourceQuest = 3982,	-- What Is Going On? (1/2)

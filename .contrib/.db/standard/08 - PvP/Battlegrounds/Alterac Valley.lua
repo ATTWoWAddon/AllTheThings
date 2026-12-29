@@ -557,6 +557,11 @@ battleground(ALTERAC_VALLEY, {
 				coord = { 49.5, 88.2, ALTERAC_VALLEY },
 				timeline = { REMOVED_2_3_0, ADDED_9_0_1 },
 				races = HORDE_ONLY,
+				groups = {
+					objective(1),	-- Guse's Location Discovered
+					objective(2),	-- Jeztor's Location Discovered
+					objective(3),	-- Mulverick's Location Discovered
+				},
 			}),
 			q(7361, {	-- Favor Amongst the Darkspear
 				qg = 14185,	-- Najak Hexxen <Bounty Hunter>

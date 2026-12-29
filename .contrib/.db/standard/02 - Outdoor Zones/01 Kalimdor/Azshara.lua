@@ -191,6 +191,11 @@ maproot(KALIMDOR, AZSHARA, {
 				timeline = { REMOVED_4_0_3 },
 				repeatable = true,
 				lvl = 48,
+				groups = {
+					objective(1, {	-- Protect Captain Vanessa Beltis from the naga attack
+						provider = { "n", 8380 },	-- Captain Vanessa Beltis
+					}),
+				},
 			}),
 			q(14371, {	-- A Gigantic Snack
 				sourceQuest = 14310,	-- Segmentation Fault: Core Dumped

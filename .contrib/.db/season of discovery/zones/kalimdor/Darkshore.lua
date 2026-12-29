@@ -390,6 +390,9 @@ maproot(KALIMDOR, DARKSHORE, {
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- Help Volcor to the road
+						provider = { "n", 3692 },	-- Volcor
+					}),
 					i(5609),	-- Steadfast Cinch
 				},
 			}),
@@ -402,6 +405,9 @@ maproot(KALIMDOR, DARKSHORE, {
 				races = ALLIANCE_ONLY,
 				lvl = 10,
 				groups = {
+					objective(1, {	-- Help Volcor escape the cave
+						provider = { "n", 3692 },	-- Volcor
+					}),
 					i(6659),	-- Scarab Trousers
 				},
 			}),
@@ -598,6 +604,11 @@ maproot(KALIMDOR, DARKSHORE, {
 				},
 				races = ALLIANCE_ONLY,
 				lvl = 10,
+				groups = {
+					objective(1, {	-- Protect Aynasha
+						provider = { "n", 11711 },	-- Sentinel Aynasha
+					}),
+				},
 			}),
 			q(948, {	-- Onu
 				sourceQuest = 947,	-- Cave Mushrooms
@@ -687,6 +698,11 @@ maproot(KALIMDOR, DARKSHORE, {
 				coord = { 35.7, 83.7, DARKSHORE },
 				races = ALLIANCE_ONLY,
 				lvl = 15,
+				groups = {
+					objective(1, {	-- Escort Prospector Remtravel
+						provider = { "n", 2917 },	-- Prospector Remtravel
+					}),
+				},
 			}),
 			q(741, {	-- The Absent Minded Prospector (3/5)
 				sourceQuest = 731,	-- The Absent Minded Prospector (2/5)
@@ -911,6 +927,11 @@ maproot(KALIMDOR, DARKSHORE, {
 				maps = { ASHENVALE },
 				races = ALLIANCE_ONLY,
 				lvl = 10,
+				groups = {
+					objective(1, {	-- Escort Therylune away from the Master's Glaive
+						provider = { "n", 3584 },	-- Therylune
+					}),
+				},
 			}),
 			q(4761, {	-- Thundris Windweaver
 				sourceQuest = 984,	-- How Big a Threat? (1/2)

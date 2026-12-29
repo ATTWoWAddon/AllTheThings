@@ -1089,6 +1089,11 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
 				lvl = 40,
+				groups = {
+					objective(1, {	-- Dorius Escort
+						provider = { "n", 8284 },	-- Dorius Stonetender
+					}),
+				},
 			}),
 			q(3368, {	-- Suntara Stones (2/2)
 				-- #if BEFORE 4.0.3.13277

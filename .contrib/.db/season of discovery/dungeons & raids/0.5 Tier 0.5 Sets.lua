@@ -1705,6 +1705,11 @@ root(ROOTS.Instances, {
 					maps = { STRATHOLME },
 					lvl = 58,
 					groups = { i(22137) },	-- Ysida's Satchel
+					groups = {
+						objective(1, {	-- Ysida freed
+							provider = { "n", 16031 },	-- Ysida Harmon
+						}),
+					},
 				}),
 				q(8949, {	-- Falrin's Vendetta
 					sourceQuest = 8948,	-- Anthion's Old Friend

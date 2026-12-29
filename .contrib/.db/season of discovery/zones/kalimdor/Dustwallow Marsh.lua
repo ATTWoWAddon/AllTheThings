@@ -553,6 +553,9 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				races = HORDE_ONLY,
 				lvl = 30,
 				groups = {
+					objective(1, {	-- Question Reethe with Ogron
+						provider = { "n", 4983 },	-- Ogron
+					}),
 					i(6797),	-- Eyepoker
 					i(6798),	-- Blasting Hackbut
 				},

@@ -78,6 +78,9 @@ instanceroot(233, {	-- Razorfen Downs
 				provider = { "o", 152097 },	-- Belnistrasz's Brazier
 				lvl = 32,
 				groups = {
+					objective(1, {	-- Protect Belnistrasz while he performs the ritual to shut down the idol
+						provider = { "n", 8516 },	-- Belnistrasz
+					}),
 					i(10710),	-- Dragonclaw Ring
 				},
 			}),

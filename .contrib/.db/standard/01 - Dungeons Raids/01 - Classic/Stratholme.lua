@@ -201,6 +201,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { REMOVED_4_0_3 },
 					lvl = 52,
 					groups = {
+						objective(1, {	-- Redemption?
+							provider = { "n", 1842 },	-- Highlord Taelan Fordring <Highlord of the Scarlet Crusade>
+						}),
 						i(15418),	-- Shimmering Platinum Warhammer
 						i(15411),	-- Mark of Fordring
 						i(15421),	-- Shroud of the Exile

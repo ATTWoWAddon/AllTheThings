@@ -1290,6 +1290,9 @@ maproot(KALIMDOR, TELDRASSIL, {
 				races = ALLIANCE_ONLY,
 				lvl = lvlsquish(7, 7, 1),
 				groups = {
+					objective(1, {	-- Lead Mist safely to Sentinel Arynia Cloudsbreak
+						provider = { "n", 3568 },	-- Mist
+					}),
 					i(5590),	-- Cord Bracers
 					i(54871, {	-- Cloudsbreak Gloves
 						timeline = { ADDED_4_0_3 },

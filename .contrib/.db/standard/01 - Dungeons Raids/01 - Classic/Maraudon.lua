@@ -238,6 +238,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { REMOVED_4_0_3 },
 					lvl = 41,
 					groups = {
+						objective(1, {	-- Create the Scepter of Celebras
+							provider = { "n", 13716 },	-- Celebras the Redeemed
+						}),
 						i(17191, {	-- Scepter of Celebras
 							description = "This item is used to open the portal to the Inner Falls just after Celebras the Cursed in Maraudon.",
 						}),

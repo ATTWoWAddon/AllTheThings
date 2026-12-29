@@ -1679,6 +1679,11 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 12,
+				groups = {
+					objective(1, {	-- Kaya Escorted to Camp Aparaje
+						provider = { "n", 11856 },	-- Kaya Flathoof
+					}),
+				},
 			}),
 			q(25913, {	-- Putting Them to Rest
 				sourceQuest = 25891,	-- Last Ditch Effort

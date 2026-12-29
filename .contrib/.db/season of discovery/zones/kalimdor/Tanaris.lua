@@ -617,6 +617,9 @@ maproot(KALIMDOR, TANARIS, {
 				},
 				lvl = 43,
 				groups = {
+					objective(1, {	-- Escort OOX-17/TN to Steamwheedle Port
+						provider = { "n", 7784 },	-- Homing Robot OOX-17/TN
+					}),
 					i(9643),	-- Optomatic Deflector
 					i(9644),	-- Thermotastic Egg Timer
 				},

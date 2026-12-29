@@ -1145,6 +1145,11 @@ maproot(KALIMDOR, ASHENVALE, {
 				},
 				races = HORDE_ONLY,
 				lvl = lvlsquish(19, 19, 7),
+				groups = {
+					objective(1, {	-- Escort Ruul from the Thistlefurs
+						provider = { "n", 12818 },	-- Ruul Snowhoof
+					}),
+				},
 			}),
 			q(25729, {	-- Gerenzo the Traitor
 				sourceQuest = 25652,	-- Commandeer That Balloon!
@@ -2520,6 +2525,9 @@ maproot(KALIMDOR, ASHENVALE, {
 				races = ALLIANCE_ONLY,
 				lvl = 19,
 				groups = {
+					objective(1, {	-- Protect Feero Ironhand
+						provider = { "n", 4484 },	-- Feero Ironhand
+					}),
 					i(5323),	-- Everglow Lantern
 					i(6721),	-- Chestplate of Kor
 				},
@@ -3150,6 +3158,9 @@ maproot(KALIMDOR, ASHENVALE, {
 				races = HORDE_ONLY,
 				lvl = lvlsquish(20, 20, 7),
 				groups = {
+					objective(1, {	-- Take Silverwing Outpost
+						provider = { "n", 12858 },	-- Torek
+					}),
 					i(16889),	-- Polished Walking Staff
 					i(16890),	-- Slatemetal Cutlass
 					i(156956, {	-- Rugged Walking Staff

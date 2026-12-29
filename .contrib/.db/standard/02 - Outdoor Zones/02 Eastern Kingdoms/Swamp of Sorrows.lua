@@ -471,6 +471,9 @@ maproot(EASTERN_KINGDOMS, SWAMP_OF_SORROWS, {
 				timeline = { REMOVED_4_0_3 },
 				lvl = 30,
 				groups = {
+					objective(1, {	-- Escort Galen out of the Fallow Sanctuary
+						provider = { "n", 5391 },	-- Galen Goodward
+					}),
 					i(6828),	-- Visionary Buckler
 				},
 			}),

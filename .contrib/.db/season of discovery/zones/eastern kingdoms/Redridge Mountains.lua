@@ -315,6 +315,9 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				races = ALLIANCE_ONLY,
 				lvl = 19,
 				groups = {
+					objective(1, {	-- Escort Corporal Keeshan back to Redridge
+						provider = { "n", 349 },	-- Corporal Keeshan
+					}),
 					i(3555),	-- Robe of Solomon
 					i(1275),	-- Deputy Chain Coat
 					i(3431),	-- Bone-studded Leather

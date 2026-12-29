@@ -417,6 +417,9 @@ maproot(KALIMDOR, DESOLACE, {
 				timeline = { REMOVED_5_0_4 },
 				lvl = 30,
 				groups = {
+					objective(1, {	-- Escort Gizelton Caravan past Kolkar Centaur Village
+						provider = { "n", 11625 },	-- Cork Gizelton
+					}),
 					i(15689),	-- Trader's Ring
 				},
 			}),
@@ -1013,6 +1016,9 @@ maproot(KALIMDOR, DESOLACE, {
 				timeline = { REMOVED_5_0_4 },
 				lvl = 32,
 				groups = {
+					objective(1, {	-- Escort Gizelton Caravan past Mannoroc Coven
+						provider = { "n", 11626 },	-- Rigger Gizelton
+					}),
 					i(15691, {	-- Sidegunner Shottie
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -1797,6 +1803,9 @@ maproot(KALIMDOR, DESOLACE, {
 				races = ALLIANCE_ONLY,
 				lvl = 30,
 				groups = {
+					objective(1, {	-- Rescue Dalinda Malem
+						provider = { "n", 5644 },	-- Dalinda Malem
+					}),
 					i(9687),	-- Grappler's Belt
 					i(9698),	-- Gloves of Insight
 					i(9699),	-- Garrison Cloak

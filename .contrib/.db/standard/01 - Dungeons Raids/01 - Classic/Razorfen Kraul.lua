@@ -239,8 +239,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					qg = 4508,	-- Willix the Importer
 					timeline = { REMOVED_4_0_3 },
 					lvl = 22,
-					-- #if BEFORE 4.0.3
 					groups = {
+						objective(1, {	-- Help Willix the Importer escape from Razorfen Kraul
+							provider = { "n", 4508 },	-- Willix the Importer
+						}),
+						-- #if BEFORE 4.0.3
 						i(6748, {	-- Monkey Ring
 							timeline = { REMOVED_6_0_2 },
 						}),
@@ -250,8 +253,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						i(6749, {	-- Tiger Band
 							timeline = { REMOVED_6_0_2 },
 						}),
+						-- #endif
 					},
-					-- #endif
 				}),
 				q(26903, {	-- Willix the Importer
 					qg = 4508,	-- Willix the Importer

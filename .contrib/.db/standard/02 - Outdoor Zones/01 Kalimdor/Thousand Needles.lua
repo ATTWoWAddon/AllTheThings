@@ -828,6 +828,9 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				races = HORDE_ONLY,
 				lvl = 25,
 				groups = {
+					objective(1, {	-- Escort Lakota Windsong from the Darkcloud Pinnacle
+						provider = { "n", 10646 },	-- Lakota Windsong
+					}),
 					i(15469),	-- Windsong Cinch
 					i(15468),	-- Windsong Drape
 				},
@@ -1253,6 +1256,11 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				timeline = { REMOVED_4_0_3 },
 				races = HORDE_ONLY,
 				lvl = 25,
+				groups = {
+					objective(1, {	-- Escort Pao'ka from Highperch
+						provider = { "n", 10427 },	-- Pao'ka Swiftmountain
+					}),
+				},
 			}),
 			q(25873, {	-- Horn of the Traitor [A]
 				sourceQuest = 25835,	-- Free Freewind Post [A]
@@ -1576,6 +1584,9 @@ maproot(KALIMDOR, THOUSAND_NEEDLES, {
 				races = HORDE_ONLY,
 				lvl = 23,
 				groups = {
+					objective(1, {	-- Protect Kanati Greycloud
+						provider = { "n", 10638 },	-- Kanati Greycloud
+					}),
 					i(15461),	-- Lightheel Boots
 					i(15462),	-- Loamflake Bracers
 					i(15463),	-- Palestrider Gloves

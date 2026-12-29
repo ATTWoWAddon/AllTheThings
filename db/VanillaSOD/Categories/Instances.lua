@@ -671,7 +671,7 @@ qo(1,{cr=9448,providers={{"i",22228}}})}}),
 q(8965,{c={2,5,7},cost={{"i",22115,1}},lvl=58,maps={33,1424},qg=16033,sourceQuest=8961,g={
 qo(1,{providers={{"i",22229}}})}}),
 q(8945,{coords=14230308501675,lvl=58,maps={317},qg=16016,sourceQuests={8929,8930},g={
-i(22137,{b=1,q=1})}}),
+qo(1,{providers={{"n",16031}}})}}),
 q(8949,{lvl=58,maps={234,235,236,237,238,250,251,252,253,254,255},qg=16032,sourceQuest=8948,g={
 qo(1,{providers={{"i",21982}}}),
 i(22150,{b=1,f=51,q=3}),
@@ -7546,6 +7546,7 @@ s(160445,12114,{b=1,f=5,loc=44,q=2}),
 s(160446,12115,{b=1,f=7,loc=45,q=2}),
 s(160444,12113,{b=1,f=3,q=2})}}),
 q(4322,{lvl=50,qg=9023,r=2,sourceQuest=4282,g={
+qo(1,{providers={{"n",9023}}}),
 s(160428,12061,{b=1,f=25,q=2}),
 s(160429,12062,{b=1,f=20,q=2}),
 i(12065,{b=1,f=53,q=2})}}),
@@ -7586,7 +7587,8 @@ q(6501,{coords=14530782001810,description="Go to Haleh in Winterspring. Use the 
 q(4002,{coords=14540316103783,lvl=48,qg=4949,r=1,sourceQuest=4001}),
 q(4362,{coords=14550390905619,lvl=50,qg=2784,r=2,sourceQuest=4361,g={
 qo(1,{providers={{"n",9019}}})}}),
-q(6403,{coords=14530647007680,description="This quest can be solo'd. Do NOT touch anything and let Bolvar take care of the dragons. They do heavy AOE, you will likely die unless you're in a raid group of 20+.",lvl=50,qg=12580,r=2,sourceQuest=6402}),
+q(6403,{coords=14530647007680,description="This quest can be solo'd. Do NOT touch anything and let Bolvar take care of the dragons. They do heavy AOE, you will likely die unless you're in a raid group of 20+.",lvl=50,qg=12580,r=2,sourceQuest=6402,g={
+qo(1,{providers={{"n",12580}}})}}),
 q(4286,{coords=14280846006870,lvl=50,qg=9177,r=2,g={
 qo(1,{providers={{"i",11468}}}),
 i(11883,{b=1,q=1})}}),
@@ -7619,7 +7621,8 @@ s(160442,12111,{b=1,f=7,loc=44,q=2}),
 s(160439,12108,{b=1,f=6,loc=42,q=2})}}),
 q(4003,{coords=14540316103783,lvl=48,qg=4949,r=1,sourceQuest=4002,g={
 qo(1,{providers={{"n",9019}}})}}),
-q(3702,{coords=14550383705531,lvl=50,qg=8879,r=2}),
+q(3702,{coords=14550383705531,lvl=50,qg=8879,r=2,g={
+qo(1,{providers={{"n",8879}}})}}),
 q(3701,{coords=14550383705531,lvl=50,maps={1428},qg=8879,r=2,sourceQuest=3702,g={
 qo(1,{providers={{"o",153556}}}),
 i(12102,{b=1,f=52,q=2})}}),
@@ -7637,7 +7640,8 @@ q(4223,{coords=14330300004450,lvl=48,qg=344,r=2,sourceQuest=4186}),
 q(4224,{coords=14280847406902,lvl=48,qg=9560,r=2,sourceQuest=4223,g={
 qo(1,{coords=14280650002380,providers={{"n",9563}}})}}),
 q(4133,{coords=14580501006800,isBreadcrumb=1,lvl=50,nextQuests={4134},qg=5204,r=1}),
-q(3982,{lvl=48,qg=9020,r=1,sourceQuest=3981}),
+q(3982,{lvl=48,qg=9020,r=1,sourceQuest=3981,g={
+qo(1,{providers={{"n",9020}}})}}),
 q(4001,{lvl=48,qg=9020,r=1,sourceQuest=3982,g={
 qo(1,{providers={{"n",9021}}})}}),
 q(4324,{coords=14460670002400,isBreadcrumb=1,lvl=48,nextQuests={4136},qg=9706})}),
@@ -9045,6 +9049,7 @@ q(4604,{providers={{"o",15085}},repeatable=1,sourceQuest=4606,u=2,g={
 qo(1,{cost={{"i",9308,1}},u=2}),
 i(9363,{b=1,q=1,u=2})}})}}),
 q(2904,{lvl=20,maps={1434},qg=7850,u=2,g={
+qo(1,{providers={{"n",7850}},u=2}),
 s(159421,9536,{b=1,f=4,loc=41,q=2,u=2}),
 s(159420,9535,{b=1,f=6,loc=43,q=2,u=2})}}),
 q(2931,{coords=14420596006700,isBreadcrumb=1,lvl=25,nextQuests={2930},qg=4077,r=2,u=2}),
@@ -9572,6 +9577,7 @@ i(17764,{b=1,crs={12242,13739},description="Maraudos is located inside the purpl
 i(17765,{b=1,crs={12243,13738},description="Veng is located inside the orange path of Maraudon, wandering by the end of the path.\n\nTo attack him, use the Amulet of Spirits that you got from The Nameless Prophet.",q=1}),
 i(17774,{b=1,f=53,q=2})}}),
 q(7046,{lvl=41,qg=13716,sourceQuest=7044,g={
+qo(1,{providers={{"n",13716}}}),
 i(17191,{b=1,description="This item is used to open the portal to the Inner Falls just after Celebras the Cursed in Maraudon.",q=3})}}),
 q(7028,{coords=14430622003960,lvl=41,qg=13656,g={
 qo(1,{providers={{"i",17684}}}),
@@ -9723,6 +9729,7 @@ qo(1,{providers={{"n",7358}}}),
 s(160191,10823,{b=1,f=25,q=3}),
 i(10824,{b=1,f=51,q=3})}}),
 q(3525,{lvl=32,providers={{"o",152097}},qg=8516,sourceQuest=3523,g={
+qo(1,{providers={{"n",8516}}}),
 i(10710,{b=1,f=52,q=3})}}),
 q(3523,{lvl=32,qg=8516,qi=10682})}),
 h(-63,{
@@ -9802,6 +9809,7 @@ s(157700,4197,{b=1,f=4,loc=41,q=3}),
 s(158671,6742,{b=1,f=6,loc=45,q=3}),
 s(157107,3041,{f=31,lvl=26,q=2})}}),
 q(1144,{lvl=22,qg=4508,g={
+qo(1,{providers={{"n",4508}}}),
 i(6748,{b=1,f=52,q=2}),
 i(6750,{b=1,f=52,q=2}),
 i(6749,{b=1,f=52,q=2})}})}),
@@ -10426,6 +10434,7 @@ qo(1,{cost={{"i",13180,5}}}),
 s(160898,13216,{b=1,f=4,loc=40,q=2}),
 i(13217,{b=1,f=52,q=2})}}),
 q(5944,{coords=14220420001480,lvl=52,qg=1842,sourceQuest=5862,g={
+qo(1,{providers={{"n",1842}}}),
 s(162314,15418,{b=1,f=24,q=3}),
 i(15411,{b=1,f=51,q=3}),
 s(162315,15421,{b=1,f=3,q=3}),
@@ -10861,7 +10870,10 @@ q(377,{coords=14310720004680,lvl=24,qg=270,r=2,g={
 qo(1,{providers={{"i",3628}}}),
 s(157029,2906,{b=1,f=6,loc=46,q=2}),
 s(156577,2033,{b=1,f=5,loc=47,q=2})}}),
-q(387,{coords=14530412005800,lvl=22,qg=1719,r=2}),
+q(387,{coords=14530412005800,lvl=22,qg=1719,r=2,g={
+qo(1,{providers={{"n",1706}}}),
+qo(2,{providers={{"n",1711}}}),
+qo(3,{providers={{"n",1715}}})}}),
 q(388,{coords=14530736004770,lvl=22,qg=1721,r=2,g={
 qo(1,{crs={1663,1706,1707,1708,1711,1715,1716,1720},providers={{"i",2909}}})}}),
 q(378,{coords=14370498001820,lvl=25,qg=1074,r=2,sourceQuest=303,g={

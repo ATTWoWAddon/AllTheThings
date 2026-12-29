@@ -438,6 +438,11 @@ maproot(KALIMDOR, ASHENVALE, {
 				},
 				races = HORDE_ONLY,
 				lvl = 19,
+				groups = {
+					objective(1, {	-- Escort Ruul from the Thistlefurs
+						provider = { "n", 12818 },	-- Ruul Snowhoof
+					}),
+				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, q(78575, {	-- Hirzek
 				sourceQuest = 78561,	-- Elixir of Insight (2/2)
@@ -941,6 +946,9 @@ maproot(KALIMDOR, ASHENVALE, {
 				races = ALLIANCE_ONLY,
 				lvl = 19,
 				groups = {
+					objective(1, {	-- Protect Feero Ironhand
+						provider = { "n", 4484 },	-- Feero Ironhand
+					}),
 					i(5323),	-- Everglow Lantern
 					i(6721),	-- Chestplate of Kor
 				},
@@ -1231,6 +1239,9 @@ maproot(KALIMDOR, ASHENVALE, {
 				races = HORDE_ONLY,
 				lvl = 20,
 				groups = {
+					objective(1, {	-- Take Silverwing Outpost
+						provider = { "n", 12858 },	-- Torek
+					}),
 					i(16889),	-- Polished Walking Staff
 					i(16890),	-- Slatemetal Cutlass
 				},

@@ -161,13 +161,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 					timeline = { REMOVED_4_0_3 },
 					lvl = 32,
-					-- #if BEFORE 4.0.3
 					groups = {
+						objective(1, {	-- Protect Belnistrasz while he performs the ritual to shut down the idol
+							provider = { "n", 8516 },	-- Belnistrasz
+						}),
+						-- #if BEFORE 4.0.3
 						i(10710, {	-- Dragonclaw Ring
 							timeline = { REMOVED_6_0_2 },
 						}),
+						-- #endif
 					},
-					-- #endif
 				}),
 				q(27022, {	-- Extinguishing the Idol (After Cataclysm)
 					sourceQuest = 27019,	-- Scourge of the Downs (After Cataclysm)
