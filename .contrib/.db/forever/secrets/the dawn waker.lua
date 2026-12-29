@@ -59,13 +59,31 @@ root(ROOTS.Secrets, {
 				},
 			}),
 			i(279275, {	-- Clouded Water Globe
-				description = "Step 4 (Alliance): Combine 20 Mathystral Amulet Fragments from the naga in the Ruins of Mathystra, use the amulet to summon Baron Marinous, and loot the globe. Hand it to Onu in the Grove of the Ancients, then talk to him again to get it back.",
+				description = "Step 4 (Alliance): Combine 20 Mathystral Amulet Fragments from the naga in the Ruins of Mathystra, use the amulet to summon Baron Marinous, and loot the globe. Hand it to Onu in the Grove of the Ancients.",
 				coord = { 59.0, 22.9, MAP.DARKSHORE },
 				cr = 270294,	-- Baron Marinous
 			}),
 			i(16782, {	-- Strange Water Globe
-				description = "Step 4 (Horde): Loot the globe from Baron Aquanis in Blackfathom Deeps. Hand it to Je'neu at Zoram'gar Outpost, then talk to him again to get it back.",
+				description = "Step 4 (Horde): Loot the globe from Baron Aquanis in Blackfathom Deeps. Hand it to Je'neu at Zoram'gar Outpost.",
 				cr = 12876,	-- Baron Aquanis
+			}),
+			n(3616, {	-- Onu
+				description = "Step 4 (Alliance): Once you've handed in the Clouded Water Globe, talk to Onu again to get the globe back.",
+				sourceQuest = 98028,	-- Baron Marinous
+				coord = { 43.6, 76.4, MAP.DARKSHORE },
+				races = ALLIANCE_ONLY,
+				groups = {
+					i(282337),	-- Befouled Water Globe
+				},
+			}),
+			n(12736, {	-- Je'neu Sancrea <The Earthen Ring>
+				description = "Step 4 (Horde): Once you've handed in the Strange Water Globe, talk to Je'neu again to get the globe back.",
+				sourceQuest = 6922,	-- Baron Aquanis
+				coord = { 11.6, 34.2, MAP.ASHENVALE },
+				races = HORDE_ONLY,
+				groups = {
+					i(282337),	-- Befouled Water Globe
+				},
 			}),
 			n(273642, {	-- Highborne Spirit
 				description = "Step 5: Wear the Ancient Heirloom and carry your water globe to Zoram Strand, where the Highborne Spirit appears. It sends you to the Tower of Althalaxx.",

@@ -12,8 +12,12 @@ i(272313)}}),
 n(259012,{coords=25210658007440,description="Step 3: Bring the Ancient Hilt to Ealaane, then find the Ancient Skyborne Blade (it moves between several spots on the island) and bring it back for Eluvi'ana.",g={
 s(303379,264501,{b=1,f=25,lvl=8,spellID=1315226}),
 s(309603,276188,{b=1,f=25})}}),
-i(279275,{b=1,coords=14390590002290,cr=270294,description="Step 4 (Alliance): Combine 20 Mathystral Amulet Fragments from the naga in the Ruins of Mathystra, use the amulet to summon Baron Marinous, and loot the globe. Hand it to Onu in the Grove of the Ancients, then talk to him again to get it back.",lvl=17}),
-i(16782,{b=1,cr=12876,description="Step 4 (Horde): Loot the globe from Baron Aquanis in Blackfathom Deeps. Hand it to Je'neu at Zoram'gar Outpost, then talk to him again to get it back.",lvl=21}),
+i(279275,{b=1,coords=14390590002290,cr=270294,description="Step 4 (Alliance): Combine 20 Mathystral Amulet Fragments from the naga in the Ruins of Mathystra, use the amulet to summon Baron Marinous, and loot the globe. Hand it to Onu in the Grove of the Ancients.",lvl=17}),
+i(16782,{b=1,cr=12876,description="Step 4 (Horde): Loot the globe from Baron Aquanis in Blackfathom Deeps. Hand it to Je'neu at Zoram'gar Outpost.",lvl=21}),
+n(3616,{coords=14390436007640,description="Step 4 (Alliance): Once you've handed in the Clouded Water Globe, talk to Onu again to get the globe back.",r=2,sourceQuest=98028,g={
+i(282337,{b=1,spellID=1314297})}}),
+n(12736,{coords=14400116003420,description="Step 4 (Horde): Once you've handed in the Strange Water Globe, talk to Je'neu again to get the globe back.",r=1,sourceQuest=6922,g={
+i(282337,{b=1,spellID=1314297})}}),
 n(273642,{coords=14400156001920,description="Step 5: Wear the Ancient Heirloom and carry your water globe to Zoram Strand, where the Highborne Spirit appears. It sends you to the Tower of Althalaxx."}),
 n(3660,{coords=14390564002650,description="Step 6: Kill Narassin at the top of the Tower of Althalaxx for the Azsharan Key, then open the strongbox behind him for Narassin's Tome. Return to the Highborne Spirit afterwards.",g={
 i(282406,{b=1,spellID=3366})}}),
