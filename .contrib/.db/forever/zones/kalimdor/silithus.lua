@@ -361,7 +361,6 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
 				isBreadcrumb = true,
 				lvl = 54,
-				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
 			}),
 			q(8737, {	-- Azure Templar
 				qs = 21245,	-- Tactical Task Briefing I (QS!)
@@ -658,7 +657,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				coord = { 52.0, 38.2, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
 				lvl = 54,
-				timeline = { TIMELINE.CREATED_1_60_1 },	-- Abyssal Council, not live yet
+				-- TODO: can be accepted, but players on Wowhead say the Twilight Cultist set and Abyssal Crests don't drop in Forever
 				groups = {
 					objective(1, {	-- 0/1 Large Brilliant Shard
 						cost = {{ "i", 14344, 1 }},	-- Large Brilliant Shard

@@ -4935,7 +4935,7 @@ q(8786,{lvl=60,qs=21261,r=1,repeatable=1,u=1,g={
 qo(1,{cost={{"i",3855,3}}}),
 i(20800,{b=1}),
 i(21386,{b=1})}}),
-q(8331,{coords=14510487003790,isBreadcrumb=1,lvl=54,minReputation={609,3000},nextQuests={8332},qg=15270,u=1}),
+q(8331,{coords=14510487003790,isBreadcrumb=1,lvl=54,minReputation={609,3000},nextQuests={8332},qg=15270}),
 q(8737,{lvl=60,qs=21245,repeatable=1,u=1,g={
 qo(1,{providers={{"n",15211}}}),
 i(20801,{b=1}),
@@ -5006,7 +5006,7 @@ qo(2,{cost={{"i",19440,4}}}),
 qo(3,{cost={{"i",20452,4}}}),
 i(20800,{b=1}),
 i(21266,{b=1})}}),
-q(8332,{coords=14510520003820,lvl=54,minReputation={609,3000},qg=15282,sourceQuest=8331,u=1,g={
+q(8332,{coords=14510520003820,lvl=54,minReputation={609,3000},qg=15282,sourceQuest=8331,g={
 qo(1,{cost={{"i",14344,1}}}),
 qo(2,{cost={{"i",20513,3}}}),
 i(20422,{f=51,spellID=24748})}}),
