@@ -616,7 +616,7 @@ root(ROOTS.NeverImplemented, n(EXPLORATION, {
 		-- 10.1.7
 		expansion(EXPANSION.DF, patch(1,7), {
 			-- Scenario: Reforging the Tyr's Guard
-			map_exploration(14970),	-- The Black
+			map_exploration(14970),	-- The Black Empire
 
 			-- NYI?
 			exploration(14966),	-- Dev Map - Exile's Reach

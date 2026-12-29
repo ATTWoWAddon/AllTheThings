@@ -610,7 +610,6 @@ root(ROOTS.NeverImplemented, n(PROFESSIONS, {
 				i(141061),	-- Technique: Grimoire of the Abyssal (Item never made it into the game)
 				-- #endif
 				i(141065),	-- Technique: Grimoire of the Terrorguard (Item never made it into the game)
-				i(141065),	-- Technique: Grimoire of the Terrorguard
 			}),
 
 			-- 7.2.0

@@ -2305,7 +2305,7 @@ root(ROOTS.HiddenAchievementTriggers, {
 			ach(15875),	-- Dragon Isles Jewelcrafting 100 (DNT)
 			ach(15876),	-- Dragon Isles Leatherworking 25 (DNT)
 			ach(15877),	-- Dragon Isles Leatherworking 50 (DNT)
-			ach(15878),	-- Dragon Isles Leatherworking 100 (DNT)
+			ach(15878),	-- Dragon Isles Leatherworking 60 (DNT)
 			ach(15879),	-- Dragon Isles Mining 25 (DNT)
 			ach(15880),	-- Dragon Isles Mining 50 (DNT)
 			ach(15881),	-- Dragon Isles Mining 100 (DNT)
@@ -2486,10 +2486,10 @@ root(ROOTS.HiddenAchievementTriggers, {
 			ach(16425),	-- I'm a Template Character [DNT]
 			ach(16449),	-- [DNT] <Hidden> Mythic+ Rating > 0 (Dragonflight, any season)
 			ach(16520),	-- 10.0 Dragonflight - Expansion Quest Launch (Meet Wrathion/Ebyssian)
-			ach(16662),	-- Dragon Isles Blacksmithing 75 (DNT)
-			ach(16663),	-- Dragon Isles Tailoring 75 (DNT)
-			ach(16664),	-- Dragon Isles Jewelcrafting 75 (DNT)
-			ach(16665),	-- Dragon Isles Engineering 75 (DNT)
+			ach(16662),	-- Dragon Isles Blacksmithing 60 (DNT)
+			ach(16663),	-- Dragon Isles Tailoring 60 (DNT)
+			ach(16664),	-- Dragon Isles Jewelcrafting 60 (DNT)
+			ach(16665),	-- Dragon Isles Engineering 60 (DNT)
 			ach(16745),	-- Total Crafting Orders Fulfilled
 			ach(16746),	-- Public Crafting Orders Fulfilled
 			ach(16747),	-- Guild Crafting Orders Fulfilled

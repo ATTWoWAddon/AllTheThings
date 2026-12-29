@@ -382,7 +382,7 @@ root(ROOTS.NeverImplemented, filter(MISC, {
 			i(159692),	-- Set Keystone Map: The Arcway
 			i(159690),	-- Set Keystone Map: Upper Karazhan
 			i(159693),	-- Set Keystone Map: Vault of the Wardens
-			i(158782),	-- Warchief's Prideful
+			i(158782),	-- Warchief's Pride
 			i(158922),	-- Zany Zombified Raptor
 			i(159224),	-- Zuldazar Hearthstone
 		}),
@@ -849,7 +849,6 @@ root(ROOTS.NeverImplemented, filter(MISC, {
 			i(184609),	-- Korrath's Grimoire: Belidir
 			i(184610),	-- Korrath's Grimoire: Gyadrek
 			i(184649),	-- Mawrat Cannon
-			i(184649),	-- Mawrat Cannon
 			i(184612),	-- Mawsworn Orders
 			i(184206),	-- Moth-Eaten Covenant Cloak
 			i(181868),	-- Murder Vacation
@@ -1112,7 +1111,7 @@ root(ROOTS.NeverImplemented, filter(MISC, {
 			i(193774),	-- Furyforged Plating
 			i(198479),	-- Gale Rider
 			i(200607),	-- Half-Eaten Banana
-			i(199343),	-- Immaculate Sac of Swog Treasures
+			i(199343),	-- Immaculate Sack of Swog Treasures
 			i(199187),	-- Impossible Sheet Music
 			i(191244),	-- I.P.F. Mark 15
 			i(196182),	-- Journal Entry

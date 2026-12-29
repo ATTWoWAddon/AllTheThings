@@ -201,6 +201,7 @@ root(ROOTS.NeverImplemented, n(MAPS, {
 			m(1617),	-- TG12_Floor [Deprecated]
 			m(1636),	-- Torghast
 			m(1788),	-- Torghast
+			m(1656),	-- Torghast - Map Floor 10 [Deprecated]
 			m(1715),	-- Vestibule Of Eternity
 			m(1724),	-- Vortrexxis
 			-- 2 (Taxi and Adventure)
@@ -216,7 +217,6 @@ root(ROOTS.NeverImplemented, n(MAPS, {
 			m(1647),	-- The Shadowlands
 			m(1645),	-- Torghast
 			-- 3 (Minimap)
-			m(1656),	-- Floor 10
 			m(1833),	-- Torghast
 			m(1848),	-- Torghast - Map Floor 14
 			m(1849),	-- Torghast - Map Floor 16
