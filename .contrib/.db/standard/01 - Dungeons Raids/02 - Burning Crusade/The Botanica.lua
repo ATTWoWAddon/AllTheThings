@@ -251,7 +251,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					{ "i", 265847 },	-- Communal Warpforged Key
 					-- #endif
 					{ "i", 30634 },	-- Warpforged Key
+					-- #if ANYCLASSIC
 					{ "i", 185692 },	-- Warpforged Key (Phase 4)
+					-- #endif
 				},
 				-- #endif
 				lvl = lvlsquish(70, 70, 30),

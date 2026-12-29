@@ -298,7 +298,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				aqd = {
 					attunement = {
 						{ "i", 30622 },	-- Flamewrought Key [A]
+						-- #if ANYCLASSIC
 						{ "i", 185687 },	-- Flamewrought Key [A] (Phase 4)
+						-- #endif
 						-- #if CLASSIC_ANNIVERSARY
 						{ "i", 265830 },	-- Communal Flamewrought Key [A]
 						-- #endif
@@ -307,7 +309,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				hqd = {
 					attunement = {
 						{ "i", 30637 },	-- Flamewrought Key [H]
+						-- #if ANYCLASSIC
 						{ "i", 185686 },	-- Flamewrought Key [H] (Phase 4)
+						-- #endif
 						-- #if CLASSIC_ANNIVERSARY
 						{ "i", 265826 },	-- Communal Flamewrought Key [H]
 						-- #endif

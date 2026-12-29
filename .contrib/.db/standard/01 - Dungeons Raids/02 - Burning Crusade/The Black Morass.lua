@@ -227,7 +227,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					{ "i", 265849 },	-- Communal Key of Time
 					-- #endif
 					{ "i", 30635 },	-- Key of Time
+					-- #if ANYCLASSIC
 					{ "i", 185693 },	-- Key of Time (Phase 4)
+					-- #endif
 				},
 				sourceQuest = 10296,	-- The Black Morass
 				-- #endif

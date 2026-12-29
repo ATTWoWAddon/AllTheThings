@@ -373,7 +373,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				description = "You need to have a key to the instance in order to access this mode.",
 				attunement = {
 					{ "i", 30633 },	-- Auchenai Key
+					-- #if ANYCLASSIC
 					{ "i", 185691 },	-- Auchenai Key (Phase 4)
+					-- #endif
 					-- #if CLASSIC_ANNIVERSARY
 					{ "i", 265845 },	-- Communal Auchenai Key
 					-- #endif
