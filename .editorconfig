@@ -636,3 +636,13 @@ indent_size = 4
 tab_width = 4
 trim_trailing_whitespace = true
 insert_final_newline = true
+
+# Trailing tabs represent empty ObjectDB TSV fields and must be preserved.
+[/.contrib/.raw/ObjectDB/*.tsv]
+charset = utf-8
+end_of_line = lf
+indent_style = unset
+indent_size = unset
+tab_width = unset
+trim_trailing_whitespace = false
+insert_final_newline = true
