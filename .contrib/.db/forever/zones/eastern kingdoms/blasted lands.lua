@@ -606,6 +606,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 			}),
 			n(7846, {	-- Teremus the Devourer
 				description = "Patrols all over the zone. You may even find him in Stormwind thanks to clever kiting by a Hunter.",
+				groups = {
+					i(282027, {	-- Scales of the Devourer
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 		}),
 		n(REWARDS, {

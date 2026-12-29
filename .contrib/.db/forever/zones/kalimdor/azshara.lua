@@ -1385,7 +1385,6 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 				},
 			}),
 			n(6646, {	-- Monnos the Elder
-				isBounty = true,
 				coords = {
 					{ 82.0, 18.6, MAP.AZSHARA },
 					{ 78.6, 17.4, MAP.AZSHARA },
@@ -1397,6 +1396,11 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 					{ 59.8, 80.6, MAP.AZSHARA },
 					{ 56.4, 87.8, MAP.AZSHARA },
 					{ 59.6, 89.0, MAP.AZSHARA },
+				},
+				groups = {
+					i(284270, {	-- Ancient Giant's Gaze
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 			n(13896, {	-- Scalebeard
@@ -1503,6 +1507,11 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 			}),
 		}),
 		n(ZONE_DROPS, {
+			i(284285, {	-- Feardred's Gauntlets
+				cr = 236496,	-- Master Feardred
+				coord = { 61.8, 25.6, MAP.AZSHARA },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+			}),
 			i(249516, {	-- Formula: Enchant Gloves - Advanced Skinning (RECIPE!)
 				cr = 6196,	-- Spitelash Myrmidon
 				timeline = { TIMELINE.ADDED_1_60_1 },

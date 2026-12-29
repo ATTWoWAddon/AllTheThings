@@ -1140,6 +1140,11 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 					{ 45.8, 20.8, MAP.WESTERN_PLAGUELANDS },
 					{ 41.0, 14.6, MAP.WESTERN_PLAGUELANDS },
 				},
+				groups = {
+					i(284072, {	-- Scarlet Judge's Mace
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
+				},
 			}),
 			n(1885, {	-- Scarlet Smith
 				coords = {
@@ -1153,12 +1158,16 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WESTERN_PLAGUELANDS, {
 				},
 			}),
 			n(1851, {	-- The Husk
-				isBounty = true,
 				coords = {
 					{ 66.6, 42.6, MAP.WESTERN_PLAGUELANDS },
 					{ 65.0, 38.6, MAP.WESTERN_PLAGUELANDS },
 					{ 61.8, 37.6, MAP.WESTERN_PLAGUELANDS },
 					{ 64.2, 33.4, MAP.WESTERN_PLAGUELANDS },
+				},
+				groups = {
+					i(284066, {	-- Husk of the Husk
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			}),
 		}),
