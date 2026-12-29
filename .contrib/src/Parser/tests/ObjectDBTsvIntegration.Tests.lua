@@ -99,4 +99,12 @@ assert(tw[155] == "封印#2" and mx[155] == "Sello#2")
 assert(tw[156] == "第3步:門" and mx[156] == "Paso 3:Puerta")
 assert(de[157] == "Siegel" and de[158] == "Tor")
 assert(en[159] == "Title" and tw[159] == "標題" and de[159] == "Titel" and en[160] == "Only Lua")
+
+-- Split batches must preserve parent labels and restore literal TSV names
+-- when a later flag or correction permits them. Lua blanks and APIs still win.
+assert(tw[161] == "小門" and mx[161] == "Puerta pequeña" and de[161] == "Small Gate")
+assert(de[162] == "Small Gate" and de[163] == "Step 3:Gate.")
+assert(en[164] == "~Gate" and de[164] == "C_Tor()")
+assert(de[165] == "" and mx[165] == "Puerta local" and tw[165] == "門" and de[166] == "Tor")
+assert(en[167] == "Spell" and de[167] == "Spell")
 print("ObjectDB Lua 5.1 round trip passed.")

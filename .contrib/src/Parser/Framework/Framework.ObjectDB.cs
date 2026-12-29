@@ -25,7 +25,7 @@ namespace ATT
 				{
 					var text = new TsvObjectText(row.Names);
 					if (text.Count != 0)
-						objects.Add(row.ObjectId, new Dictionary<string, object> { ["text"] = text });
+						objects.Add(row.ObjectId, new TsvObjectEntry(text));
 				}
 			}
 			ObjectDB = objects;
@@ -99,12 +99,30 @@ namespace ATT
 		}
 
 		/**
+		 * @brief Keep the merged names available even when a Lua label hides TSV translations.
+		 * @note A later file or callback can remove the label or clear ignoretsv. The visible
+		 * text may then be missing altogether, so retain the original dictionary on the entry.
+		 */
+		private sealed class TsvObjectEntry : Dictionary<string, object>
+		{
+			public TsvObjectText Names { get; }
+
+			/** @brief Share one dictionary until a protected label needs a Lua-only view. */
+			public TsvObjectEntry(TsvObjectText names)
+			{
+				Names = names;
+				this["text"] = names;
+			}
+		}
+
+		/**
 		 * @brief Keep ordinary writable strings and one provenance bit per TSV column.
 		 * @note Equal strings can mean different things in Lua and TSV. Tracking the source on the
 		 * text dictionary avoids retaining rows or a second index of object IDs and names.
 		 */
 		private sealed class TsvObjectText : Dictionary<string, object>
 		{
+			private readonly string originalEnglish;
 			private int tsvColumns;
 
 			/**
@@ -113,6 +131,8 @@ namespace ATT
 			 */
 			public TsvObjectText(IReadOnlyDictionary<string, string> names) : base(names.Count)
 			{
+				// Lua can replace English before another batch supplies ignorewowhead.
+				originalEnglish = names["en"];
 				foreach (var name in names)
 				{
 					if (name.Value.Length == 0) continue;
@@ -141,15 +161,14 @@ namespace ATT
 			 */
 			public bool IsAnnotated(string english, bool ignoreWowhead)
 			{
-				if (!IsLiteral("en") || string.IsNullOrEmpty(english)) return false;
-				string original = (string)this["en"];
-				if (original == english || string.IsNullOrWhiteSpace(original)) return false;
+				if (string.IsNullOrEmpty(english) || originalEnglish == english ||
+					string.IsNullOrWhiteSpace(originalEnglish)) return false;
 				string plain = Regex.Replace(english, @"\|c[0-9a-fA-F]{8}|\|r", "");
 				if (!ignoreWowhead && plain == english && !Regex.IsMatch(english, @"#[0-9]+|\bStep [0-9]+:"))
 					return false;
-				// The markers themselves can delimit the name in Step 3:Gate or Seal#2.
-				// Still require a complete literal name, so Gate does not match Gateway.
-				return Regex.IsMatch(plain, @"(?:^|\s|\bStep [0-9]+:)" + Regex.Escape(original) + @"(?=$|\s|#[0-9])");
+				// Punctuation can enclose the name in [Gate] #2 or Step 3:Gate.
+				// Word characters on either side still rule out OuterGate and Gateway.
+				return Regex.IsMatch(plain, @"(?<!\w)" + Regex.Escape(originalEnglish) + @"(?!\w)");
 			}
 
 			/** @brief Keep only actual Lua or harvested fields for opt-outs and source-like debug exports. */
@@ -284,25 +303,27 @@ namespace ATT
 					if (field.Key != "text") entry[field.Key] = field.Value;
 				}
 
-				// Decide before overwriting English. A new child locale would hide
-				// the step, number or color previously inherited from Lua.
+				// Apply every batch to the same names, including explicit blanks.
+				// The previous batch may have exposed only the Lua fields.
 				entry.TryGetValue("text", out object current);
-				var names = current as Dictionary<string, object>;
-				if (names is TsvObjectText tsv)
-				{
-					bool ignoreTsv = entry.TryGetValue("ignoretsv", out bool skip) && skip;
-					bool ignoreWowhead = entry.TryGetValue("ignorewowhead", out bool manual) && manual;
-					if (ignoreTsv || (locales != null && locales.TryGetValue("en", out string english) &&
-						tsv.IsAnnotated(english, ignoreWowhead)))
-						names = tsv.LuaNames();
-				}
-
-				if (names == null || names.Count == 0) names = locales;
+				var names = (entry as TsvObjectEntry)?.Names ?? current as Dictionary<string, object>;
+				if (names == null) names = locales;
 				else if (locales != null)
 				{
 					foreach (var locale in locales) SetObjectName(names, locale.Key, locale.Value);
 				}
-				if (names == null) entry.Remove("text");
+
+				// Re-evaluate even metadata-only updates against the accumulated English.
+				// Filtering the visible text must never discard a later batch's fallback.
+				if (names is TsvObjectText tsv)
+				{
+					bool ignoreTsv = entry.TryGetValue("ignoretsv", out bool skip) && skip;
+					bool ignoreWowhead = entry.TryGetValue("ignorewowhead", out bool manual) && manual;
+					if (ignoreTsv || (tsv.TryGetValue("en", out string english) && tsv.IsAnnotated(english, ignoreWowhead)))
+						names = tsv.LuaNames();
+				}
+
+				if (names == null || names.Count == 0) entry.Remove("text");
 				else entry["text"] = names;
 			}
 		}

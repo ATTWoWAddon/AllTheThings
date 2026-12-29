@@ -52,9 +52,30 @@ function Test-ObjectDBBuilds([string] $Parser, [string] $Root, [string] $TsvFile
 	[IO.File]::WriteAllText((Join-Path $base 'root.config'), '{"shared-data":"../.db/fixture","root-data":"../.db/standard","SINGULAR_PLURAL_FIELDS_LONG":{},"IgnoreWowheadRetrieval":true}')
 	$log = Join-Path $Root 'parser.log'
 
+	# One file, a callback and GlobalDBs can all contribute to the same ID.
+	# Split the label and flag, clear an opt-out, and replace plain English
+	# with a punctuated step. The original 101-103 remain independent controls.
+	$split = @'
+AllTheThings.Zones = { { objectID = 161 }, { objectID = 162 }, { objectID = 163 } }
+AllTheThings.ObjectDB = {
+	[161] = { text = "Small Gate" },
+	[162] = { text = "Gate", ignoretsv = true },
+	[163] = { text = "Gate" },
+}
+POST_PROCESSING_FUNCTIONS[1] = function()
+	AllTheThings.ObjectDB = {
+		[161] = { text = { cn = "Small CN" } },
+		[162] = { ignoretsv = false },
+		[163] = { text = "Step 3:Gate." },
+	}
+end
+GlobalDBs.ObjectDB[161] = { ignorewowhead = true }
+'@
+
 	# Keep the export-time typo and the recoverable diagnostic separate from
 	# the merge failures. Only the diagnostic can succeed with IGNORE_ERRORS.
 	$cases = @(
+		@{ Name = 'split'; Lua = $split; Expected = '' }
 		@{ Name = 'key'; Lua = 'GlobalDBs.ObjectDB[102].text.zhTW = "Typo"'; Expected = 'ObjectDB[102].text.zhTW is not a supported locale' }
 		@{ Name = 'logged'; Lua = 'print("ERROR: fixture diagnostic")'; Expected = 'fixture diagnostic' }
 	)
@@ -123,6 +144,17 @@ function Test-ObjectDBBuilds([string] $Parser, [string] $Root, [string] $TsvFile
 					!$names.Contains('[103] = "Last Lua"') -or !$tw.Contains('[102] = "Middle"') -or
 					$de.Contains('[101] = "Tor"') -ne $enabled) {
 					throw "$name did not preserve all Lua names and the expected TSV translation."
+				}
+				if ($case.Name -eq 'split') {
+					# Only 162 can take German from TSV. Traditional Chinese on 161
+					# must still inherit the parent supplied by the callback.
+					$cn = [IO.File]::ReadAllText((Join-Path $output 'Standard/Locales/zhCN.lua'))
+					if (!$names.Contains('[161] = "Small Gate"') -or !$names.Contains('[162] = "Gate"') -or
+						!$names.Contains('[163] = "Step 3:Gate."') -or !$cn.Contains('[161] = "Small CN"') -or
+						$tw.Contains('[161]') -or $de.Contains('[161]') -or $de.Contains('[163]') -or
+						$de.Contains('[162] = "Tor"') -ne $enabled) {
+						throw "$name lost an inherited label or failed to restore a translation."
+					}
 				}
 			}
 		}

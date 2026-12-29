@@ -263,6 +263,34 @@ internal static class ObjectDBTsvIntegrationTests
 		return new Fields { { "readable", label }, { "consolidate", true }, { "text", "Group" } };
 	}
 
+	/** @brief Start each label from the same TSV row so it exercises a single Lua merge. */
+	private static void CheckLabel(string english, bool protect, bool manual = false)
+	{
+		Load(Source);
+		Merge(new Dictionary<long, object> {
+			{ 161, new Fields { { "text", english }, { "ignorewowhead", manual } } }
+		});
+		var names = Text(161);
+		Check((string)names["en"] == english, "Lost Lua label " + english);
+		Check(protect ? !names.ContainsKey("de") : (string)names["de"] == "Tor",
+			"Unexpected TSV translation for " + english);
+	}
+
+	/** @brief Punctuation can delimit a marked name. It cannot mark a plain correction by itself. */
+	private static void CheckLabelBoundaries()
+	{
+		File.WriteAllText(Path.Combine(Source, Retail), Header + Row(161, "Gate", "Tor"), Utf8);
+		foreach (string label in new[] { "Gate: #2", "[Gate] #2", "Step 3: [Gate]", "Step 3:Gate.",
+			"Step 3:Gate!", "Step 3:（Gate）", "Gate (#2)", "Gate #2, Enchanted" })
+			CheckLabel(label, true);
+		foreach (string label in new[] { "Gate: Sparse", "Gate, Sparse", "Gate (Sparse)" })
+			CheckLabel(label, true, true);
+		foreach (string label in new[] { "Gate: Phase 2", "Step 3:Gateway", "OuterGate #2",
+			"Step 3:Gatekeeper", "Gatehouse: #2", "Gate_2 #3", "Gate門 #2" })
+			CheckLabel(label, false);
+		CheckLabel("OuterGate", false, true);
+	}
+
 	/** @brief Retain raw TSV values, overlay only supplied Lua fields and keep explicit empty strings. */
 	private static void CheckMerge()
 	{
@@ -304,6 +332,10 @@ internal static class ObjectDBTsvIntegrationTests
 			Row(156, "Gate", "", "", "Puerta", "", "", "", "", "", "", "門") +
 			Row(157, "Seal", "Siegel") + Row(158, "Gate", "Tor") +
 			Row(159, "Title", "Titel") +
+			Row(161, "Gate", "Tor", "", "Puerta", "", "", "", "", "", "", "門") +
+			Row(162, "Gate", "Tor") + Row(163, "Gate", "Tor") + Row(164, "~Gate", "C_Tor()") +
+			Row(165, "Gate", "Tor", "", "Puerta", "", "", "", "", "", "", "門") +
+			Row(166, "Gate", "Tor") + Row(167, "Gate", "Tor") +
 			Row(long.MaxValue, "Large"), Utf8);
 		Load(Source);
 		Check(Objects[101].Count == 1 && (string)Text(101)["tw"] == "門", "TSV invented metadata");
@@ -338,6 +370,46 @@ internal static class ObjectDBTsvIntegrationTests
 		Check((string)Text(106)["en"] == "Scalar" && (string)Text(106)["de"] == "Deutsch", "Scalar overlay");
 		Check((string)Text(120)["en"] == "Only Lua" && (string)Text(107)["en"] == "Referenced", "Single sources");
 		CheckReviewCases();
+		CheckSplitMerges();
+	}
+
+	/** @brief Later batches can add or clear protection without losing explicit Lua values. */
+	private static void CheckSplitMerges()
+	{
+		Merge(new Dictionary<long, object> {
+			{ 161, new Fields { { "text", "Small Gate" } } },
+			{ 162, new Fields { { "ignorewowhead", true } } },
+			{ 163, new Fields { { "text", "Gate" } } },
+			{ 164, new Fields { { "ignoretsv", true } } },
+			{ 165, new Fields { { "text", new Fields { { "en", "Gate#2" }, { "de", "" } } } } },
+			{ 166, new Fields { { "text", "Small Gate" }, { "ignorewowhead", true } } },
+			{ 167, new Fields { { "text", "Step 3:Gate" } } }
+		});
+		Check((string)Text(161)["de"] == "Tor" && !Objects[164].ContainsKey("text") &&
+			!Text(165).ContainsKey("tw") && !Text(166).ContainsKey("de"), "First batch protection");
+
+		// English, the parent languages and the flag can all arrive separately.
+		Merge(new Dictionary<long, object> {
+			{ 161, new Fields { { "text", new Fields { { "cn", "小門" }, { "es", "Puerta pequeña" } } } } },
+			{ 162, new Fields { { "text", "Small Gate" } } },
+			{ 163, new Fields { { "text", "Step 3:Gate." } } },
+			{ 164, new Fields { { "ignoretsv", false } } },
+			{ 165, new Fields { { "text", new Fields { { "mx", "Puerta local" } } } } },
+			{ 166, new Fields { { "ignorewowhead", false } } },
+			{ 167, new Fields { { "text", "_.WOWAPI.GetSpellName(7)" } } }
+		});
+		// Keep the explicit child supplied while the label hid the TSV translations.
+		Check(!Text(165).ContainsKey("tw") && (string)Text(165)["mx"] == "Puerta local", "Protected child");
+		Merge(new Dictionary<long, object> {
+			{ 161, new Fields { { "ignorewowhead", true } } },
+			{ 165, new Fields { { "text", "Old Gate" } } }
+		});
+		Check(!Text(161).ContainsKey("tw") && !Text(161).ContainsKey("mx") &&
+			!Text(161).ContainsKey("de") && !Text(162).ContainsKey("de"), "Disjoint flags and names");
+		Check(!Text(163).ContainsKey("de") && (string)Text(164)["de"] == "C_Tor()" &&
+			(string)Text(165)["tw"] == "門" && (string)Text(165)["de"] == "" &&
+			(string)Text(165)["mx"] == "Puerta local" && (string)Text(166)["de"] == "Tor",
+			"Replaced labels, explicit blank and cleared flags");
 	}
 
 	/** @brief Reproduce the Lua table shapes and per-ID overlays that need special care at export. */
@@ -477,6 +549,11 @@ internal static class ObjectDBTsvIntegrationTests
 			de.Contains("[157] = \"Siegel\"") && de.Contains("[158] = \"Tor\""), "Adjacent labels and partial names");
 		Check(en.Contains("[159] = \"Title\"") && tw.Contains("[159] = \"標題\"") && en.Contains("[160] = \"Only Lua\"") &&
 			(string)Text(159)["readable"] == "Metadata", "Keep nested readable out of locale output");
+		// Verify the final projection even on Windows runners without Lua 5.1.
+		Check(cn.Contains("[161] = \"小門\"") && es.Contains("[161] = \"Puerta pequeña\"") &&
+			!tw.Contains("[161]") && !mx.Contains("[161]") && !de.Contains("[163]"), "Split label inheritance");
+		Check(en.Contains("[164] = \"~Gate\"") && de.Contains("[164] = \"C_Tor()\"") &&
+			en.Contains("[167] = _.WOWAPI.GetSpellName(7),") && !de.Contains("[167]"), "Restored literal and Lua API");
 		string debug = Path.Combine(root, ".contrib", "Debugging");
 		string objects = File.ReadAllText(Path.Combine(debug, "ObjectDB.lua"));
 		string dynamicObjects = File.ReadAllText(Path.Combine(debug, "ObjectDB (Dynamic).lua"));
@@ -533,6 +610,7 @@ internal static class ObjectDBTsvIntegrationTests
 			CheckDisabled();
 			CheckTargets();
 			CheckErrors();
+			CheckLabelBoundaries();
 			CheckMerge();
 			CheckExport(root);
 			Console.WriteLine("ObjectDB TSV integration tests passed.");
