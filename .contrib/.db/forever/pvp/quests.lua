@@ -142,12 +142,16 @@ root(ROOTS.PVP, {
 					objective(1),	-- 0/1 Get 25 honorable kills in Darkspear Islands
 				},
 			}),
-			-- Weeks 8-10 are the rest of QuestLine 6293 (QuestLineXQuest order 7-9) but aren't on Wowhead yet.
 			q(96919, {	-- Field of Honor: Week 8
-				-- TODO: confirm the name; giver (likely Wizzik Dustfizz), objectives
-				timeline = { TIMELINE.CREATED_1_60_1 },
+				qg = 267525,	-- Wizzik Dustfizz
+				coord = { 51.8, 27.2, MAP.TANARIS },
+				maps = { MAP.STRANGLETHORN_VALE },
 				lvl = 60,
+				groups = {
+					objective(1),	-- 0/1 Kill 25 players in the Battle Ring
+				},
 			}),
+			-- Weeks 9-10 are the rest of QuestLine 6293 (QuestLineXQuest order 8-9) but aren't on Wowhead yet.
 			q(96920, {	-- Field of Honor: Week 9
 				-- TODO: confirm the name; giver (likely Wizzik Dustfizz), objectives
 				timeline = { TIMELINE.CREATED_1_60_1 },
