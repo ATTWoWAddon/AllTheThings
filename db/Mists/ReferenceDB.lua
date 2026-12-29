@@ -100,6 +100,7 @@ _.OnUpdateDB=
 	OnUpdateRRQBR900 = function(t)local cost,maxReputation=t.cost,t.maxReputation if cost and maxReputation then	local info=_.WOWAPI.GetFriendshipReputation(maxReputation[1])if info then	t.repPerTurnIn,t.remainingTurnIns,t.totalTurnIns=_.Modules.FactionData.CalculateRemainingTurnIns(info.standing,900,info.maxRep)cost[1][3]=t.remainingTurnIns end	end	end,
 	OnUpdateRRQCR1000 = function(t)local cost,maxReputation=t.cost,t.maxReputation if cost and maxReputation then	t.repPerTurnIn,t.remainingTurnIns,t.totalTurnIns=_.Modules.FactionData.CalculateRemainingTurnIns(_.WOWAPI.GetFactionCurrentReputation(maxReputation[1]),1000,maxReputation[2])cost[1][3]=t.remainingTurnIns end	end,
 	OnUpdateRRQCR500 = function(t)local cost,maxReputation=t.cost,t.maxReputation if cost and maxReputation then	t.repPerTurnIn,t.remainingTurnIns,t.totalTurnIns=_.Modules.FactionData.CalculateRemainingTurnIns(_.WOWAPI.GetFactionCurrentReputation(maxReputation[1]),500,maxReputation[2])cost[1][3]=t.remainingTurnIns end	end,
+	RemovedWithPhase20_40200 = function(t)if _.Settings:GetUnobtainableFilter(20)then	t.u=2 t.rwp=nil else	t.u=nil t.rwp=40200 end	end,
 	RemovedWithPhase31_30100 = function(t)if _.Settings:GetUnobtainableFilter(31)then	t.u=2 t.rwp=nil else	t.u=nil t.rwp=30100 end	end,
 	RemovedWithPhase32_30200 = function(t)if _.Settings:GetUnobtainableFilter(32)then	t.u=2 t.rwp=nil else	t.u=nil t.rwp=30200 end	end,
 	RemovedWithPhase33_30300 = function(t)if _.Settings:GetUnobtainableFilter(33)then	t.u=2 t.rwp=nil else	t.u=nil t.rwp=30300 end	end,

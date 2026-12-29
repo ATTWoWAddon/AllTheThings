@@ -16,8 +16,8 @@ local GetCurrencyInfo = app.WOWAPI.GetCurrencyInfo;
 
 -- App locals
 ---@type function,function,function,function,function
-local GetRawField, GetRelativeByFunc, GetRelativeRawWithField, SearchForObject, IsComplete
-	= app.GetRawField, app.GetRelativeByFunc, app.GetRelativeRawWithField, app.SearchForObject, app.IsComplete
+local GetRelativeByFunc, GetRelativeRawWithField, SearchForObject, IsComplete
+	= app.GetRelativeByFunc, app.GetRelativeRawWithField, app.SearchForObject, app.IsComplete
 local GetRawFieldThings = app.GetRawFieldThings
 ---@type function
 local GetItemCount = app.WOWAPI.GetItemCount
@@ -72,6 +72,30 @@ local function PrintDebug(id, ...)
 end
 
 local GroupFilledWithMissingCollectibles = {}
+-- Returns whether the character owns or completed any one of the attunements: each of them grants entry on its own
+local function HasAnyAttunement(attunements)
+	local attunement
+	for i=1,#attunements do
+		attunement = attunements[i]
+		if attunement[1] == "i" then
+			if GetItemCount(attunement[2], true, nil, true, true) > 0 then return true end
+		elseif attunement[1] == "q" then
+			if app.IsQuestFlaggedCompleted(attunement[2]) then return true end
+		end
+	end
+end
+-- Returns whether the item is a key the character still needs: something it opens has none of its keys owned yet.
+-- e.g. a Heroic difficulty with an old, a new and a communal key is opened by whichever of them the character has
+local function IsNeededAsAttunement(itemID)
+	local groups, lone = GetRawFieldThings("itemIDAsAttunement", itemID)
+	if lone then return lone.attunement and not HasAnyAttunement(lone.attunement) end
+	if not groups then return end
+	local attunements
+	for i=1,#groups do
+		attunements = groups[i].attunement
+		if attunements and not HasAnyAttunement(attunements) then return true end
+	end
+end
 -- Function which returns if a Thing has a cost based on a given 'ref' Thing, which has been previously determined as a
 -- possible collectible. The return value indicates the collectibility
 -- nil - Already collected or not available to obtain
@@ -119,7 +143,7 @@ local function CheckCollectible(ref, costid)
 	end
 	-- Used to make an attunement item (instance key) which the character doesn't have yet
 	local refItemID = ref.itemID
-	if refItemID and GetRawField("itemIDAsAttunement", refItemID) and GetItemCount(refItemID, true, nil, true, true) == 0 then
+	if refItemID and IsNeededAsAttunement(refItemID) then
 		return GetRecursiveFilterRequirement(ref, ExtraFilters)
 	end
 	-- NPC/Sym are Filler checks
@@ -419,7 +443,7 @@ local function FinishCostAssignmentsForItem(itemID, costs, refresh, chainUpdate)
 	end
 	isCost = isCost or isProv
 	-- Attunement items (instance keys) are needed until the character has one, but never buy anything
-	if not isCost and GetRawField("itemIDAsAttunement", itemID) and GetItemCount(itemID, true, nil, true, true) == 0 then
+	if not isCost and IsNeededAsAttunement(itemID) then
 		isCost = true
 		owned, total = 0, 1
 	end

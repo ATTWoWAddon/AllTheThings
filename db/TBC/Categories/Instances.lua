@@ -7911,7 +7911,7 @@ s(137759,27412,{b=1,f=28,lvl=65,q=3}),
 s(137761,27414,{b=1,f=6,loc=40,lvl=65,q=3}),
 i(27413,{b=1,f=52,lvl=65,q=3}),
 s(137758,27411,{b=1,f=4,loc=47,lvl=65,q=3})}})}),
-d(2,{attunement={{"i",30633},{"i",265845}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
+d(2,{attunement={{"i",30633},{"i",185691},{"i",265845}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={18371,18373},g={
 i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30587,{b=1,q=4}),
@@ -8001,8 +8001,8 @@ s(134441,24063,{b=1,f=5,loc=45,lvl=60,q=3}),
 s(134533,24155,{b=1,f=28,lvl=60,q=3}),
 i(24154,{b=1,f=52,lvl=60,q=3})}})}),
 d(2,_.ResolveQuestData({aqd=
-{attunement={{"i",30622},{"i",265830}}},description="You need to have a key to the instance in order to access this mode.",hqd=
-{attunement={{"i",30637},{"i",265826}}},lvl=70,g={
+{attunement={{"i",30622},{"i",185687},{"i",265830}}},description="You need to have a key to the instance in order to access this mode.",hqd=
+{attunement={{"i",30637},{"i",185686},{"i",265826}}},lvl=70,g={
 h(-19,{crs={17306,17307,17308},g={
 i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30593,{b=1,q=4}),
@@ -8214,7 +8214,7 @@ i(25962,{b=1,f=52,lvl=64,q=3}),
 s(136302,25955,{b=1,f=6,loc=40,lvl=64,q=3}),
 s(136303,25956,{b=1,f=7,loc=43,lvl=64,q=3}),
 i(25954,{b=1,f=51,lvl=64,q=3})}})}),
-d(2,{attunement={{"i",30633},{"i",265845}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
+d(2,{attunement={{"i",30633},{"i",185691},{"i",265845}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={18341,18343,18344,22927},g={
 i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30584,{b=1,q=4}),
@@ -8334,7 +8334,7 @@ i(27440,{b=1,f=51,lvl=66,q=3}),
 s(137781,27434,{b=1,f=5,loc=41,lvl=66,q=3}),
 s(137780,27433,{b=1,f=4,loc=41,lvl=66,q=3}),
 s(137778,27431,{b=1,f=20,lvl=66,q=3})}})}),
-d(2,{attunement={{"i",265849},{"i",30635}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
+d(2,{attunement={{"i",265849},{"i",30635},{"i",185693}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={17848,17862,18096},g={
 i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30589,{b=1,q=4}),
@@ -8436,7 +8436,7 @@ h(-63,{
 r(35520,{b=1,cr=18320,itemID=29669,learnedAt=340,q=2,requireSkill=165,rwp=50004})}),
 e(543,{npcID=18473,g={
 ach(653)}})}),
-d(2,{attunement={{"i",30633},{"i",265845}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
+d(2,{attunement={{"i",30633},{"i",185691},{"i",265845}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={18472,18473,23035},g={
 i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30553,{b=1,q=4}),
@@ -8531,7 +8531,7 @@ e(546,{npcID=18732,g={
 i(30827,{q=1})}}),
 e(547,{npcID=18708,g={
 ach(654)}})}),
-d(2,{attunement={{"i",30633},{"i",265845}},description="You need to have 2 keys to the instance in order to access this mode.",lvl=70,g={
+d(2,{attunement={{"i",30633},{"i",185691},{"i",265845}},description="You need to have 2 keys to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={18667,18708,18731,18732},g={
 i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30559,{b=1,q=4}),
@@ -8612,7 +8612,7 @@ s(138577,28231,{b=1,f=6,loc=42,lvl=70,q=3})}})}}),
 d(1,{
 e(551,{npcID=20912,g={
 ach(660)}})}),
-d(2,{attunement={{"i",265847},{"i",30634}},description="You need to have 2 keys to the instance in order to access this mode.",lvl=70,g={
+d(2,{attunement={{"i",265847},{"i",30634},{"i",185692}},description="You need to have 2 keys to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={20870,20885,20886,20912},g={
 i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30582,{b=1,q=4}),
@@ -8681,7 +8681,7 @@ i(28190,{b=1,f=53,lvl=70,q=3})}})}}),
 d(1,{
 e(554,{npcID=17881,g={
 ach(655)}})}),
-d(2,{attunement={{"i",265849},{"i",30635}},description="You need to have a key to the instance and the quest \"The Black Morass\" in order to access this mode.",lvl=70,sourceQuest=10296,g={
+d(2,{attunement={{"i",265849},{"i",30635},{"i",185693}},description="You need to have a key to the instance and the quest \"The Black Morass\" in order to access this mode.",lvl=70,sourceQuest=10296,g={
 h(-19,{crs={17879,17880,17881},g={
 i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30558,{b=1,q=4}),
@@ -8745,8 +8745,8 @@ s(134774,24397,{b=1,f=4,loc=42,lvl=61,q=3}),
 s(134773,24396,{b=1,f=5,loc=42,lvl=61,q=3}),
 s(134771,24394,{b=1,f=22,lvl=61,q=3})}})}),
 d(2,_.ResolveQuestData({aqd=
-{attunement={{"i",30622},{"i",265830}}},description="You need to have a key to the instance in order to access this mode.",hqd=
-{attunement={{"i",30637},{"i",265826}}},lvl=70,g={
+{attunement={{"i",30622},{"i",185687},{"i",265830}}},description="You need to have a key to the instance in order to access this mode.",hqd=
+{attunement={{"i",30637},{"i",185686},{"i",265826}}},lvl=70,g={
 h(-19,{crs={17377,17380,17381},g={
 i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30601,{b=1,q=4}),
@@ -8839,7 +8839,7 @@ s(138687,28341,{b=1,f=28,lvl=70,q=3})}})}}),
 d(1,{
 e(562,{npcID=17977,g={
 ach(659)}})}),
-d(2,{attunement={{"i",265847},{"i",30634}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
+d(2,{attunement={{"i",265847},{"i",30634},{"i",185692}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={17975,17976,17977,17978,17980},g={
 i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30574,{b=1,q=4}),
@@ -8907,7 +8907,7 @@ s(138550,28204,{b=1,f=5,loc=42,lvl=70,q=3})}})}}),
 d(1,{
 e(565,{npcID=19220,g={
 ach(658)}})}),
-d(2,{attunement={{"i",265847},{"i",30634}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
+d(2,{attunement={{"i",265847},{"i",30634},{"i",185692}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={19219,19220,19221},g={
 i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30566,{b=1,q=4}),
@@ -9017,8 +9017,8 @@ d(1,{
 e(569,{npcID=16808,g={
 ach(657)}})}),
 d(2,_.ResolveQuestData({aqd=
-{attunement={{"i",30622},{"i",265830}}},description="You need to have 2 keys to the instance in order to access this mode.",hqd=
-{attunement={{"i",30637},{"i",265826}}},lvl=70,g={
+{attunement={{"i",30622},{"i",185687},{"i",265830}}},description="You need to have 2 keys to the instance in order to access this mode.",hqd=
+{attunement={{"i",30637},{"i",185686},{"i",265826}}},lvl=70,g={
 h(-19,{crs={16807,16808,16809,20923},g={
 i(29434,{b=1,lvl=70,q=4}),
 i(30547,{b=1,q=4}),
@@ -9085,7 +9085,7 @@ s(134742,24365,{b=1,f=5,loc=44,lvl=62,q=3}),
 s(134743,24366,{b=1,f=6,loc=41,lvl=62,q=3}),
 s(134739,24362,{b=1,f=3,lvl=62,q=3}),
 s(134740,24363,{b=1,f=7,loc=42,lvl=62,q=3})}})}),
-d(2,{attunement={{"i",30623},{"i",265843}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
+d(2,{attunement={{"i",30623},{"i",185690},{"i",265843}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={17941,17942,17991},g={
 i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30604,{b=1,q=4}),
@@ -9175,7 +9175,7 @@ s(138146,27799,{b=1,f=4,loc=42,lvl=70,q=3})}})}}),
 d(1,{
 e(575,{npcID=17798,g={
 ach(656)}})}),
-d(2,{attunement={{"i",30623},{"i",265843}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
+d(2,{attunement={{"i",30623},{"i",185690},{"i",265843}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={17796,17797,17798},g={
 i(29434,{b=1,lvl=70,phase=20,q=4}),
 i(30551,{b=1,q=4}),
@@ -9234,7 +9234,7 @@ s(134856,24481,{b=1,f=4,loc=42,lvl=63,q=3}),
 s(134840,24465,{b=1,f=6,loc=42,lvl=63,q=3}),
 s(134841,24466,{b=1,f=5,loc=46,lvl=63,q=3}),
 s(134839,24464,{b=1,f=20,lvl=63,q=3})}})}),
-d(2,{attunement={{"i",30623},{"i",265843}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
+d(2,{attunement={{"i",30623},{"i",185690},{"i",265843}},description="You need to have a key to the instance in order to access this mode.",lvl=70,g={
 h(-19,{crs={17770,17826,17882,18105},g={
 i(29434,{b=1,lvl=70,q=4}),
 i(30606,{b=1,q=4}),

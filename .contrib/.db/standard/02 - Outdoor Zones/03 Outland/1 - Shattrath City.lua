@@ -2,6 +2,11 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- The revered heroic keys leave the vendors when TBC Phase 4 starts and the honored ones replace them.
+-- #if ANYCLASSIC
+local REMOVED_WITH_TBC_PHASE_FOUR = FUNCTION_TEMPLATES.GenerateOnUpdateRemovedWithPhase(TBC_PHASE_FOUR, 40200);
+-- #endif
+
 local TIER_FOUR_GROUPS = applyclassicphase(TBC_PHASE_ONE, {
 	cl(WARRIOR, {
 		-- DPS
@@ -1779,6 +1784,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						}, {	-- Friendly
 							i(25904),	-- Design: Insightful Earthstorm Diamond (RECIPE!)
 						}, {	-- Honored
+							-- #if CLASSIC_ANNIVERSARY
+							applyclassicphase(TBC_PHASE_FOUR, i(289491, {	-- Communal Warpforged Pouch
+								timeline = { ADDED_2_5_6_PHASE_4, REMOVED_4_2_0 },
+								-- TODO: Confirm which key is inside, probably Communal Warpforged Key (265847).
+							})),
+							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35404)),	-- Crusader's Ornamented Headguard
 							applyclassicphase(TBC_PHASE_TWO, i(35416)),	-- Crusader's Scaled Shoulders
 							i(33155, {timeline = {ADDED_2_2_0}}),	-- Design: Kailee's Rose (RECIPE!)
@@ -1800,12 +1811,18 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							applyclassicphase(TBC_PHASE_TWO, i(35388)),	-- Seer's Mail Helm
 							applyclassicphase(TBC_PHASE_TWO, i(35395)),	-- Seer's Ringmail Shoulderpads
 							applyclassicphase(TBC_PHASE_TWO, i(35380)),	-- Stalker's Chain Spaulders
+							-- #if ANYCLASSIC
+							applyclassicphase(TBC_PHASE_FOUR, i(185692, {	-- Warpforged Key
+								timeline = { REMOVED_4_2_0 },
+							})),
+							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35375)),	-- Wyrmhide Robe
 						}, {	-- Revered
 							i(29180),	-- Blessed Scale Girdle
 							-- #if CLASSIC_ANNIVERSARY
 							i(265848, {	-- Communal Warpforged Pouch
 								timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 								groups = {
 									i(265847, {	-- Communal Warpforged Key
 										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
@@ -1836,6 +1853,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 								-- #if ANYCLASSIC
 								OnTooltip = [[_.OnTooltipDB.ShowHonoredKeyComparison]],
 								OnInit = FUNCTION_TEMPLATES.OnInit.GenerateCompareOtherKey(185692),
+								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 								-- #endif
 							}),
 							i(29179),	-- Xi'ri's Gift
@@ -2487,6 +2505,17 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						}, {	-- Friendly
 							i(23138),	-- Design: Potent Flame Spessarite (RECIPE!)
 						}, {	-- Honored
+							-- #if ANYCLASSIC
+							applyclassicphase(TBC_PHASE_FOUR, i(185691, {	-- Auchenai Key
+								timeline = { REMOVED_4_2_0 },
+							})),
+							-- #endif
+							-- #if CLASSIC_ANNIVERSARY
+							applyclassicphase(TBC_PHASE_FOUR, i(289490, {	-- Communal Auchenai Pouch
+								timeline = { ADDED_2_5_6_PHASE_4, REMOVED_4_2_0 },
+								-- TODO: Confirm which key is inside, probably Communal Auchenai Key (265845).
+							})),
+							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35405)),	-- Crusader's Ornamented Leggings
 							applyclassicphase(TBC_PHASE_TWO, i(35412)),	-- Crusader's Scaled Chestpiece
 							applyclassicphase(TBC_PHASE_TWO, i(35357)),	-- Dragonhide Helm
@@ -2513,11 +2542,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 								-- #if ANYCLASSIC
 								OnTooltip = [[_.OnTooltipDB.ShowHonoredKeyComparison]],
 								OnInit = FUNCTION_TEMPLATES.OnInit.GenerateCompareOtherKey(185691),
+								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 								-- #endif
 							}),
 							-- #if CLASSIC_ANNIVERSARY
 							i(265846, {	-- Communal Auchenai Pouch
 								timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 								groups = {
 									i(265845, {	-- Communal Auchenai Key
 										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },

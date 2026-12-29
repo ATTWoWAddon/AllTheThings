@@ -2,6 +2,11 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- The revered heroic keys leave the vendors when TBC Phase 4 starts and the honored ones replace them.
+-- #if ANYCLASSIC
+local REMOVED_WITH_TBC_PHASE_FOUR = FUNCTION_TEMPLATES.GenerateOnUpdateRemovedWithPhase(TBC_PHASE_FOUR, 40200);
+-- #endif
+
 -- CRIEVE NOTE: Dredgers at Honored in Retail? They go to Exalted in TBC Classic. (someone test this on Retail)
 ExportDB.OnTooltipDB.ForSporeggar = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
@@ -1988,6 +1993,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							}),
 							i(25737),	-- Pattern: Heavy Clefthoof Boots (RECIPE!)
 						}, {	-- Honored
+							-- #if CLASSIC_ANNIVERSARY
+							applyclassicphase(TBC_PHASE_FOUR, i(289489, {	-- Communal Reservoir Pouch
+								timeline = { ADDED_2_5_6_PHASE_4, REMOVED_4_2_0 },
+								-- TODO: Confirm which key is inside, probably Communal Reservoir Key (265843).
+							})),
+							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35403)),	-- Crusader's Ornamented Gloves
 							applyclassicphase(TBC_PHASE_TWO, i(35415)),	-- Crusader's Scaled Legguards
 							i(29194, {	-- Glyph of Nature Warding
@@ -2011,6 +2022,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 								timeline = { ADDED_2_1_0 },
 							}),
 							i(25869),	-- Recipe: Transmute Earthstorm Diamond (RECIPE!)
+							-- #if ANYCLASSIC
+							applyclassicphase(TBC_PHASE_FOUR, i(185690, {	-- Reservoir Key
+								timeline = { REMOVED_4_2_0 },
+							})),
+							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35342)),	-- Satin Robe
 							applyclassicphase(TBC_PHASE_TWO, i(35408)),	-- Savage Plate Gauntlets
 							applyclassicphase(TBC_PHASE_TWO, i(35385)),	-- Seer's Linked Spaulders
@@ -2023,6 +2039,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							-- #if CLASSIC_ANNIVERSARY
 							i(265844, {	-- Communal Reservoir Pouch
 								timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 								groups = {
 									i(265843, {	-- Communal Reservoir Key
 										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
@@ -2035,6 +2052,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 								-- #if ANYCLASSIC
 								OnTooltip = [[_.OnTooltipDB.ShowHonoredKeyComparison]],
 								OnInit = FUNCTION_TEMPLATES.OnInit.GenerateCompareOtherKey(185690),
+								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 								-- #endif
 							}),
 							i(29192, {	-- Glyph of Ferocity

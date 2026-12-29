@@ -95,6 +95,7 @@ _.OnUpdateDB=
 	IsOnQuestVisibleOverride13720 = function(t)if not C_QuestLog.IsOnQuest(13720)then t.visible=false return true end end,
 	IsOnQuestVisibleOverride13721 = function(t)if not C_QuestLog.IsOnQuest(13721)then t.visible=false return true end end,
 	IsOnQuestVisibleOverride13722 = function(t)if not C_QuestLog.IsOnQuest(13722)then t.visible=false return true end end,
+	RemovedWithPhase20_40200 = function(t)if _.Settings:GetUnobtainableFilter(20)then	t.u=2 t.rwp=nil else	t.u=nil t.rwp=40200 end	end,
 	RemovedWithPhase31_30100 = function(t)if _.Settings:GetUnobtainableFilter(31)then	t.u=2 t.rwp=nil else	t.u=nil t.rwp=30100 end	end,
 	RemovedWithPhase32_30200 = function(t)if _.Settings:GetUnobtainableFilter(32)then	t.u=2 t.rwp=nil else	t.u=nil t.rwp=30200 end	end,
 	RemovedWithPhase33_30300 = function(t)if _.Settings:GetUnobtainableFilter(33)then	t.u=2 t.rwp=nil else	t.u=nil t.rwp=30300 end	end,

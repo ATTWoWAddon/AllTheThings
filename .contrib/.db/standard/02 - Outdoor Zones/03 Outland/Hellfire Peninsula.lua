@@ -2,6 +2,11 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- The revered heroic keys leave the vendors when TBC Phase 4 starts and the honored ones replace them.
+-- #if ANYCLASSIC
+local REMOVED_WITH_TBC_PHASE_FOUR = FUNCTION_TEMPLATES.GenerateOnUpdateRemovedWithPhase(TBC_PHASE_FOUR, 40200);
+-- #endif
+
 local BLOOD_FOR_BLOOD_GROUPS = applyclassicphase(TBC_PHASE_ONE, {
 	i(30809),	-- Mark of Sargeras
 	i(30810),	-- Sunfury Signet
@@ -3330,11 +3335,24 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							i(22531),	-- Formula: Enchant Bracer - Superior Healing (RECIPE!)
 							i(29213),	-- Pattern: Felstalker Belt [A] (RECIPE!)
 						}, {	-- Honored
+							-- #if CLASSIC_ANNIVERSARY
+							applyclassicphase(TBC_PHASE_FOUR, i(289488, {	-- Communal Flamewrought Pouch
+								timeline = { ADDED_2_5_6_PHASE_4, REMOVED_4_2_0 },
+								races = ALLIANCE_ONLY,
+								-- TODO: Confirm which key is inside, probably Communal Flamewrought Key (265830).
+							})),
+							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35476)),	-- Crusader's Ornamented Spaulders
 							applyclassicphase(TBC_PHASE_TWO, i(35477)),	-- Crusader's Scaled Gauntlets
 							applyclassicphase(TBC_PHASE_TWO, i(35469)),	-- Dragonhide Robe
 							applyclassicphase(TBC_PHASE_TWO, i(35464)),	-- Dreadweave Robe
 							applyclassicphase(TBC_PHASE_TWO, i(35465)),	-- Evoker's Silk Amice
+							-- #if ANYCLASSIC
+							applyclassicphase(TBC_PHASE_FOUR, i(185687, {	-- Flamewrought Key
+								timeline = { REMOVED_4_2_0 },
+								races = ALLIANCE_ONLY,
+							})),
+							-- #endif
 							i(29196, {	-- Glyph of Fire Warding
 								timeline = { REMOVED_5_0_4 },
 							}),
@@ -3358,9 +3376,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							applyclassicphase(TBC_PHASE_TWO, i(35471)),	-- Wyrmhide Gloves
 						}, {	-- Revered
 							-- #if CLASSIC_ANNIVERSARY
-							i(265829, {	-- Communal Flamewrought Pouch
+							i(265842, {	-- Communal Flamewrought Pouch
 								timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
 								races = ALLIANCE_ONLY,
+								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 								groups = {
 									i(265830, {	-- Communal Flamewrought Key
 										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
@@ -3379,6 +3398,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 								-- #if ANYCLASSIC
 								OnTooltip = [[_.OnTooltipDB.ShowHonoredKeyComparison]],
 								OnInit = FUNCTION_TEMPLATES.OnInit.GenerateCompareOtherKey(185687),
+								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 								-- #endif
 							}),
 							i(22547),	-- Formula: Enchant Chest - Exceptional Stats (RECIPE!)
@@ -3430,12 +3450,25 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							i(24006),	-- Grunt's Waterskin
 							i(25738),	-- Pattern: Felstalker Belt [H] (RECIPE!)
 						}, {	-- Honored
+							-- #if CLASSIC_ANNIVERSARY
+							applyclassicphase(TBC_PHASE_FOUR, i(289487, {	-- Communal Flamewrought Pouch
+								timeline = { ADDED_2_5_6_PHASE_4, REMOVED_4_2_0 },
+								races = HORDE_ONLY,
+								-- TODO: Confirm which key is inside, probably Communal Flamewrought Key (265826).
+							})),
+							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35406)),	-- Crusader's Ornamented Spaulders
 							applyclassicphase(TBC_PHASE_TWO, i(35413)),	-- Crusader's Scaled Gauntlets
 							applyclassicphase(TBC_PHASE_TWO, i(35360)),	-- Dragonhide Robe
 							applyclassicphase(TBC_PHASE_TWO, i(35332)),	-- Dreadweave Robe
 							applyclassicphase(TBC_PHASE_TWO, i(35343)),	-- Evoker's Silk Amice
 							i(25824),	-- Farseer's Band
+							-- #if ANYCLASSIC
+							applyclassicphase(TBC_PHASE_FOUR, i(185686, {	-- Flamewrought Key
+								timeline = { REMOVED_4_2_0 },
+								races = HORDE_ONLY,
+							})),
+							-- #endif
 							i(29197, {	-- Glyph of Fire Warding
 								timeline = { REMOVED_5_0_4 },
 							}),
@@ -3460,6 +3493,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							i(265829, {	-- Communal Flamewrought Pouch
 								timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
 								races = HORDE_ONLY,
+								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 								groups = {
 									i(265826, {	-- Communal Flamewrought Key
 										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
@@ -3477,6 +3511,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 								-- #if ANYCLASSIC
 								OnTooltip = [[_.OnTooltipDB.ShowHonoredKeyComparison]],
 								OnInit = FUNCTION_TEMPLATES.OnInit.GenerateCompareOtherKey(185686),
+								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 								-- #endif
 							}),
 							i(24003),	-- Formula: Enchant Chest - Exceptional Stats (RECIPE!)

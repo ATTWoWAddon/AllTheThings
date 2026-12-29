@@ -2,6 +2,11 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- The revered heroic keys leave the vendors when TBC Phase 4 starts and the honored ones replace them.
+-- #if ANYCLASSIC
+local REMOVED_WITH_TBC_PHASE_FOUR = FUNCTION_TEMPLATES.GenerateOnUpdateRemovedWithPhase(TBC_PHASE_FOUR, 40200);
+-- #endif
+
 maproot(KALIMDOR, CAVERNS_OF_TIME, {
 	lore = "Located in the eastern part of Tanaris, the Caverns of Time contain various portals to different key historical periods and events in Warcraft history.",
 	icon = 134156,
@@ -143,6 +148,12 @@ maproot(KALIMDOR, CAVERNS_OF_TIME, {
 					{		-- Neutral
 					}, {	-- Friendly
 					}, {	-- Honored
+						-- #if CLASSIC_ANNIVERSARY
+						applyclassicphase(TBC_PHASE_FOUR, i(289492, {	-- Communal Time Pouch
+							timeline = { ADDED_2_5_6_PHASE_4, REMOVED_4_2_0 },
+							-- TODO: Confirm which key is inside, probably Communal Key of Time (265849).
+						})),
+						-- #endif
 						applyclassicphase(TBC_PHASE_TWO, i(35402)),	-- Crusader's Ornamented Chestplate
 						applyclassicphase(TBC_PHASE_TWO, i(35414)),	-- Crusader's Scaled Helm
 						i(25910),	-- Design: Enigmatic Skyfire Diamond (RECIPE!)
@@ -160,6 +171,11 @@ maproot(KALIMDOR, CAVERNS_OF_TIME, {
 						i(29198, {	-- Glyph of Frost Warding
 							timeline = { REMOVED_5_0_4 },
 						}),
+						-- #if ANYCLASSIC
+						applyclassicphase(TBC_PHASE_FOUR, i(185693, {	-- Key of Time
+							timeline = { REMOVED_4_2_0 },
+						})),
+						-- #endif
 						applyclassicphase(TBC_PHASE_TWO, i(35363)),	-- Kodohide Legguards
 						applyclassicphase(TBC_PHASE_TWO, i(35334)),	-- Mooncloth Legguards
 						applyclassicphase(TBC_PHASE_TWO, i(35369)),	-- Opportunist's Leather Spaulders
@@ -178,6 +194,7 @@ maproot(KALIMDOR, CAVERNS_OF_TIME, {
 						-- #if CLASSIC_ANNIVERSARY
 						i(265850, {	-- Communal Time Pouch
 							timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+							OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 							groups = {
 								i(265849, {	-- Communal Key of Time
 									timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
@@ -197,6 +214,7 @@ maproot(KALIMDOR, CAVERNS_OF_TIME, {
 							-- #if ANYCLASSIC
 							OnTooltip = [[_.OnTooltipDB.ShowHonoredKeyComparison]],
 							OnInit = FUNCTION_TEMPLATES.OnInit.GenerateCompareOtherKey(185693),
+							OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 							-- #endif
 						}),
 						i(29184),	-- Timewarden's Leggings

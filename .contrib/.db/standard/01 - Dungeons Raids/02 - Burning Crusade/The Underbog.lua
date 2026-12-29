@@ -298,6 +298,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				description = "You need to have a key to the instance in order to access this mode.",
 				attunement = {
 					{ "i", 30623 },	-- Reservoir Key
+					{ "i", 185690 },	-- Reservoir Key (Phase 4)
 					-- #if CLASSIC_ANNIVERSARY
 					{ "i", 265843 },	-- Communal Reservoir Key
 					-- #endif

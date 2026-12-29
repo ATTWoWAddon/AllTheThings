@@ -51,6 +51,7 @@ _.OnUpdateDB=
 {
 	ForLockpicking = function(t)if _.Settings.Collectibles.Recipes then	t.collectible=true local id=t.spellID local skills=_.CurrentCharacter.ActiveSkills[id] if skills and skills[1]>=300 then	t.collected=1 return end	if _.Settings.AccountWide.Recipes then	for guid,ch in pairs(ATTCharacterData)do	skills=ch.ActiveSkills and ch.ActiveSkills[id] if skills and skills[1]>=300 then	t.collected=2 return end	end	end	t.collected=false else	t.collectible=false end	end,
 	OMARIONS_HANDBOOK = function(t)t.visible=true t.collectible=nil if _.MODE_DEBUG_OR_ACCOUNT or _.IsQuestFlaggedCompleted(9233)or C_QuestLog.IsOnQuest(9233)then	return false else	for spellID,skills in pairs(_.CurrentCharacter.ActiveSkills)do	if(spellID==2018 or spellID==2108 or spellID==3908)and skills[1]>270 then	t.collectible=false t.visible=false return true end	end	end	end,
+	RemovedWithPhase20_40200 = function(t)if _.Settings:GetUnobtainableFilter(20)then	t.u=2 t.rwp=nil else	t.u=nil t.rwp=40200 end	end,
 	RemovedWithPhase30_30001 = function(t)if _.Settings:GetUnobtainableFilter(30)then	t.u=2 t.rwp=nil else	t.u=nil t.rwp=30001 end	end
 }
 _.OPAQDB=
