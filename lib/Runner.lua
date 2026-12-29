@@ -394,16 +394,17 @@ local function CreateRunner(name)
 	-- Adds a function whose work may take many frames. It runs inside a coroutine and is called with a 'pause'
 	-- function followed by the given parameters. It should call pause() often (e.g. for each item of a loop):
 	-- once the function has used 'budgetMs' milliseconds of a frame, that call returns on the next frame.
+	-- pause(true) looks at the clock right away, for a function which already calls it only once in a while.
 	-- The functions queued behind it wait until it is done.
 	Runner.RunPausable = function(func, budgetMs, ...)
 		if type(func) ~= "function" then
 			error("Must be a 'function' type!")
 		end
 		local started, calls = 0, 0
-		local function pause()
+		local function pause(now)
 			-- only look at the clock every so often, so that pause() is cheap to call
 			calls = calls + 1
-			if calls >= 50 then
+			if now or calls >= 50 then
 				calls = 0
 				if debugprofilestop() - started >= budgetMs then c_yield() end
 			end

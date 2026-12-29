@@ -282,8 +282,9 @@ end
 -- Search Results
 local IncludeUnavailableRecipes, IgnoreBoEFilter;
 -- Set some logic which is used during recursion without needing to set it on every recurse
-local function SetRescursiveFilters()
-	IncludeUnavailableRecipes = not app.BuildSearchResponse_IgnoreUnavailableRecipes;
+-- (a search which may pause asks for it in its criteria: the field of 'app' would also apply to other searches meanwhile)
+local function SetRescursiveFilters(criteria)
+	IncludeUnavailableRecipes = not (criteria and criteria.IgnoreUnavailableRecipes or app.BuildSearchResponse_IgnoreUnavailableRecipes);
 	IgnoreBoEFilter = app.Modules.Filter.SettingsFilters.IgnoreBoEFilter;
 end
 api.SearchNil = "zsxdcfawoidsajd"
@@ -470,7 +471,8 @@ end
 -- Returns true once it is complete, and nothing when the search was cancelled while it was paused
 local function BuildClonedHierarchyPausable(sources, pause)
 	if not sources or #sources == 0 then return true end
-	local IsDue = app.IsUpdatePauseDue
+	-- (anything else than an Update knows itself when it is time to pause, so it is always asked)
+	local IsDue = pause == app.PauseUpdateIfDue and app.IsUpdatePauseDue or nil
 	local built = 0
 	for i=1,#sources do
 		BuildClonedHierarchySource(sources[i])
@@ -484,7 +486,7 @@ local function BuildClonedHierarchyPausable(sources, pause)
 				local recipes, boe = IncludeUnavailableRecipes, IgnoreBoEFilter
 				ClonedHierarchyGroups, ClonedHierarachyMapping, DropFields = {}, {}, {}
 				SearchCriteria, SearchValueCriteria, ParentInclusionCriteria, RecursiveFilterCriteria = {}, {}, {}, {}
-				if pause() then return end
+				if pause(true) then return end
 				MainRoot, ClonedHierarchyGroups, ClonedHierarachyMapping, DropFields = mainRoot, groups, mapping, drop
 				SearchCriteria, SearchValueCriteria, ParentInclusionCriteria, RecursiveFilterCriteria = sc, svc, pic, rfc
 				Eval_SearchCriteria, Eval_SearchValueCriteria, Eval_ParentInclusionCriteria, Eval_RecursiveFilterCriteria = esc, esvc, epic, erfc
@@ -563,7 +565,7 @@ local function CollectSearchGroupsPausable(groups, field, hasValue, value, value
 			calls = calls + 1
 			if calls >= 64 then
 				calls = 0
-				if pause() then
+				if pause(true) then
 					cancelled = true
 					return
 				end
@@ -599,7 +601,8 @@ end
 -- Collects a cloned hierarchy of groups within the given target 'groups' which have the field and/or value within the given field
 -- 'pause': for a search inside of an Update which is spread over many frames (see app.PauseUpdateIfDue). Going
 -- through all of the groups for the ones which match is then paused along with it. Returns nothing when the Update
--- was cancelled while it was paused
+-- was cancelled while it was paused. A function of a Runner can pass its own 'pause' (see Runner.RunPausable).
+-- It is called with true, since the search already calls it only once in a while
 function app:BuildTargettedSearchResponse(groups, field, value, drop, criteria, pause)
 	if not groups then return end
 	MainRoot = app:GetDatabaseRoot()
@@ -648,7 +651,7 @@ function app:BuildTargettedSearchResponse(groups, field, value, drop, criteria, 
 		end
 	end
 
-	SetRescursiveFilters();
+	SetRescursiveFilters(criteria);
 	-- add custom Criteria from external param
 	ResetCriterias(criteria)
 	-- app.PrintDebug("BSR:",field,value)

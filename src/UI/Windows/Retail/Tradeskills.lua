@@ -467,6 +467,8 @@ app:CreateWindow("Tradeskills", {
 		end
 		-- Custom SearchValueCriteria for requireSkill searches
 		local criteria = {
+			-- recipes which the character can't use aren't listed
+			IgnoreUnavailableRecipes = true,
 			SearchValueCriteria = {
 				-- Include if the field of the group matches the desired value (or via translated requireSkill value matches)
 				-- and is not a Quest Objective and if it filters for the current character
@@ -477,14 +479,15 @@ app:CreateWindow("Tradeskills", {
 				end
 			}
 		}
-		local function UpdateData(self, updates)
-			-- Open the Tradeskill list for this Profession
-			local data = updates.Data;
-			if not data then
-				-- app.PrintDebug("UpdateData",self.lastTradeSkillID)
-				data = app.CreateProfession(self.lastTradeSkillID);
+		-- Builds the list of the Profession, once per session. This goes through the whole database, which can take
+		-- longer than the game allows in a single frame, so it is spread over many frames (see Runner.RunPausable)
+		local function BuildData(pause, tradeSkillID, updates)
+			if not updates.Data then
+				-- app.PrintDebug("BuildData",tradeSkillID)
+				local data = app.CreateProfession(tradeSkillID);
+				app.NestObjects(data, app:BuildSearchResponseRetailStyle("requireSkill", data.requireSkill, nil, criteria, pause));
+				-- (this one doesn't pause: it has few results and they are known without going through the database)
 				app.BuildSearchResponse_IgnoreUnavailableRecipes = true;
-				app.NestObjects(data, app:BuildSearchResponseRetailStyle("requireSkill", data.requireSkill, nil, criteria));
 				-- Profession headers use 'professionID' and don't actually convey a requirement on knowing the skill
 				-- but in a Profession window for that skill it's nice to see what that skill can craft...
 				app.NestObjects(data, app:BuildSearchResponseRetailStyle("professionID", data.requireSkill));
@@ -493,7 +496,16 @@ app:CreateWindow("Tradeskills", {
 				data.visible = true;
 				app.AssignChildren(data);
 				updates.Data = data;
+				updates.NewData = true;
+			end
+		end
+		-- Shows the list of the Profession. Does nothing when it couldn't be built
+		local function UpdateData(self, updates)
+			local data = updates.Data;
+			if not data then return; end
+			if updates.NewData then
 				-- only expand the list if this is the first time it is being generated
+				updates.NewData = nil;
 				self.ExpandInfo = { Expand = true };
 				self.force = true;
 			end
@@ -529,6 +541,7 @@ app:CreateWindow("Tradeskills", {
 				local Runner = self:GetRunner()
 				Runner.Run(UpdateLocalizedCategories, self, updates);
 				Runner.Run(UpdateLearnedRecipes, self, updates);
+				Runner.RunPausable(BuildData, 10, tradeSkillID, updates);
 				Runner.Run(UpdateData, self, updates);
 			end
 		end
