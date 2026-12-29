@@ -3051,7 +3051,8 @@ i(31737,{b=1,f=37,lvl=70,minReputation={989,9000},q=4,rwp=40001}),
 i(31735,{b=1,f=37,lvl=70,minReputation={989,9000},q=4,rwp=40001}),
 r(27927,{awp=20501,itemID=186683,learnedAt=375,minReputation={989,21000},requireSkill=333})}}),
 n(21643,{coords=740400007720,phase=17,g={
-i(289492,{awp=20506,minReputation={989,9000},phase=20,rwp=40200}),
+i(289492,{awp=20506,minReputation={989,9000},phase=20,rwp=40200,g={
+i(265849,{awp=20505,minReputation={989,9000}})}}),
 s(145139,35402,{b=1,c={2},f=7,loc=42,lvl=70,minReputation={989,9000},phase=18,q=3}),
 s(145151,35414,{b=1,c={2},f=7,loc=40,lvl=70,minReputation={989,9000},phase=18,q=3}),
 r(32874,{b=1,itemID=25910,learnedAt=365,minReputation={989,9000},q=1,requireSkill=755}),
@@ -3076,8 +3077,8 @@ s(145128,35390,{b=1,c={7},f=6,loc=41,lvl=70,minReputation={989,9000},phase=18,q=
 s(145131,35393,{b=1,c={7},f=6,loc=40,lvl=70,minReputation={989,9000},phase=18,q=3}),
 s(145114,35376,{b=1,c={3},f=6,loc=42,lvl=70,minReputation={989,9000},phase=18,q=3}),
 s(145110,35372,{b=1,c={11},f=5,loc=40,lvl=70,minReputation={989,9000},phase=18,q=3}),
-i(265850,{awp=20505,minReputation={989,21000},OnUpdate=_.OnUpdateDB.RemovedWithPhase20_40200,rwp=40200,g={
-i(265849,{minReputation={989,21000}})}}),
+i(265850,{awp=20505,minReputation={989,21000},rwp=20506,u=2,g={
+i(265849,{minReputation={989,21000},u=2})}}),
 s(139531,29185,{b=1,f=25,lvl=70,minReputation={989,21000},q=3}),
 r(31081,{b=1,itemID=24181,learnedAt=370,minReputation={989,21000},q=3,requireSkill=755}),
 r(31062,{b=1,itemID=24174,learnedAt=360,minReputation={989,21000},q=3,requireSkill=755}),
@@ -16387,7 +16388,8 @@ s(124772,12251,{f=28,isLimited=1,lvl=32,q=2})}}),
 n(33674,{coords=19550386003000}),
 n(21432,{coords=19550516004160,g={
 r(32870,{b=1,itemID=25904,learnedAt=365,minReputation={935,3000},q=1,requireSkill=755}),
-i(289491,{awp=20506,minReputation={935,9000},phase=20,rwp=40200}),
+i(289491,{awp=20506,minReputation={935,9000},phase=20,rwp=40200,g={
+i(265847,{awp=20505,minReputation={935,9000}})}}),
 s(145141,35404,{b=1,c={2},f=7,loc=40,lvl=70,minReputation={935,9000},phase=18,q=3}),
 s(145153,35416,{b=1,c={2},f=7,loc=41,lvl=70,minReputation={935,9000},phase=18,q=3}),
 r(42588,{awp=20200,b=1,itemID=33155,learnedAt=360,minReputation={935,9000},q=1,requireSkill=755}),
@@ -16408,8 +16410,8 @@ s(145118,35380,{b=1,c={3},f=6,loc=41,lvl=70,minReputation={935,9000},phase=18,q=
 i(185692,{minReputation={935,9000},phase=20,rwp=40200}),
 s(145113,35375,{b=1,c={11},f=5,loc=42,lvl=70,minReputation={935,9000},phase=18,q=3}),
 s(139526,29180,{b=1,f=6,loc=45,lvl=70,minReputation={935,21000},q=3}),
-i(265848,{awp=20505,minReputation={935,21000},OnUpdate=_.OnUpdateDB.RemovedWithPhase20_40200,rwp=40200,g={
-i(265847,{minReputation={935,21000}})}}),
+i(265848,{awp=20505,minReputation={935,21000},rwp=20506,u=2,g={
+i(265847,{minReputation={935,21000},u=2})}}),
 r(42592,{awp=20200,b=1,itemID=33159,learnedAt=360,minReputation={935,21000},q=1,requireSkill=755}),
 r(31082,{b=1,itemID=24182,learnedAt=370,minReputation={935,21000},q=3,requireSkill=755}),
 s(145097,35359,{b=1,c={11},f=5,loc=41,lvl=70,minReputation={935,21000},phase=18,q=3}),
@@ -17273,7 +17275,8 @@ i(28486,{f=55,lvl=55,q=1})}}),
 n(21655,{coords=19550626006900,g={
 r(28915,{b=1,itemID=23138,learnedAt=325,minReputation={1011,3000},q=2,requireSkill=755}),
 i(185691,{minReputation={1011,9000},phase=20,rwp=40200}),
-i(289490,{awp=20506,minReputation={1011,9000},phase=20,rwp=40200}),
+i(289490,{awp=20506,minReputation={1011,9000},phase=20,rwp=40200,g={
+i(265845,{awp=20505,minReputation={1011,9000}})}}),
 s(145142,35405,{b=1,c={2},f=7,loc=46,lvl=70,minReputation={1011,9000},phase=18,q=3}),
 s(145149,35412,{b=1,c={2},f=7,loc=42,lvl=70,minReputation={1011,9000},phase=18,q=3}),
 s(145095,35357,{b=1,c={11},f=5,loc=40,lvl=70,minReputation={1011,9000},phase=18,q=3}),
@@ -17293,8 +17296,8 @@ s(145129,35391,{b=1,c={7},f=6,loc=42,lvl=70,minReputation={1011,9000},phase=18,q
 s(145116,35378,{b=1,c={3},f=6,loc=40,lvl=70,minReputation={1011,9000},phase=18,q=3}),
 s(145111,35373,{b=1,c={11},f=5,loc=46,lvl=70,minReputation={1011,9000},phase=18,q=3}),(_.OnInitDB.GenerateCompareOtherKey_185691)(
 i(30633,{b=1,minReputation={1011,21000},OnTooltip=_.OnTooltipDB.ShowHonoredKeyComparison,OnUpdate=_.OnUpdateDB.RemovedWithPhase20_40200,q=1,rwp=40200})),
-i(265846,{awp=20505,minReputation={1011,21000},OnUpdate=_.OnUpdateDB.RemovedWithPhase20_40200,rwp=40200,g={
-i(265845,{minReputation={1011,21000}})}}),
+i(265846,{awp=20505,minReputation={1011,21000},rwp=20506,u=2,g={
+i(265845,{minReputation={1011,21000},u=2})}}),
 r(42590,{awp=20200,b=1,itemID=33157,learnedAt=360,minReputation={1011,21000},q=1,requireSkill=755}),
 r(31079,{b=1,itemID=24179,learnedAt=370,minReputation={1011,21000},q=3,requireSkill=755}),
 r(31063,{b=1,itemID=24175,learnedAt=360,minReputation={1011,21000},q=3,requireSkill=755}),
@@ -19328,7 +19331,8 @@ r(28918,{b=1,itemID=23142,learnedAt=315,minReputation={946,3000},q=2,requireSkil
 i(24008,{b=1,f=55,lvl=55,minReputation={946,3000},q=1}),
 r(27911,{b=1,itemID=22531,learnedAt=325,minReputation={946,3000},q=1,requireSkill=333}),
 r(32498,{b=1,itemID=29213,learnedAt=350,minReputation={946,3000},q=3,requireSkill=165}),
-i(289488,{awp=20506,minReputation={946,9000},phase=20,r=2,rwp=40200}),
+i(289488,{awp=20506,minReputation={946,9000},phase=20,r=2,rwp=40200,g={
+i(265830,{awp=20505,minReputation={946,9000},r=2})}}),
 s(145213,35476,{b=1,c={2},f=7,loc=41,lvl=70,minReputation={946,9000},phase=18,q=3}),
 s(145214,35477,{b=1,c={2},f=7,loc=44,lvl=70,minReputation={946,9000},phase=18,q=3}),
 s(145206,35469,{b=1,c={11},f=5,loc=42,lvl=70,minReputation={946,9000},phase=18,q=3}),
@@ -19354,8 +19358,8 @@ s(145209,35472,{b=1,c={7},f=6,loc=42,lvl=70,minReputation={946,9000},phase=18,q=
 s(145210,35473,{b=1,c={7},f=6,loc=44,lvl=70,minReputation={946,9000},phase=18,q=3}),
 s(145212,35475,{b=1,c={3},f=6,loc=44,lvl=70,minReputation={946,9000},phase=18,q=3}),
 s(145208,35471,{b=1,c={11},f=5,loc=44,lvl=70,minReputation={946,9000},phase=18,q=3}),
-i(265842,{awp=20505,minReputation={946,21000},OnUpdate=_.OnUpdateDB.RemovedWithPhase20_40200,r=2,rwp=40200,g={
-i(265830,{minReputation={946,21000},r=2})}}),
+i(265842,{awp=20505,minReputation={946,21000},r=2,rwp=20506,u=2,g={
+i(265830,{minReputation={946,21000},r=2,u=2})}}),
 r(31080,{b=1,itemID=24180,learnedAt=370,minReputation={946,21000},q=3,requireSkill=755}),
 i(32883,{b=1,f=37,lvl=68,minReputation={946,21000},q=3,rwp=40001}),(_.OnInitDB.GenerateCompareOtherKey_185687)(
 i(30622,{b=1,minReputation={946,21000},OnTooltip=_.OnTooltipDB.ShowHonoredKeyComparison,OnUpdate=_.OnUpdateDB.RemovedWithPhase20_40200,q=1,r=2,rwp=40200})),
@@ -19394,7 +19398,8 @@ i(24009,{b=1,f=55,lvl=55,minReputation={947,3000},q=1}),
 r(27911,{b=1,itemID=24000,learnedAt=325,minReputation={947,3000},q=1,requireSkill=333}),
 i(24006,{b=1,f=55,lvl=45,minReputation={947,3000},q=1}),
 r(32498,{b=1,itemID=25738,learnedAt=350,minReputation={947,3000},q=3,requireSkill=165}),
-i(289487,{awp=20506,minReputation={947,9000},phase=20,r=1,rwp=40200}),
+i(289487,{awp=20506,minReputation={947,9000},phase=20,r=1,rwp=40200,g={
+i(265826,{awp=20505,minReputation={947,9000},r=1})}}),
 s(145143,35406,{b=1,c={2},f=7,loc=41,lvl=70,minReputation={947,9000},phase=18,q=3}),
 s(145150,35413,{b=1,c={2},f=7,loc=44,lvl=70,minReputation={947,9000},phase=18,q=3}),
 s(145098,35360,{b=1,c={11},f=5,loc=42,lvl=70,minReputation={947,9000},phase=18,q=3}),
@@ -19419,8 +19424,8 @@ s(145124,35386,{b=1,c={7},f=6,loc=42,lvl=70,minReputation={947,9000},phase=18,q=
 s(145130,35392,{b=1,c={7},f=6,loc=44,lvl=70,minReputation={947,9000},phase=18,q=3}),
 s(145115,35377,{b=1,c={3},f=6,loc=44,lvl=70,minReputation={947,9000},phase=18,q=3}),
 s(145109,35371,{b=1,c={11},f=5,loc=44,lvl=70,minReputation={947,9000},phase=18,q=3}),
-i(265829,{awp=20505,minReputation={947,21000},OnUpdate=_.OnUpdateDB.RemovedWithPhase20_40200,r=1,rwp=40200,g={
-i(265826,{minReputation={947,21000},r=1})}}),
+i(265829,{awp=20505,minReputation={947,21000},r=1,rwp=20506,u=2,g={
+i(265826,{minReputation={947,21000},r=1,u=2})}}),
 i(29168,{b=1,f=52,lvl=70,minReputation={947,21000},q=3}),
 s(139513,29167,{b=1,f=29,lvl=70,minReputation={947,21000},q=3}),
 r(31080,{b=1,itemID=31358,learnedAt=370,minReputation={947,21000},q=3,requireSkill=755}),(_.OnInitDB.GenerateCompareOtherKey_185686)(
@@ -22351,7 +22356,8 @@ i(24429,{b=1,f=55,lvl=60,minReputation={942,3000},q=1}),
 r(30344,{b=1,itemID=23814,learnedAt=335,minReputation={942,3000},q=1,requireSkill=202}),
 i(24417,{b=1,f=37,lvl=61,minReputation={942,3000},q=2,rwp=40001}),
 r(32497,{b=1,itemID=25737,learnedAt=355,minReputation={942,3000},q=3,requireSkill=165}),
-i(289489,{awp=20506,minReputation={942,9000},phase=20,rwp=40200}),
+i(289489,{awp=20506,minReputation={942,9000},phase=20,rwp=40200,g={
+i(265843,{awp=20505,minReputation={942,9000}})}}),
 s(145140,35403,{b=1,c={2},f=7,loc=44,lvl=70,minReputation={942,9000},phase=18,q=3}),
 s(145152,35415,{b=1,c={2},f=7,loc=46,lvl=70,minReputation={942,9000},phase=18,q=3}),
 i(29194,{b=1,lvl=70,minReputation={942,9000},q=2,rwp=50004}),
@@ -22380,8 +22386,8 @@ s(145132,35394,{b=1,c={7},f=6,loc=46,lvl=70,minReputation={942,9000},phase=18,q=
 s(145117,35379,{b=1,c={3},f=6,loc=46,lvl=70,minReputation={942,9000},phase=18,q=3}),
 s(136185,25838,{b=1,f=5,loc=42,lvl=62,minReputation={942,9000},q=3}),
 s(145112,35374,{b=1,c={11},f=5,loc=41,lvl=70,minReputation={942,9000},phase=18,q=3}),
-i(265844,{awp=20505,minReputation={942,21000},OnUpdate=_.OnUpdateDB.RemovedWithPhase20_40200,rwp=40200,g={
-i(265843,{minReputation={942,21000}})}}),(_.OnInitDB.GenerateCompareOtherKey_185690)(
+i(265844,{awp=20505,minReputation={942,21000},rwp=20506,u=2,g={
+i(265843,{minReputation={942,21000},u=2})}}),(_.OnInitDB.GenerateCompareOtherKey_185690)(
 i(30623,{b=1,minReputation={942,21000},OnTooltip=_.OnTooltipDB.ShowHonoredKeyComparison,OnUpdate=_.OnUpdateDB.RemovedWithPhase20_40200,q=1,rwp=40200})),
 i(29192,{b=1,lvl=70,minReputation={942,21000},q=2,rwp=50004}),
 i(31949,{b=1,f=37,lvl=68,minReputation={942,21000},q=3,rwp=40001}),

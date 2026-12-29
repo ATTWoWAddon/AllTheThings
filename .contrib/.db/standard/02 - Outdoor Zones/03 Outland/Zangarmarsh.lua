@@ -1996,7 +1996,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							-- #if CLASSIC_ANNIVERSARY
 							applyclassicphase(TBC_PHASE_FOUR, i(289489, {	-- Communal Reservoir Pouch
 								timeline = { ADDED_2_5_6_PHASE_4, REMOVED_4_2_0 },
-								-- TODO: Confirm which key is inside, probably Communal Reservoir Key (265843).
+								groups = {
+									i(265843, {	-- Communal Reservoir Key
+										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+									}),
+								},
 							})),
 							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35403)),	-- Crusader's Ornamented Gloves
@@ -2038,11 +2042,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						}, {	-- Revered
 							-- #if CLASSIC_ANNIVERSARY
 							i(265844, {	-- Communal Reservoir Pouch
-								timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
-								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
+								timeline = { ADDED_2_5_5, REMOVED_2_5_6_PHASE_4 },
 								groups = {
 									i(265843, {	-- Communal Reservoir Key
-										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+										timeline = { ADDED_2_5_5, REMOVED_2_5_6_PHASE_4 },
 									}),
 								},
 							}),

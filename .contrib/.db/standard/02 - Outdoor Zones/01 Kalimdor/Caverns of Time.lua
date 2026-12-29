@@ -151,7 +151,11 @@ maproot(KALIMDOR, CAVERNS_OF_TIME, {
 						-- #if CLASSIC_ANNIVERSARY
 						applyclassicphase(TBC_PHASE_FOUR, i(289492, {	-- Communal Time Pouch
 							timeline = { ADDED_2_5_6_PHASE_4, REMOVED_4_2_0 },
-							-- TODO: Confirm which key is inside, probably Communal Key of Time (265849).
+							groups = {
+								i(265849, {	-- Communal Key of Time
+									timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+								}),
+							},
 						})),
 						-- #endif
 						applyclassicphase(TBC_PHASE_TWO, i(35402)),	-- Crusader's Ornamented Chestplate
@@ -193,11 +197,10 @@ maproot(KALIMDOR, CAVERNS_OF_TIME, {
 					}, {	-- Revered
 						-- #if CLASSIC_ANNIVERSARY
 						i(265850, {	-- Communal Time Pouch
-							timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
-							OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
+							timeline = { ADDED_2_5_5, REMOVED_2_5_6_PHASE_4 },
 							groups = {
 								i(265849, {	-- Communal Key of Time
-									timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+									timeline = { ADDED_2_5_5, REMOVED_2_5_6_PHASE_4 },
 								}),
 							},
 						}),

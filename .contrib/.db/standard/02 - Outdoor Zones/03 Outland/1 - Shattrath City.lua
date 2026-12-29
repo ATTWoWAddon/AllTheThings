@@ -1787,7 +1787,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							-- #if CLASSIC_ANNIVERSARY
 							applyclassicphase(TBC_PHASE_FOUR, i(289491, {	-- Communal Warpforged Pouch
 								timeline = { ADDED_2_5_6_PHASE_4, REMOVED_4_2_0 },
-								-- TODO: Confirm which key is inside, probably Communal Warpforged Key (265847).
+								groups = {
+									i(265847, {	-- Communal Warpforged Key
+										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+									}),
+								},
 							})),
 							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35404)),	-- Crusader's Ornamented Headguard
@@ -1821,11 +1825,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							i(29180),	-- Blessed Scale Girdle
 							-- #if CLASSIC_ANNIVERSARY
 							i(265848, {	-- Communal Warpforged Pouch
-								timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
-								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
+								timeline = { ADDED_2_5_5, REMOVED_2_5_6_PHASE_4 },
 								groups = {
 									i(265847, {	-- Communal Warpforged Key
-										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+										timeline = { ADDED_2_5_5, REMOVED_2_5_6_PHASE_4 },
 									}),
 								},
 							}),
@@ -2513,7 +2516,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							-- #if CLASSIC_ANNIVERSARY
 							applyclassicphase(TBC_PHASE_FOUR, i(289490, {	-- Communal Auchenai Pouch
 								timeline = { ADDED_2_5_6_PHASE_4, REMOVED_4_2_0 },
-								-- TODO: Confirm which key is inside, probably Communal Auchenai Key (265845).
+								groups = {
+									i(265845, {	-- Communal Auchenai Key
+										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+									}),
+								},
 							})),
 							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35405)),	-- Crusader's Ornamented Leggings
@@ -2547,11 +2554,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							}),
 							-- #if CLASSIC_ANNIVERSARY
 							i(265846, {	-- Communal Auchenai Pouch
-								timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
-								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
+								timeline = { ADDED_2_5_5, REMOVED_2_5_6_PHASE_4 },
 								groups = {
 									i(265845, {	-- Communal Auchenai Key
-										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+										timeline = { ADDED_2_5_5, REMOVED_2_5_6_PHASE_4 },
 									}),
 								},
 							}),

@@ -3339,7 +3339,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							applyclassicphase(TBC_PHASE_FOUR, i(289488, {	-- Communal Flamewrought Pouch
 								timeline = { ADDED_2_5_6_PHASE_4, REMOVED_4_2_0 },
 								races = ALLIANCE_ONLY,
-								-- TODO: Confirm which key is inside, probably Communal Flamewrought Key (265830).
+								groups = {
+									i(265830, {	-- Communal Flamewrought Key
+										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+										races = ALLIANCE_ONLY,
+									}),
+								},
 							})),
 							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35476)),	-- Crusader's Ornamented Spaulders
@@ -3377,12 +3382,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						}, {	-- Revered
 							-- #if CLASSIC_ANNIVERSARY
 							i(265842, {	-- Communal Flamewrought Pouch
-								timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+								timeline = { ADDED_2_5_5, REMOVED_2_5_6_PHASE_4 },
 								races = ALLIANCE_ONLY,
-								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 								groups = {
 									i(265830, {	-- Communal Flamewrought Key
-										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+										timeline = { ADDED_2_5_5, REMOVED_2_5_6_PHASE_4 },
 										races = ALLIANCE_ONLY,
 									}),
 								},
@@ -3454,7 +3458,12 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							applyclassicphase(TBC_PHASE_FOUR, i(289487, {	-- Communal Flamewrought Pouch
 								timeline = { ADDED_2_5_6_PHASE_4, REMOVED_4_2_0 },
 								races = HORDE_ONLY,
-								-- TODO: Confirm which key is inside, probably Communal Flamewrought Key (265826).
+								groups = {
+									i(265826, {	-- Communal Flamewrought Key
+										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+										races = HORDE_ONLY,
+									}),
+								},
 							})),
 							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35406)),	-- Crusader's Ornamented Spaulders
@@ -3491,12 +3500,11 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						}, {	-- Revered
 							-- #if CLASSIC_ANNIVERSARY
 							i(265829, {	-- Communal Flamewrought Pouch
-								timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+								timeline = { ADDED_2_5_5, REMOVED_2_5_6_PHASE_4 },
 								races = HORDE_ONLY,
-								OnUpdate = REMOVED_WITH_TBC_PHASE_FOUR,
 								groups = {
 									i(265826, {	-- Communal Flamewrought Key
-										timeline = { ADDED_2_5_5, REMOVED_4_2_0 },
+										timeline = { ADDED_2_5_5, REMOVED_2_5_6_PHASE_4 },
 										races = HORDE_ONLY,
 									}),
 								},
