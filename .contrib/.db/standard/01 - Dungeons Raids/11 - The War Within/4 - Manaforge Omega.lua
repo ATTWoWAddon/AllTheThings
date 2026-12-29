@@ -262,6 +262,26 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[PLEXUS] = 3129,	-- Plexus Sentinel
+	[LOOMITHAR] = 3131,	-- Loom'ithar
+	[NAAZINDHRI] = 3130,	-- Soulbinder Naazindhri
+	[ARAZ] = 3132,	-- Forgeweaver Araz
+	[HUNTERS] = 3122,	-- The Soul Hunters
+	[FRACTILLUS] = 3133,	-- Fractillus
+	[SALHADAAR] = 3134,	-- Nexus-King Salhadaar
+	[DIMENSIUS] = 3135,	-- Dimensius, the All-Devouring
+}
+InstanceHelper.JournalEncounterIDs = {
+	[PLEXUS] = 2684,	-- Plexus Sentinel
+	[LOOMITHAR] = 2686,	-- Loom'ithar
+	[NAAZINDHRI] = 2685,	-- Soulbinder Naazindhri
+	[ARAZ] = 2687,	-- Forgeweaver Araz
+	[HUNTERS] = 2688,	-- The Soul Hunters
+	[FRACTILLUS] = 2747,	-- Fractillus
+	[SALHADAAR] = 2690,	-- Nexus-King Salhadaar
+	[DIMENSIUS] = 2691,	-- Dimensius, the All-Devouring
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -367,6 +387,8 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1302, {	-- Manaforge Omega
+		gameMapID = 2810,	-- Manaforge Omega
+		journalInstanceID = 1302,	-- Manaforge Omega
 		coord = { 41.9, 21.5, KARESH },
 		timeline = { ADDED_11_2_0_SEASONSTART },
 		maps = {
@@ -904,6 +926,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
 	inst(1302, {	-- Manaforge Omega
+		-- journalInstanceID = 1302, gameMapID = 2810,	-- Manaforge Omega (inherited from the main declaration)
 		timeline = { ADDED_11_2_0_SEASONSTART },
 		groups = {
 			n(FACTIONS, {
@@ -920,6 +943,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
 			}),
 		},
 	}),
+	-- journalInstanceID = 1302, gameMapID = 2810,	-- Manaforge Omega (inherited by the instance)
 	inst(1302, bubbleDown({	-- Manaforge Omega
 		isWeekly = true,
 	},{

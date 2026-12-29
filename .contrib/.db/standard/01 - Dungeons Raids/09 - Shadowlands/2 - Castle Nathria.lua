@@ -322,6 +322,30 @@ local ZoneDropLoot = {
 };
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[SHRIEKWING] = 2398,	-- Shriekwing
+	[HUNTSMAN] = 2418,	-- Huntsman Altimor
+	[SUN_KING] = 2402,	-- Sun King's Salvation
+	[ARTIFICER_XYMOX] = 2405,	-- Artificer Xy'mox
+	[HUNGERING] = 2383,	-- Hungering Destroyer
+	[LADY] = 2406,	-- Lady Inerva Darkvein
+	[COUNCIL] = 2412,	-- The Council of Blood
+	[SLUDGEFIST] = 2399,	-- Sludgefist
+	[GENERALS] = 2417,	-- Stone Legion Generals
+	[SIRE] = 2407,	-- Sire Denathrius
+}
+InstanceHelper.JournalEncounterIDs = {
+	[SHRIEKWING] = 2393,	-- Shriekwing
+	[HUNTSMAN] = 2429,	-- Huntsman Altimor
+	[SUN_KING] = 2422,	-- Sun King's Salvation
+	[ARTIFICER_XYMOX] = 2418,	-- Artificer Xy'mox
+	[HUNGERING] = 2428,	-- Hungering Destroyer
+	[LADY] = 2420,	-- Lady Inerva Darkvein
+	[COUNCIL] = 2426,	-- The Council of Blood
+	[SLUDGEFIST] = 2394,	-- Sludgefist
+	[GENERALS] = 2425,	-- Stone Legion Generals
+	[SIRE] = 2424,	-- Sire Denathrius
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -337,6 +361,8 @@ InstanceHelper.LFRQueueNPC = {	-- Queue NPC
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1190, {	-- Castle Nathria
+		gameMapID = 2296,	-- Castle Nathria
+		journalInstanceID = 1190,	-- Castle Nathria
 		coord = { 46.1, 41.5, REVENDRETH },
 		maps = {
 			1734,	-- Revendreth (?)
@@ -1138,6 +1164,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.SL, {
 	inst(1190, {	-- Castle Nathria
+		-- journalInstanceID = 1190, gameMapID = 2296,	-- Castle Nathria (inherited from the main declaration)
 		q(60680),	-- LFR 'The Leeching Vaults' Completed
 		q(62949),	-- Sire Denathrius Slain (spellID 345481)
 		q(62871),	-- Shriekwing

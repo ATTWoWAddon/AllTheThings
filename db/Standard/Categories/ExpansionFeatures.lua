@@ -18790,7 +18790,7 @@ follower(1184,{u=5}),
 follower(1185,{u=5})}),
 m(62,{awp=80100,cr=141489,icon=236739,zoneTextArtIDs={1176},petBattleLvl=3,petBattleLvl=3,lvl=5,g={
 h(-61,{isRaid=1,g={
-e(2345,{coords=620414703597,isRaid=1,isWeekly=1,isWorldQuest=1,npcID=148295,questID=54895,r=2,g={
+e(2345,{coords=620414703597,isRaid=1,isWeekly=1,isWorldQuest=1,journalEncounterID=2345,npcID=148295,questID=54895,r=2,g={
 s(103037,166695,{b=1,f=7,loc=40,lvl=50,modID=3,r=2}),
 s(103025,166687,{b=1,f=5,loc=40,lvl=50,modID=3,r=2}),
 s(103031,166691,{b=1,f=6,loc=41,lvl=50,modID=3,r=2}),
@@ -18802,7 +18802,7 @@ s(103041,166698,{b=1,f=7,loc=47,lvl=50,modID=3,r=2}),
 i(161417,{b=1,f=53,lvl=50,modID=3,r=2,spellID=278267}),
 i(161415,{b=1,f=53,lvl=50,modID=3,r=2,spellID=278248}),
 i(161413,{b=1,f=53,lvl=50,modID=3,r=2,spellID=278231})}}),
-e(2329,{coords=620414003590,isRaid=1,isWeekly=1,isWorldQuest=1,npcID=144946,questID=54896,r=1,g={
+e(2329,{coords=620414003590,isRaid=1,isWeekly=1,isWorldQuest=1,journalEncounterID=2329,npcID=144946,questID=54896,r=1,g={
 s(103038,166696,{b=1,f=7,loc=40,lvl=50,modID=3,r=1}),
 s(103026,166688,{b=1,f=5,loc=40,lvl=50,modID=3,r=1}),
 s(103032,166692,{b=1,f=6,loc=41,lvl=50,modID=3,r=1}),
@@ -19652,7 +19652,7 @@ crit(21452,{achID=6612,id=5,pb=1}),
 crit(21536,{achID=6560,id=8,pb=1})}})}}),
 m(14,{cr=141649,icon=236712,zoneTextArtIDs={1137},petBattleLvl=7,lvl=10,g={
 h(-61,{isRaid=1,g={
-e(2213,{coords=140378004020,isRaid=1,isWeekly=1,npcID=138122,questID=52847,r=2,g={
+e(2213,{coords=140378004020,isRaid=1,isWeekly=1,journalEncounterID=2213,npcID=138122,questID=52847,r=2,g={
 r(278411,{b=1,itemID=163195,lvl=10,requireSkill=202,skillID=2499}),
 toy(163828,{b=1}),
 s(97398,161464,{b=1,f=6,loc=40,lvl=50,modID=3,r=2}),
@@ -19666,7 +19666,7 @@ s(97405,161467,{b=1,f=5,loc=42,lvl=50,modID=3,r=2}),
 i(161472,{b=1,f=53,lvl=50,modID=3,r=2,spellID=278815}),
 i(161473,{b=1,f=53,lvl=50,modID=3,r=2,spellID=278806}),
 i(161474,{b=1,f=53,lvl=50,modID=3,r=2,spellID=278819})}}),
-e(2212,{coords=140355003890,isRaid=1,isWeekly=1,npcID=137374,questID=52848,r=1,g={
+e(2212,{coords=140355003890,isRaid=1,isWeekly=1,journalEncounterID=2212,npcID=137374,questID=52848,r=1,g={
 r(278411,{b=1,itemID=163195,lvl=10,requireSkill=202,skillID=2499}),
 toy(163829,{b=1}),
 s(97384,161455,{b=1,f=4,loc=40,lvl=50,modID=3,r=1}),
@@ -20669,19 +20669,19 @@ crit(47025,{achID=13994,id=2})}}),
 ach(14142,{providers={{"s",316332}},rwp=90001,u=2,g={
 crit(47106,{achID=14140,id=2,u=2})}})}),
 h(-446,{
-n(153244,{coords=14690398007920,g={
+n(153244,{coords=14690398007920,dungeonEncounterID=2372,g={
 p(2796,{b=1,itemID=173726,npcID=160187,spellID=312029}),
 toy(174924,{b=1})}}),
 o(342098,{coords=14690405006030,description="Requires entering the Valley of Spirits. The chest is inside the barber shop on the right.",g={
 toy(174920,{b=1})}})}),
 h(-445,{
-n(155098,{coords=14690646003280,g={
+n(155098,{coords=14690646003280,dungeonEncounterID=2370,g={
 p(2838,{b=1,itemID=174457,npcID=161959,spellID=315290}),
 i(174082,{b=1}),
 s(108784,174855,{description="Has only been received on a Hunter character (so far).\nCan be traded to party members within the same Vision.",f=32,lvl=50})}}),
-n(152874,{coords=14690456004860,g={
+n(152874,{coords=14690456004860,dungeonEncounterID=2373,g={
 i(174083,{b=1})}})}),
-n(152089,{coords=14690488007120,g={
+n(152089,{coords=14690488007120,dungeonEncounterID=2332,g={
 p(2797,{b=1,itemID=174646,npcID=160196,spellID=312030})}})}}),
 ah(14062,{maps={1470},type="a",g={
 h(-12,{
@@ -20699,16 +20699,16 @@ o(343698,{coords=14700589005290,description="Behind the orphanage in Cathedral S
 toy(174921,{b=1,g={
 i(174922,{b=1,spellID=318407})}})}}),
 h(-446,{
-n(156577,{coords=14700676004320,g={
+n(156577,{coords=14700676004320,dungeonEncounterID=2374,g={
 p(2841,{b=1,itemID=174460,npcID=161963,spellID=315301})}})}),
 h(-445,{
-n(158157,{coords=14700788006540,g={
+n(158157,{coords=14700788006540,dungeonEncounterID=2376,g={
 ill(6174,{b=1,itemID=174932,questID=58927}),
 i(174079,{b=1})}}),
-n(158035,{coords=14700500008640,g={
+n(158035,{coords=14700500008640,dungeonEncounterID=2377,g={
 p(2839,{b=1,itemID=174458,npcID=161961,spellID=315297}),
 i(174081,{b=1})}})}),
-n(152718,{coords=14700504004760,g={
+n(152718,{coords=14700504004760,dungeonEncounterID=2338,g={
 p(2840,{b=1,itemID=174459,npcID=161962,spellID=315298})}})}})}}),
 h(-143,{awp=80300,maps={1527,1530},g={
 h(-12,{
@@ -20941,7 +20941,7 @@ i(174768,{b=1,cost={{"i",174758,6}},spellID=316387}),
 i(174758,{b=1,spellID=316373})})}}),
 m(1527,{awp=80300,cr=162419,icon=3196264,lvl=50,petBattleLvl=25,g={
 h(-61,{isRaid=1,g={
-e(2381,{coords=15270457001610,isRaid=1,isWeekly=1,npcID=160970,questID=55466,g={
+e(2381,{coords=15270457001610,dungeonEncounterID=2353,isRaid=1,isWeekly=1,journalEncounterID=2381,npcID=160970,questID=55466,g={
 s(108510,174258,{b=1,f=7,loc=40,lvl=50}),
 s(108478,174250,{b=1,f=6,loc=40,lvl=50}),
 s(108426,174237,{b=1,f=4,loc=46,lvl=50}),
@@ -21400,7 +21400,7 @@ i(173376,{f=55,spellID=311647}),
 i(173377,{b=1,f=55,spellID=311647})})}}),
 m(1530,{awp=80300,cr=163463,icon=3196265,lvl=50,maps={1579},petBattleLvl=24,g={
 h(-61,{isRaid=1,g={
-e(2378,{coords=15300059005640,isRaid=1,isWeekly=1,npcID=154638,questID=58705,g={
+e(2378,{coords=15300059005640,dungeonEncounterID=2351,isRaid=1,isWeekly=1,journalEncounterID=2378,npcID=154638,questID=58705,g={
 s(108450,174243,{b=1,f=5,loc=40,lvl=50}),
 s(108414,174234,{b=1,f=4,loc=40,lvl=50}),
 s(108534,174264,{b=1,f=7,loc=46,lvl=50}),

@@ -104,6 +104,18 @@ local AzewrongLoot = {
 -- end
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[Encounters.ADDERIS_ASPIX] = 2124,	-- Adderis and Aspix
+	[Encounters.MEREKTHA] = 2125,	-- Merektha
+	[Encounters.GALVAZZT] = 2126,	-- Galvazzt
+	[Encounters.AVATAR] = 2127,	-- Avatar of Sethraliss
+}
+InstanceHelper.JournalEncounterIDs = {
+	[Encounters.ADDERIS_ASPIX] = 2142,	-- Adderis and Aspix
+	[Encounters.MEREKTHA] = 2143,	-- Merektha
+	[Encounters.GALVAZZT] = 2144,	-- Galvazzt
+	[Encounters.AVATAR] = 2145,	-- Avatar of Sethraliss
+}
 local Boss, BossOnly, Difficulty, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.ZoneDrops
 
@@ -346,6 +358,8 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1030, {	-- Temple of Sethraliss
+		gameMapID = 1877,	-- Temple of Sethraliss
+		journalInstanceID = 1030,	-- Temple of Sethraliss
 		InRetailSeason=InRetailSeason,
 		coord = { 51.9, 25.4, VOLDUN },
 		maps = {

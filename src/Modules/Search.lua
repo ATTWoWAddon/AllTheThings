@@ -70,8 +70,12 @@ local KeyMaps = setmetatable({
 	garrbuilding = "garrisonbuildingID",
 	garrfollower = "followerID",
 	housingdecor = "decorID",
-	["journal:0"] = "instanceID",
-	["journal:1"] = "encounterID",
+	-- Both kinds of Adventure Guide link identify journal entries, which
+	-- can differ from ATT's own instance and encounter keys.
+	journalinstance = "journalInstanceID",
+	["journal:0"] = "journalInstanceID",
+	journalencounter = "journalEncounterID",
+	["journal:1"] = "journalEncounterID",
 	i = "modItemID",
 	item = "modItemID",
 	m = "spellID",
@@ -191,7 +195,12 @@ local function SearchByKindLink(link)
 	--print(link:gsub("|c", "c"):gsub("|h", "h"));
 	-- app.PrintDebug("SFL",kind,">",KeyMaps[kind],id,id2,id3)
 	kind = KeyMaps[kind]
-	if kind == "modItemID" then
+	if kind == "journalEncounterID" then
+		-- All tagged versions count, including NPC and object rows on Classic.
+		-- There is no equivalent ATT key to try for a missing journal entry.
+		if not id or id <= 0 or id % 1 ~= 0 then return app.EmptyTable, kind, id end
+		return SearchForObject(kind, id, "field", true), kind, id
+	elseif kind == "modItemID" then
 		if not id2 and not id3 then
 			id, id2, id3 = GetItemIDAndModID(id)
 		end

@@ -63,11 +63,27 @@ local CommonDropSlots = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[WITHERBARK] = 1746,	-- Witherbark
+	[PROTECTORS] = 1757,	-- Ancient Protectors
+	[XERITAC] = 1752,	-- Xeri'tac
+	[ARCHMAGE] = 1751,	-- Archmage Sol
+	[YALNU] = 1756,	-- Yalnu
+}
+InstanceHelper.JournalEncounterIDs = {
+	[WITHERBARK] = 1214,	-- Witherbark
+	[PROTECTORS] = 1207,	-- Ancient Protectors
+	[XERITAC] = 1209,	-- Xeri'tac
+	[ARCHMAGE] = 1208,	-- Archmage Sol
+	[YALNU] = 1210,	-- Yalnu
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(556, {	-- The Everbloom
+		gameMapID = 1279,	-- The Everbloom
+		journalInstanceID = 556,	-- The Everbloom
 		coord = { 59.55, 45.45, GORGROND },
 		maps = { 620, 621 },
 		lvl = 100,
@@ -170,6 +186,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(556, {
+		-- journalInstanceID = 556, gameMapID = 1279,	-- The Everbloom (inherited from the main declaration)
 		q(34551),	-- Shaper Dungeon [PH] Challenge Mode - Bronze Addition (Nth)
 		q(34530),	-- Shaper Dungeon [PH] Challenge Mode - Consolation (Nth)
 		q(34553),	-- Shaper Dungeon [PH] Challenge Mode - Gold Addition (Nth)

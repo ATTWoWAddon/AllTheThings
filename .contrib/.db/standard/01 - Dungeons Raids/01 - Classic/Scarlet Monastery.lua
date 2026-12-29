@@ -74,7 +74,11 @@ local SCARLET_MONASTERY_CATHEDRAL_HEADER = createHeader({
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(316, {	-- Scarlet Monastery
 		-- #if BEFORE MOP
+		gameMapID = 189,	-- Scarlet Monastery (original dungeon)
 		lore = "The Monastery was once a proud bastion of Lordaeron's priesthood - a center for learning and enlightenment. With the rise of the undead Scourge during the Third War, the peaceful Monastery was converted into a stronghold of the fanatical Scarlet Crusade. The Crusaders are intolerant of all non-human races, regardless of alliance or affiliation. They believe that any and all outsiders are potential carriers of the undead plague - and must be destroyed. Reports indicate that adventurers who enter the monastery are forced to contend with Scarlet Commander Mograine - who commands a large garrison of fanatically devoted warriors. However, the monastery's true master is High Inquisitor Whitemane - a fearsome priestess who possesses the ability to resurrect fallen warriors to do battle in her name.",
+		-- #else
+		gameMapID = 1004,	-- Scarlet Monastery (Mists revamp)
+		journalInstanceID = 316,	-- Scarlet Monastery
 		-- #endif
 		-- #if BEFORE MOP
 		zoneTextAreaID = 796,	-- Scarlet Monastery, not sure when a mapID becomes available. Check Cata PTR?
@@ -104,6 +108,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 		groups = {
 			-- #if AFTER 10.1.7
 			header(HEADERS.Spell, 419654, {	-- Scarlet Monastery of Old
+				gameMapID = 189,	-- The Scarlet Key opens the original wings inside the listing for map 1004.
 				description = "Unlocked via 'The Scarlet Key' from the Loot-Filled Pumpkin during Hallow's End, or bought from the Auction House.\n\nInteract with the keychain at the top of the stairs to get The Scarlet Key buff, which opens up all four old wings. This unlock is account-wide.\n\nFrom left to right: Graveyard, Monastery, Armory, Library.",
 				groups = {
 				-- #endif
@@ -209,12 +214,26 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								}),
 							}),
 							n(3983, {	-- Interrogator Vishas
-								i(7683),	-- Bloody Brass Knuckles
-								i(7682),	-- Torturing Poker
+								-- #if NOT MOP
+								dungeonEncounterID = 444,	-- Interrogator Vishas
+								-- #endif
+								groups = {
+									i(7683),	-- Bloody Brass Knuckles
+									i(7682),	-- Torturing Poker
+								},
 							}),
 							n(4543, {	-- Bloodmage Thalnos
-								i(7685),	-- Orb of the Forgotten Seer
-								i(7684),	-- Bloodmage Mantle
+								-- #if BEFORE TBC
+								dungeonEncounterID = 2779,	-- Bloodmage Thalnos
+								-- #elseif BEFORE MOP
+								dungeonEncounterID = 445,	-- Bloodmage Thalnos
+								-- #elseif AFTER 10.1.7
+								dungeonEncounterID = 2818,	-- Bloodmage Thalnos
+								-- #endif
+								groups = {
+									i(7685),	-- Orb of the Forgotten Seer
+									i(7684),	-- Bloodmage Mantle
+								},
 							}),
 						},
 					}),
@@ -358,43 +377,53 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								}),
 							}),
 							n(3974, {	-- Houndmaster Loksey
-								i(7710),	-- Loksey's Training Stick
-								i(7756),	-- Dog Training Gloves
-								i(3456, {	-- Dog Whistle
-									timeline = { REMOVED_5_0_4 },
-								}),
+								-- #if NOT MOP
+								dungeonEncounterID = 446,	-- Houndmaster Loksey
+								-- #endif
+								groups = {
+									i(7710),	-- Loksey's Training Stick
+									i(7756),	-- Dog Training Gloves
+									i(3456, {	-- Dog Whistle
+										timeline = { REMOVED_5_0_4 },
+									}),
+								},
 							}),
 							n(6487, {	-- Arcanist Doan
-								i(7714),	-- Hypnotic Blade
-								i(7713, {	-- Illusionary Rod
-									timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
-								}),
-								i(7712, {	-- Mantle of Doan
-									timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
-								}),
-								i(7711, {	-- Robe of Doan
-									timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
-								}),
-								i(34227, {	-- Deadman's Hand
-									timeline = { ADDED_2_3_0, REMOVED_5_0_4, ADDED_10_1_7 },
-								}),
-								o(103821, {	-- Doan's Strongbox
-									groups = {
-										i(7146, {	-- The Scarlet Key
-											description = "Found in the chest after killing Arcanist Doan.",
-											timeline = { REMOVED_4_0_3 },
-										}),
-										i(208485, {	-- The Scarlet Key
-											description = "Found in the chest after killing Arcanist Doan. Can be looted once per week per account.",
-											timeline = { ADDED_10_1_7 },
-										}),
-									},
-									timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
-									-- #if AFTER 10.1.7
-									questID = 77213,
-									isWeekly = true,
-									-- #endif
-								}),
+								-- #if NOT MOP
+								dungeonEncounterID = 447,	-- Arcanist Doan
+								-- #endif
+								groups = {
+									i(7714),	-- Hypnotic Blade
+									i(7713, {	-- Illusionary Rod
+										timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
+									}),
+									i(7712, {	-- Mantle of Doan
+										timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
+									}),
+									i(7711, {	-- Robe of Doan
+										timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
+									}),
+									i(34227, {	-- Deadman's Hand
+										timeline = { ADDED_2_3_0, REMOVED_5_0_4, ADDED_10_1_7 },
+									}),
+									o(103821, {	-- Doan's Strongbox
+										groups = {
+											i(7146, {	-- The Scarlet Key
+												description = "Found in the chest after killing Arcanist Doan.",
+												timeline = { REMOVED_4_0_3 },
+											}),
+											i(208485, {	-- The Scarlet Key
+												description = "Found in the chest after killing Arcanist Doan. Can be looted once per week per account.",
+												timeline = { ADDED_10_1_7 },
+											}),
+										},
+										timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
+										-- #if AFTER 10.1.7
+										questID = 77213,
+										isWeekly = true,
+										-- #endif
+									}),
+								},
 							}),
 						},
 					}),
@@ -479,10 +508,15 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							}),
 							-- #endif
 							n(3975, {	-- Herod
-								i(7717),	-- Ravager
-								i(7719),	-- Raging Berserker's Helm
-								i(7718),	-- Herod's Shoulder
-								i(10330),	-- Scarlet Leggings
+								-- #if NOT MOP
+								dungeonEncounterID = 448,	-- Herod
+								-- #endif
+								groups = {
+									i(7717),	-- Ravager
+									i(7719),	-- Raging Berserker's Helm
+									i(7718),	-- Herod's Shoulder
+									i(10330),	-- Scarlet Leggings
+								},
 							}),
 							n(6575, {	-- Scarlet Trainee
 								i(23192),	-- Tabard of the Scarlet Crusade
@@ -563,29 +597,45 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							}),
 							-- #endif
 							n(4542, {	-- High Inquisitor Fairbanks
-								i(19507),	-- Inquisitor's Shawl
-								i(19508),	-- Branded Leather Bracers
-								i(19509),	-- Dusty Mail Boots
+								-- #if NOT MOP
+								dungeonEncounterID = 449,	-- High Inquisitor Fairbanks
+								-- #endif
+								groups = {
+									i(19507),	-- Inquisitor's Shawl
+									i(19508),	-- Branded Leather Bracers
+									i(19509),	-- Dusty Mail Boots
+								},
 							}),
 							n(3976, {	-- Scarlet Commander Mograine
-								i(7726),	-- Aegis of the Scarlet Commander
-								i(7724),	-- Gauntlets of Divinity
-								i(7723, {	-- Mograine's Might
-									timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
-								}),
-								i(10330),	-- Scarlet Leggings
+								-- Mograine and Whitemane fight together. Keep their separate drops.
+								-- #if NOT MOP
+								dungeonEncounterID = 450,	-- High Inquisitor Whitemane
+								-- #endif
+								groups = {
+									i(7726),	-- Aegis of the Scarlet Commander
+									i(7724),	-- Gauntlets of Divinity
+									i(7723, {	-- Mograine's Might
+										timeline = { REMOVED_5_0_4, ADDED_10_1_7 },
+									}),
+									i(10330),	-- Scarlet Leggings
+								},
 							}),
 							n(3977, {	-- High Inquisitor Whitemane
-								-- NOTE: The boss herself was not removed, only redesigned with a new loot table.
-								i(7721, {	-- Hand of Righteousness
-									timeline = { REMOVED_5_0_4, ADDED_11_0_2 },
-								}),
-								i(7722, {	-- Triune Amulet
-									timeline = { REMOVED_5_0_4, ADDED_11_0_2 },
-								}),
-								i(7720, {	-- Whitemane's Chapeau
-									timeline = { REMOVED_5_0_4, ADDED_11_0_2 },
-								}),
+								-- #if NOT MOP
+								dungeonEncounterID = 450,	-- High Inquisitor Whitemane
+								-- #endif
+								groups = {
+									-- NOTE: The boss herself was not removed, only redesigned with a new loot table.
+									i(7721, {	-- Hand of Righteousness
+										timeline = { REMOVED_5_0_4, ADDED_11_0_2 },
+									}),
+									i(7722, {	-- Triune Amulet
+										timeline = { REMOVED_5_0_4, ADDED_11_0_2 },
+									}),
+									i(7720, {	-- Whitemane's Chapeau
+										timeline = { REMOVED_5_0_4, ADDED_11_0_2 },
+									}),
+								},
 							}),
 						},
 					}),
@@ -596,6 +646,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			-- #if AFTER MOP
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC, {
 				e(674, {	-- High Inquisitor Whitemane
+					dungeonEncounterID = 1425,	-- High Inquisitor Whitemane
+					-- #if AFTER MOP
+					journalEncounterID = 674,	-- High Inquisitor Whitemane
+					-- #endif
 					crs = {
 						3977,	-- High Inquisitor Whitemane
 						60040,	-- Commander Durand
@@ -778,6 +832,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					i(7757),	-- Windweaver Staff
 				}),
 				e(688, {	-- Thalnos the Soulrender
+					dungeonEncounterID = 1423,	-- Thalnos the Soulrender
+					-- #if AFTER MOP
+					journalEncounterID = 688,	-- Thalnos the Soulrender
+					-- #endif
 					creatureID = 59789,	-- Thalnos the Soulrender
 					timeline = { ADDED_5_0_4 },
 					groups = {
@@ -789,6 +847,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(671, {	-- Brother Korloff
+					dungeonEncounterID = 1424,	-- Brother Korloff
+					-- #if AFTER MOP
+					journalEncounterID = 671,	-- Brother Korloff
+					-- #endif
 					creatureID = 59223,	-- Brother Korloff
 					timeline = { ADDED_5_0_4 },
 					groups = {
@@ -1126,6 +1188,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.MOP, {
 		inst(316, {
+			-- journalInstanceID = 316, gameMapID = 1004,	-- Scarlet Monastery (inherited from the main declaration)
 			q(31637),	-- Scarlet Monastery Challenge Mode - Bronze Addition (Nth)
 			q(31629),	-- Scarlet Monastery Challenge Mode - Consolation (Nth)
 			q(31651),	-- Scarlet Monastery Challenge Mode - Gold Addition (Nth)
@@ -1134,6 +1197,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.WOD, {
 		inst(316, {
+			-- journalInstanceID = 316, gameMapID = 1004,	-- Scarlet Monastery (inherited from the main declaration)
 			q(35612),	-- Scarlet Monastery Reward Quest - Normal completion
 			q(35613),	-- Scarlet Monastery Reward Quest - Heroic completion
 		}),

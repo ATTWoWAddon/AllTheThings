@@ -194,6 +194,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 			i(220764),	-- Bonus Experience
 		}),
 		inst(303, {	-- Gate of the Setting Sun
+			-- journalInstanceID = 303, gameMapID = 962,	-- Inherited from Gate of the Setting Sun.lua
 			coord = { 15.8, 74.8, VALE_OF_ETERNAL_BLOSSOMS },
 			maps = {
 				437,	-- Gate of the Setting Sun
@@ -219,6 +220,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 			},
 		}),
 		inst(321, {	-- Mogu'shan Palace
+			-- journalInstanceID = 321, gameMapID = 994,	-- Inherited from Mogu'shan Palace.lua
 			coord = { 80.5, 33.0, VALE_OF_ETERNAL_BLOSSOMS },
 			maps = {
 				453,	-- The Crimson Assembly Hall
@@ -245,6 +247,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 			},
 		}),
 		inst(311, {	-- Scarlet Halls
+			-- journalInstanceID = 311, gameMapID = 1001,	-- Inherited from Scarlet Halls.lua
 			coord = { 78.0, 56.8, SCARLET_MONASTERY_ENTRANCE },
 			maps = { SCARLET_HALLS_TRAINING_GROUNDS, SCARLET_HALLS_ATHENAEUM },
 			groups = {
@@ -263,6 +266,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 			},
 		}),
 		inst(316, {	-- Scarlet Monastery
+			-- journalInstanceID = 316, gameMapID = 1004,	-- Inherited from Scarlet Monastery.lua
 			coord = { 69.2, 24.9, SCARLET_MONASTERY_ENTRANCE },
 			maps = {
 				SCARLET_MONASTERY,	-- Scarlet Monastery: Forlorn Cloister (First Boss)
@@ -294,6 +298,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 			},
 		}),
 		inst(246, {	-- Scholomance
+			-- journalInstanceID = 246, gameMapID = 1007,	-- Inherited from Scholomance.lua
 			coord = { 69.07, 72.96, WESTERN_PLAGUELANDS },
 			maps = {
 				SCHOLOMANCE, 477, 478, 479,
@@ -318,6 +323,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 			},
 		}),
 		inst(312, {	-- Shado-Pan Monastery
+			-- journalInstanceID = 312, gameMapID = 959,	-- Inherited from Shado-Pan Monastery.lua
 			coord = { 36.8 ,47.7, KUN_LAI_SUMMIT},
 			maps = {
 				443,	-- Shado-Pan Monastery
@@ -345,6 +351,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 			},
 		}),
 		inst(324, {	-- Siege of Niuzao Temple
+			-- journalInstanceID = 324, gameMapID = 1011,	-- Inherited from Siege of Niuzao Temple.lua
 			coord = { 35.0, 82.0, TOWNLONG_STEPPES },
 			maps = {
 				457,	-- Siege of Niuzao Temple
@@ -371,6 +378,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 			},
 		}),
 		inst(302, {	-- Stormstout Brewery
+			-- journalInstanceID = 302, gameMapID = 961,	-- Inherited from Stormstout Brewery.lua
 			coord = { 36.0, 69.0, VALLEY_OF_THE_FOUR_WINDS },
 			maps = {
 				439,	-- Grain Cellar
@@ -398,6 +406,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 			},
 		}),
 		inst(313, {	-- Temple of the Jade Serpent
+			-- journalInstanceID = 313, gameMapID = 960,	-- Inherited from Temple of the Jade Serpent.lua
 			coord = { 56.0, 57.8, THE_JADE_FOREST },
 			maps = {
 				429,	-- Temple of the Jade Serpent

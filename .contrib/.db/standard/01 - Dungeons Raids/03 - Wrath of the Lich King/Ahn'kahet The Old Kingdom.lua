@@ -20,11 +20,47 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[NADOX] = 1969,	-- Elder Nadox
+	[TALDARAM] = 1966,	-- Prince Taldaram
+	[JEDOGA] = 1967,	-- Jedoga Shadowseeker
+	-- #elseif MOP
+	[NADOX] = { [DIFFICULTY.DUNGEON.NORMAL] = 212 },	-- Elder Nadox
+	[TALDARAM] = { [DIFFICULTY.DUNGEON.NORMAL] = 213 },	-- Prince Taldaram
+	[JEDOGA] = { [DIFFICULTY.DUNGEON.NORMAL] = 214 },	-- Jedoga Shadowseeker
+	-- #else
+	[NADOX] = 212,	-- Elder Nadox
+	[TALDARAM] = 213,	-- Prince Taldaram
+	[JEDOGA] = 214,	-- Jedoga Shadowseeker
+	-- #endif
+	[AMANITAR] = { [DIFFICULTY.DUNGEON.HEROIC] = 1989 },	-- Amanitar
+	-- #if RETAIL
+	[VOLAZJ] = 1968,	-- Herald Volazj
+	-- #elseif MOP
+	[VOLAZJ] = { [DIFFICULTY.DUNGEON.NORMAL] = 215 },	-- Herald Volazj
+	-- #else
+	[VOLAZJ] = 215,	-- Herald Volazj
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[NADOX] = 580,	-- Elder Nadox
+	[TALDARAM] = 581,	-- Prince Taldaram
+	[JEDOGA] = 582,	-- Jedoga Shadowseeker
+	[AMANITAR] = 583,	-- Amanitar
+	[VOLAZJ] = 584,	-- Herald Volazj
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(271, {	-- Ahn'kahet: The Old Kingdom
+		gameMapID = 619,	-- Ahn'kahet: The Old Kingdom
+		-- #if AFTER MOP
+		journalInstanceID = 271,	-- Ahn'kahet: The Old Kingdom
+		-- #endif
 		mapID = AHNKAHET_THE_OLD_KINGDOM,
 		coord = { 28.3, 51.6, DRAGONBLIGHT },
 		timeline = { ADDED_3_0_2 },
@@ -456,6 +492,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(271, {
+		-- journalInstanceID = 271, gameMapID = 619,	-- Ahn'kahet: The Old Kingdom (inherited from the main declaration)
 		q(35489),	-- Ahn'kahet: The Old Kingdom Reward Quest - Normal completion
 		q(35490),	-- Ahn'kahet: The Old Kingdom Reward Quest - Heroic completion
 		q(35493),	-- Ahn'kahet: The Old Kingdom Bonus Reward - kill Amanitar (Heroic only)

@@ -6,6 +6,10 @@ local REMOVED_WITH_RETURN_TO_KARAZHAN = { REMOVED_7_1_0 };
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(745, {	-- Karazhan (Raid)
+		gameMapID = 532,	-- Karazhan (Raid)
+		-- #if RETAIL
+		journalInstanceID = 745,	-- Karazhan (raid)
+		-- #endif
 		lore = "Karazhan is an abandoned citadel located on a nexus of ley lines in southern Deadwind Pass. The tower is best known for its last known occupant - Medivh, the last Guardian of Tirisfal. After Medivh was killed by Khadgar, Anduin Lothar, and Garona, the tower sealed itself off from the rest of the world. But recently, Karazhan has reawakened - an evil presence has taken the tower as its own, its halls crawling with spirits and demons, and Medivh's presence is still alive and well, even decades after his death.",
 		description = "The best route for a full clear:\n1. Turn right immediately after going through the Gatehouse Door and enter the Servant's Quarters.\n2. From the western bat room goes a passage up to the Guest Chambers. Ignore the passage to the right until this section is cleared.\n3. Ignore the Opera Hall, go downstairs through the ballroom to Moroes and further through the kitchen and stables for Attumen the Huntsman. Here you will also find the practical vendor Koren (requires Honored with The Violet Eye).\n4. Back to the Gatehouse and upstairs to the Opera Hall, from here is the raid linear to last boss.",
 		-- #if BEFORE CATA
@@ -697,6 +701,9 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				i(30667),	-- Ring of Unrelenting Storms
 			}),
 			e(1552, {	-- Servant's Quarters
+				-- #if RETAIL
+				journalEncounterID = 1552,	-- Servant's Quarters
+				-- #endif
 				description = "One of the following rares will spawn after clearing 90% of the mobs in the Servant's Quarters. An emote will appear in the General Chat when one of the spawns. This is not a boss encounter, thus you can leave the raid, reset the instance and repeat the process as many times as you want as long as no bosses are killed.",
 				-- #if BEFORE WOD
 				headerID = RARES,
@@ -764,6 +771,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			-- #endif
 			e(1553, {	-- Attumen The Huntsman
+				dungeonEncounterID = 652,	-- Attumen the Huntsman
+				-- #if RETAIL
+				journalEncounterID = 1553,	-- Attumen the Huntsman
+				-- #endif
 				crs = {
 					16151,	-- Midnight
 					16152,	-- Attumen the Huntsman
@@ -790,6 +801,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1554, {	-- Moroes
+				dungeonEncounterID = 653,	-- Moroes
+				-- #if RETAIL
+				journalEncounterID = 1554,	-- Moroes
+				-- #endif
 				creatureID = 15687,
 				groups = {
 					i(22559),	-- Formula: Enchant Weapon - Mongoose (RECIPE!)
@@ -815,6 +830,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1555, {	-- Maiden of Virtue
+				dungeonEncounterID = 654,	-- Maiden of Virtue
+				-- #if RETAIL
+				journalEncounterID = 1555,	-- Maiden of Virtue
+				-- #endif
 				creatureID = 16457,
 				groups = {
 					i(28522),	-- Shard of the Virtuous
@@ -836,6 +855,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1556, {	-- Opera Hall
+				dungeonEncounterID = 655,	-- Opera Hall
+				-- #if RETAIL
+				journalEncounterID = 1556,	-- Opera Hall
+				-- #endif
 				creatureID = 16812,	-- Barnes <The Stage Manager>
 				description = "|CFFFF0000Moroes MUST be killed before you are allowed to participate in the Opera event.|r",
 				groups = {
@@ -918,6 +941,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			n(17225, {	-- Nightbane
+				dungeonEncounterID = 662,	-- Nightbane
 				description =
 					-- #if AFTER WRATH
 					"Once you have completed the quest chain, you can summon him on the Master's Terrace by clicking on the Urn on the ground.",
@@ -954,6 +978,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1557, {	-- The Curator
+				dungeonEncounterID = 656,	-- The Curator
+				-- #if RETAIL
+				journalEncounterID = 1557,	-- The Curator
+				-- #endif
 				creatureID = 15691,
 				groups = {
 					i(97549, {	-- Menagerie Custodian (PET!)
@@ -977,6 +1005,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1560, {	-- Terestian Illhoof
+				dungeonEncounterID = 657,	-- Terestian Illhoof
+				-- #if RETAIL
+				journalEncounterID = 1560,	-- Terestian Illhoof
+				-- #endif
 				creatureID = 15688,
 				description = "|CFFFF0000This boss is easy to miss!|r Working your way upwards through Guardian's Library, you will find the passage sloping slightly down to a room with a Disconcerting Bookshelf. This bookshelf reveals the hidden corridor to the boss.",
 				groups = {
@@ -1009,6 +1041,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1559, {	-- Shade of Aran
+				dungeonEncounterID = 658,	-- Shade of Aran
+				-- #if RETAIL
+				journalEncounterID = 1559,	-- Shade of Aran
+				-- #endif
 				creatureID = 16524,
 				groups = {
 					i(22560),	-- Formula: Enchant Weapon - Sunfire (RECIPE!)
@@ -1033,6 +1069,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1561, {	-- Netherspite
+				dungeonEncounterID = 659,	-- Netherspite
+				-- #if RETAIL
+				journalEncounterID = 1561,	-- Netherspite
+				-- #endif
 				creatureID = 15689,
 				description = "At the top of Guardian's Library does the passage split in two, a left upwards and a right downwards. The left passage takes you to Netherspite, and the right takes you to the two last bosses.",
 				groups = {
@@ -1054,6 +1094,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1562, {	-- Chess Event
+				dungeonEncounterID = 660,	-- Chess Event
+				-- #if RETAIL
+				journalEncounterID = 1562,	-- Chess Event
+				-- #endif
 				creatureID = 16816,	-- Echo of Medivh
 				provider = { "o", 185119 },	-- Dust Covered Chest
 				-- #if AFTER 9.0.2
@@ -1075,6 +1119,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1563, {	-- Prince Malchezaar
+				dungeonEncounterID = 661,	-- Prince Malchezaar
+				-- #if RETAIL
+				journalEncounterID = 1563,	-- Prince Malchezaar
+				-- #endif
 				creatureID = 15690,
 				groups = {
 					ach(690, {	-- Karazhan

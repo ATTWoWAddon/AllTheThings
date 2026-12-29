@@ -12,17 +12,35 @@ local SHAFFAR = 537;
 local EncounterToCRS = {
 	[PANDEMONIUS] = { 18341 },	-- Pandemonius
 	[TAVAROK] = { 18343 },	-- Tavarok
-	[YOR] = { 22927 },	-- Yor
+	[YOR] = { 22930 },	-- Yor
 	[SHAFFAR] = { 18344 },	-- Nexus-Prince Shaffar
 };
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[PANDEMONIUS] = 1900,	-- Pandemonius
+	[TAVAROK] = 1901,	-- Tavarok
+	[YOR] = { [DIFFICULTY.DUNGEON.HEROIC] = 250 },	-- Yor
+	[SHAFFAR] = 1899,	-- Nexus-Prince Shaffar
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[PANDEMONIUS] = 534,	-- Pandemonius
+	[TAVAROK] = 535,	-- Tavarok
+	[YOR] = 536,	-- Yor
+	[SHAFFAR] = 537,	-- Nexus-Prince Shaffar
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(250, {	-- Mana Tombs
+		gameMapID = 557,	-- Mana Tombs
+		-- #if AFTER MOP
+		journalInstanceID = 250,	-- Mana-Tombs
+		-- #endif
 		lore = "Its inhabitants are mostly ethereals opposing the Consortium. The ethereals of the Consortium cannot enter due to the anti-ethereal wards set by Nexus-Prince Shaffar; they have attempted to breach the gates with little success, but have still tested whether or not their efforts worked - often resulting in the spontaneous combustion (for lack of a better term) of the ethereal tester sent through the gate. According to the Consortium, the ethereals in the Mana-Tombs are robbing it blind and if you wish to do business with them, you'll have to aid in taking out the competition.",
 		-- #if BEFORE MOP
 		zoneTextNames = { [[~DUNGEON_FLOOR_MANATOMBS1]] },	-- Mana Tombs
@@ -285,13 +303,17 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				}),
 				BossOnly(TAVAROK),
 				e(536, {	-- Yor
+					dungeonEncounterID = InstanceHelper.DungeonEncounterIDs[YOR][DIFFICULTY.DUNGEON.HEROIC],	-- Yor
+					-- #if AFTER MOP
+					journalEncounterID = InstanceHelper.JournalEncounterIDs[YOR],	-- Yor
+					-- #endif
 					providers = {
 						{ "o", 185522 },	-- Shaffar's Stasis Chamber
 						{ "i", 32092 },	-- The Eye of Haramad
 					},
 					description = "Requires one of two keys unlocked via a quest chain in Blades Edge to open.\n\nOnly one member of your group needs the key.",
 					cost = { { "i", 32079, 1 } },	-- Shaffar's Stasis Chamber Key
-					creatureID = 22927,
+					creatureID = 22930,	-- Yor
 					groups = {
 						i(31923),	-- Band of the Crystalline Void
 						i(31570),	-- Mistshroud Tunic
@@ -405,13 +427,17 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(27823),	-- Shard Encrusted Breastplate
 				}),
 				e(536, {	-- Yor
+					dungeonEncounterID = InstanceHelper.DungeonEncounterIDs[YOR][DIFFICULTY.DUNGEON.HEROIC],	-- Yor
+					-- #if AFTER MOP
+					journalEncounterID = InstanceHelper.JournalEncounterIDs[YOR],	-- Yor
+					-- #endif
 					providers = {
 						{ "o", 185522 },	-- Shaffar's Stasis Chamber
 						{ "i", 32092 },	-- The Eye of Haramad
 					},
 					description = "Requires one of two keys unlocked via a quest chain in Blades Edge to open.\n\nOnly one member of your group needs the key.",
 					cost = { { "i", 32079, 1 } },	-- Shaffar's Stasis Chamber Key
-					creatureID = 22927,
+					creatureID = 22930,	-- Yor
 					groups = {
 						i(31923),	-- Band of the Crystalline Void
 						i(31570),	-- Mistshroud Tunic
@@ -455,6 +481,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(250, {
+		-- journalInstanceID = 250, gameMapID = 557,	-- Mana-Tombs (inherited from the main declaration)
 		q(35546),	-- Mana Tombs Reward Quest - Normal completion
 		q(35547),	-- Mana Tombs Reward Quest - Heroic completion
 		q(35548),	-- Mana-Tombs Bonus Objective - kill Yor

@@ -485,6 +485,10 @@ app.GetDisplayID = function(data)
 	if id ~= nil then return id end
 	id = AllowedDisplayID[GetDisplayID(data)]
 	-- app.PrintDebug("new.displayID",id)
-	data.displayID = id
+	-- A temporary NPC fallback would mask the encounter's dynamic displayID
+	-- when the guide model becomes available. Legacy NPCs still cache theirs.
+	if not (data.journalEncounterID and data.key == "encounterID") then
+		data.displayID = id
+	end
 	return id
 end

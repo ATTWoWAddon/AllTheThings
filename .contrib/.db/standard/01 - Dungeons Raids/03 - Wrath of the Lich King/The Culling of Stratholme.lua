@@ -18,11 +18,43 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[MEATHOOK] = 2002,	-- Meathook
+	[SALRAMM] = 2004,	-- Salram the Fleshcrafter
+	[CHRONOLORD] = 2003,	-- Chrono-Lord Epoch
+	-- #elseif MOP
+	[MEATHOOK] = { [DIFFICULTY.DUNGEON.NORMAL] = 293 },	-- Meathook
+	[SALRAMM] = { [DIFFICULTY.DUNGEON.NORMAL] = 294 },	-- Salram the Fleshcrafter
+	[CHRONOLORD] = { [DIFFICULTY.DUNGEON.NORMAL] = 295 },	-- Chrono-Lord Epoch
+	-- #else
+	[MEATHOOK] = 293,	-- Meathook
+	[SALRAMM] = 294,	-- Salram the Fleshcrafter
+	[CHRONOLORD] = 295,	-- Chrono-Lord Epoch
+	-- #endif
+	-- #if RETAIL
+	[MALGANIS] = 2005,	-- Mal'ganis
+	-- #else
+	[MALGANIS] = 296,	-- Mal'ganis
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[MEATHOOK] = 611,	-- Meathook
+	[SALRAMM] = 612,	-- Salramm the Fleshcrafter
+	[CHRONOLORD] = 613,	-- Chrono-Lord Epoch
+	[MALGANIS] = 614,	-- Mal'Ganis
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(279, {	-- The Culling of Stratholme
+		gameMapID = 595,	-- The Culling of Stratholme
+		-- #if AFTER MOP
+		journalInstanceID = 279,	-- The Culling of Stratholme
+		-- #endif
 		mapID = THE_CULLING_OF_STRATHOLME,
 		coord = { 56.9, 82.4, CAVERNS_OF_TIME },
 		timeline = { ADDED_3_0_2 },
@@ -415,6 +447,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(279, {
+		-- journalInstanceID = 279, gameMapID = 595,	-- The Culling of Stratholme (inherited from the main declaration)
 		q(35472),	-- Culling of Stratholme Reward Quest - Normal completion
 		q(35474),	-- Culling of Stratholme Reward Quest - Heroic completion
 		q(35473),	-- Culling of Stratholme - Bonus Objective Reward - kill Infinite Corruptor (Heroic only)

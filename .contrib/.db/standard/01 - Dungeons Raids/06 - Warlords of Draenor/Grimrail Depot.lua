@@ -41,11 +41,23 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[ROCKET_BORKA] = 1715,	-- Rocketspark and Borka
+	[NITROGG] = 1732,	-- Nitrogg Thundertower
+	[TOVRA] = 1736,	-- Skylord Tovra
+}
+InstanceHelper.JournalEncounterIDs = {
+	[ROCKET_BORKA] = 1138,	-- Rocketspark and Borka
+	[NITROGG] = 1163,	-- Nitrogg Thundertower
+	[TOVRA] = 1133,	-- Skylord Tovra
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(536, {	-- Grimrail Depot
+		gameMapID = 1208,	-- Grimrail Depot
+		journalInstanceID = 536,	-- Grimrail Depot
 		coord = { 55.0, 31.3, GORGROND },
 		maps = { 606, 607, 608, 609 },
 		lvl = 100,
@@ -120,6 +132,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(536, {
+		-- journalInstanceID = 536, gameMapID = 1208,	-- Grimrail Depot (inherited from the main declaration)
 		q(34548),	-- Iron Depot Challenge Mode - Bronze Addition (Nth)
 		q(34529),	-- Iron Depot Challenge Mode - Consolation (Nth)
 		q(34550),	-- Iron Depot Challenge Mode - Gold Addition (Nth)

@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(2804, applyclassicphase(SOD_PHASE_FIVE, {	-- The Crystal Vale
+	gameMapID = 2804,	-- The Crystal Vale
 	lore = "The Crystal Vale can be found near the northwest corner of Silithus.",
 	zoneTextAreaID = 15825,	-- The Crystal Vale
 	coord = { 22.0, 10.0, SILITHUS },
@@ -121,22 +122,25 @@ instanceroot(2804, applyclassicphase(SOD_PHASE_FIVE, {	-- The Crystal Vale
 			}),
 		}),
 		n(231494, {	-- Prince Thunderaan <The Wind Seeker>
-			i(232018),	-- Dormant Wind Kissed Blade [TODO: Check if this drops without needing to the binding quests...]
-			i(231725),	-- Ancient Belt
-			i(231708),	-- Draconian Belt
-			i(231716),	-- Primeval Belt
-			i(231815),	-- Flashrend
-			i(231823),	-- Geddon's Glaive
-			i(231753),	-- Skywall's Solace
-			i(231387),	-- Stormwrath, Sanctified Shortblade of the Galefinder
-			i(231817),	-- Windstriker
-			i(231777),	-- Crystallized Qiraji Limb
-			i(231782),	-- Crown of the Successor
-			i(231783),	-- Drape of the Windlord
-			i(231785),	-- Echoes of Betrayal
-			i(231784),	-- Lightning's Cell
-			i(231781),	-- Soul of Thunder
-			i(231779),	-- Wrath of Wray
+			dungeonEncounterID = 3079,	-- Prince Thunderaan
+			groups = {
+				i(232018),	-- Dormant Wind Kissed Blade [TODO: Check if this drops without needing to the binding quests...]
+				i(231725),	-- Ancient Belt
+				i(231708),	-- Draconian Belt
+				i(231716),	-- Primeval Belt
+				i(231815),	-- Flashrend
+				i(231823),	-- Geddon's Glaive
+				i(231753),	-- Skywall's Solace
+				i(231387),	-- Stormwrath, Sanctified Shortblade of the Galefinder
+				i(231817),	-- Windstriker
+				i(231777),	-- Crystallized Qiraji Limb
+				i(231782),	-- Crown of the Successor
+				i(231783),	-- Drape of the Windlord
+				i(231785),	-- Echoes of Betrayal
+				i(231784),	-- Lightning's Cell
+				i(231781),	-- Soul of Thunder
+				i(231779),	-- Wrath of Wray
+			},
 		}),
 		n(14435, {	-- Prince Thunderaan <The Wind Seeker>
 			sourceQuest = 7786,	-- Thunderaan the Windseeker

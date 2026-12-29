@@ -2,6 +2,7 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(3109, {	-- Manor Mistmantle
+	gameMapID = 3109,	-- Manor Mistmantle
 	-- TODO: Map 3109 is in the client data, but the dungeon isn't on Blizzard's launch list and Wowhead has no bosses or quests for it yet; marked CREATED until confirmed.
 	--lore = "",
 	icon = 409547,

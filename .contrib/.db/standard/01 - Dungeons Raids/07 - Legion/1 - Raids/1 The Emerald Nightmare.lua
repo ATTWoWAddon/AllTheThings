@@ -163,6 +163,24 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[NYTHENDRA] = 1853,	-- Nythendra
+	[ELERETHE] = 1876,	-- Elerethe Renferal
+	[ILGYNOTH] = 1873,	-- Il'gynoth, The Heart of Corruption
+	[URSOC] = 1841,	-- Ursoc
+	[DRAGONS_NIGHTMARE] = 1854,	-- Dragons of Nightmare
+	[CENARIUS] = 1877,	-- Cenarius
+	[XAVIUS] = 1864,	-- Xavius
+}
+InstanceHelper.JournalEncounterIDs = {
+	[NYTHENDRA] = 1703,	-- Nythendra
+	[ELERETHE] = 1744,	-- Elerethe Renferal
+	[ILGYNOTH] = 1738,	-- Il'gynoth, Heart of Corruption
+	[URSOC] = 1667,	-- Ursoc
+	[DRAGONS_NIGHTMARE] = 1704,	-- Dragons of Nightmare
+	[CENARIUS] = 1750,	-- Cenarius
+	[XAVIUS] = 1726,	-- Xavius
+}
 local Boss, BossOnly, Difficulty, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.ZoneDrops
 
@@ -173,6 +191,8 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(768, {	-- The Emerald Nightmare
+		gameMapID = 1520,	-- The Emerald Nightmare
+		journalInstanceID = 768,	-- The Emerald Nightmare
 		coord = { 56.3, 36.9, VALSHARAH },
 		timeline = { ADDED_7_0_3_LAUNCH },
 		maps = {
@@ -460,6 +480,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.LEGION, {
 	inst(768, {
+		-- journalInstanceID = 768, gameMapID = 1520,	-- The Emerald Nightmare (inherited from the main declaration)
 		q(44142),	-- Nythendra
 		q(44143),	-- Il'gynoth, Heart of Corruption
 		q(44144),	-- Elerethe Renferal

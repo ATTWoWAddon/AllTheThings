@@ -43,6 +43,7 @@ local UPPER_BLACKROCK_SPIRE = createHeader({
 });
 
 instanceroot(229, {	-- Blackrock Spire
+	gameMapID = 229,	-- Blackrock Spire
 	lore = "The mighty fortress carved within the fiery bowels of Blackrock Mountain was designed by the master dwarf-mason, Franclorn Forgewright. Intended to be the symbol of Dark Iron power, the fortress was held by the sinister dwarves for centuries. However, Nefarian - the cunning son of the dragon, Deathwing - had other plans for the great keep. He and his draconic minions took control of the upper Spire and made war on the dwarves' holdings in the mountain's volcanic depths. Realizing that the dwarves were led by the mighty fire elemental, Ragnaros - Nefarian vowed to crush his enemies and claim the whole of Blackrock mountain for himself.",
 	icon = 136327,
 	zoneTextAreaID = 1583,	-- Blackrock Spire
@@ -1070,6 +1071,7 @@ instanceroot(229, {	-- Blackrock Spire
 				}),
 			}),
 			e(388, {	-- Highlord Omokk
+				dungeonEncounterID = 267,	-- Highlord Omokk
 				creatureID = 9196,	-- Highlord Omokk
 				groups = {
 					i(12534),	-- Omokk's Head
@@ -1083,6 +1085,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(389, {	-- Shadow Hunter Vosh'gajin
+				dungeonEncounterID = 268,	-- Shadow Hunter Vosh'gajin
 				creatureID = 9236,	-- Shadow Hunter Vosh'gajin
 				groups = {
 					i(12740, {	-- Fifth Mosh'aru Tablet
@@ -1100,6 +1103,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(390, {	-- War Master Voone
+				dungeonEncounterID = 269,	-- War Master Voone
 				creatureID = 9237,	-- War Master Voone
 				groups = {
 					i(12741, {	-- Sixth Mosh'aru Tablet
@@ -1120,6 +1124,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			n(16080, {	-- Mor Grayhoof
+				dungeonEncounterID = 3761,	-- Mor Grayhoof
 				description = "This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: The Beast's room. (Requires parkour inside LBRS to the ledge above the entrance portal to access the old UBRS areas)",
 				cost = {{ "i", 22049, 1 }},	-- Brazier of Beckoning [Mor Grayhoof]
 				attunement = { { "i", 22057 } },	-- Brazier of Invocation
@@ -1143,6 +1148,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(391, {	-- Mother Smolderweb
+				dungeonEncounterID = 270,	-- Mother Smolderweb
 				creatureID = 10596,	-- Mother Smolderweb
 				groups = {
 					i(13183),	-- Venomspitter
@@ -1155,6 +1161,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(392, {	-- Urok Doomhowl
+				dungeonEncounterID = 271,	-- Urok Doomhowl
 				creatureID = 10584,	-- Urok Doomhowl
 				provider = { "o", 175621 },	-- Urok's Tribute Pile
 				description = "Summonable Boss. Loot a Roughshod Pike, found on the left wall after crossing the second bridge before heading to Highlord Omokk. Kill Highlord Omokk and loot his head. After killing Mother Smolderweb, head up and use the pike at the pile of skulls located at the corner of the square platform. This will summon waves of enemies and finally the boss.",
@@ -1172,6 +1179,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(393, {	-- Quartermaster Zigris
+				dungeonEncounterID = 272,	-- Quartermaster Zigris
 				creatureID = 9736,	-- Quartermaster Zigris
 				groups = {
 					i(12835),	-- Plans: Annihilator (RECIPE!)
@@ -1186,6 +1194,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(394, {	-- Halycon
+				dungeonEncounterID = 274,	-- Halycon
 				creatureID = 10220,	-- Halycon
 				groups = {
 					i(13212),	-- Halycon's Spiked Collar
@@ -1195,6 +1204,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(395, {	-- Gizrul the Slavener
+				dungeonEncounterID = 273,	-- Gizrul the Slavener
 				creatureID = 10268,	-- Gizrul the Slavener
 				description = "Summoned immediately after Halycon is defeated.",
 				groups = {
@@ -1205,6 +1215,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(396, {	-- Overlord Wyrmthalak
+				dungeonEncounterID = 275,	-- Overlord Wyrmthalak
 				creatureID = 9568,	-- Overlord Wyrmthalak
 				groups = {
 					i(12780),	-- General Drakkisath's Command
@@ -1258,21 +1269,24 @@ instanceroot(229, {	-- Blackrock Spire
 					i(13260),	-- Wind Dancer Boots
 				}),
 				n(9816, {	-- Pyroguard Emberseer
-					i(21988),	-- Ember of Emberseer
-					i(17322),	-- Eye of the Emberseer
-					i(12929),	-- Emberfury Talisman
-					i(12905),	-- Wildfire Cape
-					i(12927),	-- Truestrike Shoulders
-					i(16672),	-- Gauntlets of Elements
-					i(12926),	-- Flaming Band
-					i(249520, {	-- Formula: Molten Heart of the Mountain (RECIPE!)
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
-					i(23320, {	-- Tablet of Flame Shock VI
-						spellID = 29228,	-- Flame Shock VI
-						classes = { SHAMAN },
-						rank = 6,
-					}),
+					dungeonEncounterID = 3062,	-- Pyroguard Emberseer
+					groups = {
+						i(21988),	-- Ember of Emberseer
+						i(17322),	-- Eye of the Emberseer
+						i(12929),	-- Emberfury Talisman
+						i(12905),	-- Wildfire Cape
+						i(12927),	-- Truestrike Shoulders
+						i(16672),	-- Gauntlets of Elements
+						i(12926),	-- Flaming Band
+						i(249520, {	-- Formula: Molten Heart of the Mountain (RECIPE!)
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+						i(23320, {	-- Tablet of Flame Shock VI
+							spellID = 29228,	-- Flame Shock VI
+							classes = { SHAMAN },
+							rank = 6,
+						}),
+					},
 				}),
 				i(13371, {	-- Father Flame
 					description = "Opening this will spawn 8 waves of drake adds in the Leeroy Jenkins room along with Solakar Flamewreath.",
@@ -1320,61 +1334,68 @@ instanceroot(229, {	-- Blackrock Spire
 					i(16669),	-- Pauldrons of Elements
 				}),
 				n(10429, {	-- Warchief Rend Blackhand
-					i(12630),	-- Head of Rend Blackhand
-					i(227911, {	-- Head of Rend Blackhand
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
-					i(12583),	-- Blackhand Doomsaw
-					i(12940),	-- Dal'Rend's Sacred Charge
-					i(12939),	-- Dal'Rend's Tribal Guardian
-					i(12590),	-- Felstriker
-					i(12587),	-- Eye of Rend
-					i(12588, {	-- Bonespike Shoulder
-						isBounty = true,
-						timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping on Wowhead Forever
-					}),
-					i(16733),	-- Spaulders of Valor
-					i(12936),	-- Battleborn Armbraces
-					i(18104),	-- Feralsurge Girdle
-					i(12935),	-- Warmaster Legguards
-					i(18102),	-- Dragonrider Boots
-					i(22247),	-- Faith Healer's Boots
-					i(18103),	-- Band of Rumination
-					i(285808, {	-- Eye of Blackhand
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
+					dungeonEncounterID = 3063,	-- Warchief Rend Blackhand
+					groups = {
+						i(12630),	-- Head of Rend Blackhand
+						i(227911, {	-- Head of Rend Blackhand
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+						i(12583),	-- Blackhand Doomsaw
+						i(12940),	-- Dal'Rend's Sacred Charge
+						i(12939),	-- Dal'Rend's Tribal Guardian
+						i(12590),	-- Felstriker
+						i(12587),	-- Eye of Rend
+						i(12588, {	-- Bonespike Shoulder
+							isBounty = true,
+							timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping on Wowhead Forever
+						}),
+						i(16733),	-- Spaulders of Valor
+						i(12936),	-- Battleborn Armbraces
+						i(18104),	-- Feralsurge Girdle
+						i(12935),	-- Warmaster Legguards
+						i(18102),	-- Dragonrider Boots
+						i(22247),	-- Faith Healer's Boots
+						i(18103),	-- Band of Rumination
+						i(285808, {	-- Eye of Blackhand
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+					},
 				}),
 				n(10430, {	-- The Beast
-					i(273109, {	-- Blueprint: Trapper's Workbench (RECIPE!)
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
-					i(12731, {	-- Pristine Hide of the Beast
-						description = "Skinning The Beast needs more than 300 skill: equip Pip's Skinner or the Zulian Slicer, or use Enchant Gloves - Advanced Skinning.",
-						requireSkill = SKINNING,
-						learnedAt = 315,
-						cost = {
-							{ "i", 12709, 1 },	-- Pip's Skinner
-							{ "i", 19901, 1 },	-- Zulian Slicer
-						},
-					}),
-					i(24101, {	-- Book of Ferocious Bite V
-						spellID = 31018,	-- Ferocious Bite V
-						classes = { DRUID },
-						rank = 5,
-					}),
-					i(12709),	-- Pip's Skinner
-					i(12969),	-- Seeping Willow
-					i(12967),	-- Bloodmoon Cloak
-					i(12968),	-- Frostweaver Cape
-					i(16729),	-- Lightforge Spaulders
-					i(12966),	-- Blackmist Armguards
-					i(12963),	-- Blademaster Leggings
-					i(12965),	-- Spiritshroud Leggings
-					i(12964),	-- Tristam Legguards
-					i(22311),	-- Ironweave Boots
-					i(19227),	-- Ace of Beasts
+					dungeonEncounterID = 3068,	-- The Beast
+					groups = {
+						i(273109, {	-- Blueprint: Trapper's Workbench (RECIPE!)
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+						i(12731, {	-- Pristine Hide of the Beast
+							description = "Skinning The Beast needs more than 300 skill: equip Pip's Skinner or the Zulian Slicer, or use Enchant Gloves - Advanced Skinning.",
+							requireSkill = SKINNING,
+							learnedAt = 315,
+							cost = {
+								{ "i", 12709, 1 },	-- Pip's Skinner
+								{ "i", 19901, 1 },	-- Zulian Slicer
+							},
+						}),
+						i(24101, {	-- Book of Ferocious Bite V
+							spellID = 31018,	-- Ferocious Bite V
+							classes = { DRUID },
+							rank = 5,
+						}),
+						i(12709),	-- Pip's Skinner
+						i(12969),	-- Seeping Willow
+						i(12967),	-- Bloodmoon Cloak
+						i(12968),	-- Frostweaver Cape
+						i(16729),	-- Lightforge Spaulders
+						i(12966),	-- Blackmist Armguards
+						i(12963),	-- Blademaster Leggings
+						i(12965),	-- Spiritshroud Leggings
+						i(12964),	-- Tristam Legguards
+						i(22311),	-- Ironweave Boots
+						i(19227),	-- Ace of Beasts
+					},
 				}),
 				n(16042, {	-- Lord Valthalak
+					dungeonEncounterID = 3070,	-- Lord Valthalak
 					description = "This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: War Master Voone's room.",
 					cost = {{ "i", 22056, 1 }},	-- Brazier of Beckoning [Lord Valthalak]
 					attunement = { { "i", 22057 } },	-- Brazier of Invocation
@@ -1390,30 +1411,33 @@ instanceroot(229, {	-- Blackrock Spire
 					},
 				}),
 				n(10363, {	-- General Drakkisath
-					i(16663),	-- Blood of the Black Dragon Champion
-					i(15730),	-- Pattern: Red Dragonscale Breastplate (RECIPE!)
-					i(13519),	-- Recipe: Flask of the Titans (RECIPE!)
-					i(12592),	-- Blackblade of Shahram
-					i(12602),	-- Draconian Deflector
-					i(22253),	-- Tome of the Lost
-					i(22267),	-- Spellweaver's Turban
-					i(13141),	-- Tooth of Gnarr
-					i(16674),	-- Beaststalker's Tunic
-					i(16730),	-- Breastplate of Valor
-					i(16690),	-- Devout Robe
-					i(16700),	-- Dreadmist Robe
-					i(16726),	-- Lightforge Breastplate
-					i(16688),	-- Magister's Robes
-					i(16721),	-- Shadowcraft Tunic
-					i(16666),	-- Vest of Elements
-					i(16706),	-- Wildheart Vest
-					i(22269),	-- Shadow Prowler's Cloak
-					i(13142),	-- Brigam Girdle
-					i(13098),	-- Painweaver Band
-					i(22268),	-- Draconic Infused Emblem
-					i(285868, {	-- Eye of Drakkisath
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
+					dungeonEncounterID = 3069,	-- General Drakkisath
+					groups = {
+						i(16663),	-- Blood of the Black Dragon Champion
+						i(15730),	-- Pattern: Red Dragonscale Breastplate (RECIPE!)
+						i(13519),	-- Recipe: Flask of the Titans (RECIPE!)
+						i(12592),	-- Blackblade of Shahram
+						i(12602),	-- Draconian Deflector
+						i(22253),	-- Tome of the Lost
+						i(22267),	-- Spellweaver's Turban
+						i(13141),	-- Tooth of Gnarr
+						i(16674),	-- Beaststalker's Tunic
+						i(16730),	-- Breastplate of Valor
+						i(16690),	-- Devout Robe
+						i(16700),	-- Dreadmist Robe
+						i(16726),	-- Lightforge Breastplate
+						i(16688),	-- Magister's Robes
+						i(16721),	-- Shadowcraft Tunic
+						i(16666),	-- Vest of Elements
+						i(16706),	-- Wildheart Vest
+						i(22269),	-- Shadow Prowler's Cloak
+						i(13142),	-- Brigam Girdle
+						i(13098),	-- Painweaver Band
+						i(22268),	-- Draconic Infused Emblem
+						i(285868, {	-- Eye of Drakkisath
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+					},
 				}),
 			},
 		}),

@@ -43,11 +43,25 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[CRUSHTO] = 1653,	-- Slave Watcher Crushto
+	[MAGMOLATUS] = 1655,	-- Magmolatus
+	[ROLTALL] = 1652,	-- Roltall
+	[GUGROKK] = 1654,	-- Gug'rokk
+}
+InstanceHelper.JournalEncounterIDs = {
+	[CRUSHTO] = 888,	-- Slave Watcher Crushto
+	[MAGMOLATUS] = 893,	-- Magmolatus
+	[ROLTALL] = 887,	-- Roltall
+	[GUGROKK] = 889,	-- Gug'rokk
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(385, {	-- Bloodmaul Slag Mines
+		gameMapID = 1175,	-- Bloodmaul Slag Mines
+		journalInstanceID = 385,	-- Bloodmaul Slag Mines
 		mapID = 573,
 		coord = { 49.93, 24.8, FROSTFIRE_RIDGE },
 		lvl = 90,
@@ -144,6 +158,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(385, {
+		-- journalInstanceID = 385, gameMapID = 1175,	-- Bloodmaul Slag Mines (inherited from the main declaration)
 		q(34533),	-- Bloodmaul Slag Mines Challenge Mode - Bronze Addition (Nth)
 		q(34525),	-- Bloodmaul Slag Mines Challenge Mode - Consolation (Nth)
 		q(34535),	-- Bloodmaul Slag Mines Challenge Mode - Gold Addition (Nth)

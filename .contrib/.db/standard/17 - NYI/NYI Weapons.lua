@@ -2467,6 +2467,7 @@ root(ROOTS.NeverImplemented, {
 				i(176009),	-- Sinful Gladiator's Warglaive
 			}),
 			inst(1193, {	-- Sanctum of Domination
+				-- journalInstanceID = 1193, gameMapID = 2450,	-- Inherited from 3 - Sanctum of Domination.lua
 				i(181374),	-- Sylvanas Shadowlands Bow
 			}),
 			i(182350),	-- Ardenweald Raid Mace STR

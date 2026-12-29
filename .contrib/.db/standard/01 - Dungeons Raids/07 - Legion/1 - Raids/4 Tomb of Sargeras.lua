@@ -276,6 +276,28 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[GOROTH] = 2032,	-- Goroth
+	[INQUISITION] = 2048,	-- Demonic Inquisition
+	[HARJATAN] = 2036,	-- Harjatan
+	[SISTERS] = 2050,	-- Sisters of the Moon
+	[SASSZINE] = 2037,	-- Mistress Sassz'ine
+	[DESOLATE_HOST] = 2054,	-- The Desolate Host
+	[MAIDEN] = 2052,	-- Maiden of Vigilance
+	[AVATAR] = 2038,	-- Fallen Avatar
+	[KILJAEDEN] = 2051,	-- Kil'jaeden
+}
+InstanceHelper.JournalEncounterIDs = {
+	[GOROTH] = 1862,	-- Goroth
+	[INQUISITION] = 1867,	-- Demonic Inquisition
+	[HARJATAN] = 1856,	-- Harjatan
+	[SISTERS] = 1903,	-- Sisters of the Moon
+	[SASSZINE] = 1861,	-- Mistress Sassz'ine
+	[DESOLATE_HOST] = 1896,	-- The Desolate Host
+	[MAIDEN] = 1897,	-- Maiden of Vigilance
+	[AVATAR] = 1873,	-- Fallen Avatar
+	[KILJAEDEN] = 1898,	-- Kil'jaeden
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -286,6 +308,8 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(875, {	-- Tomb of Sargeras
+		gameMapID = 1676,	-- Tomb of Sargeras
+		journalInstanceID = 875,	-- Tomb of Sargeras
 		coord = { 64.3, 21.0, BROKEN_SHORE },
 		timeline = { ADDED_7_2_0 },
 		maps = {
@@ -649,6 +673,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.LEGION, {
 	inst(875, {
+		-- journalInstanceID = 875, gameMapID = 1676,	-- Tomb of Sargeras (inherited from the main declaration)
 		timeline = { ADDED_7_2_0 },
 		groups = {
 			q(48064),	-- Goroth Intro - first time cinematic prior to Goroth

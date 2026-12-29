@@ -245,6 +245,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 					n(CORRUPTED_AREA, {
 						n(153244, {	-- Oblivion Elemental
+							dungeonEncounterID = 2372,	-- Oblivion Elemental
 							coord = { 39.8, 79.2, HORRIFIC_ORGRIMMAR },
 							groups = {
 								i(173726),	-- Void-Scarred Toad (PET!)
@@ -259,6 +260,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 					n(LOST_AREA, {
 						n(155098, {	-- Rexxar
+							dungeonEncounterID = 2370,	-- Rexxar
 							coord = { 64.6, 32.8, HORRIFIC_ORGRIMMAR },
 							groups = {
 								i(174457),	-- C'Thuffer (PET!)
@@ -269,6 +271,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 						}),
 						n(152874, {	-- Vez'okk the Lightless
+							dungeonEncounterID = 2373,	-- Vez'okk the Lightless
 							coord = { 45.6, 48.6, HORRIFIC_ORGRIMMAR },
 							groups = {
 								i(174083),	-- Faceless Mask of the Burned Bridge (QI!)
@@ -276,6 +279,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 					}),
 					n(152089, {	-- Thrall
+						dungeonEncounterID = 2332,	-- Thrall the Corrupted
 						coord = { 48.8, 71.2, HORRIFIC_ORGRIMMAR },
 						groups = {
 							i(174646),	-- Void-Scarred Pup (PET!)
@@ -325,6 +329,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 					n(CORRUPTED_AREA, {
 						n(156577, {	-- Therum Deepforge
+							dungeonEncounterID = 2374,	-- Therum Deepforge
 							coord = { 67.6, 43.2, HORRIFIC_STORMWIND },
 							groups = {
 								i(174460),	-- Void-Scarred Rat (PET!)
@@ -333,6 +338,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 					n(LOST_AREA, {
 						n(158157, {	-- Overlord Mathias Shaw
+							dungeonEncounterID = 2376,	-- Overlord Mathias Shaw
 							coord = { 78.8, 65.4, HORRIFIC_STORMWIND },
 							groups = {
 								i(174932),	-- Illusion: Void Edge (ILLUSION!)
@@ -340,6 +346,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 						}),
 						n(158035, {	-- Magister Umbric
+							dungeonEncounterID = 2377,	-- Magister Umbric
 							coord = { 50.0, 86.4, HORRIFIC_STORMWIND },
 							groups = {
 								i(174458),	-- Void-Scarred Hare (PET!)
@@ -348,6 +355,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 					}),
 					n(152718, {	-- Alleria Windrunner
+						dungeonEncounterID = 2338,	-- Alleria Windrunner
 						coord = { 50.4, 47.6, HORRIFIC_STORMWIND },
 						groups = {
 							i(174459),	-- Void-Scarred Cat (PET!)

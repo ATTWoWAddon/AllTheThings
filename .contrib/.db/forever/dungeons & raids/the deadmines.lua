@@ -2,6 +2,7 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(63, {	-- Deadmines
+	gameMapID = 36,	-- Deadmines
 	lore = "Once the greatest gold production center in the human lands, the Dead Mines were abandoned when the Horde razed Stormwind city during the First War. Now the Defias Brotherhood has taken up residence and turned the dark tunnels into their private sanctum. It is rumored that the thieves have conscripted the clever goblins to help them build something terrible at the bottom of the mines - but what that may be is still uncertain. Rumor has it that the way into the Deadmines lies through the quiet, unassuming village of Moonbrook.",
 	zoneTextAreaID = 1581,	-- "The Deadmines" now points to the Deadmines.
 	mapID = MAP.DEADMINES,
@@ -160,8 +161,11 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			n(3586, {	-- Miner Johnson
-				i(5443),	-- Gold-plated Buckler
-				i(5444),	-- Miner's Cape
+				dungeonEncounterID = 3676,	-- Miner Johnson
+				groups = {
+					i(5443),	-- Gold-plated Buckler
+					i(5444),	-- Miner's Cape
+				},
 			}),
 		}),
 		n(ZONE_DROPS, {
@@ -257,11 +261,14 @@ instanceroot(63, {	-- Deadmines
 			}),
 		}),
 		n(644, {	-- Rhahk'Zor <The Foreman>
-			i(5187),	-- Rhahk'Zor's Hammer [Classic] / Foe Reaper [TBC+]
-			i( 872),	-- Rockslicer
-			i(273289, {	-- Ogre Loincloth
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2741,	-- Rhahk'Zor
+			groups = {
+				i(5187),	-- Rhahk'Zor's Hammer [Classic] / Foe Reaper [TBC+]
+				i( 872),	-- Rockslicer
+				i(273289, {	-- Ogre Loincloth
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(642, {	-- Sneed's Shredder <Lumbermaster>
 			i(7365),	-- Gnoam Sprecklesprocket
@@ -272,57 +279,75 @@ instanceroot(63, {	-- Deadmines
 			}),
 		}),
 		n(643, {	-- Sneed
-			i(273092, {	-- Blueprint: Repair Bot (RECIPE!)
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(210178, {	-- Schematic: Shredder Autosalvage Unit (RECIPE!)
-				isBounty = true,
-				timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping here on Wowhead Forever
-			}),
-			i(5194),	-- Taskmaster Axe
-			i(5195),	-- Gold-flecked Gloves
-			i(273293, {	-- Bandsaw Wristbands
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2742,	-- Sneed
+			groups = {
+				i(273092, {	-- Blueprint: Repair Bot (RECIPE!)
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(210178, {	-- Schematic: Shredder Autosalvage Unit (RECIPE!)
+					isBounty = true,
+					timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping here on Wowhead Forever
+				}),
+				i(5194),	-- Taskmaster Axe
+				i(5195),	-- Gold-flecked Gloves
+				i(273293, {	-- Bandsaw Wristbands
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(1763, {	-- Gilnid <The Smelter>
-			i(5199),	-- Smelting Pants
-			i(1156),	-- Lavishly Jeweled Ring
-			i(273297, {	-- Goblin Hammer
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2743,	-- Gilnid
+			groups = {
+				i(5199),	-- Smelting Pants
+				i(1156),	-- Lavishly Jeweled Ring
+				i(273297, {	-- Goblin Hammer
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(646, {	-- Mr. Smite <The Ship's First Mate>
-			i(7230),	-- Smite's Mighty Hammer
-			i(5196),	-- Smite's Reaver
-			i(5192),	-- Thief's Blade
-			i(284715, {	-- First Mate Band
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2745,	-- Mr. Smite
+			groups = {
+				i(7230),	-- Smite's Mighty Hammer
+				i(5196),	-- Smite's Reaver
+				i(5192),	-- Thief's Blade
+				i(284715, {	-- First Mate Band
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(647, {	-- Captain Greenskin
-			i(5201),	-- Emberstone Staff
-			i(5200),	-- Impaling Harpoon
-			i(10403),	-- Blackened Defias Belt
+			dungeonEncounterID = 2744,	-- Captain Greenskin
+			groups = {
+				i(5201),	-- Emberstone Staff
+				i(5200),	-- Impaling Harpoon
+				i(10403),	-- Blackened Defias Belt
+			},
 		}),
 		n(639, {	-- Edwin VanCleef <Defias Kingpin>
-			i(2874),	-- An Unsent Letter
-			i(3637),	-- Head of VanCleef
-			i(5191),	-- Cruel Barb
-			i(5193),	-- Cape of the Brotherhood
-			i(5202),	-- Corsair's Overshirt
-			i(10399),	-- Blackened Defias Armor
+			dungeonEncounterID = 2747,	-- Edwin VanCleef
+			groups = {
+				i(2874),	-- An Unsent Letter
+				i(3637),	-- Head of VanCleef
+				i(5191),	-- Cruel Barb
+				i(5193),	-- Cape of the Brotherhood
+				i(5202),	-- Corsair's Overshirt
+				i(10399),	-- Blackened Defias Armor
+			},
 		}),
 		n(645, {	-- Cookie <The Ship's Cook>
-			i(8490),	-- Siamese Cat (PET!)
-			i(5198),	-- Cookie's Stirring Rod
-			i(5197),	-- Cookie's Tenderizer
-			i(273298, {	-- Lookie's Spyglass
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273102, {	-- Blueprint: Cookie's Feast (RECIPE!)
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2746,	-- Cookie
+			groups = {
+				i(8490),	-- Siamese Cat (PET!)
+				i(5198),	-- Cookie's Stirring Rod
+				i(5197),	-- Cookie's Tenderizer
+				i(273298, {	-- Lookie's Spyglass
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273102, {	-- Blueprint: Cookie's Feast (RECIPE!)
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 	},
 });

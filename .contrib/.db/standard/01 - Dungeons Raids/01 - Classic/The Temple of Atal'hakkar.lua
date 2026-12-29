@@ -94,8 +94,11 @@ local SUNKEN_TEMPLE_ZONE_DROPS = n(ZONE_DROPS, {
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(237, {	-- The Temple of Atal'hakkar
+		gameMapID = 109,	-- The Temple of Atal'hakkar
 		-- #if BEFORE MOP
 		lore = "Over a thousand years ago, the powerful Gurubashi Empire was torn apart by a massive civil war. An influential group of troll priests, known as the Atal'ai, attempted to bring back an ancient blood god named Hakkar the Soulflayer. Though the priests were defeated and ultimately exiled, the great troll empire buckled in upon itself. The exiled priests fled far to the north, into the Swamp of Sorrows. There they erected a great temple to Hakkar - where they could prepare for his arrival into the physical world. The great dragon Aspect, Ysera, learned of the Atal'ai's plans and smashed the temple beneath the marshes. To this day, the temple's drowned ruins are guarded by the green dragons who prevent anyone from getting in or out. However, it is believed that some of the fanatical Atal'ai may have survived Ysera's wrath - and recommitted themselves to the dark service of Hakkar.",
+		-- #else
+		journalInstanceID = 237,	-- The Temple of Atal'hakkar
 		-- #endif
 		-- #if BEFORE WRATH
 		zoneTextAreaIDs = {
@@ -596,6 +599,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(457, {	-- Avatar of Hakkar
+				dungeonEncounterID = 492,	-- Avatar of Hakkar
+				-- #if AFTER MOP
+				journalEncounterID = 457,	-- Avatar of Hakkar
+				-- #endif
 				crs = {
 					8443,	-- Avatar of Hakkar
 					8440,	-- Shade of Hakkar
@@ -633,16 +640,28 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				i(10804),	-- Fist of the Damned
 			}),
 			n(5710, {	-- Jammal'an the Prophet
-				i(6212),	-- Head of Jammal'an
-				-- #if AFTER 6.0.2
-				i(12465),	-- Nightfall Drape
+				-- #if AFTER TBC
+				dungeonEncounterID = 488,	-- Jammal'an the Prophet
 				-- #endif
-				i(10806),	-- Vestments of the Atal'ai Prophet
-				i(10808),	-- Gloves of the Atal'ai Prophet
-				i(10807),	-- Kilt of the Atal'ai Prophet
+				-- #if AFTER MOP
+				journalEncounterID = 458,	-- Jammal'an the Prophet
+				-- #endif
+				groups = {
+					i(6212),	-- Head of Jammal'an
+					-- #if AFTER 6.0.2
+					i(12465),	-- Nightfall Drape
+					-- #endif
+					i(10806),	-- Vestments of the Atal'ai Prophet
+					i(10808),	-- Gloves of the Atal'ai Prophet
+					i(10807),	-- Kilt of the Atal'ai Prophet
+				},
 			}),
 			-- #else
 			e(458, {	-- Jammal'an the Prophet & Ogom the Wretched
+				dungeonEncounterID = 488,	-- Jammal'an the Prophet
+				-- #if AFTER MOP
+				journalEncounterID = 458,	-- Jammal'an the Prophet
+				-- #endif
 				crs = { 5710, 5711 },
 				groups = {
 					i(6212),	-- Head of Jammal'an
@@ -659,6 +678,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(459, {	-- Wardens of the Dream
+				-- #if AFTER MOP
+				journalEncounterID = 459,	-- Wardens of the Dream
+				-- #endif
 				-- #if BEFORE WRATH
 				description = "These four dragons come in pairs. You can tank them away from each other if you pull the one that's behind the other one and get really lucky.",
 				-- #endif
@@ -680,6 +702,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(463, {	-- Shade of Erankikus
+				dungeonEncounterID = 493,	-- Shade of Eranikus
+				-- #if AFTER MOP
+				journalEncounterID = 463,	-- Shade of Eranikus
+				-- #endif
 				creatureID = 5709,
 				groups = {
 					ach(641),	-- Sunken Temple
@@ -704,6 +730,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(237, {
+		-- journalInstanceID = 237, gameMapID = 109,	-- The Temple of Atal'hakkar (inherited from the main declaration)
 		q(35582),	-- Sunken Temple Reward Quest - Normal completion
 	}),
 }));

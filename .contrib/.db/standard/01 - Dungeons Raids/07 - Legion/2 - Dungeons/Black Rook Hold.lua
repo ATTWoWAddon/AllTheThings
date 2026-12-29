@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(740, {	-- Black Rook Hold
+		gameMapID = 1501,	-- Black Rook Hold
+		journalInstanceID = 740,	-- Black Rook Hold
 		coord = { 38.4, 50.8, VALSHARAH },
 		maps = { 751, 752, 753, 754, 755, 756 },
 		groups = {
@@ -93,6 +95,8 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(1518, {	-- Amalgam of Souls
+					dungeonEncounterID = 1832,	-- Amalgam of Souls
+					journalEncounterID = 1518,	-- The Amalgam of Souls
 					creatureID = 98542,	-- Amalgam of Souls
 					groups = {
 						i(211513, {	-- Howling Echoes
@@ -101,6 +105,8 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1653, {	-- Illysanna Ravencrest
+					dungeonEncounterID = 1833,	-- Ilysanna Ravencrest
+					journalEncounterID = 1653,	-- Illysanna Ravencrest
 					creatureID = 98696,	-- Illysanna Ravencrest
 					groups = {
 						i(211470, {	-- Ravencrest's Wrath
@@ -109,6 +115,8 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1672, {	-- Lord Kur'talos Ravencrest
+					dungeonEncounterID = 1835,	-- Lord Kur'talos Ravencrest
+					journalEncounterID = 1672,	-- Lord Kur'talos Ravencrest
 					crs = {
 						98970,	-- Dantalionax
 						98965,	-- Kur'talos Ravencrest
@@ -168,6 +176,8 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1664, {	-- Smashspite the Hateful
+					dungeonEncounterID = 1834,	-- Smashspite the Hateful
+					journalEncounterID = 1664,	-- Smashspite the Hateful
 					creatureID = 98949,	-- Smashspite the Hateful
 					groups = {
 						i(134528),	-- Band of Callous Dominance

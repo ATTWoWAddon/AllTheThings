@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1186, {	-- Spires of Ascension
+		gameMapID = 2285,	-- Spires of Ascension
+		journalInstanceID = 1186,	-- Spires of Ascension
 		coord = { 58.5, 28.5, BASTION },
 		maps = {
 			1692,	-- Honor's Ascent
@@ -42,6 +44,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2399, {	-- Kin-Tara
+					dungeonEncounterID = 2357,	-- Kin-Tara
+					journalEncounterID = 2399,	-- Kin-Tara
 					crs = {
 						163077,	-- Azules
 						162059,	-- Kin-Tara
@@ -65,6 +69,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2416, {	-- Ventunax
+					dungeonEncounterID = 2356,	-- Ventunax
+					journalEncounterID = 2416,	-- Ventunax
 					crs = { 162058 },	-- Ventunax
 					groups = {
 						-- Legendaries
@@ -86,6 +92,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2414, {	-- Oryphrion
+					dungeonEncounterID = 2358,	-- Oryphrion
+					journalEncounterID = 2414,	-- Oryphrion
 					crs = { 162060 },	-- Oryphrion
 					groups = {
 						-- Legendaries
@@ -107,6 +115,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2412, {	-- Devos, Paragon of Doubt
+					dungeonEncounterID = 2359,	-- Devos, Paragon of Loyalty
+					journalEncounterID = 2412,	-- Devos, Paragon of Doubt
 					crs = { 162061 },	-- Devos, Paragon of Doubt
 					groups = {
 						ach(14326),	-- Spires of Ascension

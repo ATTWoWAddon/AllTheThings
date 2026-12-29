@@ -42,6 +42,14 @@ local EncounterToLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[CABAL] = 2269,	-- The Restless Cabal
+	[UUNAT] = 2273,	-- Uu'nat, Harbinger of the Void
+}
+InstanceHelper.JournalEncounterIDs = {
+	[CABAL] = 2328,	-- The Restless Cabal
+	[UUNAT] = 2332,	-- Uu'nat, Harbinger of the Void
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
@@ -58,6 +66,8 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1177, {	-- Crucible of Storms
+		gameMapID = 2096,	-- Crucible of Storms
+		journalInstanceID = 1177,	-- Crucible of Storms
 		coord = { 83.8, 47.0, STORMSONG_VALLEY },
 		timeline = { ADDED_8_1_0 },
 		maps = {

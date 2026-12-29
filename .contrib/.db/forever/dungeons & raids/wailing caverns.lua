@@ -2,6 +2,7 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(240, {	-- Wailing Caverns
+	gameMapID = 43,	-- Wailing Caverns
 	lore = "Recently, a night elf druid named Naralex discovered a network of underground caverns within the heart of the Barrens. Dubbed the 'Wailing Caverns', these natural caves were filled with steam fissures which produced long, mournful wails as they vented. Naralex believed he could use the caverns' underground springs to restore lushness and fertility to the Barrens - but to do so would require siphoning the energies of the fabled Emerald Dream.\n\nOnce connected to the Dream, however, the druid's vision somehow became a nightmare. Soon the Wailing Caverns began to change - the waters turned foul and the once-docile creatures inside metamorphosed into vicious, deadly predators. It is said that Naralex himself still resides somewhere inside the heart of the labyrinth, trapped beyond the edges of the Emerald Dream. Even his former acolytes have been corrupted by their master's waking nightmare - transformed into the wicked Druids of the Fang.",
 	icon = 136364,
 	zoneTextAreaID = 718,	-- Wailing Caverns
@@ -227,6 +228,7 @@ instanceroot(240, {	-- Wailing Caverns
 			}),
 		}),
 		e(474, {	-- Lady Anacondra <Fanglord>
+			dungeonEncounterID = 585,	-- Lady Anacondra
 			creatureID = 3671,
 			groups = {
 				i(9739),	-- Gem of Anacondra
@@ -242,6 +244,7 @@ instanceroot(240, {	-- Wailing Caverns
 			},
 		}),
 		e(477, {	-- Kresh
+			dungeonEncounterID = 587,	-- Kresh
 			creatureID = 3653,
 			groups = {
 				i(13245),	-- Kresh's Back
@@ -252,6 +255,7 @@ instanceroot(240, {	-- Wailing Caverns
 			},
 		}),
 		e(476, {	-- Lord Pythas <Fanglord>
+			dungeonEncounterID = 588,	-- Lord Pythas
 			creatureID = 3670,
 			groups = {
 				i(9740),	-- Gem of Pythas
@@ -263,6 +267,7 @@ instanceroot(240, {	-- Wailing Caverns
 			},
 		}),
 		e(475, {	-- Lord Cobrahn <Fanglord>
+			dungeonEncounterID = 586,	-- Lord Cobrahn
 			creatureID = 3669,
 			groups = {
 				i(9738),	-- Gem of Cobrahn
@@ -272,6 +277,7 @@ instanceroot(240, {	-- Wailing Caverns
 			},
 		}),
 		e(478, {	-- Skum
+			dungeonEncounterID = 589,	-- Skum
 			creatureID = 3674,
 			groups = {
 				i(6448),	-- Tail Spike
@@ -288,6 +294,7 @@ instanceroot(240, {	-- Wailing Caverns
 			}),
 		}),
 		e(479, {	-- Lord Serpentis <Fanglord>
+			dungeonEncounterID = 590,	-- Lord Serpentis
 			creatureID = 3673,
 			groups = {
 				i(9741),	-- Gem of Serpentis
@@ -301,6 +308,7 @@ instanceroot(240, {	-- Wailing Caverns
 			},
 		}),
 		e(480, {	-- Verdan the Everliving
+			dungeonEncounterID = 591,	-- Verdan the Everliving
 			creatureID = 5775,
 			groups = {
 				i(6631),	-- Living Root
@@ -309,6 +317,7 @@ instanceroot(240, {	-- Wailing Caverns
 			},
 		}),
 		e(481, {	-- Mutanus the Devourer
+			dungeonEncounterID = 592,	-- Mutanus the Devourer
 			creatureID = 3654,
 			groups = {
 				i(10441),	-- Glowing Shard

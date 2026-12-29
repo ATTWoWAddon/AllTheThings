@@ -8,6 +8,7 @@ local OUTDOOR_ULDAMAN_CRS = {
 	4844,	-- Shadowforge Surveyor
 };
 instanceroot(239, {	-- Uldaman
+	gameMapID = 70,	-- Uldaman
 	lore = "Uldaman is an ancient Titan vault buried deep within the Khaz Mountains, accessible from the Badlands. Partially excavated, it has since fallen into the hands of the Dark Iron dwarves who seek to corrupt its riches for their master, Ragnaros.",
 	icon = 136363,
 	zoneTextAreaID = 1337,	-- Uldaman
@@ -585,6 +586,7 @@ instanceroot(239, {	-- Uldaman
 			}),
 		}),
 		n(6906, {	-- Baelog
+			dungeonEncounterID = 548,	-- The Lost Dwarves
 			description = "This dwarf is named after the French Archiologist, René Belloq, from the Raiders of the Lost Ark.",
 			races = HORDE_ONLY,
 			groups = {
@@ -594,6 +596,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		n(6907, {	-- Eric "The Swift"
+			dungeonEncounterID = 548,	-- The Lost Dwarves
 			races = HORDE_ONLY,
 			groups = {
 				i(9394),	-- Horned Viking Helmet
@@ -603,6 +606,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		n(6908, {	-- Olaf
+			dungeonEncounterID = 548,	-- The Lost Dwarves
 			races = HORDE_ONLY,
 			groups = {
 				i(9404),	-- Olaf's All Purpose Shield
@@ -616,6 +620,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		e(467, {	-- Revelosh
+			dungeonEncounterID = 547,	-- Revelosh
 			creatureID = 6910,
 			groups = {
 				i(7741, {	-- The Shaft of Tsol
@@ -636,6 +641,7 @@ instanceroot(239, {	-- Uldaman
 					races = ALLIANCE_ONLY,
 				}),
 				e(469, {	-- Ironaya
+					dungeonEncounterID = 549,	-- Ironaya
 					creatureID = 7228,
 					groups = {
 						i(9408),	-- Ironshod Bludgeon
@@ -649,6 +655,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		e(748, {	-- Obsidian Sentinel
+			dungeonEncounterID = 1887,	-- Obsidian Sentinel
 			creatureID = 7023,
 			groups = {
 				i(8053),	-- Obsidian Power Source
@@ -667,6 +674,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		e(470, {	-- Ancient Stone Keeper
+			dungeonEncounterID = 551,	-- Ancient Stone Keeper
 			creatureID = 7206,
 			groups = {
 				i(9411),	-- Rockshard Pauldrons
@@ -677,6 +685,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		e(471, {	-- Galgann Firehammer
+			dungeonEncounterID = 552,	-- Galgann Firehammer
 			creatureID = 7291,
 			groups = {
 				i(9419),	-- Galgann's Firehammer
@@ -686,6 +695,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		e(472, {	-- Grimlok
+			dungeonEncounterID = 553,	-- Grimlok
 			creatureID = 4854,
 			groups = {
 				i(7670),	-- Shattered Necklace Sapphire
@@ -695,6 +705,7 @@ instanceroot(239, {	-- Uldaman
 			},
 		}),
 		e(473, {	-- Archaedas
+			dungeonEncounterID = 554,	-- Archaedas
 			creatureID = 2748,
 			groups = {
 				i(7672),	-- Shattered Necklace Power Source

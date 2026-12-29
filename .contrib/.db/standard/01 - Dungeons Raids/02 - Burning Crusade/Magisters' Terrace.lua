@@ -18,11 +18,29 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[SELIN] = 1897,	-- Selin Fireheart
+	[VEXALLUS] = 1898,	-- Vexallus
+	[DELRISSA] = 1895,	-- Priestess Delrissa
+	[KAEL] = 1894,	-- Kael'thas Sunstrider
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[SELIN] = 530,	-- Selin Fireheart
+	[VEXALLUS] = 531,	-- Vexallus
+	[DELRISSA] = 532,	-- Priestess Delrissa
+	[KAEL] = 533,	-- Kael'thas Sunstrider
+}
+-- #endif
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE, {
 	inst(249, {	-- Magisters' Terrace
+		gameMapID = 585,	-- Magisters' Terrace (Outland)
+		-- #if AFTER MOP
+		journalInstanceID = 249,	-- Magisters' Terrace (The Burning Crusade)
+		-- #endif
 		lore = "Situated on a ridge in northeastern Quel'Danas, Magisters' Terrace serves as a convenient base for Kael'thas and his underlings as they assist the proceedings in the Sunwell Plateau. Kael'thas stands poised to desecrate the ancient lands of his people with an incomparable evil. Should he succeed, the Legion's darkness will rapidly spread to all corners of Azeroth, extinguishing everything in its path.",
 		-- #if BEFORE MOP
 		zoneTextAreaID = 4095,	-- Magisters' Terrace
@@ -403,6 +421,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FIVE,
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(249, {
+		-- journalInstanceID = 249, gameMapID = 585,	-- Magisters' Terrace (inherited from the main declaration)
 		q(35531),	-- Magisters' Terrace Reward Quest - Normal completion
 		q(35532),	-- Magisters' Terrace Reward Quest - Heroic completion
 	}),

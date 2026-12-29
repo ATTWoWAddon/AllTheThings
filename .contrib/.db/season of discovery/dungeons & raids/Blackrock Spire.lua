@@ -49,6 +49,7 @@ local UPPER_BLACKROCK_SPIRE = createHeader({
 });
 
 instanceroot(229, {	-- Blackrock Spire
+	gameMapID = 229,	-- Blackrock Spire
 	lore = "The mighty fortress carved within the fiery bowels of Blackrock Mountain was designed by the master dwarf-mason, Franclorn Forgewright. Intended to be the symbol of Dark Iron power, the fortress was held by the sinister dwarves for centuries. However, Nefarian - the cunning son of the dragon, Deathwing - had other plans for the great keep. He and his draconic minions took control of the upper Spire and made war on the dwarves' holdings in the mountain's volcanic depths. Realizing that the dwarves were led by the mighty fire elemental, Ragnaros - Nefarian vowed to crush his enemies and claim the whole of Blackrock mountain for himself.",
 	zoneTextAreaID = 1583,	-- Blackrock Spire
 	maps = {
@@ -1230,6 +1231,7 @@ instanceroot(229, {	-- Blackrock Spire
 				}),
 			}),
 			e(388, {	-- Highlord Omokk
+				dungeonEncounterID = 267,	-- Highlord Omokk
 				creatureID = 9196,	-- Highlord Omokk
 				groups = {
 					i(12534),	-- Omokk's Head
@@ -1258,6 +1260,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(389, {	-- Shadow Hunter Vosh'gajin
+				dungeonEncounterID = 268,	-- Shadow Hunter Vosh'gajin
 				creatureID = 9236,	-- Shadow Hunter Vosh'gajin
 				groups = {
 					i(12740, {	-- Fifth Mosh'aru Tablet
@@ -1300,6 +1303,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(390, {	-- War Master Voone
+				dungeonEncounterID = 269,	-- War Master Voone
 				creatureID = 9237,	-- War Master Voone
 				groups = {
 					i(12741, {	-- Sixth Mosh'aru Tablet
@@ -1373,6 +1377,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			})),
 			e(391, {	-- Mother Smolderweb
+				dungeonEncounterID = 270,	-- Mother Smolderweb
 				creatureID = 10596,	-- Mother Smolderweb
 				groups = {
 					applyclassicphase(SOD_PHASE_FOUR, i(228573, {	-- Venomspitter
@@ -1402,6 +1407,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(392, {	-- Urok Doomhowl
+				dungeonEncounterID = 271,	-- Urok Doomhowl
 				creatureID = 10584,	-- Urok Doomhowl
 				provider = { "o", 175621 },	-- Urok's Tribute Pile
 				description = "Summonable Boss. Loot a Roughshod Pike, found on the left wall after crossing the second bridge before heading to Highlord Omokk. Kill Highlord Omokk and loot his head. After killing Mother Smolderweb, head up and use the pike at the pile of skulls located at the corner of the square platform. This will summon waves of enemies and finally the boss.",
@@ -1424,6 +1430,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(393, {	-- Quartermaster Zigris
+				dungeonEncounterID = 272,	-- Quartermaster Zigris
 				creatureID = 9736,	-- Quartermaster Zigris
 				groups = {
 					i(12835, {	-- Plans: Annihilator (RECIPE!)
@@ -1438,6 +1445,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(394, {	-- Halycon
+				dungeonEncounterID = 274,	-- Halycon
 				creatureID = 10220,	-- Halycon
 				groups = {
 					i(13212),	-- Halcyon's Spiked Collar
@@ -1457,6 +1465,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(395, {	-- Gizrul the Slavener
+				dungeonEncounterID = 273,	-- Gizrul the Slavener
 				creatureID = 10268,	-- Gizrul the Slavener
 				description = "Summoned immediately after Halycon is defeated.",
 				groups = {
@@ -1477,6 +1486,7 @@ instanceroot(229, {	-- Blackrock Spire
 				},
 			}),
 			e(396, {	-- Overlord Wyrmthalak
+				dungeonEncounterID = 275,	-- Overlord Wyrmthalak
 				creatureID = 9568,	-- Overlord Wyrmthalak
 				groups = {
 					ach(643),	-- Lower Blackrock Spire
@@ -1562,6 +1572,7 @@ instanceroot(229, {	-- Blackrock Spire
 					}),
 				}),
 				n(9816, {	-- Pyroguard Emberseer
+					dungeonEncounterID = 3062,	-- Pyroguard Emberseer
 					groups = {
 						applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, i(21988)),	-- Ember of Emberseer
 						i(17322),	-- Eye of the Emberseer
@@ -1681,6 +1692,7 @@ instanceroot(229, {	-- Blackrock Spire
 					},
 				}),
 				n(10429, {	-- Warchief Rend Blackhand
+					dungeonEncounterID = 3063,	-- Warchief Rend Blackhand
 					groups = {
 						applyclassicphase(SOD_PHASE_FOUR, i(227911, {	-- Head of Rend Blackhand
 							timeline = { ADDED_1_15_3 },
@@ -1759,6 +1771,7 @@ instanceroot(229, {	-- Blackrock Spire
 					},
 				}),
 				n(10430, {	-- The Beast
+					dungeonEncounterID = 3068,	-- The Beast
 					groups = {
 						applyclassicphase(PHASE_SIX_CLASS_BOOKS, i(24101, {	-- Book of Ferocious Bite V
 							spellID = 31018,	-- Ferocious Bite V
@@ -1829,6 +1842,7 @@ instanceroot(229, {	-- Blackrock Spire
 					},
 				}),
 				applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, n_conditional(16042, {	-- Lord Valthalak
+					dungeonEncounterID = 3070,	-- Lord Valthalak
 					description = "This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: War Master Voone's room.",
 					cost = {
 						{ "i", 22056, 1 },	-- Brazier of Beckoning [Lord Valthalak]
@@ -1869,6 +1883,7 @@ instanceroot(229, {	-- Blackrock Spire
 					},
 				})),
 				n(10363, {	-- General Drakkisath
+					dungeonEncounterID = 3069,	-- General Drakkisath
 					groups = {
 						ach(1307),	-- Upper Blackrock Spire
 						i(16663),	-- Blood of the Black Dragon Champion

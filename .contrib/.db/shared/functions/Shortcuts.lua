@@ -41,6 +41,7 @@
 ---@alias AchievementID integer # Achievement ID.
 ---@alias AchievementCategoryID integer # Achievement category ID.
 ---@alias CriteriaID integer # Achievement criterion ID or legacy criterion index.
+---@alias ATTEncounterID integer # Shared ATT boss key. Some keys predate the journal or come from a different client.
 ---@alias JournalEncounterID integer # Encounter Journal encounter ID.
 ---@alias DungeonEncounterID integer # Dungeon encounter ID, distinct from Encounter Journal IDs.
 ---@alias BattlePetSpeciesID integer # Battle pet species ID.
@@ -48,8 +49,9 @@
 ---@alias BattlePetTypeID integer # Battle pet family/type ID.
 ---@alias FactionID integer # Reputation faction ID.
 ---@alias UiMapID integer # UI map ID used for zones and coordinates.
----@alias MapID integer # Internal world or instance map ID.
----@alias JournalInstanceID integer # Encounter Journal instance ID.
+---@alias GameMapID integer # Map.ID identifies a physical world or instance map.
+---@alias ATTInstanceID integer # Shared ATT instance key, also used when the client has no journal entry.
+---@alias JournalInstanceID integer # JournalInstance.ID identifies one dungeon, raid, or wing in the Encounter Journal.
 ---@alias FlightPathID integer # Flight path taxi node ID.
 ---@alias ExplorationID integer # Exploration area ID.
 ---@alias DifficultyID integer # Instance difficulty ID, including parser multi-difficulty IDs.
@@ -189,7 +191,9 @@
 ---@field spellID? SpellID # Spell ID.
 ---@field npcID? NPCID # NPC ID.
 ---@field creatureID? CreatureID # Creature ID; also accepted as an NPC identifier.
----@field encounterID? JournalEncounterID # Encounter Journal encounter ID.
+---@field encounterID? ATTEncounterID # Key shared by ATT references to this boss.
+---@field journalEncounterID? JournalEncounterID # Set only for a matching encounter in this flavour's journal.
+---@field dungeonEncounterID? DungeonEncounterID # Verified DungeonEncounter.ID for this map, flavour and difficulty.
 ---@field achievementID? AchievementID # Achievement ID.
 ---@field allianceAchievementID? AchievementID # Alliance achievement ID paired with a Horde variant.
 ---@field hordeAchievementID? AchievementID # Horde achievement ID paired with an Alliance variant.
@@ -214,8 +218,10 @@
 ---@field mountID? MountID # Mount spell ID used by ATT.
 ---@field titleID? TitleID # Character title ID.
 ---@field recipeID? RecipeID # Crafting recipe spell ID.
----@field instanceID? JournalInstanceID # Encounter Journal instance ID.
----@field savedInstanceID? MapID # Internal instance map ID used to look up saved lockouts.
+---@field instanceID? ATTInstanceID # Instance key used by inst() across flavours.
+---@field gameMapID? GameMapID # Physical map for this version of the instance. UI views use mapID.
+---@field journalInstanceID? JournalInstanceID # Set on a dungeon or raid only in flavours that list it in the journal.
+---@field savedInstanceID? GameMapID # Internal instance map ID used to look up saved lockouts.
 ---@field sharedLockout? boolean|integer # Shared instance lockout across non-LFR difficulties; normalized to `isLockoutShared` by the parser (data commonly uses `1`).
 ---@field firstcraftID? RecipeID # Recipe spell ID whose first craft is tracked.
 ---@field objectID? ObjectID # Interactable world object ID, such as a chest.
@@ -342,7 +348,9 @@
 
 --- Encounter Journal encounter parser object containing encounter metadata and rewards.
 ---@class ATTEncounterObject: ATTObject
----@field encounterID JournalEncounterID # Encounter Journal encounter ID represented by this object.
+---@field encounterID ATTEncounterID # Key used by e(), loot and symbolic references.
+---@field journalEncounterID? JournalEncounterID # Omit when this version of the encounter has no journal entry.
+---@field dungeonEncounterID? DungeonEncounterID # Omit when the group has no single verified battle.
 
 --- Reputation faction parser object containing faction metadata and optional reward groups.
 ---@class ATTFactionObject: ATTObject
@@ -383,10 +391,12 @@
 ---@field requireSkill? SkillID|ATTIgnoredValue # Required profession skill ID, or the parser ignore sentinel.
 ---@field _requireSkill? SkillID # Parser-side recipe profession requirement cache.
 
---- Encounter Journal dungeon or raid instance parser object with optional lockout metadata.
+--- Dungeon or raid instance with separate physical map, journal and lockout metadata.
 ---@class ATTInstanceObject: ATTObject
----@field instanceID JournalInstanceID # Encounter Journal instance ID represented by this object.
----@field savedInstanceID? MapID # Instance map ID used to look up the character's saved lockouts.
+---@field instanceID ATTInstanceID # Instance key supplied to inst().
+---@field gameMapID? GameMapID # Wings can share a physical map even when they have separate journal entries.
+---@field journalInstanceID? JournalInstanceID # Omit when the current flavour has no matching journal entry.
+---@field savedInstanceID? GameMapID # Instance map ID used to look up the character's saved lockouts.
 
 --- Parser object tracking the first craft of a recipe, optionally through a completion quest.
 ---@class ATTFirstCraftObject: ATTObject
@@ -2115,10 +2125,10 @@ d = function(id, t)										-- Create a DIFFICULTY Object
 	end
 	return t;
 end
---- Create an ENCOUNTER Object (Post-Wrath).
----@param id JournalEncounterID # Encounter Journal encounter ID.
+--- Create an encounter by ATT key. The optional journal and battle IDs are independent.
+---@param id ATTEncounterID # Existing encounter key, including historical NPC numbers.
 ---@param t? ATTObject|ATTObjectArray # Optional object fields or an array of child objects.
----@return ATTEncounterObject # Encounter object identified by its Encounter Journal ID.
+---@return ATTEncounterObject # Encounter object identified by its ATT key.
 e = function(id, t)										-- Create an ENCOUNTER Object (Post-Wrath)
 	return struct("encounterID", id, t);
 end
@@ -2508,10 +2518,10 @@ salvagerecipe = function(recipeID, displayItemID, t)	-- This function helps buil
 	return item
 end
 
---- Creates an instance object for the specified Encounter Journal instance.
----@param id JournalInstanceID # Encounter Journal instance ID.
+--- Creates an instance by ATT key. Declare gameMapID and journalInstanceID for the version in this build.
+---@param id ATTInstanceID # Shared instance key.
 ---@param t? ATTObject|ATTObjectArray # Optional object fields or an array of child objects.
----@return ATTInstanceObject # Instance object identified by its Encounter Journal instance ID.
+---@return ATTInstanceObject # Instance object identified by its ATT key.
 inst = function(id, t)									-- Create an INSTANCE Object
 	t = struct("instanceID", id, t);
 
@@ -3590,7 +3600,7 @@ battleground = function(mapID, g)						-- Create a BATTLEGROUND in the PvP heade
 	root(ROOTS.PVP, n(BATTLEGROUNDS, { m(mapID, g) }));
 end
 --- Registers an instance under the Instances root.
----@param instID JournalInstanceID # Instance journal ID.
+---@param instID ATTInstanceID # Shared instance key passed to inst().
 ---@param g? ATTObject|ATTObjectArray # Optional fields or child groups.
 instanceroot = function(instID, g)
 	root(ROOTS.Instances, inst(instID, g));

@@ -39,6 +39,7 @@ local MATRIX_PUNCHOGRAPH_D = o(142696, {	-- Matrix Punchograph 3005-D
 });
 
 instanceroot(231, {	-- Gnomeregan
+	gameMapID = 90,	-- Gnomeregan
 	lore = "Located in Dun Morogh, the technological wonder known as Gnomeregan has been the gnomes' capital city for generations. Recently, a hostile race of mutant troggs infested several regions of Dun Morogh - including the great gnome city. In a desperate attempt to destroy the invading troggs, High Tinker Mekkatorque ordered the emergency venting of the city's radioactive waste tanks. Several gnomes sought shelter from the airborne pollutants as they waited for the troggs to die or flee. Unfortunately, though the troggs became irradiated from the toxic assault - their siege continued, unabated. Those gnomes who were not killed by noxious seepage were forced to flee, seeking refuge in the nearby dwarven city of Ironforge. There, High Tinker Mekkatorque set out to enlist brave souls to help his people reclaim their beloved city.\n\nIt is rumored that Mekkatorque's once-trusted advisor, Mekgineer Thermaplug, betrayed his people by allowing the invasion to happen. Now, his sanity shattered, Thermaplug remains in Gnomeregan - furthering his dark schemes and acting as the city's new techno-overlord.",
 	icon = 136336,
 	zoneTextAreaID = 133,	-- Gnomeregan
@@ -579,6 +580,7 @@ instanceroot(231, {	-- Gnomeregan
 			},
 		}),
 		e(419, {	-- Grubbis
+			dungeonEncounterID = 2768,	-- Grubbis
 			creatureID = 7361,
 			groups = {
 				i(9445),	-- Grubbis Paws
@@ -593,6 +595,7 @@ instanceroot(231, {	-- Gnomeregan
 		MATRIX_PUNCHOGRAPH_B,
 		MATRIX_PUNCHOGRAPH_C,
 		e(420, {	-- Viscous Fallout
+			dungeonEncounterID = 2769,	-- Viscous Fallout
 			creatureID = 7079,
 			groups = {
 				i(9452),	-- Hydrocane
@@ -601,6 +604,7 @@ instanceroot(231, {	-- Gnomeregan
 			},
 		}),
 		e(421, {	-- Electrocutioner 6000
+			dungeonEncounterID = 2770,	-- Electrocutioner 6000
 			creatureID = 6235,
 			groups = {
 				i(6893, {	-- Workshop Key
@@ -613,6 +617,7 @@ instanceroot(231, {	-- Gnomeregan
 		}),
 		MATRIX_PUNCHOGRAPH_D,
 		e(418, {	-- Crowd Pummeler 9-60
+			dungeonEncounterID = 2771,	-- Crowd Pummeler 9-60
 			creatureID = 6229,
 			groups = {
 				i(9449),	-- Manual Crowd Pummeler
@@ -634,6 +639,7 @@ instanceroot(231, {	-- Gnomeregan
 			}),
 		}),
 		e(422, {	-- Mekgineer Thermaplugg
+			dungeonEncounterID = 2772,	-- Mekgineer Thermaplugg
 			creatureID = 7800,
 			groups = {
 				i(9459),	-- Thermaplugg's Left Arm

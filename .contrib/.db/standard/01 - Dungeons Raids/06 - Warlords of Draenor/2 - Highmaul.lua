@@ -146,6 +146,24 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[KARGATH] = 1721,	-- Kargath Bladefist
+	[BUTCHER] = 1706,	-- The Butcher
+	[BRACKENSPORE] = 1720,	-- Brackenspore
+	[TECTUS] = 1722,	-- Tectus, The Living Mountain
+	[OGRON] = 1719,	-- Twin Ogron
+	[KORAGH] = 1723,	-- Ko'ragh
+	[MARGOK] = 1705,	-- Imperator Mar'gok
+}
+InstanceHelper.JournalEncounterIDs = {
+	[KARGATH] = 1128,	-- Kargath Bladefist
+	[BUTCHER] = 971,	-- The Butcher
+	[BRACKENSPORE] = 1196,	-- Brackenspore
+	[TECTUS] = 1195,	-- Tectus
+	[OGRON] = 1148,	-- Twin Ogron
+	[KORAGH] = 1153,	-- Ko'ragh
+	[MARGOK] = 1197,	-- Imperator Mar'gok
+}
 local Boss, BossOnly, Difficulty, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.ZoneDrops
 
@@ -155,6 +173,8 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(477, {	-- Highmaul
+		gameMapID = 1228,	-- Highmaul
+		journalInstanceID = 477,	-- Highmaul
 		mapID = 612,
 		coord = { 32.9, 38.3, DRAENOR_NAGRAND },
 		maps = { 610, 611, 613, 614, 615 },

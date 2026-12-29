@@ -25,6 +25,7 @@ SILITHID_ROYALTY_SHARED_DROPS = createHeader({
 });
 
 instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
+	gameMapID = 531,	-- Temple of Ahn'Qiraj
 	lore = "Dark whispers ride on the winds of Silithus desert. An old god stirs in his wretched lair and the entire world shall soon be the target of his wrath.\n\nAfter thousands of years of slumber, the old god, C'thun has awakened and is quickly regenerating his power. Once he has reached full potential nothing will be able to stop him. The dragons that so humbly sacrificed themselves so long ago to imprison C'thun are weakened or enslaved in the temple, so the charge of protecting the land falls to other heroes.\n\nHeroes must enter Temple of Ahn'Qiraj, challenge C'thun's most wicked servants, and slay a god. The road will not be easy and it is wrought with peril at every turn. Will the heroes turn back now or face C'thun in his mighty lair and put an end to him once and for all?",
 	zoneTextAreaID = 3428,	-- Ahn'Qiraj
 	coord = { 46.76, 7.53, AHNQIRAJ_THE_FALLEN_KINGDOM },
@@ -1583,6 +1584,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 		-- In Season of Discovery, this version of the instance has been deprecated and removed in favor of the raid.
 		d(DIFFICULTY.LEGACY_RAID.PLAYER40, bubbleDownTimelineEventSelf(REMOVED_1_15_5, {
 		e(1543, {	-- The Prophet Skeram
+			dungeonEncounterID = 709,	-- The Prophet Skeram
 			creatureID = 15263,
 			groups = {
 				i(22222),	-- Plans: Thick Obisidan Breastplate (RECIPE!)
@@ -1619,6 +1621,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15511, {	-- Lord Kri
+					dungeonEncounterID = 710,	-- Silithid Royalty
 					description = "Killing this boss last can drop the following items.",
 					groups = {
 						i(21603),	-- Wand of Qiraji Nobility
@@ -1628,6 +1631,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15543, {	-- Princess Yauj
+					dungeonEncounterID = 710,	-- Silithid Royalty
 					description = "Killing this boss last can drop the following items.",
 					groups = {
 						i(21683),	-- Mantle of the Desert Crusade
@@ -1638,6 +1642,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15544, {	-- Vem
+					dungeonEncounterID = 710,	-- Silithid Royalty
 					description = "Killing this boss last can drop the following items.",
 					groups = {
 						i(21690),	-- Angelista's Charm
@@ -1647,6 +1652,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 		e(1544, {	-- Battleguard Sartura
+			dungeonEncounterID = 711,	-- Battleguard Sartura
 			creatureID = 15516,
 			groups = {
 				i(21673),	-- Silithid Claw
@@ -1665,6 +1671,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 			},
 		}),
 		e(1545, {	-- Fankriss the Unyielding
+			dungeonEncounterID = 712,	-- Fankriss the Unyielding
 			creatureID = 15510,
 			groups = {
 				i(21635),	-- Barb of the Sand Reaver
@@ -1683,6 +1690,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 			},
 		}),
 		e(1548, {	-- Viscidus
+			dungeonEncounterID = 713,	-- Viscidus
 			description =
 				"This boss requires 200 frost hits to freeze. Once frozen, you need 75 melee hits to shatter him. Equipping barov peasant caller trinket and using it after boss freezes will help to do this.",
 			creatureID = 15299,
@@ -1699,6 +1707,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 			},
 		}),
 		e(1546, {	-- Princess Huhuran
+			dungeonEncounterID = 714,	-- Princess Huhuran
 			creatureID = 15509,
 			groups = {
 				i(20928),	-- Qiraji Bindings of Command
@@ -1712,27 +1721,34 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 			},
 		}),
 			n(15276, {	-- Emperor Vek'lor
-				i(20735),	-- Formula: Enchant Cloak - Subtlety (RECIPE!)
-				i(20930),	-- Vek'lor's Diadem
-				i(21597),	-- Royal Scepter of Vek'lor
-				i(21602),	-- Qiraji Execution Bracers
-				i(21599),	-- Vek'lor's Gloves of Devastation
-				i(21598),	-- Royal Qiraji Belt
-				i(21600),	-- Boots of Epiphany
-				i(21601),	-- Ring of Emperor Vek'lor
+				dungeonEncounterID = 715,	-- Twin Emperors
+				groups = {
+					i(20735),	-- Formula: Enchant Cloak - Subtlety (RECIPE!)
+					i(20930),	-- Vek'lor's Diadem
+					i(21597),	-- Royal Scepter of Vek'lor
+					i(21602),	-- Qiraji Execution Bracers
+					i(21599),	-- Vek'lor's Gloves of Devastation
+					i(21598),	-- Royal Qiraji Belt
+					i(21600),	-- Boots of Epiphany
+					i(21601),	-- Ring of Emperor Vek'lor
+				},
 			}),
 			n(15275, {	-- Emperor Vek'nilash
-				i(20726),	-- Formula: Enchant Gloves - Threat (RECIPE!)
-				i(20926),	-- Vek'nilash's Circlet
-				i(21679),	-- Kalimdor's Revenge
-				i(21608),	-- Amulet of Vek'nilash
-				i(21604),	-- Bracelets of Royal Redemption
-				i(21605),	-- Gloves of the Hidden Temple
-				i(21606),	-- Belt of the Fallen Emperor
-				i(21607),	-- Grasp of the Fallen Emperor
-				i(21609),	-- Regenerating Belt of Vek'nilash
+				dungeonEncounterID = 715,	-- Twin Emperors
+				groups = {
+					i(20726),	-- Formula: Enchant Gloves - Threat (RECIPE!)
+					i(20926),	-- Vek'nilash's Circlet
+					i(21679),	-- Kalimdor's Revenge
+					i(21608),	-- Amulet of Vek'nilash
+					i(21604),	-- Bracelets of Royal Redemption
+					i(21605),	-- Gloves of the Hidden Temple
+					i(21606),	-- Belt of the Fallen Emperor
+					i(21607),	-- Grasp of the Fallen Emperor
+					i(21609),	-- Regenerating Belt of Vek'nilash
+				},
 			}),
 		e(1550, {	-- Ouro
+			dungeonEncounterID = 716,	-- Ouro
 			creatureID = 15517,
 			groups = {
 				i(20927),	-- Ouro's Intact Hide
@@ -1746,6 +1762,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 			},
 		}),
 		e(1551, {	-- C'Thun
+			dungeonEncounterID = 717,	-- C'thun
 			creatureID = 15727,
 			groups = {
 				ach(687),	-- Temple of Ahn'Qiraj
@@ -2380,6 +2397,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15511, {	-- Lord Kri
+					dungeonEncounterID = 710,	-- Silithid Royalty
 					description = "Killing this boss last can drop the following items.",
 					groups = {
 						i(233568),	-- Vest of Swift Execution
@@ -2389,6 +2407,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15543, {	-- Princess Yauj
+					dungeonEncounterID = 710,	-- Silithid Royalty
 					description = "Killing this boss last can drop the following items.",
 					groups = {
 						i(233563),	-- Mantle of Phrenic Power
@@ -2399,6 +2418,7 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15544, {	-- Vem
+					dungeonEncounterID = 710,	-- Silithid Royalty
 					description = "Killing this boss last can drop the following items.",
 					groups = {
 						i(233559),	-- Gloves of Ebru
@@ -2485,33 +2505,39 @@ instanceroot(744, applyclassicphase(PHASE_FIVE, {	-- Temple of Ahn'Qiraj
 					},
 				}),
 				n(15276, {	-- Emperor Vek'lor
-					i(20735),	-- Formula: Enchant Cloak - Subtlety (RECIPE!)
-					i(233365),	-- Intact Viscera
-					i(233367),	-- Intact Peritoneum
-					i(233368),	-- Intact Entrails
-					i(233611),	-- Boots of Epiphany
-					i(233612),	-- Qiraji Execution Bracers
-					i(233613),	-- Vek'lor's Gloves of Devastation
-					i(233614),	-- Royal Qiraji Belt
-					i(233615),	-- Ring of Emperor Vek'lor
-					i(233616),	-- Royal Scepter of Vek'lor
-					i(235045),	-- Imperial Qiraji Regalia
-					i(235046),	-- Imperial Qiraji Armaments
+					dungeonEncounterID = 715,	-- Twin Emperors
+					groups = {
+						i(20735),	-- Formula: Enchant Cloak - Subtlety (RECIPE!)
+						i(233365),	-- Intact Viscera
+						i(233367),	-- Intact Peritoneum
+						i(233368),	-- Intact Entrails
+						i(233611),	-- Boots of Epiphany
+						i(233612),	-- Qiraji Execution Bracers
+						i(233613),	-- Vek'lor's Gloves of Devastation
+						i(233614),	-- Royal Qiraji Belt
+						i(233615),	-- Ring of Emperor Vek'lor
+						i(233616),	-- Royal Scepter of Vek'lor
+						i(235045),	-- Imperial Qiraji Regalia
+						i(235046),	-- Imperial Qiraji Armaments
+					},
 				}),
 				n(15275, {	-- Emperor Vek'nilash
-					i(20726),	-- Formula: Enchant Gloves - Threat (RECIPE!)
-					i(233365),	-- Intact Viscera
-					i(233367),	-- Intact Peritoneum
-					i(233368),	-- Intact Entrails
-					i(233617),	-- Bracelets of Royal Redemption
-					i(233618),	-- Gloves of the Hidden Temple
-					i(233619),	-- Regenerating Belt of Vek'nilash
-					i(233620),	-- Amulet of Vek'nilash
-					i(233621),	-- Kalimdor's Revenge
-					i(233622),	-- Grasp of the Fallen Emperor
-					i(233623),	-- Belt of the Fallen Emperor
-					i(235045),	-- Imperial Qiraji Regalia
-					i(235046),	-- Imperial Qiraji Armaments
+					dungeonEncounterID = 715,	-- Twin Emperors
+					groups = {
+						i(20726),	-- Formula: Enchant Gloves - Threat (RECIPE!)
+						i(233365),	-- Intact Viscera
+						i(233367),	-- Intact Peritoneum
+						i(233368),	-- Intact Entrails
+						i(233617),	-- Bracelets of Royal Redemption
+						i(233618),	-- Gloves of the Hidden Temple
+						i(233619),	-- Regenerating Belt of Vek'nilash
+						i(233620),	-- Amulet of Vek'nilash
+						i(233621),	-- Kalimdor's Revenge
+						i(233622),	-- Grasp of the Fallen Emperor
+						i(233623),	-- Belt of the Fallen Emperor
+						i(235045),	-- Imperial Qiraji Regalia
+						i(235046),	-- Imperial Qiraji Armaments
+					},
 				}),
 				e(1550, {	-- Ouro
 					creatureID = 15517,

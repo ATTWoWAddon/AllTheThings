@@ -16,11 +16,27 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[MENNU] = 1939,	-- Mennu the Betrayer
+	[ROKMAR] = 1941,	-- Rokmar the Crackler
+	[QUAGMIRRAN] = 1940,	-- Quagmirran
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[MENNU] = 570,	-- Mennu the Betrayer
+	[ROKMAR] = 571,	-- Rokmar the Crackler
+	[QUAGMIRRAN] = 572,	-- Quagmirran
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(260, {	-- The Slave Pens
+		gameMapID = 547,	-- The Slave Pens
+		-- #if AFTER MOP
+		journalInstanceID = 260,	-- The Slave Pens
+		-- #endif
 		lore = "The Slave Pens is the place where the Naga force their Broken workers to toil for resources in the darkness in order to achieve their goal of draining the marsh completely and claiming control of its water.",
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3717,	-- The Slave Pens
@@ -352,11 +368,13 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.TBC, {
 		inst(260, {
+			-- journalInstanceID = 260, gameMapID = 547,	-- The Slave Pens (inherited in MoP and Retail)
 			q(11115),	-- The Mark of Vashj (FLAG ONLY)
 		}),
 	}),
 	expansion(EXPANSION.WOD, {
 		inst(260, {
+			-- journalInstanceID = 260, gameMapID = 547,	-- The Slave Pens (inherited from the main declaration)
 			q(35561),	-- The Slave Pens Reward Quest - Normal completion
 			q(35562),	-- The Slave Pens Reward Quest - Heroic completion
 		}),

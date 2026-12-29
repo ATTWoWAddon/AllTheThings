@@ -49,6 +49,14 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[BELOREN] = 3182,	-- Belo'ren, Child of Al'ar
+	[LURA] = 3183,	-- Midnight Falls
+}
+InstanceHelper.JournalEncounterIDs = {
+	[BELOREN] = 2739,	-- Belo'ren, Child of Al'ar
+	[LURA] = 2740,	-- Midnight Falls
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -66,6 +74,8 @@ InstanceHelper.UpgradeMapping = {
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1308, {	-- March on Quel'Danas
+		gameMapID = 2913,	-- March on Quel'Danas
+		journalInstanceID = 1308,	-- March on Quel'Danas
 		coord = { 52.6, 86.0, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
 		timeline = { ADDED_12_0_1_SEASONSTART },
 		maps = {
@@ -235,6 +245,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 	inst(1308, {	-- March on Quel'Danas
+		-- journalInstanceID = 1308, gameMapID = 2913,	-- March on Quel'Danas (inherited from the main declaration)
 		timeline = { ADDED_12_0_1_SEASONSTART },
 		groups = {
 			q(95538),	-- First kill of Midnight Falls Normal
@@ -242,6 +253,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 			q(95540),	-- First kill of Midnight Falls Mythic
 		},
 	}),
+	-- journalInstanceID = 1308, gameMapID = 2913,	-- March on Quel'Danas (inherited by the instance)
 	inst(1308, bubbleDown({	-- March on Quel'Danas
 		isWeekly = true,
 	},{

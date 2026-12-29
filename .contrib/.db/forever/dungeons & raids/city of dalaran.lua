@@ -2,6 +2,7 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(2959, {	-- City of Dalaran
+	gameMapID = 2959,	-- City of Dalaran
 	lore = "The City of Dalaran features us clearing out the threats that have overrun the beloved city of mages after the Magic barrier surrounding the city was cleared. Dalaran was one of the original cities in Azeroth and was ruled by the Kirin Tor, a council of wizards who housed some of the most impressive libraries and research facilities in all of Azeroth within the Dalaran walls. ",
 	icon = [[~_.asset("cityofdalaran")]],
 	zoneTextAreaID = 16544,	-- City of Dalaran
@@ -338,6 +339,7 @@ instanceroot(2959, {	-- City of Dalaran
 			}),
 		}),
 		e(3311, {	-- Atrexis the Grave Knight
+			dungeonEncounterID = 3311,	-- Atrexis the Grave Knight
 			creatureID = 247126,	-- Atrexis the Grave Knight
 			groups = {
 				i(273033),	-- Gravespike Repeater
@@ -346,6 +348,7 @@ instanceroot(2959, {	-- City of Dalaran
 			},
 		}),
 		e(3310, {	-- Lyn the Ignored
+			dungeonEncounterID = 3310,	-- Lyn the Ignored
 			description = "Summoned by using the Tome of Dalaran on the purple ritual circle in the lower level of the dungeon.",
 			attunement = { { "i", 275989 } },	-- Tome of Dalaran
 			creatureID = 247032,	-- Lyn the Ignored
@@ -356,6 +359,7 @@ instanceroot(2959, {	-- City of Dalaran
 			},
 		}),
 		e(3298, {	-- Arcane Anomaly
+			dungeonEncounterID = 3298,	-- Arcane Anomaly
 			creatureID = 245999,	-- Arcane Anomaly
 			groups = {
 				i(273034),	-- Ephemeral Grips
@@ -364,6 +368,7 @@ instanceroot(2959, {	-- City of Dalaran
 			},
 		}),
 		e(3299, {	-- Fel Ancient
+			dungeonEncounterID = 3299,	-- Fel Ancient
 			creatureID = 246003,	-- Fel Ancient
 			groups = {
 				i(273037),	-- Felbough Arm
@@ -372,6 +377,7 @@ instanceroot(2959, {	-- City of Dalaran
 			},
 		}),
 		e(3301, {	-- Arcanic Enigma
+			dungeonEncounterID = 3301,	-- Mana Elemental (battle name for Arcanic Enigma)
 			creatureID = 246016,	-- Arcanic Enigma
 			groups = {
 				i(273045),	-- Drape of Shifting Energy
@@ -380,6 +386,7 @@ instanceroot(2959, {	-- City of Dalaran
 			},
 		}),
 		e(3300, {	-- Mana Devourer
+			dungeonEncounterID = 3300,	-- Mana Devourer
 			creatureID = 246008,	-- Mana Devourer
 			groups = {
 				i(273040),	-- Spine of the Devourer
@@ -388,6 +395,7 @@ instanceroot(2959, {	-- City of Dalaran
 			},
 		}),
 		e(3312, {	-- Mana Wraith
+			dungeonEncounterID = 3312,	-- Mana Wraith
 			creatureID = 246931,	-- Mana Wraith
 			groups = {
 				--[[
@@ -398,6 +406,7 @@ instanceroot(2959, {	-- City of Dalaran
 			},
 		}),
 		e(3302, {	-- Unstable Sentinel
+			dungeonEncounterID = 3302,	-- Unstable Sentinel
 			creatureID = 246017,	-- Unstable Sentinel
 			groups = {
 				i(273046),	-- Guardian's Dualblade
@@ -407,6 +416,7 @@ instanceroot(2959, {	-- City of Dalaran
 			},
 		}),
 		e(3303, {	-- Shade of the Archmage
+			dungeonEncounterID = 3303,	-- Shade of the Archmage
 			creatureID = 246020,	-- Shade of the Archmage
 			groups = {
 				i(273052),	-- Ponderous Orb

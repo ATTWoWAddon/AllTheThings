@@ -44,6 +44,10 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(760, {	-- Onyxia's Lair
+		gameMapID = 249,	-- Onyxia's Lair
+		-- #if RETAIL
+		journalInstanceID = 760,	-- Onyxia's Lair
+		-- #endif
 		lore = "Onyxia is the daughter of the mighty dragon Deathwing, and sister of the scheming Nefarian, Lord of Blackrock Spire.\n\nIt is said that Onyxia delights in corrupting the mortal races by meddling in their political affairs. To this end it is believed that she takes on various humanoid forms and uses her charm and power to influence delicate matters between the different races. Some believe that Onyxia has even assumed an alias once used by her father - the title of the royal House Prestor. When not meddling in mortal concerns, Onyxia resides in a fiery cave below the Dragonmurk, a dismal swamp located within Dustwallow Marsh. There she is guarded by her kin, the remaining members of the insidious black dragonflight.",
 		zoneTextAreaID = 2159,	-- Onyxia's Lair
 		-- #if BEFORE 3.0.2
@@ -351,6 +355,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				lvl = 80,
 				groups = {
 					e(1651, {	-- Onyxia
+						dungeonEncounterID = 1084,	-- Onyxia
+						-- #if RETAIL
+						journalEncounterID = 1651,	-- Onyxia
+						-- #endif
 						creatureID = 10184,	-- Onyxia
 						groups = {
 							ach(4403),	-- Many Whelps! Handle It! (10 player)
@@ -478,42 +486,47 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 				groups = {
 			-- #endif
-					n(10184, bubbleDownFiltered(ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_CONTENTS, ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_FILTER, {	-- Onyxia
-						ach(684),	-- Onyxia's Lair (Level 60)
-						i(18423, {	-- Head of Onyxia (A)
-							races = ALLIANCE_ONLY,
-						}),
-						i(18422, {	-- Head of Onyxia (H)
-							races = HORDE_ONLY,
-						}),
+					n(10184, {	-- Onyxia
 						-- #if BEFORE WRATH
-						i(18705, {	-- Mature Black Dragon Sinew
-							timeline = { REMOVED_4_0_3 },
-							classes = { HUNTER },
-							lvl = 60,
-						}),
+						dungeonEncounterID = 1084,	-- Onyxia
 						-- #endif
-						i(17966),	-- Onyxia Hide Backpack (Bag)
-						i(17068),	-- Deathbringer
-						i(17075),	-- Vis'kag the Bloodletter
-						i(17067),	-- Ancient Cornerstone Grimoire
-						BLOODFANG_HOOD,
-						DRAGONSTALKERS_HELM,
-						HALO_OF_TRANSCENDENCE,
-						HELM_OF_WRATH,
-						HELMET_OF_TEN_STORMS,
-						JUDGMENT_CROWN,
-						NEMESIS_SKULLCAP,
-						NETHERWIND_CROWN,
-						STORMRAGE_COVER,
-						i(18205),	-- Eskhandar's Collar
-						i(17078),	-- Sapphiron Drape
-						i(18813),	-- Ring of Binding
-						i(17064),	-- Shard of the Scale
-						applyclassicphase(PHASE_FIVE, i(21108, {	-- Draconic for Dummies [Chapter VI]
-							timeline = { ADDED_1_9_0, REMOVED_4_0_3 },
-						})),
-					})),
+						groups = bubbleDownFiltered(ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_CONTENTS, ONYXIAS_LAIR_FORTYMAN_BUBBLE_DOWN_FILTER, {
+							ach(684),	-- Onyxia's Lair (Level 60)
+							i(18423, {	-- Head of Onyxia (A)
+								races = ALLIANCE_ONLY,
+							}),
+							i(18422, {	-- Head of Onyxia (H)
+								races = HORDE_ONLY,
+							}),
+							-- #if BEFORE WRATH
+							i(18705, {	-- Mature Black Dragon Sinew
+								timeline = { REMOVED_4_0_3 },
+								classes = { HUNTER },
+								lvl = 60,
+							}),
+							-- #endif
+							i(17966),	-- Onyxia Hide Backpack (Bag)
+							i(17068),	-- Deathbringer
+							i(17075),	-- Vis'kag the Bloodletter
+							i(17067),	-- Ancient Cornerstone Grimoire
+							BLOODFANG_HOOD,
+							DRAGONSTALKERS_HELM,
+							HALO_OF_TRANSCENDENCE,
+							HELM_OF_WRATH,
+							HELMET_OF_TEN_STORMS,
+							JUDGMENT_CROWN,
+							NEMESIS_SKULLCAP,
+							NETHERWIND_CROWN,
+							STORMRAGE_COVER,
+							i(18205),	-- Eskhandar's Collar
+							i(17078),	-- Sapphiron Drape
+							i(18813),	-- Ring of Binding
+							i(17064),	-- Shard of the Scale
+							applyclassicphase(PHASE_FIVE, i(21108, {	-- Draconic for Dummies [Chapter VI]
+								timeline = { ADDED_1_9_0, REMOVED_4_0_3 },
+							})),
+						}),
+					}),
 			-- #if AFTER WRATH
 				},
 			}),
@@ -542,6 +555,7 @@ end
 -- #if ANYCLASSIC
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.CLASSIC, {
 	inst(760, {
+		-- gameMapID = 249,	-- Inherited from Onyxia's Lair
 		q(76175),	-- Triggered when swapping to the legacy instance by talking to Zoridormi
 	}),
 }));

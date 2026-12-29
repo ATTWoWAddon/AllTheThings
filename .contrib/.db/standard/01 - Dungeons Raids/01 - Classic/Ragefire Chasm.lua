@@ -4,8 +4,11 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(226, {	-- Ragefire Chasm
+		gameMapID = 389,	-- Ragefire Chasm
 		-- #if BEFORE MOP
 		lore = "Ragefire Chasm consists of a network of volcanic caverns that lie below the orcs' new capital city of Orgrimmar. Recently, rumors have spread that a cult loyal to the demonic Shadow Council has taken up residence within the Chasm's fiery depths. This cult, known as the Burning Blade, threatens the very sovereignty of Durotar. Many believe that the orc Warchief, Thrall, is aware of the Blade's existence and has chosen not to destroy it in the hopes that its members might lead him straight to the Shadow Council. Either way, the dark powers emanating from Ragefire Chasm could undo all that the orcs have fought to attain",
+		-- #else
+		journalInstanceID = 226,	-- Ragefire Chasm
 		-- #endif
 		-- #if BEFORE MOP
 		zoneTextAreaID = 2437,	-- Ragefire Chasm
@@ -422,6 +425,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			n(11517, {	-- Oggleflint <Ragefire Chieftain>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2732,	-- Oggleflint
+				-- #elseif BEFORE MOP
+				dungeonEncounterID = 430,	-- Oggleflint
+				-- #endif
 				timeline = { REMOVED_5_0_4 },
 				groups = {
 					i(68194, {	-- Oggleflint's Inspirer
@@ -430,6 +438,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(11520, {	-- Taragaman the Hungerer
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2733,	-- Taragaman the Hungerer
+				-- #elseif BEFORE MOP
+				dungeonEncounterID = 431,	-- Taragaman the Hungerer
+				-- #endif
 				timeline = { REMOVED_5_0_4 },
 				groups = {
 					-- #if BEFORE 5.0.4
@@ -449,6 +462,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(11518, {	-- Jergosh the Invoker
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2734,	-- Jergosh the Invoker
+				-- #elseif BEFORE MOP
+				dungeonEncounterID = 432,	-- Jergosh the Invoker
+				-- #endif
 				timeline = { REMOVED_5_0_4 },
 				groups = {
 					i(14151),	-- Chanting Blade
@@ -457,6 +475,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(11519, {	-- Bazzalan
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2735,	-- Bazzalan
+				-- #elseif BEFORE MOP
+				dungeonEncounterID = 433,	-- Bazzalan
+				-- #endif
 				timeline = { REMOVED_5_0_4 },
 				groups = {
 					i(68195, {	-- Bazzalan's Blade
@@ -465,6 +488,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(694, {	-- Adarogg
+				dungeonEncounterID = 1443,	-- Adarogg
+				-- #if AFTER MOP
+				journalEncounterID = 694,	-- Adarogg
+				-- #endif
 				creatureID = 61408,
 				timeline = { ADDED_5_0_4 },
 				groups = {
@@ -480,6 +507,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(695, {	-- Dark Shaman Koranthal
+				dungeonEncounterID = 1444,	-- Dark Shaman Koranthal
+				-- #if AFTER MOP
+				journalEncounterID = 695,	-- Dark Shaman Koranthal
+				-- #endif
 				creatureID = 61412,
 				timeline = { ADDED_5_0_4 },
 				groups = {
@@ -492,6 +523,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(696, {	-- Slagmaw
+				dungeonEncounterID = 1445,	-- Slagmaw
+				-- #if AFTER MOP
+				journalEncounterID = 696,	-- Slagmaw
+				-- #endif
 				creatureID = 61463,
 				timeline = { ADDED_5_0_4 },
 				groups = {
@@ -504,6 +539,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(697, {	-- Lava Guard Gordoth
+				dungeonEncounterID = 1446,	-- Lava Guard Gordoth
+				-- #if AFTER MOP
+				journalEncounterID = 697,	-- Lava Guard Gordoth
+				-- #endif
 				creatureID = 61528,
 				timeline = { ADDED_5_0_4 },
 				groups = {
@@ -526,6 +565,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(226, {
+		-- journalInstanceID = 226, gameMapID = 389,	-- Ragefire Chasm (inherited from the main declaration)
 		q(35287),	-- Ragefire Chasm Reward Quest - Normal completion
 	}),
 }));

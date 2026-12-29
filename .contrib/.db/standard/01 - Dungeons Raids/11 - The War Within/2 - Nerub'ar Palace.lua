@@ -253,6 +253,26 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[ULGRAX] = 2902,	-- Ulgrax the Devourer
+	[BLOODBOUND_HORROR] = 2917,	-- The Bloodbound Horror
+	[SIKRAN] = 2898,	-- Sikran, Captain of the Sureki
+	[RASHANAN] = 2918,	-- Rasha'nan
+	[OVINAX] = 2919,	-- Broodtwister Ovi'nax
+	[KYVEZA] = 2920,	-- Nexus-Princess Ky'veza
+	[SILKEN_COURT] = 2921,	-- The Silken Court
+	[ANSUREK] = 2922,	-- Queen Ansurek
+}
+InstanceHelper.JournalEncounterIDs = {
+	[ULGRAX] = 2607,	-- Ulgrax the Devourer
+	[BLOODBOUND_HORROR] = 2611,	-- The Bloodbound Horror
+	[SIKRAN] = 2599,	-- Sikran, Captain of the Sureki
+	[RASHANAN] = 2609,	-- Rasha'nan
+	[OVINAX] = 2612,	-- Broodtwister Ovi'nax
+	[KYVEZA] = 2601,	-- Nexus-Princess Ky'veza
+	[SILKEN_COURT] = 2608,	-- The Silken Court
+	[ANSUREK] = 2602,	-- Queen Ansurek
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -287,6 +307,8 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1273, {	-- Nerub'ar Palace
+		gameMapID = 2657,	-- Nerub'ar Palace
+		journalInstanceID = 1273,	-- Nerub-ar Palace
 		coord = { 35.6, 71.6, AZJ_KAHET },
 		maps = {
 			2291,	-- The Pulsing Pit
@@ -727,6 +749,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 }));
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
+	-- journalInstanceID = 1273, gameMapID = 2657,	-- Nerub-ar Palace (inherited by the instance)
 	inst(1273, bubbleDown({	-- Nerub'ar Palace
 		isWeekly = true,
 	},{
@@ -758,6 +781,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
 	})),
 	-- One-Time flags
 	inst(1273, {
+		-- journalInstanceID = 1273, gameMapID = 2657,	-- Nerub-ar Palace (inherited from the main declaration)
 		-- The Finer Things (Account-Wide Buff tracking) (maybe do something neat to show current level)
 		q(84562, {
 			name="Severed Threads Active",	-- 1st Turn in of 'The Finer Things' (84286)

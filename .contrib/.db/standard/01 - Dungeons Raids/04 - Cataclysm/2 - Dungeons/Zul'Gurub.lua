@@ -86,11 +86,27 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[VENOXIS] = 1178,	-- High Priest Venoxis
+	[MANDOKIR] = 1179,	-- Bloodlord Mandokir
+	[KILNARA] = 1180,	-- High Priestess Kilnara
+	[ZANZIL] = 1181,	-- Zanzil
+	[JINDO] = 1182,	-- Jin'do the Godbreaker
+}
+InstanceHelper.JournalEncounterIDs = {
+	[VENOXIS] = 175,	-- High Priest Venoxis
+	[MANDOKIR] = 176,	-- Bloodlord Mandokir
+	[KILNARA] = 181,	-- High Priestess Kilnara
+	[ZANZIL] = 184,	-- Zanzil
+	[JINDO] = 185,	-- Jin'do the Godbreaker
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_RISE_OF_THE_ZANDALARI, inst(76, {	-- Zul'Gurub
+		gameMapID = 859,	-- Zul'Gurub (Cataclysm dungeon)
+		journalInstanceID = 76,	-- Zul'Gurub (Cataclysm dungeon)
 		mapID = ZULGURUB,
 		coord = { 72.0, 32.9, NORTHERN_STRANGLETHORN },	-- Zul'Gurub
 		_drop = { "isRaid" },	-- prevent merging isRaid from Classic version
@@ -861,12 +877,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					i(69818),	-- Giant Sack
 				}),
 				n(CACHE_OF_MADNESS, {
-					--[[ encounter IDs if we're ever able to use an array for them:
-						177,	-- Gri'lek
-						178,	-- Hazza'rah
-						179,	-- Renataki
-						180,	-- Wushoolay
-					--]]
+					-- The guide points to battle 788 on the old raid map. Keep the four
+					-- journal IDs on their NPCs until a log confirms 788 or 1188 here.
 					crs = {
 						-- These artifacts are used to summon the boss.
 						52446,	-- Ancient Dwarven Artifact
@@ -890,20 +902,32 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							},
 						}),
 						n(52258, {	-- Gri'lek
-							i(69635),	-- Amulet of Protection
-							i(69634),	-- Fasc's Preserved Boots
+							journalEncounterID = 177,	-- Gri'lek
+							groups = {
+								i(69635),	-- Amulet of Protection
+								i(69634),	-- Fasc's Preserved Boots
+							},
 						}),
 						n(52271, {	-- Hazza'rah
-							i(69637),	-- Gurubashi Destroyer
-							i(69636),	-- Thekal's Claws
+							journalEncounterID = 178,	-- Hazza'rah
+							groups = {
+								i(69637),	-- Gurubashi Destroyer
+								i(69636),	-- Thekal's Claws
+							},
 						}),
 						n(52269, {	-- Renataki
-							i(69638),	-- Arlokk's Claws
-							i(69639),	-- Renataki's Soul Slicer
+							journalEncounterID = 179,	-- Renataki
+							groups = {
+								i(69638),	-- Arlokk's Claws
+								i(69639),	-- Renataki's Soul Slicer
+							},
 						}),
 						n(52286, {	-- Wushoolay
-							i(69640),	-- Kilt of Forgotten Rites
-							i(69641),	-- Troll Skull Chestplate
+							journalEncounterID = 180,	-- Wushoolay
+							groups = {
+								i(69640),	-- Kilt of Forgotten Rites
+								i(69641),	-- Troll Skull Chestplate
+							},
 						}),
 					},
 				}),
@@ -958,6 +982,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(76, {
+		gameMapID = 859,	-- Zul'Gurub (Cataclysm dungeon)
+		journalInstanceID = 76,	-- Zul'Gurub dungeon completion (same ATT key as the old raid)
 		_drop = { "isRaid" },	-- prevent merging isRaid from Classic version
 		groups = {
 			q(35411),	-- Zul'Gurub Reward Quest - Heroic completion

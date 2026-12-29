@@ -144,8 +144,11 @@ end]];
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_DIREMAUL, {
 	inst(230, {	-- Dire Maul
+		gameMapID = 429,	-- Dire Maul
 		-- #if BEFORE MOP
 		lore = "Dire Maul is a three-wing instance found in north-central Feralas. It was once a proud Highborne city called Eldre'Thalas, but now lies in ruins, overrun by ogres, satyrs, and undead. Only a tiny remnant of the original Highborne population remains in the form of a murderous sect called the Shen'dralar.",
+		-- #else
+		journalInstanceID = 230,	-- Dire Maul (MoP) / Dire Maul - Capital Gardens (Retail)
 		-- #endif
 		-- #if BEFORE MOP
 		zoneTextAreaIDs = {
@@ -1229,6 +1232,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						}),
 					}),
 					n(14354, {	-- Pusillin
+						-- #if BEFORE TBC
+						dungeonEncounterID = 2792,	-- Pusillin
+						-- #endif
 						description = "Talk to him and then chase him. Eventually he will go up a ramp and become killable.",
 						groups = {
 							i(18249, {	-- Crescent Key
@@ -1254,6 +1260,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						}),
 					}),
 					e(404, {	-- Lethtendris
+						dungeonEncounterID = 345,	-- Lethtendris
+						-- #if AFTER MOP
+						journalEncounterID = 404,	-- Lethtendris
+						-- #endif
 						creatureID = 14327,
 						groups = {
 							i(18426),	-- Lethtendris's Web
@@ -1264,6 +1274,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(403, {	-- Hydrospawn
+						dungeonEncounterID = 344,	-- Hydrospawn
+						-- #if AFTER MOP
+						journalEncounterID = 403,	-- Hydrospawn
+						-- #endif
 						creatureID = 13280,
 						groups = {
 							i(18299),	-- Hydrospawn Essence
@@ -1276,6 +1290,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(402, {	-- Zevrim Thornhoof
+						dungeonEncounterID = 343,	-- Zevrim Thornhoof
+						-- #if AFTER MOP
+						journalEncounterID = 402,	-- Zevrim Thornhoof
+						-- #endif
 						creatureID = 11490,
 						groups = {
 							i(18323),	-- Satyr's Bow
@@ -1337,6 +1355,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					})),
 					e(405, {	-- Alzzin the Wildshaper
+						dungeonEncounterID = 346,	-- Alzzin the Wildshaper
+						-- #if AFTER MOP
+						journalEncounterID = 405,	-- Alzzin the Wildshaper
+						-- #endif
 						creatureID = 11492,
 						groups = {
 							i(18501, {	-- Felvine Shard
@@ -1441,6 +1463,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(411, {	-- Guard Mol'dar
+						dungeonEncounterID = 362,	-- Guard Mol'dar
+						-- #if AFTER MOP
+						journalEncounterID = 411,	-- Guard Mol'dar
+						-- #endif
 						creatureID = 14326,
 						-- #if BEFORE 4.0.3
 						description = "If you do not have a way to open the inner door, you can kill him for the Inner Door Key.\n\nDoing so will invalidate your Tribute Run.",
@@ -1459,6 +1485,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(412, {	-- Stomper Kreeg
+						dungeonEncounterID = 363,	-- Stomper Kreeg
+						-- #if AFTER MOP
+						journalEncounterID = 412,	-- Stomper Kreeg
+						-- #endif
 						creatureID = 14322,
 						groups = {
 							i(18425),	-- Kreeg's Mug
@@ -1477,6 +1507,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(413, {	-- Guard Fengus
+						dungeonEncounterID = 364,	-- Guard Fengus
+						-- #if AFTER MOP
+						journalEncounterID = 413,	-- Guard Fengus
+						-- #endif
 						creatureID = 14321,
 						description =
 							-- #if AFTER 4.0.3
@@ -1493,6 +1527,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						-- #endif
 					}),
 					e(414, {	-- Guard Slip'kik
+						dungeonEncounterID = 365,	-- Guard Slip'kik
+						-- #if AFTER MOP
+						journalEncounterID = 414,	-- Guard Slip'kik
+						-- #endif
 						creatureID = 14323,
 						-- #if BEFORE 7.3.5
 						groups = {
@@ -1544,6 +1582,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(415, {	-- Captain Kromcrush
+						dungeonEncounterID = 366,	-- Captain Kromcrush
+						-- #if AFTER MOP
+						journalEncounterID = 415,	-- Captain Kromcrush
+						-- #endif
 						creatureID = 14325,
 						description =
 							-- #if AFTER 4.0.3
@@ -1568,6 +1610,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(416, {	-- Cho'Rush the Observer
+						dungeonEncounterID = 367,	-- Cho'Rush the Observer
+						-- #if AFTER MOP
+						journalEncounterID = 416,	-- Cho'Rush the Observer
+						-- #endif
 						creatureID = 14324,
 						groups = {
 							i(18484),	-- Cho'Rush's Blade
@@ -1581,6 +1627,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(417, {	-- King Gordok
+						dungeonEncounterID = 368,	-- King Gordok
+						-- #if AFTER MOP
+						journalEncounterID = 417,	-- King Gordok
+						-- #endif
 						creatureID = 11501,
 						groups = {
 							i(18520),	-- Barbarous Blade
@@ -1700,6 +1750,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						}),
 					}),
 					e(408, {	-- Magister Kalendris
+						dungeonEncounterID = 348,	-- Magister Kalendris
+						-- #if AFTER MOP
+						journalEncounterID = 408,	-- Magister Kalendris
+						-- #endif
 						creatureID = 11487,
 						groups = {
 							applyclassicphase(PHASE_FIVE_RECIPES, i(22309)),	-- Pattern: Big Bag of Enchantment (RECIPE!)
@@ -1712,12 +1766,21 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 					}),
 					n(RARES, {
 						n(11467, {	-- Tsu'zee
-							i(18387),	-- Brightspark Gloves
-							i(18346),	-- Threadbare Trousers
-							i(18345),	-- Murmuring Ring
+							-- #if BEFORE TBC
+							dungeonEncounterID = 2794,	-- Tsu'zee
+							-- #endif
+							groups = {
+								i(18387),	-- Brightspark Gloves
+								i(18346),	-- Threadbare Trousers
+								i(18345),	-- Murmuring Ring
+							},
 						}),
 					}),
 					e(407, {	-- Illyanna Ravenoak
+						dungeonEncounterID = 347,	-- Illyanna Ravenoak
+						-- #if AFTER MOP
+						journalEncounterID = 407,	-- Illyanna Ravenoak
+						-- #endif
 						creatureID = 11488,
 						groups = {
 							i(18347),	-- Well Balanced Axe
@@ -1730,6 +1793,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(406, {	-- Tendris Warpwood
+						dungeonEncounterID = 350,	-- Tendris Warpwood
+						-- #if AFTER MOP
+						journalEncounterID = 406,	-- Tendris Warpwood
+						-- #endif
 						creatureID = 11489,
 						groups = {
 							i(18353),	-- Stoneflower Staff
@@ -1739,6 +1806,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(409, {	-- Immol'thar
+						dungeonEncounterID = 349,	-- Immol'thar
+						-- #if AFTER MOP
+						journalEncounterID = 409,	-- Immol'thar
+						-- #endif
 						creatureID = 11496,
 						groups = {
 							i(18372),	-- Blade of the New Moon
@@ -1762,6 +1833,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					n_conditional(14506, {	-- Lord Hel'nurath
+						-- #if BEFORE TBC
+						dungeonEncounterID = 2793,	-- Lord Hel'nurath
+						-- #endif
 						description =
 							-- #if AFTER CATA
 							"|cff3399ffSTEP 1:|r Warlock with (Dreadsteed of Xoroth) FOS\n|cff3399ffSTEP 2:|r Warlock buys Xorothian Glyphs,  Black Lodestone & J'eevee's Jar from Gorzeeki Wildeyes. (Burning Steppes - 8.2,35.8)\n|cff3399ffSTEP 3:|r Kill Immol'thar.\n|cff3399ffSTEP 4:|r Warlock uses J'eevee's Jar while standing on platform summoning Wheel of the Black March, Doomsday Candle, & Bell of Dethmoora.\n|cff3399ffSTEP 5:|r Kill stuff & use Black Lodestone to keep 3 artifacts active, this requires soul shards to do.\n|cff3399ffSTEP 6:|r Once creatures stop spawning, use Xorothian Glyphs to summon the dreadsteed.\n|cff3399ffSTEP 7:|r Kill Lord Hel'nurath & collect loot.",
@@ -1797,6 +1871,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 						},
 					}),
 					e(410, {	-- Prince Tortheldrin
+						dungeonEncounterID = 361,	-- Prince Tortheldrin
+						-- #if AFTER MOP
+						journalEncounterID = 410,	-- Prince Tortheldrin
+						-- #endif
 						creatureID = 11486,
 						groups = {
 							i(18392),	-- Distracting Dagger
@@ -1818,6 +1896,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_ONE_D
 })));
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(230, {
+		-- journalInstanceID = 230, gameMapID = 429,	-- Dire Maul - Capital Gardens (inherited from the main declaration)
 		q(35890),	-- Dire Maul (Warpwood Quarter) Reward Quest - Normal completion
 		q(35891),	-- Dire Maul (Capital Gardens) Reward Quest - Normal completion
 		q(35892),	-- Dire Maul (Gordok Commons) Reward Quest - Normal completion

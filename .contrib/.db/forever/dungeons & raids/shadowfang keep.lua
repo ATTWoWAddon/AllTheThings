@@ -2,6 +2,7 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(64, {	-- Shadowfang Keep
+	gameMapID = 33,	-- Shadowfang Keep
 	lore = "During the Third War, the wizards of the Kirin Tor battled against the undead armies of the Scourge. When the wizards of Dalaran died in battle, they would rise soon after - adding their former might to the growing Scourge. Frustrated by their lack of progress (and against the advice of his peers) the Archmage, Arugal elected to summon extra-dimensional entities to bolster Dalaran's diminishing ranks. Arugal's summoning brought the ravenous worgen into the world of Azeroth. The feral wolf-men slaughtered not only the Scourge, but quickly turned on the wizards themselves. The worgen sieged the keep of the noble, Baron Silverlaine. Situated above the tiny hamlet of Pyrewood, the keep quickly fell into shadow and ruin. Driven mad with guilt, Arugal adopted the worgen as his children and retreated to the newly dubbed 'Shadowfang Keep'. It's said he still resides there, protected by his massive pet, Fenrus - and haunted by the vengeful ghost of Baron Silverlaine.",
 	icon = 136357,
 	zoneTextAreaID = 209,	-- Shadowfang Keep
@@ -117,27 +118,34 @@ instanceroot(64, {	-- Shadowfang Keep
 			i(1484),	-- Witching Stave
 		}),
 		n(3914, {	-- Rethilgore <The Cell Keeper>
-			i(273456, {	-- Cell Keeper's Claws
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(5254),	-- Rugged Spaulders
-			i(273457, {	-- Sorcerer Collar
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2748,	-- Rethilgore
+			groups = {
+				i(273456, {	-- Cell Keeper's Claws
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(5254),	-- Rugged Spaulders
+				i(273457, {	-- Sorcerer Collar
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(3864, {	-- Fel Steed/Shadow Charger
 			i(6341),	-- Eerie Stable Lantern
 			i(932),	-- Fel Steed Saddlebags
 		}),
 		n(3886, {	-- Razorclaw the Butcher
-			i(273096, {	-- Blueprint: Tanning Rack (RECIPE!)
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(1292),	-- Butcher's Cleaver
-			i(6633),	-- Butcher's Slicer
-			i(6226),	-- Bloody Apron
+			dungeonEncounterID = 2749,	-- Razorclaw the Butcher
+			groups = {
+				i(273096, {	-- Blueprint: Tanning Rack (RECIPE!)
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(1292),	-- Butcher's Cleaver
+				i(6633),	-- Butcher's Slicer
+				i(6226),	-- Bloody Apron
+			},
 		}),
 		e(97, {	-- Baron Silverlaine
+			dungeonEncounterID = 2750,	-- Baron Silverlaine
 			creatureID = 3887,
 			groups = {
 				i(6323),	-- Baron's Scepter
@@ -148,6 +156,7 @@ instanceroot(64, {	-- Shadowfang Keep
 			},
 		}),
 		e(98, {	-- Commander Springvale
+			dungeonEncounterID = 2751,	-- Commander Springvale
 			creatureID = 4278,
 			groups = {
 				i(273105, {	-- Blueprint: Toxin Study (RECIPE!)
@@ -171,34 +180,46 @@ instanceroot(64, {	-- Shadowfang Keep
 			}),
 		}),
 		n(4279, {	-- Odo the Blindwatcher
-			i(6318),	-- Odo's Ley Staff
-			i(6319),	-- Girdle of the Blindwatcher
-			i(273645, {	-- Blindwatcher's Sight
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2752,	-- Odo the Blindwatcher
+			groups = {
+				i(6318),	-- Odo's Ley Staff
+				i(6319),	-- Girdle of the Blindwatcher
+				i(273645, {	-- Blindwatcher's Sight
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(4274, {	-- Fenrus the Devourer
-			i(3230),	-- Black Wolf Bracers
-			i(6340),	-- Fenrus' Hide
-			i(273646, {	-- Half-Eaten Boots
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2753,	-- Fenrus the Devourer
+			groups = {
+				i(3230),	-- Black Wolf Bracers
+				i(6340),	-- Fenrus' Hide
+				i(273646, {	-- Half-Eaten Boots
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(4627, {	-- Arugal's Voidwalker
 			i(5943),	-- Rift Bracers
 		}),
 		n(3927, {	-- Wolf Master Nandos
-			i(3748),	-- Feline Mantle
-			i(6314),	-- Wolfmaster Cape
-			i(273647, {	-- Worgpelt Leggings
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2754,	-- Wolf Master Nandos
+			groups = {
+				i(3748),	-- Feline Mantle
+				i(6314),	-- Wolfmaster Cape
+				i(273647, {	-- Worgpelt Leggings
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(4275, {	-- Archmage Arugal
-			i(5442),	-- Head of Arugal
-			i(6220),	-- Meteor Shard
-			i(6324),	-- Robes of Arugal
-			i(6392),	-- Belt of Arugal
+			dungeonEncounterID = 2755,	-- Archmage Arugal
+			groups = {
+				i(5442),	-- Head of Arugal
+				i(6220),	-- Meteor Shard
+				i(6324),	-- Robes of Arugal
+				i(6392),	-- Belt of Arugal
+			},
 		}),
 	},
 });

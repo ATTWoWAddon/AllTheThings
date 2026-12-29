@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1002, {	-- Tol Dagor
+		gameMapID = 1771,	-- Tol Dagor
+		journalInstanceID = 1002,	-- Tol Dagor
 		coord = { 38.8, 70.1, TOL_DAGOR },
 		maps = {
 			974,	-- Tol Dagor
@@ -62,6 +64,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				e(2097, {	-- The Sand Queen
+					dungeonEncounterID = 2101,	-- The Sand Queen
+					journalEncounterID = 2097,	-- The Sand Queen
 					crs = { 127479 },	-- The Sand Queen
 					groups = {
 						i(159656),	-- Halberd of the Unwary Guard
@@ -74,6 +78,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2098, {	-- Jes Howlis
+					dungeonEncounterID = 2102,	-- Jes Howlis
+					journalEncounterID = 2098,	-- Jes Howlis
 					crs = { 127484 },	-- Jes Howlis
 					groups = {
 						i(168145),	-- Sly Rogue's Decanter (for Silas' Sphere of Transmutation)
@@ -87,6 +93,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2099, {	-- Knight Captain Valyri
+					dungeonEncounterID = 2103,	-- Knight Captain Valyri
+					journalEncounterID = 2099,	-- Knight Captain Valyri
 					crs = { 127490 },	-- Knight Captain Valyri
 					groups = {
 						i(159441),	-- Valyri's Fire-Proof Bracers
@@ -101,6 +109,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2096, {	-- Overseer Korgus
+					dungeonEncounterID = 2104,	-- Overseer Korgus
+					journalEncounterID = 2096,	-- Overseer Korgus
 					crs = { 127503 },	-- Overseer Korgus
 					groups = {
 						ach(12840),	-- Tol Dagor

@@ -119,6 +119,21 @@ local EncounterCoords = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[MORGETH] = 2496,	-- Mor'geth, Tormentor of the Damned
+	[MORTANIS] = 2410,	-- Mortanis
+	[NURGASH] = 2408,	-- Nurgash Muckformed
+	[ORANOMONOS] = 2409,	-- Oranomonos the Everbranching
+	[VALINOR] = 2411,	-- Valinor
+}
+InstanceHelper.JournalEncounterIDs = {
+	[ANTROS] = 2468,	-- Antros
+	[MORGETH] = 2456,	-- Mor'geth, Tormentor of the Damned
+	[MORTANIS] = 2431,	-- Mortanis
+	[NURGASH] = 2433,	-- Nurgash Muckformed
+	[ORANOMONOS] = 2432,	-- Oranomonos the Everbranching
+	[VALINOR] = 2430,	-- Valinor, the Light of Eons
+}
 local Boss, BossWorldQuest, CommonBossDrops =
 InstanceHelper.Boss, InstanceHelper.BossWorldQuest, InstanceHelper.CommonBossDrops
 

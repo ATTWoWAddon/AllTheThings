@@ -194,6 +194,30 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[SKORPYRON] = 1849,	-- Skorpyron
+	[CHRONOMATIC] = 1865,	-- Chronomatic Anomaly
+	[TRILLIAX] = 1867,	-- Trilliax
+	[ALURIEL] = 1871,	-- Spellblade Aluriel
+	[TICHONDRIUS] = 1862,	-- Tichondrius
+	[KROSUS] = 1842,	-- Krosus
+	[TELARN] = 1886,	-- High Botanist Tel'arn
+	[ETRAEUS] = 1863,	-- Star Augur Etraeus
+	[ELISANDE] = 1872,	-- Grand Magistrix Elisande
+	[GULDAN] = 1866,	-- Gul'dan
+}
+InstanceHelper.JournalEncounterIDs = {
+	[SKORPYRON] = 1706,	-- Skorpyron
+	[CHRONOMATIC] = 1725,	-- Chronomatic Anomaly
+	[TRILLIAX] = 1731,	-- Trilliax
+	[ALURIEL] = 1751,	-- Spellblade Aluriel
+	[TICHONDRIUS] = 1762,	-- Tichondrius
+	[KROSUS] = 1713,	-- Krosus
+	[TELARN] = 1761,	-- High Botanist Tel'arn
+	[ETRAEUS] = 1732,	-- Star Augur Etraeus
+	[ELISANDE] = 1743,	-- Grand Magistrix Elisande
+	[GULDAN] = 1737,	-- Gul'dan
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -204,6 +228,8 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(786, {	-- The Nighthold
+		gameMapID = 1530,	-- The Nighthold
+		journalInstanceID = 786,	-- The Nighthold
 		coords = {
 			{ 43.3, 62.3, SURAMAR },	-- entrance that leads underground
 			{ 44.1, 59.7, SURAMAR },	-- actual raid entrance
@@ -1024,6 +1050,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.LEGION, {
 	inst(786, {
+		-- journalInstanceID = 786, gameMapID = 1530,	-- The Nighthold (inherited from the main declaration)
 		timeline = { ADDED_7_1_0 },
 		groups = {
 			q(45318),	-- Skorpyron

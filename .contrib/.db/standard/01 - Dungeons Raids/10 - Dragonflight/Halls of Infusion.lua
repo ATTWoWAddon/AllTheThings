@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1204, {	-- Halls of Infusion
+		gameMapID = 2527,	-- Halls of Infusion
+		journalInstanceID = 1204,	-- Halls of Infusion
 		description = "The Entrance is located at the last layer inside the cyndrical building.",
 		coord = { 59.2, 60.6, THALDRASZUS },
 		maps = {
@@ -25,6 +27,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2504, {	-- Watcher Irideus
+					dungeonEncounterID = 2615,	-- Watcher Irideus
+					journalEncounterID = 2504,	-- Watcher Irideus
 					crs = { 189719 },	-- Watcher Irideus
 					groups = {
 						i(193746),	-- Gauntlets of Incalculable Power
@@ -35,6 +39,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2507, {	-- Gulping Goliath
+					dungeonEncounterID = 2616,	-- Gulping Goliath
+					journalEncounterID = 2507,	-- Gulping Goliath
 					crs = { 189722 },	-- Gulping Goliath
 					groups = {
 						i(193726),	-- Amphibian's Bellowing Crown
@@ -47,6 +53,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2510, {	-- Khajin the Unyielding
+					dungeonEncounterID = 2617,	-- Khajin the Unyielding
+					journalEncounterID = 2510,	-- Khajin the Unyielding
 					crs = { 189727 },	-- Khajin the Unyielding
 					groups = {
 						i(193731),	-- Circle of Ascended Frost
@@ -62,6 +70,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2511, {	-- Primal Tsunami
+					dungeonEncounterID = 2618,	-- Primal Tsunami
+					journalEncounterID = 2511,	-- Primal Tsunami
 					crs = { 189729 },	-- Primal Tsunami
 					groups = {
 						ach(16260),	-- Halls of Infusion

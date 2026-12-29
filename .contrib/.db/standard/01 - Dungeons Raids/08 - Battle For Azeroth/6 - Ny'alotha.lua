@@ -190,6 +190,34 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[WRATHION] = 2329,	-- Wrathion
+	[MAUT] = 2327,	-- Maut
+	[PROPHET] = 2334,	-- Prophet Skitra
+	[INQUISITOR] = 2328,	-- Dark Inquisitor Xanesh
+	[HIVEMIND] = 2333,	-- The Hivemind
+	[SHADHAR] = 2335,	-- Shad'har the Insatiable
+	[DRESTAGATH] = 2343,	-- Drest'agath
+	[ILGYNOTH] = 2345,	-- Il'gynoth, Corruption Reborn
+	[VEXIONA] = 2336,	-- Vexiona
+	[RADEN] = 2331,	-- Ra-den the Despoiled
+	[CARAPACE] = 2337,	-- Carapace of N'Zoth
+	[NZOTH] = 2344,	-- N'Zoth the Corruptor
+}
+InstanceHelper.JournalEncounterIDs = {
+	[WRATHION] = 2368,	-- Wrathion, the Black Emperor
+	[MAUT] = 2365,	-- Maut
+	[PROPHET] = 2369,	-- The Prophet Skitra
+	[INQUISITOR] = 2377,	-- Dark Inquisitor Xanesh
+	[HIVEMIND] = 2372,	-- The Hivemind
+	[SHADHAR] = 2367,	-- Shad'har the Insatiable
+	[DRESTAGATH] = 2373,	-- Drest'agath
+	[ILGYNOTH] = 2374,	-- Il'gynoth, Corruption Reborn
+	[VEXIONA] = 2370,	-- Vexiona
+	[RADEN] = 2364,	-- Ra-den the Despoiled
+	[CARAPACE] = 2366,	-- Carapace of N'Zoth
+	[NZOTH] = 2375,	-- N'Zoth the Corruptor
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -206,6 +234,8 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1180, {	-- Ny'alotha
+		gameMapID = 2217,	-- Ny'alotha
+		journalInstanceID = 1180,	-- Ny'alotha, the Waking City
 		coords = {
 			{ 55.1, 43.8, NZOTH_ASSAULT_ULDUM },
 			{ 41.6, 45.5, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
@@ -562,6 +592,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.BFA, {
 	inst(1180, {	-- Ny'alotha
+		-- journalInstanceID = 1180, gameMapID = 2217,	-- Ny'alotha, the Waking City (inherited from the main declaration)
 		timeline = { ADDED_8_3_0 },
 		groups = {
 			q(58550),	-- Mythic: Prophet Skitra

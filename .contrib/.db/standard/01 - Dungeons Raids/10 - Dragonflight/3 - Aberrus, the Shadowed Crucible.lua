@@ -280,6 +280,28 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[KAZZARA] = 2688,	-- Kazzara, the Hellforged
+	[AMALGAMATION] = 2687,	-- The Amalgamation Chamber
+	[EXPERIMENTS] = 2693,	-- The Forgotten Experiments
+	[ASSAULT] = 2682,	-- Assault of the Zaqali
+	[RASHOK] = 2680,	-- Rashok, the Elder
+	[ZSKARN] = 2689,	-- The Vigilant Steward, Zskarn
+	[MAGMORAX] = 2683,	-- Magmorax
+	[NELTHARION] = 2684,	-- Echo of Neltharion
+	[SARKARETH] = 2685,	-- Scalecommander Sarkareth
+}
+InstanceHelper.JournalEncounterIDs = {
+	[KAZZARA] = 2522,	-- Kazzara, the Hellforged
+	[AMALGAMATION] = 2529,	-- The Amalgamation Chamber
+	[EXPERIMENTS] = 2530,	-- The Forgotten Experiments
+	[ASSAULT] = 2524,	-- Assault of the Zaqali
+	[RASHOK] = 2525,	-- Rashok, the Elder
+	[ZSKARN] = 2532,	-- The Vigilant Steward, Zskarn
+	[MAGMORAX] = 2527,	-- Magmorax
+	[NELTHARION] = 2523,	-- Echo of Neltharion
+	[SARKARETH] = 2520,	-- Scalecommander Sarkareth
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -307,6 +329,8 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1208, {	-- Aberrus, the Shadowed Crucible
+		gameMapID = 2569,	-- Aberrus, the Shadowed Crucible
+		journalInstanceID = 1208,	-- Aberrus, the Shadowed Crucible
 		coord = { 48.6, 10.2, ZARALEK_CAVERN },
 		timeline = { ADDED_10_1_0 },
 		maps = {
@@ -1045,6 +1069,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.DF, {
 	inst(1208, {	-- Aberrus, the Shadowed Crucible
+		-- journalInstanceID = 1208, gameMapID = 2569,	-- Aberrus, the Shadowed Crucible (inherited from the main declaration)
 		timeline = { ADDED_10_1_0 },
 		groups = {
 			-- Normal

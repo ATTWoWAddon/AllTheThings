@@ -61,11 +61,25 @@ local CommonDropSlots = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[NOKGAR] = 1749,	-- Fleshrender Nok'gar
+	[ENFORCERS] = 1748,	-- Grimrail Enforcers
+	[OSHIR] = 1750,	-- Oshir
+	[SKULLOC] = 1754,	-- Skulloc, Son of Gruul
+}
+InstanceHelper.JournalEncounterIDs = {
+	[NOKGAR] = 1235,	-- Fleshrender Nok'gar
+	[ENFORCERS] = 1236,	-- Grimrail Enforcers
+	[OSHIR] = 1237,	-- Oshir
+	[SKULLOC] = 1238,	-- Skulloc
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(558, {	-- Iron Docks
+		gameMapID = 1195,	-- Iron Docks
+		journalInstanceID = 558,	-- Iron Docks
 		mapID = 595,
 		coord = { 45.36, 13.52, GORGROND },
 		lvl = 92,
@@ -160,6 +174,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(558, {
+		-- journalInstanceID = 558, gameMapID = 1195,	-- Iron Docks (inherited from the main declaration)
 		q(34536),	-- Iron Docks Challenge Mode - Bronze Addition (Nth)
 		q(34526),	-- Iron Docks Challenge Mode - Consolation (Nth)
 		q(34538),	-- Iron Docks Challenge Mode - Gold Addition (Nth)

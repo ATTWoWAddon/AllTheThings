@@ -4,6 +4,10 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_THREE, {
 	inst(757, {	-- Trial of the Crusader
+		gameMapID = 649,	-- Trial of the Crusader
+		-- #if RETAIL
+		journalInstanceID = 757,	-- Trial of the Crusader
+		-- #endif
 		lore = "In the shadow of Icecrown Citadel, the Argent Crusade has raised the Crusaders' Coliseum. A ring of consecrated stone where the Horde and Alliance are tested to forge champions for the march on the Lich King's gates.",
 		mapID = TRIAL_OF_THE_CRUSADER,
 		coord = { 75.0, 21.8, ICECROWN },	-- Trial of the Crusader (Argent Tournament Grounds)
@@ -1375,6 +1379,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 			}),
 			d(DIFFICULTY.LEGACY_RAID.PLAYER10_NORMAL, {
 				e(1618, {	-- Northrend Beasts
+					-- #if WRATH
+					dungeonEncounterID = 629,	-- Northrend Beasts
+					-- #else
+					dungeonEncounterID = 1088,	-- Northrend Beasts
+					-- #endif
+					-- #if RETAIL
+					journalEncounterID = 1618,	-- The Northrend Beasts
+					-- #endif
 					crs = {
 						34797,	-- Icehowl
 						34796,	-- Gormok
@@ -1417,6 +1429,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1619, {	-- Lord Jaraxxus
+					-- #if WRATH
+					dungeonEncounterID = 633,	-- Lord Jaraxxus
+					-- #else
+					dungeonEncounterID = 1087,	-- Lord Jaraxxus
+					-- #endif
+					-- #if RETAIL
+					journalEncounterID = 1619,	-- Lord Jaraxxus
+					-- #endif
 					crs = { 34780 },	-- Lord Jaraxxus
 					groups = {
 						ach(3996),	-- Three Sixty Pain Spike (10 player)
@@ -1449,6 +1469,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1620, {	-- Champions of the Alliance
+					-- #if WRATH
+					dungeonEncounterID = 637,	-- Faction Champions
+					-- #else
+					dungeonEncounterID = 1086,	-- Faction Champions
+					-- #endif
+					-- #if RETAIL
+					journalEncounterID = 1620,	-- Champions of the Alliance
+					-- #endif
 					races = HORDE_ONLY,
 					crs = {
 						34467,	-- Alyssia Moonstalker
@@ -1481,6 +1509,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1621, {	-- Champions of the Horde
+					-- #if WRATH
+					dungeonEncounterID = 637,	-- Faction Champions
+					-- #else
+					dungeonEncounterID = 1086,	-- Faction Champions
+					-- #endif
+					-- #if RETAIL
+					journalEncounterID = 1621,	-- Champions of the Horde
+					-- #endif
 					races = ALLIANCE_ONLY,
 					crs = {
 						34451,	-- Birana Stormhoof
@@ -1513,6 +1549,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1622, {	-- Twin Val'kyr
+					-- #if WRATH
+					dungeonEncounterID = 641,	-- Val'kyr Twins
+					-- #else
+					dungeonEncounterID = 1089,	-- Val'kyr Twins
+					-- #endif
+					-- #if RETAIL
+					journalEncounterID = 1622,	-- Twin Val'kyr
+					-- #endif
 					crs = {
 						34496,	-- Eydis Darkbane
 						34497,	-- Fjola Lightbane
@@ -1548,6 +1592,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				e(1623, {	-- Anub'arak
+					-- #if WRATH
+					dungeonEncounterID = 645,	-- Anub'arak
+					-- #else
+					dungeonEncounterID = 1085,	-- Anub'arak
+					-- #endif
+					-- #if RETAIL
+					journalEncounterID = 1623,	-- Anub'arak
+					-- #endif
 					crs = { 34564 },	-- Anub'arak
 					groups = {
 						ach(3800),	-- The Traitor King (10 player)

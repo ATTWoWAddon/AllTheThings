@@ -169,6 +169,26 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[TALOC] = 2144,	-- Taloc
+	[MOTHER] = 2141,	-- MOTHER
+	[FETID_DEVOURER] = 2128,	-- Fetid Devourer
+	[ZEKVOZ] = 2136,	-- Zek'voz
+	[VECTIS] = 2134,	-- Vectis
+	[ZUL] = 2145,	-- Zul
+	[MYTHRAX] = 2135,	-- Mythrax
+	[GHUUN] = 2122,	-- G'huun
+}
+InstanceHelper.JournalEncounterIDs = {
+	[TALOC] = 2168,	-- Taloc
+	[MOTHER] = 2167,	-- MOTHER
+	[FETID_DEVOURER] = 2146,	-- Fetid Devourer
+	[ZEKVOZ] = 2169,	-- Zek'voz, Herald of N'Zoth
+	[VECTIS] = 2166,	-- Vectis
+	[ZUL] = 2195,	-- Zul, Reborn
+	[MYTHRAX] = 2194,	-- Mythrax the Unraveler
+	[GHUUN] = 2147,	-- G'huun
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -188,6 +208,8 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1031, {	-- Uldir
+		gameMapID = 1861,	-- Uldir
+		journalInstanceID = 1031,	-- Uldir
 		timeline = { ADDED_8_0_1 },
 		maps = {
 			1148,	-- Ruin's Descent
@@ -477,6 +499,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.BFA, {
 	inst(1031, {	-- Uldir
+		-- journalInstanceID = 1031, gameMapID = 1861,	-- Uldir (inherited from the main declaration)
 		timeline = { ADDED_8_0_1 },
 		groups = {
 			q(53269),	-- killed Taloc the Corrupted in LFR

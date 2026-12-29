@@ -2,6 +2,7 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(78790, {	-- Barrow Deeps
+	gameMapID = 3052,	-- The Barrow Deeps (ATT key 78790, areas 16871 and 17180)
 	--lore = "",
 	icon = 409547,
 	zoneTextAreaIDs = {
@@ -25,120 +26,153 @@ instanceroot(78790, {	-- Barrow Deeps
 
 		}),
 		n(259904, {	-- Elder Tangleclaw
-			i(278669),	-- Blackmaw Chopper
-			i(277175),	-- Corrupted Tangleclaw Shard
-			i(278960),	-- Crown of the Blackmaw
-			i(278961),	-- Earthshaker Sabatons
-			i(278958),	-- Greatbear Legguards
-			i(278947),	-- Hands of the Ancestors
-			i(278962),	-- Omenfur Pelt
-			i(278959),	-- Skyhowl Spaulder
-			i(278668),	-- The Tangleclaw
-			i(278963),	-- Totem of Elders
-			i(279497),	-- Warbelt of the Wildlord
+			dungeonEncounterID = 3486,	-- Elder Tangleclaw
+			groups = {
+				i(278669),	-- Blackmaw Chopper
+				i(277175),	-- Corrupted Tangleclaw Shard
+				i(278960),	-- Crown of the Blackmaw
+				i(278961),	-- Earthshaker Sabatons
+				i(278958),	-- Greatbear Legguards
+				i(278947),	-- Hands of the Ancestors
+				i(278962),	-- Omenfur Pelt
+				i(278959),	-- Skyhowl Spaulder
+				i(278668),	-- The Tangleclaw
+				i(278963),	-- Totem of Elders
+				i(279497),	-- Warbelt of the Wildlord
+			},
 		}),
 		n(259902, {	-- Khalith the Dreadspinner
-			i(279496),	-- Broodweaver's Sabatons
-			i(277174),	-- Corrupted Dreadspinner Shard
-			i(278934),	-- Dreadspun Legwraps
-			i(278664),	-- Gallowsbough
-			i(278942),	-- Gravesilk Mantle
-			i(278936),	-- Mask of the Dreadmother
-			i(278935),	-- Scarletfang Vest
-			i(278939),	-- The Hanging Thread
-			i(278660),	-- Twin Fang Mantle
-			i(278938),	-- Venomclasp Gauntlets
-			i(278659),	-- Webwoven Sash
+			dungeonEncounterID = 3489,	-- Khalith the Dreadspinner
+			groups = {
+				i(279496),	-- Broodweaver's Sabatons
+				i(277174),	-- Corrupted Dreadspinner Shard
+				i(278934),	-- Dreadspun Legwraps
+				i(278664),	-- Gallowsbough
+				i(278942),	-- Gravesilk Mantle
+				i(278936),	-- Mask of the Dreadmother
+				i(278935),	-- Scarletfang Vest
+				i(278939),	-- The Hanging Thread
+				i(278660),	-- Twin Fang Mantle
+				i(278938),	-- Venomclasp Gauntlets
+				i(278659),	-- Webwoven Sash
+			},
 		}),
 		n(259907, {	-- Amethrax
-			i(278663),	-- Cabochon-Stitched Leggings
-			i(277179),	-- Corrupted Amethrax Shard
-			i(278914),	-- Crystalheart Skullcap
-			i(278658),	-- Crystalline Rampart
-			i(278662),	-- Garb of Endless Gleam
-			i(278918),	-- Gemcutter's Grips
-			i(278919),	-- Pulsewalker Boots
-			i(278921),	-- Ring of Violet Diamonds
-			i(278614),	-- Strataspike
-			i(278920),	-- Talusguard Legplates
-			i(279494),	-- Vambraces of Echoing Stone
+			dungeonEncounterID = 3484,	-- Amethrax
+			groups = {
+				i(278663),	-- Cabochon-Stitched Leggings
+				i(277179),	-- Corrupted Amethrax Shard
+				i(278914),	-- Crystalheart Skullcap
+				i(278658),	-- Crystalline Rampart
+				i(278662),	-- Garb of Endless Gleam
+				i(278918),	-- Gemcutter's Grips
+				i(278919),	-- Pulsewalker Boots
+				i(278921),	-- Ring of Violet Diamonds
+				i(278614),	-- Strataspike
+				i(278920),	-- Talusguard Legplates
+				i(279494),	-- Vambraces of Echoing Stone
+			},
 		}),
 		n(259866, {	-- Well of Sorrow
-			i(278931),	-- Breastplate of the Drowned Moon
-			i(277178),	-- Corrupted Sorrowful Shard
-			i(278661),	-- Hexcalibur
-			i(279495),	-- Leggings of Overwhelming Power
-			i(278928),	-- Manaflow Bracers
-			i(278929),	-- Moonmist Mask
-			i(278927),	-- Purified Loop
-			i(278933),	-- Riptide Pendant
-			i(278667),	-- Sorrow's Reflection
-			i(278930),	-- Stillwater Striders
-			i(278932),	-- Undertow Legplates
+			dungeonEncounterID = 3483,	-- Well of Sorrow
+			groups = {
+				i(278931),	-- Breastplate of the Drowned Moon
+				i(277178),	-- Corrupted Sorrowful Shard
+				i(278661),	-- Hexcalibur
+				i(279495),	-- Leggings of Overwhelming Power
+				i(278928),	-- Manaflow Bracers
+				i(278929),	-- Moonmist Mask
+				i(278927),	-- Purified Loop
+				i(278933),	-- Riptide Pendant
+				i(278667),	-- Sorrow's Reflection
+				i(278930),	-- Stillwater Striders
+				i(278932),	-- Undertow Legplates
+			},
 		}),
 		n(259867, {	-- Chillhowl
-			i(278607),	-- Auroral Epaulets
-			i(279493),	-- Chillhowl's Dominion
-			i(277172),	-- Corrupted Chillhowl Shard
-			i(278615),	-- Crown of the Hollow Queen
-			i(278666),	-- Crystalstring Hornbow
-			i(278555),	-- Deepscar Knucklebreaker
-			i(278657),	-- Deepwell Armguards
-			i(18204),	-- Eskhandar's Pelt
-			i(278611),	-- Legguards of Bitter Cold
-			i(278656),	-- Snowrunners
-			i(278616),	-- Winterhide Cinch
+			dungeonEncounterID = 3491,	-- Chillhowl
+			groups = {
+				i(278607),	-- Auroral Epaulets
+				i(279493),	-- Chillhowl's Dominion
+				i(277172),	-- Corrupted Chillhowl Shard
+				i(278615),	-- Crown of the Hollow Queen
+				i(278666),	-- Crystalstring Hornbow
+				i(278555),	-- Deepscar Knucklebreaker
+				i(278657),	-- Deepwell Armguards
+				i(18204),	-- Eskhandar's Pelt
+				i(278611),	-- Legguards of Bitter Cold
+				i(278656),	-- Snowrunners
+				i(278616),	-- Winterhide Cinch
+			},
 		}),
 		n(259911, {	-- Del'lynar Songwood
-			i(278940),	-- Circlet of Preserved Moments
+			dungeonEncounterID = 3487,	-- Del'lynar Songwood
+			groups = {
+				i(278940),	-- Circlet of Preserved Moments
+			},
 		}),
 		o(665113, {	-- Del'lynar's Effects
-			i(278943),	-- Bracers of Elsewhere
-			i(278937),	-- Flickerstep Treads
-			i(278971),	-- Gloves of Distant Self
-			i(278975),	-- Inverted Stopwatch
-			i(279499),	-- Paradox Band
-			i(278671),	-- Parallax
-			i(278665),	-- Riftbite
-			i(278941),	-- Songwood Grasps
-			i(278945),	-- The Uncertain Circle
+			dungeonEncounterID = 3487,	-- Del'lynar Songwood
+			groups = {
+				i(278943),	-- Bracers of Elsewhere
+				i(278937),	-- Flickerstep Treads
+				i(278971),	-- Gloves of Distant Self
+				i(278975),	-- Inverted Stopwatch
+				i(279499),	-- Paradox Band
+				i(278671),	-- Parallax
+				i(278665),	-- Riftbite
+				i(278941),	-- Songwood Grasps
+				i(278945),	-- The Uncertain Circle
+			},
 		}),
 		n(259905, {	-- Ravus
-			i(279036),	-- Corrupted Gloves of the Harbinger
-			i(279035),	-- Corrupted Gloves of the Sentinel
-			i(279034),	-- Corrupted Gloves of the Warden
+			dungeonEncounterID = 3485,	-- Torment of the Sayaad
+			groups = {
+				i(279036),	-- Corrupted Gloves of the Harbinger
+				i(279035),	-- Corrupted Gloves of the Sentinel
+				i(279034),	-- Corrupted Gloves of the Warden
+			},
 		}),
 		n(259906, {	-- Darlissa
-			i(278964),	-- Darlissa's Embrace
-			i(278670),	-- Edge of Obsession
-			i(278966),	-- Footpads of Secret Trysts
-			i(278969),	-- Idol of Primal Attraction
-			i(278967),	-- Kilt of Eternal Devotion
-			i(279498),	-- Locket of Forbidden Love
-			i(278965),	-- Lover's Guile
-			i(278968),	-- Mantle of Desire
-			i(278556),	-- Sayaadstep Sandals
-			i(278916),	-- Waistguard of Hidden Splendor
+			dungeonEncounterID = 3485,	-- Torment of the Sayaad
+			groups = {
+				i(278964),	-- Darlissa's Embrace
+				i(278670),	-- Edge of Obsession
+				i(278966),	-- Footpads of Secret Trysts
+				i(278969),	-- Idol of Primal Attraction
+				i(278967),	-- Kilt of Eternal Devotion
+				i(279498),	-- Locket of Forbidden Love
+				i(278965),	-- Lover's Guile
+				i(278968),	-- Mantle of Desire
+				i(278556),	-- Sayaadstep Sandals
+				i(278916),	-- Waistguard of Hidden Splendor
+			},
 		}),
 		n(259913, {	-- Umbrinoth
-			i(278951),	-- Darklash Girdle
-			i(278986),	-- Defiance Waistcord
-			i(278926),	-- Fallen World Girdle
-			i(278988),	-- Legionmaster's Handgrips
-			i(278970),	-- Legwraps of Gathering Flame
-			i(278973),	-- Warhide Vest
+			dungeonEncounterID = 3488,	-- Umbrinoth
+			groups = {
+				i(278951),	-- Darklash Girdle
+				i(278986),	-- Defiance Waistcord
+				i(278926),	-- Fallen World Girdle
+				i(278988),	-- Legionmaster's Handgrips
+				i(278970),	-- Legwraps of Gathering Flame
+				i(278973),	-- Warhide Vest
+			},
 		}),
 		o(651023, {	-- Cache of the Warden
-			i(278957),	-- Buriza-Do Kyanon
-			i(279039),	-- Corrupted Leggings of the Harbinger
-			i(279038),	-- Corrupted Leggings of the Sentinel
-			i(279037),	-- Corrupted Leggings of the Warden
-			i(278976),	-- Footpads of Final Judgment
-			i(278980),	-- Hunter's Trophy
-			i(278977),	-- Nightwarden Bindings
-			i(278981),	-- Signet of Darkhallow
-			i(269027),	-- Sonya's Darkened Glaive
-			i(278979),	-- Warden's Resolve
+			dungeonEncounterID = 3490,	-- Sonya Darkhallow
+			groups = {
+				i(278957),	-- Buriza-Do Kyanon
+				i(279039),	-- Corrupted Leggings of the Harbinger
+				i(279038),	-- Corrupted Leggings of the Sentinel
+				i(279037),	-- Corrupted Leggings of the Warden
+				i(278976),	-- Footpads of Final Judgment
+				i(278980),	-- Hunter's Trophy
+				i(278977),	-- Nightwarden Bindings
+				i(278981),	-- Signet of Darkhallow
+				i(269027),	-- Sonya's Darkened Glaive
+				i(278979),	-- Warden's Resolve
+			},
 		}),
 		n(ZONE_DROPS, {
 			i(278991, {	-- Ancient Verdict

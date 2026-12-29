@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(233, {	-- Razorfen Downs
+	gameMapID = 129,	-- Razorfen Downs
 	lore = "Crafted from the same mighty vines as Razorfen Kraul, Razorfen Downs is the traditional capital city of the quillboar race. The sprawling, thorn-ridden labyrinth houses a veritable army of loyal quillboar as well as their high priests - the Death's Head tribe. Recently, however, a looming shadow has fallen over the crude den. Agents of the undead Scourge - led by the lich, Amnennar the Coldbringer - have taken control over the quillboar race and turned the maze of thorns into a bastion of undead might. Now the quillboar fight a desperate battle to reclaim their beloved city before Amnennar spreads his control across the Barrens.",
 	zoneTextAreaID = 722,	-- Razorfen Downs
 	mapID = RAZORFEN_DOWNS,
@@ -118,6 +119,7 @@ instanceroot(233, {	-- Razorfen Downs
 			description = "This is a rare that is not always present.",
 		}),
 		n(7355, {	-- Tuten'kash
+			dungeonEncounterID = 2780,	-- Tuten'kash
 			groups = {
 				applyclassicphase(SOD_PHASE_TWO, i(217293)),	-- Silky Spider Cape
 				i(10776, {	-- Silky Spider Cape
@@ -128,6 +130,7 @@ instanceroot(233, {	-- Razorfen Downs
 			},
 		}),
 		n(7356, {	-- Plaguemaw the Rotting
+			dungeonEncounterID = 2781,	-- Plaguemaw the Rotting
 			sourceQuests = {
 				3525,	-- Extinguishing the Idol (Before Cataclysm)
 			},
@@ -143,6 +146,7 @@ instanceroot(233, {	-- Razorfen Downs
 			},
 		}),
 		n(7357, {	-- Mordresh Fire Eye
+			dungeonEncounterID = 2782,	-- Mordresh Fire Eye
 			groups = {
 				applyclassicphase(SOD_PHASE_TWO, i(217291)),	-- Mordresh's Lifeless Skull
 				applyclassicphase(SOD_PHASE_TWO, i(217290)),	-- Glowing Eye of Mordresh
@@ -159,12 +163,14 @@ instanceroot(233, {	-- Razorfen Downs
 			},
 		}),
 		n(8567, {	-- Glutton
+			dungeonEncounterID = 2784,	-- Glutton
 			groups = {
 				i(10772),	-- Glutton's Cleaver
 				i(10774),	-- Fleshhide Shoulders
 			},
 		}),
 		n(7354, {	-- Ragglesnout
+			dungeonEncounterID = 2783,	-- Ragglesnout
 			description = "This is a rare spawn that is not always present.",
 			groups = {
 				i(10758),	-- X'caliboar
@@ -173,6 +179,7 @@ instanceroot(233, {	-- Razorfen Downs
 			},
 		}),
 		n(7358, {	-- Amnennar the Coldbringer
+			dungeonEncounterID = 2785,	-- Amnennar the Coldbringer
 			groups = {
 				ach(636),	-- Razorfen Downs
 				i(10420),	-- Skull of the Coldbringer

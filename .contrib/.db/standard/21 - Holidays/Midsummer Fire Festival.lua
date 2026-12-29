@@ -527,6 +527,9 @@ local MERCHANT_GROUPS = {
 
 root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE_FESTIVAL_HEADER, {
 	n(25740, {	-- Ahune
+		-- #if RETAIL
+		dungeonEncounterID = 3317,	-- The Frost Lord
+		-- #endif
 		description =
 			-- #if AFTER WRATH
 			"You can loot one satchel per character per day by queueing for 'The Frost Lord Ahune' via the Dungeon Finder.",

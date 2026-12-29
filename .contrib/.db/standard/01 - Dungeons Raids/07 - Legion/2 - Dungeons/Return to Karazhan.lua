@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(860, {	-- Return to Karazhan
+		gameMapID = 1651,	-- Return to Karazhan
+		journalInstanceID = 860,	-- Return to Karazhan
 		coord = { 46.7, 70.1, DEADWIND_PASS },
 		timeline = { ADDED_7_1_0 },
 		maps = {
@@ -357,6 +359,8 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			})),
 			d(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS, {
 				e(1837, {	-- Moroes
+					dungeonEncounterID = 1961,	-- Moroes
+					journalEncounterID = 1837,	-- Moroes
 					creatureID = 114312,	-- Moroes
 					groups = {
 						i(138797),	-- Illusion: Mongoose (ILLUSION!)
@@ -366,10 +370,14 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1817, {	-- Shade of Medivh
+					dungeonEncounterID = 1965,	-- Shade of Medivh
+					journalEncounterID = 1817,	-- Shade of Medivh
 					creatureID = 114350,	-- Shade of Medivh
 					groups = { i(138798) },	-- Illusion: Sunfire (ILLUSION!)
 				}),
 				e(1838, {	-- Viz'aduum the Watcher
+					dungeonEncounterID = 2017,	-- Viz'aduum the Watcher
+					journalEncounterID = 1838,	-- Viz'aduum the Watcher
 					creatureID = 114790,	-- Viz'aduum the Watcher
 					groups = {
 						ach(11929),	-- Heroic: Return to Karazhan
@@ -384,6 +392,8 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.HEROIC, {
 				e(1820, {	-- Opera Hall: Wikket
+					dungeonEncounterID = 1957,	-- Opera Hall
+					journalEncounterID = 1820,	-- Opera Hall: Wikket
 					crs = {
 						114339,	-- Barnes <The Stage Manager>
 						114284,	-- Elfyra
@@ -404,6 +414,8 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1826, {	-- Opera Hall: Westfall Story
+					dungeonEncounterID = 1957,	-- Opera Hall
+					journalEncounterID = 1826,	-- Opera Hall: Westfall Story
 					crs = {
 						114339,	-- Barnes <The Stage Manager>
 						114260,	-- Mrrgria
@@ -422,6 +434,8 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1827, {	-- Opera Hall: Beautiful Beast
+					dungeonEncounterID = 1957,	-- Opera Hall
+					journalEncounterID = 1827,	-- Opera Hall: Beautiful Beast
 					crs = {
 						114339,	-- Barnes <The Stage Manager>
 						114328,	-- Coggleston
@@ -442,6 +456,8 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1825, {	-- Maiden of Virtue
+					dungeonEncounterID = 1954,	-- Maiden of Virtue
+					journalEncounterID = 1825,	-- Maiden of Virtue
 					creatureID = 113971,	-- Maiden of Virtue
 					groups = {
 						i(142138),	-- Confiscated Manacles
@@ -455,6 +471,8 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1835, {	-- Attumen the Huntsman
+					dungeonEncounterID = 1960,	-- Attumen the Huntsman
+					journalEncounterID = 1835,	-- Attumen the Huntsman
 					crs = {
 						114262,	-- Attumen the Huntsman
 						114264,	-- Midnight
@@ -485,6 +503,8 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1836, {	-- The Curator
+					dungeonEncounterID = 1964,	-- The Curator
+					journalEncounterID = 1836,	-- The Curator
 					creatureID = 114247,	-- The Curator
 					groups = {
 						i(142130),	-- Bite-Marked Wristplates
@@ -514,6 +534,8 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				e(1818, {	-- Mana Devourer
+					dungeonEncounterID = 1959,	-- Mana Devourer
+					journalEncounterID = 1818,	-- Mana Devourer
 					creatureID = 114252,	-- Mana Devourer
 					groups = {
 						i(142162),	-- Fluctuating Energy
@@ -688,6 +710,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					},
 				}),
 				n(114895, {	-- Nightbane
+					dungeonEncounterID = 2031,	-- Nightbane
 					description = "In order to summon Nightbane, you must find Soul Fragments scattered throughout Karazhan.\n\n1. Go to Opera and complete the encounter. Click the fragment in the audience.\n\n2. Head towards Maiden. Click the fragment in the room just before the boss.\n\n3. Go to Moroes and complete the encounter. Click the fragment behind the table. Pick up the key that appears on the ground after Moroes dies.\n\n4. Go to the spider room (the far top-right corner of Servant's Quarters) and click the fragment.\n\n5. Go to Curator, complete the encounter, and click the fragment.\n\nRun down to where Nightbane was summoned in the Burning Crusade days. Medivh will be there.\n\nTalk to Medivh.\n",
 					cr = 115038,	-- Image of Medivh
 					groups = {
@@ -781,6 +804,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.LEGION, {
 	inst(860, {
+		-- journalInstanceID = 860, gameMapID = 1651,	-- Return to Karazhan (inherited from the main declaration)
 		timeline = { ADDED_7_1_0 },
 		groups = {
 			q(45393),	-- Moroes cutscene

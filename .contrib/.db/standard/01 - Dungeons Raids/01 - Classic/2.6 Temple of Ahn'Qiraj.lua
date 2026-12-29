@@ -32,6 +32,10 @@ SILITHID_ROYALTY_SHARED_DROPS = createHeader({
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE, {
 	inst(744, {	-- Temple of Ahn'Qiraj
+		gameMapID = 531,	-- Temple of Ahn'Qiraj
+		-- #if RETAIL
+		journalInstanceID = 744,	-- Temple of Ahn'Qiraj
+		-- #endif
 		lore = "Dark whispers ride on the winds of Silithus desert. An old god stirs in his wretched lair and the entire world shall soon be the target of his wrath.\n\nAfter thousands of years of slumber, the old god, C'thun has awakened and is quickly regenerating his power. Once he has reached full potential nothing will be able to stop him. The dragons that so humbly sacrificed themselves so long ago to imprison C'thun are weakened or enslaved in the temple, so the charge of protecting the land falls to other heroes.\n\nHeroes must enter Temple of Ahn'Qiraj, challenge C'thun's most wicked servants, and slay a god. The road will not be easy and it is wrought with peril at every turn. Will the heroes turn back now or face C'thun in his mighty lair and put an end to him once and for all?",
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 3428,	-- Ahn'Qiraj
@@ -1605,6 +1609,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1543, {	-- The Prophet Skeram
+				dungeonEncounterID = 709,	-- The Prophet Skeram
+				-- #if RETAIL
+				journalEncounterID = 1543,	-- The Prophet Skeram
+				-- #endif
 				creatureID = 15263,
 				groups = {
 					i(22222),	-- Plans: Thick Obsidian Breastplate (RECIPE!)
@@ -1628,6 +1636,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 			}),
 			-- #if AFTER LEGION
 			e(1547, {	-- Silithid Royalty
+				dungeonEncounterID = 710,	-- Silithid Royalty
+				-- #if RETAIL
+				journalEncounterID = 1547,	-- Silithid Royalty
+				-- #endif
 				description = "This can be a fairly -buggy- encounter if you don't do it right. Kill 1 boss at a time and allow it to get consumed. Then kill the next one and allow it to also get consumed. The last boss you leave alive determines the loot that can drop.",
 				groups = {
 			-- #endif
@@ -1661,6 +1673,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						},
 					}),
 					n(15511, {	-- Lord Kri
+						-- All nine Mists battles on map 531 list difficulty 3 while the raid uses 9.
+						-- DBM and BigWigs match the members of 710 and 715. Keep each NPC's own loot.
+						-- #if BEFORE WOD
+						dungeonEncounterID = 710,	-- Silithid Royalty
+						-- #endif
 						description = "Killing this boss last can drop the following items.",
 						groups = {
 							i(21603),	-- Wand of Qiraji Nobility
@@ -1670,6 +1687,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						},
 					}),
 					n(15543, {	-- Princess Yauj
+						-- #if BEFORE WOD
+						dungeonEncounterID = 710,	-- Silithid Royalty
+						-- #endif
 						description = "Killing this boss last can drop the following items.",
 						groups = {
 							i(21683),	-- Mantle of the Desert Crusade
@@ -1680,6 +1700,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 						},
 					}),
 					n(15544, {	-- Vem
+						-- #if BEFORE WOD
+						dungeonEncounterID = 710,	-- Silithid Royalty
+						-- #endif
 						description = "Killing this boss last can drop the following items.",
 						groups = {
 							i(21690),	-- Angelista's Charm
@@ -1693,6 +1716,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 			}),
 			-- #endif
 			e(1544, {	-- Battleguard Sartura
+				dungeonEncounterID = 711,	-- Battleguard Sartura
+				-- #if RETAIL
+				journalEncounterID = 1544,	-- Battleguard Sartura
+				-- #endif
 				creatureID = 15516,
 				groups = {
 					i(21673),	-- Silithid Claw
@@ -1711,6 +1738,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1545, {	-- Fankriss the Unyielding
+				dungeonEncounterID = 712,	-- Fankriss the Unyielding
+				-- #if RETAIL
+				journalEncounterID = 1545,	-- Fankriss the Unyielding
+				-- #endif
 				creatureID = 15510,
 				groups = {
 					i(21635),	-- Barb of the Sand Reaver
@@ -1733,6 +1764,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1548, {	-- Viscidus
+				dungeonEncounterID = 713,	-- Viscidus
+				-- #if RETAIL
+				journalEncounterID = 1548,	-- Viscidus
+				-- #endif
 				description =
 					-- #if BEFORE CATA
 					"This boss requires 200 frost hits to freeze. Once frozen, you need 75 melee hits to shatter him. Equipping barov peasant caller trinket and using it after boss freezes will help to do this.",
@@ -1758,6 +1793,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1546, {	-- Princess Huhuran
+				dungeonEncounterID = 714,	-- Princess Huhuran
+				-- #if RETAIL
+				journalEncounterID = 1546,	-- Princess Huhuran
+				-- #endif
 				creatureID = 15509,
 				groups = {
 					i(20928),	-- Qiraji Bindings of Command
@@ -1772,35 +1811,55 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 			}),
 			-- #if AFTER LEGION
 			e(1549, {	-- The Twin Emperors
+				dungeonEncounterID = 715,	-- Twin Emperors
+				-- #if RETAIL
+				journalEncounterID = 1549,	-- The Twin Emperors
+				-- #endif
+				groups = {
 			-- #endif
 				n(15276, {	-- Emperor Vek'lor
-					i(20735),	-- Formula: Enchant Cloak - Subtlety (RECIPE!)
-					i(20930),	-- Vek'lor's Diadem
-					i(21597),	-- Royal Scepter of Vek'lor
-					i(21602),	-- Qiraji Execution Bracers
-					i(21599),	-- Vek'lor's Gloves of Devastation
-					i(21598),	-- Royal Qiraji Belt
-					i(21600),	-- Boots of Epiphany
-					i(21601),	-- Ring of Emperor Vek'lor
-					i(93040, {	-- Anubisath Idol (PET!)
-						timeline = { ADDED_5_1_0 },
-					}),
+					-- #if BEFORE WOD
+					dungeonEncounterID = 715,	-- Twin Emperors
+					-- #endif
+					groups = {
+						i(20735),	-- Formula: Enchant Cloak - Subtlety (RECIPE!)
+						i(20930),	-- Vek'lor's Diadem
+						i(21597),	-- Royal Scepter of Vek'lor
+						i(21602),	-- Qiraji Execution Bracers
+						i(21599),	-- Vek'lor's Gloves of Devastation
+						i(21598),	-- Royal Qiraji Belt
+						i(21600),	-- Boots of Epiphany
+						i(21601),	-- Ring of Emperor Vek'lor
+						i(93040, {	-- Anubisath Idol (PET!)
+							timeline = { ADDED_5_1_0 },
+						}),
+					},
 				}),
 				n(15275, {	-- Emperor Vek'nilash
-					i(20726),	-- Formula: Enchant Gloves - Threat (RECIPE!)
-					i(20926),	-- Vek'nilash's Circlet
-					i(21679),	-- Kalimdor's Revenge
-					i(21608),	-- Amulet of Vek'nilash
-					i(21604),	-- Bracelets of Royal Redemption
-					i(21605),	-- Gloves of the Hidden Temple
-					i(21606),	-- Belt of the Fallen Emperor
-					i(21607),	-- Grasp of the Fallen Emperor
-					i(21609),	-- Regenerating Belt of Vek'nilash
+					-- #if BEFORE WOD
+					dungeonEncounterID = 715,	-- Twin Emperors
+					-- #endif
+					groups = {
+						i(20726),	-- Formula: Enchant Gloves - Threat (RECIPE!)
+						i(20926),	-- Vek'nilash's Circlet
+						i(21679),	-- Kalimdor's Revenge
+						i(21608),	-- Amulet of Vek'nilash
+						i(21604),	-- Bracelets of Royal Redemption
+						i(21605),	-- Gloves of the Hidden Temple
+						i(21606),	-- Belt of the Fallen Emperor
+						i(21607),	-- Grasp of the Fallen Emperor
+						i(21609),	-- Regenerating Belt of Vek'nilash
+					},
 				}),
 			-- #if AFTER LEGION
+				},
 			}),
 			-- #endif
 			e(1550, {	-- Ouro
+				dungeonEncounterID = 716,	-- Ouro
+				-- #if RETAIL
+				journalEncounterID = 1550,	-- Ouro
+				-- #endif
 				creatureID = 15517,
 				groups = {
 					i(20927),	-- Ouro's Intact Hide
@@ -1817,6 +1876,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_FIVE,
 				},
 			}),
 			e(1551, {	-- C'Thun
+				dungeonEncounterID = 717,	-- C'thun
+				-- #if RETAIL
+				journalEncounterID = 1551,	-- C'Thun
+				-- #endif
 				creatureID = 15727,
 				groups = {
 					ach(687),	-- Temple of Ahn'Qiraj

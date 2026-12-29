@@ -4,8 +4,11 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(234, {	-- Razorfen Kraul
+		gameMapID = 47,	-- Razorfen Kraul
 		-- #if BEFORE MOP
 		lore = "Ten thousand years ago - during the War of the Ancients, the mighty demigod, Agamaggan, came forth to battle the Burning Legion. Though the colossal boar fell in combat, his actions helped save Azeroth from ruin. Yet over time, in the areas where his blood fell, massive thorn-ridden vines sprouted from the earth.\n\nThe quillboar - believed to be the mortal offspring of the mighty god, came to occupy these regions and hold them sacred. The heart of these thorn-colonies was known as the Razorfen. The great mass of Razorfen Kraul was conquered by the old crone, Charlga Razorflank. Under her rule, the shamanistic quillboar stage attacks on rival tribes as well as Horde villages. Some speculate that Charlga has even been negotiating with agents of the Scourge - aligning her unsuspecting tribe with the ranks of the Undead for some insidious purpose.",
+		-- #else
+		journalInstanceID = 234,	-- Razorfen Kraul
 		-- #endif
 		zoneTextAreaID = 491,	-- Razorfen Kraul
 		mapID = RAZORFEN_KRAUL,
@@ -326,6 +329,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(6168, {	-- Roogug
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2773,	-- Roogug
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 438,	-- Roogug
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 4.0.3
 				description = "Warriors will need to kill this boss for their racial armor quest. If you are the leader of the group, don't be surprised if they ask to kill this boss first.",
@@ -337,12 +345,28 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			}),
 			n(4424, {	-- Aggem Thorncurse <Death's Head Prophet>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2774,	-- Aggem Thorncurse
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 439,	-- Aggem Thorncurse
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 439,	-- Aggem Thorncurse
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(6681),	-- Thornspike
 				},
 			}),
 			n(4428, {	-- Death Speaker Jargba <Death's Head Captain>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2775,	-- Death Speaker Jargba
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 440,	-- Death Speaker Jargba
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 438,	-- Death Speaker Jargba
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(2816),	-- Death Speaker Scepter
@@ -351,6 +375,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(896, {	-- Hunter Bonetusk
+				dungeonEncounterID = 1656,	-- Hunter Bonetusk
+				-- #if RETAIL
+				journalEncounterID = 896,	-- Hunter Bonetusk
+				-- #endif
 				creatureID = 75001,	-- Hunter Bonetusk
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -364,6 +392,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(895, {	-- Roogug
+				dungeonEncounterID = 438,	-- Roogug
+				-- #if RETAIL
+				journalEncounterID = 895,	-- Roogug
+				-- #endif
 				creatureID = 74948,	-- Roogug
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -378,12 +410,23 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(4438, {	-- Razorfen Spearhide
+				-- #if MOP
+				journalEncounterID = 440,	-- Overlord Ramtusk. The guide lists Spearhide's Armor Piercer under Ramtusk.
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(6679),	-- Armor Piercer
 				},
 			}),
 			n(4420, {	-- Overlord Ramtusk
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2776,	-- Overlord Ramtusk
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 441,	-- Overlord Ramtusk
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 440,	-- Overlord Ramtusk
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(6687),	-- Corpsemaker
@@ -391,6 +434,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(899, {	-- Warlord Ramtusk
+				dungeonEncounterID = 1659,	-- Warlord Ramtusk
+				-- #if RETAIL
+				journalEncounterID = 899,	-- Warlord Ramtusk
+				-- #endif
 				creatureID = 74462,	-- Warlord Ramtusk
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -426,6 +473,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			n(4422, {	-- Agathelos the Raging
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2777,	-- Agathelos the Raging
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 883,	-- Agathelos the Raging
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 441,	-- Agathelos the Raging
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(6691),	-- Swinetusk Shank
@@ -433,7 +488,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(900, {	-- Groyat, the Blind Hunter
-				creatureID = 4425,	-- Groyat, the Blind Hunter
+				dungeonEncounterID = 1660,	-- Groyat, the Blind Hunter
+				-- #if RETAIL
+				journalEncounterID = 900,	-- Groyat, the Blind Hunter
+				-- #endif
+				creatureID = 75247,	-- Groyat, the Blind Hunter
 				timeline = { ADDED_6_0_2 },
 				groups = {
 					i(6696),	-- Nightstalker Bow
@@ -472,6 +531,18 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(901, {	-- Charlga Razorflank
+				-- #if CLASSIC
+				dungeonEncounterID = 2778,	-- Charlga Razorflank
+				-- #elseif RETAIL
+				dungeonEncounterID = 1661,	-- Charlga Razorflank
+				-- #else
+				dungeonEncounterID = 443,	-- Charlga Razorflank
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 442,	-- Charlga Razorflank before the Warlords revamp
+				-- #elseif RETAIL
+				journalEncounterID = 901,	-- Charlga Razorflank
+				-- #endif
 				creatureID = 4421,	-- Charlga Razorflank
 				groups = {
 					ach(635),	-- Razorfen Kraul
@@ -497,6 +568,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(234, {
+		-- journalInstanceID = 234, gameMapID = 47,	-- Razorfen Kraul (inherited from the main declaration)
 		q(35615),	-- Razorfen Kraul Reward Quest - Normal completion
 	}),
 }));

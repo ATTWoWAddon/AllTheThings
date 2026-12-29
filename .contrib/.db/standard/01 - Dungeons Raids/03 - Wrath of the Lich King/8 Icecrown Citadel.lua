@@ -65,6 +65,10 @@ local PRIMORDIAL_SARONITE = 49908;
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_FOUR, {
 	inst(758, {	-- Icecrown Citadel
+		gameMapID = 631,	-- Icecrown Citadel
+		-- #if RETAIL
+		journalInstanceID = 758,	-- Icecrown Citadel
+		-- #endif
 		lore = "Perched upon the frozen glacier of Icecrown, the Icecrown Citadel rises as the Scourge's greatest fortress. A spire of saronite and ice built around the Frozen Throne itself. Deep within its fissure sits the Lich King, master of the undead, who commands his countless minions from the throne that once held the spirit of Ner'zhul. It is the last bastion of his power, and the final hurdle for those who would see the Scourge ended.",
 		mapID = ICECROWN_CITADEL,
 		coord = { 53.7, 87.0, ICECROWN },
@@ -1275,6 +1279,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 			d(DIFFICULTY.LEGACY_RAID.MULTI.NORMAL_HEROIC, {
 				n(STORMING_THE_CITADEL, {
 					e(1624, {	-- Lord Marrowgar
+						-- #if WRATH
+						dungeonEncounterID = 845,	-- Lord Marrowgar
+						-- #else
+						dungeonEncounterID = 1101,	-- Lord Marrowgar
+						-- #endif
+						-- #if RETAIL
+						journalEncounterID = 1624,	-- Lord Marrowgar
+						-- #endif
 						creatureID = 36612,	-- Lord Marrowgar
 						groups = {
 							i(142094, {	-- Boneshard (PET!)
@@ -1283,6 +1295,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1628, {	-- Deathbringer Saurfang
+						-- #if WRATH
+						dungeonEncounterID = 848,	-- Deathbringer Saurfang
+						-- #else
+						dungeonEncounterID = 1096,	-- Deathbringer Saurfang
+						-- #endif
+						-- #if RETAIL
+						journalEncounterID = 1628,	-- Deathbringer Saurfang
+						-- #endif
 						creatureID = 37813,	-- Deathbringer Saurfang
 						groups = {
 							i(142095, {	-- Blood Boil (PET!)
@@ -1304,6 +1324,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 				}),
 				n(THE_PLAGUEWORKS, {
 					e(1631, {	-- Professor Putricide
+						-- #if WRATH
+						dungeonEncounterID = 851,	-- Professor Putricide
+						-- #else
+						dungeonEncounterID = 1102,	-- Professor Putricide
+						-- #endif
+						-- #if RETAIL
+						journalEncounterID = 1631,	-- Professor Putricide
+						-- #endif
 						creatureID = 36678,	-- Professor Putricide
 						groups = {
 							i(142096, {	-- Blightbreath (PET!)
@@ -1314,6 +1342,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 				}),
 				n(THE_FROSTWING_HALLS, {
 					e(1635, {	-- Sindragosa
+						-- #if WRATH
+						dungeonEncounterID = 855,	-- Sindragosa
+						-- #else
+						dungeonEncounterID = 1105,	-- Sindragosa
+						-- #endif
+						-- #if RETAIL
+						journalEncounterID = 1635,	-- Sindragosa
+						-- #endif
 						creatureID = 36853,	-- Sindragosa
 						groups = {
 							i(142097, {	-- Soulbroken Whelpling (PET!)
@@ -1322,6 +1358,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1636, {	-- The Lich King
+						-- #if WRATH
+						dungeonEncounterID = 856,	-- The Lich King
+						-- #else
+						dungeonEncounterID = 1106,	-- The Lich King
+						-- #endif
+						-- #if RETAIL
+						journalEncounterID = 1636,	-- The Lich King
+						-- #endif
 						creatureID = 36597,	-- The Lich King
 						groups = {
 							i(138955, {	-- Illusion: Rune of Razorice (ILLUSION!)
@@ -1377,6 +1421,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1625, {	-- Lady Deathwhisper
+						-- #if WRATH
+						dungeonEncounterID = 846,	-- Lady Deathwhisper
+						-- #else
+						dungeonEncounterID = 1100,	-- Lady Deathwhisper
+						-- #endif
+						-- #if RETAIL
+						journalEncounterID = 1625,	-- Lady Deathwhisper
+						-- #endif
 						creatureID = 36855,	-- Lady Deathwhisper
 						groups = {
 							ach(4535),	-- Full House (10 player)
@@ -1395,6 +1447,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1626, {	-- Icecrown Gunship Battle [High Overlord Saurfang (A) / Muradin Bronzebeard (H)]
+						-- #if WRATH
+						dungeonEncounterID = 847,	-- Icecrown Gunship Battle
+						-- #else
+						dungeonEncounterID = 1099,	-- Icecrown Gunship Battle
+						-- #endif
+						-- #if RETAIL
+						journalEncounterID = 1626,	-- Icecrown Gunship Battle
+						-- #endif
 						-- This is a smart header that will change itself to the faction specific version on initial load.
 						providers = {
 							{ "o", 201873 },	-- Gunship Armory (A)
@@ -1460,6 +1520,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						}),
 					}),
 					e(1629, {	-- Festergut
+						-- #if WRATH
+						dungeonEncounterID = 849,	-- Festergut
+						-- #else
+						dungeonEncounterID = 1097,	-- Festergut
+						-- #endif
+						-- #if RETAIL
+						journalEncounterID = 1629,	-- Festergut
+						-- #endif
 						creatureID = 36626,	-- Festergut
 						groups = {
 							ach(4577),	-- Flu Shot Shortage (10 player)
@@ -1481,6 +1549,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1630, {	-- Rotface
+						-- #if WRATH
+						dungeonEncounterID = 850,	-- Rotface
+						-- #else
+						dungeonEncounterID = 1104,	-- Rotface
+						-- #endif
+						-- #if RETAIL
+						journalEncounterID = 1630,	-- Rotface
+						-- #endif
 						creatureID = 36627,	-- Rotface
 						groups = {
 							ach(4538),	-- Dances with Oozes (10 player)
@@ -1526,6 +1602,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						}),
 					}),
 					e(1632, {	-- Blood Prince Council
+						-- #if WRATH
+						dungeonEncounterID = 852,	-- Blood Council
+						-- #else
+						dungeonEncounterID = 1095,	-- Blood Council
+						-- #endif
+						-- #if RETAIL
+						journalEncounterID = 1632,	-- Blood Prince Council
+						-- #endif
 						crs = {
 							37972,	-- Prince Keleseth
 							37973,	-- Prince Taldaram
@@ -1548,6 +1632,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						},
 					}),
 					e(1633, {	-- Blood-Queen Lana'thel
+						-- #if WRATH
+						dungeonEncounterID = 853,	-- Queen Lana'thel
+						-- #else
+						dungeonEncounterID = 1103,	-- Queen Lana'thel
+						-- #endif
+						-- #if RETAIL
+						journalEncounterID = 1633,	-- Blood-Queen Lana'thel
+						-- #endif
 						creatureID = 37955,	-- Blood-Queen Lana'thel
 						groups = {
 							ach(4539, {	-- Once Bitten, Twice Shy (10 player)
@@ -1579,6 +1671,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 						}),
 					}),
 					e(1634, {	-- Valithria Dreamwalker
+						-- #if WRATH
+						dungeonEncounterID = 854,	-- Valithria Dreamwalker
+						-- #else
+						dungeonEncounterID = 1098,	-- Valithria Dreamwalker
+						-- #endif
+						-- #if RETAIL
+						journalEncounterID = 1634,	-- Valithria Dreamwalker
+						-- #endif
 						creatureID = 36789,	-- Valithria Dreamwalker
 						groups = {
 							ach(4579),	-- Portal Jockey (10 player)
@@ -2664,6 +2764,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WRATH, {
 	inst(758, {
+		-- journalInstanceID = 758, gameMapID = 631,	-- Icecrown Citadel (inherited in Retail only)
 		timeline = { ADDED_3_3_0 },
 		groups = {
 			q(24808, {isRepeatable=true}),	-- Tank Ring Flag - doing "A Change of Heart" in ICC and choosing strength ring

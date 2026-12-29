@@ -16,11 +16,27 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[CAPACITUS] = 1932,	-- Mechano-Lord Capacitus
+	[SEPETHREA] = 1930,	-- Nethermancer Sepethrea
+	[PATHALEON] = 1931,	-- Pathaleon the Calculator
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[CAPACITUS] = 563,	-- Mechano-Lord Capacitus
+	[SEPETHREA] = 564,	-- Nethermancer Sepethrea
+	[PATHALEON] = 565,	-- Pathaleon the Calculator
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(258, {	-- The Mechanar
+		gameMapID = 554,	-- The Mechanar
+		-- #if AFTER MOP
+		journalInstanceID = 258,	-- The Mechanar
+		-- #endif
 		lore = "Among the satellites of Tempest Keep, the Mechanar has been chosen by Kael'thas to be a factory to create large amounts of power. Mechano-Lord Capacitus appears to be the one creating it using the naaru-technology found in Tempest Keep, and the power is stored in manacells which piles up into walls and heaps inside the satellite. The large amount of manacells are smuggled by ethereals to the Sunwell where Kael'thas plans to use them to power up the summoning of Kil'jaeden.",
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3849,	-- The Mechanar
@@ -199,10 +215,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 						},
 					}),
 					i(30436, {	-- Jagged Blue Crystal
-						cr = 19218,	-- Gatewatcher Gyro-Kill
+						cr = 19218,	-- Gatewatcher Gyro-Kill (battle 1933, creature reference only)
 					}),
 					i(30437, {	-- Jagged Red Crystal
-						cr = 19710,	-- Gatewatcher Iron-Hand
+						cr = 19710,	-- Gatewatcher Iron-Hand (battle 1934, creature reference only)
 					}),
 					-- #endif
 					i(21906, {	-- Pattern: Arcanoweave Boots (RECIPE!)
@@ -292,6 +308,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(258, {
+		-- journalInstanceID = 258, gameMapID = 554,	-- The Mechanar (inherited from the main declaration)
 		q(35528),	-- The Mechanar Reward Quest - Normal completion
 		q(35529),	-- The Mechanar Reward Quest - Heroic completion
 	}),

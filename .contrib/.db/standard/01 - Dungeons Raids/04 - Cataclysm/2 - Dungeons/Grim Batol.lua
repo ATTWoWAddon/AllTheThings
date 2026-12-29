@@ -18,11 +18,33 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[UMBRISS] = 1051,	-- General Umbriss
+	[THRONGUS] = 1050,	-- Forgemaster Throngus
+	[DRAHGA] = 1048,	-- Drahga Shadowburner
+	[ERUDAX] = 1049,	-- Erudax
+}
+InstanceHelper.JournalEncounterIDs = {
+	-- #if AFTER 11.0.0
+	-- The original rows still exist with no parent. These entries belong to Grim Batol.
+	[UMBRISS] = 2617,	-- General Umbriss
+	[THRONGUS] = 2627,	-- Forgemaster Throngus
+	[DRAHGA] = 2618,	-- Drahga Shadowburner
+	[ERUDAX] = 2619,	-- Erudax, the Duke of Below
+	-- #else
+	[UMBRISS] = 131,	-- General Umbriss
+	[THRONGUS] = 132,	-- Forgemaster Throngus
+	[DRAHGA] = 133,	-- Drahga Shadowburner
+	[ERUDAX] = 134,	-- Erudax, the Duke of Below
+	-- #endif
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(71, {	-- Grim Batol
+		gameMapID = 670,	-- Grim Batol
+		journalInstanceID = 71,	-- Grim Batol
 		lore = "Don't be fooled by Grim Batol's humble exterior; many of this mountain fortress's desecrated chambers are buried deep in the Twilight Highlands. Once the stronghold of the Wildhammer dwarves, and later seized by orcs as a prison for Alexstrasza, the city is now in the clutches of the Twilight's Hammer cult. Heroes brave enough to infiltrate the brooding depths of the stronghold must confront Deathwing's agents to thwart the mysterious evil within.",
 		mapID = 293,
 		coord = { 19.2, 54.2, TWILIGHT_HIGHLANDS },
@@ -251,6 +273,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(71, {
+		-- journalInstanceID = 71, gameMapID = 670,	-- Grim Batol (inherited from the main declaration)
 		q(35404),	-- Grim Batol Reward Quest
 		q(35405),	-- Grim Batol Reward Quest
 	}),

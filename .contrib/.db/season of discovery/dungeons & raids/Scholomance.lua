@@ -655,6 +655,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10506, {	-- Kirtonos the Herald
+		dungeonEncounterID = 2805,	-- Kirtonos the Herald
 		providers = {
 			{ "o", 175564 },	-- Brazier of the Herald
 			{ "i",  13523 },	-- Blood of Innocents
@@ -714,6 +715,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10503, {	-- Jandice Barov
+		dungeonEncounterID = 2804,	-- Jandice Barov
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			i(13523),	-- Blood of Innocents
@@ -762,6 +764,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(11622, {	-- Rattlegore
+		dungeonEncounterID = 2811,	-- Rattlegore
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			i(13873, {	-- Viewing Room Key
@@ -825,6 +828,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10433, {	-- Marduk Blackpool
+		dungeonEncounterID = 2809,	-- Marduk Blackpool
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			applyclassicphase(SOD_PHASE_FOUR, i(227993, {	-- Ebon Hilt of Marduk
@@ -838,6 +842,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10432, {	-- Vectus
+		dungeonEncounterID = 2813,	-- Vectus
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			i(18691),	-- Dark Advisor's Pendant
@@ -850,6 +855,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10508, {	-- Ras Frostwhisper
+		dungeonEncounterID = 2810,	-- Ras Frostwhisper
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			i(13626, {	-- Human Head of Ras Frostwhisper
@@ -908,6 +914,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, n_conditional(16118, {	-- Kormok
+		dungeonEncounterID = 3055,	-- Kormok
 		description =
 			KORMOK_LEGACY_DESCRIPTION,
 		cost = {
@@ -953,7 +960,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 			10505,	-- Instructor Malicia
 			11261,	-- Doctor Theolen Krastinov <The Butcher>
 			10901,	-- Lorekeeper Polkelt
-			10502,	-- Lady Illucia Barov
+			10502,	-- Lady Illucia Barov (battle 2806, shared loot only)
 			10504,	-- Lord Alexei Barov
 			10507,	-- The Ravenian
 		},
@@ -1074,6 +1081,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10505, {	-- Instructor Malicia
+		dungeonEncounterID = 2803,	-- Instructor Malicia
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			applyclassicphase(SOD_PHASE_FOUR, i(226704, {	-- Shadowcraft Bracers
@@ -1085,6 +1093,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(11261, {	-- Doctor Theolen Krastinov <The Butcher>
+		dungeonEncounterID = 2802,	-- Doctor Theolen Krastinov
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			i(13523),	-- Blood of Innocents
@@ -1098,6 +1107,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10901, {	-- Lorekeeper Polkelt
+		dungeonEncounterID = 2808,	-- Lorekeeper Polkelt
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			applyclassicphase(SOD_PHASE_FOUR, i(226758, {	-- Dreadmist Wraps
@@ -1109,6 +1119,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10507, {	-- The Ravenian
+		dungeonEncounterID = 2812,	-- The Ravenian
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			applyclassicphase(SOD_PHASE_FOUR, i(226712, {	-- Wildheart Belt
@@ -1120,6 +1131,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(10504, {	-- Lord Alexei Barov
+		dungeonEncounterID = 2807,	-- Lord Alexei Barov
 		timeline = { ADDED_1_3_0 },
 		groups = {
 			applyclassicphase(SOD_PHASE_FOUR, i(226739, {	-- Lightforge Bracers
@@ -1131,6 +1143,7 @@ local SCHOLOMANCE_LEGACY_DATA = {
 		},
 	}),
 	n(1853, {	-- Darkmaster Gandling
+		dungeonEncounterID = 2801,	-- Darkmaster Gandling
 		description = "You must fully clear out the six rooms around Headmaster's Study before this boss will spawn on the bottom floor. It is recommended that you clear the top floor last so that you have an opportunity to properly position your group.",
 		timeline = { ADDED_1_3_0 },
 		groups = {
@@ -1251,6 +1264,7 @@ end
 
 
 instanceroot(246, {	-- Scholomance
+	gameMapID = 289,	-- Scholomance
 	lore = "The Scholomance is housed within a series of crypts that lie beneath the ruined keep of Caer Darrow. Once owned by the noble Barov family, Caer Darrow fell to ruin following the Second War. As the wizard Kel'thuzad enlisted followers for his Cult of the Damned he would often promise immortality in exchange for serving his Lich King. The Barov family fell to Kel'thuzad's charismatic influence and donated the keep and its crypts to the Scourge. The cultists then killed the Barovs and turned the ancient crypts into a school for necromancy known as the Scholomance. Though Kel'thuzad no longer resides in the crypts, devoted cultists and instructors still remain. The powerful lich, Ras Frostwhisper, rules over the site and guards it in the Scourge's name - while the mortal necromancer, Darkmaster Gandling, serves as the school's insidious headmaster.",
 	zoneTextAreaID = 2057,	-- TODO: Determine what expansion this gets its own (correct) mapID.
 	sourceQuests = {

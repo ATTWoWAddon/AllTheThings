@@ -1,5 +1,5 @@
 -- Run from the repository root: lua5.1 tests/shortcuts.lua
--- Exercises the Shortcuts of the Main list (adding, removing and rebuilding them) without the game UI.
+-- Exercises adding, removing, upgrading and rebuilding Main list shortcuts without the game UI.
 assert(_VERSION == "Lua 5.1", "These tests require Lua 5.1")
 local root = arg[1] or "."
 local total = 0
@@ -132,6 +132,7 @@ local f = fixture()
 local account = {}
 f.events.OnSavedVariablesAvailable({}, account)
 check(type(account.Shortcuts) == "table" and #account.Shortcuts == 0, "an empty Shortcuts list is created for the account")
+check(account.Shortcuts.encounterPathVersion == 1, "mark the list before an early click can save a new boss")
 f.api.Add(f.root)
 local header = f.root.g[1]
 check(header and header.text == "Shortcuts", "the Shortcuts header is the first group of the list")
@@ -305,6 +306,239 @@ end
 -- The header itself is no shortcut
 check(not f.app.ToggleShortcut(header), "the header can't be added")
 check(#account.Shortcuts == 0, "nothing is saved for the header")
+
+-- The saved paths predate the corrected boss NPCs. Recreate the new tree
+-- with the same parents, including the distinct event and difficulty rows.
+local hyjal = "ROOT>headerID-75>instanceID2981>"
+local heroic = "ROOT>headerID-75>expansionID2>instanceID250>difficultyID2-250>"
+local timewalking = "ROOT>headerID-36>headerID-70>expansionID2>instanceID250>"
+local remix = "ROOT>headerID-734>headerID-105>headerID-77>instanceID369>"
+local function loginWithBosses(data, setup, late)
+	local f, rows = fixture(), {}
+	-- Use real saved hashes for the ancestors so two occurrences of the
+	-- same ATT key can compete for the shortcut during a restore.
+	local function add(path, key, id, encounterID)
+		local row, prefix = f.root, "ROOT"
+		for hash in path:gmatch(">([^>]+)") do
+			prefix = prefix .. ">" .. hash
+			if not rows[prefix] then
+				local child = { parent = row, g = {}, hash = hash }
+				table.insert(row.g, child)
+				rows[prefix] = child
+			end
+			row = rows[prefix]
+		end
+		row.key, row[key] = key, id
+		row.encounterID = encounterID
+		return row
+	end
+	-- Progressive loading can deliver the account before any bosses exist.
+	-- Also exercise the reverse order with an already cached tree.
+	if not late then f.events.OnSavedVariablesAvailable({}, data) end
+	setup(add)
+	f.api.Add(f.root)
+	if late then f.events.OnSavedVariablesAvailable({}, data) end
+	return f.app, rows, f.root.g[1].g, f.printed
+end
+
+-- Before the correction 250080 meant Council. It is now an exact path
+-- to Battalion. A second login must never apply that translation again.
+local function addHyjal(add)
+	add(hyjal .. "npcID250080", "npcID", 250080, 3339)
+	add(hyjal .. "npcID250082", "npcID", 250082, 3347)
+	add(hyjal .. "npcID250080>itemID278498", "itemID", 278498)
+	add(hyjal .. "npcID250082>itemID278460", "itemID", 278460)
+	add(hyjal .. "npcID250082>itemID278506", "itemID", 278506)
+end
+for _,ids in ipairs({ { 250080 }, { 250081 }, { 250080, 250081 }, { 250081, 250080 } }) do
+	local data = { Shortcuts = { collapsed = true } }
+	for i,id in ipairs(ids) do
+		data.Shortcuts[i] = { path = hyjal .. "npcID" .. id, key = "npcID", id = id }
+	end
+	for _,late in ipairs({ false, true }) do
+		local _, rows, copies, printed = loginWithBosses(data, addHyjal, late)
+		check(#copies == #ids and data.Shortcuts.collapsed, "keep each Hyjal shortcut and the collapsed state")
+		local ambiguous = not late and #ids == 1 and ids[1] == 250080
+		check(ambiguous and #printed == 1 and printed[1]:find("Council of Thorns", 1, true)
+			or not ambiguous and #printed == 0, "explain a lone unversioned Council once")
+		for i,id in ipairs(ids) do
+			local target = id == 250080 and 250082 or 250080
+			local path = hyjal .. "npcID" .. target
+			local entry = data.Shortcuts[i]
+			check(copies[i].__shortcutSource == rows[path] and copies[i].__shortcut == entry,
+				"restore the original fight in saved order")
+			check(entry.key == "npcID" and entry.id == target and entry.path == path,
+				"update the NPC key together with its path")
+		end
+	end
+end
+
+-- A boss and a drop may come from different encounters. Restore both
+-- saved orders, then log in again with the opposite cache loading order.
+local function checkHyjalDrop(savedParent, itemID, expectedBoss, expectedParent)
+	local suffix = ">itemID" .. itemID
+	local bossPath = hyjal .. "npcID" .. expectedBoss
+	local itemPath = hyjal .. "npcID" .. expectedParent .. suffix
+	for _,itemFirst in ipairs({ false, true }) do
+		local boss = { path = hyjal .. "npcID250080", key = "npcID", id = 250080 }
+		local item = { path = hyjal .. "npcID" .. savedParent .. suffix, key = "itemID", id = itemID }
+		local data = { Shortcuts = itemFirst and { item, boss } or { boss, item } }
+		for _,late in ipairs({ itemFirst, not itemFirst }) do
+			local _, rows, copies, printed = loginWithBosses(data, addHyjal, late)
+			check(#printed == 0 and data.Shortcuts.encounterPathVersion == 1, "the drop resolves the Hyjal layout")
+			check(boss.id == expectedBoss and boss.path == bossPath and item.id == itemID and item.path == itemPath,
+				"preserve the boss and drop keys and locations for item " .. itemID)
+			check(#copies == 2 and copies[1].__shortcutSource == rows[data.Shortcuts[1].path]
+				and copies[2].__shortcutSource == rows[data.Shortcuts[2].path], "show both Hyjal sources in saved order")
+		end
+	end
+end
+-- A Council child proves that 250080 already means Battalion.
+checkHyjalDrop(250082, 278460, 250080, 250082)
+checkHyjalDrop(250082, 278506, 250080, 250082)
+-- When both paths use 250080, only the exclusive drop distinguishes them.
+checkHyjalDrop(250080, 278498, 250080, 250080)
+checkHyjalDrop(250080, 278460, 250082, 250082)
+checkHyjalDrop(250081, 278498, 250082, 250080)
+
+-- A longer NPC number, a missing drop and a drop shared between both
+-- bosses cannot identify the layout. The two item IDs are fixture-only.
+do
+	local data = { Shortcuts = {
+		{ path = hyjal .. "npcID250080", key = "npcID", id = 250080 },
+		{ path = hyjal .. "npcID2500820", key = "npcID", id = 2500820 },
+		{ path = hyjal .. "npcID250080>itemID41", key = "itemID", id = 41 },
+		{ path = hyjal .. "npcID250080>itemID42", key = "itemID", id = 42 },
+	} }
+	local _, rows, copies, printed = loginWithBosses(data, function(add)
+		addHyjal(add)
+		add(hyjal .. "npcID250080>itemID42", "itemID", 42)
+		add(hyjal .. "npcID250082>itemID42", "itemID", 42)
+	end)
+	check(#printed == 1 and copies[1].__shortcutSource == rows[hyjal .. "npcID250082"],
+		"retain the Council fallback when the other shortcuts are inconclusive")
+end
+
+-- An early click must compare against the migrated list. Otherwise the
+-- new Battalion shortcut would coexist with the old copy of the same boss.
+do
+	local f = fixture()
+	local data = { Shortcuts = { { path = hyjal .. "npcID250081", key = "npcID", id = 250081 } } }
+	f.events.OnSavedVariablesAvailable({}, data)
+	local instance = { hash = "instanceID2981", parent = { hash = "headerID-75", parent = f.root } }
+	local boss = { parent = instance, hash = "npcID250080", key = "npcID", npcID = 250080, text = "Battalion" }
+	check(f.app.ToggleShortcut(boss) and #data.Shortcuts == 0 and data.Shortcuts.encounterPathVersion == 1,
+		"remove the old Battalion shortcut before the Main list header exists")
+end
+
+do
+	local data = {}
+	local app, rows = loginWithBosses(data, addHyjal)
+	app.ToggleShortcut(rows[hyjal .. "npcID250080"])
+	local copies, printed
+	app, rows, copies, printed = loginWithBosses(data, addHyjal)
+	check(#copies == 1 and copies[1].__shortcutSource.encounterID == 3339,
+		"a fresh Battalion shortcut never becomes Council")
+	check(#printed == 0 and app.ToggleShortcut(rows[hyjal .. "npcID250080"]) and #data.Shortcuts == 0,
+		"a fresh shortcut stays removable from the original row without a migration notice")
+	-- Before versioning, a list already holding the corrected pair identifies
+	-- 250080 unambiguously because the Council is saved as 250082.
+	data = { Shortcuts = {
+		{ path = hyjal .. "npcID250080", key = "npcID", id = 250080 },
+		{ path = hyjal .. "npcID250082", key = "npcID", id = 250082 },
+	} }
+	app, rows, copies, printed = loginWithBosses(data, addHyjal)
+	check(#printed == 0 and copies[1].__shortcutSource.encounterID == 3339
+		and copies[2].__shortcutSource.encounterID == 3347, "preserve both corrected Hyjal paths")
+
+	-- Both ends of the NPC move can appear in the same removal history.
+	-- Keep their exclusions distinct and leave lookalike prefixes intact.
+	local old = hyjal .. "npcID250081>itemID278498"
+	local outside = "ROOT>headerID-75>instanceID29810>npcID250080"
+	local kept = { path = old, key = "itemID", id = 278498, removedPaths = {
+		[outside] = true, [hyjal .. "npcID2500800"] = true, [hyjal .. "npcID250080"] = true,
+		[hyjal .. "npcID250081"] = true,
+	} }
+	data = { Shortcuts = { kept, { path = outside, key = "npcID", id = 250080 } } }
+	app, rows, copies = loginWithBosses(data, function(add)
+		addHyjal(add)
+		add(outside, "npcID", 250080)
+	end)
+	check(kept.path == hyjal .. "npcID250080>itemID278498" and kept.key == "itemID" and kept.id == 278498,
+		"a child keeps its own identity under the corrected boss")
+	check(kept.removedPaths[outside] and copies[2].__shortcutSource == rows[outside],
+		"never replace the same NPC in another instance")
+	check(kept.removedPaths[hyjal .. "npcID2500800"] and kept.removedPaths[hyjal .. "npcID250080"]
+		and kept.removedPaths[hyjal .. "npcID250082"] and not kept.removedPaths[hyjal .. "npcID250081"],
+		"move both exclusions exactly once without changing a longer NPC ID")
+end
+
+-- Both versions of Yor and all four Remix modes have same-key alternatives.
+-- A previously removed occurrence must remain excluded after the NPC changes.
+do
+	local oldHeroic, newHeroic = heroic .. "encounterID536:22927-2", heroic .. "encounterID536:22930-2"
+	local oldTW, newTW = timewalking .. "encounterID536:22927-24", timewalking .. "encounterID536:22930-24"
+	local data = { Shortcuts = {
+		{ path = oldTW, key = "encounterID", id = 536 },
+		{ path = oldHeroic, key = "encounterID", id = 536 },
+	} }
+	local expected = { newTW, newHeroic }
+	for _,diff in ipairs({ 14, 15, 16, 17 }) do
+		local parent = remix .. "difficultyID" .. diff .. "-369>" .. (diff == 17 and "autoHeaderID8459>" or "")
+		local hash = parent .. "encounterID856-" .. diff
+		table.insert(data.Shortcuts, { path = hash .. "7146671858", key = "encounterID", id = 856 })
+		table.insert(expected, hash .. "7185871859")
+	end
+	local function addRetail(add)
+		add(newHeroic, "encounterID", 536, 536)
+		add("ROOT>headerID-75>expansionID5>instanceID369>difficultyID112-369>encounterID856:71859-112", "encounterID", 856, 856)
+		add(newTW, "encounterID", 536, 536)
+		for i=3,#expected do add(expected[i], "encounterID", 856, 856) end
+	end
+	for _,late in ipairs({ true, false }) do
+		local _, rows, copies = loginWithBosses(data, addRetail, late)
+		check(#copies == #expected, "each saved boss is still listed")
+		for i,path in ipairs(expected) do
+			check(copies[i].__shortcutSource == rows[path] and data.Shortcuts[i].path == path,
+				"preserve the event, ancestors and difficulty of " .. path)
+		end
+	end
+	local kept = { path = oldTW, key = "encounterID", id = 536, removedPaths = { [oldHeroic] = true } }
+	data = { Shortcuts = { kept } }
+	local _, _, copies = loginWithBosses(data, addRetail)
+	check(copies[1].__shortcutSource.hash == "encounterID536:22930-24" and kept.removedPaths[newHeroic]
+		and not kept.removedPaths[oldHeroic], "upgrade the removed Heroic path alongside Timewalking")
+	_, _, copies = loginWithBosses(data, function(add) add(newHeroic, "encounterID", 536, 536) end)
+	check(#copies == 0 and kept.path == newTW, "a removed Heroic shortcut cannot replace Timewalking")
+
+	-- A missing event can't be recovered by picking the first accessible
+	-- boss. Only one candidate under the same parent can repair a stale hash.
+	kept = { path = oldTW, key = "encounterID", id = 536 }
+	data = { Shortcuts = { kept } }
+	_, _, copies = loginWithBosses(data, function(add) add(newHeroic, "encounterID", 536, 536) end)
+	check(#copies == 0 and kept.path == newTW, "keep Timewalking pending when only Heroic is available")
+	-- Some parents, such as a Timewalking instance, carry the difficulty
+	-- as a field rather than a separate path segment.
+	_, _, copies = loginWithBosses(data, function(add)
+		add(timewalking .. "encounterID536:22930-2", "encounterID", 536, 536)
+	end)
+	check(#copies == 0 and kept.path == newTW, "a matching parent alone cannot override the saved difficulty")
+	local changed = timewalking .. "encounterID536:1-24"
+	_, _, copies = loginWithBosses(data, function(add)
+		add(newHeroic, "encounterID", 536, 536)
+		add(changed, "encounterID", 536, 536)
+		add(timewalking .. "encounterID536:2-24", "encounterID", 536, 536)
+	end)
+	check(#copies == 0 and kept.path == newTW, "a tie in the correct branch leaves the saved location intact")
+	_, _, copies = loginWithBosses(data, function(add)
+		add(newHeroic, "encounterID", 536, 536)
+		add(changed, "encounterID", 536, 536)
+	end)
+	check(#copies == 1 and kept.path == changed, "a unique boss under the original parent can repair the path")
+	local moved = "ROOT>headerID-36>instanceID250>encounterID536:1-24"
+	_, _, copies = loginWithBosses(data, function(add) add(moved, "encounterID", 536, 536) end)
+	check(#copies == 1 and kept.path == moved, "one unchanged boss hash can follow a moved category")
+end
 
 -- After a reload, the saved shortcuts are rebuilt from the database; unknown ones are kept but not shown
 local g = fixture()

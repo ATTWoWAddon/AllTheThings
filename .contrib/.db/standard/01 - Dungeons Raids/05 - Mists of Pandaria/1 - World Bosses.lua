@@ -10,6 +10,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 			isWeekly = true,
 		}, {
 			applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, e(814, {	-- Nalak, The Storm Lord
+				journalEncounterID = 814,	-- Nalak, The Storm Lord
 				crs = { 69099 },	-- Nalak, the Storm Lord
 				questID = 32518,
 				coord = { 60.0, 37.7, ISLE_OF_THUNDER },
@@ -392,6 +393,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				},
 			})),
 			applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, e(826, {	-- Oondasta
+				dungeonEncounterID = 1587,	-- Oondasta
+				journalEncounterID = 826,	-- Oondasta
 				questID = 32519,
 				coord = { 49.9, 56.8, ISLE_OF_GIANTS },
 				crs = { 69161 },	-- Oondasta
@@ -492,6 +495,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				u = TEMP_MOP_LEGENDARY_CLOAK_PHASE,	-- Legendary Cloak Filter
 				-- #endif
 			}, {
+				journalEncounterID = 861,	-- Ordos, Fire-God of the Yaungol
 				sourceQuests = { 33104 },	-- A Pandaren Legend
 				questID = 33118,
 				coord = { 54.9, 17.3, TIMELESS_ISLE },
@@ -594,6 +598,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				},
 			}))),
 			applyclassicphase(MOP_PHASE_ONE_MOGUSHAN_VAULTS, e(725, {	-- Saylis's Warband [Galleon]
+				dungeonEncounterID = 1563,	-- Galleon
+				journalEncounterID = 725,	-- Salyis's Warband
 				questID = 32098,
 				coord = { 70.79, 63.51, VALLEY_OF_THE_FOUR_WINDS },
 				crs = { 62346 },	-- Galleon
@@ -777,6 +783,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				},
 			})),
 			applyclassicphase(MOP_PHASE_ONE_MOGUSHAN_VAULTS, e(691, {	-- Sha of Anger
+				dungeonEncounterID = 1564,	-- Sha of Anger
+				journalEncounterID = 691,	-- Sha of Anger
 				questID = 32099,
 				coord = { 53.53, 65.26, KUN_LAI_SUMMIT },
 				maps = {	-- all Kun-Lai Summit maps
@@ -1091,15 +1099,19 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					}),
 					ach(8789),	-- Celestial Challenge Guild Run
 					e(857, cr(71952, {	-- Chi-Ji, The Red Crane
+						journalEncounterID = 857,	-- Chi-Ji, The Red Crane
 						isRaid = true,
 					})),
 					e(859, cr(71954, {	-- Niuzao, The Black Ox
+						journalEncounterID = 859,	-- Niuzao, The Black Ox
 						isRaid = true,
 					})),
 					e(860, cr(71953, {	-- Xuen, The White Tiger
+						journalEncounterID = 860,	-- Xuen, The White Tiger
 						isRaid = true,
 					})),
 					e(858, cr(71955, {	-- Yu'lon, The Jade Serpent
+						journalEncounterID = 858,	-- Yu'lon, The Jade Serpent
 						isRaid = true,
 					})),
 					cl(WARRIOR, {

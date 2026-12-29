@@ -60,6 +60,12 @@ local EncounterCoords = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot)
+InstanceHelper.JournalEncounterIDs = {
+	[CRAGSPINE] = 2782,	-- Cragpine
+	[LUASHAL] = 2827,	-- Lu'ashal
+	[PREDAXUS] = 2828,	-- Predaxas
+	[THORMBELAN] = 2829,	-- Thorm'belan
+}
 local Boss, BossWorldQuest =
 InstanceHelper.Boss, InstanceHelper.BossWorldQuest
 InstanceHelper.Coords = EncounterCoords

@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1188, {	-- De Other Side
+		gameMapID = 2291,	-- De Other Side
+		journalInstanceID = 1188,	-- De Other Side
 		coord = { 68.6, 66.5, ARDENWEALD },
 		maps = {
 			1677,	-- Ardenweald
@@ -31,6 +33,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2408, {	-- Hakkar the Soulflayer
+					dungeonEncounterID = 2395,	-- Hakkar, the Soulflayer
+					journalEncounterID = 2408,	-- Hakkar the Soulflayer
 					crs = { 164558 },	-- Hakkar the Soulflayer
 					groups = {
 						-- Conduits
@@ -50,6 +54,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2409, {	-- The Manastorms
+					dungeonEncounterID = 2394,	-- The Manastorms
+					journalEncounterID = 2409,	-- The Manastorms
 					crs = {
 						164556,	-- Millhouse Manastorm
 						164555,	-- Millificent Manastorm
@@ -73,6 +79,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2398, {	-- Dealer Xy'exa
+					dungeonEncounterID = 2400,	-- Dealer Xy'exa
+					journalEncounterID = 2398,	-- Dealer Xy'exa
 					crs = { 164450 },	-- Millificent Manastorm
 					groups = {
 						-- Legendaries
@@ -93,6 +101,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2410, {	-- Mueh'zala
+					dungeonEncounterID = 2396,	-- Mueh'zala
+					journalEncounterID = 2410,	-- Mueh'zala
 					crs = { 166608 },	-- Mueh'zala
 					groups = {
 						ach(14373),	-- De Other Side

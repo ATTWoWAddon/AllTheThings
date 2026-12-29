@@ -20,11 +20,31 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[TYRANDE] = 1884,	-- Echo of Tyrande
+	[JAINA] = 1883,	-- Echo of Jaina
+	-- #endif
+	[MUROZOND] = 1271,	-- Murozond
+	-- #if RETAIL
+	[SYLVANAS] = 1882,	-- Echo of Sylvanas
+	[BAINE] = 1881,	-- Echo of Baine
+	-- #endif
+}
+InstanceHelper.JournalEncounterIDs = {
+	[TYRANDE] = 283,	-- Echo of Tyrande
+	[JAINA] = 285,	-- Echo of Jaina
+	[MUROZOND] = 289,	-- Murozond
+	[SYLVANAS] = 323,	-- Echo of Sylvanas
+	[BAINE] = 340,	-- Echo of Baine
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, inst(184, {	-- End Time
+		gameMapID = 938,	-- End Time
+		journalInstanceID = 184,	-- End Time
 		description = "Consists of three bosses. The first boss can either be Echo of Baine in the Obsidian Dragonshrine, or Echo of Sylvanas in the Ruby Dragonshrine. The second boss is either Echo of Jaina in the Azure Dragonshrine, or Echo of Tyrande in the Emerald Dragonshrine. Murozond is always the last boss.",
 		mapID = 401,
 		coords = {
@@ -212,6 +232,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(184, {
+		-- journalInstanceID = 184, gameMapID = 938,	-- End Time (inherited from the main declaration)
 		q(35358),	-- End Time Reward Quest - Heroic completion
 	}),
 }));

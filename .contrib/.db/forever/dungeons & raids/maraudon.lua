@@ -24,6 +24,7 @@ local WICKED_GROTTO = createHeader({
 });
 
 instanceroot(232, {	-- Maraudon
+	gameMapID = 349,	-- Maraudon
 	lore = "Protected by the fierce Maraudine centaur, Maraudon is one of the most sacred sites within Desolace. The great temple/cavern is the burial place of Zaetar, one of two immortal sons born to the demigod, Cenarius. Legend holds that Zaetar and the earth elemental princess, Theradras, sired the misbegotten centaur race. It is said that upon their emergence, the barbaric centaur turned on their father and killed him. Some believe that Theradras, in her grief, trapped Zaetar's spirit within the winding cavern - used its energies for some malign purpose. The subterranean tunnels are populated by the vicious, long-dead ghosts of the Centaur Khans, as well as Theradras' own raging, elemental minions.",
 	icon = 136345,
 	zoneTextAreaID = 2100,	-- Maraudon
@@ -253,6 +254,7 @@ instanceroot(232, {	-- Maraudon
 		}),
 		n(FOULSPORE_CAVERN, {
 			e(423, {	-- Noxxion
+				dungeonEncounterID = 422,	-- Noxxion
 				creatureID = 13282,
 				groups = {
 					i(17702),	-- Celebrian Rod
@@ -262,6 +264,7 @@ instanceroot(232, {	-- Maraudon
 				},
 			}),
 			e(424, {	-- Razorlash
+				dungeonEncounterID = 423,	-- Razorlash
 				creatureID = 12258,
 				groups = {
 					i(17749),	-- Phytoskin Spaulders
@@ -273,6 +276,7 @@ instanceroot(232, {	-- Maraudon
 		}),
 		n(WICKED_GROTTO, {
 			e(427, {	-- Lord Vyletongue
+				dungeonEncounterID = 424,	-- Lord Vyletongue
 				creatureID = 12236,
 				groups = {
 					i(17703),	-- Celebrian Diamond
@@ -300,6 +304,7 @@ instanceroot(232, {	-- Maraudon
 			attunement = { { "i", 17191 } },	-- Scepter of Celebras
 			groups = {
 				e(428, {	-- Celebras the Cursed
+					dungeonEncounterID = 425,	-- Celebras the Cursed
 					creatureID = 12225,
 					groups = {
 						i(17738),	-- Claw of Celebras
@@ -308,6 +313,7 @@ instanceroot(232, {	-- Maraudon
 					},
 				}),
 				e(429, {	-- Landslide
+					dungeonEncounterID = 426,	-- Landslide
 					creatureID = 12203,
 					groups = {
 						i(17943),	-- Fist of Stone
@@ -317,6 +323,7 @@ instanceroot(232, {	-- Maraudon
 					},
 				}),
 				e(425, {	-- Tinkerer Gizlock
+					dungeonEncounterID = 427,	-- Tinkerer Gizlock
 					creatureID = 13601,
 					groups = {
 						i(17719),	-- Inventor's Focal Sword
@@ -325,6 +332,7 @@ instanceroot(232, {	-- Maraudon
 					},
 				}),
 				e(430, {	-- Rotgrip
+					dungeonEncounterID = 428,	-- Rotgrip
 					creatureID = 13596,
 					modelScale = 1.5,
 					groups = {
@@ -334,6 +342,7 @@ instanceroot(232, {	-- Maraudon
 					},
 				}),
 				e(431, {	-- Princess Theradras
+					dungeonEncounterID = 429,	-- Princess Theradras
 					creatureID = 12201,
 					modelScale = 2,
 					groups = {

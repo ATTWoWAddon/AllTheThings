@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1298, {	-- Operation: Floodgate
+		gameMapID = 2773,	-- Operation: Floodgate
+		journalInstanceID = 1298,	-- Operation: Floodgate
 		coord = { 42.2, 39.6, THE_RINGING_DEEPS },
 		timeline = { ADDED_11_1_0 },
 		maps = {
@@ -13,6 +15,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 		groups = {
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2648, {	-- Big M.O.M.M.A.
+					dungeonEncounterID = 3020,	-- Big M.O.M.M.A.
+					journalEncounterID = 2648,	-- Big M.O.M.M.A.
 					crs = { 226398 },	-- Big M.O.M.M.A.
 					groups = {
 						i(232542),	-- Darkfuse Medichopper
@@ -23,6 +27,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2649, {	-- Demolition Duo
+					dungeonEncounterID = 3019,	-- Demolition Duo
+					journalEncounterID = 2649,	-- Demolition Duo
 					crs = {
 						226402,	-- Bront
 						226403,	-- Keeza Quickfuse
@@ -36,6 +42,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2650, {	-- Swampface
+					dungeonEncounterID = 3053,	-- Swampface
+					journalEncounterID = 2650,	-- Swampface
 					crs = { 226396 },	-- Swampface
 					groups = {
 						i(236768),	-- Craboom (PET!)
@@ -47,6 +55,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2651, {	-- Geezle Gigazap
+					dungeonEncounterID = 3054,	-- Geezle Gigazap
+					journalEncounterID = 2651,	-- Geezle Gigazap
 					crs = { 236950 },	-- Geezle Gigazap
 					groups = {
 						ach(41339),	-- Operation: Floodgate

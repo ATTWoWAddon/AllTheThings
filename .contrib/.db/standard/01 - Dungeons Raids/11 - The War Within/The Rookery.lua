@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1268, {	-- The Rookery
+		gameMapID = 2648,	-- The Rookery
+		journalInstanceID = 1268,	-- The Rookery
 		coord = { 32.2, 34.6, DORNOGAL },
 		maps = {
 			2315,	-- The Rookery Landing
@@ -16,6 +18,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 		groups = {
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2566, {	-- Kyrioss
+					dungeonEncounterID = 2816,	-- Kyrioss
+					journalEncounterID = 2566,	-- Kyrioss
 					crs = { 209230 },	-- Kyrioss
 					groups = {
 						i(221037),	-- Charged Rookfeather Wraps
@@ -28,6 +32,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2567, {	-- Stormguard Gorren
+					dungeonEncounterID = 2861,	-- Stormguard Gorren
+					journalEncounterID = 2567,	-- Stormguard Gorren
 					crs = { 207205 },	-- Stormguard Gorren
 					groups = {
 						i(221041),	-- Boltbreaker Armor
@@ -41,6 +47,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2568, {	-- Voidstone Monstrosity
+					dungeonEncounterID = 2836,	-- Voidstone Monstrosity
+					journalEncounterID = 2568,	-- Voidstone Monstrosity
 					crs = { 207207 },	-- Voidstone Monstrosity
 					groups = {
 						ach(40621),	-- The Rookery

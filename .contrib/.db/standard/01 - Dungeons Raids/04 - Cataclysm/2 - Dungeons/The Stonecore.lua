@@ -18,11 +18,25 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[CORBORUS] = 1056,	-- Corborus
+	[SLABHIDE] = 1059,	-- Slabhide
+	[OZRUK] = 1058,	-- Ozruk
+	[AZIL] = 1057,	-- High Priestess Azil
+}
+InstanceHelper.JournalEncounterIDs = {
+	[CORBORUS] = 110,	-- Corborus
+	[SLABHIDE] = 111,	-- Slabhide
+	[OZRUK] = 112,	-- Ozruk
+	[AZIL] = 113,	-- High Priestess Azil
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(67, {	-- The Stonecore
+		gameMapID = 725,	-- The Stonecore
+		journalInstanceID = 67,	-- The Stonecore
 		mapID = 324,
 		coord = { 47.50, 52.05, DEEPHOLM },
 		timeline = { ADDED_4_0_3 },
@@ -310,6 +324,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(67, {
+		-- journalInstanceID = 67, gameMapID = 725,	-- The Stonecore (inherited from the main declaration)
 		q(35911),	-- Stonecore Reward Quest - Normal completion
 		q(35913),	-- Stonecore (Heroic) Reward Quest - Heroic completion
 	}),

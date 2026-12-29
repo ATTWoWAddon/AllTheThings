@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1023, {	-- Siege of Boralus
+		gameMapID = 1822,	-- Siege of Boralus
+		journalInstanceID = 1023,	-- Siege of Boralus
 		coords = {
 			{ 72.2, 15.5, BORALUS },	-- Alliance
 			{ 88.2, 50.9, TIRAGARDE_SOUND },	-- Horde
@@ -265,6 +267,13 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				difficulties = { DIFFICULTY.DUNGEON.HEROIC, DIFFICULTY.DUNGEON.MYTHIC, DIFFICULTY.DUNGEON.KEYSTONE },
 				groups = {
 					e(2132, {	-- Chopper Redhook [1st Encounter - Alliance]
+						dungeonEncounterID = 2098,	-- Chopper Redhook
+						-- The Heroic, Mythic and Keystone guide entry split off in 11.0.2.
+						-- #if AFTER 11.0.2
+						journalEncounterID = 2654,	-- Chopper Redhook
+						-- #else
+						journalEncounterID = 2132,	-- Chopper Redhook
+						-- #endif
 						-- This fight is was Alliance-only. We are going to set the boss as such, but leave the items not marked Alliance due to the fact that Horde should be able to transmog them, and in the event Blizzard makes them available for the opposite faction later.
 						-- #if BEFORE 11.1.0
 						races = ALLIANCE_ONLY,
@@ -285,6 +294,11 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						},
 					}),
 					e(2133, {	-- Sergeant Bainbridge [1st Encounter - Horde]
+						dungeonEncounterID = 2097,	-- Sergeant Bainbridge
+						-- Entry 2133 lists Normal and 205 only. This group covers 2, 8 and 23.
+						-- #if BEFORE 11.0.2
+						journalEncounterID = 2133,	-- Sergeant Bainbridge
+						-- #endif
 						-- This boss was removed in TWW season 1 and did not return when the season ended
 						-- This fight is Horde-only. We are going to set the boss as such, but leave the items not marked Horde due to the fact that Alliance should be able to transmog them, and in the event Blizzard makes them available for the opposite faction later.
 						timeline = { ADDED_8_0_1_LAUNCH, REMOVED_11_0_2, ADDED_12_0_1_LAUNCH },
@@ -302,6 +316,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						},
 					}),
 					e(2173, {	-- Dread Captain Lockwood [2nd Encounter - Both Factions]
+						dungeonEncounterID = 2109,	-- Dread Captain Lockwood
+						journalEncounterID = 2173,	-- Dread Captain Lockwood
 						crs = { 129208 },	-- Dread Captain Lockwood
 						groups = {
 							i(159649),	-- Saber of Dread Pirate Lockwood
@@ -317,6 +333,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						},
 					}),
 					e(2134, {	-- Hadal Darkfathom [3rd Encounter - Both Factions]
+						dungeonEncounterID = 2099,	-- Hadal Darkfathom
+						journalEncounterID = 2134,	-- Hadal Darkfathom
 						crs = { 128651 },	-- Hadal Darkfathom
 						groups = {
 							i(159650),	-- Dismembered Submersible Claw
@@ -328,6 +346,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						},
 					}),
 					e(2140, {	-- Viq'Goth [4th Encounter - Both Factions]
+						dungeonEncounterID = 2100,	-- Viq'Goth
+						journalEncounterID = 2140,	-- Viq'Goth
 						crs = { 128652 },	-- Viq'Goth
 						groups = {
 							i(159651),	-- Coral-Edged Crescent

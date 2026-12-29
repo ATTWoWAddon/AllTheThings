@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(716, {	-- Eye of Azshara
+		gameMapID = 1456,	-- Eye of Azshara
+		journalInstanceID = 716,	-- Eye of Azshara
 		mapID = 713,
 		coord = { 61.2, 41.1, AZSUNA },
 		lvl = 98,
@@ -99,18 +101,30 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				cr(91784, e(1480, {	-- Warlord Parjesh
-					i(139574),	-- Coil of the Drowned Queen (shaman appearance)
+					dungeonEncounterID = 1810,	-- Warlord Parjesh
+					journalEncounterID = 1480,	-- Warlord Parjesh
+					groups = {
+						i(139574),	-- Coil of the Drowned Queen (shaman appearance)
+					},
 				})),
 				cr(91789, e(1490, {	-- Lady Hatecoil
-					i(139574),	-- Coil of the Drowned Queen (shaman appearance)
+					dungeonEncounterID = 1811,	-- Lady Hatecoil
+					journalEncounterID = 1490,	-- Lady Hatecoil
+					groups = {
+						i(139574),	-- Coil of the Drowned Queen (shaman appearance)
+					},
 				})),
 				cr(96028, e(1492, {	-- Wrath of Azshara
-					ach(10780),	-- Eye of Azshara
-					i(137825),	-- Design: Dawnlight Band [Rank 2] (RECIPE!)
-					i(141916),	-- Formula: Enchant Neck - Mark of the Ancient Priestess [Rank 2] (RECIPE!)
-					i(127929),	-- Recipe: Leytorrent Potion [Rank 2] (RECIPE!)
-					i(137877),	-- Pattern: Warhide Pants [Rank 3] (RECIPE!)
-					i(136705),	-- Technique: Aqual Mark (RECIPE!)
+					dungeonEncounterID = 1814,	-- Wrath of Azshara
+					journalEncounterID = 1492,	-- Wrath of Azshara
+					groups = {
+						ach(10780),	-- Eye of Azshara
+						i(137825),	-- Design: Dawnlight Band [Rank 2] (RECIPE!)
+						i(141916),	-- Formula: Enchant Neck - Mark of the Ancient Priestess [Rank 2] (RECIPE!)
+						i(127929),	-- Recipe: Leytorrent Potion [Rank 2] (RECIPE!)
+						i(137877),	-- Pattern: Warhide Pants [Rank 3] (RECIPE!)
+						i(136705),	-- Technique: Aqual Mark (RECIPE!)
+					},
 				})),
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
@@ -142,28 +156,36 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					i(137366),	-- Gift of the Ocean Empress
 				})),
 				cr(91808, e(1479, {	-- Serpentrix
-					i(134239),	-- Brinewashed Leather Grips
-					i(134228),	-- Coralplate Pauldrons
-					i(134465),	-- Hydra Scale Sabatons
-					i(134256),	-- Sea Stalker's Leggings
-					i(134260),	-- Seawitch Hood
-					i(134508),	-- Stormwake Handguards
-					i(137373),	-- Tempered Egg of Serpentrix
-					i(134438),	-- Tunic of the Pitiless Monstrosity
-					i(137372),	-- Wristbands of the Swirling Deeps
-					i(137375),	-- Blazing Hydra Flame Sac
-					i(137377),	-- Serpentrix's Guile
+					dungeonEncounterID = 1813,	-- Serpentrix
+					journalEncounterID = 1479,	-- Serpentrix
+					groups = {
+						i(134239),	-- Brinewashed Leather Grips
+						i(134228),	-- Coralplate Pauldrons
+						i(134465),	-- Hydra Scale Sabatons
+						i(134256),	-- Sea Stalker's Leggings
+						i(134260),	-- Seawitch Hood
+						i(134508),	-- Stormwake Handguards
+						i(137373),	-- Tempered Egg of Serpentrix
+						i(134438),	-- Tunic of the Pitiless Monstrosity
+						i(137372),	-- Wristbands of the Swirling Deeps
+						i(137375),	-- Blazing Hydra Flame Sac
+						i(137377),	-- Serpentrix's Guile
+					},
 				})),
 				cr(91797, e(1491, {	-- King Deepbeard
-					i(134539),	-- Braided Silver Ring
-					i(137368),	-- Breastplate of Ten Lashes
-					i(137369),	-- Giant Ornamental Pearl
-					i(134514),	-- Keelhauler Legplates
-					i(134406),	-- Mainsail Cloak
-					i(134428),	-- Rising Ocean Legwraps
-					i(134456),	-- Taut Halyard Waistband
-					i(137370),	-- Heart of the Sea
-					i(137371),	-- Tumultuous Aftershock
+					dungeonEncounterID = 1812,	-- King Deepbeard
+					journalEncounterID = 1491,	-- King Deepbeard
+					groups = {
+						i(134539),	-- Braided Silver Ring
+						i(137368),	-- Breastplate of Ten Lashes
+						i(137369),	-- Giant Ornamental Pearl
+						i(134514),	-- Keelhauler Legplates
+						i(134406),	-- Mainsail Cloak
+						i(134428),	-- Rising Ocean Legwraps
+						i(134456),	-- Taut Halyard Waistband
+						i(137370),	-- Heart of the Sea
+						i(137371),	-- Tumultuous Aftershock
+					},
 				})),
 				cr(96028, e(1492, {	-- Wrath of Azshara
 					i(134532),	-- Band of Fused Coral

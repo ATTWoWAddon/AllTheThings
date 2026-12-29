@@ -52,8 +52,11 @@ local MATRIX_PUNCHOGRAPH_E = o(251048, {	-- Matrix Punchograph 3005-E
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(231, {	-- Gnomeregan
+		gameMapID = 90,	-- Gnomeregan
 		-- #if BEFORE MOP
 		lore = "Located in Dun Morogh, the technological wonder known as Gnomeregan has been the gnomes' capital city for generations. Recently, a hostile race of mutant troggs infested several regions of Dun Morogh - including the great gnome city. In a desperate attempt to destroy the invading troggs, High Tinker Mekkatorque ordered the emergency venting of the city's radioactive waste tanks. Several gnomes sought shelter from the airborne pollutants as they waited for the troggs to die or flee. Unfortunately, though the troggs became irradiated from the toxic assault - their siege continued, unabated. Those gnomes who were not killed by noxious seepage were forced to flee, seeking refuge in the nearby dwarven city of Ironforge. There, High Tinker Mekkatorque set out to enlist brave souls to help his people reclaim their beloved city.\n\nIt is rumored that Mekkatorque's once-trusted advisor, Mekgineer Thermaplug, betrayed his people by allowing the invasion to happen. Now, his sanity shattered, Thermaplug remains in Gnomeregan - furthering his dark schemes and acting as the city's new techno-overlord.",
+		-- #else
+		journalInstanceID = 231,	-- Gnomeregan
 		-- #endif
 		-- #if AFTER 4.0.6
 		description = "Horde players can access Gnomeregan from the teleporter in Grom'gol Base Camp, Northern Stranglethorn.",	-- The teleporter was removed from Booty Bay with 4.0.3, and returned to the game with 4.0.6.
@@ -824,6 +827,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(419, {	-- Grubbis
+				-- #if CLASSIC
+				dungeonEncounterID = 2768,	-- Grubbis
+				-- #else
+				dungeonEncounterID = 379,	-- Grubbis
+				-- #endif
+				-- #if AFTER MOP
+				journalEncounterID = 419,	-- Grubbis
+				-- #endif
 				creatureID = 7361,
 				groups = {
 					i(151080, {	-- Grubbis' Protective Pail
@@ -847,6 +858,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(420, {	-- Viscous Fallout
+				-- #if CLASSIC
+				dungeonEncounterID = 2769,	-- Viscous Fallout
+				-- #else
+				dungeonEncounterID = 378,	-- Viscous Fallout
+				-- #endif
+				-- #if AFTER MOP
+				journalEncounterID = 420,	-- Viscous Fallout
+				-- #endif
 				creatureID = 7079,
 				groups = {
 					i(9452),	-- Hydrocane
@@ -864,6 +883,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(421, {	-- Electrocutioner 6000
+				-- #if CLASSIC
+				dungeonEncounterID = 2770,	-- Electrocutioner 6000
+				-- #else
+				dungeonEncounterID = 380,	-- Electrocutioner 6000
+				-- #endif
+				-- #if AFTER MOP
+				journalEncounterID = 421,	-- Electrocutioner 6000
+				-- #endif
 				creatureID = 6235,
 				groups = {
 					i(6893, {	-- Workshop Key
@@ -883,6 +910,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			MATRIX_PUNCHOGRAPH_D,
 			e(418, {	-- Crowd Pummeler 9-60
+				-- #if CLASSIC
+				dungeonEncounterID = 2771,	-- Crowd Pummeler 9-60
+				-- #else
+				dungeonEncounterID = 381,	-- Crowd Pummeler 9-60
+				-- #endif
+				-- #if AFTER MOP
+				journalEncounterID = 418,	-- Crowd Pummeler 9-60
+				-- #endif
 				creatureID = 6229,
 				groups = {
 					i(9449),	-- Manual Crowd Pummeler
@@ -907,6 +942,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			e(422, {	-- Mekgineer Thermaplugg
+				-- #if CLASSIC
+				dungeonEncounterID = 2772,	-- Mekgineer Thermaplugg
+				-- #else
+				dungeonEncounterID = 382,	-- Mekgineer Thermaplugg
+				-- #endif
+				-- #if AFTER MOP
+				journalEncounterID = 422,	-- Mekgineer Thermaplugg
+				-- #endif
 				creatureID = 7800,
 				groups = {
 					ach(634),	-- Gnomeregan
@@ -955,6 +998,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(231, {
+		-- journalInstanceID = 231, gameMapID = 90,	-- Gnomeregan (inherited from the main declaration)
 		q(35601),	-- Gnomeregan Reward Quest - Normal completion
 		q(35602),	-- Gnomeregan Bonus Objective Reward Quest - kill Grubbis
 	}),

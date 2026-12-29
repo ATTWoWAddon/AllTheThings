@@ -2,6 +2,7 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(2981, {	-- Hyjal Summit
+	gameMapID = 2981,	-- Hyjal Summit
 	--lore = "",
 	icon = 409547,
 	zoneTextAreaID = 16597,	-- Hyjal Summit
@@ -42,6 +43,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			}),
 		}),
 		e(3337, {	-- Bandalar, Summit Guardian
+			dungeonEncounterID = 3337,	-- Bandalar, Summit Guardian
 			creatureID = 249790,
 			groups = {
 				i(278209),	-- Bandalar's Grasp
@@ -66,6 +68,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		e(3338, {	-- Old Gloomlurker
+			dungeonEncounterID = 3338,	-- Old Gloomlurker
 			creatureID = 250070,
 			groups = {
 				i(278416),	-- Belt of Faded Steps
@@ -89,9 +92,12 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		e(3339, {	-- Time-Lost Battalion
+			dungeonEncounterID = 3339,	-- Time-Lost Battalion
 			crs = {
 				263564,	-- Time-Lost Battalion Controller
 				250081,	-- Vaelorian
+				250080,	-- Basaltus
+				261790,	-- Astraea
 			},
 			groups = {
 				i(278498),	-- Astraea's Promise
@@ -116,6 +122,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		e(3340, {	-- Sylvestris and Stormwraith
+			dungeonEncounterID = 3340,	-- Sylvestris and Stormwraith
 			creatureID = 257638,	-- Sylvestris Dusksong
 			groups = {
 				i(278296),	-- Aerieguard Breastplate
@@ -140,6 +147,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		e(3341, {	-- Priestess of the Eclipse
+			dungeonEncounterID = 3341,	-- Priestess of the Eclipse
 			creatureID = 249787,	-- Anara Chillwind
 			groups = {
 				i(278300),	-- Astral Bindings
@@ -164,6 +172,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		e(3342, {	-- The Restoration of Ala'ro
+			dungeonEncounterID = 3342,	-- The Restoration of Ala'ro
 			creatureID = 253861,	-- Elder Minderel
 			groups = {
 				i(278322),	-- Bearclaw Bracers
@@ -188,6 +197,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		e(3343, {	-- Tracker Stillwind
+			dungeonEncounterID = 3343,	-- Tracker Stillwind
 			creatureID = 250074,
 			groups = {
 				i(278412),	-- Cloak of the Unerring
@@ -205,6 +215,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		e(3344, {	-- Ancient of Decay
+			dungeonEncounterID = 3344,	-- Ancient of Decay
 			creatureID = 250076,
 			groups = {
 				i(278251),	-- Blightbark Hauberk
@@ -230,6 +241,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		e(3345, {	-- Gharalis the Abyssal
+			dungeonEncounterID = 3345,	-- Gharalis the Abyssal
 			creatureID = 250075,
 			groups = {
 				i(280206),	-- Abysswalker Greathammer
@@ -253,6 +265,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		e(3346, {	-- Kathris the Haunted
+			dungeonEncounterID = 3346,	-- Kathris the Haunted
 			creatureID = 250077,
 			groups = {
 				i(279030),	-- Corrupted Pauldrons of the Harbinger
@@ -269,8 +282,8 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		e(3347, {	-- Council of Thorns
+			dungeonEncounterID = 3347,	-- Council of Thorns
 			crs = {
-				250080,	-- Basaltus
 				250082,	-- Elder Sendariel
 				250083,	-- Lady Starsong <Augur of Thorns>
 				250084,	-- Baelin Ashleaf
@@ -300,6 +313,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		e(3348, {	-- Nythus the Dreambound
+			dungeonEncounterID = 3348,	-- Nythus the Dreambound
 			creatureID = 250078,
 			provider = { "o", 673725 },	-- Dreambound Cache
 			groups = {
@@ -322,6 +336,7 @@ instanceroot(2981, {	-- Hyjal Summit
 			},
 		}),
 		e(3349, {	-- The Wild King
+			dungeonEncounterID = 3349,	-- The Wild King
 			creatureID = 250079,	-- Valdrus Blackthorne
 			groups = {
 				i(280207),	-- Amalgamation Splitter

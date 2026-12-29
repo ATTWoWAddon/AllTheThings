@@ -353,6 +353,32 @@ local CreationCatalyst = function(upgradeTrackID, groups)
 end
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[VIGILANT_GUARDIAN] = 2512,	-- Vigilant Guardian
+	[SKOLEX_THE_INSATIABLE_RAVENER] = 2542,	-- Skolex, the Insatiable Ravener
+	[ARTIFICER_XYMOX] = 2553,	-- Artificer Xy'mox
+	[DAUSEGNE_THE_FALLEN_ORACLE] = 2540,	-- Dausegne, the Fallen Oracle
+	[PROTOTYPE_PANTHEON] = 2544,	-- Prototype Pantheon
+	[LIHUVIM_PRINCIPAL_ARCHITECT] = 2539,	-- Lihuvim, Principal Architect
+	[HALONDRUS_THE_RECLAIMER] = 2529,	-- Halondrus the Reclaimer
+	[ANDUIN_WRYNN] = 2546,	-- Anduin Wrynn
+	[LORDS_OF_DREAD] = 2543,	-- Lords of Dread
+	[RYGELON] = 2549,	-- Rygelon
+	[THE_JAILER] = 2537,	-- The Jailer
+}
+InstanceHelper.JournalEncounterIDs = {
+	[VIGILANT_GUARDIAN] = 2458,	-- Vigilant Guardian
+	[SKOLEX_THE_INSATIABLE_RAVENER] = 2465,	-- Skolex, the Insatiable Ravener
+	[ARTIFICER_XYMOX] = 2470,	-- Artificer Xy'mox
+	[DAUSEGNE_THE_FALLEN_ORACLE] = 2459,	-- Dausegne, the Fallen Oracle
+	[PROTOTYPE_PANTHEON] = 2460,	-- Prototype Pantheon
+	[LIHUVIM_PRINCIPAL_ARCHITECT] = 2461,	-- Lihuvim, Principal Architect
+	[HALONDRUS_THE_RECLAIMER] = 2463,	-- Halondrus the Reclaimer
+	[ANDUIN_WRYNN] = 2469,	-- Anduin Wrynn
+	[LORDS_OF_DREAD] = 2457,	-- Lords of Dread
+	[RYGELON] = 2467,	-- Rygelon
+	[THE_JAILER] = 2464,	-- The Jailer
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -365,6 +391,8 @@ InstanceHelper.LFRQueueNPC = {	-- Queue NPC
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1195, {	-- Sepulcher of the First Ones
+		gameMapID = 2481,	-- Sepulcher of the First Ones
+		journalInstanceID = 1195,	-- Sepulcher of the First Ones
 		coord = { 80.9, 53.4, ZERETH_MORTIS },
 		timeline = { ADDED_9_2_0 },
 		maps = {
@@ -1119,6 +1147,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.SL, {
 	inst(1195, {	-- Sepulcher of the First Ones
+		-- journalInstanceID = 1195, gameMapID = 2481,	-- Sepulcher of the First Ones (inherited from the main declaration)
 		timeline = { ADDED_9_2_0 },
 		groups = {
 			-- Normal

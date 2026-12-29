@@ -18,11 +18,25 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[NAZJAR] = 1045,	-- Lady Naz'jar
+	[ULTHOK] = 1044,	-- Commander Ulthok
+	[GHURSHA] = 1046,	-- Mindbender Ghur'sha
+	[OZUMAT] = 1047,	-- Ozumat
+}
+InstanceHelper.JournalEncounterIDs = {
+	[NAZJAR] = 101,	-- Lady Naz'jar
+	[ULTHOK] = 102,	-- Commander Ulthok, the Festering Prince
+	[GHURSHA] = 103,	-- Mindbender Ghur'sha
+	[OZUMAT] = 104,	-- Ozumat
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(65, {	-- Throne of the Tides
+		gameMapID = 643,	-- Throne of the Tides
+		journalInstanceID = 65,	-- Throne of the Tides
 		mapID = 322,
 		coord = { 71.00, 29.00, VASHJIR_ABYSSAL_DEPTHS },	-- Abyssal Depths, Vashj'ir
 		timeline = { ADDED_4_0_3 },
@@ -272,6 +286,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(65, {
+		-- journalInstanceID = 65, gameMapID = 643,	-- Throne of the Tides (inherited from the main declaration)
 		q(35363),	-- Throne of the Tides Reward Quest - Normal completion
 		q(35365),	-- Throne of the Tides Reward Quest - Heroic completion / Timewalking completion
 		q(35364),	-- Throne of the Tides Bonus Reward - kill Mindbender Ghur'sha (Normal)

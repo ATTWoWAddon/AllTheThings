@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(2791, applyclassicphase(SOD_PHASE_FOUR, {	-- Storm Cliffs
+	gameMapID = 2791,	-- Storm Cliffs
 	lore = "The Storm Cliffs is a place in Azshara known for its weather and acts as the home away from home for the blue dragonflight.",
 	zoneTextAreaID = 15532,	-- Storm Cliffs
 	coord = { 43.5, 83.6, AZSHARA },
@@ -11,21 +12,24 @@ instanceroot(2791, applyclassicphase(SOD_PHASE_FOUR, {	-- Storm Cliffs
 	lvl = 60,
 	groups = {
 		n(6109, {	-- Azuregos
-			i(18704, {	-- Mature Blue Dragon Sinew
-				classes = { HUNTER },
-			}),
-			i(228381),	-- Cold Snap
-			i(228349),	-- Eskhandar's Left Claw
-			i(228382),	-- Fang of the Mystics
-			i(228347),	-- Typhoon
-			i(228385),	-- Crystal Adorned Crown
-			i(228389),	-- Drape of Benediction
-			i(228383),	-- Puissant Cape
-			i(228340),	-- Unmelting Ice Girdle
-			i(228345),	-- Leggings of Arcane Supremacy
-			i(228384),	-- Snowblind Shoes
-			i(228316),	-- Pattern: Incandescent Mooncloth Vest (RECIPE!)
-			i(228250),	-- Plans: Stronger-hold Gauntlets
+			dungeonEncounterID = 3027,	-- Azuregos
+			groups = {
+				i(18704, {	-- Mature Blue Dragon Sinew
+					classes = { HUNTER },
+				}),
+				i(228381),	-- Cold Snap
+				i(228349),	-- Eskhandar's Left Claw
+				i(228382),	-- Fang of the Mystics
+				i(228347),	-- Typhoon
+				i(228385),	-- Crystal Adorned Crown
+				i(228389),	-- Drape of Benediction
+				i(228383),	-- Puissant Cape
+				i(228340),	-- Unmelting Ice Girdle
+				i(228345),	-- Leggings of Arcane Supremacy
+				i(228384),	-- Snowblind Shoes
+				i(228316),	-- Pattern: Incandescent Mooncloth Vest (RECIPE!)
+				i(228250),	-- Plans: Stronger-hold Gauntlets
+			},
 		}),
 		n(6109, {	-- Azuregos
 			modelScale = 6.0,

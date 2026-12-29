@@ -19,6 +19,28 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[GARFROST] = 1999,	-- Forgemaster Garfrost
+	[ICK_AND_KRICK] = 2001,	-- Ick and Krick
+	[TYRANNUS] = 2000,	-- Scourgelord Tyrannus
+	-- #elseif MOP
+	[GARFROST] = { [DIFFICULTY.DUNGEON.NORMAL] = 833 },	-- Forgemaster Garfrost
+	[ICK_AND_KRICK] = { [DIFFICULTY.DUNGEON.NORMAL] = 835 },	-- Krick
+	[TYRANNUS] = { [DIFFICULTY.DUNGEON.NORMAL] = 837 },	-- Scourgelord Tyrannus
+	-- #else
+	[GARFROST] = 833,	-- Forgemaster Garfrost
+	[ICK_AND_KRICK] = 835,	-- Krick
+	[TYRANNUS] = 837,	-- Overlrod Tyrannus
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[GARFROST] = 608,	-- Forgemaster Garfrost
+	[ICK_AND_KRICK] = 609,	-- Ick and Krick
+	[TYRANNUS] = 610,	-- Scourgelord Tyrannus
+}
+-- #endif
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
@@ -29,6 +51,10 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_FOUR, {
 	inst(278, {	-- Pit of Saron
+		gameMapID = 658,	-- Pit of Saron
+		-- #if AFTER MOP
+		journalInstanceID = 278,	-- Pit of Saron
+		-- #endif
 		mapID = PIT_OF_SARON,
 		coord = { 52.3, 89.3, ICECROWN },
 		timeline = { ADDED_3_3_0 },
@@ -319,6 +345,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(278, {
+		-- journalInstanceID = 278, gameMapID = 658,	-- Pit of Saron (inherited from the main declaration)
 		q(35438),	-- Pit of Saron Reward Quest - Normal completion
 		q(35440),	-- Pit of Saron Reward Quest - Heroic completion
 	}),

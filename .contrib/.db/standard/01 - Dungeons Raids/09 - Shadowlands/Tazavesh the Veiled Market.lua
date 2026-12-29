@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1194, {	-- Tazavesh, the Veiled Market
+		gameMapID = 2441,	-- Tazavesh, the Veiled Market
+		journalInstanceID = 1194,	-- Tazavesh, the Veiled Market
 		coords = {
 			{ 88.9, 44.3, TAZAVESH_THE_VEILED_MARKET_WORLD },
 			-- #if AFTER 11.2.0
@@ -250,6 +252,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				timeline = { ADDED_9_2_0 },
 				groups = {
 					e(2437, {	-- Zo'phex the Sentinel
+						dungeonEncounterID = 2425,	-- Zo'phex the Sentinel
+						journalEncounterID = 2437,	-- Zo'phex the Sentinel
 						crs = { 175616 },	-- Zo'phex
 						groups = {
 							-- Conduits
@@ -270,6 +274,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2454, {	-- The Menagerie
+						dungeonEncounterID = 2441,	-- The Grand Menagerie
+						journalEncounterID = 2454,	-- The Grand Menagerie
 						crs = {
 							176555,	-- Achillite
 							176556,	-- Alcruux
@@ -305,6 +311,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2436, {	-- Mailroom Mayhem
+						dungeonEncounterID = 2424,	-- Mailroom Mayhem
+						journalEncounterID = 2436,	-- Mailroom Mayhem
 						crs = { 175646 },	-- P.O.S.T. Master
 						groups = {
 							i(186534),	-- Gizmo (PET!)
@@ -327,6 +335,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2452, {	-- Au'myza's Oasis
+						dungeonEncounterID = 2440,	-- Myza's Oasis
+						journalEncounterID = 2452,	-- Myza's Oasis
 						crs = { 176563 },	-- Zo'gron
 						groups = {
 							i(187256, {	-- Hips' Spare Fedora
@@ -358,6 +368,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2451, {	-- So'azmi
+						dungeonEncounterID = 2437,	-- So'azmi
+						journalEncounterID = 2451,	-- So'azmi
 						crs = { 175806 },	-- So'azmi
 						groups = {
 							-- Conduits
@@ -383,6 +395,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2448, {	-- Hylbrande
+						dungeonEncounterID = 2426,	-- Hylbrande
+						journalEncounterID = 2448,	-- Hylbrande
 						crs = { 175663 },	-- Hylbrande
 						groups = {
 							-- Conduits
@@ -413,6 +427,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2449, {	-- Timecap'n Hooktail
+						dungeonEncounterID = 2419,	-- Timecap'n Hooktail
+						journalEncounterID = 2449,	-- Timecap'n Hooktail
 						crs = { 175546 },	-- Timecap'n Hooktail
 						groups = {
 							-- Conduits
@@ -438,6 +454,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						},
 					}),
 					e(2455, {	-- So'leah
+						dungeonEncounterID = 2442,	-- So'leah
+						journalEncounterID = 2455,	-- So'leah
 						crs = { 177269 },	-- So'leah
 						groups = {
 							i(186638),	-- Cartel Master's Gearglider (MOUNT!)
@@ -729,6 +747,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.SL, {
 	inst(1194, {	-- Tazavesh, the Veiled Market
+		-- journalInstanceID = 1194, gameMapID = 2441,	-- Tazavesh, the Veiled Market (inherited from the main declaration)
 		timeline = { ADDED_9_1_0 },
 		groups = {
 			q(92651, {	-- Deathless Attempt Finished

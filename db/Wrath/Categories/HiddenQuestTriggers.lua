@@ -6,7 +6,7 @@ categories.HiddenQuestTriggers={
 x(1,{awp=10100,g={
 h(-61,{
 hqt(78650)}),
-inst(760,{isRaid=1,savedInstanceID=249,g={
+inst(760,{gameMapID=249,isRaid=1,savedInstanceID=249,g={
 hqt(76175)}}),
 hqt(934,{description="This quest gets marked as completed when you complete the quest ' Crown of the Earth (5/6)' (7383).",r=2,rwp=10700,u=2}),
 m(1414,{maps={1464},g={
@@ -25,9 +25,9 @@ hqt(236)}}),
 x(2,{awp=20003,g={
 hqt(11116),
 hqt(11087),
-inst(255,{savedInstanceID=269,g={
+inst(255,{gameMapID=269,savedInstanceID=269,g={
 hqt(10737)}}),
-inst(260,{savedInstanceID=547,g={
+inst(260,{gameMapID=547,savedInstanceID=547,g={
 hqt(11115)}}),
 m(1414,{maps={1464},u=3,g={
 m(1950,{
@@ -50,13 +50,13 @@ h(-582,{awp=20400,e=11,g={
 h(-45,{e=11,g={
 hqt(11976,{e=11})}})}})}}),
 x(3,{awp=30003,g={
-inst(758,{awp=30300,isRaid=1,savedInstanceID=631,g={
+inst(758,{awp=30300,gameMapID=631,isRaid=1,savedInstanceID=631,g={
 hqt(24808,{repeatable=1}),
 hqt(24809,{repeatable=1}),
 hqt(24810,{repeatable=1}),
 hqt(24811,{repeatable=1}),
 hqt(25238,{repeatable=1})}}),
-inst(760,{isRaid=1,savedInstanceID=249,g={
+inst(760,{gameMapID=249,isRaid=1,savedInstanceID=249,g={
 hqt(83713),
 hqt(87379)}}),
 m(113,{

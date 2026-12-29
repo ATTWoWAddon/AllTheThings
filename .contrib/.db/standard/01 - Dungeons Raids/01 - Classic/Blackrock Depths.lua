@@ -56,9 +56,12 @@ end]];
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(228, {	-- Blackrock Depths
+		gameMapID = 230,	-- Blackrock Depths (dungeon)
 		-- #if BEFORE MOP
 		lore = "Once the capital city of the Dark Iron dwarves, this volcanic labyrinth now serves as the seat of power for Ragnaros the Firelord. Ragnaros has uncovered the secret to creating life from stone and plans to build an army of unstoppable golems to aid him in conquering the whole of Blackrock Mountain. Obsessed with defeating Nefarian and his draconic minions, Ragnaros will go to any extreme to achieve final victory.",
 		zoneTextAreaID = 1584,	-- Blackrock Depths
+		-- #else
+		journalInstanceID = 228,	-- Blackrock Depths (dungeon)
 		-- #endif
 		description = "The best route for a full clear is to enter Shadowforge City first time through the Dark Iron Highway. The Detention Block can be cleared whenever.",
 		mapID = BLACKROCK_DEPTHS,
@@ -2540,6 +2543,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(DETENTION_BLOCK, {
 				e(369, {	-- High Interrogator Gerstahn
+					dungeonEncounterID = 227,	-- High Interrogator Gerstahn
+					-- #if AFTER MOP
+					journalEncounterID = 369,	-- High Interrogator Gerstahn
+					-- #endif
 					creatureID = 9018,
 					groups = {
 						i(11140),	-- Prison Cell Key
@@ -2550,6 +2557,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(370, {	-- Lord Roccor
+					dungeonEncounterID = 228,	-- Lord Roccor
+					-- #if AFTER MOP
+					journalEncounterID = 370,	-- Lord Roccor
+					-- #endif
 					creatureID = 9025,
 					groups = {
 						i(45050, {	-- Formula: Smoking Heart of the Mountain [BOP] (RECIPE!)
@@ -2574,6 +2585,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(371, {	-- Houndmaster Grebmar
+					dungeonEncounterID = 229,	-- Houndmaster Grebmar
+					-- #if AFTER MOP
+					journalEncounterID = 371,	-- Houndmaster Grebmar
+					-- #endif
 					creatureID = 9319,
 					groups = {
 						i(11628),	-- Houndmaster's Bow
@@ -2583,6 +2598,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(372, {	-- Ring of Law
+					dungeonEncounterID = 230,	-- Ring of Law
+					-- #if AFTER MOP
+					journalEncounterID = 372,	-- Ring of Law
+					-- #endif
 					description = "Approaching the center of the ring will start an event, and the High Justice will appear and approach one of the gates and release three waves of non-elite enemies, followed by one of six possible mini-bosses.",
 					creatureID = 10096,	-- High Justice Grimstone
 					groups = {
@@ -2648,6 +2667,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(377, {	-- Bael'gar
+					dungeonEncounterID = 235,	-- Bael'Gar
+					-- #if AFTER MOP
+					journalEncounterID = 377,	-- Bael'Gar
+					-- #endif
 					creatureID = 9016,
 					groups = {
 						i(11803),	-- Force of Magma
@@ -2660,6 +2683,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(374, {	-- Lord Incendius
+					dungeonEncounterID = 232,	-- Lord Incendius
+					-- #if AFTER MOP
+					journalEncounterID = 374,	-- Lord Incendius
+					-- #endif
 					creatureID = 9017,
 					groups = {
 						applyclassicphase(PHASE_FIVE, i(21987)),	-- Incendicite of Incendius
@@ -2680,6 +2707,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(376, {	-- Fineous Darkvire <Chief Architect>
+					dungeonEncounterID = 234,	-- Fineous Darkvire
+					-- #if AFTER MOP
+					journalEncounterID = 376,	-- Fineous Darkvire
+					-- #endif
 					creatureID = 9056,
 					groups = {
 						i(11840),	-- Master Builder's Shirt
@@ -2695,6 +2726,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(SHADOWFORGE_CITY, {
 				e(373, {	-- Pyromancer Loregrain
+					dungeonEncounterID = 231,	-- Pyromancer Loregrain
+					-- #if AFTER MOP
+					journalEncounterID = 373,	-- Pyromancer Loregrain
+					-- #endif
 					creatureID = 9024,
 					groups = {
 						i(11207),	-- Formula: Enchant Weapon - Fiery Weapon (RECIPE!)
@@ -2708,6 +2743,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(375, {	-- Warder Stilgiss
+					dungeonEncounterID = 233,	-- Warder Stilgiss
+					-- #if AFTER MOP
+					journalEncounterID = 375,	-- Warder Stilgiss
+					-- #endif
 					creatureID = 9041,
 					groups = {
 						i(11784),	-- Arbiter's Blade
@@ -2784,6 +2823,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(378, {	-- General Angerforge
+					dungeonEncounterID = 236,	-- General Angerforge
+					-- #if AFTER MOP
+					journalEncounterID = 378,	-- General Angerforge
+					-- #endif
 					creatureID = 9033,
 					groups = {
 						i(11464),	-- Marshal Windsor's Lost Information
@@ -2806,6 +2849,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(379, {	-- Golem Lord Argelmach
+					dungeonEncounterID = 237,	-- Golem Lord Argelmach
+					-- #if AFTER MOP
+					journalEncounterID = 379,	-- Golem Lord Argelmach
+					-- #endif
 					creatureID = 8983,
 					groups = {
 						i(11268),	-- Head of Argelmach
@@ -2820,6 +2867,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(380, {	-- Hurley Blackbreath
+					dungeonEncounterID = 238,	-- Hurley Blackbreath
+					-- #if AFTER MOP
+					journalEncounterID = 380,	-- Hurley Blackbreath
+					-- #endif
 					creatureID = 9537,
 					provider = { "o", 164911 },	-- Thunderbrew Lager Keg
 					description = "Break the 3 Thunderbrew Lager Kegs to start the encounter.",
@@ -2841,6 +2892,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(9543, {	-- Ribbly Screwspigot
+					dungeonEncounterID = 240,	-- Ribbly Screwspigot
+					-- #if MOP
+					journalEncounterID = 382,	-- Ribbly Screwspigot. ATT keeps his NPC ID as the encounter key.
+					-- #endif
 					creatureID = 9543,
 					description = "Speak to him to start the encounter.",
 					groups = {
@@ -2856,6 +2911,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(383, {	-- Plugger Spazzring
+					dungeonEncounterID = 241,	-- Plugger Spazzring
+					-- #if AFTER MOP
+					journalEncounterID = 383,	-- Plugger Spazzring
+					-- #endif
 					creatureID = 9499,
 					groups = {
 						i(18653),	-- Schematic: Goblin Jumper Cables XL (RECIPE!)
@@ -2879,6 +2938,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				})),
 				e(381, {	-- Phalanx
+					dungeonEncounterID = 239,	-- Phalanx
+					-- #if AFTER MOP
+					journalEncounterID = 381,	-- Phalanx
+					-- #endif
 					creatureID = 9502,
 					description = "Private Rocknot must be sent into a drunken rage to aggro Phalanx.\nTo do that, give him 6 dark iron ale mugs, which can be bought from Plugger Spazzring.\nRocknot will break one of the kegs, it'll blow the door open and Phalanx will be angry.",
 					groups = {
@@ -2903,6 +2966,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(384, {	-- Ambassador Flamelash
+					dungeonEncounterID = 242,	-- Ambassador Flamelash
+					-- #if AFTER MOP
+					journalEncounterID = 384,	-- Ambassador Flamelash
+					-- #endif
 					creatureID = 9156,
 					groups = {
 						i(11809),	-- Flame Wrath
@@ -2921,6 +2988,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 				}),
 				e(385, {	-- The Seven
+					dungeonEncounterID = 243,	-- The Seven
+					-- #if AFTER MOP
+					journalEncounterID = 385,	-- The Seven
+					-- #endif
 					creatureID = 9039,	-- Doom'rel
 					provider = { "o", 169243 },	-- Chest of The Seven
 					modelScale = 3,
@@ -2938,6 +3009,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(386, {	-- Magmus
+					dungeonEncounterID = 244,	-- Magmus
+					-- #if AFTER MOP
+					journalEncounterID = 386,	-- Magmus
+					-- #endif
 					creatureID = 9938,
 					groups = {
 						applyclassicphase(PHASE_FIVE, i(22208)),	-- Lavastone Hammer
@@ -2957,6 +3032,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				-- #if BEFORE 7.3.2
 				n(8929, {	-- Princess Moira Bronzebeard <Princess of Ironforge> / Thaurissan High Priest
+					-- #if BEFORE TBC
+					dungeonEncounterID = 2789,	-- Princess Moira Bronzebeard
+					-- #endif
 					description = "In order to be eligible for this loot, you need to have completed The Princess's Surprise or The Princess Saved?. Those quests were removed in 4.0.3, but characters who completed them before then still receive this loot.",
 					sourceQuests = {
 						4363,	-- The Princess's Surprise
@@ -2991,6 +3069,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 				-- #endif
 				e(387, {	-- Emperor Dagran Thaurissan
+					-- #if CLASSIC
+					dungeonEncounterID = 2790,	-- Emperor Dagran Thaurissan
+					-- #else
+					dungeonEncounterID = 245,	-- Emperor Dagran Thaurissan
+					-- #endif
+					-- #if AFTER MOP
+					journalEncounterID = 387,	-- Emperor Dagran Thaurissan
+					-- #endif
 					creatureID = 9019,
 					groups = {
 						ach(642),	-- Blackrock Depths
@@ -3044,6 +3130,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.WOD, {
 		inst(228, {
+			-- journalInstanceID = 228, gameMapID = 230,	-- Blackrock Depths (inherited from the main declaration)
 			q(35899),	-- Blackrock Depths (Detention Block) Reward Quest - Normal completion
 			q(35901),	-- Blackrock Depths (Detention Bonus) Reward Quest
 			q(35902),	-- Blackrock Depths (Upper City) Reward Quest - Normal completion
@@ -3053,6 +3140,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.TWW, {
 		inst(228, {
+			-- journalInstanceID = 228, gameMapID = 230,	-- Blackrock Depths (inherited from the main declaration)
 			timeline = { ADDED_11_0_5 },
 			groups = {
 				q(82739),	-- ???

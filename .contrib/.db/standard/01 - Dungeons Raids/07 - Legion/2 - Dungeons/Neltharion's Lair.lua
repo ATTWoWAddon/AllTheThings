@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(767, {	-- Neltharion's Lair
+		gameMapID = 1458,	-- Neltharion's Lair
+		journalInstanceID = 767,	-- Neltharion's Lair
 		mapID = 731,
 		coord = { 49.5, 68.5, HIGHMOUNTAIN },
 		lvl = 98,
@@ -130,16 +132,26 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				cr(91003, e(1662, {	-- Rokmora
-					i(205973, {	-- Rod of Crystalline Energies
-						timeline = { ADDED_11_0_2 },
-					}),
+					dungeonEncounterID = 1790,	-- Rokmora
+					journalEncounterID = 1662,	-- Rokmora
+					groups = {
+						i(205973, {	-- Rod of Crystalline Energies
+							timeline = { ADDED_11_0_2 },
+						}),
+					},
 				})),
 				cr(91004, e(1665, {	-- Ularogg Cragshaper
+					dungeonEncounterID = 1791,	-- Ularogg Cragshaper
+					journalEncounterID = 1665,	-- Ularogg Cragshaper
 				})),
 				cr(91005, e(1673, {	-- Naraxas
-					i(205974, {	-- Monstrous Gluttony
-						timeline = { ADDED_11_0_2 },
-					}),
+					dungeonEncounterID = 1792,	-- Naraxas
+					journalEncounterID = 1673,	-- Naraxas
+					groups = {
+						i(205974, {	-- Monstrous Gluttony
+							timeline = { ADDED_11_0_2 },
+						}),
+					},
 				})),
 				cr(91007, e(1687, {	-- Dargrul
 					ach(10795),	-- Neltharion's Lair
@@ -219,10 +231,14 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS, {
 				cr(91007, e(1687, {	-- Dargrul
-					ach(10796),	-- Heroic: Neltharion's Lair
-					i(137854),	-- Design: Intrepid Necklace of Prophecy [Rank 3] (RECIPE!)
-					i(137864),	-- Design: Shadowruby Band [Rank 2] (RECIPE!)
-					i(127928),	-- Recipe: Unbending Potion [Rank 2] (RECIPE!)
+					dungeonEncounterID = 1793,	-- Dargrul the Underking
+					journalEncounterID = 1687,	-- Dargrul the Underking
+					groups = {
+						ach(10796),	-- Heroic: Neltharion's Lair
+						i(137854),	-- Design: Intrepid Necklace of Prophecy [Rank 3] (RECIPE!)
+						i(137864),	-- Design: Shadowruby Band [Rank 2] (RECIPE!)
+						i(127928),	-- Recipe: Unbending Potion [Rank 2] (RECIPE!)
+					},
 				})),
 			}),
 			d(DIFFICULTY.DUNGEON.HEROIC, {

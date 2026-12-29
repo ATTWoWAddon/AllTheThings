@@ -36,8 +36,11 @@ local WICKED_GROTTO = createHeader({
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(232, {	-- Maraudon
+		gameMapID = 349,	-- Maraudon
 		-- #if BEFORE MOP
 		lore = "Protected by the fierce Maraudine centaur, Maraudon is one of the most sacred sites within Desolace. The great temple/cavern is the burial place of Zaetar, one of two immortal sons born to the demigod, Cenarius. Legend holds that Zaetar and the earth elemental princess, Theradras, sired the misbegotten centaur race. It is said that upon their emergence, the barbaric centaur turned on their father and killed him. Some believe that Theradras, in her grief, trapped Zaetar's spirit within the winding cavern - used its energies for some malign purpose. The subterranean tunnels are populated by the vicious, long-dead ghosts of the Centaur Khans, as well as Theradras' own raging, elemental minions.",
+		-- #else
+		journalInstanceID = 232,	-- Maraudon
 		-- #endif
 		zoneTextAreaID = 2100,	-- Maraudon
 		mapID = MARAUDON,
@@ -306,6 +309,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				coord = { 78.0, 55.7, MARAUDON_OUTDOOR_LEVEL1 },	-- Maraudon [Orange], The Wicked Grotto [Desolace]
 				groups = {
 					e(423, {	-- Noxxion
+						dungeonEncounterID = 422,	-- Noxxion
+						-- #if AFTER MOP
+						journalEncounterID = 423,	-- Noxxion
+						-- #endif
 						creatureID = 13282,
 						groups = {
 							i(17702),	-- Celebrian Rod
@@ -321,6 +328,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(424, {	-- Razorlash
+						dungeonEncounterID = 423,	-- Razorlash
+						-- #if AFTER MOP
+						journalEncounterID = 424,	-- Razorlash
+						-- #endif
 						creatureID = 12258,
 						groups = {
 							i(132562, {	-- Leaf-Scale Pauldrons
@@ -345,6 +356,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				groups = {
 					-- #if AFTER 4.0.3
 					e(425, {	-- Tinkerer Gizlock
+						dungeonEncounterID = 427,	-- Tinkerer Gizlock
+						-- #if AFTER MOP
+						journalEncounterID = 425,	-- Tinkerer Gizlock
+						-- #endif
 						creatureID = 13601,
 						groups = {
 							i(17719),	-- Inventor's Focal Sword
@@ -357,6 +372,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					-- #endif
 					e(427, {	-- Lord Vyletongue
+						dungeonEncounterID = 424,	-- Lord Vyletongue
+						-- #if AFTER MOP
+						journalEncounterID = 427,	-- Lord Vyletongue
+						-- #endif
 						creatureID = 12236,
 						groups = {
 							i(17703),	-- Celebrian Diamond
@@ -391,6 +410,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 				groups = {
 					e(428, {	-- Celebras the Cursed
+						dungeonEncounterID = 425,	-- Celebras the Cursed
+						-- #if AFTER MOP
+						journalEncounterID = 428,	-- Celebras the Cursed
+						-- #endif
 						creatureID = 12225,
 						groups = {
 							i(17738),	-- Claw of Celebras
@@ -402,6 +425,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(429, {	-- Landslide
+						dungeonEncounterID = 426,	-- Landslide
+						-- #if AFTER MOP
+						journalEncounterID = 429,	-- Landslide
+						-- #endif
 						creatureID = 12203,
 						groups = {
 							i(17943),	-- Fist of Stone
@@ -416,6 +443,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					-- #if BEFORE 4.0.3
 					e(425, {	-- Tinkerer Gizlock
+						dungeonEncounterID = 427,	-- Tinkerer Gizlock
 						creatureID = 13601,
 						groups = {
 							i(17719),	-- Inventor's Focal Sword
@@ -428,6 +456,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					-- #endif
 					e(430, {	-- Rotgrip
+						dungeonEncounterID = 428,	-- Rotgrip
+						-- #if AFTER MOP
+						journalEncounterID = 430,	-- Rotgrip
+						-- #endif
 						creatureID = 13596,
 						modelScale = 1.5,
 						groups = {
@@ -443,6 +475,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(431, {	-- Princess Theradras
+						dungeonEncounterID = 429,	-- Princess Theradras
+						-- #if AFTER MOP
+						journalEncounterID = 431,	-- Princess Theradras
+						-- #endif
 						creatureID = 12201,
 						modelScale = 2,
 						groups = {
@@ -468,6 +504,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(232, {
+		-- journalInstanceID = 232, gameMapID = 349,	-- Maraudon (inherited from the main declaration)
 		q(35885),	-- Maraudon (Wicked Grotto) Reward Quest - Normal completion
 		q(35886),	-- Maraudon (Foulspore Cavern) Reward Quest - Normal completion
 		q(35887),	-- Maraudon (Earth Song Falls) Reward Quest - Normal completion

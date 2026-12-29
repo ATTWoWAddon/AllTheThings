@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1272, {	-- Cinderbrew Meadery
+		gameMapID = 2661,	-- Cinderbrew Meadery
+		journalInstanceID = 1272,	-- Cinderbrew Meadery
 		coord = { 76.6, 43.8, ISLE_OF_DORN },
 		maps = { 2335 },	-- Cinderbrew Meadery
 		groups = {
@@ -26,6 +28,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2586, {	-- Brew Master Aldryr
+					dungeonEncounterID = 2900,	-- Brewmaster Aldryr
+					journalEncounterID = 2586,	-- Brew Master Aldryr
 					crs = { 210271 },	-- Brew Master Aldryr
 					groups = {
 						i(221053),	-- Battle-Scarred Fisticuffs
@@ -36,6 +40,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2588, {	-- Benk Buzzbee
+					dungeonEncounterID = 2931,	-- Benk Buzzbee
+					journalEncounterID = 2588,	-- Benk Buzzbee
 					crs = { 218002 },	-- Benk Buzzbee <Beekeeper>
 					groups = {
 						i(221201),	-- Fireproof Cinderbee Perch
@@ -48,6 +54,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2587, {	-- I'pa
+					dungeonEncounterID = 2929,	-- I'pa
+					journalEncounterID = 2587,	-- I'pa
 					crs = { 210267 },	-- I'pa
 					groups = {
 						i(221058),	-- Brewery Toiler's Waistband
@@ -60,6 +68,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2589, {	-- Goldie Baronbottom
+					dungeonEncounterID = 2930,	-- Goldie Baronbottom
+					journalEncounterID = 2589,	-- Goldie Baronbottom
 					crs = { 214661 },	-- Goldie Baronbottom <BEE.E.O.>
 					groups = {
 						ach(40361),	-- Cinderbrew Meadery

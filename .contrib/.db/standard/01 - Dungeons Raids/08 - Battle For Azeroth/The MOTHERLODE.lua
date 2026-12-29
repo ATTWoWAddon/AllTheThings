@@ -11,7 +11,7 @@ local EncounterToCRS = {
 	[PUMMELER] = { 129214 },	-- Coin-Operated Crowd Pummeler
 	[AZEROKK] = { 129227 },	-- Azerokk
 	[RIXXA] = { 129231 },	-- Rixxa Fluxflame
-	[MOGUL] = { 129232, 132713 },	-- Stix Bunkjunker
+	[MOGUL] = { 129232, 132713 },	-- Mogul Razdunk
 }
 ------ EncounterToLoot ------
 local EncounterToLoot = {
@@ -86,6 +86,18 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[PUMMELER] = 2105,	-- Coin-Operated Crowd Pummeler
+	[AZEROKK] = 2106,	-- Azerokk
+	[RIXXA] = 2107,	-- Rixxa Fluxfume
+	[MOGUL] = 2108,	-- Mogul Razdunk
+}
+InstanceHelper.JournalEncounterIDs = {
+	[PUMMELER] = 2109,	-- Coin-Operated Crowd Pummeler
+	[AZEROKK] = 2114,	-- Azerokk
+	[RIXXA] = 2115,	-- Rixxa Fluxflame
+	[MOGUL] = 2116,	-- Mogul Razdunk
+}
 local Boss, BossOnly, Difficulty, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.ZoneDrops
 
@@ -329,6 +341,8 @@ appendAllGroups(INSTANCE_GROUPS, SeasonDifficultyGroups)
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1012, {	-- The MOTHERLODE!!
+		gameMapID = 1594,	-- The MOTHERLODE!!
+		journalInstanceID = 1012,	-- The MOTHERLODE!!
 		coords = {
 			{ 39.2, 71.5, ZULDAZAR },	-- Alliance
 			{ 44.3, 92.6, DAZARALOR },	-- Horde

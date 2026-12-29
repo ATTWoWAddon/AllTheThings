@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1036, {	-- Shrine of the Storm
+		gameMapID = 1864,	-- Shrine of the Storm
+		journalInstanceID = 1036,	-- Shrine of the Storm
 		coord = { 78.8, 26.5, STORMSONG_VALLEY },
 		maps = {
 			1039,	-- Shrine of the Storm
@@ -54,6 +56,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2156, {	-- Vol'zith the Whisperer
+					dungeonEncounterID = 2133,	-- Vol'zith the Whisperer
+					journalEncounterID = 2156,	-- Vol'zith the Whisperer
 					crs = { 134069 },	-- Vol'zith the Whisperer
 					groups = {
 						i(245681, {	-- Tidesage's Fireplace
@@ -64,6 +68,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				e(2153, {	-- Aqu'sirr
+					dungeonEncounterID = 2130,	-- Aqu'sirr
+					journalEncounterID = 2153,	-- Aqu'sirr
 					crs = {
 						134056,	-- Aqu'sirr
 						134828,	-- Aqualing
@@ -78,6 +84,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2154, {	-- Tidesage Council
+					dungeonEncounterID = 2131,	-- Tidesage Council
+					journalEncounterID = 2154,	-- Tidesage Council
 					crs = {
 						134063,	-- Brother Ironhull
 						134058,	-- Galecaller Faye
@@ -93,6 +101,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2155, {	-- Lord Stormsong
+					dungeonEncounterID = 2132,	-- Lord Stormsong
+					journalEncounterID = 2155,	-- Lord Stormsong
 					crs = {
 						134060,	-- Lord Stormsong
 					},

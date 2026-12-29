@@ -24,11 +24,31 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[ANHUUR] = 1080,	-- Temple Guardian Anhuur
+	[PTAH] = 1076,	-- Earthrager Ptah
+	[ANRAPHET] = 1075,	-- Anraphet
+	[ISISET] = 1077,	-- Isiset
+	[AMMUNAE] = 1074,	-- Ammunae
+	[SETESH] = 1079,	-- Setesh
+	[RAJH] = 1078,	-- Rajh
+}
+InstanceHelper.JournalEncounterIDs = {
+	[ANHUUR] = 124,	-- Temple Guardian Anhuur
+	[PTAH] = 125,	-- Earthrager Ptah
+	[ANRAPHET] = 126,	-- Anraphet
+	[ISISET] = 127,	-- Isiset, Construct of Magic
+	[AMMUNAE] = 128,	-- Ammunae, Construct of Life
+	[SETESH] = 129,	-- Setesh, Construct of Destruction
+	[RAJH] = 130,	-- Rajh, Construct of Sun
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(70, {	-- Halls of Origination
+		gameMapID = 644,	-- Halls of Origination
+		journalInstanceID = 70,	-- Halls of Origination
 		mapID = 297,
 		coord = { 71.81, 52.16, ULDUM },	-- Halls of Origination
 		timeline = { ADDED_4_0_3 },
@@ -314,6 +334,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(70, {
+		-- journalInstanceID = 70, gameMapID = 644,	-- Halls of Origination (inherited from the main declaration)
 		q(35415),	-- Halls of Origination Reward Quest
 		q(35424),	-- Halls of Origination Reward Quest
 		q(35420),	-- Halls of Origination Bonus Rewards

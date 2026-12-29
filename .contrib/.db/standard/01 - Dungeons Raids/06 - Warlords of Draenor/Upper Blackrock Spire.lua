@@ -49,11 +49,27 @@ local CommonDropSlots = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[OREBENDER] = 1761,	-- Orebender Gor'ashan
+	[KYRAK] = 1758,	-- Kyrak
+	[THARBECK] = 1759,	-- Commander Tharbek
+	[RAGEWING] = 1760,	-- Ragewing the Untamed
+	[ZAELA] = 1762,	-- Warlord Zaela
+}
+InstanceHelper.JournalEncounterIDs = {
+	[OREBENDER] = 1226,	-- Orebender Gor'ashan
+	[KYRAK] = 1227,	-- Kyrak
+	[THARBECK] = 1228,	-- Commander Tharbek
+	[RAGEWING] = 1229,	-- Ragewing the Untamed
+	[ZAELA] = 1234,	-- Warlord Zaela
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(559, {	-- Upper Blackrock Spire
+		gameMapID = 1358,	-- Upper Blackrock Spire
+		journalInstanceID = 559,	-- Upper Blackrock Spire
 		coord = { 78.94, 33.62, BLACKROCK_MOUNTAIN },
 		maps = { UPPER_BLACKROCK_SPIRE_WOD, 617, 618 },
 		lvl = 100,
@@ -234,6 +250,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(559, {
+		-- journalInstanceID = 559, gameMapID = 1358,	-- Upper Blackrock Spire (inherited from the main declaration)
 		q(36865),	-- UBRS Event Dungeon Reward Quest
 		q(34554),	-- Upper Blackrock Spire Challenge Mode - Bronze Addition (Nth)
 		q(34531),	-- Upper Blackrock Spire Challenge Mode - Consolation (Nth)

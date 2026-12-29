@@ -73,8 +73,11 @@ local SERVICE_ENTRANCE = createHeader({
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(236, {	-- Stratholme
+		gameMapID = 329,	-- Stratholme
 		-- #if BEFORE MOP
 		lore = "Once the jewel of northern Lordaeron, the city of Stratholme is where Prince Arthas turned against his mentor, Uther Lightbringer, and slaughtered hundreds of his own subjects who were believed to have contracted the dreaded plague of undeath. Arthas' downward spiral and ultimate surrender to the Lich King soon followed. The broken city is now inhabited by the undead Scourge	-- led by the powerful lich, Kel'Thuzad. A contingent of Scarlet Crusaders, led by Grand Crusader Dathrohan, also holds a portion of the ravaged city. The two sides are locked in constant, violent combat. Those adventurers brave (or foolish) enough to enter Stratholme will be forced to contend with both factions before long. It is said that the city is guarded by three massive watchtowers, as well as powerful necromancers, banshees and abominations. There have also been reports of a malefic Death Knight riding atop an unholy steed, dispensing indiscriminate wrath on all those who venture within the realm of the Scourge.",
+		-- #else
+		journalInstanceID = 236,	-- Stratholme (MoP) / Stratholme - Main Gate (Retail)
 		-- #endif
 		zoneTextAreaID = 2017,	-- Stratholme
 		-- #if BEFORE 4.0.3
@@ -682,12 +685,20 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					n(RARES, {
 						n(10393, {	-- Skul
-							i(13396),	-- Skul's Ghastly Touch
-							i(13394),	-- Skul's Cold Embrace
-							i(13395),	-- Skul's Fingerbone Claws
+							-- #if BEFORE TBC
+							dungeonEncounterID = 2799,	-- Skul
+							-- #endif
+							groups = {
+								i(13396),	-- Skul's Ghastly Touch
+								i(13394),	-- Skul's Cold Embrace
+								i(13395),	-- Skul's Fingerbone Claws
+							},
 						}),
 					}),
 					n(11058, {	-- Fras Siabi / Ezra Grimm
+						-- #if BEFORE TBC
+						dungeonEncounterID = 2797,	-- Ezra Grimm
+						-- #endif
 						-- #if BEFORE 4.0.3
 						description = "In order to summon this boss, one of your party members must be on the quest.",
 						-- #endif
@@ -722,6 +733,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					-- #endif
 					n(11143, {	-- Postmaster Malown
+						-- #if BEFORE TBC
+						dungeonEncounterID = 2798,	-- Postmaster Malown
+						-- #elseif AFTER 11.0.5
+						dungeonEncounterID = 1885,	-- Postmaster Malown
+						journalEncounterID = 2633,	-- Postmaster Malown
+						-- #endif
 						description =
 							-- #if AFTER 4.0.3
 							"Click any 3 mailboxes in the instance to get Postmaster Malown to spawn.",
@@ -748,6 +765,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(443, {	-- Hearthsinger Forresten
+						dungeonEncounterID = 473,	-- Hearthsinger Forresten
+						-- #if AFTER MOP
+						journalEncounterID = 443,	-- Hearthsinger Forresten
+						-- #endif
 						creatureID = 10558,	-- Hearthsinger Forresten
 						groups = {
 							i(13379),	-- Piccolo of the Flaming Fire
@@ -764,6 +785,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(450, {	-- The Unforgiven
+						dungeonEncounterID = 472,	-- The Unforgiven
+						-- #if AFTER MOP
+						journalEncounterID = 450,	-- The Unforgiven
+						-- #endif
 						creatureID = 10516,	-- The Unforgiven
 						groups = {
 							-- #if AFTER 6.0.1
@@ -783,6 +808,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(445, {	-- Timmy the Cruel
+						dungeonEncounterID = 474,	-- Timmy the Cruel
+						-- #if AFTER MOP
+						journalEncounterID = 445,	-- Timmy the Cruel
+						-- #endif
 						creatureID = 10808,	-- Timmy the Cruel
 						groups = {
 							i(13401),	-- The Cruel Hand of Timmy
@@ -798,18 +827,27 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					n(11032, {	-- Malor the Zealous [Classic] / Commander Malor [CATA+]
-						i(12845, {	-- Medallion of Faith
-							provider = { "o", 176112 },	-- Malor's Strongbox
-							-- #if BEFORE 4.0.3
-							description = "Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",
-							-- #endif
-							timeline = { REMOVED_4_0_3 },
-						}),
-						-- #if AFTER 8.0.1
-						i(22403),	-- Nacreous Shell Necklace
+						dungeonEncounterID = 476,	-- Malor the Zealous / Commander Malor
+						-- #if AFTER MOP
+						journalEncounterID = 749,	-- Commander Malor
 						-- #endif
+						groups = {
+							i(12845, {	-- Medallion of Faith
+								provider = { "o", 176112 },	-- Malor's Strongbox
+								-- #if BEFORE 4.0.3
+								description = "Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",
+								-- #endif
+								timeline = { REMOVED_4_0_3 },
+							}),
+							-- #if AFTER 8.0.1
+							i(22403),	-- Nacreous Shell Necklace
+							-- #endif
+						},
 					}),
 					n(11120, {	-- Crimson Hammersmith [Classic] / Risen Hammersmith [CATA+]
+						-- #if BEFORE TBC
+						dungeonEncounterID = 2796,	-- Crimson Hammersmith
+						-- #endif
 						provider = { "o", 176325 },	-- Blacksmithing Plans
 						description = "Found in the Hoard on the way to Cannon Master Willey.",
 						groups = {
@@ -828,6 +866,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(446, {	-- Cannon Master Willey [Classic] / Willey Hopebreaker [CATA+]
+						dungeonEncounterID = 475,	-- Cannon Master Willey
+						-- #if AFTER MOP
+						journalEncounterID = 446,	-- Willey Hopebreaker
+						-- #endif
 						creatureID = 10997,	-- Cannon Master Willey [Classic] / Willey Hopebreaker [CATA+]
 						groups = {
 							i(12839),	-- Plans: Heartseeker (RECIPE!)
@@ -849,6 +891,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(448, {	-- Archivist Galford [Classic] / Instructor Galford [CATA+]
+						dungeonEncounterID = 477,	-- Archivist Galford
+						-- #if AFTER MOP
+						journalEncounterID = 448,	-- Instructor Galford
+						-- #endif
 						creatureID = 10811,	-- Archivist Galford [Classic] / Instructor Galford [CATA+]
 						groups = {
 							i(65615, {	-- Annals of the Silver Hand
@@ -876,6 +922,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(449, {	-- Balnazzar
+						dungeonEncounterID = 478,	-- Balnazzar
+						-- #if AFTER MOP
+						journalEncounterID = 449,	-- Balnazzar
+						-- #endif
 						creatureID = 10813,	-- Balnazzar
 						crs = { 10812 },	-- Grand Crusader Dathrohan
 						groups = {
@@ -1008,12 +1058,21 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					n(RARES, {
 						n(10809, {	-- Stonespine
-							i(13399),	-- Gargoyle Shredder Talons
-							i(13397),	-- Stoneskin Gargoyle Cape
-							i(13954),	-- Verdant Footpads
+							-- #if BEFORE TBC
+							dungeonEncounterID = 2800,	-- Stonespine
+							-- #endif
+							groups = {
+								i(13399),	-- Gargoyle Shredder Talons
+								i(13397),	-- Stoneskin Gargoyle Cape
+								i(13954),	-- Verdant Footpads
+							},
 						}),
 					}),
 					e(452, {	-- Nerub'enkan
+						dungeonEncounterID = 480,	-- Nerub'enkan
+						-- #if AFTER MOP
+						journalEncounterID = 452,	-- Nerub'enkan
+						-- #endif
 						creatureID = 10437,	-- Nerub'enkan
 						groups = {
 							i(13176, {	-- Scourge Data
@@ -1037,6 +1096,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					n(11121, {	-- Black Guard Swordsmith
+						-- #if BEFORE TBC
+						dungeonEncounterID = 2795,	-- Black Guard Swordsmith
+						-- #endif
 						providers = {
 							{ "o", 176325 },	-- Blacksmithing Plans
 							-- This is what it should be, but since tooltips for objects with EXACTLY THE SAME NAME are wonky in the same instance (due to a lack of coordinates....), this is necessary to make the tooltips make more sense.
@@ -1059,6 +1121,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(451, {	-- Baroness Anastari
+						dungeonEncounterID = 479,	-- Baroness Anastari
+						-- #if AFTER MOP
+						journalEncounterID = 451,	-- Baroness Anastari
+						-- #endif
 						creatureID = 10436,	-- Baroness Anastari
 						groups = {
 							i(13534),	-- Banshee Finger
@@ -1080,6 +1146,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(453, {	-- Maleki the Pallid
+						dungeonEncounterID = 481,	-- Maleki the Pallid
+						-- #if AFTER MOP
+						journalEncounterID = 453,	-- Maleki the Pallid
+						-- #endif
 						creatureID = 10438,	-- Maleki the Pallid
 						groups = {
 							i(12833),	-- Plans: Hammer of the Titans (RECIPE!)
@@ -1098,6 +1168,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(454, {	-- Magistrate Barthilas
+						dungeonEncounterID = 482,	-- Magistrate Barthilas
+						-- #if AFTER MOP
+						journalEncounterID = 454,	-- Magistrate Barthilas
+						-- #endif
 						creatureID = 10435,	-- Magistrate Barthilas
 						description = "If you enter from the Main Gate side, you can fight this boss first, otherwise he runs to the Slaughter House.",
 						groups = {
@@ -1113,6 +1187,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(455, {	-- Ramstein the Gorger
+						dungeonEncounterID = 483,	-- Ramstein the Gorger
+						-- #if AFTER MOP
+						journalEncounterID = 455,	-- Ramstein the Gorger
+						-- #endif
 						creatureID = 10439,	-- Ramstein the Gorger
 						groups = {
 							i(15880),	-- Head of Ramstein the Gorger
@@ -1128,6 +1206,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					e(456, {	-- Baron Rivendare [Classic] / Lord Aurius Rivendare [CATA+]
+						dungeonEncounterID = 484,	-- Baron Rivendare
+						-- #if AFTER MOP
+						journalEncounterID = 456,	-- Lord Aurius Rivendare
+						-- #endif
 						crs = {
 							-- #if AFTER CATA
 							45412,	-- Lord Aurius Rivendare
@@ -1215,6 +1297,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(236, {
+		-- journalInstanceID = 236, gameMapID = 329,	-- Stratholme - Main Gate (inherited from the main declaration)
 		q(35563),	-- Stratholme - Main Gate - Reward Quest - Normal completion
 		q(35564),	-- Stratholme - Main Gate - Bonus Objective Reward Quest
 		q(35574),	-- Stratholme - Service Entrance Reward Quest - Normal completion

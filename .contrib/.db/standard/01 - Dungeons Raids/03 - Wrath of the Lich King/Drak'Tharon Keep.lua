@@ -18,11 +18,41 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[TROLLGORE] = 1974,	-- Trollgore
+	[NOVOS] = 1976,	-- Novos the Summoner
+	[KING_DRED] = 1977,	-- King Dred
+	[THARONJA] = 1975,	-- The Prophet Tharon'ja
+	-- #elseif MOP
+	[TROLLGORE] = { [DIFFICULTY.DUNGEON.NORMAL] = 369 },	-- Trollgore
+	[NOVOS] = { [DIFFICULTY.DUNGEON.NORMAL] = 371 },	-- Novos the Summoner
+	[KING_DRED] = { [DIFFICULTY.DUNGEON.NORMAL] = 373 },	-- King Dred
+	[THARONJA] = { [DIFFICULTY.DUNGEON.NORMAL] = 375 },	-- The Prophet Tharon'ja
+	-- #else
+	[TROLLGORE] = 369,	-- Trollgore
+	[NOVOS] = 371,	-- Novos the Summoner
+	[KING_DRED] = 373,	-- King Dred
+	[THARONJA] = 375,	-- The Prophet Tharon'ja
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[TROLLGORE] = 588,	-- Trollgore
+	[NOVOS] = 589,	-- Novos the Summoner
+	[KING_DRED] = 590,	-- King Dred
+	[THARONJA] = 591,	-- The Prophet Tharon'ja
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(273, {	-- Drak'Tharon Keep
+		gameMapID = 600,	-- Drak'Tharon Keep
+		-- #if AFTER MOP
+		journalInstanceID = 273,	-- Drak'Tharon Keep
+		-- #endif
 		mapID = DRAKTHARON_KEEP,
 		coord = { 28.6, 86.9, ZULDRAK },
 		timeline = { ADDED_3_0_2 },
@@ -430,6 +460,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(273, {
+		-- journalInstanceID = 273, gameMapID = 600,	-- Drak'Tharon Keep (inherited from the main declaration)
 		q(35483),	-- Drak'Tharon Keep Reward Quest - Normal completion
 		q(35484),	-- Drak'Tharon Keep Reward Quest - Heroic completion
 	}),

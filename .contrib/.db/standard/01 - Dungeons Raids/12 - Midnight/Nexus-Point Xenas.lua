@@ -16,6 +16,16 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[KASRETH] = 3328,	-- Chief Corewright Kasreth
+	[NYSARRA] = 3332,	-- Corewarden Nysarra
+	[LOTHRAXION] = 3333,	-- Lothraxion
+}
+InstanceHelper.JournalEncounterIDs = {
+	[KASRETH] = 2813,	-- Chief Corewright Kasreth
+	[NYSARRA] = 2814,	-- Corewarden Nysarra
+	[LOTHRAXION] = 2815,	-- Lothraxion
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
@@ -26,6 +36,8 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1316, {	-- Nexus-Point Xenas
+		gameMapID = 2915,	-- Nexus-Point Xenas
+		journalInstanceID = 1316,	-- Nexus-Point Xenas
 		coord = { 64.4, 61.8, MAP.MIDNIGHT.VOIDSTORM },
 		timeline = { ADDED_12_0_1_LAUNCH },
 		maps = { 2556 },	-- Nexus-Point Xenas

@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1203, {	-- The Azure Vault
+		gameMapID = 2515,	-- The Azure Vault
+		journalInstanceID = 1203,	-- The Azure Vault
 		coord = { 38.9, 64.7, THE_AZURE_SPAN },
 		maps = {
 			2073,	-- The Arcane Conservatory
@@ -33,6 +35,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2492, {	-- Leymor
+					dungeonEncounterID = 2582,	-- Leymor
+					journalEncounterID = 2492,	-- Leymor
 					crs = { 186644 },	-- Leymor
 					groups = {
 						i(193634),	-- Burgeoning Seed
@@ -44,6 +48,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2505, {	-- Azureblade
+					dungeonEncounterID = 2585,	-- Azureblade
+					journalEncounterID = 2505,	-- Azureblade
 					crs = { 186739 },	-- Azureblade
 					groups = {
 						i(193629),	-- Cloak of Lost Devotion
@@ -59,6 +65,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2483, {	-- Telash Greywing
+					dungeonEncounterID = 2583,	-- Telash Greywing
+					journalEncounterID = 2483,	-- Telash Greywing
 					crs = { 186737 },	-- Telash Greywing
 					groups = {
 						i(193648),	-- Azureblade's Work Gloves
@@ -69,6 +77,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2508, {	-- Umbrelskul
+					dungeonEncounterID = 2584,	-- Umbrelskul
+					journalEncounterID = 2508,	-- Umbrelskul
 					crs = { 186738 },	-- Umbrelskul
 					groups = {
 						ach(16272),	-- The Azure Vault

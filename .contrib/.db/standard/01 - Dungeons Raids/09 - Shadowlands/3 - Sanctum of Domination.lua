@@ -217,6 +217,30 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[TARRAGRUE] = 2423,	-- The Tarragrue
+	[EYE] = 2433,	-- The Eye of the Jailer
+	[NINE] = 2429,	-- The Nine
+	[NERZHUL] = 2432,	-- Remnant of Ner'zhul
+	[DORMAZAIN] = 2434,	-- Soulrender Dormazain
+	[PAINSMITH] = 2430,	-- Painsmith Raznal
+	[GUARDIAN] = 2436,	-- Guardian of the First Ones
+	[FATESCRIBE] = 2431,	-- Fatescribe Roh-Kalo
+	[KELTHUZAD] = 2422,	-- Kel'Thuzad
+	[SYLVANAS] = 2435,	-- Sylvanas Windrunner
+}
+InstanceHelper.JournalEncounterIDs = {
+	[TARRAGRUE] = 2435,	-- The Tarragrue
+	[EYE] = 2442,	-- The Eye of the Jailer
+	[NINE] = 2439,	-- The Nine
+	[NERZHUL] = 2444,	-- Remnant of Ner'zhul
+	[DORMAZAIN] = 2445,	-- Soulrender Dormazain
+	[PAINSMITH] = 2443,	-- Painsmith Raznal
+	[GUARDIAN] = 2446,	-- Guardian of the First Ones
+	[FATESCRIBE] = 2447,	-- Fatescribe Roh-Kalo
+	[KELTHUZAD] = 2440,	-- Kel'Thuzad
+	[SYLVANAS] = 2441,	-- Sylvanas Windrunner
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -232,6 +256,8 @@ InstanceHelper.LFRQueueNPC = {	-- Queue NPC
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1193, {	-- Sanctum of Domination
+		gameMapID = 2450,	-- Sanctum of Domination
+		journalInstanceID = 1193,	-- Sanctum of Domination
 		coord = { 69.8, 31.8, THE_MAW },
 		timeline = { ADDED_9_1_0 },
 		maps = {
@@ -866,6 +892,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.SL, {
 	inst(1193, {	-- Sanctum of Domination
+		-- journalInstanceID = 1193, gameMapID = 2450,	-- Sanctum of Domination (inherited from the main declaration)
 		timeline = { ADDED_9_1_0 },
 		groups = {
 			-- q(63074),	-- Stygian ember loot >-- seems a too low number for this.

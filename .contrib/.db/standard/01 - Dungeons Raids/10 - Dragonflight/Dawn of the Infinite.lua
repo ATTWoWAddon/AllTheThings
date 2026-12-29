@@ -730,6 +730,8 @@ local QUANTUM_GROUP = sharedData({
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1209, {	-- Dawn of the Infinite
+		gameMapID = 2579,	-- Dawn of the Infinite
+		journalInstanceID = 1209,	-- Dawn of the Infinite
 		coord = { 61.0, 84.3, THALDRASZUS },
 		timeline = { ADDED_10_1_5 },
 		maps = {
@@ -868,6 +870,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					currency(SORIDORMIS_RECOGNITION),
 				}),
 				e(2521, {	-- Chronikar
+					dungeonEncounterID = 2666,	-- Chronikar
+					journalEncounterID = 2521,	-- Chronikar
 					cr = 198995,	-- Chronikar
 					groups = {
 						i(207828),	-- Bronze Defender's Vesture
@@ -879,6 +883,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2528, {	-- Manifested Timeways
+					dungeonEncounterID = 2667,	-- Manifested Timeways
+					journalEncounterID = 2528,	-- Manifested Timeways
 					cr = 198996,	-- Manifested Timeways
 					groups = {
 						i(207566),	-- Accelerating Sandglass
@@ -891,6 +897,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2535, {	-- Blight of Galakrond
+					dungeonEncounterID = 2668,	-- Blight of Galakrond
+					journalEncounterID = 2535,	-- Blight of Galakrond
 					crs = {
 						198997,	-- Blight of Galakrond
 						201792,	-- Ahnzon
@@ -907,6 +915,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2537, {	-- Iridikron the Stonescaled
+					dungeonEncounterID = 2669,	-- Iridikron
+					journalEncounterID = 2537,	-- Iridikron the Stonescaled
 					crs = {
 						204459,	-- Iridikron the Stonescaled
 						198933,	-- Iridikron the Stonescaled
@@ -922,6 +932,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2526, {	-- Tyr, the Infinite Keeper
+					dungeonEncounterID = 2670,	-- Tyr, the Infinite Keeper
+					journalEncounterID = 2526,	-- Tyr, the Infinite Keeper
 					cr = 198998,	-- Tyr, the Infinite Keeper
 					groups = {
 						i(207927),	-- Crown of the Infinite Lord
@@ -933,6 +945,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2536, {	-- Morchie
+					dungeonEncounterID = 2671,	-- Morchie
+					journalEncounterID = 2536,	-- Morchie
 					cr = 198999,	-- Morchie
 					groups = {
 						i(207939),	-- Chronomancer's Stasis Shackles
@@ -945,6 +959,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2533, {	-- Time-Lost Battlefield [A]
+					dungeonEncounterID = 2672,	-- Time-Lost Battlefield
+					journalEncounterID = 2533,	-- Time-Lost Battlefield
 					crs = {
 						209207,	-- Grommash Hellscream <Warlord with the Iron Will>
 						203679,	-- Anduin Lothar <Knight Champion of the Kingdom of Stormwind>
@@ -962,6 +978,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2538, {	-- Chrono-Lord Deios and the Infinite Dragonflight
+					dungeonEncounterID = 2673,	-- Chrono-Lord Deios
+					journalEncounterID = 2538,	-- Chrono-Lord Deios
 					cr = 199000,	-- Chrono-Lord Deios
 					groups = appendGroups(QUANTUM_GROUP, {
 						ach(18704),	-- Dawn of the Infinite: Murozond's Rise

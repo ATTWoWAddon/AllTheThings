@@ -3,6 +3,10 @@
 -----------------------------------------------------
 
 DEADMINES_INSTANCE = inst(63, {	-- Deadmines
+	gameMapID = 36,	-- Deadmines
+	-- #if AFTER CATA
+	journalInstanceID = 63,	-- Deadmines
+	-- #endif
 	-- #if BEFORE MOP
 	lore = "Once the greatest gold production center in the human lands, the Dead Mines were abandoned when the Horde razed Stormwind city during the First War. Now the Defias Brotherhood has taken up residence and turned the dark tunnels into their private sanctum. It is rumored that the thieves have conscripted the clever goblins to help them build something terrible at the bottom of the mines - but what that may be is still uncertain. Rumor has it that the way into the Deadmines lies through the quiet, unassuming village of Moonbrook.",
 	-- #endif
@@ -582,6 +586,11 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 		d(DIFFICULTY.DUNGEON.NORMAL, {
 		-- #endif
 			n(644, {	-- Rhahk'Zor <The Foreman>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2741,	-- Rhahk'Zor
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 161,	-- Rhahk'zor
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				-- #if BEFORE 4.0.3
 				groups = {
@@ -605,6 +614,11 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			n(643, {	-- Sneed
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2742,	-- Sneed
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 162,	-- Sneed
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				groups = {
 					i(5194, {	-- Taskmaster Axe
@@ -616,6 +630,11 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			n(1763, {	-- Gilnid <The Smelter>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2743,	-- Gilnid
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 163,	-- Gilnid
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				-- #if BEFORE 4.0.3
 				groups = {
@@ -625,6 +644,11 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				-- #endif
 			}),
 			n(646, {	-- Mr. Smite <The Ship's First Mate>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2745,	-- Mr. Smite
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 164,	-- Mr. Smite
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				groups = {
 					i(7230, {	-- Smite's Mighty Hammer
@@ -637,6 +661,11 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			n(647, {	-- Captain Greenskin
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2744,	-- Captain Greenskin
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 166,	-- Captain Greenskin
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				groups = {
 					-- #if BEFORE 4.0.3
@@ -649,6 +678,11 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			n(639, {	-- Edwin VanCleef <Defias Kingpin>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2747,	-- Edwin VanCleef
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 167,	-- Edwin VanCleef
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				groups = {
 					-- #if BEFORE 4.0.3
@@ -673,6 +707,11 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			n(645, {	-- Cookie <The Ship's Cook>
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2746,	-- Cookie
+				-- #elseif BEFORE CATA
+				dungeonEncounterID = 165,	-- Cookie
+				-- #endif
 				timeline = { REMOVED_4_0_3 },
 				-- #if BEFORE 4.0.3
 				groups = {
@@ -683,6 +722,14 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				-- #endif
 			}),
 			e(89, {	-- Glubtok
+				-- #if AFTER 11.0.5
+				dungeonEncounterID = 2976,	-- Glubtok
+				-- #elseif AFTER CATA
+				dungeonEncounterID = 1064,	-- Glubtok
+				-- #endif
+				-- #if AFTER CATA
+				journalEncounterID = 89,	-- Glubtok
+				-- #endif
 				creatureID = 47162,	-- Glubtok
 				timeline = { ADDED_4_0_3 },
 				groups = {
@@ -692,6 +739,14 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			e(90, {	-- Helix Gearbreaker
+				-- #if AFTER 11.0.5
+				dungeonEncounterID = 2977,	-- Helix Gearbreaker
+				-- #elseif AFTER CATA
+				dungeonEncounterID = 1065,	-- Helix Gearbreaker
+				-- #endif
+				-- #if AFTER CATA
+				journalEncounterID = 90,	-- Helix Gearbreaker
+				-- #endif
 				creatureID = 47296,	-- Helix Gearbreaker
 				timeline = { ADDED_4_0_3 },
 				groups = {
@@ -711,6 +766,14 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			e(91, {	-- Foe Reaper 5000
+				-- #if AFTER 11.0.5
+				dungeonEncounterID = 2975,	-- Foe Reaper 5000
+				-- #elseif AFTER CATA
+				dungeonEncounterID = 1063,	-- Foe Reaper 5000
+				-- #endif
+				-- #if AFTER CATA
+				journalEncounterID = 91,	-- Foe Reaper 5000
+				-- #endif
 				creatureID = 43778,	-- Foe Reaper 5000
 				timeline = { ADDED_4_0_3 },
 				groups = {
@@ -729,6 +792,14 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			e(92, {	-- Admiral Ripsnarl
+				-- #if AFTER 11.0.5
+				dungeonEncounterID = 2974,	-- Admiral Ripsnarl
+				-- #elseif AFTER CATA
+				dungeonEncounterID = 1062,	-- Admiral Ripsnarl
+				-- #endif
+				-- #if AFTER CATA
+				journalEncounterID = 92,	-- Admiral Ripsnarl
+				-- #endif
 				creatureID = 47626,	-- Admiral Ripsnarl
 				timeline = { ADDED_4_0_3 },
 				groups = {
@@ -738,6 +809,14 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			e(93, {	-- "Captain" Cookie
+				-- #if AFTER 11.0.5
+				dungeonEncounterID = 2973,	-- "Captain" Cookie
+				-- #elseif AFTER CATA
+				dungeonEncounterID = 1060,	-- "Captain" Cookie
+				-- #endif
+				-- #if AFTER CATA
+				journalEncounterID = 93,	-- "Captain" Cookie
+				-- #endif
 				creatureID = 47739,	-- "Captain" Cookie
 				timeline = { ADDED_4_0_3 },
 				groups = {
@@ -760,7 +839,13 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			timeline = { ADDED_4_0_3 },
 			lvl = 85,
 			groups = {
+				-- From 11.0.5 these five bosses have separate Heroic journal entries
+				-- and battles. Earlier clients inherit both IDs from Normal.
 				e(89, {	-- Glubtok
+					-- #if AFTER 11.0.5
+					dungeonEncounterID = 2981,	-- Glubtok
+					journalEncounterID = 2624,	-- Glubtok
+					-- #endif
 					creatureID = 47162,	-- Glubtok
 					groups = {
 						ach(5366),	-- Ready for Raiding
@@ -790,6 +875,10 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 					},
 				}),
 				e(90, {	-- Helix Gearbreaker
+					-- #if AFTER 11.0.5
+					dungeonEncounterID = 2982,	-- Helix Gearbreaker
+					journalEncounterID = 2623,	-- Helix Gearbreaker
+					-- #endif
 					creatureID = 47296,	-- Helix Gearbreaker
 					groups = {
 						ach(5367),	-- Rat Pack
@@ -804,6 +893,10 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 					},
 				}),
 				e(91, {	-- Foe Reaper 5000
+					-- #if AFTER 11.0.5
+					dungeonEncounterID = 2980,	-- Foe Reaper 5000
+					journalEncounterID = 2622,	-- Foe Reaper 5000
+					-- #endif
 					creatureID = 43778,	-- Foe Reaper 5000
 					groups = {
 						ach(5368),	-- Prototype Prodigy
@@ -822,6 +915,10 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 					},
 				}),
 				e(92, {	-- Admiral Ripsnarl
+					-- #if AFTER 11.0.5
+					dungeonEncounterID = 2979,	-- Admiral Ripsnarl
+					journalEncounterID = 2621,	-- Admiral Ripsnarl
+					-- #endif
 					creatureID = 47626,	-- Admiral Ripsnarl
 					groups = {
 						ach(5369),	-- It's Frost Damage
@@ -831,6 +928,10 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 					},
 				}),
 				e(93, {	-- "Captain" Cookie
+					-- #if AFTER 11.0.5
+					dungeonEncounterID = 2978,	-- "Captain" Cookie
+					journalEncounterID = 2620,	-- "Captain" Cookie
+					-- #endif
 					creatureID = 47739,	-- "Captain" Cookie
 					groups = {
 						ach(5370),	-- I'm on a Diet
@@ -842,6 +943,10 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 					},
 				}),
 				e(95, {	-- Vanessa VanCleef
+					dungeonEncounterID = 1081,	-- Vanessa VanCleef
+					-- #if AFTER CATA
+					journalEncounterID = 95,	-- Vanessa VanCleef
+					-- #endif
 					creatureID = 49541,	-- Vanessa VanCleef
 					groups = {
 						ach(5083),	-- Heroic: Deadmines
@@ -896,6 +1001,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(63, {	-- Deadmines
+		-- journalInstanceID = 63, gameMapID = 36,	-- Deadmines (inherited from the main declaration)
 		q(35586),	-- Deadmines Reward Quest - Normal completion
 		q(35587),	-- Deadmines Reward Quest - Heroic completion
 	}),

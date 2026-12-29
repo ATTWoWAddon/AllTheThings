@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1021, {	-- Waycrest Manor
+		gameMapID = 1862,	-- Waycrest Manor
+		journalInstanceID = 1021,	-- Waycrest Manor
 		coord = { 33.6, 12.6, DRUSTVAR },
 		maps = {
 			1015,	-- The Grand Foyer
@@ -83,6 +85,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				e(2125, {	-- Heartsbane Triad
+					dungeonEncounterID = 2113,	-- Heartsbane Triad
+					journalEncounterID = 2125,	-- Heartsbane Triad
 					crs = {
 						131825,	-- Sister Briar
 						131823,	-- Sister Malady
@@ -101,6 +105,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2126, {	-- Soulbound Goliath
+					dungeonEncounterID = 2114,	-- Soulbound Goliath
+					journalEncounterID = 2126,	-- Soulbound Goliath
 					crs = {
 						131667,	-- Soulbound Goliath
 					},
@@ -115,6 +121,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2127, {	-- Raal the Gluttonous
+					dungeonEncounterID = 2115,	-- Raal the Gluttonous
+					journalEncounterID = 2127,	-- Raal the Gluttonous
 					crs = {
 						131863,	-- Raal the Gluttonous
 						133361,	-- Wasting Servant
@@ -132,6 +140,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2128, {	-- Lord and Lady Waycrest
+					dungeonEncounterID = 2116,	-- Lord and Lady Waycrest
+					journalEncounterID = 2128,	-- Lord and Lady Waycrest
 					crs = {
 						131527,	-- Lord Waycrest
 						131545,	-- Lady Waycrest
@@ -147,6 +157,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2129, {	-- Gorak Tul
+					dungeonEncounterID = 2117,	-- Gorak Tul
+					journalEncounterID = 2129,	-- Gorak Tul
 					crs = { 131864 },	-- Gorak Tul
 					groups = {
 						ach(12483),	-- Waycrest Manor

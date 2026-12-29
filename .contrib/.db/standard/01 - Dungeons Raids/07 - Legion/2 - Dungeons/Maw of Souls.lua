@@ -38,11 +38,23 @@ local EncounterToLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[YMIRON] = 1822,	-- Ymiron, the Fallen King
+	[HARBARON] = 1823,	-- Harbaron
+	[HELYA] = 1824,	-- Helya
+}
+InstanceHelper.JournalEncounterIDs = {
+	[YMIRON] = 1502,	-- Ymiron, the Fallen King
+	[HARBARON] = 1512,	-- Harbaron
+	[HELYA] = 1663,	-- Helya
+}
 local Boss, BossOnly, Difficulty =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(727, {	-- Maw of Souls
+		gameMapID = 1492,	-- Maw of Souls
+		journalInstanceID = 727,	-- Maw of Souls
 		coord = { 52.5, 45.3, STORMHEIM },
 		maps = { 706, 707, 708 },
 		lvl = 110,

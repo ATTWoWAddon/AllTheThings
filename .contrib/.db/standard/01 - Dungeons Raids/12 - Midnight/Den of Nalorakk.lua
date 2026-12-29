@@ -16,6 +16,16 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[HOARDMONGER] = 3207,	-- The Hoardmonger
+	[SENTINEL] = 3208,	-- Sentinel of Winter
+	[NALORAKK] = 3209,	-- Nalorakk
+}
+InstanceHelper.JournalEncounterIDs = {
+	[HOARDMONGER] = 2776,	-- The Hoardmonger
+	[SENTINEL] = 2777,	-- Sentinel of Winter
+	[NALORAKK] = 2778,	-- Nalorakk
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
@@ -30,6 +40,8 @@ InRetailSeason = {	-- MID S2
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1311, {	-- Den of Nalorakk
+		gameMapID = 2825,	-- Den of Nalorakk
+		journalInstanceID = 1311,	-- Den of Nalorakk
 		InRetailSeason=InRetailSeason,
 		coord = { 30.0, 84.5, MAP.MIDNIGHT.ZULAMAN },
 		timeline = { ADDED_12_0_1_LAUNCH },

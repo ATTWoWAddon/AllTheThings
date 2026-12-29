@@ -394,6 +394,26 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[ROCCOR] = 3042,	-- Lord Roccor
+	[BAELGAR] = 3044,	-- Bael'Gar
+	[INCENDIUS] = 3043,	-- Lord Incendius
+	[ARGELMACH] = 3046,	-- Golem Lord Argelmach
+	[THE_SEVEN] = 3048,	-- The Seven
+	[ANGERFORGE] = 3045,	-- General Angerforge
+	[FLAMELASH] = 3047,	-- Ambassador Flamelash
+	[DAGRAN] = 3049,	-- Emperor Dagran Thaurissan
+}
+InstanceHelper.JournalEncounterIDs = {
+	[ROCCOR] = 2663,	-- Lord Roccor
+	[BAELGAR] = 2664,	-- Bael'Gar
+	[INCENDIUS] = 2665,	-- Lord Incendius
+	[ARGELMACH] = 2666,	-- Golem Lord Argelmach
+	[THE_SEVEN] = 2667,	-- The Seven
+	[ANGERFORGE] = 2668,	-- General Angerforge
+	[FLAMELASH] = 2669,	-- Ambassador Flamelash
+	[DAGRAN] = 2670,	-- Emperor Dagran Thaurissan
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -2393,6 +2413,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 				}),
 			}),
 			inst(1301, {	-- Blackrock Depths
+				gameMapID = 2792,	-- Blackrock Depths (20th Anniversary raid)
+				journalInstanceID = 1301,	-- Blackrock Depths (20th Anniversary raid)
 				symselector=SymSelector.WOW_ANNIVERSARY_20_BRD,
 				maps = {
 					2362,	-- Shadowforge City

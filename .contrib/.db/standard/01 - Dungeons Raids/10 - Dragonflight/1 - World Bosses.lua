@@ -101,6 +101,18 @@ local EncounterCoords = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[ELDERS] = 2696,	-- The Zaqali Elders
+	[AUROSTAR] = 2828,	-- Aurostor
+}
+InstanceHelper.JournalEncounterIDs = {
+	[STRUNRAAN] = 2515,	-- Strunraan, The Sky's Misery
+	[BASRIKRON] = 2506,	-- Basrikron, The Shale Wing
+	[BAZUAL] = 2517,	-- Bazual, The Dreaded Flame
+	[LISKANOTH] = 2518,	-- Liskanoth, The Futurebane
+	[ELDERS] = 2531,	-- The Zaqali Elders
+	[AUROSTAR] = 2562,	-- Aurostor, The Hibernator
+}
 local Boss, BossWorldQuest =
 InstanceHelper.Boss, InstanceHelper.BossWorldQuest
 

@@ -48,11 +48,25 @@ local CommonDropSlots = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[SADANA] = 1677,	-- Sadana Bloodfury
+	[NHALLISH] = 1688,	-- Nhallish
+	[BONEMAW] = 1679,	-- Bonemaw
+	[NERZHUL] = 1682,	-- Ner'zhul
+}
+InstanceHelper.JournalEncounterIDs = {
+	[SADANA] = 1139,	-- Sadana Bloodfury
+	[NHALLISH] = 1168,	-- Nhallish
+	[BONEMAW] = 1140,	-- Bonemaw
+	[NERZHUL] = 1160,	-- Ner'zhul
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(537, {	-- Shadowmoon Burial Grounds
+		gameMapID = 1176,	-- Shadowmoon Burial Grounds
+		journalInstanceID = 537,	-- Shadowmoon Burial Grounds
 		coord = { 31.91, 42.55, DRAENOR_SHADOWMOON_VALLEY },
 		maps = { 574, 575, 576 },
 		lvl = 100,
@@ -143,6 +157,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(537, {
+		-- journalInstanceID = 537, gameMapID = 1176,	-- Shadowmoon Burial Grounds (inherited from the main declaration)
 		q(34545),	-- Shadowmoon Burial Grounds Challenge Mode - Bronze Addition (Nth)
 		q(34528),	-- Shadowmoon Burial Grounds Challenge Mode - Consolation (Nth)
 		q(34547),	-- Shadowmoon Burial Grounds Challenge Mode - Gold Addition (Nth)

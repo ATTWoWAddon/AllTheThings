@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(238, {	-- The Stockade
+	gameMapID = 34,	-- The Stockade
 	lore = "The Stockade is a high-security prison complex, hidden beneath the canal district of Stormwind city. Presided over by Warden Thelwater, the Stockade is home to petty crooks, political insurgents, murderers and a score of the most dangerous criminals in the land. Recently, a prisoner-led revolt has resulted in a state of pandemonium within the stockade - where the guards have been driven out and the convicts roam free. Warden Thelwater has managed to escape the holding area and is currently enlisting brave thrill-seekers to venture into the prison and kill the uprising's mastermind - the cunning felon, Bazil Thredd.",
 	zoneTextAreaID = 717,	-- The Stockade
 	zoneTextNames = {
@@ -133,23 +134,29 @@ instanceroot(238, {	-- The Stockade
 			},
 		}),
 		n(1666, {	-- Kam Deepfury
+			dungeonEncounterID = 2757,	-- Kam Deepfury
 			groups = {
 				i(3640),	-- Head of Deepfury
 				i(2280),	-- Kam's Walking Stick
 			},
 		}),
 		n(1663, {	-- Dextren Ward
+			dungeonEncounterID = 2759,	-- Dextren Ward
 			groups = {
 				i(3628),	-- Hand of Dextren Ward
 			},
 		}),
-		n(1717),	-- Hamhock
+		n(1717, {	-- Hamhock
+			dungeonEncounterID = 2758,	-- Hamhock
+		}),
 		n(1696, {	-- Targorr the Dread
+			dungeonEncounterID = 2756,	-- Targorr the Dread
 			groups = {
 				i(3630),	-- Head of Targorr
 			},
 		}),
 		n(1716, {	-- Bazil Thredd
+			dungeonEncounterID = 2760,	-- Bazil Thredd
 			groups = {
 				ach(633, {	-- Stormwind Stockade
 					races = ALLIANCE_ONLY,

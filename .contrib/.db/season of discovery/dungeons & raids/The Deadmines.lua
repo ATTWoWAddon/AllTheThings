@@ -2,6 +2,7 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(63, {	-- Deadmines
+	gameMapID = 36,	-- Deadmines
 	lore = "Once the greatest gold production center in the human lands, the Dead Mines were abandoned when the Horde razed Stormwind city during the First War. Now the Defias Brotherhood has taken up residence and turned the dark tunnels into their private sanctum. It is rumored that the thieves have conscripted the clever goblins to help them build something terrible at the bottom of the mines - but what that may be is still uncertain. Rumor has it that the way into the Deadmines lies through the quiet, unassuming village of Moonbrook.",
 	zoneTextAreaID = 1581,	-- "The Deadmines" now points to the Deadmines.
 	mapID = DEADMINES,
@@ -261,6 +262,7 @@ instanceroot(63, {	-- Deadmines
 			}),
 		}),
 			n(644, {	-- Rhahk'Zor <The Foreman>
+				dungeonEncounterID = 2741,	-- Rhahk'Zor
 				groups = {
 					i(5187, {	-- Rhahk'Zor's Hammer [Classic] / Foe Reaper [TBC+]
 						description = "This item was redesigned to a rare quality item called 'Foe Reaper' in Patch 2.3, so if you are making a twink, you may want to keep this item despite it being lower quality now.",
@@ -276,6 +278,7 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			n(643, {	-- Sneed
+				dungeonEncounterID = 2742,	-- Sneed
 				groups = {
 					i(5194),	-- Taskmaster Axe
 					i(5195),	-- Gold-flecked Gloves
@@ -283,12 +286,14 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			n(1763, {	-- Gilnid <The Smelter>
+				dungeonEncounterID = 2743,	-- Gilnid
 				groups = {
 					i(5199),	-- Smelting Pants
 					i(1156),	-- Lavishly Jeweled Ring
 				},
 			}),
 			n(646, {	-- Mr. Smite <The Ship's First Mate>
+				dungeonEncounterID = 2745,	-- Mr. Smite
 				groups = {
 					i(7230),	-- Smite's Mighty Hammer
 					i(5196),	-- Smite's Reaver
@@ -296,6 +301,7 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			n(647, {	-- Captain Greenskin
+				dungeonEncounterID = 2744,	-- Captain Greenskin
 				groups = {
 					i(5201),	-- Emberstone Staff
 					i(5200),	-- Impaling Harpoon
@@ -303,6 +309,7 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			n(639, {	-- Edwin VanCleef <Defias Kingpin>
+				dungeonEncounterID = 2747,	-- Edwin VanCleef
 				groups = {
 					ach(628, {	-- Deadmines
 						races = ALLIANCE_ONLY,
@@ -316,6 +323,7 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			n(645, {	-- Cookie <The Ship's Cook>
+				dungeonEncounterID = 2746,	-- Cookie
 				groups = {
 					i(8490),	-- Siamese Cat (PET!)
 					i(5198),	-- Cookie's Stirring Rod

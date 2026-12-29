@@ -8,6 +8,8 @@
 -- }
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(945, {	-- Seat of the Triumvirate
+		gameMapID = 1753,	-- Seat of the Triumvirate
+		journalInstanceID = 945,	-- Seat of the Triumvirate
 		mapID = 903,
 		coord = { 22.2, 55.9, EREDATH },
 		timeline = { ADDED_7_3_0 },
@@ -212,19 +214,33 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					}),
 				}),
 				cr(122313, e(1979, {	-- Zuraal the Ascended
-					i(213015, {	-- Grimoire of the Eredathian Darkglare (CI!)
-						timeline = { ADDED_10_2_5 },
-					}),
-					i(258514, {timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 }}),	-- Umbral Spire of Zuraal
+					dungeonEncounterID = 2065,	-- Zuraal the Ascended
+					journalEncounterID = 1979,	-- Zuraal the Ascended
+					groups = {
+						i(213015, {	-- Grimoire of the Eredathian Darkglare (CI!)
+							timeline = { ADDED_10_2_5 },
+						}),
+						i(258514, {timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 }}),	-- Umbral Spire of Zuraal
+					},
 				})),
 				cr(122316, e(1980, {	-- Saprish
-					i(258516, {timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 }}),	-- Wand of Saprish's Gaze
+					dungeonEncounterID = 2066,	-- Saprish
+					journalEncounterID = 1980,	-- Saprish
+					groups = {
+						i(258516, {timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 }}),	-- Wand of Saprish's Gaze
+					},
 				})),
 				cr(122056, e(1981, {	-- Viceroy Nezhar
-					i(258524, {timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 }}),	-- Grips of the Dark Viceroy
-					i(258523, {timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 }}),	-- Nezhar's Netherclaw
+					dungeonEncounterID = 2067,	-- Viceroy Nezhar
+					journalEncounterID = 1981,	-- Viceroy Nezhar
+					groups = {
+						i(258524, {timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 }}),	-- Grips of the Dark Viceroy
+						i(258523, {timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 }}),	-- Nezhar's Netherclaw
+					},
 				})),
 				cr(122314, e(1982, {	-- L'ura
+					dungeonEncounterID = 2068,	-- L'ura
+					journalEncounterID = 1982,	-- L'ura
 					crs = { 124729 },	-- L'ura
 					groups = {
 						ach(12007),	-- Heroic: Seat of the Triumvirate

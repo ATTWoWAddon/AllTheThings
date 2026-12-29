@@ -201,6 +201,22 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[AVERZIAN] = 3176,	-- Imperator Averzian
+	[VORASIUS] = 3177,	-- Vorasius
+	[SALHADAAR] = 3179,	-- Fallen-King Salhadaar
+	[EZZORAK_VAELGOR] = 3178,	-- Vaelgor & Ezzorak
+	[VANGUARD] = 3180,	-- Lightblinded Vanguard
+	[COSMOS] = 3181,	-- Crown of the Cosmos
+}
+InstanceHelper.JournalEncounterIDs = {
+	[AVERZIAN] = 2733,	-- Imperator Averzian
+	[VORASIUS] = 2734,	-- Vorasius
+	[SALHADAAR] = 2736,	-- Fallen-King Salhadaar
+	[EZZORAK_VAELGOR] = 2735,	-- Vaelgor & Ezzorak
+	[VANGUARD] = 2737,	-- Lightblinded Vanguard
+	[COSMOS] = 2738,	-- Crown of the Cosmos
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -287,6 +303,8 @@ InstanceHelper.ExtraLoots = {
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1307, {	-- The Voidspire
+		gameMapID = 2912,	-- The Voidspire
+		journalInstanceID = 1307,	-- The Voidspire
 		coord = { 45.4, 64.0, MAP.MIDNIGHT.VOIDSTORM },
 		timeline = { ADDED_12_0_1_SEASONSTART },
 		maps = {
@@ -598,6 +616,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 	inst(1307, {	-- The Voidspire
+		-- journalInstanceID = 1307, gameMapID = 2912,	-- The Voidspire (inherited from the main declaration)
 		timeline = { ADDED_12_0_1_SEASONSTART },
 		groups = {
 			q(95535),	-- First kill of Crown of the Cosmos Normal
@@ -605,6 +624,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 			q(95537),	-- First kill of Crown of the Cosmos Mythic
 		},
 	}),
+	-- journalInstanceID = 1307, gameMapID = 2912,	-- The Voidspire (inherited by the instance)
 	inst(1307, bubbleDown({	-- The Voidspire
 		isWeekly = true,
 	},{

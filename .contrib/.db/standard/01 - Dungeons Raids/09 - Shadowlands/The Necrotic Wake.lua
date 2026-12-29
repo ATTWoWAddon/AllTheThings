@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1182, {	-- The Necrotic Wake
+		gameMapID = 2286,	-- The Necrotic Wake
+		journalInstanceID = 1182,	-- The Necrotic Wake
 		coord = { 40.0, 55.3, BASTION },
 		maps = {
 			1666,	-- The Necrotic Wake
@@ -45,6 +47,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2395, {	-- Blightbone
+					dungeonEncounterID = 2387,	-- Blightbone
+					journalEncounterID = 2395,	-- Blightbone
 					crs = { 162691 },	-- Blightbone
 					groups = {
 						-- Conduits
@@ -66,6 +70,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2391, {	-- Amarth, The Harvester
+					dungeonEncounterID = 2388,	-- Amarth, The Harvester
+					journalEncounterID = 2391,	-- Amarth, The Harvester
 					crs = { 163157 },	-- Amarth, The Harvester
 					groups = {
 						-- Legendaries
@@ -86,6 +92,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2392, {	-- Surgeon Stitchflesh
+					dungeonEncounterID = 2389,	-- Surgeon Stitchflesh
+					journalEncounterID = 2392,	-- Surgeon Stitchflesh
 					crs = {
 						162689,	-- Surgeon Stitchflesh
 						164578,	-- Stitchflesh's Creation
@@ -111,6 +119,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2396, {	-- Nalthor the Rimebinder
+					dungeonEncounterID = 2390,	-- Nalthor the Rimebinder
+					journalEncounterID = 2396,	-- Nalthor the Rimebinder
 					crs = { 162693 },	-- Nalthor the Rimebinder
 					groups = {
 						ach(14366),	-- The Necrotic Wake

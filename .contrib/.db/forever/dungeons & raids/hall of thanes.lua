@@ -2,6 +2,7 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(3065, {	-- Hall of Thanes
+	gameMapID = 3065,	-- Hall of Thanes
 	lore = "Hidden beneath the High Seat of Ironforge, the Hall of Thanes is part of the legendary \"Old Ironforge\", forever incapable of access in Classic Azeroth until WoW: Forever. The Hall of Thanes is the resting place of the Legendary Dwarves of the Eastern Kingdoms, but has recently been invaded by the hostile Dark Iron Dwarves",
 	icon = [[~_.asset("hallofthanes")]],
 	zoneTextAreaID = 16919,	-- Hall of Thanes
@@ -97,6 +98,7 @@ instanceroot(3065, {	-- Hall of Thanes
 			}),
 		}),
 		e(3493, {	-- Faldrim Anvilmar
+			dungeonEncounterID = 3493,	-- Faldrim Anvilmar
 			creatureID = 261306,	-- Faldrim Anvilmar
 			groups = {
 				i(271096),	-- Aetherwisp Bracers
@@ -105,6 +107,7 @@ instanceroot(3065, {	-- Hall of Thanes
 			},
 		}),
 		e(3495, {	-- Magmatus
+			dungeonEncounterID = 3495,	-- Infurnus (battle name for Magmatus)
 			creatureID = 261316,	-- Magmatus
 			groups = {
 				i(271095),	-- Fang of Magmatus
@@ -113,6 +116,7 @@ instanceroot(3065, {	-- Hall of Thanes
 			},
 		}),
 		e(3494, {	-- Plunder
+			dungeonEncounterID = 3494,	-- Plunder
 			creatureID = 261311,	-- Plunder
 			groups = {
 				i(271098),	-- Golemguard Chest
@@ -121,6 +125,7 @@ instanceroot(3065, {	-- Hall of Thanes
 			},
 		}),
 		e(3496, {	-- Durgen Dirgehammer
+			dungeonEncounterID = 3496,	-- Durgen Dirgehammer
 			creatureID = 261319,	-- Durgen Dirgehammer
 			groups = {
 				i(270260),	-- Direhammer Leggings

@@ -8,6 +8,8 @@ local CUTTING_EDGE_ONUPDATE = FUNCTION_TEMPLATES.GenerateOnUpdateRemovedWithPhas
 
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	applyclassicphase(MOP_PHASE_ONE_MOGUSHAN_VAULTS, inst(317, {	-- Mogu'shan Vaults
+		gameMapID = 1008,	-- Mogu'shan Vaults
+		journalInstanceID = 317,	-- Mogu'shan Vaults
 		coord = { 59.6, 39.1, KUN_LAI_SUMMIT },
 		timeline = { ADDED_5_0_4 },
 		maps = {
@@ -70,6 +72,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						i(87413),	-- Plans: Gauntlets of Unbound Devotion (RECIPE!)
 					}),
 					e(679, {	-- The Stone Guard
+						dungeonEncounterID = 1395,	-- The Stone Guard
+						journalEncounterID = 679,	-- The Stone Guard
 						crs = {
 							60047,	-- Amethyst Guardian
 							60051,	-- Cobalt Guardian
@@ -83,9 +87,13 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(689, {	-- Feng the Accursed
+						dungeonEncounterID = 1390,	-- Feng the Accursed
+						journalEncounterID = 689,	-- Feng the Accursed
 						crs = { 60009 },	-- Feng the Accursed
 					}),
 					e(682, {	-- Gara'jal the Spiritbinder
+						dungeonEncounterID = 1434,	-- Gara'jal the Spiritbinder
+						journalEncounterID = 682,	-- Gara'jal the Spiritbinder
 						crs = { 60143 },	-- Gara'jal the Spiritbinder
 						groups = {
 							i(167048, {	-- Wayward Spirit (PET!)
@@ -94,6 +102,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(687, {	-- The Spirit Kings
+						dungeonEncounterID = 1436,	-- The Spirit Kings
+						journalEncounterID = 687,	-- The Spirit Kings
 						crs = {
 							60708,	-- Meng the Demented
 							60709,	-- Qiang the Merciless
@@ -105,6 +115,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(726, {	-- Elegon
+						dungeonEncounterID = 1500,	-- Elegon
+						journalEncounterID = 726,	-- Elegon
 						crs = { 60410 },	-- Elegon
 						groups = {
 							i(167049, {	-- Comet (PET!)
@@ -113,6 +125,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(677, {	-- Will of the Emperor
+						dungeonEncounterID = 1407,	-- Will of the Emperor
+						journalEncounterID = 677,	-- Will of the Emperor
 						crs = {
 							60400,	-- Jan-xi <Emperor's Open Hand>
 							60399,	-- Qin-xi <Emperor's Closed Fist>

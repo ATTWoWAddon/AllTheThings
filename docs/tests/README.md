@@ -164,6 +164,10 @@ index.
 | Suite | Behavior and source |
 | --- | --- |
 | [database-root-check.lua](../../tests/database-root-check.lua) | [Database membership][cache] excludes hidden lists, window copies, and parent cycles, and resets when the root changes. |
+| [encounter-journal-ids.lua](../../tests/encounter-journal-ids.lua) | [Encounter declarations](../wow-map-identifiers.md#encounter-journal-entries) keep ATT keys, journal entries and [battle IDs](../wow-map-identifiers.md#dungeonencounterid-for-att-bosses) separate. Check Deadmines, Siege of Boralus, Timewalking, NPCs in the original Horrific Visions, Darkmaul Citadel, holidays and delves, and the original chest and header keys. |
+| [encounter-journal-lookup.lua](../../tests/encounter-journal-lookup.lua) | [Boss details and journal links](../wow-map-identifiers.md#looking-up-a-boss-in-either-direction) use the journal ID. Check Glubtok's difficulties, both factions, the eight Heroic+ Redhook drops, the four Cache of Madness NPCs and 77 Mists journal items, including the separate drops for Gyth and Spearhide. |
+| [instance-journal-ids.lua](../../tests/instance-journal-ids.lua) | [Instance declarations](../wow-map-identifiers.md#instance-identity-names-and-lockouts) preserve physical maps and journal IDs across flavors, remakes, restored dungeons, shared wings and instances with no lockout mapping. |
+| [instance-journal-lookup.lua](../../tests/instance-journal-lookup.lua) | [Instance details](../../src/Classes/Maps.lua) and [journal links](../../src/Modules/Search.lua) use the journal ID across shared keys, missing entries and [Attunements](../../src/UI/Windows/Attunements.lua) rows. |
 | `cost-heirloom-tokens.lua` | Upgrade tokens of Heirlooms are only a cost when the upgrades are collected |
 | [item-no-costs.lua](../../tests/item-no-costs.lua) | [Item cost lookups](../../src/Classes/Item.lua) cache matches by variant and remember misses without allocating a [cache entry](../../src/Classes/base.lua) or losing other fields. |
 | [gather-source-refs.lua](../../tests/gather-source-refs.lua) | [Source lookups][cache] distinguish `gather`, a lone `select`, and `symselector` references. |
@@ -186,7 +190,7 @@ index.
 | [unbound-item-filter.lua](../../tests/unbound-item-filter.lua) | Turning off the [Ignore BoE/Warbound Item Filters](../../src/Modules/Filter.lua) setting hides other-faction Things in tooltips, also while a [recalculation](../../src/DataHandling.lua) runs. |
 | [contributor-vendor-coords.lua](../../tests/contributor-vendor-coords.lua) | Opening a shop checks the vendor's own position for [contributor reports](../../src/Modules/Contributor.lua), also when it is sourced in several places. |
 | [waypoint-source-paths.lua](../../tests/waypoint-source-paths.lua) | Saved [TomTom waypoints](../../src/UI/Waypoints.lua) turn back into their Things, also when the path is no longer in the database. |
-| [shortcuts.lua](../../tests/shortcuts.lua) | The [main window](../../src/UI/Windows/Prime.lua) adds, removes, and rebuilds shortcuts, preserving the collapsed state of the list. |
+| [shortcuts.lua](../../tests/shortcuts.lua) | The [main window](../../src/UI/Windows/Prime.lua) preserves the collapsed state and removed locations when rebuilding shortcuts. Boss shortcuts keep their encounter, event and difficulty across NPC corrections. Hyjal tests cover saved bosses and drops in both load orders, including ambiguous NPC paths. |
 
 ### APIs and addon loading
 

@@ -37,6 +37,7 @@ ExportDB.OnUpdateDB.OMARIONS_HANDBOOK = [[~function(t)
 end]];
 
 instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
+	gameMapID = 533,	-- Naxxramas (full raid, 2921 only has Spirit of Mograine)
 	lore = "An ancient Nerubian ziggurat, Naxxramas was torn free from the ground by agents of the Lich King to serve as Kel'Thuzad's base of operations as he spreads the plague throughout Lordaeron.\n\nDue to Kel'Thuzad fighting a war against the Scarlet Crusade, the Argent Dawn, the Forsaken and the humans of the Alliance, as well as constant incursions of adventurers from every race and nation into the Scourge-controlled Plaguelands on a daily basis, his forces have been severely taxed to maintain the security of his necropolis. But now that the gates of Naxxramas are open, Kel'Thuzad's new forces are rapidly sweeping away all opposition to the Scourge.",
 	description = "[TBC] \nNAXX is the raid that opened in SoD Phase 7. \nThe Loot and Quest information is still unclear. It will be added after the wowhead guide is updated.",
 	zoneTextAreaID = 3456,	-- Naxxramas
@@ -2282,28 +2283,37 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 				icon = 135442,
 				groups = {
 					n(15956, {	-- Anub'Rekhan
-						i(22937),	-- Gem of Nerubis
-						i(22935),	-- Touch of Frost
-						i(22938),	-- Cryptfiend Silk Cloak
-						i(22936),	-- Wristguards of Vengeance
-						i(22939),	-- Band of Unanswered Prayers
+						dungeonEncounterID = 1107,	-- Anub'Rekhan
+						groups = {
+							i(22937),	-- Gem of Nerubis
+							i(22935),	-- Touch of Frost
+							i(22938),	-- Cryptfiend Silk Cloak
+							i(22936),	-- Wristguards of Vengeance
+							i(22939),	-- Band of Unanswered Prayers
+						},
 					}),
 					n(15953, {	-- Grand Widow Faerlina
-						i(22942),	-- The Widow's Embrace
-						i(22806),	-- Widow's Remorse
-						i(22943),	-- Malice Stone Pendant
-						i(22940),	-- Icebane Pauldrons
-						i(22941),	-- Polar Shoulder Pads
+						dungeonEncounterID = 1110,	-- Grand Widow Faerlina
+						groups = {
+							i(22942),	-- The Widow's Embrace
+							i(22806),	-- Widow's Remorse
+							i(22943),	-- Malice Stone Pendant
+							i(22940),	-- Icebane Pauldrons
+							i(22941),	-- Polar Shoulder Pads
+						},
 					}),
 					n(15952, {	-- Maexxna
-						i(22357),	-- Desecrated Gauntlets
-						i(22371),	-- Desecrated Gloves
-						i(22364),	-- Desecrated Handguards
-						i(22804),	-- Maexxna's Fang
-						i(22807),	-- Wraith Blade
-						i(22947),	-- Pendant of Forgotten Names
-						i(23220),	-- Crystal Webbed Robe
-						i(22954),	-- Kiss of the Spider
+						dungeonEncounterID = 1116,	-- Maexxna
+						groups = {
+							i(22357),	-- Desecrated Gauntlets
+							i(22371),	-- Desecrated Gloves
+							i(22364),	-- Desecrated Handguards
+							i(22804),	-- Maexxna's Fang
+							i(22807),	-- Wraith Blade
+							i(22947),	-- Pendant of Forgotten Names
+							i(23220),	-- Crystal Webbed Robe
+							i(22954),	-- Kiss of the Spider
+						},
 					}),
 				},
 			}),
@@ -2311,30 +2321,39 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 				icon = 136182,
 				groups = {
 					n(15954, {	-- Noth the Plaguebringer
-						i(22816),	-- Hatchet of Sundered Bone
-						i(23029),	-- Noth's Frigid Heart
-						i(23030),	-- Cloak of the Scourge
-						i(23031),	-- Band of the Inevitable
-						i(23028),	-- Hailstone Band
-						i(23006),	-- Libram of Light
-						i(23005),	-- Totem of Flowing Water
+						dungeonEncounterID = 1117,	-- Noth the Plaguebringer
+						groups = {
+							i(22816),	-- Hatchet of Sundered Bone
+							i(23029),	-- Noth's Frigid Heart
+							i(23030),	-- Cloak of the Scourge
+							i(23031),	-- Band of the Inevitable
+							i(23028),	-- Hailstone Band
+							i(23006),	-- Libram of Light
+							i(23005),	-- Totem of Flowing Water
+						},
 					}),
 					n(15936, {	-- Heigan the Unclean
-						i(23019),	-- Icebane Helmet
-						i(23033),	-- Icy Scale Coif
-						i(23035),	-- Preceptor's Hat
-						i(23036),	-- Necklace of Necropsy
-						i(23068),	-- Legplates of Carnage
+						dungeonEncounterID = 1112,	-- Heigan the Unclean
+						groups = {
+							i(23019),	-- Icebane Helmet
+							i(23033),	-- Icy Scale Coif
+							i(23035),	-- Preceptor's Hat
+							i(23036),	-- Necklace of Necropsy
+							i(23068),	-- Legplates of Carnage
+						},
 					}),
 					n(16011, {	-- Loatheb
-						i(22366),	-- Desecrated Leggings
-						i(22359),	-- Desecrated Legguards
-						i(22352),	-- Desecrated Legplates
-						i(22800),	-- Brimstone Staff
-						i(23039),	-- The Eye of Nerub
-						i(23038),	-- Band of Unnatural Forces
-						i(23037),	-- Ring of Spiritual Fervor
-						i(23042),	-- Loatheb's Reflection
+						dungeonEncounterID = 1115,	-- Loatheb
+						groups = {
+							i(22366),	-- Desecrated Leggings
+							i(22359),	-- Desecrated Legguards
+							i(22352),	-- Desecrated Legplates
+							i(22800),	-- Brimstone Staff
+							i(23039),	-- The Eye of Nerub
+							i(23038),	-- Band of Unnatural Forces
+							i(23037),	-- Ring of Spiritual Fervor
+							i(23042),	-- Loatheb's Reflection
+						},
 					}),
 				},
 			}),
@@ -2404,21 +2423,28 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						},
 					}),
 					n(16061, {	-- Instructor Razuvious
-						i(23014),	-- Iblis, Blade of the Fallen Seraph
-						i(23009),	-- Wand of the Whispering Dead
-						i(23017),	-- Veil of Eclipse
-						i(23219),	-- Girdle of the Mentor
-						i(23018),	-- Signet of the Fallen Defender
-						i(23004),	-- Idol of Longevity
+						dungeonEncounterID = 1113,	-- Instructor Razuvious
+						groups = {
+							i(23014),	-- Iblis, Blade of the Fallen Seraph
+							i(23009),	-- Wand of the Whispering Dead
+							i(23017),	-- Veil of Eclipse
+							i(23219),	-- Girdle of the Mentor
+							i(23018),	-- Signet of the Fallen Defender
+							i(23004),	-- Idol of Longevity
+						},
 					}),
 					n(16060, {	-- Gothik the Harvester
-						i(23032),	-- Glacial Headdress
-						i(23020),	-- Polar Helmet
-						i(23023),	-- Sadist's Collar
-						i(23021),	-- The Soul Harvester's Bindings
-						i(23073),	-- Boots of Displacement
+						dungeonEncounterID = 1109,	-- Gothik the Harvester
+						groups = {
+							i(23032),	-- Glacial Headdress
+							i(23020),	-- Polar Helmet
+							i(23023),	-- Sadist's Collar
+							i(23021),	-- The Soul Harvester's Bindings
+							i(23073),	-- Boots of Displacement
+						},
 					}),
 					n(THE_FOUR_HORSEMEN, {
+						dungeonEncounterID = 1121,	-- The Four Horsemen
 						qgs = {
 							16062,	-- Highlord Mograine <The Ashbringer>
 							16065,	-- Lady Blaumeux
@@ -2450,6 +2476,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 				icon = 136118,
 				groups = {
 					n(16028, {	-- Patchwerk
+						dungeonEncounterID = 1118,	-- Patchwerk
 						modelScale = 2,
 						groups = {
 							i(22815),	-- Severance
@@ -2460,6 +2487,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						},
 					}),
 					n(15931, {	-- Grobbulus
+						dungeonEncounterID = 1111,	-- Grobbulus
 						modelScale = 3,
 						groups = {
 							i(22803),	-- Midnight Haze
@@ -2470,21 +2498,27 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						},
 					}),
 					n(15932, {	-- Gluth
-						i(22813),	-- Claymore of Unholy Might
-						i(23075),	-- Death's Bargain
-						i(22994),	-- Digested Hand of Power
-						i(22981),	-- Gluth's Missing Collar
-						i(22983),	-- Rime Covered Mantle
+						dungeonEncounterID = 1108,	-- Gluth
+						groups = {
+							i(22813),	-- Claymore of Unholy Might
+							i(23075),	-- Death's Bargain
+							i(22994),	-- Digested Hand of Power
+							i(22981),	-- Gluth's Missing Collar
+							i(22983),	-- Rime Covered Mantle
+						},
 					}),
 					n(15928, {	-- Thaddius
-						i(22367),	-- Desecrated Circlet
-						i(22360),	-- Desecrated Headpiece
-						i(22353),	-- Desecrated Helmet
-						i(22801),	-- Spire of Twilight
-						i(22808),	-- The Castigator
-						i(23000),	-- Plated Abomination Ribcage
-						i(23070),	-- Leggings of Polarity
-						i(23001),	-- Eye of Diminution
+						dungeonEncounterID = 1120,	-- Thaddius
+						groups = {
+							i(22367),	-- Desecrated Circlet
+							i(22360),	-- Desecrated Headpiece
+							i(22353),	-- Desecrated Helmet
+							i(22801),	-- Spire of Twilight
+							i(22808),	-- The Castigator
+							i(23000),	-- Plated Abomination Ribcage
+							i(23070),	-- Leggings of Polarity
+							i(23001),	-- Eye of Diminution
+						},
 					}),
 				},
 			}),
@@ -2492,6 +2526,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 				icon = 134155,
 				groups = {
 					n(15989, {	-- Sapphiron
+						dungeonEncounterID = 1119,	-- Sapphiron
 						modelScale = 2,
 						groups = {
 							i(23242),	-- Claw of the Frost Wyrm
@@ -2511,33 +2546,36 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 						},
 					}),
 					n(15990, {	-- Kel'Thuzad
-						ach(15335, {	-- Survivor of the Damned (Season of Mastery)
-							timeline = { ADDED_1_14_3, REMOVED_1_15_0 },	-- Was only available in Season of Mastery
-						}),
-						i(22520),	-- The Phylactery of Kel'Thuzad
-						i(22733, {	-- Staff Head of Atiesh
-							classes = { PRIEST, MAGE, WARLOCK, DRUID },
-						}),
-						i(22821),	-- Doomfinger
-						i(23054),	-- Gressil, Dawn of Ruin
-						i(23056),	-- Hammer of the Twisting Nether
-						i(22802),	-- Kingsfall
-						i(22798),	-- Might of Menethil
-						i(22812),	-- Nerubian Slavemaker
-						i(22799),	-- Soulseeker
-						i(23577),	-- The Hungering Cold
-						i(22819),	-- Shield of Condemnation
-						i(23057),	-- Gem of Trapped Innocents
-						i(23053),	-- Stormrage's Talisman of Seething
-						i(23060),	-- Bonescythe Ring
-						i(23062),	-- Frostfire Ring
-						i(23063),	-- Plagueheart Ring
-						i(23061),	-- Ring of Faith
-						i(23066),	-- Ring of Redemption
-						i(23067),	-- Ring of the Cryptstalker
-						i(23059),	-- Ring of the Dreadnaught
-						i(23064),	-- Ring of the Dreamwalker
-						i(23065),	-- Ring of the Earthshatterer
+						dungeonEncounterID = 1114,	-- Kel'Thuzad
+						groups = {
+							ach(15335, {	-- Survivor of the Damned (Season of Mastery)
+								timeline = { ADDED_1_14_3, REMOVED_1_15_0 },	-- Was only available in Season of Mastery
+							}),
+							i(22520),	-- The Phylactery of Kel'Thuzad
+							i(22733, {	-- Staff Head of Atiesh
+								classes = { PRIEST, MAGE, WARLOCK, DRUID },
+							}),
+							i(22821),	-- Doomfinger
+							i(23054),	-- Gressil, Dawn of Ruin
+							i(23056),	-- Hammer of the Twisting Nether
+							i(22802),	-- Kingsfall
+							i(22798),	-- Might of Menethil
+							i(22812),	-- Nerubian Slavemaker
+							i(22799),	-- Soulseeker
+							i(23577),	-- The Hungering Cold
+							i(22819),	-- Shield of Condemnation
+							i(23057),	-- Gem of Trapped Innocents
+							i(23053),	-- Stormrage's Talisman of Seething
+							i(23060),	-- Bonescythe Ring
+							i(23062),	-- Frostfire Ring
+							i(23063),	-- Plagueheart Ring
+							i(23061),	-- Ring of Faith
+							i(23066),	-- Ring of Redemption
+							i(23067),	-- Ring of the Cryptstalker
+							i(23059),	-- Ring of the Dreadnaught
+							i(23064),	-- Ring of the Dreamwalker
+							i(23065),	-- Ring of the Earthshatterer
+						},
 					}),
 				},
 			}),
@@ -5168,31 +5206,40 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					icon = 135442,
 					groups = {
 						n(15956, {	-- Anub'Rekhan
-							i(236255),	-- Wristguards of Vengeance
-							i(236256),	-- Touch of Frost
-							i(236257),	-- Gem of Nerubis
-							i(236258),	-- Cryptfiend Silk Cloak
-							i(236228),	-- Spaulders of the Grand Crusader
-							i(236226),	-- Pauldrons of Elemental Fury
-							i(236259),	-- Band of Unanswered Prayers
+							dungeonEncounterID = 1107,	-- Anub'Rekhan
+							groups = {
+								i(236255),	-- Wristguards of Vengeance
+								i(236256),	-- Touch of Frost
+								i(236257),	-- Gem of Nerubis
+								i(236258),	-- Cryptfiend Silk Cloak
+								i(236228),	-- Spaulders of the Grand Crusader
+								i(236226),	-- Pauldrons of Elemental Fury
+								i(236259),	-- Band of Unanswered Prayers
+							},
 						}),
 						n(15953, {	-- Grand Widow Faerlina
-							i(236260),	-- Icebane Pauldrons
-							i(236261),	-- Malice Stone Pendant
-							i(236262),	-- Polar Shoulder Pads
-							i(236263),	-- Widow's Remorse
-							i(236264),	-- The Widow's Embrace
-							i(236223),	-- Ring of the Eternal Flame
+							dungeonEncounterID = 1110,	-- Grand Widow Faerlina
+							groups = {
+								i(236260),	-- Icebane Pauldrons
+								i(236261),	-- Malice Stone Pendant
+								i(236262),	-- Polar Shoulder Pads
+								i(236263),	-- Widow's Remorse
+								i(236264),	-- The Widow's Embrace
+								i(236223),	-- Ring of the Eternal Flame
+							},
 						}),
 						n(15952, {	-- Maexxna
-							i(236233),	-- Desecrated Gauntlets
-							i(236243),	-- Desecrated Gloves
-							i(236250),	-- Desecrated Handguards
-							i(236265),	-- Wraith Blade
-							i(236266),	-- Pendant of Forgotten Names
-							i(236267),	-- Crystal Webbed Robe
-							i(236268),	-- Kiss of the Spider
-							i(236269),	-- Maexxna's Fang
+							dungeonEncounterID = 1116,	-- Maexxna
+							groups = {
+								i(236233),	-- Desecrated Gauntlets
+								i(236243),	-- Desecrated Gloves
+								i(236250),	-- Desecrated Handguards
+								i(236265),	-- Wraith Blade
+								i(236266),	-- Pendant of Forgotten Names
+								i(236267),	-- Crystal Webbed Robe
+								i(236268),	-- Kiss of the Spider
+								i(236269),	-- Maexxna's Fang
+							},
 						}),
 					},
 				}),
@@ -5200,33 +5247,42 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					icon = 136182,
 					groups = {
 						n(15954, {	-- Noth the Plaguebringer
-							i(236270),	-- Hatchet of Sundered Bone
-							i(236271),	-- Libram of Light
-							i(236272),	-- Cloak of the Scourge
-							i(236273),	-- Band of the Inevitable
-							i(236274),	-- Hailstone Band
-							i(236230),	-- Leggings of Elemental Fury
-							i(236229),	-- Leggings of the Grand Crusader
-							i(236275),	-- Noth's Frigid Heart
-							i(236276),	-- Totem of Flowing Water
+							dungeonEncounterID = 1117,	-- Noth the Plaguebringer
+							groups = {
+								i(236270),	-- Hatchet of Sundered Bone
+								i(236271),	-- Libram of Light
+								i(236272),	-- Cloak of the Scourge
+								i(236273),	-- Band of the Inevitable
+								i(236274),	-- Hailstone Band
+								i(236230),	-- Leggings of Elemental Fury
+								i(236229),	-- Leggings of the Grand Crusader
+								i(236275),	-- Noth's Frigid Heart
+								i(236276),	-- Totem of Flowing Water
+							},
 						}),
 						n(15936, {	-- Heigan the Unclean
-							i(236277),	-- Necklace of Necropsy
-							i(236278),	-- Glacial Headdress
-							i(236279),	-- Preceptor's Hat
-							i(236219),	-- Harbinger of Doom
-							i(236280),	-- Legplates of Carnage
-							i(236281),	-- Icy Scale Coif
+							dungeonEncounterID = 1112,	-- Heigan the Unclean
+							groups = {
+								i(236277),	-- Necklace of Necropsy
+								i(236278),	-- Glacial Headdress
+								i(236279),	-- Preceptor's Hat
+								i(236219),	-- Harbinger of Doom
+								i(236280),	-- Legplates of Carnage
+								i(236281),	-- Icy Scale Coif
+							},
 						}),
 						n(16011, {	-- Loatheb
-							i(236253),	-- Desecrated Legguards
-							i(236238),	-- Desecrated Legplates
-							i(236282),	-- Loatheb's Reflection
-							i(236246),	-- Desecrated Leggings
-							i(236283),	-- Ring of Spiritual Fervor
-							i(236284),	-- Brimstone Staff
-							i(236285),	-- The Eye of Nerub
-							i(236286),	-- Band of Unnatural Forces
+							dungeonEncounterID = 1115,	-- Loatheb
+							groups = {
+								i(236253),	-- Desecrated Legguards
+								i(236238),	-- Desecrated Legplates
+								i(236282),	-- Loatheb's Reflection
+								i(236246),	-- Desecrated Leggings
+								i(236283),	-- Ring of Spiritual Fervor
+								i(236284),	-- Brimstone Staff
+								i(236285),	-- The Eye of Nerub
+								i(236286),	-- Band of Unnatural Forces
+							},
 						}),
 					},
 				}),
@@ -5296,24 +5352,31 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							},
 						}),
 						n(16061, {	-- Instructor Razuvious
-							i(236307),	-- Veil of Eclipse
-							i(236308),	-- Idol of Longevity
-							i(236309),	-- Girdle of the Mentor
-							i(236310),	-- Wand of the Whispering Dead
-							i(236311),	-- Signet of the Fallen Defender
-							i(236220),	-- Necro-Knight's Garb
-							i(236312),	-- Iblis, Blade of the Fallen Seraph
+							dungeonEncounterID = 1113,	-- Instructor Razuvious
+							groups = {
+								i(236307),	-- Veil of Eclipse
+								i(236308),	-- Idol of Longevity
+								i(236309),	-- Girdle of the Mentor
+								i(236310),	-- Wand of the Whispering Dead
+								i(236311),	-- Signet of the Fallen Defender
+								i(236220),	-- Necro-Knight's Garb
+								i(236312),	-- Iblis, Blade of the Fallen Seraph
+							},
 						}),
 						n(16060, {	-- Gothik the Harvester
-							i(23032),	-- Glacial Headdress
-							i(236313),	-- The Soul Harvester's Bindings
-							i(236314),	-- Boots of Displacement
-							i(236315),	-- Polar Helmet
-							i(236316),	-- Sadist's Collar
-							i(236227),	-- Belt of the Grand Crusader
-							i(236225),	-- Girdle of Elemental Fury
+							dungeonEncounterID = 1109,	-- Gothik the Harvester
+							groups = {
+								i(23032),	-- Glacial Headdress
+								i(236313),	-- The Soul Harvester's Bindings
+								i(236314),	-- Boots of Displacement
+								i(236315),	-- Polar Helmet
+								i(236316),	-- Sadist's Collar
+								i(236227),	-- Belt of the Grand Crusader
+								i(236225),	-- Girdle of Elemental Fury
+							},
 						}),
 						n(THE_FOUR_HORSEMEN, {
+							dungeonEncounterID = 1121,	-- The Four Horsemen
 							qgs = {
 								16062,	-- Highlord Mograine <The Ashbringer>
 								16065,	-- Lady Blaumeux
@@ -5345,6 +5408,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					icon = 136118,
 					groups = {
 						n(16028, {	-- Patchwerk
+							dungeonEncounterID = 1118,	-- Patchwerk
 							modelScale = 2,
 							groups = {
 								i(236287),	-- Severance
@@ -5356,6 +5420,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							},
 						}),
 						n(15931, {	-- Grobbulus
+							dungeonEncounterID = 1111,	-- Grobbulus
 							modelScale = 3,
 							groups = {
 								i(236292),	-- Midnight Haze
@@ -5367,23 +5432,29 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							},
 						}),
 						n(15932, {	-- Gluth
-							i(236298),	-- Rime Covered Mantle
-							i(236299),	-- Claymore of Unholy Might
-							i(236300),	-- Gluth's Missing Collar
-							i(236301),	-- Digested Hand of Power
-							i(236296),	-- Death's Bargain
-							i(236224),	-- Stygian Buckler
-							i(237577),	-- Totem of Unholy Might
+							dungeonEncounterID = 1108,	-- Gluth
+							groups = {
+								i(236298),	-- Rime Covered Mantle
+								i(236299),	-- Claymore of Unholy Might
+								i(236300),	-- Gluth's Missing Collar
+								i(236301),	-- Digested Hand of Power
+								i(236296),	-- Death's Bargain
+								i(236224),	-- Stygian Buckler
+								i(237577),	-- Totem of Unholy Might
+							},
 						}),
 						n(15928, {	-- Thaddius
-							i(236236),	-- Desecrated Helmet
-							i(236249),	-- Desecrated Headpiece
-							i(236241),	-- Desecrated Circlet
-							i(236303),	-- Leggings of Polarity
-							i(236302),	-- Eye of Diminution
-							i(236304),	-- Plated Abomination Ribcage
-							i(236305),	-- Spire of Twilight
-							i(236306),	-- The Castigator
+							dungeonEncounterID = 1120,	-- Thaddius
+							groups = {
+								i(236236),	-- Desecrated Helmet
+								i(236249),	-- Desecrated Headpiece
+								i(236241),	-- Desecrated Circlet
+								i(236303),	-- Leggings of Polarity
+								i(236302),	-- Eye of Diminution
+								i(236304),	-- Plated Abomination Ribcage
+								i(236305),	-- Spire of Twilight
+								i(236306),	-- The Castigator
+							},
 						}),
 					},
 				}),
@@ -5391,6 +5462,7 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 					icon = 134155,
 					groups = {
 						n(15989, {	-- Sapphiron
+							dungeonEncounterID = 1119,	-- Sapphiron
 							modelScale = 2,
 							groups = {
 								i(236328),	-- Sapphiron's Left Eye
@@ -5411,26 +5483,29 @@ instanceroot(754, applyclassicphase(PHASE_SIX, {	-- Naxxramas
 							},
 						}),
 						n(15990, {	-- Kel'Thuzad
-							i(236350),	-- The Phylactery of Kel'Thuzad
-							i(22733, {	-- Staff Head of Atiesh
-								classes = { PRIEST, MAGE, WARLOCK, DRUID },
-							}),
-							i(236339),	-- Gressil, Dawn of Ruin
-							i(236340),	-- Might of Menethil
-							i(236341),	-- The Hungering Cold
-							i(236342),	-- Stormrage's Talisman of Seething
-							i(236343),	-- Kingsfall
-							i(236344),	-- Nerubian Slavemaker
-							i(236345),	-- Gem of Trapped Innocents
-							i(236346),	-- Soulseeker
-							i(236347),	-- Shield of Condemnation
-							i(236348),	-- Hammer of the Twisting Nether
-							i(236349),	-- Doomfinger
-							i(237381),	-- Desecrated Ring
-							i(236662),	-- Reins of War
-							i(236663),	-- Reins of Conquest
-							i(236664),	-- Reins of Death
-							i(236665),	-- Reins of Famine
+							dungeonEncounterID = 1114,	-- Kel'Thuzad
+							groups = {
+								i(236350),	-- The Phylactery of Kel'Thuzad
+								i(22733, {	-- Staff Head of Atiesh
+									classes = { PRIEST, MAGE, WARLOCK, DRUID },
+								}),
+								i(236339),	-- Gressil, Dawn of Ruin
+								i(236340),	-- Might of Menethil
+								i(236341),	-- The Hungering Cold
+								i(236342),	-- Stormrage's Talisman of Seething
+								i(236343),	-- Kingsfall
+								i(236344),	-- Nerubian Slavemaker
+								i(236345),	-- Gem of Trapped Innocents
+								i(236346),	-- Soulseeker
+								i(236347),	-- Shield of Condemnation
+								i(236348),	-- Hammer of the Twisting Nether
+								i(236349),	-- Doomfinger
+								i(237381),	-- Desecrated Ring
+								i(236662),	-- Reins of War
+								i(236663),	-- Reins of Conquest
+								i(236664),	-- Reins of Death
+								i(236665),	-- Reins of Famine
+							},
 						}),
 					},
 				}),

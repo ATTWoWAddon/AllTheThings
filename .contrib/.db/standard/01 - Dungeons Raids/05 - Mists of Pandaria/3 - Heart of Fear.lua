@@ -62,6 +62,8 @@ local CUTTING_EDGE_ONUPDATE = FUNCTION_TEMPLATES.GenerateOnUpdateRemovedWithPhas
 
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	applyclassicphase(MOP_PHASE_ONE_HEART_OF_FEAR, inst(330, {	-- Heart of Fear
+		gameMapID = 1009,	-- Heart of Fear
+		journalInstanceID = 330,	-- Heart of Fear
 		coord = { 39.0, 34.9, DREAD_WASTES },	-- Heart of Fear
 		maps = {
 			474,	-- Oratorium of the Voice
@@ -506,6 +508,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						i(87413),	-- Plans: Gauntlets of Unbound Devotion (RECIPE!)
 					}),
 					e(745, {	-- Imperial Vizier Zor'lok
+						dungeonEncounterID = 1507,	-- Imperial Vizier Zor'lok
+						journalEncounterID = 745,	-- Imperial Vizier Zor'lok
 						crs = { 62980 },	-- Imperial Vizier Zor'lok
 						groups = {
 							i(167058, {	-- Kor'thik Swarmling (PET!)
@@ -514,6 +518,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(744, {	-- Blade Lord Ta'yak
+						dungeonEncounterID = 1504,	-- Blade Lord Ta'yak
+						journalEncounterID = 744,	-- Blade Lord Ta'yak
 						crs = { 62543 },	-- Blade Lord Ta'yak
 						groups = {
 							i(167053, {	-- Amberglow Stinger (PET!)
@@ -522,6 +528,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(713, {	-- Garalon
+						dungeonEncounterID = 1463,	-- Garalon
+						journalEncounterID = 713,	-- Garalon
 						crs = { 62164 },	-- Garalon
 						groups = {
 							i(167054, {	-- Spawn of Garalon (PET!)
@@ -530,12 +538,16 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(741, {	-- Wind Lord Mel'jarak
+						dungeonEncounterID = 1498,	-- Wind Lord Mel'jarak
+						journalEncounterID = 741,	-- Wind Lord Mel'jarak
 						crs = { 62397 },	-- Wind Lord Mel'jarak
 						groups = {
 
 						},
 					}),
 					e(737, {	-- Amber-Shaper Un'sok
+						dungeonEncounterID = 1499,	-- Amber-Shaper Un'sok
+						journalEncounterID = 737,	-- Amber-Shaper Un'sok
 						crs = { 62511 },	-- Amber-Shaper Un'sok
 						groups = {
 							i(167055, {	-- Living Amber (PET!)
@@ -544,6 +556,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(743, {	-- Grand Empress Shek'zeer
+						dungeonEncounterID = 1501,	-- Grand Empress Shek'zeer
+						journalEncounterID = 743,	-- Grand Empress Shek'zeer
 						crs = { 62837 },	-- Grand Empress Shek'zeer
 						groups = {
 							i(167056, {	-- Ravenous Prideling (PET!)

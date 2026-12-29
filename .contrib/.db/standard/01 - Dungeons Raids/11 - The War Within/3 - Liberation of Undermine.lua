@@ -258,6 +258,26 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[VEXIE] = 3009,	-- Vexie and the Geargrinders
+	[CARNAGE] = 3010,	-- Cauldron of Carnage
+	[RIK] = 3011,	-- Rik Reverb
+	[STIX] = 3012,	-- Stix Bunkjunker
+	[LOCKENSTOCK] = 3013,	-- Sprocketmonger Lockenstock
+	[BANDIT] = 3014,	-- One-Armed Bandit
+	[MUGZEE] = 3015,	-- Mug'Zee, Heads of Security
+	[GALLYWIX] = 3016,	-- Chrome King Gallywix
+}
+InstanceHelper.JournalEncounterIDs = {
+	[VEXIE] = 2639,	-- Vexie and the Geargrinders
+	[CARNAGE] = 2640,	-- Cauldron of Carnage
+	[RIK] = 2641,	-- Rik Reverb
+	[STIX] = 2642,	-- Stix Bunkjunker
+	[LOCKENSTOCK] = 2653,	-- Sprocketmonger Lockenstock
+	[BANDIT] = 2644,	-- The One-Armed Bandit
+	[MUGZEE] = 2645,	-- Mug'Zee, Heads of Security
+	[GALLYWIX] = 2646,	-- Chrome King Gallywix
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -288,6 +308,8 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1296, {	-- Liberation of Undermine
+		gameMapID = 2769,	-- Liberation of Undermine
+		journalInstanceID = 1296,	-- Liberation of Undermine
 		coord = { 42.0, 50.2, UNDERMINE },
 		timeline = { ADDED_11_1_0_SEASONSTART },
 		maps = {
@@ -923,6 +945,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
 	inst(1296, {	-- Liberation of Undermine
+		-- journalInstanceID = 1296, gameMapID = 2769,	-- Liberation of Undermine (inherited from the main declaration)
 		timeline = { ADDED_11_1_0_SEASONSTART },
 		groups = {
 			n(FACTIONS, {
@@ -935,6 +958,7 @@ root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.TWW, {
 			}),
 		},
 	}),
+	-- journalInstanceID = 1296, gameMapID = 2769,	-- Liberation of Undermine (inherited by the instance)
 	inst(1296, bubbleDown({	-- Liberation of Undermine
 		isWeekly = true,
 	},{

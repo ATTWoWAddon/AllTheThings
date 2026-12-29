@@ -19,11 +19,37 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[KELESETH] = 2026,	-- Prince Keleseth
+	[SKARVALD_AND_DALRONN] = 2024,	-- Skarvold & Dalronn
+	[INGVAR] = 2025,	-- Ingvar the Plunderer
+	-- #elseif MOP
+	[KELESETH] = { [DIFFICULTY.DUNGEON.NORMAL] = 571 },	-- Prince Keleseth
+	[SKARVALD_AND_DALRONN] = { [DIFFICULTY.DUNGEON.NORMAL] = 573 },	-- Skarvold & Dalronn
+	[INGVAR] = { [DIFFICULTY.DUNGEON.NORMAL] = 575 },	-- Ingvar the Plunderer
+	-- #else
+	[KELESETH] = 571,	-- Prince Keleseth
+	[SKARVALD_AND_DALRONN] = 573,	-- Skarvold & Dalronn
+	[INGVAR] = 575,	-- Ingvar the Plunderer
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[KELESETH] = 638,	-- Prince Keleseth
+	[SKARVALD_AND_DALRONN] = 639,	-- Skarvald & Dalronn
+	[INGVAR] = 640,	-- Ingvar the Plunderer
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(285, {	-- Utgarde Keep
+		gameMapID = 574,	-- Utgarde Keep
+		-- #if AFTER MOP
+		journalInstanceID = 285,	-- Utgarde Keep
+		-- #endif
 		mapID = UTGARDE_KEEP,
 		coord = { 58.2, 48.9, HOWLING_FJORD },
 		timeline = { ADDED_3_0_2 },
@@ -453,6 +479,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(285, {
+		-- journalInstanceID = 285, gameMapID = 574,	-- Utgarde Keep (inherited from the main declaration)
 		q(35502),	-- Utgarde Keep Reward Quest - Normal completion
 		q(35512),	-- Utgarde Keep Reward Quest - Heroic completion
 	}),

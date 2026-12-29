@@ -69,8 +69,11 @@ local UPPER_BLACKROCK_SPIRE = createHeader({
 });
 
 BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
+	gameMapID = 229,	-- Blackrock Spire
 	-- #if BEFORE MOP
 	lore = "The mighty fortress carved within the fiery bowels of Blackrock Mountain was designed by the master dwarf-mason, Franclorn Forgewright. Intended to be the symbol of Dark Iron power, the fortress was held by the sinister dwarves for centuries. However, Nefarian - the cunning son of the dragon, Deathwing - had other plans for the great keep. He and his draconic minions took control of the upper Spire and made war on the dwarves' holdings in the mountain's volcanic depths. Realizing that the dwarves were led by the mighty fire elemental, Ragnaros - Nefarian vowed to crush his enemies and claim the whole of Blackrock mountain for himself.",
+	-- #else
+	journalInstanceID = 229,	-- Blackrock Spire (MoP) / Lower Blackrock Spire (Retail)
 	-- #endif
 	-- #if BEFORE WOD
 	zoneTextAreaID = 1583,	-- Blackrock Spire
@@ -1343,6 +1346,10 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				}),
 			}),
 			e(388, {	-- Highlord Omokk
+				dungeonEncounterID = 267,	-- Highlord Omokk
+				-- #if AFTER MOP
+				journalEncounterID = 388,	-- Highlord Omokk
+				-- #endif
 				creatureID = 9196,	-- Highlord Omokk
 				groups = {
 					i(12534),	-- Omokk's Head
@@ -1361,6 +1368,10 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(389, {	-- Shadow Hunter Vosh'gajin
+				dungeonEncounterID = 268,	-- Shadow Hunter Vosh'gajin
+				-- #if AFTER MOP
+				journalEncounterID = 389,	-- Shadow Hunter Vosh'gajin
+				-- #endif
 				creatureID = 9236,	-- Shadow Hunter Vosh'gajin
 				groups = {
 					i(12740, {	-- Fifth Mosh'aru Tablet
@@ -1392,6 +1403,10 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(390, {	-- War Master Voone
+				dungeonEncounterID = 269,	-- War Master Voone
+				-- #if AFTER MOP
+				journalEncounterID = 390,	-- War Master Voone
+				-- #endif
 				creatureID = 9237,	-- War Master Voone
 				groups = {
 					i(12741, {	-- Sixth Mosh'aru Tablet
@@ -1477,6 +1492,10 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			})),
 			e(391, {	-- Mother Smolderweb
+				dungeonEncounterID = 270,	-- Mother Smolderweb
+				-- #if AFTER MOP
+				journalEncounterID = 391,	-- Mother Smolderweb
+				-- #endif
 				creatureID = 10596,	-- Mother Smolderweb
 				groups = {
 					i(68673, {	-- Smolderthorn Hatchling (PET!)
@@ -1494,6 +1513,10 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(392, {	-- Urok Doomhowl
+				dungeonEncounterID = 271,	-- Urok Doomhowl
+				-- #if AFTER MOP
+				journalEncounterID = 392,	-- Urok Doomhowl
+				-- #endif
 				creatureID = 10584,	-- Urok Doomhowl
 				provider = { "o", 175621 },	-- Urok's Tribute Pile
 				description = "Summonable Boss. Loot a Roughshod Pike, found on the left wall after crossing the second bridge before heading to Highlord Omokk. Kill Highlord Omokk and loot his head. After killing Mother Smolderweb, head up and use the pike at the pile of skulls located at the corner of the square platform. This will summon waves of enemies and finally the boss.",
@@ -1515,6 +1538,10 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(393, {	-- Quartermaster Zigris
+				dungeonEncounterID = 272,	-- Quartermaster Zigris
+				-- #if AFTER MOP
+				journalEncounterID = 393,	-- Quartermaster Zigris
+				-- #endif
 				creatureID = 9736,	-- Quartermaster Zigris
 				groups = {
 					applyclassicphase(TBC_PHASE_ONE, i(21955, {	-- Design: Black Diamond Crab (RECIPE!)
@@ -1539,6 +1566,10 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(394, {	-- Halycon
+				dungeonEncounterID = 274,	-- Halycon
+				-- #if AFTER MOP
+				journalEncounterID = 394,	-- Halycon
+				-- #endif
 				creatureID = 10220,	-- Halycon
 				groups = {
 					i(13212),	-- Halycon's Spiked Collar
@@ -1548,6 +1579,10 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(395, {	-- Gizrul the Slavener
+				dungeonEncounterID = 273,	-- Gizrul the Slavener
+				-- #if AFTER MOP
+				journalEncounterID = 395,	-- Gizrul the Slavener
+				-- #endif
 				creatureID = 10268,	-- Gizrul the Slavener
 				description = "Summoned immediately after Halycon is defeated.",
 				groups = {
@@ -1566,6 +1601,10 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			e(396, {	-- Overlord Wyrmthalak
+				dungeonEncounterID = 275,	-- Overlord Wyrmthalak
+				-- #if AFTER MOP
+				journalEncounterID = 396,	-- Overlord Wyrmthalak
+				-- #endif
 				creatureID = 9568,	-- Overlord Wyrmthalak
 				groups = {
 					ach(643),	-- Lower Blackrock Spire
@@ -1661,6 +1700,14 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					-- #endif
 				}),
 				n(9816, {	-- Pyroguard Emberseer
+					-- #if BEFORE TBC
+					dungeonEncounterID = 3062,	-- Pyroguard Emberseer
+					-- #elseif BEFORE WOD
+					dungeonEncounterID = 276,	-- Pyroguard Emberseer
+					-- #endif
+					-- #if MOP
+					journalEncounterID = 397,	-- Pyroguard Emberseer
+					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
 						applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, i(21988, {	-- Ember of Emberseer
@@ -1703,6 +1750,12 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				}),
 				n(10264, {	-- Solakar Flamewreath
 					-- #if BEFORE 6.0.2
+					-- #if AFTER TBC
+					dungeonEncounterID = 277,	-- Solakar Flamewreath
+					-- #endif
+					-- #if MOP
+					journalEncounterID = 398,	-- Solakar Flamewreath
+					-- #endif
 					description = "This is spawned by clicking on the Father Flame and killing 8 waves of drake adds in the Leeroy Jenkins room.",
 					-- #endif
 					timeline = { REMOVED_6_0_2 },
@@ -1780,6 +1833,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					},
 				}),
 				n(10339, {	-- Gyth <Rend Blackhand's Mount>
+					-- #if MOP
+					journalEncounterID = 399,	-- Warchief Rend Blackhand. The guide lists Gyth's drops under Rend.
+					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
 						i(13522, {	-- Recipe: Flask of Chromatic Resistance (RECIPE!)
@@ -1806,6 +1862,14 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					},
 				}),
 				n(10429, {	-- Warchief Rend Blackhand
+					-- #if BEFORE TBC
+					dungeonEncounterID = 3063,	-- Warchief Rend Blackhand
+					-- #elseif BEFORE WOD
+					dungeonEncounterID = 278,	-- Warchief Rend Blackhand
+					-- #endif
+					-- #if MOP
+					journalEncounterID = 399,	-- Warchief Rend Blackhand
+					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
 						i(12630, {	-- Head of Rend Blackhand
@@ -1856,6 +1920,14 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					},
 				}),
 				n(10430, {	-- The Beast
+					-- #if BEFORE TBC
+					dungeonEncounterID = 3068,	-- The Beast
+					-- #elseif BEFORE WOD
+					dungeonEncounterID = 279,	-- The Beast
+					-- #endif
+					-- #if MOP
+					journalEncounterID = 400,	-- The Beast
+					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
 						applyclassicphase(PHASE_SIX_CLASS_BOOKS, i(24101, {	-- Book of Ferocious Bite V
@@ -1916,6 +1988,9 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					},
 				}),
 				applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, n_conditional(16042, {	-- Lord Valthalak
+					-- #if BEFORE TBC
+					dungeonEncounterID = 3070,	-- Lord Valthalak
+					-- #endif
 					description = "This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: War Master Voone's room.",
 					-- #if BEFORE 6.0.2
 					cost = {
@@ -1950,6 +2025,14 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					},
 				})),
 				n(10363, {	-- General Drakkisath
+					-- #if BEFORE TBC
+					dungeonEncounterID = 3069,	-- General Drakkisath
+					-- #elseif BEFORE WOD
+					dungeonEncounterID = 280,	-- General Drakkisath
+					-- #endif
+					-- #if MOP
+					journalEncounterID = 401,	-- General Drakkisath
+					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
 						ach(1307, {	-- Upper Blackrock Spire
@@ -2034,6 +2117,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(229, {
+		-- journalInstanceID = 229, gameMapID = 229,	-- Lower Blackrock Spire (inherited from the main declaration)
 		q(36866),	-- Lower Blackrock Spires Reward Quest - Normal completion
 		q(36867),	-- Lower Blackrock Spires Bonus Reward Quest — kill Urok Doomhowl
 	}),

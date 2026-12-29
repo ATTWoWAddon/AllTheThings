@@ -18,11 +18,25 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[CUSTOS] = 3071,	-- Arcanotron Custos
+	[SERANEL] = 3072,	-- Seranel Sunlash
+	[GEMELIUS] = 3073,	-- Gemellus
+	[DEGENTRIUS] = 3074,	-- Degentrius
+}
+InstanceHelper.JournalEncounterIDs = {
+	[CUSTOS] = 2659,	-- Arcanotron Custos
+	[SERANEL] = 2661,	-- Seranel Sunlash
+	[GEMELIUS] = 2660,	-- Gemellus
+	[DEGENTRIUS] = 2662,	-- Degentrius
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1300, {	-- Magister's Terrace
+		gameMapID = 2811,	-- Magisters' Terrace (Midnight)
+		journalInstanceID = 1300,	-- Magisters' Terrace (Midnight)
 		coord = { 63.0, 15.1, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
 		timeline = { ADDED_12_0_1_LAUNCH },
 		maps = {

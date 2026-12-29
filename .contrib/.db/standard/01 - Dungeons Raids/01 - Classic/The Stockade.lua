@@ -4,8 +4,11 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(238, {	-- The Stockade
+		gameMapID = 34,	-- The Stockade
 		-- #if BEFORE MOP
 		lore = "The Stockade is a high-security prison complex, hidden beneath the canal district of Stormwind city. Presided over by Warden Thelwater, the Stockade is home to petty crooks, political insurgents, murderers and a score of the most dangerous criminals in the land. Recently, a prisoner-led revolt has resulted in a state of pandemonium within the stockade - where the guards have been driven out and the convicts roam free. Warden Thelwater has managed to escape the holding area and is currently enlisting brave thrill-seekers to venture into the prison and kill the uprising's mastermind - the cunning felon, Bazil Thredd.",
+		-- #else
+		journalInstanceID = 238,	-- The Stockade
 		-- #endif
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 717,	-- The Stockade
@@ -234,6 +237,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(1666, {	-- Kam Deepfury
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2757,	-- Kam Deepfury
+				-- #endif
 				timeline = { REMOVED_4_0_1 },
 				groups = {
 					i(3640),	-- Head of Deepfury
@@ -241,21 +247,33 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(1663, {	-- Dextren Ward
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2759,	-- Dextren Ward
+				-- #endif
 				timeline = { REMOVED_4_0_1 },
 				groups = {
 					i(3628),	-- Hand of Dextren Ward
 				},
 			}),
 			n(1717, {	-- Hamhock
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2758,	-- Hamhock
+				-- #endif
 				timeline = { REMOVED_4_0_1 },
 			}),
 			n(1696, {	-- Targorr the Dread
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2756,	-- Targorr the Dread
+				-- #endif
 				timeline = { REMOVED_4_0_1 },
 				groups = {
 					i(3630),	-- Head of Targorr
 				},
 			}),
 			n(1716, {	-- Bazil Thredd
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2760,	-- Bazil Thredd
+				-- #endif
 				timeline = { REMOVED_4_0_1 },
 				groups = {
 					-- #if BEFORE 4.0.1
@@ -269,6 +287,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(466, {	-- Randolph Moloch
+				dungeonEncounterID = 1146,	-- Randolph Moloch
+				-- #if AFTER MOP
+				journalEncounterID = 466,	-- Randolph Moloch
+				-- #endif
 				creatureID = 46383,
 				timeline = { ADDED_4_0_1 },
 				groups = {
@@ -284,6 +306,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(465, {	-- Lord Overheat
+				dungeonEncounterID = 1145,	-- Lord Overheat
+				-- #if AFTER MOP
+				journalEncounterID = 465,	-- Lord Overheat
+				-- #endif
 				creatureID = 46264,
 				timeline = { ADDED_4_0_1 },
 				groups = {
@@ -301,6 +327,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(464, {	-- Hogger
+				dungeonEncounterID = 1144,	-- Hogger
+				-- #if AFTER MOP
+				journalEncounterID = 464,	-- Hogger
+				-- #endif
 				creatureID = 46254,
 				timeline = { ADDED_4_0_1 },
 				groups = {
@@ -325,6 +355,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(238, {
+		-- journalInstanceID = 238, gameMapID = 34,	-- The Stockade (inherited from the main declaration)
 		q(35288),	-- Stockade Reward Quest - Normal completion
 	}),
 }));

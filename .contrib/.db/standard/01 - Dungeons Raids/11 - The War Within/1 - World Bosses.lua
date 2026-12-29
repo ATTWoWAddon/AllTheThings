@@ -82,6 +82,19 @@ local EncounterCoords = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[ORTA] = 2984,	-- Orta
+	[AOH] = 2988,	-- Aggregation of Horrors
+	[SHURRAI] = 2994,	-- Shurrai
+}
+InstanceHelper.JournalEncounterIDs = {
+	[ORTA] = 2625,	-- Orta, the Broken Mountain
+	[AOH] = 2635,	-- Aggregation of Horrors
+	[KORDAC] = 2637,	-- Kordac, the Dormant Protector
+	[SHURRAI] = 2636,	-- Shurrai, Atrocity of the Undersea
+	[GOBFATHER] = 2683,	-- The Gobfather
+	[RESHANOR] = 2762,	-- Reshanor, The Untethered
+}
 local Boss, BossWorldQuest =
 InstanceHelper.Boss, InstanceHelper.BossWorldQuest
 

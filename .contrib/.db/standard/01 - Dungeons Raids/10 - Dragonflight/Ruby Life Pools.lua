@@ -12,6 +12,8 @@ InRetailSeason = {	-- MID S2
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1202, {	-- Ruby Life Pools
+		gameMapID = 2521,	-- Ruby Life Pools
+		journalInstanceID = 1202,	-- Ruby Life Pools
 		InRetailSeason=InRetailSeason,
 		coord = { 60.1, 75.7, THE_WAKING_SHORES },
 		maps = {
@@ -36,6 +38,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2488, {	-- Melidrussa Chillworn
+					dungeonEncounterID = 2609,	-- Melidrussa Chillworn
+					journalEncounterID = 2488,	-- Melidrussa Chillworn
 					crs = { 188252 },	-- Melidrussa Chillworn
 					groups = {
 						i(193761),	-- Chillworn's Infusion Staff
@@ -46,6 +50,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2485, {	-- Kokia Blazehoof
+					dungeonEncounterID = 2606,	-- Kokia Blazehoof
+					journalEncounterID = 2485,	-- Kokia Blazehoof
 					crs = { 189232 },	-- Kokia Blazehoof
 					groups = {
 						i(193762),	-- Blazebinder's Hoof
@@ -57,6 +63,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2503, {	-- Kyrakka and Erkhart Stormvein
+					dungeonEncounterID = 2623,	-- Kyrakka and Erkhart Stormvein
+					journalEncounterID = 2503,	-- Kyrakka and Erkhart Stormvein
 					crs = {
 						190484,	-- Kyrakka
 						190485,	-- Erkhart Stormvein

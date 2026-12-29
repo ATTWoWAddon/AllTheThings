@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1271, {	-- Ara-Kara, City of Echoes
+		gameMapID = 2660,	-- Ara-Kara, City of Echoes
+		journalInstanceID = 1271,	-- Ara-Kara, City of Echoes
 		coord = { 52.2, 45.8, NERUBAR_LOWER },
 		maps = {
 			2357,	-- CityOfEchoes_A // Echoing Overlook
@@ -23,6 +25,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2583, {	-- Avanoxx
+					dungeonEncounterID = 2926,	-- Avanoxx
+					journalEncounterID = 2583,	-- Avanoxx
 					crs = { 213179 },
 					groups = {
 						i(221150),	-- Arachnoid Soulcleaver
@@ -33,6 +37,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2584, {	-- Anub'zekt
+					dungeonEncounterID = 2906,	-- Anub'zekt
+					journalEncounterID = 2584,	-- Anub'zekt
 					crs = { 215405 },
 					groups = {
 						i(221158),	-- Burrower's Cinch
@@ -46,6 +52,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2585, {	-- Ki'katal the Harvester
+					dungeonEncounterID = 2901,	-- Ki'katal the Harvester
+					journalEncounterID = 2585,	-- Ki'katal the Harvester
 					crs = { 215407 },
 					groups = {
 						ach(40370),	-- Ara-Kara, City of Echoes

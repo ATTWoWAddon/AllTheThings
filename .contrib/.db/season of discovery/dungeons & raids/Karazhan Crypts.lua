@@ -62,6 +62,7 @@ local OPERA_OF_MALEDICTION = createHeader({
 });
 
 instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
+	gameMapID = 2875,	-- Karazhan Crypts
 	description = "[TBC] \nThis is a new dungeon added in SoD Phase 7.\nThe current loot table is not accurate. If you get items not in the boss drop, please report it in Discord #classic-errors.\n\nNOTE: Kharon drop all rewards, please do not report any that are known to be dropped by other bosses but not by Kharon.",
 	zoneTextAreaID = 16074,	-- Karazhan Crypts
 	sourceQuest = 86970,
@@ -262,18 +263,21 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 							},
 						}),
 						n(238233, {	-- Kaigy Maryla <The Failed Apprentice>
+							dungeonEncounterID = 3170,	-- Kaigy Maryla
 							cost = { { "i", 237011, 1 } },	-- Portcullis Key
 							groups = {
 								i(235886),	-- Kaigy's Clasp
 							},
 						}),
 						n(238213, {	-- Sairuh Maryla <The Failed Apprentice>
+							dungeonEncounterID = 3171,	-- Sairuh Maryla
 							cost = { { "i", 237011, 1 } },	-- Portcullis Key
 							groups = {
 								i(236782),	-- Sairuh's Collar
 							},
 						}),
 						n(238234, {	-- Barian Maryla <The Failed Apprentice>
+							dungeonEncounterID = 3172,	-- Barian Maryla
 							cost = { { "i", 237011, 1 } },	-- Portcullis Key
 							groups = {
 								i(235887),	-- Barian's Choker
@@ -281,6 +285,7 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 						}),
 					},
 				}),
+				-- The same loot covers battles 3144, 3168 and 3169. No single ID fits this header.
 				n(OPERA_OF_MALEDICTION, {	-- Opera of Malediction
 					i(235889),	-- Servant's Quarterstaff
 					i(235883),	-- Well Diver's Stumble
@@ -289,22 +294,30 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 					i(235870),	-- Rattlechain Helm
 				}),
 				n(238024, {	-- Creeping Malison	(5)
-					i(235888),	-- Clobberclub
-					i(235881),	-- Dreaded Treaders
-					i(235885),	-- Ghastly Ring
-					i(235884),	-- Spectral Signet
+					dungeonEncounterID = 3146,	-- Creeping Malison
+					groups = {
+						i(235888),	-- Clobberclub
+						i(235881),	-- Dreaded Treaders
+						i(235885),	-- Ghastly Ring
+						i(235884),	-- Spectral Signet
+					},
 				}),
 				n(237964, {	-- Harbinger of Sin	(0)
-					i(235891),	-- Ol' Reliable
-					i(235890),	-- Shadow Weaver's Needle
-					i(235869),	-- The Master's Cowl
-					i(235882),	-- Clattering Steps
+					dungeonEncounterID = 3141,	-- Harbinger of Sin
+					groups = {
+						i(235891),	-- Ol' Reliable
+						i(235890),	-- Shadow Weaver's Needle
+						i(235869),	-- The Master's Cowl
+						i(235882),	-- Clattering Steps
+					},
 				}),
 				n(238678, {	--Unk'omon <The Winged Sorrow>
+					dungeonEncounterID = 3152,	-- Unk'omon
 					description = "In the Library, use the torch to open the secret room behind the bookshelf. Mage, or Warlock should speak to Alfwhit Grigdert. He will spawn a portal and teleport back up to the Dark Rider room. Speak with Alfwhit Grigdert again and the boss will spawn. He will give Mark of the Master, a 25% attackspeed & 25% castspeed for 15minutes, when killed",
 					-- Nothing worth listining. Drops Felcloth, Demonic Rune, a sack of gems, random BoE greens/blues, and has a chance of dropping Sanctified armor
 				}),
 				n(237439, {	-- Kharon			(2)
+					dungeonEncounterID = 3143,	-- Kharon
 					description = "Players can summon Kharon by interacting with Dialogues of the Dead at his Altar.\n\nKharon's loots are special, as it will loot an item from the loot table of all dungeon bosses, including the Opera, plus Kharon's own loots.\nKharon's exclusive loot is ilv86, which has an additional random 1 of 6 Enchantments",
 					groups = {
 						i(235874),	-- Cultist's Handwraps
@@ -318,6 +331,8 @@ instanceroot(2875, applyclassicphase(SOD_PHASE_SEVEN, {	-- Karazhan Crypts
 					},
 				}),
 				n(238365, {	-- Dark Rider		(4)
+					-- The fight targets NPC 238055. This loot source keeps its original ID.
+					dungeonEncounterID = 3145,	-- Dark Rider
 					description = "To summon the Dark Rider Boss, you will need to collect 3 Mysterious Relics - a Staff, Sword, and Scythe. Once you have these you can use them to summon Dark Rider in the Prison",
 					cost = {
 						{ "i", 236878, 1 },	-- Mysterious Relic (Sword)

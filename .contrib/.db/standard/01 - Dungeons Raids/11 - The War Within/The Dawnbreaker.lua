@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1270, {	-- The Dawnbreaker
+		gameMapID = 2662,	-- The Dawnbreaker
+		journalInstanceID = 1270,	-- The Dawnbreaker
 		coord = { 54.8, 62.9, HALLOWFALL },
 		maps = { 2359 },	-- The Dawnbreaker
 		groups = {
@@ -19,6 +21,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2580, {	-- Speaker Shadowcrown
+					dungeonEncounterID = 2837,	-- Speaker Shadowcrown
+					journalEncounterID = 2580,	-- Speaker Shadowcrown
 					crs = { 211087 },	-- Speaker Shadowcrown
 					groups = {
 						i(221136),	-- Devout Zealot's Ring
@@ -30,6 +34,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2581, {	-- Anub'ikkaj
+					dungeonEncounterID = 2838,	-- Anub'ikkaj
+					journalEncounterID = 2581,	-- Anub'ikkaj
 					crs = { 211089 },	-- Anub'ikkaj
 					groups = {
 						i(221137),	-- Black Shepherd's Guisarme
@@ -43,6 +49,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2593, {	-- Rasha'nan
+					dungeonEncounterID = 2839,	-- Rasha'nan
+					journalEncounterID = 2593,	-- Rasha'nan
 					crs = { 213937 },	-- Rasha'nan
 					groups = {
 						ach(40599),	-- The Dawnbreaker

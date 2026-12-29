@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1198, {	-- The Nokhud Offensive
+		gameMapID = 2516,	-- The Nokhud Offensive
+		journalInstanceID = 1198,	-- The Nokhud Offensive
 		coord = { 60.9, 39.1, OHNAHRAN_PLAINS },
 		maps = { 2093 },	-- The Nokhud Offensive
 		groups = {
@@ -92,6 +94,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2498, {	-- Granyth
+					dungeonEncounterID = 2637,	-- Granyth
+					journalEncounterID = 2498,	-- Granyth
 					crs = { 186616 },	-- Granyth
 					groups = {
 						i(193690),	-- Drake Hunter Shoulderpads
@@ -108,6 +112,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2497, {	-- The Raging Tempest
+					dungeonEncounterID = 2636,	-- The Raging Tempest
+					journalEncounterID = 2497,	-- The Raging Tempest
 					crs = { 186615 },	-- The Raging Tempest
 					groups = {
 						i(193697),	-- Bottle of Spiraling Winds
@@ -118,6 +124,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2478, {	-- Teera and Maruuk
+					dungeonEncounterID = 2581,	-- Teera and Maruuk
+					journalEncounterID = 2478,	-- Teera and Maruuk
 					crs = {
 						186338,	-- Maruuk
 						186339,	-- Teera
@@ -132,6 +140,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2477, {	-- Balakar Khan
+					dungeonEncounterID = 2580,	-- Balakar Khan
+					journalEncounterID = 2477,	-- Balakar Khan
 					crs = { 186151 },	-- Balakar Khan
 					groups = {
 						ach(16275),	-- The Nokhud Offensive

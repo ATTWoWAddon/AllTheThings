@@ -404,6 +404,30 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[OREGORGER] = 1696,	-- Oregorger the Devourer
+	[GRUUL] = 1691,	-- Gruul
+	[BLAST_FURNACE] = 1690,	-- Blast Furnace
+	[HANSGAR_AND_FRANZOK] = 1693,	-- Hans'gar & Franzok
+	[FLAMEBENDER_KAGRAZ] = 1689,	-- Flamebender Ka'graz
+	[KROMOG] = 1713,	-- Kromog, Legend of the Mountain
+	[BEASTLORD_DARMAC] = 1694,	-- Beastlord Darmac
+	[OPERATOR_THOGAR] = 1692,	-- Operator Thogar
+	[IRON_MAIDENS] = 1695,	-- The Iron Maidens
+	[BLACKHAND] = 1704,	-- Blackhand
+}
+InstanceHelper.JournalEncounterIDs = {
+	[OREGORGER] = 1202,	-- Oregorger
+	[GRUUL] = 1161,	-- Gruul
+	[BLAST_FURNACE] = 1154,	-- The Blast Furnace
+	[HANSGAR_AND_FRANZOK] = 1155,	-- Hans'gar and Franzok
+	[FLAMEBENDER_KAGRAZ] = 1123,	-- Flamebender Ka'graz
+	[KROMOG] = 1162,	-- Kromog
+	[BEASTLORD_DARMAC] = 1122,	-- Beastlord Darmac
+	[OPERATOR_THOGAR] = 1147,	-- Operator Thogar
+	[IRON_MAIDENS] = 1203,	-- The Iron Maidens
+	[BLACKHAND] = 959,	-- Blackhand
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -413,6 +437,8 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(457, {	-- Blackrock Foundry
+		gameMapID = 1205,	-- Blackrock Foundry
+		journalInstanceID = 457,	-- Blackrock Foundry
 		mapID = 598,
 		timeline = { ADDED_6_0_3_LAUNCH },
 		maps = { 596, 597, 599, 600 },

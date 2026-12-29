@@ -19,6 +19,16 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[MUROJIN] = 3212,	-- Muro'jin and Nekraxx
+	[VORDAZA] = 3213,	-- Vordaza
+	[RAKTUL] = 3214,	-- Rak'tul, Vessel of Souls
+}
+InstanceHelper.JournalEncounterIDs = {
+	[MUROJIN] = 2810,	-- Muro'jin and Nekraxx
+	[VORDAZA] = 2811,	-- Vordaza
+	[RAKTUL] = 2812,	-- Rak'tul, Vessel of Souls
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
@@ -29,6 +39,8 @@ InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1315, {	-- Maisara Caverns
+		gameMapID = 2874,	-- Maisara Caverns
+		journalInstanceID = 1315,	-- Maisara Caverns
 		coord = { 44.0, 39.6, MAP.MIDNIGHT.ZULAMAN },
 		timeline = { ADDED_12_0_1_LAUNCH },
 		maps = { 2501 },	-- Maisara Caverns

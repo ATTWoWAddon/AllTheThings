@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1183, {	-- Plaguefall
+		gameMapID = 2289,	-- Plaguefall
+		journalInstanceID = 1183,	-- Plaguefall
 		coord = { 59.3, 64.8, MALDRAXXUS },
 		maps = {
 			1674,	-- Plaguefall
@@ -32,6 +34,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2419, {	-- Globgrog
+					dungeonEncounterID = 2382,	-- Globgrog
+					journalEncounterID = 2419,	-- Globgrog
 					crs = { 164255 },	-- Globgrog
 					groups = {
 						-- Conduits
@@ -49,6 +53,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2403, {	-- Doctor Ickus
+					dungeonEncounterID = 2384,	-- Doctor Ickus
+					journalEncounterID = 2403,	-- Doctor Ickus
 					crs = { 164967 },	-- Doctor Ickus
 					groups = {
 						-- Conduits
@@ -68,6 +74,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2423, {	-- Domina Venomblade
+					dungeonEncounterID = 2385,	-- Domina Venomblade
+					journalEncounterID = 2423,	-- Domina Venomblade
 					crs = { 164266 },	-- Domina Venomblade
 					groups = {
 						-- Legendaries
@@ -88,6 +96,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2404, {	-- Margrave Stradama
+					dungeonEncounterID = 2386,	-- Stradama Margrave
+					journalEncounterID = 2404,	-- Margrave Stradama
 					crs = { 164267 },	-- Margrave Stradama
 					groups = {
 						ach(14369),	-- Plaguefall
@@ -154,6 +164,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 }));
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.SL, {
 	inst(1183, {	-- Plaguefall
+		-- journalInstanceID = 1183, gameMapID = 2289,	-- Plaguefall (inherited from the main declaration)
 		q(62685),	-- Triggers when solo killing last boss of heroic/mythic Plaguefall for collecting the Slime Serpent mount (spellID 303424)
 	}),
 }));

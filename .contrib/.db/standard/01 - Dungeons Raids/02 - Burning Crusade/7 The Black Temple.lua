@@ -4,6 +4,10 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE, {
 	inst(751, {	-- The Black Temple
+		gameMapID = 564,	-- The Black Temple
+		-- #if RETAIL
+		journalInstanceID = 751,	-- Black Temple
+		-- #endif
 		lore = "When Illidan the Betrayer fled to Outland after the Third War, he ousted the Temple's ruler - the pit lord Magtheridon - and claimed his throne as the lord of the blasted world. Following his defeat at the hands of Arthas Menethil, Illidan returned to the Black Temple where he resides to this day. Neither his activities nor mental state are known at this time. While Malfurion has stated that Illidan has become mad and delusional, believing that he killed Arthas and accomplished the mission Kil'jaeden had sent him on.\n\nDespite the bitter retribution of his enemies, Illidan has begun to tighten his grip on Outland from within the profaned sanctum, where he awaits any and all who would challenge his rule.",
 		-- #if BEFORE WRATH
 		attunement = { { "q", 10985 } },	-- A Distraction for Akama
@@ -229,6 +233,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				groups = {
 			-- #endif
 					e(1582, {	-- High Warlord Naj'entus
+						dungeonEncounterID = 601,	-- High Warlord Naj'entus
+						-- #if RETAIL
+						journalEncounterID = 1582,	-- High Warlord Naj'entus
+						-- #endif
 						creatureID = 22887,
 						groups = {
 							i(122104, {	-- Leviathan Hatchling (PET!)
@@ -251,6 +259,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1583, {	-- Supremus
+						dungeonEncounterID = 602,	-- Supremus
+						-- #if RETAIL
+						journalEncounterID = 1583,	-- Supremus
+						-- #endif
 						creatureID = 22898,
 						groups = {
 							i(122106, {	-- Abyssius (PET!)
@@ -276,6 +288,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1584, {	-- Shade of Akama
+						dungeonEncounterID = 603,	-- Shade of Akama
+						-- #if RETAIL
+						journalEncounterID = 1584,	-- Shade of Akama
+						-- #endif
 						creatureID = 22841,
 						groups = {
 							i(32361),	-- Blind-Seers Icon
@@ -295,6 +311,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1585, {	-- Teron Gorefiend
+						dungeonEncounterID = 604,	-- Teron Gorefiend
+						-- #if RETAIL
+						journalEncounterID = 1585,	-- Teron Gorefiend
+						-- #endif
 						creatureID = 22871,
 						groups = {
 							i(32348),	-- Soul Cleaver
@@ -320,6 +340,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1586, {	-- Gurtogg Bloodboil
+						dungeonEncounterID = 605,	-- Gurtogg Bloodboil
+						-- #if RETAIL
+						journalEncounterID = 1586,	-- Gurtogg Bloodboil
+						-- #endif
 						creatureID = 22948,
 						groups = {
 							i(32344),	-- Staff of Immaculate Recovery
@@ -338,6 +362,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1587, {	-- Reliquary of Souls
+						dungeonEncounterID = 606,	-- Reliquary of Souls
+						-- #if RETAIL
+						journalEncounterID = 1587,	-- Reliquary of Souls
+						-- #endif
 						creatureID = 23418,
 						groups = {
 							i(122107, {	-- Fragment of Anger (PET!)
@@ -365,6 +393,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1588, {	-- Mother Shahraz
+						dungeonEncounterID = 607,	-- Mother Shahraz
+						-- #if RETAIL
+						journalEncounterID = 1588,	-- Mother Shahraz
+						-- #endif
 						creatureID = 22947,
 						groups = {
 							i(122110, {	-- Sister of Temptation (PET!)
@@ -392,6 +424,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1589, {	-- The Illidari Council
+						dungeonEncounterID = 608,	-- The Illidari Council
+						-- #if RETAIL
+						journalEncounterID = 1589,	-- The Illidari Council
+						-- #endif
 						creatureID = 23426,
 						crs = {
 							22949,	-- Gathios the Shatterer
@@ -418,6 +454,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 						},
 					}),
 					e(1590, {	-- Illidan Stormrage
+						dungeonEncounterID = 609,	-- Illidan Stormrage
+						-- #if RETAIL
+						journalEncounterID = 1590,	-- Illidan Stormrage
+						-- #endif
 						creatureID = 22917,
 						groups = {
 							ach(697, {	-- The Black Temple

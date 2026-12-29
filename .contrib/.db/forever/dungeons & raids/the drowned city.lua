@@ -2,6 +2,7 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(2970, {	-- The Drowned City
+	gameMapID = 2970,	-- The Drowned City
 	-- Blizzard lists it for levels 35-40.
 	--lore = "",
 	icon = 409547,
@@ -345,6 +346,7 @@ instanceroot(2970, {	-- The Drowned City
 			},
 		}),
 		e(3474, {	-- Zul'Alai
+			dungeonEncounterID = 3474,	-- Zul'Alai
 			creatureID = 258905,	-- Zul'Alai
 			groups = {
 				i(274600),	-- Berserker Shackles
@@ -353,6 +355,7 @@ instanceroot(2970, {	-- The Drowned City
 			},
 		}),
 		e(3475, {	-- Var'Taka
+			dungeonEncounterID = 3475,	-- Var'Taka
 			creatureID = 258924,	-- Var'Taka
 			groups = {
 				i(274602),	-- Brinebelly Leggings
@@ -361,6 +364,7 @@ instanceroot(2970, {	-- The Drowned City
 			},
 		}),
 		e(3476, {	-- Captain Dreadrise
+			dungeonEncounterID = 3476,	-- Captain Dreadrise
 			creatureID = 260042,	-- Captain Dreadrise
 			groups = {
 				i(274605),	-- Briny Sash
@@ -369,12 +373,14 @@ instanceroot(2970, {	-- The Drowned City
 			},
 		}),
 		e(3478, {	-- Deathless Guardians
+			dungeonEncounterID = 3478,	-- Deathless Guardians
 			crs = {
 				260213,	-- Deathless Guardian
 				268478,	-- Deathless Guardian
 			},
 		}),
 		e(3511, {	-- Primeval Elemental
+			dungeonEncounterID = 3511,	-- Primeval Elemental
 			crs = {
 				263886,	-- Primeval Elemental
 				273738,	-- Primeval Elemental
@@ -386,6 +392,7 @@ instanceroot(2970, {	-- The Drowned City
 			},
 		}),
 		e(3479, {	-- Min'loth the Serpent
+			dungeonEncounterID = 3479,	-- Min'loth the Serpent
 			crs = {
 				260243,	-- Min'loth the Serpent
 				260274,	-- Min'loth the Serpent

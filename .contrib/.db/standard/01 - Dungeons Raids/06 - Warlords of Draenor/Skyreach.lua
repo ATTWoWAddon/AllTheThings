@@ -49,6 +49,18 @@ local CommonDropSlots = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[RANJIT] = 1698,	-- Ranjit
+	[ARAKNATH] = 1699,	-- Araknath
+	[RUKHRAN] = 1700,	-- Rukhran
+	[VIRYX] = 1701,	-- High Sage Viryx
+}
+InstanceHelper.JournalEncounterIDs = {
+	[RANJIT] = 965,	-- Ranjit
+	[ARAKNATH] = 966,	-- Araknath
+	[RUKHRAN] = 967,	-- Rukhran
+	[VIRYX] = 968,	-- High Sage Viryx
+}
 local Boss, BossOnly, Difficulty, BossWithHeader =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.BossWithHeader
 
@@ -63,6 +75,8 @@ InRetailSeason = nil
 
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(476, {	-- Skyreach
+		gameMapID = 1209,	-- Skyreach
+		journalInstanceID = 476,	-- Skyreach
 		coord = { 35.5, 33.6, SPIRES_OF_ARAK },
 		maps = { 601, 602 },
 		lvl = 96,
@@ -321,6 +335,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(476, {
+		-- journalInstanceID = 476, gameMapID = 1209,	-- Skyreach (inherited from the main declaration)
 		q(35961),	-- Skyreach Reward Quest
 		q(34542),	-- Spires of Arak Challenge Mode - Bronze Addition (Nth)
 		q(34524),	-- Spires of Arak Challenge Mode - Consolation (Nth)

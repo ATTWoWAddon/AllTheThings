@@ -4,6 +4,10 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_FOUR_RUBYSANCTUM, {
 	inst(761, {	-- The Ruby Sanctum
+		gameMapID = 724,	-- The Ruby Sanctum
+		-- #if RETAIL
+		journalInstanceID = 761,	-- The Ruby Sanctum
+		-- #endif
 		lore = "Beneath Wyrmrest Temple, the Ruby Sanctum has long stood as the red dragonflight's most sacred chamber. Home to its largest clutch of eggs and the future of the brood. But its guardians lie slain and its wards shattered: the black dragonflight has breached the sanctum, led by Halion, the Twilight Destroyer, a herald of Deathwing come to shatter the Wyrmrest Accord and crush any who stand in his master's path. The red flight's future now rests on those who descend into its halls.",
 		mapID = THE_RUBY_SANCTUM,
 		coord = { 61.2, 52.7, DRAGONBLIGHT },
@@ -42,16 +46,39 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 				}),
 			}),
 			n(39751, {	-- Baltharus the Warborn
+				-- #if WRATH
+				dungeonEncounterID = 890,	-- Baltharus the Warborn
+				-- #else
+				dungeonEncounterID = 1147,	-- Baltharus the Warborn
+				-- #endif
 				description = "Must be killed before you can fight General Zarithrian or talk to the quest giver.",
 			}),
 			n(39747, {	-- Saviana Ragefire
+				-- #if WRATH
+				dungeonEncounterID = 891,	-- Saviana Ragefire
+				-- #else
+				dungeonEncounterID = 1149,	-- Saviana Ragefire
+				-- #endif
 				description = "Must be killed before you can fight General Zarithrian."
 			}),
 			n(39746, {	-- General Zarithrian
+				-- #if WRATH
+				dungeonEncounterID = 893,	-- General Zarithrian
+				-- #else
+				dungeonEncounterID = 1148,	-- General Zarithrian
+				-- #endif
 				description = "Must be killed before you can fight Halion."
 			}),
 			d(DIFFICULTY.LEGACY_RAID.PLAYER10_NORMAL, {
 				e(1652, {	-- Halion
+					-- #if WRATH
+					dungeonEncounterID = 887,	-- Halion
+					-- #else
+					dungeonEncounterID = 1150,	-- Halion
+					-- #endif
+					-- #if RETAIL
+					journalEncounterID = 1652,	-- Halion
+					-- #endif
 					creatureID = 39863,	-- Halion
 					groups = {
 						ach(4817),	-- The Twilight Destroyer (10 player)

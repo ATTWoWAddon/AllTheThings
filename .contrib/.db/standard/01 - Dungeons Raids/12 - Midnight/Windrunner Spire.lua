@@ -21,11 +21,25 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[EMBERDAWN] = 3056,	-- Emberdawn
+	[DUO] = 3057,	-- Derelict Duo
+	[KROLUK] = 3058,	-- Commander Kroluk
+	[HEART] = 3059,	-- Restless Heart
+}
+InstanceHelper.JournalEncounterIDs = {
+	[EMBERDAWN] = 2655,	-- Emberdawn
+	[DUO] = 2656,	-- Derelict Duo
+	[KROLUK] = 2657,	-- Commander Kroluk
+	[HEART] = 2658,	-- The Restless Heart
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1299, {	-- Windrunner Spire
+		gameMapID = 2805,	-- Windrunner Spire
+		journalInstanceID = 1299,	-- Windrunner Spire
 		coord = { 35.5, 78.8, MAP.MIDNIGHT.EVERSONG_WOODS },
 		timeline = { ADDED_12_0_1_LAUNCH },
 		maps = {

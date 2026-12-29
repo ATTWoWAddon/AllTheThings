@@ -5,6 +5,7 @@
 root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 	n(RAIDS, {
 		inst(369, {	-- Siege of Orgrimmar
+			-- journalInstanceID = 369, gameMapID = 1136,	-- Inherited from 6 - Siege of Orgrimmar.lua
 			coords = {
 				{ 72.3, 44.3, VALE_OF_ETERNAL_BLOSSOMS },
 			},
@@ -383,7 +384,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 						}),
 						e(856, {	-- Kor'kron Dark Shaman
 							crs = {
-								71466,	-- Earthbreaker Haromm
+								71859,	-- Earthbreaker Haromm
 								71858,	-- Wavebinder Kardris
 							},
 						}),
@@ -598,7 +599,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 					}),
 					e(856, {	-- Kor'kron Dark Shaman
 						crs = {
-							71466,	-- Earthbreaker Haromm
+							71859,	-- Earthbreaker Haromm
 							71858,	-- Wavebinder Kardris
 						},
 					}),
@@ -812,7 +813,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 					}),
 					e(856, {	-- Kor'kron Dark Shaman
 						crs = {
-							71466,	-- Earthbreaker Haromm
+							71859,	-- Earthbreaker Haromm
 							71858,	-- Wavebinder Kardris
 						},
 					}),
@@ -1125,7 +1126,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 					}),
 					e(856, {	-- Kor'kron Dark Shaman
 						crs = {
-							71466,	-- Earthbreaker Haromm
+							71859,	-- Earthbreaker Haromm
 							71858,	-- Wavebinder Kardris
 						},
 					}),

@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1189, {	-- Sanguine Depths
+		gameMapID = 2284,	-- Sanguine Depths
+		journalInstanceID = 1189,	-- Sanguine Depths
 		coord = { 51.0, 30.1, REVENDRETH },
 		maps = {
 			1675,	-- Depths of Despair
@@ -22,6 +24,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2388, {	-- Kryxis the Voracious
+					dungeonEncounterID = 2360,	-- Kryxis the Voracious
+					journalEncounterID = 2388,	-- Kryxis the Voracious
 					crs = { 162100 },	-- Kryxis the Voracious
 					groups = {
 						-- Legendaries
@@ -43,6 +47,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2415, {	-- Executor Tarvold
+					dungeonEncounterID = 2361,	-- Executor Tarvold
+					journalEncounterID = 2415,	-- Executor Tarvold
 					crs = { 162103 },	-- Executor Tarvold
 					groups = {
 						-- Conduits
@@ -61,6 +67,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2421, {	-- Grand Proctor Beryllia
+					dungeonEncounterID = 2362,	-- Grand Proctor Beryllia
+					journalEncounterID = 2421,	-- Grand Proctor Beryllia
 					crs = { 162102 },	-- Grand Proctor Beryllia
 					groups = {
 						-- Legendaries
@@ -82,6 +90,8 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				e(2407, {	-- General Kaal
+					dungeonEncounterID = 2363,	-- General Kaal
+					journalEncounterID = 2407,	-- General Kaal
 					crs = {
 						162133,	-- General Kaal (during gauntlet)
 						162099,	-- General Kaal

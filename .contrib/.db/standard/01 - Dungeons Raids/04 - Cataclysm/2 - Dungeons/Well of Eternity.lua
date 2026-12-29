@@ -16,11 +16,23 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[PEROTHARN] = 1272,	-- Peroth'arn
+	[AZSHARA] = 1273,	-- Queen Azshara
+	[MANNOROTH] = 1274,	-- Mannoroth
+}
+InstanceHelper.JournalEncounterIDs = {
+	[PEROTHARN] = 290,	-- Peroth'arn
+	[AZSHARA] = 291,	-- Queen Azshara
+	[MANNOROTH] = 292,	-- Mannoroth and Varo'then
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, inst(185, {	-- Well of Eternity
+		gameMapID = 939,	-- Well of Eternity
+		journalInstanceID = 185,	-- Well of Eternity
 		mapID = 398,
 		coords = {
 			{ 22.9, 64.4, CAVERNS_OF_TIME },	-- dungeon entrance
@@ -172,6 +184,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(185, {
+		-- journalInstanceID = 185, gameMapID = 939,	-- Well of Eternity (inherited from the main declaration)
 		q(35435),	-- Well of Eternity Reward Quest - Heroic completion
 	}),
 }));

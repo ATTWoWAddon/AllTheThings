@@ -4,6 +4,10 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE, {
 	inst(750, {	-- The Battle for Mount Hyjal
+		gameMapID = 534,	-- The Battle for Mount Hyjal
+		-- #if RETAIL
+		journalInstanceID = 750,	-- The Battle for Mount Hyjal
+		-- #endif
 		lore = "The Battle of Mount Hyjal was the final bloody conflict that concluded the Third War. The battle was the culmination of years of fighting between the various mortal forces of Azeroth and the demonic and undead armies of the Burning Legion, and saw the demons' invasion end in decisive failure.\n\nSpecifically, the event took place as part of the invasion of Kalimdor phase of the war, where Archimonde struck directly at the World Tree Nordrassil on Mount Hyjal as part of his endgame. The battle began when a mortal coalition of night elves, Alliance, and New Horde elements arrayed themselves before the World Tree to halt Archimonde's advance. Though they were unable to stand against the Legion indefinitely, they aimed to buy time for Malfurion Stormrage to prepare a proper defense.",
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3606,	-- Hyjal Summit
@@ -993,6 +997,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				i(32897),	-- Mark of the Illidari
 			}),
 			e(1577, {	-- Rage Winterchill
+				dungeonEncounterID = 618,	-- Rage Winterchill
+				-- #if RETAIL
+				journalEncounterID = 1577,	-- Rage Winterchill
+				-- #endif
 				creatureID = 17767,
 				groups = {
 					i(30865),	-- Tracker's Blade
@@ -1011,6 +1019,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				},
 			}),
 			e(1578, {	-- Anetheron
+				dungeonEncounterID = 619,	-- Anetheron
+				-- #if RETAIL
+				journalEncounterID = 1578,	-- Anetheron
+				-- #endif
 				creatureID = 17808,
 				groups = {
 					i(122111, {	-- Stinkrot (PET!)
@@ -1031,6 +1043,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				},
 			}),
 			e(1579, {	-- Kaz'rogal
+				dungeonEncounterID = 620,	-- Kaz'rogal
+				-- #if RETAIL
+				journalEncounterID = 1579,	-- Kaz'rogal
+				-- #endif
 				creatureID = 17888,
 				groups = {
 					i(30918),	-- Hammer of Atonement
@@ -1048,6 +1064,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				},
 			}),
 			e(1580, {	-- Azgalor
+				dungeonEncounterID = 621,	-- Azgalor
+				-- #if RETAIL
+				journalEncounterID = 1580,	-- Azgalor
+				-- #endif
 				creatureID = 17842,
 				groups = {
 					i(122105, {	-- Grotesque (PET!)
@@ -1071,6 +1091,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				},
 			}),
 			e(1581, {	-- Archimonde
+				dungeonEncounterID = 622,	-- Archimonde
+				-- #if RETAIL
+				journalEncounterID = 1581,	-- Archimonde
+				-- #endif
 				creatureID = 17968,
 				groups = {
 					ach(695, {	-- The Battle for Mount Hyjal

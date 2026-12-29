@@ -18,11 +18,41 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[TELESTRA] = 2010,	-- Grand Magus Telestra
+	[ANOMALUS] = 2009,	-- Anomalus
+	[ORMOROK] = 2012,	-- Ormorok the Tree-Shaper
+	[KERISTRASZA] = 2011,	-- Keristrasza
+	-- #elseif MOP
+	[TELESTRA] = { [DIFFICULTY.DUNGEON.NORMAL] = 520 },	-- Grand Magus Telestra
+	[ANOMALUS] = { [DIFFICULTY.DUNGEON.NORMAL] = 522 },	-- Anomalus
+	[ORMOROK] = { [DIFFICULTY.DUNGEON.NORMAL] = 524 },	-- Ormorok the Tree-Shaper
+	[KERISTRASZA] = { [DIFFICULTY.DUNGEON.NORMAL] = 526 },	-- Keristrasza
+	-- #else
+	[TELESTRA] = 520,	-- Grand Magus Telestra
+	[ANOMALUS] = 522,	-- Anomalus
+	[ORMOROK] = 524,	-- Ormorok the Tree-Shaper
+	[KERISTRASZA] = 526,	-- Keristrasza
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[TELESTRA] = 618,	-- Grand Magus Telestra
+	[ANOMALUS] = 619,	-- Anomalus
+	[ORMOROK] = 620,	-- Ormorok the Tree-Shaper
+	[KERISTRASZA] = 621,	-- Keristrasza
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(281, {	-- The Nexus
+		gameMapID = 576,	-- The Nexus
+		-- #if AFTER MOP
+		journalInstanceID = 281,	-- The Nexus
+		-- #endif
 		mapID = THE_NEXUS,
 		coord = { 28.1, 28.1, BOREAN_TUNDRA },
 		timeline = { ADDED_3_0_2 },
@@ -276,9 +306,15 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 				}),
 				{	-- Commander [Commander Kolurg (A) / Commander Stoutbeard (H)]
 					aqd = e(833, {
+						-- #if AFTER MOP
+						journalEncounterID = 833,	-- Commander Kolurg
+						-- #endif
 						creatureID = 26798,	-- Commander Kolurg (A)
 					}),
 					hqd = e(617, {
+						-- #if AFTER MOP
+						journalEncounterID = 617,	-- Commander Stoutbeard
+						-- #endif
 						creatureID = 26796,	-- Commander Stoutbeard (H)
 					}),
 					groups = {
@@ -332,9 +368,15 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 				}),
 				{	-- Commander [Commander Kolurg (A) / Commander Stoutbeard (H)]
 					aqd = e(833, {
+						-- #if AFTER MOP
+						journalEncounterID = 833,	-- Commander Kolurg
+						-- #endif
 						creatureID = 26798,	-- Commander Kolurg (A)
 					}),
 					hqd = e(617, {
+						-- #if AFTER MOP
+						journalEncounterID = 617,	-- Commander Stoutbeard
+						-- #endif
 						creatureID = 26796,	-- Commander Stoutbeard (H)
 					}),
 					groups = {
@@ -388,9 +430,15 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 				groups = {
 					{	-- Commander [Commander Kolurg (A) / Commander Stoutbeard (H)]
 						aqd = e(833, {
+							-- #if AFTER MOP
+							journalEncounterID = 833,	-- Commander Kolurg
+							-- #endif
 							creatureID = 26798,	-- Commander Kolurg (A)
 						}),
 						hqd = e(617, {
+							-- #if AFTER MOP
+							journalEncounterID = 617,	-- Commander Stoutbeard
+							-- #endif
 							creatureID = 26796,	-- Commander Stoutbeard (H)
 						}),
 						groups = {
@@ -427,9 +475,15 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 				groups = {
 					{	-- Commander [Commander Kolurg (A) / Commander Stoutbeard (H)]
 						aqd = e(833, {
+							-- #if AFTER MOP
+							journalEncounterID = 833,	-- Commander Kolurg
+							-- #endif
 							creatureID = 26798,	-- Commander Kolurg (A)
 						}),
 						hqd = e(617, {
+							-- #if AFTER MOP
+							journalEncounterID = 617,	-- Commander Stoutbeard
+							-- #endif
 							creatureID = 26796,	-- Commander Stoutbeard (H)
 						}),
 						groups = {
@@ -462,9 +516,15 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 				groups = {
 					{	-- Commander [Commander Kolurg (A) / Commander Stoutbeard (H)]
 						aqd = e(833, {
+							-- #if AFTER MOP
+							journalEncounterID = 833,	-- Commander Kolurg
+							-- #endif
 							creatureID = 26798,	-- Commander Kolurg (A)
 						}),
 						hqd = e(617, {
+							-- #if AFTER MOP
+							journalEncounterID = 617,	-- Commander Stoutbeard
+							-- #endif
 							creatureID = 26796,	-- Commander Stoutbeard (H)
 						}),
 					},
@@ -481,6 +541,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(281, {
+		-- journalInstanceID = 281, gameMapID = 576,	-- The Nexus (inherited from the main declaration)
 		q(35513),	-- The Nexus - Reward Quest - Normal completion
 		q(35514),	-- The Nexus - Reward Quest - Heroic completion
 		q(35515),	-- The Nexus - Bonus Objective Reward Quest - kill Commander Stoutbeard (A) / Commander Kolurg (H) (Heroic only)

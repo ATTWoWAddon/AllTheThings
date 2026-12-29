@@ -16,11 +16,27 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[SYTH] = 1903,	-- Darkweaver Syth
+	[ANZU] = 1904,	-- Anzu
+	[IKISS] = 1902,	-- Talon King Ikiss
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[SYTH] = 541,	-- Darkweaver Syth
+	[ANZU] = 542,	-- Anzu
+	[IKISS] = 543,	-- Talon King Ikiss
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(252, {	-- Sethekk Halls
+		gameMapID = 556,	-- Sethekk Halls
+		-- #if AFTER MOP
+		journalInstanceID = 252,	-- Sethekk Halls
+		-- #endif
 		lore = "Sethekk Halls is populated by renegade arakkoa and led by the insane Talon King Ikiss. The Sethekk are renegades who broke away from Skettis at the insistence of Ikiss and Darkweaver Syth, and believe themselves to be the true servants of the mysterious master of all arakkoa. When Auchindoun exploded due to the summoning of Murmur in the Shadow Labyrinth, Ikiss and Syth led their followers to Auchindoun, believing this to be a sign of their master's return. There they remain, still searching for the master in the temple's ruins.",
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3791,	-- Sethekk Halls
@@ -338,6 +354,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(25461, { timeline = { REMOVED_7_1_0 } }),	-- Book of Forgotten Names
 				}),
 				applyclassicphase(TBC_PHASE_TWO_SWIFTFLIGHTFORM, e(542, {	-- Anzu
+					dungeonEncounterID = InstanceHelper.DungeonEncounterIDs[ANZU],	-- Anzu
+					-- #if AFTER MOP
+					journalEncounterID = InstanceHelper.JournalEncounterIDs[ANZU],	-- Anzu
+					-- #endif
 					-- #if BEFORE 4.0.1
 					description = "This special encounter can be started by a Druid that has completed the 'Vanquish the Raven God' quest chain. It's the same quest chain that grants them Swift Flight Form, so if you see a speedy flappy boi out in the world and they join your dungeon group, you're pretty much guaranteed to have a shot at this... unless they forget the quest item (in the keyring) used to summon him. :)\n\nDruids: You can right click this boss to see the quest chain you need to finish.",
 					sourceQuest = 11001,	-- Vanquish the Raven God
@@ -376,6 +396,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(252, {
+		-- journalInstanceID = 252, gameMapID = 556,	-- Sethekk Halls (inherited from the main declaration)
 		q(35541),	-- Sethekk Halls Bonus Objective
 		q(35539),	-- Sethekk Halls Reward Quest - Normal completion
 		q(35540),	-- Sethekk Halls Reward Quest - Heroic completion

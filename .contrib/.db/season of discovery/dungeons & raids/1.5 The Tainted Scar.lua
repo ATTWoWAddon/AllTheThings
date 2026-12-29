@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(2789, applyclassicphase(SOD_PHASE_FOUR, {	-- The Tainted Scar
+	gameMapID = 2789,	-- The Tainted Scar
 	lore = "The Tainted Scar is a small region in the western Blasted Lands, corrupted for years by the energies of the Dark Portal. Following the Third War, it became the demonic domain of Lord Kazzak and his army until the Invasion of Outland.",
 	zoneTextAreaID = 15531,	-- The Tainted Scar
 	coord = { 50.0, 50.0, BLASTED_LANDS },
@@ -11,6 +12,7 @@ instanceroot(2789, applyclassicphase(SOD_PHASE_FOUR, {	-- The Tainted Scar
 	lvl = 60,
 	groups = {
 		n(230302, {	-- Lord Kazzak
+			dungeonEncounterID = 3026,	-- Lord Kazzak
 			modelScale = 6.0,
 			groups = {
 				i(18665, {	-- The Eye of Shadow

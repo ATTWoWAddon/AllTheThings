@@ -20,11 +20,47 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[SLADRAN] = 1978,	-- Slad'ran
+	[COLOSSUS] = 1983,	-- Drakkari Colossus
+	[MOORABI] = 1980,	-- Moorabi
+	-- #elseif MOP
+	[SLADRAN] = { [DIFFICULTY.DUNGEON.NORMAL] = 383 },	-- Slad'ran
+	[COLOSSUS] = { [DIFFICULTY.DUNGEON.NORMAL] = 385 },	-- Drakkari Colossus
+	[MOORABI] = { [DIFFICULTY.DUNGEON.NORMAL] = 387 },	-- Moorabi
+	-- #else
+	[SLADRAN] = 383,	-- Slad'ran
+	[COLOSSUS] = 385,	-- Drakkari Colossus
+	[MOORABI] = 387,	-- Moorabi
+	-- #endif
+	[ECK] = { [DIFFICULTY.DUNGEON.HEROIC] = 1988 },	-- Eck the Ferocious
+	-- #if RETAIL
+	[GALDARAH] = 1981,	-- Gal'darah
+	-- #elseif MOP
+	[GALDARAH] = { [DIFFICULTY.DUNGEON.NORMAL] = 390 },	-- Gal'darah
+	-- #else
+	[GALDARAH] = 390,	-- Gal'darah
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[SLADRAN] = 592,	-- Slad'ran
+	[COLOSSUS] = 593,	-- Drakkari Colossus
+	[MOORABI] = 594,	-- Moorabi
+	[ECK] = 595,	-- Eck the Ferocious
+	[GALDARAH] = 596,	-- Gal'darah
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(274, {	-- Gundrak
+		gameMapID = 604,	-- Gundrak
+		-- #if AFTER MOP
+		journalInstanceID = 274,	-- Gundrak
+		-- #endif
 		mapID = GUNDRAK,
 		coord = { 76.3, 21.1, ZULDRAK },
 		timeline = { ADDED_3_0_2 },
@@ -524,6 +560,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(284, {
+		-- journalInstanceID = 284, gameMapID = 650,	-- Inherits Trial of the Champion from inst(284). The main Gundrak entry uses 274.
 		q(35475),	-- Gundrak Reward Quest - Normal completion
 		q(35476),	-- Gundrak Reward Quest - Heroic completion
 		q(35477),	-- Gundrak Bonus Objective - kill Eck the Ferocious (Heroic only)

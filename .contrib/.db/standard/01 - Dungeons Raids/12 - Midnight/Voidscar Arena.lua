@@ -16,6 +16,16 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[TAZRAH] = 3285,	-- Taz'Rah
+	[ATROXUS] = 3286,	-- Atroxus
+	[CHARONUS] = 3287,	-- Charonus
+}
+InstanceHelper.JournalEncounterIDs = {
+	[TAZRAH] = 2791,	-- Taz'Rah
+	[ATROXUS] = 2792,	-- Atroxus
+	[CHARONUS] = 2793,	-- Charonus
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
@@ -32,6 +42,8 @@ InRetailSeason = {	-- MID S2
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1313, {	-- Voidscar Arena
+		gameMapID = 2923,	-- Voidscar Arena
+		journalInstanceID = 1313,	-- Voidscar Arena
 		InRetailSeason=InRetailSeason,
 		coord = { 53.7, 34.8, MAP.MIDNIGHT.VOIDSTORM },
 		timeline = { ADDED_12_0_1_LAUNCH },

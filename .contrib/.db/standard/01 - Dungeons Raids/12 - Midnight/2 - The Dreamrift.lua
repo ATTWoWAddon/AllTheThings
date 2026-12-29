@@ -51,6 +51,12 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[CHIMAERUS] = 3306,	-- Chimaerus the Undreamt God
+}
+InstanceHelper.JournalEncounterIDs = {
+	[CHIMAERUS] = 2795,	-- Chimaerus the Undreamt God
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -68,6 +74,8 @@ InstanceHelper.UpgradeMapping = {
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1314, {	-- The Dreamrift
+		gameMapID = 2939,	-- The Dreamrift
+		journalInstanceID = 1314,	-- The Dreamrift
 		coord = { 61.0, 64.2, MAP.MIDNIGHT.HARANDAR },
 		timeline = { ADDED_12_0_1_SEASONSTART },
 		maps = {
@@ -168,6 +176,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 	inst(1314, {	-- The Dreamrift
+		-- journalInstanceID = 1314, gameMapID = 2939,	-- The Dreamrift (inherited from the main declaration)
 		timeline = { ADDED_12_0_1_SEASONSTART },
 		groups = {
 			q(95541),	-- First kill of Chimaerus the Undreamt God Normal

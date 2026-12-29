@@ -4,6 +4,9 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(959, {	-- Invasion Points
+		-- The journal lists the Emerald Nightmare (1520), but all twelve Invasion Point views use this scenario.
+		gameMapID = 1779,	-- Invasion Points
+		journalInstanceID = 959,	-- Invasion Points (no lockout map assigned)
 		-- sourceQuests = { },	-- TODO pretty sure a quest is required to unlock these
 		coords = {
 			{ 38.8, 12.4, EREDATH },
@@ -106,6 +109,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				}),
 			}),
 			e(2010, {	-- Matron Folnuna
+				journalEncounterID = 2010,	-- Matron Folnuna
 				creatureID = 124514,	-- Matron Folnuna
 				crs = { 127528 },	-- Greater Invasion Point: Matron Folnuna
 				questID = 49169,
@@ -144,6 +148,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(2011, {	-- Mistress Alluradel
+				journalEncounterID = 2011,	-- Mistress Alluradel
 				creatureID = 124625,	-- Mistress Alluradel
 				crs = { 127536 },	-- Greater Invasion Point: Mistress Alluradel
 				questID = 49167,
@@ -179,6 +184,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(2012, {	-- Inquisitor Meto
+				journalEncounterID = 2012,	-- Inquisitor Meto
 				creatureID = 124592,	-- Inquisitor Meto
 				crs = { 127535 },	-- Greater Invasion Point: Inquisitor Meto
 				questID = 49166,
@@ -214,6 +220,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(2013, {	-- Occularus
+				journalEncounterID = 2013,	-- Occularus
 				creatureID = 124492,	-- Occularus
 				crs = { 127533 },	-- Greater Invasion Point: Occularus
 				questID = 49170,
@@ -247,6 +254,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(2014, {	-- Sotanathor
+				journalEncounterID = 2014,	-- Sotanathor
 				creatureID = 124555,	-- Sotanathor
 				crs = { 127532 },	-- Greater Invasion Point: Sotanathor
 				questID = 49171,
@@ -282,6 +290,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				},
 			}),
 			e(2015, {	-- Pit Lord Vilemus
+				journalEncounterID = 2015,	-- Pit Lord Vilemus
 				creatureID = 124719,	-- Pit Lord Vilemus
 				crs = { 127531 },	-- Greater Invasion Point: Pit Lord Vilemus
 				questID = 49168,
@@ -441,6 +450,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.LEGION, {
 	inst(959, {
+			-- journalInstanceID = 959, gameMapID = 1779,	-- Invasion Points (inherited from the main declaration)
 			timeline = { ADDED_7_3_0 },
 			groups = {
 				-- secondary quests trigger multiple times throughout the week (aka if you complete it on tuesday and wednesday, both official + secondary quest pop both days).

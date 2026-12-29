@@ -4,8 +4,11 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(240, {	-- Wailing Caverns
+		gameMapID = 43,	-- Wailing Caverns
 		-- #if BEFORE MOP
 		lore = "Recently, a night elf druid named Naralex discovered a network of underground caverns within the heart of the Barrens. Dubbed the 'Wailing Caverns', these natural caves were filled with steam fissures which produced long, mournful wails as they vented. Naralex believed he could use the caverns' underground springs to restore lushness and fertility to the Barrens - but to do so would require siphoning the energies of the fabled Emerald Dream.\n\nOnce connected to the Dream, however, the druid's vision somehow became a nightmare. Soon the Wailing Caverns began to change - the waters turned foul and the once-docile creatures inside metamorphosed into vicious, deadly predators. It is said that Naralex himself still resides somewhere inside the heart of the labyrinth, trapped beyond the edges of the Emerald Dream. Even his former acolytes have been corrupted by their master's waking nightmare - transformed into the wicked Druids of the Fang.",
+		-- #else
+		journalInstanceID = 240,	-- Wailing Caverns
 		-- #endif
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 718,	-- Wailing Caverns
@@ -303,6 +306,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			e(474, {	-- Lady Anacondra
+				dungeonEncounterID = 585,	-- Lady Anacondra
+				-- #if AFTER MOP
+				journalEncounterID = 474,	-- Lady Anacondra
+				-- #endif
 				creatureID = 3671,
 				groups = {
 					i(9739),	-- Gem of Anacondra
@@ -324,6 +331,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(477, {	-- Kresh
+				dungeonEncounterID = 587,	-- Kresh
+				-- #if AFTER MOP
+				journalEncounterID = 477,	-- Kresh
+				-- #endif
 				creatureID = 3653,
 				groups = {
 					i(13245),	-- Kresh's Back
@@ -334,6 +345,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(476, {	-- Lord Pythas
+				dungeonEncounterID = 588,	-- Lord Pythas
+				-- #if AFTER MOP
+				journalEncounterID = 476,	-- Lord Pythas
+				-- #endif
 				creatureID = 3670,
 				groups = {
 					i(9740),	-- Gem of Pythas
@@ -351,6 +366,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(475, {	-- Lord Cobrahn
+				dungeonEncounterID = 586,	-- Lord Cobrahn
+				-- #if AFTER MOP
+				journalEncounterID = 475,	-- Lord Cobrahn
+				-- #endif
 				creatureID = 3669,
 				groups = {
 					i(9738),	-- Gem of Cobrahn
@@ -363,6 +382,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(478, {	-- Skum
+				dungeonEncounterID = 589,	-- Skum
+				-- #if AFTER MOP
+				journalEncounterID = 478,	-- Skum
+				-- #endif
 				creatureID = 3674,
 				groups = {
 					i(6448),	-- Tail Spike
@@ -376,6 +399,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				}),
 			}),
 			e(479, {	-- Lord Serpentis
+				dungeonEncounterID = 590,	-- Lord Serpentis
+				-- #if AFTER MOP
+				journalEncounterID = 479,	-- Lord Serpentis
+				-- #endif
 				creatureID = 3673,
 				groups = {
 					i(9741),	-- Gem of Serpentis
@@ -389,6 +416,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(480, {	-- Verdan the Everliving
+				dungeonEncounterID = 591,	-- Verdan the Everliving
+				-- #if AFTER MOP
+				journalEncounterID = 480,	-- Verdan the Everliving
+				-- #endif
 				creatureID = 5775,
 				groups = {
 					i(6631),	-- Living Root
@@ -397,6 +428,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(481, {	-- Mutanus the Devourer
+				dungeonEncounterID = 592,	-- Mutanus the Devourer
+				-- #if AFTER MOP
+				journalEncounterID = 481,	-- Mutanus the Devourer
+				-- #endif
 				creatureID = 3654,
 				groups = {
 					ach(630),	-- Wailing Caverns
@@ -415,6 +450,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(240, {
+		-- journalInstanceID = 240, gameMapID = 43,	-- Wailing Caverns (inherited from the main declaration)
 		q(35303),	-- Wailing Caverns Reward Quest — Normal completion
 		q(35307),	-- Wailing Caverns Bonus Objective
 	}),

@@ -18,11 +18,29 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[HUNGARFEN] = 1946,	-- Hungarfen
+	[GHAZAN] = 1945,	-- Ghaz'an
+	[MUSELEK] = 1947,	-- Swamplord Musel'ek
+	[BLACK_STALKER] = 1948,	-- The Black Stalker
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[HUNGARFEN] = 576,	-- Hungarfen
+	[GHAZAN] = 577,	-- Ghaz'an
+	[MUSELEK] = 578,	-- Swamplord Musel'ek
+	[BLACK_STALKER] = 579,	-- The Black Stalker
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(262, {	-- The Underbog
+		gameMapID = 546,	-- The Underbog
+		-- #if AFTER MOP
+		journalInstanceID = 262,	-- The Underbog
+		-- #endif
 		lore = "Underbog is the 2nd 5-man instance within the Coilfang Reservoir found on the east side of the naga invested complex. The Underbog is home to the last vestiges of natural life left within Coilfang Reservoir that has not been completely stamped out by the Naga incursion. The only Naga presence in this section defends the structure they built to house their hydra god, Ghaz'an. The rest of the Underbog is a natural habitat, home to the most powerful species of animal life in Zangarmarsh.",
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3716,	-- The Underbog
@@ -367,6 +385,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(262, {
+		-- journalInstanceID = 262, gameMapID = 546,	-- The Underbog (inherited from the main declaration)
 		q(35559),	-- The Underbog Reward Quest - Normal completion
 		q(35560),	-- The Underbog Reward Quest - Heroic completion
 	}),

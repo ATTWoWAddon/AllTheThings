@@ -18,11 +18,29 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[NETHEKURSE] = 1936,	-- Grand Warlock Nethekurse
+	[OMROGG] = 1937,	-- Warbringer O'mrogg
+	[KARGATH] = 1938,	-- Warchief Kargath Bladefist
+	[PORUNG] = 1935,	-- Blood Guard Porung
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[NETHEKURSE] = 566,	-- Grand Warlock Nethekurse
+	[OMROGG] = 568,	-- Warbringer O'mrogg
+	[KARGATH] = 569,	-- Warchief Kargath Bladefist
+	[PORUNG] = 728,	-- Blood Guard Porung
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(259, {	-- The Shattered Halls
+		gameMapID = 540,	-- The Shattered Halls
+		-- #if AFTER MOP
+		journalInstanceID = 259,	-- The Shattered Halls
+		-- #endif
 		lore = "For years, this gargantuan fortress was thought to be abandoned, but it's now inhabited by marauding bands of red, furious fel orcs. The presence of this new, savage breed presents something of a mystery, though what is far more disconcerting is that the numbers of these fel orcs seem to be... growing.",
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3714,	-- The Shattered Halls
@@ -624,6 +642,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(259, {
+		-- journalInstanceID = 259, gameMapID = 540,	-- The Shattered Halls (inherited from the main declaration)
 		q(35517),	-- Shattered Halls Reward Quest - Normal completion
 		q(35518),	-- Shattered Halls Reward Quest - Heroic completion
 	}),

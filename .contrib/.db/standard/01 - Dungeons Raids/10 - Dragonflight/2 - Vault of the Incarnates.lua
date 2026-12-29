@@ -156,6 +156,26 @@ local ZoneDropLoot = {
 }
 
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[ERANOG] = 2587,	-- Eranog
+	[TERROS] = 2639,	-- Terros
+	[THE_PRIMAL_COUNCIL] = 2590,	-- The Primal Council
+	[SENNARTH] = 2592,	-- Sennarth, The Cold Breath
+	[DATHEA] = 2635,	-- Dathea, Ascended
+	[KUROG] = 2605,	-- Kurog Grimtotem
+	[DIURNA] = 2614,	-- Broodkeeper Diurna
+	[RASZAGETH] = 2607,	-- Raszageth the Storm-Eater
+}
+InstanceHelper.JournalEncounterIDs = {
+	[ERANOG] = 2480,	-- Eranog
+	[TERROS] = 2500,	-- Terros
+	[THE_PRIMAL_COUNCIL] = 2486,	-- The Primal Council
+	[SENNARTH] = 2482,	-- Sennarth, the Cold Breath
+	[DATHEA] = 2502,	-- Dathea, Ascended
+	[KUROG] = 2491,	-- Kurog Grimtotem
+	[DIURNA] = 2493,	-- Broodkeeper Diurna
+	[RASZAGETH] = 2499,	-- Raszageth the Storm-Eater
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -341,6 +361,8 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1200, {	-- Vault of the Incarnates
+		gameMapID = 2522,	-- Vault of the Incarnates
+		journalInstanceID = 1200,	-- Vault of the Incarnates
 		coord = { 73.0, 55.7, THALDRASZUS },
 		timeline = { ADDED_10_0_2_LAUNCH },
 		maps = {
@@ -831,6 +853,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.DF, {
 	inst(1200, {	-- Vault of the Incarnates
+		-- journalInstanceID = 1200, gameMapID = 2522,	-- Vault of the Incarnates (inherited from the main declaration)
 		timeline = { ADDED_10_0_2_LAUNCH },
 		groups = {
 			q(72264),	-- 'Anicent Vault Artifact' first drop per week

@@ -76,6 +76,16 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[ODYN] = 1958,	-- Odyn
+	[GUARM] = 1962,	-- Guarm
+	[HELYA] = 2008,	-- Helya
+}
+InstanceHelper.JournalEncounterIDs = {
+	[ODYN] = 1819,	-- Odyn
+	[GUARM] = 1830,	-- Guarm
+	[HELYA] = 1829,	-- Helya
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -86,6 +96,8 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(861, {	-- Trial of Valor
+		gameMapID = 1648,	-- Trial of Valor
+		journalInstanceID = 861,	-- Trial of Valor
 		coord = { 70.4, 69.4, STORMHEIM },
 		timeline = { ADDED_7_1_0 },
 		maps = { 806, 807, 808 },
@@ -247,6 +259,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.LEGION, {
 	inst(861, {	-- Trial of Valor
+		-- journalInstanceID = 861, gameMapID = 1648,	-- Trial of Valor (inherited from the main declaration)
 		timeline = { ADDED_7_1_5 },
 		groups = {
 			q(46661),	-- Odyn LFR

@@ -32,6 +32,12 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[KITHIX] = 3513,	-- Kith'ix
+}
+InstanceHelper.JournalEncounterIDs = {
+	[KITHIX] = 2896,	-- Kith'ix
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -43,6 +49,8 @@ InstanceHelper.UpgradeMapping = {
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1324, {	-- The Unbinding of Kith'ix
+		gameMapID = 3095,	-- The Unbinding of Kith'ix
+		journalInstanceID = 1324,	-- The Unbinding of Kith'ix
 		coord = { 73.3, 8.6, MAP.MIDNIGHT.VAULTS_UNDERBELLY },
 		maps = {
 			2669,	-- The Unbinding of Kith'ix

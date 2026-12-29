@@ -319,6 +319,32 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[WORLDBREAKER] = 2076,	-- Garothi Worldbreaker
+	[FELHOUNDS] = 2074,	-- Felhounds of Sargeras
+	[HIGH_COMMAND] = 2070,	-- Antoran High Command
+	[HASABEL] = 2064,	-- Portal Keeper Hasabel
+	[EONAR] = 2075,	-- The Defense of Eonar
+	[IMONAR] = 2082,	-- Imonar the Soulhunter
+	[KINGAROTH] = 2088,	-- Kin'garoth
+	[VARIMATHRAS] = 2069,	-- Varimathras
+	[COVEN] = 2073,	-- The Coven of Shivarra
+	[AGGRAMAR] = 2063,	-- Aggramar
+	[ARGUS] = 2092,	-- Argus the Unmaker
+}
+InstanceHelper.JournalEncounterIDs = {
+	[WORLDBREAKER] = 1992,	-- Garothi Worldbreaker
+	[FELHOUNDS] = 1987,	-- Felhounds of Sargeras
+	[HIGH_COMMAND] = 1997,	-- Antoran High Command
+	[HASABEL] = 1985,	-- Portal Keeper Hasabel
+	[EONAR] = 2025,	-- Eonar the Life-Binder
+	[IMONAR] = 2009,	-- Imonar the Soulhunter
+	[KINGAROTH] = 2004,	-- Kin'garoth
+	[VARIMATHRAS] = 1983,	-- Varimathras
+	[COVEN] = 1986,	-- The Coven of Shivarra
+	[AGGRAMAR] = 1984,	-- Aggramar
+	[ARGUS] = 2031,	-- Argus the Unmaker
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -329,6 +355,8 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(946, {	-- Antorus, the Burning Throne
+		gameMapID = 1712,	-- Antorus, the Burning Throne
+		journalInstanceID = 946,	-- Antorus, the Burning Throne
 		coord = { 54.9, 62.3, ANTORAN_WASTES },
 		timeline = { ADDED_7_3_0 },
 		maps = {
@@ -713,6 +741,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.LEGION, {
 		inst(946, {
+			-- journalInstanceID = 946, gameMapID = 1712,	-- Antorus, the Burning Throne (inherited from the main declaration)
 			timeline = { ADDED_7_3_0 },
 			groups = {
 				q(45460),	-- Garothi Worldbreaker
@@ -756,6 +785,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.DF, {
 		inst(946, {
+			-- journalInstanceID = 946, gameMapID = 1712,	-- Antorus, the Burning Throne (inherited from the main declaration)
 			timeline = { ADDED_10_1_5 },
 			groups = {
 				q(77246),	-- after <Channel the power of your weapon into the gateway.> for Grimoire of the Xorothian Felhunter (itemID 208050)

@@ -4,6 +4,10 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, {
 	inst(748, {	-- Serpentshrine Cavern
+		gameMapID = 548,	-- Serpentshrine Cavern
+		-- #if RETAIL
+		journalInstanceID = 748,	-- Serpentshrine Cavern
+		-- #endif
 		lore = "Whoever controls the water controls Outland.\n\nThese are the words of Lord Illidan Stormrage to his most trusted lieutenant, Lady Vashj. Shortly after the Third War, when Illidan requested the aid of the naga, a group of naga led by Lady Vashj answered his call. Ever since, Vashj has displayed a fierce dedication to Illidan.\n\nNow the naga witch carefully monitors Coilfang's operations from her seat of power within Serpentshrine Cavern. Far more at home here among the waters of the reservoir than locked within the cold stone walls of Black Temple, Vashj maintains a close eye on her minions and personally oversees the draining of Zangarmarsh.\n\nWhether her loyalties belong to Illidan alone, however, remains to be seen.",
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 3607,	-- Serpentshrine Cavern
@@ -74,7 +78,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 					21216,	-- Hydross the Unstable
 					21217,	-- The Lurker Below
 					21215,	-- Leotheras the Blind
-					17603,	-- Grandmother
+					17603,	-- Grandmother (Karazhan Opera, map 532). Do not assign that battle here.
 					21214,	-- Fathom-Lord Karathress
 					21213,	-- Morogrim Tidewalker
 					21212,	-- Lady Vashj
@@ -85,6 +89,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 			}),
 			-- #endif
 			e(1567, {	-- Hydross the Unstable
+				dungeonEncounterID = 623,	-- Hydross the Unstable
+				-- #if RETAIL
+				journalEncounterID = 1567,	-- Hydross the Unstable
+				-- #endif
 				creatureID = 21216,
 				groups = {
 					i(138834, {	-- Illusion: Frostbrand (ILLUSION!)
@@ -116,6 +124,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1568, {	-- The Lurker Below
+				dungeonEncounterID = 624,	-- The Lurker Below
+				-- #if RETAIL
+				journalEncounterID = 1568,	-- The Lurker Below
+				-- #endif
 				creatureID = 21217,
 				groups = {
 					ach(144, {	-- The Lurker Above
@@ -147,6 +159,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1569, {	-- Leotheras the Blind
+				dungeonEncounterID = 625,	-- Leotheras the Blind
+				-- #if RETAIL
+				journalEncounterID = 1569,	-- Leotheras the Blind
+				-- #endif
 				creatureID = 21215,
 				groups = {
 					i(30239, {	-- Gloves of the Vanquished Champion
@@ -167,6 +183,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1570, {	-- Fathom-Lord Karathress
+				dungeonEncounterID = 626,	-- Fathom-Lord Karathress
+				-- #if RETAIL
+				journalEncounterID = 1570,	-- Fathom-Lord Karathress
+				-- #endif
 				creatureID = 21214,
 				groups = {
 					i(30245, {	-- Leggings of the Vanquished Champion
@@ -189,6 +209,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1571, {	-- Morogrim Tidewalker
+				dungeonEncounterID = 627,	-- Morogrim Tidewalker
+				-- #if RETAIL
+				journalEncounterID = 1571,	-- Morogrim Tidewalker
+				-- #endif
 				creatureID = 21213,
 				groups = {
 					i(97552, {	-- Tideskipper (PET!)
@@ -212,6 +236,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1572, {	-- Lady Vashj
+				dungeonEncounterID = 628,	-- Lady Vashj
+				-- #if RETAIL
+				journalEncounterID = 1572,	-- Lady Vashj
+				-- #endif
 				creatureID = 21212,
 				groups = {
 					ach(694, {	-- Serpentshrine Cavern

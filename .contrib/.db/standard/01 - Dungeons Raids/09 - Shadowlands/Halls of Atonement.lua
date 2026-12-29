@@ -18,11 +18,25 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[HALKIAS] = 2401,	-- Halkias, the Sin-Stained Goliath
+	[ECHELON] = 2380,	-- Echelon
+	[ALEEZ] = 2403,	-- High Adjudicator Aleez
+	[CHAMBERLAIN] = 2381,	-- Lord Chamberlain
+}
+InstanceHelper.JournalEncounterIDs = {
+	[HALKIAS] = 2406,	-- Halkias, the Sin-Stained Goliath
+	[ECHELON] = 2387,	-- Echelon
+	[ALEEZ] = 2411,	-- High Adjudicator Aleez
+	[CHAMBERLAIN] = 2413,	-- Lord Chamberlain
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1185, {	-- Halls of Atonement
+		gameMapID = 2287,	-- Halls of Atonement
+		journalInstanceID = 1185,	-- Halls of Atonement
 		coord = { 78.4, 48.9, REVENDRETH },
 		maps = {
 			1663,	-- Halls of Atonement

@@ -26,6 +26,7 @@ ExportDB.OnTooltipDB.ThoriumBrotherhood = [[~function(t, tooltipInfo)
 end]];
 
 instanceroot(228, {	-- Blackrock Depths
+	gameMapID = 230,	-- Blackrock Depths
 	lore = "Once the capital city of the Dark Iron dwarves, this volcanic labyrinth now serves as the seat of power for Ragnaros the Firelord. Ragnaros has uncovered the secret to creating life from stone and plans to build an army of unstoppable golems to aid him in conquering the whole of Blackrock Mountain. Obsessed with defeating Nefarian and his draconic minions, Ragnaros will go to any extreme to achieve final victory.",
 	icon = 136326,
 	zoneTextAreaID = 1584,	-- Blackrock Depths
@@ -974,6 +975,7 @@ instanceroot(228, {	-- Blackrock Depths
 		}),
 		n(DETENTION_BLOCK, {
 			e(369, {	-- High Interrogator Gerstahn
+				dungeonEncounterID = 227,	-- High Interrogator Gerstahn
 				creatureID = 9018,
 				groups = {
 					i(11140),	-- Prison Cell Key
@@ -984,6 +986,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(370, {	-- Lord Roccor
+				dungeonEncounterID = 228,	-- Lord Roccor
 				creatureID = 9025,
 				groups = {
 					i(11813),	-- Formula: Smoking Heart of the Mountain (RECIPE!)
@@ -995,6 +998,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(371, {	-- Houndmaster Grebmar
+				dungeonEncounterID = 229,	-- Houndmaster Grebmar
 				creatureID = 9319,
 				groups = {
 					i(11627),	-- Fleetfoot Greaves
@@ -1004,6 +1008,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(372, {	-- Ring of Law
+				dungeonEncounterID = 230,	-- Ring of Law
 				description = "Approaching the center of the ring will start an event, and the High Justice will appear and approach one of the gates and release three waves of non-elite enemies, followed by one of six possible mini-bosses.",
 				creatureID = 10096,	-- High Justice Grimstone
 				groups = {
@@ -1048,6 +1053,7 @@ instanceroot(228, {	-- Blackrock Depths
 						i(11728),	-- Savage Gladiator Leggings
 					}),
 					n(16059, {	-- Theldren
+						dungeonEncounterID = 3758,	-- Theldren
 						description = "Requires Banner of Provocation (Dungeon Set 2 Questline) to summon this boss. Loot the grey chest on the grey grate after killing the mobs. You must use the banner before the non-elites are killed.\nSummon Location: Ring of Law.",
 						provider = { "o", 181074 },	-- Arena Spoils
 						attunement = { { "i", 21986 } },	-- Banner of Provocation
@@ -1062,6 +1068,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(377, {	-- Bael'gar
+				dungeonEncounterID = 235,	-- Bael'Gar
 				creatureID = 9016,
 				groups = {
 					i(11803),	-- Force of Magma
@@ -1071,6 +1078,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(374, {	-- Lord Incendius
+				dungeonEncounterID = 232,	-- Lord Incendius
 				creatureID = 9017,
 				groups = {
 					i(21987),	-- Incendicite of Incendius
@@ -1087,6 +1095,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(376, {	-- Fineous Darkvire <Chief Architect>
+				dungeonEncounterID = 234,	-- Fineous Darkvire
 				creatureID = 9056,
 				groups = {
 					i(11840),	-- Master Builder's Shirt
@@ -1099,6 +1108,7 @@ instanceroot(228, {	-- Blackrock Depths
 		}),
 		n(SHADOWFORGE_CITY, {
 			e(373, {	-- Pyromancer Loregrain
+				dungeonEncounterID = 231,	-- Pyromancer Loregrain
 				creatureID = 9024,
 				groups = {
 					i(11207),	-- Formula: Enchant Weapon - Fiery Weapon (RECIPE!)
@@ -1109,6 +1119,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(375, {	-- Warder Stilgiss
+				dungeonEncounterID = 233,	-- Warder Stilgiss
 				creatureID = 9041,
 				groups = {
 					i(11784),	-- Arbiter's Blade
@@ -1184,6 +1195,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(378, {	-- General Angerforge
+				dungeonEncounterID = 236,	-- General Angerforge
 				creatureID = 9033,
 				groups = {
 					i(11464),	-- Marshal Windsor's Lost Information
@@ -1195,6 +1207,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(379, {	-- Golem Lord Argelmach
+				dungeonEncounterID = 237,	-- Golem Lord Argelmach
 				creatureID = 8983,
 				groups = {
 					i(11268),	-- Head of Argelmach
@@ -1212,6 +1225,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(380, {	-- Hurley Blackbreath
+				dungeonEncounterID = 238,	-- Hurley Blackbreath
 				creatureID = 9537,
 				provider = { "o", 164911 },	-- Thunderbrew Lager Keg
 				description = "Break the 3 Thunderbrew Lager Kegs to start the encounter.",
@@ -1224,6 +1238,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(9543, {	-- Ribbly Screwspigot
+				dungeonEncounterID = 240,	-- Ribbly Screwspigot
 				creatureID = 9543,
 				description = "Speak to him to start the encounter.",
 				groups = {
@@ -1235,6 +1250,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(383, {	-- Plugger Spazzring
+				dungeonEncounterID = 241,	-- Plugger Spazzring
 				creatureID = 9499,
 				groups = {
 					i(18653),	-- Schematic: Goblin Jumper Cables XL (RECIPE!)
@@ -1249,6 +1265,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(381, {	-- Phalanx
+				dungeonEncounterID = 239,	-- Phalanx
 				creatureID = 9502,
 				description = "Private Rocknot must be sent into a drunken rage to aggro Phalanx.\nTo do that, give him 6 dark iron ale mugs, which can be bought from Plugger Spazzring.\nRocknot will break one of the kegs, it'll blow the door open and Phalanx will be angry.",
 				groups = {
@@ -1265,6 +1282,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(384, {	-- Ambassador Flamelash
+				dungeonEncounterID = 242,	-- Ambassador Flamelash
 				creatureID = 9156,
 				groups = {
 					i(11832),	-- Burst of Knowledge
@@ -1286,6 +1304,7 @@ instanceroot(228, {	-- Blackrock Depths
 				}),
 			}),
 			e(385, {	-- The Seven
+				dungeonEncounterID = 243,	-- The Seven
 				creatureID = 9039,	-- Doom'rel
 				provider = { "o", 169243 },	-- Chest of The Seven
 				modelScale = 3,
@@ -1301,6 +1320,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(386, {	-- Magmus
+				dungeonEncounterID = 244,	-- Magmus
 				creatureID = 9938,
 				groups = {
 					i(11746),	-- Golem Skull Helm
@@ -1311,6 +1331,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			n(8929, {	-- Princess Moira Bronzebeard <Princess of Ironforge> / Thaurissan High Priest
+				dungeonEncounterID = 2789,	-- Princess Moira Bronzebeard
 				description = "In order to be eligible for this loot, you need to have completed The Fate of the Kingdom or The Royal Rescue.",
 				sourceQuests = {
 					4362,	-- The Fate of the Kingdom
@@ -1324,6 +1345,7 @@ instanceroot(228, {	-- Blackrock Depths
 				},
 			}),
 			e(387, {	-- Emperor Dagran Thaurissan
+				dungeonEncounterID = 2790,	-- Emperor Dagran Thaurissan
 				creatureID = 9019,
 				groups = {
 					i(11931),	-- Dreadforge Retaliator

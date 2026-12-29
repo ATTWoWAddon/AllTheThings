@@ -87,6 +87,7 @@ local SUNKEN_TEMPLE_ZONE_DROPS = n(ZONE_DROPS, {
 });
 
 instanceroot(237, {	-- The Temple of Atal'hakkar
+	gameMapID = 109,	-- The Temple of Atal'hakkar
 	lore = "Over a thousand years ago, the powerful Gurubashi Empire was torn apart by a massive civil war. An influential group of troll priests, known as the Atal'ai, attempted to bring back an ancient blood god named Hakkar the Soulflayer. Though the priests were defeated and ultimately exiled, the great troll empire buckled in upon itself. The exiled priests fled far to the north, into the Swamp of Sorrows. There they erected a great temple to Hakkar - where they could prepare for his arrival into the physical world. The great dragon Aspect, Ysera, learned of the Atal'ai's plans and smashed the temple beneath the marshes. To this day, the temple's drowned ruins are guarded by the green dragons who prevent anyone from getting in or out. However, it is believed that some of the fanatical Atal'ai may have survived Ysera's wrath - and recommitted themselves to the dark service of Hakkar.",
 	zoneTextAreaIDs = {
 		1417,	-- Sunken Temple
@@ -451,6 +452,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			},
 		}),
 		e(457, {	-- Avatar of Hakkar
+			dungeonEncounterID = 492,	-- Avatar of Hakkar
 			crs = {
 				8443,	-- Avatar of Hakkar
 				8440,	-- Shade of Hakkar
@@ -503,6 +505,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			},
 		}),
 		e(463, {	-- Shade of Erankikus
+			dungeonEncounterID = 493,	-- Shade of Eranikus
 			creatureID = 5709,
 			groups = {
 				ach(641),	-- Sunken Temple
@@ -1056,6 +1059,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					description = "RIP Guzu <Demon>.\n\nGo watch 'The Fall of Guzu' by Hurricane on YouTube for context!",
 				}),
 				n(218624, {	-- Atal'alarion <Guardian of the Idol>
+					dungeonEncounterID = 2952,	-- Atal'alarion
 					description = "Atal'alarion has three main abilities.\n\nThe primary danger on this boss is the Pillars of Might stacking 5% damage buff. To remove this, use his Demolishing Smash to get knocked back into the pillars from Pillars of Might. The player bodies will then destroy the pillars and reduce the stacking damage buff. Spreading out around the boss helps to minimize the total movement required to destroy every pillar.",
 					groups = {
 						i(220567),	-- Bloodied Headspike
@@ -1074,6 +1078,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					},
 				}),
 				n(218819, {	-- Festering Rotslime
+					dungeonEncounterID = 2953,	-- Festering Rotslime
 					description = "Kite the boss through the corridor.\n\nPlayers should focus on continuously moving between Gunk casts to avoid the poison pools. Gunk must be cleansed ASAP.\n\nThe boss will gain speed from Slime Time throughout the fight, to stop this: kill the Atal'ai Slab, Atal'ai Mask, Atal'ai Candle, and Atal'ai Drum objects which are located along the corridor. Ideally, have the melee focus on this to avoid getting Devoured themselves.",
 					groups = {
 						i(220569),	-- Blistering Ragehammer
@@ -1096,6 +1101,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					description = "The Atal'ai Defenders are the third boss encounter in The Temple of Atal'Hakkar.\n\nGasher & Mijan's abilities are the most threatening.\n\nOnce killed, each boss will respawn as an undead. Do not attack them, instead use Shackle Undead and Freezing Trap to CC them.",
 					groups = {
 						n(221637, {	-- Gasher
+							dungeonEncounterID = 2954,	-- Atal'ai Defenders
 							description = "|cffff0000Fervor|r can cause him to deal a lot of damage, focus him down fast; if needed, the tank can run away from Gasher while still in range of casters to minimize the damage taken if Gasher gets high stacks.\n\nSpinning Axes - Spawns spinning axes around him, this deals minor cleave damage.",
 							groups = {
 								i(220674),	-- Debased Stealthblade
@@ -1132,6 +1138,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					},
 				}),
 				n(220833, {	-- Dreamscythe
+					dungeonEncounterID = 2955,	-- Dreamscythe and Weaver
 					provider = { "n", 220864 },	-- Weaver
 					description = "The bosses cast Acid Breath, so you should two tank this fight. DPS Dreamscythe to 80% and Weaver to 60%. Avoid facing either boss into the raid.\n\nFor positioning, you really want to avoid getting knocked back into both the outside poison pool which surrounds the boss arena, as well as the middle pit which will cause you to die from fall damage by either of the wing buffet abilities. To avoid the pit you should either stand next to it so that you get knocked back parallel to it; or stand right against it to get knocked over to the opposite side of it. Doing either, depending on what's easier for you at that moment, will gain you uptime on casting.\n\nIdeally, have all of the damage dealers focusing a single boss as the bosses share health pools. This way you'll be focusing a fully debuffed target.",
 					groups = {
@@ -1151,6 +1158,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					},
 				}),
 				n(218721, {	-- Jammal'an the Prophet
+					dungeonEncounterID = 2957,	-- Jammal'an and Ogom
 					provider = { "n", 218718 },	-- Ogom the Wretched
 					description = "This fight has two different versions which rotate every week.\n\nOne where Ogom the Wretched dies first, making Jammal'an the Prophet the main boss.\n Mass Penance is a spoopy mechanic.\n\nThe other where Jammal'an the Prophet dies first, making Ogom the Wretched the main boss.\n Avoid Consecration.",
 					groups = {
@@ -1171,6 +1179,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					},
 				}),
 				n(221943, {	-- Hazzas
+					dungeonEncounterID = 2958,	-- Morphaz and Hazzas
 					provider = { "n", 221942 },	-- Morphaz
 					description = "Keep the boss stationary to avoid the frontal Corrupted Breath and Backfire from the tail. Tanks swap every 2-3 stacks. Big heals for Dreamer's Lament ability!\n\nAt 80%, Hazzas will cast Animate Flame which will summon elementals. Stack & nuke them. They also drop fire on the floor. You can use the fire to avoid being sent downstairs to Morphaz during Lucid Dreaming.\n\nAt 30%, Hazzas will cast Lucid Dreaming again and then begin casting Eternal Slumber. You must bear the damage check and the cast will be canceled.\n\nDodge Falling Rocks.",
 					groups = {
@@ -1192,6 +1201,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					},
 				}),
 				n(218571, {	-- Shade of Eranikus
+					dungeonEncounterID = 2959,	-- Shade of Eranikus
 					description = "The boss casts Corrosive Breath and has a tail sweep. Tanks should swap after each breath.\n\nDispel Lethargic Poison. Interrupt Bellowing Roar!\n\nWhen the boss casts Deep Slumber, you'll want everyone to stack close to the boss so that when the boss casts Waking Nightmare, everyone can jump into the pool and get afflicted and then move out asap to avoid getting CC'd again.\n\nAt 70%, the boss will summon two Lumbering Dreamwalkers. Kill them and interrupt their Deep Slumber casts. Kill any whelplings that spawn.\n\nAt 40%, he'll repeat this and then summon two Nightmare Scalebanes. These cast Acid Rain that can be interrupted, so the raid should spread out to avoid this.",
 					groups = {
 						i(221475),	-- Essence of Eranikus
@@ -1211,6 +1221,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 					},
 				}),
 				n(221394, {	-- Avatar of Hakkar
+					dungeonEncounterID = 2956,	-- Avatar of Hakkar
 					description = "Have all the ranged stacked and then kill the four Atal'ai Ritualists.\n\nOnce Hakkari Bloodkeeper casts Bubbling Blood, move out of it. He'll occasionally cast Spirit Chains, move out of the group before getting dispelled. (it will spread otherwise) Frightsome Howl should be dispelled immediately.\n\nAfter 33 seconds the Bloodkeeper will resurrect Hakkar and pass on some of the damage dealt to him during that time.\n\nDecurse Curse of Tongues, and dispel the Insanity mind control that'll happen once in a while.\n\nThe boss will occasionally cast Corrupted Blood, afflicted players should move out of the raid as fast as they can, and move to the front of the boss (away from the tank) to then get hit by Drain Blood. This will dispel the debuff. Move back afterwards and then kill the boss.",
 					groups = {
 						i(221346),	-- Scapula of the Fallen Avatar (A)

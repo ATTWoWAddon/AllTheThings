@@ -4,6 +4,10 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(746, {	-- Gruul's Lair
+		gameMapID = 565,	-- Gruul's Lair
+		-- #if RETAIL
+		journalInstanceID = 746,	-- Gruul's Lair
+		-- #endif
 		lore = "When the infamous Dragon Aspect, Deathwing, discovered the Dark Portal and Draenor, he felt sure that few of Draenor's denizens would dare challenge the black dragonflight, so he scattered clutches of his eggs throughout the world.\n\nDeathwing made a serious miscalculation when he chose to leave his eggs under meager guardianship in Blade's Edge Mountains. The guardian dragons were torn from the sky by the gronn living in Blade's Edge, and the leader of the gronn, Gruul, impaled the wyrms he fought on the stone spires of the mountains.\n\nToday Gruul the Dragonkiller is worshipped as a deity by the ogres of Blade's Edge Mountains. His powerful sons ravage both the spires of their home and the plains of Nagrand. Gruul's unparalleled strength and experience in battle would pose a serious threat if he ever chose to attack Horde or Alliance forces in Outland.",
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 3618,	-- Gruul's Lair
@@ -26,6 +30,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			-- #endif
 			e(1564, {	-- High King Maulgar
+				dungeonEncounterID = 649,	-- High King Maulgar
+				-- #if RETAIL
+				journalEncounterID = 1564,	-- High King Maulgar
+				-- #endif
 				creatureID = 18831,
 				groups = {
 					i(29763, {	-- Pauldrons of the Fallen Champion
@@ -46,6 +54,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			e(1565, {	-- Gruul the Dragonkiller
+				dungeonEncounterID = 650,	-- Gruul the Dragonkiller
+				-- #if RETAIL
+				journalEncounterID = 1565,	-- Gruul the Dragonkiller
+				-- #endif
 				creatureID = 19044,
 				groups = {
 					ach(692, {	-- Gruul's Lair

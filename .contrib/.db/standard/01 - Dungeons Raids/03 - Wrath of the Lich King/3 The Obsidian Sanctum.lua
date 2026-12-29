@@ -112,6 +112,14 @@ local SARTH_10MAN_METADATA_AND_ACHIEVEMENTS = d(DIFFICULTY.LEGACY_RAID.PLAYER10_
 		}),
 	}),
 	e(1616, {	-- Sartharion
+		-- #if WRATH
+		dungeonEncounterID = 742,	-- Sartharion
+		-- #else
+		dungeonEncounterID = 1090,	-- Sartharion
+		-- #endif
+		-- #if RETAIL
+		journalEncounterID = 1616,	-- Sartharion
+		-- #endif
 		creatureID = 28860,	-- Sartharion
 		groups = {
 			ach(1876),	-- Besting the Black Dragonflight [10 player]
@@ -265,6 +273,10 @@ local SARTH_25MAN_LOOT = d(SARTH_25MAN_DIFFICULTY_ID, {
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(755, {	-- The Obsidian Sanctum
+		gameMapID = 615,	-- The Obsidian Sanctum
+		-- #if RETAIL
+		journalInstanceID = 755,	-- The Obsidian Sanctum
+		-- #endif
 		lore = "Deep beneath Wyrmrest Temple lies the Obsidian Sanctum. A black dragonflight domain of living stone and shadow, meant as a refuge for the brood's eggs. But something else now stirs in the dark: a clutch of twilight dragon eggs, pulsing with a power never meant to be born. Sartharion the Onyx Guardian stands watch over them, and the Wyrmrest Accord seeks to see the twilight ended before it can hatch.",
 		mapID = THE_OBSIDIAN_SANCTUM,
 		coord = { 60.0, 56.7, DRAGONBLIGHT },

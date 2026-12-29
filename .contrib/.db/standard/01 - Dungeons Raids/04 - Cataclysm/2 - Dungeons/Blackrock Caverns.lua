@@ -20,11 +20,27 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[ROMOGG] = 1040,	-- Rom'ogg Bonecrusher
+	[CORLA] = 1038,	-- Corla, Herald of Twilight
+	[KARSH] = 1039,	-- Karsh Steelbender
+	[BEAUTY] = 1037,	-- Beauty
+	[OBSIDIUS] = 1036,	-- Ascendant Lord Obsidius
+}
+InstanceHelper.JournalEncounterIDs = {
+	[ROMOGG] = 105,	-- Rom'ogg Bonecrusher
+	[CORLA] = 106,	-- Corla, Herald of Twilight
+	[KARSH] = 107,	-- Karsh Steelbender
+	[BEAUTY] = 108,	-- Beauty
+	[OBSIDIUS] = 109,	-- Ascendant Lord Obsidius
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(66, {	-- Blackrock Caverns
+		gameMapID = 645,	-- Blackrock Caverns
+		journalInstanceID = 66,	-- Blackrock Caverns
 		mapID = 283,
 		coord = { 71.77, 52.98, BLACKROCK_MOUNTAIN_LEVEL2 },
 		timeline = { ADDED_4_0_3 },
@@ -416,6 +432,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(66, {
+		-- journalInstanceID = 66, gameMapID = 645,	-- Blackrock Caverns (inherited from the main declaration)
 		q(35348),	-- Blackrock Caverns Reward Quest
 		q(35351),	-- Blackrock Caverns Reward Quest
 		q(35349),	-- Blackrock Caverns Bonus Reward

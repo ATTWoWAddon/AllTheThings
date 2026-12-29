@@ -519,10 +519,13 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 			}),
 		}),
 		inst_tw(63, {	-- Deadmines
+			-- journalInstanceID = 63, gameMapID = 36,	-- Inherited from Deadmines.lua
 			n(ZONE_DROPS, {
 				i(10402),	-- Blackened Defias Boots
 			}),
 			e(2613, {	-- Rhahk'Zor
+				dungeonEncounterID = 2967,	-- Rhahk'Zor
+				journalEncounterID = 2613,	-- Rhahk'Zor
 				crs = { 644 },
 				groups = {
 					i(224735),	-- Blackened Bone Necklace
@@ -534,6 +537,8 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2626, {	-- Sneed
+				dungeonEncounterID = 2968,	-- Sneed
+				journalEncounterID = 2626,	-- Sneed
 				crs = { 643 },
 				groups = {
 					i(224736),	-- Shredder Teeth
@@ -547,6 +552,8 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2628, {	-- Gilned
+				dungeonEncounterID = 2969,	-- Gilnid
+				journalEncounterID = 2628,	-- Gilnid
 				crs = { 1763 },
 				groups = {
 					i(224740),	-- Forgemasters's Faceshield
@@ -556,6 +563,8 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2629, {	-- Mr. Smite
+				dungeonEncounterID = 2970,	-- Mr. Smite
+				journalEncounterID = 2629,	-- Mr. Smite
 				crs = { 646 },
 				groups = {
 					i(224742),	-- Smite's Pistol
@@ -569,6 +578,8 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2630, {	-- Captain Greenskin
+				dungeonEncounterID = 2971,	-- Captain Greenskin
+				journalEncounterID = 2630,	-- Captain Greenskin
 				crs = { 647 },
 				groups = {
 					i(224748),	-- Captain's Tricorne
@@ -580,6 +591,8 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2631, {	-- Edwin VanCleef
+				dungeonEncounterID = 2972,	-- Edwin VanCleef
+				journalEncounterID = 2631,	-- Edwin VanCleef
 				crs = { 639 },
 				groups = {
 					i(224754),	-- Guildmaster's Leggings
@@ -591,6 +604,8 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2632, {	-- Cookie
+				dungeonEncounterID = 2986,	-- Cookie
+				journalEncounterID = 2632,	-- Cookie
 				crs = { 645 },
 				groups = {
 					i(5198),	-- Cookie's Stirring Rod
@@ -603,6 +618,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 			}),
 		}),
 		inst_tw(230, {	-- Dire Maul - Capital Gardens
+			-- journalInstanceID = 230, gameMapID = 429,	-- Inherited from Dire Maul.lua
 			e(406, {	-- Tendris Warpwood
 				crs = { 11489 },	-- Tendris Warpwood
 				groups = {
@@ -663,52 +679,57 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 			}),
 		}),
 		inst_tw(1276, {	-- Dire Maul - Warpwood Quarter
-			e(404, {	-- Lethtendris
-				crs = { 14327 },	-- Lethtendris
-				groups = {
-					i(18302),	-- Band of Vigor
-					i(18325),	-- Felhide Cap
-					i(18301),	-- Lethtendris' Wand
-					i(18311),	-- Quel'dorei Channeling Rod
-				},
-			}),
-			e(403, {	-- Hydrospawn
-				crs = { 13280 },	-- Hydrospawn
-				groups = {
-					i(18305),	-- Breakwater Legguards
-					i(18307),	-- Riptide Shoes
-					i(18317),	-- Tempest Talisman
-					i(18322),	-- Waterspout Boots
-					i(18324),	-- Waveslicer
-				},
-			}),
-			e(402, {	-- Zevrim Thornhoof
-				crs = { 11490 },	-- Zevrim Thornhoof
-				groups = {
-					i(18308),	-- Clever Hat
-					i(18319),	-- Fervent Helm
-					i(18306),	-- Gloves of Shadowy Mist
-					i(18313),	-- Helm of Awareness
-					i(18315),	-- Ring of Demonic Potency
-					i(18323),	-- Satyr's Bow
-				},
-			}),
-			e(405, {	-- Alzzin the Wildshaper
-				crs = { 11492 },	-- Alzzin the Wildshaper
-				groups = {
-					i(18321),	-- Energetic Rod
-					i(18312),	-- Energized Chestplate
-					i(18310),	-- Fiendish Machete
-					i(18309),	-- Gloves of Restoration
-					i(18318),	-- Merciful Greaves
-					i(18326),	-- Razor Gauntlets
-					i(18314),	-- Ring of Demonic Guile
-					i(18328),	-- Shadewood Cloak
-					i(18327),	-- Whipvine Cord
-				},
-			}),
+			gameMapID = 429,	-- Dire Maul - Warpwood Quarter
+			journalInstanceID = 1276,	-- Dire Maul - Warpwood Quarter
+			groups = {
+				e(404, {	-- Lethtendris
+					crs = { 14327 },	-- Lethtendris
+					groups = {
+						i(18302),	-- Band of Vigor
+						i(18325),	-- Felhide Cap
+						i(18301),	-- Lethtendris' Wand
+						i(18311),	-- Quel'dorei Channeling Rod
+					},
+				}),
+				e(403, {	-- Hydrospawn
+					crs = { 13280 },	-- Hydrospawn
+					groups = {
+						i(18305),	-- Breakwater Legguards
+						i(18307),	-- Riptide Shoes
+						i(18317),	-- Tempest Talisman
+						i(18322),	-- Waterspout Boots
+						i(18324),	-- Waveslicer
+					},
+				}),
+				e(402, {	-- Zevrim Thornhoof
+					crs = { 11490 },	-- Zevrim Thornhoof
+					groups = {
+						i(18308),	-- Clever Hat
+						i(18319),	-- Fervent Helm
+						i(18306),	-- Gloves of Shadowy Mist
+						i(18313),	-- Helm of Awareness
+						i(18315),	-- Ring of Demonic Potency
+						i(18323),	-- Satyr's Bow
+					},
+				}),
+				e(405, {	-- Alzzin the Wildshaper
+					crs = { 11492 },	-- Alzzin the Wildshaper
+					groups = {
+						i(18321),	-- Energetic Rod
+						i(18312),	-- Energized Chestplate
+						i(18310),	-- Fiendish Machete
+						i(18309),	-- Gloves of Restoration
+						i(18318),	-- Merciful Greaves
+						i(18326),	-- Razor Gauntlets
+						i(18314),	-- Ring of Demonic Guile
+						i(18328),	-- Shadewood Cloak
+						i(18327),	-- Whipvine Cord
+					},
+				}),
+			},
 		}),
 		inst_tw(236, {	-- Stratholme - Main Gate
+			-- journalInstanceID = 236, gameMapID = 329,	-- Inherited from Stratholme.lua
 			e(443, {	-- Hearthsinger Forresten
 				crs = { 10558 },	-- Hearthsinger Forresten
 				groups = {
@@ -730,6 +751,8 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(2633, {	-- Postmaster Malown
+				dungeonEncounterID = 1885,	-- Postmaster Malown
+				journalEncounterID = 2633,	-- Postmaster Malown
 				crs = { 11143 },	-- Postmaster Malown
 				groups = {
 					i(232905),	-- Malown's Slam
@@ -751,6 +774,8 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(749, {	-- Commander Malor
+				dungeonEncounterID = 476,	-- Commander Malor
+				journalEncounterID = 749,	-- Commander Malor
 				crs = { 11032 },	-- Commander Malor
 				groups = {
 					i(22403),	-- Nacreous Shell Necklace
@@ -796,87 +821,92 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 			}),
 		}),
 		inst_tw(1292, {	-- Stratholme - Service Entrance
-			e(451, {	-- Baroness Anastari
-				crs = { 10436 },	-- Baroness Anastari
-				groups = {
-					i(18728),	-- Anastari Heirloom
-					i(13534),	-- Banshee Finger
-					i(13539),	-- Banshee's Touch
-					i(13537),	-- Chillhide Bracers
-					i(13535),	-- Coldtouch Phantom Wraps
-					i(18729),	-- Screeching Bow
-					i(18730),	-- Shadowy Laced Handwraps
-					i(13538),	-- Windshrieker Pauldrons
-				},
-			}),
-			e(452, {	-- Nerub'enkan
-				crs = { 10437 },	-- Nerub'enkan
-				groups = {
-					i(13533),	-- Acid-Etched Pauldrons
-					i(18738),	-- Carapace Spine Crossbow
-					i(18739),	-- Chitinous Plate Legguards
-					i(13531),	-- Crypt Stalker Leggings
-					i(13532),	-- Darkspinner Claws
-					i(13530),	-- Fangdrip Runners
-					i(13529),	-- Husk of Nerub'enkan
-					i(18740),	-- Thuzadin Sash
-				},
-			}),
-			e(453, {	-- Maleki the Pallid
-				crs = { 10438 },	-- Maleki the Pallid
-				groups = {
-					i(18737),	-- Bone Slicing Hatchet
-					i(13525),	-- Darkbind Fingers
-					i(13526),	-- Flamescarred Girdle
-					i(13527),	-- Lavawalker Greaves
-					i(18735),	-- Maleki's Footwraps
-					i(18734),	-- Pale Moon Cloak
-					i(13524),	-- Skull of Burning Shadows
-					i(13528),	-- Twilight Void Bracers
-				},
-			}),
-			e(454, {	-- Magistrate Barthilas
-				crs = { 10435 },	-- Magistrate Barthilas
-				groups = {
-					i(18727),	-- Crimson Felt Hat
-					i(18722),	-- Death Grips
-					i(18726),	-- Magistrate's Cuffs
-					i(18725),	-- Peacemaker
-					i(13376),	-- Royal Tribunal Cloak
-				},
-			}),
-			e(455, {	-- Ramstein the Gorger
-				crs = { 10439 },	-- Ramstein the Gorger
-				groups = {
-					i(18723),	-- Animated Chain Necklace
-					i(13373),	-- Band of Flesh
-					i(13375),	-- Crest of Retribution
-					i(13515),	-- Ramstein's Lightning Bolts
-					i(13372),	-- Slavedriver's Cane
-					i(13374),	-- Soulstealer Mantle
-				},
-			}),
-			e(456, {	-- Lord Aurius Rivendare
-				crs = { 45412 },	-- Lord Aurius Rivendare
-				groups = {
-					i(13335),	-- Rivendare's Deathcharger (MOUNT!)
-					i(13368),	-- Bonescraper
-					i(13340),	-- Cape of the Black Baron
-					i(13344),	-- Dracorian Gauntlets
-					i(22410),	-- Gauntlets of Deftness
-					i(22411),	-- Helm of the Executioner
-					i(22408),	-- Ritssyn's Wand of Bad Mojo
-					i(13346),	-- Robes of the Exalted
-					i(13505),	-- Runeblade of Baron Rivendare
-					i(13349),	-- Scepter of the Unholy
-					i(13345),	-- Seal of Rivendare
-					i(13361),	-- Skullforge Reaver
-					i(22412),	-- Thuzadin Mantle
-					i(22409),	-- Tunic of the Crescent Moon
-				},
-			}),
+			gameMapID = 329,	-- Stratholme - Service Entrance
+			journalInstanceID = 1292,	-- Stratholme - Service Entrance
+			groups = {
+				e(451, {	-- Baroness Anastari
+					crs = { 10436 },	-- Baroness Anastari
+					groups = {
+						i(18728),	-- Anastari Heirloom
+						i(13534),	-- Banshee Finger
+						i(13539),	-- Banshee's Touch
+						i(13537),	-- Chillhide Bracers
+						i(13535),	-- Coldtouch Phantom Wraps
+						i(18729),	-- Screeching Bow
+						i(18730),	-- Shadowy Laced Handwraps
+						i(13538),	-- Windshrieker Pauldrons
+					},
+				}),
+				e(452, {	-- Nerub'enkan
+					crs = { 10437 },	-- Nerub'enkan
+					groups = {
+						i(13533),	-- Acid-Etched Pauldrons
+						i(18738),	-- Carapace Spine Crossbow
+						i(18739),	-- Chitinous Plate Legguards
+						i(13531),	-- Crypt Stalker Leggings
+						i(13532),	-- Darkspinner Claws
+						i(13530),	-- Fangdrip Runners
+						i(13529),	-- Husk of Nerub'enkan
+						i(18740),	-- Thuzadin Sash
+					},
+				}),
+				e(453, {	-- Maleki the Pallid
+					crs = { 10438 },	-- Maleki the Pallid
+					groups = {
+						i(18737),	-- Bone Slicing Hatchet
+						i(13525),	-- Darkbind Fingers
+						i(13526),	-- Flamescarred Girdle
+						i(13527),	-- Lavawalker Greaves
+						i(18735),	-- Maleki's Footwraps
+						i(18734),	-- Pale Moon Cloak
+						i(13524),	-- Skull of Burning Shadows
+						i(13528),	-- Twilight Void Bracers
+					},
+				}),
+				e(454, {	-- Magistrate Barthilas
+					crs = { 10435 },	-- Magistrate Barthilas
+					groups = {
+						i(18727),	-- Crimson Felt Hat
+						i(18722),	-- Death Grips
+						i(18726),	-- Magistrate's Cuffs
+						i(18725),	-- Peacemaker
+						i(13376),	-- Royal Tribunal Cloak
+					},
+				}),
+				e(455, {	-- Ramstein the Gorger
+					crs = { 10439 },	-- Ramstein the Gorger
+					groups = {
+						i(18723),	-- Animated Chain Necklace
+						i(13373),	-- Band of Flesh
+						i(13375),	-- Crest of Retribution
+						i(13515),	-- Ramstein's Lightning Bolts
+						i(13372),	-- Slavedriver's Cane
+						i(13374),	-- Soulstealer Mantle
+					},
+				}),
+				e(456, {	-- Lord Aurius Rivendare
+					crs = { 45412 },	-- Lord Aurius Rivendare
+					groups = {
+						i(13335),	-- Rivendare's Deathcharger (MOUNT!)
+						i(13368),	-- Bonescraper
+						i(13340),	-- Cape of the Black Baron
+						i(13344),	-- Dracorian Gauntlets
+						i(22410),	-- Gauntlets of Deftness
+						i(22411),	-- Helm of the Executioner
+						i(22408),	-- Ritssyn's Wand of Bad Mojo
+						i(13346),	-- Robes of the Exalted
+						i(13505),	-- Runeblade of Baron Rivendare
+						i(13349),	-- Scepter of the Unholy
+						i(13345),	-- Seal of Rivendare
+						i(13361),	-- Skullforge Reaver
+						i(22412),	-- Thuzadin Mantle
+						i(22409),	-- Tunic of the Crescent Moon
+					},
+				}),
+			},
 		}),
 		inst_tw(241, {	-- Zul'Farrak
+			-- journalInstanceID = 241, gameMapID = 209,	-- Inherited from Zul'Farrak.lua
 			e(485, {	-- Theka the Martyr
 				crs = { 7272 },	-- Theka the Martyr
 				groups = {
@@ -884,6 +914,8 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 				},
 			}),
 			e(482, {	-- Hydromancer Velratha
+				dungeonEncounterID = 593,	-- Hydromancer Velratha
+				journalEncounterID = 482,	-- Hydromancer Velratha
 				crs = { 7795 },	-- Hydromancer Velratha
 				groups = {
 					i(9243),	-- Shriveled Troll Heart
@@ -1246,6 +1278,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 			}),
 		}),
 		inst_tw(751, {	-- The Black Temple
+			-- journalInstanceID = 751, gameMapID = 564,	-- Inherited from 7 The Black Temple.lua
 			isRaid = true,
 			timeline = { ADDED_7_2_5 },
 			groups = {
@@ -1413,6 +1446,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 			},
 		}),
 		inst_tw(249, {	-- Magisters' Terrace
+			-- journalInstanceID = 249, gameMapID = 585,	-- Inherited from Magisters' Terrace.lua
 			n(COMMON_BOSS_DROPS, {
 				i(35275, {	-- Orb of Sin'dorei (TOY!)
 					crs = {
@@ -1495,6 +1529,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 			}),
 		}),
 		inst_tw(250, {	-- Mana Tombs
+			-- journalInstanceID = 250, gameMapID = 557,	-- Inherited from Mana Tombs.lua
 			n(COMMON_BOSS_DROPS, {
 				i(225678, { timeline = { ADDED_11_0_5 } }),	-- Spare Key to Shaffar's Stasis Chamber
 			}),
@@ -1533,6 +1568,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 				},
 			}),
 			e(536, {	-- Yor
+				_drop = { "dungeonEncounterID" },	-- The battle is specific to Heroic.
 				description =
 					-- #if AFTER 11.0.5
 					"Requires one of two keys unlocked via a quest chain in Blades Edge or a conjured one rarely dropped from Mana Tombs bosses to open.",
@@ -1546,7 +1582,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 					{ "i", 225678, 1 },	-- Spare Key to Shaffar's Stasis Chamber
 					-- #endif
 				},
-				creatureID = 22927,
+				creatureID = 22930,	-- Yor
 				groups = {
 					i(127422),	-- Mistshroud Tunic
 					i(127421),	-- Skystalker's Tunic
@@ -1587,6 +1623,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 			}),
 		}),
 		inst_tw(254, {	-- The Arcatraz
+			-- journalInstanceID = 254, gameMapID = 552,	-- Inherited from The Arcatraz.lua
 			timeline = { REMOVED_9_1_5 },
 			groups = {
 				e(548, {	-- Zereketh the Unbound
@@ -1643,6 +1680,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 			},
 		}),
 		inst_tw(255, with({ timeline = { ADDED_6_2_2, REMOVED_9_1_5 }},{	-- The Black Morass
+			-- journalInstanceID = 255, gameMapID = 269,	-- Inherited from The Black Morass.lua
 			e(552, {	-- Chrono Lord Deja
 				creatureID = 17879,
 				groups = {
@@ -1706,6 +1744,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 			}),
 		})),
 		inst_tw(256, {	-- The Blood Furnace
+			-- journalInstanceID = 256, gameMapID = 542,	-- Inherited from The Blood Furnace.lua
 			timeline = { ADDED_9_1_5 },
 			groups = {
 				e(555, {	-- The Maker
@@ -1764,6 +1803,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 			},
 		}),
 		inst_tw(257, {	-- The Botanica
+			-- journalInstanceID = 257, gameMapID = 553,	-- Inherited from The Botanica.lua
 			timeline = { ADDED_9_1_5 },
 			groups = {
 				e(558, {	-- Commander Sarannis
@@ -1830,6 +1870,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 			},
 		}),
 		inst_tw(259, {	-- The Shattered Halls
+			-- journalInstanceID = 259, gameMapID = 540,	-- Inherited from The Shattered Halls.lua
 			e(566, {	-- Grand Warlock Nethekurse
 				creatureID = 16807,
 				groups = {
@@ -1882,6 +1923,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 			}),
 		}),
 		inst_tw(260, {	-- The Slave Pens
+			-- journalInstanceID = 260, gameMapID = 547,	-- Inherited from The Slave Pens.lua
 			timeline = { REMOVED_9_1_5 },
 			groups = {
 				e(570, {	-- Mennu the Betrayer
@@ -1939,6 +1981,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 			},
 		}),
 		inst_tw(262, {	-- The Underbog
+			-- journalInstanceID = 262, gameMapID = 546,	-- Inherited from The Underbog.lua
 			timeline = { ADDED_9_1_5 },
 			groups = {
 				e(576, {	-- Hungarfen
@@ -2358,6 +2401,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 			}),
 		}),
 		inst_tw(759, {	-- Ulduar
+			-- journalInstanceID = 759, gameMapID = 603,	-- Inherited from 5 Ulduar.lua
 			isRaid = true,
 			timeline = { ADDED_7_3_5 },
 			groups = {
@@ -2851,6 +2895,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 			},
 		}),
 		inst_tw(271, {	-- Ahn'kahet: The Old Kingdom
+			-- journalInstanceID = 271, gameMapID = 619,	-- Inherited from Ahn'kahet The Old Kingdom.lua
 			timeline = { REMOVED_9_1_5 },
 			groups = {
 				cr(29309, e(580, {	-- Elder Nadox
@@ -2873,15 +2918,18 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 					i(127612),	-- Gloves of the Blood Prince
 				})),
 				cr(30258, e(583, {	-- Amanitar
-					i(127643),	-- Amanitar Skullbow
-					i(127644),	-- Amulet of the Spell Flinger
-					i(127613),	-- Mantle of Echoing Bats
-					i(127617),	-- Spored Tendrils Spaulders
-					i(127646),	-- Silken Bridge Handwraps
-					i(127635),	-- Web Winder Gloves
-					i(127614),	-- Pyramid Embossed Belt
-					i(127645),	-- Legguards of Swarming Attacks
-					i(127615),	-- Volazj's Sabatons
+					_drop = { "dungeonEncounterID" },	-- The battle is specific to Heroic.
+					groups = {
+						i(127643),	-- Amanitar Skullbow
+						i(127644),	-- Amulet of the Spell Flinger
+						i(127613),	-- Mantle of Echoing Bats
+						i(127617),	-- Spored Tendrils Spaulders
+						i(127646),	-- Silken Bridge Handwraps
+						i(127635),	-- Web Winder Gloves
+						i(127614),	-- Pyramid Embossed Belt
+						i(127645),	-- Legguards of Swarming Attacks
+						i(127615),	-- Volazj's Sabatons
+					},
 				})),
 				cr(29310, e(582, {	-- Jedoga Shadowseeker
 					i(127640),	-- Edge of Oblivion
@@ -2907,6 +2955,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 			},
 		}),
 		inst_tw(272, {	-- Azjol-Nerub
+			-- journalInstanceID = 272, gameMapID = 601,	-- Inherited from Azjol-Nerub.lua
 			timeline = { ADDED_9_1_5 },
 			groups = {
 				cr(28684, e(585, {	-- Krik'thir the Gatewatcher
@@ -2945,6 +2994,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 			},
 		}),
 		inst_tw(274, {	-- Gundrak
+			-- journalInstanceID = 274, gameMapID = 604,	-- Inherited from Gundrak.lua
 			cr(29304, e(592, {	-- Slad'ran
 				i(127527),	-- Witch Doctor's Wildstaff
 				i(127538),	-- Wand of Sseratus
@@ -2977,10 +3027,13 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 				i(127554),	-- Hemorrhaging Circle
 			})),
 			cr(29932, e(595, {	-- Eck the Ferocious
-				i(127565),	-- Helmet of the Shrine
-				i(127564),	-- Engraved Chestplate of Eck
-				i(127567),	-- Leggings of the Ruins Dweller
-				i(127566),	-- Gorloc Muddy Footwraps
+				_drop = { "dungeonEncounterID" },	-- The battle is specific to Heroic.
+				groups = {
+					i(127565),	-- Helmet of the Shrine
+					i(127564),	-- Engraved Chestplate of Eck
+					i(127567),	-- Leggings of the Ruins Dweller
+					i(127566),	-- Gorloc Muddy Footwraps
+				},
 			})),
 			cr(29306, e(596, {	-- Gal'darah
 				i(127563),	-- Amulet of the Stampede
@@ -2998,6 +3051,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 			})),
 		}),
 		inst_tw(275, {	-- Halls of Lightning
+			-- journalInstanceID = 275, gameMapID = 602,	-- Inherited from Halls of Lightning.lua
 			cr(28586, e(597, {	-- General Bjarngrim
 				i(127504),	-- Iron Dwarf Smith Pauldrons
 				i(127506),	-- Traditionally Dyed Handguards
@@ -3032,6 +3086,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 			})),
 		}),
 		inst_tw(278, {	-- Pit of Saron
+			-- journalInstanceID = 278, gameMapID = 658,	-- Inherited from Pit of Saron.lua
 			timeline = { REMOVED_9_1_5 },
 			groups = {
 				cr(36494, e(608, {	-- Forgemaster Garfrost
@@ -3068,6 +3123,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 			},
 		}),
 		inst_tw(280, {	-- The Forge of Souls
+			-- journalInstanceID = 280, gameMapID = 632,	-- Inherited from The Forge of Souls.lua
 			timeline = { ADDED_9_1_5 },
 			groups = {
 				cr(36497, e(615, {	-- Bronjahm
@@ -3114,7 +3170,8 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 			},
 		}),
 		inst_tw(281, {	-- The Nexus
-			a(cr(26798, e(833, {	-- Commander Stoutbeard
+			-- journalInstanceID = 281, gameMapID = 576,	-- Inherited from The Nexus.lua
+			a(cr(26798, e(833, {	-- Commander Kolurg
 				i(127568),	-- Glacier Sharpened Vileblade [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
 				i(127603),	-- Cloak of the Enemy [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
 				i(127600),	-- Rippling Azure Cloak [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
@@ -3125,7 +3182,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 				i(127570),	-- Band of Glittering Permafrost [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
 				i(127594),	-- Sphere of Red Dragon's Blood [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
 			}))),
-			h(cr(26796, e(617, {	-- Commander Kolurg
+			h(cr(26796, e(617, {	-- Commander Stoutbeard
 				i(127568),	-- Glacier Sharpened Vileblade [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
 				i(127603),	-- Cloak of the Enemy [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
 				i(127600),	-- Rippling Azure Cloak [DJ Shows Ormorok, but it's actually Commanders; WoWHead 2019-07-24]
@@ -3176,6 +3233,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 			})),
 		}),
 		inst_tw(285, {	-- Utgarde Keep
+			-- journalInstanceID = 285, gameMapID = 574,	-- Inherited from Utgarde Keep.lua
 			timeline = { ADDED_9_1_5 },
 			groups = {
 				cr(23953, e(638, {	-- Prince Keleseth <The San'layn>
@@ -3218,6 +3276,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 			},
 		}),
 		inst_tw(286, {	-- Utgarde Pinnacle
+			-- journalInstanceID = 286, gameMapID = 575,	-- Inherited from Utgarde Pinnacle.lua
 			timeline = { REMOVED_9_1_5 },
 			groups = {
 				cr(26668, e(641, {	-- Svala Sorrowgrave
@@ -3630,6 +3689,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 			}),
 		}),
 		inst_tw(78, {	-- Firelands
+			-- journalInstanceID = 78, gameMapID = 720,	-- Inherited from 5 Firelands.lua
 			isRaid = true,
 			timeline = { ADDED_8_2_5 },
 			groups = {
@@ -3895,6 +3955,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 			},
 		}),
 		inst_tw(66, {	-- Blackrock Caverns
+			-- journalInstanceID = 66, gameMapID = 645,	-- Inherited from Blackrock Caverns.lua
 			timeline = { ADDED_9_1_5 },
 			groups = {
 				cr(39665, e(105, {	-- Rom'ogg Bonecrusher
@@ -3942,6 +4003,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 			},
 		}),
 		inst_tw(184, {	-- End Time
+			-- journalInstanceID = 184, gameMapID = 938,	-- Inherited from End Time.lua
 			n(COMMON_BOSS_DROPS, {
 				crs = {
 					54431,	-- Echo of Baine
@@ -4004,6 +4066,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 			})),
 		}),
 		inst_tw(71, {	-- Grim Batol
+			-- journalInstanceID = 71, gameMapID = 670,	-- Inherited from Grim Batol.lua
 			timeline = { REMOVED_9_1_5 },
 			groups = {
 				cr(39625, e(131, {	-- General Umbriss
@@ -4049,6 +4112,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 			},
 		}),
 		inst_tw(69, {	-- Lost City of the Tol'vir
+			-- journalInstanceID = 69, gameMapID = 755,	-- Inherited from Lost City of the Tol'vir.lua
 			e(117, {	-- General Husam
 				crs = { 44577 },	-- General Husam
 				groups = {
@@ -4106,6 +4170,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 			}),
 		}),
 		inst_tw(67, {	-- The Stonecore
+			-- journalInstanceID = 67, gameMapID = 725,	-- Inherited from The Stonecore.lua
 			cr(43438, e(110, {	-- Corborus
 				i(133375),	-- Crackling Geode Mace
 				i(133207),	-- Fist of Pained Senses
@@ -4149,6 +4214,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 			})),
 		}),
 		inst_tw(68, {	-- The Vortex Pinnacle
+			-- journalInstanceID = 68, gameMapID = 657,	-- Inherited from The Vortex Pinnacle.lua
 			cr(43878, e(114, {	-- Grand Vizier Ertan
 				i(133233),	-- Biting Wind
 				i(133234),	-- Headcover of Fog
@@ -4186,6 +4252,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 			})),
 		}),
 		inst_tw(65, {	-- Throne of the Tides
+			-- journalInstanceID = 65, gameMapID = 643,	-- Inherited from Throne of the Tides.lua
 			cr(40586, e(101, {	-- Lady Naz'jar
 				i(133179),	-- Lightning Whelk Axe
 				i(133367),	-- Barnacled Shell Buckler
@@ -4239,15 +4306,15 @@ AddInstancesToRotation(EXPANSION.CATA, {
 
 	-- Dungeons
 	184,	-- End Time
-	 69,	-- Lost City of the Tol'vir
-	 67,	-- The Stonecore
-	 68,	-- The Vortex Pinnacle
-	 65,	-- Throne of the Tides
+	69,	-- Lost City of the Tol'vir
+	67,	-- The Stonecore
+	68,	-- The Vortex Pinnacle
+	65,	-- Throne of the Tides
 
 	-- #if AFTER 9.1.5
-	 66,	-- Blackrock Caverns
+	66,	-- Blackrock Caverns
 	-- #else
-	 71,	-- Grim Batol
+	71,	-- Grim Batol
 	-- #endif
 });
 
@@ -4395,6 +4462,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_MISTS_O
 			}),
 		}),
 		inst_tw(303, {	-- Gate of the Setting Sun
+			-- journalInstanceID = 303, gameMapID = 962,	-- Inherited from Gate of the Setting Sun.lua
 			e(655, {	-- Saboteur Kip'tilak
 				crs = { 56906 },	-- Saboteur Kip'tilak
 				sym = {{"select", "modItemID",
@@ -4443,6 +4511,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_MISTS_O
 			}),
 		}),
 		inst_tw(321, {	-- Mogu'shan Palace
+			-- journalInstanceID = 321, gameMapID = 994,	-- Inherited from Mogu'shan Palace.lua
 			e(708, {	-- Trial of the King (Ming the Cunning; 61442 Kuai the Brute, 61445 Haiyan the Unstoppable)
 				crs = {
 					61445,	-- Haiyan the Unstoppable
@@ -4485,6 +4554,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_MISTS_O
 			}),
 		}),
 		inst_tw(246, {	-- Scholomance
+			-- journalInstanceID = 246, gameMapID = 1007,	-- Inherited from Scholomance.lua
 			timeline = { ADDED_9_1_5 },
 			groups = {
 				e(659,   {	-- Instructor Chillheart
@@ -4555,6 +4625,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_MISTS_O
 			},
 		}),
 		inst_tw(312, {	-- Shado-Pan Monastery
+			-- journalInstanceID = 312, gameMapID = 959,	-- Inherited from Shado-Pan Monastery.lua
 			e(673, {	-- Gu Cloudstrike
 				crs = { 56747 },	-- Gu Cloudstrike
 				sym = {{"select", "modItemID",
@@ -4603,6 +4674,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_MISTS_O
 			}),
 		}),
 		inst_tw(324, {	-- Siege of Niuzao Temple
+			-- journalInstanceID = 324, gameMapID = 1011,	-- Inherited from Siege of Niuzao Temple.lua
 			timeline = { REMOVED_9_1_5 },
 			groups = {
 				e(693, {	-- Vizier Jin'bak
@@ -4654,6 +4726,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_MISTS_O
 			},
 		}),
 		inst_tw(302, {	-- Stormstout Brewery
+			-- journalInstanceID = 302, gameMapID = 961,	-- Inherited from Stormstout Brewery.lua
 			e(668, {	-- Ook-Ook
 				crs = { 56637 },	-- Ook-Ook
 				sym = {{"select", "modItemID",
@@ -4691,6 +4764,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_MISTS_O
 			}),
 		}),
 		inst_tw(313, {	-- Temple of the Jade Serpent
+			-- journalInstanceID = 313, gameMapID = 960,	-- Inherited from Temple of the Jade Serpent.lua
 			e(672, {	-- Wise Mari
 				crs = { 56448 },	-- Wise Mari
 				sym = {{"select", "modItemID",
@@ -5108,12 +5182,14 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 			}),
 		}),
 		inst_tw_wod(547, {	-- Auchindoun
+			-- journalInstanceID = 547, gameMapID = 1182,	-- Inherited from Auchindoun.lua
 			e(1185, { cr = 75839 }),	-- Vigilant Kaathar
 			e(1186, { cr = 76177 }),	-- Soulbinder Nyami
 			e(1216, { cr = 75927 }),	-- Azzakel
 			e(1225, { cr = 77734 }),	-- Teron'gor
 		}),
 		inst_tw_wod(385, {	-- Bloodmaul Slag Mines
+			-- journalInstanceID = 385, gameMapID = 1175,	-- Inherited from Bloodmaul Slag Mines.lua
 			e(888, {	-- Slave Watcher Crushto
 				cr = 74787,	-- Slave Watcher Crushto
 			}),
@@ -5131,6 +5207,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 			}),
 		}),
 		inst_tw_wod(536, {	-- Grimrail Depot
+			-- journalInstanceID = 536, gameMapID = 1208,	-- Inherited from Grimrail Depot.lua
 			timeline = { ADDED_9_1_5 },
 			groups = {
 				e(1138, {	-- Rocketspark and Borka
@@ -5151,6 +5228,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 			},
 		}),
 		inst_tw_wod(558, {	-- Iron Docks
+			-- journalInstanceID = 558, gameMapID = 1195,	-- Inherited from Iron Docks.lua
 			timeline = { REMOVED_9_1_5 },
 			groups = {
 				e(1235, {	-- Fleshrender Nok'gar
@@ -5179,18 +5257,21 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 			},
 		}),
 		inst_tw_wod(537, {	-- Shadowmoon Burial Grounds
+			-- journalInstanceID = 537, gameMapID = 1176,	-- Inherited from Shadowmoon Burial Grounds.lua
 			e(1139, { cr = 75509 }),	-- Sadana Bloodfury
 			e(1168, { cr = 75829 }),	-- Nhallish
 			e(1140, { cr = 75452 }),	-- Bonemaw
 			e(1160, { cr = 76407 }),	-- Ner'zhul
 		}),
 		inst_tw_wod(476, {	-- Skyreach
+			-- journalInstanceID = 476, gameMapID = 1209,	-- Inherited from Skyreach.lua
 			e(965, { cr = 75964 }),	-- Ranjit
 			e(966, { cr = 76141 }),	-- Araknath
 			e(967, { cr = 76143 }),	-- Rukhran
 			e(968, { cr = 76266 }),	-- High Sage Viryx
 		}),
 		inst_tw_wod(556, {	-- The Everbloom
+			-- journalInstanceID = 556, gameMapID = 1279,	-- Inherited from The Everbloom.lua
 			e(1214, {	-- Witherbark
 				cr = 81522,	-- Witherbark
 			}),
@@ -5489,6 +5570,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 			}),
 		}),
 		inst_tw(740, {	-- Black Rook Hold
+			-- journalInstanceID = 740, gameMapID = 1501,	-- Inherited from Black Rook Hold.lua
 			e(1518, {	-- Amalgam of Souls
 				crs = { 98542 },	-- Amalgam of Souls
 				sym = {{"select", "modItemID",
@@ -5556,6 +5638,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 			}),
 		}),
 		inst_tw(800, {	-- Court of Stars
+			-- journalInstanceID = 800, gameMapID = 1571,	-- Inherited from Court of Stars.lua
 			e(1718, {	-- Patrol Captain Gerdo
 				crs = { 104215 },	-- Patrol Captain Gerdo
 				sym = {{"select", "modItemID",
@@ -5608,6 +5691,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 			}),
 		}),
 		inst_tw(762, {	-- Darkheart Thicket
+			-- journalInstanceID = 762, gameMapID = 1466,	-- Inherited from Darkheart Thicket.lua
 			e(1654, {	-- Archdruid Glaidalis
 				crs = { 96512 },	-- Archdruid Glaidalis
 				sym = {{"select", "modItemID",
@@ -5675,6 +5759,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 			}),
 		}),
 		inst_tw(716, {	-- Eye of Azshara
+			-- journalInstanceID = 716, gameMapID = 1456,	-- Inherited from Eye of Azshara.lua
 			e(1480, {	-- Warlord Parjesh
 				crs = { 91784 },	-- Warlord Parjesh
 				sym = {{"select", "modItemID",
@@ -5749,6 +5834,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 			}),
 		}),
 		inst_tw(767, {	-- Neltharion's Lair
+			-- journalInstanceID = 767, gameMapID = 1458,	-- Inherited from Neltharion's Lair.lua
 			e(1662, {	-- Rokmora
 				crs = { 91003 },	-- Rokmora
 				sym = {{"select", "modItemID",
@@ -5812,6 +5898,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 			}),
 		}),
 		inst_tw(707, {	-- Vault of the Wardens
+			-- journalInstanceID = 707, gameMapID = 1493,	-- Inherited from Vault of the Wardens.lua
 			e(1467, {	-- Tirathon Saltheril
 				crs = { 95885 },	-- Tirathon Saltheril
 				sym = {{"select", "modItemID",
@@ -6054,6 +6141,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_BATTLE_
 			}),
 		}),
 		inst_tw(968, {	-- Atal'Dazar
+			-- journalInstanceID = 968, gameMapID = 1763,	-- Inherited from Atal'Dazar.lua
 			e(2082, {	-- Priestess Alun'za
 				crs = { 122967 },	-- Priestess Alun'za
 				sym = {{"select", "modItemID",
@@ -6114,6 +6202,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_BATTLE_
 			}),
 		}),
 		inst_tw(1001, {	-- Freehold
+			-- journalInstanceID = 1001, gameMapID = 1754,	-- Inherited from Freehold.lua
 			e(2102, {	-- Skycap'n Kragg
 				crs = {
 					126832,	-- Skycap'n Kragg
@@ -6185,6 +6274,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_BATTLE_
 			}),
 		}),
 		inst_tw(1041, {	-- King's Rest
+			-- journalInstanceID = 1041, gameMapID = 1762,	-- Inherited from Kings Rest.lua
 			e(2165, {	-- The Golden Serpent
 				crs = { 135322 },	-- The Golden Serpent
 				sym = {{"select", "modItemID",
@@ -6248,6 +6338,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_BATTLE_
 			}),
 		}),
 		inst_tw(1036, {	-- Shrine of the Storm
+			-- journalInstanceID = 1036, gameMapID = 1864,	-- Inherited from Shrine of the Storm.lua
 			e(2153, {	-- Aqu'sirr
 				crs = {
 					134056,	-- Aqu'sirr
@@ -6307,6 +6398,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_BATTLE_
 			}),
 		}),
 		inst_tw(1030, {	-- Temple of Sethraliss
+			-- journalInstanceID = 1030, gameMapID = 1877,	-- Inherited from Temple of Sethraliss.lua
 			e(2142, {	-- Adderis and Aspix
 				crs = {
 					133379,	-- Adderis
@@ -6370,6 +6462,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_BATTLE_
 			}),
 		}),
 		inst_tw(1021, {	-- Waycrest Manor
+			-- journalInstanceID = 1021, gameMapID = 1862,	-- Inherited from Waycrest Manor.lua
 			e(2125, {	-- Heartsbane Triad
 				crs = {
 					131825,	-- Sister Briar
@@ -6591,6 +6684,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_SHADOWL
 			}),
 		}),
 		inst_tw(1188, {	-- De Other Side
+			-- journalInstanceID = 1188, gameMapID = 2291,	-- Inherited from De Other Side.lua
 			e(2408, {	-- Hakkar the Soulflayer
 				crs = { 164558 },	-- Hakkar the Soulflayer
 				sym = {{"select", "itemID",
@@ -6646,6 +6740,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_SHADOWL
 			}),
 		}),
 		inst_tw(1185, {	-- Halls of Atonement
+			-- journalInstanceID = 1185, gameMapID = 2287,	-- Inherited from Halls of Atonement.lua
 			e(2406, {	-- Halkias
 				crs = { 165408 },	-- Halkias
 				sym = {{"select", "itemID",
@@ -6692,6 +6787,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_SHADOWL
 			}),
 		}),
 		inst_tw(1183, {	-- Plaguefall
+			-- journalInstanceID = 1183, gameMapID = 2289,	-- Inherited from Plaguefall.lua
 			e(2419, {	-- Globgrog
 				crs = { 164255 },	-- Globgrog
 				sym = {{"select", "itemID",
@@ -6740,6 +6836,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_SHADOWL
 			}),
 		}),
 		inst_tw(1189, {	-- Sanguine Depths
+			-- journalInstanceID = 1189, gameMapID = 2284,	-- Inherited from Sanguine Depths.lua
 			e(2388, {	-- Kryxis the Voracious
 				crs = { 162100 },	-- Kryxis the Voracious
 				sym = {{"select", "itemID",
@@ -6793,6 +6890,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_SHADOWL
 			}),
 		}),
 		inst_tw(1186, {	-- Spires of Ascension
+			-- journalInstanceID = 1186, gameMapID = 2285,	-- Inherited from Spires of Ascension.lua
 			e(2399, {	-- Kin-Tara
 				crs = {
 					163077,	-- Azules
@@ -6845,6 +6943,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_SHADOWL
 			}),
 		}),
 		inst_tw(1182, {	-- The Necrotic Wake
+			-- journalInstanceID = 1182, gameMapID = 2286,	-- Inherited from The Necrotic Wake.lua
 			e(2395, {	-- Blightbone
 				crs = { 162691 },	-- Blightbone
 				sym = {{"select", "itemID",
@@ -7074,6 +7173,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 			}),
 		}),
 		inst_tw(1201, {	-- Algeth'ar Academy
+			-- journalInstanceID = 1201, gameMapID = 2526,	-- Inherited from Algeth'ar Academy.lua
 			e(2509, {	-- Vexamus
 					crs = {
 						189668,	-- Professor Maxdormu
@@ -7126,6 +7226,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 				}),
 		}),
 		inst_tw(1196, {	-- Brackenhide Hollow
+			-- journalInstanceID = 1196, gameMapID = 2520,	-- Inherited from Brackenhide Hallow.lua
 			e(2471, {	-- Hackclaw's War-Band
 				crs = {
 					186124,	-- Gashtooth
@@ -7177,6 +7278,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 			}),
 		}),
 		inst_tw(1204, {	-- Halls of Infusion
+			-- journalInstanceID = 1204, gameMapID = 2527,	-- Inherited from Halls of Infusion.lua
 			e(2504, {	-- Watcher Irideus
 				crs = { 189719 },	-- Watcher Irideus
 				sym = {{"select", "itemID",
@@ -7224,6 +7326,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 			}),
 		}),
 		inst_tw(1199, {	-- Neltharus
+			-- journalInstanceID = 1199, gameMapID = 2519,	-- Inherited from Neltharus.lua
 			e(2490, {	-- Chargath, Bane of Scales
 				crs = { 189340 },	-- Chargath, Bane of Scales
 				sym = {{"select", "itemID",
@@ -7272,6 +7375,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 			}),
 		}),
 		inst_tw(1202, {	-- Ruby Life Pools
+			-- journalInstanceID = 1202, gameMapID = 2521,	-- Inherited from Ruby Life Pools.lua
 			e(2488, {	-- Melidrussa Chillworn
 				crs = { 188252 },	-- Melidrussa Chillworn
 				sym = {{"select", "itemID",
@@ -7316,6 +7420,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONF
 			}),
 		}),
 		inst_tw(1203, {	-- The Azure Vault
+			-- journalInstanceID = 1203, gameMapID = 2515,	-- Inherited from The Azure Vault.lua
 			e(2492, {	-- Leymor
 				crs = { 186644 },	-- Leymor
 				sym = {{"select", "itemID",

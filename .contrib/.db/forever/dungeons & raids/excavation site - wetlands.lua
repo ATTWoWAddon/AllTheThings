@@ -2,6 +2,7 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(2998, {	-- Excavation Site: Wetlands
+	gameMapID = 2998,	-- Excavation Site: Wetlands
 	lore = "Rogue Titan constructs, mist and flashing lights at a dig in the Wetlands. The Explorers' League is taking an interest.",
 	icon = [[~_.asset("excavationsite")]],
 	zoneTextAreaID = 17732,	-- Excavation Site: Wetlands
@@ -172,6 +173,7 @@ instanceroot(2998, {	-- Excavation Site: Wetlands
 			}),
 		}),
 		e(3480, {	-- Saltspine
+			dungeonEncounterID = 3480,	-- Saltspine
 			creatureID = 260322,	-- Saltspine
 			groups = {
 				i(273023),	-- Saltscale Girdle
@@ -180,6 +182,7 @@ instanceroot(2998, {	-- Excavation Site: Wetlands
 			},
 		}),
 		e(3481, {	-- Shadetooth
+			dungeonEncounterID = 3481,	-- Shadetooth
 			creatureID = 260325,	-- Shadetooth
 			groups = {
 				i(273025),	-- Raptorclaw Greaves
@@ -189,12 +192,14 @@ instanceroot(2998, {	-- Excavation Site: Wetlands
 			},
 		}),
 		e(3644, {	-- Highland Horror
+			dungeonEncounterID = 3644,	-- Highland Horror
 			creatureID = 260808,	-- Highland Horror
 			groups = {
 				i(270180),	-- Horrible Rootcore
 			},
 		}),
 		e(3482, {	-- Relic Guardian
+			dungeonEncounterID = 3482,	-- Relic Guardian
 			creatureID = 260326,	-- Relic Guardian
 			groups = {
 				i(273029),	-- Golemsight Long Gun

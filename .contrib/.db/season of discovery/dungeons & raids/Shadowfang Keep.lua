@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(64, {	-- Shadowfang Keep
+	gameMapID = 33,	-- Shadowfang Keep
 	lore = "During the Third War, the wizards of the Kirin Tor battled against the undead armies of the Scourge. When the wizards of Dalaran died in battle, they would rise soon after - adding their former might to the growing Scourge. Frustrated by their lack of progress (and against the advice of his peers) the Archmage, Arugal elected to summon extra-dimensional entities to bolster Dalaran's diminishing ranks. Arugal's summoning brought the ravenous worgen into the world of Azeroth. The feral wolf-men slaughtered not only the Scourge, but quickly turned on the wizards themselves. The worgen sieged the keep of the noble, Baron Silverlaine. Situated above the tiny hamlet of Pyrewood, the keep quickly fell into shadow and ruin. Driven mad with guilt, Arugal adopted the worgen as his children and retreated to the newly dubbed 'Shadowfang Keep'. It's said he still resides there, protected by his massive pet, Fenrus - and haunted by the vengeful ghost of Baron Silverlaine.",
 	zoneTextAreaID = 209,	-- Shadowfang Keep
 	coords = {
@@ -170,6 +171,7 @@ instanceroot(64, {	-- Shadowfang Keep
 				i(1484),	-- Witching Stave
 			}),
 			n(3914, {	-- Rethilgore <The Cell Keeper>
+				dungeonEncounterID = 2748,	-- Rethilgore
 				groups = {
 					i(5254),	-- Rugged Spaulders
 				},
@@ -179,6 +181,7 @@ instanceroot(64, {	-- Shadowfang Keep
 				i(932),	-- Fel Steed Saddlebags
 			}),
 			n(3886, {	-- Razorclaw the Butcher
+				dungeonEncounterID = 2749,	-- Razorclaw the Butcher
 				groups = {
 					i(1292),	-- Butcher's Cleaver
 					i(6633),	-- Butcher's Slicer
@@ -186,6 +189,7 @@ instanceroot(64, {	-- Shadowfang Keep
 				},
 			}),
 			e(97, {	-- Baron Silverlaine
+				dungeonEncounterID = 2750,	-- Baron Silverlaine
 				creatureID = 3887,
 				groups = {
 					i(6323),	-- Baron's Scepter
@@ -193,6 +197,7 @@ instanceroot(64, {	-- Shadowfang Keep
 				},
 			}),
 			e(98, {	-- Commander Springvale
+				dungeonEncounterID = 2751,	-- Commander Springvale
 				creatureID = 4278,
 				groups = {
 					i(3191),	-- Arced War Axe
@@ -214,12 +219,14 @@ instanceroot(64, {	-- Shadowfang Keep
 				}),
 			}),
 			n(4279, {	-- Odo the Blindwatcher
+				dungeonEncounterID = 2752,	-- Odo the Blindwatcher
 				groups = {
 					i(6318),	-- Odo's Ley Staff
 					i(6319),	-- Girdle of the Blindwatcher
 				},
 			}),
 			n(4274, {	-- Fenrus the Devourer
+				dungeonEncounterID = 2753,	-- Fenrus the Devourer
 				groups = {
 					i(3230),	-- Black Wolf Bracers
 					i(6340),	-- Fenrus' Hide
@@ -231,12 +238,14 @@ instanceroot(64, {	-- Shadowfang Keep
 				},
 			}),
 			n(3927, {	-- Wolf Master Nandos
+				dungeonEncounterID = 2754,	-- Wolf Master Nandos
 				groups = {
 					i(3748),	-- Feline Mantle
 					i(6314),	-- Wolfmaster Cape
 				},
 			}),
 			n(4275, {	-- Archmage Arugal
+				dungeonEncounterID = 2755,	-- Archmage Arugal
 				groups = {
 					ach(631, {	-- Shadowfang Keep
 						races = HORDE_ONLY,

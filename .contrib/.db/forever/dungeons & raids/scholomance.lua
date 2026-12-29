@@ -2,6 +2,7 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(246, {	-- Scholomance
+	gameMapID = 289,	-- Scholomance
 	lore = "The Scholomance is housed within a series of crypts that lie beneath the ruined keep of Caer Darrow. Once owned by the noble Barov family, Caer Darrow fell to ruin following the Second War. As the wizard Kel'thuzad enlisted followers for his Cult of the Damned he would often promise immortality in exchange for serving his Lich King. The Barov family fell to Kel'thuzad's charismatic influence and donated the keep and its crypts to the Scourge. The cultists then killed the Barovs and turned the ancient crypts into a school for necromancy known as the Scholomance. Though Kel'thuzad no longer resides in the crypts, devoted cultists and instructors still remain. The powerful lich, Ras Frostwhisper, rules over the site and guards it in the Scourge's name - while the mortal necromancer, Darkmaster Gandling, serves as the school's insidious headmaster.",
 	icon = 136355,
 	zoneTextAreaID = 2057,	-- TODO: Determine what expansion this gets its own (correct) mapID.
@@ -630,6 +631,7 @@ instanceroot(246, {	-- Scholomance
 			i(13523),	-- Blood of Innocents
 		}),
 		n(10506, {	-- Kirtonos the Herald
+			dungeonEncounterID = 2805,	-- Kirtonos the Herald
 			description = "Can only be summoned if someone in your group has the Blood of Innocents.",
 			providers = {
 				{ "o", 175564 },	-- Brazier of the Herald
@@ -648,41 +650,47 @@ instanceroot(246, {	-- Scholomance
 			},
 		}),
 		n(10503, {	-- Jandice Barov
-			i(13523),	-- Blood of Innocents
-			i(13725),	-- Krastinov's Bag of Horrors
-			o(180794, {	-- Journal of Jandice Barov
-				description = "Jandice Barov drops this item when killed, which teaches Felcloth Bag.",
-				groups = {
-					r(26086, {	-- Felcloth Bag
-						requireSkill = TAILORING,
-						learnedAt = 285,
-					}),
-				},
-			}),
-			i(14541),	-- Barovian Family Sword
-			i(22394),	-- Staff of Metanoia
-			i(18689),	-- Phantasmal Cloak
-			i(16701),	-- Dreadmist Mantle
-			i(14548),	-- Royal Cap Spaulders
-			i(14543, {	-- Darkshade Gloves
-				isBounty = true,
-				timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping on Wowhead Forever
-			}),
-			i(14545),	-- Ghostloom Leggings
-			i(18690),	-- Wraithplate Leggings
+			dungeonEncounterID = 2804,	-- Jandice Barov
+			groups = {
+				i(13523),	-- Blood of Innocents
+				i(13725),	-- Krastinov's Bag of Horrors
+				o(180794, {	-- Journal of Jandice Barov
+					description = "Jandice Barov drops this item when killed, which teaches Felcloth Bag.",
+					groups = {
+						r(26086, {	-- Felcloth Bag
+							requireSkill = TAILORING,
+							learnedAt = 285,
+						}),
+					},
+				}),
+				i(14541),	-- Barovian Family Sword
+				i(22394),	-- Staff of Metanoia
+				i(18689),	-- Phantasmal Cloak
+				i(16701),	-- Dreadmist Mantle
+				i(14548),	-- Royal Cap Spaulders
+				i(14543, {	-- Darkshade Gloves
+					isBounty = true,
+					timeline = { TIMELINE.CREATED_1_60_1 },	-- Never seen dropping on Wowhead Forever
+				}),
+				i(14545),	-- Ghostloom Leggings
+				i(18690),	-- Wraithplate Leggings
+			},
 		}),
 		n(11622, {	-- Rattlegore
-			i(13873, {	-- Viewing Room Key
-				description = "You must use this item on the door prior to Vectus and Marduk.",
-			}),
-			i(18782),	-- Top Half of Advanced Armorsmithing: Volume II
-			i(14531),	-- Frightskull Shaft
-			i(14528),	-- Rattlecage Buckler
-			i(14539),	-- Bone Ring Helm
-			i(18686),	-- Bone Golem Shoulders
-			i(14538),	-- Deadwalker Mantle
-			i(14537),	-- Corpselight Greaves
-			i(16711),	-- Shadowcraft Boots
+			dungeonEncounterID = 2811,	-- Rattlegore
+			groups = {
+				i(13873, {	-- Viewing Room Key
+					description = "You must use this item on the door prior to Vectus and Marduk.",
+				}),
+				i(18782),	-- Top Half of Advanced Armorsmithing: Volume II
+				i(14531),	-- Frightskull Shaft
+				i(14528),	-- Rattlecage Buckler
+				i(14539),	-- Bone Ring Helm
+				i(18686),	-- Bone Golem Shoulders
+				i(14538),	-- Deadwalker Mantle
+				i(14537),	-- Corpselight Greaves
+				i(16711),	-- Shadowcraft Boots
+			},
 		}),
 		n(14516, {	-- Death Knight Darkreaver
 			cost = {{"i", 18746, 1}},	-- Divination Scryer
@@ -696,61 +704,71 @@ instanceroot(246, {	-- Scholomance
 			},
 		}),
 		n(10433, {	-- Marduk Blackpool
-			i(14576),	-- Ebon Hilt of Marduk
-			i(18692),	-- Death Knight Sabatons
-			i(276069, {	-- Gravetoll Gavel
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(276071, {	-- The Black Helm
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2809,	-- Marduk Blackpool
+			groups = {
+				i(14576),	-- Ebon Hilt of Marduk
+				i(18692),	-- Death Knight Sabatons
+				i(276069, {	-- Gravetoll Gavel
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(276071, {	-- The Black Helm
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(10432, {	-- Vectus
-			i(18691),	-- Dark Advisor's Pendant
-			i(14577),	-- Skullsmoke Pants
-			i(276073, {	-- Band of the Damned
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(276072, {	-- Soulwoven Drape
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273121, {	-- Blueprint: Sewing Machine (RECIPE!)
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273130, {	-- Undeath Engine
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2813,	-- Vectus
+			groups = {
+				i(18691),	-- Dark Advisor's Pendant
+				i(14577),	-- Skullsmoke Pants
+				i(276073, {	-- Band of the Damned
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(276072, {	-- Soulwoven Drape
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273121, {	-- Blueprint: Sewing Machine (RECIPE!)
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273130, {	-- Undeath Engine
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(10508, {	-- Ras Frostwhisper
-			i(13626, {	-- Human Head of Ras Frostwhisper
-				description = "Use the Keepsake on him before he dies to turn him back into a human.",
-				cost = {{"i", 13752, 1}},	-- Soulbound Keepsake
-			}),
-			i(13521),	-- Recipe: Flask of Supreme Power (RECIPE!)
-			i(14487),	-- Bonechill Hammer
-			i(13952),	-- Iceblade Hacker
-			i(18696),	-- Intricately Runed Shield
-			i(18695),	-- Spellbound Tome
-			i(16689),	-- Magister's Mantle
-			i(13314),	-- Alanna's Embrace
-			i(14503),	-- Death's Clutch
-			i(14525),	-- Boneclenched Gauntlets
-			i(18693),	-- Shivery Handwraps
-			i(14340),	-- Freezing Lich Robes
-			i(14502),	-- Frostbite Girdle
-			i(14522),	-- Maelstrom Leggings
-			i(18694),	-- Shadowy Mail Greaves
-			i(273112, {	-- Blueprint: Alchemy Laboratory (RECIPE!)
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(273125, {	-- Lich's Index Finger
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
-			i(285960, {	-- Everfrost Sample
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2810,	-- Ras Frostwhisper
+			groups = {
+				i(13626, {	-- Human Head of Ras Frostwhisper
+					description = "Use the Keepsake on him before he dies to turn him back into a human.",
+					cost = {{"i", 13752, 1}},	-- Soulbound Keepsake
+				}),
+				i(13521),	-- Recipe: Flask of Supreme Power (RECIPE!)
+				i(14487),	-- Bonechill Hammer
+				i(13952),	-- Iceblade Hacker
+				i(18696),	-- Intricately Runed Shield
+				i(18695),	-- Spellbound Tome
+				i(16689),	-- Magister's Mantle
+				i(13314),	-- Alanna's Embrace
+				i(14503),	-- Death's Clutch
+				i(14525),	-- Boneclenched Gauntlets
+				i(18693),	-- Shivery Handwraps
+				i(14340),	-- Freezing Lich Robes
+				i(14502),	-- Frostbite Girdle
+				i(14522),	-- Maelstrom Leggings
+				i(18694),	-- Shadowy Mail Greaves
+				i(273112, {	-- Blueprint: Alchemy Laboratory (RECIPE!)
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(273125, {	-- Lich's Index Finger
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+				i(285960, {	-- Everfrost Sample
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(16118, {	-- Kormok
+			dungeonEncounterID = 3055,	-- Kormok
 			description = "This boss can be summoned in Ras Frostwhisper's room using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Ras Frostwhisper's room.",
 			cost = {{"i", 22052, 1}},	-- Brazier of Beckoning [Kormok]
 			attunement = { { "i", 22057 } },	-- Brazier of Invocation
@@ -768,7 +786,7 @@ instanceroot(246, {	-- Scholomance
 				10505,	-- Instructor Malicia
 				11261,	-- Doctor Theolen Krastinov <The Butcher>
 				10901,	-- Lorekeeper Polkelt
-				10502,	-- Lady Illucia Barov
+				10502,	-- Lady Illucia Barov (battle 2806, shared loot only)
 				10504,	-- Lord Alexi Barov
 				10507,	-- The Ravenian
 			},
@@ -803,26 +821,42 @@ instanceroot(246, {	-- Scholomance
 			},
 		}),
 		n(10505, {	-- Instructor Malicia
-			i(16710),	-- Shadowcraft Bracers
+			dungeonEncounterID = 2803,	-- Instructor Malicia
+			groups = {
+				i(16710),	-- Shadowcraft Bracers
+			},
 		}),
 		n(11261, {	-- Doctor Theolen Krastinov <The Butcher>
-			i(13523),	-- Blood of Innocents
-			i(16684),	-- Magister's Gloves
-			i(14617),	-- Sawbones Shirt
-			i(273118, {	-- Blueprint: Plague Doctor's Laboratory (RECIPE!)
-				timeline = { TIMELINE.ADDED_1_60_1 },
-			}),
+			dungeonEncounterID = 2802,	-- Doctor Theolen Krastinov
+			groups = {
+				i(13523),	-- Blood of Innocents
+				i(16684),	-- Magister's Gloves
+				i(14617),	-- Sawbones Shirt
+				i(273118, {	-- Blueprint: Plague Doctor's Laboratory (RECIPE!)
+					timeline = { TIMELINE.ADDED_1_60_1 },
+				}),
+			},
 		}),
 		n(10901, {	-- Lorekeeper Polkelt
-			i(16705),	-- Dreadmist Wraps
+			dungeonEncounterID = 2808,	-- Lorekeeper Polkelt
+			groups = {
+				i(16705),	-- Dreadmist Wraps
+			},
 		}),
 		n(10507, {	-- The Ravenian
-			i(16716),	-- Wildheart Belt
+			dungeonEncounterID = 2812,	-- The Ravenian
+			groups = {
+				i(16716),	-- Wildheart Belt
+			},
 		}),
 		n(10504, {	-- Lord Alexei Barov
-			i(16722),	-- Lightforge Bracers
+			dungeonEncounterID = 2807,	-- Lord Alexei Barov
+			groups = {
+				i(16722),	-- Lightforge Bracers
+			},
 		}),
 		n(1853, {	-- Darkmaster Gandling
+			dungeonEncounterID = 2801,	-- Darkmaster Gandling
 			description = "You must fully clear out the six rooms around Headmaster's Study before this boss will spawn on the bottom floor. It is recommended that you clear the top floor last so that you have an opportunity to properly position your group.",
 			groups = {
 				i(14514),	-- Pattern: Robe of the Void (RECIPE!)

@@ -16,6 +16,16 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[RAVI] = 3456,	-- Rav'i
+	[WRITHING] = 3457,	-- The Writhing Coil
+	[ZULJAN] = 3458,	-- Zul'jan
+}
+InstanceHelper.JournalEncounterIDs = {
+	[RAVI] = 2878,	-- Rav'i
+	[WRITHING] = 2879,	-- The Writhing Coil
+	[ZULJAN] = 2880,	-- Zul'jan
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
@@ -32,6 +42,8 @@ InRetailSeason = {	-- MID S2
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1322, {	-- Altar of Fangs
+		gameMapID = 2993,	-- Altar of Fangs
+		journalInstanceID = 1322,	-- Altar of Fangs
 		InRetailSeason=InRetailSeason,
 		coord = { 47.2, 68.5, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 		timeline = { ADDED_12_1_0 },

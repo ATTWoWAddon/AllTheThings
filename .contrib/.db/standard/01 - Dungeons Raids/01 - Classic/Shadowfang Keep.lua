@@ -4,6 +4,10 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(64, {	-- Shadowfang Keep
+		gameMapID = 33,	-- Shadowfang Keep
+		-- #if AFTER CATA
+		journalInstanceID = 64,	-- Shadowfang Keep
+		-- #endif
 		-- #if BEFORE MOP
 		lore = "During the Third War, the wizards of the Kirin Tor battled against the undead armies of the Scourge. When the wizards of Dalaran died in battle, they would rise soon after - adding their former might to the growing Scourge. Frustrated by their lack of progress (and against the advice of his peers) the Archmage, Arugal elected to summon extra-dimensional entities to bolster Dalaran's diminishing ranks. Arugal's summoning brought the ravenous worgen into the world of Azeroth. The feral wolf-men slaughtered not only the Scourge, but quickly turned on the wizards themselves. The worgen sieged the keep of the noble, Baron Silverlaine. Situated above the tiny hamlet of Pyrewood, the keep quickly fell into shadow and ruin. Driven mad with guilt, Arugal adopted the worgen as his children and retreated to the newly dubbed 'Shadowfang Keep'. It's said he still resides there, protected by his massive pet, Fenrus - and haunted by the vengeful ghost of Baron Silverlaine.",
 		-- #endif
@@ -1892,12 +1896,21 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					i(1484),	-- Witching Stave
 				}),
 				n(3914, {	-- Rethilgore <The Cell Keeper>
+					-- #if BEFORE TBC
+					dungeonEncounterID = 2748,	-- Rethilgore
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 464,	-- Rethilgore
+					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
 						i(5254),	-- Rugged Spaulders
 					},
 				}),
 				e(96, {	-- Baron Ashbury
+					dungeonEncounterID = 1069,	-- Baron Ashbury
+					-- #if AFTER CATA
+					journalEncounterID = 96,	-- Baron Ashbury
+					-- #endif
 					creatureID = 46962,
 					timeline = { ADDED_4_0_3 },
 					groups = {
@@ -1911,6 +1924,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					i(932),	-- Fel Steed Saddlebags
 				}),
 				n(3886, {	-- Razorclaw the Butcher
+					-- #if BEFORE TBC
+					dungeonEncounterID = 2749,	-- Razorclaw the Butcher
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 465,	-- Razorclaw the Butcher
+					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
 						i(1292),	-- Butcher's Cleaver
@@ -1919,6 +1937,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(97, {	-- Baron Silverlaine
+					-- #if CLASSIC
+					dungeonEncounterID = 2750,	-- Baron Silverlaine
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 466,	-- Baron Silverlaine
+					-- #else
+					dungeonEncounterID = 1070,	-- Baron Silverlaine
+					-- #endif
+					-- #if AFTER CATA
+					journalEncounterID = 97,	-- Baron Silverlaine
+					-- #endif
 					creatureID = 3887,
 					groups = {
 						i(60878, {	-- Silverlaine's Enchanted Crystal
@@ -1968,6 +1996,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(98, {	-- Commander Springvale
+					-- #if CLASSIC
+					dungeonEncounterID = 2751,	-- Commander Springvale
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 467,	-- Commander Springvale
+					-- #else
+					dungeonEncounterID = 1071,	-- Commander Springvale
+					-- #endif
+					-- #if AFTER CATA
+					journalEncounterID = 98,	-- Commander Springvale
+					-- #endif
 					creatureID = 4278,
 					groups = {
 						i(60879, {	-- Commander's Holy Symbol
@@ -2005,6 +2043,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 				}),
 				n(4279, {	-- Odo the Blindwatcher
+					-- #if BEFORE TBC
+					dungeonEncounterID = 2752,	-- Odo the Blindwatcher
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 468,	-- Odo the Blindwatcher
+					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
 						i(6318),	-- Odo's Ley Staff
@@ -2012,6 +2055,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(99, {	-- Lord Walden
+					dungeonEncounterID = 1073,	-- Lord Walden
+					-- #if AFTER CATA
+					journalEncounterID = 99,	-- Lord Walden
+					-- #endif
 					creatureID = 46963,
 					timeline = { ADDED_4_0_3 },
 					groups = {
@@ -2032,6 +2079,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					timeline = { ADDED_4_0_3 },
 				}),
 				n(4274, {	-- Fenrus the Devourer
+					-- #if BEFORE TBC
+					dungeonEncounterID = 2753,	-- Fenrus the Devourer
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 469,	-- Fenrus the Devourer
+					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
 						i(3230),	-- Black Wolf Bracers
@@ -2045,6 +2097,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				n(3927, {	-- Wolf Master Nandos
+					-- #if BEFORE TBC
+					dungeonEncounterID = 2754,	-- Wolf Master Nandos
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 470,	-- Wolf Master Nandos
+					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					-- #if BEFORE 4.0.3
 					groups = {
@@ -2054,6 +2111,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					-- #endif
 				}),
 				n(4275, {	-- Archmage Arugal
+					-- #if BEFORE TBC
+					dungeonEncounterID = 2755,	-- Archmage Arugal
+					-- #elseif BEFORE CATA
+					dungeonEncounterID = 471,	-- Archmage Arugal
+					-- #endif
 					timeline = { REMOVED_4_0_3 },
 					groups = {
 						-- #if BEFORE 4.0.3
@@ -2070,6 +2132,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				e(100, {	-- Lord Godfrey
+					dungeonEncounterID = 1072,	-- Lord Godfrey
+					-- #if AFTER CATA
+					journalEncounterID = 100,	-- Lord Godfrey
+					-- #endif
 					creatureID = 46964,
 					timeline = { ADDED_4_0_3 },
 					groups = {
@@ -2221,6 +2287,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(64, {
+		-- journalInstanceID = 64, gameMapID = 33,	-- Shadowfang Keep (inherited from the main declaration)
 		q(35304),	-- Shadowfang Keep Reward Quest - Normal completion
 		q(35309),	-- Shadowfang Keep Reward Quest - Heroic completion
 		q(35311),	-- Commander Springvale Reward Quest

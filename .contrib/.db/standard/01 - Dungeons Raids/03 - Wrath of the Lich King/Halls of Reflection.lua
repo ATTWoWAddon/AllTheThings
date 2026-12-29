@@ -16,11 +16,37 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[FALRIC] = 1992,	-- Falric
+	[MARWYN] = 1993,	-- Marwyn
+	[LICH_KING] = 1990,	-- Escaped from Arthas
+	-- #elseif MOP
+	[FALRIC] = { [DIFFICULTY.DUNGEON.NORMAL] = 841 },	-- Falric
+	[MARWYN] = { [DIFFICULTY.DUNGEON.NORMAL] = 839 },	-- Marwyn
+	[LICH_KING] = { [DIFFICULTY.DUNGEON.NORMAL] = 843 },	-- Escaped from Arthas
+	-- #else
+	[FALRIC] = 841,	-- Falric
+	[MARWYN] = 839,	-- Marwyn
+	[LICH_KING] = 843,	-- Escaped from Arthas
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[FALRIC] = 601,	-- Falric
+	[MARWYN] = 602,	-- Marwyn
+	[LICH_KING] = 603,	-- Escape from Arthas
+}
+-- #endif
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_FOUR, {
 	inst(276, {	-- Halls of Reflection
+		gameMapID = 668,	-- Halls of Reflection
+		-- #if AFTER MOP
+		journalInstanceID = 276,	-- Halls of Reflection
+		-- #endif
 		mapID = HALLS_OF_REFLECTION,
 		coord = { 52.3, 89.3, ICECROWN },
 		timeline = { ADDED_3_3_0 },
@@ -255,6 +281,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(276, {
+		-- journalInstanceID = 276, gameMapID = 668,	-- Halls of Reflection (inherited from the main declaration)
 		q(35441),	-- Halls of Reflection Reward Quest - Normal completion
 		q(35442),	-- Halls of Reflection Reward Quest - Heroic completion
 	}),

@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(73, {	-- Blackwing Descent
+		gameMapID = 669,	-- Blackwing Descent
+		journalInstanceID = 73,	-- Blackwing Descent
 		coord = { 47.54, 68.93, EASTERN_KINGDOMS },	-- Blackwing Descent (This is the metamap it uses, don't change!)
 		timeline = { ADDED_4_0_3 },
 		maps = {
@@ -53,12 +55,16 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 			}),
 			d(DIFFICULTY.LEGACY_RAID.MULTI.NORMAL_HEROIC, {
 				e(170, {	-- Magmaw
+					dungeonEncounterID = 1024,	-- Magmaw
+					journalEncounterID = 170,	-- Magmaw
 					creatureID = 41570,
 					groups = {
 						ach(5306),	-- Parasite Evening
 					},
 				}),
 				e(169, {	-- Omnotron Defense System
+					dungeonEncounterID = 1027,	-- Omnotron Defense System
+					journalEncounterID = 169,	-- Omnotron Defense System
 					creatureID = 42179,
 					groups = {
 						ach(5307, {	-- Achieve-a-tron
@@ -73,6 +79,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(173, {	-- Maloriak
+					dungeonEncounterID = 1025,	-- Maloriak
+					journalEncounterID = 173,	-- Maloriak
 					creatureID = 41378,
 					groups = {
 						ach(5310),	-- Aberrant Behavior
@@ -85,18 +93,24 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					},
 				}),
 				e(171, {	-- Atramedes
+					dungeonEncounterID = 1022,	-- Atramedes
+					journalEncounterID = 171,	-- Atramedes
 					creatureID = 41442,
 					groups = {
 						ach(5308),	-- Silence is Golden
 					},
 				}),
 				e(172, {	-- Chimaeron
+					dungeonEncounterID = 1023,	-- Chimaeron
+					journalEncounterID = 172,	-- Chimaeron
 					creatureID = 43296,
 					groups = {
 						ach(5309),	-- Full of Sound and Fury
 					},
 				}),
 				e(174, {	-- Nefarian's End
+					dungeonEncounterID = 1026,	-- Nefarian's End
+					journalEncounterID = 174,	-- Nefarian's End
 					creatureID = 41376,
 					groups = {
 						ach(4849),	-- Keeping it in the Family

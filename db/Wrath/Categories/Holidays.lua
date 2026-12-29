@@ -1642,11 +1642,11 @@ i(51806,{awp=30002,b=1,e=9,f=51,lvl=80,q=4,rwp=40001}),
 i(51807,{awp=30002,b=1,e=9,f=51,lvl=80,q=4,rwp=40001}),
 i(51804,{awp=30002,b=1,e=9,f=51,lvl=80,q=4,rwp=40001})}}),
 x(3,{
-inst(277,{maps={140},savedInstanceID=599,g={
+inst(277,{gameMapID=599,maps={140},savedInstanceID=599,g={
 d(2,{
 n(27975,{
 s(175404,44731,{b=1,e=9,f=1,q=2})})})}}),
-inst(285,{maps={133,134,135},savedInstanceID=574,g={
+inst(285,{gameMapID=574,maps={133,134,135},savedInstanceID=574,g={
 d(1,{
 n(23953,{
 s(132605,22206,{b=1,e=9,f=1,q=2})})})}})})}}),

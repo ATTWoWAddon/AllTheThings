@@ -53,6 +53,8 @@ local CUTTING_EDGE_ONUPDATE = FUNCTION_TEMPLATES.GenerateOnUpdateRemovedWithPhas
 
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	applyclassicphase(MOP_PHASE_ONE_TERRACE_OF_ENDLESS_SPRINGS, inst(320, {	-- Terrace of Endless Spring
+		gameMapID = 996,	-- Terrace of Endless Spring
+		journalInstanceID = 320,	-- Terrace of Endless Spring
 		coord = { 48.4, 61.4, THE_VEILED_STAIR },
 		maps = { 456 },	-- Terrace of Endless Spring
 		sharedLockout = 1,
@@ -429,6 +431,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						i(87413),	-- Plans: Gauntlets of Unbound Devotion (RECIPE!)
 					}),
 					e(683, {	-- Protectors of the Endless
+						dungeonEncounterID = 1409,	-- Protectors of the Endless
+						journalEncounterID = 683,	-- Protectors of the Endless
 						crs = {
 							60586,	-- Elder Asani
 							60585,	-- Elder Regail
@@ -436,6 +440,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(742, {	-- Tsulong
+						dungeonEncounterID = 1505,	-- Tsulong
+						journalEncounterID = 742,	-- Tsulong
 						crs = { 62442 },	-- Tsulong
 						groups = {
 							i(167051, {	-- Azure Windseeker (PET!)
@@ -444,6 +450,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(729, {	-- Lei Shi
+						dungeonEncounterID = 1506,	-- Lei Shi
+						journalEncounterID = 729,	-- Lei Shi
 						crs = { 62983 },	-- Lei Shi
 						groups = {
 							i(167052, {	-- Spirit of the Spring (PET!)
@@ -452,6 +460,8 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					e(709, {	-- Sha of Fear
+						dungeonEncounterID = 1431,	-- Sha of Fear
+						journalEncounterID = 709,	-- Sha of Fear
 						crs = { 60999 },	-- Sha of Fear
 						groups = {
 							i(87210),	-- Chimera of Fear

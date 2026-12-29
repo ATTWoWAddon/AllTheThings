@@ -63,6 +63,7 @@ local SERVICE_ENTRANCE = createHeader({
 });
 
 instanceroot(236, {	-- Stratholme
+	gameMapID = 329,	-- Stratholme
 	lore = "Once the jewel of northern Lordaeron, the city of Stratholme is where Prince Arthas turned against his mentor, Uther Lightbringer, and slaughtered hundreds of his own subjects who were believed to have contracted the dreaded plague of undeath. Arthas' downward spiral and ultimate surrender to the Lich King soon followed. The broken city is now inhabited by the undead Scourge	-- led by the powerful lich, Kel'Thuzad. A contingent of Scarlet Crusaders, led by Grand Crusader Dathrohan, also holds a portion of the ravaged city. The two sides are locked in constant, violent combat. Those adventurers brave (or foolish) enough to enter Stratholme will be forced to contend with both factions before long. It is said that the city is guarded by three massive watchtowers, as well as powerful necromancers, banshees and abominations. There have also been reports of a malefic Death Knight riding atop an unholy steed, dispensing indiscriminate wrath on all those who venture within the realm of the Scourge.",
 	icon = 136359,
 	zoneTextAreaID = 2017,	-- Stratholme
@@ -461,12 +462,16 @@ instanceroot(236, {	-- Stratholme
 				}),
 				n(RARES, {
 					n(10393, {	-- Skul
-						i(13396),	-- Skul's Ghastly Touch
-						i(13394),	-- Skul's Cold Embrace
-						i(13395),	-- Skul's Fingerbone Claws
+						dungeonEncounterID = 2799,	-- Skul
+						groups = {
+							i(13396),	-- Skul's Ghastly Touch
+							i(13394),	-- Skul's Cold Embrace
+							i(13395),	-- Skul's Fingerbone Claws
+						},
 					}),
 				}),
 				n(11058, {	-- Fras Siabi / Ezra Grimm
+					dungeonEncounterID = 2797,	-- Ezra Grimm
 					description = "In order to summon this boss, one of your party members must be on the quest.",
 					groups = {
 						i(13172),	-- Siabi's Premium Tobacco / Grimm's Premium Tobacco
@@ -499,6 +504,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(11143, {	-- Postmaster Malown
+					dungeonEncounterID = 2798,	-- Postmaster Malown
 					description = "Use the keys dropped by the Courier to open 3 mailboxes in the instance to get Postmaster Malown to spawn.",
 					cost = {
 						{ "i", 13303, 1 },	-- Crusaders' Square Postbox Key
@@ -518,6 +524,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(443, {	-- Hearthsinger Forresten
+					dungeonEncounterID = 473,	-- Hearthsinger Forresten
 					creatureID = 10558,	-- Hearthsinger Forresten
 					groups = {
 						i(13379),	-- Piccolo of the Flaming Fire
@@ -528,6 +535,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(450, {	-- The Unforgiven
+					dungeonEncounterID = 472,	-- The Unforgiven
 					creatureID = 10516,	-- The Unforgiven
 					groups = {
 						i(13408),	-- Soul Breaker
@@ -538,6 +546,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(445, {	-- Timmy the Cruel
+					dungeonEncounterID = 474,	-- Timmy the Cruel
 					creatureID = 10808,	-- Timmy the Cruel
 					groups = {
 						i(13401),	-- The Cruel Hand of Timmy
@@ -548,21 +557,25 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(11032, {	-- Malor the Zealous
-					i(12845, {	-- Medallion of Faith
-						description = "Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",
-						provider = { "o", 176112 },	-- Malor's Strongbox
-					}),
-					i(276397, {	-- Hand of the Zealous
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
-					i(276399, {	-- Plate of the Scarlet Bastion
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
-					i(276398, {	-- Scarlet Malice
-						timeline = { TIMELINE.ADDED_1_60_1 },
-					}),
+					dungeonEncounterID = 476,	-- Malor the Zealous
+					groups = {
+						i(12845, {	-- Medallion of Faith
+							description = "Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",
+							provider = { "o", 176112 },	-- Malor's Strongbox
+						}),
+						i(276397, {	-- Hand of the Zealous
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+						i(276399, {	-- Plate of the Scarlet Bastion
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+						i(276398, {	-- Scarlet Malice
+							timeline = { TIMELINE.ADDED_1_60_1 },
+						}),
+					},
 				}),
 				n(11120, {	-- Crimson Hammersmith
+					dungeonEncounterID = 2796,	-- Crimson Hammersmith
 					description = "Found in the Hoard on the way to Cannon Master Willey.",
 					provider = { "o", 176325 },	-- Blacksmithing Plans
 					groups = {
@@ -583,6 +596,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(446, {	-- Cannon Master Willey
+					dungeonEncounterID = 475,	-- Cannon Master Willey
 					creatureID = 10997,	-- Cannon Master Willey
 					groups = {
 						i(12839),	-- Plans: Heartseeker (RECIPE!)
@@ -600,6 +614,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(448, {	-- Archivist Galford
+					dungeonEncounterID = 477,	-- Archivist Galford
 					creatureID = 10811,	-- Archivist Galford
 					groups = {
 						i(14679, {	-- Of Love and Family
@@ -618,6 +633,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(449, {	-- Balnazzar
+					dungeonEncounterID = 478,	-- Balnazzar
 					creatureID = 10813,	-- Balnazzar
 					crs = { 10812 },	-- Grand Crusader Dathrohan
 					groups = {
@@ -641,6 +657,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(16102, {	-- Sothos
+					dungeonEncounterID = 3760,	-- Sothos and Jarien
 					crs = { 16101 },	-- Jarien
 					description = "This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits. Unfortunately, after the modifications made to the instance with 4.0.3, these drops become truly unobtainable even with the brazier.",
 					cost = {{ "i", 22051, 1 }},	-- Brazier of Beckoning [Jarien & Sothos]
@@ -693,12 +710,16 @@ instanceroot(236, {	-- Stratholme
 				}),
 				n(RARES, {
 					n(10809, {	-- Stonespine
-						i(13399),	-- Gargoyle Shredder Talons
-						i(13397),	-- Stoneskin Gargoyle Cape
-						i(13954),	-- Verdant Footpads
+						dungeonEncounterID = 2800,	-- Stonespine
+						groups = {
+							i(13399),	-- Gargoyle Shredder Talons
+							i(13397),	-- Stoneskin Gargoyle Cape
+							i(13954),	-- Verdant Footpads
+						},
 					}),
 				}),
 				e(452, {	-- Nerub'enkan
+					dungeonEncounterID = 480,	-- Nerub'enkan
 					creatureID = 10437,	-- Nerub'enkan
 					groups = {
 						i(13176, {	-- Scourge Data
@@ -718,6 +739,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(11121, {	-- Black Guard Swordsmith
+					dungeonEncounterID = 2795,	-- Black Guard Swordsmith
 					description = "Found outside of Baroness Anastari's ziggurat.",
 					provider = { "o", 176325 },	-- Blacksmithing Plans
 					groups = {
@@ -738,6 +760,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(451, {	-- Baroness Anastari
+					dungeonEncounterID = 479,	-- Baroness Anastari
 					creatureID = 10436,	-- Baroness Anastari
 					groups = {
 						i(13534),	-- Banshee Finger
@@ -761,6 +784,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(453, {	-- Maleki the Pallid
+					dungeonEncounterID = 481,	-- Maleki the Pallid
 					creatureID = 10438,	-- Maleki the Pallid
 					groups = {
 						i(12833),	-- Plans: Hammer of the Titans (RECIPE!)
@@ -777,6 +801,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(454, {	-- Magistrate Barthilas
+					dungeonEncounterID = 482,	-- Magistrate Barthilas
 					description = "If you enter from the Main Gate side, you can fight this boss first, otherwise he runs to the Slaughter House.",
 					creatureID = 10435,	-- Magistrate Barthilas
 					groups = {
@@ -790,6 +815,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(455, {	-- Ramstein the Gorger
+					dungeonEncounterID = 483,	-- Ramstein the Gorger
 					creatureID = 10439,	-- Ramstein the Gorger
 					groups = {
 						i(15880),	-- Head of Ramstein the Gorger
@@ -803,6 +829,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(456, {	-- Baron Rivendare
+					dungeonEncounterID = 484,	-- Baron Rivendare
 					creatureID = 10440,	-- Baron Rivendare
 					groups = {
 						i(13251),	-- Head of Baron Rivendare

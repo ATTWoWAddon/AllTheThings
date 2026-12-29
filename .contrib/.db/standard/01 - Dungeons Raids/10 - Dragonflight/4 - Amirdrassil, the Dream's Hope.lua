@@ -269,6 +269,28 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[GNARLROOT] = 2820,	-- Gnarlroot
+	[IGIRA] = 2709,	-- Igira the Cruel
+	[VOLCOROSS] = 2737,	-- Volcoross
+	[COUNCIL_OF_DREAMS] = 2728,	-- Council of Dreams
+	[LARODAR] = 2731,	-- Larodar, Keeper of the Flame
+	[NYMUE] = 2708,	-- Nymue, Weaver of the Cycle
+	[SMOLDERON] = 2824,	-- Smolderon
+	[TINDRAL] = 2786,	-- Tindral Sageswift, Seer of the Flame
+	[FYRAKK] = 2677,	-- Fyrakk the Blazing
+}
+InstanceHelper.JournalEncounterIDs = {
+	[GNARLROOT] = 2564,	-- Gnarlroot
+	[IGIRA] = 2554,	-- Igira the Cruel
+	[VOLCOROSS] = 2557,	-- Volcoross
+	[COUNCIL_OF_DREAMS] = 2555,	-- Council of Dreams
+	[LARODAR] = 2553,	-- Larodar, Keeper of the Flame
+	[NYMUE] = 2556,	-- Nymue, Weaver of the Cycle
+	[SMOLDERON] = 2563,	-- Smolderon
+	[TINDRAL] = 2565,	-- Tindral Sageswift, Seer of the Flame
+	[FYRAKK] = 2519,	-- Fyrakk the Blazing
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -398,6 +420,8 @@ end
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1207, {	-- Amirdrassil, the Dream's Hope
+		gameMapID = 2549,	-- Amirdrassil, the Dream's Hope
+		journalInstanceID = 1207,	-- Amirdrassil, the Dream's Hope
 		coord = { 27.3, 30.9, EMERALD_DREAM },
 		timeline = { ADDED_10_2_0 },
 		maps = {
@@ -1420,6 +1444,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.DF, {
 	inst(1207, {	-- Amirdrassil, the Dream's Hope
+		-- journalInstanceID = 1207, gameMapID = 2549,	-- Amirdrassil, the Dream's Hope (inherited from the main declaration)
 		timeline = { ADDED_10_2_0 },
 		groups = {
 			-- Normal

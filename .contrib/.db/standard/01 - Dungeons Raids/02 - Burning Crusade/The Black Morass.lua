@@ -16,11 +16,27 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[DEJA] = 1920,	-- Chrono Lord Deja
+	[TEMPORUS] = 1921,	-- Temporus
+	[AEONUS] = 1919,	-- Aeonus
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[DEJA] = 552,	-- Chrono Lord Deja
+	[TEMPORUS] = 553,	-- Temporus
+	[AEONUS] = 554,	-- Aeonus
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(255, {	-- The Black Morass
+		gameMapID = 269,	-- The Black Morass
+		-- #if AFTER MOP
+		journalInstanceID = 255,	-- The Black Morass
+		-- #endif
 		lore = "The Black Morass (also known as Opening of the Dark Portal) is one of the timeways accessible in the Caverns of Time. In this wing, a group of players must defend the last Guardian Medivh, in a swamp known as The Black Morass. The Guardian Medivh, possessed by Sargeras, attempts to open the Dark Portal to Draenor, while wave upon wave of dragonkin of the Infinite Dragonflight attempt to defeat Medivh in order to alter time and halt the invasion of Azeroth from Draenor.",
 		-- #if BEFORE MOP
 		zoneTextAreaID = 2366,	-- The Black Morass
@@ -261,11 +277,13 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.TBC, {
 		inst(255, {
+			-- journalInstanceID = 255, gameMapID = 269,	-- The Black Morass (inherited in MoP and Retail)
 			q(10737),	-- The Master's Touch Quest Completion Credit?
 		}),
 	}),
 	expansion(EXPANSION.WOD, {
 		inst(255, {
+			-- journalInstanceID = 255, gameMapID = 269,	-- The Black Morass (inherited from the main declaration)
 			q(35521),	-- The Black Morass Reward Quest - Normal completion
 			q(35522),	-- The Black Morass Reward Quest - Heroic completion
 		}),

@@ -18,11 +18,29 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[ZEREKETH] = 1916,	-- Zereketh the Unbound
+	[DALLIAH] = 1913,	-- Dalliah the Doomsayer
+	[SOCCOTHRATES] = 1915,	-- Wrath-Scryer Soccothrates
+	[SKYRISS] = 1914,	-- Harbinger Skyriss
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[ZEREKETH] = 548,	-- Zereketh the Unbound
+	[DALLIAH] = 549,	-- Dalliah the Doomsayer
+	[SOCCOTHRATES] = 550,	-- Wrath-Scryer Soccothrates
+	[SKYRISS] = 551,	-- Harbinger Skyriss
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(254, {	-- The Arcatraz
+		gameMapID = 552,	-- The Arcatraz
+		-- #if AFTER MOP
+		journalInstanceID = 254,	-- The Arcatraz
+		-- #endif
 		lore = "The Arcatraz is a prison where the naaru jailed the most terrifying and dangerous creatures they encountered on their journeys. When Kael'thas and his followers took the Keep, he sent a warden and guards to the Arcatraz. Kael's blood elves, however, were corruptible and the prisoners have begun to break free...",
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3846,	-- The Arcatraz
@@ -354,6 +372,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(254, {
+		-- journalInstanceID = 254, gameMapID = 552,	-- The Arcatraz (inherited from the main declaration)
 		q(35535),	-- The Arcatraz Reward Quest - Normal completion
 		q(35538),	-- The Arcatraz Reward Quest - Heroic completion
 	}),

@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 	inst(1274, {	-- City of Threads
+		gameMapID = 2669,	-- City of Threads
+		journalInstanceID = 1274,	-- City of Threads
 		coord = { 46.7, 63.4, AZJ_KAHET },
 		maps = {
 			2343,	-- City of Threads
@@ -32,6 +34,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2594, {	-- Orator Krix'vizk
+					dungeonEncounterID = 2907,	-- Orator Krix'vizk
+					journalEncounterID = 2594,	-- Orator Krix'vizk
 					crs = { 216619 },	-- Orator Krix'vizk <The Fifth Strand>
 					groups = {
 						i(221168),	-- Cinch of Lingering Influence
@@ -43,6 +47,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2595, {	-- Fangs of the Queen
+					dungeonEncounterID = 2908,	-- Fangs of the Queen
+					journalEncounterID = 2595,	-- Fangs of the Queen
 					crs = {
 						216648,	-- Nx <Fang of the Queen>
 						216649,	-- Vx <Fang of the Queen>
@@ -58,6 +64,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2600, {	-- The Coaglamation
+					dungeonEncounterID = 2905,	-- The Coaglamation
+					journalEncounterID = 2600,	-- The Coaglamation
 					crs = { 216320 },	-- The Coaglamation
 					groups = {
 						i(221179),	-- Coagulum Cuirass
@@ -70,6 +78,8 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					},
 				}),
 				e(2596, {	-- Izo, the Grand Splicer
+					dungeonEncounterID = 2909,	-- Izo, the Grand Splicer
+					journalEncounterID = 2596,	-- Izo, the Grand Splicer
 					crs = { 216658 },	-- Izo, the Grand Splicer
 					groups = {
 						ach(40376),	-- City of Threads

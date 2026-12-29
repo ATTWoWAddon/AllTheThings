@@ -2,6 +2,7 @@
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 instanceroot(3001, {	-- The Shaper's Terrace
+	gameMapID = 3001,	-- The Shaper's Terrace
 	-- Blizzard lists it for levels 58-60.
 	--lore = "",
 	icon = 409547,
@@ -245,6 +246,7 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			}),
 		}),
 		e(3498, {	-- Titanosaur
+			dungeonEncounterID = 3498,	-- Titanosaur
 			creatureID = 253201,	-- Titanosaur
 			groups = {
 				i(280009),	-- Titanosaur Scale Pendant
@@ -253,6 +255,7 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			},
 		}),
 		e(3499, {	-- Ravasaur Hunters
+			dungeonEncounterID = 3499,	-- Ravasaur Hunters
 			crs = {
 				253214,	-- Ravasaur Hunter
 				262688,	-- Ravasaur Hunter
@@ -265,6 +268,7 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			},
 		}),
 		e(3500, {	-- Thunderhoof
+			dungeonEncounterID = 3500,	-- Thunderhoof
 			creatureID = 261812,	-- Thunderhoof
 			groups = {
 				i(280018),	-- Hammer of Thundering Hooves
@@ -273,6 +277,7 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			},
 		}),
 		e(3501, {	-- Venomridge
+			dungeonEncounterID = 3501,	-- Venomridge
 			creatureID = 261813,	-- Venomridge
 			groups = {
 				i(280015),	-- Venomvessel Ring
@@ -281,6 +286,7 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			},
 		}),
 		e(3507, {	-- Direhorn Matriarch
+			dungeonEncounterID = 3507,	-- Direhorn Matriarch
 			creatureID = 262127,	-- Direhorn Matriarch
 			groups = {
 				i(280045),	-- Regal Direhorn Drape
@@ -290,6 +296,7 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			},
 		}),
 		e(3503, {	-- Cinder
+			dungeonEncounterID = 3503,	-- Cinder
 			creatureID = 261974,	-- Cinder
 			groups = {
 				i(280028),	-- Heartflame Gauntlets
@@ -297,6 +304,7 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			},
 		}),
 		e(3504, {	-- King Op
+			dungeonEncounterID = 3504,	-- King Op
 			creatureID = 261993,	-- King Op
 			groups = {
 				i(280026),	-- Albinofur Grips
@@ -304,6 +312,7 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			},
 		}),
 		e(3597, {	-- Snowtalon
+			dungeonEncounterID = 3597,	-- Snowtalon
 			creatureID = 262297,	-- Snowtalon
 			groups = {
 				i(280026),	-- Albinofur Grips
@@ -311,6 +320,7 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			},
 		}),
 		e(3505, {	-- Bolt
+			dungeonEncounterID = 3505,	-- Bolt
 			creatureID = 262081,	-- Bolt
 			groups = {
 				i(280031),	-- Sparklance Wand
@@ -318,6 +328,7 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			},
 		}),
 		e(3600, {	-- Vitrix
+			dungeonEncounterID = 3600,	-- Vitrix
 			creatureID = 272561,	-- Vitrix
 			groups = {
 				i(280026),	-- Albinofur Grips
@@ -329,6 +340,7 @@ instanceroot(3001, {	-- The Shaper's Terrace
 			},
 		}),
 		e(3502, {	-- Nanaya
+			dungeonEncounterID = 3502,	-- Nanaya
 			creatureID = 261809,	-- Nanaya
 			groups = {
 				i(273116),	-- Blueprint: Arcane Forge (RECIPE!)

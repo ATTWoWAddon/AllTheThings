@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(241, {	-- Zul'Farrak
+	gameMapID = 209,	-- Zul'Farrak
 	lore = "Troll legends tell of a powerful sword called Sul'thraze the Lasher, a weapon capable of instilling fear and weakness in even the most formidable of foes. Long ago, the weapon was split in half. However, rumors have circulated that the two halves may be found somewhere within Zul'Farrak's walls. Reports have also suggested that a band of mercenaries fleeing Gadgetzan wandered into the city and became trapped. Their fate remains unknown. But perhaps most disturbing of all are the hushed whispers of an ancient creature sleeping within a sacred pool at the city's heart - a mighty demigod who will wreak untold destruction upon any adventurer foolish enough to awaken him.",
 	zoneTextAreaID = 978,	-- Zul'Farrak
 	mapID = ZULFARRAK,
@@ -234,12 +235,14 @@ instanceroot(241, {	-- Zul'Farrak
 			}),
 		}),
 		e(485, {	-- Theka the Martyr
+			dungeonEncounterID = 596,	-- Theka the Martyr
 			creatureID = 7272,
 			groups = {
 				i(10660),	-- First Mosh'aru Tablet
 			},
 		}),
 		e(484, {	-- Antu'sul
+			dungeonEncounterID = 595,	-- Antu'sul
 			creatureID = 8127,
 			groups = {
 				i(9379),	-- Sang'thraze the Deflector
@@ -252,6 +255,7 @@ instanceroot(241, {	-- Zul'Farrak
 			},
 		}),
 		e(486, {	-- Witch Doctor Zum'rah
+			dungeonEncounterID = 597,	-- Witch Doctor Zum'rah
 			creatureID = 7271,
 			groups = {
 				i(18082),	-- Zum'rah's Vexing Cane
@@ -262,6 +266,7 @@ instanceroot(241, {	-- Zul'Farrak
 			},
 		}),
 		n(7796, {	-- Nekrum Gutchewer
+			dungeonEncounterID = 598,	-- Nekrum Gutchewer
 			description = "He's linked to Shadowpriest Sezz'ziz. Both will aggro once the 100 troll assault on the pyramid is complete.",
 			groups = {
 				i(9471, {	-- Nekrum's Medallion
@@ -269,7 +274,8 @@ instanceroot(241, {	-- Zul'Farrak
 				}),
 			},
 		}),
-		e(487, {	-- Nekrum & Sezzi'ziz
+		e(487, {	-- Shadowpriest Sezz'ziz
+			dungeonEncounterID = 599,	-- Shadowpriest Sezz'ziz
 			creatureID = 7275,	-- Shadowpriest Sezz'ziz
 			groups = {
 				i(9475),	-- Diabolic Skiver
@@ -303,6 +309,7 @@ instanceroot(241, {	-- Zul'Farrak
 			description = "He's linked to Chief Ukorz Sandscalp, and both are immune to CC. It's generally preferred to kill Ruuzlu first, however.",
 		}),
 		e(489, {	-- Chief Ukorz Sandscalp
+			dungeonEncounterID = 600,	-- Chief Ukorz Sandscalp
 			creatureID = 7267,
 			groups = {
 				ach(639),	-- Zul'Farrak
@@ -321,10 +328,14 @@ instanceroot(241, {	-- Zul'Farrak
 			},
 		}),
 		n(7795, {	-- Hydromancer Velratha
-			i(9234),	-- Tiara of the Deep
-			i(10661),	-- Second Mosh'aru Tablet
+			dungeonEncounterID = 593,	-- Hydromancer Velratha
+			groups = {
+				i(9234),	-- Tiara of the Deep
+				i(10661),	-- Second Mosh'aru Tablet
+			},
 		}),
 		e(483, {	-- Gahz'rilla
+			dungeonEncounterID = 594,	-- Gahz'rilla
 			creatureID = 7273,
 			description = "Someone in your party must have the Mallet of Zul'Farrak to summon this boss!\n\nIf you have it, simply bang the Gong of Zul'Farrak. (after first confirming with your party...)",
 			provider = { "o", 141832 },	-- Gong of Zul'Farrak

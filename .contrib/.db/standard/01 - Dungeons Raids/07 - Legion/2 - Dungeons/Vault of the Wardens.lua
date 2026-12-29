@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(707, {	-- Vault of the Wardens
+		gameMapID = 1493,	-- Vault of the Wardens
+		journalInstanceID = 707,	-- Vault of the Wardens
 		coord = { 48.0, 82.1, AZSUNA },
 		maps = { 710, 711, 712 },
 		groups = {
@@ -49,35 +51,51 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				cr(95886, e(1468, {	-- Ash'golm
-					i(139468),	-- Bindings of the Windlord (rogue appearance)
+					dungeonEncounterID = 1816,	-- Ash'Golm
+					journalEncounterID = 1468,	-- Ash'golm
+					groups = {
+						i(139468),	-- Bindings of the Windlord (rogue appearance)
+					},
 				})),
 				cr(95888, e(1470, {	-- Cordana Felsong
-					ach(10801),	-- Vault of the Wardens
+					dungeonEncounterID = 1818,	-- Cordana Felsong
+					journalEncounterID = 1470,	-- Cordana Felsong
+					groups = {
+						ach(10801),	-- Vault of the Wardens
+					},
 				})),
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				cr(95885, e(1467, {	-- Tirathon Saltheril
-					i(134369),	-- Felbat Leather Boots
-					i(137509),	-- Glaivemaster's Studded Grips
-					i(137502),	-- Hood of Indignation
-					i(134390),	-- Mardum Chain Vest
-					i(137524),	-- Mortar Guard Shoulderplates
-					i(134398),	-- Netherwhisper Wristguard
-					i(134362),	-- Portalguard Wristguard
-					i(137532),	-- Seal of Saltheril
-					i(137517),	-- Striders of Furious Flight
-					i(137537),	-- Tirathon's Betrayal
-					i(137542),	-- Metamorphosis Spark
+					dungeonEncounterID = 1815,	-- Tirathon Saltheril
+					journalEncounterID = 1467,	-- Tirathon Saltheril
+					groups = {
+						i(134369),	-- Felbat Leather Boots
+						i(137509),	-- Glaivemaster's Studded Grips
+						i(137502),	-- Hood of Indignation
+						i(134390),	-- Mardum Chain Vest
+						i(137524),	-- Mortar Guard Shoulderplates
+						i(134398),	-- Netherwhisper Wristguard
+						i(134362),	-- Portalguard Wristguard
+						i(137532),	-- Seal of Saltheril
+						i(137517),	-- Striders of Furious Flight
+						i(137537),	-- Tirathon's Betrayal
+						i(137542),	-- Metamorphosis Spark
+					},
 				})),
 				cr(96015, e(1695, {	-- Inquisitor Tormentorum
-					i(137503),	-- Amice of Cruel Laughter
-					i(137525),	-- Blood-Spattered Gauntlets
-					i(137530),	-- Drape of Vile Misfortune
-					i(137511),	-- Hood of the Blind Executioner
-					i(137518),	-- Leggings of Biting Links
-					i(137538),	-- Orb of Torment
-					i(137544),	-- Prisoner's Wail
-					i(137543),	-- Soulsap Shackles
+					dungeonEncounterID = 1850,	-- Inquisitor Tormentorum
+					journalEncounterID = 1695,	-- Inquisitor Tormentorum
+					groups = {
+						i(137503),	-- Amice of Cruel Laughter
+						i(137525),	-- Blood-Spattered Gauntlets
+						i(137530),	-- Drape of Vile Misfortune
+						i(137511),	-- Hood of the Blind Executioner
+						i(137518),	-- Leggings of Biting Links
+						i(137538),	-- Orb of Torment
+						i(137544),	-- Prisoner's Wail
+						i(137543),	-- Soulsap Shackles
+					},
 				})),
 				cr(95886, e(1468, {	-- Ash'golm
 					i(137510),	-- Charskin Mantle
@@ -94,14 +112,18 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					i(137546),	-- Molten Giant's Eye
 				})),
 				cr(95887, e(1469, {	-- Glazer
-					i(137516),	-- Collar of Blindsight
-					i(137540),	-- Concave Reflecting Lens
-					i(137513),	-- Girdle of Lidless Sight
-					i(137506),	-- Gloves of Unseen Evil
-					i(137536),	-- Pendant of the Watchful Eye
-					i(137527),	-- Polished Jade Chestguard
-					i(137533),	-- Ring of Minute Mirrors
-					i(137547),	-- Pulsing Prism
+					dungeonEncounterID = 1817,	-- Glazer
+					journalEncounterID = 1469,	-- Glazer
+					groups = {
+						i(137516),	-- Collar of Blindsight
+						i(137540),	-- Concave Reflecting Lens
+						i(137513),	-- Girdle of Lidless Sight
+						i(137506),	-- Gloves of Unseen Evil
+						i(137536),	-- Pendant of the Watchful Eye
+						i(137527),	-- Polished Jade Chestguard
+						i(137533),	-- Ring of Minute Mirrors
+						i(137547),	-- Pulsing Prism
+					},
 				})),
 				cr(95888, e(1470, {	-- Cordana Felsong
 					i(137522),	-- Bracers of Twisted Revelation

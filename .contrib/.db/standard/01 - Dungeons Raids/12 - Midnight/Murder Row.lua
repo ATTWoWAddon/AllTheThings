@@ -21,6 +21,18 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[KYSTIA] = 3101,	-- Kystia Manaheart
+	[ZAEN] = 3102,	-- Zaen Bladesorrow
+	[XATHUUX] = 3103,	-- Xathuux the Annihilator
+	[LITHIEL] = 3105,	-- Lithiel Cinderfury
+}
+InstanceHelper.JournalEncounterIDs = {
+	[KYSTIA] = 2679,	-- Kystia Manaheart
+	[ZAEN] = 2680,	-- Zaen Bladesorrow
+	[XATHUUX] = 2681,	-- Xathuux the Annihilator
+	[LITHIEL] = 2682,	-- Lithiel Cinderfury
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
@@ -35,6 +47,8 @@ InRetailSeason = {	-- MID S2
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1304, {	-- Murder Row
+		gameMapID = 2813,	-- Murder Row
+		journalInstanceID = 1304,	-- Murder Row
 		InRetailSeason=InRetailSeason,
 		coord = { 56.8, 61.1, MAP.MIDNIGHT.SILVERMOON_CITY },
 		timeline = { ADDED_12_0_1_LAUNCH },

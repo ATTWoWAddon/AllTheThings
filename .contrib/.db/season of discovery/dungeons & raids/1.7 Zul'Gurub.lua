@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
+	gameMapID = 309,	-- Zul'Gurub
 	lore = "Over a thousand years ago the powerful Gurubashi Empire was torn apart by a massive civil war. An influential group of troll priests, known as the Atal'ai, called forth the avatar of an ancient and terrible blood god named Hakkar the Soulflayer. Though the priests were defeated and ultimately exiled, the great troll empire collapsed upon itself. The exiled priests fled far to the north, into the Swamp of Sorrows, where they erected a great temple to Hakkar in order to prepare for his arrival into the physical world.",
 	zoneTextAreaID = 19,	-- Zul'Gurub
 	timeline = { ADDED_1_7_0 },
@@ -1249,50 +1250,62 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			},
 		}),
 		n(14517, {	-- High Priestess Jeklik
-			i(19918),	-- Jeklik's Crusher
-			i(19915),	-- Zulian Defender
-			i(19923),	-- Jeklik's Opaline Talisman
-			i(19928),	-- Animist's Spaulders
-			i(20265),	-- Peacekeeper Boots
-			i(20262),	-- Seafury Boots
-			i(19920),	-- Primalist's Band
+			dungeonEncounterID = 785,	-- High Priestess Jeklik
+			groups = {
+				i(19918),	-- Jeklik's Crusher
+				i(19915),	-- Zulian Defender
+				i(19923),	-- Jeklik's Opaline Talisman
+				i(19928),	-- Animist's Spaulders
+				i(20265),	-- Peacekeeper Boots
+				i(20262),	-- Seafury Boots
+				i(19920),	-- Primalist's Band
+			},
 		}),
 		n(14507, {	-- High Priest Venoxis
-			applyclassicphase(PHASE_FIVE, i(22216)),	-- Venoxis's Venom Sac
-			i(19903),	-- Fang of Venoxis
-			i(19900),	-- Zulian Stone Axe
-			i(19907),	-- Zulian Tigerhide Cloak
-			i(19904),	-- Runed Bloodstained Hauberk
-			i(19906),	-- Blooddrenched Footpads
-			i(19905),	-- Zanzil's Band
+			dungeonEncounterID = 784,	-- High Priest Venoxis
+			groups = {
+				applyclassicphase(PHASE_FIVE, i(22216)),	-- Venoxis's Venom Sac
+				i(19903),	-- Fang of Venoxis
+				i(19900),	-- Zulian Stone Axe
+				i(19907),	-- Zulian Tigerhide Cloak
+				i(19904),	-- Runed Bloodstained Hauberk
+				i(19906),	-- Blooddrenched Footpads
+				i(19905),	-- Zanzil's Band
+			},
 		}),
 		n(14510, {	-- High Priestess Mar'li
-			i(19927),	-- Mar'li's Touch
-			i(20032),	-- Flowing Ritual Robes
-			i(19919),	-- Bloodstained Greaves
-			i(19925),	-- Band of Jin
-			i(19930),	-- Mar'li's Eye
-			i(19871),	-- Talisman of Protection
+			dungeonEncounterID = 786,	-- High Priestess Mar'li
+			groups = {
+				i(19927),	-- Mar'li's Touch
+				i(20032),	-- Flowing Ritual Robes
+				i(19919),	-- Bloodstained Greaves
+				i(19925),	-- Band of Jin
+				i(19930),	-- Mar'li's Eye
+				i(19871),	-- Talisman of Protection
+			},
 		}),
 		n(11382, {	-- Bloodlord Mandokir
-			ach(881, {	-- Swift Razzashi Raptor
-				provider = { "i", 19872 },	-- Swift Razzashi Raptor
-				filterID = MOUNTS,
-			}),
-			i(19872),	-- Swift Razzashi Raptor (MOUNT!)
-			i(19867),	-- Bloodlord's Defender
-			i(19874),	-- Halberd of Smiting
-			i(20038),	-- Mandokir's Sting
-			i(19866),	-- Warblade of the Hakkari [Offhand]
-			i(19870),	-- Hakkari Loa Cloak
-			i(19878),	-- Bloodsoaked Pauldrons
-			i(19869),	-- Blooddrenched Grips
-			i(19877),	-- Animist's Leggings
-			i(19895),	-- Bloodtinged Kilt
-			i(19873),	-- Overlord's Crimson Band
-			i(19863),	-- Primalist's Seal
-			i(19893),	-- Zanzil's Seal
-			i(22637),	-- Primal Hakkari Idol
+			dungeonEncounterID = 787,	-- Bloodlord Mandokir
+			groups = {
+				ach(881, {	-- Swift Razzashi Raptor
+					provider = { "i", 19872 },	-- Swift Razzashi Raptor
+					filterID = MOUNTS,
+				}),
+				i(19872),	-- Swift Razzashi Raptor (MOUNT!)
+				i(19867),	-- Bloodlord's Defender
+				i(19874),	-- Halberd of Smiting
+				i(20038),	-- Mandokir's Sting
+				i(19866),	-- Warblade of the Hakkari [Offhand]
+				i(19870),	-- Hakkari Loa Cloak
+				i(19878),	-- Bloodsoaked Pauldrons
+				i(19869),	-- Blooddrenched Grips
+				i(19877),	-- Animist's Leggings
+				i(19895),	-- Bloodtinged Kilt
+				i(19873),	-- Overlord's Crimson Band
+				i(19863),	-- Primalist's Seal
+				i(19893),	-- Zanzil's Seal
+				i(22637),	-- Primal Hakkari Idol
+			},
 		}),
 		o(180368, {	-- Tablet of Madness
 			description = "Alchemists with 300 skill can interact with the Tablet of Madness to learn the recipe.",
@@ -1390,42 +1403,58 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					},
 				}),
 				n(15082, {	-- Gri'lek
-					i(19939),	-- Gri'lek's Blood
-					i(19961),	-- Gri'lek's Grinder
-					i(19962),	-- Gri'lek's Carver
+					dungeonEncounterID = 788,	-- Edge of Madness
+					groups = {
+						i(19939),	-- Gri'lek's Blood
+						i(19961),	-- Gri'lek's Grinder
+						i(19962),	-- Gri'lek's Carver
+					},
 				}),
 				n(15083, {	-- Hazza'rah
-					i(19942),	-- Hazza'rah's Dream Thread
-					i(19967),	-- Thoughtblighter
-					i(19968),	-- Fiery Retributer
+					dungeonEncounterID = 788,	-- Edge of Madness
+					groups = {
+						i(19942),	-- Hazza'rah's Dream Thread
+						i(19967),	-- Thoughtblighter
+						i(19968),	-- Fiery Retributer
+					},
 				}),
 				n(15084, {	-- Renataki
-					i(19940),	-- Renataki's Tooth
-					i(19963),	-- Pitchfork of Madness
-					i(19964),	-- Renataki's Soul Conduit
+					dungeonEncounterID = 788,	-- Edge of Madness
+					groups = {
+						i(19940),	-- Renataki's Tooth
+						i(19963),	-- Pitchfork of Madness
+						i(19964),	-- Renataki's Soul Conduit
+					},
 				}),
 				n(15085, {	-- Wushoolay
-					i(19941),	-- Wushoolay's Mane
-					i(19965),	-- Wushoolay's Poker
-					i(19993),	-- Hoodoo Hunting Bow
+					dungeonEncounterID = 788,	-- Edge of Madness
+					groups = {
+						i(19941),	-- Wushoolay's Mane
+						i(19965),	-- Wushoolay's Poker
+						i(19993),	-- Hoodoo Hunting Bow
+					},
 				}),
 			},
 		}),
 		n(14509, {	-- High Priest Thekal
-			ach(880, {	-- Swift Zulian Tiger
-				provider = { "i", 19902 },	-- Swift Zulian Tiger
-				filterID = MOUNTS,
-			}),
-			i(19902),	-- Swift Zulian Tiger (MOUNT!)
-			i(19896),	-- Thekal's Grasp
-			i(19901),	-- Zulian Slicer
-			i(20266),	-- Peacekeeper Leggings
-			i(19899),	-- Ritualistic Legguards
-			i(20260),	-- Seafury Leggings
-			i(19897),	-- Betrayer's Boots
-			i(19898),	-- Seal of Jin
+			dungeonEncounterID = 789,	-- High Priest Thekal
+			groups = {
+				ach(880, {	-- Swift Zulian Tiger
+					provider = { "i", 19902 },	-- Swift Zulian Tiger
+					filterID = MOUNTS,
+				}),
+				i(19902),	-- Swift Zulian Tiger (MOUNT!)
+				i(19896),	-- Thekal's Grasp
+				i(19901),	-- Zulian Slicer
+				i(20266),	-- Peacekeeper Leggings
+				i(19899),	-- Ritualistic Legguards
+				i(20260),	-- Seafury Leggings
+				i(19897),	-- Betrayer's Boots
+				i(19898),	-- Seal of Jin
+			},
 		}),
 		n(15114, {	-- Gahz'ranka
+			dungeonEncounterID = 790,	-- Gahz'ranka
 			sourceQuest = 8227,	-- Nat's Measuring Tape
 			description = "You can fish up Zulian Mudskunk from the Muddy Churning Waters in the instance and the lures can be purchased from Nat Pagle once you have turned in Nat's Measuring Tape.",
 			cost = {
@@ -1441,6 +1470,7 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			},
 		}),
 		n(14515, {	-- High Priestess Arlokk
+			dungeonEncounterID = 791,	-- High Priestess Arlokk
 			provider = { "o", 180526 },	-- Gong of Bethekk
 			groups = {
 				i(19914),	-- Panther Hide Sack
@@ -1452,37 +1482,43 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			},
 		}),
 		n(11380, {	-- Jin'do the Hexxer
-			i(19891),	-- Jin'do's Bag of Whammies
-			i(19890),	-- Jin'do's Hexxer
-			i(19884),	-- Jin'do's Judgement
-			i(19886),	-- The Hexxer's Cover
-			i(19885),	-- Jin'do's Evil Eye
-			i(19888),	-- Overlord's Embrace
-			i(19889),	-- Blooddrenched Leggings
-			i(19875),	-- Bloodstained Coif
-			i(19894),	-- Bloodsoaked Gauntlets
-			i(19929),	-- Bloodtinged Gloves
-			i(19887),	-- Bloodstained Legplates
-			i(19892),	-- Animist's Boots
-			i(22637),	-- Primal Hakkari Idol
+			dungeonEncounterID = 792,	-- Jin'do the Hexxer
+			groups = {
+				i(19891),	-- Jin'do's Bag of Whammies
+				i(19890),	-- Jin'do's Hexxer
+				i(19884),	-- Jin'do's Judgement
+				i(19886),	-- The Hexxer's Cover
+				i(19885),	-- Jin'do's Evil Eye
+				i(19888),	-- Overlord's Embrace
+				i(19889),	-- Blooddrenched Leggings
+				i(19875),	-- Bloodstained Coif
+				i(19894),	-- Bloodsoaked Gauntlets
+				i(19929),	-- Bloodtinged Gloves
+				i(19887),	-- Bloodstained Legplates
+				i(19892),	-- Animist's Boots
+				i(22637),	-- Primal Hakkari Idol
+			},
 		}),
 		n(14834, {	-- Hakkar the Soulflayer
-			ach(688),	-- Zul'Gurub
-			i(19802),	-- Heart of Hakkar
-			i(19862),	-- Aegis of the Blood God
-			i(19852),	-- Ancient Hakkari Manslayer
-			i(19864),	-- Bloodcaller
-			i(19859),	-- Fang of the Faceless
-			i(19853),	-- Gurubashi Dwarf Destroyer
-			i(19861),	-- Touch of Chaos
-			i(19865),	-- Warblade of the Hakkari [Main Hand]
-			i(19854),	-- Zin'rokh, Destroyer of Worlds
-			i(19876),	-- Soul Corrupter's Necklace
-			i(19856),	-- The Eye of Hakkar
-			i(19857),	-- Cloak of Consumption
-			i(20264),	-- Peacekeeper Gauntlets
-			i(20257),	-- Seafury Gauntlets
-			i(19855),	-- Bloodsoaked Legplates
+			dungeonEncounterID = 793,	-- Hakkar the Soulflayer
+			groups = {
+				ach(688),	-- Zul'Gurub
+				i(19802),	-- Heart of Hakkar
+				i(19862),	-- Aegis of the Blood God
+				i(19852),	-- Ancient Hakkari Manslayer
+				i(19864),	-- Bloodcaller
+				i(19859),	-- Fang of the Faceless
+				i(19853),	-- Gurubashi Dwarf Destroyer
+				i(19861),	-- Touch of Chaos
+				i(19865),	-- Warblade of the Hakkari [Main Hand]
+				i(19854),	-- Zin'rokh, Destroyer of Worlds
+				i(19876),	-- Soul Corrupter's Necklace
+				i(19856),	-- The Eye of Hakkar
+				i(19857),	-- Cloak of Consumption
+				i(20264),	-- Peacekeeper Gauntlets
+				i(20257),	-- Seafury Gauntlets
+				i(19855),	-- Bloodsoaked Legplates
+			},
 		}),
 		})),
 		applyclassicphase(SOD_PHASE_FIVE, d(DIFFICULTY.SOD.PLAYER20, {
@@ -2597,50 +2633,62 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					},
 				}),
 				n(14517, {	-- High Priestess Jeklik
-					i(230911),	-- Jeklik's Crusher
-					i(230913),	-- Jeklik's Opaline Talisman
-					i(230912),	-- Animist's Spaulders
-					i(230914),	-- Peacekeeper Boots
-					i(230916),	-- Seafury Boots
-					i(230915),	-- Primalist's Band
-					i(232299),	-- Zulian Defender
+					dungeonEncounterID = 785,	-- High Priestess Jeklik
+					groups = {
+						i(230911),	-- Jeklik's Crusher
+						i(230913),	-- Jeklik's Opaline Talisman
+						i(230912),	-- Animist's Spaulders
+						i(230914),	-- Peacekeeper Boots
+						i(230916),	-- Seafury Boots
+						i(230915),	-- Primalist's Band
+						i(232299),	-- Zulian Defender
+					},
 				}),
 				n(14507, {	-- High Priest Venoxis
-					applyclassicphase(PHASE_FIVE, i(22216)),	-- Venoxis's Venom Sac
-					i(230865),	-- Fang of Venoxis
-					i(230868),	-- Zulian Stone Axe
-					i(232311),	-- Zulian Tigerhide Cloak
-					i(230864),	-- Runed Bloodstained Hauberk
-					i(230866),	-- Blooddrenched Footpads
-					i(230867),	-- Zanzil's Band
+					dungeonEncounterID = 784,	-- High Priest Venoxis
+					groups = {
+						applyclassicphase(PHASE_FIVE, i(22216)),	-- Venoxis's Venom Sac
+						i(230865),	-- Fang of Venoxis
+						i(230868),	-- Zulian Stone Axe
+						i(232311),	-- Zulian Tigerhide Cloak
+						i(230864),	-- Runed Bloodstained Hauberk
+						i(230866),	-- Blooddrenched Footpads
+						i(230867),	-- Zanzil's Band
+					},
 				}),
 				n(14510, {	-- High Priestess Mar'li
-					i(230918),	-- Mar'li's Touch
-					i(230917),	-- Flowing Ritual Robes
-					i(230919),	-- Bloodstained Greaves (Swapped?)
-					i(230921),	-- Band of Jin
-					i(230920),	-- Mar'li's Eye
-					i(230922),	-- Talisman of Protection
+					dungeonEncounterID = 786,	-- High Priestess Mar'li
+					groups = {
+						i(230918),	-- Mar'li's Touch
+						i(230917),	-- Flowing Ritual Robes
+						i(230919),	-- Bloodstained Greaves (Swapped?)
+						i(230921),	-- Band of Jin
+						i(230920),	-- Mar'li's Eye
+						i(230922),	-- Talisman of Protection
+					},
 				}),
 				n(11382, {	-- Bloodlord Mandokir
-					ach(881, {	-- Swift Razzashi Raptor
-						provider = { "i", 19872 },	-- Swift Razzashi Raptor
-						filterID = MOUNTS,
-					}),
-					i(19872),	-- Swift Razzashi Raptor (MOUNT!)
-					i(230989),	-- Bloodlord's Defender
-					i(230991),	-- Halberd of Smiting
-					i(230993),	-- Mandokir's Sting
-					i(230992),	-- Warblade of the Hakkari OH
-					i(230998),	-- Hakkari Loa Cloak
-					i(230996),	-- Bloodsoaked Pauldrons
-					i(230995),	-- Blooddrenched Grips
-					i(230994),	-- Animist's Leggings
-					i(230997),	-- Bloodtinged Kilt
-					i(230999),	-- Overlord's Crimson Band
-					i(231000),	-- Primalist's Seal
-					i(231001),	-- Zanzil's Seal
-					i(231512),	-- Primal Hakkari Idol
+					dungeonEncounterID = 787,	-- Bloodlord Mandokir
+					groups = {
+						ach(881, {	-- Swift Razzashi Raptor
+							provider = { "i", 19872 },	-- Swift Razzashi Raptor
+							filterID = MOUNTS,
+						}),
+						i(19872),	-- Swift Razzashi Raptor (MOUNT!)
+						i(230989),	-- Bloodlord's Defender
+						i(230991),	-- Halberd of Smiting
+						i(230993),	-- Mandokir's Sting
+						i(230992),	-- Warblade of the Hakkari OH
+						i(230998),	-- Hakkari Loa Cloak
+						i(230996),	-- Bloodsoaked Pauldrons
+						i(230995),	-- Blooddrenched Grips
+						i(230994),	-- Animist's Leggings
+						i(230997),	-- Bloodtinged Kilt
+						i(230999),	-- Overlord's Crimson Band
+						i(231000),	-- Primalist's Seal
+						i(231001),	-- Zanzil's Seal
+						i(231512),	-- Primal Hakkari Idol
+					},
 				}),
 				o(180368, {	-- Tablet of Madness
 					description = "Alchemists with 300 skill can interact with the Tablet of Madness to learn the recipe.",
@@ -2738,42 +2786,58 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 							},
 						}),
 						n(15082, {	-- Gri'lek
-							i(231513),	-- Gri'lek's Blood
-							i(231274),	-- Gri'lek's Grinder
-							i(231273),	-- Gri'lek's Carver
+							dungeonEncounterID = 788,	-- Edge of Madness
+							groups = {
+								i(231513),	-- Gri'lek's Blood
+								i(231274),	-- Gri'lek's Grinder
+								i(231273),	-- Gri'lek's Carver
+							},
 						}),
 						n(15083, {	-- Hazza'rah
-							i(231516),	-- Hazza'rah's Dream Thread
-							i(231276),	-- Thoughtblighter
-							i(19968),	-- Fiery Retributer Doublecheck
+							dungeonEncounterID = 788,	-- Edge of Madness
+							groups = {
+								i(231516),	-- Hazza'rah's Dream Thread
+								i(231276),	-- Thoughtblighter
+								i(19968),	-- Fiery Retributer Doublecheck
+							},
 						}),
 						n(15084, {	-- Renataki
-							i(231514),	-- Renataki's Tooth
-							i(231277),	-- Pitchfork of Madness
-							i(232309),	-- Renataki's Soul Conduit
+							dungeonEncounterID = 788,	-- Edge of Madness
+							groups = {
+								i(231514),	-- Renataki's Tooth
+								i(231277),	-- Pitchfork of Madness
+								i(232309),	-- Renataki's Soul Conduit
+							},
 						}),
 						n(15085, {	-- Wushoolay
-							i(231515),	-- Wushoolay's Mane
-							i(231279),	-- Wushoolay's Poker
-							i(231278),	-- Hoodoo Hunting Bow
+							dungeonEncounterID = 788,	-- Edge of Madness
+							groups = {
+								i(231515),	-- Wushoolay's Mane
+								i(231279),	-- Wushoolay's Poker
+								i(231278),	-- Hoodoo Hunting Bow
+							},
 						}),
 					},
 				}),
 				n(14509, {	-- High Priest Thekal
-					ach(880, {	-- Swift Zulian Tiger
-						provider = { "i", 19902 },	-- Swift Zulian Tiger
-						filterID = MOUNTS,
-					}),
-					i(19902),	-- Swift Zulian Tiger (MOUNT!)
-					i(230925),	-- Thekal's Grasp
-					i(230930),	-- Zulian Slicer
-					i(230926),	-- Peacekeeper Leggings
-					i(230927),	-- Ritualistic Legguards
-					i(230928),	-- Seafury Leggings
-					i(230923),	-- Betrayer's Boots
-					i(230929),	-- Seal of Jin
+					dungeonEncounterID = 789,	-- High Priest Thekal
+					groups = {
+						ach(880, {	-- Swift Zulian Tiger
+							provider = { "i", 19902 },	-- Swift Zulian Tiger
+							filterID = MOUNTS,
+						}),
+						i(19902),	-- Swift Zulian Tiger (MOUNT!)
+						i(230925),	-- Thekal's Grasp
+						i(230930),	-- Zulian Slicer
+						i(230926),	-- Peacekeeper Leggings
+						i(230927),	-- Ritualistic Legguards
+						i(230928),	-- Seafury Leggings
+						i(230923),	-- Betrayer's Boots
+						i(230929),	-- Seal of Jin
+					},
 				}),
 				n(15114, {	-- Gahz'ranka
+					dungeonEncounterID = 790,	-- Gahz'ranka
 					sourceQuest = 8227,	-- Nat's Measuring Tape
 					description = "You can fish up Zulian Mudskunk from the Muddy Churning Waters in the instance and the lures can be purchased from Nat Pagle once you have turned in Nat's Measuring Tape.",
 					cost = {
@@ -2789,6 +2853,7 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					},
 				}),
 				n(14515, {	-- High Priestess Arlokk
+					dungeonEncounterID = 791,	-- High Priestess Arlokk
 					provider = { "o", 180526 },	-- Gong of Bethekk
 					groups = {
 						i(230944),	-- Panther Hide Sack
@@ -2800,74 +2865,80 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					},
 				}),
 				n(11380, {	-- Jin'do the Hexxer
-					i(231005),	-- Jin'do's Bag of Whammies
-					i(231002),	-- Jin'do's Hexxer
-					i(231004),	-- Jin'do's Judgement
-					i(231013),	-- The Hexxer's Cover
-					i(231003),	-- Jin'do's Evil Eye
-					i(231012),	-- Overlord's Embrace
-					i(231009),	-- Blooddrenched Leggings
-					i(231007),	-- Bloodstained Coif
-					i(231010),	-- Bloodsoaked Gauntlets
-					i(231011),	-- Bloodtinged Gloves
-					i(231008),	-- Bloodstained Legplates
-					i(231006),	-- Animist's Boots
-					i(231512),	-- Primal Hakkari Idol
+					dungeonEncounterID = 792,	-- Jin'do the Hexxer
+					groups = {
+						i(231005),	-- Jin'do's Bag of Whammies
+						i(231002),	-- Jin'do's Hexxer
+						i(231004),	-- Jin'do's Judgement
+						i(231013),	-- The Hexxer's Cover
+						i(231003),	-- Jin'do's Evil Eye
+						i(231012),	-- Overlord's Embrace
+						i(231009),	-- Blooddrenched Leggings
+						i(231007),	-- Bloodstained Coif
+						i(231010),	-- Bloodsoaked Gauntlets
+						i(231011),	-- Bloodtinged Gloves
+						i(231008),	-- Bloodstained Legplates
+						i(231006),	-- Animist's Boots
+						i(231512),	-- Primal Hakkari Idol
+					},
 				}),
 				n(14834, {	-- Hakkar the Soulflayer
-					n(ZG_HAKKAR_HARDMODE, {
-						description = "When you leave a specific Priest or Priestess alive and defeat Hakkar, then there is a guaranteed chance that a piece of rare or epic loot from that boss will drop from Hakkar, including an Item from Hakkar himself.",
-						groups = {
-							i(231512),	-- Primal Hakkari Idol (Bonus)
-							i(231856),	-- Ancient Hakkari Manslayer (Hakkar)
-							i(231851),	-- Arlokk's Grasp
-							i(231858),	-- Bloodcaller (Hakkar)
-							i(231867),	-- Bloodlord's Defender
-							i(231855),	-- Fang of the Faceless
-							i(231874),	-- Fang of Venoxis
-							i(231870),	-- Halberd of Smiting
-							i(231861),	-- Jeklik's Crusher
-							i(231847),	-- Gri'lek's Grinder
-							i(231846),	-- Gri'lek's Carver
-							i(231852),	-- Gurubashi Dwarf Destroyer
-							i(231868),	-- Mandokir's Sting
-							i(231866),	-- Mar'li's Touch
-							i(231848),	-- Nat Pagle's Fish Terminator
-							i(231864),	-- Pitchfork of Madness
-							i(232310),	-- Renataki's Soul Conduit
-							i(231863),	-- Thoughtblighter
-							i(231849),	-- Tigule's Harpoon
-							i(231857),	-- Touch of Chaos
-							i(231853),	-- Warblade of the Hakkari MH BL
-							i(231869),	-- Warblade of the Hakkari OH BL
-							i(231850),	-- Will of Arlokk
-							i(231876),	-- Zulian Slicer
-							i(231875),	-- Thekal's Grasp
-							i(231865),	-- Zulian Scepter of Rites
-							i(231854),	-- Zin'rokh, Destroyer of Worlds
-							i(231859),	-- Jin'do's Hexxer
-							i(231860),	-- Jin'do's Judgement
-							i(231862),	-- Blazefury Retributer
-							i(231871),	-- Wushoolay's Poker
-							i(231872),	-- Hoodoo Hunting Bow
-							i(231873),	-- Zulian Stone Axe
-						},
-					}),
-					i(19802),	-- Heart of Hakkar
-					i(231289),	-- Aegis of the Blood God
-					i(231293),	-- Ancient Hakkari Manslayer
-					i(231296),	-- Bloodcaller
-					i(231301),	-- Fang of the Faceless
-					i(231302),	-- Gurubashi Dwarf Destroyer
-					i(231308),	-- Touch of Chaos
-					i(231309),	-- Warblade of the Hakkari MH
-					i(231315),	-- Zin'rokh, Destroyer of Worlds
-					i(231306),	-- Soul Corrupter's Necklace
-					i(231307),	-- The Eye of Hakkar
-					i(231300),	-- Cloak of Consumption
-					i(231303),	-- Peacekeeper Gauntlets
-					i(231305),	-- Seafury Gauntlets
-					i(231299),	-- Bloodsoaked Legplates
+					dungeonEncounterID = 793,	-- Hakkar the Soulflayer
+					groups = {
+						n(ZG_HAKKAR_HARDMODE, {
+							description = "When you leave a specific Priest or Priestess alive and defeat Hakkar, then there is a guaranteed chance that a piece of rare or epic loot from that boss will drop from Hakkar, including an Item from Hakkar himself.",
+							groups = {
+								i(231512),	-- Primal Hakkari Idol (Bonus)
+								i(231856),	-- Ancient Hakkari Manslayer (Hakkar)
+								i(231851),	-- Arlokk's Grasp
+								i(231858),	-- Bloodcaller (Hakkar)
+								i(231867),	-- Bloodlord's Defender
+								i(231855),	-- Fang of the Faceless
+								i(231874),	-- Fang of Venoxis
+								i(231870),	-- Halberd of Smiting
+								i(231861),	-- Jeklik's Crusher
+								i(231847),	-- Gri'lek's Grinder
+								i(231846),	-- Gri'lek's Carver
+								i(231852),	-- Gurubashi Dwarf Destroyer
+								i(231868),	-- Mandokir's Sting
+								i(231866),	-- Mar'li's Touch
+								i(231848),	-- Nat Pagle's Fish Terminator
+								i(231864),	-- Pitchfork of Madness
+								i(232310),	-- Renataki's Soul Conduit
+								i(231863),	-- Thoughtblighter
+								i(231849),	-- Tigule's Harpoon
+								i(231857),	-- Touch of Chaos
+								i(231853),	-- Warblade of the Hakkari MH BL
+								i(231869),	-- Warblade of the Hakkari OH BL
+								i(231850),	-- Will of Arlokk
+								i(231876),	-- Zulian Slicer
+								i(231875),	-- Thekal's Grasp
+								i(231865),	-- Zulian Scepter of Rites
+								i(231854),	-- Zin'rokh, Destroyer of Worlds
+								i(231859),	-- Jin'do's Hexxer
+								i(231860),	-- Jin'do's Judgement
+								i(231862),	-- Blazefury Retributer
+								i(231871),	-- Wushoolay's Poker
+								i(231872),	-- Hoodoo Hunting Bow
+								i(231873),	-- Zulian Stone Axe
+							},
+						}),
+						i(19802),	-- Heart of Hakkar
+						i(231289),	-- Aegis of the Blood God
+						i(231293),	-- Ancient Hakkari Manslayer
+						i(231296),	-- Bloodcaller
+						i(231301),	-- Fang of the Faceless
+						i(231302),	-- Gurubashi Dwarf Destroyer
+						i(231308),	-- Touch of Chaos
+						i(231309),	-- Warblade of the Hakkari MH
+						i(231315),	-- Zin'rokh, Destroyer of Worlds
+						i(231306),	-- Soul Corrupter's Necklace
+						i(231307),	-- The Eye of Hakkar
+						i(231300),	-- Cloak of Consumption
+						i(231303),	-- Peacekeeper Gauntlets
+						i(231305),	-- Seafury Gauntlets
+						i(231299),	-- Bloodsoaked Legplates
+					},
 				}),
 			},
 		})),

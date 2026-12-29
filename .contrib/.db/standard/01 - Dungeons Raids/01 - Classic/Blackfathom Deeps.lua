@@ -4,8 +4,11 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(227, {	-- Blackfathom Deeps
+		gameMapID = 48,	-- Blackfathom Deeps
 		-- #if BEFORE MOP
 		lore = "Situated along the Zoram Strand of Ashenvale, Blackfathom Deeps was once a glorious temple dedicated to the night elves' moon-goddess, Elune. However, the great Sundering shattered the temple - sinking it beneath the waves of the Veiled Sea. There it remained untouched - until, drawn by its ancient power - the naga and satyr emerged to plumb its secrets. Legends hold that the ancient beast, Aku'mai, has taken up residence within the temple's ruins. Aku'mai, a favored pet of the primordial Old Gods, has preyed upon the area ever since. Drawn to Aku'mai's presence, the cult known as the Twilight's Hammer has also come to bask in the Old Gods' evil presence.",
+		-- #else
+		journalInstanceID = 227,	-- Blackfathom Deeps
 		-- #endif
 		-- #if BEFORE CATA
 		zoneTextAreaID = 719,	-- Blackfathom Deeps
@@ -472,6 +475,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4887, {	-- Ghamoo-ra
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 6.0.1.18322
+				-- #if AFTER TBC
+				dungeonEncounterID = 219,	-- Ghamoo-ra
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 368,	-- Ghamoo-Ra
+				-- #endif
 				groups = {
 					i(6907),	-- Tortoise Armor
 					i(6908),	-- Ghamoo-ra's Bind
@@ -481,6 +490,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4831, {	-- Lady Sarevess
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 6.0.1.18322
+				-- #if AFTER TBC
+				dungeonEncounterID = 220,	-- Lady Sarevess
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 436,	-- Lady Sarevess
+				-- #endif
 				groups = {
 					i(11121),	-- Darkwater Talwar
 					i(3078),	-- Naga Heartpiercer
@@ -512,6 +527,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(6243, {	-- Gelihast
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 6.0.1.18322
+				-- #if AFTER TBC
+				dungeonEncounterID = 221,	-- Gelihast
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 426,	-- Gelihast
+				-- #endif
 				groups = {
 					i(6906),	-- Algae Fists
 					i(1470),	-- Murloc Skin Bag
@@ -522,6 +543,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4830, {	-- Old Serra'kis
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 6.0.1.18322
+				-- #if AFTER TBC
+				dungeonEncounterID = 224,	-- Old Serra'kis
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 447,	-- Old Serra'kis
+				-- #endif
 				groups = {
 					i(6904),	-- Bite of Serra'kis
 					i(6902),	-- Bands of Serra'kis
@@ -532,6 +559,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4832, {	-- Twilight Lord Kelris
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 6.0.1.18322
+				-- #if AFTER TBC
+				dungeonEncounterID = 225,	-- Twilight Lord Kelris
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 437,	-- Twilight Lord Kelris
+				-- #endif
 				groups = {
 					i(1155),	-- Rod of the Sleepwalker
 					i(6903),	-- Gaze Dreamer Pants
@@ -541,6 +574,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(4829, {	-- Aku'mai
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 6.0.1.18322
+				-- #if AFTER TBC
+				dungeonEncounterID = 226,	-- Aku'mai
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 444,	-- Aku'mai
+				-- #endif
 				groups = {
 					ach(632),	-- Blackfathom Deeps
 					ach(5041, {	-- Blackfathom Deeps Guild Run
@@ -553,6 +592,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #endif
 			}),
 			e(368, {	-- Ghamoo-Ra
+				dungeonEncounterID = 1667,	-- Ghamoo-ra
+				-- #if AFTER MOP
+				journalEncounterID = 368,	-- Ghamoo-Ra
+				-- #endif
 				creatureID = 74446,
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -567,6 +610,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(436, {	-- Domina <Mistress of Shadows>
+				dungeonEncounterID = 1668,	-- Domina
+				-- #if AFTER MOP
+				journalEncounterID = 436,	-- Domina
+				-- #endif
 				creatureID = 74476,
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -585,6 +632,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(426, {	-- Subjugator Kor'ul
+				dungeonEncounterID = 1669,	-- Subjugator Kor'ul
+				-- #if AFTER MOP
+				journalEncounterID = 426,	-- Subjugator Kor'ul
+				-- #endif
 				creatureID = 74565,
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -597,6 +648,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1145, {	-- Thruk
+				dungeonEncounterID = 1675,	-- Thruk
+				-- #if RETAIL
+				journalEncounterID = 1145,	-- Thruk
+				-- #endif
 				creatureID = 74505,
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -609,6 +664,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(447, {	-- Guardian of the Deep
+				dungeonEncounterID = 1676,	-- Guardian of the Deep
+				-- #if AFTER MOP
+				journalEncounterID = 447,	-- Guardian of the Deep
+				-- #endif
 				crs = {
 					75410,	-- Guardian of the Deep [Netted by Thruk]
 					74508,	-- Guardian of the Deep [Fight location]
@@ -624,6 +683,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1144, {	-- Executioner Gore
+				dungeonEncounterID = 1670,	-- Executioner Gore
+				-- #if RETAIL
+				journalEncounterID = 1144,	-- Executioner Gore
+				-- #endif
 				creatureID = 74988,
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -632,6 +695,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(437, {	-- Twilight Lord Bathiel
+				dungeonEncounterID = 1671,	-- Twilight Lord Bathiel
+				-- #if AFTER MOP
+				journalEncounterID = 437,	-- Twilight Lord Bathiel
+				-- #endif
 				creatureID = 74728,
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -649,6 +716,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(444, {	-- Aku'mai
+				dungeonEncounterID = 1672,	-- Aku'mai
+				-- #if AFTER MOP
+				journalEncounterID = 444,	-- Aku'mai
+				-- #endif
 				creatureID = 75408,
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -671,6 +742,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(227, {
+		-- journalInstanceID = 227, gameMapID = 48,	-- Blackfathom Deeps (inherited from the main declaration)
 		q(35929),	-- Blackfathom Deeps Reward Quest - Normal completion
 		q(35930),	-- Blackfathom Deeps (Bonus) Reward Quest
 	}),

@@ -61,6 +61,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 				end]],
 				groups = {
 					inst(2974, {	-- Blackmaw Hold
+						-- gameMapID = 2974,	-- Inherited from Blackmaw Hold
 						groups = sharedData({
 							isDaily = true,
 						},{
@@ -74,6 +75,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						}),
 					}),
 					inst(228, {	-- Blackrock Depths
+						-- gameMapID = 230,	-- Inherited from Blackrock Depths
 						mapID = MAP.BLACKROCK_DEPTHS,
 						groups = sharedData({
 							isDaily = true,
@@ -91,6 +93,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						}),
 					}),
 					inst(229, {	-- Blackrock Spire
+						-- gameMapID = 229,	-- Inherited from Blackrock Spire
 						mapID = MAP.BLACKROCK_SPIRE,
 						groups = sharedData({
 							isDaily = true,
@@ -110,6 +113,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						}),
 					}),
 					inst(230, {	-- Dire Maul
+						-- gameMapID = 429,	-- Inherited from Dire Maul
 						maps = {
 							MAP.DIRE_MAUL_WARPWOOD_QUARTER,
 						},
@@ -125,6 +129,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						}),
 					}),
 					inst(246, {	-- Scholomance
+						-- gameMapID = 289,	-- Inherited from Scholomance
 						mapID = MAP.SCHOLOMANCE,
 						groups = sharedData({
 							isDaily = true,
@@ -145,6 +150,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						}),
 					}),
 					inst(236, {	-- Stratholme
+						-- gameMapID = 329,	-- Inherited from Stratholme
 						mapID = MAP.STRATHOLME,
 						groups = sharedData({
 							isDaily = true,
@@ -166,6 +172,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						}),
 					}),
 					inst(3001, {	-- The Shaper's Terrace
+						-- gameMapID = 3001,	-- Inherited from The Shaper's Terrace
 						groups = sharedData({
 							isDaily = true,
 						},{
@@ -178,6 +185,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 						}),
 					}),
 					inst(237, {	-- The Temple of Atal'hakkar
+						-- gameMapID = 109,	-- Inherited from The Temple of Atal'hakkar
 						mapID = MAP.SUNKEN_TEMPLE,
 						groups = sharedData({
 							isDaily = true,

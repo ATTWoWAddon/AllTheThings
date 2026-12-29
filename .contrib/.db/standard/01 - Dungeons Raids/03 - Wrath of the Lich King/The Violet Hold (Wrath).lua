@@ -24,11 +24,43 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if BEFORE WOD
+	[EREKEM] = 2658,	-- Erekem
+	[MORAGG] = 2659,	-- Moragg
+	[ICHORON] = 2660,	-- Ichoron
+	[XEVOZZ] = 2661,	-- Xevozz
+	[LEVANTHOR] = 2662,	-- Lavanthor
+	[ZURAMAT] = 2663,	-- Zuramat
+	-- #endif
+	-- #if RETAIL
+	[CYANIGOSA] = 2020,	-- Cyanigosa
+	-- #elseif MOP
+	[CYANIGOSA] = { [DIFFICULTY.DUNGEON.NORMAL] = 545 },	-- Cyanigosa
+	-- #else
+	[CYANIGOSA] = 545,	-- Cyanigosa
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[EREKEM] = 626,	-- Erekem
+	[MORAGG] = 627,	-- Moragg
+	[ICHORON] = 628,	-- Ichoron
+	[XEVOZZ] = 629,	-- Xevozz
+	[LEVANTHOR] = 630,	-- Lavanthor
+	[ZURAMAT] = 631,	-- Zuramat the Obliterator
+	[CYANIGOSA] = 632,	-- Cyanigosa
+}
+-- #endif
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(283, {	-- The Violet Hold (Wrath)
+		gameMapID = 608,	-- The Violet Hold (Wrath)
+		-- #if AFTER MOP
+		journalInstanceID = 283,	-- The Violet Hold (Wrath)
+		-- #endif
 		description = "The bosses are random on all difficulties.",
 		mapID = THE_VIOLET_HOLD_WRATH,
 		coord = { 66.6, 67.9, NORTHREND_DALARAN },
@@ -403,6 +435,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(283, {
+		-- journalInstanceID = 283, gameMapID = 608,	-- The Violet Hold (inherited from the main declaration)
 		q(35478),	-- The Violet Hold Reward Quest - Normal completion
 		q(35480),	-- The Violet Hold Reward Quest - Heroic completion
 	}),

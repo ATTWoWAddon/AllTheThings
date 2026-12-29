@@ -22,6 +22,18 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[TRINITY] = 3199,	-- Lightblossom Trinity
+	[IKUZZ] = 3200,	-- Ikuzz the Light Hunter
+	[RUIA] = 3201,	-- Lightwarden Ruia
+	[ZIEKKET] = 3202,	-- Ziekett
+}
+InstanceHelper.JournalEncounterIDs = {
+	[TRINITY] = 2769,	-- Lightblossom Trinity
+	[IKUZZ] = 2770,	-- Ikuzz the Light Hunter
+	[RUIA] = 2771,	-- Lightwarden Ruia
+	[ZIEKKET] = 2772,	-- Ziekket
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
@@ -38,6 +50,8 @@ InRetailSeason = {	-- MID S2
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1309, {	-- The Blinding Vale
+		gameMapID = 2859,	-- The Blinding Vale
+		journalInstanceID = 1309,	-- The Blinding Vale
 		InRetailSeason=InRetailSeason,
 		coord = { 27.2, 78.0, MAP.MIDNIGHT.HARANDAR },
 		timeline = { ADDED_12_0_1_LAUNCH },

@@ -4,8 +4,11 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(233, {	-- Razorfen Downs
+		gameMapID = 129,	-- Razorfen Downs
 		-- #if BEFORE MOP
 		lore = "Crafted from the same mighty vines as Razorfen Kraul, Razorfen Downs is the traditional capital city of the quillboar race. The sprawling, thorn-ridden labyrinth houses a veritable army of loyal quillboar as well as their high priests - the Death's Head tribe. Recently, however, a looming shadow has fallen over the crude den. Agents of the undead Scourge - led by the lich, Amnennar the Coldbringer - have taken control over the quillboar race and turned the maze of thorns into a bastion of undead might. Now the quillboar fight a desperate battle to reclaim their beloved city before Amnennar spreads his control across the Barrens.",
+		-- #else
+		journalInstanceID = 233,	-- Razorfen Downs
 		-- #endif
 		zoneTextAreaID = 722,	-- Razorfen Downs
 		mapID = RAZORFEN_DOWNS,
@@ -311,6 +314,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #if BEFORE 6.0.2
 			n(7355, {	-- Tuten'kash
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2780,	-- Tuten'kash
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 434,	-- Tuten'kash
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 432,	-- Tuten'kash
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(10776),	-- Silky Spider Cape
@@ -319,6 +330,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(7356, {	-- Plaguemaw the Rotting
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2781,	-- Plaguemaw the Rotting
+				-- #endif
 				sourceQuests = {
 					3525,	-- Extinguishing the Idol (Before Cataclysm)
 					-- #if AFTER CATA
@@ -333,6 +347,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(1142, {	-- Aarux
+				dungeonEncounterID = 1662,	-- Aaurx
+				-- #if RETAIL
+				journalEncounterID = 1142,	-- Aarux
+				-- #endif
 				creatureID = 74412,	-- Aarux
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -383,6 +401,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #if BEFORE 6.0.2
 			n(7357, {	-- Mordresh Fire Eye
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2782,	-- Mordresh Fire Eye
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 435,	-- Mordresh Fire Eye
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 433,	-- Mordresh Fire Eye
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(10770),	-- Mordresh's Lifeless Skull
@@ -392,6 +418,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(433, {	-- Mordresh Fire Eye
+				dungeonEncounterID = 1663,	-- Mordresh Fire Eye
+				-- #if AFTER MOP
+				journalEncounterID = 433,	-- Mordresh Fire Eye
+				-- #endif
 				creatureID = 74347,	-- Mordresh Fire Eye
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -401,6 +431,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1143, {	-- Mushlump
+				dungeonEncounterID = 1664,	-- Mushlump
+				-- #if RETAIL
+				journalEncounterID = 1143,	-- Mushlump
+				-- #endif
 				creatureID = 74435,	-- Mushlump
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -413,6 +447,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #if BEFORE 6.0.2
 			n(8567, {	-- Glutton
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2784,	-- Glutton
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 436,	-- Glutton
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 434,	-- Glutton
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					i(10772),	-- Glutton's Cleaver
@@ -420,6 +462,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(7354, {	-- Ragglesnout
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2783,	-- Ragglesnout
+				-- #endif
 				description = "This is a rare spawn that is not always present.",
 				timeline = { REMOVED_6_0_2 },
 				groups = {
@@ -429,6 +474,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(7358, {	-- Amnennar the Coldbringer
+				-- #if BEFORE TBC
+				dungeonEncounterID = 2785,	-- Amnennar the Coldbringer
+				-- #elseif BEFORE WOD
+				dungeonEncounterID = 437,	-- Amnennar the Coldbringer
+				-- #endif
+				-- #if MOP
+				journalEncounterID = 435,	-- Amnennar the Coldbringer
+				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				groups = {
 					ach(636),	-- Razorfen Downs
@@ -445,6 +498,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #endif
 			e(1146, {	-- Death Speaker Blackthorn
+				dungeonEncounterID = 1665,	-- Death Speaker Blackthorn
+				-- #if RETAIL
+				journalEncounterID = 1146,	-- Death Speaker Blackthorn
+				-- #endif
 				creatureID = 74875,	-- Death Speaker Blackthorn
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -459,6 +516,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1141, {	-- Amnennar the Coldbringer
+				dungeonEncounterID = 1666,	-- Amnennar the Coldbringer
+				-- #if RETAIL
+				journalEncounterID = 1141,	-- Amnennar the Coldbringer
+				-- #endif
 				crs = {
 					74876,	-- Amnennar's Phylactery
 					74434,	-- Amnennar the Coldbringer
@@ -480,6 +541,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(233, {
+		-- journalInstanceID = 233, gameMapID = 129,	-- Razorfen Downs (inherited from the main declaration)
 		q(35598),	-- Razorfen Downs Reward Quest - Normal completion
 	}),
 }));

@@ -53,6 +53,7 @@ local ESSENCE_OF_ERANIKUS_OWN_WORDS_OnUpdate = [[function(t)
 end]];
 
 instanceroot(237, {	-- The Temple of Atal'hakkar
+	gameMapID = 109,	-- The Temple of Atal'hakkar
 	lore = "Over a thousand years ago, the powerful Gurubashi Empire was torn apart by a massive civil war. An influential group of troll priests, known as the Atal'ai, attempted to bring back an ancient blood god named Hakkar the Soulflayer. Though the priests were defeated and ultimately exiled, the great troll empire buckled in upon itself. The exiled priests fled far to the north, into the Swamp of Sorrows. There they erected a great temple to Hakkar - where they could prepare for his arrival into the physical world. The great dragon Aspect, Ysera, learned of the Atal'ai's plans and smashed the temple beneath the marshes. To this day, the temple's drowned ruins are guarded by the green dragons who prevent anyone from getting in or out. However, it is believed that some of the fanatical Atal'ai may have survived Ysera's wrath - and recommitted themselves to the dark service of Hakkar.",
 	icon = 136360,
 	zoneTextAreaIDs = {
@@ -467,6 +468,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			},
 		}),
 		e(457, {	-- Avatar of Hakkar
+			dungeonEncounterID = 3583,	-- Avatar of Hakkar
 			description = "Requires the use of the Egg of Hakkar or Yeh'kinya's Scroll to summon.\n\nOnce you start the fight, the room will fill with a variety of creatures. You need to kill the 4 Wind Serpents that appear, and loot the blood off of them, and use it to douse one of the fires in each corner of the room.\n\nEvery time you douse a fire, a dragonkin will walk in and start channeling a spell on Hakkar. Do not let them complete this channel.\n\nThe boss spawns after all 4 flames are doused.",
 			crs = {
 				8443,	-- Avatar of Hakkar
@@ -521,6 +523,7 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 			},
 		}),
 		e(463, {	-- Shade of Erankikus
+			dungeonEncounterID = 3584,	-- Shade of Eranikus
 			creatureID = 5709,
 			groups = {
 				i(10454),	-- Essence of Eranikus

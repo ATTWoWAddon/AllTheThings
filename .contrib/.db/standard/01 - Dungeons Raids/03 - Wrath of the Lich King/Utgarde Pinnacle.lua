@@ -21,11 +21,41 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[SVALA] = 2030,	-- Svala Sorrowgrave
+	[GORTOK] = 2027,	-- Gortok Palehoof
+	[SKADI] = 2029,	-- Skadi the Ruthless
+	[YMIRON] = 2028,	-- King Ymiron
+	-- #elseif MOP
+	[SVALA] = { [DIFFICULTY.DUNGEON.NORMAL] = 577 },	-- Svala Sorrowgrave
+	[GORTOK] = { [DIFFICULTY.DUNGEON.NORMAL] = 579 },	-- Gortok Palehoof
+	[SKADI] = { [DIFFICULTY.DUNGEON.NORMAL] = 581 },	-- Skadi the Ruthless
+	[YMIRON] = { [DIFFICULTY.DUNGEON.NORMAL] = 583 },	-- King Ymiron
+	-- #else
+	[SVALA] = 577,	-- Svala Sorrowgrave
+	[GORTOK] = 579,	-- Gortok Palehoof
+	[SKADI] = 581,	-- Skadi the Ruthless
+	[YMIRON] = 583,	-- King Ymiron
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[SVALA] = 641,	-- Svala Sorrowgrave
+	[GORTOK] = 642,	-- Gortok Palehoof
+	[SKADI] = 643,	-- Skadi the Ruthless
+	[YMIRON] = 644,	-- King Ymiron
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(286, {	-- Utgarde Pinnacle
+		gameMapID = 575,	-- Utgarde Pinnacle
+		-- #if AFTER MOP
+		journalInstanceID = 286,	-- Utgarde Pinnacle
+		-- #endif
 		mapID = UTGARDE_PINNACLE,
 		coord = { 57.0, 47.0, HOWLING_FJORD },
 		timeline = { ADDED_3_0_2 },
@@ -437,6 +467,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(286, {
+		-- journalInstanceID = 286, gameMapID = 575,	-- Utgarde Pinnacle (inherited from the main declaration)
 		q(35452),	-- Utgarde Pinnacle - Bonus Objective Reward
 		q(35454),	-- Utgarde Pinnacle - Bonus Objective Reward
 		q(35449),	-- Utgarde Pinnacle Reward Quest - Normal completion

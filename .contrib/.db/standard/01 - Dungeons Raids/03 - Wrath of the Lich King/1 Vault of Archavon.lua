@@ -4,6 +4,10 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(753, {	-- Vault of Archavon
+		gameMapID = 624,	-- Vault of Archavon
+		-- #if RETAIL
+		journalInstanceID = 753,	-- Vault of Archavon
+		-- #endif
 		lore = "Overlooking the frozen plains of the Great Dragonblight and the inhospitable wastes of Borean Tundra lies a region known to the denizens of Northrend as Wintergrasp. Seated atop a high plateau, Wintergrasp has remained undisturbed for ages, its icy winds howling unheard amongst the ancient titan fortifications that dot the landscape. The fortress with its domed watchtowers guards the entrance to the Vault of Archavon, which contains titan relics of untold power, protected by ancient giants. It is their task to protect the artifacts, and they are bitter about the intrusion by both sides.\n\nHowever, an abundance of elemental materials and its strategically important titan fortifications are making Wintergrasp the focus of a vicious tug-of-war between the Horde and the Alliance. And then there are the persistent rumors of an ancient titan vault beneath Wintergrasp's keep. One can only marvel at the thought of what treasures may be waiting there...",
 		mapID = VAULT_OF_ARCHAVON,
 		coord = { 50.0, 11.9, WINTERGRASP },
@@ -44,6 +48,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					},
 				})),
 				applyclassicphase(WRATH_PHASE_THREE, e(1599, {	-- Koralon the Flame Watcher
+					-- #if WRATH
+					dungeonEncounterID = 776,	-- Koralon the Flame Watcher
+					-- #else
+					dungeonEncounterID = 1128,	-- Koralon the Flame Watcher
+					-- #endif
+					-- #if RETAIL
+					journalEncounterID = 1599,	-- Koralon the Flame Watcher
+					-- #endif
 					creatureID = 35013,
 					timeline = { ADDED_3_2_0 },
 					groups = {
@@ -212,6 +224,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					},
 				})),
 				applyclassicphase(WRATH_PHASE_TWO, e(1598, {	-- Emalon the Storm Watcher
+					-- #if WRATH
+					dungeonEncounterID = 774,	-- Emalon the Storm Watcher
+					-- #else
+					dungeonEncounterID = 1127,	-- Emalon the Storm Watcher
+					-- #endif
+					-- #if RETAIL
+					journalEncounterID = 1598,	-- Emalon the Storm Watcher
+					-- #endif
 					creatureID = 33993,
 					timeline = { ADDED_3_1_0 },
 					groups = {
@@ -335,6 +355,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					},
 				})),
 				applyclassicphase(WRATH_PHASE_FOUR, e(1600, {	-- Toravon the Ice Watcher
+					-- #if WRATH
+					dungeonEncounterID = 885,	-- Toravon the Ice Watcher
+					-- #else
+					dungeonEncounterID = 1129,	-- Toravon the Ice Watcher
+					-- #endif
+					-- #if RETAIL
+					journalEncounterID = 1600,	-- Toravon the Ice Watcher
+					-- #endif
 					creatureID = 38433,
 					timeline = { ADDED_3_3_2 },
 					groups = {
@@ -459,6 +487,14 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					},
 				})),
 				e(1597, {	-- Archavon the Stone Watcher
+					-- #if WRATH
+					dungeonEncounterID = 772,	-- Archavon the Stone Watcher
+					-- #else
+					dungeonEncounterID = 1126,	-- Archavon the Stone Watcher
+					-- #endif
+					-- #if RETAIL
+					journalEncounterID = 1597,	-- Archavon the Stone Watcher
+					-- #endif
 					creatureID = 31125,
 					groups = {
 						ach(1722),	-- Archavon the Stone Watcher (10 player)

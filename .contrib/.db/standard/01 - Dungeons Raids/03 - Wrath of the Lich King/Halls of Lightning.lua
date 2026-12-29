@@ -18,11 +18,41 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[BJARNGRIM] = 1987,	-- General Bjarngrim
+	[VOLKHAN] = 1985,	-- Volkhan
+	[IONAR] = 1984,	-- Ionar
+	[LOKEN] = 1986,	-- Loken
+	-- #elseif MOP
+	[BJARNGRIM] = { [DIFFICULTY.DUNGEON.NORMAL] = 555 },	-- General Bjarngrim
+	[VOLKHAN] = { [DIFFICULTY.DUNGEON.NORMAL] = 557 },	-- Volkhan
+	[IONAR] = { [DIFFICULTY.DUNGEON.NORMAL] = 559 },	-- Ionar
+	[LOKEN] = { [DIFFICULTY.DUNGEON.NORMAL] = 561 },	-- Loken
+	-- #else
+	[BJARNGRIM] = 555,	-- General Bjarngrim
+	[VOLKHAN] = 557,	-- Volkhan
+	[IONAR] = 559,	-- Ionar
+	[LOKEN] = 561,	-- Loken
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[BJARNGRIM] = 597,	-- General Bjarngrim
+	[VOLKHAN] = 598,	-- Volkhan
+	[IONAR] = 599,	-- Ionar
+	[LOKEN] = 600,	-- Loken
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(275, {	-- Halls of Lightning
+		gameMapID = 602,	-- Halls of Lightning
+		-- #if AFTER MOP
+		journalInstanceID = 275,	-- Halls of Lightning
+		-- #endif
 		lore = "Upon departing Azeroth, the titans entrusted loyal protectors with safeguarding Ulduar, an enigmatic city nestled in the mountains of the Storm Peaks. Designated supreme among his brethren was the guardian known as Loken, but with the power of the titan complex in his hands, he turned to darkness and plunged the region into chaos.",
 		mapID = HALLS_OF_LIGHTNING,
 		coord = { 38.0, 14.7, THE_STORM_PEAKS },
@@ -458,6 +488,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(275, {
+		-- journalInstanceID = 275, gameMapID = 602,	-- Halls of Lightning (inherited from the main declaration)
 		q(35456),	-- Halls of Lightning Reward Quest - Normal completion
 		q(35457),	-- Halls of Lightning Reward Quest - ?
 		q(35458),	-- Halls of Lightning Reward Quest - Heroic completion

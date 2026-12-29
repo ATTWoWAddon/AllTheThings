@@ -64,6 +64,7 @@ local SERVICE_ENTRANCE = createHeader({
 });
 
 instanceroot(236, {	-- Stratholme
+	gameMapID = 329,	-- Stratholme
 	lore = "Once the jewel of northern Lordaeron, the city of Stratholme is where Prince Arthas turned against his mentor, Uther Lightbringer, and slaughtered hundreds of his own subjects who were believed to have contracted the dreaded plague of undeath. Arthas' downward spiral and ultimate surrender to the Lich King soon followed. The broken city is now inhabited by the undead Scourge	-- led by the powerful lich, Kel'Thuzad. A contingent of Scarlet Crusaders, led by Grand Crusader Dathrohan, also holds a portion of the ravaged city. The two sides are locked in constant, violent combat. Those adventurers brave (or foolish) enough to enter Stratholme will be forced to contend with both factions before long. It is said that the city is guarded by three massive watchtowers, as well as powerful necromancers, banshees and abominations. There have also been reports of a malefic Death Knight riding atop an unholy steed, dispensing indiscriminate wrath on all those who venture within the realm of the Scourge.",
 	zoneTextAreaID = 2017,	-- Stratholme
 	mapID = STRATHOLME,
@@ -541,12 +542,16 @@ instanceroot(236, {	-- Stratholme
 				}),
 				n(RARES, {
 					n(10393, {	-- Skul
-						i(13396),	-- Skul's Ghastly Touch
-						i(13394),	-- Skul's Cold Embrace
-						i(13395),	-- Skul's Fingerbone Claws
+						dungeonEncounterID = 2799,	-- Skul
+						groups = {
+							i(13396),	-- Skul's Ghastly Touch
+							i(13394),	-- Skul's Cold Embrace
+							i(13395),	-- Skul's Fingerbone Claws
+						},
 					}),
 				}),
 				n(11058, {	-- Fras Siabi / Ezra Grimm
+					dungeonEncounterID = 2797,	-- Ezra Grimm
 					description = "In order to summon this boss, one of your party members must be on the quest.",
 					groups = {
 						i(13172),	-- Siabi's Premium Tobacco / Grimm's Premium Tobacco
@@ -564,6 +569,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(11143, {	-- Postmaster Malown
+					dungeonEncounterID = 2798,	-- Postmaster Malown
 					description =
 						"Use the keys dropped by the Courier to open 3 mailboxes in the instance to get Postmaster Malown to spawn.",
 					cost = {
@@ -609,6 +615,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(443, {	-- Hearthsinger Forresten
+					dungeonEncounterID = 473,	-- Hearthsinger Forresten
 					creatureID = 10558,	-- Hearthsinger Forresten
 					groups = {
 						applyclassicphase(SOD_PHASE_FOUR, i(228502, {	-- Piccolo of the Flaming Fire
@@ -644,6 +651,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(450, {	-- The Unforgiven
+					dungeonEncounterID = 472,	-- The Unforgiven
 					creatureID = 10516,	-- The Unforgiven
 					groups = {
 						i(13408),	-- Soul Breaker
@@ -664,6 +672,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(445, {	-- Timmy the Cruel
+					dungeonEncounterID = 474,	-- Timmy the Cruel
 					creatureID = 10808,	-- Timmy the Cruel
 					groups = {
 						i(13401),	-- The Cruel Hand of Timmy
@@ -694,12 +703,16 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(11032, {	-- Malor the Zealous [Classic] / Commander Malor [CATA+]
-					i(12845, {	-- Medallion of Faith
-						provider = { "o", 176112 },	-- Malor's Strongbox
-						description = "Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",
-					}),
+					dungeonEncounterID = 476,	-- Malor the Zealous
+					groups = {
+						i(12845, {	-- Medallion of Faith
+							provider = { "o", 176112 },	-- Malor's Strongbox
+							description = "Located in Malor's Strongbox. Can be turned in to Aurius on the Dead side of Stratholme to have him aide you during the Baron Rivendare encounter.",
+						}),
+					},
 				}),
 				n(11120, {	-- Crimson Hammersmith [Classic] / Risen Hammersmith [CATA+]
+					dungeonEncounterID = 2796,	-- Crimson Hammersmith
 					provider = { "o", 176325 },	-- Blacksmithing Plans
 					description = "Found in the Hoard on the way to Cannon Master Willey.",
 					groups = {
@@ -716,6 +729,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(446, {	-- Cannon Master Willey [Classic] / Willey Hopebreaker [CATA+]
+					dungeonEncounterID = 475,	-- Cannon Master Willey
 					creatureID = 10997,	-- Cannon Master Willey [Classic] / Willey Hopebreaker [CATA+]
 					groups = {
 						applyclassicphase(SOD_PHASE_FOUR, i(228307, {	-- Plans: Deadly Heartseeker (RECIPE!)
@@ -758,6 +772,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(448, {	-- Archivist Galford [Classic] / Instructor Galford [CATA+]
+					dungeonEncounterID = 477,	-- Archivist Galford
 					creatureID = 10811,	-- Archivist Galford [Classic] / Instructor Galford [CATA+]
 					groups = {
 						i(14679, {	-- Of Love and Family
@@ -782,6 +797,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(449, {	-- Balnazzar
+					dungeonEncounterID = 478,	-- Balnazzar
 					creatureID = 10813,	-- Balnazzar
 					crs = { 10812 },	-- Grand Crusader Dathrohan
 					groups = {
@@ -917,12 +933,16 @@ instanceroot(236, {	-- Stratholme
 				}),
 				n(RARES, {
 					n(10809, {	-- Stonespine
-						i(13399),	-- Gargoyle Shredder Talons
-						i(13397),	-- Stoneskin Gargoyle Cape
-						i(13954),	-- Verdant Footpads
+						dungeonEncounterID = 2800,	-- Stonespine
+						groups = {
+							i(13399),	-- Gargoyle Shredder Talons
+							i(13397),	-- Stoneskin Gargoyle Cape
+							i(13954),	-- Verdant Footpads
+						},
 					}),
 				}),
 				e(452, {	-- Nerub'enkan
+					dungeonEncounterID = 480,	-- Nerub'enkan
 					creatureID = 10437,	-- Nerub'enkan
 					groups = {
 						i(13176, {	-- Scourge Data
@@ -952,6 +972,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				n(11121, {	-- Black Guard Swordsmith
+					dungeonEncounterID = 2795,	-- Black Guard Swordsmith
 					providers = {
 						{ "o", 176325 },	-- Blacksmithing Plans
 						-- This is what it should be, but since tooltips for objects with EXACTLY THE SAME NAME are wonky in the same instance (due to a lack of coordinates....), this is necessary to make the tooltips make more sense.
@@ -972,6 +993,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(451, {	-- Baroness Anastari
+					dungeonEncounterID = 479,	-- Baroness Anastari
 					creatureID = 10436,	-- Baroness Anastari
 					groups = {
 						i(13534),	-- Banshee Finger
@@ -994,6 +1016,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(453, {	-- Maleki the Pallid
+					dungeonEncounterID = 481,	-- Maleki the Pallid
 					creatureID = 10438,	-- Maleki the Pallid
 					groups = {
 						i(12833),	-- Plans: Hammer of the Titans (RECIPE!)
@@ -1015,6 +1038,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(454, {	-- Magistrate Barthilas
+					dungeonEncounterID = 482,	-- Magistrate Barthilas
 					creatureID = 10435,	-- Magistrate Barthilas
 					description = "If you enter from the Main Gate side, you can fight this boss first, otherwise he runs to the Slaughter House.",
 					groups = {
@@ -1043,6 +1067,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(455, {	-- Ramstein the Gorger
+					dungeonEncounterID = 483,	-- Ramstein the Gorger
 					creatureID = 10439,	-- Ramstein the Gorger
 					groups = {
 						i(15880),	-- Head of Ramstein the Gorger
@@ -1066,6 +1091,7 @@ instanceroot(236, {	-- Stratholme
 					},
 				}),
 				e(456, {	-- Baron Rivendare [Classic] / Lord Aurius Rivendare [CATA+]
+					dungeonEncounterID = 484,	-- Baron Rivendare
 					crs = {
 						10440,	-- Baron Rivendare
 					},

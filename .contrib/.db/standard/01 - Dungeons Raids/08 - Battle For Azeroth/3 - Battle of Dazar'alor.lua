@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1176, {	-- Battle of Dazar'alor
+		gameMapID = 2070,	-- Battle of Dazar'alor
+		journalInstanceID = 1176,	-- Battle of Dazar'alor
 		coords = {
 			{ 70.5, 35.3, BORALUS },	-- Alliance
 			{ 38.8, 2.40, DAZARALOR },	-- Horde
@@ -114,6 +116,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				-- 	},
 				-- }),
 				e(2330, {	-- Loa Council / Conclave of the Chosen
+					dungeonEncounterID = 2268,	-- Conclave of the Chosen
+					journalEncounterID = 2330,	-- Conclave of the Chosen
 					crs = {
 						144941,	-- Akunda's Aspect
 						144767,	-- Gonk's Aspect
@@ -126,6 +130,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2335, {	-- King Rastakhan
+					dungeonEncounterID = 2272,	-- King Rastakhan
+					journalEncounterID = 2335,	-- King Rastakhan
 					crs = {
 						145644,	-- Bwonsamdi
 						145616,	-- King Rastakhan
@@ -138,6 +144,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2334, {	-- High Tinker Mekkatorque
+					dungeonEncounterID = 2276,	-- Mekkatorque
+					journalEncounterID = 2334,	-- High Tinker Mekkatorque
 					crs = { 144796 },	-- High Tinker Mekkatorque
 					groups = {
 						i(166276),	-- Schematic: Unstable Temporal Time Shifter (RECIPE!)
@@ -152,6 +160,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				-- 	},
 				-- })),
 				e(2343, {	-- Lady Jaina Proudmoore
+					dungeonEncounterID = 2281,	-- Lady Jaina Proudmoore
+					journalEncounterID = 2343,	-- Lady Jaina Proudmoore
 					crs = { 146409 },	-- Lady Jaina Proudmoore
 					groups = {
 						i(166582),	-- Technique: Glyph of the Tides (RECIPE!)
@@ -182,6 +192,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 				header(HEADERS.LFGDungeonByFaction, 1945.1948, {	-- Siege of Dazar'alor (A) / Defense of Dazar'alor (H)
 					e(2344, {	-- Champion of the Light	-- 2333 Horde
+						dungeonEncounterID = 2265,	-- Champion of the Light
+						journalEncounterID = 2344,	-- Champion of the Light
 						crs = {
 							144683,	-- Ra'wani Kanae (A)
 							144680,	-- Frida Ironbellows (H)
@@ -211,6 +223,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						},
 					}),
 					e(2323, {	-- Jadefire Masters	-- 2341 Horde
+						journalEncounterID = 2323,	-- Jadefire Masters
 						crs = {
 							144692,	-- Anathos Firecaller (A)
 							144691,	-- Ma'ra Grimfang (A)
@@ -242,6 +255,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						},
 					}),
 					e(2340, {	-- Grong, the Revenant	-- 2325 Horde
+						journalEncounterID = 2340,	-- Grong, the Revenant
 						crs = {
 							144637,	-- Grong (H)
 							144638,	-- Grong the Revenant (A)
@@ -275,6 +289,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 				}),
 				header(HEADERS.LFGDungeonByFaction, 1946.1949, {	-- Empire's Fall (A) / Death's Bargain (H)
 					e(2342, {	-- Opulence
+						dungeonEncounterID = 2271,	-- Opulence
+						journalEncounterID = 2342,	-- Opulence
 						crs = {
 							145261,	-- Opulence
 							145274,	-- Yalat's Bulwark
@@ -392,6 +408,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 						},
 					}),
 					e(2337, cr(146256, {	-- Stormwall Blockade / Laminaria
+						dungeonEncounterID = 2280,	-- Stormwall Blockade
+						journalEncounterID = 2337,	-- Stormwall Blockade
 						crs = {
 							146253,	-- Brother Joseph
 							146251,	-- Sister Katherine
@@ -1178,6 +1196,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.BFA, {
 	inst(1176, {	-- Battle of Dazar'alor
+		-- journalInstanceID = 1176, gameMapID = 2070,	-- Battle of Dazar'alor (inherited from the main declaration)
 		timeline = { ADDED_8_1_0 },
 		groups = {
 			q(55026),	-- Killing Opulence (H)

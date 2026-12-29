@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1199, {	-- Neltharus
+		gameMapID = 2519,	-- Neltharus
+		journalInstanceID = 1199,	-- Neltharus
 		coord = { 25.5, 56.9, THE_WAKING_SHORES },
 		maps = {
 			2080,	-- The Burning Cauldron
@@ -66,6 +68,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2490, {	-- Chargath, Bane of Scales
+					dungeonEncounterID = 2613,	-- Chargath, Bane of Scales
+					journalEncounterID = 2490,	-- Chargath, Bane of Scales
 					crs = { 189340 },	-- Chargath, Bane of Scales
 					groups = {
 						i(193772),	-- Dragonscale Ripper
@@ -76,6 +80,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2489, {	-- Forgemaster Gorek
+					dungeonEncounterID = 2612,	-- Forgemaster Gorek
+					journalEncounterID = 2489,	-- Forgemaster Gorek
 					crs = { 189478 },	-- Forgemaster Gorek
 					groups = {
 						i(193782),	-- Emberguard Harness
@@ -88,6 +94,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2494, {	-- Magmatusk
+					dungeonEncounterID = 2610,	-- Magmatusk
+					journalEncounterID = 2494,	-- Magmatusk
 					crs = { 181861 },	-- Magmatusk
 					groups = {
 						i(193789),	-- Fural's Blazing Faulds
@@ -98,6 +106,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2501, {	-- Warlord Sargha
+					dungeonEncounterID = 2611,	-- Warlord Sargha
+					journalEncounterID = 2501,	-- Warlord Sargha
 					crs = { 189901 },	-- Warlord Sargha
 					groups = {
 						ach(16263),	-- Neltharus

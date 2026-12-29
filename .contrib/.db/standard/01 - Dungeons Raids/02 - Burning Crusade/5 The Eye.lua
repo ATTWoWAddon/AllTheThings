@@ -14,6 +14,10 @@ end;
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, {
 	inst(749, {	-- The Eye
+		gameMapID = 550,	-- The Eye
+		-- #if RETAIL
+		journalInstanceID = 749,	-- The Eye
+		-- #endif
 		lore = "With Outland serving as the strategic battlefront in the ongoing Burning Crusade, the Naaru used Tempest Keep to reach the shattered land. However, when the Naaru set out from their stronghold, Prince Kael'thas and his blood elves quickly raided the dimensional fortress and assumed control over its satellite structures. Guided by some unknown purpose, Kael'thas manipulates the keep's otherworldly technologies, using them to harness the chaotic energies of the Netherstorm itself.",
 		-- #if BEFORE WRATH
 		attunement = { { "q", 10888 } },	-- Trial of the Naaru: Magtheridon
@@ -89,6 +93,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 			}),
 			-- #endif
 			e(1573, {	-- Al'ar
+				dungeonEncounterID = 730,	-- Al'ar
+				-- #if RETAIL
+				journalEncounterID = 1573,	-- Al'ar
+				-- #endif
 				creatureID = 19514,
 				groups = {
 					i(97557, {	-- Phoenix Hawk Hatchling (PET!)
@@ -114,6 +122,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1574, {	-- Void Reaver
+				dungeonEncounterID = 731,	-- Void Reaver
+				-- #if RETAIL
+				journalEncounterID = 1574,	-- Void Reaver
+				-- #endif
 				creatureID = 19516,
 				groups = {
 					i(97555, {	-- Pocket Reaver (PET!)
@@ -140,6 +152,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1575, {	-- High Astromancer Solarian
+				dungeonEncounterID = 732,	-- High Astromancer Solarian
+				-- #if RETAIL
+				journalEncounterID = 1575,	-- High Astromancer Solarian
+				-- #endif
 				creatureID = 18805,
 				groups = {
 					i(97556, {	-- Lesser Voidcaller (PET!)
@@ -165,6 +181,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 				},
 			}),
 			e(1576, {	-- Kael'thas Sunstrider
+				dungeonEncounterID = 733,	-- Kael'thas Sunstrider
+				-- #if RETAIL
+				journalEncounterID = 1576,	-- Kael'thas Sunstrider
+				-- #endif
 				creatureID = 19622,
 				groups = {
 					ach(696, {	-- Tempest Keep

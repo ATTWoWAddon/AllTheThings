@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1001, {	-- Freehold
+		gameMapID = 1754,	-- Freehold
+		journalInstanceID = 1001,	-- Freehold
 		coord = { 84.6, 78.7, TIRAGARDE_SOUND },
 		maps = {
 			936,	-- Freehold
@@ -50,6 +52,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2095,	{	-- Harlan Sweete
+					dungeonEncounterID = 2096,	-- Lord Harlan Sweete
+					journalEncounterID = 2095,	-- Harlan Sweete
 					crs = { 126983 },	-- Harlan Sweete
 					groups = {
 						i(246421, {	-- Stolen Ironforge Seat (DECOR!)
@@ -60,6 +64,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			}),
 			d(DIFFICULTY.DUNGEON.NORMAL, {
 				e(2102, {	-- Skycap'n Kragg
+					dungeonEncounterID = 2093,	-- Skycap'n Kragg
+					journalEncounterID = 2102,	-- Skycap'n Kragg
 					crs = {
 						126832,	-- Skycap'n Kragg
 						-- Shark Bait
@@ -74,6 +80,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2093, {	-- Council o' Captains
+					dungeonEncounterID = 2094,	-- Council o' Captains
+					journalEncounterID = 2093,	-- Council o' Captains
 					crs = {
 						126848,	-- Captain Eudora
 						126845,	-- Captain Jolly
@@ -91,6 +99,8 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 					},
 				}),
 				e(2094, {	-- Ring of Booty
+					dungeonEncounterID = 2095,	-- Ring of Booty
+					journalEncounterID = 2094,	-- Ring of Booty
 					crs = {
 						130086,	-- Davey "Two Eyes"
 						130099,	-- Lightning

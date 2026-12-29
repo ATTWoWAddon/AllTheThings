@@ -38,11 +38,35 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[GRAND_CHAMPIONS] = 2022,	-- Grand Champions
+	[BLACK_KNIGHT] = 2021,	-- The Black Knight
+	-- #elseif MOP
+	[GRAND_CHAMPIONS] = { [DIFFICULTY.DUNGEON.NORMAL] = 334 },	-- Grand Champions
+	[BLACK_KNIGHT] = { [DIFFICULTY.DUNGEON.NORMAL] = 340 },	-- The Black Knight
+	-- #else
+	[GRAND_CHAMPIONS] = 334,	-- Grand Champions
+	[BLACK_KNIGHT] = 340,	-- The Black Knight
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[GRAND_CHAMPIONS] = 634,	-- Grand Champions
+	[EADRIC] = 635,	-- Eadric the Pure
+	[PALETRESS] = 636,	-- Argent Confessor Paletress
+	[BLACK_KNIGHT] = 637,	-- The Black Knight
+}
+-- #endif
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_THREE, {
 	inst(284, {	-- Trial of the Champion
+		gameMapID = 650,	-- Trial of the Champion
+		-- #if AFTER MOP
+		journalInstanceID = 284,	-- Trial of the Champion
+		-- #endif
 		mapID = TRIAL_OF_THE_CHAMPION,
 		coord = { 74.0, 20.9, ICECROWN },
 		timeline = { ADDED_3_2_0 },
@@ -816,6 +840,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(284, {
+		-- journalInstanceID = 284, gameMapID = 650,	-- Trial of the Champion (inherited from the main declaration)
 		q(35950),	-- Trial of the Champion Reward Quest - Normal / Heroic completion
 	}),
 }));

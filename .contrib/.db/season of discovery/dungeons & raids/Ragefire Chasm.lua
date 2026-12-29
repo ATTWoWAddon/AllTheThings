@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 instanceroot(226, {	-- Ragefire Chasm
+	gameMapID = 389,	-- Ragefire Chasm
 	lore = "Ragefire Chasm consists of a network of volcanic caverns that lie below the orcs' new capital city of Orgrimmar. Recently, rumors have spread that a cult loyal to the demonic Shadow Council has taken up residence within the Chasm's fiery depths. This cult, known as the Burning Blade, threatens the very sovereignty of Durotar. Many believe that the orc Warchief, Thrall, is aware of the Blade's existence and has chosen not to destroy it in the hopes that its members might lead him straight to the Shadow Council. Either way, the dark powers emanating from Ragefire Chasm could undo all that the orcs have fought to attain",
 	zoneTextAreaID = 2437,	-- Ragefire Chasm
 	mapID = RAGEFIRE_CHASM,
@@ -125,8 +126,11 @@ instanceroot(226, {	-- Ragefire Chasm
 				},
 			}),
 		}),
-		n(11517),	-- Oggleflint <Ragefire Chieftain>
+		n(11517, {	-- Oggleflint <Ragefire Chieftain>
+			dungeonEncounterID = 2732,	-- Oggleflint
+		}),
 		n(11520, {	-- Taragaman the Hungerer
+			dungeonEncounterID = 2733,	-- Taragaman the Hungerer
 			groups = {
 				ach(629, {	-- Ragefire Chasm
 					races = HORDE_ONLY,
@@ -138,13 +142,16 @@ instanceroot(226, {	-- Ragefire Chasm
 			},
 		}),
 		n(11518, {	-- Jergosh the Invoker
+			dungeonEncounterID = 2734,	-- Jergosh the Invoker
 			groups = {
 				i(14151),	-- Chanting Blade
 				i(14150),	-- Robe of Evocation
 				i(14147),	-- Cavedweller Bracers
 			},
 		}),
-		n(11519),	-- Bazzalan
+		n(11519, {	-- Bazzalan
+			dungeonEncounterID = 2735,	-- Bazzalan
+		}),
 	},
 });
 

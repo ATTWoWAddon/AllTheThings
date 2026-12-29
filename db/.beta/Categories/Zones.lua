@@ -145787,7 +145787,7 @@ ach(14222,{customCollect={"NPE"},g={
 crit(47974,{achID=14222,customCollect={"NPE"},questID=62802}),
 crit(48307,{achID=14222,customCollect={"NPE"},questID=62803})}})}}),
 m(1609,{customCollect={"NPE"},icon=3759927,maps={1610,1611},g={
-n(157300,{customCollect={"NPE"},g={
+n(157300,{customCollect={"NPE"},dungeonEncounterID=2325,g={
 s(111672,179362,{b=1,customCollect={"NPE"},f=28,u=1}),
 s(111114,178163,{b=1,customCollect={"NPE"},f=8}),
 s(111118,178167,{b=1,customCollect={"NPE"},f=23}),

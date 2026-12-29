@@ -5,6 +5,10 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(741, {	-- Molten Core
+		gameMapID = 409,	-- Molten Core
+		-- #if RETAIL
+		journalInstanceID = 741,	-- Molten Core
+		-- #endif
 		lore = "The Molten Core was created during the War of the Three Hammers more than 300 years ago. Near the end of the war, Thaurissan, the leader of the Dark Iron Dwarves, sought to summon a powerful fire elemental to defeat the combined forces of the Bronzebeard and Wildhammer clans. He was more successful than he could have imagined, as he released Ragnaros the Firelord from millennia of captivity under the Redridge Mountains.\n\nRagnaros destroyed the city of Thaurissan and created the volcano of Blackrock Mountain. He dwells there to this day with his elemental servants and the enslaved remnants of the Dark Iron dwarf clan. The burning lake where Ragnaros lies sleeping acts as a rift connecting to the plane of fire, allowing the malicious elementals to pass through.",
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 2717,	-- Molten Core
@@ -418,6 +422,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				i(16819),	-- Vambraces of Prophecy (Priest)
 			})),
 			e(1519, {	-- Lucifron
+				dungeonEncounterID = 663,	-- Lucifron
+				-- #if RETAIL
+				journalEncounterID = 1519,	-- Lucifron
+				-- #endif
 				creatureID = 12118,
 				groups = {
 					i(17329),	-- Hand of Lucifron
@@ -448,6 +456,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1520, {	-- Magmadar
+				dungeonEncounterID = 664,	-- Magmadar
+				-- #if RETAIL
+				journalEncounterID = 1520,	-- Magmadar
+				-- #endif
 				creatureID = 11982,
 				groups = {
 					i(93034, {	-- Corefire Imp (PET!)
@@ -487,6 +499,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1521, {	-- Gehennas
+				dungeonEncounterID = 665,	-- Gehennas
+				-- #if RETAIL
+				journalEncounterID = 1521,	-- Gehennas
+				-- #endif
 				creatureID = 12259,
 				groups = {
 					i(17331),	-- Hand of Gehennas
@@ -509,6 +525,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1522, {	-- Garr
+				dungeonEncounterID = 666,	-- Garr
+				-- #if RETAIL
+				journalEncounterID = 1522,	-- Garr
+				-- #endif
 				creatureID = 12057,
 				groups = {
 					i(18564, {	-- Bindings of the Windseeker (Right)
@@ -541,6 +561,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1524, {	-- Baron Geddon
+				dungeonEncounterID = 668,	-- Baron Geddon
+				-- #if RETAIL
+				journalEncounterID = 1524,	-- Baron Geddon
+				-- #endif
 				creatureID = 12056,
 				groups = {
 					i(18563, {	-- Bindings of the Windseeker (Left)
@@ -570,6 +594,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1523, {	-- Shazzrah
+				dungeonEncounterID = 667,	-- Shazzrah
+				-- #if RETAIL
+				journalEncounterID = 1523,	-- Shazzrah
+				-- #endif
 				creatureID = 12264,
 				groups = {
 					i(17332),	-- Hand of Shazzrah
@@ -592,6 +620,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1525, {	-- Sulfuron Harbinger
+				dungeonEncounterID = 669,	-- Sulfuron Harbinger
+				-- #if RETAIL
+				journalEncounterID = 1525,	-- Sulfuron Harbinger
+				-- #endif
 				creatureID = 12098,
 				groups = {
 					i(17330),	-- Hand of Sulfuron
@@ -620,6 +652,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1526, {	-- Golemagg the Incinerator
+				dungeonEncounterID = 670,	-- Golemagg the Incinerator
+				-- #if RETAIL
+				journalEncounterID = 1526,	-- Golemagg the Incinerator
+				-- #endif
 				creatureID = 11988,
 				groups = {
 					i(93035, {	-- Ashstone Core (PET!)
@@ -652,6 +688,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1527, {	-- Majordomo Executus
+				dungeonEncounterID = 671,	-- Majordomo Executus
+				-- #if RETAIL
+				journalEncounterID = 1527,	-- Majordomo Executus
+				-- #endif
 				creatureID = 12018,
 				provider = { "o", 179703 },	-- Cache of the Firelord
 				groups = {
@@ -678,6 +718,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			e(1528, {	-- Ragnaros
+				dungeonEncounterID = 672,	-- Ragnaros
+				-- #if RETAIL
+				journalEncounterID = 1528,	-- Ragnaros
+				-- #endif
 				creatureID = 11502,
 				groups = {
 					ach(686),	-- Molten Core

@@ -18,11 +18,41 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[DRAKOS] = { [DIFFICULTY.DUNGEON.HEROIC] = 529 },	-- Drakos the Interrogator
+	[VAROS] = { [DIFFICULTY.DUNGEON.HEROIC] = 531 },	-- Varos Cloudstrider
+	[UROM] = { [DIFFICULTY.DUNGEON.HEROIC] = 533 },	-- Mage-Lord Urom
+	[EREGOS] = { [DIFFICULTY.DUNGEON.HEROIC] = 535 },	-- Ley-Guardian Eregos
+	-- #elseif MOP
+	[DRAKOS] = { [DIFFICULTY.DUNGEON.NORMAL] = 528 },	-- Drakos the Interrogator
+	[VAROS] = { [DIFFICULTY.DUNGEON.NORMAL] = 530 },	-- Varos Cloudstrider
+	[UROM] = { [DIFFICULTY.DUNGEON.NORMAL] = 532 },	-- Mage-Lord Urom
+	[EREGOS] = { [DIFFICULTY.DUNGEON.NORMAL] = 534 },	-- Ley-Guardian Eregos
+	-- #else
+	[DRAKOS] = 528,	-- Drakos the Interrogator
+	[VAROS] = 530,	-- Varos Cloudstrider
+	[UROM] = 532,	-- Mage-Lord Urom
+	[EREGOS] = 534,	-- Ley-Guardian Eregos
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[DRAKOS] = 622,	-- Drakos the Interrogator
+	[VAROS] = 623,	-- Varos Cloudstrider
+	[UROM] = 624,	-- Mage-Lord Urom
+	[EREGOS] = 625,	-- Ley-Guardian Eregos
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(282, {	-- The Oculus
+		gameMapID = 578,	-- The Oculus
+		-- #if AFTER MOP
+		journalInstanceID = 282,	-- The Oculus
+		-- #endif
 		mapID = THE_OCULUS,
 		coord = { 28.1, 28.1, BOREAN_TUNDRA },
 		timeline = { ADDED_3_0_2 },
@@ -517,6 +547,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(282, {
+		-- journalInstanceID = 282, gameMapID = 578,	-- The Oculus (inherited from the main declaration)
 		q(35446),	-- The Oculus Reward Quest - Normal completion
 		q(35447),	-- The Oculus Reward Quest - Heroic completion
 	}),

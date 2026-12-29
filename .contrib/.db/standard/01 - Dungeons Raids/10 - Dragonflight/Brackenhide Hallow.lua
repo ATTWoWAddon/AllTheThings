@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1196, {	-- Brackenhide Hollow
+		gameMapID = 2520,	-- Brackenhide Hollow
+		journalInstanceID = 1196,	-- Brackenhide Hollow
 		coord = { 11.6, 48.8, THE_AZURE_SPAN },
 		maps = {
 			2096,	-- Brackenhide Hollow
@@ -32,6 +34,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				e(2471, {	-- Hackclaw's War-Band
+					dungeonEncounterID = 2570,	-- Hackclaw's War-Band
+					journalEncounterID = 2471,	-- Hackclaw's War-Band
 					crs = {
 						186124,	-- Gashtooth
 						186122,	-- Rira Hackclaw
@@ -46,6 +50,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2473, {	-- Treemouth
+					dungeonEncounterID = 2568,	-- Treemouth
+					journalEncounterID = 2473,	-- Treemouth
 					crs = { 186120 },	-- Treemouth
 					groups = {
 						i(193654),	-- Ancient Rotwalkers
@@ -58,6 +64,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2472, {	-- Gutshot
+					dungeonEncounterID = 2567,	-- Gutshot
+					journalEncounterID = 2472,	-- Gutshot
 					crs = { 186116 },	-- Gutshot
 					groups = {
 						i(193667),	-- Boastful Stalker's Epaulets
@@ -68,6 +76,8 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 					},
 				}),
 				e(2474, {	-- Decatriarch Wratheye
+					dungeonEncounterID = 2569,	-- Decatriarch Wratheye
+					journalEncounterID = 2474,	-- Decatriarch Wratheye
 					crs = { 186121 },	-- Decatriarch Wratheye
 					groups = {
 						ach(16255),	-- Brackenhide Hollow

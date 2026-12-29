@@ -182,6 +182,26 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[SIVARA] = 2298,	-- Abyssal Commander Sivara
+	[BEHEMOTH] = 2289,	-- Blackwater Behemoth
+	[RADIANCE] = 2305,	-- Radiance of Azshara
+	[ASHVANE] = 2304,	-- Lady Ashvane
+	[ORGOZOA] = 2303,	-- Orgozoa
+	[COURT] = 2311,	-- The Queen's Court
+	[ZAQUL] = 2293,	-- Za'qul
+	[QUEEN] = 2299,	-- Queen Azshara
+}
+InstanceHelper.JournalEncounterIDs = {
+	[SIVARA] = 2352,	-- Abyssal Commander Sivara
+	[BEHEMOTH] = 2347,	-- Blackwater Behemoth
+	[RADIANCE] = 2353,	-- Radiance of Azshara
+	[ASHVANE] = 2354,	-- Lady Ashvane
+	[ORGOZOA] = 2351,	-- Orgozoa
+	[COURT] = 2359,	-- The Queen's Court
+	[ZAQUL] = 2349,	-- Za'qul, Harbinger of Ny'alotha
+	[QUEEN] = 2361,	-- Queen Azshara
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -198,6 +218,8 @@ InstanceHelper.LFRQueueNPC = {
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1179, {	-- The Eternal Palace
+		gameMapID = 2164,	-- The Eternal Palace
+		journalInstanceID = 1179,	-- The Eternal Palace
 		coord = { 50.5, 11.9, NAZJATAR },
 		timeline = { ADDED_8_2_0 },
 		maps = {
@@ -470,6 +492,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.BFA, {
 	inst(1179, {	-- The Eternal Palace
+		-- journalInstanceID = 1179, gameMapID = 2164,	-- The Eternal Palace (inherited from the main declaration)
 		timeline = { ADDED_8_2_0 },
 		groups = {
 			-- Aqueous Reliquary LootIDs (This is a guess ... have to determine which ID is for which difficulty, - sadidorf)

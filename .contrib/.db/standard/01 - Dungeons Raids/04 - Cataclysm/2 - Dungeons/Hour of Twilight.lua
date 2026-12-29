@@ -16,11 +16,23 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[ARCURION] = 1337,	-- Arcurion
+	[BENEDICTUS] = 1339,	-- Archbishop Benedictus
+	[ASIRA] = 1340,	-- Asira Dawnslayer
+}
+InstanceHelper.JournalEncounterIDs = {
+	[ARCURION] = 322,	-- Arcurion
+	[BENEDICTUS] = 341,	-- Archbishop Benedictus
+	[ASIRA] = 342,	-- Asira Dawnslayer
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, inst(186, {	-- Hour of Twilight
+		gameMapID = 940,	-- Hour of Twilight
+		journalInstanceID = 186,	-- Hour of Twilight
 		mapID = 399,
 		coords = {
 			{ 66.2, 29.2, CAVERNS_OF_TIME },	-- dungeon entrance
@@ -144,6 +156,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(186, {
+		-- journalInstanceID = 186, gameMapID = 940,	-- Hour of Twilight (inherited from the main declaration)
 		q(35439),	-- Hour of Twilight Quest Reward - Heroic completion
 	}),
 }));

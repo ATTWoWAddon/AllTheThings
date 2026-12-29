@@ -18,11 +18,25 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[SHA_OF_DOUBT] = 1439,	-- Sha of Doubt
+	[LIU_FLAMEHEART] = 1416,	-- Liu Flameheart
+	[STONESTEP] = 1417,	-- Lorewalker Stonestep
+	[WISE_MARI] = 1418,	-- Wise Mari
+}
+InstanceHelper.JournalEncounterIDs = {
+	[SHA_OF_DOUBT] = 335,	-- Sha of Doubt
+	[LIU_FLAMEHEART] = 658,	-- Liu Flameheart
+	[STONESTEP] = 664,	-- Lorewalker Stonestep
+	[WISE_MARI] = 672,	-- Wise Mari
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	applyclassicphase(MOP_PHASE_ONE, inst(313, {	-- Temple of the Jade Serpent
+		gameMapID = 960,	-- Temple of the Jade Serpent
+		journalInstanceID = 313,	-- Temple of the Jade Serpent
 		coord = { 56.0, 57.8, THE_JADE_FOREST },
 		timeline = { ADDED_5_0_4 },
 		maps = {
@@ -300,6 +314,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.MOP, {
 		inst(313, {
+			-- journalInstanceID = 313, gameMapID = 960,	-- Temple of the Jade Serpent (inherited from the main declaration)
 			q(31499),	-- Jade Serpent Challenge Mode - Bronze Addition (Nth)
 			q(31498),	-- Jade Serpent Challenge Mode - Consolation (Nth)
 			q(31501),	-- Jade Serpent Challenge Mode - Gold Addition (Nth)
@@ -308,6 +323,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.WOD, {
 		inst(313, {
+			-- journalInstanceID = 313, gameMapID = 960,	-- Temple of the Jade Serpent (inherited from the main declaration)
 			q(35325),	-- Temple of the Jade Serpent Reward Quest
 			q(35327),	-- Temple of the Jade Serpent Reward Quest
 		}),

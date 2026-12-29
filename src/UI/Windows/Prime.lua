@@ -1,4 +1,4 @@
--- App locals
+-- Main list, early category totals and account-wide shortcuts.
 local _, app = ...;
 local L = app.L;
 local ipairs, pairs, tostring
@@ -76,32 +76,38 @@ local function RememberRemovedPath(entry, removed)
 		entry.removedPaths[removed.path] = true
 	end
 end
--- Compare the full location, including the root of a hidden list. Return
--- the hash as well so a restore can compare candidates without rebuilding it.
-local function IsRemovedPath(entry, source)
-	if entry and entry.removedPaths then
-		local path = app.GenerateSourceHash(source)
-		return entry.removedPaths[path], path
-	end
-end
--- Fresh clicks and shortcuts without removals still take the first Main
--- result, falling back to a hidden group only if no Main group exists.
+-- A boss key can identify several difficulties or events. If the hash
+-- changed, only a unique occurrence under the saved parent can replace it.
+-- An unchanged hash with a single hit can still move to another parent.
 local function FindShortcutObject(key, id, entry)
 	local results = app.SearchForObject(key, id, "key", true)
-	if not entry or not entry.removedPaths then
+	local parent, difficulty
+	if entry and key == "encounterID" and entry.path then
+		local prefix, hash = entry.path:match("^(.*)>(encounterID[^>]+)$")
+		if prefix and (#results ~= 1 or results[1].hash ~= hash) then
+			parent = prefix
+			-- A Timewalking instance can have no separate difficulty node.
+			-- Only a single-NPC hash has a delimited NPC and difficulty.
+			difficulty = hash:match("^encounterID%d+:%d+(%-%d+)$")
+		end
+	end
+	-- Fresh clicks and ordinary shortcuts still prefer the first Main hit.
+	if not entry or not (entry.removedPaths or parent) then
 		for i=1,#results do
 			if app.IsInDatabase(results[i]) then return results[i] end
 		end
 		return results[1]
 	end
-	-- After a removal, prefer the exact saved occurrence even if it is
-	-- hidden and appears last. Otherwise require a unique remaining Main
-	-- location or, with none, a unique hidden substitute.
+	-- Compare full paths, including the root of a hidden list.
+	-- Prefer an exact match, including a hidden row checked last. Otherwise
+	-- require a unique remaining Main location or a unique hidden substitute.
 	local best, bestPath, bestIsMain, ambiguous
 	for i=1,#results do
 		local ref = results[i]
-		local removed, path = IsRemovedPath(entry, ref)
-		if not removed then
+		local path = app.GenerateSourceHash(ref)
+		if not (entry.removedPaths and entry.removedPaths[path])
+			and (not parent or path:match("^(.*)>") == parent)
+			and (not difficulty or path:match("%-%d+$") == difficulty) then
 			if path == entry.path then return ref end
 			local main = app.IsInDatabase(ref)
 			if not best or (main and not bestIsMain) then
@@ -113,15 +119,22 @@ local function FindShortcutObject(key, id, entry)
 	end
 	if not ambiguous then return best end
 end
+-- Resolve only the saved location. A search by ID could find the same
+-- item under a different boss and give the migration a false match.
+local function FindShortcutPath(path)
+	local hashes = { (">"):split(path) }
+	return app.SearchForSourcePath(app:GetDatabaseRoot().g, hashes, 2, #hashes)
+end
 -- The group in the database which the saved shortcut is
 local function FindShortcutSource(entry)
 	local path = entry.path
 	if path then
-		local hashes = { (">"):split(path) }
-		local ref = app.SearchForSourcePath(app:GetDatabaseRoot().g, hashes, 2, #hashes)
+		local ref = FindShortcutPath(path)
 		-- The shared lookup starts at segment two. After a removal a
 		-- matching tail under a different root cannot prove an exact hit.
-		if ref and (not entry.removedPaths or app.GenerateSourceHash(ref) == path) then return ref end
+		if ref and (not entry.removedPaths or (not entry.removedPaths[path] and app.GenerateSourceHash(ref) == path)) then
+			return ref
+		end
 	end
 	local key, id = entry.key, entry.id
 	if key and id then
@@ -182,7 +195,11 @@ local function CreateShortcut(source, entry)
 	end
 	return o
 end
+local PrepareShortcutPaths
 local function BuildShortcuts()
+	-- Nonempty lists may need the cached boss drops to identify their
+	-- original paths. Empty lists can be marked before the first click.
+	if SavedShortcuts and (ShortcutsHeader or #SavedShortcuts == 0) then PrepareShortcutPaths() end
 	if not ShortcutsHeader then return end
 	-- (the ones which are already listed stay as they are, e.g. as expanded as they were)
 	local old = {}
@@ -315,6 +332,8 @@ app.ToggleShortcut = function(o)
 		app.print(ShortcutText("SHORTCUT_NOT_FOUND", "This can't be added as a Shortcut."))
 		return true
 	end
+	-- A click from another window can precede the Main list header.
+	if not ShortcutsHeader then PrepareShortcutPaths() end
 	local path = app.GenerateSourceHash(source)
 	-- On a group which is already a shortcut: remove it as well
 	for i=#SavedShortcuts,1,-1 do
@@ -329,6 +348,99 @@ end
 -- The copies in it are updated along with the groups in the database when something is collected
 app.GetShortcutsGroup = function()
 	return ShortcutsHeader
+end
+-- Upgrade the unversioned list before the first lookup or click.
+local function UpgradeEncounterShortcuts(shortcuts)
+	if #shortcuts == 0 then return end
+	local root = app.GenerateSourceHash(app:GetDatabaseRoot()) .. ">"
+	local hyjal = root .. "headerID-75>instanceID2981>npcID"
+	local moves = {}
+	-- A saved drop includes the boss path. Require the separator so a
+	-- longer NPC ID cannot identify a boss or inherit its replacement.
+	local function IsBelowBoss(path, boss)
+		return path and path:sub(1, #boss + 1) == boss .. ">"
+	end
+	-- On Forever the first NPC is also the key. The released Council path
+	-- now opens Battalion. Check the whole list before moving any paths.
+	local shared, oldBattalion, newCouncil = hyjal .. 250080, hyjal .. 250081, hyjal .. 250082
+	local hyjalIDs = { [250080] = 250082, [250081] = 250080 }
+	local hasOldLayout
+	for _,entry in ipairs(shortcuts) do
+		local path = entry.path
+		if path == newCouncil or IsBelowBoss(path, newCouncil) then
+			hyjalIDs[250080] = nil
+		elseif path == oldBattalion or IsBelowBoss(path, oldBattalion) then
+			hasOldLayout = true
+		elseif IsBelowBoss(path, shared) then
+			-- A child of 250080 is evidence only if its full suffix exists
+			-- under exactly one of the two bosses in the current tree.
+			local battalion = FindShortcutPath(path)
+			local council = FindShortcutPath(newCouncil .. path:sub(#shared + 1))
+			if battalion and not council then hyjalIDs[250080] = nil end
+			if council and not battalion then hasOldLayout = true end
+		end
+	end
+	for before,after in pairs(hyjalIDs) do
+		moves[hyjal .. before] = hyjal .. after
+	end
+
+	-- Retail keeps the encounter key but includes the NPC in the hash.
+	-- Only these occurrences of Yor and Groyat changed.
+	local instances = root .. "headerID-75>expansionID"
+	local heroic = instances .. "2>instanceID250>difficultyID2-250>"
+	local timewalking = root .. "headerID-36>headerID-70>expansionID2>instanceID250>"
+	local kraul = instances .. "1>instanceID234>"
+	moves[heroic .. "encounterID536:22927-2"] = heroic .. "encounterID536:22930-2"
+	moves[timewalking .. "encounterID536:22927-24"] = timewalking .. "encounterID536:22930-24"
+	moves[kraul .. "encounterID900:4425"] = kraul .. "encounterID900:75247"
+
+	-- Remix Raid Finder has an extra wing. CreateHash appends the sorted
+	-- creature IDs without separators after the difficulty.
+	local remix = root .. "headerID-734>headerID-105>headerID-77>instanceID369>"
+	for difficulty=14,17 do
+		local wing = difficulty == 17 and "autoHeaderID8459>" or ""
+		local prefix = remix .. "difficultyID" .. difficulty .. "-369>" .. wing .. "encounterID856-" .. difficulty
+		moves[prefix .. 71466 .. 71858] = prefix .. 71858 .. 71859
+	end
+
+	-- Match a complete segment once. A shortcut below the boss changes only
+	-- its ancestor, and overlapping moves must never cascade in removedPaths.
+	local function MovePath(path)
+		if not path then return end
+		if moves[path] then return moves[path] end
+		for before,after in pairs(moves) do
+			if IsBelowBoss(path, before) then
+				return after .. path:sub(#before + 1)
+			end
+		end
+		return path
+	end
+	for _,entry in ipairs(shortcuts) do
+		if entry.key == "npcID" and hyjalIDs[entry.id] and entry.path == hyjal .. entry.id then
+			-- A lone unversioned 250080 from a development build can be
+			-- indistinguishable from a released Council shortcut.
+			if entry.id == 250080 and not hasOldLayout then
+				app.print(ShortcutText("SHORTCUT_HYJAL_COUNCIL",
+					"Restored your Hyjal Summit shortcut to Council of Thorns. If you meant Time-Lost Battalion, add it again with Ctrl + Right Click."))
+			end
+			entry.id = hyjalIDs[entry.id]
+		end
+		entry.path = MovePath(entry.path)
+		if entry.removedPaths then
+			local paths = {}
+			for path,removed in pairs(entry.removedPaths) do
+				paths[MovePath(path)] = removed
+			end
+			entry.removedPaths = paths
+		end
+	end
+end
+-- Record the version only after the saved paths have been translated.
+PrepareShortcutPaths = function()
+	if not SavedShortcuts.encounterPathVersion then
+		UpgradeEncounterShortcuts(SavedShortcuts)
+		SavedShortcuts.encounterPathVersion = 1
+	end
 end
 app.AddEventHandler("OnSavedVariablesAvailable", function(currentCharacter, accountWideData)
 	if not accountWideData.Shortcuts then accountWideData.Shortcuts = {} end

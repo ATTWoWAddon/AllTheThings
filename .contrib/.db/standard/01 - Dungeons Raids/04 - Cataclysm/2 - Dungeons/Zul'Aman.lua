@@ -22,11 +22,29 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[AKILZON] = 1189,	-- Akil'zon
+	[NALORAKK] = 1190,	-- Nalorakk
+	[JANALAI] = 1191,	-- Jan'alai
+	[HALAZZI] = 1192,	-- Halazzi
+	[MALACRASS] = 1193,	-- Hex Lord Malacrass
+	[DAAKARA] = 1194,	-- Daakara
+}
+InstanceHelper.JournalEncounterIDs = {
+	[AKILZON] = 186,	-- Akil'zon
+	[NALORAKK] = 187,	-- Nalorakk
+	[JANALAI] = 188,	-- Jan'alai
+	[HALAZZI] = 189,	-- Halazzi
+	[MALACRASS] = 190,	-- Hex Lord Malacrass
+	[DAAKARA] = 191,	-- Daakara
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_RISE_OF_THE_ZANDALARI, inst(77, {	-- Zul'Aman
+		gameMapID = 568,	-- Zul'Aman (Cataclysm dungeon)
+		journalInstanceID = 77,	-- Zul'Aman (Cataclysm dungeon)
 		mapID = ZULAMAN,
 		coord = { 81.8, 64.3, GHOSTLANDS },	-- Zul'Aman, Ghostlands
 		_drop = { "isRaid" },	-- prevent merging isRaid from BC version
@@ -346,6 +364,8 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(77, {
+		gameMapID = 568,	-- Zul'Aman (Cataclysm dungeon)
+		journalInstanceID = 77,	-- Zul'Aman dungeon completion (same ATT key as the old raid)
 		_drop = { "isRaid" },	-- prevent merging isRaid from BC version
 		groups = {
 			q(35443),	-- Zul'Aman Reward Quest - Heroic completion

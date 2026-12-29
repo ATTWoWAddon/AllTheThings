@@ -7,6 +7,10 @@ local SOD_REMOVED_1_15_4 = {
 
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE, {
 	inst(742, {	-- Blackwing Lair
+		gameMapID = 469,	-- Blackwing Lair
+		-- #if RETAIL
+		journalInstanceID = 742,	-- Blackwing Lair
+		-- #endif
 		lore = "In the dark recesses of the mountain's peak, Nefarian, the eldest son of Deathwing, conducts some of his most awful experimentation, controlling mighty beings like puppets and combining the eggs of different dragonflights with horrific results. Should he prove successful, even darker pursuits rest on the horizon.\n\nAnd, yet, the Lord of Blackrock is not a mere scientist - he is a great dragon cornered in his lair. Can he truly be defeated by mortal hands?",
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 2677,	-- Blackwing Lair
@@ -176,6 +180,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				i(19183),	-- Hourglass Sand
 			}),
 			e(1529, {	-- Razorgore the Untamed
+				dungeonEncounterID = 610,	-- Razorgore the Untamed
+				-- #if RETAIL
+				journalEncounterID = 1529,	-- Razorgore the Untamed
+				-- #endif
 				creatureID = 12435,
 				groups = {
 					i(93036, {	-- Untamed Hatchling (PET!)
@@ -199,6 +207,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				},
 			}),
 			e(1530, {	-- Vaelastrasz the Corrupt
+				dungeonEncounterID = 611,	-- Vaelastrasz the Corrupt
+				-- #if RETAIL
+				journalEncounterID = 1530,	-- Vaelastrasz the Corrupt
+				-- #endif
 				creatureID = 13020,
 				groups = {
 					i(19346),	-- Dragonfang Blade
@@ -219,6 +231,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				},
 			}),
 			e(1531, {	-- Broodlord Lashlayer
+				dungeonEncounterID = 612,	-- Broodlord Lashlayer
+				-- #if RETAIL
+				journalEncounterID = 1531,	-- Broodlord Lashlayer
+				-- #endif
 				creatureID = 12017,
 				groups = {
 					i(93037, {	-- Death Talon Whelpguard (PET!)
@@ -242,6 +258,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				},
 			}),
 			e(1532, {	-- Firemaw
+				dungeonEncounterID = 613,	-- Firemaw
+				-- #if RETAIL
+				journalEncounterID = 1532,	-- Firemaw
+				-- #endif
 				creatureID = 11983,
 				groups = {
 					i(19353),	-- Drake Talon Cleaver
@@ -278,6 +298,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				-- #endif
 			}),
 			e(1533, {	-- Ebonroc
+				dungeonEncounterID = 614,	-- Ebonroc
+				-- #if RETAIL
+				journalEncounterID = 1533,	-- Ebonroc
+				-- #endif
 				creatureID = 14601,
 				groups = {
 					i(19353),	-- Drake Talon Cleaver
@@ -304,6 +328,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				},
 			}),
 			e(1534, {	-- Flamegor
+				dungeonEncounterID = 615,	-- Flamegor
+				-- #if RETAIL
+				journalEncounterID = 1534,	-- Flamegor
+				-- #endif
 				creatureID = 11981,
 				groups = {
 					i(19353),	-- Drake Talon Cleaver
@@ -330,6 +358,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				},
 			}),
 			e(1535, {	-- Chromaggus
+				dungeonEncounterID = 616,	-- Chromaggus
+				-- #if RETAIL
+				journalEncounterID = 1535,	-- Chromaggus
+				-- #endif
 				creatureID = 14020,
 				groups = {
 					i(93038, {	-- Chrominius (PET!)
@@ -367,6 +399,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 				},
 			}),
 			e(1536, {	-- Nefarian
+				dungeonEncounterID = 617,	-- Nefarian
+				-- #if RETAIL
+				journalEncounterID = 1536,	-- Nefarian
+				-- #endif
 				crs = {
 					11583,	-- Nefarian
 					10162,	-- Lord Victor Nefarius

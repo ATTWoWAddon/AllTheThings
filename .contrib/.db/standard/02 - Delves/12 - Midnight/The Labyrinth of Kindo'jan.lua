@@ -81,6 +81,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 				}),
 			}),
 			n(266500,{	-- Kindo'jan
+				dungeonEncounterID = 3548,	-- Kindo'jan
 				questID = 98967,	-- TODO: verify if repeatable etc. or maybe this indicates something else
 			}),
 			n(DELVE_COMPLETION, {	-- UI Elements

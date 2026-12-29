@@ -16,11 +16,27 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[THESPIA] = 1942,	-- Hydromancer Thespia
+	[STEAMRIGGER] = 1943,	-- Mekgineer Steamrigger
+	[KALITHRESH] = 1944,	-- Warlord Kalithresh
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[THESPIA] = 573,	-- Hydromancer Thespia
+	[STEAMRIGGER] = 574,	-- Mekgineer Steamrigger
+	[KALITHRESH] = 575,	-- Warlord Kalithresh
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(261, {	-- The Steamvault
+		gameMapID = 545,	-- The Steamvault
+		-- #if AFTER MOP
+		journalInstanceID = 261,	-- The Steamvault
+		-- #endif
 		lore = "The Steamvault serves as the mechanical heart of the Naga's draining operations in Zangarmarsh. The mechanisms on display within the massive cavern supply the power for the actual act of removing the marsh's water.",
 		-- #if BEFORE MOP
 		zoneTextAreaID = 3715,	-- The Steamvault
@@ -310,6 +326,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(261, {
+		-- journalInstanceID = 261, gameMapID = 545,	-- The Steamvault (inherited from the main declaration)
 		q(35533),	-- The Steamvault Reward Quest - Normal completion
 		q(35534),	-- The Steamvault Reward Quest - Heroic completion
 	}),

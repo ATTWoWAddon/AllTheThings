@@ -254,6 +254,26 @@ local ZoneDropLoot = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[NEKZALI] = 3470,	-- Nek'zali the Soulcoiler
+	[ENTOMBED] = 3445,	-- Entombed Sentinels
+	[EXPLORERS] = 3497,	-- The Lost Explorers
+	[SSZORAK] = 3420,	-- Sszorak
+	[TWIN_FANGS] = 3421,	-- The Twin Fangs
+	[VASHNIK] = 3455,	-- Vashnik the Malignant
+	[COILED_ALTAR] = 3429,	-- The Coiled Altar
+	[ULATEK] = 3492,	-- Ula'tek
+}
+InstanceHelper.JournalEncounterIDs = {
+	[NEKZALI] = 2888,	-- Nek'zali the Soulcoiler
+	[ENTOMBED] = 2874,	-- Entombed Sentinels
+	[EXPLORERS] = 2894,	-- The Lost Explorers
+	[SSZORAK] = 2871,	-- Sszorak
+	[TWIN_FANGS] = 2887,	-- The Twin Fangs
+	[VASHNIK] = 2882,	-- Vashnik the Malignant
+	[COILED_ALTAR] = 2883,	-- The Coiled Altar
+	[ULATEK] = 2895,	-- Ula'tek
+}
 local Boss, BossOnly, Difficulty, CommonBossDrops, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops, InstanceHelper.ZoneDrops
 
@@ -277,6 +297,8 @@ InstanceHelper.BossObjects = {
 
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	inst(1320, {	-- The Venomous Abyss
+		gameMapID = 3004,	-- The Venomous Abyss
+		journalInstanceID = 1320,	-- The Venomous Abyss
 		coord = { 47.2, 22.7, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK },
 		maps = {
 			2606,	-- The Soulcoil Well
@@ -647,6 +669,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.MID, {
 	inst(1320, {	-- The Venomous Abyss
+		-- journalInstanceID = 1320, gameMapID = 3004,	-- The Venomous Abyss (inherited from the main declaration)
 		timeline = { ADDED_12_1_0 },
 		groups = sharedData({
 			isWeekly=true

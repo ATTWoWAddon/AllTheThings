@@ -1515,9 +1515,11 @@ if TooltipDataProcessor and (app.GameBuildVersion > 60000 or app.IsForever) then
 			self:Show();
 			--]]--
 
-			local encounterID = owner.encounterID;
-			if encounterID and not owner.itemID then
-				AttachTypicalSearchResults(self, "encounterID", encounterID)
+			-- Adventure Guide map pins call their journal entry encounterID.
+			-- Loot buttons also carry it, but need the item tooltip below.
+			local journalEncounterID = owner.encounterID;
+			if journalEncounterID and not owner.itemID then
+				AttachTypicalSearchResults(self, "journalEncounterID", journalEncounterID)
 				return true;
 			end
 		end

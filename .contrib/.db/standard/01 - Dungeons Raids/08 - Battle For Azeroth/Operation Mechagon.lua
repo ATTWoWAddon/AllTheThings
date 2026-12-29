@@ -197,6 +197,26 @@ local TIMELINE_UNAVAILABLE_MYTHICPLUS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS, EncounterToLoot, ZoneDropLoot)
+InstanceHelper.DungeonEncounterIDs = {
+	[GOBBAMAK] = 2290,	-- King Gobbamak
+	[GUNKER] = 2292,	-- Gunker
+	[TRIXIENAENO] = 2312,	-- Trixie & Naeno
+	[HK8] = 2291,	-- HK-8 Aerial Oppression Unit
+	[TUSSLETONKS] = 2257,	-- Tussle Tonks
+	[KUJO] = 2258,	-- K.U.-J.0.
+	[MACHINIST] = 2259,	-- Machinist's Garden
+	[KING] = 2260,	-- King Mechagon
+}
+InstanceHelper.JournalEncounterIDs = {
+	[GOBBAMAK] = 2357,	-- King Gobbamak
+	[GUNKER] = 2358,	-- Gunker
+	[TRIXIENAENO] = 2360,	-- Trixie & Naeno
+	[HK8] = 2355,	-- HK-8 Aerial Oppression Unit
+	[TUSSLETONKS] = 2336,	-- Tussle Tonks
+	[KUJO] = 2339,	-- K.U.-J.0.
+	[MACHINIST] = 2348,	-- Machinist's Garden
+	[KING] = 2331,	-- King Mechagon
+}
 local Boss, BossOnly, Difficulty, ZoneDrops =
 InstanceHelper.Boss, InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.ZoneDrops
 
@@ -711,6 +731,8 @@ appendAllGroups(INSTANCE_GROUPS, SeasonDifficultyGroups)
 
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1178, {	-- Operation: Mechagon
+		gameMapID = 2097,	-- Operation: Mechagon
+		journalInstanceID = 1178,	-- Operation: Mechagon
 		coord = { 73.1, 36.3, MECHAGON },
 		timeline = {ADDED_8_2_0},
 		maps = {

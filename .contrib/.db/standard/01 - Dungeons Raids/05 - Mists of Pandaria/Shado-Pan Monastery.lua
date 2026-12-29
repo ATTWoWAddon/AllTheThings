@@ -18,11 +18,25 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[GU_CLOUDSTRIKE] = 1303,	-- Gu Cloudstrike
+	[SNOWDRIFT] = 1304,	-- Master Snowdrift
+	[SHA_OF_VIOLENCE] = 1305,	-- Sha of Violence
+	[TARAN_ZHU] = 1306,	-- Taran Zhu
+}
+InstanceHelper.JournalEncounterIDs = {
+	[GU_CLOUDSTRIKE] = 673,	-- Gu Cloudstrike
+	[SNOWDRIFT] = 657,	-- Master Snowdrift
+	[SHA_OF_VIOLENCE] = 685,	-- Sha of Violence
+	[TARAN_ZHU] = 686,	-- Taran Zhu
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	applyclassicphase(MOP_PHASE_ONE, inst(312, {	-- Shado-Pan Monastery
+		gameMapID = 959,	-- Shado-Pan Monastery
+		journalInstanceID = 312,	-- Shado-Pan Monastery
 		coord = { 36.8 ,47.7, KUN_LAI_SUMMIT},
 		timeline = { ADDED_5_0_4 },
 		maps = { SHADOPAN_MONASTERY, SHADOPAN_MONASTERY_CLOUDSTRIKE_DOJO, SHADOPAN_MONASTERY_SEALED_CHAMBERS, SHADOPAN_MONASTERY_SNOWDRIFT_DOJO },
@@ -289,6 +303,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 root(ROOTS.HiddenQuestTriggers, {
 	expansion(EXPANSION.MOP, {
 		inst(312, {
+			-- journalInstanceID = 312, gameMapID = 959,	-- Shado-Pan Monastery (inherited from the main declaration)
 			q(31632),	-- Shado-Pan Monastery Challenge Mode - Bronze Addition (Nth)
 			q(31625),	-- Shado-Pan Monastery Challenge Mode - Consolation (Nth)
 			q(31646),	-- Shado-Pan Monastery Challenge Mode - Gold Addition (Nth)
@@ -297,6 +312,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	}),
 	expansion(EXPANSION.WOD, {
 		inst(312, {
+			-- journalInstanceID = 312, gameMapID = 959,	-- Shado-Pan Monastery (inherited from the main declaration)
 			q(35319),	-- Shado-Pan Monastery Reward Quest - Normal completion
 			q(35320),	-- Shado-Pan Monastery Reward Quest - Heroic completion
 		}),

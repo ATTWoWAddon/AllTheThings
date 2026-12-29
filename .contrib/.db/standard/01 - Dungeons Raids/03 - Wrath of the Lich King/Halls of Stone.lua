@@ -18,11 +18,41 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	-- #if RETAIL
+	[KRYSTALLUS] = 1994,	-- Krystallus
+	[MAIDEN_OF_GRIEF] = 1996,	-- Maiden of Grief
+	[TRIBUNAL_OF_AGES] = 1995,	-- Tribunal of Ages
+	[SJONNIR] = 1998,	-- Sjonnir the Ironshaper
+	-- #elseif MOP
+	[KRYSTALLUS] = { [DIFFICULTY.DUNGEON.NORMAL] = 563 },	-- Krystallus
+	[MAIDEN_OF_GRIEF] = { [DIFFICULTY.DUNGEON.NORMAL] = 565 },	-- Maiden of Grief
+	[TRIBUNAL_OF_AGES] = { [DIFFICULTY.DUNGEON.NORMAL] = 567 },	-- Tribunal of Ages
+	[SJONNIR] = { [DIFFICULTY.DUNGEON.NORMAL] = 569 },	-- Sjonnir the Ironshaper
+	-- #else
+	[KRYSTALLUS] = 563,	-- Krystallus
+	[MAIDEN_OF_GRIEF] = 565,	-- Maiden of Grief
+	[TRIBUNAL_OF_AGES] = 567,	-- Tribunal of Ages
+	[SJONNIR] = 569,	-- Sjonnir the Ironshaper
+	-- #endif
+}
+-- #if AFTER MOP
+InstanceHelper.JournalEncounterIDs = {
+	[KRYSTALLUS] = 604,	-- Krystallus
+	[MAIDEN_OF_GRIEF] = 605,	-- Maiden of Grief
+	[TRIBUNAL_OF_AGES] = 606,	-- Tribunal of Ages
+	[SJONNIR] = 607,	-- Sjonnir the Ironshaper
+}
+-- #endif
 local BossOnly, Difficulty, CommonBossDrops =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty, InstanceHelper.CommonBossDrops
 
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_ONE, {
 	inst(277, {	-- Halls of Stone
+		gameMapID = 599,	-- Halls of Stone
+		-- #if AFTER MOP
+		journalInstanceID = 277,	-- Halls of Stone
+		-- #endif
 		mapID = HALLS_OF_STONE,
 		coord = { 44.8, 14.5, THE_STORM_PEAKS },
 		timeline = { ADDED_3_0_2 },
@@ -383,6 +413,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(277, {
+		-- journalInstanceID = 277, gameMapID = 599,	-- Halls of Stone (inherited from the main declaration)
 		q(35465),	-- Halls of Stone Reward Quest - Normal completion
 		q(35468),	-- Halls of Stone Reward Quest - Heroic completion
 	}),

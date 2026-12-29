@@ -4,6 +4,8 @@
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR, {
 	inst(77, {	-- Zul'Aman
+		gameMapID = 568,	-- Zul'Aman (original raid)
+		_drop = { "journalInstanceID" },	-- The Zul'Aman journal entry belongs to the Cataclysm dungeon.
 		lore = "When the high elves were first exiled and landed in Lordaeron, they met violent clashes with the forest trolls, who viewed them as defiling their homeland. At the time of the founding of Quel'Thalas, the Amani Empire was the most powerful empire in the Eastern Kingdoms; they still held much of northern Lordaeron in their territorial grasp.\n\nEventually, the high elves joined with the humans of Arathor and defeated the forest trolls in an immense battle that signaled the end of the forest trolls' empire. The Amani would never recover enough to extend their land beyond their home province of Zul'Aman, but they continued to be an enemy of humans and elves for thousands of years.\n\nZul'jin, planning to take revenge against Quel'Thalas, saw the opportunity when most of the blood elves and Horde were busy fighting on Outland. He had his champions harness the power of the loa with the help of the cunning Hex Lord Malacrass.",
 		-- #if BEFORE WRATH
 		zoneTextAreaID = 3805,	-- Zul'Aman
@@ -224,6 +226,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					}),
 				}),
 				e(186, {	-- Akil'zon
+					-- #if BEFORE CATA
+					dungeonEncounterID = 1189,	-- Akil'zon
+					-- #else
+					_drop = { "journalEncounterID","dungeonEncounterID" },	-- Both IDs now belong to the dungeon.
+					-- #endif
 					creatureID = 23574,
 					groups = {
 						i(33214),	-- Akil'zon's Talonblade
@@ -236,6 +243,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					},
 				}),
 				e(187, {	-- Nalorakk
+					-- #if BEFORE CATA
+					dungeonEncounterID = 1190,	-- Nalorakk
+					-- #else
+					_drop = { "journalEncounterID","dungeonEncounterID" },	-- Both IDs now belong to the dungeon.
+					-- #endif
 					creatureID = 23576,
 					groups = {
 						i(33640),	-- Fury
@@ -251,6 +263,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					},
 				}),
 				e(188, {	-- Jan'alai
+					-- #if BEFORE CATA
+					dungeonEncounterID = 1191,	-- Jan'alai
+					-- #else
+					_drop = { "journalEncounterID","dungeonEncounterID" },	-- Both IDs now belong to the dungeon.
+					-- #endif
 					creatureID = 23578,
 					groups = {
 						i(33354),	-- Wub's Cursed Hexblade
@@ -263,6 +280,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					},
 				}),
 				e(189, {	-- Halazzi
+					-- #if BEFORE CATA
+					dungeonEncounterID = 1192,	-- Halazzi
+					-- #else
+					_drop = { "journalEncounterID","dungeonEncounterID" },	-- Both IDs now belong to the dungeon.
+					-- #endif
 					creatureID = 23577,
 					groups = {
 						i(33297),	-- The Savage's Choker
@@ -275,6 +297,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					},
 				}),
 				e(190, {	-- Hex Lord Malacrass
+					-- #if BEFORE CATA
+					dungeonEncounterID = 1193,	-- Hex Lord Malacrass
+					-- #else
+					_drop = { "journalEncounterID","dungeonEncounterID" },	-- Both IDs now belong to the dungeon.
+					-- #endif
 					creatureID = 24239,
 					groups = {
 						i(33389),	-- Dagger of Bad Mojo
@@ -294,6 +321,11 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_FOUR,
 					},
 				}),
 				e(191, {	-- Zul'jin [Old ID: 23863, they reused it for Daakara in the Cata remake]
+					-- #if BEFORE CATA
+					dungeonEncounterID = 1194,	-- Zul'jin
+					-- #else
+					_drop = { "journalEncounterID","dungeonEncounterID" },	-- Both IDs now belong to the dungeon.
+					-- #endif
 					crs = {
 						-- #if AFTER BFA
 						130255,	-- NEW ID from BFA

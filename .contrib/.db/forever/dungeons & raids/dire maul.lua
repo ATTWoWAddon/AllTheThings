@@ -121,6 +121,7 @@ local OnTooltipForSteamweedle = [[function(t, tooltipInfo)
 end]];
 
 instanceroot(230, {	-- Dire Maul
+	gameMapID = 429,	-- Dire Maul
 	lore = "Dire Maul is a three-wing instance found in north-central Feralas. It was once a proud Highborne city called Eldre'Thalas, but now lies in ruins, overrun by ogres, satyrs, and undead. Only a tiny remnant of the original Highborne population remains in the form of a murderous sect called the Shen'dralar.",
 	icon = 136333,
 	zoneTextAreaIDs = {
@@ -831,6 +832,7 @@ instanceroot(230, {	-- Dire Maul
 					}),
 				}),
 				n(14354, {	-- Pusillin
+					dungeonEncounterID = 2792,	-- Pusillin
 					description = "Talk to him and then chase him. Eventually he will go up a ramp and become killable.",
 					groups = {
 						i(18249, {	-- Crescent Key
@@ -859,6 +861,7 @@ instanceroot(230, {	-- Dire Maul
 					}),
 				}),
 				e(404, {	-- Lethtendris
+					dungeonEncounterID = 345,	-- Lethtendris
 					creatureID = 14327,
 					groups = {
 						i(18426),	-- Lethtendris's Web
@@ -869,6 +872,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(403, {	-- Hydrospawn
+					dungeonEncounterID = 344,	-- Hydrospawn
 					creatureID = 13280,
 					groups = {
 						i(18299),	-- Hydrospawn Essence
@@ -881,6 +885,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(402, {	-- Zevrim Thornhoof
+					dungeonEncounterID = 343,	-- Zevrim Thornhoof
 					creatureID = 11490,
 					groups = {
 						i(18308),	-- Clever Hat
@@ -894,6 +899,7 @@ instanceroot(230, {	-- Dire Maul
 					description = "Talk to him for him to break down the door.",
 				}),
 				n(16097, {	-- Isalien
+					dungeonEncounterID = 3759,	-- Isalien
 					description = "This boss can be summoned using items from the |cff3399ff(Dungeon Set 2 questline)|r.\nSummon Location: Alzzin the Wildshaper's room.",
 					cost = {{ "i", 22050, 1 }},	-- Brazier of Beckoning [Isalien]
 					attunement = { { "i", 22057 } },	-- Brazier of Invocation
@@ -915,6 +921,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(405, {	-- Alzzin the Wildshaper
+					dungeonEncounterID = 346,	-- Alzzin the Wildshaper
 					creatureID = 11492,
 					groups = {
 						i(18501, {	-- Felvine Shard
@@ -976,6 +983,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(411, {	-- Guard Mol'dar
+					dungeonEncounterID = 362,	-- Guard Mol'dar
 					creatureID = 14326,
 					description = "If you do not have a way to open the inner door, you can kill him for the Inner Door Key.\n\nDoing so will invalidate your Tribute Run.",
 					groups = {
@@ -988,6 +996,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(412, {	-- Stomper Kreeg
+					dungeonEncounterID = 363,	-- Stomper Kreeg
 					creatureID = 14322,
 					groups = {
 						i(18425),	-- Kreeg's Mug
@@ -1003,6 +1012,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(413, {	-- Guard Fengus
+					dungeonEncounterID = 364,	-- Guard Fengus
 					creatureID = 14321,
 					description = "Avoid him and loot his chest for a key to open the door.",
 					groups = {
@@ -1012,6 +1022,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(414, {	-- Guard Slip'kik
+					dungeonEncounterID = 365,	-- Guard Slip'kik
 					creatureID = 14323,
 					groups = {
 						i(18493),	-- Bulky Iron Spaulders
@@ -1046,6 +1057,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(415, {	-- Captain Kromcrush
+					dungeonEncounterID = 366,	-- Captain Kromcrush
 					creatureID = 14325,
 					description = "In order to get to this boss, you must use the Inner Door Key or have an engineer open the door using a Seaforium Charge.\n\nUse the Gordok Ogre Suit to skip him. (talk to him)",
 					cost = {
@@ -1060,6 +1072,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(416, {	-- Cho'Rush the Observer
+					dungeonEncounterID = 367,	-- Cho'Rush the Observer
 					creatureID = 14324,
 					groups = {
 						i(18484),	-- Cho'Rush's Blade
@@ -1069,6 +1082,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(417, {	-- King Gordok
+					dungeonEncounterID = 368,	-- King Gordok
 					creatureID = 11501,
 					groups = {
 						i(18780),	-- Top Half of Advanced Armorsmithing: Volume I
@@ -1195,6 +1209,7 @@ instanceroot(230, {	-- Dire Maul
 					}),
 				}),
 				e(408, {	-- Magister Kalendris
+					dungeonEncounterID = 348,	-- Magister Kalendris
 					creatureID = 11487,
 					groups = {
 						i(22309),	-- Pattern: Big Bag of Enchantment (RECIPE!)
@@ -1207,12 +1222,16 @@ instanceroot(230, {	-- Dire Maul
 				}),
 				n(RARES, {
 					n(11467, {	-- Tsu'zee
-						i(18387),	-- Brightspark Gloves
-						i(18345),	-- Murmuring Ring
-						i(18346),	-- Threadbare Trousers
+						dungeonEncounterID = 2794,	-- Tsu'zee
+						groups = {
+							i(18387),	-- Brightspark Gloves
+							i(18345),	-- Murmuring Ring
+							i(18346),	-- Threadbare Trousers
+						},
 					}),
 				}),
 				e(407, {	-- Illyanna Ravenoak
+					dungeonEncounterID = 347,	-- Illyanna Ravenoak
 					creatureID = 11488,
 					groups = {
 						i(18383),	-- Force Imbued Gauntlets
@@ -1222,6 +1241,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(406, {	-- Tendris Warpwood
+					dungeonEncounterID = 350,	-- Tendris Warpwood
 					creatureID = 11489,
 					groups = {
 						i(18352),	-- Petrified Bark Shield
@@ -1234,6 +1254,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(409, {	-- Immol'thar
+					dungeonEncounterID = 349,	-- Immol'thar
 					creatureID = 11496,
 					groups = {
 						i(18384),	-- Bile-Etched Spaulders
@@ -1255,6 +1276,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				n(14506, {	-- Lord Hel'nurath
+					dungeonEncounterID = 2793,	-- Lord Hel'nurath
 					description = "|cff3399ffSTEP 1:|r Find a Warlock that is on or has completed Dreadsteed of Xoroth.\n|cff3399ffSTEP 2:|r Warlock buys Xorothian Glyphs, Black Lodestone & J'eevee's Jar from Gorzeeki Wildeyes. (Burning Steppes - 12.4, 31.6)\n|cff3399ffSTEP 3:|r Kill Immol'thar.\n|cff3399ffSTEP 4:|r Warlock uses J'eevee's Jar while standing on platform summoning Wheel of the Black March, Doomsday Candle, & Bell of Dethmoora.\n|cff3399ffSTEP 5:|r Kill stuff & use Black Lodestone to keep 3 artifacts active, this requires soul shards to do.\n|cff3399ffSTEP 6:|r Once creatures stop spawning, use Xorothian Glyphs to summon the dreadsteed.\n|cff3399ffSTEP 7:|r Kill Lord Hel'nurath & collect loot.",
 					sourceQuest = 7631,	-- Dreadsteed of Xoroth
 					cost = {
@@ -1282,6 +1304,7 @@ instanceroot(230, {	-- Dire Maul
 					},
 				}),
 				e(410, {	-- Prince Tortheldrin
+					dungeonEncounterID = 361,	-- Prince Tortheldrin
 					creatureID = 11486,
 					groups = {
 						i(18336, {	-- Gauntlet of Gordok Might

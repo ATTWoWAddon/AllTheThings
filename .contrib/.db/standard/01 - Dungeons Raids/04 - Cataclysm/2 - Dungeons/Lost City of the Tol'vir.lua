@@ -21,11 +21,25 @@ local EncounterToCRS = {
 
 ------ Boss Functions ------
 local InstanceHelper = CreateInstanceHelper(EncounterToCRS)
+InstanceHelper.DungeonEncounterIDs = {
+	[HUSAM] = 1052,	-- General Husam
+	[LOCKMAW] = 1054,	-- Lockmaw
+	[BARIM] = 1053,	-- High Prophet Barim
+	[SIAMAT] = 1055,	-- Siamat
+}
+InstanceHelper.JournalEncounterIDs = {
+	[HUSAM] = 117,	-- General Husam
+	[LOCKMAW] = 118,	-- Lockmaw
+	[BARIM] = 119,	-- High Prophet Barim
+	[SIAMAT] = 122,	-- Siamat
+}
 local BossOnly, Difficulty =
 InstanceHelper.BossOnly, InstanceHelper.Difficulty
 
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_ONE, inst(69, {	-- Lost City of the Tol'vir
+		gameMapID = 755,	-- Lost City of the Tol'vir
+		journalInstanceID = 69,	-- Lost City of the Tol'vir
 		mapID = 277,
 		coord = { 60.53, 64.29, ULDUM },	-- Lost City of Tol'vir
 		timeline = { ADDED_4_0_3 },
@@ -356,6 +370,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.WOD, {
 	inst(69, {
+		-- journalInstanceID = 69, gameMapID = 755,	-- Lost City of the Tol'vir (inherited from the main declaration)
 		q(35413),	-- Lost City of the Tol'vir Reward Quest
 		q(35414),	-- Lost City of the Tol'vir Reward Quest
 	}),
