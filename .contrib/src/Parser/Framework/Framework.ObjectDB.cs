@@ -1,3 +1,4 @@
+using NLua;
 using System;
 using System.Collections.Generic;
 using System.IO;
@@ -235,18 +236,59 @@ namespace ATT
 		}
 
 		/**
+		 * @brief Read ObjectDB as an ID map before generic Lua array detection can discard its keys.
+		 * @param value The ObjectDB field from a file, post-processing callback or GlobalDBs.
+		 * @return Records keyed by their original IDs. An empty table contributes no records.
+		 * @throws InvalidDataException The batch lacks integer IDs or a record lacks named fields.
+		 */
+		private static Dictionary<long, object> ParseLuaObjectDB(object value)
+		{
+			if (value is not LuaTable table)
+				throw new InvalidDataException("ObjectDB must be a table keyed by integer IDs.");
+
+			var records = new Dictionary<long, object>();
+			foreach (var key in table.Keys)
+			{
+				// NLua exposes integral table keys as Int64, including 1 and IDs
+				// above Int32.MaxValue. Converting a fractional key could round it.
+				if (key is not long id)
+				{
+					string label = key is string text ? $"\"{text}\"" : FormattableString.Invariant($"{key}");
+					throw new InvalidDataException($"ObjectDB[{label}] must have an integer ID.");
+				}
+				// Preserve the usual record shape. Named fields can coexist with
+				// numeric metadata, but an empty record or a bare array is invalid.
+				if (table[key] is not LuaTable record || !record.Keys.OfType<string>().Any())
+					throw new InvalidDataException($"ObjectDB[{id}] must be a table with named fields.");
+				records.Add(id, ParseAsStringDictionary(record, "text"));
+			}
+			return records;
+		}
+
+		/**
 		 * @brief Normalize Lua text before applying any overrides to an object's names.
 		 * @param id Object ID used to locate malformed input.
-		 * @param value Parsed text table or a single English string, including an explicit blank.
+		 * @param value Locale table or a single English string, including an explicit blank.
 		 * @return The supplied locales, or null when an empty table supplies none.
 		 * @throws InvalidDataException Lua supplied a non-string name or an invalid table shape.
 		 */
 		private static Dictionary<string, object> ObjectNamesFromLua(long id, object value)
 		{
 			if (value is string english) return new Dictionary<string, object> { ["en"] = english };
-			// ParseAsObject cannot infer key types for {} and returns an empty list.
-			if (value is List<object> { Count: 0 }) return null;
-			if (!(value is Dictionary<string, object> locales))
+			if (value is LuaTable table)
+			{
+				// ParseAsObject skips functions when inferring keys. Read every
+				// locale so an uncalled helper cannot look like an empty table.
+				var names = new Dictionary<string, object>();
+				foreach (var key in table.Keys)
+				{
+					if (key is not string locale)
+						throw new InvalidDataException($"ObjectDB[{id}].text must use string locale keys.");
+					names.Add(locale, table[key]);
+				}
+				value = names;
+			}
+			if (value is not Dictionary<string, object> locales)
 				throw new InvalidDataException($"ObjectDB[{id}].text must be a string or a locale table.");
 			foreach (var locale in locales)
 			{

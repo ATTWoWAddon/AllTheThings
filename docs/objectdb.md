@@ -46,7 +46,11 @@ Each nonempty TSV field supplies a literal name. The final Lua record overrides 
 
 Use the [short locale keys](../.contrib/.db/shared/constants/Parser%20Setup%20Data/SUPPORTED_LOCALES.lua) in Lua. For example, use `tw` for Traditional Chinese. If a referenced name would export an unsupported key, the Parser identifies the field, such as `ObjectDB[201].text.zhTW`. The `color` and `readable` fields inside `text` are metadata.
 
-With TSV on or off, a malformed name that interrupts an ObjectDB merge stops the build before export. This applies to the usual `ObjectDB[id]` assignments and to `AllTheThings.ObjectDB` submitted directly by a Lua file or a post-processing callback. An interrupted ObjectDB merge or a failed export returns a nonzero exit code even with `IGNORE_ERRORS`. That flag still allows a build to finish after a recoverable diagnostic.
+Use integer keys for ObjectDB, even for a single record. The Parser keeps ID `1` and IDs above the signed 32-bit range. An empty batch is valid. Each record must have at least one named field. A fractional key such as `[33.5]` stops the build and identifies the offending ID.
+
+Each locale needs a string. Call a helper such as `tw = WOWAPI_GetSpellName(123)` to produce an API expression. Writing `tw = WOWAPI_GetSpellName` passes the function itself and fails validation even when it is the only entry in `text`.
+
+With TSV on or off, an invalid ID or malformed name stops the build before export. This applies to the usual `ObjectDB[id]` assignments and to `AllTheThings.ObjectDB` submitted directly by a Lua file or a post-processing callback. An interrupted ObjectDB merge or a failed export returns a nonzero exit code even with `IGNORE_ERRORS`. That flag still allows a build to finish after a recoverable diagnostic.
 
 An object can rely on inherited labels to distinguish steps, numbered objects or colored names. Set `ignoretsv = true` on the Lua object, alongside `text`, to keep its Lua names and the usual client inheritance. For example, a missing `tw` can then inherit `cn`, and a missing `mx` can inherit `es`. This setting only controls the local TSV source. The separate `ignorewowhead` flag controls network retrieval.
 

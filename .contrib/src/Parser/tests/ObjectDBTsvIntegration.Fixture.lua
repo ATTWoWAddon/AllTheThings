@@ -7,7 +7,7 @@ SUPPORTED_LOCALES = { "en", "de", "es", "mx", "fr", "it", "ko", "pt", "ru", "cn"
 SORTABLE_FIELDS = { Fields = {} }
 POST_PROCESSING_FUNCTIONS = {}
 
--- IDs 101-103 match the test TSV. Keys 1-3 would be parsed as an array.
+-- IDs 101-103 are the shared controls. The CLI adds isolated ID maps separately.
 -- Reference every ID so a failed merge cannot hide behind unused-name filtering.
 AllTheThings.Zones = { { objectID = 101 }, { objectID = 102 }, { objectID = 103 } }
 GlobalDBs = { ObjectDB = {
@@ -15,3 +15,9 @@ GlobalDBs = { ObjectDB = {
 	[102] = { text = { en = "Middle Lua", tw = "Middle" } },
 	[103] = { text = "Last Lua" },
 } }
+
+-- Match the shared helper's return type. Passing the function itself as a
+-- translation must fail even if this is the only field in the locale table.
+function FixtureSpellName(id)
+	return "_.WOWAPI.GetSpellName(" .. id .. ")"
+end

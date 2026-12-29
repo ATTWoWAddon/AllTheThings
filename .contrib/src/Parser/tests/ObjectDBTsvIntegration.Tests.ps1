@@ -72,9 +72,41 @@ end
 GlobalDBs.ObjectDB[161] = { ignorewowhead = true }
 '@
 
+	# The file and callback each submit a single ID that looks like an array
+	# to the generic converter. Check models and names so a TSV fallback cannot
+	# hide a lost record. GlobalDBs supplies independent locale controls.
+	$singletons = @'
+AllTheThings.Zones = { { objectID = 1 }, { objectID = 2147483652 },
+	{ objectID = 161 }, { objectID = 162 }, { objectID = 163 } }
+AllTheThings.ObjectDB = { [1] = { text = "One", model = 4321, ignoretsv = true } }
+POST_PROCESSING_FUNCTIONS[1] = function()
+	AllTheThings.ObjectDB = { [2147483652] = { text = "Large", model = 5432 } }
+end
+GlobalDBs.ObjectDB[161] = { text = {} }
+GlobalDBs.ObjectDB[162] = { text = { tw = FixtureSpellName(123) } }
+GlobalDBs.ObjectDB[163] = { text = { tw = "" } }
+'@
+
 	# Keep the export-time typo and the recoverable diagnostic separate from
 	# the merge failures. Only the diagnostic can succeed with IGNORE_ERRORS.
 	$cases = @(
+		@{ Name = 'singletons'; Lua = $singletons; Expected = '' }
+		# Empty batches and empty text maps are valid. A record still needs named
+		# fields, and a string key must not silently collide with its numeric ID.
+		@{ Name = 'empty'; Lua = 'AllTheThings.ObjectDB = {}'; Expected = '' }
+		@{ Name = 'non-table'; Lua = 'AllTheThings.ObjectDB = false'; Expected = 'ObjectDB must be a table keyed by integer IDs' }
+		@{ Name = 'empty-record'; Lua = 'GlobalDBs.ObjectDB[101] = {}'; Expected = 'ObjectDB[101] must be a table with named fields' }
+		@{ Name = 'array-record'; Lua = 'GlobalDBs.ObjectDB[101] = { 123 }'; Expected = 'ObjectDB[101] must be a table with named fields' }
+		@{ Name = 'mixed-record'; Lua = 'GlobalDBs.ObjectDB[101][105] = { text = "Nested" }'; Expected = '' }
+		@{ Name = 'string-id'; Lua = 'GlobalDBs.ObjectDB["101"] = { text = "Other" }'; Expected = 'ObjectDB["101"] must have an integer ID' }
+		@{ Name = 'array-text'; Lua = 'GlobalDBs.ObjectDB[101].text = { "Name" }'; Expected = 'ObjectDB[101].text must use string locale keys' }
+		# Contiguous IDs and the presence of another locale must not change validation.
+		@{
+			Name = 'dense'
+			Lua = 'AllTheThings.ObjectDB = { [1] = { text = "One" }, [2] = { text = { tw = 123 } } }'
+			Expected = 'ObjectDB[2].text.tw must be a string'
+		}
+		@{ Name = 'mixed-function'; Lua = 'GlobalDBs.ObjectDB[102].text.tw = FixtureSpellName'; Expected = 'ObjectDB[102].text.tw must be a string' }
 		@{ Name = 'split'; Lua = $split; Expected = '' }
 		@{ Name = 'key'; Lua = 'GlobalDBs.ObjectDB[102].text.zhTW = "Typo"'; Expected = 'ObjectDB[102].text.zhTW is not a supported locale' }
 		@{ Name = 'logged'; Lua = 'print("ERROR: fixture diagnostic")'; Expected = 'fixture diagnostic' }
@@ -89,6 +121,21 @@ GlobalDBs.ObjectDB[161] = { ignorewowhead = true }
 		post = 'POST_PROCESSING_FUNCTIONS[1] = function() AllTheThings.ObjectDB = objects end'
 	}
 	foreach ($route in $routes.GetEnumerator()) {
+		# Exercise the raw Lua keys before any array or decimal conversion.
+		# Even an unreferenced bad key or a lone function must stop every route.
+		foreach ($invalid in @(
+			@{ Name = 'one'; Data = '{ [1] = { text = { tw = 123 } } }'; Error = 'ObjectDB[1].text.tw must be a string' }
+			@{ Name = 'large'; Data = '{ [2147483652] = { text = { tw = 123 } } }'; Error = 'ObjectDB[2147483652].text.tw must be a string' }
+			@{ Name = 'fraction'; Data = '{ [101] = { text = "Keep" }, [33.5] = { text = "Bad" } }'; Error = 'ObjectDB[33.5] must have an integer ID' }
+			@{ Name = 'function'; Data = '{ [102] = { text = { tw = FixtureSpellName } } }'; Error = 'ObjectDB[102].text.tw must be a string' }
+		)) {
+			$cases += @{
+				Name = "$($route.Key)-$($invalid.Name)"
+				Lua = ($takeBatch, "objects = $($invalid.Data)", $route.Value) -join [char]10
+				Expected = $invalid.Error
+			}
+		}
+
 		# Zero leaves the batch intact. Rotate the invalid field across all
 		# three IDs because Lua does not guarantee table traversal order.
 		foreach ($badID in 0, 101, 102, 103) {
@@ -144,6 +191,18 @@ GlobalDBs.ObjectDB[161] = { ignorewowhead = true }
 					!$names.Contains('[103] = "Last Lua"') -or !$tw.Contains('[102] = "Middle"') -or
 					$de.Contains('[101] = "Tor"') -ne $enabled) {
 					throw "$name did not preserve all Lua names and the expected TSV translation."
+				}
+				if ($case.Name -eq 'singletons') {
+					# ID 1 opts out. The large ID still gets its TSV translation.
+					# Only TSV supplies English for the empty map, API and blank.
+					if (!$names.Contains('[1] = "One"') -or !$names.Contains('[1] = 4321,') -or
+						!$names.Contains('[2147483652] = "Large"') -or !$names.Contains('[2147483652] = 5432,') -or
+						$de.Contains('[1] = "Eins"') -or $de.Contains('[2147483652] = "Gross"') -ne $enabled -or
+						$names.Contains('[161] = "Gate"') -ne $enabled -or $tw.Contains('[161]') -ne $enabled -or
+						$tw.Contains('[162] = _.WOWAPI.GetSpellName(123),') -ne $enabled -or
+						$tw.Contains('[163] = ""') -ne $enabled) {
+						throw "$name lost an ID, model, opt-out or locale value."
+					}
 				}
 				if ($case.Name -eq 'split') {
 					# Only 162 can take German from TSV. Traditional Chinese on 161

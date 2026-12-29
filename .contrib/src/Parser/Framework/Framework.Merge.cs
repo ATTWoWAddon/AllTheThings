@@ -27,9 +27,8 @@ namespace ATT
 		/// <exception cref="ObjectDBMergeException">The build must stop before exporting a partial ObjectDB.</exception>
 		public static void Merge(LuaTable table)
 		{
-			// Parse the contents of the table into a generic object.
-			var dict = ParseAsStringDictionary(table);
-			if (dict == null) return;
+			// ObjectDB needs the original keys even when they look like array indices.
+			var dict = ParseAsStringDictionary(table, "ObjectDB");
 
 			// Iterate through the pairs and determine what goes where.
 			foreach (var pair in dict)
@@ -490,11 +489,8 @@ namespace ATT
 					case "ObjectDB":
 						// The Lua retry handlers can recover from other formatting errors.
 						// A failed batch would leave later object overrides unapplied.
-						if (pair.Value is Dictionary<long, object> objects)
-						{
-							try { MergeObjectDB(objects); }
-							catch (InvalidDataException error) { throw new ObjectDBMergeException(error); }
-						}
+						try { MergeObjectDB(ParseLuaObjectDB(pair.Value)); }
+						catch (InvalidDataException error) { throw new ObjectDBMergeException(error); }
 						break;
 					case "AchievementDB":
 						MergeAchievementDB(pair.Value);
@@ -626,10 +622,23 @@ namespace ATT
 			return dict;
 		}
 
-		public static IDictionary<string, object> ParseAsStringDictionary(LuaTable table)
+		/** @brief Normalize field names and infer the shape of each nested Lua table. */
+		public static IDictionary<string, object> ParseAsStringDictionary(LuaTable table) =>
+			ParseAsStringDictionary(table, null);
+
+		/**
+		 * @brief Leave one field untouched when the caller knows its schema.
+		 * @param table Lua fields to copy without reading absent keys through a metatable.
+		 * @param rawField Normalized field name to validate separately, or null for ordinary tables.
+		 */
+		private static Dictionary<string, object> ParseAsStringDictionary(LuaTable table, string rawField)
 		{
 			var dict = new Dictionary<string, object>();
-			foreach (var key in table.Keys) dict[ConvertFieldName(key.ToString())] = ParseObject(table[key], key);
+			foreach (var key in table.Keys)
+			{
+				string field = ConvertFieldName(key.ToString());
+				dict[field] = field == rawField ? table[key] : ParseObject(table[key], key);
+			}
 			return dict;
 		}
 

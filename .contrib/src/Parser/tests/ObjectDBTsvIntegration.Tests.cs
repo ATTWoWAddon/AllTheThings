@@ -97,10 +97,10 @@ internal static class ObjectDBTsvIntegrationTests
 		Merge(new Dictionary<long, object> { { 81, new Fields { { "text", new Fields { { "de", "Tor" } } } } } });
 		Merge(new Dictionary<long, object> { { 81, new Fields { { "text", "Lua only" } } } });
 		Check((string)Text(81)["en"] == "Lua only" && (string)Text(81)["de"] == "Tor", "Disabled scalar text");
-		// ParseAsObject represents an empty Lua table as an empty List, even without TSV input.
+		// An empty locale map contributes no new names, even without TSV input.
 		Merge(new Dictionary<long, object> {
-			{ 81, new Fields { { "text", new List<object>() } } },
-			{ 82, new Fields { { "model", 761L }, { "text", new List<object>() } } }
+			{ 81, new Fields { { "text", new Fields() } } },
+			{ 82, new Fields { { "model", 761L }, { "text", new Fields() } } }
 		});
 		Check((string)Text(81)["en"] == "Lua only" && !Objects[82].ContainsKey("text"), "Disabled empty table");
 		Configure("{\"UseObjectDBTsv\":false,\"db-relative\":\".beta/\"}", true);
@@ -294,7 +294,10 @@ internal static class ObjectDBTsvIntegrationTests
 	/** @brief Retain raw TSV values, overlay only supplied Lua fields and keep explicit empty strings. */
 	private static void CheckMerge()
 	{
+		// The CLI submits 1 and the ID above Int32.MaxValue in separate Lua
+		// batches. Each has a TSV fallback that could mask a dropped record.
 		File.WriteAllText(Path.Combine(Source, Retail), Header +
+			Row(1, "TSV one", "Eins") +
 			Row(101, "Gate", "Tor", "Puerta", "Puerta", "", "", "", "", "", "门", "門") +
 			Row(102, "Chest", "Truhe", "Caja", "Chest", "", "", "", "", "", "箱") +
 			Row(103, "  空白  ", "   ") + Row(104) + Row(105, "", "No English") +
@@ -336,7 +339,7 @@ internal static class ObjectDBTsvIntegrationTests
 			Row(162, "Gate", "Tor") + Row(163, "Gate", "Tor") + Row(164, "~Gate", "C_Tor()") +
 			Row(165, "Gate", "Tor", "", "Puerta", "", "", "", "", "", "", "門") +
 			Row(166, "Gate", "Tor") + Row(167, "Gate", "Tor") +
-			Row(long.MaxValue, "Large"), Utf8);
+			Row(2147483652L, "TSV large", "Gross") + Row(long.MaxValue, "Large"), Utf8);
 		Load(Source);
 		Check(Objects[101].Count == 1 && (string)Text(101)["tw"] == "門", "TSV invented metadata");
 		Check((string)Text(101)["es"] == (string)Text(101)["mx"], "Early mx fallback");
@@ -423,7 +426,7 @@ internal static class ObjectDBTsvIntegrationTests
 				{ "cn", "封印 #2" }, { "es", "Sello #2" }, { "mx", "Sello propio #2" } } } } },
 			{ 124, new Fields { { "text", "|cff1EFF00Chest" } } },
 			// Empty tables have no locales. Both ways of supplying an empty string clear English.
-			{ 125, new Fields { { "model", 761L }, { "text", new List<object>() } } },
+			{ 125, new Fields { { "model", 761L }, { "text", new Fields() } } },
 			{ 126, new Fields { { "text", "" } } },
 			{ 127, new Fields { { "text", new Fields { { "en", "" } } } } },
 			// Only first, both different, only last. The middle pair shares Spanish.
