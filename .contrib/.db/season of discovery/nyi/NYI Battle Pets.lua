@@ -6,7 +6,7 @@ root(ROOTS.NeverImplemented, filter(BATTLE_PETS, {
 	n(P1xx, {
 		-- Without SpeciesID Attached
 		i(21168, {	-- Baby Shark (PET!)
-			displayID = 21168,
+			displayID = 15595,	-- Wrath Classic links NPC 15661 to this display. The SoD mapping is unverified.
 		}),
 		i(11903, {	-- Cat Carrier (Corrupted Kitten) (PET!)
 			displayID = 9209,

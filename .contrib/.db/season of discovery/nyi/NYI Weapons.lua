@@ -153,12 +153,12 @@ root(ROOTS.NeverImplemented, {
 				i(13709),	-- Monster - Staff Green Sphere Glowing
 				i(13720),	-- Monster - Staff, Feathered Invert - Glow Black High
 				i(13721),	-- Monster - Staff, Wooden Handle Spiral Head White
-				i(13722),	-- Monster - Staff, Demon Skull Staff Low Purple Fl
+				i(13722),	-- Monster - Staff, Demon Skull Staff Low Purple Flame
 				i(13723),	-- Monster - Staff, Wood w/ Spiral Head White Low Purple Glow
 				i(13750),	-- Monster - Staff, Jeweled Blue Staff
 				i(13751),	-- Monster - Staff, Jeweled Yellow Staff
 				i(13753),	-- Monster - Staff, Jeweled Green Staff
-				i(14092),	-- Monster - Staff, Holy Staff Archbishop Benedictusame
+				i(14092),	-- Monster - Staff, Holy Staff Archbishop Benedictus
 				i(14618),	-- Monster - Staff, Jeweled Red Staff Low Red Flame
 				i(14706),	-- Monster - Staff, 3 Piece Taped Staff Purple
 				i(14707),	-- Monster - Staff, 3 Piece Taped Staff Blue
