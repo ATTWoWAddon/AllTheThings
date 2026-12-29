@@ -2226,12 +2226,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 				}),
 				i(17727, {	-- Smokywood Pastures Gift Pack
 					-- #if BEFORE 6.2.2.20395
-					sym = {{ "select", "itemID",
-						2996,	-- Bolt of Linen Cloth
-						2840,	-- Copper Bar
-						2318,	-- Light Leather
-						785,	-- Mageroyal
-					}},
+					-- Not linked with a sym: these reagents are used for so much that every ingredient of the quest would lead to them.
+					description = "Contains either Bolts of Linen Cloth, Copper Bars, Light Leather or Mageroyal.",
 					-- #else
 					i(128647, { timeline = { ADDED_6_2_2 } }),	-- Fizzy Apple Cider
 					-- #endif

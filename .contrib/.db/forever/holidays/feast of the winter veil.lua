@@ -439,14 +439,8 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 						cost = {{ "i", 1179, 1 }},	-- Ice Cold Milk
 					}),
 					i(17727, {	-- Smokywood Pastures Gift Pack
-						-- Its reagents are used for so much that every Ice Cold Milk vendor would list them in the Mini List.
-						skipFill = true,
-						sym = {{ "select", "itemID",
-							2996,	-- Bolt of Linen Cloth
-							2840,	-- Copper Bar
-							2318,	-- Light Leather
-							785,	-- Mageroyal
-						}},
+						-- Not linked with a sym: these reagents are used for so much that every ingredient of the quest would lead to them.
+						description = "Contains either Bolts of Linen Cloth, Copper Bars, Light Leather or Mageroyal.",
 					}),
 					i(17685, {	-- Smokywood Pastures Sampler
 						i(17404),	-- Blended Bean Brew

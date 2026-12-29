@@ -307,7 +307,7 @@ i(17735,{e=14})}}),
 q(7025,{coords=14550332006580,e=14,isYearly=1,lvl=10,qg=13444,r=2,g={
 qo(1,{cost={{"i",17197,5}},e=14}),
 qo(2,{cost={{"i",1179,1}},e=14}),
-i(17727,{b=1,e=14,skipFill=1,sym={{"select","itemID",2996,2840,2318,785}}}),
+i(17727,{b=1,description="Contains either Bolts of Linen Cloth, Copper Bars, Light Leather or Mageroyal.",e=14}),
 i(17685,{b=1,e=14,g={
 i(17404,{e=14,f=55,lvl=5,spellID=431}),
 i(17344,{e=14,f=55,spellID=433}),
@@ -317,7 +317,7 @@ i(17406,{e=14,f=55,lvl=5,spellID=434})}})}}),
 q(6962,{coords=14540525006870,e=14,isYearly=1,lvl=10,qg=13445,r=1,g={
 qo(1,{cost={{"i",17197,5}},e=14}),
 qo(2,{cost={{"i",1179,1}},e=14}),
-i(17727,{b=1,e=14,skipFill=1,sym={{"select","itemID",2996,2840,2318,785}}}),
+i(17727,{b=1,description="Contains either Bolts of Linen Cloth, Copper Bars, Light Leather or Mageroyal.",e=14}),
 i(17685,{b=1,e=14,g={
 i(17404,{e=14,f=55,lvl=5,spellID=431}),
 i(17344,{e=14,f=55,spellID=433}),
