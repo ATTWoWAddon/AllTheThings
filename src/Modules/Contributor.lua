@@ -75,6 +75,7 @@ end})
 -- Reports show these names instead: [internal name] = race name
 local RaceNameCorrections = {
 	Harronir = "Haranir",
+	Scourge = "Undead",
 }
 
 -- since discord just keeps changing how they color code blocks
