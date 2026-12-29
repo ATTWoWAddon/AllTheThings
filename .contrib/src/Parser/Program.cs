@@ -11,8 +11,8 @@ using System.Text;
 namespace ATT
 {
 	/// <summary>
-	/// Load, merge and export one configured database. A failed final merge
-	/// or export is fatal even when IGNORE_ERRORS allows logged diagnostics.
+	/// Load, merge and export one configured database. ObjectDB validation
+	/// failures abort the build even when IGNORE_ERRORS allows logged diagnostics.
 	/// </summary>
 	class Program
 	{
@@ -793,7 +793,9 @@ namespace ATT
 						Framework.Merge(lua.GetTable("AllTheThings"));
 						break;
 					}
-					catch (Exception e)
+					// A callback can submit ObjectDB directly. Let an interrupted
+					// batch reach the fatal handler before merging GlobalDBs.
+					catch (Exception e) when (e is not ObjectDBMergeException)
 					{
 						Framework.LogException(e);
 						Framework.WaitForUser();
@@ -1266,7 +1268,9 @@ namespace ATT
 					File.WriteAllText("./ATT-ERROR-FILE.txt", content, Encoding.UTF8);
 					Framework.WaitForUser();
 				}
-				catch (Exception e)
+				// A file can submit AllTheThings.ObjectDB before post-processing.
+				// Logging its failed merge here would let IGNORE_ERRORS hide it.
+				catch (Exception e) when (e is not ObjectDBMergeException)
 				{
 					File.WriteAllText("./ATT-ERROR-FILE.txt", content, Encoding.UTF8);
 					Framework.LogException(e);

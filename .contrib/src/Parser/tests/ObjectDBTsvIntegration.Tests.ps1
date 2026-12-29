@@ -52,14 +52,39 @@ function Test-ObjectDBBuilds([string] $Parser, [string] $Root, [string] $TsvFile
 	[IO.File]::WriteAllText((Join-Path $base 'root.config'), '{"shared-data":"../.db/fixture","root-data":"../.db/standard","SINGULAR_PLURAL_FIELDS_LONG":{},"IgnoreWowheadRetrieval":true}')
 	$log = Join-Path $Root 'parser.log'
 
-	# Change only the middle record. A logged diagnostic without an exception
-	# remains recoverable under IGNORE_ERRORS, unlike an aborted merge or export.
+	# Keep the export-time typo and the recoverable diagnostic separate from
+	# the merge failures. Only the diagnostic can succeed with IGNORE_ERRORS.
 	$cases = @(
-		@{ Name = 'valid'; Lua = ''; Expected = '' }
-		@{ Name = 'type'; Lua = 'GlobalDBs.ObjectDB[102].text.tw = 123'; Expected = 'ObjectDB[102].text.tw must be a string' }
 		@{ Name = 'key'; Lua = 'GlobalDBs.ObjectDB[102].text.zhTW = "Typo"'; Expected = 'ObjectDB[102].text.zhTW is not a supported locale' }
 		@{ Name = 'logged'; Lua = 'print("ERROR: fixture diagnostic")'; Expected = 'fixture diagnostic' }
 	)
+
+	# Give exactly one merge path the fixture's records. A second merge from
+	# GlobalDBs could hide a skipped direct submission or report its error later.
+	$takeBatch = 'local objects = GlobalDBs.ObjectDB; GlobalDBs.ObjectDB = nil'
+	$routes = [ordered]@{
+		global = 'GlobalDBs.ObjectDB = objects'
+		perfile = 'AllTheThings.ObjectDB = objects'
+		post = 'POST_PROCESSING_FUNCTIONS[1] = function() AllTheThings.ObjectDB = objects end'
+	}
+	foreach ($route in $routes.GetEnumerator()) {
+		# Zero leaves the batch intact. Rotate the invalid field across all
+		# three IDs because Lua does not guarantee table traversal order.
+		foreach ($badID in 0, 101, 102, 103) {
+			$change = ''
+			$expected = ''
+			if ($badID) {
+				# Supply English even without TSV so only the translation is invalid.
+				$change = "objects[$badID].text = { en = 'Lua-$badID', tw = 123 }"
+				$expected = "ObjectDB[$badID].text.tw must be a string"
+			}
+			$cases += @{
+				Name = "$($route.Key)-$badID"
+				Lua = ($takeBatch, $change, $route.Value) -join [char]10
+				Expected = $expected
+			}
+		}
+	}
 	foreach ($enabled in $false, $true) {
 		foreach ($ignore in $false, $true) {
 			$tags = @('RETAIL')
@@ -81,7 +106,7 @@ function Test-ObjectDBBuilds([string] $Parser, [string] $Root, [string] $TsvFile
 				$output = Join-Path $Root "$name/db"
 				if ($case.Expected -and !$message.Contains($case.Expected)) { throw "$name missing diagnostic. $message" }
 
-				if ($case.Name -in 'type', 'key' -or ($case.Name -eq 'logged' -and !$ignore)) {
+				if ($case.Expected -and !($case.Name -eq 'logged' -and $ignore)) {
 					# A failed build may create an empty output directory during startup.
 					if ($code -eq 0 -or ((Test-Path -LiteralPath $output) -and
 						(Get-ChildItem -LiteralPath $output -File -Recurse))) {
@@ -93,14 +118,16 @@ function Test-ObjectDBBuilds([string] $Parser, [string] $Root, [string] $TsvFile
 				if ($code -ne 0) { throw "$name failed (exit $code). $message" }
 				$names = [IO.File]::ReadAllText((Join-Path $output 'Standard/NameDB.lua'))
 				$de = [IO.File]::ReadAllText((Join-Path $output 'Standard/Locales/deDE.lua'))
+				$tw = [IO.File]::ReadAllText((Join-Path $output 'Standard/Locales/zhTW.lua'))
 				if (!$names.Contains('[101] = "First Lua"') -or !$names.Contains('[102] = "Middle Lua"') -or
-					!$names.Contains('[103] = "Last Lua"') -or $de.Contains('[101] = "Tor"') -ne $enabled) {
+					!$names.Contains('[103] = "Last Lua"') -or !$tw.Contains('[102] = "Middle"') -or
+					$de.Contains('[101] = "Tor"') -ne $enabled) {
 					throw "$name did not preserve all Lua names and the expected TSV translation."
 				}
 			}
 		}
 	}
-	Write-Host 'ObjectDB merge and export exit codes passed with TSV and IGNORE_ERRORS on and off.'
+	Write-Host 'ObjectDB global, per-file and post-processing merges and export exit codes passed with TSV and IGNORE_ERRORS on and off.'
 }
 
 # Isolate the compiled host, binding redirects and every writable output from the checkout.

@@ -46,7 +46,7 @@ Each nonempty TSV field supplies a literal name. The final Lua record overrides 
 
 Use the [short locale keys](../.contrib/.db/shared/constants/Parser%20Setup%20Data/SUPPORTED_LOCALES.lua) in Lua. For example, use `tw` for Traditional Chinese. If a referenced name would export an unsupported key, the Parser identifies the field, such as `ObjectDB[201].text.zhTW`. The `color` and `readable` fields inside `text` are metadata.
 
-With TSV on or off, a malformed name that interrupts the final Lua database merge stops the build before export. A failed merge or export returns a nonzero exit code even with `IGNORE_ERRORS`. That flag still allows a build to finish after a recoverable diagnostic.
+With TSV on or off, a malformed name that interrupts an ObjectDB merge stops the build before export. This applies to the usual `ObjectDB[id]` assignments and to `AllTheThings.ObjectDB` submitted directly by a Lua file or a post-processing callback. An interrupted ObjectDB merge or a failed export returns a nonzero exit code even with `IGNORE_ERRORS`. That flag still allows a build to finish after a recoverable diagnostic.
 
 An object can rely on inherited labels to distinguish steps, numbered objects or colored names. Set `ignoretsv = true` on the Lua object, alongside `text`, to keep its Lua names and the usual client inheritance. For example, a missing `tw` can then inherit `cn`, and a missing `mx` can inherit `es`. This setting only controls the local TSV source. The separate `ignorewowhead` flag controls network retrieval.
 

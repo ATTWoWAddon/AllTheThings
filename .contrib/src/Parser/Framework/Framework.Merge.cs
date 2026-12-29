@@ -9,6 +9,13 @@ using System.Linq;
 
 namespace ATT
 {
+	/** @brief An invalid ObjectDB record interrupts a batch that may already have applied some overrides. */
+	internal sealed class ObjectDBMergeException : Exception
+	{
+		/** @brief Keep the field diagnostic for LogException and the original validation error for debugging. */
+		internal ObjectDBMergeException(InvalidDataException error) : base(error.Message, error) { }
+	}
+
 	// ATT framework extension for data merge operations
 	partial class Framework
 	{
@@ -16,8 +23,8 @@ namespace ATT
 		/// Merge the contents of the lua table into the database.
 		/// If the keys are whitelisted, then the data will be added.
 		/// </summary>
-		/// <param name="lua">The lua context.</param>
 		/// <param name="table">The raw lua table.</param>
+		/// <exception cref="ObjectDBMergeException">The build must stop before exporting a partial ObjectDB.</exception>
 		public static void Merge(LuaTable table)
 		{
 			// Parse the contents of the table into a generic object.
@@ -481,8 +488,13 @@ namespace ATT
 							break;
 						}
 					case "ObjectDB":
-						// Apply Lua's final fields over any names loaded for this build.
-						if (pair.Value is Dictionary<long, object> objects) MergeObjectDB(objects);
+						// The Lua retry handlers can recover from other formatting errors.
+						// A failed batch would leave later object overrides unapplied.
+						if (pair.Value is Dictionary<long, object> objects)
+						{
+							try { MergeObjectDB(objects); }
+							catch (InvalidDataException error) { throw new ObjectDBMergeException(error); }
+						}
 						break;
 					case "AchievementDB":
 						MergeAchievementDB(pair.Value);
