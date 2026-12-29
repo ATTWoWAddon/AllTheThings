@@ -3798,6 +3798,24 @@ local getTimestamp = function(t)
 end
 local SECONDS_IN_A_DAY = 86400;
 local SECONDS_IN_A_WEEK = 604800;
+-- The locales a header's text can be translated to, besides English, with the format of a repeated name (see below).
+-- The Parser leaves out a text which is written like the one it falls back to (Spanish for mx, Simplified Chinese for tw,
+-- else English). The brackets keep it, as the same localization string has another value in each locale.
+local PROGRAMMATIC_LOCALE_FORMATS = {
+	de = "~(%s)", es = "~(%s)", fr = "~(%s)", it = "~(%s)", ko = "~(%s)", pt = "~(%s)", ru = "~(%s)", cn = "~(%s)",
+	mx = "~((%s))", tw = "~((%s))",
+};
+--- Repeats a header name made of localization strings (e.g. `~L.NORTH`) for every locale without a text of its own.
+--- The names are compiled into NameDB, which loads before the translations replace the English localization strings.
+--- Each locale file runs its copy after its own strings, so the header gets the translated name.
+---@param text table<string, string>|string # Text of the header, changed in place. Anything without a localization string is left alone.
+local function localizeProgrammaticHeaderText(text)
+	if type(text) ~= "table" or not text.en then return; end
+	if not (isTextProgrammatic(text.en) and text.en:find("%f[%w_]L%.[%u_]")) then return; end
+	for locale,format in pairs(PROGRAMMATIC_LOCALE_FORMATS) do
+		text[locale] = text[locale] or format:format(text.en:sub(2));
+	end
+end
 -- Creates a Custom Header for use within ATT data
 -- 'npcfill = true' indicates that Things Sourced under this Header can be 'filled' into the corresponding NPC Sources if tagged with applicable NPC data
 --- Creates and registers a custom ATT header, returning its unique header ID.
@@ -3831,6 +3849,7 @@ createHeader = function(data)
 		else
 			customHeadersByReadable[data.readable] = data;
 		end
+		localizeProgrammaticHeaderText(data.text);
 		if data.eventSchedule then
 			local schedule = "{";
 			local currentDate = os.date("*t");
