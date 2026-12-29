@@ -550,9 +550,42 @@ maproot(KALIMDOR, DARKSHORE, {
 					objective(1, {	-- 0/6 Mathystra Relic
 						providers = {
 							{ "i", 5273 },	-- Mathystra Relic
+							{ "o", 12654 },	-- Mathystra Relic
 							{ "o", 13360 },	-- Mathystra Relic
+							{ "o", 13872 },	-- Mathystra Relic
 						},
-						coord = { 59.0, 21.8, DARKSHORE },
+						coords = {
+							{ 56.7, 22.5, DARKSHORE },
+							{ 57.4, 21.4, DARKSHORE },
+							{ 57.4, 24.3, DARKSHORE },
+							{ 57.6, 21.9, DARKSHORE },
+							{ 57.8, 19.4, DARKSHORE },
+							{ 58.1, 20.6, DARKSHORE },
+							{ 58.1, 23.7, DARKSHORE },
+							{ 58.1, 25.9, DARKSHORE },
+							{ 58.2, 20.1, DARKSHORE },
+							{ 58.2, 21.9, DARKSHORE },
+							{ 58.4, 19.3, DARKSHORE },
+							{ 58.4, 25.0, DARKSHORE },
+							{ 58.5, 24.3, DARKSHORE },
+							{ 59.0, 17.2, DARKSHORE },
+							{ 59.0, 21.8, DARKSHORE },
+							{ 59.3, 14.9, DARKSHORE },
+							{ 59.4, 15.6, DARKSHORE },
+							{ 59.5, 24.9, DARKSHORE },
+							{ 59.7, 16.2, DARKSHORE },
+							{ 59.9, 19.0, DARKSHORE },
+							{ 59.9, 24.0, DARKSHORE },
+							{ 60.2, 15.7, DARKSHORE },
+							{ 60.3, 21.8, DARKSHORE },
+							{ 60.5, 18.9, DARKSHORE },
+							{ 60.8, 23.3, DARKSHORE },
+							{ 61.2, 16.4, DARKSHORE },
+							{ 61.2, 18.4, DARKSHORE },
+							{ 61.3, 19.8, DARKSHORE },
+							{ 61.4, 20.4, DARKSHORE },
+							{ 62.0, 21.4, DARKSHORE },
+						},
 					}),
 					i(5757),	-- Hardwood Cudgel
 					i(5615),	-- Woodsman Sword
