@@ -1040,13 +1040,42 @@ root(ROOTS.ExpansionFeatures, {
 							minReputation = { 2587, HONORED },	-- Durotar Supply and Logistics, Honored.
 							cost = { { "c", 3402, 1200 } },	-- x1200 Merchant's Favor
 						}),
+						i(270877, {	-- Alchemy Sign
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
+						}),
+						i(270878, {	-- Blacksmithing Sign
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
+						}),
+						i(270879, {	-- Cooking Sign
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
+						}),
 						i(262764, {	-- Durotar Supply and Logistics Tabard
 							minReputation = { 2587, EXALTED },	-- Durotar Supply and Logistics, Exalted.
 							cost = { { "c", 3402, 200 } },	-- x200 Merchant's Favor
 						}),
+						i(270880, {	-- Enchanting Sign
+							-- TODO: Confirm that Gishah sells this one too: only seen at Tamelyn Aldridge so far.
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
+						}),
+						i(270881, {	-- Engineering Sign
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
+						}),
+						i(270882, {	-- Leatherworking Sign
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
+						}),
 						i(284664, {	-- Packmule Treat
 							minReputation = { 2587, REVERED },	-- Durotar Supply and Logistics, Revered.
 							cost = { { "c", 3402, 1500 } },	-- x1500 Merchant's Favor
+						}),
+						i(270883, {	-- Tailoring Sign
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 					},
 				}),
@@ -2352,13 +2381,41 @@ root(ROOTS.ExpansionFeatures, {
 							minReputation = { 2586, HONORED },	-- Azeroth Commerce Authority, Honored.
 							cost = { { "c", 3402, 1200 } },	-- x1200 Merchant's Favor
 						}),
+						i(270877, {	-- Alchemy Sign
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
+						}),
 						i(262765, {	-- Azeroth Commerce Authority Tabard
 							minReputation = { 2586, EXALTED },	-- Azeroth Commerce Authority, Exalted.
 							cost = { { "c", 3402, 200 } },	-- x200 Merchant's Favor
 						}),
+						i(270878, {	-- Blacksmithing Sign
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
+						}),
+						i(270879, {	-- Cooking Sign
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
+						}),
+						i(270880, {	-- Enchanting Sign
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
+						}),
+						i(270881, {	-- Engineering Sign
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
+						}),
+						i(270882, {	-- Leatherworking Sign
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
+						}),
 						i(284664, {	-- Packmule Treat
 							minReputation = { 2586, REVERED },	-- Azeroth Commerce Authority, Revered.
 							cost = { { "c", 3402, 1500 } },	-- x1500 Merchant's Favor
+						}),
+						i(270883, {	-- Tailoring Sign
+							description = "Sold to you once you've completed A Quick Craft.",
+							cost = { { "c", 3402, 400 } },	-- x400 Merchant's Favor
 						}),
 					},
 				}),

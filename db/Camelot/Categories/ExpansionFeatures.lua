@@ -862,8 +862,15 @@ r(1266938,{b=1,cost={{"c",3402,360}},itemID=264235,learnedAt=300,minReputation={
 r(1266935,{b=1,cost={{"c",3402,360}},itemID=264232,learnedAt=300,minReputation={2586,9000},requireSkill=202,skillID=2941})}}),
 n(256384,{coords=14130494002940,r=1,g={
 i(270887,{b=1,cost={{"c",3402,1200}},minReputation={2587,9000}}),
+i(270877,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298}),
+i(270878,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298}),
+i(270879,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298}),
 s(302501,262764,{b=1,cost={{"c",3402,200}},f=9,minReputation={2587,42000},r=1}),
-p(5176,{b=1,cost={{"c",3402,1500}},itemID=284664,minReputation={2587,21000},npcID=274947,spellID=1316778})}}),
+i(270880,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298}),
+i(270881,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298}),
+i(270882,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298}),
+p(5176,{b=1,cost={{"c",3402,1500}},itemID=284664,minReputation={2587,21000},npcID=274947,spellID=1316778}),
+i(270883,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298})}}),
 n(248197,{coords=14130498002960,r=1,g={
 i(271622,{b=1,cost={{"c",3402,1000}},minReputation={2587,0},questID=95945,requireSkill=164,spellID=1289196,g={
 title(40,{minReputation={2587,0}})}}),
@@ -1269,8 +1276,15 @@ r(1252322,{b=1,cost={{"c",3402,90}},itemID=251425,learnedAt=250,minReputation={2
 r(1252332,{b=1,cost={{"c",3402,90}},itemID=251435,learnedAt=225,minReputation={2586,9000},requireSkill=164,skillID=2938})}}),
 n(256389,{coords=14330105007130,r=2,g={
 i(270888,{b=1,cost={{"c",3402,1200}},minReputation={2586,9000}}),
+i(270877,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298}),
 s(302502,262765,{b=1,cost={{"c",3402,200}},f=9,minReputation={2586,42000},r=2}),
-p(5176,{b=1,cost={{"c",3402,1500}},itemID=284664,minReputation={2586,21000},npcID=274947,spellID=1316778})}})}),
+i(270878,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298}),
+i(270879,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298}),
+i(270880,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298}),
+i(270881,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298}),
+i(270882,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298}),
+p(5176,{b=1,cost={{"c",3402,1500}},itemID=284664,minReputation={2586,21000},npcID=274947,spellID=1316778}),
+i(270883,{b=1,cost={{"c",3402,400}},description="Sold to you once you've completed A Quick Craft.",spellID=1288298})}})}),
 h(-810,{
 h(-45,{
 q(91899,_.ResolveQuestData({aqd=

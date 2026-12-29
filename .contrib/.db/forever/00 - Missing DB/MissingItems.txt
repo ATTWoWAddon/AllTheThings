@@ -6419,7 +6419,6 @@ i(270332),	-- Fredd's Head
 i(270338),	-- Beacon of Moonlight
 i(270428),	-- Monster - Glaive - Demonhunter Illidan
 i(270429),	-- Monster - Glaive - Demonhunter Illidan Offhand
-i(270879),	-- Cooking Sign
 i(270931),	-- Monster - Mace, Thrall's Hammer (Doomhammer)
 i(271720),	-- Crocolisk Skin Gaiter
 i(271722),	-- Shen'dorei Magister's Belt
