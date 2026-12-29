@@ -120,7 +120,11 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				n(QUESTS, {
 					------ Introduction ------
 					q(72664, {	-- Eggs in Abundance
-						provider = { "n", 197478 },	-- Herald Flaps
+						providers = {
+							{ "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
+							{ "n", 214121 },	-- Herald Flaps <Valdrakken Messenger>
+						},
+						coord = { 13.0, 58.5, VALDRAKKEN },
 						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN, ZARALEK_CAVERN },
 						groups = {
 							spell(419215),	-- Unlock the Whelp Daycare
