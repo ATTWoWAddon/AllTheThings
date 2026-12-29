@@ -142,7 +142,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 			}),
 			n(261072, {	-- Imperator Pertinax
 				timeline = { ADDED_12_0_7 },
-				questID = 96787,	-- TODO: reported on Heroic only, does it also complete on Normal?
+				questID = 96787,
 				isRaid = true,
 				isWeekly = true,
 				coord = { 40.2, 77.5, 2618 },	-- Void Acropolis (Lower)
