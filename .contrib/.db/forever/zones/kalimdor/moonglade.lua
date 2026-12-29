@@ -71,9 +71,11 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 			{	-- Aquatic Form
 				allianceQuestData = q(5061, {	-- Aquatic Form [A]
 					sourceQuest = 272,	-- Trial of the Sea Lion [A]
+					maps = { MAP.DARNASSUS },
 				}),
 				hordeQuestData = q(31, {	-- Aquatic Form [H]
 					sourceQuest = 30,	-- Trial of the Sea Lion [H]
+					maps = { MAP.THUNDER_BLUFF },
 				}),
 				qg = 11802,	-- Dendrite Starblaze
 				coord = { 56.2, 30.4, MAP.MOONGLADE },
@@ -82,6 +84,9 @@ maproot(MAP.KALIMDOR, MAP.MOONGLADE, {
 				groups = {
 					recipe(1066),	-- Aquatic Form
 					i(16608),	-- Aquarius Belt
+					i(263411, {	-- Idol of Shifting Tides
+						timeline = { TIMELINE.ADDED_1_60_1 },
+					}),
 				},
 			},
 			q(5931, {	-- Back to Darnassus

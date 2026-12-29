@@ -55,9 +55,11 @@ maproot(KALIMDOR, MOONGLADE, {
 			{	-- Aquatic Form
 				allianceQuestData = q(5061, {	-- Aquatic Form [A]
 					sourceQuest = 272,	-- Trial of the Sea Lion [A]
+					maps = { DARNASSUS },
 				}),
 				hordeQuestData = q(31, {	-- Aquatic Form [H]
 					sourceQuest = 30,	-- Trial of the Sea Lion [H]
+					maps = { THUNDER_BLUFF },
 				}),
 				qg = 11802,	-- Dendrite Starblaze
 				coord = { 56.2, 30.4, MOONGLADE },

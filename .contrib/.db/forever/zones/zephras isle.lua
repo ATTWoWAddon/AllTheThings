@@ -1318,10 +1318,6 @@ maproot(MAP.ZEPHRAS_ISLE, {
 				coord = { 43.6, 44.8, MAP.ZEPHRAS_ISLE },
 				races = HORDE_ONLY,
 				lvl = 4,
-				groups = {
-					i(263411),	-- Windcharged Leaf
-					i(263412),	-- Totem of Charged Flames
-				},
 			}),
 			q(93165, {	-- Mercy Falls on Deaf Ears
 				sourceQuest = 94484,	-- Unnerving Silence
