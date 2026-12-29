@@ -61,6 +61,9 @@ def inspect(
     signatures(model, result)
     runs = replay(root, database, model, result["findings"])
     report = dump(model, result)
+    # Only a live projection saw the original children and their ATT copies.
+    # Re-serializing a saved --model cannot establish that OBJECT checked them.
+    report["fill"]["objectChildrenChecked"] = True
     report.update(
         dbRootFolder=database,
         phase=PHASES[database],

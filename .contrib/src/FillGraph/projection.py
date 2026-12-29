@@ -151,6 +151,7 @@ def project(lines: list[str], symbolic: bool) -> Graph:
     ensembles: set[str] = set()
     derived: set[str] = set()
     hits: dict[tuple[str, str], set[tuple[str, int]]] = defaultdict(set)
+    object_difficulties: dict[str, int] = {}
     links = []
     for line in lines:
         kind, index, *data = line.split("\t")
@@ -236,15 +237,40 @@ def project(lines: list[str], symbolic: bool) -> Graph:
             parent, field, objective = data
             hits[key, keys[parent]].add((field, int(objective)))
         elif kind == "R":
-            target, field = data
-            # OBJECT excludes references to the same object by ID, even
-            # when the records occur at two different source locations.
-            if (
-                field == "providers.object"
-                and graph.states[key].node == graph.states[keys[target]].node
-            ):
-                continue
-            graph.steps.append(Step(key, keys[target], PURCHASE[field], field, origin))
+            target, field, *filters = data
+            child = keys[target]
+            if field == "providers.object":
+                # A known difficulty mismatch rules out a candidate even
+                # when its direct-child hash could not be reconstructed.
+                source_id, target_id, children = filters
+                if children not in {"open", "unknown"}:
+                    raise ValueError(f"Unknown OBJECT child check: {children}")
+                unknown_difficulty = "?" in (source_id, target_id)
+                if (
+                    not unknown_difficulty
+                    and "-" not in (source_id, target_id)
+                    and source_id != target_id
+                ):
+                    continue
+                if unknown_difficulty or children == "unknown":
+                    graph.unresolved.append(
+                        {
+                            "state": key,
+                            "field": field,
+                            "reason": "unknown OBJECT difficulty"
+                            if unknown_difficulty
+                            else "unknown OBJECT child hash",
+                            "target": graph.states[child].node,
+                            "command": "OBJECT",
+                        }
+                    )
+                    continue
+                for endpoint, value in ((key, source_id), (child, target_id)):
+                    if value != "-":
+                        object_difficulties[endpoint] = int(value)
+            elif filters:
+                raise ValueError(f"Unexpected purchase fields: {data}")
+            graph.steps.append(Step(key, child, PURCHASE[field], field, origin))
         elif kind == "P":
             ref, stop, leaf_stop, context = data
             if stop not in ("0", "1") or leaf_stop not in ("0", "1"):
@@ -298,6 +324,12 @@ def project(lines: list[str], symbolic: bool) -> Graph:
         else:
             raise ValueError(f"Unknown projection record: {kind}")
     objective_purchases(graph, hits)
+    # Attach lookup evidence only to the participating occurrences. Display
+    # and popout copies created above never run the original OBJECT step.
+    for endpoint, difficulty in object_difficulties.items():
+        graph.states[endpoint] = replace(
+            graph.states[endpoint], object_difficulty=difficulty
+        )
     return graph
 
 

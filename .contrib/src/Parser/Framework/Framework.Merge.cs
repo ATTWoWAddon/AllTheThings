@@ -665,7 +665,22 @@ namespace ATT
 		public static IDictionary<string, object> ParseAsStringDictionary(LuaTable table)
 		{
 			var dict = new Dictionary<string, object>();
-			foreach (var key in table.Keys) dict[ConvertFieldName(key.ToString())] = ParseObject(table[key], key);
+			foreach (var key in table.Keys)
+			{
+				string name = key.ToString();
+				string field = ConvertFieldName(name);
+				object value = ParseObject(table[key], key);
+				// Lua enumerates fields in either order. Check both original
+				// spellings before the second can overwrite the first.
+				if (CheckQuestsOnly && field == "sqreq" && dict.TryGetValue(field, out object prior))
+				{
+					if (!QuestPrerequisites.ValidateThresholdAliases(
+						name == "sqreq" ? value : prior, name == "sqreq" ? prior : value))
+						dict.Remove(field);
+					continue;
+				}
+				dict[field] = value;
+			}
 			return dict;
 		}
 

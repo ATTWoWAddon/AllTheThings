@@ -16,7 +16,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from check import inspect, status_code
 from graph import Graph, analyze
 from projection import ROOT, inventory, lua, project
-from replay import replay
+from replay import encode, replay
 from report import (
     Report,
     compare,
@@ -59,7 +59,9 @@ def linked(model: Graph, node: str, kind: str = "Symbolic") -> list[str]:
     )
 
 
-def inspect_fixture(model: Graph, prior: Report | None = None) -> Report:
+def inspect_fixture(
+    model: Graph, prior: Report | None = None, database: str = "Standard"
+) -> Report:
     """Isolate a projected fixture from unrelated guard probes in a full report."""
     guards = {
         "status": "COVERED",
@@ -73,10 +75,12 @@ def inspect_fixture(model: Graph, prior: Report | None = None) -> Report:
         "unknownFlags": [],
     }
     with patch("check.load", return_value=(model, {})):
-        return inspect(ROOT, "Standard", "Alliance", True, guards, prior)
+        return inspect(ROOT, database, "Alliance", True, guards, prior)
 
 
-def hash_cycle(factory: str, left: str, right: str) -> Graph:
+def hash_cycle(
+    factory: str, left: str, right: str, database: str = "Standard"
+) -> Graph:
     """Keep the same two rows and fresh item copies while changing only ATT hash inputs."""
     body = Template("""
 local function side(owner, attrs, item, other)
@@ -86,10 +90,256 @@ end
 side(21,{$left},5,22)
 side(22,{$right},6,21)
 """)
-    return fixture(body.substitute(factory=factory, left=left, right=right))
+    return fixture(
+        body.substitute(factory=factory, left=left, right=right), database=database
+    )
 
 
 class SymlinkTests(unittest.TestCase):
+    def test_classic_encounter_keys_and_secondary_search(self) -> None:
+        """The first provider wins over NPC data, then ATT falls back to creature or giver IDs."""
+        body = """
+a.CreateEncounter(99,{npcID=17,providers={{"o",9},{"n",18}}})
+a.CreateEncounter(100,{npcID=17,providers={{"n",10}}})
+a.CreateEncounter(101,{npcID=11,cr=20})
+a.CreateEncounter(102,{cr=12,qg=20})
+a.CreateEncounter(103,{crs={13,20}})
+a.CreateEncounter(104,{qg=14})
+a.CreateEncounter(105,{qgs={15,20}})
+i(5,{providers={{"o",9}},sym={{"select","encounterID",99}}})
+"""
+        for database in (
+            "Vanilla",
+            "VanillaSOD",
+            "Camelot",
+            "TBC",
+            "Wrath",
+            "Cata",
+            "Mists",
+        ):
+            with self.subTest(database=database):
+                model = fixture(body, database=database)
+                self.assertFalse(model.unresolved)
+                self.assertEqual(model.constructors["CreateEncounter"], 7)
+                self.assertEqual(
+                    [model.states[k].node for k in model.roots],
+                    ["objectID:9", *(f"npcID:{i}" for i in range(10, 16)), "itemID:5"],
+                )
+                self.assertEqual(linked(model, "itemID:5"), ["objectID:9"])
+                self.assertEqual(linked(model, "objectID:9", "Provider"), ["itemID:5"])
+        retail = fixture(body)
+        self.assertEqual(linked(retail, "itemID:5"), ["encounterID:99"])
+        self.assertFalse(linked(retail, "objectID:9", "Provider"))
+        with self.assertRaisesRegex(ValueError, "Unmodeled Classic encounter"):
+            fixture("a.CreateEncounter(99,{})", database="Vanilla")
+
+    def test_classic_encounter_provider_changes_replay(self) -> None:
+        """The same journal ID can refer to two different Classic objects."""
+        first = 'npcID=17,providers={{"o",179703}}'
+        other = 'npcID=17,providers={{"o",179704}}'
+        prior = inspect_fixture(
+            hash_cycle("Encounter", first, first, "Vanilla"), database="Vanilla"
+        )
+        self.assertEqual(prior["decision"], "GAP")
+        current = inspect_fixture(
+            hash_cycle("Encounter", first, other, "Vanilla"), prior, "Vanilla"
+        )
+        self.assertEqual(current["decision"], "VIOLATION")
+        for report, status, steps in (
+            (prior, "stopped-at-earlier-identity", 5),
+            (current, "reexpanded", 6),
+        ):
+            walks = report["findings"][0]["walks"]
+            self.assertTrue(walks)
+            for walk in walks:
+                for mode in ("direct", "fifo"):
+                    self.assertEqual(walk[mode], {"status": status, "steps": steps})
+
+    def test_object_difficulty_filters_replay_and_baseline(self) -> None:
+        """Only matching or unrestricted endpoints can close this two-step loop."""
+
+        def pair(source: str, target: str, fresh: bool = False) -> Graph:
+            flag = "nomerge=true," if fresh else ""
+            return fixture(
+                "a.CreateObject(9,{" + flag + source + "})\n"
+                'i(5,{providers={{"o",9}},sym={{"select","objectID",9}},'
+                + flag
+                + target
+                + "})"
+            )
+
+        one, two = "difficultyID=1", "difficultyID=2"
+        prior = inspect_fixture(pair(one, two))
+        self.assertEqual(prior["decision"], "COVERED")
+        self.assertEqual(inspect_fixture(pair(one, two, True))["decision"], "COVERED")
+        same = pair(one, one)
+        changed = inspect_fixture(same, prior)
+        self.assertEqual(changed["decision"], "NEW_GAP")
+        self.assertEqual(read_model(json.loads(json.dumps(changed))), same)
+        self.assertEqual(inspect_fixture(same, changed)["decision"], "NO_NEW_GAP")
+        self.assertEqual(
+            inspect_fixture(pair(two, two), changed)["decision"], "NEW_GAP"
+        )
+        for source, target in ((one, one), (one, ""), ("", two)):
+            model = pair(source, target, True)
+            report = inspect_fixture(model)
+            self.assertEqual(report["decision"], "VIOLATION")
+            walk = report["findings"][0]["walks"][0]
+            wire = encode(model, walk["edges"])
+            self.assertEqual(wire.count("|difficultyID="), bool(source) + bool(target))
+            for mode in ("direct", "fifo"):
+                self.assertEqual(walk[mode], {"status": "reexpanded", "steps": 2})
+        for source, target in ((one, 'difficultyID="?"'), ("difficultyID=true", two)):
+            report = inspect_fixture(pair(source, target, True))
+            self.assertEqual(report["decision"], "UNKNOWN")
+            self.assertEqual(
+                report["unresolved"][0]["reason"], "unknown OBJECT difficulty"
+            )
+        # Reject contradictory evidence, and require a fresh review when
+        # a pre-fix baseline has no record of one endpoint's restriction.
+        changed["fill"]["states"][same.roots[0]]["objectDifficulty"] = 2
+        with self.assertRaisesRegex(ValueError, "Conflicting OBJECT"):
+            inspect_fixture(same, changed)
+        del changed["fill"]["states"][same.roots[0]]["objectDifficulty"]
+        with self.assertRaisesRegex(ValueError, "Baseline lacks OBJECT difficulty"):
+            inspect_fixture(same, changed)
+
+    def test_object_child_filters_replay_and_baseline(self) -> None:
+        """Removing a matching child opens a new path, even with a fresh object hash."""
+        body = Template("""
+a.CreateObject(9,{$flag $restriction g={i(7),i($child)}})
+i(5,{$restriction providers={{"o",9}},sym={{"select","objectID",9}}})
+""")
+        for restriction in ("", "difficultyID=1,"):
+            for flag in ("", "nomerge=true,"):
+                with self.subTest(restriction=restriction, flag=flag):
+                    options = {"flag": flag, "restriction": restriction}
+                    closed = fixture(body.substitute(options, child=5))
+                    self.assertEqual(
+                        linked(closed, "objectID:9", "Contains"),
+                        ["itemID:5", "itemID:7"],
+                    )
+                    self.assertFalse(linked(closed, "objectID:9", "Provider"))
+                    prior = inspect_fixture(closed)
+                    self.assertEqual(prior["decision"], "COVERED")
+                    self.assertEqual(prior["cycleSafety"], "NO_KNOWN_CYCLES")
+                    opened = fixture(body.substitute(options, child=6))
+                    current = inspect_fixture(opened, prior)
+                    self.assertEqual(
+                        current["decision"], "VIOLATION" if flag else "NEW_GAP"
+                    )
+                    self.assertEqual(status_code(current["decision"]), 1)
+                    walk = current["findings"][0]["walks"][0]
+                    for mode in ("direct", "fifo"):
+                        self.assertEqual(
+                            walk[mode],
+                            {
+                                "status": "reexpanded" if flag else "stopped-at-return",
+                                "steps": 2,
+                            },
+                        )
+                    if not flag:
+                        # A pre-fix report could have counted this same loop
+                        # even when the matching child made it unreachable.
+                        self.assertEqual(
+                            inspect_fixture(opened, current)["decision"], "NO_NEW_GAP"
+                        )
+                        del current["fill"]["objectChildrenChecked"]
+                        with self.assertRaisesRegex(
+                            ValueError, "Baseline lacks OBJECT child checks"
+                        ):
+                            inspect_fixture(opened, current)
+
+    def test_object_child_uses_each_occurrences_current_hashes(self) -> None:
+        """Check the immediate children of the selected row, including pruned copies."""
+        original = fixture('a.CreateObject(9,{g={i(5,{providers={{"o",9}}})}})')
+        self.assertEqual([edge.field for edge in original.steps], ["g"])
+        for child in ("i(7,{g={i(5)}})", "i(5,{rank=2})", "i(5,{nomerge=true})"):
+            # A grandchild or distinct hash cannot hide this external candidate.
+            model = fixture(
+                "a.CreateObject(9,{g={" + child + '}})\ni(5,{providers={{"o",9}}})'
+            )
+            self.assertEqual(linked(model, "objectID:9", "Provider"), ["itemID:5"])
+        pruned = fixture("""
+a.CreateObject(9,{g={i(5)}})
+i(5,{providers={{"o",9}}})
+i(6,{sym={{"select","objectID",9},{"prune","g"}}})
+""")
+        (provider,) = [e for e in pruned.steps if e.field == "providers.object"]
+        self.assertNotIn(provider.source, pruned.roots)
+        self.assertEqual(pruned.states[provider.target].node, "itemID:5")
+
+    def test_object_child_hash_and_quest_ownership_are_independent(self) -> None:
+        """Object 188367 already contains ob:1:0, but can still add ob:1:12014."""
+        model = fixture("""
+q(12014,{g={
+    a.CreateQuestObjective(1,{providers={{"o",188367}}}),
+    a.CreateObject(188367,{g={
+        a.CreateQuestObjective(1,{providers={{"o",188367}}})
+    }})
+}})
+""")
+        self.assertFalse(model.unresolved)
+        self.assertEqual(
+            linked(model, "objectID:188367", "Provider"),
+            ["objectiveID:1:questID:12014"],
+        )
+        (child,) = linked(model, "objectID:188367", "Contains")
+        self.assertTrue(child.startswith("objectiveID:1:occurrence:"))
+
+    def test_object_ambiguous_child_hash_is_inconclusive(self) -> None:
+        """A nomerge child can match itself in the original but miss on an ATT copy."""
+        for body in (
+            'a.CreateObject(9,{g={i(5,{providers={{"o",9}},nomerge=true})}})',
+            'a.CreateObject(9,{g={i(5)}})\na.CreateQuestObjective(1,{providers={{"o",9}}})',
+            """
+a.CreateObject(9,{g={a.CreateAchievementCriteria(1,{})}})
+i(5,{providers={{"o",9}}})
+""",
+        ):
+            model = fixture(body)
+            self.assertEqual([edge.field for edge in model.steps], ["g"])
+            report = inspect_fixture(model)
+            self.assertEqual(report["decision"], "UNKNOWN")
+            self.assertEqual(
+                report["unresolved"][0]["reason"], "unknown OBJECT child hash"
+            )
+
+    def test_object_difficulty_uses_each_occurrences_parents(self) -> None:
+        """Independent inherited restrictions apply until a symbolic copy detaches."""
+        model = fixture("""
+a.CreateDifficulty(1,{g={a.CreateObject(9,{})}})
+a.CreateDifficulty(2,{g={i(5,{providers={{"o",9}}})}})
+i(6,{sym={{"select","objectID",9}}})
+""")
+        (provider,) = [e for e in model.steps if e.field == "providers.object"]
+        self.assertNotIn(provider.source, model.roots)
+        self.assertIsNone(model.states[provider.source].object_difficulty)
+        self.assertEqual(model.states[provider.target].object_difficulty, 2)
+        self.assertEqual(model.states[provider.target].node, "itemID:5")
+
+    def test_classic_object_provider_obeys_difficulty(self) -> None:
+        """SoD encounter 1527 and its three indexed candidates are in different difficulties."""
+        for target in (201, 9):
+            body = """
+a.CreateDifficulty(9,{g={
+    a.CreateEncounter(1527,{npcID=12018,providers={{"o",179703}}})
+}})
+a.CreateDifficulty(TARGET,{g={
+    n(228437,{providers={{"o",179703}}}),
+    i(228461,{providers={{"o",179703}}}),
+    i(228701,{providers={{"o",179703}}})
+}})
+"""
+            model = fixture(body.replace("TARGET", str(target)), database="VanillaSOD")
+            expected = (
+                ["itemID:228461", "itemID:228701", "npcID:228437"]
+                if target == 9
+                else []
+            )
+            self.assertEqual(linked(model, "objectID:179703", "Provider"), expected)
+            self.assertFalse(model.unresolved)
+
     def test_hash_context_changes_replay_and_baseline(self) -> None:
         """A changed hash permits an extra attachment even when the Thing ID is unchanged."""
         for factory, field in (

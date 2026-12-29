@@ -227,14 +227,15 @@ local function itemServices(app, runtime, database, withItems)
 end
 
 -- Allocate derived states after all original rows, across every query.
-local function resultWriter(h, rows, emit, missing, hashContext)
+local function resultWriter(h, rows, emit, missing, runtime)
+	local hashContext = runtime.hashContext
 	-- Project a result by provenance, never by looking up its ID again.
 	-- Preserve synthetic headers from push and the actual children left by
 	-- prune/groupfill. A modified copy must not reopen its unmodified subtree.
 	local serial, detached = #rows, {}
 	local function materialize(t, owner)
 		local base = rows[t.__serial]
-		local changedHash = false
+		local changedContext = false
 		if
 			base
 			and t.key == base.key
@@ -252,7 +253,14 @@ local function resultWriter(h, rows, emit, missing, hashContext)
 		then
 			local same = true
 			for i, child in ipairs(t.g or {}) do
-				if child.__serial ~= base.g[i].__serial then
+				if
+					child.__serial ~= base.g[i].__serial
+					or (
+						t.key == "objectID"
+						and runtime.objectProviders[t.objectID]
+						and not runtime.sameObjectChild(child, base.g[i])
+					)
+				then
 					same = false
 					break
 				end
@@ -261,10 +269,14 @@ local function resultWriter(h, rows, emit, missing, hashContext)
 				-- Symlink can prune a field or detach a row from the
 				-- difficulty it inherited, without changing its Thing.
 				local context = hashContext(t)
-				if context == hashContext(base) then
+				-- Object hashes ignore difficulty, but detaching an object
+				-- can change which providers its next OBJECT lookup accepts.
+				local sameDifficulty = t.key ~= "objectID"
+					or h.app.GetRelativeValue(t, "difficultyID") == h.app.GetRelativeValue(base, "difficultyID")
+				if sameDifficulty and context == hashContext(base) then
 					return base.__serial
 				end
-				changedHash = context ~= "null"
+				changedContext = context ~= "null"
 			end
 		end
 		if not base and t.key ~= "headerID" and t.key ~= "filterID" then
@@ -279,7 +291,7 @@ local function resultWriter(h, rows, emit, missing, hashContext)
 				-- Re-evaluate an otherwise identical query on the detached
 				-- copy. Only direct owners can enqueue copies, so cyclic
 				-- transformations cannot grow the queue indefinitely.
-				if changedHash and owner <= #rows then
+				if changedContext and owner <= #rows then
 					detached[#detached + 1] = { row = t, index = index }
 				else
 					missing("transformed query", t.key .. ":" .. t.keyval)
@@ -381,7 +393,7 @@ return function(h, runtime, database, rows, purchases, emit)
 	local query = {}
 	local function missing(reason, detail) h.emit("U", query.index, reason, detail) end
 	installSearch(h, runtime, rows, query, missing)
-	local materialize, detached = resultWriter(h, rows, emit, missing, runtime.hashContext)
+	local materialize, detached = resultWriter(h, rows, emit, missing, runtime)
 	-- The command processor can recurse via pop or groupfill. Bound each
 	-- query as well as the whole subprocess, including on cyclic test data.
 	local ticks

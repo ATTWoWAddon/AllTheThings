@@ -43,6 +43,14 @@ def dump(model: Graph, result: Report) -> Report:
         if r.skip_fill != "-":
             row["skipFill"] = r.skip_fill
         rows[k] = row
+    # Null means explicitly unrestricted. Older snapshots omitted both
+    # endpoints, so they cannot establish that an OBJECT lookup was legal.
+    for step in model.steps:
+        if step.field == "providers.object":
+            for endpoint in (step.source, step.target):
+                rows[endpoint]["objectDifficulty"] = model.states[
+                    endpoint
+                ].object_difficulty
     edges = [
         {
             "from": model.states[e.source].node,
@@ -143,6 +151,7 @@ def read_model(data: Report) -> Graph:
             hash_context(
                 node, row.get("hashContext", None if requires_context else {})
             ),
+            row.get("objectDifficulty"),
         )
     if sorted(data["nodes"]) != sorted({r.node for r in model.states.values()}):
         raise ValueError("Typed nodes disagree with Fill states")
@@ -161,6 +170,11 @@ def signatures(model: Graph, result: Report) -> Counter[str]:
         key: str,
     ) -> tuple[str, str, bool, str, int, tuple[int, ...], HashContext | None]:
         row = model.states[key]
+        # Keep signatures stable for unrelated cycles. Include the restriction
+        # in the signed evidence only, never in the hash computed by ATT.
+        context = row.hash_context
+        if context is not None and row.object_difficulty is not None:
+            context = (*context, ("objectDifficulty", row.object_difficulty))
         return (
             key,
             row.node,
@@ -168,7 +182,7 @@ def signatures(model: Graph, result: Report) -> Counter[str]:
             row.skip_fill,
             row.item,
             row.matched_objectives,
-            row.hash_context,
+            context,
         )
 
     counts: Counter[str] = Counter()
@@ -216,6 +230,24 @@ def compare(prior: Report, current: Report, model: Graph) -> Report:
     if "hashContextVersion" not in prior["fill"]:
         raise ValueError("Baseline lacks hash context. Regenerate and review it.")
     before = read_model(prior)
+    if any(
+        "objectDifficulty" not in prior["fill"]["states"][key]
+        for edge in before.steps
+        if edge.field == "providers.object"
+        for key in (edge.source, edge.target)
+    ):
+        raise ValueError("Baseline lacks OBJECT difficulty. Regenerate and review it.")
+    if prior["fill"].get("objectChildrenChecked") is not True:
+        # An old provider edge alongside g may have been a duplicate. It
+        # cannot authorize a later lookup after the matching child changes.
+        parents = {edge.source for edge in before.steps if edge.field == "g"}
+        if any(
+            edge.field == "providers.object" and edge.source in parents
+            for edge in before.steps
+        ):
+            raise ValueError(
+                "Baseline lacks OBJECT child checks. Regenerate and review it."
+            )
     result = analyze(before)
     if result["status"] not in {"GAP", "COVERED"}:
         raise ValueError("Unverified baseline model")
@@ -244,6 +276,10 @@ def state_label(report: Report, key: str) -> str:
         noun = "objective" if len(objectives) == 1 else "objectives"
         selection = f" ({noun} {', '.join(map(str, objectives))})"
     context = row.get("hashContext", {})
+    if row.get("objectDifficulty") is not None and (
+        not context or "difficultyID" not in context
+    ):
+        selection += f" (OBJECT difficultyID={row['objectDifficulty']})"
     if context is None:
         return f"{row['node']}{item}{selection} (unknown hash context)"
     fields = ", ".join(f"{k}={v}" for k, v in sorted(context.items()))
@@ -371,7 +407,7 @@ def markdown(report: Report) -> str:
         lines.extend(
             [
                 "",
-                "## Incomplete symbolic lookups",
+                "## Incomplete lookups",
                 "",
                 "One query can have multiple missing targets. See the JSON for all commands and locations.",
                 "",

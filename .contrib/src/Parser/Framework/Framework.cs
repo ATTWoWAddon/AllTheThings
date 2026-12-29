@@ -1700,7 +1700,30 @@ namespace ATT
 		// Required configs and sources share one complete-document reader.
 		// The ordinary readers differ on comments, single quotes and prefixes.
 		internal static IDictionary<string, object> ReadRequiredJsonObject(string json) =>
-			MiniJSON.Json.DeserializeDocument(json) as IDictionary<string, object>;
+			MiniJSON.Json.DeserializeDocument(json, RequiresExactInteger) as IDictionary<string, object>;
+
+		// A double can silently round a fractional source into a self-link.
+		// Leave other numeric fields (coordinates, costs, etc.) on the normal path.
+		private static bool RequiresExactInteger(string field)
+		{
+			field = ConvertFieldName(field);
+			switch (field)
+			{
+				case "DataPatch":
+				case "questID":
+				case "questIDA":
+				case "questIDH":
+				case "sourceQuest":
+				case "sourceQuests":
+				case "sqreq":
+					return true;
+				default:
+					// ObjectTypes has been loaded by the time source JSON is read.
+					// Match the same resolved aliases as the numeric field merger.
+					return field != null && ObjectData.TryGetObjectType(field, out var constructor)
+						&& constructor.ConvertedKey == "questID";
+			}
+		}
 
 		/// <summary>
 		/// Convert the JSON string to a Dictionary with string,object pairs.

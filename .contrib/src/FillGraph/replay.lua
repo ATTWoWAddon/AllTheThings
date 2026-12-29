@@ -114,6 +114,9 @@ local function replay(index, rows, scheduled)
 			return filler(t, fd)
 		end
 		if rows[t.walkIndex].field == "providers.object" then
+			-- Projection already compared the candidate with the direct
+			-- children of this row and its copy. Keep those other g paths
+			-- out of this walk so they cannot count as new attachments.
 			h.cache.objectID = { [t.objectID] = { target } }
 			return object(t, fd)
 		end

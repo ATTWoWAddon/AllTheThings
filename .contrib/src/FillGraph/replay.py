@@ -73,10 +73,15 @@ def encode(model: Graph, route: list[int]) -> str:
         selection = "," + ":".join(map(str, matches)) if matches else ""
         # Restore fields on the ATT object, never on the key used to
         # recognize an earlier occurrence of the same Thing.
+        # The replay builds fresh objects without their original parents.
+        # Restore OBJECT restrictions on both the source and its candidate.
+        values = dict(row.hash_context)
+        if row.object_difficulty is not None:
+            values["difficultyID"] = row.object_difficulty
         context = "".join(
             f"|{name}="
             + (":".join(map(str, value)) if isinstance(value, tuple) else str(value))
-            for name, value in row.hash_context
+            for name, value in values.items()
         )
         fields.append(
             f"{node},{step.field},{int(row.nomerge)},{row.skip_fill}{selection}{context}"

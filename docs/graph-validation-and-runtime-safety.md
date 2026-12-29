@@ -49,9 +49,21 @@ separators and extra content after the object.
 
 Each configuration layer is checked before it overrides earlier values.
 `root-addon`, `root-data`, `shared-data` and `db-relative` must be nonblank
-strings. `json-directories` and `wago-directories` take arrays of nonblank
-strings. Omit a field to inherit it or use `[]` to clear a directory list.
-A malformed override names the file and field in the error.
+strings. `json-directories`, `wago-directories` and `PreProcessorTags` take
+arrays of nonblank strings. Omit a field to inherit it or use `[]` to clear
+directories or tags. An invalid override names the file and field and stops
+the check before it can select the wrong Lua branch.
+
+`DataPhase` must name a recognized expansion other than `UNKNOWN`.
+`DataPatch` accepts two formats, with a positive major version in both.
+Each number must fit a signed 32-bit integer and the encoded version must
+fit a signed 64-bit integer.
+
+- One number packs `major × 10000 + minor × 100 + patch`. For example,
+  `[11509]` means 1.15.9 with the Parser's default build of 100000.
+- Two to four numbers give major, minor, optional patch and optional build.
+  Omitted components are zero. Minor and patch each use 0–99 and build uses
+  0–999999. A seventh build digit would shift the version used by `BEFORE`.
 
 An empty configuration argument, a missing required file or an error
 during loading or processing stops the standalone check before graph
@@ -100,8 +112,11 @@ for a read-only pass that fails on errors.
   of each dependency. Keep optional edges for inspection and UI tests.
 - Analyze Alliance and Horde separately. A faction's `aqd` or `hqd`
   fields take precedence over shared fields. A known opposite-faction
-  source counts as a filtered slot. A genuinely missing definition or
-  conflicting copies remain unresolved.
+  source counts as a filtered slot. Even under an excluded parent, a quest's
+  own faction or race restriction can establish that exclusion. The parent
+  alone cannot. Ignore rules from hidden paths and prefer any definition
+  reachable on a visible path. Missing or conflicting definitions remain
+  unresolved.
 - Use [Tarjan's algorithm][tarjan] to find strongly connected components
   (SCCs) in `O(V + E)` time. Members of an SCC can reach one another.
   A multi-quest SCC or a single quest with a self-loop contains a cycle.
@@ -122,11 +137,20 @@ Check `0 ≤ k ≤ N` before solving any cycles. For a nonempty list,
 ATT reports missing requirements when `N - missing < k`. Each
 entry contributes at most once, even if it qualifies in several ways.
 
-`check-quests` validates both threshold spellings and positive quest and
-prerequisite IDs before numeric conversion and deduplication. A fractional
-value, boolean or numeric string fails the import. For example, quest 31
-cannot acquire a self-link by rounding `sourceQuest=31.2`. A nonnegative
-integer above `N` reaches graph analysis and produces `invalid-threshold`.
+If one record uses both spellings, they must specify the same nonnegative
+integer. `sqreq=1` and `sourceQuestNumRequired=1.0` count once. A conflict
+fails the import in either field order, before graph analysis. Check each
+JSON object independently before merging, including children in `g` and
+overrides in `aqd` and `hqd`. A parent and its override may use different
+thresholds. An integer above `N` reaches graph analysis and produces
+`invalid-threshold`.
+
+`check-quests` validates thresholds and positive quest and prerequisite IDs
+before rounding or deduplication. Fractions, booleans and numeric strings
+fail the import. In JSON, `3.1e1` denotes exactly 31. A source value of
+`31.0000000000000001` fails before it can become a false self-link. This
+also applies to configured constructors that map to `questID`, including
+`hqt`, `hqtbr`, `characterUnlockQuestID` and `vignetteID`.
 
 [Quest 92106][mixed] lists 92435 and 92635 with `sqreq = 1`. Assume
 both are incomplete, both resolve and 92435 would count as missing.
@@ -221,6 +245,9 @@ checks the exit status, selected flavor and debug output in fresh processes.
 | [92106][mixed], [72656][zero] and [90735][five] | Count a breadcrumb only once even when complete. Respect zero. For 90735, four of seven fall short and five suffice. |
 | [SoD 79536][library] requires 20 of 16 listed entries | Report a threshold error even if all 16 are complete. The [source note][books] calls out missing books. Leave the intended count to maintainers. |
 | A path replaced by an array, a directory list replaced by a string, or a comment after the JSON object | Reject the input with and without debug output. Never fall back to a different data set. |
+| `DataPatch` changes from `[1,15,9,999999]` to `[1,15,9,1000000]` | The first selects the branch before 2.0.0. Reject the second before evaluating Lua. |
+| Conflicting threshold names inside `g`, `aqd` or `hqd` | Report the file and both names in either field order. Do not write a new graph. Equal values count once. |
+| A JSON constructor mapped to `questID` | Reject `32.0000000000000001` and accept `3.2e1` as 32, even for a custom alias. |
 | Lua `sqreq=1.1`, `sourceQuestNumRequired=-0.1`, `sqreq=true` or `sourceQuest=31.2` | Fail before building the graph. Keep `sqreq=0` valid. |
 | Quest 31 requires 99, first absent and then tracked only by an NPC | Fail the source check in the first case. In the second, report two `missing` entries across the factions. |
 | Conflicting faction data or an unverified alternate completion | Report uncertainty where it affects the result. Never combine options from different scenarios. |
@@ -366,6 +393,25 @@ python3 -m unittest discover -s .contrib/src/FillGraph/tests
   `costCollectibles` field can supply purchases. Follow children, rewards, purchases,
   providers and quest starters (`qs`, `qss`). Use ATT's cost indexes and item
   variant rules. An unknown constructor fails the projection.
+- Retail uses `encounterID`. On supported Classic clients, ATT's
+  [encounter constructor](../src/Classes/Encounter.lua) uses the first
+  provider to choose an NPC or object. Without providers it tries the NPC,
+  creature and quest giver IDs in order. Use that primary key for hashes,
+  provider lookups and baselines. Keep `encounterID` searchable.
+- [OBJECT](../src/Modules/Symlink.lua) skips a candidate if its ATT hash
+  already occurs among the current row's direct children. Keep the original
+  `g` edge. An occurrence at another location can match. Grandchildren are
+  outside this check. Recheck after `sym` changes the children. Before
+  replay, compare the candidate with the original children and fresh ATT copies. An
+  unknown hash or a disagreement (for example, a `nomerge` child matching
+  only itself) leaves the lookup unresolved. Under object 188367, the
+  objective hash `ob:1:0` can suppress a duplicate without identifying a
+  quest for cycle detection.
+- OBJECT also checks the effective `difficultyID`
+  on both the object and the candidate, including inherited values. If both
+  specify a difficulty, they must match. An unreadable restriction leaves
+  the lookup unresolved. Replay restores both values from `objectDifficulty`
+  on the participating states. A JSON `null` means unrestricted.
 - When a purchase matches objectives, [COST](../src/Modules/Costs.lua)
   lists their quest with just those objectives and the ordinary children.
   The copy records `matchedObjectives` separately from its quest identity.
@@ -386,8 +432,9 @@ python3 -m unittest discover -s .contrib/src/FillGraph/tests
   A pushed header or modified copy belongs to its query. Reverse references
   live under a separate popout entry with stripped children. Standard and
   Alliance are the defaults. `--all` checks both factions of every database.
-- If detaching a result changes only its hash inputs, resolve its own symbolic
-  query once. A further transformation needing another query stays unresolved.
+- If detaching a result changes only its hash inputs or OBJECT difficulty,
+  resolve its own symbolic query once. A further transformation needing
+  another query stays unresolved.
   Each lookup counts separately, even if the original lacked the same target.
 - Optionally pass a matching Wago Item CSV with `--retail-items`. Only Retail
   uses its `InventoryType` column for `invtype`. The separate `direct-cost-sym-items`
@@ -431,10 +478,14 @@ true covers the cycle. Stopping `root` violates `requiredOpen`.
 
 Keep a reviewed complete report separately. To compare every internal
 edge, rerun the same scope and optional Item snapshot with `--baseline FILE`.
-The comparison includes each endpoint's `hashContext`. Moved occurrences,
-changed queries or changed hash inputs can require review even when both
-replays stop. Regenerate and review baselines that predate
-`fill.hashContextVersion = 1`. Older models still support the static cut.
+The comparison includes each endpoint's `hashContext` and any OBJECT
+difficulty. Moved occurrences, changed queries or changed inputs can require
+review even when both replays stop. Regenerate and review baselines that
+predate `fill.hashContextVersion = 1` or lack `objectDifficulty` on either
+end of an OBJECT edge. If the source of an OBJECT edge also has `g` edges,
+require `fill.objectChildrenChecked = true`. An older report could mistake a
+previously suppressed lookup for a reviewed path. Older models still support
+the static cut.
 
 | Exit | Meaning |
 | --- | --- |
@@ -547,6 +598,9 @@ work, peak memory and worst frame time before setting runtime limits.
 | Verified | Two achievements each link from criterion 1 via a `nomerge` item to the other achievement | Visit both criteria. Both replay modes detect a repeat attachment on step six and report `VIOLATION`. |
 | Verified | Both achievements contain NPC 99 and link through `nomerge` items | Equal difficulties stop at step five. Changing just one allows another attachment at step six in both modes. A baseline cannot suppress the `VIOLATION`. |
 | Verified | Both NPC difficulties change together, or one cannot be reconstructed | Matching new difficulties give `NEW_GAP` against the old evidence. An unreadable difficulty gives `UNKNOWN`. |
+| Verified | Two Classic encounters share a journal ID and link through `nomerge` items | Identical object providers stop on step five. Changing one provider exposes a repeated attachment on step six in both modes. |
+| Verified | An object provides an item whose `sym` selects the object | Different difficulties remove the edge. Matching difficulties restore it and give `NEW_GAP` against that baseline, or `VIOLATION` with `nomerge` on both rows. |
+| Verified | Object 9 already contains item 5 and another copy of item 5 selects object 9 | Only `g` remains and the check returns `COVERED`. Replacing the child with item 6 gives `NEW_GAP`, or `VIOLATION` if object 9 has `nomerge`. |
 | Verified | An unrelated objective contains the paying item | Exclude that branch from the purchase. Keep it on direct quest entry. |
 | Verified | #2808 Cost and Reward control | An ordinary copy stops at the return. A fresh `nomerge` hash produces `reexpanded`. |
 | Verified | Unmodeled entry | Report incomplete coverage. |

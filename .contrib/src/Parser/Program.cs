@@ -1211,6 +1211,11 @@ namespace ATT
 			Framework.LogError(string.Join(" ", args));
 		}
 
+		// JSON merges may run concurrently. Keep the input name with the
+		// worker so a quest field error cannot cite another file or a Lua row.
+		[field: ThreadStatic]
+		internal static string QuestJsonSource { get; private set; }
+
 		private static void ParseJSONFile(string fileName)
 		{
 			Framework.LogDebug($"Json.Load: {fileName}");
@@ -1223,13 +1228,16 @@ namespace ATT
 				Trace.WriteLine(fileName + ": Invalid format!");
 				Errored = true;
 			}
-			else
+			else if (Framework.CheckQuestsOnly)
 			{
-				//Trace.WriteLine(fileName + ": Complete");
-
-				// Attempt to merge the data into the Database.
-				Framework.Merge(data);
+				QuestJsonSource = fileName;
+				try
+				{
+					if (QuestPrerequisites.NormalizeJsonThresholds(data)) Framework.Merge(data);
+				}
+				finally { QuestJsonSource = null; }
 			}
+			else Framework.Merge(data);
 		}
 
 		private static void ParseLUAFile(NLua.Lua lua, string fileName)

@@ -121,6 +121,21 @@ local kinds = {
 local indexed = { itemIDAsCost = {}, currencyIDAsCost = {}, spellIDAsCost = {}, objectID = {} }
 local sources, rows = {}, {}
 local file, built
+-- All supported Classic clients predate interface 60000. Use ATT's own
+-- fallback without the Encounter Journal. It chooses an NPC or Object and
+-- keeps encounterID searchable. Leave registration and line tracking here.
+local classicEncounter
+if database ~= "Standard" then
+	local legacy = {
+		CreateNPC = h.make.npcID,
+		CreateObject = h.make.objectID,
+		FirstID = app.FirstID,
+		AddGenericFieldConverter = noop,
+	}
+	local function invalid(message) error("Unmodeled Classic encounter in " .. file .. ": " .. message) end
+	setfenv(assert(loadfile("src/Classes/Encounter.lua")), { print = invalid })("AllTheThings", legacy)
+	classicEncounter = assert(legacy.CreateEncounter)
+end
 local function factory(name)
 	local key = kinds[name]
 	-- Do not silently drop new constructors or treat them as empty leaves.
@@ -153,9 +168,13 @@ local function factory(name)
 		elseif name == "CreateEnsembleSpell" then
 			data.__type = "EnsembleSpell"
 		end
-		data = h.make[key](id, data)
+		if name == "CreateEncounter" and classicEncounter then
+			data = classicEncounter(id, data)
+		else
+			data = h.make[key](id, data)
+		end
 		data.__factory = name
-		data.__serial, data.__key = serial, key
+		data.__serial, data.__key = serial, data.key
 		data.__file = file
 		data.__line = debug.getinfo(2, "l").currentline
 		rows[serial] = data
@@ -347,6 +366,62 @@ local function hashContext(o)
 end
 runtime.hashContext = hashContext
 
+-- OBJECT checks the effective difficulty at both ends, even for classes
+-- whose merge hash ignores it. Never treat an unknown value as unrestricted.
+local function objectDifficulty(o)
+	local id = relative(o, "difficultyID")
+	if not id then
+		return "-"
+	end
+	if type(id) ~= "number" or id % 1 ~= 0 then
+		return "?"
+	end
+	return id
+end
+
+-- OBJECT tests the candidate against its immediate children, including
+-- children from another location with the same ATT hash. Quests.lua uses
+-- ob:<index>:0 under a non-quest parent (object 188367). That is a known
+-- lookup hash, even though it cannot identify the quest for cycle replay.
+-- A truly detached objective may receive a new orphan ID instead.
+local getDirectChildHashes = h.extract("src/Modules/Symlink.lua", "GetDirectChildHashes")
+local function knownHash(row)
+	if row.key == "objectiveID" and not (row.questID or row.sourceParent or row.parent) then
+		return nil
+	end
+	if row.key == "criteriaID" and (not row.achievementID or row.achievementID == 0) then
+		return nil
+	end
+	if hashContext(row) == "null" then
+		return nil
+	end
+	local hash = row.hash
+	if type(hash) == "string" and hash ~= "" then
+		return hash
+	end
+end
+
+-- A fresh ATT copy drops cached hashes. Check both forms once per source
+-- occurrence. Only direct children matter here, so never copy descendants.
+local function childHashes(group)
+	local copies = {}
+	for i, child in ipairs(group.g) do
+		local copy = h.app.__CreateObject(child, true)
+		if not knownHash(child) or not knownHash(copy) then
+			return nil
+		end
+		copies[i] = copy
+	end
+	return getDirectChildHashes(group), getDirectChildHashes({ g = copies })
+end
+
+-- A detached symbolic copy may keep every serial but change a child's
+-- hash. Only reuse a lookup when the relevant children still agree.
+runtime.sameObjectChild = function(left, right)
+	local hash = knownHash(left)
+	return hash and hash == knownHash(right)
+end
+
 -- Generated occurrences (N) are entries. A resolver-created header, pruned
 -- clone or filled result (D) exists only below its particular query owner.
 local function emit(o, index, owner)
@@ -395,16 +470,49 @@ local function emit(o, index, owner)
 	if owner and o.skipFill == 2 then
 		return
 	end
-	for _, link in ipairs(purchases(o) or {}) do
+	local matches = purchases(o)
+	local existing, copied
+	local checkChildren = key == "objectID" and matches and o.g and #o.g > 0
+	if checkChildren then
+		existing, copied = childHashes(o)
+	end
+	for _, link in ipairs(matches or {}) do
 		local target = rows[link[1]]
 		-- COST groups raw objective hits by parent. Preserve each index so
 		-- this entry can filter the quest's children without changing the
 		-- original quest. OBJECT always receives the provider itself.
 		local parent = rawget(target, "parent")
-		if key ~= "objectID" and rawget(target, "objectiveID") and parent and rawget(parent, "questID") then
+		if key == "objectID" then
+			-- The real filler excludes the object itself, including copies
+			-- indexed by their own provider, before comparing difficulties.
+			if target.objectID ~= o.objectID then
+				local status = "open"
+				if checkChildren then
+					local hash = knownHash(target)
+					if not hash or not existing or not copied or existing[hash] ~= copied[hash] then
+						status = "unknown"
+					elseif existing[hash] then
+						status = "present"
+					end
+				end
+				-- The original g edge is emitted independently. A present
+				-- candidate must never become an additional dynamic step.
+				if status ~= "present" then
+					h.emit(
+						"R",
+						index,
+						target.__serial,
+						"providers.object",
+						objectDifficulty(o),
+						objectDifficulty(target),
+						status
+					)
+				end
+			end
+		elseif rawget(target, "objectiveID") and parent and rawget(parent, "questID") then
 			h.emit("O", index, parent.__serial, link[2], target.objectiveID)
 		else
-			h.emit("R", index, target.__serial, key == "objectID" and "providers.object" or link[2])
+			h.emit("R", index, target.__serial, link[2])
 		end
 	end
 end

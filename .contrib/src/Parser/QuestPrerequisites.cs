@@ -141,8 +141,8 @@ namespace ATT
 		}
 
 		/// <summary>
-		/// Follow only g and the selected faction's children. A visited set handles
-		/// shared tables without following parent pointers or recursing on the stack.
+		/// Follow only g and the selected faction's children. Below an excluded
+		/// parent, collect explicit exclusions without importing any quest rules.
 		/// Use the exporter's primary type so a tracked NPC's questID cannot donate
 		/// the NPC's unlock conditions to the quest itself.
 		/// </summary>
@@ -150,32 +150,36 @@ namespace ATT
 		{
 			string variant = faction == Faction.Alliance ? "aqd" : "hqd";
 			var seen = new HashSet<Data>();
-			var pending = new Stack<Data>();
-			void PushChildren(IEnumerable<object> children)
+			// A shared row reached through a hidden parent must still contribute
+			// its rules when reached through a visible path. Each mode also has
+			// to terminate on cyclic g tables.
+			var seenHidden = new HashSet<Data>();
+			var pending = new Stack<(Data Row, bool Hidden)>();
+			void PushChildren(IEnumerable<object> children, bool hidden)
 			{
 				foreach (var child in children)
-					if (child is Data row) pending.Push(row);
+					if (child is Data row) pending.Push((row, hidden));
 			}
 
 			foreach (var container in containers.OrderBy(pair => pair.Key, StringComparer.Ordinal))
 			{
 				// A shared table still provides evidence in each named container.
 				seen.Clear();
-				PushChildren(container.Value);
+				PushChildren(container.Value, false);
 				while (pending.Count != 0)
 				{
-					var row = pending.Pop();
-					if (!seen.Add(row)) continue;
+					var (row, hidden) = pending.Pop();
+					if (!(hidden ? seenHidden : seen).Add(row)) continue;
 					row.TryGetValue(variant, out Data specific);
 					bool filtered = Value(row, specific, "r").TryConvert(out long side) &&
 						(side == 1 || side == 2) && side != (long)faction;
 					if (!filtered && Value(row, specific, "races") is List<object> races && races.Count > 0)
 						filtered = races.All(r => r.TryConvert(out long race) && otherRaces.Contains(race));
-					if (!filtered)
-					{
-						if (row.TryGetValue("g", out List<object> children)) PushChildren(children);
-						if (specific != null && specific.TryGetValue("g", out List<object> extra)) PushChildren(extra);
-					}
+					if (row.TryGetValue("g", out List<object> children)) PushChildren(children, hidden || filtered);
+					if (specific != null && specific.TryGetValue("g", out List<object> extra)) PushChildren(extra, hidden || filtered);
+
+					// A parent's faction alone never proves a child is exempt.
+					if (hidden && !filtered) continue;
 
 					// The resolved constructor list also includes config-defined aliases
 					// such as hqt. Do not maintain a separate list of quest shortcuts.
@@ -229,6 +233,40 @@ namespace ATT
 
 		private static bool PositiveId(object raw, out long id) => Integer(raw, out id) && id > 0;
 
+		// Lua imports already report CurrentFileName. Include the parallel JSON
+		// worker's source on the error line so interleaved logs stay unambiguous.
+		private static void InputError(string message) =>
+			Framework.LogError(Program.QuestJsonSource == null ? message : $"{message} ({Program.QuestJsonSource})");
+
+		// Both names refer to the same slot within a single record. Compare
+		// integer values so equivalent spellings such as 1 and 1.0 agree.
+		internal static bool ValidateThresholdAliases(object shortValue, object longValue)
+		{
+			if (Integer(shortValue, out long a) && Integer(longValue, out long b) && a >= 0 && a == b) return true;
+
+			InputError($"invalid-threshold: sqreq={ToolJson.Data.Serialize(SourceValue(shortValue))} and " +
+				$"sourceQuestNumRequired={ToolJson.Data.Serialize(SourceValue(longValue))} must be the same nonnegative integer.");
+			return false;
+		}
+
+		// Only the freshly decoded JSON tree has both original spellings and
+		// separate scopes for parents, children and faction overrides. Once
+		// Merge splits a quest or iterates individual fields that evidence is
+		// lost. Normalize the temporary records before any of them are merged.
+		internal static bool NormalizeJsonThresholds(object value)
+		{
+			if (value is List<object> list) return list.All(NormalizeJsonThresholds);
+			if (!(value is Data row)) return true;
+			if (row.TryGetValue("sourceQuestNumRequired", out object longValue))
+			{
+				if (row.TryGetValue("sqreq", out object shortValue) &&
+					!ValidateThresholdAliases(shortValue, longValue)) return false;
+				row.Remove("sourceQuestNumRequired");
+				row["sqreq"] = longValue;
+			}
+			return row.Values.All(NormalizeJsonThresholds);
+		}
+
 		// Standalone imports check the actual value before a merge can round
 		// it, turn a boolean into an ID or discard a duplicate. Only the final
 		// graph knows the number of prerequisites for the upper bound on k.
@@ -239,7 +277,7 @@ namespace ATT
 
 			string code = threshold ? "invalid-threshold" : "invalid-quest-id";
 			string expected = threshold ? "a nonnegative integer" : "a positive integer";
-			Framework.LogError($"{code}: {field}={ToolJson.Data.Serialize(SourceValue(raw))} requires {expected}.");
+			InputError($"{code}: {field}={ToolJson.Data.Serialize(SourceValue(raw))} requires {expected}.");
 			return false;
 		}
 

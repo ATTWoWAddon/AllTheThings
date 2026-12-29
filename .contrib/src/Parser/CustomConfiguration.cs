@@ -33,24 +33,52 @@ namespace ATT
 			var data = Framework.ReadRequiredJsonObject(json) ?? throw new FormatException("Expected a JSON configuration object.");
 
 			// Validate each layer before ApplyData can hide a bad override behind
-			// the earlier scalar or list. Absent paths inherit. An empty directory
-			// list intentionally clears the base flavor's inputs (e.g. Classic).
+			// the earlier scalar or list. Omitted fields inherit. Empty directory
+			// and tag lists deliberately clear the corresponding base setting.
 			foreach (string field in new[] { "root-addon", "db-relative", "root-data", "shared-data" })
 			{
-				if (data.TryGetValue(field, out object value) && !IsPath(value))
-					throw new FormatException($"Expected a nonempty path string for '{field}'.");
+				if (data.TryGetValue(field, out object value) && !Nonblank(value))
+					throw new FormatException($"Expected a nonblank string for '{field}'.");
 			}
-			foreach (string field in new[] { "json-directories", "wago-directories" })
+			foreach (string field in new[] { "json-directories", "wago-directories", "PreProcessorTags" })
 			{
 				if (data.TryGetValue(field, out object value) &&
-					(!(value is List<object> paths) || !paths.All(IsPath)))
-					throw new FormatException($"Expected an array of nonempty paths for '{field}'.");
+					(!(value is List<object> values) || !values.All(Nonblank)))
+					throw new FormatException($"Expected an array of nonblank strings for '{field}'.");
 			}
+			// UNKNOWN is the missing-phase sentinel. Validate the supplied
+			// layer while we still know which file selected the phase.
+			if (data.TryGetValue("DataPhase", out object phase) &&
+				(!(phase is string name) || name == "UNKNOWN" || !Framework.FIRST_EXPANSION_PHASE.ContainsKey(name)))
+				throw new FormatException("Expected a recognized expansion name in 'DataPhase'.");
+			if (data.TryGetValue("DataPatch", out object patch) && !ValidDataPatch(patch))
+				throw new FormatException("Expected 'DataPatch' as a packed version such as [11509] or two to four components. " +
+					"Use a positive major, minor and patch from 0 to 99, and build from 0 to 999999. " +
+					"Components must fit Int32 and the combined version must fit Int64.");
 			return data;
 		}
 
-		// Never stringify a number, boolean or nested list as a directory name.
-		private static bool IsPath(object value) => value is string path && !string.IsNullOrWhiteSpace(path);
+		// ConvertVersion pads, but never truncates, the last 2 + 2 + 6 digits.
+		// An extra digit would shift the major version used by Lua's BEFORE.
+		// One component is already packed as major * 10000 + minor * 100 + patch.
+		private static bool ValidDataPatch(object value)
+		{
+			if (!(value is List<object> parts) || parts.Count < 1 || parts.Count > 4 ||
+				!parts.All(part => part is long n && n >= 0 && n <= int.MaxValue)) return false;
+			var version = parts.Cast<long>().ToArray();
+			if (version.Length == 1) return version[0] >= 10000;
+			if (version[0] == 0 || version[1] > 99 || version.Length > 2 && version[2] > 99 ||
+				version.Length > 3 && version[3] > 999999) return false;
+
+			// Let the actual encoder check the upper bound, including the
+			// partial range of valid builds at the largest possible major.
+			try { version.ConvertVersion(); }
+			catch (InvalidDataException) { return false; }
+			return true;
+		}
+
+		// Never stringify a number, boolean or nested list to select inputs.
+		private static bool Nonblank(object value) => value is string text && !string.IsNullOrWhiteSpace(text);
 
 		public CustomConfiguration(string filepath, bool required = false)
 		{

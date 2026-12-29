@@ -96,12 +96,12 @@ namespace MiniJSON
 
         // ATT's standalone checks require one complete document. Keep the
         // legacy Deserialize entry point permissive for the other tools.
-        internal static object DeserializeDocument(string json)
+        internal static object DeserializeDocument(string json, Func<string, bool> integerField = null)
         {
             if (json == null) return null;
             try
             {
-                return Parser.Parse(json, true);
+                return Parser.Parse(json, true, integerField);
             }
             catch (FormatException)
             {
@@ -137,16 +137,18 @@ namespace MiniJSON
 
             StringReader json;
             readonly bool requireDocument;
+            readonly Func<string, bool> integerField;
 
-            Parser(string jsonString, bool requireDocument)
+            Parser(string jsonString, bool requireDocument, Func<string, bool> integerField)
             {
                 json = new StringReader(jsonString);
                 this.requireDocument = requireDocument;
+                this.integerField = integerField;
             }
 
-            public static object Parse(string jsonString, bool requireDocument = false)
+            public static object Parse(string jsonString, bool requireDocument = false, Func<string, bool> integerField = null)
             {
-                using (var instance = new Parser(jsonString, requireDocument))
+                using (var instance = new Parser(jsonString, requireDocument, integerField))
                 {
                     object value = instance.ParseValue();
                     if (requireDocument)
@@ -219,13 +221,13 @@ namespace MiniJSON
                             json.Read();
 
                             // value
-                            table[name] = ParseValue();
+                            table[name] = ParseValue(name);
                             break;
                     }
                 }
             }
 
-            List<object> ParseArray()
+            List<object> ParseArray(string field)
             {
                 List<object> array = new List<object>();
 
@@ -248,7 +250,9 @@ namespace MiniJSON
                             parsing = false;
                             break;
                         default:
-                            object value = ParseByToken(nextToken);
+                            // Elements of an integer array use the enclosing
+                            // field's policy. Nested objects supply their own keys.
+                            object value = ParseByToken(nextToken, field);
 
                             array.Add(value);
                             break;
@@ -258,24 +262,24 @@ namespace MiniJSON
                 return array;
             }
 
-            object ParseValue()
+            object ParseValue(string field = null)
             {
                 TOKEN nextToken = NextToken;
-                return ParseByToken(nextToken);
+                return ParseByToken(nextToken, field);
             }
 
-            object ParseByToken(TOKEN token)
+            object ParseByToken(TOKEN token, string field)
             {
                 switch (token)
                 {
                     case TOKEN.STRING:
                         return ParseString();
                     case TOKEN.NUMBER:
-                        return ParseNumber();
+                        return ParseNumber(field);
                     case TOKEN.CURLY_OPEN:
                         return ParseObject();
                     case TOKEN.SQUARED_OPEN:
-                        return ParseArray();
+                        return ParseArray(field);
                     case TOKEN.TRUE:
                         return true;
                     case TOKEN.FALSE:
@@ -372,7 +376,7 @@ namespace MiniJSON
                 return s.ToString();
             }
 
-            object ParseNumber()
+            object ParseNumber(string field)
             {
                 string number = NextWord;
 
@@ -386,6 +390,16 @@ namespace MiniJSON
                     long integer;
                     if (Int64.TryParse(number, NumberStyles.AllowLeadingSign, CultureInfo.InvariantCulture, out integer))
                         return integer;
+                    if (integerField != null && integerField(field))
+                    {
+                        // Parse the token directly into an integer. NumberStyles.Float
+                        // permits 30.0 and 3e1 without converting through a double.
+                        // Preserve a rejected token as text for the caller's field
+                        // diagnostic rather than rounding it into a valid ID.
+                        if (Int64.TryParse(number, NumberStyles.Float, CultureInfo.InvariantCulture, out integer))
+                            return integer;
+                        return number;
+                    }
                     double value;
                     if (!Double.TryParse(number, NumberStyles.Float, CultureInfo.InvariantCulture, out value) || Double.IsInfinity(value))
                         throw new FormatException();

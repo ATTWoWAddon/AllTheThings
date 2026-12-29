@@ -44,6 +44,9 @@ try {
 	[IO.File]::WriteAllText((Join-Path $work 'headers/empty.lua'), @'
 ALLIANCE_ONLY, HORDE_ONLY, ALL_RACES, ALL_CLASSES = {}, {}, {}, {}
 SKILL_ID_CONVERSION_TABLE, MERGE_OBJECT_FIELDS, MERGE_FROM_OBJECT_FIELDS = {}, {}, {}
+-- Include children and allow faction records to exercise nested JSON merges.
+MERGE_OBJECT_FIELDS.questID = {"sourceQuests", "sqreq", "g", "aqd", "hqd"}
+MERGE_FROM_OBJECT_FIELDS.questID = {"sourceQuests", "sqreq"}
 MAPID_COORD_SHIFTS, SUPPORTED_LOCALES, FIRST_EXPANSION_PATCH, MAPID_MERGE_REPLACEMENTS = {}, {}, {}, {}
 SORTABLE_FIELDS = { Fields = { "sourceQuests" } }
 POST_PROCESSING_FUNCTIONS, GlobalDBs = {}, {}
@@ -112,19 +115,48 @@ _.Zones = {
 		# independent of the conditional-cycle fixture above.
 		[IO.File]::WriteAllText($quests, '_.Zones={{questID=31}}')
 
-		# An array in place of a path can retain the old scalar. A string in
-		# place of a directory list can silently drop all of its inputs.
+		# Mixing scalar and array overrides can silently select another
+		# flavor or leave the previous layer's source directories in use.
 		foreach ($case in @(
 			@('root-data', '["other"]'), @('root-data', '{}'), @('shared-data', 'null'),
 			@('db-relative', '["Selected/"]'), @('root-addon', '"  "'),
 			@('json-directories', '"json"'), @('wago-directories', '"absent"'),
 			@('json-directories', '["json",null]'), @('wago-directories', '[["dir"]]'),
-			@('json-directories', '[" "]'), @('wago-directories', '[1]')
+			@('json-directories', '[" "]'), @('wago-directories', '[1]'),
+			@('PreProcessorTags', '"CLASSIC"'), @('PreProcessorTags', '["CLASSIC",false]'),
+			@('PreProcessorTags', '[" "]'), @('DataPhase', '["SEASON_OF_DISCOVERY"]'), @('DataPhase', '""'),
+			@('DataPatch', '"1.15.9.71313"'), @('DataPatch', '[]'), @('DataPatch', '[1,2,3,4,5]'),
+			@('DataPatch', '[1,-1]'), @('DataPatch', '[true]'), @('DataPatch', '[1.0000000000000001]'),
+			@('DataPhase', '"NOT_REAL"'), @('DataPhase', '"UNKNOWN"'),
+			@('DataPatch', '[1]'), @('DataPatch', '[9999]'), @('DataPatch', '[0,0,0,0]'),
+			@('DataPatch', '[1,100,0]'), @('DataPatch', '[1,0,100]'), @('DataPatch', '[1,15,9,1000000]'),
+			@('DataPatch', '[922337203,68,54,775808]'), @('DataPatch', '[2147483648]')
 		)) {
 			[IO.File]::WriteAllText($overlay, '{"' + $case[0] + '":' + $case[1] + '}')
 			Assert-RejectedQuestInput $checks 'from checks.config' $case[0]
 			Assert-RejectedQuestInput @('check-quests', $base, 'config=checks.config') 'from checks.config' $case[0]
 		}
+
+		# A valid override must actually select quest 32 in the preprocessor.
+		# The default branch has no findings, so an exit code alone is insufficient.
+		foreach ($case in @(
+			@('CLASSIC', '"PreProcessorTags":["CLASSIC"]'),
+			@('SEASON_OF_DISCOVERY', '"DataPhase":"SEASON_OF_DISCOVERY"'),
+			@('BEFORE 2.0.0', '"DataPatch":[11509]'),
+			@('BEFORE 2.0.0', '"DataPatch":[1,15]'),
+			@('BEFORE 2.0.0', '"DataPatch":[1,15,9,71313]'),
+			@('BEFORE 2.0.0', '"DataPatch":[1,99,99,999999]'),
+			@('AFTER 2.0.0', '"DataPatch":[922337203,68,54,775807]')
+		)) {
+			[IO.File]::WriteAllText($overlay, '{"SOURCED":["questID"],' + $case[1] + '}')
+			[IO.File]::WriteAllText($quests, "-- #if $($case[0])`n_.Zones={{questID=32,sourceQuests={32}}}`n-- #else`n_.Zones={{questID=31}}`n-- #endif`n")
+			$output = (& $parser check-quests $base 'config=checks.config') -join [Environment]::NewLine
+			if ($LASTEXITCODE -eq 0 -or !$output.Contains('blocked-cycle questID:32:faction:Alliance')) {
+				throw "Wrong branch for $($case[0]) (exit $LASTEXITCODE) $output"
+			}
+			Write-Host "PASS selected the blocked quest under $($case[0])"
+		}
+		[IO.File]::WriteAllText($quests, '_.Zones={{questID=31}}')
 
 		# A real overlay can clear inherited directories. Distinguish this
 		# from omitting the field, which must still read the bad JSON above.
@@ -192,9 +224,102 @@ _.Zones = {
 			[IO.File]::WriteAllText($quests, '_.Zones={{' + $bad + ',sourceQuest=31}}')
 			Assert-RejectedQuestInput $debugCli 'invalid-quest-id' 'questID'
 		}
-		# Primary keys of the shared JSON quest database bypass field merging.
-		[IO.File]::WriteAllText($source, '{"quests":[{"questID":31.2}]}')
-		Assert-RejectedQuestInput $debugCli 'invalid-quest-id' 'questID'
+		# Neither Lua table enumeration order nor alias order should pick a
+		# winner. Report both original names and the offending source file.
+		foreach ($value in '1', '1.1', '"0"') {
+			$alias = 'sourceQuestNumRequired=' + $value
+			foreach ($pair in "sqreq=0,$alias", "$alias,sqreq=0") {
+				[IO.File]::WriteAllText($quests, "_.Zones={{questID=31,sourceQuest=31,$pair}}")
+				Assert-RejectedQuestInput $debugCli 'invalid-threshold: sqreq=0 and sourceQuestNumRequired=' 'quests.lua'
+			}
+		}
+		foreach ($pair in 'sqreq=0,sourceQuestNumRequired=0', 'sourceQuestNumRequired=1.0,sqreq=1', 'sourceQuestNumRequired=1') {
+			[IO.File]::WriteAllText($quests, "_.Zones={{questID=31,sourceQuest=31,$pair}}")
+			$output = (& $parser @cli) -join [Environment]::NewLine
+			$blocked = $pair.Contains('Required=1')
+			if (($LASTEXITCODE -ne 0) -ne $blocked -or !$output.Contains('Quest prerequisites [Selected, MID]') -or
+				$output.Contains('blocked-cycle questID:31:faction:Alliance') -ne $blocked) {
+				throw "Wrong threshold for $pair (exit $LASTEXITCODE) $output"
+			}
+			Write-Host "PASS checked $pair"
+		}
+
+		# Primary keys bypass field merging. Neither those nor merged fields
+		# may round to an integer before validation, even in an array.
+		[IO.File]::WriteAllText($quests, '_.Zones={{questID=30},{questID=31}}')
+		foreach ($number in '31.2', '30.0000000000000001', '31.0000000000000001', '309999999999999999e-16') {
+			[IO.File]::WriteAllText($source, '{"quests":[{"questID":' + $number + '}]}')
+			Assert-RejectedQuestInput $debugCli 'invalid-quest-id: questID=' 'input.json'
+			[IO.File]::WriteAllText($source, '{"quests":[{"questID":31,"sourceQuests":[' + $number + ']}]}')
+			Assert-RejectedQuestInput $debugCli 'invalid-quest-id: sourceQuests=' 'input.json'
+		}
+		foreach ($fields in '"sqreq":1.0000000000000001', '"sqreq":0,"sourceQuestNumRequired":1',
+			'"sourceQuestNumRequired":1,"sqreq":0') {
+			[IO.File]::WriteAllText($source, '{"quests":[{"questID":31,"sourceQuests":[30],' + $fields + '}]}')
+			Assert-RejectedQuestInput $debugCli 'invalid-threshold' 'input.json'
+		}
+		# An exactly integral exponent must make it through the merge and
+		# produce a genuine self-link. A silently skipped field would pass.
+		[IO.File]::WriteAllText($source, '{"quests":[{"questID":31.0,"sourceQuests":[3.1e1],"sqreq":1.0,"sourceQuestNumRequired":1}]}')
+		$output = (& $parser @cli) -join [Environment]::NewLine
+		if ($LASTEXITCODE -eq 0 -or !$output.Contains('blocked-cycle questID:31:faction:Alliance')) {
+			throw "Lost the integral JSON prerequisite (exit $LASTEXITCODE) $output"
+		}
+		Write-Host 'PASS imported exact JSON integers with decimal points and exponents'
+
+		# Child and faction dictionaries bypass the top-level database merge.
+		# Neither order may reach graph analysis, even without a debug dump.
+		[IO.File]::WriteAllText($quests, '_.Zones={{questID=31}}')
+		foreach ($pair in '"sqreq":0,"sourceQuestNumRequired":1', '"sourceQuestNumRequired":1,"sqreq":0') {
+			foreach ($nested in @(
+				('"g":[{"questID":32,"sourceQuests":[32],' + $pair + '}]'),
+				('"aqd":{' + $pair + '}'), ('"hqd":{' + $pair + '}')
+			)) {
+				[IO.File]::WriteAllText($source, '{"quests":[{"questID":31,"sourceQuests":[31],' + $nested + '}]}')
+				Assert-RejectedQuestInput $cli 'invalid-threshold: sqreq=0 and sourceQuestNumRequired=1' 'input.json'
+				Assert-RejectedQuestInput $debugCli 'invalid-threshold: sqreq=0 and sourceQuestNumRequired=1' 'input.json'
+			}
+		}
+		# A zero shared threshold and a stricter nested threshold are independent.
+		# Equivalent aliases on the child count once. Only the selected faction
+		# inherits the stricter override on quest 31.
+		foreach ($variant in 'aqd', 'hqd') {
+			[IO.File]::WriteAllText($source, ('{"quests":[{"questID":31,"sourceQuests":[31],"sqreq":0,"' +
+				$variant + '":{"sourceQuestNumRequired":1},"g":[{"questID":32,"sourceQuests":[32],' +
+				'"sourceQuestNumRequired":1.0,"sqreq":1}]}]}'))
+			$output = (& $parser @cli) -join [Environment]::NewLine
+			if ($LASTEXITCODE -eq 0 -or !$output.Contains('blocked-cycle questID:32:faction:Alliance') -or
+				!$output.Contains('blocked-cycle questID:32:faction:Horde') -or
+				$output.Contains('blocked-cycle questID:31:faction:Alliance') -ne ($variant -eq 'aqd') -or
+				$output.Contains('blocked-cycle questID:31:faction:Horde') -ne ($variant -eq 'hqd')) {
+				throw "Threshold escaped its $variant scope (exit $LASTEXITCODE) $output"
+			}
+			Write-Host "PASS preserved independent child and $variant thresholds"
+		}
+
+		# Use configured conversions, including a synthetic alias to catch
+		# hard-coded name lists. The NPC sources 32 without defining a quest.
+		# Only a successful alias import can then prove its self-dependency.
+		$aliases = 'hqt', 'hqtbr', 'characterUnlockQuestID', 'vignetteID', 'testQuestID'
+		$types = foreach ($alias in $aliases) {
+			@{ objectType = $alias; function = "Create$alias"; shortcut = $alias; convertedKey = 'questID'; ignoredFields = @('f') }
+		}
+		$config = $rootConfig | ConvertFrom-Json
+		$config | Add-Member -NotePropertyName ObjectTypes -NotePropertyValue $types
+		[IO.File]::WriteAllText($root, ($config | ConvertTo-Json -Depth 5))
+		[IO.File]::WriteAllText($quests, '_.Zones={{questID=31},{npcID=98,questID=32}}')
+		foreach ($alias in $aliases) {
+			$prefix = '{"quests":[{"questID":31,"g":[{"' + $alias + '":'
+			[IO.File]::WriteAllText($source, $prefix + '32.0000000000000001}]}]}')
+			Assert-RejectedQuestInput $debugCli "invalid-quest-id: $alias=" 'input.json'
+			[IO.File]::WriteAllText($source, $prefix + '3.2e1,"sourceQuests":[32]}]}]}')
+			$output = (& $parser @cli) -join [Environment]::NewLine
+			if ($LASTEXITCODE -eq 0 -or !$output.Contains('blocked-cycle questID:32:faction:Alliance')) {
+				throw "Lost the exact integer for $alias (exit $LASTEXITCODE) $output"
+			}
+			Write-Host "PASS imported an integral exponent for $alias"
+		}
+		[IO.File]::WriteAllText($root, $rootConfig)
 		[IO.File]::WriteAllText($source, '{}')
 
 		# Mount Mods.lua uses this zero only for an optional tracking quest.

@@ -67,6 +67,9 @@ class Row:
     matched_objectives: tuple[int, ...] = ()
     # An empty tuple is a known absence of modifiers. None is inconclusive.
     hash_context: HashContext | None = ()
+    # Effective restriction at an OBJECT endpoint, independent of CreateHash.
+    # None permits any difficulty. Uncertain lookups stay in unresolved.
+    object_difficulty: int | None = None
 
 
 class Step(NamedTuple):
@@ -117,6 +120,11 @@ class Graph:
                 raise ValueError(f"Missing state or identity at {key}")
             if row.skip is not None and type(row.skip) is not bool:
                 raise ValueError(f"Bad skipFull at {key}")
+            if (
+                row.object_difficulty is not None
+                and type(row.object_difficulty) is not int
+            ):
+                raise ValueError(f"Invalid OBJECT difficulty at {key}")
             if any(
                 type(x) is not bool
                 for x in (row.required_open, row.required_stop, row.nomerge)
@@ -134,6 +142,13 @@ class Graph:
                 raise ValueError(f"Unknown endpoint in {edge}")
             if not all(isinstance(x, str) and x for x in edge):
                 raise ValueError(f"Incomplete step {edge}")
+            # Imported models and baselines must not contain an OBJECT edge
+            # which the two recorded restrictions would have ruled out.
+            if edge.field == "providers.object":
+                source = self.states[edge.source].object_difficulty
+                target = self.states[edge.target].object_difficulty
+                if source is not None and target is not None and source != target:
+                    raise ValueError(f"Conflicting OBJECT difficulties in {edge}")
         self.roots = sorted(set(self.roots))
         self.steps.sort()
 

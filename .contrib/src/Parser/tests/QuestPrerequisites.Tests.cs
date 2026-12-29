@@ -360,6 +360,37 @@ internal static class QuestPrerequisitesTests
 					output.Contains("0 unresolved"), "Known opposite-faction sources are filtered, not missing");
 			});
 
+			Test("hidden parents preserve explicit faction evidence without donating rules", () =>
+			{
+				foreach (long side in new[] { 1L, 2L })
+				{
+					string other = side == 1 ? "Alliance" : "Horde";
+					var quest = With(Q(31, 30, 31), "sqreq", 1L);
+					var child = With(Q(30), "r", side);
+					var children = new List<object> { child };
+					var parent = new Row { { "npcID", 47L }, { "r", side }, { "g", children } };
+					children.Add(parent); // A shared or cyclic g path must terminate in both views.
+					Assert(Check(true, true, quest, parent) && output.Contains("0 unresolved") &&
+						output.Contains("satisfiable-cycle questID:31:faction:" + other), "Lost the child's explicit exclusion");
+					var rules = Values(Framework.ToDictionary(Read("json")), "requirements").Cast<Data>();
+					var rule = rules.Single(r => (string)r["quest"] == "questID:31:faction:" + other);
+					Assert(Values(rule, "filtered").SequenceEqual(Values(rule, "inputs").Take(1)),
+						"Expected only the opposite-faction source to be filtered");
+
+					// A hidden path alone cannot classify the child. A visible path
+					// to the same table must still supply a real definition.
+					child.Remove("r");
+					Assert(Check(true, true, quest, parent) && output.Contains("1 unresolved") &&
+						output.Contains("conditional-cycle questID:31:faction:" + other), "Inferred an exclusion from the parent");
+					children.Add(With(Q(30), "r", side));
+					Assert(Check(true, true, quest, child, parent) && output.Contains("0 unresolved"),
+						"The hidden path consumed a shared child");
+					rules = Values(Framework.ToDictionary(Read("json")), "requirements").Cast<Data>();
+					Assert(rules.Count(r => (string)r["quest"] == "questID:30:faction:" + other) == 1 &&
+						rules.All(r => !Values(r, "filtered").Any()), "An exclusion overrode a visible definition");
+				}
+			});
+
 			Test("the earliest proven entry must have real sources", () =>
 			{
 				// Quest 1 looks like an entry if an unknown external ID is counted.
