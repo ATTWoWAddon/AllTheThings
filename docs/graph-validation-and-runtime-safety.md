@@ -45,7 +45,10 @@ The shared root, any supplied `baseconfig`, the selected `config` and
 each source in `json-directories` must contain one complete JSON object.
 All three JSON backends use the same reader for this standalone check.
 It accepts trailing commas and rejects comments, single quotes, missing
-separators and extra content after the object.
+separators and extra content after the object. Within each object, decoded
+property names must be unique. For example, `"sqreq"` and `"s\u0071req"`
+collide even if their values agree. The error names the file and property.
+Separate objects and configuration layers can still reuse the same name.
 
 Each configuration layer is checked before it overrides earlier values.
 `root-addon`, `root-data`, `shared-data` and `db-relative` must be nonblank
@@ -144,6 +147,15 @@ JSON object independently before merging, including children in `g` and
 overrides in `aqd` and `hqd`. A parent and its override may use different
 thresholds. An integer above `N` reaches graph analysis and produces
 `invalid-threshold`.
+
+For Lua, check the distinct keys on each loaded row before assigning a
+shared field. For example, `sourceQuestID=30` and `sourceQuests={30}`
+describe one entry. The list order matters. A conflicting alias or invalid
+ID fails the import with the file and field names, regardless of Lua's
+iteration order. This also covers faction IDs and tables such as `aqd` and
+`allianceQuestData`. The singular `sourceQuest` is a separate input that
+merges with the list. A repeated **identical** Lua key is already lost
+when the table is evaluated.
 
 `check-quests` validates thresholds and positive quest and prerequisite IDs
 before rounding or deduplication. Fractions, booleans and numeric strings
@@ -247,6 +259,8 @@ checks the exit status, selected flavor and debug output in fresh processes.
 | A path replaced by an array, a directory list replaced by a string, or a comment after the JSON object | Reject the input with and without debug output. Never fall back to a different data set. |
 | `DataPatch` changes from `[1,15,9,999999]` to `[1,15,9,1000000]` | The first selects the branch before 2.0.0. Reject the second before evaluating Lua. |
 | Conflicting threshold names inside `g`, `aqd` or `hqd` | Report the file and both names in either field order. Do not write a new graph. Equal values count once. |
+| Lua `sourceQuests={31}` and `sourceQuestIDs={30}` on quest 31 | Reject both orders and a fractional ID. With `sourceQuest=31` and `sourceQuests={30}`, keep both entries and require two. |
+| Duplicate JSON `sqreq` in a child or `DataPatch` in a configuration layer | Reject the object before analysis, including equal values and escaped spellings. |
 | A JSON constructor mapped to `questID` | Reject `32.0000000000000001` and accept `3.2e1` as 32, even for a custom alias. |
 | Lua `sqreq=1.1`, `sourceQuestNumRequired=-0.1`, `sqreq=true` or `sourceQuest=31.2` | Fail before building the graph. Keep `sqreq=0` valid. |
 | Quest 31 requires 99, first absent and then tracked only by an NPC | Fail the source check in the first case. In the second, report two `missing` entries across the factions. |
@@ -396,12 +410,18 @@ python3 -m unittest discover -s .contrib/src/FillGraph/tests
 - Retail uses `encounterID`. On supported Classic clients, ATT's
   [encounter constructor](../src/Classes/Encounter.lua) uses the first
   provider to choose an NPC or object. Without providers it tries the NPC,
-  creature and quest giver IDs in order. Use that primary key for hashes,
-  provider lookups and baselines. Keep `encounterID` searchable.
-- [OBJECT](../src/Modules/Symlink.lua) skips a candidate if its ATT hash
+  creature and quest giver IDs in order. Use that primary key for identity
+  and hashes. Keep `encounterID` searchable.
+- [OBJECT](../src/Modules/Symlink.lua) runs independently of COST whenever
+  the row has an `objectID`. Retail encounter 1626 keeps its encounter
+  identity while selecting object 201873 for Alliance or 202180 for Horde.
+  Store a secondary `objectID` on the Fill state for replay and comparison.
+  An unreadable selector leaves the lookup unresolved.
+- OBJECT skips candidates with the same `objectID` or an ATT hash that
   already occurs among the current row's direct children. Keep the original
   `g` edge. An occurrence at another location can match. Grandchildren are
-  outside this check. Recheck after `sym` changes the children. Before
+  outside this check. Recheck after `sym` changes the children or COST
+  removes unrelated objectives from a quest copy. Before
   replay, compare the candidate with the original children and fresh ATT copies. An
   unknown hash or a disagreement (for example, a `nomerge` child matching
   only itself) leaves the lookup unresolved. Under object 188367, the
@@ -478,11 +498,12 @@ true covers the cycle. Stopping `root` violates `requiredOpen`.
 
 Keep a reviewed complete report separately. To compare every internal
 edge, rerun the same scope and optional Item snapshot with `--baseline FILE`.
-The comparison includes each endpoint's `hashContext` and any OBJECT
-difficulty. Moved occurrences, changed queries or changed inputs can require
-review even when both replays stop. Regenerate and review baselines that
-predate `fill.hashContextVersion = 1` or lack `objectDifficulty` on either
-end of an OBJECT edge. If the source of an OBJECT edge also has `g` edges,
+The comparison includes each endpoint's `hashContext`, secondary `objectID`
+and OBJECT difficulty. Moved occurrences, changed queries or changed inputs
+can require review even when both replays stop. Regenerate and review
+baselines older than `fill.hashContextVersion = 2`. They can omit secondary
+lookups and collapse a zero rank into an absent rank. Both ends of an
+OBJECT edge require `objectDifficulty`. If the source also has `g` edges,
 require `fill.objectChildrenChecked = true`. An older report could mistake a
 previously suppressed lookup for a reviewed path. Older models still support
 the static cut.
@@ -506,6 +527,10 @@ recomputation, while a [clone][clone] can retain a cached value.
 Inherited difficulty can change. For the same encounter, creature lists
 `{12, 345}` and `{123, 45}` both append `12345`. Labels can collide or
 be absent. Keep merge behavior separate from the identity rules below.
+
+An explicit `rank=0` is a variant. Lua treats zero as true, so ATT hashes
+recipe 99 as `recipeID99.0` with that rank and `recipeID99` without it.
+The projection retains `:rank:0` only for the explicit value.
 
 The offline checker stores the following inputs in each affected state's
 `hashContext`. Replay restores them on the Lua object and lets ATT compute
@@ -600,6 +625,9 @@ work, peak memory and worst frame time before setting runtime limits.
 | Verified | Both NPC difficulties change together, or one cannot be reconstructed | Matching new difficulties give `NEW_GAP` against the old evidence. An unreadable difficulty gives `UNKNOWN`. |
 | Verified | Two Classic encounters share a journal ID and link through `nomerge` items | Identical object providers stop on step five. Changing one provider exposes a repeated attachment on step six in both modes. |
 | Verified | An object provides an item whose `sym` selects the object | Different difficulties remove the edge. Matching difficulties restore it and give `NEW_GAP` against that baseline, or `VIOLATION` with `nomerge` on both rows. |
+| Verified | A synthetic item selects quest 31 or Retail encounter 1626 through `sym` | Matching its provider to the row's secondary `objectID` gives `NEW_GAP`, or `VIOLATION` with two fresh hashes. Test both factions. |
+| Verified | Objective 2 provides the quest's OBJECT match | Only a COST copy that dropped objective 2 can attach it again. Direct entry retains both objectives. |
+| Verified | A cycle links two copies of recipe 99 with no rank | Adding `rank=0` on one side gives `VIOLATION` in both modes. Adding it on both sides stops but gives `NEW_GAP` against the original baseline. |
 | Verified | Object 9 already contains item 5 and another copy of item 5 selects object 9 | Only `g` remains and the check returns `COVERED`. Replacing the child with item 6 gives `NEW_GAP`, or `VIOLATION` if object 9 has `nomerge`. |
 | Verified | An unrelated objective contains the paying item | Exclude that branch from the purchase. Keep it on direct quest entry. |
 | Verified | #2808 Cost and Reward control | An ordinary copy stops at the return. A fresh `nomerge` hash produces `reexpanded`. |

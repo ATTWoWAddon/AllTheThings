@@ -93,15 +93,17 @@ def categories(root: Path, database: str) -> tuple[list[str], list[str]]:
 
 def objective_purchases(
     graph: Graph, hits: dict[tuple[str, str], set[tuple[str, int]]]
-) -> None:
+) -> dict[tuple[str, str], str]:
     """Materialize COST's filtered copies after all quest steps are available.
 
     One collectible can pay for several objectives on the same quest. Share a
     filtered state only for the same original occurrence and set of indices.
+    Return one payer per copy for the OBJECT lookup on its retained children.
     Direct selection and other purchases keep their own children.
     """
+    selected: dict[tuple[str, str], str] = {}
     if not hits:
-        return
+        return selected
     copies: dict[str, list[str]] = defaultdict(list)
     for (source, quest), matches in hits.items():
         indices = tuple(sorted({index for _, index in matches}))
@@ -109,6 +111,7 @@ def objective_purchases(
         if key not in graph.states:
             graph.states[key] = replace(graph.states[quest], matched_objectives=indices)
             copies[quest].append(key)
+            selected[source, quest] = key
             if quest in graph.queries:
                 graph.queries[key] = graph.queries[quest]
         for field in sorted({field for field, _ in matches}):
@@ -136,6 +139,49 @@ def objective_purchases(
         for gap in list(graph.unresolved)
         for key in copies.get(gap["state"], ())
     )
+    return selected
+
+
+def object_provider(
+    graph: Graph,
+    key: str,
+    child: str,
+    origin: str,
+    source_id: str,
+    target_id: str,
+    children: str,
+) -> None:
+    """Record a provider or lookup gap only on the occurrence that ran OBJECT."""
+    # A known difficulty mismatch rules out a candidate even
+    # when its direct-child hash could not be reconstructed.
+    if children not in {"open", "unknown"}:
+        raise ValueError(f"Unknown OBJECT child check: {children}")
+    unknown_difficulty = "?" in (source_id, target_id)
+    if (
+        not unknown_difficulty
+        and "-" not in (source_id, target_id)
+        and source_id != target_id
+    ):
+        return
+    if unknown_difficulty or children == "unknown":
+        graph.unresolved.append(
+            {
+                "state": key,
+                "field": "providers.object",
+                "reason": "unknown OBJECT difficulty"
+                if unknown_difficulty
+                else "unknown OBJECT child hash",
+                "target": graph.states[child].node,
+                "command": "OBJECT",
+            }
+        )
+        return
+    for endpoint, value in ((key, source_id), (child, target_id)):
+        if value != "-":
+            graph.states[endpoint] = replace(
+                graph.states[endpoint], object_difficulty=int(value)
+            )
+    graph.steps.append(Step(key, child, "Provider", "providers.object", origin))
 
 
 def project(lines: list[str], symbolic: bool) -> Graph:
@@ -151,7 +197,7 @@ def project(lines: list[str], symbolic: bool) -> Graph:
     ensembles: set[str] = set()
     derived: set[str] = set()
     hits: dict[tuple[str, str], set[tuple[str, int]]] = defaultdict(set)
-    object_difficulties: dict[str, int] = {}
+    objects: list[tuple[str, str, str, list[str]]] = []
     links = []
     for line in lines:
         kind, index, *data = line.split("\t")
@@ -163,7 +209,18 @@ def project(lines: list[str], symbolic: bool) -> Graph:
             # combined stream. Do not retain derived results or their steps.
             derived.add(index)
             continue
-        node, at, skip, fresh, skip_fill, *variants, item, constructor, context = data
+        (
+            node,
+            at,
+            skip,
+            fresh,
+            skip_fill,
+            *variants,
+            item,
+            object_id,
+            constructor,
+            context,
+        ) = data
         if (
             index in keys
             or skip not in {"0", "1"}
@@ -188,16 +245,31 @@ def project(lines: list[str], symbolic: bool) -> Graph:
         occurrences[at] += 1
         key = keys[index] = f"{at}#{occurrences[at]}"
         for field, value in zip(VARIANTS, variants, strict=True):
+            # ATT appends a zero rank to its hash. The other three
+            # item modifiers retain their existing zero-as-absent encoding.
+            if field == "rank" and value == "-":
+                continue
             if not value.isdecimal():
                 raise ValueError(f"Invalid {field} in {line}")
-            if value != "0":
+            if field == "rank" or value != "0":
                 node += f":{field}:{value}"
+        if object_id == "?":
+            graph.unresolved.append(
+                {
+                    "state": key,
+                    "field": "providers.object",
+                    "reason": "unknown OBJECT selector",
+                    "target": "objectID",
+                    "command": "OBJECT",
+                }
+            )
         graph.states[key] = Row(
             node,
             skip == "1",
             nomerge=fresh == "1",
             skip_fill=skip_fill,
             item=int(item),
+            object_id=None if object_id in {"-", "?"} else int(object_id),
             hash_context=hash_context(node, json.loads(context)) if context else (),
         )
         # Each row may be selected independently. A previous Fill does not
@@ -240,35 +312,10 @@ def project(lines: list[str], symbolic: bool) -> Graph:
             target, field, *filters = data
             child = keys[target]
             if field == "providers.object":
-                # A known difficulty mismatch rules out a candidate even
-                # when its direct-child hash could not be reconstructed.
-                source_id, target_id, children = filters
-                if children not in {"open", "unknown"}:
-                    raise ValueError(f"Unknown OBJECT child check: {children}")
-                unknown_difficulty = "?" in (source_id, target_id)
-                if (
-                    not unknown_difficulty
-                    and "-" not in (source_id, target_id)
-                    and source_id != target_id
-                ):
-                    continue
-                if unknown_difficulty or children == "unknown":
-                    graph.unresolved.append(
-                        {
-                            "state": key,
-                            "field": field,
-                            "reason": "unknown OBJECT difficulty"
-                            if unknown_difficulty
-                            else "unknown OBJECT child hash",
-                            "target": graph.states[child].node,
-                            "command": "OBJECT",
-                        }
-                    )
-                    continue
-                for endpoint, value in ((key, source_id), (child, target_id)):
-                    if value != "-":
-                        object_difficulties[endpoint] = int(value)
-            elif filters:
+                # Wait for the COST copies. Each has its own direct children.
+                objects.append((key, child, origin, filters))
+                continue
+            if filters:
                 raise ValueError(f"Unexpected purchase fields: {data}")
             graph.steps.append(Step(key, child, PURCHASE[field], field, origin))
         elif kind == "P":
@@ -323,13 +370,20 @@ def project(lines: list[str], symbolic: bool) -> Graph:
                 graph.steps.append(Step(key, child, "Symbolic", field, origin))
         else:
             raise ValueError(f"Unknown projection record: {kind}")
-    objective_purchases(graph, hits)
-    # Attach lookup evidence only to the participating occurrences. Display
-    # and popout copies created above never run the original OBJECT step.
-    for endpoint, difficulty in object_difficulties.items():
-        graph.states[endpoint] = replace(
-            graph.states[endpoint], object_difficulty=difficulty
-        )
+    selected = objective_purchases(graph, hits)
+    for key, child, origin, filters in objects:
+        source_id, target_id, children, via = filters
+        if via != "-":
+            # Several payments can produce the same filtered copy. Resolve
+            # it only once, excluding payers omitted in cost-only mode.
+            if not symbolic and via in derived:
+                continue
+            pair = (keys[via], key)
+            if pair not in selected:
+                continue
+            key = selected[pair]
+            origin = "RuntimeDerived"
+        object_provider(graph, key, child, origin, source_id, target_id, children)
     return graph
 
 

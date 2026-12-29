@@ -94,20 +94,13 @@ namespace MiniJSON
             return Parser.Parse(json);
         }
 
-        // ATT's standalone checks require one complete document. Keep the
-        // legacy Deserialize entry point permissive for the other tools.
+        // Required inputs need one complete document. Let the caller add
+        // its filename to parse errors, including the decoded duplicate key.
+        // Ordinary Deserialize remains permissive for the other tools.
         internal static object DeserializeDocument(string json, Func<string, bool> integerField = null)
         {
             if (json == null) return null;
-            try
-            {
-                return Parser.Parse(json, true, integerField);
-            }
-            catch (FormatException)
-            {
-                // Match the other backends. The caller reports the input file.
-                return null;
-            }
+            return Parser.Parse(json, true, integerField);
         }
 
         sealed class Parser : IDisposable
@@ -220,7 +213,10 @@ namespace MiniJSON
                             // ditch the colon
                             json.Read();
 
-                            // value
+                            // ParseString has resolved escapes. Check this object
+                            // only, before a later value can hide a bad input.
+                            if (requireDocument && table.ContainsKey(name))
+                                throw new FormatException("Duplicate JSON property '" + name + "'.");
                             table[name] = ParseValue(name);
                             break;
                     }

@@ -1222,7 +1222,18 @@ namespace ATT
 
 			// A check must not silently discard a second object or a malformed suffix.
 			string json = File.ReadAllText(fileName, Encoding.UTF8);
-			var data = Framework.CheckQuestsOnly ? Framework.ReadRequiredJsonObject(json) : Framework.ToDictionary(json);
+			IDictionary<string, object> data;
+			try
+			{
+				data = Framework.CheckQuestsOnly ? Framework.ReadRequiredJsonObject(json) : Framework.ToDictionary(json);
+			}
+			catch (FormatException ex) when (Framework.CheckQuestsOnly)
+			{
+				// The strict reader knows the offending key. This parallel
+				// worker knows which source file contains it.
+				Framework.LogError($"{fileName}: Invalid format! {ex.Message}");
+				return;
+			}
 			if (data == null)
 			{
 				Trace.WriteLine(fileName + ": Invalid format!");

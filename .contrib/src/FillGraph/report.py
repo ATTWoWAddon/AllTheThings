@@ -10,7 +10,9 @@ from typing import Any
 from graph import HASH_FIELDS, Graph, HashContext, Row, Step, analyze, hash_context
 
 Report = dict[str, Any]
-HASH_CONTEXT_VERSION = 1
+# Version 1 collapsed rank=0 into an absent rank and omitted secondary
+# OBJECT lookups. Its model can still be inspected as a static graph.
+HASH_CONTEXT_VERSION = 2
 
 
 def dump(model: Graph, result: Report) -> Report:
@@ -26,6 +28,8 @@ def dump(model: Graph, result: Report) -> Report:
             row["nomerge"] = True
         if r.item:
             row["itemID"] = r.item
+        if r.object_id is not None:
+            row["objectID"] = r.object_id
         if r.matched_objectives:
             # Preserve the incoming selection when round-tripping a debug model.
             row["matchedObjectives"] = list(r.matched_objectives)
@@ -100,7 +104,7 @@ def read_model(data: Report) -> Graph:
     legacy = "hashContextVersion" not in fill
     if not legacy and (
         type(fill["hashContextVersion"]) is not int
-        or fill["hashContextVersion"] != HASH_CONTEXT_VERSION
+        or fill["hashContextVersion"] not in (1, HASH_CONTEXT_VERSION)
     ):
         raise ValueError("Unsupported Fill hash context version")
     if not all(
@@ -152,6 +156,7 @@ def read_model(data: Report) -> Graph:
                 node, row.get("hashContext", None if requires_context else {})
             ),
             row.get("objectDifficulty"),
+            row.get("objectID"),
         )
     if sorted(data["nodes"]) != sorted({r.node for r in model.states.values()}):
         raise ValueError("Typed nodes disagree with Fill states")
@@ -173,6 +178,8 @@ def signatures(model: Graph, result: Report) -> Counter[str]:
         # Keep signatures stable for unrelated cycles. Include the restriction
         # in the signed evidence only, never in the hash computed by ATT.
         context = row.hash_context
+        if context is not None and row.object_id is not None:
+            context = (*context, ("objectID", row.object_id))
         if context is not None and row.object_difficulty is not None:
             context = (*context, ("objectDifficulty", row.object_difficulty))
         return (
@@ -227,8 +234,10 @@ def compare(prior: Report, current: Report, model: Graph) -> Report:
             raise ValueError("Baseline mismatch: " + field)
     if prior["decision"] not in {"GAP", "COVERED", "NEW_GAP", "NO_NEW_GAP"}:
         raise ValueError("Baseline has a violation or incomplete checks")
-    if "hashContextVersion" not in prior["fill"]:
-        raise ValueError("Baseline lacks hash context. Regenerate and review it.")
+    if prior["fill"].get("hashContextVersion") != HASH_CONTEXT_VERSION:
+        raise ValueError(
+            "Baseline lacks current hash context. Regenerate and review it."
+        )
     before = read_model(prior)
     if any(
         "objectDifficulty" not in prior["fill"]["states"][key]
@@ -275,6 +284,8 @@ def state_label(report: Report, key: str) -> str:
     if objectives:
         noun = "objective" if len(objectives) == 1 else "objectives"
         selection = f" ({noun} {', '.join(map(str, objectives))})"
+    if "objectID" in row:
+        selection += f" (OBJECT objectID={row['objectID']})"
     context = row.get("hashContext", {})
     if row.get("objectDifficulty") is not None and (
         not context or "difficultyID" not in context

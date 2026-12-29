@@ -30,6 +30,8 @@
 
 共用根設定、指定的 `baseconfig`（若有）、選用的 `config` 和 `json-directories` 下的每個 JSON 來源檔都必須各包含一個完整的 JSON 物件。三種 JSON 後端在獨立檢查時使用同一個讀取器。允許尾逗號。若有註解、用單引號包住字串、缺少分隔符號，或物件後還有其他內容，檢查就會失敗。
 
+同一個 JSON 物件內，解碼後的鍵名必須唯一。例如 `"sqreq"` 和 `"s\u0071req"` 即使值相同也算重複，錯誤訊息會指出檔案與鍵名。不同物件或不同設定層仍可使用相同鍵名。
+
 每層設定都會先檢查再套用。`root-addon`、`root-data`、`shared-data` 和 `db-relative` 必須是非空白字串。`json-directories`、`wago-directories` 和 `PreProcessorTags` 必須是由非空白字串組成的陣列。省略欄位會繼承先前設定，指定 `[]` 可清空目錄或標記清單。覆寫值不合法時，檢查器會指出檔案和欄位並停止，避免選錯 Lua 分支。
 
 `DataPhase` 必須是 Parser 可辨識的資料片名稱，且不能是 `UNKNOWN`。`DataPatch` 接受兩種格式，主版本都必須大於零。各欄位須在 32 位元有號整數範圍內，編碼結果須在 64 位元有號整數範圍內。
@@ -68,6 +70,8 @@ Parser 先檢查前置任務有沒有來源，建圖時才查任務定義。假�
 Parser 會把 [`sourceQuestNumRequired` 轉成 `sqreq`][threshold]。令 `N` 為原始清單長度。整數門檻 `k` 採用 `sqreq`，未設定時採用 `N`。明確設定為零是合法的。求解循環前先檢查 `0 ≤ k ≤ N`。清單非空時，ATT 用 `N - missing < k` 判斷前置是否不足。即使同一個前置符合多項條件，清單中的這一項也只能算一次。
 
 同一筆資料若同時使用兩種門檻欄位，兩者必須表示同一個非負整數。例如 `sqreq=1` 和 `sourceQuestNumRequired=1.0` 只計一次。若值衝突，無論欄位順序如何都會在圖分析前匯入失敗。每個 JSON 物件都在合併前獨立檢查，包括 `g` 的子列和 `aqd`、`hqd` 的陣營覆寫。父列與覆寫列可以使用不同門檻。若門檻是大於 `N` 的整數，則會進入圖分析並回報 `invalid-threshold`。
+
+讀取 Lua 時，Parser 會先比對同一列中指向同一欄位的不同鍵名。例如 `sourceQuestID=30` 與 `sourceQuests={30}` 只算一項。比對清單時保留順序。若別名衝突或 ID 不合法，無論 Lua 以何種順序列舉，都會停止匯入並指出檔案及欄名。陣營 ID 和 `aqd`、`allianceQuestData` 等陣營資料也適用。單數 `sourceQuest` 會另行併入清單。若在 Lua 表內重複使用**完全相同的鍵名**，建表時就已失去先前的值，檢查器無法還原。
 
 `check-quests` 在捨入和去重前檢查門檻，並確認任務 ID 和前置任務 ID 都是正整數。非整數、布林值和數字字串都會導致匯入失敗。例如 JSON 的 `3.1e1` 正好等於 31，會正常匯入。`31.0000000000000001` 則會被拒絕，以免捨入後產生假的自我參照。設定中對應到 `questID` 的建構欄位也適用，包括 `hqt`、`hqtbr`、`characterUnlockQuestID` 和 `vignetteID`。
 
@@ -131,6 +135,8 @@ Parser 會把 [`sourceQuestNumRequired` 轉成 `sqreq`][threshold]。令 `N` 為
 | 用陣列覆寫單一路徑、用字串覆寫目錄清單，或在 JSON 物件後加上註解 | 開關除錯輸出都會拒絕輸入，不會退回其他資料集。 |
 | `DataPatch` 從 `[1,15,9,999999]` 變成 `[1,15,9,1000000]` | 前者選到 2.0.0 之前的分支，後者在執行 Lua 前就被拒絕。 |
 | `g`、`aqd` 或 `hqd` 內的兩種門檻欄位互相衝突 | 兩種順序都會指出檔案與兩個欄名，不寫入新圖。兩欄相等時只計一次。 |
+| 任務 31 的 Lua 同時有 `sourceQuests={31}` 和 `sourceQuestIDs={30}` | 交換順序或改用非整數 ID 一律拒絕。改為 `sourceQuest=31` 和 `sourceQuests={30}` 時保留兩項，兩項都必須完成。 |
+| 同一個 JSON 子列重複宣告 `sqreq`，或同一設定層重複宣告 `DataPatch` | 在分析前拒絕該物件。兩值相同或鍵名使用跳脫字元也適用。 |
 | JSON 建構欄位對應到 `questID` | 拒絕 `32.0000000000000001`，接受 `3.2e1` 為 32。自訂別名也適用。 |
 | Lua 的 `sqreq=1.1`、`sourceQuestNumRequired=-0.1`、`sqreq=true` 或 `sourceQuest=31.2` | 建圖前停止。`sqreq=0` 仍然合法。 |
 | 任務 31 需要 99，分別測試 99 完全沒有來源及只有 NPC 追蹤 | 前者無法通過來源檢查。後者兩個陣營各有一筆 `missing`。 |
@@ -224,8 +230,9 @@ python3 -m unittest discover -s .contrib/src/FillGraph/tests
 
 - `--guards-only` 不載入 DB，直接檢查建構後的標題、從標題下方另開的 Fill、彈出視窗副本及獎勵回呼。測試在暫存副本移除必要旗標時，即使其他防護能擋住循環，也必須抓到遺漏。[已知位置](../.contrib/src/FillGraph/reviewed.txt) 變動時，先確認模型與測試，再更新清單。
 - `--cost-only` 讀取生成 DB 的可見分類。每筆出現位置都是獨立入口。坐騎、寵物、玩具、配方或角色解鎖即使有 `itemID` 也保留原類型。只有模型涵蓋 `costCollectibles` 的類別能提供購買清單。沿用 ATT 的花費索引和物品變體規則，追蹤子列、獎勵、購買、提供者及任務起始物品（`qs`、`qss`）。遇到未知建構函式就中止該次建圖。
-- Retail 的遭遇使用 `encounterID`。目前支援的 Classic 版本採用 ATT 的[遭遇建構函式](../src/Classes/Encounter.lua)，依第一個提供者建立 NPC 或物件。若沒有提供者，就依序查找 NPC、生物和任務給予者的 ID。雜湊、提供者查詢和基準比對都採用實際主鍵，仍可用 `encounterID` 搜尋。
-- [OBJECT](../src/Modules/Symlink.lua) 遇到與直接子項有相同 ATT 雜湊的候選列，會略過這次掛接，保留原本的 `g` 邊。不同位置的列也可能相符，孫節點不參與比對。`sym` 改變子項後要重新檢查。重播前分別比對原列及 ATT 新建副本的直接子項。若無法判讀雜湊，或兩者結果不同（例如 `nomerge` 子項只在原列匹配自己），該查詢列為未解析。物件 188367 下的任務目標可用 `ob:1:0` 排除重複掛接，但仍無法據此識別循環檢測所需的任務。
+- Retail 的遭遇使用 `encounterID`。目前支援的 Classic 版本採用 ATT 的[遭遇建構函式](../src/Classes/Encounter.lua)，依第一個提供者建立 NPC 或物件。若沒有提供者，就依序查找 NPC、生物和任務給予者的 ID。節點識別與雜湊採用實際主鍵，仍可用 `encounterID` 搜尋。
+- 只要該列有 `objectID`，[OBJECT](../src/Modules/Symlink.lua) 就會獨立於 COST 執行查詢。例如 Retail 遭遇 1626 保留遭遇身分，聯盟查詢物件 201873，部落查詢 202180。展開狀態會另外記錄次要 `objectID`，供重播與基準比對使用。無法判讀時，該查詢列為未解析。
+- OBJECT 會排除 `objectID` 相同的候選列。若候選列與直接子項有相同 ATT 雜湊，則略過這次掛接，保留原本的 `g` 邊。不同位置的列也可能相符，孫節點不參與比對。`sym` 改變子項或 COST 從任務副本移除無關目標後，都要重新檢查。重播前分別比對原列及 ATT 新建副本的直接子項。若無法判讀雜湊，或兩者結果不同（例如 `nomerge` 子項只在原列匹配自己），該查詢列為未解析。物件 188367 下的任務目標可用 `ob:1:0` 排除重複掛接，但仍無法據此識別循環檢測所需的任務。
 - OBJECT 也會檢查物件和候選列各自的有效 `difficultyID`，包括從父列繼承的值。兩端都指定難度時必須相同。無法判讀限制時，該查詢列為未解析。重播從兩端的 `objectDifficulty` 還原難度，JSON 的 `null` 表示沒有限制。
 - 購買入口命中任務目標時，[COST](../src/Modules/Costs.lua) 只保留命中的目標與一般子列。副本以 `matchedObjectives` 記錄篩選結果，任務本身的識別維持不變。例如從物品 4239 進入任務 1582，只看到目標 1 和配方 8322。直接開啟任務仍能看到三個目標。重播時會將命中的目標交給 COST，並用任務 ID 與目標索引計算[目標雜湊](../src/Classes/Quests.lua)。無法確認所屬任務時，只保留該目標的出現位置。經過它的路徑無法證明循環已停止。
 - [成就條件](../src/Classes/Achievement.lua)從 `achID` 或父列取得所屬成就。投影和重播都會保留條件與成就兩個 ID，脫離父列的副本也一樣。例如 `criteriaID:1:achievementID:21` 與 `criteriaID:1:achievementID:22` 的[雜湊](../src/Classes/base.lua)不同。無法確認所屬成就時，只保留出現位置，依賴這個識別的循環維持 `UNKNOWN`。
@@ -255,7 +262,9 @@ python3 .contrib/src/FillGraph/check.py --model .contrib/src/FillGraph/tests/art
 
 預期結果為 `GAP`（結束碼 1）。在範例副本將 `reward.skipFull` 設為 true 可切斷循環，擋住 `root` 則違反 `requiredOpen`。
 
-將人工審核過的完整報告另存，再以相同範圍及選用的 Item 快照加上 `--baseline FILE` 比對每條分量內部邊，包括兩端的 `hashContext` 和 OBJECT 難度。即使兩次重播都停止，資料位置、查詢或輸入改變仍可能需要重新審核。早於 `fill.hashContextVersion = 1`，或任一 OBJECT 邊有一端缺少 `objectDifficulty` 的基準，須重新產生並經人工審核。若 OBJECT 邊的來源也有 `g` 邊，基準還必須有 `fill.objectChildrenChecked = true`，避免把原本被排除的路徑誤認為已審核。舊模型仍可用於靜態檢查。
+將人工審核過的完整報告另存，再以相同範圍及選用的 Item 快照加上 `--baseline FILE` 比對每條分量內部邊，包括兩端的 `hashContext`、次要 `objectID` 和 OBJECT 難度。即使兩次重播都停止，資料位置、查詢或輸入改變仍可能需要重新審核。
+
+早於 `fill.hashContextVersion = 2` 的基準可能漏記次要物件查詢，或將零階與缺值混為一談，須重新產生並經人工審核。每條 OBJECT 邊的兩端都要有 `objectDifficulty`。若來源也有 `g` 邊，基準還必須有 `fill.objectChildrenChecked = true`，避免把原本被排除的路徑誤認為已審核。舊模型仍可用於靜態檢查。
 
 | 結束碼 | 意義 |
 | --- | --- |
@@ -272,6 +281,8 @@ python3 .contrib/src/FillGraph/check.py --model .contrib/src/FillGraph/tests/art
 | 祖先雜湊 | [`SkipFillingGroup`][guards] 沿原始 `parent` 連結比對雜湊。 | 上層路徑必須完整。兩種雜湊防護都依賴識別鍵正確匹配。 |
 
 [`CreateHash`][hash] 用於合併資料。`nomerge` 會在重算時加入計數器，[複製物件][clone]卻可能沿用快取值。繼承的難度也可能改變。同一場首領戰的生物清單 `{12, 345}` 與 `{123, 45}` 都會附加 `12345`。顯示名稱可能重複或不存在。合併規則與下方的節點識別規則應分開處理。
+
+明確設定 `rank=0` 代表一種變體。Lua 將零視為真值，因此配方 99 的雜湊為 `recipeID99.0`，省略 `rank` 時則為 `recipeID99`。只有明確指定零時，投影才會保留 `:rank:0`。
 
 離線檢查器將下列欄位存入各展開狀態的 `hashContext`。重播時會把欄位還原到 Lua 物件，交由 ATT 計算雜湊。判斷是否回到同一節點時，節點識別保持不變。
 
@@ -336,6 +347,9 @@ flowchart LR
 | 已驗證 | 兩個 NPC 同時換難度，或其中一個難度無法還原 | 換成相同的新難度後，與舊基準比對會得到 `NEW_GAP`。難度無法還原時回報 `UNKNOWN`。 |
 | 已驗證 | 兩個 Classic 遭遇共用同一個遭遇 ID，經由 `nomerge` 物品互相連結 | 物件提供者相同時在第 5 步停止。只改其中一個提供者，兩種模式都在第 6 步偵測到重複掛接。 |
 | 已驗證 | 物件提供物品，物品的 `sym` 又選回物件 | 難度相異時沒有這條提供關係。改為相同難度後，與原基準比對會得到 `NEW_GAP`。兩端都設 `nomerge` 時得到 `VIOLATION`。 |
+| 已驗證 | 合成物品以 `sym` 選回任務 31 或 Retail 遭遇 1626 | 提供者改為符合次要 `objectID` 時得到 `NEW_GAP`。兩端都使用新雜湊時得到 `VIOLATION`。遭遇測試涵蓋兩陣營。 |
+| 已驗證 | 目標 2 符合任務的 OBJECT 查詢 | 只有移除目標 2 的 COST 副本能再次掛接它。直接開啟任務時保留兩個目標。 |
+| 已驗證 | 循環中的兩份配方 99 原先都沒有設定 `rank` | 只在一端加上 `rank=0`，兩種重播都得到 `VIOLATION`。兩端都加時能停止，但與原基準比對會得到 `NEW_GAP`。 |
 | 已驗證 | 物件 9 已含物品 5，另一列物品 5 選回物件 9 | 只保留 `g`，結果為 `COVERED`。將子項換成物品 6 後得到 `NEW_GAP`。若物件 9 設有 `nomerge`，則得到 `VIOLATION`。 |
 | 已驗證 | 無關目標包含支付用的物品 | 從購買入口排除該分支。直接開啟任務時保留。 |
 | 已驗證 | #2808 花費與獎勵對照組 | 一般副本回到原點時停止。全新 `nomerge` 雜湊會出現 `reexpanded`。 |

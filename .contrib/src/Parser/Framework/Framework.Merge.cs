@@ -665,22 +665,23 @@ namespace ATT
 		public static IDictionary<string, object> ParseAsStringDictionary(LuaTable table)
 		{
 			var dict = new Dictionary<string, object>();
+			// Keep distinct spellings until the standalone check has seen
+			// the entire row. Lua can enumerate the aliases in either order.
+			List<(string Field, string Name, object Value)> aliases = null;
 			foreach (var key in table.Keys)
 			{
 				string name = key.ToString();
 				string field = ConvertFieldName(name);
 				object value = ParseObject(table[key], key);
-				// Lua enumerates fields in either order. Check both original
-				// spellings before the second can overwrite the first.
-				if (CheckQuestsOnly && field == "sqreq" && dict.TryGetValue(field, out object prior))
+				if (CheckQuestsOnly && name != field && QuestPrerequisites.IsQuestInput(field))
 				{
-					if (!QuestPrerequisites.ValidateThresholdAliases(
-						name == "sqreq" ? value : prior, name == "sqreq" ? prior : value))
-						dict.Remove(field);
+					aliases ??= new List<(string, string, object)>();
+					aliases.Add((field, name, value));
 					continue;
 				}
 				dict[field] = value;
 			}
+			if (aliases != null) QuestPrerequisites.MergeLuaAliases(dict, aliases);
 			return dict;
 		}
 

@@ -60,7 +60,10 @@ def linked(model: Graph, node: str, kind: str = "Symbolic") -> list[str]:
 
 
 def inspect_fixture(
-    model: Graph, prior: Report | None = None, database: str = "Standard"
+    model: Graph,
+    prior: Report | None = None,
+    database: str = "Standard",
+    side: str = "Alliance",
 ) -> Report:
     """Isolate a projected fixture from unrelated guard probes in a full report."""
     guards = {
@@ -75,7 +78,7 @@ def inspect_fixture(
         "unknownFlags": [],
     }
     with patch("check.load", return_value=(model, {})):
-        return inspect(ROOT, database, "Alliance", True, guards, prior)
+        return inspect(ROOT, database, side, True, guards, prior)
 
 
 def hash_cycle(
@@ -154,6 +157,125 @@ i(5,{providers={{"o",9}},sym={{"select","encounterID",99}}})
             for walk in walks:
                 for mode in ("direct", "fifo"):
                     self.assertEqual(walk[mode], {"status": status, "steps": steps})
+
+    def test_secondary_object_replay(self) -> None:
+        """OBJECT opens a quest or encounter loop. Fresh hashes allow a second attachment."""
+        quest = Template("""
+q(31,{$flag $selector})
+i(5,{$flag providers={{"o",9}},sym={{"select","questID",31}}})
+""")
+        # Retail 1626 selects the faction's object after construction.
+        # Only the provider item and its return query are synthetic.
+        encounter = Template("""
+local e=a.CreateEncounter(1626,{$flag crs={36939,36948},providers={{"o",201873},{"o",202180}}})
+e.objectID=e.providers[a.FactionID==Enum.FlightPathFaction.Horde and 2 or 1][2]
+e.providers=nil
+i(5,{$flag providers={{"o",$selector}},sym={{"select","encounterID",1626}}})
+""")
+        for body, side, node, value, before, after in (
+            (quest, "Alliance", "questID:31", 9, "", "objectID=9"),
+            (encounter, "Alliance", "encounterID:1626", 201873, "202180", "201873"),
+            (encounter, "Horde", "encounterID:1626", 202180, "201873", "202180"),
+        ):
+            for flag in ("", "nomerge=true,"):
+                with self.subTest(node=node, side=side, flag=flag):
+                    closed = fixture(body.substitute(flag=flag, selector=before), side)
+                    prior = inspect_fixture(closed, side=side)
+                    self.assertEqual(prior["decision"], "COVERED")
+                    model = fixture(body.substitute(flag=flag, selector=after), side)
+                    report = inspect_fixture(model, prior, side=side)
+                    self.assertEqual(linked(model, node, "Provider"), ["itemID:5"])
+                    (edge,) = [e for e in model.steps if e.field == "providers.object"]
+                    self.assertEqual(model.states[edge.source].object_id, value)
+                    self.assertIn(f"objectID={value}", state_label(report, edge.source))
+                    self.assertIn(
+                        f"|objectID={value}", encode(model, [model.steps.index(edge)])
+                    )
+                    self.assertEqual(read_model(json.loads(json.dumps(report))), model)
+                    self.assertEqual(
+                        report["decision"], "VIOLATION" if flag else "NEW_GAP"
+                    )
+                    self.assertEqual(status_code(report["decision"]), 1)
+                    (walk,) = report["findings"][0]["walks"]
+                    for mode in ("direct", "fifo"):
+                        self.assertEqual(
+                            walk[mode],
+                            {
+                                "status": "reexpanded" if flag else "stopped-at-return",
+                                "steps": 2,
+                            },
+                        )
+
+    def test_secondary_object_evidence(self) -> None:
+        """Changing a selector must trigger review even if the same two Things still match."""
+        body = Template("""
+q(31,{objectID=$value})
+i(5,{providers={{"o",9},{"o",10}},sym={{"select","questID",31}}})
+""")
+        prior = inspect_fixture(fixture(body.substitute(value=9)))
+        model = fixture(body.substitute(value=10))
+        report = inspect_fixture(model, prior)
+        self.assertEqual(prior["nodes"], report["nodes"])
+        self.assertEqual(prior["edges"], report["edges"])
+        self.assertEqual(report["decision"], "NEW_GAP")
+        self.assertEqual(inspect_fixture(model, report)["decision"], "NO_NEW_GAP")
+        (edge,) = [e for e in model.steps if e.field == "providers.object"]
+        row = report["fill"]["states"][edge.source]
+        del row["objectID"]
+        with self.assertRaisesRegex(ValueError, "Missing secondary objectID"):
+            inspect_fixture(model, report)
+        for invalid in (0, True, "10", 9.5):
+            row["objectID"] = invalid
+            with self.assertRaisesRegex(ValueError, "Invalid secondary objectID"):
+                inspect_fixture(model, report)
+        unknown = fixture(body.substitute(value='"bad"'))
+        self.assertEqual(inspect_fixture(unknown)["decision"], "UNKNOWN")
+        self.assertEqual(unknown.unresolved[0]["reason"], "unknown OBJECT selector")
+
+    def test_secondary_object_filters(self) -> None:
+        """COST still runs. OBJECT skips self, mismatched difficulties and direct children."""
+        model = fixture("""
+i(4,{objectID=9,difficultyID=1,providers={{"o",9}},g={i(7)}})
+q(6,{cost={{"i",4,1}}})
+i(5,{difficultyID=1,providers={{"o",9}}})
+i(7,{providers={{"o",9}}})
+i(8,{difficultyID=2,providers={{"o",9}}})
+""")
+        self.assertEqual(linked(model, "itemID:4", "Cost"), ["questID:6"])
+        self.assertEqual(linked(model, "itemID:4", "Provider"), ["itemID:5"])
+        self.assertEqual(linked(model, "itemID:4", "Contains"), ["itemID:7"])
+        # A pruned symbolic copy no longer has its original lookup.
+        pruned = fixture("""
+q(31,{objectID=9})
+i(5,{providers={{"o",9}}})
+i(6,{sym={{"select","questID",31},{"prune","objectID"}}})
+""")
+        (lookup,) = [e for e in pruned.steps if e.field == "providers.object"]
+        (clone,) = [e for e in pruned.steps if e.field == "sym.resolved"]
+        self.assertNotEqual(lookup.source, clone.target)
+        self.assertIsNone(pruned.states[clone.target].object_id)
+
+    def test_object_after_cost_filters_objectives(self) -> None:
+        """Only a COST copy missing objective 2 can reattach it through OBJECT."""
+        model = fixture("""
+i(4) i(7) i(8)
+q(31,{objectID=9,g={
+    a.CreateQuestObjective(1,{cost={{"i",4,1},{"i",7,1},{"i",8,1}}}),
+    a.CreateQuestObjective(2,{providers={{"o",9}},cost={{"i",8,1}}})
+}})
+""")
+        purchases = {
+            model.states[e.source].node: e.target
+            for e in model.steps
+            if e.kind == "Cost"
+        }
+        (lookup,) = [e for e in model.steps if e.field == "providers.object"]
+        self.assertEqual(lookup.source, purchases["itemID:4"])
+        self.assertEqual(lookup.source, purchases["itemID:7"])
+        self.assertNotEqual(lookup.source, purchases["itemID:8"])
+        self.assertEqual(model.states[lookup.source].matched_objectives, (1,))
+        self.assertEqual(model.states[lookup.target].node, "objectiveID:2:questID:31")
+        self.assertEqual(read_model(inspect_fixture(model)), model)
 
     def test_object_difficulty_filters_replay_and_baseline(self) -> None:
         """Only matching or unrestricted endpoints can close this two-step loop."""
@@ -339,6 +461,27 @@ a.CreateDifficulty(TARGET,{g={
             )
             self.assertEqual(linked(model, "objectID:179703", "Provider"), expected)
             self.assertFalse(model.unresolved)
+
+    def test_explicit_zero_rank_changes_replay_and_baseline(self) -> None:
+        """CreateHash appends .0 for rank zero. Missing ranks never acquire that suffix."""
+        prior = inspect_fixture(hash_cycle("Recipe", "", ""))
+        self.assertEqual(prior["cycleSafety"], "STOPPED")
+        for left, right in (("", "rank=0"), ("rank=0", "")):
+            with self.subTest(left=left, right=right):
+                model = hash_cycle("Recipe", left, right)
+                report = inspect_fixture(model, prior)
+                self.assertEqual(report["decision"], "VIOLATION")
+                self.assertEqual(read_model(json.loads(json.dumps(report))), model)
+                for walk in report["findings"][0]["walks"]:
+                    for mode in ("direct", "fifo"):
+                        self.assertEqual(
+                            walk[mode], {"status": "reexpanded", "steps": 6}
+                        )
+        same = hash_cycle("Recipe", "rank=0", "rank=0")
+        report = inspect_fixture(same, prior)
+        self.assertEqual(report["cycleSafety"], "STOPPED")
+        self.assertEqual(report["decision"], "NEW_GAP")
+        self.assertEqual(inspect_fixture(same, report)["decision"], "NO_NEW_GAP")
 
     def test_hash_context_changes_replay_and_baseline(self) -> None:
         """A changed hash permits an extra attachment even when the Thing ID is unchanged."""

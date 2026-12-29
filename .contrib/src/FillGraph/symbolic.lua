@@ -111,7 +111,7 @@ local function nestedFill(h, rows, purchases)
 	local cost = get("COST")
 	local function purchased(t, fd)
 		local matches = purchases(t)
-		if not matches or t.__key == "objectID" then
+		if not matches then
 			return
 		end
 		local contents = {}
@@ -256,7 +256,7 @@ local function resultWriter(h, rows, emit, missing, runtime)
 				if
 					child.__serial ~= base.g[i].__serial
 					or (
-						t.key == "objectID"
+						t.objectID
 						and runtime.objectProviders[t.objectID]
 						and not runtime.sameObjectChild(child, base.g[i])
 					)
@@ -269,11 +269,14 @@ local function resultWriter(h, rows, emit, missing, runtime)
 				-- Symlink can prune a field or detach a row from the
 				-- difficulty it inherited, without changing its Thing.
 				local context = hashContext(t)
-				-- Object hashes ignore difficulty, but detaching an object
-				-- can change which providers its next OBJECT lookup accepts.
-				local sameDifficulty = t.key ~= "objectID"
-					or h.app.GetRelativeValue(t, "difficultyID") == h.app.GetRelativeValue(base, "difficultyID")
-				if sameDifficulty and context == hashContext(base) then
+				-- A copy can lose a secondary objectID or its inherited
+				-- difficulty without changing the primary Thing or its hash.
+				local sameLookup = t.objectID == base.objectID
+					and (
+						not t.objectID
+						or h.app.GetRelativeValue(t, "difficultyID") == h.app.GetRelativeValue(base, "difficultyID")
+					)
+				if sameLookup and context == hashContext(base) then
 					return base.__serial
 				end
 				changedContext = context ~= "null"

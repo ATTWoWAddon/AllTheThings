@@ -106,6 +106,16 @@ _.Zones = {
 			Assert-RejectedQuestInput $cli 'input.json: Invalid format!'
 			Assert-RejectedQuestInput $debugCli 'input.json: Invalid format!'
 		}
+		# Keep these as raw strings. A round trip through a dictionary can
+		# lose the duplicate before the actual Parser sees it. A decoded key
+		# must be unique even when both declarations have the same value.
+		foreach ($fields in '"sqreq":1,"sourceQuestNumRequired":0,"sqreq":0',
+			'"sqreq":0,"sourceQuestNumRequired":0,"sqreq":1', '"sqreq":1.1,"sqreq":0',
+			'"sqreq":1,"s\u0071req":0', '"sqreq":1,"sqreq":1') {
+			[IO.File]::WriteAllText($source, '{"quests":[{"questID":31,"g":[{"questID":32,"sourceQuests":[32],' + $fields + '}]}]}')
+			Assert-RejectedQuestInput $cli "Duplicate JSON property 'sqreq'" 'input.json'
+			Assert-RejectedQuestInput $debugCli "Duplicate JSON property 'sqreq'" 'input.json'
+		}
 		[IO.File]::WriteAllText($source, '{}')
 
 		$quests = Join-Path $work 'data/quests.lua'
@@ -198,6 +208,13 @@ _.Zones = {
 			}
 			[IO.File]::WriteAllText($layer, '{"root-data":["data"]}')
 			Assert-RejectedQuestInput $debugCli "from $file" 'root-data'
+			# Each file is a new scope. Overriding a base version is valid,
+			# but one object cannot hide a build or select two versions.
+			foreach ($fields in '"DataPatch":[1,15,9,1000000],"DataPatch":[12,1,7,71319]',
+				'"DataPatch":[12,1,7,71319],"DataPatch":[1,15,9]', '"DataPatch":[1,15,9],"Data\u0050atch":[12,1,7,71319]') {
+				[IO.File]::WriteAllText($layer, '{' + $fields + '}')
+				Assert-RejectedQuestInput $debugCli "from $file" "Duplicate JSON property 'DataPatch'"
+			}
 			[IO.File]::WriteAllText($layer, $valid)
 		}
 
@@ -242,6 +259,48 @@ _.Zones = {
 				throw "Wrong threshold for $pair (exit $LASTEXITCODE) $output"
 			}
 			Write-Host "PASS checked $pair"
+		}
+
+		# Run each conflicting pair in fresh processes and both key orders.
+		# The diagnostic must identify both original names before a random
+		# table iteration can discard a bad ID or a faction-specific rule.
+		foreach ($case in @(
+			@('sourceQuests={31}', 'sourceQuestIDs={30}', 'conflicting-aliases: sourceQuests and sourceQuestIDs'),
+			@('sourceQuests={31.2}', 'sourceQuestIDs={30}', 'invalid-quest-id: sourceQuests and sourceQuestIDs'),
+			@('sourceQuestID=31', 'sourceQuestIDs={30}', 'conflicting-aliases: sourceQuestID and sourceQuestIDs'),
+			@('sourceQuests={30,31}', 'sourceQuestIDs={31,30}', 'conflicting-aliases: sourceQuests and sourceQuestIDs'),
+			@('altQuests={30}', 'exclusiveWithQuests={31}', 'conflicting-aliases: altQuests and exclusiveWithQuests'),
+			@('g={{questID=32}}', 'groups={{questID=33}}', 'conflicting-aliases: g and groups'),
+			@('lc={1,"questID",30}', 'lockCriteria={1,"questID",31}', 'conflicting-aliases: lc and lockCriteria'),
+			@('c={1}', 'classIDs={2}', 'conflicting-aliases: c and classIDs'),
+			@('aqd={sourceQuests={31}}', 'allianceQuestData={sourceQuests={30}}', 'conflicting-aliases: aqd and allianceQuestData'),
+			@('hqd={sourceQuests={31}}', 'hordeQuestData={sourceQuests={30}}', 'conflicting-aliases: hqd and hordeQuestData'),
+			@('questIDA=31.2', 'allianceQuestID=31', 'invalid-quest-id: questIDA and allianceQuestID'),
+			@('questIDH=31', 'hordeQuestID=32', 'conflicting-aliases: questIDH and hordeQuestID'),
+			@('aQuestID=30', 'allyQuestID=31,allianceQuestID=30', 'conflicting-aliases: aQuestID and allyQuestID')
+		)) {
+			foreach ($pair in ($case[0] + ',' + $case[1]), ($case[1] + ',' + $case[0])) {
+				[IO.File]::WriteAllText($quests, "_.Zones={{questID=30},{questID=31,$pair}}")
+				Assert-RejectedQuestInput $cli $case[2] 'quests.lua'
+				Assert-RejectedQuestInput $debugCli $case[2] 'quests.lua'
+			}
+		}
+		# Equivalent list and nested table aliases describe one requirement.
+		# A distinct singular sourceQuest still adds its own second slot.
+		# Quest 30 supplies one, leaving just the self-link unsatisfied.
+		foreach ($fields in 'sourceQuests={30},sourceQuestIDs={30.0}', 'sourceQuestID=30,sourceQuests={30}',
+			'aqd={sourceQuests={30},sqreq=1},allianceQuestData={sourceQuestIDs={30},sourceQuestNumRequired=1.0}',
+			'aqd={sourceQuestID=30},allianceQuestData={sourceQuests={30}}',
+			'hordeQuestData={sourceQuestID=30},hqd={sourceQuests={30}}',
+			'sourceQuest=31,sourceQuests={30}', 'sourceQuests={30},sourceQuest=31') {
+			[IO.File]::WriteAllText($quests, "_.Zones={{questID=30},{questID=31,$fields}}")
+			$output = (& $parser @cli) -join [Environment]::NewLine
+			$two = $fields.Contains('sourceQuest=31')
+			if (($LASTEXITCODE -ne 0) -ne $two -or !$output.Contains('Quest prerequisites [Selected, MID]') -or
+				$output.Contains('31 needs 1 of 2') -ne $two) {
+				throw "Wrong Lua alias result for $fields (exit $LASTEXITCODE) $output"
+			}
+			Write-Host "PASS checked Lua fields $fields"
 		}
 
 		# Primary keys bypass field merging. Neither those nor merged fields

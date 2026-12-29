@@ -238,9 +238,84 @@ namespace ATT
 		private static void InputError(string message) =>
 			Framework.LogError(Program.QuestJsonSource == null ? message : $"{message} ({Program.QuestJsonSource})");
 
+		// Check aliases that can change the quest graph, including fields
+		// that hold nested rules. Singular sourceQuest is a separate input
+		// that the ordinary array merger combines with sourceQuests.
+		internal static bool IsQuestInput(string field) =>
+			field is "sourceQuests" or "sqreq" or "questIDA" or "questIDH" or
+				"aqd" or "hqd" or "g" or "altQuests" or "lc" or "c";
+
+		// Compare the same list that MergeUniqueIntegerArrayData will see.
+		// A single sourceQuestID also denotes a one-entry list inside aqd/hqd.
+		private static object LuaAliasValue(object key, object value) =>
+			key is "sourceQuests" ? Framework.Objects.CompressToList(value) ?? new List<object> { value } : value;
+
+		// A faction override can contain more tables. Compare their keys
+		// independent of enumeration order, but preserve order within lists.
+		private static bool SameLuaValue(object left, object right)
+		{
+			if (Equals(left, right)) return true;
+			if (left is List<object> a && right is List<object> b)
+				return a.Count == b.Count && a.Zip(b, SameLuaValue).All(equal => equal);
+			if (left is System.Collections.IDictionary x && right is System.Collections.IDictionary y)
+				return x.Count == y.Count && x.Keys.Cast<object>().All(k =>
+					y.Contains(k) && SameLuaValue(LuaAliasValue(k, x[k]), LuaAliasValue(k, y[k])));
+			// Lua can represent the same integer as 31 or 31.0. Never
+			// coerce a string, boolean or fractional value for comparison.
+			return left is int or long or double && right is int or long or double &&
+				Integer(left, out long l) && Integer(right, out long r) && l == r;
+		}
+
+		// Validate both operands before comparing them so an invalid ID
+		// cannot disappear behind a second spelling of the same field.
+		private static bool CheckLuaPair(string field, string first, object left, string second, object right)
+		{
+			if (field == "sqreq") return ValidateThresholdAliases(left, right);
+			if (field == "sourceQuests" || field == "questIDA" || field == "questIDH")
+			{
+				left = LuaAliasValue(field, left);
+				right = LuaAliasValue(field, right);
+				bool Valid(object value) => field == "sourceQuests"
+					? value is List<object> ids && ids.All(id => PositiveId(id, out _))
+					: PositiveId(value, out _);
+				if (!Valid(left) || !Valid(right))
+				{
+					InputError($"invalid-quest-id: {first} and {second} require positive integer IDs.");
+					return false;
+				}
+			}
+			if (SameLuaValue(left, right)) return true;
+			InputError($"conflicting-aliases: {first} and {second} specify different values for {field}.");
+			return false;
+		}
+
+		// Prefer the canonical spelling, then compare the remaining names
+		// in a fixed order. A conflicting group must never supply a winner.
+		internal static void MergeLuaAliases(Data row, List<(string Field, string Name, object Value)> aliases)
+		{
+			foreach (var group in aliases.OrderBy(a => a.Name, StringComparer.Ordinal).GroupBy(a => a.Field))
+			{
+				string field = group.Key, first = field;
+				if (!row.TryGetValue(field, out object value))
+				{
+					var alias = group.First();
+					first = alias.Name;
+					value = alias.Value;
+				}
+				bool valid = true;
+				foreach (var alias in group)
+				{
+					if (alias.Name == first) continue;
+					valid &= CheckLuaPair(field, first, value, alias.Name, alias.Value);
+				}
+				if (valid) row[field] = value;
+				else row.Remove(field);
+			}
+		}
+
 		// Both names refer to the same slot within a single record. Compare
 		// integer values so equivalent spellings such as 1 and 1.0 agree.
-		internal static bool ValidateThresholdAliases(object shortValue, object longValue)
+		private static bool ValidateThresholdAliases(object shortValue, object longValue)
 		{
 			if (Integer(shortValue, out long a) && Integer(longValue, out long b) && a >= 0 && a == b) return true;
 

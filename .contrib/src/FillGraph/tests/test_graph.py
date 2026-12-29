@@ -291,14 +291,21 @@ class CutTests(unittest.TestCase):
         self.assertIsNone(read_model(prior).states["C"].hash_context)
         with self.assertRaisesRegex(ValueError, "Regenerate"):
             compare(prior, current, g)
-        for version in (True, 2):
+        # Version 1 records other hash fields but loses zero ranks and
+        # secondary OBJECT selectors. It cannot authorize a new comparison.
+        row["hashContext"] = {}
+        prior["fill"]["hashContextVersion"] = 1
+        self.assertEqual(read_model(prior), g)
+        with self.assertRaisesRegex(ValueError, "Regenerate"):
+            compare(prior, current, g)
+        for version in (True, 3):
             prior["fill"]["hashContextVersion"] = version
             with self.assertRaisesRegex(ValueError, "version"):
                 read_model(prior)
 
         # Null differs from {}. Ill-typed values and ambiguous selectors
         # must never silently collapse to the same unmodified ATT hash.
-        prior["fill"]["hashContextVersion"] = 1
+        prior["fill"]["hashContextVersion"] = 2
         invalid: tuple[object, ...] = (
             None,
             [],

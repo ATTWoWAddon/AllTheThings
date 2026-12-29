@@ -70,6 +70,9 @@ class Row:
     # Effective restriction at an OBJECT endpoint, independent of CreateHash.
     # None permits any difficulty. Uncertain lookups stay in unresolved.
     object_difficulty: int | None = None
+    # A secondary OBJECT selector never replaces the primary node identity.
+    # Primary objects already carry their ID in node.
+    object_id: int | None = None
 
 
 class Step(NamedTuple):
@@ -120,6 +123,12 @@ class Graph:
                 raise ValueError(f"Missing state or identity at {key}")
             if row.skip is not None and type(row.skip) is not bool:
                 raise ValueError(f"Bad skipFull at {key}")
+            if row.object_id is not None and (
+                type(row.object_id) is not int
+                or row.object_id <= 0
+                or row.node.startswith("objectID:")
+            ):
+                raise ValueError(f"Invalid secondary objectID at {key}")
             if (
                 row.object_difficulty is not None
                 and type(row.object_difficulty) is not int
@@ -145,7 +154,10 @@ class Graph:
             # Imported models and baselines must not contain an OBJECT edge
             # which the two recorded restrictions would have ruled out.
             if edge.field == "providers.object":
-                source = self.states[edge.source].object_difficulty
+                row = self.states[edge.source]
+                if not row.node.startswith("objectID:") and row.object_id is None:
+                    raise ValueError(f"Missing secondary objectID in {edge}")
+                source = row.object_difficulty
                 target = self.states[edge.target].object_difficulty
                 if source is not None and target is not None and source != target:
                     raise ValueError(f"Conflicting OBJECT difficulties in {edge}")

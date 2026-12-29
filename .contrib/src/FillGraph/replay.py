@@ -76,6 +76,10 @@ def encode(model: Graph, route: list[int]) -> str:
         # The replay builds fresh objects without their original parents.
         # Restore OBJECT restrictions on both the source and its candidate.
         values = dict(row.hash_context)
+        # OBJECT reads the lookup field on the cloned group, including
+        # quests and encounters whose return identity uses a different key.
+        if row.object_id is not None:
+            values["objectID"] = row.object_id
         if row.object_difficulty is not None:
             values["difficultyID"] = row.object_difficulty
         context = "".join(

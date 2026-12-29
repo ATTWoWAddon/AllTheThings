@@ -262,14 +262,14 @@ local importsItemCosts = {
 	CreateMount = modernCompanions,
 	CreateSpecies = modernCompanions,
 }
+-- COST and OBJECT are independent Fillers. An item with an objectID can
+-- both buy something and supply a separate provider lookup on the same Fill.
 local function purchases(o)
 	local matches
 	if o.itemID and (itemClass[o.__factory] or importsItemCosts[o.__factory]) then
 		matches = findCost(o)
 	elseif o.__key == "currencyID" then
 		matches = indexed.currencyIDAsCost[o.currencyID]
-	elseif o.__key == "objectID" then
-		matches = indexed.objectID[o.objectID]
 	elseif o.__key == "spellID" or o.__key == "recipeID" then
 		matches = indexed.spellIDAsCost[o[o.__key]]
 	end
@@ -422,10 +422,77 @@ runtime.sameObjectChild = function(left, right)
 	return hash and hash == knownHash(right)
 end
 
+-- OBJECT reads group.objectID regardless of its primary key. Encounter
+-- 1626, for example, selects the value by faction after construction.
+-- Keep it separate from identity. An unusable key leaves a gap.
+local function objectLookup(o)
+	local id = o.objectID
+	if not id then
+		return "-"
+	end
+	if type(id) ~= "number" or id % 1 ~= 0 or id <= 0 then
+		return "?"
+	end
+	return id
+end
+
+-- COST can remove a direct objective which would otherwise hide the
+-- candidate. Recheck the children retained for this payer (via).
+local function emitObject(o, index, id, via, objectives)
+	local matches = indexed.objectID[id]
+	if not matches then
+		return
+	end
+	local children = o.g
+	if objectives and children then
+		children = {}
+		for _, child in ipairs(o.g) do
+			local objective = rawget(child, "objectiveID")
+			if not objective or objectives[objective] then
+				children[#children + 1] = child
+			end
+		end
+	end
+	local existing, copied
+	local checkChildren = children and #children > 0
+	if checkChildren then
+		existing, copied = childHashes({ g = children })
+	end
+	for _, link in ipairs(matches) do
+		local target = rows[link[1]]
+		-- Exclude the object itself, including copies indexed by their
+		-- own provider. Keep pre-existing g edges independently.
+		if target.objectID ~= id then
+			local status = "open"
+			if checkChildren then
+				local hash = knownHash(target)
+				if not hash or not existing or not copied or existing[hash] ~= copied[hash] then
+					status = "unknown"
+				elseif existing[hash] then
+					status = "present"
+				end
+			end
+			if status ~= "present" then
+				h.emit(
+					"R",
+					index,
+					target.__serial,
+					"providers.object",
+					objectDifficulty(o),
+					objectDifficulty(target),
+					status,
+					via or "-"
+				)
+			end
+		end
+	end
+end
+
 -- Generated occurrences (N) are entries. A resolver-created header, pruned
 -- clone or filled result (D) exists only below its particular query owner.
 local function emit(o, index, owner)
 	local key = o.key
+	local objectID = objectLookup(o)
 	local field = ownerFields[key]
 	local qualifier = ""
 	if field then
@@ -456,9 +523,13 @@ local function emit(o, index, owner)
 		"\t",
 		o.extraID or 0,
 		"\t",
-		o.rank or 0,
+		-- Lua zero is truthy. CreateHash appends ".0" for an explicit
+		-- rank of zero, so only a missing rank uses the "-" sentinel.
+		o.rank or "-",
 		"\t",
 		key ~= "itemID" and o.itemID or 0,
+		"\t",
+		key == "objectID" and objectID ~= "?" and "-" or objectID,
 		"\t",
 		owner and (o.__serial or 0) or o.__factory,
 		"\t",
@@ -470,49 +541,31 @@ local function emit(o, index, owner)
 	if owner and o.skipFill == 2 then
 		return
 	end
-	local matches = purchases(o)
-	local existing, copied
-	local checkChildren = key == "objectID" and matches and o.g and #o.g > 0
-	if checkChildren then
-		existing, copied = childHashes(o)
+	if type(objectID) == "number" then
+		emitObject(o, index, objectID)
 	end
-	for _, link in ipairs(matches or {}) do
+	local selections
+	for _, link in ipairs(purchases(o) or {}) do
 		local target = rows[link[1]]
 		-- COST groups raw objective hits by parent. Preserve each index so
 		-- this entry can filter the quest's children without changing the
-		-- original quest. OBJECT always receives the provider itself.
+		-- original quest. OBJECT above always receives the provider itself.
 		local parent = rawget(target, "parent")
-		if key == "objectID" then
-			-- The real filler excludes the object itself, including copies
-			-- indexed by their own provider, before comparing difficulties.
-			if target.objectID ~= o.objectID then
-				local status = "open"
-				if checkChildren then
-					local hash = knownHash(target)
-					if not hash or not existing or not copied or existing[hash] ~= copied[hash] then
-						status = "unknown"
-					elseif existing[hash] then
-						status = "present"
-					end
-				end
-				-- The original g edge is emitted independently. A present
-				-- candidate must never become an additional dynamic step.
-				if status ~= "present" then
-					h.emit(
-						"R",
-						index,
-						target.__serial,
-						"providers.object",
-						objectDifficulty(o),
-						objectDifficulty(target),
-						status
-					)
-				end
-			end
-		elseif rawget(target, "objectiveID") and parent and rawget(parent, "questID") then
+		if rawget(target, "objectiveID") and parent and rawget(parent, "questID") then
 			h.emit("O", index, parent.__serial, link[2], target.objectiveID)
+			if parent.objectID and indexed.objectID[objectLookup(parent)] then
+				selections = selections or {}
+				local ids = selections[parent] or {}
+				selections[parent] = ids
+				ids[target.objectiveID] = true
+			end
 		else
 			h.emit("R", index, target.__serial, link[2])
+		end
+	end
+	if selections then
+		for parent, ids in pairs(selections) do
+			emitObject(parent, parent.__serial, parent.objectID, index, ids)
 		end
 	end
 end
