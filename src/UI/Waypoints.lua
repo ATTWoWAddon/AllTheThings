@@ -12,6 +12,7 @@ local IsRetrieving = app.Modules.RetrievingData.IsRetrieving;
 local ResolveSymbolicLink = app.ResolveSymbolicLink;
 local SearchForField = app.SearchForField
 local SearchForObject = app.SearchForObject;
+local CollectedByAnyCharacter = app.CollectionState.CollectedByAnyCharacter;
 local WaypointRunner = app.CreateRunner("waypoint");
 WaypointRunner.SetPerFrameDefault(5)
 local __TomTomWaypointCache = setmetatable({}, app.MetaTable.AutoTableOfTablesOfTables);
@@ -60,6 +61,21 @@ local function PlotBestWaypoint()
 		C_Map.SetUserWaypoint(mapPoint)
 		C_SuperTrack.SetSuperTrackedUserWaypoint(true)
 	end
+end
+-- Whether a plotted Thing no longer needs visiting: collected, saved (completed), or all of its content done.
+-- A Thing with a quest (e.g. a profession treasure) still counts as open when only another character completed it:
+-- the current character can loot it too.
+-- Anything without progress to check (e.g. a vendor with nothing left listed) keeps its waypoint.
+local function IsThingDone(o)
+	if o.collectible then
+		local collected = o.collected;
+		if collected == CollectedByAnyCharacter and o.questID then return o.saved and true or false end
+		return collected and true or false;
+	end
+	if o.trackable then return o.saved and true or false end
+	local total = o.total;
+	if total and total > 0 then return (o.progress or 0) >= total end
+	return false;
 end
 local function PlotCachedCoords()
 	if TomTom then
@@ -127,10 +143,14 @@ local function PlotCachedCoords()
 						-- app.PrintDebug("plot.title",first.text,app.WOWAPI.issecretvalue(first.text))
 						-- The Things plotted at this spot (not their NPC/Object roots), so the waypoint can be removed once
 						-- they are all done; saved with the waypoint like sourcePath, so it works after a reload too
-						local thingPaths;
+						-- When they were all done before plotting (e.g. shown by Debug Mode), the player wants to go there anyway:
+						-- without paths the waypoint stays until TomTom or the player removes it
+						local thingPaths, anyOpen;
 						for _,group in pairs(datas) do
 							thingPaths = (thingPaths and (thingPaths .. ";") or "") .. app.GenerateSourceHash(group);
+							anyOpen = anyOpen or not IsThingDone(group);
 						end
+						if not anyOpen then thingPaths = nil; end
 						local isSecret = app.WOWAPI.issecretvalue(first.text)
 						TomTom:AddWaypoint(mapID, xnormal, y / 1000, {
 							from = "ATT",
@@ -409,15 +429,6 @@ local function ResolveSourcePaths(sourceString)
 		end
 	end
 	return groups;
-end
--- Whether a plotted Thing no longer needs visiting: collected, saved (completed), or all of its content done.
--- Anything without progress to check (e.g. a vendor with nothing left listed) keeps its waypoint.
-local function IsThingDone(o)
-	if o.collectible then return o.collected and true or false end
-	if o.trackable then return o.saved and true or false end
-	local total = o.total;
-	if total and total > 0 then return (o.progress or 0) >= total end
-	return false;
 end
 app.AddEventHandler("OnReady", function()
 	local tomTom = TomTom;

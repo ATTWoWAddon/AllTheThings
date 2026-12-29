@@ -185,7 +185,7 @@ index.
 | [mini-list-shared-maps.lua](../../tests/mini-list-shared-maps.lua) | The [Mini List](../../src/UI/Windows/Mini%20List.lua) reuses data across floors without hiding another instance on a shared map. |
 | [unbound-item-filter.lua](../../tests/unbound-item-filter.lua) | Turning off the [Ignore BoE/Warbound Item Filters](../../src/Modules/Filter.lua) setting hides other-faction Things in tooltips, also while a [recalculation](../../src/DataHandling.lua) runs. |
 | [contributor-vendor-coords.lua](../../tests/contributor-vendor-coords.lua) | Opening a shop checks the vendor's own position for [contributor reports](../../src/Modules/Contributor.lua), also when it is sourced in several places. |
-| [waypoint-source-paths.lua](../../tests/waypoint-source-paths.lua) | Saved [TomTom waypoints](../../src/UI/Waypoints.lua) turn back into their Things, also when the path is no longer in the database. |
+| [waypoint-source-paths.lua](../../tests/waypoint-source-paths.lua) | Saved [TomTom waypoints](../../src/UI/Waypoints.lua) turn back into their Things, also when the path is no longer in the database. Waypoints are only removed once this character is done there. |
 | [shortcuts.lua](../../tests/shortcuts.lua) | The [main window](../../src/UI/Windows/Prime.lua) adds, removes, and rebuilds shortcuts, preserving the collapsed state of the list. |
 
 ### APIs and addon loading
