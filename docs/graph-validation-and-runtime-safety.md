@@ -41,10 +41,17 @@ and proven blockages return a nonzero status. A self-link with
 a valid alternative is a warning. Missing or conflicting data
 requires review.
 
-The shared root, the optional `baseconfig` when supplied, and the selected
-`config` must each load as a JSON object. An empty argument, missing file
-or failed parse stops the check before analysis with a nonzero exit.
-Confirm the flavor and phase in the `Quest prerequisites` summary.
+The shared root, any supplied `baseconfig`, the selected `config` and
+each JSON source file in `json-directories` must contain one complete
+object per file. Trailing commas are allowed. A second object, stray text
+or a missing separator fails the check.
+
+An empty configuration argument, a missing required file or an error
+during loading or processing stops the standalone check before graph
+analysis. Even with `IGNORE_ERRORS`, it returns nonzero and writes no new
+snapshot. A missing quest reference in successfully loaded data still
+goes to review. Confirm the flavor and phase in the `Quest prerequisites`
+summary.
 
 Add `debug-nolog` to save `prerequisites.json` and `prerequisites.md`
 under `.contrib/Debugging/Graph/<dbRootFolder>/`. For Retail the
@@ -179,9 +186,12 @@ from the cause. An impossible threshold can occur in an acyclic graph.
 From the repository root on Windows, run the [Parser suite](../.contrib/src/Parser/tests/QuestPrerequisites.Tests.ps1).
 It uses synthetic records and compares all 64,000 three-quest graphs,
 thresholds and breadcrumb combinations with explicit completion orders.
+The [CLI suite](../.contrib/src/Parser/tests/QuestPrerequisites.Cli.Tests.ps1)
+checks the exit status, selected flavor and debug output in fresh processes.
 
 ```powershell
 .\.contrib\src\Parser\tests\QuestPrerequisites.Tests.ps1 -ParserPath .\.contrib\.tools\Parser.exe
+.\.contrib\src\Parser\tests\QuestPrerequisites.Cli.Tests.ps1 -ParserPath .\.contrib\.tools\Parser.exe
 ```
 
 | Fixture | Expected result |
@@ -343,6 +353,12 @@ python3 -m unittest discover -s .contrib/src/FillGraph/tests
   matching objectives to COST and use the [objective hash](../src/Classes/Quests.lua)
   with both quest ID and index. An objective without a known owner keeps
   its own occurrence. A walk through it cannot certify a stop.
+- An [achievement criterion](../src/Classes/Achievement.lua) gets its
+  achievement from `achID` or its parent. Projection and replay keep both
+  IDs, even on a detached copy. For example, `criteriaID:1:achievementID:21`
+  and `criteriaID:1:achievementID:22` have distinct [hashes](../src/Classes/base.lua).
+  If the owner is unknown, only the occurrence is available. A cycle
+  that depends on this identity stays `UNKNOWN`.
 - The default also runs [Symlink.lua](../src/Modules/Symlink.lua) against the
   occurrence index, starting each query with a cold cache. Follow the final
   results after commands such as `pop`, `where`, `sub`, `prune` and `groupfill`.
@@ -457,7 +473,7 @@ reviewed baseline. One example path can hide a new route.
 
 | Concept | Use |
 | --- | --- |
-| Node identity | Compare `(type, ID, required variant)` on the current branch. Qualify objectives by quest and index, or tracked NPC locations by NPC and quest. |
+| Node identity | Compare `(type, ID, required variant)` on the current branch. Include the quest for objectives, the achievement for criteria and the NPC and quest for tracked NPC locations. |
 | Edge type | Explain how the row was reached. `Cost` and `Reward` never change the identity of a returning item. |
 | Expansion state | Combine identity, operation and relevant context to reuse work. Each waiting row still checks its own ancestors. |
 
@@ -487,6 +503,7 @@ work, peak memory and worst frame time before setting runtime limits.
 | Verified | Remove a required header flag on a test copy | Detect the omission despite hash protection, from above and from a fresh Fill below the header. |
 | Verified | [World Quest reward loading][reward] | Stop while waiting, allow the immediate Fill and stop again before adding rewards. Check each reward separately. |
 | Verified | Two quests each link from objective 1 to the other quest | Visit both objectives. Stop on the fourth step at the original objective. |
+| Verified | Two achievements each link from criterion 1 via a `nomerge` item to the other achievement | Visit both criteria. Both replay modes detect a repeat attachment on step six and report `VIOLATION`. |
 | Verified | An unrelated objective contains the paying item | Exclude that branch from the purchase. Keep it on direct quest entry. |
 | Verified | #2808 Cost and Reward control | An ordinary copy stops at the return. A fresh `nomerge` hash produces `reexpanded`. |
 | Verified | Unmodeled entry | Report incomplete coverage. |

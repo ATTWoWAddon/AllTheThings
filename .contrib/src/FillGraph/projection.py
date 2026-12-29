@@ -35,6 +35,14 @@ PURCHASE = {
     "qss": "QuestStarter",
 }
 VARIANTS = ("modID", "bonusID", "extraID", "rank")
+# Headers can have negative or fractional IDs. The Parser also generates
+# negative criterion IDs. An owner or an explicit location is mandatory
+# for the two kinds of local index emitted by project.lua.
+NODE = re.compile(r"[a-zA-Z]+ID:-?\d+(?:\.\d+)?")
+OWNED_NODES = {
+    "objectiveID": re.compile(r"objectiveID:\d+:(?:questID|occurrence):\d+"),
+    "criteriaID": re.compile(r"criteriaID:-?\d+:(?:achievementID|occurrence):\d+"),
+}
 
 
 def lua(root: Path, script: str, *args: str, stdin: str = "") -> list[str]:
@@ -159,14 +167,7 @@ def project(lines: list[str], symbolic: bool) -> Graph:
             or skip not in {"0", "1"}
             or fresh not in {"0", "1"}
             or skip_fill not in {"-", "true", "1", "2"}
-            # Custom headers have negative IDs. Auto headers and class
-            # specializations can have fractional IDs in generated Lua.
-            or not re.fullmatch(
-                r"objectiveID:\d+:(?:questID|occurrence):\d+"
-                if node.startswith("objectiveID:")
-                else r"[a-zA-Z]+ID:-?\d+(?:\.\d+)?",
-                node,
-            )
+            or not OWNED_NODES.get(node.partition(":")[0], NODE).fullmatch(node)
             or (kind == "N" and not re.fullmatch("Create[A-Za-z]+", constructor))
         ):
             raise ValueError(f"Unexpected occurrence: {line}")

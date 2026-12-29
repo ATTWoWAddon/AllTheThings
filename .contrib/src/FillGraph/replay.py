@@ -33,8 +33,8 @@ def walks(model: Graph, indexes: list[int]) -> Iterator[list[int]]:
         if index not in pending:
             continue
         route = loop(model, internal, index)
-        # A nested objective with no explicit or inherited owner has only a
-        # location. It cannot establish an identity-based stop. Uncovered
+        # An objective or criterion with no owner has only a location.
+        # It cannot establish an identity-based stop. Uncovered
         # edges keep this component UNKNOWN without blocking unrelated walks.
         if any(
             ":occurrence:" in model.states[model.steps[i].source].node for i in route

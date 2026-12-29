@@ -28,10 +28,9 @@ namespace ATT
 		// unreadable or a JSON value that cannot define configuration keys.
 		private static object ReadFile(string filepath, bool required)
 		{
-			object data = ToolJson.Data.Deserialize(File.ReadAllText(filepath, Encoding.UTF8));
-			if (required && !(data is IDictionary<string, object>))
-				throw new FormatException("Expected a JSON configuration object.");
-			return data;
+			string json = File.ReadAllText(filepath, Encoding.UTF8);
+			if (!required) return ToolJson.Data.Deserialize(json);
+			return Framework.ReadRequiredJsonObject(json) ?? throw new FormatException("Expected a JSON configuration object.");
 		}
 
 		public CustomConfiguration(string filepath, bool required = false)

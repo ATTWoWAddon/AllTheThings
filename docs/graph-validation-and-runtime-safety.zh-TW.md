@@ -28,7 +28,9 @@
 
 `check-quests` 會載入指定的遊戲版本與開放階段，在 [`DataIntegrityAnalysis`][integrity] 結束後執行完整檢查，接著直接退出。過程中不會在 `db/` 建立目錄，也不會呼叫匯出器。檢查成功回傳零。Parser 失敗、門檻不合法或證實無法滿足的循環都會回傳非零值。自我參照若有可行的替代選項，只會警告。缺漏或衝突的資料留給維護者確認。
 
-共用根設定、指定的 `baseconfig`（若有）和選用的 `config` 都必須能讀成 JSON 物件。參數值空白、檔案不存在或解析失敗時，檢查器會在分析前停止並回傳非零值。可從 `Quest prerequisites` 摘要確認實際檢查的版本與階段。
+共用根設定、指定的 `baseconfig`（若有）、選用的 `config` 和 `json-directories` 下的每個 JSON 來源檔都必須各包含一個完整的 JSON 物件。允許尾逗號。若有第二個物件、物件後多出其他文字或欄位間缺少逗號，檢查就會失敗。
+
+設定參數值空白、缺少必要檔案或載入及處理資料時發生錯誤，獨立檢查會在分析關聯圖前停止。即使有 `IGNORE_ERRORS`，仍會回傳非零值，也不會建立新快照。若資料已成功載入，但其中引用的任務查無定義，仍列為待確認。可從 `Quest prerequisites` 摘要確認實際檢查的版本與階段。
 
 加上 `debug-nolog` 時，會在 `.contrib/Debugging/Graph/<dbRootFolder>/` 寫出 `prerequisites.json` 和 `prerequisites.md`。Retail 的子目錄是 `Standard`。未啟用除錯時，檢查器只在主控台顯示結果，不寫出圖檔或報告。
 
@@ -98,9 +100,11 @@ Parser 會把 [`sourceQuestNumRequired` 轉成 `sqreq`][threshold]。令 `N` 為
 ### 回歸測試
 
 在 Windows 上從專案根目錄執行[這組 Parser 測試](../.contrib/src/Parser/tests/QuestPrerequisites.Tests.ps1)。測試使用合成資料，涵蓋三個任務之間所有連線、合法門檻與麵包屑設定共 64,000 種組合，並逐一嘗試完成順序來驗算結果。
+[命令列測試](../.contrib/src/Parser/tests/QuestPrerequisites.Cli.Tests.ps1)則以獨立程序確認結束碼、實際選用的版本與除錯輸出。
 
 ```powershell
 .\.contrib\src\Parser\tests\QuestPrerequisites.Tests.ps1 -ParserPath .\.contrib\.tools\Parser.exe
+.\.contrib\src\Parser\tests\QuestPrerequisites.Cli.Tests.ps1 -ParserPath .\.contrib\.tools\Parser.exe
 ```
 
 | 測例 | 預期結果 |
@@ -202,6 +206,7 @@ python3 -m unittest discover -s .contrib/src/FillGraph/tests
 - `--guards-only` 不載入 DB，直接檢查建構後的標題、從標題下方另開的 Fill、彈出視窗副本及獎勵回呼。測試在暫存副本移除必要旗標時，即使其他防護能擋住循環，也必須抓到遺漏。[已知位置](../.contrib/src/FillGraph/reviewed.txt) 變動時，先確認模型與測試，再更新清單。
 - `--cost-only` 讀取生成 DB 的可見分類。每筆出現位置都是獨立入口。坐騎、寵物、玩具、配方或角色解鎖即使有 `itemID` 也保留原類型。只有模型涵蓋 `costCollectibles` 的類別能提供購買清單。沿用 ATT 的花費索引和物品變體規則，追蹤子列、獎勵、購買、提供者及任務起始物品（`qs`、`qss`）。遇到未知建構函式就中止該次建圖。
 - 購買入口命中任務目標時，[COST](../src/Modules/Costs.lua) 只保留命中的目標與一般子列。副本以 `matchedObjectives` 記錄篩選結果，任務本身的識別維持不變。例如從物品 4239 進入任務 1582，只看到目標 1 和配方 8322。直接開啟任務仍能看到三個目標。重播時會將命中的目標交給 COST，並用任務 ID 與目標索引計算[目標雜湊](../src/Classes/Quests.lua)。無法確認所屬任務時，只保留該目標的出現位置。經過它的路徑無法證明循環已停止。
+- [成就條件](../src/Classes/Achievement.lua)從 `achID` 或父列取得所屬成就。投影和重播都會保留條件與成就兩個 ID，脫離父列的副本也一樣。例如 `criteriaID:1:achievementID:21` 與 `criteriaID:1:achievementID:22` 的[雜湊](../src/Classes/base.lua)不同。無法確認所屬成就時，只保留出現位置，依賴這個識別的循環維持 `UNKNOWN`。
 - 預設會在出現位置索引上執行 [Symlink.lua](../src/Modules/Symlink.lua)，每筆查詢都從空快取開始。採用 `pop`、`where`、`sub`、`prune`、`groupfill` 等指令執行後的最終結果。新建的標題或修改過的副本只屬於該筆查詢。反向引用由獨立的彈出視窗入口建立，副本會移除子列。預設使用 Standard 聯盟，`--all` 會跑所有版本的兩個陣營。
 - 可選用 `--retail-items` 指定對應版本的 Wago Item CSV。只有 Retail 會用 `InventoryType` 欄位處理 `invtype`。獨立的 `direct-cost-sym-items` 報告記錄檔名、筆數與 SHA-256。缺少資料列、無法呼叫 API、查無目標、解析超限都會列為未解析。正常篩選後結果為空則算已解析。
 
@@ -275,7 +280,7 @@ flowchart LR
 
 | 概念 | 用途 |
 | --- | --- |
-| 節點識別（Node Identity） | 在目前分支比對「類型、ID、必要的變體」。任務目標用任務與索引區分，個別追蹤的 NPC 地點用 NPC 與任務區分。 |
+| 節點識別（Node Identity） | 在目前分支比對「類型、ID、必要的變體」。任務目標要包含所屬任務，成就條件要包含所屬成就，個別追蹤的 NPC 地點用 NPC 與任務區分。 |
 | 邊的類型（Edge Type） | 說明這一列從哪裡來。經過 `Cost`、`Reward` 回到同一物品時，物品的識別不變。 |
 | 展開狀態（Expansion State） | 結合識別、操作及相關條件來共用工作。每個等待結果的列仍須檢查各自的祖先。 |
 
@@ -292,6 +297,7 @@ flowchart LR
 | 已驗證 | 在測試副本移除必要的標題旗標 | 即使雜湊防護生效也能抓到遺漏。分別測試從上層走入及從標題下方另開 Fill。 |
 | 已驗證 | [世界任務載入獎勵][reward] | 等待時停止，允許一次立即 Fill，加入獎勵前再次停止。各獎勵另行檢查。 |
 | 已驗證 | 兩個任務的目標 1 各自連向另一個任務 | 兩個目標都能走到。第四步回到原始目標時停止。 |
+| 已驗證 | 兩個成就的條件 1 各自透過 `nomerge` 物品連向另一個成就 | 兩個條件都能走到。兩種重播模式都在第六步偵測到重複掛接，回報 `VIOLATION`。 |
 | 已驗證 | 無關目標包含支付用的物品 | 從購買入口排除該分支。直接開啟任務時保留。 |
 | 已驗證 | #2808 花費與獎勵對照組 | 一般副本回到原點時停止。全新 `nomerge` 雜湊會出現 `reexpanded`。 |
 | 已驗證 | 尚未建模的入口 | 回報覆蓋範圍不完整。 |

@@ -257,17 +257,21 @@ local function purchases(o)
 	return matches
 end
 
+-- ATT hashes these indices within an owner. A detached symbolic copy can
+-- recover the owner from the original occurrence. Without either source,
+-- keep its location so a replay cannot infer a return from the index alone.
+local ownerFields = { objectiveID = "questID", criteriaID = "achievementID" }
+
 -- Generated occurrences (N) are entries. A resolver-created header, pruned
 -- clone or filled result (D) exists only below its particular query owner.
 local function emit(o, index, owner)
 	local key = o.key
-	-- An objective index is local to its quest. A detached symbolic copy
-	-- can still refer to its original occurrence after losing its parent.
+	local field = ownerFields[key]
 	local qualifier = ""
-	if key == "objectiveID" then
+	if field then
 		local base = rows[o.__serial]
-		local quest = o.questID or (base and base.questID)
-		qualifier = quest and ":questID:" .. quest or ":occurrence:" .. index
+		local id = o[field] or (base and base[field])
+		qualifier = id and id ~= 0 and ":" .. field .. ":" .. id or ":occurrence:" .. index
 	end
 	io.write(
 		owner and "D\t" or "N\t",

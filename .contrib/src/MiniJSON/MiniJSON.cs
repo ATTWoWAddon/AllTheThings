@@ -29,8 +29,10 @@
 using System;
 using System.Collections;
 using System.Collections.Generic;
+using System.Globalization;
 using System.IO;
 using System.Text;
+using System.Text.RegularExpressions;
 
 namespace MiniJSON
 {
@@ -92,6 +94,22 @@ namespace MiniJSON
             return Parser.Parse(json);
         }
 
+        // ATT's standalone checks require one complete document. Keep the
+        // legacy Deserialize entry point permissive for the other tools.
+        internal static object DeserializeDocument(string json)
+        {
+            if (json == null) return null;
+            try
+            {
+                return Parser.Parse(json, true);
+            }
+            catch (FormatException)
+            {
+                // Match the other backends. The caller reports the input file.
+                return null;
+            }
+        }
+
         sealed class Parser : IDisposable
         {
             const string WORD_BREAK = "{}[],:\"";
@@ -118,17 +136,26 @@ namespace MiniJSON
             };
 
             StringReader json;
+            readonly bool requireDocument;
 
-            Parser(string jsonString)
+            Parser(string jsonString, bool requireDocument)
             {
                 json = new StringReader(jsonString);
+                this.requireDocument = requireDocument;
             }
 
-            public static object Parse(string jsonString)
+            public static object Parse(string jsonString, bool requireDocument = false)
             {
-                using (var instance = new Parser(jsonString))
+                using (var instance = new Parser(jsonString, requireDocument))
                 {
-                    return instance.ParseValue();
+                    object value = instance.ParseValue();
+                    if (requireDocument)
+                    {
+                        // NextToken returns NONE for both garbage and EOF.
+                        instance.EatWhitespace();
+                        if (instance.json.Peek() != -1) return null;
+                    }
+                    return value;
                 }
             }
 
@@ -136,6 +163,24 @@ namespace MiniJSON
             {
                 json.Dispose();
                 json = null;
+            }
+
+            // In document mode each entry after the first needs a comma.
+            // ATT configuration files also allow one comma before the close.
+            TOKEN NextEntry(TOKEN close, bool hasEntries)
+            {
+                TOKEN token = NextToken;
+                if (!requireDocument || token == close) return token;
+                if (hasEntries)
+                {
+                    if (token != TOKEN.COMMA) throw new FormatException();
+                    token = NextToken;
+                    if (token == close) return token;
+                }
+                if (token == TOKEN.COMMA || token == TOKEN.NONE ||
+                    (close == TOKEN.CURLY_CLOSE && token != TOKEN.STRING))
+                    throw new FormatException();
+                return token;
             }
 
             Dictionary<string, object> ParseObject()
@@ -148,7 +193,7 @@ namespace MiniJSON
                 // {
                 while (true)
                 {
-                    switch (NextToken)
+                    switch (NextEntry(TOKEN.CURLY_CLOSE, table.Count != 0))
                     {
                         case TOKEN.NONE:
                             return null;
@@ -167,6 +212,7 @@ namespace MiniJSON
                             // :
                             if (NextToken != TOKEN.COLON)
                             {
+                                if (requireDocument) throw new FormatException();
                                 return null;
                             }
                             // ditch the colon
@@ -190,7 +236,7 @@ namespace MiniJSON
                 var parsing = true;
                 while (parsing)
                 {
-                    TOKEN nextToken = NextToken;
+                    TOKEN nextToken = NextEntry(TOKEN.SQUARED_CLOSE, array.Count != 0);
 
                     switch (nextToken)
                     {
@@ -237,6 +283,8 @@ namespace MiniJSON
                     case TOKEN.NULL:
                         return null;
                     default:
+                        // A missing value is different from a literal null.
+                        if (requireDocument) throw new FormatException();
                         return null;
                 }
             }
@@ -255,6 +303,7 @@ namespace MiniJSON
 
                     if (json.Peek() == -1)
                     {
+                        if (requireDocument) throw new FormatException();
                         parsing = false;
                         break;
                     }
@@ -268,6 +317,7 @@ namespace MiniJSON
                         case '\\':
                             if (json.Peek() == -1)
                             {
+                                if (requireDocument) throw new FormatException();
                                 parsing = false;
                                 break;
                             }
@@ -300,14 +350,20 @@ namespace MiniJSON
 
                                     for (int i = 0; i < 4; i++)
                                     {
+                                        if (requireDocument && (json.Peek() == -1 || !Uri.IsHexDigit(PeekChar)))
+                                            throw new FormatException();
                                         hex[i] = NextChar;
                                     }
 
                                     s.Append((char)Convert.ToInt32(new string(hex), 16));
                                     break;
+                                default:
+                                    if (requireDocument) throw new FormatException();
+                                    break;
                             }
                             break;
                         default:
+                            if (requireDocument && c < ' ') throw new FormatException();
                             s.Append(c);
                             break;
                     }
@@ -319,6 +375,22 @@ namespace MiniJSON
             object ParseNumber()
             {
                 string number = NextWord;
+
+                if (requireDocument)
+                {
+                    // NextWord can consume adjacent values such as "1true".
+                    // Reject the entire token instead of returning TryParse's
+                    // default zero. Preserve integer IDs and JSON's decimal point.
+                    if (!Regex.IsMatch(number, @"\A-?(?:0|[1-9][0-9]*)(?:\.[0-9]+)?(?:[eE][+-]?[0-9]+)?\z"))
+                        throw new FormatException();
+                    long integer;
+                    if (Int64.TryParse(number, NumberStyles.AllowLeadingSign, CultureInfo.InvariantCulture, out integer))
+                        return integer;
+                    double value;
+                    if (!Double.TryParse(number, NumberStyles.Float, CultureInfo.InvariantCulture, out value) || Double.IsInfinity(value))
+                        throw new FormatException();
+                    return value;
+                }
 
                 if (number.IndexOf('.') == -1)
                 {
@@ -334,6 +406,9 @@ namespace MiniJSON
 
             void EatWhitespace()
             {
+                // Document mode checks for a suffix even immediately at EOF.
+                // Avoid converting -1 to a char without changing the legacy reader.
+                if (requireDocument && json.Peek() == -1) return;
                 while (Char.IsWhiteSpace(PeekChar))
                 {
                     json.Read();

@@ -67,6 +67,66 @@ def inspect_fixture(model: Graph) -> Report:
 
 
 class SymlinkTests(unittest.TestCase):
+    def test_criteria_replay_distinguishes_achievements(self) -> None:
+        """The second criterion 1 is new. A fresh item hash permits one extra attachment."""
+        g = fixture("""
+local function achievement(id, item, other)
+    a.CreateAchievement(id,{g={a.CreateAchievementCriteria(1,{g={
+        i(item,{nomerge=true,sym={{"select","achievementID",other},{"where","key","achievementID"}}})
+    }})}})
+end
+achievement(21,5,22)
+achievement(22,6,21)
+""")
+        report = inspect_fixture(g)
+        (finding,) = report["findings"]
+        self.assertEqual(report["manualCut"], "GAP")
+        self.assertEqual(finding["cycleSafety"], "VIOLATION")
+        self.assertEqual(report["decision"], "VIOLATION")
+        self.assertTrue(finding["walks"])
+        for walk in finding["walks"]:
+            for mode in ("direct", "fifo"):
+                self.assertEqual(walk[mode], {"status": "reexpanded", "steps": 6})
+        self.assertEqual(read_model(report), g)
+        for owner in (21, 22):
+            self.assertIn(f"criteriaID:1:achievementID:{owner}", report["nodes"])
+
+    def test_criteria_owner_survives_pruning(self) -> None:
+        """An explicit achID wins. A detached symbolic copy keeps the original owner."""
+        g = fixture("""
+a.CreateAchievement(30,{g={a.CreateAchievementCriteria(1,{achID=40,g={i(10)}})}})
+a.CreateGuildAchievement(31,{g={a.CreateGuildAchievementCriteria(-2)}})
+i(9,{sym={{"partial_achievement",40},{"prune","g","parent","achID","achievementID"}}})
+""")
+        original = "criteriaID:1:achievementID:40"
+        self.assertEqual(linked(g, "achievementID:30", "Contains"), [original])
+        self.assertEqual(
+            linked(g, "achievementID:31", "Contains"),
+            ["criteriaID:-2:achievementID:31"],
+        )
+        (copy,) = [e.target for e in g.steps if e.kind == "Symbolic"]
+        self.assertNotIn(copy, g.roots)
+        self.assertEqual(g.states[copy].node, original)
+        self.assertFalse(any(e.source == copy for e in g.steps))
+        self.assertEqual(read_model(dump(g, analyze(g))), g)
+
+    def test_criteria_without_owner_cannot_prove_a_stop(self) -> None:
+        """Unowned criteria keep distinct locations without implying a shared identity."""
+        g = fixture("""
+n(99,{g={a.CreateAchievementCriteria(1,{sym={{"select","npcID",99}}})}})
+n(98,{g={a.CreateAchievementCriteria(1)}})
+""")
+        report = inspect_fixture(g)
+        self.assertEqual(report["cycleSafety"], "UNKNOWN")
+        self.assertEqual(report["decision"], "UNKNOWN")
+        self.assertEqual(report["replay"]["walks"], 0)
+        self.assertEqual(len(report["replay"]["missed"]["direct"]), 2)
+        owners = [
+            n for n in report["nodes"] if n.startswith("criteriaID:1:occurrence:")
+        ]
+        self.assertEqual(len(owners), 2)
+        self.assertIn("A criterion lacks an achievement ID", markdown(report))
+
     def test_objective_cost_keeps_only_matching_children(self) -> None:
         """Buying 1582 with 4239 keeps objective 1 and the recipe. Direct entry keeps all."""
         g = fixture("""
@@ -251,7 +311,9 @@ i(2,{sym={{"select","modItemID",71.005}}})
 i(3,{cost={{"i",70,1},{"i",71,1}}})
 """)
         self.assertFalse(g.unresolved)
-        self.assertEqual(linked(g, "itemID:1"), ["artifactID:5", "criteriaID:50"])
+        self.assertEqual(
+            linked(g, "itemID:1"), ["artifactID:5", "criteriaID:50:achievementID:40"]
+        )
         self.assertEqual(linked(g, "itemID:2"), ["artifactID:5"])
         self.assertFalse(any(e.kind == "Cost" for e in g.steps))
         body = """
@@ -423,7 +485,7 @@ i(3,{sym={{"partial_achievement",41}}})
 i(4,{providers={{"s",20}}})
 """)
         self.assertEqual(linked(g, "itemID:1"), ["mountID:30", "recipeID:20"])
-        self.assertEqual(linked(g, "itemID:2"), ["criteriaID:50"])
+        self.assertEqual(linked(g, "itemID:2"), ["criteriaID:50:achievementID:40"])
         self.assertEqual(linked(g, "recipeID:20", "Provider"), ["itemID:4"])
         self.assertEqual([r["target"] for r in g.unresolved], ["achievementID:41"])
 

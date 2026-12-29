@@ -344,10 +344,17 @@ def markdown(report: Report) -> str:
                 f"- Component {i} · "
                 + ", ".join(f"`{node}`" for node in labels_for_group[:5])
             )
-            if any(":occurrence:" in states[key]["node"] for key in members):
-                lines.append(
-                    "  An objective lacks a quest ID. Its index alone cannot prove a return."
-                )
+            # A location keeps unowned rows distinct but cannot prove identity.
+            for kind, reason in (
+                ("objectiveID", "An objective lacks a quest ID"),
+                ("criteriaID", "A criterion lacks an achievement ID"),
+            ):
+                if any(
+                    states[key]["node"].startswith(kind + ":")
+                    and ":occurrence:" in states[key]["node"]
+                    for key in members
+                ):
+                    lines.append(f"  {reason}. Its index alone cannot prove a return.")
         if replay["counts"]["direct"].get("filtered-by-cost-hash") or replay["counts"][
             "fifo"
         ].get("filtered-by-cost-hash"):

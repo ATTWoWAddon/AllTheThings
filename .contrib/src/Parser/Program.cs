@@ -12,10 +12,14 @@ namespace ATT
 {
 	class Program
 	{
+		// IGNORE_ERRORS lets normal exports continue. The standalone checker
+		// must see failures at every stage, including early ErrorCode returns.
+		private static bool checkQuestsOnly;
 		private static bool _Errored;
 		private static bool Errored
 		{
-			get => !Framework.PreProcessorTags.Contains("IGNORE_ERRORS") && (_Errored || Framework.IsErrored);
+			get => (_Errored || Framework.IsErrored) &&
+				(checkQuestsOnly || !Framework.PreProcessorTags.Contains("IGNORE_ERRORS"));
 			set
 			{
 				_Errored = value;
@@ -325,10 +329,6 @@ namespace ATT
 			Framework.DebugMode = true;
 #endif
 
-			// The standalone check follows the same loading and integrity passes, then
-			// exits before export. It must not create a DB folder or write a log there.
-			bool checkQuestsOnly = false;
-
 			// Parser Config Initialization
 			try
 			{
@@ -407,6 +407,8 @@ namespace ATT
 				}
 
 				Framework.ApplyConfigSettings();
+				// The first load resets errors for interactive retries.
+				if (checkQuestsOnly && Errored) return -1;
 			}
 			catch (FormatException configException)
 			{
@@ -422,6 +424,7 @@ namespace ATT
 			string addonRootFolder = Framework.Config["root-addon"] ?? "../..";
 			string dbRootFolder = Framework.Config["db-relative"] ?? Framework.GetBaseDBRootFolder();
 
+			// A standalone check must not create a DB folder or write a log there.
 			DirectoryInfo outputFolder = null;
 			if (!checkQuestsOnly)
 			{
@@ -456,6 +459,8 @@ namespace ATT
 					if (Errored)
 					{
 						Trace.WriteLine("Please fix the formatting of the above Invalid JSON file(s)");
+						// The Wago pass clears this flag. Never analyze a partial load.
+						if (checkQuestsOnly) return -1;
 						Framework.WaitForUser();
 					}
 				}
@@ -483,6 +488,7 @@ namespace ATT
 					if (Errored)
 					{
 						Trace.WriteLine("Please re-download the above Invalid CSV file(s) from wago.tools/db2");
+						if (checkQuestsOnly) return -1;
 						Framework.WaitForUser();
 					}
 
@@ -577,6 +583,11 @@ namespace ATT
 						Framework.WaitForUser("Press any key to close...");
 						throw;
 					}
+				}
+				else if (checkQuestsOnly)
+				{
+					// Report the missing directory before testing any required Lua globals.
+					throw new DirectoryNotFoundException($"Missing shared-data directory: {sharedRootFolder}");
 				}
 
 				// Load the main lua header file and all associated lib files first.
@@ -822,6 +833,9 @@ namespace ATT
 
 				// Now that all of the data and items have been loaded into the Database, let's Process it!
 				Framework.Process();
+				// A processing error makes even a successfully traversed graph
+				// incomplete. Do not publish it as a complete debug snapshot.
+				if (checkQuestsOnly && Errored) return -1;
 
 				// Inspect the final quest records before the error gate or any export.
 				// Existing builds report findings without changing their exit policy.
@@ -1202,8 +1216,9 @@ namespace ATT
 		{
 			Framework.LogDebug($"Json.Load: {fileName}");
 
-			// Load the text and then convert it to a common JSON data format.
-			var data = Framework.ToDictionary(File.ReadAllText(fileName, Encoding.UTF8));
+			// A check must not silently discard a second object or a malformed suffix.
+			string json = File.ReadAllText(fileName, Encoding.UTF8);
+			var data = checkQuestsOnly ? Framework.ReadRequiredJsonObject(json) : Framework.ToDictionary(json);
 			if (data == null)
 			{
 				Trace.WriteLine(fileName + ": Invalid format!");

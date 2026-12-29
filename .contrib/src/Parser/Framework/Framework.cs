@@ -1693,6 +1693,18 @@ namespace ATT
 		}
 		#endregion
 		#region JSON Conversion
+		// Standalone checks need the entire input, including the last delimiter.
+		// MiniJSON's default reader also serves tools that accept a value prefix.
+		// The other backends already check for trailing content.
+		internal static IDictionary<string, object> ReadRequiredJsonObject(string json)
+		{
+#if ATT_USE_MINIJSON
+			return MiniJSON.Json.DeserializeDocument(json) as IDictionary<string, object>;
+#else
+			return ToDictionary(json);
+#endif
+		}
+
 		/// <summary>
 		/// Convert the JSON string to a Dictionary with string,object pairs.
 		/// </summary>
