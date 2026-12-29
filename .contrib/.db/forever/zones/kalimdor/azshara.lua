@@ -1360,30 +1360,6 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 					i(17054),	-- Joonho's Mercy
 				},
 			}),
-			n(6649, {	-- Lady Sesspira
-				isBounty = true,
-				coords = {
-					{ 40.6, 45.6, MAP.AZSHARA },
-					{ 37.2, 49.0, MAP.AZSHARA },
-					{ 37.6, 51.8, MAP.AZSHARA },
-					{ 34.0, 58.6, MAP.AZSHARA },
-					{ 39.6, 55.6, MAP.AZSHARA },
-				},
-			}),
-			n(6647, {	-- Magister Hawkhelm
-				isBounty = true,
-				coords = {
-					{ 56.8, 28.6, MAP.AZSHARA },
-					{ 59.4, 31.4, MAP.AZSHARA },
-				},
-			}),
-			n(6652, {	-- Master Feardred
-				isBounty = true,
-				coords = {
-					{ 61.8, 25.6, MAP.AZSHARA },
-					{ 65.8, 17.6, MAP.AZSHARA },
-				},
-			}),
 			n(6646, {	-- Monnos the Elder
 				coords = {
 					{ 82.0, 18.6, MAP.AZSHARA },
@@ -1401,14 +1377,6 @@ maproot(MAP.KALIMDOR, MAP.AZSHARA, {
 					i(284270, {	-- Ancient Giant's Gaze
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
-				},
-			}),
-			n(13896, {	-- Scalebeard
-				isBounty = true,
-				coords = {
-					{ 55.0, 49.8, MAP.AZSHARA },
-					{ 52.0, 45.6, MAP.AZSHARA },
-					{ 52.2, 49.6, MAP.AZSHARA },
 				},
 			}),
 			n(8660, {	-- The Evalcharr
