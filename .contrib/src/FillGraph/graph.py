@@ -18,6 +18,9 @@ class Row:
     nomerge: bool = False
     skip_fill: str = "-"
     item: int = 0
+    # Only a COST entry through matching objectives restricts the quest's g.
+    # This is expansion context, never part of the quest's node identity.
+    matched_objectives: tuple[int, ...] = ()
 
 
 class Step(NamedTuple):
@@ -75,6 +78,11 @@ class Graph:
                 raise ValueError(f"Non-boolean requirement at {key}")
             if row.required_open and row.required_stop:
                 raise ValueError(f"Contradictory requirements at {key}")
+            if row.matched_objectives and (
+                any(type(i) is not int or i < 1 for i in row.matched_objectives)
+                or tuple(sorted(set(row.matched_objectives))) != row.matched_objectives
+            ):
+                raise ValueError(f"Invalid matched objectives at {key}")
         for edge in self.steps:
             if edge.source not in self.states or edge.target not in self.states:
                 raise ValueError(f"Unknown endpoint in {edge}")

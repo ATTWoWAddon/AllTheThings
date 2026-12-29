@@ -342,7 +342,8 @@ namespace ATT
 					char[] argSplit = new[] { '=' };
 					foreach (var arg in args)
 					{
-						string[] argPieces = arg.Split(argSplit);
+						// Paths may themselves contain an equals sign.
+						string[] argPieces = arg.Split(argSplit, 2);
 						var value = argPieces.SafeIndex(1);
 						switch (argPieces.SafeIndex(0))
 						{
@@ -385,10 +386,13 @@ namespace ATT
 					}
 				}
 
+				// Reject empty arguments even when check-quests came last. The
+				// first data pass resets Framework's errors and would hide them.
+				if (checkQuestsOnly && Framework.IsErrored) return -1;
 				Console.Title = $"ATT Parser: {mainConfig.Replace("../.db/", "").Replace(".config/", "")}";
-				Framework.InitConfigSettings("../.db/shared/.config/root.config");
-				if (!string.IsNullOrWhiteSpace(baseConfig)) Framework.InitConfigSettings(baseConfig);
-				Framework.InitConfigSettings(mainConfig, true);
+				Framework.InitConfigSettings("../.db/shared/.config/root.config", required: checkQuestsOnly);
+				if (baseConfig != null) Framework.InitConfigSettings(baseConfig, required: checkQuestsOnly);
+				Framework.InitConfigSettings(mainConfig, isMainConfig: true, required: checkQuestsOnly);
 #if DEBUG
 				Framework.InitConfigSettings("../.db/shared/.config/debug.config");
 #endif
@@ -407,6 +411,9 @@ namespace ATT
 			catch (FormatException configException)
 			{
 				Trace.WriteLine(configException);
+				// ErrorCode consults the preprocessor tags, which may not even
+				// exist if the first config failed. No check ran in this case.
+				if (checkQuestsOnly) return -1;
 				Framework.WaitForUser("Press any key to close...");
 				return ErrorCode;
 			}

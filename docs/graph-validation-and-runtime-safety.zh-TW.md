@@ -28,6 +28,8 @@
 
 `check-quests` 會載入指定的遊戲版本與開放階段，在 [`DataIntegrityAnalysis`][integrity] 結束後執行完整檢查，接著直接退出。過程中不會在 `db/` 建立目錄，也不會呼叫匯出器。檢查成功回傳零。Parser 失敗、門檻不合法或證實無法滿足的循環都會回傳非零值。自我參照若有可行的替代選項，只會警告。缺漏或衝突的資料留給維護者確認。
 
+共用根設定、指定的 `baseconfig`（若有）和選用的 `config` 都必須能讀成 JSON 物件。參數值空白、檔案不存在或解析失敗時，檢查器會在分析前停止並回傳非零值。可從 `Quest prerequisites` 摘要確認實際檢查的版本與階段。
+
 加上 `debug-nolog` 時，會在 `.contrib/Debugging/Graph/<dbRootFolder>/` 寫出 `prerequisites.json` 和 `prerequisites.md`。Retail 的子目錄是 `Standard`。未啟用除錯時，檢查器只在主控台顯示結果，不寫出圖檔或報告。
 
 **檢查器禁止改寫資料庫。** 來源檔、交給匯出器的解析結果與 `db/` 下的生成檔都要保持原狀。只有正常匯出流程可以寫入資料庫。即使驗證錯誤讓建置中止，也要保留所有關係。
@@ -67,7 +69,9 @@ Parser 會把 [`sourceQuestNumRequired` 轉成 `sqreq`][threshold]。令 `N` 為
 
 `missingReqs` 用於 [ATT 的任務資訊檢查][diagnostic]。它也會考慮完成狀態、目前角色的篩選條件、是否已接取、`locked` 與 [`altcollected`][alternate]。看到 `altQuests` 清單時，還需要替代任務已完成的證據。Lua 查不到任務時不會增加 `missing`，Parser 仍須回報這筆未解析的引用。
 
-檢查器會記錄 `altQuests`、`lockCriteria`、`c` 與 `races` 等可能導致豁免的條件。除非已有確定的陣營篩選或麵包屑豁免，否則只在寬鬆的一遍才計入。檢查器不預設玩家已完成或已接取任務。另一個判斷 [`missingSourceQuests`][tracking] 會依追蹤設定決定是否計入麵包屑。[巢狀任務鏈][chain]還可能加入起始物品的前置條件。首階段的檢查範圍不包含這兩套規則。
+檢查器會記錄 `altQuests`、`lockCriteria`、`c` 與 `races` 等可能導致豁免的條件。Parser 將合併後的鎖定條件存到 `lc`。檢查器優先讀取該陣營覆寫的條件，未覆寫時讀取共用條件。空的鎖定條件會略過，其餘以扁平清單呈現，例如 `lockCriteria=[1,questID,1121]`。
+
+除非已有確定的陣營篩選或麵包屑豁免，否則只在寬鬆的一遍才計入。檢查器不預設玩家已完成或已接取任務。另一個判斷 [`missingSourceQuests`][tracking] 會依追蹤設定決定是否計入麵包屑。[巢狀任務鏈][chain]還可能加入起始物品的前置條件。首階段的檢查範圍不包含這兩套規則。
 
 ## 2. 前置條件能否滿足
 
@@ -121,6 +125,8 @@ Parser 會把 [`sourceQuestNumRequired` 轉成 `sqreq`][threshold]。令 `N` 為
 
 節點鍵包含陣營。`requirements` 記錄門檻 `k`、原始項目數與邊索引。`exempt` 中的 `filtered` 子集代表陣營豁免，其餘為麵包屑。`conditional` 標記可能依角色狀態豁免的項目。可滿足的循環用 `entry` 和 `counted` 說明入口與已計入的項目。阻塞循環的 `deficits` 按 `members` 的順序列出各自尚缺的數量，受牽連的其他任務另列於 `downstream`。
 
+等價規則共用一組求解用的邊。每條規則的 `origins` 保留各個容器、來源欄位 `field`、門檻欄位 `thresholdField`，以及依照從 Parser 收到的順序排列的 `sources`。欄位為 null 表示未設定。共用的 `sourceQuests` 可以搭配部落專屬的 `hqd.sqreq`。若清單是 `[5, 0, 2]`，報告仍保留三個值，只有 2 和 5 會成為邊的終點。
+
 用扁平的節點與邊清單保留共用目標及自我參照。未解析的輸入另外存放。節點、邊、分量成員、分量與檢查結果都採固定排序，遇到相同鍵再依條件和來源位置排序。按此順序選出代表路徑。排序後才編排檔案內從零開始的邊索引。排除時間戳記與本機路徑。
 
 ### 報告範例
@@ -153,8 +159,8 @@ flowchart LR
     {"from":"questID:43:faction:Alliance","type":"Prerequisite","to":"questID:42:faction:Alliance","origin":"ParserDB","field":"sourceQuests","container":"Zones"}
   ],
   "requirements": [
-    {"quest":"questID:42:faction:Alliance","k":1,"container":"Zones","breadcrumb":false,"slots":1,"conditions":"","inputs":[0],"exempt":[],"filtered":[],"conditional":[]},
-    {"quest":"questID:43:faction:Alliance","k":1,"container":"Zones","breadcrumb":false,"slots":1,"conditions":"","inputs":[1],"exempt":[],"filtered":[],"conditional":[]}
+    {"quest":"questID:42:faction:Alliance","k":1,"container":"Zones","breadcrumb":false,"slots":1,"conditions":"","origins":[{"container":"Zones","field":"sourceQuests","thresholdField":null,"sources":[42]}],"inputs":[0],"exempt":[],"filtered":[],"conditional":[]},
+    {"quest":"questID:43:faction:Alliance","k":1,"container":"Zones","breadcrumb":false,"slots":1,"conditions":"","origins":[{"container":"Zones","field":"sourceQuests","thresholdField":null,"sources":[42]}],"inputs":[1],"exempt":[],"filtered":[],"conditional":[]}
   ],
   "unresolved": [],
   "downstream": ["questID:43:faction:Alliance"],
@@ -195,6 +201,7 @@ python3 -m unittest discover -s .contrib/src/FillGraph/tests
 
 - `--guards-only` 不載入 DB，直接檢查建構後的標題、從標題下方另開的 Fill、彈出視窗副本及獎勵回呼。測試在暫存副本移除必要旗標時，即使其他防護能擋住循環，也必須抓到遺漏。[已知位置](../.contrib/src/FillGraph/reviewed.txt) 變動時，先確認模型與測試，再更新清單。
 - `--cost-only` 讀取生成 DB 的可見分類。每筆出現位置都是獨立入口。坐騎、寵物、玩具、配方或角色解鎖即使有 `itemID` 也保留原類型。只有模型涵蓋 `costCollectibles` 的類別能提供購買清單。沿用 ATT 的花費索引和物品變體規則，追蹤子列、獎勵、購買、提供者及任務起始物品（`qs`、`qss`）。遇到未知建構函式就中止該次建圖。
+- 購買入口命中任務目標時，[COST](../src/Modules/Costs.lua) 只保留命中的目標與一般子列。副本以 `matchedObjectives` 記錄篩選結果，任務本身的識別維持不變。例如從物品 4239 進入任務 1582，只看到目標 1 和配方 8322。直接開啟任務仍能看到三個目標。重播時會將命中的目標交給 COST，並用任務 ID 與目標索引計算[目標雜湊](../src/Classes/Quests.lua)。無法確認所屬任務時，只保留該目標的出現位置。經過它的路徑無法證明循環已停止。
 - 預設會在出現位置索引上執行 [Symlink.lua](../src/Modules/Symlink.lua)，每筆查詢都從空快取開始。採用 `pop`、`where`、`sub`、`prune`、`groupfill` 等指令執行後的最終結果。新建的標題或修改過的副本只屬於該筆查詢。反向引用由獨立的彈出視窗入口建立，副本會移除子列。預設使用 Standard 聯盟，`--all` 會跑所有版本的兩個陣營。
 - 可選用 `--retail-items` 指定對應版本的 Wago Item CSV。只有 Retail 會用 `InventoryType` 欄位處理 `invtype`。獨立的 `direct-cost-sym-items` 報告記錄檔名、筆數與 SHA-256。缺少資料列、無法呼叫 API、查無目標、解析超限都會列為未解析。正常篩選後結果為空則算已解析。
 
@@ -210,7 +217,15 @@ python3 -m unittest discover -s .contrib/src/FillGraph/tests
 
 重播使用精簡類別，每次只測一條路徑。複合查詢會把建圖時取得的結果交給 ATT 處理已解析結果的程式碼。隱藏分類、未建模的 Filler、即時角色篩選、跨查詢快取、分支互動與遊戲 API 時序都在範圍外。結束碼採保守判定，即使已知循環全部停止，圖不完整仍不能通過或作為基準。
 
-讀取 DB 時，報告寫到 `.contrib/Debugging/Graph/<database>/` 下的 `fill-<view>-<faction>.json` 與 `.md`。可先看 Markdown 的局部 Mermaid 圖。第 1 版 `fillGraph` JSON 保留建構函式統計、查詢、未解析目標及每條關係兩端的展開狀態。`--model FILE` 只驗證提供的有限模型，不執行 Lua，循環安全性標為 `NOT_REPLAYED`。用 [#2808 範例](../.contrib/src/FillGraph/tests/artifact.json) 會看到缺口。在範例副本將 `reward.skipFull` 設為 true 可切斷循環，擋住 `root` 則違反 `requiredOpen`。
+讀取 DB 時，報告寫到 `.contrib/Debugging/Graph/<database>/` 下的 `fill-<view>-<faction>.json` 與 `.md`。可先看 Markdown 的局部 Mermaid 圖。第 1 版 `fillGraph` JSON 保留建構函式統計、查詢、未解析目標及每條關係兩端的展開狀態。
+
+`--model FILE` 只驗證提供的有限模型，不執行 Lua，循環安全性標為 `NOT_REPLAYED`。請另外執行 [#2808 範例](../.contrib/src/FillGraph/tests/artifact.json)，`--guards-only` 不會讀取它。
+
+```sh
+python3 .contrib/src/FillGraph/check.py --model .contrib/src/FillGraph/tests/artifact.json
+```
+
+預期結果為 `GAP`（結束碼 1）。在範例副本將 `reward.skipFull` 設為 true 可切斷循環，擋住 `root` 則違反 `requiredOpen`。
 
 將人工審核過的完整報告另存，再以相同範圍及選用的 Item 快照加上 `--baseline FILE` 比對每條分量內部邊。查詢變更或資料位置移動可能需要重新審核。
 
@@ -270,16 +285,20 @@ flowchart LR
 
 ### Fill 驗收測試
 
-用 Lua 5.1 分別跑立即執行與排入佇列的測例。決定上限前，先量測建立的列數、排隊工作量、記憶體峰值及最長單幀時間。
+「已驗證」指離線 Lua 5.1 測例的結果。[雜湊對照組](../.contrib/src/FillGraph/tests/test_att.py) 在立即執行和 FIFO 兩種模式都能重現一次額外掛接。單憑這個結果無法推論遊戲內會無限循環。決定執行期上限前，先量測建立的列數、排隊工作量、記憶體峰值及最長單幀時間。
 
-| 測例 | 預期結果 |
-| --- | --- |
-| 在測試副本移除必要的標題旗標 | 即使雜湊防護生效也能抓到遺漏。分別測試從上層走入及從標題下方另開 Fill。 |
-| [世界任務載入獎勵][reward] | 等待時停止，允許一次立即 Fill，加入獎勵前再次停止。各獎勵另行檢查。 |
-| 經由 Cost 與 Reward 走過 `A → B → A`，包含全新的 `nomerge` 副本 | 第一次回到 A 就停止。保留購買項目和回頭的獎勵葉節點。 |
-| 兩條路徑共用子節點或 API 查詢 | 保留兩條合法路徑，只停下形成循環的分支。重建後忽略舊結果。 |
-| 不同變體、重複標題或標題包含自己 | 保留相異的子節點。即使關閉 Parser 檢查，複製與設定上層連結都能終止。 |
-| 很深的鏈、很寬的無環圖或尚未建模的入口 | 額度用完就停止工作並清空佇列。遇到新入口時回報覆蓋範圍不完整。 |
+| 狀態 | 測例 | 結果 |
+| --- | --- | --- |
+| 已驗證 | 在測試副本移除必要的標題旗標 | 即使雜湊防護生效也能抓到遺漏。分別測試從上層走入及從標題下方另開 Fill。 |
+| 已驗證 | [世界任務載入獎勵][reward] | 等待時停止，允許一次立即 Fill，加入獎勵前再次停止。各獎勵另行檢查。 |
+| 已驗證 | 兩個任務的目標 1 各自連向另一個任務 | 兩個目標都能走到。第四步回到原始目標時停止。 |
+| 已驗證 | 無關目標包含支付用的物品 | 從購買入口排除該分支。直接開啟任務時保留。 |
+| 已驗證 | #2808 花費與獎勵對照組 | 一般副本回到原點時停止。全新 `nomerge` 雜湊會出現 `reexpanded`。 |
+| 已驗證 | 尚未建模的入口 | 回報覆蓋範圍不完整。 |
+| 未來目標 | 以全新 `nomerge` 雜湊走過 `A → B → A` | 第一次回到 A 就停止。保留購買項目和回頭的獎勵葉節點。 |
+| 未來目標 | 兩條路徑共用子節點或 API 查詢 | 保留兩條合法路徑，只停下形成循環的分支。重建後忽略舊結果。 |
+| 未來目標 | 不同變體、重複標題或標題包含自己 | 保留相異的子節點。即使關閉 Parser 檢查，複製與設定上層連結都能終止。 |
+| 未來目標 | 很深的鏈或很寬的無環圖 | 額度用完就停止工作並清空佇列。 |
 
 [回到目錄](#目錄)
 

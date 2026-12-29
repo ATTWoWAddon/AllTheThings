@@ -152,6 +152,21 @@ module("src/Modules/Symlink.lua")
 app.HandleEvent("OnLoad")
 local item = app.CreateClass("Item", "itemID", { modItemID = app.GetGroupItemIDWithModID })
 local quest = app.CreateClass("Quest", "questID", {})
+-- Quests.lua overrides the base hash for objectives. Load that exact
+-- function without initializing QuestLog APIs. A detached row may supply
+-- its own questID. Otherwise use ATT's source-parent precedence and leave
+-- unknown owners unset instead of allocating a synthetic quest ID.
+local questFile = "src/Classes/Quests.lua"
+local objectiveFields =
+	fragment(questFile, 'app.CreateQuestObjective = app.CreateClass("Objective"', "RefreshCollectionOnly = true")
+local objectiveHash = assert(objectiveFields:match("\n\thash = (function%b().-\n\tend),"), "missing objective hash")
+local objective = app.CreateClass("Objective", "objectiveID", {
+	hash = chunk(questFile, "return " .. objectiveHash)(),
+	questID = function(t)
+		local parent = t.sourceParent or t.parent
+		return parent and parent.questID
+	end,
+})
 local currency = app.CreateClass("Currency", "currencyID", {})
 local src = app.CreateClass("ItemWithAppearance", "sourceID", {})
 app.CreateItem, app.CreateCurrencyClass = item, currency
@@ -188,6 +203,7 @@ local make = setmetatable({
 	itemID = item,
 	currencyID = currency,
 	questID = quest,
+	objectiveID = objective,
 	sourceID = src,
 	filterID = app.CreateFilter,
 	npcID = app.CreateNPC,

@@ -33,6 +33,13 @@ def walks(model: Graph, indexes: list[int]) -> Iterator[list[int]]:
         if index not in pending:
             continue
         route = loop(model, internal, index)
+        # A nested objective with no explicit or inherited owner has only a
+        # location. It cannot establish an identity-based stop. Uncovered
+        # edges keep this component UNKNOWN without blocking unrelated walks.
+        if any(
+            ":occurrence:" in model.states[model.steps[i].source].node for i in route
+        ):
+            continue
         if model.steps[index].field == "g":
             starts = [j for j, i in enumerate(route) if model.steps[i].field != "g"]
             if not starts:
@@ -60,7 +67,13 @@ def encode(model: Graph, route: list[int]) -> str:
         if row.skip is not False:
             raise ValueError("Witness crosses a stopped or unknown row")
         node = row.node + (f":itemID:{row.item}" if row.item else "")
-        fields.append(f"{node},{step.field},{int(row.nomerge)},{row.skip_fill}")
+        # Carry the incoming objective set apart from the returning Thing.
+        # COST needs the actual objective hits to select the quest's children.
+        matches = model.states[step.target].matched_objectives
+        selection = "," + ":".join(map(str, matches)) if matches else ""
+        fields.append(
+            f"{node},{step.field},{int(row.nomerge)},{row.skip_fill}{selection}"
+        )
     return "\t".join(fields)
 
 

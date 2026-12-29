@@ -7,7 +7,8 @@ import hashlib
 import io
 import re
 import subprocess
-from collections import Counter
+from collections import Counter, defaultdict
+from dataclasses import replace
 from pathlib import Path
 from typing import Any
 from xml.etree import ElementTree
@@ -81,6 +82,53 @@ def categories(root: Path, database: str) -> tuple[list[str], list[str]]:
     return visible, hidden
 
 
+def objective_purchases(
+    graph: Graph, hits: dict[tuple[str, str], set[tuple[str, int]]]
+) -> None:
+    """Materialize COST's filtered copies after all quest steps are available.
+
+    One collectible can pay for several objectives on the same quest. Share a
+    filtered state only for the same original occurrence and set of indices.
+    Direct selection and other purchases keep their own children.
+    """
+    if not hits:
+        return
+    copies: dict[str, list[str]] = defaultdict(list)
+    for (source, quest), matches in hits.items():
+        indices = tuple(sorted({index for _, index in matches}))
+        key = quest + "@objectives@" + ":".join(map(str, indices))
+        if key not in graph.states:
+            graph.states[key] = replace(graph.states[quest], matched_objectives=indices)
+            copies[quest].append(key)
+            if quest in graph.queries:
+                graph.queries[key] = graph.queries[quest]
+        for field in sorted({field for field, _ in matches}):
+            graph.steps.append(
+                Step(source, key, PURCHASE[field], field, "RuntimeDerived")
+            )
+
+    # Costs.lua prunes only direct objective children. Rewards and dynamic
+    # steps still apply to the copy, as do any unresolved symbolic lookups.
+    extra = []
+    for step in graph.steps:
+        for key in copies.get(step.source, ()):
+            node = graph.states[step.target].node
+            if (
+                step.field == "g"
+                and node.startswith("objectiveID:")
+                and int(node.split(":", 2)[1])
+                not in graph.states[key].matched_objectives
+            ):
+                continue
+            extra.append(step._replace(source=key, origin="RuntimeDerived"))
+    graph.steps.extend(extra)
+    graph.unresolved.extend(
+        {**gap, "state": key}
+        for gap in list(graph.unresolved)
+        for key in copies.get(gap["state"], ())
+    )
+
+
 def project(lines: list[str], symbolic: bool) -> Graph:
     """Index direct occurrences first, then join lookups without merging their children.
 
@@ -93,6 +141,7 @@ def project(lines: list[str], symbolic: bool) -> Graph:
     constructors: Counter[str] = Counter()
     ensembles: set[str] = set()
     derived: set[str] = set()
+    hits: dict[tuple[str, str], set[tuple[str, int]]] = defaultdict(set)
     links = []
     for line in lines:
         kind, index, *data = line.split("\t")
@@ -112,7 +161,12 @@ def project(lines: list[str], symbolic: bool) -> Graph:
             or skip_fill not in {"-", "true", "1", "2"}
             # Custom headers have negative IDs. Auto headers and class
             # specializations can have fractional IDs in generated Lua.
-            or not re.fullmatch(r"[a-zA-Z]+ID:-?\d+(?:\.\d+)?", node)
+            or not re.fullmatch(
+                r"objectiveID:\d+:(?:questID|occurrence):\d+"
+                if node.startswith("objectiveID:")
+                else r"[a-zA-Z]+ID:-?\d+(?:\.\d+)?",
+                node,
+            )
             or (kind == "N" and not re.fullmatch("Create[A-Za-z]+", constructor))
         ):
             raise ValueError(f"Unexpected occurrence: {line}")
@@ -171,6 +225,9 @@ def project(lines: list[str], symbolic: bool) -> Graph:
             graph.steps.append(
                 Step(key, child, "Reward" if reward else "Contains", "g", origin)
             )
+        elif kind == "O":
+            parent, field, objective = data
+            hits[key, keys[parent]].add((field, int(objective)))
         elif kind == "R":
             target, field = data
             # OBJECT excludes references to the same object by ID, even
@@ -224,6 +281,7 @@ def project(lines: list[str], symbolic: bool) -> Graph:
                 graph.steps.append(Step(key, child, "Symbolic", field, origin))
         else:
             raise ValueError(f"Unknown projection record: {kind}")
+    objective_purchases(graph, hits)
     return graph
 
 

@@ -28,13 +28,14 @@ end
 local function decode(line)
 	local rows = {}
 	for record in line:gmatch("[^\t]+") do
-		local node, field, fresh, skip = record:match("^([^,]+),([^,]+),([01]),([^,]+)$")
+		local node, field, fresh, skip, matches = record:match("^([^,]+),([^,]+),([01]),([^,]+),?([%d:]*)$")
 		local key, id = node:match("^(%a+):([%d.%-]+)")
 		local values = { nomerge = fresh == "1" or nil, skipFill = skip == "true" or tonumber(skip) }
 		for name, num in node:gmatch(":(%a+):([%d.%-]+)") do
 			values[name] = tonumber(num)
 		end
-		rows[#rows + 1] = { node = node, key = key, id = tonumber(id), field = field, values = values }
+		rows[#rows + 1] =
+			{ node = node, key = key, id = tonumber(id), field = field, values = values, matches = matches }
 	end
 	return rows
 end
@@ -66,6 +67,15 @@ local function replay(index, rows, scheduled)
 			local cmd, key = r.field:match("^sym%.(%a+)%.(%a+)$")
 			assert(cmd and target[key], "unknown symbolic lookup")
 			objects[i].sym = { { cmd, key, target[key] } }
+		elseif r.matches ~= "" then
+			-- COST reads the raw objective index and parent for every hit.
+			-- The parent carries just this walk's selected child. Passing it
+			-- directly would bypass the real objective filter in Costs.lua.
+			local hits = {}
+			for id in r.matches:gmatch("%d+") do
+				hits[#hits + 1] = make.objectiveID(tonumber(id), { parent = target })
+			end
+			objects[i].costCollectibles = hits
 		elseif r.field ~= "providers.object" then
 			objects[i].costCollectibles = { target }
 		end
@@ -97,7 +107,7 @@ local function replay(index, rows, scheduled)
 		-- COST returns nil for a skipped filler, but an empty list when
 		-- it evaluated our single candidate and rejected the same hash.
 		-- Record that distinction without crediting an untraversed edge.
-		if groups and #groups == 0 and t.costCollectibles[1].hash == t.hash then
+		if groups and #groups == 0 and target.hash == t.hash then
 			filtered[t] = true
 		end
 		return groups

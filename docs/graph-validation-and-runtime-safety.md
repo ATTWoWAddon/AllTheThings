@@ -41,6 +41,11 @@ and proven blockages return a nonzero status. A self-link with
 a valid alternative is a warning. Missing or conflicting data
 requires review.
 
+The shared root, the optional `baseconfig` when supplied, and the selected
+`config` must each load as a JSON object. An empty argument, missing file
+or failed parse stops the check before analysis with a nonzero exit.
+Confirm the flavor and phase in the `Quest prerequisites` summary.
+
 Add `debug-nolog` to save `prerequisites.json` and `prerequisites.md`
 under `.contrib/Debugging/Graph/<dbRootFolder>/`. For Retail the
 folder is `Standard`. Without debug mode the checker reports to the
@@ -120,7 +125,10 @@ not increment `missing` in Lua. The Parser must still report the
 unresolved reference.
 
 The checker records possible exceptions from `altQuests`, `lockCriteria`,
-`c` and `races`. It grants these slots only in the optimistic pass,
+`c` and `races`. The Parser stores merged locks in `lc`. The checker reads
+the selected faction's override or the shared lock, ignores an empty lock
+and reports its flat conditions, such as `lockCriteria=[1,questID,1121]`.
+It grants these slots only in the optimistic pass,
 unless a known faction filter or breadcrumb already pays the slot.
 There is no assumption of a prior completion or active quest. The separate
 [`missingSourceQuests`][tracking] check can include breadcrumbs under
@@ -215,6 +223,13 @@ possible character-dependent exceptions. `entry` and `counted` explain
 a way into a solvable cycle. `deficits` follows the order of `members`
 in a blocked cycle. `downstream` lists the other affected quests.
 
+Equivalent definitions share one set of solver edges. Each rule's
+`origins` records the container, the source `field`, the separate
+`thresholdField` and the `sources` in the order received from the Parser.
+A null field means the record omitted it. A shared `sourceQuests` list
+can have an `hqd.sqreq` threshold. For `[5, 0, 2]`, the report keeps all
+three values even though only 2 and 5 become edge targets.
+
 Use flat node and edge lists so shared targets and self-links survive.
 Keep unresolved inputs separate. Sort nodes, edges, component members,
 components and findings deterministically, breaking ties by conditions
@@ -253,8 +268,8 @@ flowchart LR
     {"from":"questID:43:faction:Alliance","type":"Prerequisite","to":"questID:42:faction:Alliance","origin":"ParserDB","field":"sourceQuests","container":"Zones"}
   ],
   "requirements": [
-    {"quest":"questID:42:faction:Alliance","k":1,"container":"Zones","breadcrumb":false,"slots":1,"conditions":"","inputs":[0],"exempt":[],"filtered":[],"conditional":[]},
-    {"quest":"questID:43:faction:Alliance","k":1,"container":"Zones","breadcrumb":false,"slots":1,"conditions":"","inputs":[1],"exempt":[],"filtered":[],"conditional":[]}
+    {"quest":"questID:42:faction:Alliance","k":1,"container":"Zones","breadcrumb":false,"slots":1,"conditions":"","origins":[{"container":"Zones","field":"sourceQuests","thresholdField":null,"sources":[42]}],"inputs":[0],"exempt":[],"filtered":[],"conditional":[]},
+    {"quest":"questID:43:faction:Alliance","k":1,"container":"Zones","breadcrumb":false,"slots":1,"conditions":"","origins":[{"container":"Zones","field":"sourceQuests","thresholdField":null,"sources":[42]}],"inputs":[1],"exempt":[],"filtered":[],"conditional":[]}
   ],
   "unresolved": [],
   "downstream": ["questID:43:faction:Alliance"],
@@ -320,6 +335,14 @@ python3 -m unittest discover -s .contrib/src/FillGraph/tests
   `costCollectibles` field can supply purchases. Follow children, rewards, purchases,
   providers and quest starters (`qs`, `qss`). Use ATT's cost indexes and item
   variant rules. An unknown constructor fails the projection.
+- When a purchase matches objectives, [COST](../src/Modules/Costs.lua)
+  lists their quest with just those objectives and the ordinary children.
+  The copy records `matchedObjectives` separately from its quest identity.
+  For example, item 4239 shows objective 1 and recipe 8322 under quest
+  1582. Direct entry still shows all three objectives. Replays pass the
+  matching objectives to COST and use the [objective hash](../src/Classes/Quests.lua)
+  with both quest ID and index. An objective without a known owner keeps
+  its own occurrence. A walk through it cannot certify a stop.
 - The default also runs [Symlink.lua](../src/Modules/Symlink.lua) against the
   occurrence index, starting each query with a cold cache. Follow the final
   results after commands such as `pop`, `where`, `sub`, `prune` and `groupfill`.
@@ -355,9 +378,15 @@ Database runs write `fill-<view>-<faction>.json` and `.md` under
 first. The version 1 `fillGraph` JSON also records the full modeled view,
 including constructor counts, queries, missing targets and the state
 endpoints of every typed edge. `--model FILE` checks only the supplied
-finite graph and reports `NOT_REPLAYED` without running Lua.
-Try [the #2808 example](../.contrib/src/FillGraph/tests/artifact.json).
-It reports a gap. In a copy of the example, setting `reward.skipFull` to
+finite graph and reports `NOT_REPLAYED` without running Lua. Run
+[the #2808 example](../.contrib/src/FillGraph/tests/artifact.json) separately
+from `--guards-only`.
+
+```sh
+python3 .contrib/src/FillGraph/check.py --model .contrib/src/FillGraph/tests/artifact.json
+```
+
+Expect `GAP` (exit 1). In a copy of the example, setting `reward.skipFull` to
 true covers the cycle. Stopping `root` violates `requiredOpen`.
 
 Keep a reviewed complete report separately. To compare every internal
@@ -448,17 +477,23 @@ Release references on completion or cancellation.
 
 ### Acceptance tests for Fill
 
-Run Lua 5.1 fixtures both immediately and through the queue. Measure
-rows, queued work, peak memory and worst frame time before setting limits.
+“Verified” describes the offline Lua 5.1 fixtures. The [hash control](../.contrib/src/FillGraph/tests/test_att.py)
+reproduces one extra attachment in both immediate and FIFO mode. It
+cannot establish an infinite loop in the game. Measure rows, queued
+work, peak memory and worst frame time before setting runtime limits.
 
-| Fixture | Expected result |
-| --- | --- |
-| Remove a required header flag on a test copy | Detect the omission despite hash protection. Test descent from above and a fresh Fill below the header. |
-| [World Quest reward loading][reward] | Stop while waiting, allow the immediate Fill and stop again before adding rewards. Check each reward separately. |
-| `A → B → A` through Cost and Reward, including fresh `nomerge` copies | Stop on the first return. Preserve the purchase and returning leaf. |
-| Two paths share a child or API lookup | Preserve both valid paths. Stop only the cyclic branch. Ignore a result after a rebuild. |
-| Variants, repeated headers or a header containing itself | Keep distinct children. Copying and parent assignment terminate even with the Parser checker disabled. |
-| Deep chain, wide acyclic graph or an unmodeled entry | Stop exhausted work and drain the queue. Report incomplete coverage for a new entry. |
+| Status | Fixture | Result |
+| --- | --- | --- |
+| Verified | Remove a required header flag on a test copy | Detect the omission despite hash protection, from above and from a fresh Fill below the header. |
+| Verified | [World Quest reward loading][reward] | Stop while waiting, allow the immediate Fill and stop again before adding rewards. Check each reward separately. |
+| Verified | Two quests each link from objective 1 to the other quest | Visit both objectives. Stop on the fourth step at the original objective. |
+| Verified | An unrelated objective contains the paying item | Exclude that branch from the purchase. Keep it on direct quest entry. |
+| Verified | #2808 Cost and Reward control | An ordinary copy stops at the return. A fresh `nomerge` hash produces `reexpanded`. |
+| Verified | Unmodeled entry | Report incomplete coverage. |
+| Future goal | `A → B → A` with a fresh `nomerge` hash | Stop on the first return. Preserve the purchase and returning leaf. |
+| Future goal | Two paths share a child or API lookup | Preserve both valid paths. Stop only the cyclic branch. Ignore a result after a rebuild. |
+| Future goal | Variants, repeated headers or a header containing itself | Keep distinct children. Copying and parent assignment terminate even with the Parser checker disabled. |
+| Future goal | Deep chain or wide acyclic graph | Stop exhausted work and drain the queue. |
 
 [Back to contents](#contents)
 

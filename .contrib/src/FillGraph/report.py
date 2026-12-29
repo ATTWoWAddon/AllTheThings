@@ -25,6 +25,9 @@ def dump(model: Graph, result: Report) -> Report:
             row["nomerge"] = True
         if r.item:
             row["itemID"] = r.item
+        if r.matched_objectives:
+            # Preserve the incoming selection when round-tripping a debug model.
+            row["matchedObjectives"] = list(r.matched_objectives)
         if r.skip_fill != "-":
             row["skipFill"] = r.skip_fill
         rows[k] = row
@@ -105,6 +108,7 @@ def read_model(data: Report) -> Graph:
             row.get("nomerge", False),
             row.get("skipFill", "-"),
             row.get("itemID", 0),
+            tuple(row.get("matchedObjectives", ())),
         )
     if sorted(data["nodes"]) != sorted({r.node for r in model.states.values()}):
         raise ValueError("Typed nodes disagree with Fill states")
@@ -119,9 +123,16 @@ def read_model(data: Report) -> Graph:
 def signatures(model: Graph, result: Report) -> Counter[str]:
     """Include each internal edge instance and its endpoints, even off the witness."""
 
-    def label(key: str) -> tuple[str, str, bool, str, int]:
+    def label(key: str) -> tuple[str, str, bool, str, int, tuple[int, ...]]:
         row = model.states[key]
-        return key, row.node, row.nomerge, row.skip_fill, row.item
+        return (
+            key,
+            row.node,
+            row.nomerge,
+            row.skip_fill,
+            row.item,
+            row.matched_objectives,
+        )
 
     counts: Counter[str] = Counter()
     for finding in result["findings"]:
@@ -182,7 +193,22 @@ def state_label(report: Report, key: str) -> str:
     """Show the backing item when two occurrences share the same Thing ID."""
     row = report["fill"]["states"][key]
     item = f" (itemID {row['itemID']})" if "itemID" in row else ""
-    return f"{row['node']}{item}"
+    objectives = row.get("matchedObjectives", [])
+    selection = ""
+    if objectives:
+        noun = "objective" if len(objectives) == 1 else "objectives"
+        selection = f" ({noun} {', '.join(map(str, objectives))})"
+    return f"{row['node']}{item}{selection}"
+
+
+def unresolved_lookups(report: Report) -> list[Report]:
+    """Count a lookup once in both summaries, keeping inherited gaps in JSON."""
+    states = report["fill"]["states"]
+    return [
+        row
+        for row in report["unresolved"]
+        if "matchedObjectives" not in states.get(row.get("state"), {})
+    ]
 
 
 def markdown(report: Report) -> str:
@@ -192,7 +218,14 @@ def markdown(report: Report) -> str:
     findings = report["findings"]
     components = replay["components"]
     downstream = sum(f["graphCompleteness"] == "INCOMPLETE" for f in findings)
-    sources = len({row["state"] for row in report["unresolved"]})
+    # A filtered purchase can inherit a query and its gaps. Count the
+    # actual resolver calls once, retaining each affected state in JSON.
+    states = report["fill"]["states"]
+    queries = sum(
+        "matchedObjectives" not in states[k] for k in report["fill"]["queries"]
+    )
+    unresolved = unresolved_lookups(report)
+    sources = len({row["state"] for row in unresolved})
     lines = [
         f"# Fill coverage ({report['dbRootFolder']}, {report['faction']}, {report['view']})",
         "",
@@ -204,8 +237,9 @@ def markdown(report: Report) -> str:
         "",
         (
             f"- Graph completeness **{report['graphCompleteness']}** · "
-            f"{len(report['constructors'])} constructors, {len(report['fill']['queries']):,} symbolic queries. "
-            f"{len(report['unresolved']):,} unresolved lookups across {sources:,} queries. "
+            f"{len(report['constructors'])} constructors. "
+            f"Symbolic queries with missing results · {sources:,}/{queries:,}. "
+            f"Unresolved lookups · {len(unresolved):,}. "
             f"Components with incomplete downstream coverage · {downstream}."
         ),
         (
@@ -274,12 +308,12 @@ def markdown(report: Report) -> str:
     for change, sites in guards["siteChanges"].items():
         for site in sites:
             lines.append(f"- Review {change} site `{site}`")
-    if report["unresolved"]:
+    if unresolved:
         # Show one example per cause. Hundreds of API-dependent lookups
         # must not crowd out a single unsupported command or missing field.
         examples: dict[tuple[str, str], Report] = {}
         counts_by_reason: Counter[tuple[str, str]] = Counter()
-        for row in report["unresolved"]:
+        for row in unresolved:
             reason = row["reason"]
             key = (reason, row["target"].partition(":")[0])
             counts_by_reason[key] += 1
@@ -310,6 +344,10 @@ def markdown(report: Report) -> str:
                 f"- Component {i} · "
                 + ", ".join(f"`{node}`" for node in labels_for_group[:5])
             )
+            if any(":occurrence:" in states[key]["node"] for key in members):
+                lines.append(
+                    "  An objective lacks a quest ID. Its index alone cannot prove a return."
+                )
         if replay["counts"]["direct"].get("filtered-by-cost-hash") or replay["counts"][
             "fifo"
         ].get("filtered-by-cost-hash"):

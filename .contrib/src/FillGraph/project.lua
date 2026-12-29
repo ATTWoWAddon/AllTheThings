@@ -261,6 +261,14 @@ end
 -- clone or filled result (D) exists only below its particular query owner.
 local function emit(o, index, owner)
 	local key = o.key
+	-- An objective index is local to its quest. A detached symbolic copy
+	-- can still refer to its original occurrence after losing its parent.
+	local qualifier = ""
+	if key == "objectiveID" then
+		local base = rows[o.__serial]
+		local quest = o.questID or (base and base.questID)
+		qualifier = quest and ":questID:" .. quest or ":occurrence:" .. index
+	end
 	io.write(
 		owner and "D\t" or "N\t",
 		index,
@@ -268,6 +276,7 @@ local function emit(o, index, owner)
 		key,
 		":",
 		o[key],
+		qualifier,
 		"\t",
 		owner or o.__file .. ":" .. o.__line,
 		"\t",
@@ -297,11 +306,15 @@ local function emit(o, index, owner)
 	end
 	for _, link in ipairs(purchases(o) or {}) do
 		local target = rows[link[1]]
-		-- COST presents the owning quest when an objective requires the item.
-		if target.objectiveID and target.parent and target.parent.questID and key ~= "objectID" then
-			target = target.parent
+		-- COST groups raw objective hits by parent. Preserve each index so
+		-- this entry can filter the quest's children without changing the
+		-- original quest. OBJECT always receives the provider itself.
+		local parent = rawget(target, "parent")
+		if key ~= "objectID" and rawget(target, "objectiveID") and parent and rawget(parent, "questID") then
+			h.emit("O", index, parent.__serial, link[2], target.objectiveID)
+		else
+			h.emit("R", index, target.__serial, key == "objectID" and "providers.object" or link[2])
 		end
-		h.emit("R", index, target.__serial, key == "objectID" and "providers.object" or link[2])
 	end
 end
 

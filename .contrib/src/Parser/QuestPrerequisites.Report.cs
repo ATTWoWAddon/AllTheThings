@@ -46,15 +46,27 @@ namespace ATT
 			// self-link can still be satisfiable, so it is a warning on its own.
 			internal void CheckRule(Quest quest, Rule rule)
 			{
-				string location = rule.Container + "." + rule.Field;
-				if (rule.Sources.Contains(quest.Id))
-					Finding("self-reference", quest, $"{location} lists quest {quest.Id} itself.");
-				if (rule.Malformed)
-					Finding("unresolved", quest, $"{location} contains an invalid source.");
-				if (rule.InvalidThreshold != null)
-					Finding("invalid-threshold", quest,
-						$"{rule.Container}.sqreq={rule.InvalidThreshold} for {rule.Slots} {(rule.Slots == 1 ? "entry" : "entries")} in {rule.Field} [{string.Join(", ", rule.Sources)}].", true);
+				bool self = rule.Sources.Contains(quest.Id);
+				if (!self && !rule.Invalid) return;
+				foreach (var origin in rule.Origins)
+				{
+					string location = origin.Field == null ? "an absent source list" : origin.Container + "." + origin.Field;
+					if (self) Finding("self-reference", quest, $"{location} lists quest {quest.Id} itself.");
+					if (!rule.Invalid) continue;
+					string list = "[" + string.Join(", ", origin.Sources.Select(SourceText)) + "]";
+					if (rule.Malformed)
+						Finding("unresolved", quest, $"{location} contains an invalid source in {list}.");
+					if (rule.InvalidThreshold != null)
+						Finding("invalid-threshold", quest,
+							$"{origin.Container}.{origin.ThresholdField}={rule.InvalidThreshold} for {rule.Slots} " +
+							$"{(rule.Slots == 1 ? "entry" : "entries")} in {location} {list}.", true);
+				}
 			}
+
+			// Quote malformed strings so they cannot add lines to the console
+			// or Markdown, and preserve null slots explicitly.
+			private static string SourceText(object value) =>
+				value is string text && text == "<invalid>" ? text : ToolJson.Data.Serialize(value);
 
 			// A reference with no definition is not a free starting point. Retain
 			// the endpoint and the reason separately from the structural edges.
@@ -106,6 +118,15 @@ namespace ATT
 					["breadcrumb"] = rule.Breadcrumb,
 					["slots"] = rule.Slots,
 					["conditions"] = rule.Conditions,
+					// Inputs are sorted solver edges. Origins retain the resolved
+					// field order, invalid slots and any separate faction threshold.
+					["origins"] = rule.Origins.Select(origin => new Record
+					{
+						["container"] = origin.Container,
+						["field"] = origin.Field,
+						["thresholdField"] = origin.ThresholdField,
+						["sources"] = origin.Sources,
+					}).ToArray(),
 					["inputs"] = inputs.Select(e => e.Index).ToArray(),
 					["exempt"] = inputs.Where(e => e.To.Exempt).Select(e => e.Index).ToArray(),
 					["filtered"] = inputs.Where(e => e.To.Filtered).Select(e => e.Index).ToArray(),

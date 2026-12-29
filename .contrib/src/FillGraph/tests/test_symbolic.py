@@ -15,7 +15,7 @@ from check import inspect, status_code
 from graph import Graph, analyze
 from projection import ROOT, inventory, lua, project
 from replay import replay
-from report import dump, markdown, read_model, state_label
+from report import Report, dump, markdown, read_model, state_label, unresolved_lookups
 
 
 def fixture(
@@ -49,7 +49,150 @@ def linked(model: Graph, node: str, kind: str = "Symbolic") -> list[str]:
     )
 
 
+def inspect_fixture(model: Graph) -> Report:
+    """Isolate a projected fixture from unrelated guard probes in a full report."""
+    guards = {
+        "status": "COVERED",
+        "complete": True,
+        "boundaries": 0,
+        "phases": 0,
+        "siteChanges": {},
+        "requiredStopMissing": [],
+        "requiredOpenMissing": [],
+        "visitViolations": [],
+        "unknownFlags": [],
+    }
+    with patch("check.load", return_value=(model, {})):
+        return inspect(ROOT, "Standard", "Alliance", True, guards)
+
+
 class SymlinkTests(unittest.TestCase):
+    def test_objective_cost_keeps_only_matching_children(self) -> None:
+        """Buying 1582 with 4239 keeps objective 1 and the recipe. Direct entry keeps all."""
+        g = fixture("""
+i(4239)
+i(2309)
+q(1582,{g={
+    a.CreateQuestObjective(1,{cost={{"i",4239,1}}}),
+    a.CreateQuestObjective(2,{cost={{"i",2309,5}}}),
+    a.CreateQuestObjective(3,{cost={{"i",2310,5}}}),
+    a.CreateRecipe(8322,{itemID=6710})
+}})
+""")
+        (direct,) = [k for k in g.roots if g.states[k].node == "questID:1582"]
+        purchases = {
+            g.states[e.source].node: e.target for e in g.steps if e.kind == "Cost"
+        }
+
+        def children(key: str) -> set[str]:
+            return {g.states[e.target].node for e in g.steps if e.source == key}
+
+        recipe = "recipeID:8322"
+        objectives = [f"objectiveID:{i}:questID:1582" for i in (1, 2, 3)]
+        self.assertEqual(children(direct), {recipe, *objectives})
+        for item, index in [("itemID:4239", 1), ("itemID:2309", 2)]:
+            key = purchases[item]
+            self.assertNotIn(key, g.roots)
+            self.assertEqual(g.states[key].node, g.states[direct].node)
+            self.assertEqual(children(key), {recipe, objectives[index - 1]})
+        result = analyze(g)
+        self.assertEqual(read_model(dump(g, result)), g)
+
+    def test_unrelated_objective_cannot_close_a_purchase_cycle(self) -> None:
+        """An unrelated objective contains the paying item, but COST removes that branch."""
+        g = fixture("""
+q(20, {g={
+    a.CreateQuestObjective(1, {cost={{"i",1,1}}}),
+    a.CreateQuestObjective(2, {g={i(1)}})
+}})
+""")
+        self.assertEqual(analyze(g)["status"], "COVERED")
+
+    def test_matching_objectives_replay_through_cost(self) -> None:
+        """COST groups both hits by their quest and still traverses either branch."""
+        g = fixture("""
+q(20, {g={
+    a.CreateQuestObjective(1, {cost={{"i",1,1}},g={i(1)}}),
+    a.CreateQuestObjective(2, {cost={{"i",1,1}},g={i(1)}}),
+    a.CreateQuestObjective(3, {g={i(1)}})
+}})
+""")
+        result = analyze(g)
+        (finding,) = result["findings"]
+        self.assertEqual(len(finding["members"]), 5)
+        self.assertEqual(len(finding["internalEdges"]), 6)
+        summary = replay(ROOT, "Standard", g, result["findings"])
+        self.assertEqual(summary["status"], "STOPPED")
+        self.assertEqual(summary["missed"], {"direct": [], "fifo": []})
+        # A deliberately inconsistent walk must be pruned by the Lua filler,
+        # even when the supplied parent lists this unrelated third objective.
+        walk = (
+            "itemID:1,cost,0,-,1:2\tquestID:20,g,0,-\tobjectiveID:3:questID:20,g,0,-\n"
+        )
+        self.assertEqual(
+            lua(ROOT, "replay.lua", stdin=walk),
+            [f"1\t{mode}\tended-earlier\t1" for mode in ("direct", "fifo")],
+        )
+
+    def test_objective_identity_includes_quest(self) -> None:
+        """The two first objectives differ. Both runners must reach the full return."""
+        g = fixture("""
+q(21, {g={a.CreateQuestObjective(1, {sym={{"select","questID",22}}})}})
+q(22, {g={a.CreateQuestObjective(1, {sym={{"select","questID",21}}})}})
+n(99, {g={a.CreateQuestObjective(1, {questID=23})}})
+""")
+        self.assertEqual(
+            {
+                g.states[k].node
+                for k in g.roots
+                if g.states[k].node.startswith("objectiveID:")
+            },
+            {f"objectiveID:1:questID:{q}" for q in (21, 22, 23)},
+        )
+        result = analyze(g)
+        summary = replay(ROOT, "Standard", g, result["findings"])
+        self.assertEqual(summary["status"], "STOPPED")
+        self.assertEqual(summary["internalEdges"], 4)
+        for case in result["findings"][0]["walks"]:
+            for mode in ("direct", "fifo"):
+                self.assertEqual(
+                    case[mode], {"status": "stopped-at-return", "steps": 4}
+                )
+
+    def test_objective_without_owner_cannot_prove_a_stop(self) -> None:
+        """An NPC has no quest ID here. Its objective's index cannot identify a repeat."""
+        g = fixture("""
+n(99,{g={a.CreateQuestObjective(1,{sym={{"select","npcID",99}}})}})
+""")
+        report = inspect_fixture(g)
+        self.assertEqual(report["cycleSafety"], "UNKNOWN")
+        self.assertEqual(report["decision"], "UNKNOWN")
+        self.assertEqual(report["replay"]["walks"], 0)
+        self.assertEqual(len(report["replay"]["missed"]["direct"]), 2)
+        self.assertIn("An objective lacks a quest ID", markdown(report))
+
+    def test_objective_provider_inherits_query_evidence(self) -> None:
+        """An item enters COST, an object enters OBJECT. Count the shared query once."""
+        g = fixture("""
+i(9)
+q(8,{sym={{"select","itemID",9,99999}},g={
+    a.CreateQuestObjective(1,{providers={{"i",9},{"o",7}}})
+}})
+a.CreateObject(7)
+""")
+        self.assertEqual(
+            linked(g, "objectID:7", "Provider"), ["objectiveID:1:questID:8"]
+        )
+        self.assertEqual(linked(g, "itemID:9", "Provider"), ["questID:8"])
+        report = inspect_fixture(g)
+        (finding,) = report["findings"]
+        self.assertEqual(finding["graphCompleteness"], "INCOMPLETE")
+        self.assertEqual(finding["cycleSafety"], "STOPPED")
+        self.assertEqual(g.states[finding["unresolvedState"]].matched_objectives, (1,))
+        self.assertEqual(len(report["unresolved"]), 2)
+        self.assertEqual(len(unresolved_lookups(report)), 1)
+        self.assertIn("1/1. Unresolved lookups · 1.", markdown(report))
+
     def test_constructor_failures(self) -> None:
         """Never certify a leaf when a new class or untyped child was dropped."""
         with self.assertRaisesRegex(ValueError, "Unmodeled constructor"):
@@ -368,19 +511,7 @@ i(1,{sym={{"select","itemID",2}}})
 i(2,{sym={{"select","itemID",1}}})
 i(3,{sym={{"select","itemID",999}}})
 """)
-        guards = {
-            "status": "COVERED",
-            "complete": True,
-            "boundaries": 0,
-            "phases": 0,
-            "siteChanges": {},
-            "requiredStopMissing": [],
-            "requiredOpenMissing": [],
-            "visitViolations": [],
-            "unknownFlags": [],
-        }
-        with patch("check.load", return_value=(g, {})):
-            report = inspect(ROOT, "Standard", "Alliance", True, guards)
+        report = inspect_fixture(g)
         self.assertEqual(report["cycleSafety"], "STOPPED")
         self.assertEqual(report["manualCut"], "GAP")
         self.assertEqual(report["graphCompleteness"], "INCOMPLETE")

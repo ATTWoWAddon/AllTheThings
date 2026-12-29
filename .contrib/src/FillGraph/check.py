@@ -15,7 +15,15 @@ import boundaries
 from graph import analyze
 from projection import PHASES, ROOT, load
 from replay import replay
-from report import Report, compare, dump, markdown, read_model, signatures
+from report import (
+    Report,
+    compare,
+    dump,
+    markdown,
+    read_model,
+    signatures,
+    unresolved_lookups,
+)
 
 FACTIONS = ("Alliance", "Horde")
 ERRORS = (
@@ -233,7 +241,7 @@ def main() -> int:
                 f"Cycle safety {report['cycleSafety']} · skipFull {report['manualCut']} · "
                 f"gate {report['decision']} · {len(report['findings'])} cyclic components "
                 f"({runs['components']['STOPPED']} stopped, {runs['components']['UNKNOWN']} unknown, "
-                f"{runs['components']['VIOLATION']} violations) · {len(report['unresolved'])} unresolved, "
+                f"{runs['components']['VIOLATION']} violations) · {len(unresolved_lookups(report))} unresolved, "
                 f"{runs['walks']} walks per mode · {path.relative_to(ROOT)}",
                 flush=True,
             )

@@ -1,3 +1,4 @@
+using ATT.FieldTypes;
 using System;
 using System.Collections.Generic;
 using System.Globalization;
@@ -62,12 +63,26 @@ namespace ATT
 			return !report.HasErrors;
 		}
 
-		// Keep conflicting definitions distinct. Combining their inputs or accepting
-		// the first occurrence could manufacture a new requirement or hide a cycle.
-		private sealed class Rule
+		// An equivalent rule can come from several containers and spellings.
+		// Preserve each resolved list before removing invalid IDs and sorting.
+		private sealed class Origin
 		{
 			internal string Container;
 			internal string Field;
+			internal string ThresholdField;
+			internal object[] Sources;
+
+			internal bool SameAs(Origin other) => Container == other.Container && Field == other.Field &&
+				ThresholdField == other.ThresholdField && Sources.SequenceEqual(other.Sources);
+		}
+
+		// Keep conflicting definitions distinct. Equivalent definitions contribute
+		// one set of inputs, with a stable representative for the edge labels.
+		private sealed class Rule
+		{
+			internal readonly List<Origin> Origins = new List<Origin>();
+			internal string Container => Origins[0].Container;
+			internal string Field => Origins[0].Field;
 			internal long[] Sources;
 			internal long Required;
 			internal object InvalidThreshold;
@@ -144,6 +159,8 @@ namespace ATT
 
 			foreach (var container in containers.OrderBy(pair => pair.Key, StringComparer.Ordinal))
 			{
+				// A shared table still provides evidence in each named container.
+				seen.Clear();
 				PushChildren(container.Value);
 				while (pending.Count != 0)
 				{
@@ -171,11 +188,22 @@ namespace ATT
 				}
 			}
 
-			// Report the canonical copy even when identical rows were encountered
-			// in a different order or used the singular spelling.
+			// Origins are independent of traversal order. An edge uses the first
+			// spelling, while diagnostics retain all the contributing fields.
 			foreach (var quest in quests.Values)
 				foreach (var rule in quest.Rules)
+				{
+					if (rule.Origins.Count > 1)
+						rule.Origins.Sort((a, b) =>
+						{
+							int order = string.CompareOrdinal(a.Container, b.Container);
+							if (order == 0) order = string.CompareOrdinal(a.Field, b.Field);
+							if (order == 0) order = string.CompareOrdinal(a.ThresholdField, b.ThresholdField);
+							return order != 0 ? order : string.CompareOrdinal(
+								ToolJson.Data.Serialize(a.Sources), ToolJson.Data.Serialize(b.Sources));
+						});
 					report.CheckRule(quest, rule);
+				}
 		}
 
 		// Faction-specific fields replace shared fields. Treat the singular and
@@ -201,6 +229,18 @@ namespace ATT
 		// alone never proves that the character has actually met its condition.
 		private static readonly string[] ConditionalFields = { "altQuests", "lockCriteria", "c", "races" };
 
+		// The Parser maps lockCriteria to lc and merges it into a field with
+		// a backlink to its owner. Read only its flat export. A faction's
+		// explicit spelling replaces either spelling on the shared record.
+		private static object ConditionValue(Data row, Data specific, string field)
+		{
+			if (field != "lockCriteria") return Value(row, specific, field);
+			var owner = specific != null && (specific.ContainsKey("lc") || specific.ContainsKey(field)) ? specific : row;
+			if (!owner.TryGetValue("lc", out object value)) owner.TryGetValue(field, out value);
+			if (value is LockCriteria criteria) return criteria.HasData ? criteria.AsExportType() : null;
+			return value;
+		}
+
 		// Record only the scalar arguments of these known fields. Other Parser
 		// tables can contain parent pointers and cannot safely enter a dump.
 		private static string Condition(string field, object value)
@@ -209,59 +249,73 @@ namespace ATT
 			return field + "=" + (value is List<object> items ? "[" + string.Join(",", items.Select(Scalar)) + "]" : Scalar(value));
 		}
 
+		// Malformed slots can themselves be Parser tables with parent links.
+		// Keep scalar evidence, but never walk those tables or emit NaN as JSON.
+		private static object SourceValue(object value)
+		{
+			if (value is double d && (double.IsNaN(d) || double.IsInfinity(d)) ||
+				value is float f && (float.IsNaN(f) || float.IsInfinity(f))) return "<invalid>";
+			return value == null || value is IConvertible ? value : "<invalid>";
+		}
+
 		private static void ReadRule(Quest quest, Data row, Data specific, string variant, string container)
 		{
 			bool replaces = specific != null && (specific.ContainsKey("sourceQuest") || specific.ContainsKey("sourceQuests"));
 			var owner = replaces ? specific : row;
 			var sources = new List<long>();
 			bool malformed = false;
-			int slots = 0;
+			object[] original = Array.Empty<object>();
 			bool plural = owner.TryGetValue("sourceQuests", out object many);
 			if (plural)
 			{
 				if (many is List<object> list)
-				{
-					slots = list.Count;
-					foreach (var item in list)
-					{
-						if (PositiveId(item, out long source)) sources.Add(source);
-						else malformed = true;
-					}
-				}
+					original = list.Select(SourceValue).ToArray();
 				else malformed = true;
 			}
 			else if (owner.TryGetValue("sourceQuest", out object one))
+				original = new[] { SourceValue(one) };
+
+			foreach (var item in original)
 			{
-				slots = 1;
-				if (PositiveId(one, out long source)) sources.Add(source);
+				if (PositiveId(item, out long source)) sources.Add(source);
 				else malformed = true;
 			}
 
 			// Sort a private list for stable witnesses. Never sort the Parser list.
 			sources.Sort();
 			var threshold = Value(row, specific, "sqreq");
-			long required = slots;
+			long required = original.Length;
 			bool badCount = threshold != null &&
-				(!Integer(threshold, out required) || required < 0 || required > slots);
-			var rule = new Rule
+				(!Integer(threshold, out required) || required < 0 || required > original.Length);
+			var origin = new Origin
 			{
 				Container = container,
-				Field = (replaces ? variant + "." : "") + (plural ? "sourceQuests" : "sourceQuest"),
+				Field = plural || owner.ContainsKey("sourceQuest")
+					? (replaces ? variant + "." : "") + (plural ? "sourceQuests" : "sourceQuest") : null,
+				ThresholdField = threshold == null ? null : specific != null && specific.ContainsKey("sqreq")
+					? variant + ".sqreq" : "sqreq",
+				Sources = original,
+			};
+			var rule = new Rule
+			{
 				Sources = sources.ToArray(),
 				Required = required,
 				// Never pass a malformed nested table to the flat diagnostic serializer.
-				InvalidThreshold = badCount ? (Integer(threshold, out long original) ? (object)original :
+				InvalidThreshold = badCount ? (Integer(threshold, out long count) ? (object)count :
 					threshold is IConvertible ? Convert.ToString(threshold, CultureInfo.InvariantCulture) : "<invalid>") : null,
 				Breadcrumb = Value(row, specific, "isBreadcrumb").TryConvert(out bool breadcrumb) && breadcrumb,
-				Conditions = string.Join(", ", ConditionalFields.Where(f => Value(row, specific, f) != null)
-					.Select(f => Condition(f, Value(row, specific, f)))),
+				Conditions = string.Join(", ", ConditionalFields.Select(f => (Field: f, Value: ConditionValue(row, specific, f)))
+					.Where(c => c.Value != null).Select(c => Condition(c.Field, c.Value))),
 				Malformed = malformed,
-				Slots = slots,
+				Slots = original.Length,
 			};
 			var same = quest.Rules.FirstOrDefault(rule.SameAs);
-			if (same == null) quest.Rules.Add(rule);
-			else if (same.Container == container && string.CompareOrdinal(rule.Field, same.Field) < 0)
-				same.Field = rule.Field;
+			if (same == null)
+			{
+				rule.Origins.Add(origin);
+				quest.Rules.Add(rule);
+			}
+			else if (!same.Origins.Any(origin.SameAs)) same.Origins.Add(origin);
 		}
 	}
 }

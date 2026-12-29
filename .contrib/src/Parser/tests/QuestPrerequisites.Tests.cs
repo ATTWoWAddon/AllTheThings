@@ -4,6 +4,7 @@ using System.IO;
 using System.Linq;
 using System.Reflection;
 using ATT;
+using ATT.FieldTypes;
 using Row = System.Collections.Generic.Dictionary<string, object>;
 using Data = System.Collections.Generic.IDictionary<string, object>;
 
@@ -42,6 +43,13 @@ internal static class QuestPrerequisitesTests
 	private static bool Check(bool full, bool debug, params Row[] rows)
 	{
 		var data = new Dictionary<string, List<object>> { { "Zones", rows.Cast<object>().ToList() } };
+		return CheckContainers(full, debug, data);
+	}
+
+	// Let equivalent rules come from separate Parser containers, including
+	// the case where both containers point to the same resolved table.
+	private static bool CheckContainers(bool full, bool debug, Dictionary<string, List<object>> data)
+	{
 		var lines = new List<string>();
 		bool valid = (bool)check.Invoke(null, new object[]
 		{
@@ -263,6 +271,78 @@ internal static class QuestPrerequisitesTests
 				foreach (string field in new[] { "altQuests", "lockCriteria", "c" })
 					Assert(Check(true, false, Q(1, 2), With(Q(2, 1), field, new List<object> { 42L }), Q(42)) &&
 						output.Contains("conditional-cycle"), "Unverified condition was treated as fact: " + field);
+			});
+
+			Test("merged locks give a possible entry only on the selected faction", () =>
+			{
+				foreach (string variant in new[] { "", "aqd", "hqd" })
+				{
+					var source = Q(2, 1);
+					var data = variant == "" ? source : new Row();
+					if (variant != "") source.Add(variant, data);
+					// Mirror the Parser's field conversion, including the backlink
+					// in LockCriteria. Only its flat export may enter a report.
+					LockCriteria.Merge(data, new List<object> { 1L, "questID", 42L });
+					Assert(Check(true, true, Q(1, 2), source, Q(42)) == (variant == ""),
+						"A faction-specific lock leaked to the other side");
+					var dump = Framework.ToDictionary(Read("json"));
+					var rules = Values(dump, "requirements").Cast<Data>().ToDictionary(r => (string)r["quest"]);
+					foreach (string side in new[] { "Alliance", "Horde" })
+					{
+						bool active = variant == "" || variant == (side == "Alliance" ? "aqd" : "hqd");
+						string suffix = ":faction:" + side;
+						string expected = active ? "conditional-cycle" : "blocked-cycle";
+						Assert(output.Contains(expected + " questID:1" + suffix), "Unexpected lock verdict");
+						Assert((string)rules["questID:2" + suffix]["conditions"] == (active ? "lockCriteria=[1,questID,42]" : "") &&
+							Values(rules["questID:1" + suffix], "conditional").Count() == (active ? 1 : 0),
+							"Missing lock evidence or incorrect consumer edge");
+					}
+				}
+				var empty = Q(2, 1);
+				empty["lc"] = new LockCriteria(empty);
+				Assert(!Check(true, false, Q(1, 2), empty) && !output.Contains("conditional-cycle"),
+					"An empty lock must not supply an entry");
+			});
+
+			Test("invalid inputs retain their original order and independent threshold location", () =>
+			{
+				var raw = new List<object> { 5L, 0L, 2L };
+				var a = With(With(Q(1), "sourceQuests", raw), "sqreq", 4L);
+				var b = With(Q(3, 54), "hqd", new Row { { "sqreq", 2L } });
+				Assert(!Check(true, true, a, b, Q(5), Q(2), Q(54)) &&
+					output.Contains("Zones.sqreq=4 for 3 entries in Zones.sourceQuests [5, 0, 2]") &&
+					output.Contains("Zones.hqd.sqreq=2 for 1 entry in Zones.sourceQuests [54]"),
+					"Threshold error lost the original values or attributed the wrong field");
+				var dump = Framework.ToDictionary(Read("json"));
+				var rules = Values(dump, "requirements").Cast<Data>().ToDictionary(r => (string)r["quest"]);
+				var rule = rules["questID:1:faction:Alliance"];
+				var origin = Values(rule, "origins").Cast<Data>().Single();
+				var horde = Values(rules["questID:3:faction:Horde"], "origins").Cast<Data>().Single();
+				Assert(Values(origin, "sources").SequenceEqual(raw) && Values(rule, "inputs").Count() == 2 &&
+					(string)horde["thresholdField"] == "hqd.sqreq" && (string)horde["field"] == "sourceQuests",
+					"Debug evidence must survive normalization");
+				// A corrupt slot can point to its own row. Never serialize that table.
+				raw[1] = a;
+				Assert(!Check(true, true, a) && output.Contains("[5, <invalid>, 2]") && ReferenceEquals(raw[1], a),
+					"Nested input escaped the scalar projection or the original was edited");
+			});
+
+			Test("equivalent rules retain all origins with only one set of edges", () =>
+			{
+				var singular = With(Q(42), "sourceQuest", 42L);
+				var plural = Q(42, 42);
+				var data = new Dictionary<string, List<object>> {
+					{ "Zones", new List<object> { plural } }, { "Holidays", new List<object> { singular } }
+				};
+				Assert(!CheckContainers(true, true, data) && output.Contains("Holidays.sourceQuest lists") &&
+					output.Contains("Zones.sourceQuests lists"), "Missing self-reference location");
+				var dump = Framework.ToDictionary(Read("json"));
+				Assert(Values(dump, "edges").Count() == 2 && Values(dump, "requirements").Cast<Data>().All(
+					rule => Values(rule, "origins").Count() == 2 && Values(rule, "inputs").Count() == 1),
+					"Equivalent rules changed the solver");
+				data["Holidays"][0] = plural;
+				Assert(!CheckContainers(true, false, data) && output.Contains("Holidays.sourceQuests lists") &&
+					output.Contains("Zones.sourceQuests lists"), "A shared table hid another container");
 			});
 
 			Test("faction-specific source fields replace common inputs and keep thresholds separate", () =>

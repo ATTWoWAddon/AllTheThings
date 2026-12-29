@@ -23,9 +23,20 @@ namespace ATT
 		/// </summary>
 		internal CustomConfigurationNode this[long key] => _root[key];
 
-		public CustomConfiguration(string filepath)
+		// Normal builds allow optional layers. A standalone check must not
+		// silently inherit the previous flavor when a required layer is absent,
+		// unreadable or a JSON value that cannot define configuration keys.
+		private static object ReadFile(string filepath, bool required)
 		{
-			if (!File.Exists(filepath))
+			object data = ToolJson.Data.Deserialize(File.ReadAllText(filepath, Encoding.UTF8));
+			if (required && !(data is IDictionary<string, object>))
+				throw new FormatException("Expected a JSON configuration object.");
+			return data;
+		}
+
+		public CustomConfiguration(string filepath, bool required = false)
+		{
+			if (!required && !File.Exists(filepath))
 			{
 				_root = new CustomConfigurationNode(null);
 				return;
@@ -33,8 +44,7 @@ namespace ATT
 
 			try
 			{
-				string configText = File.ReadAllText(filepath, Encoding.UTF8);
-				object jsonObj = ToolJson.Data.Deserialize(configText);
+				object jsonObj = ReadFile(filepath, required);
 				if (jsonObj == null)
 				{
 					Framework.LogError($"Config File is not proper JSON! {filepath}");
@@ -50,9 +60,9 @@ namespace ATT
 			_root = _root ?? new CustomConfigurationNode(null);
 		}
 
-		public void ApplyFile(string filepath)
+		public void ApplyFile(string filepath, bool required = false)
 		{
-			if (!File.Exists(filepath))
+			if (!required && !File.Exists(filepath))
 			{
 				Framework.LogWarn($"Config file not found!", filepath);
 				return;
@@ -60,8 +70,7 @@ namespace ATT
 
 			try
 			{
-				string configText = File.ReadAllText(filepath, Encoding.UTF8);
-				object jsonObj = ToolJson.Data.Deserialize(configText);
+				object jsonObj = ReadFile(filepath, required);
 				if (jsonObj is null)
 				{
 					Framework.LogWarn($"Config File is not proper JSON!", filepath);

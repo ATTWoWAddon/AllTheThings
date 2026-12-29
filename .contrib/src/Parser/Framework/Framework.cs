@@ -798,9 +798,10 @@ namespace ATT
 		}
 
 		/// <summary>
-		/// Allows the optional Parser Config file to overwrite some built-in values for non-compile required manipulation of the Parser
+		/// Merge one config layer. The standalone quest check requires each
+		/// selected layer to load before any source data is read.
 		/// </summary>
-		public static void InitConfigSettings(string filepath, bool isMainConfig = false)
+		public static void InitConfigSettings(string filepath, bool isMainConfig = false, bool required = false)
 		{
 			if (isMainConfig) Log($"Using config: {filepath}");
 			else
@@ -812,8 +813,8 @@ namespace ATT
 					Console.Title += $" + {filepath.Replace("../.db/", "").Replace(".config/", "")}";
 			}
 
-			if (Config == null) Config = new CustomConfiguration(filepath);
-			else Config.ApplyFile(filepath);
+			if (Config == null) Config = new CustomConfiguration(filepath, required);
+			else Config.ApplyFile(filepath, required);
 		}
 
 		/// <summary>
