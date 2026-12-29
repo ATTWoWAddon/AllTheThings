@@ -1028,6 +1028,7 @@ MobileDB.GameObject = {
 	  [2844] = true,	-- Tattered Chest
 	  [2845] = true,	-- Tattered Chest
 	  [2849] = true,	-- Battered Chest
+	  [2850] = true,	-- Solid Chest
 	  [2852] = true,	-- Solid Chest
 	  [2855] = true,	-- Solid Chest
 	  [2857] = true,	-- Solid Chest
