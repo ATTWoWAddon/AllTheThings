@@ -385,7 +385,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					i(70295),	-- Ruthless Gladiator's Leather Gloves
 					i(70270),	-- Ruthless Gladiator's Linked Gauntlets
 					i(70275),	-- Ruthless Gladiator's Mail Gauntlets
-					i(71304),	-- Erupting Volcanic Legguards
+					i(70304),	-- Ruthless Gladiator's Mooncloth Gloves
 					i(70354),	-- Ruthless Gladiator's Ornamented Gloves
 					i(70255),	-- Ruthless Gladiator's Plate Gauntlets
 					i(70265),	-- Ruthless Gladiator's Ringmail Gauntlets
@@ -413,7 +413,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					i(71061),	-- Elementium Deathplate Greaves
 					i(70952),	-- Elementium Deathplate Legguards
 					i(71294),	-- Erupting Volcanic Kilt
-					i(70304),	-- Ruthless Gladiator's Mooncloth Gloves
+					i(71304),	-- Erupting Volcanic Legguards
 					i(71299),	-- Erupting Volcanic Legwraps
 					i(71288),	-- Firehawk Leggings
 					i(71052),	-- Flamewaker's Legguards
