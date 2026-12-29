@@ -522,6 +522,10 @@ namespace ATT
 			/// <param name="databaseObject">The data to merge into shared storage.</param>
 			internal static void MergeFromDB(string primaryKey, IDictionary<string, object> databaseObject)
 			{
+				// The primary key bypasses the field merge below.
+				if (CheckingQuestInputs && primaryKey == "questID" && databaseObject.TryGetValue(primaryKey, out object raw) &&
+					!QuestPrerequisites.ValidateInputNumber(primaryKey, raw)) return;
+
 				// does this data contain the key?
 				if (databaseObject.TryGetValue(primaryKey, out decimal keyValue))
 				{
@@ -535,6 +539,13 @@ namespace ATT
 					{
 						if (pair.Key == primaryKey)
 							continue;
+
+						// Mount Mods.lua uses zero for an item without a tracking
+						// quest. The ordinary merger discards this optional field.
+						// It is neither a quest definition nor a prerequisite ID.
+						if (CheckingQuestInputs && primaryKey == "itemID" && pair.Key == "questID" &&
+							pair.Value is long id && id == 0 && databaseObject.TryGetValue("type", out object type) &&
+							Equals(type, "mmID")) continue;
 
 						Merge(merged, pair.Key, pair.Value);
 					}
@@ -1688,6 +1699,11 @@ namespace ATT
 			#endregion
 
 			#region Merge (for acquiring fields for the Item Database)
+			// Only validate raw input. Later passes reuse Merge to attach
+			// derived fields, including zero for absent tracking quests.
+			// The graph checker separately validates the processed rules.
+			private static bool CheckingQuestInputs => CheckQuestsOnly && CurrentParseStage < ParseStage.Validation;
+
 			/// <summary>
 			/// Merge the array data!
 			/// </summary>
@@ -1702,6 +1718,14 @@ namespace ATT
 				{
 					LogError($"Failed merging int-array '{field}' from [{ToJSON(value)}]", item);
 					return;
+				}
+
+				// Both sourceQuest and sourceQuests arrive here before conversion
+				// and deduplication. A rounded ID must never create an edge.
+				if (CheckingQuestInputs && field == "sourceQuests")
+				{
+					foreach (var source in newList)
+						if (!QuestPrerequisites.ValidateInputNumber(field, source)) return;
 				}
 
 				// Attempt to get the old list data.
@@ -1867,8 +1891,12 @@ namespace ATT
 					return;
 				}
 
-				// Convert the name of the field to something more standardized.
-				switch (field = ConvertFieldName(field))
+				// Check both spellings of the threshold and faction-specific IDs
+				// before the generic numeric merger can coerce them to integers.
+				field = ConvertFieldName(field);
+				if (CheckingQuestInputs && (field == "sqreq" || field == "questID" || field == "questIDA" || field == "questIDH") &&
+					!QuestPrerequisites.ValidateInputNumber(field, value)) return;
+				switch (field)
 				{
 					case "g":
 						{
@@ -2245,8 +2273,12 @@ namespace ATT
 							}
 
 							// Integer Data Type Fields
-							if (ObjectData.ContainsObjectType(field))
+							if (ObjectData.TryGetObjectType(field, out ObjectData constructor))
 							{
+								// The resolved constructor table includes aliases such as hqt.
+								if (CheckingQuestInputs && constructor.ConvertedKey == "questID" &&
+									!QuestPrerequisites.ValidateInputNumber(field, value)) return;
+
 								if (value.TryConvert(out decimal valueID) && valueID > 0)
 								{
 									item[field] = valueID;
@@ -2405,6 +2437,12 @@ namespace ATT
 				// clean up unique quests being treated as one quest for purposes that are irrelevant to Retail
 				if (data2.TryGetValue("aqd", out IDictionary<string, object> aqd) && data2.TryGetValue("hqd", out IDictionary<string, object> hqd))
 				{
+					// Splitting or coalescing faction copies reads these IDs as longs
+					// before either dictionary passes through the field merger.
+					if (CheckingQuestInputs &&
+						((aqd.TryGetValue("questID", out object a) && !QuestPrerequisites.ValidateInputNumber("aqd.questID", a)) ||
+						(hqd.TryGetValue("questID", out object h) && !QuestPrerequisites.ValidateInputNumber("hqd.questID", h)))) return;
+
 					// questID used in both faction data objects
 					if (aqd.TryGetValue("questID", out long aQuestID) && hqd.TryGetValue("questID", out long hQuestID))
 					{

@@ -219,11 +219,29 @@ namespace ATT
 		private static bool Integer(object raw, out long value)
 		{
 			value = 0;
+			// Check Lua doubles before decimal conversion can round a small
+			// fraction away. An integer-valued float such as 1.0 is valid.
+			if (raw is double d) return d == Math.Truncate(d) && d.TryConvert(out value);
+			if (raw is float f) return f == Math.Truncate(f) && f.TryConvert(out value);
 			return !(raw is bool || raw is string) && raw.TryConvert(out decimal number) &&
 				number == decimal.Truncate(number) && number.TryConvert(out value);
 		}
 
 		private static bool PositiveId(object raw, out long id) => Integer(raw, out id) && id > 0;
+
+		// Standalone imports check the actual value before a merge can round
+		// it, turn a boolean into an ID or discard a duplicate. Only the final
+		// graph knows the number of prerequisites for the upper bound on k.
+		internal static bool ValidateInputNumber(string field, object raw)
+		{
+			bool threshold = field == "sqreq";
+			if (threshold ? Integer(raw, out long count) && count >= 0 : PositiveId(raw, out _)) return true;
+
+			string code = threshold ? "invalid-threshold" : "invalid-quest-id";
+			string expected = threshold ? "a nonnegative integer" : "a positive integer";
+			Framework.LogError($"{code}: {field}={ToolJson.Data.Serialize(SourceValue(raw))} requires {expected}.");
+			return false;
+		}
 
 		// These fields can let a character skip a source. A field's presence
 		// alone never proves that the character has actually met its condition.

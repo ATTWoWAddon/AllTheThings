@@ -3,10 +3,12 @@
 from __future__ import annotations
 
 import hashlib
+import json
 import sys
 import tempfile
 import unittest
 from pathlib import Path
+from string import Template
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
@@ -15,7 +17,15 @@ from check import inspect, status_code
 from graph import Graph, analyze
 from projection import ROOT, inventory, lua, project
 from replay import replay
-from report import Report, dump, markdown, read_model, state_label, unresolved_lookups
+from report import (
+    Report,
+    compare,
+    dump,
+    markdown,
+    read_model,
+    state_label,
+    unresolved_lookups,
+)
 
 
 def fixture(
@@ -34,10 +44,10 @@ local i,q,n,h=a.CreateItem,a.CreateQuest,a.CreateNPC,a.CreateCustomHeader
             encoding="utf-8",
         )
         mode = "sym-items" if slots else "sym"
-        return project(
-            lua(ROOT, "project.lua", database, side, mode, str(path), stdin=slots),
-            True,
-        )
+        lines = lua(ROOT, "project.lua", database, side, mode, str(path), stdin=slots)
+        # The temporary directory changes between runs. Use the same source
+        # location so a baseline can detect a change in the fields alone.
+        return project([line.replace(str(path), path.name) for line in lines], True)
 
 
 def linked(model: Graph, node: str, kind: str = "Symbolic") -> list[str]:
@@ -49,7 +59,7 @@ def linked(model: Graph, node: str, kind: str = "Symbolic") -> list[str]:
     )
 
 
-def inspect_fixture(model: Graph) -> Report:
+def inspect_fixture(model: Graph, prior: Report | None = None) -> Report:
     """Isolate a projected fixture from unrelated guard probes in a full report."""
     guards = {
         "status": "COVERED",
@@ -63,10 +73,174 @@ def inspect_fixture(model: Graph) -> Report:
         "unknownFlags": [],
     }
     with patch("check.load", return_value=(model, {})):
-        return inspect(ROOT, "Standard", "Alliance", True, guards)
+        return inspect(ROOT, "Standard", "Alliance", True, guards, prior)
+
+
+def hash_cycle(factory: str, left: str, right: str) -> Graph:
+    """Keep the same two rows and fresh item copies while changing only ATT hash inputs."""
+    body = Template("""
+local function side(owner, attrs, item, other)
+    attrs.g={i(item,{nomerge=true,sym={{"select","achievementID",other},{"where","key","achievementID"}}})}
+    a.CreateAchievement(owner,{g={a.Create$factory(99,attrs)}})
+end
+side(21,{$left},5,22)
+side(22,{$right},6,21)
+""")
+    return fixture(body.substitute(factory=factory, left=left, right=right))
 
 
 class SymlinkTests(unittest.TestCase):
+    def test_hash_context_changes_replay_and_baseline(self) -> None:
+        """A changed hash permits an extra attachment even when the Thing ID is unchanged."""
+        for factory, field in (
+            ("NPC", "difficultyID"),
+            ("Difficulty", "instanceID"),
+            ("Difficulty", "headerID"),
+            ("Encounter", "npcID"),
+            ("Encounter", "difficultyID"),
+            ("Encounter", "cr"),
+            ("Encounter", "crs"),
+            ("CustomHeader", "r"),
+            ("CustomHeader", "c"),
+            ("CustomHeader", "races"),
+        ):
+            with self.subTest(factory=factory, field=field):
+                value = "{%d}" if field in ("crs", "c", "races") else "%d"
+                left, right = (field + "=" + value % i for i in (1, 2))
+                before = hash_cycle(factory, left, left)
+                prior = json.loads(json.dumps(inspect_fixture(before)))
+                self.assertEqual(prior["cycleSafety"], "STOPPED")
+                for walk in prior["findings"][0]["walks"]:
+                    self.assertEqual(
+                        walk["direct"],
+                        {"status": "stopped-at-earlier-identity", "steps": 5},
+                    )
+                    self.assertEqual(walk["direct"], walk["fifo"])
+                self.assertEqual(
+                    inspect_fixture(before, prior)["decision"], "NO_NEW_GAP"
+                )
+                after = hash_cycle(factory, left, right)
+                current = inspect_fixture(after, prior)
+                self.assertEqual(current["nodes"], prior["nodes"])
+                self.assertEqual(current["edges"], prior["edges"])
+                self.assertEqual(current["decision"], "VIOLATION")
+                self.assertEqual(status_code(current["decision"]), 1)
+                restored = read_model(json.loads(json.dumps(current)))
+                self.assertEqual(restored, after)
+                self.assertEqual(
+                    len(compare(prior, current, restored)["newOrChanged"]), 1
+                )
+                (finding,) = current["findings"]
+                self.assertEqual(len(finding["walks"]), 2)
+                for walk in finding["walks"]:
+                    for mode in ("direct", "fifo"):
+                        self.assertEqual(
+                            walk[mode], {"status": "reexpanded", "steps": 6}
+                        )
+
+    def test_hash_changes_without_a_violation_need_review(self) -> None:
+        """Moving both NPCs together keeps the stop but changes the reviewed evidence."""
+        prior = inspect_fixture(hash_cycle("NPC", "difficultyID=1", "difficultyID=1"))
+        current = inspect_fixture(
+            hash_cycle("NPC", "difficultyID=2", "difficultyID=2"), prior
+        )
+        self.assertEqual(current["cycleSafety"], "STOPPED")
+        self.assertEqual(current["decision"], "NEW_GAP")
+        self.assertEqual(current["comparison"]["retained"], 0)
+        self.assertIn("difficultyID=2", markdown(current))
+
+    def test_pruning_a_hash_field_creates_a_derived_state(self) -> None:
+        """The query result and original NPC keep distinct contexts for replay."""
+        g = fixture("""
+n(99,{difficultyID=2})
+i(9,{sym={{"select","npcID",99},{"prune","difficultyID"}}})
+""")
+        (edge,) = g.steps
+        self.assertEqual(edge.origin, "RuntimeDerived")
+        self.assertNotIn(edge.target, g.roots)
+        original = next(k for k in g.roots if g.states[k].node == "npcID:99")
+        self.assertEqual(g.states[original].node, g.states[edge.target].node)
+        self.assertEqual(g.states[original].hash_context, (("difficultyID", 2),))
+        self.assertEqual(g.states[edge.target].hash_context, ())
+
+    def test_detached_query_loses_inherited_difficulty(self) -> None:
+        """A selected encounter runs its own query after Symlink clears its parent."""
+        g = fixture("""
+i(7)
+a.CreateDifficulty(1,{g={a.CreateEncounter(9,{sym={{"select","itemID",7}}})}})
+i(8,{sym={{"select","encounterID",9}}})
+""")
+        self.assertFalse(g.unresolved)
+        copies = {
+            k: g.states[k] for k in g.queries if g.states[k].node == "encounterID:9"
+        }
+        self.assertEqual(len(copies), 2)
+        for key, row in copies.items():
+            expected = (("difficultyID", 1),) if key in g.roots else ()
+            self.assertEqual(row.hash_context, expected)
+            self.assertTrue(
+                any(
+                    e.source == key
+                    and e.kind == "Symbolic"
+                    and g.states[e.target].node == "itemID:7"
+                    for e in g.steps
+                )
+            )
+
+    def test_repeated_detachment_is_bounded(self) -> None:
+        """Mutually selecting NPCs may not enqueue an infinite series of copies."""
+        g = fixture("""
+a.CreateDifficulty(1,{g={
+    n(8,{sym={{"select","npcID",9}}}),
+    n(9,{sym={{"select","npcID",8}}})
+}})
+""")
+        self.assertEqual(len(g.queries), 4)
+        self.assertEqual(len(g.unresolved), 2)
+        for lookup in g.unresolved:
+            self.assertEqual(lookup["reason"], "transformed query")
+            self.assertNotIn(lookup["state"], g.roots)
+            self.assertIn(lookup["state"], g.queries)
+        self.assertEqual(inspect_fixture(g)["decision"], "UNKNOWN")
+
+    def test_hash_context_uses_effective_inputs(self) -> None:
+        """Inherit difficulty and instance. Respect EachID and faction precedence."""
+        g = fixture("""
+a.CreateInstance(46,{g={a.CreateDifficulty(3,{g={
+    n(99),a.CreateEncounter(87,{npcID=111,cr=9,crs={7,6,5,4}})
+}})}})
+h(-7,{r=2,races={8,9},c={3,2,1}})
+h(-8,{g={a.CreateDifficulty(4)}})
+a.CreateDifficulty(5,{symParent={instanceID=47}})
+n(100,{sourceParent={difficultyID=6},parent={difficultyID=7}})
+""")
+        data = json.loads(json.dumps(dump(g, analyze(g))))
+        contexts = {
+            r["node"]: r.get("hashContext") for r in data["fill"]["states"].values()
+        }
+        self.assertEqual(contexts["npcID:99"], {"difficultyID": 3})
+        self.assertEqual(contexts["difficultyID:3"], {"instanceID": 46})
+        self.assertEqual(contexts["difficultyID:4"], {"headerID": -8})
+        self.assertEqual(contexts["difficultyID:5"], {"instanceID": 47})
+        self.assertEqual(contexts["npcID:100"], {"difficultyID": 6})
+        self.assertEqual(
+            contexts["encounterID:87"],
+            {"npcID": 111, "difficultyID": 3, "crs": [7, 6, 5]},
+        )
+        self.assertEqual(contexts["headerID:-7"], {"r": 2, "c": [3, 2, 1]})
+        self.assertEqual(read_model(data), g)
+
+    def test_missing_hash_context_is_inconclusive(self) -> None:
+        """An invalid variant cannot prove a stop or qualify for baseline acceptance."""
+        prior = inspect_fixture(hash_cycle("NPC", "difficultyID=1", "difficultyID=1"))
+        bad = hash_cycle("NPC", "difficultyID=1", 'difficultyID="bad"')
+        report = inspect_fixture(bad, prior)
+        self.assertEqual(report["cycleSafety"], "UNKNOWN")
+        self.assertEqual(report["decision"], "UNKNOWN")
+        self.assertEqual(report["replay"]["walks"], 0)
+        self.assertIn("hash context", markdown(report))
+        self.assertEqual(read_model(report), bad)
+
     def test_criteria_replay_distinguishes_achievements(self) -> None:
         """The second criterion 1 is new. A fresh item hash permits one extra attachment."""
         g = fixture("""

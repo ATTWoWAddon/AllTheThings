@@ -262,6 +262,91 @@ end
 -- keep its location so a replay cannot infer a return from the index alone.
 local ownerFields = { objectiveID = "questID", criteriaID = "achievementID" }
 
+-- Capture the effective inputs to Classes/base.lua's CreateHash before a
+-- replay detaches a row from its source parents. Only fixed field names and
+-- numbers enter this JSON column. An unknown value must not look absent.
+local relative = h.app.GetRelativeValue
+local function hashContext(o)
+	local key = o.key
+	if
+		key ~= "npcID"
+		and key ~= "creatureID"
+		and key ~= "encounterID"
+		and key ~= "difficultyID"
+		and key ~= "headerID"
+	then
+		return ""
+	end
+	local fields = {}
+	local function scalar(name, value)
+		if value then
+			if
+				type(value) ~= "number"
+				or not (math.abs(value) < math.huge)
+				or (name ~= "headerID" and value % 1 ~= 0)
+			then
+				return false
+			end
+			fields[#fields + 1] = '"' .. name .. '":' .. value
+		end
+		return true
+	end
+	local function list(name, values, limit)
+		if not values then
+			return true
+		end
+		if type(values) ~= "table" then
+			return false
+		end
+		local ids = {}
+		-- EachID reads an array. For header requirements ATT uses pairs,
+		-- so accept only lists whose iteration order we can reproduce.
+		for i, value in pairs(values) do
+			if i ~= #ids + 1 then
+				return false
+			end
+			if limit and i > limit then
+				break
+			end
+			if type(value) ~= "number" or value % 1 ~= 0 then
+				return false
+			end
+			ids[i] = value
+		end
+		if #ids > 0 then
+			fields[#fields + 1] = '"' .. name .. '":[' .. table.concat(ids, ",") .. "]"
+		end
+		return true
+	end
+	local known
+	if key == "difficultyID" then
+		local instance = relative(o, "instanceID")
+		local header = not instance and relative(o, "headerID")
+		if header then
+			known = scalar("headerID", header)
+		else
+			known = scalar("instanceID", instance or (o.symParent and o.symParent.instanceID))
+		end
+	elseif key == "headerID" then
+		known = list("c", o.c) and scalar("r", o.r) and (o.r or list("races", o.races))
+	else
+		known = scalar("difficultyID", relative(o, "difficultyID"))
+		if known and key == "encounterID" then
+			known = scalar("npcID", o.npcID)
+			if o.crs then
+				known = known and list("crs", o.crs, 3)
+			else
+				known = known and scalar("cr", o.cr)
+			end
+		end
+	end
+	if not known then
+		return "null"
+	end
+	return #fields > 0 and "{" .. table.concat(fields, ",") .. "}" or ""
+end
+runtime.hashContext = hashContext
+
 -- Generated occurrences (N) are entries. A resolver-created header, pruned
 -- clone or filled result (D) exists only below its particular query owner.
 local function emit(o, index, owner)
@@ -301,6 +386,8 @@ local function emit(o, index, owner)
 		key ~= "itemID" and o.itemID or 0,
 		"\t",
 		owner and (o.__serial or 0) or o.__factory,
+		"\t",
+		hashContext(o),
 		"\n"
 	)
 	-- A finalized groupfill has already attached its children. A subsequent

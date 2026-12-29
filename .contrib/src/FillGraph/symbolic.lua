@@ -165,7 +165,7 @@ end
 
 -- Popout copies and their protected header are a separate role, never a
 -- reverse link in the ordinary list. The same index includes ancestor selectors.
-local function popouts(h, rows)
+local function popouts(h, rows, hashContext)
 	local app = h.app
 	local index, build = h.references()
 	app.MODE_DEBUG_OR_ACCOUNT = true
@@ -182,7 +182,14 @@ local function popouts(h, rows)
 			local header = assert(root.g and root.g[1], "missing reference header")
 			for _, ref in ipairs(header.g) do
 				assert(not ref.g and not ref.sym and ref.parent == header, "reference retained children")
-				h.emit("P", o.__serial, assert(ref.__serial), header.skipFull and 1 or 0, ref.skipFull and 1 or 0)
+				h.emit(
+					"P",
+					o.__serial,
+					assert(ref.__serial),
+					header.skipFull and 1 or 0,
+					ref.skipFull and 1 or 0,
+					hashContext(ref)
+				)
 			end
 		end
 	end
@@ -220,13 +227,14 @@ local function itemServices(app, runtime, database, withItems)
 end
 
 -- Allocate derived states after all original rows, across every query.
-local function resultWriter(h, rows, emit, missing)
+local function resultWriter(h, rows, emit, missing, hashContext)
 	-- Project a result by provenance, never by looking up its ID again.
 	-- Preserve synthetic headers from push and the actual children left by
 	-- prune/groupfill. A modified copy must not reopen its unmodified subtree.
-	local serial = #rows
-	local function materialize(t, current)
+	local serial, detached = #rows, {}
+	local function materialize(t, owner)
 		local base = rows[t.__serial]
+		local changedHash = false
 		if
 			base
 			and t.key == base.key
@@ -250,7 +258,13 @@ local function resultWriter(h, rows, emit, missing)
 				end
 			end
 			if same then
-				return base.__serial
+				-- Symlink can prune a field or detach a row from the
+				-- difficulty it inherited, without changing its Thing.
+				local context = hashContext(t)
+				if context == hashContext(base) then
+					return base.__serial
+				end
+				changedHash = context ~= "null"
 			end
 		end
 		if not base and t.key ~= "headerID" and t.key ~= "filterID" then
@@ -259,15 +273,20 @@ local function resultWriter(h, rows, emit, missing)
 		end
 		serial = serial + 1
 		local index = serial
-		emit(t, index, current.__serial)
+		emit(t, index, owner)
 		if t.skipFill ~= 2 then
 			if t.sym then
-				-- A modified copy may select a different parent or variant.
-				-- Never borrow the original's symbolic answer in that case.
-				missing("transformed query", t.key .. ":" .. t.keyval)
+				-- Re-evaluate an otherwise identical query on the detached
+				-- copy. Only direct owners can enqueue copies, so cyclic
+				-- transformations cannot grow the queue indefinitely.
+				if changedHash and owner <= #rows then
+					detached[#detached + 1] = { row = t, index = index }
+				else
+					missing("transformed query", t.key .. ":" .. t.keyval)
+				end
 			end
 			for _, child in ipairs(t.g or {}) do
-				local sub = materialize(child, current)
+				local sub = materialize(child, owner)
 				if sub then
 					h.emit("G", index, sub)
 				end
@@ -275,7 +294,7 @@ local function resultWriter(h, rows, emit, missing)
 		end
 		return index
 	end
-	return materialize
+	return materialize, detached
 end
 
 -- Unavailable inputs affect only the query being resolved. Never invent
@@ -360,9 +379,9 @@ return function(h, runtime, database, rows, purchases, emit)
 	runtime.fill = nestedFill(h, rows, purchases)
 	itemServices(app, runtime, database, arg[3] == "sym-items")
 	local query = {}
-	local function missing(reason, detail) h.emit("U", query.current.__serial, reason, detail) end
+	local function missing(reason, detail) h.emit("U", query.index, reason, detail) end
 	installSearch(h, runtime, rows, query, missing)
-	local materialize = resultWriter(h, rows, emit, missing)
+	local materialize, detached = resultWriter(h, rows, emit, missing, runtime.hashContext)
 	-- The command processor can recurse via pop or groupfill. Bound each
 	-- query as well as the whole subprocess, including on cyclic test data.
 	local ticks
@@ -372,10 +391,12 @@ return function(h, runtime, database, rows, purchases, emit)
 			error({ "resolver limit", "instruction budget" })
 		end
 	end
-	for _, o in ipairs(rows) do
+	-- Keep the occurrence index separate from __serial, which still
+	-- identifies the original constructor for a detached symbolic copy.
+	local function resolve(o, index)
 		if o.sym then
-			query.current = o
-			h.emit("Q", o.__serial, describe(o.sym))
+			query.current, query.index = o, index
+			h.emit("Q", index, describe(o.sym))
 			h.resetResolution()
 			-- CloneObject(o, true) would share the original g table. Nested
 			-- pop and fill must never cache or prune a later query's input.
@@ -394,13 +415,19 @@ return function(h, runtime, database, rows, purchases, emit)
 				end
 			else
 				for _, result in ipairs(results or {}) do
-					local target = materialize(result, o)
+					local target = materialize(result, index)
 					if target then
-						h.emit("S", o.__serial, target, replayField(o.sym, result))
+						h.emit("S", index, target, replayField(o.sym, result))
 					end
 				end
 			end
 		end
 	end
-	popouts(h, rows)
+	for _, o in ipairs(rows) do
+		resolve(o, o.__serial)
+	end
+	for _, copy in ipairs(detached) do
+		resolve(copy.row, copy.index)
+	end
+	popouts(h, rows, runtime.hashContext)
 end

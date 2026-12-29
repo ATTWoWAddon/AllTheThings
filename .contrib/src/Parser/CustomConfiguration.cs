@@ -30,8 +30,27 @@ namespace ATT
 		{
 			string json = File.ReadAllText(filepath, Encoding.UTF8);
 			if (!required) return ToolJson.Data.Deserialize(json);
-			return Framework.ReadRequiredJsonObject(json) ?? throw new FormatException("Expected a JSON configuration object.");
+			var data = Framework.ReadRequiredJsonObject(json) ?? throw new FormatException("Expected a JSON configuration object.");
+
+			// Validate each layer before ApplyData can hide a bad override behind
+			// the earlier scalar or list. Absent paths inherit. An empty directory
+			// list intentionally clears the base flavor's inputs (e.g. Classic).
+			foreach (string field in new[] { "root-addon", "db-relative", "root-data", "shared-data" })
+			{
+				if (data.TryGetValue(field, out object value) && !IsPath(value))
+					throw new FormatException($"Expected a nonempty path string for '{field}'.");
+			}
+			foreach (string field in new[] { "json-directories", "wago-directories" })
+			{
+				if (data.TryGetValue(field, out object value) &&
+					(!(value is List<object> paths) || !paths.All(IsPath)))
+					throw new FormatException($"Expected an array of nonempty paths for '{field}'.");
+			}
+			return data;
 		}
+
+		// Never stringify a number, boolean or nested list as a directory name.
+		private static bool IsPath(object value) => value is string path && !string.IsNullOrWhiteSpace(path);
 
 		public CustomConfiguration(string filepath, bool required = false)
 		{

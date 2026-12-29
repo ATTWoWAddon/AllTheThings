@@ -33,11 +33,11 @@ def walks(model: Graph, indexes: list[int]) -> Iterator[list[int]]:
         if index not in pending:
             continue
         route = loop(model, internal, index)
-        # An objective or criterion with no owner has only a location.
-        # It cannot establish an identity-based stop. Uncovered
-        # edges keep this component UNKNOWN without blocking unrelated walks.
+        # A missing owner or unreconstructable hash cannot establish a
+        # stop. Leave these edges uncovered without blocking other walks.
         if any(
-            ":occurrence:" in model.states[model.steps[i].source].node for i in route
+            ":occurrence:" in row.node or row.hash_context is None
+            for row in (model.states[model.steps[i].source] for i in route)
         ):
             continue
         if model.steps[index].field == "g":
@@ -64,15 +64,22 @@ def encode(model: Graph, route: list[int]) -> str:
     for i in route:
         step = model.steps[i]
         row = model.states[step.source]
-        if row.skip is not False:
+        if row.skip is not False or row.hash_context is None:
             raise ValueError("Witness crosses a stopped or unknown row")
         node = row.node + (f":itemID:{row.item}" if row.item else "")
         # Carry the incoming objective set apart from the returning Thing.
         # COST needs the actual objective hits to select the quest's children.
         matches = model.states[step.target].matched_objectives
         selection = "," + ":".join(map(str, matches)) if matches else ""
+        # Restore fields on the ATT object, never on the key used to
+        # recognize an earlier occurrence of the same Thing.
+        context = "".join(
+            f"|{name}="
+            + (":".join(map(str, value)) if isinstance(value, tuple) else str(value))
+            for name, value in row.hash_context
+        )
         fields.append(
-            f"{node},{step.field},{int(row.nomerge)},{row.skip_fill}{selection}"
+            f"{node},{step.field},{int(row.nomerge)},{row.skip_fill}{selection}{context}"
         )
     return "\t".join(fields)
 

@@ -7,9 +7,10 @@ import json
 from collections import Counter
 from typing import Any
 
-from graph import Graph, Row, Step, analyze
+from graph import HASH_FIELDS, Graph, HashContext, Row, Step, analyze, hash_context
 
 Report = dict[str, Any]
+HASH_CONTEXT_VERSION = 1
 
 
 def dump(model: Graph, result: Report) -> Report:
@@ -28,6 +29,17 @@ def dump(model: Graph, result: Report) -> Report:
         if r.matched_objectives:
             # Preserve the incoming selection when round-tripping a debug model.
             row["matchedObjectives"] = list(r.matched_objectives)
+        if r.node.partition(":")[0] in HASH_FIELDS:
+            # Distinguish a verified lack of modifiers ({}) from missing
+            # evidence (null) and from reports predating this projection.
+            row["hashContext"] = (
+                None
+                if r.hash_context is None
+                else {
+                    name: list(value) if isinstance(value, tuple) else value
+                    for name, value in r.hash_context
+                }
+            )
         if r.skip_fill != "-":
             row["skipFill"] = r.skip_fill
         rows[k] = row
@@ -50,7 +62,12 @@ def dump(model: Graph, result: Report) -> Report:
         mode="Full",
         nodes=sorted({r.node for r in model.states.values()}),
         edges=edges,
-        fill={"roots": model.roots, "states": rows, "queries": model.queries},
+        fill={
+            "roots": model.roots,
+            "states": rows,
+            "queries": model.queries,
+            "hashContextVersion": HASH_CONTEXT_VERSION,
+        },
         # The overall check may still be incomplete because of local evidence
         # or a missed replay. Preserve the input scope when re-reading a model.
         scopeComplete=model.complete,
@@ -70,6 +87,14 @@ def read_model(data: Report) -> Graph:
     ):
         raise ValueError("Expected a version 1 fillGraph with explicit completeness")
     fill = data["fill"]
+    # Legacy models can still describe the static cut, but cannot prove
+    # which context-dependent ATT hash a replay would have observed.
+    legacy = "hashContextVersion" not in fill
+    if not legacy and (
+        type(fill["hashContextVersion"]) is not int
+        or fill["hashContextVersion"] != HASH_CONTEXT_VERSION
+    ):
+        raise ValueError("Unsupported Fill hash context version")
     if not all(
         isinstance(data[name], list) for name in ("nodes", "edges", "unresolved")
     ):
@@ -100,8 +125,14 @@ def read_model(data: Report) -> Graph:
     ):
         raise ValueError("Invalid symbolic query")
     for key, row in fill["states"].items():
+        node = row["node"]
+        if not isinstance(node, str):
+            raise TypeError(f"Missing node at {key}")
+        requires_context = node.partition(":")[0] in HASH_FIELDS
+        if requires_context and not legacy and "hashContext" not in row:
+            raise ValueError(f"Missing hash context at {key}")
         model.states[key] = Row(
-            row["node"],
+            node,
             row.get("skipFull"),
             row.get("requiredOpen", False),
             row.get("requiredStop", False),
@@ -109,6 +140,9 @@ def read_model(data: Report) -> Graph:
             row.get("skipFill", "-"),
             row.get("itemID", 0),
             tuple(row.get("matchedObjectives", ())),
+            hash_context(
+                node, row.get("hashContext", None if requires_context else {})
+            ),
         )
     if sorted(data["nodes"]) != sorted({r.node for r in model.states.values()}):
         raise ValueError("Typed nodes disagree with Fill states")
@@ -123,7 +157,9 @@ def read_model(data: Report) -> Graph:
 def signatures(model: Graph, result: Report) -> Counter[str]:
     """Include each internal edge instance and its endpoints, even off the witness."""
 
-    def label(key: str) -> tuple[str, str, bool, str, int, tuple[int, ...]]:
+    def label(
+        key: str,
+    ) -> tuple[str, str, bool, str, int, tuple[int, ...], HashContext | None]:
         row = model.states[key]
         return (
             key,
@@ -132,6 +168,7 @@ def signatures(model: Graph, result: Report) -> Counter[str]:
             row.skip_fill,
             row.item,
             row.matched_objectives,
+            row.hash_context,
         )
 
     counts: Counter[str] = Counter()
@@ -176,10 +213,18 @@ def compare(prior: Report, current: Report, model: Graph) -> Report:
             raise ValueError("Baseline mismatch: " + field)
     if prior["decision"] not in {"GAP", "COVERED", "NEW_GAP", "NO_NEW_GAP"}:
         raise ValueError("Baseline has a violation or incomplete checks")
+    if "hashContextVersion" not in prior["fill"]:
+        raise ValueError("Baseline lacks hash context. Regenerate and review it.")
     before = read_model(prior)
     result = analyze(before)
     if result["status"] not in {"GAP", "COVERED"}:
         raise ValueError("Unverified baseline model")
+    if any(
+        before.states[key].hash_context is None
+        for finding in result["findings"]
+        for key in finding["members"]
+    ):
+        raise ValueError("Incomplete hash context in baseline cycle")
     old = signatures(before, result)
     new = signatures(model, current)
     return {
@@ -190,7 +235,7 @@ def compare(prior: Report, current: Report, model: Graph) -> Report:
 
 
 def state_label(report: Report, key: str) -> str:
-    """Show the backing item when two occurrences share the same Thing ID."""
+    """Show why occurrences of one Thing can behave differently in Fill."""
     row = report["fill"]["states"][key]
     item = f" (itemID {row['itemID']})" if "itemID" in row else ""
     objectives = row.get("matchedObjectives", [])
@@ -198,7 +243,12 @@ def state_label(report: Report, key: str) -> str:
     if objectives:
         noun = "objective" if len(objectives) == 1 else "objectives"
         selection = f" ({noun} {', '.join(map(str, objectives))})"
-    return f"{row['node']}{item}{selection}"
+    context = row.get("hashContext", {})
+    if context is None:
+        return f"{row['node']}{item}{selection} (unknown hash context)"
+    fields = ", ".join(f"{k}={v}" for k, v in sorted(context.items()))
+    suffix = f" ({fields})" if fields else ""
+    return f"{row['node']}{item}{selection}{suffix}"
 
 
 def unresolved_lookups(report: Report) -> list[Report]:
@@ -344,6 +394,10 @@ def markdown(report: Report) -> str:
                 f"- Component {i} · "
                 + ", ".join(f"`{node}`" for node in labels_for_group[:5])
             )
+            if any(states[key].get("hashContext", {}) is None for key in members):
+                lines.append(
+                    "  ATT hash context could not be reconstructed. Affected walks were skipped."
+                )
             # A location keeps unowned rows distinct but cannot prove identity.
             for kind, reason in (
                 ("objectiveID", "An objective lacks a quest ID"),

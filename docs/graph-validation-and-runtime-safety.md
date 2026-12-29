@@ -42,16 +42,28 @@ a valid alternative is a warning. Missing or conflicting data
 requires review.
 
 The shared root, any supplied `baseconfig`, the selected `config` and
-each JSON source file in `json-directories` must contain one complete
-object per file. Trailing commas are allowed. A second object, stray text
-or a missing separator fails the check.
+each source in `json-directories` must contain one complete JSON object.
+All three JSON backends use the same reader for this standalone check.
+It accepts trailing commas and rejects comments, single quotes, missing
+separators and extra content after the object.
+
+Each configuration layer is checked before it overrides earlier values.
+`root-addon`, `root-data`, `shared-data` and `db-relative` must be nonblank
+strings. `json-directories` and `wago-directories` take arrays of nonblank
+strings. Omit a field to inherit it or use `[]` to clear a directory list.
+A malformed override names the file and field in the error.
 
 An empty configuration argument, a missing required file or an error
 during loading or processing stops the standalone check before graph
 analysis. Even with `IGNORE_ERRORS`, it returns nonzero and writes no new
-snapshot. A missing quest reference in successfully loaded data still
-goes to review. Confirm the flavor and phase in the `Quest prerequisites`
-summary.
+snapshot. Confirm the flavor and phase in the `Quest prerequisites` summary.
+
+The Parser checks for a source before the graph looks for a quest definition.
+Suppose quest 31 requires quest 99. If 99 is otherwise absent, the Parser
+reports `Referenced Source Quest 99 has not been Sourced` and stops without
+a graph summary. A row such as `{npcID=98,questID=99}` can satisfy that check
+without defining quest 99. In that case the graph records `missing` for each
+affected faction. This finding alone leaves the exit status at zero.
 
 Add `debug-nolog` to save `prerequisites.json` and `prerequisites.md`
 under `.contrib/Debugging/Graph/<dbRootFolder>/`. For Retail the
@@ -109,6 +121,12 @@ when present and `N` otherwise. An explicit zero is valid.
 Check `0 ≤ k ≤ N` before solving any cycles. For a nonempty list,
 ATT reports missing requirements when `N - missing < k`. Each
 entry contributes at most once, even if it qualifies in several ways.
+
+`check-quests` validates both threshold spellings and positive quest and
+prerequisite IDs before numeric conversion and deduplication. A fractional
+value, boolean or numeric string fails the import. For example, quest 31
+cannot acquire a self-link by rounding `sourceQuest=31.2`. A nonnegative
+integer above `N` reaches graph analysis and produces `invalid-threshold`.
 
 [Quest 92106][mixed] lists 92435 and 92635 with `sqreq = 1`. Assume
 both are incomplete, both resolve and 92435 would count as missing.
@@ -202,7 +220,10 @@ checks the exit status, selected flavor and debug output in fresh processes.
 | Highmountain [39386 and 39417][high], Stormsong Valley [52068][storm1] and [52069][storm2], Bastion [58184 and 58185][bastion], Azure Span [66141, 66557 and 70627][azure] | Preserve all four cycles. Breadcrumbs allow progress without a mandatory-cycle error. |
 | [92106][mixed], [72656][zero] and [90735][five] | Count a breadcrumb only once even when complete. Respect zero. For 90735, four of seven fall short and five suffice. |
 | [SoD 79536][library] requires 20 of 16 listed entries | Report a threshold error even if all 16 are complete. The [source note][books] calls out missing books. Leave the intended count to maintainers. |
-| Unresolved source, incompatible faction data or an unverified alternate completion | Report uncertainty where it affects the result. Never combine options from different scenarios. |
+| A path replaced by an array, a directory list replaced by a string, or a comment after the JSON object | Reject the input with and without debug output. Never fall back to a different data set. |
+| Lua `sqreq=1.1`, `sourceQuestNumRequired=-0.1`, `sqreq=true` or `sourceQuest=31.2` | Fail before building the graph. Keep `sqreq=0` valid. |
+| Quest 31 requires 99, first absent and then tracked only by an NPC | Fail the source check in the first case. In the second, report two `missing` entries across the factions. |
+| Conflicting faction data or an unverified alternate completion | Report uncertainty where it affects the result. Never combine options from different scenarios. |
 
 ## 3. Parser diagnostics
 
@@ -365,6 +386,9 @@ python3 -m unittest discover -s .contrib/src/FillGraph/tests
   A pushed header or modified copy belongs to its query. Reverse references
   live under a separate popout entry with stripped children. Standard and
   Alliance are the defaults. `--all` checks both factions of every database.
+- If detaching a result changes only its hash inputs, resolve its own symbolic
+  query once. A further transformation needing another query stays unresolved.
+  Each lookup counts separately, even if the original lacked the same target.
 - Optionally pass a matching Wago Item CSV with `--retail-items`. Only Retail
   uses its `InventoryType` column for `invtype`. The separate `direct-cost-sym-items`
   report records the filename, row count and SHA-256. Missing rows, unavailable
@@ -407,7 +431,10 @@ true covers the cycle. Stopping `root` violates `requiredOpen`.
 
 Keep a reviewed complete report separately. To compare every internal
 edge, rerun the same scope and optional Item snapshot with `--baseline FILE`.
-Changed queries or moved occurrences can require review again.
+The comparison includes each endpoint's `hashContext`. Moved occurrences,
+changed queries or changed hash inputs can require review even when both
+replays stop. Regenerate and review baselines that predate
+`fill.hashContextVersion = 1`. Older models still support the static cut.
 
 | Exit | Meaning |
 | --- | --- |
@@ -428,6 +455,20 @@ recomputation, while a [clone][clone] can retain a cached value.
 Inherited difficulty can change. For the same encounter, creature lists
 `{12, 345}` and `{123, 45}` both append `12345`. Labels can collide or
 be absent. Keep merge behavior separate from the identity rules below.
+
+The offline checker stores the following inputs in each affected state's
+`hashContext`. Replay restores them on the Lua object and lets ATT compute
+the hash. They never change the node used to recognize a return.
+
+| Row | Inputs retained for replay |
+| --- | --- |
+| NPC or creature | Effective `difficultyID`, including inherited values. |
+| Encounter | `npcID`, effective `difficultyID` and the first three creature IDs in order. `crs` takes precedence over `cr`. |
+| Difficulty | Effective `instanceID`, otherwise `headerID`, then `symParent.instanceID`. |
+| Header | Class list `c` in order and faction `r` or, if absent, the ordered `races` list. |
+
+An empty object means no modifiers applied. `null` means the inputs could
+not be reconstructed. Affected walks remain uncovered and cannot prove a stop.
 
 ### Verify `skipFull` offline
 
@@ -504,6 +545,8 @@ work, peak memory and worst frame time before setting runtime limits.
 | Verified | [World Quest reward loading][reward] | Stop while waiting, allow the immediate Fill and stop again before adding rewards. Check each reward separately. |
 | Verified | Two quests each link from objective 1 to the other quest | Visit both objectives. Stop on the fourth step at the original objective. |
 | Verified | Two achievements each link from criterion 1 via a `nomerge` item to the other achievement | Visit both criteria. Both replay modes detect a repeat attachment on step six and report `VIOLATION`. |
+| Verified | Both achievements contain NPC 99 and link through `nomerge` items | Equal difficulties stop at step five. Changing just one allows another attachment at step six in both modes. A baseline cannot suppress the `VIOLATION`. |
+| Verified | Both NPC difficulties change together, or one cannot be reconstructed | Matching new difficulties give `NEW_GAP` against the old evidence. An unreadable difficulty gives `UNKNOWN`. |
 | Verified | An unrelated objective contains the paying item | Exclude that branch from the purchase. Keep it on direct quest entry. |
 | Verified | #2808 Cost and Reward control | An ordinary copy stops at the return. A fresh `nomerge` hash produces `reexpanded`. |
 | Verified | Unmodeled entry | Report incomplete coverage. |

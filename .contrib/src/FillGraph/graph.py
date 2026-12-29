@@ -4,7 +4,51 @@ from __future__ import annotations
 
 from collections import deque
 from dataclasses import dataclass, field
+from math import isfinite
 from typing import Any, NamedTuple
+
+# Only these classes need extra CreateHash inputs beyond the node and backing
+# item. Keep them on the occurrence so they never split a returning Thing.
+HASH_FIELDS = {
+    "npcID": {"difficultyID"},
+    "creatureID": {"difficultyID"},
+    "encounterID": {"npcID", "difficultyID", "cr", "crs"},
+    "difficultyID": {"instanceID", "headerID"},
+    "headerID": {"c", "r", "races"},
+}
+HashContext = tuple[tuple[str, int | float | tuple[int, ...]], ...]
+
+
+def hash_context(node: str, data: Any) -> HashContext | None:
+    """Validate projected or saved fields. Null means no reliable replay."""
+    if data is None:
+        return None
+    allowed = HASH_FIELDS.get(node.partition(":")[0], set())
+    if not isinstance(data, dict) or not data.keys() <= allowed:
+        raise ValueError(f"Invalid hash context for {node}")
+    if any(
+        a in data and b in data
+        for a, b in (("cr", "crs"), ("instanceID", "headerID"), ("r", "races"))
+    ):
+        raise ValueError(f"Conflicting hash inputs for {node}")
+    fields: list[tuple[str, int | float | tuple[int, ...]]] = []
+    for name, value in sorted(data.items()):
+        if name in {"crs", "c", "races"}:
+            if (
+                not isinstance(value, list)
+                or not value
+                or (name == "crs" and len(value) > 3)
+                or any(type(i) is not int for i in value)
+            ):
+                raise ValueError(f"Invalid hash list {name} for {node}")
+            # ATT concatenates IDs in traversal order, including repeats.
+            value = tuple(value)
+        elif type(value) is not int and not (
+            name == "headerID" and type(value) is float and isfinite(value)
+        ):
+            raise ValueError(f"Invalid hash field {name} for {node}")
+        fields.append((name, value))
+    return tuple(fields)
 
 
 @dataclass(frozen=True, slots=True)
@@ -21,6 +65,8 @@ class Row:
     # Only a COST entry through matching objectives restricts the quest's g.
     # This is expansion context, never part of the quest's node identity.
     matched_objectives: tuple[int, ...] = ()
+    # An empty tuple is a known absence of modifiers. None is inconclusive.
+    hash_context: HashContext | None = ()
 
 
 class Step(NamedTuple):

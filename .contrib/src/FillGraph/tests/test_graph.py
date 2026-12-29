@@ -277,6 +277,42 @@ class CutTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             compare(old, new, g)
 
+    def test_baseline_requires_reconstructable_hashes(self) -> None:
+        """Legacy evidence can define a static cut, but cannot certify a replay."""
+        g = bypass()
+        g.states["C"] = Row("encounterID:4", False)
+        current = snapshot(g)
+        prior = snapshot(g)
+        row = prior["fill"]["states"]["C"]
+        self.assertEqual(row.pop("hashContext"), {})
+        with self.assertRaisesRegex(ValueError, "Missing hash context"):
+            compare(prior, current, g)
+        del prior["fill"]["hashContextVersion"]
+        self.assertIsNone(read_model(prior).states["C"].hash_context)
+        with self.assertRaisesRegex(ValueError, "Regenerate"):
+            compare(prior, current, g)
+        for version in (True, 2):
+            prior["fill"]["hashContextVersion"] = version
+            with self.assertRaisesRegex(ValueError, "version"):
+                read_model(prior)
+
+        # Null differs from {}. Ill-typed values and ambiguous selectors
+        # must never silently collapse to the same unmodified ATT hash.
+        prior["fill"]["hashContextVersion"] = 1
+        invalid: tuple[object, ...] = (
+            None,
+            [],
+            {"difficultyID": True},
+            {"races": [1]},
+            {"crs": [1, 2, 3, 4]},
+            {"crs": [1.2]},
+            {"crs": [1], "cr": 2},
+        )
+        for context in invalid:
+            with self.subTest(context=context), self.assertRaises(ValueError):
+                row["hashContext"] = context
+                compare(prior, current, g)
+
     def test_malformed_and_incomplete_models(self) -> None:
         """Reject mismatched evidence. An absent flag is unknown, never an open row."""
         data = snapshot(bypass())

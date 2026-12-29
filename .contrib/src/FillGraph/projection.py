@@ -5,6 +5,7 @@ from __future__ import annotations
 import csv
 import hashlib
 import io
+import json
 import re
 import subprocess
 from collections import Counter, defaultdict
@@ -13,7 +14,7 @@ from pathlib import Path
 from typing import Any
 from xml.etree import ElementTree
 
-from graph import Graph, Row, Step
+from graph import Graph, Row, Step, hash_context
 
 TOOL = Path(__file__).resolve().parent
 ROOT = TOOL.parents[2]
@@ -161,7 +162,7 @@ def project(lines: list[str], symbolic: bool) -> Graph:
             # combined stream. Do not retain derived results or their steps.
             derived.add(index)
             continue
-        node, at, skip, fresh, skip_fill, *variants, item, constructor = data
+        node, at, skip, fresh, skip_fill, *variants, item, constructor, context = data
         if (
             index in keys
             or skip not in {"0", "1"}
@@ -191,7 +192,12 @@ def project(lines: list[str], symbolic: bool) -> Graph:
             if value != "0":
                 node += f":{field}:{value}"
         graph.states[key] = Row(
-            node, skip == "1", nomerge=fresh == "1", skip_fill=skip_fill, item=int(item)
+            node,
+            skip == "1",
+            nomerge=fresh == "1",
+            skip_fill=skip_fill,
+            item=int(item),
+            hash_context=hash_context(node, json.loads(context)) if context else (),
         )
         # Each row may be selected independently. A previous Fill does not
         # carry its Included table into the next one.
@@ -240,7 +246,7 @@ def project(lines: list[str], symbolic: bool) -> Graph:
                 continue
             graph.steps.append(Step(key, keys[target], PURCHASE[field], field, origin))
         elif kind == "P":
-            ref, stop, leaf_stop = data
+            ref, stop, leaf_stop, context = data
             if stop not in ("0", "1") or leaf_stop not in ("0", "1"):
                 raise ValueError("Missing popout observation")
             # Only a new popout constructs this header. Its copied children
@@ -256,7 +262,16 @@ def project(lines: list[str], symbolic: bool) -> Graph:
                     Step(root, head, "Header", "references", "RuntimeDerived")
                 )
             child = root + "@" + keys[ref]
-            graph.states[child] = Row(graph.states[keys[ref]].node, leaf_stop == "1")
+            # A reference copy belongs to the new header. Its inherited
+            # hash inputs need not match those of the original row.
+            reference = graph.states[keys[ref]]
+            graph.states[child] = replace(
+                reference,
+                skip=leaf_stop == "1",
+                hash_context=hash_context(reference.node, json.loads(context))
+                if context
+                else (),
+            )
             graph.steps.append(
                 Step(head, child, "SourceReference", "sym", "RuntimeDerived")
             )

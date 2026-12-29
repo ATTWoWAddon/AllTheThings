@@ -34,4 +34,10 @@
   </Target>
   <Import Project="..\Shared\ToolCsv.props" />
   <Import Project="..\Shared\ToolJson.props" />
+  <!--
+    check-quests uses one grammar for required documents in every build.
+    ToolJson already imports the reader and license for MiniJson. Ordinary
+    imports and report writing still use the selected backend.
+  -->
+  <Import Project="..\MiniJSON\MiniJSON.props" Condition="'$(AttJsonBackend)' != 'MiniJson'" />
 </Project>

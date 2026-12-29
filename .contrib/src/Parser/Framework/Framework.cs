@@ -33,6 +33,10 @@ namespace ATT
 		/// </summary>
 		public static bool Automated { get; set; }
 
+		// Only the standalone quest check rejects lossy conversions during
+		// import. Automated exports still follow the normal merge policy.
+		internal static bool CheckQuestsOnly { get; set; }
+
 		/// <summary>
 		/// Used to represent a Lua object value which will be ignored by the Parser
 		/// </summary>
@@ -1693,17 +1697,10 @@ namespace ATT
 		}
 		#endregion
 		#region JSON Conversion
-		// Standalone checks need the entire input, including the last delimiter.
-		// MiniJSON's default reader also serves tools that accept a value prefix.
-		// The other backends already check for trailing content.
-		internal static IDictionary<string, object> ReadRequiredJsonObject(string json)
-		{
-#if ATT_USE_MINIJSON
-			return MiniJSON.Json.DeserializeDocument(json) as IDictionary<string, object>;
-#else
-			return ToDictionary(json);
-#endif
-		}
+		// Required configs and sources share one complete-document reader.
+		// The ordinary readers differ on comments, single quotes and prefixes.
+		internal static IDictionary<string, object> ReadRequiredJsonObject(string json) =>
+			MiniJSON.Json.DeserializeDocument(json) as IDictionary<string, object>;
 
 		/// <summary>
 		/// Convert the JSON string to a Dictionary with string,object pairs.

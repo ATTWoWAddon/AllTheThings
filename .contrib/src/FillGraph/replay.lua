@@ -28,11 +28,25 @@ end
 local function decode(line)
 	local rows = {}
 	for record in line:gmatch("[^\t]+") do
-		local node, field, fresh, skip, matches = record:match("^([^,]+),([^,]+),([01]),([^,]+),?([%d:]*)$")
+		local step, context = record:match("^([^|]+)(.*)$")
+		local node, field, fresh, skip, matches = step:match("^([^,]+),([^,]+),([01]),([^,]+),?([%d:]*)$")
 		local key, id = node:match("^(%a+):([%d.%-]+)")
 		local values = { nomerge = fresh == "1" or nil, skipFill = skip == "true" or tonumber(skip) }
 		for name, num in node:gmatch(":(%a+):([%d.%-]+)") do
 			values[name] = tonumber(num)
+		end
+		-- Let ATT compute the hash from the actual fields. The node string
+		-- used to detect a return must remain independent of these values.
+		for name, encoded in context:gmatch("|(%a+)=([^|]+)") do
+			if name == "crs" or name == "c" or name == "races" then
+				local ids = {}
+				for id in encoded:gmatch("[^:]+") do
+					ids[#ids + 1] = assert(tonumber(id))
+				end
+				values[name] = ids
+			else
+				values[name] = assert(tonumber(encoded))
+			end
 		end
 		rows[#rows + 1] =
 			{ node = node, key = key, id = tonumber(id), field = field, values = values, matches = matches }
