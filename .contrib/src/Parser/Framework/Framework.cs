@@ -2118,6 +2118,10 @@ namespace ATT
 			// Setup the output folder (/db)
 			if (outputFolder.Exists)
 			{
+				// Validate before writing any files. The reader can index all Int64
+				// values, but Lua 5.1 may merge two referenced IDs into one key.
+				ValidateObjectExportKeys();
+
 				// Mark references to the Custom Headers in Root Categories
 				foreach (var containerKeyValue in Objects.AllContainers)
 				{

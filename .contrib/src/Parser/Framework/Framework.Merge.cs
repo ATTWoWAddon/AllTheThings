@@ -29,6 +29,10 @@ namespace ATT
 		{
 			// ObjectDB needs the original keys even when they look like array indices.
 			var dict = ParseAsStringDictionary(table, "ObjectDB");
+			// The shared proxy rejects bad writes before merging them. Its final
+			// records alone cannot tell us that an earlier assignment failed.
+			if (dict.TryGetValue("ObjectDBError", out string message))
+				throw new ObjectDBMergeException(new InvalidDataException(message));
 
 			// Iterate through the pairs and determine what goes where.
 			foreach (var pair in dict)

@@ -1,3 +1,4 @@
+-- Shared Parser globals, persistent database proxies and exported Lua expressions.
 local AllowedNilGlobals = {
 	CurrentSubFileName = 1,
 }
@@ -50,9 +51,10 @@ do
 -- Some containers have constant, export, description, lore, model.
 -- Refer to the individual containers for more info.
 -- Database Container injections contain a bunch of small modifications / additions, but since we're using it everywhere, it is losing the data due to what is known as "data chomping" with how we are using it. To combat this, the tables are designed to persist their structures despite the root being freed every time a new file is loaded and processed.
---- Options controlling database merge warnings.
+--- Options controlling database validation and merge warnings.
 ---@class ATTDatabaseContainerOptions
 ---@field IgnoreValueConflicts? boolean # Suppress warnings for differing scalar values.
+---@field Validate? fun(key: any, value: any): boolean # Reject a whole assignment before looking up or changing its destination.
 
 --- Recursively merges source entries into the destination without replacing existing values.
 ---@param t table # Source table.
@@ -146,9 +148,9 @@ GlobalDBs = {}
 ---@return table # Database proxy.
 CreateDatabaseContainer = function(name, noSubMeta, options)
 	local backingTable = setmetatable({}, (noSubMeta and type(noSubMeta) == "table" and noSubMeta or backingTableMetaNoSubMeta) or backingTableMeta);
-	local db = setmetatable({
-		__Options = options or {}
-	},{
+	-- Keep options in the closure. Any field on the proxy, even "__Options",
+	-- would bypass both metamethods when used as a database key.
+	local db = setmetatable({}, {
 		--- Reads an entry from the backing database.
 		---@param t table # Database proxy.
 		---@param key any # Entry key.
@@ -161,9 +163,10 @@ CreateDatabaseContainer = function(name, noSubMeta, options)
 		---@param key any # Entry key.
 		---@param value any # Value to merge when it is a table.
 		__newindex = function(t, key, value)
+			if options and options.Validate and not options.Validate(key, value) then return end
 			if value and type(value) == "table" then
 				local o = backingTable[key];
-				RecursivelyMergeData(value, o, name.."."..key..".", t.__Options)
+				RecursivelyMergeData(value, o, name.."."..key..".", options)
 			else print("WARN: Ignoring DB value! Can only assign Table values",key,"=>",value)
 			end
 		end,
@@ -172,6 +175,56 @@ CreateDatabaseContainer = function(name, noSubMeta, options)
 	GlobalDBs[name] = backingTable
 	return db;
 end
+
+-- Parser binds error() to a recoverable diagnostic. Keep the first rejected
+-- write for the fatal GlobalDBs merge, even if later writes are valid.
+local function RejectObject(message)
+	GlobalDBs.ObjectDBError = GlobalDBs.ObjectDBError or message
+	return false
+end
+
+--- Check the original key before a lazy lookup can convert "31" and replace [31].
+---@param key any # ID supplied by a read, nested write or whole record assignment.
+---@return boolean # Only integer keys can reach the backing table.
+local function ValidObjectKey(key)
+	if type(key) == "number" and key % 1 == 0 then return true end
+	local label = type(key) == "string" and string.format("%q", key) or tostring(key)
+	return RejectObject("ObjectDB[" .. label .. "] must have an integer ID.")
+end
+
+--- Check incoming names before a conflict can hide a bad value and merge its siblings.
+---@param id any # Unconverted proxy key.
+---@param entry any # Proposed record, including only the fields supplied by this write.
+---@return boolean # False prevents any part of this write from being applied.
+local function ValidateObjectEntry(id, entry)
+	if not ValidObjectKey(id) then return false end
+	if type(entry) ~= "table" then
+		return RejectObject("ObjectDB[" .. id .. "] must be a table with named fields.")
+	end
+	local text = rawget(entry, "text")
+	if text == nil or type(text) == "string" then return true end
+	if type(text) ~= "table" then
+		return RejectObject("ObjectDB[" .. id .. "].text must be a string or a locale table.")
+	end
+	for locale, name in pairs(text) do
+		if type(locale) ~= "string" then
+			return RejectObject("ObjectDB[" .. id .. "].text must use string locale keys.")
+		end
+		if type(name) ~= "string" then
+			return RejectObject("ObjectDB[" .. id .. "].text." .. locale .. " must be a string.")
+		end
+	end
+	return true
+end
+
+-- A nested write starts with a read. Give a rejected lookup a detached entry
+-- so ObjectDB[bad].text.tw cannot touch a real record or mask the diagnostic.
+ObjectDB = CreateDatabaseContainer("ObjectDB", {
+	__index = function(t, key)
+		if not ValidObjectKey(key) then return setmetatable({}, dataEntryMeta) end
+		return backingTableMeta.__index(t, key)
+	end,
+}, { IgnoreValueConflicts = true, Validate = ValidateObjectEntry })
 end
 
 -- Create the Database Containers.
@@ -194,7 +247,6 @@ ItemDBConditional = CreateDatabaseContainer("ItemDBConditional", {
 });
 -- Currently, multiple ItemIDs get assigned to one MountID leading to a conflict/overwrite
 MountDB = CreateDatabaseContainer("MountDB", nil, {IgnoreValueConflicts=true});
-ObjectDB = CreateDatabaseContainer("ObjectDB", nil, {IgnoreValueConflicts=true});
 QuestDB = CreateDatabaseContainer("QuestDB");
 RecipeDB = CreateDatabaseContainer("RecipeDB");
 -- Currently, multiple ItemIDs get assigned to one SpeciesID leading to a conflict/overwrite

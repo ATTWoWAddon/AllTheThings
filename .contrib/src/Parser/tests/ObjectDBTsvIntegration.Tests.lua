@@ -22,6 +22,21 @@ local objects = GlobalDBs.ObjectDB
 assert(objects[116].text.tw == "Dynamic" and objects[118].text.de == "Conditional")
 assert(next(objects[125].text) == nil and objects[126].text == "" and objects[127].text.en == "")
 
+-- A fatal proxy write must leave no partial changes in memory. Check the
+-- original entry itself, since an aborted CLI build has no files to inspect.
+local original = objects[116]
+ObjectDB[116] = { text = { tw = 123, de = "Partial" }, model = 4321 }
+assert(GlobalDBs.ObjectDBError == "ObjectDB[116].text.tw must be a string.")
+assert(original.text.tw == "Dynamic" and original.text.de == nil and original.model == nil)
+ObjectDB["0116"].text.tw = "Wrong entry"
+assert(objects[116] == original and original.text.tw == "Dynamic" and rawget(objects, "0116") == nil)
+assert(GlobalDBs.ObjectDBError == "ObjectDB[116].text.tw must be a string.")
+
+-- Other containers still accept numeric strings and fill only missing fields.
+MountDB["116"] = { text = { tw = "First" } }
+MountDB[116] = { text = { tw = "Second", de = "Added" } }
+assert(MountDB[116].text.tw == "First" and MountDB[116].text.de == "Added")
+
 -- Missing unrelated NameDB tables are normal for an objects-only build.
 -- Keep the addon's globals separate from the Parser's strict shared globals.
 local api = { FilterConstants = {}, HeaderConstants = {}, WOWAPI = {} }
@@ -45,6 +60,10 @@ assert(en[111] == "~literal" and en[112] == "a\"b]]\\t\t\n\r")
 assert(en[113] == "C_Test()" and en[114] == "GetItemInfo(4)" and en[115] == "_.test")
 assert(en[117] == "~group" and en[119] == "-- TODO")
 assert(en[103] == "  空白  " and en[105] == nil and en[108] == nil)
+-- Lua 5.1 doubles distinguish adjacent integers up to 2^53 and even
+-- integers just above it. The Parser must keep all three names distinct.
+assert(en[9007199254740991] == "Before" and en[9007199254740992] == "Boundary")
+assert(en[9007199254740994] == "After")
 assert(en[121] == "|cff112233~literal|r")
 local de = loadNames("deDE")
 assert(de[102] == "" and de[103] == "   " and de[106] == "Deutsch")

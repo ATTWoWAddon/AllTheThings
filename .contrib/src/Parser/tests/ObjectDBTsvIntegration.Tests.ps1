@@ -45,9 +45,10 @@ function Test-ObjectDBBuilds([string] $Parser, [string] $Root, [string] $TsvFile
 	$shared = [IO.Directory]::CreateDirectory((Join-Path $Root '.contrib/.db/fixture')).FullName
 	$data = [IO.Directory]::CreateDirectory((Join-Path $Root '.contrib/.db/standard')).FullName
 
-	# A custom shared directory needs no shard store. Reuse the C# fixture's
-	# TSV, where object 101 has a German name that only enabled builds export.
+	# Load the production proxy before the synthetic shared records. A plain
+	# table would bypass key conversion and conflict handling in .main.lua.
 	Copy-Item -LiteralPath $TsvFile -Destination $raw
+	Copy-Item -LiteralPath (Join-Path $PSScriptRoot '../../../.db/shared/.main.lua') -Destination $shared
 	Copy-Item -LiteralPath (Join-Path $PSScriptRoot 'ObjectDBTsvIntegration.Fixture.lua') -Destination $shared
 	[IO.File]::WriteAllText((Join-Path $base 'root.config'), '{"shared-data":"../.db/fixture","root-data":"../.db/standard","SINGULAR_PLURAL_FIELDS_LONG":{},"IgnoreWowheadRetrieval":true}')
 	$log = Join-Path $Root 'parser.log'
@@ -83,7 +84,7 @@ POST_PROCESSING_FUNCTIONS[1] = function()
 	AllTheThings.ObjectDB = { [2147483652] = { text = "Large", model = 5432 } }
 end
 GlobalDBs.ObjectDB[161] = { text = {} }
-GlobalDBs.ObjectDB[162] = { text = { tw = FixtureSpellName(123) } }
+GlobalDBs.ObjectDB[162] = { text = { tw = WOWAPI_GetSpellName(123) } }
 GlobalDBs.ObjectDB[163] = { text = { tw = "" } }
 '@
 
@@ -106,7 +107,27 @@ GlobalDBs.ObjectDB[163] = { text = { tw = "" } }
 			Lua = 'AllTheThings.ObjectDB = { [1] = { text = "One" }, [2] = { text = { tw = 123 } } }'
 			Expected = 'ObjectDB[2].text.tw must be a string'
 		}
-		@{ Name = 'mixed-function'; Lua = 'GlobalDBs.ObjectDB[102].text.tw = FixtureSpellName'; Expected = 'ObjectDB[102].text.tw must be a string' }
+		@{ Name = 'mixed-function'; Lua = 'GlobalDBs.ObjectDB[102].text.tw = WOWAPI_GetSpellName'; Expected = 'ObjectDB[102].text.tw must be a string' }
+		# The proxy must reject the original key even on a lazy read. In
+		# particular, neither spelling of "102" may replace the numeric record.
+		@{ Name = 'proxy-key'; Lua = 'ObjectDB["102"] = { text = { de = "Neu" } }'; Expected = 'ObjectDB["102"] must have an integer ID' }
+		@{ Name = 'proxy-read'; Lua = 'local entry = ObjectDB["0102"]'; Expected = 'ObjectDB["0102"] must have an integer ID' }
+		@{ Name = 'proxy-nested'; Lua = 'ObjectDB["102"].text.de = "Neu"'; Expected = 'ObjectDB["102"] must have an integer ID' }
+		@{ Name = 'proxy-post-key'; Lua = 'POST_PROCESSING_FUNCTIONS[1] = function() ObjectDB["bad"] = {} end'; Expected = 'ObjectDB["bad"] must have an integer ID' }
+		@{ Name = 'proxy-boolean'; Lua = 'ObjectDB[true] = {}'; Expected = 'ObjectDB[true] must have an integer ID' }
+		@{ Name = 'proxy-reserved'; Lua = 'ObjectDB["__Options"] = {}'; Expected = 'ObjectDB["__Options"] must have an integer ID' }
+		# An invalid replacement must fail before a sibling locale can be
+		# added, even when merging would have kept the old valid name.
+		@{ Name = 'proxy-number'; Lua = 'ObjectDB[102] = { text = { tw = 123, de = "Neu" } }'; Expected = 'ObjectDB[102].text.tw must be a string' }
+		@{ Name = 'proxy-helper'; Lua = 'ObjectDB[102] = { text = { en = WOWAPI_GetSpellName, de = "Neu" } }'; Expected = 'ObjectDB[102].text.en must be a string' }
+		@{ Name = 'proxy-post-name'; Lua = 'POST_PROCESSING_FUNCTIONS[1] = function() ObjectDB[102] = { text = { tw = false } } end'; Expected = 'ObjectDB[102].text.tw must be a string' }
+		@{ Name = 'proxy-scalar'; Lua = 'ObjectDB[101] = { text = 123 }'; Expected = 'ObjectDB[101].text must be a string or a locale table' }
+		@{ Name = 'proxy-repaired'; Lua = 'ObjectDB[102] = { text = { de = 123 } }; ObjectDB[102].text.de = "Valid"'; Expected = 'ObjectDB[102].text.de must be a string' }
+		@{ Name = 'proxy-merge'; Lua = 'ObjectDB[102] = { text = { tw = "Replacement", de = "Neu" } }'; Expected = '' }
+		# One key rounds to its neighbor in Lua 5.1. The other rounds
+		# beyond Int64.MaxValue. Neither may reach the exported files.
+		@{ Name = 'rounded'; Lua = 'AllTheThings.Zones = { { objectID = 9007199254740992 }, { objectID = 9007199254740993 } }'; Expected = 'ObjectDB[9007199254740993] cannot be represented exactly in Lua 5.1' }
+		@{ Name = 'int64-max'; Lua = 'AllTheThings.Zones = { { objectID = 9223372036854775807 } }'; Expected = 'ObjectDB[9223372036854775807] cannot be represented exactly in Lua 5.1' }
 		@{ Name = 'split'; Lua = $split; Expected = '' }
 		@{ Name = 'key'; Lua = 'GlobalDBs.ObjectDB[102].text.zhTW = "Typo"'; Expected = 'ObjectDB[102].text.zhTW is not a supported locale' }
 		@{ Name = 'logged'; Lua = 'print("ERROR: fixture diagnostic")'; Expected = 'fixture diagnostic' }
@@ -127,7 +148,7 @@ GlobalDBs.ObjectDB[163] = { text = { tw = "" } }
 			@{ Name = 'one'; Data = '{ [1] = { text = { tw = 123 } } }'; Error = 'ObjectDB[1].text.tw must be a string' }
 			@{ Name = 'large'; Data = '{ [2147483652] = { text = { tw = 123 } } }'; Error = 'ObjectDB[2147483652].text.tw must be a string' }
 			@{ Name = 'fraction'; Data = '{ [101] = { text = "Keep" }, [33.5] = { text = "Bad" } }'; Error = 'ObjectDB[33.5] must have an integer ID' }
-			@{ Name = 'function'; Data = '{ [102] = { text = { tw = FixtureSpellName } } }'; Error = 'ObjectDB[102].text.tw must be a string' }
+			@{ Name = 'function'; Data = '{ [102] = { text = { tw = WOWAPI_GetSpellName } } }'; Error = 'ObjectDB[102].text.tw must be a string' }
 		)) {
 			$cases += @{
 				Name = "$($route.Key)-$($invalid.Name)"
@@ -191,6 +212,14 @@ GlobalDBs.ObjectDB[163] = { text = { tw = "" } }
 					!$names.Contains('[103] = "Last Lua"') -or !$tw.Contains('[102] = "Middle"') -or
 					$de.Contains('[101] = "Tor"') -ne $enabled) {
 					throw "$name did not preserve all Lua names and the expected TSV translation."
+				}
+				if ($case.Name -eq 'proxy-merge') {
+					# The first write supplies the model, name and opt-out. Only
+					# the missing German name may be added by the second write.
+					if (!$names.Contains('[102] = 4321,') -or !$de.Contains('[102] = "Neu"') -or
+						[IO.File]::ReadAllText((Join-Path $output 'Standard/Locales/zhCN.lua')).Contains('[102]')) {
+						throw "$name lost a model, a missing locale or ignoretsv."
+					}
 				}
 				if ($case.Name -eq 'singletons') {
 					# ID 1 opts out. The large ID still gets its TSV translation.

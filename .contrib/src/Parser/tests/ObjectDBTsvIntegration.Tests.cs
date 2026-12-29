@@ -339,7 +339,12 @@ internal static class ObjectDBTsvIntegrationTests
 			Row(162, "Gate", "Tor") + Row(163, "Gate", "Tor") + Row(164, "~Gate", "C_Tor()") +
 			Row(165, "Gate", "Tor", "", "Puerta", "", "", "", "", "", "", "門") +
 			Row(166, "Gate", "Tor") + Row(167, "Gate", "Tor") +
-			Row(2147483652L, "TSV large", "Gross") + Row(long.MaxValue, "Large"), Utf8);
+			Row(2147483652L, "TSV large", "Gross") +
+			// Lua 5.1 can still distinguish these keys on either side of 2^53.
+			// The CLI separately references the inexact 2^53 + 1 and Int64.MaxValue.
+			Row(9007199254740991L, "Before") + Row(9007199254740992L, "Boundary") +
+			Row(9007199254740993L, "Rounded") + Row(9007199254740994L, "After") +
+			Row(long.MaxValue, "Large"), Utf8);
 		Load(Source);
 		Check(Objects[101].Count == 1 && (string)Text(101)["tw"] == "門", "TSV invented metadata");
 		Check((string)Text(101)["es"] == (string)Text(101)["mx"], "Early mx fallback");
@@ -491,8 +496,10 @@ internal static class ObjectDBTsvIntegrationTests
 	private static void CheckExport(string root)
 	{
 		Framework.DebugMode = true;
+		// An unreferenced Int64 remains legal input, even if a Lua numeric key
+		// could not preserve it. The CLI covers the corresponding export errors.
 		foreach (long id in Objects.Keys)
-			if (id != 108 && id != long.MaxValue) Framework.OBJECTS_WITH_REFERENCES[id] = true;
+			if (id != 108 && id != 9007199254740993L && id != long.MaxValue) Framework.OBJECTS_WITH_REFERENCES[id] = true;
 		string db = Path.Combine(root, "db", "Standard");
 		Framework.Export(root, "Standard/", Directory.CreateDirectory(db));
 		string en = File.ReadAllText(Path.Combine(db, "NameDB.lua"));
@@ -503,6 +510,8 @@ internal static class ObjectDBTsvIntegrationTests
 		string tw = File.ReadAllText(Path.Combine(db, "Locales", "zhTW.lua"));
 		string ko = File.ReadAllText(Path.Combine(db, "Locales", "koKR.lua"));
 		Check(en.Contains("[107] = \"Referenced\"") && !en.Contains("[108]") && !en.Contains("Large"), "Reference filter");
+		Check(en.Contains("[9007199254740991] = \"Before\"") && en.Contains("[9007199254740992] = \"Boundary\"") &&
+			en.Contains("[9007199254740994] = \"After\"") && !en.Contains("[9007199254740993]"), "Lua numeric keys");
 		Check(en.Contains("[103] = 123,") && en.Contains("[103] = 456,"), "Icon and model");
 		Check(en.Contains("[106] = \"Scalar\"") && de.Contains("[106] = \"Deutsch\""), "Scalar translations");
 		Check(en.Contains("[120] = \"Only Lua\"") && !de.Contains("[105]"), "Lua-only or missing English");

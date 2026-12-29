@@ -299,6 +299,22 @@ namespace ATT
 		}
 
 		/**
+		 * @brief Require each referenced ObjectDB ID to round-trip through a Lua 5.1 double.
+		 * @throws InvalidDataException A numeric key would round to another object ID.
+		 */
+		private static void ValidateObjectExportKeys()
+		{
+			foreach (long id in OBJECTS_WITH_REFERENCES.Keys)
+			{
+				// Some IDs above 2^53 are exact. Int64.MaxValue rounds up to 2^63,
+				// outside the range of a safe conversion back to Int64.
+				double key = id;
+				if (key >= (double)long.MaxValue || (long)key != id)
+					throw new InvalidDataException($"ObjectDB[{id}] cannot be represented exactly in Lua 5.1.");
+			}
+		}
+
+		/**
 		 * @brief Extract only the translations a consolidated object group can safely share.
 		 * @param ids Nonempty group with the same Lua readable label.
 		 * @param translations Per-ID assignments after fallback and literal quoting.
