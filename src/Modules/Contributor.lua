@@ -71,6 +71,12 @@ local Reports = setmetatable({}, { __index = function(t,key)
 end})
 
 
+-- UnitRace gives the client's internal race name, which isn't always spelled like the race players see.
+-- Reports show these names instead: [internal name] = race name
+local RaceNameCorrections = {
+	Harronir = "Haranir",
+}
+
 -- since discord just keeps changing how they color code blocks
 -- will try to use some common format lines for easier adjustments in the future
 local ReportLineFormats = {
@@ -190,7 +196,7 @@ local function DoReport(reporttype, id)
 	if lastQuests ~= "" then
 		reportData[#reportData + 1] = "LastQuests:"..lastQuests
 	end
-	reportData[#reportData + 1] = "Character: L:"..app.Level.." R:"..app.RaceID.." \""..app.Race.."\" C:"..app.ClassIndex.." \""..app.Class.."\""
+	reportData[#reportData + 1] = "Character: L:"..app.Level.." R:"..app.RaceID.." \""..(RaceNameCorrections[app.Race] or app.Race).."\" C:"..app.ClassIndex.." \""..app.Class.."\""
 	-- somehow app.CurrentCharacter nil at this point in some situation...
 	-- maybe an app.report triggered before PLAYER_LOGIN... ?
 	local Professions = app.CurrentCharacter and app.CurrentCharacter.Professions
