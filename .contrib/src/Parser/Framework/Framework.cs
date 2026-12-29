@@ -33,6 +33,10 @@ namespace ATT
 		/// </summary>
 		public static bool Automated { get; set; }
 
+		// Only the standalone quest check rejects lossy conversions during
+		// import. Automated exports still follow the normal merge policy.
+		internal static bool CheckQuestsOnly { get; set; }
+
 		/// <summary>
 		/// Used to represent a Lua object value which will be ignored by the Parser
 		/// </summary>
@@ -798,19 +802,23 @@ namespace ATT
 		}
 
 		/// <summary>
-		/// Allows the optional Parser Config file to overwrite some built-in values for non-compile required manipulation of the Parser
+		/// Merge one config layer. The standalone quest check requires each
+		/// selected layer to load before any source data is read.
 		/// </summary>
-		public static void InitConfigSettings(string filepath, bool isMainConfig = false)
+		public static void InitConfigSettings(string filepath, bool isMainConfig = false, bool required = false)
 		{
 			if (isMainConfig) Log($"Using config: {filepath}");
 			else
 			{
 				Log($"Added config: {filepath}");
-				Console.Title += $" + {filepath.Replace("../.db/", "").Replace(".config/", "")}";
+				// Reading Console.Title is Windows-only. A noninteractive quest
+				// check must still be able to load its configuration on other hosts.
+				if (Environment.OSVersion.Platform == PlatformID.Win32NT)
+					Console.Title += $" + {filepath.Replace("../.db/", "").Replace(".config/", "")}";
 			}
 
-			if (Config == null) Config = new CustomConfiguration(filepath);
-			else Config.ApplyFile(filepath);
+			if (Config == null) Config = new CustomConfiguration(filepath, required);
+			else Config.ApplyFile(filepath, required);
 		}
 
 		/// <summary>
@@ -1689,6 +1697,11 @@ namespace ATT
 		}
 		#endregion
 		#region JSON Conversion
+		// Required configs and sources share one complete-document reader.
+		// The ordinary readers differ on comments, single quotes and prefixes.
+		internal static IDictionary<string, object> ReadRequiredJsonObject(string json) =>
+			MiniJSON.Json.DeserializeDocument(json) as IDictionary<string, object>;
+
 		/// <summary>
 		/// Convert the JSON string to a Dictionary with string,object pairs.
 		/// </summary>

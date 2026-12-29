@@ -23,9 +23,38 @@ namespace ATT
 		/// </summary>
 		internal CustomConfigurationNode this[long key] => _root[key];
 
-		public CustomConfiguration(string filepath)
+		// Normal builds allow optional layers. A standalone check must not
+		// silently inherit the previous flavor when a required layer is absent,
+		// unreadable or a JSON value that cannot define configuration keys.
+		private static object ReadFile(string filepath, bool required)
 		{
-			if (!File.Exists(filepath))
+			string json = File.ReadAllText(filepath, Encoding.UTF8);
+			if (!required) return ToolJson.Data.Deserialize(json);
+			var data = Framework.ReadRequiredJsonObject(json) ?? throw new FormatException("Expected a JSON configuration object.");
+
+			// Validate each layer before ApplyData can hide a bad override behind
+			// the earlier scalar or list. Absent paths inherit. An empty directory
+			// list intentionally clears the base flavor's inputs (e.g. Classic).
+			foreach (string field in new[] { "root-addon", "db-relative", "root-data", "shared-data" })
+			{
+				if (data.TryGetValue(field, out object value) && !IsPath(value))
+					throw new FormatException($"Expected a nonempty path string for '{field}'.");
+			}
+			foreach (string field in new[] { "json-directories", "wago-directories" })
+			{
+				if (data.TryGetValue(field, out object value) &&
+					(!(value is List<object> paths) || !paths.All(IsPath)))
+					throw new FormatException($"Expected an array of nonempty paths for '{field}'.");
+			}
+			return data;
+		}
+
+		// Never stringify a number, boolean or nested list as a directory name.
+		private static bool IsPath(object value) => value is string path && !string.IsNullOrWhiteSpace(path);
+
+		public CustomConfiguration(string filepath, bool required = false)
+		{
+			if (!required && !File.Exists(filepath))
 			{
 				_root = new CustomConfigurationNode(null);
 				return;
@@ -33,8 +62,7 @@ namespace ATT
 
 			try
 			{
-				string configText = File.ReadAllText(filepath, Encoding.UTF8);
-				object jsonObj = ToolJson.Data.Deserialize(configText);
+				object jsonObj = ReadFile(filepath, required);
 				if (jsonObj == null)
 				{
 					Framework.LogError($"Config File is not proper JSON! {filepath}");
@@ -50,9 +78,9 @@ namespace ATT
 			_root = _root ?? new CustomConfigurationNode(null);
 		}
 
-		public void ApplyFile(string filepath)
+		public void ApplyFile(string filepath, bool required = false)
 		{
-			if (!File.Exists(filepath))
+			if (!required && !File.Exists(filepath))
 			{
 				Framework.LogWarn($"Config file not found!", filepath);
 				return;
@@ -60,8 +88,7 @@ namespace ATT
 
 			try
 			{
-				string configText = File.ReadAllText(filepath, Encoding.UTF8);
-				object jsonObj = ToolJson.Data.Deserialize(configText);
+				object jsonObj = ReadFile(filepath, required);
 				if (jsonObj is null)
 				{
 					Framework.LogWarn($"Config File is not proper JSON!", filepath);

@@ -1,0 +1,27 @@
+{
+    "schemaVersion": 1,
+    "kind": "fillGraph",
+    "view": "artifact-example",
+    "complete": true,
+    "nodes": ["itemID:87399", "itemID:117387", "currencyID:677", "itemID:89176", "questID:31793"],
+    "edges": [
+        {"from": "itemID:87399", "type": "Cost", "to": "itemID:117387", "origin": "ParserDB", "field": "cost", "fromState": "root", "toState": "crate"},
+        {"from": "itemID:117387", "type": "Contains", "to": "currencyID:677", "origin": "ParserDB", "field": "g", "fromState": "crate", "toState": "fragments"},
+        {"from": "currencyID:677", "type": "Cost", "to": "itemID:89176", "origin": "ParserDB", "field": "cost", "fromState": "fragments", "toState": "starter"},
+        {"from": "itemID:89176", "type": "QuestStarter", "to": "questID:31793", "origin": "ParserDB", "field": "qs", "fromState": "starter", "toState": "quest"},
+        {"from": "questID:31793", "type": "Reward", "to": "itemID:87399", "origin": "ParserDB", "field": "g", "fromState": "quest", "toState": "reward"},
+        {"from": "itemID:87399", "type": "Cost", "to": "itemID:117387", "origin": "ParserDB", "field": "cost", "fromState": "reward", "toState": "crate"}
+    ],
+    "unresolved": [],
+    "fill": {
+        "roots": ["root"],
+        "states": {
+            "root": {"node": "itemID:87399", "skipFull": false, "requiredOpen": true},
+            "crate": {"node": "itemID:117387", "skipFull": false, "requiredOpen": true},
+            "fragments": {"node": "currencyID:677", "skipFull": false, "requiredOpen": true},
+            "starter": {"node": "itemID:89176", "skipFull": false, "requiredOpen": true},
+            "quest": {"node": "questID:31793", "skipFull": false, "requiredOpen": true},
+            "reward": {"node": "itemID:87399", "skipFull": false}
+        }
+    }
+}

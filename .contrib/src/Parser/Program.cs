@@ -12,10 +12,13 @@ namespace ATT
 {
 	class Program
 	{
+		// IGNORE_ERRORS lets normal exports continue. The standalone checker
+		// must see failures at every stage, including early ErrorCode returns.
 		private static bool _Errored;
 		private static bool Errored
 		{
-			get => !Framework.PreProcessorTags.Contains("IGNORE_ERRORS") && (_Errored || Framework.IsErrored);
+			get => (_Errored || Framework.IsErrored) &&
+				(Framework.CheckQuestsOnly || !Framework.PreProcessorTags.Contains("IGNORE_ERRORS"));
 			set
 			{
 				_Errored = value;
@@ -338,7 +341,8 @@ namespace ATT
 					char[] argSplit = new[] { '=' };
 					foreach (var arg in args)
 					{
-						string[] argPieces = arg.Split(argSplit);
+						// Paths may themselves contain an equals sign.
+						string[] argPieces = arg.Split(argSplit, 2);
 						var value = argPieces.SafeIndex(1);
 						switch (argPieces.SafeIndex(0))
 						{
@@ -348,6 +352,11 @@ namespace ATT
 								break;
 							case "debug-nolog":
 								Framework.DebugMode = true;
+								break;
+							case "check-quests":
+							case "--check-quests":
+								Framework.CheckQuestsOnly = true;
+								Framework.Automated = true;
 								break;
 							case "auto":
 								Framework.Automated = true;
@@ -376,10 +385,13 @@ namespace ATT
 					}
 				}
 
+				// Reject empty arguments even when check-quests came last. The
+				// first data pass resets Framework's errors and would hide them.
+				if (Framework.CheckQuestsOnly && Framework.IsErrored) return -1;
 				Console.Title = $"ATT Parser: {mainConfig.Replace("../.db/", "").Replace(".config/", "")}";
-				Framework.InitConfigSettings("../.db/shared/.config/root.config");
-				if (!string.IsNullOrWhiteSpace(baseConfig)) Framework.InitConfigSettings(baseConfig);
-				Framework.InitConfigSettings(mainConfig, true);
+				Framework.InitConfigSettings("../.db/shared/.config/root.config", required: Framework.CheckQuestsOnly);
+				if (baseConfig != null) Framework.InitConfigSettings(baseConfig, required: Framework.CheckQuestsOnly);
+				Framework.InitConfigSettings(mainConfig, isMainConfig: true, required: Framework.CheckQuestsOnly);
 #if DEBUG
 				Framework.InitConfigSettings("../.db/shared/.config/debug.config");
 #endif
@@ -394,10 +406,15 @@ namespace ATT
 				}
 
 				Framework.ApplyConfigSettings();
+				// The first load resets errors for interactive retries.
+				if (Framework.CheckQuestsOnly && Errored) return -1;
 			}
 			catch (FormatException configException)
 			{
 				Trace.WriteLine(configException);
+				// ErrorCode consults the preprocessor tags, which may not even
+				// exist if the first config failed. No check ran in this case.
+				if (Framework.CheckQuestsOnly) return -1;
 				Framework.WaitForUser("Press any key to close...");
 				return ErrorCode;
 			}
@@ -406,11 +423,13 @@ namespace ATT
 			string addonRootFolder = Framework.Config["root-addon"] ?? "../..";
 			string dbRootFolder = Framework.Config["db-relative"] ?? Framework.GetBaseDBRootFolder();
 
-			// Setup the output folder (/db)
-			var outputFolder = Directory.CreateDirectory($"{addonRootFolder}/db/{dbRootFolder}");
-
-			// Initialize the Tracer to log to a file.
-			if (!Framework.Automated) Tracer.GenerateLogFile(outputFolder.FullName);
+			// A standalone check must not create a DB folder or write a log there.
+			DirectoryInfo outputFolder = null;
+			if (!Framework.CheckQuestsOnly)
+			{
+				outputFolder = Directory.CreateDirectory($"{addonRootFolder}/db/{dbRootFolder}");
+				if (!Framework.Automated) Tracer.GenerateLogFile(outputFolder.FullName);
+			}
 
 			// Load the Database
 			// Since we have Object types defined in the Export static constructor, they need to exist before any data is merged in or we potentially get failed ObjectData checks
@@ -439,6 +458,8 @@ namespace ATT
 					if (Errored)
 					{
 						Trace.WriteLine("Please fix the formatting of the above Invalid JSON file(s)");
+						// The Wago pass clears this flag. Never analyze a partial load.
+						if (Framework.CheckQuestsOnly) return -1;
 						Framework.WaitForUser();
 					}
 				}
@@ -466,6 +487,7 @@ namespace ATT
 					if (Errored)
 					{
 						Trace.WriteLine("Please re-download the above Invalid CSV file(s) from wago.tools/db2");
+						if (Framework.CheckQuestsOnly) return -1;
 						Framework.WaitForUser();
 					}
 
@@ -560,6 +582,11 @@ namespace ATT
 						Framework.WaitForUser("Press any key to close...");
 						throw;
 					}
+				}
+				else if (Framework.CheckQuestsOnly)
+				{
+					// Report the missing directory before testing any required Lua globals.
+					throw new DirectoryNotFoundException($"Missing shared-data directory: {sharedRootFolder}");
 				}
 
 				// Load the main lua header file and all associated lib files first.
@@ -805,6 +832,17 @@ namespace ATT
 
 				// Now that all of the data and items have been loaded into the Database, let's Process it!
 				Framework.Process();
+				// A processing error makes even a successfully traversed graph
+				// incomplete. Do not publish it as a complete debug snapshot.
+				if (Framework.CheckQuestsOnly && Errored) return -1;
+
+				// Inspect the final quest records before the error gate or any export.
+				// Existing builds report findings without changing their exit policy.
+				// check-quests also fails on invalid thresholds and proven deadlocks.
+				bool validQuests = QuestPrerequisites.Check(Framework.Objects.AllContainers,
+					dbRootFolder, Framework.CURRENT_RELEASE_PHASE_NAME, Framework.Automated,
+					Framework.DebugMode ? addonRootFolder : null, message => Trace.WriteLine(message));
+				if (Framework.CheckQuestsOnly) return validQuests ? ErrorCode : -1;
 
 				// Let's do some debugging...
 				Trace.Write("There are ");
@@ -1177,8 +1215,9 @@ namespace ATT
 		{
 			Framework.LogDebug($"Json.Load: {fileName}");
 
-			// Load the text and then convert it to a common JSON data format.
-			var data = Framework.ToDictionary(File.ReadAllText(fileName, Encoding.UTF8));
+			// A check must not silently discard a second object or a malformed suffix.
+			string json = File.ReadAllText(fileName, Encoding.UTF8);
+			var data = Framework.CheckQuestsOnly ? Framework.ReadRequiredJsonObject(json) : Framework.ToDictionary(json);
 			if (data == null)
 			{
 				Trace.WriteLine(fileName + ": Invalid format!");
