@@ -114,10 +114,33 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				},
 			}),
 			q(98919, {	-- Conquering the Island
-				-- TODO: Wowhead doesn't list the quest giver yet. Turned in to Nizook Boof at The Merchant Coast.
+				qg = 275276,	-- Nizook Boof
+				coord = { 65.0, 34.8, MAP.THE_BARRENS },
+				races = HORDE_ONLY,
 				lvl = 50,
 				groups = {
 					objective(1),	-- 0/1 Win Darkspear Islands while controlling at least three bases
+				},
+			}),
+			q(98918, {	-- Conquering the Isles
+				qg = 275273,	-- Brelinda McFarry
+				coord = { 63.4, 58.8, MAP.THE_BARRENS },
+				races = ALLIANCE_ONLY,
+				lvl = 50,
+				groups = {
+					objective(1),	-- 0/1 Win Darkspear Islands while controlling at least three bases
+				},
+			}),
+			q(98917, {	-- Darkspear Island Domination
+				-- TODO: Wowhead doesn't list the quest giver yet. Turned in to Brelinda McFarry at Northwatch Hold.
+				timeline = { TIMELINE.CREATED_1_60_1 },
+				races = ALLIANCE_ONLY,
+				lvl = 50,
+				groups = {
+					objective(1),	-- 0/1 Win Darkspear Islands while controlling all four bases
+					i(276504, {	-- Theramore Battle Tabard
+						minReputation = { 2799, EXALTED },	-- Theramore Expeditionary Force, Exalted.
+					}),
 				},
 			}),
 			q(98895, {	-- Darkspear Islands Clash [Level 30]
@@ -239,6 +262,18 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 				lvl = { 40, 49 },
 				groups = {
 					i(285172),	-- Darkspear Standard Care Package
+				},
+			}),
+			q(98916, {	-- Take Full Control
+				-- TODO: Wowhead doesn't list the quest giver yet. Turned in to Nizook Boof at The Merchant Coast.
+				timeline = { TIMELINE.CREATED_1_60_1 },
+				races = HORDE_ONLY,
+				lvl = 50,
+				groups = {
+					objective(1),	-- 0/1 Win Darkspear Islands while controlling all four bases
+					i(276502, {	-- Darkspear Battle Tabard
+						minReputation = { 2798, EXALTED },	-- Darkspear Raiders, Exalted.
+					}),
 				},
 			}),
 			q(98903, {	-- The Battle for Darkspear Islands! (Alliance) [Level 30]

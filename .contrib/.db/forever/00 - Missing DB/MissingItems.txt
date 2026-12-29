@@ -6770,8 +6770,6 @@ i(276471),	-- Level 23 Hunter Supplies
 i(276472),	-- Level 38 Hunter Supplies
 i(276473),	-- Level 57 Hunter Supplies
 i(276474),	-- Level 60 Hunter Supplies
-i(276502),	-- Darkspear Battle Tabard
-i(276504),	-- Theramore Battle Tabard
 i(276637),	-- Currency Wallet
 i(276719),	-- DNT HEAD
 i(276721),	-- DNT CHEST
