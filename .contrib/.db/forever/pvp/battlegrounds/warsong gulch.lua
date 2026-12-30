@@ -514,6 +514,18 @@ battleground(MAP.WARSONG_GULCH, {
 					i(21568),	-- Rune of Duty
 					i(21565),	-- Rune of Perfection
 					i(21566),	-- Rune of Perfection
+					i(17348, {	-- Major Healing Draught
+						minReputation = { FACTION_WARSONG_OUTRIDERS, HONORED },	-- Warsong Outriders, Honored.
+					}),
+					i(17351, {	-- Major Mana Draught
+						minReputation = { FACTION_WARSONG_OUTRIDERS, HONORED },	-- Warsong Outriders, Honored.
+					}),
+					i(17349, {	-- Superior Healing Draught
+						minReputation = { FACTION_WARSONG_OUTRIDERS, FRIENDLY },	-- Warsong Outriders, Friendly.
+					}),
+					i(17352, {	-- Superior Mana Draught
+						minReputation = { FACTION_WARSONG_OUTRIDERS, FRIENDLY },	-- Warsong Outriders, Friendly.
+					}),
 				},
 			}),
 			n(14753, {	-- Illiyana Moonblaze <Silverwing Supply Officer>
@@ -584,6 +596,18 @@ battleground(MAP.WARSONG_GULCH, {
 					i(21568),	-- Rune of Duty
 					i(21565),	-- Rune of Perfection
 					i(21566),	-- Rune of Perfection
+					i(17348, {	-- Major Healing Draught
+						minReputation = { FACTION_SILVERWING_SENTINELS, HONORED },	-- Silverwing Sentinels, Honored.
+					}),
+					i(17351, {	-- Major Mana Draught
+						minReputation = { FACTION_SILVERWING_SENTINELS, HONORED },	-- Silverwing Sentinels, Honored.
+					}),
+					i(17349, {	-- Superior Healing Draught
+						minReputation = { FACTION_SILVERWING_SENTINELS, FRIENDLY },	-- Silverwing Sentinels, Friendly.
+					}),
+					i(17352, {	-- Superior Mana Draught
+						minReputation = { FACTION_SILVERWING_SENTINELS, FRIENDLY },	-- Silverwing Sentinels, Friendly.
+					}),
 				},
 			}),
 		}),
