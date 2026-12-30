@@ -4,6 +4,21 @@
 
 --[[
 
+IMPORTANT!
+Lorewalking is a feature that allows players to revisit storylines from Warcraft's past.
+This file contains so-called "Wrapper Quests" that start a certain Lorewalking tale and then serve as a pivot from one point in lore to another.
+Despite the faction or level identifiers for the quests, all quests while Lorewalking are neutral, have no class requirement, and are available from levels 10-90.
+Because the whole point is to tell a specific 'tale', many quests from already established quest chains are taken out of their regular placement and given to players out of their regular order.
+For us, that posed a problem because our Contributor Report feature constantly threw errors regarding Inaccurate Quest Data.
+For that reason, a function was implemented to suppress such reports because, when it comes to Lorewalking, the reports themselves are inaccurate.
+Commit that introduced the function: '5c4a754fb418c49d4a0eae26641bafe0fdcc8f17' with additional refinement in '4413dd9a6d09ac7695e650061cdf7bde826b9abf'
+
+To any and all PTR Surfers working on sourcing new Lorewalking quests:
+Before starting anything related to Lorewalking, comment out (--) the entire line containing "GetPlayerAura(463943)" in the file 'Contributor.lua' locally.
+That way, you, the contributor, will get the reports of newly introduced Wrapper Quests.
+After you have finished your work, discard that change. DO NOT commit that change to the repository.
+--]]
+
 -- Descriptions used by this file.
 local CONTAINS_EQUIPMENT_REWARDED_FROM_VARIOUS_QUESTS_AVAILABLE_THROUG_DESCRIPTION = createLocalizationString({
 	readable = "Contains Equipment rewarded from various Quests available throughout Khaz Algar.",
@@ -41,21 +56,6 @@ local LINGERING_MEMORIES_IS_AVAILABLE_ONLY_THROUGH_RECAP_EXPERIENCE_DESCRIPTION 
 		-- TODO: tw = "",
 	},
 });
-
-IMPORTANT!
-Lorewalking is a feature that allows players to revisit storylines from Warcraft's past.
-This file contains so-called "Wrapper Quests" that start a certain Lorewalking tale and then serve as a pivot from one point in lore to another.
-Despite the faction or level identifiers for the quests, all quests while Lorewalking are neutral, have no class requirement, and are available from levels 10-90.
-Because the whole point is to tell a specific 'tale', many quests from already established quest chains are taken out of their regular placement and given to players out of their regular order.
-For us, that posed a problem because our Contributor Report feature constantly threw errors regarding Inaccurate Quest Data.
-For that reason, a function was implemented to suppress such reports because, when it comes to Lorewalking, the reports themselves are inaccurate.
-Commit that introduced the function: '5c4a754fb418c49d4a0eae26641bafe0fdcc8f17' with additional refinement in '4413dd9a6d09ac7695e650061cdf7bde826b9abf'
-
-To any and all PTR Surfers working on sourcing new Lorewalking quests:
-Before starting anything related to Lorewalking, comment out (--) the entire line containing "GetPlayerAura(463943)" in the file 'Contributor.lua' locally.
-That way, you, the contributor, will get the reports of newly introduced Wrapper Quests.
-After you have finished your work, discard that change. DO NOT commit that change to the repository.
---]]
 
 local LOREWALKING = createHeader({
 	readable = "Lorewalking",
