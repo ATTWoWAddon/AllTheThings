@@ -1216,7 +1216,7 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 					}),
 					-- #if AFTER TBC
 					i(33792, {	-- Plans: Heavy Copper Longsword (RECIPE!)
-						-- #if BEOFRE MOP
+						-- #if BEFORE MOP
 						description = "This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",
 						-- #endif
 						timeline = { ADDED_2_3_0 },

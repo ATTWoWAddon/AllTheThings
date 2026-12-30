@@ -3404,7 +3404,7 @@ i(0, 2871);			-- Pet Training Dummy
 -----------------
 -- PATCH 9.0.1 --
 -----------------
--- #if ATTER 11.2.5
+-- #if AFTER 11.2.5
 i(248091, 2779);	-- Anima Wyrmling
 -- #else
 i(0, 2779);			-- Anima Wyrmling
