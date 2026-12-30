@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local BRING_THE_ROTHEAP_INNARDS_TO_RETHIEL_THE_GREENWARDEN_DESCRIPTION = createLocalizationString({
+	readable = "Bring the Rotheap Innards to Rethiel the Greenwarden and choose the extra dialogue opti...",
+	constant = "BRING_THE_ROTHEAP_INNARDS_TO_RETHIEL_THE_GREENWARDEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring the Rotheap Innards to Rethiel the Greenwarden and choose the extra dialogue option to trade them for this ring. No quest or reputation is required.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把腐肉堆内脏交给绿境守护者雷蒂尔，并选择额外的对话选项，用它们换取这枚戒指。不需要任务或声望。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 	lore = "The Wetlands is a large, wet zone below Stonewrought Dam and north of Loch Modan, covered with small rivers, lakes, and ponds. Bordered on three sides by mountains, the Wetlands are open to the ocean to the west. Adventurers seeking a route to the Wetlands must either come through sieged Dun Algaz from Loch Modan or cross the damaged Thandol Span from Arathi Highlands. The northern slopes of Wetlands are generally classed within mountains of Khaz Modan.\n\nThe Wetlands is a vast, cold swamp. Mists cloak the ground, and the overcast sky makes the land a uniform gray. Many Ironforge strongholds once stood in this region, but war has reduced them to rubble. Wild creatures, murlocs and renegade orcs now control the land. Menethil Harbor, a city on the west coast, is the Alliance's only presence in this dreary region.",
 	icon = 236853,
@@ -1100,7 +1120,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 				},
 			}),
 			q(299, {	-- Uncovering the Past
-				description = "The quest items spawn randomly in the dig site below.",
+				description = [[~L.THE_QUEST_ITEMS_SPAWN_RANDOMLY_IN_THE_DIG_DESCRIPTION]],
 				qg = 1077,	-- Prospector Whelgar
 				coord = { 38.8, 52.2, MAP.WETLANDS },
 				races = ALLIANCE_ONLY,
@@ -1695,7 +1715,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.WETLANDS, {
 				cr = 270589,	-- Nightveiled Rotheap
 				groups = {
 					i(282283, {	-- Malignant Root
-						description = "Bring the Rotheap Innards to Rethiel the Greenwarden and choose the extra dialogue option to trade them for this ring. No quest or reputation is required.",
+						description = BRING_THE_ROTHEAP_INNARDS_TO_RETHIEL_THE_GREENWARDEN_DESCRIPTION,
 						provider = { "n", 1244 },	-- Rethiel the Greenwarden
 						coord = { 56.4, 41.3, MAP.WETLANDS },
 						cost = { { "i", 279537, 1 } },	-- 1x Rotheap Innards

@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local INTERACT_WITH_THE_CAULDRON_OF_AGAMAGGANS_BLOOD_TO_DESCRIPTION = createLocalizationString({
+	readable = "Interact with the Cauldron of Agamaggan's Blood to summon the Virulent Blood of Agamagg...",
+	constant = "INTERACT_WITH_THE_CAULDRON_OF_AGAMAGGANS_BLOOD_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with the Cauldron of Agamaggan's Blood to summon the Virulent Blood of Agamaggan, a level 41 elite that drops it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与阿迦玛甘之血大锅互动，以召唤阿迦玛甘的剧毒之血——一个会掉落此物品的 41 级精英。",
+		-- TODO: tw = "",
+	},
+});
+local DIE_WITH_THE_UNFINISHED_MASTERWORK_SWORD_IN_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "Die with the Unfinished Masterwork Sword in your bags for it to become the Phantasmal B...",
+	constant = "DIE_WITH_THE_UNFINISHED_MASTERWORK_SWORD_IN_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Die with the Unfinished Masterwork Sword in your bags for it to become the Phantasmal Blade.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "带着背包中的未完成杰作剑死亡，它就会变成幻影之刃。",
+		-- TODO: tw = "",
+	},
+});
+local PROWLERS_CAN_JUMP_OUT_AT_YOU_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "Prowlers can jump out at you from the bushes; look for their big red eyes.",
+	constant = "PROWLERS_CAN_JUMP_OUT_AT_YOU_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Prowlers can jump out at you from the bushes; look for their big red eyes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "潜伏者可能会从灌木丛中向你扑来；注意它们红色的大眼睛。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 	--lore = "",
 	icon = 132368,
@@ -72,7 +128,7 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Virulent Blood of Agamaggan
-						description = "Interact with the Cauldron of Agamaggan's Blood to summon the Virulent Blood of Agamaggan, a level 41 elite that drops it.",
+						description = INTERACT_WITH_THE_CAULDRON_OF_AGAMAGGANS_BLOOD_TO_DESCRIPTION,
 						providers = {
 							{ "i", 260237 },	-- Virulent Blood of Agamaggan
 							{ "o", 614524 },	-- Cauldron of Agamaggan's Blood
@@ -425,7 +481,7 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				lvl = 35,
 				groups = {
 					objective(1, {	-- 0/1 Phantasmal Blade
-						description = "Die with the Unfinished Masterwork Sword in your bags for it to become the Phantasmal Blade.",
+						description = DIE_WITH_THE_UNFINISHED_MASTERWORK_SWORD_IN_YOUR_DESCRIPTION,
 						providers = {
 							{ "i", 258735 },	-- Phantasmal Blade
 							{ "i", 258734 },	-- Unfinished Masterwork Sword
@@ -715,7 +771,7 @@ maproot(MAP.KALIMDOR, MAP.SHENDRALAS, {
 				cr = 253394,	-- Corpsefeeder
 			}),
 			i(259461, {	-- Partially Digested Collar (QS!)
-				description = "Prowlers can jump out at you from the bushes; look for their big red eyes.",
+				description = PROWLERS_CAN_JUMP_OUT_AT_YOU_FROM_THE_DESCRIPTION,
 				coords = {
 					{ 45.1, 50.2, MAP.SHENDRALAS },
 					{ 46.5, 58.7, MAP.SHENDRALAS },

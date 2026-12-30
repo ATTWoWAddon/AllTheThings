@@ -1,6 +1,27 @@
 -------------------------------------------------------------------
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
+
+-- Descriptions used by this file.
+local CREATED_BY_CASTING_STUDY_DESCRIPTION = createLocalizationString({
+	readable = "Created by casting Study.",
+	constant = "CREATED_BY_CASTING_STUDY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Created by casting Study.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过施放“研究”制作。",
+		-- TODO: tw = "",
+	},
+});
+
 local COMPREHENSION_HEADER = createHeader({
 	readable = "Comprehension",
 	icon = 135933,
@@ -24,7 +45,7 @@ root(ROOTS.ExpansionFeatures, {
 		timeline = { TIMELINE.ADDED_1_60_1 },
 		groups = {
 			i(277651, {	-- Bundle of Scrolls
-				description = "Created by casting Study.",
+				description = CREATED_BY_CASTING_STUDY_DESCRIPTION,
 				groups = {
 					i(277493),	-- Scroll of Cat Familiar
 					i(277484),	-- Scroll of Confuse Beast
@@ -87,7 +108,7 @@ root(ROOTS.ExpansionFeatures, {
 						i(1180),	-- Scroll of Stamina
 						i( 954),	-- Scroll of Strength
 						i(211800, {	-- Scroll of Reintegration
-							description = "Consumed on use.",
+							description = [[~L.CONSUMED_ON_USE_DESCRIPTION]],
 							classes = { MAGE },
 						}),
 					},
@@ -118,7 +139,7 @@ root(ROOTS.ExpansionFeatures, {
 					},
 					groups = {
 						i(211800, {	-- Scroll of Reintegration
-							description = "Consumed on use.",
+							description = [[~L.CONSUMED_ON_USE_DESCRIPTION]],
 							classes = { MAGE },
 						}),
 						i(1712),	-- Scroll of Spirit II

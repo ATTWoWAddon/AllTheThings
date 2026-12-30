@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local OFFERED_BY_TOOGA_DURING_TOOGAS_QUEST_AFTER_A_DESCRIPTION = createLocalizationString({
+	readable = "Offered by Tooga during Tooga's Quest, after a short scene when he stops for a swim at...",
+	constant = "OFFERED_BY_TOOGA_DURING_TOOGAS_QUEST_AFTER_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered by Tooga during Tooga's Quest, after a short scene when he stops for a swim at the oasis by the ogres. He offers it to every party member for only a few seconds, so accept it quickly. He also offers it again at the end of the escort.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在图加的任务期间，图加会在食人魔旁边的绿洲停下来游泳，一小段场景之后他会提供此任务。他只会向队伍中的每名成员提供短短几秒钟，所以要迅速接受。护送结束时他还会再次提供此任务。",
+		-- TODO: tw = "",
+	},
+});
+
 local OnTooltipForGadgetzhan = [[function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < 42000 then
@@ -375,7 +395,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				},
 			}),
 			q(351, {	-- Find OOX-17/TN!
-				description = "The item that starts this quest can be found as a zone drop in Tanaris or in Zul'Farrak.",
+				description = [[~L.THE_ITEM_THAT_STARTS_THIS_QUEST_CAN_BE_DESCRIPTION]],
 				qs = 8623,	-- OOX-17/TN Distress Beacon (QS!)
 				lvl = 43,
 			}),
@@ -664,7 +684,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 					{ 41.2, 54.3, MAP.TANARIS },	-- Oasis
 					{ 66.6, 25.6, MAP.TANARIS },	-- End of the escort
 				},
-				description = "Offered by Tooga during Tooga's Quest, after a short scene when he stops for a swim at the oasis by the ogres. He offers it to every party member for only a few seconds, so accept it quickly. He also offers it again at the end of the escort.",
+				description = OFFERED_BY_TOOGA_DURING_TOOGAS_QUEST_AFTER_A_DESCRIPTION,
 				lvl = 40,
 				lockCriteria = { 1, "questID", 1560 },	-- Tooga's Quest
 				offeredDuring = 1560,	-- Tooga's Quest
@@ -1469,7 +1489,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				},
 			}),
 			o(142184, {	-- Captain's Chest
-				description = "The Captain's Chest is found in the captains quarters in one of the two ships harboured at Lost Rigger's Cove, and is one of three sources for Southsea Lamp. It only be opened by a Captain's Key, an uncommon item contained in Pirate's Footlockers, which are commonly found on Southsea mobs around Lost Rigger's Cove.",
+				description = [[~L.THE_CAPTAINS_CHEST_IS_FOUND_IN_THE_CAPTAINS_DESCRIPTION]],
 				coord = { 76.5, 45.8, MAP.TANARIS },
 				cost = { { "i", 9249, 1 } },	-- 1x Captain's Key
 				groups = {
@@ -1580,7 +1600,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 			}),
 			n(14743, {	-- Jhordy Lapforge <Engineer>
 				requireSkill = GNOMISH_ENGINEERING,
-				description = "Gnomish Engineers can speak to Jhordy to learn the recipe.",
+				description = [[~L.GNOMISH_ENGINEERS_CAN_SPEAK_TO_JHORDY_TO_LEARN_DESCRIPTION]],
 				coord = { 52.17, 27.88, MAP.TANARIS },
 				groups = {
 					r(23489),	-- Ultrasafe Transporter - Gadgetzan
@@ -1604,7 +1624,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				coord = { 52.4, 28.3, MAP.TANARIS },
 				groups = {
 					n(SPECIAL, {
-						description = "Available if a specific Quest (8977/8978) has been completed.",
+						description = [[~L.AVAILABLE_IF_A_SPECIFIC_QUEST_HAS_BEEN_COMPLETED_5F337_DESCRIPTION]],
 						sourceQuests = {
 							8978,	-- Return to Mokvar
 							8977,	-- Return to Deliana
@@ -1664,7 +1684,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 				},
 			}),
 			i(8623, {	-- OOX-17/TN Distress Beacon
-				description = "This item has a chance to drop from any creature in Tanaris and Zul'Farrak.",
+				description = [[~L.THIS_ITEM_HAS_A_CHANCE_TO_DROP_FROM_1B6E6_DESCRIPTION]],
 			}),
 			i(252908, {	-- Pattern: Supple Scorpid Boots (RECIPE!)
 				cr = 5471,	-- Dunemaul Ogre
@@ -1713,7 +1733,7 @@ maproot(MAP.KALIMDOR, MAP.TANARIS, {
 					i(9253),	-- Middle Map Fragment
 					i(9252),	-- Lower Map Fragment
 					i(9249, {	-- Captain's Key
-						description = "Unlocks the Captain's Chest located in one of the ships harboured at Lost Rigger's Cove.",
+						description = [[~L.UNLOCKS_THE_CAPTAINS_CHEST_LOCATED_IN_ONE_OF_DESCRIPTION]],
 					}),
 					i(9359),	-- Southsea Lamp (Patch 9.1.5: Renamed from 'Wirt's Third Leg')
 				},

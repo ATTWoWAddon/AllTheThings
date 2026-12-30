@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPS_IF_YOU_KILL_THE_VENTURE_CO_GOBLINS_DESCRIPTION = createLocalizationString({
+	readable = "Drops if you kill the Venture Co. goblins instead of picking their pockets; it can't be...",
+	constant = "DROPS_IF_YOU_KILL_THE_VENTURE_CO_GOBLINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops if you kill the Venture Co. goblins instead of picking their pockets; it can't be used for the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你击杀风险投资公司的地精而不是偷窃他们，它就会掉落；但它不能用于该任务。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_TENT_IN_A_BOX_AT_THE_DESCRIPTION = createLocalizationString({
+	readable = "Inside the tent, in a box at the back.",
+	constant = "INSIDE_THE_TENT_IN_A_BOX_AT_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the tent, in a box at the back.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在帐篷里面靠后位置的一个箱子里。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 	lore =
 		"The Stonetalon Mountains are craggy and forbidding. The air is usually hot, though violent rainstorms and severe winds cool the slopes and endanger travelers. The mountains are home to many fierce creatures, including hippogryphs, harpies, drakes, wyverns and kobolds. This region is inhospitable and extreme.",
@@ -400,10 +438,10 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 						provider = { "i", 210187 },	-- Venture Co. Work Order
 					}),
 					i(210188, {	-- Shredded Work Order
-						description = "Drops if you kill the Venture Co. goblins instead of picking their pockets; it can't be used for the quest.",
+						description = DROPS_IF_YOU_KILL_THE_VENTURE_CO_GOBLINS_DESCRIPTION,
 					}),
 					i(210186, {	-- Breaching Charge
-						description = "Use this on the door that's normally opened by the NPC after defeating the first boss.",
+						description = [[~L.USE_THIS_ON_THE_DOOR_THATS_NORMALLY_OPENED_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -900,8 +938,7 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 				},
 			}),
 			n(4015, {	-- Pridewing Patriarch
-				description =
-					"Can spawn after killing any Pridewing Beasts.",
+				description = [[~L.CAN_SPAWN_AFTER_KILLING_ANY_PRIDEWING_BEASTS_DESCRIPTION]],
 				coords = {
 					{ 45.2, 39.2, MAP.STONETALON_MOUNTAINS },
 					{ 44.8, 45.6, MAP.STONETALON_MOUNTAINS },
@@ -984,7 +1021,7 @@ maproot(MAP.KALIMDOR, MAP.STONETALON_MOUNTAINS, {
 		n(TREASURES, {
 			o(674126, {	-- Hidden Stash
 				coord = { 40.7, 52.7, MAP.STONETALON_MOUNTAINS },
-				description = "Inside the tent, in a box at the back.",
+				description = INSIDE_THE_TENT_IN_A_BOX_AT_THE_DESCRIPTION,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
 					i(221324),	-- Brittle Key

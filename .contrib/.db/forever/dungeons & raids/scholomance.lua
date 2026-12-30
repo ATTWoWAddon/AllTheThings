@@ -1,6 +1,45 @@
 -----------------------------------------------------
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local JANDICE_BAROV_DROPS_THIS_ITEM_WHEN_KILLED_WHICH_DESCRIPTION = createLocalizationString({
+	readable = "Jandice Barov drops this item when killed, which teaches Felcloth Bag.",
+	constant = "JANDICE_BAROV_DROPS_THIS_ITEM_WHEN_KILLED_WHICH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jandice Barov drops this item when killed, which teaches Felcloth Bag.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀詹迪斯·巴罗夫会掉落此物品，可教会制作恶魔布包。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BOSS_CAN_BE_SUMMONED_IN_RAS_FROSTWHISPERS_DESCRIPTION = createLocalizationString({
+	readable = "This boss can be summoned in Ras Frostwhisper's room using the Brazier of Beckoning or...",
+	constant = "THIS_BOSS_CAN_BE_SUMMONED_IN_RAS_FROSTWHISPERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This boss can be summoned in Ras Frostwhisper's room using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Ras Frostwhisper's room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以使用召唤火盆或祈唤火盆在拉斯特·霜语的房间召唤此首领，这些火盆可以召唤任意幽魂。\n召唤地点：拉斯特·霜语的房间。",
+		-- TODO: tw = "",
+	},
+});
+
 instanceroot(246, {	-- Scholomance
 	lore = "The Scholomance is housed within a series of crypts that lie beneath the ruined keep of Caer Darrow. Once owned by the noble Barov family, Caer Darrow fell to ruin following the Second War. As the wizard Kel'thuzad enlisted followers for his Cult of the Damned he would often promise immortality in exchange for serving his Lich King. The Barov family fell to Kel'thuzad's charismatic influence and donated the keep and its crypts to the Scourge. The cultists then killed the Barovs and turned the ancient crypts into a school for necromancy known as the Scholomance. Though Kel'thuzad no longer resides in the crypts, devoted cultists and instructors still remain. The powerful lich, Ras Frostwhisper, rules over the site and guards it in the Scourge's name - while the mortal necromancer, Darkmaster Gandling, serves as the school's insidious headmaster.",
 	icon = 136355,
@@ -92,28 +131,28 @@ instanceroot(246, {	-- Scholomance
 							{ "i",  13471 },	-- The Deed to Brill
 							{ "o", 176484 },	-- The Deed to Brill
 						},
-						description = "Can be found along the wall in Ras Frostwhisper's room.",
+						description = [[~L.CAN_BE_FOUND_ALONG_THE_WALL_IN_RAS_DESCRIPTION]],
 					}),
 					objective(2, {	-- 0/1 The Deed to Caer Darrow
 						providers = {
 							{ "i",  13448 },	-- The Deed to Caer Darrow
 							{ "o", 176485 },	-- The Deed to Caer Darrow
 						},
-						description = "Can be found right next to Alexi Barov.",
+						description = [[~L.CAN_BE_FOUND_RIGHT_NEXT_TO_ALEXI_BAROV_DESCRIPTION]],
 					}),
 					objective(3, {	-- 0/1 The Deed to Southshore
 						providers = {
 							{ "i",  13450 },	-- The Deed to Southshore
 							{ "o", 176486 },	-- The Deed to Southshore
 						},
-						description = "Can be found in the very back of the first room hidden behind some bookshelves.",
+						description = [[~L.CAN_BE_FOUND_IN_THE_VERY_BACK_OF_DESCRIPTION]],
 					}),
 					objective(4, {	-- 0/1 The Deed to Tarren Mill
 						providers = {
 							{ "i",  13451 },	-- The Deed to Tarren Mill
 							{ "o", 176487 },	-- The Deed to Tarren Mill
 						},
-						description = "Can be found on the table in the back corner just before you enter the dragon whelpling room or travel downstairs to fight Jandice Barov.",
+						description = [[~L.CAN_BE_FOUND_ON_THE_TABLE_IN_THE_DESCRIPTION]],
 					}),
 				},
 			},
@@ -125,7 +164,7 @@ instanceroot(246, {	-- Scholomance
 				qi = 13761,	-- Frozen Eggs (QI!)
 			}),
 			q(4771, {	-- Dawn's Gambit
-				description = "After completing this quest, you can return to Betina to have her give you another Gambit.",
+				description = [[~L.AFTER_COMPLETING_THIS_QUEST_YOU_CAN_RETURN_TO_DESCRIPTION]],
 				sourceQuest = 5531,	-- Betina Bigglezink
 				qg = 11035,	-- Betina Bigglezink <The Argent Dawn>
 				coord = { 71.7, 50.0, MAP.EASTERN_PLAGUELANDS },
@@ -136,14 +175,14 @@ instanceroot(246, {	-- Scholomance
 					}),
 					objective(2, {	-- 0/1 Place Dawn's Gambit
 						provider = { "i", 12368 },	-- Dawn's Gambit
-						description = "This will significantly reduce all of the nearby student's health and damage. As soon as the component opens, you should have your tank or plate/rogue dps aggro the room other than the 2 bosses and get ready to AOE.",
+						description = [[~L.THIS_WILL_SIGNIFICANTLY_REDUCE_ALL_OF_THE_NEARBY_DESCRIPTION]],
 					}),
 					i(15854),	-- Dancing Sliver
 					i(15853),	-- Windreaper
 				},
 			}),
 			q(5382, {	-- Doctor Theolen Krastinov, the Butcher
-				description = "Talk to Eva until she offers the quest.",
+				description = [[~L.TALK_TO_EVA_UNTIL_SHE_OFFERS_THE_QUEST_DESCRIPTION]],
 				qg = 11216,	-- Eva Sarkhoff
 				coord = { 70.2, 73.7, MAP.WESTERN_PLAGUELANDS },
 				lvl = 55,
@@ -291,7 +330,7 @@ instanceroot(246, {	-- Scholomance
 				},
 			}),
 			q(5463, {	-- Menethil's Gift (1/2)
-				description = "Take the Keepsake to the symbol on the floor in Baron Rivendare's room in Stratholme.",
+				description = [[~L.TAKE_THE_KEEPSAKE_TO_THE_SYMBOL_ON_THE_DESCRIPTION]],
 				sourceQuest = 5462,	-- The Dying, Ras Frostwhisper
 				qg = 11036,	-- Leonid Barthalomew the Revered <The Argent Dawn>
 				qi = 13585,	-- Keepsake of Remembrance (PQI!)
@@ -527,7 +566,7 @@ instanceroot(246, {	-- Scholomance
 		}),
 		n(TREASURES, {
 			i(12736, {	-- Frostwhisper's Embalming Fluid
-				description = "Can be found inside the chemistry lab in Scholomance, in Ras Frostwhisper's room.",
+				description = [[~L.CAN_BE_FOUND_INSIDE_THE_CHEMISTRY_LAB_IN_DESCRIPTION]],
 				provider = { "o", 175965 },	-- Frostwhisper's Embalming Fluid
 			}),
 		}),
@@ -563,16 +602,16 @@ instanceroot(246, {	-- Scholomance
 			}),
 			i(22526),	-- Bone Fragments
 			i(12843, {	-- Corruptor's Scourgestone
-				description = "Can drop from any Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 			}),
 			i(12841, {	-- Invader's Scourgestone
-				description = "Can drop from any Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 			}),
 			i(12840, {	-- Minion's Scourgestone
-				description = "Can drop from weak Undead creature in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_WEAK_UNDEAD_CREATURE_IN_THE_DESCRIPTION]],
 			}),
 			i(13920, {	-- Healthy Dragon Scale
-				description = "This item can only drop from the Hatchlings after you have completed the Plagued Hatchlings quest.",
+				description = [[~L.THIS_ITEM_CAN_ONLY_DROP_FROM_THE_HATCHLINGS_DESCRIPTION]],
 				cr = 10678,	-- Plagued Hatchling
 			}),
 			i(264229, {	-- Schematic: EZ-Thro Field Transporter: Gadgetzan (RECIPE!)
@@ -630,7 +669,7 @@ instanceroot(246, {	-- Scholomance
 			i(13523),	-- Blood of Innocents
 		}),
 		n(10506, {	-- Kirtonos the Herald
-			description = "Can only be summoned if someone in your group has the Blood of Innocents.",
+			description = [[~L.CAN_ONLY_BE_SUMMONED_IF_SOMEONE_IN_YOUR_DESCRIPTION]],
 			providers = {
 				{ "o", 175564 },	-- Brazier of the Herald
 				{ "i",  13523 },	-- Blood of Innocents
@@ -651,7 +690,7 @@ instanceroot(246, {	-- Scholomance
 			i(13523),	-- Blood of Innocents
 			i(13725),	-- Krastinov's Bag of Horrors
 			o(180794, {	-- Journal of Jandice Barov
-				description = "Jandice Barov drops this item when killed, which teaches Felcloth Bag.",
+				description = JANDICE_BAROV_DROPS_THIS_ITEM_WHEN_KILLED_WHICH_DESCRIPTION,
 				groups = {
 					r(26086, {	-- Felcloth Bag
 						requireSkill = TAILORING,
@@ -673,7 +712,7 @@ instanceroot(246, {	-- Scholomance
 		}),
 		n(11622, {	-- Rattlegore
 			i(13873, {	-- Viewing Room Key
-				description = "You must use this item on the door prior to Vectus and Marduk.",
+				description = [[~L.YOU_MUST_USE_THIS_ITEM_ON_THE_DOOR_DESCRIPTION]],
 			}),
 			i(18782),	-- Top Half of Advanced Armorsmithing: Volume II
 			i(14531),	-- Frightskull Shaft
@@ -723,7 +762,7 @@ instanceroot(246, {	-- Scholomance
 		}),
 		n(10508, {	-- Ras Frostwhisper
 			i(13626, {	-- Human Head of Ras Frostwhisper
-				description = "Use the Keepsake on him before he dies to turn him back into a human.",
+				description = [[~L.USE_THE_KEEPSAKE_ON_HIM_BEFORE_HE_DIES_DESCRIPTION]],
 				cost = {{"i", 13752, 1}},	-- Soulbound Keepsake
 			}),
 			i(13521),	-- Recipe: Flask of Supreme Power (RECIPE!)
@@ -751,7 +790,7 @@ instanceroot(246, {	-- Scholomance
 			}),
 		}),
 		n(16118, {	-- Kormok
-			description = "This boss can be summoned in Ras Frostwhisper's room using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: Ras Frostwhisper's room.",
+			description = THIS_BOSS_CAN_BE_SUMMONED_IN_RAS_FROSTWHISPERS_DESCRIPTION,
 			cost = {{"i", 22052, 1}},	-- Brazier of Beckoning [Kormok]
 			attunement = { { "i", 22057 } },	-- Brazier of Invocation
 			groups = {
@@ -763,7 +802,7 @@ instanceroot(246, {	-- Scholomance
 			},
 		}),
 		n(COMMON_BOSS_DROPS, {
-			description = "The following items can drop from any of the mini-bosses in the crypt before fighting Darkmaster Gandling. The bosses other than Lady Illucia Barov have an item or two exclusive to their own drop tables.",
+			description = [[~L.THE_FOLLOWING_ITEMS_CAN_DROP_FROM_ANY_OF_F6A58_DESCRIPTION]],
 			crs = {
 				10505,	-- Instructor Malicia
 				11261,	-- Doctor Theolen Krastinov <The Butcher>
@@ -823,7 +862,7 @@ instanceroot(246, {	-- Scholomance
 			i(16722),	-- Lightforge Bracers
 		}),
 		n(1853, {	-- Darkmaster Gandling
-			description = "You must fully clear out the six rooms around Headmaster's Study before this boss will spawn on the bottom floor. It is recommended that you clear the top floor last so that you have an opportunity to properly position your group.",
+			description = [[~L.YOU_MUST_FULLY_CLEAR_OUT_THE_SIX_ROOMS_DESCRIPTION]],
 			groups = {
 				i(14514),	-- Pattern: Robe of the Void (RECIPE!)
 				i(13501),	-- Recipe: Major Mana Potion (RECIPE!)

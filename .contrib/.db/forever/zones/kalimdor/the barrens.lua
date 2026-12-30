@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_YOU_TO_EARN_A_TOTAL_OF_LEGACY_DESCRIPTION = createLocalizationString({
+	readable = "Requires you to earn a total of 15 Legacy Points.",
+	constant = "REQUIRES_YOU_TO_EARN_A_TOTAL_OF_LEGACY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires you to earn a total of 15 Legacy Points.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要你总共获得 15 点传承点数。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_YOU_TO_EARN_A_TOTAL_OF_LEGACY_57E14_DESCRIPTION = createLocalizationString({
+	readable = "Requires you to earn a total of 25 Legacy Points.",
+	constant = "REQUIRES_YOU_TO_EARN_A_TOTAL_OF_LEGACY_57E14_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires you to earn a total of 25 Legacy Points.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要你总共获得 25 点传承点数。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForRatchet = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < 42000 then
@@ -72,7 +110,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 		}),
 		prof(FISHING, {
 			i(6651, {	-- Broken Wine Bottle
-				description = "Drops from fishing in the Sludge Fen.",
+				description = [[~L.DROPS_FROM_FISHING_IN_THE_SLUDGE_FEN_DESCRIPTION]],
 			}),
 		}),
 		lockpicking({
@@ -102,7 +140,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				learnedAt = 25,
 				groups = {
 					i(7968, {	-- Southsea Treasure
-						description = "When you open the chest, Polly will spawn and attack you. Use the E.C.A.C. to kill him and loot the treasure.",
+						description = [[~L.WHEN_YOU_OPEN_THE_CHEST_POLLY_WILL_SPAWN_DESCRIPTION]],
 						cost = {{ "i", 7970, 1 }},	-- E.C.A.C.
 						cr = 7168,	-- Polly
 					}),
@@ -490,7 +528,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				groups = {
 					recipe(3599),	-- Searing Totem
 					i(5176, {	-- Fire Totem
-						description = "You must keep this in your bags forever.",
+						description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 					}),
 					i(6654),	-- Torch of the Eternal Flame
 					i(263412, {	-- Totem of Charged Flames
@@ -646,7 +684,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				groups = {
 					recipe(5394),	-- Healing Stream Totem
 					i(5177, {	-- Water Totem
-						description = "You must keep this in your bags forever.",
+						description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1546,7 +1584,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				lvl = 10,
 			}),
 			q(96339, {	-- Legacy Reward: Replica Ironforge Air Rifle
-				description = "Requires you to earn a total of 15 Legacy Points.",
+				description = REQUIRES_YOU_TO_EARN_A_TOTAL_OF_LEGACY_DESCRIPTION,
 				qg = 6791,	-- Innkeeper Wiley <Innkeeper>
 				coord = { 62.0, 39.4, MAP.THE_BARRENS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1556,7 +1594,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			q(96383, {	-- Legacy Reward: Spectral Bear Cub
-				description = "Requires you to earn a total of 25 Legacy Points.",
+				description = REQUIRES_YOU_TO_EARN_A_TOTAL_OF_LEGACY_57E14_DESCRIPTION,
 				qg = 6791,	-- Innkeeper Wiley <Innkeeper>
 				coord = { 62.0, 39.4, MAP.THE_BARRENS },
 				timeline = { TIMELINE.ADDED_1_60_1 },
@@ -1792,7 +1830,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				lvl = 25,
 			}),
 			q(1498, {	-- Path of Defense
-				description = "Completing this quest prevents you from accepting \"Speak with Dillinger\" and \"Ulag the Cleaver\" in Silverpine Forest.",
+				description = [[~L.COMPLETING_THIS_QUEST_PREVENTS_YOU_FROM_ACCEPTING_SPEAK_DESCRIPTION]],
 				sourceQuest = 1505,	-- Veteran Uzzek
 				qg = 5810,	-- Uzzek
 				coord = { 61.38, 21.11, MAP.THE_BARRENS },
@@ -3085,7 +3123,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 			}),
 			n(3672, {	-- Boahn <Druid of the Fang>
 				coord = { 49.1, 33.9, MAP.THE_BARRENS },
-				description = "Roams around the waterfall just outside the Wailing Caverns dungeon portal.",
+				description = [[~L.ROAMS_AROUND_THE_WATERFALL_JUST_OUTSIDE_THE_WAILING_DESCRIPTION]],
 				groups = {
 					i(5423),	-- Boahn's Fang
 					i(5422),	-- Brambleweed Leggings
@@ -3136,7 +3174,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				races = HORDE_ONLY,
 				groups = {
 					i(4785, {	-- Brimstone Belt
-						description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_6B844_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -3220,7 +3258,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				races = HORDE_ONLY,
 				groups = {
 					i(2035, {	-- Sword of the Night Sky
-						description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_6B844_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -3383,7 +3421,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			n(3652, {	-- Trigore the Lasher
-				description = "Inside the pool of water outside the Wailing Caverns dungeon portal.",
+				description = [[~L.INSIDE_THE_POOL_OF_WATER_OUTSIDE_THE_WAILING_DESCRIPTION]],
 				coord = { 52.0, 54.0, MAP.THE_BARRENS },
 				groups = {
 					i(5425),	-- RuneChain Girdle [7.0.3+] / Runescale Girdle
@@ -3393,14 +3431,14 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 		}),
 		n(TREASURES, {
 			o(3743, {	-- Fissure Plant
-				description = "Appears for about two minutes after the Dried Seeds are used on the Bubbling Fissure during The Stagnant Oasis.",
+				description = [[~L.APPEARS_FOR_ABOUT_TWO_MINUTES_AFTER_THE_DRIED_DESCRIPTION]],
 				coord = { 55.6, 42.7, MAP.THE_BARRENS },
 				groups = {
 					i(5066),	-- Fissure Plant
 				},
 			}),
 			o(3642, {	-- Kolkars' Booty
-				description = "Contains random low level greens.",
+				description = [[~L.CONTAINS_RANDOM_LOW_LEVEL_GREENS_DESCRIPTION]],
 				coords = {
 					{ 43.0, 23.5, MAP.THE_BARRENS },
 					{ 52.8, 41.8, MAP.THE_BARRENS },
@@ -3592,7 +3630,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 					{ 52.4, 30.6, MAP.THE_BARRENS },
 					{ 61.8, 38.2, MAP.THE_BARRENS },
 				},
-				description = "Travels on the road between Ratchet and The Crossroads.",
+				description = [[~L.TRAVELS_ON_THE_ROAD_BETWEEN_RATCHET_AND_THE_DESCRIPTION]],
 				sym = {{ "select", "itemID",
 					1198,	-- Claymore
 					851,	-- Cutlass
@@ -3865,7 +3903,7 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			i(5051, {	-- Dig Rat
-				description = "Only drops from Dig Rats in The Barrens.",
+				description = [[~L.ONLY_DROPS_FROM_DIG_RATS_IN_THE_BARRENS_DESCRIPTION]],
 				coord = { 48.8, 84.8, MAP.THE_BARRENS },	-- Bael Modan Excavation
 				cr = 3444,	-- Dig Rat
 			}),
@@ -3909,10 +3947,10 @@ maproot(MAP.KALIMDOR, MAP.THE_BARRENS, {
 				},
 			}),
 			i(6663, {	-- Recipe: Elixir of Giant Growth (RECIPE!)
-				description = "Can drop from any mob in the Barrens.",
+				description = [[~L.CAN_DROP_FROM_ANY_MOB_IN_THE_BARRENS_DESCRIPTION]],
 			}),
 			i(6661, {	-- Recipe: Savory Deviate Delight (RECIPE!)
-				description = "Can drop from any mob in the Barrens.",
+				description = [[~L.CAN_DROP_FROM_ANY_MOB_IN_THE_BARRENS_DESCRIPTION]],
 			}),
 			i(250187, {	-- Recipe: Tasty Raptor Bites (RECIPE!)
 				coord = { 56.2, 37.6, MAP.THE_BARRENS },

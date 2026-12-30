@@ -1150,7 +1150,7 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 							{ "i",  10819 },	-- Wildkin Feather
 							{ "o", 153239 },	-- Wildkin Feather
 						},
-						description = "Scattered on the ground around the Hinterlands.",
+						description = [[~L.SCATTERED_ON_THE_GROUND_AROUND_THE_HINTERLANDS_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1829,7 +1829,7 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 				},
 				groups = {
 					i(5179, {	-- Moss-twined Heart
-						description = "This is one of the only drops from a rare spawn in the game that start a quest. Good luck!",
+						description = [[~L.THIS_IS_ONE_OF_THE_ONLY_DROPS_FROM_DESCRIPTION]],
 						races = ALLIANCE_ONLY,
 					}),
 					i(284167, {	-- Blackmoss Robes
@@ -2013,7 +2013,7 @@ maproot(MAP.KALIMDOR, MAP.TELDRASSIL, {
 
 root(ROOTS.HiddenQuestTriggers, {
 	q(934, {	-- Crown of the Earth (5/6)
-		description = "This quest gets marked as completed when you complete the quest ' Crown of the Earth (5/6)' (7383).",
+		description = [[~L.THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_DESCRIPTION]],
 		races = ALLIANCE_ONLY,
 	}),
 });

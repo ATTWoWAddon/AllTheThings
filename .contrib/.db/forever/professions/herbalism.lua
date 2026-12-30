@@ -64,7 +64,7 @@ profession(HERBALISM, {
 			),
 		}),
 		o(176589, {	-- Black Lotus
-			description = "Black Lotus is a rare spawn, and can spawn in place of other herbs.",
+			description = [[~L.BLACK_LOTUS_IS_A_RARE_SPAWN_AND_CAN_DESCRIPTION]],
 			learnedAt = 300,
 			maps = {
 				MAP.BURNING_STEPPES,

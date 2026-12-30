@@ -1,6 +1,63 @@
 -----------------------------------------------------
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local FOUND_ON_THE_TABLE_NEXT_TO_ARCHMAGE_ARUGAL_DESCRIPTION = createLocalizationString({
+	readable = "Found on the table next to Archmage Arugal at the end of Shadowfang Keep. Each party me...",
+	constant = "FOUND_ON_THE_TABLE_NEXT_TO_ARCHMAGE_ARUGAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found on the table next to Archmage Arugal at the end of Shadowfang Keep. Each party member can loot one.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于影牙城堡尽头大法师阿鲁高旁边的桌子上。每名队员都可以拾取一个。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_BLACK_TOME_AT_THE_LEYLINE_FOCUS_DESCRIPTION = createLocalizationString({
+	readable = "Use the Black Tome at the Leyline Focus next to Archmage Ataeric in the Ambermill Town...",
+	constant = "USE_THE_BLACK_TOME_AT_THE_LEYLINE_FOCUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Black Tome at the Leyline Focus next to Archmage Ataeric in the Ambermill Town Hall to create this. Use it on the purple ritual circle in the lower level of the City of Dalaran to summon Lyn the Ignored. It isn't consumed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在安伯米尔市政厅的大法师阿塔里克旁边的魔网焦点处使用黑色魔典来制作此物品。在达拉然城下层的紫色仪式法阵上使用它，以召唤被冷落的琳。它不会被消耗。",
+		-- TODO: tw = "",
+	},
+});
+local SUMMONED_BY_USING_THE_TOME_OF_DALARAN_ON_DESCRIPTION = createLocalizationString({
+	readable = "Summoned by using the Tome of Dalaran on the purple ritual circle in the lower level of...",
+	constant = "SUMMONED_BY_USING_THE_TOME_OF_DALARAN_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Summoned by using the Tome of Dalaran on the purple ritual circle in the lower level of the dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在副本下层的紫色仪式法阵上使用达拉然魔典来召唤。",
+		-- TODO: tw = "",
+	},
+});
+
 instanceroot(2959, {	-- City of Dalaran
 	lore = "The City of Dalaran features us clearing out the threats that have overrun the beloved city of mages after the Magic barrier surrounding the city was cleared. Dalaran was one of the original cities in Azeroth and was ruled by the Kirin Tor, a council of wizards who housed some of the most impressive libraries and research facilities in all of Azeroth within the Dalaran walls. ",
 	icon = [[~_.asset("cityofdalaran")]],
@@ -228,12 +285,12 @@ instanceroot(2959, {	-- City of Dalaran
 		}),
 		n(SPECIAL, {
 			i(276561, {	-- Black Tome
-				description = "Found on the table next to Archmage Arugal at the end of Shadowfang Keep. Each party member can loot one.",
+				description = FOUND_ON_THE_TABLE_NEXT_TO_ARCHMAGE_ARUGAL_DESCRIPTION,
 				provider = { "o", 659376 },	-- Black Tome
 				maps = { MAP.SHADOWFANG_KEEP },
 			}),
 			i(275989, {	-- Tome of Dalaran
-				description = "Use the Black Tome at the Leyline Focus next to Archmage Ataeric in the Ambermill Town Hall to create this. Use it on the purple ritual circle in the lower level of the City of Dalaran to summon Lyn the Ignored. It isn't consumed.",
+				description = USE_THE_BLACK_TOME_AT_THE_LEYLINE_FOCUS_DESCRIPTION,
 				provider = { "o", 672323 },	-- Leyline Focus
 				_allowObjectProvider = true,
 				coord = { 63.4, 64.3, MAP.SILVERPINE_FOREST },
@@ -346,7 +403,7 @@ instanceroot(2959, {	-- City of Dalaran
 			},
 		}),
 		e(3310, {	-- Lyn the Ignored
-			description = "Summoned by using the Tome of Dalaran on the purple ritual circle in the lower level of the dungeon.",
+			description = SUMMONED_BY_USING_THE_TOME_OF_DALARAN_ON_DESCRIPTION,
 			attunement = { { "i", 275989 } },	-- Tome of Dalaran
 			creatureID = 247032,	-- Lyn the Ignored
 			groups = {

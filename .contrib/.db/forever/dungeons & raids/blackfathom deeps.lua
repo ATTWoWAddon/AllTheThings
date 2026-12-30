@@ -122,7 +122,7 @@ instanceroot(227, {	-- Blackfathom Deeps
 				},
 			}),
 			q(1198, {	-- In Search of Thaelrid
-				description = "This quest is also available to Horde, though the questgiver is a bit out of the way. (And, of course, it doesn't grant the Darnassus rep.)",
+				description = [[~L.THIS_QUEST_IS_ALSO_AVAILABLE_TO_HORDE_THOUGH_DESCRIPTION]],
 				qg = 4786,	-- Dawnwatcher Shaedlass <The Argent Dawn>
 				coord = { 55.4, 25.0, MAP.DARNASSUS },
 				isBreadcrumb = true,
@@ -140,7 +140,7 @@ instanceroot(227, {	-- Blackfathom Deeps
 							{ "i", 5359 },	-- Lorgalis Manuscript
 							{ "o", 13949 },	-- Pitted Iron Chest
 						},
-						description = "Guarded by a few Naga in the underwater room directly to the right of Ghamoo-ra.",
+						description = [[~L.GUARDED_BY_A_FEW_NAGA_IN_THE_UNDERWATER_DESCRIPTION]],
 					}),
 					i(6743),	-- Sustaining Ring
 				},
@@ -251,13 +251,13 @@ instanceroot(227, {	-- Blackfathom Deeps
 			i(3078),	-- Naga Heartpiercer
 		}),
 		o(177964, {	-- Fathom Stone
-			description = "In the water below the Twilight bridge.\n\nWARNING: Spawns Baron Aquanis.",
+			description = [[~L.IN_THE_WATER_BELOW_THE_TWILIGHT_BRIDGE_WARNING_DESCRIPTION]],
 			sourceQuest = 6921,	-- Amongst the Ruins
 			races = HORDE_ONLY,
 			groups = {
 				i(16762),	-- Fathom Core
 				n(12876, {	-- Baron Aquanis
-					description = "This boss can only be summoned by Horde players on the Amongst the Ruins quest.",
+					description = [[~L.THIS_BOSS_CAN_ONLY_BE_SUMMONED_BY_HORDE_DESCRIPTION]],
 					groups = {
 						i(16782),	-- Strange Water Globe
 					},

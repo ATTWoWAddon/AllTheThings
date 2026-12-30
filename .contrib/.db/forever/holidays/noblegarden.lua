@@ -2,6 +2,26 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_EGGS_CAN_BE_FOUND_SPREAD_OUT_IN_DESCRIPTION = createLocalizationString({
+	readable = "These eggs can be found spread out in all of the starting zones.",
+	constant = "THESE_EGGS_CAN_BE_FOUND_SPREAD_OUT_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These eggs can be found spread out in all of the starting zones.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些蛋分散出现在所有新手区域。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Holidays, applyevent(EVENTS.NOBLEGARDEN, n(createHeader({
 	readable = "Noblegarden",
 	constant = "NOBLEGARDEN_HEADER",
@@ -24,7 +44,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.NOBLEGARDEN, n(createHeader({
 	timeline = { TIMELINE.ADDED_1_60_1 },
 	groups = {
 		o_repeated({	-- Brightly Colored Egg
-			description = "These eggs can be found spread out in all of the starting zones.",
+			description = THESE_EGGS_CAN_BE_FOUND_SPREAD_OUT_IN_DESCRIPTION,
 			maps = {
 				MAP.DUROTAR,
 				MAP.MULGORE,

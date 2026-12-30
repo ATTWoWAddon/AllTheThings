@@ -1,8 +1,29 @@
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
+
+-- Descriptions used by this file.
+local SOLD_BY_VENDORS_ALL_OVER_AZEROTH_AMMUNITION_BY_DESCRIPTION = createLocalizationString({
+	readable = "Sold by vendors all over Azeroth: ammunition by most General Goods and General Supplies...",
+	constant = "SOLD_BY_VENDORS_ALL_OVER_AZEROTH_AMMUNITION_BY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Sold by vendors all over Azeroth: ammunition by most General Goods and General Supplies vendors, Bowyers and Gunsmiths, thrown weapons by most General Goods and General Supplies vendors and Thrown Weapons Merchants, quivers by Bowyers and Fletchers, basic armor sets by armor and clothing merchants, and the Guild Tabard by Tabard Vendors.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由艾泽拉斯各处的商人出售：弹药可从大多数杂货商、补给品商、制弓匠和枪械匠处购买；投掷武器可从大多数杂货商、补给品商和投掷武器商人处购买；箭袋可从制弓匠和制箭匠处购买；基础护甲套装可从护甲和服装商人处购买；公会战袍可从战袍商人处购买。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Zones, n(COMMON_VENDOR_ITEMS, {
-	description = "Sold by vendors all over Azeroth: ammunition by most General Goods and General Supplies vendors, Bowyers and Gunsmiths, thrown weapons by most General Goods and General Supplies vendors and Thrown Weapons Merchants, quivers by Bowyers and Fletchers, basic armor sets by armor and clothing merchants, and the Guild Tabard by Tabard Vendors.",
+	description = SOLD_BY_VENDORS_ALL_OVER_AZEROTH_AMMUNITION_BY_DESCRIPTION,
 	groups = {
 		filter(AMMO, {
 			i(11284),	-- Accurate Slugs

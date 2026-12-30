@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOULL_NEED_TO_FIND_VILE_CONCOCTIONS_AND_THE_DESCRIPTION = createLocalizationString({
+	readable = "You'll need to find 2 Vile Concoctions and the Hollow Emblem. - The Hollow Emblem is on...",
+	constant = "YOULL_NEED_TO_FIND_VILE_CONCOCTIONS_AND_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You'll need to find 2 Vile Concoctions and the Hollow Emblem.\n\n- The Hollow Emblem is on the second from the left upper hut on the right wall if you're facing the pyramid. You can climb the hill to the right of the pyramid to get there.\n\n- 1 Vile Concoction is inside the hut closest to the pyramid and the other is inside a hut on the corner of the left path after the first fork of the dungeon(that left path that no group ever takes).\n\n- Use one Vile Concoction on the cauldron of Witch Doctor Zum'rah (it doesn't break stealth) to kill him and loot the satchel beside him to loot a trinket. Equip the trinket to see which grave contains the Offering of Blood.\n\n- Use the other Vile Concoction on the cauldron of Antu'sul and loot the Offering of Bone beside him.\n\n- Combine both offerings, then use the Hollow Emblem to make the Emblem of Blood Magic. This is the key to open the chest on the top of the pyramid to finally get the Talisman for the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要找到2瓶恶毒药剂和空心徽记。\n\n- 面向金字塔时，空心徽记就在右侧墙边上层小屋中从左数第二间里。你可以爬上金字塔右侧的山坡到达那里。\n\n- 1瓶恶毒药剂在最靠近金字塔的小屋里，另一瓶在副本第一个岔路口之后左路拐角的小屋里（就是那条从来没有队伍会走的左路）。\n\n- 对巫医祖姆拉的坩埚使用一瓶恶毒药剂（这不会打破潜行）来杀死他，然后搜刮他身旁的挎包，拿到一件饰品。装备这件饰品，就能看出哪座坟墓里藏着鲜血祭品。\n\n- 把另一瓶恶毒药剂用在安图苏尔的坩埚上，然后拾取他身旁的白骨祭品。\n\n- 将两件祭品组合，再使用空心徽记制作出血魔法徽记。这是打开金字塔顶端宝箱的钥匙，你终于能拿到任务所需的护符了。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 	lore = "Alterac Mountains is the location of the former nation of Alterac and the city-state of Dalaran, and its chief settlements included Alterac City, Dalaran and Strahnbrad. The central mountains have been overrun by ogres, while the organization called the Syndicate controls Strahnbrad and other areas. Dalaran was enclosed within an impregnable magic shell before the city was lifted in the air and moved to Northrend. A high, wooded region, the Alterac Mountains see much rainfall and its skies are constantly overcast. Crushridge ogres and the Syndicate, a wicked group of rogues led by fallen human nobles, clash repeatedly for control of this land.",
 	icon = 236711,
@@ -38,7 +58,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				OnTooltip = [[_.OnTooltipDB.Ravenholdt]],
 			}),
 			faction(FACTION_SYNDICATE, {	-- Syndicate
-				description = "Neutral is the highest you can currently reach with the Syndicate.\n\nDoing this on will tank your Ravenholdt rep, they're mutually exclusive. Get this done on an alt if you want to.",
+				description = [[~L.NEUTRAL_IS_THE_HIGHEST_YOU_CAN_CURRENTLY_REACH_DESCRIPTION]],
 				minReputation = { FACTION_SYNDICATE, NEUTRAL - 1 },
 				maxReputation = { FACTION_SYNDICATE, NEUTRAL },
 			}),
@@ -583,7 +603,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				groups = {
 					objective(1, {	-- 0/1 Syndicate Missive
 						provider = { "i", 3601 },	-- Syndicate Missive
-						description = "You can choose to bring Valik a drink or kill Syndicates until you get a missive to drop. Your choice.",
+						description = [[~L.YOU_CAN_CHOOSE_TO_BRING_VALIK_A_DRINK_DESCRIPTION]],
 						crs = {
 							2240,	-- Syndicate Footpad
 							2241,	-- Syndicate Thief
@@ -932,7 +952,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				lvl = 30,
 			}),
 			q(6681, {	-- The Manor, Ravenholdt
-				description = "Speak with a Rogue Trainer and use select the chat option to receive the item that gives you this quest.\n\nDO NOT OPEN THE CHEST",
+				description = [[~L.SPEAK_WITH_A_ROGUE_TRAINER_AND_USE_SELECT_DESCRIPTION]],
 				qs = 17126,	-- Seal of Ravenholdt (QS!)
 				qi = 17125,	-- Seal of Ravenholdt (PQI!)
 				classes = { ROGUE },
@@ -953,7 +973,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				},
 			}),
 			q(80411, {	-- The Talisman of Kazdor
-				description = "You'll need to find 2 Vile Concoctions and the Hollow Emblem.\n\n- The Hollow Emblem is on the second from the left upper hut on the right wall if you're facing the pyramid. You can climb the hill to the right of the pyramid to get there.\n\n- 1 Vile Concoction is inside the hut closest to the pyramid and the other is inside a hut on the corner of the left path after the first fork of the dungeon(that left path that no group ever takes).\n\n- Use one Vile Concoction on the cauldron of Witch Doctor Zum'rah (it doesn't break stealth) to kill him and loot the satchel beside him to loot a trinket. Equip the trinket to see which grave contains the Offering of Blood.\n\n- Use the other Vile Concoction on the cauldron of Antu'sul and loot the Offering of Bone beside him.\n\n- Combine both offerings, then use the Hollow Emblem to make the Emblem of Blood Magic. This is the key to open the chest on the top of the pyramid to finally get the Talisman for the quest.",
+				description = YOULL_NEED_TO_FIND_VILE_CONCOCTIONS_AND_THE_DESCRIPTION,
 				sourceQuest = 80526,	-- Fool Me Twice
 				qg = 6707,	-- Fahrad <Grand Master Rogue>
 				coord = { 84.4, 80.3, MAP.ALTERAC_MOUNTAINS },
@@ -1089,7 +1109,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ALTERAC_MOUNTAINS, {
 				},
 			}),
 			n(2447, {	-- Narillasanz
-				description = "Patrols around the entire zone, but can usually be found along the river to the east.\n\nThis particular rare was used in the original World of Warcraft game packaging facing off against heroes wielding Teebu's Blazing Longsword.",
+				description = [[~L.PATROLS_AROUND_THE_ENTIRE_ZONE_BUT_CAN_USUALLY_DESCRIPTION]],
 				coord = { 79.2, 47.0, MAP.ALTERAC_MOUNTAINS },
 				groups = {
 					i(282778, {	-- Mark of the Red Flight

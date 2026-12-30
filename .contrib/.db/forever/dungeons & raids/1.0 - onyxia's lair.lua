@@ -70,7 +70,7 @@ instanceroot(760, {	-- Onyxia's Lair
 				},
 			}),
 			q(7507, {	-- Nostro's Compendium
-				description = "You get this quest by looting Nostro's Compendium from bosses in Dire Maul.\n\nYou can also buy it on the Auction House for a hefty price!",
+				description = [[~L.YOU_GET_THIS_QUEST_BY_LOOTING_NOSTROS_COMPENDIUM_DESCRIPTION]],
 				qs = 18401,	-- Nostro's Compendium of Dragon Slaying (QS!)
 				maps = { MAP.DIRE_MAUL },
 				classes = { WARRIOR, PALADIN },
@@ -164,16 +164,16 @@ instanceroot(760, {	-- Onyxia's Lair
 							{ "i", 18492 },	-- Treated Ancient Blade
 							{ "i", 18488 },	-- Heated Ancient Blade
 						},
-						description = "Drops from Onyxia when you use the Heated Ancient Blade on her corpse.",
+						description = [[~L.DROPS_FROM_ONYXIA_WHEN_YOU_USE_THE_HEATED_DESCRIPTION]],
 						cr = 10184,	-- Onyxia
 					}),
 					i(18488, {	-- Heated Ancient Blade
 						provider = { "o", 179562 },	-- Ancient Heated Blade
-						description = "Once the boss uses her Breath attack on your Unfired Ancient Blade, loot this item from the ground and then impale the corpse of Onyxia once you defeat her.",
+						description = [[~L.ONCE_THE_BOSS_USES_HER_BREATH_ATTACK_ON_DESCRIPTION]],
 						cost = {{ "i", 18489, 1 }},	-- Unfired Ancient Blade
 					}),
 					i(18489, {	-- Unfired Ancient Blade
-						description = "Place this in front of Onyxia's Breath attack during 'The Forging of Quel'Serrar' quest.\n\nYou may want to delay placing this item on the ground until the breath goes on cooldown during Phase 3.\n\nAs a note you can heat the blade in Phase 1 or 3. The Heated Ancient Blade has a deterioration time of 20 minutes. This is NOT a cooldown. Once the time runs out it will not change back into the Unfired Ancient Blade. It will instead disappear from your inventory and you will have to get a replacement for it by returning to DM, abandoning the quest, and reaccepting.",
+						description = [[~L.PLACE_THIS_IN_FRONT_OF_ONYXIAS_BREATH_ATTACK_DESCRIPTION]],
 					}),
 					i(18348),	-- Quel'Serrar
 				},

@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local NOTE_NO_ONE_CURRENTLY_KNOWS_HOW_TO_GET_DESCRIPTION = createLocalizationString({
+	readable = "NOTE: No one currently knows how to get this quest. It may not be in the game yet. If y...",
+	constant = "NOTE_NO_ONE_CURRENTLY_KNOWS_HOW_TO_GET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "NOTE: No one currently knows how to get this quest. It may not be in the game yet. If you manage to finish it, please @crieve on Discord!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "注意：目前没有人知道如何接到这个任务。它可能尚未加入游戏。如果你设法完成了它，请在 Discord 上 @crieve！",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 	lore = "Duskwood is a zone in Southern Eastern Kingdoms, warped and cursed due to the Scythe of Elune. Beneath the eternal blanket of darkness which gave Duskwood its current name, the Scythe's effects have transformed what was once a beautiful part of Elwynn Forest into a land covered in gnarled trees and inhabited by the hideous undead and extradimensional Worgen, brought along with the black fog hanging over the woods. Ogres moving in from Deadwind Pass have brought up even more problems.",
 	icon = 236757,
@@ -934,7 +954,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				},
 			}),
 			q(98447, {	-- The Valor Family (2/2)
-				description = "NOTE: No one currently knows how to get this quest. It may not be in the game yet. If you manage to finish it, please @crieve on Discord!",
+				description = NOTE_NO_ONE_CURRENTLY_KNOWS_HOW_TO_GET_DESCRIPTION,
 				sourceQuests = {
 					79362,	-- Grant's Shield
 					96137,	-- Ira's Dagger
@@ -1068,8 +1088,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 		}),
 		n(RARES, {
 			n(771, {	-- Commander Felstrom
-				description =
-					"Spawns in the Dawning Wood Catacombs.",
+				description = [[~L.SPAWNS_IN_THE_DAWNING_WOOD_CATACOMBS_DESCRIPTION]],
 				coord = { 18.0, 38.0, MAP.DUSKWOOD },
 				groups = {
 					i(4465),	-- Bonefist Gauntlets [Classic] / Felstrom's Gauntlets [Wrath+]
@@ -1077,8 +1096,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				},
 			}),
 			n(507, {	-- Fenros
-				description =
-					"Patrols between the coordinates.",
+				description = [[~L.PATROLS_BETWEEN_THE_COORDINATES_DESCRIPTION]],
 				coords = {
 					{ 59.8, 26.8, MAP.DUSKWOOD },
 					{ 63.8, 51.6, MAP.DUSKWOOD },
@@ -1089,8 +1107,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				},
 			}),
 			n(503, {	-- Lord Malathrom
-				description =
-					"Spawns in the Dawning Wood Catacombs.",
+				description = [[~L.SPAWNS_IN_THE_DAWNING_WOOD_CATACOMBS_DESCRIPTION]],
 				coord = { 25.6, 30.2, MAP.DUSKWOOD },
 				groups = {
 					i(4462),	-- Cloak of Rot
@@ -1098,8 +1115,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				},
 			}),
 			n(521, {	-- Lupos
-				description =
-					"Spawns randomly in the north-east area of the zone.",
+				description = [[~L.SPAWNS_RANDOMLY_IN_THE_NORTH_EAST_AREA_OF_DESCRIPTION]],
 				coords = {
 					{ 20.0, 25.4, MAP.DUSKWOOD },
 					{ 38.4, 26.2, MAP.DUSKWOOD },
@@ -1119,7 +1135,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUSKWOOD, {
 				},
 			}),
 			n(534, {	-- Nefaru
-				description = "Spawns randomly in the south and south-eastern part of the zone.",
+				description = [[~L.SPAWNS_RANDOMLY_IN_THE_SOUTH_AND_SOUTH_EASTERN_DESCRIPTION]],
 				coord = { 63.6, 82.4, MAP.DUSKWOOD },
 				groups = {
 					i(4476),	-- Beastwalker Robe

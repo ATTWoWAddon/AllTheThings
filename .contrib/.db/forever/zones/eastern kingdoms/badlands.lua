@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local USE_THE_EMPTY_BAIT_CAGE_ON_A_CRITTER_DESCRIPTION = createLocalizationString({
+	readable = "Use the Empty Bait Cage on a critter to get a Trapped Critter, then place it as bait to...",
+	constant = "USE_THE_EMPTY_BAIT_CAGE_ON_A_CRITTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Empty Bait Cage on a critter to get a Trapped Critter, then place it as bait to lure Gharrik.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对一只小动物使用空诱饵笼，获得被困的小动物，然后把它放置为诱饵来引诱加里克。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 	lore = "The Badlands is a region in Khaz Modan accessed via the Searing Gorge to the west and Loch Modan to the north.\n\nThe Badlands are a cracked desert of dry earth, scattered boulders, and winding canyons. Dark Iron dwarves clash with ogres and drakes, while Horde orcs man a fortress to keep watch on their renegade brethren in the eastern lands. Ironforge prospectors search this desolate land for Titan artifacts, inspired by the recently unearthed Uldaman — an immense ruin that held the first clues to the dwarves' lofty origins. Stonevault troggs, released after millennia of slumber, slaughtered the explorers and viciously defend their stolen city.",
 	icon = 236716,
@@ -519,7 +539,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 				},
 			}),
 			q(795, {	-- Seal of the Earth [A]
-				description = "This quest is repeatable but can only be completed while |cffe50d12Broken Alliances|r or |cff4a54e8Tremors of the Earth|r is in your quest log.",
+				description = [[~L.THIS_QUEST_IS_REPEATABLE_BUT_CAN_ONLY_BE_DESCRIPTION]],
 				provider = { "o", 2933 },	-- Seal of the Earth
 				qis = {
 					4845,	-- Diamond Runestone
@@ -540,7 +560,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 				},
 			}),
 			q(779, {	-- Seal of the Earth [A]
-				description = "This quest is repeatable but can only be completed while |cffe50d12Broken Alliances|r or |cff4a54e8Tremors of the Earth|r is in your quest log.",
+				description = [[~L.THIS_QUEST_IS_REPEATABLE_BUT_CAN_ONLY_BE_DESCRIPTION]],
 				provider = { "o", 2933 },	-- Seal of the Earth
 				qis = {
 					4845,	-- Diamond Runestone
@@ -650,7 +670,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BADLANDS, {
 							{ "i", 211273 },	-- Trapped Critter
 							{ "o", 413699 },	-- Large Nest
 						},
-						description = "Use the Empty Bait Cage on a critter to get a Trapped Critter, then place it as bait to lure Gharrik.",
+						description = USE_THE_EMPTY_BAIT_CAGE_ON_A_CRITTER_DESCRIPTION,
 						cr = 213795,	-- Gharrik
 						coord = { 22.4, 67.6, MAP.BADLANDS },
 					}),

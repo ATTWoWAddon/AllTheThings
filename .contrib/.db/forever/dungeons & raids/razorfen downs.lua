@@ -148,7 +148,7 @@ instanceroot(233, {	-- Razorfen Downs
 				{ 48.0, 90.4, MAP.THE_BARRENS },
 				{ 48.6, 95.6, MAP.THE_BARRENS },
 			},
-			description = "This is a rare that is not always present.",
+			description = [[~L.THIS_IS_A_RARE_THAT_IS_NOT_ALWAYS_DESCRIPTION]],
 			groups = {
 				i(286639, {	-- Ambassador's Bloodrobes
 					timeline = { TIMELINE.ADDED_1_60_1 },
@@ -171,7 +171,7 @@ instanceroot(233, {	-- Razorfen Downs
 			},
 		}),
 		n(8696, {	-- Henry Stern
-			description = "The only source of acquiring Goldthorn Tea.",
+			description = [[~L.THE_ONLY_SOURCE_OF_ACQUIRING_GOLDTHORN_TEA_DESCRIPTION]],
 			groups = {
 				recipe(13028),	-- Goldthorn Tea
 			},
@@ -192,7 +192,7 @@ instanceroot(233, {	-- Razorfen Downs
 			}),
 		}),
 		n(7354, {	-- Ragglesnout
-			description = "This is a rare spawn that is not always present.",
+			description = [[~L.THIS_IS_A_RARE_SPAWN_THAT_IS_NOT_DESCRIPTION]],
 			groups = {
 				i(10758),	-- X'caliboar
 				i(10767),	-- Savage Boar's Guard

@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local OPENED_WITH_THE_BRITTLE_KEY_FROM_THE_HIDDEN_DESCRIPTION = createLocalizationString({
+	readable = "Opened with the Brittle Key from the Hidden Stash in Stonetalon Mountains. The key expi...",
+	constant = "OPENED_WITH_THE_BRITTLE_KEY_FROM_THE_HIDDEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Opened with the Brittle Key from the Hidden Stash in Stonetalon Mountains. The key expires after an hour, so travel here quickly.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用从石爪山脉的隐藏储藏处获得的易碎钥匙打开。钥匙会在一小时后失效，所以请尽快赶到这里。",
+		-- TODO: tw = "",
+	},
+});
+
 local OnUpdateForBloodsail = [[function(t)
 	if t.collectible then
 		if not t.dressing then
@@ -372,7 +392,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 				coord = { 30.5, 47.8, MAP.STRANGLETHORN_VALE },
 			})),
 			q(4621, {	-- Avast Ye, Admiral!
-				description = "This quest also requires you to be hated or lower with Booty Bay.",
+				description = [[~L.THIS_QUEST_ALSO_REQUIRES_YOU_TO_BE_HATED_DESCRIPTION]],
 				sourceQuest = 1036,	-- Avast Ye, Scallywag
 				qg = 2546,	-- Fleet Master Firallon
 				coord = { 30.6, 90.6, MAP.STRANGLETHORN_VALE },
@@ -792,7 +812,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 				lvl = 35,
 				groups = {
 					q(619, {	-- Enticing Negolash
-						description = "This quest is repeatable, but can only be completed while you have the quest \"Facing Negolash\" in your quest log.",
+						description = [[~L.THIS_QUEST_IS_REPEATABLE_BUT_CAN_ONLY_BE_57B17_DESCRIPTION]],
 						provider = { "o", 2289 },	-- Ruined Lifeboat
 						coord = { 32.5, 81.9, MAP.STRANGLETHORN_VALE },
 						repeatable = true,
@@ -937,7 +957,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 				lvl = 28,
 			}),
 			q(215, {	-- Jungle Secrets
-				description = "Every so often, Thorsen will go on patrol. If you follow him, he will be ambushed by two of Kurzen's lackeys - if he survives, he will offer you this quest.",
+				description = [[~L.EVERY_SO_OFTEN_THORSEN_WILL_GO_ON_PATROL_DESCRIPTION]],
 				qg = 738,	-- Private Thorsen
 				coord = { 40.0, 8.0, MAP.STRANGLETHORN_VALE },
 				races = ALLIANCE_ONLY,
@@ -2449,7 +2469,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 		}),
 		n(TREASURES, {
 			pvp(o(179697, {	-- Arena Treasure Chest
-				description = "Chest is dropped in arena every 3 hours.\n\nWARNING: FREE-FOR-ALL PVP EVENT\n12AM, 3PM, 6PM, 9PM, 12PM, 3AM, 6AM, 9AM",
+				description = [[~L.CHEST_IS_DROPPED_IN_ARENA_EVERY_HOURS_WARNING_DESCRIPTION]],
 				coord = { 30.5, 47.8, MAP.STRANGLETHORN_VALE },
 				groups = {
 					i(18706),	-- Arena Master
@@ -2492,7 +2512,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 			}),
 			o(674124, {	-- Traveler's Cache
 				coord = { 14.4, 27.2, MAP.STRANGLETHORN_VALE },
-				description = "Opened with the Brittle Key from the Hidden Stash in Stonetalon Mountains. The key expires after an hour, so travel here quickly.",
+				description = OPENED_WITH_THE_BRITTLE_KEY_FROM_THE_HIDDEN_DESCRIPTION,
 				cost = { { "i", 221324, 1 } },	-- Brittle Key
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
@@ -3040,7 +3060,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 				cr = 701,	-- Bloodscalp Mystic
 			}),
 			i(9294, {	-- Recipe: Wildvine Potion (RECIPE!)
-				description = "Can drop from any troll in The Hinterlands or Stranglethorn Vale.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_DESCRIPTION]],
 			}),
 			i(264210, {	-- Schematic: Shafety Sheep (RECIPE!)
 				cr = 1094,	-- Venture Co. Miner
@@ -3069,7 +3089,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 				cr = 660,	-- Bloodscalp Witch Doctor
 			}),
 			i(8153, {	-- Wildvine
-				description = "Can drop from any troll in The Hinterlands or Stranglethorn Vale.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_DESCRIPTION]],
 			}),
 		}),
 	},

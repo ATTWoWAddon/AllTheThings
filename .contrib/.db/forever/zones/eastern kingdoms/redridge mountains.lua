@@ -160,7 +160,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.REDRIDGE_MOUNTAINS, {
 						provider = { "i", 7871 },	-- Token of Thievery (QI!)
 					}),
 					i(7907, {	-- Certificate of Thievery
-						description = "This item has no function, but if you get caught, just hand them this like you're Ron Swanson.",
+						description = [[~L.THIS_ITEM_HAS_NO_FUNCTION_BUT_IF_YOU_DESCRIPTION]],
 					}),
 				},
 			}),

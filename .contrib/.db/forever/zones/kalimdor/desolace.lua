@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_KEY_TO_THE_TOWER_WHERE_GIMASHI_IS_DESCRIPTION = createLocalizationString({
+	readable = "The key to the tower where Gimashi is, for Notes on Draenethyst.",
+	constant = "THE_KEY_TO_THE_TOWER_WHERE_GIMASHI_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The key to the tower where Gimashi is, for Notes on Draenethyst.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "吉玛希所在塔楼的钥匙，用于任务“关于德拉诺斯水晶的笔记”。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForDesolaceCentaurs = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < ]] .. EXALTED .. [[ then
@@ -365,7 +385,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				lvl = 34,
 			}),
 			q(1385, {	-- Brutal Politics
-				description = "Once you complete 'Khan Hratha' for the Gelkis Clan, you can accept and start working on this quest. Bare in mind that it is quite-the-grind to get back to Friendly. Best of luck to you!",
+				description = [[~L.ONCE_YOU_COMPLETE_KHAN_HRATHA_FOR_THE_GELKIS_DESCRIPTION]],
 				qg = 5396,	-- Captain Pentigast
 				coord = { 66.7, 11.0, MAP.DESOLACE },
 				races = ALLIANCE_ONLY,
@@ -613,8 +633,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				},
 			}),
 			q(5421, {	-- Fish in a Bucket
-				description =
-					"You must be on the quest 'Catch of the Day' to accept this quest. It becomes unavailable after you turn in that quest as well.\n\nConsideration: You can make 55s for every 5 Shellfish you turn in and sell the fish on the AH. Up to you if your time is worth more or not. On densely populated servers, probably not a good idea.",
+				description = [[~L.YOU_MUST_BE_ON_THE_QUEST_CATCH_OF_DESCRIPTION]],
 				cost = { { "i", 13545, 5 } },	-- Shellfish
 				repeatable = true,
 				qg = 11317,	-- Jinar'Zillen
@@ -1250,7 +1269,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				},
 			}),
 			q(1382, {	-- Strange Alliance
-				description = "Once you complete 'Khan Hratha' for the Magram Clan, you can accept and start working on this quest. Bare in mind that it is quite-the-grind to get back to Friendly. Best of luck to you!",
+				description = [[~L.ONCE_YOU_COMPLETE_KHAN_HRATHA_FOR_THE_MAGRAM_DESCRIPTION]],
 				qg = 5396,	-- Captain Pentigast
 				coord = { 66.7, 11.0, MAP.DESOLACE },
 				races = ALLIANCE_ONLY,
@@ -1553,7 +1572,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 		}),
 		n(TREASURES, {
 			o(613836, {	-- Burning Keystone
-				description = "The key to the tower where Gimashi is, for Notes on Draenethyst.",
+				description = THE_KEY_TO_THE_TOWER_WHERE_GIMASHI_IS_DESCRIPTION,
 				coord = { 82.4, 81.1, MAP.DESOLACE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				groups = {
@@ -1568,7 +1587,7 @@ maproot(MAP.KALIMDOR, MAP.DESOLACE, {
 				},
 			}),
 			o(176582, {	-- Shellfish Trap
-				description = "You can interact with Shellfish Traps only during the quest |cFFE50D12Fish in a Bucket|r (5421).\n\nIf you want to obtain the |cFFFFFFFFBig Iron Fishing Pole|r, |cFFFFFFFFDO NOT|r turn in the quest until you do.",
+				description = [[~L.YOU_CAN_INTERACT_WITH_SHELLFISH_TRAPS_ONLY_DURING_DESCRIPTION]],
 				coords = {
 					{ 20.3, 71.3, MAP.DESOLACE },
 					{ 23.4, 77.1, MAP.DESOLACE },

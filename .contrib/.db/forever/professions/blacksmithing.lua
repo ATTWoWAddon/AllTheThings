@@ -18,7 +18,7 @@ profession(BLACKSMITHING, {
 		learnedAt = 225,
 	}, {
 		q(5283, {	-- The Art of the Armorsmith [A]
-			description = "Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",
+			description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_DESCRIPTION]],
 			altQuests = {
 				5301,	-- The Art of the Armorsmith [H]
 				5284,	-- The Way of the Weaponsmith [A]
@@ -40,7 +40,7 @@ profession(BLACKSMITHING, {
 			},
 		}),
 		q(5301, {	-- The Art of the Armorsmith [H]
-			description = "Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",
+			description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_DESCRIPTION]],
 			altQuests = {
 				5283,	-- The Art of the Armorsmith [A]
 				5284,	-- The Way of the Weaponsmith [A]
@@ -62,7 +62,7 @@ profession(BLACKSMITHING, {
 			},
 		}),
 		q(5284, {	-- The Way of the Weaponsmith [A]
-			description = "Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
+			description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_16DDE_DESCRIPTION]],
 			altQuests = {
 				5283,	-- The Art of the Armorsmith [A]
 				5301,	-- The Art of the Armorsmith [H]
@@ -87,7 +87,7 @@ profession(BLACKSMITHING, {
 			},
 		}),
 		q(5302, {	-- The Way of the Weaponsmith [H]
-			description = "Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
+			description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_16DDE_DESCRIPTION]],
 			altQuests = {
 				5283,	-- The Art of the Armorsmith [A]
 				5301,	-- The Art of the Armorsmith [H]

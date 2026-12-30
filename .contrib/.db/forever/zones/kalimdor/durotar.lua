@@ -71,7 +71,7 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 						groups = {
 							recipe(8071),	-- Stoneskin Totem
 							i(5175, {	-- Earth Totem
-								description = "You must keep this in your bags forever.",
+								description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 							}),
 						},
 					}),
@@ -2044,7 +2044,7 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 				cr = 3204,	-- Gazz'uz
 			}),
 			i(275724, {	-- Hexed Pendant
-				description = "You can continue to Disenchant these to level your enchanting well beyond skill level 40.",
+				description = [[~L.YOU_CAN_CONTINUE_TO_DISENCHANT_THESE_TO_LEVEL_DESCRIPTION]],
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				crs = {
 					3207,	-- Hexed Troll
@@ -2060,7 +2060,7 @@ maproot(MAP.KALIMDOR, MAP.DUROTAR, {
 					5823,	-- Death Flayer
 					3127,	-- Venomtail Scorpid
 				},
-				description = "Only drops from scorpids in Durotar, excluding Echo Isles and Valley of Trials.",
+				description = [[~L.ONLY_DROPS_FROM_SCORPIDS_IN_DUROTAR_EXCLUDING_ECHO_DESCRIPTION]],
 			}),
 			i(275722, {	-- Ukor's Lost Pack (QS!)
 				coord = { 49.5, 56.4, MAP.DUROTAR },

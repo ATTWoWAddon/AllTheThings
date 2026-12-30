@@ -44,7 +44,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLACKROCK_MOUNTAIN, {
 				provider = { "i", 22115 },	-- Extra-Dimensional Ghost Revealer
 				groups = {
 					n(SPECIAL, {
-						description = "Available if a specific Quest (8996) has been completed.",
+						description = [[~L.AVAILABLE_IF_A_SPECIFIC_QUEST_HAS_BEEN_COMPLETED_E9567_DESCRIPTION]],
 						sourceQuest = 8996,	-- Return to Bodley
 						u_sqs = true,	-- remove the u flag if sourcequests are completed
 						groups = {

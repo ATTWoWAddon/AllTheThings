@@ -1,6 +1,27 @@
 -------------------------------------------------------------------
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
+
+-- Descriptions used by this file.
+local ONLY_A_TARNISHED_UNDERMINE_REAL_LOOTED_WHILE_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Only a Tarnished Undermine Real looted while you have this quest counts; Reals you alre...",
+	constant = "ONLY_A_TARNISHED_UNDERMINE_REAL_LOOTED_WHILE_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only a Tarnished Undermine Real looted while you have this quest counts; Reals you already own do not.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在你拥有此任务期间拾取的褪色的安德麦雷亚尔才会被计入；你已经拥有的雷亚尔不算。",
+		-- TODO: tw = "",
+	},
+});
+
 local TARNISHED_UNDERMINE_REAL = 3469;
 local tur = function(cost, item)
 	return applycost(item, { "c", TARNISHED_UNDERMINE_REAL, cost });
@@ -279,7 +300,7 @@ root(ROOTS.ExpansionFeatures, n(UNDERMINE_TRADER, {
 				},
 			}),
 			q(83934, {	-- Show Me the Money!
-				description = "Only a Tarnished Undermine Real looted while you have this quest counts; Reals you already own do not.",
+				description = ONLY_A_TARNISHED_UNDERMINE_REAL_LOOTED_WHILE_YOU_DESCRIPTION,
 				qg = 227853,	-- Pix Xizzix <Undermine Trader>
 				coord = { 28.5, 75.8, MAP.STRANGLETHORN_VALE },
 				lvl = 55,

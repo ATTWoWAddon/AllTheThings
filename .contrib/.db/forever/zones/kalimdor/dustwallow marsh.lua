@@ -267,7 +267,7 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 				},
 			}),
 			q(1271, {	-- Feast at the Blue Recluse
-				description = "Don't forget to loot all the food and drinks off the tables.",
+				description = [[~L.DONT_FORGET_TO_LOOT_ALL_THE_FOOD_AND_DESCRIPTION]],
 				sourceQuests = {
 					1258,	-- ... and Bugs
 					1222,	-- Stinky's Escape
@@ -1351,7 +1351,7 @@ maproot(MAP.KALIMDOR, MAP.DUSTWALLOW_MARSH, {
 			n(12919, {	-- Nat Pagle
 				--sourceQuest = 8227,	-- Nat's Measuring Tape //Quest in ZG
 				coord = { 58.6, 60.1, MAP.DUSTWALLOW_MARSH },
-				description = "He will only sell you the Mudskunk Lures once you have turned in Nat's Measuring Tape.",
+				description = [[~L.HE_WILL_ONLY_SELL_YOU_THE_MUDSKUNK_LURES_DESCRIPTION]],
 				groups = {
 					i(19974),	-- Mudskunk Lure
 				},

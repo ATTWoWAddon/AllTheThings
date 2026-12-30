@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local PLANS_SOLID_IRON_MAUL_IS_A_IN_STOCK_DESCRIPTION = createLocalizationString({
+	readable = "Plans: Solid Iron Maul is a 1-in-stock recipe that can either be bought from Muuran at...",
+	constant = "PLANS_SOLID_IRON_MAUL_IS_A_IN_STOCK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Plans: Solid Iron Maul is a 1-in-stock recipe that can either be bought from Muuran at Ghost Walker Post in Desolace, or the Alliance-only vendor Jannos Ironwill at Refuge Pointe in Arathi Highlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "设计图：坚固的铁制战锤是一种每次库存只有 1 份的配方，可以从凄凉之地鬼行者岗哨的穆兰处购买，也可以从阿拉希高地避难谷地只向联盟出售商品的商人詹诺斯·铁意处购买。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 	lore = "Named in honor of the legendary Orgrim Doomhammer, Orgrimmar was founded as the capital city of the orcs' new homeland. Built within a huge, winding canyon in the harsh land of Durotar, Orgrimmar stands as one of the mightiest warrior cities in the world. Behind Orgrimmar's immense walls, elderly shaman pass their knowledge on to the Horde's newest generation of leaders, while warriors spar in the gladiatorial arena, honing their skills in preparation for the trials that await them in this dangerous land.",
 	zoneTextAreaIDs = {
@@ -454,7 +474,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 						cost = {{ "i", 5635, 2 }},	-- 2x Sharp Claw
 					}),
 					i(7979, {	-- Plans: Barbaric Iron Breastplate (RECIPE!)
-						description = "This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+						description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -657,8 +677,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				lvl = 20,
 			}),
 			q(2754, {	-- Horns of Frenzy
-				description =
-					"Plans: Solid Iron Maul is a 1-in-stock recipe that can either be bought from Muuran at Ghost Walker Post in Desolace, or the Alliance-only vendor Jannos Ironwill at Refuge Pointe in Arathi Highlands.",
+				description = PLANS_SOLID_IRON_MAUL_IS_A_IN_STOCK_DESCRIPTION,
 				sourceQuest = 2753,	-- Trampled Under Foot
 				qg = 7790,	-- Orokk Omosh
 				coord = { 79.4, 22.4, MAP.ORGRIMMAR },
@@ -677,7 +696,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 						cost = {{ "i", 3483, 2 }},	-- 2x Silvered Bronze Gauntlets
 					}),
 					i(7980, {	-- Plans: Barbaric Iron Helm (RECIPE!)
-						description = "This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+						description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -691,7 +710,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				lvl = 32,
 				groups = {
 					i(7982, {	-- Plans: Barbaric Iron Gloves (RECIPE!)
-						description = "This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+						description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -764,7 +783,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 						cost = {{ "i", 7956, 4 }},	-- 4x Bronze Warhammer
 					}),
 					i(7978, {	-- Plans: Barbaric Iron Shoulders (RECIPE!)
-						description = "This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+						description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1022,7 +1041,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 						cost = {{ "i", 3842, 2 }},	-- 2x Green Iron Leggings
 					}),
 					i(7981, {	-- Plans: Barbaric Iron Boots (RECIPE!)
-						description = "This recipe can be sold on the Neutral Auction House to Alliance Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Horde Blacksmiths, this recipe is not soulbound and can be mailed to Horde alts.",
+						description = [[~L.THIS_RECIPE_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1094,7 +1113,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				},
 			}),
 			q(7660, {	-- Wolf Swapping - Arctic Wolf
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 3362,	-- Ogunaro Wolfrunner
 				coord = { 69.4, 12.4, MAP.ORGRIMMAR },
 				timeline = { REMOVED_1_4_0 },
@@ -1109,7 +1128,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				},
 			}),
 			q(7661, {	-- Wolf Swapping - Red Wolf
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 3362,	-- Ogunaro Wolfrunner
 				coord = { 69.4, 12.4, MAP.ORGRIMMAR },
 				timeline = { REMOVED_1_4_0 },
@@ -1290,7 +1309,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				},
 			}),
 			n(12793, {	-- Brave Stonehide <Officer Accessories Quartermaster>
-				description = "Found within the Hall of Legends.",
+				description = [[~L.FOUND_WITHIN_THE_HALL_OF_LEGENDS_DESCRIPTION]],
 				coord = { 40.6, 69.5, MAP.ORGRIMMAR },
 				sym = {{ "select", "itemID", 272589, 272578, 274968 }},	-- Premier Sergeant's Cape/Cloak, Premier Senior Sergeant's Insignia
 				races = HORDE_ONLY,
@@ -1319,7 +1338,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				},
 			}),
 			n(3367, {	-- Felika <Trade Supplies>
-				description = "This NPC walks between the Valley of Wisdom and Valley of Strength on the right path.",
+				description = [[~L.THIS_NPC_WALKS_BETWEEN_THE_VALLEY_OF_WISDOM_DESCRIPTION]],
 				coords = {
 					{ 46.5, 36.6, MAP.ORGRIMMAR },
 					{ 50.8, 58.7, MAP.ORGRIMMAR },
@@ -1509,8 +1528,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 			n(8122, {	-- Kizzak Sparks
 				coord = { 57.8, 56.6, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
-				description =
-					"This NPC is only available on July 4th (US) or September 30th (EU).",
+				description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_136FA_DESCRIPTION]],
 				groups = {
 					i(8626),	-- Blue Sparkler
 					i(8625),	-- White Sparkler
@@ -1545,7 +1563,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				}},
 			}),
 			n(12792, {	-- Lady Palanseer <Armor Quartermaster>
-				description = "Found within the Hall of Legends.",
+				description = [[~L.FOUND_WITHIN_THE_HALL_OF_LEGENDS_DESCRIPTION]],
 				sym = {	-- Premier Armor
 					SymSelector.select("PREMIER_PVP_HORDE"),
 					{ "pop" },
@@ -1640,7 +1658,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				},
 			}),
 			n(12796, {	-- Raider Bork <War Mount Quartermaster> [WRATH+] / Raider Bork <Mount Quartermaster>
-				description = "Found within the Hall of Legends.",
+				description = [[~L.FOUND_WITHIN_THE_HALL_OF_LEGENDS_DESCRIPTION]],
 				races = HORDE_ONLY,
 				groups = pvp({
 					i(18247),	-- Black War Kodo (MOUNT!)
@@ -1678,7 +1696,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				},
 			}),
 			n(14581, {	-- Sergeant Thunderhorn <Weapons Quartermaster>
-				description = "Found within the Hall of Legends.",
+				description = [[~L.FOUND_WITHIN_THE_HALL_OF_LEGENDS_DESCRIPTION]],
 				sym = {
 					SymSelector.select("PREMIER_PVP_HORDE"),
 					{ "find", "headerID", WEAPONS },	-- Premier High Warlord Weapons
@@ -1910,7 +1928,7 @@ maproot(MAP.KALIMDOR, MAP.ORGRIMMAR, {
 				}},
 			}),
 			n(8404, {	-- Xan'tish <Snake Vendor>
-				description = "This NPC walks around in a circle in the Valley of Spirits.",
+				description = [[~L.THIS_NPC_WALKS_AROUND_IN_A_CIRCLE_IN_DESCRIPTION]],
 				coord = { 37.6, 75.8, MAP.ORGRIMMAR },
 				races = HORDE_ONLY,
 				groups = {

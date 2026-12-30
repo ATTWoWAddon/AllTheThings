@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FRIENDLY_IS_THE_HIGHEST_YOU_CAN_CURRENTLY_REACH_DESCRIPTION = createLocalizationString({
+	readable = "Friendly is the highest you can currently reach with the Bolder'ok Clan: every Rivergla...",
+	constant = "FRIENDLY_IS_THE_HIGHEST_YOU_CAN_CURRENTLY_REACH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Friendly is the highest you can currently reach with the Bolder'ok Clan: every Riverglades quest together only gets you partway into Friendly.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "目前你在博尔德洛克氏族能达到的最高声望是友善：把河岸林地的所有任务全部做完，也只能让你在友善声望中前进一小段。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 	lore = "A sprawling landscape in the Eastern Kingdom which shifts from lush hillsides to ruined keeps of old.",
 	timeline = { TIMELINE.ADDED_1_60_1 },
@@ -29,7 +49,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.RIVERGLADES, {
 		n(FACTIONS, {
 			faction(2782, {	-- Bolder'ok Clan
 				icon = 237277,	-- Bolder'ok Loincloth
-				description = "Friendly is the highest you can currently reach with the Bolder'ok Clan: every Riverglades quest together only gets you partway into Friendly.",
+				description = FRIENDLY_IS_THE_HIGHEST_YOU_CAN_CURRENTLY_REACH_DESCRIPTION,
 				minReputation = { 2782, FRIENDLY },	-- Bolder'ok Clan, Friendly
 				races = HORDE_ONLY,
 			}),

@@ -605,7 +605,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				},
 			}),
 			n(7846, {	-- Teremus the Devourer
-				description = "Patrols all over the zone. You may even find him in Stormwind thanks to clever kiting by a Hunter.",
+				description = [[~L.PATROLS_ALL_OVER_THE_ZONE_YOU_MAY_EVEN_DESCRIPTION]],
 				groups = {
 					i(282027, {	-- Scales of the Devourer
 						timeline = { TIMELINE.ADDED_1_60_1 },
@@ -615,10 +615,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 		}),
 		n(REWARDS, {
 			i(10752, {	-- Emerald Encrusted Chest
-				description = "Reward for turning in Flawless Draenethyst Sphere to Kum'isha the Collector.\n\nContains a random green, blue, or epic world drop item.",
+				description = [[~L.REWARD_FOR_TURNING_IN_FLAWLESS_DRAENETHYST_SPHERE_TO_DESCRIPTION]],
 			}),
 			i(12122, {	-- Kum'isha's Junk
-				description = "Reward for turning in an Imperfect Draenethyst Fragment to Kum'isha the Collector.\n\nContains a random green world drop item.",
+				description = [[~L.REWARD_FOR_TURNING_IN_AN_IMPERFECT_DRAENETHYST_FRAGMENT_DESCRIPTION]],
 			}),
 		}),
 		n(TREASURES, {
@@ -683,7 +683,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				},
 			}),
 			i(8244, {	-- Flawless Draenethyst Sphere
-				description = "A very rare zone drop. It has a higher chance to drop from Rare Creatures.",
+				description = [[~L.A_VERY_RARE_ZONE_DROP_IT_HAS_A_DESCRIPTION]],
 				crs = {
 					7846,	-- Teremus the Devourer
 					7664,	-- Razelikh the Defiler
@@ -699,7 +699,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.BLASTED_LANDS, {
 				recipeID = 18540,	-- Ritual of Doom
 			}),
 			i(10593, {	-- Imperfect Draenethyst Fragment (drops from pretty much the whole zone)
-				description = "A rare zone drop from any creature in the zone.",
+				description = [[~L.A_RARE_ZONE_DROP_FROM_ANY_CREATURE_IN_DESCRIPTION]],
 			}),
 			i(254128, {	-- Pattern: Ghostweave Mantle (RECIPE!)
 				cr = 5978,	-- Dreadmaul Warlock

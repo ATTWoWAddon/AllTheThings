@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local LEFT_OVER_FROM_SEASON_OF_DISCOVERY_WHERE_IT_DESCRIPTION = createLocalizationString({
+	readable = "Left over from Season of Discovery, where it was needed for A Quick Grocery Run. Foreve...",
+	constant = "LEFT_OVER_FROM_SEASON_OF_DISCOVERY_WHERE_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Left over from Season of Discovery, where it was needed for A Quick Grocery Run. Forever's version of that quest doesn't ask for it, so it has no use.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是探索赛季的遗留物品，当时用于任务“快速采购”。《魔兽世界：无限》中该任务并不需要它，因此它没有任何用处。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 	lore = "The Swamp of Sorrows is a marshland in southern Eastern Kingdoms filled with green dragons serving Ysera. When the Dark Portal imploded during the Second War, The Black Morass was split in half--the northern part became the Swamp, while the southern half became the barren Blasted Lands.",
 	icon = 236845,
@@ -699,7 +719,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 				},
 			}),
 			n(1063, {	-- Jade <Victim of the Nightmare>
-				description = "Spawns outside of the entrance to the Sunken Temple.",
+				description = [[~L.SPAWNS_OUTSIDE_OF_THE_ENTRANCE_TO_THE_SUNKEN_DESCRIPTION]],
 				groups = {
 					i(282007, {	-- Emerald Watcher's Dreamstaff
 						timeline = { TIMELINE.ADDED_1_60_1 },
@@ -944,7 +964,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SWAMP_OF_SORROWS, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(213529, {	-- Viscous Venom
-				description = "Left over from Season of Discovery, where it was needed for A Quick Grocery Run. Forever's version of that quest doesn't ask for it, so it has no use.",
+				description = LEFT_OVER_FROM_SEASON_OF_DISCOVERY_WHERE_IT_DESCRIPTION,
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				cr = 769,	-- Deathstrike Tarantula
 			}),

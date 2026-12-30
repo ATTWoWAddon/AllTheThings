@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AWARDED_AUTOMATICALLY_UPON_REACHING_EXALTED_WITH_THE_NIGHTCLAW_DESCRIPTION = createLocalizationString({
+	readable = "Awarded automatically upon reaching Exalted with the Nightclaw Druids.",
+	constant = "AWARDED_AUTOMATICALLY_UPON_REACHING_EXALTED_WITH_THE_NIGHTCLAW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded automatically upon reaching Exalted with the Nightclaw Druids.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与夜爪德鲁伊的声望达到崇拜时自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local USE_A_NIGHT_WATCHMANS_TORCH_IN_THE_RUINS_DESCRIPTION = createLocalizationString({
+	readable = "Use a Night Watchman's Torch in the Ruins of Ban'aethal to uncover the hilt.",
+	constant = "USE_A_NIGHT_WATCHMANS_TORCH_IN_THE_RUINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use a Night Watchman's Torch in the Ruins of Ban'aethal to uncover the hilt.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在巴纳伊萨尔遗迹使用守夜人的火把，以找出剑柄。",
+		-- TODO: tw = "",
+	},
+});
+local TARGET_THE_SINGING_FROGS_ON_THE_ROCK_AT_DESCRIPTION = createLocalizationString({
+	readable = "Target the singing frogs on the rock at the top of the waterfall and use /sing (at leas...",
+	constant = "TARGET_THE_SINGING_FROGS_ON_THE_ROCK_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Target the singing frogs on the rock at the top of the waterfall and use /sing (at least two frogs need to be on the rock). They disappear and a Musical Gustjumper appears on the log next to you; click it to get the pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "选中瀑布顶端岩石上唱歌的青蛙并使用 /sing（岩石上至少需要两只青蛙）。它们会消失，随后你身旁的原木上会出现一只音乐跃风蛙；点击它即可获得该宠物。",
+		-- TODO: tw = "",
+	},
+});
+local A_SMALL_BLUE_GLOW_IN_THE_GROUND_IT_DESCRIPTION = createLocalizationString({
+	readable = "A small blue glow in the ground. It has several spawn points.",
+	constant = "A_SMALL_BLUE_GLOW_IN_THE_GROUND_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "A small blue glow in the ground. It has several spawn points.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "地面上的一小团蓝色光芒。它有多个刷新点。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_RANDOMLY_THROUGHOUT_ZEPHRAS_ISLE_DESCRIPTION = createLocalizationString({
+	readable = "Spawns randomly throughout Zephras Isle.",
+	constant = "SPAWNS_RANDOMLY_THROUGHOUT_ZEPHRAS_ISLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns randomly throughout Zephras Isle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在泽弗拉斯岛各处随机刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.ZEPHRAS_ISLE, {
 	lore = "Once a secluded island oasis in the sky, Zephras Isle now welcomes the next generation of WoW’s newest race – the Skyborne – to protect this floating island and secure its future.",
 	icon = [[~_.asset("zephrasisland")]],
@@ -41,7 +133,7 @@ maproot(MAP.ZEPHRAS_ISLE, {
 				icon = 132115,
 				groups = {
 					title(38, {	-- %s of the Nightclaw
-						description = "Awarded automatically upon reaching Exalted with the Nightclaw Druids.",
+						description = AWARDED_AUTOMATICALLY_UPON_REACHING_EXALTED_WITH_THE_NIGHTCLAW_DESCRIPTION,
 					}),
 				},
 			}),
@@ -1553,7 +1645,7 @@ maproot(MAP.ZEPHRAS_ISLE, {
 				lvl = 2,
 			}),
 			q(93161, {	-- The Ancient Hilt
-				description = "Use a Night Watchman's Torch in the Ruins of Ban'aethal to uncover the hilt.",
+				description = USE_A_NIGHT_WATCHMANS_TORCH_IN_THE_RUINS_DESCRIPTION,
 				provider = { "o", 676059 },	-- Ancient Hilt
 				qi = 272313,	-- Ancient Hilt (PQI!)
 				coord = { 58.1, 24.1, MAP.ZEPHRAS_ISLE },
@@ -2175,7 +2267,7 @@ maproot(MAP.ZEPHRAS_ISLE, {
 		}),
 		n(SPECIAL, {
 			n(259843, {	-- Musical Gustjumper
-				description = "Target the singing frogs on the rock at the top of the waterfall and use /sing (at least two frogs need to be on the rock). They disappear and a Musical Gustjumper appears on the log next to you; click it to get the pet.",
+				description = TARGET_THE_SINGING_FROGS_ON_THE_ROCK_AT_DESCRIPTION,
 				coord = { 51.4, 72.2, MAP.ZEPHRAS_ISLE },
 				groups = {
 					i(268109),	-- Musical Gustjumper (PET!)
@@ -2184,7 +2276,7 @@ maproot(MAP.ZEPHRAS_ISLE, {
 		}),
 		n(TREASURES, {
 			o(618822, {	-- Ancient Sword
-				description = "A small blue glow in the ground. It has several spawn points.",
+				description = A_SMALL_BLUE_GLOW_IN_THE_GROUND_IT_DESCRIPTION,
 				coords = {
 					{ 48.9, 72.7, MAP.ZEPHRAS_ISLE },
 					{ 50.4, 44.3, MAP.ZEPHRAS_ISLE },	-- At the bottom of the big lake, next to a sunken log.
@@ -2207,7 +2299,7 @@ maproot(MAP.ZEPHRAS_ISLE, {
 				},
 			}),
 			o(616907, {	-- Windstone
-				description = "Spawns randomly throughout Zephras Isle.",
+				description = SPAWNS_RANDOMLY_THROUGHOUT_ZEPHRAS_ISLE_DESCRIPTION,
 				sourceQuest = 93552,	-- Harvesting Windstones
 				groups = { i(255663) },	-- Windstone
 			}),

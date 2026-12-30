@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_DWARVES_CAN_EARN_THIS_REPUTATION_IN_FOREVER_DESCRIPTION = createLocalizationString({
+	readable = "Only Dwarves can earn this reputation in Forever; other Alliance races can turn in the...",
+	constant = "ONLY_DWARVES_CAN_EARN_THIS_REPUTATION_IN_FOREVER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only Dwarves can earn this reputation in Forever; other Alliance races can turn in the Troll Necklace Bounty but get no reputation.\n\nYou can grind to 11999/12000 by just killing trolls and then you can *technically* grind to Exalted by turning in Troll Necklaces at a rate of 2 Reputation per 5 necklaces, so ATT caps the goal at Revered.\n\nGodspeed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在《魔兽世界：无限》中，只有矮人才能获得此声望；其他联盟种族可以上交“巨魔项链悬赏”，但不会获得声望。\n\n你只需击杀巨魔就能刷到 11999/12000，然后*从技术上来说*，可以按每 5 条项链 2 点声望的速度上交巨魔项链来刷到崇拜，因此 ATT 将目标上限设为崇敬。\n\n祝你好运。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 	lore = "The Hinterlands, located in the Northern part of the Eastern Kingdoms, are probably most notable for the Wildhammer dwarves who make their residence at Aerie Peak in the west. The Wildhammers have always been staunch allies of the Alliance. It is from the Hinterlands that these dwarves find and tame their world-renowned gryphons. The Razorbeak gryphons roam wild in this region.\n\nAlso in the Hinterlands is one of the last remaining settlements of the high elves in Lordaeron at the Quel'Danil Lodge.\n\nThe Hinterlands are also home to a large population of forest trolls, which are divided into three separate tribes. The Revantusk tribe is the only one of the three that has declared sides in the Horde/Alliance conflict and support the warchief Thrall of the Horde. The Vilebranch tribe holds residence in the massive troll city of Jintha'Alor as well as the Altar of Zul while the Witherbark tribe holds the smallest influence, hailing from the temples of Shadra'Alor.",
 	icon = 236780,
@@ -27,8 +47,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 		}),
 		n(FACTIONS, {
 			faction(471, {	-- Wildhammer Clan
-				description =
-					"Only Dwarves can earn this reputation in Forever; other Alliance races can turn in the Troll Necklace Bounty but get no reputation.\n\nYou can grind to 11999/12000 by just killing trolls and then you can *technically* grind to Exalted by turning in Troll Necklaces at a rate of 2 Reputation per 5 necklaces, so ATT caps the goal at Revered.\n\nGodspeed.",
+				description = ONLY_DWARVES_CAN_EARN_THIS_REPUTATION_IN_FOREVER_DESCRIPTION,
 				minReputation = { 471, REVERED },	-- Wildhammer Clan, Revered.
 				OnTooltip = [[function(t, tooltipInfo)
 					local reputation = t.reputation;
@@ -173,7 +192,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 							{ "i",  19071 },	-- Vessel of Tainted Blood
 							{ "o", 179922 },	-- Vessel of Tainted Blood
 						},
-						description = "Can be found all over Jintha'alor.",
+						description = [[~L.CAN_BE_FOUND_ALL_OVER_JINTHAALOR_DESCRIPTION]],
 						coord = { 65.2, 71.9, MAP.THE_HINTERLANDS },
 					}),
 					i(19118),	-- Nature's Breath
@@ -189,7 +208,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				},
 			}),
 			q(485, {	-- Find OOX-09/HL!
-				description = "The item that starts this quest has a chance to drop from any killed creature in The Hinterlands.",
+				description = [[~L.THE_ITEM_THAT_STARTS_THIS_QUEST_HAS_A_DESCRIPTION]],
 				qs = 8704,	-- OOX-09/HL Distress Beacon (QS!)
 				lvl = 43,
 			}),
@@ -319,7 +338,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 						timeline = { TIMELINE.ADDED_1_60_1 },
 					}),
 					i(19035, {	-- Lard's Special Picnic Basket
-						description = "Contains a random world drop and some consumables.",
+						description = [[~L.CONTAINS_A_RANDOM_WORLD_DROP_AND_SOME_CONSUMABLES_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1045,7 +1064,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 			}),
 			i(4589),	-- Long Elegant Feather
 			i(8704, {	-- OOX-09/HL Distress Beacon
-				description = "This item can drop off of any hostile creature in the zone. Rare and Elite creatures have higher drop chance.",
+				description = [[~L.THIS_ITEM_CAN_DROP_OFF_OF_ANY_HOSTILE_DESCRIPTION]],
 			}),
 			i(254078, {	-- Pattern: Earthenweave Cord (RECIPE!)
 				cr = 4467,	-- Vilebranch Soothsayer
@@ -1068,17 +1087,17 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.THE_HINTERLANDS, {
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(9294, {	-- Recipe: Wildvine Potion (RECIPE!)
-				description = "Can drop from any troll in The Hinterlands or Stranglethorn Vale.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_DESCRIPTION]],
 			}),
 			i(264218, {	-- Schematic: EZ-Thro Tru-Trigger (RECIPE!)
 				cr = 2656,	-- Jade Ooze
 				timeline = { TIMELINE.ADDED_1_60_1 },
 			}),
 			i(9259, {	-- Troll Tribal Necklace
-				description = "Can drop from any troll in The Hinterlands.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_18F97_DESCRIPTION]],
 			}),
 			i(8153, {	-- Wildvine
-				description = "Can drop from any troll in The Hinterlands or Stranglethorn Vale.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_DESCRIPTION]],
 			}),
 		}),
 	},

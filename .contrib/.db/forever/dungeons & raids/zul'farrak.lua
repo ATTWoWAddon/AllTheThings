@@ -35,7 +35,7 @@ instanceroot(241, {	-- Zul'Farrak
 						provider = { "i", 8707 },	-- Gahz'rilla's Electrified Scale
 					}),
 					i(11122, {	-- Carrot on a Stick
-						description = "Do NOT vendor this item. Keep it with you always. It is best-in-slot when you are traveling long distances on your mount. (Which you do a lot in Classic!)",
+						description = [[~L.DO_NOT_VENDOR_THIS_ITEM_KEEP_IT_WITH_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -190,18 +190,18 @@ instanceroot(241, {	-- Zul'Farrak
 		}),
 		n(SPECIAL, {
 			i(9240, {	-- Mallet of Zul'Farrak
-				description = "The Sacred Mallet drops from Qiaga the Keeper on top of the Altar of Zul in Hinterlands. You then bring it to the top of Jintha'alor and use it near the altar to turn into the Mallet of Zul'Farrak so you can summon Gahz'rilla in Zul'Farrak.",
+				description = [[~L.THE_SACRED_MALLET_DROPS_FROM_QIAGA_THE_KEEPER_DESCRIPTION]],
 				coord = { 59.0, 79.6, MAP.THE_HINTERLANDS },
 				cost = { { "i", 9241, 1 } },	-- Sacred Mallet
 				cr = 7995,	-- Vile Priestess Hexx
 			}),
 			i(9241, {	-- Sacred Mallet
-				description = "Bring this to the top of Jintha'alor and use it near the altar to turn into the Mallet of Zul'Farrak so you can summon Gahz'rilla in Zul'Farrak.",
+				description = [[~L.BRING_THIS_TO_THE_TOP_OF_JINTHAALOR_AND_DESCRIPTION]],
 				coord = { 49.2, 68.6, MAP.THE_HINTERLANDS },
 				cr = 7996,	-- Qiaga the Keeper
 			}),
 			i(9372, {	-- Sul'thraze the Lasher
-				description = "You must take both of the swords and combine them to form this weapon.",
+				description = [[~L.YOU_MUST_TAKE_BOTH_OF_THE_SWORDS_AND_DESCRIPTION]],
 				cost = {
 					{ "i", 11086, 1 },	-- Jang'thraze the Protector
 					{ "i", 9379, 1 },	-- Sang'thraze the Deflector
@@ -218,7 +218,7 @@ instanceroot(241, {	-- Zul'Farrak
 		}),
 		n(RARES, {
 			n(10080, {	-- Sandarr Dunereaver
-				description = "Items listed for this NPC 'technically' can drop from other creatures in the dungeon, but are extremely rare in comparison.",
+				description = [[~L.ITEMS_LISTED_FOR_THIS_NPC_TECHNICALLY_CAN_DROP_DESCRIPTION]],
 				groups = {
 					i(9512),	-- Blackmetal Cape
 					i(9511),	-- Bloodletter Scalpel
@@ -302,7 +302,7 @@ instanceroot(241, {	-- Zul'Farrak
 		}),
 		e(483, {	-- Gahz'rilla
 			creatureID = 7273,
-			description = "Someone in your party must have the Mallet of Zul'Farrak to summon this boss!\n\nIf you have it, simply bang the Gong of Zul'Farrak. (after first confirming with your party...)",
+			description = [[~L.SOMEONE_IN_YOUR_PARTY_MUST_HAVE_THE_MALLET_DESCRIPTION]],
 			provider = { "o", 141832 },	-- Gong of Zul'Farrak
 			attunement = { { "i", 9240 } },	-- Mallet of Zul'Farrak
 			groups = {
@@ -315,7 +315,7 @@ instanceroot(241, {	-- Zul'Farrak
 			},
 		}),
 		n(7796, {	-- Nekrum Gutchewer
-			description = "He's linked to Shadowpriest Sezz'ziz. Both will aggro once the 100 troll assault on the pyramid is complete.",
+			description = [[~L.HES_LINKED_TO_SHADOWPRIEST_SEZZZIZ_BOTH_WILL_AGGRO_DESCRIPTION]],
 			groups = {
 				i(9471, {	-- Nekrum's Medallion
 					races = ALLIANCE_ONLY,
@@ -341,10 +341,10 @@ instanceroot(241, {	-- Zul'Farrak
 			},
 		}),
 		n(7607, {	-- Weegli Blastfuse
-			description = "You must talk to this NPC in order to enter the room with the last boss! If you are not fast enough, their whole party hearthstones out of the instance.",
+			description = [[~L.YOU_MUST_TALK_TO_THIS_NPC_IN_ORDER_DESCRIPTION]],
 		}),
 		n(7604, {	-- Sergeant Bly
-			description = "These adventurers initially help you clear the gauntlet leading up to the previous boss, but then they turn on you. You don't have to fight them if no one in your party needs the quest item.",
+			description = [[~L.THESE_ADVENTURERS_INITIALLY_HELP_YOU_CLEAR_THE_GAUNTLET_DESCRIPTION]],
 			qgs = {
 				7608,	-- Murta Grimgut
 				7606,	-- Oro Eyegouge
@@ -364,7 +364,7 @@ instanceroot(241, {	-- Zul'Farrak
 			},
 		}),
 		n(7797, {	-- Ruuzlu
-			description = "He's linked to Chief Ukorz Sandscalp, and both are immune to CC. It's generally preferred to kill Ruuzlu first, however.",
+			description = [[~L.HES_LINKED_TO_CHIEF_UKORZ_SANDSCALP_AND_BOTH_DESCRIPTION]],
 			groups = {
 				i(274654, {	-- Sandfury Guillotine
 					timeline = { TIMELINE.ADDED_1_60_1 },

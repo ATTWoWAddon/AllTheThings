@@ -596,7 +596,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 				groups = {
 					objective(1, {	-- 0/10 Murloc Head
 						provider = { "i", 3716 },	-- Murloc Head
-						description = "Running joke is that since all adventurers take from the Murlocs is their heads, that's why the drop rate is so low - there's a bunch of headless murlocs running around!",
+						description = [[~L.RUNNING_JOKE_IS_THAT_SINCE_ALL_ADVENTURERS_TAKE_DESCRIPTION]],
 						crs = {
 							14276,	-- Scargil
 							2375,	-- Torn Fin Coastrunner
@@ -1456,7 +1456,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.HILLSBRAD_FOOTHILLS, {
 		}),
 		n(ZONE_DROPS, {
 			i(3668, {	-- Assassin's Contract
-				description = "The assassins spawn as part of a random world event. AFK in Southshore and eventually they'll spawn nearby.",
+				description = [[~L.THE_ASSASSINS_SPAWN_AS_PART_OF_A_RANDOM_DESCRIPTION]],
 				coord = { 50.8, 58.8, MAP.HILLSBRAD_FOOTHILLS },
 				races = ALLIANCE_ONLY,
 				cr = 2434,	-- Shadowy Assassin

@@ -1,6 +1,81 @@
 -------------------------------------------------------------------
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
+
+-- Descriptions used by this file.
+local USE_A_FORGED_DELIVERY_RECEIPT_FROM_AN_UNCERTIFIED_DESCRIPTION = createLocalizationString({
+	readable = "Use a Forged Delivery Receipt from an Uncertified Scribe on an empty Waylaid Crate to m...",
+	constant = "USE_A_FORGED_DELIVERY_RECEIPT_FROM_AN_UNCERTIFIED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use a Forged Delivery Receipt from an Uncertified Scribe on an empty Waylaid Crate to make a Notarized Shipping Container, then return it to your faction's trade representatives.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对空的被劫货箱使用从无证抄写员处获得的伪造送货收据，制作一个公证货运箱，然后把它交给你的阵营贸易代表。",
+		-- TODO: tw = "",
+	},
+});
+local THE_SHIPPING_LABEL_APPEARS_IN_YOUR_INVENTORY_ONCE_DESCRIPTION = createLocalizationString({
+	readable = "The shipping label appears in your inventory once you seal a waylaid crate for the firs...",
+	constant = "THE_SHIPPING_LABEL_APPEARS_IN_YOUR_INVENTORY_ONCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The shipping label appears in your inventory once you seal a waylaid crate for the first time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "首次封好一个被劫货箱后，货运标签会出现在你的背包中。",
+		-- TODO: tw = "",
+	},
+});
+local FULFILL_CRAFTSMANS_WRITS_WRITS_FULFILLED_AFTER_THE_DEC_DESCRIPTION = createLocalizationString({
+	readable = "Fulfill 3 Craftsman's Writs. Writs fulfilled after the Dec 8, 2026 hotfix count even be...",
+	constant = "FULFILL_CRAFTSMANS_WRITS_WRITS_FULFILLED_AFTER_THE_DEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fulfill 3 Craftsman's Writs. Writs fulfilled after the Dec 8, 2026 hotfix count even before you're on this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成 3 份工匠令状。在 2026 年 12 月 8 日热修复后完成的令状，即使当时你尚未接到此任务也会计入。",
+		-- TODO: tw = "",
+	},
+});
+local TURN_IN_MORE_STOCKED_WAYLAID_CRATES_DESCRIPTION = createLocalizationString({
+	readable = "Turn in 3 more stocked Waylaid Crates.",
+	constant = "TURN_IN_MORE_STOCKED_WAYLAID_CRATES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Turn in 3 more stocked Waylaid Crates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "再上交 3 个装有货物的被劫货箱。",
+		-- TODO: tw = "",
+	},
+});
+
 local WAYLAID_CRATES_HEADER = createHeader({
 	readable = "Waylaid Crates",
 	icon = 132765,
@@ -158,7 +233,7 @@ root(ROOTS.ExpansionFeatures, {
 						},
 					}),
 					q(93862, {	-- Crate Return
-						description = "Use a Forged Delivery Receipt from an Uncertified Scribe on an empty Waylaid Crate to make a Notarized Shipping Container, then return it to your faction's trade representatives.",
+						description = USE_A_FORGED_DELIVERY_RECEIPT_FROM_AN_UNCERTIFIED_DESCRIPTION,
 						aqd = {
 							qg = 256390,	-- Marcy Baker <Inventory Intake>
 							coord = { 9.75, 71.02, MAP.REDRIDGE_MOUNTAINS },
@@ -177,7 +252,7 @@ root(ROOTS.ExpansionFeatures, {
 						},
 					}),
 					q(98247, {	-- Shipping Label (A)
-						description = "The shipping label appears in your inventory once you seal a waylaid crate for the first time.",
+						description = THE_SHIPPING_LABEL_APPEARS_IN_YOUR_INVENTORY_ONCE_DESCRIPTION,
 						qs = 280179,	-- Shipping Label (QS!)
 						qg = 256390,	-- Marcy Baker <Inventory Intake>
 						coord = { 9.6, 71.0, MAP.REDRIDGE_MOUNTAINS },
@@ -188,7 +263,7 @@ root(ROOTS.ExpansionFeatures, {
 						},
 					}),
 					q(98248, {	-- Shipping Label (H)
-						description = "The shipping label appears in your inventory once you seal a waylaid crate for the first time.",
+						description = THE_SHIPPING_LABEL_APPEARS_IN_YOUR_INVENTORY_ONCE_DESCRIPTION,
 						qs = 280180,	-- Shipping Label (QS!)
 						qg = 256386,	-- Dokimi <Inventory Intake>
 						coord = { 50.0, 29.2, MAP.THE_BARRENS },
@@ -199,7 +274,7 @@ root(ROOTS.ExpansionFeatures, {
 						},
 					}),
 					q(100362, {	-- Special Deliveries (A)
-						description = "Fulfill 3 Craftsman's Writs. Writs fulfilled after the Dec 8, 2026 hotfix count even before you're on this quest.",
+						description = FULFILL_CRAFTSMANS_WRITS_WRITS_FULFILLED_AFTER_THE_DEC_DESCRIPTION,
 						sourceQuest = 100360,	-- You're Hired! (A)
 						qg = 256390,	-- Marcy Baker <Inventory Intake>
 						coord = { 9.6, 71.0, MAP.REDRIDGE_MOUNTAINS },
@@ -212,7 +287,7 @@ root(ROOTS.ExpansionFeatures, {
 						},
 					}),
 					q(100363, {	-- Special Deliveries (H)
-						description = "Fulfill 3 Craftsman's Writs. Writs fulfilled after the Dec 8, 2026 hotfix count even before you're on this quest.",
+						description = FULFILL_CRAFTSMANS_WRITS_WRITS_FULFILLED_AFTER_THE_DEC_DESCRIPTION,
 						sourceQuest = 100361,	-- You're Hired! (H)
 						qg = 256386,	-- Dokimi <Inventory Intake>
 						coord = { 50.0, 29.2, MAP.THE_BARRENS },
@@ -225,7 +300,7 @@ root(ROOTS.ExpansionFeatures, {
 						},
 					}),
 					q(100360, {	-- You're Hired! (A)
-						description = "Turn in 3 more stocked Waylaid Crates.",
+						description = TURN_IN_MORE_STOCKED_WAYLAID_CRATES_DESCRIPTION,
 						sourceQuest = 98247,	-- Shipping Label (A)
 						qg = 256390,	-- Marcy Baker <Inventory Intake>
 						coord = { 9.6, 71.0, MAP.REDRIDGE_MOUNTAINS },
@@ -236,7 +311,7 @@ root(ROOTS.ExpansionFeatures, {
 						},
 					}),
 					q(100361, {	-- You're Hired! (H)
-						description = "Turn in 3 more stocked Waylaid Crates.",
+						description = TURN_IN_MORE_STOCKED_WAYLAID_CRATES_DESCRIPTION,
 						sourceQuest = 98248,	-- Shipping Label (H)
 						qg = 256386,	-- Dokimi <Inventory Intake>
 						coord = { 50.0, 29.2, MAP.THE_BARRENS },

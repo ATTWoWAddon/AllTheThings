@@ -59,7 +59,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 		}),
 		n(MAILBOX, {
 			i(17712, {	-- Winter Veil Disguise Kit (TOY!)
-				description = "Greatfather Winter will mail this to you 24 hours after you complete the 'A Smokywood Pastures Thank You!' quest.",
+				description = [[~L.GREATFATHER_WINTER_WILL_MAIL_THIS_TO_YOU_HOURS_DESCRIPTION]],
 				sourceQuests = {
 					7045,	-- A Smokywood Pastures Thank You! (Alliance)
 					6984,	-- A Smokywood Pastures Thank You! (Horde)
@@ -289,7 +289,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				},
 			}),
 			q(8860, {	-- New Year Celebrations! (Alliance)
-				description = "This quest is only available on December 31. Quest can be obtained from Wonderform Operator in any major city.",
+				description = [[~L.THIS_QUEST_IS_ONLY_AVAILABLE_ON_DECEMBER_QUEST_DESCRIPTION]],
 				qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
 				qi = 21545,	-- Smokywood Supplies (PQI!)
 				maps = {
@@ -306,7 +306,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				isYearly = true,
 			}),
 			q(8861, {	-- New Year Celebrations! (Horde)
-				description = "This quest is only available on December 31. Quest can be obtained from Wonderform Operator in any major city.",
+				description = [[~L.THIS_QUEST_IS_ONLY_AVAILABLE_ON_DECEMBER_QUEST_DESCRIPTION]],
 				qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
 				qi = 21545,	-- Smokywood Supplies (PQI!)
 				maps = {
@@ -357,7 +357,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				lvl = 10,
 			}),
 			q(8763, {	-- The Hero of the Day (Alliance)
-				description = 'Requires Cooking Skill Level 300',
+				description = [[~L.REQUIRES_COOKING_SKILL_LEVEL_DESCRIPTION]],
 				sourceQuest = 8762,	-- Metzen the Reindeer (Alliance)
 				qg = 13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
 				coord = { 33.4, 67.0, MAP.IRONFORGE },
@@ -376,7 +376,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				},
 			}),
 			q(8799, {	-- The Hero of the Day (Orgrimmar; Alliance characters can do it too)
-				description = 'Requires Cooking Skill Level 300',
+				description = [[~L.REQUIRES_COOKING_SKILL_LEVEL_DESCRIPTION]],
 				sourceQuest = 8746,	-- Metzen the Reindeer (Orgrimmar)
 				qg = 13418,	-- Kaymard Copperpinch <Smokywood Pastures>
 				coord = { 53.2, 66.6, MAP.ORGRIMMAR },
@@ -440,7 +440,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 					}),
 					i(17727, {	-- Smokywood Pastures Gift Pack
 						-- Not linked with a sym: these reagents are used for so much that every ingredient of the quest would lead to them.
-						description = "Contains either Bolts of Linen Cloth, Copper Bars, Light Leather or Mageroyal.",
+						description = [[~L.CONTAINS_EITHER_BOLTS_OF_LINEN_CLOTH_COPPER_BARS_DESCRIPTION]],
 					}),
 					i(17685, {	-- Smokywood Pastures Sampler
 						i(17404),	-- Blended Bean Brew
@@ -452,7 +452,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				},
 			},
 			q(8827, {	-- Winter's Presents [A]
-				description = "This quest becomes available after the 25th.",
+				description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_AFTER_THE_25TH_DESCRIPTION]],
 				qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
 				maps = {
 					MAP.DUN_MOROGH,
@@ -468,7 +468,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 				isYearly = true,
 			}),
 			q(8828, {	-- Winter's Presents [H]
-				description = "This quest becomes available after the 25th.",
+				description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_AFTER_THE_25TH_DESCRIPTION]],
 				qg = 15732,	-- Wonderform Operator <Smokywood Pastures>
 				maps = {
 					MAP.DUN_MOROGH,
@@ -506,7 +506,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 		}),
 		n(VENDORS, {
 			n(COMMON_VENDOR_ITEMS, {
-				description = "These items can be found on any of the holiday vendors.",
+				description = [[~L.THESE_ITEMS_CAN_BE_FOUND_ON_ANY_OF_DESCRIPTION]],
 				crs = {
 					13433,	-- Wulmort Jinglepocket <Smokywood Pastures>
 					13420,	-- Penney Copperpinch <Smokywood Pastures>
@@ -555,7 +555,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(createHeader({
 			}),
 		}),
 		n(15760, {	-- Winter Reveler
-			description = "Type /kiss while targeting any Winter Reveler to receive one of the following items.\n\nNOTE: While the debuff persists, you will be unable to kiss another one.",
+			description = [[~L.TYPE_KISS_WHILE_TARGETING_ANY_WINTER_REVELER_TO_DESCRIPTION]],
 			crs = {
 				15783,	-- Dwarf Female Winter Reveler
 				15782,	-- Dwarf Male Winter Reveler

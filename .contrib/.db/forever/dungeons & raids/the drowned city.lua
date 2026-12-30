@@ -1,6 +1,99 @@
 -----------------------------------------------------
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local DOWN_THE_STAIRS_TO_THE_LEFT_WHERE_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Down the stairs to the left, where you first see the pool.",
+	constant = "DOWN_THE_STAIRS_TO_THE_LEFT_WHERE_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Down the stairs to the left, where you first see the pool.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "沿左边的楼梯下去，在你第一次看到水池的地方。",
+		-- TODO: tw = "",
+	},
+});
+local TO_THE_LEFT_OF_VARTAKA_DESCRIPTION = createLocalizationString({
+	readable = "To the left of Var'Taka.",
+	constant = "TO_THE_LEFT_OF_VARTAKA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To the left of Var'Taka.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在瓦塔卡左侧。",
+		-- TODO: tw = "",
+	},
+});
+local NEAR_CAPTAIN_DREADRISE_IN_THE_MOUTH_OF_A_DESCRIPTION = createLocalizationString({
+	readable = "Near Captain Dreadrise, in the mouth of a skull.",
+	constant = "NEAR_CAPTAIN_DREADRISE_IN_THE_MOUTH_OF_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Near Captain Dreadrise, in the mouth of a skull.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在德雷德里斯船长附近，一个骷髅的嘴里。",
+		-- TODO: tw = "",
+	},
+});
+local BEHIND_MINLOTH_THE_SERPENT_THE_LAST_BOSS_DESCRIPTION = createLocalizationString({
+	readable = "Behind Min'loth the Serpent, the last boss.",
+	constant = "BEHIND_MINLOTH_THE_SERPENT_THE_LAST_BOSS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Behind Min'loth the Serpent, the last boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在最后一个首领，巨蛇明洛斯的身后。",
+		-- TODO: tw = "",
+	},
+});
+local ONE_OF_THE_RARES_CAN_APPEAR_RANDOMLY_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "One of the 3 rares can appear randomly after killing the first boss.",
+	constant = "ONE_OF_THE_RARES_CAN_APPEAR_RANDOMLY_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "One of the 3 rares can appear randomly after killing the first boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀第一个首领后，3个稀有怪物中的一个可能随机出现。",
+		-- TODO: tw = "",
+	},
+});
+
 instanceroot(2970, {	-- The Drowned City
 	-- Blizzard lists it for levels 35-40.
 	--lore = "",
@@ -198,28 +291,28 @@ instanceroot(2970, {	-- The Drowned City
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 The First Tablet of I'lalai
-						description = "Down the stairs to the left, where you first see the pool.",
+						description = DOWN_THE_STAIRS_TO_THE_LEFT_WHERE_YOU_DESCRIPTION,
 						providers = {
 							{ "i", 270308 },	-- The First Tablet of I'lalai
 							{ "o", 642943 },	-- The First Tablet of I'lalai
 						},
 					}),
 					objective(2, {	-- 0/1 The Second Tablet of I'lalai
-						description = "To the left of Var'Taka.",
+						description = TO_THE_LEFT_OF_VARTAKA_DESCRIPTION,
 						providers = {
 							{ "i", 270309 },	-- The Second Tablet of I'lalai
 							{ "o", 642944 },	-- The Second Tablet of I'lalai
 						},
 					}),
 					objective(3, {	-- 0/1 The Third Tablet of I'lalai
-						description = "Near Captain Dreadrise, in the mouth of a skull.",
+						description = NEAR_CAPTAIN_DREADRISE_IN_THE_MOUTH_OF_A_DESCRIPTION,
 						providers = {
 							{ "i", 270310 },	-- The Third Tablet of I'lalai
 							{ "o", 642945 },	-- The Third Tablet of I'lalai
 						},
 					}),
 					objective(4, {	-- 0/1 The Fourth Tablet of I'lalai
-						description = "Behind Min'loth the Serpent, the last boss.",
+						description = BEHIND_MINLOTH_THE_SERPENT_THE_LAST_BOSS_DESCRIPTION,
 						providers = {
 							{ "i", 270311 },	-- The Fourth Tablet of I'lalai
 							{ "o", 642946 },	-- The Fourth Tablet of I'lalai
@@ -235,28 +328,28 @@ instanceroot(2970, {	-- The Drowned City
 				lvl = 30,
 				groups = {
 					objective(1, {	-- 0/1 The First Tablet of I'lalai
-						description = "Down the stairs to the left, where you first see the pool.",
+						description = DOWN_THE_STAIRS_TO_THE_LEFT_WHERE_YOU_DESCRIPTION,
 						providers = {
 							{ "i", 270308 },	-- The First Tablet of I'lalai
 							{ "o", 642943 },	-- The First Tablet of I'lalai
 						},
 					}),
 					objective(2, {	-- 0/1 The Second Tablet of I'lalai
-						description = "To the left of Var'Taka.",
+						description = TO_THE_LEFT_OF_VARTAKA_DESCRIPTION,
 						providers = {
 							{ "i", 270309 },	-- The Second Tablet of I'lalai
 							{ "o", 642944 },	-- The Second Tablet of I'lalai
 						},
 					}),
 					objective(3, {	-- 0/1 The Third Tablet of I'lalai
-						description = "Near Captain Dreadrise, in the mouth of a skull.",
+						description = NEAR_CAPTAIN_DREADRISE_IN_THE_MOUTH_OF_A_DESCRIPTION,
 						providers = {
 							{ "i", 270310 },	-- The Third Tablet of I'lalai
 							{ "o", 642945 },	-- The Third Tablet of I'lalai
 						},
 					}),
 					objective(4, {	-- 0/1 The Fourth Tablet of I'lalai
-						description = "Behind Min'loth the Serpent, the last boss.",
+						description = BEHIND_MINLOTH_THE_SERPENT_THE_LAST_BOSS_DESCRIPTION,
 						providers = {
 							{ "i", 270311 },	-- The Fourth Tablet of I'lalai
 							{ "o", 642946 },	-- The Fourth Tablet of I'lalai
@@ -307,21 +400,21 @@ instanceroot(2970, {	-- The Drowned City
 		}),
 		n(RARES, {
 			n(260468, {	-- "Pyromancer" Braxton
-				description = "One of the 3 rares can appear randomly after killing the first boss.",
+				description = ONE_OF_THE_RARES_CAN_APPEAR_RANDOMLY_AFTER_DESCRIPTION,
 				groups = {
 					i(286650),	-- Pyromancer's Baton
 					i(286651),	-- Flamestarter's Signet
 				},
 			}),
 			n(264177, {	-- Gill
-				description = "One of the 3 rares can appear randomly after killing the first boss.",
+				description = ONE_OF_THE_RARES_CAN_APPEAR_RANDOMLY_AFTER_DESCRIPTION,
 				groups = {
 					i(286646),	-- Gill's Gills
 					i(286649),	-- Tidebound Dagger
 				},
 			}),
 			n(264172, {	-- Umbra
-				description = "One of the 3 rares can appear randomly after killing the first boss.",
+				description = ONE_OF_THE_RARES_CAN_APPEAR_RANDOMLY_AFTER_DESCRIPTION,
 				groups = {
 					i(286662),	-- Deep-Dweller's Grips
 					i(286658),	-- Umbral Scaled Belt
