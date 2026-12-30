@@ -2859,6 +2859,7 @@ MobileDB.GameObject = {
 	[382594] = true,	-- 'Good Students' Reward Chest [Vexamus]
 	[383574] = true,	-- Everglow Trumpets [Dragon Isle Resources]
 	[383575] = true,	-- Rebel Supply Crate
+	[383682] = true,	-- Alliance Bounty
 	[383683] = true,	-- Horde Bounty
 	[383684] = true,	-- Ohuna Egg Basket (The Nohkud Offensive)
 	[383686] = true,	-- Ohuna Nest (The Nohkud Offensive)

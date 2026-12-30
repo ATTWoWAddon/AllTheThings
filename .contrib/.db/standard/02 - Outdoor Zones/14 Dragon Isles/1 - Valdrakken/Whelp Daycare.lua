@@ -125,10 +125,8 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							{ "n", 214121 },	-- Herald Flaps <Valdrakken Messenger>
 						},
 						coord = { 13.0, 58.5, VALDRAKKEN },
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN, ZARALEK_CAVERN },
-						groups = {
-							spell(419215),	-- Unlock the Whelp Daycare
-						},
+						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, ZARALEK_CAVERN },
+						groups = { spell(419215) },	-- Unlock the Whelp Daycare
 					}),
 					q(72665, {	-- Whelptender's Wisdom
 						sourceQuests = { 72664 },	-- Eggs in Abundance
