@@ -504,6 +504,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				},
 				provider = { "n", 216950 },	-- Scalecommander Viridia
 				coord = { 29.5, 49.5, VALDRAKKEN },
+				maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS },
 				timeline = { ADDED_10_2_7 },
 				groups = {
 					objective(2, {	-- 0/1 Scout Santuun interviewed
