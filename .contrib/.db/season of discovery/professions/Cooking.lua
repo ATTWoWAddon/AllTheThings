@@ -18,4 +18,3 @@ root(ROOTS.Professions, prof(COOKING, bubbleDownSelf({ requireSkill = COOKING },
 	}),
 	ach(121),	-- Journeyman Cook,
 })));
-

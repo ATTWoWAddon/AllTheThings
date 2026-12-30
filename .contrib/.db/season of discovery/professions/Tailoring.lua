@@ -30,4 +30,3 @@ root(ROOTS.Professions, prof(TAILORING, bubbleDownSelf({ requireSkill = TAILORIN
 		},
 	}),
 }))));
-

@@ -1325,4 +1325,3 @@ maproot(KALIMDOR, DARKSHORE, {
 		}),
 	},
 });
-

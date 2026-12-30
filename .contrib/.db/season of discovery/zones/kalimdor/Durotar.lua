@@ -1829,4 +1829,3 @@ maproot(KALIMDOR, DUROTAR, {
 		}),
 	},
 });
-

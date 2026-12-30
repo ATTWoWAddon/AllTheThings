@@ -1675,4 +1675,3 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 		}),
 	},
 });
-

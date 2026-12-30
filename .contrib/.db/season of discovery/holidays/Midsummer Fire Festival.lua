@@ -408,4 +408,3 @@ root(ROOTS.Holidays, applyevent(EVENTS.MIDSUMMER_FIRE_FESTIVAL, n(MIDSUMMER_FIRE
 		-- Honor the Flame Quests
 	}),
 })));
-

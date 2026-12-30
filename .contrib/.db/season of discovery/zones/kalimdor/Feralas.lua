@@ -1630,4 +1630,3 @@ maproot(KALIMDOR, FERALAS, {
 		}),
 	},
 });
-

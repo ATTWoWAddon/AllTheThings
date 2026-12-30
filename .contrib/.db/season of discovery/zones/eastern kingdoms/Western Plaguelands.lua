@@ -1409,4 +1409,3 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 		}),
 	},
 });
-

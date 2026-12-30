@@ -1646,4 +1646,3 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 		}),
 	},
 });
-

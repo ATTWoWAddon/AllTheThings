@@ -6,4 +6,3 @@ root(ROOTS.Professions, prof(FIRST_AID, bubbleDownSelf({ requireSkill = FIRST_AI
 			ach(133),	-- Artisan in First Aid,
 	},
 })));
-

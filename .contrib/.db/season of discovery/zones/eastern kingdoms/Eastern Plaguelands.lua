@@ -1992,4 +1992,3 @@ maproot(EASTERN_KINGDOMS, EASTERN_PLAGUELANDS, {
 		}),
 	},
 });
-

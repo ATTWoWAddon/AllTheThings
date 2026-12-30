@@ -1190,4 +1190,3 @@ instanceroot(236, {	-- Stratholme
 		}),
 	},
 });
-
