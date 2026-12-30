@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_RARE_THAT_DROPS_THIS_GLYPH_IS_ONLY_DESCRIPTION = createLocalizationString({
+	readable = "The rare that drops this glyph is only available during the WQ The Arcway: Wandering Pl...",
+	constant = "THE_RARE_THAT_DROPS_THIS_GLYPH_IS_ONLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The rare that drops this glyph is only available during the WQ The Arcway: Wandering Plague.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落此雕文的稀有怪物仅在世界任务“魔法回廊：游荡的瘟疫”期间出现。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(726, {	-- The Arcway
 		mapID = 749,
@@ -53,7 +73,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 							provider = { "n", 111057 },	-- The Rat King
 						}),
 						i(141053, {	-- Technique: Glyph of Polymorphic Proportions (RECIPE!)
-							description = "The rare that drops this glyph is only available during the WQ The Arcway: Wandering Plague.",
+							description = THE_RARE_THAT_DROPS_THIS_GLYPH_IS_ONLY_DESCRIPTION,
 							cr = 111057,	-- The Rat King
 						}),
 					},

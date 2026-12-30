@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local CONTAINS_STACKS_OF_NETHER_SPIKE_ARROWS_DESCRIPTION = createLocalizationString({
+	readable = "Contains 6 stacks of Nether Spike arrows.",
+	constant = "CONTAINS_STACKS_OF_NETHER_SPIKE_ARROWS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains 6 stacks of Nether Spike arrows.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "内含6组虚空尖刺箭。",
+		-- TODO: tw = "",
+	},
+});
+
 local legendary = function(itemID, creatureID)
 	return i(itemID, {
 		collectible = false,
@@ -204,7 +224,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_TWO, 
 					i(29991),	-- Sunhawk Leggings
 					i(29997),	-- Band of the Ranger-General
 					i(30320, {	-- Bundle of Nether Spikes
-						description = "Contains 6 stacks of Nether Spike arrows.",
+						description = CONTAINS_STACKS_OF_NETHER_SPIKE_ARROWS_DESCRIPTION,
 						timeline = { REMOVED_4_0_1 },
 						cr = 21268,	-- Netherstrand Longbow
 						groups = {

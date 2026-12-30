@@ -2,6 +2,80 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_IS_AWARDED_AS_A_CONSOLATION_PRIZE_TO_DESCRIPTION = createLocalizationString({
+	readable = "This is awarded as a consolation prize to players who did not win actual loot. Can rare...",
+	constant = "THIS_IS_AWARDED_AS_A_CONSOLATION_PRIZE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is awarded as a consolation prize to players who did not win actual loot. Can rarely contains flasks, potions, elixirs, battle stones, companions, and Raid Finder level trash drops.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是发放给未能赢得实际战利品的玩家的安慰奖。有极小几率包含合剂、药水、药剂、战斗石、小伙伴以及团队查找器级别的杂物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_IF_YOU_FAIL_YOUR_LOOT_ROLL_USUALLY_DESCRIPTION = createLocalizationString({
+	readable = "Awarded if you fail your loot roll. Usually contains gold or crafting materials. May fo...",
+	constant = "AWARDED_IF_YOU_FAIL_YOUR_LOOT_ROLL_USUALLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded if you fail your loot roll. Usually contains gold or crafting materials. May follow your actual spec instead of loot spec, please provide more information to ATT Discord.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你的战利品掷骰失败时发放。通常包含金币或制造材料。它可能会按你的实际专精而非拾取专精结算，如果有更多信息请提供给 ATT Discord。",
+		-- TODO: tw = "",
+	},
+});
+local BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Before WoD, this item is only available to classes with a relevant specialization.",
+	constant = "BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Before WoD, this item is only available to classes with a relevant specialization.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在《德拉诺之王》之前，此物品仅对拥有相关专精的职业开放。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_AWARDED_AS_A_CONSOLATION_PRIZE_TO_567DB_DESCRIPTION = createLocalizationString({
+	readable = "This is awarded as a consolation prize to players who do not win actual loot. Can rarel...",
+	constant = "THIS_IS_AWARDED_AS_A_CONSOLATION_PRIZE_TO_567DB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is awarded as a consolation prize to players who do not win actual loot. Can rarely contains flasks, potions, elixirs, battle stones, companions, and Raid Finder level trash drops.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是发放给未能赢得实际战利品的玩家的安慰奖。有极小几率包含合剂、药水、药剂、战斗石、小伙伴以及团队查找器级别的杂物掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 	n(WORLD_BOSSES, {
 		isRaid = true,
@@ -364,7 +438,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					}),
 					-- Consolation Prize
 					i(95602, {	-- Stormtouched Cache
-						description = "This is awarded as a consolation prize to players who did not win actual loot. Can rarely contains flasks, potions, elixirs, battle stones, companions, and Raid Finder level trash drops.",
+						description = THIS_IS_AWARDED_AS_A_CONSOLATION_PRIZE_TO_DESCRIPTION,
 						-- #if BEFORE 9.0.1
 						-- CRIEVE NOTE: Rumor has it that this doesn't drop pets anymore, despite originally having them be possible.
 						-- Goldenshacal Note: They had very low droprate, similar to a world drop. Commenting them out for visual cleanup
@@ -451,7 +525,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 
 					-- Consolation Prize
 					i(95601, {	-- Shiny Pile of Refuse
-						description = "This is awarded as a consolation prize to players who did not win actual loot. Can rarely contains flasks, potions, elixirs, battle stones, companions, and Raid Finder level trash drops.",
+						description = THIS_IS_AWARDED_AS_A_CONSOLATION_PRIZE_TO_DESCRIPTION,
 						-- #if BEFORE 9.0.1
 						-- CRIEVE NOTE: Rumor has it that this doesn't drop pets anymore, despite originally having them be possible.
 						-- Goldenshacal Note: They had very low droprate, similar to a world drop. Commenting them out for visual cleanup
@@ -570,7 +644,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					i(105757),	-- Shipley's Shady Silks
 					-- Consolation Prize
 					i(104273, {	-- Flame-Scarred Cache of Offerings
-						description = "Awarded if you fail your loot roll. Usually contains gold or crafting materials. May follow your actual spec instead of loot spec, please provide more information to ATT Discord.",
+						description = AWARDED_IF_YOU_FAIL_YOUR_LOOT_ROLL_USUALLY_DESCRIPTION,
 						groups = {
 							-- NOTE FOR CONTRIBS: Only add items you receive to this if they are only currently obtainable from this container. The old listings on WoWHead may be inaccurate or out of date.
 							-- it's likely that the commented items drop also. if they get confirmed, uncomment them and adjust the unobtainable filter here + in Siege of Orgrimmar
@@ -606,21 +680,21 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					i(90410, {	-- Cap of Wandering Pride
 						-- #if BEFORE WOD
 						classes = LEATHER_CLASSES_INTELLECT,
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90413),	-- Crest of the Grand Warband
 					i(90416, {	-- Crown of Ranging Invasion
 						-- #if BEFORE WOD
 						classes = { PALADIN },
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90411),	-- Facemask of Unrepentant Banditry
 					i(90408, {	-- Free Spirit Hood
 						-- #if BEFORE WOD
 						classes = { PRIEST },
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90415),	-- Giantfoot Headguard
@@ -628,7 +702,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					i(90412, {	-- Helm of Restoring Wind
 						-- #if BEFORE WOD
 						classes = { SHAMAN },
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90409),	-- Sky-Sear Cowl
@@ -642,7 +716,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					i(90422, {	-- Armor of the Single Cloud
 						-- #if BEFORE WOD
 						classes = { SHAMAN },
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90425),	-- Carapace of Crushed Conviction
@@ -650,13 +724,13 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					i(90423, {	-- Chestguard of the Unbowed Back
 						-- #if BEFORE WOD
 						classes = { PALADIN },
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90419, {	-- Fireproofed Chestguard
 						-- #if BEFORE WOD
 						classes = LEATHER_CLASSES_INTELLECT,
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90420),	-- Flameshot Wrap
@@ -664,7 +738,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					i(90417, {	-- Robes of Blue Skies
 						-- #if BEFORE WOD
 						classes = { PRIEST },
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90418),	-- Robes of the Lightning Rider
@@ -674,20 +748,20 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					i(90448, {	-- Cannonfire Cord
 						-- #if BEFORE WOD
 						classes = { PRIEST },
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90450, {	-- Carrot-Holder Belt
 						-- #if BEFORE WOD
 						classes = LEATHER_CLASSES_INTELLECT,
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90456),	-- Cord of Crazed Strength
 					i(90454, {	-- Girdle of the Galloping Giant
 						-- #if BEFORE WOD
 						classes = { PALADIN },
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90453),	-- Girdle of the Raging Rider
@@ -695,20 +769,20 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					i(90452, {	-- Sparkmaker Girdle
 						-- #if BEFORE WOD
 						classes = { SHAMAN },
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					-- Boots
 					i(90443, {	-- Burnmender Boots
 						-- #if BEFORE WOD
 						classes = { SHAMAN },
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90445, {	-- Firerider Treads
 						-- #if BEFORE WOD
 						classes = { PALADIN },
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90442),	-- Flamefoot Tabi
@@ -717,13 +791,13 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					i(90440, {	-- Slippers of Fiery Retribution
 						-- #if BEFORE WOD
 						classes = { PRIEST },
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90441, {	-- Stompdodger Boots
 						-- #if BEFORE WOD
 						classes = LEATHER_CLASSES_INTELLECT,
-						description = "Before WoD, this item is only available to classes with a relevant specialization.",
+						description = BEFORE_WOD_THIS_ITEM_IS_ONLY_AVAILABLE_TO_DESCRIPTION,
 						-- #endif
 					}),
 					i(90447),	-- Stompers of Vigorous Stomping
@@ -736,7 +810,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					i(90434),	-- Steaming Seal of Flame
 					-- Consolation Prize
 					i(90840, {	-- Marauder's Gleaming Sack of Gold
-						description = "This is awarded as a consolation prize to players who do not win actual loot. Can rarely contains flasks, potions, elixirs, battle stones, companions, and Raid Finder level trash drops.",
+						description = THIS_IS_AWARDED_AS_A_CONSOLATION_PRIZE_TO_567DB_DESCRIPTION,
 						-- #if BEFORE 6.0.0
 						sym = {{ "select", "itemID", 95618 }},	-- Cache of Mogu Riches
 						-- #endif
@@ -1015,7 +1089,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				}, {
 					-- Consolation Prize
 					i(90839, {	-- Cache of Sha-Touched Gold
-						description = "This is awarded as a consolation prize to players who do not win actual loot. Can rarely contains flasks, potions, elixirs, battle stones, companions, and Raid Finder level trash drops.",
+						description = THIS_IS_AWARDED_AS_A_CONSOLATION_PRIZE_TO_567DB_DESCRIPTION,
 						-- #if BEFORE 6.0.0
 						sym = {{ "select", "itemID", 95618 }},	-- Cache of Mogu Riches
 						-- #endif

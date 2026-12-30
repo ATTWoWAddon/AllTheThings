@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local CLICK_ON_THIS_MANLY_DUDE_AND_HAVE_HIM_DESCRIPTION = createLocalizationString({
+	readable = "Click on this manly dude and have him follow you to Magmolatus and allow him to retriev...",
+	constant = "CLICK_ON_THIS_MANLY_DUDE_AND_HAVE_HIM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on this manly dude and have him follow you to Magmolatus and allow him to retrieve his weapon. (He has to hit the boss at least one time.)\n\nAfter he has reclaimed his weapon, bring him to the final boss and allow him to hit that boss as well before killing the boss. Croman must still be alive at the end of the dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击这个肌肉发达的壮汉，让他跟随你到玛格莫拉图斯那里，并让他取回自己的武器。（他必须至少击中首领一次。）\n\n取回武器后，带他去见最终首领，并在击杀首领前让他也击中首领。地下城结束时克罗曼必须仍然存活。",
+		-- TODO: tw = "",
+	},
+});
+
 local CRUSHTO = 888
 local MAGMOLATUS = 893
 local ROLTALL = 887
@@ -91,7 +112,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.HEROIC_PLUS).AddGroups({
 				BossOnly(CRUSHTO),
 				n(75242, {	-- Croman (The Barbarian)
-					description = "Click on this manly dude and have him follow you to Magmolatus and allow him to retrieve his weapon. (He has to hit the boss at least one time.)\n\nAfter he has reclaimed his weapon, bring him to the final boss and allow him to hit that boss as well before killing the boss. Croman must still be alive at the end of the dungeon.",
+					description = CLICK_ON_THIS_MANLY_DUDE_AND_HAVE_HIM_DESCRIPTION,
 					groups = {
 						ach(9005, {	-- Come With Me If You Want to Live
 							follower(177),	-- Croman

@@ -2,6 +2,80 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_NEED_TO_HAVE_CLEARED_THE_FIRST_FOUR_DESCRIPTION = createLocalizationString({
+	readable = "You need to have cleared the first four bosses in Icecrown Citadel before this quest wi...",
+	constant = "YOU_NEED_TO_HAVE_CLEARED_THE_FIRST_FOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to have cleared the first four bosses in Icecrown Citadel before this quest will be available to you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要先击败冰冠堡垒的前四个首领，此任务才会对你开放。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_KILLED_BEFORE_YOU_CAN_FIGHT_GENERAL_DESCRIPTION = createLocalizationString({
+	readable = "Must be killed before you can fight General Zarithrian or talk to the quest giver.",
+	constant = "MUST_BE_KILLED_BEFORE_YOU_CAN_FIGHT_GENERAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be killed before you can fight General Zarithrian or talk to the quest giver.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须先将其击杀，才能与扎里斯利安将军交战或与任务给予者交谈。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_KILLED_BEFORE_YOU_CAN_FIGHT_GENERAL_1249D_DESCRIPTION = createLocalizationString({
+	readable = "Must be killed before you can fight General Zarithrian.",
+	constant = "MUST_BE_KILLED_BEFORE_YOU_CAN_FIGHT_GENERAL_1249D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be killed before you can fight General Zarithrian.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须先将其击杀，才能与扎里斯利安将军交战。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_KILLED_BEFORE_YOU_CAN_FIGHT_HALION_DESCRIPTION = createLocalizationString({
+	readable = "Must be killed before you can fight Halion.",
+	constant = "MUST_BE_KILLED_BEFORE_YOU_CAN_FIGHT_HALION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be killed before you can fight Halion.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须先将其击杀，才能与海里昂交战。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_FOUR_RUBYSANCTUM, {
 	inst(761, {	-- The Ruby Sanctum
 		lore = "Beneath Wyrmrest Temple, the Ruby Sanctum has long stood as the red dragonflight's most sacred chamber. Home to its largest clutch of eggs and the future of the brood. But its guardians lie slain and its wards shattered: the black dragonflight has breached the sanctum, led by Halion, the Twilight Destroyer, a herald of Deathwing come to shatter the Wyrmrest Accord and crush any who stand in his master's path. The red flight's future now rests on those who descend into its halls.",
@@ -30,7 +104,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 					},
 				}),
 				q(26012, {	-- Trouble at Wyrmrest
-					description = "You need to have cleared the first four bosses in Icecrown Citadel before this quest will be available to you.",
+					description = YOU_NEED_TO_HAVE_CLEARED_THE_FIRST_FOUR_DESCRIPTION,
 					sourceAchievements = {
 						4531,	-- Storming the Citadel (10 Player)
 						4604,	-- Storming the Citadel (25 Player)
@@ -42,13 +116,13 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_F
 				}),
 			}),
 			n(39751, {	-- Baltharus the Warborn
-				description = "Must be killed before you can fight General Zarithrian or talk to the quest giver.",
+				description = MUST_BE_KILLED_BEFORE_YOU_CAN_FIGHT_GENERAL_DESCRIPTION,
 			}),
 			n(39747, {	-- Saviana Ragefire
-				description = "Must be killed before you can fight General Zarithrian."
+				description = MUST_BE_KILLED_BEFORE_YOU_CAN_FIGHT_GENERAL_1249D_DESCRIPTION
 			}),
 			n(39746, {	-- General Zarithrian
-				description = "Must be killed before you can fight Halion."
+				description = MUST_BE_KILLED_BEFORE_YOU_CAN_FIGHT_HALION_DESCRIPTION
 			}),
 			d(DIFFICULTY.LEGACY_RAID.PLAYER10_NORMAL, {
 				e(1652, {	-- Halion

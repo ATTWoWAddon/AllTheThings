@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_EPIC_GEMS_MAY_NOT_BE_AVAILABLE_UNTIL_DESCRIPTION = createLocalizationString({
+	readable = "The epic gems may not be available until Black Temple is released, however, some users...",
+	constant = "THE_EPIC_GEMS_MAY_NOT_BE_AVAILABLE_UNTIL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The epic gems may not be available until Black Temple is released, however, some users have reported getting one out of this bag already.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "史诗宝石可能要等到黑暗神殿开放后才可获得，不过已有一些用户报告称从这个袋子中开出了史诗宝石。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(747, {	-- Magtheridon's Lair
 		lore = "After the Legion came to Outland, Magtheridon controlled all but small pockets of Outland. Even so, he was taken largely by surprise when Illidan and his allies conquered the Black Temple. Many believed that Magtheridon had been slain in the attack, but, when Illidan discovered that Magtheridon's blood had a transformative, corrupting effect on orcs, the beaten pit lord was dragged to Hellfire Citadel.\n\nBound by chains both physical and magical, Magtheridon survives, at the brink of death. Each day, Illidan's minions drain his tainted blood, pooling it for a purpose as malevolent as Magtheridon himself: the creation of a new army of barbaric fel orcs.",
@@ -126,7 +146,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					i(28789),	-- Eye of Magtheridon
 					i(34846, {	-- Black Sack of Gems
 						-- #if BEFORE WRATH
-						description = "The epic gems may not be available until Black Temple is released, however, some users have reported getting one out of this bag already.",
+						description = THE_EPIC_GEMS_MAY_NOT_BE_AVAILABLE_UNTIL_DESCRIPTION,
 						-- #endif
 						timeline = { ADDED_2_4_0 },
 						groups = {

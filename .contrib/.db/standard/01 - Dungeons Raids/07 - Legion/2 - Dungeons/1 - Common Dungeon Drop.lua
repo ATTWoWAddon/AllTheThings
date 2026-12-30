@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local SUPPOSEDLY_ABLE_TO_DROP_FROM_ANY_LEGION_DUNGEON_DESCRIPTION = createLocalizationString({
+	readable = "Supposedly able to drop from any Legion Dungeon final boss while on Heroic/Mythic, but...",
+	constant = "SUPPOSEDLY_ABLE_TO_DROP_FROM_ANY_LEGION_DUNGEON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Supposedly able to drop from any Legion Dungeon final boss while on Heroic/Mythic, but only certain ones have been confirmed recently as indicated by the Creatures tagged on this Item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "据称在英雄/史诗难度下，军团再临的任意地下城最终首领都可能掉落此物品，但近期只有部分首领得到确认，正如本物品所标记的生物所示。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	n(COMMON_DUNGEON_DROPS, {
 		i(141591, {	-- Technique: Codex of the Tranquil Mind [Rank 2] (RECIPE!)
@@ -31,7 +51,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			},
 		}),
 		i(141592, {	-- Technique: Codex of the Tranquil Mind (Rank 3) (RECIPE!)
-			description = "Supposedly able to drop from any Legion Dungeon final boss while on Heroic/Mythic, but only certain ones have been confirmed recently as indicated by the Creatures tagged on this Item.",
+			description = SUPPOSEDLY_ABLE_TO_DROP_FROM_ANY_LEGION_DUNGEON_DESCRIPTION,
 		-- [commenting out on dungeon bosses as it has only been seen on emissary chests post-Legion]
 			crs = {
 				102387,	-- Sael'orn confirmed 2022-04-18

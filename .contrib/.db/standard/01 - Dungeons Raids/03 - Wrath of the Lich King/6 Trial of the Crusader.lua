@@ -2,6 +2,80 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local CFFFF0000PURCHASING_THIS_EXACT_PIECE_SHARED_APPEARANCES_DONT_WOR_DESCRIPTION = createLocalizationString({
+	readable = "|CFFFF0000Purchasing this exact piece (shared appearances don't work) and letting the 2...",
+	constant = "CFFFF0000PURCHASING_THIS_EXACT_PIECE_SHARED_APPEARANCES_DONT_WOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|CFFFF0000Purchasing this exact piece (shared appearances don't work) and letting the 2 hour timer disappear unlocks the Horde equivalent.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|CFFFF0000购买这一件特定物品（共享外观无效），并等待2小时计时结束后，即可解锁部落的对应物品。|r",
+		-- TODO: tw = "",
+	},
+});
+local CFFFF0000PURCHASING_THIS_EXACT_PIECE_SHARED_APPEARANCES_DO_BA862_DESCRIPTION = createLocalizationString({
+	readable = "|CFFFF0000Purchasing this exact piece (shared appearances don't work) and letting the 2...",
+	constant = "CFFFF0000PURCHASING_THIS_EXACT_PIECE_SHARED_APPEARANCES_DO_BA862_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|CFFFF0000Purchasing this exact piece (shared appearances don't work) and letting the 2 hour timer disappear unlocks the Alliance equivalent.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|CFFFF0000购买这一件特定物品（共享外观无效），并等待2小时计时结束后，即可解锁联盟的对应物品。|r",
+		-- TODO: tw = "",
+	},
+});
+local THESE_DROP_ON_ALL_DIFFICULTIES_OTHER_THAN_MAN_DESCRIPTION = createLocalizationString({
+	readable = "These drop on all difficulties other than 10 Man Normal.",
+	constant = "THESE_DROP_ON_ALL_DIFFICULTIES_OTHER_THAN_MAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These drop on all difficulties other than 10 Man Normal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "除10人普通难度外，这些物品会在所有其他难度下掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CHEST_APPEARS_AFTER_THE_DEFEAT_OF_ANUBARAK_DESCRIPTION = createLocalizationString({
+	readable = "This chest appears after the defeat of Anub'arak in successful Tribute runs in the Tria...",
+	constant = "THIS_CHEST_APPEARS_AFTER_THE_DEFEAT_OF_ANUBARAK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This chest appears after the defeat of Anub'arak in successful Tribute runs in the Trial of the Crusader.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在十字军的试炼中以贡品模式成功击败阿努巴拉克后，会出现这个宝箱。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_THREE, {
 	inst(757, {	-- Trial of the Crusader
 		lore = "In the shadow of Icecrown Citadel, the Argent Crusade has raised the Crusaders' Coliseum. A ring of consecrated stone where the Horde and Alliance are tested to forge champions for the march on the Lich King's gates.",
@@ -141,7 +215,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 				n(35579, {	-- Aspirant Forudir <Triumphant Armor Vendor>
 					coord = { 75.4, 21.6, ICECROWN },
 					-- #if AFTER LEGION
-					description = "|CFFFF0000Purchasing this exact piece (shared appearances don't work) and letting the 2 hour timer disappear unlocks the Horde equivalent.|r",
+					description = CFFFF0000PURCHASING_THIS_EXACT_PIECE_SHARED_APPEARANCES_DONT_WOR_DESCRIPTION,
 					-- #endif
 					races = ALLIANCE_ONLY,
 					groups = {
@@ -308,7 +382,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 				n(35580, {	-- Aspirant Naradiel <Triumphant Armor Vendor>
 					coord = { 75.4, 22.0, ICECROWN },
 					-- #if AFTER LEGION
-					description = "|CFFFF0000Purchasing this exact piece (shared appearances don't work) and letting the 2 hour timer disappear unlocks the Alliance equivalent.|r",
+					description = CFFFF0000PURCHASING_THIS_EXACT_PIECE_SHARED_APPEARANCES_DO_BA862_DESCRIPTION,
 					-- #endif
 					races = HORDE_ONLY,
 					groups = {
@@ -474,7 +548,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 				n(35576, {	-- Champion Faesrol <Triumphant Armor Vendor>
 					coord = { 75.2, 22.0, ICECROWN },
 					-- #if AFTER LEGION
-					description = "|CFFFF0000Purchasing this exact piece (shared appearances don't work) and letting the 2 hour timer disappear unlocks the Alliance equivalent.|r",
+					description = CFFFF0000PURCHASING_THIS_EXACT_PIECE_SHARED_APPEARANCES_DO_BA862_DESCRIPTION,
 					-- #endif
 					races = HORDE_ONLY,
 					groups = {
@@ -678,7 +752,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 				n(35575, {	-- Champion Isimode <Triumphant Armor Vendor>
 					coord = { 75.2, 21.6, ICECROWN },
 					-- #if AFTER LEGION
-					description = "|CFFFF0000Purchasing this exact piece (shared appearances don't work) and letting the 2 hour timer disappear unlocks the Horde equivalent.|r",
+					description = CFFFF0000PURCHASING_THIS_EXACT_PIECE_SHARED_APPEARANCES_DONT_WOR_DESCRIPTION,
 					-- #endif
 					races = ALLIANCE_ONLY,
 					groups = {
@@ -882,7 +956,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 				n(35578, {	-- Valiant Bressia <Triumphant Armor Vendor>
 					coord = { 75.4, 22.0, ICECROWN },
 					-- #if AFTER LEGION
-					description = "|CFFFF0000Purchasing this exact piece (shared appearances don't work) and letting the 2 hour timer disappear unlocks the Alliance equivalent.|r",
+					description = CFFFF0000PURCHASING_THIS_EXACT_PIECE_SHARED_APPEARANCES_DO_BA862_DESCRIPTION,
 					-- #endif
 					races = HORDE_ONLY,
 					groups = bubbleDownFiltered(
@@ -1051,7 +1125,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 				n(35577, {	-- Valiant Laradia <Triumphant Armor Vendor>
 					coord = { 75.4, 21.6, ICECROWN },
 					-- #if AFTER LEGION
-					description = "|CFFFF0000Purchasing this exact piece (shared appearances don't work) and letting the 2 hour timer disappear unlocks the Horde equivalent.|r",
+					description = CFFFF0000PURCHASING_THIS_EXACT_PIECE_SHARED_APPEARANCES_DONT_WOR_DESCRIPTION,
 					-- #endif
 					races = ALLIANCE_ONLY,
 					groups = bubbleDownFiltered(
@@ -1257,7 +1331,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					34496,	-- Eydis Darkbane
 					34564,	-- Anub'arak
 				},
-				description = "These drop on all difficulties other than 10 Man Normal.",
+				description = THESE_DROP_ON_ALL_DIFFICULTIES_OTHER_THAN_MAN_DESCRIPTION,
 				groups = {
 					-- #if BEFORE 4.0.1
 					currency(301),	-- Emblem of Triumph
@@ -1816,7 +1890,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				o(195665, {	-- Argent Crusade Tribute Chest
-					description = "This chest appears after the defeat of Anub'arak in successful Tribute runs in the Trial of the Crusader.",
+					description = THIS_CHEST_APPEARS_AFTER_THE_DEFEAT_OF_ANUBARAK_DESCRIPTION,
 					--[[
 						Alliance	Description	Horde
 					1-24 Attempts
@@ -2388,7 +2462,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_T
 					},
 				}),
 				o(195665, {	-- Argent Crusade Tribute Chest
-					description = "This chest appears after the defeat of Anub'arak in successful Tribute runs in the Trial of the Crusader.",
+					description = THIS_CHEST_APPEARS_AFTER_THE_DEFEAT_OF_ANUBARAK_DESCRIPTION,
 					--[[
 						Alliance	Description	Horde
 					1-24 Attempts

@@ -3,6 +3,45 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local THIS_VERSION_IS_AVAILABLE_IF_YOU_ABANDON_THE_DESCRIPTION = createLocalizationString({
+	readable = "This version is available if you abandon the other version.",
+	constant = "THIS_VERSION_IS_AVAILABLE_IF_YOU_ABANDON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version is available if you abandon the other version.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你放弃另一个版本，就可以获得这个版本。",
+		-- TODO: tw = "",
+	},
+});
+local DO_NOT_ATTACK_THE_AZURE_SERPENT_UNTIL_GU_DESCRIPTION = createLocalizationString({
+	readable = "Do not attack the Azure Serpent until Gu Cloudstrike made immune of all damage, otherwi...",
+	constant = "DO_NOT_ATTACK_THE_AZURE_SERPENT_UNTIL_GU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Do not attack the Azure Serpent until Gu Cloudstrike made immune of all damage, otherwise Gu might remain immune for the following ten minutes!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在古·云击使碧蓝巨蛇免疫所有伤害之前，不要攻击碧蓝巨蛇，否则古·云击可能会在接下来的十分钟内一直保持免疫！",
+		-- TODO: tw = "",
+	},
+});
+
 local GU_CLOUDSTRIKE = 673;
 local SNOWDRIFT = 657;
 local SHA_OF_VIOLENCE = 685;
@@ -35,7 +74,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					isBreadcrumb = true,
 				}),
 				q(31031, {	-- Into the Monastery
-					description = "This version is available if you abandon the other version.",
+					description = THIS_VERSION_IS_AVAILABLE_IF_YOU_ABANDON_THE_DESCRIPTION,
 					sourceQuest = 30752,	-- Unbelievable!
 					qg = 62227,	-- Ban Bearheart
 					coord = { 35.3, 49.5, KUN_LAI_SUMMIT },
@@ -82,7 +121,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC).AddGroups({
 				-- #if AFTER MOP
 				n(56747, {	-- Gu Cloudstrike
-					description = "Do not attack the Azure Serpent until Gu Cloudstrike made immune of all damage, otherwise Gu might remain immune for the following ten minutes!",
+					description = DO_NOT_ATTACK_THE_AZURE_SERPENT_UNTIL_GU_DESCRIPTION,
 				}),
 				-- #endif
 				BossOnly(GU_CLOUDSTRIKE, {

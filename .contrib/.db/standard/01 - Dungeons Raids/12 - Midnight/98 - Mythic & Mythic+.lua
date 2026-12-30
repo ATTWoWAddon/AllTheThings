@@ -5,7 +5,7 @@
 root(ROOTS.Instances, expansion(EXPANSION.MID, {
 	n(COMMON_BOSS_DROPS, {
 		i(258839, {	-- Concealed Catalogue
-			description = "Drops from the last boss of Mythic Dungeons. It contains various dungeon dropped profession recipes.",
+			description = [[~L.DROPS_FROM_THE_LAST_BOSS_OF_MYTHIC_DUNGEONS_DESCRIPTION]],
 			--sym = {{"select","itemID",
 
 			--}},

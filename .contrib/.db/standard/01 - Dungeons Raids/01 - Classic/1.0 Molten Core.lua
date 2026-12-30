@@ -3,6 +3,80 @@
 -----------------------------------------------------
 
 
+-- Descriptions used by this file.
+local THIS_QUEST_IS_NO_LONGER_REQUIRED_TO_ENTER_DESCRIPTION = createLocalizationString({
+	readable = "This quest is no longer required to enter Molten Core - you can now speak to Lothos and...",
+	constant = "THIS_QUEST_IS_NO_LONGER_REQUIRED_TO_ENTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is no longer required to enter Molten Core - you can now speak to Lothos and have him transport you inside without doing the attunement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "现在进入熔火之心不再需要完成此任务——你可以直接与洛索斯交谈，让他在你未完成开门任务的情况下将你传送进去。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ARMOUR_WAS_A_BINDS_WHEN_EQUIPPED_PRIOR_DESCRIPTION = createLocalizationString({
+	readable = "This armour was a 'Binds when equipped' prior to TWW.",
+	constant = "THIS_ARMOUR_WAS_A_BINDS_WHEN_EQUIPPED_PRIOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This armour was a 'Binds when equipped' prior to TWW.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在《地心之战》之前，这件护甲是“装备后绑定”。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_LIKELY_BECOME_SOULBOUND_WITH_THE_DESCRIPTION = createLocalizationString({
+	readable = "This item will likely become soulbound with The War Within, you might want an appropria...",
+	constant = "THIS_ITEM_WILL_LIKELY_BECOME_SOULBOUND_WITH_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will likely become soulbound with The War Within, you might want an appropriate character to hold on to it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品在《地心之战》中很可能会变为灵魂绑定，你可能想让一个合适的角色保留它。",
+		-- TODO: tw = "",
+	},
+});
+local FOR_BLIZZARD_TO_CONSIDER_THE_TIER_PRIEST_SET_DESCRIPTION = createLocalizationString({
+	readable = "For Blizzard to consider the Tier 1 Priest set as collected in the Transmog Preview, yo...",
+	constant = "FOR_BLIZZARD_TO_CONSIDER_THE_TIER_PRIEST_SET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "For Blizzard to consider the Tier 1 Priest set as collected in the Transmog Preview, you need to loot these exact pants.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要让暴雪在幻化预览中认定牧师 T1 套装已收集，你需要拾取这条特定的裤子。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(741, {	-- Molten Core
 		lore = "The Molten Core was created during the War of the Three Hammers more than 300 years ago. Near the end of the war, Thaurissan, the leader of the Dark Iron Dwarves, sought to summon a powerful fire elemental to defeat the combined forces of the Bronzebeard and Wildhammer clans. He was more successful than he could have imagined, as he released Ragnaros the Firelord from millennia of captivity under the Redridge Mountains.\n\nRagnaros destroyed the city of Thaurissan and created the volcano of Blackrock Mountain. He dwells there to this day with his elemental servants and the enslaved remnants of the Dark Iron dwarf clan. The burning lake where Ragnaros lies sleeping acts as a rift connecting to the plane of fire, allowing the malicious elementals to pass through.",
@@ -60,7 +134,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					})),
 					applyclassicphase(PHASE_THREE, q(7785, {	-- Examine the Vessel
-						description = "This quest becomes available once you have looted either of the two Bindings of the Windseeker.\n\nWARNING: You may want to immediately travel to Silithus when you do as the Essence of the Firelord only drops from Ragnaros if you are on this quest!",
+						description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_ONCE_YOU_HAVE_LOOTED_DESCRIPTION]],
 						qs = 19016,	-- Vessel of Rebirth
 						coords = {
 							-- #if AFTER LEGION
@@ -114,7 +188,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								provider = { "i", 18564 },	-- Bindings of the Windseeker [Right]
 							}),
 							n(14435, {	-- Prince Thunderaan <The Wind Seeker>
-								description = "This is a 40-man raid boss.",
+								description = [[~L.THIS_IS_A_MAN_RAID_BOSS_DESCRIPTION]],
 								-- #if BEFORE MOP
 								modelScale = 20,
 								-- #endif
@@ -190,7 +264,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					lvl = 60,
 				}),
 				q(7487, {	-- Attunement to the Core [Old]
-					description = "Complete this quest to be able to quickly teleport to Molten Core by simply talking to Lothos.",
+					description = [[~L.COMPLETE_THIS_QUEST_TO_BE_ABLE_TO_QUICKLY_DESCRIPTION]],
 					qg = 14387,	-- Lothos Riftwaker
 					coord = { 54.2, 83.3, BLACKROCK_MOUNTAIN },
 					timeline = { ADDED_1_1_0, REMOVED_1_3_0 },
@@ -206,11 +280,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				q(7848, {	-- Attunement to the Core
-					description =
 						-- #if AFTER 5.4.0
-						"This quest is no longer required to enter Molten Core - you can now speak to Lothos and have him transport you inside without doing the attunement.",
+						description = THIS_QUEST_IS_NO_LONGER_REQUIRED_TO_ENTER_DESCRIPTION,
 						-- #else
-						"Complete this quest to be able to quickly teleport to Molten Core by simply talking to Lothos.",
+						description = [[~L.COMPLETE_THIS_QUEST_TO_BE_ABLE_TO_QUICKLY_DESCRIPTION]],
 						-- #endif
 					qg = 14387,	-- Lothos Riftwaker
 					coord = { 54.2, 83.3, BLACKROCK_MOUNTAIN_LEVEL3 },
@@ -308,7 +381,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				q(7632, {	-- The Ancient Leaf
-					description = "To find Vartrus go to the Irontree Woods in Felwood, there is an island in the middle of the green sludge with a little hill on it, go up the hill and Vartrus will appear to you.",
+					description = [[~L.TO_FIND_VARTRUS_GO_TO_THE_IRONTREE_WOODS_DESCRIPTION]],
 					qg = 14524,	-- Vartrus the Ancient
 					coord = { 47.0, 24.48, FELWOOD },
 					timeline = { REMOVED_4_0_3 },
@@ -340,13 +413,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(REWARDS, {
 				i(17333, {	-- Aqual Quintessence
-					description = "Return to the Duke at Honored reputation after completing the Hands of the Enemy quest to receive this item from a dialog option.",
+					description = [[~L.RETURN_TO_THE_DUKE_AT_HONORED_REPUTATION_AFTER_DESCRIPTION]],
 					sourceQuest = 6824,	-- Hands of the Enemy
 					minReputation = { FACTION_HYDRAXIAN_WATERLORDS, HONORED },
 					timeline = { REMOVED_3_0_8 },
 				}),
 				applyclassicphase(PHASE_THREE, i(22754, {	-- Eternal Quintessence
-					description = "Return to the Duke at Revered reputation to be given a version of your Quintessence that can be used more than once.",
+					description = [[~L.RETURN_TO_THE_DUKE_AT_REVERED_REPUTATION_TO_DESCRIPTION]],
 					sourceQuest = 6824,	-- Hands of the Enemy
 					minReputation = { FACTION_HYDRAXIAN_WATERLORDS, REVERED },
 					timeline = { REMOVED_3_0_8 },
@@ -355,7 +428,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(ZONE_DROPS, {
 				applyclassicphase(PHASE_FIVE, i(20951, {	-- Narain's Scrying Goggles
 					-- #if BEFORE CATA
-					description = "For this to drop, you must be on the Scrying Goggles? No Problem! quest.",
+					description = [[~L.FOR_THIS_TO_DROP_YOU_MUST_BE_ON_DESCRIPTION]],
 					-- #endif
 					timeline = { REMOVED_4_0_3 },
 				})),
@@ -389,13 +462,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				i(11382),	-- Blood of the Mountain
 			}),
 			n(ZONE_DROPS, sharedData({
-				description =
 					-- #if AFTER TWW
-					"This armour was a 'Binds when equipped' prior to TWW.",
+					description = THIS_ARMOUR_WAS_A_BINDS_WHEN_EQUIPPED_PRIOR_DESCRIPTION,
 					-- #elseif AFTER DF
-					"This item will likely become soulbound with The War Within, you might want an appropriate character to hold on to it.",
+					description = THIS_ITEM_WILL_LIKELY_BECOME_SOULBOUND_WITH_THE_DESCRIPTION,
 					-- #else
-					nil,
+					description = nil,
 					-- #endif
 			}, {
 				i(16802),	-- Arcanist Belt (Mage)
@@ -477,7 +549,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					i(16822),	-- Nightslayer Pants (Rogue)
 					i(16814, {	-- Pants of Prophecy (Priest)
 						-- #if AFTER 7.3.5
-						description = "For Blizzard to consider the Tier 1 Priest set as collected in the Transmog Preview, you need to loot these exact pants.",
+						description = FOR_BLIZZARD_TO_CONSIDER_THE_TIER_PRIEST_SET_DESCRIPTION,
 						-- #endif
 					}),
 					i(18824),	-- Magma Tempered Boots
@@ -600,7 +672,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					i(17074),	-- Shadowstrike
 					i(17223, {	-- Thunderstrike
-						description = "Use Shadowstrike to create this item.",
+						description = [[~L.USE_SHADOWSTRIKE_TO_CREATE_THIS_ITEM_DESCRIPTION]],
 						provider = { "i", 17074 },	-- Shadowstrike
 					}),
 					i(18878),	-- Sorcerous Dagger
@@ -661,7 +733,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						lvl = 60,
 					}),
 					i(18646, {	-- The Eye of Divinity
-						description = "Reagent for the Splinter of Nordrassil. Used by Priests to create Benediction and Anathema.",
+						description = [[~L.REAGENT_FOR_THE_SPLINTER_OF_NORDRASSIL_USED_BY_DESCRIPTION]],
 						timeline = { REMOVED_4_0_3 },
 						classes = { PRIEST },
 					}),
@@ -691,7 +763,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					-- #endif
 					i(17204),	-- Eye of Sulfuras
 					i(19017, {	-- Essence of the Firelord
-						description = "For this to drop, you must be on the 'Thunderaan the Windseeker' quest.",
+						description = [[~L.FOR_THIS_TO_DROP_YOU_MUST_BE_ON_39DF1_DESCRIPTION]],
 						classes = SWORD_CLASSES,
 						b = 1,
 					}),

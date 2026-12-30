@@ -2,6 +2,44 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_IS_A_RARE_DROP_FROM_THE_HELLBLAZE_DESCRIPTION = createLocalizationString({
+	readable = "This is a rare drop from the Hellblaze Temptress mobs in the Cathedral of Eternal Night...",
+	constant = "THIS_IS_A_RARE_DROP_FROM_THE_HELLBLAZE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a rare drop from the Hellblaze Temptress mobs in the Cathedral of Eternal Night, on Heroic or Mythic difficulty.\n\nThere are 7 Temptress' available before the first boss. Kill all 7 and then reset the dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是在英雄或史诗难度下，永夜大教堂中的地狱烈焰魅魔稀有掉落的物品。\n\n第一个首领前共有 7 个魅魔。击杀全部 7 个，然后重置地下城。",
+		-- TODO: tw = "",
+	},
+});
+local NEED_TO_BE_IN_A_FULL_MAN_PARTY_DESCRIPTION = createLocalizationString({
+	readable = "Need to be in a full 5 man party for this achievement.",
+	constant = "NEED_TO_BE_IN_A_FULL_MAN_PARTY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Need to be in a full 5 man party for this achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要组成完整的 5 人小队才能获得此成就。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(900, {	-- Cathedral of Eternal Night
 		coord = { 64.7, 16.6, BROKEN_SHORE },
@@ -88,7 +126,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					i(147517),	-- Inquisitor's Battle Cowl
 					i(147516),	-- Legion Stalker's Hood
 					i(147117, {	-- Orb of the Fel Temptress (CI!)
-						description = "This is a rare drop from the Hellblaze Temptress mobs in the Cathedral of Eternal Night, on Heroic or Mythic difficulty.\n\nThere are 7 Temptress' available before the first boss. Kill all 7 and then reset the dungeon.",
+						description = THIS_IS_A_RARE_DROP_FROM_THE_HELLBLAZE_DESCRIPTION,
 						crs = {
 							120366,	-- Hellblaze Temptress
 							118714,	-- Hellblaze Temptress
@@ -176,7 +214,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 					})),
 					cr(117194, e(1906, {	-- Thrashbite the Scornful
 						ach(11769, {	-- A Steamy Romance Saga
-							description = "Need to be in a full 5 man party for this achievement.",
+							description = NEED_TO_BE_IN_A_FULL_MAN_PARTY_DESCRIPTION,
 						}),
 						i(144492),	-- Chain-Draped Gauntlets
 						i(144482),	-- Fel-Oiled Infernal Machine

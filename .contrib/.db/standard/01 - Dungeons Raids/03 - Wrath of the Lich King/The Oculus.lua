@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local THIS_BAG_IS_ONLY_AVAILABLE_IF_YOU_QUEUE_DESCRIPTION = createLocalizationString({
+	readable = "This bag is only available if you queue for the instance using the Random Dungeon Finde...",
+	constant = "THIS_BAG_IS_ONLY_AVAILABLE_IF_YOU_QUEUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This bag is only available if you queue for the instance using the Random Dungeon Finder. It will not drop in an explicitly formed group or by using the Select Instance interface.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个袋子只有在使用随机地下城查找器排队进入该副本时才能获得。在自行组建的队伍中，或通过“指定地下城”界面进入时，它不会掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local DRAKOS = 622;
 local VAROS = 623;
 local UROM = 624;
@@ -300,7 +321,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 						},
 					}),
 					applyclassicphase(WRATH_PHASE_FOUR, i(52676, {	-- Cache of the Ley-Guardian
-						description = "This bag is only available if you queue for the instance using the Random Dungeon Finder. It will not drop in an explicitly formed group or by using the Select Instance interface.",
+						description = THIS_BAG_IS_ONLY_AVAILABLE_IF_YOU_QUEUE_DESCRIPTION,
 						groups = { i(43953) },	-- Blue Drake (MOUNT!)
 					})),
 				}),
@@ -424,7 +445,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 					}),
 					i(37291),	-- Ancient Dragon Spirit Cape
 					applyclassicphase(WRATH_PHASE_FOUR, i(52676, {	-- Cache of the Ley-Guardian
-						description = "This bag is only available if you queue for the instance using the Random Dungeon Finder. It will not drop in an explicitly formed group or by using the Select Instance interface.",
+						description = THIS_BAG_IS_ONLY_AVAILABLE_IF_YOU_QUEUE_DESCRIPTION,
 						groups = {
 							i(43953),	-- Blue Drake (MOUNT!)
 							-- #if BEFORE CATA

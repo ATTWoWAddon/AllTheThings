@@ -2,12 +2,320 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_BEST_ROUTE_FOR_A_FULL_CLEAR_TURN_DESCRIPTION = createLocalizationString({
+	readable = "The best route for a full clear: 1. Turn right immediately after going through the Gate...",
+	constant = "THE_BEST_ROUTE_FOR_A_FULL_CLEAR_TURN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The best route for a full clear:\n1. Turn right immediately after going through the Gatehouse Door and enter the Servant's Quarters.\n2. From the western bat room goes a passage up to the Guest Chambers. Ignore the passage to the right until this section is cleared.\n3. Ignore the Opera Hall, go downstairs through the ballroom to Moroes and further through the kitchen and stables for Attumen the Huntsman. Here you will also find the practical vendor Koren (requires Honored with The Violet Eye).\n4. Back to the Gatehouse and upstairs to the Opera Hall, from here is the raid linear to last boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "全清的最佳路线：\n1. 穿过门楼大门后立即右转，进入仆从区。\n2. 从西侧的蝙蝠房间有一条通往上方宾客区的通道。在本区域清理完毕之前，先不要走右侧的通道。\n3. 跳过歌剧院，下楼穿过舞厅前往莫罗斯，再继续穿过厨房和马厩找到猎手阿图门。在这里你还会找到实用的商人科伦（需要紫罗兰之眼尊敬）。\n4. 回到门楼，上楼前往歌剧院，从这里开始就是通往最终首领的线性团队路线。",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_SECOND_ROOM_ON_A_TABLE_IN_DESCRIPTION = createLocalizationString({
+	readable = "In the second room on a table in the hall leading to Maiden.",
+	constant = "IN_THE_SECOND_ROOM_ON_A_TABLE_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the second room on a table in the hall leading to Maiden.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在通往贞洁圣女的大厅里，第二个房间的桌子上。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_UNDEAD_CREATURES_IN_KARAZHAN_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Undead creatures in Karazhan.",
+	constant = "DROPS_FROM_UNDEAD_CREATURES_IN_KARAZHAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Undead creatures in Karazhan.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由卡拉赞中的亡灵生物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VENDOR_IS_LOCATED_IN_THE_LIVERY_STABLES_DESCRIPTION = createLocalizationString({
+	readable = "This vendor is located in the Livery Stables, but will only serve characters that are a...",
+	constant = "THIS_VENDOR_IS_LOCATED_IN_THE_LIVERY_STABLES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This vendor is located in the Livery Stables, but will only serve characters that are at least Honoured with The Violet Eye.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该商人位于马厩，但只为在紫罗兰之眼中至少达到尊敬的角色服务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VENDOR_IS_LOCATED_IN_THE_GUARDIANS_LIBRARY_DESCRIPTION = createLocalizationString({
+	readable = "This vendor is located in the Guardian's Library.",
+	constant = "THIS_VENDOR_IS_LOCATED_IN_THE_GUARDIANS_LIBRARY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This vendor is located in the Guardian's Library.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该商人位于守护者图书馆。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_GREY_ITEM_IS_NOW_NEEDED_FOR_THE_DESCRIPTION = createLocalizationString({
+	readable = "This grey item is now needed for the second half of the secret involving the battle pet...",
+	constant = "THIS_GREY_ITEM_IS_NOW_NEEDED_FOR_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This grey item is now needed for the second half of the secret involving the battle pet Baa'l.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个灰色品质物品现在是涉及战斗宠物巴尔的秘密后半部分所必需的。",
+		-- TODO: tw = "",
+	},
+});
+local ONE_OF_THE_FOLLOWING_RARES_WILL_SPAWN_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "One of the following rares will spawn after clearing 90% of the mobs in the Servant's Q...",
+	constant = "ONE_OF_THE_FOLLOWING_RARES_WILL_SPAWN_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "One of the following rares will spawn after clearing 90% of the mobs in the Servant's Quarters. An emote will appear in the General Chat when one of the spawns. This is not a boss encounter, thus you can leave the raid, reset the instance and repeat the process as many times as you want as long as no bosses are killed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "清理仆从区90%的怪物后，以下稀有怪物之一将会刷新。当其中一个刷新时，综合聊天频道会出现一条表情信息。这不是首领战，因此只要没有击杀任何首领，你可以离开团队副本、重置副本并随意重复此过程。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_INNERMOST_IN_THE_BIG_HOUNDS_ROOM_DESCRIPTION = createLocalizationString({
+	readable = "Spawns innermost in the big hounds room.",
+	constant = "SPAWNS_INNERMOST_IN_THE_BIG_HOUNDS_ROOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns innermost in the big hounds room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷新在大猎犬房间的最深处。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_IN_THE_NORTHWESTERN_CORNER_OF_THE_BIG_DESCRIPTION = createLocalizationString({
+	readable = "Spawns in the northwestern corner of the big spider room. This rare is in stealth thus...",
+	constant = "SPAWNS_IN_THE_NORTHWESTERN_CORNER_OF_THE_BIG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns in the northwestern corner of the big spider room. This rare is in stealth thus can be hard to find.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷新在大蜘蛛房间的西北角。该稀有怪物处于潜行状态，因此可能很难找到。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_IN_THE_EASTERN_BAT_ROOM_DESCRIPTION = createLocalizationString({
+	readable = "Spawns in the eastern bat room.",
+	constant = "SPAWNS_IN_THE_EASTERN_BAT_ROOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns in the eastern bat room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷新在东侧的蝙蝠房间。",
+		-- TODO: tw = "",
+	},
+});
+local CFFFF0000MOROES_MUST_BE_KILLED_BEFORE_YOU_ARE_ALLOWED_DESCRIPTION = createLocalizationString({
+	readable = "|CFFFF0000Moroes MUST be killed before you are allowed to participate in the Opera event.",
+	constant = "CFFFF0000MOROES_MUST_BE_KILLED_BEFORE_YOU_ARE_ALLOWED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|CFFFF0000Moroes MUST be killed before you are allowed to participate in the Opera event.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|CFFFF0000必须先击杀莫罗斯，才能参加歌剧院事件。|r",
+		-- TODO: tw = "",
+	},
+});
+local THESE_ITEMS_CAN_DROP_FROM_ANY_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "These items can drop from any of the Opera Hall bosses.",
+	constant = "THESE_ITEMS_CAN_DROP_FROM_ANY_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These items can drop from any of the Opera Hall bosses.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品可以从歌剧院任意首领身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+local ONCE_YOU_HAVE_COMPLETED_THE_QUEST_CHAIN_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Once you have completed the quest chain, you can summon him on the Master's Terrace by...",
+	constant = "ONCE_YOU_HAVE_COMPLETED_THE_QUEST_CHAIN_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you have completed the quest chain, you can summon him on the Master's Terrace by clicking on the Urn on the ground.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成任务链后，你可以在主人的露台点击地上的骨灰瓮来召唤他。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_THE_COMPLETION_OF_A_COMPLEX_QUESTLINE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Requires the completion of a complex questline to be summoned via the Blackened Urn.",
+	constant = "REQUIRES_THE_COMPLETION_OF_A_COMPLEX_QUESTLINE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires the completion of a complex questline to be summoned via the Blackened Urn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成一条复杂的任务线，才能通过变黑的骨灰瓮将其召唤。",
+		-- TODO: tw = "",
+	},
+});
+local CFFFF0000THIS_BOSS_IS_EASY_TO_MISS_WORKING_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "|CFFFF0000This boss is easy to miss! Working your way upwards through Guardian's Librar...",
+	constant = "CFFFF0000THIS_BOSS_IS_EASY_TO_MISS_WORKING_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|CFFFF0000This boss is easy to miss!|r Working your way upwards through Guardian's Library, you will find the passage sloping slightly down to a room with a Disconcerting Bookshelf. This bookshelf reveals the hidden corridor to the boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|CFFFF0000这个首领很容易错过！|r 沿着守护者图书馆向上走时，你会发现一条略微向下倾斜的通道，通向一个放着“令人不安的书架”的房间。这个书架会揭示通往该首领的隐藏走廊。",
+		-- TODO: tw = "",
+	},
+});
+local AT_THE_TOP_OF_GUARDIANS_LIBRARY_DOES_THE_DESCRIPTION = createLocalizationString({
+	readable = "At the top of Guardian's Library does the passage split in two, a left upwards and a ri...",
+	constant = "AT_THE_TOP_OF_GUARDIANS_LIBRARY_DOES_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At the top of Guardian's Library does the passage split in two, a left upwards and a right downwards. The left passage takes you to Netherspite, and the right takes you to the two last bosses.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在守护者图书馆的顶部，通道分为两条：左边向上，右边向下。左边的通道通往虚空幽龙，右边的通道通往最后两个首领。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_HAVE_TWO_OPTIONS_WITH_THIS_CHESS_EVENT_DESCRIPTION = createLocalizationString({
+	readable = "You have two options with this chess event: Either actively play it through with a high...",
+	constant = "YOU_HAVE_TWO_OPTIONS_WITH_THIS_CHESS_EVENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You have two options with this chess event: Either actively play it through with a higher success rate, or immediately leave the king vehicle after starting the event and take a 5 minute break from the game, this has a 50% success rate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对于这场国际象棋事件，你有两种选择：要么积极参与并完成它，成功率较高；要么在事件开始后立即离开国王载具，离开游戏休息5分钟，这样有50%的成功率。",
+		-- TODO: tw = "",
+	},
+});
+
 local REMOVED_WITH_RETURN_TO_KARAZHAN = { REMOVED_7_1_0 };
 
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, {
 	inst(745, {	-- Karazhan (Raid)
 		lore = "Karazhan is an abandoned citadel located on a nexus of ley lines in southern Deadwind Pass. The tower is best known for its last known occupant - Medivh, the last Guardian of Tirisfal. After Medivh was killed by Khadgar, Anduin Lothar, and Garona, the tower sealed itself off from the rest of the world. But recently, Karazhan has reawakened - an evil presence has taken the tower as its own, its halls crawling with spirits and demons, and Medivh's presence is still alive and well, even decades after his death.",
-		description = "The best route for a full clear:\n1. Turn right immediately after going through the Gatehouse Door and enter the Servant's Quarters.\n2. From the western bat room goes a passage up to the Guest Chambers. Ignore the passage to the right until this section is cleared.\n3. Ignore the Opera Hall, go downstairs through the ballroom to Moroes and further through the kitchen and stables for Attumen the Huntsman. Here you will also find the practical vendor Koren (requires Honored with The Violet Eye).\n4. Back to the Gatehouse and upstairs to the Opera Hall, from here is the raid linear to last boss.",
+		description = THE_BEST_ROUTE_FOR_A_FULL_CLEAR_TURN_DESCRIPTION,
 		-- #if BEFORE CATA
 		zoneTextAreaID = 2562,	-- Karazhan
 		-- #endif
@@ -122,7 +430,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 										{ "i",  24492 },	-- Keanna's Log
 										{ "o", 182199 },	-- Keanna's Log
 									},
-									description = "In the second room on a table in the hall leading to Maiden.",
+									description = IN_THE_SECOND_ROOM_ON_A_TABLE_IN_DESCRIPTION,
 								}),
 							},
 						}),
@@ -625,7 +933,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			filter(REAGENTS, {
 				i(21882, {	-- Soul Essence
-					description = "Drops from Undead creatures in Karazhan."
+					description = DROPS_FROM_UNDEAD_CREATURES_IN_KARAZHAN_DESCRIPTION
 				}),
 			}),
 			n(TREASURES, {
@@ -642,7 +950,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			n(VENDORS, {
 				n(16388, {	-- Koren
-					description = "This vendor is located in the Livery Stables, but will only serve characters that are at least Honoured with The Violet Eye.",
+					description = THIS_VENDOR_IS_LOCATED_IN_THE_LIVERY_STABLES_DESCRIPTION,
 					minReputation = { FACTION_THE_VIOLET_EYE, HONORED },
 					groups = {
 						i(31395),	-- Plans: Iceguard Helm (RECIPE!)
@@ -659,13 +967,13 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 					},
 				}),
 				n(17518, {	-- Ythyar
-					description = "This vendor is located in the Guardian's Library.",
+					description = THIS_VENDOR_IS_LOCATED_IN_THE_GUARDIANS_LIBRARY_DESCRIPTION,
 					groups = {
 						i(25903),	-- Design: Bracing Earthstorm Diamond (RECIPE!)
 						i(25902),	-- Design: Powerful Earthstorm Diamond (RECIPE!)
 						i(22535, {	-- Formula: Enchant Ring - Striking (RECIPE!)
 							-- #if AFTER 6.0.2
-							description = "This grey item is now needed for the second half of the secret involving the battle pet Baa'l.",
+							description = THIS_GREY_ITEM_IS_NOW_NEEDED_FOR_THE_DESCRIPTION,
 							f = MISC,
 							_drop = { "requireSkill" },
 							-- #endif
@@ -697,7 +1005,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				i(30667),	-- Ring of Unrelenting Storms
 			}),
 			e(1552, {	-- Servant's Quarters
-				description = "One of the following rares will spawn after clearing 90% of the mobs in the Servant's Quarters. An emote will appear in the General Chat when one of the spawns. This is not a boss encounter, thus you can leave the raid, reset the instance and repeat the process as many times as you want as long as no bosses are killed.",
+				description = ONE_OF_THE_FOLLOWING_RARES_WILL_SPAWN_AFTER_DESCRIPTION,
 				-- #if BEFORE WOD
 				headerID = RARES,
 				-- #endif
@@ -706,7 +1014,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 						i(25707),	-- Fel Hide
 					}),
 					n(16181, {	-- Rokad the Ravager
-						description = "Spawns innermost in the big hounds room.",
+						description = SPAWNS_INNERMOST_IN_THE_BIG_HOUNDS_ROOM_DESCRIPTION,
 						groups = {
 							i(30686),	-- Ravager's Bands
 							i(30687),	-- Ravager's Bracers
@@ -715,7 +1023,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 						},
 					}),
 					n(16179, {	-- Hyakiss the Lurker
-						description = "Spawns in the northwestern corner of the big spider room. This rare is in stealth thus can be hard to find.",
+						description = SPAWNS_IN_THE_NORTHWESTERN_CORNER_OF_THE_BIG_DESCRIPTION,
 						groups = {
 							i(30677),	-- Lurker's Belt
 							i(30675),	-- Lurker's Cord
@@ -724,7 +1032,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 						},
 					}),
 					n(16180, {	-- Shadikith the Glider
-						description = "Spawns in the eastern bat room.",
+						description = SPAWNS_IN_THE_EASTERN_BAT_ROOM_DESCRIPTION,
 						groups = {
 							i(30681),	-- Glider's Boots
 							i(30680),	-- Glider's Foot-Wraps
@@ -837,10 +1145,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			e(1556, {	-- Opera Hall
 				creatureID = 16812,	-- Barnes <The Stage Manager>
-				description = "|CFFFF0000Moroes MUST be killed before you are allowed to participate in the Opera event.|r",
+				description = CFFFF0000MOROES_MUST_BE_KILLED_BEFORE_YOU_ARE_ALLOWED_DESCRIPTION,
 				groups = {
 					n(COMMON_BOSS_DROPS, {
-						description = "These items can drop from any of the Opera Hall bosses.",
+						description = THESE_ITEMS_CAN_DROP_FROM_ANY_OF_THE_DESCRIPTION,
 						crs = {
 							17603,	-- Grandmother
 							17521,	-- The Big Bad Wolf
@@ -918,11 +1226,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				},
 			}),
 			n(17225, {	-- Nightbane
-				description =
 					-- #if AFTER WRATH
-					"Once you have completed the quest chain, you can summon him on the Master's Terrace by clicking on the Urn on the ground.",
+					description = ONCE_YOU_HAVE_COMPLETED_THE_QUEST_CHAIN_YOU_DESCRIPTION,
 					-- #else
-					"Requires the completion of a complex questline to be summoned via the Blackened Urn.",
+					description = REQUIRES_THE_COMPLETION_OF_A_COMPLEX_QUESTLINE_TO_DESCRIPTION,
 					-- #endif
 				lore = "Nightbane is a summonable boss found in Karazhan. He is an undead dragon, transformed from the dragon known as Arcanagos, formerly of the Blue Dragonflight.",
 				-- #if BEFORE 7.1
@@ -978,7 +1285,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			e(1560, {	-- Terestian Illhoof
 				creatureID = 15688,
-				description = "|CFFFF0000This boss is easy to miss!|r Working your way upwards through Guardian's Library, you will find the passage sloping slightly down to a room with a Disconcerting Bookshelf. This bookshelf reveals the hidden corridor to the boss.",
+				description = CFFFF0000THIS_BOSS_IS_EASY_TO_MISS_WORKING_YOUR_DESCRIPTION,
 				groups = {
 					i(22561),	-- Formula: Enchant Weapon - Soulfrost (RECIPE!)
 					i(138799, {	-- Illusion: Soulfrost (ILLUSION!)
@@ -1034,7 +1341,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			e(1561, {	-- Netherspite
 				creatureID = 15689,
-				description = "At the top of Guardian's Library does the passage split in two, a left upwards and a right downwards. The left passage takes you to Netherspite, and the right takes you to the two last bosses.",
+				description = AT_THE_TOP_OF_GUARDIANS_LIBRARY_DOES_THE_DESCRIPTION,
 				groups = {
 					i(28729),	-- Spiteblade
 					i(28734),	-- Jewel of Infinite Possibilities
@@ -1057,7 +1364,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 				creatureID = 16816,	-- Echo of Medivh
 				provider = { "o", 185119 },	-- Dust Covered Chest
 				-- #if AFTER 9.0.2
-				description = "You have two options with this chess event: Either actively play it through with a higher success rate, or immediately leave the king vehicle after starting the event and take a 5 minute break from the game, this has a 50% success rate.",
+				description = YOU_HAVE_TWO_OPTIONS_WITH_THIS_CHESS_EVENT_DESCRIPTION,
 				-- #endif
 				groups = {
 					i(28749),	-- King's Defender

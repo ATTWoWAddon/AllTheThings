@@ -195,16 +195,16 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC).AddGroups({
 				CommonBossDrops({
 					i(28558, {	-- Spirit Shard
-						description = "Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses in the Mana-Tombs and Auchenai Crypts drop one shard each; bosses in the Sethekk Halls and Shadow Labyrinth drop two each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+						description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_DESCRIPTION]],
 						timeline = { REMOVED_8_0_1 },
 					}),
 					currency(1704, {	-- Spirit Shard
 						timeline = { ADDED_8_0_1 },
-						description =	-- From 9.1.5 (specific patch unconfirmed) this currency can be obtained regardless of whom controls the Spirit Towers in the Bone Wastes. This could have been true already from 8.0.1, but no reports seems to confirm it.
+						-- From 9.1.5 (specific patch unconfirmed) this currency can be obtained regardless of whom controls the Spirit Towers in the Bone Wastes. This could have been true already from 8.0.1, but no reports seems to confirm it.
 							-- #if AFTER 9.1.5
-							"Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. Bosses drop one shard each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+							description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_9833D_DESCRIPTION]],
 							-- #else
-							"Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses drop one shard each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+							description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_1A78D_DESCRIPTION]],
 							-- #endif
 					}),
 				}),
@@ -297,7 +297,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_HEROIC).AddGroups({
 				CommonBossDrops({
 					i(28558, {	-- Spirit Shard
-						description = "Spirit Shards are currency tokens dropped by bosses in the Auchindoun instances. For shards to drop the player's faction must control the five Spirit Towers in the Bone Wastes. Bosses in the Mana-Tombs and Auchenai Crypts drop one shard each; bosses in the Sethekk Halls and Shadow Labyrinth drop two each. These can be used to buy gear from Spirit Sage at Allerian Stronghold (Alliance) / Stonebreaker Hold (Horde).",
+						description = [[~L.SPIRIT_SHARDS_ARE_CURRENCY_TOKENS_DROPPED_BY_BOSSES_DESCRIPTION]],
 						timeline = { REMOVED_8_0_1 },
 					}),
 				}),
@@ -365,7 +365,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_ONE, 
 			}),
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, {
 				-- #if BEFORE 4.2.0
-				description = "You need to have 2 keys to the instance in order to access this mode.",
+				description = [[~L.YOU_NEED_TO_HAVE_KEYS_TO_THE_INSTANCE_DESCRIPTION]],
 				attunement = {
 					{ "i", 30633 },	-- Auchenai Key
 					-- #if ANYCLASSIC

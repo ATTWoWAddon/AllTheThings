@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THERE_IS_NOW_A_SKULL_PILE_THAT_YOU_DESCRIPTION = createLocalizationString({
+	readable = "There is now a skull pile that you can click on in order to summon the boss.",
+	constant = "THERE_IS_NOW_A_SKULL_PILE_THAT_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There is now a skull pile that you can click on in order to summon the boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "现在有一个头骨堆，点击它可以召唤该首领。",
+		-- TODO: tw = "",
+	},
+});
+
 local ATALAI_DEFENDERS = createHeader({
 	readable = "Atal'ai Defenders",
 	icon = 134177,
@@ -266,7 +286,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				q(3512, {	-- In Eranikus' Own Words
-					description = "This quest chain seems to be an incomplete one as there is no follow-up. Still an interesting quest chain as most people do not know about it. It essentially details how Eranikus is not actually dead and likely prepares the player for the Opening of AQ quest chain that does involve Eranikus once again.",
+					description = [[~L.THIS_QUEST_CHAIN_SEEMS_TO_BE_AN_INCOMPLETE_DESCRIPTION]],
 					sourceQuest = 3374,	-- The Essence of Eranikus [Part 2]
 					qg = 5353,	-- Itharius
 					coord = { 13.7, 71.7, SWAMP_OF_SORROWS },
@@ -301,7 +321,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								{ "i", 6288 },	-- Atal'ai Tablet
 								{ "o", 37099 },	-- Atal'ai Tablet
 							},
-							description = "Scattered around the inside and outside of the instance.",
+							description = [[~L.SCATTERED_AROUND_THE_INSIDE_AND_OUTSIDE_OF_THE_DESCRIPTION]],
 						}),
 						i(1490),	-- Guardian Talisman
 					},
@@ -362,7 +382,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				q(3373, {	-- The Essence of Eranikus
-					description = "Interact with the Essence Font located in the back corner of the room after you defeat Eranikus to turn in this quest and loot the Essence of Eranikus.",
+					description = [[~L.INTERACT_WITH_THE_ESSENCE_FONT_LOCATED_IN_THE_DESCRIPTION]],
 					provider = { "o", 148512 },	-- Essence Font
 					qs = 10454,	-- Essence of Eranikus (QS!)
 					timeline = { REMOVED_4_0_3 },
@@ -372,7 +392,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				q(3374, {	-- The Essence of Eranikus [Part 2]
-					description = "You get the Oathstone by talking to Itharius, at the cave in the SW part of Swamp of Sorrows. You must have the Chained Essence first.",
+					description = [[~L.YOU_GET_THE_OATHSTONE_BY_TALKING_TO_ITHARIUS_DESCRIPTION]],
 					sourceQuest = 3373,	-- The Essence of Eranikus
 					qg = 5353,	-- Itharius
 					qs = 10589,	-- Oathstone of Ysera's Dragonflight (QS!)
@@ -546,7 +566,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			o(148832, {	-- Atal'ai Statue
-				description = "Go to the Pit of Refuse.\n\nClear all of the trash as you travel around the circular platform. You'll notice balconies that dip out and overlook the center of the pit. Essentially, once it's all cleared, each of your party members should spread out and be assigned to a balcony with an Atal'ai Shrine. The shrines must be clicked in a specific order:\n\n    South (Bottom)\n    North (Top)\n    Southwest (Bottom Left)\n    Southeast (Bottom Right)\n    Northwest (Top Left)\n    Northeast (Top Right)\n\nOnce a statue has been clicked in the correct sequence, it'll turn green. If not, the person attempting to activate will gain a curse.",
+				description = [[~L.GO_TO_THE_PIT_OF_REFUSE_CLEAR_ALL_DESCRIPTION]],
 				timeline = { REMOVED_4_0_3 },
 				groups = {
 					q(3447, {	-- Secret of the Circle
@@ -566,7 +586,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						},
 					}),
 					n(8580, {	-- Atal'alarion
-						description = "Summoned by activating the Atal'ai Statues in the proper order.",
+						description = [[~L.SUMMONED_BY_ACTIVATING_THE_ATALAI_STATUES_IN_THE_DESCRIPTION]],
 						groups = {
 							i(22444),	-- Putrid Vine
 							i(10799),	-- Headspike
@@ -603,11 +623,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				-- #if AFTER 4.0.3
 				provider = { "o", 208321 },	-- Shrine of the Soulflayer
 				-- #endif
-				description =
 					-- #if AFTER 4.0.3
-					"There is now a skull pile that you can click on in order to summon the boss.",
+					description = THERE_IS_NOW_A_SKULL_PILE_THAT_YOU_DESCRIPTION,
 					-- #else
-					"Requires the use of the Egg of Hakkar or Yeh'kinya's Scroll to summon.\n\nOnce you start the fight, the room will fill with a variety of creatures. You need to kill the 4 Wind Serpents that appear, and loot the blood off of them, and use it to douse one of the fires in each corner of the room.\n\nEvery time you douse a fire, a dragonkin will walk in and start channeling a spell on Hakkar. Do not let them complete this channel.\n\nThe boss spawns after all 4 flames are doused.",
+					description = [[~L.REQUIRES_THE_USE_OF_THE_EGG_OF_HAKKAR_DESCRIPTION]],
 					-- #endif
 				-- #if BEFORE 4.0.3
 				cost = {
@@ -660,7 +679,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			-- #endif
 			e(459, {	-- Wardens of the Dream
 				-- #if BEFORE WRATH
-				description = "These four dragons come in pairs. You can tank them away from each other if you pull the one that's behind the other one and get really lucky.",
+				description = [[~L.THESE_FOUR_DRAGONS_COME_IN_PAIRS_YOU_CAN_DESCRIPTION]],
 				-- #endif
 				crs = {
 					5721,	-- Dreamscythe

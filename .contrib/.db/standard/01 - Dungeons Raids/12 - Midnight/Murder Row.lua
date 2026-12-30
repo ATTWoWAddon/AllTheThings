@@ -3,6 +3,45 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local CAN_BE_FOUND_SCATTERED_THROUGHOUT_THE_MURDER_ROW_DESCRIPTION = createLocalizationString({
+	readable = "Can be found scattered throughout the Murder Row Dungeon. Used for buying buffs from hi...",
+	constant = "CAN_BE_FOUND_SCATTERED_THROUGHOUT_THE_MURDER_ROW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found scattered throughout the Murder Row Dungeon.\nUsed for buying buffs from highlighted vendors.\nOnly 1 per player, per run can be obtained.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "散落在密谋小径地下城的各处。\n用于向高亮的商人购买增益效果。\n每名玩家每次通关只能获得1个。",
+		-- TODO: tw = "",
+	},
+});
+local WARNING_DO_NOT_BUY_RIGHT_AWAY_GET_DIFFERENT_DESCRIPTION = createLocalizationString({
+	readable = "WARNING! DO NOT BUY RIGHT AWAY! Get 13 different Sargle's Fortunes to drastically cut d...",
+	constant = "WARNING_DO_NOT_BUY_RIGHT_AWAY_GET_DIFFERENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cFFE50D12WARNING! DO NOT BUY RIGHT AWAY!|r\nGet 13 different Sargle's Fortunes to drastically cut down the price.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cFFE50D12警告！不要立刻购买！|r\n集齐13张不同的萨格尔的塔罗牌，即可大幅降低价格。",
+		-- TODO: tw = "",
+	},
+});
+
 local KYSTIA = 2679;
 local ZAEN = 2680;
 local XATHUUX = 2681;
@@ -97,13 +136,13 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 				}),
 				filter(MISC, {
 					currency(3250, {	-- Faceted Crystalline Fel
-						description = "Can be found scattered throughout the Murder Row Dungeon.\nUsed for buying buffs from highlighted vendors.\nOnly 1 per player, per run can be obtained.",
+						description = CAN_BE_FOUND_SCATTERED_THROUGHOUT_THE_MURDER_ROW_DESCRIPTION,
 					}),
 				}),
 				n(VENDORS, {
 					n(236861, {	-- Cravitz Lorent <Shady Art Dealer>
 						i(246857, {	-- "Shu'halo Perspective" Painting (DECOR!)
-							description = "|cFFE50D12WARNING! DO NOT BUY RIGHT AWAY!|r\nGet 13 different Sargle's Fortunes to drastically cut down the price.",
+							description = WARNING_DO_NOT_BUY_RIGHT_AWAY_GET_DIFFERENT_DESCRIPTION,
 							cost = 9999999,	-- 999g 99s 99c
 						}),
 						i(237764, {	-- Exquisite Painting

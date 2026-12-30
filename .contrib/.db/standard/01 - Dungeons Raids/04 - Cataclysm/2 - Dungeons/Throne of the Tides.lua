@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local BE_CAREFUL_NOT_TO_ONESHOT_THE_BOSS_OTHERWISE_DESCRIPTION = createLocalizationString({
+	readable = "Be careful not to oneshot the boss, otherwise you might not be able to turn in the quest.",
+	constant = "BE_CAREFUL_NOT_TO_ONESHOT_THE_BOSS_OTHERWISE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Be careful not to oneshot the boss, otherwise you might not be able to turn in the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "小心不要秒杀首领，否则你可能会无法交任务。",
+		-- TODO: tw = "",
+	},
+});
+
 local NAZJAR = 101;
 local ULTHOK = 102;
 local GHURSHA = 103;
@@ -30,7 +51,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 		groups = {
 			n(QUESTS, sharedData({
 				-- #if AFTER 6.0.3
-				description = "Be careful not to oneshot the boss, otherwise you might not be able to turn in the quest.",
+				description = BE_CAREFUL_NOT_TO_ONESHOT_THE_BOSS_OTHERWISE_DESCRIPTION,
 				-- #endif
 				groups = {
 					i(65654),	-- Belt of a Thousand Deaths

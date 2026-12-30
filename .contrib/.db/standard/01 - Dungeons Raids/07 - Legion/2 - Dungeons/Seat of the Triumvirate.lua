@@ -6,6 +6,27 @@
 -- InstanceHelper.BossObjects = {
 -- 	[MPLUS] = { 546729 },	-- Treasure Chest
 -- }
+
+-- Descriptions used by this file.
+local YOU_MUST_COMPLETE_SEAT_OF_THE_TRIUMVIRATE_THE_DESCRIPTION = createLocalizationString({
+	readable = "You must complete Seat of the Triumvirate: The Crest of Knowledge before this item will...",
+	constant = "YOU_MUST_COMPLETE_SEAT_OF_THE_TRIUMVIRATE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must complete |cffffff00Seat of the Triumvirate: The Crest of Knowledge|r before this item will drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须完成任务|cffffff00执政团之座：知识之冠|r，此物品才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(945, {	-- Seat of the Triumvirate
 		mapID = 903,
@@ -21,7 +42,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			n(QUESTS, {
 				q(48230, {	-- Fragment of the Past
-					description = "You must complete |cffffff00Seat of the Triumvirate: The Crest of Knowledge|r before this item will drop.",
+					description = YOU_MUST_COMPLETE_SEAT_OF_THE_TRIUMVIRATE_THE_DESCRIPTION,
 					sourceQuest = 47654,	-- Seat of the Triumvirate: The Crest of Knowledge
 					qs = 152204,	-- Glowing Key Fragment (QS!)
 					maps = { EREDATH },

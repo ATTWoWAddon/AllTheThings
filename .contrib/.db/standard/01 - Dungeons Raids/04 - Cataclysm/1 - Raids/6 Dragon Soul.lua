@@ -2,6 +2,260 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local YES_YOU_ACTUALLY_HAVE_TO_PAY_THE_GOLD_DESCRIPTION = createLocalizationString({
+	readable = "Yes, you actually have to pay the 10 000 gold to progress on this questline.",
+	constant = "YES_YOU_ACTUALLY_HAVE_TO_PAY_THE_GOLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Yes, you actually have to pay the 10 000 gold to progress on this questline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "是的，你确实必须支付 10 000 金币才能继续推进这条任务线。",
+		-- TODO: tw = "",
+	},
+});
+local JUST_LOG_OUT_FOR_HOURS_READ_A_BOOK_DESCRIPTION = createLocalizationString({
+	readable = "Just log out for 12 hours. Read a book or something!",
+	constant = "JUST_LOG_OUT_FOR_HOURS_READ_A_BOOK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Just log out for 12 hours. Read a book or something!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只需登出游戏等待 12 小时。读本书或者做点别的吧！",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_REQUIRES_YOU_TO_TURN_IN_UNOPENED_DESCRIPTION = createLocalizationString({
+	readable = "This quest requires you to turn in 60 unopened Elementium Gem Clusters.",
+	constant = "THIS_QUEST_REQUIRES_YOU_TO_TURN_IN_UNOPENED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest requires you to turn in 60 unopened Elementium Gem Clusters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这项任务需要你上交 60 个未打开的源质宝石簇。",
+		-- TODO: tw = "",
+	},
+});
+local USED_TO_BUY_UNCUT_GEMS_CONTAINED_IN_CRYSTALLINE_DESCRIPTION = createLocalizationString({
+	readable = "Used to buy uncut gems contained in Crystalline Geode from vendor Dasnurimi in Wyrmrest...",
+	constant = "USED_TO_BUY_UNCUT_GEMS_CONTAINED_IN_CRYSTALLINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Used to buy uncut gems contained in Crystalline Geode from vendor Dasnurimi in Wyrmrest Temple.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用于向龙眠神殿的商人达斯努里米购买封存在水晶晶洞中的未切割宝石。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_RANDOM_UNCUT_CATACLYSM_GEMS_DESCRIPTION = createLocalizationString({
+	readable = "Contains random uncut Cataclysm gems.",
+	constant = "CONTAINS_RANDOM_UNCUT_CATACLYSM_GEMS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains random uncut Cataclysm gems.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "内含随机的大灾变时期未切割宝石。",
+		-- TODO: tw = "",
+	},
+});
+local USED_TO_BUY_RANDOM_EPIC_UNCUT_GEMS_CONTAINED_DESCRIPTION = createLocalizationString({
+	readable = "Used to buy random epic uncut gems contained in Elementium-Coated Geode from vendor Das...",
+	constant = "USED_TO_BUY_RANDOM_EPIC_UNCUT_GEMS_CONTAINED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Used to buy random epic uncut gems contained in Elementium-Coated Geode from vendor Dasnurimi in Wyrmrest Temple.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用于向龙眠神殿的商人达斯努里米购买封存在源质镀层晶洞中的随机史诗品质未切割宝石。",
+		-- TODO: tw = "",
+	},
+});
+local PALADIN_COMPLETIONISTS_WILL_WANT_TO_TAKE_THIS_ITEM_DESCRIPTION = createLocalizationString({
+	readable = "Paladin Completionists will want to take this item to the vendor to get the specific it...",
+	constant = "PALADIN_COMPLETIONISTS_WILL_WANT_TO_TAKE_THIS_ITEM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Paladin Completionists will want to take this item to the vendor to get the specific item they want. Right-clicking can award the Holy piece regardless of your spec.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "想要集齐圣骑士装备的玩家会想把此物品交给商人，以换取自己想要的特定物品。无论你的专精是什么，右键点击都可能开出神圣专精的那件。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_COMMONLY_FROM_DRAGON_SOUL_BOSSES_DESCRIPTION = createLocalizationString({
+	readable = "Drops commonly from Dragon Soul bosses.",
+	constant = "DROPS_COMMONLY_FROM_DRAGON_SOUL_BOSSES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops commonly from Dragon Soul bosses.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "巨龙之魂的首领经常掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SOLOED_WITHOUT_A_PET_TO_HOLD_DESCRIPTION = createLocalizationString({
+	readable = "Can be soloed without a pet to hold the boss, the ball occasionally has an immune phase...",
+	constant = "CAN_BE_SOLOED_WITHOUT_A_PET_TO_HOLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be soloed without a pet to hold the boss, the ball occasionally has an immune phase where it can pass through the boss without losing the strike.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以在没有宠物固定首领的情况下单刷，球偶尔会进入免疫阶段，此时它可以穿过首领而不损失这次弹射。",
+		-- TODO: tw = "",
+	},
+});
+local THE_OOZES_YOU_NEED_FOR_THE_ACHIEVEMENT_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "The oozes you need for the achievement spawn through the boss fight. Four colours will...",
+	constant = "THE_OOZES_YOU_NEED_FOR_THE_ACHIEVEMENT_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The oozes you need for the achievement spawn through the boss fight. Four colours will spawn each time, and the remaining oozes become immune when the first is killed. This is fine, just make sure two of the remaining oozes match a criterion.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成该成就所需的软泥怪会在首领战斗过程中出现。每次会出现四种颜色，当第一只被杀死后，其余的软泥怪会变为免疫。这没关系，只要确保剩下的软泥怪中有两只满足条件即可。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SOLOED_WITH_A_PET_OR_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Can be soloed with a pet or with help from another player. Requires 10 player mode. Get...",
+	constant = "CAN_BE_SOLOED_WITH_A_PET_OR_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be soloed with a pet or with help from another player. Requires 10 player mode. Get Hagara down to past 85% health, and kill the elemental spawn near a totem to charge it.\n\n|CFFFF0000Do not try to this in 25 player mode, you will get stuck unless you have a handful of other players with you!|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以在宠物或另一名玩家的帮助下单刷。需要 10 人模式。把哈格拉打到 85% 血量以下，再击杀图腾附近生成的元素生物为其充能。\n\n|CFFFF0000不要在 25 人模式下尝试这个，除非有其他几名玩家陪同，否则你会卡住！|r",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_PICKPOCKET_THIS_FROM_THE_BOSS_DESCRIPTION = createLocalizationString({
+	readable = "You need to pickpocket this from the boss.",
+	constant = "YOU_NEED_TO_PICKPOCKET_THIS_FROM_THE_BOSS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to pickpocket this from the boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要从首领身上偷取此物品。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_THE_TWILIGHT_ASSAULT_DRAKES_FAST_AND_SOAK_DESCRIPTION = createLocalizationString({
+	readable = "Kill the Twilight Assault Drakes fast and soak any Twilight Barrage. Use a macro like:...",
+	constant = "KILL_THE_TWILIGHT_ASSAULT_DRAKES_FAST_AND_SOAK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill the Twilight Assault Drakes fast and soak any Twilight Barrage.\nUse a macro like:\n/tar Twilight Assault Drake\n/cast (whatever instant ranged ability you have)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "迅速击杀暮光突袭幼龙，并吸收所有暮光弹幕。\n使用如下宏：\n/tar Twilight Assault Drake\n/cast （你拥有的任意瞬发远程技能）",
+		-- TODO: tw = "",
+	},
+});
+local FACING_INWARDS_TOWARDS_THE_MAELSTROM_THE_ASPECTS_WILL_DESCRIPTION = createLocalizationString({
+	readable = "Facing inwards towards the Maelstrom, The aspects will be positioned on the following p...",
+	constant = "FACING_INWARDS_TOWARDS_THE_MAELSTROM_THE_ASPECTS_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Facing inwards towards the Maelstrom, The aspects will be positioned on the following platforms when the event starts:\nYsera on the start platform.\nKalecgos on the right.\nNozdormu on the left.\nAlexstrasza on the far left.\nYou can get a movement buff prior to event start by moving between the platforms, which helps to reach Alexstrasza in time. Make sure the aspect is properly assaulted to get credit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "面向内侧的大漩涡时，事件开始时各位守护巨龙会站在以下平台上：\n伊瑟拉在起始平台。\n卡雷苟斯在右侧。\n诺兹多姆在左侧。\n阿莱克丝塔萨在最左侧。\n你可以在事件开始前通过在平台间移动来获得移动速度增益，这有助于及时赶到阿莱克丝塔萨那里。确保对守护巨龙发起有效攻击，以获得进度。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 	applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, inst(187, {	-- Dragon Soul
 		mapID = 409,	-- Wyrmrest Temple [Starting Area]
@@ -28,7 +282,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				lvl = 85,
 				groups = {
 					q(29802, {	-- A Hidden Message
-						description = "Yes, you actually have to pay the 10 000 gold to progress on this questline.",
+						description = YES_YOU_ACTUALLY_HAVE_TO_PAY_THE_GOLD_DESCRIPTION,
 						sourceQuest = 29801,	-- Proving Your Worth
 						qg = 55476,	-- Lord Afrasastrasz
 						coord = { 50.2, 59.6, 409 },	-- Dragon Soul
@@ -41,7 +295,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 								provider = { "i", 74750 },	-- Singed Cipher
 							}),
 							i(74749, {	-- Charging Decoder Ring
-								description = "Just log out for 12 hours. Read a book or something!",
+								description = JUST_LOG_OUT_FOR_HOURS_READ_A_BOOK_DESCRIPTION,
 								qgs = {
 									57801,	-- Thaumaturge Altha
 									57800,	-- Thaumaturge Rafir
@@ -136,7 +390,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						},
 					}),
 					q(30116, {	-- Sharpening Your Fangs
-						description = "This quest requires you to turn in 60 unopened Elementium Gem Clusters.",
+						description = THIS_QUEST_REQUIRES_YOU_TO_TURN_IN_UNOPENED_DESCRIPTION,
 						sourceQuest = 30113,	-- Victory in the Depths
 						qg = 57777,	-- Wrathion <The Black Prince>
 						coord = { 71.4, 45.6, HILLSBRAD_FOOTHILLS },
@@ -252,14 +506,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 				},
 				groups = {
 					currency(614, {	-- Mote of Darkness
-						description = "Used to buy uncut gems contained in Crystalline Geode from vendor Dasnurimi in Wyrmrest Temple.",
+						description = USED_TO_BUY_UNCUT_GEMS_CONTAINED_IN_CRYSTALLINE_DESCRIPTION,
 					}),
 				},
 			}),
 			n(VENDORS, {
 				n(58153, {	-- Dasnurimi <Geologist & Conservator>
 					i(78890, {	-- Crystalline Geode
-						description = "Contains random uncut Cataclysm gems.",
+						description = CONTAINS_RANDOM_UNCUT_CATACLYSM_GEMS_DESCRIPTION,
 						cost = { { "c", 614, 1 } },	-- Mote of Darkness
 						groups = {
 							i(71807),	-- Deepholm Iolite
@@ -313,7 +567,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					-- }),
 					-- #if AFTER 9.1.5
 					currency(615, {	-- Essence of Corrupted Deathwing
-						description = "Used to buy random epic uncut gems contained in Elementium-Coated Geode from vendor Dasnurimi in Wyrmrest Temple.",
+						description = USED_TO_BUY_RANDOM_EPIC_UNCUT_GEMS_CONTAINED_DESCRIPTION,
 					}),
 					-- #endif
 				})),
@@ -345,7 +599,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 							i(78874),	-- Shoulders of the Corrupted Vanquisher
 							i(78863, {	-- Chest of the Corrupted Conqueror
 								-- #if AFTER LEGION
-								description = "Paladin Completionists will want to take this item to the vendor to get the specific item they want. Right-clicking can award the Holy piece regardless of your spec.",
+								description = PALADIN_COMPLETIONISTS_WILL_WANT_TO_TAKE_THIS_ITEM_DESCRIPTION,
 								-- #endif
 							}),
 							i(78864),	-- Chest of the Corrupted Protector
@@ -502,7 +756,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						},
 						groups = {
 							i(71998, {	-- Essence of Destruction
-								description = "Drops commonly from Dragon Soul bosses.",
+								description = DROPS_COMMONLY_FROM_DRAGON_SOUL_BOSSES_DESCRIPTION,
 							}),
 							i(77952, {	-- Elementium Gem Cluster
 								i(77951),	-- Shadowy Gem
@@ -535,13 +789,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					cr(55308, e(324, {	-- Warlord Zon'ozz
 						ach(6128, {	-- Ping Pong Champion
 							-- #if AFTER 6.0.3
-							description = "Can be soloed without a pet to hold the boss, the ball occasionally has an immune phase where it can pass through the boss without losing the strike.",
+							description = CAN_BE_SOLOED_WITHOUT_A_PET_TO_HOLD_DESCRIPTION,
 							-- #endif
 						}),
 					})),
 					cr(55312, e(325, {	-- Yor'sahj the Unsleeping
 						ach(6129, {	-- Taste the Rainbow!
-							description = "The oozes you need for the achievement spawn through the boss fight. Four colours will spawn each time, and the remaining oozes become immune when the first is killed. This is fine, just make sure two of the remaining oozes match a criterion.",
+							description = THE_OOZES_YOU_NEED_FOR_THE_ACHIEVEMENT_SPAWN_DESCRIPTION,
 							groups = {
 								crit(18495, {	-- Black and Yellow
 									crs = {
@@ -576,11 +830,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					cr(55689, e(317, {	-- Hagara the Stormbinder
 						ach(6175, {	-- Holding Hands
 							-- #if AFTER 6.0.3
-							description = "Can be soloed with a pet or with help from another player. Requires 10 player mode. Get Hagara down to past 85% health, and kill the elemental spawn near a totem to charge it.\n\n|CFFFF0000Do not try to this in 25 player mode, you will get stuck unless you have a handful of other players with you!|r",
+							description = CAN_BE_SOLOED_WITH_A_PET_OR_WITH_DESCRIPTION,
 							-- #endif
 						}),
 						i(74246, {	-- Cryptomancer's Decoder Ring
-							description = "You need to pickpocket this from the boss.",
+							description = YOU_NEED_TO_PICKPOCKET_THIS_FROM_THE_BOSS_DESCRIPTION,
 							b = 1,	-- BoP
 						}),
 					})),
@@ -591,7 +845,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					cr(56427, e(332, {	-- Warmaster Blackhorn
 						ach(6105, {	-- Deck Defender
 						-- #if AFTER 6.0.3
-						description = "Kill the Twilight Assault Drakes fast and soak any Twilight Barrage.\nUse a macro like:\n/tar Twilight Assault Drake\n/cast (whatever instant ranged ability you have)",
+						description = KILL_THE_TWILIGHT_ASSAULT_DRAKES_FAST_AND_SOAK_DESCRIPTION,
 						-- #endif
 						}),
 					})),
@@ -606,7 +860,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 					})),
 					cr(56173, e(333, {	-- Madness of Deathwing
 						ach(6180, {	-- Chromatic Champion
-							description = "Facing inwards towards the Maelstrom, The aspects will be positioned on the following platforms when the event starts:\nYsera on the start platform.\nKalecgos on the right.\nNozdormu on the left.\nAlexstrasza on the far left.\nYou can get a movement buff prior to event start by moving between the platforms, which helps to reach Alexstrasza in time. Make sure the aspect is properly assaulted to get credit.",
+							description = FACING_INWARDS_TOWARDS_THE_MAELSTROM_THE_ASPECTS_WILL_DESCRIPTION,
 							groups = {
 								crit(18658, {	-- Alexstrasza Assaulted First
 									provider = { "n", 56099 },	-- Alexstrasza
@@ -635,7 +889,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CATA, {
 						}),
 						-- #if BEFORE 9.1.5
 						currency(615, {	-- Essence of Corrupted Deathwing
-							description = "Used to buy random epic uncut gems contained in Elementium-Coated Geode from vendor Dasnurimi in Wyrmrest Temple.",
+							description = USED_TO_BUY_RANDOM_EPIC_UNCUT_GEMS_CONTAINED_DESCRIPTION,
 						}),
 						-- #endif
 					})),

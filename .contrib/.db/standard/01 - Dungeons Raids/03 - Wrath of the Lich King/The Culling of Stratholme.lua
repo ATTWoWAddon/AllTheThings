@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local GATHER_ZOMBIES_LEADING_UP_TO_MEATHOOK_BUT_DO_DESCRIPTION = createLocalizationString({
+	readable = "Gather zombies leading up to Meathook, but do not kill them. Kill Meathook and wait for...",
+	constant = "GATHER_ZOMBIES_LEADING_UP_TO_MEATHOOK_BUT_DO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gather zombies leading up to Meathook, but do not kill them.\n\nKill Meathook and wait for zombies to respawn; then gather and kill more zombies.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把通往肉钩沿途的僵尸聚到一起，但不要杀死它们。\n\n击杀肉钩并等待僵尸重新刷新，然后再聚集并击杀更多僵尸。",
+		-- TODO: tw = "",
+	},
+});
+
 local MEATHOOK = 611;
 local SALRAMM = 612;
 local CHRONOLORD = 613;
@@ -228,7 +249,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, { lvl = lvlsquish(80, 80, 30) }).AddGroups({
 				n(ACHIEVEMENTS, {
 					ach(1872, {	-- Zombiefest!
-						description = "Gather zombies leading up to Meathook, but do not kill them.\n\nKill Meathook and wait for zombies to respawn; then gather and kill more zombies.",
+						description = GATHER_ZOMBIES_LEADING_UP_TO_MEATHOOK_BUT_DO_DESCRIPTION,
 						cr = 27737,	-- Risen Zombie
 					}),
 				}),
@@ -292,7 +313,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 			Difficulty(DIFFICULTY.DUNGEON.HEROIC, { lvl = lvlsquish(80, 80, 30) }).AddGroups({
 				n(ACHIEVEMENTS, {
 					ach(1872, {	-- Zombiefest!
-						description = "Gather zombies leading up to Meathook, but do not kill them.\n\nKill Meathook and wait for zombies to respawn; then gather and kill more zombies.",
+						description = GATHER_ZOMBIES_LEADING_UP_TO_MEATHOOK_BUT_DO_DESCRIPTION,
 						cr = 27737,	-- Risen Zombie
 					}),
 				}),

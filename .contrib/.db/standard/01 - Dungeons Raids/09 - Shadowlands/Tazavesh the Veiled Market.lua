@@ -2,6 +2,98 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_PASSABLY_FORGED_CREDENTIALS_TO_BE_EQUIPPED_TO_DESCRIPTION = createLocalizationString({
+	readable = "Requires Passably-Forged Credentials to be equipped to be able to accept the quest.",
+	constant = "REQUIRES_PASSABLY_FORGED_CREDENTIALS_TO_BE_EQUIPPED_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires |cFFFFFFFFPassably-Forged Credentials|r to be equipped to be able to accept the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要装备|cFFFFFFFF勉强伪造的凭证|r才能接受此任务。",
+		-- TODO: tw = "",
+	},
+});
+local ALL_THE_VENDORS_WITH_THE_NAME_VENDOR_IN_DESCRIPTION = createLocalizationString({
+	readable = "All the vendors with the name Vendor in them can be found just inside the entrance to t...",
+	constant = "ALL_THE_VENDORS_WITH_THE_NAME_VENDOR_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "All the vendors with the name Vendor in them can be found just inside the entrance to the dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "所有名字中带有“商人”的商人都可以在刚进入地下城入口的地方找到。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_FRAUDULENT_CREDENTIALS_TO_BE_EQUIPPED_TO_BE_DESCRIPTION = createLocalizationString({
+	readable = "Requires Fraudulent Credentials to be equipped to be able to trade for the new neck.",
+	constant = "REQUIRES_FRAUDULENT_CREDENTIALS_TO_BE_EQUIPPED_TO_BE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires |cFFFFFFFFFraudulent Credentials|r to be equipped to be able to trade for the new neck.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要装备|cFFFFFFFF伪造的凭证|r才能兑换新的项链。",
+		-- TODO: tw = "",
+	},
+});
+local WHEN_THE_NPC_WHISPERS_YOU_NOD_AT_THEM_DESCRIPTION = createLocalizationString({
+	readable = "When the NPC whispers you, /nod at them.",
+	constant = "WHEN_THE_NPC_WHISPERS_YOU_NOD_AT_THEM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When the NPC whispers you, |cFFFFFFFF/nod|r at them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当非玩家角色私聊你时，对其使用|cFFFFFFFF/nod|r。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_ON_HARD_MODE_OR_M_DESCRIPTION = createLocalizationString({
+	readable = "Drops on Hard Mode or M+.",
+	constant = "DROPS_ON_HARD_MODE_OR_M_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops on Hard Mode or M+.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在困难模式或史诗钥石难度下掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1194, {	-- Tazavesh, the Veiled Market
 		coords = {
@@ -138,7 +230,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 					},
 				}),
 				q(64607, {	-- Tazavesh: A Hard Bargain
-					description = "Requires |cFFFFFFFFPassably-Forged Credentials|r to be equipped to be able to accept the quest.",
+					description = REQUIRES_PASSABLY_FORGED_CREDENTIALS_TO_BE_EQUIPPED_TO_DESCRIPTION,
 					sourceQuests = { 63985 },	-- The Veiled Market
 					provider = { "n", 180750 },	-- Au'manal <Master Forger>
 					cost = { { "i", 185954, 1 } },	-- Passably-Forged Credentials
@@ -166,7 +258,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 				}),
 			}),
 			n(VENDORS, {
-				description = "All the vendors with the name Vendor in them can be found just inside the entrance to the dungeon.",
+				description = ALL_THE_VENDORS_WITH_THE_NAME_VENDOR_IN_DESCRIPTION,
 				groups = {
 					n(180130, {	-- Antique Vendor
 						i(34828),	-- Antique Silver Cufflinks
@@ -174,7 +266,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						i(161208),	-- Pirate's Snuff Box
 					}),
 					n(180750, {	-- Au'manal <Master Forger>
-						description = "Requires |cFFFFFFFFFraudulent Credentials|r to be equipped to be able to trade for the new neck.",
+						description = REQUIRES_FRAUDULENT_CREDENTIALS_TO_BE_EQUIPPED_TO_BE_DESCRIPTION,
 						groups = {
 							i(185954, {	-- Passably-Forged Credentials
 								cost = { { "i", 185953, 1 } },	-- Fraudulent Credentials
@@ -206,7 +298,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						i(185953),	-- Fraudulent Credentials
 					}),
 					n(180161, {	-- Shopkeeper
-						description = "When the NPC whispers you, |cFFFFFFFF/nod|r at them.",
+						description = WHEN_THE_NPC_WHISPERS_YOU_NOD_AT_THEM_DESCRIPTION,
 						groups = {
 							i(186540, {	-- Rarity (PET!)
 								cost = {
@@ -512,7 +604,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 							timeline = { REMOVED_9_2_0 },
 						}),
 						i(185047, {	-- Yak Soul (SS!)
-							description = "Drops on Hard Mode or M+.",
+							description = DROPS_ON_HARD_MODE_OR_M_DESCRIPTION,
 						}),
 					},
 				}),
@@ -698,7 +790,7 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 						ach(15652, {timeline = { ADDED_9_2_5 }}),	-- Mythic: So'leah's Gambit
 						i(186638),	-- Cartel Master's Gearglider (MOUNT!)
 						i(185047, {	-- Yak Soul (SS!)
-							description = "Drops on Hard Mode or M+.",
+							description = DROPS_ON_HARD_MODE_OR_M_DESCRIPTION,
 						}),
 						-- Conduits
 						i(181838),	-- Charitable Soul

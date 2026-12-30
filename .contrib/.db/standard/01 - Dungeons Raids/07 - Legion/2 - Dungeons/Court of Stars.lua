@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local DONT_LET_ANY_OF_THE_SENTRIES_COMPLETE_THEIR_DESCRIPTION = createLocalizationString({
+	readable = "Don't let any of the 5 Sentries complete their Sound Alarm cast, disable the 5 beacons...",
+	constant = "DONT_LET_ANY_OF_THE_SENTRIES_COMPLETE_THEIR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Don't let any of the 5 Sentries complete their Sound Alarm cast, disable the 5 beacons before engaging the first boss, kill all 3 demons separately before pulling Talixae and then guess spy on the first try.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不要让 5 名哨兵中的任何一个完成声波警报的施放，在开战第一个首领前关闭 5 个信标，在与塔莉克瑟交战前分别击杀 3 个恶魔，然后第一次就猜对间谍。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(800, {	-- Court of Stars
 		coord = { 51.0, 65.6, SURAMAR },
@@ -142,7 +162,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				groups = {
 					n(ACHIEVEMENTS, {
 						ach(10611, {	-- Dropping Some Eaves
-							description = "Don't let any of the 5 Sentries complete their Sound Alarm cast, disable the 5 beacons before engaging the first boss, kill all 3 demons separately before pulling Talixae and then guess spy on the first try.",
+							description = DONT_LET_ANY_OF_THE_SENTRIES_COMPLETE_THEIR_DESCRIPTION,
 						}),
 					}),
 					cr(104215, e(1718, {	-- Patrol Captain Gerdo

@@ -2,6 +2,116 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_ITEM_IS_AWARDED_AS_A_CONSOLATION_PRIZE_A8A05_DESCRIPTION = createLocalizationString({
+	readable = "This item is awarded as a consolation prize to players who do not win loot after defeat...",
+	constant = "THIS_ITEM_IS_AWARDED_AS_A_CONSOLATION_PRIZE_A8A05_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is awarded as a consolation prize to players who do not win loot after defeating a boss encounter in the Raid Finder mode of Siege of Orgrimmar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品会作为安慰奖发放给在随机团队模式“决战奥格瑞玛”中击败首领后未赢得战利品的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local SINCE_THE_INTRODUCTION_OF_LEGACY_LOOT_THIS_BAG_DESCRIPTION = createLocalizationString({
+	readable = "Since the introduction of Legacy Loot this bag is only obtainable if you queue up as a...",
+	constant = "SINCE_THE_INTRODUCTION_OF_LEGACY_LOOT_THIS_BAG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Since the introduction of Legacy Loot this bag is only obtainable if you queue up as a Level 91-100 for the intended raid. If you are 101+ then you will need to seek out each item based on their original sources. This change occurred in Patch 8.0.1",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "自推出传承掉落以来，这个袋子只有在以 91-100 级排队进入对应团队副本时才能获得。如果你的等级达到 101 级或以上，就需要根据各个物品的原始来源去获取。此改动发生于 8.0.1 补丁。",
+		-- TODO: tw = "",
+	},
+});
+local VENDOR_SPAWNS_IN_AFTER_OPENING_GATE_AFTER_THE_DESCRIPTION = createLocalizationString({
+	readable = "Vendor spawns in after opening gate after the Malkorok Boss fight in Kor'kron Barracks.",
+	constant = "VENDOR_SPAWNS_IN_AFTER_OPENING_GATE_AFTER_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Vendor spawns in after opening gate after the Malkorok Boss fight in Kor'kron Barracks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在库卡隆兵营击败首领马尔考罗克后，打开大门，商人就会出现。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_WAS_THE_ORIGINAL_RAID_FINDER_DIFFICULTY_PREVIOUSLY_DESCRIPTION = createLocalizationString({
+	readable = "This was the original Raid Finder difficulty. Previously, loot had unique item IDs for...",
+	constant = "THIS_WAS_THE_ORIGINAL_RAID_FINDER_DIFFICULTY_PREVIOUSLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This was the original Raid Finder difficulty. Previously, loot had unique item IDs for each difficulty tier as well as their Warforged variants similar to how ToT was done. Blizzard changed their design philosophy for the better with Patch 6.0 and chose to reuse an item's ID and apply a bonus ID rather than creating a brand new item ID with the same base stats.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是最初的随机团队副本难度。此前，每个难度层级的战利品都有独立的物品编号，还有各自的战火版，类似雷电王座的设定。暴雪在 6.0 补丁中改进了设计理念，选择重复使用物品编号并附加奖励编号，而不是为相同的基础属性创建全新的物品编号。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_WAS_THE_ORIGINAL_NORMAL_DIFFICULTY_PREVIOUSLY_LOOT_DESCRIPTION = createLocalizationString({
+	readable = "This was the original Normal difficulty. Previously, loot had unique item IDs for each...",
+	constant = "THIS_WAS_THE_ORIGINAL_NORMAL_DIFFICULTY_PREVIOUSLY_LOOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This was the original Normal difficulty. Previously, loot had unique item IDs for each difficulty tier as well as their Warforged variants similar to how ToT was done. Blizzard changed their design philosophy for the better with Patch 6.0 and chose to reuse an item's ID and apply a bonus ID rather than creating a brand new item ID with the same base stats.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是最初的普通难度。此前，每个难度层级的战利品都有独立的物品编号，还有各自的战火版，类似雷电王座的设定。暴雪在 6.0 补丁中改进了设计理念，选择重复使用物品编号并附加奖励编号，而不是为相同的基础属性创建全新的物品编号。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_WAS_THE_ORIGINAL_HEROIC_DIFFICULTY_PREVIOUSLY_LOOT_DESCRIPTION = createLocalizationString({
+	readable = "This was the original Heroic difficulty. Previously, loot had unique item IDs for each...",
+	constant = "THIS_WAS_THE_ORIGINAL_HEROIC_DIFFICULTY_PREVIOUSLY_LOOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This was the original Heroic difficulty. Previously, loot had unique item IDs for each difficulty tier as well as their Warforged variants similar to how ToT was done. Blizzard changed their design philosophy for the better with Patch 6.0 and chose to reuse an item's ID and apply a bonus ID rather than creating a brand new item ID with the same base stats.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是最初的英雄难度。此前，每个难度层级的战利品都有独立的物品编号，还有各自的战火版，类似雷电王座的设定。暴雪在 6.0 补丁中改进了设计理念，选择重复使用物品编号并附加奖励编号，而不是为相同的基础属性创建全新的物品编号。",
+		-- TODO: tw = "",
+	},
+});
+
 local TOKENS = {
 	RAIDFINDER = {
 		CONQUEROR = {	-- Paladin, Priest, Warlock
@@ -172,7 +282,7 @@ end
 -- CRIEVE NOTE: TODO: These are reportedly tied to a weekly HQT. It might be worthwhile to refactor these to include that information.
 local TWISTED_TREASURES_OF_THE_VALE = i(104275, {	-- Twisted Treasures of the Vale
 	-- #if AFTER 8.0.1
-	description = "This item is awarded as a consolation prize to players who do not win loot after defeating a boss encounter in the Raid Finder mode of Siege of Orgrimmar.",
+	description = THIS_ITEM_IS_AWARDED_AS_A_CONSOLATION_PRIZE_A8A05_DESCRIPTION,
 	-- #endif
 	timeline = { ADDED_5_4_0, REMOVED_8_0_1 },
 	sym = {MOP_SYM_PETS},
@@ -195,7 +305,7 @@ local TWISTED_TREASURES_OF_THE_VALE = i(104275, {	-- Twisted Treasures of the Va
 });
 local COALESCED_TURMOIL = i(105714, {	-- Coalesced Turmoil
 	-- #if AFTER 8.0.1
-	description = "Since the introduction of Legacy Loot this bag is only obtainable if you queue up as a Level 91-100 for the intended raid. If you are 101+ then you will need to seek out each item based on their original sources. This change occurred in Patch 8.0.1",
+	description = SINCE_THE_INTRODUCTION_OF_LEGACY_LOOT_THIS_BAG_DESCRIPTION,
 	-- #endif
 	timeline = { ADDED_5_4_0, REMOVED_8_0_1 },
 	crs = {
@@ -363,7 +473,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					hqd = {
 						provider = { "n", 73715 },	-- Rivett Clutchpop <Horde Supplies> [H]
 					},
-					description = "Vendor spawns in after opening gate after the Malkorok Boss fight in Kor'kron Barracks.",
+					description = VENDOR_SPAWNS_IN_AFTER_OPENING_GATE_AFTER_THE_DESCRIPTION,
 					groups = {
 						i(23799, {	-- Schematic: Adamantite Rifle (RECIPE!)
 							isLimited = true,
@@ -1262,7 +1372,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 			-- #if NOT ANYCLASSIC
 			d(DIFFICULTY.LEGACY_RAID.FINDER, {			-- Raid Finder (Removed with Patch 6.0.2) >> Items marked "Raid Finder" after 6.0 <<
 				-- #if AFTER 6.0.2
-				description = "This was the original Raid Finder difficulty. Previously, loot had unique item IDs for each difficulty tier as well as their Warforged variants similar to how ToT was done. Blizzard changed their design philosophy for the better with Patch 6.0 and chose to reuse an item's ID and apply a bonus ID rather than creating a brand new item ID with the same base stats.",
+				description = THIS_WAS_THE_ORIGINAL_RAID_FINDER_DIFFICULTY_PREVIOUSLY_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				ignoreBonus = true,
@@ -2837,7 +2947,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 			}),
 			d(DIFFICULTY.LEGACY_RAID.MULTI.NORMAL, {	-- Normal (Removed with Patch 6.0.2) >> Items marked "Heroic" after 6.0 <<
 				-- #if AFTER 6.0.2
-				description = "This was the original Normal difficulty. Previously, loot had unique item IDs for each difficulty tier as well as their Warforged variants similar to how ToT was done. Blizzard changed their design philosophy for the better with Patch 6.0 and chose to reuse an item's ID and apply a bonus ID rather than creating a brand new item ID with the same base stats.",
+				description = THIS_WAS_THE_ORIGINAL_NORMAL_DIFFICULTY_PREVIOUSLY_LOOT_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				ignoreBonus = true,
@@ -3834,7 +3944,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 			}),
 			d(DIFFICULTY.LEGACY_RAID.MULTI.HEROIC, {	-- Heroic (Removed with Patch 6.0.2) >> Items marked "Mythic" after 6.0 <<
 				-- #if AFTER 6.0.2
-				description = "This was the original Heroic difficulty. Previously, loot had unique item IDs for each difficulty tier as well as their Warforged variants similar to how ToT was done. Blizzard changed their design philosophy for the better with Patch 6.0 and chose to reuse an item's ID and apply a bonus ID rather than creating a brand new item ID with the same base stats.",
+				description = THIS_WAS_THE_ORIGINAL_HEROIC_DIFFICULTY_PREVIOUSLY_LOOT_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_6_0_2 },
 				ignoreBonus = true,

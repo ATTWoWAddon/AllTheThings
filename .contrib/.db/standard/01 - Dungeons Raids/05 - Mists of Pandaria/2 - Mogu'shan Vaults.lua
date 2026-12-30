@@ -1,3 +1,59 @@
+-- Descriptions used by this file.
+local THIS_ITEM_IS_AWARDED_AS_A_CONSOLATION_PRIZE_DESCRIPTION = createLocalizationString({
+	readable = "This item is awarded as a consolation prize to players who do not win loot after defeat...",
+	constant = "THIS_ITEM_IS_AWARDED_AS_A_CONSOLATION_PRIZE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is awarded as a consolation prize to players who do not win loot after defeating a boss encounter in the Raid Finder mode of Mogu'shan Vaults.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是玩家在团队查找器模式的魔古山宝库中击败首领后未能赢得战利品时发放的安慰奖。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_TAKES_PLACE_IN_THE_ROOM_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "This takes place in the room of the boss Elegon. Do not clear the room until a Mogu'sha...",
+	constant = "THIS_TAKES_PLACE_IN_THE_ROOM_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This takes place in the room of the boss Elegon. Do not clear the room until a Mogu'shan Warden has given you a flight through the discs above the gap.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此场景发生在首领伊拉贡的房间内。在一名魔古山守望者让你飞过缺口上方的圆盘之前，不要清理房间。",
+		-- TODO: tw = "",
+	},
+});
+local CANINE_BATTLE_PETS_ADDED_AFTER_MOP_ARE_OFTEN_DESCRIPTION = createLocalizationString({
+	readable = "Canine Battle Pets added after MoP are often not recognised for this achievement.",
+	constant = "CANINE_BATTLE_PETS_ADDED_AFTER_MOP_ARE_OFTEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Canine Battle Pets added after MoP are often not recognised for this achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在《熊猫人之谜》之后加入的犬类战斗宠物通常不会被此成就识别。",
+		-- TODO: tw = "",
+	},
+});
+
 -----------------------------------------------------
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
@@ -137,15 +193,15 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				ignoreBonus = true,
 				groups = {
 					i(89804, {	-- Cache of Mogu Riches (Original)
-						description = "Contains 28g 50s.\n\nThis item and other consolation items like it created many riots on the WoW Forums and continued to do so until they added the updated bags in 5.2.0.",
+						description = [[~L.CONTAINS_28G_50S_THIS_ITEM_AND_OTHER_CONSOLATION_DESCRIPTION]],
 						timeline = { REMOVED_5_2_0 },
 					}),
 					i(89858, {	-- Cache of Mogu Riches (Original)
-						description = "Contains 28g 50s.\n\nThis item and other consolation items like it created many riots on the WoW Forums and continued to do so until they added the updated bags in 5.2.0.",
+						description = [[~L.CONTAINS_28G_50S_THIS_ITEM_AND_OTHER_CONSOLATION_DESCRIPTION]],
 						timeline = { REMOVED_5_2_0 },
 					}),
 					i(95618, {	-- Cache of Mogu Riches
-						description = "This item is awarded as a consolation prize to players who do not win loot after defeating a boss encounter in the Raid Finder mode of Mogu'shan Vaults.",
+						description = THIS_ITEM_IS_AWARDED_AS_A_CONSOLATION_PRIZE_DESCRIPTION,
 						timeline = { ADDED_5_2_0, REMOVED_8_0_1 },
 						sym = {MOP_SYM_PETS},
 						groups = {
@@ -316,7 +372,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 			d(DIFFICULTY.LEGACY_RAID.MULTI.NORMAL_HEROIC, {
 				n(ACHIEVEMENTS, {
 					ach(7933, {	-- And... It's Good!
-						description = "This takes place in the room of the boss Elegon. Do not clear the room until a Mogu'shan Warden has given you a flight through the discs above the gap.",
+						description = THIS_TAKES_PLACE_IN_THE_ROOM_OF_THE_DESCRIPTION,
 						cr = 64947,	-- Mogu'shan Warden
 					}),
 				}),
@@ -336,7 +392,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					},
 					groups = {
 						ach(6823, {	-- Must Love Dogs
-							description = "Canine Battle Pets added after MoP are often not recognised for this achievement.",
+							description = CANINE_BATTLE_PETS_ADDED_AFTER_MOP_ARE_OFTEN_DESCRIPTION,
 						}),
 					},
 				}),

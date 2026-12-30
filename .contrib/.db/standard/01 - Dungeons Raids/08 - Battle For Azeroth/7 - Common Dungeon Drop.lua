@@ -2,10 +2,48 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPS_FROM_ANY_FINAL_BOSSES_AT_MYTHIC_OR_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any final bosses at Mythic or Heroic",
+	constant = "DROPS_FROM_ANY_FINAL_BOSSES_AT_MYTHIC_OR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any final bosses at Mythic or Heroic",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由英雄或史诗难度的任意最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_FINAL_BOSSES_AT_MYTHIC_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any final bosses at Mythic",
+	constant = "DROPS_FROM_ANY_FINAL_BOSSES_AT_MYTHIC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any final bosses at Mythic",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由史诗难度的任意最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	n(COMMON_DUNGEON_DROPS, {
 		i(162460, {	-- Hydrocore
-			description = "Drops from any final bosses at Mythic or Heroic",
+			description = DROPS_FROM_ANY_FINAL_BOSSES_AT_MYTHIC_OR_DESCRIPTION,
 			timeline = { ADDED_8_0_1_LAUNCH, REMOVED_8_1_0 },
 			crs = {
 				122968,	-- Yazma
@@ -22,7 +60,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			},
 		}),
 		i(162520, {	-- Recipe: Mystical Cauldron [Rank 2] (RECIPE!)
-			description = "Drops from any final bosses at Mythic",
+			description = DROPS_FROM_ANY_FINAL_BOSSES_AT_MYTHIC_DESCRIPTION,
 			crs = {
 				122968,	-- Yazma
 				126983,	-- Harlan Sweete
@@ -43,7 +81,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			},
 		}),
 		i(165948, {	-- Tidalcore
-			description = "Drops from any final bosses at Mythic or Heroic",
+			description = DROPS_FROM_ANY_FINAL_BOSSES_AT_MYTHIC_OR_DESCRIPTION,
 			timeline = { ADDED_8_1_0 },
 			crs = {
 				122968,	-- Yazma

@@ -3,6 +3,81 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local ONCE_YOU_DEFEAT_XAVIUS_THESE_WILL_SPAWN_IN_DESCRIPTION = createLocalizationString({
+	readable = "Once you defeat Xavius these will spawn in the area after him.",
+	constant = "ONCE_YOU_DEFEAT_XAVIUS_THESE_WILL_SPAWN_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you defeat Xavius these will spawn in the area after him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败萨维斯后，这些会在其后的区域刷新。",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_07870_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to Cenarius on Normal difficulty e...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_07870_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to Cenarius on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战普通难度的塞纳留斯。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_85226_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to Cenarius on Heroic difficulty e...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_85226_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to Cenarius on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战英雄难度的塞纳留斯。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_70DC9_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to Cenarius on Mythic difficulty e...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_70DC9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to Cenarius on Mythic difficulty each week.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战史诗难度的塞纳留斯。",
+		-- TODO: tw = "",
+	},
+});
+
 local NYTHENDRA = 1703;
 local ELERETHE = 1744;
 local ILGYNOTH = 1738;
@@ -228,7 +303,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			petbattle(filter(BATTLE_PETS, {
 				pet(1722, {	-- Dream Whelpling (PET!)
-					description = "Once you defeat Xavius these will spawn in the area after him."
+					description = ONCE_YOU_DEFEAT_XAVIUS_THESE_WILL_SPAWN_IN_DESCRIPTION
 				}),
 			})),
 			Difficulty(DIFFICULTY.RAID.MULTI.ALL).AddGroups({
@@ -348,7 +423,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				ZoneDrops({}),
 				n(QUESTS, {
 					q(44283, {	-- The Emerald Nightmare: Piercing the Veil (Normal)
-						description = "Finishing this quest will grant you immediate access to Cenarius on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_07870_DESCRIPTION,
 						altQuests = {
 							44284,	-- The Emerald Nightmare: Piercing the Veil (Heroic)
 							44285,	-- The Emerald Nightmare: Piercing the Veil (Mythic)
@@ -383,7 +458,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				ZoneDrops({}),
 				n(QUESTS, {
 					q(44284, {	-- The Emerald Nightmare: Piercing the Veil [Heroic]
-						description = "Finishing this quest will grant you immediate access to Cenarius on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_85226_DESCRIPTION,
 						altQuests = { 44285 },	-- The Emerald Nightmare: Piercing the Veil (Mythic)
 						qg = 106482,	-- Malfurion Stormrage
 						groups = {
@@ -410,7 +485,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				ZoneDrops({}),
 				n(QUESTS, {
 					q(44285, {	-- The Emerald Nightmare: Piercing the Veil [Mythic]
-						description = "Finishing this quest will grant you immediate access to Cenarius on Mythic difficulty each week.\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_70DC9_DESCRIPTION,
 						qg = 106482,	-- Malfurion Stormrage
 						groups = {
 							objective(1, {	-- 0/4 Essence of Clarity

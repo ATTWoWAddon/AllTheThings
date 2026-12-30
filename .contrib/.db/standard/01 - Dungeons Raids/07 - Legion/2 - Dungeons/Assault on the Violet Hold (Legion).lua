@@ -2,9 +2,29 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_BOSSES_ARE_RANDOM_ON_ALL_DIFFICULTIES_EXCEPT_DESCRIPTION = createLocalizationString({
+	readable = "The bosses are random on all difficulties except Mythic.",
+	constant = "THE_BOSSES_ARE_RANDOM_ON_ALL_DIFFICULTIES_EXCEPT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The bosses are random on all difficulties except Mythic.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "除史诗难度外，所有难度的首领都是随机出现的。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 	inst(777, {	-- Assault on Violet Hold (Legion)
-		description = "The bosses are random on all difficulties except Mythic.",
+		description = THE_BOSSES_ARE_RANDOM_ON_ALL_DIFFICULTIES_EXCEPT_DESCRIPTION,
 		mapID = 732,
 		coord = { 66.2, 68.3, LEGION_DALARAN },
 		lvl = 105,

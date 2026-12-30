@@ -3,6 +3,45 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local THIS_RARE_HAS_A_CHANCE_TO_SPAWN_WHILE_DESCRIPTION = createLocalizationString({
+	readable = "This rare has a chance to spawn while using the Trinket, Treacherous Transmitter, in an...",
+	constant = "THIS_RARE_HAS_A_CHANCE_TO_SPAWN_WHILE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This rare has a chance to spawn while using the Trinket, Treacherous Transmitter, in any outdoor Khaz Algar zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在卡兹阿加的任意户外区域使用饰品“奸诈的传送器”时，有几率生成此稀有怪物。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RARE_HAS_A_CHANCE_TO_SPAWN_WHILE_32A78_DESCRIPTION = createLocalizationString({
+	readable = "This rare has a chance to spawn while using the Trinket, Treacherous Transmitter, in an...",
+	constant = "THIS_RARE_HAS_A_CHANCE_TO_SPAWN_WHILE_32A78_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This rare has a chance to spawn while using the Trinket, Treacherous Transmitter, in any outdoor zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在任意户外区域使用饰品“奸诈的传送器”时，有几率生成此稀有怪物。",
+		-- TODO: tw = "",
+	},
+});
+
 local ULGRAX = 2607;
 local BLOODBOUND_HORROR = 2611;
 local SIKRAN = 2599;
@@ -276,7 +315,7 @@ InstanceHelper.UpgradeMapping = {
 -- The upgrade track must sit on the Catalyst object itself: the runtime lookup selects by catalystID, finds the node carrying the matching trackID, then pops its Class headers.
 local TheCatalyst = function(upgradeTrackID, groups)
 	return o(456208, {	-- The Catalyst
-		description = "This allows converting certain pieces of gear into Tier items for your Class.\n\nMake sure to equip your item first before converting it.",
+		description = [[~L.THIS_ALLOWS_CONVERTING_CERTAIN_PIECES_OF_GEAR_INTO_DESCRIPTION]],
 		coord = { 50.0, 54.2, DORNOGAL },
 		modelScale = 4,
 		catalystID = 8,	-- ItemBonus.Value_0 TWW:S1
@@ -444,11 +483,10 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 			})),
 			n(SPECIAL, {
 				n(228081, {	-- Ethereum Void Reaper
-					description =
 					-- #if BEFORE 11.0.7
-					"This rare has a chance to spawn while using the Trinket, Treacherous Transmitter, in any outdoor Khaz Algar zone.",
+					description = THIS_RARE_HAS_A_CHANCE_TO_SPAWN_WHILE_DESCRIPTION,
 					-- #else
-					"This rare has a chance to spawn while using the Trinket, Treacherous Transmitter, in any outdoor zone.",
+					description = THIS_RARE_HAS_A_CHANCE_TO_SPAWN_WHILE_32A78_DESCRIPTION,
 					-- #endif
 					crs = { 228078 },	-- Ethereum Void Reaper (Unsure which ID or both //Braghe)
 					provider = { "i", 221023 },	-- Treacherous Transmitter

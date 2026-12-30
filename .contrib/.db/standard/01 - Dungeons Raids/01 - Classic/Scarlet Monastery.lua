@@ -2,6 +2,44 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local UNLOCKED_VIA_THE_SCARLET_KEY_FROM_THE_LOOT_DESCRIPTION = createLocalizationString({
+	readable = "Unlocked via 'The Scarlet Key' from the Loot-Filled Pumpkin during Hallow's End, or bou...",
+	constant = "UNLOCKED_VIA_THE_SCARLET_KEY_FROM_THE_LOOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Unlocked via 'The Scarlet Key' from the Loot-Filled Pumpkin during Hallow's End, or bought from the Auction House.\n\nInteract with the keychain at the top of the stairs to get The Scarlet Key buff, which opens up all four old wings. This unlock is account-wide.\n\nFrom left to right: Graveyard, Monastery, Armory, Library.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在万圣节期间通过“塞满战利品的南瓜”获得血色钥匙，或在拍卖行购买，即可解锁。\n\n与楼梯顶端的钥匙链互动，获得血色钥匙增益效果，它会打开全部四个旧区域。此解锁为账号共享。\n\n从左到右依次为：墓地、修道院、军械库、图书馆。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_THE_CHEST_AFTER_KILLING_ARCANIST_DOAN_CDA91_DESCRIPTION = createLocalizationString({
+	readable = "Found in the chest after killing Arcanist Doan. Can be looted once per week per account.",
+	constant = "FOUND_IN_THE_CHEST_AFTER_KILLING_ARCANIST_DOAN_CDA91_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in the chest after killing Arcanist Doan. Can be looted once per week per account.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀奥法师杜安后，在箱子里找到。每个账号每周可拾取一次。",
+		-- TODO: tw = "",
+	},
+});
+
 local SCARLET_MONASTERY_GRAVEYARD_HEADER = createHeader({
 	readable = "Graveyard",
 	icon = 133730,
@@ -104,7 +142,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 		groups = {
 			-- #if AFTER 10.1.7
 			header(HEADERS.Spell, 419654, {	-- Scarlet Monastery of Old
-				description = "Unlocked via 'The Scarlet Key' from the Loot-Filled Pumpkin during Hallow's End, or bought from the Auction House.\n\nInteract with the keychain at the top of the stairs to get The Scarlet Key buff, which opens up all four old wings. This unlock is account-wide.\n\nFrom left to right: Graveyard, Monastery, Armory, Library.",
+				description = UNLOCKED_VIA_THE_SCARLET_KEY_FROM_THE_LOOT_DESCRIPTION,
 				groups = {
 				-- #endif
 					n(SCARLET_MONASTERY_GRAVEYARD_HEADER, {
@@ -233,7 +271,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 												{ "i", 5535 },	-- Compendium of the Fallen
 												{ "o", 19283 },	-- Compendium of the Fallen
 											},
-											description = "On one of the shelves on the left as you enter the final hallway leading to Doan.",
+											description = [[~L.ON_ONE_OF_THE_SHELVES_ON_THE_LEFT_DESCRIPTION]],
 										}),
 									},
 								}),
@@ -249,7 +287,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 												{ "i", 5535 },	-- Compendium of the Fallen
 												{ "o", 19283 },	-- Compendium of the Fallen
 											},
-											description = "On one of the shelves on the left as you enter the final hallway leading to Doan.",
+											description = [[~L.ON_ONE_OF_THE_SHELVES_ON_THE_LEFT_DESCRIPTION]],
 										}),
 										i(17508),	-- Forcestone Buckler
 										i(7749),	-- Omega Orb
@@ -276,7 +314,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 												{ "i", 5536 },	-- Mythology of the Titans
 												{ "o", 19284 },	-- Mythology of the Titans
 											},
-											description = "In the hallway with the benches immediately to your left upon entering it.",
+											description = [[~L.IN_THE_HALLWAY_WITH_THE_BENCHES_IMMEDIATELY_TO_DESCRIPTION]],
 										}),
 										i(7746),	-- Explorers' League Commendation
 									},
@@ -326,7 +364,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 												{ "i", 5861 },	-- Beginnings of the Undead Threat
 												{ "o", 20726 },	-- Beginnings of the Undead Threat
 											},
-											description = "In the first cooridor with books, there are 2 pocket rooms, the first pocket room has a table with 2 clickable books on it.\n\nOne of them is a container.",
+											description = [[~L.IN_THE_FIRST_COORIDOR_WITH_BOOKS_THERE_ARE_DESCRIPTION]],
 										}),
 									},
 								}),
@@ -381,11 +419,11 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								o(103821, {	-- Doan's Strongbox
 									groups = {
 										i(7146, {	-- The Scarlet Key
-											description = "Found in the chest after killing Arcanist Doan.",
+											description = [[~L.FOUND_IN_THE_CHEST_AFTER_KILLING_ARCANIST_DOAN_DESCRIPTION]],
 											timeline = { REMOVED_4_0_3 },
 										}),
 										i(208485, {	-- The Scarlet Key
-											description = "Found in the chest after killing Arcanist Doan. Can be looted once per week per account.",
+											description = FOUND_IN_THE_CHEST_AFTER_KILLING_ARCANIST_DOAN_CDA91_DESCRIPTION,
 											timeline = { ADDED_10_1_7 },
 										}),
 									},

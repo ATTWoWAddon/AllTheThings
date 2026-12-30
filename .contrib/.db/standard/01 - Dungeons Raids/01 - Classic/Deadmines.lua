@@ -2,6 +2,116 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local STEP_MUST_BE_PLAYING_A_ROGUE_IN_OUTLAW_DESCRIPTION = createLocalizationString({
+	readable = "STEP 1: Must be playing a Rogue in Outlaw Specialization, and you must have a Green Win...",
+	constant = "STEP_MUST_BE_PLAYING_A_ROGUE_IN_OUTLAW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cff3399ffSTEP 1:|r Must be playing a Rogue in Outlaw Specialization, and you must have a Green Wing Macaw pet.\n|cff3399ffSTEP 2:|r Go to Ironclad Cove, near the end of the dungeon (the area with the dock and ship).\n|cff3399ffSTEP 3:|r Locate the Ghostly Parrot (36.5, 17.0).\n|cff3399ffSTEP 4:|r Summon your Green Wing Macaw. An Extra Action Button will appear, allowing you to grapple up the wall.\n|cff3399ffSTEP 5:|r Accept the quest and kill pirates to collect 100 bandanas.\n|cff3399ffSTEP 6:|r Repeat the process to get back to the questgiver to turn it in.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cff3399ff步骤 1：|r 必须以狂徒专精的潜行者进行游戏，并且你必须拥有一只绿翼金刚鹦鹉宠物。\n|cff3399ff步骤 2：|r 前往铁甲湾，位于副本尽头附近（有码头和船只的区域）。\n|cff3399ff步骤 3：|r 找到幽灵鹦鹉（36.5, 17.0）。\n|cff3399ff步骤 4：|r 召唤你的绿翼金刚鹦鹉。会出现一个额外动作按钮，让你可以攀壁上墙。\n|cff3399ff步骤 5：|r 接受任务并击杀海盗以收集 100 条头巾。\n|cff3399ff步骤 6：|r 重复上述过程，回到任务发布者处交任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ITEM_DROPS_FROM_BLOOD_WIZARDS_OR_DEFIAS_DESCRIPTION = createLocalizationString({
+	readable = "The item drops from Blood Wizards or Defias Pirates which are located on the boat near...",
+	constant = "THE_ITEM_DROPS_FROM_BLOOD_WIZARDS_OR_DEFIAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The item drops from Blood Wizards or Defias Pirates which are located on the boat near the end of the dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品由血巫师或迪菲亚海盗掉落，它们位于副本尽头附近的船上。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ITEM_DROPS_FROM_DEFIAS_PIRATES_WHICH_ARE_DESCRIPTION = createLocalizationString({
+	readable = "The item drops from Defias Pirates which are located on the boat near the end of the du...",
+	constant = "THE_ITEM_DROPS_FROM_DEFIAS_PIRATES_WHICH_ARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The item drops from Defias Pirates which are located on the boat near the end of the dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品由迪菲亚海盗掉落，它们位于副本尽头附近的船上。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_GOBLIN_ENGINEERS_AROUND_2ND_BOSS_OR_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Goblin Engineer's around 2nd Boss or Goblin Overseer's around last Boss.",
+	constant = "DROPS_FROM_GOBLIN_ENGINEERS_AROUND_2ND_BOSS_OR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Goblin Engineer's around 2nd Boss or Goblin Overseer's around last Boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由第 2 个首领附近的地精工程师或最终首领附近的地精监工掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ITEM_DROPS_FROM_GOBLINS_BETWEEN_1ST_AND_DESCRIPTION = createLocalizationString({
+	readable = "The item drops from Goblins between 1st and 2nd boss.",
+	constant = "THE_ITEM_DROPS_FROM_GOBLINS_BETWEEN_1ST_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The item drops from Goblins between 1st and 2nd boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品由第 1 个和第 2 个首领之间的地精掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ITEM_DROPS_FROM_GOBLINS_OR_OAFS_LACKEY_DESCRIPTION = createLocalizationString({
+	readable = "The item drops from Goblins or Oaf's Lackey between 1st and 2nd boss.",
+	constant = "THE_ITEM_DROPS_FROM_GOBLINS_OR_OAFS_LACKEY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The item drops from Goblins or Oaf's Lackey between 1st and 2nd boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品由第1个和第2个首领之间的地精或蠢汉的跟班掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 	-- #if BEFORE MOP
 	lore = "Once the greatest gold production center in the human lands, the Dead Mines were abandoned when the Horde razed Stormwind city during the First War. Now the Defias Brotherhood has taken up residence and turned the dark tunnels into their private sanctum. It is rumored that the thieves have conscripted the clever goblins to help them build something terrible at the bottom of the mines - but what that may be is still uncertain. Rumor has it that the way into the Deadmines lies through the quiet, unassuming village of Moonbrook.",
@@ -46,7 +156,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			q(44930, {	-- Deadmines: Sea'in Red
-				description = "|cff3399ffSTEP 1:|r Must be playing a Rogue in Outlaw Specialization, and you must have a Green Wing Macaw pet.\n|cff3399ffSTEP 2:|r Go to Ironclad Cove, near the end of the dungeon (the area with the dock and ship).\n|cff3399ffSTEP 3:|r Locate the Ghostly Parrot (36.5, 17.0).\n|cff3399ffSTEP 4:|r Summon your Green Wing Macaw. An Extra Action Button will appear, allowing you to grapple up the wall.\n|cff3399ffSTEP 5:|r Accept the quest and kill pirates to collect 100 bandanas.\n|cff3399ffSTEP 6:|r Repeat the process to get back to the questgiver to turn it in.",
+				description = STEP_MUST_BE_PLAYING_A_ROGUE_IN_OUTLAW_DESCRIPTION,
 				qg = 115818,	-- Captain Bramblebeard
 				timeline = { ADDED_7_1_0 },
 				classes = { ROGUE },
@@ -131,7 +241,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				groups = {
 					objective(1, {	-- 0/10 Red Silk Bandana
 						provider = { "i", 915 },	-- Red Silk Bandana
-						description = "Can also drop from any Defias mob in the Deadmines.",
+						description = [[~L.CAN_ALSO_DROP_FROM_ANY_DEFIAS_MOB_IN_DESCRIPTION]],
 						crs = {
 							619,	-- Defias Conjurer
 							824,	-- Defias Digger
@@ -240,7 +350,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			q(373, {	-- The Unsent Letter
-				description = "Drops from VanCleef. Deliver it to Baros Alexston in Stormwind City.",
+				description = [[~L.DROPS_FROM_VANCLEEF_DELIVER_IT_TO_BAROS_ALEXSTON_DESCRIPTION]],
 				providers = {
 					{ "i", 2874 },	-- An Unsent Letter
 					{ "n", 1646 },	-- Baros Alexston <City Architect>
@@ -293,7 +403,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 		}),
 		n(RARES, {
 			n(596, {	-- Brainwashed Noble
-				description = "Located in the cavern before the instance.",
+				description = [[~L.LOCATED_IN_THE_CAVERN_BEFORE_THE_INSTANCE_DESCRIPTION]],
 				coords = {
 					-- #if BEFORE CATA
 					{ 44.0, 78.3, WESTFALL },
@@ -316,7 +426,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			n(626, {	-- Foreman Thistlenettle
-				description = "Located in the cavern before the instance.",
+				description = [[~L.LOCATED_IN_THE_CAVERN_BEFORE_THE_INSTANCE_DESCRIPTION]],
 				coords = {
 					-- #if BEFORE CATA
 					{ 42.2, 82.6, WESTFALL },
@@ -332,7 +442,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				},
 			}),
 			n(599, {	-- Marisa du'Paige
-				description = "Located in the cavern before the instance.",
+				description = [[~L.LOCATED_IN_THE_CAVERN_BEFORE_THE_INSTANCE_DESCRIPTION]],
 				coords = {
 					-- #if BEFORE CATA
 					{ 42.2, 79.9, WESTFALL },
@@ -407,7 +517,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			}),
 			i(1928, {	-- Defias Mage Staff
 				-- #if AFTER 10.1.7
-				description = "The item drops from Blood Wizards or Defias Pirates which are located on the boat near the end of the dungeon.",
+				description = THE_ITEM_DROPS_FROM_BLOOD_WIZARDS_OR_DEFIAS_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
 				crs = {
@@ -421,7 +531,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			}),
 			i(1925, {	-- Defias Rapier
 				-- #if AFTER 10.1.7
-				description = "The item drops from Defias Pirates which are located on the boat near the end of the dungeon.",
+				description = THE_ITEM_DROPS_FROM_DEFIAS_PIRATES_WHICH_ARE_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
 				crs = {
@@ -434,7 +544,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			}),
 			i(1943, {	-- Goblin Mail Leggings
 				-- #if AFTER 10.1.7
-				description = "Drops from Goblin Engineer's around 2nd Boss or Goblin Overseer's around last Boss.",
+				description = DROPS_FROM_GOBLIN_ENGINEERS_AROUND_2ND_BOSS_OR_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
 				crs = {
@@ -448,7 +558,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			}),
 			i(1936, {	-- Goblin Screwdriver
 				-- #if AFTER 10.1.7
-				description = "The item drops from Goblins between 1st and 2nd boss.",
+				description = THE_ITEM_DROPS_FROM_GOBLINS_BETWEEN_1ST_AND_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
 				crs = {
@@ -461,7 +571,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			}),
 			i(1944, {	-- Metalworking Gloves
 				-- #if AFTER 10.1.7
-				description = "The item drops from Goblins between 1st and 2nd boss.",
+				description = THE_ITEM_DROPS_FROM_GOBLINS_BETWEEN_1ST_AND_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
 				crs = {
@@ -481,7 +591,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			}),
 			i(8492, {	-- Green Wing Macaw (PET!)
 				-- #if AFTER 4.0.3
-				description = "The item drops from Defias Pirates which are located on the boat near the end of the dungeon.",
+				description = THE_ITEM_DROPS_FROM_DEFIAS_PIRATES_WHICH_ARE_DESCRIPTION,
 				-- #endif
 				crs = {
 					-- #if AFTER 4.0.3
@@ -496,7 +606,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			}),
 			i(7997, {	-- Red Defias Mask
 				-- #if BEFORE CATA
-				description = "Can drop in Westfall and The Deadmines. Rogues typically keep this mask for appearance sets.",
+				description = [[~L.CAN_DROP_IN_WESTFALL_AND_THE_DEADMINES_ROGUES_DESCRIPTION]],
 				-- #endif
 			}),
 			i(915),	-- Red Silk Bandana
@@ -557,7 +667,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 			}),
 			i(1945, {	-- Woodworking Gloves
 				-- #if AFTER 10.1.7
-				description = "The item drops from Goblins or Oaf's Lackey between 1st and 2nd boss.",
+				description = THE_ITEM_DROPS_FROM_GOBLINS_OR_OAFS_LACKEY_DESCRIPTION,
 				-- #endif
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },
 				crs = {
@@ -587,7 +697,7 @@ DEADMINES_INSTANCE = inst(63, {	-- Deadmines
 				groups = {
 					i(5187, {	-- Rhahk'Zor's Hammer [Classic] / Foe Reaper [TBC+]
 						-- #if BEFORE TBC
-						description = "This item was redesigned to a rare quality item called 'Foe Reaper' in Patch 2.3, so if you are making a twink, you may want to keep this item despite it being lower quality now.",
+						description = [[~L.THIS_ITEM_WAS_REDESIGNED_TO_A_RARE_QUALITY_DESCRIPTION]],
 						-- #endif
 					}),
 					i( 872),	-- Rockslicer

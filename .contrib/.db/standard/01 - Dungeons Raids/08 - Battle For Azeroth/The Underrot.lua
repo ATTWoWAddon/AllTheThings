@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPS_FROM_TROLLS_BEFORE_THE_FIRST_BOSS_RUNS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Trolls before the first Boss. 2-3 Runs is enough for 50 Miasma.",
+	constant = "DROPS_FROM_TROLLS_BEFORE_THE_FIRST_BOSS_RUNS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Trolls before the first Boss.\n2-3 Runs is enough for 50 Miasma.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由第一个首领前的巨魔掉落。\n2-3 次即可获得 50 个瘴气。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 	inst(1022, {	-- The Underrot
 		coord = { 51.6, 65.3, NAZMIR },
@@ -45,7 +65,7 @@ root(ROOTS.Instances, expansion(EXPANSION.BFA, {
 			d(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS, {
 				n(ZONE_DROPS, {
 					i(168142, {	-- Coagulated Miasma
-						description = "Drops from Trolls before the first Boss.\n2-3 Runs is enough for 50 Miasma.",
+						description = DROPS_FROM_TROLLS_BEFORE_THE_FIRST_BOSS_RUNS_DESCRIPTION,
 						sourceQuest = 49882,	-- A Test of Quills (might require actually learning Recipe 256301)
 					}),
 				}),

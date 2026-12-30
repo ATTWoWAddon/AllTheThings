@@ -2,35 +2,109 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPS_IN_M_DESCRIPTION = createLocalizationString({
+	readable = "Drops in M+ 11-15",
+	constant = "DROPS_IN_M_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops in M+ 11-15",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在史诗钥石 11-15 层掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_IN_M_EA254_DESCRIPTION = createLocalizationString({
+	readable = "Drops in M+ 16+",
+	constant = "DROPS_IN_M_EA254_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops in M+ 16+",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在史诗钥石 16+ 层掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_IN_M_1F4A2_DESCRIPTION = createLocalizationString({
+	readable = "Drops in M+ 0-5",
+	constant = "DROPS_IN_M_1F4A2_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops in M+ 0-5",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在史诗钥石 0-5 层掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_IN_M_78D0A_DESCRIPTION = createLocalizationString({
+	readable = "Drops in M+ 6-10",
+	constant = "DROPS_IN_M_78D0A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops in M+ 6-10",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在史诗钥石 6-10 层掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	n(MYTHIC_PLUS, {
 		i(201471),	-- Story of a Spectacular Victory
 		i(200686, {	-- Primal Focus
 			-- #if BEFORE 10.1
-			description = "Drops in M+ 11-15",
+			description = DROPS_IN_M_DESCRIPTION,
 			-- #endif
 			timeline = { ADDED_10_0_2_LAUNCH, REMOVED_10_1_0 },
 		}),
 		i(190455, {	-- Concentrated Primal Focus
 			-- #if BEFORE 10.1
-			description = "Drops in M+ 16+",
+			description = DROPS_IN_M_EA254_DESCRIPTION,
 			-- #endif
 			timeline = { ADDED_10_0_2_LAUNCH, REMOVED_10_1_0 },
 		}),
 		i(204075, {	-- Whelpling's Shadowflame Crest Fragment
-			description = "Drops in M+ 0-5",
+			description = DROPS_IN_M_1F4A2_DESCRIPTION,
 			timeline = { ADDED_10_1_0, REMOVED_10_2_0 },
 		}),
 		i(204076, {	-- Drake's Shadowflame Crest Fragment
-			description = "Drops in M+ 6-10",
+			description = DROPS_IN_M_78D0A_DESCRIPTION,
 			timeline = { ADDED_10_1_0, REMOVED_10_2_0 },
 		}),
 		i(204077, {	-- Wyrm's Shadowflame Crest Fragment
-			description = "Drops in M+ 11-15",
+			description = DROPS_IN_M_DESCRIPTION,
 			timeline = { ADDED_10_1_0, REMOVED_10_2_0 },
 		}),
 		i(204078, {	-- Aspect's Shadowflame Crest Fragment
-			description = "Drops in M+ 16+",
+			description = DROPS_IN_M_EA254_DESCRIPTION,
 			timeline = { ADDED_10_1_0, REMOVED_10_2_0 },
 		}),
 		currency(WHELPLINGS_DREAMING_CREST, {

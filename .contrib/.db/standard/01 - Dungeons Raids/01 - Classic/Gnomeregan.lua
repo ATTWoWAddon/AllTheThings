@@ -2,8 +2,100 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_IS_LOCATED_IN_THE_DORMITORY_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "This is located in the Dormitory, in the top-left cubby hole of the sloped southern wall.",
+	constant = "THIS_IS_LOCATED_IN_THE_DORMITORY_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is located in the Dormitory, in the top-left cubby hole of the sloped southern wall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "它位于宿舍内，在倾斜的南墙左上方的壁龛里。",
+		-- TODO: tw = "",
+	},
+});
+local HORDE_PLAYERS_CAN_ACCESS_GNOMEREGAN_FROM_THE_TELEPORTER_DESCRIPTION = createLocalizationString({
+	readable = "Horde players can access Gnomeregan from the teleporter in Grom'gol Base Camp, Northern...",
+	constant = "HORDE_PLAYERS_CAN_ACCESS_GNOMEREGAN_FROM_THE_TELEPORTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Horde players can access Gnomeregan from the teleporter in Grom'gol Base Camp, Northern Stranglethorn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "部落玩家可以通过北荆棘谷格罗姆高营地的传送器进入诺莫瑞根。",
+		-- TODO: tw = "",
+	},
+});
+local KERNOBEE_WAS_THE_QUEST_GIVER_OF_THE_NOW_DESCRIPTION = createLocalizationString({
+	readable = "Kernobee was the quest giver of the now removed quest 'A Fine Mess', and remains abando...",
+	constant = "KERNOBEE_WAS_THE_QUEST_GIVER_OF_THE_NOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kernobee was the quest giver of the now removed quest 'A Fine Mess', and remains abandoned on the ground without any purpose.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "克诺比曾是现已移除的任务《一团糟》的任务给予者，如今仍被遗弃在地上，没有任何用途。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_KEY_NO_LONGER_HAS_ANY_PRACTICAL_USE_036F9_DESCRIPTION = createLocalizationString({
+	readable = "This key no longer has any practical use, and disappears from the inventory like a conj...",
+	constant = "THIS_KEY_NO_LONGER_HAS_ANY_PRACTICAL_USE_036F9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This key no longer has any practical use, and disappears from the inventory like a conjured item. Entering through the Workshop entrance will zone you into the main entrance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这把钥匙已不再有任何实际用途，并且会像召唤物品一样从背包中消失。从车间入口进入会被传送到正门入口。",
+		-- TODO: tw = "",
+	},
+});
+local STEP_KILL_THE_LAST_BOSS_IN_GNOMEREGAN_STEP_DESCRIPTION = createLocalizationString({
+	readable = "STEP 1: Kill the last boss in Gnomeregan. STEP 2: Go to the back of the pillar on the l...",
+	constant = "STEP_KILL_THE_LAST_BOSS_IN_GNOMEREGAN_STEP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cff3399ffSTEP 1:|r Kill the last boss in Gnomeregan.\n|cff3399ffSTEP 2:|r Go to the back of the pillar on the left side of the room's entrance, and press the small button.\n|cff3399ffSTEP 3:|r Endgineer Omegaplugg will spawn, and his health scales to max level.\n|cff3399ffSTEP 4:|r To stop the bombs from spawning, you must disable the conduits in the room by pressing all the large red buttons in a counterclockwise format. (This is the first conduit on the right as you enter the room.)\n|cff3399ffSTEP 5:|r Kill the boss, and all players can loot the toy. Good luck, have fun!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cff3399ff第1步：|r 击杀诺莫瑞根的最后一名首领。\n|cff3399ff第2步：|r 走到房间入口左侧柱子的背面，按下小按钮。\n|cff3399ff第3步：|r 工程师欧米加普格将会出现，他的生命值会随等级上限提升。\n|cff3399ff第4步：|r 要阻止炸弹不断刷新，你必须按逆时针顺序按下房间内所有大型红色按钮，以关闭房间内的导管。（进入房间后，右侧第一个就是第一处导管。）\n|cff3399ff第5步：|r 击杀该首领后，所有玩家都可以拾取这个玩具。祝你好运，玩得开心！",
+		-- TODO: tw = "",
+	},
+});
+
 local MATRIX_PUNCHOGRAPH_A = o(142345, {	-- Matrix Punchograph 3005-A
-	description = "This is located outside of the instance just to the north of both the elevator or the transporter.",
+	description = [[~L.THIS_IS_LOCATED_OUTSIDE_OF_THE_INSTANCE_JUST_DESCRIPTION]],
 	timeline = { REMOVED_5_0_4 },	-- guessed from WH comments
 	cost = { { "i", 9279, 1 } },	-- White Punch Card
 	groups = {
@@ -11,35 +103,35 @@ local MATRIX_PUNCHOGRAPH_A = o(142345, {	-- Matrix Punchograph 3005-A
 	},
 });
 local MATRIX_PUNCHOGRAPH_B = o(142475, {	-- Matrix Punchograph 3005-B
-	description = "This is located in the bottom of the Dormitories.",
+	description = [[~L.THIS_IS_LOCATED_IN_THE_BOTTOM_OF_THE_DESCRIPTION]],
 	cost = { { "i", 9280, 1 } },	-- Yellow Punch Card
 	groups = {
 		i(9282),	-- Blue Punch Card
 		i(14639, {	-- Schematic: Minor Recombobulator (RECIPE!)
-			description = "If you are an Engineer, you will also get these plans by turning in the Yellow Punch Card.",
+			description = [[~L.IF_YOU_ARE_AN_ENGINEER_YOU_WILL_ALSO_DESCRIPTION]],
 		}),
 	},
 });
 local MATRIX_PUNCHOGRAPH_C = o(142476, {	-- Matrix Punchograph 3005-C
-	description = "This is located at the bottom of the platform in the Engineering Labs.",
+	description = [[~L.THIS_IS_LOCATED_AT_THE_BOTTOM_OF_THE_DESCRIPTION]],
 	cost = { { "i", 9282, 1 } },	-- Blue Punch Card
 	groups = {
 		i(9281),	-- Red Punch Card
 	},
 });
 local MATRIX_PUNCHOGRAPH_D = o(142696, {	-- Matrix Punchograph 3005-D
-	description = "This is located in the Workshop below Crowd Pummeler.",
+	description = [[~L.THIS_IS_LOCATED_IN_THE_WORKSHOP_BELOW_CROWD_DESCRIPTION]],
 	cost = { { "i", 9281, 1 } },	-- Red Punch Card
 	groups = {
 		i(9316),	-- Prismatic Punch Card
 		i(4413, {	-- Schematic: Discombobulator Ray (RECIPE!)
-			description = "If you are an Engineer and have a 'Security DELTA Access Card', you will also get these plans when you turn in your Red Punch Card.",
+			description = [[~L.IF_YOU_ARE_AN_ENGINEER_AND_HAVE_A_DESCRIPTION]],
 			provider = { "i", 9327 },	-- Security DELTA Data Access Card
 		}),
 	},
 });
 local MATRIX_PUNCHOGRAPH_E = o(251048, {	-- Matrix Punchograph 3005-E
-	description = "This is located in the Dormitory, in the top-left cubby hole of the sloped southern wall.",
+	description = THIS_IS_LOCATED_IN_THE_DORMITORY_IN_THE_DESCRIPTION,
 	timeline = { ADDED_7_0_3 },
 	cost = { { "i", 9316, 1 } },	-- Prismatic Punch Card
 	groups = {
@@ -56,7 +148,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 		lore = "Located in Dun Morogh, the technological wonder known as Gnomeregan has been the gnomes' capital city for generations. Recently, a hostile race of mutant troggs infested several regions of Dun Morogh - including the great gnome city. In a desperate attempt to destroy the invading troggs, High Tinker Mekkatorque ordered the emergency venting of the city's radioactive waste tanks. Several gnomes sought shelter from the airborne pollutants as they waited for the troggs to die or flee. Unfortunately, though the troggs became irradiated from the toxic assault - their siege continued, unabated. Those gnomes who were not killed by noxious seepage were forced to flee, seeking refuge in the nearby dwarven city of Ironforge. There, High Tinker Mekkatorque set out to enlist brave souls to help his people reclaim their beloved city.\n\nIt is rumored that Mekkatorque's once-trusted advisor, Mekgineer Thermaplug, betrayed his people by allowing the invasion to happen. Now, his sanity shattered, Thermaplug remains in Gnomeregan - furthering his dark schemes and acting as the city's new techno-overlord.",
 		-- #endif
 		-- #if AFTER 4.0.6
-		description = "Horde players can access Gnomeregan from the teleporter in Grom'gol Base Camp, Northern Stranglethorn.",	-- The teleporter was removed from Booty Bay with 4.0.3, and returned to the game with 4.0.6.
+		description = HORDE_PLAYERS_CAN_ACCESS_GNOMEREGAN_FROM_THE_TELEPORTER_DESCRIPTION,	-- The teleporter was removed from Booty Bay with 4.0.3, and returned to the game with 4.0.6.
 		-- #endif
 		-- #if BEFORE CATA
 		zoneTextAreaID = 133,	-- Gnomeregan
@@ -193,7 +285,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				i(9309, {	-- Robo-mechanical Guts
-					description = "These can drop from any mechanical unit in Gnomeregan.",
+					description = [[~L.THESE_CAN_DROP_FROM_ANY_MECHANICAL_UNIT_IN_DESCRIPTION]],
 					races = ALLIANCE_ONLY,
 				}),
 				-- #if AFTER 3.1.0
@@ -247,7 +339,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					},
 				}),
 				i(9279, {	-- White Punch Card
-					description = "This can be looted from creatures outside of the instance.",
+					description = [[~L.THIS_CAN_BE_LOOTED_FROM_CREATURES_OUTSIDE_OF_DESCRIPTION]],
 					timeline = { REMOVED_5_0_4 },	-- guessed from WH comments
 				}),
 				i(140781, {	-- X-87 Battle Circuit
@@ -410,7 +502,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					lvl = 25,
 				}),
 				q(2842, {	-- Chief Engineer Scooty
-					description = "Although this quest is available from level 20, if you take or complete it, it makes it impossible to obtain the 'Rig Wars' quest, which is available at level 25. However, if you take 'Rig Wars' first, you can have both quest without problems.",
+					description = [[~L.ALTHOUGH_THIS_QUEST_IS_AVAILABLE_FROM_LEVEL_IF_DESCRIPTION]],
 					qg = 3413,	-- Sovik <Engineering Supplies>
 					coord = { 75.6, 25.2, ORGRIMMAR },
 					timeline = { REMOVED_4_0_3 },
@@ -448,7 +540,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 								{ "i",   9278 },	-- Essential Artificial
 								{ "o", 142344 },	-- Artificial Extrapolator
 							},
-							description = "These are scattered throughout the instance. They are loud mechanical mailboxes.",
+							description = [[~L.THESE_ARE_SCATTERED_THROUGHOUT_THE_INSTANCE_THEY_ARE_DESCRIPTION]],
 						}),
 					},
 				}),
@@ -508,12 +600,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					lvl = 20,
 					groups = {
 						i(9173, {	-- Goblin Transponder
-							description = "You do not need to keep this in your inventory. You can simply discard it after transporting. To get another one, simply speak to Scooty again and tell him that you lost the first one.",
+							description = [[~L.YOU_DO_NOT_NEED_TO_KEEP_THIS_IN_DESCRIPTION]],
 						}),
 					},
 				}),
 				q(2945, {	-- Grime-Encrusted Ring
-					description = "Take this to The Sparklematic 5200.",
+					description = [[~L.TAKE_THIS_TO_THE_SPARKLEMATIC_DESCRIPTION]],
 					qs = 9326,	-- Grime-Encrusted Ring (QS!)
 					lvl = lvlsquish(24, 24, 10),
 					groups = {
@@ -800,7 +892,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(REWARDS, {
 				container(9363, {	-- Sparklematic-Wrapped Box
-					description = "Kill hostile creatures for [Grime-Encrusted Object], clean them at the Sparklematic 5200 to receive this box.",
+					description = [[~L.KILL_HOSTILE_CREATURES_FOR_GRIME_ENCRUSTED_OBJECT_CLEAN_DESCRIPTION]],
 					groups = {
 						i(122207, {	-- Music Roll: Tinkertown
 							timeline = { ADDED_6_1_0 },
@@ -814,7 +906,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			MATRIX_PUNCHOGRAPH_A,
 			n(6231, {	-- Techbot
-				description = "Located outside the instance near the teleporter.",
+				description = [[~L.LOCATED_OUTSIDE_THE_INSTANCE_NEAR_THE_TELEPORTER_DESCRIPTION]],
 				timeline = { REMOVED_4_0_3 },
 				groups = {
 					i(9277),	-- Techbot's Memory Core
@@ -843,7 +935,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			MATRIX_PUNCHOGRAPH_E,
 			-- #if AFTER 4.0.3
 			n(7850, {	-- Kernobee
-				description = "Kernobee was the quest giver of the now removed quest 'A Fine Mess', and remains abandoned on the ground without any purpose.",
+				description = KERNOBEE_WAS_THE_QUEST_GIVER_OF_THE_NOW_DESCRIPTION,
 			}),
 			-- #endif
 			e(420, {	-- Viscous Fallout
@@ -867,13 +959,12 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				creatureID = 6235,
 				groups = {
 					i(6893, {	-- Workshop Key
-						description =
 							-- #if AFTER 5.2.0
-							"This key no longer has any practical use, and disappears from the inventory like a conjured item. Entering through the Workshop entrance will zone you into the main entrance.",	-- Removed with 4.0.3, and started dropping again with 5.2.0 for no apparent reason.
+							description = THIS_KEY_NO_LONGER_HAS_ANY_PRACTICAL_USE_036F9_DESCRIPTION,	-- Removed with 4.0.3, and started dropping again with 5.2.0 for no apparent reason.
 							-- #elseif AFTER 4.0.3
-							"This key no longer has any practical use.",
+							description = [[~L.THIS_KEY_NO_LONGER_HAS_ANY_PRACTICAL_USE_2672A_DESCRIPTION]],
 							-- #else
-							"This key allows you to get into the back door of Gnomeregan.",
+							description = [[~L.THIS_KEY_ALLOWS_YOU_TO_GET_INTO_THE_DESCRIPTION]],
 							-- #endif
 					}),
 					i(9446),	-- Electrocutioner Leg
@@ -941,7 +1032,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(113621, {	-- Endgineer Omegaplugg
-				description = "|cff3399ffSTEP 1:|r Kill the last boss in Gnomeregan.\n|cff3399ffSTEP 2:|r Go to the back of the pillar on the left side of the room's entrance, and press the small button.\n|cff3399ffSTEP 3:|r Endgineer Omegaplugg will spawn, and his health scales to max level.\n|cff3399ffSTEP 4:|r To stop the bombs from spawning, you must disable the conduits in the room by pressing all the large red buttons in a counterclockwise format. (This is the first conduit on the right as you enter the room.)\n|cff3399ffSTEP 5:|r Kill the boss, and all players can loot the toy. Good luck, have fun!",
+				description = STEP_KILL_THE_LAST_BOSS_IN_GNOMEREGAN_STEP_DESCRIPTION,
 				timeline = { ADDED_7_1_0 },
 				groups = {
 					i(141331, {	-- Vial of Green Goo (TOY!)

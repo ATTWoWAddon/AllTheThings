@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local LOOT_FROM_THIS_LFR_IS_NOT_TRADEABLE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Loot from this LFR is NOT tradeable to others in group.",
+	constant = "LOOT_FROM_THIS_LFR_IS_NOT_TRADEABLE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Loot from this LFR is NOT tradeable to others in group.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此团队查找器掉落的战利品不可交易给队伍中的其他玩家。",
+		-- TODO: tw = "",
+	},
+});
+
 local TOKENS = {
 	RAIDFINDER = {
 		CONQUEROR = {	-- Paladin, Priest, Warlock
@@ -555,7 +575,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 			}),
 			-- #if NOT ANYCLASSIC
 			d(DIFFICULTY.LEGACY_RAID.FINDER, {
-				description = "Loot from this LFR is NOT tradeable to others in group.",
+				description = LOOT_FROM_THIS_LFR_IS_NOT_TRADEABLE_TO_DESCRIPTION,
 				-- #if AFTER 6.0.1
 				crs = { 80633 },	-- Lorewalker Han <Raid Finder Storyteller>
 				coord = { 83.0, 30.6, VALE_OF_ETERNAL_BLOSSOMS },
@@ -563,15 +583,15 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				ignoreBonus = true,
 				groups = {
 					i(89807, {	-- Amber Encased Treasure Pouch (Original)
-						description = "Contains 28g 50s.\n\nThis item and other consolation items like it created many riots on the WoW Forums and continued to do so until they added the updated bags in 5.2.0.",
+						description = [[~L.CONTAINS_28G_50S_THIS_ITEM_AND_OTHER_CONSOLATION_DESCRIPTION]],
 						timeline = { ADDED_5_0_4, REMOVED_5_2_0 },
 					}),
 					i(89856, {	-- Amber Encased Treasure Pouch (Original)
-						description = "Contains 28g 50s.\n\nThis item and other consolation items like it created many riots on the WoW Forums and continued to do so until they added the updated bags in 5.2.0.",
+						description = [[~L.CONTAINS_28G_50S_THIS_ITEM_AND_OTHER_CONSOLATION_DESCRIPTION]],
 						timeline = { ADDED_5_0_4, REMOVED_5_2_0 },
 					}),
 					i(95619, {	-- Amber Encased Treasure Pouch
-						description = "This item is awarded as a consolation prize to players who do not win loot after defeating a boss encounter in the Raid Finder mode of Heart of Fear.",
+						description = [[~L.THIS_ITEM_IS_AWARDED_AS_A_CONSOLATION_PRIZE_0466E_DESCRIPTION]],
 						timeline = { ADDED_5_2_0, REMOVED_8_0_1 },
 						sym = {{ "select", "itemID", 95618 }},	-- Cache of Mogu Riches
 					}),
@@ -643,7 +663,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							groups = {
 								i(89271, {	-- Gauntlets of the Shadowy Conqueror
 									-- #if AFTER 7.2.0
-									description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+									description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 									-- #endif
 								}),
 								i(89272),	-- Gauntlets of the Shadowy Protector
@@ -662,7 +682,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							groups = {
 								i(89268, {	-- Leggings of the Shadowy Conqueror
 									-- #if AFTER 7.2.0
-									description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+									description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 									-- #endif
 								}),
 								i(89269),	-- Leggings of the Shadowy Protector
@@ -681,7 +701,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							groups = {
 								i(89265, {	-- Chest of the Shadowy Conqueror
 									-- #if AFTER 7.2.0
-									description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+									description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 									-- #endif
 								}),
 								i(89266),	-- Chest of the Shadowy Protector
@@ -829,7 +849,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						groups = {
 							i(89240, {	-- Gauntlets of the Shadowy Conqueror
 								-- #if AFTER 7.2.0
-								description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+								description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 								-- #endif
 							}),
 							i(89241),	-- Gauntlets of the Shadowy Protector
@@ -848,7 +868,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						groups = {
 							i(89243, {	-- Leggings of the Shadowy Conqueror
 								-- #if AFTER 7.2.0
-								description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+								description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 								-- #endif
 							}),
 							i(89244),	-- Leggings of the Shadowy Protector
@@ -867,7 +887,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						groups = {
 							i(89237, {	-- Chest of the Shadowy Conqueror
 								-- #if AFTER 7.2.0
-								description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+								description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 								-- #endif
 							}),
 							i(89238),	-- Chest of the Shadowy Protector
@@ -952,7 +972,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							ach(6728),	-- Heroic: Wind Lord Mel'jarak
 							i(89256, {	-- Gauntlets of the Shadowy Conqueror
 								-- #if AFTER 7.2.0
-								description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+								description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 								-- #endif
 							}),
 							i(89257),	-- Gauntlets of the Shadowy Protector
@@ -972,7 +992,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							ach(6729),	-- Heroic: Amber-Shaper Un'sok
 							i(89253, {	-- Leggings of the Shadowy Conqueror
 								-- #if AFTER 7.2.0
-								description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+								description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 								-- #endif
 							}),
 							i(89254),	-- Leggings of the Shadowy Protector
@@ -1005,7 +1025,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							ach(6677),	-- Heroic: Grand Empress Shek'zeer Guild Run
 							i(89250, {	-- Chest of the Shadowy Conqueror
 								-- #if AFTER 7.2.0
-								description = "Paladin completionists will want to turn this into the vendor since one piece can be awarded in any spec.",
+								description = [[~L.PALADIN_COMPLETIONISTS_WILL_WANT_TO_TURN_THIS_INTO_DESCRIPTION]],
 								-- #endif
 							}),
 							i(89251),	-- Chest of the Shadowy Protector

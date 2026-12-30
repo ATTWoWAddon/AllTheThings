@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local THIS_RARE_SPAWNS_TO_THE_RIGHT_OF_KYRAK_DESCRIPTION = createLocalizationString({
+	readable = "This rare spawns to the right of Kyrak, the second boss.",
+	constant = "THIS_RARE_SPAWNS_TO_THE_RIGHT_OF_KYRAK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This rare spawns to the right of Kyrak, the second boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只稀有生物刷新在第二个首领凯拉克的右侧。",
+		-- TODO: tw = "",
+	},
+});
+
 local OREBENDER = 1226
 local KYRAK = 1227
 local THARBECK = 1228
@@ -181,7 +202,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 				BossOnly(KYRAK, {
 				}),
 				n(77081, {	-- The Lanticore
-					description = "This rare spawns to the right of Kyrak, the second boss.",
+					description = THIS_RARE_SPAWNS_TO_THE_RIGHT_OF_KYRAK_DESCRIPTION,
 					groups = {
 						i(117528),	-- Lanticore Spawnling (PET!)
 					},

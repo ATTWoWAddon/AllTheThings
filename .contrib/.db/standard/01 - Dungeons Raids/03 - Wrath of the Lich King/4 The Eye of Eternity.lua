@@ -1,3 +1,23 @@
+-- Descriptions used by this file.
+local THIS_MOUNT_WAS_ORIGINALLY_A_DROP_FROM_MAN_DESCRIPTION = createLocalizationString({
+	readable = "This mount was originally a drop from 10-man Malygos, but was moved to the cache of the...",
+	constant = "THIS_MOUNT_WAS_ORIGINALLY_A_DROP_FROM_MAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This mount was originally a drop from 10-man Malygos, but was moved to the cache of the ley guardian in the Oculus to encourage people to not skip the instance when it came up in the Dungeon Finder. In Wrath Classic, they decided to not implement the RDF feature, effectively making this mount unobtainable until Cataclysm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只坐骑最初由10人模式的玛里苟斯掉落，后来被移至魔环中魔网守护者的宝箱里，以鼓励玩家在随机地下城查找器排到该副本时不要跳过它。在《巫妖王之怒》怀旧服中，他们决定不实装随机地下城查找器功能，导致这只坐骑在《大地的裂变》之前实际上无法获得。",
+		-- TODO: tw = "",
+	},
+});
+
 -----------------------------------------------------
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
@@ -52,7 +72,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 						-- #if AFTER 4.0.3
 						i(43953, {	-- Blue Drake (MOUNT!)
 							-- #if BEFORE 4.0.3
-							description = "This mount was originally a drop from 10-man Malygos, but was moved to the cache of the ley guardian in the Oculus to encourage people to not skip the instance when it came up in the Dungeon Finder. In Wrath Classic, they decided to not implement the RDF feature, effectively making this mount unobtainable until Cataclysm.",
+							description = THIS_MOUNT_WAS_ORIGINALLY_A_DROP_FROM_MAN_DESCRIPTION,
 							-- #endif
 							timeline = { CREATED_3_0_2, ADDED_4_0_3 },
 						}),
@@ -110,7 +130,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WRATH, applyclassicphase(WRATH_PHASE_O
 						-- #if AFTER 4.0.3
 						i(43953, {	-- Blue Drake (MOUNT!)
 							-- #if BEFORE 4.0.3
-							description = "This mount was originally a drop from 10-man Malygos, but was moved to the cache of the ley guardian in the Oculus to encourage people to not skip the instance when it came up in the Dungeon Finder. In Wrath Classic, they decided to not implement the RDF feature, effectively making this mount unobtainable until Cataclysm.",
+							description = THIS_MOUNT_WAS_ORIGINALLY_A_DROP_FROM_MAN_DESCRIPTION,
 							-- #endif
 							timeline = { CREATED_3_0_2, ADDED_4_0_3 },
 						}),

@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_RECIPE_IS_FOUND_NEAR_OVERGROWN_ANCIENT_IN_DESCRIPTION = createLocalizationString({
+	readable = "This Recipe is found near Overgrown Ancient in far left corner of the arena on a table...",
+	constant = "THIS_RECIPE_IS_FOUND_NEAR_OVERGROWN_ANCIENT_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Recipe is found near Overgrown Ancient in far left corner of the arena on a table with some strange flasks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在蔓生古树附近，竞技场最左侧角落的一张放有几个奇怪瓶子的桌子上可以找到此配方。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.DF, {
 	inst(1201, {	-- Algeth'ar Academy
 		coord = { 58.3, 42.4, THALDRASZUS },
@@ -20,7 +40,7 @@ root(ROOTS.Instances, expansion(EXPANSION.DF, {
 			}),
 			n(TREASURES, {
 				o(384370, {	-- Deliberately Delinquent Notes
-					description = "This Recipe is found near Overgrown Ancient in far left corner of the arena on a table with some strange flasks.",
+					description = THIS_RECIPE_IS_FOUND_NEAR_OVERGROWN_ANCIENT_IN_DESCRIPTION,
 					groups = {
 						i(198908),	-- Technique: Illusion Parchment: Love Charm (RECIPE!)
 					},

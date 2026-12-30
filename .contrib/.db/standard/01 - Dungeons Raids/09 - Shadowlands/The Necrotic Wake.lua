@@ -2,6 +2,62 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local QUEST_TRACKING_MUST_BE_ENABLED_TO_SEE_THE_CDD94_DESCRIPTION = createLocalizationString({
+	readable = "Quest tracking must be enabled to see the location of each shard in the list. Shards ar...",
+	constant = "QUEST_TRACKING_MUST_BE_ENABLED_TO_SEE_THE_CDD94_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest tracking must be enabled to see the location of each shard in the list.\n\nShards are collected account-wide. There are shards to collect in Bastion, Necrotic Wake, and Spires of Ascension.\n\nGoblin Gliders are required for some of the shards in Bastion. Being part of the |cFFfe040fVenthyr Covenant|r is not required, but the |cFFfe040fDoor of Shadows|r ability does trivialize a few of the more annoying shards!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须启用任务追踪，才能看到列表中每个碎片的位置。\n\n碎片是账号共享收集的。在晋升堡垒、通灵战潮和晋升高塔都有碎片可收集。\n\n晋升堡垒的一些碎片需要使用地精滑翔器。不需要加入|cFFfe040f温西尔盟约|r，但|cFFfe040f暗影之门|r技能确实能让少数比较烦人的碎片变得轻而易举！",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_BLIGHTBONE_GO_UP_THE_STAIRS_TO_THE_DESCRIPTION = createLocalizationString({
+	readable = "After Blightbone, go up the stairs to the middle platform. Straight ahead is a large fa...",
+	constant = "AFTER_BLIGHTBONE_GO_UP_THE_STAIRS_TO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After Blightbone, go up the stairs to the middle platform. Straight ahead is a large fallen bell. The shard is behind it on the right-hand side.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败疫骨后，沿楼梯上到中间的平台。正前方是一口倒下的大钟。碎片就在钟后面的右侧。",
+		-- TODO: tw = "",
+	},
+});
+local BEFORE_AMARTH_AT_THE_MIDDLE_OF_THE_TOP_DESCRIPTION = createLocalizationString({
+	readable = "Before Amarth, at the middle of the top of the final platform is a little outcropping t...",
+	constant = "BEFORE_AMARTH_AT_THE_MIDDLE_OF_THE_TOP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Before Amarth, at the middle of the top of the final platform is a little outcropping that juts north. Climb behind the large broken pillar. Behind it is a small broken pillar, and the shard is behind that.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在阿玛斯之前，最终平台顶部中间有一块向北突出的小岩石。绕到断裂的大柱子后面。它后面有一根断裂的小柱子，碎片就在其后。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.SL, {
 	inst(1182, {	-- The Necrotic Wake
 		coord = { 40.0, 55.3, BASTION },
@@ -13,13 +69,13 @@ root(ROOTS.Instances, expansion(EXPANSION.SL, {
 		groups = {
 			n(ACHIEVEMENTS, {
 				header(HEADERS.Achievement, 14339, {	-- Shard Labor
-					description = "Quest tracking must be enabled to see the location of each shard in the list.\n\nShards are collected account-wide. There are shards to collect in Bastion, Necrotic Wake, and Spires of Ascension.\n\nGoblin Gliders are required for some of the shards in Bastion. Being part of the |cFFfe040fVenthyr Covenant|r is not required, but the |cFFfe040fDoor of Shadows|r ability does trivialize a few of the more annoying shards!",
+					description = QUEST_TRACKING_MUST_BE_ENABLED_TO_SEE_THE_CDD94_DESCRIPTION,
 					groups = sharedData({ name = "Anima Crystal Shard", icon = 3528288 }, {
 						q(61296, {	-- Anima Crystal Shard
-							description = "After Blightbone, go up the stairs to the middle platform. Straight ahead is a large fallen bell. The shard is behind it on the right-hand side.",
+							description = AFTER_BLIGHTBONE_GO_UP_THE_STAIRS_TO_THE_DESCRIPTION,
 						}),
 						q(61297, {	-- Anima Crystal Shard
-							description = "Before Amarth, at the middle of the top of the final platform is a little outcropping that juts north. Climb behind the large broken pillar. Behind it is a small broken pillar, and the shard is behind that.",
+							description = BEFORE_AMARTH_AT_THE_MIDDLE_OF_THE_TOP_DESCRIPTION,
 						}),
 					}),
 				}),

@@ -3,6 +3,135 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local DEFEAT_PORTAL_KEEPER_HASABEL_IN_ANTORUS_THE_BURNING_DESCRIPTION = createLocalizationString({
+	readable = "1. Defeat Portal Keeper Hasabel in Antorus, the Burning Throne, while wearing a staff t...",
+	constant = "DEFEAT_PORTAL_KEEPER_HASABEL_IN_ANTORUS_THE_BURNING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Defeat Portal Keeper Hasabel in Antorus, the Burning Throne, while wearing a staff transmogged into Zhar'doom, Greatstaff of the Devourer.\n2. Enter the Orange portal of the boss encounter to be teleported to a different platform.\n3. Interact with the deactivated portal near the center of the platform while wearing the transmogged staff and select <Channel the power of your weapon into the gateway.>",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 穿上幻化为扎尔杜姆，吞噬者法杖的法杖，在安托鲁斯，燃烧王座击败传送门守护者哈萨贝尔。\n2. 进入首领战中的橙色传送门，传送到另一个平台。\n3. 穿着幻化后的法杖，与平台中央附近未激活的传送门互动，并选择<将武器的力量导入传送门。>",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_8B433_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to Imonar the Soulhunter on Normal...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_8B433_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to Imonar the Soulhunter on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战普通难度的猎魂者伊莫纳尔。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_2D1C7_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to Aggramar on Normal difficulty e...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_2D1C7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to Aggramar on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战普通难度的阿格拉玛。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_B1D75_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to Imonar the Soulhunter on Heroic...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_B1D75_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to Imonar the Soulhunter on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战英雄难度的猎魂者伊莫纳尔。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_6A060_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to Aggramar on Heroic difficulty e...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_6A060_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to Aggramar on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战英雄难度的阿格拉玛。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_38F15_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to Imonar the Soulhunter on Mythic...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_38F15_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to Imonar the Soulhunter on Mythic difficulty each week.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战史诗难度的猎魂者伊莫纳尔。",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_C30A3_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to Aggramar on Mythic difficulty e...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_C30A3_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to Aggramar on Mythic difficulty each week.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战史诗难度的阿格拉玛。",
+		-- TODO: tw = "",
+	},
+});
+
 local WORLDBREAKER = 1992;
 local FELHOUNDS = 1987;
 local HIGH_COMMAND = 1997;
@@ -448,7 +577,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				BossOnly(HASABEL, {
 					o(405307, {	-- Singed Grimoire
 						i(208050, {	-- Grimoire of the Xorothian Felhunter (CI!)
-							description = "1. Defeat Portal Keeper Hasabel in Antorus, the Burning Throne, while wearing a staff transmogged into Zhar'doom, Greatstaff of the Devourer.\n2. Enter the Orange portal of the boss encounter to be teleported to a different platform.\n3. Interact with the deactivated portal near the center of the platform while wearing the transmogged staff and select <Channel the power of your weapon into the gateway.>",
+							description = DEFEAT_PORTAL_KEEPER_HASABEL_IN_ANTORUS_THE_BURNING_DESCRIPTION,
 							providers = {
 								{ "i", 32374, },	-- Zhar'doom, Greatstaff of the Devourer
 								{ "i", 150517, },	-- Zhar'doom, Greatstaff of the Devourer (TW)
@@ -546,7 +675,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				ZoneDrops({}),
 				n(QUESTS, {
 					q(49032, {	-- Antorus, the Burning Throne: Dark Passage (Normal)
-						description = "Finishing this quest will grant you immediate access to Imonar the Soulhunter on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_8B433_DESCRIPTION,
 						altQuests = {
 							49075,	-- Antorus, the Burning Throne: Dark Passage (Heroic)
 							49076,	-- Antorus, the Burning Throne: Dark Passage (Mythic)
@@ -560,7 +689,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						},
 					}),
 					q(49133, {	-- Antorus, the Burning Throne: The Heart of Argus (Normal)
-						description = "Finishing this quest will grant you immediate access to Aggramar on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_2D1C7_DESCRIPTION,
 						sourceQuests = { 49032 },	-- Antorus, the Burning Throne: Dark Passage (Normal)
 						altQuests = {
 							49134,	-- Antorus, the Burning Throne: The Heart of Argus (Heroic)
@@ -601,7 +730,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				ZoneDrops({}),
 				n(QUESTS, {
 					q(49075, {	-- Antorus, the Burning Throne: Dark Passage (Heroic)
-						description = "Finishing this quest will grant you immediate access to Imonar the Soulhunter on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_B1D75_DESCRIPTION,
 						altQuests = { 49076 },	-- Antorus, the Burning Throne: Dark Passage (Mythic)
 						qg = 125512,	-- High Exarch Turalyon
 						groups = {
@@ -612,7 +741,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						},
 					}),
 					q(49134, {	-- Antorus, the Burning Throne: The Heart of Argus (Heroic)
-						description = "Finishing this quest will grant you immediate access to Aggramar on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_6A060_DESCRIPTION,
 						sourceQuests = { 49075 },	-- Antorus, the Burning Throne: Dark Passage (Heroic)
 						altQuests = { 49135 },	-- Antorus, the Burning Throne: The Heart of Argus (Mythic)
 						qg = 125682,	-- Prophet Velen
@@ -640,7 +769,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				ZoneDrops({}),
 				n(QUESTS, {
 					q(49076, {	-- Antorus, the Burning Throne: Dark Passage (Mythic)
-						description = "Finishing this quest will grant you immediate access to Imonar the Soulhunter on Mythic difficulty each week.\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_38F15_DESCRIPTION,
 						qg = 125512,	-- High Exarch Turalyon
 						groups = {
 							objective(1, {	-- 0/4 Rune of Passage
@@ -650,7 +779,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 						},
 					}),
 					q(49135, {	-- Antorus, the Burning Throne: The Heart of Argus (Mythic)
-						description = "Finishing this quest will grant you immediate access to Aggramar on Mythic difficulty each week.\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_C30A3_DESCRIPTION,
 						sourceQuests = { 49076 },	-- Antorus, the Burning Throne: Dark Passage (Mythic)
 						qg = 125682,	-- Prophet Velen
 						groups = {

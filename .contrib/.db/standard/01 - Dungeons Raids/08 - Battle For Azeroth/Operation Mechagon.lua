@@ -8,6 +8,45 @@
 -- DOES THINGS CORRECTLY
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local EQUIPPING_THIS_CLOAK_GIVES_YOU_A_TEMPORARY_TRASHMASTER_DESCRIPTION = createLocalizationString({
+	readable = "Equipping this cloak gives you a temporary Trashmaster title. To get a permanent charac...",
+	constant = "EQUIPPING_THIS_CLOAK_GIVES_YOU_A_TEMPORARY_TRASHMASTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Equipping this cloak gives you a temporary Trashmaster title. To get a permanent character-specific Trashmaster title, take this cloak to Jani's trashpile in Dazar'alor (Horde) or Vol'dun (Alliance).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "装备这件斗篷会给予你临时的“垃圾大师”头衔。要获得永久的角色专属“垃圾大师”头衔，请把这件斗篷带到达萨罗（部落）或沃顿（联盟）的加尼垃圾堆。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_COMPLETING_THE_ACHIEVEMENT_SPEAK_TO_PRINCE_ERAZMIN_DESCRIPTION = createLocalizationString({
+	readable = "After completing the achievement, speak to Prince Erazmin on Mechagon Island to get the...",
+	constant = "AFTER_COMPLETING_THE_ACHIEVEMENT_SPEAK_TO_PRINCE_ERAZMIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After completing the achievement, speak to Prince Erazmin on Mechagon Island to get the essence. You must already have the Rank 3 version.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成成就后，与麦卡贡岛上的埃拉兹敏王子交谈以获取精华。你必须已经拥有 3 级版本。",
+		-- TODO: tw = "",
+	},
+});
+
 local GOBBAMAK = 2357
 local GUNKER = 2358
 local TRIXIENAENO = 2360
@@ -484,7 +523,7 @@ appendAllGroups(SeasonDifficultyGroups, {
 			BossOnly(KUJO, {
 				-- Not entirely sure how this version is obtainable if at all during Seasons... so we will assume it isn't and see if any report
 				i(168970, {	-- Trashmaster's Mantle
-					description = "Equipping this cloak gives you a temporary Trashmaster title. To get a permanent character-specific Trashmaster title, take this cloak to Jani's trashpile in Dazar'alor (Horde) or Vol'dun (Alliance).",
+					description = EQUIPPING_THIS_CLOAK_GIVES_YOU_A_TEMPORARY_TRASHMASTER_DESCRIPTION,
 					timeline = TIMELINE_UNAVAILABLE_MYTHICPLUS,
 				}),
 			}),
@@ -512,7 +551,7 @@ appendAllGroups(SeasonDifficultyGroups, {
 				BossOnly(KUJO, {
 					-- Not entirely sure how this version is obtainable if at all during Seasons... so we will assume it isn't and see if any report
 					i(168970, {	-- Trashmaster's Mantle
-						description = "Equipping this cloak gives you a temporary Trashmaster title. To get a permanent character-specific Trashmaster title, take this cloak to Jani's trashpile in Dazar'alor (Horde) or Vol'dun (Alliance).",
+						description = EQUIPPING_THIS_CLOAK_GIVES_YOU_A_TEMPORARY_TRASHMASTER_DESCRIPTION,
 						timeline = TIMELINE_UNAVAILABLE_MYTHICPLUS,
 					}),
 				}),
@@ -651,7 +690,7 @@ local INSTANCE_GROUPS = {
 	}),
 	Difficulty(DIFFICULTY.DUNGEON.MYTHIC).AddGroups({
 		ach(13789, {	-- Hertz Locker
-			description = "After completing the achievement, speak to Prince Erazmin on Mechagon Island to get the essence. You must already have the Rank 3 version.",
+			description = AFTER_COMPLETING_THE_ACHIEVEMENT_SPEAK_TO_PRINCE_ERAZMIN_DESCRIPTION,
 			u = REMOVED_FROM_GAME,
 			groups = {
 				i(168845, {	-- Mecha-Perfection Turbo (Rank 4)

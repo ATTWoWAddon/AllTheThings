@@ -3,6 +3,81 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local CLICK_ON_THE_EYE_OF_AMANTHUL_AFTER_GULDAN_DESCRIPTION = createLocalizationString({
+	readable = "Click on the Eye of Aman'thul after Gul'dan dies to complete the quest.",
+	constant = "CLICK_ON_THE_EYE_OF_AMANTHUL_AFTER_GULDAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on the Eye of Aman'thul after Gul'dan dies to complete the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "古尔丹死后，点击阿曼苏尔之眼完成任务。",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_12AB0_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_12AB0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战普通难度的魔剑士奥鲁瑞尔、克洛苏斯和/或艾利桑德。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_74E8F_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_74E8F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战英雄难度的魔剑士奥鲁瑞尔、克洛苏斯和/或艾利桑德。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_4B444_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_4B444_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Mythic difficulty each week.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战史诗难度的魔剑士奥鲁瑞尔、克洛苏斯和/或艾利桑德。",
+		-- TODO: tw = "",
+	},
+});
+
 local SKORPYRON = 1706;
 local CHRONOMATIC = 1725;
 local TRILLIAX = 1731;
@@ -335,7 +410,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 			}),
 			n(QUESTS, {
 				q(45417, {	-- The Nighthold: Lord of the Shadow Council
-					description = "Click on the Eye of Aman'thul after Gul'dan dies to complete the quest.",
+					description = CLICK_ON_THE_EYE_OF_AMANTHUL_AFTER_GULDAN_DESCRIPTION,
 					sourceQuests = { 44719 },	-- Breaching the Sanctum
 					provider = { "n", 115367 },	-- Archmage Khadgar
 					coord = { 44.1, 60.1, SURAMAR },
@@ -566,7 +641,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				ZoneDrops({}),
 				n(QUESTS, {
 					q(45381, {	-- The Nighthold: Talisman of the Shal'dorei (Normal)
-						description = "Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_12AB0_DESCRIPTION,
 						altQuests = {
 							45382,	-- The Nighthold: Talisman of the Shal'dorei (Heroic)
 							45383,	-- The Nighthold: Talisman of the Shal'dorei (Mythic)
@@ -717,7 +792,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				ZoneDrops({}),
 				n(QUESTS, {
 					q(45382, {	-- The Nighthold: Talisman of the Shal'dorei (Heroic)
-						description = "Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_74E8F_DESCRIPTION,
 						altQuests = { 45383 },	-- The Nighthold: Talisman of the Shal'dorei (Mythic)
 						qg = 110791,	-- First Arcanist Thalyssra
 						groups = {
@@ -858,7 +933,7 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				ZoneDrops({}),
 				n(QUESTS, {
 					q(45383, {	-- The Nighthold: Talisman of the Shal'dorei (Mythic)
-						description = "Finishing this quest will grant you immediate access to Spellblade Aluriel, Krosus, and/or Elisande on Mythic difficulty each week.\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_4B444_DESCRIPTION,
 						qg = 110791,	-- First Arcanist Thalyssra
 						groups = {
 							objective(1, {	-- 0/4 Echo of Time

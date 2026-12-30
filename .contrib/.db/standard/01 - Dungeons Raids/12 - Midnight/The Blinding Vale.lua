@@ -3,6 +3,27 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local LEFT_OF_THE_PATH_TOWARDS_THE_LAST_BOSS_DESCRIPTION = createLocalizationString({
+	readable = "Left of the path towards the last boss, target and use Hexed Potatoad Mucus to receive...",
+	constant = "LEFT_OF_THE_PATH_TOWARDS_THE_LAST_BOSS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Left of the path towards the last boss, target and use Hexed Potatoad Mucus to receive a toy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在通往最终首领的道路左侧，选中目标并使用被诅咒的土豆蟾蜍黏液，即可获得一个玩具。",
+		-- TODO: tw = "",
+	},
+});
+
 local TRINITY = 2769;
 local IKUZZ = 2770;
 local RUIA = 2771;
@@ -46,7 +67,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MID, {
 			Difficulty(DIFFICULTY.DUNGEON.MULTI.NORMAL_PLUS).AddGroups({
 				n(SPECIAL, {
 					n(251885, {	-- Gravid Potatoad
-						description = "Left of the path towards the last boss, target and use Hexed Potatoad Mucus to receive a toy.",
+						description = LEFT_OF_THE_PATH_TOWARDS_THE_LAST_BOSS_DESCRIPTION,
 						questID = 92518,
 						groups = {
 							i(251903, {	-- Potatoad Egg (TOY!)

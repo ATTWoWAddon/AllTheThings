@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_WERE_MADE_AVAILABLE_AFTER_THE_TBC_PREPATCH_DESCRIPTION = createLocalizationString({
+	readable = "These were made available after the TBC Prepatch.",
+	constant = "THESE_WERE_MADE_AVAILABLE_AFTER_THE_TBC_PREPATCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These were made available after the TBC Prepatch.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品在“燃烧的远征”前夕补丁后开放获取。",
+		-- TODO: tw = "",
+	},
+});
+
 THE_FOUR_HORSEMEN = createHeader({
 	readable = "The Four Horsemen",
 	icon = 132264,
@@ -154,7 +174,7 @@ applyclassicphase(PHASE_SIX,
 								},
 							}),
 							q(9250, {	-- Frame of Atiesh
-								description = "Collect 40 of the Splinters to craft the Frame of Atiesh. This starts the quest chain for Atiesh. You will need to coordinate with your guild to get priority on Splinters.",
+								description = [[~L.COLLECT_OF_THE_SPLINTERS_TO_CRAFT_THE_FRAME_DESCRIPTION]],
 								qs = 22727,	-- Frame of Atiesh (QS!)
 								cost = { { "i", 22726, 40 } },	-- Splinter of Atiesh
 								classes = { PRIEST, MAGE, WARLOCK, DRUID },
@@ -169,7 +189,7 @@ applyclassicphase(PHASE_SIX,
 							timeline = { ADDED_1_14_3, REMOVED_1_15_0 },	-- Was only available in Season of Mastery
 						})),
 						applyclassicphase(SOM_PHASE_ONE, i(191481, {	-- Tabard of Mastery
-							description = "This was obtained from killing Kel'Thuzad in Naxxramas40 on 'Season of Mastery' realms, while entire raid having the buff Undying Vanquisher that meant no one died before killing Kel'Thuzad in that raid lockout, (you could obtain Rune of Teleportation: Frostwyrm's Lair to bypass most of the raid making it so you only had to kill Sapphiron and Kel'Thuzad to obtain this as well)\n\nSince 'Season of Mastery' servers are no longer available, this tabard is now unobtainable in classic, maybe it comes back in 'Season of Discovery?' who knows.",
+							description = [[~L.THIS_WAS_OBTAINED_FROM_KILLING_KELTHUZAD_IN_NAXXRAMAS40_DESCRIPTION]],
 							timeline = { ADDED_1_14_3, REMOVED_1_15_0 },	-- Not be available in SOD.
 						})),
 					}),
@@ -2093,7 +2113,7 @@ applyclassicphase(PHASE_SIX,
 							},
 						}),
 						q(9233, {	-- Omarion's Handbook
-							description = "You must not have a profession above 270 skill for you to get this item from Omarion.",
+							description = [[~L.YOU_MUST_NOT_HAVE_A_PROFESSION_ABOVE_SKILL_DESCRIPTION]],
 							qs = 22719,	-- Omarion's Handbook (QS!)
 							minReputation = { FACTION_ARGENT_DAWN, REVERED },
 							lvl = 60,
@@ -2313,7 +2333,7 @@ applyclassicphase(PHASE_SIX,
 						i(22373),	-- Wartorn Leather Scrap
 						i(22375),	-- Wartorn Plate Scrap
 						i(23055, {	-- Word of Thawing
-							description = "These can be used to loot the Frozen Runes scattered around the inside of Naxxramas.",
+							description = [[~L.THESE_CAN_BE_USED_TO_LOOT_THE_FROZEN_DESCRIPTION]],
 						}),
 						i(23221),	-- Misplaced Servo Arm
 						i(23044),	-- Harbinger of Doom
@@ -2330,7 +2350,7 @@ applyclassicphase(PHASE_SIX,
 					}),
 					n(TREASURES, {
 						o(181287, {	-- Frozen Rune
-							description = "Use a Word of Thawing on this to collect 3-6 Frozen Runes.",
+							description = [[~L.USE_A_WORD_OF_THAWING_ON_THIS_TO_DESCRIPTION]],
 							cost = { { "i", 23055, 1 } },	-- Word of Thawing
 							groups = {
 								i(22682),	-- Frozen Rune
@@ -2529,7 +2549,7 @@ applyclassicphase(PHASE_SIX,
 								timeline = { ADDED_1_11_1 },
 								groups = {
 									i(22719, {	-- Omarion's Handbook
-										description = "Non-crafters can take his handbook to Craftsman Wilhelm at Light's Hope Chapel who can make all the items as well, as long as the players provide the materials and pay a hefty fee.",
+										description = [[~L.NON_CRAFTERS_CAN_TAKE_HIS_HANDBOOK_TO_CRAFTSMAN_DESCRIPTION]],
 										minReputation = { FACTION_ARGENT_DAWN, REVERED },
 									}),
 									r(28208, {	-- Glacial Cloak (RECIPE!)
@@ -2687,7 +2707,7 @@ applyclassicphase(PHASE_SIX,
 									i(23045),	-- Shroud of Dominion
 									i(23072, {	-- Fists of the Unrelenting
 										-- #if BEFORE TBC
-										description = "These were made available after the TBC Prepatch.",
+										description = THESE_WERE_MADE_AVAILABLE_AFTER_THE_TBC_PREPATCH_DESCRIPTION,
 										-- #endif
 										timeline = { CREATED_1_11_1, ADDED_2_0_1, REMOVED_3_0_2 },
 									}),

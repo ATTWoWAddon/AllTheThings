@@ -2,6 +2,152 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local WHEN_THE_BOSS_CASTS_BARRAGE_SIMPLY_STAND_AT_DESCRIPTION = createLocalizationString({
+	readable = "When the boss casts Barrage, simply stand at the North or South walls and try to get at...",
+	constant = "WHEN_THE_BOSS_CASTS_BARRAGE_SIMPLY_STAND_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When the boss casts Barrage, simply stand at the North or South walls and try to get at least 2-3 Guardians within the frontal cone to kill them. There are 5 Guardians at each wall, 10 Guardians in all, very easy to solo at max level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当首领施放弹幕时，只需站在北墙或南墙边，尽量让至少 2-3 名守护者处于前方锥形范围内并将其击杀。每面墙边有 5 名守护者，共 10 名，满级时单刷非常容易。",
+		-- TODO: tw = "",
+	},
+});
+local PULL_THE_BOSS_AND_BURN_HIM_BEFORE_HE_DESCRIPTION = createLocalizationString({
+	readable = "Pull the boss and burn him before he transitions. As long as no one touched the Eye of...",
+	constant = "PULL_THE_BOSS_AND_BURN_HIM_BEFORE_HE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pull the boss and burn him before he transitions. As long as no one touched the Eye of Anzu, you will earn the achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开怪后，在首领切换阶段前将其迅速击杀。只要没有人碰过安苏之眼，你就能获得该成就。",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to the Destructor's Rise on Normal...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to the Destructor's Rise on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战普通难度的毁灭者之巅。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_090D3_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to the Upper Citadel on Normal dif...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_090D3_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to the Upper Citadel on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战普通难度的上层要塞。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_C18B6_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to the Destructor's Rise on Heroic...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_C18B6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to the Destructor's Rise on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战英雄难度的毁灭者之巅。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_621D2_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to the Upper Citadel on Heroic dif...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_621D2_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to the Upper Citadel on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战英雄难度的上层要塞。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_0098E_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to the Destructor's Rise on Mythic...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_0098E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to the Destructor's Rise on Mythic difficulty each week.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战史诗难度的毁灭者之巅。",
+		-- TODO: tw = "",
+	},
+});
+local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_12701_DESCRIPTION = createLocalizationString({
+	readable = "Finishing this quest will grant you immediate access to the Upper Citadel on Mythic dif...",
+	constant = "FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_12701_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finishing this quest will grant you immediate access to the Upper Citadel on Mythic difficulty each week.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，每周可以直接挑战史诗难度的上层要塞。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 	inst(669, {	-- Hellfire Citadel
 		mapID = 661,
@@ -251,7 +397,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						i(128146),	-- Ensnared Orb of the Sky
 						ig(127749),	-- Corrupted Nest Guardian (PET!)
 						TempForceMisc(ig(127771, {	-- Gemcutter Module: Critical Strike
-							description = "Take this recipe to the \"Apexis Gemcutter\" in Tanaan Jungle to learn. If you have this recipe already you will need to revisit the vendor to cache the recipe.",
+							description = [[~L.TAKE_THIS_RECIPE_TO_THE_APEXIS_GEMCUTTER_IN_DESCRIPTION]],
 							requireSkill = JEWELCRAFTING,
 						})),
 					})),
@@ -357,7 +503,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 				})),
 				cr(90284, e(1425, {	-- Iron Reaver
 					ach(10057, {	-- Turning the Tide
-						description = "When the boss casts Barrage, simply stand at the North or South walls and try to get at least 2-3 Guardians within the frontal cone to kill them. There are 5 Guardians at each wall, 10 Guardians in all, very easy to solo at max level.",
+						description = WHEN_THE_BOSS_CASTS_BARRAGE_SIMPLY_STAND_AT_DESCRIPTION,
 						crs = { 94808 },	-- Hellfire Guardian
 					}),
 				})),
@@ -392,11 +538,11 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 				})),
 				cr(90316, e(1433, {	-- Shadow-Lord Iskar
 					ach(9988, {	-- Pro Toss
-						description = "Pull the boss and burn him before he transitions. As long as no one touched the Eye of Anzu, you will earn the achievement.",
+						description = PULL_THE_BOSS_AND_BURN_HIM_BEFORE_HE_DESCRIPTION,
 					}),
 					ig(127749),	-- Corrupted Nest Guardian (PET!)
 					TempForceMisc(ig(127771, {	-- Gemcutter Module: Critical Strike
-						description = "Take this recipe to the \"Apexis Gemcutter\" in Tanaan Jungle to learn. If you have this recipe already you will need to revisit the vendor to cache the recipe.",
+						description = [[~L.TAKE_THIS_RECIPE_TO_THE_APEXIS_GEMCUTTER_IN_DESCRIPTION]],
 						requireSkill = JEWELCRAFTING,
 					})),
 				})),
@@ -432,7 +578,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 			d(DIFFICULTY.RAID.NORMAL, {
 				n(QUESTS, {
 					q(39502, {	-- The Fel Spire (Normal)
-						description = "Finishing this quest will grant you immediate access to the Destructor's Rise on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_DESCRIPTION,
 						sourceQuests = { 39499 },	-- Well of Souls (Normal)
 						qg = 95659,	-- Archmage Khadgar
 						lockCriteria = { 1,
@@ -447,7 +593,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(39499, {	-- Well of Souls (Normal)
-						description = "Finishing this quest will grant you immediate access to the Upper Citadel on Normal difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Heroic or Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_090D3_DESCRIPTION,
 						qg = 95659,	-- Archmage Khadgar
 						lockCriteria = { 1,
 							"questID", 39500,	-- Well of Souls (Heroic)
@@ -959,7 +1105,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						maps = { MOONGLADE },
 					}),
 					q(39504, {	-- The Fel Spire (Heroic)
-						description = "Finishing this quest will grant you immediate access to the Destructor's Rise on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_C18B6_DESCRIPTION,
 						sourceQuests = { 39500 },	-- Well of Souls (Heroic)
 						qg = 95659,	-- Archmage Khadgar
 						lockCriteria = { 1, "questID", 39505 },	-- The Fel Spire (Mythic)
@@ -971,7 +1117,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(39500, {	-- Well of Souls (Heroic)
-						description = "Finishing this quest will grant you immediate access to the Upper Citadel on Heroic difficulty each week.\n\n|cfffd1818This quest becomes unobtainable if you complete the Mythic version first.|r\n",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_621D2_DESCRIPTION,
 						qg = 95659,	-- Archmage Khadgar
 						lockCriteria = { 1, "questID", 39501 },	-- Well of Souls (Mythic)
 						DisablePartySync = true,
@@ -1465,7 +1611,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 			d(DIFFICULTY.RAID.MYTHIC, {
 				n(QUESTS, {
 					q(39505, {	-- The Fel Spire (Mythic)
-						description = "Finishing this quest will grant you immediate access to the Destructor's Rise on Mythic difficulty each week.",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_0098E_DESCRIPTION,
 						sourceQuests = { 39501 },	-- Well of Souls (Mythic)
 						qg = 95659,	-- Archmage Khadgar
 						groups = {
@@ -1475,7 +1621,7 @@ root(ROOTS.Instances, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(39501, {	-- Well of Souls (Mythic)
-						description = "Finishing this quest will grant you immediate access to the Upper Citadel on Mythic difficulty each week.",
+						description = FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_12701_DESCRIPTION,
 						qg = 95659,	-- Archmage Khadgar
 						groups = {
 							objective(1, {	-- 0/4 Soul Remnant

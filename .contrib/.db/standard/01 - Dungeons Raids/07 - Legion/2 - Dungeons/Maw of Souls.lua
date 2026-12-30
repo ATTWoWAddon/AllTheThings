@@ -3,6 +3,63 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local THIS_IS_A_SPEED_RUN_STYLE_ACHIEVEMENT_YOU_DESCRIPTION = createLocalizationString({
+	readable = "This is a speed-run style achievement. You must get to and kill Harbaron in under 3 min...",
+	constant = "THIS_IS_A_SPEED_RUN_STYLE_ACHIEVEMENT_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a speed-run style achievement. You must get to and kill Harbaron in under 3 minutes and 30 seconds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个竞速类成就。你必须在 3 分 30 秒内赶到并击杀哈巴隆。",
+		-- TODO: tw = "",
+	},
+});
+local ABSORB_THE_SOUL_AT_THE_BEGINNING_OF_BLACKROOK_DESCRIPTION = createLocalizationString({
+	readable = "Absorb the soul at the beginning of Blackrook Hold, clear the dungeon, then clear Maw o...",
+	constant = "ABSORB_THE_SOUL_AT_THE_BEGINNING_OF_BLACKROOK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Absorb the soul at the beginning of Blackrook Hold, clear the dungeon, then clear Maw of Souls. You must not die at all through both dungeons.\n\nWARNING: You must do this with a group of 5 players for the buffs to upgrade after each boss kill.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在黑鸦堡垒开始处吸收灵魂，通关地下城，然后通关噬魂之喉。在这两个地下城中你一次都不能死亡。\n\n警告：你必须与一支 5 人队伍一起完成，才能在每次击杀首领后升级增益效果。",
+		-- TODO: tw = "",
+	},
+});
+local ABSORB_THE_SOUL_AT_THE_BEGINNING_OF_BLACKROOK_7DABB_DESCRIPTION = createLocalizationString({
+	readable = "Absorb the soul at the beginning of Blackrook Hold, clear the dungeon, then clear Maw o...",
+	constant = "ABSORB_THE_SOUL_AT_THE_BEGINNING_OF_BLACKROOK_7DABB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Absorb the soul at the beginning of Blackrook Hold, clear the dungeon, then clear Maw of Souls. You must not die at all through both dungeons.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在黑鸦堡垒开始处吸收灵魂，通关地下城，然后通关噬魂之喉。在这两个地下城中你一次都不能死亡。",
+		-- TODO: tw = "",
+	},
+});
+
 local YMIRON = 1502;
 local HARBARON = 1512;
 local HELYA = 1663;
@@ -179,18 +236,17 @@ root(ROOTS.Instances, expansion(EXPANSION.LEGION, {
 				}),
 				Boss(HARBARON, {
 					ach(10411, {	-- Helheim Hath No Fury
-						description = "This is a speed-run style achievement. You must get to and kill Harbaron in under 3 minutes and 30 seconds.",
+						description = THIS_IS_A_SPEED_RUN_STYLE_ACHIEVEMENT_YOU_DESCRIPTION,
 					}),
 				}),
 				Boss(HELYA, {
 					ach(10809),	-- Mythic: Maw of Souls
 					ach(10863),	-- Mythic: Maw of Souls Guild Run
 					ach(10412, {	-- Poor Unfortunate Souls
-						description =
 						-- #if BEFORE 11.2.5
-						"Absorb the soul at the beginning of Blackrook Hold, clear the dungeon, then clear Maw of Souls. You must not die at all through both dungeons.\n\nWARNING: You must do this with a group of 5 players for the buffs to upgrade after each boss kill.",
+						description = ABSORB_THE_SOUL_AT_THE_BEGINNING_OF_BLACKROOK_DESCRIPTION,
 						-- #else
-						"Absorb the soul at the beginning of Blackrook Hold, clear the dungeon, then clear Maw of Souls. You must not die at all through both dungeons.",
+						description = ABSORB_THE_SOUL_AT_THE_BEGINNING_OF_BLACKROOK_7DABB_DESCRIPTION,
 						-- #endif
 						maps = { 751, 752, 753, 754, 755, 756 },	-- Black Rook Hold
 						crs = { 98806 },	-- Soul Essence

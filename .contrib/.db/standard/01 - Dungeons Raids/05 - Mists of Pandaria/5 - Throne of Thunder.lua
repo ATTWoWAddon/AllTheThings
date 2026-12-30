@@ -2,6 +2,152 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local GO_UP_AND_GIVE_THIS_MOB_A_BIG_DESCRIPTION = createLocalizationString({
+	readable = "Go up and give this mob a BIG HUG...just kidding; stay out of its melee range.",
+	constant = "GO_UP_AND_GIVE_THIS_MOB_A_BIG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Go up and give this mob a BIG HUG...just kidding; stay out of its melee range.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "上去给这个怪物一个大大的拥抱……开玩笑的；远离它的近战范围。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_OBTAIN_STACKS_OF_SPRAY_WATER_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "Must obtain 250 stacks of Spray Water from the geysers before Tortos.",
+	constant = "MUST_OBTAIN_STACKS_OF_SPRAY_WATER_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must obtain 250 stacks of Spray Water from the geysers before Tortos.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须在托托斯之前从间歇泉获得 250 层喷水效果。",
+		-- TODO: tw = "",
+	},
+});
+local QUEUE_FOR_HALLS_OF_FLESH_SHAPING_LFR_AT_DESCRIPTION = createLocalizationString({
+	readable = "1. Queue for Halls of Flesh-Shaping LFR at Mogu'Shan Palace in the Vale of Eternal Blos...",
+	constant = "QUEUE_FOR_HALLS_OF_FLESH_SHAPING_LFR_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Queue for Halls of Flesh-Shaping LFR at Mogu'Shan Palace in the Vale of Eternal Blossoms. If you can't see the LFR queue NPC, speak to Zidormi outside to change phase.\n2. Kill Durumu and loot Durumu's Glass Pupil, then use the item, it doesn't matter where you target the throw.\n3. Wait for the candles around the edge of the platform to spawn in, then head for the purple circle with the cauldrons and the book.\n4. Click the book to get started. :)\n\nYou'll be shown a puzzle that connects some of the candles with coloured beams. You have to count how many beams there are of each colour and click the corresponding cauldron colour that many times.\ne.g 2 candles are connected with 1 beam of green light. Click the green cauldron once.\nYou can keep track of your clicks in your buffs. Once you have the numbers right, click the book to proceed. If you're wrong, the book will knock you over and reset your buffs but will not reset the whole chain of puzzles. You can also right-click off the buff if you overshoot to avoid resetting all of them.\nAs the puzzles progress and get more complicated, the purple cauldron will start giving you more than 1 stack of the purple buff when you click it. This is to help you get to the higher numbers faster. Be careful when you start spam clicking!\n\nTo calculate the higher purple numbers:\nThere are a couple different methods to count them, however the easiest way is using the automatic calculator linked in the WoWhead comments for this item.\n\nThanks to Fiamma from WoWhead for the comment.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 在锦绣谷的魔古山宫殿排队进入随机团队副本“血肉塑造大厅”。如果看不到随机团队的排队角色，请与外面的希多尔米交谈来切换位面。\n2. 击败杜鲁姆并拾取杜鲁姆的玻璃瞳孔，然后使用该物品，投掷的目标位置并不重要。\n3. 等待平台边缘的蜡烛出现，然后前往带有大锅和书本的紫色圆圈处。\n4. 点击书本开始。 :)\n\n你会看到一个谜题，其中一些蜡烛由彩色光束相连。你需要数出每种颜色光束的数量，然后点击对应颜色的大锅那么多次。\n例如，2 根蜡烛由 1 道绿色光束相连，就点击绿色大锅一次。\n你可以在增益效果中查看已点击的次数。数字正确后，点击书本继续。如果点错了，书本会把你击倒并重置你的增益效果，但不会重置整个谜题链。如果点多了，也可以右键点击取消增益效果，以免全部重置。\n随着谜题推进、难度提高，紫色大锅在点击后会开始给予超过 1 层的紫色增益效果。这是为了帮你更快达到较大的数字。开始连续狂点时请小心！\n\n要计算较大的紫色数字：\n有几种不同的方法，不过最简单的是使用该物品的 Wowhead 评论区中提供的自动计算器。\n\n感谢 Wowhead 的菲亚玛提供此评论。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_IS_AWARDED_AS_A_CONSOLATION_PRIZE_354E5_DESCRIPTION = createLocalizationString({
+	readable = "This item is awarded as a consolation prize to players who did not win loot after defea...",
+	constant = "THIS_ITEM_IS_AWARDED_AS_A_CONSOLATION_PRIZE_354E5_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is awarded as a consolation prize to players who did not win loot after defeating a boss encounter in the Raid Finder mode of Throne of Thunder.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品会作为安慰奖发放给在随机团队模式“雷电王座”中击败首领后未赢得战利品的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_CAN_DROP_FROM_ANY_OF_THE_BOSSES_E50A5_DESCRIPTION = createLocalizationString({
+	readable = "These can drop from any of the bosses.",
+	constant = "THESE_CAN_DROP_FROM_ANY_OF_THE_BOSSES_E50A5_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These can drop from any of the bosses.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品可能由任意首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ONLY_DROPS_IN_LFR_DESCRIPTION = createLocalizationString({
+	readable = "This only drops in LFR.",
+	constant = "THIS_ONLY_DROPS_IN_LFR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This only drops in LFR.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品仅在随机团队副本中掉落。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_FROM_COMPLETING_THE_WEEKLY_RAID_QUEST_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Awarded from completing the Weekly Raid Quest. This bag contains gold, flasks, reagents...",
+	constant = "AWARDED_FROM_COMPLETING_THE_WEEKLY_RAID_QUEST_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded from completing the Weekly Raid Quest.\n\nThis bag contains gold, flasks, reagents, epic necklaces, and has chance to drop a Primal Egg.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成每周团队副本任务后获得。\n\n这个袋子包含金币、合剂、材料、史诗项链，并且有几率掉落原始之卵。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_CAN_DROP_FROM_ANY_OF_THE_BOSSES_58F1B_DESCRIPTION = createLocalizationString({
+	readable = "These can drop from any of the bosses other than Ra-den.",
+	constant = "THESE_CAN_DROP_FROM_ANY_OF_THE_BOSSES_58F1B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These can drop from any of the bosses other than Ra-den.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品可能由除莱登以外的任意首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local TOKENS = {
 	RAIDFINDER = {
 		CONQUEROR = {	-- Paladin, Priest, Warlock
@@ -720,7 +866,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					})),
 					n(ZONE_DROPS, {
 						i(98136, {	-- Gastropod Shell (TOY!)
-							description = "Go up and give this mob a BIG HUG...just kidding; stay out of its melee range.",
+							description = GO_UP_AND_GIVE_THIS_MOB_A_BIG_DESCRIPTION,
 							crs = { 68220 },	-- Gastropod
 						}),
 						i(94125, {	-- Living Sandling (PET!)
@@ -748,7 +894,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						crs = { 67977 },	-- Tortos
 						groups = {
 							i(98132, {	-- Shado-Pan Geyser Gun (TOY!)
-								description = "Must obtain 250 stacks of Spray Water from the geysers before Tortos.",
+								description = MUST_OBTAIN_STACKS_OF_SPRAY_WATER_FROM_THE_DESCRIPTION,
 								timeline = { ADDED_5_3_0 },
 							}),
 						},
@@ -772,7 +918,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						crs = { 68036 },	-- Durumu the Forgotten
 						groups = {
 							header(HEADERS.Item, 212750, {	-- Grimoire of the Ancient Observer
-								description = "1. Queue for Halls of Flesh-Shaping LFR at Mogu'Shan Palace in the Vale of Eternal Blossoms. If you can't see the LFR queue NPC, speak to Zidormi outside to change phase.\n2. Kill Durumu and loot Durumu's Glass Pupil, then use the item, it doesn't matter where you target the throw.\n3. Wait for the candles around the edge of the platform to spawn in, then head for the purple circle with the cauldrons and the book.\n4. Click the book to get started. :)\n\nYou'll be shown a puzzle that connects some of the candles with coloured beams. You have to count how many beams there are of each colour and click the corresponding cauldron colour that many times.\ne.g 2 candles are connected with 1 beam of green light. Click the green cauldron once.\nYou can keep track of your clicks in your buffs. Once you have the numbers right, click the book to proceed. If you're wrong, the book will knock you over and reset your buffs but will not reset the whole chain of puzzles. You can also right-click off the buff if you overshoot to avoid resetting all of them.\nAs the puzzles progress and get more complicated, the purple cauldron will start giving you more than 1 stack of the purple buff when you click it. This is to help you get to the higher numbers faster. Be careful when you start spam clicking!\n\nTo calculate the higher purple numbers:\nThere are a couple different methods to count them, however the easiest way is using the automatic calculator linked in the WoWhead comments for this item.\n\nThanks to Fiamma from WoWhead for the comment.",
+								description = QUEUE_FOR_HALLS_OF_FLESH_SHAPING_LFR_AT_DESCRIPTION,
 								cost = {{"i",211949,1}},	-- Durumu's Glass Pupil
 								timeline = { ADDED_10_2_5 },
 								groups = {
@@ -837,7 +983,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				-- #endif
 				groups = {
 					i(95343, {	-- Treasures of the Thunder
-						description = "This item is awarded as a consolation prize to players who did not win loot after defeating a boss encounter in the Raid Finder mode of Throne of Thunder.",
+						description = THIS_ITEM_IS_AWARDED_AS_A_CONSOLATION_PRIZE_354E5_DESCRIPTION,
 						timeline = { ADDED_5_0_4, REMOVED_8_0_1 },
 						sym = {MOP_SYM_PETS},
 						groups = {
@@ -867,7 +1013,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 						},
 					}),
 					n(COMMON_BOSS_DROPS, {
-						description = "These can drop from any of the bosses.",
+						description = THESE_CAN_DROP_FROM_ANY_OF_THE_BOSSES_E50A5_DESCRIPTION,
 						crs = {
 							69465,	-- Jin'rokh the Breaker
 							68476,	-- Horridon
@@ -1101,7 +1247,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 							crs = { 69017 },	-- Primordius
 							groups = {
 								i(97959, {	-- Living Fluid (PET!)
-									description = "This only drops in LFR.",
+									description = THIS_ONLY_DROPS_IN_LFR_DESCRIPTION,
 									timeline = { ADDED_5_3_0 },
 								}),
 								i(95758),	-- Acid-Spine Bonemace
@@ -1228,7 +1374,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 			-- #endif
 			d(DIFFICULTY.LEGACY_RAID.MULTI.NORMAL_HEROIC, {
 				i(97153, {	-- Spoils of the Thunder King
-					description = "Awarded from completing the Weekly Raid Quest.\n\nThis bag contains gold, flasks, reagents, epic necklaces, and has chance to drop a Primal Egg.",
+					description = AWARDED_FROM_COMPLETING_THE_WEEKLY_RAID_QUEST_THIS_DESCRIPTION,
 					groups = {
 						i(95215),	-- Abandoned Zandalari Bucklebreaker
 						i(95202),	-- Necklace of the Terra-Cotta Archer
@@ -1565,7 +1711,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				ignoreBonus = true,
 				groups = {
 					n(COMMON_BOSS_DROPS, {
-						description = "These can drop from any of the bosses.",
+						description = THESE_CAN_DROP_FROM_ANY_OF_THE_BOSSES_E50A5_DESCRIPTION,
 						crs = {
 							69465,	-- Jin'rokh the Breaker
 							68476,	-- Horridon
@@ -2163,7 +2309,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 				ignoreBonus = true,
 				groups = {
 					n(COMMON_BOSS_DROPS, {
-						description = "These can drop from any of the bosses other than Ra-den.",
+						description = THESE_CAN_DROP_FROM_ANY_OF_THE_BOSSES_58F1B_DESCRIPTION,
 						crs = {
 							69465,	-- Jin'rokh the Breaker
 							68476,	-- Horridon

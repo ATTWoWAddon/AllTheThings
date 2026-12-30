@@ -3,6 +3,45 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local INTERACT_WITH_IT_FOR_A_CHANCE_FOR_A_DESCRIPTION = createLocalizationString({
+	readable = "Interact with it for a 10% chance for a free Crystallized Augment Rune. At renown 14, y...",
+	constant = "INTERACT_WITH_IT_FOR_A_CHANCE_FOR_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with it for a 10% chance for a free Crystallized Augment Rune.\n\nAt renown 14, you are guaranteed at least one.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与它互动有 10% 的几率获得一个免费的结晶强化符文。\n\n名望达到 14 级时，至少保证获得一个。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_A_SMALL_CHANCE_DROPPING_AS_PERSONAL_LOOT_DESCRIPTION = createLocalizationString({
+	readable = "Has a small chance dropping as Personal Loot from One-Armed Bandit once you have reache...",
+	constant = "HAS_A_SMALL_CHANCE_DROPPING_AS_PERSONAL_LOOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a small chance dropping as Personal Loot from One-Armed Bandit once you have reached Renown 15 with the Gallagio Loyalty Rewards Club.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你在加乐宫忠诚奖励俱乐部的名望达到 15 级后，有较小几率从独臂大盗身上以个人拾取方式掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local VEXIE = 2639;
 local CARNAGE = 2640;
 local RIK = 2641;
@@ -277,7 +316,7 @@ InstanceHelper.UpgradeMapping = {
 -- The upgrade track must sit on the Catalyst object itself: the runtime lookup selects by catalystID, finds the node carrying the matching trackID, then pops its Class headers.
 local TheCatalyst = function(upgradeTrackID, groups)
 	return o(456208, {	-- The Catalyst
-		description = "This allows converting certain pieces of gear into Tier items for your Class.\n\nMake sure to equip your item first before converting it.",
+		description = [[~L.THIS_ALLOWS_CONVERTING_CERTAIN_PIECES_OF_GEAR_INTO_DESCRIPTION]],
 		coord = { 50.0, 54.2, DORNOGAL },
 		modelScale = 4,
 		catalystID = 10,	-- ItemBonus.Value_0 TWW:S2
@@ -476,7 +515,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 				}))),
 				n(TREASURES, {
 					o(505248, {	-- Rune Dispenser
-						description = "Interact with it for a 10% chance for a free Crystallized Augment Rune.\n\nAt renown 14, you are guaranteed at least one.",
+						description = INTERACT_WITH_IT_FOR_A_CHANCE_FOR_A_DESCRIPTION,
 						questID	= 89350,
 						minReputation = { FACTION_GALLAGIO, 2 },
 						isWeekly = true,
@@ -661,7 +700,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TWW, {
 					i(232526,{ provider = { "i", 232805 } }),	-- Best-in-Slots
 					i(232805,{ provider = { "i", 232526 } }),	-- Best-in-Slots
 					i(237578, {	-- Counterfeit Dealer's Chip
-						description = "Has a small chance dropping as Personal Loot from One-Armed Bandit once you have reached Renown 15 with the Gallagio Loyalty Rewards Club.",
+						description = HAS_A_SMALL_CHANCE_DROPPING_AS_PERSONAL_LOOT_DESCRIPTION,
 						minReputation = { FACTION_GALLAGIO, 15 },
 					}),
 				}),

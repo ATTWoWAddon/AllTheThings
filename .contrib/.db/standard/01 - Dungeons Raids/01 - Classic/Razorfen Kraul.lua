@@ -2,6 +2,62 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_DESCRIPTION = createLocalizationString({
+	readable = "This version of the quest is given to players that HAVE NOT completed The Wrath Gate yet.",
+	constant = "THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the quest is given to players that HAVE NOT completed The Wrath Gate yet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本的任务会给予尚未完成《愤怒之门》的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_39024_DESCRIPTION = createLocalizationString({
+	readable = "This version of the quest is given to players that HAVE completed The Wrath Gate.",
+	constant = "THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_39024_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the quest is given to players that HAVE completed The Wrath Gate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本的任务会给予已经完成《愤怒之门》的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_NPC_IS_ALWAYS_PRESENT_SINCE_TO_OBTAIN_DESCRIPTION = createLocalizationString({
+	readable = "This NPC is always present since 10.1.7. To obtain their drops you have to be in an app...",
+	constant = "THIS_NPC_IS_ALWAYS_PRESENT_SINCE_TO_OBTAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This NPC is always present since 10.1.7.\nTo obtain their drops you have to be in an appropriate loot spec or they will not drop. However their drops are also located on other bosses in the dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "自10.1.7起，该非玩家角色会始终出现。\n要获得他们的掉落，你必须使用合适的拾取专精，否则不会掉落。不过他们的掉落物也存在于该地下城的其他首领身上。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(234, {	-- Razorfen Kraul
 		-- #if BEFORE MOP
@@ -61,7 +117,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				q(6522, {	-- An Unholy Alliance (1/2) (Before Wrathgate?)
 					-- #if BEFORE 4.0.3
 					-- #if AFTER 3.3.0
-					description = "This version of the quest is given to players that HAVE NOT completed The Wrath Gate yet.",
+					description = THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_DESCRIPTION,
 					-- #endif
 					-- #endif
 					qs = 17008,	-- Small Scroll (QS!)
@@ -73,7 +129,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				q(14352, {	-- An Unholy Alliance (1/2) (After Wrathgate?)
 					-- #if BEFORE 4.0.3
 					-- #if AFTER 3.3.0
-					description = "This version of the quest is given to players that HAVE completed The Wrath Gate.",
+					description = THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_39024_DESCRIPTION,
 					-- #endif
 					-- #endif
 					qs = 49205,	-- Small Scroll (QS!)
@@ -317,7 +373,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(74900, {	-- Kraulshaper Tukaar
 				-- #if AFTER 10.1.7
-				description = "This NPC is always present since 10.1.7.\nTo obtain their drops you have to be in an appropriate loot spec or they will not drop. However their drops are also located on other bosses in the dungeon.",
+				description = THIS_NPC_IS_ALWAYS_PRESENT_SINCE_TO_OBTAIN_DESCRIPTION,
 				-- #endif
 				timeline = { ADDED_6_0_2 },
 				groups = {
@@ -328,7 +384,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(6168, {	-- Roogug
 				timeline = { REMOVED_6_0_2 },
 				-- #if BEFORE 4.0.3
-				description = "Warriors will need to kill this boss for their racial armor quest. If you are the leader of the group, don't be surprised if they ask to kill this boss first.",
+				description = [[~L.WARRIORS_WILL_NEED_TO_KILL_THIS_BOSS_FOR_DESCRIPTION]],
 				groups = {
 					i(6841, {	-- Vial of Phlogiston
 						timeline = { REMOVED_4_0_3 },
@@ -409,7 +465,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				n(4842, {	-- Earthcaller Halmgar
 					timeline = { REMOVED_6_0_2 },
 					-- #if BEFORE 6.0.2
-					description = "After you kill Overlord Ramtusk, go west over a bridge to a plateau.",
+					description = [[~L.AFTER_YOU_KILL_OVERLORD_RAMTUSK_GO_WEST_OVER_DESCRIPTION]],
 					-- #endif
 					groups = {
 						i(6689),	-- Wind Spirit Staff

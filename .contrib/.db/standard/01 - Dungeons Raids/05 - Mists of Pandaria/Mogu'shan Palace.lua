@@ -3,6 +3,45 @@
 -----------------------------------------------------
 
 ------ Encounter Constants ------
+
+-- Descriptions used by this file.
+local CONTAINS_SOME_GOLD_AND_A_SEVERAL_GREEN_QUALITY_DESCRIPTION = createLocalizationString({
+	readable = "Contains some gold and a several green-quality gems.",
+	constant = "CONTAINS_SOME_GOLD_AND_A_SEVERAL_GREEN_QUALITY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains some gold and a several green-quality gems.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含一些金币和几颗绿色品质的宝石。",
+		-- TODO: tw = "",
+	},
+});
+local AT_HEALTH_THE_BUTTON_ON_SOUTHEAST_SIDE_BECOMES_DESCRIPTION = createLocalizationString({
+	readable = "At 66% health the button on southeast side becomes interactable, and at 33% health the...",
+	constant = "AT_HEALTH_THE_BUTTON_ON_SOUTHEAST_SIDE_BECOMES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At 66% health the button on southeast side becomes interactable, and at 33% health the button on the northwest side becomes interactable. Interact with the second button within 5 seconds after interacting with the first, and pull the boss to either of the laser beams.\n\nWarning: Addons might interfere with the recognition of the achievement objective.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当首领的生命值降至 66% 时，东南侧的按钮会变为可交互；降至 33% 时，西北侧的按钮会变为可交互。与第一个按钮交互后，在 5 秒内与第二个按钮交互，然后把首领拉到任意一道激光束处。\n\n警告：插件可能会干扰成就目标的判定。",
+		-- TODO: tw = "",
+	},
+});
+
 local TRIAL_OF_THE_KING = 708;
 local GEKKAN = 690;
 local XIN = 698;
@@ -109,11 +148,11 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					},
 				}),
 				i(89427, {	-- Ancient Mogu Treasure
-					description = "Contains some gold and a several green-quality gems.",
+					description = CONTAINS_SOME_GOLD_AND_A_SEVERAL_GREEN_QUALITY_DESCRIPTION,
 					cost = { { "i", 87806, 1 } },	-- 1x Ancient Mogu Key
 				}),
 				i(89428, {	-- Ancient Mogu Treasure
-					description = "Contains some gold and a several green-quality gems.",
+					description = CONTAINS_SOME_GOLD_AND_A_SEVERAL_GREEN_QUALITY_DESCRIPTION,
 					cost = { { "i", 87806, 1 } },	-- 1x Ancient Mogu Key
 				}),
 			}),
@@ -198,7 +237,7 @@ root(ROOTS.Instances, expansion(EXPANSION.MOP, {
 					ach(6756),	-- Heroic: Mogu'shan Palace
 					ach(6766),	-- Heroic: Mogu'shan Palace Guild Run
 					ach(6736, {	-- What Does This Button Do?
-						description = "At 66% health the button on southeast side becomes interactable, and at 33% health the button on the northwest side becomes interactable. Interact with the second button within 5 seconds after interacting with the first, and pull the boss to either of the laser beams.\n\nWarning: Addons might interfere with the recognition of the achievement objective.",
+						description = AT_HEALTH_THE_BUTTON_ON_SOUTHEAST_SIDE_BECOMES_DESCRIPTION,
 					}),
 					i(81248, { timeline = { REMOVED_7_1_5 } }),	-- Axebreaker Gauntlets
 					i(81251, { timeline = { REMOVED_7_1_5 } }),	-- Blade Trap Signet

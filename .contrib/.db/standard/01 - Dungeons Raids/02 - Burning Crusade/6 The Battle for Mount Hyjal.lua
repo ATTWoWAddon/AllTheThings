@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local REPUTATION_IS_OBTAINED_FROM_KILLING_MOBS_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Reputation is obtained from killing mobs in the Mount Hyjal raid. Protip: Remain in the...",
+	constant = "REPUTATION_IS_OBTAINED_FROM_KILLING_MOBS_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Reputation is obtained from killing mobs in the Mount Hyjal raid.\n\nProtip: Remain in the Alliance base when it becomes abandoned as an additional wave of mobs will spawn. Additional waves of mobs can be triggered by moving past the boundary of the base. This also applies for the Horde base.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该声望通过在海加尔山团队副本中击杀怪物获得。\n\n小贴士：当联盟基地被放弃时留在那里，因为会刷新额外一波怪物。越过基地边界也可以触发额外的怪物波次。这对部落基地同样适用。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE, {
 	inst(750, {	-- The Battle for Mount Hyjal
 		lore = "The Battle of Mount Hyjal was the final bloody conflict that concluded the Third War. The battle was the culmination of years of fighting between the various mortal forces of Azeroth and the demonic and undead armies of the Burning Legion, and saw the demons' invasion end in decisive failure.\n\nSpecifically, the event took place as part of the invasion of Kalimdor phase of the war, where Archimonde struck directly at the World Tree Nordrassil on Mount Hyjal as part of his endgame. The battle began when a mortal coalition of night elves, Alliance, and New Horde elements arrayed themselves before the World Tree to halt Archimonde's advance. Though they were unable to stand against the Legion indefinitely, they aimed to buy time for Malfurion Stormrage to prepare a proper defense.",
@@ -30,7 +50,7 @@ root(ROOTS.Instances, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE
 				faction(FACTION_THE_SCALE_OF_THE_SANDS, {	-- The Scale of the Sands
 					maps = { CAVERNS_OF_TIME },
 					-- #if AFTER CATA
-					description = "Reputation is obtained from killing mobs in the Mount Hyjal raid.\n\nProtip: Remain in the Alliance base when it becomes abandoned as an additional wave of mobs will spawn. Additional waves of mobs can be triggered by moving past the boundary of the base. This also applies for the Horde base.",
+					description = REPUTATION_IS_OBTAINED_FROM_KILLING_MOBS_IN_THE_DESCRIPTION,
 					-- #endif
 				}),
 			}),

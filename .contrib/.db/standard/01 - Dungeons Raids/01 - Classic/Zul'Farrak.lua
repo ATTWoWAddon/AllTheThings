@@ -2,6 +2,62 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local ONCE_YOU_HAVE_A_RIDING_CROP_YOU_MAY_DESCRIPTION = createLocalizationString({
+	readable = "Once you have a Riding Crop, you may safely vendor this item as the two effects do not...",
+	constant = "ONCE_YOU_HAVE_A_RIDING_CROP_YOU_MAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you have a Riding Crop, you may safely vendor this item as the two effects do not stack. Until then, use it to make mounted travel more efficient.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "一旦你有了马鞭，就可以放心地把此物品卖给商人，因为两种效果不会叠加。在那之前，用它来提高骑乘旅行的效率。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_IS_AVAILABLE_ONLY_IN_PERSONAL_LOOT_DESCRIPTION = createLocalizationString({
+	readable = "This item is available only in personal loot, and requires a class with an Intellect-us...",
+	constant = "THIS_ITEM_IS_AVAILABLE_ONLY_IN_PERSONAL_LOOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is available only in personal loot, and requires a class with an Intellect-using loot spec.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品仅出现在个人拾取中，并且需要职业的拾取专精使用智力。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_NPC_NO_LONGER_NEEDS_MANUALLY_TRIGGERED_TO_DESCRIPTION = createLocalizationString({
+	readable = "This NPC no longer needs manually triggered to open the final boss door. You can move o...",
+	constant = "THIS_NPC_NO_LONGER_NEEDS_MANUALLY_TRIGGERED_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This NPC no longer needs manually triggered to open the final boss door. You can move out of his vicinity (and also fight the group), and he will run to the door.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "现在不再需要手动触发该非玩家角色来打开最终首领的大门。你可以离开他的附近（同时对付那群敌人），他会自己跑向大门。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 	inst(241, {	-- Zul'Farrak
 		-- #if BEFORE MOP
@@ -93,11 +149,10 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						}),
 						i(11122, {	-- Carrot on a Stick
 							-- #if BEFORE WRATH
-							description =
 								-- #if AFTER TBC
-								"Once you have a Riding Crop, you may safely vendor this item as the two effects do not stack. Until then, use it to make mounted travel more efficient.",
+								description = ONCE_YOU_HAVE_A_RIDING_CROP_YOU_MAY_DESCRIPTION,
 								-- #else
-								"Do NOT vendor this item. Keep it with you always. It is best-in-slot when you are traveling long distances on your mount. (Which you do a lot in Classic!)",
+								description = [[~L.DO_NOT_VENDOR_THIS_ITEM_KEEP_IT_WITH_DESCRIPTION]],
 								-- #endif
 							-- #endif
 						}),
@@ -265,21 +320,21 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			n(SPECIAL, {
 				-- #if BEFORE 3.0.8
 				i(9240, {	-- Mallet of Zul'Farrak
-					description = "The Sacred Mallet drops from Qiaga the Keeper on top of the Altar of Zul in Hinterlands. You then bring it to the top of Jintha'alor and use it near the altar to turn into the Mallet of Zul'Farrak so you can summon Gahz'rilla in Zul'Farrak.",
+					description = [[~L.THE_SACRED_MALLET_DROPS_FROM_QIAGA_THE_KEEPER_DESCRIPTION]],
 					coord = { 59.0, 79.6, THE_HINTERLANDS },
 					timeline = { REMOVED_4_0_3 },
 					cost = { { "i", 9241, 1 } },	-- Sacred Mallet
 					cr = 7995,	-- Vile Priestess Hexx
 				}),
 				i(9241, {	-- Sacred Mallet
-					description = "Bring this to the top of Jintha'alor and use it near the altar to turn into the Mallet of Zul'Farrak so you can summon Gahz'rilla in Zul'Farrak.",
+					description = [[~L.BRING_THIS_TO_THE_TOP_OF_JINTHAALOR_AND_DESCRIPTION]],
 					coord = { 49.2, 68.6, THE_HINTERLANDS },
 					timeline = { REMOVED_4_0_3 },
 					cr = 7996,	-- Qiaga the Keeper
 				}),
 				-- #endif
 				i(9372, {	-- Sul'thraze the Lasher
-					description = "You must take both of the swords and combine them to form this weapon.",
+					description = [[~L.YOU_MUST_TAKE_BOTH_OF_THE_SWORDS_AND_DESCRIPTION]],
 					cost = {
 						{ "i", 11086, 1 },	-- Jang'thraze the Protector
 						{ "i", 9379, 1 },	-- Sang'thraze the Deflector
@@ -299,7 +354,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			n(RARES, {
 				n(10080, {	-- Sandarr Dunereaver
-					description = "Items listed for this NPC 'technically' can drop from other creatures in the dungeon, but are extremely rare in comparison.",
+					description = [[~L.ITEMS_LISTED_FOR_THIS_NPC_TECHNICALLY_CAN_DROP_DESCRIPTION]],
 					groups = {
 						i(9512),	-- Blackmetal Cape
 						i(9511),	-- Bloodletter Scalpel
@@ -320,7 +375,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				n(10081, {	-- Dustwraith
 					i(12471, {	-- Desertwalker Cane
 						-- #if AFTER LEGION
-						description = "This item is available only in personal loot, and requires a class with an Intellect-using loot spec.",
+						description = THIS_ITEM_IS_AVAILABLE_ONLY_IN_PERSONAL_LOOT_DESCRIPTION,
 						-- #endif
 					}),
 				}),
@@ -355,7 +410,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			}),
 			-- #if BEFORE MOP
 			n(7796, {	-- Nekrum Gutchewer
-				description = "He's linked to Shadowpriest Sezz'ziz. Both will aggro once the 100 troll assault on the pyramid is complete.",
+				description = [[~L.HES_LINKED_TO_SHADOWPRIEST_SEZZZIZ_BOTH_WILL_AGGRO_DESCRIPTION]],
 				groups = {
 					i(9471, {	-- Nekrum's Medallion
 						races = ALLIANCE_ONLY,
@@ -391,15 +446,14 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(7607, {	-- Weegli Blastfuse
-				description =
 					-- #if AFTER 10.0.5
-					"This NPC no longer needs manually triggered to open the final boss door. You can move out of his vicinity (and also fight the group), and he will run to the door.",
+					description = THIS_NPC_NO_LONGER_NEEDS_MANUALLY_TRIGGERED_TO_DESCRIPTION,
 					-- #else
-					"You must talk to this NPC in order to enter the room with the last boss! If you are not fast enough, their whole party hearthstones out of the instance.",
+					description = [[~L.YOU_MUST_TALK_TO_THIS_NPC_IN_ORDER_DESCRIPTION]],
 					-- #endif
 			}),
 			n(7604, {	-- Sergeant Bly
-				description = "These adventurers initially help you clear the gauntlet leading up to the previous boss, but then they turn on you. You don't have to fight them if no one in your party needs the quest item.",
+				description = [[~L.THESE_ADVENTURERS_INITIALLY_HELP_YOU_CLEAR_THE_GAUNTLET_DESCRIPTION]],
 				qgs = {
 					7608,	-- Murta Grimgut
 					7606,	-- Oro Eyegouge
@@ -410,7 +464,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 				},
 			}),
 			n(7797, {	-- Ruuzlu
-				description = "He's linked to Chief Ukorz Sandscalp, and both are immune to CC. It's generally preferred to kill Ruuzlu first, however.",
+				description = [[~L.HES_LINKED_TO_CHIEF_UKORZ_SANDSCALP_AND_BOTH_DESCRIPTION]],
 			}),
 			e(489, {	-- Chief Ukorz Sandscalp
 				creatureID = 7267,
@@ -439,7 +493,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 			e(483, {	-- Gahz'rilla
 				creatureID = 7273,
 				-- #if BEFORE 3.0.8
-				description = "Someone in your party must have the Mallet of Zul'Farrak to summon this boss!\n\nIf you have it, simply bang the Gong of Zul'Farrak. (after first confirming with your party...)",
+				description = [[~L.SOMEONE_IN_YOUR_PARTY_MUST_HAVE_THE_MALLET_DESCRIPTION]],
 				provider = { "o", 141832 },	-- Gong of Zul'Farrak
 				attunement = { { "i", 9240 } },	-- Mallet of Zul'Farrak
 				-- #endif

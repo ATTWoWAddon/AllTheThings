@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_ONLY_BE_OBTAINED_FROM_CHROMAGGUS_DESCRIPTION = createLocalizationString({
+	readable = "Can only be obtained from Chromaggus.",
+	constant = "CAN_ONLY_BE_OBTAINED_FROM_CHROMAGGUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can only be obtained from Chromaggus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只能从克洛玛古斯处获得。",
+		-- TODO: tw = "",
+	},
+});
+
 local SOD_REMOVED_1_15_4 = {
 };
 
@@ -105,7 +125,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 			n(TREASURES, {
 				applyclassicphase(PHASE_FIVE, o(180667, {	-- Draconic for Dummies
 					timeline = { ADDED_1_9_0, REMOVED_4_0_3 },
-					description = "Located in Blackwing Lair on one of the tables on the ramp after the first wyrmguard overseer pull.",
+					description = [[~L.LOCATED_IN_BLACKWING_LAIR_ON_ONE_OF_THE_DESCRIPTION]],
 					coord = { 32.0, 42.9, BLACKWING_LAIR },
 					groups = {
 						i(21109),	-- Draconic for Dummies [Chapter VII]
@@ -271,7 +291,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 			}),
 			n(14401, {	-- Master Elemental Shaper Krixix
 				-- #if BEFORE WRATH
-				description = "When Krixix is mind controlled, one of the abilities available to the priest will be to teach a friendly target to Smelt Elementium.",
+				description = [[~L.WHEN_KRIXIX_IS_MIND_CONTROLLED_ONE_OF_THE_DESCRIPTION]],
 				groups = { r(22967) },	-- Smelt Elementium
 				-- #else
 				i(44956),	-- Goblin's Guide to Elementium (RECIPE!)
@@ -360,7 +380,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, applyclassicphase(PHASE_THREE
 					-- #if AFTER WOD
 					prof(SKINNING, {
 						i(12607, {	-- Brilliant Chromatic Scale
-							description = "Can only be obtained from Chromaggus.",
+							description = CAN_ONLY_BE_OBTAINED_FROM_CHROMAGGUS_DESCRIPTION,
 						}),
 					}),
 					-- #endif
