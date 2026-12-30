@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AVOID_THE_WAX_DESCRIPTION = createLocalizationString({
+	readable = "Avoid the wax.",
+	constant = "AVOID_THE_WAX_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Avoid the wax.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "避开蜡。",
+		-- TODO: tw = "",
+	},
+});
+local HELP_SINTER_BY_FINDING_HIS_PEBBLE_AND_RETURNING_DESCRIPTION = createLocalizationString({
+	readable = "Help Sinter by finding his Pebble and returning it to him.",
+	constant = "HELP_SINTER_BY_FINDING_HIS_PEBBLE_AND_RETURNING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Help Sinter by finding his Pebble and returning it to him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "找到辛特的小石子并还给他，帮助辛特。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 	n(TREASURES, {
 		header(HEADERS.Achievement, 64721, {	-- Generating Right Angles
@@ -36,7 +74,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				groups = { i(291769) },	-- Chipped Titan Orb (DECOR!)
 			}),
 			o(642616, {	-- Hidden Deepskar Hoard
-				description = "Avoid the wax.",
+				description = AVOID_THE_WAX_DESCRIPTION,
 				coords = {
 					{ 5.5, 57.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },	-- Cave Entrance
 					{ 2.5, 56.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },	-- Treasure
@@ -85,7 +123,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				groups = { i(264511) },	-- Singularity Core (DECOR!)
 			}),
 			header(HEADERS.Object, 654912, {	-- Sinter's Gift
-				description = "Help Sinter by finding his Pebble and returning it to him.",
+				description = HELP_SINTER_BY_FINDING_HIS_PEBBLE_AND_RETURNING_DESCRIPTION,
 				coord = { 18.5, 17.1, MAP.MIDNIGHT.THE_MANTLE_VAULT },	-- Cave Entrance
 				groups = {
 					o(654593, {	-- Lost Azerite Pebble
@@ -240,7 +278,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 		}),
 		-- Repeatables
 		o(653593, {	-- Deepskar Loot
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 		}),
 	}),
 });

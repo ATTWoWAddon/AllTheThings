@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_VENDOR_IS_ONLY_VISIBLE_DURING_THE_STORMS_DESCRIPTION = createLocalizationString({
+	readable = "This Vendor is only visible during the Storm's Fury event.",
+	constant = "THIS_VENDOR_IS_ONLY_VISIBLE_DURING_THE_STORMS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Vendor is only visible during the Storm's Fury event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该商人仅在风暴之怒事件期间可见。",
+		-- TODO: tw = "",
+	},
+});
+local POSSIBLE_BOSS_AT_THE_END_OF_THE_STORMS_DESCRIPTION = createLocalizationString({
+	readable = "Possible Boss at the end of the Storm's Fury Event.",
+	constant = "POSSIBLE_BOSS_AT_THE_END_OF_THE_STORMS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Possible Boss at the end of the Storm's Fury Event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "风暴之怒事件结束时可能出现的首领。",
+		-- TODO: tw = "",
+	},
+});
+
 local ESSENCE_OF_THE_STORM = 202039;
 local ELEMENTAL_OVERFLOW = 2118;
 
@@ -254,7 +292,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						},
 					}),
 					n(199541, {	-- Tarnormu <Temporal Squadron Commander>
-						description = "This Vendor is only visible during the Storm's Fury event.",
+						description = THIS_VENDOR_IS_ONLY_VISIBLE_DURING_THE_STORMS_DESCRIPTION,
 						coord = { 60.8, 46.6, THE_PRIMALIST_FUTURE },
 						groups = {
 							i(202096),	-- Armaments of the Scale
@@ -269,21 +307,21 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 				},
 			}),
 			n(199502, {		-- Glakis, Winter's Wrath
-				description = "Possible Boss at the end of the Storm's Fury Event.",
+				description = POSSIBLE_BOSS_AT_THE_END_OF_THE_STORMS_DESCRIPTION,
 				timeline = { ADDED_10_0_5 },
 				groups	= {
 					i(204215),	-- Dormanted Primordial Fragment
 				},
 			}),
 			n(199667, {		-- Nimbulatus, Storm's Wrath
-				description = "Possible Boss at the end of the Storm's Fury Event.",
+				description = POSSIBLE_BOSS_AT_THE_END_OF_THE_STORMS_DESCRIPTION,
 				timeline = { ADDED_10_0_5 },
 				groups	= {
 					i(204215),	-- Dormanted Primordial Fragment
 				},
 			}),
 			n(200439, {		-- Seismodor, Earth's Wrath
-				description = "Possible Boss at the end of the Storm's Fury Event.",
+				description = POSSIBLE_BOSS_AT_THE_END_OF_THE_STORMS_DESCRIPTION,
 				timeline = { ADDED_10_0_5 },
 				groups	= {
 					i(204215),	-- Dormanted Primordial Fragment

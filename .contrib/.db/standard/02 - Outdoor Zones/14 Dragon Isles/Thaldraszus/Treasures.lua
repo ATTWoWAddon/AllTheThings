@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local BRING_NEARBY_ACORN_TO_TREE_DESCRIPTION = createLocalizationString({
+	readable = "Bring nearby Acorn to Tree.",
+	constant = "BRING_NEARBY_ACORN_TO_TREE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring nearby Acorn to Tree.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把附近的橡果带给树。",
+		-- TODO: tw = "",
+	},
+});
+local IN_A_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "In a Cave.",
+	constant = "IN_A_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In a Cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在一个洞穴内。",
+		-- TODO: tw = "",
+	},
+});
+local UNDERNEATH_THE_RIGHT_FOOT_OF_THE_TITAN_STATUE_DESCRIPTION = createLocalizationString({
+	readable = "Underneath the right foot of the titan statue.",
+	constant = "UNDERNEATH_THE_RIGHT_FOOT_OF_THE_TITAN_STATUE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Underneath the right foot of the titan statue.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在泰坦雕像的右脚下方。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THALDRASZUS, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -10,7 +66,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 				coord = { 60.1, 85.0, THALDRASZUS },
 			}),
 			n(196172, {	-- Acorn Harvester
-				description = "Bring nearby Acorn to Tree.",
+				description = BRING_NEARBY_ACORN_TO_TREE_DESCRIPTION,
 				coord = { 49.4, 63.1, THALDRASZUS },
 				questID = 70611,
 				groups = {
@@ -30,7 +86,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 				coord = { 62.4, 15.9, THALDRASZUS },
 			}),
 			o(381223, {	-- Cracked Hourglass
-				description = "In a Cave.",
+				description = IN_A_CAVE_DESCRIPTION,
 				coord = { 33.9, 76.9, THALDRASZUS },
 				questID = 70607,
 				cost = { { "i", 199068, 1 } },	-- 1x Time-Lost Memo
@@ -44,7 +100,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 			}),
 			o(380429, {	-- Golden Claw
 				coord = { 38.8, 45.01, THALDRASZUS },
-				description = "Underneath the dragon statue.",
+				description = [[~L.UNDERNEATH_THE_DRAGON_STATUE_DESCRIPTION]],
 				groups = {
 					i(198540),	-- Golden Claw
 				},
@@ -60,7 +116,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 			}),
 			o(381361, {	-- Precious Stone Fragment
 				coord = { 57.1, 64.6, THALDRASZUS },
-				description = "Underneath the right foot of the titan statue.",
+				description = UNDERNEATH_THE_RIGHT_FOOT_OF_THE_TITAN_STATUE_DESCRIPTION,
 				groups = {
 					i(199893),	-- Precious Stone Fragments
 				},

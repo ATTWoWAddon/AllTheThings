@@ -1,3 +1,329 @@
+-- Descriptions used by this file.
+local CAN_BE_FOUND_ON_JAGUERO_ISLE_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found on Jaguero Isle in The Cape of Stranglethorn. They only spawn when it's ra...",
+	constant = "CAN_BE_FOUND_ON_JAGUERO_ISLE_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found on Jaguero Isle in The Cape of Stranglethorn. They only spawn when it's raining on the island, and this area has its own unique weather pattern. Although it might be raining in Stranglethorn, it may not be raining on the Isle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在荆棘谷海角的加奎罗岛找到。它们只在岛上降雨时刷新，而该区域有自己独特的天气规律。虽然荆棘谷可能在下雨，但岛上未必在下雨。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_RELIABLY_AS_SECONDARY_PETS_ALONGSIDE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found reliably as secondary pets alongside Baby Apes, but also found in Booty Bay.",
+	constant = "CAN_BE_FOUND_RELIABLY_AS_SECONDARY_PETS_ALONGSIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found reliably as secondary pets alongside Baby Apes, but also found in Booty Bay.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以稳定地在幼猿身旁作为次要宠物找到，不过在藏宝海湾也能发现它们。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_DID_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available if you DID NOT complete The Source of the Corruption and T...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_DID_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available if you DID NOT complete |cff4a54e8The Source of the Corruption|r and |cff4a54e8The Mosh'Ogg Bounty|r in Northern Stranglethorn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅在你尚未在北荆棘谷完成|cff4a54e8腐化之源|r和|cff4a54e8莫什奥格的赏金|r时才能接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_DID_27B07_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available if you DID complete The Source of the Corruption and The M...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_DID_27B07_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available if you DID complete |cff4a54e8The Source of the Corruption|r and |cff4a54e8The Mosh'Ogg Bounty|r in Northern Stranglethorn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅在你已经在北荆棘谷完成|cff4a54e8腐化之源|r和|cff4a54e8莫什奥格的赏金|r时才能接取。",
+		-- TODO: tw = "",
+	},
+});
+local ALTHOUGH_MARKED_AS_REMOVED_THIS_QUEST_IS_USED_DESCRIPTION = createLocalizationString({
+	readable = "Although marked as removed, this Quest is used as a Hidden Trigger for the quest 'A Dis...",
+	constant = "ALTHOUGH_MARKED_AS_REMOVED_THIS_QUEST_IS_USED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Although marked as removed, this Quest is used as a Hidden Trigger for the quest '|cFFFFD700A Dish Best Served Huge|r' (26602).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "虽然被标记为已移除，此任务仍被用作任务“|cFFFFD700超大份的复仇|r”（26602）的隐藏触发器。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_200G_DESCRIPTION = createLocalizationString({
+	readable = "Contains 200g.",
+	constant = "CONTAINS_200G_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains 200g.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "内含200金币。",
+		-- TODO: tw = "",
+	},
+});
+local ATTACK_ZANZIL_FIRST_TO_INTERRUPT_THE_CAST_DESCRIPTION = createLocalizationString({
+	readable = "Attack Zanzil first to interrupt the cast.",
+	constant = "ATTACK_ZANZIL_FIRST_TO_INTERRUPT_THE_CAST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Attack Zanzil first to interrupt the cast.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "先攻击赞吉尔，以打断其施法。",
+		-- TODO: tw = "",
+	},
+});
+local IVE_KILLED_THOUSANDS_OF_PLAYERS_IVE_COMMITTED_GENOCIDE_DESCRIPTION = createLocalizationString({
+	readable = "\"I've killed thousands of players. I've committed genocide on entire species. Yet this...",
+	constant = "IVE_KILLED_THOUSANDS_OF_PLAYERS_IVE_COMMITTED_GENOCIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\"I've killed thousands of players. I've committed genocide on entire species. Yet this was the first time I've felt sad about killing anything in WoW. Good night, sweet queen.\"\n -rabiesarebad (WoWHead)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "“我杀过成千上万的玩家，对整个种族施行过灭绝。可这却是我在《魔兽世界》里第一次为杀掉任何生命而感到悲伤。晚安，亲爱的女王。”\n -雷比斯阿巴德（Wowhead）",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_PAY_PRETTY_BOY_DUNCAN_JUST_OUTSIDE_DESCRIPTION = createLocalizationString({
+	readable = "You can pay \"Pretty Boy\" Duncan (just outside the door from the lower decks) 1g to swab...",
+	constant = "YOU_CAN_PAY_PRETTY_BOY_DUNCAN_JUST_OUTSIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can pay \"Pretty Boy\" Duncan (just outside the door from the lower decks) 1g to swab the decks for you if you don't want to do the minigame.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你不想玩这个小游戏，可以付给“小白脸”邓肯（就在下层甲板的门外）1金币，让他替你擦洗甲板。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_COMPLETE_AT_LEAST_ONE_OF_DESCRIPTION = createLocalizationString({
+	readable = "You need to complete at least one of [Kill-Collect], [Mok'rash the Cleaver], or [Mukla'...",
+	constant = "YOU_NEED_TO_COMPLETE_AT_LEAST_ONE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to complete at least one of [Kill-Collect], [Mok'rash the Cleaver], or [Mukla's Demise] to pick up this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须至少完成[杀戮与收集]、[屠夫莫克拉什]或[穆克拉之死]其中之一，才能接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local SWIMS_IN_A_CIRCLE_NEAR_THE_DOCK_DESCRIPTION = createLocalizationString({
+	readable = "Swims in a circle near the dock.",
+	constant = "SWIMS_IN_A_CIRCLE_NEAR_THE_DOCK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Swims in a circle near the dock.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在码头附近绕圈游动。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_269BA_DESCRIPTION = createLocalizationString({
+	readable = "This version of the quest is given to players that have completed 'Mok'thardin's Enchan...",
+	constant = "THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_269BA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the quest is given to players that have completed '|cffe50d12Mok'thardin's Enchantment|r' quest chain prior to the Cataclysm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本的任务会给予在大灾变之前完成过“|cffe50d12莫克萨丁的附魔|r”任务线的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_ABANDON_THIS_QUEST_TALK_TO_MAYWIKI_DESCRIPTION = createLocalizationString({
+	readable = "If you abandon this quest, talk to Maywiki at Explorers' League Digsite.",
+	constant = "IF_YOU_ABANDON_THIS_QUEST_TALK_TO_MAYWIKI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you abandon this quest, talk to |cFFFFD700Maywiki|r at |cFFFFD700Explorers' League Digsite|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你放弃此任务，请与|cFFFFD700探险者协会挖掘场|r的|cFFFFD700玛伊维琪|r交谈。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_ABANDON_THIS_QUEST_TALK_TO_CHABAL_DESCRIPTION = createLocalizationString({
+	readable = "If you abandon this quest, talk to Chabal in Hardwrench Hideaway.",
+	constant = "IF_YOU_ABANDON_THIS_QUEST_TALK_TO_CHABAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you abandon this quest, talk to |cFFFFD700Chabal|r in |cFFFFD700Hardwrench Hideaway|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你放弃此任务，请与|cFFFFD700硬钳藏身处|r的|cFFFFD700查巴尔|r交谈。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_INSIDE_CRYSTALVEIN_MINE_DESCRIPTION = createLocalizationString({
+	readable = "Found inside Crystalvein Mine.",
+	constant = "FOUND_INSIDE_CRYSTALVEIN_MINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found inside Crystalvein Mine.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于晶脉矿洞内。",
+		-- TODO: tw = "",
+	},
+});
+local WARNING_FREE_FOR_ALL_PVP_EVENT_CHEST_IS_DESCRIPTION = createLocalizationString({
+	readable = "WARNING: FREE-FOR-ALL PVP EVENT Chest is dropped in arena every 3 hours, starting at mi...",
+	constant = "WARNING_FREE_FOR_ALL_PVP_EVENT_CHEST_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "WARNING: FREE-FOR-ALL PVP EVENT\n\nChest is dropped in arena every 3 hours, starting at midnight.\n\n00:00/12PM, 03:00/3AM, 06:00/6AM, 09:00/9AM,\n12:00/12AM, 15:00/3PM, 18:00/6PM, 21:00/9PM",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "警告：自由混战的玩家对战活动\n\n宝箱每3小时在竞技场掉落一次，从午夜开始。\n\n00:00/午夜12点，03:00/凌晨3点，06:00/早上6点，09:00/上午9点，\n12:00/正午12点，15:00/下午3点，18:00/傍晚6点，21:00/晚上9点",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_DONT_HAVE_THE_REQUIRED_REPUTATION_WITH_DESCRIPTION = createLocalizationString({
+	readable = "If you don't have the required reputation with Bloodsail Buccaneers, these pets are als...",
+	constant = "IF_YOU_DONT_HAVE_THE_REQUIRED_REPUTATION_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you don't have the required reputation with Bloodsail Buccaneers, these pets are also sold in Booty Bay by Narkk.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你没有血帆海盗所需的声望，这些宠物也可以从藏宝海湾的纳克那里购买。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_ARE_COMPLETELY_USELESS_AS_FAR_AS_WE_DESCRIPTION = createLocalizationString({
+	readable = "These are completely useless as far as we know. I bought one of each and they're sittin...",
+	constant = "THESE_ARE_COMPLETELY_USELESS_AS_FAR_AS_WE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These are completely useless as far as we know. I bought one of each and they're sitting in my bank just in case Blizzard ever removes the vendor.\n - Crieve",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "据我们所知，这些物品完全没用。我每种各买了一个放在银行里，以防暴雪哪天移除了这个商人。\n -克里夫",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -48,11 +374,11 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			}},
 			groups = {
 				pet(411, {	-- Baby Ape (PET!)
-					description = "Can be found on Jaguero Isle in The Cape of Stranglethorn. They only spawn when it's raining on the island, and this area has its own unique weather pattern. Although it might be raining in Stranglethorn, it may not be raining on the Isle.",
+					description = CAN_BE_FOUND_ON_JAGUERO_ISLE_IN_THE_DESCRIPTION,
 				}),
 				pet(401),	-- Strand Crab (PET!)
 				pet(410, {	-- Wharf Rat (PET!)
-					description = "Can be found reliably as secondary pets alongside Baby Apes, but also found in Booty Bay.",
+					description = CAN_BE_FOUND_RELIABLY_AS_SECONDARY_PETS_ALONGSIDE_DESCRIPTION,
 				}),
 			},
 		}),
@@ -309,7 +635,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				timeline = { ADDED_4_0_3 },
 			}),
 			q(4621, {	-- Avast Ye, Admiral!
-				description = "This quest also requires you to be hated or lower with Booty Bay.",
+				description = [[~L.THIS_QUEST_ALSO_REQUIRES_YOU_TO_BE_HATED_DESCRIPTION]],
 				sourceQuest = 1036,	-- Avast Ye, Scallywag
 				qg = 2546,	-- Fleet Master Firallon
 				coord = { 46.7, 95.2, THE_CAPE_OF_STRANGLETHORN },
@@ -501,7 +827,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				},
 			}),
 			q(26826, {	-- Dask "The Flask" Gobfizzle
-				description = "This quest is only available if you DID NOT complete |cff4a54e8The Source of the Corruption|r and |cff4a54e8The Mosh'Ogg Bounty|r in Northern Stranglethorn.",
+				description = THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_DID_DESCRIPTION,
 				sourceQuest = 28702,	-- Hero's Call: The Cape of Stranglethorn
 				qg = 44082,	-- Bronwyn Hewstrike
 				qi = 58490,	-- Opened Mosh'Ogg Bounty
@@ -510,7 +836,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(26825, {	-- Dask "The Flask" Gobfizzle
-				description = "This quest is only available if you DID complete |cff4a54e8The Source of the Corruption|r and |cff4a54e8The Mosh'Ogg Bounty|r in Northern Stranglethorn.",
+				description = THIS_QUEST_IS_ONLY_AVAILABLE_IF_YOU_DID_27B07_DESCRIPTION,
 				sourceQuest = 28702,	-- Hero's Call: The Cape of Stranglethorn
 				qg = 44082,	-- Bronwyn Hewstrike
 				qi = 58490,	-- Opened Mosh'Ogg Bounty
@@ -690,11 +1016,10 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				lvl = 35,
 				groups = {
 					q(619, {	-- Enticing Negolash
-						description =
 							-- #if AFTER CATA
-							"Although marked as removed, this Quest is used as a Hidden Trigger for the quest '|cFFFFD700A Dish Best Served Huge|r' (26602).",
+							description = ALTHOUGH_MARKED_AS_REMOVED_THIS_QUEST_IS_USED_DESCRIPTION,
 							-- #else
-							"This quest is repeatable, but can only be completed while you have the quest \"Facing Negolash\" in your quest log.",
+							description = [[~L.THIS_QUEST_IS_REPEATABLE_BUT_CAN_ONLY_BE_57B17_DESCRIPTION]],
 							-- #endif
 						provider = { "o", 2289 },	-- Ruined Lifeboat
 						-- #if AFTER CATA
@@ -742,7 +1067,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 						cost = {{ "i", 90561, 1 }},	-- Eternium Rose
 					}),
 					i(122677, {	-- Bag of Gold
-						description = "Contains 200g.",
+						description = CONTAINS_200G_DESCRIPTION,
 					}),
 				},
 			}),
@@ -882,7 +1207,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 							{ "n", 43255 },	-- Zanzil the Outcast
 						},
 						coord = { 78.0, 43.8, NORTHERN_STRANGLETHORN },
-						description = "Attack Zanzil first to interrupt the cast.",
+						description = ATTACK_ZANZIL_FIRST_TO_INTERRUPT_THE_CAST_DESCRIPTION,
 					}),
 				},
 			},
@@ -1541,7 +1866,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 							objective(3, {	-- 0/1 Cow Head
 								provider = { "i", 59147 },	-- Cow Head
 								coord = { 43.2, 71.6, THE_CAPE_OF_STRANGLETHORN },
-								description = "\"I've killed thousands of players. I've committed genocide on entire species. Yet this was the first time I've felt sad about killing anything in WoW. Good night, sweet queen.\"\n -rabiesarebad (WoWHead)",
+								description = IVE_KILLED_THOUSANDS_OF_PLAYERS_IVE_COMMITTED_GENOCIDE_DESCRIPTION,
 								cr = 43505,	-- Bossy
 							}),
 							objective(1, {	-- 0/1 Head of Fleet Master Seahorn
@@ -1743,7 +2068,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 							{ "n",  43511 },	-- Deck Stain
 							{ "o", 204422 },	-- Swabbie's Mop
 						},
-						description = "You can pay \"Pretty Boy\" Duncan (just outside the door from the lower decks) 1g to swab the decks for you if you don't want to do the minigame.",
+						description = YOU_CAN_PAY_PRETTY_BOY_DUNCAN_JUST_OUTSIDE_DESCRIPTION,
 					}),
 					i(61578),	-- Cleaning Britches
 					i(61580),	-- Swabbie's Booties
@@ -1853,7 +2178,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				},
 			}),
 			q(26609, {	-- The Bloodsail Buccaneers
-				description = "You need to complete at least one of [Kill-Collect], [Mok'rash the Cleaver], or [Mukla's Demise] to pick up this quest.",
+				description = YOU_NEED_TO_COMPLETE_AT_LEAST_ONE_OF_DESCRIPTION,
 				sourceQuests = {
 					26595,	-- Kill-Collect
 					26601,	-- Mok'rash the Cleaver
@@ -1893,7 +2218,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				lvl = 35,
 			}),
 			q(26696, {	-- The Call of Kalimdor (H)
-				description = "Swims in a circle near the dock.",
+				description = SWIMS_IN_A_CIRCLE_NEAR_THE_DOCK_DESCRIPTION,
 				qg = 48797,	-- Gim'hila
 				coord = { 39.6, 68.5, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
@@ -2030,7 +2355,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				},
 			}),
 			q(26590, {	-- The Holy Water of Clarity
-				description = "This version of the quest is given to players that have completed '|cffe50d12Mok'thardin's Enchantment|r' quest chain prior to the Cataclysm.",
+				description = THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_269BA_DESCRIPTION,
 				sourceQuests = {
 					573,	-- Mok'thardin's Enchantment (4/4)
 					26487,	-- Akiris by the Bundle
@@ -2122,7 +2447,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				},
 			}),
 			q(26811, {	-- Through the Troll Hole (A)
-				description = "If you abandon this quest, talk to |cFFFFD700Maywiki|r at |cFFFFD700Explorers' League Digsite|r.",
+				description = IF_YOU_ABANDON_THIS_QUEST_TALK_TO_MAYWIKI_DESCRIPTION,
 				sourceQuest = 26810,	-- Eliminate the Outcast
 				providers = {
 					{ "n",  44084 },	-- Maywiki
@@ -2139,7 +2464,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				},
 			}),
 			q(26552, {	-- Through the Troll Hole (H)
-				description = "If you abandon this quest, talk to |cFFFFD700Chabal|r in |cFFFFD700Hardwrench Hideaway|r.",
+				description = IF_YOU_ABANDON_THIS_QUEST_TALK_TO_CHABAL_DESCRIPTION,
 				sourceQuest = 26551,	-- Eliminate the Outcast
 				providers = {
 					{ "n",  43098 },	-- Chabal
@@ -2464,7 +2789,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			}),
 			n(1552, {	-- Scale Belly
 				coord = { 67.8, 25.4, THE_CAPE_OF_STRANGLETHORN },
-				description = "Found inside Crystalvein Mine.",
+				description = FOUND_INSIDE_CRYSTALVEIN_MINE_DESCRIPTION,
 				groups = {
 					i(1604, {	-- Chromatic Sword
 						timeline = { REMOVED_4_0_3, ADDED_7_3_5 },
@@ -2480,7 +2805,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 		}),
 		n(TREASURES, {
 			pvp(o(179697, {	-- Arena Treasure Chest
-				description = "WARNING: FREE-FOR-ALL PVP EVENT\n\nChest is dropped in arena every 3 hours, starting at midnight.\n\n00:00/12PM, 03:00/3AM, 06:00/6AM, 09:00/9AM,\n12:00/12AM, 15:00/3PM, 18:00/6PM, 21:00/9PM",
+				description = WARNING_FREE_FOR_ALL_PVP_EVENT_CHEST_IS_DESCRIPTION,
 				coord = { 46.6, 26.1, THE_CAPE_OF_STRANGLETHORN },
 				groups = {
 					ach(389),	-- Gurubashi Arena Master
@@ -2490,7 +2815,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 					i(18712),	-- Arena Vambraces
 					i(18709),	-- Arena Wristguards
 					i(126948, {	-- Defending Champion
-						description = "Once you have the Arena Grand Master achievement, the next time you open the chest on that character you can get the Defending Champion in addition to the other spoils.",
+						description = [[~L.ONCE_YOU_HAVE_THE_ARENA_GRAND_MASTER_ACHIEVEMENT_DESCRIPTION]],
 						timeline = { ADDED_6_2_0 },
 						cost = { { "i", 19024, 1 } },	-- Arena Grand Master
 					}),
@@ -2574,7 +2899,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				},
 			}),
 			n(44179, {	-- Harry No-Hooks <Birds and Rum>
-				description = "If you don't have the required reputation with Bloodsail Buccaneers, these pets are also sold in Booty Bay by Narkk.",
+				description = IF_YOU_DONT_HAVE_THE_REQUIRED_REPUTATION_WITH_DESCRIPTION,
 				minReputation = { FACTION_BLOODSAIL_BUCCANEERS, FRIENDLY },	-- Bloodsail Buccaneers
 				coord = { 46.6, 93.6, THE_CAPE_OF_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
@@ -2751,7 +3076,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 				},
 			}),
 			n(105637, {	-- Scowling Rosa <Texts and Specialty Goods>
-				description = "These are completely useless as far as we know. I bought one of each and they're sitting in my bank just in case Blizzard ever removes the vendor.\n - Crieve",
+				description = THESE_ARE_COMPLETELY_USELESS_AS_FAR_AS_WE_DESCRIPTION,
 				timeline = { ADDED_7_1_0 },
 				groups = {
 					i(140101, {	-- A Hypothetical Examination of the Legion's Weaknesses
@@ -2824,11 +3149,10 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 			n(8116, {	-- Ziggle Sparks
 				coord = { 41.6, 74.4, THE_CAPE_OF_STRANGLETHORN },
 				races = ALLIANCE_ONLY,
-				description =
 					-- #if BEFORE 10.1
-					"This NPC is only available on July 4th (US) or September 30th (EU).",
+					description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_136FA_DESCRIPTION]],
 					-- #else
-					"This NPC is only available on July 4th.",
+					description = [[~L.THIS_NPC_IS_ONLY_AVAILABLE_ON_JULY_4TH_DESCRIPTION]],
 					-- #endif
 				sym = {{"select", "itemID",
 					8626,	-- Blue Sparkler
@@ -2854,7 +3178,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 					1564,	-- Bloodsail Warlock
 				},
 				-- #else
-				description = "This item has a chance to drop from any killed creature in the zone.",
+				description = [[~L.THIS_ITEM_HAS_A_CHANCE_TO_DROP_FROM_76BCE_DESCRIPTION]],
 				-- #endif
 			}),
 			i(8494, {	-- Hyacinth Macaw (PET!)
@@ -2868,7 +3192,7 @@ maproot(EASTERN_KINGDOMS, THE_CAPE_OF_STRANGLETHORN, {
 					2546,	-- Fleet Master Firallon
 				},
 				-- #else
-				description = "This item has a chance to drop from any killed creature in the zone.",
+				description = [[~L.THIS_ITEM_HAS_A_CHANCE_TO_DROP_FROM_76BCE_DESCRIPTION]],
 				-- #endif
 				timeline = { ADDED_1_11_1 },
 			}),

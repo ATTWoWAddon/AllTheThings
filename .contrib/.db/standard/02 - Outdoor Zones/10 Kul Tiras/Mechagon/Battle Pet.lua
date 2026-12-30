@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local RARE_PET_SHARES_SPAWNS_WITH_RUSTYROOT_SNOOTER_DESCRIPTION = createLocalizationString({
+	readable = "Rare pet. Shares spawns with Rustyroot Snooter.",
+	constant = "RARE_PET_SHARES_SPAWNS_WITH_RUSTYROOT_SNOOTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rare pet. Shares spawns with |cFFFFD700Rustyroot Snooter|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "稀有宠物。与|cFFFFD700锈根喷鼻猪|r共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local RARE_PET_SHARES_SPAWNS_WITH_JUNKHEAP_ROACH_DESCRIPTION = createLocalizationString({
+	readable = "Rare pet. Shares spawns with Junkheap Roach.",
+	constant = "RARE_PET_SHARES_SPAWNS_WITH_JUNKHEAP_ROACH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rare pet. Shares spawns with |cFFFFD700Junkheap Roach|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "稀有宠物。与|cFFFFD700废料堆蟑螂|r共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local RARE_PET_SHARES_SPAWNS_WITH_FLEETING_FROG_DESCRIPTION = createLocalizationString({
+	readable = "Rare pet. Shares spawns with Fleeting Frog.",
+	constant = "RARE_PET_SHARES_SPAWNS_WITH_FLEETING_FROG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rare pet. Shares spawns with |cFFFFD700Fleeting Frog|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "稀有宠物。与|cFFFFD700闪现蛙|r共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, MECHAGON, {
 	timeline = { ADDED_8_2_0 },
 	groups = {
@@ -49,10 +105,10 @@ maproot(KUL_TIRAS, MECHAGON, {
 				}),
 			}),
 			pet(2662, {	-- Duskytooth Snooter (PET!)
-				description = "Rare pet. Shares spawns with |cFFFFD700Rustyroot Snooter|r."
+				description = RARE_PET_SHARES_SPAWNS_WITH_RUSTYROOT_SNOOTER_DESCRIPTION
 			}),
 			pet(2664, {	-- Experimental Roach (PET!)
-				description = "Rare pet. Shares spawns with |cFFFFD700Junkheap Roach|r."
+				description = RARE_PET_SHARES_SPAWNS_WITH_JUNKHEAP_ROACH_DESCRIPTION
 			}),
 			pet(2665),	-- Fleeting Frog (PET!)
 			pet(2663),	-- Junkheap Roach (PET!)
@@ -64,7 +120,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 			pet(2673),	-- Scrapyard Tunneler (PET!)
 			pet(2671),	-- Specimen 97 (PET!)
 			pet(2666, {	-- Yellow Junkhopper (PET!)
-				description = "Rare pet. Shares spawns with |cFFFFD700Fleeting Frog|r."
+				description = RARE_PET_SHARES_SPAWNS_WITH_FLEETING_FROG_DESCRIPTION
 			}),
 		})),
 	},

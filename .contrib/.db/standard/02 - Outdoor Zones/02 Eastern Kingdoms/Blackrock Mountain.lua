@@ -40,7 +40,7 @@ maproot(EASTERN_KINGDOMS, BLACKROCK_MOUNTAIN, {
 				},
 			}),
 			n(9046, {	-- Scarshield Quartermaster <Scarshield Legion>
-				description = "This used to be a simple Rare Creature with a limited loot table. He was later repurposed for use with the BWL Attunement Quest Chain. The two items listed below were never available in WoW Classic.",
+				description = [[~L.THIS_USED_TO_BE_A_SIMPLE_RARE_CREATURE_DESCRIPTION]],
 				groups = {
 					i(13254, {	-- Astral Guard
 						timeline = { REMOVED_1_6_0, ADDED_10_1_7 },
@@ -79,7 +79,7 @@ maproot(EASTERN_KINGDOMS, BLACKROCK_MOUNTAIN, {
 				provider = { "i", 22115 },	-- Extra-Dimensional Ghost Revealer
 				groups = {
 					n(SPECIAL, {
-						description = "Available if a specific Quest (8996) has been completed.",
+						description = [[~L.AVAILABLE_IF_A_SPECIFIC_QUEST_HAS_BEEN_COMPLETED_E9567_DESCRIPTION]],
 						sourceQuest = 8996,	-- Return to Bodley
 						timeline = { ADDED_1_11_1, REMOVED_4_0_3 },
 						u_sqs = true,	-- remove the u flag if sourcequests are completed

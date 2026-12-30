@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DIALOGUE_BECOMES_AVAILABLE_DURING_NO_PRAYER_FOR_THE_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available during 'No Prayer for the Wicked' (86565).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_DURING_NO_PRAYER_FOR_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available during 'No Prayer for the Wicked' (86565).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“恶者无需祷告”（86565）期间解锁对话。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_YOU_CURED_RENDOREI_SCOUT_DURING_EXPUNGING_DESCRIPTION = createLocalizationString({
+	readable = "Available after you cured Ren'dorei Scout during 'Expunging Explorers' (91560)",
+	constant = "AVAILABLE_AFTER_YOU_CURED_RENDOREI_SCOUT_DURING_EXPUNGING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after you cured Ren'dorei Scout during 'Expunging Explorers' (91560)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“清除探险者”（91560）期间治愈伦达雷侦察兵后解锁。",
+		-- TODO: tw = "",
+	},
+});
+local VIGNETTE_IS_SHOWN_ON_THE_MAP_AFTER_COMPLETING_DESCRIPTION = createLocalizationString({
+	readable = "Vignette is shown on the map after completing 'Friend or Fiend' but, Quest Giver is not...",
+	constant = "VIGNETTE_IS_SHOWN_ON_THE_MAP_AFTER_COMPLETING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Vignette is shown on the map after completing 'Friend or Fiend' but, Quest Giver is not available until you complete 'The Lay of the Beast'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“是敌是友”后地图上会显示小事件标记，但任务给予者要等你完成“猛兽之歌”后才会出现。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_GET_STUCK_ON_THIS_QUEST_WHERE_DESCRIPTION = createLocalizationString({
+	readable = "If you get stuck on this quest where Magister Umbric is missing and you can't turn it i...",
+	constant = "IF_YOU_GET_STUCK_ON_THIS_QUEST_WHERE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you get stuck on this quest where Magister Umbric is missing and you can't turn it in, you need to progress further into campaign up to the quest 'Domus Penumbra' (86510).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果魔导师乌布里克没有出现导致你无法交任务、卡在此任务上，你需要继续推进战役，直到“幽影之邸”（86510）任务。",
+		-- TODO: tw = "",
+	},
+});
+local BECOME_AVAILABLE_DURING_CUT_HER_STRINGS_DESCRIPTION = createLocalizationString({
+	readable = "Become available during 'Cut Her Strings' (91147).",
+	constant = "BECOME_AVAILABLE_DURING_CUT_HER_STRINGS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Become available during 'Cut Her Strings' (91147).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“斩断她的提线”（91147）期间解锁。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 	n(QUESTS, {
 		q(89388, {	-- Voidstorm
@@ -201,7 +293,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 				------ Stay awhile and listen ------
 				hqt(89060, {	-- Stay awhile and listen: Alleria Windrunner
 					name = "Stay awhile and listen: Alleria Windrunner",
-					description = "Dialogue becomes available during 'No Prayer for the Wicked' (86565).",
+					description = DIALOGUE_BECOMES_AVAILABLE_DURING_NO_PRAYER_FOR_THE_DESCRIPTION,
 					sourceQuests = {
 						86562,	-- Dancing with Death
 						86561,	-- A Strange, Different World
@@ -1186,7 +1278,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 					},
 				}),
 				q(93801, {	-- Calculated Culling
-					description = "Available after you cured Ren'dorei Scout during 'Expunging Explorers' (91560)",
+					description = AVAILABLE_AFTER_YOU_CURED_RENDOREI_SCOUT_DURING_EXPUNGING_DESCRIPTION,
 					sourceQuests = {
 						91559,	-- Pestilent Petals
 						91559,	-- Virulent Vermin
@@ -1760,7 +1852,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 			}),
 			header(HEADERS.AchCriteria, 61864.12, {	-- Oaths to Family
 				q(90838, {	-- Oaths and Heirlooms
-					description = "Vignette is shown on the map after completing 'Friend or Fiend' but, Quest Giver is not available until you complete 'The Lay of the Beast'.",
+					description = VIGNETTE_IS_SHOWN_ON_THE_MAP_AFTER_COMPLETING_DESCRIPTION,
 					sourceQuests = { 90571 },	-- The Lay of the Beast
 					provider = { "n", 244490 },	-- Kifaan
 					coord = { 50.7, 73.2, MAP.MIDNIGHT.VOIDSTORM },
@@ -2402,7 +2494,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 					},
 				}),
 				q(92510, {	-- Dark Infusion
-					description = "If you get stuck on this quest where Magister Umbric is missing and you can't turn it in, you need to progress further into campaign up to the quest 'Domus Penumbra' (86510).",
+					description = IF_YOU_GET_STUCK_ON_THIS_QUEST_WHERE_DESCRIPTION,
 					sourceQuests = {
 						92508,	-- The Mark of Sacrifice
 						92509,	-- One Cruel Implement
@@ -2437,7 +2529,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.VOIDSTORM, {
 		}),
 		n(BONUS_OBJECTIVES, {
 			q(92641, {	-- Bloodying the Plain
-				description = "Become available during 'Cut Her Strings' (91147).",
+				description = BECOME_AVAILABLE_DURING_CUT_HER_STRINGS_DESCRIPTION,
 				sourceQuests = { 91145 },	-- The Conquered Heroes
 				coord = { 56.5, 86.4, MAP.MIDNIGHT.SLAYERS_RISE_OUTDOOR },
 			}),

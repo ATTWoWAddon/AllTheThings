@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_RARE_ONLY_SPAWNS_DURING_ITS_ASSOCIATED_WORLD_DESCRIPTION = createLocalizationString({
+	readable = "This rare only spawns during its associated world quest.",
+	constant = "THIS_RARE_ONLY_SPAWNS_DURING_ITS_ASSOCIATED_WORLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This rare only spawns during its associated world quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只稀有怪物只在其关联的世界任务期间刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -2146,7 +2166,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 					}),
 					n(129803, {	-- Whiplash
 						questID = 52296,
-						description = "This rare only spawns during its associated world quest.",
+						description = THIS_RARE_ONLY_SPAWNS_DURING_ITS_ASSOCIATED_WORLD_DESCRIPTION,
 						coord = { 47.32, 65.81, STORMSONG_VALLEY },
 						groups = {
 							crit(41841, {	-- Whiplash

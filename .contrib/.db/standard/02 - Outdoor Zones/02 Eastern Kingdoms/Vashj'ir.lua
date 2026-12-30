@@ -3,6 +3,224 @@
 ---------------------------------------------------
 -- Crieve NOTE: I have my eyes on this file. I don't like how disconnected everything is. Sorta feels like the subzones are pointless. and only make it so that parts and pieces are split up unnecessarily. When Cata Classic comes out I'll think about rearranging things.
 
+-- Descriptions used by this file.
+local THIS_VERSION_IS_PROVIDED_IF_YOU_ABANDON_THE_DESCRIPTION = createLocalizationString({
+	readable = "This version is provided if you abandon the quest granted by killing a Hellscream Seadog.",
+	constant = "THIS_VERSION_IS_PROVIDED_IF_YOU_ABANDON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version is provided if you abandon the quest granted by killing a |cFFFFD700Hellscream Seadog|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "若你放弃通过击杀|cFFFFD700地狱咆哮海狗|r获得的任务，则会提供此版本。",
+		-- TODO: tw = "",
+	},
+});
+local REMORA_HAMMERHEAD_DESCRIPTION = createLocalizationString({
+	readable = "2 Remora, 3 Hammerhead",
+	constant = "REMORA_HAMMERHEAD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "2 Remora, 3 Hammerhead",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "2条吸盘鱼，3条锤头鲨",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_DROPS_WHEN_THE_ASCEND_NO_MORE_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Only drops when the Ascend No More! quest has been accepted or completed.",
+	constant = "ONLY_DROPS_WHEN_THE_ASCEND_NO_MORE_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only drops when the |cFFFFD700Ascend No More!|r quest has been accepted or completed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在接受或完成|cFFFFD700不再飞升！|r任务后才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_IS_PROVIDED_IF_YOU_ABANDON_THE_AE58A_DESCRIPTION = createLocalizationString({
+	readable = "This version is provided if you abandon the quest granted by killing an Alliance Sea-Sc...",
+	constant = "THIS_VERSION_IS_PROVIDED_IF_YOU_ABANDON_THE_AE58A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version is provided if you abandon the quest granted by killing an |cFFFFD700Alliance Sea-Scout|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "若你放弃通过击杀|cFFFFD700联盟海上斥候|r获得的任务，则会提供此版本。",
+		-- TODO: tw = "",
+	},
+});
+local TAMEABLE_SPIRIT_BEAST_FOR_HUNTERS_DESCRIPTION = createLocalizationString({
+	readable = "Tameable Spirit Beast for hunters.",
+	constant = "TAMEABLE_SPIRIT_BEAST_FOR_HUNTERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Tameable Spirit Beast for hunters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可供猎人驯服的灵魂兽。",
+		-- TODO: tw = "",
+	},
+});
+local ACCEPTING_THE_QUEST_CALL_OF_DUTY_WILL_INSTANTLY_DESCRIPTION = createLocalizationString({
+	readable = "Accepting the quest 'Call of Duty' will instantly teleport you to Vashj'ir. Although th...",
+	constant = "ACCEPTING_THE_QUEST_CALL_OF_DUTY_WILL_INSTANTLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Accepting the quest 'Call of Duty' will instantly teleport you to Vashj'ir. Although the old event and cutscene is skipped, the questline is still intact.\n\nIf Burns do not offer you the quest, you might be phased due to Legion intro questline (even by being within the eligible level range!).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受任务“使命在召唤”后，你会立即被传送到瓦丝琪尔。虽然旧版事件和过场动画会被跳过，但任务线仍然完整。\n\n如果伯恩斯没有向你提供此任务，你可能因为军团再临的起始任务线而处于不同的位面（即便你的等级已在可接取范围内！）。",
+		-- TODO: tw = "",
+	},
+});
+local TAKE_THE_QUEST_OH_THE_INSANITY_FROM_BUDD_DESCRIPTION = createLocalizationString({
+	readable = "Take the quest 'Oh, the Insanity!' from Budd, turn in all quests at the Smuggler's Scar...",
+	constant = "TAKE_THE_QUEST_OH_THE_INSANITY_FROM_BUDD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Take the quest 'Oh, the Insanity!' from Budd, turn in all quests at the Smuggler's Scar cave, and then start killing Gilbin Collectors to get the quest 'Lady La-La's Medallion.'",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从巴德处接受任务“噢，疯狂！”，在走私者裂口的洞穴交完所有任务，然后开始击杀吉尔布林收集者以获得任务“拉拉女士的徽章”。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_AUTOMATICALLY_FROM_KILLING_ANY_EEL_DESCRIPTION = createLocalizationString({
+	readable = "Granted automatically from killing any eel.",
+	constant = "GRANTED_AUTOMATICALLY_FROM_KILLING_ANY_EEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted automatically from killing any eel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀任意鳗鱼后自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_ABANDON_THIS_QUEST_LEAVE_THE_AREA_823DB_DESCRIPTION = createLocalizationString({
+	readable = "If you abandon this quest, leave the area and swim back to the boat. You must NOT use a...",
+	constant = "IF_YOU_ABANDON_THIS_QUEST_LEAVE_THE_AREA_823DB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you abandon this quest, leave the area and swim back to the boat. You must NOT use a mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果放弃此任务，请离开该区域并游回船上。切记不要使用坐骑。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_VISIONS_OF_THE_PAST_THE_DESCRIPTION = createLocalizationString({
+	readable = "Must be on Visions of the Past: The Slaughter of Biel'aran Ridge to accept this quest.",
+	constant = "MUST_BE_ON_VISIONS_OF_THE_PAST_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700Visions of the Past: The Slaughter of Biel'aran Ridge|r to accept this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须处于|cFFFFD700往昔的幻象：比尔拉兰海岭的屠杀|r任务阶段才能接受此任务。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_VISIONS_OF_THE_PAST_RISE_DESCRIPTION = createLocalizationString({
+	readable = "Must be on Visions of the Past: Rise from the Deep to accept this quest.",
+	constant = "MUST_BE_ON_VISIONS_OF_THE_PAST_RISE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700Visions of the Past: Rise from the Deep|r to accept this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须处于|cFFFFD700往昔的幻象：自深海崛起|r任务阶段才能接受此任务。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_VISIONS_OF_THE_PAST_THE_EAF3E_DESCRIPTION = createLocalizationString({
+	readable = "Must be on Visions of the Past: The Invasion of Vashj'ir to get this quest.",
+	constant = "MUST_BE_ON_VISIONS_OF_THE_PAST_THE_EAF3E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700Visions of the Past: The Invasion of Vashj'ir|r to get this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须处于|cFFFFD700往昔的幻象：瓦丝琪尔入侵|r任务阶段才能接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, VASHJIR, {
 	lore = "Vashj'ir is an underwater zone. Players receive underwater breathing, swim speed buffs, and eventually a sea horse mount early on in questing to make transportation easier. Players learn about the history of the Highborne, as this city was home to Lady Vashj before the Sundering. Players learn about the threat of Ozumat, culminating in a battle between Neptulon and the naga.",
 	icon = 409551,
@@ -248,7 +466,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(26121, {	-- Claim Korthun's End
-						description = "This version is provided if you abandon the quest granted by killing a |cFFFFD700Hellscream Seadog|r.",
+						description = THIS_VERSION_IS_PROVIDED_IF_YOU_ABANDON_THE_DESCRIPTION,
 						qg = 41665,	-- Jorlan Trueblade
 						coord = { 54.4, 72.9, VASHJIR_ABYSSAL_DEPTHS },
 						races = ALLIANCE_ONLY,
@@ -458,7 +676,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(26106, {	-- Fuel-ology 101
-						description = "2 Remora, 3 Hammerhead",
+						description = REMORA_HAMMERHEAD_DESCRIPTION,
 						sourceQuest = 26103,	-- Bio-Fuel
 						qg = 41666,	-- Engineer Hexascrub
 						coord = { 55.5, 72.9, VASHJIR_ABYSSAL_DEPTHS },
@@ -609,7 +827,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(26144, {	-- Prisoners (A)
-						description = "Only drops when the |cFFFFD700Ascend No More!|r quest has been accepted or completed.",
+						description = ONLY_DROPS_WHEN_THE_ASCEND_NO_MORE_QUEST_DESCRIPTION,
 						sourceQuest = 26140,	-- Communing with the Ancient
 						qs = 57102,	-- Twilight Cage Key (QS!)
 						races = ALLIANCE_ONLY,
@@ -624,7 +842,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(26149, {	-- Prisoners (H)
-						description = "Only drops when the |cFFFFD700Ascend No More!|r quest has been accepted or completed.",
+						description = ONLY_DROPS_WHEN_THE_ASCEND_NO_MORE_QUEST_DESCRIPTION,
 						sourceQuest = 26140,	-- Communing with the Ancient
 						qs = 57118,	-- Twilight Cage Key (QS!)
 						races = HORDE_ONLY,
@@ -715,7 +933,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(26125, {	-- Secure Seabrush (Pickup)
-						description = "This version is provided if you abandon the quest granted by killing an |cFFFFD700Alliance Sea-Scout|r.",
+						description = THIS_VERSION_IS_PROVIDED_IF_YOU_ABANDON_THE_AE58A_DESCRIPTION,
 						qg = 41663,	-- Captain "Jewels" Verne
 						coord = { 51.4, 61.5, VASHJIR_ABYSSAL_DEPTHS },
 						races = HORDE_ONLY,
@@ -783,7 +1001,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(26126, {	-- The Perfect Fuel
-						description = "2 Remora, 3 Hammerhead",
+						description = REMORA_HAMMERHEAD_DESCRIPTION,
 						sourceQuest = 26122,	-- Environmental Awareness
 						qg = 41669,	-- Fiasco Sizzlegrin
 						coord = { 51.4, 60.7, VASHJIR_ABYSSAL_DEPTHS },
@@ -910,7 +1128,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					n(50051, {	-- Ghostcrawler: Hunter Pet Tamable
-						description = "Tameable Spirit Beast for hunters.",
+						description = TAMEABLE_SPIRIT_BEAST_FOR_HUNTERS_DESCRIPTION,
 						coords = {
 							{ 20.0, 58.0, VASHJIR_ABYSSAL_DEPTHS },
 							{ 22.0, 65.0, VASHJIR_ABYSSAL_DEPTHS },
@@ -943,13 +1161,13 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 				n(FLIGHT_PATHS, {
 					fp(607, {	-- Sandy Beach, Vashj'ir
 						cr = 43287,	-- Swift Seahorse <Flight Master>
-						description = "Underwater.",
+						description = [[~L.UNDERWATER_DESCRIPTION]],
 						coord = { 42.4, 66.2, VASHJIR_KELPTHAR_FOREST },
 						races = ALLIANCE_ONLY,
 					}),
 					fp(609, {	-- Sandy Beach, Vashj'ir
 						cr = 43216,	-- Swift Seahorse <Flight Master>
-						description = "Underwater.",
+						description = [[~L.UNDERWATER_DESCRIPTION]],
 						coord = { 49.2, 87.8, VASHJIR_KELPTHAR_FOREST },
 						races = HORDE_ONLY,
 					}),
@@ -1129,7 +1347,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						-- #if AFTER 9.0.3
 						groups = {
 							n(36799, {	-- Recruiter Burns
-								description = "Accepting the quest 'Call of Duty' will instantly teleport you to Vashj'ir. Although the old event and cutscene is skipped, the questline is still intact.\n\nIf Burns do not offer you the quest, you might be phased due to Legion intro questline (even by being within the eligible level range!).",
+								description = ACCEPTING_THE_QUEST_CALL_OF_DUTY_WILL_INSTANTLY_DESCRIPTION,
 							}),
 						},
 						-- #endif
@@ -1368,7 +1586,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(25419, {	-- Lady La-La's Medallion
-						description = "Take the quest 'Oh, the Insanity!' from Budd, turn in all quests at the Smuggler's Scar cave, and then start killing Gilbin Collectors to get the quest 'Lady La-La's Medallion.'",
+						description = TAKE_THE_QUEST_OH_THE_INSANITY_FROM_BUDD_DESCRIPTION,
 						sourceQuest = 25459,	-- Ophidophobia
 						qs = 55186,	-- Lady La-La's Necklace (QS!)
 						cr = 41017,	-- Gilblin Collector
@@ -1400,7 +1618,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(25651, {	-- Oh, the Insanity!
-						description = "Take the quest 'Oh, the Insanity!' from Budd, turn in all quests at the Smuggler's Scar cave, and then start killing Gilbin Collectors to get the quest 'Lady La-La's Medallion.'",
+						description = TAKE_THE_QUEST_OH_THE_INSANITY_FROM_BUDD_DESCRIPTION,
 						sourceQuest = 25602,	-- Can't Start a Fire Without a Spark
 						qg = 46338,	-- Budd
 						coord = { 55.2, 38.8, VASHJIR_KELPTHAR_FOREST },
@@ -1425,7 +1643,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						races = ALLIANCE_ONLY,
 					}),
 					q(27729, {	-- Once More, With Eeling
-						description = "Granted automatically from killing any eel.",
+						description = GRANTED_AUTOMATICALLY_FROM_KILLING_ANY_EEL_DESCRIPTION,
 						qgs = {
 							4085,	-- Slitherfin Eel
 							4100,	-- Slickskin Eel
@@ -1533,7 +1751,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(27699, {	-- Shark Weak
-						description = "If you abandon this quest, leave the area and swim back to the boat. You must NOT use a mount.",
+						description = IF_YOU_ABANDON_THIS_QUEST_LEAVE_THE_AREA_823DB_DESCRIPTION,
 						sourceQuest = 25657,	-- Dah, Nunt.. Dah, Nunt...
 						coord = { 58.3, 48.8, VASHJIR_KELPTHAR_FOREST },
 						groups = {
@@ -2069,7 +2287,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(25858, {	-- By Her Lady's Word
-						description = "Must be on |cFFFFD700Visions of the Past: The Slaughter of Biel'aran Ridge|r to accept this quest.",
+						description = MUST_BE_ON_VISIONS_OF_THE_PAST_THE_DESCRIPTION,
 						sourceQuests = {
 							25753,	-- Fallen But Not Forgotten (A)
 							25964,	-- Fallen But Not Forgotten (H)
@@ -2335,7 +2553,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						races = HORDE_ONLY,
 					}),
 					q(25896, {	-- Devout Assembly
-						description = "Must be on |cFFFFD700Visions of the Past: Rise from the Deep|r to accept this quest.",
+						description = MUST_BE_ON_VISIONS_OF_THE_PAST_RISE_DESCRIPTION,
 						sourceQuest = 25973,	-- Welcome News
 						qg = 41456,	-- Lady Sira'kess
 						coord = { 33.1, 77.9, VASHJIR_SHIMMERING_EXPANSE },
@@ -2428,7 +2646,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						races = HORDE_ONLY,
 					}),
 					q(25629, {	-- Her Lady's Hand
-						description = "Must be on |cFFFFD700Visions of the Past: Rise from the Deep|r to accept this quest.",
+						description = MUST_BE_ON_VISIONS_OF_THE_PAST_RISE_DESCRIPTION,
 						sourceQuest = 25973,	-- Welcome News
 						qg = 42077,	-- Lady Naz'jar
 						coord = { 33.1, 75.9, VASHJIR_SHIMMERING_EXPANSE },
@@ -2744,7 +2962,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 						},
 					}),
 					q(25619, {	-- Reoccupation (this shows up on the map after "Back in One Piece" but isn't actually available yet)
-						description = "Must be on |cFFFFD700Visions of the Past: The Invasion of Vashj'ir|r to get this quest.",
+						description = MUST_BE_ON_VISIONS_OF_THE_PAST_THE_EAF3E_DESCRIPTION,
 						sourceQuests = {
 							27393,	-- The Call of the Blade (A)
 							27394,	-- The Call of the Blade (H)
@@ -3372,7 +3590,7 @@ maproot(EASTERN_KINGDOMS, VASHJIR, {
 								i(62359),	-- Peacemaker's Breastplate
 								i(62358),	-- Leggings of Clutching Roots
 								i(62366, {	-- Arcanum of the Earthen Ring
-									description = "This version is only visible on the vendor when you aren't at the required reputation to purchase it yet on your current character.",
+									description = [[~L.THIS_VERSION_IS_ONLY_VISIBLE_ON_THE_VENDOR_DESCRIPTION]],
 									timeline = { REMOVED_5_0_4 },
 									filterID = CONSUMABLES,
 								}),

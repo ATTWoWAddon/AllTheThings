@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_IS_AVAILABLE_TO_NIGHT_ELVES_UPON_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Night Elves upon reaching level 10.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_NIGHT_ELVES_UPON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Night Elves upon reaching level 10.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暗夜精灵达到10级后可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_TO_NIGHT_ELVES_UPON_44DD8_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Night Elves upon reaching level 20.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_NIGHT_ELVES_UPON_44DD8_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Night Elves upon reaching level 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暗夜精灵达到20级后可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_DESCRIPTION = createLocalizationString({
+	readable = "The pamphlet that starts this quest is sent to Night Elves in their Mailbox upon reachi...",
+	constant = "THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The pamphlet that starts this quest is sent to Night Elves in their Mailbox upon reaching the specified level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暗夜精灵达到指定等级后，用于开启此任务的小册子会发送到他们的邮箱。",
+		-- TODO: tw = "",
+	},
+});
+local LOOT_THE_CHEST_ON_THE_TOP_FLOOR_OF_DESCRIPTION = createLocalizationString({
+	readable = "Loot the chest on the top floor of the Temple of the Moon, on the wall opposite Tyrande...",
+	constant = "LOOT_THE_CHEST_ON_THE_TOP_FLOOR_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Loot the chest on the top floor of the Temple of the Moon, on the wall opposite Tyrande Whisperwind.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拾取月神殿顶层的宝箱，它位于泰兰德·语风对面的墙边。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, DARNASSUS, {
 	lore = "The atmosphere inside the city is quiet and tranquil. It does not have the feeling of confinement that one would feel in Stormwind or Ironforge, where the buildings are grouped close together. Darnassus is open to the sky, and the graceful bridges spanning the lake around which it is built set the buildings wide apart. The elegant bridges, beautiful groves, and leaf-covered pathways that dot the city's landscape are testaments to the night elves' reverence for nature. One of Darnassus's most notable structures is the stunning Temple of the Moon, the center of worship for High Priestess Tyrande Whisperwind and her Sisters of Elune. The prime reason why the city's population is so low is that it is isolated: Teldrassil is a small island away from the main mass of Azeroth, and the only way to gain access from another continent is to fly or sail to Rut'theran Village, a small settlement at the base of Teldrassil, and from there step into the glowing portal to the city proper. Darnassus is home to night elves of all vocations and remains a symbol of the night elves' rich culture and glorious history.",
 	icon = 255141,
@@ -371,7 +445,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				groups = {
 					objective(1, {	-- 0/1 Sethir's Journal
 						provider = { "i", 7737 },	-- Sethir's Journal
-						description = "This item can only be pickpocketed.",
+						description = [[~L.THIS_ITEM_CAN_ONLY_BE_PICKPOCKETED_DESCRIPTION]],
 						coord = { 37.6, 22.2, TELDRASSIL },
 						cr = 6909,	-- Sethir the Ancient
 					}),
@@ -409,7 +483,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				lvl = 16,
 			}),
 			q(7671, {	-- Frostsaber Replacement
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 4730,	-- Lelanai
 				coords = {
 					-- #if AFTER CATA
@@ -463,11 +537,10 @@ maproot(KALIMDOR, DARNASSUS, {
 			})),
 			q(32664, {	-- Learn to Ride
 				-- #if BEFORE 10.1.5
-				description =
 					-- #if AFTER SL
-					"This quest is available to Night Elves upon reaching level 10.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_NIGHT_ELVES_UPON_DESCRIPTION,
 					-- #else
-					"This quest is available to Night Elves upon reaching level 20.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_NIGHT_ELVES_UPON_44DD8_DESCRIPTION,
 					-- #endif
 				-- #endif
 				timeline = { ADDED_5_2_0, REMOVED_10_1_5 },
@@ -484,7 +557,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				lvl = lvlsquish(10, 10, 10),
 			}),
 			q(14085, {	-- Learn to Ride in Darnassus
-				description = "The pamphlet that starts this quest is sent to Night Elves in their Mailbox upon reaching the specified level.",
+				description = THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_DESCRIPTION,
 				qs = 46876,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_5_2_0 },
 				races = { NIGHTELF },
@@ -597,7 +670,7 @@ maproot(KALIMDOR, DARNASSUS, {
 			}),
 			-- #endif
 			q(7672, {	-- Nightsaber Replacement
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 4730,	-- Lelanai
 				coords = {
 					-- #if AFTER CATA
@@ -1019,7 +1092,7 @@ maproot(KALIMDOR, DARNASSUS, {
 		-- #if AFTER 6.1.0.19508
 		n(TREASURES, {
 			o(240625, {	-- High Priestess' Reliquary
-				description = "Loot the chest on the top floor of the Temple of the Moon, on the wall opposite Tyrande Whisperwind.",
+				description = LOOT_THE_CHEST_ON_THE_TOP_FLOOR_OF_DESCRIPTION,
 				coord = { 43.0, 75.8, DARNASSUS },
 				timeline = { ADDED_6_1_0 },
 				groups = {
@@ -1131,7 +1204,7 @@ maproot(KALIMDOR, DARNASSUS, {
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(22250, {	-- Herb Pouch
-						description = "Only select Herbalism Suppliers sells this pouch.",
+						description = [[~L.ONLY_SELECT_HERBALISM_SUPPLIERS_SELLS_THIS_POUCH_DESCRIPTION]],
 						providers = {
 							{ "n", 4216},	-- Chardryn <Herbalism Supplies>
 							{ "n", 5503},	-- Eldraeith <Herbalism Supplies> [TBC+] / <Herbalism Supplier>

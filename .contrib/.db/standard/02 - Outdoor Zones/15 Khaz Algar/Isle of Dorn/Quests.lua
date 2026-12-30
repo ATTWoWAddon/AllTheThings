@@ -2,11 +2,121 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_THE_ARCHIVE_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after completing 'The Archive' (78468).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_THE_ARCHIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after completing 'The Archive' (78468).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“档案馆”（78468）后对话可用。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_SPEAKING_WITH_INNKEEPER_RONESH_ENTER_THE_INN_DESCRIPTION = createLocalizationString({
+	readable = "After speaking with Innkeeper Ronesh, enter The Inn and talk to Anduin Wrynn and Magni...",
+	constant = "AFTER_SPEAKING_WITH_INNKEEPER_RONESH_ENTER_THE_INN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After speaking with Innkeeper Ronesh, enter The Inn and talk to Anduin Wrynn and Magni Bronzebeard.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与旅店老板罗内什交谈后，进入旅店并与安度因·乌瑞恩和麦格尼·铜须交谈。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_HYPOCENTER_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'Hypocenter' (78460).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_HYPOCENTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'Hypocenter' (78460).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接取“震源”（78460）后对话可用。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_STONES_OF_DORNOGAL_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'Stones of Dornogal' (78457).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_STONES_OF_DORNOGAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'Stones of Dornogal' (78457).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接取“多恩诺嘉尔之石”（78457）后对话可用。",
+		-- TODO: tw = "",
+	},
+});
+local FOR_SOME_REASON_BLIZZARD_DECIDED_THAT_THIS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "For some reason, Blizzard decided that this quest would have Spec-specific loot attache...",
+	constant = "FOR_SOME_REASON_BLIZZARD_DECIDED_THAT_THIS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "For some reason, Blizzard decided that this quest would have Spec-specific loot attached. You will NOT collect all available appearances for your class automatically - make sure you are in the correct spec.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不知为何，暴雪决定让此任务附带专精特定的战利品。你并不会自动收集到本职业所有可用外观——请确保你处于正确的专精。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_INTO_THE_DEEPS_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'Into The Deeps' (80434) but vanishes once y...",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_INTO_THE_DEEPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'Into The Deeps' (80434) but vanishes once you hand in 'Into The Deeps' (80434).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接取“深入深渊”（80434）后对话可用，但一旦上交“深入深渊”（80434）便会消失。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 	n(QUESTS, {
 		header(HEADERS.Achievement, 20118, {	-- The Isle of Dorn
 			q(81966, {	-- Slept like a Rock
-				description = "Requires re-logging to be accepted.",
+				description = [[~L.REQUIRES_RE_LOGGING_TO_BE_ACCEPTED_DESCRIPTION]],
 				sourceQuests = { 80500 },	-- The Bronzebeard Family
 				maps = { LEGION_DALARAN },
 				isBreadcrumb = true,
@@ -236,14 +346,14 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			------ Stay awhile and listen ------
 			hqt(82461, {	-- Stay awhile and listen: Dagran Thaurissan II
 				name = "Stay awhile and listen: Dagran Thaurissan II",
-				description = "Dialogue becomes available after completing 'The Archive' (78468).",
+				description = DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_THE_ARCHIVE_DESCRIPTION,
 				sourceQuests = { 78468 },	-- The Archive (Completed)
 				provider = { "n", 217859 },	-- Dagran Thaurissan II
 				coord = { 29.8, 60.0, DORNOGAL },
 			}),
 			---
 			q(78457, {	-- Stones of Dornogal
-				description = "After speaking with Innkeeper Ronesh, enter The Inn and talk to Anduin Wrynn and Magni Bronzebeard.",
+				description = AFTER_SPEAKING_WITH_INNKEEPER_RONESH_ENTER_THE_INN_DESCRIPTION,
 				sourceQuests = { 78460 },	-- Hypocenter
 				provider = { "n", 217854 },	-- Merrix
 				coord = { 29.4, 59.4, DORNOGAL },
@@ -258,7 +368,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			------ Stay awhile and listen ------
 			hqt(82459, {	-- Stay awhile and Listen: Anduin Wrynn
 				name = "Stay awhile and listen: Anduin Wrynn",
-				description = "Dialogue becomes available after accepting 'Hypocenter' (78460).",
+				description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_HYPOCENTER_DESCRIPTION,
 				sourceQuests = { 78460 },	-- Hypocenter (Accepted)
 				provider = { "n", 222558 },	-- Anduin Wrynn
 				coord = { 44.8, 44.7, DORNOGAL },
@@ -266,7 +376,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			}),
 			hqt(82460, {	-- Stay awhile and Listen: Magni Bronzebeard
 				name = "Stay awhile and listen: Magni Bronzebeard",
-				description = "Dialogue becomes available after accepting 'Stones of Dornogal' (78457).",
+				description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_STONES_OF_DORNOGAL_DESCRIPTION,
 				sourceQuests = { 78457 },	-- Stones of Dornogal (Accepted)
 				provider = { "n", 222557 },	-- Magni Bronzebeard
 				coord = { 44.5, 44.5, DORNOGAL },
@@ -296,7 +406,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			}),
 			--
 			q(78464, {	-- Delve into the Earth
-				description = "For some reason, Blizzard decided that this quest would have Spec-specific loot attached. You will NOT collect all available appearances for your class automatically - make sure you are in the correct spec.",
+				description = FOR_SOME_REASON_BLIZZARD_DECIDED_THAT_THIS_QUEST_DESCRIPTION,
 				sourceQuests = { 78461 },	-- The Fourth Seat
 				provider = { "n", 217879 },	-- Adelgonn
 				coord = { 41.8, 72.6, ISLE_OF_DORN },
@@ -345,7 +455,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				},
 			}),
 			q(78462, {	-- Echoes of Compassion
-				description = "For some reason, Blizzard decided that this quest would have Spec-specific loot attached. You will NOT collect all available appearances for your class automatically - make sure you are in the correct spec.",
+				description = FOR_SOME_REASON_BLIZZARD_DECIDED_THAT_THIS_QUEST_DESCRIPTION,
 				sourceQuests = {
 					79553,	-- A Natural Remedy
 					78463,	-- Building Blocks
@@ -517,7 +627,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			}),
 			hqt(85681, {	-- Stay awhile and listen: Moira Thaurissan
 				name = "Stay awhile and listen: Moira Thaurissan",
-				description = "Dialogue becomes available after accepting 'Into The Deeps' (80434) but vanishes once you hand in 'Into The Deeps' (80434).",
+				description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_INTO_THE_DEEPS_DESCRIPTION,
 				sourceQuests = { 80434 },	-- Into The Deeps (After accepting but unavailable after completion)
 				provider = { "n", 217887 },	-- Moira Thaurissan
 				coord = { 32.4, 59.6, DORNOGAL },

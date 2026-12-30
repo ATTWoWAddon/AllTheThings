@@ -2,11 +2,31 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_DROPS_AFTER_SMASHED_PORTAL_GENERATOR_HAS_BEEN_DESCRIPTION = createLocalizationString({
+	readable = "Only drops after Smashed Portal Generator has been collected.",
+	constant = "ONLY_DROPS_AFTER_SMASHED_PORTAL_GENERATOR_HAS_BEEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only drops after |cFFFFFFFFSmashed Portal Generator|r has been collected.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在收集到|cFFFFFFFF破损的传送门发生器|r后才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 	n(ZONE_DROPS, {
 		header(HEADERS.NPC, 127943, {	-- Vishax's Portal
 			i(152940, {	-- Arc Circuit
-				description = "Only drops after |cFFFFFFFFSmashed Portal Generator|r has been collected.",
+				description = ONLY_DROPS_AFTER_SMASHED_PORTAL_GENERATOR_HAS_BEEN_DESCRIPTION,
 				crs = {
 					127597,	-- Eredar War-Mind
 					126233,	-- Eredar War-Mind
@@ -15,7 +35,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 				},
 			}),
 			i(152941, {	-- Conductive Sheath
-				description = "Only drops after |cFFFFFFFFSmashed Portal Generator|r has been collected.",
+				description = ONLY_DROPS_AFTER_SMASHED_PORTAL_GENERATOR_HAS_BEEN_DESCRIPTION,
 				crs = {
 					127597,	-- Eredar War-Mind
 					126233,	-- Eredar War-Mind
@@ -24,7 +44,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 				},
 			}),
 			i(152891, {	-- Power Cell
-				description = "Only drops after |cFFFFFFFFSmashed Portal Generator|r has been collected.",
+				description = ONLY_DROPS_AFTER_SMASHED_PORTAL_GENERATOR_HAS_BEEN_DESCRIPTION,
 				crs = {
 					127597,	-- Eredar War-Mind
 					126233,	-- Eredar War-Mind
@@ -39,7 +59,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 				},
 			}),
 			i(152965, {	-- Vishax's Portal Generator (QS!)
-				description = "Collect |cFFFFFFFFSmashed Portal Generator|r, |cFFFFFFFFConductive Sheath|r, |cFFFFFFFFArc Circuit|r and |cFFFFFFFFPower Cell|r from the elite Demons on the Terminus docks and ship, and combine them to create |cFFFFFFFFVishax's Portal Generator|r.\n\nOnce you create the item you will get a follow-up Quest to power up the portal to the rare.",
+				description = [[~L.COLLECT_SMASHED_PORTAL_GENERATOR_CONDUCTIVE_SHEATH_ARC_CIRCUIT_DESCRIPTION]],
 				cost = {
 					{ "i", 152890, 1 },	-- Smashed Portal Generator
 					{ "i", 152940, 1 },	-- Arc Circuit

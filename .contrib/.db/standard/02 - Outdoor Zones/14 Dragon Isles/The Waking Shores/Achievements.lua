@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FIND_MAMMOTHS_TO_RIDE_FROM_THE_INDIVIDUAL_LOCATIONS_DESCRIPTION = createLocalizationString({
+	readable = "Find Mammoths to ride from the individual locations to the location specified on this a...",
+	constant = "FIND_MAMMOTHS_TO_RIDE_FROM_THE_INDIVIDUAL_LOCATIONS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Find Mammoths to ride from the individual locations to the location specified on this achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在各个地点找到可骑乘的猛犸象，骑到该成就指定的地点。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -154,7 +174,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 			ach(16400),	-- Explore the Waking Shores
 			ach(16736),	-- Grand Theft Mammoth
 			ach(16493, {	-- Petty Theft Mammoth
-				description = "Find Mammoths to ride from the individual locations to the location specified on this achievement.",
+				description = FIND_MAMMOTHS_TO_RIDE_FROM_THE_INDIVIDUAL_LOCATIONS_DESCRIPTION,
 				cr = 198163,	-- Mammoth-Tamer Tavok
 				coord = { 39.6, 55.0, THE_WAKING_SHORES },	-- Turn in
 				groups = {

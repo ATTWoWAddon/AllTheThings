@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FINISH_THE_MAIN_CAMPAIGN_BEFORE_LEVEL_TO_ACCESS_DESCRIPTION = createLocalizationString({
+	readable = "Finish the main campaign before level 90 to access. Note: This auto-completes when hitt...",
+	constant = "FINISH_THE_MAIN_CAMPAIGN_BEFORE_LEVEL_TO_ACCESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Finish the main campaign before level 90 to access.\nNote: This auto-completes when hitting 90 anyway.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需在达到 90 级前完成主线战役方可参与。\n注意：达到 90 级时此内容会自动完成。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_ACQUIRED_ON_REACHING_LEVEL_IF_YOU_HAVE_DESCRIPTION = createLocalizationString({
+	readable = "Automatically acquired on reaching level 90 if you have another level 90 character who...",
+	constant = "AUTOMATICALLY_ACQUIRED_ON_REACHING_LEVEL_IF_YOU_HAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically acquired on reaching level 90 if you have another level 90 character who has completed the campaign.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你有另一个已完成战役的 90 级角色，达到 90 级时即可自动获得。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 	n(QUESTS, {
 		q(95468, {	-- Hope in the Darkest Corners
@@ -148,13 +186,13 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			lvl = 90,
 		}),
 		q(95276, {	-- The Last Push
-			description = "Finish the main campaign before level 90 to access.\nNote: This auto-completes when hitting 90 anyway.",
+			description = FINISH_THE_MAIN_CAMPAIGN_BEFORE_LEVEL_TO_ACCESS_DESCRIPTION,
 			qg = 235787,	-- Lor'themar Theron <Regent Lord of Quel'Thalas>
 			coord = { 45.4, 70.6, MAP.MIDNIGHT.SILVERMOON_CITY },
 			lockCriteria = { 1, "lvl", 90 },
 		}),
 		q(96245, {	-- You've Seen it All Before
-			description = "Automatically acquired on reaching level 90 if you have another level 90 character who has completed the campaign.",
+			description = AUTOMATICALLY_ACQUIRED_ON_REACHING_LEVEL_IF_YOU_HAVE_DESCRIPTION,
 			timeline = { ADDED_12_0_5 },
 			groups = {
 				objective(1, {	-- 0/1 Speak with Soridormi

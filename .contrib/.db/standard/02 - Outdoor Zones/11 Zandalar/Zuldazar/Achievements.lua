@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local MUST_COMPLETE_DAILY_QUESTS_TO_FILL_KUAFONS_EXPERIENCE_DESCRIPTION = createLocalizationString({
+	readable = "Must complete ~7 daily quests to fill Kua'fon's experience bar.",
+	constant = "MUST_COMPLETE_DAILY_QUESTS_TO_FILL_KUAFONS_EXPERIENCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must complete ~7 daily quests to fill Kua'fon's experience bar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须完成约 7 个每日任务才能填满库阿冯的经验条。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_COMPLETE_DAILY_QUESTS_TO_FILL_KUAFONS_EXPERIENCE_AFA6D_DESCRIPTION = createLocalizationString({
+	readable = "Must complete ~14 daily quests to fill Kua'fon's experience bar.",
+	constant = "MUST_COMPLETE_DAILY_QUESTS_TO_FILL_KUAFONS_EXPERIENCE_AFA6D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must complete ~14 daily quests to fill Kua'fon's experience bar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须完成约 14 个每日任务才能填满库阿冯的经验条。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_COMPLETE_TO_DAILY_QUESTS_TO_FILL_KUAFONS_DESCRIPTION = createLocalizationString({
+	readable = "Must complete 4 to 7 daily quests to fill Kua'fon's experience bar.",
+	constant = "MUST_COMPLETE_TO_DAILY_QUESTS_TO_FILL_KUAFONS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must complete 4 to 7 daily quests to fill Kua'fon's experience bar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须完成 4 到 7 个每日任务才能填满库阿冯的经验条。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(ZANDALAR, ZULDAZAR, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -39,15 +95,15 @@ maproot(ZANDALAR, ZULDAZAR, {
 				groups = {
 					crit(41773, {	-- Nature Versus Nurture
 						sourceQuests = { 52305 },	-- Nature Versus Nurture
-						description = "Must complete ~7 daily quests to fill Kua'fon's experience bar.",
+						description = MUST_COMPLETE_DAILY_QUESTS_TO_FILL_KUAFONS_EXPERIENCE_DESCRIPTION,
 					}),
 					crit(41771, {	-- Room to Grow
 						sourceQuests = { 52447 },	-- Room to Grow
-						description = "Must complete ~14 daily quests to fill Kua'fon's experience bar.",
+						description = MUST_COMPLETE_DAILY_QUESTS_TO_FILL_KUAFONS_EXPERIENCE_AFA6D_DESCRIPTION,
 					}),
 					crit(41770, {	-- Eyes on the Skies
 						sourceQuests = { 52748 },	-- Eyes on the Skies
-						description = "Must complete 4 to 7 daily quests to fill Kua'fon's experience bar.",
+						description = MUST_COMPLETE_TO_DAILY_QUESTS_TO_FILL_KUAFONS_DESCRIPTION,
 					}),
 					crit(41767, {	-- Down, But Not Out
 						sourceQuests = { 50944 },	-- Down, But Not Out

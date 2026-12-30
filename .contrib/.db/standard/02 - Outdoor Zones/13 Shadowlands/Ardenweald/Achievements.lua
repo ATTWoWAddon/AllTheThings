@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ALL_FOOD_IS_SOLD_BY_TANOR_IN_ARDENWEALD_DESCRIPTION = createLocalizationString({
+	readable = "All food is sold by Tanor in Ardenweald at 65.0, 19.6.",
+	constant = "ALL_FOOD_IS_SOLD_BY_TANOR_IN_ARDENWEALD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "All food is sold by Tanor in Ardenweald at |cFFFFFFFF65.0, 19.6|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "所有食物均由位于炽蓝仙野|cFFFFFFFF65.0, 19.6|r处的塔诺尔出售。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_HAVE_TO_BE_IN_THE_NIGHT_FAE_DESCRIPTION = createLocalizationString({
+	readable = "You have to be in the Night Fae covenant to personally summon mobs, but anyone can kill...",
+	constant = "YOU_HAVE_TO_BE_IN_THE_NIGHT_FAE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You have to be in the Night Fae covenant to personally summon mobs, but anyone can kill and loot the mobs if they are summoned by someone else. Only one mob is summonable per day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须加入法夜盟约才能亲自召唤怪物，但如果是别人召唤的怪物，任何人都可以击杀并拾取。每天只能召唤一个怪物。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FAINTLY_GLOWING_SEEDS_CAN_BE_FOUND_SCATTERED_DESCRIPTION = createLocalizationString({
+	readable = "The Faintly Glowing Seeds can be found scattered around the zone, but the closest ones...",
+	constant = "THE_FAINTLY_GLOWING_SEEDS_CAN_BE_FOUND_SCATTERED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Faintly Glowing Seeds can be found scattered around the zone, but the closest ones to the encounter are up the hill in Heartwood Grove. Look around the bases of trees for sparkling bluish-purple plants.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "微微发光的种子散布在整个区域，但距离该遭遇点最近的在心木林的小山上。在树根周围寻找闪烁着蓝紫色光芒的植物。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, ARDENWEALD, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -72,7 +128,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 				}),
 			}),
 			ach(14774, {	-- Ardenweald Gourmand
-				description = "All food is sold by Tanor in Ardenweald at |cFFFFFFFF65.0, 19.6|r.",
+				description = ALL_FOOD_IS_SOLD_BY_TANOR_IN_ARDENWEALD_DESCRIPTION,
 				coord = { 65.0, 19.6, ARDENWEALD },
 				crs = { 164725 },	-- Tanor <Food & Drink>
 				groups = {
@@ -95,7 +151,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 				},
 			}),
 			ach(14353, {	-- Ardenweald's a Stage
-				description = "You have to be in the Night Fae covenant to personally summon mobs, but anyone can kill and loot the mobs if they are summoned by someone else. Only one mob is summonable per day.",
+				description = YOU_HAVE_TO_BE_IN_THE_NIGHT_FAE_DESCRIPTION,
 				coord = { 41.5, 44.8, ARDENWEALD },
 				crs = { 171743 },	-- Dapperdew
 				groups = {
@@ -134,7 +190,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 				sym = {{ "achievement_criteria" }},
 			}),
 			ach(14791, {	-- Toss a Seed to Your Hunter...
-				description = "The Faintly Glowing Seeds can be found scattered around the zone, but the closest ones to the encounter are up the hill in Heartwood Grove. Look around the bases of trees for sparkling bluish-purple plants.",
+				description = THE_FAINTLY_GLOWING_SEEDS_CAN_BE_FOUND_SCATTERED_DESCRIPTION,
 				crs = { 171690 },	-- Gwynceirw
 				coord = { 65.6, 24.6, ARDENWEALD },
 				provider = { "i", 183902 },	-- 1x A Faintly Glowing Seed

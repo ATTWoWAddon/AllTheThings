@@ -2,6 +2,386 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_0C0B2_DESCRIPTION = createLocalizationString({
+	readable = "Completing the Achievement will allow you to buy 'Shadowmoon Valley Treasure Map' from...",
+	constant = "COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_0C0B2_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing the Achievement will allow you to buy 'Shadowmoon Valley Treasure Map' from Grakis in Stormshield.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成该成就后，即可在暴风之盾的格拉基斯处购买“影月谷藏宝图”。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_THE_DAILY_QUEST_ASSAULT_ON_DESCRIPTION = createLocalizationString({
+	readable = "Must be on the daily quest Assault on Socrethar's Rise.",
+	constant = "MUST_BE_ON_THE_DAILY_QUEST_ASSAULT_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on the daily quest Assault on Socrethar's Rise.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须处于日常任务“突袭索克雷萨高地”中。",
+		-- TODO: tw = "",
+	},
+});
+local PICKUP_THE_BUFF_AND_THEN_KEEP_THAT_SAME_DESCRIPTION = createLocalizationString({
+	readable = "Pickup the buff and then keep that same buff active for 10 minutes, make sure to only c...",
+	constant = "PICKUP_THE_BUFF_AND_THEN_KEEP_THAT_SAME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pickup the buff and then keep that same buff active for 10 minutes, make sure to only click Fruit Baskets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拾取该增益效果，然后让同一增益效果保持激活 10 分钟；务必只点击水果篮。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_MOSTLY_ON_THE_NORTHEAST_COAST_DESCRIPTION = createLocalizationString({
+	readable = "Found mostly on the northeast coast.",
+	constant = "FOUND_MOSTLY_ON_THE_NORTHEAST_COAST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found mostly on the northeast coast.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "主要分布在东北海岸。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_ON_THE_DARKTIDE_ROOST_SHORELINE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found on the Darktide Roost shoreline and NW Elodor in Shadowmoon, as well as ar...",
+	constant = "CAN_BE_FOUND_ON_THE_DARKTIDE_ROOST_SHORELINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found on the Darktide Roost shoreline and NW Elodor in Shadowmoon, as well as around 73, 34 in Spires of Arak.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在影月谷的暗潮栖木海岸和埃洛多西北部找到，也可在阿兰卡峰林坐标 73, 34 附近找到。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_ONLY_PICK_ONE_OF_THESE_FOLLOWERS_DESCRIPTION = createLocalizationString({
+	readable = "You can only pick one of these followers per character.",
+	constant = "YOU_CAN_ONLY_PICK_ONE_OF_THESE_FOLLOWERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can only pick one of these followers per character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每个角色只能选择其中一名追随者。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_THE_ASSAULT_ON_THE_DARK_PORTAL_SCENARIO_DESCRIPTION = createLocalizationString({
+	readable = "After the 'Assault on the Dark Portal' scenario, turn in quest 'Step Three: Prophet!' w...",
+	constant = "AFTER_THE_ASSAULT_ON_THE_DARK_PORTAL_SCENARIO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After the 'Assault on the Dark Portal' scenario, turn in quest 'Step Three: Prophet!' without accepting the following quest, then visit a Hero's Call Board to pick this quest up.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“突袭黑暗之门”场景战役后，交还任务“第三步：先知！”时不要接受后续任务，然后前往英雄的召唤布告板接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_BE_CLOSE_TO_RANGARI_NAVRA_DESCRIPTION = createLocalizationString({
+	readable = "You need to be close to Rangari Navra before quest shows up on mini-map.",
+	constant = "YOU_NEED_TO_BE_CLOSE_TO_RANGARI_NAVRA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to be close to Rangari Navra before quest shows up on mini-map.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要靠近兰加里·纳芙拉，任务才会显示在小地图上。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_GRANTED_AFTER_COMPLETING_THE_ASSAULT_ON_THE_DESCRIPTION = createLocalizationString({
+	readable = "Automatically granted after completing the Assault on the Dark Portal scenario.",
+	constant = "AUTOMATICALLY_GRANTED_AFTER_COMPLETING_THE_ASSAULT_ON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically granted after completing the Assault on the Dark Portal scenario.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“突袭黑暗之门”场景战役后自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_AUTOMATICALLY_UPON_COMPLETING_INTO_ANGUISH_DESCRIPTION = createLocalizationString({
+	readable = "Granted automatically upon completing Into Anguish.",
+	constant = "GRANTED_AUTOMATICALLY_UPON_COMPLETING_INTO_ANGUISH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted automatically upon completing |cFFFFD700Into Anguish|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成 |cFFFFD700陷入痛苦|r 后自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_IS_OFFERED_IF_YOU_ABANDON_THE_DESCRIPTION = createLocalizationString({
+	readable = "This version is offered if you abandon the quest 'The Dark Side of the Moon' (34054) an...",
+	constant = "THIS_VERSION_IS_OFFERED_IF_YOU_ABANDON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version is offered if you abandon the quest '|cFFFFD700The Dark Side of the Moon|r' (34054) and return to |cFFFFD700Prophet Velen|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你放弃任务“|cFFFFD700月之暗面|r”（34054）并回到 |cFFFFD700先知维伦|r 处，则会提供此版本。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ITEM_THAT_STARTS_THIS_QUEST_IS_MAILED_DESCRIPTION = createLocalizationString({
+	readable = "The item that starts this quest is mailed to you.",
+	constant = "THE_ITEM_THAT_STARTS_THIS_QUEST_IS_MAILED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The item that starts this quest is mailed to you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开启此任务的物品会邮寄给你。",
+		-- TODO: tw = "",
+	},
+});
+local ITEM_THAT_STARTS_THE_QUEST_CAN_BE_LOOTED_31265_DESCRIPTION = createLocalizationString({
+	readable = "Item that starts the Quest can be looted from almost any creature in Shadowmoon Valley;...",
+	constant = "ITEM_THAT_STARTS_THE_QUEST_CAN_BE_LOOTED_31265_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Item that starts the Quest can be looted from almost any creature in Shadowmoon Valley; however, Karnoth has a guaranteed drop chance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开启该任务的物品可以从影月谷几乎任何生物身上拾取，不过卡诺斯必定掉落。",
+		-- TODO: tw = "",
+	},
+});
+local FLIES_IN_A_ROUGHLY_OVAL_PATTERN_BETWEEN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Flies in a roughly oval pattern between the two coords.",
+	constant = "FLIES_IN_A_ROUGHLY_OVAL_PATTERN_BETWEEN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Flies in a roughly oval pattern between the two coords.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在两个坐标之间沿近似椭圆形的路线飞行。",
+		-- TODO: tw = "",
+	},
+});
+local IN_A_CAVE_BEHIND_THE_WATERFALL_DESCRIPTION = createLocalizationString({
+	readable = "In a cave behind the waterfall.",
+	constant = "IN_A_CAVE_BEHIND_THE_WATERFALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In a cave behind the waterfall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于瀑布后面的洞穴里。",
+		-- TODO: tw = "",
+	},
+});
+local PATHRUNNER_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Pathrunner has a respawn timer between 5-16 hours. Mount drop rate is 100% for all part...",
+	constant = "PATHRUNNER_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pathrunner has a respawn timer between 5-16 hours. Mount drop rate is 100% for all participants.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "寻路者的刷新时间在 5-16 小时之间。所有参与者获得坐骑的掉落率均为 100%。",
+		-- TODO: tw = "",
+	},
+});
+local HE_CANNOT_BE_ATTACKED_IF_HE_IS_RUNNING_DESCRIPTION = createLocalizationString({
+	readable = "He cannot be attacked if he is running, so it's best to sneak up behind him.",
+	constant = "HE_CANNOT_BE_ATTACKED_IF_HE_IS_RUNNING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "He cannot be attacked if he is running, so it's best to sneak up behind him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "他在奔跑时无法被攻击，所以最好从他背后悄悄接近。",
+		-- TODO: tw = "",
+	},
+});
+local SPEAK_WITH_ROMUUL_TO_START_THE_EVENT_THAT_DESCRIPTION = createLocalizationString({
+	readable = "Speak with Romuul to start the event that spawns Wildfang Matriarch.",
+	constant = "SPEAK_WITH_ROMUUL_TO_START_THE_EVENT_THAT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak with Romuul to start the event that spawns Wildfang Matriarch.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与罗穆尔交谈，开启会生成狂牙蛛母的事件。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THIS_IS_NOT_SHOWING_UP_FOR_YOU_DESCRIPTION = createLocalizationString({
+	readable = "If this is not showing up for you on Alliance, you will need to complete the quests in...",
+	constant = "IF_THIS_IS_NOT_SHOWING_UP_FOR_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If this is not showing up for you on Alliance, you will need to complete the quests in the area first, then move to a new map area and back in to see the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你是联盟且这里没有显示出来，你需要先完成该地区的任务，然后移动到新的地图区域再返回，才能看到宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local GO_UP_THE_PATH_AND_JUMP_ON_THE_DESCRIPTION = createLocalizationString({
+	readable = "Go up the path and jump on the standing stones. Follow them across to the second set of...",
+	constant = "GO_UP_THE_PATH_AND_JUMP_ON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Go up the path and jump on the standing stones. Follow them across to the second set of coords.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "沿小路上行，跳到立石上，沿着这些石头一路跳到第二组坐标处。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_ON_THE_ISLANDS_SOUTHWEST_OF_DESCRIPTION = createLocalizationString({
+	readable = "Can be found on the islands southwest of Socrethar's Rise.",
+	constant = "CAN_BE_FOUND_ON_THE_ISLANDS_SOUTHWEST_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found on the islands southwest of Socrethar's Rise.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在索克雷萨高地西南方的岛屿上找到。",
+		-- TODO: tw = "",
+	},
+});
+
 local COMMON_TREASURE_SYM = {{"select","itemID",
 	-- Weapons
 	116466,	-- Coldsinger Scepter
@@ -76,7 +456,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 		n(ACHIEVEMENTS, {
 			ach(9437),	-- A Demidos of Reality
 			ach(8845, {	-- As I Walk Through the Valley of the Shadow of Moon
-				description = "Completing the Achievement will allow you to buy 'Shadowmoon Valley Treasure Map' from Grakis in Stormshield.",
+				description = COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_0C0B2_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				sym = {{ "achievement_criteria" }},
 			}),
@@ -90,7 +470,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 			}),
 			ach(8938),	-- Explore Shadowmoon Valley
 			ach(9436, {	-- It's the Stones! (Socrethar's Rise)
-				description = "Must be on the daily quest Assault on Socrethar's Rise.",
+				description = MUST_BE_ON_THE_DAILY_QUEST_ASSAULT_ON_DESCRIPTION,
 				coords = {
 					{ 46.4, 71.6, DRAENOR_SHADOWMOON_VALLEY },
 					{ 49.5, 71.6, DRAENOR_SHADOWMOON_VALLEY },
@@ -112,7 +492,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				sym = {{ "achievement_criteria" }},
 			}),
 			ach(9435, {	-- Take From Them Everything (Socrethar's Rise)
-				description = "Pickup the buff and then keep that same buff active for 10 minutes, make sure to only click Fruit Baskets.",
+				description = PICKUP_THE_BUFF_AND_THEN_KEEP_THAT_SAME_DESCRIPTION,
 				provider = { "o" , 234457 },	-- Fruit Basket
 				coords = {
 					{ 46.4, 81.4, DRAENOR_SHADOWMOON_VALLEY },
@@ -142,7 +522,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 					},
 				}),
 				pet(1447, {	-- Moonshell Crab (PET!)
-					description = "Found mostly on the northeast coast.",
+					description = FOUND_MOSTLY_ON_THE_NORTHEAST_COAST_DESCRIPTION,
 				}),
 				pet(1455, {	-- Mossbite Skitterer (PET!)
 					coord = { 46.6, 77.8, DRAENOR_SHADOWMOON_VALLEY },
@@ -150,7 +530,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				pet(1587),	-- Royal Moth (PET!)
 				pet(1593),	-- Waterfly (PET!)
 				pet(1582, {	-- Zangar Crawler (PET!)
-					description = "Can be found on the Darktide Roost shoreline and NW Elodor in Shadowmoon, as well as around 73, 34 in Spires of Arak.",
+					description = CAN_BE_FOUND_ON_THE_DARKTIDE_ROOST_SHORELINE_DESCRIPTION,
 				}),
 			},
 		})),
@@ -832,7 +1212,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				},
 			}),
 			q(34788, {	-- Friend of the Exarchs
-				description = "You can only pick one of these followers per character.",
+				description = YOU_CAN_ONLY_PICK_ONE_OF_THESE_FOLLOWERS_DESCRIPTION,
 				sourceQuest = 34792,	-- The Traitor's True Name
 				qg = 80079,	-- Exarch Naielle
 				coord = { 62.5, 26.2, DRAENOR_SHADOWMOON_VALLEY },
@@ -1004,7 +1384,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				},
 			}),
 			heroscall(q(49562, {	-- Hero's Call: Shadowmoon Valley! (Draenor)
-				description = "After the 'Assault on the Dark Portal' scenario, turn in quest 'Step Three: Prophet!' without accepting the following quest, then visit a Hero's Call Board to pick this quest up.",
+				description = AFTER_THE_ASSAULT_ON_THE_DARK_PORTAL_SCENARIO_DESCRIPTION,
 				timeline = { ADDED_7_3_5 },
 				isBreadcrumb = true,
 				DisablePartySync = true,
@@ -1251,7 +1631,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				},
 			}),
 			q(34897, {	-- Rangari Roundup
-				description = "You need to be close to Rangari Navra before quest shows up on mini-map.",
+				description = YOU_NEED_TO_BE_CLOSE_TO_RANGARI_NAVRA_DESCRIPTION,
 				qg = 80378,	-- Rangari Navra
 				coord = { 43.6, 51.6, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
@@ -1454,7 +1834,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(34575, {	-- Step Three: Prophet!
-				description = "Automatically granted after completing the Assault on the Dark Portal scenario.",
+				description = AUTOMATICALLY_GRANTED_AFTER_COMPLETING_THE_ASSAULT_ON_THE_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 			}),
 			q(35905, {	-- Supply Drop
@@ -1530,7 +1910,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				},
 			}),
 			q(34054, {	-- The Dark Side of the Moon
-				description = "Granted automatically upon completing |cFFFFD700Into Anguish|r.",
+				description = GRANTED_AUTOMATICALLY_UPON_COMPLETING_INTO_ANGUISH_DESCRIPTION,
 				sourceQuest = 35032,	-- Into Anguish
 				races = ALLIANCE_ONLY,
 				groups = {
@@ -1545,7 +1925,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				},
 			}),
 			q(35093, {	-- The Dark Side of the Moon
-				description = "This version is offered if you abandon the quest '|cFFFFD700The Dark Side of the Moon|r' (34054) and return to |cFFFFD700Prophet Velen|r.",
+				description = THIS_VERSION_IS_OFFERED_IF_YOU_ABANDON_THE_DESCRIPTION,
 				sourceQuest = 35032,	-- Into Anguish
 				qg = 77282,	-- Prophet Velen
 				coord = { 35.7, 36.8, DRAENOR_SHADOWMOON_VALLEY },
@@ -1659,7 +2039,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				},
 			}),
 			q(37322, {	-- The Prophet's Final Message
-				description = "The item that starts this quest is mailed to you.",
+				description = THE_ITEM_THAT_STARTS_THIS_QUEST_IS_MAILED_DESCRIPTION,
 				sourceQuest = 33256,	-- The Defense of Karabor
 				qs = 119208,	-- The Prophet's Arcanum (QS!)
 				races = ALLIANCE_ONLY,
@@ -1715,7 +2095,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				},
 			}),
 			q(36309, {	-- The Strength of Iron
-				description = "Item that starts the Quest can be looted from almost any creature in Shadowmoon Valley; however, Karnoth has a guaranteed drop chance.",
+				description = ITEM_THAT_STARTS_THE_QUEST_CAN_BE_LOOTED_31265_DESCRIPTION,
 				qs = 115343,	-- Haephest's Satchel (QS!)
 				requireSkill = BLACKSMITHING,
 				races = ALLIANCE_ONLY,
@@ -2129,7 +2509,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 		n(RARES, {
 			-- Coords have been confirmed on rares except for Edge of Reality, Pathrunner, and some noted rares on longer spawn timers.
 			n(77140, {	-- Amaukwa
-				description = "Flies in a roughly oval pattern between the two coords.",
+				description = FLIES_IN_A_ROUGHLY_OVAL_PATTERN_BETWEEN_THE_DESCRIPTION,
 				questID = 33061,
 				coords = {
 					{ 29.4, 29.8, DRAENOR_SHADOWMOON_VALLEY },
@@ -2211,7 +2591,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				groups = { i(113082) },	-- Precious Bloodthorn Loop
 			}),
 			n(79524, {	-- Hypnocroak
-				description = "In a cave behind the waterfall.",
+				description = IN_A_CAVE_BEHIND_THE_WATERFALL_DESCRIPTION,
 				questID = 35558,
 				coord = { 37.6, 49.0, DRAENOR_SHADOWMOON_VALLEY },
 				groups = { i(113631) },	-- Hypnosis Goggles (TOY!)
@@ -2279,7 +2659,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				groups = { i(119364) },	-- Hydraskin Shoulderguards
 			}),
 			n(50883, {	-- Pathrunner
-				description = "Pathrunner has a respawn timer between 5-16 hours. Mount drop rate is 100% for all participants.",
+				description = PATHRUNNER_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION,
 				coords = {	-- **Coords unconfirmed, relied on wowhead**
 					{ 45.8, 68.2, DRAENOR_SHADOWMOON_VALLEY },
 					{ 56.8, 52.2, DRAENOR_SHADOWMOON_VALLEY },
@@ -2313,7 +2693,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				groups = { i(119396) },	-- Shadowspeaker's Shard
 			}),
 			n(82415, {	-- Shinri
-				description = "He cannot be attacked if he is running, so it's best to sneak up behind him.",
+				description = HE_CANNOT_BE_ATTACKED_IF_HE_IS_RUNNING_DESCRIPTION,
 				questID = 35732,
 				coords = {
 					{ 62.8, 50.2, DRAENOR_SHADOWMOON_VALLEY },
@@ -2350,7 +2730,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				groups = { i(109074) },	-- Fine Void-Chain Cinch
 			}),
 			n(75434, {	-- Windfang Matriarch (Alliance)
-				description = "Speak with Romuul to start the event that spawns Wildfang Matriarch.",
+				description = SPEAK_WITH_ROMUUL_TO_START_THE_EVENT_THAT_DESCRIPTION,
 				questID = 33038,
 				coord = { 42.8, 40.4, DRAENOR_SHADOWMOON_VALLEY },
 				races = ALLIANCE_ONLY,
@@ -2396,7 +2776,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 			o(226831, {	-- Astrologer's Box
 				questID = 33867,
 				coord = { 49.4, 37.6, DRAENOR_SHADOWMOON_VALLEY },
-				description = "If this is not showing up for you on Alliance, you will need to complete the quests in the area first, then move to a new map area and back in to see the treasure.",
+				description = IF_THIS_IS_NOT_SHOWING_UP_FOR_YOU_DESCRIPTION,
 				groups = { i(109739) },	-- Star Chart (TOY!)
 			}),
 			o(232591, {	-- Beloved's Offering
@@ -2424,7 +2804,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				groups = { i(108904) },	-- Fingers of the Void
 			}),
 			o(236755, {	-- Dusty Lockbox
-				description = "Go up the path and jump on the standing stones. Follow them across to the second set of coords.",
+				description = GO_UP_THE_PATH_AND_JUMP_ON_THE_DESCRIPTION,
 				questID = 36879,
 				coords = {
 					{ 28.0, 38.5, DRAENOR_SHADOWMOON_VALLEY },	-- Path up starts
@@ -2651,7 +3031,7 @@ maproot(DRAENOR, DRAENOR_SHADOWMOON_VALLEY, {
 				},
 			}),
 			i(113554, {	-- Zomstrok (PET!)
-				description = "Can be found on the islands southwest of Socrethar's Rise.",
+				description = CAN_BE_FOUND_ON_THE_ISLANDS_SOUTHWEST_OF_DESCRIPTION,
 				crs = {
 					82261,	-- Darktide Boneshell
 					82262,	-- Darktide Husk

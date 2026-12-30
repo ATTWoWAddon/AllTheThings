@@ -2,6 +2,188 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ENABLES_FISHING_IN_THE_VENOMOUS_WATERS_SURROUNDING_THE_DESCRIPTION = createLocalizationString({
+	readable = "Enables fishing in the venomous waters surrounding the Temple of Ula'tek on The Coiled...",
+	constant = "ENABLES_FISHING_IN_THE_VENOMOUS_WATERS_SURROUNDING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Enables fishing in the venomous waters surrounding the Temple of Ula'tek on The Coiled Isle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使你能在盘蛇岛乌拉泰克神殿周围的剧毒水域中钓鱼。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FISHED_IN_OPEN_WATERS_DESCRIPTION = createLocalizationString({
+	readable = "Can be fished in open waters",
+	constant = "CAN_BE_FISHED_IN_OPEN_WATERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be fished in open waters",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在开阔水域钓到",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FISHED_FROM_ABYSSAL_SWIRL_POOLS_CREATED_DESCRIPTION = createLocalizationString({
+	readable = "Can be fished from Abyssal Swirl pools created with the Eerie Bauble",
+	constant = "CAN_BE_FISHED_FROM_ABYSSAL_SWIRL_POOLS_CREATED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be fished from Abyssal Swirl pools created with the Eerie Bauble",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在使用阴森饰品生成的深渊旋涡鱼群中钓到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FISHED_IN_TORRENTIAL_GORGERSWARM_POOLS_CREATED_DESCRIPTION = createLocalizationString({
+	readable = "Can be fished in Torrential Gorgerswarm pools created by a Coiled Stargorger Lure.",
+	constant = "CAN_BE_FISHED_IN_TORRENTIAL_GORGERSWARM_POOLS_CREATED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be fished in Torrential Gorgerswarm pools created by a Coiled Stargorger Lure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在使用盘蛇吞星者鱼饵生成的湍涌贪食鱼群水域中钓到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FISHED_FROM_BUBBLING_BERYL_POOLS_DESCRIPTION = createLocalizationString({
+	readable = "Can be fished from Bubbling Beryl pools.",
+	constant = "CAN_BE_FISHED_FROM_BUBBLING_BERYL_POOLS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be fished from Bubbling Beryl pools.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在冒泡绿柱石鱼群中钓到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FISHED_FROM_WILLOW_SEA_AND_BUBBLING_DESCRIPTION = createLocalizationString({
+	readable = "Can be fished from Willow Sea and Bubbling Beryl pools.",
+	constant = "CAN_BE_FISHED_FROM_WILLOW_SEA_AND_BUBBLING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be fished from Willow Sea and Bubbling Beryl pools.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在柳海和冒泡绿柱石鱼群中钓到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FISHED_IN_VENOMOUS_WATERS_SURROUNDING_THE_DESCRIPTION = createLocalizationString({
+	readable = "Can be fished in venomous waters surrounding the Temple.",
+	constant = "CAN_BE_FISHED_IN_VENOMOUS_WATERS_SURROUNDING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be fished in venomous waters surrounding the Temple.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在神殿周围的剧毒水域中钓到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FISHED_IN_OPEN_CURSED_WATERS_AROUND_DESCRIPTION = createLocalizationString({
+	readable = "Can be fished in open cursed waters around areas following a successfully completed Cur...",
+	constant = "CAN_BE_FISHED_IN_OPEN_CURSED_WATERS_AROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be fished in open cursed waters around areas following a successfully completed Cursed Surge event. Look for the Cursed Land and Waters buff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "成功完成一次“诅咒涌动”事件后，可在事件区域周围的受诅咒开阔水域中钓到。留意“被诅咒的土地与水域”增益效果。",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDES_CAPTAIN_TOKKA_REPUTATION_ON_KILL_DESCRIPTION = createLocalizationString({
+	readable = "Provides 50 Captain Tokka Reputation on kill",
+	constant = "PROVIDES_CAPTAIN_TOKKA_REPUTATION_ON_KILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provides 50 Captain Tokka Reputation on kill",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀后提供 50 点托卡队长声望",
+		-- TODO: tw = "",
+	},
+});
+local THROW_AT_A_POOL_OF_FISH_TO_CONVERT_DESCRIPTION = createLocalizationString({
+	readable = "Throw at a pool of fish to convert it to an Abyssal Swirl.",
+	constant = "THROW_AT_A_POOL_OF_FISH_TO_CONVERT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Throw at a pool of fish to convert it to an Abyssal Swirl.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将其扔向鱼群，可将其转化为深渊旋涡。",
+		-- TODO: tw = "",
+	},
+});
+
 local COILED_FILAMENT = 3546;
 
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
@@ -199,7 +381,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 				}),
 				prof(FISHING, {
 					spell(1306775, {	-- Venom Fishing
-						description = "Enables fishing in the venomous waters surrounding the Temple of Ula'tek on The Coiled Isle.",
+						description = ENABLES_FISHING_IN_THE_VENOMOUS_WATERS_SURROUNDING_THE_DESCRIPTION,
 						sourceQuest = 96112,	-- Venom Fishing: Maddening Concoction
 						groups = {
 							i(274805),	-- Envenomed Chopper (COSMETIC!)
@@ -223,64 +405,64 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 					}),
 					filter(QUEST_ITEMS, {
 						i(279384, {	-- Bonemail Gauntlet (QS!)
-							description = "Can be fished in open waters",
+							description = CAN_BE_FISHED_IN_OPEN_WATERS_DESCRIPTION,
 							sourceQuest = 98343,	-- Venom Fishing: My Second-Best
 						}),
 						i(278339, {	-- Cursebound Pearl (CI!)
-							description = "Can be fished from Abyssal Swirl pools created with the Eerie Bauble",
+							description = CAN_BE_FISHED_FROM_ABYSSAL_SWIRL_POOLS_CREATED_DESCRIPTION,
 							provider = { "i", 278391 },	-- Eerie Bauble
 						}),
 						i(278001, {	-- Forgotten Amani Fishing Rod (QS!)
-							description = "Can be fished in Torrential Gorgerswarm pools created by a Coiled Stargorger Lure.",
+							description = CAN_BE_FISHED_IN_TORRENTIAL_GORGERSWARM_POOLS_CREATED_DESCRIPTION,
 							sourceQuest = 96111,	-- Venom Fishing: Shell of Yourself
 							cost = { { "i", 241151, 1 } },	-- 1x Coiled Stargorger Lure
 						}),
 						i(277989, {	-- Ghostcaller's Bell (QS!)
-							description = "Can be fished from Bubbling Beryl pools.",
+							description = CAN_BE_FISHED_FROM_BUBBLING_BERYL_POOLS_DESCRIPTION,
 							sourceQuest = 96113,	-- Venom Fishing: Maximum Potency
 						}),
 						i(277998, {	-- Lump of Crystalline Malachite (QS!)
-							description = "Can be fished from Willow Sea and Bubbling Beryl pools.",
+							description = CAN_BE_FISHED_FROM_WILLOW_SEA_AND_BUBBLING_DESCRIPTION,
 							sourceQuest = 96113,	-- Venom Fishing: Maximum Potency
 						}),
 						i(277997, {	-- Malevolent Fishing Codex (QS!)
-							description = "Can be fished from Abyssal Swirl pools created with the Eerie Bauble",
+							description = CAN_BE_FISHED_FROM_ABYSSAL_SWIRL_POOLS_CREATED_DESCRIPTION,
 							provider = { "i", 278391 },	-- Eerie Bauble
 							sourceQuest = 97565,	-- Tipping the Scaled
 						}),
 						i(277999, {	-- Ritual Dagger (QS!)
-							description = "Can be fished in open waters",
+							description = CAN_BE_FISHED_IN_OPEN_WATERS_DESCRIPTION,
 							sourceQuest = 98343,	-- Venom Fishing: My Second-Best
 						}),
 						i(278000, {	-- Sealed Vial of Mysterious Green Liquid (QS!)
-							description = "Can be fished in venomous waters surrounding the Temple.",
+							description = CAN_BE_FISHED_IN_VENOMOUS_WATERS_SURROUNDING_THE_DESCRIPTION,
 							sourceQuest = 96112,	-- Venom Fishing: Maddening Concoction
 						}),
 						i(277991, {	-- Shrieking Tacklebox (QS!)
-							description = "Can be fished in venomous waters surrounding the Temple.",
+							description = CAN_BE_FISHED_IN_VENOMOUS_WATERS_SURROUNDING_THE_DESCRIPTION,
 							sourceQuest = 96112,	-- Venom Fishing: Maddening Concoction
 						}),
 						i(277993, {	-- Spiritsurge Incense (QS!)
-							description = "Can be fished in open cursed waters around areas following a successfully completed Cursed Surge event. Look for the Cursed Land and Waters buff.",
+							description = CAN_BE_FISHED_IN_OPEN_CURSED_WATERS_AROUND_DESCRIPTION,
 							sourceQuest = 96111,	-- Venom Fishing: Shell of Yourself
 						}),
 						i(277996, {	-- Summoning Salt (QS!)
-							description = "Can be fished in open waters",
+							description = CAN_BE_FISHED_IN_OPEN_WATERS_DESCRIPTION,
 							sourceQuest = 96113,	-- Venom Fishing: Maximum Potency
 						}),
 					}),
 				}),
 				n(RARES, {
 					n(270024, {	-- Cook Leathertongue
-						description = "Provides 50 Captain Tokka Reputation on kill",
+						description = PROVIDES_CAPTAIN_TOKKA_REPUTATION_ON_KILL_DESCRIPTION,
 						provider = { "i", 279207 },	-- Blackened Sludgefish
 					}),
 					n(270222, {	-- Master Grenadier Birdie
-						description = "Provides 50 Captain Tokka Reputation on kill",
+						description = PROVIDES_CAPTAIN_TOKKA_REPUTATION_ON_KILL_DESCRIPTION,
 						provider = { "i", 279210 },	-- Explosive Tlhapi
 					}),
 					n(269765, {	-- Quartermaster Inktail
-						description = "Provides 50 Captain Tokka Reputation on kill",
+						description = PROVIDES_CAPTAIN_TOKKA_REPUTATION_ON_KILL_DESCRIPTION,
 						provider = { "i", 278848 },	-- Pustulent Blightswarmer
 					}),
 				}),
@@ -342,7 +524,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, {
 								cost = { { "c", VOIDLIGHT_MARL, 250 } },
 							}),
 							i(278391, {	-- Eerie Bauble
-								description = "Throw at a pool of fish to convert it to an Abyssal Swirl.",
+								description = THROW_AT_A_POOL_OF_FISH_TO_CONVERT_DESCRIPTION,
 								minReputation = { FACTION_CAPTAIN_TOKKA, 4 },
 								cost = { { "c", VOIDLIGHT_MARL, 250 } },
 							}),

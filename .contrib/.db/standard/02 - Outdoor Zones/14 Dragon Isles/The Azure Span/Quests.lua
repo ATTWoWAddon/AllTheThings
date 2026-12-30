@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_WILL_FIND_THIS_IN_YOUR_MAILBOX_UPON_DESCRIPTION = createLocalizationString({
+	readable = "You will find this in your mailbox upon completing this quest",
+	constant = "YOU_WILL_FIND_THIS_IN_YOUR_MAILBOX_UPON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will find this in your mailbox upon completing this quest",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你会在邮箱中找到此物品",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_BE_COMPLETED_IN_PARTY_SYNC_WITH_DESCRIPTION = createLocalizationString({
+	readable = "This can be completed in party-sync with a character who has not completed 'A Peaceful...",
+	constant = "THIS_CAN_BE_COMPLETED_IN_PARTY_SYNC_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can be completed in party-sync with a character who has not completed 'A Peaceful Farewell' (ID 72951).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务可与尚未完成“平静的告别”(编号72951)的角色通过小队同步来完成。",
+		-- TODO: tw = "",
+	},
+});
+local USE_BLINK_ABILITY_TO_ENTER_THE_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "Use Blink ability to enter the cave.",
+	constant = "USE_BLINK_ABILITY_TO_ENTER_THE_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Blink ability to enter the cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用闪现技能进入洞穴。",
+		-- TODO: tw = "",
+	},
+});
+local HEMET_NESINGWARY_DOES_A_CIRCLE_AROUND_THE_WHOLE_DESCRIPTION = createLocalizationString({
+	readable = "Hemet Nesingwary does a circle around the whole zone and stops at the quest places one...",
+	constant = "HEMET_NESINGWARY_DOES_A_CIRCLE_AROUND_THE_WHOLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Hemet Nesingwary does a circle around the whole zone and stops at the quest places one by one.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "赫米特·奈辛瓦里会绕整个区域转一圈，并逐一在任务地点停留。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_PLAYERS_OR_SOLO_IF_YOU_TIME_IT_DESCRIPTION = createLocalizationString({
+	readable = "Requires 2 players (or solo if you time it perfectly). Kill the Lost Elemental, then ea...",
+	constant = "REQUIRES_PLAYERS_OR_SOLO_IF_YOU_TIME_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 2 players (or solo if you time it perfectly). Kill the Lost Elemental, then each player needs to click on a different Lava Orb to open a nearby cave. Kill the Stranded Soul inside the cave and loot the quest item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要2名玩家（如果时机完美也可以单人完成）。击杀迷失的元素，然后每名玩家需要分别点击一个不同的熔岩宝珠以打开附近的洞穴。击杀洞穴内的受困灵魂并拾取任务物品。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -3210,14 +3302,14 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 								}),
 								iensemble(205958),	-- Ensemble: Azure Renewal Finery
 								i(205908, {	-- Inherited Wisdom of Senegos (TOY!)
-									description = "You will find this in your mailbox upon completing this quest",
+									description = YOU_WILL_FIND_THIS_IN_YOUR_MAILBOX_UPON_DESCRIPTION,
 								}),
 								i(205959),	-- Letter from Kirygosa
 								i(205970),	-- Azure Flightstone
 							},
 						}),
 						q(91467, {	-- Incarnates on the Move
-							description = "This can be completed in party-sync with a character who has not completed 'A Peaceful Farewell' (ID 72951).",
+							description = THIS_CAN_BE_COMPLETED_IN_PARTY_SYNC_WITH_DESCRIPTION,
 							sourceQuests = { 72951 },	-- A Peaceful Farewell
 							provider = { "n", 247407 },	-- Scalecommander Emberthal
 							coord = { 39.4, 63.0, THE_AZURE_SPAN },
@@ -3230,7 +3322,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							},
 						}),
 						q(91466, {	-- Aiding the Green Dragons
-							description = "This can be completed in party-sync with a character who has not completed 'A Peaceful Farewell' (ID 72951).",
+							description = THIS_CAN_BE_COMPLETED_IN_PARTY_SYNC_WITH_DESCRIPTION,
 							sourceQuests = { 91467 },	-- Incarnates on the Move
 							provider = { "n", 247407 },	-- Scalecommander Emberthal
 							coord = { 39.4, 63.0, THE_AZURE_SPAN },
@@ -3486,7 +3578,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 			}),
 			header(HEADERS.Item, 200205, {	-- Tome of Polymorph: Duck
 				q(71002, {	-- Best Spell Ever
-					description = "Use Blink ability to enter the cave.",
+					description = USE_BLINK_ABILITY_TO_ENTER_THE_CAVE_DESCRIPTION,
 					provider = { "o", 381663 },	-- Manastorming For Beginners
 					coord = { 66.4, 33.3, THE_AZURE_SPAN },
 					classes = { MAGE },
@@ -3532,7 +3624,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 			------ Hemet Nesingwary ------
 			-- TODO: perhaps verify these further...? either has no quest pre-req, or requires DF_ACCOUNT_CAMPAIGN_QUEST | 65686
 			q(66972, {	-- Old Stonetusk
-				description = "Hemet Nesingwary does a circle around the whole zone and stops at the quest places one by one.",
+				description = HEMET_NESINGWARY_DOES_A_CIRCLE_AROUND_THE_WHOLE_DESCRIPTION,
 				-- sourceQuests = { 65686 },	-- To the Azure Span
 				provider = { "n", 191205 },	-- Hemet Nesingwary
 				coord = { 45.0, 40.1, THE_AZURE_SPAN },
@@ -3545,7 +3637,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				},
 			}),
 			q(66958, {	-- Protect And Herd
-				description = "Hemet Nesingwary does a circle around the whole zone and stops at the quest places one by one.",
+				description = HEMET_NESINGWARY_DOES_A_CIRCLE_AROUND_THE_WHOLE_DESCRIPTION,
 				-- sourceQuests = { 65686 },	-- To the Azure Span
 				provider = { "n", 191205 },	-- Hemet Nesingwary
 				coord = { 18.8, 49.2, THE_AZURE_SPAN },
@@ -3558,7 +3650,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				},
 			}),
 			q(66968, {	-- Pruning The Pack
-				description = "Hemet Nesingwary does a circle around the whole zone and stops at the quest places one by one.",
+				description = HEMET_NESINGWARY_DOES_A_CIRCLE_AROUND_THE_WHOLE_DESCRIPTION,
 				-- sourceQuests = { 65686 },	-- To the Azure Span
 				provider = { "n", 191205 },	-- Hemet Nesingwary
 				coord = { 65.5, 25.9, THE_AZURE_SPAN },
@@ -3571,7 +3663,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				},
 			}),
 			q(66957, {	-- A Shadow In The Ice
-				description = "Hemet Nesingwary does a circle around the whole zone and stops at the quest places one by one.",
+				description = HEMET_NESINGWARY_DOES_A_CIRCLE_AROUND_THE_WHOLE_DESCRIPTION,
 				-- sourceQuests = { 65686 },	-- To the Azure Span
 				provider = { "n", 191205 },	-- Hemet Nesingwary
 				coord = { 46.7, 38.7, THE_AZURE_SPAN },
@@ -3584,7 +3676,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				},
 			}),
 			q(66939, {	-- Hunting the Huntmaster
-				description = "Hemet Nesingwary does a circle around the whole zone and stops at the quest places one by one.",
+				description = HEMET_NESINGWARY_DOES_A_CIRCLE_AROUND_THE_WHOLE_DESCRIPTION,
 				-- sourceQuests = { 65686 },	-- To the Azure Span
 				provider = { "n", 191205 },	-- Hemet Nesingwary
 				coord = { 62.7, 60.1, THE_AZURE_SPAN },
@@ -3597,7 +3689,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				},
 			}),
 			q(66971, {	-- The Face of Death
-				description = "Hemet Nesingwary does a circle around the whole zone and stops at the quest places one by one.",
+				description = HEMET_NESINGWARY_DOES_A_CIRCLE_AROUND_THE_WHOLE_DESCRIPTION,
 				-- sourceQuests = { 65686 },	-- To the Azure Span
 				provider = { "n", 191205 },	-- Hemet Nesingwary
 				coord = { 63.5, 15.6, THE_AZURE_SPAN },
@@ -3655,7 +3747,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				},
 			}),
 			q(71139, {	-- Glowing Arcane Jewel
-				description = "Requires 2 players (or solo if you time it perfectly). Kill the Lost Elemental, then each player needs to click on a different Lava Orb to open a nearby cave. Kill the Stranded Soul inside the cave and loot the quest item.",
+				description = REQUIRES_PLAYERS_OR_SOLO_IF_YOU_TIME_IT_DESCRIPTION,
 				qs = 200528,	-- Glowing Arcane Jewel (QS!)
 				coord = { 75.8, 24.2, THE_AZURE_SPAN },
 				groups = {

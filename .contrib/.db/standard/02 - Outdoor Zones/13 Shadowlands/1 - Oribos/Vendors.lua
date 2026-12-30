@@ -1,3 +1,77 @@
+-- Descriptions used by this file.
+local TAKE_THIS_TO_TARUCA_IN_REVENDRETH_DESCRIPTION = createLocalizationString({
+	readable = "Take this to Ta'ruca in Revendreth (51.1, 78.5).",
+	constant = "TAKE_THIS_TO_TARUCA_IN_REVENDRETH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Take this to Ta'ruca in Revendreth |cffffffff(51.1, 78.5)|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物交给雷文德斯的塔鲁卡|cffffffff(51.1, 78.5)|r。",
+		-- TODO: tw = "",
+	},
+});
+local NEXT_TO_THE_FLIGHTMASTER_DESCRIPTION = createLocalizationString({
+	readable = "Next to the flightmaster.",
+	constant = "NEXT_TO_THE_FLIGHTMASTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Next to the flightmaster.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在飞行管理员旁边。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_ALLOWS_YOU_TO_TRANSFER_ANIMA_BETWEEN_DESCRIPTION = createLocalizationString({
+	readable = "This item allows you to transfer anima between characters in a one-to-one ratio.",
+	constant = "THIS_ITEM_ALLOWS_YOU_TO_TRANSFER_ANIMA_BETWEEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item allows you to transfer anima between characters in a one-to-one ratio.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品可以让你以一比一的比例在角色之间转移心能。",
+		-- TODO: tw = "",
+	},
+});
+local TAKE_THIS_TO_ACQUIRER_TAGOSH_IN_ORIBOS_DESCRIPTION = createLocalizationString({
+	readable = "Take this to Acquirer Ta'gosh in Oribos (61.7, 72.3).",
+	constant = "TAKE_THIS_TO_ACQUIRER_TAGOSH_IN_ORIBOS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Take this to Acquirer Ta'gosh in Oribos |cffffffff(61.7, 72.3)|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物交给奥利波斯的收购者塔戈什|cffffffff(61.7, 72.3)|r。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -24,7 +98,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 						timeline = { ADDED_12_1_5 }
 					}),
 					i(180970, {	-- Teregeer Crystal
-						description = "Take this to Ta'ruca in Revendreth |cffffffff(51.1, 78.5)|r.",
+						description = TAKE_THIS_TO_TARUCA_IN_REVENDRETH_DESCRIPTION,
 					}),
 				},
 			}),
@@ -43,7 +117,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 							{"isnt","decorID"}},	-- Decor is only sold by the zone quartermaster
 			}),
 			n(182864, {	-- Au'Dara
-				description = "Next to the flightmaster.",
+				description = NEXT_TO_THE_FLIGHTMASTER_DESCRIPTION,
 				coord = { 59.7, 70.6, ORIBOS },
 				timeline = { ADDED_9_1_5 },
 				groups = {
@@ -147,7 +221,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 						-- #ENDIF
 					}),
 					i(188198, {	-- Travlers Anima Cache
-						description = "This item allows you to transfer anima between characters in a one-to-one ratio.",
+						description = THIS_ITEM_ALLOWS_YOU_TO_TRANSFER_ANIMA_BETWEEN_DESCRIPTION,
 						cost = { { "c", ANIMA, 1000 } },
 						groups = {
 							currency(ANIMA),	-- 1000x Anima
@@ -392,7 +466,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 				coord = { 51.3, 43.0, 1672 },	-- Broker's Den
 				groups = {
 					i(180971, {	-- Aquamarine Cartel Chit
-						description = "Take this to Acquirer Ta'gosh in Oribos |cffffffff(61.7, 72.3)|r.",
+						description = TAKE_THIS_TO_ACQUIRER_TAGOSH_IN_ORIBOS_DESCRIPTION,
 					}),
 				},
 			}),

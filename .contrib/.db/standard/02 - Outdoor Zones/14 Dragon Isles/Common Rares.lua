@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_ITEMS_CAN_DROP_FROM_ANY_LV70_ELITE_DESCRIPTION = createLocalizationString({
+	readable = "These items can drop from any Lv70 Elite Rare or named Elite from any The Hunt Stage.",
+	constant = "THESE_ITEMS_CAN_DROP_FROM_ANY_LV70_ELITE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These items can drop from any Lv70 Elite Rare or named Elite from any The Hunt Stage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品可从任意70级精英稀有怪或任意狩猎阶段中有名有号的精英身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local RARE_GROUP_ONE = {
 	193664,	-- Ancient Protector
 	193220,	-- Broodweaver Araznae
@@ -235,7 +255,7 @@ maproot(DRAGON_ISLES, {
 		timeline = { ADDED_10_0_2_LAUNCH },
 		groups = {
 			n(COMMON_BOSS_DROPS, {
-				description = "These items can drop from any Lv70 Elite Rare or named Elite from any The Hunt Stage.",
+				description = THESE_ITEMS_CAN_DROP_FROM_ANY_LV70_ELITE_DESCRIPTION,
 				crs = {
 					193163,	-- Territorial Coastling
 					193201,	-- Mucka the Raker

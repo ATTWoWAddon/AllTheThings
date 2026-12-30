@@ -2,6 +2,224 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local UPON_DEFEAT_OF_ANY_OTHER_RARE_CREATURE_IN_DESCRIPTION = createLocalizationString({
+	readable = "Upon defeat of any other Rare creature in ZM, there is a small chance that one of these...",
+	constant = "UPON_DEFEAT_OF_ANY_OTHER_RARE_CREATURE_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Upon defeat of any other Rare creature in ZM, there is a small chance that one of these 'special' rares will begin to activate.\nIt is not currently known whether there is a minimum cooldown between spawns, though it's been reported as quick as 50 min.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在扎雷殁提斯击败任何其他稀有生物后，这些“特殊”稀有生物之一有小概率开始激活。\n目前尚不清楚刷新之间是否有最短冷却时间，但据报告最快只需50分钟。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MIGHT_NEED_TO_KILL_SOME_VESPOIDS_IN_DESCRIPTION = createLocalizationString({
+	readable = "You might need to kill some vespoids in close by area.",
+	constant = "YOU_MIGHT_NEED_TO_KILL_SOME_VESPOIDS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You might need to kill some vespoids in close by area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可能需要击杀附近区域的一些蜂类生物。",
+		-- TODO: tw = "",
+	},
+});
+local TO_OPEN_THE_VAULT_THERE_IS_CORRESPONDING_SYMBOLS_DESCRIPTION = createLocalizationString({
+	readable = "To open the vault there is corresponding symbols in the area. Click those to open the v...",
+	constant = "TO_OPEN_THE_VAULT_THERE_IS_CORRESPONDING_SYMBOLS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To open the vault there is corresponding symbols in the area. Click those to open the vault.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要打开宝库，区域内会有对应的符号。点击这些符号即可打开宝库。",
+		-- TODO: tw = "",
+	},
+});
+local FEED_ITS_KIDS_WITH_THREE_ENERGIZING_LEPORID_BUNNIES_DESCRIPTION = createLocalizationString({
+	readable = "Feed its kids with three Energizing Leporid(183562, Bunnies in the area)",
+	constant = "FEED_ITS_KIDS_WITH_THREE_ENERGIZING_LEPORID_BUNNIES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Feed its kids with three Energizing Leporid(183562, Bunnies in the area)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用三只充能兔怪（183562，区域内的兔子）喂养它的幼崽。",
+		-- TODO: tw = "",
+	},
+});
+local NEED_TO_PULL_BULGING_ROOTS_THAT_ARE_IN_DESCRIPTION = createLocalizationString({
+	readable = "Need to pull 5 Bulging Roots (184048) that are in the close by area. Use target macro t...",
+	constant = "NEED_TO_PULL_BULGING_ROOTS_THAT_ARE_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Need to pull 5 Bulging Roots (184048) that are in the close by area. Use target macro to find them easily.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要拔出附近区域的5个鼓胀的根须（184048）。使用目标宏可以轻松找到它们。",
+		-- TODO: tw = "",
+	},
+});
+local MULTIPLE_SPAWN_LOCATIONS_DESCRIPTION = createLocalizationString({
+	readable = "Multiple Spawn locations.",
+	constant = "MULTIPLE_SPAWN_LOCATIONS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Multiple Spawn locations.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有多个刷新位置。",
+		-- TODO: tw = "",
+	},
+});
+local WILL_CALL_OUT_AN_EMOTE_THE_GROUND_VIBRATES_DESCRIPTION = createLocalizationString({
+	readable = "Will call out an emote\"The ground vibrates... something burrows beneath the surface!\" i...",
+	constant = "WILL_CALL_OUT_AN_EMOTE_THE_GROUND_VIBRATES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Will call out an emote\"The ground vibrates... something burrows beneath the surface!\" in the zone when spawned",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷新时会在区域中发出表情喊话：“大地在震颤……有什么东西正在地底钻行！”",
+		-- TODO: tw = "",
+	},
+});
+local THIS_MOUNT_HAS_DROP_CHANCE_IF_YOU_DO_DESCRIPTION = createLocalizationString({
+	readable = "This mount has 100% drop chance if you do the summon.",
+	constant = "THIS_MOUNT_HAS_DROP_CHANCE_IF_YOU_DO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This mount has 100% drop chance if you do the summon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果由你完成召唤，该坐骑的掉落几率是100%。",
+		-- TODO: tw = "",
+	},
+});
+local PYLONS_SHOW_WHAT_RUNE_YOU_NEED_TO_BRING_DESCRIPTION = createLocalizationString({
+	readable = "Pylons show what rune you need to bring here. Needs at least two persons. Position of r...",
+	constant = "PYLONS_SHOW_WHAT_RUNE_YOU_NEED_TO_BRING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pylons show what rune you need to bring here. Needs at least two persons.\nPosition of runes:\nRune (V-like symbol) @ 43.0 21.5\nRune (Diamonds-like symbol) @ 44.9 22.4\nRune (M-like symbol) @ 46.8 23.3\nRune (H-llke symbol) @ 48.4 24.1",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "能量塔会显示你需要将哪种符文带到这里。至少需要两人。\n符文位置：\n符文（类似V形的符号）@ 43.0 21.5\n符文（类似菱形的符号）@ 44.9 22.4\n符文（类似M形的符号）@ 46.8 23.3\n符文（类似H形的符号）@ 48.4 24.1",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_COSMIC_ENERGY_SYSTEM_BEHIND_THE_MOUNTAIN_DESCRIPTION = createLocalizationString({
+	readable = "Use the cosmic energy system behind the mountain. Work your way to the top level and th...",
+	constant = "USE_THE_COSMIC_ENERGY_SYSTEM_BEHIND_THE_MOUNTAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the cosmic energy system behind the mountain. Work your way to the top level and then jump down to be able to pull him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用山后的宇宙能量系统。一路前往最高层，然后跳下去，才能将其拉入战斗。",
+		-- TODO: tw = "",
+	},
+});
+local NEED_TO_COMPLETE_THE_MATRIARCH_EVENT_SEE_EMOTE_DESCRIPTION = createLocalizationString({
+	readable = "Need to complete The Matriarch Event. See emote call in the zone",
+	constant = "NEED_TO_COMPLETE_THE_MATRIARCH_EVENT_SEE_EMOTE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Need to complete The Matriarch Event. See emote call in the zone",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成主母事件。请留意区域内的表情喊话。",
+		-- TODO: tw = "",
+	},
+});
+local PULL_THE_BUGS_BUT_DO_NOT_KILL_THEM_DESCRIPTION = createLocalizationString({
+	readable = "Pull the bugs but do not kill them. Wait until reaching 20 stacks of the debuff.",
+	constant = "PULL_THE_BUGS_BUT_DO_NOT_KILL_THEM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pull the bugs but do not kill them. Wait until reaching 20 stacks of the debuff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "吸引这些虫子的仇恨但不要杀死它们。等待减益效果叠加到20层。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, ZERETH_MORTIS, {
 	timeline = { ADDED_9_2_0 },
 	groups = {
@@ -14,7 +232,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 		}),
 		n(RARES, {
 			header(HEADERS.Achievement, 15392, {	-- Dune Dominance
-				description = "Upon defeat of any other Rare creature in ZM, there is a small chance that one of these 'special' rares will begin to activate.\nIt is not currently known whether there is a minimum cooldown between spawns, though it's been reported as quick as 50 min.",
+				description = UPON_DEFEAT_OF_ANY_OTHER_RARE_CREATURE_IN_DESCRIPTION,
 				groups = bubbleDownFiltered({isDaily=true},FILTERFUNC_questID,{
 					n(COMMON_BOSS_DROPS, {
 						crs = {
@@ -125,7 +343,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			n(178229, {	-- Feasting
-				description = "You might need to kill some vespoids in close by area.",
+				description = YOU_MIGHT_NEED_TO_KILL_SOME_VESPOIDS_IN_DESCRIPTION,
 				coord = { 61.8, 60.5, ZERETH_MORTIS },
 				questID = 65557,
 				groups = {
@@ -136,7 +354,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			n(183646, {	-- Furidian
-				description = "To open the vault there is corresponding symbols in the area. Click those to open the vault.",
+				description = TO_OPEN_THE_VAULT_THERE_IS_CORRESPONDING_SYMBOLS_DESCRIPTION,
 				coord = { 64.5, 58.7, ZERETH_MORTIS },
 				questID = 65544,
 				groups = {
@@ -147,7 +365,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			n(180924, {	-- Garudeon <Raptora Prime>
-				description = "Feed its kids with three Energizing Leporid(183562, Bunnies in the area)",
+				description = FEED_ITS_KIDS_WITH_THREE_ENERGIZING_LEPORID_BUNNIES_DESCRIPTION,
 				coord = { 68.9, 36.9, ZERETH_MORTIS },
 				questID = 64719,
 				groups = {
@@ -171,7 +389,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			n(178778, {	-- Gluttonous Overgrowth
-				description = "Need to pull 5 Bulging Roots (184048) that are in the close by area. Use target macro to find them easily.",
+				description = NEED_TO_PULL_BULGING_ROOTS_THAT_ARE_IN_DESCRIPTION,
 				coord = { 52.9, 93.3, ZERETH_MORTIS },
 				questID = 65579,
 				groups = {
@@ -182,7 +400,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			n(178963, {	-- Gorkek <Bufonid Prime>
-				description = "Multiple Spawn locations.",
+				description = MULTIPLE_SPAWN_LOCATIONS_DESCRIPTION,
 				coords = {
 					{ 76.1, 45.3, ZERETH_MORTIS },
 					{ 75.7, 60.4, ZERETH_MORTIS },
@@ -206,7 +424,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			n(183748, {	-- Helmix
-				description = "Will call out an emote\"The ground vibrates... something burrows beneath the surface!\" in the zone when spawned",
+				description = WILL_CALL_OUT_AN_EMOTE_THE_GROUND_VIBRATES_DESCRIPTION,
 				crs = {
 					183749,	-- Helmix
 					184804,	-- Helmix
@@ -226,7 +444,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				questID = 65548,
 				groups = {
 					i(187676, {	-- Deepstar Polyp (MOUNT!)
-						description = "This mount has 100% drop chance if you do the summon.",
+						description = THIS_MOUNT_HAS_DROP_CHANCE_IF_YOU_DO_DESCRIPTION,
 					}),
 					i(190005),	-- Hirukon's Radiant Reach
 					i(189905),	-- Hirukon's Syrupy Squeezers
@@ -273,7 +491,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			n(180746, {	-- Protector of the First Ones
-				description = "Pylons show what rune you need to bring here. Needs at least two persons.\nPosition of runes:\nRune (V-like symbol) @ 43.0 21.5\nRune (Diamonds-like symbol) @ 44.9 22.4\nRune (M-like symbol) @ 46.8 23.3\nRune (H-llke symbol) @ 48.4 24.1",	-- See if symbols rotate
+				description = PYLONS_SHOW_WHAT_RUNE_YOU_NEED_TO_BRING_DESCRIPTION,	-- See if symbols rotate
 				coord = { 39.5, 26.8, ZERETH_MORTIS },
 				questID = 64668,
 				groups = {
@@ -320,7 +538,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			n(183925, {	-- Tahkwitz
-				description = "Use the cosmic energy system behind the mountain. Work your way to the top level and then jump down to be able to pull him.",
+				description = USE_THE_COSMIC_ENERGY_SYSTEM_BEHIND_THE_MOUNTAIN_DESCRIPTION,
 				coord = { 50.4, 39.8, ZERETH_MORTIS },
 				questID = 65272,
 				groups = {
@@ -343,7 +561,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			n(183516, {	-- The Engulfer
-				description = "Need to complete The Matriarch Event. See emote call in the zone",
+				description = NEED_TO_COMPLETE_THE_MATRIARCH_EVENT_SEE_EMOTE_DESCRIPTION,
 				crs = { 183505 },	-- The Matriarch
 				coord = { 44.0, 75.0, ZERETH_MORTIS },
 				questID = 65580,
@@ -392,7 +610,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			n(183764, {	-- Zatojin <Vespoid Prime>
-				description = "Pull the bugs but do not kill them. Wait until reaching 20 stacks of the debuff.",
+				description = PULL_THE_BUGS_BUT_DO_NOT_KILL_THEM_DESCRIPTION,
 				coord = { 43.3, 32.9, ZERETH_MORTIS },
 				questID = 65251,
 				groups = {

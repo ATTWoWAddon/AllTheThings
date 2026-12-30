@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local LIGHT_ALL_BRAZIERS_IN_THE_AREA_TO_SUMMON_DESCRIPTION = createLocalizationString({
+	readable = "Light all 5 braziers in the area to summon.",
+	constant = "LIGHT_ALL_BRAZIERS_IN_THE_AREA_TO_SUMMON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Light all 5 braziers in the area to summon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点亮该区域的全部 5 个火盆以进行召唤。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RARE_IS_NOT_ON_TOP_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "This rare is not on top of the mountain, but on the middle level in a cave. The cave en...",
+	constant = "THIS_RARE_IS_NOT_ON_TOP_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This rare is not on top of the mountain, but on the middle level in a cave. The cave entrance is on the southern side of the mountain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只稀有生物不在山顶，而是在半山腰的一个洞穴中。洞穴入口位于山的南侧。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RARE_IS_SOMETIMES_BUGGED_WHEN_THE_WORLD_DESCRIPTION = createLocalizationString({
+	readable = "This rare is sometimes bugged when the world quest is active. If you cannot talk to Cha...",
+	constant = "THIS_RARE_IS_SOMETIMES_BUGGED_WHEN_THE_WORLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This rare is sometimes bugged when the world quest is active. If you cannot talk to Chag to summon Lucille, try Warmode On/Off to enter another shard that he might be working in, or come back later.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "世界任务激活时，这只稀有生物有时会出现问题。如果你无法与查格对话来召唤露西尔，请尝试开启/关闭战争模式以进入他可能正常工作的另一个位面，或者稍后再来。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(ZANDALAR, NAZMIR, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -9,7 +65,7 @@ maproot(ZANDALAR, NAZMIR, {
 			n(133505, {	-- Aiji the Accursed
 				questID = 50339,
 				coord = { 53.0, 72.1, NAZMIR },
-				description = "Light all 5 braziers in the area to summon.",
+				description = LIGHT_ALL_BRAZIERS_IN_THE_AREA_TO_SUMMON_DESCRIPTION,
 			}),
 			n(125250, {	-- Ancient Jawbreaker
 				questID = 48063,
@@ -101,7 +157,7 @@ maproot(ZANDALAR, NAZMIR, {
 				},
 			}),
 			n(127001, {	-- Gwugnug the Cursed
-				description = "This rare is not on top of the mountain, but on the middle level in a cave. The cave entrance is on the southern side of the mountain.",
+				description = THIS_RARE_IS_NOT_ON_TOP_OF_THE_DESCRIPTION,
 				questID = 48638,
 				coord = { 33.4, 87.1, NAZMIR },
 				groups = {
@@ -196,7 +252,7 @@ maproot(ZANDALAR, NAZMIR, {
 			n(134296, {	-- Lucille (Chag's Challenge)
 				questID = 50567,
 				coord = { 68.0, 19.8, NAZMIR },
-				description = "This rare is sometimes bugged when the world quest is active. If you cannot talk to Chag to summon Lucille, try Warmode On/Off to enter another shard that he might be working in, or come back later.",
+				description = THIS_RARE_IS_SOMETIMES_BUGGED_WHEN_THE_WORLD_DESCRIPTION,
 				groups = {
 					crit(41452, {	-- Chag's Challenge
 						achievementID = 12942,	-- Adventurer of Nazmir

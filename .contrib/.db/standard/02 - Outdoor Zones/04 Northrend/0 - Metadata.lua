@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_PET_SPAWNS_IN_ALL_ORDINARY_QUESTING_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "This pet spawns in all ordinary questing zones in Northrend, but only at a few specific...",
+	constant = "THIS_PET_SPAWNS_IN_ALL_ORDINARY_QUESTING_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This pet spawns in all ordinary questing zones in Northrend, but only at a few specific locations. Other pets might spawn in their place, they might be sensitive to phasing, and might only have one spawn per zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只宠物会在诺森德所有普通任务区域刷新，但只在少数特定地点出现。其他宠物可能会在它的位置刷新，它可能受位面影响，并且每个区域可能只有一个刷新点。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Zones, {
 	applyclassicphase(WRATH_PHASE_ONE, m(NORTHREND, {
 		lore = "Northrend is the northern, icy continent of the world of Azeroth, and the source of the evil Scourge. It is also the home of Icecrown Citadel, the seat of the malevolent Lich King.",
@@ -153,7 +173,7 @@ root(ROOTS.Zones, {
 			-- #if AFTER 5.3.0
 			battlepets({
 				pet(1238, {	-- Unborn Val'kyr (PET!)
-					description = "This pet spawns in all ordinary questing zones in Northrend, but only at a few specific locations. Other pets might spawn in their place, they might be sensitive to phasing, and might only have one spawn per zone.",
+					description = THIS_PET_SPAWNS_IN_ALL_ORDINARY_QUESTING_ZONES_DESCRIPTION,
 					coords = {
 						{ 47.7, 7.65, BOREAN_TUNDRA },	-- Northwest of Bor'Gorok Outpost
 						{ 32.85, 60.25, BOREAN_TUNDRA },	-- South of Garrosh's Landing

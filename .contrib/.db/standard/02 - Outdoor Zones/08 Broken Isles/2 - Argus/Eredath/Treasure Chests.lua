@@ -2,10 +2,84 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local USE_A_GOBLIN_GLIDER_KIT_TO_REACH_THE_DESCRIPTION = createLocalizationString({
+	readable = "Use a Goblin Glider Kit to reach the floating island.",
+	constant = "USE_A_GOBLIN_GLIDER_KIT_TO_REACH_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use a |cFFFFD700Goblin Glider Kit|r to reach the floating island.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用|cFFFFD700地精滑翔器工具包|r到达浮空岛。",
+		-- TODO: tw = "",
+	},
+});
+local DROP_DOWN_INTO_THE_HOLE_BY_THE_WATERFALL_DESCRIPTION = createLocalizationString({
+	readable = "Drop down into the hole by the waterfall and land on the ledge. You will need a Goblin...",
+	constant = "DROP_DOWN_INTO_THE_HOLE_BY_THE_WATERFALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drop down into the hole by the waterfall and land on the ledge. You will need a |cFFFFD700Goblin Glider Kit|r to reach this chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳进瀑布旁的洞里，并落到岩架上。你需要|cFFFFD700地精滑翔器工具包|r才能到达这个宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_USE_THE_LIGHTFORGED_WARFRAME_TO_GET_DESCRIPTION = createLocalizationString({
+	readable = "You can use the Lightforged Warframe to get across, although it shouldn't be necessary.",
+	constant = "YOU_CAN_USE_THE_LIGHTFORGED_WARFRAME_TO_GET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can use the |cFFFFD700Lightforged Warframe|r to get across, although it shouldn't be necessary.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以使用|cFFFFD700光铸机甲|r到达对面，不过应该没有必要。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_WILL_NEED_A_GOBLIN_GLIDER_KIT_TO_DESCRIPTION = createLocalizationString({
+	readable = "You will need a Goblin Glider Kit to reach this chest.",
+	constant = "YOU_WILL_NEED_A_GOBLIN_GLIDER_KIT_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will need a |cFFFFD700Goblin Glider Kit|r to reach this chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要|cFFFFD700地精滑翔器工具包|r才能到达这个宝箱。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, ARGUS, EREDATH, {
 	n(TREASURES, {
 		o(277342, {	-- Augari Goods
-			description = "Use |cFFFFD700Shroud of Arcane Echoes|r to open the chest.",
+			description = [[~L.USE_SHROUD_OF_ARCANE_ECHOES_TO_OPEN_THE_DESCRIPTION]],
 			coord = { 40.9, 69.9, EREDATH },
 			questID = 49153,
 			groups = {
@@ -13,7 +87,7 @@ maproot(BROKEN_ISLES, ARGUS, EREDATH, {
 			},
 		}),
 		o(277327, {	-- Augari-Runed Chest
-			description = "Use |cFFFFD700Shroud of Arcane Echoes|r to open the chest.",
+			description = [[~L.USE_SHROUD_OF_ARCANE_ECHOES_TO_OPEN_THE_DESCRIPTION]],
 			coord = { 70.6, 27.6, EREDATH },
 			questID = 49129,
 			groups = {
@@ -21,7 +95,7 @@ maproot(BROKEN_ISLES, ARGUS, EREDATH, {
 			},
 		}),
 		o(276227, {	-- Augari Secret Stash
-			description = "Use a |cFFFFD700Goblin Glider Kit|r to reach the floating island.",
+			description = USE_A_GOBLIN_GLIDER_KIT_TO_REACH_THE_DESCRIPTION,
 			sourceQuests = { 48107 },	-- The Sigil of Awakening
 			coord = { 70.2, 59.8, EREDATH },
 			questID = 48748,
@@ -30,7 +104,7 @@ maproot(BROKEN_ISLES, ARGUS, EREDATH, {
 			},
 		}),
 		o(276224, {	-- Chest of Ill-Gotten Gains
-			description = "You will need |cFFFFD700Light's Judgment|r to get into the cave.",
+			description = [[~L.YOU_WILL_NEED_LIGHTS_JUDGMENT_TO_GET_INTO_DESCRIPTION]],
 			coord = { 50.6, 38.5, EREDATH },
 			questID = 48744,
 			groups = {
@@ -46,7 +120,7 @@ maproot(BROKEN_ISLES, ARGUS, EREDATH, {
 			},
 		}),
 		o(276230, {	-- Doomseeker's Treasure
-			description = "Drop down into the hole by the waterfall and land on the ledge. You will need a |cFFFFD700Goblin Glider Kit|r to reach this chest.",
+			description = DROP_DOWN_INTO_THE_HOLE_BY_THE_WATERFALL_DESCRIPTION,
 			coord = { 43.5, 54.4, EREDATH },
 			questID = 48751,
 			groups = {
@@ -54,12 +128,12 @@ maproot(BROKEN_ISLES, ARGUS, EREDATH, {
 			},
 		}),
 		o(276223, {	-- Eredar Treasure Cache
-			description = "You can use the |cFFFFD700Lightforged Warframe|r to get across, although it shouldn't be necessary.",
+			description = YOU_CAN_USE_THE_LIGHTFORGED_WARFRAME_TO_GET_DESCRIPTION,
 			coord = { 42.9, 5.30, EREDATH },
 			questID = 48743,
 		}),
 		o(277340, {	-- Secret Augari Chest
-			description = "Use |cFFFFD700Shroud of Arcane Echoes|r to open the chest.",
+			description = [[~L.USE_SHROUD_OF_ARCANE_ECHOES_TO_OPEN_THE_DESCRIPTION]],
 			coord = { 62.2, 22.3, EREDATH },
 			questID = 49151,
 			groups = {
@@ -67,12 +141,12 @@ maproot(BROKEN_ISLES, ARGUS, EREDATH, {
 			},
 		}),
 		o(276229, {	-- Shattered House Chest
-			description = "You will need a |cFFFFD700Goblin Glider Kit|r to reach this chest.",
+			description = YOU_WILL_NEED_A_GOBLIN_GLIDER_KIT_TO_DESCRIPTION,
 			coord = { 27.5, 40.2, EREDATH },
 			questID = 48750,
 		}),
 		o(276225, {	-- Student's Surprising Surplus
-			description = "You will need |cFFFFD700Light's Judgment|r to get into the cave.",
+			description = [[~L.YOU_WILL_NEED_LIGHTS_JUDGMENT_TO_GET_INTO_DESCRIPTION]],
 			coord = { 61.2, 72.5, EREDATH },
 			questID = 48745,
 			groups = {
@@ -80,7 +154,7 @@ maproot(BROKEN_ISLES, ARGUS, EREDATH, {
 			},
 		}),
 		o(276226, {	-- Void-Tinged Chest
-			description = "You will need |cFFFFD700Lightforged Warframe|r to get into the cave.",
+			description = [[~L.YOU_WILL_NEED_LIGHTFORGED_WARFRAME_TO_GET_INTO_DESCRIPTION]],
 			coord = { 40.2, 51.5, EREDATH },
 			questID = 48747,
 			groups = {

@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local INSIDE_A_CAVE_HIDDEN_BEHIND_THE_WATERFALL_DESCRIPTION = createLocalizationString({
+	readable = "Inside a cave hidden behind the waterfall.",
+	constant = "INSIDE_A_CAVE_HIDDEN_BEHIND_THE_WATERFALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside a cave hidden behind the waterfall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在瀑布后面的洞穴内。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_REPEATABLE_CHESTS_SPAWN_ALL_OVER_THE_MAP_F0921_DESCRIPTION = createLocalizationString({
+	readable = "These repeatable chests spawn all over the map in Suramar.",
+	constant = "THESE_REPEATABLE_CHESTS_SPAWN_ALL_OVER_THE_MAP_F0921_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These repeatable chests spawn all over the map in Suramar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些可重复开启的宝箱会刷新在苏拉玛地图各处。",
+		-- TODO: tw = "",
+	},
+});
+local DOES_NOT_SHOW_ON_MINIMAP_MAY_REQUIRE_DYING_DESCRIPTION = createLocalizationString({
+	readable = "Does not show on minimap. May require dying to resurrect on the other side of the magic...",
+	constant = "DOES_NOT_SHOW_ON_MINIMAP_MAY_REQUIRE_DYING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Does not show on minimap.\nMay require dying to resurrect on the other side of the magic barrier. However it may be possible to bounce or phase through the wall when approached from the very edge at different angles or speeds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不显示在小地图上。\n可能需要死亡并在魔法屏障的另一侧复活。不过，从屏障最边缘以不同角度或速度靠近时，也许可以弹跳或穿墙而过。",
+		-- TODO: tw = "",
+	},
+});
+local DOES_NOT_SHOW_ON_MINIMAP_DESCRIPTION = createLocalizationString({
+	readable = "Does not show on minimap.",
+	constant = "DOES_NOT_SHOW_ON_MINIMAP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Does not show on minimap.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不显示在小地图上。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_IN_A_CAVE_70260_DESCRIPTION = createLocalizationString({
+	readable = "Located in a cave (19.4, 19.4).",
+	constant = "LOCATED_IN_A_CAVE_70260_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located in a cave (19.4, 19.4).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于一个洞穴内（19.4, 19.4）。",
+		-- TODO: tw = "",
+	},
+});
+local BOTTOM_FLOOR_OF_THE_LIGHTBREAKER_DESCRIPTION = createLocalizationString({
+	readable = "Bottom floor of The Lightbreaker.",
+	constant = "BOTTOM_FLOOR_OF_THE_LIGHTBREAKER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bottom floor of |cFFFFD700The Lightbreaker|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于|cFFFFD700圣光击碎者|r的最底层。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, SURAMAR, {
 	n(TREASURES, {
 		o(251416, {	-- Ancient Mana Chunk
@@ -31,7 +141,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		}),
 		o(252831, {	-- Glimmering Treasure Chest
 			questID = 43856,
-			description = "Inside a cave hidden behind the waterfall.",
+			description = INSIDE_A_CAVE_HIDDEN_BEHIND_THE_WATERFALL_DESCRIPTION,
 			coords = {
 				{ 42.3, 30.0, SURAMAR },
 				{ 44.0, 31.9, SURAMAR },
@@ -59,16 +169,16 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			groups = { i(140327) }	-- Krytos's Research Notes (CI!)
 		}),
 		o(257291, {	-- Nightborne Treasure Chest
-			description = "These repeatable chests spawn all over the map in Suramar.",
+			description = THESE_REPEATABLE_CHESTS_SPAWN_ALL_OVER_THE_MAP_F0921_DESCRIPTION,
 			maps = { SURAMAR },
 		}),
 		o(251052, {	-- Protected Treasure Chest
-			description = "Does not show on minimap.\nMay require dying to resurrect on the other side of the magic barrier. However it may be possible to bounce or phase through the wall when approached from the very edge at different angles or speeds.",
+			description = DOES_NOT_SHOW_ON_MINIMAP_MAY_REQUIRE_DYING_DESCRIPTION,
 			questID = 44179,
 			coord = { 38.1, 42.5, 683 },
 		}),
 		o(258034, {	-- Protected Treasure Chest
-			description = "Does not show on minimap.",
+			description = DOES_NOT_SHOW_ON_MINIMAP_DESCRIPTION,
 			questID = 43416,
 			coord = { 77.0, 61.9, 683 },
 		}),
@@ -160,7 +270,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		o(252836, {	-- Small Treasure Chest
 			questID = 43861,
 			coord = { 82.0, 57.5, SURAMAR },
-			description = "In an underwater cave.",
+			description = [[~L.IN_AN_UNDERWATER_CAVE_DESCRIPTION]],
 		}),
 		o(252835, {	-- Small Treasure Chest
 			questID = 43860,
@@ -187,7 +297,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			coord = { 44.4, 75.9, SURAMAR },
 		}),
 		o(252813, {	-- Small Treasure Chest
-			description = "Located in a cave (19.4, 19.4).",
+			description = LOCATED_IN_A_CAVE_70260_DESCRIPTION,
 			questID = 43845,
 			coords = {
 				{ 19.8, 16.0, SURAMAR },	-- Object
@@ -213,7 +323,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 		o(252805, {	-- Treasure Chest
 			questID = 43834,
 			coord = { 32.3, 77.1, SURAMAR },
-			description = "Bottom floor of |cFFFFD700The Lightbreaker|r.",
+			description = BOTTOM_FLOOR_OF_THE_LIGHTBREAKER_DESCRIPTION,
 		}),
 		o(252821, {	-- Treasure Chest
 			questID = 43848,

@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPS_FROM_MUDGATU_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Mudgatu.",
+	constant = "DROPS_FROM_MUDGATU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Mudgatu.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由泥加图掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THALDRASZUS, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -1916,7 +1936,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 			}),
 			header(HEADERS.Quest, 70377, {	-- Derelict Fashion
 				q(70377, {	-- Derelict Fashion
-					description = "Drops from Mudgatu.",
+					description = DROPS_FROM_MUDGATU_DESCRIPTION,
 					qs = 200586,	-- Derelict Sunglasses (QS!)
 					coord = { 40.6, 45.4, THALDRASZUS },
 				}),

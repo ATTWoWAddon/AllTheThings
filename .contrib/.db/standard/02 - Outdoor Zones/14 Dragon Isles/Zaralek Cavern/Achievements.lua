@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_ALSO_BE_FOUND_DURING_THE_QUEST_THE_DESCRIPTION = createLocalizationString({
+	readable = "Can also be found during the quest The Slowest Fan Club from Briggul.",
+	constant = "CAN_ALSO_BE_FOUND_DURING_THE_QUEST_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can also be found during the quest The Slowest Fan Club from Briggul.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "也可以在布里古尔的任务“最慢的粉丝俱乐部”期间找到。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_THE_QUEST_THE_SLOWEST_FAN_CLUB_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Requires the quest The Slowest Fan Club from Briggul to be active and accepted. Hitting...",
+	constant = "REQUIRES_THE_QUEST_THE_SLOWEST_FAN_CLUB_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires the quest The Slowest Fan Club from Briggul to be active and accepted. Hitting maximum reputation with Glimmerogg Racer means you will need party sync to get this quest to be able to see the critters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要已接受并激活布里古尔的任务“最慢的粉丝俱乐部”。与格林梅罗格赛车手的声望达到最高后，你需要开启小队同步才能获得此任务并看到这些小动物。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 	timeline = { ADDED_10_1_0 },
 	groups = {
@@ -389,11 +427,10 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 					coord = { 52.04, 75.21, ZARALEK_CAVERN },
 				}),
 				crit(60006,	{	-- Aimless Snail
-					description =
 						-- #if AFTER 10.0.7
-						"Can also be found during the quest The Slowest Fan Club from Briggul.",
+						description = CAN_ALSO_BE_FOUND_DURING_THE_QUEST_THE_DESCRIPTION,
 						-- #else
-						"Requires the quest The Slowest Fan Club from Briggul to be active and accepted. Hitting maximum reputation with Glimmerogg Racer means you will need party sync to get this quest to be able to see the critters.",
+						description = REQUIRES_THE_QUEST_THE_SLOWEST_FAN_CLUB_FROM_DESCRIPTION,
 						-- #endif
 					coords = {
 						-- #if AFTER 10.0.7

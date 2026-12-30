@@ -2,11 +2,31 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_DROP_FROM_ANY_OF_THE_REPEATABLE_TREASURES_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from any of the repeatable Treasures in the various BFA zones.",
+	constant = "CAN_DROP_FROM_ANY_OF_THE_REPEATABLE_TREASURES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from any of the repeatable Treasures in the various BFA zones.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以从争霸艾泽拉斯各区域的任意可重复宝藏中掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Zones, {
 	m(ZANDALAR, {
 		n(ZONE_REWARDS, {
 			i(163856, {	-- Ancient Pilgrimage Scrollcasing
-				description = "Can drop from any of the repeatable Treasures in the various BFA zones.",
+				description = CAN_DROP_FROM_ANY_OF_THE_REPEATABLE_TREASURES_DESCRIPTION,
 			}),
 			i(163857, {	-- Azerite Armor Cache
 				sym = {

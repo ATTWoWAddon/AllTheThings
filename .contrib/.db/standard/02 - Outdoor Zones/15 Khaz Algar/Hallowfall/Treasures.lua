@@ -2,17 +2,235 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local COMBINE_OFFERING_OF_PURE_WATER_AND_JAR_OF_DESCRIPTION = createLocalizationString({
+	readable = "Combine 'Offering of Pure Water' and 'Jar of Mucus' to get this item. Used to summon 'D...",
+	constant = "COMBINE_OFFERING_OF_PURE_WATER_AND_JAR_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Combine 'Offering of Pure Water' and 'Jar of Mucus' to get this item.\nUsed to summon 'Deathtide'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将“纯净之水供品”和“黏液罐”组合以获得此物品。\n用于召唤“死亡潮汐”。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_CAESPER_MEATY_HAUNCH_AND_FOLLOW_HIM_HE_DESCRIPTION = createLocalizationString({
+	readable = "Bring Caesper Meaty Haunch and follow him, he will dig up treasure for you.",
+	constant = "BRING_CAESPER_MEATY_HAUNCH_AND_FOLLOW_HIM_HE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring Caesper Meaty Haunch and follow him, he will dig up treasure for you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "给凯斯珀带去肉腿并跟着他，他会为你挖出宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_ALL_OVER_THE_ZONE_ONLY_WHEN_BELEDAR_DESCRIPTION = createLocalizationString({
+	readable = "Spawns all over the zone only when Beledar shifts into its Void state.",
+	constant = "SPAWNS_ALL_OVER_THE_ZONE_ONLY_WHEN_BELEDAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns all over the zone only when Beledar shifts into its Void state.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当贝雷达尔转为虚空状态时才会在整个区域刷新。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_CAVE_INTERACT_WITH_THE_BOOK_AND_DESCRIPTION = createLocalizationString({
+	readable = "Inside the cave. Interact with the book and start the ritual. Survive the attack and ki...",
+	constant = "INSIDE_THE_CAVE_INTERACT_WITH_THE_BOOK_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the cave. Interact with the book and start the ritual. Survive the attack and kill the shadows.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "洞穴内。与书交互并开始仪式。在攻击中存活下来并杀死暗影。",
+		-- TODO: tw = "",
+	},
+});
+local STARBLESSED_GLIMMERFLY_FLIES_AROUND_IN_CIRCLE_CASTING_LIGHTNING_DESCRIPTION = createLocalizationString({
+	readable = "Starblessed Glimmerfly flies around in circle casting Lightning Orbs on the ground. Cat...",
+	constant = "STARBLESSED_GLIMMERFLY_FLIES_AROUND_IN_CIRCLE_CASTING_LIGHTNING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Starblessed Glimmerfly flies around in circle casting Lightning Orbs on the ground.\nCatch 5 Lightning Orbs by standing in illuminated circles in order to reveal the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "星佑微光蛾会绕圈飞行，并在地面施放闪电球。\n站在发光的圆圈中接住5个闪电球，即可显现宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local ONE_OF_TWO_PARTS_REQUIRED_TO_CREATE_OMINOUS_DESCRIPTION = createLocalizationString({
+	readable = "One of two parts required to create 'Ominous Offering'. An item required to summon 'Dea...",
+	constant = "ONE_OF_TWO_PARTS_REQUIRED_TO_CREATE_OMINOUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "One of two parts required to create 'Ominous Offering'. An item required to summon 'Deathtide'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "制作“不祥供品”所需的两个部件之一。召唤“死亡潮汐”所需的一件物品。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_INSIDE_THE_CRACK_OF_THE_PILLAR_HIGH_DESCRIPTION = createLocalizationString({
+	readable = "Located inside the crack of the pillar high above ground.",
+	constant = "LOCATED_INSIDE_THE_CRACK_OF_THE_PILLAR_HIGH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located inside the crack of the pillar high above ground.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于高高耸立的石柱裂缝内。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_RANDOMLY_AROUND_THE_COSTAL_REGIONS_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Spawns randomly around the costal regions of the zone.",
+	constant = "SPAWNS_RANDOMLY_AROUND_THE_COSTAL_REGIONS_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns randomly around the costal regions of the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在该区域的沿海地带随机刷新。",
+		-- TODO: tw = "",
+	},
+});
+local FLY_DOWN_TO_THE_DEAD_ARATHI_BODY_AND_DESCRIPTION = createLocalizationString({
+	readable = "Fly down to the Dead Arathi body and loot key.",
+	constant = "FLY_DOWN_TO_THE_DEAD_ARATHI_BODY_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fly down to the Dead Arathi body and loot key.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "飞向死亡的阿拉希人尸体并拾取钥匙。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_SHADOWMIRE_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "Inside the Shadowmire cave.",
+	constant = "INSIDE_THE_SHADOWMIRE_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the Shadowmire cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于影沼洞穴内。",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_BASEMENT_DESCRIPTION = createLocalizationString({
+	readable = "In the basement.",
+	constant = "IN_THE_BASEMENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the basement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在地下室。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_TALK_TO_SKY_CAPTAINS_AERTHIN_DESCRIPTION = createLocalizationString({
+	readable = "You need to talk to Sky-Captains Aerthin, Clairmonte, Dornald, and Onaro on their respe...",
+	constant = "YOU_NEED_TO_TALK_TO_SKY_CAPTAINS_AERTHIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to talk to Sky-Captains Aerthin, Clairmonte, Dornald, and Onaro on their respective airships.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要与各自飞艇上的天空船长艾尔辛、克莱蒙特、多纳尔德和奥纳罗交谈。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, HALLOWFALL, {
 	n(TREASURES, {
 		i(220123, {	-- Ominous Offering
-			description = "Combine 'Offering of Pure Water' and 'Jar of Mucus' to get this item.\nUsed to summon 'Deathtide'.",
+			description = COMBINE_OFFERING_OF_PURE_WATER_AND_JAR_OF_DESCRIPTION,
 			cost = {
 				{ "i", 220124, 1 },	-- 1x Jar of Mucus
 				{ "i", 220122, 1 },	-- 1x Offering of Pure Water
 			},
 		}),
 		o(444798, {	-- Arathi Treasure Hoard
-			description = "Spawns randomly throughout the zone.",
+			description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 			maps = { HALLOWFALL },
 			groups = {
 				i(212333),	-- Expedition Tinderbox (QS!)
@@ -25,7 +243,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			maps = { HALLOWFALL },
 		}),
 		n(225948, {	-- Caesper
-			description = "Bring Caesper Meaty Haunch and follow him, he will dig up treasure for you.",
+			description = BRING_CAESPER_MEATY_HAUNCH_AND_FOLLOW_HIM_HE_DESCRIPTION,
 			coord = { 41.8, 58.3, HALLOWFALL },	-- Caesper
 			cost = { { "i", 225238, 1 } },	-- Meaty Haunch
 			groups = {
@@ -38,21 +256,21 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			},
 		}),
 		o(444804, {	-- Concentrated Shadow
-			description = "Spawns all over the zone only when Beledar shifts into its Void state.",
+			description = SPAWNS_ALL_OVER_THE_ZONE_ONLY_WHEN_BELEDAR_DESCRIPTION,
 			maps = { HALLOWFALL },
 			groups = {
 				-- some crafting reagents and gray item
 			},
 		}),
 		o(444799, {	-- Potent Concentrated Shadow
-			description = "Spawns all over the zone only when Beledar shifts into its Void state.",
+			description = SPAWNS_ALL_OVER_THE_ZONE_ONLY_WHEN_BELEDAR_DESCRIPTION,
 			maps = { HALLOWFALL },
 			groups = {
 				-- some crafting reagents and gray item
 			},
 		}),
 		o(453374, {	-- Shadowed Essence (Dark Ritual, event)
-			description = "Inside the cave. Interact with the book and start the ritual. Survive the attack and kill the shadows.",
+			description = INSIDE_THE_CAVE_INTERACT_WITH_THE_BOOK_AND_DESCRIPTION,
 			provider = { "o", 453359 },	-- Dark Ritual (vignette)
 			coord = { 59.5, 59.7, HALLOWFALL },
 			questID = 83284,
@@ -61,7 +279,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			},
 		}),
 		o(437211, {	-- Illuminated Footlocker
-			description = "Starblessed Glimmerfly flies around in circle casting Lightning Orbs on the ground.\nCatch 5 Lightning Orbs by standing in illuminated circles in order to reveal the treasure.",
+			description = STARBLESSED_GLIMMERFLY_FLIES_AROUND_IN_CIRCLE_CASTING_LIGHTNING_DESCRIPTION,
 			coord = { 58.4, 27.2, HALLOWFALL },
 			questID = 81468,
 			crs = { 220703 },	-- Starblessed Glimmerfly
@@ -70,7 +288,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			},
 		}),
 		o(440926, {	-- Jar of Mucus
-			description = "One of two parts required to create 'Ominous Offering'. An item required to summon 'Deathtide'.",
+			description = ONE_OF_TWO_PARTS_REQUIRED_TO_CREATE_OMINOUS_DESCRIPTION,
 			coords = {
 				{ 48.0, 16.7, HALLOWFALL },
 				{ 48.8, 50.2, HALLOWFALL },
@@ -80,7 +298,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			},
 		}),
 		o(441606, {	-- Jewel of the Cliffs
-			description = "Located inside the crack of the pillar high above ground.",
+			description = LOCATED_INSIDE_THE_CRACK_OF_THE_PILLAR_HIGH_DESCRIPTION,
 			coord = { 55.8, 69.5, HALLOWFALL },
 			questID = 81971,
 			groups = {
@@ -90,7 +308,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			},
 		}),
 		o(444802, {	-- Kobyss Ritual Cache
-			description = "Spawns randomly around the costal regions of the zone.",
+			description = SPAWNS_RANDOMLY_AROUND_THE_COSTAL_REGIONS_OF_THE_DESCRIPTION,
 			maps = { HALLOWFALL },
 		}),
 		o(441638, {	-- Lost Memento
@@ -110,19 +328,19 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 		}),
 		o_repeated({	-- Smuggler's Treasure
 			o(453283, {
-				description = "Fly down to the Dead Arathi body and loot key.",
+				description = FLY_DOWN_TO_THE_DEAD_ARATHI_BODY_AND_DESCRIPTION,
 				coord = { 55.1, 51.9, HALLOWFALL },
 				questID = 83273,
 			}),
 			o(453274, {
-				description = "Fly down to the Dead Arathi body and loot key.",
+				description = FLY_DOWN_TO_THE_DEAD_ARATHI_BODY_AND_DESCRIPTION,
 				coord = { 55.1, 51.9, HALLOWFALL },
 			}),
 			i(225335),	-- Smuggler's Key
 			i(226021),	-- Jar of Pickles
 		}),
 		o(419695, {	-- Spore-Covered Coffer
-			description = "Inside the Shadowmire cave.",
+			description = INSIDE_THE_SHADOWMIRE_CAVE_DESCRIPTION,
 			coord = { 76.8, 53.8, HALLOWFALL },
 			questID = 79275,
 		}),
@@ -148,7 +366,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			},
 		}),
 		o(440914, {	-- Offering of Pure Water
-			description = "One of two parts required to create 'Ominous Offering'. An item required to summon 'Deathtide'.",
+			description = ONE_OF_TWO_PARTS_REQUIRED_TO_CREATE_OMINOUS_DESCRIPTION,
 			coords = {
 				{ 28.9, 51.2, HALLOWFALL },
 				{ 34.2, 57.9, HALLOWFALL },
@@ -205,7 +423,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			},
 		}),
 		o(439473, {	-- Tenir and the Order of Night
-			description = "In the basement.",
+			description = IN_THE_BASEMENT_DESCRIPTION,
 			coord = { 63.5, 29.5, HALLOWFALL },
 			groups = {
 				i(219384),	-- Tenir and the Order of Night
@@ -301,7 +519,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			questID = 82066,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -311,7 +529,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			questID = 82065,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -321,7 +539,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			questID = 82064,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -331,7 +549,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			questID = 82063,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -341,13 +559,13 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			questID = 82061,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
 		}),
 		o(441800, {	-- Sunken Cache
-			description = "You need to talk to Sky-Captains Aerthin, Clairmonte, Dornald, and Onaro on their respective airships.",
+			description = YOU_NEED_TO_TALK_TO_SKY_CAPTAINS_AERTHIN_DESCRIPTION,
 			sourceQuests = { 82012, 82024, 82025, 82026 },	-- Talk to all Sky-Captains
 			coord = { 45.9, 45.1, HALLOWFALL },
 			questID = 82005,

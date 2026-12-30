@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local SELLS_DIFFERENT_COSMETICS_DEPENDING_ON_WHICH_CARTEL_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Sells different cosmetics depending on which cartel you have a contract with.",
+	constant = "SELLS_DIFFERENT_COSMETICS_DEPENDING_ON_WHICH_CARTEL_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Sells different cosmetics depending on which cartel you have a contract with.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "根据你签约的财阀不同，出售的外观物品也不同。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, UNDERMINE, {
 	n(VENDORS, {
 		n(231824, {	-- Kari Bridgeblaster
@@ -111,7 +131,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			},
 		}),
 		n(236849, {	-- Greexit Coarsebub
-			description = "Sells different cosmetics depending on which cartel you have a contract with.",
+			description = SELLS_DIFFERENT_COSMETICS_DEPENDING_ON_WHICH_CARTEL_YOU_DESCRIPTION,
 			coord = { 24.5, 63.3, UNDERMINE },
 			groups = {
 				-- Bilgewater Cartel

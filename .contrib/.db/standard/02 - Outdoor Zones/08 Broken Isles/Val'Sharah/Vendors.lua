@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local REPUTATION_BASED_DECOR_FROM_THIS_VENDOR_IS_CURRENTLY_DESCRIPTION = createLocalizationString({
+	readable = "Reputation-based Decor from this Vendor is currently NOT discounted!",
+	constant = "REPUTATION_BASED_DECOR_FROM_THIS_VENDOR_IS_CURRENTLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Reputation-based Decor from this Vendor is currently NOT discounted!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此商人出售的声望装饰品目前不享受折扣！",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, VALSHARAH, {
 	timeline = { ADDED_7_0_3_LAUNCH },
 	groups = {
@@ -62,7 +82,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 				},
 			}),
 			n(253387, {	-- Selfira Ambergrove <Decor Specialist>
-				description = "Reputation-based Decor from this Vendor is currently NOT discounted!",	-- possibly a bug Blizz might fix
+				description = REPUTATION_BASED_DECOR_FROM_THIS_VENDOR_IS_CURRENTLY_DESCRIPTION,	-- possibly a bug Blizz might fix
 				coord = { 54.2, 72.4, VALSHARAH },
 				timeline = { ADDED_11_2_7 },
 				sym = {{"select","itemID",

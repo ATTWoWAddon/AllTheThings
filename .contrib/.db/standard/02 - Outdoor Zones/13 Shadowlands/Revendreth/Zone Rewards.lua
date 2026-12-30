@@ -2,11 +2,49 @@
 --          Z O N E S       M O D U L E          --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPS_FROM_MOBS_OR_DISCARDED_VIALS_IN_THE_1F73E_DESCRIPTION = createLocalizationString({
+	readable = "Drops from mobs or Discarded Vials in the Muck Pool: Banewood area (53.8, 72.3). It's e...",
+	constant = "DROPS_FROM_MOBS_OR_DISCARDED_VIALS_IN_THE_1F73E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from mobs or |cFFFFFFFFDiscarded Vials|r in the Muck Pool: Banewood area (|cFFFFFFFF53.8, 72.3|r). It's easiest to find when the |cFFFFD700Dirty Job: Demolition Detail|r WQ is up, but there may be leftover Bonemauler mobs after the WQ has ended.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由泥浆池：灾厄林一带的怪物或|cFFFFFFFF被丢弃的小瓶|r掉落（|cFFFFFFFF53.8, 72.3|r）。在|cFFFFD700肮脏的工作：拆除小组|r世界任务刷新时最容易找到，但世界任务结束后可能仍有残留的碾骨者怪物。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_DREDGER_MOBS_AND_CAN_BE_FOUND_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Dredger mobs and can be found in Revendreth treasure chests.",
+	constant = "DROPS_FROM_DREDGER_MOBS_AND_CAN_BE_FOUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Dredger mobs and can be found in Revendreth treasure chests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由泥仆怪物掉落，也可以在雷文德斯的宝藏宝箱中找到。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, REVENDRETH, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
 		n(ZONE_REWARDS, {
-			description = "These items can drop from repeatable treasure chests and are sometimes awarded from world quests or table missions.",
+			description = [[~L.THESE_ITEMS_CAN_DROP_FROM_REPEATABLE_TREASURE_CHESTS_DESCRIPTION]],
 			groups = {
 				i(182728),	-- A Crate of Sinvyr Ore
 				i(182727),	-- A Leaking Package
@@ -14,7 +52,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				i(173715),	-- Dredger's Toolkit
 				i(173720),	-- Glittering Primrose Necklace
 				i(182704, {	-- Green Muck Dye
-					description = "Drops from mobs or |cFFFFFFFFDiscarded Vials|r in the Muck Pool: Banewood area (|cFFFFFFFF53.8, 72.3|r). It's easiest to find when the |cFFFFD700Dirty Job: Demolition Detail|r WQ is up, but there may be leftover Bonemauler mobs after the WQ has ended.",
+					description = DROPS_FROM_MOBS_OR_DISCARDED_VIALS_IN_THE_1F73E_DESCRIPTION,
 					crs = {
 						157695,	-- Lurking Bonemauler
 						172888,	-- Lurking Alpha
@@ -33,7 +71,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				i(173707),	-- Soul Hunter's Blade
 				i(173705),	-- The Venthyr Diaries
 				i(173709, {	-- Vial of Dredger Muck
-					description = "Drops from Dredger mobs and can be found in Revendreth treasure chests.",
+					description = DROPS_FROM_DREDGER_MOBS_AND_CAN_BE_FOUND_DESCRIPTION,
 					crs = {
 						160846,	-- Beleaguered Excavator
 						161490,	-- Blackbale Flunky

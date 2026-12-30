@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local TALK_TO_AVIANA_WHILE_MOUNTED_ON_ANY_FALCOSAUR_DESCRIPTION = createLocalizationString({
+	readable = "Talk to Aviana while mounted on any Falcosaur Mount to unlock the Talon's Vengeance fac...",
+	constant = "TALK_TO_AVIANA_WHILE_MOUNTED_ON_ANY_FALCOSAUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to Aviana while mounted on any Falcosaur Mount to unlock the Talon's Vengeance faction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "骑乘任意隼龙坐骑时与艾维娜交谈，以解锁利爪的复仇阵营。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 	n(VENDORS, {
 		n(108537, {	-- Crafty Palu <Repairs>
@@ -269,7 +289,7 @@ maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 			timeline = { ADDED_7_1_0 },
 			groups = {
 				hqt(45029, {	-- Talon's Vengeance - Intro Complete
-					description = "Talk to Aviana while mounted on any Falcosaur Mount to unlock the Talon's Vengeance faction.",
+					description = TALK_TO_AVIANA_WHILE_MOUNTED_ON_ANY_FALCOSAUR_DESCRIPTION,
 					qg = 97925,	-- Aviana
 					coord = { 32.2, 66.8, HIGHMOUNTAIN },
 				}),

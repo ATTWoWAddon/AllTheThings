@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ADVENTURE_MODE_EXCLUSIVE_QUEST_FROM_THE_SCOUTING_MAP_DESCRIPTION = createLocalizationString({
+	readable = "Adventure Mode Exclusive Quest from the Scouting Map as you pick to quest in Eversong W...",
+	constant = "ADVENTURE_MODE_EXCLUSIVE_QUEST_FROM_THE_SCOUTING_MAP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Adventure Mode Exclusive Quest from the Scouting Map as you pick to quest in Eversong Woods.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "冒险模式专属任务，当你在侦察地图上选择前往永歌森林进行任务时获得。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 	n(QUESTS, {
 		header(HEADERS.Achievement, 41802, {	-- Eversong In Reprise
@@ -18,7 +38,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 					},
 				}),
 				q(94871, {	-- Eversong
-					description = "Adventure Mode Exclusive Quest from the Scouting Map as you pick to quest in Eversong Woods.",
+					description = ADVENTURE_MODE_EXCLUSIVE_QUEST_FROM_THE_SCOUTING_MAP_DESCRIPTION,
 					sourceQuests = { 86735 },	-- Paved in Ash
 					coord = { 45.4, 70.4, MAP.MIDNIGHT.SILVERMOON_CITY },
 					isBreadcrumb = true,

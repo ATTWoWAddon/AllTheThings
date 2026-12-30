@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local WHEN_A_ZONE_HAS_THE_WEEK_LONG_DREAMSURGE_DESCRIPTION = createLocalizationString({
+	readable = "When a zone has the week long Dreamsurge Event active, the 'Mob Timing Rules' for that...",
+	constant = "WHEN_A_ZONE_HAS_THE_WEEK_LONG_DREAMSURGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When a zone has the week long Dreamsurge Event active, the 'Mob Timing Rules' for that specific zone are no longer valid & any rare for that zone can spawn at any given time.\n\nEvery 30 minutes 1 rare will spawn, based on a fixed 14h rotation, and they will be marked with a skull on the map if you are in the respective zone.\n\nRotation: |cFFFFFFFF1. |rPhleep |cFFFFFFFF2. |rMagmaton |cFFFFFFFF3. |rGruffy |cFFFFFFFF4. |rRonsak |cFFFFFFFF5. |rRiverwalker Tamopo |cFFFFFFFF6. |rAmethyzar |cFFFFFFFF7. |rEldoren the Reborn\n\n|cFFFFFFFF8. |rPenumbrus |cFFFFFFFF9. |rSkag the Thrower |cFFFFFFFF10. |rMikrin |cFFFFFFFF11. |rRokmur |cFFFFFFFF12. |rSmogswog |cFFFFFFFF13. |rMatriarch Remalla |cFFFFFFFF14. |rO'nank Shorescour\n\n|cFFFFFFFF15. |rResearcher Sneakwing |cFFFFFFFF16. |rTreasure-Mad Trambladd |cFFFFFFFF17. |rHarkyn Grymstone |cFFFFFFFF18. |rFulgurb |cFFFFFFFF19. |rSandana the Tempest |cFFFFFFFF20. |rGorjo the Crab Shackler |cFFFFFFFF21. |rSteamgill\n\n|cFFFFFFFF22. |rTempestrian |cFFFFFFFF23. |rMassive Magmashell |cFFFFFFFF24. |rGrumbletrunk |cFFFFFFFF25. |rOshigol |cFFFFFFFF26. |rBroodweaver Araznae |cFFFFFFFF27. |rAzra's Prized Peony |cFFFFFFFF28. |rMalsegan\n\nExample: Phleep spawned at 8am. Rokmur would spawn at 1pm. Phleep's next spawn would be at 10pm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当某个区域有持续整周的梦境涌动事件激活时，该区域特定的“怪物时间规则”将不再适用，该区域的任意稀有怪都可能在任意时间刷新。\n\n每30分钟会刷新1只稀有怪，基于固定的14小时轮换，如果你身处对应区域，它们会在地图上以骷髅标记。\n\n轮换：|cFFFFFFFF1. |r弗利普 |cFFFFFFFF2. |r玛格玛顿 |cFFFFFFFF3. |r格拉菲 |cFFFFFFFF4. |r朗萨克 |cFFFFFFFF5. |r踏河者塔莫波 |cFFFFFFFF6. |r阿梅西扎 |cFFFFFFFF7. |r重生的艾尔多伦\n\n|cFFFFFFFF8. |r佩努布鲁斯 |cFFFFFFFF9. |r投掷者斯卡格 |cFFFFFFFF10. |r米克林 |cFFFFFFFF11. |r洛克穆尔 |cFFFFFFFF12. |r斯莫格斯沃格 |cFFFFFFFF13. |r蕾玛拉女族长 |cFFFFFFFF14. |r奥南克·涤岸者\n\n|cFFFFFFFF15. |r研究员潜翼 |cFFFFFFFF16. |r寻宝狂特拉姆布拉德 |cFFFFFFFF17. |r哈金·灰石 |cFFFFFFFF18. |r富尔格布 |cFFFFFFFF19. |r风暴桑达娜 |cFFFFFFFF20. |r缚蟹者戈乔 |cFFFFFFFF21. |r蒸汽鳃\n\n|cFFFFFFFF22. |r坦佩斯特里安 |cFFFFFFFF23. |r巨型熔岩壳 |cFFFFFFFF24. |r咕哝树干 |cFFFFFFFF25. |r奥希戈尔 |cFFFFFFFF26. |r育巢编织者阿拉兹奈 |cFFFFFFFF27. |r阿兹拉的珍爱牡丹 |cFFFFFFFF28. |r马尔塞甘\n\n示例：弗利普在上午8点刷新。洛克穆尔将在下午1点刷新。弗利普的下次刷新将在晚上10点。",
+		-- TODO: tw = "",
+	},
+});
+local EVERY_MINUTES_RARE_WILL_SPAWN_BASED_ON_A_DESCRIPTION = createLocalizationString({
+	readable = "Every 30 minutes 1 rare will spawn, based on a fixed 14h rotation, and they will be mar...",
+	constant = "EVERY_MINUTES_RARE_WILL_SPAWN_BASED_ON_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Every 30 minutes 1 rare will spawn, based on a fixed 14h rotation, and they will be marked with a skull on the map if you are in the respective zone.\n\nRotation: |cFFFFFFFF1. |rPhleep |cFFFFFFFF2. |rMagmaton |cFFFFFFFF3. |rGruffy |cFFFFFFFF4. |rRonsak |cFFFFFFFF5. |rRiverwalker Tamopo |cFFFFFFFF6. |rAmethyzar |cFFFFFFFF7. |rEldoren the Reborn\n\n|cFFFFFFFF8. |rPenumbrus |cFFFFFFFF9. |rSkag the Thrower |cFFFFFFFF10. |rMikrin |cFFFFFFFF11. |rRokmur |cFFFFFFFF12. |rSmogswog |cFFFFFFFF13. |rMatriarch Remalla |cFFFFFFFF14. |rO'nank Shorescour\n\n|cFFFFFFFF15. |rResearcher Sneakwing |cFFFFFFFF16. |rTreasure-Mad Trambladd |cFFFFFFFF17. |rHarkyn Grymstone |cFFFFFFFF18. |rFulgurb |cFFFFFFFF19. |rSandana the Tempest |cFFFFFFFF20. |rGorjo the Crab Shackler |cFFFFFFFF21. |rSteamgill\n\n|cFFFFFFFF22. |rTempestrian |cFFFFFFFF23. |rMassive Magmashell |cFFFFFFFF24. |rGrumbletrunk |cFFFFFFFF25. |rOshigol |cFFFFFFFF26. |rBroodweaver Araznae |cFFFFFFFF27. |rAzra's Prized Peony |cFFFFFFFF28. |rMalsegan\n\nExample: Phleep spawned at 8am. Rokmur would spawn at 1pm. Phleep's next spawn would be at 10pm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每30分钟会刷新1只稀有怪，基于固定的14小时轮换，如果你身处对应区域，它们会在地图上以骷髅标记。\n\n轮换：|cFFFFFFFF1. |r弗利普 |cFFFFFFFF2. |r玛格玛顿 |cFFFFFFFF3. |r格拉菲 |cFFFFFFFF4. |r朗萨克 |cFFFFFFFF5. |r踏河者塔莫波 |cFFFFFFFF6. |r阿梅西扎 |cFFFFFFFF7. |r重生的艾尔多伦\n\n|cFFFFFFFF8. |r佩努布鲁斯 |cFFFFFFFF9. |r投掷者斯卡格 |cFFFFFFFF10. |r米克林 |cFFFFFFFF11. |r洛克穆尔 |cFFFFFFFF12. |r斯莫格斯沃格 |cFFFFFFFF13. |r蕾玛拉女族长 |cFFFFFFFF14. |r奥南克·涤岸者\n\n|cFFFFFFFF15. |r研究员潜翼 |cFFFFFFFF16. |r寻宝狂特拉姆布拉德 |cFFFFFFFF17. |r哈金·灰石 |cFFFFFFFF18. |r富尔格布 |cFFFFFFFF19. |r风暴桑达娜 |cFFFFFFFF20. |r缚蟹者戈乔 |cFFFFFFFF21. |r蒸汽鳃\n\n|cFFFFFFFF22. |r坦佩斯特里安 |cFFFFFFFF23. |r巨型熔岩壳 |cFFFFFFFF24. |r咕哝树干 |cFFFFFFFF25. |r奥希戈尔 |cFFFFFFFF26. |r育巢编织者阿拉兹奈 |cFFFFFFFF27. |r阿兹拉的珍爱牡丹 |cFFFFFFFF28. |r马尔塞甘\n\n示例：弗利普在上午8点刷新。洛克穆尔将在下午1点刷新。弗利普的下次刷新将在晚上10点。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_UNDERGROUND_DESCRIPTION = createLocalizationString({
+	readable = "Spawns underground.",
+	constant = "SPAWNS_UNDERGROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns underground.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在地下刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 local DF_RARE_ROTATION = createHeader({
 	readable = "DF Rare Rotation",
 	icon = 237274,
@@ -25,11 +81,10 @@ maproot(DRAGON_ISLES, {
 		timeline = { ADDED_10_0_2_LAUNCH },
 		groups = {
 			n(DF_RARE_ROTATION, {
-				description =
 					-- #if AFTER 10.1.7
-					"When a zone has the week long Dreamsurge Event active, the 'Mob Timing Rules' for that specific zone are no longer valid & any rare for that zone can spawn at any given time.\n\nEvery 30 minutes 1 rare will spawn, based on a fixed 14h rotation, and they will be marked with a skull on the map if you are in the respective zone.\n\nRotation: |cFFFFFFFF1. |rPhleep |cFFFFFFFF2. |rMagmaton |cFFFFFFFF3. |rGruffy |cFFFFFFFF4. |rRonsak |cFFFFFFFF5. |rRiverwalker Tamopo |cFFFFFFFF6. |rAmethyzar |cFFFFFFFF7. |rEldoren the Reborn\n\n|cFFFFFFFF8. |rPenumbrus |cFFFFFFFF9. |rSkag the Thrower |cFFFFFFFF10. |rMikrin |cFFFFFFFF11. |rRokmur |cFFFFFFFF12. |rSmogswog |cFFFFFFFF13. |rMatriarch Remalla |cFFFFFFFF14. |rO'nank Shorescour\n\n|cFFFFFFFF15. |rResearcher Sneakwing |cFFFFFFFF16. |rTreasure-Mad Trambladd |cFFFFFFFF17. |rHarkyn Grymstone |cFFFFFFFF18. |rFulgurb |cFFFFFFFF19. |rSandana the Tempest |cFFFFFFFF20. |rGorjo the Crab Shackler |cFFFFFFFF21. |rSteamgill\n\n|cFFFFFFFF22. |rTempestrian |cFFFFFFFF23. |rMassive Magmashell |cFFFFFFFF24. |rGrumbletrunk |cFFFFFFFF25. |rOshigol |cFFFFFFFF26. |rBroodweaver Araznae |cFFFFFFFF27. |rAzra's Prized Peony |cFFFFFFFF28. |rMalsegan\n\nExample: Phleep spawned at 8am. Rokmur would spawn at 1pm. Phleep's next spawn would be at 10pm.",
+					description = WHEN_A_ZONE_HAS_THE_WEEK_LONG_DREAMSURGE_DESCRIPTION,
 					-- #else
-					"Every 30 minutes 1 rare will spawn, based on a fixed 14h rotation, and they will be marked with a skull on the map if you are in the respective zone.\n\nRotation: |cFFFFFFFF1. |rPhleep |cFFFFFFFF2. |rMagmaton |cFFFFFFFF3. |rGruffy |cFFFFFFFF4. |rRonsak |cFFFFFFFF5. |rRiverwalker Tamopo |cFFFFFFFF6. |rAmethyzar |cFFFFFFFF7. |rEldoren the Reborn\n\n|cFFFFFFFF8. |rPenumbrus |cFFFFFFFF9. |rSkag the Thrower |cFFFFFFFF10. |rMikrin |cFFFFFFFF11. |rRokmur |cFFFFFFFF12. |rSmogswog |cFFFFFFFF13. |rMatriarch Remalla |cFFFFFFFF14. |rO'nank Shorescour\n\n|cFFFFFFFF15. |rResearcher Sneakwing |cFFFFFFFF16. |rTreasure-Mad Trambladd |cFFFFFFFF17. |rHarkyn Grymstone |cFFFFFFFF18. |rFulgurb |cFFFFFFFF19. |rSandana the Tempest |cFFFFFFFF20. |rGorjo the Crab Shackler |cFFFFFFFF21. |rSteamgill\n\n|cFFFFFFFF22. |rTempestrian |cFFFFFFFF23. |rMassive Magmashell |cFFFFFFFF24. |rGrumbletrunk |cFFFFFFFF25. |rOshigol |cFFFFFFFF26. |rBroodweaver Araznae |cFFFFFFFF27. |rAzra's Prized Peony |cFFFFFFFF28. |rMalsegan\n\nExample: Phleep spawned at 8am. Rokmur would spawn at 1pm. Phleep's next spawn would be at 10pm.",
+					description = EVERY_MINUTES_RARE_WILL_SPAWN_BASED_ON_A_DESCRIPTION,
 					-- #endif
 				groups = sharedData({
 					isDaily = true,
@@ -248,7 +303,7 @@ maproot(DRAGON_ISLES, {
 						},
 					}),
 					n(189289, {	-- Penumbrus
-						description = "Spawns underground.",
+						description = SPAWNS_UNDERGROUND_DESCRIPTION,
 						coord = { 24.4, 54.5, THE_WAKING_SHORES },
 						questID = 74019,
 						groups = {

@@ -2,6 +2,278 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_COMPLETING_THE_ACHIEVEMENT_NAUTICAL_BATTLEFIELD_TRAININ_DESCRIPTION = createLocalizationString({
+	readable = "Requires completing the achievement Nautical Battlefield Training.",
+	constant = "REQUIRES_COMPLETING_THE_ACHIEVEMENT_NAUTICAL_BATTLEFIELD_TRAININ_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires completing the achievement |cffffff00Nautical Battlefield Training|r.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成成就|cffffff00海上战场训练|r。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_COMPLETING_THE_ACHIEVEMENT_AQUA_TEAM_MURDER_FORCE_DESCRIPTION = createLocalizationString({
+	readable = "Requires completing the achievement Aqua Team Murder Force.",
+	constant = "REQUIRES_COMPLETING_THE_ACHIEVEMENT_AQUA_TEAM_MURDER_FORCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires completing the achievement |cffffff00Aqua Team Murder Force|r.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成成就|cffffff00水生杀戮小队|r。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_COMPLETING_THE_ACHIEVEMENT_FIGHTING_ON_TWO_FRONTS_DESCRIPTION = createLocalizationString({
+	readable = "Requires completing the achievement Fighting on Two Fronts.",
+	constant = "REQUIRES_COMPLETING_THE_ACHIEVEMENT_FIGHTING_ON_TWO_FRONTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires completing the achievement |cffffff00Fighting on Two Fronts|r.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成成就|cffffff00两线作战|r。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_COMPLETING_THE_ACHIEVEMENT_SUPPLYING_THE_ASSASSINS_DESCRIPTION = createLocalizationString({
+	readable = "Requires completing the achievement Supplying the Assassins.",
+	constant = "REQUIRES_COMPLETING_THE_ACHIEVEMENT_SUPPLYING_THE_ASSASSINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires completing the achievement |cffffff00Supplying the Assassins|r.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成成就|cffffff00为刺客补给|r。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_APPEARS_IN_STOCK_WHILE_THE_AZSHARI_STORMSURGER_DESCRIPTION = createLocalizationString({
+	readable = "Only appears in stock while the Azsh'ari Stormsurger Cape is equipped. Only in stock on...",
+	constant = "ONLY_APPEARS_IN_STOCK_WHILE_THE_AZSHARI_STORMSURGER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only appears in stock while the |cFFFFD700Azsh'ari Stormsurger Cape|r is equipped. Only in stock on some days (roughly twice a month). Buying it completes the achievement |cFFFFD700Mrrl's Secret Stash|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在装备|cFFFFD700艾萨亚雷风暴涌动斗篷|r时才会出现在商品列表中。仅在部分日子有货（大约每月两次）。购买它即可完成成就|cFFFFD700姆尔的秘密藏品|r。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_MARDIVAS_REAGENTS_DESCRIPTION = createLocalizationString({
+	readable = "Contains Mardivas reagents.",
+	constant = "CONTAINS_MARDIVAS_REAGENTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains Mardivas reagents.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含马尔迪瓦斯的材料。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_SCRYING_STONES_DESCRIPTION = createLocalizationString({
+	readable = "Contains Scrying Stones.",
+	constant = "CONTAINS_SCRYING_STONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains Scrying Stones.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含占卜石。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_PRISMATIC_MANAPEARLS_DESCRIPTION = createLocalizationString({
+	readable = "Contains 3 Prismatic Manapearls.",
+	constant = "CONTAINS_PRISMATIC_MANAPEARLS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains 3 Prismatic Manapearls.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含 3 枚棱彩法力珍珠。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_WITH_EACH_OF_YOUR_BODYGUARDS_DESCRIPTION = createLocalizationString({
+	readable = "Grants 150 reputation with each of your bodyguards.",
+	constant = "GRANTS_REPUTATION_WITH_EACH_OF_YOUR_BODYGUARDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 150 reputation with each of your bodyguards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使你的每位保镖获得 150 点声望。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_A_PIECE_OF_BENTHIC_GEAR_DESCRIPTION = createLocalizationString({
+	readable = "Contains a piece of Benthic gear.",
+	constant = "CONTAINS_A_PIECE_OF_BENTHIC_GEAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains a piece of Benthic gear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含一件底栖装备。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_A_BARNACLED_LOCKBOX_DESCRIPTION = createLocalizationString({
+	readable = "Contains a Barnacled Lockbox.",
+	constant = "CONTAINS_A_BARNACLED_LOCKBOX_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains a Barnacled Lockbox.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含一个藤壶锁箱。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_WITH_YOUR_NAZJATAR_FACTION_DESCRIPTION = createLocalizationString({
+	readable = "Grants 150 reputation with your Nazjatar faction.",
+	constant = "GRANTS_REPUTATION_WITH_YOUR_NAZJATAR_FACTION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 150 reputation with your Nazjatar faction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使你的纳沙塔尔阵营声望提高 150 点。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_AZERITE_DESCRIPTION = createLocalizationString({
+	readable = "Contains 300-400 Azerite.",
+	constant = "CONTAINS_AZERITE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains 300-400 Azerite.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含 300-400 点艾泽里特。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_PRISMATIC_MANAPEARLS_B5881_DESCRIPTION = createLocalizationString({
+	readable = "Contains 7 Prismatic Manapearls.",
+	constant = "CONTAINS_PRISMATIC_MANAPEARLS_B5881_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains 7 Prismatic Manapearls.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含 7 枚棱彩法力珍珠。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_ITEMS_TO_SUMMON_NAZJATAR_RARES_DESCRIPTION = createLocalizationString({
+	readable = "Contains items to summon Nazjatar rares.",
+	constant = "CONTAINS_ITEMS_TO_SUMMON_NAZJATAR_RARES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains items to summon Nazjatar rares.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含用于召唤纳沙塔尔稀有生物的物品。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(NAZJATAR, {
 	timeline = { ADDED_8_2_0 },
 	groups = {
@@ -71,11 +343,11 @@ maproot(NAZJATAR, {
 				groups = bubbleDownClassicRep(FACTION_THE_UNSHACKLED, {
 					{		-- Neutral
 						i(168848, {	-- Pearl of Perspicuous Intentions (Rank 3)
-							description = "Requires completing the achievement |cffffff00Nautical Battlefield Training|r.\n",
+							description = REQUIRES_COMPLETING_THE_ACHIEVEMENT_NAUTICAL_BATTLEFIELD_TRAININ_DESCRIPTION,
 							cost = { { "c", 1721, 50 } },	-- 50x Prismatic Manapearl
 						}),
 						i(168849, {	-- Pearl of Luminous Designs (Rank 4)
-							description = "Requires completing the achievement |cffffff00Aqua Team Murder Force|r.\n",
+							description = REQUIRES_COMPLETING_THE_ACHIEVEMENT_AQUA_TEAM_MURDER_FORCE_DESCRIPTION,
 							cost = { { "c", 1721, 75 } },	-- 75x Prismatic Manapearl
 							u = REMOVED_FROM_GAME,
 						}),
@@ -163,7 +435,7 @@ maproot(NAZJATAR, {
 				races = ALLIANCE_ONLY,
 				groups = appendGroups(COMMON_BFA_PVP_RECIPES_S3, {
 					i(168851, {	-- Enduring Battlefield Memento (Rank 2)
-						description = "Requires completing the achievement |cffffff00Fighting on Two Fronts|r.\n",
+						description = REQUIRES_COMPLETING_THE_ACHIEVEMENT_FIGHTING_ON_TWO_FRONTS_DESCRIPTION,
 						cost = { { "i", 168802, 20 } },	-- 20x Nazjatar Battle Commendation
 					}),
 					i(168852, {	-- Stalwart Battlefield Memento (Rank 3)
@@ -173,7 +445,7 @@ maproot(NAZJATAR, {
 						},
 					}),
 					i(168853, {	-- Glinting Battlefield Memento (Rank 4)
-						description = "Requires completing the achievement |cffffff00Supplying the Assassins|r.\n",
+						description = REQUIRES_COMPLETING_THE_ACHIEVEMENT_SUPPLYING_THE_ASSASSINS_DESCRIPTION,
 						cost = { { "i", 168802, 5 } },	-- 5x Nazjatar Battle Commendation
 						u = REMOVED_FROM_GAME,
 					}),
@@ -196,7 +468,7 @@ maproot(NAZJATAR, {
 				races = HORDE_ONLY,
 				groups = appendGroups(COMMON_BFA_PVP_RECIPES_S3, {
 					i(168851, {	-- Enduring Battlefield Memento [Rank 2] (RECIPE!)
-						description = "Requires completing the achievement |cffffff00Fighting on Two Fronts|r.\n",
+						description = REQUIRES_COMPLETING_THE_ACHIEVEMENT_FIGHTING_ON_TWO_FRONTS_DESCRIPTION,
 						cost = { { "i", 168802, 20 } },	-- 20x Nazjatar Battle Commendation
 					}),
 					i(168852, {	-- Stalwart Battlefield Memento (Rank 3)
@@ -455,7 +727,7 @@ maproot(NAZJATAR, {
 				},
 				groups = {
 					i(169202, {	-- Crimson Tidestallion (MOUNT!)
-						description = "Only appears in stock while the |cFFFFD700Azsh'ari Stormsurger Cape|r is equipped. Only in stock on some days (roughly twice a month). Buying it completes the achievement |cFFFFD700Mrrl's Secret Stash|r.",
+						description = ONLY_APPEARS_IN_STOCK_WHILE_THE_AZSHARI_STORMSURGER_DESCRIPTION,
 						cost = {
 							{ "i", 169783, 4 },	-- 4x Cultist Pinky Finger
 							{ "i", 169780, 2 },	-- 2x Pulsating Blood Stone
@@ -463,64 +735,64 @@ maproot(NAZJATAR, {
 						},
 					}),
 					i(168092, {	-- Curiously Warm Kelp Bundle
-						description = "Contains Mardivas reagents.",
+						description = CONTAINS_MARDIVAS_REAGENTS_DESCRIPTION,
 					}),
 					i(168094, {	-- Faintly Humming Sea Stones
-						description = "Contains Scrying Stones.",	-- Description added so you dont need debug mode to see contained item.
+						description = CONTAINS_SCRYING_STONES_DESCRIPTION,	-- Description added so you dont need debug mode to see contained item.
 						groups = { i(167077) },	-- Scrying Stone
 					}),
 					i(168093, {	-- Grimy Manapearl Bracelet
-						description = "Contains 3 Prismatic Manapearls.",
+						description = CONTAINS_PRISMATIC_MANAPEARLS_DESCRIPTION,
 					}),
 					i(170159, {	-- Grimy Manapearl Bracelet
-						description = "Contains 3 Prismatic Manapearls.",
+						description = CONTAINS_PRISMATIC_MANAPEARLS_DESCRIPTION,
 					}),
 					i(170153, {	-- Ominous Looking Tome
-						description = "Grants 150 reputation with each of your bodyguards.",	-- Description added so you dont need debug mode to see contained items.
+						description = GRANTS_REPUTATION_WITH_EACH_OF_YOUR_BODYGUARDS_DESCRIPTION,	-- Description added so you dont need debug mode to see contained items.
 						groups = {
 							i(169945),	-- Naga Deployment Orders (A)
 							i(170085),	-- Naga Deployment Orders (H)
 						},
 					}),
 					i(168097, {	-- Pilfered Armor Crate
-						description = "Contains a piece of Benthic gear.",
+						description = CONTAINS_A_PIECE_OF_BENTHIC_GEAR_DESCRIPTION,
 						groups = {
 							-- probably contains other benthic items too, but this is only one confirmed so far
 							i(169477),	-- Benthic Girdle
 						},
 					}),
 					i(170101, {	-- Pilfered Armor Crate
-						description = "Contains a piece of Benthic gear.",
+						description = CONTAINS_A_PIECE_OF_BENTHIC_GEAR_DESCRIPTION,
 					}),
 					i(168091, {	-- Severely Rusted Lockbox
-						description = "Contains a Barnacled Lockbox.",	-- Description added so you dont need debug mode to see contained items.
+						description = CONTAINS_A_BARNACLED_LOCKBOX_DESCRIPTION,	-- Description added so you dont need debug mode to see contained items.
 						sym = { { "select", "itemID",
 							169475,	-- Barnacled Lockbox
 						}},
 					}),
 					i(170152, {	-- Shadow-Cloaked Shell
-						description = "Grants 150 reputation with your Nazjatar faction.",
+						description = GRANTS_REPUTATION_WITH_YOUR_NAZJATAR_FACTION_DESCRIPTION,
 					}),
 					i(170157, {	-- Sinister Pile of Sand
-						description = "Contains Mardivas reagents.",
+						description = CONTAINS_MARDIVAS_REAGENTS_DESCRIPTION,
 					}),
 					i(168095, {	-- Strange Coral Cluster
-						description = "Contains 300-400 Azerite.",
+						description = CONTAINS_AZERITE_DESCRIPTION,
 					}),
 					i(170158, {	-- Unspeakable Pearl Idol
-						description = "Contains 7 Prismatic Manapearls.",
+						description = CONTAINS_PRISMATIC_MANAPEARLS_B5881_DESCRIPTION,
 					}),
 					i(168053),	-- Unusually Wise Hermit Crab
 					i(170161),	-- Unusually Wise Hermit Crab
 					i(168096, {	-- Waterlogged Toolbox
-						description = "Contains items to summon Nazjatar rares.",	-- Description added so you dont need debug mode to see contained items.
+						description = CONTAINS_ITEMS_TO_SUMMON_NAZJATAR_RARES_DESCRIPTION,	-- Description added so you dont need debug mode to see contained items.
 						groups = {
 							i(167059),	-- Chum
 							i(166888),	-- Germinating Seed
 						},
 					}),
 					i(170162, {	-- Waterlogged Toolbox
-						description = "Contains items to summon Nazjatar rares.",	-- Description added so you dont need debug mode to see contained items.
+						description = CONTAINS_ITEMS_TO_SUMMON_NAZJATAR_RARES_DESCRIPTION,	-- Description added so you dont need debug mode to see contained items.
 						groups = {
 							i(167012),	-- Brinestone Pickaxe
 							i(167059),	-- Chum
@@ -544,11 +816,11 @@ maproot(NAZJATAR, {
 				groups = bubbleDownClassicRep(FACTION_WAVEBLADE_ANKOAN, {
 					{		-- Neutral
 						i(168848, {	-- Pearl of Perspicuous Intentions (Rank 3)
-							description = "Requires completing the achievement |cffffff00Nautical Battlefield Training|r.\n",
+							description = REQUIRES_COMPLETING_THE_ACHIEVEMENT_NAUTICAL_BATTLEFIELD_TRAININ_DESCRIPTION,
 							cost = { { "c", 1721, 50 } },	-- 50x Prismatic Manapearl
 						}),
 						i(168849, {	-- Pearl of Luminous Designs (Rank 4)
-							description = "Requires completing the achievement |cffffff00Aqua Team Murder Force|r.\n",
+							description = REQUIRES_COMPLETING_THE_ACHIEVEMENT_AQUA_TEAM_MURDER_FORCE_DESCRIPTION,
 							cost = { { "c", 1721, 75 } },	-- 75x Prismatic Manapearl
 							u = REMOVED_FROM_GAME,
 						}),

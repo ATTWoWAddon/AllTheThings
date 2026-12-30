@@ -1,3 +1,185 @@
+-- Descriptions used by this file.
+local FOUND_ONLY_IN_SPOREGGAR_DESCRIPTION = createLocalizationString({
+	readable = "Found only in Sporeggar.",
+	constant = "FOUND_ONLY_IN_SPOREGGAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found only in Sporeggar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在孢子村找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_ONLY_IN_SPOREGGAR_REQUIRES_FRIENDLY_REPUTATION_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Found only in Sporeggar. Requires FRIENDLY reputation with the Sporeggar faction.",
+	constant = "FOUND_ONLY_IN_SPOREGGAR_REQUIRES_FRIENDLY_REPUTATION_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found only in Sporeggar. Requires FRIENDLY reputation with the Sporeggar faction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在孢子村找到。需要与孢子村阵营的声望达到友善。",
+		-- TODO: tw = "",
+	},
+});
+local DONT_PAY_ANYBODY_IN_ADVANCE_AND_DONT_RIDE_DESCRIPTION = createLocalizationString({
+	readable = "\"Don't pay anybody in advance. And don't ride in anything with a Capissen 38 engine, th...",
+	constant = "DONT_PAY_ANYBODY_IN_ADVANCE_AND_DONT_RIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\"Don't pay anybody in advance. And don't ride in anything with a Capissen 38 engine, they fall right out of the sky.\" - Kaylee Fry",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "“别提前给任何人付钱。也别坐任何装有卡皮森38型引擎的东西，它们会直接从天上掉下来。”——凯莉·弗莱",
+		-- TODO: tw = "",
+	},
+});
+local JUMP_INTO_THE_WATER_AND_CATCH_RIZZLE_SPRYSPROCKET_DESCRIPTION = createLocalizationString({
+	readable = "Jump into the water and catch Rizzle Sprysprocket by using aquatic form to race down th...",
+	constant = "JUMP_INTO_THE_WATER_AND_CATCH_RIZZLE_SPRYSPROCKET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jump into the water and catch Rizzle Sprysprocket by using aquatic form to race down the river avoiding the depth charges she leaves behind.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳入水中，变身为水栖形态沿河而下追赶里兹尔·斯普赖斯普罗基特，同时避开她留下的深水炸弹，抓住她。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_ONE_OF_NEWS_FROM_ZANGARMARSH_AND_NEWS_DESCRIPTION = createLocalizationString({
+	readable = "Only one of News from Zangarmarsh(9796) and News for Rakoria(10105) can be picked up",
+	constant = "ONLY_ONE_OF_NEWS_FROM_ZANGARMARSH_AND_NEWS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only one of News from Zangarmarsh(9796) and News for Rakoria(10105) can be picked up",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "‘来自赞加沼泽的消息’（9796）和‘给拉科里娅的消息’（10105）只能接取其中一个。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_COILFANG_RESERVOIR_AREA_DESCRIPTION = createLocalizationString({
+	readable = "Inside Coilfang Reservoir area.",
+	constant = "INSIDE_COILFANG_RESERVOIR_AREA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside Coilfang Reservoir area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于盘牙水库区域内。",
+		-- TODO: tw = "",
+	},
+});
+local WILL_ONLY_SERVE_PLAYERS_WHO_ARE_EXALTED_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Will only serve players who are Exalted with Cenarion Expedition.",
+	constant = "WILL_ONLY_SERVE_PLAYERS_WHO_ARE_EXALTED_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Will only serve players who are Exalted with Cenarion Expedition.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只为塞纳里奥远征队声望达到崇拜的玩家服务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_AN_EXTREMELY_RARE_DROP_DESCRIPTION = createLocalizationString({
+	readable = "This is an extremely rare drop.",
+	constant = "THIS_IS_AN_EXTREMELY_RARE_DROP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is an extremely rare drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是极其稀有的掉落物。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_HAVE_ACCEPTED_OR_COMPLETED_BALANCE_MUST_BE_DESCRIPTION = createLocalizationString({
+	readable = "Must have accepted or completed Balance Must Be Preserved (9720) to loot this item.",
+	constant = "MUST_HAVE_ACCEPTED_OR_COMPLETED_BALANCE_MUST_BE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must have accepted or completed |cFFFFD700Balance Must Be Preserved (9720)|r to loot this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须已接受或完成|cFFFFD700必须保持平衡 (9720)|r才能拾取此物品。",
+		-- TODO: tw = "",
+	},
+});
+local LAURANNA_THARWELL_IN_CENARION_REFUGEE_WILL_ACCEPT_THESE_DESCRIPTION = createLocalizationString({
+	readable = "Lauranna Thar'well in Cenarion Refugee will accept these and increase your reputation w...",
+	constant = "LAURANNA_THARWELL_IN_CENARION_REFUGEE_WILL_ACCEPT_THESE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Lauranna Thar'well in Cenarion Refugee will accept these and increase your reputation with Cenarion Expedition. The repeatable quest is only available until you become Honoured with the faction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "塞纳里奥庇护所的劳兰娜·萨维尔会接受这些物品，并提高你在塞纳里奥远征队中的声望。这个可重复任务只在你声望达到尊敬之前可以接取。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -132,11 +314,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}},
 				groups = {
 					pet(515, {	-- Sporeling Sprout (PET!)
-						description =
 							-- #if AFTER 5.3.0
-							"Found only in Sporeggar.",	-- The reputation requirement got removed in a late MoP patch, but can't find any confirmation on which one. Working assumption is 5.3.0 which brought battle pets to TBC raids.
+							description = FOUND_ONLY_IN_SPOREGGAR_DESCRIPTION,	-- The reputation requirement got removed in a late MoP patch, but can't find any confirmation on which one. Working assumption is 5.3.0 which brought battle pets to TBC raids.
 							-- #else
-							"Found only in Sporeggar. Requires FRIENDLY reputation with the Sporeggar faction.",
+							description = FOUND_ONLY_IN_SPOREGGAR_REQUIRES_FRIENDLY_REPUTATION_WITH_DESCRIPTION,
 							-- #endif
 						coord = { 20.0, 51.6, ZANGARMARSH },
 						-- #if BEFORE 5.3.0
@@ -237,7 +418,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						groups = TBC_FISHING,
 					}),
 					i(34469, {	-- Strange Engine Part
-						description = "\"Don't pay anybody in advance. And don't ride in anything with a Capissen 38 engine, they fall right out of the sky.\" - Kaylee Fry",
+						description = DONT_PAY_ANYBODY_IN_ADVANCE_AND_DONT_RIDE_DESCRIPTION,
 						provider = { "o", 182952 },	-- Steam Pump Flotsam
 					}),
 				}),
@@ -517,7 +698,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 								{ "i",  32364 },	-- Southfury Moonstone
 								{ "o", 185566 },	-- Southfury Moonstone
 							},
-							description = "Jump into the water and catch Rizzle Sprysprocket by using aquatic form to race down the river avoiding the depth charges she leaves behind.",
+							description = JUMP_INTO_THE_WATER_AND_CATCH_RIZZLE_SPRYSPROCKET_DESCRIPTION,
 							coord = { 14.2, 47.8, AZSHARA },
 						}),
 					},
@@ -1049,7 +1230,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10105, {	-- News for Rakoria
-					description = "Only one of News from Zangarmarsh(9796) and News for Rakoria(10105) can be picked up",
+					description = ONLY_ONE_OF_NEWS_FROM_ZANGARMARSH_AND_NEWS_DESCRIPTION,
 					qg = 18013,	-- Shadow Hunter Denjai
 					coord = { 30.6, 50.8, ZANGARMARSH },
 					races = HORDE_ONLY,
@@ -1057,7 +1238,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(62, 62, 10),
 				}),
 				q(9796, {	-- News from Zangarmarsh
-					description = "Only one of News from Zangarmarsh(9796) and News for Rakoria(10105) can be picked up",
+					description = ONLY_ONE_OF_NEWS_FROM_ZANGARMARSH_AND_NEWS_DESCRIPTION,
 					qg = 18011,	-- Zurai
 					coord = { 85.3, 54.8, ZANGARMARSH },
 					races = HORDE_ONLY,
@@ -1906,7 +2087,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 			n(SPECIAL, {
 				o(373437, {	-- Pungent Blobfish Cluster
 					timeline = { ADDED_9_2_5 },
-					description = "Inside Coilfang Reservoir area.",
+					description = INSIDE_COILFANG_RESERVOIR_AREA_DESCRIPTION,
 					cost = { { "i", 187662, 1 } },	-- Strange Goop
 					coord = { 52.2, 37.9, ZANGARMARSH },
 					groups = {
@@ -2207,7 +2388,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				n(23373, {	-- Mortog Steamhead
-					description = "Will only serve players who are Exalted with Cenarion Expedition.",
+					description = WILL_ONLY_SERVE_PLAYERS_WHO_ARE_EXALTED_WITH_DESCRIPTION,
 					minReputation = { FACTION_CENARION_EXPEDITION, EXALTED },
 					timeline = { ADDED_2_1_0 },
 				}),
@@ -2330,13 +2511,13 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				i(29960, {	-- Captured Firefly (item) / Firefly (PET!)
-					description = "This is an extremely rare drop.",
+					description = THIS_IS_AN_EXTREMELY_RARE_DROP_DESCRIPTION,
 					timeline = { ADDED_2_1_0 },
 					cr = 20197,	-- Bogflare Needler
 				}),
 				i(24330, {	-- Drain Schematics (QS!)
 					cr = 18340,	-- Steam Pump Overseer
-					description = "Must have accepted or completed |cFFFFD700Balance Must Be Preserved (9720)|r to loot this item.",
+					description = MUST_HAVE_ACCEPTED_OR_COMPLETED_BALANCE_MUST_BE_DESCRIPTION,
 				}),
 				i(24449, {	-- Fertile Spores
 					crs = {
@@ -2349,7 +2530,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				i(24401, {	-- Unidentified Plant Parts
-					description = "Lauranna Thar'well in Cenarion Refugee will accept these and increase your reputation with Cenarion Expedition. The repeatable quest is only available until you become Honoured with the faction.",
+					description = LAURANNA_THARWELL_IN_CENARION_REFUGEE_WILL_ACCEPT_THESE_DESCRIPTION,
 				}),
 			}),
 		},

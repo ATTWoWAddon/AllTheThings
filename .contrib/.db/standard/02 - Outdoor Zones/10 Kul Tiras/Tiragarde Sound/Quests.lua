@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CONTAINS_SOME_GEMS_AS_WELL_DESCRIPTION = createLocalizationString({
+	readable = "Contains some gems as well.",
+	constant = "CONTAINS_SOME_GEMS_AS_WELL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains some gems as well.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "还包含一些宝石。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_ACCEPT_FOR_KUL_TIRAS_IN_ORDER_DESCRIPTION = createLocalizationString({
+	readable = "You must accept For Kul Tiras! in order for this Bonus Objective to become active.",
+	constant = "YOU_MUST_ACCEPT_FOR_KUL_TIRAS_IN_ORDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must accept |cffffff9aFor Kul Tiras!|r in order for this Bonus Objective to become active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须接受|cffffff9a为了库尔提拉斯！|r，此奖励目标才会激活。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_ACCEPT_MAKING_MYSTERIES_IN_ORDER_FOR_DESCRIPTION = createLocalizationString({
+	readable = "You must accept Making Mysteries in order for this Bonus Objective to become available.",
+	constant = "YOU_MUST_ACCEPT_MAKING_MYSTERIES_IN_ORDER_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must accept |cffffff00Making Mysteries|r in order for this Bonus Objective to become available.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须接受|cffffff00制造谜团|r，此奖励目标才会变为可用。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -1248,7 +1304,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						coord = { 76.3, 80.8, TIRAGARDE_SOUND },
 					}),
 					i(161083, {	-- Satchel of Plundered Jewels
-						description = "Contains some gems as well.",
+						description = CONTAINS_SOME_GEMS_AS_WELL_DESCRIPTION,
 						groups = {
 							i(160261),	-- Soul of the Sea [Ring]
 						},
@@ -2731,7 +2787,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 			}),
 			n(BONUS_OBJECTIVES, {
 				-- #if AFTER MID
-				description = "Housing Endeavors (e.g. the Tortollan Endeavor) can scale Kul Tiras and Zandalar up to the current level cap. While one is active, these Bonus Objectives can be completed again above level 50.",
+				description = [[~L.HOUSING_ENDEAVORS_E_G_THE_TORTOLLAN_ENDEAVOR_CAN_DESCRIPTION]],
 				-- #endif
 				groups = sharedData({
 					lockCriteria = { 1, "lvl", 50 },
@@ -2757,7 +2813,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						},
 					}),
 					q(49739, {	-- Enemies at the Gate
-						description = "You must accept |cffffff9aFor Kul Tiras!|r in order for this Bonus Objective to become active.",
+						description = YOU_MUST_ACCEPT_FOR_KUL_TIRAS_IN_ORDER_DESCRIPTION,
 						sourceQuest = 49736,	-- For Kul Tiras!
 						groups = {
 							objective(1, {	-- 0/100% Defend Daelin's Gate
@@ -2793,7 +2849,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 						},
 					}),
 					q(49529, {	-- Spring Cleaning
-						description = "You must accept |cffffff00Making Mysteries|r in order for this Bonus Objective to become available.",
+						description = YOU_MUST_ACCEPT_MAKING_MYSTERIES_IN_ORDER_FOR_DESCRIPTION,
 						sourceQuest = 49897,	-- Making Mysteries
 						groups = {
 							objective(1, {	-- 0/100% Fizzsprings Resort cleaned

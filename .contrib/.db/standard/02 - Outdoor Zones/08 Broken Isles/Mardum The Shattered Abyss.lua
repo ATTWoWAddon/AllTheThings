@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local MAIEV_UPGRADES_YOUR_UNCOMMON_ILLIDARI_GLAIVES_TO_FEL_DESCRIPTION = createLocalizationString({
+	readable = "Maiev upgrades your uncommon Illidari Glaives to Fel-Etched Glaives after this quest is...",
+	constant = "MAIEV_UPGRADES_YOUR_UNCOMMON_ILLIDARI_GLAIVES_TO_FEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Maiev upgrades your uncommon Illidari Glaives to Fel-Etched Glaives after this quest is completed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务完成后，玛维会将你的优秀品质伊利达雷战刃升级为邪能蚀刻战刃。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 	lore = "Mardum, the Shattered Abyss, colloquially known simply as Mardum and originally called the Plane of Banishment, is a prison world that was created by Sargeras prior to his becoming the Fallen Titan to hold all the demons he killed in the Great Dark Beyond. After his decision to destroy all world-souls in the universe, Sargeras shattered Mardum to free the demons that would become his Burning Legion. This is the starting scenario for Demon Hunters.",
 	classes = { DEMONHUNTER },
@@ -339,7 +359,7 @@ maproot(BROKEN_ISLES, 672, {	-- Mardum, the Shattered Abyss
 				},
 			}),
 			q(38729, {	-- Return to the Black Temple
-				description = "Maiev upgrades your uncommon Illidari Glaives to Fel-Etched Glaives after this quest is completed.",
+				description = MAIEV_UPGRADES_YOUR_UNCOMMON_ILLIDARI_GLAIVES_TO_FEL_DESCRIPTION,
 				sourceQuests = { 38728 },	-- The Keystone
 				qg = 97303,	-- Kayn Sunfury
 				coord = { 69.8, 37.9, 672 },

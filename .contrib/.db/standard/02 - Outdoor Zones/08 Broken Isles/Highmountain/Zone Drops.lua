@@ -2,11 +2,31 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_DROP_FROM_ANY_DROGBAR_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from any Drogbar.",
+	constant = "CAN_DROP_FROM_ANY_DROGBAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from any Drogbar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可从任意卓格巴尔身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, HIGHMOUNTAIN, {
 	n(ZONE_DROPS, {
 		i(144312),	-- Formula: Enchant Neck - Mark of the Versatile [Rank 2] (RECIPE!)
 		i(133820, {	-- Recipe: Drogbar-Style Salmon [Rank 1] (RECIPE!)
-			description = "Can drop from any Drogbar.",
+			description = CAN_DROP_FROM_ANY_DROGBAR_DESCRIPTION,
 		}),
 		i(121069, {	-- Brulwurm Scale
 			bonusID = 1812,

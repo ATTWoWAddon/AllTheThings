@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local BECOMES_AVAILABLE_AFTER_DAILY_RESET_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available after daily reset.",
+	constant = "BECOMES_AVAILABLE_AFTER_DAILY_RESET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available after daily reset.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每日重置后可用。",
+		-- TODO: tw = "",
+	},
+});
+local LOOK_FOR_ARATHI_CAPTIVES_IN_THE_AREA_THEY_DESCRIPTION = createLocalizationString({
+	readable = "Look for Arathi Captives in the area. They are an illusion. You can find Kobyss Shadesh...",
+	constant = "LOOK_FOR_ARATHI_CAPTIVES_IN_THE_AREA_THEY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Look for Arathi Captives in the area. They are an illusion. You can find Kobyss Shadeshapers right behind them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在该区域寻找阿拉希俘虏。他们是幻象。你可以在他们正后方找到科比斯织影者。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_OBTAINABLE_AS_EITHER_A_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only obtainable as either a Death Knight, Demon Hunter, Shadow Priest, or...",
+	constant = "THIS_QUEST_IS_ONLY_OBTAINABLE_AS_EITHER_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only obtainable as either a Death Knight, Demon Hunter, Shadow Priest, or Warlock or as an Undead or Void Elf.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅限死亡骑士、恶魔猎手、暗影牧师或术士，或者亡灵或虚空精灵接取。",
+		-- TODO: tw = "",
+	},
+});
+local BECOMES_AVAILABLE_A_WEEK_AFTER_TIME_LOST_WAS_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available a week after 'Time Lost' was finished.",
+	constant = "BECOMES_AVAILABLE_A_WEEK_AFTER_TIME_LOST_WAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available a week after 'Time Lost' was finished.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在完成“迷失时光”一周后可用。",
+		-- TODO: tw = "",
+	},
+});
+local BECOME_AVAILABLE_A_WEEK_AFTER_TIME_FOUND_WAS_DESCRIPTION = createLocalizationString({
+	readable = "Become available a week after 'Time Found' was finished.",
+	constant = "BECOME_AVAILABLE_A_WEEK_AFTER_TIME_FOUND_WAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Become available a week after 'Time Found' was finished.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在完成“寻回时光”一周后可用。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_NPC_IS_ON_A_PATROLLING_AIRSHIP_DESCRIPTION = createLocalizationString({
+	readable = "This npc is on a patrolling airship.",
+	constant = "THIS_NPC_IS_ON_A_PATROLLING_AIRSHIP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This npc is on a patrolling airship.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该角色在一艘巡逻飞艇上。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, HALLOWFALL, {
 	n(QUESTS, {
 		header(HEADERS.Achievement, 20598, {	-- Hallowfall
@@ -977,7 +1087,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 			}),
 			---
 			q(82219, {	-- Spice Up Your Life
-				description = "Becomes available after daily reset.",
+				description = BECOMES_AVAILABLE_AFTER_DAILY_RESET_DESCRIPTION,
 				sourceQuests = { 82217 },	-- Underground Economics
 				provider = { "n", 213145 },	-- Auralia Steelstrike
 				coord = { 42.3, 55.0, HALLOWFALL },
@@ -993,7 +1103,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				},
 			}),
 			q(82220, {	-- Eagle Eye, Eagle Die
-				description = "Becomes available after daily reset.",
+				description = BECOMES_AVAILABLE_AFTER_DAILY_RESET_DESCRIPTION,
 				sourceQuests = { 82217 },	-- Underground Economics
 				provider = { "n", 213145 },	-- Auralia Steelstrike
 				coord = { 42.3, 55.0, HALLOWFALL },
@@ -1253,7 +1363,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 		}),
 		header(HEADERS.AchCriteria, 40844.06, {	-- Crushing Depths
 			q(81797, {	-- Targeted Recon
-				description = "Look for Arathi Captives in the area. They are an illusion. You can find Kobyss Shadeshapers right behind them.",
+				description = LOOK_FOR_ARATHI_CAPTIVES_IN_THE_AREA_THEY_DESCRIPTION,
 				sourceQuests = { 78658 },	-- The Hallowed Path
 				provider = { "n", 218508 },	-- Joseph Brayvemarc
 				coord = { 42.6, 55.3, HALLOWFALL },
@@ -1798,7 +1908,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				},
 			}),
 			q(83279, {	-- Prove One's Mettle
-				description = "This quest is only obtainable as either a Death Knight, Demon Hunter, Shadow Priest, or Warlock or as an Undead or Void Elf.",
+				description = THIS_QUEST_IS_ONLY_OBTAINABLE_AS_EITHER_A_DESCRIPTION,
 				sourceQuests = { 83247 },	-- Suspicious Minds
 				provider = { "n", 225879 },	-- Derill Fayn
 				coord = { 68.1, 44.2, HALLOWFALL },
@@ -1887,7 +1997,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				},
 			}),
 			q(82810, {	-- Time Found
-				description = "Becomes available a week after 'Time Lost' was finished.",
+				description = BECOMES_AVAILABLE_A_WEEK_AFTER_TIME_LOST_WAS_DESCRIPTION,
 				sourceQuests = { 80678 },	-- Time Lost
 				provider = { "n", 220718 },	-- Maera Ashyld
 				coord = { 60.5, 60.2, HALLOWFALL },
@@ -1935,7 +2045,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 				},
 			}),
 			q(82813, {	-- Time Borrowed
-				description = "Become available a week after 'Time Found' was finished.",
+				description = BECOME_AVAILABLE_A_WEEK_AFTER_TIME_FOUND_WAS_DESCRIPTION,
 				sourceQuests = { 82810 },	-- Time Found
 				provider = { "n", 220718 },	-- Maera Ashyld
 				coord = { 60.5, 60.2, HALLOWFALL },
@@ -2142,7 +2252,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 		}),
 		hqt(82025, {	-- Talk with Sky-Captain Aerthin
 			name = "Talk with Sky-Captain Aerthin",
-			description = "This npc is on a patrolling airship.",
+			description = THIS_NPC_IS_ON_A_PATROLLING_AIRSHIP_DESCRIPTION,
 			provider = { "n", 222323 },	-- Sky-Captain Aerthin
 			coords = {
 				{ 33.0, 43.0, HALLOWFALL },
@@ -2151,7 +2261,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 		}),
 		hqt(82024, {	-- Talk with Sky-Captain Clairmonte
 			name = "Talk with Sky-Captain Clairmonte",
-			description = "This npc is on a patrolling airship.",
+			description = THIS_NPC_IS_ON_A_PATROLLING_AIRSHIP_DESCRIPTION,
 			provider = { "n", 222311 },	-- Sky-Captain Clairmonte
 			coords = {
 				{ 44.6, 45.8, HALLOWFALL },
@@ -2160,7 +2270,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 		}),
 		hqt(82012, {	-- Talk with Sky-Captain Dornald
 			name = "Talk with Sky-Captain Dornald",
-			description = "This npc is on a patrolling airship.",
+			description = THIS_NPC_IS_ON_A_PATROLLING_AIRSHIP_DESCRIPTION,
 			provider = { "n", 222333 },	-- Sky-Captain Dornald
 			coords = {
 				{ 45.4, 47.4, HALLOWFALL },
@@ -2169,7 +2279,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 		}),
 		hqt(82026, {	-- Talk with Sky-Captain Onaro
 			name = "Talk with Sky-Captain Onaro",
-			description = "This npc is on a patrolling airship.",
+			description = THIS_NPC_IS_ON_A_PATROLLING_AIRSHIP_DESCRIPTION,
 			provider = { "n", 222337 },	-- Sky-Captain Onaro
 			coords = {
 				{ 45.4, 47.4, HALLOWFALL },

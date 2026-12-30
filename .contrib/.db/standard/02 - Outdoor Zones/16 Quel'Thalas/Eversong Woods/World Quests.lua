@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local SET_TO_RAID_GROUP_TO_COMPLETE_ALL_DIALOGS_DESCRIPTION = createLocalizationString({
+	readable = "Set to 'Raid' group to complete all dialogs without completing the quest.",
+	constant = "SET_TO_RAID_GROUP_TO_COMPLETE_ALL_DIALOGS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Set to 'Raid' group to complete all dialogs without completing the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将队伍设置为“团队”，即可完成所有对话而不实际完成任务。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 	n(WORLD_QUESTS, {
 	--	sourceQuests = {
@@ -262,7 +282,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 						coord = { 40.8, 61.5, MAP.MIDNIGHT.EVERSONG_WOODS },
 					}),
 					ach(62187, {	-- Grand Magister's Sommelier
-						description = "Set to 'Raid' group to complete all dialogs without completing the quest.",
+						description = SET_TO_RAID_GROUP_TO_COMPLETE_ALL_DIALOGS_DESCRIPTION,
 						groups = {
 							crit(111945, {	-- Heron's Vision of Cloudwalking
 								provider = { "n", 249861 },

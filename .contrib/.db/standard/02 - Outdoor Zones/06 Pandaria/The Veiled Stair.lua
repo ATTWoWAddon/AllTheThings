@@ -1,3 +1,23 @@
+-- Descriptions used by this file.
+local LOCATED_ON_A_BARREL_ON_THE_SECOND_FLOOR_DESCRIPTION = createLocalizationString({
+	readable = "Located on a barrel on the second floor of the inn",
+	constant = "LOCATED_ON_A_BARREL_ON_THE_SECOND_FLOOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located on a barrel on the second floor of the inn",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于旅店二楼的一个木桶上",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -103,7 +123,7 @@ maproot(PANDARIA, THE_VEILED_STAIR, {
 			o(214325, {	-- Forgotten Lockbox
 				questID = 31867,	-- Forgotten Lockbox
 				coord = { 54.66, 71.67, THE_VEILED_STAIR },
-				description = "Located on a barrel on the second floor of the inn",
+				description = LOCATED_ON_A_BARREL_ON_THE_SECOND_FLOOR_DESCRIPTION,
 			}),
 			o(213845, {	-- The Hammer of Folly
 				questID = 31428,

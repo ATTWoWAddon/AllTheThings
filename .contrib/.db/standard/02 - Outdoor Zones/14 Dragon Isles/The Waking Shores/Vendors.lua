@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local USE_IT_WHILE_RIDING_THE_TAME_MAGMAMMOTH_DESCRIPTION = createLocalizationString({
+	readable = "Use it while riding the Tame Magmammoth @ 33.3, 72.2",
+	constant = "USE_IT_WHILE_RIDING_THE_TAME_MAGMAMMOTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use it while riding the Tame Magmammoth @ 33.3, 72.2",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在33.3, 72.2处骑乘驯服的熔岩猛犸时使用它。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -106,7 +126,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					}),
 					i(194890),	-- GG-117 Micro-Jetpack
 					i(201837, {	-- Magmammoth Harness
-						description = "Use it while riding the Tame Magmammoth @ 33.3, 72.2",
+						description = USE_IT_WHILE_RIDING_THE_TAME_MAGMAMMOTH_DESCRIPTION,
 						coord = { 33.3, 72.2, THE_WAKING_SHORES },
 						cr = 198150,	-- Tame Magmammoth
 						cost = {

@@ -2,6 +2,224 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_SPAWNS_WHILE_IT_IS_SNOWING_WEATHER_IN_DESCRIPTION = createLocalizationString({
+	readable = "Only spawns while it is snowing. Weather in this area seems to be character specific.",
+	constant = "ONLY_SPAWNS_WHILE_IT_IS_SNOWING_WEATHER_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only spawns while it is snowing. Weather in this area seems to be character specific.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在下雪时刷新。此区域的天气似乎是因角色而异的。",
+		-- TODO: tw = "",
+	},
+});
+local REWARD_FROM_THE_FOLLOWING_DAILY_QUESTS_BACK_TO_DESCRIPTION = createLocalizationString({
+	readable = "Reward from the following daily quests: Back to the Pit, Defending Your Title, Maintain...",
+	constant = "REWARD_FROM_THE_FOLLOWING_DAILY_QUESTS_BACK_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Reward from the following daily quests: Back to the Pit, Defending Your Title, Maintaining Discipline, and The Aberrations Must Die. \n\nOne of the quests is offered at random each day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以下每日任务的奖励：回到坑里去、捍卫头衔、维持纪律、必须消灭畸变怪。\n\n每天会随机提供其中一个任务。",
+		-- TODO: tw = "",
+	},
+});
+local USE_BRANNS_COMMUNICATOR_TO_PICK_THIS_QUEST_UP_DESCRIPTION = createLocalizationString({
+	readable = "Use Brann's Communicator to pick this quest up.",
+	constant = "USE_BRANNS_COMMUNICATOR_TO_PICK_THIS_QUEST_UP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Brann's Communicator to pick this quest up.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用布莱恩的通讯器来接下此任务。",
+		-- TODO: tw = "",
+	},
+});
+local DESPITE_WHAT_THE_ITEM_TEXT_SAYS_THIS_CAN_DESCRIPTION = createLocalizationString({
+	readable = "Despite what the item text says, this can only be used on Databanks on Terrace of the M...",
+	constant = "DESPITE_WHAT_THE_ITEM_TEXT_SAYS_THIS_CAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Despite what the item text says, this can only be used on Databanks on Terrace of the Makers, downstairs from The Inventor's Library.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不管物品说明怎么写，这件物品只能用于造物者平台上的数据库，位置在发明者图书馆的楼下。",
+		-- TODO: tw = "",
+	},
+});
+local TO_PROGRESS_THROUGH_THIS_QUEST_PICK_UP_THE_DESCRIPTION = createLocalizationString({
+	readable = "To progress through this quest, pick up the quest 'You Can't Miss Him' from King Jokkum.",
+	constant = "TO_PROGRESS_THROUGH_THIS_QUEST_PICK_UP_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To progress through this quest, pick up the quest 'You Can't Miss Him' from King Jokkum.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要推进此任务，请从约库姆国王处接取任务《绝不会错过他》。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_PICK_UP_THIS_QUEST_FROM_ANY_DESCRIPTION = createLocalizationString({
+	readable = "You can pick up this quest from any of the Injured Goblin Miners inside the mine.",
+	constant = "YOU_CAN_PICK_UP_THIS_QUEST_FROM_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can pick up this quest from any of the Injured Goblin Miners inside the mine.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以从矿洞内任何一名受伤的地精矿工处接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUESTLINE_IS_REQUIRED_TO_PROGRESS_ON_THE_DESCRIPTION = createLocalizationString({
+	readable = "This questline is required to progress on the 'Forging the Alliance' quest.",
+	constant = "THIS_QUESTLINE_IS_REQUIRED_TO_PROGRESS_ON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This questline is required to progress on the 'Forging the Alliance' quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这条任务线是推进《铸就联盟》任务所必需的。",
+		-- TODO: tw = "",
+	},
+});
+local IN_NORSE_MYTHOLOGY_THE_ASPECTS_OF_THE_SUN_DESCRIPTION = createLocalizationString({
+	readable = "In Norse mythology, the aspects of the sun and moon are pursued through the sky by two...",
+	constant = "IN_NORSE_MYTHOLOGY_THE_ASPECTS_OF_THE_SUN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In Norse mythology, the aspects of the sun and moon are pursued through the sky by two wolves. Skoll is the wolf that pursues the sun and, at the onset of Ragnarok, will finally catch and devour it.\n\nSkoll's brother, Hati, will do the same to the moon.\n\nThis is a very much sought after Hunter Pet, so instead of killing this rare for the BoE, buy the BoE off the AH.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在北欧神话中，太阳与月亮的化身被两只巨狼追逐着穿越天空。斯库尔是追逐太阳的狼，诸神黄昏到来时，它终将追上并吞噬太阳。\n\n斯库尔的兄弟哈提则会对月亮做同样的事。\n\n这是非常抢手的猎人宠物，所以与其为了那件装备绑定的物品去杀这只稀有精英，不如直接在拍卖行购买。",
+		-- TODO: tw = "",
+	},
+});
+local THEY_CALL_IT_A_TIME_LOST_PROTO_DRAKE_DESCRIPTION = createLocalizationString({
+	readable = "They call it a time-lost proto drake because you've lost so much time looking for it. S...",
+	constant = "THEY_CALL_IT_A_TIME_LOST_PROTO_DRAKE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "They call it a time-lost proto drake because you've lost so much time looking for it. Shares respawn with |cFFFFD700Vyragosa|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "人们叫它迷失始祖幼龙，是因为你为了找它浪费了太多时间。它与|cFFFFD700维拉苟萨|r共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local FLIES_ALL_AROUND_THE_ZONE_IN_LARGE_CIRCULAR_DESCRIPTION = createLocalizationString({
+	readable = "Flies all around the zone in large circular patterns based on the spawn point. Shares r...",
+	constant = "FLIES_ALL_AROUND_THE_ZONE_IN_LARGE_CIRCULAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Flies all around the zone in large circular patterns based on the spawn point. Shares respawn with |cFFFFD700Time-Lost Proto-Drake|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以刷新点为中心，在区域各处沿巨大的环形路线飞行。与|cFFFFD700迷失始祖幼龙|r共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local EVERFROST_CHIP_SPAWNS_CAN_BE_HARD_TO_FIND_DESCRIPTION = createLocalizationString({
+	readable = "Everfrost Chip spawns can be hard to find due to their scarcity. They can spawn anywher...",
+	constant = "EVERFROST_CHIP_SPAWNS_CAN_BE_HARD_TO_FIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Everfrost Chip spawns can be hard to find due to their scarcity. They can spawn anywhere between Brunnhildar Village and Thunderfall.\n\nAlthough you can open these while being hated with The Sons of Hodir, you will NOT get any Everfrost Chips!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "永冻碎片的刷新点因为稀少而很难找到。它们可能刷新在布伦希尔达村与雷落之间的任何地方。\n\n尽管你在与霍迪尔之子处于仇恨状态时也能打开它们，但你不会得到任何永冻碎片！",
+		-- TODO: tw = "",
+	},
+});
+local THE_GIANTS_THAT_DROP_THIS_SPAWN_ON_AND_DESCRIPTION = createLocalizationString({
+	readable = "The giants that drop this spawn on and around the ice patch east of Dun Niffelem.",
+	constant = "THE_GIANTS_THAT_DROP_THIS_SPAWN_ON_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The giants that drop this spawn on and around the ice patch east of Dun Niffelem.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落此物品的巨人会在丹尼芬雷以东的冰面及其周围刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForSonsOfHodir = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < 0 then
@@ -234,7 +452,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}},
 				groups = {
 					pet(558, {	-- Arctic Fox Kit (PET!)
-						description = "Only spawns while it is snowing. Weather in this area seems to be character specific.",
+						description = ONLY_SPAWNS_WHILE_IT_IS_SNOWING_WEATHER_IN_DESCRIPTION,
 					}),
 				},
 			}),
@@ -503,7 +721,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}),
 
 				i(44751, {	-- Hyldnir Spoils
-					description = "Reward from the following daily quests: Back to the Pit, Defending Your Title, Maintaining Discipline, and The Aberrations Must Die. \n\nOne of the quests is offered at random each day.",
+					description = REWARD_FROM_THE_FOLLOWING_DAILY_QUESTS_BACK_TO_DESCRIPTION,
 					coord = { 50.8, 65.6, THE_STORM_PEAKS },
 					groups = {
 						i(43962),	-- White Polar Bear (MOUNT!)
@@ -613,7 +831,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12871, {	-- Aid from the Explorers' League
-					description = "Use Brann's Communicator to pick this quest up.",
+					description = USE_BRANNS_COMMUNICATOR_TO_PICK_THIS_QUEST_UP_DESCRIPTION,
 					sourceQuest = 12872,	-- Norgannon's Shell
 					qg = 29579,	-- Brann Bronzebeard
 					races = ALLIANCE_ONLY,
@@ -846,7 +1064,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12860, {	-- Data Mining (A)
-					description = "Use Brann's Communicator to pick this quest up.",
+					description = USE_BRANNS_COMMUNICATOR_TO_PICK_THIS_QUEST_UP_DESCRIPTION,
 					sourceQuest = 12858,	-- Pieces to the Puzzle
 					qg = 29579,	-- Brann Bronzebeard
 					races = ALLIANCE_ONLY,
@@ -855,12 +1073,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							provider = { "i", 41179 },	-- The Inventor's Disk
 						}),
 						i(41179, {	-- The Inventor's Disk
-							description = "Despite what the item text says, this can only be used on Databanks on Terrace of the Makers, downstairs from The Inventor's Library.",
+							description = DESPITE_WHAT_THE_ITEM_TEXT_SAYS_THIS_CAN_DESCRIPTION,
 						}),
 					},
 				}),
 				q(12927, {	-- Data Mining (H)
-					description = "Use Brann's Communicator to pick this quest up.",
+					description = USE_BRANNS_COMMUNICATOR_TO_PICK_THIS_QUEST_UP_DESCRIPTION,
 					sourceQuest = 12926,	-- Pieces of the Puzzle
 					qg = 29579,	-- Brann Bronzebeard
 					races = HORDE_ONLY,
@@ -1091,7 +1309,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12924, {	-- Forging an Alliance
-					description = "To progress through this quest, pick up the quest 'You Can't Miss Him' from King Jokkum.",
+					description = TO_PROGRESS_THROUGH_THIS_QUEST_PICK_UP_THE_DESCRIPTION,
 					sourceQuests = {
 						12956,	-- A Spark of Hope
 						12915,	-- Mending Fences
@@ -1133,7 +1351,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13285, {	-- Forging the Keystone
-					description = "Use Brann's Communicator to pick this quest up.",
+					description = USE_BRANNS_COMMUNICATOR_TO_PICK_THIS_QUEST_UP_DESCRIPTION,
 					sourceQuest = 13274,	-- The Core's Keeper
 					qg = 29579,	-- Brann Bronzebeard
 					races = HORDE_ONLY,
@@ -1161,7 +1379,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qi = 41260,	-- Norgannon's Core (PQI!)
 				}),
 				q(13273, {	-- Going After the Core
-					description = "Use Brann's Communicator to pick this quest up.",
+					description = USE_BRANNS_COMMUNICATOR_TO_PICK_THIS_QUEST_UP_DESCRIPTION,
 					sourceQuest = 12928,	-- Norgannon's Shell
 					qg = 29579,	-- Brann Bronzebeard
 					races = HORDE_ONLY,
@@ -1527,7 +1745,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12831, {	-- Only Partly Forgotten
-					description = "You can pick up this quest from any of the Injured Goblin Miners inside the mine.",
+					description = YOU_CAN_PICK_UP_THIS_QUEST_FROM_ANY_DESCRIPTION,
 					qg = 29434,	-- Injured Goblin Miner
 					coords = {	-- Can be picked up from the same NPC in multiple locations
 						{ 41.4, 74.8, THE_STORM_PEAKS },
@@ -1599,7 +1817,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12858, {	-- Pieces to the Puzzle (A)
-					description = "Use Brann's Communicator to pick this quest up.",
+					description = USE_BRANNS_COMMUNICATOR_TO_PICK_THIS_QUEST_UP_DESCRIPTION,
 					sourceQuest = 12855,	-- Sniffing Out the Perpetrator
 					qg = 29579,	-- Brann Bronzebeard
 					races = ALLIANCE_ONLY,
@@ -1894,7 +2112,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13274, {	-- The Core's Keeper
-					description = "Use Brann's Communicator to pick this quest up.",
+					description = USE_BRANNS_COMMUNICATOR_TO_PICK_THIS_QUEST_UP_DESCRIPTION,
 					sourceQuest = 13273,	-- Going After the Core
 					qg = 29579,	-- Brann Bronzebeard
 					races = HORDE_ONLY,
@@ -1976,7 +2194,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12929, {	-- The Earthen of Ulduar
-					description = "Use Brann's Communicator to pick this quest up.",
+					description = USE_BRANNS_COMMUNICATOR_TO_PICK_THIS_QUEST_UP_DESCRIPTION,
 					sourceQuests = {
 						12926,	-- Pieces of the Puzzle
 						12872,	-- Norgannon's Shell (A)
@@ -1987,7 +2205,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isBreadcrumb = true,
 				}),
 				q(12885, {	-- The Exiles of Ulduar
-					description = "Use Brann's Communicator to pick this quest up.",
+					description = USE_BRANNS_COMMUNICATOR_TO_PICK_THIS_QUEST_UP_DESCRIPTION,
 					sourceQuest = 12872,	-- Norgannon's Shell
 					qg = 29579,	-- Brann Bronzebeard
 					races = ALLIANCE_ONLY,
@@ -2089,14 +2307,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13415, {	-- The Library Console (A)
-					description = "Use Brann's Communicator to pick this quest up.",
+					description = USE_BRANNS_COMMUNICATOR_TO_PICK_THIS_QUEST_UP_DESCRIPTION,
 					sourceQuest = 12860,	-- Data Mining
 					qg = 29579,	-- Brann Bronzebeard
 					races = ALLIANCE_ONLY,
 					qi = 41197,	-- The Inventor's Disk (PQI!)
 				}),
 				q(13416, {	-- The Library Console (H)
-					description = "Use Brann's Communicator to pick this quest up.",
+					description = USE_BRANNS_COMMUNICATOR_TO_PICK_THIS_QUEST_UP_DESCRIPTION,
 					sourceQuest = 12927,	-- Data Mining
 					qg = 29579,	-- Brann Bronzebeard
 					races = HORDE_ONLY,
@@ -2408,7 +2626,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					isBreadcrumb = true,
 				}),
 				q(12966, {	-- You Can't Miss Him
-					description = "This questline is required to progress on the 'Forging the Alliance' quest.",
+					description = THIS_QUESTLINE_IS_REQUIRED_TO_PROGRESS_ON_THE_DESCRIPTION,
 					sourceQuest = 12924,	-- Forging an Alliance
 					qg = 30105,	-- King Jokkum
 					coord = { 65.3, 60.1, THE_STORM_PEAKS },
@@ -2444,7 +2662,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				n(35189, {	-- Skoll
-					description = "In Norse mythology, the aspects of the sun and moon are pursued through the sky by two wolves. Skoll is the wolf that pursues the sun and, at the onset of Ragnarok, will finally catch and devour it.\n\nSkoll's brother, Hati, will do the same to the moon.\n\nThis is a very much sought after Hunter Pet, so instead of killing this rare for the BoE, buy the BoE off the AH.",
+					description = IN_NORSE_MYTHOLOGY_THE_ASPECTS_OF_THE_SUN_DESCRIPTION,
 					coords = {
 						{ 27.8, 50.8, THE_STORM_PEAKS },
 						{ 30.2, 64.6, THE_STORM_PEAKS },
@@ -2455,7 +2673,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				n(32491, {	-- Time-Lost Proto-Drake
-					description = "They call it a time-lost proto drake because you've lost so much time looking for it. Shares respawn with |cFFFFD700Vyragosa|r.",
+					description = THEY_CALL_IT_A_TIME_LOST_PROTO_DRAKE_DESCRIPTION,
 					coords = {
 						{ 31.0, 69.0, THE_STORM_PEAKS },	-- Frozen Lake
 						{ 51.0, 70.0, THE_STORM_PEAKS },	-- Brunn Village
@@ -2468,7 +2686,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				n(32630, {	-- Vyragosa
-					description = "Flies all around the zone in large circular patterns based on the spawn point. Shares respawn with |cFFFFD700Time-Lost Proto-Drake|r.",
+					description = FLIES_ALL_AROUND_THE_ZONE_IN_LARGE_CIRCULAR_DESCRIPTION,
 					coords = {
 						{ 31.0, 69.0, THE_STORM_PEAKS },	-- Frozen Lake
 						{ 51.0, 70.0, THE_STORM_PEAKS },	-- Brunn Village
@@ -2486,7 +2704,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						{ 58.2, 62.0, THE_STORM_PEAKS },	-- Valley of Ancient Kings
 						{ 70.4, 59.8, THE_STORM_PEAKS },	-- Frostfield Lake
 					},
-					description = "Everfrost Chip spawns can be hard to find due to their scarcity. They can spawn anywhere between Brunnhildar Village and Thunderfall.\n\nAlthough you can open these while being hated with The Sons of Hodir, you will NOT get any Everfrost Chips!",
+					description = EVERFROST_CHIP_SPAWNS_CAN_BE_HARD_TO_FIND_DESCRIPTION,
 					minReputation = { FACTION_THE_SONS_OF_HODIR, FRIENDLY },	-- Probably? Does only provide grey powder when hated.
 					groups = {
 						i(44724),	-- Everfrost Chip (for repeating quests)
@@ -2671,7 +2889,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					crs = { 29724 },	-- Library Guardian
 				}),
 				i(41556, {	-- Slag Covered Metal
-					description = "The giants that drop this spawn on and around the ice patch east of Dun Niffelem.",
+					description = THE_GIANTS_THAT_DROP_THIS_SPAWN_ON_AND_DESCRIPTION,
 					crs = { 29375 },	-- Stormforged Iron Giant
 				}),
 				i(43573, {	-- Tears of Bitter Anguish

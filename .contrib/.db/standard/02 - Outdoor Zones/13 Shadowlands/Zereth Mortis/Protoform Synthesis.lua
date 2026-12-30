@@ -2,6 +2,368 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRE_DEALIC_UNDERSTANDING_DESCRIPTION = createLocalizationString({
+	readable = "Require Dealic Understanding.",
+	constant = "REQUIRE_DEALIC_UNDERSTANDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Require Dealic Understanding.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要“迪亚利克理解”。",
+		-- TODO: tw = "",
+	},
+});
+local HIDDEN_ATOP_THE_RAMP_DESCRIPTION = createLocalizationString({
+	readable = "Hidden atop the ramp.",
+	constant = "HIDDEN_ATOP_THE_RAMP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Hidden atop the ramp.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "隐藏在坡道顶端。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_TOP_CAGE_DESCRIPTION = createLocalizationString({
+	readable = "Inside the top cage.",
+	constant = "INSIDE_THE_TOP_CAGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the top cage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在最上层的笼子里。",
+		-- TODO: tw = "",
+	},
+});
+local ON_TOP_A_PILLAR_NEED_DOOR_OF_SHADOWS_DESCRIPTION = createLocalizationString({
+	readable = "On top a pillar. Need door of shadows/flying.",
+	constant = "ON_TOP_A_PILLAR_NEED_DOOR_OF_SHADOWS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On top a pillar. Need door of shadows/flying.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在一根柱子的顶部。需要暗影之门或飞行能力。",
+		-- TODO: tw = "",
+	},
+});
+local UNDER_THE_PLATFORM_DESCRIPTION = createLocalizationString({
+	readable = "Under the platform.",
+	constant = "UNDER_THE_PLATFORM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Under the platform.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在平台下方。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_VESPOID_NEST_DESCRIPTION = createLocalizationString({
+	readable = "Inside the vespoid nest.",
+	constant = "INSIDE_THE_VESPOID_NEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the vespoid nest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在蜂巢内。",
+		-- TODO: tw = "",
+	},
+});
+local ON_TOP_OF_THE_BUILD_AND_BEHIND_A_DESCRIPTION = createLocalizationString({
+	readable = "On top of the build and behind a pillar.",
+	constant = "ON_TOP_OF_THE_BUILD_AND_BEHIND_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On top of the build and behind a pillar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在建筑顶部，一根柱子后面。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_A_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "Inside a Cave.",
+	constant = "INSIDE_A_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside a Cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在一个洞穴里。",
+		-- TODO: tw = "",
+	},
+});
+local ON_TOP_OF_THE_TREE_CIRCLE_DESCRIPTION = createLocalizationString({
+	readable = "On top of the tree circle.",
+	constant = "ON_TOP_OF_THE_TREE_CIRCLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On top of the tree circle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在树环顶部。",
+		-- TODO: tw = "",
+	},
+});
+local MOUNT_OR_STAND_AT_PRECISELY_BEHIND_THE_CHAIN_DESCRIPTION = createLocalizationString({
+	readable = "Mount or stand at precisely 52.3, 75.3. Behind the chain. Hard to spot.",
+	constant = "MOUNT_OR_STAND_AT_PRECISELY_BEHIND_THE_CHAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Mount or stand at precisely 52.3, 75.3. Behind the chain. Hard to spot.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "骑乘或精确站在52.3, 75.3处。位于锁链后方，很难发现。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_BUILDING_DESCRIPTION = createLocalizationString({
+	readable = "Inside the building.",
+	constant = "INSIDE_THE_BUILDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the building.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在建筑内。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_ONLY_BE_REACHED_WITH_HELP_OF_DESCRIPTION = createLocalizationString({
+	readable = "This can only be reached with help of Warlock/Door of Shadows/Dimensional Translators/F...",
+	constant = "THIS_CAN_ONLY_BE_REACHED_WITH_HELP_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can only be reached with help of Warlock/Door of Shadows/Dimensional Translators/Fiery Brimstone (Toy).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在术士、暗影之门、次元传送器或玩具“炽热硫磺石”的帮助下才能到达这里。",
+		-- TODO: tw = "",
+	},
+});
+local ON_TOP_OF_THE_PILLAR_DESCRIPTION = createLocalizationString({
+	readable = "On top of the pillar.",
+	constant = "ON_TOP_OF_THE_PILLAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On top of the pillar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在柱子顶部。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_LOCARIAN_ESPER_NEXT_TO_THE_RUMBLE_DESCRIPTION = createLocalizationString({
+	readable = "Inside Locarian Esper, next to the rumble.",
+	constant = "INSIDE_LOCARIAN_ESPER_NEXT_TO_THE_RUMBLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside Locarian Esper, next to the rumble.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在洛卡里安·伊斯珀内，碎石堆旁。",
+		-- TODO: tw = "",
+	},
+});
+local ON_ONE_OF_THE_FIRST_LOCUS_PLATFORMS_IN_DESCRIPTION = createLocalizationString({
+	readable = "On one of the first locus platforms in the sand.",
+	constant = "ON_ONE_OF_THE_FIRST_LOCUS_PLATFORMS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On one of the first locus platforms in the sand.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在沙地中最早的几个定位平台之一上。",
+		-- TODO: tw = "",
+	},
+});
+local UNDERWATER_LEFT_TO_ANCIENT_BUFONID_DESCRIPTION = createLocalizationString({
+	readable = "Underwater left to Ancient Bufonid",
+	constant = "UNDERWATER_LEFT_TO_ANCIENT_BUFONID_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Underwater left to Ancient Bufonid",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在水下，位于远古蟾蜍的左侧。",
+		-- TODO: tw = "",
+	},
+});
+local ATOP_THE_ARCH_DESCRIPTION = createLocalizationString({
+	readable = "Atop the arch.",
+	constant = "ATOP_THE_ARCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Atop the arch.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在拱门顶部。",
+		-- TODO: tw = "",
+	},
+});
+local HIDDEN_IN_TREE_LEAVES_ON_BRANCH_WITH_SMALL_DESCRIPTION = createLocalizationString({
+	readable = "Hidden in tree leaves, on branch with small orb above water.",
+	constant = "HIDDEN_IN_TREE_LEAVES_ON_BRANCH_WITH_SMALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Hidden in tree leaves, on branch with small orb above water.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "藏在树叶中，位于水面上方一根长着小球的树枝上。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_UNLOCK_RONDURE_LOCUS_DESCRIPTION = createLocalizationString({
+	readable = "Requires Aealic Understanding and Chapter 6. Unlock Rondure Locus Arrangement at 50.5,...",
+	constant = "REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_UNLOCK_RONDURE_LOCUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Aealic Understanding and Chapter 6.\nUnlock Rondure Locus Arrangement at 50.5, 27.6 (close to Tertius Locus).\nGather 60 Cosmic energy and go to Interior Locus then use Arcae Locus to Rondure Alcove.\n\nHidden behind the top of the door frame near a large orb.\nDisappears when looted by another player recently.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要“艾亚利克理解”和第6章。\n在50.5, 27.6处解锁圆形定位阵列（靠近特尔提乌斯定位点）。\n收集60点宇宙能量，前往内部定位点，然后使用阿尔凯定位点前往圆形壁龛。\n\n藏在一颗大球附近的门框顶部后面。\n若最近被其他玩家拾取，则会消失。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_SOPRANIAN_UNDERSTANDING_AND_CHAPTER_UNLOCK_CAMBER_LOCUS_DESCRIPTION = createLocalizationString({
+	readable = "Requires Sopranian Understanding and Chapter 6. Unlock Camber Locus Arrangement at 47.7...",
+	constant = "REQUIRES_SOPRANIAN_UNDERSTANDING_AND_CHAPTER_UNLOCK_CAMBER_LOCUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Sopranian Understanding and Chapter 6.\nUnlock Camber Locus Arrangement at 47.7 34.5, on the back side of the Vessel's room (accessible from flying or via the Ultimus Locus).\nGather 60 Cosmic energy and go to Interior Locus then use Arcae Locus to Camber Alcove.\n\nSuccefully completing this minigame will reward a schematic.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要“索普拉尼亚理解”和第6章。\n在47.7 34.5处解锁弧面定位阵列，位于容器房间的背面（可飞行抵达，或经由乌尔蒂姆斯定位点前往）。\n收集60点宇宙能量，前往内部定位点，然后使用阿尔凯定位点前往弧面壁龛。\n\n成功完成这个小游戏将奖励一张结构图。",
+		-- TODO: tw = "",
+	},
+});
+
 local GENESIS = 188957;
 local AMBYSTAN_LATTICE = 187634;
 local AURELID_LATTICE = 187636;
@@ -34,7 +396,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 			n(QUESTS, {
 				-- Unlock Pet Forge Available with Dealic Understanding
 				q(65419, {	-- Protoform Synthesis
-					description = "Require Dealic Understanding.",
+					description = REQUIRE_DEALIC_UNDERSTANDING_DESCRIPTION,
 					provider = { "n", 181059 },	-- Pocopoc
 					groups = {
 						objective(2, {	-- 0/1 Enter the Synthesis Forge chamber
@@ -59,7 +421,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				-- Unlock Mount Forge Available with Sopranian Understanding
 				q(64829, {	-- Finding Tahli
-					description = "Requires Sorpranian Understanding.",
+					description = [[~L.REQUIRES_SORPRANIAN_UNDERSTANDING_DESCRIPTION]],
 					provider = { "n", 180630 },	-- Elder Amir
 					coord = { 61.4, 51.5, ZERETH_MORTIS },
 				}),
@@ -482,63 +844,63 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 			}),
 			n(TREASURES, {
 				o(375391, {	-- Protoform Schematic
-					description = "Hidden atop the ramp.",
+					description = HIDDEN_ATOP_THE_RAMP_DESCRIPTION,
 					coord = { 48.93, 40.47, 2029 },
 					groups = {
 						i(189473),	-- Schematic: Bronzewing Vespoid
 					},
 				}),
 				o(375388, {	-- Protoform Schematic
-					description = "Inside the top cage.",
+					description = INSIDE_THE_TOP_CAGE_DESCRIPTION,
 					coord = { 64.2, 35.6, ZERETH_MORTIS },
 					groups = {
 						i(189477),	-- Schematic: Darkened Vombata
 					},
 				}),
 				o(375393, {	-- Protoform Schematic
-					description = "On top a pillar. Need door of shadows/flying.",
+					description = ON_TOP_A_PILLAR_NEED_DOOR_OF_SHADOWS_DESCRIPTION,
 					coord = { 62.0, 43.5, ZERETH_MORTIS },
 					groups = {
 						i(189458),	-- Schematic: Desertwing Hunter
 					},
 				}),
 				o(375748, {	-- Protoform Schematic
-					description = "Under the platform.",
+					description = UNDER_THE_PLATFORM_DESCRIPTION,
 					coord = { 61.2, 42.6, ZERETH_MORTIS },
 					groups = {
 						i(189434),	-- Schematic: Fierce Scarabid
 					},
 				}),
 				o(375389, {	-- Protoform Schematic
-					description = "Inside the vespoid nest.",
+					description = INSIDE_THE_VESPOID_NEST_DESCRIPTION,
 					coord = { 62.0, 43.5, ZERETH_MORTIS },
 					groups = {
 						i(189475),	-- Schematic: Forged Spiteflyer
 					},
 				}),
 				o(375694, {	-- Protoform Schematic
-					description = "On top of the build and behind a pillar.",
+					description = ON_TOP_OF_THE_BUILD_AND_BEHIND_A_DESCRIPTION,
 					coord = { 31.5, 50.3, ZERETH_MORTIS },
 					groups = {
 						i(189465),	-- Schematic: Genesis Crawler
 					},
 				}),
 				o(375900, {	-- Protoform Schematic
-					description = "Inside a Cave.",
+					description = INSIDE_A_CAVE_DESCRIPTION,
 					coord = { 53.8, 72.5, ZERETH_MORTIS },
 					groups = {
 						i(189435),	-- Schematic: Multichicken
 					},
 				}),
 				o(375383, {	-- Protoform Schematic
-					description = "On top of the tree circle.",
+					description = ON_TOP_OF_THE_TREE_CIRCLE_DESCRIPTION,
 					coord = { 58.3, 74.3, ZERETH_MORTIS },
 					groups = {
 						i(189444),	-- Schematic: Leaping Leporid
 					},
 				}),
 				o(375498, {	-- Protoform Schematic
-					description = "Mount or stand at precisely 52.3, 75.3. Behind the chain. Hard to spot.",
+					description = MOUNT_OR_STAND_AT_PRECISELY_BEHIND_THE_CHAIN_DESCRIPTION,
 					coord = { 52.3, 75.4, ZERETH_MORTIS },
 					groups = {
 						i(189442),	-- Schematic: Prototickles
@@ -551,14 +913,14 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					},
 				}),
 				o(375371, {	-- Protoform Schematic
-					description = "Inside the building.",
+					description = INSIDE_THE_BUILDING_DESCRIPTION,
 					coord = { 67.4, 40.2, ZERETH_MORTIS },
 					groups = {
 						i(189460),	-- Schematic: Raptora Swooper
 					},
 				}),
 				o(375486, {	-- Protoform Schematic
-					description = "This can only be reached with help of Warlock/Door of Shadows/Dimensional Translators/Fiery Brimstone (Toy).",
+					description = THIS_CAN_ONLY_BE_REACHED_WITH_HELP_OF_DESCRIPTION,
 					coord = { 57.9, 78.0, ZERETH_MORTIS },
 					groups = {
 						i(189446),	-- Schematic: Shelly
@@ -571,63 +933,63 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 					},
 				}),
 				o(375370, {	-- Protoform Schematic
-					description = "Inside the building.",
+					description = INSIDE_THE_BUILDING_DESCRIPTION,
 					coord = { 62.9, 22.0, ZERETH_MORTIS },
 					groups = {
 						i(189466),	-- Schematic: Tarachnid Creeper
 					},
 				}),
 				o(375387, {	-- Protoform Schematic
-					description = "On top of the pillar.",
+					description = ON_TOP_OF_THE_PILLAR_DESCRIPTION,
 					coord = { 67.2, 32.6, ZERETH_MORTIS },
 					groups = {
 						i(189443),	-- Schematic: Terror Jelly
 					},
 				}),
 				o(375693, {	-- Protoform Schematic
-					description = "Inside Locarian Esper, next to the rumble.",
+					description = INSIDE_LOCARIAN_ESPER_NEXT_TO_THE_RUMBLE_DESCRIPTION,
 					coord = { 74.7, 50.5, 2028 },
 					groups = {
 						i(189448),	-- Schematic: Tunneling Vombata
 					},
 				}),
 				o(375390, {	-- Protoform Schematic
-					description = "On one of the first locus platforms in the sand.",
+					description = ON_ONE_OF_THE_FIRST_LOCUS_PLATFORMS_IN_DESCRIPTION,
 					coord = { 50.3, 27.1, ZERETH_MORTIS },
 					groups = {
 						i(189472),	-- Schematic: Vespoid Flutterer
 					},
 				}),
 				o(375479, {	-- Protoform Schematic
-					description = "Underwater left to Ancient Bufonid",
+					description = UNDERWATER_LEFT_TO_ANCIENT_BUFONID_DESCRIPTION,
 					coord = { 78.1, 53.1, ZERETH_MORTIS },
 					groups = {
 						i(189418),	-- Schematic: Ambystan Darter
 					},
 				}),
 				o(375981, {	-- Protoform Schematic
-					description = "Atop the arch.",
+					description = ATOP_THE_ARCH_DESCRIPTION,
 					coord = { 47.7, 9.6, ZERETH_MORTIS },
 					groups = {
 						i(189464),	-- Schematic: Scarlet Helicid
 					},
 				}),
 				o(375502, {	-- Protoform Schematic
-					description = "Hidden in tree leaves, on branch with small orb above water.",
+					description = HIDDEN_IN_TREE_LEAVES_ON_BRANCH_WITH_SMALL_DESCRIPTION,
 					coord = { 28.1, 50.0, ZERETH_MORTIS },
 					groups = {
 						i(189445),	-- Schematic: Microlicid
 					},
 				}),
 				o(375270, {	-- Protoform Schematic
-					description = "Requires Aealic Understanding and Chapter 6.\nUnlock Rondure Locus Arrangement at 50.5, 27.6 (close to Tertius Locus).\nGather 60 Cosmic energy and go to Interior Locus then use Arcae Locus to Rondure Alcove.\n\nHidden behind the top of the door frame near a large orb.\nDisappears when looted by another player recently.",
+					description = REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_UNLOCK_RONDURE_LOCUS_DESCRIPTION,
 					coord = { 42.8, 40.6, 2029 },
 					groups = {
 						i(189440),	-- Schematic: Omnipotential Core
 					},
 				}),
 				o(375746, {	-- Protoform Schematic
-					description = "Requires Sopranian Understanding and Chapter 6.\nUnlock Camber Locus Arrangement at 47.7 34.5, on the back side of the Vessel's room (accessible from flying or via the Ultimus Locus).\nGather 60 Cosmic energy and go to Interior Locus then use Arcae Locus to Camber Alcove.\n\nSuccefully completing this minigame will reward a schematic.",
+					description = REQUIRES_SOPRANIAN_UNDERSTANDING_AND_CHAPTER_UNLOCK_CAMBER_LOCUS_DESCRIPTION,
 					coord = { 49.0, 73.1, 2029 },
 					questID = 65651,
 					groups = {

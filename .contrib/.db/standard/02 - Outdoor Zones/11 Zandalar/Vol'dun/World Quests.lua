@@ -226,7 +226,7 @@ maproot(ZANDALAR, VOLDUN, {
 				}),
 				n(134643, {	-- Brgl-Lrgl the Basher
 					questID = 50663,
-					description = "This rare is only up when its associated world quest is active.",
+					description = [[~L.THIS_RARE_IS_ONLY_UP_WHEN_ITS_ASSOCIATED_DESCRIPTION]],
 					coord = { 29.78, 46.47, VOLDUN },
 					repeatable = true,
 					groups = {
@@ -413,7 +413,7 @@ maproot(ZANDALAR, VOLDUN, {
 				}),
 				n(136323, {	-- Fangcaller Xorreth
 					questID = 51065,
-					description = "This rare is only up when its associated world quest is active.",
+					description = [[~L.THIS_RARE_IS_ONLY_UP_WHEN_ITS_ASSOCIATED_DESCRIPTION]],
 					coord = { 53.60, 35.01, VOLDUN },
 					groups = {
 						i(162612),	-- Cobra Priest's Headdress
@@ -463,7 +463,7 @@ maproot(ZANDALAR, VOLDUN, {
 				}),
 				n(129027, {	-- Golanar
 					questID = 50362,
-					description = "This rare is only up when its associated world quest is active.",
+					description = [[~L.THIS_RARE_IS_ONLY_UP_WHEN_ITS_ASSOCIATED_DESCRIPTION]],
 					coords = {
 						{ 57.6, 6.40, VOLDUN },
 						{ 59.6, 8.80, VOLDUN },
@@ -637,7 +637,7 @@ maproot(ZANDALAR, VOLDUN, {
 				}),
 				n(134694, {	-- Mor'fani the Exile
 					questID = 50666,
-					description = "This rare is only up when its associated world quest is active.",
+					description = [[~L.THIS_RARE_IS_ONLY_UP_WHEN_ITS_ASSOCIATED_DESCRIPTION]],
 					coord = { 37.41, 88.71, VOLDUN },
 					repeatable = true,
 					groups = {

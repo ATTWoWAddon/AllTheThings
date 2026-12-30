@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_QUEST_COMPLETION_MARKER_IS_PLACED_WRONG_GO_DESCRIPTION = createLocalizationString({
+	readable = "The quest completion marker is placed wrong, go to the crossroad just outside of Darnas...",
+	constant = "THE_QUEST_COMPLETION_MARKER_IS_PLACED_WRONG_GO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The quest completion marker is placed wrong, go to the crossroad just outside of Darnassus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任务完成标记放置有误，请前往达纳苏斯城门外的十字路口。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_BECOMES_AVAILABLE_AT_CLASSIC_ALCHEMY_SKILL_DESCRIPTION = createLocalizationString({
+	readable = "This quest becomes available at Classic Alchemy skill level 20 when the character level...",
+	constant = "THIS_QUEST_BECOMES_AVAILABLE_AT_CLASSIC_ALCHEMY_SKILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest becomes available at Classic Alchemy skill level 20 when the character level requirement is met.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当角色等级满足要求且经典旧世炼金术技能达到20点时，此任务即可接取。",
+		-- TODO: tw = "",
+	},
+});
+local THE_QUEST_COMPLETION_MARKER_AND_POSITION_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "The quest completion marker and position of the quest giver depends on the quests you h...",
+	constant = "THE_QUEST_COMPLETION_MARKER_AND_POSITION_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The quest completion marker and position of the quest giver depends on the quests you have accepted.\n\nIf you DO NOT have |cff4a54e8Teldrassil: The Burden of the Kaldorei|r in your Quest Log, Corithras Moonrage will be at Dolanaar.\nIf you DO HAVE it accepted, along with this quest, he will be at the Crossroads in front of the entrance to Darnassus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任务完成标记和任务给予者的位置取决于你已经接受的任务。\n\n如果你的任务日志中没有|cff4a54e8泰达希尔：卡多雷的重担|r，科瑞萨斯·月怒会在多兰纳尔。\n如果你已接受该任务以及此任务，他会在达纳苏斯入口前的十字路口。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_INCORRECTLY_MARKED_AS_A_WEEKLY_DESCRIPTION = createLocalizationString({
+	readable = "This quest is incorrectly marked as a weekly by Blizzard up until Legion. Complete it o...",
+	constant = "THIS_QUEST_IS_INCORRECTLY_MARKED_AS_A_WEEKLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is incorrectly marked as a weekly by Blizzard up until Legion. Complete it on a Night Elf character to prevent it from reappearing in ATT.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "直到军团再临版本，暴雪一直错误地将此任务标记为周常。用暗夜精灵角色完成它，可防止它在ATT中再次出现。",
+		-- TODO: tw = "",
+	},
+});
+local GIVE_THE_SHIMMERING_FROND_TO_DENALAN_AT_THE_DESCRIPTION = createLocalizationString({
+	readable = "Give the Shimmering Frond to Denalan at the east end of Lake Al'Ameth (59.9, 59.8) to e...",
+	constant = "GIVE_THE_SHIMMERING_FROND_TO_DENALAN_AT_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Give the Shimmering Frond to Denalan at the east end of Lake Al'Ameth (59.9, 59.8) to ensure you get the next quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把闪光的蕨叶交给奥拉密斯湖东端（59.9, 59.8）的德纳兰，以确保你能接到下一个任务。",
+		-- TODO: tw = "",
+	},
+});
+local A_BUG_PREVENTS_THE_SPAWN_OF_SPROUTED_FROND_DESCRIPTION = createLocalizationString({
+	readable = "A bug prevents the spawn of Sprouted Frond if completed at a wrong NPC. After picking u...",
+	constant = "A_BUG_PREVENTS_THE_SPAWN_OF_SPROUTED_FROND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "A bug prevents the spawn of Sprouted Frond if completed at a wrong NPC.\nAfter picking up the quest, |cff4a54e8The Shimmering Frond|r, DO NOT turn in the quest to Denalan at the Wellspring Hovel, but to the Denalan at the east end of Lake Al'Ameth (59.9, 59.8). Denalan at the Wellsping Hovel will not spawn the Sprouted Frond after completing the quest and you will be unable to get the next quest.\nThe Denalan at the east end of Lake Al'Ameth WILL spawn the Sprouted Frond and you can pick up the next quest |cff4a54e8The Shimmering Frond|r.\n\nIf, like me, you turned it in to Denalan at the Wellspring Hovel, just travel to the one at the lake and log out. Go onto another character who has not done the quest yet, turn it in there and log out. The plants should spawn and give you enough time to re-log back to your previous character and do the quest.\n\n- Crieve",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果交错了非玩家角色，一个程序错误会导致发芽的蕨叶无法刷新。\n接到任务|cff4a54e8闪光的蕨叶|r后，千万不要把任务交给涌泉小屋的德纳兰，而要交给奥拉密斯湖东端（59.9, 59.8）的德纳兰。交给涌泉小屋的德纳兰后，完成任务也不会刷出发芽的蕨叶，你将无法接到下一个任务。\n交给奥拉密斯湖东端的德纳兰则会刷出发芽的蕨叶，你就可以接到下一个任务|cff4a54e8闪光的蕨叶|r。\n\n如果你和我一样已经交给了涌泉小屋的德纳兰，只需前往湖边的那个德纳兰处并登出。换一个还没做过该任务的角色，在那里交任务然后登出。植物应该会刷新出来，给你足够的时间重新登录回之前的角色完成任务。\n\n——克里夫",
+		-- TODO: tw = "",
+	},
+});
+
 local PRIESTESS_OF_THE_MOON_RACES = ALLIANCE_ONLY;
 -- #if BEFORE 7.2.5
 PRIESTESS_OF_THE_MOON_RACES = { NIGHTELF };
@@ -627,7 +737,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 						},
 					}),
 					q(28731, {	-- Teldrassil: Passing Awareness
-						description = "The quest completion marker is placed wrong, go to the crossroad just outside of Darnassus.",
+						description = THE_QUEST_COMPLETION_MARKER_IS_PLACED_WRONG_GO_DESCRIPTION,
 						sourceQuest = 28730,	-- Precious Waters
 						qg = 3514,	-- Tenaron Stormgrip
 						qi = 5186,	-- Partially Filled Vessel
@@ -1138,11 +1248,10 @@ maproot(KALIMDOR, TELDRASSIL, {
 				lvl = 10,
 			}),
 			q(1581, {	-- Elixirs for the Bladeleafs
-				description =
 					-- #if BEFORE 8.0.1
-					"This quest becomes available at Alchemy skill level 20 when the character level requirement is met.",
+					description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_AT_ALCHEMY_SKILL_LEVEL_DESCRIPTION]],
 					-- #else
-					"This quest becomes available at Classic Alchemy skill level 20 when the character level requirement is met.",
+					description = THIS_QUEST_BECOMES_AVAILABLE_AT_CLASSIC_ALCHEMY_SKILL_DESCRIPTION,
 					-- #endif
 				qg = 2083,	-- Syral Bladeleaf
 				coords = {
@@ -1187,7 +1296,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 							{ "i",  10819 },	-- Wildkin Feather
 							{ "o", 153239 },	-- Wildkin Feather
 						},
-						description = "Scattered on the ground around the Hinterlands.",
+						description = [[~L.SCATTERED_ON_THE_GROUND_AROUND_THE_HINTERLANDS_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1303,7 +1412,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 					}),
 					i(5618, {	-- Scout's Cloak
 						-- #if ANYCLASSIC
-						description = "This gets completely removed. To be safe, keep this in your bank on an alt forever.",
+						description = [[~L.THIS_GETS_COMPLETELY_REMOVED_TO_BE_SAFE_KEEP_DESCRIPTION]],
 						-- #endif
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -1611,7 +1720,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 				},
 			}),
 			q(929, {	-- Teldrassil: The Refusal of the Aspects [CATA+] / Crown of the Earth (3/6)
-				description = "The quest completion marker and position of the quest giver depends on the quests you have accepted.\n\nIf you DO NOT have |cff4a54e8Teldrassil: The Burden of the Kaldorei|r in your Quest Log, Corithras Moonrage will be at Dolanaar.\nIf you DO HAVE it accepted, along with this quest, he will be at the Crossroads in front of the entrance to Darnassus.",
+				description = THE_QUEST_COMPLETION_MARKER_AND_POSITION_OF_THE_DESCRIPTION,
 				sourceQuest = 28731,	-- Teldrassil: Passing Awareness
 				qg = 3515,	-- Corithras Moonrage
 				coords = {
@@ -1661,7 +1770,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 			q(2438, {	-- The Emerald Dreamcatcher
 				-- #if AFTER CATA
 				-- #if BEFORE LEGION
-				description = "This quest is incorrectly marked as a weekly by Blizzard up until Legion. Complete it on a Night Elf character to prevent it from reappearing in ATT.",
+				description = THIS_QUEST_IS_INCORRECTLY_MARKED_AS_A_WEEKLY_DESCRIPTION,
 				-- #endif
 				-- #endif
 				qg = 3567,	-- Tallonkai Swiftroot
@@ -1719,7 +1828,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 					}),
 					i(5592, {	-- Shackled Girdle
 						-- #if ANYCLASSIC
-						description = "This gets completely removed. To be safe, keep this in your bank forever on a mail user.",
+						description = [[~L.THIS_GETS_COMPLETELY_REMOVED_TO_BE_SAFE_KEEP_9F262_DESCRIPTION]],
 						-- #endif
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -1874,7 +1983,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 					i(9599),	-- Barkmail Leggings
 					i(9603, {	-- Gritroot Staff
 						-- #if ANYCLASSIC
-						description = "This gets completely removed. To be safe, keep this in your bank on an alt forever.",
+						description = [[~L.THIS_GETS_COMPLETELY_REMOVED_TO_BE_SAFE_KEEP_DESCRIPTION]],
 						-- #endif
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -1902,7 +2011,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 			}),
 			q(931, {	-- The Shimmering Frond
 				-- #if AFTER CATA
-				description = "Give the Shimmering Frond to Denalan at the east end of Lake Al'Ameth (59.9, 59.8) to ensure you get the next quest.",
+				description = GIVE_THE_SHIMMERING_FROND_TO_DENALAN_AT_THE_DESCRIPTION,
 				-- #endif
 				provider = { "o", 6752 },	-- Strange Fronded Plant
 				qi = 5190,	-- Shimmering Frond (PQI!)
@@ -1939,7 +2048,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 			}),
 			q(2399, {	-- The Sprouted Fronds
 				-- #if AFTER CATA
-				description = "A bug prevents the spawn of Sprouted Frond if completed at a wrong NPC.\nAfter picking up the quest, |cff4a54e8The Shimmering Frond|r, DO NOT turn in the quest to Denalan at the Wellspring Hovel, but to the Denalan at the east end of Lake Al'Ameth (59.9, 59.8). Denalan at the Wellsping Hovel will not spawn the Sprouted Frond after completing the quest and you will be unable to get the next quest.\nThe Denalan at the east end of Lake Al'Ameth WILL spawn the Sprouted Frond and you can pick up the next quest |cff4a54e8The Shimmering Frond|r.\n\nIf, like me, you turned it in to Denalan at the Wellspring Hovel, just travel to the one at the lake and log out. Go onto another character who has not done the quest yet, turn it in there and log out. The plants should spawn and give you enough time to re-log back to your previous character and do the quest.\n\n- Crieve",
+				description = A_BUG_PREVENTS_THE_SPAWN_OF_SPROUTED_FROND_DESCRIPTION,
 				-- #endif
 				sourceQuest = 931,	-- The Shimmering Frond
 				provider = { "o", 7510 },	-- Sprouted Frond
@@ -2158,13 +2267,13 @@ maproot(KALIMDOR, TELDRASSIL, {
 					}),
 					i(5459, {	-- Defender Axe
 						-- #if ANYCLASSIC
-						description = "This gets completely removed. To be safe, keep this in your bank on an alt forever.",
+						description = [[~L.THIS_GETS_COMPLETELY_REMOVED_TO_BE_SAFE_KEEP_DESCRIPTION]],
 						-- #endif
 						timeline = { REMOVED_4_0_3 },
 					}),
 					i(5587, {	-- Thornroot Club
 						-- #if ANYCLASSIC
-						description = "This gets completely removed. To be safe, keep this in your bank on an alt forever.",
+						description = [[~L.THIS_GETS_COMPLETELY_REMOVED_TO_BE_SAFE_KEEP_DESCRIPTION]],
 						-- #endif
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -2250,7 +2359,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 				},
 				groups = {
 					i(5179, {	-- Moss-twined Heart
-						description = "This is one of the only drops from a rare spawn in the game that start a quest. Good luck!",
+						description = [[~L.THIS_IS_ONE_OF_THE_ONLY_DROPS_FROM_DESCRIPTION]],
 						races = ALLIANCE_ONLY,
 					}),
 				},
@@ -2417,7 +2526,7 @@ maproot(KALIMDOR, TELDRASSIL, {
 root(ROOTS.HiddenQuestTriggers, expansion(EXPANSION.CLASSIC, {
 	q(934, {	-- Crown of the Earth (5/6)
 		-- #if BEFORE CATA
-		description = "This quest gets marked as completed when you complete the quest ' Crown of the Earth (5/6)' (7383).",
+		description = [[~L.THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_DESCRIPTION]],
 		-- #endif
 		timeline = { REMOVED_1_7_0 },
 		races = ALLIANCE_ONLY,

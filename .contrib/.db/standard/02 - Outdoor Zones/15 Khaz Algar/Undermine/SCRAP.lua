@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FREQUENTLY_AROUND_THE_ZONE_A_PILE_OF_SCRAP_DESCRIPTION = createLocalizationString({
+	readable = "Frequently around the zone a pile of scrap will be marked on the map, ready for excavat...",
+	constant = "FREQUENTLY_AROUND_THE_ZONE_A_PILE_OF_SCRAP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Frequently around the zone a pile of scrap will be marked on the map, ready for excavation. Once started, there is a two minute timer to dig up as much as possible, clearing obstacles and dodging projectiles. Renown unlocks new drops and efficiency upgrades, and a rare mob can sometimes spawn at max excavation progress.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域内会经常在地图上标出一堆废料，等待挖掘。开始后有两分钟的倒计时，要尽可能多地挖掘，同时清除障碍并躲避弹射物。提高名望可解锁新的掉落和效率升级，挖掘进度达到最高时有时还会刷新稀有怪物。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_SPAWN_WHEN_PLAYERS_FILL_THE_TRASH_SHOVELED_DESCRIPTION = createLocalizationString({
+	readable = "Can spawn when players fill the 'Trash Shoveled' progress bar to 500 during a S.C.R.A.P...",
+	constant = "CAN_SPAWN_WHEN_PLAYERS_FILL_THE_TRASH_SHOVELED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can spawn when players fill the 'Trash Shoveled' progress bar to 500 during a S.C.R.A.P. Job event in Undermine.\n\nNote: All loot can drop even when the daily flag is saved.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在安德麦的 S.C.R.A.P. 工作事件期间，当玩家将“垃圾已铲除”进度条填满至 500 时可能刷新。\n\n注意：即使每日标记已保存，所有战利品仍可掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_RANDOMLY_DROP_WHILE_SCRAPING_DESCRIPTION = createLocalizationString({
+	readable = "Can randomly drop while scraping.",
+	constant = "CAN_RANDOMLY_DROP_WHILE_SCRAPING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can randomly drop while scraping.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "清理废料时有几率随机掉落。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_THE_SCRAPPY_S_C_R_A_P_DESCRIPTION = createLocalizationString({
+	readable = "Requires the 'Scrappy S.C.R.A.P.per III' perk unlocked by reaching Renown 11 with The C...",
+	constant = "REQUIRES_THE_SCRAPPY_S_C_R_A_P_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires the 'Scrappy S.C.R.A.P.per III' perk unlocked by reaching Renown 11 with The Cartels of Undermine.\n\nThen you have a chance to loot them from the progress-based reward containers that will appear for participating players when the 2-minute timer of their actual S.C.R.A.P. job ends.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要与安德麦财阀的名望达到 11，解锁“干练的 S.C.R.A.P. 清理工 III”特权。\n\n之后，当参与者的实际 S.C.R.A.P. 工作的 2 分钟计时结束时，会出现基于进度的奖励容器，你有几率从中拾取这些物品。",
+		-- TODO: tw = "",
+	},
+});
+
 SCRAP = createHeader({
 	readable = "S.C.R.A.P.",
 	constant = "SCRAP",
@@ -26,7 +100,7 @@ end
 
 maproot(KHAZ_ALGAR, UNDERMINE, {
 	n(SCRAP, {
-		description = "Frequently around the zone a pile of scrap will be marked on the map, ready for excavation. Once started, there is a two minute timer to dig up as much as possible, clearing obstacles and dodging projectiles. Renown unlocks new drops and efficiency upgrades, and a rare mob can sometimes spawn at max excavation progress.",
+		description = FREQUENTLY_AROUND_THE_ZONE_A_PILE_OF_SCRAP_DESCRIPTION,
 		groups = {
 			FromSCRAP(n(ACHIEVEMENTS, {
 				ach(41590),	-- No Littering
@@ -144,7 +218,7 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 			}),
 			FromSCRAP(n(RARES, {
 				n(234621, {	-- Gallagio Garbage <Luxury Trash>
-					description = "Can spawn when players fill the 'Trash Shoveled' progress bar to 500 during a S.C.R.A.P. Job event in Undermine.\n\nNote: All loot can drop even when the daily flag is saved.",
+					description = CAN_SPAWN_WHEN_PLAYERS_FILL_THE_TRASH_SHOVELED_DESCRIPTION,
 					questID = 87007,
 					isDaily = true,
 					groups = {
@@ -173,19 +247,19 @@ maproot(KHAZ_ALGAR, UNDERMINE, {
 				}),
 				--
 				i(236161, {	-- Broiler Supreme 300 (COSMETIC!)
-					description = "Can randomly drop while scraping.",
+					description = CAN_RANDOMLY_DROP_WHILE_SCRAPING_DESCRIPTION,
 				}),
 				i(236181, {	-- Center-Stage Remover (COSMETIC!)
-					description = "Can randomly drop while scraping.",
+					description = CAN_RANDOMLY_DROP_WHILE_SCRAPING_DESCRIPTION,
 				}),
 				i(236178, {	-- Gammy's Hand-Me-Down Bow (COSMETIC!)
-					description = "Can randomly drop while scraping.",
+					description = CAN_RANDOMLY_DROP_WHILE_SCRAPING_DESCRIPTION,
 				}),
 				i(236191, {	-- Mechanic's Best Motivator (COSMETIC!)
-					description = "Can randomly drop while scraping.",
+					description = CAN_RANDOMLY_DROP_WHILE_SCRAPING_DESCRIPTION,
 				}),
 				i(233246, {	-- Gunk-Covered Thingy
-					description = "Requires the 'Scrappy S.C.R.A.P.per III' perk unlocked by reaching Renown 11 with The Cartels of Undermine.\n\nThen you have a chance to loot them from the progress-based reward containers that will appear for participating players when the 2-minute timer of their actual S.C.R.A.P. job ends.",
+					description = REQUIRES_THE_SCRAPPY_S_C_R_A_P_DESCRIPTION,
 					minReputation = { FACTION_CARTELS_OF_UNDERMINE, 11 },
 				}),
 			})),

@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_AROUND_THE_CENTRAL_BASIN_DESCRIPTION = createLocalizationString({
+	readable = "Found around the central basin.",
+	constant = "FOUND_AROUND_THE_CENTRAL_BASIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found around the central basin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在中央盆地周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_ALL_AROUND_THE_SAVAGE_THICKET_BUT_THEY_DESCRIPTION = createLocalizationString({
+	readable = "Found all around the Savage Thicket, but they seem to be on an undisclosed timer. This...",
+	constant = "FOUND_ALL_AROUND_THE_SAVAGE_THICKET_BUT_THEY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found all around the Savage Thicket, but they seem to be on an undisclosed timer. This pet is a strong PvE Dragonkin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在蛮荒灌丛周围到处找到，但它们的刷新时间似乎没有公开。这只宠物是一只强力的、适合玩家对战环境的龙类宠物。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_AROUND_THE_SUNTOUCHED_PILLAR_DESCRIPTION = createLocalizationString({
+	readable = "Found around The Suntouched Pillar.",
+	constant = "FOUND_AROUND_THE_SUNTOUCHED_PILLAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found around The Suntouched Pillar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在阳光之柱周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_BATTLE_WITH_ARTRUIS_DURING_THE_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "In the battle with Artruis during the quest A Hero's Burden, the NPC left alive determi...",
+	constant = "IN_THE_BATTLE_WITH_ARTRUIS_DURING_THE_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the battle with Artruis during the quest |cFFefc400A Hero's Burden|r, the NPC left alive determines which faction you are aligned with.\n\nZepik alive: Allied with Frenzyheart\n\nJaloot alive: Allied with Oracles\n\nYou can repeat this quest as often as you like to switch from one faction to the other.\n\nWARNING: Switching factions will reduce your existing reputation to HONORED.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在任务|cFFefc400英雄的负担|r中与阿尔图斯战斗时，战斗结束后哪个非玩家角色存活将决定你与哪个阵营结盟。\n\n泽皮克存活：与狂心氏族结盟\n\n贾卢特存活：与神谕者结盟\n\n你可以任意重复此任务，以从一个阵营切换到另一个阵营。\n\n警告：转换阵营会将你现有的声望降至尊敬。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_YOU_KILL_PITCH_DESCRIPTION = createLocalizationString({
+	readable = "Available after you kill Pitch.",
+	constant = "AVAILABLE_AFTER_YOU_KILL_PITCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after you kill |cFFFFD700Pitch|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀|cFFFFD700皮奇|r后即可接取。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOURE_TRYING_TO_COLLECT_LOQUENAHAKS_PELT_BRING_DESCRIPTION = createLocalizationString({
+	readable = "If you're trying to collect Loque'Nahak's Pelt, bring a skinner!",
+	constant = "IF_YOURE_TRYING_TO_COLLECT_LOQUENAHAKS_PELT_BRING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you're trying to collect Loque'Nahak's Pelt, bring a skinner!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你想收集洛卡纳哈的皮毛，记得带上一位剥皮师！",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForFrenzyheart = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < 0 then
@@ -135,16 +245,16 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}},
 				groups = {
 					pet(649, {	-- Biletoad (PET!)
-						description = "Found around the central basin.",
+						description = FOUND_AROUND_THE_CENTRAL_BASIN_DESCRIPTION,
 						coord = { 48.0, 63.0, SHOLAZAR_BASIN },
 					}),
 					pet(1167, {	-- Emerald Proto-Whelp (PET!)
-						description = "Found all around the Savage Thicket, but they seem to be on an undisclosed timer. This pet is a strong PvE Dragonkin.",
+						description = FOUND_ALL_AROUND_THE_SAVAGE_THICKET_BUT_THEY_DESCRIPTION,
 						coord = { 46.0, 27.0, SHOLAZAR_BASIN },
 						timeline = { ADDED_5_1_0 },
 					}),
 					pet(532, {	-- Stunted Shardhorn (PET!)
-						description = "Found around The Suntouched Pillar.",
+						description = FOUND_AROUND_THE_SUNTOUCHED_PILLAR_DESCRIPTION,
 						coord = { 33.0, 53.0, SHOLAZAR_BASIN },
 					}),
 				},
@@ -193,7 +303,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 			}),
 			n(FACTIONS, {
 				faction(1117, {	-- Sholazar Basin
-					description = "This is a hidden reputation. It might not count towards reputation achievements.",
+					description = [[~L.THIS_IS_A_HIDDEN_REPUTATION_IT_MIGHT_NOT_DESCRIPTION]],
 					collectible = false,
 				}),
 				faction(FACTION_FRENZYHEART_TRIBE, {	-- Frenzyheart Tribe
@@ -274,7 +384,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12582, {	-- Frenzyheart Champion
-					description = "In the battle with Artruis during the quest |cFFefc400A Hero's Burden|r, the NPC left alive determines which faction you are aligned with.\n\nZepik alive: Allied with Frenzyheart\n\nJaloot alive: Allied with Oracles\n\nYou can repeat this quest as often as you like to switch from one faction to the other.\n\nWARNING: Switching factions will reduce your existing reputation to HONORED.",
+					description = IN_THE_BATTLE_WITH_ARTRUIS_DURING_THE_QUEST_DESCRIPTION,
 					qg = 28668,	-- Zepik the Gorloc Hunter
 					coord = { 72.0, 57.0, SHOLAZAR_BASIN },
 					isDaily = true,
@@ -504,7 +614,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12689, {	-- Hand of the Oracles
-					description = "In the battle with Artruis during the quest |cFFefc400A Hero's Burden|r, the NPC left alive determines which faction you are aligned with.\n\nZepik alive: Allied with Frenzyheart\n\nJaloot alive: Allied with Oracles\n\nYou can repeat this quest as often as you like to switch from one faction to the other.\n\nWARNING: Switching factions will reduce your existing reputation to HONORED.",
+					description = IN_THE_BATTLE_WITH_ARTRUIS_DURING_THE_QUEST_DESCRIPTION,
 					qg = 28667,	-- Jaloot
 					coord = { 72.5, 57.5, SHOLAZAR_BASIN },
 					isDaily = true,
@@ -1214,7 +1324,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(12528, {	-- Playing Along
-					description = "Available after you kill |cFFFFD700Pitch|r.",
+					description = AVAILABLE_AFTER_YOU_KILL_PITCH_DESCRIPTION,
 					qg = 28095,	-- Tracker Gekgek
 					coord = { 50.5, 76.5, SHOLAZAR_BASIN },
 				}),
@@ -1795,7 +1905,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				n(32517, {	-- Loque'nahak <Mate of Har'koa>
-					description = "If you're trying to collect Loque'Nahak's Pelt, bring a skinner!",
+					description = IF_YOURE_TRYING_TO_COLLECT_LOQUENAHAKS_PELT_BRING_DESCRIPTION,
 					coords = {
 						{ 36.0, 30.0, SHOLAZAR_BASIN },
 						{ 35.8, 31.0, SHOLAZAR_BASIN },

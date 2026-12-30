@@ -2,6 +2,152 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_FOUND_IN_THE_UTGARDE_CATACOMBS_AT_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in the Utgarde Catacombs at the very bottom of the zombie pit, as well as...",
+	constant = "CAN_BE_FOUND_IN_THE_UTGARDE_CATACOMBS_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in the Utgarde Catacombs at the very bottom of the zombie pit, as well as occasionally as a secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在乌特加德墓穴中找到，位于僵尸坑的最底部，偶尔也会作为副宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_WYRMSKULL_VILLAGE_OUTSIDE_UTGARDE_KEEP_AS_DESCRIPTION = createLocalizationString({
+	readable = "Found in Wyrmskull Village outside Utgarde Keep as well as occasionally as a secondary...",
+	constant = "FOUND_IN_WYRMSKULL_VILLAGE_OUTSIDE_UTGARDE_KEEP_AS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Wyrmskull Village outside Utgarde Keep as well as occasionally as a secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在乌特加德要塞外的龙骨村找到，偶尔也会作为副宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_AROUND_KAMAGUA_ON_THE_ISLE_OF_SPEARS_DESCRIPTION = createLocalizationString({
+	readable = "Found around Kamagua, on The Isle of Spears.",
+	constant = "FOUND_AROUND_KAMAGUA_ON_THE_ISLE_OF_SPEARS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found around Kamagua, on The Isle of Spears.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在长矛岛的卡玛古周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_INSIDE_THE_ALLIANCE_SETTLEMENTS_VALGARDE_AND_WESTGUARD_DESCRIPTION = createLocalizationString({
+	readable = "Found inside the Alliance settlements Valgarde and Westguard Keep, as well as occasiona...",
+	constant = "FOUND_INSIDE_THE_ALLIANCE_SETTLEMENTS_VALGARDE_AND_WESTGUARD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found inside the Alliance settlements Valgarde and Westguard Keep, as well as occasionally as secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在联盟定居点瓦加德和西卫要塞内找到，偶尔也会作为副宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_UTGARDE_CATACOMBS_DESCRIPTION = createLocalizationString({
+	readable = "Inside the Utgarde Catacombs.",
+	constant = "INSIDE_THE_UTGARDE_CATACOMBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the |cFFFFD700Utgarde Catacombs|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于|cFFFFD700乌特加德墓穴|r内。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_NORTHREND_COOKING_DESCRIPTION = createLocalizationString({
+	readable = "Requires Northrend Cooking.",
+	constant = "REQUIRES_NORTHREND_COOKING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires |cFFFFD700Northrend Cooking|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要|cFFFFD700诺森德烹饪|r。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_UTGARDE_CATACOMBS_YOU_NEED_TO_PICK_DESCRIPTION = createLocalizationString({
+	readable = "Inside the Utgarde Catacombs. You need to pick up The Path to Payback first to see this...",
+	constant = "INSIDE_THE_UTGARDE_CATACOMBS_YOU_NEED_TO_PICK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the |cFFFFD700Utgarde Catacombs|r. You need to pick up |cFFFFD700The Path to Payback|r first to see this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于|cFFFFD700乌特加德墓穴|r内。你需要先接取|cFFFFD700复仇之路|r才能看到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local WALKS_IN_A_CIRCLE_INSIDE_VALGARDE_INN_DESCRIPTION = createLocalizationString({
+	readable = "Walks in a circle inside Valgarde Inn.",
+	constant = "WALKS_IN_A_CIRCLE_INSIDE_VALGARDE_INN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Walks in a circle inside Valgarde Inn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在瓦加德旅店内绕圈走动。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 	m(HOWLING_FJORD, {
 		lore = "Howling Fjord is the eastern-most zone in Northrend, with breathtaking mountains, cliffs, and fortresses. Like Borean Tundra, it is intended for fresh level 10-30 players and introduces them to a variety of factions and lore plots. However, it is considered more challenging to level in this zone because of the steep mountains and windy paths between quest objectives compared to the flat plains of Borean Tundra. Alliance players learn about the reawakened vrykul, the prototype for humans, while Horde players assist the Forsaken in developing a new plague (perhaps with ethical qualms) to defeat the Lich King. Both sides also assist the Tuskarr in putting the spirits of their ancestors to rest, as well as aiding a group of humorous pirates.",
@@ -92,19 +238,19 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}},
 				groups = {
 					pet(523, {	-- Devouring Maggot (PET!)
-						description = "Can be found in the Utgarde Catacombs at the very bottom of the zombie pit, as well as occasionally as a secondary pet.",
+						description = CAN_BE_FOUND_IN_THE_UTGARDE_CATACOMBS_AT_DESCRIPTION,
 						coord = { 56.5, 51.0, HOWLING_FJORD },
 					}),
 					pet(644, {	-- Fjord Rat (PET!)
-						description = "Found in Wyrmskull Village outside Utgarde Keep as well as occasionally as a secondary pet.",
+						description = FOUND_IN_WYRMSKULL_VILLAGE_OUTSIDE_UTGARDE_KEEP_AS_DESCRIPTION,
 						coord = { 58.0, 52.0, HOWLING_FJORD },
 					}),
 					pet(529, {	-- Fjord Worg Pup (PET!)
-						description = "Found around Kamagua, on The Isle of Spears.",
+						description = FOUND_AROUND_KAMAGUA_ON_THE_ISLE_OF_SPEARS_DESCRIPTION,
 						coord = { 30.0, 62.0, HOWLING_FJORD },
 					}),
 					pet(525, {	-- Turkey (PET!)
-						description = "Found inside the Alliance settlements Valgarde and Westguard Keep, as well as occasionally as secondary pet.",
+						description = FOUND_INSIDE_THE_ALLIANCE_SETTLEMENTS_VALGARDE_AND_WESTGUARD_DESCRIPTION,
 						coords = {
 							{ 32.2, 42.4, HOWLING_FJORD },
 							{ 60.6, 62.8, HOWLING_FJORD },
@@ -1010,7 +1156,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							cost = {{ "i", 36926, 2 }},	-- 2x Shadow Crystal
 						}),
 						i(41888, {	-- Small Velvet Bag
-							description = "Contains a 'perfect' gem.",
+							description = [[~L.CONTAINS_A_PERFECT_GEM_DESCRIPTION]],
 						}),
 						r(55534, {	-- Gem Perfection
 							requireSkill = JEWELCRAFTING,
@@ -1034,7 +1180,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 							cost = {{ "i", 36926, 2 }},	-- 2x Shadow Crystal
 						}),
 						i(41888, {	-- Small Velvet Bag
-							description = "Contains a 'perfect' gem.",
+							description = [[~L.CONTAINS_A_PERFECT_GEM_DESCRIPTION]],
 						}),
 						r(55534, {	-- Gem Perfection
 							requireSkill = JEWELCRAFTING,
@@ -1114,7 +1260,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					races = HORDE_ONLY,
 				}),
 				q(11289, {	-- Guided by Honor
-					description = "Inside the |cFFFFD700Utgarde Catacombs|r.",
+					description = INSIDE_THE_UTGARDE_CATACOMBS_DESCRIPTION,
 					sourceQuest = 11288,	-- The Shining Light
 					qg = 24189,	-- Ares the Oathbound
 					coords = {
@@ -1681,7 +1827,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13087, {	-- Northern Cooking (A)
-					description = "Requires |cFFFFD700Northrend Cooking|r.",
+					description = REQUIRES_NORTHREND_COOKING_DESCRIPTION,
 					qg = 26905,	-- Brom Brewbaster
 					coord = { 58.2, 62.0, HOWLING_FJORD },
 					requireSkill = COOKING,
@@ -1694,7 +1840,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(13089, {	-- Northern Cooking (H)
-					description = "Requires |cFFFFD700Northrend Cooking|r.",
+					description = REQUIRES_NORTHREND_COOKING_DESCRIPTION,
 					qg = 26953,	-- Thomas Kolichio
 					coord = { 78.6, 29.4, HOWLING_FJORD },
 					requireSkill = COOKING,
@@ -2529,7 +2675,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11277, {	-- The Depths of Depravity
-					description = "Inside the |cFFFFD700Utgarde Catacombs|r.",
+					description = INSIDE_THE_UTGARDE_CATACOMBS_DESCRIPTION,
 					sourceQuest = 11276,	-- And Then There Were Two...
 					qg = 24150,	-- Glorenfeld
 					coords = {
@@ -2821,7 +2967,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				q(11299, {	-- The Ring of Judgment
-					description = "Inside the |cFFFFD700Utgarde Catacombs|r.",
+					description = INSIDE_THE_UTGARDE_CATACOMBS_DESCRIPTION,
 					sourceQuest = 11277,	-- The Depths of Depravity
 					qg = 24150,	-- Glorenfeld
 					coords = {
@@ -2877,7 +3023,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qi = 34238,	-- The Shield of the Aesirites (PQI!)
 				}),
 				q(11288, {	-- The Shining Light
-					description = "Inside the |cFFFFD700Utgarde Catacombs|r. You need to pick up |cFFFFD700The Path to Payback|r first to see this quest.",
+					description = INSIDE_THE_UTGARDE_CATACOMBS_YOU_NEED_TO_PICK_DESCRIPTION,
 					sourceQuest = 11244,	-- Rescuing the Rescuers
 					qg = 24189,	-- Ares the Oathbound
 					coords = {
@@ -3407,7 +3553,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}),
 				n(23802, {	-- Wink Sprinklesprankle <General Goods & Trade Supplies>
 					coord = { 58.4, 62.75, HOWLING_FJORD },
-					description = "Walks in a circle inside Valgarde Inn.",
+					description = WALKS_IN_A_CIRCLE_INSIDE_VALGARDE_INN_DESCRIPTION,
 					races = ALLIANCE_ONLY,
 					sym = {
 						{ "select","itemID",

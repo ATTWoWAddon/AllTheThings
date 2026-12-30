@@ -1,3 +1,41 @@
+-- Descriptions used by this file.
+local THE_MOB_DROPPING_THIS_ITEM_IS_FRIENDLY_TO_DESCRIPTION = createLocalizationString({
+	readable = "The mob dropping this item is friendly to the Alliance.",
+	constant = "THE_MOB_DROPPING_THIS_ITEM_IS_FRIENDLY_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The mob dropping this item is friendly to the Alliance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落此物品的怪物对联盟是友善的。",
+		-- TODO: tw = "",
+	},
+});
+local INCREDIBLY_RARE_DROP_FROM_FRAY_ISLAND_DESCRIPTION = createLocalizationString({
+	readable = "Incredibly rare drop from Fray Island.",
+	constant = "INCREDIBLY_RARE_DROP_FROM_FRAY_ISLAND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Incredibly rare drop from Fray Island.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "勇士岛掉落的极其罕见的物品。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -86,7 +124,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 		}),
 		prof(FISHING, {
 			i(6651, {	-- Broken Wine Bottle
-				description = "Drops from fishing in the Sludge Fen.",
+				description = [[~L.DROPS_FROM_FISHING_IN_THE_SLUDGE_FEN_DESCRIPTION]],
 			}),
 		}),
 		-- #if BEFORE CATA
@@ -119,7 +157,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				learnedAt = 25,
 				groups = {
 					i(7968, {	-- Southsea Treasure
-						description = "When you open the chest, Polly will spawn and attack you. Use the E.C.A.C. to kill him and loot the treasure.",
+						description = [[~L.WHEN_YOU_OPEN_THE_CHEST_POLLY_WILL_SPAWN_DESCRIPTION]],
 						cost = {{ "i", 7970, 1 }},	-- E.C.A.C.
 						cr = 7168,	-- Polly
 					}),
@@ -443,7 +481,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				groups = {
 					recipe(3599),	-- Searing Totem
 					i(5176, {	-- Fire Totem
-						description = "You must keep this in your bags forever.",
+						description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 					}),
 					-- #if NOT ANYCLASSIC
 					i(6654, {	-- Torch of the Eternal Flame
@@ -612,7 +650,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				groups = {
 					recipe(5394),	-- Healing Stream Totem
 					i(5177, {	-- Water Totem
-						description = "You must keep this in your bags forever.",
+						description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1949,7 +1987,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				lvl = 25,
 			}),
 			q(1498, {	-- Path of Defense
-				description = "Completing this quest prevents you from accepting \"Speak with Dillinger\" and \"Ulag the Cleaver\" in Silverpine Forest.",
+				description = [[~L.COMPLETING_THIS_QUEST_PREVENTS_YOU_FROM_ACCEPTING_SPEAK_DESCRIPTION]],
 				sourceQuest = 1505,	-- Veteran Uzzek
 				qg = 5810,	-- Uzzek
 				coord = { 61.38, 21.11, THE_BARRENS },
@@ -2241,7 +2279,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			q(866,	{	-- Root Samples
-				description = "To access this quest, you must have at least 40 skill in Herbalism.",
+				description = [[~L.TO_ACCESS_THIS_QUEST_YOU_MUST_HAVE_AT_DESCRIPTION]],
 				qg = 3446,	-- Mebok Mizzyrix
 				coords = {
 					-- #if AFTER CATA
@@ -3602,7 +3640,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 					{ 49.1, 33.9, THE_BARRENS },
 					-- #endif
 				},
-				description = "Roams around the waterfall just outside the Wailing Caverns dungeon portal.",
+				description = [[~L.ROAMS_AROUND_THE_WATERFALL_JUST_OUTSIDE_THE_WAILING_DESCRIPTION]],
 				groups = {
 					i(5423),	-- Boahn's Fang
 					i(5422),	-- Brambleweed Leggings
@@ -3669,7 +3707,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				groups = {
 					i(4785, {	-- Brimstone Belt
 						-- #if BEFORE 4.0.3
-						description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_56377_DESCRIPTION]],
 						-- #endif
 						timeline = { REMOVED_4_0_3, ADDED_10_1_7 },	-- ATT Discord 11.09.2023
 					}),
@@ -3791,11 +3829,10 @@ maproot(KALIMDOR, THE_BARRENS, {
 				races = HORDE_ONLY,
 				groups = {
 					i(2035, {	-- Sword of the Night Sky
-						description =
 							-- #if AFTER CATA
-							"The mob dropping this item is friendly to the Alliance.",
+							description = THE_MOB_DROPPING_THIS_ITEM_IS_FRIENDLY_TO_DESCRIPTION,
 							-- #else
-							"This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+							description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_56377_DESCRIPTION]],
 							-- #endif
 						timeline = { REMOVED_4_0_3, ADDED_10_1_7 },	-- ATT Discord 07.09.2023
 					}),
@@ -3988,7 +4025,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			n(3652, {	-- Trigore the Lasher
-				description = "Inside the pool of water outside the Wailing Caverns dungeon portal.",
+				description = [[~L.INSIDE_THE_POOL_OF_WATER_OUTSIDE_THE_WAILING_DESCRIPTION]],
 				coords = {
 					-- #if AFTER CATA
 					{ 42.6, 64.0, NORTHERN_BARRENS },
@@ -4004,14 +4041,14 @@ maproot(KALIMDOR, THE_BARRENS, {
 		}),
 		n(TREASURES, {
 			o(3743, {	-- Fissure Plant
-				description = "Appears for about two minutes after the Dried Seeds are used on the Bubbling Fissure during The Stagnant Oasis.",
+				description = [[~L.APPEARS_FOR_ABOUT_TWO_MINUTES_AFTER_THE_DRIED_DESCRIPTION]],
 				coord = { 55.6, 42.7, THE_BARRENS },
 				groups = {
 					i(5066),	-- Fissure Plant
 				},
 			}),
 			o(3642, {	-- Kolkars' Booty
-				description = "Contains random low level greens.",
+				description = [[~L.CONTAINS_RANDOM_LOW_LEVEL_GREENS_DESCRIPTION]],
 				coords = {
 					{ 43.0, 23.5, THE_BARRENS },
 					{ 52.8, 41.8, THE_BARRENS },
@@ -4189,7 +4226,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 					{ 61.8, 38.2, THE_BARRENS },
 					-- #endif
 				},
-				description = "Travels on the road between Ratchet and The Crossroads.",
+				description = [[~L.TRAVELS_ON_THE_ROAD_BETWEEN_RATCHET_AND_THE_DESCRIPTION]],
 				groups = {
 					i(4765, {	-- Enamelled Broadsword
 						isLimited = true,
@@ -4457,11 +4494,10 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			i(5107, {	-- Deckhand's Shirt
-				description =
 					-- #if AFTER CATA
-					"Incredibly rare drop from Fray Island.",
+					description = INCREDIBLY_RARE_DROP_FROM_FRAY_ISLAND_DESCRIPTION,
 					-- #else
-					"While technically this shirt does still drop in retail, the drop rate is reduced from fairly common to 1 in 12k with the Cataclysm. For the purposes of collecting, get it now and stock up on extras!",
+					description = [[~L.WHILE_TECHNICALLY_THIS_SHIRT_DOES_STILL_DROP_IN_DESCRIPTION]],
 					-- #endif
 				timeline = { REMOVED_4_0_3 },	-- Likely Removed	-- 13th May 2025	-- Goldenshacal
 													-- If somebody gets it, we can remove the timeline & set a note here since people are asking every couple months
@@ -4477,7 +4513,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 			i(5051, {	-- Dig Rat
 				coord = { 48.8, 84.8, THE_BARRENS },	-- Bael Modan Excavation
 				cr = 3444,	-- Dig Rat
-				description = "Only drops from Dig Rats in The Barrens."
+				description = [[~L.ONLY_DROPS_FROM_DIG_RATS_IN_THE_BARRENS_DESCRIPTION]]
 			}),
 			i(5099, {	-- Hoof of Lakota'mani (QS!)
 				coord = { 47.6, 51.6, THE_BARRENS },
@@ -4556,10 +4592,10 @@ maproot(KALIMDOR, THE_BARRENS, {
 			}),
 			-- #endif
 			i(6663, {	-- Recipe: Elixir of Giant Growth (RECIPE!)
-				description = "Can drop from any mob in the Barrens.",
+				description = [[~L.CAN_DROP_FROM_ANY_MOB_IN_THE_BARRENS_DESCRIPTION]],
 			}),
 			i(6661, {	-- Recipe: Savory Deviate Delight (RECIPE!)
-				description = "Can drop from any mob in the Barrens.",
+				description = [[~L.CAN_DROP_FROM_ANY_MOB_IN_THE_BARRENS_DESCRIPTION]],
 			}),
 			i(5052, {	-- Unconscious Dig Rat
 				cr = 3444,	-- Dig Rat

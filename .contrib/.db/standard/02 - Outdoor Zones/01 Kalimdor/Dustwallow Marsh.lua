@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_FOUND_IN_THE_AREA_AROUND_ONYXIAS_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in the area around Onyxia's Lair in Dustwallow Marsh.",
+	constant = "CAN_BE_FOUND_IN_THE_AREA_AROUND_ONYXIAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in the area around Onyxia's Lair in Dustwallow Marsh.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在尘泥沼泽的奥妮克希亚巢穴周围区域找到。",
+		-- TODO: tw = "",
+	},
+});
+local ALLIANCE_PLAYERS_CAN_BATTLE_THEM_ONCE_AS_PART_DESCRIPTION = createLocalizationString({
+	readable = "Alliance players can battle them once as part of the Alliance version of the quest 'Bat...",
+	constant = "ALLIANCE_PLAYERS_CAN_BATTLE_THEM_ONCE_AS_PART_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Alliance players can battle them once as part of the Alliance version of the quest 'Battle Pet Tamers: Kalimdor'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "联盟玩家可以在联盟版任务“战宠训练师：卡利姆多”中与它们战斗一次。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_DELETED_YOUR_FISHING_POLE_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "If you deleted your fishing pole from the old version of the quest, you can get a new o...",
+	constant = "IF_YOU_DELETED_YOUR_FISHING_POLE_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you deleted your fishing pole from the old version of the quest, you can get a new one by completing this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在旧版任务中弄丢了自己的钓鱼竿，可以通过完成此任务获得一根新的。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RECIPE_HAS_A_VERY_LOW_DROPRATE_IS_DESCRIPTION = createLocalizationString({
+	readable = "This recipe has a very low droprate & is recommend to farm from Spiny Rock Crabs, but c...",
+	constant = "THIS_RECIPE_HAS_A_VERY_LOW_DROPRATE_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This recipe has a very low droprate & is recommend to farm from Spiny Rock Crabs, but can also drop from any other creature in the zone. |cFFE50D12WARNING:|r This recipe binds to your character when looted.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此配方掉率极低，建议刷刺岩蟹获取，但该区域内的任何其他生物也可能掉落。|cFFE50D12警告：|r 拾取此配方后，它将与你的角色绑定。",
+		-- TODO: tw = "",
+	},
+});
+
 local ALCAZ_ISLAND = createHeader({
 	readable = "Alcaz Island",
 	icon = 132996,
@@ -138,7 +212,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 			groups = {
 				pet(385),	-- Mouse (PET!)
 				pet(489, {	-- Spawn of Onyxia (PET!)
-					description = "Can be found in the area around Onyxia's Lair in Dustwallow Marsh.",
+					description = CAN_BE_FOUND_IN_THE_AREA_AROUND_ONYXIAS_DESCRIPTION,
 				}),
 			},
 		}),
@@ -196,7 +270,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 		petbattles({
 			n(66436, {	-- Grazzle the Great <Master Pet Tamer>
 				coord = { 53.8, 74.8, DUSTWALLOW_MARSH },
-				description = "Alliance players can battle them once as part of the Alliance version of the quest 'Battle Pet Tamers: Kalimdor'.",
+				description = ALLIANCE_PLAYERS_CAN_BATTLE_THEM_ONCE_AS_PART_DESCRIPTION,
 				timeline = { ADDED_5_0_4 },
 				petBattleLvl = 14,
 				groups = {
@@ -274,7 +348,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 					}),
 					i(6801, {	-- Baroque Apron
 						-- #if ANYCLASSIC
-						description = "This gets completely removed. To be safe, keep this in your bank on an alt forever.",
+						description = [[~L.THIS_GETS_COMPLETELY_REMOVED_TO_BE_SAFE_KEEP_DESCRIPTION]],
 						-- #endif
 						timeline = { REMOVED_4_0_3 },
 					}),
@@ -927,7 +1001,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				},
 			}),
 			q(1271, {	-- Feast at the Blue Recluse
-				description = "Don't forget to loot all the food and drinks off the tables.",
+				description = [[~L.DONT_FORGET_TO_LOOT_ALL_THE_FOOD_AND_DESCRIPTION]],
 				sourceQuests = {
 					1258,	-- ... and Bugs
 					1222,	-- Stinky's Escape
@@ -1622,7 +1696,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				},
 			}),
 			q(13826, {	-- Nat Pagle, Angler Extreme
-				description = "If you deleted your fishing pole from the old version of the quest, you can get a new one by completing this quest.",
+				description = IF_YOU_DELETED_YOUR_FISHING_POLE_FROM_THE_DESCRIPTION,
 				qg = 12919,	-- Nat Pagle
 				coord = { 58.6, 60.2, DUSTWALLOW_MARSH },
 				timeline = { ADDED_3_1_0 },
@@ -3175,11 +3249,10 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 				},
 			}),
 			q(6624, {	-- Triage [A]
-				description =
 					-- #if AFTER BFA
-					"Needs a minimum of 225 skill in Tailoring.",
+					description = [[~L.NEEDS_A_MINIMUM_OF_SKILL_IN_TAILORING_DESCRIPTION]],
 					-- #else
-					"Needs a minimum of 225 skill in First Aid.",
+					description = [[~L.NEEDS_A_MINIMUM_OF_SKILL_IN_FIRST_AID_DESCRIPTION]],
 					-- #endif
 				sourceQuest = 6625,	-- Alliance Trauma
 				qg = 12939,	-- Doctor Gustaf VanHowzen
@@ -3713,7 +3786,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 			n(12919, {	-- Nat Pagle
 				sourceQuest = 8227,	-- Nat's Measuring Tape
 				coord = { 58.6, 60.1, DUSTWALLOW_MARSH },
-				description = "He will only sell you the Mudskunk Lures once you have turned in Nat's Measuring Tape.",
+				description = [[~L.HE_WILL_ONLY_SELL_YOU_THE_MUDSKUNK_LURES_DESCRIPTION]],
 				groups = {
 					i(19974),	-- Mudskunk Lure
 				},
@@ -3807,7 +3880,7 @@ maproot(KALIMDOR, DUSTWALLOW_MARSH, {
 			}),
 			i(12718, {	-- Plans: Runic Breastplate (RECIPE!)
 				-- #if AFTER 10.1.7
-				description = "This recipe has a very low droprate & is recommend to farm from Spiny Rock Crabs, but can also drop from any other creature in the zone. |cFFE50D12WARNING:|r This recipe binds to your character when looted.",
+				description = THIS_RECIPE_HAS_A_VERY_LOW_DROPRATE_IS_DESCRIPTION,
 				-- #endif
 				-- #if AFTER 10.1.7
 				coords = {

@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local PATROLS_IN_A_CIRCLE_AROUND_THE_COORDINATES_DESCRIPTION = createLocalizationString({
+	readable = "Patrols in a circle around the coordinates.",
+	constant = "PATROLS_IN_A_CIRCLE_AROUND_THE_COORDINATES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Patrols in a circle around the coordinates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在坐标周围按圆形路线巡逻。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_COMPLETION_OF_THE_QUESTHUB_IN_THE_AREA_DESCRIPTION = createLocalizationString({
+	readable = "Requires completion of the questhub in the area. Only spawns if the portal is available.",
+	constant = "REQUIRES_COMPLETION_OF_THE_QUESTHUB_IN_THE_AREA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires completion of the questhub in the area. Only spawns if the portal is available.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成该区域的任务据点。仅当传送门可用时刷新。",
+		-- TODO: tw = "",
+	},
+});
+local NEEDS_A_CASE_OF_FRESH_GLEAMFISH_FISH_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Needs a Case of Fresh Gleamfish fish from Azure Span.",
+	constant = "NEEDS_A_CASE_OF_FRESH_GLEAMFISH_FISH_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Needs a Case of Fresh Gleamfish fish from Azure Span.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要一箱来自碧蓝林海的新鲜闪鳞鱼。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_CAVE_SPEAK_TO_BOOMHOOCH_THE_LOST_DESCRIPTION = createLocalizationString({
+	readable = "Inside cave, speak to 'Boomhooch the Lost'.",
+	constant = "INSIDE_CAVE_SPEAK_TO_BOOMHOOCH_THE_LOST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside cave, speak to 'Boomhooch the Lost'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在洞穴内，与“迷路的布姆胡奇”交谈。",
+		-- TODO: tw = "",
+	},
+});
+local PET_A_WOOLY_LAMB_TO_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "Pet a Wooly Lamb to spawn.",
+	constant = "PET_A_WOOLY_LAMB_TO_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pet a Wooly Lamb to spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "抚摸一只毛茸茸的羔羊以刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THALDRASZUS, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -50,7 +142,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 				isDaily = IGNORED_VALUE,
 			}),
 			n(193126, {	-- Innumerable Ruination
-				description = "Patrols in a circle around the coordinates.",
+				description = PATROLS_IN_A_CIRCLE_AROUND_THE_COORDINATES_DESCRIPTION,
 				coords = {
 					{ 58.0, 83.8, THALDRASZUS },
 					{ 58.4, 80.4, THALDRASZUS },
@@ -76,7 +168,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 				},
 			}),
 			n(193241, {	-- Lord Epochbrgl <Time-Lost>
-				description = "Requires completion of the questhub in the area. Only spawns if the portal is available.",
+				description = REQUIRES_COMPLETION_OF_THE_QUESTHUB_IN_THE_AREA_DESCRIPTION,
 				coord = { 62.2, 81.7, THALDRASZUS },
 				questID = 74066,
 				groups = {
@@ -128,7 +220,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 				questID = 72844,
 			}),
 			n(193143, {	-- Razk'vex the Untamed
-				description = "Patrols between the coordinates.",
+				description = [[~L.PATROLS_BETWEEN_THE_COORDINATES_DESCRIPTION]],
 				coords = {
 					{ 49.8, 50.2, THALDRASZUS },
 					{ 53.6, 42.8, THALDRASZUS },
@@ -138,7 +230,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 			-- n(193240),	-- Riverwalker Tamopo // under DF/Timed Based Rare
 			-- n(193666),	-- Rokmur // under DF/Timed Based Rare
 			n(191305, {	-- The Great Shellkhan
-				description = "Needs a Case of Fresh Gleamfish fish from Azure Span.",
+				description = NEEDS_A_CASE_OF_FRESH_GLEAMFISH_FISH_FROM_DESCRIPTION,
 				coords = {
 					{ 38.5, 68.2, THALDRASZUS },	-- Rare
 					{ 45.63, 54.82, THE_AZURE_SPAN },	-- Fish
@@ -150,7 +242,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 				},
 			}),
 			n(183984, {	-- The Weeping Vilomah
-				description = "Inside cave, speak to 'Boomhooch the Lost'.",
+				description = INSIDE_CAVE_SPEAK_TO_BOOMHOOCH_THE_LOST_DESCRIPTION,
 				crs = { 193206 },	-- Boomhooch the Lost
 				coords = {
 					{ 49.6, 72.8, THALDRASZUS },
@@ -164,7 +256,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 			-- n(193258),	-- Tempestrian // under DF/Timed Based Rare
 			-- n(193146),	-- Treasure-Mad // under DF/Timed Based Rare
 			n(193161, {	-- Woolfang
-				description = "Pet a Wooly Lamb to spawn.",
+				description = PET_A_WOOLY_LAMB_TO_SPAWN_DESCRIPTION,
 				coord = { 47.9, 49.8, THALDRASZUS },
 				crs = { 193156 },	-- Wooly Lamb
 				questID = 74089,

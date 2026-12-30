@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_FOUND_AROUND_SHATTER_SCAR_VALE_NEAR_DESCRIPTION = createLocalizationString({
+	readable = "Can be found around Shatter Scar Vale near Infernal Sentries.",
+	constant = "CAN_BE_FOUND_AROUND_SHATTER_SCAR_VALE_NEAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found around Shatter Scar Vale near Infernal Sentries.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在碎痕谷附近的地狱火哨兵周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_THE_DAYTIME_LIGHT_GREY_BEAR_MODEL_DESCRIPTION = createLocalizationString({
+	readable = "This is the daytime light grey bear model.",
+	constant = "THIS_IS_THE_DAYTIME_LIGHT_GREY_BEAR_MODEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is the daytime light grey bear model.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是白天的浅灰色熊模型。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_THE_NIGHTTIME_BLACK_DISEASED_BEAR_MODEL_DESCRIPTION = createLocalizationString({
+	readable = "This is the nighttime black diseased bear model.",
+	constant = "THIS_IS_THE_NIGHTTIME_BLACK_DISEASED_BEAR_MODEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is the nighttime black diseased bear model.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是夜晚的黑色患病熊模型。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, FELWOOD, {
 	lore = "Once a wooded paradise, Felwood bears a ten-thousand-year-old curse. The trees, land and creatures are twisted and evil, violent and wild. Cursed ancients and furbolg maul any who come close, and satyrs hold depraved court near tainted moonwells. The animals within are mad and brutal and have no fear of humanoids. The undead and demons that survived the Third War fled here as well, and hide in the deep tangles. Felwood is a chaos of battling creatures, and blood soaks the ground. The infamous Shadow Council, a group of orc warlocks loyal to the Burning Legion, hides somewhere within.\n\nAlliance heroes, particularly druids, make forays into the cursed wood in attempts to destroy some of the larger menaces, root out the Shadow Council, and perhaps, some day, restore the land to its former legacy.",
 	icon = 236763,
@@ -47,7 +103,7 @@ maproot(KALIMDOR, FELWOOD, {
 			}},
 			groups = {
 				pet(500, {	-- Minfernal (PET!)
-					description = "Can be found around Shatter Scar Vale near Infernal Sentries.",
+					description = CAN_BE_FOUND_AROUND_SHATTER_SCAR_VALE_NEAR_DESCRIPTION,
 				}),
 				pet(497),	-- Tainted Cockroach (PET!)
 				pet(498),	-- Tainted Moth (PET!)
@@ -121,14 +177,14 @@ maproot(KALIMDOR, FELWOOD, {
 		-- #if BEFORE 4.0.3
 		prof(HERBALISM, {
 			i(11514, {	-- Fel Creep
-				description = "In order for this to drop while Herbing, you must have the Cenarion Beacon in your bags.",
+				description = [[~L.IN_ORDER_FOR_THIS_TO_DROP_WHILE_HERBING_DESCRIPTION]],
 				provider = { "i", 11511 },	-- Cenarion Beacon
 				timeline = { REMOVED_4_0_3 },
 			}),
 		}),
 		prof(MINING, {
 			i(11513, {	-- Tainted Vitriol
-				description = "In order for this to drop while Mining, you must have the Cenarion Beacon in your bags.",
+				description = [[~L.IN_ORDER_FOR_THIS_TO_DROP_WHILE_MINING_DESCRIPTION]],
 				provider = { "i", 11511 },	-- Cenarion Beacon
 				timeline = { REMOVED_4_0_3 },
 			}),
@@ -440,7 +496,7 @@ maproot(KALIMDOR, FELWOOD, {
 						},
 					}),
 					i(11511, {	-- Cenarion Beacon
-						description = "You must keep this in your bags for the Fel Creep, Patch of Tainted Skin, Tainted Vitriol, and Corrupted Soul Shards to drop from the various means of gathering.",
+						description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOR_CBE14_DESCRIPTION]],
 					}),
 				},
 			},
@@ -548,7 +604,7 @@ maproot(KALIMDOR, FELWOOD, {
 							{ "i", 12565 },	-- Winna's Kitten Carrier
 						},
 						coord = { 32.0, 66.0, FELWOOD },
-						description = "When you get back to Winna, the cat stops, and you have to TALK TO THE CAT.",
+						description = [[~L.WHEN_YOU_GET_BACK_TO_WINNA_THE_CAT_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1457,7 +1513,7 @@ maproot(KALIMDOR, FELWOOD, {
 				groups = {
 					{
 						itemID = 11445,	-- Flute of the Ancients
-						description = "You need to save this flute for the 'Ancient Spirit' escort quest, then you can safely discard it.",
+						description = [[~L.YOU_NEED_TO_SAVE_THIS_FLUTE_FOR_THE_DESCRIPTION]],
 					},
 				},
 			}),
@@ -2549,12 +2605,12 @@ maproot(KALIMDOR, FELWOOD, {
 				timeline = { ADDED_5_2_0 },
 			}),
 			n(107595, {	-- Grimrot
-				description = "This is the daytime light grey bear model.",
+				description = THIS_IS_THE_DAYTIME_LIGHT_GREY_BEAR_MODEL_DESCRIPTION,
 				coord = { 38.2, 45.4, FELWOOD },
 				timeline = { ADDED_7_0_3 },
 			}),
 			n(107596, {	-- Grimrot
-				description = "This is the nighttime black diseased bear model.",
+				description = THIS_IS_THE_NIGHTTIME_BLACK_DISEASED_BEAR_MODEL_DESCRIPTION,
 				coord = { 38.2, 45.4, FELWOOD },
 				timeline = { ADDED_7_0_3 },
 			}),
@@ -2638,7 +2694,7 @@ maproot(KALIMDOR, FELWOOD, {
 		-- #if BEFORE 4.0.3
 		prof(SKINNING, {
 			i(11512, {	-- Patch of Tainted Skin
-				description = "In order for this to drop while Skinning, you must have the Cenarion Beacon in your bags.",
+				description = [[~L.IN_ORDER_FOR_THIS_TO_DROP_WHILE_SKINNING_DESCRIPTION]],
 				provider = { "i", 11511 },	-- Cenarion Beacon
 				timeline = { REMOVED_4_0_3 },
 				crs = {
@@ -2739,13 +2795,13 @@ maproot(KALIMDOR, FELWOOD, {
 			}),
 			-- #if BEFORE 4.0.3
 			i(11515, {	-- Corrupted Soul Shard
-				description = "In order for this to drop by killing mobs, you must have the Cenarion Beacon in your bags.",
+				description = [[~L.IN_ORDER_FOR_THIS_TO_DROP_BY_KILLING_DESCRIPTION]],
 				provider = { "i", 11511 },	-- Cenarion Beacon
 				timeline = { REMOVED_4_0_3 },
 			}),
 			-- #endif
 			i(21377, {	-- Deadwood Headdress Feather
-				description = "Drops commonly from all Deadwood furbolgs, and can be turned in to the NPCs named Grazle and Nafien for Timbermaw Hold reputation. Each turn in requires 5 Deadwood Headdress Feathers. Grazle can be found in the southmost part of the zone, in the Emerald Sanctuary. Nafien can be found in the northernmost part of the zone, by the entrance to Timbermaw Hold.",
+				description = [[~L.DROPS_COMMONLY_FROM_ALL_DEADWOOD_FURBOLGS_AND_CAN_DESCRIPTION]],
 				crs = {
 					9462,	-- Chieftain Bloodmaw
 					7157,	-- Deadwood Avenger

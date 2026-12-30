@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_MAXIMUM_OBTAINABLE_REPUTATION_WITH_THIS_FACTION_IS_DESCRIPTION = createLocalizationString({
+	readable = "The maximum obtainable reputation with this faction is 8510/12000 (Honored).",
+	constant = "THE_MAXIMUM_OBTAINABLE_REPUTATION_WITH_THIS_FACTION_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The maximum obtainable reputation with this faction is 8510/12000 (Honored).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该阵营可获得的最高声望为8510/12000（尊敬）。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_CANT_SEE_THE_WATER_SPOUTS_OPEN_DESCRIPTION = createLocalizationString({
+	readable = "If you can't see the water spouts, open Options -> Graphics -> and change \"Particle Den...",
+	constant = "IF_YOU_CANT_SEE_THE_WATER_SPOUTS_OPEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you can't see the water spouts, open Options -> Graphics -> and change \"Particle Density\" to \"Good\" or higher.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果看不到水柱，请打开 选项 -> 图形 ->，将“粒子密度”改为“良好”或更高。",
+		-- TODO: tw = "",
+	},
+});
+local JUMP_INTO_THE_SWIRLING_BLUE_EFFECTS_ON_THE_DESCRIPTION = createLocalizationString({
+	readable = "Jump into the swirling blue effects on the closest rock to the shore to jump up the res...",
+	constant = "JUMP_INTO_THE_SWIRLING_BLUE_EFFECTS_ON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jump into the swirling blue effects on the closest rock to the shore to jump up the rest of the stones to ledge.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳进离岸边最近那块岩石上的蓝色旋转光效中，即可依次跳上其余石块到达平台。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_DURING_THE_LESSON_OF_THE_IRON_DESCRIPTION = createLocalizationString({
+	readable = "Only available during The Lesson of the Iron Bough.",
+	constant = "ONLY_AVAILABLE_DURING_THE_LESSON_OF_THE_IRON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available during The Lesson of the Iron Bough.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在“铁枝的教诲”期间可获得。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Starter Zones
 	timeline = { ADDED_5_0_4 },
 	races = { PANDAREN_NEUTRAL, PANDAREN_ALLIANCE, PANDAREN_HORDE },	-- [Adding faction just to be safe]
@@ -23,7 +97,7 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 			faction(1216, {	-- Shang Xi's Academy
 				-- #if BEFORE 11.2.7
 				-- Exalted is now obtainable with Heritage questline for Pandarens
-				description = "The maximum obtainable reputation with this faction is 8510/12000 (Honored).",
+				description = THE_MAXIMUM_OBTAINABLE_REPUTATION_WITH_THIS_FACTION_IS_DESCRIPTION,
 				minReputation = { 1216, HONORED + 8510 },	-- Shang Xi's Academy, Honored + change.
 				-- #endif
 			}),
@@ -44,7 +118,7 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 					objective(1, {	-- Play with the Spirit of Water
 						provider = { "n", 55212 },	-- Shu <Ancient Spirit of Water>
 						coord = { 78.96, 37.18, THE_WANDERING_ISLE_STARTING_ZONE },
-						description = "If you can't see the water spouts, open Options -> Graphics -> and change \"Particle Density\" to \"Good\" or higher.",
+						description = IF_YOU_CANT_SEE_THE_WATER_SPOUTS_OPEN_DESCRIPTION,
 					}),
 					i(131908, {	-- Gauntlets of Splashing Water
 						timeline = { ADDED_7_0_3 },
@@ -599,7 +673,7 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 				coord = { 78.4, 43.0, THE_WANDERING_ISLE_STARTING_ZONE },
 				groups = {
 					objective(1, {	-- Cross to the Pool of Reflection
-						description = "Jump into the swirling blue effects on the closest rock to the shore to jump up the rest of the stones to ledge.",
+						description = JUMP_INTO_THE_SWIRLING_BLUE_EFFECTS_ON_THE_DESCRIPTION,
 						coord = { 79.979, 41.34, THE_WANDERING_ISLE_STARTING_ZONE },
 					}),
 					objective(2, {	-- Coax Shu, the Water Spirit
@@ -1399,7 +1473,7 @@ maproot(PANDARIA, THE_WANDERING_ISLE_STARTING_ZONE, {	-- The Wandering Isle Star
 					{ 57.9, 19.9, THE_WANDERING_ISLE_STARTING_ZONE },
 					{ 59.1, 17.3, THE_WANDERING_ISLE_STARTING_ZONE },
 				},
-				description = "Only available during The Lesson of the Iron Bough.",
+				description = ONLY_AVAILABLE_DURING_THE_LESSON_OF_THE_IRON_DESCRIPTION,
 				groups = bubbleDown({ b = 1 }, {
 					i(76391, {	-- Trainee's Axe
 						classes = {

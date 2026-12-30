@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local HOP_INTO_THE_MINE_CART_TO_PICK_UP_DESCRIPTION = createLocalizationString({
+	readable = "Hop into the mine cart to pick up the chest at the end of the tracks.",
+	constant = "HOP_INTO_THE_MINE_CART_TO_PICK_UP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Hop into the mine cart to pick up the chest at the end of the tracks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳上矿车，到轨道尽头拾取宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local ENTER_THE_CAVE_AT_14F5B_DESCRIPTION = createLocalizationString({
+	readable = "Enter the cave at 64.9, 36.3.",
+	constant = "ENTER_THE_CAVE_AT_14F5B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Enter the cave at 64.9, 36.3.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 64.9, 36.3 处进入洞穴。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_THE_ABANDONED_BOBBER_TO_SPAWN_THE_CHEST_DESCRIPTION = createLocalizationString({
+	readable = "Click the Abandoned Bobber to spawn the chest.",
+	constant = "CLICK_THE_ABANDONED_BOBBER_TO_SPAWN_THE_CHEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click the Abandoned Bobber to spawn the chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击废弃浮标以生成宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_ON_THE_DISTURBED_SAND_TO_SPAWN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Click on the Disturbed Sand to spawn the chest.",
+	constant = "CLICK_ON_THE_DISTURBED_SAND_TO_SPAWN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on the Disturbed Sand to spawn the chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击被扰动的沙地以生成宝箱。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(ZANDALAR, VOLDUN, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -10,7 +84,7 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 26.5, 45.5, VOLDUN },
 			}),
 			o(280951, {	-- Ashvane Spoils
-				description = "Hop into the mine cart to pick up the chest at the end of the tracks.",
+				description = HOP_INTO_THE_MINE_CART_TO_PICK_UP_DESCRIPTION,
 				questID = 50237,
 				coords = {
 					{ 46.6, 88.0, VOLDUN },
@@ -84,7 +158,7 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 45.2, 91.1, VOLDUN },
 			}),
 			o(296586, {	-- Rachel's Flute
-				description = "Enter the cave at 64.9, 36.3.",
+				description = ENTER_THE_CAVE_AT_14F5B_DESCRIPTION,
 				questID = 53142,
 				coord = { 66.4, 36.0, VOLDUN },
 			}),
@@ -93,7 +167,7 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 47.2, 58.5, VOLDUN },
 			}),
 			o(294319, {	-- Sandsunken Treasure
-				description = "Click the Abandoned Bobber to spawn the chest.",
+				description = CLICK_THE_ABANDONED_BOBBER_TO_SPAWN_THE_CHEST_DESCRIPTION,
 				provider = { "o", 294318 },	-- Abandoned Bobber
 				questID = 53004,
 				coord = { 26.5, 45.4, VOLDUN },
@@ -111,7 +185,7 @@ maproot(ZANDALAR, VOLDUN, {
 				coord = { 47.0, 75.8, VOLDUN },
 			}),
 			o(287326, {	-- Zem'lan's Buried Treasure
-				description = "Click on the Disturbed Sand to spawn the chest.",
+				description = CLICK_ON_THE_DISTURBED_SAND_TO_SPAWN_THE_DESCRIPTION,
 				questID = 51137,
 				coord = { 29.3, 87.4, VOLDUN },
 			}),

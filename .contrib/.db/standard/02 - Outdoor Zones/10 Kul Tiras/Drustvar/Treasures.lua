@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AFTER_COMPLETING_THE_QUEST_ONE_LAST_REQUEST_YOU_DESCRIPTION = createLocalizationString({
+	readable = "After completing the quest \"One Last Request\" you can return back to the house, go upst...",
+	constant = "AFTER_COMPLETING_THE_QUEST_ONE_LAST_REQUEST_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After completing the quest \"One Last Request\" you can return back to the house, go upstairs and interact with this object.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成任务“最后一个请求”后，你可以回到那栋房子，上楼并与该物体互动。",
+		-- TODO: tw = "",
+	},
+});
+local LOOK_FOR_THE_GORGING_RAVEN_FLYING_ABOVE_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Look for the Gorging Raven flying above with the 'Holding Keys' buff, and kill it to ge...",
+	constant = "LOOK_FOR_THE_GORGING_RAVEN_FLYING_ABOVE_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Look for the Gorging Raven flying above with the 'Holding Keys' buff, and kill it to get the key to open this chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "寻找在上方飞行、带有“叼着钥匙”增益效果的暴食乌鸦，击杀它以获得打开此宝箱的钥匙。",
+		-- TODO: tw = "",
+	},
+});
+local LEFT_DOWN_UP_RIGHT_DESCRIPTION = createLocalizationString({
+	readable = "Left. Down. Up. Right.",
+	constant = "LEFT_DOWN_UP_RIGHT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Left. Down. Up. Right.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "左。下。上。右。",
+		-- TODO: tw = "",
+	},
+});
+local LEFT_RIGHT_DOWN_UP_DESCRIPTION = createLocalizationString({
+	readable = "Left. Right. Down. Up.",
+	constant = "LEFT_RIGHT_DOWN_UP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Left. Right. Down. Up.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "左。右。下。上。",
+		-- TODO: tw = "",
+	},
+});
+local RIGHT_UP_LEFT_DOWN_DESCRIPTION = createLocalizationString({
+	readable = "Right. Up. Left. Down.",
+	constant = "RIGHT_UP_LEFT_DOWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Right. Up. Left. Down.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "右。上。左。下。",
+		-- TODO: tw = "",
+	},
+});
+local ENTER_THE_CAVE_AT_DESCRIPTION = createLocalizationString({
+	readable = "Enter the cave at 24.70, 48.95.",
+	constant = "ENTER_THE_CAVE_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Enter the cave at 24.70, 48.95.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在24.70, 48.95处进入洞穴。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, DRUSTVAR, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -12,7 +122,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				}),
 			}),
 			o(297069, {	-- Dresser
-				description = "After completing the quest \"One Last Request\" you can return back to the house, go upstairs and interact with this object.",
+				description = AFTER_COMPLETING_THE_QUEST_ONE_LAST_REQUEST_YOU_DESCRIPTION,
 				sourceQuest = 50763,	-- One Last Request
 				coord = { 24.3, 14.9, DRUSTVAR },
 				races = ALLIANCE_ONLY,
@@ -53,7 +163,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 			o(297828, {	-- Merchant's Chest
 				questID = 53357,
 				coord = { 25.69, 20.03, DRUSTVAR },
-				description = "Look for the Gorging Raven flying above with the 'Holding Keys' buff, and kill it to get the key to open this chest.",
+				description = LOOK_FOR_THE_GORGING_RAVEN_FLYING_ABOVE_WITH_DESCRIPTION,
 				cost = {{"i",163710,1}},	-- Merchant's Key
 				groups = {
 					i(POLISHED_PET_CHARM),
@@ -86,7 +196,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 			o(297891, {	-- Runebound Cache
 				questID = 53385,
 				coord = { 63.3, 65.8, DRUSTVAR },
-				description = "Left. Down. Up. Right.",
+				description = LEFT_DOWN_UP_RIGHT_DESCRIPTION,
 				groups = {
 					i(163743),	-- Drust Soulcatcher
 				},
@@ -94,7 +204,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 			o(297892, {	-- Runebound Chest
 				questID = 53386,
 				coord = { 44.2, 27.8, DRUSTVAR },
-				description = "Left. Right. Down. Up.",
+				description = LEFT_RIGHT_DOWN_UP_DESCRIPTION,
 				groups = {
 					i(163742),	-- Heartsbane Grimoire (TOY!)
 				},
@@ -102,7 +212,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 			o(297893, {	-- Runebound Coffer
 				questID = 53387,
 				coord = { 33.68, 71.74, DRUSTVAR },
-				description = "Right. Up. Left. Down.",
+				description = RIGHT_UP_LEFT_DOWN_DESCRIPTION,
 				groups = {
 					i(163740),	-- Drust Ritual Knife (TOY!)
 				},
@@ -110,7 +220,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 			o(298920, {	-- Stolen Thornspeaker Cache
 				questID = 53475,
 				coord = { 24.3, 48.5, DRUSTVAR },
-				description = "Enter the cave at 24.70, 48.95.",
+				description = ENTER_THE_CAVE_AT_DESCRIPTION,
 				sym = {{"select","itemID",
 					POLISHED_PET_CHARM,
 				}},

@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DISENCHANT_MIGHT_GIVE_LATTICES_DESCRIPTION = createLocalizationString({
+	readable = "Disenchant might give lattices.",
+	constant = "DISENCHANT_MIGHT_GIVE_LATTICES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Disenchant might give lattices.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分解可能获得晶格。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, ZERETH_MORTIS, {
 	timeline = { ADDED_9_2_0 },
 	groups = {
@@ -10,7 +30,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 			currency(2009),	-- Cosmic Flux
 			i(190189),	-- Sandworn Relic
 			i(190336, {	-- Thrumming Powerstone
-				description = "Disenchant might give lattices.",
+				description = DISENCHANT_MIGHT_GIVE_LATTICES_DESCRIPTION,
 				requireSkill = ENCHANTING,
 				groups = {
 					i(189153),	-- Unformed Lattice	-- no comments on Wowhead about any other Type dropped specifically?

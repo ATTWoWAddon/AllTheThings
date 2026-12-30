@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_INADVERTENTLY_BECOMES_UNAVAILABLE_DUE_TO_PHASING_DESCRIPTION = createLocalizationString({
+	readable = "This quest inadvertently becomes unavailable due to phasing which occurs once an Accoun...",
+	constant = "THIS_QUEST_INADVERTENTLY_BECOMES_UNAVAILABLE_DUE_TO_PHASING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest inadvertently becomes unavailable due to phasing which occurs once an Account has unlocked the allied race: Highmountain Tauren. If you manage to complete this quest while in that situation, please let us know on Discord!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "一旦账号解锁了同盟种族：至高岭牛头人，由此产生的位面变化会导致此任务意外无法接取。如果你在这种情况下成功完成了此任务，请在Discord上告诉我们！",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 	lore = "The Arathi Highlands are located in southeastern Lordaeron, east of Hillsbrad Foothills and south of the Hinterlands. It is a flat but craggy region that has traditionally been the home of the humans of Arathor, who gave the region its name. The main hubs of activity are now Refuge Pointe and Hammerfall, which houses bases for Alliance and Horde, respectively. The large city of Stromgarde lies in ruins to the southwest, and pockets of Syndicate resistance dot the land. The Boulderfist Orges also infest Arathor, and prove to be a constant threat to the Alliance, Horde, and Syndicate factions vying for supremacy.",
 	icon = 236712,
@@ -397,7 +417,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				},
 			}),
 			q(635, {	-- Crystal in the Mountains
-				description = "If you miss out on picking up the necklace first, you can still complete this quest even after finishing the rest of the chain.",
+				description = [[~L.IF_YOU_MISS_OUT_ON_PICKING_UP_THE_DESCRIPTION]],
 				qs = 4614,	-- Pendant of Myzrael (QS!)
 				timeline = { REMOVED_4_0_3 },
 				lvl = 30,
@@ -737,7 +757,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 			}),
 			q(6623, {	-- Horde Trauma
 				-- #if AFTER BFA
-				description ="This quest inadvertently becomes unavailable due to phasing which occurs once an Account has unlocked the allied race: Highmountain Tauren. If you manage to complete this quest while in that situation, please let us know on Discord!",
+				description = THIS_QUEST_INADVERTENTLY_BECOMES_UNAVAILABLE_DUE_TO_PHASING_DESCRIPTION,
 				-- #endif
 				qgs = {
 					-- #if AFTER CATA
@@ -1564,11 +1584,10 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				},
 			}),
 			q(6622, {	-- Triage (H)
-				description =
 					-- #if AFTER BFA
-					"Needs a minimum of 225 skill in Tailoring.",
+					description = [[~L.NEEDS_A_MINIMUM_OF_SKILL_IN_TAILORING_DESCRIPTION]],
 					-- #else
-					"Needs a minimum of 225 skill in First Aid.",
+					description = [[~L.NEEDS_A_MINIMUM_OF_SKILL_IN_FIRST_AID_DESCRIPTION]],
 					-- #endif
 				sourceQuest = 6623,	-- Horde Trauma
 				qg = 12920,	-- Doctor Gregory Victor
@@ -2049,7 +2068,7 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				groups = {
 					i(13288, {	-- Pattern: Raptor Hide Belt (RECIPE!)
 						-- #if BEFORE 10.0.5
-						description = "Horde Players Beware: even if you buy this item off the Auction House, it is currently unlearnable. Only Alliance players are able to properly learn this pattern. Fire up your bug reports.",
+						description = [[~L.HORDE_PLAYERS_BEWARE_EVEN_IF_YOU_BUY_THIS_DESCRIPTION]],
 						-- #endif
 						races = ALLIANCE_ONLY,
 						isLimited = true,
@@ -2271,11 +2290,10 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				},
 			}),
 			i(5624, {	-- Circlet of the Order
-				description =
 					-- #if AFTER 10.1.7
-					"This item is only naturally accessible to Horde players due to the allegiance of the creatures that drop this item.",
+					description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_DESCRIPTION]],
 					-- #else
-					"This item is only naturally accessible to Horde players due to the allegiance of the creatures that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+					description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_660AA_DESCRIPTION]],
 					-- #endif
 				coords = {
 					{ 26.0, 58.0, ARATHI_HIGHLANDS },
@@ -2316,11 +2334,10 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 				},
 			}),
 			i(2623, {	-- Holy Diadem
-				description =
 					-- #if AFTER 10.1.7
-					"This item is only naturally accessible to Horde players due to the allegiance of the creatures that drop this item.",
+					description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_DESCRIPTION]],
 					-- #else
-					"This item is only naturally accessible to Horde players due to the allegiance of the creatures that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+					description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_660AA_DESCRIPTION]],
 					-- #endif
 				coord = { 22.8, 61.4, ARATHI_HIGHLANDS },
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },

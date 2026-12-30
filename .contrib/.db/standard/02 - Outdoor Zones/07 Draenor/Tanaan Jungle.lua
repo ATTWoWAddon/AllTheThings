@@ -2,6 +2,422 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_ALONG_THE_SOUTHERN_COAST_BELOW_FANGRILA_DESCRIPTION = createLocalizationString({
+	readable = "Found along the southern coast below Fang'rila.",
+	constant = "FOUND_ALONG_THE_SOUTHERN_COAST_BELOW_FANGRILA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found along the southern coast below Fang'rila.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在方戈拉下方的南部海岸沿线找到。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_LEARN_THESE_RECIPES_YOU_HAVE_DESCRIPTION = createLocalizationString({
+	readable = "In order to learn these recipes, you have to take the appropriate gemcutter module to t...",
+	constant = "IN_ORDER_TO_LEARN_THESE_RECIPES_YOU_HAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to learn these recipes, you have to take the appropriate gemcutter module to this NPC and then right-click to learn how to craft it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要学习这些配方，你必须将对应的宝石切割模块交给该非玩家角色，然后右键点击以学会制作。",
+		-- TODO: tw = "",
+	},
+});
+local PURCHASE_A_MINOR_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION = createLocalizationString({
+	readable = "Purchase a Minor Blackfang Challenge Totem from Z'tenga the Walker at 55.2, 74.8. Use t...",
+	constant = "PURCHASE_A_MINOR_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\nPurchase a Minor Blackfang Challenge Totem from Z'tenga the Walker at |cFFFFFFFF55.2, 74.8|r. Use the totem in the arena at |cFFFFFFFF54.2, 80.8|r to summon Akrrilo.\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买小型黑牙挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤阿克里洛。",
+		-- TODO: tw = "",
+	},
+});
+local KILLING_CERAXAS_WILL_SUMMON_THE_ABANDONED_FEL_PUP_DESCRIPTION = createLocalizationString({
+	readable = "Killing Ceraxas will summon the Abandoned Fel Pup, which offers the quest that rewards...",
+	constant = "KILLING_CERAXAS_WILL_SUMMON_THE_ABANDONED_FEL_PUP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Killing Ceraxas will summon the Abandoned Fel Pup, which offers the quest that rewards the pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀塞拉克斯会召唤被遗弃的邪能幼犬，它会提供奖励该宠物的任务。",
+		-- TODO: tw = "",
+	},
+});
+local PURCHASE_A_PRIME_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION = createLocalizationString({
+	readable = "Purchase a Prime Blackfang Challenge Totem from Z'tenga the Walker at 55.2, 74.8. Use t...",
+	constant = "PURCHASE_A_PRIME_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\nPurchase a Prime Blackfang Challenge Totem from Z'tenga the Walker at |cFFFFFFFF55.2, 74.8|r. Use the totem in the arena at |cFFFFFFFF54.2, 80.8|r to summon Eyepiercer.\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买中级黑牙挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤刺眼者。",
+		-- TODO: tw = "",
+	},
+});
+local AT_THE_BACK_OF_AN_UNDERGROUND_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "At the back of an underground cave.",
+	constant = "AT_THE_BACK_OF_AN_UNDERGROUND_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At the back of an underground cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于地下洞穴的最深处。",
+		-- TODO: tw = "",
+	},
+});
+local DRAIN_THE_BLOOD_MOON_TO_HEALTH_WITH_DRAINED_DESCRIPTION = createLocalizationString({
+	readable = "Drain the Blood Moon to 0% health with Drained Blood Crystals to spawn Remnant of the B...",
+	constant = "DRAIN_THE_BLOOD_MOON_TO_HEALTH_WITH_DRAINED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drain the Blood Moon to 0% health with Drained Blood Crystals to spawn Remnant of the Blood Moon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用被抽干的血水晶将血月的生命值降至 0%，从而刷新血月残骸。",
+		-- TODO: tw = "",
+	},
+});
+local PURCHASE_A_MAJOR_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION = createLocalizationString({
+	readable = "Purchase a Major Blackfang Challenge Totem from Z'tenga the Walker at 55.2, 74.8. Use t...",
+	constant = "PURCHASE_A_MAJOR_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\nPurchase a Major Blackfang Challenge Totem from Z'tenga the Walker at |cFFFFFFFF55.2, 74.8|r. Use the totem in the arena at |cFFFFFFFF54.2, 80.8|r to summon Rendarr.\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买大型黑牙挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤伦达尔。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_10X_SMELLY_MUSK_GLAND_FROM_THE_DIREWING_DESCRIPTION = createLocalizationString({
+	readable = "Collect 10x Smelly Musk Gland from the Direwing Predators (Bats) in Zorammarsh. Once yo...",
+	constant = "COLLECT_10X_SMELLY_MUSK_GLAND_FROM_THE_DIREWING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect 10x Smelly Musk Gland from the Direwing Predators (Bats) in Zorammarsh. Once you have all 10, combine them to lure Rendrak. If you leave Zorammarsh, the Smelly Musk Glands will vanish from your bags.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在佐拉玛什从恐翼掠食者（蝙蝠）身上收集 10 个臭味麝香腺。集齐 10 个后，将它们合成以引诱伦德拉克。如果你离开佐拉玛什，臭味麝香腺会从你的背包中消失。",
+		-- TODO: tw = "",
+	},
+});
+local CAPTURE_STRONGPOINT_EAST_TO_MAKE_HIM_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "Capture Strongpoint (East) to make him spawn.",
+	constant = "CAPTURE_STRONGPOINT_EAST_TO_MAKE_HIM_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Capture Strongpoint (East) to make him spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "占领据点（东）以使其刷新。",
+		-- TODO: tw = "",
+	},
+});
+local CAPTURE_STRONGPOINT_WEST_TO_MAKE_HIM_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "Capture Strongpoint (West) to make him spawn.",
+	constant = "CAPTURE_STRONGPOINT_WEST_TO_MAKE_HIM_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Capture Strongpoint (West) to make him spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "占领据点（西）以使其刷新。",
+		-- TODO: tw = "",
+	},
+});
+local GAIN_STACKS_OF_MARKED_BY_THE_NIGHT_HAUNTER_DESCRIPTION = createLocalizationString({
+	readable = "Gain 10 stacks of Marked by the Night Haunter by either finding The Night Haunter or cl...",
+	constant = "GAIN_STACKS_OF_MARKED_BY_THE_NIGHT_HAUNTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gain 10 stacks of Marked by the Night Haunter by either finding The Night Haunter or clicking Mutilated Corpses.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "找到夜之猎手或点击被残害的尸体，以获得 10 层夜之猎手的标记。",
+		-- TODO: tw = "",
+	},
+});
+local ATTEMPT_TO_TELEPORT_TO_HIM_BY_USING_MASTER_DESCRIPTION = createLocalizationString({
+	readable = "Attempt to teleport to him by using Master Hunter's Seeking Crystal. Do not get knocked...",
+	constant = "ATTEMPT_TO_TELEPORT_TO_HIM_BY_USING_MASTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Attempt to teleport to him by using Master Hunter's Seeking Crystal. Do not get knocked off of his platform.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用猎人大师的寻觅水晶尝试传送到他身边。注意不要被击落到他的平台之外。",
+		-- TODO: tw = "",
+	},
+});
+local FEL_TOUCHED_PET_SUPPLIES_IS_THE_REWARD_FOR_DESCRIPTION = createLocalizationString({
+	readable = "Fel-Touched Pet Supplies is the reward for defeating any of the Tiny Terrors in Tanaan....",
+	constant = "FEL_TOUCHED_PET_SUPPLIES_IS_THE_REWARD_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fel-Touched Pet Supplies is the reward for defeating any of the Tiny Terrors in Tanaan. You can defeat each Tiny Terror once per character per day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败塔纳安任意小恐魔即可获得邪能触碰的宠物补给品作为奖励。每个角色每天可以击败每只小恐魔一次。",
+		-- TODO: tw = "",
+	},
+});
+local AT_THE_TOP_OF_THE_WATCHTOWER_DESCRIPTION = createLocalizationString({
+	readable = "At the top of the watchtower.",
+	constant = "AT_THE_TOP_OF_THE_WATCHTOWER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At the top of the watchtower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在瞭望塔顶部。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_ON_LOOSE_SOIL_AND_THROW_IT_INTO_DESCRIPTION = createLocalizationString({
+	readable = "Click on Loose Soil and throw it into the tree to grab the strange fruit.",
+	constant = "CLICK_ON_LOOSE_SOIL_AND_THROW_IT_INTO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on Loose Soil and throw it into the tree to grab the strange fruit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击松动的泥土并将其扔向树，以摘取奇异果实。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_DAYS_THE_FRUIT_WILL_RIPEN_INTO_THE_DESCRIPTION = createLocalizationString({
+	readable = "After 14 days, the fruit will ripen into the toy.",
+	constant = "AFTER_DAYS_THE_FRUIT_WILL_RIPEN_INTO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After 14 days, the fruit will ripen into the toy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "14 天后，果实会成熟并变成玩具。",
+		-- TODO: tw = "",
+	},
+});
+local EAT_MYSTERIOUS_FRUIT_UNTIL_YOU_GET_THE_POLLEN_DESCRIPTION = createLocalizationString({
+	readable = "Eat Mysterious Fruit until you get the Pollen Protection buff.",
+	constant = "EAT_MYSTERIOUS_FRUIT_UNTIL_YOU_GET_THE_POLLEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Eat |cFFFFD700Mysterious Fruit|r until you get the |cFFFFD700Pollen Protection|r buff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "食用 |cFFFFD700神秘果实|r，直到获得 |cFFFFD700花粉防护|r 增益效果。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_HIM_AND_YOU_WILL_RECEIVE_THE_DESCRIPTION = createLocalizationString({
+	readable = "Talk to him and you will receive the toy.",
+	constant = "TALK_TO_HIM_AND_YOU_WILL_RECEIVE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to him and you will receive the toy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与他交谈即可获得该玩具。",
+		-- TODO: tw = "",
+	},
+});
+local USED_TO_SUMMON_RENDARR_DESCRIPTION = createLocalizationString({
+	readable = "Used to summon Rendarr.",
+	constant = "USED_TO_SUMMON_RENDARR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\nUsed to summon Rendarr.\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用于召唤伦达尔。",
+		-- TODO: tw = "",
+	},
+});
+local USED_TO_SUMMON_AKRRILO_DESCRIPTION = createLocalizationString({
+	readable = "Used to summon Akrrilo.",
+	constant = "USED_TO_SUMMON_AKRRILO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\nUsed to summon Akrrilo.\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用于召唤阿克里洛。",
+		-- TODO: tw = "",
+	},
+});
+local USED_TO_SUMMON_EYEPIERCER_DESCRIPTION = createLocalizationString({
+	readable = "Used to summon Eyepiercer.",
+	constant = "USED_TO_SUMMON_EYEPIERCER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\nUsed to summon Eyepiercer.\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用于召唤刺眼者。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_TOKEN_DROPS_FROM_YOUR_FIRST_TANAAN_RARE_DESCRIPTION = createLocalizationString({
+	readable = "This token drops from your first Tanaan rare killed on any character. If you played dur...",
+	constant = "THIS_TOKEN_DROPS_FROM_YOUR_FIRST_TANAAN_RARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cfffd1818This token drops from your first Tanaan rare killed on any character. If you played during WoD and discarded the item before the introduction of the wardrobe, or if you recently sold the token itself without opening it, you will need to collect the appearance on a different character.\n\nYou CANNOT get these items from opening Baleful tokens purchased from the vendor.|r\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cfffd1818此徽记会在任意角色首次击杀塔纳安稀有怪物时掉落。如果你在德拉诺之王期间玩过，并在幻化系统推出前丢弃了该物品，或者最近在未打开的情况下出售了徽记本身，就需要用另一个角色来收集该外观。\n\n你无法通过开启从商人处购买的不祥徽记来获得这些物品。|r",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAENOR, TANAAN_JUNGLE, {
 	lore = "Tanaan Jungle is a zone in eastern Draenor. It is seat of the Iron Horde's dominion over Draenor and home to the Bleeding Hollow clan, as well as the recently constructed Dark Portal that serves as a time-space gateway between Draenor and Azeroth. The Azerothian expedition mounts a counter-offensive against Iron Horde's operations in their homeworld in a desperate bid to shut down the gateway, with heavy losses that force the remnants to escape elsewhere in order to find allies.",
 	icon = 1048305,
@@ -174,7 +590,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				pet(1468),	-- Bloodbeak (PET!)
 				pet(1586),	-- Cerulean Moth (PET!)
 				pet(1581, {	-- Fen Crab (PET!)
-					description = "Found along the southern coast below Fang'rila.",
+					description = FOUND_ALONG_THE_SOUTHERN_COAST_BELOW_FANGRILA_DESCRIPTION,
 				}),
 				pet(1591),	-- Violet Firefly (PET!)
 			},
@@ -258,7 +674,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 		}),
 		n(PROFESSIONS, {
 			n(94605, {	-- Apexis Gemcutter
-				description = "In order to learn these recipes, you have to take the appropriate gemcutter module to this NPC and then right-click to learn how to craft it.",
+				description = IN_ORDER_TO_LEARN_THESE_RECIPES_YOU_HAVE_DESCRIPTION,
 				coord = { 25.8, 39.7, TANAAN_JUNGLE },
 				requireSkill = JEWELCRAFTING,
 				groups = sharedData({
@@ -2110,7 +2526,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 		n(RARES, {
 			-- Coords have been confirmed on rares except for some noted rares on longer spawn timers.
 			n(92766, {	-- Akrrilo <Shadowhunter of the Blackfang>
-				description = "\nPurchase a Minor Blackfang Challenge Totem from Z'tenga the Walker at |cFFFFFFFF55.2, 74.8|r. Use the totem in the arena at |cFFFFFFFF54.2, 80.8|r to summon Akrrilo.\n\n",
+				description = PURCHASE_A_MINOR_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION,
 				questID = 39399,
 				isDaily = true,
 				coord = { 54.2, 80.8, TANAAN_JUNGLE },
@@ -2189,7 +2605,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				},
 			}),
 			n(90434, {	-- Ceraxas
-				description = "Killing Ceraxas will summon the Abandoned Fel Pup, which offers the quest that rewards the pet.",
+				description = KILLING_CERAXAS_WILL_SUMMON_THE_ABANDONED_FEL_PUP_DESCRIPTION,
 				questID = 38031,
 				isDaily = true,
 				coord = { 31.6, 68.0, TANAAN_JUNGLE },	-- **Coords unconfirmed, relied on wowhead**
@@ -2288,7 +2704,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				groups = { i(127323) },	-- Bracers of Endless Suffering
 			}),
 			n(92819, {	-- Eyepiercer <Crazed Blackfang Warmonger>
-				description = "\nPurchase a Prime Blackfang Challenge Totem from Z'tenga the Walker at |cFFFFFFFF55.2, 74.8|r. Use the totem in the arena at |cFFFFFFFF54.2, 80.8|r to summon Eyepiercer.\n\n",
+				description = PURCHASE_A_PRIME_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION,
 				questID = 39379,
 				isDaily = true,
 				coord = { 54.2, 80.8, TANAAN_JUNGLE },
@@ -2302,7 +2718,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 			n(93168, {	-- Felbore
 				questID = 38775,
 				isDaily = true,
-				description = "At the back of an underground cave.",
+				description = AT_THE_BACK_OF_AN_UNDERGROUND_CAVE_DESCRIPTION,
 				coords = {
 					{ 31.1, 53.3, TANAAN_JUNGLE },	-- cave entrance
 					{ 28.6, 50.8, TANAAN_JUNGLE },	-- felbore
@@ -2486,18 +2902,18 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 			n(91227, {	-- Remnant of the Blood Moon
 				questID = 39159,
 				isDaily = true,
-				description = "Drain the Blood Moon to 0% health with Drained Blood Crystals to spawn Remnant of the Blood Moon.",
+				description = DRAIN_THE_BLOOD_MOON_TO_HEALTH_WITH_DRAINED_DESCRIPTION,
 				coord = { 22.2, 50.6, TANAAN_JUNGLE },
 				groups = { i(127666) },	-- Vial of Red Goo (TOY!)
 			}),
 			n(92817, {	-- Rendarr <Warshaman of the Blackfang>
-				description = "\nPurchase a Major Blackfang Challenge Totem from Z'tenga the Walker at |cFFFFFFFF55.2, 74.8|r. Use the totem in the arena at |cFFFFFFFF54.2, 80.8|r to summon Rendarr.\n\n",
+				description = PURCHASE_A_MAJOR_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION,
 				questID = 39400,
 				isDaily = true,
 				coord = { 54.2, 80.8, TANAAN_JUNGLE },
 			}),
 			n(92627, {	-- Rendrak
-				description = "Collect 10x Smelly Musk Gland from the Direwing Predators (Bats) in Zorammarsh. Once you have all 10, combine them to lure Rendrak. If you leave Zorammarsh, the Smelly Musk Glands will vanish from your bags.",
+				description = COLLECT_10X_SMELLY_MUSK_GLAND_FROM_THE_DIREWING_DESCRIPTION,
 				questID = 38631,
 				isDaily = true,
 				coords = {
@@ -2562,7 +2978,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				groups = { i(127311) },	-- Serpentine Gloves
 			}),
 			n(93001, {	-- Szirek the Twisted
-				description = "Capture Strongpoint (East) to make him spawn.",
+				description = CAPTURE_STRONGPOINT_EAST_TO_MAKE_HIM_SPAWN_DESCRIPTION,
 				questID = 38752,
 				isDaily = true,
 				coord = { 16.2, 56.3, TANAAN_JUNGLE },
@@ -2597,7 +3013,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				groups = { i(127305) },	-- Frayed Hunting Cowl
 			}),
 			n(92977, {	-- The Iron Houndmaster
-				description = "Capture Strongpoint (West) to make him spawn.",
+				description = CAPTURE_STRONGPOINT_WEST_TO_MAKE_HIM_SPAWN_DESCRIPTION,
 				cr = 92969,	-- Strongpoint
 				questID = 38751,
 				isDaily = true,
@@ -2605,7 +3021,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				groups = { i(127321) },	-- Iron Houndmaster's Pauldrons
 			}),
 			n(92636, {	-- The Night Haunter
-				description = "Gain 10 stacks of Marked by the Night Haunter by either finding The Night Haunter or clicking Mutilated Corpses.",
+				description = GAIN_STACKS_OF_MARKED_BY_THE_NIGHT_HAUNTER_DESCRIPTION,
 				questID = 38632,
 				isDaily = true,
 				coords = {	-- **Some coords unconfirmed, probably more spawn points than listed as well**
@@ -2666,7 +3082,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 			}),
 			n(96235, {	-- Xemirkol
 				achievementID = 10334,
-				description = "Attempt to teleport to him by using Master Hunter's Seeking Crystal. Do not get knocked off of his platform.",
+				description = ATTEMPT_TO_TELEPORT_TO_HIM_BY_USING_MASTER_DESCRIPTION,
 				coord = { 69.6, 38.2, TANAAN_JUNGLE },	-- **Coords unconfirmed, relied on wowhead**
 				groups = { title(59) },	-- Predator
 			}),
@@ -2779,7 +3195,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				i(124623),	-- Spineshard Crest
 			}),
 			petbattle(container(127751, {	-- Fel-Touched Pet Supplies
-				description = "Fel-Touched Pet Supplies is the reward for defeating any of the Tiny Terrors in Tanaan. You can defeat each Tiny Terror once per character per day.",
+				description = FEL_TOUCHED_PET_SUPPLIES_IS_THE_REWARD_FOR_DESCRIPTION,
 				groups = {
 					i(127753),	-- Nightmare Bell (PET!)
 					i(127754),	-- Periwinkle Calf (PET!)
@@ -2822,7 +3238,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 			o(241664, {	-- "Borrowed" Enchanted Spyglass
 				questID = 38735,
 				coord = { 25.3, 50.3, TANAAN_JUNGLE },
-				description = "At the top of the watchtower.",
+				description = AT_THE_TOP_OF_THE_WATCHTOWER_DESCRIPTION,
 				groups = { i(128222) },	-- Smokeglass Lens Spyglass
 			}),
 			o(241775, {	-- Brazier of Awakening
@@ -3028,11 +3444,11 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 			}),
 			o(241599, {	-- Strange Fruit
 				questID = 38701,
-				description = "Click on Loose Soil and throw it into the tree to grab the strange fruit.",
+				description = CLICK_ON_LOOSE_SOIL_AND_THROW_IT_INTO_DESCRIPTION,
 				coord = { 64.7, 42.8, TANAAN_JUNGLE },
 				groups = {
 					i(127396,{	-- Strange Green Fruit
-						description = "After 14 days, the fruit will ripen into the toy.",
+						description = AFTER_DAYS_THE_FRUIT_WILL_RIPEN_INTO_THE_DESCRIPTION,
 						groups = {
 							i(127395, {	-- Ripened Strange Fruit
 								i(127394),	-- Podling Camouflage (TOY!)
@@ -3062,7 +3478,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				groups = { i(128220) },	-- Grannok's Lidless Eye
 			}),
 			o(241522, {	-- The Perfect Blossom
-				description = "Eat |cFFFFD700Mysterious Fruit|r until you get the |cFFFFD700Pollen Protection|r buff.",
+				description = EAT_MYSTERIOUS_FRUIT_UNTIL_YOU_GET_THE_POLLEN_DESCRIPTION,
 				questID = 38639,
 				coord = { 40.8, 75.6, TANAAN_JUNGLE },
 				groups = { i(127766) },	-- The Perfect Blossom (TOY!)
@@ -3229,7 +3645,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				}),
 			}),
 			n(95650, {	-- Skoller
-				description = "Talk to him and you will receive the toy.",
+				description = TALK_TO_HIM_AND_YOU_WILL_RECEIVE_THE_DESCRIPTION,
 				coord = { 55.2, 75.0, TANAAN_JUNGLE },
 				groups = { i(128328) },	-- Skoller's Bag of Squirrel Treats (TOY!)
 			}),
@@ -3285,13 +3701,13 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				groups = bubbleDownClassicRep(FACTION_THE_SABERSTALKERS, {
 					{		-- Neutral
 						i(124094, {	-- Major Blackfang Challenge Totem
-							description = "\nUsed to summon Rendarr.\n\n",
+							description = USED_TO_SUMMON_RENDARR_DESCRIPTION,
 						}),
 						i(124093, {	-- Minor Blackfang Challenge Totem
-							description = "\nUsed to summon Akrrilo.\n\n",
+							description = USED_TO_SUMMON_AKRRILO_DESCRIPTION,
 						}),
 						i(124095, {	-- Prime Blackfang Challenge Totem
-							description = "\nUsed to summon Eyepiercer.\n\n",
+							description = USED_TO_SUMMON_EYEPIERCER_DESCRIPTION,
 						}),
 					}, {	-- Friendly
 						i(128453),	-- Saberstalkers Battle Standard
@@ -3336,7 +3752,7 @@ maproot(DRAENOR, TANAAN_JUNGLE, {
 				i(124559),	-- Baleful Choker
 				i(124556),	-- Baleful Spaulders (normal kill)
 				i(128348, {	-- Baleful Spaulders (CI!) (first kill)
-					description = "|cfffd1818This token drops from your first Tanaan rare killed on any character. If you played during WoD and discarded the item before the introduction of the wardrobe, or if you recently sold the token itself without opening it, you will need to collect the appearance on a different character.\n\nYou CANNOT get these items from opening Baleful tokens purchased from the vendor.|r\n",
+					description = THIS_TOKEN_DROPS_FROM_YOUR_FIRST_TANAAN_RARE_DESCRIPTION,
 					groups = {
 						i(128349),	-- Felcast Mantle (Warforged)
 						i(128350),	-- Bladefang Spaulders (Warforged)

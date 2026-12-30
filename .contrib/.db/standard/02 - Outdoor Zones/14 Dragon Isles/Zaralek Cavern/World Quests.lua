@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local GETS_SOMETIMES_REWARDED_AS_BONUS_LOOT_UPON_COMPLETING_DESCRIPTION = createLocalizationString({
+	readable = "Gets sometimes rewarded as bonus loot upon completing the Quest.",
+	constant = "GETS_SOMETIMES_REWARDED_AS_BONUS_LOOT_UPON_COMPLETING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gets sometimes rewarded as bonus loot upon completing the Quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成任务时，有时会作为额外战利品奖励。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 	timeline = { ADDED_10_1_0 },
 	groups = {
@@ -31,7 +51,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						coord = { 58.1, 73.5, ZARALEK_CAVERN },
 						groups = {
 							i(205688, {	-- Glutinous Glitterscale Glob (TOY!)
-								description = "Gets sometimes rewarded as bonus loot upon completing the Quest.",
+								description = GETS_SOMETIMES_REWARDED_AS_BONUS_LOOT_UPON_COMPLETING_DESCRIPTION,
 							}),
 						},
 					}),

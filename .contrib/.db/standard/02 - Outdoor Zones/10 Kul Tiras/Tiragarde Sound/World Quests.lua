@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_WQ_DOESNT_SHOW_UP_ON_THE_MAP_DESCRIPTION = createLocalizationString({
+	readable = "This WQ doesn't show up on the map when active, plot waypoint to find the location!",
+	constant = "THIS_WQ_DOESNT_SHOW_UP_ON_THE_MAP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This WQ doesn't show up on the map when active, plot waypoint to find the location!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个世界任务激活时不会显示在地图上，请标记路径点来找到它的位置！",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -712,7 +732,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				},
 			}),
 			q(52145, {	-- Heave-Ho!
-				description = "This WQ doesn't show up on the map when active, plot waypoint to find the location!",
+				description = THIS_WQ_DOESNT_SHOW_UP_ON_THE_MAP_DESCRIPTION,
 				coord = { 77.10, 76.25, TIRAGARDE_SOUND },
 				groups = {
 					objective(1, {	-- 0/1 "Sea Dog" Grog

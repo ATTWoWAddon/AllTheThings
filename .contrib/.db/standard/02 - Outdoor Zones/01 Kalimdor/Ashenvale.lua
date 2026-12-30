@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_FOUND_ON_THE_BLACKFATHOM_DEEPS_BEACH_DESCRIPTION = createLocalizationString({
+	readable = "Can be found on the Blackfathom Deeps beach in Ashenvale.",
+	constant = "CAN_BE_FOUND_ON_THE_BLACKFATHOM_DEEPS_BEACH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found on the Blackfathom Deeps beach in Ashenvale.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在灰谷的黑暗深渊海滩上找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AUTO_GIVEN_TO_YOU_ONCE_DESCRIPTION = createLocalizationString({
+	readable = "This quest is auto given to you once completing A Trip To The Moonwell.",
+	constant = "THIS_QUEST_IS_AUTO_GIVEN_TO_YOU_ONCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is auto given to you once completing |cFFFFD700A Trip To The Moonwell|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成任务|cFFFFD700月井之旅|r后，此任务会自动交给你。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_PICK_THIS_QUEST_UP_IF_YOU_DESCRIPTION = createLocalizationString({
+	readable = "You can pick this quest up if you abandon the quest by the same name.",
+	constant = "YOU_CAN_PICK_THIS_QUEST_UP_IF_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can pick this quest up if you abandon the quest by the same name.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你放弃同名任务，就可以重新接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_INSIDE_A_LARGE_HOLLOW_TREE_TRUNK_DESCRIPTION = createLocalizationString({
+	readable = "Found inside a large hollow tree trunk.",
+	constant = "FOUND_INSIDE_A_LARGE_HOLLOW_TREE_TRUNK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found inside a large hollow tree trunk.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在一棵巨大的空心树干内找到。",
+		-- TODO: tw = "",
+	},
+});
+local VENDOR_WILL_ONLY_SELL_TO_THOSE_WHO_HAVE_DESCRIPTION = createLocalizationString({
+	readable = "Vendor will only sell to those who have rescued him. Go to Benjari Edune and pick up th...",
+	constant = "VENDOR_WILL_ONLY_SELL_TO_THOSE_WHO_HAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Vendor will only sell to those who have rescued him. Go to Benjari Edune and pick up the quest |cFFFFD700Three Friends of the Forest|r to start the quest chain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "商人只会向曾经救过他的玩家出售物品。前往本贾里·艾杜恩处接取任务|cFFFFD700森林三友|r，开始任务线。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, ASHENVALE, {
 	lore = "Ashenvale is a beautiful forest and ancestral home of the Night Elves that has recently come under attack by the Horde. The capital city of Astranaar is under attack, as well as the forest from the Warsong Lumber Camp.",
 	icon = 236713,
@@ -67,7 +159,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				pet(495),	-- Frog (PET!)
 				pet(450),	-- Maggot (PET!)
 				pet(496, {	-- Rusty Snail (PET!)
-					description = "Can be found on the Blackfathom Deeps beach in Ashenvale.",
+					description = CAN_BE_FOUND_ON_THE_BLACKFATHOM_DEEPS_BEACH_DESCRIPTION,
 				}),
 			},
 		}),
@@ -1202,14 +1294,14 @@ maproot(KALIMDOR, ASHENVALE, {
 				},
 			}),
 			q(13921, {	-- He Who Would Be Forgiven
-				description = "This quest is auto given to you once completing |cFFFFD700A Trip To The Moonwell|r.",
+				description = THIS_QUEST_IS_AUTO_GIVEN_TO_YOU_ONCE_DESCRIPTION,
 				sourceQuest = 13919,	-- A Trip to the Moonwell
 				coord = { 71.3, 60.5, ASHENVALE },
 				timeline = { ADDED_4_0_3 },
 				races = ALLIANCE_ONLY,
 			}),
 			q(14018, {	-- He Who Would Be Forgiven
-				description = "You can pick this quest up if you abandon the quest by the same name.",
+				description = YOU_CAN_PICK_THIS_QUEST_UP_IF_YOU_DESCRIPTION,
 				sourceQuest = 13919,	-- A Trip to the Moonwell
 				qg = 3894,	-- Pelturas Whitemoon
 				coord = { 37.4, 51.8, ASHENVALE },
@@ -1486,7 +1578,7 @@ maproot(KALIMDOR, ASHENVALE, {
 						cr = 3986,	-- Sarilus Foulborne
 					}),
 					i(5816, {	-- Light of Elune
-						description = "Single use. Save this for AQ40 or Naxx.",
+						description = [[~L.SINGLE_USE_SAVE_THIS_FOR_AQ40_OR_NAXX_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1915,7 +2007,7 @@ maproot(KALIMDOR, ASHENVALE, {
 							{ "i", 5519 },	-- Iron Pommel
 							{ "o", 19021 },	-- Rusty Chest
 						},
-						description = "When you kill a slime, it can drop a Rusty Chest which can contain this item.",
+						description = [[~L.WHEN_YOU_KILL_A_SLIME_IT_CAN_DROP_DESCRIPTION]],
 						cr = 3928,	-- Rotting Slime
 					}),
 					i(56664, {	-- Shael'dryn's Bracers
@@ -2006,7 +2098,7 @@ maproot(KALIMDOR, ASHENVALE, {
 					}),
 					objective(2, {	-- 0/1 Dartol's Rod of Transformation
 						provider = { "i", 5462 },	-- Dartol's Rod of Transformation
-						description = "There's a trick to keep this item forever:\nBefore turning in the quest to Raene, destroy the item. Ask Raene for it back. Then turn in the quest. The item will be removed from your inventory. However, since you destroyed the first one, you can then use the Blizzard Item Restoration tool to get your destroyed rod back.",
+						description = [[~L.THERES_A_TRICK_TO_KEEP_THIS_ITEM_FOREVER_DESCRIPTION]],
 					}),
 					-- #endif
 					i(5815),	-- Glacial Stone
@@ -3524,7 +3616,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				},
 			}),
 			o(240617, {	-- Lost Sentinel's Pouch
-				description = "Found inside a large hollow tree trunk.",
+				description = FOUND_INSIDE_A_LARGE_HOLLOW_TREE_TRUNK_DESCRIPTION,
 				coord = { 56.5, 49.3, ASHENVALE },
 				timeline = { ADDED_6_1_0 },
 				modelScale = 0.2,
@@ -3698,7 +3790,7 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			n(6731, {	-- Harlown Darkweave <Leatherworking Supplies>
 				-- #if AFTER CATA
-				description = "Vendor will only sell to those who have rescued him. Go to Benjari Edune and pick up the quest |cFFFFD700Three Friends of the Forest|r to start the quest chain.",
+				description = VENDOR_WILL_ONLY_SELL_TO_THOSE_WHO_HAVE_DESCRIPTION,
 				-- #endif
 				coord = { 18.2, 60.0, ASHENVALE },
 				races = ALLIANCE_ONLY,
@@ -3789,7 +3881,7 @@ maproot(KALIMDOR, ASHENVALE, {
 			}),
 			i(1351, {	-- Fingerbone Bracers
 				-- #if BEFORE 4.0.3
-				description = "This item is only naturally accessible to Alliance players due to the allegiance of the creatures that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+				description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_ALLIANCE_586E8_DESCRIPTION]],
 				-- #endif
 				coords = {
 					-- #if AFTER 10.1.7

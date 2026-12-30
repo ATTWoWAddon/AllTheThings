@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_COMPLETED_ONCE_PER_ACCOUNT_PER_WEEK_DESCRIPTION = createLocalizationString({
+	readable = "Can be completed once per Account per week. Note: Having this quest active will block p...",
+	constant = "CAN_BE_COMPLETED_ONCE_PER_ACCOUNT_PER_WEEK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be completed once per Account per week.\n\nNote: Having this quest active will block picking up 'To Soridormi's Aid' (77679) on any character which logs in while this quest is active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每个账号每周可完成一次。\n\n注意：当此任务处于激活状态时，任何在此任务激活期间登录的角色都将无法接取“援助索莉多米”(77679)。",
+		-- TODO: tw = "",
+	},
+});
+
 local TIME_RIFTS = createHeader({
 	readable = "Time Rift",
 	icon = 2026009,
@@ -490,7 +510,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 						},
 					}),
 					q(77236, {	-- When Time Needs Mending
-						description = "Can be completed once per Account per week.\n\nNote: Having this quest active will block picking up 'To Soridormi's Aid' (77679) on any character which logs in while this quest is active.",
+						description = CAN_BE_COMPLETED_ONCE_PER_ACCOUNT_PER_WEEK_DESCRIPTION,
 						sourceQuest = 77679,	-- To Soridormi's Aid
 						provider = { "n", 204450 },	-- Soridormi
 						coords = {

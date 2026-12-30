@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FIND_BATTERED_BOOK_AND_SUBMERGED_BOTTLE_IN_ORDER_DESCRIPTION = createLocalizationString({
+	readable = "Find 'Battered Book' and 'Submerged Bottle' in order to reveal the Coffer and obtain it...",
+	constant = "FIND_BATTERED_BOOK_AND_SUBMERGED_BOTTLE_IN_ORDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Find 'Battered Book' and 'Submerged Bottle' in order to reveal the Coffer and obtain it's Treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "找到“破损的书”和“沉没的瓶子”以显现宝箱并获取其中的宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_NPCS_AFTER_CLICKING_ON_THE_TREASURE_DESCRIPTION = createLocalizationString({
+	readable = "Talk to 3 NPCs after clicking on the treasure. Enable Quest tracking for detailed infos.",
+	constant = "TALK_TO_NPCS_AFTER_CLICKING_ON_THE_TREASURE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to 3 NPCs after clicking on the treasure.\n\nEnable Quest tracking for detailed infos.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击宝藏后与3名非玩家角色交谈。\n\n启用任务追踪以查看详细信息。",
+		-- TODO: tw = "",
+	},
+});
+local GRAB_THE_MAIL_OVERFLOW_FROM_THE_MAILBOX_IN_DESCRIPTION = createLocalizationString({
+	readable = "Grab the Mail Overflow from the Mailbox in front of the Mailroom.",
+	constant = "GRAB_THE_MAIL_OVERFLOW_FROM_THE_MAILBOX_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grab the Mail Overflow from the Mailbox in front of the Mailroom.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从邮件室前的邮箱中取出溢出邮件。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_AT_RANDOM_LOCATIONS_THROUGHOUT_KARESH_DESCRIPTION = createLocalizationString({
+	readable = "Can be found at random locations throughout K'aresh.",
+	constant = "CAN_BE_FOUND_AT_RANDOM_LOCATIONS_THROUGHOUT_KARESH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found at random locations throughout K'aresh.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在卡雷什各地的随机位置找到。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, KARESH, {
 	n(TREASURES, {
 		header(HEADERS.Achievement, 42741, {	-- Treasures of K'aresh
@@ -26,7 +100,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 				groups = { i(233799) },	-- Submerged Bottle
 			}),
 			o(503375, {	-- Ancient Coffer
-				description = "Find 'Battered Book' and 'Submerged Bottle' in order to reveal the Coffer and obtain it's Treasure.",
+				description = FIND_BATTERED_BOOK_AND_SUBMERGED_BOTTLE_IN_ORDER_DESCRIPTION,
 				coord = { 60.9, 38.4, KARESH },
 				questID = 86416,
 				cost = {
@@ -46,7 +120,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 				questID = 85837,
 			}),
 			o(500046, {	-- Gift of the Brothers
-				description = "Talk to 3 NPCs after clicking on the treasure.\n\nEnable Quest tracking for detailed infos.",
+				description = TALK_TO_NPCS_AFTER_CLICKING_ON_THE_TREASURE_DESCRIPTION,
 				coords = {
 					{ 76.1, 45.3, KARESH },	-- Treasure
 					{ 75.5, 39.8, KARESH },	-- Sahra
@@ -93,7 +167,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 				questID = 91352,
 			}),
 			o(503823, {	-- Mailroom Distribution
-				description = "Grab the Mail Overflow from the Mailbox in front of the Mailroom.",
+				description = GRAB_THE_MAIL_OVERFLOW_FROM_THE_MAILBOX_IN_DESCRIPTION,
 				sourceQuests = { 84967 },	-- The Shadowguard Shattered
 				provider = { "o", 503837 },	-- Mailroom Distribution [Vignette]
 				coord = { 48.1, 64.1, KARESH_TAZAVESH },
@@ -156,7 +230,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 		-- Repeatable
 		-- None phase
 		o(516571, {	-- Broker Exchequer
-			description = "Can be found at random locations throughout K'aresh.",
+			description = CAN_BE_FOUND_AT_RANDOM_LOCATIONS_THROUGHOUT_KARESH_DESCRIPTION,
 			minReputation = { FACTION_THE_KARESH_TRUST, 11 },	-- The K'aresh Trust Renown 11
 			maps = { KARESH_TAZAVESH, KARESH },
 			-- No quest attached to them.
@@ -176,7 +250,7 @@ maproot(KHAZ_ALGAR, KARESH, {
 			},
 		}),
 		o(516444, {	-- Ethereal Pocket-Storage
-			description = "Can be found at random locations throughout K'aresh.",
+			description = CAN_BE_FOUND_AT_RANDOM_LOCATIONS_THROUGHOUT_KARESH_DESCRIPTION,
 			minReputation = { FACTION_THE_KARESH_TRUST, 4 },	-- The K'aresh Trust Renown 4
 			lockCriteria = { 1, "renownID", FACTION_THE_KARESH_TRUST + 0.11 },	-- The K'aresh Trust Renown 11
 			maps = { KARESH_TAZAVESH, KARESH },

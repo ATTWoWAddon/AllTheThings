@@ -2,6 +2,206 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_AROUND_THE_DALARAN_CRATER_DESCRIPTION = createLocalizationString({
+	readable = "Found around the Dalaran Crater.",
+	constant = "FOUND_AROUND_THE_DALARAN_CRATER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found around the Dalaran Crater.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分布于达拉然巨坑周围。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_AROUND_THE_RUINS_OF_ALTERAC_DESCRIPTION = createLocalizationString({
+	readable = "Found around the Ruins of Alterac.",
+	constant = "FOUND_AROUND_THE_RUINS_OF_ALTERAC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found around the Ruins of Alterac.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "分布于奥特兰克废墟周围。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_EXPLORATION_NODE_MIGHT_FAIL_TO_COLLECT_AT_DESCRIPTION = createLocalizationString({
+	readable = "This exploration node might fail to collect at its coordinates, or its location on the...",
+	constant = "THIS_EXPLORATION_NODE_MIGHT_FAIL_TO_COLLECT_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This exploration node might fail to collect at its coordinates, or its location on the map, in the retail version of the game. This is due to erroneous data on Blizzard's end.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在游戏的正式服版本中，此探索节点可能在坐标处或地图位置上无法被采集。这是由于暴雪方面的数据错误造成的。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_D8F68_DESCRIPTION = createLocalizationString({
+	readable = "This version of the quest is given to players that have not completed the wrath gate yet.",
+	constant = "THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_D8F68_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the quest is given to players that have not completed the wrath gate yet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本的任务给予尚未完成愤怒之门的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_64462_DESCRIPTION = createLocalizationString({
+	readable = "This version of the quest is given to players that have completed the wrath gate.",
+	constant = "THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_64462_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the quest is given to players that have completed the wrath gate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本的任务给予已完成愤怒之门的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_MOST_EFFICIENTLY_DONE_DURING_ANNIVERSARY_WITH_DESCRIPTION = createLocalizationString({
+	readable = "This is most efficiently done during Anniversary with Darkmoon Faire for 2x 10% rep buf...",
+	constant = "THIS_IS_MOST_EFFICIENTLY_DONE_DURING_ANNIVERSARY_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is most efficiently done during Anniversary with Darkmoon Faire for 2x 10% rep buff. Might also stack with other reputation buffs from overlapping events like Pilgrim's Bounty and Winds of Mysterious Fortune. However, the 50% buff from Classic Timewalking WILL NOT apply.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在周年庆期间配合暗月马戏团的双倍10%声望增益来完成此内容最为高效。它可能还会与重叠活动（如收获节和神秘命运之风）提供的其他声望增益叠加。但是，经典时空漫游提供的50%增益不会生效。",
+		-- TODO: tw = "",
+	},
+});
+local WARNING_IF_YOU_WANT_THE_ACHIEVEMENTS_YOULL_NEED_DESCRIPTION = createLocalizationString({
+	readable = "WARNING: If you want the achievements, you'll need to follow this step-by-step guide: (...",
+	constant = "WARNING_IF_YOU_WANT_THE_ACHIEVEMENTS_YOULL_NEED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "WARNING: If you want the achievements, you'll need to follow this step-by-step guide: (Credit: Toasts-Atiesh)\n\n1. Track bloom and doom progress using /script AddTrackedAchievement(5365)\n2. Make this a macro\n  /script SelectGossipAvailableQuest(1)\n  /script SelectGossipActiveQuest(1)\n  /script CompleteQuest()\n  /script SelectGossipOption(1)\n  /script AcceptQuest()\n  /click StaticPopup1Button1\n3. Start Quest and then click leave vehicle immediately. (Quest should fail)\n4. Click abandon quest (DO NOT CONFIRM YET!) and then speak to the quest giver.\n5. Use the macro while the abandon quest popup is still open while the npc's Accept Quest dialog is displayed.\nGame should start with a 0/7 wave counter below and u have no plant quest in log.\nClick orbs till zombies spawn 6-8. Then plant NOTHING. (Part of the achievement is to not plant certain types.)\n3 zombies walk to end trigger lawn mower and die. You should now be +1 on your FoS tracker.\nNow a DK ghoul spawns randomly if it lands in a lane with lawnmower wait and u will get another +1 to FoS tracker.\nClick Leave vehicle and repeat steps 3-8\"",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "警告：如果你想要这些成就，你需要按照以下分步指南操作：（鸣谢：图斯特-阿泰什）\n\n1. 使用 /script AddTrackedAchievement(5365) 追踪绽放与毁灭进度\n2. 将其制作成宏\n  /script SelectGossipAvailableQuest(1)\n  /script SelectGossipActiveQuest(1)\n  /script CompleteQuest()\n  /script SelectGossipOption(1)\n  /script AcceptQuest()\n  /click StaticPopup1Button1\n3. 开始任务，然后立即点击离开载具。（任务应该会失败）\n4. 点击放弃任务（先不要确认！），然后与任务给予者对话。\n5. 在放弃任务弹窗仍然打开、同时显示非玩家角色的接受任务对话框时使用该宏。\n游戏应该会开始，下方显示0/7波次计数器，并且任务日志中没有植物任务。\n点击能量球直到生成6-8只僵尸。然后什么都不要种。（成就的一部分就是不种特定种类。）\n3只僵尸走到尽头会触发割草机并死亡。现在你的光辉事迹追踪器应该+1了。\n现在如果一只死亡骑士食尸鬼随机落在有割草机的路线上，等它一会儿，你会再获得光辉事迹追踪器+1。\n点击离开载具并重复步骤3-8\"",
+		-- TODO: tw = "",
+	},
+});
+local MUST_COMPLETE_PART_OF_THE_SILVERPINE_FOREST_QUESTLINE_DESCRIPTION = createLocalizationString({
+	readable = "Must complete part of the Silverpine Forest questline for the quest item to drop.",
+	constant = "MUST_COMPLETE_PART_OF_THE_SILVERPINE_FOREST_QUESTLINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must complete part of the Silverpine Forest questline for the quest item to drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须完成银松森林任务线的一部分，任务物品才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+local WARNING_THIS_ITEM_WILL_BE_MADE_UNAVAILABLE_BUT_DESCRIPTION = createLocalizationString({
+	readable = "WARNING: This item will be made unavailable, but still learnable, by Alliance players....",
+	constant = "WARNING_THIS_ITEM_WILL_BE_MADE_UNAVAILABLE_BUT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "WARNING: This item will be made unavailable, but still learnable, by Alliance players. If you are Alliance, you may want to buy this now.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "警告：此物品将对联盟玩家变为不可用，但仍可学习。如果你是联盟，最好现在就购买。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_PATTERN_IS_VERY_RARE_EXPECT_OF_KILLS_DESCRIPTION = createLocalizationString({
+	readable = "This pattern is very rare. Expect 1000+ of kills before looting it.",
+	constant = "THIS_PATTERN_IS_VERY_RARE_EXPECT_OF_KILLS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This pattern is very rare. Expect 1000+ of kills before looting it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这种配方非常稀有。预计需要击杀1000+次才能拾取到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_ONLY_DROPS_FROM_RISEN_HILLSBRAD_FARMERS_DESCRIPTION = createLocalizationString({
+	readable = "This item only drops from Risen Hillsbrad Farmers, which becomes unavailable to Horde p...",
+	constant = "THIS_ITEM_ONLY_DROPS_FROM_RISEN_HILLSBRAD_FARMERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item only drops from Risen Hillsbrad Farmers, which becomes unavailable to Horde players after completing the Sludge Fields questline due to phasing.\nPhasing can be circumvented with Party Sync, using an Horde alt that hasn't reached the quest progress trigger for this phasing, or using an Alliance alt.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品只从复苏的希尔斯布莱德农夫身上掉落，部落在完成污泥农场任务线后由于位面变化将无法再找到它们。\n可以通过队伍同步、使用一个尚未达到该位面任务进度触发条件的部落小号，或使用一个联盟小号来绕过位面限制。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 	lore =
 		-- #if AFTER CATA
@@ -58,12 +258,12 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 					coord = { 35.4, 69.6, HILLSBRAD_FOOTHILLS },
 				}),
 				pet(1159, {	-- Lofty Libram (PET!)
-					description = "Found around the Dalaran Crater.",
+					description = FOUND_AROUND_THE_DALARAN_CRATER_DESCRIPTION,
 					timeline = { ADDED_5_1_0 },
 				}),
 				pet(452),	-- Red-Tailed Chipmunk (PET!)
 				pet(640, {	-- Snowshoe Hare (PET!)
-					description = "Found around the Ruins of Alterac.",
+					description = FOUND_AROUND_THE_RUINS_OF_ALTERAC_DESCRIPTION,
 				}),
 			},
 		}),
@@ -72,7 +272,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			-- #if AFTER CATA
 			exploration(278, {	-- Brazie Farmstead
 				-- #if AFTER DF
-				description = "This exploration node might fail to collect at its coordinates, or its location on the map, in the retail version of the game. This is due to erroneous data on Blizzard's end.",
+				description = THIS_EXPLORATION_NODE_MIGHT_FAIL_TO_COLLECT_AT_DESCRIPTION,
 				-- #endif
 			}),
 			exploration(1684),	-- Chillwind Point
@@ -114,7 +314,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			exploration(283),	-- Slaughter Hollow
 			exploration(5604, {	-- Sludgeguard Tower
 				-- #if AFTER DF
-				description = "This exploration node might fail to collect at its coordinates, or its location on the map, in the retail version of the game. This is due to erroneous data on Blizzard's end.",
+				description = THIS_EXPLORATION_NODE_MIGHT_FAIL_TO_COLLECT_AT_DESCRIPTION,
 				-- #endif
 			}),
 			exploration(1678),	-- Sofera's Naze
@@ -132,7 +332,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			exploration(1680),	-- The Headland
 			exploration(286, {	-- The Sludge Fields
 				-- #if AFTER DF
-				description = "This exploration node might fail to collect at its coordinates, or its location on the map, in the retail version of the game. This is due to erroneous data on Blizzard's end.",
+				description = THIS_EXPLORATION_NODE_MIGHT_FAIL_TO_COLLECT_AT_DESCRIPTION,
 				-- #endif
 			}),
 			exploration(284),	-- The Uplands
@@ -148,7 +348,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 				OnTooltip = [[_.OnTooltipDB.Ravenholdt]],
 			}),
 			faction(FACTION_SYNDICATE, {	-- Syndicate
-				description = "Neutral is the highest you can currently reach with the Syndicate.\n\nDoing this on will tank your Ravenholdt rep, they're mutually exclusive. Get this done on an alt if you want to.",
+				description = [[~L.NEUTRAL_IS_THE_HIGHEST_YOU_CAN_CURRENTLY_REACH_DESCRIPTION]],
 				minReputation = { FACTION_SYNDICATE, NEUTRAL - 1 },
 				maxReputation = { FACTION_SYNDICATE, NEUTRAL },
 			}),
@@ -555,7 +755,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			q(550, {	-- Battle of Hillsbrad (7/7)
 				-- #if BEFORE 4.0.3
 				-- #if AFTER 3.3.0
-				description = "This version of the quest is given to players that have not completed the wrath gate yet.",
+				description = THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_D8F68_DESCRIPTION,
 				-- #endif
 				-- #endif
 				sourceQuest = 541,	-- Battle of Hillsbrad (6/7)
@@ -576,7 +776,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			q(14351, {	-- Battle of Hillsbrad (7/7)
 				-- #if BEFORE 4.0.3
 				-- #if AFTER 3.3.0
-				description = "This version of the quest is given to players that have completed the wrath gate.",
+				description = THIS_VERSION_OF_THE_QUEST_IS_GIVEN_TO_64462_DESCRIPTION,
 				-- #endif
 				-- #endif
 				sourceQuest = 541,	-- Battle of Hillsbrad (6/7)
@@ -1320,7 +1520,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 				groups = {
 					objective(1, {	-- 0/10 Murloc Head
 						provider = { "i", 3716 },	-- Murloc Head
-						description = "Running joke is that since all adventurers take from the Murlocs is their heads, that's why the drop rate is so low - there's a bunch of headless murlocs running around!",
+						description = [[~L.RUNNING_JOKE_IS_THAT_SINCE_ALL_ADVENTURERS_TAKE_DESCRIPTION]],
 						crs = {
 							14276,	-- Scargil
 							2375,	-- Torn Fin Coastrunner
@@ -1704,7 +1904,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 				groups = {
 					objective(1, {	-- 0/1 Syndicate Missive
 						provider = { "i", 3601 },	-- Syndicate Missive
-						description = "You can choose to bring Valik a drink or kill Syndicates until you get a missive to drop. Your choice.",
+						description = [[~L.YOU_CAN_CHOOSE_TO_BRING_VALIK_A_DRINK_DESCRIPTION]],
 						crs = {
 							2240,	-- Syndicate Footpad
 							2241,	-- Syndicate Thief
@@ -1746,7 +1946,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			-- #if AFTER CATA
 			q(8249, {	-- Junkboxes Needed (Alterac Mountains)
 				-- #if AFTER TWW
-				description = "This is most efficiently done during Anniversary with Darkmoon Faire for 2x 10% rep buff. Might also stack with other reputation buffs from overlapping events like Pilgrim's Bounty and Winds of Mysterious Fortune. However, the 50% buff from Classic Timewalking WILL NOT apply.",
+				description = THIS_IS_MOST_EFFICIENTLY_DONE_DURING_ANNIVERSARY_WITH_DESCRIPTION,
 				-- #endif
 				qgs = {
 					-- #if AFTER 4.3.0
@@ -1811,24 +2011,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			}),
 			q(28748, {	-- Lawn of the Dead
 				-- #if BEFORE 6.0.2
-				description = [[WARNING: If you want the achievements, you'll need to follow this step-by-step guide: (Credit: Toasts-Atiesh)
-
-1. Track bloom and doom progress using /script AddTrackedAchievement(5365)
-2. Make this a macro
-  /script SelectGossipAvailableQuest(1)
-  /script SelectGossipActiveQuest(1)
-  /script CompleteQuest()
-  /script SelectGossipOption(1)
-  /script AcceptQuest()
-  /click StaticPopup1Button1
-3. Start Quest and then click leave vehicle immediately. (Quest should fail)
-4. Click abandon quest (DO NOT CONFIRM YET!) and then speak to the quest giver.
-5. Use the macro while the abandon quest popup is still open while the npc's Accept Quest dialog is displayed.
-Game should start with a 0/7 wave counter below and u have no plant quest in log.
-Click orbs till zombies spawn 6-8. Then plant NOTHING. (Part of the achievement is to not plant certain types.)
-3 zombies walk to end trigger lawn mower and die. You should now be +1 on your FoS tracker.
-Now a DK ghoul spawns randomly if it lands in a lane with lawnmower wait and u will get another +1 to FoS tracker.
-Click Leave vehicle and repeat steps 3-8"]],
+				description = WARNING_IF_YOU_WANT_THE_ACHIEVEMENTS_YOULL_NEED_DESCRIPTION,
 				-- #endif
 				sourceQuest = 28747,	-- Someone Setup the Pumpkin Bomb
 				qg = 49687,	-- Brazie the Botanist
@@ -1867,7 +2050,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 			}),
 			-- #endif
 			q(27480, {	-- Ley Energies
-				description = "Must complete part of the Silverpine Forest questline for the quest item to drop.",
+				description = MUST_COMPLETE_PART_OF_THE_SILVERPINE_FOREST_QUESTLINE_DESCRIPTION,
 				sourceQuest = 27483,	-- Practical Vengeance
 				qs = 61310,	-- Arcane Remnant (QS!)
 				timeline = { ADDED_4_0_3 },
@@ -2660,7 +2843,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 			}),
 			-- #if AFTER CATA
 			q(6681, {	-- The Manor, Ravenholdt (Alterac Mountains)
-				description = "Speak with a Rogue Trainer and use select the chat option to receive the item that gives you this quest.\n\nDO NOT OPEN THE CHEST",
+				description = [[~L.SPEAK_WITH_A_ROGUE_TRAINER_AND_USE_SELECT_DESCRIPTION]],
 				qs = 17126,	-- Seal of Ravenholdt (QS!)
 				qi = 17125,	-- Seal of Ravenholdt (PQI!)
 				timeline = { REMOVED_4_0_3 },
@@ -3372,11 +3555,10 @@ Click Leave vehicle and repeat steps 3-8"]],
 				races = ALLIANCE_ONLY,
 				groups = {
 					i(6055, {	-- Recipe: Fire Protection Potion (RECIPE!)
-						description =
 							-- #if AFTER CATA
-							"WARNING: This item will be made unavailable, but still learnable, by Alliance players. If you are Alliance, you may want to buy this now.",
+							description = WARNING_THIS_ITEM_WILL_BE_MADE_UNAVAILABLE_BUT_DESCRIPTION,
 							-- #else
-							"This item can be sold on the Neutral Auction House to Alliance Alchemists for a... nominal fee.\n\nOnly naturally accessible to Horde players.",
+							description = [[~L.THIS_ITEM_CAN_BE_SOLD_ON_THE_NEUTRAL_D4622_DESCRIPTION]],
 							-- #endif
 						isLimited = true,
 					}),
@@ -3533,7 +3715,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 		-- #endif
 		n(ZONE_DROPS, {
 			i(3668, {	-- Assassin's Contract
-				description = "The assassins spawn as part of a random world event. AFK in Southshore and eventually they'll spawn nearby.",
+				description = [[~L.THE_ASSASSINS_SPAWN_AS_PART_OF_A_RANDOM_DESCRIPTION]],
 				coord = { 50.8, 58.8, HILLSBRAD_FOOTHILLS },
 				timeline = { REMOVED_4_0_3 },
 				races = ALLIANCE_ONLY,
@@ -3576,7 +3758,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 			-- #endif
 			-- #if AFTER 10.1.7
 			i(4767, {	-- Coppercloth Gloves
-				description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",
+				description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_6B844_DESCRIPTION]],
 				coords = {
 					{ 27.8, 42.6, HILLSBRAD_FOOTHILLS },
 					{ 31.0, 43.6, HILLSBRAD_FOOTHILLS },
@@ -3682,7 +3864,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 			-- #if AFTER CATA
 			i(5775, {	-- Pattern: Black Silk Pack (RECIPE!)
 				-- #if AFTER 10.1.7
-				description = "This pattern is very rare. Expect 1000+ of kills before looting it.",
+				description = THIS_PATTERN_IS_VERY_RARE_EXPECT_OF_KILLS_DESCRIPTION,
 				cr = 2242,	-- Syndicate Spy (Alterac Mountains)
 				coords = {
 					{ 58.0, 23.8, HILLSBRAD_FOOTHILLS },
@@ -3705,7 +3887,7 @@ Click Leave vehicle and repeat steps 3-8"]],
 			-- #endif
 			i(1485, {	-- Pitchfork
 				-- #if AFTER 10.1.7
-				description = "This item only drops from Risen Hillsbrad Farmers, which becomes unavailable to Horde players after completing the Sludge Fields questline due to phasing.\nPhasing can be circumvented with Party Sync, using an Horde alt that hasn't reached the quest progress trigger for this phasing, or using an Alliance alt.",
+				description = THIS_ITEM_ONLY_DROPS_FROM_RISEN_HILLSBRAD_FARMERS_DESCRIPTION,
 				-- #endif
 				coords = {
 					-- #if AFTER 10.1.7

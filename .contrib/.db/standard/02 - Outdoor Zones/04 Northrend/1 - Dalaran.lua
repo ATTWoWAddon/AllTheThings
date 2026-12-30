@@ -2,6 +2,566 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_SCHOOLS_OF_ARCANE_MAGIC_BOOKS_SHARE_A_DESCRIPTION = createLocalizationString({
+	readable = "The Schools of Arcane Magic books share a spawn location with generic books. Read the b...",
+	constant = "THE_SCHOOLS_OF_ARCANE_MAGIC_BOOKS_SHARE_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Schools of Arcane Magic books share a spawn location with generic books. Read the books in each location to start the respawn timer, which seems to be 3-4 hours.\n\nThe best time to hunt books is right after a server restart.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "《奥术魔法的学派》系列书籍与普通书籍共用一个刷新位置。在每个位置都读一遍书以启动刷新计时器，刷新时间似乎为3到4小时。\n\n搜寻这些书籍的最佳时机是服务器刚刚重启之后。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_PET_IS_OBTAINED_BY_DOING_THE_FOLLOWING_DESCRIPTION = createLocalizationString({
+	readable = "This pet is obtained by doing the following: 1. Complete the achievement 'Higher Learni...",
+	constant = "THIS_PET_IS_OBTAINED_BY_DOING_THE_FOLLOWING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This pet is obtained by doing the following:\n1. Complete the achievement 'Higher Learning'\n2. Use the newly acquired toy 'The Schools of Arcane Magic - Mastery' and teleport yourself to the spires atop Violet Citadel.\n3. Interact with Archmage Vargoth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只宠物可以通过以下方式获得：\n1. 完成成就‘学富五车’\n2. 使用新获得的玩具‘奥术魔法的学派——精通’，将你传送到紫罗兰城堡顶部的尖塔。\n3. 与大法师瓦格斯互动。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_LOST_THE_BOOK_RHONIN_WILL_PROVIDE_DESCRIPTION = createLocalizationString({
+	readable = "If you lost the book, Rhonin will provide it to you at no charge as long as you have th...",
+	constant = "IF_YOU_LOST_THE_BOOK_RHONIN_WILL_PROVIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you lost the book, Rhonin will provide it to you at no charge as long as you have the achievement. This only works on the character who completed the achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你弄丢了书，只要拥有该成就，罗宁就会免费为你补发。此服务只对完成成就的那个角色有效。",
+		-- TODO: tw = "",
+	},
+});
+local TO_OBTAIN_THIS_PET_DO_CHEER_AT_IT_DESCRIPTION = createLocalizationString({
+	readable = "To obtain this pet do /cheer at it. Note: May go to the closest player who does not alr...",
+	constant = "TO_OBTAIN_THIS_PET_DO_CHEER_AT_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To obtain this pet do /cheer at it.\nNote: May go to the closest player who does not already have the pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要获得这只宠物，请对它使用/cheer。\n注意：它可能会跟随距离最近的、尚未拥有该宠物的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FISHED_UP_FROM_THE_WATERS_OUTSIDE_DESCRIPTION = createLocalizationString({
+	readable = "Can be fished up from the waters outside Violet Hold on WotLK Dalaran.",
+	constant = "CAN_BE_FISHED_UP_FROM_THE_WATERS_OUTSIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be fished up from the waters outside Violet Hold on WotLK Dalaran.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以在《巫妖王之怒》版本的达拉然中，从紫罗兰监狱外的水域钓上来。",
+		-- TODO: tw = "",
+	},
+});
+local DAILY_JEWELCRAFTING_QUESTS_SHIPMENT_BLOOD_JADE_AMULET_VRYKUL_DESCRIPTION = createLocalizationString({
+	readable = "Daily Jewelcrafting quests: Shipment: Blood Jade Amulet - Vrykul can be found on Ymirhe...",
+	constant = "DAILY_JEWELCRAFTING_QUESTS_SHIPMENT_BLOOD_JADE_AMULET_VRYKUL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Daily Jewelcrafting quests:\n\nShipment: Blood Jade Amulet - Vrykul can be found on Ymirheim, in the middle of Icecrown.\n\nShipment: Bright Armor Relic - Revenants/Elementals can be found in Dragonblight, following the mountainside from the Crystal Vice towards Wrathgate.\n\nShipment: Glowing Ivory Figurine - Mammoth can be found in southernmost Storm Peaks, by the road towards K3.\n\nShipment: Intricate Bone Figurine - Proto Dragons can be found in Storm Peaks, in the valley above Brunnhildar Village.\n\nShipment:Shifting Sun Curio - Scourge/Undead can be found as neutral ghosts in Crystalsong Forest, by the Violet Stand beneath Dalaran.\n\nShipment: Wicked Armour Relic - Iron Dwarfs can be found in the Storm Peaks, in a cave between Frosthold and Valkyrion.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "日常珠宝加工任务：\n\n货件：血玉护符 - 维库人可以在冰冠冰川中部的伊米海姆找到。\n\n货件：明亮护甲圣物 - 亡魂和元素生物可以在龙骨荒野找到，沿山腰从水晶峡谷往愤怒之门方向搜寻。\n\n货件：发光的象牙雕像 - 猛犸象可以在风暴峭壁最南部、通往K3的道路旁找到。\n\n货件：精巧的骨质雕像 - 始祖龙可以在风暴峭壁、布伦希尔达村上方的山谷中找到。\n\n货件：变幻的太阳奇物 - 天灾军团/亡灵会以中立幽灵的形态出现在晶歌森林中达拉然下方的紫罗兰之台附近。\n\n货件：邪恶护甲遗物 - 铁矮人可以在风暴峭壁、霜堡与瓦基里安之间的一个洞穴里找到。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_NOW_LEARN_THESE_RECIPES_EVEN_IF_DESCRIPTION = createLocalizationString({
+	readable = "You can now learn these recipes even if the achievements have been completed on a diffe...",
+	constant = "YOU_CAN_NOW_LEARN_THESE_RECIPES_EVEN_IF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can now learn these recipes even if the achievements have been completed on a different character. If your tailor isn't your main, rejoice!  Just speak to Charles Worth and tell him you're ready to learn the patterns.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "现在，即使成就是在另一个角色上完成的，你也可以学习这些配方。如果你的裁缝不是你的主角色，那真是太好了！只需与查尔斯·沃斯交谈，告诉他你已准备好学习图样。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_LEARN_THIS_RECIPE_YOU_MUST_DESCRIPTION = createLocalizationString({
+	readable = "In order to learn this recipe, you must have the Loremaster of Northrend achievement co...",
+	constant = "IN_ORDER_TO_LEARN_THIS_RECIPE_YOU_MUST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to learn this recipe, you must have the Loremaster of Northrend achievement completed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要学习这个配方，你必须完成成就‘诺森德博学者’。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_LEARN_THIS_RECIPE_YOU_MUST_89838_DESCRIPTION = createLocalizationString({
+	readable = "In order to learn this recipe, you must have the Northrend Dungeonmaster achievement co...",
+	constant = "IN_ORDER_TO_LEARN_THIS_RECIPE_YOU_MUST_89838_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to learn this recipe, you must have the Northrend Dungeonmaster achievement completed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要学习这个配方，你必须完成成就‘诺森德地下城大师’。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_HAVE_YOUR_HEARTHSTONE_SET_TO_DALARAN_DESCRIPTION = createLocalizationString({
+	readable = "If you have your hearthstone set to Dalaran, this quest will be available to you.",
+	constant = "IF_YOU_HAVE_YOUR_HEARTHSTONE_SET_TO_DALARAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you have your hearthstone set to Dalaran, this quest will be available to you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你的炉石绑定在达拉然，就可以接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_QUEST_ITEM_CAN_ALSO_DROP_FROM_ANY_DESCRIPTION = createLocalizationString({
+	readable = "The quest item can also drop from any of the new Icecrown Heroic Dungeons.",
+	constant = "THE_QUEST_ITEM_CAN_ALSO_DROP_FROM_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The quest item can also drop from any of the new Icecrown Heroic Dungeons.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该任务物品也可能从冰冠冰川新增的任意英雄地下城中掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_ACQUIRED_THROUGH_THE_ADVENTURE_GUIDE_DESCRIPTION = createLocalizationString({
+	readable = "Can be acquired through the Adventure Guide.",
+	constant = "CAN_BE_ACQUIRED_THROUGH_THE_ADVENTURE_GUIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be acquired through the Adventure Guide.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可以通过冒险指南获得。",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDES_A_NICE_SOURCE_OF_XP_YOU_CAN_DESCRIPTION = createLocalizationString({
+	readable = "Provides a nice source of XP. You can buy and sell this on the AH!",
+	constant = "PROVIDES_A_NICE_SOURCE_OF_XP_YOU_CAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provides a nice source of XP. You can buy and sell this on the AH!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供不错的经验值来源。你可以在拍卖行买卖它！",
+		-- TODO: tw = "",
+	},
+});
+local COOKING_DAILY_QUEST_REWARD_DESCRIPTION = createLocalizationString({
+	readable = "Cooking Daily Quest Reward",
+	constant = "COOKING_DAILY_QUEST_REWARD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cooking Daily Quest Reward",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "烹饪日常任务奖励",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_FROM_GIVEN_COOKING_SUPPLIERS_DESCRIPTION = createLocalizationString({
+	readable = "Only available from given Cooking suppliers.",
+	constant = "ONLY_AVAILABLE_FROM_GIVEN_COOKING_SUPPLIERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available from given Cooking suppliers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只能从特定的烹饪供应商处获得。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FLOOR_OF_THE_DALARAN_VISITORS_CENTER_NEXT_DESCRIPTION = createLocalizationString({
+	readable = "The floor of the Dalaran Visitors Center next to a small book covered table.",
+	constant = "THE_FLOOR_OF_THE_DALARAN_VISITORS_CENTER_NEXT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The floor of the Dalaran Visitors Center next to a small book covered table.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在达拉然访客中心的地板上，紧挨着一张小书桌。",
+		-- TODO: tw = "",
+	},
+});
+local FIRST_FLOOR_OF_THE_VIOLET_CITADEL_ON_THE_DESCRIPTION = createLocalizationString({
+	readable = "First floor of the Violet Citadel on the bottom shelf of the left bookcase on the north...",
+	constant = "FIRST_FLOOR_OF_THE_VIOLET_CITADEL_ON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "First floor of the Violet Citadel on the bottom shelf of the left bookcase on the north side of the room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "紫罗兰城堡一层，房间北侧左侧书柜的最下层。",
+		-- TODO: tw = "",
+	},
+});
+local BETWEEN_THE_TWO_BOOKCASES_ON_THE_SOUTH_SIDE_DESCRIPTION = createLocalizationString({
+	readable = "Between the two bookcases on the south side of the second floor of the Violet Citadel.",
+	constant = "BETWEEN_THE_TWO_BOOKCASES_ON_THE_SOUTH_SIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Between the two bookcases on the south side of the second floor of the Violet Citadel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "紫罗兰城堡二层南侧的两个书柜之间。",
+		-- TODO: tw = "",
+	},
+});
+local ON_A_BOX_ON_THE_UPPER_BALCONY_OF_DESCRIPTION = createLocalizationString({
+	readable = "On a box on the upper balcony of The Threads of Fate.",
+	constant = "ON_A_BOX_ON_THE_UPPER_BALCONY_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On a box on the upper balcony of The Threads of Fate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在命运丝线店上层阳台的一个箱子上。",
+		-- TODO: tw = "",
+	},
+});
+local ON_A_BOX_IN_THE_CORNER_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "On a box in the corner of the Violet Hold near Archmage Timear.",
+	constant = "ON_A_BOX_IN_THE_CORNER_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On a box in the corner of the Violet Hold near Archmage Timear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "紫罗兰监狱角落里，大法师提迈尔附近的一个箱子上。",
+		-- TODO: tw = "",
+	},
+});
+local FIRST_FLOOR_OF_THE_TELEPORTATION_ROOM_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "First floor of the teleportation room of the Violet Gate near a bookcase.",
+	constant = "FIRST_FLOOR_OF_THE_TELEPORTATION_ROOM_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "First floor of the teleportation room of the Violet Gate near a bookcase.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "紫罗兰之门传送室的一楼，靠近一个书架。",
+		-- TODO: tw = "",
+	},
+});
+local SECOND_FLOOR_OF_THE_LEGERDEMAIN_LOUNGE_IN_A_DESCRIPTION = createLocalizationString({
+	readable = "Second floor of the Legerdemain Lounge in a bookcase in the northwest bedroom.",
+	constant = "SECOND_FLOOR_OF_THE_LEGERDEMAIN_LOUNGE_IN_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Second floor of the Legerdemain Lounge in a bookcase in the northwest bedroom.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "戏法旅店二楼西北卧室的书架里。",
+		-- TODO: tw = "",
+	},
+});
+local FIRST_FLOOR_OF_THE_LEGERDEMAIN_LOUNGE_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "First floor of the Legerdemain Lounge in the bookcase nearest the stove.",
+	constant = "FIRST_FLOOR_OF_THE_LEGERDEMAIN_LOUNGE_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "First floor of the Legerdemain Lounge in the bookcase nearest the stove.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "戏法旅店一楼，最靠近炉灶的书架里。",
+		-- TODO: tw = "",
+	},
+});
+local WALKS_AROUND_THE_PURPLE_PARLOUR_DESCRIPTION = createLocalizationString({
+	readable = "Walks around the Purple Parlour.",
+	constant = "WALKS_AROUND_THE_PURPLE_PARLOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Walks around the Purple Parlour.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在紫色会客厅里四处走动。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VENDOR_CAN_BE_FOUND_ON_SOMEONES_TRAVELERS_DESCRIPTION = createLocalizationString({
+	readable = "This vendor can be found on someone's Traveler's Tundra Mammoth.",
+	constant = "THIS_VENDOR_CAN_BE_FOUND_ON_SOMEONES_TRAVELERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This vendor can be found on someone's Traveler's Tundra Mammoth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这名商人可以在某人的旅行者的苔原猛犸象上找到。",
+		-- TODO: tw = "",
+	},
+});
+local INZI_IS_WALKING_AROUND_IN_THE_TAVERN_DESCRIPTION = createLocalizationString({
+	readable = "Inzi is walking around in the Tavern.",
+	constant = "INZI_IS_WALKING_AROUND_IN_THE_TAVERN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inzi is walking around in the Tavern.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "茵琪正在旅店里四处走动。",
+		-- TODO: tw = "",
+	},
+});
+local WHEN_USING_WORMHOLE_GENERATOR_NORTHREND_YOU_HAVE_A_DESCRIPTION = createLocalizationString({
+	readable = "When using Wormhole Generator: Northrend, you have a chance to receive the option 'Unde...",
+	constant = "WHEN_USING_WORMHOLE_GENERATOR_NORTHREND_YOU_HAVE_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When using |cff0070ddWormhole Generator: Northrend|r, you have a chance to receive the option 'Underground...,' which ports you to the vendor. You must have Engineering to use the toy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用|cff0070dd虫洞发生器：诺森德|r时，你有一定几率看到“地下……”这一选项，选择后会把你传送到这名商人处。你必须学会工程学才能使用这个玩具。",
+		-- TODO: tw = "",
+	},
+});
+local MIMBIHI_IS_WALKING_AROUND_IN_THE_TAVERN_DESCRIPTION = createLocalizationString({
+	readable = "Mimbihi is walking around in the Tavern.",
+	constant = "MIMBIHI_IS_WALKING_AROUND_IN_THE_TAVERN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Mimbihi is walking around in the Tavern.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "米姆比希正在旅店里四处走动。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_DANCE_WITH_HER_SHE_WILL_SAY_DESCRIPTION = createLocalizationString({
+	readable = "If you /dance with her, she will say Not bad, though some additional schooling wouldn't...",
+	constant = "IF_YOU_DANCE_WITH_HER_SHE_WILL_SAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you /dance with her, she will say Not bad, though some additional schooling wouldn't hurt! Here, watch my hips... like so! and start dancing.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你对她使用/dance，她会说：不错，不过再上点课也无妨！来，看我的腰胯……就是这样！然后便开始跳舞。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_NPC_HAVE_TWO_POSSIPLE_SPAWNS_AND_ROUTES_DESCRIPTION = createLocalizationString({
+	readable = "This NPC have two possiple spawns and routes: Either leaving The Militiant Mystic in Th...",
+	constant = "THIS_NPC_HAVE_TWO_POSSIPLE_SPAWNS_AND_ROUTES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This NPC have two possiple spawns and routes: Either leaving The Militiant Mystic in The Eventide going to the nearby bank, or leaving the Legerdemain Lounge for a stroll through the Magus Commerce Exchange and back.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个非玩家角色有两个可能的刷新点和巡逻路线：要么从暮色旅店的尚武秘法商店出发前往附近的银行，要么从戏法旅店出发，在魔法商业区逛一圈后返回。",
+		-- TODO: tw = "",
+	},
+});
+local UMBIWA_IS_WALKING_AROUND_IN_THE_TAVERN_DESCRIPTION = createLocalizationString({
+	readable = "Umbiwa is walking around in the Tavern.",
+	constant = "UMBIWA_IS_WALKING_AROUND_IN_THE_TAVERN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Umbiwa is walking around in the Tavern.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "乌姆比瓦正在旅店里四处走动。",
+		-- TODO: tw = "",
+	},
+});
+
 local EMBLEM_OF_TRIUMPH_QUARTERMASTER_GROUPS = {
 	emot(1, i(44711, {	-- Argent Crusade Commendation Badge
 		timeline = { DELETED_6_0_2 },
@@ -865,7 +1425,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}),
 						-- #endif
 						n(106887, {	-- Cravitz Lorent <Shady Book Dealer>
-							description = "This vendor is not always present. It can appear in either version of Dalaran.",
+							description = [[~L.THIS_VENDOR_IS_NOT_ALWAYS_PRESENT_IT_CAN_DESCRIPTION]],
 							coord = { 47.0, 28.1, NORTHREND_THE_UNDERBELLY },
 							timeline = { ADDED_7_0_3 },
 							groups = {
@@ -1206,14 +1766,14 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					requireSkill = COOKING,
 				}),
 				ach(1956, {	-- Higher Learning
-					description = "The Schools of Arcane Magic books share a spawn location with generic books. Read the books in each location to start the respawn timer, which seems to be 3-4 hours.\n\nThe best time to hunt books is right after a server restart.",
+					description = THE_SCHOOLS_OF_ARCANE_MAGIC_BOOKS_SHARE_A_DESCRIPTION,
 					groups = {
 						i(44738, {	-- Kirin Tor Familiar (PET!)
-							description = "This pet is obtained by doing the following:\n1. Complete the achievement 'Higher Learning'\n2. Use the newly acquired toy 'The Schools of Arcane Magic - Mastery' and teleport yourself to the spires atop Violet Citadel.\n3. Interact with Archmage Vargoth.",
+							description = THIS_PET_IS_OBTAINED_BY_DOING_THE_FOLLOWING_DESCRIPTION,
 							timeline = { ADDED_3_0_3 },
 						}),
 						i(43824, {	-- The Schools of Arcane Magic - Mastery (TOY!)
-							description = "If you lost the book, Rhonin will provide it to you at no charge as long as you have the achievement. This only works on the character who completed the achievement.",
+							description = IF_YOU_LOST_THE_BOOK_RHONIN_WILL_PROVIDE_DESCRIPTION,
 							cr = 16128,	-- Rhonin <Leader of the Kirin Tor>
 						}),
 					},
@@ -1354,7 +1914,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 			-- #if AFTER MOP
 			filter(BATTLE_PETS, {
 				pet(1604, {	-- Nethaera's Light (PET!)
-					description = "To obtain this pet do /cheer at it.\nNote: May go to the closest player who does not already have the pet.",
+					description = TO_OBTAIN_THIS_PET_DO_CHEER_AT_IT_DESCRIPTION,
 					coords = {
 						{ 41.2, 41.6, NORTHREND_DALARAN },
 						{ 53.3, 35.3, NORTHREND_DALARAN },
@@ -1514,7 +2074,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					}),
 					i(43659, {	-- Bloodied Prison Shank
 						timeline = { ADDED_3_0_2 },
-						description = "Can be fished up from the waters outside Violet Hold on WotLK Dalaran.",
+						description = CAN_BE_FISHED_UP_FROM_THE_WATERS_OUTSIDE_DESCRIPTION,
 					}),
 					o(193402, {	-- Rusted Prisoner's Footlocker
 						coord = { 64.5, 73.8, NORTHREND_DALARAN },
@@ -1565,7 +2125,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						groups = TIFFANY_JEWELCRAFTING_RECIPES,
 					}),
 					n(28701, {	-- Timothy Jones <Jewelcrafting Trainer>
-						description = "Daily Jewelcrafting quests:\n\nShipment: Blood Jade Amulet - Vrykul can be found on Ymirheim, in the middle of Icecrown.\n\nShipment: Bright Armor Relic - Revenants/Elementals can be found in Dragonblight, following the mountainside from the Crystal Vice towards Wrathgate.\n\nShipment: Glowing Ivory Figurine - Mammoth can be found in southernmost Storm Peaks, by the road towards K3.\n\nShipment: Intricate Bone Figurine - Proto Dragons can be found in Storm Peaks, in the valley above Brunnhildar Village.\n\nShipment:Shifting Sun Curio - Scourge/Undead can be found as neutral ghosts in Crystalsong Forest, by the Violet Stand beneath Dalaran.\n\nShipment: Wicked Armour Relic - Iron Dwarfs can be found in the Storm Peaks, in a cave between Frosthold and Valkyrion.",
+						description = DAILY_JEWELCRAFTING_QUESTS_SHIPMENT_BLOOD_JADE_AMULET_VRYKUL_DESCRIPTION,
 						coord = { 40.3, 35.1, NORTHREND_DALARAN },
 						groups = appendGroups(WRATH_JEWELCRAFTING,TIMOTHY_JEWELCRAFTING_RECIPES),
 					}),
@@ -1591,7 +2151,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				prof(TAILORING, {
 					n(28699, {	-- Charles Worth <Tailoring Trainer>
 						-- #if AFTER 6.2.2
-						description = "You can now learn these recipes even if the achievements have been completed on a different character. If your tailor isn't your main, rejoice!  Just speak to Charles Worth and tell him you're ready to learn the patterns.",
+						description = YOU_CAN_NOW_LEARN_THESE_RECIPES_EVEN_IF_DESCRIPTION,
 						-- #endif
 						coord = { 36.3, 33.4, NORTHREND_DALARAN },
 						requireSkill = TAILORING,
@@ -1603,12 +2163,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 									1360,	-- Loremaster of Northrend (H)
 									-- #endif
 								},
-								description = "In order to learn this recipe, you must have the Loremaster of Northrend achievement completed.",
+								description = IN_ORDER_TO_LEARN_THIS_RECIPE_YOU_MUST_DESCRIPTION,
 								requireSkill = TAILORING,
 							}),
 							r(56016, {	-- Wispcloak
 								sourceAchievement = 1288,	-- Northrend Dungeonmaster
-								description = "In order to learn this recipe, you must have the Northrend Dungeonmaster achievement completed.",
+								description = IN_ORDER_TO_LEARN_THIS_RECIPE_YOU_MUST_89838_DESCRIPTION,
 								requireSkill = TAILORING,
 							}),
 						}),
@@ -1926,7 +2486,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				})),
 				q(29073, {	-- Make Haste to Orgrimmar!
 					-- #if BEFORE 6.2.0
-					description = "If you have your hearthstone set to Dalaran, this quest will be available to you.",
+					description = IF_YOU_HAVE_YOUR_HEARTHSTONE_SET_TO_DALARAN_DESCRIPTION,
 					-- #endif
 					providers = {
 						{ "o", 208317 },	-- Warchief's Command Board
@@ -1942,7 +2502,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}),
 				q(29071, {	-- Make Haste to Stormwind!
 					-- #if BEFORE 6.2.0
-					description = "If you have your hearthstone set to Dalaran, this quest will be available to you.",
+					description = IF_YOU_HAVE_YOUR_HEARTHSTONE_SET_TO_DALARAN_DESCRIPTION,
 					-- #endif
 					providers = {
 						{ "o", 208316 },	-- Hero's Call Board
@@ -2249,7 +2809,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				-- #if ANYCLASSIC
 				applyclassicphase(WRATH_PHASE_FOUR, q(78752, {	-- Proof of Demise: Titan Rune Protocol Gamma
 					-- #if BEFORE 4.0.1
-					description = "The quest item can also drop from any of the new Icecrown Heroic Dungeons.",
+					description = THE_QUEST_ITEM_CAN_ALSO_DROP_FROM_ANY_DESCRIPTION,
 					-- #endif
 					qg = 20735,	-- Archmage Lan'dalock
 					coord = { 57.6, 66.8, NORTHREND_DALARAN },
@@ -2561,7 +3121,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					qi = 39740,	-- Kirin Tor Signet (PQI!)
 				}),
 				q(39210, {	-- The Magical Kingdom of Dalaran (Adventure Guide)
-					description = "Can be acquired through the Adventure Guide.",
+					description = CAN_BE_ACQUIRED_THROUGH_THE_ADVENTURE_GUIDE_DESCRIPTION,
 					timeline = { ADDED_6_2_0 },
 					isBreadcrumb = true,
 				}),
@@ -2732,7 +3292,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 			n(REWARDS, {
 				container(46007, {	-- Bag of Fishing Treasures
 					provider = { "n", 28742 },	-- Marcia Chase
-					description = "Fishing Daily Quest Reward",
+					description = [[~L.FISHING_DAILY_QUEST_REWARD_DESCRIPTION]],
 					requireSkill = FISHING,
 					groups = {
 						applyclassicphase(WRATH_PHASE_TWO, i(45862)),	-- Bold Stormjewel
@@ -2757,7 +3317,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						i(40195),	-- Pygmy Oil
 						i(46004, {	-- Sealed Vial of Poison
 							-- #if ANYCLASSIC
-							description = "Provides a nice source of XP. You can buy and sell this on the AH!",
+							description = PROVIDES_A_NICE_SOURCE_OF_XP_YOU_CAN_DESCRIPTION,
 							-- #endif
 						}),
 						i(36784),	-- Siren's Tear
@@ -2779,7 +3339,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				container(44113, {	-- Small Spice Bag
-					description = "Cooking Daily Quest Reward",
+					description = COOKING_DAILY_QUEST_REWARD_DESCRIPTION,
 					requireSkill = COOKING,
 					groups = {
 						currency(81),	-- Epicurean's Award
@@ -2787,7 +3347,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						i(33925),	-- Recipe: Delicious Chocolate Cake (RECIPE!)
 						i(33871),	-- Recipe: Stormchops (RECIPE!)
 						i(43007, {	-- Northern Spices
-							description = "Only available from given Cooking suppliers."
+							description = ONLY_AVAILABLE_FROM_GIVEN_COOKING_SUPPLIERS_DESCRIPTION
 						}),
 						i(44228),	-- Baby Spice
 						i(44114),	-- Old Spices
@@ -2796,35 +3356,35 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 			}),
 			n(TREASURES, {
 				o(192709, {	-- The Schools of Arcane Magic - Abjuration
-					description = "The floor of the Dalaran Visitors Center next to a small book covered table.",
+					description = THE_FLOOR_OF_THE_DALARAN_VISITORS_CENTER_NEXT_DESCRIPTION,
 					coord = { 52.2, 54.8, NORTHREND_DALARAN },
 				}),
 				o(192710, {	-- The Schools of Arcane Magic - Conjuration
-					description = "First floor of the Violet Citadel on the bottom shelf of the left bookcase on the north side of the room.",
+					description = FIRST_FLOOR_OF_THE_VIOLET_CITADEL_ON_THE_DESCRIPTION,
 					coord = { 31.0, 46.7, NORTHREND_DALARAN },
 				}),
 				o(192711, {	-- The Schools of Arcane Magic - Divination
-					description = "Between the two bookcases on the south side of the second floor of the Violet Citadel.",
+					description = BETWEEN_THE_TWO_BOOKCASES_ON_THE_SOUTH_SIDE_DESCRIPTION,
 					coord = { 26.5, 52.2, NORTHREND_DALARAN },
 				}),
 				o(192713, {	-- The Schools of Arcane Magic - Enchantment
-					description = "On a box on the upper balcony of The Threads of Fate.",
+					description = ON_A_BOX_ON_THE_UPPER_BALCONY_OF_DESCRIPTION,
 					coord = { 43.6, 46.7, NORTHREND_DALARAN },
 				}),
 				o(192865, {	-- The Schools of Arcane Magic - Illusion
-					description = "On a box in the corner of the Violet Hold near Archmage Timear.",
+					description = ON_A_BOX_IN_THE_CORNER_OF_THE_DESCRIPTION,
 					coord = { 64.4, 52.3, NORTHREND_DALARAN },
 				}),
 				o(192708, {	-- The Schools of Arcane Magic - Introduction
-					description = "First floor of the teleportation room of the Violet Gate near a bookcase.",
+					description = FIRST_FLOOR_OF_THE_TELEPORTATION_ROOM_OF_THE_DESCRIPTION,
 					coord = { 56.7, 45.5, NORTHREND_DALARAN },
 				}),
 				o(192866, {	-- The Schools of Arcane Magic - Necromancy
-					description = "Second floor of the Legerdemain Lounge in a bookcase in the northwest bedroom.",
+					description = SECOND_FLOOR_OF_THE_LEGERDEMAIN_LOUNGE_IN_A_DESCRIPTION,
 					coord = { 46.8, 39.1, NORTHREND_DALARAN },
 				}),
 				o(192867, {	-- The Schools of Arcane Magic - Transmutation
-					description = "First floor of the Legerdemain Lounge in the bookcase nearest the stove.",
+					description = FIRST_FLOOR_OF_THE_LEGERDEMAIN_LOUNGE_IN_THE_DESCRIPTION,
 					coord = { 46.8, 40.0, NORTHREND_DALARAN },
 				}),
 			}),
@@ -2873,7 +3433,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}),
 				n(32631, {	-- Alfred Copperworth <Butler>
 					coord = { 26.2, 39.2, NORTHREND_DALARAN },
-					description = "Walks around the Purple Parlour.",
+					description = WALKS_AROUND_THE_PURPLE_PARLOUR_DESCRIPTION,
 					groups = {
 						i(33451),	-- Fillet of Icefin
 						i(33452),	-- Honey-Spiced Lichen
@@ -2953,7 +3513,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 						}, {	-- Revered
 							i(50368, {	-- Arcanum of Burning Mysteries
 								-- #if BEFORE MOP
-								description = "This version is only visible on the vendor when you aren't at the required reputation to purchase it yet on your current character.",
+								description = [[~L.THIS_VERSION_IS_ONLY_VISIBLE_ON_THE_VENDOR_DESCRIPTION]],
 								-- #endif
 								timeline = { REMOVED_5_0_4 },
 								filterID = CONSUMABLES,
@@ -3473,7 +4033,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					providers = {
 						{ "i", 44235 },	-- Traveler's Tundra Mammoth (A) (MOUNT!)
 					},
-					description = "This vendor can be found on someone's Traveler's Tundra Mammoth.",
+					description = THIS_VENDOR_CAN_BE_FOUND_ON_SOMEONES_TRAVELERS_DESCRIPTION,
 					groups = {
 						i(44737),	-- Draenic Silk Robes
 					},
@@ -3637,7 +4197,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				-- #endif
 				n(28682, {	-- Inzi Charmlight <Barmaid>
 					coord = { 44.2, 62.3, NORTHREND_DALARAN },
-					description = "Inzi is walking around in the Tavern.",
+					description = INZI_IS_WALKING_AROUND_IN_THE_TAVERN_DESCRIPTION,
 					races = ALLIANCE_ONLY,
 					groups = {
 						i(35948),	-- Savory Snowplum
@@ -3715,7 +4275,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				n(35826, {	-- Kaye Toogie
-					description = "When using |cff0070ddWormhole Generator: Northrend|r, you have a chance to receive the option 'Underground...,' which ports you to the vendor. You must have Engineering to use the toy.",
+					description = WHEN_USING_WORMHOLE_GENERATOR_NORTHREND_YOU_HAVE_A_DESCRIPTION,
 					requireSkill = ENGINEERING,
 					groups = {
 						i(16054, {	-- Schematic: Arcanite Dragonling (RECIPE!)
@@ -3924,7 +4484,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}),
 				n(32420, {	-- Mimbihi <Barmaid>
 					coord = { 67.4, 32.2, NORTHREND_DALARAN },
-					description = "Mimbihi is walking around in the Tavern.",
+					description = MIMBIHI_IS_WALKING_AROUND_IN_THE_TAVERN_DESCRIPTION,
 					races = HORDE_ONLY,
 					groups = {
 						i(35948),	-- Savory Snowplum
@@ -3932,7 +4492,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 					},
 				}),
 				n(29529, {	-- Ninsianna <Relics>
-					description = "If you /dance with her, she will say Not bad, though some additional schooling wouldn't hurt! Here, watch my hips... like so! and start dancing.",
+					description = IF_YOU_DANCE_WITH_HER_SHE_WILL_SAY_DESCRIPTION,
 					-- #if BEFORE MOP
 					groups = sharedData({ timeline = { REMOVED_5_0_4 } }, {
 						emof(30, i(50458)),	-- Bizuri's Totem of Shattered Ice
@@ -4082,7 +4642,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				}),
 				-- #if AFTER CATA
 				n(32712, {	-- The Amazing Zanzo
-					description = "This NPC have two possiple spawns and routes: Either leaving The Militiant Mystic in The Eventide going to the nearby bank, or leaving the Legerdemain Lounge for a stroll through the Magus Commerce Exchange and back.",
+					description = THIS_NPC_HAVE_TWO_POSSIPLE_SPAWNS_AND_ROUTES_DESCRIPTION,
 					groups = {
 						{
 							recipeID = 28272,	-- Polymorph (Pig)
@@ -4093,7 +4653,7 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 				-- #endif
 				n(32419, {	-- Umbiwa <Barmaid>
 					coord = { 67.4, 32.2, NORTHREND_DALARAN },
-					description = "Umbiwa is walking around in the Tavern.",
+					description = UMBIWA_IS_WALKING_AROUND_IN_THE_TAVERN_DESCRIPTION,
 					races = HORDE_ONLY,
 					sym = {{ "sub", "common_vendor", 32420 }},	-- Mimbihi <Barmaid>
 				}),

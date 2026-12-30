@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local EXACT_POINT_IN_THE_WORLD_WILL_BE_WITHIN_DESCRIPTION = createLocalizationString({
+	readable = "Exact point in the world will be within a light pink beam of light when using the 'Self...",
+	constant = "EXACT_POINT_IN_THE_WORLD_WILL_BE_WITHIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Exact point in the world will be within a light pink beam of light when using the 'Selfie Camera MkII' near the proper location.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在合适位置附近使用“自拍相机二代”时，世界中的准确位置会出现在一道淡粉色光束中。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THALDRASZUS, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -47,7 +67,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 			}),
 			ach(16518),	-- Explore Thaldraszus
 			ach(16634, {	-- Framing a New Perspective
-				description = "Exact point in the world will be within a light pink beam of light when using the 'Selfie Camera MkII' near the proper location.",
+				description = EXACT_POINT_IN_THE_WORLD_WILL_BE_WITHIN_DESCRIPTION,
 				groups = {
 					crit(55994, {	-- The Seat of the Aspects
 						coord = { 56.1, 44.4, VALDRAKKEN },

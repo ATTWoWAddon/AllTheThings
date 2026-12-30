@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local TAKE_THIS_TO_TALAN_THE_ANTIQUARY_IN_ORIBOS_B398B_DESCRIPTION = createLocalizationString({
+	readable = "Take this to Ta'lan the Antiquary in Oribos (downstairs in The Broker's Den) (51.4, 42.9).",
+	constant = "TAKE_THIS_TO_TALAN_THE_ANTIQUARY_IN_ORIBOS_B398B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Take this to Ta'lan the Antiquary in Oribos (downstairs in The Broker's Den) |cffffffff(51.4, 42.9)|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物品交给奥利波斯的古董商塔兰（在掮客巢穴楼下）|cffffffff(51.4, 42.9)|r。",
+		-- TODO: tw = "",
+	},
+});
+local SOLD_FOR_OF_A_TRADE_GOOD_WHICH_CHANGES_DESCRIPTION = createLocalizationString({
+	readable = "Sold for 20-30 of a trade good which changes every day. And sometimes it's not even on...",
+	constant = "SOLD_FOR_OF_A_TRADE_GOOD_WHICH_CHANGES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Sold for 20-30 of a trade good which changes every day. And sometimes it's not even on the vendor!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "售价为 20-30 个每日更换的贸易货物。而且有时商人那里甚至没有它！",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, REVENDRETH, {
 	n(VENDORS, {
 		n(158986, {	-- Absolooshun <Innkeeper>
@@ -257,14 +295,14 @@ maproot(SHADOWLANDS, REVENDRETH, {
 					},
 				}),
 				i(180973, {	-- Necklace of Dredbat Fangs
-					description = "Take this to Ta'lan the Antiquary in Oribos (downstairs in The Broker's Den) |cffffffff(51.4, 42.9)|r.",
+					description = TAKE_THIS_TO_TALAN_THE_ANTIQUARY_IN_ORIBOS_B398B_DESCRIPTION,
 				}),
 				i(181799),	-- Extra Large Hat
 				i(182298),	-- Kaja'Extreme
 				i(182702),	-- Phial of Black Muck Dye
 				i(182163),	-- Strength of Blood
 				i(187886, {	-- Technique: Mark of the Gloomstalker Dredbat (RECIPE!)
-					description = "Sold for 20-30 of a trade good which changes every day. And sometimes it's not even on the vendor!",
+					description = SOLD_FOR_OF_A_TRADE_GOOD_WHICH_CHANGES_DESCRIPTION,
 					timeline = { ADDED_9_1_5 },
 				}),
 			},

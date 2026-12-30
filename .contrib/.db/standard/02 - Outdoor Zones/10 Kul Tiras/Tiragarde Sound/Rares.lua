@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local MOUNT_THE_HORSE_LOCATED_AT_AND_RIDE_IT_DESCRIPTION = createLocalizationString({
+	readable = "Mount the horse located at 62.1, 51.8 and ride it to Roan Berthold at 67.3, 51.6.",
+	constant = "MOUNT_THE_HORSE_LOCATED_AT_AND_RIDE_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Mount the horse located at 62.1, 51.8 and ride it to Roan Berthold at 67.3, 51.6.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "骑上位于 62.1, 51.8 的马，将它骑到 67.3, 51.6 处的罗恩·伯托尔德那里。",
+		-- TODO: tw = "",
+	},
+});
+local IT_LOOKS_LIKE_THIS_NPC_DIDNT_MAKE_IT_DESCRIPTION = createLocalizationString({
+	readable = "It looks like this NPC didn't make it to live from beta.",
+	constant = "IT_LOOKS_LIKE_THIS_NPC_DIDNT_MAKE_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "It looks like this NPC didn't make it to live from beta.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个角色似乎没能从测试版保留到正式服。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -115,7 +153,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				},
 			}),
 			n(130350, {	-- Guardian of the Spring
-				description = "Mount the horse located at 62.1, 51.8 and ride it to Roan Berthold at 67.3, 51.6.",
+				description = MOUNT_THE_HORSE_LOCATED_AT_AND_RIDE_IT_DESCRIPTION,
 				questID = 49983,	-- Ride Horse Back
 				coord = { 62.1, 51.8, TIRAGARDE_SOUND },	-- Guardian of the Spring
 			}),
@@ -344,7 +382,7 @@ maproot(KUL_TIRAS, TIRAGARDE_SOUND, {
 				},
 			}),
 			n(132052, {	-- Vol'Jim
-				description = "It looks like this NPC didn't make it to live from beta.",
+				description = IT_LOOKS_LIKE_THIS_NPC_DIDNT_MAKE_IT_DESCRIPTION,
 				timeline = { CREATED_8_0_1 },
 			}),
 		}),

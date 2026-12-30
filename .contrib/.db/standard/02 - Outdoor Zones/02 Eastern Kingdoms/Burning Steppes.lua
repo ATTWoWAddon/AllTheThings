@@ -2,6 +2,242 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_DESCRIPTION = createLocalizationString({
+	readable = "This is a race-specific quest where different races get different versions of this ques...",
+	constant = "THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Humans, Dwarfs, Void Elves, Kul Tirans, and Dark Iron Dwarfs. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution for Human, Dwarf and Dark Iron Dwarf:\n2 Hides, 4 Handfuls of Mud, and 2 Spools of Thread.\n\nSolution for Void Elf:\n3 Hides, 2 Handfuls of Mud, and 1 Spool of Thread.\n\nSolution for Kul Tiran:\n4 Hides, 1 Handful of Mud, and 3 Spools of Thread.\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个种族专属任务，不同种族会获得此任务的不同版本。此版本仅适用于人类、矮人、虚空精灵、库尔提拉斯人和黑铁矮人。完成此任务可能会同时计入此任务的其他版本，反之亦然。\n\n\n人类、矮人和黑铁矮人的答案：\n2张兽皮、4把泥土和2团线。\n\n虚空精灵的答案：\n3张兽皮、2把泥土和1团线。\n\n库尔提拉斯人的答案：\n4张兽皮、1把泥土和3团线。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_B3F4B_DESCRIPTION = createLocalizationString({
+	readable = "This is a race-specific quest where different races get different versions of this ques...",
+	constant = "THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_B3F4B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Draenei, Worgen, Tushui Pandaren, Lightforged Draenei, and Alliance Dracthyr. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n4 Hides\n1 Handful of Mud\n3 Spools of Thread",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个种族专属任务，不同种族会获得此任务的不同版本。此版本仅适用于德莱尼、狼人、土水派熊猫人、光铸德莱尼和联盟龙希尔。完成此任务可能会同时计入此任务的其他版本，反之亦然。\n\n\n答案：\n\n4张兽皮\n1把泥土\n3团线",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_DBFC0_DESCRIPTION = createLocalizationString({
+	readable = "This is a race-specific quest where different races get different versions of this ques...",
+	constant = "THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_DBFC0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Gnomes and Mechagnomes. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n1 Hide\n3 Handfuls of Mud\n4 Spools of Thread",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个种族专属任务，不同种族会获得此任务的不同版本。此版本仅适用于侏儒和机械侏儒。完成此任务可能会同时计入此任务的其他版本，反之亦然。\n\n\n答案：\n\n1张兽皮\n3把泥土\n4团线",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_ADF68_DESCRIPTION = createLocalizationString({
+	readable = "This is a race-specific quest where different races get different versions of this ques...",
+	constant = "THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_ADF68_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Night Elves. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n3 Hides\n2 Handfuls of Mud\n1 Spool of Thread",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个种族专属任务，不同种族会获得此任务的不同版本。此版本仅适用于暗夜精灵。完成此任务可能会同时计入此任务的其他版本，反之亦然。\n\n\n答案：\n\n3张兽皮\n2把泥土\n1团线",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_401C6_DESCRIPTION = createLocalizationString({
+	readable = "This is a race-specific quest where different races get different versions of this ques...",
+	constant = "THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_401C6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Orcs, Undead, and Mag'har Orcs. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n2 Hides\n4 Handfuls of Mud\n2 Spools of Thread",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个种族专属任务，不同种族会获得此任务的不同版本。此版本仅适用于兽人、亡灵和玛格汉兽人。完成此任务可能会同时计入此任务的其他版本，反之亦然。\n\n\n答案：\n\n2张兽皮\n4把泥土\n2团线",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_C7A35_DESCRIPTION = createLocalizationString({
+	readable = "This is a race-specific quest where different races get different versions of this ques...",
+	constant = "THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_C7A35_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Tauren, Huojin Pandaren, Highmountain Tauren, and Horde Dracthyr. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n4 Hides\n1 Handful of Mud\n3 Spools of Thread",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个种族专属任务，不同种族会获得此任务的不同版本。此版本仅适用于牛头人、火金派熊猫人、至高岭牛头人和部落龙希尔。完成此任务可能会同时计入此任务的其他版本，反之亦然。\n\n\n答案：\n\n4张兽皮\n1把泥土\n3团线",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_89047_DESCRIPTION = createLocalizationString({
+	readable = "This is a race-specific quest where different races get different versions of this ques...",
+	constant = "THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_89047_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Goblins and Vulperas. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n1 Hide\n3 Handfuls of Mud\n4 Spools of Thread",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个种族专属任务，不同种族会获得此任务的不同版本。此版本仅适用于地精和狐人。完成此任务可能会同时计入此任务的其他版本，反之亦然。\n\n\n答案：\n\n1张兽皮\n3把泥土\n4团线",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_916CF_DESCRIPTION = createLocalizationString({
+	readable = "This is a race-specific quest where different races get different versions of this ques...",
+	constant = "THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_916CF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Trolls, Blood Elves, Nightborne Elves, and Zandalari Trolls. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n3 Hides\n2 Handfuls of Mud\n1 Spool of Thread",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个种族专属任务，不同种族会接到该任务的不同版本。此版本仅对巨魔、血精灵、夜之子精灵和赞达拉巨魔开放。完成此任务可能会同时为其他版本计入完成进度，反之亦然。\n\n\n解决方案：\n\n3张兽皮\n2捧泥土\n1卷线",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDED_TO_PLAYERS_WHO_DID_NOT_COMPLETE_JOHN_DESCRIPTION = createLocalizationString({
+	readable = "Provided to players who DID NOT complete John J. Keeshan's questline in Redridge Mounta...",
+	constant = "PROVIDED_TO_PLAYERS_WHO_DID_NOT_COMPLETE_JOHN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provided to players who DID NOT complete John J. Keeshan's questline in Redridge Mountains.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供给未在赤脊山完成约翰·J·基沙恩任务线的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local PROVIDED_TO_PLAYERS_WHO_DID_COMPLETE_JOHN_J_DESCRIPTION = createLocalizationString({
+	readable = "Provided to players who DID complete John J. Keeshan's questline in Redridge Mountains.",
+	constant = "PROVIDED_TO_PLAYERS_WHO_DID_COMPLETE_JOHN_J_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Provided to players who DID complete John J. Keeshan's questline in Redridge Mountains.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供给已在赤脊山完成约翰·J·基沙恩任务线的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FOLLOWING_ITEMS_ARE_ONLY_AVAILABLE_TO_WARLOCKS_DESCRIPTION = createLocalizationString({
+	readable = "The following items are only available to Warlocks that completed the original Dreadste...",
+	constant = "THE_FOLLOWING_ITEMS_ARE_ONLY_AVAILABLE_TO_WARLOCKS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The following items are only available to Warlocks that completed the original |cFFFFD700Dreadsteed of Xoroth|r quest chain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以下物品仅对完成了原版|cFFFFD700索洛斯的恐惧战马|r任务链的术士开放。",
+		-- TODO: tw = "",
+	},
+});
+local KILLING_THE_CREATURES_AT_ONE_OF_THE_COORDINATES_DESCRIPTION = createLocalizationString({
+	readable = "Killing the creatures at one of the coordinates, respawns them instantly at the other a...",
+	constant = "KILLING_THE_CREATURES_AT_ONE_OF_THE_COORDINATES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Killing the creatures at one of the coordinates, respawns them instantly at the other and vice versa. Farmed with a second person, you get all recipes within 2-3 minutes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在其中一个坐标处击杀生物后，它们会立刻在另一个坐标处刷新，反之亦然。与他人双人刷怪，2-3分钟内即可获得所有配方。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_WAR_REAVERS_FOR_THESE_OBJECTS_TO_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "Kill War Reavers for these objects to spawn. Loot the parts you need from the objects o...",
+	constant = "KILL_WAR_REAVERS_FOR_THESE_OBJECTS_TO_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill War Reavers for these objects to spawn. Loot the parts you need from the objects on the ground.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀战争掠夺者以刷新这些物品。从地上的物品中拾取你需要的零件。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 	lore = "The Burning Steppes hold the only accessible land passage from the Kingdom of Stormwind to Khaz Modan and Lordaeron. The highway is thus well traveled, but still very dangerous. Now virtually abandoned by the Kingdom of Stormwind, the Burning Steppes is controlled by minions of the black dragonflight and agents of the firelord Ragnaros.\n\nThis rugged region is full of craggy foothills, scattered boulders and warring factions. Rivers of lava dot the landscape, as well as charred earth and burning ruins. The sky is a red hue here, due to sporadic eruptions from Blackrock Mountain. Blackrock Spire, an orc stronghold in the Second War, stands proud and defiant among the mountains. Dark Iron dwarves control the fortress's deeps, though rumor has it that Ragnaros the Fire Lord still broods in the shadows. Black dragons under Nefarion hold the spire's upper levels, and the two groups battle constantly for supremacy. The surrounding countryside is home to Blackrock orcs and Fire-Gut ogres, all brutal castoffs from the Second War. The Molten Span, a massive stone edifice in the north, bridges a river of fire and leads to Khaz Modan.",
 	icon = 236734,
@@ -287,7 +523,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				-- #if NOT ANYCLASSIC
 				-- CRIEVE NOTE: The solution is on the objective, once objectives are supported by Retail ATT, get rid of this.
 				-- The following description is accurate for retail per 10.2.5, but it is unknown how accurate it will be for the coming Classic Cataclysm.
-				description = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Humans, Dwarfs, Void Elves, Kul Tirans, and Dark Iron Dwarfs. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution for Human, Dwarf and Dark Iron Dwarf:\n2 Hides, 4 Handfuls of Mud, and 2 Spools of Thread.\n\nSolution for Void Elf:\n3 Hides, 2 Handfuls of Mud, and 1 Spool of Thread.\n\nSolution for Kul Tiran:\n4 Hides, 1 Handful of Mud, and 3 Spools of Thread.\n\n",
+				description = THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_DESCRIPTION,
 				-- #endif
 				sourceQuest = 28254,	-- A Needle in a Hellhole (A)
 				qg = 48001,	-- Thelaron Direneedle
@@ -318,7 +554,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				-- #if NOT ANYCLASSIC
 				-- CRIEVE NOTE: The solution is on the objective, once objectives are supported by Retail ATT, get rid of this.
 				-- The following description is accurate for retail per 10.2.5, but it is unknown how accurate it will be for the coming Classic Cataclysm.
-				description = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Draenei, Worgen, Tushui Pandaren, Lightforged Draenei, and Alliance Dracthyr. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n4 Hides\n1 Handful of Mud\n3 Spools of Thread",
+				description = THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_B3F4B_DESCRIPTION,
 				-- #endif
 				sourceQuest = 28254,	-- A Needle in a Hellhole (A)
 				qg = 48001,	-- Thelaron Direneedle
@@ -342,7 +578,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				-- #if NOT ANYCLASSIC
 				-- CRIEVE NOTE: The solution is on the objective, once objectives are supported by Retail ATT, get rid of this.
 				-- The following description is accurate for retail per 10.2.5, but it is unknown how accurate it will be for the coming Classic Cataclysm.
-				description = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Gnomes and Mechagnomes. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n1 Hide\n3 Handfuls of Mud\n4 Spools of Thread",
+				description = THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_DBFC0_DESCRIPTION,
 				-- #endif
 				sourceQuest = 28254,	-- A Needle in a Hellhole (A)
 				qg = 48001,	-- Thelaron Direneedle
@@ -366,7 +602,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				-- #if NOT ANYCLASSIC
 				-- CRIEVE NOTE: The solution is on the objective, once objectives are supported by Retail ATT, get rid of this.
 				-- The following description is accurate for retail per 10.2.5, but it is unknown how accurate it will be for the coming Classic Cataclysm.
-				description = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Night Elves. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n3 Hides\n2 Handfuls of Mud\n1 Spool of Thread",
+				description = THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_ADF68_DESCRIPTION,
 				-- #endif
 				sourceQuest = 28254,	-- A Needle in a Hellhole (A)
 				qg = 48001,	-- Thelaron Direneedle
@@ -390,7 +626,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				-- #if NOT ANYCLASSIC
 				-- CRIEVE NOTE: The solution is on the objective, once objectives are supported by Retail ATT, get rid of this.
 				-- The following description is accurate for retail per 10.2.5, but it is unknown how accurate it will be for the coming Classic Cataclysm.
-				description = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Orcs, Undead, and Mag'har Orcs. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n2 Hides\n4 Handfuls of Mud\n2 Spools of Thread",
+				description = THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_401C6_DESCRIPTION,
 				-- #endif
 				sourceQuest = 28427,	-- A Needle in a Hellhole (H)
 				qg = 48001,	-- Thelaron Direneedle
@@ -414,7 +650,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				-- #if NOT ANYCLASSIC
 				-- CRIEVE NOTE: The solution is on the objective, once objectives are supported by Retail ATT, get rid of this.
 				-- The following description is accurate for retail per 10.2.5, but it is unknown how accurate it will be for the coming Classic Cataclysm.
-				description = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Tauren, Huojin Pandaren, Highmountain Tauren, and Horde Dracthyr. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n4 Hides\n1 Handful of Mud\n3 Spools of Thread",
+				description = THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_C7A35_DESCRIPTION,
 				-- #endif
 				sourceQuest = 28427,	-- A Needle in a Hellhole (H)
 				qg = 48001,	-- Thelaron Direneedle
@@ -438,7 +674,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				-- #if NOT ANYCLASSIC
 				-- CRIEVE NOTE: The solution is on the objective, once objectives are supported by Retail ATT, get rid of this.
 				-- The following description is accurate for retail per 10.2.5, but it is unknown how accurate it will be for the coming Classic Cataclysm.
-				description = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Goblins and Vulperas. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n1 Hide\n3 Handfuls of Mud\n4 Spools of Thread",
+				description = THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_89047_DESCRIPTION,
 				-- #endif
 				sourceQuest = 28427,	-- A Needle in a Hellhole (H)
 				qg = 48001,	-- Thelaron Direneedle
@@ -462,7 +698,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				-- #if NOT ANYCLASSIC
 				-- CRIEVE NOTE: The solution is on the objective, once objectives are supported by Retail ATT, get rid of this.
 				-- The following description is accurate for retail per 10.2.5, but it is unknown how accurate it will be for the coming Classic Cataclysm.
-				description = "This is a race-specific quest where different races get different versions of this quest. This particular version is only available for Trolls, Blood Elves, Nightborne Elves, and Zandalari Trolls. Completing this quest might give completion credit to other versions of this quest, and vice versa.\n\n\nSolution:\n\n3 Hides\n2 Handfuls of Mud\n1 Spool of Thread",
+				description = THIS_IS_A_RACE_SPECIFIC_QUEST_WHERE_DIFFERENT_916CF_DESCRIPTION,
 				-- #endif
 				sourceQuest = 28427,	-- A Needle in a Hellhole (H)
 				qg = 48001,	-- Thelaron Direneedle
@@ -668,7 +904,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				},
 			}),
 			q(28174, {	-- Burning Vengeance (A)
-				description = "Provided to players who DID NOT complete John J. Keeshan's questline in Redridge Mountains.",
+				description = PROVIDED_TO_PLAYERS_WHO_DID_NOT_COMPLETE_JOHN_DESCRIPTION,
 				sourceQuest = 28666,	-- Hero's Call: Burning Steppes!
 				qg = 47811,	-- John J. Keeshan
 				coord = { 17.2, 52.0, BURNING_STEPPES },
@@ -684,7 +920,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				},
 			}),
 			q(28416, {	-- Burning Vengeance (A)
-				description = "Provided to players who DID complete John J. Keeshan's questline in Redridge Mountains.",
+				description = PROVIDED_TO_PLAYERS_WHO_DID_COMPLETE_JOHN_J_DESCRIPTION,
 				sourceQuest = 28666,	-- Hero's Call: Burning Steppes!
 				qg = 47811,	-- John J. Keeshan
 				coord = { 17.2, 52.0, BURNING_STEPPES },
@@ -1366,7 +1602,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 			}),
 			q(7623, {	-- Lord Banehollow
 				-- #if BEFORE 4.0.3
-				description = "Do not leave Burning Steppes without purchasing a Shadowy Potion or two.",
+				description = [[~L.DO_NOT_LEAVE_BURNING_STEPPES_WITHOUT_PURCHASING_A_DESCRIPTION]],
 				-- #endif
 				-- #if BEFORE TBC
 				sourceQuest = 7564,	-- Wildeyes
@@ -2156,7 +2392,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 			}),
 			n(14437, {	-- Gorzeeki Wildeyes
 				-- #if AFTER 4.0.3
-				description = "The following items are only available to Warlocks that completed the original |cFFFFD700Dreadsteed of Xoroth|r quest chain.",
+				description = THE_FOLLOWING_ITEMS_ARE_ONLY_AVAILABLE_TO_WARLOCKS_DESCRIPTION,
 				sourceQuest = 7631,	-- Dreadsteed of Xoroth
 				-- #endif
 				coord = { 12.6, 31.6, BURNING_STEPPES },
@@ -2221,7 +2457,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 			}),
 			i(15738, {	-- Pattern: Heavy Scorpid Gauntlets (RECIPE!)
 				-- #if AFTER 10.0.5
-				description = "Killing the creatures at one of the coordinates, respawns them instantly at the other and vice versa. Farmed with a second person, you get all recipes within 2-3 minutes.",
+				description = KILLING_THE_CREATURES_AT_ONE_OF_THE_COORDINATES_DESCRIPTION,
 				-- #endif
 				coords = {
 					{ 34.8, 36.3, BURNING_STEPPES },
@@ -2237,7 +2473,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 			}),
 			i(15748, {	-- Pattern: Heavy Scorpid Leggings (RECIPE!)
 				-- #if AFTER 10.0.5
-				description = "Killing the creatures at one of the coordinates, respawns them instantly at the other and vice versa. Farmed with a second person, you get all recipes within 2-3 minutes.",
+				description = KILLING_THE_CREATURES_AT_ONE_OF_THE_COORDINATES_DESCRIPTION,
 				-- #endif
 				coords = {
 					{ 34.8, 36.3, BURNING_STEPPES },
@@ -2254,7 +2490,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 			}),
 			i(15774, {	-- Pattern: Heavy Scorpid Shoulders (RECIPE!)
 				-- #if AFTER 10.0.5
-				description = "Killing the creatures at one of the coordinates, respawns them instantly at the other and vice versa. Farmed with a second person, you get all recipes within 2-3 minutes.",
+				description = KILLING_THE_CREATURES_AT_ONE_OF_THE_COORDINATES_DESCRIPTION,
 				-- #endif
 				coords = {
 					{ 34.8, 36.3, BURNING_STEPPES },
@@ -2271,7 +2507,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 			}),
 			i(15727, {	-- Pattern: Heavy Scorpid Vest (RECIPE!)
 				-- #if AFTER 10.0.5
-				description = "Killing the creatures at one of the coordinates, respawns them instantly at the other and vice versa. Farmed with a second person, you get all recipes within 2-3 minutes.",
+				description = KILLING_THE_CREATURES_AT_ONE_OF_THE_COORDINATES_DESCRIPTION,
 				-- #endif
 				coords = {
 					{ 34.8, 36.3, BURNING_STEPPES },
@@ -2284,7 +2520,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				},
 			}),
 			i(15732, {	-- Pattern: Volcanic Leggings (RECIPE!)
-				description = "Drops from Firegut Brutes, which are found around Dreadmaul Rock and inside the Firegut Furnace cavern. The entrance to Firegut Furnace is at the southwestern side of Dreadmaulk Rock. Firegut Ogre Mages very often spawn in place of Firegut Brutes.",
+				description = [[~L.DROPS_FROM_FIREGUT_BRUTES_WHICH_ARE_FOUND_AROUND_DESCRIPTION]],
 				coords = {
 					{ 83.6, 40.0, BURNING_STEPPES },
 					{ 80.4, 45.8, BURNING_STEPPES },
@@ -2299,7 +2535,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				cr = 7027,	-- Blackrock Slayer
 			}),
 			o(206971, {	-- War Reaver Parts
-				description = "Kill War Reavers for these objects to spawn. Loot the parts you need from the objects on the ground.",
+				description = KILL_WAR_REAVERS_FOR_THESE_OBJECTS_TO_SPAWN_DESCRIPTION,
 				coord = { 47.4, 37.8, BURNING_STEPPES },
 				timeline = { ADDED_4_0_1 },
 				cr = 7039,	-- War Reaver

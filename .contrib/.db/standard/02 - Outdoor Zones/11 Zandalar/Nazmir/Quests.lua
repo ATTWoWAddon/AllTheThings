@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_MUST_COMPLETE_THIS_STORYLINE_FOR_SHOAK_TO_DESCRIPTION = createLocalizationString({
+	readable = "You must complete this storyline for Shoak to appear in Gloom Hollow.",
+	constant = "YOU_MUST_COMPLETE_THIS_STORYLINE_FOR_SHOAK_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must complete this storyline for Shoak to appear in Gloom Hollow.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须完成此任务线，肖克才会出现在阴暗谷。",
+		-- TODO: tw = "",
+	},
+});
+local ALLIANCE_REWARDS_ARE_ONLY_EARNED_WHEN_COMPLETING_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Alliance rewards are only earned when completing this on a Horde character, not as Alli...",
+	constant = "ALLIANCE_REWARDS_ARE_ONLY_EARNED_WHEN_COMPLETING_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Alliance rewards are only earned when completing this on a Horde character, not as Alliance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在部落角色上完成此内容时才能获得联盟奖励，使用联盟角色完成无法获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BONUS_OBJECTIVE_POPS_UP_AFTER_ACCEPTING_A_DESCRIPTION = createLocalizationString({
+	readable = "This Bonus Objective pops up after accepting A Krag'wa's Chosen.",
+	constant = "THIS_BONUS_OBJECTIVE_POPS_UP_AFTER_ACCEPTING_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Bonus Objective pops up after accepting |cffffff00A Krag'wa's Chosen|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受|cffffff00克拉格瓦的天选者|r后，此奖励目标会出现。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BONUS_OBJECTIVE_POPS_UP_AFTER_ACCEPTING_A_C89EC_DESCRIPTION = createLocalizationString({
+	readable = "This Bonus Objective pops up after accepting A Message of Blood and Fire.",
+	constant = "THIS_BONUS_OBJECTIVE_POPS_UP_AFTER_ACCEPTING_A_C89EC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Bonus Objective pops up after accepting |cffffff00A Message of Blood and Fire|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受|cffffff00血与火的消息|r后，此奖励目标会出现。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(ZANDALAR, NAZMIR, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -1674,7 +1748,7 @@ maproot(ZANDALAR, NAZMIR, {
 				},
 			}),
 			q(47925, {	-- Shoak's on the Menu
-				description = "You must complete this storyline for Shoak to appear in Gloom Hollow.",
+				description = YOU_MUST_COMPLETE_THIS_STORYLINE_FOR_SHOAK_TO_DESCRIPTION,
 				sourceQuests = { 47924 },	-- Profanity Filter
 				qgs = {
 					125024,	-- Kajosh
@@ -1687,7 +1761,7 @@ maproot(ZANDALAR, NAZMIR, {
 						coord = { 49.4, 39.2, NAZMIR },
 					}),
 					n(FACTION_HEADER_ALLIANCE, {
-						description = "Alliance rewards are only earned when completing this on a Horde character, not as Alliance.",
+						description = ALLIANCE_REWARDS_ARE_ONLY_EARNED_WHEN_COMPLETING_THIS_DESCRIPTION,
 						races = ALLIANCE_ONLY,
 						groups = {
 							i(155473),	-- Banisher Cinch
@@ -2513,7 +2587,7 @@ maproot(ZANDALAR, NAZMIR, {
 			}),
 			n(BONUS_OBJECTIVES, {
 				-- #if AFTER MID
-				description = "Housing Endeavors (e.g. the Tortollan Endeavor) can scale Kul Tiras and Zandalar up to the current level cap. While one is active, these Bonus Objectives can be completed again above level 50.",
+				description = [[~L.HOUSING_ENDEAVORS_E_G_THE_TORTOLLAN_ENDEAVOR_CAN_DESCRIPTION]],
 				-- #endif
 				groups = sharedData({
 					lockCriteria = { 1, "lvl", 50 },
@@ -2560,7 +2634,7 @@ maproot(ZANDALAR, NAZMIR, {
 						},
 					}),
 					q(48093, {	-- Nagating the Threat
-						description = "This Bonus Objective pops up after accepting |cffffff00A Krag'wa's Chosen|r.",
+						description = THIS_BONUS_OBJECTIVE_POPS_UP_AFTER_ACCEPTING_A_DESCRIPTION,
 						groups = {
 							objective(1, {	-- 0/100% Disrupt Naga Encampment
 								providers = {
@@ -2589,7 +2663,7 @@ maproot(ZANDALAR, NAZMIR, {
 						},
 					}),
 					q(50080, {	-- Raiding the Raiders
-						description = "This Bonus Objective pops up after accepting |cffffff00A Message of Blood and Fire|r.",
+						description = THIS_BONUS_OBJECTIVE_POPS_UP_AFTER_ACCEPTING_A_C89EC_DESCRIPTION,
 						sourceQuests = { 50083 },	-- The Crawg Ma'da
 						groups = {
 							objective(1, {	-- 0/100% Assault Koramar

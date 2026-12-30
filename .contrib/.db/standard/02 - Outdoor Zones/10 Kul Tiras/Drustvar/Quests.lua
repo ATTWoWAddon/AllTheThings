@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_APPEARS_TO_DROP_FROM_WHICHEVER_SISTER_DESCRIPTION = createLocalizationString({
+	readable = "This quest appears to drop from whichever Sister you kill last.",
+	constant = "THIS_QUEST_APPEARS_TO_DROP_FROM_WHICHEVER_SISTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest appears to drop from whichever Sister you kill last.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务似乎会由你最后击杀的那位姐妹掉落。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_ACCEPT_THE_QUEST_SEEING_SPIRITS_IN_DESCRIPTION = createLocalizationString({
+	readable = "You must accept the quest Seeing Spirits in order for this Bonus Objective to activate.",
+	constant = "YOU_MUST_ACCEPT_THE_QUEST_SEEING_SPIRITS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must accept the quest |cffffff00Seeing Spirits|r in order for this Bonus Objective to activate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须接受任务|cffffff00看见幽灵|r，此奖励目标才会激活。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_ACCEPT_THE_QUEST_SIGNS_AND_PORTENTS_DESCRIPTION = createLocalizationString({
+	readable = "You must accept the quest Signs and Portents in order for this Bonus Objective to activ...",
+	constant = "YOU_MUST_ACCEPT_THE_QUEST_SIGNS_AND_PORTENTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must accept the quest |cffffff00Signs and Portents|r in order for this Bonus Objective to activate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须接受任务|cffffff00征兆与预兆|r，此奖励目标才会激活。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, DRUSTVAR, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -246,7 +302,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 				},
 			}),
 			q(48522, {	-- A Revealing Missive
-				description = "This quest appears to drop from whichever Sister you kill last.",
+				description = THIS_QUEST_APPEARS_TO_DROP_FROM_WHICHEVER_SISTER_DESCRIPTION,
 				sourceQuests = { 48520 },	-- The Three Sisters
 				qs = 152587,	-- Levae's Missive (QS!)
 				races = ALLIANCE_ONLY,
@@ -2761,7 +2817,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 			}),
 			n(BONUS_OBJECTIVES, {
 				-- #if AFTER MID
-				description = "Housing Endeavors (e.g. the Tortollan Endeavor) can scale Kul Tiras and Zandalar up to the current level cap. While one is active, these Bonus Objectives can be completed again above level 50.",
+				description = [[~L.HOUSING_ENDEAVORS_E_G_THE_TORTOLLAN_ENDEAVOR_CAN_DESCRIPTION]],
 				-- #endif
 				groups = sharedData({
 					lockCriteria = { 1, "lvl", 50 },
@@ -2783,7 +2839,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 						},
 					}),
 					q(48474, {	-- Crypt Keepers
-						description = "You must accept the quest |cffffff00Seeing Spirits|r in order for this Bonus Objective to activate.",
+						description = YOU_MUST_ACCEPT_THE_QUEST_SEEING_SPIRITS_IN_DESCRIPTION,
 						sourceQuest = 48475,	-- Seeing Spirits
 						groups = {
 							objective(1, {	-- 0/100% Cemetery cleansed
@@ -2800,7 +2856,7 @@ maproot(KUL_TIRAS, DRUSTVAR, {
 						},
 					}),
 					q(47969, {	-- Fallhaven's Curse
-						description = "You must accept the quest |cffffff00Signs and Portents|r in order for this Bonus Objective to activate.",
+						description = YOU_MUST_ACCEPT_THE_QUEST_SIGNS_AND_PORTENTS_DESCRIPTION,
 						sourceQuest = 47968,	-- Signs and Portents
 						groups = {
 							objective(1, {	-- 0/100% Combat the curse

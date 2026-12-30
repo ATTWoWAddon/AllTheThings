@@ -1,3 +1,329 @@
+-- Descriptions used by this file.
+local CAN_BE_FOUND_ALL_OVER_THE_ZONE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found all over the zone.",
+	constant = "CAN_BE_FOUND_ALL_OVER_THE_ZONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found all over the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在该区域各处找到。",
+		-- TODO: tw = "",
+	},
+});
+local RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_DF63D_DESCRIPTION = createLocalizationString({
+	readable = "Respawns after some minutes as long as their Bandicoon parent is still alive. Can be fo...",
+	constant = "RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_DF63D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Respawns after some minutes as long as their Bandicoon parent is still alive. Can be found all over the zone, and common as secondary pets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只要它们的强盗浣熊父母还活着，数分钟后便会重新刷新。可在该区域各处找到，也常作为次级宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_ALMOST_EVERYWHERE_IN_VALLEY_OF_DESCRIPTION = createLocalizationString({
+	readable = "Can be found almost everywhere in Valley of the Four Winds.",
+	constant = "CAN_BE_FOUND_ALMOST_EVERYWHERE_IN_VALLEY_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found almost everywhere in Valley of the Four Winds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在四风谷几乎随处可见。",
+		-- TODO: tw = "",
+	},
+});
+local RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_61747_DESCRIPTION = createLocalizationString({
+	readable = "Respawns after some minutes as long as their Malayan Quillrat parent is still alive. Ca...",
+	constant = "RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_61747_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Respawns after some minutes as long as their Malayan Quillrat parent is still alive. Can be found all over the zone, and common as secondary pets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只要它们的马来亚豪猪父母还活着，数分钟后便会重新刷新。可在该区域各处找到，也常作为次级宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_ALL_OVER_THE_HEARTLAND_DESCRIPTION = createLocalizationString({
+	readable = "Can be found all over The Heartland.",
+	constant = "CAN_BE_FOUND_ALL_OVER_THE_HEARTLAND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found all over The Heartland.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在中心腹地各处找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_THROUGH_PAOQUAN_HOLLOW_AND_THE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found through Paoquan Hollow and the foothills south of Singing Marshes, but wil...",
+	constant = "CAN_BE_FOUND_THROUGH_PAOQUAN_HOLLOW_AND_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found through Paoquan Hollow and the foothills south of Singing Marshes, but will never appear as secondary pets!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在抱拳谷以及鸣歌沼泽南部的山麓地带找到，但绝不会作为次级宠物出现！",
+		-- TODO: tw = "",
+	},
+});
+local BEN_OF_THE_BOOMING_VOICE_IS_A_PANDAREN_DESCRIPTION = createLocalizationString({
+	readable = "Ben of the Booming Voice is a pandaren fishing trainer located on the bank of the Gildi...",
+	constant = "BEN_OF_THE_BOOMING_VOICE_IS_A_PANDAREN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Ben of the Booming Voice is a pandaren fishing trainer located on the bank of the Gilding Stream in the Valley of the Four Winds. When asked, he tells where fish are swarming in Pandaria that day. Wherever fish are swarming, there are a large number of fishing pools containing the type of fish Ben specifies.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "洪声本是位于四风谷鎏金溪畔的熊猫人钓鱼训练师。向他询问时，他会告诉你当天潘达利亚哪里有鱼群聚集。凡是有鱼群聚集的地方，都会出现大量鱼点，其中正是本所说的那种鱼。",
+		-- TODO: tw = "",
+	},
+});
+local BECOMES_AVAILABLE_ON_REACHING_MAX_PANDARIA_COOKING_BUT_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available on reaching max Pandaria cooking, but you must master all 6 Pandaren...",
+	constant = "BECOMES_AVAILABLE_ON_REACHING_MAX_PANDARIA_COOKING_BUT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available on reaching max Pandaria cooking, but you must master all 6 Pandaren cooking ways for this quest to be completed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将潘达利亚烹饪练至满级后即可接取，但你必须掌握全部6种熊猫人烹饪之道才能完成此任务。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_MANGLEMAW_AT_THE_POOLS_OF_PURITY_TO_DESCRIPTION = createLocalizationString({
+	readable = "Kill Manglemaw at the Pools of Purity to spawn Manglemaw's Mother.",
+	constant = "KILL_MANGLEMAW_AT_THE_POOLS_OF_PURITY_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill Manglemaw at the Pools of Purity to spawn Manglemaw's Mother.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在纯净之池击杀裂颚，以引出裂颚之母。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_AS_PART_OF_THE_HOP_HUNTING_DESCRIPTION = createLocalizationString({
+	readable = "Only available as part of the \"Hop Hunting\" quest.",
+	constant = "ONLY_AVAILABLE_AS_PART_OF_THE_HOP_HUNTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available as part of the \"Hop Hunting\" quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在“酒花搜寻”任务中才可接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BREADCRUMB_CAN_ONLY_BE_PICKED_UP_FROM_DESCRIPTION = createLocalizationString({
+	readable = "This breadcrumb can only be picked up from the Adventure Guide (shift+J).",
+	constant = "THIS_BREADCRUMB_CAN_ONLY_BE_PICKED_UP_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This breadcrumb can only be picked up from the Adventure Guide (shift+J).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个引导任务只能从冒险指南（shift+J）中接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_NOT_OBTAINABLE_WHILE_HAVING_HEROS_DESCRIPTION = createLocalizationString({
+	readable = "This quest is not obtainable while having Hero's Call:-/Warchief's Command: Karasang Wi...",
+	constant = "THIS_QUEST_IS_NOT_OBTAINABLE_WHILE_HAVING_HEROS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is not obtainable while having Hero's Call:-/Warchief's Command: Karasang Wilds! in the quest log. However, it can be picked up after completing said quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当任务日志中已有“英雄的召唤：卡桑琅丛林”或“大酋长的命令：卡桑琅丛林”时，无法接取此任务。不过，完成上述任务后就可以接取。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_BEFORE_COMPLETION_OF_THE_JADE_SERPENT_DESCRIPTION = createLocalizationString({
+	readable = "Only available before completion of The Jade Serpent.",
+	constant = "ONLY_AVAILABLE_BEFORE_COMPLETION_OF_THE_JADE_SERPENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available before completion of |cFFFFD700The Jade Serpent|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在完成|cFFFFD700玉珑|r之前可接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_ENDS_YOUR_ADVENTURE_IN_THIS_ZONE_DESCRIPTION = createLocalizationString({
+	readable = "This quest ends your adventure in this zone for now, and you are required to complete t...",
+	constant = "THIS_QUEST_ENDS_YOUR_ADVENTURE_IN_THIS_ZONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest ends your adventure in this zone for now, and you are required to complete the Karasang Wilds storyline in order to unlock the last part of the story.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个任务会暂时结束你在此区域的冒险，你需要完成卡桑琅丛林的故事情节才能解锁故事的最后一部分。",
+		-- TODO: tw = "",
+	},
+});
+local WHILE_IT_EXISTS_IN_THE_GAME_IT_CURRENTLY_DESCRIPTION = createLocalizationString({
+	readable = "While it exists in the game, it currently cannot be looted as of the Landfall patch (5....",
+	constant = "WHILE_IT_EXISTS_IN_THE_GAME_IT_CURRENTLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "While it exists in the game, it currently cannot be looted as of the Landfall patch (5.5.1). Please fix! :(",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "虽然该物品存在于游戏中，但自“登陆”补丁（5.5.1）起目前无法被拾取。请修复！:(",
+		-- TODO: tw = "",
+	},
+});
+local SPEAK_WITH_THE_GHOSTLY_PANDAREN_FISHERMAN_TO_GET_DESCRIPTION = createLocalizationString({
+	readable = "Speak with the Ghostly Pandaren Fisherman to get the toy.",
+	constant = "SPEAK_WITH_THE_GHOSTLY_PANDAREN_FISHERMAN_TO_GET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak with the Ghostly Pandaren Fisherman to get the toy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与幽灵熊猫人渔夫交谈即可获得该玩具。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_A_RESPAWN_TIMER_OF_APPROX_MINUTES_DESCRIPTION = createLocalizationString({
+	readable = "Has a respawn timer of approx 7 minutes.",
+	constant = "HAS_A_RESPAWN_TIMER_OF_APPROX_MINUTES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a respawn timer of approx 7 minutes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷新时间约为7分钟。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_VIRMEN_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Virmen.",
+	constant = "DROPS_FROM_VIRMEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Virmen.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由兔妖掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -23,27 +349,27 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 		}),
 		battlepets({
 			pet(706, {	-- Bandicoon (PET!)
-				description = "Can be found all over the zone.",
+				description = CAN_BE_FOUND_ALL_OVER_THE_ZONE_DESCRIPTION,
 			}),
 			pet(707, {	-- Bandicoon Kit (PET!)
-				description = "Respawns after some minutes as long as their Bandicoon parent is still alive. Can be found all over the zone, and common as secondary pets.",
+				description = RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_DF63D_DESCRIPTION,
 			}),
 			pet(708, {	-- Malayan Quillrat (PET!)
-				description = "Can be found almost everywhere in Valley of the Four Winds.",
+				description = CAN_BE_FOUND_ALMOST_EVERYWHERE_IN_VALLEY_OF_DESCRIPTION,
 			}),
 			pet(709, {	-- Malayan Quillrat Pup (PET!)
-				description = "Respawns after some minutes as long as their Malayan Quillrat parent is still alive. Can be found all over the zone, and common as secondary pets.",
+				description = RESPAWNS_AFTER_SOME_MINUTES_AS_LONG_AS_THEIR_61747_DESCRIPTION,
 			}),
 			pet(710, {	-- Marsh Fiddler (PET!)
-				description = "Can be found all over The Heartland.",
+				description = CAN_BE_FOUND_ALL_OVER_THE_HEARTLAND_DESCRIPTION,
 				coord = { 41.6, 45.2, VALLEY_OF_THE_FOUR_WINDS },	-- The Heartland
 			}),
 			pet(677, {	-- Shy Bandicoon (PET!)
-				description = "Can be found through Paoquan Hollow and the foothills south of Singing Marshes, but will never appear as secondary pets!",
+				description = CAN_BE_FOUND_THROUGH_PAOQUAN_HOLLOW_AND_THE_DESCRIPTION,
 				coord = { 17.8, 42.8, VALLEY_OF_THE_FOUR_WINDS },	-- Paoquan Hollow
 			}),
 			pet(713, {	-- Softshell Snapling (PET!)
-				description = "Can be found by bodies of water.",
+				description = [[~L.CAN_BE_FOUND_BY_BODIES_OF_WATER_DESCRIPTION]],
 			}),
 		}),
 		explorationHeader({
@@ -174,7 +500,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 			}),
 			prof(FISHING, {
 				n(70398, {	-- Ben of the Booming Voice <Fishing Trainer>
-					description = "Ben of the Booming Voice is a pandaren fishing trainer located on the bank of the Gilding Stream in the Valley of the Four Winds. When asked, he tells where fish are swarming in Pandaria that day. Wherever fish are swarming, there are a large number of fishing pools containing the type of fish Ben specifies.",
+					description = BEN_OF_THE_BOOMING_VOICE_IS_A_PANDAREN_DESCRIPTION,
 					coord = { 58.8, 47.0, VALLEY_OF_THE_FOUR_WINDS },
 					timeline = { ADDED_5_2_0 },
 				}),
@@ -333,7 +659,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 						},
 					}),
 					q(31521, {	-- To Be a Master
-						description = "Becomes available on reaching max Pandaria cooking, but you must master all 6 Pandaren cooking ways for this quest to be completed.",
+						description = BECOMES_AVAILABLE_ON_REACHING_MAX_PANDARIA_COOKING_BUT_DESCRIPTION,
 						sourceAchievement = 7306,	-- Master of Pandaren Cooking
 						qg = 64231,	-- Sungshin Ironpaw
 						coord = { 53.6, 51.2, VALLEY_OF_THE_FOUR_WINDS },
@@ -361,7 +687,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				},
 			}),
 			q(30275, {	-- A Crocolisk Tale
-				description = "Kill Manglemaw at the Pools of Purity to spawn Manglemaw's Mother.",
+				description = KILL_MANGLEMAW_AT_THE_POOLS_OF_PURITY_TO_DESCRIPTION,
 				qs = 79238,	-- Enormous Crocolisk Tail (QS!)
 				coord = { 57.7, 25.9, VALLEY_OF_THE_FOUR_WINDS },
 				crs = {
@@ -667,7 +993,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				coord = { 55.9, 49.4, VALLEY_OF_THE_FOUR_WINDS },
 			}),
 			q(30054, {	-- Enough is Ookin' Enough
-				description = "Only available as part of the \"Hop Hunting\" quest.",
+				description = ONLY_AVAILABLE_AS_PART_OF_THE_HOP_HUNTING_DESCRIPTION,
 				sourceQuest = 30046,	-- Chen's Resolution
 				qg = 57401,	-- Mung-Mung
 				coord = { 44.2, 34.2, VALLEY_OF_THE_FOUR_WINDS },
@@ -756,7 +1082,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				isBreadcrumb = true,
 			}),
 			q(30050, {	-- Gardener Fran and the Watering Can
-				description = "Only available as part of the \"Hop Hunting\" quest.",
+				description = ONLY_AVAILABLE_AS_PART_OF_THE_HOP_HUNTING_DESCRIPTION,
 				sourceQuest = 30046,	-- Chen's Resolution
 				qg = 62377,	-- Gardener Fran
 				coord = { 48.3, 33.4, VALLEY_OF_THE_FOUR_WINDS },
@@ -824,7 +1150,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				isBreadcrumb = true,
 			}),
 			q(38935, {	-- His Name Was... Stormstout - appears to be an unused version of this quest added in Warlords of Draenor?
-				description = "This breadcrumb can only be picked up from the Adventure Guide (shift+J).",
+				description = THIS_BREADCRUMB_CAN_ONLY_BE_PICKED_UP_FROM_DESCRIPTION,
 				timeline = { ADDED_6_2_0 },
 				isBreadcrumb = true,
 				lvl = 15,
@@ -873,7 +1199,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				isBreadcrumb = true,
 			}),
 			q(29873, {	-- Ken-Ken
-				description = "This quest is not obtainable while having Hero's Call:-/Warchief's Command: Karasang Wilds! in the quest log. However, it can be picked up after completing said quest.",
+				description = THIS_QUEST_IS_NOT_OBTAINABLE_WHILE_HAVING_HEROS_DESCRIPTION,
 				qg = 56110,	-- Xiao
 				coord = { 84.0, 21.1, VALLEY_OF_THE_FOUR_WINDS },
 				isBreadcrumb = true,
@@ -1364,7 +1690,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				},
 			}),
 			q(30056, {	-- The Farmer's Daughter
-				description = "Only available as part of the \"Hop Hunting\" quest.",
+				description = ONLY_AVAILABLE_AS_PART_OF_THE_HOP_HUNTING_DESCRIPTION,
 				sourceQuest = 30046,	-- Chen's Resolution
 				qg = 62385,	-- Den Mudclaw
 				coord = { 44.3, 34.2, VALLEY_OF_THE_FOUR_WINDS },
@@ -1554,7 +1880,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				},
 			}),
 			q(32019, {	-- They Call Him... Stormstout
-				description = "Only available before completion of |cFFFFD700The Jade Serpent|r.",
+				description = ONLY_AVAILABLE_BEFORE_COMPLETION_OF_THE_JADE_SERPENT_DESCRIPTION,
 				qg = 56782,	-- Elder Sage Rain-Zhu
 				coord = { 58.1, 58.6, THE_JADE_FOREST },
 				isBreadcrumb = true,
@@ -1603,7 +1929,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				},
 			}),
 			q(29990, {	-- Training and Discipline
-				description = "This quest ends your adventure in this zone for now, and you are required to complete the Karasang Wilds storyline in order to unlock the last part of the story.",
+				description = THIS_QUEST_ENDS_YOUR_ADVENTURE_IN_THIS_ZONE_DESCRIPTION,
 				sourceQuest = 29989,	-- Unyielding Fists: Trial of Stone
 				qg = 56111,	-- Lin Tenderpaw
 				coord = { 18.1, 31.0, VALLEY_OF_THE_FOUR_WINDS },
@@ -1682,7 +2008,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				},
 			}),
 			q(30052, {	-- Weed War
-				description = "Only available as part of the \"Hop Hunting\" quest.",
+				description = ONLY_AVAILABLE_AS_PART_OF_THE_HOP_HUNTING_DESCRIPTION,
 				sourceQuest = 30046,	-- Chen's Resolution
 				qg = 57385,	-- Gai Lan
 				coord = { 38.6, 51.6, VALLEY_OF_THE_FOUR_WINDS },
@@ -1855,7 +2181,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				questID = 31869,
 				coord = { 92.2, 39.2, VALLEY_OF_THE_FOUR_WINDS },
 				-- #if ANYCLASSIC
-				description = "While it exists in the game, it currently cannot be looted as of the Landfall patch (5.5.1). Please fix! :(",
+				description = WHILE_IT_EXISTS_IN_THE_GAME_IT_CURRENTLY_DESCRIPTION,
 				timeline = { ADDED_5_0_4, REMOVED_5_5_1 },
 				isBounty = true,
 				-- #endif
@@ -1886,7 +2212,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 			}),
 			n(64004, {	-- Ghostly Pandaren Fisherman
 				coord = { 46.8, 24.6, VALLEY_OF_THE_FOUR_WINDS },
-				description = "Speak with the Ghostly Pandaren Fisherman to get the toy.",
+				description = SPEAK_WITH_THE_GHOSTLY_PANDAREN_FISHERMAN_TO_GET_DESCRIPTION,
 				questID = 31284,
 				groups = {
 					i(85973),	-- Ancient Pandaren Fishing Charm (TOY!)
@@ -1923,7 +2249,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 				coord = { 34.6, 64.0, VALLEY_OF_THE_FOUR_WINDS },
 			}),
 			o(213650, {	-- Virmen Treasure Cache
-				description = "Has a respawn timer of approx 7 minutes.",
+				description = HAS_A_RESPAWN_TIMER_OF_APPROX_MINUTES_DESCRIPTION,
 				questID = 31405,
 				coords = {
 					{ 23.2, 30.8, VALLEY_OF_THE_FOUR_WINDS },
@@ -3386,7 +3712,7 @@ maproot(PANDARIA, VALLEY_OF_THE_FOUR_WINDS, {
 		}),
 		n(ZONE_DROPS, {
 			i(74842, {	-- Mogu Pumpkin
-				description = "Drops from Virmen.",
+				description = DROPS_FROM_VIRMEN_DESCRIPTION,
 			}),
 		}),
 	},

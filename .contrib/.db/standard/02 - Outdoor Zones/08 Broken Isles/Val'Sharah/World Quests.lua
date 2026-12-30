@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_WORLD_QUEST_ONLY_ALLOWS_ONE_COMPLETED_PET_DESCRIPTION = createLocalizationString({
+	readable = "This World Quest only allows ONE completed pet battle per character per day, contrary t...",
+	constant = "THIS_WORLD_QUEST_ONLY_ALLOWS_ONE_COMPLETED_PET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This World Quest only allows ONE completed pet battle per character per day, contrary to every other Legion Pet Battle World Quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与其他所有军团再临宠物对战世界任务不同，此世界任务每天每个角色只允许完成一次宠物对战。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, VALSHARAH, {
 	timeline = { ADDED_7_0_3_LAUNCH },
 	groups = {
@@ -440,7 +460,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 			petbattle(q(40279, {	-- Training with Durian
 				-- #IF BEFORE 10.2.5
 				-- Not sure when they fixed this but you can repeat the battle now :D
-				description = "This World Quest only allows ONE completed pet battle per character per day, contrary to every other Legion Pet Battle World Quest.",
+				description = THIS_WORLD_QUEST_ONLY_ALLOWS_ONE_COMPLETED_PET_DESCRIPTION,
 				-- #ENDIF
 				coord = { 46.4, 36.9, VALSHARAH },
 			})),

@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local HOW_TO_UNLOCK_THE_FACTION_STEP1_OWN_EITHER_DESCRIPTION = createLocalizationString({
+	readable = "How to unlock the faction: Step1: Own either a Seabreeze Bumblebee or Bumbles. Step2: G...",
+	constant = "HOW_TO_UNLOCK_THE_FACTION_STEP1_OWN_EITHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "How to unlock the faction:\n\nStep1: Own either a Seabreeze Bumblebee or Bumbles.\nStep2: Go to Barry in Stormsong Valley at 69.64 with your Bee summoned.\nStep3: Follow the green clouds to 62.26 & watch the interaction between Barry and the Honeyback Hivemother.\nStep4: Loot the Thin Jelly just outside the Cave at 63.28, try to give it to the Hivemother & then talk to Barry again.\nStep5: Follow Barry inside, talk to him for the million'th time & then feed your first Jelly to the Nascent Harvester, which is in the honey pool in front of him. This gives you your first 20 reputation, allowing you to now see Jelly Deposits and earn reputation.\n\nAll Coordinates can be placed via rightclicking the Honeyback Hive Header.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如何解锁该阵营：\n\n步骤 1：拥有海风嗡嗡蜂或邦布尔斯。\n步骤 2：召唤出你的蜜蜂，前往斯托颂谷地坐标 69.64 处的巴里那里。\n步骤 3：跟随绿色云团前往坐标 62.26，并观看巴里与蜜背蜂母之间的互动。\n步骤 4：在坐标 63.28 的洞穴外拾取稀薄蜂蜜，试着把它交给蜂母，然后再和巴里交谈。\n步骤 5：跟随巴里进入洞穴，再和他聊上第一百万次，然后把你收集的第一份蜂蜜喂给他面前的蜂蜜池中的初生收割者。这会为你提供最初的 20 点声望，使你现在能够看见蜂蜜沉积物并赚取声望。\n\n所有坐标都可以通过右键点击蜜背蜂巢标题来放置。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_THE_INITIAL_JELLY_DEPOSIT_YOU_ENCOUNTER_DESCRIPTION = createLocalizationString({
+	readable = "This is the initial Jelly Deposit you encounter when unlocking the reputation.",
+	constant = "THIS_IS_THE_INITIAL_JELLY_DEPOSIT_YOU_ENCOUNTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is the initial Jelly Deposit you encounter when unlocking the reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是你在解锁该声望时遇到的第一处蜂蜜沉积物。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 	n(FACTIONS, {
 		header(HEADERS.Faction, FACTION_HONEYBACK_HIVE, {	-- Honeyback Hive
@@ -9,7 +47,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 			races = ALLIANCE_ONLY,
 			icon = 3066348,
 			-- Possible to use HQT's to track unlock
-			description = "How to unlock the faction:\n\nStep1: Own either a Seabreeze Bumblebee or Bumbles.\nStep2: Go to Barry in Stormsong Valley at 69.64 with your Bee summoned.\nStep3: Follow the green clouds to 62.26 & watch the interaction between Barry and the Honeyback Hivemother.\nStep4: Loot the Thin Jelly just outside the Cave at 63.28, try to give it to the Hivemother & then talk to Barry again.\nStep5: Follow Barry inside, talk to him for the million'th time & then feed your first Jelly to the Nascent Harvester, which is in the honey pool in front of him. This gives you your first 20 reputation, allowing you to now see Jelly Deposits and earn reputation.\n\nAll Coordinates can be placed via rightclicking the Honeyback Hive Header.",
+			description = HOW_TO_UNLOCK_THE_FACTION_STEP1_OWN_EITHER_DESCRIPTION,
 			coords = {
 				{ 69.2, 64.2, STORMSONG_VALLEY },	-- Barry
 				{ 62.93, 26.58, STORMSONG_VALLEY },	-- The Hive
@@ -222,7 +260,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 					},
 				}),
 				o(327516, {	-- Jelly Deposit
-					description = "This is the initial Jelly Deposit you encounter when unlocking the reputation.",
+					description = THIS_IS_THE_INITIAL_JELLY_DEPOSIT_YOU_ENCOUNTER_DESCRIPTION,
 					coord = { 63.2, 28.5, STORMSONG_VALLEY },
 					races = ALLIANCE_ONLY,
 					groups = {

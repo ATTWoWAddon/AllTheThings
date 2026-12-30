@@ -1,3 +1,257 @@
+-- Descriptions used by this file.
+local ALSO_COMMON_AS_A_SECONDARY_PET_B9995_DESCRIPTION = createLocalizationString({
+	readable = "also common as a secondary pet.",
+	constant = "ALSO_COMMON_AS_A_SECONDARY_PET_B9995_DESCRIPTION",
+	export = true,
+	text = {
+		en = "also common as a secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "也常作为次级宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local COMMONLY_FOUND_AS_A_SECONDARY_PET_IN_VALE_DESCRIPTION = createLocalizationString({
+	readable = "Commonly found as a secondary pet in Vale of Eternal Blossoms. Can also be found as pri...",
+	constant = "COMMONLY_FOUND_AS_A_SECONDARY_PET_IN_VALE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Commonly found as a secondary pet in Vale of Eternal Blossoms. Can also be found as primary pets outside the Gate of the August Celestials as well as occasional spawns through the Vale of Eternal Blossoms.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在锦绣谷常作为次级宠物出现。也可在至尊天神之门外作为主要宠物找到，偶尔也会在锦绣谷各处刷新。",
+		-- TODO: tw = "",
+	},
+});
+local IN_COMMONLY_FOUND_BY_THE_RIVERBED_DESCRIPTION = createLocalizationString({
+	readable = "In commonly found by the riverbed.",
+	constant = "IN_COMMONLY_FOUND_BY_THE_RIVERBED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In commonly found by the riverbed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常在河床附近找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_IN_GROUPS_OF_THREE_ACROSS_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in groups of three across the zone. However, only 1-2 groups are spawned a...",
+	constant = "CAN_BE_FOUND_IN_GROUPS_OF_THREE_ACROSS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in groups of three across the zone. However, only 1-2 groups are spawned at any time, and the Gilded Moths can only be found as primary pets. Use a target macro and consider using a Battle-Stone to get a rare quality pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在整个区域内以三只一群的形式找到。不过，任何时候都只会刷新1-2群，而鎏金飞蛾只会作为主要宠物出现。请使用目标宏，并考虑使用战斗石来获得稀有品质的宠物。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_SOMETIMES_BE_FOUND_BY_THE_RIVERBED_ALSO_DESCRIPTION = createLocalizationString({
+	readable = "Can sometimes be found by the riverbed, also common as a secondary pet.",
+	constant = "CAN_SOMETIMES_BE_FOUND_BY_THE_RIVERBED_ALSO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can sometimes be found by the riverbed, also common as a secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有时可在河床附近找到，也常作为次级宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local ACCOUNT_WIDE_DAILY_QUEST_MUST_HAVE_COMPLETED_THE_DESCRIPTION = createLocalizationString({
+	readable = "Account-Wide Daily Quest. Must have completed the quest Beasts of Fable.",
+	constant = "ACCOUNT_WIDE_DAILY_QUEST_MUST_HAVE_COMPLETED_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Account-Wide Daily Quest. Must have completed the quest |cffffff00Beasts of Fable.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "账号通用的日常任务。必须已完成|cffffff00寓言野兽。|r",
+		-- TODO: tw = "",
+	},
+});
+local THESE_PETS_CAN_BE_FOUND_IN_THE_PANDAREN_DESCRIPTION = createLocalizationString({
+	readable = "These pets can be found in the Pandaren Spirit Pet Supplies received from the four Pand...",
+	constant = "THESE_PETS_CAN_BE_FOUND_IN_THE_PANDAREN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These pets can be found in the Pandaren Spirit Pet Supplies received from the four Pandaren Spirit Tamers in their individual Daily Quests once you complete this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成这个任务后，你可以从四名熊猫人圣灵驯宠师各自的日常任务所奖励的熊猫人圣灵宠物补给包中找到这些宠物。",
+		-- TODO: tw = "",
+	},
+});
+local ACCOUNT_WIDE_WEEKLY_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Account-Wide Weekly Quest.",
+	constant = "ACCOUNT_WIDE_WEEKLY_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Account-Wide Weekly Quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "账号通用的周常任务。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_MAY_ONLY_BE_COMPLETED_ONCE_PER_CHARACTER_DESCRIPTION = createLocalizationString({
+	readable = "Quest may only be completed ONCE per character. Items you receive from the Cache of Tre...",
+	constant = "QUEST_MAY_ONLY_BE_COMPLETED_ONCE_PER_CHARACTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest may only be completed ONCE per character. Items you receive from the Cache of Treasures are class and spec specific. Not all items are available to all classes able to equip them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每个角色只能完成此任务一次。你从宝藏宝箱中获得的物品会限定职业和专精。并非所有能装备这些物品的职业都能获得全部物品。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_RARE_TAMEABLE_HUNTER_PET_OF_DESCRIPTION = createLocalizationString({
+	readable = "This is a rare Tameable Hunter Pet of 4 varying colors.",
+	constant = "THIS_IS_A_RARE_TAMEABLE_HUNTER_PET_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a rare Tameable Hunter Pet of 4 varying colors.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一种稀有的可驯服猎人宠物，共有4种不同颜色。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_THE_PERSON_WHO_USES_THE_SKY_CRYSTAL_DESCRIPTION = createLocalizationString({
+	readable = "Only the person who uses the Sky Crystal on Alani will get the mount, and they can sell...",
+	constant = "ONLY_THE_PERSON_WHO_USES_THE_SKY_CRYSTAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only the person who uses the Sky Crystal on Alani will get the mount, and they can sell or trade it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有对阿拉尼使用天空水晶的玩家才能获得坐骑，且该玩家可以出售或交易它。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_ONLY_BE_FOUND_IN_THE_NON_DESCRIPTION = createLocalizationString({
+	readable = "This can only be found in the non-N'zoth phase. Speak to Zidormi atop the Seat of Knowl...",
+	constant = "THIS_CAN_ONLY_BE_FOUND_IN_THE_NON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can only be found in the non-N'zoth phase. Speak to Zidormi atop the Seat of Knowledge to travel to the past.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只能在非恩佐斯位面找到。与闻道之座顶部的希多尔米交谈即可回到过去。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_ONLY_BUY_ITEMS_FROM_THIS_VENDOR_DESCRIPTION = createLocalizationString({
+	readable = "You can only buy items from this vendor if you have the Challenge Conqueror: Gold Feat...",
+	constant = "YOU_CAN_ONLY_BUY_ITEMS_FROM_THIS_VENDOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can only buy items from this vendor if you have the Challenge Conqueror: Gold Feat of Strength on your toon. You can only buy the set for your class.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有当你的角色拥有“挑战征服者：黄金”光辉事迹时，才能从这名商人处购买物品。你只能购买自己职业的套装。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_RANDOMLY_DROP_FROM_ANY_MOGU_RELATED_MOB_DESCRIPTION = createLocalizationString({
+	readable = "Can randomly drop from any Mogu related mob in the zone.",
+	constant = "CAN_RANDOMLY_DROP_FROM_ANY_MOGU_RELATED_MOB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can randomly drop from any Mogu related mob in the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该区域中任何与魔古相关的怪物都可能随机掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -74,7 +328,7 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 		}),
 		battlepets({
 			pet(751, {	-- Dancing Water Skimmer (PET!)
-				description = "also common as a secondary pet.",
+				description = ALSO_COMMON_AS_A_SECONDARY_PET_B9995_DESCRIPTION,
 				coords = {
 					{ 30.2, 77.6, VALE_OF_ETERNAL_BLOSSOMS },	-- Mistfall Village
 					{ 71.2, 40.2, VALE_OF_ETERNAL_BLOSSOMS },	-- By Mogu'shan Palace
@@ -82,14 +336,14 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 				},
 			}),
 			pet(747, {	-- Effervescent Glowfly (PET!)
-				description = "Commonly found as a secondary pet in Vale of Eternal Blossoms. Can also be found as primary pets outside the Gate of the August Celestials as well as occasional spawns through the Vale of Eternal Blossoms.",
+				description = COMMONLY_FOUND_AS_A_SECONDARY_PET_IN_VALE_DESCRIPTION,
 				coords = {
 					{ 56.0, 89.0, KUN_LAI_SUMMIT },	-- By Gate of the August Celestials
 					{ 53.7, 89.2, KUN_LAI_SUMMIT },	-- By Gate of the August Celestials
 				},
 			}),
 			pet(383, {	-- Eternal Strider (PET!)
-				description = "In commonly found by the riverbed.",
+				description = IN_COMMONLY_FOUND_BY_THE_RIVERBED_DESCRIPTION,
 				coords = {
 					{ 34.0, 78.6, VALE_OF_ETERNAL_BLOSSOMS },	-- Mistfall Village
 					{ 72.6, 27.6, VALE_OF_ETERNAL_BLOSSOMS },	-- By Mogu'shan Palace
@@ -97,23 +351,23 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 				},
 			}),
 			pet(748, {	-- Gilded Moth (PET!)
-				description = "Can be found in groups of three across the zone. However, only 1-2 groups are spawned at any time, and the Gilded Moths can only be found as primary pets. Use a target macro and consider using a Battle-Stone to get a rare quality pet.",
+				description = CAN_BE_FOUND_IN_GROUPS_OF_THREE_ACROSS_DESCRIPTION,
 			}),
 			pet(749, {	-- Golden Civet (PET!)
-				description = "also common as a secondary pet.",
+				description = ALSO_COMMON_AS_A_SECONDARY_PET_B9995_DESCRIPTION,
 				coords = {
 					{ 11.2, 70.0, VALE_OF_ETERNAL_BLOSSOMS },	-- Gate of the Setting Sun
 				},
 			}),
 			pet(750, {	-- Golden Civet Kitten (PET!)
-				description = "also common as a secondary pet.",
+				description = ALSO_COMMON_AS_A_SECONDARY_PET_B9995_DESCRIPTION,
 				coords = {
 					{ 11.2, 70.0, VALE_OF_ETERNAL_BLOSSOMS },	-- Gate of the Setting Sun
 					{ 38.6, 64.8, VALE_OF_ETERNAL_BLOSSOMS },	-- Jin Yang Road
 				},
 			}),
 			pet(752, {	-- Yellow-Bellied Bullfrog (PET!)
-				description = "Can sometimes be found by the riverbed, also common as a secondary pet.",
+				description = CAN_SOMETIMES_BE_FOUND_BY_THE_RIVERBED_ALSO_DESCRIPTION,
 			}),
 		}),
 		explorationHeader({
@@ -288,7 +542,7 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 					coord = { 60.8, 23.6, VALE_OF_ETERNAL_BLOSSOMS },
 					maps = { THE_JADE_FOREST, KUN_LAI_SUMMIT, SHRINE_OF_TWO_MOONS },
 				},
-				description = "Account-Wide Daily Quest. Must have completed the quest |cffffff00Beasts of Fable.|r",
+				description = ACCOUNT_WIDE_DAILY_QUEST_MUST_HAVE_COMPLETED_THE_DESCRIPTION,
 				sourceQuest = 32603,	-- Beasts of Fable
 				timeline = { ADDED_5_2_0 },
 				isDaily = true,
@@ -323,7 +577,7 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 					coord = { 60.8, 23.6, VALE_OF_ETERNAL_BLOSSOMS },
 					maps = { VALLEY_OF_THE_FOUR_WINDS, KRASARANG_WILDS, SHRINE_OF_TWO_MOONS },
 				},
-				description = "Account-Wide Daily Quest. Must have completed the quest |cffffff00Beasts of Fable.|r",
+				description = ACCOUNT_WIDE_DAILY_QUEST_MUST_HAVE_COMPLETED_THE_DESCRIPTION,
 				sourceQuest = 32603,	-- Beasts of Fable
 				timeline = { ADDED_5_2_0 },
 				isDaily = true,
@@ -354,7 +608,7 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 					coord = { 60.8, 23.6, VALE_OF_ETERNAL_BLOSSOMS },
 					maps = { DREAD_WASTES, TOWNLONG_STEPPES, SHRINE_OF_TWO_MOONS },
 				},
-				description = "Account-Wide Daily Quest. Must have completed the quest |cffffff00Beasts of Fable.|r",
+				description = ACCOUNT_WIDE_DAILY_QUEST_MUST_HAVE_COMPLETED_THE_DESCRIPTION,
 				sourceQuest = 32603,	-- Beasts of Fable
 				timeline = { ADDED_5_2_0 },
 				isDaily = true,
@@ -385,7 +639,7 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 					coord = { 60.8, 23.6, VALE_OF_ETERNAL_BLOSSOMS },
 					maps = { TOWNLONG_STEPPES, KUN_LAI_SUMMIT, THE_JADE_FOREST, DREAD_WASTES, SHRINE_OF_TWO_MOONS },
 				},
-				description = "These pets can be found in the Pandaren Spirit Pet Supplies received from the four Pandaren Spirit Tamers in their individual Daily Quests once you complete this quest.",
+				description = THESE_PETS_CAN_BE_FOUND_IN_THE_PANDAREN_DESCRIPTION,
 				sourceAchievement = 7499,	-- Taming the World
 				timeline = { ADDED_5_0_4 },
 				groups = {
@@ -434,7 +688,7 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 					},
 					maps = { SHRINE_OF_TWO_MOONS },
 				},
-				description = "Account-Wide Weekly Quest.",
+				description = ACCOUNT_WIDE_WEEKLY_QUEST_DESCRIPTION,
 				timeline = { ADDED_5_3_0 },
 				isWeekly = true,
 				groups = {
@@ -497,7 +751,7 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 					qg = 66998,	-- Jinho the Wind Breaker
 					coord = { 46.6, 56.5, SHRINE_OF_TWO_MOONS_THE_IMPERIAL_MERCANTILE },
 				}),
-				description = "Quest may only be completed ONCE per character. Items you receive from the Cache of Treasures are class and spec specific. Not all items are available to all classes able to equip them.",
+				description = QUEST_MAY_ONLY_BE_COMPLETED_ONCE_PER_CHARACTER_DESCRIPTION,
 				timeline = { ADDED_5_3_0 },
 				groups = {
 					i(98546),	-- Bulging Heroic Cache of Treasures
@@ -695,7 +949,7 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 				},
 			}),
 			n(50843, {	-- Portent
-				description = "This is a rare Tameable Hunter Pet of 4 varying colors.",
+				description = THIS_IS_A_RARE_TAMEABLE_HUNTER_PET_OF_DESCRIPTION,
 			}),
 			n(50780, {	-- Sahn Tidehunter
 				coords = {
@@ -747,7 +1001,7 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 		}),
 		n(SPECIAL, {
 			n(64403, {	-- Alani
-				description = "Only the person who uses the Sky Crystal on Alani will get the mount, and they can sell or trade it.",
+				description = ONLY_THE_PERSON_WHO_USES_THE_SKY_CRYSTAL_DESCRIPTION,
 				coords = {
 					{ 56.2, 42.6, VALE_OF_ETERNAL_BLOSSOMS },
 					{ 35.6, 26.0, VALE_OF_ETERNAL_BLOSSOMS },
@@ -799,7 +1053,7 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 			}),
 			o(213456, {	-- The Emperor's Burden - Part 8
 				-- #if AFTER BFA
-				description = "This can only be found in the non-N'zoth phase. Speak to Zidormi atop the Seat of Knowledge to travel to the past.",
+				description = THIS_CAN_ONLY_BE_FOUND_IN_THE_NON_DESCRIPTION,
 				-- #endif
 				coord = { 67.7, 44.2, VALE_OF_ETERNAL_BLOSSOMS },
 			}),
@@ -1289,7 +1543,7 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 			}),
 			-- #endif
 			n(64028, {	-- Challenger Soong <Challenge Dungeons>
-				description = "You can only buy items from this vendor if you have the Challenge Conqueror: Gold Feat of Strength on your toon. You can only buy the set for your class.",
+				description = YOU_CAN_ONLY_BUY_ITEMS_FROM_THIS_VENDOR_DESCRIPTION,
 				coord = { 86.3, 61.5, VALE_OF_ETERNAL_BLOSSOMS },
 				races = ALLIANCE_ONLY,
 				groups = sharedData({ timeline = { ADDED_5_0_4, REMOVED_6_0_2 } }, {
@@ -1384,7 +1638,7 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 				}),
 			}),
 			n(63994, {	-- Challenger Wuli <Challenge Dungeons>
-				description = "You can only buy items from this vendor if you have the Challenge Conqueror: Gold Feat of Strength on your toon. You can only buy the set for your class.",
+				description = YOU_CAN_ONLY_BUY_ITEMS_FROM_THIS_VENDOR_DESCRIPTION,
 				coord = { 61.2, 20.8, VALE_OF_ETERNAL_BLOSSOMS },
 				races = HORDE_ONLY,
 				groups = sharedData({ timeline = { ADDED_5_0_4, REMOVED_6_0_2 } }, {
@@ -1639,7 +1893,7 @@ maproot(PANDARIA, VALE_OF_ETERNAL_BLOSSOMS, {
 		}),
 		n(ZONE_DROPS, {
 			i(87779, {	-- Ancient Guo-Lai Cache Key
-				description = "Can randomly drop from any Mogu related mob in the zone.",
+				description = CAN_RANDOMLY_DROP_FROM_ANY_MOGU_RELATED_MOB_DESCRIPTION,
 			}),
 			i(85582, {	-- Shao-Tien Cage Key
 				crs = {

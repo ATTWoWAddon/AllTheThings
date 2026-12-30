@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local IN_THE_UNDERGORGE_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "In The Undergorge cave.",
+	constant = "IN_THE_UNDERGORGE_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In |cFFFFD700The Undergorge|r cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFD700地下峡谷|r的洞穴中。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, VALSHARAH, {
 	timeline = { ADDED_7_0_3_LAUNCH },
 	groups = {
@@ -10,7 +30,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 				i(123869),	-- Relic of Elune
 			}),
 			o_repeated({	-- Elven Treasure Chest
-				description = "These repeatable chests spawn all over the map in Azsuna and Val'Sharah.",
+				description = [[~L.THESE_REPEATABLE_CHESTS_SPAWN_ALL_OVER_THE_MAP_DESCRIPTION]],
 				groups = {
 					o(256789),	-- Elven Treasure Chest
 					o(256790),	-- Elven Treasure Chest
@@ -38,7 +58,7 @@ maproot(BROKEN_ISLES, VALSHARAH, {
 			o(240519, {	-- Small Treasure Chest
 				questID = 38893,
 				coord = { 46.6, 86.3, VALSHARAH },
-				description = "In |cFFFFD700The Undergorge|r cave.",
+				description = IN_THE_UNDERGORGE_CAVE_DESCRIPTION,
 			}),
 			o(254127, {	-- Small Treasure Chest
 				questID = 44136,

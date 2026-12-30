@@ -2,6 +2,152 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local MUST_BE_DISGUISED_AS_A_NIGHTBORNE_DESCRIPTION = createLocalizationString({
+	readable = "Must be disguised as a Nightborne.",
+	constant = "MUST_BE_DISGUISED_AS_A_NIGHTBORNE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be disguised as a Nightborne.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须伪装成夜之子。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_RESTORE_LEYLINE_FEEDS_TO_GET_THIS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Must restore 3 Leyline feeds to get this quest.",
+	constant = "MUST_RESTORE_LEYLINE_FEEDS_TO_GET_THIS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must restore 3 Leyline feeds to get this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须恢复3处魔网供能才能获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_RESTORE_LEYLINE_FEEDS_TO_GET_THIS_QUEST_4910E_DESCRIPTION = createLocalizationString({
+	readable = "Must restore 5 Leyline feeds to get this quest.",
+	constant = "MUST_RESTORE_LEYLINE_FEEDS_TO_GET_THIS_QUEST_4910E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must restore 5 Leyline feeds to get this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须恢复5处魔网供能才能获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MAY_NEED_TO_LEAVE_SHALARAN_BEFORE_THIS_DESCRIPTION = createLocalizationString({
+	readable = "You may need to leave Shal'aran before this quest appears.",
+	constant = "YOU_MAY_NEED_TO_LEAVE_SHALARAN_BEFORE_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You may need to leave Shal'aran before this quest appears.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可能需要先离开沙尔艾兰，此任务才会出现。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_GRANTED_WHEN_YOU_MOUNT_A_HIPPOGRYPH_DESCRIPTION = createLocalizationString({
+	readable = "Automatically granted when you mount a hippogryph.",
+	constant = "AUTOMATICALLY_GRANTED_WHEN_YOU_MOUNT_A_HIPPOGRYPH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically granted when you mount a hippogryph.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "骑上角鹰兽时会自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATED_GRANTED_WHEN_APPROACHING_THE_FIRST_FALLEN_MOON_DESCRIPTION = createLocalizationString({
+	readable = "Automated granted when approaching the first fallen Moon Guard member.",
+	constant = "AUTOMATED_GRANTED_WHEN_APPROACHING_THE_FIRST_FALLEN_MOON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automated granted when approaching the first fallen Moon Guard member.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接近第一个倒下的月之守卫成员时会自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_THROUGH_WITHERED_ARMY_TRAINING_DESCRIPTION = createLocalizationString({
+	readable = "Obtained through Withered Army Training.",
+	constant = "OBTAINED_THROUGH_WITHERED_ARMY_TRAINING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained through Withered Army Training.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过“枯法者训练”获得。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_GRANTED_AFTER_LOOTING_THE_VOLATILE_SPELL_FOCUS_DESCRIPTION = createLocalizationString({
+	readable = "Automatically granted after looting the Volatile Spell Focus.",
+	constant = "AUTOMATICALLY_GRANTED_AFTER_LOOTING_THE_VOLATILE_SPELL_FOCUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically granted after looting the |cFFFFD700Volatile Spell Focus|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拾取|cFFFFD700不稳定的法术聚焦器|r后会自动获得。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, SURAMAR, {
 	n(QUESTS, {
 		q(41916, {	-- A Better Future
@@ -458,7 +604,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			},
 		}),
 		q(41107, {	-- Bad Apples
-			description = "Must be disguised as a Nightborne.",
+			description = MUST_BE_DISGUISED_AS_A_NIGHTBORNE_DESCRIPTION,
 			provider = { "n", 103131 },	-- Keelay Moongrow
 			coord = { 47.2, 56.5, SURAMAR },
 			groups = {
@@ -559,7 +705,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			},
 		}),
 		q(41256, {	-- Blast of Spice Fish
-			description = "Must be disguised as a Nightborne.",
+			description = MUST_BE_DISGUISED_AS_A_NIGHTBORNE_DESCRIPTION,
 			provider = { "n", 103131 },	-- Keelay Moongrow
 			coord = { 47.2, 56.5, SURAMAR },
 			groups = {
@@ -1693,7 +1839,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			},
 		}),
 		q(44492, {	-- Leyline Apprentice
-			description = "Must restore 3 Leyline feeds to get this quest.",
+			description = MUST_RESTORE_LEYLINE_FEEDS_TO_GET_THIS_QUEST_DESCRIPTION,
 			provider = { "n", 103155 },	-- Arcanist Valtrois
 			coord = { 37.0, 46.2, SURAMAR },
 		}),
@@ -1779,7 +1925,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			coord = { 37.0, 46.2, SURAMAR },
 		}),
 		q(44493, {	-- Leyline Proficiency
-			description = "Must restore 5 Leyline feeds to get this quest.",
+			description = MUST_RESTORE_LEYLINE_FEEDS_TO_GET_THIS_QUEST_4910E_DESCRIPTION,
 			provider = { "n", 103155 },	-- Arcanist Valtrois
 			coord = { 36.9, 46.3, SURAMAR },
 		}),
@@ -2209,7 +2355,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			},
 		}),
 		q(45260, {	-- One Day at a Time
-			description = "You may need to leave Shal'aran before this quest appears.",
+			description = YOU_MAY_NEED_TO_LEAVE_SHALARAN_BEFORE_THIS_DESCRIPTION,
 			sourceQuests = {
 				43568,	-- Arcan'dor, Gift of the Ancient Magi
 				43569,	-- Arluin's Request
@@ -2406,7 +2552,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			},
 		}),
 		q(41108, {	-- Rain Death Upon Them
-			description = "Automatically granted when you mount a hippogryph.",
+			description = AUTOMATICALLY_GRANTED_WHEN_YOU_MOUNT_A_HIPPOGRYPH_DESCRIPTION,
 			sourceQuests = {
 				41109,	-- Waiting for Revenge (auto)
 				41110,	-- Waiting for Revenge (hippogryph)
@@ -2789,7 +2935,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			},
 		}),
 		q(41030, {	-- Sigil Reclamation
-			description = "Automated granted when approaching the first fallen Moon Guard member.",
+			description = AUTOMATED_GRANTED_WHEN_APPROACHING_THE_FIRST_FALLEN_MOON_DESCRIPTION,
 			sourceQuest = 40883,	-- Fate of the Guard
 			coord = { 27.4, 17.3, SURAMAR },
 			qi = 133675,	-- Moon Guard Sigil (PQI!)
@@ -3232,7 +3378,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			},
 		}),
 		q(44176, {	-- The Conveniences of Home
-			description = "Obtained through Withered Army Training.",
+			description = OBTAINED_THROUGH_WITHERED_ARMY_TRAINING_DESCRIPTION,
 			qs = 140778,	-- Traveler's Banking Chest (QS!)
 			groups = {
 				objective(1, {	-- 0/1 Place the Banking Chest in Shal'aran
@@ -3842,7 +3988,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			coord = { 57.5, 57.5, SURAMAR },
 		}),
 		q(41109, {	-- Waiting for Revenge
-			description = "Automatically granted after looting the |cFFFFD700Volatile Spell Focus|r.",
+			description = AUTOMATICALLY_GRANTED_AFTER_LOOTING_THE_VOLATILE_SPELL_FOCUS_DESCRIPTION,
 			sourceQuest = 40968,	-- Recovering Stolen Power
 			qi = 133956,	-- Volatile Spell Focus (PQI!)
 			groups = {

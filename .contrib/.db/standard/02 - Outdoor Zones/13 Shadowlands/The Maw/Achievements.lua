@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local MOST_OF_THE_MAW_LORE_ITEMS_CAN_BE_DESCRIPTION = createLocalizationString({
+	readable = "Most of the Maw Lore items can be found by killing Assassins, rares, or normal mobs. Th...",
+	constant = "MOST_OF_THE_MAW_LORE_ITEMS_CAN_BE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Most of the Maw Lore items can be found by killing Assassins, rares, or normal mobs. The remaining ones drop from specific mobs, rares, or treasures that can be found throughout the Maw.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大多数噬渊传说物品可以通过击杀刺客、稀有怪物或普通怪物获得。其余的则从噬渊各处特定的怪物、稀有怪物或宝藏中掉落。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_HAVE_COMPLETED_FOCUSING_THE_EYE_YOU_DESCRIPTION = createLocalizationString({
+	readable = "If you have completed Focusing the Eye, you can still obtain this achievement by killin...",
+	constant = "IF_YOU_HAVE_COMPLETED_FOCUSING_THE_EYE_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you have completed |cFFFFD700Focusing the Eye|r, you can still obtain this achievement by killing |cFF883325Mawsworn Blackguard|r in The Maw.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你已完成|cFFFFD700聚焦之眼|r，仍然可以通过击杀噬渊中的|cFF883325渊誓黑卫|r来获得此成就。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, THE_MAW, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -137,7 +175,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				}),
 			}),
 			ach(14761, {	-- Deciphering Death's Intentions
-				description = "Most of the Maw Lore items can be found by killing Assassins, rares, or normal mobs. The remaining ones drop from specific mobs, rares, or treasures that can be found throughout the Maw.",
+				description = MOST_OF_THE_MAW_LORE_ITEMS_CAN_BE_DESCRIPTION,
 				groups = {
 					crit(49894, {	-- Constellan Writ
 						_quests = { 63132 },
@@ -426,7 +464,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			})),
 			ach(14742, {	-- Who Sent You?
-				description = "If you have completed |cFFFFD700Focusing the Eye|r, you can still obtain this achievement by killing |cFF883325Mawsworn Blackguard|r in The Maw.",
+				description = IF_YOU_HAVE_COMPLETED_FOCUSING_THE_EYE_YOU_DESCRIPTION,
 				crs = {
 					161856,	-- Assassin <Mawsworn Blackguard>
 					161846,	-- Assassin <Mawsworn Inquisitor>

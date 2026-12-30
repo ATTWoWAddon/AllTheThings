@@ -2,6 +2,476 @@
 --         Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_8E4DD_DESCRIPTION = createLocalizationString({
+	readable = "Completing the Achievement will allow you to buy 'Talador Treasure Map' from Grakis in...",
+	constant = "COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_8E4DD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing the Achievement will allow you to buy 'Talador Treasure Map' from Grakis in Stormshield.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成该成就后，即可在暴风之盾的格拉基斯处购买“塔拉多藏宝图”。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_66E02_DESCRIPTION = createLocalizationString({
+	readable = "Completing the Achievement will allow you to buy 'Talador Treasure Map' from Srikka in...",
+	constant = "COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_66E02_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing the Achievement will allow you to buy 'Talador Treasure Map' from Srikka in Warspear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成该成就后，即可在战争之矛的斯丽卡处购买“塔拉多藏宝图”。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_ON_THE_ORUNAI_COAST_TALADOR_TIDESKORN_HARBOR_DESCRIPTION = createLocalizationString({
+	readable = "Found on the Orunai Coast, Talador; Tideskorn Harbor, Stormheim; and around Nar'Thalas...",
+	constant = "FOUND_ON_THE_ORUNAI_COAST_TALADOR_TIDESKORN_HARBOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found on the Orunai Coast, Talador; Tideskorn Harbor, Stormheim; and around Nar'Thalas Academy, Azsuna.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在塔拉多的奥鲁奈海岸、风暴峡湾的潮族港湾，以及阿苏纳的纳萨拉斯学院附近找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_ONLY_IN_ZANGARRA_DESCRIPTION = createLocalizationString({
+	readable = "Found only in Zangarra.",
+	constant = "FOUND_ONLY_IN_ZANGARRA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found only in Zangarra.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在赞格拉找到。",
+		-- TODO: tw = "",
+	},
+});
+local TRAVELS_BACK_AND_FORTH_ON_THE_ROAD_DESCRIPTION = createLocalizationString({
+	readable = "Travels back and forth on the road.",
+	constant = "TRAVELS_BACK_AND_FORTH_ON_THE_ROAD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Travels back and forth on the road.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在道路上往返行走。",
+		-- TODO: tw = "",
+	},
+});
+local SIKTHIS_MAIDEN_OF_SLAUGHTER_KHARAZOS_THE_TRIUMPHANT_AND_DESCRIPTION = createLocalizationString({
+	readable = "Sikthis, Maiden of Slaughter, Kharazos the Triumphant, and Galzomar all share a spawn a...",
+	constant = "SIKTHIS_MAIDEN_OF_SLAUGHTER_KHARAZOS_THE_TRIUMPHANT_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Sikthis, Maiden of Slaughter, Kharazos the Triumphant, and Galzomar all share a spawn and drop the toy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "希克西斯、屠杀少女、凯旋的卡哈佐斯和加尔佐玛共享同一刷新点，并都会掉落该玩具。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_ON_THE_RESTLESS_CRATE_DESCRIPTION = createLocalizationString({
+	readable = "Click on the Restless Crate.",
+	constant = "CLICK_ON_THE_RESTLESS_CRATE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on the Restless Crate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击躁动的箱子。",
+		-- TODO: tw = "",
+	},
+});
+local SWIMS_ALL_AROUND_THE_AREA_DESCRIPTION = createLocalizationString({
+	readable = "Swims all around the area.",
+	constant = "SWIMS_ALL_AROUND_THE_AREA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Swims all around the area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在该区域四处游动。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_ABOUT_COUNCIL_SOULSPEAKERS_THEN_KILL_WAVES_OF_DESCRIPTION = createLocalizationString({
+	readable = "Kill about 10 Council Soulspeakers, then kill 3 waves of 3 mobs, and then Legion Vangua...",
+	constant = "KILL_ABOUT_COUNCIL_SOULSPEAKERS_THEN_KILL_WAVES_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill about 10 Council Soulspeakers, then kill 3 waves of 3 mobs, and then Legion Vanguard will spawn. Kill him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀大约 10 个议会灵魂语者，然后击杀 3 波、每波 3 只怪物，之后军团先锋就会刷新。击杀他。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_PLAYERS_STANDING_ON_THE_RUNES_IN_FRONT_DESCRIPTION = createLocalizationString({
+	readable = "Requires 5 players standing on the runes in front of Orumo to release him from the Demo...",
+	constant = "REQUIRES_PLAYERS_STANDING_ON_THE_RUNES_IN_FRONT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 5 players standing on the runes in front of Orumo to release him from the Demonic Field and make him attackable.\nUltimately, you can summon him with 5 of your own characters.\nBy placing them in front of the runes and then logging onto each of your 5 characters, you will have just enough time from the first to the last to release him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要 5 名玩家站在奥鲁莫面前的符文上，才能将他从恶魔结界中释放出来并使其可以被攻击。\n最终，你可以用自己 5 个角色召唤他。\n先把他们依次放到符文前，然后逐个登录你的 5 个角色，从第一个到最后一个的时间刚好足够释放他。",
+		-- TODO: tw = "",
+	},
+});
+local SIKTHISS_MAIDEN_OF_SLAUGHTER_KHARAZOS_THE_TRIUMPHANT_AND_DESCRIPTION = createLocalizationString({
+	readable = "Sikthiss, Maiden of Slaughter, Kharazos the Triumphant, and Galzomar all share a spawn...",
+	constant = "SIKTHISS_MAIDEN_OF_SLAUGHTER_KHARAZOS_THE_TRIUMPHANT_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Sikthiss, Maiden of Slaughter, Kharazos the Triumphant, and Galzomar all share a spawn and drop the toy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "希克西斯、屠杀少女、凯旋的卡哈佐斯和加尔佐玛共享同一刷新点，并都会掉落该玩具。",
+		-- TODO: tw = "",
+	},
+});
+local SILTHIDE_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Silthide has a respawn timer between 12-28 hours. Mount drop rate is 100% for all parti...",
+	constant = "SILTHIDE_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Silthide has a respawn timer between 12-28 hours. Mount drop rate is 100% for all participants.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "希尔赛德的刷新时间在 12-28 小时之间。所有参与者获得坐骑的掉落率均为 100%。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_SMALL_SPIDERS_AROUND_THE_EGG_SACS_UNTIL_DESCRIPTION = createLocalizationString({
+	readable = "Kill small spiders around the egg sacs until you see warnings. The third warning should...",
+	constant = "KILL_SMALL_SPIDERS_AROUND_THE_EGG_SACS_UNTIL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill small spiders around the egg sacs until you see warnings. The third warning should spawn the Taladorantula.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀卵囊周围的小蜘蛛，直到出现警告。第三次警告时应会刷新塔拉多巨蛛。",
+		-- TODO: tw = "",
+	},
+});
+local THE_SPEAR_SPAWNS_FROM_THE_CORPSE_OF_VIPERLASH_DESCRIPTION = createLocalizationString({
+	readable = "The spear spawns from the corpse of Viperlash.",
+	constant = "THE_SPEAR_SPAWNS_FROM_THE_CORPSE_OF_VIPERLASH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The spear spawns from the corpse of Viperlash.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "长矛会从毒鞭的尸体上刷新出现。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_YOU_DEFEAT_HIM_HE_TURNS_FRIENDLY_AND_DESCRIPTION = createLocalizationString({
+	readable = "After you defeat him, he turns friendly and tells you to loot his sword.",
+	constant = "AFTER_YOU_DEFEAT_HIM_HE_TURNS_FRIENDLY_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After you defeat him, he turns friendly and tells you to loot his sword.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败他之后，他会变得友好，并让你拾取他的剑。",
+		-- TODO: tw = "",
+	},
+});
+local SPEAK_TO_AARKO_ASSIST_HIM_IN_KILLING_WAVES_DESCRIPTION = createLocalizationString({
+	readable = "Speak to Aarko. Assist him in killing 2 waves of enemies, then Surok Darkstorm. Loot th...",
+	constant = "SPEAK_TO_AARKO_ASSIST_HIM_IN_KILLING_WAVES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak to Aarko.\nAssist him in killing 2 waves of enemies, then Surok Darkstorm.\nLoot the Treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与阿尔科交谈。\n协助他击杀 2 波敌人，然后击杀苏洛克·暗风。\n拾取宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_ARUUNA_CRYSTAL_MINE_DESCRIPTION = createLocalizationString({
+	readable = "Inside Aruuna Crystal Mine.",
+	constant = "INSIDE_ARUUNA_CRYSTAL_MINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside Aruuna Crystal Mine.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于阿鲁纳水晶矿洞内。",
+		-- TODO: tw = "",
+	},
+});
+local BELOW_THE_BRIDGE_DESCRIPTION = createLocalizationString({
+	readable = "Below the bridge.",
+	constant = "BELOW_THE_BRIDGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Below the bridge.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在桥下。",
+		-- TODO: tw = "",
+	},
+});
+local TURN_EACH_STATUE_TO_FACE_THE_CENTER_DESCRIPTION = createLocalizationString({
+	readable = "Turn each statue to face the center.",
+	constant = "TURN_EACH_STATUE_TO_FACE_THE_CENTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Turn each statue to face the center.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将每座雕像都转向中心。",
+		-- TODO: tw = "",
+	},
+});
+local RESCUE_CITIZENS_FROM_COCOONS_IN_DEATHWEB_HOLLOW_DESCRIPTION = createLocalizationString({
+	readable = "Rescue 4 citizens from cocoons in Deathweb Hollow.",
+	constant = "RESCUE_CITIZENS_FROM_COCOONS_IN_DEATHWEB_HOLLOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rescue 4 citizens from cocoons in Deathweb Hollow.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在死亡蛛网谷从茧中解救 4 名市民。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_CAVE_AT_THE_BASE_OF_ORUNAI_DESCRIPTION = createLocalizationString({
+	readable = "Inside the cave at the base of Orunai Delta. Guarded by Murdor the Drunk.",
+	constant = "INSIDE_THE_CAVE_AT_THE_BASE_OF_ORUNAI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the cave at the base of Orunai Delta. Guarded by Murdor the Drunk.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于奥鲁奈三角洲底部的洞穴内。由醉汉穆尔多把守。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_DEATHWEB_HOLLOW_SWIM_DOWN_TO_THE_BOTTOM_DESCRIPTION = createLocalizationString({
+	readable = "Inside Deathweb Hollow. Swim down to the bottom of the cavern.",
+	constant = "INSIDE_DEATHWEB_HOLLOW_SWIM_DOWN_TO_THE_BOTTOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside Deathweb Hollow. Swim down to the bottom of the cavern.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于死亡蛛网谷内。向下游到洞穴底部。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_FISHING_DESCRIPTION = createLocalizationString({
+	readable = "Requires Fishing.",
+	constant = "REQUIRES_FISHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Fishing.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要钓鱼。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_AT_THE_BASE_OF_TREES_DESCRIPTION = createLocalizationString({
+	readable = "Can be found at the base of trees near Aruuna, the Tomb of Lights and Vol'jin's Pride g...",
+	constant = "CAN_BE_FOUND_AT_THE_BASE_OF_TREES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found at the base of trees near Aruuna, the Tomb of Lights and Vol'jin's Pride guarded by Teroclaw Chicks.\nCan be looted 1 time per character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在阿鲁纳、光之墓和沃金的荣耀附近的树根处找到，由恐爪雏鸟看守。\n每个角色可拾取 1 次。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VENDOR_IS_ONLY_AVAILABLE_UNTIL_YOU_REACH_DESCRIPTION = createLocalizationString({
+	readable = "This vendor is only available until you reach 50 (Can be lower). Items are also availab...",
+	constant = "THIS_VENDOR_IS_ONLY_AVAILABLE_UNTIL_YOU_REACH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This vendor is only available until you reach 50 (Can be lower).\nItems are also available from vendors in Stormwind, Orgrimmar, and Dalaran.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该商人仅在达到 50 级之前可用（可能更低）。\n这些物品也可以在暴风城、奥格瑞玛和达拉然的商人处购买。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VENDOR_IS_ONLY_AVAILABLE_AT_LOWER_LEVELS_DESCRIPTION = createLocalizationString({
+	readable = "This vendor is only available at lower levels before he becomes phased out. Items are a...",
+	constant = "THIS_VENDOR_IS_ONLY_AVAILABLE_AT_LOWER_LEVELS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This vendor is only available at lower levels before he becomes phased out.\nItems are also available from Big Zokk Torquewrench in Area 52.\nItems require Legionnaire/Knight-Captain or higher for purchase.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该商人仅在较低等级时可用，之后会淡出相位。\n这些物品也可以在 52 区的大个子佐克·扭扳手处购买。\n购买这些物品需要军衔达到军团士兵/骑士队长或更高。",
+		-- TODO: tw = "",
+	},
+});
+
 local COMMON_TREASURE_SYM = {{"select","itemID",
 	-- Weapons
 	116542,	-- Auchenai Axe
@@ -92,12 +562,12 @@ maproot(DRAENOR, TALADOR, {
 				crit(26580),	-- Xothear, the Destroyer
 			}),
 			ach(8920, {	-- Don't Let the Tala-door Hit You on the Way Out (A)
-				description = "Completing the Achievement will allow you to buy 'Talador Treasure Map' from Grakis in Stormshield.",
+				description = COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_8E4DD_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				sym = {{ "achievement_criteria" }},
 			}),
 			ach(8919, {	-- Don't Let the Tala-door Hit You on the Way Out (H)
-				description = "Completing the Achievement will allow you to buy 'Talador Treasure Map' from Srikka in Warspear.",
+				description = COMPLETING_THE_ACHIEVEMENT_WILL_ALLOW_YOU_TO_BUY_66E02_DESCRIPTION,
 				races = HORDE_ONLY,
 				sym = {{ "achievement_criteria" }},
 			}),
@@ -124,7 +594,7 @@ maproot(DRAENOR, TALADOR, {
 			groups = {
 				pet(1572),	-- Brilliant Bloodfeather (PET!)
 				pet(1589, {	-- Crimsonwing Moth (PET!)
-					description = "Only one is up at a time. Once captured or killed, it immediately respawns.",
+					description = [[~L.ONLY_ONE_IS_UP_AT_A_TIME_ONCE_DESCRIPTION]],
 					coords = {
 						{ 32.4, 63.6, TALADOR },
 						{ 37.0, 63.8, TALADOR },
@@ -164,11 +634,11 @@ maproot(DRAENOR, TALADOR, {
 				}),
 				pet(1595),	-- Flat-Tooth Calf (PET!)
 				pet(1583, {	-- Kelp Scuttler (PET!)
-					description = "Found on the Orunai Coast, Talador; Tideskorn Harbor, Stormheim; and around Nar'Thalas Academy, Azsuna."
+					description = FOUND_ON_THE_ORUNAI_COAST_TALADOR_TIDESKORN_HARBOR_DESCRIPTION
 				}),
 				pet(1441),	-- Mud Jumper (PET!)
 				pet(1599, {	-- Shadow Sporebat (PET!)
-					description = "Found only in Zangarra.",
+					description = FOUND_ONLY_IN_ZANGARRA_DESCRIPTION,
 				}),
 				pet(568, {	-- Silkbead Snail (PET!)
 					coord = { 83.7, 29.2, TALADOR },
@@ -1777,7 +2247,7 @@ maproot(DRAENOR, TALADOR, {
 			}),
 			q(34400, {	-- Frenzied Manafeeders
 				-- #if AFTER 7.0.3
-				description = "High-level players may require |cff0070ddSoft Foam Sword|r to lower creature health to 10%.",
+				description = [[~L.HIGH_LEVEL_PLAYERS_MAY_REQUIRE_SOFT_FOAM_SWORD_DESCRIPTION]],
 				-- #endif
 				qg = 78534,	-- Ageilaa
 				coord = { 49.8, 56.1, TALADOR },
@@ -2532,7 +3002,7 @@ maproot(DRAENOR, TALADOR, {
 				races = HORDE_ONLY,
 			}),
 			q(34721, {	-- Seek Out the Seer
-				description = "Travels back and forth on the road.",
+				description = TRAVELS_BACK_AND_FORTH_ON_THE_ROAD_DESCRIPTION,
 				qg = 79724,	-- Elumm
 				coords = {
 					{ 69.5, 46.9, TALADOR },
@@ -2542,7 +3012,7 @@ maproot(DRAENOR, TALADOR, {
 				isBreadcrumb = true,
 			}),
 			q(33871, {	-- Seek Out the Seer
-				description = "Travels back and forth on the road.",
+				description = TRAVELS_BACK_AND_FORTH_ON_THE_ROAD_DESCRIPTION,
 				qg = 79724,	-- Elumm
 				coords = {
 					{ 69.5, 46.9, TALADOR },
@@ -3471,7 +3941,7 @@ maproot(DRAENOR, TALADOR, {
 				},
 			}),
 			n(78713, {	-- Galzomar
-				description = "Sikthis, Maiden of Slaughter, Kharazos the Triumphant, and Galzomar all share a spawn and drop the toy.",
+				description = SIKTHIS_MAIDEN_OF_SLAUGHTER_KHARAZOS_THE_TRIUMPHANT_AND_DESCRIPTION,
 				questID = 35219,
 				coords = {
 					{ 56.6, 62.6, TALADOR },
@@ -3494,7 +3964,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(116113) },	-- Breath of Talador (TOY!)
 			}),
 			n(85572, {	-- Grrbrrgle
-				description = "Click on the Restless Crate.",
+				description = CLICK_ON_THE_RESTLESS_CRATE_DESCRIPTION,
 				provider = { "o", 235673 },	-- A Restless Crate
 				questID = 36919,
 				coord = { 22.2, 74.2, TALADOR },
@@ -3515,7 +3985,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(119403) },	-- Sargerei Soulbiter
 			}),
 			n(77715, {	-- Hammertooth
-				description = "Swims all around the area.",
+				description = SWIMS_ALL_AROUND_THE_AREA_DESCRIPTION,
 				questID = 34185,
 				coords = {
 					{ 65.2, 43.0, TALADOR },
@@ -3533,7 +4003,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(112369) },	-- Hami-Down Cloak
 			}),
 			n(78710, {	-- Kharazos the Triumphant
-				description = "Sikthis, Maiden of Slaughter, Kharazos the Triumphant, and Galzomar all share a spawn and drop the toy.",
+				description = SIKTHIS_MAIDEN_OF_SLAUGHTER_KHARAZOS_THE_TRIUMPHANT_AND_DESCRIPTION,
 				questID = 35219,
 				coords = {
 					{ 56.6, 62.6, TALADOR },
@@ -3564,7 +4034,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(119352) },	-- Demlash's Dashing Robe
 			}),
 			n(88494, {	-- Legion Vanguard
-				description = "Kill about 10 Council Soulspeakers, then kill 3 waves of 3 mobs, and then Legion Vanguard will spawn. Kill him.",
+				description = KILL_ABOUT_COUNCIL_SOULSPEAKERS_THEN_KILL_WAVES_OF_DESCRIPTION,
 				questID = 37342,
 				isDaily = true,
 				coord = { 37.96, 20.8, TALADOR },
@@ -3599,7 +4069,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(116077) },	-- Pulsating Brain of No'losh
 			}),
 			n(87668, {	-- Orumo the Observer
-				description = "Requires 5 players standing on the runes in front of Orumo to release him from the Demonic Field and make him attackable.\nUltimately, you can summon him with 5 of your own characters.\nBy placing them in front of the runes and then logging onto each of your 5 characters, you will have just enough time from the first to the last to release him.",
+				description = REQUIRES_PLAYERS_STANDING_ON_THE_RUNES_IN_FRONT_DESCRIPTION,
 				questID = 37344,
 				isDaily = true,
 				coord = { 31.4, 47.6, TALADOR },
@@ -3675,7 +4145,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(112370) },	-- Shirzir's Sticky Slippers
 			}),
 			n(78715, {	-- Sikthiss, Maiden of Slaughter
-				description = "Sikthiss, Maiden of Slaughter, Kharazos the Triumphant, and Galzomar all share a spawn and drop the toy.",
+				description = SIKTHISS_MAIDEN_OF_SLAUGHTER_KHARAZOS_THE_TRIUMPHANT_AND_DESCRIPTION,
 				questID = 35219,
 				coords = {
 					{ 56.2, 65.4, TALADOR },
@@ -3685,7 +4155,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(116122) },	-- Burning Legion Missive (TOY!)
 			}),
 			n(51015, {	-- Silthide
-				description = "Silthide has a respawn timer between 12-28 hours. Mount drop rate is 100% for all participants.",
+				description = SILTHIDE_HAS_A_RESPAWN_TIMER_BETWEEN_HOURS_MOUNT_DESCRIPTION,
 				coords = {	-- **Coords unconfirmed, relied on wowhead**
 					{ 62.0, 33.2, TALADOR },
 					{ 62.6, 46.0, TALADOR },
@@ -3701,7 +4171,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(117562) },	-- Steeltusk's Steel Tusk
 			}),
 			n(77634, {	-- Taladorantula
-				description = "Kill small spiders around the egg sacs until you see warnings. The third warning should spawn the Taladorantula.",
+				description = KILL_SMALL_SPIDERS_AROUND_THE_EGG_SACS_UNTIL_DESCRIPTION,
 				questID = 34171,
 				coord = { 59.0, 87.4, TALADOR },
 				groups = { i(116126) },	-- Taladorantula Terrorfang
@@ -3728,7 +4198,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(119383) },	-- Shoulderplates of the Vigilant
 			}),
 			n(77564, {	-- Viperlash
-				description = "The spear spawns from the corpse of Viperlash.",
+				description = THE_SPEAR_SPAWNS_FROM_THE_CORPSE_OF_VIPERLASH_DESCRIPTION,
 				questID = 34148,
 				coord = { 37.6, 74.7, TALADOR },
 				groups = {
@@ -3738,7 +4208,7 @@ maproot(DRAENOR, TALADOR, {
 				},
 			}),
 			n(77776, {	-- Wandering Vindicator
-				description = "After you defeat him, he turns friendly and tells you to loot his sword.",
+				description = AFTER_YOU_DEFEAT_HIM_HE_TURNS_FRIENDLY_AND_DESCRIPTION,
 				questID = 34204,
 				coord = { 69.6, 33.6, TALADOR },
 				groups = {
@@ -3767,7 +4237,7 @@ maproot(DRAENOR, TALADOR, {
 		}),
 		n(TREASURES, {
 			o(227793, {	-- Aarko's Family Treasure
-				description = "Speak to Aarko.\nAssist him in killing 2 waves of enemies, then Surok Darkstorm.\nLoot the Treasure.",
+				description = SPEAK_TO_AARKO_ASSIST_HIM_IN_KILLING_WAVES_DESCRIPTION,
 				questID = 34182,
 				coord = { 36.6, 96.0, TALADOR },
 				cr = 77664,	-- Aarko
@@ -3779,7 +4249,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(116131) },	-- Amethyl Crystal
 			}),
 			o(228024, {	-- Aruuna Mining Cart
-				description = "Inside Aruuna Crystal Mine.",
+				description = INSIDE_ARUUNA_CRYSTAL_MINE_DESCRIPTION,
 				questID = 34260,
 				coords = {
 					{ 78.1, 35.6, TALADOR },	-- Aruuna Crystal Mine Entrance
@@ -3795,7 +4265,7 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 33.3, 76.8, TALADOR },
 			}),
 			o(229354, {	-- Bright Coin
-				description = "Below the bridge.",
+				description = BELOW_THE_BRIDGE_DESCRIPTION,
 				questID = 34471,
 				coord = { 73.5, 51.4, TALADOR },
 				groups = { i(116127) },	-- Bright Coin
@@ -3838,7 +4308,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(116120) },	-- Tasty Talador Lunch (TOY!)
 			}),
 			o(236483, {	-- Gift of the Ancients
-				description = "Turn each statue to face the center.",
+				description = TURN_EACH_STATUE_TO_FACE_THE_CENTER_DESCRIPTION,
 				questID = 36829,
 				coords = {
 					{ 27.8, 75.6, TALADOR },	-- Cave Entrance
@@ -3856,14 +4326,14 @@ maproot(DRAENOR, TALADOR, {
 				coord = { 75.1, 36.1, TALADOR },
 			}),
 			o(239198, {	-- Isaari's Cache
-				description = "Rescue 4 citizens from cocoons in Deathweb Hollow.",
+				description = RESCUE_CITIZENS_FROM_COCOONS_IN_DEATHWEB_HOLLOW_DESCRIPTION,
 				questID = 34134,
 				coord = { 57.2, 75.3, TALADOR },
 				races = ALLIANCE_ONLY,
 				groups = { i(117563) },	-- Deathweb Toxin Vial
 			}),
 			o(227953, {	-- Jug of Aged Ironwine
-				description = "Inside the cave at the base of Orunai Delta. Guarded by Murdor the Drunk.",
+				description = INSIDE_THE_CAVE_AT_THE_BASE_OF_ORUNAI_DESCRIPTION,
 				questID = 34233,
 				coords = {
 					{ 64.8, 9.2,  TALADOR },	-- Cave Entrance
@@ -3872,7 +4342,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(117568) },	-- Jug of Ironwine
 			}),
 			o(228025, {	-- Keluu's Belongings
-				description = "Below the bridge.",
+				description = BELOW_THE_BRIDGE_DESCRIPTION,
 				questID = 34261,
 				coord = { 75.7, 41.4, TALADOR },
 			}),
@@ -3908,7 +4378,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(116132) },	-- Snail Shell Necklace
 			}),
 			o(239194, {	-- Norana's Cache
-				description = "Rescue 4 citizens from cocoons in Deathweb Hollow.",
+				description = RESCUE_CITIZENS_FROM_COCOONS_IN_DEATHWEB_HOLLOW_DESCRIPTION,
 				questID = 34128,
 				coord = { 61.0, 71.7, TALADOR },
 				races = HORDE_ONLY,
@@ -3938,7 +4408,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(116117) },	-- Rook's Lucky Fishin' Line
 			}),
 			o(228483, {	-- Rusted Lockbox
-				description = "Inside Deathweb Hollow. Swim down to the bottom of the cavern.",
+				description = INSIDE_DEATHWEB_HOLLOW_SWIM_DOWN_TO_THE_BOTTOM_DESCRIPTION,
 				questID = 34276,	-- triggers together with questID 34760 (another treasure)
 				coords = {
 					{ 61.1, 83.9, TALADOR },	-- Deathweb Hollow Cave Entrance
@@ -3955,7 +4425,7 @@ maproot(DRAENOR, TALADOR, {
 				groups = { i(117570) },	-- Auchenai Soulbinder's Signet
 			}),
 			o(227868, {	-- Sparkling Pool
-				description = "Requires Fishing.",
+				description = REQUIRES_FISHING_DESCRIPTION,
 				questID = 34207,
 				modelScale = 2,
 				coord = { 39.2, 41.7, TALADOR },
@@ -3966,7 +4436,7 @@ maproot(DRAENOR, TALADOR, {
 				},
 			}),
 			o(230643, {	-- Teroclaw Nest
-				description = "Can be found at the base of trees near Aruuna, the Tomb of Lights and Vol'jin's Pride guarded by Teroclaw Chicks.\nCan be looted 1 time per character.",
+				description = CAN_BE_FOUND_AT_THE_BASE_OF_TREES_DESCRIPTION,
 				questID = 35162,
 				modelScale = 2,
 				coords = {
@@ -4008,7 +4478,7 @@ maproot(DRAENOR, TALADOR, {
 				},
 			})),
 			n(84212, {	-- Kazbala
-				description = "This vendor is only available until you reach 50 (Can be lower).\nItems are also available from vendors in Stormwind, Orgrimmar, and Dalaran.",
+				description = THIS_VENDOR_IS_ONLY_AVAILABLE_UNTIL_YOU_REACH_DESCRIPTION,
 				coord = { 45.2, 38.8, TALADOR },
 				groups = {
 					i(54436, {	-- Blue Clockwork Rocket Bot (PET!)
@@ -4044,7 +4514,7 @@ maproot(DRAENOR, TALADOR, {
 				},
 			}),
 			n(84216, {	-- Talgaiir the Ironrender
-				description = "This vendor is only available at lower levels before he becomes phased out.\nItems are also available from Big Zokk Torquewrench in Area 52.\nItems require Legionnaire/Knight-Captain or higher for purchase.",
+				description = THIS_VENDOR_IS_ONLY_AVAILABLE_AT_LOWER_LEVELS_DESCRIPTION,
 				coord = { 45.6, 38.6, TALADOR },
 				groups = pvp({
 					-- Note: don't mark these as unobtainable here because they are obtainable from Big Zokk in Netherstorm.

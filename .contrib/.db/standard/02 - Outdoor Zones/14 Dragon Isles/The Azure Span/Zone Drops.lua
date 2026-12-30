@@ -2,21 +2,59 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPS_FROM_PRIMAL_MOBS_SPAWNING_AROUND_TUSKARR_CHESTS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Primal Mobs spawning around Tuskarr Chests or from Tuskarr Chests themselves.",
+	constant = "DROPS_FROM_PRIMAL_MOBS_SPAWNING_AROUND_TUSKARR_CHESTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Primal Mobs spawning around Tuskarr Chests or from Tuskarr Chests themselves.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由海象人宝箱周围刷新的原始怪物或海象人宝箱本身掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_DECAYED_CREATURES_AROUND_BRACKEN_HOLLOW_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Decayed Creatures around Bracken Hollow.",
+	constant = "DROPS_FROM_DECAYED_CREATURES_AROUND_BRACKEN_HOLLOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Decayed Creatures around Bracken Hollow.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由蕨皮山谷周围的腐朽生物掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
 		n(ZONE_DROPS, {
 			i(201368, {	-- Brackenhide Hollow Barbslinger
-				description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+				description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 			}),
 			i(201363, {	-- Brackenhide Hollow Maul
-				description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+				description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 			}),
 			i(201365, {	-- Brackenhide Gnoll Guard
-				description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+				description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 			}),
 			i(201370, {	-- Brackenhide Skullcracker
-				description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+				description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 			}),
 			i(201422, {	-- Flash Frozen Meat
 				crs = {
@@ -44,52 +82,52 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				coord = { 23.0, 43.6, THE_AZURE_SPAN },
 			}),
 			i(201369, {	-- Hollow Greatwood Pestilence
-				description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+				description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 			}),
 			i(201367, {	-- Hollow Hunter's Sticker
-				description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+				description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 			}),
 			i(201373, {	-- Imbu Net Cutter
-				description = "Drops from Primal Mobs spawning around Tuskarr Chests or from Tuskarr Chests themselves.",
+				description = DROPS_FROM_PRIMAL_MOBS_SPAWNING_AROUND_TUSKARR_CHESTS_DESCRIPTION,
 			}),
 			i(201372, {	-- Imbu Tuskarr Axe
-				description = "Drops from Primal Mobs spawning around Tuskarr Chests or from Tuskarr Chests themselves.",
+				description = DROPS_FROM_PRIMAL_MOBS_SPAWNING_AROUND_TUSKARR_CHESTS_DESCRIPTION,
 			}),
 			i(201376, {	-- Imbu Tuskarr Mace
-				description = "Drops from Primal Mobs spawning around Tuskarr Chests or from Tuskarr Chests themselves.",
+				description = DROPS_FROM_PRIMAL_MOBS_SPAWNING_AROUND_TUSKARR_CHESTS_DESCRIPTION,
 			}),
 			i(201375, {	-- Imbu Warrior's Club
-				description = "Drops from Primal Mobs spawning around Tuskarr Chests or from Tuskarr Chests themselves.",
+				description = DROPS_FROM_PRIMAL_MOBS_SPAWNING_AROUND_TUSKARR_CHESTS_DESCRIPTION,
 			}),
 			i(193882, {	-- Pattern: Acidic Hailstone Treads (RECIPE!)
-				description = "Drops from Decayed Creatures around Bracken Hollow.",
+				description = DROPS_FROM_DECAYED_CREATURES_AROUND_BRACKEN_HOLLOW_DESCRIPTION,
 			}),
 			i(194312, {	-- Pattern: Gnoll Tent (RECIPE!)
-				description = "Drops from Gnoll Creatures or Decay Covered Chests around Bracken Hollow.",
+				description = [[~L.DROPS_FROM_GNOLL_CREATURES_OR_DECAY_COVERED_CHESTS_DESCRIPTION]],
 			}),
 			i(193868, {	-- Pattern: Slimy Expulsion Boots (RECIPE!)
-				description = "Drops from Decayed Creatures around Bracken Hollow.",
+				description = DROPS_FROM_DECAYED_CREATURES_AROUND_BRACKEN_HOLLOW_DESCRIPTION,
 			}),
 			i(193869, {	-- Pattern: Toxic Thorn Footwraps (RECIPE!)
-				description = "Drops from Decayed Creatures around Bracken Hollow.",
+				description = DROPS_FROM_DECAYED_CREATURES_AROUND_BRACKEN_HOLLOW_DESCRIPTION,
 			}),
 			i(193883, {	-- Pattern: Venom-Steeped Stompers (RECIPE!)
-				description = "Drops from Decayed Creatures around Bracken Hollow.",
+				description = DROPS_FROM_DECAYED_CREATURES_AROUND_BRACKEN_HOLLOW_DESCRIPTION,
 			}),
 			i(204695, {	-- Recipe: Cauldron of Extracted Putrescence (RECIPE!)
-				description = "Drops from Decayed Creatures around Bracken Hollow.",
+				description = DROPS_FROM_DECAYED_CREATURES_AROUND_BRACKEN_HOLLOW_DESCRIPTION,
 				timeline = { ADDED_10_1_0 },
 			}),
 			i(198907),	-- Technique: Illusion Parchment: Chilling Wind (RECIPE!)
 			i(201735),	-- Technique: Highland Drake: Silver and Blue Armor (RECIPE!)
 			i(201378, {	-- Tuskarr Angler's Crossbow
-				description = "Drops from Primal Mobs spawning around Tuskarr Chests or from Tuskarr Chests themselves.",
+				description = DROPS_FROM_PRIMAL_MOBS_SPAWNING_AROUND_TUSKARR_CHESTS_DESCRIPTION,
 			}),
 			i(201377, {	-- Tuskarr Elder's Staff
-				description = "Drops from Primal Mobs spawning around Tuskarr Chests or from Tuskarr Chests themselves.",
+				description = DROPS_FROM_PRIMAL_MOBS_SPAWNING_AROUND_TUSKARR_CHESTS_DESCRIPTION,
 			}),
 			i(201374, {	-- Tuskarr Fishing Pike
-				description = "Drops from Primal Mobs spawning around Tuskarr Chests or from Tuskarr Chests themselves.",
+				description = DROPS_FROM_PRIMAL_MOBS_SPAWNING_AROUND_TUSKARR_CHESTS_DESCRIPTION,
 			}),
 			i(201421, {	-- Tuskarr Jerky
 				crs = {

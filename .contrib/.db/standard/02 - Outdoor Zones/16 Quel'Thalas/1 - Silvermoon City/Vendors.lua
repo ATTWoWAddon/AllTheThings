@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local IF_YOU_FEED_A_NEARBY_MISCHEVIOUS_CHICK_YOULL_DESCRIPTION = createLocalizationString({
+	readable = "If you feed a nearby Mischevious Chick, you'll get a reward.",
+	constant = "IF_YOU_FEED_A_NEARBY_MISCHEVIOUS_CHICK_YOULL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you feed a nearby Mischevious Chick, you'll get a reward.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "喂食附近一只调皮的雏鸟，你就会获得奖励。",
+		-- TODO: tw = "",
+	},
+});
+local KICK_THREE_BALLS_FROM_THE_CENTER_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Kick three balls from the center of the field into either nearby goal.",
+	constant = "KICK_THREE_BALLS_FROM_THE_CENTER_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kick three balls from the center of the field into either nearby goal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将三个球从场地中央踢进附近任意一个球门。",
+		-- TODO: tw = "",
+	},
+});
+local DOWNGRADE_COST_LFR_CREST_RECEIVE_ADVENTURER_CREST_DESCRIPTION = createLocalizationString({
+	readable = "-- DOWNGRADE -- Cost: LFR Crest Receive: Adventurer Crest",
+	constant = "DOWNGRADE_COST_LFR_CREST_RECEIVE_ADVENTURER_CREST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: LFR Crest\nReceive: Adventurer Crest",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cffff0000 -- 降级 --|r\n\n消耗：随机团队纹章\n获得：冒险者纹章",
+		-- TODO: tw = "",
+	},
+});
+local UPGRADE_COST_ADVENTURER_CREST_RECEIVE_LFR_CREST_DESCRIPTION = createLocalizationString({
+	readable = "-- UPGRADE -- Cost: Adventurer Crest Receive: LFR Crest",
+	constant = "UPGRADE_COST_ADVENTURER_CREST_RECEIVE_LFR_CREST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Adventurer Crest\nReceive: LFR Crest",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cff4caf50 -- 升级 --|r\n\n消耗：冒险者纹章\n获得：随机团队纹章",
+		-- TODO: tw = "",
+	},
+});
+local UPGRADE_COST_NORMAL_CREST_RECEIVE_HERO_CREST_DESCRIPTION = createLocalizationString({
+	readable = "-- UPGRADE -- Cost: Normal Crest Receive: Hero Crest",
+	constant = "UPGRADE_COST_NORMAL_CREST_RECEIVE_HERO_CREST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Normal Crest\nReceive: Hero Crest",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cff4caf50 -- 升级 --|r\n\n消耗：普通纹章\n获得：英雄纹章",
+		-- TODO: tw = "",
+	},
+});
+local UPGRADE_COST_HERO_CREST_RECEIVE_MYTH_CREST_DESCRIPTION = createLocalizationString({
+	readable = "-- UPGRADE -- Cost: Hero Crest Receive: Myth Crest",
+	constant = "UPGRADE_COST_HERO_CREST_RECEIVE_MYTH_CREST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Hero Crest\nReceive: Myth Crest",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cff4caf50 -- 升级 --|r\n\n消耗：英雄纹章\n获得：神话纹章",
+		-- TODO: tw = "",
+	},
+});
+
 local THALASSIAN_TOKEN_OF_MERIT_S1 = 258556;
 local THALASSIAN_TOKEN_OF_MERIT_S2 = 269862;
 local THALASSIAN_TOKEN_OF_MERIT_S3 = 284394;
@@ -120,7 +230,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			}),
 		}),
 		n(256828, {	-- Dennia Silvertongue
-			description = "This Vendor sells additional copies of the Promotional Decor only to players that have obtained it when the Promotion was active.",
+			description = [[~L.THIS_VENDOR_SELLS_ADDITIONAL_COPIES_OF_THE_PROMOTIONAL_DESCRIPTION]],
 			coord = { 51.1, 56.5, MAP.MIDNIGHT.SILVERMOON_CITY },
 			groups = bubbleDown({
 				u = REAL_MONEY,
@@ -439,7 +549,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 			coord = { 24.8, 69.4, MAP.MIDNIGHT.SILVERMOON_CITY },
 			groups = {
 				i(265674, {	-- Tasty Meat
-					description = "If you feed a nearby Mischevious Chick, you'll get a reward.",
+					description = IF_YOU_FEED_A_NEARBY_MISCHEVIOUS_CHICK_YOULL_DESCRIPTION,
 				}),
 			},
 		}),
@@ -503,7 +613,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 				i(274734),	-- Framed Horde Pride (DECOR!)
 				i(276281, {	-- Kickable Practice Ball
 					ach(63343, {	-- Goal!
-						description = "Kick three balls from the center of the field into either nearby goal.",
+						description = KICK_THREE_BALLS_FROM_THE_CENTER_OF_THE_DESCRIPTION,
 						coord = { 39.4, 59.4, MAP.MIDNIGHT.SILVERMOON_CITY },
 						groups = {
 							i(274736),	-- Framed Alliance Pride (DECOR!)
@@ -540,108 +650,108 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.SILVERMOON_CITY, {
 				-- Season 1
 				--- Trade DOWN
 				i(263976, {	-- Bundle of Adventurer Dawncrests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: LFR Crest\nReceive: Adventurer Crest",
+					description = DOWNGRADE_COST_LFR_CREST_RECEIVE_ADVENTURER_CREST_DESCRIPTION,
 					cost = { { "c", VETERAN_DAWNCREST, 10 } },
 					timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 },
 				}),
 				i(246754, {	-- Pouch of Veteran Dawncrests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Normal Crest\nReceive: LFR Crest",
+					description = [[~L.DOWNGRADE_COST_NORMAL_CREST_RECEIVE_LFR_CREST_DESCRIPTION]],
 					cost = { { "c", CHAMPION_DAWNCREST, 10 } },
 					timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 },
 				}),
 				i(246755, {	-- Satchel of Champion Dawncrests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Heroic Crest\nReceive: Normal Crest",
+					description = [[~L.DOWNGRADE_COST_HEROIC_CREST_RECEIVE_NORMAL_CREST_DESCRIPTION]],
 					cost = { { "c", HERO_DAWNCREST, 10 } },
 					timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 },
 				}),
 				i(246756, {	-- Pack of Hero Dawncrests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Mythic Crest\nReceive: Heroic Crest",
+					description = [[~L.DOWNGRADE_COST_MYTHIC_CREST_RECEIVE_HEROIC_CREST_DESCRIPTION]],
 					cost = { { "c", MYTH_DAWNCREST, 10 } },
 					timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 },
 				}),
 				--- Trade UP
 				i(263977, {	-- Venerable Satchel of Veteran Dawncrests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Adventurer Crest\nReceive: LFR Crest",
+					description = UPGRADE_COST_ADVENTURER_CREST_RECEIVE_LFR_CREST_DESCRIPTION,
 					cost = { { "c", ADVENTURER_DAWNCREST, 30 } },
 					timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 },
 				}),
 				i(246751, {	-- Triumphant Satchel of Champion Dawncrests (TODO: Blizzard bug - same item ID as vault vendor)
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: LFR Crest\nReceive: Normal Crest",
+					description = [[~L.UPGRADE_COST_LFR_CREST_RECEIVE_NORMAL_CREST_DESCRIPTION]],
 					cost = { { "c", VETERAN_DAWNCREST, 30 } },
 					timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 },
 				}),
 				i(246752, {	-- Celebratory Pack of Hero Dawncrests (TODO: Blizzard bug - same item ID as vault vendor)
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Normal Crest\nReceive: Hero Crest",
+					description = UPGRADE_COST_NORMAL_CREST_RECEIVE_HERO_CREST_DESCRIPTION,
 					cost = { { "c", CHAMPION_DAWNCREST, 30 } },
 					timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 },
 				}),
 				i(246753, {	-- Glorious Cluster of Myth Dawncrests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Hero Crest\nReceive: Myth Crest",
+					description = UPGRADE_COST_HERO_CREST_RECEIVE_MYTH_CREST_DESCRIPTION,
 					cost = { { "c", HERO_DAWNCREST, 30 } },
 					timeline = { ADDED_12_0_1_LAUNCH, REMOVED_12_1_0 },
 				}),
 				-- Season 2
 				--- Trade DOWN
 				i(269856, {	-- Bundle of Adventurer Mistcrests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: LFR Crest\nReceive: Adventurer Crest",
+					description = DOWNGRADE_COST_LFR_CREST_RECEIVE_ADVENTURER_CREST_DESCRIPTION,
 					cost = { { "c", VETERAN_MISTCREST, 10 } },
 					timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 				}),
 				i(269859, {	-- Pouch of Veteran Mistcrests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Normal Crest\nReceive: LFR Crest",
+					description = [[~L.DOWNGRADE_COST_NORMAL_CREST_RECEIVE_LFR_CREST_DESCRIPTION]],
 					cost = { { "c", CHAMPION_MISTCREST, 10 } },
 					timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 				}),
 				i(269857, {	-- Satchel of Champion Mistcrests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Heroic Crest\nReceive: Normal Crest",
+					description = [[~L.DOWNGRADE_COST_HEROIC_CREST_RECEIVE_NORMAL_CREST_DESCRIPTION]],
 					cost = { { "c", HERO_MISTCREST, 10 } },
 					timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 				}),
 				i(269858, {	-- Pack of Hero Mistcrests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Mythic Crest\nReceive: Heroic Crest",
+					description = [[~L.DOWNGRADE_COST_MYTHIC_CREST_RECEIVE_HEROIC_CREST_DESCRIPTION]],
 					cost = { { "c", MYTH_MISTCREST, 10 } },
 					timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 				}),
 				--- Trade UP
 				i(269867, {	-- Venerable Satchel of Veteran Mistcrests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Adventurer Crest\nReceive: LFR Crest",
+					description = UPGRADE_COST_ADVENTURER_CREST_RECEIVE_LFR_CREST_DESCRIPTION,
 					cost = { { "c", ADVENTURER_MISTCREST, 30 } },
 					timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 				}),
 				i(269864, {	-- Triumphant Satchel of Champion Mistcrests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: LFR Crest\nReceive: Normal Crest",
+					description = [[~L.UPGRADE_COST_LFR_CREST_RECEIVE_NORMAL_CREST_DESCRIPTION]],
 					cost = { { "c", VETERAN_MISTCREST, 30 } },
 					timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 				}),
 				i(269865, {	-- Celebratory Pack of Hero Mistcrests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Normal Crest\nReceive: Hero Crest",
+					description = UPGRADE_COST_NORMAL_CREST_RECEIVE_HERO_CREST_DESCRIPTION,
 					cost = { { "c", CHAMPION_MISTCREST, 30 } },
 					timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 				}),
 				i(269866, {	-- Glorious Cluster of Myth Mistcrests
-					description = "\n|cff4caf50 -- UPGRADE --|r\n\nCost: Hero Crest\nReceive: Myth Crest",
+					description = UPGRADE_COST_HERO_CREST_RECEIVE_MYTH_CREST_DESCRIPTION,
 					cost = { { "c", HERO_MISTCREST, 30 } },
 					timeline = { ADDED_12_1_0, REMOVED_12_2_0 },
 				}),
 				-- Season 3
 				--- Trade DOWN
 				i(284390, {	-- Bundle of Adventurer Prismcrests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: LFR Crest\nReceive: Adventurer Crest",
+					description = DOWNGRADE_COST_LFR_CREST_RECEIVE_ADVENTURER_CREST_DESCRIPTION,
 					cost = { { "c", VETERAN_PRISMCREST, 10 } },
 					timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
 				}),
 				i(284393, {	-- Pouch of Veteran Prismcrests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Normal Crest\nReceive: LFR Crest",
+					description = [[~L.DOWNGRADE_COST_NORMAL_CREST_RECEIVE_LFR_CREST_DESCRIPTION]],
 					cost = { { "c", CHAMPION_PRISMCREST, 10 } },
 					timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
 				}),
 				i(284391, {	-- Satchel of Champion Prismcrests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Heroic Crest\nReceive: Normal Crest",
+					description = [[~L.DOWNGRADE_COST_HEROIC_CREST_RECEIVE_NORMAL_CREST_DESCRIPTION]],
 					cost = { { "c", HERO_PRISMCREST, 10 } },
 					timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
 				}),
 				i(284392, {	-- Pack of Hero Prismcrests
-					description = "\n|cffff0000 -- DOWNGRADE --|r\n\nCost: Mythic Crest\nReceive: Heroic Crest",
+					description = [[~L.DOWNGRADE_COST_MYTHIC_CREST_RECEIVE_HEROIC_CREST_DESCRIPTION]],
 					cost = { { "c", MYTH_PRISMCREST, 10 } },
 					timeline = { ADDED_12_2_0, REMOVED_13_0_0 },
 				}),

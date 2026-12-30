@@ -1,6 +1,63 @@
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
+
+-- Descriptions used by this file.
+local PICK_UP_THE_VESSEL_AND_CATCH_CINDER_EMBERS_DESCRIPTION = createLocalizationString({
+	readable = "Pick up the Vessel and catch 5 Cinder Embers, then place it back where you picked it up.",
+	constant = "PICK_UP_THE_VESSEL_AND_CATCH_CINDER_EMBERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pick up the Vessel and catch 5 Cinder Embers, then place it back where you picked it up.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拾取容器并捕捉 5 个余烬火星，然后将其放回拾取处。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETE_ANY_QUEST_AFTER_LOOTING_THE_GILDED_ARMILLARY_DESCRIPTION = createLocalizationString({
+	readable = "Complete any quest after looting the 'Gilded Armillary Sphere' to automatically collect...",
+	constant = "COMPLETE_ANY_QUEST_AFTER_LOOTING_THE_GILDED_ARMILLARY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Complete any quest after looting the 'Gilded Armillary Sphere' to automatically collect this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拾取“镀金浑天仪”后完成任意任务，即可自动收集此物品。",
+		-- TODO: tw = "",
+	},
+});
+local PICK_UP_THE_TORCH_AND_FIND_THREE_KEYS_DESCRIPTION = createLocalizationString({
+	readable = "Pick up the torch and find three keys in your general area.",
+	constant = "PICK_UP_THE_TORCH_AND_FIND_THREE_KEYS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pick up the torch and find three keys in your general area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拿起火把，在当前区域附近找到三把钥匙。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 	n(TREASURES, {
 		i(259369),	-- Design: Resplendent Highborne Statue (RECIPE!)
@@ -61,7 +118,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 					i(263211),	-- Gilded Eversong Cup (DECOR!)
 					o(613729, {	-- Sunstrider Vessel
 						provider = { "o", 613708 },	-- Sunstrider Vessel / Gift of the Phoenix mid-phase ID for treasure
-						description = "Pick up the Vessel and catch 5 Cinder Embers, then place it back where you picked it up.",
+						description = PICK_UP_THE_VESSEL_AND_CATCH_CINDER_EMBERS_DESCRIPTION,
 						questID = 93545,
 					}),
 				},
@@ -72,7 +129,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 				groups = {
 					i(265828),	-- Gilded Armillary Sphere (750g JUNK!)
 					i(262453, {	-- Heathlight Armillary (DECOR!)
-						description = "Complete any quest after looting the 'Gilded Armillary Sphere' to automatically collect this item.",
+						description = COMPLETE_ANY_QUEST_AFTER_LOOTING_THE_GILDED_ARMILLARY_DESCRIPTION,
 					}),
 				},
 			}),
@@ -122,7 +179,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.EVERSONG_WOODS, {
 			}),
 			header(HEADERS.Object, 613252, {	-- Triple-Locked Safebox
 				o(613252, {	-- Triple-Locked Safebox
-					description = "Pick up the torch and find three keys in your general area.",
+					description = PICK_UP_THE_TORCH_AND_FIND_THREE_KEYS_DESCRIPTION,
 					coord = { 38.9, 76.1, MAP.MIDNIGHT.EVERSONG_WOODS },
 					questID = 93456,
 					cost = {

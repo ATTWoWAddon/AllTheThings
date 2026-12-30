@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_AVAILABLE_DURING_THE_DAILY_QUEST_OVERGROWN_STORY_DESCRIPTION = createLocalizationString({
+	readable = "Only Available during the Daily Quest: Overgrown Story (64785).",
+	constant = "ONLY_AVAILABLE_DURING_THE_DAILY_QUEST_OVERGROWN_STORY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only Available during the Daily Quest: Overgrown Story (64785).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在日常任务：覆草故事（64785）期间可用。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_SPAWN_IN_PLACE_OF_A_DOMINATED_LABORER_DESCRIPTION = createLocalizationString({
+	readable = "Can spawn in place of a Dominated Laborer.",
+	constant = "CAN_SPAWN_IN_PLACE_OF_A_DOMINATED_LABORER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can spawn in place of a Dominated Laborer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可能替代被统御的劳工刷新。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_A_LONG_PATHWAY_START_FINISH_DESCRIPTION = createLocalizationString({
+	readable = "Has a long pathway, Start: 61.1, 47.7 Finish: 58.1, 44.3.",
+	constant = "HAS_A_LONG_PATHWAY_START_FINISH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a long pathway, Start: 61.1, 47.7 Finish: 58.1, 44.3.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有一条很长的路径，起点：61.1, 47.7，终点：58.1, 44.3。",
+		-- TODO: tw = "",
+	},
+});
+local FRIENDLY_NPC_SHORT_PATH_OUT_OF_THE_HUB_DESCRIPTION = createLocalizationString({
+	readable = "Friendly NPC. Short path out of the hub, then despawns.",
+	constant = "FRIENDLY_NPC_SHORT_PATH_OUT_OF_THE_HUB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Friendly NPC. Short path out of the hub, then despawns.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "友善的非玩家角色。从枢纽出发走一小段路后便会消失。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_NPC_IS_IN_STEALTH_DESCRIPTION = createLocalizationString({
+	readable = "This NPC is in stealth.",
+	constant = "THIS_NPC_IS_IN_STEALTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This NPC is in stealth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该非玩家角色处于潜行状态。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_A_BIG_PATROL_PATH_DESCRIPTION = createLocalizationString({
+	readable = "Has a big patrol path.",
+	constant = "HAS_A_BIG_PATROL_PATH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a big patrol path.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有一条很大的巡逻路线。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, ZERETH_MORTIS, {
 	timeline = { ADDED_9_2_0 },
 	groups = {
@@ -28,7 +138,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						coord = { 61.9, 68.0, ZERETH_MORTIS },
 					}),
 					crit(52553, {
-						description = "Only Available during the Daily Quest: Overgrown Story (64785).",
+						description = ONLY_AVAILABLE_DURING_THE_DAILY_QUEST_OVERGROWN_STORY_DESCRIPTION,
 						crs = { 181223 },	-- Gaiagantic
 						coord = { 60.9, 64.4, ZERETH_MORTIS },
 					}),
@@ -49,7 +159,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						coord = { 62.5, 24.6, ZERETH_MORTIS },
 					}),
 					crit(52568, {
-						description = "Can spawn in place of a Dominated Laborer.",
+						description = CAN_SPAWN_IN_PLACE_OF_A_DOMINATED_LABORER_DESCRIPTION,
 						crs = { 184819 },	-- Dominated Irregular
 						coords = {
 							{ 45.9, 8.2, ZERETH_MORTIS },
@@ -64,7 +174,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						},
 					}),
 					crit(52570, {
-						description = "Has a long pathway, Start: 61.1, 47.7 Finish: 58.1, 44.3.",
+						description = HAS_A_LONG_PATHWAY_START_FINISH_DESCRIPTION,
 						crs = { 181292 },	-- Misaligned Enforcer
 						coords = {
 							{ 56.2, 46.8, ZERETH_MORTIS },
@@ -73,7 +183,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						},
 					}),
 					crit(52571, {
-						description = "Friendly NPC. Short path out of the hub, then despawns.",
+						description = FRIENDLY_NPC_SHORT_PATH_OUT_OF_THE_HUB_DESCRIPTION,
 						crs = { 181293 },	-- Suspicious Nesmin
 						coords = {
 							{ 35.0, 64.1, ZERETH_MORTIS },
@@ -89,7 +199,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						coord = { 53.5, 75.1, ZERETH_MORTIS },
 					}),
 					crit(52574, {
-						description = "This NPC is in stealth.",
+						description = THIS_NPC_IS_IN_STEALTH_DESCRIPTION,
 						crs = { 181295 },	-- Runethief Xy'lora
 						coords = {
 							{ 60.0, 51.6, ZERETH_MORTIS },
@@ -117,7 +227,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						coord = { 62.3, 60.1, ZERETH_MORTIS },
 					}),
 					crit(52569, {
-						description = "Has a big patrol path.",
+						description = HAS_A_BIG_PATROL_PATH_DESCRIPTION,
 						crs = { 181290 },	-- Corrupted Runehoarder
 						coord = { 46.7, 59.4, ZERETH_MORTIS },
 					}),

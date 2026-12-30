@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local SPEAK_TO_GODOLOTO_TO_GET_THE_CLUES_THEN_DESCRIPTION = createLocalizationString({
+	readable = "Speak to Godoloto to get the clues then gather the cost objects.",
+	constant = "SPEAK_TO_GODOLOTO_TO_GET_THE_CLUES_THEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak to Godoloto to get the clues then gather the cost objects.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与戈多洛托交谈获取线索，然后收集所需物品。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_REQUIRES_THAT_YOU_HAVE_NO_PRIMARY_DESCRIPTION = createLocalizationString({
+	readable = "This quest requires that you have no primary professions learned. Both versions complet...",
+	constant = "THIS_QUEST_REQUIRES_THAT_YOU_HAVE_NO_PRIMARY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest requires that you have no primary professions learned. Both versions complete at the same time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务要求你未学习任何主专业技能。两个版本会同时完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_REQUIRES_THAT_YOU_HAVE_AT_LEAST_DESCRIPTION = createLocalizationString({
+	readable = "This quest requires that you have at least one open primary profession slot. Both versi...",
+	constant = "THIS_QUEST_REQUIRES_THAT_YOU_HAVE_AT_LEAST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest requires that you have at least one open primary profession slot. Both versions complete at the same time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务要求你至少有一个空余的主专业技能栏位。两个版本会同时完成。",
+		-- TODO: tw = "",
+	},
+});
+local HOUSING_ENDEAVORS_E_G_THE_MARUUKAI_ENDEAVOR_CAN_DESCRIPTION = createLocalizationString({
+	readable = "Housing Endeavors (e.g. the Maruukai Endeavor) can scale Ohn'ahran Plains up to the cur...",
+	constant = "HOUSING_ENDEAVORS_E_G_THE_MARUUKAI_ENDEAVOR_CAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Housing Endeavors (e.g. the Maruukai Endeavor) can scale Ohn'ahran Plains up to the current level cap. While one is active, the level-locked Bonus Objectives here can be completed again.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "住宅区活动（例如马鲁凯活动）可将欧恩哈拉平原提升至当前等级上限。当一个活动激活时，此处受等级限制的额外目标可以再次完成。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_BE_AT_LEAST_LEVEL_FOR_THIS_DESCRIPTION = createLocalizationString({
+	readable = "You must be at least level 62 for this to pop up. It does not appear there are any pre-...",
+	constant = "YOU_MUST_BE_AT_LEAST_LEVEL_FOR_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must be at least level 62 for this to pop up.\nIt does not appear there are any pre-requisite quests.\nThis became available at 70 during TWW pre-patch.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须至少达到62级才会弹出此内容。\n似乎没有任何前置任务。\n这是在《地心之战》前夕补丁期间于70级时开放的。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -1708,7 +1800,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 			}),
 			header(HEADERS.Item, 198821, bubbleDownSelf({ minReputation = { FACTION_MARUUK_CENTAUR, 25 } }, {	-- Divine Kiss of Ohn'ahra
 				q(72512, {	-- A Whispering Breeze
-					description = "Speak to Godoloto to get the clues then gather the cost objects.",
+					description = SPEAK_TO_GODOLOTO_TO_GET_THE_CLUES_THEN_DESCRIPTION,
 					sourceQuests = { 66676 },	-- Sneaking In
 					provider = { "n", 190022 },	-- Godoloto
 					coord = { 56.5, 73.3, OHNAHRAN_PLAINS },
@@ -2391,18 +2483,18 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 				},
 			}),
 			q(70368, {	-- Occupation Examination
-				description = "This quest requires that you have no primary professions learned. Both versions complete at the same time.",
+				description = THIS_QUEST_REQUIRES_THAT_YOU_HAVE_NO_PRIMARY_DESCRIPTION,
 				provider = { "n", 192498 },	-- Hephaesta
 				coord = { 71.8, 78.7, OHNAHRAN_PLAINS },
 			}),
 			q(70370, {	-- Occupation Examination
-				description = "This quest requires that you have at least one open primary profession slot. Both versions complete at the same time.",
+				description = THIS_QUEST_REQUIRES_THAT_YOU_HAVE_AT_LEAST_DESCRIPTION,
 				provider = { "n", 192498 },	-- Hephaesta
 				coord = { 71.8, 78.7, OHNAHRAN_PLAINS },
 			}),
 			n(BONUS_OBJECTIVES, {	-- All of these are One-Time
 				-- #if AFTER MID
-				description = "Housing Endeavors (e.g. the Maruukai Endeavor) can scale Ohn'ahran Plains up to the current level cap. While one is active, the level-locked Bonus Objectives here can be completed again.",
+				description = HOUSING_ENDEAVORS_E_G_THE_MARUUKAI_ENDEAVOR_CAN_DESCRIPTION,
 				-- #endif
 				groups = {
 					q(69968, {	-- Prozela Galeshot
@@ -2450,7 +2542,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						},
 					}),
 					q(65892, {	-- The Sundered Asunder
-						description = "You must be at least level 62 for this to pop up.\nIt does not appear there are any pre-requisite quests.\nThis became available at 70 during TWW pre-patch.",
+						description = YOU_MUST_BE_AT_LEAST_LEVEL_FOR_THIS_DESCRIPTION,
 						-- sourceQuests = {  },	--
 						coord = { 64.0, 17.8, OHNAHRAN_PLAINS },
 						lockCriteria = { 1, "lvl", 71 },

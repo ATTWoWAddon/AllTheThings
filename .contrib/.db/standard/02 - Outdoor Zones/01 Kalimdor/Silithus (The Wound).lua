@@ -2,6 +2,314 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_WOUND_WAS_A_MINI_PRE_EXPANSION_EVENT_DESCRIPTION = createLocalizationString({
+	readable = "The Wound was a mini pre-expansion event tailored around the aftermath of the wounding...",
+	constant = "THE_WOUND_WAS_A_MINI_PRE_EXPANSION_EVENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Wound was a mini pre-expansion event tailored around the aftermath of the wounding of Azeroth following the conclusion of the Antorus raid. Talk to Zidormi if you are stuck in the old Silithus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "“伤口”是一个小型资料片前夕事件，围绕安托鲁斯团队副本结束后艾泽拉斯受伤的余波展开。如果你被困在旧版本的希利苏斯，请与希多尔米交谈。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_MADE_WITH_ANY_CRAFTING_PROFESSION_DESCRIPTION = createLocalizationString({
+	readable = "Can be made with any crafting profession.",
+	constant = "CAN_BE_MADE_WITH_ANY_CRAFTING_PROFESSION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be made with any crafting profession.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可由任意制作专业制作。",
+		-- TODO: tw = "",
+	},
+});
+local ONCE_YOU_COMPLETE_THE_CHAMBER_OF_HEART_IN_DESCRIPTION = createLocalizationString({
+	readable = "Once you complete 'The Chamber of Heart' in Silithus, you can pick this quest up from M...",
+	constant = "ONCE_YOU_COMPLETE_THE_CHAMBER_OF_HEART_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you complete 'The Chamber of Heart' in Silithus, you can pick this quest up from Magni, or it will be automatically offered when you return to your capital city.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在希利苏斯完成“心之密室”后，你可以从麦格尼处接取此任务，或者在返回主城时自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Your Heart of Azeroth needs to be 55 to start the questline.",
+	constant = "YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Your Heart of Azeroth needs to be 55 to start the questline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的艾泽拉斯之心需要达到55级才能开始此任务线。",
+		-- TODO: tw = "",
+	},
+});
+local YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_45BDC_DESCRIPTION = createLocalizationString({
+	readable = "Your Heart of Azeroth needs to be 65 to start the questline.",
+	constant = "YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_45BDC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Your Heart of Azeroth needs to be 65 to start the questline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的艾泽拉斯之心需要达到65级才能开始此任务线。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_GRANTED_WHEN_YOU_GET_YOUR_FIRST_CORRUPTED_DESCRIPTION = createLocalizationString({
+	readable = "Automatically granted when you get your first corrupted item.",
+	constant = "AUTOMATICALLY_GRANTED_WHEN_YOU_GET_YOUR_FIRST_CORRUPTED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically granted when you get your first corrupted item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "获得第一件腐化物品时自动接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_TERRIBLE_EXPERIENCE_IF_YOU_ARE_DESCRIPTION = createLocalizationString({
+	readable = "This is a terrible experience if you are working through content chronologically, as yo...",
+	constant = "THIS_IS_A_TERRIBLE_EXPERIENCE_IF_YOU_ARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a terrible experience if you are working through content chronologically, as you cannot circumvent this phased version of Nordrassil.\n\nYou have to get started with Battle for Azeroth, get access to Chamber of Heart in Silithus: The Wound, and reach Heart of Azeroth power level 55. Then you can pick up 'A Fresh Trauma' from Magni in Chamber of Heart and return to Nordrassil for the short questline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你正在按时间顺序体验游戏内容，这会是一段非常糟糕的经历，因为你无法绕过这个位面版本的诺达希尔。\n\n你必须先开始《争霸艾泽拉斯》，解锁希利苏斯：创伤中的心之密室，并将艾泽拉斯之心的等级提升至55级。然后才能在心之密室从麦格尼处接取“新的创伤”，返回诺达希尔完成这段简短的任务线。",
+		-- TODO: tw = "",
+	},
+});
+local YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_4D0C4_DESCRIPTION = createLocalizationString({
+	readable = "Your Heart of Azeroth needs to be 54 to start the questline.",
+	constant = "YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_4D0C4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Your Heart of Azeroth needs to be 54 to start the questline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的艾泽拉斯之心需要达到54级才能开始此任务线。",
+		-- TODO: tw = "",
+	},
+});
+local YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_E2493_DESCRIPTION = createLocalizationString({
+	readable = "Your Heart of Azeroth needs to be 60 to start the questline.",
+	constant = "YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_E2493_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Your Heart of Azeroth needs to be 60 to start the questline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的艾泽拉斯之心需要达到60级才能开始此任务线。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_AWARDS_ITEM_LEVELS_FOR_YOUR_HEART_DESCRIPTION = createLocalizationString({
+	readable = "This quest awards +15 item levels for your Heart of Azeroth. You can pick it up once on...",
+	constant = "THIS_QUEST_AWARDS_ITEM_LEVELS_FOR_YOUR_HEART_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest awards +15 item levels for your Heart of Azeroth. You can pick it up once one of your characters reaches Revered with Champions of Azeroth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务会为你的艾泽拉斯之心奖励+15物品等级。当你的任意一个角色在艾泽拉斯勇士处的声望达到崇敬后即可接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_AWARDS_ITEM_LEVELS_FOR_YOUR_HEART_1B143_DESCRIPTION = createLocalizationString({
+	readable = "This quest awards +15 item levels for your Heart of Azeroth. You can pick it up once on...",
+	constant = "THIS_QUEST_AWARDS_ITEM_LEVELS_FOR_YOUR_HEART_1B143_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest awards +15 item levels for your Heart of Azeroth. You can pick it up once one of your characters reaches Friendly with Champions of Azeroth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务会为你的艾泽拉斯之心奖励+15物品等级。当你的任意一个角色在艾泽拉斯勇士处的声望达到友善后即可接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_BECOMES_AVAILABLE_AFTER_COMPLETING_A_ONE_DESCRIPTION = createLocalizationString({
+	readable = "This quest becomes available after completing 'A One-Way Ticket to the Heart' and unloc...",
+	constant = "THIS_QUEST_BECOMES_AVAILABLE_AFTER_COMPLETING_A_ONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest becomes available after completing 'A One-Way Ticket to the Heart' and unlocking the three outposts through the War Campaign, and becomes unavailable after setting foot in Nazjatar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在完成“通往内心的单程票”并通过战争战役解锁三个前哨站后，此任务变为可接取；一旦踏入纳沙塔尔，便不再可接。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_AWARDS_ITEM_LEVELS_FOR_YOUR_HEART_31949_DESCRIPTION = createLocalizationString({
+	readable = "This quest awards +15 item levels for your Heart of Azeroth. You can pick it up once on...",
+	constant = "THIS_QUEST_AWARDS_ITEM_LEVELS_FOR_YOUR_HEART_31949_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest awards +15 item levels for your Heart of Azeroth. You can pick it up once one of your characters reaches Honored with Champions of Azeroth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务会为你的艾泽拉斯之心奖励+15物品等级。当你的任意一个角色在艾泽拉斯勇士处的声望达到尊敬后即可接取。",
+		-- TODO: tw = "",
+	},
+});
+local YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_5A9D1_DESCRIPTION = createLocalizationString({
+	readable = "Your Heart of Azeroth needs to be 70 to start the questline.",
+	constant = "YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_5A9D1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Your Heart of Azeroth needs to be 70 to start the questline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的艾泽拉斯之心需要达到70级才能开始此任务线。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_REQUIRES_FINISHING_THE_WAR_CAMPAIGN_AND_DESCRIPTION = createLocalizationString({
+	readable = "This quest requires finishing the War Campaign and defeating Azshara on any difficulty.",
+	constant = "THIS_QUEST_REQUIRES_FINISHING_THE_WAR_CAMPAIGN_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest requires finishing the War Campaign and defeating Azshara on any difficulty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务需要完成战争战役，并在任意难度下击败艾萨拉。",
+		-- TODO: tw = "",
+	},
+});
+local MOTHER_SELLS_RANK_ESSENCES_FOR_ECHOES_OF_NYALOTHA_DESCRIPTION = createLocalizationString({
+	readable = "MOTHER sells rank 3 essences for Echoes of Ny'alotha provided you have obtained them th...",
+	constant = "MOTHER_SELLS_RANK_ESSENCES_FOR_ECHOES_OF_NYALOTHA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "MOTHER sells rank 3 essences for Echoes of Ny'alotha provided you have obtained them through other means on your account on at least one character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只要你的账号上至少有一个角色通过其他途径获得过这些精华，母亲就会以恩佐斯的回响向你出售3级精华。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_COMPLETING_THE_ACHIEVEMENT_THROUGH_THE_DEPTHS_OF_DESCRIPTION = createLocalizationString({
+	readable = "Requires completing the achievement Through the Depths of Visions.",
+	constant = "REQUIRES_COMPLETING_THE_ACHIEVEMENT_THROUGH_THE_DEPTHS_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires completing the achievement |cffffff00Through the Depths of Visions|r.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成成就|cffffff00深入幻象之渊|r。",
+		-- TODO: tw = "",
+	},
+});
+
 local SILITHUS_THE_WOUND = createHeader({
 	readable = "Silithus (The Wound)",
 	icon = 236829,
@@ -12,7 +320,7 @@ local SILITHUS_THE_WOUND = createHeader({
 
 maproot(KALIMDOR, {
 	n(SILITHUS_THE_WOUND, {
-		description = "The Wound was a mini pre-expansion event tailored around the aftermath of the wounding of Azeroth following the conclusion of the Antorus raid. Talk to Zidormi if you are stuck in the old Silithus.",
+		description = THE_WOUND_WAS_A_MINI_PRE_EXPANSION_EVENT_DESCRIPTION,
 		-- This redirects the mini list to use this header instead when this quest is NOT active and the original mapID is the map that is currently active
 		zoneTextArtIDs = { 962 },
 		timeline = { ADDED_7_3_5 },
@@ -89,7 +397,7 @@ maproot(KALIMDOR, {
 					n(PROFESSIONS, sharedData({ timeline = { ADDED_8_3_0 } }, {
 						-- Void Focus quests
 						q(57275, {	-- Something in Your Mind
-							description = "Can be made with any crafting profession.",
+							description = CAN_BE_MADE_WITH_ANY_CRAFTING_PROFESSION_DESCRIPTION,
 							qs = 171320,	-- Void Focus (QS!)
 						}),
 						q(57464, {	-- Maintaining Focus (A)
@@ -150,7 +458,7 @@ maproot(KALIMDOR, {
 							},
 						}),
 						q(54938, {	-- A Brother's Help
-							description = "Once you complete 'The Chamber of Heart' in Silithus, you can pick this quest up from Magni, or it will be automatically offered when you return to your capital city.",
+							description = ONCE_YOU_COMPLETE_THE_CHAMBER_OF_HEART_IN_DESCRIPTION,
 							sourceQuest = 53406,	-- The Chamber of Heart
 							qgs = {
 								130216,	-- Magni Bronzebeard
@@ -196,7 +504,7 @@ maproot(KALIMDOR, {
 							-- used to be able to be picked up in Orgrimmar from Nathanos, but that doesn't seem to be the case anymore. Nathanos is still in Org, but the only quest he offered to me at 50 was "Battle for Azeroth: Mission Statement," which i think originally took place after players had picked up the HoA - after completing "Mission Statement" i went back and Nathanos was no longer in that location in Orgrimmar
 						}),
 						q(55519, {	-- A Fresh Trauma
-							description = "Your Heart of Azeroth needs to be 55 to start the questline.",
+							description = YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_DESCRIPTION,
 							sourceQuests = {
 								56261,	-- Return to the Heart (A)
 								55522,	-- Return to the Heart (H)
@@ -232,7 +540,7 @@ maproot(KALIMDOR, {
 							timeline = { ADDED_8_3_0 },
 						}),
 						q(55732, {	-- An Old Scar
-							description = "Your Heart of Azeroth needs to be 65 to start the questline.",
+							description = YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_45BDC_DESCRIPTION,
 							sourceQuests = {
 								56262,	-- Back to the Chamber (A)
 								55739,	-- Back to the Chamber (H)
@@ -269,7 +577,7 @@ maproot(KALIMDOR, {
 							races = HORDE_ONLY,
 						}),
 						q(56262, {	-- Back to the Chamber (A)
-							description = "Your Heart of Azeroth needs to be 65 to start the questline.",
+							description = YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_45BDC_DESCRIPTION,
 							qgs = {
 								154464,	-- Earthen Guardian
 								154465,	-- Earthen Guardian
@@ -281,7 +589,7 @@ maproot(KALIMDOR, {
 							DisablePartySync = true,
 						}),
 						q(55739, {	-- Back to the Chamber (H)
-							description = "Your Heart of Azeroth needs to be 65 to start the questline.",
+							description = YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_45BDC_DESCRIPTION,
 							qg = 154465,	-- Earthen Guardian
 							coords = {
 								-- #if BEFORE SL
@@ -362,7 +670,7 @@ maproot(KALIMDOR, {
 							timeline = { ADDED_8_2_0 },
 						}),
 						q(58991, {	-- Curious Corruption
-							description = "Automatically granted when you get your first corrupted item.",
+							description = AUTOMATICALLY_GRANTED_WHEN_YOU_GET_YOUR_FIRST_CORRUPTED_DESCRIPTION,
 							altQuests = { 59000 },	-- Elements of Corruption
 							timeline = { REMOVED_9_1_0 },
 						}),
@@ -426,7 +734,7 @@ maproot(KALIMDOR, {
 							timeline = { ADDED_8_2_0 },
 							groups = {
 								n(152095, {	-- Magni Bronzebeard
-									description = "This is a terrible experience if you are working through content chronologically, as you cannot circumvent this phased version of Nordrassil.\n\nYou have to get started with Battle for Azeroth, get access to Chamber of Heart in Silithus: The Wound, and reach Heart of Azeroth power level 55. Then you can pick up 'A Fresh Trauma' from Magni in Chamber of Heart and return to Nordrassil for the short questline.",
+									description = THIS_IS_A_TERRIBLE_EXPERIENCE_IF_YOU_ARE_DESCRIPTION,
 								}),
 							},
 						}),
@@ -513,7 +821,7 @@ maproot(KALIMDOR, {
 							},
 						}),
 						q(55390, {	-- In Darkness, I Dream
-							description = "Your Heart of Azeroth needs to be 54 to start the questline.",
+							description = YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_4D0C4_DESCRIPTION,
 							qg = 152365,	-- Kalecgos
 							coord = { 52.5, 69.9, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_2_0 },
@@ -612,7 +920,7 @@ maproot(KALIMDOR, {
 							},
 						}),
 						q(56167, {	-- Investigating the Highlands
-							description = "Your Heart of Azeroth needs to be 60 to start the questline.",
+							description = YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_E2493_DESCRIPTION,
 							sourceQuest = 55398,	-- The Long Awake
 							qg = 152365,	-- Kalecgos
 							coord = { 53.1, 70.9, REPAIRED_CHAMBER_OF_HEART },
@@ -927,7 +1235,7 @@ maproot(KALIMDOR, {
 							},
 						}),
 						q(56261, {	-- Return to the Heart (A)
-							description = "Your Heart of Azeroth needs to be 55 to start the questline.",
+							description = YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_DESCRIPTION,
 							sourceQuest = 57010,	-- Harnessing the Power
 							qg = 154464,	-- Earthen Guardian <Messenger of the Speaker>
 							coord = { 74.8, 15.2, BORALUS },
@@ -937,7 +1245,7 @@ maproot(KALIMDOR, {
 							DisablePartySync = true,
 						}),
 						q(55522, {	-- Return to the Heart (H)
-							description = "Your Heart of Azeroth needs to be 55 to start the questline.",
+							description = YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_DESCRIPTION,
 							sourceQuest = 57010,	-- Harnessing the Power
 							qg = 154465,	-- Earthen Guardian <Messenger of the Speaker>
 							coords = {
@@ -1031,7 +1339,7 @@ maproot(KALIMDOR, {
 							},
 						}),
 						q(53406, {	-- The Chamber of Heart (third HoA upgrade)
-							description = "This quest awards +15 item levels for your Heart of Azeroth. You can pick it up once one of your characters reaches Revered with Champions of Azeroth.",
+							description = THIS_QUEST_AWARDS_ITEM_LEVELS_FOR_YOUR_HEART_DESCRIPTION,
 							sourceQuest = 53405,	-- Unlocking the Heart's Potential
 							qg = 130216,	-- Magni Bronzebeard
 							coord = { 42.1, 44.3, SILITHUS },
@@ -1071,7 +1379,7 @@ maproot(KALIMDOR, {
 							},
 						}),
 						q(50973, {	-- The Heart's Power (first HoA upgrade)
-							description = "This quest awards +15 item levels for your Heart of Azeroth. You can pick it up once one of your characters reaches Friendly with Champions of Azeroth.",
+							description = THIS_QUEST_AWARDS_ITEM_LEVELS_FOR_YOUR_HEART_1B143_DESCRIPTION,
 							qg = 130216,	-- Magni Bronzebeard
 							coord = { 42.1, 44.3, SILITHUS },
 							timeline = { REMOVED_8_2_0 },
@@ -1144,7 +1452,7 @@ maproot(KALIMDOR, {
 							},
 						}),
 						q(61872, {	-- To Current Matters (A)
-							description = "This quest becomes available after completing 'A One-Way Ticket to the Heart' and unlocking the three outposts through the War Campaign, and becomes unavailable after setting foot in Nazjatar.",
+							description = THIS_QUEST_BECOMES_AVAILABLE_AFTER_COMPLETING_A_ONE_DESCRIPTION,
 							sourceQuests = { 54964 },	-- A One-Way Ticket to the Heart
 							qg = 136907,	-- Magni Bronzebeard
 							coord = { 50.1, 53.6, CHAMBER_OF_HEART },
@@ -1154,7 +1462,7 @@ maproot(KALIMDOR, {
 							DisablePartySync = true,
 						}),
 						q(61871, {	-- To Current Matters (H)
-							description = "This quest becomes available after completing 'A One-Way Ticket to the Heart' and unlocking the three outposts through the War Campaign, and becomes unavailable after setting foot in Nazjatar.",
+							description = THIS_QUEST_BECOMES_AVAILABLE_AFTER_COMPLETING_A_ONE_DESCRIPTION,
 							sourceQuests = { 54964 },	-- A One-Way Ticket to the Heart
 							qg = 136907,	-- Magni Bronzebeard
 							coord = { 50.1, 53.6, CHAMBER_OF_HEART },
@@ -1179,7 +1487,7 @@ maproot(KALIMDOR, {
 							},
 						}),
 						q(53405, {	-- Unlocking the Heart's Potential (second HoA upgrade)
-							description = "This quest awards +15 item levels for your Heart of Azeroth. You can pick it up once one of your characters reaches Honored with Champions of Azeroth.",
+							description = THIS_QUEST_AWARDS_ITEM_LEVELS_FOR_YOUR_HEART_31949_DESCRIPTION,
 							sourceQuest = 50973,	-- The Heart's Power
 							qg = 130216,	-- Magni Bronzebeard
 							coord = { 42.1, 44.3, SILITHUS },
@@ -1192,7 +1500,7 @@ maproot(KALIMDOR, {
 							},
 						}),
 						q(56263, {	-- Unlocking the Power (A)
-							description = "Your Heart of Azeroth needs to be 70 to start the questline.",
+							description = YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_5A9D1_DESCRIPTION,
 							qg = 154464,	-- Earthen Guardian
 							coord = { 74.8, 15.2, BORALUS },
 							timeline = { ADDED_8_2_0 },
@@ -1201,7 +1509,7 @@ maproot(KALIMDOR, {
 							DisablePartySync = true,
 						}),
 						q(56260, {	-- Unlocking the Power (H)
-							description = "Your Heart of Azeroth needs to be 70 to start the questline.",
+							description = YOUR_HEART_OF_AZEROTH_NEEDS_TO_BE_TO_5A9D1_DESCRIPTION,
 							qg = 154465,	-- Earthen Guardian
 							coords = {
 								-- #if BEFORE SL
@@ -1284,7 +1592,7 @@ maproot(KALIMDOR, {
 						q(56185, {	-- Whispers of N'zoth (A)
 							-- #if BEFORE 9.2
 							sourceQuest = 57002,	-- Old Soldier
-							description = "This quest requires finishing the War Campaign and defeating Azshara on any difficulty.",
+							description = THIS_QUEST_REQUIRES_FINISHING_THE_WAR_CAMPAIGN_AND_DESCRIPTION,
 							-- #ENDIF
 							qgs = {
 								-- #IF AFTER 9.2
@@ -1310,7 +1618,7 @@ maproot(KALIMDOR, {
 						}),
 						q(56267, {	-- Whispers of N'zoth (H)
 							-- #IF BEFORE 9.2
-							description = "This quest requires finishing the War Campaign and defeating Azshara on any difficulty.",
+							description = THIS_QUEST_REQUIRES_FINISHING_THE_WAR_CAMPAIGN_AND_DESCRIPTION,
 							-- #ENDIF
 							-- #if BEFORE 9.2
 							sourceQuests = {
@@ -1403,7 +1711,7 @@ maproot(KALIMDOR, {
 							}),
 						}),
 						n(152194, {	-- MOTHER
-							description = "MOTHER sells rank 3 essences for Echoes of Ny'alotha provided you have obtained them through other means on your account on at least one character.",
+							description = MOTHER_SELLS_RANK_ESSENCES_FOR_ECHOES_OF_NYALOTHA_DESCRIPTION,
 							coord = { 48.2, 72.5, REPAIRED_CHAMBER_OF_HEART },
 							timeline = { ADDED_8_2_0 },
 							groups = sharedData({
@@ -1545,18 +1853,18 @@ maproot(KALIMDOR, {
 									cost = { { "c", 1755, 10000 } },	-- 10,000 Coalescing Visions
 								}),
 								i(173291, {	-- Luminous Azerite Geode (Rank 4)
-									description = "Requires completing the achievement |cffffff00Through the Depths of Visions|r.\n",
+									description = REQUIRES_COMPLETING_THE_ACHIEVEMENT_THROUGH_THE_DEPTHS_OF_DESCRIPTION,
 									timeline = { REMOVED_9_0_1 },
 									cost = { { "c", 1719, 10 } },	-- 10x Corrupted Mementos
 								}),
 								i(173311, {	-- Resplendent Warden's Badge (Rank 4)
-									description = "Requires completing the achievement |cffffff00Through the Depths of Visions|r.\n",
+									description = REQUIRES_COMPLETING_THE_ACHIEVEMENT_THROUGH_THE_DEPTHS_OF_DESCRIPTION,
 									timeline = { REMOVED_9_0_1 },
 									cost = { { "c", 1719, 10 } },	-- 10x Corrupted Mementos
 									classes = TANKS,
 								}),
 								i(168940, {	-- Ward of Unimaginable Brilliance (Rank 4)
-									description = "Requires completing the achievement |cffffff00Through the Depths of Visions|r.\n",
+									description = REQUIRES_COMPLETING_THE_ACHIEVEMENT_THROUGH_THE_DEPTHS_OF_DESCRIPTION,
 									timeline = {REMOVED_9_0_1 },
 									cost = { { "c", 1719, 10 } },	-- 10x Corrupted Mementos
 									classes = HEALERS,

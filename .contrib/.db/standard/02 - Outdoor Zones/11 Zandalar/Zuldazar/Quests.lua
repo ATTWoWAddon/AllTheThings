@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_HAVE_TO_ENABLE_WAR_MODE_TO_GET_DESCRIPTION = createLocalizationString({
+	readable = "You have to enable War Mode to get this quest.",
+	constant = "YOU_HAVE_TO_ENABLE_WAR_MODE_TO_GET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You have to enable War Mode to get this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须启用战争模式才能获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+
 local ASPIRANTS_EQUIPMENT_CACHE = i(167744, {	-- Aspirant's Equipment Cache
 	sym = {
 		{ "sub", "pvp_gear_base", EXPANSION.BFA, SEASON_CORRUPTED, PVP_ASPIRANT },{"merge"},	-- BFA header > Season 4 header > Aspirant gear header
@@ -28,17 +48,17 @@ maproot(ZANDALAR, ZULDAZAR, {
 			pvp(n(PVP, {
 				n(AZERITE_ESSENCES, {
 					i(169902, {	-- Finger-Bone Trophy of Battle (Rank 1)
-						description = "Requires earning 500 Conquest and opening your weekly chest.\n",
+						description = [[~L.REQUIRES_EARNING_CONQUEST_AND_OPENING_YOUR_WEEKLY_CHEST_DESCRIPTION]],
 					}),
 					i(169901, {	-- Etched Bone Trophy of the Vanquished (Rank 2)
-						description = "Requires reaching 1,000 rating in PvP and opening your next weekly chest.\n",
+						description = [[~L.REQUIRES_REACHING_RATING_IN_PVP_AND_OPENING_YOUR_DESCRIPTION]],
 					}),
 					i(169900, {	-- Rib-Bone Choker of Dominance (Rank 3)
-						description = "The amount of |cff9832dfBurgeoning Battlefield Furor|r you receive from your weekly chest varies depending on your rating.\n\nUnranked - 1\nCombatant - 3\nChallenger - 5\nRival - 6\nDuelist - 8\nElite - 10\n",
+						description = [[~L.THE_AMOUNT_OF_BURGEONING_BATTLEFIELD_FUROR_YOU_RECEIVE_DESCRIPTION]],
 						cost = { { "i", 169590, 15 } },	-- 15x Burgeoning Battlefield Furor
 					}),
 					i(169899, {	-- Polished Skull Trophy (Rank 4)
-						description = "Requires reaching Elite rating in PvP and opening your next weekly chest.\n",
+						description = [[~L.REQUIRES_REACHING_ELITE_RATING_IN_PVP_AND_OPENING_DESCRIPTION]],
 						cost = { { "i", 169590, 15 } },	-- 15x Burgeoning Battlefield Furor
 						u = REMOVED_FROM_GAME,	-- PvP Elite/Gladiator
 					}),
@@ -165,7 +185,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 					}},
 				}),
 				q(53053, {	-- To The Mugambala!
-					description = "You have to enable War Mode to get this quest.",
+					description = YOU_HAVE_TO_ENABLE_WAR_MODE_TO_GET_DESCRIPTION,
 					provider = { "n", 138708 },	-- Garona Halforcen
 					coord = { 58.4, 62.6, DAZARALOR },
 					races = HORDE_ONLY,
@@ -2378,7 +2398,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 				},
 			}),
 			q(53476, {	-- The Great Sea Scrolls
-				description = "You receive the item that starts this quest from looting any treasure chest.",
+				description = [[~L.YOU_RECEIVE_THE_ITEM_THAT_STARTS_THIS_QUEST_DESCRIPTION]],
 				qs = 163856,	-- Ancient Pilgrimage Scrollcasing (QS!)
 				maps = {
 					NAZMIR,
@@ -3425,7 +3445,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 			}),
 			n(BONUS_OBJECTIVES, {
 				-- #if AFTER MID
-				description = "Housing Endeavors (e.g. the Tortollan Endeavor) can scale Kul Tiras and Zandalar up to the current level cap. While one is active, these Bonus Objectives can be completed again above level 50.",
+				description = [[~L.HOUSING_ENDEAVORS_E_G_THE_TORTOLLAN_ENDEAVOR_CAN_DESCRIPTION]],
 				-- #endif
 				groups = sharedData({
 					lockCriteria = { 1, "lvl", 50 },

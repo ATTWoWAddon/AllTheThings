@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_PICKED_UP_ONLY_DURING_CHROMIE_TIME_DESCRIPTION = createLocalizationString({
+	readable = "Can be picked up only during Chromie time.",
+	constant = "CAN_BE_PICKED_UP_ONLY_DURING_CHROMIE_TIME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be picked up only during Chromie time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在克罗米时间线期间可接取。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_AT_LEAST_OF_THESE_BACK_WITH_YOU_43A9A_DESCRIPTION = createLocalizationString({
+	readable = "Bring at least 15 of these back with you to the Undercity for testing.",
+	constant = "BRING_AT_LEAST_OF_THESE_BACK_WITH_YOU_43A9A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring at least 15 of these back with you to the Undercity for testing.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "至少带回15个交给幽暗城进行测试。",
+		-- TODO: tw = "",
+	},
+});
+local USE_ZIDORMI_TO_ACCESS_TIRISFAL_GLADES_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Use Zidormi to access Tirisfal Glades of the past. Loot the strongbox at the base of a...",
+	constant = "USE_ZIDORMI_TO_ACCESS_TIRISFAL_GLADES_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Zidormi to access Tirisfal Glades of the past. Loot the strongbox at the base of a pillar to the left of Sylvanas Windrunner. Alliance characters *can* loot this.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用希多尔米前往过去的提瑞斯法林地。在希尔瓦娜斯·风行者左侧柱子底部拾取保险箱。联盟角色*也*可以拾取。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, UNDERCITY, {
 	lore = "The Undercity is the capital city of the Forsaken undead of the Horde.\n\nFar beneath the ruined Capital City of the kingdom of Lordaeron, its royal crypts were turned into a bastion of evil and undeath. Originally intended by Prince Arthas to be the Scourge's seat of power, the budding \"Undercity\" was abandoned when Arthas was recalled to aid the Lich King in the distant Northrend. In Arthas' absence, the Dark Lady, Sylvanas Windrunner, led the rebel Forsaken to the Undercity, and claimed it for her own. Since taking up residence, the Forsaken worked to complete the Undercity's construction by dredging the twisted maze of catacombs, tombs, and dungeons that Arthas began.",
 	icon = 255133,
@@ -81,7 +137,7 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				cr = 4551,	-- Michael Garrett <Bat Handler>
 				coord = { 63.6, 48.6, UNDERCITY },
 				-- #if AFTER BFA
-				description = "Can be picked up only during Chromie time.",
+				description = CAN_BE_PICKED_UP_ONLY_DURING_CHROMIE_TIME_DESCRIPTION,
 				-- #endif
 				races = HORDE_ONLY,
 			}),
@@ -115,7 +171,7 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 								cost = {{ "i", 12235, 1 }},	-- Un'Goro Slime Sample
 							}),
 							i(15102, {	-- Un'Goro Tested Sample
-								description = "Might contain nothing. Bring way more slime samples than you need.",
+								description = [[~L.MIGHT_CONTAIN_NOTHING_BRING_WAY_MORE_SLIME_SAMPLES_DESCRIPTION]],
 								groups = {
 									objective(1, {	-- 0/5 Pure Un'Goro Sample
 										questID = 4294,	-- ... and a Batch of Ooze
@@ -126,7 +182,7 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 						},
 					}),
 					i(12235, {	-- Un'Goro Slime Sample
-						description = "Bring at least 30 of these back with you to the Undercity for testing.",
+						description = [[~L.BRING_AT_LEAST_OF_THESE_BACK_WITH_YOU_DESCRIPTION]],
 						crs = {
 							6559,	-- Glutinous Ooze
 							6556,	-- Muculent Ooze
@@ -223,7 +279,7 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 								cost = {{ "i", 12230, 1 }},	-- Felwood Slime Sample
 							}),
 							i(15103, {	-- Corrupt Tested Sample
-								description = "Might contain nothing. Bring way more slime samples than you need.",
+								description = [[~L.MIGHT_CONTAIN_NOTHING_BRING_WAY_MORE_SLIME_SAMPLES_DESCRIPTION]],
 								groups = {
 									objective(1, {	-- 0/5 Corrupted Felwood Sample
 										questID = 4293,	-- A Sample of Slime...
@@ -234,11 +290,10 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 						},
 					}),
 					i(12230, {	-- Felwood Slime Sample
-						description =
 							-- #if AFTER WRATH
-							"Bring at least 15 of these back with you to the Undercity for testing.",
+							description = BRING_AT_LEAST_OF_THESE_BACK_WITH_YOU_43A9A_DESCRIPTION,
 							-- #else
-							"Bring at least 30 of these back with you to the Undercity for testing.",
+							description = [[~L.BRING_AT_LEAST_OF_THESE_BACK_WITH_YOU_DESCRIPTION]],
 							-- #endif
 						crs = {
 							7086,	-- Cursed Ooze
@@ -1374,7 +1429,7 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				},
 			})),
 			o(240623, {	-- Sylvanas' Strongbox
-				description = "Use Zidormi to access Tirisfal Glades of the past. Loot the strongbox at the base of a pillar to the left of Sylvanas Windrunner. Alliance characters *can* loot this.",
+				description = USE_ZIDORMI_TO_ACCESS_TIRISFAL_GLADES_OF_THE_DESCRIPTION,
 				coord = { 58.1, 93.8, UNDERCITY },
 				timeline = { ADDED_6_1_0 },
 				modelRotation = 270,
@@ -1783,7 +1838,7 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 				races = HORDE_ONLY,
 				groups = {
 					i(22250, {	-- Herb Pouch
-						description = "Only select Herbalism Suppliers sells this pouch.",
+						description = [[~L.ONLY_SELECT_HERBALISM_SUPPLIERS_SELLS_THIS_POUCH_DESCRIPTION]],
 						providers = {
 							{ "n", 4216},	-- Chardryn <Herbalism Supplies>
 							{ "n", 5503},	-- Eldraeith <Herbalism Supplies> [TBC+] / <Herbalism Supplier>
@@ -2013,7 +2068,7 @@ maproot(EASTERN_KINGDOMS, UNDERCITY, {
 			}),
 			n(4554, {	-- Tawny Grisette <Mushroom Vendor>
 				coord = { 69.7, 44.8, UNDERCITY },
-				description = "Walks around the Trade Quarter, upper level.",
+				description = [[~L.WALKS_AROUND_THE_TRADE_QUARTER_UPPER_LEVEL_DESCRIPTION]],
 				races = HORDE_ONLY,
 				sym = {
 					SymSelector.select("VENDOR_FOOD_MUSHROOM"),	-- Mushroom

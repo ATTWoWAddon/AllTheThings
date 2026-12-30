@@ -1549,7 +1549,7 @@ maproot(EASTERN_KINGDOMS, SWAMP_OF_SORROWS, {
 				-- #if AFTER CATA
 				coord = { 30.53, 47.19, SWAMP_OF_SORROWS },
 				-- #else
-				description = "Spawns outside of the entrance to the Sunken Temple.",
+				description = [[~L.SPAWNS_OUTSIDE_OF_THE_ENTRANCE_TO_THE_SUNKEN_DESCRIPTION]],
 				-- #endif
 			}),
 			n(50837, {	-- Kash

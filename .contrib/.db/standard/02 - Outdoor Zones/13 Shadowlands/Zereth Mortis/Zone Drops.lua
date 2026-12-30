@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local MOST_MOBS_IN_THE_DESERT_DROP_THOSE_TOP_DESCRIPTION = createLocalizationString({
+	readable = "Most mobs in the desert drop those, top right of Zereth Mortis.",
+	constant = "MOST_MOBS_IN_THE_DESERT_DROP_THOSE_TOP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Most mobs in the desert drop those, top right of Zereth Mortis.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "沙漠中的大多数怪物都会掉落这些，位于扎雷殁提斯的右上方。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, ZERETH_MORTIS, {
 	timeline = { ADDED_9_2_0 },
 	groups = {
@@ -307,7 +327,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 				-- Mount Protoform
 				i(189173, {	-- Eternal Ragepearl
-					description = "Most mobs in the desert drop those, top right of Zereth Mortis.",
+					description = MOST_MOBS_IN_THE_DESERT_DROP_THOSE_TOP_DESCRIPTION,
 					crs = {
 						183225,	-- Cliff Reclaimer
 						184268,	-- Discordant Sentry

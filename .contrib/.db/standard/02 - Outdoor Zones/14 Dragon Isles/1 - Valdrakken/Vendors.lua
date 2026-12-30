@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local BEWARE_TALKING_TO_THIS_NPC_WILL_ALSO_UNLOCK_DESCRIPTION = createLocalizationString({
+	readable = "Beware: Talking to this NPC will also unlock the Keg's Leg Faction, but there is no met...",
+	constant = "BEWARE_TALKING_TO_THIS_NPC_WILL_ALSO_UNLOCK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Beware: Talking to this NPC will also unlock the Keg's Leg Faction, but there is no method to get reputation for it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "注意：与此非玩家角色交谈还会解锁酒桶腿阵营，但无法通过任何途径获取其声望。",
+		-- TODO: tw = "",
+	},
+});
+local UNLOCKED_BY_TALKING_TO_DAKASH_DESCRIPTION = createLocalizationString({
+	readable = "Unlocked by talking to Da'kash.",
+	constant = "UNLOCKED_BY_TALKING_TO_DAKASH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Unlocked by talking to Da'kash.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过与达卡什交谈解锁。",
+		-- TODO: tw = "",
+	},
+});
+local TO_SPEAK_TO_YOU_YOU_MUST_BE_A_DESCRIPTION = createLocalizationString({
+	readable = "To speak to you, you must be a Dracthyr or Exalted with either Dark Talons (Horde) or O...",
+	constant = "TO_SPEAK_TO_YOU_YOU_MUST_BE_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To speak to you, you must be a Dracthyr or Exalted with either Dark Talons (Horde) or Obsidian Warders (Alliance)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要与其交谈，你必须是一名龙希尔，或在暗爪（部落）或黑曜守望者（联盟）中达到崇拜。",
+		-- TODO: tw = "",
+	},
+});
+
 local ASPECTS_TOKEN_OF_MERIT_S1 = 201836;
 local ASPECTS_TOKEN_OF_MERIT_S2 = 205225;
 local ASPECTS_TOKEN_OF_MERIT_S3 = 208821;
@@ -69,10 +125,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 			n(219760, {	-- Da'kash Grimledger <Quartermaster>
 				coord = { 46.5, 45.1, VALDRAKKEN },
 				timeline = { REMOVED_PLUNDERSTORM_END },	-- Was added at the end of Plunderstorm. Previously was only available if you had Renown 5 or higher of the Keg Leg Faction.
-				description = "Beware: Talking to this NPC will also unlock the Keg's Leg Faction, but there is no method to get reputation for it.",
+				description = BEWARE_TALKING_TO_THIS_NPC_WILL_ALSO_UNLOCK_DESCRIPTION,
 				groups = {
 					i(216775, {	-- Deadly Dagger
-						description = "Unlocked by talking to Da'kash.",
+						description = UNLOCKED_BY_TALKING_TO_DAKASH_DESCRIPTION,
 					}),
 				},
 			}),
@@ -752,7 +808,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 				},
 			}),
 			n(196637, {	-- Tethalash
-				description = "To speak to you, you must be a Dracthyr or Exalted with either Dark Talons (Horde) or Obsidian Warders (Alliance)",
+				description = TO_SPEAK_TO_YOU_YOU_MUST_BE_A_DESCRIPTION,
 				coord = { 25.6, 35.6, VALDRAKKEN },
 				sym = {{"select","itemID",
 					198809,	-- Armored Vorquin Leystrider (MOUNT!)

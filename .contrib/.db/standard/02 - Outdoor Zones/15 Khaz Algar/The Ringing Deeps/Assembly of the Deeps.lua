@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local QUEST_ITEM_DROPS_FROM_NERUBIAN_ENEMIES_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Quest Item drops from Nerubian enemies in the area. You may need to get a few stacks of...",
+	constant = "QUEST_ITEM_DROPS_FROM_NERUBIAN_ENEMIES_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest Item drops from Nerubian enemies in the area.\nYou may need to get a few stacks of Unseeming Shift by standing in Blood Pools.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任务物品由该区域的蛛魔敌人掉落。\n你可能需要站在血池中获得几层“诡异蜕变”。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_ITEM_DROPS_FROM_NERUBIAN_ENEMIES_IN_THE_350E9_DESCRIPTION = createLocalizationString({
+	readable = "Quest Item drops from Nerubian enemies in the area.",
+	constant = "QUEST_ITEM_DROPS_FROM_NERUBIAN_ENEMIES_IN_THE_350E9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest Item drops from Nerubian enemies in the area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任务物品由该区域的蛛魔敌人掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local FIRELIGHT_RUBY = 224642;
 
 local AWAKENING_THE_MACHINE = createHeader({
@@ -341,7 +379,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 			n(SNUFFLING, {
 				n(QUESTS, {
 					q(80378, {	-- A Light of the Dark
-						description = "Quest Item drops from Nerubian enemies in the area.\nYou may need to get a few stacks of Unseeming Shift by standing in Blood Pools.",
+						description = QUEST_ITEM_DROPS_FROM_NERUBIAN_ENEMIES_IN_THE_DESCRIPTION,
 						qs = 217390,	-- Coagulated Black Blood Clot (QS!)
 						coord = { 64.8, 80.8, AZJ_KAHET },
 						qi = 217390,	-- Coagulated Black Blood Clot (PQI!)
@@ -363,7 +401,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 						},
 					}),
 					q(79555, {	-- Deep Wax Galactic
-						description = "Quest Item drops from Nerubian enemies in the area.",
+						description = QUEST_ITEM_DROPS_FROM_NERUBIAN_ENEMIES_IN_THE_350E9_DESCRIPTION,
 						qs = 217385,	-- Clump of Waxy Excretion (QS!)
 						coord = { 79.4, 76.5, AZJ_KAHET },
 						qi = 217385,	-- Clump of Waxy Excretion (PQI!)

@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local WITHOUT_USING_THE_PARTY_SYNC_FEATURE_YOU_CANNOT_057BA_DESCRIPTION = createLocalizationString({
+	readable = "Without using the Party Sync feature, you cannot complete both this quest and More Fodd...",
+	constant = "WITHOUT_USING_THE_PARTY_SYNC_FEATURE_YOU_CANNOT_057BA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Without using the Party Sync feature, you cannot complete both this quest and |cffffff00More Fodder|r on the same character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果不使用队伍同步功能，就无法在同一个角色上同时完成此任务和|cffffff00更多饲料|r。",
+		-- TODO: tw = "",
+	},
+});
+local WITHOUT_USING_THE_PARTY_SYNC_FEATURE_YOU_CANNOT_6FCCC_DESCRIPTION = createLocalizationString({
+	readable = "Without using the Party Sync feature, you cannot complete both this quest and Helping O...",
+	constant = "WITHOUT_USING_THE_PARTY_SYNC_FEATURE_YOU_CANNOT_6FCCC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Without using the Party Sync feature, you cannot complete both this quest and |cffffff00Helping Out, Somewhere Else|r on the same character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果不使用队伍同步功能，就无法在同一个角色上同时完成此任务和|cffffff00到别处帮忙|r。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_ACCEPT_THE_STORM_AWAKENS_IN_ORDER_DESCRIPTION = createLocalizationString({
+	readable = "You must accept The Storm Awakens in order for this Bonus Objective to become available.",
+	constant = "YOU_MUST_ACCEPT_THE_STORM_AWAKENS_IN_ORDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must accept |cffffff00The Storm Awakens|r in order for this Bonus Objective to become available.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须接受|cffffff00风暴觉醒|r，此奖励目标才会变为可用。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -1594,7 +1650,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				},
 			}),
 			q(52068, {	-- Helping Out, Somewhere Else
-				description = "Without using the Party Sync feature, you cannot complete both this quest and |cffffff00More Fodder|r on the same character.",
+				description = WITHOUT_USING_THE_PARTY_SYNC_FEATURE_YOU_CANNOT_057BA_DESCRIPTION,
 				sourceQuests = { 50742 },	-- All Laid Out For Us
 				altQuests = { 52069 },	-- More Fodder
 				provider = { "n", 134720 },	-- Leo Shealds
@@ -1868,7 +1924,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				groups = { i(163212) },	-- Cleansing Thurible (QI!)
 			}),
 			q(52069, {	-- More Fodder
-				description = "Without using the Party Sync feature, you cannot complete both this quest and |cffffff00Helping Out, Somewhere Else|r on the same character.",
+				description = WITHOUT_USING_THE_PARTY_SYNC_FEATURE_YOU_CANNOT_6FCCC_DESCRIPTION,
 				sourceQuests = { 49831 },	-- From the Depths
 				altQuests = { 52068 },	-- Helping Out, Somewhere Else
 				provider = { "n", 131343 },	-- Williams
@@ -2600,7 +2656,7 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 				},
 			}),
 			q(53476, {	-- The Great Sea Scrolls
-				description = "You receive the item that starts this quest from looting any treasure chest.",
+				description = [[~L.YOU_RECEIVE_THE_ITEM_THAT_STARTS_THIS_QUEST_DESCRIPTION]],
 				qs = 163856,	-- Ancient Pilgrimage Scrollcasing (QS!)
 				maps = {
 					NAZMIR,
@@ -3046,14 +3102,14 @@ maproot(KUL_TIRAS, STORMSONG_VALLEY, {
 			}),
 			n(BONUS_OBJECTIVES, {
 				-- #if AFTER MID
-				description = "Housing Endeavors (e.g. the Tortollan Endeavor) can scale Kul Tiras and Zandalar up to the current level cap. While one is active, these Bonus Objectives can be completed again above level 50.",
+				description = [[~L.HOUSING_ENDEAVORS_E_G_THE_TORTOLLAN_ENDEAVOR_CAN_DESCRIPTION]],
 				-- #endif
 				groups = sharedData({
 					lockCriteria = { 1, "lvl", 50 },
 					races = ALLIANCE_ONLY,
 				},{
 					q(50779, {	-- A Clean Slate
-						description = "You must accept |cffffff00The Storm Awakens|r in order for this Bonus Objective to become available.",
+						description = YOU_MUST_ACCEPT_THE_STORM_AWAKENS_IN_ORDER_DESCRIPTION,
 						sourceQuest = 50777,	-- The Storm Awakens
 						groups = {
 							objective(1, {	-- 0/100% Purge the corruption

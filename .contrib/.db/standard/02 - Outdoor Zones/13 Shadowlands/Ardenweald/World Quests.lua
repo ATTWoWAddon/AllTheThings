@@ -2,13 +2,51 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_IS_A_BOGGART_DESCRIPTION = createLocalizationString({
+	readable = "THIS IS A BOGGART.",
+	constant = "THIS_IS_A_BOGGART_DESCRIPTION",
+	export = true,
+	text = {
+		en = "THIS IS A BOGGART.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这就是一个博格特。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_CURRENTLY_BE_COMPLETED_IN_ONE_APPEARANCE_OF_DESCRIPTION = createLocalizationString({
+	readable = "Can currently be completed in one appearance of the World Quest by converting the Party...",
+	constant = "CAN_CURRENTLY_BE_COMPLETED_IN_ONE_APPEARANCE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can currently be completed in one appearance of the World Quest by converting the Party to a Raid after collecting the 10 supplies then talking to all 6 NPCs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "目前可以在该世界任务的一次刷新期间完成：先收集 10 份补给，然后把小队转换为团队，再与全部 6 个角色交谈。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, ARDENWEALD, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
 		n(WORLD_QUESTS, {
 			n(REWARDS, {
 				i(187858, {	-- Bunny Soul
-					description = "Has a chance to be listed as a reward for players of the 'Night Fae' Covenant from Pet Battle World Quests.\n\nSwitch to Night Fae Covenant, and use '/attwq' to see if it's up!",
+					description = [[~L.HAS_A_CHANCE_TO_BE_LISTED_AS_A_DESCRIPTION]],
 					timeline = { ADDED_9_1_5 },
 				}),
 			}),
@@ -422,7 +460,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 					crs = { 170080 },	-- Audience Member / Exposed Boggart
 				}),
 				n(170080, {	-- Exposed Boggart
-					description = "THIS IS A BOGGART.",
+					description = THIS_IS_A_BOGGART_DESCRIPTION,
 				}),
 			}),
 			q(60597),	-- Trouble at the Gormling Corral
@@ -435,7 +473,7 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 						},
 					}),
 					ach(14672, {	-- A Bit of This, A Bit of That
-						description = "Can currently be completed in one appearance of the World Quest by converting the Party to a Raid after collecting the 10 supplies then talking to all 6 NPCs.",
+						description = CAN_CURRENTLY_BE_COMPLETED_IN_ONE_APPEARANCE_OF_DESCRIPTION,
 						groups = {
 							crit(49570, {	-- Faerie Pomander
 								crs = { 158345 },	-- Lady of the Falls

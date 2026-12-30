@@ -2,6 +2,278 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_FOUND_IN_MOST_PLACES_AROUND_ULDUM_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in most places around Uldum, the listed coordinates indicates the wider ar...",
+	constant = "CAN_BE_FOUND_IN_MOST_PLACES_AROUND_ULDUM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in most places around Uldum, the listed coordinates indicates the wider areas where the pet is most common.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在奥丹姆周边大部分地方找到，所列坐标表示该宠物最常出现的较大范围区域。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_AROUND_VIRNAAL_RIVER_DESCRIPTION = createLocalizationString({
+	readable = "Found around Vir'naal river.",
+	constant = "FOUND_AROUND_VIRNAAL_RIVER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found around Vir'naal river.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在维尔纳尔河附近找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_AROUND_VIRNAL_RIVER_DESCRIPTION = createLocalizationString({
+	readable = "Found around Vir'nal river.",
+	constant = "FOUND_AROUND_VIRNAL_RIVER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found around Vir'nal river.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在维尔纳尔河附近找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_IN_MOST_PLACES_AROUND_ULDUM_11B16_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in most places around Uldum and Silithus, the listed coordinates indicates...",
+	constant = "CAN_BE_FOUND_IN_MOST_PLACES_AROUND_ULDUM_11B16_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in most places around Uldum and Silithus, the listed coordinates indicates the wider areas where the pet is most common.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在奥丹姆和希利苏斯周边大部分地方找到，所列坐标表示该宠物最常出现的较大范围区域。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_BE_ACCEPTED_FROM_A_DECREPIT_DESCRIPTION = createLocalizationString({
+	readable = "This quest can be accepted from a Decrepit Skeleton or from a Piece of Rope, looted fro...",
+	constant = "THIS_QUEST_CAN_BE_ACCEPTED_FROM_A_DECREPIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can be accepted from a Decrepit Skeleton or from a Piece of Rope, looted from a Tormented Tomb-Robber. This version of the quest can be picked up as soon as you enter the Chamber of the Stars.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务可以从衰朽的骷髅处或从受折磨的盗墓者身上掉落的一截绳索处接取。此版本的任务在你进入群星之室后即可接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_OF_THE_QUEST_WILL_BE_OFFERED_DESCRIPTION = createLocalizationString({
+	readable = "This version of the quest will be offered if you have completed Lessons From the Past.",
+	constant = "THIS_VERSION_OF_THE_QUEST_WILL_BE_OFFERED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version of the quest will be offered if you have completed Lessons From the Past.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你已完成过去的教训，就会提供此版本的任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AUTO_ACCEPTED_WHEN_YOU_KILL_DESCRIPTION = createLocalizationString({
+	readable = "This quest is auto-accepted when you kill a Diseased Vulture after accepting The Desert...",
+	constant = "THIS_QUEST_IS_AUTO_ACCEPTED_WHEN_YOU_KILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is auto-accepted when you kill a Diseased Vulture after accepting The Desert Fox or A Favor for the Furrier.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受沙漠之狐或帮皮货商一个忙后，击杀患病的秃鹫时会自动接受此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AUTO_ACCEPTED_WHEN_YOU_KILL_07C39_DESCRIPTION = createLocalizationString({
+	readable = "This quest is auto-accepted when you kill a Mangy Hyena after accepting A Strange Disc...",
+	constant = "THIS_QUEST_IS_AUTO_ACCEPTED_WHEN_YOU_KILL_07C39_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is auto-accepted when you kill a Mangy Hyena after accepting A Strange Disc or Field Work.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受奇怪的圆盘或野外作业后，击杀患疥癣的鬣狗时会自动接受此任务。",
+		-- TODO: tw = "",
+	},
+});
+local IF_HARRISON_JONES_DOES_NOT_SPAWN_AFTER_THE_DESCRIPTION = createLocalizationString({
+	readable = "If Harrison Jones does not spawn after the cutscene, you have to zone out and back in a...",
+	constant = "IF_HARRISON_JONES_DOES_NOT_SPAWN_AFTER_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If Harrison Jones does not spawn after the cutscene, you have to zone out and back in again. Either log out and in again, or fly northwest to Ahn'Qiraj and back.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果过场动画后哈里森·琼斯没有出现，你需要离开区域再重新进入。可以登出再登录，或向西北飞到安其拉再飞回来。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AUTO_ACCEPTED_WHEN_YOU_KILL_B402A_DESCRIPTION = createLocalizationString({
+	readable = "This quest is auto-accepted when you kill any color Scarab after completing Tipping the...",
+	constant = "THIS_QUEST_IS_AUTO_ACCEPTED_WHEN_YOU_KILL_B402A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is auto-accepted when you kill any color Scarab after completing Tipping the Balance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成扭转局势后，击杀任意颜色的圣甲虫时会自动接受此任务。",
+		-- TODO: tw = "",
+	},
+});
+local WARNING_JUMPING_AFTER_HARRISON_JONES_DOES_NOT_GIVE_DESCRIPTION = createLocalizationString({
+	readable = "Warning: Jumping after Harrison Jones DOES NOT give you any slow fall effects. Mount up...",
+	constant = "WARNING_JUMPING_AFTER_HARRISON_JONES_DOES_NOT_GIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Warning: Jumping after Harrison Jones DOES NOT give you any slow fall effects. Mount up and fly down after him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "警告：跟着哈里森·琼斯跳下去不会获得任何缓落效果。请骑上坐骑，跟在他后面飞下去。",
+		-- TODO: tw = "",
+	},
+});
+local IF_HARRISON_JONES_DOES_NOT_SPAWN_AFTER_THE_F52D7_DESCRIPTION = createLocalizationString({
+	readable = "If Harrison Jones does not spawn after the cutscene, you have to zone out and back in a...",
+	constant = "IF_HARRISON_JONES_DOES_NOT_SPAWN_AFTER_THE_F52D7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If Harrison Jones does not spawn after the cutscene, you have to zone out and back in again. Either log out and in again, or fly out of Chamber of the Moon and back.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果过场动画后哈里森·琼斯没有出现，你需要离开区域再重新进入。可以登出再登录，或飞出月亮之室再飞回来。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_ARE_MEANT_TO_GET_UP_ON_THE_DESCRIPTION = createLocalizationString({
+	readable = "You are meant to get up on the roof by using your own flyng mount.",
+	constant = "YOU_ARE_MEANT_TO_GET_UP_ON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You are meant to get up on the roof by using your own flyng mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要骑自己的飞行坐骑飞到屋顶上。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOURE_LUCKY_ENOUGH_TO_FIND_THIS_MYSTERIOUS_DESCRIPTION = createLocalizationString({
+	readable = "If you're lucky enough to find this Mysterious Camel Figurine, clicking on it will tele...",
+	constant = "IF_YOURE_LUCKY_ENOUGH_TO_FIND_THIS_MYSTERIOUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you're lucky enough to find this Mysterious Camel Figurine, clicking on it will teleport you to the Feralas Steam Pools, where you can defeat Dormus to get the rare Grey Riding Camel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你有幸找到这个神秘的骆驼雕像，点击它会被传送到菲拉斯的蒸汽之池，在那里击败多姆斯即可获得稀有的灰色骑乘骆驼。",
+		-- TODO: tw = "",
+	},
+});
+local FAKE_CAMEL_DESCRIPTION = createLocalizationString({
+	readable = "Fake Camel!",
+	constant = "FAKE_CAMEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fake Camel!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "假骆驼！",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, ULDUM, {
 	lore = "Uldum, a new zone added with Cataclysm, was known as the Land of the Titans. An ancient desert formerly inaccessible to the Alliance and the Horde, it is rich with Titan lore and an advanced civilization, the Tol'vir. This region draws aesthetic influences heavily from Ancient Egypt, with pyramids, obelisks, similar deities, and irrigation systems.\n\nThis zone requires the use of flying mounts.",
 	icon = 409550,
@@ -53,7 +325,7 @@ maproot(KALIMDOR, ULDUM, {
 			}},
 			groups = {
 				pet(851, {	-- Horned Lizard (PET!)
-					description = "Can be found in most places around Uldum, the listed coordinates indicates the wider areas where the pet is most common.",
+					description = CAN_BE_FOUND_IN_MOST_PLACES_AROUND_ULDUM_DESCRIPTION,
 					coords = {
 						{ 30.6, 15.0, ULDUM },	-- Oasis of Vir'sar
 						{ 50.4, 21.8, ULDUM },	-- Sahket Wastes
@@ -63,7 +335,7 @@ maproot(KALIMDOR, ULDUM, {
 					},
 				}),
 				pet(545, {	-- Leopard Scorpid (PET!)
-					description = "Can be found in most places around Uldum, the listed coordinates indicates the wider areas where the pet is most common.",
+					description = CAN_BE_FOUND_IN_MOST_PLACES_AROUND_ULDUM_DESCRIPTION,
 					coords = {
 						{ 30.6, 15.0, ULDUM },	-- Oasis of Vir'sar
 						{ 50.4, 21.8, ULDUM },	-- Sahket Wastes
@@ -73,7 +345,7 @@ maproot(KALIMDOR, ULDUM, {
 					},
 				}),
 				pet(543, {	-- Locust (PET!)
-					description = "Found around Vir'naal river.",
+					description = FOUND_AROUND_VIRNAAL_RIVER_DESCRIPTION,
 					coords = {
 						{ 58.0, 76.8, ULDUM },	-- Western Vir'naal River Delta
 						{ 57.3, 50.8, ULDUM },	-- Vir'naal River
@@ -82,7 +354,7 @@ maproot(KALIMDOR, ULDUM, {
 					},
 				}),
 				pet(542, {	-- Mac Frog (PET!)
-					description = "Found around Vir'nal river.",
+					description = FOUND_AROUND_VIRNAL_RIVER_DESCRIPTION,
 					coords = {
 						{ 66.0, 72.4, ULDUM },	-- Eastern Vir'naal River Delta
 						{ 58.0, 76.8, ULDUM },	-- Western Vir'naal River Delta
@@ -92,7 +364,7 @@ maproot(KALIMDOR, ULDUM, {
 					},
 				}),
 				pet(544, {	-- Oasis Moth (PET!)
-					description = "Found around Vir'nal river.",
+					description = FOUND_AROUND_VIRNAL_RIVER_DESCRIPTION,
 					coords = {
 						{ 58.0, 76.8, ULDUM },	-- Western Vir'naal River Delta
 						{ 57.3, 50.8, ULDUM },	-- Vir'naal River
@@ -101,7 +373,7 @@ maproot(KALIMDOR, ULDUM, {
 					},
 				}),
 				pet(511, {	-- Sidewinder (PET!)
-					description = "Can be found in most places around Uldum and Silithus, the listed coordinates indicates the wider areas where the pet is most common.",
+					description = CAN_BE_FOUND_IN_MOST_PLACES_AROUND_ULDUM_11B16_DESCRIPTION,
 					coords = {
 						{ 48.0, 37.0, SILITHUS },	-- West of Cenarion Hold
 						{ 36.7, 77.7, SILITHUS },	-- The Scarab Wall
@@ -113,7 +385,7 @@ maproot(KALIMDOR, ULDUM, {
 					},
 				}),
 				pet(546, {	-- Tol'vir Scarab (PET!)
-					description = "Can be found in most places around Uldum, the listed coordinates indicates the wider areas where the pet is most common.",
+					description = CAN_BE_FOUND_IN_MOST_PLACES_AROUND_ULDUM_DESCRIPTION,
 					coords = {
 						{ 32.0, 62.7, ULDUM },	-- Ruins of Ammon
 						{ 39.45, 41.45, ULDUM },	-- Orsis
@@ -251,7 +523,7 @@ maproot(KALIMDOR, ULDUM, {
 				}),
 			}),
 			prof(MINING, {
-				description = "Elementium Veins (0.05% Drop Rate) and Rich Elementium Veins (0.08% Drop Rate) require a mining skill of 475-500.",
+				description = [[~L.ELEMENTIUM_VEINS_DROP_RATE_AND_RICH_ELEMENTIUM_VEINS_DESCRIPTION]],
 				groups = {
 					i(67282),	-- Elementium Geode (PET!)
 				},
@@ -405,7 +677,7 @@ maproot(KALIMDOR, ULDUM, {
 				},
 			}),
 			q(27517, {	-- Be Prepared
-				description = "This quest can be accepted from a Decrepit Skeleton or from a Piece of Rope, looted from a Tormented Tomb-Robber. This version of the quest can be picked up as soon as you enter the Chamber of the Stars.",
+				description = THIS_QUEST_CAN_BE_ACCEPTED_FROM_A_DECREPIT_DESCRIPTION,
 				sourceQuest = 27196,	-- On to Something
 				provider = { "o", 205540 },	-- Decrepit Skeleton
 				coord = { 65.1, 33.8, ULDUM },
@@ -417,7 +689,7 @@ maproot(KALIMDOR, ULDUM, {
 				},
 			}),
 			q(28602, {	-- Be Prepared
-				description = "This version of the quest will be offered if you have completed Lessons From the Past.",
+				description = THIS_VERSION_OF_THE_QUEST_WILL_BE_OFFERED_DESCRIPTION,
 				sourceQuests = {
 					27196,	-- On to Something
 					27541,	-- Lessons From the Past
@@ -548,7 +820,7 @@ maproot(KALIMDOR, ULDUM, {
 				},
 			}),
 			q(27940, {	-- Dirty Birds
-				description = "This quest is auto-accepted when you kill a Diseased Vulture after accepting The Desert Fox or A Favor for the Furrier.",
+				description = THIS_QUEST_IS_AUTO_ACCEPTED_WHEN_YOU_KILL_DESCRIPTION,
 				sourceQuest = 27926,	-- Eastern Hospitality
 				qg = 47202,	-- Diseased Vulture
 				coord = { 43.5, 70.5, ULDUM },	-- Cradle of the Ancients
@@ -573,7 +845,7 @@ maproot(KALIMDOR, ULDUM, {
 				},
 			}),
 			q(27187, {	-- Do the World a Favor
-				description = "This quest is auto-accepted when you kill a Mangy Hyena after accepting A Strange Disc or Field Work.",
+				description = THIS_QUEST_IS_AUTO_ACCEPTED_WHEN_YOU_KILL_07C39_DESCRIPTION,
 				sourceQuest = 27141,	-- Harrison Jones
 				qg = 45202,	-- Mangy Hyena
 				coord = { 64.0, 30.0, ULDUM },	-- Obelisk of the Stars
@@ -684,7 +956,7 @@ maproot(KALIMDOR, ULDUM, {
 			}),
 			q(28267, {	-- Firing Squad
 				-- #if AFTER 9.2.0
-				description = "If Harrison Jones does not spawn after the cutscene, you have to zone out and back in again. Either log out and in again, or fly northwest to Ahn'Qiraj and back.",
+				description = IF_HARRISON_JONES_DOES_NOT_SPAWN_AFTER_THE_DESCRIPTION,
 				-- #endif
 				sourceQuests = {
 					28195,	-- Sending a Message
@@ -831,7 +1103,7 @@ maproot(KALIMDOR, ULDUM, {
 				isBreadcrumb = true,
 			}),
 			q(27627, {	-- Just a Fancy Cockroach
-				description = "This quest is auto-accepted when you kill any color Scarab after completing Tipping the Balance.",
+				description = THIS_QUEST_IS_AUTO_ACCEPTED_WHEN_YOU_KILL_B402A_DESCRIPTION,
 				sourceQuest = 27431,	-- Tipping the Balance
 				coord = { 64.4, 29.6, ULDUM },
 				groups = {
@@ -1008,7 +1280,7 @@ maproot(KALIMDOR, ULDUM, {
 				qg = 46136,	-- Vizier Tanotep
 			}),
 			q(27196, {	-- On to Something
-				description = "Warning: Jumping after Harrison Jones DOES NOT give you any slow fall effects. Mount up and fly down after him.",
+				description = WARNING_JUMPING_AFTER_HARRISON_JONES_DOES_NOT_GIVE_DESCRIPTION,
 				sourceQuests = {
 					27176,	-- A Strange Disc
 					27179,	-- Field Work	-- first pass: did this first. Do "A Strange Disc" first next time
@@ -1136,7 +1408,7 @@ maproot(KALIMDOR, ULDUM, {
 			}),
 			q(28402, {	-- Schnottz So Fast
 				-- #if AFTER 9.2.0
-				description = "If Harrison Jones does not spawn after the cutscene, you have to zone out and back in again. Either log out and in again, or fly out of Chamber of the Moon and back.",
+				description = IF_HARRISON_JONES_DOES_NOT_SPAWN_AFTER_THE_F52D7_DESCRIPTION,
 				-- #endif
 				sourceQuest = 28367,	-- Shroud of the Makers
 				qg = 48186,	-- Harrison Jones
@@ -1581,7 +1853,7 @@ maproot(KALIMDOR, ULDUM, {
 				coord = { 64.5, 28.0, ULDUM },
 			}),
 			q(27922, {	-- Traitors!
-				description = "You are meant to get up on the roof by using your own flyng mount.",
+				description = YOU_ARE_MEANT_TO_GET_UP_ON_THE_DESCRIPTION,
 				sourceQuest = 27003,	-- Easy Money (tanaris)
 				qg = 46872,	-- Prince Nadun
 				coord = { 59.5, 72.0, ULDUM },
@@ -1718,7 +1990,7 @@ maproot(KALIMDOR, ULDUM, {
 				},
 			}),
 			n(50409, {	-- Mysterious Camel Figurine
-				description = "If you're lucky enough to find this Mysterious Camel Figurine, clicking on it will teleport you to the Feralas Steam Pools, where you can defeat Dormus to get the rare Grey Riding Camel.",
+				description = IF_YOURE_LUCKY_ENOUGH_TO_FIND_THIS_MYSTERIOUS_DESCRIPTION,
 				coords = {
 					{ 25.59, 65.89, ULDUM },
 					{ 29.85, 20.45, ULDUM },
@@ -1748,7 +2020,7 @@ maproot(KALIMDOR, ULDUM, {
 				},
 			}),
 			n(50410, {	-- Mysterious Camel Figurine
-				description = "Fake Camel!",
+				description = FAKE_CAMEL_DESCRIPTION,
 			}),
 		}),
 		n(VENDORS, {
@@ -1772,7 +2044,7 @@ maproot(KALIMDOR, ULDUM, {
 						i(62445),	-- Sash of Prophecy
 						i(62440),	-- Red Rock Band
 						i(62369, {	-- Arcanum of the Ramkahen
-							description = "This version is only visible on the vendor when you aren't at the required reputation to purchase it yet on your current character.",
+							description = [[~L.THIS_VERSION_IS_ONLY_VISIBLE_ON_THE_VENDOR_DESCRIPTION]],
 							timeline = { REMOVED_5_0_4 },
 							filterID = CONSUMABLES,
 						}),

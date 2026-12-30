@@ -2,6 +2,296 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_ONLY_KNOWN_REQUIREMENT_TO_START_THIS_QUESTLINE_DESCRIPTION = createLocalizationString({
+	readable = "The only known requirement to start this questline is the completion of your class camp...",
+	constant = "THE_ONLY_KNOWN_REQUIREMENT_TO_START_THIS_QUESTLINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The only known requirement to start this questline is the completion of your class campaign.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开始此任务线唯一已知的要求是完成你的职业战役。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_COMPLETED_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available if you *have* completed the quests at Azurewing Repose in Azsuna.",
+	constant = "THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_COMPLETED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available if you *have* completed the quests at Azurewing Repose in Azsuna.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你*已经*完成阿苏纳蓝翼栖地的任务，则可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_NOT_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available if you *have not* completed the quests at Azurewing Repose in A...",
+	constant = "THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_NOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available if you *have not* completed the quests at Azurewing Repose in Azsuna.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你*尚未*完成阿苏纳蓝翼栖地的任务，则可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_NOT_3BD01_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available if you have *not* completed the quests at Azurewing Repose in A...",
+	constant = "THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_NOT_3BD01_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available if you have *not* completed the quests at Azurewing Repose in Azsuna.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你*尚未*完成阿苏纳蓝翼栖地的任务，则可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_COMPLETED_B5B7E_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available if you *have* completed the Moonguard Stronghold quests in Sura...",
+	constant = "THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_COMPLETED_B5B7E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available if you *have* completed the Moonguard Stronghold quests in Suramar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你*已经*完成苏拉玛月卫要塞的任务，则可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_NOT_08F66_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available if you have *not* completed the Moonguard Stronghold quests in...",
+	constant = "THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_NOT_08F66_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available if you have *not* completed the Moonguard Stronghold quests in Suramar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你*尚未*完成苏拉玛月卫要塞的任务，则可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PREREQUISITE_FOR_THIS_QUEST_IS_RECRUITING_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "The prerequisite for this quest is recruiting your class's first two champions, doing y...",
+	constant = "THE_PREREQUISITE_FOR_THIS_QUEST_IS_RECRUITING_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The prerequisite for this quest is recruiting your class's first two champions, doing your first short mission, and recruiting your first troops.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务的前提条件是招募你职业的前两名勇士、执行你的第一个短任务，并招募你的第一批部队。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_SENDS_YOU_TO_A_SCENARIO_INVOLVING_DESCRIPTION = createLocalizationString({
+	readable = "This quest sends you to a scenario involving The Exodar and Prophet Velen. Before you k...",
+	constant = "THIS_QUEST_SENDS_YOU_TO_A_SCENARIO_INVOLVING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest sends you to a scenario involving The Exodar and Prophet Velen. Before you kill the final boss, make sure to do everything contained within!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务会将你送入涉及埃索达和先知维伦的场景战役。在击杀最终首领之前，请务必完成其中所有内容！",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_COMPLETED_DURING_THE_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be completed during the \"In Defense of the Exodar\" scenario. If you...",
+	constant = "THIS_QUEST_CAN_ONLY_BE_COMPLETED_DURING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be completed during the \"In Defense of the Exodar\" scenario. If you want to complete this optional quest, you MUST pick it up before completing the Step 2 objectives (Portals and Terrified Citizens) or else it will not be available!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务只能在“保卫埃索达”场景战役期间完成。如果你想完成这个可选任务，就必须在完成第 2 步目标（传送门和受惊的市民）之前接取，否则它将无法再被接取！",
+		-- TODO: tw = "",
+	},
+});
+local THERE_ARE_TWO_VERSIONS_OF_THIS_QUEST_ONE_DESCRIPTION = createLocalizationString({
+	readable = "There are two versions of this quest: One for players that have already finished the qu...",
+	constant = "THERE_ARE_TWO_VERSIONS_OF_THIS_QUEST_ONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There are two versions of this quest: One for players that have already finished the quest chain to recover the Tears of Elune and one for those that haven't yet.\n\nThis one is for players that have.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务有两个版本：一个面向已经完成任务链、取回艾露恩之泪的玩家，另一个面向尚未完成的玩家。\n\n这个版本面向已经完成的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_ARE_TWO_VERSIONS_OF_THIS_QUEST_ONE_F4C13_DESCRIPTION = createLocalizationString({
+	readable = "There are two versions of this quest: One for players that have already finished the qu...",
+	constant = "THERE_ARE_TWO_VERSIONS_OF_THIS_QUEST_ONE_F4C13_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There are two versions of this quest: One for players that have already finished the quest chain to recover the Tears of Elune and one for those that haven't yet.\n\nThis one is for players that haven't.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务有两个版本：一个面向已经完成任务链、取回艾露恩之泪的玩家，另一个面向尚未完成的玩家。\n\n这个版本面向尚未完成的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_SENDS_YOU_TO_A_SCENARIO_INVOLVING_EB9F4_DESCRIPTION = createLocalizationString({
+	readable = "This quest sends you to a scenario involving Kur'talos Ravencrest, Illidan Stormrage, a...",
+	constant = "THIS_QUEST_SENDS_YOU_TO_A_SCENARIO_INVOLVING_EB9F4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest sends you to a scenario involving Kur'talos Ravencrest, Illidan Stormrage, and the ill-fated Moonguard. Before you kill the final boss, make sure to do everything contained within!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务会将你送入涉及库塔洛斯·拉文凯斯、伊利丹·怒风以及命运多舛的月卫部队的场景战役。在击杀最终首领之前，请务必完成其中所有内容！",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_COMPLETED_WHILE_IN_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be completed while in the Ravencrest's Legacy scenario.",
+	constant = "THIS_QUEST_CAN_ONLY_BE_COMPLETED_WHILE_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be completed while in the Ravencrest's Legacy scenario.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务只能在“拉文凯斯的遗产”场景战役中完成。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_ARE_THREE_VERSIONS_OF_THIS_QUEST_ONE_DESCRIPTION = createLocalizationString({
+	readable = "There are three versions of this quest: One for Demon Hunters, one for players that hav...",
+	constant = "THERE_ARE_THREE_VERSIONS_OF_THIS_QUEST_ONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There are three versions of this quest: One for Demon Hunters, one for players that have defeated Illidan in the Black Temple, and one for players that haven't.\n\nThis one is for players that haven't killed him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务有三个版本：一个面向恶魔猎手，一个面向已在黑暗神殿击败伊利丹的玩家，另一个面向尚未击败他的玩家。\n\n这个版本面向尚未击杀他的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_ARE_THREE_VERSIONS_OF_THIS_QUEST_ONE_E4EE2_DESCRIPTION = createLocalizationString({
+	readable = "There are three versions of this quest: One for Demon Hunters, one for players that hav...",
+	constant = "THERE_ARE_THREE_VERSIONS_OF_THIS_QUEST_ONE_E4EE2_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There are three versions of this quest: One for Demon Hunters, one for players that have defeated Illidan in the Black Temple, and one for players that haven't.\n\nThis one is for Hunters and Demon Hunters only.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务有三个版本：一个面向恶魔猎手，一个面向已在黑暗神殿击败伊利丹的玩家，另一个面向尚未击败他的玩家。\n\n这个版本仅限猎人和恶魔猎手。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_ARE_THREE_VERSIONS_OF_THIS_QUEST_ONE_0C477_DESCRIPTION = createLocalizationString({
+	readable = "There are three versions of this quest: One for Demon Hunters, one for players that hav...",
+	constant = "THERE_ARE_THREE_VERSIONS_OF_THIS_QUEST_ONE_0C477_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There are three versions of this quest: One for Demon Hunters, one for players that have defeated Illidan in the Black Temple, and one for players that haven't.\n\nThis one is for players that have defeated him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务有三个版本：一个面向恶魔猎手，一个面向已在黑暗神殿击败伊利丹的玩家，另一个面向尚未击败他的玩家。\n\n这个版本面向已经击败他的玩家。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, {
 	n(QUESTS, {
 		groups = {
@@ -14,28 +304,28 @@ maproot(BROKEN_ISLES, {
 				ach(11189),	-- Variety is the Spice of Life
 			}),
 			header(HEADERS.Spell, 41341, {	-- Balance of Power
-				description = "The only known requirement to start this questline is the completion of your class campaign.",
+				description = THE_ONLY_KNOWN_REQUIREMENT_TO_START_THIS_QUESTLINE_DESCRIPTION,
 				groups = {
 					q(43496, {	-- The Power Within
-						description = "This quest is available if you *have* completed the quests at Azurewing Repose in Azsuna.",
+						description = THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_COMPLETED_DESCRIPTION,
 						provider = { "n", 110768 },	-- Image of Kalec
 						maps = exclude({HALL_OF_THE_GUARDIAN_2ND_FLOOR, HALL_OF_THE_GUARDIAN}, CLASS_HALL_MAPS),
 						classes = exclude(MAGE, ALL_CLASSES),
 					}),
 					q(43501, {	-- The Power Within
-						description = "This quest is available if you *have not* completed the quests at Azurewing Repose in Azsuna.",
+						description = THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_NOT_DESCRIPTION,
 						provider = { "n", 110768 },	-- Image of Kalec
 						maps = exclude({HALL_OF_THE_GUARDIAN_2ND_FLOOR, HALL_OF_THE_GUARDIAN}, CLASS_HALL_MAPS),
 						classes = exclude(MAGE, ALL_CLASSES),
 					}),
 					q(43503, {	-- The Power Within
-						description = "This quest is available if you *have* completed the quests at Azurewing Repose in Azsuna.",
+						description = THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_COMPLETED_DESCRIPTION,
 						provider = { "n", 108247 },	-- Image of Kalec
 						maps = { HALL_OF_THE_GUARDIAN_2ND_FLOOR, HALL_OF_THE_GUARDIAN },
 						classes = { MAGE },
 					}),
 					q(43505, {	-- The Power Within
-						description = "This quest is available if you have *not* completed the quests at Azurewing Repose in Azsuna.",
+						description = THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_NOT_3BD01_DESCRIPTION,
 						altQuests = { 43503 },	-- The Power Within (this is the only version that doesn't autocomplete with the others when you turn one in)
 						provider = { "n", 108247 },	-- Image of Kalec
 						coord = { 56.4, 39.1, HALL_OF_THE_GUARDIAN_2ND_FLOOR },
@@ -161,12 +451,12 @@ maproot(BROKEN_ISLES, {
 						maps = { SURAMAR },
 					}),
 					q(43523, {	-- Repaid Debt
-						description = "This quest is available if you *have* completed the Moonguard Stronghold quests in Suramar.",
+						description = THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_COMPLETED_B5B7E_DESCRIPTION,
 						sourceQuests = { 43522 },	-- Essential Consumption
 						provider = { "n", 110773 },	-- Archmage Kalec
 					}),
 					q(43527, {	-- Saving the Guard
-						description = "This quest is available if you have *not* completed the Moonguard Stronghold quests in Suramar.",
+						description = THIS_QUEST_IS_AVAILABLE_IF_YOU_HAVE_NOT_08F66_DESCRIPTION,
 						sourceQuests = { 43522 },	-- Essential Consumption
 						provider = { "n", 110773 },	-- Archmage Kalec
 						coord = { 48.1, 25.6, AZSUNA },
@@ -512,7 +802,7 @@ maproot(BROKEN_ISLES, {
 				maps = CLASS_HALL_MAPS,
 				groups = {
 					q(44009, {	-- A Falling Star (non-Paladin)
-						description = "The prerequisite for this quest is recruiting your class's first two champions, doing your first short mission, and recruiting your first troops.",	-- i also sent out my first 1-hour mission after the 2-minute one, not sure if that's required. not sure whether paladin's requirements are different, so i didn't add the description to their version of the quest.
+						description = THE_PREREQUISITE_FOR_THIS_QUEST_IS_RECRUITING_YOUR_DESCRIPTION,	-- i also sent out my first 1-hour mission after the 2-minute one, not sure if that's required. not sure whether paladin's requirements are different, so i didn't add the description to their version of the quest.
 						provider = { "n", 90417 },	-- Archmage Khadgar
 						coord = { 28.9, 48.4, LEGION_DALARAN },
 						classes = exclude(PALADIN, ALL_CLASSES),
@@ -538,7 +828,7 @@ maproot(BROKEN_ISLES, {
 						},
 					}),
 					q(44004, {	-- Bringer of the Light
-						description = "This quest sends you to a scenario involving The Exodar and Prophet Velen. Before you kill the final boss, make sure to do everything contained within!",
+						description = THIS_QUEST_SENDS_YOU_TO_A_SCENARIO_INVOLVING_DESCRIPTION,
 						sourceQuests = {
 							44009,	-- A Falling Star (non-Paladin version)
 							44257,	-- A Falling Star (Paladin version)
@@ -570,7 +860,7 @@ maproot(BROKEN_ISLES, {
 								},
 							}),
 							q(43705, {	-- Nobundo's Last Stand
-								description = "This quest can only be completed during the \"In Defense of the Exodar\" scenario. If you want to complete this optional quest, you MUST pick it up before completing the Step 2 objectives (Portals and Terrified Citizens) or else it will not be available!",
+								description = THIS_QUEST_CAN_ONLY_BE_COMPLETED_DURING_THE_DESCRIPTION,
 								altQuests = { 44004 },	-- Bringer of the Light
 								provider = { "n", 110695 },	-- Farseer Nobundo
 								coord = { 44.9, 9.3, 775 },	-- The Exodar
@@ -599,12 +889,12 @@ maproot(BROKEN_ISLES, {
 						qi = 140763,	-- Light's Heart (PQI!)
 					}),
 					q(44337, {	-- Goddess Watch Over You
-						description = "There are two versions of this quest: One for players that have already finished the quest chain to recover the Tears of Elune and one for those that haven't yet.\n\nThis one is for players that have.",
+						description = THERE_ARE_TWO_VERSIONS_OF_THIS_QUEST_ONE_DESCRIPTION,
 						sourceQuest = 44153,	-- Light's Charge
 						provider = { "n", 113686 },	-- Archmage Khadgar
 					}),
 					q(44338, {	-- Goddess Watch Over You
-						description = "There are two versions of this quest: One for players that have already finished the quest chain to recover the Tears of Elune and one for those that haven't yet.\n\nThis one is for players that haven't.",
+						description = THERE_ARE_TWO_VERSIONS_OF_THIS_QUEST_ONE_F4C13_DESCRIPTION,
 						sourceQuest = 44153,	-- Light's Charge
 						provider = { "n", 113686 },	-- Archmage Khadgar
 					}),
@@ -631,13 +921,13 @@ maproot(BROKEN_ISLES, {
 						provider = { "n", 113857 },	-- Light's Heart
 					}),
 					q(44479, {	-- Ravencrest's Legacy
-						description = "This quest sends you to a scenario involving Kur'talos Ravencrest, Illidan Stormrage, and the ill-fated Moonguard. Before you kill the final boss, make sure to do everything contained within!",
+						description = THIS_QUEST_SENDS_YOU_TO_A_SCENARIO_INVOLVING_EB9F4_DESCRIPTION,
 						sourceQuest = 44466,	-- An Unclear Path
 						provider = { "n", 113857 },	-- Light's Heart
 						maps = { 793 },	-- Scenario: Black Rook Hold
 						groups = {
 							q(44414, {	-- Felspawns of Lothros
-								description = "This quest can only be completed while in the Ravencrest's Legacy scenario.",
+								description = THIS_QUEST_CAN_ONLY_BE_COMPLETED_WHILE_IN_DESCRIPTION,
 								sourceQuest = 44479,	-- Ravencrest's Legacy
 								altQuests = { 44479 },	-- Ravencrest's Legacy
 								qgs = {
@@ -652,7 +942,7 @@ maproot(BROKEN_ISLES, {
 								},
 							}),
 							q(44415, {	-- The Red Axe
-								description = "This quest can only be completed while in the Ravencrest's Legacy scenario.",
+								description = THIS_QUEST_CAN_ONLY_BE_COMPLETED_WHILE_IN_DESCRIPTION,
 								sourceQuest = 44414,	-- Felspawns of Lothros
 								altQuests = { 44479 },	-- Ravencrest's Legacy
 								qgs = {
@@ -667,7 +957,7 @@ maproot(BROKEN_ISLES, {
 								},
 							}),
 							q(44416, {	-- Hunter of Night
-								description = "This quest can only be completed while in the Ravencrest's Legacy scenario.",
+								description = THIS_QUEST_CAN_ONLY_BE_COMPLETED_WHILE_IN_DESCRIPTION,
 								sourceQuest = 44415,	-- The Red Axe
 								altQuests = { 44479 },	-- Ravencrest's Legacy
 								provider = { "n", 113355 },	-- Broxigar the Red
@@ -704,7 +994,7 @@ maproot(BROKEN_ISLES, {
 						},
 					}),
 					q(44496, {	-- Destiny Unfulfilled
-						description = "There are three versions of this quest: One for Demon Hunters, one for players that have defeated Illidan in the Black Temple, and one for players that haven't.\n\nThis one is for players that haven't killed him.",
+						description = THERE_ARE_THREE_VERSIONS_OF_THIS_QUEST_ONE_DESCRIPTION,
 						sourceQuest = 44480,	-- In My Father's House
 						groups = {
 							objective(1, {	-- 0/1 Experience True Betrayal
@@ -718,7 +1008,7 @@ maproot(BROKEN_ISLES, {
 						},
 					}),
 					q(44497, {	-- Destiny Unfulfilled
-						description = "There are three versions of this quest: One for Demon Hunters, one for players that have defeated Illidan in the Black Temple, and one for players that haven't.\n\nThis one is for Hunters and Demon Hunters only.",
+						description = THERE_ARE_THREE_VERSIONS_OF_THIS_QUEST_ONE_E4EE2_DESCRIPTION,
 						sourceQuest = 44480,	-- In My Father's House
 						provider = { "n", 113857 },	-- Light's Heart
 						classes = { HUNTER, DEMONHUNTER },
@@ -734,7 +1024,7 @@ maproot(BROKEN_ISLES, {
 						},
 					}),
 					q(44481, {	-- Destiny Unfulfilled
-						description = "There are three versions of this quest: One for Demon Hunters, one for players that have defeated Illidan in the Black Temple, and one for players that haven't.\n\nThis one is for players that have defeated him.",
+						description = THERE_ARE_THREE_VERSIONS_OF_THIS_QUEST_ONE_0C477_DESCRIPTION,
 						sourceQuest = 44480,	-- In My Father's House
 						provider = { "n", 113857 },	-- Light's Heart
 						groups = {

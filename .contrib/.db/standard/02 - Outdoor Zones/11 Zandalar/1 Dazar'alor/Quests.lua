@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local HORDE_OUTPOSTS_ALLOW_YOU_TO_SET_UP_ADDITIONAL_DESCRIPTION = createLocalizationString({
+	readable = "Horde Outposts allow you to set up additional bases in Kul Tiras. You can buy Scouting...",
+	constant = "HORDE_OUTPOSTS_ALLOW_YOU_TO_SET_UP_ADDITIONAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Horde Outposts allow you to set up additional bases in Kul Tiras. You can buy Scouting Reports from Ransa, the vendor next to The Banshee's Wail. Each one will start a mission on your Mission Command Table. After you complete the initial questline, you'll be offered additional missions to upgrade your outposts.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "部落前哨站可以让你在库尔提拉斯建立额外的基地。你可以从女妖之嚎号旁的商人兰莎处购买侦察报告。每一份都会在你的任务指挥桌上开启一项任务。完成初始任务线后，你将获得额外任务来升级你的前哨站。",
+		-- TODO: tw = "",
+	},
+});
+local IF_NOT_ENCOUNTERED_THE_REGULAR_WAY_THIS_CAN_D0CC6_DESCRIPTION = createLocalizationString({
+	readable = "If not encountered the regular way, this can be obtained via party sync. You need to sy...",
+	constant = "IF_NOT_ENCOUNTERED_THE_REGULAR_WAY_THIS_CAN_D0CC6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If not encountered the regular way, this can be obtained via party sync. You need to sync with a character has not yet started BFA. You then need to pick up the quest A Dying World and run it again. Continue up to and finish the quest Infusing the Heart. Then this quest should pop up for you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果不是通过常规途径接到，也可以通过队伍同步获得。你需要与一名尚未开始争霸艾泽拉斯内容的角色进行同步。然后接取任务“濒死的世界”并重新完成它。继续推进并完成任务“灌注之心”，之后这个任务应该就会出现在你面前。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(ZANDALAR, THE_GREAT_SEAL, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -12,7 +50,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 			-- figure out if "The Warchief's Order" and "The Warfront Looms" are breadcrumbs. they're both auto-popup quests after you hit 120, unlock WQs, and relog. they both direct you to go to dazar'alor and speak with an NPC to pursue nazjatar and the arathi warfront, respectively.
 
 			n(OUTPOSTS, {
-				description = "Horde Outposts allow you to set up additional bases in Kul Tiras. You can buy Scouting Reports from Ransa, the vendor next to The Banshee's Wail. Each one will start a mission on your Mission Command Table. After you complete the initial questline, you'll be offered additional missions to upgrade your outposts.",
+				description = HORDE_OUTPOSTS_ALLOW_YOU_TO_SET_UP_ADDITIONAL_DESCRIPTION,
 				groups = {
 					header(HEADERS.Item, 165728, {	-- Outpost Upgrade: The Great Seal
 						mi(2106, {	-- Upgrade: The Great Seal
@@ -601,7 +639,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				isBreadcrumb = true,
 			}),
 			q(56249, {	-- I Am the Trashmaster
-				description = "You need to get Trashmaster's Mantle from K.U.-J.0. boss in Mechagon for this quest.",
+				description = [[~L.YOU_NEED_TO_GET_TRASHMASTERS_MANTLE_FROM_K_DESCRIPTION]],
 				sourceQuest = 47442,	-- Curse of Jani
 				provider = { "n", 126334 },	-- Jani <Loa of Scavengers>
 				coord = { 35.3, 7.70, DAZARALOR },
@@ -866,7 +904,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				},
 			}),
 			q(58582, {	-- Return of the Black Prince
-				description = "Automatically granted.",
+				description = [[~L.AUTOMATICALLY_GRANTED_DESCRIPTION]],
 				provider = { "o", 369894 },	-- Urgent Missive
 				coord = { 58.5, 62.6, ZULDAZAR },
 				races = HORDE_ONLY,
@@ -1089,7 +1127,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				},
 			}),
 			q(56030, {	-- The Warchief's Order
-				description = "If not encountered the regular way, this can be obtained via party sync. You need to sync with a character has not yet started BFA. You then need to pick up the quest A Dying World and run it again. Continue up to and finish the quest Infusing the Heart. Then this quest should pop up for you.",
+				description = IF_NOT_ENCOUNTERED_THE_REGULAR_WAY_THIS_CAN_D0CC6_DESCRIPTION,
 				-- sourceQuests = { 52451 },	-- Uniting Zandalar
 				races = HORDE_ONLY,
 				isBreadcrumb = true,
@@ -1386,7 +1424,7 @@ maproot(ZANDALAR, THE_GREAT_SEAL, {
 				},
 			}),
 			q(75874, {	-- Time to Fly
-				description = "Reaching Level 30 will make this quest pop up.",
+				description = [[~L.REACHING_LEVEL_WILL_MAKE_THIS_QUEST_POP_UP_DESCRIPTION]],
 				lvl = 30,
 				races = HORDE_ONLY,
 				timeline = { ADDED_10_1_5 },

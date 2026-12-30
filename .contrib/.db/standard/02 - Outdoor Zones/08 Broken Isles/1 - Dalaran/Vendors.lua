@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local UNLESS_YOU_PLAYED_DURING_LEGION_AND_HAVE_LEGENDARIES_DESCRIPTION = createLocalizationString({
+	readable = "Unless you played during Legion and have legendaries still not at their maximum iLvl, t...",
+	constant = "UNLESS_YOU_PLAYED_DURING_LEGION_AND_HAVE_LEGENDARIES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Unless you played during Legion and have legendaries still not at their maximum iLvl, this item is completely useless.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "除非你玩过军团再临版本，并且还有传说装备未达到最高物品等级，否则这件物品完全无用。",
+		-- TODO: tw = "",
+	},
+});
+local THE_VENDOR_WILL_ONLY_SELL_THIS_RECIPE_TO_DESCRIPTION = createLocalizationString({
+	readable = "The vendor will only sell this recipe to those who have already completed the quest tha...",
+	constant = "THE_VENDOR_WILL_ONLY_SELL_THIS_RECIPE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The vendor will only sell this recipe to those who have already completed the quest that rewards it. This is in case you deleted the recipe without learning it, or if you dropped Leatherworking after doing the quest and decided to relearn it later.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "商人只会把这份配方卖给已经完成奖励该配方的任务的玩家。这是为了照顾那些还没学会就删掉了配方，或在完成任务后放弃了制皮、之后又决定重新学习的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local ACCESS_VIA_THE_MAIL_TUBE_AT_DESCRIPTION = createLocalizationString({
+	readable = "Access via the Mail Tube at (33.48, 31.64)",
+	constant = "ACCESS_VIA_THE_MAIL_TUBE_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Access via the Mail Tube at (33.48, 31.64)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过位于(33.48, 31.64)的邮件管道进入",
+		-- TODO: tw = "",
+	},
+});
+local WANDERS_AROUND_THE_CITY_DESCRIPTION = createLocalizationString({
+	readable = "Wanders around the city.",
+	constant = "WANDERS_AROUND_THE_CITY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Wanders around the city.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在城市里四处游荡。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VENDOR_IS_NOT_ALWAYS_PRESENT_DESCRIPTION = createLocalizationString({
+	readable = "This vendor is not always present.",
+	constant = "THIS_VENDOR_IS_NOT_ALWAYS_PRESENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This vendor is not always present.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这名商人并非始终都在。",
+		-- TODO: tw = "",
+	},
+});
+
 local function Sym_PvPSeasonRankSlots(SEASON, RANK, ...)
 	return {
 		{"sub", "pvp_gear_base", EXPANSION.LEGION, SEASON, RANK },
@@ -70,7 +162,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			coord = { 45.2, 29.1, LEGION_DALARAN },
 			groups = {
 				i(154879, {	-- Awoken Titan Essence
-					description = "Unless you played during Legion and have legendaries still not at their maximum iLvl, this item is completely useless.",
+					description = UNLESS_YOU_PLAYED_DURING_LEGION_AND_HAVE_LEGENDARIES_DESCRIPTION,
 				}),
 				i(157796, {	-- Purified Titan Essence
 					u = REMOVED_FROM_GAME,
@@ -1236,7 +1328,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 					timeline = { ADDED_7_1_0 },
 				}),
 				i(141850, {	-- Pattern: Elderhorn Riding Harness (RECIPE!)
-					description = "The vendor will only sell this recipe to those who have already completed the quest that rewards it. This is in case you deleted the recipe without learning it, or if you dropped Leatherworking after doing the quest and decided to relearn it later.",
+					description = THE_VENDOR_WILL_ONLY_SELL_THIS_RECIPE_TO_DESCRIPTION,
 				}),
 				i(137916),	-- Pattern: Gravenscale Armbands [Rank 2] (RECIPE!)
 				i(137921),	-- Pattern: Gravenscale Grips [Rank 2] (RECIPE!)
@@ -1273,7 +1365,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 		}),
 		n(275126, {	-- Sellemental
 			coord = { 38.1, 41.5, LEGION_DALARAN },
-			description = "Access via the Mail Tube at (33.48, 31.64)",
+			description = ACCESS_VIA_THE_MAIL_TUBE_AT_DESCRIPTION,
 			timeline = { ADDED_12_1_7 },
 			groups = {
 				i(284863, {	-- Premium Parcel, Postage Paid (DECOR!)
@@ -1294,7 +1386,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			},
 		}),
 		n(97529, {	-- The Amazing Zanzo
-			description = "Wanders around the city.",
+			description = WANDERS_AROUND_THE_CITY_DESCRIPTION,
 			groups = {
 				{
 					recipeID = 28272,	-- Polymorph (Pig)
@@ -1303,7 +1395,7 @@ maproot(BROKEN_ISLES, LEGION_DALARAN, {
 			},
 		}),
 		n(108468, {	-- The Mad Merchant
-			description = "This vendor is not always present.",
+			description = THIS_VENDOR_IS_NOT_ALWAYS_PRESENT_DESCRIPTION,
 			coord = { 43.2, 46.6, LEGION_DALARAN },
 			groups = {
 				i(137570, {	-- Bloodfang Widow (MOUNT!)

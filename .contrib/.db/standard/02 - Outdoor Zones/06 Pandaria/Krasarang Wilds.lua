@@ -5,6 +5,350 @@
 -- The coordinates listed on wowhead (as of september 2019) are incorrect and probably based on an older version of the Krasarang map.
 -- If you use those coordinates instead of manually confirming them, they'll place you outside of /tar range.
 
+-- Descriptions used by this file.
+local CAN_BE_FOUND_IN_THE_FORESTS_AS_WELL_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in the forests as well as secondary pets.",
+	constant = "CAN_BE_FOUND_IN_THE_FORESTS_AS_WELL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in the forests as well as secondary pets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在森林中找到，也可能作为副宠出现。",
+		-- TODO: tw = "",
+	},
+});
+local VERY_COMMON_THROUGH_THE_ZONE_DESCRIPTION = createLocalizationString({
+	readable = "Very common through the zone.",
+	constant = "VERY_COMMON_THROUGH_THE_ZONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Very common through the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在整个区域内非常常见。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_SPAWN_AROUND_TEMPLE_OF_THE_RED_CRANE_DESCRIPTION = createLocalizationString({
+	readable = "Can spawn around Temple of the Red Crane, and uncommonly through the forests. Otherwise...",
+	constant = "CAN_SPAWN_AROUND_TEMPLE_OF_THE_RED_CRANE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can spawn around Temple of the Red Crane, and uncommonly through the forests. Otherwise common as secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "会在红鹤寺周围刷新，在森林中不常见。此外作为副宠很常见。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_GIVEN_YOU_WHILE_MOVING_THROUGH_NAYELI_LAGOON_DESCRIPTION = createLocalizationString({
+	readable = "Automatically given you while moving through Nayeli Lagoon.",
+	constant = "AUTOMATICALLY_GIVEN_YOU_WHILE_MOVING_THROUGH_NAYELI_LAGOON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically given you while moving through Nayeli Lagoon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "穿过纳耶利潟湖时会自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_IS_AVAILABLE_IF_YOU_HAVE_NOT_DESCRIPTION = createLocalizationString({
+	readable = "This version is available if you have not completed the Temple of the Red Crane questline.",
+	constant = "THIS_VERSION_IS_AVAILABLE_IF_YOU_HAVE_NOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version is available if you have not completed the Temple of the Red Crane questline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你尚未完成红鹤寺任务线，则可以接到此版本。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_REPORTEDLY_BUGGED_AND_IS_NOT_DESCRIPTION = createLocalizationString({
+	readable = "This quest is reportedly bugged and is not always offered. However, turning in either v...",
+	constant = "THIS_QUEST_IS_REPORTEDLY_BUGGED_AND_IS_NOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is reportedly bugged and is not always offered. However, turning in either version of 'Warn Stoneplow' also completes this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "据说此任务存在漏洞，并非总能接到。不过，上交任一版本的“警告石犁村”也会完成此任务。",
+		-- TODO: tw = "",
+	},
+});
+local SUMMONED_WITH_CLAMSHELL_BAND_WHICH_IS_CREATED_BY_DESCRIPTION = createLocalizationString({
+	readable = "Summoned with Clamshell Band, which is created by items dropping from makrura along the...",
+	constant = "SUMMONED_WITH_CLAMSHELL_BAND_WHICH_IS_CREATED_BY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Summoned with Clamshell Band, which is created by items dropping from makrura along the coast of Pandaria. Akkalou and Akkalar can be found in The Jade Forest, Damlak in Krasarang Wilds, Kishak in Kun-Lai Summit, Odd'nirok in Townlong Steppes and Clamstok in the Dread Wastes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用蛤壳指环召唤，该物品由潘达利亚沿海的龙虾人掉落的物品制成。阿卡洛和阿卡拉尔可在翡翠林找到，达姆拉克在卡桑琅丛林，基沙克在昆莱山，奥德尼洛克在螳螂高原，克拉姆斯托克在恐惧废土。",
+		-- TODO: tw = "",
+	},
+});
+local EVERYONE_IN_THE_GROUP_THAT_TAGS_CLAWLORD_WILL_DESCRIPTION = createLocalizationString({
+	readable = "Everyone in the group that tags Clawlord will receive their own copy of this item. Brin...",
+	constant = "EVERYONE_IN_THE_GROUP_THAT_TAGS_CLAWLORD_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Everyone in the group that tags Clawlord will receive their own copy of this item. Bring friends to spread the fun.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "队伍中所有对钳爪领主造成过伤害的成员都会各自获得一份该物品。带上朋友一起分享乐趣吧。",
+		-- TODO: tw = "",
+	},
+});
+local ON_THE_BOTTOM_LEVEL_OF_THE_SHIP_YOU_DESCRIPTION = createLocalizationString({
+	readable = "On the bottom level of the ship. You will have to go down two sets of stairs. This ches...",
+	constant = "ON_THE_BOTTOM_LEVEL_OF_THE_SHIP_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On the bottom level of the ship. You will have to go down two sets of stairs.\nThis chest follow the personal loot rule and is based on your current spec, IGNORING your Loot Spec.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在船的最底层。你需要下两段楼梯。\n这个箱子遵循个人拾取规则，基于你当前的专精，而忽略你的拾取专精。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRED_TO_BE_IN_A_STRENGTH_DPS_SPEC_DESCRIPTION = createLocalizationString({
+	readable = "Required to be in a Strength DPS Spec to obtain this item.",
+	constant = "REQUIRED_TO_BE_IN_A_STRENGTH_DPS_SPEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Required to be in a Strength DPS Spec to obtain this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要处于力量输出专精才能获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRED_TO_BE_IN_A_LEATHER_AGILITY_SPEC_DESCRIPTION = createLocalizationString({
+	readable = "Required to be in a Leather Agility Spec (Rogue/Feral/Guardian/Brewmaster/Windwalker) t...",
+	constant = "REQUIRED_TO_BE_IN_A_LEATHER_AGILITY_SPEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Required to be in a Leather Agility Spec (Rogue/Feral/Guardian/Brewmaster/Windwalker) to obtain this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要处于皮甲敏捷专精（潜行者/野性/守护/酒仙/踏风）才能获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRED_TO_BE_IN_A_CLOTH_DPS_SPEC_DESCRIPTION = createLocalizationString({
+	readable = "Required to be in a Cloth DPS Spec (Mage/Warlock) to obtain this item.",
+	constant = "REQUIRED_TO_BE_IN_A_CLOTH_DPS_SPEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Required to be in a Cloth DPS Spec (Mage/Warlock) to obtain this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要处于布甲输出专精（法师/术士）才能获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRED_TO_BE_IN_A_MAIL_AGILITY_SPEC_DESCRIPTION = createLocalizationString({
+	readable = "Required to be in a Mail Agility Spec (Hunter/Enhancement) to obtain this item.",
+	constant = "REQUIRED_TO_BE_IN_A_MAIL_AGILITY_SPEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Required to be in a Mail Agility Spec (Hunter/Enhancement) to obtain this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要处于锁甲敏捷专精（猎人/增强）才能获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRED_TO_BE_IN_A_STRENGTH_TANK_SPEC_DESCRIPTION = createLocalizationString({
+	readable = "Required to be in a Strength Tank Spec to obtain this item.",
+	constant = "REQUIRED_TO_BE_IN_A_STRENGTH_TANK_SPEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Required to be in a Strength Tank Spec to obtain this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要处于力量坦克专精才能获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRED_TO_BE_A_PRIEST_INGAME_CLASS_TO_DESCRIPTION = createLocalizationString({
+	readable = "Required to be a Priest (ingame class) to obtain this item.",
+	constant = "REQUIRED_TO_BE_A_PRIEST_INGAME_CLASS_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Required to be a Priest (ingame class) to obtain this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要是牧师（游戏内职业）才能获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRED_TO_BE_IN_A_LEATHER_INTELLECT_SPEC_DESCRIPTION = createLocalizationString({
+	readable = "Required to be in a Leather Intellect Spec (Mistweaver/Balance/Restoration) to obtain t...",
+	constant = "REQUIRED_TO_BE_IN_A_LEATHER_INTELLECT_SPEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Required to be in a Leather Intellect Spec (Mistweaver/Balance/Restoration) to obtain this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要处于皮甲智力专精（织雾/平衡/恢复）才能获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRED_TO_BE_IN_A_MAIL_INTELLECT_SPEC_DESCRIPTION = createLocalizationString({
+	readable = "Required to be in a Mail Intellect Spec (Elemental/Restoration) to obtain this item.",
+	constant = "REQUIRED_TO_BE_IN_A_MAIL_INTELLECT_SPEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Required to be in a Mail Intellect Spec (Elemental/Restoration) to obtain this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要处于锁甲智力专精（元素/恢复）才能获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRED_TO_BE_A_PALADIN_IN_HOLY_SPEC_DESCRIPTION = createLocalizationString({
+	readable = "Required to be a Paladin in Holy Spec to obtain this item.",
+	constant = "REQUIRED_TO_BE_A_PALADIN_IN_HOLY_SPEC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Required to be a Paladin in Holy Spec to obtain this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要是神圣专精的圣骑士才能获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_AT_THE_BACK_OF_THE_CAVE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Located at the back of the cave, to the right of the junk pile.",
+	constant = "LOCATED_AT_THE_BACK_OF_THE_CAVE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located at the back of the cave, to the right of the junk pile.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于洞穴深处，垃圾堆的右侧。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(PANDARIA, KRASARANG_WILDS, {
 	lore = "The Krasarang Wilds along Pandaria's southern coast conceal many ancient secrets of a lost dynasty that have drawn the attention of prophecy-seekers among the Alliance and Horde. The Wilds are also home to the vicious, domineering mogu, and a more insidious danger still: the Sha of Despair is believed to have escaped from its bindings in the Temple of the Red Crane, and stifling gloom has begun to blanket the land in its path.",
 	icon = 623769,
@@ -25,26 +369,26 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 		}),
 		battlepets({
 			pet(716, {	-- Amethyst Spiderling (PET!)
-				description = "Can be found in the forests as well as secondary pets.",
+				description = CAN_BE_FOUND_IN_THE_FORESTS_AS_WELL_DESCRIPTION,
 			}),
 			pet(714, {	-- Feverbite Hatchling (PET!)
 				coord = { 18.4, 46.2, KRASARANG_WILDS },	-- The Forbidden Jungle, south
 			}),
 			pet(678, {	-- Jungle Grub (PET!)
-				description = "Very common through the zone.",
+				description = VERY_COMMON_THROUGH_THE_ZONE_DESCRIPTION,
 			}),
 			pet(718, {	-- Luyu Moth (PET!)
-				description = "Can be found in the forests as well as secondary pets.",
+				description = CAN_BE_FOUND_IN_THE_FORESTS_AS_WELL_DESCRIPTION,
 			}),
 			pet(708),	-- Malayan Quillrat (PET!)
 			pet(722, {	-- Mei Li Sparkler (PET!)
-				description = "Can spawn around Temple of the Red Crane, and uncommonly through the forests. Otherwise common as secondary pet.",
+				description = CAN_SPAWN_AROUND_TEMPLE_OF_THE_RED_CRANE_DESCRIPTION,
 			}),
 			pet(717, {	-- Savory Beetle (PET!)
-				description = "Can be found in the forests as well as secondary pets.",
+				description = CAN_BE_FOUND_IN_THE_FORESTS_AS_WELL_DESCRIPTION,
 			}),
 			pet(723, {	-- Spiny Terrapin (PET!)
-					description = "Can be found by bodies of water.",
+					description = [[~L.CAN_BE_FOUND_BY_BODIES_OF_WATER_DESCRIPTION]],
 			}),
 		}),
 		explorationHeader({
@@ -237,7 +581,7 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				},
 			}),
 			q(30674, {	-- Balance Without Violence
-				description = "Automatically given you while moving through Nayeli Lagoon.",
+				description = AUTOMATICALLY_GIVEN_YOU_WHILE_MOVING_THROUGH_NAYELI_LAGOON_DESCRIPTION,
 				sourceQuests = {
 					30691,	-- Misery
 					30671,	-- Wisdom Has A Price
@@ -457,7 +801,7 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				-- does this have different SQs than the previous version?
 			}),
 			q(30132, {	-- Going West
-				description = "This version is available if you have not completed the Temple of the Red Crane questline.",
+				description = THIS_VERSION_IS_AVAILABLE_IF_YOU_HAVE_NOT_DESCRIPTION,
 				sourceQuests = { 30131 },	-- Life
 				qg = 58113,	-- Sunwalker Dezco
 				coord = { 63.1, 20.7, KRASARANG_WILDS },
@@ -505,7 +849,7 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 			})),
 			q(30376, {	-- Hope Springs Eternal
 				-- #if AFTER TWW
-				description = "This quest is reportedly bugged and is not always offered. However, turning in either version of 'Warn Stoneplow' also completes this quest.",
+				description = THIS_QUEST_IS_REPORTEDLY_BUGGED_AND_IS_NOT_DESCRIPTION,
 				-- #endif
 				sourceQuests = {
 					30174,	-- For Family
@@ -1519,12 +1863,12 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				},
 			}),
 			n(66936, {	-- Clawlord Kril'mandar <The Pinch King>
-				description = "Summoned with Clamshell Band, which is created by items dropping from makrura along the coast of Pandaria. Akkalou and Akkalar can be found in The Jade Forest, Damlak in Krasarang Wilds, Kishak in Kun-Lai Summit, Odd'nirok in Townlong Steppes and Clamstok in the Dread Wastes.",
+				description = SUMMONED_WITH_CLAMSHELL_BAND_WHICH_IS_CREATED_BY_DESCRIPTION,
 				coord = { 12.6, 82.0, KRASARANG_WILDS },
 				cost = { { "i", 90172, 1 } },	-- 1x Clamshell Band
 				groups = {
 					i(90087, {	-- Lobstmourne
-						description = "Everyone in the group that tags Clawlord will receive their own copy of this item. Bring friends to spread the fun.",
+						description = EVERYONE_IN_THE_GROUP_THAT_TAGS_CLAWLORD_WILL_DESCRIPTION,
 					}),
 				},
 			}),
@@ -1613,34 +1957,34 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 				coord = { 42.3, 91.9, KRASARANG_WILDS },
 				icon = 644388,
 				questID = 31410,
-				description = "On the bottom level of the ship. You will have to go down two sets of stairs.\nThis chest follow the personal loot rule and is based on your current spec, IGNORING your Loot Spec.",
+				description = ON_THE_BOTTOM_LEVEL_OF_THE_SHIP_YOU_DESCRIPTION,
 				groups = {
 					i(86122, {	-- Plankwalking Greaves
-						description = "Required to be in a Strength DPS Spec to obtain this item.",
+						description = REQUIRED_TO_BE_IN_A_STRENGTH_DPS_SPEC_DESCRIPTION,
 					}),
 					i(86115, {	-- Swashbuckling Boots
-						description = "Required to be in a Leather Agility Spec (Rogue/Feral/Guardian/Brewmaster/Windwalker) to obtain this item.",
+						description = REQUIRED_TO_BE_IN_A_LEATHER_AGILITY_SPEC_DESCRIPTION,
 					}),
 					i(86117, {	-- Seafarer's Treads of Precision
-						description = "Required to be in a Cloth DPS Spec (Mage/Warlock) to obtain this item.",
+						description = REQUIRED_TO_BE_IN_A_CLOTH_DPS_SPEC_DESCRIPTION,
 					}),
 					i(86116, {	-- Agile Seafarer's Jackboots
-						description = "Required to be in a Mail Agility Spec (Hunter/Enhancement) to obtain this item.",
+						description = REQUIRED_TO_BE_IN_A_MAIL_AGILITY_SPEC_DESCRIPTION,
 					}),
 					i(86123, {	-- Seafarer's Sturdy Boots
-						description = "Required to be in a Strength Tank Spec to obtain this item.",
+						description = REQUIRED_TO_BE_IN_A_STRENGTH_TANK_SPEC_DESCRIPTION,
 					}),
 					i(86118, {	-- Seafaring Advisor's Slippers
-						description = "Required to be a Priest (ingame class) to obtain this item.",
+						description = REQUIRED_TO_BE_A_PRIEST_INGAME_CLASS_TO_DESCRIPTION,
 					}),
 					i(86119, {	-- Seafarer's Boots of Meditation
-						description = "Required to be in a Leather Intellect Spec (Mistweaver/Balance/Restoration) to obtain this item.",
+						description = REQUIRED_TO_BE_IN_A_LEATHER_INTELLECT_SPEC_DESCRIPTION,
 					}),
 					i(86120, {	-- Seafaring Sabatons of Meditation
-						description = "Required to be in a Mail Intellect Spec (Elemental/Restoration) to obtain this item.",
+						description = REQUIRED_TO_BE_IN_A_MAIL_INTELLECT_SPEC_DESCRIPTION,
 					}),
 					i(86121, {	-- Radiant Seafarer's Boots
-						description = "Required to be a Paladin in Holy Spec to obtain this item.",
+						description = REQUIRED_TO_BE_A_PALADIN_IN_HOLY_SPEC_DESCRIPTION,
 					}),
 				},
 			}),
@@ -1666,7 +2010,7 @@ maproot(PANDARIA, KRASARANG_WILDS, {
 					{ 71.0, 9.0, KRASARANG_WILDS },
 					{ 75.1, 55.1, VALLEY_OF_THE_FOUR_WINDS },
 				},
-				description = "Located at the back of the cave, to the right of the junk pile.",
+				description = LOCATED_AT_THE_BACK_OF_THE_CAVE_TO_DESCRIPTION,
 				groups = { i(86220) },	-- Saurok Stone Tablet
 			}),
 			o(214403, {	-- Stack of Papers

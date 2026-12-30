@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local SPAWNS_AT_THE_END_OF_THE_SUPERBLOOM_EVENT_DESCRIPTION = createLocalizationString({
+	readable = "Spawns at the end of the Superbloom Event. The Event always starts on the hour.",
+	constant = "SPAWNS_AT_THE_END_OF_THE_SUPERBLOOM_EVENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns at the end of the Superbloom Event.\nThe Event always starts on the hour.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在超级盛开事件结束时刷新。\n该事件总是在整点开始。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_FOR_ACHIEVING_POINTS_DURING_THE_SUPERBLOOM_EVENT_DESCRIPTION = createLocalizationString({
+	readable = "Granted for achieving 8000 points during the Superbloom Event. The Event always starts...",
+	constant = "GRANTED_FOR_ACHIEVING_POINTS_DURING_THE_SUPERBLOOM_EVENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted for achieving 8000 points during the Superbloom Event.\nThe Event always starts on the hour.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在超级盛开事件期间获得8000分即可授予。\n该事件总是在整点开始。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_FOR_ACHIEVING_OR_MORE_POINTS_DURING_THE_DESCRIPTION = createLocalizationString({
+	readable = "Granted for achieving 5333 or more points during the Superbloom Event. The Event always...",
+	constant = "GRANTED_FOR_ACHIEVING_OR_MORE_POINTS_DURING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted for achieving 5333 or more points during the Superbloom Event.\nThe Event always starts on the hour.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在超级盛开事件期间获得5333分或以上即可授予。\n该事件总是在整点开始。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_FOR_ACHIEVING_OR_MORE_POINTS_DURING_THE_29373_DESCRIPTION = createLocalizationString({
+	readable = "Granted for achieving 2600 or more points during the Superbloom Event. The Event always...",
+	constant = "GRANTED_FOR_ACHIEVING_OR_MORE_POINTS_DURING_THE_29373_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted for achieving 2600 or more points during the Superbloom Event.\nThe Event always starts on the hour.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在超级盛开事件期间获得2600分或以上即可授予。\n该事件总是在整点开始。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, EMERALD_DREAM, {
 	timeline = { ADDED_10_2_0 },
 	groups = {
@@ -130,7 +204,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				}),
 			}),
 			n(207554, {		-- Verlann Timbercrush
-				description = "Spawns at the end of the Superbloom Event.\nThe Event always starts on the hour.",
+				description = SPAWNS_AT_THE_END_OF_THE_SUPERBLOOM_EVENT_DESCRIPTION,
 				coord = { 43.8, 71.8, EMERALD_DREAM },
 				isWeekly = true,
 				groups = {
@@ -151,10 +225,10 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 			}),
 			n(REWARDS, {
 				i(211414, {	-- Blossoming Dreamtrove
-					description = "Granted for achieving 8000 points during the Superbloom Event.\nThe Event always starts on the hour.",
+					description = GRANTED_FOR_ACHIEVING_POINTS_DURING_THE_SUPERBLOOM_EVENT_DESCRIPTION,
 				}),
 				i(211413, {	-- Budding Dreamtrove
-					description = "Granted for achieving 5333 or more points during the Superbloom Event.\nThe Event always starts on the hour.",
+					description = GRANTED_FOR_ACHIEVING_OR_MORE_POINTS_DURING_THE_DESCRIPTION,
 					groups = {
 						i(207762),	-- Grotto Netherwing Drake: Chin Spike (MM!)
 						i(207774),	-- Grotto Netherwing Drake: Finned Jaw (MM!)
@@ -167,7 +241,7 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 					},
 				}),
 				i(211411, {	-- Sprouting Dreamtrove
-					description = "Granted for achieving 2600 or more points during the Superbloom Event.\nThe Event always starts on the hour.",
+					description = GRANTED_FOR_ACHIEVING_OR_MORE_POINTS_DURING_THE_29373_DESCRIPTION,
 				}),
 			}),
 		}),

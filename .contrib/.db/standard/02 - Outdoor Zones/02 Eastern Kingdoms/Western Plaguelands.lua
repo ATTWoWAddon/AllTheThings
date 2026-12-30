@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local WITH_BLIZZARD_READDED_THE_ORIGINAL_VERSION_OF_SCHOLOMANCE_37045_DESCRIPTION = createLocalizationString({
+	readable = "With 10.1.5, Blizzard readded the original version of Scholomance! Thank you, Blizzard!...",
+	constant = "WITH_BLIZZARD_READDED_THE_ORIGINAL_VERSION_OF_SCHOLOMANCE_37045_DESCRIPTION",
+	export = true,
+	text = {
+		en = "With 10.1.5, Blizzard readded the original version of Scholomance!\n\nThank you, Blizzard!\n  -Crieve\n\nHere is how to get started:\n\n1. Obtain 'Krastinov's Bag of Horrors' from the rare spawn Doctor Theolen Krastinov in Scholomance, Heroic difficulty. This step can be skipped if you are accompanied by someone who already have the toy.\n\n2. Defeat Darkmaster Gandling in Headmaster's Retreat and enter the upper level centre room.\n\n3. Find a pile of bones on the ground in the southeastern part of the room, and use the toy 'Krastinov's Bag of Horrors'.\n\n4. Eva Sarkhoff should now have spawned, but you cannot interact with her before you remove the toy visage/buff named 'Surgical Alterations'.\n\n5. Accept Eva Sarkhoof's quest and her Inert Spectral Essence. Loot Eva's Femur from the pile of bones.\n\n6. Walk back upstairs to The Viewing Room. There is two bookcases in the southwestern corner of the room. Eva's Journal can be found on a middle shelf on the backside of the left bookcase.\n\n7. Obtain the reagents 3x Dark Runes and 5x Essence of Undeath and use the Inert Spetral Essence. Equip the crafted trinket 'Spectral Essence'.\n\n8. Obtain candles from doing objectives around Caer Darrow (outside Scholomance):\n8.1 Loot 'The Deed to Andorhal' from inside Andorhal Townhall at 43.35, 69.3., and give it to Magistrate Marduke at 70.5, 74.0.\n8.2 Loot 'Bucket of Fountain Water' from the candylit fountain at 68.9, 78.8., and give it to Joseph Dirte at 68.0, 74.8.\n8.3 Loot 'Trampled Doll' from the meatwagon in Darrowshire at 35.7, 83.5. (Eastern Plaguelands!), return to Caer Darrow and give it to Sammy at 69.15, 78.7.\n8.4 Loot 'The Road Ahead' from a wall inside old Corin's Crossing tavern  at 55.0, 64.0. (Eastern Plaguelands!), return to Caer Darrow and give it to Artist Renfray at 65.8, 75.4.\n8.5 Loot 'Undelivered Shipment of Smokes' from a wagon behind the fountain at King's Square in Stratholme, return to Caer Darrow and give it to Rory at 63.4, 75.5.\n\n9. Use Eva's Journal to begin the ritual at 69.7, 71.7., inside Caer Darrow keep/open world Scholomance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在10.1.5版本中，暴雪重新加入了通灵学院的原版内容！\n\n谢谢你，暴雪！\n  ——克里夫\n\n以下是开始步骤：\n\n1. 从通灵学院（英雄难度）的稀有刷新首领瑟奥琳·克拉斯蒂诺夫医生身上获得“克拉斯蒂诺夫的恐惧之袋”。如果有人已经拥有该玩具并陪同你，则可以跳过此步骤。\n\n2. 在院长密室中击败黑暗院长加丁，然后进入上层中央的房间。\n\n3. 在房间东南部的地上找到一堆骨头，并使用玩具“克拉斯蒂诺夫的恐惧之袋”。\n\n4. 此时伊娃·萨克霍夫应该已经刷新，但在移除名为“手术改造”的玩具幻象/增益效果之前，你无法与她互动。\n\n5. 接受伊娃·萨克霍夫的任务并获得她的“惰性幽魂精华”。从骨堆中拾取“伊娃的股骨”。\n\n6. 走回楼上的观景室。房间西南角有两个书柜。在左侧书柜背面的中层书架上可以找到“伊娃的日志”。\n\n7. 准备材料：3个黑暗符文和5个亡灵精华，然后使用“惰性幽魂精华”。装备制作出的饰品“幽魂精华”。\n\n8. 在凯尔达隆（通灵学院外）周边完成目标来获取蜡烛：\n8.1 在坐标43.35, 69.3处的安多哈尔市政厅内拾取“安多哈尔的地契”，并交给位于70.5, 74.0的治安官马杜克。\n8.2 在坐标68.9, 78.8处的烛光喷泉旁拾取“一桶喷泉水”，并交给位于68.0, 74.8的约瑟夫·迪尔特。\n8.3 在坐标35.7, 83.5处的达隆郡的运肉车上拾取“被踩踏的玩偶”。（东瘟疫之地！）返回凯尔达隆，交给位于69.15, 78.7的萨米。\n8.4 在坐标55.0, 64.0处科林十字路口旧酒馆内的一堵墙上拾取“前方之路”。（东瘟疫之地！）返回凯尔达隆，交给位于65.8, 75.4的画家伦弗雷。\n8.5 在斯坦索姆国王广场喷泉后方的马车上拾取“未送达的烟草货件”，返回凯尔达隆，交给位于63.4, 75.5的罗里。\n\n9. 在凯尔达隆城堡内（开放世界通灵学院）的69.7, 71.7处使用“伊娃的日志”开始仪式。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_BY_THE_WATER_FOUNTAIN_IN_CAER_DARROW_DESCRIPTION = createLocalizationString({
+	readable = "Located by the water fountain in Caer Darrow.",
+	constant = "LOCATED_BY_THE_WATER_FOUNTAIN_IN_CAER_DARROW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located by the water fountain in Caer Darrow.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于凯尔达隆的饮水喷泉旁。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_BY_THE_TOWN_HALL_IN_ANDORHAL_ON_DESCRIPTION = createLocalizationString({
+	readable = "Located by the town hall in Andorhal, on a wall to the right of where Rattlegore spawns.",
+	constant = "LOCATED_BY_THE_TOWN_HALL_IN_ANDORHAL_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located by the town hall in Andorhal, on a wall to the right of where Rattlegore spawns.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于安多哈尔市政厅附近，在拉特戈尔刷新点右侧的墙上。",
+		-- TODO: tw = "",
+	},
+});
+local SUPPOSEDLY_HAS_A_RANDOM_SPAWN_UP_TO_HOURS_DESCRIPTION = createLocalizationString({
+	readable = "Supposedly has a random spawn up to 30 hours, unpredictable due to phasing and server s...",
+	constant = "SUPPOSEDLY_HAS_A_RANDOM_SPAWN_UP_TO_HOURS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Supposedly has a random spawn up to 30 hours, unpredictable due to phasing and server sharding, be prepared to wait.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "据说其随机刷新时间最长可达30小时，并且会因位面和服务器分线而难以预测，请做好等待的准备。",
+		-- TODO: tw = "",
+	},
+});
+local IT_FIRST_TOOK_CASTS_IN_THE_RIVER_RNG_DESCRIPTION = createLocalizationString({
+	readable = "It first took 350 casts in the river (RNG, could be 10 casts, could be 10,000 casts) Yo...",
+	constant = "IT_FIRST_TOOK_CASTS_IN_THE_RIVER_RNG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "It first took 350 casts in the river (RNG, could be 10 casts, could be 10,000 casts)\n\nYou may fish anywhere along the river, as long as your location says \"Thondroril River\"\nYour fishing skill does not matter",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第一次是在河里钓了350杆才出（全随机，可能10杆就出，也可能要10,000杆）\n\n你可以沿河任意位置钓鱼，只要所在位置显示为“索多里尔河”\n钓鱼技能等级无关紧要",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 	lore =
 		-- #if AFTER CATA
@@ -13,18 +105,18 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 	groups = {
 		-- #if AFTER 10.1.5
 		header(HEADERS.Achievement, 18368, {	-- Memory of Scholomance
-			description = "With 10.1.5, Blizzard readded the original version of Scholomance!\n\nThank you, Blizzard!\n  -Crieve\n\nHere is how to get started:\n\n1. Obtain 'Krastinov's Bag of Horrors' from the rare spawn Doctor Theolen Krastinov in Scholomance, Heroic difficulty. This step can be skipped if you are accompanied by someone who already have the toy.\n\n2. Defeat Darkmaster Gandling in Headmaster's Retreat and enter the upper level centre room.\n\n3. Find a pile of bones on the ground in the southeastern part of the room, and use the toy 'Krastinov's Bag of Horrors'.\n\n4. Eva Sarkhoff should now have spawned, but you cannot interact with her before you remove the toy visage/buff named 'Surgical Alterations'.\n\n5. Accept Eva Sarkhoof's quest and her Inert Spectral Essence. Loot Eva's Femur from the pile of bones.\n\n6. Walk back upstairs to The Viewing Room. There is two bookcases in the southwestern corner of the room. Eva's Journal can be found on a middle shelf on the backside of the left bookcase.\n\n7. Obtain the reagents 3x Dark Runes and 5x Essence of Undeath and use the Inert Spetral Essence. Equip the crafted trinket 'Spectral Essence'.\n\n8. Obtain candles from doing objectives around Caer Darrow (outside Scholomance):\n8.1 Loot 'The Deed to Andorhal' from inside Andorhal Townhall at 43.35, 69.3., and give it to Magistrate Marduke at 70.5, 74.0.\n8.2 Loot 'Bucket of Fountain Water' from the candylit fountain at 68.9, 78.8., and give it to Joseph Dirte at 68.0, 74.8.\n8.3 Loot 'Trampled Doll' from the meatwagon in Darrowshire at 35.7, 83.5. (Eastern Plaguelands!), return to Caer Darrow and give it to Sammy at 69.15, 78.7.\n8.4 Loot 'The Road Ahead' from a wall inside old Corin's Crossing tavern  at 55.0, 64.0. (Eastern Plaguelands!), return to Caer Darrow and give it to Artist Renfray at 65.8, 75.4.\n8.5 Loot 'Undelivered Shipment of Smokes' from a wagon behind the fountain at King's Square in Stratholme, return to Caer Darrow and give it to Rory at 63.4, 75.5.\n\n9. Use Eva's Journal to begin the ritual at 69.7, 71.7., inside Caer Darrow keep/open world Scholomance.",
+			description = WITH_BLIZZARD_READDED_THE_ORIGINAL_VERSION_OF_SCHOLOMANCE_37045_DESCRIPTION,
 			groups = {
 				n(TREASURES, {
 					o(403532, {	-- Bucket of Fountain Water
-						description = "Located by the water fountain in Caer Darrow.",
+						description = LOCATED_BY_THE_WATER_FOUNTAIN_IN_CAER_DARROW_DESCRIPTION,
 						sourceQuest = 76250,	-- Spectral Essence
 						coord = { 68.8, 78.9, WESTERN_PLAGUELANDS },
 						timeline = { ADDED_10_1_5 },
 						groups = { i(206359) },	-- Caer Darrow Fountain Water
 					}),
 					o(403535, {	-- The Deed to Andorhal
-						description = "Located by the town hall in Andorhal, on a wall to the right of where Rattlegore spawns.",
+						description = LOCATED_BY_THE_TOWN_HALL_IN_ANDORHAL_ON_DESCRIPTION,
 						sourceQuest = 76250,	-- Spectral Essence
 						coord = { 43.6, 69.3, WESTERN_PLAGUELANDS },
 						timeline = { ADDED_10_1_5 },
@@ -35,7 +127,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					n(11936, {	-- Artist Renfray
 						-- #IF AFTER 10.1.5
 						provider = { "i", 13544 },	-- Spectral Essence
-						description = "Only visible if you have the Spectral Essence equipped.",
+						description = [[~L.ONLY_VISIBLE_IF_YOU_HAVE_THE_SPECTRAL_ESSENCE_DESCRIPTION]],
 						-- #ENDIF
 						coord = { 65.8, 75.4, WESTERN_PLAGUELANDS },
 						groups = {
@@ -47,7 +139,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					}),
 					n(11316, {	-- Joseph Dirte
 						provider = { "i" ,13544 },	-- Spectral Essence
-						description = "Only visible if you have the Spectral Essence equipped.",
+						description = [[~L.ONLY_VISIBLE_IF_YOU_HAVE_THE_SPECTRAL_ESSENCE_DESCRIPTION]],
 						coord = { 68.0, 74.8, WESTERN_PLAGUELANDS },
 						groups = {
 							i(206354, {	-- Stinky Candle
@@ -59,7 +151,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					n(11286, {	-- Magistrate Marduke
 						-- #IF AFTER 10.1.5
 						provider = { "i" ,13544 },	-- Spectral Essence
-						description = "Only visible if you have the Spectral Essence equipped.",
+						description = [[~L.ONLY_VISIBLE_IF_YOU_HAVE_THE_SPECTRAL_ESSENCE_DESCRIPTION]],
 						-- #ENDIF
 						coord = { 70.5, 74.0, WESTERN_PLAGUELANDS },
 						groups = {
@@ -72,7 +164,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					n(11285, {	-- Rory
 						-- #IF AFTER 10.1.5
 						provider = { "i" ,13544 },	-- Spectral Essence
-						description = "Only visible if you have the Spectral Essence equipped.",
+						description = [[~L.ONLY_VISIBLE_IF_YOU_HAVE_THE_SPECTRAL_ESSENCE_DESCRIPTION]],
 						-- #ENDIF
 						coord = { 63.4, 75.6, WESTERN_PLAGUELANDS },
 						groups = {
@@ -85,7 +177,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 					n(11283, {	-- Sammy
 						-- #IF AFTER 10.1.5
 						provider = { "i" ,13544 },	-- Spectral Essence
-						description = "Only visible if you have the Spectral Essence equipped.",
+						description = [[~L.ONLY_VISIBLE_IF_YOU_HAVE_THE_SPECTRAL_ESSENCE_DESCRIPTION]],
 						-- #ENDIF
 						coord = { 69.1, 78.7, WESTERN_PLAGUELANDS },
 						groups = {
@@ -123,7 +215,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 		-- #if AFTER 7.0.3.21570
 		n(ARTIFACTS, {
 			n(111122, {	-- Large Vile Slime
-				description = "Supposedly has a random spawn up to 30 hours, unpredictable due to phasing and server sharding, be prepared to wait.",
+				description = SUPPOSEDLY_HAS_A_RANDOM_SPAWN_UP_TO_HOURS_DESCRIPTION,
 				sourceQuest = 43684,	-- Notes Read [Retribution Paladin Hidden Artifact Appearance]
 				coord = { 69.0, 45.8, WESTERN_PLAGUELANDS },
 				timeline = { ADDED_7_0_3 },
@@ -133,7 +225,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				},
 			}),
 			i(139624, {	-- Shard of Darkness
-				description = "It first took 350 casts in the river (RNG, could be 10 casts, could be 10,000 casts)\n\nYou may fish anywhere along the river, as long as your location says \"Thondroril River\"\nYour fishing skill does not matter",
+				description = IT_FIRST_TOOK_CASTS_IN_THE_RIVER_RNG_DESCRIPTION,
 				sourceQuests = { 43685 },	-- Phylactery Used
 				timeline = { ADDED_7_0_3 },
 				classes = { PALADIN },
@@ -1947,7 +2039,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 							{ "i",  12900 },	-- Annals of Darrowshire
 							{ "o", 176150 },	-- Musty Tome
 						},
-						description = "The Musty Tome you are looking for has a faint X on its binding. If none of the books have this marking, you may have to interact with a few to despawn them.\n\nWARNING: The ghosts that spawn can be a pain.",
+						description = [[~L.THE_MUSTY_TOME_YOU_ARE_LOOKING_FOR_HAS_DESCRIPTION]],
 						coord = { 43.4, 69.7, WESTERN_PLAGUELANDS },
 					}),
 				},
@@ -2659,7 +2751,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 			}),
 			-- #if BEFORE 4.0.3
 			i(12843, {	-- Corruptor's Scourgestone / Inert Corruptor's Scourgestone
-				description = "Can drop from any Undead rare mob or boss in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_RARE_MOB_OR_DESCRIPTION]],
 				timeline = { DELETED_4_0_3 },
 			}),
 			-- #endif
@@ -2839,7 +2931,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 		-- #if BEFORE 4.0.3
 		n(TREASURES, {
 			o(176213, {	-- Blood of Heroes
-				description = "This item can be found sporatically on the ground in the Plaguelands.",
+				description = [[~L.THIS_ITEM_CAN_BE_FOUND_SPORATICALLY_ON_THE_DESCRIPTION]],
 				coords = {
 					-- Hearthglen
 					{ 54.9, 27.1, WESTERN_PLAGUELANDS },
@@ -2958,7 +3050,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 			n(11278, {	-- Magnus Frostwake
 				-- #if BEFORE CATA
 				cost = { { "i", 13544, 1 } },	-- Spectral Essence
-				description = "Only visible if you have the Spectral Essence equipped.",
+				description = [[~L.ONLY_VISIBLE_IF_YOU_HAVE_THE_SPECTRAL_ESSENCE_DESCRIPTION]],
 				-- #endif
 				coord = { 68.0, 77.6, WESTERN_PLAGUELANDS },
 				groups = {
@@ -2985,7 +3077,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 			}),
 			-- #if BEFORE 4.0.3
 			i(13354, {	-- Ectoplasmic Resonator
-				description = "These only drop from ghostly mobs in Western Plaguelands while you have Vitreous Focuser in your inventory.",
+				description = [[~L.THESE_ONLY_DROP_FROM_GHOSTLY_MOBS_IN_WESTERN_DESCRIPTION]],
 				timeline = { REMOVED_4_0_3 },
 				cost = { { "i", 13370, 1 } },	-- Vitreous Focuser
 			}),
@@ -3000,11 +3092,11 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				cr = 4494,	-- Scarlet Spellbinder
 			}),
 			i(12841, {	-- Invader's Scourgestone / Inert Invader's Scourgestone
-				description = "Can drop from any Undead mobs in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_MOBS_IN_THE_DESCRIPTION]],
 				timeline = { REMOVED_4_0_3 },
 			}),
 			i(12840, {	-- Minion's Scourgestone / Inert Minion's Scourgestone
-				description = "Can drop from weak Undead mobs in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_WEAK_UNDEAD_MOBS_IN_THE_DESCRIPTION]],
 				timeline = { REMOVED_4_0_3 },
 			}),
 			i(20768, {	-- Oozing Bag
@@ -3016,7 +3108,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				sym = {{"select","itemID", 20769}},	-- Disgusting Oozeling (PET!)
 			}),
 			i(13357, {	-- Osseous Agitator
-				description = "These only drop from skeletal mobs in Western Plaguelands while you have Vitreous Focuser in your inventory.",
+				description = [[~L.THESE_ONLY_DROP_FROM_SKELETAL_MOBS_IN_WESTERN_DESCRIPTION]],
 				timeline = { REMOVED_4_0_3 },
 				cost = { { "i", 13370, 1 } },	-- Vitreous Focuser
 			}),
@@ -3060,11 +3152,11 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 			}),
 			-- #if BEFORE 4.0.3
 			i(12811, {	-- Righteous Orb
-				description = "Can drop from any Scarlet Crusade member in Stratholme in addition to the Scarlet Oracle and the Crimson Elite in the Plaguelands.",
+				description = [[~L.CAN_DROP_FROM_ANY_SCARLET_CRUSADE_MEMBER_IN_DESCRIPTION]],
 				cr = 12128,	-- Crimson Elite
 			}),
 			i(13356, {	-- Somatic Intensifier
-				description = "These only drop from zombies in Western Plaguelands while you have Vitreous Focuser in your inventory.",
+				description = [[~L.THESE_ONLY_DROP_FROM_ZOMBIES_IN_WESTERN_PLAGUELANDS_DESCRIPTION]],
 				timeline = { REMOVED_4_0_3 },
 				cost = { { "i", 13370, 1 } },	-- Vitreous Focuser
 			}),

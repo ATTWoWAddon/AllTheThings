@@ -4,6 +4,80 @@
 -- CRIEVE NOTE: Don't touch this file without asking.
 -- Burden of Truth: Classic & TBC.
 
+-- Descriptions used by this file.
+local THIS_NODE_CAN_BE_GATHERED_BY_ANY_HERBALIST_DESCRIPTION = createLocalizationString({
+	readable = "This node can be gathered by any herbalist, but is expected to become restricted to Blo...",
+	constant = "THIS_NODE_CAN_BE_GATHERED_BY_ANY_HERBALIST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This node can be gathered by any herbalist, but is expected to become restricted to Blood-Elf only in a future expansion. Please let us know in the ATT Discord if this already have happened in given iterations of Classic.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任何草药师都可以采集此节点，但预计在未来的资料片中它将仅限血精灵采集。如果这在经典旧世的某些版本中已经发生，请在ATT的Discord中告知我们。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AUTOMATICALLY_OFFERED_TO_BLOOD_ELVES_DESCRIPTION = createLocalizationString({
+	readable = "This quest is automatically offered to Blood Elves upon reaching the specified level.",
+	constant = "THIS_QUEST_IS_AUTOMATICALLY_OFFERED_TO_BLOOD_ELVES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is automatically offered to Blood Elves upon reaching the specified level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "血精灵达到指定等级后会自动接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_B4E94_DESCRIPTION = createLocalizationString({
+	readable = "The pamphlet that starts this quest is sent to Blood Elves in their Mailbox upon reachi...",
+	constant = "THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_B4E94_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The pamphlet that starts this quest is sent to Blood Elves in their Mailbox upon reaching the specified level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "开启此任务的小册子会在血精灵达到指定等级时发送到其邮箱。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_SEEM_TO_ONLY_DROP_EASILY_FOR_058C0_DESCRIPTION = createLocalizationString({
+	readable = "This item seem to only drop easily for characters below level 14 within Sunstrider Isle...",
+	constant = "THIS_ITEM_SEEM_TO_ONLY_DROP_EASILY_FOR_058C0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item seem to only drop easily for characters below level 14 within Sunstrider Isle and Azuremyst Isle",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品似乎只有在等级低于14级的角色身上、在逐日岛和秘蓝岛才容易掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 	m(EVERSONG_WOODS, {
 		lore = "Eversong Woods is the starter zone for the Blood Elf race. It is a golden forest with typical high elf buildings. In the center of the map is a blighted strip known as the Dead Scar, a remnant from Arthas' battle against the High Elves. Quests involve learning about the blood elves' rich history, decadent lifestyle, and their struggles to keep the Dead Scar from growing.",
@@ -1089,7 +1163,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 				o(181166, {	-- Bloodthistle
 					timeline = { ADDED_2_0_5 },
 					-- #if ANYCLASSIC
-					description = "This node can be gathered by any herbalist, but is expected to become restricted to Blood-Elf only in a future expansion. Please let us know in the ATT Discord if this already have happened in given iterations of Classic.",
+					description = THIS_NODE_CAN_BE_GATHERED_BY_ANY_HERBALIST_DESCRIPTION,
 					-- #else
 					races = { BLOODELF },
 					-- #endif
@@ -1442,7 +1516,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(4, 4, 1),
 				}),
 				q(32668, {	-- Learn To Ride
-					description = "This quest is automatically offered to Blood Elves upon reaching the specified level.",
+					description = THIS_QUEST_IS_AUTOMATICALLY_OFFERED_TO_BLOOD_ELVES_DESCRIPTION,
 					qg = 16280,	-- Perascamin <Riding Trainer>
 					coord = { 61.2, 54.0, EVERSONG_WOODS },
 					timeline = { ADDED_5_2_0, REMOVED_10_1_5 },
@@ -1459,7 +1533,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(20, 20, 10),
 				}),
 				q(14081, {	-- Learn to Ride in the Eversong Woods
-					description = "The pamphlet that starts this quest is sent to Blood Elves in their Mailbox upon reaching the specified level.",
+					description = THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_B4E94_DESCRIPTION,
 					qs = 46882,	-- Riding Training Pamphlet (QS!)
 					timeline = { ADDED_3_3_0, REMOVED_5_2_0 },
 					races = { BLOODELF },
@@ -2237,7 +2311,7 @@ maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 			}),
 			n(ZONE_DROPS, sharedData({
 				-- #if AFTER 9.0.3
-				description = "This item seem to only drop easily for characters below level 14 within Sunstrider Isle and Azuremyst Isle",
+				description = THIS_ITEM_SEEM_TO_ONLY_DROP_EASILY_FOR_058C0_DESCRIPTION,
 				-- #endif
 				maps = {
 					AZUREMYST_ISLE,

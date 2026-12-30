@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CONTAINS_A_SMALL_AMOUNT_OF_GOLD_AND_SOME_DESCRIPTION = createLocalizationString({
+	readable = "Contains a small amount of gold and some green gems.",
+	constant = "CONTAINS_A_SMALL_AMOUNT_OF_GOLD_AND_SOME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains a small amount of gold and some green gems.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含少量金币和一些绿色品质宝石。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_WEARING_ASHVANE_GARB_TO_PICK_UP_DESCRIPTION = createLocalizationString({
+	readable = "Must be wearing Ashvane Garb to pick up and turn in the quest.",
+	constant = "MUST_BE_WEARING_ASHVANE_GARB_TO_PICK_UP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be wearing Ashvane Garb to pick up and turn in the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须穿着艾什凡服装才能接取并提交该任务。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_SCEPTER_OF_PRESCIENCE_IN_THE_BUILDING_DESCRIPTION = createLocalizationString({
+	readable = "Use the Scepter of Prescience in the building at 47.73 to get the snake disguise to pic...",
+	constant = "USE_THE_SCEPTER_OF_PRESCIENCE_IN_THE_BUILDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Scepter of Prescience in the building at 47.73 to get the snake disguise to pick up this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 47.73 处的建筑中使用先知权杖，获得蛇形伪装来接纳此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_IS_AVAILABLE_BEFORE_COMPLETING_ENDING_THE_DESCRIPTION = createLocalizationString({
+	readable = "This version is available before completing Ending the Madness.",
+	constant = "THIS_VERSION_IS_AVAILABLE_BEFORE_COMPLETING_ENDING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version is available before completing Ending the Madness.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本在完成“终结疯狂”之前可用。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_IS_AVAILABLE_AFTER_COMPLETING_ENDING_THE_DESCRIPTION = createLocalizationString({
+	readable = "This version is available after completing Ending the Madness.",
+	constant = "THIS_VERSION_IS_AVAILABLE_AFTER_COMPLETING_ENDING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version is available after completing Ending the Madness.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此版本在完成“终结疯狂”之后可用。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(ZANDALAR, VOLDUN, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -384,7 +476,7 @@ maproot(ZANDALAR, VOLDUN, {
 						cr = 128299,	-- Captain Gulnaku
 					}),
 					i(163633, {	-- Captain Gulnaku's Treasure
-						description = "Contains a small amount of gold and some green gems.",
+						description = CONTAINS_A_SMALL_AMOUNT_OF_GOLD_AND_SOME_DESCRIPTION,
 					}),
 				},
 			}),
@@ -468,7 +560,7 @@ maproot(ZANDALAR, VOLDUN, {
 				},
 			}),
 			q(49261, {	-- Crabby Crew Stew
-				description = "Must be wearing Ashvane Garb to pick up and turn in the quest.",
+				description = MUST_BE_WEARING_ASHVANE_GARB_TO_PICK_UP_DESCRIPTION,
 				provider = { "n", 128618 },	-- Dockmaster Herrington
 				coord = { 44.6, 88.2, VOLDUN },
 				-- races = HORDE_ONLY,	-- via #errors 20201105-14:19
@@ -755,7 +847,7 @@ maproot(ZANDALAR, VOLDUN, {
 				},
 			}),
 			q(50596, {	-- Exterminate the Vermin
-				description = "Use the Scepter of Prescience in the building at 47.73 to get the snake disguise to pick up this quest.",
+				description = USE_THE_SCEPTER_OF_PRESCIENCE_IN_THE_BUILDING_DESCRIPTION,
 				sourceQuests = { 50536 },	-- Magic Decoder Device (appears while on quest while friendly to sethrak)
 				provider = { "n", 134408 },	-- Foreman Jethek
 				coords = {
@@ -773,7 +865,7 @@ maproot(ZANDALAR, VOLDUN, {
 				},
 			}),
 			q(49040, {	-- Fond Farewells
-				description = "This version is available before completing Ending the Madness.",
+				description = THIS_VERSION_IS_AVAILABLE_BEFORE_COMPLETING_ENDING_THE_DESCRIPTION,
 				sourceQuests = { 48895 },	-- The Perfect Offering
 				provider = { "n", 127691 },	-- Jorak
 				coord = { 52.8, 89.2, VOLDUN },
@@ -781,7 +873,7 @@ maproot(ZANDALAR, VOLDUN, {
 				qi = 153016,	-- Sealed Scroll (PQI!)
 			}),
 			q(49731, {	-- Fond Farewells
-				description = "This version is available after completing Ending the Madness.",
+				description = THIS_VERSION_IS_AVAILABLE_AFTER_COMPLETING_ENDING_THE_DESCRIPTION,
 				sourceQuests = { 48996 },	-- Ending the Madness
 				provider = { "n", 128339 },	-- Jorak
 				coord = { 52.9, 89.1, VOLDUN },
@@ -828,7 +920,7 @@ maproot(ZANDALAR, VOLDUN, {
 				},
 			}),
 			q(49262, {	-- Gang Bustin'
-				description = "Must be wearing Ashvane Garb to pick up and turn in the quest.",
+				description = MUST_BE_WEARING_ASHVANE_GARB_TO_PICK_UP_DESCRIPTION,
 				provider = { "n", 128618 },	-- Dockmaster Herrington
 				coord = { 44.6, 88.2, VOLDUN },
 				-- races = HORDE_ONLY,	-- via #errors 20201105-14:19
@@ -933,7 +1025,7 @@ maproot(ZANDALAR, VOLDUN, {
 				races = HORDE_ONLY,
 			}),
 			q(56250, {	-- I Am the Trashmaster
-				description = "You need to get Trashmaster's Mantle from K.U.-J.0. boss in Mechagon for this quest.",
+				description = [[~L.YOU_NEED_TO_GET_TRASHMASTERS_MANTLE_FROM_K_DESCRIPTION]],
 				sourceQuest = 51145,	-- Curse of Jani
 				provider = { "n", 136559 },	-- Jani <Loa of Scavengers>
 				coord = { 36.2, 36.8, VOLDUN },
@@ -2789,7 +2881,7 @@ maproot(ZANDALAR, VOLDUN, {
 			}),
 			n(BONUS_OBJECTIVES, {
 				-- #if AFTER MID
-				description = "Housing Endeavors (e.g. the Tortollan Endeavor) can scale Kul Tiras and Zandalar up to the current level cap. While one is active, these Bonus Objectives can be completed again above level 50.",
+				description = [[~L.HOUSING_ENDEAVORS_E_G_THE_TORTOLLAN_ENDEAVOR_CAN_DESCRIPTION]],
 				-- #endif
 				groups = sharedData({
 					lockCriteria = { 1, "lvl", 50 },

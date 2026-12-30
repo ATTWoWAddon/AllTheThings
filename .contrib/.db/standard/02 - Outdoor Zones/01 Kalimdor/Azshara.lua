@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local NORMALLY_FOUND_CLOSE_TO_THESE_COORDS_AS_WELL_DESCRIPTION = createLocalizationString({
+	readable = "Normally found close to these coords, as well as in Everlook.",
+	constant = "NORMALLY_FOUND_CLOSE_TO_THESE_COORDS_AS_WELL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Normally found close to these coords, as well as in Everlook.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通常可以在这些坐标附近找到，也可以在永望镇找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_COMMONLY_BE_FOUND_ON_THE_BEACHES_OF_DESCRIPTION = createLocalizationString({
+	readable = "Can commonly be found on the beaches of Azshara.",
+	constant = "CAN_COMMONLY_BE_FOUND_ON_THE_BEACHES_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can commonly be found on the beaches of Azshara.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常见于艾萨拉的海滩上。",
+		-- TODO: tw = "",
+	},
+});
+local PUZZLE_ORDER_IS_ARCANE_FROST_FIRE_SHADOW_DESCRIPTION = createLocalizationString({
+	readable = "Puzzle order is Arcane, Frost, Fire, Shadow.",
+	constant = "PUZZLE_ORDER_IS_ARCANE_FROST_FIRE_SHADOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Puzzle order is Arcane, Frost, Fire, Shadow.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "谜题顺序为奥术、冰霜、火焰、暗影。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_AT_THE_COORDINATES_USUALLY_RESPAWNS_IN_TO_DESCRIPTION = createLocalizationString({
+	readable = "Spawns at the coordinates 62.7, 75.6. Usually respawns in 30 to 60 minutes after last k...",
+	constant = "SPAWNS_AT_THE_COORDINATES_USUALLY_RESPAWNS_IN_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns at the coordinates 62.7, 75.6. Usually respawns in 30 to 60 minutes after last killed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在坐标62.7、75.6处刷新。通常在上次被击杀后30到60分钟重生。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, AZSHARA, {
 	lore =
 		-- #if AFTER CATA
@@ -67,10 +141,10 @@ maproot(KALIMDOR, AZSHARA, {
 						{ 42.4, 76.8, AZSHARA },
 						{ 51.8, 74.8, AZSHARA },
 					},
-					description = "Normally found close to these coords, as well as in Everlook.",
+					description = NORMALLY_FOUND_CLOSE_TO_THESE_COORDS_AS_WELL_DESCRIPTION,
 				}),
 				pet(473, {	-- Turquoise Turtle (PET!)
-					description = "Can commonly be found on the beaches of Azshara.",
+					description = CAN_COMMONLY_BE_FOUND_ON_THE_BEACHES_OF_DESCRIPTION,
 				}),
 			},
 		}),
@@ -1375,7 +1449,7 @@ maproot(KALIMDOR, AZSHARA, {
 				races = HORDE_ONLY,
 			}),
 			q(44920, {	-- Order of Incantations
-				description = "Puzzle order is Arcane, Frost, Fire, Shadow.",
+				description = PUZZLE_ORDER_IS_ARCANE_FROST_FIRE_SHADOW_DESCRIPTION,
 				sourceQuest = 44915,	-- Professionally Good looking
 				qg = 115791,	-- Joanna
 				coord = { 25.0, 38.6, AZSHARA },
@@ -2414,7 +2488,7 @@ maproot(KALIMDOR, AZSHARA, {
 			}),
 			n(6651, {	-- Gatekeeper Rageroar
 				-- #if BEFORE CATA
-				description = "Killing him will reduce your Timbermaw reputation. (DON'T DO IT!)",
+				description = [[~L.KILLING_HIM_WILL_REDUCE_YOUR_TIMBERMAW_REPUTATION_DONT_DESCRIPTION]],
 				-- #endif
 				coords = {
 					-- #if AFTER CATA
@@ -2426,7 +2500,7 @@ maproot(KALIMDOR, AZSHARA, {
 			}),
 			n(6650, {	-- General Fangferror
 				-- #if AFTER CATA
-				description = "Spawns at the coordinates 62.7, 75.6. Usually respawns in 30 to 60 minutes after last killed.",
+				description = SPAWNS_AT_THE_COORDINATES_USUALLY_RESPAWNS_IN_TO_DESCRIPTION,
 				-- #endif
 				coords = {
 					-- #if AFTER CATA

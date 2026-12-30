@@ -2,6 +2,728 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_AVAILABLE_AFTER_UNLOCKING_PROTOFORM_SYNTHESIS_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Only available after unlocking Protoform Synthesis: Mount.",
+	constant = "ONLY_AVAILABLE_AFTER_UNLOCKING_PROTOFORM_SYNTHESIS_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available after unlocking Protoform Synthesis: Mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在解锁“原生体合成：坐骑”后可用。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_NASCENT_SERVITOR_UNTIL_YOU_HAVE_BUFFS_THEN_DESCRIPTION = createLocalizationString({
+	readable = "Kill Nascent Servitor(182368) until you have 5 buffs then you can open the door.",
+	constant = "KILL_NASCENT_SERVITOR_UNTIL_YOU_HAVE_BUFFS_THEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill Nascent Servitor(182368) until you have 5 buffs then you can open the door.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀初始仆从（182368），直到获得5个增益效果，然后就可以打开门。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_SOPRANIAN_UNDERSTANDING_AND_CHAPTER_DESCRIPTION = createLocalizationString({
+	readable = "Requires Sopranian Understanding and Chapter 6.",
+	constant = "REQUIRES_SOPRANIAN_UNDERSTANDING_AND_CHAPTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Sopranian Understanding and Chapter 6.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要“索普拉尼亚理解”和第6章。",
+		-- TODO: tw = "",
+	},
+});
+local TO_OPEN_IT_YOU_NEED_TO_PICK_UP_DESCRIPTION = createLocalizationString({
+	readable = "To open it you need to pick up a Jiro Hammer(189768). On top of the rock there is a rep...",
+	constant = "TO_OPEN_IT_YOU_NEED_TO_PICK_UP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To open it you need to pick up a Jiro Hammer(189768). On top of the rock there is a repair tool that you can use to trade with the nearby Jiros(Hiu Fi 185151) for a Jiro Hammer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要打开它，你需要拾取一把机若之锤（189768）。岩石顶部有一件修理工具，你可以用它和附近的机若（休·菲，185151）换取机若之锤。",
+		-- TODO: tw = "",
+	},
+});
+local JUMPING_PUZZLE_DESCRIPTION = createLocalizationString({
+	readable = "Jumping puzzle.",
+	constant = "JUMPING_PUZZLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jumping puzzle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳跃解谜。",
+		-- TODO: tw = "",
+	},
+});
+local THE_MOB_MAWSWORN_INQUISITOR_HAS_A_DROP_CHANCE_DESCRIPTION = createLocalizationString({
+	readable = "The mob Mawsworn Inquisitor has a 1-2% drop chance for the key.",
+	constant = "THE_MOB_MAWSWORN_INQUISITOR_HAS_A_DROP_CHANCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The mob Mawsworn Inquisitor has a 1-2% drop chance for the key.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "怪物渊誓审判官有1-2%的几率掉落钥匙。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_ALTONIAN_UNDERSTANDING_AND_CHAPTER_ACCESSIBLE_WITH_FLYI_DESCRIPTION = createLocalizationString({
+	readable = "Requires Altonian Understanding and Chapter 6. Accessible with flying or via the Quintu...",
+	constant = "REQUIRES_ALTONIAN_UNDERSTANDING_AND_CHAPTER_ACCESSIBLE_WITH_FLYI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Altonian Understanding and Chapter 6. Accessible with flying or via the Quintus Locus and dropping down.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要“阿尔托尼亚理解”和第6章。可飞行抵达，或经由昆图斯定位点跳下到达。",
+		-- TODO: tw = "",
+	},
+});
+local NEED_TO_HAVE_COMPLETED_DEALIC_UNDERSTANDING_AT_THERE_DESCRIPTION = createLocalizationString({
+	readable = "Need to have completed Dealic Understanding. At 34.5, 70.5 there is a Coreless Aurelid(...",
+	constant = "NEED_TO_HAVE_COMPLETED_DEALIC_UNDERSTANDING_AT_THERE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Need to have completed Dealic Understanding. At 34.5, 70.5 there is a Coreless Aurelid(185282), use Popopoc on it to get the chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成“迪亚利克理解”。在34.5, 70.5处有一只无核元水母（185282），对它使用波波克即可获得宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_FORGOTTEN_TRANSLOCATOR_NEARBY_TO_TELEPORT_UP_DESCRIPTION = createLocalizationString({
+	readable = "Use the Forgotten Translocator nearby to teleport up.",
+	constant = "USE_THE_FORGOTTEN_TRANSLOCATOR_NEARBY_TO_TELEPORT_UP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Forgotten Translocator nearby to teleport up.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用附近的被遗忘的传送器向上传送。",
+		-- TODO: tw = "",
+	},
+});
+local JUMPING_PUZZLE_ON_TOP_OF_THE_TREE_RING_DESCRIPTION = createLocalizationString({
+	readable = "Jumping Puzzle, on top of the tree ring.",
+	constant = "JUMPING_PUZZLE_ON_TOP_OF_THE_TREE_RING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jumping Puzzle, on top of the tree ring.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳跃解谜，位于树环顶部。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CHEST_ONLY_SPAWN_DURING_WQ_FROGIT_DESCRIPTION = createLocalizationString({
+	readable = "This chest only spawn during WQ Frog'it (65089).",
+	constant = "THIS_CHEST_ONLY_SPAWN_DURING_WQ_FROGIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This chest only spawn during WQ Frog'it (65089).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此宝箱只在世界任务“跳蛙”（65089）期间刷新。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_DESCRIPTION = createLocalizationString({
+	readable = "Requires Aealic Understanding and Chapter 6.",
+	constant = "REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Aealic Understanding and Chapter 6.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要“艾亚利克理解”和第6章。",
+		-- TODO: tw = "",
+	},
+});
+local GATHER_COSMIC_ENERGY_AND_GO_TO_INTERIOR_LOCUS_DESCRIPTION = createLocalizationString({
+	readable = "Gather 60 Cosmic energy and go to Interior Locus then use Arcae Locus. Take out Pocopoc...",
+	constant = "GATHER_COSMIC_ENERGY_AND_GO_TO_INTERIOR_LOCUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gather 60 Cosmic energy and go to Interior Locus then use Arcae Locus. Take out Pocopoc, activate & ride an orb until it reaches the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "收集60点宇宙能量，前往内部定位点，然后使用阿尔凯定位点。放出波波克，激活并骑乘一颗宝珠，直到它抵达宝藏处。",
+		-- TODO: tw = "",
+	},
+});
+local JUMPING_PUZZLE_START_ON_THE_TOP_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Jumping Puzzle, Start on the top of the nearby vault. On the big rock.",
+	constant = "JUMPING_PUZZLE_START_ON_THE_TOP_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jumping Puzzle, Start on the top of the nearby vault. On the big rock.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳跃解谜。从附近宝库顶部的大岩石上开始。",
+		-- TODO: tw = "",
+	},
+});
+local PET_ALL_THE_CREATURES_IN_THE_AREA_THE_DESCRIPTION = createLocalizationString({
+	readable = "Pet all the creatures in the area. The creature will sit down after being petted. The J...",
+	constant = "PET_ALL_THE_CREATURES_IN_THE_AREA_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pet all the creatures in the area. The creature will sit down after being petted. The Jiro will yell when you are done.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "抚摸区域内的所有生物。被抚摸后，这些生物会坐下。完成后机若会大喊。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_ARE_TABLETS_AROUND_THE_CAVE_THE_CORRECT_DESCRIPTION = createLocalizationString({
+	readable = "There are tablets around the Cave. The correct one is located in the back at 57.9 78.9.",
+	constant = "THERE_ARE_TABLETS_AROUND_THE_CAVE_THE_CORRECT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There are tablets around the Cave. The correct one is located in the back at 57.9 78.9.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "洞穴周围有多块石板。正确的那块位于深处的57.9 78.9处。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_CAVE_NEED_TO_COLLECT_5XLOST_OVOIDS_DESCRIPTION = createLocalizationString({
+	readable = "Inside the cave. Need to collect 5xLost Ovoids around Zereth Mortis.",
+	constant = "INSIDE_THE_CAVE_NEED_TO_COLLECT_5XLOST_OVOIDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the cave. Need to collect 5xLost Ovoids around Zereth Mortis.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在洞穴内。需要在扎雷殁提斯各处收集5个遗失的卵形物。",
+		-- TODO: tw = "",
+	},
+});
+local JUMP_FROM_THE_LEDGE_ABOVE_THE_FLIGHT_PATH_DESCRIPTION = createLocalizationString({
+	readable = "Jump from the ledge above the flight path to the rock.",
+	constant = "JUMP_FROM_THE_LEDGE_ABOVE_THE_FLIGHT_PATH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jump from the ledge above the flight path to the rock.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从飞行路线之上的岩架跳到那块岩石上。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_FLYING_TELEPORT_TO_GET_HERE_ON_DESCRIPTION = createLocalizationString({
+	readable = "You need flying/teleport to get here, on top of the pillar.",
+	constant = "YOU_NEED_FLYING_TELEPORT_TO_GET_HERE_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need flying/teleport to get here, on top of the pillar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要飞行或传送能力才能到达这里，位于柱子顶部。",
+		-- TODO: tw = "",
+	},
+});
+local JUMPING_PUZZLE_GO_AROUND_TO_GET_ON_TOP_DESCRIPTION = createLocalizationString({
+	readable = "Jumping Puzzle. Go around to get on top of the rock behind the treasure and jump down.",
+	constant = "JUMPING_PUZZLE_GO_AROUND_TO_GET_ON_TOP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jumping Puzzle. Go around to get on top of the rock behind the treasure and jump down.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳跃解谜。绕过去到宝藏后方的大岩石顶部，然后跳下。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_COSMIC_SYSTEM_TO_GET_TO_THE_DESCRIPTION = createLocalizationString({
+	readable = "Use the cosmic system to get to the top and use some form of glide/teleport/flying.",
+	constant = "USE_THE_COSMIC_SYSTEM_TO_GET_TO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the cosmic system to get to the top and use some form of glide/teleport/flying.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用宇宙能量系统到达顶部，然后使用某种滑翔、传送或飞行方式。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_INSIDE_THE_TERRESTRIAL_DESCRIPTION = createLocalizationString({
+	readable = "Requires Aealic Understanding and Chapter 6. Inside the Terrestrial Cache cave, on the...",
+	constant = "REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_INSIDE_THE_TERRESTRIAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Aealic Understanding and Chapter 6. Inside the Terrestrial Cache cave, on the side of the left wall after you enter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要“艾亚利克理解”和第6章。在大地宝库洞穴内，进入后位于左侧墙壁旁。",
+		-- TODO: tw = "",
+	},
+});
+local GATHER_COSMIC_ENERGY_AND_GO_TO_INTERIOR_LOCUS_6CE17_DESCRIPTION = createLocalizationString({
+	readable = "Gather 60 Cosmic energy and go to Interior Locus then use Repertory Locus.",
+	constant = "GATHER_COSMIC_ENERGY_AND_GO_TO_INTERIOR_LOCUS_6CE17_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gather 60 Cosmic energy and go to Interior Locus then use Repertory Locus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "收集60点宇宙能量，前往内部定位点，然后使用贮藏定位点。",
+		-- TODO: tw = "",
+	},
+});
+local SELECT_4TH_OPTION_RESTORE_GENESIS_POTENCIES_DESCRIPTION = createLocalizationString({
+	readable = "Select 4th option, 'Restore Genesis Potencies'.",
+	constant = "SELECT_4TH_OPTION_RESTORE_GENESIS_POTENCIES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Select 4th option, 'Restore Genesis Potencies'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "选择第4个选项“恢复创生潜能”。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_INSIDE_THE_BLOOMING_FOUNDRY_DURING_GLIMMERCANES_QUESTL_DESCRIPTION = createLocalizationString({
+	readable = "Available inside the Blooming Foundry (63.2, 73.1) during Glimmercanes Questline (Need...",
+	constant = "AVAILABLE_INSIDE_THE_BLOOMING_FOUNDRY_DURING_GLIMMERCANES_QUESTL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available inside the Blooming Foundry (63.2, 73.1) during Glimmercanes Questline (Need Sopranian Understanding). You need to collect 5 Pollen Cloud buffs (Green Clouds).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“闪光藤蔓”任务线期间可于绽放熔炉（63.2, 73.1）内获得（需要“索普拉尼亚理解”）。你需要收集5个花粉云增益效果（绿色云雾）。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_LEFT_OF_AN_DESCRIPTION = createLocalizationString({
+	readable = "Requires Aealic Understanding and Chapter 6. Left of an upwards stone ramp, in a small...",
+	constant = "REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_LEFT_OF_AN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Aealic Understanding and Chapter 6.\nLeft of an upwards stone ramp, in a small alcove.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要“艾亚利克理解”和第6章。\n在上行石坡道的左侧，一个小壁龛里。",
+		-- TODO: tw = "",
+	},
+});
+local JUMPING_PUZZLE_28FE5_DESCRIPTION = createLocalizationString({
+	readable = "Jumping Puzzle.",
+	constant = "JUMPING_PUZZLE_28FE5_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jumping Puzzle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳跃解谜。",
+		-- TODO: tw = "",
+	},
+});
+local JUMPING_PUZZLE_CLIMB_ON_TOP_OF_THE_SLUMBERING_DESCRIPTION = createLocalizationString({
+	readable = "Jumping Puzzle, climb on top of the slumbering vault in Haven.",
+	constant = "JUMPING_PUZZLE_CLIMB_ON_TOP_OF_THE_SLUMBERING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jumping Puzzle, climb on top of the slumbering vault in Haven.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳跃解谜，爬到避风港内沉睡宝库的顶部。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_ORB_AT_TO_THE_PUMP_DESCRIPTION = createLocalizationString({
+	readable = "Bring Orb at 59,4, 76,8 to the pump.",
+	constant = "BRING_ORB_AT_TO_THE_PUMP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring Orb at 59,4, 76,8 to the pump.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将位于59,4, 76,8处的宝珠带到水泵处。",
+		-- TODO: tw = "",
+	},
+});
+local THE_BROKEN_AUTOMA_NEXT_TO_CHEST_WILL_GIVE_DESCRIPTION = createLocalizationString({
+	readable = "The Broken Automa next to chest will give you sound cues, press the remaining 4 Broken...",
+	constant = "THE_BROKEN_AUTOMA_NEXT_TO_CHEST_WILL_GIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Broken Automa next to chest will give you sound cues, press the remaining 4 Broken Consoles in the correct order. With your back against the entrance:\nTOP RIGHT\nDOWN LEFT\nDOWN RIGHT\nTOP LEFT.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "宝箱旁损坏的自动体会给出声音提示，请按照正确的顺序按下剩余的4个损坏的控制台。背对入口时：\n右上\n左下\n右下\n左上。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_A_CAVE_NOW_YOU_NEED_TO_TOUCH_DESCRIPTION = createLocalizationString({
+	readable = "Inside a cave. Now you need to touch 6 glowing things on columns with symbols all over...",
+	constant = "INSIDE_A_CAVE_NOW_YOU_NEED_TO_TOUCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside a cave. Now you need to touch 6 glowing things on columns with symbols all over the island. Each action give buff. Need to stack 6 (touch same amount of pylons) times and then touch glowing thing. Coords:\n77.0, 58.9\n77.0, 60.3\n78.1, 53.3\n76.8, 46.6\n81.2, 50.4\n80.9, 56.2",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于一个洞穴内。现在你需要触碰岛上各处刻有符号的柱子上的6个发光物。每次操作都会获得增益效果。需要叠加6层（触碰相同数量的能量塔）后，再触碰发光物。坐标：\n77.0, 58.9\n77.0, 60.3\n78.1, 53.3\n76.8, 46.6\n81.2, 50.4\n80.9, 56.2",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_INSIDE_OF_NEXUS_OF_ACTUALIZATION_PUSH_ORB_DESCRIPTION = createLocalizationString({
+	readable = "Found inside of Nexus of Actualization. Push Orb in the room before",
+	constant = "FOUND_INSIDE_OF_NEXUS_OF_ACTUALIZATION_PUSH_ORB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found inside of Nexus of Actualization. Push Orb in the room before",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于具现枢纽内。推动前面房间中的宝珠",
+		-- TODO: tw = "",
+	},
+});
+local THERE_IS_FOUR_RUNES_THAT_NEEDS_TO_BE_DESCRIPTION = createLocalizationString({
+	readable = "There is four runes that needs to be activated to activate the teleporter.",
+	constant = "THERE_IS_FOUR_RUNES_THAT_NEEDS_TO_BE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There is four runes that needs to be activated to activate the teleporter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有四个符文需要激活，才能启动传送器。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_LOCK_IS_OUTSIDE_OF_THE_WARDS_NEXT_DESCRIPTION = createLocalizationString({
+	readable = "This lock is outside of the Wards, next to the console that opens the door.",
+	constant = "THIS_LOCK_IS_OUTSIDE_OF_THE_WARDS_NEXT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This lock is outside of the Wards, next to the console that opens the door.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这把锁位于结界之外，紧邻打开大门的控制台。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_IN_MULTIPLE_PLACES_DESCRIPTION = createLocalizationString({
+	readable = "Spawns in multiple places.",
+	constant = "SPAWNS_IN_MULTIPLE_PLACES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns in multiple places.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在多个地点刷新。",
+		-- TODO: tw = "",
+	},
+});
+local MULTIPLE_SPAWN_PLACES_USUALLY_ON_TOP_OF_AN_DESCRIPTION = createLocalizationString({
+	readable = "Multiple spawn places. Usually on top of an orb.",
+	constant = "MULTIPLE_SPAWN_PLACES_USUALLY_ON_TOP_OF_AN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Multiple spawn places. Usually on top of an orb.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "多个刷新地点。通常在一个宝珠上方。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_THIS_CHEST_MULTIPLE_TIMES_AND_KILL_DESCRIPTION = createLocalizationString({
+	readable = "Talk to this chest multiple times and kill add waves.",
+	constant = "TALK_TO_THIS_CHEST_MULTIPLE_TIMES_AND_KILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to this chest multiple times and kill add waves.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与该宝箱多次对话，并击杀小怪波次。",
+		-- TODO: tw = "",
+	},
+});
+local KEY_FRAGMENTS_DROP_IN_THE_AREA_FROM_MOBS_DESCRIPTION = createLocalizationString({
+	readable = "Key fragments drop in the area from mobs Sandworn Chest Key Fragment(190198)",
+	constant = "KEY_FRAGMENTS_DROP_IN_THE_AREA_FROM_MOBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Key fragments drop in the area from mobs Sandworn Chest Key Fragment(190198)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "钥匙碎片由该区域的怪物掉落：沙蚀宝箱钥匙碎片(190198)",
+		-- TODO: tw = "",
+	},
+});
+local NEEDS_A_PIECE_WITH_THE_ABILITY_TO_DISCOVER_DESCRIPTION = createLocalizationString({
+	readable = "Needs a piece with the ability to discover hidden caches equipped to see.",
+	constant = "NEEDS_A_PIECE_WITH_THE_ABILITY_TO_DISCOVER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Needs a piece with the ability to discover hidden caches equipped to see.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要装备一件能够发现隐藏储物箱的物品后才能看到。",
+		-- TODO: tw = "",
+	},
+});
+local USE_FIRIMS_SPARE_FORGE_TAP_TO_GAIN_15XEPHEMERA_DESCRIPTION = createLocalizationString({
+	readable = "Use Firim's Spare Forge-tap to gain 15xEphemera Strands(187728) to get Ephemera Orb(187...",
+	constant = "USE_FIRIMS_SPARE_FORGE_TAP_TO_GAIN_15XEPHEMERA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Firim's Spare Forge-tap to gain 15xEphemera Strands(187728) to get Ephemera Orb(187787), not guaranteed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用菲里姆的备用熔炉导通器获得15个瞬逝丝线(187728)，以获取瞬逝宝珠(187787)，并非必定获得。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, ZERETH_MORTIS, {
 	timeline = { ADDED_9_2_0 },
 	groups = {
@@ -16,7 +738,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				questID = 65477,
 			}),
 			o(375408, {	-- Architect's Reserve
-				description = "Only available after unlocking Protoform Synthesis: Mount.",
+				description = ONLY_AVAILABLE_AFTER_UNLOCKING_PROTOFORM_SYNTHESIS_MOUNT_DESCRIPTION,
 				coord = { 61.2, 37.2, ZERETH_MORTIS },
 				questID = 65520,
 				sourceQuest = 65427,	-- A New Architect
@@ -27,7 +749,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375496, {	-- Bushel of Progenitor Produce
-				description = "Kill Nascent Servitor(182368) until you have 5 buffs then you can open the door.",
+				description = KILL_NASCENT_SERVITOR_UNTIL_YOU_HAVE_BUFFS_THEN_DESCRIPTION,
 				coord = { 47.5, 95.2, ZERETH_MORTIS },
 				questID = 65573,
 				groups = {
@@ -38,18 +760,18 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375188, {	-- Camber Alcove Arrangement
-				description = "Requires Sopranian Understanding and Chapter 6.",
+				description = REQUIRES_SOPRANIAN_UNDERSTANDING_AND_CHAPTER_DESCRIPTION,
 				coord =	{ 47.68, 34.48, ZERETH_MORTIS },
 				questID = 65343,
 				sym = {{"select","objectID",375746}},	-- Protoform Schematic
 			}),
 			o(375382, {	-- Crushed Supply Crate
-				description = "To open it you need to pick up a Jiro Hammer(189768). On top of the rock there is a repair tool that you can use to trade with the nearby Jiros(Hiu Fi 185151) for a Jiro Hammer.",
+				description = TO_OPEN_IT_YOU_NEED_TO_PICK_UP_DESCRIPTION,
 				coord = { 56.8, 64.2, ZERETH_MORTIS },
 				questID = 65489,
 			}),
 			o(370140, {	-- Damaged Jiro Stash
-				description = "Jumping puzzle.",
+				description = JUMPING_PUZZLE_DESCRIPTION,
 				coord = { 38.2, 37.2, ZERETH_MORTIS },
 				questID = 64667,
 				groups = {
@@ -57,7 +779,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375354, {	-- Domination Cache
-				description = "The mob Mawsworn Inquisitor has a 1-2% drop chance for the key.",
+				description = THE_MOB_MAWSWORN_INQUISITOR_HAS_A_DROP_CHANCE_DESCRIPTION,
 				coord = { 60.0, 18.0, ZERETH_MORTIS },
 				questID = 65465,
 				cost = { { "i", 189704, 1 } },	-- 1x Dominance Key
@@ -67,7 +789,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375191, {	-- Dormant Alcove Arrangement
-				description = "Requires Altonian Understanding and Chapter 6. Accessible with flying or via the Quintus Locus and dropping down.",
+				description = REQUIRES_ALTONIAN_UNDERSTANDING_AND_CHAPTER_ACCESSIBLE_WITH_FLYI_DESCRIPTION,
 				coord = { 51.03, 32.48, ZERETH_MORTIS },
 				questID = 65346,
 				groups = sharedData({
@@ -114,7 +836,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				}),
 			}),
 			o(375413, {	-- Drowned Broker Supplies
-				description = "Need to have completed Dealic Understanding. At 34.5, 70.5 there is a Coreless Aurelid(185282), use Popopoc on it to get the chest.",
+				description = NEED_TO_HAVE_COMPLETED_DEALIC_UNDERSTANDING_AT_THERE_DESCRIPTION,
 				coord = { 34.8, 69.9, ZERETH_MORTIS },
 				questID = 65523,
 				groups = {
@@ -124,7 +846,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375376, {	-- Fallen Vault
-				description = "Use the Forgotten Translocator nearby to teleport up.",
+				description = USE_THE_FORGOTTEN_TRANSLOCATOR_NEARBY_TO_TELEPORT_UP_DESCRIPTION,
 				coord = { 51.6, 9.9, ZERETH_MORTIS },
 				questID = 65487,
 				groups = {
@@ -132,7 +854,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375405, {	-- Filched Artifact
-				description = "Jumping Puzzle, on top of the tree ring.",
+				description = JUMPING_PUZZLE_ON_TOP_OF_THE_TREE_RING_DESCRIPTION,
 				coord = { 49.8, 87.3, ZERETH_MORTIS },
 				questID = 65503,
 				groups = {
@@ -140,7 +862,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(373561, {	-- Forgotten Proto-Vault
-				description = "This chest only spawn during WQ Frog'it (65089).",
+				description = THIS_CHEST_ONLY_SPAWN_DURING_WQ_FROGIT_DESCRIPTION,
 				coord = { 67.0, 69.4, ZERETH_MORTIS },
 				questID = 65178,
 				groups = {
@@ -148,12 +870,12 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375192, {	-- Fulgore Alcove Arrangement
-				description = "Requires Aealic Understanding and Chapter 6.",
+				description = REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_DESCRIPTION,
 				coord =	{ 47.85, 30.38, ZERETH_MORTIS },
 				questID = 65347,
 				groups = {
 					o(375902, {	-- Torn Ethereal Drape
-						description = "Gather 60 Cosmic energy and go to Interior Locus then use Arcae Locus. Take out Pocopoc, activate & ride an orb until it reaches the treasure.",
+						description = GATHER_COSMIC_ENERGY_AND_GO_TO_INTERIOR_LOCUS_DESCRIPTION,
 						coord = { 46.7, 39.3, 2029 },	-- Gravid Repose
 						questID = 65643,
 						sourceQuest = 65347,	-- Fulgore Alcove Arrangement
@@ -168,12 +890,12 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375369, {	-- Gnawed Valise
-				description = "Jumping Puzzle, Start on the top of the nearby vault. On the big rock.",
+				description = JUMPING_PUZZLE_START_ON_THE_TOP_OF_THE_DESCRIPTION,
 				coord = { 39.0, 73.2, ZERETH_MORTIS },
 				questID = 65480,
 			}),
 			o(375484, {	-- Grateful Boon
-				description = "Pet all the creatures in the area. The creature will sit down after being petted. The Jiro will yell when you are done.",
+				description = PET_ALL_THE_CREATURES_IN_THE_AREA_THE_DESCRIPTION,
 				coord = { 37.2, 78.2, ZERETH_MORTIS },
 				questID = 65545,
 				groups = {
@@ -181,7 +903,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(373543, {	-- Library Vault
-				description = "There are tablets around the Cave. The correct one is located in the back at 57.9 78.9.",
+				description = THERE_ARE_TABLETS_AROUND_THE_CAVE_THE_CORRECT_DESCRIPTION,
 				coord = { 58.9, 77.0, ZERETH_MORTIS },
 				questID = 65173,
 				groups = {
@@ -193,7 +915,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				questID = 65441,
 			}),
 			o(375411, {	-- Mistaken Ovoid
-				description = "Inside the cave. Need to collect 5xLost Ovoids around Zereth Mortis.",
+				description = INSIDE_THE_CAVE_NEED_TO_COLLECT_5XLOST_OVOIDS_DESCRIPTION,
 				coord = { 53.6, 72.2, ZERETH_MORTIS },
 				questID = 65522,
 				cost = { { "i", 190239, 5 } },	-- 5x Lost Ovoid
@@ -202,7 +924,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375422, {	-- Overgrown Protofruit
-				description = "Jump from the ledge above the flight path to the rock.",
+				description = JUMP_FROM_THE_LEDGE_ABOVE_THE_FLIGHT_PATH_DESCRIPTION,
 				coord = { 35.2, 44.1, ZERETH_MORTIS },
 				questID = 65536,
 				groups = {
@@ -217,7 +939,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375481, {	-- Pilfered Curio
-				description = "You need flying/teleport to get here, on top of the pillar.",
+				description = YOU_NEED_FLYING_TELEPORT_TO_GET_HERE_ON_DESCRIPTION,
 				coord = { 60.8, 42.9, ZERETH_MORTIS },
 				questID = 65542,
 				groups = {
@@ -227,7 +949,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375485, {	-- Protoflora Harvester
-				description = "Jumping Puzzle. Go around to get on top of the rock behind the treasure and jump down.",
+				description = JUMPING_PUZZLE_GO_AROUND_TO_GET_ON_TOP_DESCRIPTION,
 				coord = { 52.8, 71.4, ZERETH_MORTIS },
 				questID = 65546,
 				groups = {
@@ -235,7 +957,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375478, {	-- Protomineral Extractor
-				description = "Use the cosmic system to get to the top and use some form of glide/teleport/flying.",
+				description = USE_THE_COSMIC_SYSTEM_TO_GET_TO_THE_DESCRIPTION,
 				coord = { 46.6, 31.0, ZERETH_MORTIS },
 				questID = 65540,
 				groups = {
@@ -243,12 +965,12 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375189, {	-- Repertory Alcove Arrangement
-				description = "Requires Aealic Understanding and Chapter 6. Inside the Terrestrial Cache cave, on the side of the left wall after you enter.",
+				description = REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_INSIDE_THE_TERRESTRIAL_DESCRIPTION,
 				coord =	{ 49.62, 30.92, ZERETH_MORTIS },
 				questID = 65344,
 				groups = {
 					n(185261, {	-- Requisites Originator
-						description = "Gather 60 Cosmic energy and go to Interior Locus then use Repertory Locus.",
+						description = GATHER_COSMIC_ENERGY_AND_GO_TO_INTERIOR_LOCUS_6CE17_DESCRIPTION,
 						sourceQuests = { 65344 },	-- Repertory Alcove Arrangement
 						crs = {
 							184329,	-- Locus Shift (Gravid Repose)
@@ -259,14 +981,14 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						isWeekly = true,
 						groups = {
 							i(189179, {	-- Unalloyed Bronze Ingot
-								description = "Select 4th option, 'Restore Genesis Potencies'.",
+								description = SELECT_4TH_OPTION_RESTORE_GENESIS_POTENCIES_DESCRIPTION,
 							}),
 						},
 					}),
 				},
 			}),
 			o(375493, {	-- Ripened Protopear
-				description = "Available inside the Blooming Foundry (63.2, 73.1) during Glimmercanes Questline (Need Sopranian Understanding). You need to collect 5 Pollen Cloud buffs (Green Clouds).",
+				description = AVAILABLE_INSIDE_THE_BLOOMING_FOUNDRY_DURING_GLIMMERCANES_QUESTL_DESCRIPTION,
 				coord = { 65.4, 47.1, 2027 },
 				questID = 65566,
 				groups = {
@@ -276,7 +998,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375190, {	-- Rondure Alcove Arrangement
-				description = "Requires Aealic Understanding and Chapter 6.\nLeft of an upwards stone ramp, in a small alcove.",
+				description = REQUIRES_AEALIC_UNDERSTANDING_AND_CHAPTER_LEFT_OF_AN_DESCRIPTION,
 				coord =	{ 50.46, 27.61, ZERETH_MORTIS },
 				questID = 65345,
 				sym = {{"select","objectID",375270}},	-- Protoform Schematic
@@ -291,12 +1013,12 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375281, {	-- Stolen Relic
-				description = "Jumping Puzzle.",
+				description = JUMPING_PUZZLE_28FE5_DESCRIPTION,
 				coord = { 37.9, 65.2, ZERETH_MORTIS },
 				questID = 65447,
 			}),
 			o(375483, {	-- Stolen Scroll
-				description = "Jumping Puzzle, climb on top of the slumbering vault in Haven.",
+				description = JUMPING_PUZZLE_CLIMB_ON_TOP_OF_THE_SLUMBERING_DESCRIPTION,
 				coord = { 34.0, 67.6, ZERETH_MORTIS },
 				questID = 65543,
 				groups = {
@@ -305,7 +1027,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(369757, {	-- Submerged Chest
-				description = "Bring Orb at 59,4, 76,8 to the pump.",
+				description = BRING_ORB_AT_TO_THE_PUMP_DESCRIPTION,
 				coord = { 58.8, 73.1, ZERETH_MORTIS },
 				questID = 64545,
 				groups = {
@@ -316,7 +1038,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(374976, {	-- Symphonic Vault
-				description = "The Broken Automa next to chest will give you sound cues, press the remaining 4 Broken Consoles in the correct order. With your back against the entrance:\nTOP RIGHT\nDOWN LEFT\nDOWN RIGHT\nTOP LEFT.",
+				description = THE_BROKEN_AUTOMA_NEXT_TO_CHEST_WILL_GIVE_DESCRIPTION,
 				coord = { 52.7, 63.0, ZERETH_MORTIS },
 				questID = 65270,
 				groups = {
@@ -324,7 +1046,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375492, {	-- Syntactic Vault
-				description = "Inside a cave. Now you need to touch 6 glowing things on columns with symbols all over the island. Each action give buff. Need to stack 6 (touch same amount of pylons) times and then touch glowing thing. Coords:\n77.0, 58.9\n77.0, 60.3\n78.1, 53.3\n76.8, 46.6\n81.2, 50.4\n80.9, 56.2",
+				description = INSIDE_A_CAVE_NOW_YOU_NEED_TO_TOUCH_DESCRIPTION,
 				coords = {
 					{ 77.5, 58.2, ZERETH_MORTIS },
 					{ 77.0, 58.9, ZERETH_MORTIS },
@@ -340,7 +1062,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(373548, {	-- Template Archive
-				description = "Found inside of Nexus of Actualization. Push Orb in the room before",
+				description = FOUND_INSIDE_OF_NEXUS_OF_ACTUALIZATION_PUSH_ORB_DESCRIPTION,
 				coord = { 51.6, 86.6, ZERETH_MORTIS },
 				questID = 65175,
 				groups = {
@@ -350,7 +1072,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375495, {	-- Undulating Foliage
-				description = "There is four runes that needs to be activated to activate the teleporter.",
+				description = THERE_IS_FOUR_RUNES_THAT_NEEDS_TO_BE_DESCRIPTION,
 				coord = { 52.0, 80.0, ZERETH_MORTIS },
 				questID = 65572,
 				groups = {
@@ -367,7 +1089,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						questID = 65591,
 					}),
 					n(185393, {	-- Teleporter Lock
-						description = "This lock is outside of the Wards, next to the console that opens the door.",
+						description = THIS_LOCK_IS_OUTSIDE_OF_THE_WARDS_NEXT_DESCRIPTION,
 						coord = { 50.0, 76.2, ZERETH_MORTIS },
 						questID = 65592,
 					}),
@@ -406,7 +1128,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375974, {	-- Crystallized Echo of the First Song
-				description = "Spawns in multiple places.",
+				description = SPAWNS_IN_MULTIPLE_PLACES_DESCRIPTION,
 				coords = {
 					{ 77.5, 59.0, ZERETH_MORTIS },
 					{ 77.4, 45.4, ZERETH_MORTIS },
@@ -515,7 +1237,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375915, {	-- Glimmer of Serenity
-				description = "Multiple spawn places. Usually on top of an orb.",
+				description = MULTIPLE_SPAWN_PLACES_USUALLY_ON_TOP_OF_AN_DESCRIPTION,
 				coords = {
 					{ 50.0, 11.0, ZERETH_MORTIS },
 					{ 46.9, 11.2, ZERETH_MORTIS },
@@ -600,7 +1322,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375403, {	-- Pulp-Covered Relic
-				description = "Talk to this chest multiple times and kill add waves.",
+				description = TALK_TO_THIS_CHEST_MULTIPLE_TIMES_AND_KILL_DESCRIPTION,
 				crs = {
 					185502,	-- Pulp-Covered Relic
 					185265,	-- Pulp-Covered Relic
@@ -619,7 +1341,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(375404, {	-- Sandworn Chest
-				description = "Key fragments drop in the area from mobs Sandworn Chest Key Fragment(190198)",
+				description = KEY_FRAGMENTS_DROP_IN_THE_AREA_FROM_MOBS_DESCRIPTION,
 				coords = {
 					{ 60.0, 25.8, ZERETH_MORTIS },
 					{ 60.9, 37.9, ZERETH_MORTIS },
@@ -642,7 +1364,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 				},
 			}),
 			o(376041, {	-- Shrouded Cypher Cache
-				description = "Needs a piece with the ability to discover hidden caches equipped to see.",
+				description = NEEDS_A_PIECE_WITH_THE_ABILITY_TO_DISCOVER_DESCRIPTION,
 				coords = {
 					{ 34.1, 70.5, ZERETH_MORTIS },
 					{ 36.3, 48.1, ZERETH_MORTIS },
@@ -680,7 +1402,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 		})),
 		n(TREASURES, sharedData({ isWeekly = true }, {
 			o(373568, {	-- Locked Provis Cache
-				description = "Use Firim's Spare Forge-tap to gain 15xEphemera Strands(187728) to get Ephemera Orb(187787), not guaranteed.",
+				description = USE_FIRIMS_SPARE_FORGE_TAP_TO_GAIN_15XEPHEMERA_DESCRIPTION,
 				coord = { 42.0, 51.9, ZERETH_MORTIS },
 				questID = 65183,
 				cost = { { "i", 188231, 1 } },	-- 1x Provis Cache Key

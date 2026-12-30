@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AVAILABLE_WHILE_LORD_GODFREY_IS_AT_YOUR_SIDE_DESCRIPTION = createLocalizationString({
+	readable = "Available while Lord Godfrey is at your side. Once you complete On Her Majesty's Secret...",
+	constant = "AVAILABLE_WHILE_LORD_GODFREY_IS_AT_YOUR_SIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available while Lord Godfrey is at your side. Once you complete |cFFFFD700On Her Majesty's Secret Service|r, this quest becomes unobtainable.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在戈弗雷勋爵与你同行时可接取。一旦完成|cFFFFD700为女王陛下效劳|r，此任务将变得无法接取。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_WHILE_LORD_GODFREY_IS_AT_YOUR_SIDE_CFC75_DESCRIPTION = createLocalizationString({
+	readable = "Available while Lord Godfrey is at your side. Once you complete On Her Majesty's Secret...",
+	constant = "AVAILABLE_WHILE_LORD_GODFREY_IS_AT_YOUR_SIDE_CFC75_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available while Lord Godfrey is at your side. Once you complete |cFFFFD700On Her Majesty's Secret Service|r, this quest becomes unobtainable.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在戈弗雷勋爵与你同行时可接取。一旦完成|cFFFFD700为女王陛下效劳|r，此任务将变得无法接取。|r",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_UPSTAIRS_AT_THE_GIVEN_COORDINATES_HORDE_PLAYERS_DESCRIPTION = createLocalizationString({
+	readable = "Found upstairs at the given coordinates. Horde players who have started questing in the...",
+	constant = "FOUND_UPSTAIRS_AT_THE_GIVEN_COORDINATES_HORDE_PLAYERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found upstairs at the given coordinates.\n\nHorde players who have started questing in the zone should complete the main storyline to prevent phasing issues.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在所示坐标处的楼上可以找到。\n\n已经开始在该区域做任务的部落玩家应完成主线任务线，以避免位面问题。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_THE_BASEMENT_OF_FENRIS_KEEP_DESCRIPTION = createLocalizationString({
+	readable = "Found in the basement of Fenris Keep.",
+	constant = "FOUND_IN_THE_BASEMENT_OF_FENRIS_KEEP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in the basement of Fenris Keep.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于芬里斯要塞的地下室。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 	lore = "Silverpine Forest is a vast ancient wood that runs along Lordaeron's rugged western coast. The land ranges from fairly flat to hilly, and is nestled among even taller mountains. The forest is eerily silent save for the occasional unnatural howling echoing among the trees. Mossy overhangs shiver in the cold breeze, and the trees are all sickly or dying. Dilapidated farmsteads and abandoned mines dot the land, home now to the darker denizens of the woods.\n\nThis woodland is haunted and wild, characterized by its tall, silver-barked pines towering over grassy knolls. The Alliance once protected Silverpine Forest when it was verdant and lively. Now the place is shrouded in ghostly mists. Forsaken control the northern forest. What remains of the human population retains control of the southern forest, but they are desperate and their forces thinly stretched. Dalaran sends frequent expeditions into Silverpine to defend these people and study the undead plague and worgen curse — a mysterious affliction that causes its victims to transform into bloodthirsty, lycanthropic worgen when the moon rises.",
 	icon = 236830,
@@ -570,7 +644,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				},
 			}),
 			q(27575, {	-- From the Belly of the Beast
-				description = "Available while Lord Godfrey is at your side. Once you complete |cFFFFD700On Her Majesty's Secret Service|r, this quest becomes unobtainable.",
+				description = AVAILABLE_WHILE_LORD_GODFREY_IS_AT_YOUR_SIDE_DESCRIPTION,
 				sourceQuest = 27574,	-- I Never Forget a Face
 				altQuests = { 27594 },	-- On Her Majesty's Secret Service
 				qg = 45878,	-- Lord Godfrey
@@ -659,7 +733,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				},
 			}),
 			q(27574, {	-- I Never Forget a Face
-				description = "Available while Lord Godfrey is at your side. Once you complete |cFFFFD700On Her Majesty's Secret Service|r, this quest becomes unobtainable.|r",
+				description = AVAILABLE_WHILE_LORD_GODFREY_IS_AT_YOUR_SIDE_CFC75_DESCRIPTION,
 				altQuests = { 27594 },	-- On Her Majesty's Secret Service
 				qs = 61505,	-- Partially Digested Head (QS!)
 				timeline = { ADDED_4_0_3 },
@@ -1182,7 +1256,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 							{ "n", 1773 },	-- Rot Hide Mystic
 							{ "n", 1772 },	-- Rot Hide Gladerunner
 						},
-						description = "You must kill Rot Hide Mystics and Rot Hide Gladerunners until Nightlash spawns.",
+						description = [[~L.YOU_MUST_KILL_ROT_HIDE_MYSTICS_AND_ROT_DESCRIPTION]],
 						coord = { 45.8, 20.4, SILVERPINE_FOREST },
 						cr = 1983,	-- Nightlash
 					}),
@@ -1445,7 +1519,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 						cost = {{ "i", 3164, 6 }},	-- 6x Discolored Worg Heart
 					}),
 					i(4597, {	-- Recipe: Discolored Healing Potion (RECIPE!)
-						description = "This item can be sold on the Neutral Auction House to Alliance Alchemists for a... nominal fee.\n\nOnly naturally accessible to Horde Alchemists.",
+						description = [[~L.THIS_ITEM_CAN_BE_SOLD_ON_THE_NEUTRAL_33BE3_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1464,7 +1538,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			-- #if AFTER CATA
 			n(1920, {	-- Ambermill Spellscribe [CATA+] / Dalaran Spellscribe
 				coord = { 63.5, 58.3, SILVERPINE_FOREST },
-				description = "Found upstairs at the given coordinates.\n\nHorde players who have started questing in the zone should complete the main storyline to prevent phasing issues.",
+				description = FOUND_UPSTAIRS_AT_THE_GIVEN_COORDINATES_HORDE_PLAYERS_DESCRIPTION,
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },	-- ATT Discord 05.09.2023
 				races = HORDE_ONLY,
 				groups = {
@@ -1506,16 +1580,16 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				groups = {
 					-- #if BEFORE 4.0.3
 					i(8491, {	-- Black Tabby Cat (PET!)
-						description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_56377_DESCRIPTION]],
 						timeline = { ADDED_1_11_1 },
 					}),
 					-- #endif
 					i(4437, {	-- Channeler's Staff
-						description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_56377_DESCRIPTION]],
 						timeline = { REMOVED_4_0_3 },
 					}),
 					i(4436, {	-- Jewel-encrusted Sash
-						description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_56377_DESCRIPTION]],
 						timeline = { REMOVED_4_0_3 },
 					}),
 				},
@@ -1632,7 +1706,7 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 				coord = { 66.2, 25.0, SILVERPINE_FOREST },
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },	-- ATT Discord 05.09.2023
 				-- #if AFTER 10.1.7
-				description = "Found in the basement of Fenris Keep.",
+				description = FOUND_IN_THE_BASEMENT_OF_FENRIS_KEEP_DESCRIPTION,
 				-- #endif
 				groups = {
 					i(4445, {	-- Flesh Carver
@@ -1843,14 +1917,14 @@ maproot(EASTERN_KINGDOMS, SILVERPINE_FOREST, {
 			-- This was moved to Hillsbrad Foothills!
 			i(4767, {	-- Coppercloth Gloves
 				-- #if BEFORE 4.0.3
-				description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+				description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_56377_DESCRIPTION]],
 				-- #endif
 				timeline = { REMOVED_4_0_3, ADDED_10_1_7 },	-- ATT Discord 09.09.2023
 				cr = 3578,	-- Dalaran Miner
 			}),
 			-- #endif
 			i(5110, {	-- Dalaran Wizard's Robe
-				description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",
+				description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_6B844_DESCRIPTION]],
 				crs = {
 					-- #if BEFORE 4.0.3
 					2120,	-- Archmage Ataeric

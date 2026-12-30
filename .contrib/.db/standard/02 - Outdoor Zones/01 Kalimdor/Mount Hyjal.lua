@@ -2,6 +2,404 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_THE_REGROWTH_PHASE_OF_MOUNT_HYJAL_DESCRIPTION = createLocalizationString({
+	readable = "Requires the regrowth phase of Mount Hyjal.",
+	constant = "REQUIRES_THE_REGROWTH_PHASE_OF_MOUNT_HYJAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires the regrowth phase of Mount Hyjal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要海加尔山处于恢复阶段。",
+		-- TODO: tw = "",
+	},
+});
+local THE_DAILY_QUEST_VIGILANCE_ON_WINGS_IS_OFFERED_DESCRIPTION = createLocalizationString({
+	readable = "The daily quest 'Vigilance on Wings' is offered in Firelands Hatchery after completing...",
+	constant = "THE_DAILY_QUEST_VIGILANCE_ON_WINGS_IS_OFFERED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The daily quest 'Vigilance on Wings' is offered in Firelands Hatchery after completing the initial quests as part of the questline in Shrine of Aviana.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成艾维娜圣殿任务线中的初始任务后，可在火源孵化场接到每日任务“展翅警戒”。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_EITHER_THE_BLUE_OR_GOLD_MINI_JOUSTER_DESCRIPTION = createLocalizationString({
+	readable = "Contains either the Blue or Gold Mini Jouster, whichever was not picked during the ques...",
+	constant = "CONTAINS_EITHER_THE_BLUE_OR_GOLD_MINI_JOUSTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains either the Blue or Gold Mini Jouster, whichever was not picked during the quest Vigilance on Wings.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "内含蓝色迷你长枪手或金色迷你长枪手之一，即你在任务“展翅警戒”中未选择的那一个。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_FOUND_AT_THE_GIVEN_COORDS_AND_AS_DESCRIPTION = createLocalizationString({
+	readable = "Only found at the given coords, and as secondary pet.",
+	constant = "ONLY_FOUND_AT_THE_GIVEN_COORDS_AND_AS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only found at the given coords, and as secondary pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在指定坐标处出现，且作为次要宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_IN_AREAS_WHERE_THE_TWILIGHT_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in areas where the Twilight Hammer have set up camp in Mount Hyjal, as wel...",
+	constant = "CAN_BE_FOUND_IN_AREAS_WHERE_THE_TWILIGHT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in areas where the Twilight Hammer have set up camp in Mount Hyjal, as well as common secondary pet to other critters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在海加尔山暮光之锤扎营的区域找到，也常作为其他小动物的次要宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_MOSTLY_AROUND_NORDRASSIL_IN_MOUNT_HYJAL_AS_DESCRIPTION = createLocalizationString({
+	readable = "Found mostly around Nordrassil in Mount Hyjal, as well as Teldrassil.",
+	constant = "FOUND_MOSTLY_AROUND_NORDRASSIL_IN_MOUNT_HYJAL_AS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found mostly around Nordrassil in Mount Hyjal, as well as Teldrassil.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "主要分布在海加尔山诺达希尔周围，以及泰达希尔。",
+		-- TODO: tw = "",
+	},
+});
+local COMMON_AROUND_FIERY_AND_DRY_AREAS_OF_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Common around fiery and dry areas of Mount Hyjal, as well as around Searing Gorge, Blas...",
+	constant = "COMMON_AROUND_FIERY_AND_DRY_AREAS_OF_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Common around fiery and dry areas of Mount Hyjal, as well as around Searing Gorge, Blasted Lands and Burning Steppes",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常见于海加尔山的炎热干燥区域，以及灼热峡谷、诅咒之地和燃烧平原一带。",
+		-- TODO: tw = "",
+	},
+});
+local COMMON_AROUND_FIERY_AND_DRY_AREAS_OF_MOUNT_57A73_DESCRIPTION = createLocalizationString({
+	readable = "Common around fiery and dry areas of Mount Hyjal.",
+	constant = "COMMON_AROUND_FIERY_AND_DRY_AREAS_OF_MOUNT_57A73_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Common around fiery and dry areas of Mount Hyjal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常见于海加尔山的炎热干燥区域。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_IN_THE_HYJAL_BARROW_DENS_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in the Hyjal Barrow Dens.",
+	constant = "CAN_BE_FOUND_IN_THE_HYJAL_BARROW_DENS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in the Hyjal Barrow Dens.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在海加尔古墓群中找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_AROUND_THE_NORDRASSIL_POND_DESCRIPTION = createLocalizationString({
+	readable = "Can be found around the Nordrassil pond.",
+	constant = "CAN_BE_FOUND_AROUND_THE_NORDRASSIL_POND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found around the Nordrassil pond.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在诺达希尔的池塘周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_AROUND_THE_NORDRASSIL_POND_AS_DESCRIPTION = createLocalizationString({
+	readable = "Can be found around the Nordrassil pond, as well as in Moonglade and Un'Goro Crater.",
+	constant = "CAN_BE_FOUND_AROUND_THE_NORDRASSIL_POND_AS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found around the Nordrassil pond, as well as in Moonglade and Un'Goro Crater.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在诺达希尔的池塘周围找到，也可在月光林地和安戈洛环形山找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_IN_AREAS_WHERE_THE_TWILIGHT_7BDAD_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in areas where the Twilight Hammer have set up camp.",
+	constant = "CAN_BE_FOUND_IN_AREAS_WHERE_THE_TWILIGHT_7BDAD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in areas where the Twilight Hammer have set up camp.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在暮光之锤扎营的区域找到。",
+		-- TODO: tw = "",
+	},
+});
+local ACTIVATE_IN_ORDER_FIRE_EARTH_AIR_AND_WATER_DESCRIPTION = createLocalizationString({
+	readable = "Activate in order 1. Fire, 2. Earth, 3. Air and 4. Water.",
+	constant = "ACTIVATE_IN_ORDER_FIRE_EARTH_AIR_AND_WATER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Activate in order 1. Fire, 2. Earth, 3. Air and 4. Water.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "按以下顺序激活：1. 火，2. 大地，3. 空气，4. 水。",
+		-- TODO: tw = "",
+	},
+});
+local BEFORE_USING_TOTEM_OF_LOGOSH_TO_TURN_IN_DESCRIPTION = createLocalizationString({
+	readable = "Before using Totem of Lo'Gosh to turn in the quest, get back to the camp and stand next...",
+	constant = "BEFORE_USING_TOTEM_OF_LOGOSH_TO_TURN_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Before using Totem of Lo'Gosh to turn in the quest, get back to the camp and stand next to Takrik Ragehowl. Summon Spirit of Lo'Gosh, turn in your quest and without going anywhere pick up Into the Maw! from Takrik Ragehowl and then pick up Into the Maw! from Spirit of Lo'Gosh (in this order). Congratulations, you got two quests for the price of one!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在使用洛戈什图腾交任务之前，先回到营地并站在塔克里克·怒嚎身旁。召唤洛戈什之魂，交还任务，然后哪儿也别去，先从塔克里克·怒嚎处接取“深入巨口！”，再从洛戈什之魂处接取“深入巨口！”（按此顺序）。恭喜，你花一份力气拿到了两个任务！",
+		-- TODO: tw = "",
+	},
+});
+local BEFORE_USING_TOTEM_OF_GOLDRINN_TO_TURN_IN_DESCRIPTION = createLocalizationString({
+	readable = "Before using Totem of Goldrinn to turn in the quest, get back to the camp and stand nex...",
+	constant = "BEFORE_USING_TOTEM_OF_GOLDRINN_TO_TURN_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Before using Totem of Goldrinn to turn in the quest, get back to the camp and stand next to Ian Duran. Summon Goldrinn, turn in your quest and without going anywhere pick up Into the Maw! from Ian Duran and then pick up Into the Maw! from Goldrinn (in this order). Congratulations, you got two quests for the price of one!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在使用戈德林图腾交任务之前，先回到营地并站在伊恩·杜兰身旁。召唤戈德林，交还任务，然后哪儿也别去，先从伊恩·杜兰处接取“深入巨口！”，再从戈德林处接取“深入巨口！”（按此顺序）。恭喜，你花一份力气拿到了两个任务！",
+		-- TODO: tw = "",
+	},
+});
+local IF_THE_NPC_IS_NOT_VISIBLE_AND_MAGNI_DESCRIPTION = createLocalizationString({
+	readable = "If the NPC is not visible and Magni is there instead, you will need to complete the que...",
+	constant = "IF_THE_NPC_IS_NOT_VISIBLE_AND_MAGNI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If the NPC is not visible and Magni is there instead, you will need to complete the quest 'Do It the Azerite Way' [55521] to restore the proper phasing to pick up this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果看不到该非玩家角色，那里反而是麦格尼，则需要完成任务“以艾泽里特的方式”（55521）来恢复正确的位面阶段，才能接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local TO_GET_THIS_QUEST_DO_NOT_ACCEPT_ANOTHER_DESCRIPTION = createLocalizationString({
+	readable = "To get this quest DO NOT accept another version from Subjugated Inferno Lord after \"A N...",
+	constant = "TO_GET_THIS_QUEST_DO_NOT_ACCEPT_ANOTHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To get this quest DO NOT accept another version from Subjugated Inferno Lord after \"A New Master\", instead head back to Tyrus Blackhorn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要接到此任务，在完成“新主人”后不要接受被奴役的地狱领主给出的另一个版本，而应返回提鲁斯·黑角处。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_ALSO_NEED_THE_BREADCRUMB_QUEST_AVIANAS_DESCRIPTION = createLocalizationString({
+	readable = "If you also need the breadcrumb quest 'Aviana's Legacy', this quest must be completed w...",
+	constant = "IF_YOU_ALSO_NEED_THE_BREADCRUMB_QUEST_AVIANAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you also need the breadcrumb quest 'Aviana's Legacy', this quest must be completed without accepting any quests in Shrine of Aviana prior to turning in 'Return from the Firelands'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你还需要前置引导任务“艾维娜的遗产”，则必须在交还“自火源之界归来”之前不接取艾维娜圣殿中的任何任务，才能完成此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_SPIRIT_BEAST_IS_A_RARE_TAMABLE_CAT_DESCRIPTION = createLocalizationString({
+	readable = "This spirit beast is a rare tamable cat with a unique silver spectral skin. It is one o...",
+	constant = "THIS_SPIRIT_BEAST_IS_A_RARE_TAMABLE_CAT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This spirit beast is a rare tamable cat with a unique silver spectral skin. It is one of the \"challenge\" tames added in 4.2: Spirit Claw will one-shot players wearing armor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此灵魂兽是一只稀有可驯服的猫科动物，拥有独特的银色幽灵外观。它是4.2版本新增的“挑战”驯服目标之一：灵魂之爪会一击击败穿着护甲的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_SPIRIT_BEAST_IS_A_RARE_TAMABLE_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "This spirit beast is a rare tamable spawn with a unique spectral owl model. It is one o...",
+	constant = "THIS_SPIRIT_BEAST_IS_A_RARE_TAMABLE_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This spirit beast is a rare tamable spawn with a unique spectral owl model. It is one of the \"challenge\" tames added in 4.2: the challenge is that he flies very high, so you will need to creatively find ways to aggro and tame without taking lethal fall damage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此灵魂兽是稀有的可驯服生物，拥有独特的幽灵猫头鹰模型。它是4.2版本新增的“挑战”驯服目标之一：挑战在于它飞得非常高，你需要巧妙地设法吸引其仇恨并驯服它，同时避免受到致命的坠落伤害。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_SPIRIT_BEAST_IS_A_RARE_TAMABLE_CAT_00600_DESCRIPTION = createLocalizationString({
+	readable = "This spirit beast is a rare tamable cat with a unique blue/white striped skin. It is on...",
+	constant = "THIS_SPIRIT_BEAST_IS_A_RARE_TAMABLE_CAT_00600_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This spirit beast is a rare tamable cat with a unique blue/white striped skin. It is one of the \"challenge\" tames added in 4.2: Spirit Claw will one-shot players wearing armor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此灵魂兽是一只稀有可驯服的猫科动物，拥有独特的蓝白条纹外观。它是4.2版本新增的“挑战”驯服目标之一：灵魂之爪会一击击败穿着护甲的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_TURTLE_IS_A_RARE_TAMABLE_SPAWN_WITH_DESCRIPTION = createLocalizationString({
+	readable = "This turtle is a rare tamable spawn with a unique fiery shell.",
+	constant = "THIS_TURTLE_IS_A_RARE_TAMABLE_SPAWN_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This turtle is a rare tamable spawn with a unique fiery shell.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只乌龟是稀有的可驯服生物，拥有独特的火焰龟壳。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, MOUNT_HYJAL, {
 	lore = "Mount Hyjal is the zone most players quest in when starting Cataclysm zones. Between Ragnaros attacking Hyjal with the help of the Twilight Cultists and Malfurion Stormrage back from the Emerald Dream, this zone is filled with familiar faces and epic quests from the start. The scenery alternates between lush forests and scorched earth, as the player attempts to heal the land and regrow the forests.",
 	icon = 409547,
@@ -9,7 +407,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(5483, {	-- Bounce
-				description = "Requires the regrowth phase of Mount Hyjal.",
+				description = REQUIRES_THE_REGROWTH_PHASE_OF_MOUNT_HYJAL_DESCRIPTION,
 			}),
 			ach(4870, {	-- Coming Down the Mountain
 				-- #if AFTER 7.3.5
@@ -33,10 +431,10 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 			}),
 			ach(4863),	-- Explore Hyjal
 			ach(5860, {		-- The 'Unbeatable?' Pterodactyl: BEATEN.
-				description = "The daily quest 'Vigilance on Wings' is offered in Firelands Hatchery after completing the initial quests as part of the questline in Shrine of Aviana.",
+				description = THE_DAILY_QUEST_VIGILANCE_ON_WINGS_IS_OFFERED_DESCRIPTION,
 				groups = {
 					i(69838, {		-- Chirping Box (Blue / Gold Mini Jouster - whichever wasn't picked during !Vigilance on Wings)
-						description = "Contains either the Blue or Gold Mini Jouster, whichever was not picked during the quest Vigilance on Wings.",
+						description = CONTAINS_EITHER_THE_BLUE_OR_GOLD_MINI_JOUSTER_DESCRIPTION,
 						groups = {
 							i(65661),	-- Blue Mini Jouster (PET!)
 							i(65662),	-- Gold Mini Jouster (PET!)
@@ -54,7 +452,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 			}},
 			groups = {
 				pet(540, {	-- Carrion Rat (PET!)
-					description = "Only found at the given coords, and as secondary pet.",
+					description = ONLY_FOUND_AT_THE_GIVEN_COORDS_AND_AS_DESCRIPTION,
 					coords = {
 						{ 79.1, 49.3, MOUNT_HYJAL },	-- Seat of the Chosen
 						{ 55.0, 86.0, MOUNT_HYJAL },	-- Ascendant's Rise, west of.
@@ -62,7 +460,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 					},
 				}),
 				pet(755, {	-- Death's Head Cockroach (PET!)
-					description = "Can be found in areas where the Twilight Hammer have set up camp in Mount Hyjal, as well as common secondary pet to other critters.",
+					description = CAN_BE_FOUND_IN_AREAS_WHERE_THE_TWILIGHT_DESCRIPTION,
 					coords = {
 						{ 57.0, 68.75, MOUNT_HYJAL },	-- Ascendant's Rise, north of
 						{ 58.4, 80.8, MOUNT_HYJAL },	-- Ascendant's Rise, south
@@ -72,7 +470,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 					},
 				}),
 				pet(479, {	-- Elfin Rabbit (PET!)
-					description = "Found mostly around Nordrassil in Mount Hyjal, as well as Teldrassil.",
+					description = FOUND_MOSTLY_AROUND_NORDRASSIL_IN_MOUNT_HYJAL_AS_DESCRIPTION,
 					coords = {
 						{ 40.7, 43.55, MOUNT_HYJAL },	-- Shrine of Aviana
 						{ 50.0, 20.0, MOUNT_HYJAL },	-- Ruins of Lar'donir
@@ -81,31 +479,31 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 					},
 				}),
 				pet(415, {	-- Fire Beetle (PET!)
-					description = "Common around fiery and dry areas of Mount Hyjal, as well as around Searing Gorge, Blasted Lands and Burning Steppes",
+					description = COMMON_AROUND_FIERY_AND_DRY_AREAS_OF_MOUNT_DESCRIPTION,
 					coords = {
 						{ 60.0, 70.0, MOUNT_HYJAL },	-- Fiery Mount Hyjal
 					},
 				}),
 				pet(541, {	-- Fire-Proof Roach (PET!)
-					description = "Common around fiery and dry areas of Mount Hyjal.",
+					description = COMMON_AROUND_FIERY_AND_DRY_AREAS_OF_MOUNT_57A73_DESCRIPTION,
 					coords = {
 						{ 60.0, 70.0, MOUNT_HYJAL },	-- Fiery Mount Hyjal
 					},
 				}),
 				pet(539, {	-- Grotto Vole (PET!)
-					description = "Can be found in the Hyjal Barrow Dens.",
+					description = CAN_BE_FOUND_IN_THE_HYJAL_BARROW_DENS_DESCRIPTION,
 					coords = {
 						{ 52.5, 17.3, MOUNT_HYJAL },	-- Hyjal Barrow Dens entrance.
 					},
 				}),
 				pet(547, {	-- Nordrassil Wisp (PET!)
-					description = "Can be found around the Nordrassil pond.",
+					description = CAN_BE_FOUND_AROUND_THE_NORDRASSIL_POND_DESCRIPTION,
 					coords = {
 						{ 60.55, 26.35, MOUNT_HYJAL },	-- Nordrassil
 					},
 				}),
 				pet(503, {	-- Silky Moth (PET!)
-					description = "Can be found around the Nordrassil pond, as well as in Moonglade and Un'Goro Crater.",
+					description = CAN_BE_FOUND_AROUND_THE_NORDRASSIL_POND_AS_DESCRIPTION,
 					coords = {
 						{ 62.7, 28.6, MOUNT_HYJAL },	-- Nordrassil south
 						{ 58.7, 21.25, MOUNT_HYJAL },	-- Nordrassil west
@@ -113,7 +511,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 					},
 				}),
 				pet(469, {	-- Twilight Beetle (PET!)
-					description = "Can be found in areas where the Twilight Hammer have set up camp.",
+					description = CAN_BE_FOUND_IN_AREAS_WHERE_THE_TWILIGHT_7BDAD_DESCRIPTION,
 					coords = {
 						{ 58.4, 80.8, MOUNT_HYJAL },	-- Ascendant's Rise
 						{ 57.0, 68.75, MOUNT_HYJAL },	-- Ascendant's Rise, north of
@@ -171,7 +569,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 					i(22739),	-- Tome of Polymorph: Turtle (CI!)
 				}),
 				i(68050, {	-- Shatterscale Mightfish
-					description = "Can be caught by fishing in lava using a special lure.",
+					description = [[~L.CAN_BE_CAUGHT_BY_FISHING_IN_LAVA_USING_DESCRIPTION]],
 					provider = { "i", 68049 },	-- Heat-Treated Spinning Lure
 					coord = { 52.4, 77.0, MOUNT_HYJAL },	-- The Throne of Flame
 				}),
@@ -639,7 +1037,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 				},
 			}),
 			q(25303, {	-- Elementary!
-				description = "Activate in order 1. Fire, 2. Earth, 3. Air and 4. Water.",
+				description = ACTIVATE_IN_ORDER_FIRE_EARTH_AIR_AND_WATER_DESCRIPTION,
 				sourceQuest = 25301,	-- Mastering Puppets
 				provider = { "o", 202712 },	-- The Twilight Apocrypha
 				coord = { 25.8, 41.6, MOUNT_HYJAL },
@@ -1106,7 +1504,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 				},
 			}),
 			q(25355, {	-- Lightning in a Bottle
-				description = "Before using Totem of Lo'Gosh to turn in the quest, get back to the camp and stand next to Takrik Ragehowl. Summon Spirit of Lo'Gosh, turn in your quest and without going anywhere pick up Into the Maw! from Takrik Ragehowl and then pick up Into the Maw! from Spirit of Lo'Gosh (in this order). Congratulations, you got two quests for the price of one!",
+				description = BEFORE_USING_TOTEM_OF_LOGOSH_TO_TURN_IN_DESCRIPTION,
 				sourceQuest = 25277,	-- Cleaning House
 				qg = 39432,	-- Takrik Ragehowl
 				coord = { 28.22, 29.74, MOUNT_HYJAL },
@@ -1122,7 +1520,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 				},
 			}),
 			q(25353, {	-- Lightning in a Bottle
-				description = "Before using Totem of Goldrinn to turn in the quest, get back to the camp and stand next to Ian Duran. Summon Goldrinn, turn in your quest and without going anywhere pick up Into the Maw! from Ian Duran and then pick up Into the Maw! from Goldrinn (in this order). Congratulations, you got two quests for the price of one!",
+				description = BEFORE_USING_TOTEM_OF_GOLDRINN_TO_TURN_IN_DESCRIPTION,
 				sourceQuest = 25278,	-- Cleaning House
 				qg = 39433,	-- Ian Duran
 				coord = { 28.22, 29.74, MOUNT_HYJAL },
@@ -1284,7 +1682,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 			}),
 			q(25317, {	-- Protect the World Tree
 				-- #if AFTER BFA
-				description = "If the NPC is not visible and Magni is there instead, you will need to complete the quest 'Do It the Azerite Way' [55521] to restore the proper phasing to pick up this quest.",
+				description = IF_THE_NPC_IS_NOT_VISIBLE_AND_MAGNI_DESCRIPTION,
 				-- #endif
 				sourceQuest = 25316,	-- As Hyjal Burns
 				qg = 40289,	-- Ysera
@@ -1768,7 +2166,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 				},
 			}),
 			q(25443, {	-- The Name Never Spoken
-				description = "To get this quest DO NOT accept another version from Subjugated Inferno Lord after \"A New Master\", instead head back to Tyrus Blackhorn.",
+				description = TO_GET_THIS_QUEST_DO_NOT_ACCEPT_ANOTHER_DESCRIPTION,
 				sourceQuest = 25411,	-- A New Master
 				altQuests = { 25412 },	-- The Name Never Spoken
 				qg = 39933,	-- Tyrus Blackhorn
@@ -2081,7 +2479,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 				},
 			}),
 			q(25985, {	-- Wings Over Mount Hyjal
-				description = "If you also need the breadcrumb quest 'Aviana's Legacy', this quest must be completed without accepting any quests in Shrine of Aviana prior to turning in 'Return from the Firelands'.",
+				description = IF_YOU_ALSO_NEED_THE_BREADCRUMB_QUEST_AVIANAS_DESCRIPTION,
 				qg = 40833,	-- Tiala Whitemane
 				coord = { 63.25, 21.50, MOUNT_HYJAL },
 				isBreadcrumb = true,
@@ -2123,7 +2521,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 					{ 39.2, 54.8, MOUNT_HYJAL },
 					{ 41.2, 54.0, MOUNT_HYJAL },
 				},
-				description = "This spirit beast is a rare tamable cat with a unique silver spectral skin. It is one of the \"challenge\" tames added in 4.2: Spirit Claw will one-shot players wearing armor.",
+				description = THIS_SPIRIT_BEAST_IS_A_RARE_TAMABLE_CAT_DESCRIPTION,
 				timeline = { ADDED_4_2_0 },
 			})),
 			applyclassicphase(CATA_PHASE_RAGE_OF_THE_FIRELANDS, n(54320, {	-- Ban'thalos
@@ -2134,7 +2532,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 					{ 25.8, 61.2, MOUNT_HYJAL },
 					{ 26.2, 62.8, MOUNT_HYJAL },
 				},
-				description = "This spirit beast is a rare tamable spawn with a unique spectral owl model. It is one of the \"challenge\" tames added in 4.2: the challenge is that he flies very high, so you will need to creatively find ways to aggro and tame without taking lethal fall damage.",
+				description = THIS_SPIRIT_BEAST_IS_A_RARE_TAMABLE_SPAWN_DESCRIPTION,
 				timeline = { ADDED_4_2_0 },
 			})),
 			n(50057, {	-- Blazewing
@@ -2157,7 +2555,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 					{ 39.2, 54.8, MOUNT_HYJAL },
 					{ 41.2, 54.0, MOUNT_HYJAL },
 				},
-				description = "This spirit beast is a rare tamable cat with a unique blue/white striped skin. It is one of the \"challenge\" tames added in 4.2: Spirit Claw will one-shot players wearing armor.",
+				description = THIS_SPIRIT_BEAST_IS_A_RARE_TAMABLE_CAT_00600_DESCRIPTION,
 				timeline = { ADDED_4_2_0 },
 			})),
 			n(50053, {	-- Thartuk the Exile
@@ -2188,7 +2586,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 					{ 53.8, 82.0, MOUNT_HYJAL },
 					{ 52.2, 83.2, MOUNT_HYJAL },
 				},
-				description = "This turtle is a rare tamable spawn with a unique fiery shell.",
+				description = THIS_TURTLE_IS_A_RARE_TAMABLE_SPAWN_WITH_DESCRIPTION,
 			}),
 		}),
 		n(VENDORS, {
@@ -2212,7 +2610,7 @@ maproot(KALIMDOR, MOUNT_HYJAL, {
 						i(62380),	-- Wilderness Legguards
 						i(62382),	-- Waywatcher's Boots
 						i(62367, {	-- Arcanum of Hyjal
-							description = "This version is only visible on the vendor when you aren't at the required reputation to purchase it yet on your current character.",
+							description = [[~L.THIS_VERSION_IS_ONLY_VISIBLE_ON_THE_VENDOR_DESCRIPTION]],
 							timeline = { REMOVED_5_0_4 },
 							filterID = CONSUMABLES,
 						}),

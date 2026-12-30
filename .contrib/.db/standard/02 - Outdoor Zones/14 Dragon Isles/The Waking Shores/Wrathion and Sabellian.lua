@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local RESTORE_OBSIDIAN_KEYS_TO_SABELLIAN_DESCRIPTION = createLocalizationString({
+	readable = "Restore 20 Obsidian Keys to Sabellian.",
+	constant = "RESTORE_OBSIDIAN_KEYS_TO_SABELLIAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Restore 20 Obsidian Keys to Sabellian.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "向萨贝里安归还20把黑曜石钥匙。",
+		-- TODO: tw = "",
+	},
+});
+local RESTORE_OBSIDIAN_KEYS_TO_IGYS_THE_BELIEVER_DESCRIPTION = createLocalizationString({
+	readable = "Restore 10 Obsidian Keys to Igys the Believer.",
+	constant = "RESTORE_OBSIDIAN_KEYS_TO_IGYS_THE_BELIEVER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Restore 10 Obsidian Keys to Igys the Believer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "向信徒伊吉斯归还10把黑曜石钥匙。",
+		-- TODO: tw = "",
+	},
+});
+local RESTORE_OBSIDIAN_KEYS_TO_WRATHION_UNDERGROUND_DESCRIPTION = createLocalizationString({
+	readable = "Restore 20 Obsidian Keys to Wrathion. Underground",
+	constant = "RESTORE_OBSIDIAN_KEYS_TO_WRATHION_UNDERGROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Restore 20 Obsidian Keys to Wrathion. Underground",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "向拉希奥归还20把黑曜石钥匙。位于地下。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_ONLY_BE_BOUGHT_IF_YOU_LOOTED_THE_DESCRIPTION = createLocalizationString({
+	readable = "Can only be bought if you looted the Worldbreaker Membership once from the Twilight Cac...",
+	constant = "CAN_ONLY_BE_BOUGHT_IF_YOU_LOOTED_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can only be bought if you looted the Worldbreaker Membership once from the Twilight Cache before.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有之前从暮光宝箱中拾取过一次灭世者会员资格后，才能购买。",
+		-- TODO: tw = "",
+	},
+});
+local LEAVING_THE_AREA_WILL_DELETE_THIS_ITEM_DESCRIPTION = createLocalizationString({
+	readable = "Leaving the area will delete this Item!",
+	constant = "LEAVING_THE_AREA_WILL_DELETE_THIS_ITEM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Leaving the area will delete this Item!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "离开该区域将会删除此物品！",
+		-- TODO: tw = "",
+	},
+});
+local NOTE_ENSURE_YOU_HAVE_THE_CORRECT_AMOUNT_FOR_DESCRIPTION = createLocalizationString({
+	readable = "NOTE: Ensure you have the correct amount for the specific event you're looking to trigg...",
+	constant = "NOTE_ENSURE_YOU_HAVE_THE_CORRECT_AMOUNT_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "NOTE: Ensure you have the correct amount for the specific event you're looking to trigger, and hand them in all at once. Otherwise, sharding can cause your progress to disappear!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "注意：请确保你拥有触发特定事件所需的正确数量，并一次性全部提交。否则，位面分流可能会导致你的进度消失！",
+		-- TODO: tw = "",
+	},
+});
+
 local ADAMANT_SCALES = 193214;
 local AWAKENED_EARTH = 190316;
 local AWAKENED_FIRE = 190321;
@@ -923,7 +1033,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					isDaily = true,
 				}),
 				n(190985, {	-- Death's Shadow
-					description = "Restore 20 Obsidian Keys to Sabellian.",
+					description = RESTORE_OBSIDIAN_KEYS_TO_SABELLIAN_DESCRIPTION,
 					coord = { 31.8, 54.4, THE_WAKING_SHORES },
 					questID = 73074,
 					isDaily = true,
@@ -931,7 +1041,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					groups = { i(200159) },	-- Blaze Ring
 				}),
 				n(187306, {	-- Morchok <Harbinger of Twilight>
-					description = "Restore 10 Obsidian Keys to Igys the Believer.",
+					description = RESTORE_OBSIDIAN_KEYS_TO_IGYS_THE_BELIEVER_DESCRIPTION,
 					coord = { 32.2, 51.9, THE_WAKING_SHORES },
 					questID = 74067,
 					isDaily = true,
@@ -954,7 +1064,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					},
 				}),
 				n(189822, {	-- Shas'ith
-					description = "Restore 20 Obsidian Keys to Wrathion. Underground",
+					description = RESTORE_OBSIDIAN_KEYS_TO_WRATHION_UNDERGROUND_DESCRIPTION,
 					coord = { 24.5, 57.8, THE_WAKING_SHORES },
 					questID = 74077,
 					isDaily = true,
@@ -999,7 +1109,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 							cost = { { "i", 202173, 1000 } },	-- 1000x Magmote
 						}),
 						i(199215, {	-- Worldbreaker Membership
-							description = "Can only be bought if you looted the Worldbreaker Membership once from the Twilight Cache before.",
+							description = CAN_ONLY_BE_BOUGHT_IF_YOU_LOOTED_THE_DESCRIPTION,
 							cost = { { "i", 202173, 20 } },	-- 20x Magmote
 							groups = { title(469, { collectible = false }) },	-- <Name> the Worldbreaker
 						}),
@@ -1337,14 +1447,14 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					},
 				}),
 				i(191255, {	-- Greater Obsidian Key
-					description = "Leaving the area will delete this Item!",
+					description = LEAVING_THE_AREA_WILL_DELETE_THIS_ITEM_DESCRIPTION,
 					cost = {
 						{ "i", 191251, 30 },	-- 30x Key Fragment
 						{ "i", 193201, 3 },	-- 3x Key Framing
 					},
 				}),
 				i(191264, {	-- Restored Obsidian Key
-					description = "NOTE: Ensure you have the correct amount for the specific event you're looking to trigger, and hand them in all at once. Otherwise, sharding can cause your progress to disappear!",
+					description = NOTE_ENSURE_YOU_HAVE_THE_CORRECT_AMOUNT_FOR_DESCRIPTION,
 					cost = {
 						{ "i", 191251, 30 },	-- 30x Key Fragment
 						{ "i", 193201, 3 },	-- 3x Key Framing

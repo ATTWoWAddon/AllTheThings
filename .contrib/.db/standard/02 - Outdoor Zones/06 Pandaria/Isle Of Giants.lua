@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_BONES_CAN_BE_GATHERED_AND_TURNED_INTO_DESCRIPTION = createLocalizationString({
+	readable = "These bones can be gathered and turned into Ku'ma on the Isle of Giants.",
+	constant = "THESE_BONES_CAN_BE_GATHERED_AND_TURNED_INTO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These bones can be gathered and turned into Ku'ma on the Isle of Giants.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些骨头可以采集，并在巨兽岛上交给库玛。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(PANDARIA, {
 	applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, m(ISLE_OF_GIANTS, {
 		lore = "The Isle of Giants is an island that has been lost in time, home to primal devilsaurs, direhorns, and skyscreamers raised by the Zandalar tribe on the isle since the loss of Zandalar.",
@@ -29,11 +49,11 @@ maproot(PANDARIA, {
 					},
 					groups = {
 						i(94158, {	-- Big Bag of Zandalari Supplies
-							description = "Can contain all sorts of crafting reagents, gems, and BOE epics normally found on rares in Pandaria.",
+							description = [[~L.CAN_CONTAIN_ALL_SORTS_OF_CRAFTING_REAGENTS_GEMS_DESCRIPTION]],
 							sym = {{"select","itemID",87218},{"groupfill"}},	-- Big Bag of Arms
 						}),
 						i(94159, {	-- Small Bag of Zandalari Supplies
-							description = "Can contain all sorts of herbs, ore, and cloth.",
+							description = [[~L.CAN_CONTAIN_ALL_SORTS_OF_HERBS_ORE_AND_DESCRIPTION]],
 						}),
 						i(94225),	-- Stolen Celestial Insignia
 						i(94227),	-- Stolen Golden Lotus Insignia
@@ -102,7 +122,7 @@ maproot(PANDARIA, {
 					crs = { 69983 },	-- Primal Direhorn
 				}),
 				i(94288, {	-- Giant Dinosaur Bone
-					description = "These bones can be gathered and turned into Ku'ma on the Isle of Giants.",
+					description = THESE_BONES_CAN_BE_GATHERED_AND_TURNED_INTO_DESCRIPTION,
 					coords = {
 						{ 27.32, 58.07, ISLE_OF_GIANTS },	-- Cave Entrance
 						{ 32.72, 54.26, ISLE_OF_GIANTS },	-- Ku'ma

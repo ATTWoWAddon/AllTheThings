@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local WHILE_YOUR_FACTION_CONTROLS_WINTERGRASP_ON_YOUR_LAYER_DESCRIPTION = createLocalizationString({
+	readable = "While your faction controls Wintergrasp on your layer, this will drop from killing boss...",
+	constant = "WHILE_YOUR_FACTION_CONTROLS_WINTERGRASP_ON_YOUR_LAYER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "While your faction controls Wintergrasp on your layer, this will drop from killing bosses in Wrath dungeons and RDF.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你的阵营控制你所在分层的冬拥湖时，击杀《巫妖王之怒》地下城及随机地下城查找器中的首领都会掉落此物品。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_VENDORS_WILL_ONLY_SHOW_IF_YOUR_FACTION_DESCRIPTION = createLocalizationString({
+	readable = "These vendors will only show if your faction controls Wintergrasp.",
+	constant = "THESE_VENDORS_WILL_ONLY_SHOW_IF_YOUR_FACTION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These vendors will only show if your faction controls Wintergrasp.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当你的阵营控制冬拥湖时，这些商人才会出现。",
+		-- TODO: tw = "",
+	},
+});
+
 local sks = function(cost, item)
 	-- #if BEFORE 4.0.1
 	applycost(item, { "c", 161, cost });	-- Stone Keeper's Shard
@@ -779,12 +817,12 @@ maproot(NORTHREND, applyclassicphase(WRATH_PHASE_ONE, {
 			}),
 			n(REWARDS, {
 				currency(161, {	-- Stone Keeper's Shard
-					description = "While your faction controls Wintergrasp on your layer, this will drop from killing bosses in Wrath dungeons and RDF.",
+					description = WHILE_YOUR_FACTION_CONTROLS_WINTERGRASP_ON_YOUR_LAYER_DESCRIPTION,
 					timeline = { ADDED_3_0_3, REMOVED_4_0_3 },
 				});
 			}),
 			n(VENDORS, {
-				description = "These vendors will only show if your faction controls Wintergrasp.",
+				description = THESE_VENDORS_WILL_ONLY_SHOW_IF_YOUR_FACTION_DESCRIPTION,
 				groups = {
 					n(39173, {	-- Champion Ros'slai <Wintergrasp Quartermaster>
 						coords = {

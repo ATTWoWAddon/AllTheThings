@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_IS_GIVEN_IF_YOU_PICK_IT_DESCRIPTION = createLocalizationString({
+	readable = "This quest is given if you pick it up before getting or turning in the quest Vindicator...",
+	constant = "THIS_QUEST_IS_GIVEN_IF_YOU_PICK_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is given if you pick it up before getting or turning in the quest |cFFFFD700Vindicator Aldar|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在接取或交还任务|cFFFFD700守备官阿尔达|r之前接到了此任务，就会获得这个任务。",
+		-- TODO: tw = "",
+	},
+});
+local FIND_A_DRAENEI_YOUNGLING_GET_THEM_TO_ENGAGE_DESCRIPTION = createLocalizationString({
+	readable = "1. Find a Draenei Youngling. 2. Get them to engage in combat with an aggressive mob. 3....",
+	constant = "FIND_A_DRAENEI_YOUNGLING_GET_THEM_TO_ENGAGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1. Find a |cFFFFD700Draenei Youngling|r.\n2. Get them to engage in combat with an aggressive mob.\n3. Once they take damage, use |cFFFFD700Gift of the Naaru.|r\n4. Kill the creature for the quest to be offered.\n\nThis quest is presumably unobtainable by Warlocks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "1. 找到一名|cFFFFD700德莱尼幼童|r。\n2. 让他们与一只具有攻击性的怪物交战。\n3. 他们受到伤害后，使用|cFFFFD700纳鲁的赐福。|r\n4. 杀死那只生物，然后此任务就会出现。\n\n此任务可能无法由术士完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_SEEM_TO_ONLY_DROP_EASILY_FOR_DESCRIPTION = createLocalizationString({
+	readable = "This item seem to only drop easily for characters below level 14 within Azuremyst or Su...",
+	constant = "THIS_ITEM_SEEM_TO_ONLY_DROP_EASILY_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item seem to only drop easily for characters below level 14 within Azuremyst or Sunstrider Isle",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品似乎只有在秘蓝岛或逐日岛上低于14级的角色才容易掉落。",
+		-- TODO: tw = "",
+	},
+});
+local IT_IS_NOT_NECESSARY_TO_COMPLETE_MURLOCS_BUT_DESCRIPTION = createLocalizationString({
+	readable = "It is not necessary to complete Murlocs... but you must at least be ON that quest to lo...",
+	constant = "IT_IS_NOT_NECESSARY_TO_COMPLETE_MURLOCS_BUT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "It is not necessary to complete |cFFFFD700Murlocs...|r but you must at least be ON that quest to loot the item that starts Gurf's Dignity.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你不必完成|cFFFFD700鱼人……|r，但必须至少已接取该任务，才能拾取开启“格夫的尊严”的物品。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_DROPS_FROM_STAGS_ON_AZUREMYST_ISLE_DESCRIPTION = createLocalizationString({
+	readable = "Only drops from stags on Azuremyst Isle.",
+	constant = "ONLY_DROPS_FROM_STAGS_ON_AZUREMYST_ISLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only drops from stags on Azuremyst Isle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只会在秘蓝岛的雄鹿身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local COOKIE_GROUPS = {};
 
 maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
@@ -154,7 +246,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 							groups = {
 								recipe(8071),	-- Stoneskin Totem
 								i(5175, {	-- Earth Totem
-									description = "You must keep this in your bags forever.",
+									description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 								}),
 							},
 							-- #endif
@@ -241,7 +333,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 							},
 						}),
 						q(37444, {	-- Inoculation
-							description = "This quest is given if you pick it up before getting or turning in the quest |cFFFFD700Vindicator Aldar|r.",
+							description = THIS_QUEST_IS_GIVEN_IF_YOU_PICK_IT_DESCRIPTION,
 							sourceQuest = 10302,	-- Volatile Mutations
 							qg = 16535,	-- Vindicator Aldar
 							coord = { 50.6, 48.7, AMMEN_VALE },
@@ -793,7 +885,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(9612, {	-- A Hearty Thanks!
-					description = "1. Find a |cFFFFD700Draenei Youngling|r.\n2. Get them to engage in combat with an aggressive mob.\n3. Once they take damage, use |cFFFFD700Gift of the Naaru.|r\n4. Kill the creature for the quest to be offered.\n\nThis quest is presumably unobtainable by Warlocks.",
+					description = FIND_A_DRAENEI_YOUNGLING_GET_THEM_TO_ENGAGE_DESCRIPTION,
 					qg = 17587,	-- Draenei Youngling
 					coords = {
 						{ 37.6, 18.6, AZUREMYST_ISLE },
@@ -1053,7 +1145,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					groups = {
 						recipe(3599),	-- Searing Totem
 						i(5176, {	-- Fire Totem
-							description = "You must keep this in your bags forever.",
+							description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 						}),
 					},
 				}),
@@ -1672,7 +1764,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 			}),
 			n(ZONE_DROPS, sharedData({
 				-- #if AFTER 9.0.3
-				description = "This item seem to only drop easily for characters below level 14 within Azuremyst or Sunstrider Isle",
+				description = THIS_ITEM_SEEM_TO_ONLY_DROP_EASILY_FOR_DESCRIPTION,
 				-- #endif
 				maps = {
 					AZUREMYST_ISLE,
@@ -1714,7 +1806,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cr = 17202,	-- Infected Nightstalker Runt
 				}),
 				i(23850, {	-- Gurf's Dignity
-					description = "It is not necessary to complete |cFFFFD700Murlocs...|r but you must at least be ON that quest to loot the item that starts Gurf's Dignity.",
+					description = IT_IS_NOT_NECESSARY_TO_COMPLETE_MURLOCS_BUT_DESCRIPTION,
 					coords = {	-- Pats up and down
 						{ 34.6, 14.0, AZUREMYST_ISLE },
 						{ 35.2, 21.8, AZUREMYST_ISLE },
@@ -1724,7 +1816,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					cr = 17475,	-- Murgurgula
 				}),
 				i(23676, {	-- Moongraze Stag Tenderloin
-					description = "Only drops from stags on Azuremyst Isle.",
+					description = ONLY_DROPS_FROM_STAGS_ON_AZUREMYST_ISLE_DESCRIPTION,
 					crs = {
 						17201,	-- Moongraze Buck
 						17200,	-- Moongraze Stag

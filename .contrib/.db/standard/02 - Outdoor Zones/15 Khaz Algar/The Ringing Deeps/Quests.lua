@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local STRANGE_LUMP_OF_WAX_IS_A_SOMEWHAT_RARE_DESCRIPTION = createLocalizationString({
+	readable = "Strange Lump of Wax is a somewhat rare drop from the continent of Khaz Algar",
+	constant = "STRANGE_LUMP_OF_WAX_IS_A_SOMEWHAT_RARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Strange Lump of Wax is a somewhat rare drop from the continent of Khaz Algar",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奇怪的蜡块是卡兹阿加大陆上较为稀有的掉落物。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 	n(QUESTS, {
 		header(HEADERS.Achievement, 19560, {	-- The Ringing Deeps
@@ -1427,7 +1447,7 @@ maproot(KHAZ_ALGAR, THE_RINGING_DEEPS, {
 				},
 			}),
 			q(79343, {	-- Everyday I'm Snufflin'
-				description = "Strange Lump of Wax is a somewhat rare drop from the continent of Khaz Algar",
+				description = STRANGE_LUMP_OF_WAX_IS_A_SOMEWHAT_RARE_DESCRIPTION,
 				sourceQuests = {
 					80082,	-- Back to Gundargaz
 					TWW_ACCOUNT_CAMPAIGN_QUEST,

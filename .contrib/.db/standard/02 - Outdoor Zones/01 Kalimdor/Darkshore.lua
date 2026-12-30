@@ -2,6 +2,206 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_FOUND_IN_THE_WOODS_WEST_OF_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in the woods west of the Grove of the Ancients, usually on the treeline ju...",
+	constant = "CAN_BE_FOUND_IN_THE_WOODS_WEST_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in the woods west of the Grove of the Ancients, usually on the treeline just before the beach.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在先贤林地以西的森林中找到，通常位于紧邻海滩的林线上。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_COMMONLY_BE_FOUND_ON_THE_BEACHES_OF_D0D91_DESCRIPTION = createLocalizationString({
+	readable = "Can commonly be found on the beaches of Old Darkshore.",
+	constant = "CAN_COMMONLY_BE_FOUND_ON_THE_BEACHES_OF_D0D91_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can commonly be found on the beaches of Old Darkshore.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常见于旧黑海岸的海滩上。",
+		-- TODO: tw = "",
+	},
+});
+local GREAT_MOONSTALKER_SPIRIT_GRANTS_A_BUFF_INCREASING_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "Great Moonstalker Spirit grants a buff increasing your haste by 10%. Choose carefully,...",
+	constant = "GREAT_MOONSTALKER_SPIRIT_GRANTS_A_BUFF_INCREASING_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Great Moonstalker Spirit grants a buff increasing your haste by 10%.\nChoose carefully, you can get only 1 buff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "巨型月爪豹之魂会给予一个提高10%急速的增益。\n谨慎选择，你只能获得1个增益。",
+		-- TODO: tw = "",
+	},
+});
+local GREAT_STAG_SPIRIT_GRANTS_A_BUFF_INCREASING_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "Great Stag Spirit grants a buff increasing your movement speed by 10%. Choose carefully...",
+	constant = "GREAT_STAG_SPIRIT_GRANTS_A_BUFF_INCREASING_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Great Stag Spirit grants a buff increasing your movement speed by 10%.\nChoose carefully, you can get only 1 buff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "巨型雄鹿之魂会给予一个提高10%移动速度的增益。\n谨慎选择，你只能获得1个增益。",
+		-- TODO: tw = "",
+	},
+});
+local GREAT_THISTLE_BEAR_SPIRIT_GRANTS_A_BUFF_REDUCING_DESCRIPTION = createLocalizationString({
+	readable = "Great Thistle Bear Spirit grants a buff reducing the damage you take by 10%. Choose car...",
+	constant = "GREAT_THISTLE_BEAR_SPIRIT_GRANTS_A_BUFF_REDUCING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Great Thistle Bear Spirit grants a buff reducing the damage you take by 10%.\nChoose carefully, you can get only 1 buff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大蓟熊之灵会赐予一个使你受到的伤害降低10%的增益效果。\n慎重选择，你只能获得1个增益效果。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_DONT_PICK_THIS_QUEST_UP_PROMPTLY_DESCRIPTION = createLocalizationString({
+	readable = "If you don't pick this quest up promptly after the event ends, Malfurion will despawn a...",
+	constant = "IF_YOU_DONT_PICK_THIS_QUEST_UP_PROMPTLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you don't pick this quest up promptly after the event ends, Malfurion will despawn and you will have to repeat the event to get the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "事件结束后，如果没有及时接取此任务，玛法里奥将会消失，你必须重新完成事件才能接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local RANGER_GLYNDA_NALSHEA_PATROLS_AROUND_LORDANEL_DESCRIPTION = createLocalizationString({
+	readable = "Ranger Glynda Nal'Shea patrols around Lor'danel.",
+	constant = "RANGER_GLYNDA_NALSHEA_PATROLS_AROUND_LORDANEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Ranger Glynda Nal'Shea patrols around Lor'danel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "游侠格林达·纳尔希亚在洛丹尼尔周围巡逻。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_DETECTOR_TO_SPAWN_THESE_ON_THE_DESCRIPTION = createLocalizationString({
+	readable = "Use the detector to spawn these on the beach.",
+	constant = "USE_THE_DETECTOR_TO_SPAWN_THESE_ON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the detector to spawn these on the beach.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用探测器在海滩上召唤这些生物。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_OBTAIN_THIS_QUEST_LOOT_A_DESCRIPTION = createLocalizationString({
+	readable = "In order to obtain this quest, loot a Shatterspear Torturer's Cage Key dropped by Rit'ko.",
+	constant = "IN_ORDER_TO_OBTAIN_THIS_QUEST_LOOT_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to obtain this quest, loot a |cffffffffShatterspear Torturer's Cage Key|r dropped by |cffe50d12Rit'ko|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要接取此任务，需拾取一把|cffffffff碎矛折磨者牢笼钥匙|r，它由|cffe50d12里特科|r掉落。",
+		-- TODO: tw = "",
+	},
+});
+local JUMP_INTO_THE_WHIRLPOOL_DESCRIPTION = createLocalizationString({
+	readable = "Jump into the whirlpool.",
+	constant = "JUMP_INTO_THE_WHIRLPOOL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jump into the whirlpool.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳入漩涡。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_KEY_ON_A_NEARBY_CAGE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Use the Key on a nearby cage to release Sentinel Aynasha and receive an Escort Quest.",
+	constant = "USE_THE_KEY_ON_A_NEARBY_CAGE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Key on a nearby cage to release Sentinel Aynasha and receive an Escort Quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对附近的牢笼使用钥匙，释放哨兵艾娜莎，即可获得一个护送任务。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, DARKSHORE, {
 	lore =
 		-- #if AFTER CATA
@@ -50,10 +250,10 @@ maproot(KALIMDOR, DARKSHORE, {
 			}},
 			groups = {
 				pet(508, {	-- Darkshore Cub (PET!)
-					description = "Can be found in the woods west of the Grove of the Ancients, usually on the treeline just before the beach.",
+					description = CAN_BE_FOUND_IN_THE_WOODS_WEST_OF_DESCRIPTION,
 				}),
 				pet(493, {	-- Shimmershell Snail (PET!)
-					description = "Can commonly be found on the beaches of Old Darkshore.",
+					description = CAN_COMMONLY_BE_FOUND_ON_THE_BEACHES_OF_D0D91_DESCRIPTION,
 				}),
 			},
 		}),
@@ -929,7 +1129,7 @@ maproot(KALIMDOR, DARKSHORE, {
 			q(994, {	-- Escape Through Force
 				-- #if BEFORE 4.0.3
 				altQuests = { 995 },	-- Escape Through Stealth
-				description = "This quest becomes unavailable if you complete Escape Through Stealth",
+				description = [[~L.THIS_QUEST_BECOMES_UNAVAILABLE_IF_YOU_COMPLETE_ESCAPE_DESCRIPTION]],
 				-- #endif
 				sourceQuest = 993,	-- A Lost Master (2/2)
 				qg = 3692,	-- Volcor
@@ -947,7 +1147,7 @@ maproot(KALIMDOR, DARKSHORE, {
 			q(995, {	-- Escape Through Stealth
 				-- #if BEFORE 4.0.3
 				altQuests = { 994 },	-- Escape Through Force
-				description = "This quest becomes unavailable if you complete Escape Through Force",
+				description = [[~L.THIS_QUEST_BECOMES_UNAVAILABLE_IF_YOU_COMPLETE_ESCAPE_3D9EC_DESCRIPTION]],
 				-- #endif
 				sourceQuest = 993,	-- A Lost Master (2/2)
 				qg = 3692,	-- Volcor
@@ -1006,7 +1206,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				},
 			}),
 			q(1579, {	-- Gaffer Jacks
-				description = 'Requires fishing skill level 30',
+				description = [[~L.REQUIRES_FISHING_SKILL_LEVEL_DESCRIPTION]],
 				qg = 3666,	-- Wizbang Cranktoggle
 				coord = { 37.0, 44.0, DARKSHORE },
 				timeline = { REMOVED_4_0_3 },
@@ -1394,7 +1594,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				lvl = 12,
 			}),
 			q(960, {	-- Onu is meditating
-				description = "To complete this quest you must return to Onu after you complete The Master's Glaive, but before you turn in The Twilight Camp.",
+				description = [[~L.TO_COMPLETE_THIS_QUEST_YOU_MUST_RETURN_TO_DESCRIPTION]],
 				sourceQuest = 944,	-- The Master's Glaive
 				qg = 3616,	-- Onu
 				coord = { 43.5, 76.3, DARKSHORE },
@@ -1406,7 +1606,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				},
 			}),
 			q(961, {	-- Onu is meditating
-				description = "To complete this quest you must return to Onu after you complete The Twilight Camp, but before you turn in Return to Onu.",
+				description = [[~L.TO_COMPLETE_THIS_QUEST_YOU_MUST_RETURN_TO_DDF1F_DESCRIPTION]],
 				sourceQuest = 949,	-- The Twilight Camp
 				qg = 3616,	-- Onu
 				coord = { 43.5, 76.3, DARKSHORE },
@@ -1602,7 +1802,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				},
 			}),
 			q(13568, {	-- Spirit of the Moonstalker
-				description = "Great Moonstalker Spirit grants a buff increasing your haste by 10%.\nChoose carefully, you can get only 1 buff.",
+				description = GREAT_MOONSTALKER_SPIRIT_GRANTS_A_BUFF_INCREASING_YOUR_DESCRIPTION,
 				sourceQuests = {
 					13566,	-- Ritual Materials
 					13565,	-- Twice Removed
@@ -1619,7 +1819,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				DisablePartySync = true,	-- cannot be completed with altQuests... they unflag due to the buff
 			}),
 			q(13567, {	-- Spirit of the Stag
-				description = "Great Stag Spirit grants a buff increasing your movement speed by 10%.\nChoose carefully, you can get only 1 buff.",
+				description = GREAT_STAG_SPIRIT_GRANTS_A_BUFF_INCREASING_YOUR_DESCRIPTION,
 				sourceQuests = {
 					13566,	-- Ritual Materials
 					13565,	-- Twice Removed
@@ -1636,7 +1836,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				DisablePartySync = true,	-- cannot be completed with altQuests... they unflag due to the buff
 			}),
 			q(13597, {	-- Spirit of the Thistle Bear
-				description = "Great Thistle Bear Spirit grants a buff reducing the damage you take by 10%.\nChoose carefully, you can get only 1 buff.",
+				description = GREAT_THISTLE_BEAR_SPIRIT_GRANTS_A_BUFF_REDUCING_DESCRIPTION,
 				sourceQuests = {
 					13566,	-- Ritual Materials
 					13565,	-- Twice Removed
@@ -1822,7 +2022,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				},
 			}),
 			q(13897, {	-- The Battle for Darkshore
-				description = "If you don't pick this quest up promptly after the event ends, Malfurion will despawn and you will have to repeat the event to get the quest.",
+				description = IF_YOU_DONT_PICK_THIS_QUEST_UP_PROMPTLY_DESCRIPTION,
 				sourceQuest = 13900,	-- The Offering to Azshara
 				qg = 34422,	-- Malfurion Stormrage
 				coord = { 32.8, 84.3, DARKSHORE },
@@ -2096,7 +2296,7 @@ maproot(KALIMDOR, DARKSHORE, {
 			}),
 			q(1141, {	-- The Family and the Fishing Pole
 				-- #if BEFORE 4.0.3
-				description = "Talk to Gubber Blump after accepting the quest to learn Fishing. Buy a Fishing Pole for 23c and a Shiny Bauble for 50c from Gubber Blump. Start fishing next to Gubber Blump to catch the fish required for the quest.",
+				description = [[~L.TALK_TO_GUBBER_BLUMP_AFTER_ACCEPTING_THE_QUEST_DESCRIPTION]],
 				-- #endif
 				qg = 10216,	-- Gubber Blump
 				coord = { 36.1, 44.9, DARKSHORE },
@@ -2112,7 +2312,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				},
 			}),
 			q(13562, {	-- The Final Flame of Bashal'Aran
-				description = "Ranger Glynda Nal'Shea patrols around Lor'danel.",
+				description = RANGER_GLYNDA_NALSHEA_PATROLS_AROUND_LORDANEL_DESCRIPTION,
 				sourceQuest = 13529,	-- The Corruption's Source
 				qg = 32971,	-- Ranger Glynda Nal'Shea (mobileNPC)
 				coords = {
@@ -2350,7 +2550,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				},
 			}),
 			q(13589, {	-- The Shatterspear Invaders
-				description = "Ranger Glynda Nal'Shea patrols around Lor'danel.",
+				description = RANGER_GLYNDA_NALSHEA_PATROLS_AROUND_LORDANEL_DESCRIPTION,
 				sourceQuest = 13569,	-- The Ritual Bond
 				qg = 32971,	-- Ranger Glynda Nal'Shea (mobileNPC)
 				coords = {
@@ -2420,7 +2620,7 @@ maproot(KALIMDOR, DARKSHORE, {
 						cost = { { "i", 46702, 5 } },	-- 5x Ancient Device Fragment
 					}),
 					o(195055, {	-- Buried Debris
-						description = "Use the detector to spawn these on the beach.",
+						description = USE_THE_DETECTOR_TO_SPAWN_THESE_ON_THE_DESCRIPTION,
 						provider = { "i", 46388 },	-- Buried Artifact Detector
 						coord = { 36.8, 81.7, DARKSHORE },
 						groups = {
@@ -2598,7 +2798,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				lvl = 11,
 			}),
 			q(13510, {	-- Timely Arrival
-				description = "In order to obtain this quest, loot a |cffffffffShatterspear Torturer's Cage Key|r dropped by |cffe50d12Rit'ko|r.",
+				description = IN_ORDER_TO_OBTAIN_THIS_QUEST_LOOT_A_DESCRIPTION,
 				providers = {
 					{ "i",  45040 },	-- Shatterspear Torturer's Cage Key
 					{ "o", 194101 },	-- Shatterspear Cage
@@ -2634,7 +2834,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				},
 			}),
 			q(990, {	-- Trek to Ashenvale
-				description = "The quest giver appears after turning in Escape Through Stealth. It takes some time until she offers this quest. Maybe 30 to 60 seconds. After a while she runs away again and you have to wait for somebody else to trigger this event, if you missed accepting this quest.",
+				description = [[~L.THE_QUEST_GIVER_APPEARS_AFTER_TURNING_IN_ESCAPE_DESCRIPTION]],
 				sourceQuests = {
 					994,	-- Escape Through Force
 					995,	-- Escape Through Stealth
@@ -2718,7 +2918,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				groups = {
 					objective(1, {	-- 0/1 Murkdeep slain
 						provider = { "n", 10323 },	-- Murkdeep
-						description = "Kill the murlocs at the camp and then a few waves of murlocs before Murkblood and a friend show up.",
+						description = [[~L.KILL_THE_MURLOCS_AT_THE_CAMP_AND_THEN_DESCRIPTION]],
 						coord = { 35.4, 76.4, DARKSHORE },
 					}),
 					i(15404),	-- Breakwater Girdle
@@ -2789,7 +2989,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				isBreadcrumb = true,	-- for "The Bear's Paw"
 			}),
 			q(28529, {	-- Writings of the Void
-				description = "Jump into the whirlpool.",
+				description = JUMP_INTO_THE_WHIRLPOOL_DESCRIPTION,
 				qs = 64450,	-- Writings of the Dark Herald (QS!)
 				coord = { 52.4, 32.0, DARKSHORE },
 				timeline = { ADDED_4_0_3 },
@@ -2913,7 +3113,7 @@ maproot(KALIMDOR, DARKSHORE, {
 		}),
 		n(TREASURES, {
 			o(13359, {	-- Cat Figurine
-				description = "Can be found scattered around the Ruins of Mathystra. Rarely spawns a Ghost Saber which can be tamed by a Hunter and can also drop a Glowing Cat Figurine.",
+				description = [[~L.CAN_BE_FOUND_SCATTERED_AROUND_THE_RUINS_OF_DESCRIPTION]],
 				coords = {
 					-- #if AFTER CATA
 					{ 60.9, 18.9, DARKSHORE },
@@ -3018,7 +3218,7 @@ maproot(KALIMDOR, DARKSHORE, {
 				cr = 2337,	-- Dark Strand Voidcaller
 			}),
 			i(45040, {	-- Shatterspear Torturer's Cage Key
-				description = "Use the Key on a nearby cage to release Sentinel Aynasha and receive an Escort Quest.",
+				description = USE_THE_KEY_ON_A_NEARBY_CAGE_TO_DESCRIPTION,
 				coord = { 64.1, 5.3, DARKSHORE },
 				timeline = { ADDED_4_0_3 },
 				cr = 32970,	-- Rit'ko

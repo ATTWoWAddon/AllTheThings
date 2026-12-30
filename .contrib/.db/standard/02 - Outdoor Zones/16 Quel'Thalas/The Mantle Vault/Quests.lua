@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_SCAVENGED_SHINY_SCRAP_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting 'Scavenged Shiny Scraps' (95754).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_SCAVENGED_SHINY_SCRAP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting 'Scavenged Shiny Scraps' (95754).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受“拾来的闪亮碎屑”（95754）后解锁对话。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_IS_PUSHED_ONCE_YOU_STEP_INTO_THE_DESCRIPTION = createLocalizationString({
+	readable = "Quest is pushed once you step into the liquid Azerite in given area",
+	constant = "QUEST_IS_PUSHED_ONCE_YOU_STEP_INTO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest is pushed once you step into the liquid Azerite in given area",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "一旦踏入指定区域的液态艾泽里特，就会推送该任务。",
+		-- TODO: tw = "",
+	},
+});
+local ALTHOUGH_YOU_CAN_OBTAIN_THIS_QS_AND_START_DESCRIPTION = createLocalizationString({
+	readable = "Although you can obtain this QS and start the quest at any point, you must complete 'Th...",
+	constant = "ALTHOUGH_YOU_CAN_OBTAIN_THIS_QS_AND_START_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Although you can obtain this QS and start the quest at any point, you must complete 'The Earthwound' questline in order to progress through.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "虽然你可以在任意时刻获得此任务起始物品并开始任务，但必须完成“大地创伤”任务线才能继续推进。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 	n(QUESTS, {
 		--n(BONUS_OBJECTIVES, { }),
@@ -137,7 +193,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				------ Stay awhile and listen ------
 				hqt(98820, {	-- Stay awhile and listen: Arator
 					name = "Stay awhile and listen: Arator",
-					description = "Dialogue becomes available after accepting 'Scavenged Shiny Scraps' (95754).",
+					description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_SCAVENGED_SHINY_SCRAP_DESCRIPTION,
 					sourceQuest = 95754,	-- Scavenged Shiny Scraps
 					qg = 262602,	-- Arator
 					coord = { 52.6, 74.2, MAP.MIDNIGHT.THE_MANTLE_VAULT },
@@ -151,7 +207,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 		header(HEADERS.Achievement, 62515, {	-- Sojourner of the Mantle Vault
 			header(HEADERS.AchCriteria, 62515.01, {	-- Explosive Expectations
 				q(100407, {	-- Lifeblood
-					description = "Quest is pushed once you step into the liquid Azerite in given area",
+					description = QUEST_IS_PUSHED_ONCE_YOU_STEP_INTO_THE_DESCRIPTION,
 					sourceQuest = 98130,	-- Blood from the Soul
 					coord = { 23.1, 37.5, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 					isBreadcrumb = true,
@@ -286,7 +342,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 		}),
 		header(HEADERS.Spell, 1302226, {	-- Kyanaxx
 			q(100129, {	-- The Core of Kyanaxx
-				description = "Although you can obtain this QS and start the quest at any point, you must complete 'The Earthwound' questline in order to progress through.",
+				description = ALTHOUGH_YOU_CAN_OBTAIN_THIS_QS_AND_START_DESCRIPTION,
 				--sourceQuest = XXXXX,	-- TODO: Final quest of 'The Earthwound' questline
 				--sourceQuestNumRequired = 0,	-- Read description. This is here so that quest does not trigger a report but still displays the required quest.
 				qs = 290287,	-- Core of Kyanaxx (QS!)

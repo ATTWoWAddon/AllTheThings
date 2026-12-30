@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local NCHALA_PATS_BETWEEN_THE_COORDINATES_DESCRIPTION = createLocalizationString({
+	readable = "N'chala pats between the coordinates.",
+	constant = "NCHALA_PATS_BETWEEN_THE_COORDINATES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "N'chala pats between the coordinates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "恩查拉会在所列坐标之间巡逻。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(ZANDALAR, ZULDAZAR, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
@@ -174,7 +194,7 @@ maproot(ZANDALAR, ZULDAZAR, {
 				},
 			}),
 			n(149147, {	-- N'chala the Egg Thief
-				description = "N'chala pats between the coordinates.",
+				description = NCHALA_PATS_BETWEEN_THE_COORDINATES_DESCRIPTION,
 				questID = 54770,	-- needs confirmation, but this was the last questID printed after I killed it
 				coords = {
 					{ 69.2, 35.2, ZULDAZAR },

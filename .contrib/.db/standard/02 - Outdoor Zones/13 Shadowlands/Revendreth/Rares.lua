@@ -2,6 +2,314 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CLICK_ON_THE_SPARKLING_RUBBISH_BOX_AND_THROW_DESCRIPTION = createLocalizationString({
+	readable = "Click on the sparkling Rubbish Box and throw rubbish into the water. Kill the oozes, an...",
+	constant = "CLICK_ON_THE_SPARKLING_RUBBISH_BOX_AND_THROW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on the sparkling Rubbish Box and throw rubbish into the water. Kill the oozes, and eventually the rare will spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击闪闪发光的垃圾箱，把垃圾扔进水里。击杀软泥怪，最终会生成该稀有。",
+		-- TODO: tw = "",
+	},
+});
+local WHEN_THE_RARE_IS_AVAILABLE_LIGHT_REFLECTING_MIRRORS_DESCRIPTION = createLocalizationString({
+	readable = "When the rare is available, 3 light-reflecting mirrors will appear. Move all 3 to start...",
+	constant = "WHEN_THE_RARE_IS_AVAILABLE_LIGHT_REFLECTING_MIRRORS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When the rare is available, 3 light-reflecting mirrors will appear. Move all 3 to start the encounter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当该稀有可生成时，会出现 3 面反射光线的镜子。移动全部 3 面镜子以开始遭遇战。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_IS_A_SPARKLING_ANIMA_STAKE_IN_FRONT_DESCRIPTION = createLocalizationString({
+	readable = "There is a sparkling Anima Stake in front of the portal. Pick it up and use the Extra A...",
+	constant = "THERE_IS_A_SPARKLING_ANIMA_STAKE_IN_FRONT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There is a sparkling Anima Stake in front of the portal. Pick it up and use the Extra Action Button to lure the rare.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "传送门前有一根闪亮的心能桩。捡起它，并使用额外动作按钮来引诱该稀有。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_THE_STONE_LEGION_PUNISHERS_ALONG_THE_WALL_DESCRIPTION = createLocalizationString({
+	readable = "Kill the 3 Stone Legion Punishers along the wall to make the rare attackable.",
+	constant = "KILL_THE_STONE_LEGION_PUNISHERS_ALONG_THE_WALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill the 3 Stone Legion Punishers along the wall to make the rare attackable.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀墙边的 3 名顽石军团惩罚者，使该稀有变为可攻击状态。",
+		-- TODO: tw = "",
+	},
+});
+local AS_OF_THERE_IS_NOW_AN_ON_SCREEN_DESCRIPTION = createLocalizationString({
+	readable = "As of 9.1, there is now an on-screen counter in the area: 'Dredgers Escaped: 0/50'. Fre...",
+	constant = "AS_OF_THERE_IS_NOW_AN_ON_SCREEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "As of 9.1, there is now an on-screen counter in the area: 'Dredgers Escaped: 0/50'. Freeing 50 dredgers causes the rare to spawn. Once the rare is killed, the counter resets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "自 9.1 起，该区域现在会在屏幕上显示一个计数器：“逃跑的泥仆：0/50”。解救 50 名泥仆会使该稀有生成。一旦击杀该稀有，计数器就会重置。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_THE_SHROUDED_RITUALISTS_TO_SPAWN_THE_RARE_DESCRIPTION = createLocalizationString({
+	readable = "Kill the Shrouded Ritualists to spawn the rare.",
+	constant = "KILL_THE_SHROUDED_RITUALISTS_TO_SPAWN_THE_RARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill the Shrouded Ritualists to spawn the rare.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀蒙面仪式师，以生成该稀有。",
+		-- TODO: tw = "",
+	},
+});
+local WHEN_YOU_INSPECT_THE_LARGE_PREY_HOPECRUSHER_WILL_DESCRIPTION = createLocalizationString({
+	readable = "When you inspect the Large Prey, Hopecrusher will attack you.",
+	constant = "WHEN_YOU_INSPECT_THE_LARGE_PREY_HOPECRUSHER_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When you inspect the Large Prey, Hopecrusher will attack you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你查看大型猎物时，碎愿者会攻击你。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_WILL_NEED_A_SCORCHED_CRYPT_KEY_TO_DESCRIPTION = createLocalizationString({
+	readable = "You will need a Scorched Crypt Key to enter the rare's tomb. The key can drop from the...",
+	constant = "YOU_WILL_NEED_A_SCORCHED_CRYPT_KEY_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will need a |cFFFFFFFFScorched Crypt Key|r to enter the rare's tomb. The key can drop from the Feral Ritualists and Blistering Inquisitors in the surrounding area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要一把|cFFFFFFFF焦黑地窖钥匙|r才能进入该稀有的墓穴。这把钥匙可掉落自周边的野性仪式师和炽热审判官。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_CRYPT_PROTECT_ABSOLVER_MEYLANN_FROM_WAVES_DESCRIPTION = createLocalizationString({
+	readable = "Inside the crypt. Protect Absolver Meylann from waves of mobs.",
+	constant = "INSIDE_THE_CRYPT_PROTECT_ABSOLVER_MEYLANN_FROM_WAVES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the crypt. Protect Absolver Meylann from waves of mobs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在地窖内。保护赦罪者梅兰抵御一波波怪物。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_MORTEGORE_SCROLLS_FROM_NEARBY_MALDRAXXI_AND_USE_DESCRIPTION = createLocalizationString({
+	readable = "Collect 4 Mortegore Scrolls from nearby Maldraxxi and use them to activate Mortegore Si...",
+	constant = "COLLECT_MORTEGORE_SCROLLS_FROM_NEARBY_MALDRAXXI_AND_USE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect 4 |cFF0070ddMortegore Scrolls|r from nearby Maldraxxi and use them to activate |cFFFFFFFFMortegore Sigils|r to summon the rare.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从附近的玛卓克萨斯人身上收集 4 个|cFF0070dd莫特戈尔卷轴|r，并用它们激活|cFFFFFFFF莫特戈尔符印|r以召唤该稀有。",
+		-- TODO: tw = "",
+	},
+});
+local TO_SPAWN_THE_RARE_FIND_FOUR_STACKS_OF_DESCRIPTION = createLocalizationString({
+	readable = "To spawn the rare, find four stacks of Forbidden Tomes in the surrounding area and deli...",
+	constant = "TO_SPAWN_THE_RARE_FIND_FOUR_STACKS_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To spawn the rare, find four stacks of Forbidden Tomes in the surrounding area and deliver them to the library.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要生成该稀有，请在周边区域找到四摞禁忌典籍并送交图书馆。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_ON_THE_CATACOMBS_CACHE_TO_SPAWN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Click on the Catacombs Cache to spawn the rare.",
+	constant = "CLICK_ON_THE_CATACOMBS_CACHE_TO_SPAWN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on the |cFFFFFFFFCatacombs Cache|r to spawn the rare.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击|cFFFFFFFF地下墓穴宝箱|r以生成该稀有。",
+		-- TODO: tw = "",
+	},
+});
+local REMNANTS_OF_LIGHT_ARE_SPARKLING_GOLD_SHARDS_SCATTERED_DESCRIPTION = createLocalizationString({
+	readable = "Remnants of Light are sparkling gold shards scattered around the Ember Ward. Pick them...",
+	constant = "REMNANTS_OF_LIGHT_ARE_SPARKLING_GOLD_SHARDS_SCATTERED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Remnants of Light are sparkling gold shards scattered around the Ember Ward. Pick them up and use the Extra Action Button on any mobs in the area (ghouls/outcasts/etc.) for a chance to make Sire Ladinas spawn.\n\nIf the ghoul yells, the rare will spawn soon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "光之残片是散落在余烬区各处的闪亮金色碎片。拾取它们，并对该区域的任意怪物（食尸鬼、流亡者等）使用额外动作按钮，有几率使拉迪纳斯领主生成。\n\n如果食尸鬼大喊，该稀有很快就会生成。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_AT_THE_TOP_OF_THE_TOWER_SHE_DESCRIPTION = createLocalizationString({
+	readable = "Spawns at the top of the tower. She will escape through mirror portals twice during the...",
+	constant = "SPAWNS_AT_THE_TOP_OF_THE_TOWER_SHE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns at the top of the tower. She will escape through mirror portals twice during the encounter. Follow her to continue the fight.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在塔顶生成。她会在遭遇战期间两次通过镜面传送门逃脱。跟随她以继续战斗。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_YOU_KILL_ALL_THE_CRAWLER_EGGS_AROUND_DESCRIPTION = createLocalizationString({
+	readable = "After you kill all the Crawler Eggs around Funguss and defeat several waves of Dread Cr...",
+	constant = "AFTER_YOU_KILL_ALL_THE_CRAWLER_EGGS_AROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After you kill all the Crawler Eggs around Funguss and defeat several waves of Dread Crawlers, the rare will attack.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在你击杀菌菇周围的所有爬行者之卵，并击败几波恐惧爬行者后，该稀有就会发动攻击。",
+		-- TODO: tw = "",
+	},
+});
+local TO_SUMMON_WORLDEDGE_GORGER_YOU_NEED_TO_USE_DESCRIPTION = createLocalizationString({
+	readable = "To summon Worldedge Gorger, you need to use Enticing Anima to light Worldedge Braziers....",
+	constant = "TO_SUMMON_WORLDEDGE_GORGER_YOU_NEED_TO_USE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To summon Worldedge Gorger, you need to use |cff1eff00Enticing Anima|r to light Worldedge Braziers. |cff1eff00Enticing Anima|r drops from the aberrations that spawn along the river.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要召唤吞界者，你需要使用|cff1eff00诱人的心能|r点燃吞界火盆。|cff1eff00诱人的心能|r由沿河生成的畸变体掉落。",
+		-- TODO: tw = "",
+	},
+});
+local TO_HAVE_A_CHANCE_FOR_THIS_ITEM_TO_DESCRIPTION = createLocalizationString({
+	readable = "To have a chance for this item to drop, you may need to complete The Endmire Quest (/AT...",
+	constant = "TO_HAVE_A_CHANCE_FOR_THIS_ITEM_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To have a chance for this item to drop, you may need to complete The Endmire Quest (/ATT quest:60480). Better safe than sorry, the Quest only takes 1 minute to do.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要使其有几率掉落，你可能需要完成终末泥沼任务（/ATT quest:60480）。有备无患，这个任务只需要 1 分钟就能完成。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, REVENDRETH, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -9,7 +317,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 			isDaily = true,
 		}, {
 			n(166393, {	-- Amalgamation of Filth
-				description = "Click on the sparkling Rubbish Box and throw rubbish into the water. Kill the oozes, and eventually the rare will spawn.",
+				description = CLICK_ON_THE_SPARKLING_RUBBISH_BOX_AND_THROW_DESCRIPTION,
 				coord = { 53.8, 72.5, REVENDRETH },
 				questID = 59854,
 				groups = {
@@ -17,7 +325,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(164388, {	-- Amalgamation of Light
-				description = "When the rare is available, 3 light-reflecting mirrors will appear. Move all 3 to start the encounter.",
+				description = WHEN_THE_RARE_IS_AVAILABLE_LIGHT_REFLECTING_MIRRORS_DESCRIPTION,
 				coord = { 25.3, 48.5, REVENDRETH },
 				questID = 59584,
 				groups = {
@@ -38,7 +346,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(165206, {	-- Endlurker
-				description = "There is a sparkling Anima Stake in front of the portal. Pick it up and use the Extra Action Button to lure the rare.",
+				description = THERE_IS_A_SPARKLING_ANIMA_STAKE_IN_FRONT_DESCRIPTION,
 				coord = { 66.4, 59.6, REVENDRETH },
 				questID = 59582,
 				groups = {
@@ -47,7 +355,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(166710, {	-- Executioner Aatron
-				description = "Kill the 3 Stone Legion Punishers along the wall to make the rare attackable.",
+				description = KILL_THE_STONE_LEGION_PUNISHERS_ALONG_THE_WALL_DESCRIPTION,
 				crs = { 166715 },	-- Stone Legion Punisher
 				coord = { 37.2, 47.8, REVENDRETH },
 				questID = 59913,
@@ -56,7 +364,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(161310, {	-- Executioner Adrastia
-				description = "As of 9.1, there is now an on-screen counter in the area: 'Dredgers Escaped: 0/50'. Freeing 50 dredgers causes the rare to spawn. Once the rare is killed, the counter resets.",
+				description = AS_OF_THERE_IS_NOW_AN_ON_SCREEN_DESCRIPTION,
 				coord = { 44.0, 51.0, REVENDRETH },
 				questID = 58441,
 				groups = {
@@ -75,7 +383,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(167464, {	-- Grand Arcanist Dimitri
-				description = "Kill the Shrouded Ritualists to spawn the rare.",
+				description = KILL_THE_SHROUDED_RITUALISTS_TO_SPAWN_THE_RARE_DESCRIPTION,
 				coord = { 20.9, 54.3, REVENDRETH },
 				questID = 60173,
 				groups = {
@@ -85,7 +393,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(166679, {	-- Hopecrusher
-				description = "When you inspect the Large Prey, Hopecrusher will attack you.",
+				description = WHEN_YOU_INSPECT_THE_LARGE_PREY_HOPECRUSHER_WILL_DESCRIPTION,
 				crs = { 166682 },	-- Large Prey
 				coord = { 51.9, 51.8, REVENDRETH },
 				questID = 59900,
@@ -105,7 +413,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(160640, {	-- Innervus
-				description = "You will need a |cFFFFFFFFScorched Crypt Key|r to enter the rare's tomb. The key can drop from the Feral Ritualists and Blistering Inquisitors in the surrounding area.",
+				description = YOU_WILL_NEED_A_SCORCHED_CRYPT_KEY_TO_DESCRIPTION,
 				coord = { 21.7, 35.9, REVENDRETH },
 				questID = 58210,
 				groups = {
@@ -115,7 +423,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(165152, {	-- Leeched Soul
-				description = "Inside the crypt. Protect Absolver Meylann from waves of mobs.",
+				description = INSIDE_THE_CRYPT_PROTECT_ABSOLVER_MEYLANN_FROM_WAVES_DESCRIPTION,
 				crs = {
 					165151,	-- Absolver Meylann
 					165175,	-- Prideful Hulk
@@ -128,7 +436,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(161891, {	-- Lord Mortegore
-				description = "Collect 4 |cFF0070ddMortegore Scrolls|r from nearby Maldraxxi and use them to activate |cFFFFFFFFMortegore Sigils|r to summon the rare.",
+				description = COLLECT_MORTEGORE_SCROLLS_FROM_NEARBY_MALDRAXXI_AND_USE_DESCRIPTION,
 				coord = { 75.8, 61.4, REVENDRETH },
 				questID = 58633,
 				cost = { { "i", 174378, 4 } },	-- 4x Mortegore Scroll
@@ -137,7 +445,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(160675, {	-- Scrivener Lenua
-				description = "To spawn the rare, find four stacks of Forbidden Tomes in the surrounding area and deliver them to the library.",
+				description = TO_SPAWN_THE_RARE_FIND_FOUR_STACKS_OF_DESCRIPTION,
 				crs = { 160753 },	-- Forbidden Tomes
 				coord = { 37.6, 68.7, REVENDRETH },
 				questID = 58213,
@@ -147,7 +455,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(162481, {	-- Sinstone Hoarder
-				description = "Click on the |cFFFFFFFFCatacombs Cache|r to spawn the rare.",
+				description = CLICK_ON_THE_CATACOMBS_CACHE_TO_SPAWN_THE_DESCRIPTION,
 				crs = { 162503 },	-- Catacombs Cache
 				coord = { 67.4, 30.6, REVENDRETH },
 				questID = 62252,
@@ -156,7 +464,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(160857, {	-- Sire Ladinas <The Lightrazed>
-				description = "Remnants of Light are sparkling gold shards scattered around the Ember Ward. Pick them up and use the Extra Action Button on any mobs in the area (ghouls/outcasts/etc.) for a chance to make Sire Ladinas spawn.\n\nIf the ghoul yells, the rare will spawn soon.",
+				description = REMNANTS_OF_LIGHT_ARE_SPARKLING_GOLD_SHARDS_SCATTERED_DESCRIPTION,
 				coord = { 34.0, 55.5, REVENDRETH },
 				questID = 58263,
 				groups = {
@@ -164,7 +472,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(160392, {	-- Soulstalker Doina
-				description = "Spawns at the top of the tower. She will escape through mirror portals twice during the encounter. Follow her to continue the fight.",
+				description = SPAWNS_AT_THE_TOP_OF_THE_TOWER_SHE_DESCRIPTION,
 				crs = {
 					160385,	-- Soulstalker Doina
 					160393,	-- Soulstalker Doina
@@ -193,7 +501,7 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(155779, {	-- Tomb Burster <Dread Crawler Queen>
-				description = "After you kill all the Crawler Eggs around Funguss and defeat several waves of Dread Crawlers, the rare will attack.",
+				description = AFTER_YOU_KILL_ALL_THE_CRAWLER_EGGS_AROUND_DESCRIPTION,
 				crs = {
 					155769,	-- Crawler Egg
 					155777,	-- Funguss
@@ -205,13 +513,13 @@ maproot(SHADOWLANDS, REVENDRETH, {
 				},
 			}),
 			n(160821, {	-- Worldedge Gorger
-				description = "To summon Worldedge Gorger, you need to use |cff1eff00Enticing Anima|r to light Worldedge Braziers. |cff1eff00Enticing Anima|r drops from the aberrations that spawn along the river.",
+				description = TO_SUMMON_WORLDEDGE_GORGER_YOU_NEED_TO_USE_DESCRIPTION,
 				coord = { 38.6, 72.0, REVENDRETH },
 				questID = 58259,
 				cost = { { "i", 173939, 1 } },	-- Enticing Anima
 				groups = {
 					i(180583, {	-- Impressionable Gorger Spawn
-						description = "To have a chance for this item to drop, you may need to complete The Endmire Quest (/ATT quest:60480). Better safe than sorry, the Quest only takes 1 minute to do.",
+						description = TO_HAVE_A_CHANCE_FOR_THIS_ITEM_TO_DESCRIPTION,
 					}),
 				},
 			}),

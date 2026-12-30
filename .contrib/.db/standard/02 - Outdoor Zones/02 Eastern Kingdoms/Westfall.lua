@@ -2,6 +2,134 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_9EEA9_DESCRIPTION = createLocalizationString({
+	readable = "This quest gets marked as completed when you complete the quest 'A Swift Message' (2639...",
+	constant = "THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_9EEA9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest gets marked as completed when you complete the quest '|cFF4A54E8A Swift Message|r' (26393) in Elwynn Forest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你完成艾尔文森林的任务‘|cFF4A54E8A紧急消息|r’（26393）后，此任务会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+local SIMPLY_TARGET_ANY_CHICKEN_THEN_SPAM_CHICKEN_AT_DESCRIPTION = createLocalizationString({
+	readable = "Simply target any Chicken then spam /chicken at it until it emotes at you. The vendor,...",
+	constant = "SIMPLY_TARGET_ANY_CHICKEN_THEN_SPAM_CHICKEN_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Simply target any Chicken then spam |cFFFFD700/chicken|r at it until it emotes at you. The vendor, Farmer Saldean, sells the Special Chicken Feed you need.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只要选中任意一只鸡，然后不停对它使用|cFFFFD700/chicken|r，直到它对你做出表情动作。所需的特制鸡饲料由商人农夫萨尔丁出售。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_1AC4E_DESCRIPTION = createLocalizationString({
+	readable = "This quest gets marked as completed when you complete the quest 'Continue to Stormwind'...",
+	constant = "THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_1AC4E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest gets marked as completed when you complete the quest 'Continue to Stormwind' (26394) in Stormwind.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你完成暴风城的任务‘继续前往暴风城’（26394）后，此任务会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_ONCE_A_DAY_IN_THE_EVENING_BETWEEN_DESCRIPTION = createLocalizationString({
+	readable = "Spawns once a day in the evening, between about 20:00/8 PM and 22:00/10 PM server time.",
+	constant = "SPAWNS_ONCE_A_DAY_IN_THE_EVENING_BETWEEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns once a day in the evening, between about 20:00/8 PM and 22:00/10 PM server time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每天傍晚刷新一次，大约在服务器时间20:00（晚上8点）至22:00（晚上10点）之间。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_INSIDE_JANGOLODE_MINE_AT_THE_END_OF_DESCRIPTION = createLocalizationString({
+	readable = "Spawns inside Jangolode Mine, at the end of the cave.",
+	constant = "SPAWNS_INSIDE_JANGOLODE_MINE_AT_THE_END_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns inside Jangolode Mine, at the end of the cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷新于詹戈洛德矿洞内，在洞穴尽头。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_A_CHANCE_TO_DROP_FROM_ANY_CREATURE_81EDB_DESCRIPTION = createLocalizationString({
+	readable = "Has a chance to drop from any creature in Westfall. Recommended farming spot: Murlocs i...",
+	constant = "HAS_A_CHANCE_TO_DROP_FROM_ANY_CREATURE_81EDB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a chance to drop from any creature in Westfall.\nRecommended farming spot: Murlocs in the north area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "西部荒野的任何生物都有几率掉落。\n推荐刷怪地点：北部区域的鱼人。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_A_CHANCE_TO_DROP_FROM_ANY_CREATURE_A6084_DESCRIPTION = createLocalizationString({
+	readable = "Has a chance to drop from any creature in Westfall. Recommended: farm the Riverpaw Gnolls.",
+	constant = "HAS_A_CHANCE_TO_DROP_FROM_ANY_CREATURE_A6084_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a chance to drop from any creature in Westfall.\nRecommended: farm the Riverpaw Gnolls.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "西部荒野的任何生物都有几率掉落。\n推荐：刷河爪豺狼人。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, WESTFALL, {
 	lore =
 		-- #if AFTER CATA
@@ -145,7 +273,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 		}),
 		pickpocketing({
 			i(7923,	{	-- Defias Tower Key (QI!)
-				description = "Can also be killed for the key, though hits hard for lower level rogues.",
+				description = [[~L.CAN_ALSO_BE_KILLED_FOR_THE_KEY_THOUGH_DESCRIPTION]],
 				coord = { 68.6, 72.2, WESTFALL },
 				timeline = { REMOVED_4_0_3 },
 				cr = 7051,	-- Malformed Defias Drone
@@ -167,7 +295,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 		n(QUESTS, {
 			q(6181, {	-- A Swift Message
 				-- #if AFTER CATA
-				description = "This quest gets marked as completed when you complete the quest '|cFF4A54E8A Swift Message|r' (26393) in Elwynn Forest.",
+				description = THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_9EEA9_DESCRIPTION,
 				-- #endif
 				qg = 491,	-- Quartermaster Lewis
 				qi = 15998,	-- Lewis' Note (PQI!)
@@ -290,11 +418,10 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			q(3861, {	-- CLUCK!
-				description =
 					-- #if AFTER 3.1.0
-					"Simply target any Chicken then spam |cFFFFD700/chicken|r at it until it emotes at you. The vendor, Farmer Saldean, sells the Special Chicken Feed you need.",
+					description = SIMPLY_TARGET_ANY_CHICKEN_THEN_SPAM_CHICKEN_AT_DESCRIPTION,
 					-- #else
-					"Simply target any Chicken and spam |cFFFFD700/chicken|r at it until it emotes at you. This will take about 100 emotes. (make a macro!)\n\nOnce it does, type /cheer with it targetted.\n\nThe Chicken will never turn friendly for a Horde player, even if they get the emote.",
+					description = [[~L.SIMPLY_TARGET_ANY_CHICKEN_AND_SPAM_CHICKEN_AT_DESCRIPTION]],
 					-- #endif
 				qg = 620,	-- Chicken
 				maps = {
@@ -320,14 +447,14 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 					}),
 					i(11110, {	-- Westfall Chicken (PET!)
 						-- #if BEFORE 3.1.0
-						description = "A Horde player can get this pet if they have an Alliance character complete the quest itself and allow the Horde player to loot the egg.",
+						description = [[~L.A_HORDE_PLAYER_CAN_GET_THIS_PET_IF_DESCRIPTION]],
 						-- #endif
 					}),
 				},
 			}),
 			q(6281, {	-- Continue to Stormwind
 				-- #if AFTER CATA
-				description = "This quest gets marked as completed when you complete the quest 'Continue to Stormwind' (26394) in Stormwind.",
+				description = THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_1AC4E_DESCRIPTION,
 				-- #endif
 				sourceQuest = 6181,	-- A Swift Message
 				qg = 523,	-- Thor
@@ -1487,7 +1614,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 		}),
 		n(RARES, {
 			n(520, {	-- Brack
-				description = "Brack is running up and down the beach.",
+				description = [[~L.BRACK_IS_RUNNING_UP_AND_DOWN_THE_BEACH_DESCRIPTION]],
 				coords = {
 					{ 26.2, 65.6, WESTFALL },
 					{ 26.6, 56.4, WESTFALL },
@@ -1534,11 +1661,10 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			n(572, {	-- Leprithus
-				description =
 					-- #if AFTER CATA
-					"Spawns once a day in the evening, between about 20:00/8 PM and 22:00/10 PM server time.",
+					description = SPAWNS_ONCE_A_DAY_IN_THE_EVENING_BETWEEN_DESCRIPTION,
 					-- #else
-					"Spawns at BOTH the northern and west-most southern spawn points at approximately 20:00/8 PM server time. If you are quick, you could probably snag both.",
+					description = [[~L.SPAWNS_AT_BOTH_THE_NORTHERN_AND_WEST_MOST_DESCRIPTION]],
 					-- #endif
 				coords = {
 					-- #if AFTER CATA
@@ -1559,11 +1685,10 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			n(1424, {	-- Master Digger
-				description =
 					-- #if AFTER CATA
-					"Spawns inside Jangolode Mine, at the end of the cave.",
+					description = SPAWNS_INSIDE_JANGOLODE_MINE_AT_THE_END_OF_DESCRIPTION,
 					-- #else
-					"Spawns inside Jangolode Mine.",
+					description = [[~L.SPAWNS_INSIDE_JANGOLODE_MINE_DESCRIPTION]],
 					-- #endif
 				coord = { 46.2, 18.6, WESTFALL },
 				groups = {
@@ -1594,7 +1719,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				},
 			}),
 			n(519, {	-- Slark
-				description = "Slark is running around the beach.",
+				description = [[~L.SLARK_IS_RUNNING_AROUND_THE_BEACH_DESCRIPTION]],
 				coords = {
 					{ 26.2, 65.6, WESTFALL },
 					{ 26.6, 56.4, WESTFALL },
@@ -1817,7 +1942,7 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 				lvl = 10,
 			}),
 			i(2673, {	-- Coyote Meat
-				description = "Only drops from coyotes in Westfall.",
+				description = [[~L.ONLY_DROPS_FROM_COYOTES_IN_WESTFALL_DESCRIPTION]],
 				coord = { 49.4, 24.5, WESTFALL },	-- Furlbrow's Pumpkin Farm
 				crs = {
 					834,	-- Coyote
@@ -1970,11 +2095,11 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 			}),
 			-- #endif
 			i(2698, {	-- Recipe: Cooked Crab Claw (RECIPE!)
-				description = "Has a chance to drop from any creature in Westfall.\nRecommended farming spot: Murlocs in the north area.",
+				description = HAS_A_CHANCE_TO_DROP_FROM_ANY_CREATURE_81EDB_DESCRIPTION,
 			}),
 			-- #if AFTER CATA
 			i(728, {	-- Recipe: Westfall Stew (RECIPE!)
-				description = "Has a chance to drop from any creature in Westfall.\nRecommended: farm the Riverpaw Gnolls.",
+				description = HAS_A_CHANCE_TO_DROP_FROM_ANY_CREATURE_A6084_DESCRIPTION,
 			}),
 			-- #endif
 			i(821, {	-- Riverpaw Leather Vest

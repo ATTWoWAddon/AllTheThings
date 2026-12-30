@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AVAILABLE_ON_NEXT_DAY_AFTER_DRAGONSCALE_CAMP_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Available on next day after Dragonscale Camp quest chain finished.",
+	constant = "AVAILABLE_ON_NEXT_DAY_AFTER_DRAGONSCALE_CAMP_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available on next day after Dragonscale Camp quest chain finished.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成龙鳞营地任务链后的第二天解锁。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 	timeline = { ADDED_10_1_0 },
 	groups = {
@@ -1477,7 +1497,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 				},
 			}),
 			q(74495, {	-- The Tale of Hraxian
-				description = "Available on next day after Dragonscale Camp quest chain finished.",
+				description = AVAILABLE_ON_NEXT_DAY_AFTER_DRAGONSCALE_CAMP_QUEST_DESCRIPTION,
 				sourceQuests = {
 					73045,	-- Stain Removal
 					74996,	-- A Difficult Legacy

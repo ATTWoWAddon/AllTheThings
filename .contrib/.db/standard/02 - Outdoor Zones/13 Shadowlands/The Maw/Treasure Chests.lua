@@ -2,6 +2,134 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local START_CLIMBING_UP_AT_DESCRIPTION = createLocalizationString({
+	readable = "Start climbing up at 18.6, 39.0.",
+	constant = "START_CLIMBING_UP_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Start climbing up at |cFFFFFFFF18.6, 39.0|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从|cFFFFFFFF18.6, 39.0|r处开始向上攀爬。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CHEST_DOES_NOT_GLOW_OR_SPARKLE_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "This chest does not glow or sparkle. After the first loot of these chests, which will d...",
+	constant = "THIS_CHEST_DOES_NOT_GLOW_OR_SPARKLE_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This chest does not glow or sparkle. After the first loot of these chests, which will drop the key, they are repeatable and appear to just drop Stygia.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个宝箱不会发光或闪烁。首次拾取这些宝箱时会掉落钥匙，此后它们可以重复拾取，但看起来只会掉落冥殇。",
+		-- TODO: tw = "",
+	},
+});
+local IN_A_SMALL_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "In a small cave.",
+	constant = "IN_A_SMALL_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In a small cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在一个小洞穴里。",
+		-- TODO: tw = "",
+	},
+});
+local A_TINY_PAPER_SCRAP_ON_SOME_ROCKS_DESCRIPTION = createLocalizationString({
+	readable = "A tiny Paper Scrap on some rocks.",
+	constant = "A_TINY_PAPER_SCRAP_ON_SOME_ROCKS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "A tiny |cFFFFFFFFPaper Scrap|r on some rocks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "岩石上的一小片|cFFFFFFFF碎纸片|r。",
+		-- TODO: tw = "",
+	},
+});
+local ENTRANCE_AT_KEY_RING_IS_HANGING_ON_THE_DESCRIPTION = createLocalizationString({
+	readable = "Entrance at 66.9, 55.9. Key Ring is hanging on the right side wall.",
+	constant = "ENTRANCE_AT_KEY_RING_IS_HANGING_ON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Entrance at 66.9, 55.9.\n\nKey Ring is hanging on the right side wall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "入口位于66.9, 55.9。\n\n钥匙环挂在右侧的墙壁上。",
+		-- TODO: tw = "",
+	},
+});
+local ONCE_YOU_ARE_INSIDE_THE_CAVE_YOU_CAN_DESCRIPTION = createLocalizationString({
+	readable = "Once you are inside the cave, you can find the box of Torture Implements at the back, a...",
+	constant = "ONCE_YOU_ARE_INSIDE_THE_CAVE_YOU_CAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you are inside the cave, you can find the box of |cFFFFFFFFTorture Implements|r at the back, around |cFFFFFFFF72.8, 16.9|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入洞穴后，你可以在深处大约|cFFFFFFFF72.8, 16.9|r处找到装有|cFFFFFFFF拷问器具|r的箱子。",
+		-- TODO: tw = "",
+	},
+});
+local AT_THE_BACK_OF_THE_CAVE_BEHIND_A_DESCRIPTION = createLocalizationString({
+	readable = "At the back of the cave, behind a rock on the left side.",
+	constant = "AT_THE_BACK_OF_THE_CAVE_BEHIND_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At the back of the cave, behind a rock on the left side.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在洞穴深处，左侧一块岩石后面。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, THE_MAW, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -33,7 +161,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			o(369129, {	-- Nilganihmaht's Gold Band
-				description = "Start climbing up at |cFFFFFFFF18.6, 39.0|r.",
+				description = START_CLIMBING_UP_AT_DESCRIPTION,
 				coord = { 19.2, 32.3, THE_MAW },
 				timeline = { ADDED_9_1_0 },
 				groups = {
@@ -48,7 +176,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			o(369145, {	-- Helgarde Supply Cache
-				description = "This chest does not glow or sparkle. After the first loot of these chests, which will drop the key, they are repeatable and appear to just drop Stygia.",
+				description = THIS_CHEST_DOES_NOT_GLOW_OR_SPARKLE_AFTER_DESCRIPTION,
 				coords = {
 					{ 62.2, 51.6, THE_MAW },
 					{ 65.7, 61.2, THE_MAW },
@@ -84,7 +212,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			o(369224, {	-- Jeweled Heart of Ezekiel
-				description = "In a small cave.",
+				description = IN_A_SMALL_CAVE_DESCRIPTION,
 				coord = { 66.5, 62.2, THE_MAW },
 				questID = 64261,
 				timeline = { ADDED_9_1_0 },
@@ -93,7 +221,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(173841, {	-- Paper Scrap
-				description = "A tiny |cFFFFFFFFPaper Scrap|r on some rocks.",
+				description = A_TINY_PAPER_SCRAP_ON_SOME_ROCKS_DESCRIPTION,
 				coord = { 19.3, 33.5, THE_MAW },
 				groups = {
 					i(183063),	-- Words of the Warden
@@ -134,7 +262,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			o(369144, {	-- The Harrower's Key Ring
-				description = "Entrance at 66.9, 55.9.\n\nKey Ring is hanging on the right side wall.",
+				description = ENTRANCE_AT_KEY_RING_IS_HANGING_ON_THE_DESCRIPTION,
 				coords = {
 					{ 65.6, 60.0, THE_MAW },	-- Key Ring
 					{ 66.9, 55.9, THE_MAW },	-- Entrance
@@ -146,7 +274,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			n(173837, {	-- Torture Implements
-				description = "Once you are inside the cave, you can find the box of |cFFFFFFFFTorture Implements|r at the back, around |cFFFFFFFF72.8, 16.9|r.",
+				description = ONCE_YOU_ARE_INSIDE_THE_CAVE_YOU_CAN_DESCRIPTION,
 				coord = { 27.7, 20.2, THE_MAW },
 				groups = {
 					i(183060),	-- Box of Torments
@@ -166,7 +294,7 @@ maproot(SHADOWLANDS, THE_MAW, {
 				},
 			}),
 			o(368663, {	-- Lil'Abom's Right Hand
-				description = "At the back of the cave, behind a rock on the left side.",
+				description = AT_THE_BACK_OF_THE_CAVE_BEHIND_A_DESCRIPTION,
 				coord = { 38.5, 58.5, THE_MAW },
 				questID = 64008,
 				timeline = { ADDED_9_1_0 },

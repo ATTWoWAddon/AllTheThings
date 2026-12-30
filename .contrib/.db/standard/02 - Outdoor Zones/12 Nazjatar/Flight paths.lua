@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local MUST_COMPLETE_THE_ON_GHOSTLY_WINGS_QUEST_TO_DESCRIPTION = createLocalizationString({
+	readable = "Must complete the On Ghostly Wings quest to unlock this path.",
+	constant = "MUST_COMPLETE_THE_ON_GHOSTLY_WINGS_QUEST_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must complete the |cFFFFD700On Ghostly Wings|r quest to unlock this path.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须完成|cFFFFD700乘着幽灵之翼|r任务才能解锁此路径。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_COMPLETE_THE_WHERE_THE_ROAD_LEADS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Must complete the Where the Road Leads quest to unlock this path.",
+	constant = "MUST_COMPLETE_THE_WHERE_THE_ROAD_LEADS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must complete the |cFFFFD700Where the Road Leads|r quest to unlock this path.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须完成|cFFFFD700道路所向|r任务才能解锁此路径。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(NAZJATAR, {
 	timeline = { ADDED_8_2_0 },
 	groups = {
@@ -24,11 +62,11 @@ maproot(NAZJATAR, {
 			}),
 			fp(2403, {	-- Kelya's Grave
 				coord = { 74.2, 24.9, NAZJATAR },
-				description = "Must complete the |cFFFFD700On Ghostly Wings|r quest to unlock this path.",
+				description = MUST_COMPLETE_THE_ON_GHOSTLY_WINGS_QUEST_TO_DESCRIPTION,
 				sourceQuest = 56422,	-- On Ghostly Wings
 			}),
 			fp(2408, {	-- Mezzamere
-				description = "Must complete the |cFFFFD700Where the Road Leads|r quest to unlock this path.",
+				description = MUST_COMPLETE_THE_WHERE_THE_ROAD_LEADS_QUEST_DESCRIPTION,
 				coord = { 39.9, 54.1, NAZJATAR },
 				races = ALLIANCE_ONLY,
 				sourceQuest = 55175,	-- Where the Road Leads

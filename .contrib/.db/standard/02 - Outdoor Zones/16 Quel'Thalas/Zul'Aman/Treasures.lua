@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local UNLOCK_SEALING_ORBS_IN_NEARBY_TOWERS_DESCRIPTION = createLocalizationString({
+	readable = "Unlock 4 Sealing Orbs in nearby towers.",
+	constant = "UNLOCK_SEALING_ORBS_IN_NEARBY_TOWERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Unlock 4 Sealing Orbs in nearby towers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在附近的塔楼中解锁4个封印宝珠。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_RANDOMLY_AROUND_THE_COASTAL_AREAS_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "Spawns randomly around the coastal areas of the zone.",
+	constant = "SPAWNS_RANDOMLY_AROUND_THE_COASTAL_AREAS_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns randomly around the coastal areas of the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在该区域的沿海地带随机刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_RANDOMLY_AROUND_THE_AREA_OF_ATALABASI_DESCRIPTION = createLocalizationString({
+	readable = "Spawns randomly around the area of Atal'Abasi.",
+	constant = "SPAWNS_RANDOMLY_AROUND_THE_AREA_OF_ATALABASI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns randomly around the area of Atal'Abasi.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在阿塔阿巴希区域周围随机刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_RANDOMLY_AROUND_THE_AREA_OF_SPIRITPAW_BACKWOODS_DESCRIPTION = createLocalizationString({
+	readable = "Spawns randomly around the area of Spiritpaw Backwoods.",
+	constant = "SPAWNS_RANDOMLY_AROUND_THE_AREA_OF_SPIRITPAW_BACKWOODS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns randomly around the area of Spiritpaw Backwoods.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在灵爪林地一带随机刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_RANDOMLY_MOSTLY_AROUND_THE_AREA_OF_BROKEN_DESCRIPTION = createLocalizationString({
+	readable = "Spawns randomly (mostly) around the area of Broken Throne.",
+	constant = "SPAWNS_RANDOMLY_MOSTLY_AROUND_THE_AREA_OF_BROKEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns randomly (mostly) around the area of Broken Throne.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在破碎王座区域周围随机刷新（大多数情况下）。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 	n(TREASURES, {
 		header(HEADERS.Achievement, 62104, {	-- Midnight Lore Hunter
@@ -120,7 +212,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 				},
 			}),
 			o(617237, {	-- Sealed Twilight's Blade Bounty Cache
-				description = "Unlock 4 Sealing Orbs in nearby towers.",
+				description = UNLOCK_SEALING_ORBS_IN_NEARBY_TOWERS_DESCRIPTION,
 				provider = { "o", 617659 },	-- Sealed Twilight's Blade Bounty
 				coord = { 21.9, 77.4, MAP.MIDNIGHT.ZULAMAN },
 				questID = 93871,
@@ -195,7 +287,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 		}),
 		-- Repeatable Treasures, contain currencies, grays, potions, etc.
 		o(555462, {	-- Forgotten Amani Cache
-			description = "Spawns randomly around the coastal areas of the zone.",
+			description = SPAWNS_RANDOMLY_AROUND_THE_COASTAL_AREAS_OF_THE_DESCRIPTION,
 		}),
 		o(587912, {	-- Giant Grab Bag
 			coords = {
@@ -228,16 +320,16 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ZULAMAN, {
 			},
 		}),
 		o(587913, {	-- Shabby Stockpile
-			description = "Spawns randomly around the area of Atal'Abasi.",
+			description = SPAWNS_RANDOMLY_AROUND_THE_AREA_OF_ATALABASI_DESCRIPTION,
 		}),
 		o(582157, {	-- Spiritpaw Satchel
-			description = "Spawns randomly around the area of Spiritpaw Backwoods.",
+			description = SPAWNS_RANDOMLY_AROUND_THE_AREA_OF_SPIRITPAW_BACKWOODS_DESCRIPTION,
 		}),
 		o(583971, {	-- Stonewash Supplies
-			description = "Spawns randomly around the coastal areas of the zone.",
+			description = SPAWNS_RANDOMLY_AROUND_THE_COASTAL_AREAS_OF_THE_DESCRIPTION,
 		}),
 		o(582179, {	-- Twilight Ordnance
-			description = "Spawns randomly (mostly) around the area of Broken Throne.",
+			description = SPAWNS_RANDOMLY_MOSTLY_AROUND_THE_AREA_OF_BROKEN_DESCRIPTION,
 			coords = {
 				{ 20.9, 62.5, MAP.MIDNIGHT.ZULAMAN },
 				{ 21.6, 69.1, MAP.MIDNIGHT.ZULAMAN },

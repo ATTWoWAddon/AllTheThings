@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_AVAILABLE_IF_YOU_COMPLETE_ALL_OF_PELODISS_DESCRIPTION = createLocalizationString({
+	readable = "Only available if you complete all of Pelodis's quests before any of Nemea's quests.",
+	constant = "ONLY_AVAILABLE_IF_YOU_COMPLETE_ALL_OF_PELODISS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if you complete all of Pelodis's quests before any of Nemea's quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在你完成涅墨亚的任何任务之前先完成佩洛迪斯的全部任务时才能获得。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IF_YOU_COMPLETE_ALL_OF_NEMEAS_DESCRIPTION = createLocalizationString({
+	readable = "Only available if you complete all of Nemea's quests before any of Pelodis's quests.",
+	constant = "ONLY_AVAILABLE_IF_YOU_COMPLETE_ALL_OF_NEMEAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if you complete all of Nemea's quests before any of Pelodis's quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在你完成佩洛迪斯的任何任务之前先完成涅墨亚的全部任务时才能获得。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, BASTION, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
@@ -1553,7 +1591,7 @@ maproot(SHADOWLANDS, BASTION, {
 				}),
 				-- Nemea
 				q(58184, {	-- Antiquated Methodology
-					description = "Only available if you complete all of Pelodis's quests before any of Nemea's quests.",
+					description = ONLY_AVAILABLE_IF_YOU_COMPLETE_ALL_OF_PELODISS_DESCRIPTION,
 					sourceQuests = { 57937 },	-- Tactical Formation
 					altQuests = { 58185 },	-- Success Without Soul
 					provider = { "n", 158765 },	-- Pelodis
@@ -1651,7 +1689,7 @@ maproot(SHADOWLANDS, BASTION, {
 				}),
 				-- Pelodis
 				q(58185, {	-- Success Without Soul
-					description = "Only available if you complete all of Nemea's quests before any of Pelodis's quests.",
+					description = ONLY_AVAILABLE_IF_YOU_COMPLETE_ALL_OF_NEMEAS_DESCRIPTION,
 					sourceQuests = { 58042 },	-- On Larion Wings
 					altQuests = { 58184 },	-- Antiquated Methodology
 					provider = { "n", 157696 },	-- Nemea

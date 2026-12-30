@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPS_FROM_ANY_MARINE_MOB_IN_THE_ZONE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any marine mob in the zone.",
+	constant = "DROPS_FROM_ANY_MARINE_MOB_IN_THE_ZONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any marine mob in the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由该区域内的任何海洋怪物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local FLY_TO_CRIMSON_THICKET_SURAMAR_KILL_THE_HEARTWOOD_DESCRIPTION = createLocalizationString({
+	readable = "Fly to Crimson Thicket, Suramar. Kill the Heartwood stag. 3-4 and you should have it.",
+	constant = "FLY_TO_CRIMSON_THICKET_SURAMAR_KILL_THE_HEARTWOOD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fly to Crimson Thicket, Suramar. Kill the Heartwood stag. 3-4 and you should have it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "飞到苏拉玛的绯红丛林，击杀心木雄鹿。击杀3-4只后，你应该就能获得它。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, SURAMAR, {
 	n(ZONE_DROPS, {
 		i(133817, {	-- Recipe: Suramar Surf and Turf [Rank 1] (RECIPE!)
@@ -11,7 +49,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			},
 		}),
 		i(141011, {	-- Recipe: Surf
-			description = "Drops from any marine mob in the zone.",
+			description = DROPS_FROM_ANY_MARINE_MOB_IN_THE_ZONE_DESCRIPTION,
 			crs = {
 				99720,	-- Coastal Spikeback
 				99506,	-- Colossal Striper
@@ -29,7 +67,7 @@ maproot(BROKEN_ISLES, SURAMAR, {
 			},
 		}),
 		i(141012, {	-- Recipe: Turf
-			description = "Fly to Crimson Thicket, Suramar. Kill the Heartwood stag. 3-4 and you should have it.",
+			description = FLY_TO_CRIMSON_THICKET_SURAMAR_KILL_THE_HEARTWOOD_DESCRIPTION,
 		}),
 		i(136851, {	-- Commander Domitille's Helm (QS!)
 			cr = 106275,	-- Commander Domitille

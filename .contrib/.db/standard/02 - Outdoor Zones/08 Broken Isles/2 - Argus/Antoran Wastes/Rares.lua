@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local RUN_THROUGH_ALL_THREE_RUNES_TO_SUMMON_THE_DESCRIPTION = createLocalizationString({
+	readable = "Run through all three runes to summon the rare. He will give you a debuff that will ins...",
+	constant = "RUN_THROUGH_ALL_THREE_RUNES_TO_SUMMON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Run through all three runes to summon the rare. He will give you a debuff that will instantly kill you, ignoring immunities, unless you kill him before it expires or you walk into Doom Stars.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "依次跑过全部三枚符文，以召唤该稀有精英。他会给你施加一个减益效果，除非你在效果结束前击杀他，或者走进末日之星，否则该效果会无视免疫效果将你瞬间击杀。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_IMP_MEAT_FROM_FELSPAWN_IMPS_AND_COMBINE_DESCRIPTION = createLocalizationString({
+	readable = "Collect 100 Imp Meat from Felspawn Imps and combine them to create a Disgusting Feast....",
+	constant = "COLLECT_IMP_MEAT_FROM_FELSPAWN_IMPS_AND_COMBINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect 100 |cFFFFD700Imp Meat|r from Felspawn Imps and combine them to create a |cFFFFD700Disgusting Feast|r. Place the feast at the cave's northern fel pool to summon the rare.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从魔化小鬼身上收集100个|cFFFFD700小鬼肉|r，将它们合成为|cFFFFD700令人作呕的盛宴|r。把盛宴放在洞穴北部的邪能池旁，以召唤该稀有精英。",
+		-- TODO: tw = "",
+	},
+});
+local THE_GRIMOIRE_ONLY_DROPS_WHEN_RADIX_IS_IN_DESCRIPTION = createLocalizationString({
+	readable = "The grimoire only drops when Radix is in stasis and you have to rightclick to activate...",
+	constant = "THE_GRIMOIRE_ONLY_DROPS_WHEN_RADIX_IS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The grimoire only drops when Radix is in stasis and you have to rightclick to activate him.\nIf Radix is already active and has no loot, not even greys, then you can't loot the grimoire for this day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这本魔典只会在拉迪克斯处于停滞状态时掉落，而你需要右键点击才能激活他。\n如果拉迪克斯已经处于激活状态，并且没有战利品，连灰色物品都没有，那你当天就无法拾取这本魔典了。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_REACH_THIS_RARE_YOU_MUST_DESCRIPTION = createLocalizationString({
+	readable = "In order to reach this rare you must use the Observer's Locus Resonator, purchaseable f...",
+	constant = "IN_ORDER_TO_REACH_THIS_RARE_YOU_MUST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to reach this rare you must use the Observer's Locus Resonator, purchaseable from Orix the All-Seer, use someone else's portal, or use an item like Falling Flame with a Goblin Glider to help you land in the correct place.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要到达该稀有精英处，你必须使用观察者的定位共鸣器（可从全视者奥里克斯处购买）、使用其他人的传送门，或者使用类似坠落烈焰的物品并搭配地精滑翔器工具包，帮助你在正确的位置着陆。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 	n(RARES, {
 		n(127090, {	-- Admiral Rel'var
@@ -52,7 +126,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 			},
 		}),
 		n(127703, {	-- Doomcaster Suprax
-			description = "Run through all three runes to summon the rare. He will give you a debuff that will instantly kill you, ignoring immunities, unless you kill him before it expires or you walk into Doom Stars.",
+			description = RUN_THROUGH_ALL_THREE_RUNES_TO_SUMMON_THE_DESCRIPTION,
 			questID = 48968,
 			isDaily = true,
 			coord = { 58.0, 12.0, ANTORAN_WASTES },
@@ -107,7 +181,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 			},
 		}),
 		n(127705, {	-- Mother Rosula
-			description = "Collect 100 |cFFFFD700Imp Meat|r from Felspawn Imps and combine them to create a |cFFFFD700Disgusting Feast|r. Place the feast at the cave's northern fel pool to summon the rare.",
+			description = COLLECT_IMP_MEAT_FROM_FELSPAWN_IMPS_AND_COMBINE_DESCRIPTION,
 			modelScale = 0.63,
 			questID = 48970,
 			isDaily = true,
@@ -136,13 +210,13 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 			coord  = { 72.5, 67.5, ANTORAN_WASTES },
 			groups = {
 				i(212778, {	-- Grimoire of the Vile Tyrant (CI!)
-					description = "The grimoire only drops when Radix is in stasis and you have to rightclick to activate him.\nIf Radix is already active and has no loot, not even greys, then you can't loot the grimoire for this day.",
+					description = THE_GRIMOIRE_ONLY_DROPS_WHEN_RADIX_IS_IN_DESCRIPTION,
 					timeline = { ADDED_10_2_5 },
 				}),
 			},
 		}),
 		n(127706, {	-- Rezira the Seer
-			description = "In order to reach this rare you must use the Observer's Locus Resonator, purchaseable from Orix the All-Seer, use someone else's portal, or use an item like Falling Flame with a Goblin Glider to help you land in the correct place.",
+			description = IN_ORDER_TO_REACH_THIS_RARE_YOU_MUST_DESCRIPTION,
 			questID = 48971,
 			isDaily = true,
 			coord = { 65.4, 81.4, ANTORAN_WASTES },
@@ -152,7 +226,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 			},
 		}),
 		n(127700, {	-- Squadron Commander Vishax
-			description = "Collect |cFFFFFFFFSmashed Portal Generator|r, |cFFFFFFFFConductive Sheath|r, |cFFFFFFFFArc Circuit|r and |cFFFFFFFFPower Cell|r from the elite Demons on the Terminus docks and ship, and combine them to create |cFFFFFFFFVishax's Portal Generator|r.\n\nOnce you create the item you will get a follow-up Quest to power up the portal to the rare.",
+			description = [[~L.COLLECT_SMASHED_PORTAL_GENERATOR_CONDUCTIVE_SHEATH_ARC_CIRCUIT_DESCRIPTION]],
 			modelScale = 0.63,
 			questID = 48967,
 			isDaily = true,
@@ -183,7 +257,7 @@ maproot(BROKEN_ISLES, ARGUS, ANTORAN_WASTES, {
 			},
 		}),
 		n(126115, {	-- Ven'orn
-			description = "Inside the cave.",
+			description = [[~L.INSIDE_THE_CAVE_DESCRIPTION]],
 			questID = 48811,
 			isDaily = true,
 			coord = { 66.4, 54.2, ANTORAN_WASTES },

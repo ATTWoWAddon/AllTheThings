@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local POPS_UP_ON_ALTS_THE_FIRST_TIME_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Pops up on Alts the first time you enter Sanctum of Light and leads you to the Scouting...",
+	constant = "POPS_UP_ON_ALTS_THE_FIRST_TIME_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pops up on Alts the first time you enter Sanctum of Light and leads you to the Scouting Map so you can chose where to start your Campaign.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "其他角色首次进入圣光秘殿时会出现，并引导你前往侦察地图，以便选择开始战役的区域。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_COMPLETING_ONE_OF_THE_OPTIONAL_ZONES_DESCRIPTION = createLocalizationString({
+	readable = "Available after completing one of the optional zones after Eversong's campaign.",
+	constant = "AVAILABLE_AFTER_COMPLETING_ONE_OF_THE_OPTIONAL_ZONES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after completing one of the optional zones after Eversong's campaign.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在完成永歌战役后，完成其中一个可选区域即可解锁。",
+		-- TODO: tw = "",
+	},
+});
+local BECOMES_AVAILABLE_AFTER_ACCEPTING_A_PATH_FORWARD_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available after accepting 'A Path Forward' (92689).",
+	constant = "BECOMES_AVAILABLE_AFTER_ACCEPTING_A_PATH_FORWARD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available after accepting 'A Path Forward' (92689).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受“前进之路”（92689）后解锁。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_THE_CUTSCENE_DURING_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after the cutscene during 'From Darkness, Light' (90867).",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_THE_CUTSCENE_DURING_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after the cutscene during 'From Darkness, Light' (90867).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“黑暗之中，光明”（90867）任务的过场动画结束后可进行此对话。",
+		-- TODO: tw = "",
+	},
+});
+local BECOMES_AVAILABLE_AFTER_ENTERING_THE_SCARLET_MONASTERY_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available after entering the Scarlet Monastery.",
+	constant = "BECOMES_AVAILABLE_AFTER_ENTERING_THE_SCARLET_MONASTERY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available after entering the Scarlet Monastery.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入血色修道院后解锁。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, {
 	timeline = { ADDED_12_0_1_LAUNCH },
 	groups = {
@@ -11,12 +103,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 				coord = { 55.7, 70.0, MAP.MIDNIGHT.SILVERMOON_CITY },
 			}),
 			q(94993, {	-- Adventuring in Midnight (Horde only?)
-				description = "Pops up on Alts the first time you enter Sanctum of Light and leads you to the Scouting Map so you can chose where to start your Campaign.",
+				description = POPS_UP_ON_ALTS_THE_FIRST_TIME_YOU_DESCRIPTION,
 				coord = { 45.7, 67.7, MAP.MIDNIGHT.SILVERMOON_CITY },
 				lockCriteria = { 1, "lvl", 80 },	-- Added because this quest pops up only on Alts and can't be completed on a Main Character.	-- Exo
 			}),
 			q(91854, {	-- Deepening Shadows
-				description = "Available after completing one of the optional zones after Eversong's campaign.",
+				description = AVAILABLE_AFTER_COMPLETING_ONE_OF_THE_OPTIONAL_ZONES_DESCRIPTION,
 				qg = 248631,	-- Commander Koruth Mountainfist
 				coord = { 45.4, 70.2, MAP.MIDNIGHT.SILVERMOON_CITY },
 				groups = {
@@ -1298,7 +1390,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						coord = { 45.4, 70.3, MAP.MIDNIGHT.SILVERMOON_CITY },
 					}),
 					q(90876, {	-- Reluctant Hand
-						description = "Becomes available after accepting 'A Path Forward' (92689).",
+						description = BECOMES_AVAILABLE_AFTER_ACCEPTING_A_PATH_FORWARD_DESCRIPTION,
 						sourceQuest = 92689,	-- A Path Forward
 						qg = 244701,	-- Grand Magister Rommath
 						coord = { 53.4, 60.1, MAP.MIDNIGHT.SILVERMOON_CITY },
@@ -1318,7 +1410,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						},
 					}),
 					q(90871, {	-- The Silversun Compact
-						description = "Becomes available after accepting 'A Path Forward' (92689).",
+						description = BECOMES_AVAILABLE_AFTER_ACCEPTING_A_PATH_FORWARD_DESCRIPTION,
 						sourceQuest = 92689,	-- A Path Forward
 						qg = 244699,	-- Vereesa Windrunner
 						coord = { 40.1, 89.5, MAP.MIDNIGHT.SILVERMOON_CITY },
@@ -1371,21 +1463,21 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 					------ Stay awhile and listen ------
 					hqt(92802, {	-- Stay awhile and listen: Arator
 						name = "Stay awhile and listen: Arator",
-						description = "Dialogue becomes available after the cutscene during 'From Darkness, Light' (90867).",
+						description = DIALOGUE_BECOMES_AVAILABLE_AFTER_THE_CUTSCENE_DURING_FROM_DESCRIPTION,
 						sourceQuest = 90862,	-- In Times of Need
 						qg = 246789,	-- Arator
 						coord = { 52.6, 45.9, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
 					}),
 					hqt(92810, {	-- Stay awhile and listen: Faerin Lothar
 						name = "Stay awhile and listen: Faerin Lothar",
-						description = "Dialogue becomes available after the cutscene during 'From Darkness, Light' (90867).",
+						description = DIALOGUE_BECOMES_AVAILABLE_AFTER_THE_CUTSCENE_DURING_FROM_DESCRIPTION,
 						sourceQuest = 90862,	-- In Times of Need
 						qg = 253144,	-- Faerin Lothar
 						coord = { 53.2, 47.4, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
 					}),
 					hqt(92757, {	-- Stay awhile and listen: Grand Magister Rommath
 						name = "Stay awhile and listen: Grand Magister Rommath",
-						description = "Dialogue becomes available after the cutscene during 'From Darkness, Light' (90867).",
+						description = DIALOGUE_BECOMES_AVAILABLE_AFTER_THE_CUTSCENE_DURING_FROM_DESCRIPTION,
 						sourceQuest = 90862,	-- In Times of Need
 						qg = 244578,	-- Grand Magister Rommath
 						coord = { 51.2, 44.5, MAP.MIDNIGHT.ISLE_OF_QUELDANAS },
@@ -1955,7 +2047,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, {
 						maps = { 2662 },	-- Scarlet Monastery
 					}),
 					q(95745, {	-- Blood on the Flagstones
-						description = "Becomes available after entering the Scarlet Monastery.",
+						description = BECOMES_AVAILABLE_AFTER_ENTERING_THE_SCARLET_MONASTERY_DESCRIPTION,
 						sourceQuest = 95744,	-- A Scarlet Trail
 						qg = 265275,	-- Renault Mograine
 						coord = { 33.5, 78.4, 2662 },	-- Scarlet Monastery

@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local BECOMES_AVAILABLE_DURING_TO_FORSAKEN_FORWARD_COMMAND_AND_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available during To Forsaken Forward Command and is no longer available after T...",
+	constant = "BECOMES_AVAILABLE_DURING_TO_FORSAKEN_FORWARD_COMMAND_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available during |cFFFFD700To Forsaken Forward Command|r and is no longer available after |cFFFFD700The Great Escape|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFD700前往被遗忘者前线指挥部|r期间可以接取，完成|cFFFFD700大逃亡|r后便无法再获取。",
+		-- TODO: tw = "",
+	},
+});
+local IF_FORWARD_COMMANDER_ONSLAUGHT_IS_DEAD_YOU_CAN_DESCRIPTION = createLocalizationString({
+	readable = "If Forward Commander Onslaught is dead, you can turn this quest in to Deathguard Podrig...",
+	constant = "IF_FORWARD_COMMANDER_ONSLAUGHT_IS_DEAD_YOU_CAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If Forward Commander Onslaught is dead, you can turn this quest in to |cFFFFD700Deathguard Podrig|r at |cFFFFD700The Sepulcher|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果前线指挥官昂斯劳特已经死亡，你可以将此任务交给|cFFFFD700瑟伯切尔|r的|cFFFFD700死亡守卫波德里格|r。",
+		-- TODO: tw = "",
+	},
+});
+local UPON_COMPLETING_THE_QUEST_CHAIN_NON_WORGEN_PLAYERS_DESCRIPTION = createLocalizationString({
+	readable = "Upon completing the quest chain, non-Worgen players can relog and the toy will appear i...",
+	constant = "UPON_COMPLETING_THE_QUEST_CHAIN_NON_WORGEN_PLAYERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Upon completing the quest chain, non-Worgen players can relog and the toy will appear in your Toy Box automatically. As a worgan you can loot the bouquet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成该任务线后，非狼人玩家可以重新登录，玩具就会自动出现在你的玩具箱中。如果你是狼人，你可以直接拾取花束。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, RUINS_OF_GILNEAS, {
 	icon =
 		-- #if AFTER 8.3.0
@@ -26,7 +82,7 @@ maproot(EASTERN_KINGDOMS, RUINS_OF_GILNEAS, {
 				cr = 45479,	-- Bat Handler Doomair <Flight Master>
 				altQuests = { 27438 },	-- The Great Escape
 				sourceQuest = 27290,	-- To Forsaken Forward Command
-				description = "Becomes available during |cFFFFD700To Forsaken Forward Command|r and is no longer available after |cFFFFD700The Great Escape|r.",
+				description = BECOMES_AVAILABLE_DURING_TO_FORSAKEN_FORWARD_COMMAND_AND_DESCRIPTION,
 				coord = { 57.2, 17.8, RUINS_OF_GILNEAS },
 				races = HORDE_ONLY,
 			}),
@@ -93,7 +149,7 @@ maproot(EASTERN_KINGDOMS, RUINS_OF_GILNEAS, {
 				},
 			}),
 			q(27322, {	-- Korok's Second Head
-				description = "If Forward Commander Onslaught is dead, you can turn this quest in to |cFFFFD700Deathguard Podrig|r at |cFFFFD700The Sepulcher|r.",
+				description = IF_FORWARD_COMMANDER_ONSLAUGHT_IS_DEAD_YOU_CAN_DESCRIPTION,
 				sourceQuest = 27290,	-- To Forsaken Forward Command
 				qs = 60956,	-- Korok's Second Head (QS!)
 				races = HORDE_ONLY,
@@ -417,7 +473,7 @@ maproot(EASTERN_KINGDOMS, RUINS_OF_GILNEAS, {
 			i(67108),	-- Lord Godfrey's Old Spectacles
 		})),
 		n(TREASURES, {
-			description = "Upon completing the quest chain, non-Worgen players can relog and the toy will appear in your Toy Box automatically. As a worgan you can loot the bouquet.",
+			description = UPON_COMPLETING_THE_QUEST_CHAIN_NON_WORGEN_PLAYERS_DESCRIPTION,
 			sourceQuests = {
 				79137,	-- The Wall between Us
 				78190,	-- What We Left Behind

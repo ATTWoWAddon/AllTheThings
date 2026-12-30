@@ -2,12 +2,32 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local LOCATED_IN_A_CAVE_BEHIND_A_WATERFALL_DESCRIPTION = createLocalizationString({
+	readable = "Located in a cave behind a waterfall.",
+	constant = "LOCATED_IN_A_CAVE_BEHIND_A_WATERFALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located in a cave behind a waterfall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于瀑布后面的洞穴中。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(ZANDALAR, ZULDAZAR, {
 	timeline = { ADDED_8_0_1 },
 	groups = {
 		n(TREASURES, {
 			o(288596, {	-- Cache of Secrets
-				description = "Located in a cave behind a waterfall.",
+				description = LOCATED_IN_A_CAVE_BEHIND_A_WATERFALL_DESCRIPTION,
 				questID = 51338,
 				coord = { 46.3, 26.6, DAZARALOR },
 			}),

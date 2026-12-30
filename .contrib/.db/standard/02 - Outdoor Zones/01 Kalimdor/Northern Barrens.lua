@@ -1,3 +1,149 @@
+-- Descriptions used by this file.
+local CAN_BE_FOUND_UNDER_LARGE_TREES_ALONGSIDE_PLAINSLAND_DESCRIPTION = createLocalizationString({
+	readable = "Can be found under large trees alongside Plainsland Cheetahs.",
+	constant = "CAN_BE_FOUND_UNDER_LARGE_TREES_ALONGSIDE_PLAINSLAND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found under large trees alongside Plainsland Cheetahs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在大型树木下、与平原猎豹一起找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_AT_THE_DRY_HILLS_ALONGSIDE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found at The Dry Hills, alongside Witchwing Harpies.",
+	constant = "CAN_BE_FOUND_AT_THE_DRY_HILLS_ALONGSIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found at The Dry Hills, alongside Witchwing Harpies.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在干涸山丘与巫翼鹰身女妖一同找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_FOR_CHARACTERS_WHO_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available for characters who haven't started questing in Dustwallow...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_FOR_CHARACTERS_WHO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available for characters who haven't started questing in Dustwallow Marsh, and requires the completion of the breadcrumb quest 'The Call of Kalimdor'. Said quest can be obtained from an ogre swimming in a circle near the pier at Booty Bay in The Cape of Stranglethorn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅对尚未在尘泥沼泽开始任务线的角色开放，并且需要先完成引导任务“卡利姆多的呼唤”。该任务可以从荆棘谷海角的藏宝海湾码头附近一名绕圈游泳的食人魔处获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_FOR_CHARACTERS_WHO_6F479_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available for characters who haven't started questing in Dustwallow...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_FOR_CHARACTERS_WHO_6F479_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available for characters who haven't started questing in Dustwallow Marsh, and requires the completion of the breadcrumb quest 'The Call of Kalimdor'. Said quest can be obtained from Corporal Jeyne on the pier at Booty Bay in The Cape of Stranglethorn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅对尚未在尘泥沼泽开始任务线的角色开放，并且需要先完成引导任务“卡利姆多的呼唤”。该任务可以从荆棘谷海角的藏宝海湾码头上的杰恩下士处获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_A_STAND_ALONE_QUEST_INVOLVING_DESCRIPTION = createLocalizationString({
+	readable = "This quest is a stand-alone quest involving level 30 raptors and have nothing to do wit...",
+	constant = "THIS_QUEST_IS_A_STAND_ALONE_QUEST_INVOLVING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is a stand-alone quest involving level 30 raptors and have nothing to do with the level 35 Kor'kron soldiers around the zone. The level 35 soldiers got added with patch 5.3.0 as part of the late MoP storyline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务是一个独立任务，涉及30级的迅猛龙，与该区域周围35级的库卡隆士兵毫无关系。这些35级士兵是5.3.0补丁作为《熊猫人之谜》后期剧情的一部分加入的。",
+		-- TODO: tw = "",
+	},
+});
+local PREVIOUSLY_DROPPING_IN_FRAY_ISLAND_IT_IS_CURRENTLY_DESCRIPTION = createLocalizationString({
+	readable = "Previously dropping in Fray Island, it is currently considered unobtainable.",
+	constant = "PREVIOUSLY_DROPPING_IN_FRAY_ISLAND_IT_IS_CURRENTLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Previously dropping in Fray Island, it is currently considered unobtainable.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此前掉落于弗雷岛，目前被认为已无法获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_SHIRT_IS_EXPECTED_TO_BECOME_UNOBTAINABLE_WITH_DESCRIPTION = createLocalizationString({
+	readable = "This shirt is expected to become unobtainable with Cataclysm. For the purposes of colle...",
+	constant = "THIS_SHIRT_IS_EXPECTED_TO_BECOME_UNOBTAINABLE_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This shirt is expected to become unobtainable with Cataclysm. For the purposes of collecting, get it now and stock up on extras!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "预计此衬衣将随《大地的裂变》的开放而绝版。为了收藏，趁现在获取并多囤几件吧！",
+		-- TODO: tw = "",
+	},
+});
+local USED_TO_OPEN_KOLKARS_BOOTY_DESCRIPTION = createLocalizationString({
+	readable = "Used to open Kolkar's Booty.",
+	constant = "USED_TO_OPEN_KOLKARS_BOOTY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Used to open Kolkar's Booty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "用于打开科尔卡的宝藏。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --         Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -52,10 +198,10 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 			}},
 			groups = {
 				pet(474, {	-- Cheetah Cub (PET!)
-					description = "Can be found under large trees alongside Plainsland Cheetahs.",
+					description = CAN_BE_FOUND_UNDER_LARGE_TREES_ALONGSIDE_PLAINSLAND_DESCRIPTION,
 				}),
 				pet(1157, {	-- Harpy Youngling (PET!)
-					description = "Can be found at The Dry Hills, alongside Witchwing Harpies.",
+					description = CAN_BE_FOUND_AT_THE_DRY_HILLS_ALONGSIDE_DESCRIPTION,
 					timeline = { ADDED_5_1_0 },
 				}),
 				pet(386),	-- Prairie Dog (PET!)
@@ -182,7 +328,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 		n(PROFESSIONS, {
 			prof(FISHING, {
 				i(6651, {	-- Broken Wine Bottle
-					description = "Drops from fishing in the Sludge Fen.",
+					description = [[~L.DROPS_FROM_FISHING_IN_THE_SLUDGE_FEN_DESCRIPTION]],
 					coord = { 57.0, 17.0, NORTHERN_BARRENS },
 				}),
 			}),
@@ -552,7 +698,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				groups = {
 					recipe(3599),	-- Searing Totem
 					i(5176, {	-- Fire Totem
-						description = "You must keep this in your bags forever.",
+						description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 					}),
 					-- #if NOT ANYCLASSIC
 					i(6654, {	-- Torch of the Eternal Flame
@@ -721,7 +867,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				groups = {
 					recipe(5394),	-- Healing Stream Totem
 					i(5177, {	-- Water Totem
-						description = "You must keep this in your bags forever.",
+						description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1267,7 +1413,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				races = HORDE_ONLY,
 			}),
 			q(26701, {	-- Flight to Brackenwall
-				description = "This quest is only available for characters who haven't started questing in Dustwallow Marsh, and requires the completion of the breadcrumb quest 'The Call of Kalimdor'. Said quest can be obtained from an ogre swimming in a circle near the pier at Booty Bay in The Cape of Stranglethorn.",
+				description = THIS_QUEST_IS_ONLY_AVAILABLE_FOR_CHARACTERS_WHO_DESCRIPTION,
 				sourceQuest = 26696,	-- The Call of Kalimdor
 				qg = 3391,	-- Gazlowe
 				coord = { 68.4, 69.0, NORTHERN_BARRENS },
@@ -1276,7 +1422,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				lvl = 35,
 			}),
 			q(26702, {	-- Flight to Theramore
-				description = "This quest is only available for characters who haven't started questing in Dustwallow Marsh, and requires the completion of the breadcrumb quest 'The Call of Kalimdor'. Said quest can be obtained from Corporal Jeyne on the pier at Booty Bay in The Cape of Stranglethorn.",
+				description = THIS_QUEST_IS_ONLY_AVAILABLE_FOR_CHARACTERS_WHO_6F479_DESCRIPTION,
 				sourceQuest = 26596,	-- The Call of Kalimdor
 				qg = 3391,	-- Gazlowe
 				coord = { 68.4, 69.0, NORTHERN_BARRENS },
@@ -2420,7 +2566,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				lvl = 25,
 			}),
 			q(1498, {	-- Path of Defense
-				description = "Completing this quest prevents you from accepting \"Speak with Dillinger\" and \"Ulag the Cleaver\" in Silverpine Forest.",
+				description = [[~L.COMPLETING_THIS_QUEST_PREVENTS_YOU_FROM_ACCEPTING_SPEAK_DESCRIPTION]],
 				sourceQuest = 1505,	-- Veteran Uzzek
 				qg = 5810,	-- Uzzek
 				coord = { 61.38, 21.11, THE_BARRENS },
@@ -2614,7 +2760,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				lvl = 10,
 			}),
 			q(866,	{	-- Root Samples
-				description = "To access this quest, you must have at least 40 skill in Herbalism.",
+				description = [[~L.TO_ACCESS_THIS_QUEST_YOU_MUST_HAVE_AT_DESCRIPTION]],
 				qg = 3446,	-- Mebok Mizzyrix
 				coords = {
 					-- #if AFTER CATA
@@ -3880,7 +4026,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 			}),
 			q(14068, {	-- Waptor Twapping
 				-- #if AFTER 9.0.1
-				description = "This quest is a stand-alone quest involving level 30 raptors and have nothing to do with the level 35 Kor'kron soldiers around the zone. The level 35 soldiers got added with patch 5.3.0 as part of the late MoP storyline.",
+				description = THIS_QUEST_IS_A_STAND_ALONE_QUEST_INVOLVING_DESCRIPTION,
 				-- #endif
 				qg = 34828,	-- Kala'ma
 				coord = { 62.0, 63.2, NORTHERN_BARRENS },
@@ -3974,7 +4120,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 					{ 49.1, 33.9, THE_BARRENS },
 					-- #endif
 				},
-				description = "Roams around the waterfall just outside the Wailing Caverns dungeon portal.",
+				description = [[~L.ROAMS_AROUND_THE_WATERFALL_JUST_OUTSIDE_THE_WAILING_DESCRIPTION]],
 				groups = {
 					i(5423),	-- Boahn's Fang
 					i(5422),	-- Brambleweed Leggings
@@ -4174,7 +4320,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				},
 			}),
 			n(3652, {	-- Trigore the Lasher
-				description = "Inside the pool of water outside the Wailing Caverns dungeon portal.",
+				description = [[~L.INSIDE_THE_POOL_OF_WATER_OUTSIDE_THE_WAILING_DESCRIPTION]],
 				coords = {
 					-- #if AFTER CATA
 					{ 42.6, 64.0, NORTHERN_BARRENS },
@@ -4190,7 +4336,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 		}),
 		n(TREASURES, {
 			o(3743, {	-- Fissure Plant
-				description = "Appears for about two minutes after the Dried Seeds are used on the Bubbling Fissure during The Stagnant Oasis.",
+				description = [[~L.APPEARS_FOR_ABOUT_TWO_MINUTES_AFTER_THE_DRIED_DESCRIPTION]],
 				coord = { 55.9, 80.5, NORTHERN_BARRENS },
 				groups = {
 					i(5066),	-- Fissure Plant
@@ -4406,7 +4552,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 					{ 61.8, 38.2, THE_BARRENS },
 					-- #endif
 				},
-				description = "Travels on the road between Ratchet and The Crossroads.",
+				description = [[~L.TRAVELS_ON_THE_ROAD_BETWEEN_RATCHET_AND_THE_DESCRIPTION]],
 				groups = {
 					i(4765, {	-- Enamelled Broadsword
 						isLimited = true,
@@ -4630,11 +4776,10 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 		}),
 		n(ZONE_DROPS, {
 			i(5107, {	-- Deckhand's Shirt
-				description =
 					-- #if AFTER 4.0.3
-					"Previously dropping in Fray Island, it is currently considered unobtainable.",
+					description = PREVIOUSLY_DROPPING_IN_FRAY_ISLAND_IT_IS_CURRENTLY_DESCRIPTION,
 					-- #else
-					"This shirt is expected to become unobtainable with Cataclysm. For the purposes of collecting, get it now and stock up on extras!",
+					description = THIS_SHIRT_IS_EXPECTED_TO_BECOME_UNOBTAINABLE_WITH_DESCRIPTION,
 					-- #endif
 				timeline = { ADDED_1_11_1, REMOVED_4_0_3 },	-- Likely Removed	-- 13th May 2025	-- Goldenshacal
 																-- If somebody gets it, we can remove the timeline & set a note here since people are asking every couple months
@@ -4657,7 +4802,7 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				},
 			})),
 			i(5020, {	-- Kolkar Booty Key
-				description = "Used to open Kolkar's Booty.",
+				description = USED_TO_OPEN_KOLKARS_BOOTY_DESCRIPTION,
 				timeline = { ADDED_1_11_1 },
 				crs = {
 					3394,	-- Barak Kodobane
@@ -4683,10 +4828,10 @@ maproot(KALIMDOR, NORTHERN_BARRENS, {
 				},
 			})),
 			i(6663, {	-- Recipe: Elixir of Giant Growth (RECIPE!)
-				description = "Can drop from any creature in the Barrens.",
+				description = [[~L.CAN_DROP_FROM_ANY_CREATURE_IN_THE_BARRENS_DESCRIPTION]],
 			}),
 			i(6661, {	-- Recipe: Savory Deviate Delight (RECIPE!)
-				description = "Can drop from any creature in the Barrens.",
+				description = [[~L.CAN_DROP_FROM_ANY_CREATURE_IN_THE_BARRENS_DESCRIPTION]],
 			}),
 		}),
 	},

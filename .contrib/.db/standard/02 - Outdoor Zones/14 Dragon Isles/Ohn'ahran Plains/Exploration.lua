@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_NODE_CAN_ONLY_BE_UNCOVERED_BY_CHARACTERS_DESCRIPTION = createLocalizationString({
+	readable = "This node can only be uncovered by characters who have not yet unlocked the Emerald Dream.",
+	constant = "THIS_NODE_CAN_ONLY_BE_UNCOVERED_BY_CHARACTERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This node can only be uncovered by characters who have not yet unlocked the Emerald Dream.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有尚未解锁翡翠梦境的角色才能发现此节点。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -39,7 +59,7 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 			exploration(13766),	-- Nelthazan Ruins
 			exploration(13782),	-- Nokhudon Hold
 			exploration(13645, {	-- Ohn'ahran Plains
-				description = "This node can only be uncovered by characters who have not yet unlocked the Emerald Dream.",
+				description = THIS_NODE_CAN_ONLY_BE_UNCOVERED_BY_CHARACTERS_DESCRIPTION,
 			}),
 			visit_exploration(13765,{coord={58.3,33.3,OHNAHRAN_PLAINS}}),	-- Ohn'ahra's Roost
 			exploration(13776),	-- Ohn'ir Geysers

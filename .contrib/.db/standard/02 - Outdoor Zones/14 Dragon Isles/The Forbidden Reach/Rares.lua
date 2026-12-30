@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local INSIDE_THE_SUPPORT_CRECHE_DESCRIPTION = createLocalizationString({
+	readable = "Inside The Support Creche.",
+	constant = "INSIDE_THE_SUPPORT_CRECHE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside The Support Creche.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在支援育幼所内。",
+		-- TODO: tw = "",
+	},
+});
+local IN_AN_UNDERWATER_CAVE_WESTERN_WAYPOINT_IS_THE_DESCRIPTION = createLocalizationString({
+	readable = "In an underwater Cave. Western waypoint is the entrance.",
+	constant = "IN_AN_UNDERWATER_CAVE_WESTERN_WAYPOINT_IS_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In an underwater Cave. Western waypoint is the entrance.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在水下洞穴中。西侧路径点是入口。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_SPAWN_ANYWHERE_ON_THE_ISLE_DESCRIPTION = createLocalizationString({
+	readable = "Can spawn anywhere on the isle.",
+	constant = "CAN_SPAWN_ANYWHERE_ON_THE_ISLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can spawn anywhere on the isle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在岛上任意地点刷新。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_WAR_CRECHE_DESCRIPTION = createLocalizationString({
+	readable = "Inside the War Creche.",
+	constant = "INSIDE_THE_WAR_CRECHE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the War Creche.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在战争育幼所内。",
+		-- TODO: tw = "",
+	},
+});
+local THE_LEFT_COORDINATES_IS_THE_ENTRANCE_POINT_TO_DESCRIPTION = createLocalizationString({
+	readable = "The left coordinates is the entrance point to the cave, the mob is in the middle of the...",
+	constant = "THE_LEFT_COORDINATES_IS_THE_ENTRANCE_POINT_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The left coordinates is the entrance point to the cave, the mob is in the middle of the cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "左侧坐标是洞穴入口，怪物在洞穴中央。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 	timeline = { ADDED_10_0_7 },
 	groups = {
@@ -75,7 +167,7 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				},
 			}),
 			n(200610, {	-- Duzalgor <Guardian of the Noxious Brood>
-				description = "Inside The Support Creche.",
+				description = INSIDE_THE_SUPPORT_CRECHE_DESCRIPTION,
 				coord = { 41.1, 43.9, 2101 },
 				questID = 73118,
 				groups = {
@@ -105,7 +197,7 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				},
 			}),
 			n(200537, {	-- Gahz'raxes
-				description = "In an underwater Cave. Western waypoint is the entrance.",
+				description = IN_AN_UNDERWATER_CAVE_WESTERN_WAYPOINT_IS_THE_DESCRIPTION,
 				coords = {
 					{ 25.5, 38.0, THE_FORBIDDEN_REACH },	-- Gahz
 					{ 26.8, 41.3, THE_FORBIDDEN_REACH },	-- Cave Entrance
@@ -167,7 +259,7 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				},
 			}),
 			n(203353, {	-- Loot Specialist <Venture Co. Acquisitions>
-				description = "Can spawn anywhere on the isle.",
+				description = CAN_SPAWN_ANYWHERE_ON_THE_ISLE_DESCRIPTION,
 				-- coord = { X, Y, THE_FORBIDDEN_REACH },
 				-- questID = ,
 				groups = {
@@ -214,7 +306,7 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				},
 			}),
 			n(200978, {	-- Pyrachniss
-				description = "Inside the War Creche.",
+				description = INSIDE_THE_WAR_CRECHE_DESCRIPTION,
 				coord = { 67.3, 56.3, 2102 },
 				questID = 73385,
 				groups = {
@@ -223,7 +315,7 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				},
 			}),
 			n(200600, {	-- Reisa the Drowned
-				description = "In a cave.",
+				description = [[~L.IN_A_CAVE_6F95A_DESCRIPTION]],
 				coord = { 46.9, 9.8, THE_FORBIDDEN_REACH },
 				questID = 73117,
 				groups = {
@@ -288,7 +380,7 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				},
 			}),
 			n(200911, {	-- Volcanakk
-				description = "The left coordinates is the entrance point to the cave, the mob is in the middle of the cave.",
+				description = THE_LEFT_COORDINATES_IS_THE_ENTRANCE_POINT_TO_DESCRIPTION,
 				coords = {
 					{ 74.51, 54.61, THE_FORBIDDEN_REACH },	-- Entrance
 					{ 78.51, 49.61, THE_FORBIDDEN_REACH },	-- Mob itself
@@ -300,7 +392,7 @@ maproot(DRAGON_ISLES, THE_FORBIDDEN_REACH, {
 				},
 			}),
 			n(200960, {	-- Warden Entrix
-				description = "Inside the War Creche.",
+				description = INSIDE_THE_WAR_CRECHE_DESCRIPTION,
 				coord = { 42.0, 83.8, 2102 },
 				questID = 73367,
 				groups = {

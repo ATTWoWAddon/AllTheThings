@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPS_FROM_ANY_GIANT_IN_AZSUNA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any giant in Azsuna.",
+	constant = "DROPS_FROM_ANY_GIANT_IN_AZSUNA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any giant in Azsuna.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可从阿苏纳的任意巨人身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, AZSUNA, {
 	n(ZONE_DROPS, {	-- (Note: have to list crs separately for every item because some items (recipes) don't drop from every single mob in the zone)
 		i(122699, {	-- Okuna's Message (QS!)
@@ -15,7 +35,7 @@ maproot(BROKEN_ISLES, AZSUNA, {
 			},
 		}),
 		i(137924, {	-- Pattern: Gravenscale Armbands [Rank 3] (RECIPE!)
-			description = "Drops from any giant in Azsuna.",
+			description = DROPS_FROM_ANY_GIANT_IN_AZSUNA_DESCRIPTION,
 			crs = {
 				89097,	-- Cove Skrog
 				109584,	-- Fjordun

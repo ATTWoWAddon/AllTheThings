@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_AVAILABLE_WHEN_WEARING_POCKET_SIZED_COMPUTATION_DEVICE_DESCRIPTION = createLocalizationString({
+	readable = "Only available when wearing Pocket-Sized Computation Device with Remote Circuit Bypasse...",
+	constant = "ONLY_AVAILABLE_WHEN_WEARING_POCKET_SIZED_COMPUTATION_DEVICE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available when wearing Pocket-Sized Computation Device with Remote Circuit Bypasser socketed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在佩戴镶有远程电路旁路器的袖珍计算装置时可用。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KUL_TIRAS, MECHAGON, {
 	timeline = { ADDED_8_2_0 },
 	groups = {
@@ -152,7 +172,7 @@ maproot(KUL_TIRAS, MECHAGON, {
 					r(291524),	-- Scrap Trap
 					r(300122, {u=TRAINING}),	-- Scrapmaster's Blowtorch
 					r(298141, {	-- Subroutine: Optimization (Might not be collectible)
-						description = "Only available when wearing Pocket-Sized Computation Device with Remote Circuit Bypasser socketed.",
+						description = ONLY_AVAILABLE_WHEN_WEARING_POCKET_SIZED_COMPUTATION_DEVICE_DESCRIPTION,
 						u=TRAINING,
 						providers = {
 							{ "i", 168435 },	-- Remote Circuit Bypasser

@@ -2,6 +2,134 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AFTER_LOOTING_THE_FIRST_PILLOW_DURING_KILL_EM_DESCRIPTION = createLocalizationString({
+	readable = "After looting the first pillow during Kill 'em With Sleep Deprivation, a timer begins....",
+	constant = "AFTER_LOOTING_THE_FIRST_PILLOW_DURING_KILL_EM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After looting the first pillow during |cFFFFD700Kill 'em With Sleep Deprivation|r, a timer begins. After ~10 minutes, |cFFFFD700Chambermaid Pillaclencher|r spawns and drops her pillow. If the Pillamaster is already spawned on your shard, you do not need the prior quests to spawn them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFD700用缺觉杀死他们|r任务中拾取第一个枕头后，计时就会开始。大约10分钟后，|cFFFFD700女仆皮拉克伦彻|r会刷新并掉落她的枕头。如果枕头大师已经在你的分线刷新，你无需完成前置任务也能让它刷新。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_RECON_ESSENTIALS_TO_GET_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Must be on Recon Essentials to get this quest. Lunk will appear when you kill a Dark Ir...",
+	constant = "MUST_BE_ON_RECON_ESSENTIALS_TO_GET_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700Recon Essentials|r to get this quest. Lunk will appear when you kill a Dark Iron Dwarf.\n\nHigh-level players must unequip their weapons, hit the Dwarf once with auto-attack and stop after 1 hit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须处于|cFFFFD700侦察必需品|r任务阶段才能接到此任务。当你击杀一个黑铁矮人时，伦克会出现。\n\n高等级玩家必须卸下武器，用自动攻击打矮人，打1下后就停手。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_A_PROPER_ANTIVENOM_TO_GET_DESCRIPTION = createLocalizationString({
+	readable = "Must be on A Proper Antivenom to get this quest. Lunk will appear when you kill a Glass...",
+	constant = "MUST_BE_ON_A_PROPER_ANTIVENOM_TO_GET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700A Proper Antivenom|r to get this quest. Lunk will appear when you kill a Glassweb Spider.\n\nHigh-level players may require |cff0070ddSoft Foam Sword|r to lower creature health to 10%.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须处于|cFFFFD700对症的解毒剂|r任务阶段才能接到此任务。当你击杀一只玻璃网蜘蛛时，伦克会出现。\n\n高等级玩家可能需要|cff0070dd软泡沫剑|r来将生物的生命值降至10%。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_A_PROPER_ANTIVENOM_TO_GET_E993B_DESCRIPTION = createLocalizationString({
+	readable = "Must be on A Proper Antivenom to get this quest. Lunk will appear when you kill a Glass...",
+	constant = "MUST_BE_ON_A_PROPER_ANTIVENOM_TO_GET_E993B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on |cFFFFD700A Proper Antivenom|r to get this quest. Lunk will appear when you kill a Glassweb Spider.\n\nHigh-level players must unequip their weapons, hit the Spider once with auto-attack and stop after 1 hit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须处于|cFFFFD700对症的解毒剂|r任务阶段才能接到此任务。当你击杀一只玻璃网蜘蛛时，伦克会出现。\n\n高等级玩家必须卸下武器，用自动攻击打蜘蛛，打1下后就停手。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_SEARING_FLAMEWRAITHS_UNTIL_YOU_GET_LAVA_OIL_DESCRIPTION = createLocalizationString({
+	readable = "Kill Searing Flamewraiths until you get Lava Oil. Do not use it yet. Go to the metal br...",
+	constant = "KILL_SEARING_FLAMEWRAITHS_UNTIL_YOU_GET_LAVA_OIL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill Searing Flamewraiths until you get Lava Oil. Do not use it yet. Go to the metal bridge before the Quarry Gate. The Time Lost Chest is in the lava below in the alcove. Use the Fire Oil, jump down, open the chest, and hearth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀灼热焰魂，直到获得熔岩之油。先不要使用它。前往采石场大门前的金属桥。时光迷失宝箱就在下方熔岩中的壁龛里。使用火焰之油，跳下去，打开宝箱，然后使用炉石。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ADDITION_TO_BEING_LOOTED_THIS_ITEM_CAN_DESCRIPTION = createLocalizationString({
+	readable = "In addition to being looted, this item can also be passively obtained by being attacked...",
+	constant = "IN_ADDITION_TO_BEING_LOOTED_THIS_ITEM_CAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In addition to being looted, this item can also be passively obtained by being attacked by said creatures. Required for the quest 'They Build a Better Bullet', is otherwise safe to discard.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "除了通过拾取获得外，此物品也可以在被上述生物攻击时被动获得。它是任务“他们造出更好的子弹”所需物品，除此之外可以放心丢弃。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRED_FOR_THE_LUCID_NIGHTMARE_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Required for the Lucid Nightmare mount.",
+	constant = "REQUIRED_FOR_THE_LUCID_NIGHTMARE_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Required for the |cff3399ffLucid Nightmare|r mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是|cff3399ff清醒梦魇|r坐骑所需的物品。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 	lore = "Just as Blackrock orcs and their allies dominate Burning Steppes, so Dark Iron dwarves dominate the Searing Gorge. A large population of Dark Iron dwarves, War Golems, and Elementals resides in this dark, mountainous area.\n\nThe climate is very similar to Burning Steppes, as it was the same catastrophe that blackened both: the summoning of Ragnaros. The Searing Gorge is a part of Khaz Modan. Before being shattered by the summoning it was a mountainous region, part of the Redridge Mountains.\n\nLarge mining operations take place in The Cauldron, a giant excavation site forming a huge rift in the middle of the Searing Gorge. The Slag Pit lies within The Cauldron and is an underground mining site rich with multiple types of ore. The mining work is mainly done by slave labor, which consists for the most part of captured enemies.\n\nEver since the Dark Iron dwarves' capital, Thaurissan, was destroyed by the summoning of Ragnaros, they have searched for a landmass to control for their filthy, industrious works. The Searing Gorge was the obvious choice due to a low military presence, scarce population, few settlements, and high vulnerability. The dwarven garrisons were soon overrun by a massive Dark Iron invasion which forced them to retreat to Loch Modan and seal the passage.",
 	icon = 236815,
@@ -577,7 +705,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				},
 			}),
 			q(28058, {	-- Look at the Size of It!
-				description = "After looting the first pillow during |cFFFFD700Kill 'em With Sleep Deprivation|r, a timer begins. After ~10 minutes, |cFFFFD700Chambermaid Pillaclencher|r spawns and drops her pillow. If the Pillamaster is already spawned on your shard, you do not need the prior quests to spawn them.",
+				description = AFTER_LOOTING_THE_FIRST_PILLOW_DURING_KILL_EM_DESCRIPTION,
 				sourceQuests = {
 					28054,	-- Slavery Is Bad
 					28055,	-- Sweet, Horrible Freedom
@@ -613,7 +741,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				timeline = { ADDED_4_0_3 },
 			}),
 			q(27983, {	-- Lunk's Adventure: Cranky Little Dwarfs
-				description = "Must be on |cFFFFD700Recon Essentials|r to get this quest. Lunk will appear when you kill a Dark Iron Dwarf.\n\nHigh-level players must unequip their weapons, hit the Dwarf once with auto-attack and stop after 1 hit.",
+				description = MUST_BE_ON_RECON_ESSENTIALS_TO_GET_THIS_DESCRIPTION,
 				sourceQuest = 27965,	-- Thorium Point: The Seat of the Brotherhood
 				qg = 47332,	-- Lunk
 				timeline = { ADDED_4_0_3 },
@@ -635,11 +763,10 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				},
 			}),
 			q(27959, {	-- Lunk's Adventure: Spider Rider
-				description =
 					-- #if AFTER 7.0.3
-					"Must be on |cFFFFD700A Proper Antivenom|r to get this quest. Lunk will appear when you kill a Glassweb Spider.\n\nHigh-level players may require |cff0070ddSoft Foam Sword|r to lower creature health to 10%.",
+					description = MUST_BE_ON_A_PROPER_ANTIVENOM_TO_GET_DESCRIPTION,
 					-- #else
-					"Must be on |cFFFFD700A Proper Antivenom|r to get this quest. Lunk will appear when you kill a Glassweb Spider.\n\nHigh-level players must unequip their weapons, hit the Spider once with auto-attack and stop after 1 hit.",
+					description = MUST_BE_ON_A_PROPER_ANTIVENOM_TO_GET_E993B_DESCRIPTION,
 					-- #endif
 				sourceQuest = 27957,	-- Lunk No Kill
 				qg = 47280,	-- Lunk
@@ -1097,7 +1224,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 			}),
 			q(3368, {	-- Suntara Stones (2/2)
 				-- #if BEFORE 4.0.3.13277
-				description = "The Singed Letter will be on the ground after you finish escorting Dorius Stonetender.",
+				description = [[~L.THE_SINGED_LETTER_WILL_BE_ON_THE_GROUND_DESCRIPTION]],
 				-- #endif
 				sourceQuest = 3367,	-- Suntara Stones (1/2)
 				provider = { "o", 175704 },	-- Singed Letter
@@ -1621,7 +1748,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 		-- #if AFTER 7.1.5.23360
 		n(TREASURES, {
 			o(266289, {	-- Time Lost Chest
-				description = "Kill Searing Flamewraiths until you get Lava Oil. Do not use it yet. Go to the metal bridge before the Quarry Gate. The Time Lost Chest is in the lava below in the alcove. Use the Fire Oil, jump down, open the chest, and hearth.",
+				description = KILL_SEARING_FLAMEWRAITHS_UNTIL_YOU_GET_LAVA_OIL_DESCRIPTION,
 				coord = { 37.0, 48.9, SEARING_GORGE },
 				timeline = { ADDED_7_1_5 },
 				cost = { { "i", 142359, 1 } },	-- Lava Oil
@@ -1648,7 +1775,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 		}),
 		n(ZONE_DROPS, {
 			i(62916, {	-- Dark Iron Bullet
-				description = "In addition to being looted, this item can also be passively obtained by being attacked by said creatures. Required for the quest 'They Build a Better Bullet', is otherwise safe to discard.",
+				description = IN_ADDITION_TO_BEING_LOOTED_THIS_ITEM_CAN_DESCRIPTION,
 				timeline = { ADDED_4_0_3 },
 				crs = {
 					8338,	-- Dark Iron Marksman
@@ -1693,7 +1820,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				-- Started dropping again in 8.2. The new version (167886) is also available from Time-Lost Trader
 			}),
 			i(10463, {	-- Pattern: Shadoweave Mask (RECIPE!)
-				description = "Required for the |cff3399ffLucid Nightmare|r mount.",
+				description = REQUIRED_FOR_THE_LUCID_NIGHTMARE_MOUNT_DESCRIPTION,
 				timeline = { ADDED_7_3_0 },
 				cr = 5840,	-- Dark Iron Steamsmith
 			}),

@@ -2,6 +2,224 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local MIN_WAIT_AFTER_TURNIN_OF_THE_DORNISH_PIKE_DESCRIPTION = createLocalizationString({
+	readable = "5 min wait after turnin of the Dornish Pike until the Goldengill Trout is available. Yo...",
+	constant = "MIN_WAIT_AFTER_TURNIN_OF_THE_DORNISH_PIKE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "5 min wait after turnin of the Dornish Pike until the Goldengill Trout is available. You will be able to loot the battle pet in Dornogal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "上交多恩梭子鱼后需等待5分钟，金鳃鳟鱼才会出现。你可以在多恩诺嘉尔拾取该战斗宠物。",
+		-- TODO: tw = "",
+	},
+});
+local FIND_PEARLESCENT_SHELLCRAB_AROUND_ISLE_OF_DORN_DESCRIPTION = createLocalizationString({
+	readable = "Find 6 Pearlescent Shellcrab around Isle of Dorn.",
+	constant = "FIND_PEARLESCENT_SHELLCRAB_AROUND_ISLE_OF_DORN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Find 6 Pearlescent Shellcrab around Isle of Dorn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在多恩岛周围找到6只珠光壳蟹。",
+		-- TODO: tw = "",
+	},
+});
+local ON_TREE_BRANCH_DESCRIPTION = createLocalizationString({
+	readable = "On tree branch.",
+	constant = "ON_TREE_BRANCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On tree branch.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在树枝上。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_YOU_KICK_LIONEL_BACK_INTO_WATER_FIND_DESCRIPTION = createLocalizationString({
+	readable = "After you kick Lionel back into water, find 5 Plump Snapcrabs on the shore and feed him.",
+	constant = "AFTER_YOU_KICK_LIONEL_BACK_INTO_WATER_FIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After you kick Lionel back into water, find 5 |cff888888Plump Snapcrabs|r on the shore and feed him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把莱昂内尔踢回水里后，在岸边找到5只|cff888888肥硕弹跳蟹|r并喂给他。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_LOST_MOSSWOOL_TIMES_TO_SPAWN_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Interact with Lost Mosswool 3 times to spawn this treasure.",
+	constant = "INTERACT_WITH_LOST_MOSSWOOL_TIMES_TO_SPAWN_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with Lost Mosswool 3 times to spawn this treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与迷失的苔毛羊交互3次以刷新此宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local HIDDEN_TRACKING_QUEST_WHICH_IS_ACTIVE_WHILE_FINDING_DESCRIPTION = createLocalizationString({
+	readable = "Hidden tracking quest which is active while finding the 3 sheep. They will show as Vign...",
+	constant = "HIDDEN_TRACKING_QUEST_WHICH_IS_ACTIVE_WHILE_FINDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Hidden tracking quest which is active while finding the 3 sheep. They will show as Vignettes on the minimap.\n\nCheck Debug Mode to see the 3 sheep coordinates since they are unable to be 'tracked' by ATT.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "寻找3只羊期间激活的隐藏追踪任务。它们会在小地图上显示为事件图标。\n\n由于它们无法被ATT“追踪”，请检查调试模式以查看3只羊的坐标。",
+		-- TODO: tw = "",
+	},
+});
+local ST_MOSSWOOL_SPOT_DESCRIPTION = createLocalizationString({
+	readable = "1st Mosswool spot",
+	constant = "ST_MOSSWOOL_SPOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "1st Mosswool spot",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第1处苔毛羊位置",
+		-- TODO: tw = "",
+	},
+});
+local ND_MOSSWOOL_SPOT_DESCRIPTION = createLocalizationString({
+	readable = "2nd Mosswool spot",
+	constant = "ND_MOSSWOOL_SPOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "2nd Mosswool spot",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第2处苔毛羊位置",
+		-- TODO: tw = "",
+	},
+});
+local RD_MOSSWOOL_SPOT_DESCRIPTION = createLocalizationString({
+	readable = "3rd Mosswool spot",
+	constant = "RD_MOSSWOOL_SPOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "3rd Mosswool spot",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "第3处苔毛羊位置",
+		-- TODO: tw = "",
+	},
+});
+local AT_THE_BOTTOM_OF_THE_CAVE_DESPAWNS_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "At the bottom of the cave. Despawns after being looted by someone. You may need to wait...",
+	constant = "AT_THE_BOTTOM_OF_THE_CAVE_DESPAWNS_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At the bottom of the cave.\nDespawns after being looted by someone. You may need to wait for it to respawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在洞穴底部。\n被他人拾取后会消失。你可能需要等待它重新刷新。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_OBTAINED_ONLY_DURING_THE_INTRODUCTORY_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Can be obtained only during the Introductory quest chain.",
+	constant = "CAN_BE_OBTAINED_ONLY_DURING_THE_INTRODUCTORY_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be obtained only during the Introductory quest chain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅可在引导任务链期间获得。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_ULLORT_THEN_BRING_IT_BOSKROOT_CAP_DESCRIPTION = createLocalizationString({
+	readable = "Talk to U'llort then bring it Boskroot Cap from the woods nearby.",
+	constant = "TALK_TO_ULLORT_THEN_BRING_IT_BOSKROOT_CAP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to U'llort then bring it |cff888888Boskroot Cap|r from the woods nearby.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与乌洛特交谈，然后从附近树林里带给他|cff888888波克根菌盖|r。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 	n(TREASURES, {
 		-- Repeatable
@@ -45,7 +263,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			groups = { i(221550) },	-- Boskroot Cap
 		}),
 		n(212928, {	-- Dalaran Sewer Turtle
-			description = "5 min wait after turnin of the Dornish Pike until the Goldengill Trout is available. You will be able to loot the battle pet in Dornogal.",
+			description = MIN_WAIT_AFTER_TURNIN_OF_THE_DORNISH_PIKE_DESCRIPTION,
 			coord = { 40.9, 73.8, ISLE_OF_DORN },
 			questID = 79586,
 			cost = {
@@ -66,7 +284,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			},
 		}),
 		n(222940, {	-- Freysworn Letitia
-			description = "Find 6 Pearlescent Shellcrab around Isle of Dorn.",
+			description = FIND_PEARLESCENT_SHELLCRAB_AROUND_ISLE_OF_DORN_DESCRIPTION,
 			coord = { 48.6, 30.0, ISLE_OF_DORN },
 			groups = {
 				i(224185),	-- Crab-Guiding Branch
@@ -112,7 +330,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 				}),
 				hqt(82756, {	-- Sixth Crab
 					name = "Sixth Crab",
-					description = "On tree branch.",
+					description = ON_TREE_BRANCH_DESCRIPTION,
 					providers = {
 						{ "n", 224548 },	-- Pearlescent Shellcrab
 						{ "i", 224185 },	-- Crab-Guiding Branch
@@ -131,7 +349,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			questID = 82038,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -158,7 +376,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			},
 		}),
 		n(223104, {	-- Lionel
-			description = "After you kick Lionel back into water, find 5 |cff888888Plump Snapcrabs|r on the shore and feed him.",
+			description = AFTER_YOU_KICK_LIONEL_BACK_INTO_WATER_FIND_DESCRIPTION,
 			crs = { 223159 },	-- Plump Snapcrab
 			coord = { 40.6, 59.9, ISLE_OF_DORN },
 			questID = 82212,	-- Weak Lionfish
@@ -174,22 +392,22 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			},
 		}),
 		header(HEADERS.Object, 443638, {	-- Mosswool Flower
-			description = "Interact with Lost Mosswool 3 times to spawn this treasure.",
+			description = INTERACT_WITH_LOST_MOSSWOOL_TIMES_TO_SPAWN_THIS_DESCRIPTION,
 			groups = {
 				hqt(82145, {	-- Lost Mosswool
-					description = "Hidden tracking quest which is active while finding the 3 sheep. They will show as Vignettes on the minimap.\n\nCheck Debug Mode to see the 3 sheep coordinates since they are unable to be 'tracked' by ATT.",
+					description = HIDDEN_TRACKING_QUEST_WHICH_IS_ACTIVE_WHILE_FINDING_DESCRIPTION,
 					coord = { 59.6, 24.6, ISLE_OF_DORN },
 					groups = {
 						n(222956, {	-- Lost Mosswool
-							description = "1st Mosswool spot",
+							description = ST_MOSSWOOL_SPOT_DESCRIPTION,
 							coord = { 59.6, 24.6, ISLE_OF_DORN },
 						}),
 						n(222963, {	-- Lost Mosswool
-							description = "2nd Mosswool spot",
+							description = ND_MOSSWOOL_SPOT_DESCRIPTION,
 							coord = { 59.1, 27.1, ISLE_OF_DORN },
 						}),
 						n(222965, {	-- Lost Mosswool
-							description = "3rd Mosswool spot",
+							description = RD_MOSSWOOL_SPOT_DESCRIPTION,
 							coord = { 59.7, 28.7, ISLE_OF_DORN },
 						}),
 					},
@@ -205,12 +423,12 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			},
 		}),
 		o(444894, {	-- Shimmering Opal Lily
-			description = "At the bottom of the cave.\nDespawns after being looted by someone. You may need to wait for it to respawn.",
+			description = AT_THE_BOTTOM_OF_THE_CAVE_DESPAWNS_AFTER_DESCRIPTION,
 			coord = { 48.9, 60.9, ISLE_OF_DORN },
 			questID = 82326,
 		}),
 		o(423854, {	-- Soulwell
-			description = "Can be obtained only during the Introductory quest chain.",
+			description = CAN_BE_OBTAINED_ONLY_DURING_THE_INTRODUCTORY_QUEST_DESCRIPTION,
 			coord = { 31.5, 54.2, ISLE_OF_DORN },
 			questID = 84494,
 			groups = {
@@ -222,7 +440,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			questID = 82046,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -246,13 +464,13 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			questID = 82045,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
 		}),
 		n(222894, {	-- U'llort the Self-Exiled
-			description = "Talk to U'llort then bring it |cff888888Boskroot Cap|r from the woods nearby.",
+			description = TALK_TO_ULLORT_THEN_BRING_IT_BOSKROOT_CAP_DESCRIPTION,
 			coord = { 55.0, 65.6, ISLE_OF_DORN },
 			questID = 82142,
 			cost = { { "i", 221550, 1 } },	-- 1x Boskroot Cap
@@ -273,7 +491,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			questID = 82047,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },
@@ -283,7 +501,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			questID = 82048,
 			-- #if AFTER 11.0.2.56313
 			-- #if BEFORE 11.0.7
-			description = "This object for its achievement is currently disabled by Blizzard and will be readded in a future patch.",
+			description = [[~L.THIS_OBJECT_FOR_ITS_ACHIEVEMENT_IS_CURRENTLY_DISABLED_DESCRIPTION]],
 			-- #endif
 			-- #endif
 			timeline = { ADDED_11_0_2, "removed 11.0.2.56313", ADDED_11_0_7 },

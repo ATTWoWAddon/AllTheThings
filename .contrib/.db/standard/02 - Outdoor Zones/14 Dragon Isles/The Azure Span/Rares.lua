@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local COLLECT_THE_BROKEN_FISHING_POLE_TORN_FISHING_NET_DESCRIPTION = createLocalizationString({
+	readable = "Collect the Broken Fishing Pole, Torn Fishing Net and Old Harpoon around to summon him....",
+	constant = "COLLECT_THE_BROKEN_FISHING_POLE_TORN_FISHING_NET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect the Broken Fishing Pole, Torn Fishing Net and Old Harpoon around to summon him.\n\nRewards you with 950 Reputation if you are summoner or 60 Reputation with a normal tag.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "收集周围的破损鱼竿、破烂渔网和旧鱼叉来召唤他。\n\n如果你是召唤者，奖励950点声望；普通参战则奖励60点声望。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SPAWNED_WHEN_THE_THREE_TOYS_ARE_DESCRIPTION = createLocalizationString({
+	readable = "Can be spawned when the three toys are present on the stump nearby- use the hammer at 5...",
+	constant = "CAN_BE_SPAWNED_WHEN_THE_THREE_TOYS_ARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be spawned when the three toys are present on the stump nearby- use the hammer at 58.6, 43.4.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当附近树桩上出现三个玩具时即可刷新——在58.6, 43.4处使用锤子。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_FULLY_KILL_THIS_RARE_AND_DESCRIPTION = createLocalizationString({
+	readable = "In order to fully kill this rare and not have her reset on you, you have to kill two Mu...",
+	constant = "IN_ORDER_TO_FULLY_KILL_THIS_RARE_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to fully kill this rare and not have her reset on you, you have to kill two Mucklings in the area. They like to get stuck in rocks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "为了彻底击杀这只稀有怪而不让她重置，你必须击杀该区域内的两只泥崽。它们容易卡在岩石里。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_ARCANE_ENERGY_AROUND_THE_SMALL_MOUNTAIN_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "Collect 10 arcane energy around the small mountain & after turning them in, click the A...",
+	constant = "COLLECT_ARCANE_ENERGY_AROUND_THE_SMALL_MOUNTAIN_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect 10 arcane energy around the small mountain & after turning them in, click the Arcane Pedestal to summon the mob.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "收集小山周围的10份奥术能量，提交后点击奥术基座以召唤怪物。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_A_LITTLE_BLUE_CRYSTAL_CALLED_SINGING_FRAGMENT_DESCRIPTION = createLocalizationString({
+	readable = "Collect a little blue crystal called Singing Fragment north of Olias & bring it to him...",
+	constant = "COLLECT_A_LITTLE_BLUE_CRYSTAL_CALLED_SINGING_FRAGMENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect a little blue crystal called Singing Fragment north of Olias & bring it to him to summon Trilvarus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "收集奥利亚斯北边一块名为“歌唱碎片”的蓝色小水晶，带给他以召唤特里瓦鲁斯。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -22,7 +114,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				},
 			}),
 			n(193178, {	-- Blightfur
-				description = "Speak to nearby NPC to spawn.",
+				description = [[~L.SPEAK_TO_NEARBY_NPC_TO_SPAWN_DESCRIPTION]],
 				cr = 193633,	-- Golkrin
 				coord = { 13.4, 22.4, THE_AZURE_SPAN },
 				questID = 74058,
@@ -67,7 +159,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 			}),
 			n(193691, {	-- Fisherman Tinnak <Angered Ghost>
 				minReputation = { FACTION_ISKAARA_TUSKARR, 7 },
-				description = "Collect the Broken Fishing Pole, Torn Fishing Net and Old Harpoon around to summon him.\n\nRewards you with 950 Reputation if you are summoner or 60 Reputation with a normal tag.",
+				description = COLLECT_THE_BROKEN_FISHING_POLE_TORN_FISHING_NET_DESCRIPTION,
 				coord = { 49.5, 36.1, THE_AZURE_SPAN },
 				questID = 72730,
 				isDaily = IGNORED_VALUE,
@@ -85,7 +177,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				questID = 73876,
 			}),
 			n(191356, {	-- Frostpaw
-				description = "Can be spawned when the three toys are present on the stump nearby- use the hammer at 58.6, 43.4.",
+				description = CAN_BE_SPAWNED_WHEN_THE_THREE_TOYS_ARE_DESCRIPTION,
 				coord = { 58.2, 43.7, THE_AZURE_SPAN },
 				questID = 73877,
 			}),
@@ -129,7 +221,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				questID = 73884,
 			}),
 			n(193201, {	-- Mucka the Raker
-				description = "In order to fully kill this rare and not have her reset on you, you have to kill two Mucklings in the area. They like to get stuck in rocks.",
+				description = IN_ORDER_TO_FULLY_KILL_THIS_RARE_AND_DESCRIPTION,
 				coord = { 57.2, 53.6, THE_AZURE_SPAN },
 				questID = 73885,
 			}),
@@ -167,7 +259,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				questID = 74032,
 			}),
 			n(193238, {	-- Spellwrought Snowman
-				description = "Collect 10 arcane energy around the small mountain & after turning them in, click the Arcane Pedestal to summon the mob.",
+				description = COLLECT_ARCANE_ENERGY_AROUND_THE_SMALL_MOUNTAIN_AFTER_DESCRIPTION,
 				coords = {
 					{ 55.0, 34.0, THE_AZURE_SPAN },	-- Rare
 					{ 53.9, 35.6, THE_AZURE_SPAN },	-- Arcane Pedestal
@@ -194,7 +286,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 				-- },
 			}),
 			n(193196, {	-- Trilvarus Loreweaver
-				description = "Collect a little blue crystal called Singing Fragment north of Olias & bring it to him to summon Trilvarus.",
+				description = COLLECT_A_LITTLE_BLUE_CRYSTAL_CALLED_SINGING_FRAGMENT_DESCRIPTION,
 				crs = {
 					193782,	-- Olias Rivershaw
 				},

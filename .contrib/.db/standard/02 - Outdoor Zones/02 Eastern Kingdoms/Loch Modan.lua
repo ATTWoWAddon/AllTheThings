@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_68133_DESCRIPTION = createLocalizationString({
+	readable = "This quest gets marked as completed when you complete the quest 'Gathering Idols' (26961).",
+	constant = "THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_68133_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest gets marked as completed when you complete the quest 'Gathering Idols' (26961).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你完成“收集神像”（26961）任务后，此任务会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_C0C72_DESCRIPTION = createLocalizationString({
+	readable = "This quest gets marked as completed when you complete the quest 'Vyrin's Revenge (1/2)'...",
+	constant = "THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_C0C72_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest gets marked as completed when you complete the quest 'Vyrin's Revenge (1/2)' (27036).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你完成“维林的复仇（1/2）”（27036）任务后，此任务会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 	lore = "Loch Modan is a large area east of Dun Morogh, situated in eastern Khaz Modan. It is known for its temperate climate, abandoned archaeological dig site and, until the cataclysm, the huge lake from which the region takes its name. The gray and rugged Khaz Modan mountains rise up on all sides around the loch, and the hills are lightly wooded with pine and birch.\n\nLoch Modan is heavily populated by hostile troggs, unearthed from caves below ground by the dwarven digs. They have since settled in the surrounding mountainous area and built crude camps and caves from which to strike at passing travelers. Other dangers include dangerous wildlife, aggressive kobolds, and the powerful ogres of the Mo'grosh Stronghold.",
 	icon = 236808,
@@ -323,7 +361,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 							{ "i", 4610 },	-- Carved Stone Urn
 							{ "o", 2743 },	-- Carved Stone Urn
 						},
-						description = "Can be found in the outdoor section of Uldaman.",
+						description = [[~L.CAN_BE_FOUND_IN_THE_OUTDOOR_SECTION_OF_DESCRIPTION]],
 					}),
 					i(4980),	-- Prospector Gloves
 				},
@@ -704,7 +742,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 			}),
 			q(297, {	-- Gathering Idols
 				-- #if AFTER 4.0.3
-				description = "This quest gets marked as completed when you complete the quest 'Gathering Idols' (26961).",
+				description = THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_68133_DESCRIPTION,
 				-- #endif
 				sourceQuest = 436,	-- Ironband's Excavation
 				qg = 1345,	-- Magmar Fellhew
@@ -1407,7 +1445,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 			}),
 			q(271, {	-- Vyrin's Revenge (1/2)
 				-- #if AFTER 4.0.3
-				description = "This quest gets marked as completed when you complete the quest 'Vyrin's Revenge (1/2)' (27036).",
+				description = THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_C0C72_DESCRIPTION,
 				-- #endif
 				sourceQuest = 258,	-- A Hunter's Challenge
 				qg = 1156,	-- Vyrin Swiftwind
@@ -2088,7 +2126,7 @@ maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 				cr = 1177,	-- Tunnel Rat Surveyor
 			}),
 			i(2700, {	-- Recipe: Succulent Pork Ribs (RECIPE!)
-				description = "Has a chance to drop from any creature in the zone.",
+				description = [[~L.HAS_A_CHANCE_TO_DROP_FROM_ANY_CREATURE_DESCRIPTION]],
 			}),
 			i(2281, {	-- Rodentia Flint Axe
 				coords = {

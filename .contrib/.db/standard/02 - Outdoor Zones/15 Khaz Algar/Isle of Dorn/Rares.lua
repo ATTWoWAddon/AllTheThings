@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local WALKING_AROUND_IN_THE_AREA_DESCRIPTION = createLocalizationString({
+	readable = "Walking around in the area.",
+	constant = "WALKING_AROUND_IN_THE_AREA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Walking around in the area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在该区域四处走动。",
+		-- TODO: tw = "",
+	},
+});
+local FLYING_AROUND_IN_THE_AREA_DESCRIPTION = createLocalizationString({
+	readable = "Flying around in the area.",
+	constant = "FLYING_AROUND_IN_THE_AREA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Flying around in the area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在该区域四处飞行。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RARE_MIGHT_ONLY_BE_AVAILABLE_DURING_THE_DESCRIPTION = createLocalizationString({
+	readable = "This Rare might only be available during the introduction.",
+	constant = "THIS_RARE_MIGHT_ONLY_BE_AVAILABLE_DURING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Rare might only be available during the introduction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该稀有怪可能仅在序章阶段出现。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 	n(RARES, sharedData({
 		isDaily = true,
@@ -15,7 +71,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			},
 		}),
 		n(221128, {	-- Clawbreaker K'zithix
-			description = "Walking around in the area.",
+			description = WALKING_AROUND_IN_THE_AREA_DESCRIPTION,
 			coord = { 55.6, 27.0, ISLE_OF_DORN},	-- old coords: 80.3, 35.1 / 79.1, 34.2 / 64.0, 39.2
 			questID = 81920,
 			groups = {
@@ -32,7 +88,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			},
 		}),
 		n(219279, {	-- Flamekeeper Graz
-			description = "Walking around in the area.",
+			description = WALKING_AROUND_IN_THE_AREA_DESCRIPTION,
 			coords = {
 				{ 65.6, 39.9, ISLE_OF_DORN },
 				{ 64.6, 39.8, ISLE_OF_DORN },
@@ -76,7 +132,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			},
 		}),
 		n(220890, {	-- Matriarch Charfuria
-			description = "Walking around in the area.",
+			description = WALKING_AROUND_IN_THE_AREA_DESCRIPTION,
 			coord = { 73.1, 40.0, ISLE_OF_DORN },
 			questID = 81921,
 			groups = {
@@ -134,7 +190,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			},
 		}),
 		n(221126, {	-- Tephratennae
-			description = "Flying around in the area.",
+			description = FLYING_AROUND_IN_THE_AREA_DESCRIPTION,
 			coord = { 74.6, 36.7, ISLE_OF_DORN },
 			questID = 81923,
 			groups = {
@@ -166,7 +222,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 	})),
 	n(RARES, {
 		n(219264, {	-- Bloodmaw
-			description = "Walking around in the area.",
+			description = WALKING_AROUND_IN_THE_AREA_DESCRIPTION,
 			coords = {
 				{ 49.9, 74.8, ISLE_OF_DORN },
 				{ 39.6, 82.4, ISLE_OF_DORN },
@@ -182,7 +238,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			},
 		}),
 		n(219265, {	-- Emperor Pitfang
-			description = "Walking around in the area.",
+			description = WALKING_AROUND_IN_THE_AREA_DESCRIPTION,
 			coord = { 47.9, 60.1, ISLE_OF_DORN },
 			questID = 81895,
 			groups = {
@@ -193,12 +249,12 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			},
 		}),
 		n(220068, {	-- Malfunctioning Spire
-			description = "This Rare might only be available during the introduction.",
+			description = THIS_RARE_MIGHT_ONLY_BE_AVAILABLE_DURING_THE_DESCRIPTION,
 			coord = { 26.7, 57.4, ISLE_OF_DORN },
 			questID = 81891,
 		}),
 		n(213115, {	-- Rustul Titancap
-			description = "Walking around in the area.",
+			description = WALKING_AROUND_IN_THE_AREA_DESCRIPTION,
 			coords = {
 				{ 31.7, 80.8, ISLE_OF_DORN },
 				{ 33.5, 81.3, ISLE_OF_DORN },
@@ -231,7 +287,7 @@ maproot(KHAZ_ALGAR, ISLE_OF_DORN, {
 			},
 		}),
 		n(219263, {	-- Warphorn
-			description = "Walking around in the area.",
+			description = WALKING_AROUND_IN_THE_AREA_DESCRIPTION,
 			coords = {
 				{ 58.0, 37.0, ISLE_OF_DORN },
 				{ 56.2, 36.5, ISLE_OF_DORN },

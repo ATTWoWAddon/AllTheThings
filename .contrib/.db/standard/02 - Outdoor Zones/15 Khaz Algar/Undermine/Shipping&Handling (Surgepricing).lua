@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local COMPLETE_JOBS_IN_A_ROW_WITHOUT_CANCELING_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "Complete 10 jobs in a row without canceling your streak to earn a reward. Additionally,...",
+	constant = "COMPLETE_JOBS_IN_A_ROW_WITHOUT_CANCELING_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Complete 10 jobs in a row without canceling your streak to earn a reward. Additionally, every hour at the half-hour mark (or xx:30), a Surge Pricing event will start.\nFor 10 minutes, completing Shipping and Handling tasks will count towards an objective bar that will show up on top of your screen.\nThis will count Shipping and Handling tasks completed by everyone in Undermine.\nDuring Surge Pricing, Shipping and Handling completions give you double rewards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "连续完成 10 项工作且不中断连胜即可获得奖励。此外，每小时到达半点（即 xx:30）时，都会开始一场“价格飙升”事件。\n在 10 分钟内，完成运输与搬运任务将计入屏幕顶部显示的目标进度条。\n安德麦所有玩家完成的运输与搬运任务都会计入其中。\n“价格飙升”期间，完成运输与搬运任务可获得双倍奖励。",
+		-- TODO: tw = "",
+	},
+});
+
 local SHIPPING_AND_HANDLING = createHeader({
 	readable = "Shipping & Handling",
 	constant = "SHIPPING_AND_HANDLING",
@@ -23,7 +43,7 @@ local SHIPPING_AND_HANDLING = createHeader({
 
 maproot(KHAZ_ALGAR, UNDERMINE, {
 	n(SHIPPING_AND_HANDLING, {
-		description = "Complete 10 jobs in a row without canceling your streak to earn a reward. Additionally, every hour at the half-hour mark (or xx:30), a Surge Pricing event will start.\nFor 10 minutes, completing Shipping and Handling tasks will count towards an objective bar that will show up on top of your screen.\nThis will count Shipping and Handling tasks completed by everyone in Undermine.\nDuring Surge Pricing, Shipping and Handling completions give you double rewards.",
+		description = COMPLETE_JOBS_IN_A_ROW_WITHOUT_CANCELING_YOUR_DESCRIPTION,
 		groups = {
 			filter(MISC, {
 				i(225415, {	-- Caddy Caller

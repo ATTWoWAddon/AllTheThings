@@ -2,6 +2,350 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local WHIRRING_FIELD_KEYFLAME_DESCRIPTION = createLocalizationString({
+	readable = "Whirring Field Keyflame.",
+	constant = "WHIRRING_FIELD_KEYFLAME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Whirring Field Keyflame.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "嗡鸣原野钥焰。",
+		-- TODO: tw = "",
+	},
+});
+local BLEAK_SAND_KEYFLAME_DESCRIPTION = createLocalizationString({
+	readable = "Bleak Sand Keyflame.",
+	constant = "BLEAK_SAND_KEYFLAME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bleak Sand Keyflame.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "荒凉沙地钥焰。",
+		-- TODO: tw = "",
+	},
+});
+local STILLSTONE_POND_KEYFLAME_DESCRIPTION = createLocalizationString({
+	readable = "Stillstone Pond Keyflame.",
+	constant = "STILLSTONE_POND_KEYFLAME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Stillstone Pond Keyflame.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "静石池钥焰。",
+		-- TODO: tw = "",
+	},
+});
+local FUNGAL_FIELD_KEYFLAME_DESCRIPTION = createLocalizationString({
+	readable = "Fungal Field Keyflame.",
+	constant = "FUNGAL_FIELD_KEYFLAME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fungal Field Keyflame.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "真菌原野钥焰。",
+		-- TODO: tw = "",
+	},
+});
+local LIGHTS_BLOOMING_KEYFLAME_DESCRIPTION = createLocalizationString({
+	readable = "Light's Blooming Keyflame",
+	constant = "LIGHTS_BLOOMING_KEYFLAME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Light's Blooming Keyflame",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "圣光绽放钥焰",
+		-- TODO: tw = "",
+	},
+});
+local DUSKRISE_ACREAGE_KEYFLAME_DESCRIPTION = createLocalizationString({
+	readable = "Duskrise Acreage Keyflame.",
+	constant = "DUSKRISE_ACREAGE_KEYFLAME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Duskrise Acreage Keyflame.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暮升田地钥焰。",
+		-- TODO: tw = "",
+	},
+});
+local TORCHLIGHT_MINE_KEYFLAME_DESCRIPTION = createLocalizationString({
+	readable = "Torchlight Mine Keyflame.",
+	constant = "TORCHLIGHT_MINE_KEYFLAME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Torchlight Mine Keyflame.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "炬光矿井钥焰。",
+		-- TODO: tw = "",
+	},
+});
+local FADED_SHORE_KEYFLAME_DESCRIPTION = createLocalizationString({
+	readable = "Faded Shore keyflame.",
+	constant = "FADED_SHORE_KEYFLAME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Faded Shore keyflame.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "褪色海岸钥焰。",
+		-- TODO: tw = "",
+	},
+});
+local SPEAK_TO_ATTICA_WHISKERVALE_ABOUT_CAPTAIN_LANCEKAT_IF_DESCRIPTION = createLocalizationString({
+	readable = "Speak to Attica Whiskervale about Captain Lancekat. If Attica is not there, relight the...",
+	constant = "SPEAK_TO_ATTICA_WHISKERVALE_ABOUT_CAPTAIN_LANCEKAT_IF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak to Attica Whiskervale about Captain Lancekat. If Attica is not there, relight the nearby lesser keyflame.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与阿蒂卡·须谷交谈，询问兰斯凯特队长的事。如果阿蒂卡不在那里，请重新点燃附近的次级钥焰。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_10X_SHADOWBLIND_GROUPER_BUY_OR_FISH_UP_DESCRIPTION = createLocalizationString({
+	readable = "Bring 10x Shadowblind Grouper (buy or fish up) and feed him",
+	constant = "BRING_10X_SHADOWBLIND_GROUPER_BUY_OR_FISH_UP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring 10x Shadowblind Grouper (buy or fish up) and feed him",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "带来10条暗影盲石斑鱼（购买或钓取）并喂给他",
+		-- TODO: tw = "",
+	},
+});
+local PULL_MANY_SHADOWROOT_VINES_UNTIL_EVENTUALLY_THE_RARE_DESCRIPTION = createLocalizationString({
+	readable = "Pull many Shadowroot Vines until eventually the Rare is spawned.",
+	constant = "PULL_MANY_SHADOWROOT_VINES_UNTIL_EVENTUALLY_THE_RARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pull many Shadowroot Vines until eventually the Rare is spawned.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "多次拔取影根藤蔓，直到稀有怪最终刷新。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_UPON_COMPLETING_THE_WEEKLY_BONUS_OBJECTIVES_AND_DESCRIPTION = createLocalizationString({
+	readable = "Received upon completing the Weekly Bonus Objectives and Weekly Quests in the Hallowed...",
+	constant = "RECEIVED_UPON_COMPLETING_THE_WEEKLY_BONUS_OBJECTIVES_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received upon completing the Weekly Bonus Objectives and Weekly Quests in the Hallowed Light Area.\n\nEach unlocked Lesser and Major Keyflame unlocks either a weekly quest or bonus objective in the area.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成圣光之地的每周奖励目标和每周任务后获得。\n\n每解锁一个次级或主要钥焰，就会在该区域解锁一个每周任务或奖励目标。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_DESCRIPTION = createLocalizationString({
+	readable = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",
+	constant = "REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要任意光源（例如火把、烛台）才能显现这个宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local THE_KEY_DROPS_RARELY_FROM_DROWNED_ARATHI_NEARBY_DESCRIPTION = createLocalizationString({
+	readable = "The key drops rarely from Drowned Arathi nearby.",
+	constant = "THE_KEY_DROPS_RARELY_FROM_DROWNED_ARATHI_NEARBY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The key drops rarely from Drowned Arathi nearby.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "钥匙有很小几率从附近的溺亡阿拉希人身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_LEVEL_USE_A_LIGHT_SOURCE_ITEM_THEN_DESCRIPTION = createLocalizationString({
+	readable = "Requires level 80. Use a light source item then walk along the river near Stillstone Po...",
+	constant = "REQUIRES_LEVEL_USE_A_LIGHT_SOURCE_ITEM_THEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires level 80. Use a light source item then walk along the river near Stillstone Pond. With time Sparkbugs will appear next to you and randomly may be interactable, granting the pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要等级80。使用光源物品，然后沿静石池附近的河流行走。一段时间后，你身旁会出现闪光虫，它们可能随机变为可交互状态，给予该宠物。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_B3055_DESCRIPTION = createLocalizationString({
+	readable = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure in any ar...",
+	constant = "REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_B3055_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure in any area of farmland.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要任意光源（例如火把、烛台）才能在任何农田区域显现这个宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local SEEMS_TO_ONLY_COME_FROM_VINES_IN_STILLSTONE_DESCRIPTION = createLocalizationString({
+	readable = "Seems to only come from vines in Stillstone Pond",
+	constant = "SEEMS_TO_ONLY_COME_FROM_VINES_IN_STILLSTONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Seems to only come from vines in Stillstone Pond",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "似乎只来自静石池中的藤蔓",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_WEEKLY_QUEST_WITH_CONTROLLING_HARVESTBOT_REMY_TO_DESCRIPTION = createLocalizationString({
+	readable = "Requires weekly quest with controlling Harvestbot Remy to spawn.",
+	constant = "REQUIRES_WEEKLY_QUEST_WITH_CONTROLLING_HARVESTBOT_REMY_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires weekly quest with controlling Harvestbot Remy to spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要每周任务控制收获机器人雷米时才会刷新。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_955EB_DESCRIPTION = createLocalizationString({
+	readable = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure somewhere...",
+	constant = "REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_955EB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure somewhere in The Whirring Field.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要任意光源（例如火把、烛台）才能在嗡鸣之野的某处显现这个宝藏。",
+		-- TODO: tw = "",
+	},
+});
+
 local RADIANT_REMNANT = 206350;
 
 maproot(KHAZ_ALGAR, HALLOWFALL, {
@@ -258,7 +602,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 						isWeekly = true,
 					}, {
 						q(76338, {	-- A Better Cabbage Smacker
-							description = "Whirring Field Keyflame.",
+							description = WHIRRING_FIELD_KEYFLAME_DESCRIPTION,
 							coord = { 65.0, 29.3, HALLOWFALL },
 							groups = {
 								objective(1, {	-- 0/8 Gyro-Optic Spring
@@ -279,7 +623,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						q(79471, {	-- Bleak Sand
-							description = "Bleak Sand Keyflame.",
+							description = BLEAK_SAND_KEYFLAME_DESCRIPTION,
 							coord = { 61.6, 12.8, HALLOWFALL },
 							groups = {
 								objective(1, {	-- 0/100% Keyflame at the Bleak Shore protected
@@ -297,7 +641,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						q(79380, {	-- Bog Beast Banishment
-							description = "Stillstone Pond Keyflame.",
+							description = STILLSTONE_POND_KEYFLAME_DESCRIPTION,
 							coord = { 66.5, 24.0, HALLOWFALL },
 							groups = {
 								objective(1, {	-- 0/100% Stillstone threats eliminated
@@ -315,7 +659,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						q(78590, {	-- Cutting Edge
-							description = "Fungal Field Keyflame.",
+							description = FUNGAL_FIELD_KEYFLAME_DESCRIPTION,
 							coord = { 63.8, 31.9, HALLOWFALL },
 							groups = {
 								objective(1, {	-- 0/60 Fungal Enemies slain
@@ -333,7 +677,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						q(79329, {	-- Glowing Harvest
-							description = "Light's Blooming Keyflame",
+							description = LIGHTS_BLOOMING_KEYFLAME_DESCRIPTION,
 							coord = { 63.4, 28.5, HALLOWFALL },
 							groups = {
 								objective(1, {	-- 0/12 Remnant Satchel
@@ -345,7 +689,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						q(79469, {	-- Lurking Below
-							description = "Duskrise Acreage Keyflame.",
+							description = DUSKRISE_ACREAGE_KEYFLAME_DESCRIPTION,
 							coord = { 61.9, 32.0, HALLOWFALL },
 							groups = {
 								objective(1, {	-- 0/8 Shadow-Chasm Worm slain
@@ -358,7 +702,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						q(78657, {	-- The Midnight Sentry
-							description = "Torchlight Mine Keyflame.",
+							description = TORCHLIGHT_MINE_KEYFLAME_DESCRIPTION,
 							coord = { 63.9, 19.6, HALLOWFALL },
 							groups = {
 								objective(1, {	-- 0/10 Shadowed Gloomrender slain
@@ -375,7 +719,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						q(79470, {	-- Waters of War
-							description = "Faded Shore keyflame.",
+							description = FADED_SHORE_KEYFLAME_DESCRIPTION,
 							coord = { 62.6, 17.0, HALLOWFALL },
 							groups = {
 								objective(1, {	-- 0/100% Kobyss slain at The Fading Shore
@@ -417,7 +761,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 					n(QUESTS, {
 						q(82006, {	-- Speak to Attica Whiskervale
 							name = "Speak to Attica Whiskervale",
-							description = "Speak to Attica Whiskervale about Captain Lancekat. If Attica is not there, relight the nearby lesser keyflame.",
+							description = SPEAK_TO_ATTICA_WHISKERVALE_ABOUT_CAPTAIN_LANCEKAT_IF_DESCRIPTION,
 							sourceQuests = { 78472 },	-- Keyflame: Attica Whiskervale
 							provider = { "n", 212419 },	-- Attica Whiskervale
 							coord = { 64.5, 18.8, HALLOWFALL },
@@ -899,7 +1243,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						n(214757, {	-- Croakit
-							description = "Bring 10x Shadowblind Grouper (buy or fish up) and feed him",
+							description = BRING_10X_SHADOWBLIND_GROUPER_BUY_OR_FISH_UP_DESCRIPTION,
 							coord = { 67.3, 23.5, HALLOWFALL },
 							questID = 82560,
 							cost = { { "i", 211474, 10 } },	-- 10x Shadowblind Grouper
@@ -957,7 +1301,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						n(206977, {	-- Parasidious
-							description = "Pull many Shadowroot Vines until eventually the Rare is spawned.",
+							description = PULL_MANY_SHADOWROOT_VINES_UNTIL_EVENTUALLY_THE_RARE_DESCRIPTION,
 							coord = { 61.8, 32.5, HALLOWFALL },
 							questID = 82563,
 							provider = { "i", 206670 },	-- Darkroot Grips
@@ -996,7 +1340,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 					})),
 					n(REWARDS, {
 						i(228741, {	-- Lamplighter Supply Satchel
-							description = "Received upon completing the Weekly Bonus Objectives and Weekly Quests in the Hallowed Light Area.\n\nEach unlocked Lesser and Major Keyflame unlocks either a weekly quest or bonus objective in the area.",
+							description = RECEIVED_UPON_COMPLETING_THE_WEEKLY_BONUS_OBJECTIVES_AND_DESCRIPTION,
 							groups = {
 								filter(MOUNTS, {
 									i(223318),	-- Dauntless Imperial Lynx (MOUNT!)
@@ -1126,7 +1470,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						o(428472, {	-- Captain Lancekat's Discretionary Funds
-							description = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",
+							description = REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_DESCRIPTION,
 							coord = { 66.56, 15.14, HALLOWFALL },
 							questID = 81612,
 							-- using sym for non-guaranteed
@@ -1142,19 +1486,19 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						o(423959, {	-- Faded Supply Chest
-							description = "The key drops rarely from Drowned Arathi nearby.",
+							description = THE_KEY_DROPS_RARELY_FROM_DROWNED_ARATHI_NEARBY_DESCRIPTION,
 							coord = { 61.8, 17.5, HALLOWFALL },
 							questID = 79964,
 							cost = { { "i", 216528, 1 } },	-- 1x Faded Supply Chest Key
 						}),
 						o(441795, {	-- Hallowfall Sparkfly
-							description = "Requires level 80. Use a light source item then walk along the river near Stillstone Pond. With time Sparkbugs will appear next to you and randomly may be interactable, granting the pet.",
+							description = REQUIRES_LEVEL_USE_A_LIGHT_SOURCE_ITEM_THEN_DESCRIPTION,
 							coord = { 66.8, 25.3, HALLOWFALL },
 							provider = { "i", 218107 },	-- Sparkbug Jar
 							groups = { i(220771) },	-- Hallowed Glowfly (PET!)
 						}),
 						o(451993, {	-- Nerubian Device
-							description = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure in any area of farmland.",
+							description = REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_B3055_DESCRIPTION,
 							coords = {
 								{ 62.3, 31.7, HALLOWFALL },
 								{ 64.6, 28.4, HALLOWFALL },
@@ -1186,7 +1530,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							groups = {
 								-- confirmed x2
 								i(221819, {	-- Shadowbog Hopper (PET!)
-									description = "Seems to only come from vines in Stillstone Pond",
+									description = SEEMS_TO_ONLY_COME_FROM_VINES_IN_STILLSTONE_DESCRIPTION,
 								}),
 							},
 						}),
@@ -1196,7 +1540,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 						isWeekly = true,
 					},{
 						o(434502, {	-- Anglers Supply Box
-							description = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",
+							description = REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_DESCRIPTION,
 							coord = { 66.4, 23.0, HALLOWFALL },
 							questID = 80541,
 							groups = {
@@ -1219,7 +1563,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						o(441723, {	-- Farm Satchel
-							description = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",
+							description = REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_DESCRIPTION,
 							coords = {
 								{ 64.36, 26.03, HALLOWFALL },
 								{ 64.9, 25.6, HALLOWFALL },
@@ -1231,7 +1575,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						o(435008, {	-- Farmhand Stash
-							description = "Requires weekly quest with controlling Harvestbot Remy to spawn.",
+							description = REQUIRES_WEEKLY_QUEST_WITH_CONTROLLING_HARVESTBOT_REMY_TO_DESCRIPTION,
 							coords = {
 								{ 61.6, 32.6, HALLOWFALL },
 								{ 63.1, 30.7, HALLOWFALL },
@@ -1242,7 +1586,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						o(457246, {	-- Fieldhand Stash
-							description = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",
+							description = REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_DESCRIPTION,
 							coords = {
 								{ 64.4, 27.0, HALLOWFALL },
 								{ 64.5, 28.8, HALLOWFALL },
@@ -1254,7 +1598,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						o(433377, {	-- Harvest Box
-							description = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",
+							description = REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_DESCRIPTION,
 							coords = {
 								{ 64.8, 29.4, HALLOWFALL },
 								{ 64.8, 29.5, HALLOWFALL },
@@ -1268,7 +1612,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						o(452005, {	-- Lil Piggy
-							description = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure somewhere in The Whirring Field.",
+							description = REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_955EB_DESCRIPTION,
 							coords = {
 								{ 63.8, 26.4, HALLOWFALL },
 								{ 64.0, 26.0, HALLOWFALL },
@@ -1279,7 +1623,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							groups = { i(224457) },	-- Lil Piggy (QS!/QI!)
 						}),
 						o(453186, {	-- Nightfarm Growthling (may be daily)
-							description = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure in any area of farmland.",
+							description = REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_B3055_DESCRIPTION,
 							coords = {
 								{ 61.4, 31.8, HALLOWFALL },
 								{ 63.3, 31.1, HALLOWFALL },
@@ -1292,7 +1636,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						o(457251, {	-- Old Rotting Crate
-							description = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",
+							description = REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_DESCRIPTION,
 							coords = {
 								{ 64.5, 31.6, HALLOWFALL },
 								{ 64.9, 33.5, HALLOWFALL },
@@ -1303,7 +1647,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						o(457270, {	-- Surveyor's Box
-							description = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",
+							description = REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_DESCRIPTION,
 							coords = {
 								{ 63.8, 26.8, HALLOWFALL },
 								{ 65.2, 27.7, HALLOWFALL },
@@ -1343,7 +1687,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							questID = 79191,
 						}),
 						o(451967, {	-- Hillhelm Lunchbox
-							description = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",
+							description = REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_DESCRIPTION,
 							coord = { 62.0, 31.7, HALLOWFALL },
 							questID = 82996,
 							groups = {
@@ -1351,7 +1695,7 @@ maproot(KHAZ_ALGAR, HALLOWFALL, {
 							},
 						}),
 						o(457260, {	-- Misplaced Supplies
-							description = "Requires any source of light (e.g. torch, candelabra) to reveal this treasure.",
+							description = REQUIRES_ANY_SOURCE_OF_LIGHT_E_G_TORCH_DESCRIPTION,
 							coord = { 68.2, 26.6, HALLOWFALL },
 							questID = 84340,
 							groups = {

@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_IS_A_SECONDARY_BATTLE_PET_THAT_HAS_DESCRIPTION = createLocalizationString({
+	readable = "This is a secondary battle pet that has a chance to join the battle. Appears in 9 diffe...",
+	constant = "THIS_IS_A_SECONDARY_BATTLE_PET_THAT_HAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a secondary battle pet that has a chance to join the battle.\nAppears in 9 different colors.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一只次要战斗宠物，有几率加入战斗。\n共有 9 种不同的颜色。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, KORTHIA, {
 	timeline = { ADDED_9_1_0 },
 	groups = {
@@ -32,7 +52,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 				},
 			}),
 			pet(3141, {		-- Wild Corpsefly (PET!)
-				description = "This is a secondary battle pet that has a chance to join the battle.\nAppears in 9 different colors.",
+				description = THIS_IS_A_SECONDARY_BATTLE_PET_THAT_HAS_DESCRIPTION,
 				coords = {
 					{ 40.0, 48.0, KORTHIA },
 				},

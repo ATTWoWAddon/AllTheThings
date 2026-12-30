@@ -2,12 +2,374 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local TO_UNLOCK_IT_YOU_MUST_OBTAIN_BATTLEFRONT_RATION_DESCRIPTION = createLocalizationString({
+	readable = "To unlock it, you must obtain Battlefront Ration Key from Thalrix the Slicer or one of...",
+	constant = "TO_UNLOCK_IT_YOU_MUST_OBTAIN_BATTLEFRONT_RATION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock it, you must obtain |cFF0070ddBattlefront Ration Key|r from Thalrix the Slicer or one of the Supply Officer mobs in the area nearby.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁它，你必须从切割者萨拉里克斯或附近区域的一名补给官怪物身上获得|cFF0070dd前线口粮钥匙|r。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_NECROLORD_COVENANT_USING_VISECTUS_TO_OPEN_INTERACTIBLE_DESCRIPTION = createLocalizationString({
+	readable = "Requires Necrolord Covenant using Visectus to open. Interactible Toys, Soulshape, etc....",
+	constant = "REQUIRES_NECROLORD_COVENANT_USING_VISECTUS_TO_OPEN_INTERACTIBLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires |cFF40bf40Necrolord Covenant|r using Visectus to open. Interactible Toys, Soulshape, etc. no longer work, as you get teleported out.\n\nIf the door is already open, a character from any covenant may walk in and loot the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要|cFF40bf40通灵领主盟约|r使用维塞克图斯来打开。可互动的玩具、灵魂变形等不再有效，因为你会被传送出去。\n\n如果门已经打开，任何盟约的角色都可以走进去拾取宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_IS_A_CRITTER_THAT_FLIES_AROUND_FIND_DESCRIPTION = createLocalizationString({
+	readable = "This is a critter that flies around. Find it, kill it, and loot it to collect the treas...",
+	constant = "THIS_IS_A_CRITTER_THAT_FLIES_AROUND_FIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a critter that flies around. Find it, kill it, and loot it to collect the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一只四处飞行的小动物。找到它、杀死它并拾取战利品，即可收集该宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local COORDINATES_ARE_TO_THE_ENTRANCE_OF_SIGHTLESS_HOLD_DESCRIPTION = createLocalizationString({
+	readable = "Coordinates are to the entrance of Sightless Hold. The cache spawns in numerous locatio...",
+	constant = "COORDINATES_ARE_TO_THE_ENTRANCE_OF_SIGHTLESS_HOLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Coordinates are to the entrance of Sightless Hold. The cache spawns in numerous locations within the cave. The pet is not a 100% drop and the chest is not always up, but there is no cooldown or lockout for opening the chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "坐标指向盲目者据点的入口。宝箱会在洞穴内的多个位置生成。该宠物的掉落率并非 100%，宝箱也并非总是存在，但开启宝箱没有冷却时间或锁定限制。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PATH_TO_THE_TREASURE_STARTS_AT_CLIMB_DESCRIPTION = createLocalizationString({
+	readable = "The path to the treasure starts at 51.6, 13.7. Climb up the side of the crumbled buildi...",
+	constant = "THE_PATH_TO_THE_TREASURE_STARTS_AT_CLIMB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The path to the treasure starts at |cFFFFFFFF51.6, 13.7|r. Climb up the side of the crumbled building until you get close to the treasure, then turn right and walk up the cliff to it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通往宝藏的路径从|cFFFFFFFF51.6, 13.7|r开始。沿着坍塌建筑的侧面向上攀爬，直到接近宝藏，然后右转并沿着悬崖向上走到宝藏处。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_IT_YOU_MUST_OBTAIN_CONSTRUCT_SUPPLY_DESCRIPTION = createLocalizationString({
+	readable = "To unlock it, you must obtain Construct Supply Key from Thalrix the Slicer or one of th...",
+	constant = "TO_UNLOCK_IT_YOU_MUST_OBTAIN_CONSTRUCT_SUPPLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock it, you must obtain |cFF0070ddConstruct Supply Key|r from Thalrix the Slicer or one of the Supply Officer mobs in the area nearby.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁它，你必须从切割者萨拉里克斯或附近区域的一名补给官怪物身上获得|cFF0070dd构造体补给钥匙|r。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_NECROLORD_COVENANT_WITH_ABOMINATION_FACTORY_RANK_COORDI_DESCRIPTION = createLocalizationString({
+	readable = "Requires Necrolord Covenant with Abomination Factory Rank 3. Coordinates are to the ent...",
+	constant = "REQUIRES_NECROLORD_COVENANT_WITH_ABOMINATION_FACTORY_RANK_COORDI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires |cFF40bf40Necrolord Covenant|r with Abomination Factory Rank 3. Coordinates are to the entrance of Molten Forge. The cask is found at 50.3, 17.4 once you enter the Molten Forge.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要|cFF40bf40通灵领主盟约|r，且憎恶工厂达到 3 级。坐标指向熔火锻炉的入口。进入熔火锻炉后，可在 50.3, 17.4 处找到该木桶。",
+		-- TODO: tw = "",
+	},
+});
+local UNLOCK_THE_GATE_TO_THE_TREASURE_BY_CLICKING_DESCRIPTION = createLocalizationString({
+	readable = "Unlock the gate to the treasure by clicking the chain at 25.8, 53.9. The treasure will...",
+	constant = "UNLOCK_THE_GATE_TO_THE_TREASURE_BY_CLICKING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Unlock the gate to the treasure by clicking the chain at |cFFFFFFFF25.8, 53.9|r.\n\nThe treasure will respawn about 5 minutes after being looted by another player.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击|cFFFFFFFF25.8, 53.9|r处的锁链即可解锁通往宝藏的大门。\n\n宝藏被其他玩家拾取后，大约 5 分钟会重新刷新。",
+		-- TODO: tw = "",
+	},
+});
+local IN_A_CAVE_BEHIND_THE_SLIME_WATERFALL_DESCRIPTION = createLocalizationString({
+	readable = "In a cave behind the slime waterfall.",
+	constant = "IN_A_CAVE_BEHIND_THE_SLIME_WATERFALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In a cave behind the slime waterfall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在软泥瀑布后方的洞穴里。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_IT_YOU_MUST_OBTAIN_LOCKED_TOOLBOX_DESCRIPTION = createLocalizationString({
+	readable = "To unlock it, you must obtain Locked Toolbox Key from Thalrix the Slicer or one of the...",
+	constant = "TO_UNLOCK_IT_YOU_MUST_OBTAIN_LOCKED_TOOLBOX_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock it, you must obtain |cFF0070ddLocked Toolbox Key|r from Thalrix the Slicer or one of the Supply Officer mobs in the area nearby.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁它，你必须从切割者萨拉里克斯或附近区域的一名补给官怪物身上获得|cFF0070dd上锁的工具箱钥匙|r。",
+		-- TODO: tw = "",
+	},
+});
+local ON_TOP_OF_THE_MUSHROOM_DESCRIPTION = createLocalizationString({
+	readable = "On top of the mushroom.",
+	constant = "ON_TOP_OF_THE_MUSHROOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On top of the mushroom.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在大蘑菇顶部。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_1XSTRENGTH_OF_BLOOD_1XPOTION_OF_UNUSUAL_STRENGTH_DESCRIPTION = createLocalizationString({
+	readable = "Requires 1xStrength of Blood, 1xPotion of Unusual Strength, 2xBattle Hardened(WQ:A Few...",
+	constant = "REQUIRES_1XSTRENGTH_OF_BLOOD_1XPOTION_OF_UNUSUAL_STRENGTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 1xStrength of Blood, 1xPotion of Unusual Strength, 2xBattle Hardened(WQ:A Few Bumps Along the Way), 4xEdible Redcap",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要 1 份鲜血之力、1 份异常力量药水、2 份久经战阵（世界任务：旅途中的小磕碰）、4 份可食用红帽菇。",
+		-- TODO: tw = "",
+	},
+});
+local TO_ACCESS_THIS_CHEST_YOU_NEED_THE_PLAGUEFALLEN_DESCRIPTION = createLocalizationString({
+	readable = "To access this chest, you need the Plaguefallen debuff. You can either pick up a Plague...",
+	constant = "TO_ACCESS_THIS_CHEST_YOU_NEED_THE_PLAGUEFALLEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To access this chest, you need the |cFFFFFFFFPlaguefallen|r debuff. You can either pick up a Plaguefallen Potion from |cFFFFFFFF58.4, 73.3|r in Plague Watch, or stand in green slime until you have 10 stacks of |cFFFFFFFFConcentrated Plague|r (living through the stacks requires significant self-healing, but picking up the potion far away from the cave gives you very little time to get there).\n\nWith the debuff, you have 2 minutes to make it to the cave at |cFFFFFFFF62.3, 76.6|r (behind Scunner's platform) and use the pipe at the back of the cave to teleport to the chest.\n\nYou MUST still have the debuff to loot the chest, so don't alt-tab after you get teleported!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要打开这个宝箱，你需要|cFFFFFFFF瘟疫坠落|r减益效果。你可以在瘟疫守望的|cFFFFFFFF58.4, 73.3|r处拾取一瓶瘟疫坠落药剂，或者站在绿色软泥中，直到叠加 10 层|cFFFFFFFF浓缩瘟疫|r（在层数叠加期间存活需要大量自我治疗，而且从离洞穴那么远的地方拾取药剂，留给你赶到那里的时间非常少）。\n\n带着该减益效果，你有 2 分钟时间赶到位于|cFFFFFFFF62.3, 76.6|r的洞穴（在斯卡纳的平台后方），并使用洞穴深处的管道传送到宝箱处。\n\n你必须在仍带有该减益效果时才能拾取宝箱，所以被传送后不要切换窗口！",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_PERIODICALLY_AROUND_THE_ARENA_DESCRIPTION = createLocalizationString({
+	readable = "Spawns periodically around the arena.",
+	constant = "SPAWNS_PERIODICALLY_AROUND_THE_ARENA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns periodically around the arena.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在竞技场周围定期生成。",
+		-- TODO: tw = "",
+	},
+});
+local LOOT_THE_RITUAL_PAGES_FROM_THE_FRONT_RIGHT_DESCRIPTION = createLocalizationString({
+	readable = "Loot the Ritual Pages from the front-right corner of the room. Take them to the back-ri...",
+	constant = "LOOT_THE_RITUAL_PAGES_FROM_THE_FRONT_RIGHT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Loot the |cFFFFFFFFRitual Pages|r from the front-right corner of the room. Take them to the back-right corner and use the |cFFFFFFFFBook of Binding Rituals|r, and then you can loot the chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从房间右前角拾取|cFFFFFFFF仪式书页|r。把它们带到右后角，使用|cFFFFFFFF束缚仪式之书|r，然后就可以拾取宝箱了。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_IT_YOU_MUST_FIND_NEARBY_RUNES_DESCRIPTION = createLocalizationString({
+	readable = "To unlock it, you must find 3 nearby Runes of Constructs and click them to deactivate t...",
+	constant = "TO_UNLOCK_IT_YOU_MUST_FIND_NEARBY_RUNES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock it, you must find 3 nearby |cFFFFFFFFRunes of Constructs|r and click them to deactivate the corresponding runes on the chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁它，你必须找到附近的 3 个|cFFFFFFFF构造符文|r并点击它们，以停用宝箱上对应的符文。",
+		-- TODO: tw = "",
+	},
+});
+local TO_UNLOCK_IT_YOU_MUST_FIND_NEARBY_RUNES_66101_DESCRIPTION = createLocalizationString({
+	readable = "To unlock it, you must find 3 nearby Runes of Rituals and click them to deactivate the...",
+	constant = "TO_UNLOCK_IT_YOU_MUST_FIND_NEARBY_RUNES_66101_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock it, you must find 3 nearby |cFFFFFFFFRunes of Rituals|r and click them to deactivate the corresponding runes on the chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁它，你必须找到附近的 3 个|cFFFFFFFF仪式符文|r并点击它们，以停用宝箱上对应的符文。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_PHAETONS_KEY_FROM_RUNESPEAKER_PHAETON_AT_DESCRIPTION = createLocalizationString({
+	readable = "You need Phaeton's Key from Runespeaker Phaeton at 37.8, 70.1 to open the chest.",
+	constant = "YOU_NEED_PHAETONS_KEY_FROM_RUNESPEAKER_PHAETON_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need |cFFFFFFFFPhaeton's Key|r from Runespeaker Phaeton at |cFFFFFFFF37.8, 70.1|r to open the chest. ",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要从|cFFFFFFFF37.8, 70.1|r处的符文语者法厄同那里获得|cFFFFFFFF法厄同的钥匙|r，才能打开这个宝箱。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_ARE_TWO_CAVES_THE_TREASURE_IS_IN_DESCRIPTION = createLocalizationString({
+	readable = "There are two caves - the treasure is in the lower one.",
+	constant = "THERE_ARE_TWO_CAVES_THE_TREASURE_IS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There are two caves - the treasure is in the lower one.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这里有两个洞穴——宝藏位于较低的那个洞穴里。",
+		-- TODO: tw = "",
+	},
+});
+local PICK_UP_THE_EMPTY_PLAGUE_BOTTLE_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "Pick up the Empty Plague Bottle from the table next to the vat.",
+	constant = "PICK_UP_THE_EMPTY_PLAGUE_BOTTLE_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pick up the |cFFFFFFFFEmpty Plague Bottle|r from the table next to the vat.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从大桶旁的桌子上拾取|cFFFFFFFF空瘟疫瓶|r。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(SHADOWLANDS, MALDRAXXUS, {
 	timeline = { ADDED_9_0_2_LAUNCH },
 	groups = {
 		n(TREASURES, {
 			o(353627, {		-- Battlefront Rations
-				description = "To unlock it, you must obtain |cFF0070ddBattlefront Ration Key|r from Thalrix the Slicer or one of the Supply Officer mobs in the area nearby.",
+				description = TO_UNLOCK_IT_YOU_MUST_OBTAIN_BATTLEFRONT_RATION_DESCRIPTION,
 				crs = {
 					157037,	-- Grabber Ga'shock <Supply Officer>
 					157036,	-- Pilfer Bur'tok <Supply Officer>
@@ -19,7 +381,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				cost = { { "i", 180277, 1 } },	-- 1x Battlefront Ration Key
 			}),
 			o(352086, {		-- Blackhound Cache
-				description = "Requires |cFF40bf40Necrolord Covenant|r using Visectus to open. Interactible Toys, Soulshape, etc. no longer work, as you get teleported out.\n\nIf the door is already open, a character from any covenant may walk in and loot the treasure.",
+				description = REQUIRES_NECROLORD_COVENANT_USING_VISECTUS_TO_OPEN_INTERACTIBLE_DESCRIPTION,
 				questID = 60368,
 				isDaily = true,
 				coord = { 44.0, 39.8, MALDRAXXUS },
@@ -36,7 +398,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				},
 			}),
 			n(171337, {		-- Bloated Lootfly
-				description = "This is a critter that flies around. Find it, kill it, and loot it to collect the treasure.",
+				description = THIS_IS_A_CRITTER_THAT_FLIES_AROUND_FIND_DESCRIPTION,
 				coords = {
 					{ 49.0, 24.6, MALDRAXXUS },
 					{ 49.8, 21.8, MALDRAXXUS },
@@ -67,14 +429,14 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				cost = { { "i", 181558, 1 } },	-- Missing Ritual Pages
 			}),
 			o(352433, {		-- Cache of Eyes
-				description = "Coordinates are to the entrance of Sightless Hold. The cache spawns in numerous locations within the cave. The pet is not a 100% drop and the chest is not always up, but there is no cooldown or lockout for opening the chest.",
+				description = COORDINATES_ARE_TO_THE_ENTRANCE_OF_SIGHTLESS_HOLD_DESCRIPTION,
 				coord = { 54.0, 12.3, MALDRAXXUS },
 				groups = {
 					i(181171),	-- Luminous Webspinner (PET!)
 				},
 			}),
 			o(345456, {		-- Chest of Eyes
-				description = "The path to the treasure starts at |cFFFFFFFF51.6, 13.7|r. Climb up the side of the crumbled building until you get close to the treasure, then turn right and walk up the cliff to it.",
+				description = THE_PATH_TO_THE_TREASURE_STARTS_AT_CLIMB_DESCRIPTION,
 				questID = 59244,
 				coord = { 48.3, 16.3, MALDRAXXUS },
 				groups = {
@@ -82,7 +444,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				},
 			}),
 			o(345455, {		-- Construct Supply Chest
-				description = "To unlock it, you must obtain |cFF0070ddConstruct Supply Key|r from Thalrix the Slicer or one of the Supply Officer mobs in the area nearby.",
+				description = TO_UNLOCK_IT_YOU_MUST_OBTAIN_CONSTRUCT_SUPPLY_DESCRIPTION,
 				crs = {
 					157037,	-- Grabber Ga'shock <Supply Officer>
 					157036,	-- Pilfer Bur'tok <Supply Officer>
@@ -100,7 +462,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				},
 			}),
 			o(364483, {		-- Empty Nightcap Cask
-				description = "Requires |cFF40bf40Necrolord Covenant|r with Abomination Factory Rank 3. Coordinates are to the entrance of Molten Forge. The cask is found at 50.3, 17.4 once you enter the Molten Forge.",
+				description = REQUIRES_NECROLORD_COVENANT_WITH_ABOMINATION_FACTORY_RANK_COORDI_DESCRIPTION,
 				coords = {
 					{ 37.9, 76.3, MALDRAXXUS },
 					{ 50.3, 17.4, 1651 },	-- Molten Forge
@@ -110,7 +472,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				},
 			}),
 			o(341424, {		-- Forgotten Mementos
-				description = "Unlock the gate to the treasure by clicking the chain at |cFFFFFFFF25.8, 53.9|r.\n\nThe treasure will respawn about 5 minutes after being looted by another player.",
+				description = UNLOCK_THE_GATE_TO_THE_TREASURE_BY_CLICKING_DESCRIPTION,
 				provider = { "o", 341416 },	-- Vault Portcullis Chain
 				coords = {
 					{ 22.5, 30.5, MALDRAXXUS },
@@ -126,7 +488,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				},
 			}),
 			o(355947, {		-- Glutharn's Stash
-				description = "In a cave behind the slime waterfall.",
+				description = IN_A_CAVE_BEHIND_THE_SLIME_WATERFALL_DESCRIPTION,
 				coord = { 72.1, 52.7, MALDRAXXUS },
 				questID = 61484,
 			}),
@@ -145,7 +507,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				},
 			}),
 			o(353626, {		-- Locked Toolbox
-				description = "To unlock it, you must obtain |cFF0070ddLocked Toolbox Key|r from Thalrix the Slicer or one of the Supply Officer mobs in the area nearby.",
+				description = TO_UNLOCK_IT_YOU_MUST_OBTAIN_LOCKED_TOOLBOX_DESCRIPTION,
 				crs = {
 					157037,	-- Grabber Ga'shock <Supply Officer>
 					157036,	-- Pilfer Bur'tok <Supply Officer>
@@ -157,12 +519,12 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				cost = { { "i", 180276, 1 } },	-- Locked Toolbox Key
 			}),
 			o(351980, {		-- Misplaced Supplies
-				description = "On top of the mushroom.",
+				description = ON_TOP_OF_THE_MUSHROOM_DESCRIPTION,
 				questID = 60311,
 				coord = { 62.4, 59.9, MALDRAXXUS },
 			}),
 			o(335655, {		-- Oonar's Arm
-				description = "Requires 1xStrength of Blood, 1xPotion of Unusual Strength, 2xBattle Hardened(WQ:A Few Bumps Along the Way), 4xEdible Redcap",
+				description = REQUIRES_1XSTRENGTH_OF_BLOOD_1XPOTION_OF_UNUSUAL_STRENGTH_DESCRIPTION,
 				coord = { 51.9, 48.2, MALDRAXXUS },
 				cost = {
 					{ "i", 182163, 1 },	-- 1x Strength of Blood
@@ -182,13 +544,13 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				},
 			}),
 			o(355886, {		-- Plaguefallen Chest
-				description = "To access this chest, you need the |cFFFFFFFFPlaguefallen|r debuff. You can either pick up a Plaguefallen Potion from |cFFFFFFFF58.4, 73.3|r in Plague Watch, or stand in green slime until you have 10 stacks of |cFFFFFFFFConcentrated Plague|r (living through the stacks requires significant self-healing, but picking up the potion far away from the cave gives you very little time to get there).\n\nWith the debuff, you have 2 minutes to make it to the cave at |cFFFFFFFF62.3, 76.6|r (behind Scunner's platform) and use the pipe at the back of the cave to teleport to the chest.\n\nYou MUST still have the debuff to loot the chest, so don't alt-tab after you get teleported!",
+				description = TO_ACCESS_THIS_CHEST_YOU_NEED_THE_PLAGUEFALLEN_DESCRIPTION,
 				coord = { 57.7, 75.9, MALDRAXXUS },
 				questID = 61474,
 				groups = { i(183515) },	-- Iridescent Ooze (PET!)
 			}),
 			o(345458, {		-- Prize Bag
-				description = "Spawns periodically around the arena.",
+				description = SPAWNS_PERIODICALLY_AROUND_THE_ARENA_DESCRIPTION,
 				coord = { 50.3, 47.1, MALDRAXXUS },
 				groups = {
 					i(180854),	-- Competitor's Medallion
@@ -200,14 +562,14 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				groups = { i(181558) },	-- Missing Ritual Pages
 			}),
 			o(355980, {		-- Ritualist's Cache
-				description = "Loot the |cFFFFFFFFRitual Pages|r from the front-right corner of the room. Take them to the back-right corner and use the |cFFFFFFFFBook of Binding Rituals|r, and then you can loot the chest.",
+				description = LOOT_THE_RITUAL_PAGES_FROM_THE_FRONT_RIGHT_DESCRIPTION,
 				provider = { "o", 356366 },	-- Book of Binding Rituals
 				coord = { 64.7, 24.7, MALDRAXXUS },
 				questID = 61514,
 				groups = { i(183517) },	-- Page 76 of the Necronom-i-nom (CI!)
 			}),
 			o(355037, {		-- Runebound Coffer
-				description = "To unlock it, you must find 3 nearby |cFFFFFFFFRunes of Constructs|r and click them to deactivate the corresponding runes on the chest.",
+				description = TO_UNLOCK_IT_YOU_MUST_FIND_NEARBY_RUNES_DESCRIPTION,
 				coords = {
 					{ 32.2, 37.1, MALDRAXXUS },
 					{ 34.9, 30.9, MALDRAXXUS },
@@ -252,7 +614,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				},
 			}),
 			o(355038, {		-- Runebound Coffer
-				description = "To unlock it, you must find 3 nearby |cFFFFFFFFRunes of Rituals|r and click them to deactivate the corresponding runes on the chest.",
+				description = TO_UNLOCK_IT_YOU_MUST_FIND_NEARBY_RUNES_66101_DESCRIPTION,
 				coords = {
 					{ 69.0, 27.6, MALDRAXXUS },
 					{ 69.6, 33.5, MALDRAXXUS },
@@ -290,7 +652,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				},
 			}),
 			o(356535, {		-- Runespeaker's Trove
-				description = "You need |cFFFFFFFFPhaeton's Key|r from Runespeaker Phaeton at |cFFFFFFFF37.8, 70.1|r to open the chest. ",
+				description = YOU_NEED_PHAETONS_KEY_FROM_RUNESPEAKER_PHAETON_AT_DESCRIPTION,
 				crs = { 170563 },	-- Runespeaker Phaeton
 				coord = { 31.7, 70.0, MALDRAXXUS },	-- Treasure
 				questID = 61491,
@@ -385,7 +747,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				}),
 			}),
 			o(355872, {		-- Stolen Jar
-				description = "There are two caves - the treasure is in the lower one.",
+				description = THERE_ARE_TWO_CAVES_THE_TREASURE_IS_IN_DESCRIPTION,
 				coord = { 65.6, 50.8, MALDRAXXUS },
 				questID = 61451,
 				groups = {
@@ -415,7 +777,7 @@ maproot(SHADOWLANDS, MALDRAXXUS, {
 				},
 			}),
 			o(355865, {		-- Vat of Conspicuous Slime
-				description = "Pick up the |cFFFFFFFFEmpty Plague Bottle|r from the table next to the vat.",
+				description = PICK_UP_THE_EMPTY_PLAGUE_BOTTLE_FROM_THE_DESCRIPTION,
 				coord = { 59.8, 79.0, MALDRAXXUS },
 				questID = 61444,
 				groups = {

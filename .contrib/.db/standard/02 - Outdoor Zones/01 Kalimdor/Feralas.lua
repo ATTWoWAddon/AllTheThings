@@ -2,6 +2,152 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_FOUND_IN_THE_SURROUNDING_AREAS_OUTSIDE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in the surrounding areas outside of the Dire Maul instance portals in Fera...",
+	constant = "CAN_BE_FOUND_IN_THE_SURROUNDING_AREAS_OUTSIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in the surrounding areas outside of the Dire Maul instance portals in Feralas.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在菲拉斯厄运之槌各个副本入口外的周边区域找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_NEAR_FERAL_SCAR_YETIS_SOUTH_DESCRIPTION = createLocalizationString({
+	readable = "Can be found near Feral Scar Yetis south of Dire Maul.",
+	constant = "CAN_BE_FOUND_NEAR_FERAL_SCAR_YETIS_SOUTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found near Feral Scar Yetis south of Dire Maul.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在厄运之槌南边的野爪雪人附近找到。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_COMPLETED_OR_CURRENTLY_HAVE_ACTIVE_ANY_DESCRIPTION = createLocalizationString({
+	readable = "If you completed or currently have active any quest at Feathermoon Stronghold, this que...",
+	constant = "IF_YOU_COMPLETED_OR_CURRENTLY_HAVE_ACTIVE_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you completed or currently have active any quest at Feathermoon Stronghold, this quest stops being available",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你已完成或当前接取了羽月要塞的任何任务，此任务将不再可接。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_A412A_DESCRIPTION = createLocalizationString({
+	readable = "This quest gets marked as completed when you complete the quest 'Verinias the Twisted'...",
+	constant = "THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_A412A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest gets marked as completed when you complete the quest 'Verinias the Twisted' (25368).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“扭曲的维里尼亚斯”（25368）后，此任务会被标记为已完成。",
+		-- TODO: tw = "",
+	},
+});
+local PRINCE_LAKMA_DROPS_CHIMAEROK_TENDERLOIN_WHICH_IS_A_DESCRIPTION = createLocalizationString({
+	readable = "Prince Lakma drops Chimaerok Tenderloin, which is a cooking reagent for Dirge's Kickin'...",
+	constant = "PRINCE_LAKMA_DROPS_CHIMAEROK_TENDERLOIN_WHICH_IS_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Prince Lakma drops Chimaerok Tenderloin, which is a cooking reagent for Dirge's Kickin' Chimaerok Chops. Eating this consumable is a criterion for the Leatherworking achievement named Always Be Camping. However, do not bother with Prince Lekma if you have not learned the required cooking recipe as it only was available for a short time during vanilla and now sells for gold cap. Dirge's Kickin' Chimaerok Chops can be found on the auction house, or you can ask around for a crafter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拉克玛王子会掉落奇美洛克里脊肉，这是制作迪尔格的劲爆奇美洛肉排的烹饪材料。食用这种消耗品是制皮成就“总是露营”的一项条件。不过，如果你还没有学会所需的烹饪配方，就不必去找拉克玛王子了：该配方仅在经典旧世短暂开放过，如今的成品能卖到金币上限。你可以在拍卖行购买迪尔格的劲爆奇美洛肉排，或者向其他玩家打听会制作的人。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_ON_THE_CARVED_EYE_IN_THE_ROOM_DESCRIPTION = createLocalizationString({
+	readable = "Click on the Carved Eye in the room under the Maul Arena in Dire Maul",
+	constant = "CLICK_ON_THE_CARVED_EYE_IN_THE_ROOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on the Carved Eye in the room under the Maul Arena in Dire Maul",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击厄运之槌竞技场下方房间里的雕刻之眼。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_COMPLETE_QUESTS_STILL_WITH_THE_ZAPPED_GIANTS_DESCRIPTION = createLocalizationString({
+	readable = "Must complete quests Still With The Zapped Giants and Even More Fuel For The Zapping be...",
+	constant = "MUST_COMPLETE_QUESTS_STILL_WITH_THE_ZAPPED_GIANTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must complete quests |cFFFFD700Still With The Zapped Giants|r and |cFFFFD700Even More Fuel For The Zapping|r before he will sell to you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须先完成任务|cFFFFD700还要继续电击巨人|r和|cFFFFD700更多电击燃料|r，他才会向你出售物品。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_PET_ONLY_DROPS_FROM_THE_DARTERS_FOR_DESCRIPTION = createLocalizationString({
+	readable = "This pet only drops from the Darters for Horde players. Alliance players will need to c...",
+	constant = "THIS_PET_ONLY_DROPS_FROM_THE_DARTERS_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This pet only drops from the Darters for Horde players. Alliance players will need to complete 'Becoming a Parent' that is completed in the Hinterlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该宠物只对部落玩家由投镖者掉落。联盟玩家则需要完成在辛特兰进行的“为人父母”任务。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, FERALAS, {
 	lore = "Feralas is a rainforest surrounded by arid zones in southern Kalimdor. It is known for the mystery surrounding Dire Maul--a former city of the Highborne that remained hermetic and drew upon demonic energy to stay immortal. There is a strong Night Elf presence--both in Feathermoon Stronghold, the base of operations for the Sentinels, and in the numerous ruins scattered around the zones.",
 	icon = 236764,
@@ -47,11 +193,11 @@ maproot(KALIMDOR, FERALAS, {
 			}},
 			groups = {
 				pet(557, {	-- Nether Faerie Dragon (PET!)
-					description = "Can be found in the surrounding areas outside of the Dire Maul instance portals in Feralas.",
+					description = CAN_BE_FOUND_IN_THE_SURROUNDING_AREAS_OUTSIDE_DESCRIPTION,
 				}),
 				pet(387),	-- Snake (PET!)
 				pet(1158, {	-- Stunted Yeti (PET!)
-					description = "Can be found near Feral Scar Yetis south of Dire Maul.",
+					description = CAN_BE_FOUND_NEAR_FERAL_SCAR_YETIS_SOUTH_DESCRIPTION,
 					timeline = { ADDED_5_1_0 },
 				}),
 			},
@@ -188,7 +334,7 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			prof(FISHING, {
 				i(16967, {	-- Feralas Ahi
-					description = "Best fished at the given coords.",
+					description = [[~L.BEST_FISHED_AT_THE_GIVEN_COORDS_DESCRIPTION]],
 					coords = {
 						-- #if BEFORE 4.0.3
 						{ 62.0, 52.0, FERALAS },	-- Verdantis River
@@ -792,7 +938,7 @@ maproot(KALIMDOR, FERALAS, {
 				},
 			}),
 			q(26402, {	-- General Shandris Feathermoon
-				description = "If you completed or currently have active any quest at Feathermoon Stronghold, this quest stops being available",
+				description = IF_YOU_COMPLETED_OR_CURRENTLY_HAVE_ACTIVE_ANY_DESCRIPTION,
 				sourceQuest = 25398,	-- Sealing the Dream
 				qg = 40032,	-- Telaron Windflight
 				coord = { 50.7, 17.2, FERALAS },
@@ -941,7 +1087,7 @@ maproot(KALIMDOR, FERALAS, {
 				groups = {
 					objective(1, {	-- 0/10 Rage Scar Yeti Hide
 						provider = { "i", 18947 },	-- Rage Scar Yeti Hide
-						description = "Can also be looted via Skinning to speed up your progress.",
+						description = [[~L.CAN_ALSO_BE_LOOTED_VIA_SKINNING_TO_SPEED_DESCRIPTION]],
 						crs = {
 							5297,	-- Elder Rage Scar
 							5299,	-- Ferocious Rage Scar
@@ -983,7 +1129,7 @@ maproot(KALIMDOR, FERALAS, {
 				groups = {
 					objective(1, {	-- 0/10 Rage Scar Yeti Hide
 						provider = { "i", 18947 },	-- Rage Scar Yeti Hide
-						description = "Can also be looted via Skinning to speed up your progress.",
+						description = [[~L.CAN_ALSO_BE_LOOTED_VIA_SKINNING_TO_SPEED_DESCRIPTION]],
 						crs = {
 							5297,	-- Elder Rage Scar
 							5299,	-- Ferocious Rage Scar
@@ -1244,7 +1390,7 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(25403, {	-- Ogre Abduction [A]
 				-- #if AFTER 7.0.3
-				description = "High-level players may require |cff0070ddSoft Foam Sword|r to lower creature health to 10%.",
+				description = [[~L.HIGH_LEVEL_PLAYERS_MAY_REQUIRE_SOFT_FOAM_SWORD_DESCRIPTION]],
 				-- #endif
 				sourceQuest = 25402,	-- Estulan's Examination
 				qg = 40052,	-- Estulan
@@ -1267,7 +1413,7 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(25344, {	-- Ogre Abduction [H]
 				-- #if AFTER 7.0.3
-				description = "High-level players may require |cff0070ddSoft Foam Sword|r to lower creature health to 10%.",
+				description = [[~L.HIGH_LEVEL_PLAYERS_MAY_REQUIRE_SOFT_FOAM_SWORD_DESCRIPTION]],
 				-- #endif
 				sourceQuest = 25342,	-- Talk to Swar'jan
 				qg = 39840,	-- Swar'jan
@@ -2022,7 +2168,7 @@ maproot(KALIMDOR, FERALAS, {
 				groups = {
 					objective(1, {	-- 0/10 Thick Yeti Hide
 						provider = { "i", 8973 },	-- Thick Yeti Hide
-						description = "Can also be looted via Skinning to speed up your progress.",
+						description = [[~L.CAN_ALSO_BE_LOOTED_VIA_SKINNING_TO_SPEED_DESCRIPTION]],
 						crs = {
 							5346,	-- Bloodroar the Stalker
 							5295,	-- Enraged Feral Scar
@@ -2071,7 +2217,7 @@ maproot(KALIMDOR, FERALAS, {
 				groups = {
 					objective(1, {	-- 0/10 Thick Yeti Hide
 						provider = { "i", 8973 },	-- Thick Yeti Hide
-						description = "Can also be looted via Skinning to speed up your progress.",
+						description = [[~L.CAN_ALSO_BE_LOOTED_VIA_SKINNING_TO_SPEED_DESCRIPTION]],
 						crs = {
 							5346,	-- Bloodroar the Stalker
 							5295,	-- Enraged Feral Scar
@@ -2795,7 +2941,7 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			q(7730, {	-- Zukk'ash Infestation
 				-- #if AFTER 4.0.3
-				description = "This quest gets marked as completed when you complete the quest 'Verinias the Twisted' (25368).",
+				description = THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_A412A_DESCRIPTION,
 				-- #endif
 				sourceQuest = 2903,	-- The Battle Plans
 				qg = 7875,	-- Hadoken Swiftstrider
@@ -2931,7 +3077,7 @@ maproot(KALIMDOR, FERALAS, {
 					{ 69.6, 58.8, FERALAS },
 				},
 				-- #else
-				description = "Spawns in the Dire Maul Arena.",
+				description = [[~L.SPAWNS_IN_THE_DIRE_MAUL_ARENA_DESCRIPTION]],
 				-- #endif
 			}),
 			n(5352, {	-- Old Grizzlegut
@@ -2956,7 +3102,7 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			n(54533, {	-- Prince Lakma
 				-- #if AFTER 10.1.7
-				description = "Prince Lakma drops Chimaerok Tenderloin, which is a cooking reagent for Dirge's Kickin' Chimaerok Chops. Eating this consumable is a criterion for the Leatherworking achievement named Always Be Camping. However, do not bother with Prince Lekma if you have not learned the required cooking recipe as it only was available for a short time during vanilla and now sells for gold cap. Dirge's Kickin' Chimaerok Chops can be found on the auction house, or you can ask around for a crafter.",
+				description = PRINCE_LAKMA_DROPS_CHIMAEROK_TENDERLOIN_WHICH_IS_A_DESCRIPTION,
 				-- #endif
 				coords = {
 					{ 47.6, 74.6, FERALAS },
@@ -2987,7 +3133,7 @@ maproot(KALIMDOR, FERALAS, {
 				-- #if AFTER CATA
 				coord = { 84.2, 37.0, FERALAS },
 				-- #else
-				description = "Spawns in the Dire Maul Arena.",
+				description = [[~L.SPAWNS_IN_THE_DIRE_MAUL_ARENA_DESCRIPTION]],
 				-- #endif
 			}),
 			n(5356, {	-- Snarler
@@ -3013,14 +3159,14 @@ maproot(KALIMDOR, FERALAS, {
 				-- #if AFTER CATA
 				coord = { 84.5, 49.7, FERALAS },
 				-- #else
-				description = "Spawns in the Dire Maul Arena.",
+				description = [[~L.SPAWNS_IN_THE_DIRE_MAUL_ARENA_DESCRIPTION]],
 				-- #endif
 			}),
 		}),
 		n(TREASURES, {
 			o(420954, {	-- Carved Eye
 				coord = { 61.5, 30.7, FERALAS },
-				description = "Click on the Carved Eye in the room under the Maul Arena in Dire Maul",
+				description = CLICK_ON_THE_CARVED_EYE_IN_THE_ROOM_DESCRIPTION,
 				timeline = { ADDED_10_2_5 },
 				groups = {
 					i(212991),	-- Grimoire of the Dire Observer (CI!)
@@ -3232,11 +3378,10 @@ maproot(KALIMDOR, FERALAS, {
 				},
 			}),
 			n(14637, {	-- Zorbin Fandazzle
-				description =
 					-- #if AFTER CATA
-					"Must complete quests |cFFFFD700Still With The Zapped Giants|r and |cFFFFD700Even More Fuel For The Zapping|r before he will sell to you.",
+					description = MUST_COMPLETE_QUESTS_STILL_WITH_THE_ZAPPED_GIANTS_DESCRIPTION,
 					-- #else
-					"Must complete quests |cFFFFD700Zapped Giants|r and |cFFFFD700Fuel For The Zapping|r before he will sell to you.",
+					description = [[~L.MUST_COMPLETE_QUESTS_ZAPPED_GIANTS_AND_FUEL_FOR_DESCRIPTION]],
 					-- #endif
 				sourceQuests = {
 					-- #if AFTER CATA
@@ -3276,12 +3421,12 @@ maproot(KALIMDOR, FERALAS, {
 			}),
 			-- #endif
 			i(8705, {	-- OOX-22/FE Distress Beacon
-				description = "This item has a chance to drop from any creature in Feralas.",
+				description = [[~L.THIS_ITEM_HAS_A_CHANCE_TO_DROP_FROM_DESCRIPTION]],
 			}),
 			-- #if AFTER 3.1.0
 			i(11474, {	-- Sprite Darter Egg (PET!)
 				-- #if BEFORE 4.0.3
-				description = "This pet only drops from the Darters for Horde players. Alliance players will need to complete 'Becoming a Parent' that is completed in the Hinterlands.",
+				description = THIS_PET_ONLY_DROPS_FROM_THE_DARTERS_FOR_DESCRIPTION,
 				sourceQuest = 4298,	-- Becoming a Parent
 				-- #endif
 				timeline = { ADDED_1_11_1 },

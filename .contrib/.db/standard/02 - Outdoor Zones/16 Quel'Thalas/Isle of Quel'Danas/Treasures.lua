@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_ONLY_WAY_TO_LOOT_THIS_TREASURE_IS_DESCRIPTION = createLocalizationString({
+	readable = "The only way to loot this treasure is if you jump from the balcony above and loot it be...",
+	constant = "THE_ONLY_WAY_TO_LOOT_THIS_TREASURE_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The only way to loot this treasure is if you jump from the balcony above and loot it before Squallfins kill you.\nYou WILL die in the process.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拾取此宝藏的唯一方法是，从上方阳台跳下，并在被狂风鳍鱼人杀死之前拾取它。\n在此过程中你必死无疑。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ISLE_OF_QUELDANAS, {
 	n(TREASURES, bubbleDownSelf({
 		sourceQuest = 86806,	-- Luminous Wings
@@ -25,7 +45,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.ISLE_OF_QUELDANAS, {
 			questID = 92623,
 		}),
 		o(577799, {	-- Artisan's Cache
-			description = "The only way to loot this treasure is if you jump from the balcony above and loot it before Squallfins kill you.\nYou WILL die in the process.",
+			description = THE_ONLY_WAY_TO_LOOT_THIS_TREASURE_IS_DESCRIPTION,
 			coord = { 63.8, 34.5, MAP.MIDNIGHT.ISLE_OF_QUELDANAS_SCENARIO },
 			questID = 92624,
 		}),

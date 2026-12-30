@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_ONLY_AROUND_MANAFORGES_DESCRIPTION = createLocalizationString({
+	readable = "Found only around Manaforges.",
+	constant = "FOUND_ONLY_AROUND_MANAFORGES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found only around Manaforges.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅分布在法力熔炉周围。",
+		-- TODO: tw = "",
+	},
+});
+local GIVES_REPUTATION_THROUGH_EXALTED_DESCRIPTION = createLocalizationString({
+	readable = "Gives reputation through Exalted.",
+	constant = "GIVES_REPUTATION_THROUGH_EXALTED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gives reputation through Exalted.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可提供声望直到崇拜。",
+		-- TODO: tw = "",
+	},
+});
+local AN_ETHEREUM_GLADIATOR_AND_A_CAPTURED_PROTECTORATE_VANGUARD_DESCRIPTION = createLocalizationString({
+	readable = "An Ethereum Gladiator and a Captured Protectorate Vanguard spawns in the middle of the...",
+	constant = "AN_ETHEREUM_GLADIATOR_AND_A_CAPTURED_PROTECTORATE_VANGUARD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "An Ethereum Gladiator and a Captured Protectorate Vanguard spawns in the middle of the staging grounds every 7 minutes. Kill the Gladiator to obtain the escort quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每隔7分钟，一名以太角斗士和一名被俘的护国军先锋会在集结地中央刷新。杀死角斗士即可获得护送任务。",
+		-- TODO: tw = "",
+	},
+});
+local ITEMS_ON_THIS_VENDOR_REQUIRE_LEGIONNAIRE_KNIGHT_CAPTAIN_DESCRIPTION = createLocalizationString({
+	readable = "Items on this vendor require Legionnaire/Knight-Captain rank or higher to purchase.",
+	constant = "ITEMS_ON_THIS_VENDOR_REQUIRE_LEGIONNAIRE_KNIGHT_CAPTAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Items on this vendor require Legionnaire/Knight-Captain rank or higher to purchase.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要购买这名商人的物品，需要达到军团士兵或骑士队长及以上军衔。",
+		-- TODO: tw = "",
+	},
+});
+local GOBLIN_ENGINEERS_CAN_SPEAK_TO_KABLAMM_TO_LEARN_DESCRIPTION = createLocalizationString({
+	readable = "Goblin Engineers can speak to Kablamm to learn the recipe.",
+	constant = "GOBLIN_ENGINEERS_CAN_SPEAK_TO_KABLAMM_TO_LEARN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Goblin Engineers can speak to Kablamm to learn the recipe.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "地精工程师可以与卡布拉姆交谈来学会这个配方。",
+		-- TODO: tw = "",
+	},
+});
+local ETHEREUM_PRISON_KEY_A_FAIRLY_COMMON_DROP_IN_DESCRIPTION = createLocalizationString({
+	readable = "Ethereum Prison Key, a fairly common drop in Heroic Mana-Tombs, can be used to open pri...",
+	constant = "ETHEREUM_PRISON_KEY_A_FAIRLY_COMMON_DROP_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Ethereum Prison Key, a fairly common drop in Heroic Mana-Tombs, can be used to open prisons west of Manaforge Ultris in Netherstorm. There is a chance that one of these mobs will be released when you open a prison. To loot Ethereum Prison Keys, you must first complete the quest 'A Mission of Mercy' in Netherstorm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以太牢房钥匙是英雄模式法力陵墓中相当常见的掉落物，可以用来打开虚空风暴中法力熔炉乌提斯西边的牢房。打开牢房时，有几率释放出其中的一个怪物。要想拾取以太牢房钥匙，你必须先完成虚空风暴的任务‘仁慈的使命’。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 	m(NETHERSTORM, {
 		lore = "Netherstorm is the northern-most zone in Outland. It is covered in magical currents, giving it an unnatural sci-fi look--except in the protected Eco-Domes, which are lush green. Goblins and Ethereals have made outposts here, as well as the Burning Legion and Kael'thas' blood elves, with numerous Mana Forges across the region. This region has numerous quests that grant Aldor or Scryer reputation.",
@@ -42,7 +152,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 			}),
 			battlepets({
 				pet(521, {	-- Fledgling Nether Ray (PET!)
-					description = "Found only around Manaforges.",
+					description = FOUND_ONLY_AROUND_MANAFORGES_DESCRIPTION,
 				}),
 				pet(638),	-- Nether Roach (PET!)
 			}),
@@ -421,7 +531,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10308, {	-- Another Heap of Ethereals
-					description = "Gives reputation through Exalted.",
+					description = GIVES_REPUTATION_THROUGH_EXALTED_DESCRIPTION,
 					sourceQuest = 10262,	-- A Heap of Ethereals
 					qg = 19880,	-- Nether-Stalker Khay'ji
 					coord = { 32.4, 64.2, NETHERSTORM },
@@ -1159,7 +1269,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10425, {	-- Escape from the Staging Grounds
-					description = "An Ethereum Gladiator and a Captured Protectorate Vanguard spawns in the middle of the staging grounds every 7 minutes. Kill the Gladiator to obtain the escort quest.",
+					description = AN_ETHEREUM_GLADIATOR_AND_A_CAPTURED_PROTECTORATE_VANGUARD_DESCRIPTION,
 					qg = 20763,	-- Captured Protectorate Vanguard
 					coord = { 57.0, 37.6, NETHERSTORM },
 					groups = {
@@ -2130,7 +2240,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 33.2, 64.0, NETHERSTORM },
 					timeline = { ADDED_4_3_0 },
 					-- #if NOT ANYCLASSIC
-					description = "Items on this vendor require Legionnaire/Knight-Captain rank or higher to purchase.",
+					description = ITEMS_ON_THIS_VENDOR_REQUIRE_LEGIONNAIRE_KNIGHT_CAPTAIN_DESCRIPTION,
 					groups = applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, sharedData({ timeline = { ADDED_4_3_0 } }, pvp({
 						a(i(77549)),	-- Replica Grand Marshal's Demolisher
 						a(i(77550)),	-- Replica Grand Marshal's Swiftblade
@@ -2273,7 +2383,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 33.0, 64.0, NETHERSTORM },
 					timeline = { ADDED_4_0_3 },
 					-- #if NOT ANYCLASSIC
-					description = "Items on this vendor require Legionnaire/Knight-Captain rank or higher to purchase.",
+					description = ITEMS_ON_THIS_VENDOR_REQUIRE_LEGIONNAIRE_KNIGHT_CAPTAIN_DESCRIPTION,
 					groups = applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, sharedData({ timeline = { ADDED_4_3_0 } }, pvp({
 						i(77670),	-- Replica Field Marshal's Dragonhide Breastplate
 						i(77692),	-- Replica Field Marshal's Satin Mantle
@@ -2427,7 +2537,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				}),
 				n(21493, {	-- Kablamm Farflinger <Transportation Engineer>
 					requireSkill = GOBLIN_ENGINEERING,
-					description = "Goblin Engineers can speak to Kablamm to learn the recipe.",
+					description = GOBLIN_ENGINEERS_CAN_SPEAK_TO_KABLAMM_TO_LEARN_DESCRIPTION,
 					coord = { 32.9, 63.7, NETHERSTORM },
 					groups = {
 						r(36954),	-- Dimensional Ripper - Area 52
@@ -2536,7 +2646,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					timeline = { REMOVED_3_0_2, ADDED_4_3_0 },
 					-- #if AFTER 4.3.0.15005
 					-- #if NOT ANYCLASSIC
-					description = "Items on this vendor require Legionnaire/Knight-Captain rank or higher to purchase.",
+					description = ITEMS_ON_THIS_VENDOR_REQUIRE_LEGIONNAIRE_KNIGHT_CAPTAIN_DESCRIPTION,
 					groups = applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, pvp({
 						i(77718, { timeline = { ADDED_4_3_0 } }),	-- Replica Field Marshal's Plate Shoulderguards
 						i(77673, { timeline = { ADDED_4_3_0 } }),	-- Replica Field Marshal's Chain Spaulders
@@ -2615,7 +2725,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						i(77621, { timeline = { ADDED_4_3_0 } }),	-- Replica Lieutenant Commander's Lamellar Shoulders
 						i(77612, { timeline = { ADDED_4_3_0 } }),	-- Replica Sergeant Major's Chain Armguards
 						i(77613, {	-- Replica Sergeant Major's Chain Armguards
-							description = "Horde appearance is learned when buying the Alliance version.",
+							description = [[~L.HORDE_APPEARANCE_IS_LEARNED_WHEN_BUYING_THE_ALLIANCE_DESCRIPTION]],
 							timeline = { ADDED_4_3_0 },
 							races = ALLIANCE_ONLY,
 							groups = { h(i(77836)) },	-- Replica First Sergeant's Mail Wristguards
@@ -2625,7 +2735,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						i(77609, { timeline = { ADDED_4_3_0 } }),	-- Replica Lieutenant Commander's Chain Helmet
 						i(77606, { timeline = { ADDED_4_3_0 } }),	-- Replica Knight-Lieutenant's Chain Boots
 						i(77660, {	-- Replica Sergeant Major's Plate Wristguards
-							description = "Horde appearance is learned when buying the Alliance version.",
+							description = [[~L.HORDE_APPEARANCE_IS_LEARNED_WHEN_BUYING_THE_ALLIANCE_DESCRIPTION]],
 							timeline = { ADDED_4_3_0 },
 							races = ALLIANCE_ONLY,
 							groups = { h(i(77870)) },	-- Replica First Sergeant's Plate Bracers
@@ -2638,7 +2748,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 33.0, 64.0, NETHERSTORM },
 					timeline = { ADDED_4_3_0 },
 					-- #if NOT ANYCLASSIC
-					description = "Items on this vendor require Legionnaire/Knight-Captain rank or higher to purchase.",
+					description = ITEMS_ON_THIS_VENDOR_REQUIRE_LEGIONNAIRE_KNIGHT_CAPTAIN_DESCRIPTION,
 					groups = applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, sharedData({ timeline = { ADDED_4_3_0 } }, pvp({
 						i(77897),	-- Replica Warlord's Lamellar Pauldrons
 						i(77880),	-- Replica Warlord's Chain Shoulders
@@ -2765,7 +2875,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					coord = { 33.0, 64.2, NETHERSTORM },
 					timeline = { ADDED_4_3_0 },
 					-- #if NOT ANYCLASSIC
-					description = "Items on this vendor require Legionnaire/Knight-Captain rank or higher to purchase.",
+					description = ITEMS_ON_THIS_VENDOR_REQUIRE_LEGIONNAIRE_KNIGHT_CAPTAIN_DESCRIPTION,
 					groups = applyclassicphase(CATA_PHASE_HOUR_OF_TWILIGHT, sharedData({ timeline = { ADDED_4_3_0 } }, pvp({
 						i(77900),	-- Replica Warlord's Satin Cowl
 						i(77874),	-- Replica Warlord's Dragonhide Helmet
@@ -2920,7 +3030,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 				n(20520, {	-- Ethereum Prisoner (multiple named mobs with the same ID once spawned)
 					provider = { "o", 184418 },	-- Ethereum Prison
 					sourceQuest = 10970,	-- A Mission of Mercy (required to be able to find the prison keys)
-					description = "Ethereum Prison Key, a fairly common drop in Heroic Mana-Tombs, can be used to open prisons west of Manaforge Ultris in Netherstorm. There is a chance that one of these mobs will be released when you open a prison. To loot Ethereum Prison Keys, you must first complete the quest 'A Mission of Mercy' in Netherstorm.",
+					description = ETHEREUM_PRISON_KEY_A_FAIRLY_COMMON_DROP_IN_DESCRIPTION,
 					coords = {
 						{ 54.6, 46.6, NETHERSTORM },
 						{ 54.5, 40.2, NETHERSTORM },

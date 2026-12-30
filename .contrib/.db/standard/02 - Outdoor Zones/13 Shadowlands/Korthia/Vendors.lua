@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_WILL_NOT_RECEIVE_A_COVENANT_SPECIFIC_LEGENDARY_DESCRIPTION = createLocalizationString({
+	readable = "You will not receive a Covenant specific Legendary if you are not part of said Covenant.",
+	constant = "YOU_WILL_NOT_RECEIVE_A_COVENANT_SPECIFIC_LEGENDARY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cFFfe040fYou will not receive a Covenant specific Legendary if you are not part of said Covenant.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cFFfe040f如果你不属于该盟约，就不会获得该盟约专属的传说装备。|r",
+		-- TODO: tw = "",
+	},
+});
+local THESE_ITEMS_CAN_ALSO_DROP_FROM_WAR_CHESTS_DESCRIPTION = createLocalizationString({
+	readable = "These items can also drop from War Chests awarded by Covenant Assaults, the Death's Adv...",
+	constant = "THESE_ITEMS_CAN_ALSO_DROP_FROM_WAR_CHESTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These items can also drop from War Chests awarded by Covenant Assaults, the Death's Advance War Chest, and occasionally from Korthian dailies.\n\nKorthian Armaments also have a chance to drop from Korthia rares and treasures.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品还可以从盟约突袭奖励的战争宝箱、死亡先锋军战争宝箱中掉落，偶尔也会从刻希亚日常任务中获得。\n\n刻希亚军械也有几率从刻希亚的稀有怪物和宝藏中掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local CATALOGED_RESEARCH = 1931;
 local STYGIA = 1767;
 local SOUL_ASH = 1828;
@@ -40,7 +78,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 					}, {	-- Tier 3
 						ChronicleOfLostMemories({	-- Chronicle of Lost Memories
 							cost = { { "c", CATALOGED_RESEARCH, 1500 } },
-							description = "|cFFfe040fYou will not receive a Covenant specific Legendary if you are not part of said Covenant.|r",
+							description = YOU_WILL_NOT_RECEIVE_A_COVENANT_SPECIFIC_LEGENDARY_DESCRIPTION,
 							_drop = { "customCollect" },	-- this is Covenant tagged in various other locations
 						}),
 						i(186718, {	-- Teleporter Repair Kit
@@ -161,7 +199,7 @@ maproot(SHADOWLANDS, KORTHIA, {
 							},
 						}),
 						i(187187, {	-- Korthian Armaments
-							description = "These items can also drop from War Chests awarded by Covenant Assaults, the Death's Advance War Chest, and occasionally from Korthian dailies.\n\nKorthian Armaments also have a chance to drop from Korthia rares and treasures.",
+							description = THESE_ITEMS_CAN_ALSO_DROP_FROM_WAR_CHESTS_DESCRIPTION,
 							cost = { { "c", STYGIA, 1000 } },
 							groups = {
 								n(WEAPONS, {

@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_CAN_GRIND_TO_BY_JUST_KILLING_TROLLS_DESCRIPTION = createLocalizationString({
+	readable = "You can grind to 11999/12000 by just killing trolls and then you can grind to Exalted b...",
+	constant = "YOU_CAN_GRIND_TO_BY_JUST_KILLING_TROLLS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can grind to 11999/12000 by just killing trolls and then you can grind to Exalted by turning in Troll Necklaces at a rate of 2 Reputation per 5 necklaces. @Blackbear on the ATT Discord proposed for Classic Era that the goal for this should be Exalted. Be mad at him! :)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只需击杀巨魔就能把声望刷到11999/12000，之后每上交5条巨魔项链可获得2点声望，借此刷到崇拜。ATT的Discord上，@黑熊 提议经典旧世的目标应为崇拜。要怪就怪他吧！:)",
+		-- TODO: tw = "",
+	},
+});
+local YOU_WILL_NOT_BE_ABLE_TO_TRANSMOG_THIS_DESCRIPTION = createLocalizationString({
+	readable = "You will not be able to transmog this item.",
+	constant = "YOU_WILL_NOT_BE_ABLE_TO_TRANSMOG_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You will not be able to transmog this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你将无法幻化此物品。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RARE_WANDERS_THE_EASTERN_PORTION_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "This rare wanders the eastern portion of the zone, coords provide general areas to look...",
+	constant = "THIS_RARE_WANDERS_THE_EASTERN_PORTION_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This rare wanders the eastern portion of the zone, coords provide general areas to look for this rare.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这只稀有生物在该区域东部游荡，所给坐标是它可能出现的大致区域。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 	lore = "The Hinterlands, located in the Northern part of the Eastern Kingdoms, are probably most notable for the Wildhammer dwarves who make their residence at Aerie Peak in the west. The Wildhammers have always been staunch allies of the Alliance. It is from the Hinterlands that these dwarves find and tame their world-renowned gryphons. The Razorbeak gryphons roam wild in this region.\n\nAlso in the Hinterlands is one of the last remaining settlements of the high elves in Lordaeron at the Quel'Danil Lodge.\n\nThe Hinterlands are also home to a large population of forest trolls, which are divided into three separate tribes. The Revantusk tribe is the only one of the three that has declared sides in the Horde/Alliance conflict and support the warchief Thrall of the Horde. The Vilebranch tribe holds residence in the massive troll city of Jintha'Alor as well as the Altar of Zul while the Witherbark tribe holds the smallest influence, hailing from the temples of Shadra'Alor.",
 	icon = 236780,
@@ -93,11 +149,10 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 		-- #if BEFORE TBC
 		n(FACTIONS, {
 			faction(471, {	-- Wildhammer Clan
-				description =
 					-- #if CLASSICERA
-					"You can grind to 11999/12000 by just killing trolls and then you can grind to Exalted by turning in Troll Necklaces at a rate of 2 Reputation per 5 necklaces. @Blackbear on the ATT Discord proposed for Classic Era that the goal for this should be Exalted. Be mad at him! :)",
+					description = YOU_CAN_GRIND_TO_BY_JUST_KILLING_TROLLS_DESCRIPTION,
 					-- #else
-					"This faction gets removed completely with the TBC prepatch, so grinding this to Exalted makes no sense.\n\nYou can grind to 11999/12000 by just killing trolls and then you can *technically* grind to Exalted by turning in Troll Necklaces at a rate of 2 Reputation per 5 necklaces, but rather than encourage you to totally waste your life on a Reputation that gets ultimately removed from the game after the season is over, I'll artificially cap the goal in ATT to Revered.\n\nGodspeed.",
+					description = [[~L.THIS_FACTION_GETS_REMOVED_COMPLETELY_WITH_THE_TBC_DESCRIPTION]],
 					-- #endif
 				-- #if NOT CLASSICERA
 				minReputation = { 471, REVERED },	-- Wildhammer Clan, Revered.
@@ -403,7 +458,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 							{ "i",  19071 },	-- Vessel of Tainted Blood
 							{ "o", 179922 },	-- Vessel of Tainted Blood
 						},
-						description = "Can be found all over Jintha'alor.",
+						description = [[~L.CAN_BE_FOUND_ALL_OVER_JINTHAALOR_DESCRIPTION]],
 						coord = { 65.2, 71.9, THE_HINTERLANDS },
 					}),
 					i(19118),	-- Nature's Breath
@@ -424,13 +479,13 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 					}),
 					i(59252),	-- Sandals of Tainted Blood
 					i(59253, {	-- Sandrene's Invisible Vest
-						description = "You will not be able to transmog this item.",
+						description = YOU_WILL_NOT_BE_ABLE_TO_TRANSMOG_THIS_DESCRIPTION,
 						collectible = false,	-- Can't be collected, not even with the source tracking we use for fishing poles and stuff
 					}),
 					i(59254),	-- Spider Venom Leggings
 					i(59255),	-- Dark Vessel Breastplate
 					i(131544, {	-- Sandrene's Invisible Hauberk
-						description = "You will not be able to transmog this item.",
+						description = YOU_WILL_NOT_BE_ABLE_TO_TRANSMOG_THIS_DESCRIPTION,
 						timeline = { ADDED_7_0_3 },
 						collectible = false,	-- Can't be collected, not even with the source tracking we use for fishing poles and stuff
 					}),
@@ -454,13 +509,13 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 					}),
 					i(59294),	-- Sandals of Tainted Blood
 					i(59295, {	-- Sandrene's Invisible Vest
-						description = "You will not be able to transmog this item.",
+						description = YOU_WILL_NOT_BE_ABLE_TO_TRANSMOG_THIS_DESCRIPTION,
 						collectible = false,	-- Can't be collected, not even with the source tracking we use for fishing poles and stuff
 					}),
 					i(59296),	-- Spider Venom Leggings
 					i(59297),	-- Dark Vessel Breastplate
 					i(131510, {	-- Sandrene's Invisible Hauberk
-						description = "You will not be able to transmog this item.",
+						description = YOU_WILL_NOT_BE_ABLE_TO_TRANSMOG_THIS_DESCRIPTION,
 						timeline = { ADDED_7_0_3 },
 						collectible = false,	-- Can't be collected, not even with the source tracking we use for fishing poles and stuff
 					}),
@@ -553,7 +608,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				lvl = 42,
 			}),
 			q(485, {	-- Find OOX-09/HL!
-				description = "The item that starts this quest has a chance to drop from any killed creature in The Hinterlands.",
+				description = [[~L.THE_ITEM_THAT_STARTS_THIS_QUEST_HAS_A_DESCRIPTION]],
 				qs = 8704,	-- OOX-09/HL Distress Beacon (QS!)
 				lvl = lvlsquish(43, 43, 10),
 			}),
@@ -851,7 +906,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 					}),
 					-- #if BEFORE 4.0.3
 					i(19035, {	-- Lard's Special Picnic Basket
-						description = "Contains a random world drop and some consumables.",
+						description = [[~L.CONTAINS_A_RANDOM_WORLD_DROP_AND_SOME_CONSUMABLES_DESCRIPTION]],
 					}),
 					-- #endif
 				},
@@ -867,7 +922,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 						cr = 14748,	-- Vilebranch Kidnapper
 					}),
 					i(19035, {	-- Lard's Special Picnic Basket
-						description = "Contains a random world drop and some consumables.",
+						description = [[~L.CONTAINS_A_RANDOM_WORLD_DROP_AND_SOME_CONSUMABLES_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -2065,7 +2120,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				},
 			}),
 			n(107617, {	-- Ol' Muddle
-				description = "This rare wanders the eastern portion of the zone, coords provide general areas to look for this rare.",
+				description = THIS_RARE_WANDERS_THE_EASTERN_PORTION_OF_THE_DESCRIPTION,
 				coords = {
 					{ 44.4, 64.6, THE_HINTERLANDS },
 					{ 44.0, 59.6, THE_HINTERLANDS },
@@ -2232,13 +2287,13 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 		-- #if AFTER 3.0.8
 		n(SPECIAL, {
 			i(9240, {	-- Mallet of Zul'Farrak
-				description = "The Sacred Mallet drops from Qiaga the Keeper on top of the Altar of Zul in Hinterlands. You then bring it to the top of Jintha'alor and use it near the altar to turn into the Mallet of Zul'Farrak so you can summon Gahz'rilla in Zul'Farrak.",
+				description = [[~L.THE_SACRED_MALLET_DROPS_FROM_QIAGA_THE_KEEPER_DESCRIPTION]],
 				coord = { 59.0, 79.6, THE_HINTERLANDS },
 				timeline = { REMOVED_4_0_3 },
 				cost = { { "i", 9241, 1 } },	-- Sacred Mallet
 			}),
 			i(9241, {	-- Sacred Mallet
-				description = "Bring this to the top of Jintha'alor and use it near the altar to turn into the Mallet of Zul'Farrak so you can summon Gahz'rilla in Zul'Farrak.",
+				description = [[~L.BRING_THIS_TO_THE_TOP_OF_JINTHAALOR_AND_DESCRIPTION]],
 				coord = { 49.2, 68.6, THE_HINTERLANDS },
 				timeline = { REMOVED_4_0_3 },
 				cr = 7996,	-- Qiaga the Keeper
@@ -2254,7 +2309,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			i(4589),	-- Long Elegant Feather
 			-- #endif
 			i(8704, {	-- OOX-09/HL Distress Beacon
-				description = "This item can drop off of any hostile creature in the zone. Rare and Elite creatures have higher drop chance.",
+				description = [[~L.THIS_ITEM_CAN_DROP_OFF_OF_ANY_HOSTILE_DESCRIPTION]],
 			}),
 			i(15760, {	-- Pattern: Ironfeather Breastplate (RECIPE!)
 				cr = 2644,	-- Vilebranch Hideskinner
@@ -2267,18 +2322,18 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			}),
 			-- #if BEFORE 4.0.3
 			i(9294, {	-- Recipe: Wildvine Potion (RECIPE!)
-				description = "Can drop from any troll in The Hinterlands or Stranglethorn Vale.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_DESCRIPTION]],
 				timeline = { REMOVED_4_0_1 },
 			}),
 			-- #endif
 			i(9259, {	-- Troll Tribal Necklace
 				-- #if BEFORE 4.0.3
-				description = "Can drop from any troll in The Hinterlands.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_18F97_DESCRIPTION]],
 				-- #endif
 				timeline = { REMOVED_4_0_3 },
 			}),
 			i(8153, {	-- Wildvine
-				description = "Can drop from any troll in The Hinterlands or Stranglethorn Vale.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_DESCRIPTION]],
 			}),
 		}),
 	},

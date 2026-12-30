@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_QUEST_IS_AUTOMATICALLY_OFFERED_TO_DRAENEI_UPON_DESCRIPTION = createLocalizationString({
+	readable = "This quest is automatically offered to Draenei upon reaching the specified level.",
+	constant = "THIS_QUEST_IS_AUTOMATICALLY_OFFERED_TO_DRAENEI_UPON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is automatically offered to Draenei upon reaching the specified level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "德莱尼达到指定等级时会自动获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_DBE7D_DESCRIPTION = createLocalizationString({
+	readable = "The pamphlet that starts this quest is sent to Draenei in their Mailbox upon reaching t...",
+	constant = "THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_DBE7D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The pamphlet that starts this quest is sent to Draenei in their Mailbox upon reaching the specified level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "德莱尼达到指定等级后，用于开启此任务的小册子会发送到他们的邮箱。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 	m(THE_EXODAR, {
 		lore = "The Exodar is the capital city of the Draenei. It is located in the westernmost part of Azuremyst Isle. The Exodar's faction leader is Prophet Velen, who is located near the battlemasters in the Vault of Lights.",
@@ -189,7 +227,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = 30,
 					groups = {
 						i(5178, {	-- Air Totem
-							description = "You must keep this in your bags forever.",
+							description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 						}),
 					},
 				}),
@@ -217,7 +255,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(12, 12, 10),
 				}),
 				q(32661, {	-- Learn To Ride
-					description = "This quest is automatically offered to Draenei upon reaching the specified level.",
+					description = THIS_QUEST_IS_AUTOMATICALLY_OFFERED_TO_DRAENEI_UPON_DESCRIPTION,
 					qg = 20914,	-- Aalun <Riding Trainer>
 					coord = { 81.4, 52.6, THE_EXODAR },
 					timeline = { ADDED_5_2_0, REMOVED_10_1_5 },
@@ -235,7 +273,7 @@ maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(20, 20, 10),
 				}),
 				q(14082, {	-- Learn to Ride at the Exodar
-					description = "The pamphlet that starts this quest is sent to Draenei in their Mailbox upon reaching the specified level.",
+					description = THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_DBE7D_DESCRIPTION,
 					qs = 46879,	-- Riding Training Pamphlet (QS!)
 					timeline = { ADDED_3_3_0, REMOVED_5_2_0 },
 					races = { DRAENEI },

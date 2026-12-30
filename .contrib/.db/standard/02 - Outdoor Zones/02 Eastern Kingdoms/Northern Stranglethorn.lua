@@ -1,3 +1,239 @@
+-- Descriptions used by this file.
+local AUTOMATICALLY_GRANTED_AFTER_KILLING_EGGS_DURING_THE_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Automatically granted after killing 12 eggs during the quest The Defense of Grom'gol: R...",
+	constant = "AUTOMATICALLY_GRANTED_AFTER_KILLING_EGGS_DURING_THE_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically granted after killing 12 eggs during the quest |cFFFFD700The Defense of Grom'gol: Raptor Risk|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFD700格罗姆高的防御：迅猛龙危机|r任务中击杀12枚蛋后自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_ON_ARRIVAL_TO_THE_BALLAL_RUINS_DESCRIPTION = createLocalizationString({
+	readable = "Available on arrival to the Bal'lal Ruins.",
+	constant = "AVAILABLE_ON_ARRIVAL_TO_THE_BALLAL_RUINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available on arrival to the |cFFFFD700Bal'lal Ruins|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "到达|cFFFFD700巴尔拉拉遗迹|r时即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_GRANTED_AFTER_OBTAINING_JUNGLE_REMEDIES_DURING_THE_DESCRIPTION = createLocalizationString({
+	readable = "Automatically granted after obtaining 7 'Jungle Remedies' during the quest Bad Medicine.",
+	constant = "AUTOMATICALLY_GRANTED_AFTER_OBTAINING_JUNGLE_REMEDIES_DURING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically granted after obtaining 7 'Jungle Remedies' during the quest |cFFFFD700Bad Medicine|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFD700劣药|r任务中获得7份“丛林药品”后自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local TYPICALLY_DROPS_DURING_THE_DEFENSE_OF_GROMGOL_OGRE_DESCRIPTION = createLocalizationString({
+	readable = "Typically drops during The Defense of Grom'gol: Ogre Oppression.",
+	constant = "TYPICALLY_DROPS_DURING_THE_DEFENSE_OF_GROMGOL_OGRE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Typically drops during |cFFFFD700The Defense of Grom'gol: Ogre Oppression|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通常在|cFFFFD700格罗姆高的防御：食人魔压迫|r期间掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_OFFERED_TO_PLAYERS_THAT_HAVE_DESCRIPTION = createLocalizationString({
+	readable = "This quest is offered to players that HAVE completed 'The Source of the Madness' (26734...",
+	constant = "THIS_QUEST_IS_OFFERED_TO_PLAYERS_THAT_HAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is offered to players that HAVE completed '|cff4a54e8The Source of the Madness|r' (26734) at Rebel Camp.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务提供给已在反抗军营地完成“|cff4a54e8疯狂的源头|r”（26734）的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_OFFERED_TO_PLAYERS_THAT_HAVE_DB14E_DESCRIPTION = createLocalizationString({
+	readable = "This quest is offered to players that HAVE NOT completed 'The Source of the Madness' (2...",
+	constant = "THIS_QUEST_IS_OFFERED_TO_PLAYERS_THAT_HAVE_DB14E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is offered to players that HAVE NOT completed '|cff4a54e8The Source of the Madness|r' (26734) at Rebel Camp.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅提供给在反抗军营地尚未完成|cff4a54e8疯狂之源|r（26734）的玩家。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_MOSHOGG_LORDS_WHICH_HAVE_THREE_KNOWN_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Mosh'Ogg Lords, which have three known spawns. Mosh'Ogg Butcher can spawn in...",
+	constant = "DROPS_FROM_MOSHOGG_LORDS_WHICH_HAVE_THREE_KNOWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Mosh'Ogg Lords, which have three known spawns. Mosh'Ogg Butcher can spawn in its place.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落自莫什奥格领主，它们已知共有三个刷新点。莫什奥格屠夫可能会替换它刷新。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_VENTURE_CO_TINKERER_VENTURE_CO_FOREMANS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Venture Co. Tinkerer. Venture Co. Foremans, Venture Co. Surveyors, and Ventu...",
+	constant = "DROPS_FROM_VENTURE_CO_TINKERER_VENTURE_CO_FOREMANS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Venture Co. Tinkerer. Venture Co. Foremans, Venture Co. Surveyors, and Venture Co. Strip Miners very often spawns in its place.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落自风险投资公司技师。风险投资公司工头、风险投资公司勘测员和风险投资公司露天采矿工非常频繁地在其位置刷新。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BLOODSCALP_HEADHUNTERS_WHICH_SHARES_ITS_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Bloodscalp Headhunters, which shares its spawn with other Bloodscalp trolls...",
+	constant = "DROPS_FROM_BLOODSCALP_HEADHUNTERS_WHICH_SHARES_ITS_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Bloodscalp Headhunters, which shares its spawn with other Bloodscalp trolls in the Zuuldaia Ruins.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落自血顶猎头者，它们在祖尔达亚废墟与其他血顶巨魔共享刷新点。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BLOODSCALP_BERSERKERS_WHICH_SHARES_ITS_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Bloodscalp Berserkers, which shares its spawn with other Bloodscalp trolls i...",
+	constant = "DROPS_FROM_BLOODSCALP_BERSERKERS_WHICH_SHARES_ITS_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Bloodscalp Berserkers, which shares its spawn with other Bloodscalp trolls in the Zuuldaia Ruins.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落自血顶狂战士，它们在祖尔达亚废墟与其他血顶巨魔共享刷新点。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_BLOODSCALP_MYSTICS_WHICH_SHARES_ITS_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Bloodscalp Mystics, which shares its spawn with other Bloodscalp trolls in t...",
+	constant = "DROPS_FROM_BLOODSCALP_MYSTICS_WHICH_SHARES_ITS_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Bloodscalp Mystics, which shares its spawn with other Bloodscalp trolls in the Ruins of Zul'Kunda.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落自血顶秘术师，它们在祖尔昆达废墟与其他血顶巨魔共享刷新点。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_SKULLSPLITTER_BERSERKERS_AND_SKULLSPLITTER_HEADHUNTER_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Skullsplitter Berserkers and Skullsplitter Headhunters. Skullsplitter Spirit...",
+	constant = "DROPS_FROM_SKULLSPLITTER_BERSERKERS_AND_SKULLSPLITTER_HEADHUNTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Skullsplitter Berserkers and Skullsplitter Headhunters. Skullsplitter Spiritchasers very often spawns in its place.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落自碎颅狂战士和碎颅猎头者。碎颅追魂者非常频繁地在其位置刷新。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_VENTURE_CO_SURVEYORS_VENTURE_CO_FOREMANS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Venture Co. Surveyors. Venture Co. Foremans, Venture Co. Tinkerers, and Vent...",
+	constant = "DROPS_FROM_VENTURE_CO_SURVEYORS_VENTURE_CO_FOREMANS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Venture Co. Surveyors. Venture Co. Foremans, Venture Co. Tinkerers, and Venture Co. Strip Miners very often spawns in its place.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落自风险投资公司勘测员。风险投资公司工头、风险投资公司技师和风险投资公司露天采矿工非常频繁地在其位置刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -166,7 +402,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 		}),
 		n(QUESTS, {
 			q(26317, {	-- A Lashtail Hatchling
-				description = "Automatically granted after killing 12 eggs during the quest |cFFFFD700The Defense of Grom'gol: Raptor Risk|r.",
+				description = AUTOMATICALLY_GRANTED_AFTER_KILLING_EGGS_DURING_THE_QUEST_DESCRIPTION,
 				qg = 2465,	-- Far Seer Mok'thardin
 				qi = 58165,	-- Lashtail Raptor Egg Fragment
 				coord = { 38.3, 51.0, NORTHERN_STRANGLETHORN },
@@ -788,7 +1024,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				},
 			}),
 			q(26745, {	-- Favored Skull (A)
-				description = "Available on arrival to the |cFFFFD700Bal'lal Ruins|r.",
+				description = AVAILABLE_ON_ARRIVAL_TO_THE_BALLAL_RUINS_DESCRIPTION,
 				sourceQuest = 26739,	-- I Think She's Hungry
 				qg = 42736,	-- Lashtail Hatchling
 				qi = 58165,	-- Lashtail Raptor Egg Fragment
@@ -796,7 +1032,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				races = ALLIANCE_ONLY,
 			}),
 			q(26323, {	-- Favored Skull (H)
-				description = "Available on arrival to the |cFFFFD700Bal'lal Ruins|r.",
+				description = AVAILABLE_ON_ARRIVAL_TO_THE_BALLAL_RUINS_DESCRIPTION,
 				sourceQuest = 26321,	-- I Think She's Hungry
 				qg = 42736,	-- Lashtail Hatchling
 				qi = 58165,	-- Lashtail Raptor Egg Fragment
@@ -988,7 +1224,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			q(215, {	-- Jungle Secrets
 				-- #if BEFORE 4.0.3
-				description = "Every so often, Thorsen will go on patrol. If you follow him, he will be ambushed by two of Kurzen's lackeys - if he survives, he will offer you this quest.",
+				description = [[~L.EVERY_SO_OFTEN_THORSEN_WILL_GO_ON_PATROL_DESCRIPTION]],
 				-- #endif
 				qg = 738,	-- Private Thorsen
 				coord = { 40.0, 8.0, STRANGLETHORN_VALE },
@@ -997,7 +1233,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				lvl = 30,
 			}),
 			q(26738, {	-- Just Hatched
-				description = "Automatically granted after obtaining 7 'Jungle Remedies' during the quest |cFFFFD700Bad Medicine|r.",
+				description = AUTOMATICALLY_GRANTED_AFTER_OBTAINING_JUNGLE_REMEDIES_DURING_THE_DESCRIPTION,
 				sourceQuest = 26732,	-- Bad Medicine
 				qg = 1422,	-- Corporal Sethman
 				qi = 58165,	-- Lashtail Raptor Egg Fragment
@@ -1204,7 +1440,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				},
 			}),
 			q(26407, {	-- Mosh'Ogg Handiwork
-				description = "Typically drops during |cFFFFD700The Defense of Grom'gol: Ogre Oppression|r.",
+				description = TYPICALLY_DROPS_DURING_THE_DEFENSE_OF_GROMGOL_OGRE_DESCRIPTION,
 				qs = 58491,	-- Disfigured Mosh'Ogg Hand (QS!)
 				timeline = { ADDED_4_0_3 },
 				races = HORDE_ONLY,
@@ -2411,7 +2647,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				},
 			}),
 			q(26782, {	-- The Mosh'Ogg Bounty (A)
-				description = "This quest is offered to players that HAVE completed '|cff4a54e8The Source of the Madness|r' (26734) at Rebel Camp.",
+				description = THIS_QUEST_IS_OFFERED_TO_PLAYERS_THAT_HAVE_DESCRIPTION,
 				qg = 44018,	-- Wulfred Harrys
 				coord = { 53.4, 66.3, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
@@ -2427,7 +2663,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				},
 			}),
 			q(26783, {	-- The Mosh'Ogg Bounty (A)
-				description = "This quest is offered to players that HAVE NOT completed '|cff4a54e8The Source of the Madness|r' (26734) at Rebel Camp.",
+				description = THIS_QUEST_IS_OFFERED_TO_PLAYERS_THAT_HAVE_DB14E_DESCRIPTION,
 				qg = 44018,	-- Wulfred Harrys
 				coord = { 53.4, 66.3, NORTHERN_STRANGLETHORN },
 				timeline = { ADDED_4_0_3 },
@@ -3099,7 +3335,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			i(1677, {	-- Drake-Scale Vest
 				-- #if AFTER 7.3.5
-				description = "Drops from Mosh'Ogg Lords, which have three known spawns. Mosh'Ogg Butcher can spawn in its place.",
+				description = DROPS_FROM_MOSHOGG_LORDS_WHICH_HAVE_THREE_KNOWN_DESCRIPTION,
 				coords = {
 					{ 69.2, 47.0, NORTHERN_STRANGLETHORN },
 					{ 67.0, 54.0, NORTHERN_STRANGLETHORN },
@@ -3110,7 +3346,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			i(1659, {	-- Engineering Gloves
 				-- #if AFTER 7.3.5
-				description = "Drops from Venture Co. Tinkerer. Venture Co. Foremans, Venture Co. Surveyors, and Venture Co. Strip Miners very often spawns in its place.",
+				description = DROPS_FROM_VENTURE_CO_TINKERER_VENTURE_CO_FOREMANS_DESCRIPTION,
 				coords = {
 					{ 53.8, 75.8, NORTHERN_STRANGLETHORN },
 					{ 53.6, 70.0, NORTHERN_STRANGLETHORN },
@@ -3131,7 +3367,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 					1564,	-- Bloodsail Warlock
 				},
 				-- #else
-				description = "This item has a chance to drop from any killed creature in the zone.",
+				description = [[~L.THIS_ITEM_HAS_A_CHANCE_TO_DROP_FROM_76BCE_DESCRIPTION]],
 				-- #endif
 			}),
 			i(11203, {	-- Formula: Enchant Gloves - Advanced Mining (RECIPE!)
@@ -3159,7 +3395,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			i(1522, {	-- Headhunting Spear
 				-- #if AFTER 7.3.5
-				description = "Drops from Bloodscalp Headhunters, which shares its spawn with other Bloodscalp trolls in the Zuuldaia Ruins.",
+				description = DROPS_FROM_BLOODSCALP_HEADHUNTERS_WHICH_SHARES_ITS_SPAWN_DESCRIPTION,
 				coords = {
 					{ 21.6, 24.6, NORTHERN_STRANGLETHORN },
 					{ 19.8, 24.8, NORTHERN_STRANGLETHORN },
@@ -3170,7 +3406,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			i(1523, {	-- Huge Stone Club
 				-- #if AFTER 7.3.5
-				description = "Drops from Bloodscalp Berserkers, which shares its spawn with other Bloodscalp trolls in the Zuuldaia Ruins.",
+				description = DROPS_FROM_BLOODSCALP_BERSERKERS_WHICH_SHARES_ITS_SPAWN_DESCRIPTION,
 				coords = {
 					{ 21.6, 24.6, NORTHERN_STRANGLETHORN },
 					{ 19.8, 24.8, NORTHERN_STRANGLETHORN },
@@ -3219,7 +3455,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 					2546,	-- Fleet Master Firallon
 				},
 				-- #else
-				description = "This item has a chance to drop from any killed creature in the zone.",
+				description = [[~L.THIS_ITEM_HAS_A_CHANCE_TO_DROP_FROM_76BCE_DESCRIPTION]],
 				-- #endif
 				timeline = { ADDED_1_11_1 },
 			}),
@@ -3230,7 +3466,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			-- #endif
 			i(1997, {	-- Pressed Felt Robe
 				-- #if AFTER 7.3.5
-				description = "Drops from Bloodscalp Mystics, which shares its spawn with other Bloodscalp trolls in the Ruins of Zul'Kunda.",
+				description = DROPS_FROM_BLOODSCALP_MYSTICS_WHICH_SHARES_ITS_SPAWN_DESCRIPTION,
 				coords = {
 					{ 29.2, 24.4, NORTHERN_STRANGLETHORN },
 					{ 25.8, 22.8, NORTHERN_STRANGLETHORN },
@@ -3244,7 +3480,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			i(1624, {	-- Skullsplitter Helm
 				-- #if AFTER 7.3.5
-				description = "Drops from Skullsplitter Berserkers and Skullsplitter Headhunters. Skullsplitter Spiritchasers very often spawns in its place.",
+				description = DROPS_FROM_SKULLSPLITTER_BERSERKERS_AND_SKULLSPLITTER_HEADHUNTER_DESCRIPTION,
 				coords = {
 					{ 63.0, 72.8, NORTHERN_STRANGLETHORN },
 					{ 61.2, 75.6, NORTHERN_STRANGLETHORN },
@@ -3258,7 +3494,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 			}),
 			i(1664, {	-- Spellforce Rod
 				-- #if AFTER 7.3.5
-				description = "Drops from Venture Co. Surveyors. Venture Co. Foremans, Venture Co. Tinkerers, and Venture Co. Strip Miners very often spawns in its place.",
+				description = DROPS_FROM_VENTURE_CO_SURVEYORS_VENTURE_CO_FOREMANS_DESCRIPTION,
 				coords = {
 					{ 53.8, 77.2, NORTHERN_STRANGLETHORN },
 					{ 53.4, 70.4, NORTHERN_STRANGLETHORN },
@@ -3289,7 +3525,7 @@ maproot(EASTERN_KINGDOMS, NORTHERN_STRANGLETHORN, {
 				cr = 660,	-- Bloodscalp Witch Doctor
 			}),
 			i(8153, {	-- Wildvine
-				description = "Can drop from any troll in The Hinterlands or Stranglethorn Vale.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_DESCRIPTION]],
 			}),
 		}),
 	},

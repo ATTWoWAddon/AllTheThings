@@ -766,7 +766,7 @@ maproot(ZANDALAR, NAZMIR, {
 				}),
 				n(128610, {	-- Maw of Shul-Nagruth
 					questID = 50467,
-					description = "This rare is only up when its associated world quest is active.",
+					description = [[~L.THIS_RARE_IS_ONLY_UP_WHEN_ITS_ASSOCIATED_DESCRIPTION]],
 					coord = { 49.8, 67.0, NAZMIR },
 					groups = {
 						i(160973),	-- Accursed Tuskwand

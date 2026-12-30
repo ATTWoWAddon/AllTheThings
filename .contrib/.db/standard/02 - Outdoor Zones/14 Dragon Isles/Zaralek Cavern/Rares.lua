@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AFTER_DEFEATING_BRULLO_EAT_ROCKS_ON_THE_ROCKS_DESCRIPTION = createLocalizationString({
+	readable = "After defeating Brullo, eat Rocks on the Rocks to transform then open the chest.",
+	constant = "AFTER_DEFEATING_BRULLO_EAT_ROCKS_ON_THE_ROCKS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After defeating Brullo, eat Rocks on the Rocks to transform then open the chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败布鲁洛后，吃下“石上石”变身，然后打开宝箱。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 	timeline = { ADDED_10_1_0 },
 	groups = {
@@ -167,7 +187,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 						coord = { 41.5, 86.2, ZARALEK_CAVERN },
 						groups = {
 							i(205114, {	-- Brul (PET!)
-								description = "After defeating Brullo, eat Rocks on the Rocks to transform then open the chest.",
+								description = AFTER_DEFEATING_BRULLO_EAT_ROCKS_ON_THE_ROCKS_DESCRIPTION,
 								cost = { { "i", 204845, 1 } },	-- 1x Rocks on the Rocks
 							}),
 							i(204847),	-- Recipe: Rocks on the Rocks (RECIPE!)

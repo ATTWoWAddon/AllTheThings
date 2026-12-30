@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_BOTH_LIKE_A_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after accepting both 'Like a Spider on the Wall' (78231) and...",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_BOTH_LIKE_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after accepting both 'Like a Spider on the Wall' (78231) and 'Rewriting the Rewritten' (78232) but will be unavailable after completion.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "同时接受“像墙上的蜘蛛一样”(78231)和“改写被改写者”(78232)后，对话才会开启，但完成后会消失。",
+		-- TODO: tw = "",
+	},
+});
+local MAY_REQUIRES_AN_ALT_BELOW_LEVEL_TO_SHOW_DESCRIPTION = createLocalizationString({
+	readable = "May requires an alt below Level 80 to show up as quest reward.",
+	constant = "MAY_REQUIRES_AN_ALT_BELOW_LEVEL_TO_SHOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "May requires an alt below Level 80 to show up as quest reward.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可能需要一个低于80级的小号才能使其作为任务奖励显示。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, AZJ_KAHET, {
 	n(QUESTS, {
 		header(HEADERS.Achievement, 19559, {	-- Azj-Kahet
@@ -371,7 +409,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			------ Stay awhile and listen ------
 			hqt(81946, {	-- Stay awhile and listen: Anduin Wrynn
 				name = "Stay awhile and listen: Anduin Wrynn",
-				description = "Dialogue becomes available after accepting both 'Like a Spider on the Wall' (78231) and 'Rewriting the Rewritten' (78232) but will be unavailable after completion.",
+				description = DIALOGUE_BECOMES_AVAILABLE_AFTER_ACCEPTING_BOTH_LIKE_A_DESCRIPTION,
 				sourceQuests = {
 					78231,	-- Like a Spider on the Wall
 					78232,	-- Rewriting the Rewritten
@@ -656,7 +694,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						timeline = { ADDED_11_0_7 },
 					}),
 					i(222980, {	-- Slim (PET!)
-						description = "May requires an alt below Level 80 to show up as quest reward.",
+						description = MAY_REQUIRES_AN_ALT_BELOW_LEVEL_TO_SHOW_DESCRIPTION,
 					}),
 				},
 			}),

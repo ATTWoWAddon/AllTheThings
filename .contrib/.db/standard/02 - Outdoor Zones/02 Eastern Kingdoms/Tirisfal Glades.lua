@@ -2,6 +2,206 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_IN_MANY_ZONES_ON_AZEROTH_AND_DRAENOR_DESCRIPTION = createLocalizationString({
+	readable = "Found in MANY zones on Azeroth and Draenor, this place just seems to have the highest c...",
+	constant = "FOUND_IN_MANY_ZONES_ON_AZEROTH_AND_DRAENOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in MANY zones on Azeroth and Draenor, this place just seems to have the highest concentration of them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在艾泽拉斯和德拉诺的许多区域都能找到，但这里似乎是它们最密集的地方。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_MOSTLY_AROUND_THE_RUINS_OF_LORDAERON_DESCRIPTION = createLocalizationString({
+	readable = "Found mostly around the Ruins of Lordaeron.",
+	constant = "FOUND_MOSTLY_AROUND_THE_RUINS_OF_LORDAERON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found mostly around the Ruins of Lordaeron.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "主要分布在洛丹伦废墟周围。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_PICKPOCKETED_FROM_CAPTAIN_DARGOL_DESCRIPTION = createLocalizationString({
+	readable = "Can be pickpocketed from Captain Dargol.",
+	constant = "CAN_BE_PICKPOCKETED_FROM_CAPTAIN_DARGOL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be pickpocketed from Captain Dargol.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可从达戈尔队长身上偷取。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_IS_GRANTED_BY_GETTING_IN_COMBAT_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Quest is granted by getting in combat with (not by killing) a Cursed Darkhound while on...",
+	constant = "QUEST_IS_GRANTED_BY_GETTING_IN_COMBAT_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest is granted by getting in combat with (not by killing) a Cursed Darkhound while on or after completing |cFFFFD700Darkhound Pounding|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在完成|cFFFFD700痛击黑暗猎犬|r时或之后，与被诅咒的黑暗猎犬进入战斗（而非将其击杀）即可获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_IF_YOU_ABANDON_ESCAPED_FROM_GILNEAS_DESCRIPTION = createLocalizationString({
+	readable = "Available if you abandon Escaped From Gilneas.",
+	constant = "AVAILABLE_IF_YOU_ABANDON_ESCAPED_FROM_GILNEAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available if you abandon |cFFFFD700Escaped From Gilneas|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "若你放弃|cFFFFD700逃出吉尔尼斯|r，则可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_TO_UNDEAD_UPON_REACHING_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Undead upon reaching level 10.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_UNDEAD_UPON_REACHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Undead upon reaching level 10.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "亡灵玩家达到10级后可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_AVAILABLE_TO_UNDEAD_UPON_REACHING_05467_DESCRIPTION = createLocalizationString({
+	readable = "This quest is available to Undead upon reaching level 20.",
+	constant = "THIS_QUEST_IS_AVAILABLE_TO_UNDEAD_UPON_REACHING_05467_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is available to Undead upon reaching level 20.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "亡灵玩家达到20级后可接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_B228C_DESCRIPTION = createLocalizationString({
+	readable = "The pamphlet that starts this quest is sent to Undead in their Mailbox upon reaching th...",
+	constant = "THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_B228C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The pamphlet that starts this quest is sent to Undead in their Mailbox upon reaching the specified level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "启动此任务的小册子会在亡灵玩家达到指定等级时发送到其邮箱。",
+		-- TODO: tw = "",
+	},
+});
+local AT_THE_BOTTOM_OF_THE_AGAMAND_FAMILY_CRYPT_DESCRIPTION = createLocalizationString({
+	readable = "At the bottom of the Agamand Family Crypt.",
+	constant = "AT_THE_BOTTOM_OF_THE_AGAMAND_FAMILY_CRYPT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "At the bottom of the |cFFFFD700Agamand Family Crypt|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于|cFFFFD700阿加曼德家族墓穴|r的最底层。",
+		-- TODO: tw = "",
+	},
+});
+local ROUGHLY_EVERY_MINUTES_FEY_DRUNK_DARTERS_WILL_GROUP_DESCRIPTION = createLocalizationString({
+	readable = "Roughly every 15 minutes, 7 Fey-Drunk Darters will group around the Giant Mushroom circ...",
+	constant = "ROUGHLY_EVERY_MINUTES_FEY_DRUNK_DARTERS_WILL_GROUP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Roughly every 15 minutes, 7 Fey-Drunk Darters will group around the Giant Mushroom circle, one by one. They will channel the golden beams of light and begin singing their song.\nOnce event starts, loot the nest quickly, as the event does not run for long.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大约每15分钟，7只醉仙蜓会逐一聚集到巨型蘑菇环周围。它们会引导金色光束并开始歌唱。\n事件开始后请尽快拾取巢穴，因为事件持续时间不长。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_GET_LOADED_INTO_TIRISFAL_GLADES_BY_DESCRIPTION = createLocalizationString({
+	readable = "If you get loaded into Tirisfal Glades by Zidormi and want to phase back into pre-BfA v...",
+	constant = "IF_YOU_GET_LOADED_INTO_TIRISFAL_GLADES_BY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you get loaded into Tirisfal Glades by Zidormi and want to phase back into pre-BfA version of the zone, you can talk to this npc. However, if she does not give any options, try to traverse eastwards towards Western Plaguelands. At some point you should hopefully phase back into pre-BfA Tirisfal Glades.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果希多尔米将你传送到了提瑞斯法林地，而你想回到争霸艾泽拉斯之前的区域位面，可以与此角色交谈。不过，如果她不提供任何选项，请试着向东前往西瘟疫之地。在途中的某个地点，你应该就能回到争霸艾泽拉斯之前的提瑞斯法林地了。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ZidormiTravelArtID1136 = [[~function(t, tooltipInfo)
 					if t.parent.artID == 1136 then
 						tooltipInfo[#tooltipInfo+1] = { left = "You need to speak to Zidormi to travel back to the past in order to collect these." }
@@ -35,10 +235,10 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 			groups = {
 				battlepets({
 					pet(417, {	-- Rat (PET!)
-						description = "Found in MANY zones on Azeroth and Draenor, this place just seems to have the highest concentration of them."
+						description = FOUND_IN_MANY_ZONES_ON_AZEROTH_AND_DRAENOR_DESCRIPTION
 					}),
 					pet(458, {	-- Lost of Lordaeron (PET!)
-						description = "Found mostly around the Ruins of Lordaeron.",
+						description = FOUND_MOSTLY_AROUND_THE_RUINS_OF_LORDAERON_DESCRIPTION,
 					}),
 				}),
 				n(QUESTS, {
@@ -1098,7 +1298,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 		-- #if AFTER 10.1.7
 		pickpocketing({
 			i(3330, {	-- Dargol's Hauberk
-				description = "Can be pickpocketed from Captain Dargol.",
+				description = CAN_BE_PICKPOCKETED_FROM_CAPTAIN_DARGOL_DESCRIPTION,
 				coords = {
 					{ 52.6, 26.2, TIRISFAL_GLADES },
 					{ 52.4, 26.6, TIRISFAL_GLADES },
@@ -1558,7 +1758,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				races = HORDE_ONLY,
 			}),
 			q(24992, {	-- Escaped From Gilneas
-				description = "Quest is granted by getting in combat with (not by killing) a Cursed Darkhound while on or after completing |cFFFFD700Darkhound Pounding|r.",
+				description = QUEST_IS_GRANTED_BY_GETTING_IN_COMBAT_WITH_DESCRIPTION,
 				sourceQuest = 24990,	-- Darkhound Pounding
 				timeline = {
 					-- #if ANYCLASSIC
@@ -1756,7 +1956,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				},
 			}),
 			q(25039, {	-- Have You Seen Anything Weird Out There?
-				description = "Available if you abandon |cFFFFD700Escaped From Gilneas|r.",
+				description = AVAILABLE_IF_YOU_ABANDON_ESCAPED_FROM_GILNEAS_DESCRIPTION,
 				sourceQuest = 24980,	-- The Scarlet Palisade
 				qg = 6785,	-- Ratslin Maime
 				coord = { 61.9, 52.0, TIRISFAL_GLADES },
@@ -1820,11 +2020,10 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 			}),
 			q(32672, {	-- Learn to Ride
 				-- #if BEFORE 10.1.5
-				description =
 					-- #if AFTER SL
-					"This quest is available to Undead upon reaching level 10.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_UNDEAD_UPON_REACHING_DESCRIPTION,
 					-- #else
-					"This quest is available to Undead upon reaching level 20.",
+					description = THIS_QUEST_IS_AVAILABLE_TO_UNDEAD_UPON_REACHING_05467_DESCRIPTION,
 					-- #endif
 				-- #endif
 				timeline = { ADDED_4_0_3, REMOVED_10_1_5 },
@@ -1841,7 +2040,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				lvl = 10,
 			}),
 			q(14089, {	-- Learn to Ride in Tirisfal Glades
-				description = "The pamphlet that starts this quest is sent to Undead in their Mailbox upon reaching the specified level.",
+				description = THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_B228C_DESCRIPTION,
 				qs = 46881,	-- Riding Training Pamphlet (QS!)
 				timeline = { ADDED_3_3_0, REMOVED_4_0_1 },
 				races = { UNDEAD },
@@ -2215,7 +2414,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				},
 			}),
 			q(25030, {	-- The Haunted Mills
-				description = "At the bottom of the |cFFFFD700Agamand Family Crypt|r.",
+				description = AT_THE_BOTTOM_OF_THE_AGAMAND_FAMILY_CRYPT_DESCRIPTION,
 				qs = 3082,	-- Dargol's Skull (QS!)
 				coord = { 52.8, 26.3, TIRISFAL_GLADES },
 				timeline = { ADDED_4_0_3 },
@@ -2425,7 +2624,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 				},
 			}),
 			o(240624, {	-- Faerie Dragon Nest
-				description = "Roughly every 15 minutes, 7 Fey-Drunk Darters will group around the Giant Mushroom circle, one by one. They will channel the golden beams of light and begin singing their song.\nOnce event starts, loot the nest quickly, as the event does not run for long.",
+				description = ROUGHLY_EVERY_MINUTES_FEY_DRUNK_DARTERS_WILL_GROUP_DESCRIPTION,
 				sourceQuests = {
 					38356,	-- Bringing the Bass [A]
 					37961,	-- Bringing the Bass [H]
@@ -2716,7 +2915,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 			}),
 		}),
 		n(141488, {	-- Zidormi
-			description = "If you get loaded into Tirisfal Glades by Zidormi and want to phase back into pre-BfA version of the zone, you can talk to this npc. However, if she does not give any options, try to traverse eastwards towards Western Plaguelands. At some point you should hopefully phase back into pre-BfA Tirisfal Glades.",
+			description = IF_YOU_GET_LOADED_INTO_TIRISFAL_GLADES_BY_DESCRIPTION,
 			timeline = { ADDED_8_0_1 },
 		}),
 		n(ZONE_DROPS, {

@@ -1,3 +1,131 @@
+-- Descriptions used by this file.
+local YOU_CAN_FOREGO_INTERACTING_WITH_WARRANT_OFFICER_TRACY_DESCRIPTION = createLocalizationString({
+	readable = "You can forego interacting with Warrant Officer Tracy Proudwell and go directly to the...",
+	constant = "YOU_CAN_FOREGO_INTERACTING_WITH_WARRANT_OFFICER_TRACY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can forego interacting with Warrant Officer Tracy Proudwell and go directly to the given coordinates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以跳过与准尉特蕾西·普劳德威尔互动，直接前往所给坐标。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_FINISH_THIS_YOU_NEED_TO_DESCRIPTION = createLocalizationString({
+	readable = "In order to finish this, you need to talk to the Warrant Officer. After the dialog You'...",
+	constant = "IN_ORDER_TO_FINISH_THIS_YOU_NEED_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to finish this, you need to talk to the Warrant Officer. After the dialog You're given the option to buy a 'Fei Fei Doggy Treat' for a Silken Thread.\n\nSilken Thread can be found upstairs in the inn from the Grand Master Tailor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要完成这个任务，你需要与准尉交谈。对话后，你可以选择用一根丝线购买‘菲菲狗零食’。\n\n丝线可以在旅店楼上的宗师级裁缝那里找到。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_FINISH_THIS_YOU_NEED_TO_6EBBD_DESCRIPTION = createLocalizationString({
+	readable = "In order to finish this, you need to talk to the Warrant Officer. After the dialog You'...",
+	constant = "IN_ORDER_TO_FINISH_THIS_YOU_NEED_TO_6EBBD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to finish this, you need to talk to the Warrant Officer. After the dialog You're given the option to buy a 'Fei Fei Doggy Treat' for:\nSparkling Zircon: Gem vendor in the Inn\nMaiden's Anguish: Grand Master Alchemist or Reagent vendor in the tower.\nSilken Thread: Upstairs in the inn from the Grand Master Tailor",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要完成这个任务，你需要与准尉交谈。对话后，你可以选择用以下物品购买‘菲菲狗零食’：\n闪亮的锆石：旅店里的宝石商人\n少女的忧伤：塔里的宗师级炼金术师或材料商人。\n丝线：旅店楼上的宗师级裁缝",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_DURING_ARELIONS_MISTRESS_DESCRIPTION = createLocalizationString({
+	readable = "Only available during Arelion's Mistress.",
+	constant = "ONLY_AVAILABLE_DURING_ARELIONS_MISTRESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available during |cFFFFD700Arelion's Mistress|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在|cFFFFD700埃里昂的情妇|r任务期间可用。",
+		-- TODO: tw = "",
+	},
+});
+local BREADCRUMB_QUEST_WHEN_YOU_FIRST_STEP_IN_OUTLAND_DESCRIPTION = createLocalizationString({
+	readable = "Breadcrumb quest when you first step in Outland. You will not be able to get it if you...",
+	constant = "BREADCRUMB_QUEST_WHEN_YOU_FIRST_STEP_IN_OUTLAND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Breadcrumb quest when you first step in Outland. You will not be able to get it if you visited Outland before this quest was implemented.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "首次踏入外域时的引导任务。如果你在此任务开放前已经去过外域，就将无法接到它。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RARE_CANNOT_BE_MANUALLY_TARGETED_AND_YOU_DESCRIPTION = createLocalizationString({
+	readable = "This rare cannot be manually targeted, and you may not be able to see it if you're flyi...",
+	constant = "THIS_RARE_CANNOT_BE_MANUALLY_TARGETED_AND_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This rare cannot be manually targeted, and you may not be able to see it if you're flying too high. Search along its three possible paths and be on the lookout for red rumbling rocks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个稀有生物无法手动选定目标，如果你飞得太高可能也看不见它。请沿它的三条可能路径搜寻，并留意红色的滚动岩石。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_HAVE_STARTED_OR_COMPLETED_MAKE_THEM_LISTEN_DESCRIPTION = createLocalizationString({
+	readable = "Must have started or completed Make Them Listen for this item to become available.",
+	constant = "MUST_HAVE_STARTED_OR_COMPLETED_MAKE_THEM_LISTEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must have started or completed |cFFFFD700Make Them Listen|r for this item to become available.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须已经开始或完成|cFFFFD700让他们听命|r，此物品才会出现。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -1019,7 +1147,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(10916, {	-- Digging for Prayer Beads
-					description = "You can forego interacting with Warrant Officer Tracy Proudwell and go directly to the given coordinates.",
+					description = YOU_CAN_FOREGO_INTERACTING_WITH_WARRANT_OFFICER_TRACY_DESCRIPTION,
 					sourceQuest = 10903,	-- Return to Honor Hold
 					qg = 22430,	-- Assistant Klatu
 					coord = { 54.3, 63.6, HELLFIRE_PENINSULA },
@@ -1212,11 +1340,10 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(60, 60, 10),
 				}),
 				q(10919, {	-- Fei Fei's Treat
-					description =
 						-- #if AFTER WRATH
-						"In order to finish this, you need to talk to the Warrant Officer. After the dialog You're given the option to buy a 'Fei Fei Doggy Treat' for a Silken Thread.\n\nSilken Thread can be found upstairs in the inn from the Grand Master Tailor.",
+						description = IN_ORDER_TO_FINISH_THIS_YOU_NEED_TO_DESCRIPTION,
 						-- #else
-						"In order to finish this, you need to talk to the Warrant Officer. After the dialog You're given the option to buy a 'Fei Fei Doggy Treat' for:\nSparkling Zircon: Gem vendor in the Inn\nMaiden's Anguish: Grand Master Alchemist or Reagent vendor in the tower.\nSilken Thread: Upstairs in the inn from the Grand Master Tailor",
+						description = IN_ORDER_TO_FINISH_THIS_YOU_NEED_TO_6EBBD_DESCRIPTION,
 						-- #endif
 					sourceQuest = 10903,	-- Return to Honor Hold
 					providers = {
@@ -1800,7 +1927,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					},
 				}),
 				q(9483, {	-- Life's Finer Pleasures
-					description = "Only available during |cFFFFD700Arelion's Mistress|r.",
+					description = ONLY_AVAILABLE_DURING_ARELIONS_MISTRESS_DESCRIPTION,
 					qg = 17226,	-- Viera Sunwhisper
 					coord = { 27.2, 62.0, HELLFIRE_PENINSULA },
 					races = HORDE_ONLY,
@@ -2796,14 +2923,14 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 					lvl = lvlsquish(58, 58, 10),
 				}),
 				q(49862, {	-- To Outland! [Alliance]
-					description = "Breadcrumb quest when you first step in Outland. You will not be able to get it if you visited Outland before this quest was implemented.",
+					description = BREADCRUMB_QUEST_WHEN_YOU_FIRST_STEP_IN_OUTLAND_DESCRIPTION,
 					timeline = { ADDED_7_3_5, REMOVED_9_0_1 },
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
 					lvl = lvlsquish(58, 58, 10),
 				}),
 				q(49816, {	-- To Outland! [Horde]
-					description = "Breadcrumb quest when you first step in Outland. You will not be able to get it if you visited Outland before this quest was implemented.",
+					description = BREADCRUMB_QUEST_WHEN_YOU_FIRST_STEP_IN_OUTLAND_DESCRIPTION,
 					timeline = { ADDED_7_3_5, REMOVED_9_0_1 },
 					races = HORDE_ONLY,
 					isBreadcrumb = true,
@@ -3043,7 +3170,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 			}),
 			n(RARES, {
 				n(18678, {	-- Fulgorge
-					description = "This rare cannot be manually targeted, and you may not be able to see it if you're flying too high. Search along its three possible paths and be on the lookout for red rumbling rocks.",
+					description = THIS_RARE_CANNOT_BE_MANUALLY_TARGETED_AND_YOU_DESCRIPTION,
 					coords = {
 						{ 23.8, 63.0, HELLFIRE_PENINSULA },	-- west path, bottom
 						{ 24.8, 48.0, HELLFIRE_PENINSULA },	-- west path, mid
@@ -3638,7 +3765,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 			}),
 			n(ZONE_DROPS, {
 				i(28552, {	-- A Mysterious Tome
-					description = "Must have started or completed |cFFFFD700Make Them Listen|r for this item to become available.",
+					description = MUST_HAVE_STARTED_OR_COMPLETED_MAKE_THEM_LISTEN_DESCRIPTION,
 					races = HORDE_ONLY,
 					cr = 16906,	-- Unyielding Knight
 				}),

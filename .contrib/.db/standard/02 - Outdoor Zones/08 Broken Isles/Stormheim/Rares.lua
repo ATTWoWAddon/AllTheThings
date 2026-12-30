@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CLICK_ON_THE_HORN_OF_THE_HELMOUTH_TO_DESCRIPTION = createLocalizationString({
+	readable = "Click on the Horn of the Helmouth to spawn Captain Brvet.",
+	constant = "CLICK_ON_THE_HORN_OF_THE_HELMOUTH_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on the Horn of the Helmouth to spawn Captain Brvet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击赫尔茅斯号角，以刷新布里维特船长。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_ON_THE_OFFERING_SHRINE_THAT_SPAWNS_IN_DESCRIPTION = createLocalizationString({
+	readable = "Click on the offering shrine that spawns in front of the sign to summon The Nameless King.",
+	constant = "CLICK_ON_THE_OFFERING_SHRINE_THAT_SPAWNS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click on the offering shrine that spawns in front of the sign to summon The Nameless King.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击在路牌前生成的供奉神龛，以召唤无名之王。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(BROKEN_ISLES, STORMHEIM, {
 	n(RARES, sharedData({
 		-- #IF AFTER 11.2.5
@@ -23,7 +61,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 		}),
 		n(92685, {	-- Captain Brvet
-			description = "Click on the Horn of the Helmouth to spawn Captain Brvet.",
+			description = CLICK_ON_THE_HORN_OF_THE_HELMOUTH_TO_DESCRIPTION,
 			questID = 38642,
 			coord = { 58.0, 45.2, STORMHEIM },
 			groups = {
@@ -230,7 +268,7 @@ maproot(BROKEN_ISLES, STORMHEIM, {
 			},
 		}),
 		n(92763, {	-- The Nameless King
-			description = "Click on the offering shrine that spawns in front of the sign to summon The Nameless King.",
+			description = CLICK_ON_THE_OFFERING_SHRINE_THAT_SPAWNS_IN_DESCRIPTION,
 			questID = 38685,
 			coord = { 67.2, 39.8, STORMHEIM },
 			groups = {

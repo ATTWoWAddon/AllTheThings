@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local VENDOR_WHO_SELLS_SNAPDRAGON_TREATS_ONCE_THEYVE_BEEN_DESCRIPTION = createLocalizationString({
+	readable = "Vendor who sells Snapdragon Treats once they've been unlocked.",
+	constant = "VENDOR_WHO_SELLS_SNAPDRAGON_TREATS_ONCE_THEYVE_BEEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Vendor who sells Snapdragon Treats once they've been unlocked.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "解锁后出售毒鳍龙零食的商人。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, SIREN_ISLE, {
 	n(SPECIAL, {
 		header(HEADERS.Spell, 474086, sharedData({	-- Prismatic Snapdragon Alternate Colors
@@ -36,7 +56,7 @@ maproot(KHAZ_ALGAR, SIREN_ISLE, {
 		})),
 		n(233694, {	-- Zexel Fingersnap
 			sourceQuest = 86485,	-- A Loyal Friend
-			description = "Vendor who sells Snapdragon Treats once they've been unlocked.",
+			description = VENDOR_WHO_SELLS_SNAPDRAGON_TREATS_ONCE_THEYVE_BEEN_DESCRIPTION,
 			skipFill = true,	-- only care to show the tooltips for this NPC or in popouts
 			sym = {{"select","itemID",
 				233500,	-- Crimson Snapdragon Treat

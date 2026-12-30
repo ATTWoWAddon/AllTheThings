@@ -2,10 +2,66 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local DURING_THE_EARTH_AND_SKY_EVENT_GO_TO_DESCRIPTION = createLocalizationString({
+	readable = "During the Earth and Sky event, go to the Sky Altar and fly around the raid entrance, l...",
+	constant = "DURING_THE_EARTH_AND_SKY_EVENT_GO_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "During the Earth and Sky event, go to the Sky Altar and fly around the raid entrance, looking for the moving large blue orb.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“大地与天空”事件期间，前往天空祭坛，在团队副本入口周围飞行，寻找移动的巨大蓝色宝珠。",
+		-- TODO: tw = "",
+	},
+});
+local PETRIFIED_EGG_SPAWNS_ON_THE_WEST_WING_SPIRIT_DESCRIPTION = createLocalizationString({
+	readable = "Petrified Egg spawns on the west wing, Spirit Urn spawns on the east wing, Venomous Ooz...",
+	constant = "PETRIFIED_EGG_SPAWNS_ON_THE_WEST_WING_SPIRIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Petrified Egg spawns on the west wing, Spirit Urn spawns on the east wing, Venomous Ooze drops from the Venomous Giants in the middle.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "石化蛋刷新在西翼，灵魂骨灰瓮刷新在东翼，毒液软泥由中间的剧毒巨人掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THE_TEMPLE_PATROLS_ROTATE_EVERY_MINUTES_NOT_ALL_DESCRIPTION = createLocalizationString({
+	readable = "The Temple Patrols rotate every 10 minutes. Not all of them are available on any given...",
+	constant = "THE_TEMPLE_PATROLS_ROTATE_EVERY_MINUTES_NOT_ALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Temple Patrols rotate every 10 minutes. Not all of them are available on any given week.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "神庙巡逻队每10分钟轮换一次。每周并非所有巡逻队都会出现。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAULTS_OF_ATALUTEK, {
 	n(ACHIEVEMENTS, {
 		ach(62649, {	-- A Lone Wanderer
-			description = "During the Earth and Sky event, go to the Sky Altar and fly around the raid entrance, looking for the moving large blue orb."
+			description = DURING_THE_EARTH_AND_SKY_EVENT_GO_TO_DESCRIPTION
 		}),
 		ach(63630, {	-- Assault the Vault
 			i(276801),	-- Venomous Coiler (MOUNT!)
@@ -31,7 +87,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 			i(276553),	-- Emerald Skyfang (MOUNT!)
 		}),
 		ach(62600, {	-- Ritual Behavior
-			description = "Petrified Egg spawns on the west wing, Spirit Urn spawns on the east wing, Venomous Ooze drops from the Venomous Giants in the middle.",
+			description = PETRIFIED_EGG_SPAWNS_ON_THE_WEST_WING_SPIRIT_DESCRIPTION,
 			groups = {
 				crit(113658, {	-- Petrified Egg
 					providers = {
@@ -51,7 +107,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_COILED_ISLE, MAP.MIDNIGHT.VAUL
 			}
 		}),
 		ach(63598, {	-- Roll the Patrol (automated)
-			description = "The Temple Patrols rotate every 10 minutes. Not all of them are available on any given week.",
+			description = THE_TEMPLE_PATROLS_ROTATE_EVERY_MINUTES_NOT_ALL_DESCRIPTION,
 		}),
 		ach(63596),	-- Snake Stompin'
 		ach(62601),	-- Soft Underbelly

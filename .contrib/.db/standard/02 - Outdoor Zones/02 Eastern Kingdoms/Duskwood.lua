@@ -2,6 +2,170 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local FOUND_COMMONLY_IN_THE_AREA_AROUND_THE_GIVEN_DESCRIPTION = createLocalizationString({
+	readable = "Found commonly in the area around the given coordinate.",
+	constant = "FOUND_COMMONLY_IN_THE_AREA_AROUND_THE_GIVEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found commonly in the area around the given coordinate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "常见于指定坐标周围区域。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_DURING_THE_NIGHT_BETWEEN_30PM_TO_30AM_DESCRIPTION = createLocalizationString({
+	readable = "Spawns during the night between 6:30pm to 6:30am realm time, but can be found as a seco...",
+	constant = "SPAWNS_DURING_THE_NIGHT_BETWEEN_30PM_TO_30AM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns during the night between 6:30pm to 6:30am realm time, but can be found as a secondary pet all day long.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在服务器时间晚上6:30至早上6:30之间刷新，但作为副宠物全天都能找到。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_DURING_THE_NIGHT_BETWEEN_30PM_TO_30AM_138F3_DESCRIPTION = createLocalizationString({
+	readable = "Spawns during the night between 6:30pm to 6:30am PST(US)/CEST(EU)/AEST(OCE), but can be...",
+	constant = "SPAWNS_DURING_THE_NIGHT_BETWEEN_30PM_TO_30AM_138F3_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns during the night between 6:30pm to 6:30am PST(US)/CEST(EU)/AEST(OCE), but can be found as a secondary pet all day long.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在晚上6:30至早上6:30之间刷新，具体为美服太平洋时间/欧服欧洲中部夏令时间/大洋洲澳大利亚东部标准时间，但作为副宠物全天都能找到。",
+		-- TODO: tw = "",
+	},
+});
+local WANDERS_THE_RAVEN_HILL_CEMETERY_SPAWNS_AT_THE_DESCRIPTION = createLocalizationString({
+	readable = "Wanders the Raven Hill Cemetery, spawns at the given coordinate.",
+	constant = "WANDERS_THE_RAVEN_HILL_CEMETERY_SPAWNS_AT_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Wanders the Raven Hill Cemetery, spawns at the given coordinate.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在乌鸦岭墓园游荡，于指定坐标刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_IN_ONE_OF_MULTIPLE_LOCATIONS_IN_BRIGHTWOOD_DESCRIPTION = createLocalizationString({
+	readable = "Spawns in one of multiple locations in Brightwood Grove, and can either be stationary o...",
+	constant = "SPAWNS_IN_ONE_OF_MULTIPLE_LOCATIONS_IN_BRIGHTWOOD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns in one of multiple locations in Brightwood Grove, and can either be stationary or patrolling.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在亮木林地的多个位置之一刷新，可能静止不动，也可能巡逻。",
+		-- TODO: tw = "",
+	},
+});
+local TRAVEL_TO_THE_NORTHEAST_CORNER_OF_RAVEN_HILL_DESCRIPTION = createLocalizationString({
+	readable = "Travel to the northeast corner of Raven Hill Cemetery. Getting this music roll requires...",
+	constant = "TRAVEL_TO_THE_NORTHEAST_CORNER_OF_RAVEN_HILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Travel to the northeast corner of Raven Hill Cemetery. Getting this music roll requires speaking to Forlorn Composer while you are dead. The easiest way to do this is to fly up very high and dismount (removing armor first will avoid repair charges).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "前往乌鸦岭墓园东北角。获取这张乐谱需要你在死亡状态下与孤独的作曲家对话。最简单的方法是飞得很高然后下坐骑（先卸下护甲可避免修理费）。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_IN_ONE_OF_MULTIPLE_LOCATIONS_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Spawns in one of multiple locations in the Dawning Wood Catacombs.",
+	constant = "SPAWNS_IN_ONE_OF_MULTIPLE_LOCATIONS_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns in one of multiple locations in the Dawning Wood Catacombs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在黎明林地墓穴的多个位置之一刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_IN_ONE_OF_MULTIPLE_LOCATIONS_AT_THE_DESCRIPTION = createLocalizationString({
+	readable = "Spawns in one of multiple locations at the eastern end of the Darkened Bank.",
+	constant = "SPAWNS_IN_ONE_OF_MULTIPLE_LOCATIONS_AT_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns in one of multiple locations at the eastern end of the Darkened Bank.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在黑暗之岸东端的多个位置之一刷新。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_OBTAINED_FROM_THE_BOOK_HAS_BEEN_MADE_DESCRIPTION = createLocalizationString({
+	readable = "Quest obtained from the book has been made obsolete at the release of Cataclysm expansi...",
+	constant = "QUEST_OBTAINED_FROM_THE_BOOK_HAS_BEEN_MADE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest obtained from the book has been made obsolete at the release of Cataclysm expansion. Book is safe to be destroyed but, you will loot another one eventually.\n\nIf you are questing in Duskwood and come upon it, keep it in your inventory until you finish to avoid having to destroy it every time you loot another copy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在《大灾变》资料片发布后，从这本书获得的任务已作废。书可以放心销毁，但你最终还会拾取到另一本。\n\n如果你在暮色森林做任务时遇到它，请留在背包里直到完成，以免每次拾取到新的副本都要销毁。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 	lore = "Duskwood is a zone in Southern Eastern Kingdoms, warped and cursed due to the Scythe of Elune. Beneath the eternal blanket of darkness which gave Duskwood its current name, the Scythe's effects have transformed what was once a beautiful part of Elwynn Forest into a land covered in gnarled trees and inhabited by the hideous undead and extradimensional Worgen, brought along with the black fog hanging over the woods. Ogres moving in from Deadwind Pass have brought up even more problems.",
 	icon = 236757,
@@ -42,17 +206,16 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 			groups = {
 				pet(398),	-- Black Rat (PET!)
 				pet(396, {	-- Dusk Spiderling (PET!)
-					description = "Found commonly in the area around the given coordinate.",
+					description = FOUND_COMMONLY_IN_THE_AREA_AROUND_THE_GIVEN_DESCRIPTION,
 					coord = { 32.6, 51.6, DUSKWOOD },
 				}),
 				pet(399),	-- Rat Snake (PET!)
 				pet(397),	-- Skunk (PET!)
 				pet(400, {	-- Widow Spiderling (PET!)
-					description =
 						-- #if BEFORE 5.1.0
-						"Spawns during the night between 6:30pm to 6:30am realm time, but can be found as a secondary pet all day long.",
+						description = SPAWNS_DURING_THE_NIGHT_BETWEEN_30PM_TO_30AM_DESCRIPTION,
 						-- #else
-						"Spawns during the night between 6:30pm to 6:30am PST(US)/CEST(EU)/AEST(OCE), but can be found as a secondary pet all day long.",
+						description = SPAWNS_DURING_THE_NIGHT_BETWEEN_30PM_TO_30AM_138F3_DESCRIPTION,
 						-- #endif
 				}),
 			},
@@ -126,7 +289,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 		n(QUESTS, {
 			q(26720, {	-- A Curse We Cannot Lift
 				-- #if AFTER 7.0.3
-				description = "High-level players may require |cff0070ddSoft Foam Sword|r to lower creature health to 10%.",
+				description = [[~L.HIGH_LEVEL_PLAYERS_MAY_REQUIRE_SOFT_FOAM_SWORD_DESCRIPTION]],
 				-- #endif
 				sourceQuest = 26719,	-- Delivery to Master Harris
 				qg = 43730,	-- Oliver Harris
@@ -1016,7 +1179,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 			}),
 			q(90, {	-- Seasoned Wolf Kabobs
 				-- #if BEFORE 4.0.3
-				description = "Buy the Stormwind Seasoning Herbs from Felicia Gump in Stormwind at 64.3, 60.5.",
+				description = [[~L.BUY_THE_STORMWIND_SEASONING_HERBS_FROM_FELICIA_GUMP_DESCRIPTION]],
 				-- #endif
 				qg = 272,	-- Chef Grual
 				coord = { 73.8, 43.5, DUSKWOOD },
@@ -1839,11 +2002,10 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				timeline = { ADDED_4_0_3 },
 			}),
 			n(771, {	-- Commander Felstrom
-				description =
 					-- #if AFTER 10.1.7
-					"Wanders the Raven Hill Cemetery, spawns at the given coordinate.",
+					description = WANDERS_THE_RAVEN_HILL_CEMETERY_SPAWNS_AT_THE_DESCRIPTION,
 					-- #else
-					"Spawns in the Dawning Wood Catacombs.",
+					description = [[~L.SPAWNS_IN_THE_DAWNING_WOOD_CATACOMBS_DESCRIPTION]],
 					-- #endif
 				coords = {
 					-- #if AFTER 10.1.7
@@ -1863,11 +2025,10 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				timeline = { ADDED_4_0_3 },
 			}),
 			n(507, {	-- Fenros
-				description =
 					-- #if BEFORE 4.0.3
-					"Patrols between the coordinates.",
+					description = [[~L.PATROLS_BETWEEN_THE_COORDINATES_DESCRIPTION]],
 					-- #else
-					"Spawns in one of multiple locations in Brightwood Grove, and can either be stationary or patrolling.",
+					description = SPAWNS_IN_ONE_OF_MULTIPLE_LOCATIONS_IN_BRIGHTWOOD_DESCRIPTION,
 					-- #endif
 				coords = {
 					-- #if BEFORE 4.0.3
@@ -1894,7 +2055,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				},
 			}),
 			n(91592, {	-- Forlorn Composer
-				description = "Travel to the northeast corner of Raven Hill Cemetery. Getting this music roll requires speaking to Forlorn Composer while you are dead. The easiest way to do this is to fly up very high and dismount (removing armor first will avoid repair charges).",
+				description = TRAVEL_TO_THE_NORTHEAST_CORNER_OF_RAVEN_HILL_DESCRIPTION,
 				coord = { 23.7, 36.3, DUSKWOOD },
 				timeline = { ADDED_6_1_0 },
 				groups = {
@@ -1902,11 +2063,10 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				},
 			}),
 			n(503, {	-- Lord Malathrom
-				description =
 					-- #if AFTER 10.1.7
-					"Spawns in one of multiple locations in the Dawning Wood Catacombs.",
+					description = SPAWNS_IN_ONE_OF_MULTIPLE_LOCATIONS_IN_THE_DESCRIPTION,
 					-- #else
-					"Spawns in the Dawning Wood Catacombs.",
+					description = [[~L.SPAWNS_IN_THE_DAWNING_WOOD_CATACOMBS_DESCRIPTION]],
 					-- #endif
 				coords = {
 					-- #if AFTER 10.1.7
@@ -1924,11 +2084,10 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 				},
 			}),
 			n(521, {	-- Lupos
-				description =
 					-- #if AFTER 4.0.3
-					"Spawns in one of multiple locations at the eastern end of the Darkened Bank.",
+					description = SPAWNS_IN_ONE_OF_MULTIPLE_LOCATIONS_AT_THE_DESCRIPTION,
 					-- #else
-					"Spawns randomly in the north-east area of the zone.",
+					description = [[~L.SPAWNS_RANDOMLY_IN_THE_NORTH_EAST_AREA_OF_DESCRIPTION]],
 					-- #endif
 				coords = {
 					-- #if AFTER 4.0.3
@@ -1989,7 +2148,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 			}),
 			n(534, {	-- Nefaru
 				-- #if BEFORE 4.0.3
-				description = "Spawns randomly in the south and south-eastern part of the zone.",
+				description = [[~L.SPAWNS_RANDOMLY_IN_THE_SOUTH_AND_SOUTH_EASTERN_DESCRIPTION]],
 				-- #endif
 				coords = {
 					-- #if AFTER 4.0.3
@@ -2188,7 +2347,7 @@ maproot(EASTERN_KINGDOMS, DUSKWOOD, {
 		n(ZONE_DROPS, {
 			i(2794, {	-- An Old History Book
 				-- #if AFTER 4.0.3
-				description = "Quest obtained from the book has been made obsolete at the release of Cataclysm expansion. Book is safe to be destroyed but, you will loot another one eventually.\n\nIf you are questing in Duskwood and come upon it, keep it in your inventory until you finish to avoid having to destroy it every time you loot another copy.",
+				description = QUEST_OBTAINED_FROM_THE_BOOK_HAS_BEEN_MADE_DESCRIPTION,
 				-- #endif
 			}),
 			i(885, {	-- Black Metal Axe

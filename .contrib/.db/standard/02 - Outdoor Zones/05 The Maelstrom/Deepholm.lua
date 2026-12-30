@@ -2,6 +2,260 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_BIGGEST_CONCENTRATION_CAN_BE_FOUND_IN_DESOLACE_48EC2_DESCRIPTION = createLocalizationString({
+	readable = "The biggest concentration can be found in Desolace, the purple section of open world Ma...",
+	constant = "THE_BIGGEST_CONCENTRATION_CAN_BE_FOUND_IN_DESOLACE_48EC2_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The biggest concentration can be found in Desolace, the purple section of open world Maraudon. Can also be found in Deepholm around Therazane's Throne, in Silvermarsh, as well as scattered around Temple of Earth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "最密集的分布地点在凄凉之地，即玛拉顿的室外紫色区域。也可以在深岩之洲的塞拉赞恩的王座周围、银沼，以及大地神殿各处零星找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_AROUND_CRIMSON_EXPANSE_DESCRIPTION = createLocalizationString({
+	readable = "Found around Crimson Expanse.",
+	constant = "FOUND_AROUND_CRIMSON_EXPANSE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found around Crimson Expanse.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在绯红旷野周围找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_SCATTERED_AROUND_TEMPLE_OF_EARTH_DESCRIPTION = createLocalizationString({
+	readable = "Found scattered around Temple of Earth.",
+	constant = "FOUND_SCATTERED_AROUND_TEMPLE_OF_EARTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found scattered around Temple of Earth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "零散分布在大地神殿周围。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_AROUND_THE_QUAKING_FIELDS_AS_WELL_AS_DESCRIPTION = createLocalizationString({
+	readable = "Found around The Quaking Fields, as well as in smaller concentrations elsewhere in Deep...",
+	constant = "FOUND_AROUND_THE_QUAKING_FIELDS_AS_WELL_AS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found around The Quaking Fields, as well as in smaller concentrations elsewhere in Deepholm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在震颤平原周围找到，深岩之洲的其他地方也有较少的分布。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_SCATTERED_AROUND_SILVERMARSH_NEEDLEROCK_SLAG_AND_CHASM_DESCRIPTION = createLocalizationString({
+	readable = "Found scattered around Silvermarsh, Needlerock Slag and Chasm, as well as Verlok Stand.",
+	constant = "FOUND_SCATTERED_AROUND_SILVERMARSH_NEEDLEROCK_SLAG_AND_CHASM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found scattered around Silvermarsh, Needlerock Slag and Chasm, as well as Verlok Stand.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "零散分布在银沼、针岩熔渣场与针岩裂谷，以及维洛克营地周围。",
+		-- TODO: tw = "",
+	},
+});
+local IS_MOST_COMMONLY_FOUND_AS_SECONDARY_PET_IN_DESCRIPTION = createLocalizationString({
+	readable = "Is most commonly found as secondary pet in Deepholm.",
+	constant = "IS_MOST_COMMONLY_FOUND_AS_SECONDARY_PET_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Is most commonly found as secondary pet in Deepholm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在深岩之洲最常作为副宠物出现。",
+		-- TODO: tw = "",
+	},
+});
+local ELEMENTIUM_VEINS_DROP_RATE_AND_RICH_ELEMENTIUM_VEINS_03E5E_DESCRIPTION = createLocalizationString({
+	readable = "Elementium Veins (0.05% Drop Rate) and Rich Elementium Veins (0.08% Drop Rate) require...",
+	constant = "ELEMENTIUM_VEINS_DROP_RATE_AND_RICH_ELEMENTIUM_VEINS_03E5E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Elementium Veins (0.05% Drop Rate) and Rich Elementium Veins (0.08% Drop Rate) require Cataclysm Mining.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "源质矿脉（0.05% 掉落率）和富源质矿脉（0.08% 掉落率）需要《大灾变》采矿。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_MUST_BE_COMPLETED_BEFORE_UNLOCKING_THE_DESCRIPTION = createLocalizationString({
+	readable = "This quest must be completed before unlocking the Therazane dailies (The Binding). Seer...",
+	constant = "THIS_QUEST_MUST_BE_COMPLETED_BEFORE_UNLOCKING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest must be completed before unlocking the Therazane dailies (The Binding). Seer Kormo will not be present in the Temple of Earth once the fight is done.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须先完成此任务，才能解锁塞拉赞恩的每日任务（《束缚》）。战斗结束后，先知科尔莫将不会出现在大地神殿中。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_PART_OF_A_BREADCRUMB_QUESTLINE_DESCRIPTION = createLocalizationString({
+	readable = "This quest is part of a breadcrumb questline from Deepholm and cannot be accepted if yo...",
+	constant = "THIS_QUEST_IS_PART_OF_A_BREADCRUMB_QUESTLINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is part of a breadcrumb questline from Deepholm and cannot be accepted if you have accepted or completed 'Hero's Call: Uldum!', or any following quests in Uldum.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务属于深岩之洲的一条引导任务线，如果你已接取或完成《英雄的召唤：奥丹姆！》或奥丹姆的任意后续任务，则无法接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_PART_OF_A_BREADCRUMB_QUESTLINE_AEE8D_DESCRIPTION = createLocalizationString({
+	readable = "This quest is part of a breadcrumb questline from Deepholm and cannot be accepted if yo...",
+	constant = "THIS_QUEST_IS_PART_OF_A_BREADCRUMB_QUESTLINE_AEE8D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is part of a breadcrumb questline from Deepholm and cannot be accepted if you have accepted or completed 'Warchief's Command: Uldum!' or any following quests in Uldum.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务属于深岩之洲的一条引导任务线，如果你已接取或完成《酋长的命令：奥丹姆！》或奥丹姆的任意后续任务，则无法接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_TRIGGER_THIS_BY_JUMPING_INTO_THE_DESCRIPTION = createLocalizationString({
+	readable = "You can trigger this by jumping into the water next to the camp and swimming to the bot...",
+	constant = "YOU_CAN_TRIGGER_THIS_BY_JUMPING_INTO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can trigger this by jumping into the water next to the camp and swimming to the bottom.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跳入营地旁的水中并游到水底即可触发。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_MUST_BE_COMPLETED_BEFORE_UNLOCKING_THE_CA331_DESCRIPTION = createLocalizationString({
+	readable = "This quest must be completed before unlocking the Therazane dailies (The Binding). Eart...",
+	constant = "THIS_QUEST_MUST_BE_COMPLETED_BEFORE_UNLOCKING_THE_CA331_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest must be completed before unlocking the Therazane dailies (The Binding). Earthcaller Yevaa will not be present in the Temple of Earth once the fight is done.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须先完成此任务，才能解锁塞拉赞恩的每日任务（《束缚》）。战斗结束后，唤地者耶娃将不会出现在大地神殿中。",
+		-- TODO: tw = "",
+	},
+});
+local AEONAXX_HAS_SIX_POSSIBLE_SPAWN_POINTS_IT_SHARES_DESCRIPTION = createLocalizationString({
+	readable = "Aeonaxx has six possible spawn points. It shares these spawn points and its spawn timer...",
+	constant = "AEONAXX_HAS_SIX_POSSIBLE_SPAWN_POINTS_IT_SHARES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Aeonaxx has six possible spawn points. It shares these spawn points and its spawn timer with a bat called Blood Seeker. This means that only one of the NPCs (Aeonaxx or Blood Seeker) can be up on a realm at any given time. Once Aeonaxx spawns, he will fly in a small circle near his spawn point, and will continue to do so until killed or until a server reset. In contrast, when Blood Seeker spawns, it only stays up for about 15 seconds before despawning.\n\nBlood Seeker does not drop a mount, and spawns much more frequently than Aeonaxx. Blood Seeker quickly becomes a nuisance to any lucky enough to see him in his 15-second spawn window, but finding him can be helpful. Tracking Blood Seeker's spawns will help you keep track of when it is possible for Aeonaxx to spawn. Whenever you are able to spot this bat, it means that you can safely take a break from your camping for 2 hours, as there will not be a spawn until the minimum timer has passed (2 hours). Aeonaxx is often thought of as \"the rare spawn of Blood Seeker.\" Simply put, this means that there is a small chance for Aeonaxx to spawn instead of Blood Seeker whenever a spawn is due.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "艾欧纳克斯有六个可能的刷新点。它与一只名叫寻血者的蝙蝠共享这些刷新点和刷新计时。这意味着在任意时刻，同一个服务器上只会出现这两个非玩家角色中的一个（艾欧纳克斯或寻血者）。艾欧纳克斯刷新后，会在刷新点附近绕小圈飞行，直到被击杀或服务器重置为止。相比之下，寻血者刷新后只存在约15秒便会消失。\n\n寻血者不掉落坐骑，而且刷新频率比艾欧纳克斯高得多。对于任何有幸在15秒刷新窗口内看到寻血者的人来说，它很快就会变成一个恼人的家伙，但找到它其实很有帮助。追踪寻血者的刷新有助于你掌握艾欧纳克斯可能刷新的时机。每当你看到这只蝙蝠，就意味着你可以放心地暂停蹲守2小时，因为在最短计时（2小时）结束前不会再有刷新。人们常把艾欧纳克斯视为“寻血者的稀有刷新”。简单来说，这意味着每当刷新时间到来时，都有很小的几率由艾欧纳克斯代替寻血者刷新。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_INSIDE_CRUMBLING_DEPTHS_REQUIRES_THE_DAILY_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Found inside Crumbling Depths, requires the daily quest Underground Economy. Use the bo...",
+	constant = "FOUND_INSIDE_CRUMBLING_DEPTHS_REQUIRES_THE_DAILY_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found inside Crumbling Depths, requires the daily quest Underground Economy. Use the bomb \"Ricket's Tickers\" in the central cavern to reach the cave where Jadefang spawns.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于崩裂深渊内，需要每日任务《地下经济》。在中央洞穴中使用炸弹“里基特的嘀嗒炸弹”即可到达玉牙刷新的洞穴。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForTherazane = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < 42000 then
@@ -87,7 +341,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 			}},
 			groups = {
 				pet(838, {	-- Amethyst Shale Hatchling (PET!)
-					description = "The biggest concentration can be found in Desolace, the purple section of open world Maraudon. Can also be found in Deepholm around Therazane's Throne, in Silvermarsh, as well as scattered around Temple of Earth.",
+					description = THE_BIGGEST_CONCENTRATION_CAN_BE_FOUND_IN_DESOLACE_48EC2_DESCRIPTION,
 					coords = {
 						{ 26.8, 43.5, DESOLACE },	-- Maraudon entrance
 						{ 57.0, 13.2, DEEPHOLM },	-- Therazane's Throne
@@ -95,23 +349,23 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 					},
 				}),
 				pet(559, {	-- Crimson Geode (PET!)
-					description = "Found around Crimson Expanse.",
+					description = FOUND_AROUND_CRIMSON_EXPANSE_DESCRIPTION,
 					coord = { 73.0, 42.0, DEEPHOLM },	-- Crimson Expanse
 				}),
 				pet(554, {	-- Crimson Shale Hatchling (PET!)
-					description = "Found around Crimson Expanse.",
+					description = FOUND_AROUND_CRIMSON_EXPANSE_DESCRIPTION,
 					coord = { 73.0, 42.0, DEEPHOLM },	-- Crimson Expanse
 				}),
 				pet(556, {	-- Crystal Beetle (PET!)
-					description = "Found scattered around Temple of Earth.",
+					description = FOUND_SCATTERED_AROUND_TEMPLE_OF_EARTH_DESCRIPTION,
 					coord = { 53.0, 42.0, DEEPHOLM },	-- Northeast of Temple of Earth
 				}),
 				pet(555, {	-- Deepholm Cockroach (PET!)
-					description = "Found scattered around Temple of Earth.",
+					description = FOUND_SCATTERED_AROUND_TEMPLE_OF_EARTH_DESCRIPTION,
 					coord = { 53.0, 42.0, DEEPHOLM },	-- Northeast of Temple of Earth
 				}),
 				pet(837, {	-- Emerald Shale Hatchling (PET!)
-					description = "Found around The Quaking Fields, as well as in smaller concentrations elsewhere in Deepholm.",
+					description = FOUND_AROUND_THE_QUAKING_FIELDS_AS_WELL_AS_DESCRIPTION,
 					coords = {
 						{ 38.5, 84.0, DEEPHOLM },	-- The Quaking Fields
 						{ 29.9, 47.9, DEEPHOLM },	-- East of Needlerock Slag
@@ -120,7 +374,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 					},
 				}),
 				pet(756, {	-- Fungal Moth (PET!)
-					description = "Found scattered around Silvermarsh, Needlerock Slag and Chasm, as well as Verlok Stand.",
+					description = FOUND_SCATTERED_AROUND_SILVERMARSH_NEEDLEROCK_SLAG_AND_CHASM_DESCRIPTION,
 					coords = {
 						{ 23.7, 44.7, DEEPHOLM },	-- Needlerock
 						{ 70.9, 25.4, DEEPHOLM },	-- Verlok Stand
@@ -128,7 +382,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 					},
 				}),
 				pet(553, {	-- Stowaway Rat (PET!)
-					description = "Is most commonly found as secondary pet in Deepholm.",
+					description = IS_MOST_COMMONLY_FOUND_AS_SECONDARY_PET_IN_DESCRIPTION,
 					coord = { 56.45, 74.5, DEEPHOLM },	-- Storm's Fury Wreckage
 				}),
 			},
@@ -184,7 +438,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				}),
 			}),
 			prof(MINING, {
-				description = "Elementium Veins (0.05% Drop Rate) and Rich Elementium Veins (0.08% Drop Rate) require Cataclysm Mining.",
+				description = ELEMENTIUM_VEINS_DROP_RATE_AND_RICH_ELEMENTIUM_VEINS_03E5E_DESCRIPTION,
 				groups = {
 					i(67282),	-- Elementium Geode (PET!)
 				},
@@ -392,7 +646,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				},
 			}),
 			q(26259, {	-- Blood of the Earthwarder
-				description = "This quest must be completed before unlocking the Therazane dailies (The Binding). Seer Kormo will not be present in the Temple of Earth once the fight is done.",
+				description = THIS_QUEST_MUST_BE_COMPLETED_BEFORE_UNLOCKING_THE_DESCRIPTION,
 				sourceQuest = 26255,	-- Return to the Temple of Earth
 				qg = 43397,	-- Seer Kormo
 				coord = { 49.7, 53.0, DEEPHOLM },
@@ -615,7 +869,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				lvl = 82,
 			}),
 			q(27136, {	-- Elemental Energy
-				description = "This quest must be completed before unlocking the Therazane dailies (The Binding). Seer Kormo will not be present in the Temple of Earth once the fight is done.",
+				description = THIS_QUEST_MUST_BE_COMPLETED_BEFORE_UNLOCKING_THE_DESCRIPTION,
 				sourceQuest = 27123,	-- Deepholm, Realm of Earth
 				qg = 43397,	-- Seer Kormo
 				coord = { 49.7, 53.0, DEEPHOLM },
@@ -997,7 +1251,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				lvl = 82,
 			}),
 			q(28295, {	-- Meetup with the Caravan
-				description = "This quest is part of a breadcrumb questline from Deepholm and cannot be accepted if you have accepted or completed 'Hero's Call: Uldum!', or any following quests in Uldum.",
+				description = THIS_QUEST_IS_PART_OF_A_BREADCRUMB_QUESTLINE_DESCRIPTION,
 				sourceQuest = 28292,	-- That's No Pyramid!
 				qg = 44238,	-- Harrison Jones
 				coord = { 85.6, 25.8, STORMWIND_CITY },
@@ -1005,7 +1259,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				isBreadcrumb = true,
 			}),
 			q(28296, {	-- Meetup with the Caravan
-				description = "This quest is part of a breadcrumb questline from Deepholm and cannot be accepted if you have accepted or completed 'Warchief's Command: Uldum!' or any following quests in Uldum.",
+				description = THIS_QUEST_IS_PART_OF_A_BREADCRUMB_QUESTLINE_AEE8D_DESCRIPTION,
 				sourceQuest = 28293,	-- That's No Pyramid!
 				qg = 47571,	-- Belloc Brightblade
 				coord = { 49.1, 70.5, ORGRIMMAR },
@@ -1154,7 +1408,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 							{ "o", 205197 },	-- Trogg Crate
 						},
 						coord = { 71.8, 64.2, DEEPHOLM },
-						description = "You can trigger this by jumping into the water next to the camp and swimming to the bottom.",
+						description = YOU_CAN_TRIGGER_THIS_BY_JUMPING_INTO_THE_DESCRIPTION,
 					}),
 					i(61479),	-- Ballast-Laden Footpads
 					i(61485),	-- Box-Frame Spaulders
@@ -1502,7 +1756,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				},
 			}),
 			q(27952, {	-- The Explorers [Alliance]
-				description = "This quest must be completed before unlocking the Therazane dailies (The Binding). Earthcaller Yevaa will not be present in the Temple of Earth once the fight is done.",
+				description = THIS_QUEST_MUST_BE_COMPLETED_BEFORE_UNLOCKING_THE_CA331_DESCRIPTION,
 				qg = 42573,	-- Earthcaller Yevaa
 				coord = { 49.5, 53.3, DEEPHOLM },
 				races = ALLIANCE_ONLY,
@@ -1569,7 +1823,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 				lvl = 82,
 			}),
 			q(27953, {	-- The Reliquary [Horde]
-				description = "This quest must be completed before unlocking the Therazane dailies (The Binding). Earthcaller Yevaa will not be present in the Temple of Earth once the fight is done.",
+				description = THIS_QUEST_MUST_BE_COMPLETED_BEFORE_UNLOCKING_THE_CA331_DESCRIPTION,
 				qg = 42573,	-- Earthcaller Yevaa
 				coord = { 49.5, 53.3, DEEPHOLM },
 				races = HORDE_ONLY,
@@ -2050,7 +2304,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 					{ 50.50, 63.50, DEEPHOLM },
 					{ 42.00, 43.60, DEEPHOLM },
 				},
-				description = "Aeonaxx has six possible spawn points. It shares these spawn points and its spawn timer with a bat called Blood Seeker. This means that only one of the NPCs (Aeonaxx or Blood Seeker) can be up on a realm at any given time. Once Aeonaxx spawns, he will fly in a small circle near his spawn point, and will continue to do so until killed or until a server reset. In contrast, when Blood Seeker spawns, it only stays up for about 15 seconds before despawning.\n\nBlood Seeker does not drop a mount, and spawns much more frequently than Aeonaxx. Blood Seeker quickly becomes a nuisance to any lucky enough to see him in his 15-second spawn window, but finding him can be helpful. Tracking Blood Seeker's spawns will help you keep track of when it is possible for Aeonaxx to spawn. Whenever you are able to spot this bat, it means that you can safely take a break from your camping for 2 hours, as there will not be a spawn until the minimum timer has passed (2 hours). Aeonaxx is often thought of as \"the rare spawn of Blood Seeker.\" Simply put, this means that there is a small chance for Aeonaxx to spawn instead of Blood Seeker whenever a spawn is due.",
+				description = AEONAXX_HAS_SIX_POSSIBLE_SPAWN_POINTS_IT_SHARES_DESCRIPTION,
 				groups = {
 					i(63042),	-- Phosphorescent Stone Drake (MOUNT!)
 				},
@@ -2068,7 +2322,7 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 			}),
 			n(49822, {	-- Jadefang
 				coord = { 61.2, 22.6, DEEPHOLM },
-				description = "Found inside Crumbling Depths, requires the daily quest Underground Economy. Use the bomb \"Ricket's Tickers\" in the central cavern to reach the cave where Jadefang spawns.",
+				description = FOUND_INSIDE_CRUMBLING_DEPTHS_REQUIRES_THE_DAILY_QUEST_DESCRIPTION,
 				groups = {
 					i(64494),	-- Tiny Shale Spider (PET!)
 				},
@@ -2112,19 +2366,19 @@ maproot(THE_MAELSTROM, DEEPHOLM, {
 					{	-- Exalted
 						-- #if ANYCLASSIC
 						i(226463, {	-- Greater Inscription of Charged Lodestone
-							description = "This version is only visible on the vendor when you aren't at the required reputation to purchase it yet on your current character.",
+							description = [[~L.THIS_VERSION_IS_ONLY_VISIBLE_ON_THE_VENDOR_DESCRIPTION]],
 							filterID = CONSUMABLES,
 						}),
 						i(226462, {	-- Greater Inscription of Jagged Stone
-							description = "This version is only visible on the vendor when you aren't at the required reputation to purchase it yet on your current character.",
+							description = [[~L.THIS_VERSION_IS_ONLY_VISIBLE_ON_THE_VENDOR_DESCRIPTION]],
 							filterID = CONSUMABLES,
 						}),
 						i(226460, {	-- Greater Inscription of Shattered Crystal
-							description = "This version is only visible on the vendor when you aren't at the required reputation to purchase it yet on your current character.",
+							description = [[~L.THIS_VERSION_IS_ONLY_VISIBLE_ON_THE_VENDOR_DESCRIPTION]],
 							filterID = CONSUMABLES,
 						}),
 						i(226459, {	-- Greater Inscription of Unbreakable Quartz
-							description = "This version is only visible on the vendor when you aren't at the required reputation to purchase it yet on your current character.",
+							description = [[~L.THIS_VERSION_IS_ONLY_VISIBLE_ON_THE_VENDOR_DESCRIPTION]],
 							filterID = CONSUMABLES,
 						}),
 						-- #endif

@@ -2,6 +2,134 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_ITEM_COSTS_8MIL_KEJ_HOWEVER_THE_PRICE_DESCRIPTION = createLocalizationString({
+	readable = "The item costs 8.8mil Kej, however the price of the item decreases by one digit for eac...",
+	constant = "THE_ITEM_COSTS_8MIL_KEJ_HOWEVER_THE_PRICE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The item costs 8.8mil Kej, however the price of the item decreases by one digit for each exalted (9/9) Severed Threads leader for a final price of 8.888.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品售价为8.8百万刻基，但每有一位斩离之线领袖达到崇拜（9/9），价格就会少一位数字，最终价格为8.888。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ITEM_COSTS_KEJ_HOWEVER_THE_PRICE_OF_DESCRIPTION = createLocalizationString({
+	readable = "The item costs 888.888 Kej, however the price of the item decreases by one digit for ea...",
+	constant = "THE_ITEM_COSTS_KEJ_HOWEVER_THE_PRICE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The item costs 888.888 Kej, however the price of the item decreases by one digit for each exalted (9/9) Severed Threads leader for a final price of 8.888.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品售价为888.888刻基，但每有一位斩离之线领袖达到崇拜（9/9），价格就会少一位数字，最终价格为8.888。",
+		-- TODO: tw = "",
+	},
+});
+local THE_ITEM_COSTS_KEJ_HOWEVER_THE_PRICE_OF_1BC9A_DESCRIPTION = createLocalizationString({
+	readable = "The item costs 88.888 Kej, however the price of the item decreases by one digit for eac...",
+	constant = "THE_ITEM_COSTS_KEJ_HOWEVER_THE_PRICE_OF_1BC9A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The item costs 88.888 Kej, however the price of the item decreases by one digit for each exalted (9/9) Severed Threads leader for a final price of 8.888.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品售价为88.888刻基，但每有一位斩离之线领袖达到崇拜（9/9），价格就会少一位数字，最终价格为8.888。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VERSION_FOR_KEJ_IS_ONLY_VISIBLE_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "This version for 8.888 Kej is only visible after you reached exalted (9/9) with all thr...",
+	constant = "THIS_VERSION_FOR_KEJ_IS_ONLY_VISIBLE_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This version for 8.888 Kej is only visible after you reached exalted (9/9) with all three (3) Severed Threads leaders.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在与全部三位（3位）斩离之线领袖达到崇拜（9/9）后，才能看到这个售价8.888刻基的版本。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_WORMLANDS_DESCRIPTION = createLocalizationString({
+	readable = "Inside The Wormlands.",
+	constant = "INSIDE_THE_WORMLANDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside The Wormlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在蠕虫之地内。",
+		-- TODO: tw = "",
+	},
+});
+local BELOW_THE_GROUND_AT_THE_LOWEST_LEVEL_OF_DESCRIPTION = createLocalizationString({
+	readable = "Below the ground, at the lowest level of the Breathing Pit.",
+	constant = "BELOW_THE_GROUND_AT_THE_LOWEST_LEVEL_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Below the ground, at the lowest level of the Breathing Pit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在地下，位于呼吸深坑的最低层。",
+		-- TODO: tw = "",
+	},
+});
+local BELOW_THE_CITY_OF_THREADS_INSIDE_PILLAR_NEST_DESCRIPTION = createLocalizationString({
+	readable = "Below the City of Threads, inside Pillar-nest Xesh.",
+	constant = "BELOW_THE_CITY_OF_THREADS_INSIDE_PILLAR_NEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Below the City of Threads, inside Pillar-nest Xesh.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在千丝之城下方，泽什柱巢内。",
+		-- TODO: tw = "",
+	},
+});
+
 local SEVERED_THREADS_PACT = createHeader({
 	readable = "Severed Threads Pact",
 	icon = 5409320,
@@ -1003,19 +1131,19 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 								cost = { { "c", KEJ, 3000 } },
 							}),
 							i(226520, {	-- Queen's Pheromone (CI!) (8.8mil Cost)
-								description = "The item costs 8.8mil Kej, however the price of the item decreases by one digit for each exalted (9/9) Severed Threads leader for a final price of 8.888.",
+								description = THE_ITEM_COSTS_8MIL_KEJ_HOWEVER_THE_PRICE_DESCRIPTION,
 								-- cost = { { "c", KEJ, 8888888 } },
 							}),
 							i(229193, {	-- Queen's Pheromone (CI!) (888k Cost)
-								description = "The item costs 888.888 Kej, however the price of the item decreases by one digit for each exalted (9/9) Severed Threads leader for a final price of 8.888.",
+								description = THE_ITEM_COSTS_KEJ_HOWEVER_THE_PRICE_OF_DESCRIPTION,
 								-- cost = { { "c", KEJ, 888888 } },
 							}),
 							i(229194, {	-- Queen's Pheromone (CI!) (88k Cost)
-								description = "The item costs 88.888 Kej, however the price of the item decreases by one digit for each exalted (9/9) Severed Threads leader for a final price of 8.888.",
+								description = THE_ITEM_COSTS_KEJ_HOWEVER_THE_PRICE_OF_1BC9A_DESCRIPTION,
 								-- cost = { { "c", KEJ, 88888 } },
 							}),
 							i(229195, {	-- Queen's Pheromone (CI!) (8.888 Cost)
-								description = "This version for 8.888 Kej is only visible after you reached exalted (9/9) with all three (3) Severed Threads leaders.",
+								description = THIS_VERSION_FOR_KEJ_IS_ONLY_VISIBLE_AFTER_DESCRIPTION,
 								cost = { { "c", KEJ, 8888 } },
 							}),
 							i(228949, {	-- Rumor Map
@@ -1170,7 +1298,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 						questID = 82873,
 					}),
 					o(455439, {	-- Aspirant's Tribute
-						description = "Inside The Wormlands.",
+						description = INSIDE_THE_WORMLANDS_DESCRIPTION,
 						provider = { "o", 451596 },	-- Forgotten Memorial
 						coord = { 39.3, 41.6, AZJ_KAHET },
 						questID = 82874,
@@ -1258,7 +1386,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 					}),
 					o(455327, {	-- Vizier's Appreciation
 						provider = { "n", 224900 },	-- Dor'garad
-						description = "Below the ground, at the lowest level of the Breathing Pit.",
+						description = BELOW_THE_GROUND_AT_THE_LOWEST_LEVEL_OF_DESCRIPTION,
 						coord = { 32.8, 54.8, AZJ_KAHET },
 						questID = 82868,
 					}),
@@ -1279,7 +1407,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 					}),
 					o(455331, {	-- Vizier's Appreciation
 						provider = { "n", 224900 },	-- Dor'garad
-						description = "Below the City of Threads, inside Pillar-nest Xesh.",
+						description = BELOW_THE_CITY_OF_THREADS_INSIDE_PILLAR_NEST_DESCRIPTION,
 						coords = {
 							{ 72.5, 57.4, NERUBAR_LOWER },	-- Pillar-nest Xesh Entrance
 							{ 65.1, 57.7, NERUBAR_LOWER },	-- Dor'garad

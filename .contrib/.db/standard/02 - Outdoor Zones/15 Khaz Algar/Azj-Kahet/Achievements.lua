@@ -2,6 +2,134 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ENTER_THE_CAVE_THEN_WALK_AROUND_TO_THE_DESCRIPTION = createLocalizationString({
+	readable = "Enter the cave then walk around to the back where you will find a climbable wall marked...",
+	constant = "ENTER_THE_CAVE_THEN_WALK_AROUND_TO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Enter the cave then walk around to the back where you will find a climbable wall marked by three tiny non-targetable spiders on the ledges. Climb up and near the top will be a small hole, fall through then interact with the book on your left.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入洞穴后绕到后方，你会找到一面可攀爬的墙，墙上的岩架上标有三只无法选中的小蜘蛛。爬上去，靠近顶部处有一个小洞，掉下去后与左侧的书互动。",
+		-- TODO: tw = "",
+	},
+});
+local ONE_OF_YOUR_SHADES_ESCAPED_TO_MMARL_USE_DESCRIPTION = createLocalizationString({
+	readable = "One of your shades escaped to Mmarl, use /target Another to find them then speak with t...",
+	constant = "ONE_OF_YOUR_SHADES_ESCAPED_TO_MMARL_USE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "One of your shades escaped to Mmarl, use /target Another to find them then speak with them to send them back. The shades must be interacted with in order, but that order is random. If you cannot see them, try finding another shade first or approach from a different direction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的一个幽影逃到了姆玛尔。使用 /target Another 找到它，然后与它交谈将其送回。必须按顺序与这些幽影互动，但顺序是随机的。如果看不到它们，可以先去找另一个幽影，或者从不同方向靠近。",
+		-- TODO: tw = "",
+	},
+});
+local ONE_OF_YOUR_SHADES_ESCAPED_TO_THE_WEAVERS_DESCRIPTION = createLocalizationString({
+	readable = "One of your shades escaped to The Weaver's Lair, use /target Another to find them then...",
+	constant = "ONE_OF_YOUR_SHADES_ESCAPED_TO_THE_WEAVERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "One of your shades escaped to The Weaver's Lair, use /target Another to find them then speak with them to send them back. The shades must be interacted with in order, but that order is random. If you cannot see them, try finding another shade first or approach from a different direction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的一个幽影逃到了编织者巢穴。使用 /target Another 找到它，然后与它交谈将其送回。必须按顺序与这些幽影互动，但顺序是随机的。如果看不到它们，可以先去找另一个幽影，或者从不同方向靠近。",
+		-- TODO: tw = "",
+	},
+});
+local ONE_OF_YOUR_SHADES_ESCAPED_TO_THE_FAERINS_DESCRIPTION = createLocalizationString({
+	readable = "One of your shades escaped to The Faerin's Advance, use /target Another to find them th...",
+	constant = "ONE_OF_YOUR_SHADES_ESCAPED_TO_THE_FAERINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "One of your shades escaped to The Faerin's Advance, use /target Another to find them then speak with them to send them back. The shades must be interacted with in order, but that order is random. If you cannot see them, try finding another shade first or approach from a different direction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的一个幽影逃到了费林的前线。使用 /target Another 找到它，然后与它交谈将其送回。必须按顺序与这些幽影互动，但顺序是随机的。如果看不到它们，可以先去找另一个幽影，或者从不同方向靠近。",
+		-- TODO: tw = "",
+	},
+});
+local ONE_OF_YOUR_SHADES_ESCAPED_TO_WILDCAMP_ORLAY_DESCRIPTION = createLocalizationString({
+	readable = "One of your shades escaped to Wildcamp Or'lay, use /target Another to find them then sp...",
+	constant = "ONE_OF_YOUR_SHADES_ESCAPED_TO_WILDCAMP_ORLAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "One of your shades escaped to Wildcamp Or'lay, use /target Another to find them then speak with them to send them back. The shades must be interacted with in order, but that order is random. If you cannot see them, try finding another shade first or approach from a different direction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的一个幽影逃到了奥尔莱荒野营地。使用 /target Another 找到它，然后与它交谈将其送回。必须按顺序与这些幽影互动，但顺序是随机的。如果看不到它们，可以先去找另一个幽影，或者从不同方向靠近。",
+		-- TODO: tw = "",
+	},
+});
+local RETURN_TO_THE_GRIMOIRE_IN_THE_VOID_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "Return to the grimoire in the void cave and speak to one of your shades to earn the ach...",
+	constant = "RETURN_TO_THE_GRIMOIRE_IN_THE_VOID_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Return to the grimoire in the void cave and speak to one of your shades to earn the achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "返回虚空洞穴中的魔法书，与你的一个幽影交谈，即可获得该成就。",
+		-- TODO: tw = "",
+	},
+});
+local STAND_IN_THE_POOL_AND_ACQUIRE_STACKS_OF_DESCRIPTION = createLocalizationString({
+	readable = "Stand in the pool and acquire 100 stacks of 'Unseeming Shift' debuff.",
+	constant = "STAND_IN_THE_POOL_AND_ACQUIRE_STACKS_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Stand in the pool and acquire 100 stacks of 'Unseeming Shift' debuff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "站在池中，获得100层“失形蜕变”减益效果。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KHAZ_ALGAR, AZJ_KAHET, {
 	n(ACHIEVEMENTS, {
 		ach(40840),	-- Adventurer of Azj-Kahet (automated)
@@ -67,7 +195,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 		header(HEADERS.Achievement, 40632, {	-- No Harm Ever Came From Reading A Book
 			q(83741, {	-- Step 1: Interact with the Fleshy Grimoire
 				name = "|cFFFFFFFFStep 1|r: Interact with the Fleshy Grimoire",
-				description = "Enter the cave then walk around to the back where you will find a climbable wall marked by three tiny non-targetable spiders on the ledges. Climb up and near the top will be a small hole, fall through then interact with the book on your left.",
+				description = ENTER_THE_CAVE_THEN_WALK_AROUND_TO_THE_DESCRIPTION,
 				provider = { "o", 455288 },	-- Fleshy Grimoire
 				coords = {
 					{ 56.7, 85.1, AZJ_KAHET },	-- Cave Entrance
@@ -76,21 +204,21 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			}),
 			q(83746, {	-- Step 2A: Find Another You in Mmarl
 				name = "|cFFFFFFFFStep 2A|r: Find Another You in Mmarl",
-				description = "One of your shades escaped to Mmarl, use /target Another to find them then speak with them to send them back. The shades must be interacted with in order, but that order is random. If you cannot see them, try finding another shade first or approach from a different direction.",
+				description = ONE_OF_YOUR_SHADES_ESCAPED_TO_MMARL_USE_DESCRIPTION,
 				sourceQuests = { 83741 },
 				provider = { "n", 227452 },	-- Another You
 				coord = { 78.7, 62.1, AZJ_KAHET },
 			}),
 			q(83747, {	-- Step 2B: Find Another You in The Weaver's Lair
 				name = "|cFFFFFFFFStep 2B|r: Find Another You in The Weaver's Lair",
-				description = "One of your shades escaped to The Weaver's Lair, use /target Another to find them then speak with them to send them back. The shades must be interacted with in order, but that order is random. If you cannot see them, try finding another shade first or approach from a different direction.",
+				description = ONE_OF_YOUR_SHADES_ESCAPED_TO_THE_WEAVERS_DESCRIPTION,
 				sourceQuests = { 83741 },
 				provider = { "n", 227452 },	-- Another You
 				coord = { 57.1, 44.2, AZJ_KAHET },
 			}),
 			q(83745, {	-- Step 2C: Fin Another You in Faerin's Advance
 				name = "|cFFFFFFFFStep 2C|r: Find Another You in Faerin's Advance",
-				description = "One of your shades escaped to The Faerin's Advance, use /target Another to find them then speak with them to send them back. The shades must be interacted with in order, but that order is random. If you cannot see them, try finding another shade first or approach from a different direction.",
+				description = ONE_OF_YOUR_SHADES_ESCAPED_TO_THE_FAERINS_DESCRIPTION,
 				sourceQuests = { 83741 },
 				provider = { "n", 227452 },	-- Another You
 				coords = {
@@ -100,7 +228,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			}),
 			q(83744, {	-- Step 2D: Find Another You in Wildcamp Or'lay
 				name = "|cFFFFFFFFStep 2D|r: Find Another You in Wildcamp Or'lay",
-				description = "One of your shades escaped to Wildcamp Or'lay, use /target Another to find them then speak with them to send them back. The shades must be interacted with in order, but that order is random. If you cannot see them, try finding another shade first or approach from a different direction.",
+				description = ONE_OF_YOUR_SHADES_ESCAPED_TO_WILDCAMP_ORLAY_DESCRIPTION,
 				sourceQuests = { 83741 },
 				provider = { "n", 227452 },	-- Another You
 				coords = {
@@ -110,7 +238,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 			}),
 			q(83724, {	-- Step 3: Return to the Grimoire
 				name = "|cFFFFFFFFStep 3|r: Return to the Grimoire",
-				description = "Return to the grimoire in the void cave and speak to one of your shades to earn the achievement.",
+				description = RETURN_TO_THE_GRIMOIRE_IN_THE_VOID_CAVE_DESCRIPTION,
 				sourceQuests = {
 					83746,	-- Step 2A
 					83747,	-- Step 2B
@@ -177,7 +305,7 @@ maproot(KHAZ_ALGAR, AZJ_KAHET, {
 		}),
 		ach(40636),	-- Sojourner of Azj-Kahet (automated)
 		ach(40633, {	-- The Unseeming
-			description = "Stand in the pool and acquire 100 stacks of 'Unseeming Shift' debuff.",
+			description = STAND_IN_THE_POOL_AND_ACQUIRE_STACKS_OF_DESCRIPTION,
 			coord = { 67.2, 28.4, AZJ_KAHET },
 		}),
 		pvp(ach(40086)),	-- Tour of Duty: Azj-Kahet
