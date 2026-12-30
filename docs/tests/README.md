@@ -195,7 +195,7 @@ index.
 | --- | --- |
 | [wow-api-wrappers.lua](../../tests/wow-api-wrappers.lua) | [API wrappers][api] select available functions and adapt return values across client versions. |
 | [callback-throttled.lua](../../tests/callback-throttled.lua) | [Throttled callbacks][callback] handle repeated requests, delays, and combat transitions with a simulated clock. |
-| [quest-log-updates.lua](../../tests/quest-log-updates.lua) | Quest log events only mark cached search results when quest progress changed, and are checked at most every three seconds. |
+| [quest-log-updates.lua](../../tests/quest-log-updates.lua) | Quest progress marks cached search results after a second and Updates quests with a finished Objective. Quest log updates are only listened to until the quest log has loaded. |
 | [command-help.lua](../../tests/command-help.lua) | [Command help](../../src/Commands.lua) localizes aliases and [window names](../../src/UI/Window%20Definitions.lua) without invoking the missing-key fallback. |
 | [localization-files.lua](../../tests/localization-files.lua) | [Default locale data](../../locales/Default%20Locale.lua) and [per-flavor files](../../db/) load together and apply translations for simulated client locales. |
 | [toc-files.lua](../../tests/toc-files.lua) | Files referenced by the [TOC](../../AllTheThings.toc) and nested XML exist, and language files check the client locale. |

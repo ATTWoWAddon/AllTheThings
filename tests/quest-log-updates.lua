@@ -2,8 +2,8 @@
 -- Run from the repository root: lua5.1 tests/quest-log-updates.lua [repository-root]
 --
 -- Runs the quest event section of the production src/Classes/Quests.lua with the real lib/Callback.lua, a fake clock and
--- a fake quest log. Expected: a burst of quest log updates without any progress marks nothing and is checked once every
--- 3 seconds, progress marks the cached results, and only a quest with a newly finished Objective is Updated.
+-- a fake quest log. Expected: quest log updates are only listened to until the quest log has loaded, quest progress marks
+-- the cached results a second later, and only a quest with a newly finished Objective is Updated.
 assert(_VERSION == "Lua 5.1", "These tests require Lua 5.1")
 local root = (arg and arg[1]) or "."
 local now, timers, combat = 0, {}, false
@@ -23,7 +23,7 @@ end
 local marks, scans, updated, costUpdates, events = 0, 0, {}, 0, {}
 local app = {
 	SupportsObjectives = true,
-	RegisterEvent = function() end, UnregisterEvent = function() end, RegisterFuncEvent = function() end,
+	RegisterEvent = function() end, UnregisterEvent = function(_, event) events[event] = nil end, RegisterFuncEvent = function() end,
 	AddEventRegistration = function(event, f) events[event] = f end,
 	MarkSearchResultsForUpdate = function() marks = marks + 1 end,
 	UpdateRawID = function(_, id) updated[#updated+1] = id end,
@@ -42,10 +42,10 @@ local file = assert(io.open(root .. "/src/Classes/Quests.lua", "rb"))
 local text = file:read("*a"):gsub("\r\n", "\n")
 file:close()
 local first = assert(text:find("local softRefresh = function()", 1, true), "start of the section not found")
-local last = assert(text:find("-- Objectives need to be updated, whereas", first, true), "end of the section not found")
+local last = assert(text:find("app.AddEventRegistration(\"QUEST_TURNED_IN\"", first, true), "end of the section not found")
 setfenv(assert(loadstring(text:sub(first, last - 1), "@Quests.lua")), setmetatable({
 	app = app, LockedQuestCache = {}, LockedBreadcrumbCache = {}, RefreshAllQuestInfo = function() end,
-	CallbackThrottled = app.CallbackHandlers.CallbackThrottled,
+	ResetQuestName = function() end, PrintQuestInfoViaCallback = function() end, CheckFollowupQuests = function() end,
 	C_QuestLog_IsComplete = function(id) return complete[id] end,
 	C_QuestLog_GetQuestObjectives = function(id)
 		for _, quest in ipairs(log) do
@@ -59,24 +59,29 @@ setfenv(assert(loadstring(text:sub(first, last - 1), "@Quests.lua")), setmetatab
 }, { __index = _G }))()
 local function reset() marks, scans, updated, costUpdates = 0, 0, {}, 0 end
 
--- The first check after loading Updates every quest in the quest log
-events.QUEST_LOG_UPDATE(); advance(10)
-assert(scans == 1 and #updated == 2 and marks == 1, "first check")
--- A burst of updates which change nothing: checked every 3 seconds, and the cached results stay as they are
-reset(); for i = 0, 59 do advance(20 + i * 0.1); events.QUEST_LOG_UPDATE() end; advance(40)
-assert(scans == 3 and marks == 0 and #updated == 0 and costUpdates == 0, "nothing changed")
--- Progress marks the results without Updating the quest's groups, in combat as well
-reset(); combat = true; log[1][2][1] = 4; events.QUEST_LOG_UPDATE(); advance(50)
+-- Quest log updates are listened to until the quest log is there; the first check Updates every quest in it
+local loaded = log; log = {}
+events.QUEST_LOG_UPDATE(); advance(5)
+assert(events.QUEST_LOG_UPDATE and #updated == 0, "quest log not loaded yet")
+log = loaded; reset(); events.QUEST_LOG_UPDATE(); events.QUEST_LOG_UPDATE(); advance(10)
+assert(scans == 1 and #updated == 2 and not events.QUEST_LOG_UPDATE, "first check")
+-- Progress marks the results a second later without Updating the quest's groups, in combat as well
+reset(); combat = true; events.QUEST_WATCH_UPDATE(); advance(10.5); log[1][2][1] = 4; advance(10.9)
+assert(marks == 0, "too early"); advance(12)
 assert(marks == 1 and #updated == 0, "progress")
 -- A finished Objective Updates its quest only
-reset(); log[1][2][1] = 5; events.QUEST_LOG_UPDATE(); advance(60)
-assert(marks == 1 and #updated == 1 and updated[1] == 10 and costUpdates == 1, "finished Objective")
+reset(); log[1][2][1] = 5; events.QUEST_WATCH_UPDATE(); advance(20)
+assert(#updated == 1 and updated[1] == 10 and costUpdates == 1, "finished Objective")
 combat = false
--- A quest which left the quest log only has its costs looked at again
-reset(); table.remove(log, 2); events.QUEST_LOG_UPDATE(); advance(70)
-assert(marks == 0 and #updated == 0 and costUpdates == 1, "left the quest log")
--- QUEST_WATCH_UPDATE marks a second later, even when a new item has the earlier mark waiting already
-reset(); events.BAG_NEW_ITEMS_UPDATED(); events.QUEST_WATCH_UPDATE(); advance(70.5)
-assert(marks == 1, "early mark"); advance(70.9); assert(marks == 1); advance(71.1)
+-- A new quest is known by the time its first Objective is finished
+log[3] = { 30, { 0 } }; events.QUEST_ACCEPTED(3, 30); advance(30)
+reset(); log[3][2][1] = 5; events.QUEST_WATCH_UPDATE(); advance(40)
+assert(#updated == 1 and updated[1] == 30, "new quest")
+-- A quest which left the quest log has its costs looked at again
+table.remove(log, 2); reset(); events.QUEST_REMOVED(20); advance(50)
+assert(costUpdates == 1, "left the quest log")
+-- The later mark comes even when a new item has the earlier one waiting already
+reset(); events.BAG_NEW_ITEMS_UPDATED(); events.QUEST_WATCH_UPDATE(); advance(50.9)
+assert(marks == 1, "early mark"); advance(51.1)
 assert(marks == 2, "mark after the quest progress")
-print("quest-log-updates: 6 cases passed")
+print("quest-log-updates: 7 cases passed")
