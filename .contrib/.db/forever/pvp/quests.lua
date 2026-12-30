@@ -152,10 +152,13 @@ root(ROOTS.PVP, {
 				},
 			}),
 			q(96920, {	-- Field of Honor: Week 9
-				-- TODO: objectives
 				qg = 267525,	-- Wizzik Dustfizz
 				coord = { 51.8, 27.2, MAP.TANARIS },
+				maps = { MAP.ALTERAC_VALLEY },
 				lvl = 60,
+				groups = {
+					objective(1),	-- 0/200 Kill 200 players in Alterac Valley
+				},
 			}),
 			-- Week 10 is the last of QuestLine 6293 (QuestLineXQuest order 9) but isn't on Wowhead yet.
 			q(96921, {	-- Field of Honor: Week 10
