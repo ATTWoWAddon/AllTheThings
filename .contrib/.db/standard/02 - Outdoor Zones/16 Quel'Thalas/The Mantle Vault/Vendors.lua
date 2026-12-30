@@ -13,5 +13,12 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				i(264511, { cost = { { "c", VOIDLIGHT_MARL, 150 } } }),	-- Singularity Core (DECOR!)
 			},
 		}),
+		n(262859, {	-- Daonan Hael <Munitions Specialist>
+			coord = { 51.6, 80.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+			groups = sharedData({ sourceQuest = 95840 }, {	-- Controlled Volatility
+				i(290312),	-- Azerite Grenade
+				i(290313),	-- Tempered Vial
+			}),
+		}),
 	}),
 });

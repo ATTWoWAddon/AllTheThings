@@ -145547,8 +145547,6 @@ crit(120318,{achID=64758,id=1,questID=95796}),
 crit(120319,{achID=64758,id=2,questID=95620}),
 crit(120320,{achID=64758,id=3,questID=95797})}),
 ach(64484,{
-crit(119583,{achID=64484,id=2,questID=99393}),
-crit(119652,{achID=64484,id=9,questID=100043}),
 crit(119590,{achID=63214,id=6})}),
 ach(62397,{
 crit(112878,{achID=62397,id=2,questID=95765}),
@@ -146128,6 +146126,12 @@ o(678377,{coords=25870230007400,questID=99397,g={
 crit(119587,{achID=64484,id=6})}}),
 o(678376,{coords=25870699004940,questID=99396,g={
 crit(119586,{achID=64484,id=5})}}),
+o(716144,{coords=25870353005680,questID=100043,g={
+crit(119652,{achID=64484,id=9})}}),
+ah(678373,{type="o",g={
+q(100042,{coords=25870720007880,cost={{"i",290312,1}},sourceQuest=95840}),
+o(678373,{coords=25870747008180,questID=99393,sourceQuest=100042,g={
+crit(119583,{achID=64484,id=2})}})}}),
 o(716145,{coords=25870711007280,questID=100044,g={
 crit(119653,{achID=64484,id=10})}}),
 o(678379,{coords=25870469005410,questID=99399,g={
@@ -146158,7 +146162,12 @@ h(-58,{
 n(279927,{coords=25870521008320,sourceQuest=95777,g={
 de(34766,{cost={{"c",3316,150}},itemID=291354,spellID=1332200}),
 de(36099,{cost={{"c",3316,150}},itemID=293595,spellID=1335816}),
-de(15771,{cost={{"c",3316,150}},itemID=264511,spellID=1272090})}})})}}),
+de(15771,{cost={{"c",3316,150}},itemID=264511,spellID=1272090})}}),
+n(262859,{coords=25870516008080,g={
+i(290312,{f=55,sourceQuest=95840,spellID=1330728}),
+i(290313,{f=55,sourceQuest=95840,spellID=1330732})}})}),
+h(-64,{
+i(290314,{cost={{"i",290313,1}},f=55,spellID=1330733})})}}),
 m(2405,{awp=120001,icon=5927657,lore="It is a world shaped by the Void where predation reigns supreme, and serves as Xal'atath's launching point for her attack on the Sunwell.",maps={2444,2526,2527},lvl=88,g={
 h(-12,{
 ach(41806,{

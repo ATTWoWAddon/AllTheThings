@@ -10694,6 +10694,7 @@ localize(ObjectNames, {
 	[677416] = "亂放的珍品",
 	[677417] = "亂放的珍品",
 	[677418] = "亂放的珍品",
+	[678373] = "監禁的礦工",
 	[679038] = "壁畫",
 	[679039] = "壁畫",
 	[679040] = "壁畫",
@@ -10706,6 +10707,7 @@ localize(ObjectNames, {
 	[705957] = "亂放的寶藏",
 	[705958] = "亂放的寶藏",
 	[705959] = "亂放的寶藏",
+	[716144] = "閃爍顯示",
 	[100000000] = "Sentinax Portal",
 })
 for i,objectID in ipairs(ALLIANCE_BONFIRES) do ObjectNames[objectID] = "聯盟篝火" end

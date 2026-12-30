@@ -142,8 +142,23 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				coord = { 69.9, 49.4, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				questID = 99396,
 			}),
-			-- Flickering Display
-			-- Immured Miner
+			o(716144, {	-- Flickering Display
+				coord = { 35.3, 56.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				questID = 100043,
+			}),
+			header(HEADERS.Object, 678373, {	-- Immured Miner
+				q(100042, {	-- Fractalite Cave Entrance Cleared
+					name = "Fractalite Cave Entrance Cleared",
+					sourceQuest = 95840,	-- Controlled Volatility
+					coord = { 72.0, 78.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					cost = { { "i", 290312, 1 } },	-- 1x Azerite Grenade
+				}),
+				o(678373, {	-- Immured Miner
+					sourceQuest = 100042,	-- Fractalite Cave Entrance Cleared
+					coord = { 74.7, 81.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+					questID = 99393,
+				}),
+			}),
 			o(716145, {	-- Notice to Builders
 				coord = { 71.1, 72.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				questID = 100044,
@@ -154,7 +169,6 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 			}),
 		}),
 		header(HEADERS.Achievement, 64567, {	-- One Must Imagine Porty Happy
-			-- TODO: Restructure. I don't like this structure.
 			n(279557, {	-- Porty
 				coord = { 77.7, 12.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				--questID = XXXXXX,	-- I missed it somehow... Will re-do on an alt
