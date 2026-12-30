@@ -380,6 +380,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 187323 },	-- Tutaqan
 						coord = { 53.9, 41.3, THE_WAKING_SHORES },
 						groups = {
+							objective(1, {	-- 0/1 Peaceful Ottuk approached
+								provider = { "n", 188816 },	-- Peaceful Ottuk
+								coord = { 52.9, 41.0, THE_WAKING_SHORES },
+							}),
+							objective(2, {	-- 0/1 Peaceful Ottuk pet
+								provider = { "n", 188816 },	-- Peaceful Ottuk
+								coord = { 52.9, 41.0, THE_WAKING_SHORES },
+							}),
+							objective(3, {	-- 0/1 Peaceful Ottuk taken to Tutaqan
+								providers = {
+									{ "n", 190227 },	-- Peaceful Ottuk
+									{ "n", 187323 },	-- Tutaqan <Uktulut Chieftain>
+								},
+								coord = { 53.8, 41.2, THE_WAKING_SHORES },	-- Tutaqan
+							}),
+							objective(4, {	-- 0/1 Territorial Ottuk approached
+								provider = { "n", 188813 },	-- Territorial Ottuk
+								coord = { 54.1, 40.3, THE_WAKING_SHORES },
+							}),
 							objective(5, {	-- 0/1 Broken Fishing Pole
 								providers = {
 									{ "i", 200188 },	-- Broken Fishing Pole
@@ -395,7 +414,38 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								coord = { 52.9, 39.3, THE_WAKING_SHORES },
 							}),
 							objective(7, {	-- 0/1 Ottuk Lure
+								description = "Click the spell that appears on your screen to combine the fishing pole and the toy.",
 								provider = { "i", 200191 },	-- Ottuk Lure
+							}),
+							objective(8, {	-- 0/1 Territorial Ottuk taken to Tutaqan
+								providers = {
+									{ "n", 190203 },	-- Territorial Ottuk
+									{ "n", 187323 },	-- Tutaqan <Uktulut Chieftain>
+								},
+								coords = {
+									{ 53.8, 41.2, THE_WAKING_SHORES },	-- Tutaqan
+									{ 54.1, 40.3, THE_WAKING_SHORES },	-- Territorial Ottuk
+								},
+								cr = 188813,	-- Territorial Ottuk
+							}),
+							objective(9, {	-- 0/1 Dutiful Ottuk approached
+								provider = { "n", 188817 },	-- Dutiful Ottuk
+								coord = { 54.3, 42.0, THE_WAKING_SHORES },
+							}),
+							objective(10, {	-- 0/1 Meaty Crab collected
+								provider = { "n", 196815 },	-- Meaty Crab
+								coord = { 53.3, 41.4, THE_WAKING_SHORES },
+							}),
+							objective(11, {	-- 0/1 Meaty Crab offered
+								provider = { "n", 188817 },	-- Dutiful Ottuk
+								coord = { 54.3, 42.0, THE_WAKING_SHORES },
+							}),
+							objective(12, {	-- 0/1 Dutiful Ottuk taken to Tutaqan
+								providers = {
+									{ "n", 190228 },	-- Dutiful Ottuk
+									{ "n", 187323 },	-- Tutaqan <Uktulut Chieftain>
+								},
+								coord = { 53.8, 41.2, THE_WAKING_SHORES },	-- Tutaqan
 							}),
 						},
 					}),
