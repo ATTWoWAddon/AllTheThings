@@ -375,7 +375,7 @@ end
 app.AddEventHandler("OnRefreshCollections", function()
 	local faction
 	local saved, none, bonus, nobonus = {}, {}, {}, {}
-	for id,_ in pairs(app.GetFieldContainer(KEY)) do
+	for id in app.CachedFieldIDs(KEY) do
 		faction = app.SearchForObject(KEY, id, "key")
 		-- TODO: store account-wide factions in acct cache directly
 		if faction then
@@ -413,14 +413,13 @@ local function ScanSkippedFactions()
 end
 ScanForNewCollectedFactions = function()
 	-- app.PrintDebug("Scan uncollected factions")
-	local container = app.GetRawFieldContainer(KEY)
-	if not container then return end
+	if not app.HasCachedFieldIDs(KEY) then return end
 	local now = GetTimePreciseSec()
 	local full = not LastFullScan or now - LastFullScan >= FULL_SCAN_COOLDOWN
 	if full then LastFullScan = now end
 	local faction, maxstanding, standing, skipped
 	local IsCached = app.IsCached
-	for id,_ in pairs(container) do
+	for id in app.CachedFieldIDs(KEY) do
 		if not IsCached(CACHE, id) then
 			-- app.PrintDebug("Check Uncached Faction",id)
 			standing, maxstanding = ScanStandings[id], ScanMaxStandings[id]

@@ -524,8 +524,7 @@ app:CreateWindow("Tradeskills", {
 			if app.Settings.Collectibles.Recipes then
 				-- app.PrintDebug("RefreshRecipes")
 				-- Cache Learned Spells
-				local skillCache = app.GetRawFieldContainer("spellID");
-				if not skillCache then return; end
+				if not app.HasCachedField("spellID") then return; end
 
 				local tradeSkillID = app.GetTradeSkillLine();
 				self.lastTradeSkillID = tradeSkillID;

@@ -127,13 +127,12 @@ function app:CreateDynamicProfessionCategory(name, commands, professionID, speci
 							local events = {};
 							local recipes = {};
 							-- (by the recipes which were found, not by every spell there is)
-							local container = app.GetFieldContainer("spellID");
 							local sincePause = 0;
 							for index=1,spellCount do
 								local spellID = spellIDs[index];
 								-- (only the sources in the main list: the cache holds those of Unsorted and the other
 								-- hidden lists as well, which shouldn't be the source a recipe is listed by)
-								local sources = container[spellID];
+								local sources = app.GetRawField("spellID", spellID);
 								if sources then
 									local inDatabase = {};
 									for i=1,#sources do

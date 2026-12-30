@@ -106,7 +106,6 @@ currentCache = AllCaches.default;
 do	-- Cache & Search Functions
 local ipairs, print, type, math_floor
 	= ipairs, print, type, math.floor
-local ArrayAppend = app.ArrayAppend
 
 -- Only assigned while '/att memory reads' is recording (see lib/Memory.lua): the lists which were asked for by id,
 -- and how often the whole table of a field was asked for
@@ -115,28 +114,49 @@ app.SetCacheReadTracking = function(lists, containers)
 	ReadLists, ReadContainers = lists, containers
 end
 
+-- Appends all groups cached under 'id' in 'fieldCache' to 'groups' without creating empty lists
+-- or promoting lone Things into wrapper lists.
+local function AppendFieldThings(groups, fieldCache, id)
+	local list = rawget(fieldCache, id)
+	if list then
+		if ReadLists then ReadLists[list] = true end
+		for i=1,#list do
+			groups[#groups + 1] = list[i]
+		end
+		return
+	end
+	local lone = LoneThings[fieldCache]
+	local thing = lone and lone[id]
+	if thing ~= nil then
+		groups[#groups + 1] = thing
+	end
+end
+
 -- All Cache Searching
 app.SearchForFieldInAllCaches = function(field, id)
 	-- Returns: A table containing all groups which contain the provided id for a given field from all established data caches.
+	-- Uses raw lookups so cache misses do not create phantom field tables or empty lists, and lone Things stay unwrapped.
 	local groups = {};
-	local list
+	local fieldCache
 	for _,cache in next,AllCaches do
-		list = cache[field][id]
-		if ReadLists then ReadLists[list] = true end
-		ArrayAppend(groups, list);
+		fieldCache = rawget(cache, field)
+		if fieldCache then
+			AppendFieldThings(groups, fieldCache, id)
+		end
 	end
 	return groups;
 end;
 app.SearchForManyInAllCaches = function(field, ids)
 	-- Returns: A table containing all groups which contain the provided each of the provided ids for a given field from all established data caches.
+	-- Uses raw lookups so cache misses do not create phantom field tables or empty lists, and lone Things stay unwrapped.
 	local groups = {};
-	local fieldCache, list;
+	local fieldCache
 	for _,cache in next,AllCaches do
-		fieldCache = cache[field];
-		for i=1,#ids do
-			list = fieldCache[ids[i]]
-			if ReadLists then ReadLists[list] = true end
-			ArrayAppend(groups, list);
+		fieldCache = rawget(cache, field);
+		if fieldCache then
+			for i=1,#ids do
+				AppendFieldThings(groups, fieldCache, ids[i])
+			end
 		end
 	end
 	return groups;
@@ -194,14 +214,18 @@ app.GetCachedFieldIDList = function(field)
 end
 -- What is cached under an id of the field, without making a list for a Thing which is alone there:
 -- returns the list (or nil), or nil and the lone Thing
-app.GetRawFieldThings = function(field, id)
+local function GetRawFieldThings(field, id)
 	local container = rawget(currentCache, field)
 	if container then
 		local list = rawget(container, id)
-		if list then return list end
+		if list then
+			if ReadLists then ReadLists[list] = true end
+			return list
+		end
 		return nil, LoneThings[container][id]
 	end
 end
+app.GetRawFieldThings = GetRawFieldThings
 -- Whether anything was ever cached or asked for under the field (what 'GetRawFieldContainer(field) ~= nil' tells,
 -- without asking for the whole table)
 app.HasCachedField = function(field)
@@ -288,9 +312,8 @@ app.IsInDatabase = function(group)
 end
 app.SearchForField = function(field, id)
 	-- Returns: A table containing all groups which contain the provided id for a given field.
-	local list = currentCache[field][id];
-	if ReadLists then ReadLists[list] = true end
-	return list;
+	-- Missing fields and IDs return the shared read-only EmptyTable instead of storing permanent empty lists in the cache.
+	return GetRawField(field, id) or app.EmptyTable;
 end
 
 -- Recursive Searching
@@ -339,7 +362,7 @@ app.SearchForObject = function(field, id, require, allowMultiple)
 	-- * "field" - only accept objects which contain the exact field with value
 	-- * none - accept any object which is cached against the specific field value
 	-- allowMultiple - Whether to return multiple matching objects as an array (within the 'require' restriction)
-	local fcache, count
+	local fcache, loneObj, count
 	-- Direct search by modItemID means not to allow an itemID fallback in the search
 	-- however, base itemIDs are not cached by modItemID, so a modItemID search on a base itemID
 	-- should instead be considered as an itemID search
@@ -353,22 +376,24 @@ app.SearchForObject = function(field, id, require, allowMultiple)
 	-- match requirement accuracy if possible, with fallback to base itemID
 	elseif field == "itemID" then
 		-- try searching by modItemID cache, any results are the EXACT id searched for
-		fcache = GetRawField("modItemID", id)
-		if fcache and #fcache > 0 then
+		fcache, loneObj = GetRawFieldThings("modItemID", id)
+		if loneObj ~= nil or (fcache and #fcache > 0) then
 			-- use modItemID as the field for 'require' since it returned results
 			field = "modItemID"
 			require = "field"
 		else
 			local idBase = math_floor(id)
 			-- if we're NOT searching for a plain itemID and found no results, we can revert to the plain itemID
-			if idBase ~= id and (not fcache or #fcache == 0) then
+			if idBase ~= id then
 				id = idBase
-				fcache = nil
 			end
+			fcache = nil
 		end
 	end
-	fcache = fcache or GetRawField(field, id)
-	count = fcache and #fcache or 0;
+	if not fcache and loneObj == nil then
+		fcache, loneObj = GetRawFieldThings(field, id)
+	end
+	count = loneObj ~= nil and 1 or (fcache and #fcache or 0);
 	if count == 0 then
 		-- app.PrintDebug("SFO:",field,id,require,"0~")
 		return allowMultiple and app.EmptyTable or nil
@@ -377,7 +402,7 @@ app.SearchForObject = function(field, id, require, allowMultiple)
 	require = (require == "key" and 2) or (require == "field" and 1) or 0;
 	-- quick escape for single cache results! hooray!
 	if count == 1 then
-		fcacheObj = fcache[1];
+		fcacheObj = loneObj ~= nil and loneObj or fcache[1];
 		if (require == 0) or
 			(require == 1 and fcacheObj[field] == id) or
 			(require == 2 and fcacheObj.key == field and fcacheObj[field] == id)
