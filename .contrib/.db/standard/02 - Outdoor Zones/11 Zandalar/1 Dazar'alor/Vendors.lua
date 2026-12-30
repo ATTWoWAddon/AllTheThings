@@ -18,6 +18,64 @@ maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 					i(49395),	-- Rigging Slicer
 				},
 			}),
+			n(276134, {	-- Ayan'wu <Botanist & Decor Specialist>
+				coord = { 42.2, 35.4, DAZARALOR },
+				races = HORDE_ONLY,
+				timeline = { ADDED_12_1_7 },
+				groups = {
+					i(286388, {	-- Flowering Zuldazar Palm (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 150 } },
+					}),
+					i(286381, {	-- Grasping Zuldazar Rootvine (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 150 } },
+					}),
+					i(269528, {	-- Growing Zuldazar Palm (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 150 } },
+					}),
+					i(286371, {	-- Loa-Blessed Fan Palm (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 150 } },
+					}),
+					i(269527, {	-- Mature Zuldazar Palm (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 150 } },
+					}),
+					i(286390, {	-- Palm of Pa'ku (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 150 } },
+					}),
+					i(286379, {	-- Spiraling Zuldazar Rootvine (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 150 } },
+					}),
+					i(286383, {	-- Zanchuli Wall Moss (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 150 } },
+					}),
+					i(286375, {	-- Zuldazar Ambush Vine (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 150 } },
+					}),
+					i(286377, {	-- Zuldazar Banner Ivy (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 50 } },
+					}),
+					i(286373, {	-- Zuldazar Bursting Blossom (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 50 } },
+					}),
+					i(286392, {	-- Zuldazar Crestbloom (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 150 } },
+					}),
+					i(286396, {	-- Zuldazar Groundbloom Assortment (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 25 } },
+					}),
+					i(269526, {	-- Zuldazar Palm Sprout (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 50 } },
+					}),
+					i(286367, {	-- Zuldazar Pitcher Plant (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 50 } },
+					}),
+					i(286394, {	-- Zuldazar Thorncrown Tree (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 150 } },
+					}),
+					i(286369, {	-- Zuldazar Trapper Plant (DECOR!)
+						cost = { { "c", WAR_RESOURCES, 50 } },
+					}),
+				},
+			}),
 			n(132153, {	-- "Black Eye" Zenru
 				coord = { 53.7, 85.9, DAZARALOR },
 				races = HORDE_ONLY,
