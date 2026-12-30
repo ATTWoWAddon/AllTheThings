@@ -453,6 +453,17 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						description = "Automatically given after the previous quest.",
 						sourceQuests = { 66415 },	-- The Only Way Past Is Through
 						coord = { 53.9, 41.3, THE_WAKING_SHORES },
+						groups = {
+							objective(1, {	-- 0/1 Hunting call investigated
+								provider = { "n", 188301 },	-- Guard Hakota
+								coord = { 53.8, 38.0, THE_WAKING_SHORES },
+							}),
+							objective(2, {	-- 0/1 Listen to the plan
+								provider = { "n", 188301 },	-- Guard Hakota
+								coord = { 53.8, 38.0, THE_WAKING_SHORES },
+							}),
+							-- (Wowhead's third one, Tutaqan spawned, is only used by the game itself)
+						},
 					}),
 					q(66444, {	-- While the Iron Is Hot
 						sourceQuests = { 66443 },	-- Calling the Hunting Party
