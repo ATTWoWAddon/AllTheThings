@@ -14,7 +14,7 @@ profession(BLACKSMITHING, {
 						name = "Annihilator",
 						recipeID = 16991,
 						requireSkill = 17041,
-						description = "Blizzard stated that Annihilator was an item that forced 1 member of the raid into a role that did not fit their design, so they've decided to not include Annihilator.",
+						description = [[~L.ANNIHILATOR_DESCRIPTION]],
 						timeline = { REMOVED_1_15_0 },
 					},
 					{

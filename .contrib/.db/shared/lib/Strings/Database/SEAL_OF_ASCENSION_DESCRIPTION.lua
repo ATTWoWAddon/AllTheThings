@@ -14,7 +14,7 @@ createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		-- TODO: cn = "",
+		cn = "你必须把该物品带在背包中，才能打开通往黑石塔上层的门。",
 		-- TODO: tw = "",
 	},
 });

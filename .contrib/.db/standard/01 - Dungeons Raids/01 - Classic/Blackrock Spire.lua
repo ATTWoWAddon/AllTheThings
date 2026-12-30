@@ -360,7 +360,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					}),
 					i(12144, {	-- Eggscilloscope
 						-- #if BEFORE 4.0.3
-						description = "You don't need to keep this, but it might be nice to have just in case someone doesn't quite grasp the 'don't touch the eggs' rule.",
+						description = [[~L.EGGSCILLOSCOPE_DESCRIPTION]],
 						-- #endif
 					}),
 				},
@@ -404,7 +404,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 							{ "i",  12530 },	-- Spire Spider Egg
 							{ "o", 175606 },	-- Spire Spider Egg
 						},
-						description = "Interacting with a spider egg may spawn baby spiders, beware!",
+						description = [[~L.SPIRE_SPIDER_EGG_DESCRIPTION]],
 					}),
 					i(12529),	-- Smolderweb Hatchling (PET!)
 				},
@@ -503,7 +503,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			q(5103, {	-- Hot Fiery Death
-				description = "At the bottom floor of Lower Blackrock Spire near the lava.",
+				description = [[~L.HOT_FIERY_DEATH_DESCRIPTION]],
 				provider = { "o", 176090 },	-- Human Remains
 				timeline = { REMOVED_4_0_3 },
 				requireSkill =
@@ -530,7 +530,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 							{ "i", 12263 },	-- Caged Worg Pup
 							{ "i", 12262 },	-- Empty Worg Pup Cage
 						},
-						description = "Can be pulled outside of the room without engaging the boss.",
+						description = [[~L.CAGED_WORG_PUP_DESCRIPTION]],
 						cr = 10221,	-- Bloodaxe Worg Pup
 					}),
 					i(12264),	-- Worg Pup (PET!)
@@ -588,7 +588,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			q(5126, {	-- Lorax's Tale
-				description = "Have an Unforged Rune Covered Breastplate in your bags to make his dialog available.",
+				description = [[~L.LORAXS_TALE_DESCRIPTION]],
 				qg = 10918,	-- Lorax
 				qi = 12806,	-- Unforged Rune Covered Breastplate
 				coord = { 63.8, 73.8, WINTERSPRING },
@@ -642,7 +642,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 			}),
 			q(4866, {	-- Mother's Milk
 				-- #if BEFORE 4.0.3
-				description = "You need to setup a coordinated group ONLY for this. If the healer or ANYONE removes the poison, you have to reset and try again.\n\nBefore the group starts, set your hearth to Stormwind or have a mage for a quick port to Stormwind after the group has gotten their bites.",
+				description = [[~L.MOTHERS_MILK_DESCRIPTION]],
 				-- #endif
 				qg = 9563,	-- Ragged John
 				coord = { 65.0, 23.6, BURNING_STEPPES },
@@ -682,7 +682,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 			}),
 			q(5047, {	-- Pip Quickwit, At Your Service!
 				-- #if BEFORE 4.0.3
-				description = "Kill The Beast in UBRS. Using Pip's Skinner and a 300 Skill Skinner, skin the boss and Pip Quickwit will appear. Everyone in the raid can pick up this quest at that time.",
+				description = [[~L.PIP_QUICKWIT_AT_YOUR_SERVICE_DESCRIPTION]],
 				-- #endif
 				qg = 10776,	-- Pip Quickwit
 				qi = 12710,	-- Glowing Hunk of the Beast's Flesh
@@ -708,7 +708,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 			}),
 			q(4742, {	-- Seal of Ascension (1/2)
 				-- #if BEFORE 4.0.3
-				description = "Pickup this quest by going up to the hidden ledge in LBRS and speaking to the Infiltrator.",
+				description = [[~L.SEAL_OF_ASCENSION_1_DESCRIPTION]],
 				-- #endif
 				qg = 10299,	-- Scarshield Infiltrator <Scarshield Legion>
 				timeline = { REMOVED_4_0_3 },
@@ -730,7 +730,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 			}),
 			q(4743, {	-- Seal of Ascension (2/2)
 				-- #if BEFORE 4.0.3
-				description = "Ask your party to come with you to Dustwallow Marsh. You will not be able to solo this quest.\n\nOnly one person can complete this quest per Emberstrife cooldown. Your party will need to kill Emberstrife to reset the cooldown. (Respawn is about 5 minutes.)",
+				description = [[~L.SEAL_OF_ASCENSION_2_DESCRIPTION]],
 				-- #endif
 				sourceQuest = 4742,	-- Seal of Ascension (1/2)
 				qg = 10299,	-- Scarshield Infiltrator <Scarshield Legion>
@@ -748,10 +748,10 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					}),
 					i(12339, {	-- Vaelan's Gift
 						i(12323, {	-- Unforged Seal of Ascension
-							description = "Use this once the dragon reaches 10-20% health.",
+							description = [[~L.UNFORGED_SEAL_OF_ASCENSION_DESCRIPTION]],
 						}),
 						i(12300, {	-- Orb of Draconic Energy
-							description = "Use this once the dragon reaches 10% health. Instruct your party NOT to kill Emberstrife.",
+							description = [[~L.ORB_OF_DRACONIC_ENERGY_DESCRIPTION]],
 						}),
 					}),
 					i(12344, {	-- Seal of Ascension
@@ -787,7 +787,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					i(15861),	-- Swiftfoot Treads
 					o(175385, {	-- Darkstone Tablet
 						-- #if BEFORE 4.0.3
-						description = "This is the white tablet leaning up against the wall in the Whelp Room.",
+						description = [[~L.DARKSTONE_TABLET_DESCRIPTION]],
 						-- #endif
 						groups = {
 							i(12358),	-- Darkstone Tablet
@@ -910,7 +910,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 			}),
 			q(5160, {	-- The Matron Protectorate
 				-- #if BEFORE 4.0.3
-				description = "Speak with Awbee in UBRS to accept this quest. Most tanks skip the two mobs near Awbee, so you should mention it to them.",
+				description = [[~L.THE_MATRON_PROTECTORATE_DESCRIPTION]],
 				-- #endif
 				qg = 10740,	-- Awbee
 				qi = 12923,	-- Awbee's Scale
@@ -1097,7 +1097,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 			}),
 			q(4903, {	-- Warlord's Command
 				-- #if BEFORE 4.0.3
-				description = "Talk to Warlord Goretooth and read through his full dialog for the item that starts the quest to be given to you.",
+				description = [[~L.WARLORDS_COMMAND_DESCRIPTION]],
 				-- #endif
 				qs = 12563,	-- Warlord Goretooth's Command
 				coord = { 5.8, 47.6, BADLANDS },
@@ -1120,7 +1120,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 							{ "i",  12562 },	-- Important Blackrock Documents
 							{ "o", 175785 },	-- Inconspicuous Documents
 						},
-						description = "On the ground next to Overlord Wyrmthalak.",
+						description = [[~L.IMPORTANT_BLACKROCK_DOCUMENTS_DESCRIPTION]],
 					}),
 					i(13961),	-- Halycon's Muzzle
 					i(13958),	-- Wyrmthalak's Shackles
@@ -1265,7 +1265,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				}),
 			}),
 			n(9257, {	-- Scarshield Warlock
-				description = "DO NOT KILL this mob if you are trying to get the Burning Felguard to spawn.",
+				description = [[~L.SCARSHIELD_WARLOCK_DESCRIPTION]],
 				groups = {
 					i(9214, {	-- Grimoire of Inferno
 						timeline = { REMOVED_4_0_1, ADDED_10_1_7 },	-- 07.09.2023 ATT DISCORD
@@ -1275,7 +1275,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 						-- #endif
 					}),
 					n(10263, {	-- Burning Felguard
-						description = "This mob is infinitely farmable if you don't kill all of the Scarshield Warlocks.",
+						description = [[~L.BURNING_FELGUARD_DESCRIPTION]],
 						groups = {
 							i(13181),	-- Demonskin Gloves
 							i(13182),	-- Phase Blade
@@ -1284,7 +1284,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			i(12533, {	-- Roughshod Pike
-				description = "This item can be found along the back wall as you cross the 2nd bridge to the sleeping orc encampment just after Warosh.",
+				description = [[~L.ROUGHSHOD_PIKE_DESCRIPTION]],
 				provider = { "o", 175886 },	-- Roughshod Pike
 			}),
 			n(RARES, {
@@ -1365,7 +1365,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				groups = {
 					i(12740, {	-- Fifth Mosh'aru Tablet
 						-- #if BEFORE 4.0.3
-						description = "Located directly behind the boss.",
+						description = [[~L.MOSHARU_TABLETS_DESCRIPTION]],
 						-- #endif
 						provider = { "o", 175949 },	-- Fifth Mosh'aru Tablet
 						timeline = { REMOVED_4_0_3 },
@@ -1396,7 +1396,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				groups = {
 					i(12741, {	-- Sixth Mosh'aru Tablet
 						-- #if BEFORE 4.0.3
-						description = "Located directly behind the boss.",
+						description = [[~L.MOSHARU_TABLETS_DESCRIPTION]],
 						-- #endif
 						provider = { "o", 175950 },	-- Sixth Mosh'aru Tablet
 						timeline = { REMOVED_4_0_3 },
@@ -1434,7 +1434,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				},
 			}),
 			applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, n_conditional(16080, {	-- Mor Grayhoof
-				description = "This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: The Beast's room. (Requires parkour inside LBRS to the ledge above the entrance portal to access the old UBRS areas)",
+				description = [[~L.MOR_GRAYHOOF_SUMMON_DESCRIPTION]],
 				-- #if BEFORE 6.0.2
 				cost = {
 					{ "i", 22049, 1 },	-- Brazier of Beckoning [Mor Grayhoof]
@@ -1496,7 +1496,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 			e(392, {	-- Urok Doomhowl
 				creatureID = 10584,	-- Urok Doomhowl
 				provider = { "o", 175621 },	-- Urok's Tribute Pile
-				description = "Summonable Boss. Loot a Roughshod Pike, found on the left wall after crossing the second bridge before heading to Highlord Omokk. Kill Highlord Omokk and loot his head. After killing Mother Smolderweb, head up and use the pike at the pile of skulls located at the corner of the square platform. This will summon waves of enemies and finally the boss.",
+				description = [[~L.UROK_DOOMHOWL_DESCRIPTION]],
 				cost = {
 					{ "i", 12533, 1 },	-- Roughshod Pike
 					{ "i", 12534, 1 },	-- Omokk's Head
@@ -1533,7 +1533,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 						timeline = { ADDED_7_3_0 },
 					}),
 					i(13247, {	-- Quartermaster Zigris' Footlocker
-						description = "Contains a random green item.",
+						description = [[~L.QUARTERMASTER_ZIGRIS_FOOTLOCKER_DESCRIPTION]],
 						timeline = { REMOVED_6_0_2 },	-- NOTE: Exact patch not known
 					}),
 				},
@@ -1549,7 +1549,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 			}),
 			e(395, {	-- Gizrul the Slavener
 				creatureID = 10268,	-- Gizrul the Slavener
-				description = "Summoned immediately after Halycon is defeated.",
+				description = [[~L.GIZRUL_THE_SLAVENER_DESCRIPTION]],
 				groups = {
 					i(13205),	-- Rhombeard Protector
 					i(151418, {	-- Raider Aspirant's Helm
@@ -1696,14 +1696,14 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 				}),
 				i(13371, {	-- Father Flame
 					-- #if BEFORE 6.0.2
-					description = "Opening this will spawn 8 waves of drake adds in the Leeroy Jenkins room along with Solakar Flamewreath.",
+					description = [[~L.FATHER_FLAME_DESCRIPTION]],
 					-- #endif
 					provider = { "o", 175245 },	-- Father Flame
 					timeline = { REMOVED_6_0_2 },
 				}),
 				n(10264, {	-- Solakar Flamewreath
 					-- #if BEFORE 6.0.2
-					description = "This is spawned by clicking on the Father Flame and killing 8 waves of drake adds in the Leeroy Jenkins room.",
+					description = [[~L.SOLAKAR_FLAMEWREATH_DESCRIPTION]],
 					-- #endif
 					timeline = { REMOVED_6_0_2 },
 					groups = {
@@ -1751,7 +1751,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 						}),
 						i(12848, {	-- Unforged Rune Covered Breastplate
 							-- #if BEFORE 4.0.3
-							description = "Found on the rack behind Anvilcrack in Upper Blackrock Spire.",
+							description = [[~L.UNFORGED_RUNE_COVERED_BREASTPLATE_DESCRIPTION]],
 							-- #endif
 							provider = { "o", 175970 },	-- Unforged Runic Breastplate
 							timeline = { REMOVED_4_0_3 },
@@ -1901,7 +1901,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 						-- #endif
 						prof(SKINNING, {
 							-- #if BEFORE TBC
-							description = "You must have 315 Skinning skill. This can only be accomplished with the Zulian Slicer or Pip's Skinner.",
+							description = [[~L.SKINNING_THE_BEAST_DESCRIPTION]],
 							cost = {
 								{ "i", 12709, 1 },	-- Pip's Skinner
 								{ "i", 19901, 1 },	-- Zulian Slicer
@@ -1916,7 +1916,7 @@ BLACKROCK_SPIRE_INSTANCE = inst(229, {	-- Blackrock Spire
 					},
 				}),
 				applyclassicphase(PHASE_FIVE_TIER_ZERO_POINT_FIVE_SETS, n_conditional(16042, {	-- Lord Valthalak
-					description = "This boss can be summoned using the Brazier of Beckoning or the Brazier of Invocation, which can summon any of the spirits.\nSummon Location: War Master Voone's room.",
+					description = [[~L.LORD_VALTHALAK_SUMMON_DESCRIPTION]],
 					-- #if BEFORE 6.0.2
 					cost = {
 						{ "i", 22056, 1 },	-- Brazier of Beckoning [Lord Valthalak]

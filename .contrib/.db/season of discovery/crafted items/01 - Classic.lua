@@ -183,7 +183,7 @@ root(ROOTS.Craftables, {
 					description = "These items can only be crafted by Master Axesmith specialized Weaponsmiths.",
 					groups = {
 						i(12798, {	-- Annihilator
-							description = "Blizzard stated that Annihilator was an item that forced 1 member of the raid into a role that did not fit their design, so they've decided to not include Annihilator.",
+							description = [[~L.ANNIHILATOR_DESCRIPTION]],
 							timeline = { REMOVED_1_15_0 },
 						}),
 						i(12784),	-- Arcanite Reaper
