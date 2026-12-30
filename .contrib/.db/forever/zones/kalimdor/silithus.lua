@@ -657,7 +657,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				coord = { 52.0, 38.2, MAP.SILITHUS },
 				minReputation = { FACTION_CENARION_CIRCLE, FRIENDLY },
 				lvl = 54,
-				-- TODO: can be accepted, but players on Wowhead say the Twilight Cultist set and Abyssal Crests don't drop in Forever
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Offered, but can't be completed until the Twilight Cultist set and Abyssal Crests drop
 				groups = {
 					objective(1, {	-- 0/1 Large Brilliant Shard
 						cost = {{ "i", 14344, 1 }},	-- Large Brilliant Shard
