@@ -2028,7 +2028,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							i(25869),	-- Recipe: Transmute Earthstorm Diamond (RECIPE!)
 							-- #if ANYCLASSIC
 							applyclassicphase(TBC_PHASE_FOUR, i(185690, {	-- Reservoir Key
-								timeline = { REMOVED_4_2_0 },
+								timeline = { ADDED_2_5_4, REMOVED_4_2_0 },
 							})),
 							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35342)),	-- Satin Robe
