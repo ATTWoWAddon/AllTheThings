@@ -669,6 +669,7 @@ root(ROOTS.Housing, {
 			i(282077, { timeline = { ADDED_12_1_5 } }),	-- Spooky Scarecrow (DECOR!)
 			i(288005, { timeline = { ADDED_12_1_7 } }),	-- Stitched Winter Veil Stocking (DECOR!)
 			i(287997, { timeline = { ADDED_12_1_7 } }),	-- Strand of Winter Veil Lights (DECOR!)
+			i(287093, { timeline = { ADDED_12_1_7 } }),	-- The Ornament of Midnight (DECOR!)
 			i(248101),	-- Traditional Brewfest Stein (DECOR!)
 			i(282083, { timeline = { ADDED_12_1_5 } }),	-- Unlit Smiling Jack-o'-Lantern (DECOR!)
 		},
