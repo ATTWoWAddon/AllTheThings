@@ -23,6 +23,93 @@ local SELECT_OBSIDIAN_SEARED_PLANS = { "select", "itemID",
 	194483,	-- Plans: Obsidian Seared Slicer (RECIPE!)
 };
 
+-- The weekly and daily quests of the Obsidian Citadel give a random piece of the Dragon Isles zone rewards.
+-- These are the pieces seen from them, the other weapons and trinkets of Zone Rewards.lua are left out until reported.
+-- Use this selector in the sym of each quest which gives them.
+local SELECT_CITADEL_ZONE_REWARDS = { "select", "itemID",
+	-- Cloth
+	191989,	-- Cobalt Watcher's Cord
+	191987,	-- Cobalt Watcher's Cowl
+	191990,	-- Cobalt Watcher's Cuffs
+	191986,	-- Cobalt Watcher's Handwraps
+	191988,	-- Cobalt Watcher's Leggings
+	191984,	-- Cobalt Watcher's Sandals
+	192015,	-- Cobalt Watcher's Shoulderpads
+	191983,	-- Cobalt Watcher's Vestment
+	-- Leather
+	191996,	-- Ottuk Hide Bindings
+	191994,	-- Ottuk Hide Breeches
+	192014,	-- Ottuk Hide Epaulets
+	191992,	-- Ottuk Hide Grips
+	191993,	-- Ottuk Hide Helm
+	191995,	-- Ottuk Hide Sash
+	192013,	-- Ottuk Hide Vest
+	191991,	-- Ottuk Hide Waders
+	-- Mail
+	192037,	-- Ohn'ahran Falconer's Belt
+	192004,	-- Ohn'ahran Falconer's Bracers
+	191997,	-- Ohn'ahran Falconer's Chainmail
+	192003,	-- Ohn'ahran Falconer's Cinch
+	192000,	-- Ohn'ahran Falconer's Coif
+	192001,	-- Ohn'ahran Falconer's Greaves
+	191999,	-- Ohn'ahran Falconer's Grips
+	192002,	-- Ohn'ahran Falconer's Shoulderguards
+	191998,	-- Ohn'ahran Falconer's Striders
+	-- Plate
+	192012,	-- Wyrmforged Armplates
+	192006,	-- Wyrmforged Breastplate
+	192008,	-- Wyrmforged Gauntlets
+	192011,	-- Wyrmforged Girdle
+	192005,	-- Wyrmforged Helm
+	192009,	-- Wyrmforged Legguards
+	192010,	-- Wyrmforged Mantle
+	192007,	-- Wyrmforged Sabatons
+	-- Trinkets
+	198407,	-- Azure Arcanic Amplifier
+	193477,	-- Battle-Scarred Scale
+	198489,	-- Dreamscape Prism
+	198451,	-- Lifeflame Ampoule
+	-- Weapons
+	197953,	-- Ancient Protector's Broadsword
+	197926,	-- Billowing Magmathrower's Cudgel
+	197923,	-- Bloodcharger's Skewer
+	192019,	-- Calibrated Hand Cannon
+	197922,	-- Cavalry's Charging Lance
+	192020,	-- Ceremonial Ohn'ir Dagger
+	197932,	-- Chipped Reef Hacker
+	197944,	-- Deepsea Hunter's Crossbow
+	192030,	-- Dexterous War Pole
+	197927,	-- Djaradin Bludgeoning Hammer
+	192024,	-- Dragonflayer's Seething Shortsword
+	192016,	-- Drakescale Heater Shield
+	197943,	-- Elder's Bioluminous Quarterstaff
+	197956,	-- Empowered Shortsword of Insight
+	197945,	-- Gnarled Thorn Bow
+	197940,	-- Hefty Iskaaran Anchor
+	197937,	-- Intricate Scaling Knife
+	197941,	-- Iskaaran Mystic's Tideshear
+	192023,	-- Lava-Forged Decapitator
+	192034,	-- Marauder's Singing Blade
+	192033,	-- Maruuk Battle Standard
+	192028,	-- Metalshaper's Obsidian Mace
+	197947,	-- Molten Pugilist's Fist
+	192031,	-- Nokhud Impaling Halberd
+	192018,	-- Piercing Shikaar Thrust
+	192021,	-- Qalashi Crustshaper's Greatmace
+	197939,	-- Razortooth Harpoon
+	197935,	-- Seafarer's Hatchet
+	192032,	-- Searing Wyvern Brand
+	197948,	-- Stone Sentinel's Greatsword
+	197955,	-- Sword of the Eternal Guard
+	192017,	-- Thrumming Celestial Arrangement
+	197957,	-- Timeless Watcher's Saber
+	197942,	-- Tuskarr Navigator's Staff
+	197938,	-- Uktulut Whaling Spear
+	197931,	-- Waking Shores Cleaver
+	192025,	-- World Breaker's Maul
+	197924,	-- Wyrm Poacher's Emberblade
+};
+
 maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 	timeline = { ADDED_10_0_2_LAUNCH },
 	groups = {
@@ -200,6 +287,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 191193,	-- Exadria
 					coord = { 27.6, 56.3, THE_WAKING_SHORES },
 					isWeekly = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/100% Burning Ascent djaradin disrupted
 							providers = {
@@ -224,6 +312,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 191014,	-- Becca Black
 					coord = { 26.5, 62.5, THE_WAKING_SHORES },
 					isDaily = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/1 Obsidian Crafting Fork
 							provider = { "i", 193627 },	-- Obsidian Crafting Fork
@@ -250,6 +339,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 191014,	-- Becca Black
 					coord = { 26.4, 62.3, THE_WAKING_SHORES },
 					isWeekly = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/1 Dragonforged Poker
 							provider = { "i", 197946 },	-- Dragonforged Poker
@@ -283,6 +373,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 190899,	-- Talonstalker Kavia
 					coord = { 26.6, 62.5, THE_WAKING_SHORES },
 					isDaily = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/15 Worldbreaker Weapons
 							providers = {
@@ -316,6 +407,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 191193,	-- Exadria
 					coord = { 27.6, 56.3, THE_WAKING_SHORES },
 					isWeekly = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/1 Baskilan Report
 							provider = { "i", 194546 },	-- Baskilan Report
@@ -333,6 +425,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 191193,	-- Exadria
 					coord = { 27.6, 56.3, THE_WAKING_SHORES },
 					isWeekly = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/1 Myridian Report
 							provider = { "i", 194707 },	-- Myridian Report
@@ -350,6 +443,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 190899,	-- Talonstalker Kavia
 					coord = { 26.6, 62.4, THE_WAKING_SHORES },
 					isWeekly = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/10 Blacktalon tested
 							providers = {
@@ -416,6 +510,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 191193,	-- Exadria
 					coord = { 27.6, 56.3, THE_WAKING_SHORES },
 					isWeekly = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/2 Rare Enemies slain
 							providers = {
@@ -439,6 +534,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 191193,	-- Exadria
 					coord = { 27.6, 56.3, THE_WAKING_SHORES },
 					isWeekly = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/8 Threatened Whelps rescued
 							provider = { "i", 194519 },	-- Osoria's Assistance
@@ -458,6 +554,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 191193,	-- Exadria
 					coord = { 27.6, 56.3, THE_WAKING_SHORES },
 					isWeekly = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/8 Fallen Defender's Ring
 							providers = {
@@ -524,6 +621,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 190899,	-- Talonstalker Kavia
 					coord = { 26.6, 62.4, THE_WAKING_SHORES },
 					isWeekly = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/12 Banners planted in Djaradin Corpses
 							provider = { "i", 193915 },	-- Flag of the Black Dragonflight
@@ -576,6 +674,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 190899,	-- Talonstalker Kavia
 					coord = { 26.6, 62.4, THE_WAKING_SHORES },
 					isWeekly = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/2 Rare enemies slain
 							providers = {
@@ -599,6 +698,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 190899,	-- Talonstalker Kavia
 					coord = { 26.6, 62.4, THE_WAKING_SHORES },
 					isWeekly = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/1 Stonewrecker Tokara slain
 							provider = { "n", 193442 },	-- Stonewrecker Tokara
@@ -615,6 +715,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					qg = 188179,	-- Stoker Volrax
 					coord = { 24.8, 60.3, THE_WAKING_SHORES },
 					isWeekly = true,
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/10 Dragonclaw Punch
 							provider = { "i", 191686 },	-- Dragonclaw Punch
@@ -669,6 +770,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					coord = { 27.6, 56.7, THE_WAKING_SHORES },
 					isWeekly = true,
 					qi = 194743,	-- Gulchak's Pointer (PQI!)
+					sym = { SELECT_CITADEL_ZONE_REWARDS },
 					groups = {
 						objective(1, {	-- 0/12 Lava-Charred Flesh
 							provider = { "i", 194744 },	-- Lava-Charred Flesh
