@@ -1467,6 +1467,10 @@ localize(L.HEADER_NAMES, {
 	[-728] = "Die Urahnen der Horde",
 	[-825] = "Händlerin aus Undermine",
 	[-840] = "PvP-Saisonreise",
+	[-845] = "Qual der Sayaad",
+	[-846] = "Rat der Dornen",
+	[-847] = "Sylvestris und Sturmgeist",
+	[-848] = "Zeitverlorenes Bataillon",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-36] = "Es muss möglicherweise ein bestimmter Feiertag aktiv sein, um hier genannte Dinge abschließen zu können.",

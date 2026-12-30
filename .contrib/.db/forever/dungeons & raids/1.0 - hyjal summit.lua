@@ -1,6 +1,58 @@
 -----------------------------------------------------
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
+-- Fights with several bosses: the client only knows the names of the bosses, so the name of the fight is a header.
+local COUNCIL_OF_THORNS = createHeader({
+	readable = "Council of Thorns",
+	npcfill = true,
+	icon = 136104,
+	text = {
+		en = "Council of Thorns",
+		de = "Rat der Dornen",
+		es = "Consejo de las Espinas",
+		mx = "Consejo de Espinas",
+		fr = "Conseil des Épines",
+		ko = "가시 의회",
+		pt = "Concílio dos Espinhos",
+		ru = "Совет Шипов",
+		cn = "荆棘议会",
+		tw = "荊棘議會",
+	},
+});
+local SYLVESTRIS_AND_STORMWRAITH = createHeader({
+	readable = "Sylvestris and Stormwraith",
+	npcfill = true,
+	icon = 136018,
+	text = {
+		en = "Sylvestris and Stormwraith",
+		de = "Sylvestris und Sturmgeist",
+		es = "Sylvestris y Tormentánima",
+		mx = "Sylvestris y Tempestánima",
+		fr = "Sylvestris et Voltombre",
+		ko = "실베스트리스와 폭풍망령",
+		pt = "Sylvestris e Aparição da Tempestade",
+		ru = "Сильвестра и Гиблошторм",
+		cn = "希尔维斯翠丝与风暴怨灵",
+		tw = "席兒維絲翠與暴風怨靈",
+	},
+});
+local TIME_LOST_BATTALION = createHeader({
+	readable = "Time-Lost Battalion",
+	npcfill = true,
+	icon = 134376,
+	text = {
+		en = "Time-Lost Battalion",
+		de = "Zeitverlorenes Bataillon",
+		es = "Batallón Tiempo Perdido",
+		mx = "Batallón Perdido en el Tiempo",
+		fr = "Bataillon perdu dans le temps",
+		ko = "잃어버린 시간의 대대",
+		pt = "Batalhão Perdido no Tempo",
+		ru = "Затерянный во времени батальон",
+		cn = "迷时军团",
+		tw = "時光流逝軍團",
+	},
+});
 instanceroot(2981, {	-- Hyjal Summit
 	--lore = "",
 	icon = 409547,
@@ -88,10 +140,12 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278226),	-- Wand of Forgotten Wails
 			},
 		}),
-		e(3339, {	-- Time-Lost Battalion
+		n(TIME_LOST_BATTALION, {
 			crs = {
+				261790,	-- Astraea <Spritewing Matriarch>
+				250080,	-- Basaltus <The Colossus>
 				263564,	-- Time-Lost Battalion Controller
-				250081,	-- Vaelorian
+				250081,	-- Vaelorian <The Sightless>
 			},
 			groups = {
 				i(278498),	-- Astraea's Promise
@@ -115,8 +169,11 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278260),	-- Wraithfang Knives
 			},
 		}),
-		e(3340, {	-- Sylvestris and Stormwraith
-			creatureID = 257638,	-- Sylvestris Dusksong
+		n(SYLVESTRIS_AND_STORMWRAITH, {
+			crs = {
+				250071,	-- Stormwraith
+				257638,	-- Sylvestris Dusksong
+			},
 			groups = {
 				i(278296),	-- Aerieguard Breastplate
 				i(278272),	-- Belt of Restorative Gales
@@ -268,15 +325,14 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(278453),	-- Whisperchain Amulet
 			},
 		}),
-		e(3347, {	-- Council of Thorns
+		n(COUNCIL_OF_THORNS, {
 			crs = {
-				250080,	-- Basaltus
-				250082,	-- Elder Sendariel
+				250082,	-- Elder Sendariel <Druid of Thorns>
 				250083,	-- Lady Starsong <Augur of Thorns>
-				250084,	-- Baelin Ashleaf
+				250084,	-- Baelin Ashleaf <Naturalist of Thorns>
 				250085,	-- Mave Whisperwind <Priestess of Thorns>
-				263142,	-- Baelin Ashleaf
-				263143,	-- Baelin Ashleaf
+				263142,	-- Baelin Ashleaf <Naturalist of Thorns>
+				263143,	-- Baelin Ashleaf <Naturalist of Thorns>
 			},
 			groups = {
 				i(278409),	-- Ashleaf Treads
@@ -299,8 +355,7 @@ instanceroot(2981, {	-- Hyjal Summit
 				i(279490),	-- Vanguard Greathelm
 			},
 		}),
-		e(3348, {	-- Nythus the Dreambound
-			creatureID = 250078,
+		n(250078, {	-- Nythus the Dreambound
 			provider = { "o", 673725 },	-- Dreambound Cache
 			groups = {
 				i(278395),	-- Band of the Bound Wyrm

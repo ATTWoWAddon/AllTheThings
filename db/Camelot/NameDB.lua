@@ -64,8 +64,8 @@ _.HeaderConstants = {
 	ZONE_DROPS = -63,
 }
 _.HeaderData = {
+	FILLNPCS = {[-848]=1,[-847]=1,[-846]=1,[-845]=1,[-698]=1,[-63]=1,[-47]=1,[-27]=1,[-22]=1,[-19]=1},
 	IGNOREINMINILIST = {[-732]=1},
-	FILLNPCS = {[-698]=1,[-63]=1,[-47]=1,[-27]=1,[-22]=1,[-19]=1},
 }
 localize(L.HEADER_NAMES, {
 	[-12] = ACHIEVEMENTS,
@@ -178,6 +178,10 @@ localize(L.HEADER_NAMES, {
 	[-838] = "Discolored Potions",
 	[-839] = "Trainer Recipes",
 	[-840] = "PvP Season Journey",
+	[-845] = "Torment of the Sayaad",
+	[-846] = "Council of Thorns",
+	[-847] = "Sylvestris and Stormwraith",
+	[-848] = "Time-Lost Battalion",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-25] = "Warlocks can teach their demons new tricks. Some of the higher level grimoires can only be purchased from the Demon Trainer in your faction's capital cities.",
@@ -329,6 +333,10 @@ localize(L.HEADER_ICONS, {
 	[-837] = 136240,
 	[-838] = 136240,
 	[-839] = 136240,
+	[-845] = 136220,
+	[-846] = 136104,
+	[-847] = 136018,
+	[-848] = 134376,
 })
 localize(L.HEADER_EVENTS, {
 	[-37] = 1,

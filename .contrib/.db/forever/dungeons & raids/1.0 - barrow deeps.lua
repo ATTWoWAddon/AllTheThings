@@ -1,6 +1,24 @@
 -----------------------------------------------------
 --  D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
+-- Fights with several bosses: the client only knows the names of the bosses, so the name of the fight is a header.
+local TORMENT_OF_THE_SAYAAD = createHeader({
+	readable = "Torment of the Sayaad",
+	npcfill = true,
+	icon = 136220,
+	text = {
+		en = "Torment of the Sayaad",
+		de = "Qual der Sayaad",
+		es = "Tormento de los sayaad",
+		mx = "Tormento del sayaad",
+		fr = "Tourment des Sayaads",
+		ko = "세이야드의 고통",
+		pt = "Tormento dos Sayaad",
+		ru = "Мучения сайаадов",
+		cn = "萨亚德的折磨",
+		tw = "薩亞德的苦痛",
+	},
+});
 instanceroot(78790, {	-- Barrow Deeps
 	--lore = "",
 	icon = 409547,
@@ -90,55 +108,77 @@ instanceroot(78790, {	-- Barrow Deeps
 			i(278616),	-- Winterhide Cinch
 		}),
 		n(259911, {	-- Del'lynar Songwood
-			i(278940),	-- Circlet of Preserved Moments
+			provider = { "o", 665113 },	-- Del'lynar's Effects
+			groups = {
+				i(278943),	-- Bracers of Elsewhere
+				i(278940),	-- Circlet of Preserved Moments
+				i(278937),	-- Flickerstep Treads
+				i(278971),	-- Gloves of Distant Self
+				i(278975),	-- Inverted Stopwatch
+				i(279499),	-- Paradox Band
+				i(278671),	-- Parallax
+				i(278665),	-- Riftbite
+				i(278941),	-- Songwood Grasps
+				i(278945),	-- The Uncertain Circle
+			},
 		}),
-		o(665113, {	-- Del'lynar's Effects
-			i(278943),	-- Bracers of Elsewhere
-			i(278937),	-- Flickerstep Treads
-			i(278971),	-- Gloves of Distant Self
-			i(278975),	-- Inverted Stopwatch
-			i(279499),	-- Paradox Band
-			i(278671),	-- Parallax
-			i(278665),	-- Riftbite
-			i(278941),	-- Songwood Grasps
-			i(278945),	-- The Uncertain Circle
+		n(TORMENT_OF_THE_SAYAAD, {
+			n(259905, {	-- Ravus
+				i(279036),	-- Corrupted Gloves of the Harbinger
+				i(279035),	-- Corrupted Gloves of the Sentinel
+				i(279034),	-- Corrupted Gloves of the Warden
+			}),
+			n(259906, {	-- Darlissa
+				i(278964),	-- Darlissa's Embrace
+				i(278670),	-- Edge of Obsession
+				i(278966),	-- Footpads of Secret Trysts
+				i(278969),	-- Idol of Primal Attraction
+				i(278967),	-- Kilt of Eternal Devotion
+				i(279498),	-- Locket of Forbidden Love
+				i(278965),	-- Lover's Guile
+				i(278968),	-- Mantle of Desire
+				i(278556),	-- Sayaadstep Sandals
+				i(278916),	-- Waistguard of Hidden Splendor
+			}),
 		}),
-		n(259905, {	-- Ravus
-			i(279036),	-- Corrupted Gloves of the Harbinger
-			i(279035),	-- Corrupted Gloves of the Sentinel
-			i(279034),	-- Corrupted Gloves of the Warden
-		}),
-		n(259906, {	-- Darlissa
-			i(278964),	-- Darlissa's Embrace
-			i(278670),	-- Edge of Obsession
-			i(278966),	-- Footpads of Secret Trysts
-			i(278969),	-- Idol of Primal Attraction
-			i(278967),	-- Kilt of Eternal Devotion
-			i(279498),	-- Locket of Forbidden Love
-			i(278965),	-- Lover's Guile
-			i(278968),	-- Mantle of Desire
-			i(278556),	-- Sayaadstep Sandals
-			i(278916),	-- Waistguard of Hidden Splendor
+		n(259912, {	-- Sonya Darkhallow <The Iron Raven>
+			provider = { "o", 651023 },	-- Cache of the Warden
+			groups = {
+				i(278978),	-- Bracers of Unending Watch
+				i(278957),	-- Buriza-Do Kyanon
+				i(279039),	-- Corrupted Leggings of the Harbinger
+				i(279038),	-- Corrupted Leggings of the Sentinel
+				i(279037),	-- Corrupted Leggings of the Warden
+				i(278976),	-- Footpads of Final Judgment
+				i(278980),	-- Hunter's Trophy
+				i(278977),	-- Nightwarden Bindings
+				i(278981),	-- Signet of Darkhallow
+				i(269027),	-- Sonya's Darkened Glaive
+				i(279503),	-- Talons of the Iron Raven
+				i(278944),	-- Waistguard of the Inexorable
+				i(278979),	-- Warden's Resolve
+			},
 		}),
 		n(259913, {	-- Umbrinoth
+			i(278685),	-- Armplates of Dominion
 			i(278951),	-- Darklash Girdle
+			i(278946),	-- Deepburn Mantle
 			i(278986),	-- Defiance Waistcord
+			i(278608),	-- Demonhide Harness
+			i(278678),	-- Drazhuul, Harvester of Empires
 			i(278926),	-- Fallen World Girdle
+			i(278985),	-- Felbrand
+			i(278923),	-- Grips of Tortured Worlds
+			i(278922),	-- Legion Commander Mantle
 			i(278988),	-- Legionmaster's Handgrips
 			i(278970),	-- Legwraps of Gathering Flame
+			i(278924),	-- Mooncrusher Handguards
+			i(278915),	-- Pauldrons of Shattered Summits
+			i(278613),	-- Pit Lord Pauldrons
+			i(278925),	-- Skullforged Pauldrons
+			i(278913),	-- Umbrinoth's Heart
 			i(278973),	-- Warhide Vest
-		}),
-		o(651023, {	-- Cache of the Warden
-			i(278957),	-- Buriza-Do Kyanon
-			i(279039),	-- Corrupted Leggings of the Harbinger
-			i(279038),	-- Corrupted Leggings of the Sentinel
-			i(279037),	-- Corrupted Leggings of the Warden
-			i(278976),	-- Footpads of Final Judgment
-			i(278980),	-- Hunter's Trophy
-			i(278977),	-- Nightwarden Bindings
-			i(278981),	-- Signet of Darkhallow
-			i(269027),	-- Sonya's Darkened Glaive
-			i(278979),	-- Warden's Resolve
+			i(278989),	-- Worldbreaker Belt
 		}),
 		n(ZONE_DROPS, {
 			i(278991, {	-- Ancient Verdict

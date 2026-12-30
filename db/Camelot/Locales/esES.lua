@@ -1524,6 +1524,10 @@ localize(L.HEADER_NAMES, {
 	[-824] = "Divisas",
 	[-825] = "Comerciante de Minahonda",
 	[-840] = "Viaje de temporada de JcJ",
+	[-845] = "Tormento de los sayaad",
+	[-846] = "Consejo de las Espinas",
+	[-847] = "Sylvestris y Tormentánima",
+	[-848] = "Batallón Tiempo Perdido",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-25] = "Los brujos pueden enseñar nuevos trucos a sus demonios. Algunos grimorios de nivel superior solo se pueden comprar al Instructor de Demonios en las capitales de tu facción.",

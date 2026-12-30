@@ -405,6 +405,10 @@ localize(L.HEADER_NAMES, {
 	[-810] = "Cajones arrebatados",
 	[-824] = "Monedas",
 	[-840] = "Travesía de temporada de JcJ",
+	[-845] = "Tormento del sayaad",
+	[-846] = "Consejo de Espinas",
+	[-847] = "Sylvestris y Tempestánima",
+	[-848] = "Batallón Perdido en el Tiempo",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-44] = "Esta sección solo mostrará las profesiones de tu personaje actual fuera del modo Cuenta y Debug.",
