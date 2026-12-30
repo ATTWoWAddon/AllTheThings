@@ -112,9 +112,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 5 --
 					q(71210, {	-- To Dragonbane Keep!
-						description = "Spawns Anywhere on Dragon Isles.",
-						provider = { "n", 197478 },	-- Herald Flaps
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
+						coord = { 45.4, 55.2, VALDRAKKEN },
+						maps = { THE_WAKING_SHORES },
 					}),
 					q(72671, {	-- Renown Supplies
 						provider = { "n", 193015 },	-- Unatos
@@ -153,9 +153,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 7 --
 					q(71227, {	-- Aerial Challenges
-						description = "Spawns Anywhere on Dragon Isles.",
-						provider = { "n", 197478 },	-- Herald Flaps
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
+						coord = { 45.4, 55.2, VALDRAKKEN },
+						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS },
 					}),
 					q(72673, {	-- Renown Supplies
 						provider = { "n", 193015 },	-- Unatos
@@ -240,9 +240,8 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 12 --
 					q(68794, {	-- Ally of Dragons
-						description = "Spawns Anywhere on Dragon Isles.",
-						provider = { "n", 197478 },	-- Herald Flaps
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
+						coord = { 45.4, 55.2, VALDRAKKEN },
 					}),
 					header(HEADERS.Quest, 67074, {	-- The Gift of Silver
 						icon = 134319,
@@ -859,9 +858,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 19 --
 					q(66620, {	-- Emerald Summons
-						description = "Spawns Anywhere on Dragon Isles.",
-						provider = { "n", 197478 },	-- Herald Flaps
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
+						coord = { 45.4, 55.2, VALDRAKKEN },
+						maps = { OHNAHRAN_PLAINS },
 					}),
 					q(66178, {	-- A Day in the Groves
 						sourceQuests = { 66620 },	-- Emerald Summons

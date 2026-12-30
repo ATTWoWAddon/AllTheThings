@@ -124,8 +124,11 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 							{ "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
 							{ "n", 214121 },	-- Herald Flaps <Valdrakken Messenger>
 						},
-						coord = { 13.0, 58.5, VALDRAKKEN },
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, ZARALEK_CAVERN },
+						coords = {
+							{ 45.4, 55.2, VALDRAKKEN },
+							{ 13.0, 58.5, VALDRAKKEN },
+						},
+						maps = { THE_WAKING_SHORES },
 						groups = { spell(419215) },	-- Unlock the Whelp Daycare
 					}),
 					q(72665, {	-- Whelptender's Wisdom
