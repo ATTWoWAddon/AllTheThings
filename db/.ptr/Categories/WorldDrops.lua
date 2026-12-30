@@ -3554,6 +3554,7 @@ i(5524,{description="Drops commonly from humanoid- and beast sea creatures like 
 i(5500),
 i(5498),
 i(5504)}}),
+i(5082,{crs={2972,2973,2974,3058,3234,3236},maps={7,10,199}}),
 i(5470,{coords=1990437005530,cr=3240,description="Drops from lizards in previously lower intermediate level vanilla zones like Stormsnouts in The Barrens."}),
 i(12202,{coords={500383003220,500595002900},crs={682,1085},description="Drops from tigers in previously higher intermediate to highlevel vanilla zones like tigers in Stranglethorn Vale."}),
 i(3712,{coords={700615000830,700625003380},cr=4397,description="Drops from turtles in previously higher intermediate to highlevel vanilla zones like Mudrock turtles in Dustwallow Marsh."}),

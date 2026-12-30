@@ -1375,7 +1375,7 @@ r(25704,{itemID=21099,requireSkill=185,skillID=2548})}}),
 n(4232,{coords=890602006260,r=2,sym={{"select","itemID",926,2025,2523,2029,2522,927,2530,2531,853,12249,1196}},g={
 s(4373,12249,{f=22,isLimited=1,lvl=12})}}),
 n(52637,{awp=40003,coords=890500003280,r=2}),
-n(6735,{coords=890625003280,r=2}),
+n(6735,{coords=890625003280,r=2,sym={{"select","itemID",1179}}}),
 n(4231,{coords=890610006360,r=2,sym={{"select","itemID",1194,2025,2479,1198,2029,2130,2492,851,2139,2024,1197,2488,2030,2134,2028,853,2207,2491,2480,852,2208,854,2026,2027,2131,2132,2494,1196,2490,2495,2493}}}),
 n(3561,{coords=890388003540,r=2,sym={{"select","itemID",4565}}}),
 n(4173,{coords=890596006760,r=2,sym={{"select","itemID",3027,3026}},g={
@@ -2166,11 +2166,7 @@ r(3276,{learnedAt=80,requireSkill=197,rwp=80001,u=2}),
 r(3278,{learnedAt=150,requireSkill=197,rwp=80001,u=2}),
 r(3275,{learnedAt=40,requireSkill=197,rwp=80001,skillID=2540,u=2}),
 r(7928,{learnedAt=180,requireSkill=197,rwp=80001,u=2}),
-r(3277,{learnedAt=115,requireSkill=197,rwp=80001,u=2}),
-r(45545,{learnedAt=390,requireSkill=197}),
-r(45546,{learnedAt=425,requireSkill=197}),
-r(27033,{learnedAt=350,requireSkill=197}),
-r(27032,{learnedAt=330,requireSkill=197})}})}),
+r(3277,{learnedAt=115,requireSkill=197,rwp=80001,u=2})}})}),
 prof(356,{
 n(3332,{coords=850666004160,r=1,g={
 r(88868,{awp=40003,collectible=false,rank=7,requireSkill=356,rwp=80001,u=2}),
@@ -2809,6 +2805,24 @@ r(8618,{collectible=false,rank=3,requireSkill=393,rwp=80001,u=2}),
 r(10768,{collectible=false,rank=4,requireSkill=393,rwp=80001,u=2}),
 r(265855,{awp=80001,requireSkill=393,skillID=2564})}})}),
 prof(197,{
+n(133109,{awp=70305,coords=850382008660,r=1,g={
+r(88893,{learnedAt=30,requireSkill=197,skillID=2537}),
+r(74556,{learnedAt=475,requireSkill=197}),
+r(74558,{learnedAt=30,requireSkill=197,skillID=2537}),
+r(45545,{learnedAt=390,requireSkill=197}),
+r(74557,{learnedAt=500,requireSkill=197}),
+r(45546,{learnedAt=425,requireSkill=197}),
+r(3276,{learnedAt=80,requireSkill=197}),
+r(10841,{learnedAt=260,requireSkill=197}),
+r(27033,{learnedAt=350,requireSkill=197}),
+r(18630,{learnedAt=300,requireSkill=197}),
+r(7929,{learnedAt=210,requireSkill=197}),
+r(3278,{learnedAt=150,requireSkill=197}),
+r(10840,{learnedAt=240,requireSkill=197}),
+r(27032,{learnedAt=330,requireSkill=197}),
+r(18629,{learnedAt=290,requireSkill=197}),
+r(7928,{learnedAt=180,requireSkill=197}),
+r(3277,{learnedAt=115,requireSkill=197})}}),
 n(3363,{coords=850606005900,r=1,g={
 r(75156,{awp=40003,collectible=false,rank=7,requireSkill=197,rwp=80001,u=2}),
 r(264622,{awp=80001,requireSkill=197}),
@@ -3137,8 +3151,9 @@ q(32669,{awp=50200,DisablePartySync=1,isBreadcrumb=1,lc={1,"spellID",33388,"spel
 q(32667,{awp=50200,DisablePartySync=1,isBreadcrumb=1,lc={1,"spellID",33388,"spellID",33391,"spellID",34090,"spellID",34091,"spellID",90265},lvl=10,races={26},rwp=100105,u=2}),
 q(14086,{awp=30300,description="The pamphlet that starts this quest is sent to Orcs in their Mailbox upon reaching the specified level.",lc={1,"spellID",33388,"spellID",33391,"spellID",34090,"spellID",34091,"spellID",90265},lvl=10,qs=46880,races={2,36},rwp=40003,u=2}),
 q(60970,{awp=90001,coords=850408007990,lc={1,"lvl",60},lvl=10,qg=167032,r=1,repeatable=1}),
-q(32471,{awp=70305,coords=850345007080,cost={{"i",4406,1}},lc={1,"toyID",122674},qg=16926,r=1,g={
+q(32471,{awp=70305,coords=850345007080,lc={1,"toyID",122674},qg=16926,r=1,g={
 qo(1,{coords=850639001970,providers={{"i",155856}}}),
+qo(2,{cost={{"i",4406,1}}}),
 qo(3,{coords=850608005400,providers={{"i",3593}}}),
 i(122637,{awp=60100,spellID=181765})}}),
 q(26293,{awp=40003,coords={850486007100,850491007240},lvl=30,qg=3144,r=1,sourceQuest=28717}),
@@ -5207,7 +5222,7 @@ s(4160,11303,{f=32,isLimited=1,lvl=5}),
 s(4164,11307,{f=32,isLimited=1,lvl=18}),
 s(4163,11306,{f=32,isLimited=1,lvl=12})}}),
 n(3002,{coords=880343505658,r=1,sym={{"sub","common_vendor",4599}}}),
-n(8362,{coords=880390006440,r=1,sym={{"select","itemID",4498,4497,4499,4496}}}),
+n(8362,{coords=880390006440,r=1,sym={{"select","itemID",4498,4497,4499,1179,4496}}}),
 n(3005,{coords=880438004510,r=1,g={
 r(12064,{isLimited=1,itemID=10311,requireSkill=197,skillID=2540}),
 r(6686,{isLimited=1,itemID=5771,requireSkill=197,skillID=2540}),
@@ -5534,7 +5549,8 @@ q(13619,{awp=40003,coords=630642008440,lvl=7,qg=33294,qi=45012,r=1,sourceQuest=1
 q(26463,{awp=40003,coords=630268003660,lvl=7,qg=3847,r=2,sourceQuest=13623}),
 q(1011,{coords=630853004470,qg=3848,r=2,rwp=40003,sourceQuest=4581,u=2,g={
 qo(1,{coords=630753007230,providers={{"i",5440},{"i",18036}},u=2})}}),
-q(6482,{coords=630414003460,lvl=7,qg=12818,r=1}),
+q(6482,{coords=630414003460,lvl=7,qg=12818,r=1,g={
+qo(1,{providers={{"n",12818}}})}}),
 q(25729,{awp=40003,coords=630354007110,lvl=10,qg=40895,r=2,sourceQuest=25652,g={
 qo(1,{providers={{"n",4202}}})}}),
 q(13877,{awp=40003,coords=630364004980,lvl=7,qg=34239,r=2,sourceQuest=13874}),
@@ -5774,6 +5790,7 @@ q(13683,{awp=40003,coords=630865004370,lvl=7,qg=33727,r=2,sourceQuest=26468,g={
 qo(1,{coords=630817004940,providers={{"o",194464}}}),
 crit(38824,{achID=4925,id=6,r=2})}}),
 q(976,{coords=630262003890,lvl=7,qg=4484,r=2,rwp=40003,sourceQuest=973,u=2,g={
+qo(1,{providers={{"n",4484}},u=2}),
 s(2071,5323,{b=1,f=1,spellID=14053,u=2}),
 s(2585,6721,{b=1,f=7,loc=42,u=2})}}),
 q(13751,{awp=40003,coords=630733006210,lvl=7,qg=33726,r=1,sourceQuest=13730}),
@@ -5895,6 +5912,7 @@ qo(1,{cr=3987,providers={{"i",5544}}}),
 i(56622,{b=1,f=52}),
 s(27839,56623,{b=1,f=3})}}),
 q(6544,{coords=630684007520,lvl=7,qg=12858,r=1,g={
+qo(1,{providers={{"n",12858}}}),
 s(6957,16889,{b=1,f=28}),
 s(6958,16890,{b=1,f=25}),
 s(93186,156956,{awp=70305,b=1,f=28})}}),
@@ -5933,7 +5951,8 @@ s(75594,131313,{awp=70003,b=1,f=6,loc=44}),
 crit(38835,{achID=4976,id=7,r=1})}}),
 q(28532,{awp=40003,coords={250566004700,250599006350,850234009420,850456000590,850498007640,850583004570,850590004440,850667004950,880426005740,900440003540,900618007560,900665004980,1100625006050,1250487003960,1250592002740},isBreadcrumb=1,lvl=10,nextQuests={25945},providers={{"o",206109},{"o",206116},{"o",207279},{"o",207323},{"o",207324},{"o",207325},{"o",208317}},r=1}),
 q(6571,{coords=630714006764,maps={224},qg=11820,r=1,rwp=40003,u=2,g={
-q(6581,{coords=630730006140,cost={{"i",4369,1}},qg=12724,r=1,repeatable=1,u=2,g={
+q(6581,{coords=630730006140,qg=12724,r=1,repeatable=1,u=2,g={
+qo(1,{cost={{"i",4369,1}},u=2}),
 qo(1,{providers={{"i",16742}},questID=6571,u=2})}}),
 qo(2,{coords=2240256007340,providers={{"i",16745},{"o",178204}},u=2}),
 qo(3,{coords={630665005690,630791004550,630807004970},providers={{"i",16744},{"o",178195}},u=2}),
@@ -6091,7 +6110,8 @@ r(10650,{learnedAt=275,requireSkill=165,skillID=2532,u=2}),
 r(10619,{learnedAt=245,requireSkill=165,skillID=2532,u=2}),
 r(24655,{learnedAt=300,requireSkill=165,skillID=2532,u=2})}})})}),
 h(-45,{
-q(3382,{coords=760530008780,qg=8380,repeatable=1,rwp=40003,u=2}),
+q(3382,{coords=760530008780,qg=8380,repeatable=1,rwp=40003,u=2,g={
+qo(1,{providers={{"n",8380}},u=2})}}),
 q(14371,{awp=40003,coords=760504007420,lvl=5,qg=36077,r=1,sourceQuest=14310,g={
 qo(1,{cr=36304,providers={{"i",49208}}}),
 i(49132,{spellID=68283})}}),
@@ -6436,8 +6456,8 @@ qo(1,{coords=760576007100,providers={{"i",49094},{"o",201579}}})}}),
 q(8151,_.ResolveQuestData({aqd=
 {coords={840676003580,870706008380,890422000760},qgs={4205,5116,5516},u=2},c={3},hqd=
 {coords={850662001860,880576008860},qgs={3039,3352},u=2},rwp=40003,u=2})),
-q(8256,{c={5},coords=760422004260,cost={{"i",7972,1}},qg=8405,rwp=40003,sourceQuest=8255,u=2,g={
-qo(1,{providers={{"i",49094},{"o",201579}},u=2})}}),
+q(8256,{c={5},coords=760422004260,qg=8405,rwp=40003,sourceQuest=8255,u=2,g={
+qo(1,{cost={{"i",7972,1}},u=2})}}),
 q(3509,{coords=760608006640,qg=7783,rwp=40003,sourceQuest=3508,u=2}),
 q(3510,{coords=760772004280,qg=6134,rwp=40003,sourceQuest=3509,u=2,g={
 qo(1,{coords={760566004460,760594004060},cr=6140,providers={{"i",10599}},u=2}),
@@ -7489,8 +7509,10 @@ q(13515,{awp=40003,coords=620723001910,lvl=5,qg=33178,r=2,sourceQuest=13590,g={
 qo(1,{providers={{"n",32862}}}),
 crit(38791,{achID=4928,id=2,r=2})}}),
 q(994,{coords=620450008540,qg=3692,r=2,rwp=40003,sourceQuest=993,u=2,g={
+qo(1,{providers={{"n",3692}},u=2}),
 s(2151,5609,{b=1,f=5,loc=45,u=2})}}),
 q(995,{coords=620450008540,qg=3692,r=2,rwp=40003,sourceQuest=993,u=2,g={
+qo(1,{providers={{"n",3692}},u=2}),
 s(2554,6659,{b=1,f=4,loc=46,u=2})}}),
 q(1132,{coords=560099005790,isBreadcrumb=1,nextQuests={1133},qg=4455,r=2,rwp=30300,u=2}),
 q(963,{coords=620358004370,qg=3644,r=2,rwp=40003,u=2,g={
@@ -7502,7 +7524,8 @@ s(6173,15405,{b=1,f=5,loc=44,u=2}),
 s(6174,15406,{b=1,f=6,loc=47,u=2})}}),
 q(1579,{coords=620370004400,description="Requires fishing skill level 30",qg=3666,r=2,requireSkill=356,rwp=40003,u=2,g={
 qo(1,{providers={{"i",6717}},requireSkill=356,u=2})}}),
-q(6123,{c={11},coords=620376004060,cost={{"i",2449,5}},qg=3702,r=2,rwp=40003,sourceQuest=6122,u=2,g={
+q(6123,{c={11},coords=620376004060,qg=3702,r=2,rwp=40003,sourceQuest=6122,u=2,g={
+qo(1,{cost={{"i",2449,5}},u=2}),
 qo(2,{providers={{"i",15851},{"o",177750}},u=2})}}),
 q(13909,{awp=40003,coords=620376008280,lvl=5,qg=34340,r=2,sourceQuest=13907,g={
 qo(1,{providers={{"i",46384},{"o",195042},{"o",195080}}})}}),
@@ -7535,7 +7558,7 @@ qo(1,{coords=620406208446,cr=34406,providers={{"i",46696}}})}}),
 q(13940,{awp=40003,coords=620492005690,lvl=5,qg=33166,r=2,sourceQuest=13587}),
 q(13573,{awp=40003,coords=620427004510,lvl=5,qg=32987,r=2}),
 q(951,{coords=620435007630,qg=3616,r=2,rwp=40003,sourceQuest=950,u=2,g={
-qo(1,{coords=620590002180,providers={{"i",5273},{"o",13360}},u=2}),
+qo(1,{coords={620567002250,620574002140,620574002430,620576002190,620578001940,620581002060,620581002370,620581002590,620582002010,620582002190,620584001930,620584002500,620585002430,620590001720,620590002180,620593001490,620594001560,620595002490,620597001620,620599001900,620599002400,620602001570,620603002180,620605001890,620608002330,620612001640,620612001840,620613001980,620614002040,620620002140},providers={{"i",5273},{"o",12654},{"o",13360},{"o",13872}},u=2}),
 s(2180,5757,{b=1,f=23,u=2}),
 s(2157,5615,{b=1,f=26,u=2})}}),
 q(13902,{awp=40003,coords=620437005340,lvl=5,qg=33091,r=2,sourceQuest=13588}),
@@ -7550,7 +7573,8 @@ q(13513,{awp=40003,coords=620589001950,lvl=5,qg=32966,r=2,sourceQuests={13507,13
 qo(1,{cr=32860,providers={{"i",44942}}})}}),
 q(13511,{awp=40003,coords=620637000600,lvl=5,qg=33055,r=2,sourceQuest=13508,g={
 qo(1,{providers={{"n",32970}}})}}),
-q(5713,{coords=620477008890,lvl=5,qg=11711,r=2}),
+q(5713,{coords=620477008890,lvl=5,qg=11711,r=2,g={
+qo(1,{providers={{"n",11711}}})}}),
 q(948,{coords=620373004370,qg=3583,r=2,rwp=40003,sourceQuest=947,u=2}),
 q(960,{coords=620435007630,description="To complete this quest you must return to Onu after you complete The Master's Glaive, but before you turn in The Twilight Camp.",qg=3616,r=2,repeatable=1,rwp=40003,sourceQuest=944,u=2,g={
 i(5251,{spellID=5809,u=2})}}),
@@ -7615,7 +7639,8 @@ s(25788,52600,{b=1,f=5,loc=46}),
 s(75599,131318,{awp=70003,b=1,f=6,loc=46}),
 i(52671,{b=1,f=52})}}),
 q(729,{coords=620374004180,qg=2913,r=2,rwp=40003,sourceQuest=730,u=2}),
-q(731,{coords=620357008370,qg=2917,r=2,rwp=40003,sourceQuest=729,u=2}),
+q(731,{coords=620357008370,qg=2917,r=2,rwp=40003,sourceQuest=729,u=2,g={
+qo(1,{providers={{"n",2917}},u=2})}}),
 q(741,{coords=620374004180,maps={89},qg=2913,qi=4654,r=2,rwp=40003,sourceQuest=731,u=2,g={
 s(2164,5629,{b=1,f=5,loc=44,u=2}),
 s(2165,5630,{b=1,f=5,loc=44,u=2}),
@@ -7771,7 +7796,8 @@ qo(1,{cr=34398,providers={{"i",46695}}}),
 s(25799,52614,{b=1,f=5,loc=44}),
 s(76035,131824,{awp=70003,b=1,f=6,loc=44})}}),
 q(13583,{awp=40003,coords=620456004850,lvl=5,qg=33119,r=2,sourceQuest=13582}),
-q(945,{coords=620386008730,maps={63},qg=3584,r=2,rwp=40003,u=2}),
+q(945,{coords=620386008730,maps={63},qg=3584,r=2,rwp=40003,u=2,g={
+qo(1,{providers={{"n",3584}},u=2})}}),
 q(13522,{awp=40003,coords=620502001980,lvl=5,qg=32971,r=2,g={
 qo(1,{providers={{"n",32928}}})}}),
 q(13543,{awp=40003,coords=620427004510,lvl=5,qg=32987,r=2,g={
@@ -7967,6 +7993,7 @@ s(27505,55956,{b=1,f=4,loc=44}),
 s(27506,55957,{b=1,f=7,loc=41}),
 i(55958,{b=1,f=52})}}),
 q(5821,{coords=660602003820,lvl=10,qg=11625,rwp=50004,u=2,g={
+qo(1,{providers={{"n",11625}},u=2}),
 i(15689,{b=1,f=52,u=2})}}),
 q(5501,{coords=660623003900,lvl=10,qg=11438,g={
 qo(1,{providers={{"i",13703},{"o",176751}}}),
@@ -7980,14 +8007,15 @@ q(1369,{coords=660748006800,minReputation={93,3000},qg=5398,rwp=40003,sourceQues
 qo(1,{crs={4649,4651,4661},providers={{"i",6083},{"o",22246}},u=2})}}),
 q(6141,{coords=840424002440,isBreadcrumb=1,nextQuests={261},qg=12336,r=2,rwp=40003,u=2}),
 q(1385,{coords=660667001100,qg=5396,r=2,rwp=40003,u=2}),
-q(14309,{awp=40003,coords=660588004640,lvl=10,qg=36048,sourceQuest=14304,g={
+q(14309,{awp=40003,coords=660588004640,description="If there aren't any more kodos spawning, you may have luck killing the spawns around Shok'thokar (65, 68), (64, 77) and Shadowbreak Ravine (78, 76).",lvl=10,qg=36048,qi=49144,sourceQuest=14304,g={
 qo(1,{providers={{"i",49144}}}),
-s(27460,55904,{b=1,f=26}),
-s(27458,55902,{b=1,f=4,loc=40}),
 s(27459,55903,{b=1,f=5,loc=45}),
 s(75625,131344,{awp=70003,b=1,f=6,loc=45}),
+s(27458,55902,{b=1,f=4,loc=40}),
+s(27460,55904,{b=1,f=26}),
 crit(38896,{achID=4930,id=2})}}),
-q(5386,{coords=660554005580,cost={{"i",13546,2}},qg=11259,r=1,rwp=40003,u=2}),
+q(5386,{coords=660554005580,qg=11259,r=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",13546,2}},u=2})}}),
 q(14316,{awp=40003,coords=660584004980,lvl=10,qg=36052,sourceQuest=14312,g={
 qo(1,{providers={{"i",49164},{"o",195692}}})}}),
 q(1387,{coords=660667001090,qg=5752,r=2,rwp=40003,u=2,g={
@@ -8039,10 +8067,10 @@ crit(38904,{achID=4930,id=4,r=1})}}),
 q(14268,{awp=40003,coords=660309003090,lvl=10,qg=35827,qi=49092,sourceQuest=14264,g={
 qo(1,{providers={{"i",49104}}}),
 qo(2,{coords={660292001330,660296001540,660331001110,660337000910,660348001220,660354001600,660362001250,660364002340,660366001540,660374001390},providers={{"i",49102},{"o",195656},{"o",195659}}})}}),
-q(14318,{awp=40003,coords=660583005010,lvl=10,qg=36056,sourceQuests={14314,14316},g={
+q(14318,{awp=40003,coords=660583005010,description="To progress this quest, you must talk to & ride Khan Leh'Prah.",lvl=10,qg=36056,sourceQuests={14314,14316},g={
 qo(1,{providers={{"i",49166}}}),
-s(27465,55909,{b=1,f=3}),
 s(27466,55910,{b=1,f=5,loc=41}),
+s(27465,55909,{b=1,f=3}),
 s(75626,131345,{awp=70003,b=1,f=6,loc=41}),
 s(27467,55911,{b=1,f=7,loc=46})}}),
 q(14339,{awp=40003,coords=660522005340,lvl=10,qg=4498,r=1,sourceQuest=14338,g={
@@ -8086,6 +8114,7 @@ qo(1,{coords=660650009100,cr=11560,providers={{"i",15848},{"i",15849}}}),
 s(6489,15864,{b=1,f=4,loc=43}),
 s(6490,15865,{b=1,f=8})}}),
 q(5943,{coords=660404007940,lvl=10,qg=11626,rwp=50004,u=2,g={
+qo(1,{providers={{"n",11626}},u=2}),
 s(6435,15691,{b=1,f=31,rwp=40003,u=2}),
 s(6436,15692,{b=1,f=27,rwp=40003,u=2}),
 s(6439,15695,{b=1,f=8,rwp=40003,u=2})}}),
@@ -8240,6 +8269,7 @@ s(27461,55905,{b=1,f=32}),
 s(75623,131342,{awp=70003,b=1,f=6,loc=42}),
 s(93196,156967,{awp=70305,b=1,f=23})}}),
 q(1440,{coords=660548002620,qg=5644,r=2,rwp=40003,sourceQuest=1439,u=2,g={
+qo(1,{providers={{"n",5644}},u=2}),
 s(3399,9687,{b=1,f=5,loc=45,u=2}),
 s(3400,9698,{b=1,f=5,loc=44,u=2}),
 s(3401,9699,{b=1,f=3,u=2}),
@@ -9337,7 +9367,8 @@ q(27253,{awp=40003,coords=700364003180,lvl=15,qg=4926,r=1}),
 q(11124,{awp=20300,coords=700364003190,qg=4926,r=1,rwp=40003,u=2}),
 q(27219,{awp=40003,coords=700692005190,lvl=15,qg=23896,r=2,sourceQuest=27218}),
 q(11194,{awp=20300,coords=700692005190,qg=23896,r=2,rwp=40003,sourceQuest=11193,u=2}),
-q(1948,{c={8},coords=700460005700,cost={{"i",1529,1}},maps={14},qg=6546,qi=7516,rwp=40003,sourceQuest=1951,u=2,g={
+q(1948,{c={8},coords=700460005700,maps={14},qg=6546,qi=7516,rwp=40003,sourceQuest=1951,u=2,g={
+qo(1,{cost={{"i",1529,1}},u=2}),
 qo(2,{coords=140520005100,crs={2552,2553,2554,2555,2556,2557,2558,2605},providers={{"i",7272},{"i",7273}},u=2})}}),
 q(27238,{awp=40003,coords=700638001690,lvl=15,qg=23569,r=2,sourceQuest=27237}),
 q(11141,{awp=20300,coords=700637001700,qg=23569,r=2,rwp=40003,sourceQuest=11140,u=2}),
@@ -9462,6 +9493,7 @@ q(27261,{awp=40003,coords=700409003660,lvl=15,qg=4983,r=1,sourceQuest=27306,g={
 s(2621,6797,{b=1,f=27}),
 s(2622,6798,{b=1,f=31})}}),
 q(1273,{coords=700408003660,qg=4983,r=1,rwp=40003,sourceQuest=1269,u=2,g={
+qo(1,{providers={{"n",4983}},u=2}),
 s(2621,6797,{b=1,f=27,u=2}),
 s(2622,6798,{b=1,f=31,u=2})}}),
 q(27242,{awp=40003,coords=700465002290,lvl=15,qg=23723,r=2,g={
@@ -9885,6 +9917,7 @@ q(28100,{awp=40003,coords=770514008040,lvl=15,qg=11554}),
 q(28150,{awp=40003,coords=770511008040,isBreadcrumb=1,lvl=15,nextQuests={28000},qg=10923,sourceQuests={27995,27997,28148}}),
 q(8419,{altQuests={8420},c={9},coords={840284007820,850484004560,870502000600,900860001560},cost={{"i",14256,1}},qgs={461,3326,4563,5172},r=1,rwp=40003,u=2}),
 q(4261,{coords=770494001440,maps={63},qg=9598,qi=11445,r=2,rwp=40003,sourceQuest=4442,u=2,g={
+qo(1,{providers={{"n",9598}},u=2}),
 s(4294,11873,{b=1,f=3,u=2}),
 s(4295,11874,{b=1,f=5,loc=41,u=2})}}),
 q(4005,{coords=770512008160,maps={71,78},qg=9116,rwp=40003,sourceQuest=4084,u=2,g={
@@ -9927,13 +9960,17 @@ qo(1,{cr=9879,providers={{"i",63522}}}),
 crit(38756,{achID=4931,id=5})}}),
 q(5157,{coords=770512008220,qg=10922,rwp=40003,sourceQuest=5155,u=2,g={
 qo(1,{coords=770352005980,providers={{"i",12907},{"i",12922}},u=2})}}),
-q(4119,{coords=770407007830,cost={{"i",11516,4}},lvl=15,providers={{"o",164885}},repeatable=1,rwp=40003,u=2,g={
+q(4119,{coords=770407007830,lvl=15,providers={{"o",164885}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,4}},u=2}),
 i(11952,{b=1,f=55,lvl=20,spellID=15701,u=2})}}),
-q(4447,{coords=770506003040,cost={{"i",11516,4}},lvl=15,providers={{"o",173324}},repeatable=1,rwp=40003,u=2,g={
+q(4447,{coords=770506003040,lvl=15,providers={{"o",173324}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,4}},u=2}),
 i(11952,{b=1,f=55,lvl=20,spellID=15701,u=2})}}),
-q(4448,{coords=770425001390,cost={{"i",11516,4}},lvl=15,providers={{"o",174608}},repeatable=1,rwp=40003,u=2,g={
+q(4448,{coords=770425001390,lvl=15,providers={{"o",174608}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,4}},u=2}),
 i(11952,{b=1,f=55,lvl=20,spellID=15701,u=2})}}),
-q(4462,{coords=770351005900,cost={{"i",11516,4}},lvl=15,providers={{"o",174684}},repeatable=1,rwp=40003,u=2,g={
+q(4462,{coords=770351005900,lvl=15,providers={{"o",174684}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,4}},u=2}),
 i(11952,{b=1,f=55,lvl=20,spellID=15701,u=2})}}),
 q(4506,{coords=770342005240,qg=9996,r=1,rwp=40003,sourceQuest=4505,u=2,g={
 qo(1,{coords=770320006600,description="When you get back to Winna, the cat stops, and you have to TALK TO THE CAT.",providers={{"i",12565},{"n",10042}},u=2})}}),
@@ -9957,37 +9994,53 @@ q(4464,{coords=770402005660,lvl=15,providers={{"o",174712}},repeatable=1,rwp=400
 qo(1,{cost={{"i",11516,2}},u=2})}}),
 q(4465,{coords=770401004440,lvl=15,providers={{"o",174713}},repeatable=1,rwp=40003,u=2,g={
 qo(1,{cost={{"i",11516,2}},u=2})}}),
-q(4117,{coords=770402008520,cost={{"i",11516,3}},lvl=15,providers={{"o",164888}},repeatable=1,rwp=40003,u=2,g={
+q(4117,{coords=770402008520,lvl=15,providers={{"o",164888}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,3}},u=2}),
 i(11951,{b=1,f=55,lvl=20,spellID=15700,u=2})}}),
-q(4443,{coords=770506001820,cost={{"i",11516,3}},lvl=15,providers={{"o",173284}},repeatable=1,rwp=40003,u=2,g={
+q(4443,{coords=770506001820,lvl=15,providers={{"o",173284}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,3}},u=2}),
 i(11951,{b=1,f=55,lvl=20,spellID=15700,u=2})}}),
-q(4444,{coords=770494001220,cost={{"i",11516,3}},lvl=15,providers={{"o",174605}},repeatable=1,rwp=40003,u=2,g={
+q(4444,{coords=770494001220,lvl=15,providers={{"o",174605}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,3}},u=2}),
 i(11951,{b=1,f=55,lvl=20,spellID=15700,u=2})}}),
-q(4445,{coords=770407001920,cost={{"i",11516,3}},lvl=15,providers={{"o",174606}},repeatable=1,rwp=40003,u=2,g={
+q(4445,{coords=770407001920,lvl=15,providers={{"o",174606}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,3}},u=2}),
 i(11951,{b=1,f=55,lvl=20,spellID=15700,u=2})}}),
-q(4446,{coords=770430004690,cost={{"i",11516,3}},lvl=15,providers={{"o",174607}},repeatable=1,rwp=40003,u=2,g={
+q(4446,{coords=770430004690,lvl=15,providers={{"o",174607}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,3}},u=2}),
 i(11951,{b=1,f=55,lvl=20,spellID=15700,u=2})}}),
-q(4461,{coords=770341006030,cost={{"i",11516,3}},lvl=15,providers={{"o",174686}},repeatable=1,rwp=40003,u=2,g={
+q(4461,{coords=770341006030,lvl=15,providers={{"o",174686}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,3}},u=2}),
 i(11951,{b=1,f=55,lvl=20,spellID=15700,u=2})}}),
-q(996,{coords=770575002000,cost={{"i",11516,2}},lvl=15,providers={{"o",174600}},repeatable=1,rwp=40003,u=2,g={
+q(996,{coords=770575002000,lvl=15,providers={{"o",174600}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,2}},u=2}),
 i(11950,{b=1,f=55,lvl=20,spellID=26030,u=2})}}),
-q(998,{coords=770558000700,cost={{"i",11516,2}},lvl=15,providers={{"o",174599}},repeatable=1,rwp=40003,u=2,g={
+q(998,{coords=770558000700,lvl=15,providers={{"o",174599}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,2}},u=2}),
 i(11950,{b=1,f=55,lvl=20,spellID=26030,u=2})}}),
-q(1514,{coords=770552002350,cost={{"i",11516,2}},lvl=15,providers={{"o",173327}},repeatable=1,rwp=40003,u=2,g={
+q(1514,{coords=770552002350,lvl=15,providers={{"o",173327}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,2}},u=2}),
 i(11950,{b=1,f=55,lvl=20,spellID=26030,u=2})}}),
-q(4115,{coords=770500008000,cost={{"i",11516,2}},lvl=15,providers={{"o",164887}},repeatable=1,rwp=40003,u=2,g={
+q(4115,{coords=770500008000,lvl=15,providers={{"o",164887}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,2}},u=2}),
 i(11950,{b=1,f=55,lvl=20,spellID=26030,u=2})}}),
-q(4221,{coords=770390005910,cost={{"i",11516,2}},lvl=15,providers={{"o",174604}},repeatable=1,rwp=40003,u=2,g={
+q(4221,{coords=770390005910,lvl=15,providers={{"o",174604}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,2}},u=2}),
 i(11950,{b=1,f=55,lvl=20,spellID=26030,u=2})}}),
-q(4222,{coords=770344004880,cost={{"i",11516,2}},lvl=15,providers={{"o",174603}},repeatable=1,rwp=40003,u=2,g={
+q(4222,{coords=770344004880,lvl=15,providers={{"o",174603}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,2}},u=2}),
 i(11950,{b=1,f=55,lvl=20,spellID=26030,u=2})}}),
-q(4343,{coords=770388002190,cost={{"i",11516,2}},lvl=15,providers={{"o",174602}},repeatable=1,rwp=40003,u=2,g={
+q(4343,{coords=770388002190,lvl=15,providers={{"o",174602}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,2}},u=2}),
 i(11950,{b=1,f=55,lvl=20,spellID=26030,u=2})}}),
-q(4403,{coords=770454001830,cost={{"i",11516,2}},lvl=15,providers={{"o",174601}},repeatable=1,rwp=40003,u=2,g={
+q(4403,{coords=770454001830,lvl=15,providers={{"o",174601}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,2}},u=2}),
 i(11950,{b=1,f=55,lvl=20,spellID=26030,u=2})}}),
-q(4466,{coords=770365006190,cost={{"i",11516,2}},lvl=15,providers={{"o",174708}},repeatable=1,rwp=40003,u=2,g={
+q(4466,{coords=770365006190,lvl=15,providers={{"o",174708}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,2}},u=2}),
 i(11950,{b=1,f=55,lvl=20,spellID=26030,u=2})}}),
-q(4467,{coords=770448004170,cost={{"i",11516,2}},lvl=15,providers={{"o",174709}},repeatable=1,rwp=40003,u=2,g={
+q(4467,{coords=770448004170,lvl=15,providers={{"o",174709}},repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",11516,2}},u=2}),
 i(11950,{b=1,f=55,lvl=20,spellID=26030,u=2})}}),
 q(28116,{awp=40003,coords=770439006180,lvl=15,qg=10922,sourceQuest=28152,g={
 qo(1,{providers={{"i",63032},{"o",206706}}})}}),
@@ -10131,7 +10184,8 @@ s(32852,65292,{b=1,f=7,loc=44}),
 s(32869,65311,{b=1,f=3}),
 i(65330,{b=1,f=52}),
 crit(38760,{achID=4931,id=8})}}),
-q(5203,{coords=770362005540,qg=11016,rwp=40003,sourceQuest=5202,u=2}),
+q(5203,{coords=770362005540,qg=11016,rwp=40003,sourceQuest=5202,u=2,g={
+qo(1,{providers={{"n",11016}},u=2})}}),
 q(5204,{coords=770513008200,qg=11019,rwp=40003,sourceQuest=5203,u=2,g={
 qo(1,{coords=770382005040,providers={{"n",9518}},u=2})}}),
 q(28360,{awp=40003,coords=770433003040,lvl=15,qg=48459,sourceQuest=28306,g={
@@ -10656,6 +10710,7 @@ q(25476,{awp=40003,coords=690533005570,lvl=15,qg=7807,sourceQuest=25475,g={
 s(3373,9647,{b=1,f=5,loc=41}),
 s(3374,9648,{b=1,f=3})}}),
 q(2767,{coords=690534005560,qg=7807,rwp=40003,sourceQuest=2766,u=2,g={
+qo(1,{providers={{"n",7807}},u=2}),
 s(3373,9647,{b=1,f=5,loc=41,u=2}),
 s(3374,9648,{b=1,f=3,u=2})}}),
 q(2867,{coords=690263005230,providers={{"o",142179}},r=2,rwp=40003,sourceQuest=2866,u=2}),
@@ -10858,27 +10913,57 @@ s(3397,9684,{b=1,f=21,u=2}),
 s(3398,9686,{b=1,f=23,u=2}),
 s(3396,9683,{b=1,f=28,u=2}),
 s(4030,10652,{b=1,f=22,u=2})}}),
-q(2847,{coords=690306004270,cost={{"i",4304,10}},learnedAt=200,qg=7852,r=2,requireSkill=165,rwp=40003,u=2}),
-q(2854,{coords=690744304291,cost={{"i",4304,10}},learnedAt=200,qg=7854,r=1,requireSkill=165,rwp=40003,u=2}),
-q(2851,{coords=690306004270,cost={{"i",8153,2},{"i",8197,2},{"i",8193,2}},learnedAt=200,qg=7852,r=2,requireSkill=165,rwp=40003,sourceQuest=2847,u=2,g={
+q(2847,{coords=690306004270,learnedAt=200,qg=7852,r=2,requireSkill=165,rwp=40003,u=2,g={
+qo(1,{cost={{"i",4304,10}},requireSkill=165,u=2})}}),
+q(2854,{coords=690744304291,learnedAt=200,qg=7854,r=1,requireSkill=165,rwp=40003,u=2,g={
+qo(1,{cost={{"i",4304,10}},requireSkill=165,u=2})}}),
+q(2851,{coords=690306004270,learnedAt=200,qg=7852,r=2,requireSkill=165,rwp=40003,sourceQuest=2847,u=2,g={
+qo(1,{cost={{"i",8193,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8197,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",8153,2}},requireSkill=165,u=2}),
 r(10566,{b=1,itemID=8406,requireSkill=165,skillID=2532,u=2})}}),
-q(2858,{coords=690744304291,cost={{"i",8153,2},{"i",8197,2},{"i",8193,2}},learnedAt=200,qg=7854,r=1,requireSkill=165,rwp=40003,sourceQuest=2854,u=2,g={
+q(2858,{coords=690744304291,learnedAt=200,qg=7854,r=1,requireSkill=165,rwp=40003,sourceQuest=2854,u=2,g={
+qo(1,{cost={{"i",8193,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8197,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",8153,2}},requireSkill=165,u=2}),
 r(10566,{b=1,itemID=8406,requireSkill=165,skillID=2532,u=2})}}),
-q(2850,{coords=690306004270,cost={{"i",8153,1},{"i",8176,2},{"i",8175,2}},learnedAt=200,qg=7852,r=2,requireSkill=165,rwp=40003,sourceQuest=2847,u=2,g={
+q(2850,{coords=690306004270,learnedAt=200,qg=7852,r=2,requireSkill=165,rwp=40003,sourceQuest=2847,u=2,g={
+qo(1,{cost={{"i",8175,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8176,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",8153,1}},requireSkill=165,u=2}),
 r(10546,{b=1,itemID=8405,requireSkill=165,skillID=2532,u=2})}}),
-q(2857,{coords=690744304291,cost={{"i",8153,1},{"i",8176,2},{"i",8175,2}},learnedAt=200,qg=7854,r=1,requireSkill=165,rwp=40003,sourceQuest=2854,u=2,g={
+q(2857,{coords=690744304291,learnedAt=200,qg=7854,r=1,requireSkill=165,rwp=40003,sourceQuest=2854,u=2,g={
+qo(1,{cost={{"i",8175,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8176,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",8153,1}},requireSkill=165,u=2}),
 r(10546,{b=1,itemID=8405,requireSkill=165,skillID=2532,u=2})}}),
-q(2852,{coords=690306004270,cost={{"i",8153,2},{"i",8198,2},{"i",8191,2}},learnedAt=200,qg=7852,r=2,requireSkill=165,rwp=40003,sourceQuest=2847,u=2,g={
+q(2852,{coords=690306004270,learnedAt=200,qg=7852,r=2,requireSkill=165,rwp=40003,sourceQuest=2847,u=2,g={
+qo(1,{cost={{"i",8191,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8198,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",8153,2}},requireSkill=165,u=2}),
 r(10572,{b=1,itemID=8407,requireSkill=165,skillID=2532,u=2})}}),
-q(2859,{coords=690744304291,cost={{"i",8153,2},{"i",8198,2},{"i",8191,2}},learnedAt=200,qg=7854,r=1,requireSkill=165,rwp=40003,sourceQuest=2854,u=2,g={
+q(2859,{coords=690744304291,learnedAt=200,qg=7854,r=1,requireSkill=165,rwp=40003,sourceQuest=2854,u=2,g={
+qo(1,{cost={{"i",8191,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8198,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",8153,2}},requireSkill=165,u=2}),
 r(10572,{b=1,itemID=8407,requireSkill=165,skillID=2532,u=2})}}),
-q(2848,{coords=690306004270,cost={{"i",8153,1},{"i",8173,6}},learnedAt=200,qg=7852,r=2,requireSkill=165,rwp=40003,sourceQuest=2847,u=2,g={
+q(2848,{coords=690306004270,learnedAt=200,qg=7852,r=2,requireSkill=165,rwp=40003,sourceQuest=2847,u=2,g={
+qo(1,{cost={{"i",8173,6}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8153,1}},requireSkill=165,u=2}),
 r(10529,{b=1,itemID=8403,requireSkill=165,skillID=2532,u=2})}}),
-q(2855,{coords=690744304291,cost={{"i",8153,1},{"i",8173,6}},learnedAt=200,qg=7854,r=1,requireSkill=165,rwp=40003,sourceQuest=2854,u=2,g={
+q(2855,{coords=690744304291,learnedAt=200,qg=7854,r=1,requireSkill=165,rwp=40003,sourceQuest=2854,u=2,g={
+qo(1,{cost={{"i",8173,6}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8153,1}},requireSkill=165,u=2}),
 r(10529,{b=1,itemID=8403,requireSkill=165,skillID=2532,u=2})}}),
-q(2849,{coords=690306004270,cost={{"i",8153,1},{"i",8187,2},{"i",8189,2}},learnedAt=200,qg=7852,r=2,requireSkill=165,rwp=40003,sourceQuest=2847,u=2,g={
+q(2849,{coords=690306004270,learnedAt=200,qg=7852,r=2,requireSkill=165,rwp=40003,sourceQuest=2847,u=2,g={
+qo(1,{cost={{"i",8189,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8187,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",8153,1}},requireSkill=165,u=2}),
 r(10544,{b=1,itemID=8404,requireSkill=165,skillID=2532,u=2})}}),
-q(2856,{coords=690744304291,cost={{"i",8153,1},{"i",8187,2},{"i",8189,2}},learnedAt=200,qg=7854,r=1,requireSkill=165,rwp=40003,sourceQuest=2854,u=2,g={
+q(2856,{coords=690744304291,learnedAt=200,qg=7854,r=1,requireSkill=165,rwp=40003,sourceQuest=2854,u=2,g={
+qo(1,{cost={{"i",8189,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8187,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",8153,1}},requireSkill=165,u=2}),
 r(10544,{b=1,itemID=8404,requireSkill=165,skillID=2532,u=2})}}),
 q(25365,{awp=40003,coords=690749004240,lvl=15,qg=7875,r=1,sourceQuest=25363}),
 q(2902,{coords=690748004260,qg=7875,r=1,rwp=40003,sourceQuest=2863,u=2}),
@@ -11015,9 +11100,9 @@ crit(108207,{achID=61050,awp=120000,id=7,pb=1})}})}}),
 h(-45,{
 q(26,{c={11},coords=890352000800,qg=4217,r=2,rwp=40003,u=2}),
 q(27,{c={11},coords=880764002760,qg=3033,r=1,rwp=40003,u=2}),
-q(5061,{c={11},coords=800562003040,qg=11802,r=2,rwp=40003,sourceQuest=272,u=2,g={
+q(5061,{c={11},coords=800562003040,maps={89},qg=11802,r=2,rwp=40003,sourceQuest=272,u=2,g={
 s(6791,16608,{b=1,c={11},f=5,loc=45,spellID=62352,u=2})}}),
-q(31,{c={11},coords=800562003040,qg=11802,r=1,rwp=40003,sourceQuest=30,u=2,g={
+q(31,{c={11},coords=800562003040,maps={88},qg=11802,r=1,rwp=40003,sourceQuest=30,u=2,g={
 s(6791,16608,{b=1,c={11},f=5,loc=45,spellID=62352,u=2})}}),
 q(5931,{c={11},coords=800562003040,maps={89},qg=11802,r=2,rwp=40003,sourceQuest=5929,u=2}),
 q(5932,{c={11},coords=800562003040,maps={88},qg=11802,r=1,rwp=40003,sourceQuest=5930,u=2}),
@@ -12453,9 +12538,10 @@ q(13970,{awp=40003,coords=100580004940,lvl=5,qg=34547,r=1,sourceQuest=13969,g={
 qo(1,{providers={{"i",46742},{"o",195118}}})}}),
 q(853,{awp=40003,coords=100514403015,maps={88},qg=3390,qi=5027,r=1,rwp=40003,sourceQuest=848,u=2,g={
 s(2078,5340,{b=1,f=28,u=2})}}),
-q(1838,{awp=40003,c={1},coords=100572303034,cost={{"i",3575,10}},maps={25,65,301},qg=5878,qi=7587,r=1,rwp=40003,sourceQuest=1825,u=2,g={
+q(1838,{awp=40003,c={1},coords=100572303034,maps={25,65,301},qg=5878,qi=7587,r=1,rwp=40003,sourceQuest=1825,u=2,g={
 qo(1,{crs={3998,3999,4001,4002,4003,4004},providers={{"i",7126}},u=2}),
 qo(2,{cr=2269,providers={{"i",7127}},u=2}),
+qo(3,{cost={{"i",3575,10}},u=2}),
 qo(4,{cr=6168,providers={{"i",6841}},u=2})}}),
 q(1848,{awp=40003,c={1},coords=100572303034,qg=5878,r=1,rwp=40003,sourceQuest=1838,u=2,g={
 s(2721,7133,{b=1,f=7,loc=42,spellID=70537,u=2})}}),
@@ -12532,9 +12618,10 @@ q(4782,{awp=40003,c={9},coords=2240286007680,qg=2670,rwp=40003,sourceQuest=4781,
 q(4783,{awp=40003,c={9},coords=100624003540,maps={66},qg=6266,rwp=40003,sourceQuest=4782,u=2,g={
 qo(1,{crs={4670,4671,4672,4673,4674,4675,14225},providers={{"i",6989}},u=2}),
 qo(2,{cr=4676,providers={{"i",6990}},u=2})}}),
-q(4784,{awp=40003,c={9},coords=100624003540,cost={{"i",6265,1}},maps={14},qg=6266,rwp=40003,sourceQuest=4783,u=2,g={
+q(4784,{awp=40003,c={9},coords=100624003540,maps={14},qg=6266,rwp=40003,sourceQuest=4783,u=2,g={
 qo(1,{providers={{"i",12293}},u=2}),
-qo(2,{cr=2760,providers={{"i",6991}},u=2})}}),
+qo(2,{cr=2760,providers={{"i",6991}},u=2}),
+qo(3,{cost={{"i",6265,1}},u=2})}}),
 q(899,{awp=40003,coords=100551004100,lvl=5,qg=3432,r=1,g={
 qo(1,{crs={3261,3265,3266,3267,3268,3269,3271,34503,34545},providers={{"i",5085}}}),
 s(29736,59539,{b=1,f=4,loc=42}),
@@ -12592,11 +12679,13 @@ s(2745,7329,{b=1,f=25,u=2})}}),
 q(1799,{awp=40003,c={9},coords=100624003540,maps={66,70},qg=6266,rwp=40003,sourceQuests={4965,4967,4968,4969},u=2,g={
 qo(1,{coords=660550007780,cr=4668,providers={{"i",7291}},u=2})}}),
 q(898,{awp=40003,coords=100619605497,qg=3465,r=1,rwp=40003,u=2,g={
+qo(1,{providers={{"n",3465}},u=2}),
 s(2060,5311,{b=1,f=5,loc=47,u=2}),
 s(2061,5312,{b=1,f=7,loc=44,u=2})}}),
 q(848,{awp=40003,coords=100486005820,lvl=5,qg=3390,r=1,g={
 qo(1,{providers={{"i",5012},{"o",3640}}})}}),
-q(6128,{awp=40003,c={11},coords=100522003180,cost={{"i",2449,5}},qg=3448,r=1,rwp=40003,sourceQuest=6127,u=2,g={
+q(6128,{awp=40003,c={11},coords=100522003180,qg=3448,r=1,rwp=40003,sourceQuest=6127,u=2,g={
+qo(1,{cost={{"i",2449,5}},u=2}),
 qo(2,{crs={3234,3236},providers={{"i",15852}},u=2})}}),
 q(14050,{awp=40003,coords=100684006900,lvl=5,qg=3391,r=1,sourceQuest=14049,g={
 qo(1,{providers={{"i",46833},{"o",195206}}}),
@@ -12779,7 +12868,7 @@ q(14004,{awp=40003,coords=100443002490,lvl=5,qg=9316,qi=46801,r=1,sourceQuest=29
 q(4976,{awp=40003,c={9},coords=700460005700,qg=6546,qi=12642,rwp=40003,sourceQuest=4961,u=2}),
 q(3923,{awp=40003,coords=100490001120,qg=9316,qi=11146,r=1,rwp=40003,sourceQuest=3922,u=2}),
 q(866,{awp=40003,coords=100679007150,description="To access this quest, you must have at least 40 skill in Herbalism.",lvl=5,qg=3446,requireSkill=182,g={
-qo(1,{providers={{"i",5056}},requireSkill=182}),
+qo(1,{providers={{"i",5056},{"o",1620},{"o",1621}},requireSkill=182}),
 s(2079,5341,{b=1,f=5,loc=42,requireSkill=182})}}),
 q(29021,{altQuests={902},awp=40006,coords=100623001740,lvl=5,qg=3442,r=1,g={
 i(5088)}}),
@@ -12804,7 +12893,7 @@ q(902,{awp=40003,coords=100524101160,providers={{"o",4141}},qi=5054,rwp=40003,so
 s(2072,5324,{b=1,f=23,u=2}),
 s(2073,5325,{b=1,f=8,u=2})}}),
 q(3924,{awp=40003,coords=850764902447,qg=9317,r=1,rwp=40003,sourceQuest=3923,u=2,g={
-qo(1,{providers={{"i",11147},{"i",11148},{"i",11149}},u=2}),
+qo(1,{providers={{"i",11149}},u=2}),
 s(4278,11854,{b=1,f=26,u=2}),
 s(4279,11855,{b=1,f=1,u=2})}}),
 q(14003,{awp=40003,coords=100623001750,lvl=5,qg=3442,qi=11142,r=1,sourceQuest=29024}),
@@ -12873,6 +12962,7 @@ s(5892,15105,{b=1,c={9},f=28,u=2})}}),
 q(4786,{awp=40003,c={9},coords=100624003540,qg=6266,rwp=40003,sourceQuest=4784,u=2,g={
 s(2640,6900,{b=1,c={9},f=4,loc=42,u=2})}}),
 q(863,{awp=40003,coords=100575001820,lvl=5,qg=3439,r=1,sourceQuest=858,g={
+qo(1,{providers={{"n",3439}}}),
 s(29774,59577,{b=1,f=31}),
 s(29775,59578,{b=1,f=4,loc=43}),
 s(29776,59579,{b=1,f=5,loc=46}),
@@ -12889,7 +12979,8 @@ s(29741,59544,{b=1,f=7,loc=42}),
 s(75505,131224,{awp=70003,b=1,f=6,loc=45}),
 s(2032,5275,{b=1,f=5,loc=45,rwp=40003,u=2}),
 s(2076,5328,{b=1,f=7,loc=45,rwp=40003,u=2})}}),
-q(870,{awp=40003,coords=100495005860,lvl=5,qg=3448,r=1}),
+q(870,{awp=40003,coords=100495005860,lvl=5,qg=3448,r=1,g={
+qo(1,{coords=100373004500})}}),
 q(13973,{awp=40003,coords=100540004120,lvl=5,qg=34560,r=1,g={
 qo(1,{providers={{"n",34503}}})}}),
 q(1718,_.ResolveQuestData({aqd=
@@ -13016,6 +13107,8 @@ n(3652,{coords=100426006400,description="Inside the pool of water outside the Wa
 s(2101,5425,{f=6,loc=45,lvl=8}),
 s(2102,5426,{f=21,lvl=8})}})}),
 h(-56,{awp=30200,g={
+o(3743,{awp=40003,coords=100559008050,description="Appears for about two minutes after the Dried Seeds are used on the Bubbling Fissure during The Stagnant Oasis.",g={
+i(5066,{f=55,lvl=3,spellID=434})}}),
 o(152608,{awp=40003,coords=100509007890,cost={{"i",5020,1}}}),
 o(152618,{awp=40003,coords=100509007890,cost={{"i",5020,1}}}),
 o(202081,{coords={100610001980,100628002020,100641002300,100650002870},g={
@@ -14351,7 +14444,7 @@ qo(1,{providers={{"n",37086}}}),
 crit(38880,{achID=4981,id=2,r=1})}}),
 q(25182,{awp=40003,coords=1990435007830,lvl=10,qg=39118,r=2,sourceQuest=25174,g={
 qo(1,{providers={{"n",39280}}})}}),
-q(883,{awp=40003,coords=100476005160,cr=3474,qs=5099,r=1,rwp=40003,u=2}),
+q(883,{awp=40003,qs=5099,r=1,rwp=40003,u=2}),
 q(24941,{awp=40003,coords=1990670004650,lvl=10,qg=38620,r=2,g={
 qo(1,{coords=1990676004660,providers={{"i",51957},{"o",202320},{"o",202321},{"o",202322},{"o",202323},{"o",202324},{"o",202325}}})}}),
 q(24571,{awp=40003,coords=1990503004040,lvl=10,qg=38314,g={
@@ -14407,7 +14500,7 @@ s(26100,53298,{b=1,f=26}),
 s(26082,53278,{b=1,f=5,loc=46}),
 s(26081,53277,{b=1,f=4,loc=41}),
 s(75682,131401,{awp=70003,b=1,f=6,loc=46})}}),
-q(884,{awp=40003,coords=100496005960,cr=3473,qs=5102,r=1,rwp=40003,u=2}),
+q(884,{awp=40003,qs=5102,r=1,rwp=40003,u=2}),
 q(24619,{awp=40003,coords=1990426007020,lvl=10,qg=37908,r=1,g={
 qo(1,{providers={{"i",49945},{"o",201904}}}),
 i(49948,{spellID=70813})}}),
@@ -14576,7 +14669,7 @@ s(26042,53231,{b=1,f=5,loc=45}),
 i(53250,{b=1,f=52}),
 s(75651,131370,{awp=70003,b=1,f=6,loc=45}),
 crit(38874,{achID=4981,id=1,r=1})}}),
-q(885,{awp=40003,coords=100448007880,cr=3472,qs=5103,r=1,rwp=40003,u=2}),
+q(885,{awp=40003,qs=5103,r=1,rwp=40003,u=2}),
 q(893,{awp=40003,coords=100451005769,qg=3433,r=1,rwp=40003,u=2,g={
 qo(1,{crs={3456,3457,37560},providers={{"i",5093}},u=2}),
 qo(2,{crs={3458,37661},providers={{"i",5092}},u=2}),
@@ -14635,11 +14728,14 @@ i(5075,{providers={{"n",3258},{"n",3260},{"n",3261},{"n",3263}}}),
 s(1971,5092,{awp=100107,b=1,coords={1990234003540,1990418008280,1990432008440},cr=37661,f=27,lvl=9}),
 i(5051,{coords=1990494008820,cr=3444,description="Only drops from Dig Rats in Southern Barrens."}),
 r(6417,{awp=40300,b=1,coords=1990494008820,cr=3444,itemID=78342,requireSkill=185,skillID=2548}),
+i(5099,{b=1,coords=100476005160,cr=3474,lvl=5,r=1,rwp=40003,u=2}),
+i(5102,{b=1,coords=100496005960,cr=3473,lvl=5,r=1,rwp=40003,u=2}),
 s(1972,5093,{awp=100107,b=1,coords={1990416008140,1990434008200,1990436008620},cr=37560,f=20,lvl=8}),
 s(1973,5094,{awp=100107,b=1,coords={1990380008180,1990436008260,1990446008780},cr=37660,f=8,lvl=9}),
 r(8240,{description="Can drop from any creature in the Barrens.",itemID=6663,requireSkill=171,skillID=2485}),
 r(8238,{description="Can drop from any creature in the Barrens.",itemID=6661,requireSkill=185,skillID=2548}),
-i(5052,{cr=3444,spellID=5161})})}}),
+i(5052,{cr=3444,spellID=5161}),
+i(5103,{b=1,coords=100448007880,cr=3472,lvl=5,r=1,rwp=40003,u=2})})}}),
 m(65,{icon=236831,lore="Stonetalon Mountains was heavily changed in the Shattering. Formerly a sleepy zone facing threats from the goblin loggers, it's now a fast-paced zone tracing a ticking time bomb headed towards a night elf camp by Stonetalon Peak.",petBattleLvl=5,lvl=10,g={
 h(-12,{
 ach(847,{
@@ -14993,7 +15089,8 @@ q(25650,{awp=40003,coords=650708006300,lvl=10,qg=40881,qi=55182,r=2,sourceQuest=
 q(25741,{awp=40003,coords=650590005640,lvl=10,qg=40898,r=2,sourceQuest=25669,g={
 qo(1,{crs={4005,4006,4007},providers={{"i",55280}}})}}),
 q(26097,{awp=40003,coords=650450003270,lvl=10,qg=42039,r=1,sourceQuest=26082}),
-q(6523,{coords=650735108568,qg=11856,r=1,rwp=40003,u=2}),
+q(6523,{coords=650735108568,qg=11856,r=1,rwp=40003,u=2,g={
+qo(1,{providers={{"n",11856}},u=2})}}),
 q(25913,{awp=40003,coords=650396003070,lvl=10,qg=41488,r=2,sourceQuest=25891,g={
 qo(1,{cr=34969,providers={{"i",56187}}})}}),
 q(1081,{coords=630348004980,maps={89},qg=4079,r=2,rwp=40003,sourceQuest=1082,u=2,g={
@@ -15382,8 +15479,8 @@ q(13825,{awp=30100,coords=710526302812,lc={1,"spellID",64054},learnedAt=225,qg=8
 i(16971,{f=55,lvl=17,requireSkill=185,spellID=10256,u=2}),
 r(18260,{rank=4,requireSkill=185,rwp=30100,u=2}),
 r(64054,{learnedAt=250,requireSkill=185,skillID=2548,u=2})}}),
-q(2882,{coords=710554009220,cost={{"i",9252,1},{"i",9253,1},{"i",9251,1},{"i",9275,1}},providers={{"o",142189}},qs=9254,repeatable=1,rwp=40003,u=2,g={
-qo(1,{crs={7899,7901,7902},providers={{"i",9275}},u=2}),
+q(2882,{coords=710554009220,cost={{"i",9252,1},{"i",9253,1},{"i",9251,1}},providers={{"o",142189}},qs=9254,repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",9275,1}},crs={7899,7901,7902},u=2}),
 i(9265,{u=2,g={
 i(9360,{f=55,spellID=11009,u=2}),
 i(9361,{f=55,spellID=11629,u=2}),
@@ -15450,19 +15547,26 @@ q(25521,{awp=40003,coords=710425002430,lvl=15,qg=40580,g={
 qo(1,{crs={40656,40717},providers={{"i",54856}}})}}),
 q(10891,{awp=20501,coords=870520004140,isBreadcrumb=1,learnedAt=265,nextQuests={7652},qg=11145,r=2,requireSkill=164,rwp=40003,u=2}),
 q(10892,{awp=20501,coords=850800002330,isBreadcrumb=1,learnedAt=265,nextQuests={7652},qg=11176,r=1,requireSkill=164,rwp=40003,u=2}),
-q(7653,{coords=710514002870,cost={{"i",12359,20}},learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+q(7653,{coords=710514002870,learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+qo(1,{cost={{"i",12359,20}},requireSkill=164,u=2}),
 r(16647,{b=1,itemID=12688,requireSkill=164,skillID=2477,u=2})}}),
-q(7654,{coords=710514002870,cost={{"i",12359,40}},learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+q(7654,{coords=710514002870,learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+qo(1,{cost={{"i",12359,40}},requireSkill=164,u=2}),
 r(16657,{b=1,itemID=12700,requireSkill=164,skillID=2477,u=2})}}),
-q(7655,{coords=710514002870,cost={{"i",12359,20}},learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+q(7655,{coords=710514002870,learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+qo(1,{cost={{"i",12359,20}},requireSkill=164,u=2}),
 r(16649,{b=1,itemID=12690,requireSkill=164,skillID=2477,u=2})}}),
-q(7656,{coords=710514002870,cost={{"i",12359,60}},learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+q(7656,{coords=710514002870,learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+qo(1,{cost={{"i",12359,60}},requireSkill=164,u=2}),
 r(16663,{b=1,itemID=12705,requireSkill=164,skillID=2477,u=2})}}),
-q(7657,{coords=710514002870,cost={{"i",12359,50}},learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+q(7657,{coords=710514002870,learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+qo(1,{cost={{"i",12359,50}},requireSkill=164,u=2}),
 r(16658,{b=1,itemID=12701,requireSkill=164,skillID=2477,u=2})}}),
-q(7658,{coords=710514002870,cost={{"i",12359,60}},learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+q(7658,{coords=710514002870,learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+qo(1,{cost={{"i",12359,60}},requireSkill=164,u=2}),
 r(16730,{b=1,itemID=12715,requireSkill=164,skillID=2477,u=2})}}),
-q(7659,{coords=710514002870,cost={{"i",12359,20}},learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+q(7659,{coords=710514002870,learnedAt=265,qg=14567,requireSkill=164,rwp=40003,sourceQuest=7652,u=2,g={
+qo(1,{cost={{"i",12359,20}},requireSkill=164,u=2}),
 r(16646,{b=1,itemID=12687,requireSkill=164,skillID=2477,u=2})}}),
 q(2606,{coords=710518002860,qg=7564,qi=8603,rwp=40003,sourceQuest=2605,u=2}),
 q(110,{coords=710502002750,qg=7724,rwp=40003,sourceQuest=10,u=2}),
@@ -15505,6 +15609,7 @@ q(24907,{awp=40003,coords=710512002990,lvl=15,qg=38534,r=1,sourceQuest=28509,g={
 qo(1,{providers={{"n",39022}}})}}),
 q(53818,{awp=80105,coords=710621004530,lvl=50,qg=151132,sourceQuest=53816}),
 q(648,{coords=710597006400,lvl=15,qg=7784,sourceQuest=351,g={
+qo(1,{providers={{"n",7784}}}),
 s(3369,9643,{b=1,f=8}),
 s(3370,9644,{b=1,f=1})}}),
 q(864,{coords=710524002840,maps={90},qg=7407,qi=8527,r=1,rwp=40003,sourceQuest=654,u=2,g={
@@ -15977,6 +16082,7 @@ s(6787,16604,{b=1,c={5},f=4,loc=42,u=2})}}),
 q(476,{coords=570646005110,qg=2107,r=2,sourceQuest=475}),
 q(14039,{awp=40003,coords=570410004560,maps={89},qg=3515,qi=5188,r=2,sourceQuest=935}),
 q(938,{coords=570345002780,qg=3568,r=2,g={
+qo(1,{providers={{"n",3568}}}),
 s(2137,5590,{b=1,f=4,loc=43}),
 s(26662,54871,{awp=40003,b=1,f=5,loc=44}),
 s(2140,5593,{b=1,f=8}),
@@ -16343,6 +16449,7 @@ qo(2,{coords=640533006370,providers={{"i",63099},{"o",206833}}}),
 qo(3,{coords=640605006450,providers={{"i",63098},{"o",206834}}}),
 qo(4,{coords=640528005860,providers={{"i",63100},{"o",206835}}})}}),
 q(4904,{coords=640380002660,qg=10646,r=1,rwp=40003,u=2,g={
+qo(1,{providers={{"n",10646}},u=2}),
 s(6218,15469,{b=1,f=5,loc=45,u=2}),
 s(6217,15468,{b=1,f=3,u=2})}}),
 q(25835,{awp=40003,coords=640759007460,lvl=15,qg=40027,r=2,sourceQuests={25704,25825}}),
@@ -16422,7 +16529,8 @@ qo(1,{crs={4142,4143,4144},providers={{"i",5795}},u=2})}}),
 q(25660,{awp=40003,coords=640917007890,description="The Spirit of Tony Two-Tusk will appear and start haunting you shortly after you complete quest |cFFFFD700Two-Tusk Takedown|r.",lvl=15,qg=41058,sourceQuests={25627,25628}}),
 q(5762,{coords=640788007730,maps={224},qg=4452,qi=14542,rwp=40003,u=2}),
 q(28503,{altQuests={25479,25481},awp=40003,coords={840261003830,840430007190,840431007370,840625003000,840631007140,870265007020,870624003050,890296004840,890396001160,890450005050,1030555004790,1250259004310,1250378006380,1250478004120},isBreadcrumb=1,lvl=15,nextQuests={25486},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321},{"o",207322},{"o",208316}},r=2}),
-q(4770,{coords=640178004060,qg=10427,r=1,rwp=40003,u=2}),
+q(4770,{coords=640178004060,qg=10427,r=1,rwp=40003,u=2,g={
+qo(1,{providers={{"n",10427}},u=2})}}),
 q(25873,{awp=40003,coords=640446005000,lvl=15,qg=45271,r=2,sourceQuest=25835,g={
 qo(1,{cr=41458,providers={{"i",56139}}}),
 i(63632,{b=1,f=53,spellID=93248})}}),
@@ -16484,6 +16592,7 @@ q(25533,{awp=40003,coords=640771007440,lvl=15,qg=40487,r=1,sourceQuests={25516,2
 qo(1,{coords=640782007360,providers={{"n",40727}}}),
 qo(2,{providers={{"o",203009}}})}}),
 q(4966,{coords=640212703203,qg=10638,r=1,rwp=40003,sourceQuest=4881,u=2,g={
+qo(1,{providers={{"n",10638}},u=2}),
 s(6211,15461,{b=1,f=4,loc=47,u=2}),
 s(6212,15462,{b=1,f=5,loc=43,u=2}),
 s(6213,15463,{b=1,f=7,loc=44,u=2})}}),
@@ -17385,7 +17494,7 @@ s(26232,53566,{b=1,f=4,loc=46}),
 s(26233,53567,{b=1,f=5,loc=40}),
 s(26234,53568,{b=1,f=7,loc=46})}}),
 q(4491,{coords=780520005000,qg=9999,rwp=40003,sourceQuest=4492,u=2,g={
-qo(1,{providers={{"i",11804}},u=2}),
+qo(1,{providers={{"i",11804},{"n",9999}},u=2}),
 s(4308,11910,{b=1,f=7,loc=46,u=2}),
 s(4309,11911,{b=1,f=4,loc=46,u=2}),
 s(4310,11913,{b=1,f=6,loc=40,u=2})}}),
@@ -17434,7 +17543,8 @@ q(24714,{awp=40003,coords=780434004090,lvl=15,qg=9618,sourceQuest=24701}),
 q(4243,{coords=780464001350,qg=9618,rwp=40003,u=2}),
 q(4244,{coords=780676001680,qg=9623,rwp=40003,sourceQuest=4243,u=2,g={
 qo(1,{cost={{"i",10561,1}},u=2})}}),
-q(4245,{coords=780676001680,qg=9623,rwp=40003,sourceQuest=4244,u=2}),
+q(4245,{coords=780676001680,qg=9623,rwp=40003,sourceQuest=4244,u=2,g={
+qo(1,{providers={{"n",9623}},u=2})}}),
 q(24719,{awp=40003,coords=780708007660,lvl=15,qg=38274,sourceQuest=24854,g={
 qo(1,{crs={6505,6506,6507,6508,6581,9683,9684},providers={{"i",11477}}}),
 s(26224,53557,{b=1,f=34}),
@@ -17962,7 +18072,8 @@ qo(1,{crs={7443,7444,7445,7446},providers={{"i",12622}},u=2}),
 qo(2,{crs={7447,7448,7449},providers={{"i",12623}},u=2})}}),
 q(29032,{awp=40003,coords=830466001760,lvl=15,qg=10618,r=2,g={
 qo(1,{providers={{"i",68638}}})}}),
-q(4901,{coords=830630005940,qg=10300,r=2,rwp=40003,sourceQuest=979,u=2}),
+q(4901,{coords=830630005940,qg=10300,r=2,rwp=40003,sourceQuest=979,u=2,g={
+qo(1,{providers={{"n",10300}},u=2})}}),
 q(4882,{maps={77},qs=12558,r=1,rwp=40003,sourceQuest=4741,u=2}),
 q(28609,{awp=40003,coords=830598004910,lvl=15,qg=11191}),
 q(28544,{awp=40003,coords={840261003830,840430007190,840431007370,840625003000,840631007140,870265007020,870624003050,890296004840,890396001160,890450005050,1030555004790,1250259004310,1250378006380,1250478004120},isBreadcrumb=1,lvl=15,nextQuests={28460},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321},{"o",207322},{"o",208316}},r=2}),
@@ -18852,9 +18963,11 @@ q(9690,{c={2},coords=1100893003520,qg=17717,races={10},rwp=40003,u=2}),
 q(9529,{c={9},coords=1100744004720,maps={95},qg=16647,races={10},rwp=40003,sourceQuest=10788,u=2}),
 q(9735,{c={2},coords=1100920003880,maps={23},qg=25223,races={10},rwp=40003,sourceQuest=9725,u=2,g={
 qo(1,{coords=230836007760,providers={{"i",24284},{"o",182063}},u=2})}}),
-q(9736,{c={2},coords=1100920003880,cost={{"i",18335,1},{"i",12800,1}},qg=25223,races={10},rwp=40003,sourceQuest=9735,u=2,g={
+q(9736,{c={2},coords=1100920003880,qg=25223,races={10},rwp=40003,sourceQuest=9735,u=2,g={
 qo(1,{coords=1100545007200,cost=500000,cr=16611,providers={{"i",24286}},u=2}),
-qo(2,{coords=1100804005100,cost=1500000,cr=16683,providers={{"i",24285}},u=2})}}),
+qo(2,{coords=1100804005100,cost=1500000,cr=16683,providers={{"i",24285}},u=2}),
+qo(3,{cost={{"i",12800,1}},u=2}),
+qo(4,{cost={{"i",18335,1}},u=2})}}),
 q(9737,{c={2},coords=1100920003880,maps={317},qg=25223,races={10},rwp=40003,sourceQuest=9736,u=2,g={
 qo(1,{crs={17910,17911,17912,17913,17914},providers={{"i",24287}},u=2}),
 s(10450,25549,{b=1,c={2},f=9,r=1,u=2}),
@@ -19593,11 +19706,7 @@ r(3276,{learnedAt=80,requireSkill=197,rwp=80001,u=2}),
 r(3278,{learnedAt=150,requireSkill=197,rwp=80001,u=2}),
 r(3275,{learnedAt=40,requireSkill=197,rwp=80001,skillID=2540,u=2}),
 r(7928,{learnedAt=180,requireSkill=197,rwp=80001,u=2}),
-r(3277,{learnedAt=115,requireSkill=197,rwp=80001,u=2}),
-r(45545,{learnedAt=390,requireSkill=197}),
-r(45546,{learnedAt=425,requireSkill=197}),
-r(27033,{learnedAt=350,requireSkill=197}),
-r(27032,{learnedAt=330,requireSkill=197})}}),
+r(3277,{learnedAt=115,requireSkill=197,rwp=80001,u=2})}}),
 n(2327,{coords=840528004480,r=2,rwp=40300,u=2,g={
 r(74559,{awp=40003,collectible=false,rank=7,requireSkill=129,rwp=80001,u=2}),
 r(88893,{awp=40003,learnedAt=30,requireSkill=197,rwp=80001,skillID=2537,u=2}),
@@ -20257,6 +20366,24 @@ r(8618,{collectible=false,rank=3,requireSkill=393,rwp=80001,u=2}),
 r(10768,{collectible=false,rank=4,requireSkill=393,rwp=80001,u=2}),
 r(265855,{awp=80001,requireSkill=393,skillID=2564})}})}),
 prof(197,{
+n(56796,{awp=40300,coords=840522004540,r=2,g={
+r(88893,{learnedAt=30,requireSkill=197,skillID=2537}),
+r(74556,{learnedAt=475,requireSkill=197}),
+r(74558,{learnedAt=30,requireSkill=197,skillID=2537}),
+r(45545,{learnedAt=390,requireSkill=197}),
+r(74557,{learnedAt=500,requireSkill=197}),
+r(45546,{learnedAt=425,requireSkill=197}),
+r(3276,{learnedAt=80,requireSkill=197}),
+r(10841,{learnedAt=260,requireSkill=197}),
+r(27033,{learnedAt=350,requireSkill=197}),
+r(18630,{learnedAt=300,requireSkill=197}),
+r(7929,{learnedAt=210,requireSkill=197}),
+r(3278,{learnedAt=150,requireSkill=197}),
+r(10840,{learnedAt=240,requireSkill=197}),
+r(27032,{learnedAt=330,requireSkill=197}),
+r(18629,{learnedAt=290,requireSkill=197}),
+r(7928,{learnedAt=180,requireSkill=197}),
+r(3277,{learnedAt=115,requireSkill=197})}}),
 n(1346,{coords=840532008160,r=2,g={
 r(75156,{awp=40003,collectible=false,rank=7,requireSkill=197,rwp=80001,u=2}),
 r(264622,{awp=80001,requireSkill=197}),
@@ -20487,7 +20614,8 @@ q(396,{coords=840577004790,qg=1646,qi=2956,r=2,rwp=40003,sourceQuest=395,u=2,g={
 i(2933,{b=1,f=52,u=2})}}),
 q(58496,{awp=80300,coords=11610681002240,description="This quest is automatically offered.",lvl=50,providers={{"o",369893}},r=2}),
 q(7643,{c={2},coords=840486005000,maps={25,234},qgs={928,14566},qi=18753,r=2,rwp=40003,sourceQuest=7642,u=2,g={
-q(7645,{coords=250520005560,cost={{"i",13724,20},{"g",500000}},qg=2357,repeatable=1,u=2,g={
+q(7645,{coords=250520005560,cost=500000,qg=2357,repeatable=1,u=2,g={
+qo(1,{cost={{"i",13724,20}},u=2}),
 qo(1,{providers={{"i",18775}},questID=7643,u=2})}})}}),
 q(5676,{altQuests={5677,5678},c={5},coords=840388002660,qg=376,races={1},rwp=30002,u=2}),
 q(1942,{c={8},coords=840520008360,qg=1309,r=2,rwp=40003,sourceQuest=1940,u=2,g={
@@ -20581,7 +20709,8 @@ q(1782,{c={1},coords=840646003720,qg=5413,r=2,rwp=40003,sourceQuest=1701,u=2,g={
 s(2660,6972,{b=1,f=7,loc=42,spellID=70537,u=2})}}),
 q(1685,{altQuests={1715},c={9},coords=370444006620,isBreadcrumb=1,nextQuests={1688},qg=6121,races={1,7},rwp=40003,u=2}),
 q(1717,{c={9},coords=870476000960,isBreadcrumb=1,nextQuests={1716},qg=6120,races={1,7},rwp=40003,u=2}),
-q(1921,{c={8},coords=840495008580,cost={{"i",2589,10}},maps={48},qg=5497,races={1,7},rwp=40003,sourceQuest=1920,u=2,g={
+q(1921,{c={8},coords=840495008580,maps={48},qg=5497,races={1,7},rwp=40003,sourceQuest=1920,u=2,g={
+qo(1,{cost={{"i",2589,10}},u=2}),
 qo(2,{coords=480350002700,providers={{"i",7249},{"o",271}},u=2})}}),
 q(49976,{awp=70305,coords=840390006260,qg=132255,r=2,rwp=80001,sourceQuest=50371,u=2}),
 q(3630,{altQuests={3526,3629,3632,3633,3634,3635,3637,4181,29475,29477},coords=840550000860,learnedAt=200,qg=5518,qi=10789,r=2,requireSkill=202,rwp=40003,u=2}),
@@ -20622,7 +20751,8 @@ q(1920,{c={8},coords=840495008580,qg=5497,races={1,7},rwp=40003,sourceQuest=1919
 qo(1,{coords=840510009500,cr=6492,providers={{"i",7247},{"i",7292},{"i",7308},{"o",103574}},u=2}),
 qo(2,{coords=840496008540,providers={{"i",7247},{"o",105174}},u=2}),
 qo(3,{coords=840496008540,providers={{"i",7308},{"o",105175}},u=2})}}),
-q(2746,{coords=840732003570,cost={{"i",4306,3}},maps={37},qg=7766,r=2,rwp=40003,sourceQuest=2745,u=2,g={
+q(2746,{coords=840732003570,maps={37},qg=7766,r=2,rwp=40003,sourceQuest=2745,u=2,g={
+qo(1,{cost={{"i",4306,3}},u=2}),
 qo(2,{coords=370340005720,providers={{"i",8683},{"o",142076}},u=2})}}),
 q(1704,{c={1},coords=840646003720,isBreadcrumb=1,nextQuests={1708},qg=5413,qi=6926,races={3,7},rwp=40003,sourceQuest=1701,u=2}),
 q(32665,{awp=50200,description="This quest is automatically granted to Pandaren upon reaching the specified level.",DisablePartySync=1,isBreadcrumb=1,lc={1,"spellID",33388,"spellID",33391,"spellID",34090,"spellID",34091,"spellID",90265},lvl=10,races={25},rwp=100105,u=2}),
@@ -20630,8 +20760,9 @@ q(60971,{awp=90001,coords=840562001730,lc={1,"lvl",60},lvl=10,qg=167032,r=2,repe
 q(65896,{awp=100002,c={13},coords=840442005700,lvl=10,qg=190830,races={52},g={
 qo(1,{coords=840450006280,providers={{"n",190956}}}),
 qo(3,{coords=840408006220,providers={{"n",187459},{"n",194422},{"n",194423},{"n",194424}}})}}),
-q(32470,{awp=70305,coords=840612002280,cost={{"i",4406,1}},lc={1,"toyID",122674},qg=16908,r=2,g={
+q(32470,{awp=70305,coords=840612002280,lc={1,"toyID",122674},qg=16908,r=2,g={
 qo(1,{coords=840681006690,providers={{"i",155856}}}),
+qo(2,{cost={{"i",4406,1}}}),
 qo(3,{coords=840532008180,providers={{"i",3593}}}),
 i(122637,{awp=60100,spellID=181765})}}),
 q(7670,{c={2},coords=870234000620,isBreadcrumb=1,nextQuests={7637},qg=5149,r=2,rwp=40003,u=2}),
@@ -20803,14 +20934,17 @@ q(1794,{c={2},coords=870236000640,qg=5149,races={3},repeatable=1,rwp=40003,u=2})
 q(1793,{c={2},coords=840505004750,qg=6171,races={1},repeatable=1,rwp=40003,u=2}),
 q(1649,{c={2},coords=840505004750,cr=6171,qs=6776,r=2,rwp=40003,sourceQuests={1793,1794},u=2}),
 q(1650,{c={2},coords=840505004750,qg=6171,r=2,rwp=40003,sourceQuest=1649,u=2}),
-q(1651,{c={2},coords=520424008840,qg=6182,r=2,rwp=40003,sourceQuest=1650,u=2}),
+q(1651,{c={2},coords=520424008840,qg=6182,r=2,rwp=40003,sourceQuest=1650,u=2,g={
+qo(1,{providers={{"n",6182}},u=2})}}),
 q(1652,{c={2},coords=840505004750,qg=6171,r=2,rwp=40003,sourceQuest=1651,u=2,g={
 s(3350,9607,{b=1,c={2},f=8,u=2})}}),
 q(2607,{c={4},coords=840783007070,qg=332,r=2,rwp=40003,sourceQuest=2359,u=2}),
 q(2608,{c={4},coords=840801006990,qg=7207,r=2,rwp=40003,sourceQuest=2607,u=2,g={
 qo(1,{description="Type /lay to lie down to be examined.",u=2})}}),
-q(2609,{c={4},coords=840801006990,cost={{"i",4371,1},{"i",3372,1}},qg=7207,r=2,rwp=40003,sourceQuest=2608,u=2,g={
+q(2609,{c={4},coords=840801006990,qg=7207,r=2,rwp=40003,sourceQuest=2608,u=2,g={
 qo(1,{coords=840696007160,crs={1302,1303},providers={{"i",3421}},u=2}),
+qo(2,{cost={{"i",3372,1}},u=2}),
+qo(3,{cost={{"i",4371,1}},u=2}),
 qo(4,{coords={840399004630,840504006020},providers={{"i",8431},{"o",140911}},u=2}),
 i(8432,{b=1,f=55,spellID=10723,u=2})}}),
 q(26997,{awp=40003,coords=840851003100,qg=2439,r=2,rwp=70003,sourceQuest=26977,u=2}),
@@ -21089,7 +21223,7 @@ n(1286,{coords=840646007160,r=2,g={
 r(25320,{awp=20005,isLimited=1,itemID=20856,requireSkill=755,skillID=2524})}}),
 n(483,{coords=840666007340,r=2,sym={{"select","symselector",16},{"pop"}}}),
 n(5503,{coords=840556008560,r=2,sym={{"sub","common_vendor",4216}}}),
-n(1328,{coords=840760005340,description="Elly is walking around in the Tavern.",r=2}),
+n(1328,{coords=840760005340,description="Elly is walking around in the Tavern.",r=2,sym={{"select","itemID",1179}}}),
 n(5483,{coords=840776005320,r=2,g={
 r(25954,{itemID=21219,requireSkill=185,skillID=2548}),
 r(25704,{itemID=21099,requireSkill=185,skillID=2548})}}),
@@ -22527,7 +22661,8 @@ r(12055,{learnedAt=230,requireSkill=197,skillID=2540}),
 r(12076,{learnedAt=250,requireSkill=197,skillID=2540})}})})}),
 h(-45,{
 q(4294,{coords=900476007300,maps={78},qg=10136,r=1,rwp=40003,u=2,g={
-q(4561,{coords=900477007330,cost={{"i",12235,1}},providers={{"o",174848}},r=1,repeatable=1,u=2,g={
+q(4561,{coords=900477007330,providers={{"o",174848}},r=1,repeatable=1,u=2,g={
+qo(1,{cost={{"i",12235,1}},u=2}),
 i(15102,{description="Might contain nothing. Bring way more slime samples than you need.",u=2,g={
 qo(1,{providers={{"i",12236}},questID=4294,u=2})}})}}),
 i(12235,{crs={6556,6557,6559},description="Bring at least 30 of these back with you to the Undercity for testing.",u=2})}}),
@@ -22543,7 +22678,8 @@ qo(1,{cost={{"i",4306,60}},u=2})}}),
 q(7813,{coords=900718002900,qg=14729,r=1,rwp=40003,u=2,g={
 qo(1,{cost={{"i",2592,60}},u=2})}}),
 q(4293,{coords=900476007300,maps={77},qg=10136,r=1,rwp=40003,u=2,g={
-q(4661,{coords=900477007330,cost={{"i",12230,1}},providers={{"o",174848}},r=1,repeatable=1,u=2,g={
+q(4661,{coords=900477007330,providers={{"o",174848}},r=1,repeatable=1,u=2,g={
+qo(1,{cost={{"i",12230,1}},u=2}),
 i(15103,{description="Might contain nothing. Bring way more slime samples than you need.",u=2,g={
 qo(1,{providers={{"i",12234}},questID=4293,u=2})}})}}),
 i(12230,{crs={7086,7092,14345},description="Bring at least 15 of these back with you to the Undercity for testing.",u=2})}}),
@@ -22578,7 +22714,8 @@ q(29315,{awp=40100,coords=900622004460,isDaily=1,lvl=10,qg=4552,r=1,requireSkill
 qo(1,{providers={{"i",69899}},requireSkill=185}),
 cu(81,{requireSkill=185}),
 crit(17738,{achID=5844,awp=40200,id=2,r=1,requireSkill=185})}}),
-q(1961,{c={8},coords=900850001020,cost={{"i",2589,10}},maps={21},qg=4568,r=1,rwp=40003,sourceQuest=1960,u=2,g={
+q(1961,{c={8},coords=900850001020,maps={21},qg=4568,r=1,rwp=40003,sourceQuest=1960,u=2,g={
+qo(1,{cost={{"i",2589,10}},u=2}),
 qo(2,{crs={1867,1888,1889,1912,1913,1914,1915,3577,3578},providers={{"i",7293}},u=2})}}),
 q(3635,{altQuests={3526,3629,3630,3632,3633,3634,3637,4181,29475,29477},coords=900756007460,learnedAt=200,qg=4586,qi=10789,r=1,requireSkill=202,rwp=40003,u=2}),
 q(3526,{altQuests={3629,3630,3632,3633,3634,3635,3637,4181,29475,29477},coords=900756007460,learnedAt=200,qg=4586,qi=10789,r=1,requireSkill=202,rwp=40003,u=2}),
@@ -22730,7 +22867,7 @@ n(4569,{coords=900770005000,r=1,sym={{"select","itemID",1198,851,922,2024,2207,2
 n(4561,{coords=900640003740,r=1,g={
 r(25339,{awp=20005,isLimited=1,itemID=20854,requireSkill=755,skillID=2524}),
 r(20017,{b=1,isLimited=1,itemID=16217,requireSkill=333,skillID=2494})}}),
-n(4555,{coords=900692004890,r=1}),
+n(4555,{coords=900692004890,r=1,sym={{"select","itemID",1179}}}),
 n(6566,{awp=60100,coords={850571009000,900782007660},r=1,g={
 h(-88,{
 flt(4,{
@@ -23076,7 +23213,8 @@ q(659,{coords=250503005900,qg=2711,r=2,rwp=40003,u=2}),
 q(658,{coords=140602005380,maps={25},qg=2712,r=2,rwp=40003,sourceQuest=659,u=2,g={
 qo(1,{coords=140526006160,cr=2714,providers={{"i",4482}},u=2})}}),
 q(657,{coords=140602005380,qg=2712,r=2,rwp=40003,sourceQuest=658,u=2}),
-q(660,{coords=140602005380,qg=2713,r=2,rwp=40003,sourceQuest=657,u=2}),
+q(660,{coords=140602005380,qg=2713,r=2,rwp=40003,sourceQuest=657,u=2,g={
+qo(1,{providers={{"n",2713}},u=2})}}),
 q(661,{coords=140602005380,maps={25},qg=2712,r=2,rwp=40003,sourceQuest=660,u=2,g={
 s(6205,15455,{b=1,f=4,loc=42,u=2}),
 s(6206,15456,{b=1,f=5,loc=46,u=2})}}),
@@ -23594,9 +23732,15 @@ qo(1,{crs={2701,2715,2716,2717,2718,2719,2720,2906,2907},providers={{"i",4630}},
 s(1771,4652,{b=1,f=8,u=2}),
 s(1772,4653,{b=1,f=6,loc=47,u=2})}}),
 q(779,{providers={{"o",2933}},qis={4843,4844,4845},r=2,repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",4845,1}},u=2}),
+qo(2,{cost={{"i",4844,1}},u=2}),
+qo(3,{cost={{"i",4843,1}},u=2}),
 i(4615,{coords=150826004880,cr=2757,u=2}),
 i(4645,{coords=150814005060,cr=2759,u=2})}}),
 q(795,{providers={{"o",2933}},qis={4843,4844,4845},r=1,repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",4845,1}},u=2}),
+qo(2,{cost={{"i",4844,1}},u=2}),
+qo(3,{cost={{"i",4843,1}},u=2}),
 i(4615,{coords=150826004880,cr=2757,u=2}),
 i(4645,{coords=150814005060,cr=2759,u=2})}}),
 q(27766,{awp=40003,coords=150664005550,lvl=15,qg=46654,sourceQuest=27764,g={
@@ -24319,12 +24463,14 @@ q(28440,{awp=40003,coords=360445004440,lvl=15,qg=48568,r=1,sourceQuest=28438,g={
 qo(1,{providers={{"i",63390},{"n",48201}}})}}),
 q(28068,{awp=40003,coords=360729006520,isBreadcrumb=1,lvl=20,maps={242},providers={{"o",207304}},r=2}),
 q(28069,{awp=40003,coords=360170005170,isBreadcrumb=1,lvl=20,maps={242},providers={{"o",207303}},r=1}),
-q(7630,{c={9},coords=360124003160,cost={{"i",12360,1}},qg=14437,rwp=40003,sourceQuests={7626,7627,7628},u=2}),
+q(7630,{c={9},coords=360124003160,qg=14437,rwp=40003,sourceQuests={7626,7627,7628},u=2,g={
+qo(1,{cost={{"i",12360,1}},u=2})}}),
 q(28320,{awp=40001,coords=360735006720,lvl=15,qg=48306,r=2,sourceQuest=28327,g={
 qo(1,{providers={{"i",63681},{"n",48432}}})}}),
 q(28454,{awp=40001,coords=360547002450,lvl=15,qg=48565,r=1,sourceQuest=28453,g={
 qo(1,{providers={{"i",63681},{"n",48432}}})}}),
-q(7626,{c={9},coords=360126003160,cost={{"i",9264,2}},qg=14436,rwp=40003,sourceQuest=7564,u=2}),
+q(7626,{c={9},coords=360126003160,qg=14436,rwp=40003,sourceQuest=7564,u=2,g={
+qo(1,{cost={{"i",9264,2}},u=2})}}),
 q(28311,{awp=40003,coords=360736006710,lvl=15,qg=48307,r=2,sourceQuest=28310,g={
 qo(1,{cr=7032,providers={{"i",63421}}})}}),
 q(28443,{awp=40003,coords=360546002440,lvl=15,qg=48569,r=1,sourceQuest=28442,g={
@@ -24356,7 +24502,8 @@ s(32224,64514,{awp=40001,b=1,f=31}),
 s(32223,64513,{awp=40001,b=1,f=7,loc=41}),
 s(32222,64512,{awp=40001,b=1,f=6,loc=40}),
 s(32221,64511,{awp=40001,b=1,f=5,loc=42})}}),
-q(7628,{c={9},coords=360126003160,cost={{"i",15416,3}},qg=14436,rwp=40003,sourceQuest=7564,u=2}),
+q(7628,{c={9},coords=360126003160,qg=14436,rwp=40003,sourceQuest=7564,u=2,g={
+qo(1,{cost={{"i",15416,3}},u=2})}}),
 q(28172,{awp=40001,coords=360169005130,lvl=15,qg=47779,r=2,sourceQuest=28514,g={
 qo(1,{providers={{"i",63114},{"n",47814}}}),
 qo(2,{providers={{"i",63116},{"n",47820}}}),
@@ -25048,8 +25195,9 @@ s(28439,57562,{b=1,f=7,loc=46}),
 s(28440,57563,{b=1,f=31}),
 s(75893,131612,{awp=70003,b=1,f=6,loc=45}),
 crit(38399,{achID=4899,id=1,r=2})}}),
-q(384,{coords=270539005070,cost={{"i",2894,1}},qg=1267,r=2,g={
+q(384,{coords=270539005070,qg=1267,r=2,g={
 qo(1,{cr=1125,providers={{"i",60496}}}),
+qo(2,{cost={{"i",2894,1}}}),
 i(2888,{f=55,spellID=5004}),
 r(2795,{itemID=2889,requireSkill=185,skillID=2548})}}),
 q(310,{coords=270302004560,qg=1375,qi=2548,r=2,rwp=40003,u=2,g={
@@ -25180,7 +25328,8 @@ qo(1,{cost={{"i",3340,6}},u=2}),
 s(1327,3565,{b=1,f=4,loc=44,u=2})}}),
 q(413,{coords=270302004580,qg=1374,qi=3085,r=2,rwp=40003,sourceQuests={315,415},u=2}),
 q(1879,{altQuests={1860},c={8},coords=270474005200,isBreadcrumb=1,nextQuests={1880},qg=1228,r=2,rwp=40003,u=2}),
-q(317,{coords=270494004840,cost={{"i",769,4}},qg=1378,r=2,rwp=40003,u=2,g={
+q(317,{coords=270494004840,qg=1378,r=2,rwp=40003,u=2,g={
+qo(1,{cost={{"i",769,4}},u=2}),
 qo(2,{crs={1128,1196},providers={{"i",6952}},u=2})}}),
 q(467,{coords={480348004700,870724009360},isBreadcrumb=1,nextQuests={466},qgs={1340,2092},r=2,rwp=40003,u=2}),
 q(414,{coords=270862004880,qg=1959,qi=3086,r=2,rwp=40003,sourceQuest=413,u=2}),
@@ -25857,7 +26006,8 @@ qo(3,{crs={28610,28936,28939,28940,28941,28942,28945,28946,29000,29001,29076},pr
 s(18514,38668,{b=1,c={6},f=7,loc=45})}}),
 q(12717,{coords=1240547005740,lvl=8,qg=28919,qi=39329,sourceQuest=12716,g={
 i(39327,{b=1,f=55,spellID=52697})}}),
-q(12718,{coords=1240562005190,cost={{"i",39328,20}},lvl=8,providers={{"o",190936}},repeatable=1,sourceQuest=12717,g={
+q(12718,{coords=1240562005190,lvl=8,providers={{"o",190936}},repeatable=1,sourceQuest=12717,g={
+qo(1,{cost={{"i",39328,20}}}),
 i(39327,{b=1,f=55,spellID=52697})}}),
 q(12719,{coords=1240543005730,lvl=8,qg=28911,sourceQuest=12715,g={
 qo(1,{coords=1240523007120,providers={{"n",28945}}}),
@@ -26078,13 +26228,17 @@ ach(18616)}})}}),
 h(-19,{awp=100105,g={
 i(206374,{b=2,description="Although this is an explicit drop from bosses in Old Scholomance and Stratholme, it will not drop from indoor bosses in Stratholme living, AKA the Scarlet section of the dungeon.",maps={317}})}}),
 h(-45,{awp=100105,g={
-q(76268,{coords=230758005380,cost={{"i",206375,1}},qg=11039,repeatable=1,g={
+q(76268,{coords=230758005380,qg=11039,repeatable=1,g={
+qo(1,{cost={{"i",206375,1}}}),
 i(12844,{b=2,factionID=529,repeatable=1,spellID=17047})}}),
-q(76270,{coords=230758005380,cost={{"i",206374,10}},qg=11039,repeatable=1,g={
+q(76270,{coords=230758005380,qg=11039,repeatable=1,g={
+qo(1,{cost={{"i",206374,10}}}),
 i(12844,{b=2,factionID=529,repeatable=1,spellID=17047})}}),
-q(77243,{coords=230758005380,cost={{"i",206375,5}},qg=11039,repeatable=1,g={
+q(77243,{coords=230758005380,qg=11039,repeatable=1,g={
+qo(1,{cost={{"i",206375,5}}}),
 i(12844,{b=2,factionID=529,repeatable=1,spellID=17047})}}),
-q(77242,{coords=230758005380,cost={{"i",206374,50}},qg=11039,repeatable=1,g={
+q(77242,{coords=230758005380,qg=11039,repeatable=1,g={
+qo(1,{cost={{"i",206374,50}}}),
 i(12844,{b=2,factionID=529,repeatable=1,spellID=17047})}})}}),
 h(-58,{
 n(11536,{
@@ -26366,7 +26520,9 @@ qo(4,{coords=230220003200,u=2})}}),
 q(27555,{awp=40003,coords={230088006660,230350006930,230506002010,230530005320,230616004260,230736005190},lvl=15,qg=45400,repeatable=1,sourceQuests={27369,27372}}),
 q(5246,{coords=230488001760,maps={76},qg=10304,r=2,rwp=40003,sourceQuest=5245,u=2,g={
 qo(1,{coords=760414005250,providers={{"i",13313},{"o",176356}},u=2})}}),
-q(5247,{coords=230488001760,cost={{"i",11562,5},{"i",12655,1}},maps={69,78,234},qg=10304,r=2,rwp=40003,sourceQuest=5246,u=2,g={
+q(5247,{coords=230488001760,maps={69,78,234},qg=10304,r=2,rwp=40003,sourceQuest=5246,u=2,g={
+qo(1,{cost={{"i",12655,1}},u=2}),
+qo(2,{cost={{"i",11562,5}},u=2}),
 qo(3,{coords=690427006863,providers={{"i",16973},{"i",16974},{"o",178224}},u=2})}}),
 q(27450,{awp=40003,coords=230538005400,lvl=15,qg=45575,g={
 qo(1,{providers={{"i",61292},{"n",45650}}}),
@@ -27895,7 +28051,8 @@ s(75532,131251,{awp=70003,b=1,f=6,loc=46})}}),
 q(9487,{c={8},coords=950465002840,qg=16197,races={10},g={
 qo(1,{cr=16339,providers={{"i",23706}}})}}),
 q(9877,{coords=950548004840,qg=16240,r=1,rwp=70305,sourceQuest=9220,u=2}),
-q(9488,{c={8},coords=950465002840,cost={{"i",2589,15}},qg=16197,races={10},sourceQuest=9487,g={
+q(9488,{c={8},coords=950465002840,qg=16197,races={10},sourceQuest=9487,g={
+qo(1,{cost={{"i",2589,15}}}),
 qo(2,{crs={16350,16351,16352},providers={{"i",23707}}}),
 s(2859,7509,{b=1,c={8},f=4,loc=42})}}),
 q(9277,{coords=950723003120,qg=16463,r=1,sourceQuest=9276,g={
@@ -28087,7 +28244,7 @@ qo(2,{providers={{"n",16335}}}),
 qo(3,{providers={{"n",16337}}}),
 crit(38441,{achID=4908,awp=40003,id=1,r=1})}}),
 q(9207,{coords=950314004830,qg=16293,r=1,g={
-qo(1,{crs={16334,16335,16337},providers={{"i",22634}}})}}),
+qo(1,{crs={16334,16335,16337},providers={{"i",22634},{"o",181248},{"o",181249}}})}}),
 q(9174,{coords=950722001910,qg=16201,r=1,sourceQuest=9157,g={
 qo(1,{coords=950713001490,cr=16292,providers={{"i",22675},{"o",181157}}}),
 crit(38446,{achID=4908,awp=40003,id=2,r=1})}}),
@@ -28517,7 +28674,10 @@ qo(1,{providers={{"n",48319}}})}}),
 q(522,{coords=250508005880,cr=2434,qs=3668,r=2,rwp=40003,u=2}),
 q(523,{coords=250482005940,qg=2276,r=2,rwp=40003,sourceQuest=522,u=2,g={
 qo(1,{coords=14160560002620,cr=2306,providers={{"i",3626}},u=2})}}),
-q(565,{coords=250494005550,cost={{"i",3719,1},{"i",2321,1},{"i",2997,1}},qg=2438,r=2,rwp=40003,u=2,g={
+q(565,{coords=250494005550,qg=2438,r=2,rwp=40003,u=2,g={
+qo(1,{cost={{"i",2997,1}},u=2}),
+qo(2,{cost={{"i",2321,1}},u=2}),
+qo(3,{cost={{"i",3719,1}},u=2}),
 qo(4,{crs={2248,2249,2250,2251,2452,4504},providers={{"i",3720}},u=2}),
 s(954,2805,{b=1,f=3,u=2})}}),
 q(28733,{awp=40001,coords=250335004930,qg=49687}),
@@ -28589,9 +28749,13 @@ s(2017,5249,{b=1,f=27,u=2}),
 s(1401,3763,{b=1,f=8,u=2})}}),
 q(28538,{awp=40003,coords=250572004630,lvl=7,qg=2278,r=1,sourceQuest=28506,g={
 qo(1,{providers={{"i",64445},{"n",48741},{"n",48742}}})}}),
-q(1712,{c={1},coords=14160804006680,cost={{"i",3357,8}},maps={14,224},qg=6176,qi=6929,rwp=40003,sourceQuest=1791,u=2,g={
+q(1712,{c={1},coords=14160804006680,maps={14,224},qg=6176,qi=6929,rwp=40003,sourceQuest=1791,u=2,g={
+qo(1,{cost={{"i",3357,8}},u=2}),
 qo(2,{crs={587,588,595,597,660,671,694,697,699,701,702},providers={{"i",3901}},u=2}),
-q(1714,{c={1},coords=14160804006680,cost={{"i",4480,8},{"i",4481,8},{"i",4479,8}},qg=6176,repeatable=1,sourceQuest=1791,u=2,g={
+q(1714,{c={1},coords=14160804006680,qg=6176,repeatable=1,sourceQuest=1791,u=2,g={
+qo(1,{cost={{"i",4480,8}},u=2}),
+qo(2,{cost={{"i",4479,8}},u=2}),
+qo(3,{cost={{"i",4481,8}},u=2}),
 qo(3,{providers={{"i",6851}},questID=1712,u=2})}})}}),
 q(545,{coords=250616002085,maps={1416},qg=2410,r=1,rwp=40003,sourceQuest=544,u=2,g={
 qo(1,{providers={{"n",2358}},u=2}),
@@ -28648,7 +28812,8 @@ q(8410,_.ResolveQuestData({aqd=
 q(509,{coords=250614501905,qg=2216,r=1,rwp=40003,u=2,g={
 qo(1,{coords=250642006250,providers={{"i",3502},{"o",1723}},u=2})}}),
 q(513,{coords=250614501905,maps={90},qg=2216,qi=3506,r=1,rwp=40003,sourceQuest=509,u=2}),
-q(515,{coords=900488906921,cost={{"i",3388,1}},qg=2055,qi=3508,r=1,rwp=40003,sourceQuest=513,u=2,g={
+q(515,{coords=900488906921,qg=2055,qi=3508,r=1,rwp=40003,sourceQuest=513,u=2,g={
+qo(1,{cost={{"i",3388,1}},u=2}),
 qo(2,{crs={2368,2369,2370,2371,14277},providers={{"i",3509}},u=2}),
 qo(3,{crs={2374,2375,2376,2377,14276},providers={{"i",3510}},u=2}),
 s(1389,3749,{b=1,f=3,u=2}),
@@ -28743,7 +28908,7 @@ qo(1,{coords=250446004900,providers={{"n",48922}}}),
 qo(2,{coords=250436004980,providers={{"n",48923}}}),
 qo(3,{coords=250440005060,providers={{"n",48924}}})}}),
 q(1065,{coords=880228502090,qg=3419,qi=5628,r=1,rwp=40003,sourceQuest=1064,u=2}),
-q(8249,{coords=250714004500,lvl=20,maxReputation={349,42000},qg=7323,repeatable=1,g={
+q(8249,{coords=250714004500,description="This is most efficiently done during Anniversary with Darkmoon Faire for 2x 10% rep buff. Might also stack with other reputation buffs from overlapping events like Pilgrim's Bounty and Winds of Mysterious Fortune. However, the 50% buff from Classic Timewalking WILL NOT apply.",lvl=20,maxReputation={349,42000},qg=7323,repeatable=1,g={
 qo(1,{cost={{"i",16885,5}}}),
 i(20086,{awp=11101,b=1,rwp=20001,u=2}),
 i(25878,{awp=20100,b=1,f=36,rwp=50004,u=2})}}),
@@ -28806,10 +28971,12 @@ s(33133,65686,{b=1,f=4,loc=41}),
 s(75984,131703,{awp=70003,b=1,f=6,loc=43}),
 crit(38318,{achID=4895,id=3,r=1})}}),
 q(28747,{awp=40001,coords=250335004930,qg=49687,sourceQuest=28744}),
-q(555,{coords=250518005870,cost={{"i",3712,10}},qg=2430,r=2,requireSkill=185,rwp=40003,u=2,g={
+q(555,{coords=250518005870,qg=2430,r=2,requireSkill=185,rwp=40003,u=2,g={
+qo(1,{cost={{"i",3712,10}},requireSkill=185,u=2}),
 r(3400,{itemID=3737,requireSkill=185,skillID=2548,u=2}),
 i(3729,{f=55,lvl=11,requireSkill=185,spellID=5007,u=2})}}),
-q(7321,{coords=250623001905,cost={{"i",3712,10}},qg=2393,r=1,requireSkill=185,rwp=40003,u=2,g={
+q(7321,{coords=250623001905,qg=2393,r=1,requireSkill=185,rwp=40003,u=2,g={
+qo(1,{cost={{"i",3712,10}},requireSkill=185,u=2}),
 r(3400,{itemID=3737,requireSkill=185,skillID=2548,u=2}),
 i(3729,{f=55,lvl=11,requireSkill=185,spellID=5007,u=2})}}),
 q(538,{coords=840742000750,qg=1440,r=2,rwp=40003,sourceQuest=337,u=2}),
@@ -29985,6 +30152,7 @@ qo(1,{crs={44161,44162,45384},providers={{"i",60402}}}),
 crit(38404,{achID=4899,id=1,r=2})}}),
 q(302,{coords=870744001200,qg=1356,r=2,rwp=40003,sourceQuest=301,u=2}),
 q(309,{coords=480564006580,lvl=5,qg=2057,r=2,sourceQuest=13639,g={
+qo(1),
 s(1140,3217,{b=1,f=4,loc=45,rwp=40003,u=2}),
 s(2285,6188,{b=1,f=6,loc=47,rwp=40003,u=2}),
 s(29313,58981,{awp=40003,b=1,f=4,loc=43}),
@@ -30027,7 +30195,10 @@ qo(1,{crs={1161,1162,1163,1164,1165,1166,1167,1197},providers={{"i",2536}}}),
 crit(38400,{achID=4899,id=1,r=2})}}),
 q(27116,{awp=40003,coords=480585002910,lvl=5,qg=44870,r=2,sourceQuest=27115,g={
 crit(38413,{achID=4899,id=3,r=2})}}),
-q(418,{coords=480348004930,cost={{"i",3174,3},{"i",3173,3},{"i",3172,3}},qg=1963,r=2,rwp=40003,sym={{"select","itemID",3220}},u=2,g={
+q(418,{coords=480348004930,qg=1963,r=2,rwp=40003,sym={{"select","itemID",3220}},u=2,g={
+qo(1,{cost={{"i",3172,3}},u=2}),
+qo(2,{cost={{"i",3173,3}},u=2}),
+qo(3,{cost={{"i",3174,3}},u=2}),
 r(3371,{itemID=3679,requireSkill=185,skillID=2548,u=2})}}),
 q(26860,{awp=40003,coords=480348004920,lvl=5,qg=1963,r=2,g={
 qo(1,{cr=1186,providers={{"i",60497}}}),
@@ -30284,7 +30455,8 @@ s(30504,61093,{awp=40003,b=1,f=7,loc=47}),
 s(30503,61092,{awp=40003,b=1,f=5,loc=41}),
 s(30502,61091,{awp=40003,b=1,f=25}),
 s(75536,131255,{awp=70003,b=1,f=6,loc=41})}}),
-q(204,{coords=2240380000330,cost={{"i",2633,7}},qg=733,r=2,rwp=40003,u=2,g={
+q(204,{coords=2240380000330,qg=733,r=2,rwp=40003,u=2,g={
+qo(1,{cost={{"i",2633,7}},u=2}),
 qo(2,{coords=2240445000980,providers={{"i",2634},{"o",263},{"o",264}},u=2}),
 s(1632,4126,{b=1,f=21,u=2}),
 s(1644,4140,{b=1,f=4,loc=41,u=2})}}),
@@ -30519,7 +30691,8 @@ s(75874,131593,{awp=70003,b=1,f=6,loc=41}),
 i(61055,{b=1,f=52}),
 crit(38330,{achID=4906,id=3,r=2})}}),
 q(592,{coords=2240322002780,qg=2519,r=1,rwp=40003,sourceQuest=591,u=2,g={
-q(593,{coords=2240390005820,cost={{"i",3912,1}},qg=2530,repeatable=1,u=2,g={
+q(593,{coords=2240390005820,qg=2530,repeatable=1,u=2,g={
+qo(1,{cost={{"i",3912,1}},u=2}),
 qo(1,{providers={{"i",3913}},questID=592,u=2})}}),
 s(1639,4134,{b=1,f=28,u=2}),
 i(6723,{b=1,f=51,u=2})}}),
@@ -30991,6 +31164,7 @@ q(121,{coords=840638007540,qg=466,qi=1294,r=2,rwp=40003,sourceQuest=120,u=2}),
 q(143,{coords=490300004440,qg=344,qi=1407,r=2,rwp=40003,sourceQuest=121,u=2}),
 q(144,{coords=520562004760,qg=234,qi=1408,r=2,rwp=40003,sourceQuest=143,u=2}),
 q(219,{coords=490284001260,qg=349,r=2,rwp=40003,u=2,g={
+qo(1,{providers={{"n",349}},u=2}),
 s(1318,3555,{b=1,f=4,loc=42,u=2}),
 s(220,1275,{b=1,f=6,loc=42,u=2}),
 s(1258,3431,{b=1,f=5,loc=42,u=2})}}),
@@ -31388,8 +31562,9 @@ s(31750,63210,{b=1,f=6,loc=40}),
 s(31749,63209,{b=1,f=4,loc=42})}}),
 q(3201,{coords=870714001620,maps={48},qg=8256,qi=10022,r=2,rwp=40003,sourceQuest=3182,u=2,g={
 i(5396,{b=1,u=2})}}),
-q(4449,{coords=320655006220,cost={{"i",4306,15}},providers={{"o",173265}},rwp=40003,u=2,g={
-qo(1,{providers={{"n",5839}},u=2})}}),
+q(4449,{coords=320655006220,providers={{"o",173265}},rwp=40003,u=2,g={
+qo(1,{providers={{"n",5839}},u=2}),
+qo(2,{cost={{"i",4306,15}},u=2})}}),
 q(7723,{coords=320386002780,qg=14627,rwp=40003,u=2,g={
 qo(1,{providers={{"n",5854}},u=2}),
 s(7605,19126,{b=1,f=7,loc=44,u=2})}}),
@@ -31422,7 +31597,8 @@ q(28062,{awp=40003,coords=320500003900,lvl=15,qg=14625,sourceQuest=28060,g={
 qo(1,{coords=320428002940,providers={{"i",62925},{"n",47462}}})}}),
 q(13662,{awp=30300,coords=320388002850,lvl=15,maxReputation={59,42000},minReputation={59,21000},qg=14624,repeatable=1,sourceQuest=28064,g={
 qo(1,{cost={{"i",18945,4}}})}}),
-q(7737,{coords=320388002850,cost={{"i",18945,100}},lvl=15,maxReputation={59,42000},minReputation={59,21000},qg=14624,repeatable=1,sourceQuest=28064}),
+q(7737,{coords=320388002850,lvl=15,maxReputation={59,42000},minReputation={59,21000},qg=14624,repeatable=1,sourceQuest=28064,g={
+qo(1,{cost={{"i",18945,100}}})}}),
 q(27981,{awp=40003,coords=320384002780,lvl=15,qg=14627,sourceQuest=27965,g={
 qo(1,{crs={5852,5855},providers={{"i",62826},{"i",62827}}})}}),
 q(28582,{awp=40003,coords={840261003830,840430007190,840431007370,840625003000,840631007140,870265007020,870624003050,890296004840,890396001160,890450005050,1030555004790,1250259004310,1250378006380,1250478004120},isBreadcrumb=1,lvl=15,nextQuests={27963},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321},{"o",207322},{"o",208316}},r=2}),
@@ -31549,7 +31725,8 @@ qo(1,{cr=5840,providers={{"i",18959}},u=2}),
 qo(2,{cr=8566,providers={{"i",18960}},u=2}),
 s(7603,19124,{b=1,f=7,loc=46,u=2}),
 s(7602,19123,{b=1,f=4,loc=44,u=2})}}),
-q(3367,{coords=320638006080,qg=8284,r=2,rwp=40003,u=2}),
+q(3367,{coords=320638006080,qg=8284,r=2,rwp=40003,u=2,g={
+qo(1,{providers={{"n",8284}},u=2})}}),
 q(3368,{coords=320745001930,providers={{"o",175704}},qi=10443,r=2,rwp=40003,sourceQuest=3367,u=2}),
 q(28055,{awp=40003,coords=320408005160,lvl=15,qg=47393,sourceQuest=28052,g={
 qo(1,{providers={{"n",5843}}})}}),
@@ -32168,6 +32345,7 @@ qo(1,{cr=1088,providers={{"i",6184}},u=2}),
 i(9681,{f=55,lvl=15,spellID=1129,u=2}),
 s(3395,9682,{b=1,f=5,loc=45,u=2})}}),
 q(1393,{coords={510479003980,510654001810},providers={{"o",32569}},qg=5391,rwp=40003,u=2,g={
+qo(1,{providers={{"n",5391}},u=2}),
 s(2628,6828,{b=1,f=8,u=2})}}),
 q(9609,{awp=20001,coords=510258003180,isBreadcrumb=1,nextQuests={1396},qg=17127,r=2,rwp=40003,u=2}),
 q(28675,{awp=40003,coords={840261003830,840430007190,840431007370,840625003000,840631007140,870265007020,870624003050,890296004840,890396001160,890450005050,1030555004790,1250259004310,1250378006380,1250478004120},isBreadcrumb=1,lvl=15,nextQuests={27587},providers={{"o",206111},{"o",206294},{"o",207320},{"o",207321},{"o",207322},{"o",208316}},r=2}),
@@ -32498,7 +32676,8 @@ q(26617,{awp=40003,coords=2100412006130,cr=43454,lvl=10,qi=59142,qs=59143}),
 q(3721,{coords=2100430007200,lvl=10,qg=7406,sourceQuests={648,836,25476},g={
 p(83,{awp=11101,itemID=10398,npcID=8376,spellID=12243})}}),
 q(603,{coords=14160188007850,qg=2543,r=2,rwp=40003,sourceQuest=602,u=2}),
-q(7838,{coords=2100450002540,cost={{"i",18706,12}},lvl=10,pvp=1,qg=14508,repeatable=1,sourceQuest=7810,g={
+q(7838,{coords=2100450002540,lvl=10,pvp=1,qg=14508,repeatable=1,sourceQuest=7810,g={
+qo(1,{cost={{"i",18706,12}},pvp=1}),
 ach(396,{providers={{"i",19024}},pvp=1}),
 i(19024,{b=1,f=53,pvp=1,spellID=23506})}}),
 q(7810,{coords=2100466002610,lvl=10,pvp=1,qs=18706}),
@@ -32587,7 +32766,9 @@ q(628,{coords=2240282007760,qg=2495,rwp=40003,sourceQuest=577,u=2,g={
 qo(1,{cr=2635,providers={{"i",4105}},u=2}),
 s(1618,4109,{b=1,f=5,loc=47,u=2})}}),
 q(8554,{altQuests={618},coords=2240267007360,qg=2594,rwp=40003,sourceQuest=8553,u=2,g={
-q(619,{coords=2240497008120,cost={{"i",4595,5},{"i",4457,10}},description="Although marked as removed, this Quest is used as a Hidden Trigger for the quest '|cFFFFD700A Dish Best Served Huge|r' (26602).",providers={{"o",2289}},repeatable=1,u=2,g={
+q(619,{coords=2240497008120,description="Although marked as removed, this Quest is used as a Hidden Trigger for the quest '|cFFFFD700A Dish Best Served Huge|r' (26602).",providers={{"o",2289}},repeatable=1,u=2,g={
+qo(1,{cost={{"i",4457,10}},u=2}),
+qo(2,{cost={{"i",4595,5}},u=2}),
 qo(1,{coords=2240325008190,cr=1494,providers={{"i",3935}},questID=8554,u=2})}})}}),
 q(627,{coords=2240269507721,maps={14},qg=773,r=2,rwp=40003,u=2,g={
 qo(1,{cost={{"i",4278,4}},u=2})}}),
@@ -32776,11 +32957,13 @@ qo(1,{crs={667,669,670,672,696,780,781,782,783,784,1059},providers={{"i",1524}},
 q(577,{coords=2240282007760,qg=2495,rwp=40003,u=2,g={
 qo(1,{cr=1152,providers={{"i",4104}},u=2})}}),
 q(348,{coords=2240276007670,qg=2486,rwp=40003,u=2,g={
-q(349,{coords=2240352006040,cost={{"i",2799,10}},qg=1449,repeatable=1,u=2,g={
+q(349,{coords=2240352006040,qg=1449,repeatable=1,u=2,g={
+qo(1,{cost={{"i",2799,10}},u=2}),
 qo(1,{coords=2240352006040,cr=1514,providers={{"i",2797}},questID=348,u=2})}}),
 s(1619,4113,{b=1,f=3,u=2})}}),
 q(26597,{awp=40003,coords=2100417007280,lvl=10,qg=2486,g={
-q(26598,{coords=2100541004650,cost={{"i",2799,1}},lvl=10,qg=1449,repeatable=1,g={
+q(26598,{coords=2100541004650,lvl=10,qg=1449,repeatable=1,g={
+qo(1,{cost={{"i",2799,1}}}),
 qo(1,{coords=2100534004780,cr=1514,providers={{"i",2797}},questID=26597})}}),
 s(30855,61556,{b=1,f=4,loc=43}),
 s(30856,61558,{b=1,f=5,loc=44}),
@@ -33294,6 +33477,7 @@ qo(1,{coords={260337007500,260342007280,260359007270,260367007120,260399006600},
 q(7846,{awp=10500,coords=260596007780,qg=14757,r=1,rwp=40003,sourceQuest=7845,u=2,g={
 qo(1,{coords=260576008660,cr=10802,providers={{"i",19064}},u=2})}}),
 q(836,{coords=260494003760,lvl=10,qg=7806,sourceQuest=485,g={
+qo(1,{providers={{"n",7806}}}),
 s(3371,9645,{b=1,f=4,loc=47}),
 s(3372,9646,{b=1,f=7,loc=47})}}),
 q(7847,{awp=10500,coords=260596007780,qg=14757,r=1,rwp=40003,sourceQuest=7846,u=2,g={
@@ -33305,7 +33489,8 @@ qo(1,{crs={5428,5429,5430},providers={{"i",6257}},u=2}),
 qo(2,{crs={5268,5272,5274,5352},providers={{"i",6258}},u=2}),
 qo(3,{crs={5260,5262},providers={{"i",6259}},u=2})}}),
 q(1469,{coords=260268004840,qg=5634,qi=6287,r=2,rwp=40003,sourceQuest=1452,u=2}),
-q(2742,{coords=260306004700,qg=7780,r=1,rwp=40003,u=2}),
+q(2742,{coords=260306004700,qg=7780,r=1,rwp=40003,u=2,g={
+qo(1,{providers={{"n",7780}},u=2})}}),
 q(2782,{coords=260863005910,providers={{"o",142127}},qi=8724,r=1,rwp=40003,sourceQuest=2742,u=2}),
 q(81,{coords=260266004840,maps={85},qg=7801,qi=8685,r=1,rwp=40003,sourceQuest=77,u=2}),
 q(649,{coords=850594003680,qg=6986,r=1,rwp=40003,u=2}),
@@ -33615,7 +33800,8 @@ s(936,2754,{coords=4650722006640,cr=49422,f=26}),
 s(1153,3263,{coords=4650268003180,cr=1505,f=4,loc=46})}})}}),
 m(19,{
 h(-45,{awp=100107,g={
-q(77644,{coords=190469005760,cost={{"i",208485,1}}})}}),
+q(77644,{coords=190469005760,g={
+qo(1,{cost={{"i",208485,1}}})}})}}),
 h(-56,{awp=100205,g={
 o(421151,{coords=190405005360,g={
 cq(79444,{b=1,c={9},itemID=212984,lvl=11,spellID=433452})}})}}),
@@ -33864,8 +34050,9 @@ q(355,{coords=180617305230,qg=1500,r=1,rwp=40003,u=2}),
 q(25005,{awp=40003,coords=180545002980,qg=1500,qi=2831,r=1,sourceQuests={25004,25029}}),
 q(6321,{awp=11101,coords=180602005240,qg=1745,qi=16209,races={5}}),
 q(25012,{awp=40003,coords=180835006990,qg=37915,r=1,sourceQuest=25011}),
-q(375,{coords=180619005270,cost={{"i",2320,1}},qg=1521,r=1,rwp=40003,u=2,g={
+q(375,{coords=180619005270,qg=1521,r=1,rwp=40003,u=2,g={
 qo(1,{crs={1553,1554},providers={{"i",2876}},u=2}),
+qo(2,{cost={{"i",2320,1}},u=2}),
 s(1442,3833,{b=1,f=3,u=2}),
 s(2206,5939,{b=1,f=5,loc=44,u=2})}}),
 q(24988,{awp=40003,coords=180652006040,qg=1521,r=1,sourceQuest=24983,g={
@@ -35856,8 +36043,10 @@ qo(1,{coords=220434006960,providers={{"n",44318}}})}}),
 q(27117,{awp=40003,coords=220477006510,lvl=15,qg=44452,r=1,sourceQuests={26921,26923},g={
 qo(1,{coords=220466007160,providers={{"n",44317}}})}}),
 q(8415,{c={2},coords={840486005000,870236000660},isBreadcrumb=1,nextQuests={8414},qgs={928,5149},r=2,rwp=40003,u=2}),
-q(5521,{altQuests={5517,5524},coords=220428008380,cost={{"i",12844,25}},minReputation={529,42000},qg=10857,r=2,rwp=40003,sourceQuest=5507,sym={{"select","itemID",18182}},u=2}),
-q(5524,{altQuests={5517,5521},coords=180832006820,cost={{"i",12844,25}},minReputation={529,42000},qg=10856,r=1,rwp=40003,sourceQuest=5504,sym={{"select","itemID",18182}},u=2}),
+q(5521,{altQuests={5517,5524},coords=220428008380,minReputation={529,42000},qg=10857,r=2,rwp=40003,sourceQuest=5507,sym={{"select","itemID",18182}},u=2,g={
+qo(1,{cost={{"i",12844,25}},u=2})}}),
+q(5524,{altQuests={5517,5521},coords=180832006820,minReputation={529,42000},qg=10856,r=1,rwp=40003,sourceQuest=5504,sym={{"select","itemID",18182}},u=2,g={
+qo(1,{cost={{"i",12844,25}},u=2})}}),
 q(5092,{coords=220427008410,qg=10838,r=2,rwp=40003,sourceQuests={5066,5090,5091,10373},u=2,g={
 qo(1,{providers={{"n",1783}},u=2}),
 qo(2,{providers={{"n",1791}},u=2})}}),
@@ -35878,9 +36067,11 @@ s(31260,62186,{b=1,f=4,loc=46}),
 s(31259,62185,{b=1,f=31}),
 s(75904,131623,{awp=70003,b=1,f=6,loc=44}),
 crit(38338,{achID=4893,id=2})}}),
-q(5404,{coords=220430008360,cost={{"i",12843,1}},qg=10840,r=2,repeatable=1,rwp=40003,u=2,g={
+q(5404,{coords=220430008360,qg=10840,r=2,repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",12843,1}},u=2}),
 i(12844,{b=2,factionID=529,repeatable=1,spellID=17047,u=2})}}),
-q(5406,{coords=180832006840,cost={{"i",12843,1}},qg=10839,r=1,repeatable=1,rwp=40003,u=2,g={
+q(5406,{coords=180832006840,qg=10839,r=1,repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",12843,1}},u=2}),
 i(12844,{b=2,factionID=529,repeatable=1,spellID=17047,u=2})}}),
 q(4972,{coords=220394006680,qg=10667,rwp=40003,sourceQuest=4971,u=2,g={
 qo(1,{coords={220383006960,220389006810,220403006820,220404006640,220409006720,220413006980,220418007340,220419007230,220423006880,220427006970,220428007390,220429006840,220435007360,220447007040,220448007280,220450006580,220451007370,220464007310,220467006640,220487006970},providers={{"i",12638},{"o",175802}},u=2}),
@@ -35936,9 +36127,11 @@ qo(1,{coords=220458005340,providers={{"n",44489},{"o",205054}}}),
 qo(2,{coords=220464005420,providers={{"n",44488},{"o",294336}}}),
 qo(3,{coords=220476005320,providers={{"n",44487},{"o",205052}}})}}),
 q(8416,{c={2},coords=220522008360,qg=1854,qi=20612,r=2,rwp=40003,sourceQuest=8414,u=2}),
-q(5403,{coords=220430008360,cost={{"i",12841,10}},qg=10840,r=2,repeatable=1,rwp=40003,u=2,g={
+q(5403,{coords=220430008360,qg=10840,r=2,repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",12841,10}},u=2}),
 i(12844,{b=2,factionID=529,repeatable=1,spellID=17047,u=2})}}),
-q(5407,{coords=180832006840,cost={{"i",12841,10}},qg=10839,r=1,repeatable=1,rwp=40003,u=2,g={
+q(5407,{coords=180832006840,qg=10839,r=1,repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",12841,10}},u=2}),
 i(12844,{b=2,factionID=529,repeatable=1,spellID=17047,u=2})}}),
 q(27156,{awp=40003,coords=220432001590,lvl=15,qg=45157,g={
 qo(1,{providers={{"n",45162}}})}}),
@@ -35954,8 +36147,10 @@ q(5060,{coords=220474004970,providers={{"o",175924}},qs=12739,rwp=40003,u=2,g={
 s(4888,13474,{b=1,f=31,u=2}),
 i(13475,{b=1,f=52,u=2})}}),
 q(26936,{awp=40003,coords=180833006900,lvl=15,qg=10837,r=1,sourceQuests={26930,26933,26978}}),
-q(5507,{coords=220428008380,cost={{"i",12844,10}},minReputation={529,21000},qg=10857,r=2,rwp=40003,u=2}),
-q(5504,{coords=180832006820,cost={{"i",12844,10}},minReputation={529,21000},qg=10856,r=1,rwp=40003,u=2}),
+q(5507,{coords=220428008380,minReputation={529,21000},qg=10857,r=2,rwp=40003,u=2,g={
+qo(1,{cost={{"i",12844,10}},u=2})}}),
+q(5504,{coords=180832006820,minReputation={529,21000},qg=10856,r=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",12844,10}},u=2})}}),
 q(27017,{awp=40003,coords=220506005250,lvl=15,qg=44458,sourceQuest=26957,g={
 qo(1,{coords=220649005950,providers={{"i",60770},{"o",205153}}}),
 qo(2,{coords=220649005950,providers={{"i",60771},{"o",205154}}}),
@@ -35965,9 +36160,11 @@ s(31268,62196,{b=1,f=5,loc=42}),
 s(31267,62195,{b=1,f=4,loc=47}),
 s(75912,131631,{awp=70003,b=1,f=6,loc=41}),
 s(75913,131632,{awp=70003,b=1,f=6,loc=42})}}),
-q(5402,{coords=220430008360,cost={{"i",12840,20}},qg=10840,r=2,repeatable=1,rwp=40003,u=2,g={
+q(5402,{coords=220430008360,qg=10840,r=2,repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",12840,20}},u=2}),
 i(12844,{b=2,factionID=529,repeatable=1,spellID=17047,u=2})}}),
-q(5408,{coords=180832006840,cost={{"i",12840,20}},qg=10839,r=1,repeatable=1,rwp=40003,u=2,g={
+q(5408,{coords=180832006840,qg=10839,r=1,repeatable=1,rwp=40003,u=2,g={
+qo(1,{cost={{"i",12840,20}},u=2}),
 i(12844,{b=2,factionID=529,repeatable=1,spellID=17047,u=2})}}),
 q(5237,{coords=220427008410,qg=10838,r=2,rwp=40003,sourceQuest=5226,u=2,g={
 s(6461,15801,{b=1,f=25,u=2}),
@@ -36509,7 +36706,8 @@ q(135,{coords=520563004760,qg=234,qi=1327,r=2,rwp=40003,sourceQuest=132,u=2}),
 q(141,{coords=840758005980,qg=332,qi=1353,r=2,rwp=40003,sourceQuest=135,u=2}),
 q(142,{coords=520563004760,qg=234,r=2,rwp=40003,sourceQuest=141,u=2,g={
 qo(1,{coords=520456006860,cr=550,providers={{"i",1381}},u=2})}}),
-q(155,{coords=520556004750,qg=467,r=2,rwp=40003,sourceQuest=142,u=2}),
+q(155,{coords=520556004750,qg=467,r=2,rwp=40003,sourceQuest=142,u=2,g={
+qo(1,{providers={{"n",467}},u=2})}}),
 q(64,{coords=520600001940,qg=237,r=2,rwp=40003,u=2,g={
 qo(1,{coords=520493001950,providers={{"i",841},{"o",290}},u=2})}}),
 q(9,{coords=520560003120,qg=233,r=2,rwp=40003,u=2,g={
@@ -40032,7 +40230,8 @@ s(13397,29934,{b=1,f=6,loc=40}),
 s(13393,29930,{b=1,f=5,loc=46}),
 s(13404,29941,{b=1,f=6,loc=42}),
 s(13391,29928,{b=1,f=4,loc=46})}}),
-q(9483,{coords=1000272006200,cost={{"i",29112,1}},description="Only available during |cFFFFD700Arelion's Mistress|r.",lvl=10,qg=17226,r=1,repeatable=1,g={
+q(9483,{coords=1000272006200,description="Only available during |cFFFFD700Arelion's Mistress|r.",lvl=10,qg=17226,r=1,repeatable=1,g={
+qo(1,{cost={{"i",29112,1}}}),
 qo(1,{coords=1000271006210,cr=17226,providers={{"i",23693}},questID=9472})}}),
 q(10057,{coords=1000508006030,lvl=10,qg=16827,r=2,sourceQuest=10050,g={
 qo(1,{coords=1000537008110,providers={{"n",16977}}}),
@@ -40897,13 +41096,17 @@ s(10477,25583,{b=1,f=5,loc=45}),
 s(10479,25585,{b=1,f=7,loc=46}),
 s(10478,25584,{b=1,f=6,loc=44}),
 crit(38666,{achID=1192,id=5,r=2})}}),
-q(10076,{coords=1070412004420,cost={{"i",26043,10}},description="This quest is only accessible when the Alliance controls Halaa.",lvl=15,qg=18817,r=2,g={
+q(10076,{coords=1070412004420,description="This quest is only accessible when the Alliance controls Halaa.",lvl=15,qg=18817,r=2,g={
+qo(1,{cost={{"i",26043,10}}}),
 i(26044,{b=1})}}),
-q(10077,{coords=1070412004420,cost={{"i",26043,10}},description="This quest is only accessible when the Alliance controls Halaa.",lvl=15,qg=18817,r=2,repeatable=1,sourceQuest=10076,g={
+q(10077,{coords=1070412004420,description="This quest is only accessible when the Alliance controls Halaa.",lvl=15,qg=18817,r=2,repeatable=1,sourceQuest=10076,g={
+qo(1,{cost={{"i",26043,10}}}),
 i(26044,{b=1})}}),
-q(10074,{coords=1070412004420,cost={{"i",26042,10}},description="This quest is only accessible when the Horde controls Halaa.",lvl=15,qg=18816,r=1,g={
+q(10074,{coords=1070412004420,description="This quest is only accessible when the Horde controls Halaa.",lvl=15,qg=18816,r=1,g={
+qo(1,{cost={{"i",26042,10}}}),
 i(26044,{b=1})}}),
-q(10075,{coords=1070412004420,cost={{"i",26042,10}},description="This quest is only accessible when the Horde controls Halaa.",lvl=15,qg=18816,r=1,repeatable=1,sourceQuest=10074,g={
+q(10075,{coords=1070412004420,description="This quest is only accessible when the Horde controls Halaa.",lvl=15,qg=18816,r=1,repeatable=1,sourceQuest=10074,g={
+qo(1,{cost={{"i",26042,10}}}),
 i(26044,{b=1})}}),
 q(10004,{coords=1070274004200,lvl=15,maps={111},qg=18417,qi=25751,sourceQuest=10001}),
 q(9797,{coords=1020320005040,isBreadcrumb=1,lvl=15,nextQuests={9888},qg=18091,r=1}),
@@ -50339,8 +50542,10 @@ q(12310,{coords=1160318006010,lvl=15,qg=26875,r=2,sourceQuest=12308,g={
 qo(1,{providers={{"n",27546}}}),
 qo(2,{providers={{"n",27547}}})}}),
 q(12294,{coords=1160347005560,lvl=15,qg=27469,r=2,sourceQuest=12293}),
-q(12446,{coords=1160230008000,cost={{"i",37664,1}},lvl=15,pvp=1,qg=27495,r=2,repeatable=1,rwp=40001,sourceQuest=12443,u=2}),
-q(12434,{coords=1160111007660,cost={{"i",37664,1}},lvl=15,pvp=1,qg=27565,r=1,repeatable=1,rwp=40001,sourceQuest=12433,u=2}),
+q(12446,{coords=1160230008000,lvl=15,pvp=1,qg=27495,r=2,repeatable=1,rwp=40001,sourceQuest=12443,u=2,g={
+qo(1,{cost={{"i",37664,1}},pvp=1,u=2})}}),
+q(12434,{coords=1160111007660,lvl=15,pvp=1,qg=27565,r=1,repeatable=1,rwp=40001,sourceQuest=12433,u=2,g={
+qo(1,{cost={{"i",37664,1}},pvp=1,u=2})}}),
 q(12295,{coords=1160318006010,lvl=15,qg=26875,r=2,sourceQuest=12294}),
 q(12074,{coords=1160651004760,isBreadcrumb=1,lvl=15,nextQuests={11982},qg=26666,r=1}),
 q(12165,{coords=1160652004750,lvl=15,qg=27221,r=1,sourceQuest=12195,g={
@@ -50789,8 +50994,9 @@ crit(39114,{achID=1357,id=1,r=1})}}),
 q(11990,{coords=1160164004780,lvl=15,qg=26423,sourceQuest=11989,g={
 qo(1,{providers={{"i",37085},{"o",188600}}}),
 qo(2,{providers={{"i",35795},{"o",188351}}})}}),
-q(12068,{coords=1160449002830,cost={{"i",36758,5}},lvl=15,qg=26701,sourceQuest=12802,g={
+q(12068,{coords=1160449002830,lvl=15,qg=26701,sourceQuest=12802,g={
 qo(1,{providers={{"i",36757},{"o",188461}}}),
+qo(2,{cost={{"i",36758,5}}}),
 s(18571,39022,{b=1,f=5,loc=40}),
 s(18599,39051,{b=1,f=6,loc=47}),
 s(18635,39089,{b=1,f=7,loc=46}),
@@ -56755,7 +56961,8 @@ q(32614,{isDaily=1,lvl=35,qg=70022,repeatable=1,g={
 qo(1,{cost={{"i",94288,9}}})}}),
 q(32615,{isDaily=1,lvl=35,qg=70022,repeatable=1,g={
 qo(1,{cost={{"i",94288,99}}})}}),
-q(32616,{cost={{"i",94288,999}},lvl=35,qg=70022,repeatable=1,g={
+q(32616,{lvl=35,qg=70022,repeatable=1,g={
+qo(1,{cost={{"i",94288,999}}}),
 p(1185,{itemID=94190,npcID=69848,spellID=138285})}}),
 q(32617,{lvl=35,qg=70022,repeatable=1,g={
 qo(1,{cost={{"i",94288,9999}}}),
@@ -76190,8 +76397,8 @@ de(22399,{awp=120105,cost={{"c",1220,500},{"g",10000000}},itemID=284264,spellID=
 de(2517,{awp=110207,cost=150000000,itemID=246851,spellID=1244123})}}),
 n(97332,{coords=6270372005560,sym={{"sub","common_vendor",29702}}}),
 n(97342,{coords=6270377005560,sym={{"sub","common_vendor",29491}}}),
-n(275126,{awp=120107,coords=6270381004150,g={
-de(28452,{cost={{"c",1220,200},{"g",5000000}},itemID=284863,spellID=1317210})}}),
+n(275126,{awp=120107,coords=6270381004150,description="Access via the Mail Tube at (33.48, 31.64)",g={
+de(28452,{cost={{"c",1220,200},{"g",5000000}},itemID=284863,sourceQuests={41368,41411},spellID=1317210})}}),
 n(93543,{coords=6270396003510,g={
 i(139599,{b=1,cost=2500000000,f=52,lvl=40,spellID=220989})}}),
 n(97529,{description="Wanders around the city.",g={
@@ -95472,7 +95679,7 @@ q(47439,{altQuests={47440},coords=11650424000900,DisablePartySync=1,lvl=10,qg=12
 qo(1,{coords=8620482003220,providers={{"n",127444}}}),
 crit(37954,{achID=11861,id=6,r=1})}}),
 q(49421,{coords=11640411007220,isBreadcrumb=1,lvl=10,nextQuests={49965},qg=141555,r=1,sourceQuests={50433,51111}}),
-q(56249,{coords=11650353000770,description="You need to get Trashmaster's Mantle from K.U.-J.0. boss in Mechagon for this quest.",lvl=10,qg=126334,r=1,g={
+q(56249,{coords=11650353000770,description="You need to get Trashmaster's Mantle from K.U.-J.0. boss in Mechagon for this quest.",lvl=10,qg=126334,r=1,sourceQuest=47442,g={
 qo(2,{cost={{"i",168970,1}}}),
 s(105102,169394,{b=1,f=3,lvl=50}),
 title(324)}}),
@@ -97801,7 +98008,7 @@ qo(1,{coords=8640644002280,cr=134250,providers={{"i",157866}}})}}),
 q(48315,{coords=8640488007440,lvl=30,providers={{"o",281639}},r=1,sourceQuest=50539,g={
 qo(1,{coords={8640499007320,8640510007240},providers={{"i",157864},{"o",281558}}})}}),
 q(48529,{coords=8640433007530,lvl=30,qg=126576,r=1,sourceQuest=51573}),
-q(56250,{coords=8640362003680,description="You need to get Trashmaster's Mantle from K.U.-J.0. boss in Mechagon for this quest.",lvl=10,qg=136559,r=2,g={
+q(56250,{coords=8640362003680,description="You need to get Trashmaster's Mantle from K.U.-J.0. boss in Mechagon for this quest.",lvl=10,qg=136559,r=2,sourceQuest=51145,g={
 qo(2,{cost={{"i",168970,1}}}),
 s(105102,169394,{b=1,f=3,lvl=50}),
 title(324)}}),
@@ -109842,7 +110049,7 @@ qo(2,{cr=168855,providers={{"i",178996}}}),
 qo(3,{crs={156636,168724,168850},providers={{"i",178997}}})}}),
 q(60487,{coords=15250695005330,lvl=10,qg=168698,sourceQuest=57173,g={
 qo(1,{providers={{"i",179002},{"o",352452}}})}}),
-q(61432,{lvl=10,qs=180834,repeatable=1,g={
+q(61432,{coords=15250614006380,lvl=10,qg=156822,repeatable=1,g={
 qo(1,{providers={{"i",180834},{"o",351541}}})}}),
 q(62189,{coords=15250311005510,lvl=10,qs=182738}),
 q(60501,{description="Defeat Sire Denathrius on any difficulty in Castle Nathria to start this quest.",lvl=60,qs=179358,g={
@@ -115292,7 +115499,7 @@ ach(18384,{
 p(3555,{b=1,itemID=205165,npcID=204369,spellID=408330}),
 crit(64575,{achID=19483,awp=100206,id=7})})}),
 h(-45,{
-q(72664,{lvl=10,maps={2022,2023,2024,2025,2112,2133},qg=197478,g={
+q(72664,{coords=21120130005850,lvl=10,maps={2022,2023,2024,2025,2133},qgs={197478,214121},g={
 sp(419215)}}),
 q(72665,{coords=20220622007340,lvl=10,qg=187130,sourceQuest=72664}),
 q(72666,{coords=20220551006360,lvl=10,qg=191881,sourceQuest=72665}),
@@ -116779,8 +116986,10 @@ r(424694,{requireSkill=2886,u=5}),
 r(424736,{requireSkill=2886,u=5}),
 r(424538,{requireSkill=2886,u=5})}}),
 h(-45,{requireSkill=2886,g={
-q(78427,{coords=22000525006250,cost={{"i",210041,1}},isWeekly=1,lvl=10,maxReputation={2574,20},qg=211240,requireSkill=2886,sourceQuests={77283,77887},sqreq=1}),
-q(78428,{coords=22000525006250,cost={{"i",210041,5}},isWeekly=1,lvl=10,maxReputation={2574,20},qg=211240,requireSkill=2886,sourceQuest=78427})}})}}),
+q(78427,{coords=22000525006250,isWeekly=1,lvl=10,maxReputation={2574,20},qg=211240,requireSkill=2886,sourceQuests={77283,77887},sqreq=1,g={
+qo(1,{cost={{"i",210041,1}},requireSkill=2886})}}),
+q(78428,{coords=22000525006250,isWeekly=1,lvl=10,maxReputation={2574,20},qg=211240,requireSkill=2886,sourceQuest=78427,g={
+qo(1,{cost={{"i",210041,5}},requireSkill=2886})}})}})}}),
 h(-56,{
 o(409849,{coords=22000608004490,isDaily=1,questID=78911,g={
 i(210737,{b=1})}}),
@@ -119963,7 +120172,7 @@ qo(1,{coords=20250572008110,providers={{"o",380920}}}),
 qo(2,{providers={{"n",187232},{"n",187239},{"n",187264},{"n",187265},{"n",187540},{"n",191374}}}),
 qo(3,{coords={20250572008520,20250574008100,20250576008460,20250582008600},providers={{"n",187244},{"n",187266},{"n",187677},{"n",195322}}})}}),
 q(71225,{coords=20250530004020,isWorldQuest=1,pvp=1,g={
-crit(55957,{achID=16599,id=2,providers={{"n",197650}},pvp=1})}}),
+crit(55958,{achID=16599,id=4,providers={{"n",197409}},pvp=1})}}),
 q(70073,{coords=20250509006820,isWorldQuest=1,g={
 qo(1,{providers={{"n",194744}}})}}),
 q(71160,{coords=20250499005940,isWorldQuest=1,g={
@@ -143554,9 +143763,9 @@ q(92583,{coords=24130718006440,isWorldQuest=1,g={
 qo(1,{coords={24130472005000,24130712006670,24130717006530,24130718006670},providers={{"n",243776},{"n",243778},{"n",243780},{"n",248986}}})}}),
 q(93046,{coords=24130313008550,isWorldQuest=1,g={
 qo(1,{providers={{"n",253808}}}),
-qo(2,{providers={{"i",256138},{"o",587388}}}),
-qo(3,{providers={{"i",256143},{"o",587411}}}),
-qo(4,{providers={{"i",256144},{"o",587412}}}),
+qo(2,{coords=24130302008670,providers={{"i",256138},{"o",587388}}}),
+qo(3,{coords=24130320008750,providers={{"i",256143},{"o",587411}}}),
+qo(4,{coords=24130330008470,providers={{"i",256144},{"o",587412}}}),
 qo(5,{coords=24130348008550,providers={{"i",256145},{"o",587413}}})}}),
 q(91927,{coords=24130612005660,isWorldQuest=1,g={
 qo(1,{coords=24130634005720,providers={{"n",249055}}})}}),

@@ -1,7 +1,7 @@
 ---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local ach,cl,cq,crit,cu,de,en,flt,h,i,ill,mm,mnt,n,o,p,q,s,settings,title,toy,x=_.CreateAchievement,_.CreateCharacterClass,_.CreateCharacterUnlockQuest,_.CreateAchievementCriteria,_.CreateCurrencyClass,_.CreateDecor,_.CreateEnsemble,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateIllusion,_.CreateMountMod,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateQuest,_.CreateItemSource,_.Settings,_.CreateTitle,_.CreateToy,_.CreateExpansion;
+local ach,cl,cq,crit,cu,de,en,flt,h,i,ill,mm,mnt,n,o,p,q,qo,s,settings,title,toy,x=_.CreateAchievement,_.CreateCharacterClass,_.CreateCharacterUnlockQuest,_.CreateAchievementCriteria,_.CreateCurrencyClass,_.CreateDecor,_.CreateEnsemble,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateIllusion,_.CreateMountMod,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateQuest,_.CreateQuestObjective,_.CreateItemSource,_.Settings,_.CreateTitle,_.CreateToy,_.CreateExpansion;
 categories.Promotions=
 h(-736,{SortPriority=90,g={
 h(-514,{awp=90005,g={
@@ -345,7 +345,7 @@ ach(14283,{providers={{"s",307932}},u=2}),
 mnt(307932,{u=2}),
 h(-45,{u=2,g={
 q(57686,{description="You need to purchase Shadowlands Heroic Edition to spawn the questgiver from the guiding orb on the back of Ensorcelled Everwyrm.",lvl=50,qg=158635,u=2,g={
-i(172954,{u=2}),
+qo(1,{providers={{"i",172954}},u=2}),
 s(106490,172078,{f=3,u=2}),
 s(106491,172079,{f=2,loc=43,u=2}),
 s(106492,172080,{f=2,loc=44,u=2}),
@@ -409,7 +409,7 @@ s(190686,209334,{f=2,loc=41}),
 s(191197,210020,{f=2,loc=44}),
 s(190685,209333,{f=2,loc=40})}})}}),
 q(81993,{awp=110000,coords=21120383009490,lvl=10,qg=222277,sr=1,u=2,g={
-i(220737,{sr=1,u=2}),
+qo(1,{providers={{"i",220737}},sr=1,u=2}),
 s(218742,220710,{f=2,loc=47,sr=1,u=2}),
 s(218741,220709,{f=2,loc=42,sr=1,u=2}),
 s(218748,220716,{f=2,loc=45,sr=1,u=2}),
@@ -438,8 +438,10 @@ s(218754,220722,{f=2,loc=40,sr=1,u=2}),
 s(218755,220723,{f=2,loc=46,sr=1,u=2}),
 s(218758,220726,{f=2,loc=43,sr=1,u=2})}}),
 q(84908,{awp=110000,DisablePartySync=1,lc={1,"questID",83024},lvl=70,sr=1,u=2}),
-q(83024,{awp=110000,coords=23390353003820,lvl=70,qg=225347,sr=1,sym={{"select","questID",81993},{"pop"}},u=2}),
+q(83024,{awp=110000,coords=23390353003820,lvl=70,qg=225347,sr=1,sym={{"select","questID",81993},{"pop"},{"is","itemID"}},u=2,g={
+qo(1,{providers={{"i",220737}},sr=1,u=2})}}),
 q(81994,{awp=110000,coords=21120383009490,lvl=10,qg=222277,sourceQuests={81993,83024},sr=1,u=2,g={
+qo(1,{providers={{"i",220737}},sr=1,u=2}),
 s(218740,220708,{f=2,loc=42,sr=1,u=2}),
 s(218738,220706,{f=2,loc=45,sr=1,u=2}),
 s(218737,220705,{f=2,loc=41,sr=1,u=2}),
@@ -455,7 +457,8 @@ s(218761,220729,{f=2,loc=45,sr=1,u=2}),
 s(218760,220728,{f=2,loc=41,sr=1,u=2}),
 s(218762,220730,{f=2,loc=44,sr=1,u=2}),
 s(218759,220727,{f=2,loc=40,sr=1,u=2})}}),
-q(83025,{awp=110000,coords=23390353003820,lvl=70,qg=225347,sr=1,sym={{"select","questID",81994},{"pop"}},u=2}),
+q(83025,{awp=110000,coords=23390353003820,lvl=70,qg=225347,sr=1,sym={{"select","questID",81994},{"pop"},{"is","itemID"}},u=2,g={
+qo(1,{providers={{"i",220737}},sr=1,u=2})}}),
 q(77793,{collectible=false,coords=21330386006060,isDaily=1,lvl=10,qg=202524,repeatable=1,sourceQuests={68795,72366},sqreq=1,sr=1,u=2,g={
 ach(18925,{sr=1,u=2,g={
 crit(61861,{achID=18928,id=6,u=2})}}),
@@ -504,6 +507,10 @@ toy(208704,{b=1,u=2}),
 toy(208883,{b=1,u=2}),
 p(4266,{b=1,itemID=208751,npcID=209681,spellID=420759,u=2}),
 q(82809,{awp=110000,qg=209681,u=2,g={
+qo(1,{coords=21120383009490,providers={{"n",222277}},u=2}),
+qo(2,{providers={{"n",224716}},u=2}),
+qo(3,{providers={{"n",224717}},u=2}),
+qo(4,{providers={{"n",224718}},u=2}),
 p(4590,{b=1,itemID=224259,npcID=224716,spellID=452222,u=2}),
 p(4589,{b=1,itemID=224261,npcID=224717,spellID=452221,u=2}),
 p(4591,{b=1,itemID=224260,npcID=224718,spellID=452223,u=2})}})}})}}),
@@ -1559,7 +1566,8 @@ h(-45,{
 q(73183,{qs=204731,rwp=100200,u=2}),
 q(75625,{qs=205189,r=2,rwp=100200,u=2}),
 q(75626,{qs=205190,r=1,rwp=100200,u=2}),
-q(75221,{coords=21120480004640,cost={{"i",202162,1}},qg=201230,repeatable=1,g={
+q(75221,{coords=21120480004640,qg=201230,repeatable=1,g={
+qo(1,{cost={{"i",202162,1}}}),
 i(202163,{spellID=398642,g={
 toy(201931,{b=1}),
 toy(202261,{b=1}),
@@ -1568,7 +1576,8 @@ toy(202856,{b=1}),
 toy(202859,{b=1}),
 toy(202862,{b=1}),
 toy(202865,{b=1})}})}}),
-q(75709,{coords=840286004160,cost={{"i",202162,1}},qg=201230,r=2,repeatable=1,g={
+q(75709,{coords=840286004160,qg=201230,r=2,repeatable=1,g={
+qo(1,{cost={{"i",202162,1}}}),
 i(202163,{spellID=398642,g={
 toy(201931,{b=1}),
 toy(202261,{b=1}),
@@ -1577,7 +1586,8 @@ toy(202856,{b=1}),
 toy(202859,{b=1}),
 toy(202862,{b=1}),
 toy(202865,{b=1})}})}}),
-q(75711,{coords=850508008220,cost={{"i",202162,1}},qg=201230,r=1,repeatable=1,g={
+q(75711,{coords=850508008220,qg=201230,r=1,repeatable=1,g={
+qo(1,{cost={{"i",202162,1}}}),
 i(202163,{spellID=398642,g={
 toy(201931,{b=1}),
 toy(202261,{b=1}),
@@ -1586,37 +1596,52 @@ toy(202856,{b=1}),
 toy(202859,{b=1}),
 toy(202862,{b=1}),
 toy(202865,{b=1})}})}}),
-q(72809,{cost={{"i",202162,1}},repeatable=1,g={
+q(72809,{repeatable=1,g={
+qo(1,{cost={{"i",202162,1}}}),
 i(202163,{spellID=398642})}}),
 q(75223,{qs=202395,repeatable=1,g={
 i(202395,{spellID=405852})}}),
-q(73171,{cost={{"i",202395,1}},providers={{"o",384744}},g={
+q(73171,{providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57983,{achID=17360,id=1})}}),
-q(73389,{cost={{"i",202395,1}},providers={{"o",384744}},g={
+q(73389,{providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57987,{achID=17360,id=6})}}),
-q(73371,{cost={{"i",202395,1}},providers={{"o",384744}},g={
+q(73371,{providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57985,{achID=17360,id=3})}}),
-q(73174,{cost={{"i",202395,1}},lc={1,"achID",17347},providers={{"o",384744}},g={
+q(73174,{lc={1,"achID",17347},providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57984,{achID=17360,id=2})}}),
-q(73386,{cost={{"i",202395,1}},providers={{"o",384744}},g={
+q(73386,{providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57986,{achID=17360,id=4})}}),
-q(73388,{cost={{"i",202395,1}},providers={{"o",384744}},g={
+q(73388,{providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57975,{achID=17360,id=5})}}),
-q(73390,{cost={{"i",202395,1}},providers={{"o",384744}},g={
+q(73390,{providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57982,{achID=17360,id=7})}}),
-q(73173,{cost={{"i",202395,1}},providers={{"o",384744}},g={
+q(73173,{providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57988,{achID=17361,id=1})}}),
-q(73392,{cost={{"i",202395,1}},providers={{"o",384744}},g={
+q(73392,{providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57993,{achID=17361,id=6})}}),
-q(73372,{cost={{"i",202395,1}},providers={{"o",384744}},g={
+q(73372,{providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57990,{achID=17361,id=3})}}),
-q(73175,{cost={{"i",202395,1}},providers={{"o",384744}},g={
+q(73175,{providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57989,{achID=17361,id=2})}}),
-q(73387,{cost={{"i",202395,1}},providers={{"o",384744}},g={
+q(73387,{providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57991,{achID=17361,id=4})}}),
-q(73391,{cost={{"i",202395,1}},providers={{"o",384744}},g={
+q(73391,{providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57992,{achID=17361,id=5})}}),
-q(73393,{cost={{"i",202395,1}},providers={{"o",384744}},g={
+q(73393,{providers={{"o",384744}},g={
+qo(1,{cost={{"i",202395,1}}}),
 crit(57994,{achID=17361,id=7})}})}),
 h(-56,{
 o(385958,{type="AsGenericObjectContainer",g={

@@ -1,0 +1,246 @@
+12.2.0.71569
+ach(62848),	-- The Mantle Vault Glyph Hunter
+ach(62849),	-- Skyriding Glyphs: Fractalite Quarry
+ach(62850),	-- Skyriding Glyphs: The Infinite Deep
+ach(62851),	-- Skyriding Glyphs: Devouring Ingress
+ach(62852),	-- Skyriding Glyphs: Rumbleskar
+ach(62853),	-- Skyriding Glyphs: Shining Reach
+ach(62854),	-- Skyriding Glyphs: The Bleedout
+ach(62855),	-- Skyriding Glyphs: The Eastern Conduits
+ach(62856),	-- Skyriding Glyphs: Darkwell Terminus
+ach(63255),	-- Thraegar's Stand
+ach(63256),	-- Heroic: Thraegar's Stand
+ach(63257),	-- Mythic: Thraegar's Stand
+ach(63399),	-- Aquatic Battler of Pandaria
+ach(63401),	-- Beast Battler of Pandaria
+ach(63402),	-- Critter Battler of Pandaria
+ach(63403),	-- Dragonkin Battler of Pandaria
+ach(63404),	-- Elemental Battler of Pandaria
+ach(63405),	-- Flying Battler of Pandaria
+ach(63406),	-- Humanoid Battler of Pandaria
+ach(63407),	-- Magic Battler of Pandaria
+ach(63408),	-- Mechanical Battler of Pandaria
+ach(63409),	-- Undead Battler of Pandaria
+ach(63410),	-- Family Battler of Pandaria
+ach(63414),	-- The Mantle Vault Safari
+ach(63832),	-- Adventurer of the Prism
+ach(63833),	-- Veteran of the Prism
+ach(63834),	-- Champion of the Prism
+ach(63835),	-- Hero of the Prism
+ach(63836),	-- Myth of the Prism
+ach(63837),	-- Big Prey Hunter (Season 3)
+ach(64036),	-- Prey: Agony Mode I
+ach(64037),	-- Prey: Agony Mode II
+ach(64038),	-- Prey: Agony Mode III
+ach(64064),	-- Twilight Marshal: Midnight Season 3
+ach(64065),	-- Twilight Warlord: Midnight Season 3
+ach(64066),	-- Twilight Legend: Midnight Season 3
+ach(64067),	-- Twilight Gladiator: Midnight Season 3
+ach(64068),	-- Hero of the Alliance: Twilight
+ach(64069),	-- Hero of the Horde: Twilight
+ach(64105),	-- Combatant I: Midnight Season 3
+ach(64106),	-- Combatant II: Midnight Season 3
+ach(64107),	-- Challenger I: Midnight Season 3
+ach(64108),	-- Challenger II: Midnight Season 3
+ach(64109),	-- Rival I: Midnight Season 3
+ach(64110),	-- Rival II: Midnight Season 3
+ach(64111),	-- Duelist: Midnight Season 3
+ach(64112),	-- Elite: Midnight Season 3
+ach(64113),	-- Gladiator: Midnight Season 3
+ach(64114),	-- Strategist: Midnight Season 3
+ach(64115),	-- Legend: Midnight Season 3
+ach(64116),	-- Battle Mender: Midnight Season 3
+ach(64117),	-- Twilight Gladiator's Goredrake
+ach(64141),	-- The Fire Within
+ach(64143),	-- Midnight Delves: Tier 4 (Season 3)
+ach(64144),	-- Midnight Delves: Tier 5 (Season 3)
+ach(64145),	-- Midnight Delves: Tier 6 (Season 3)
+ach(64146),	-- Midnight Delves: Tier 7 (Season 3)
+ach(64147),	-- Midnight Delves: Tier 8 (Season 3)
+ach(64148),	-- Midnight Delves: Tier 9 (Season 3)
+ach(64149),	-- Midnight Delves: Tier 10 (Season 3)
+ach(64150),	-- Midnight Delves: Tier 11 (Season 3)
+ach(64170),	-- Preying for the End
+ach(64171),	-- Let the Hate Flow Through You
+ach(64172),	-- Vengeance Incarnate
+ach(64173),	-- Malicious Compliance
+ach(64282),	-- Venomous Champion: Midnight Season 2
+ach(64291),	-- Core Logic
+ach(64293),	-- Midnight Keystone Explorer: Season 3
+ach(64294),	-- Midnight Keystone Conqueror: Season 3
+ach(64295),	-- Midnight Keystone Master: Season 3
+ach(64296),	-- Midnight Keystone Hero: Season 3
+ach(64297),	-- Midnight Keystone Legend: Season 3
+ach(64303),	-- Hidden Gems
+ach(64304),	-- Midnight Season 3: Resilient Keystone 12
+ach(64305),	-- Midnight Season 3: Resilient Keystone 13
+ach(64306),	-- Midnight Season 3: Resilient Keystone 14
+ach(64307),	-- Midnight Season 3: Resilient Keystone 15
+ach(64308),	-- Midnight Season 3: Resilient Keystone 16
+ach(64309),	-- Midnight Season 3: Resilient Keystone 17
+ach(64310),	-- Midnight Season 3: Resilient Keystone 18
+ach(64311),	-- Midnight Season 3: Resilient Keystone 19
+ach(64312),	-- Midnight Season 3: Resilient Keystone 20
+ach(64313),	-- Midnight Season 3: Resilient Keystone 21
+ach(64314),	-- Midnight Season 3: Resilient Keystone 22
+ach(64315),	-- Midnight Season 3: Resilient Keystone 23
+ach(64316),	-- Midnight Season 3: Resilient Keystone 24
+ach(64317),	-- Midnight Season 3: Resilient Keystone 25
+ach(64318),	-- Midnight Season 3: Resilient Keystone 26
+ach(64319),	-- Midnight Season 3: Resilient Keystone 27
+ach(64320),	-- Midnight Season 3: Resilient Keystone 28
+ach(64321),	-- Midnight Season 3: Resilient Keystone 29
+ach(64322),	-- Midnight Season 3: Resilient Keystone 30
+ach(64335),	-- Noctinaxx
+ach(64336),	-- Heroic: Noctinaxx
+ach(64337),	-- Mythic: Noctinaxx
+ach(64341),	-- Noctinaxx Guild Run
+ach(64342),	-- Heroic: Noctinaxx Guild Run
+ach(64343),	-- Mythic: Noctinaxx Guild Run
+ach(64353),	-- <DNT> Azerite Rockflayer Pet Tracking
+ach(64359),	-- Keystone Hero: Iron Docks (Midnight Season 3)
+ach(64360),	-- Keystone Hero: Magisters' Terrace (Midnight Season 3)
+ach(64361),	-- Keystone Hero: Maisara Caverns (Midnight Season 3)
+ach(64362),	-- Keystone Hero: Thraegar's Stand (Midnight Season 3)
+ach(64363),	-- Keystone Hero: Sanguine Depths (Midnight Season 3)
+ach(64364),	-- Keystone Hero: The Stonecore (Midnight Season 3)
+ach(64365),	-- Keystone Hero: The Underrot (Midnight Season 3)
+ach(64366),	-- Keystone Hero: Uldaman: Legacy of Tyr (Midnight Season 3)
+ach(64379),	-- Coreway Descent Discoveries
+ach(64450),	-- Twilight Combatant
+ach(64451),	-- Twilight Combatant
+ach(64452),	-- Coreway Descent Stories
+ach(64454),	-- Buddy System X: Valeera
+ach(64455),	-- My Anguished Nemesis
+ach(64456),	-- Preying on the Strong
+ach(64457),	-- Let Me Solo Him: Astalor's Anguish
+ach(64458),	-- Fabled Let Me Solo Him: Astalor's Anguish
+ach(64459),	-- Midnight: Journey's End (Season 3)
+ach(64463),	-- Buddy System IX: Valeera
+ach(64473),	-- The Guns... They've Stopped
+ach(64474),	-- Future Us Problem
+ach(64518),	-- Glory of the Worldcore Raider
+ach(64519),	-- The Worldcore Guild Run
+ach(64520),	-- Heroic: The Worldcore Guild Run
+ach(64521),	-- Mythic: Xal'atath Guild Run
+ach(64522),	-- The Worldcore
+ach(64523),	-- Heroic: The Worldcore
+ach(64524),	-- Mythic: The Worldcore
+ach(64525),	-- Mythic: Azhemoth
+ach(64526),	-- Mythic: Keth'rezar, Oblivion's Grasp
+ach(64527),	-- Mythic: Forgewatcher Eccutus
+ach(64528),	-- Mythic: Vixilath
+ach(64529),	-- Mythic: Gemellus Prime
+ach(64530),	-- Mythic: The Oracle
+ach(64531),	-- Mythic: Echo of Archaedas
+ach(64532),	-- Mythic: Xal'atath
+ach(64554),	-- [DNT] Illusion: Twilight
+ach(64556),	-- Thraegar's Breach
+ach(64557),	-- Path of the Watcher
+ach(64558),	-- Seat of the Architect
+ach(64559),	-- Midnight
+ach(64560),	-- Ahead of the Curve: Xal'atath
+ach(64561),	-- Cutting Edge: Xal'atath
+ach(64562),	-- Hall of Fame: Xal'atath
+ach(64577),	-- Elders of Midnight
+ach(64590),	-- Worldly Attire
+ach(64591),	-- Core Couture
+ach(64592),	-- <DNT> Azerocky Pet Tracking
+ach(64593),	-- [DNT] Blood Elf Anguish Eyes Unlock
+ach(64620),	-- Agonizing Challenge I
+ach(64621),	-- Agonizing Challenge II
+ach(64622),	-- Agonizing Challenge III
+ach(64623),	-- Agonizing Challenge IV
+ach(64624),	-- I Got the Keystones
+ach(64662),	-- Amaze! Amaze! Amaze!
+ach(64666),	-- Thnks Fr Rmmbrng
+ach(64673),	-- Keep Me in the Loop
+ach(64706),	-- Midnight's Edge
+ach(64718),	-- Major Terrain Advantage
+ach(64719),	-- Maximum Terrain Advantage
+ach(64720),	-- Unvaulted Horrors
+ach(64722),	-- <DNT> Ruby Rockborer Pet Tracking
+ach(64723),	-- Midnight Season 3: Eclipse Expert
+ach(64770),	-- Devouring Champion: Midnight Season 3 (Arcane Mage)
+ach(64771),	-- Devouring Champion: Midnight Season 3 (Fire Mage)
+ach(64772),	-- Devouring Champion: Midnight Season 3 (Frost Mage)
+ach(64773),	-- Devouring Champion: Midnight Season 3 (Outlaw Rogue)
+ach(64774),	-- Devouring Champion: Midnight Season 3 (Assassination Rogue)
+ach(64775),	-- Devouring Champion: Midnight Season 3 (Subtlety Rogue)
+ach(64776),	-- Devouring Champion: Midnight Season 3 (Arms Warrior)
+ach(64777),	-- Devouring Champion: Midnight Season 3 (Fury Warrior)
+ach(64778),	-- Devouring Champion: Midnight Season 3 (Protection Warrior)
+ach(64779),	-- Devouring Champion: Midnight Season 3 (Balance Druid)
+ach(64780),	-- Devouring Champion: Midnight Season 3 (Feral Druid)
+ach(64781),	-- Devouring Champion: Midnight Season 3 (Guardian Druid)
+ach(64782),	-- Devouring Champion: Midnight Season 3 (Restoration Druid)
+ach(64783),	-- Devouring Champion: Midnight Season 3 (Havoc Demon Hunter)
+ach(64784),	-- Devouring Champion: Midnight Season 3 (Vengeance Demon Hunter)
+ach(64785),	-- Devouring Champion: Midnight Season 3 (Devourer Demon Hunter)
+ach(64786),	-- Devouring Champion: Midnight Season 3 (Holy Priest)
+ach(64787),	-- Devouring Champion: Midnight Season 3 (Discipline Priest)
+ach(64788),	-- Devouring Champion: Midnight Season 3 (Shadow Priest)
+ach(64789),	-- Devouring Champion: Midnight Season 3 (Devastation Evoker)
+ach(64790),	-- Devouring Champion: Midnight Season 3 (Preservation Evoker)
+ach(64791),	-- Devouring Champion: Midnight Season 3 (Augmentation Evoker)
+ach(64792),	-- Devouring Champion: Midnight Season 3 (Affliction Warlock)
+ach(64793),	-- Devouring Champion: Midnight Season 3 (Demonology Warlock)
+ach(64794),	-- Devouring Champion: Midnight Season 3 (Destruction Warlock)
+ach(64795),	-- Devouring Champion: Midnight Season 3 (Holy Paladin)
+ach(64796),	-- Devouring Champion: Midnight Season 3 (Protection Paladin)
+ach(64797),	-- Devouring Champion: Midnight Season 3 (Retribution Paladin)
+ach(64798),	-- Devouring Champion: Midnight Season 3 (Beast Mastery Hunter)
+ach(64799),	-- Devouring Champion: Midnight Season 3 (Marksmanship Hunter)
+ach(64800),	-- Devouring Champion: Midnight Season 3 (Survival Hunter)
+ach(64801),	-- Devouring Champion: Midnight Season 3 (Frost Death Knight)
+ach(64802),	-- Devouring Champion: Midnight Season 3 (Blood Death Knight)
+ach(64803),	-- Devouring Champion: Midnight Season 3 (Unholy Death Knight)
+ach(64804),	-- Devouring Champion: Midnight Season 3 (Brewmaster Monk)
+ach(64805),	-- Devouring Champion: Midnight Season 3 (Windwalker Monk)
+ach(64806),	-- Devouring Champion: Midnight Season 3 (Mistweaver Monk)
+ach(64807),	-- Devouring Champion: Midnight Season 3 (Elemental Shaman)
+ach(64808),	-- Devouring Champion: Midnight Season 3 (Enhancement Shaman)
+ach(64809),	-- Devouring Champion: Midnight Season 3 (Restoration Shaman)
+ach(64810),	-- Devouring Hero: Midnight Season 3
+ach(64811),	-- Devouring Arcanist: Midnight Season 3
+ach(64812),	-- Devouring Pyromancer: Midnight Season 3
+ach(64813),	-- Devouring Cryomancer: Midnight Season 3
+ach(64814),	-- Devouring Brigand: Midnight Season 3
+ach(64815),	-- Devouring Assassin: Midnight Season 3
+ach(64816),	-- Devouring Shadowblade: Midnight Season 3
+ach(64817),	-- Hacking the Mainframe
+ach(64818),	-- Devouring Executioner: Midnight Season 3
+ach(64819),	-- Devouring Berserker: Midnight Season 3
+ach(64820),	-- Devouring Bulwark: Midnight Season 3
+ach(64821),	-- Devouring Eclipse: Midnight Season 3
+ach(64822),	-- Devouring Predator: Midnight Season 3
+ach(64823),	-- Devouring Warden: Midnight Season 3
+ach(64824),	-- Devouring Grovetender: Midnight Season 3
+ach(64825),	-- Devouring Chaos: Midnight Season 3
+ach(64826),	-- Devouring Dominator: Midnight Season 3
+ach(64827),	-- Devouring Void: Midnight Season 3
+ach(64828),	-- Devouring Light: Midnight Season 3
+ach(64829),	-- Devouring Twilight: Midnight Season 3
+ach(64830),	-- Devouring Darkness: Midnight Season 3
+ach(64831),	-- Devouring Destroyer: Midnight Season 3
+ach(64832),	-- Devouring Dreamer: Midnight Season 3
+ach(64833),	-- Devouring Chronomancer: Midnight Season 3
+ach(64834),	-- Devouring Defiler: Midnight Season 3
+ach(64835),	-- Devouring Tyrant: Midnight Season 3
+ach(64836),	-- Devouring Hellfire: Midnight Season 3
+ach(64837),	-- Devouring Radiance: Midnight Season 3
+ach(64838),	-- Devouring Bastion: Midnight Season 3
+ach(64839),	-- Devouring Crusader: Midnight Season 3
+ach(64840),	-- Devouring Stampede: Midnight Season 3
+ach(64841),	-- Devouring Sharpshooter: Midnight Season 3
+ach(64842),	-- Devouring Survivalist: Midnight Season 3
+ach(64843),	-- Devouring Winter: Midnight Season 3
+ach(64844),	-- Devouring Revenant: Midnight Season 3
+ach(64845),	-- Devouring Pestilence: Midnight Season 3
+ach(64846),	-- Devouring Ox: Midnight Season 3
+ach(64847),	-- Devouring Tiger: Midnight Season 3
+ach(64848),	-- Devouring Crane: Midnight Season 3
+ach(64849),	-- Devouring Elementalist: Midnight Season 3
+ach(64850),	-- Devouring Tempest: Midnight Season 3
+ach(64851),	-- Devouring Spiritwalker: Midnight Season 3
+ach(64852),	-- Core Carver

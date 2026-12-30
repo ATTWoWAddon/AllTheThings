@@ -1,7 +1,7 @@
 ---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local ach,crit,de,en,flt,h,i,mnt,p,q,s,toy=_.CreateAchievement,_.CreateAchievementCriteria,_.CreateDecor,_.CreateEnsemble,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateMount,_.CreateSpecies,_.CreateQuest,_.CreateItemSource,_.CreateToy;
+local ach,crit,de,en,flt,h,i,mnt,p,q,qo,s,toy=_.CreateAchievement,_.CreateAchievementCriteria,_.CreateDecor,_.CreateEnsemble,_.CreateFilter,_.CreateCustomHeader,_.CreateItem,_.CreateMount,_.CreateSpecies,_.CreateQuest,_.CreateQuestObjective,_.CreateItemSource,_.CreateToy;
 categories.InGameShop=
 h(-213,{SortPriority=85,g={
 h(-12,{awp=70305,u=3,g={
@@ -48,6 +48,10 @@ p(347,{awp=40300,b=1,itemID=78916,npcID=58163,spellID=110029,u=3}),
 p(4266,{awp=110207,b=1,itemID=208751,npcID=209681,spellID=420759,u=3,g={
 ach(19030,{u=3}),
 q(82809,{qg=209681,u=3,g={
+qo(1,{coords=21120383009490,providers={{"n",222277}},u=3}),
+qo(2,{providers={{"n",224716}},u=3}),
+qo(3,{providers={{"n",224717}},u=3}),
+qo(4,{providers={{"n",224718}},u=3}),
 p(4590,{b=1,itemID=224259,npcID=224716,spellID=452222,u=3}),
 p(4589,{b=1,itemID=224261,npcID=224717,spellID=452221,u=3}),
 p(4591,{b=1,itemID=224260,npcID=224718,spellID=452223,u=3})}})}}),
@@ -431,7 +435,8 @@ s(190687,209335,{f=2,loc=45}),
 s(190686,209334,{f=2,loc=41}),
 s(191197,210020,{f=2,loc=44}),
 s(190685,209333,{f=2,loc=40})}})}}),
-q(81993,{coords=21120383009490,lvl=10,qg=222277,qi=220737,u=3,g={
+q(81993,{coords=21120383009490,lvl=10,qg=222277,u=3,g={
+qo(1,{providers={{"i",220737}},u=3}),
 s(218742,220710,{f=2,loc=47,u=3}),
 s(218741,220709,{f=2,loc=42,u=3}),
 s(218748,220716,{f=2,loc=45,u=3}),
@@ -460,8 +465,10 @@ s(218754,220722,{f=2,loc=40,u=3}),
 s(218755,220723,{f=2,loc=46,u=3}),
 s(218758,220726,{f=2,loc=43,u=3})}}),
 q(84908,{DisablePartySync=1,lc={1,"questID",83024},lvl=70,u=3}),
-q(83024,{coords=23390353003820,lvl=70,qg=225347,sym={{"select","questID",81993},{"pop"}},u=3}),
+q(83024,{coords=23390353003820,lvl=70,qg=225347,sym={{"select","questID",81993},{"pop"},{"is","itemID"}},u=3,g={
+qo(1,{providers={{"i",220737}},u=3})}}),
 q(81994,{coords=21120383009490,lvl=10,qg=222277,sourceQuests={81993,83024},u=3,g={
+qo(1,{providers={{"i",220737}},u=3}),
 s(218740,220708,{f=2,loc=42,u=3}),
 s(218738,220706,{f=2,loc=45,u=3}),
 s(218737,220705,{f=2,loc=41,u=3}),
@@ -477,7 +484,8 @@ s(218761,220729,{f=2,loc=45,u=3}),
 s(218760,220728,{f=2,loc=41,u=3}),
 s(218762,220730,{f=2,loc=44,u=3}),
 s(218759,220727,{f=2,loc=40,u=3})}}),
-q(83025,{coords=23390353003820,lvl=70,qg=225347,sym={{"select","questID",81994},{"pop"}},u=3}),
+q(83025,{coords=23390353003820,lvl=70,qg=225347,sym={{"select","questID",81994},{"pop"},{"is","itemID"}},u=3,g={
+qo(1,{providers={{"i",220737}},u=3})}}),
 s(190677,209321,{f=2,loc=47}),
 s(190676,209320,{f=2,loc=42}),
 s(190682,209330,{f=2,loc=45}),
