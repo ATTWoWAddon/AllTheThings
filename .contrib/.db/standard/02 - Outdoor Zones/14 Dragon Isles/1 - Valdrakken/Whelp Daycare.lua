@@ -122,13 +122,15 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 					q(72664, {	-- Eggs in Abundance
 						providers = {
 							{ "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
-							-- #if AFTER 10.2.6
+							-- #if AFTER 10.2.0
 							{ "n", 214121 },	-- Herald Flaps <Valdrakken Messenger>
 							-- #endif
 						},
-						-- #if AFTER 10.2.6
+						-- #if AFTER 10.2.0
 						coords = {
+							-- #if AFTER 10.2.6
 							{ 45.4, 55.2, VALDRAKKEN },
+							-- #endif
 							{ 13.0, 58.5, VALDRAKKEN },
 						},
 						-- #endif
