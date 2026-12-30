@@ -86,10 +86,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "n", 197631 },	-- Rowie
 					coord = { 45.8, 55.2, VALDRAKKEN },
 					maps = {
-						-- #if AFTER 10.2.6
 						THE_AZURE_SPAN,
-						-- #else
-						THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS,
+						-- #if BEFORE 10.2.6
+						THE_WAKING_SHORES, OHNAHRAN_PLAINS, THALDRASZUS,
 						-- #endif
 					},
 				}),
@@ -102,10 +101,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					coord = { 45.8, 55.2, VALDRAKKEN },
 					minReputation = { FACTION_ISKAARA_TUSKARR, 5 },
 					maps = {
-						-- #if AFTER 10.2.6
 						THE_AZURE_SPAN,
-						-- #else
-						THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS,
+						-- #if BEFORE 10.2.6
+						THE_WAKING_SHORES, OHNAHRAN_PLAINS, THALDRASZUS,
 						-- #endif
 					},
 				}),
