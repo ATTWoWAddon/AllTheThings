@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_ORIGINAL_VERSION_OF_THE_NIGHTMARE_DRAGON_LOOT_DESCRIPTION = createLocalizationString({
+	readable = "The original version of the nightmare dragon loot in Classic Era.",
+	constant = "THE_ORIGINAL_VERSION_OF_THE_NIGHTMARE_DRAGON_LOOT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The original version of the nightmare dragon loot in Classic Era.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "经典旧世中梦魇之龙战利品的原始版本。",
+		-- TODO: tw = "",
+	},
+});
+
 instanceroot(2832, applyclassicphase(SOD_PHASE_SIX, {	-- Nightmare Grove
 	headerID = createHeader({
 		readable = "Nightmare Grove",
@@ -43,7 +63,7 @@ instanceroot(2832, applyclassicphase(SOD_PHASE_SIX, {	-- Nightmare Grove
 	lvl = 60,
 	groups = {
 		n(DRAGONS_OF_NIGHTMARE, {
-			description = "The original version of the nightmare dragon loot in Classic Era.",
+			description = THE_ORIGINAL_VERSION_OF_THE_NIGHTMARE_DRAGON_LOOT_DESCRIPTION,
 			isRaid = true,
 			timeline = { ADDED_1_11_0, REMOVED_1_15_5 },
 			groups = {

@@ -271,7 +271,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.HALLOWS_END, n(HALLOWS_END_HEADER, {
 		}),
 		n(REWARDS, appendGroups(MASKS_WITHOUT_COST, appendGroups(WANDS_WITHOUT_COST, {
 			i(20393, {	-- Treat Bag
-				description = "Get this by Trick or Treating at any Innkeeper.",
+				description = [[~L.GET_THIS_BY_TRICK_OR_TREATING_AT_ANY_DESCRIPTION]],
 				sym = {
 					{ "selectparent" },	-- Select the "Rewards" header.
 					{ "pop" },	-- Get the Rewards.

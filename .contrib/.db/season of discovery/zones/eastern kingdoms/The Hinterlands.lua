@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local USE_YOUR_SENSE_UNDEAD_AFTER_9PM_SERVER_NEAR_DESCRIPTION = createLocalizationString({
+	readable = "Use your Sense Undead after 9PM Server near the Quel'Danil Lodge to spawn this rare.",
+	constant = "USE_YOUR_SENSE_UNDEAD_AFTER_9PM_SERVER_NEAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use your Sense Undead after 9PM Server near the Quel'Danil Lodge to spawn this rare.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "服务器时间晚上 9 点后，在奎尔丹尼小屋附近使用感知亡灵来刷新这只稀有怪物。",
+		-- TODO: tw = "",
+	},
+});
+local WIELD_THIS_HAMMER_UNTIL_IT_BREAKS_REVEALING_THE_DESCRIPTION = createLocalizationString({
+	readable = "Wield this hammer until it breaks, revealing the rune inside!",
+	constant = "WIELD_THIS_HAMMER_UNTIL_IT_BREAKS_REVEALING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Wield this hammer until it breaks, revealing the rune inside!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "挥舞这把锤子直到它碎裂，符文便会显露出来！",
+		-- TODO: tw = "",
+	},
+});
+local DROPPED_BY_ANY_ELITE_TROLL_AT_JINTHAALOR_REQUIRED_DESCRIPTION = createLocalizationString({
+	readable = "Dropped by any elite troll at Jintha'Alor. Required for 'The Wild Gods'. Bring this to...",
+	constant = "DROPPED_BY_ANY_ELITE_TROLL_AT_JINTHAALOR_REQUIRED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dropped by any elite troll at Jintha'Alor.\n\nRequired for 'The Wild Gods'. Bring this to Razorfen Downs and use it after defeating the Coldbringer (the last boss).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由辛萨罗的任何精英巨魔掉落。\n\n“荒野众神”任务所需。把它带到剃刀高地，在击败寒冰之王（最终首领）后使用。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 	lore = "The Hinterlands, located in the Northern part of the Eastern Kingdoms, are probably most notable for the Wildhammer dwarves who make their residence at Aerie Peak in the west. The Wildhammers have always been staunch allies of the Alliance. It is from the Hinterlands that these dwarves find and tame their world-renowned gryphons. The Razorbeak gryphons roam wild in this region.\n\nAlso in the Hinterlands is one of the last remaining settlements of the high elves in Lordaeron at the Quel'Danil Lodge.\n\nThe Hinterlands are also home to a large population of forest trolls, which are divided into three separate tribes. The Revantusk tribe is the only one of the three that has declared sides in the Horde/Alliance conflict and support the warchief Thrall of the Horde. The Vilebranch tribe holds residence in the massive troll city of Jintha'Alor as well as the Altar of Zul while the Witherbark tribe holds the smallest influence, hailing from the temples of Shadra'Alor.",
 	icon = 236780,
@@ -27,8 +83,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 		}),
 		n(FACTIONS, {
 			faction(471, {	-- Wildhammer Clan
-				description =
-					"This faction gets removed completely with the TBC prepatch, so grinding this to Exalted makes no sense.\n\nYou can grind to 11999/12000 by just killing trolls and then you can *technically* grind to Exalted by turning in Troll Necklaces at a rate of 2 Reputation per 5 necklaces, but rather than encourage you to totally waste your life on a Reputation that gets ultimately removed from the game after the season is over, I'll artificially cap the goal in ATT to Revered.\n\nGodspeed.",
+				description = [[~L.THIS_FACTION_GETS_REMOVED_COMPLETELY_WITH_THE_TBC_DESCRIPTION]],
 				minReputation = { 471, REVERED },	-- Wildhammer Clan, Revered.
 				OnTooltip = [[function(t, tooltipInfo)
 					local reputation = t.reputation;
@@ -165,14 +220,14 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 							{ "i",  19071 },	-- Vessel of Tainted Blood
 							{ "o", 179922 },	-- Vessel of Tainted Blood
 						},
-						description = "Can be found all over Jintha'alor.",
+						description = [[~L.CAN_BE_FOUND_ALL_OVER_JINTHAALOR_DESCRIPTION]],
 						coord = { 65.2, 71.9, THE_HINTERLANDS },
 					}),
 					i(19118),	-- Nature's Breath
 				},
 			}),
 			q(485, {	-- Find OOX-09/HL!
-				description = "The item that starts this quest has a chance to drop from any killed creature in The Hinterlands.",
+				description = [[~L.THE_ITEM_THAT_STARTS_THIS_QUEST_HAS_A_DESCRIPTION]],
 				qs = 8704,	-- OOX-09/HL Distress Beacon (QS!)
 				lvl = 43,
 			}),
@@ -273,7 +328,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 						cr = 14748,	-- Vilebranch Kidnapper
 					}),
 					i(19035, {	-- Lard's Special Picnic Basket
-						description = "Contains a random world drop and some consumables.",
+						description = [[~L.CONTAINS_A_RANDOM_WORLD_DROP_AND_SOME_CONSUMABLES_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -793,7 +848,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_TWO, n(221828, {	-- Vengeful Spirit
-				description = "Use your Sense Undead after 9PM Server near the Quel'Danil Lodge to spawn this rare.",
+				description = USE_YOUR_SENSE_UNDEAD_AFTER_9PM_SERVER_NEAR_DESCRIPTION,
 				timeline = { ADDED_1_15_1 },
 				classes = { PALADIN },
 				groups = {
@@ -874,7 +929,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			}),
 			applyclassicphase(SOD_PHASE_THREE, i(220912, {	-- Geode Hammer
 				provider = { "i", 220914 },	-- Broken Geode Hammer
-				description = "Wield this hammer until it breaks, revealing the rune inside!",
+				description = WIELD_THIS_HAMMER_UNTIL_IT_BREAKS_REVEALING_THE_DESCRIPTION,
 				timeline = { ADDED_1_15_2 },
 				classes = { WARRIOR },
 				crs = {
@@ -896,7 +951,7 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 			})),
 			i(4589),	-- Long Elegant Feather
 			i(8704, {	-- OOX-09/HL Distress Beacon
-				description = "This item can drop off of any hostile creature in the zone. Rare and Elite creatures have higher drop chance.",
+				description = [[~L.THIS_ITEM_CAN_DROP_OFF_OF_ANY_HOSTILE_DESCRIPTION]],
 			}),
 			i(15760, {	-- Pattern: Ironfeather Breastplate (RECIPE!)
 				cr = 2644,	-- Vilebranch Hideskinner
@@ -911,16 +966,16 @@ maproot(EASTERN_KINGDOMS, THE_HINTERLANDS, {
 				cr = 221328,	-- Dreamwater Vicejaw
 			})),
 			i(9294, {	-- Recipe: Wildvine Potion (RECIPE!)
-				description = "Can drop from any troll in The Hinterlands or Stranglethorn Vale.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_DESCRIPTION]],
 			}),
 			i(9259, {	-- Troll Tribal Necklace
-				description = "Can drop from any troll in The Hinterlands.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_18F97_DESCRIPTION]],
 			}),
 			i(8153, {	-- Wildvine
-				description = "Can drop from any troll in The Hinterlands or Stranglethorn Vale.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_DESCRIPTION]],
 			}),
 			applyclassicphase(SOD_PHASE_THREE, i(221261, {	-- Wildwhisper Draught
-				description = "Dropped by any elite troll at Jintha'Alor.\n\nRequired for 'The Wild Gods'. Bring this to Razorfen Downs and use it after defeating the Coldbringer (the last boss).",
+				description = DROPPED_BY_ANY_ELITE_TROLL_AT_JINTHAALOR_REQUIRED_DESCRIPTION,
 				timeline = { ADDED_1_15_2 },
 			})),
 		}),

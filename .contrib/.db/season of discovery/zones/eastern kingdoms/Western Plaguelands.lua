@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local UPON_COMPLETING_THIS_QUEST_YOU_WILL_HAVE_A_DESCRIPTION = createLocalizationString({
+	readable = "Upon completing this quest, you will have a personal Squire.",
+	constant = "UPON_COMPLETING_THIS_QUEST_YOU_WILL_HAVE_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Upon completing this quest, you will have a personal Squire.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你将拥有一名专属侍从。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 	lore =
 		"The Western Plaguelands are located in northern Lordaeron, wedged between Tirisfal Glades to the west, the Eastern Plaguelands to the east, and the Alterac Mountains to the south. It is filled with a smoky gray mist and the creatures here are blighted and sick, angrily attacking anyone who wanders too close with surprising ferocity. The land is also home to countless undead who infest the ruins of Andorhal, the four cauldron fields, and Sorrow Hill. The Scarlet Crusade has a significant holding in and around Hearthglen to the north, and the Alliance has settled in the small Chillwind Camp to the south.\n\nLike their eastern counterparts, the Western Plaguelands were once fertile and beautiful but are now gray, blighted and noxious. Undead wander the land and haunt the abandoned towns and farmsteads. The largest Scourge city here is Andorhal, beneath which is an underground complex housing the undead's School of Necromancy. The Scarlet Crusade strikes against the Scourge from Hearthglen. The only place of any sanity in the Western Plaguelands is Uther's Tomb, a consecrated monument to the fallen hero Uther Lightbringer.",
@@ -486,7 +506,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_FOUR, q(83936, {	-- Dalton's Quest
-				description = "Upon completing this quest, you will have a personal Squire.",
+				description = UPON_COMPLETING_THIS_QUEST_YOU_WILL_HAVE_A_DESCRIPTION,
 				sourceQuest = 83822,	-- The Fallen Knight
 				qg = 227672,	-- Squire Cuthbert
 				coord = { 47.8, 50.4, WESTERN_PLAGUELANDS },
@@ -903,7 +923,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 							{ "i",  12900 },	-- Annals of Darrowshire
 							{ "o", 176150 },	-- Musty Tome
 						},
-						description = "The Musty Tome you are looking for has a faint X on its binding. If none of the books have this marking, you may have to interact with a few to despawn them.\n\nWARNING: The ghosts that spawn can be a pain.",
+						description = [[~L.THE_MUSTY_TOME_YOU_ARE_LOOKING_FOR_HAS_DESCRIPTION]],
 						coord = { 43.4, 69.7, WESTERN_PLAGUELANDS },
 					}),
 				},
@@ -1089,7 +1109,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 		}),
 		n(RARES, {
 			i(12843, {	-- Corruptor's Scourgestone / Inert Corruptor's Scourgestone
-				description = "Can drop from any Undead rare mob or boss in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_RARE_MOB_OR_DESCRIPTION]],
 			}),
 			n(1843, {	-- Foreman Jerris
 				coords = {
@@ -1184,7 +1204,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 		}),
 		n(TREASURES, {
 			o(176213, {	-- Blood of Heroes
-				description = "This item can be found sporatically on the ground in the Plaguelands.",
+				description = [[~L.THIS_ITEM_CAN_BE_FOUND_SPORATICALLY_ON_THE_DESCRIPTION]],
 				coords = {
 					-- Hearthglen
 					{ 54.9, 27.1, WESTERN_PLAGUELANDS },
@@ -1321,7 +1341,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 			}),
 			n(11278, {	-- Magnus Frostwake
 				cost = { { "i", 13544, 1 } },	-- Spectral Essence
-				description = "Only visible if you have the Spectral Essence equipped.",
+				description = [[~L.ONLY_VISIBLE_IF_YOU_HAVE_THE_SPECTRAL_ESSENCE_DESCRIPTION]],
 				coord = { 68.0, 77.6, WESTERN_PLAGUELANDS },
 				groups = {
 					i(8030),	-- Plans: Ebon Shiv (RECIPE!)
@@ -1346,7 +1366,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				cr = 10816,	-- Wandering Skeleton
 			}),
 			i(13354, {	-- Ectoplasmic Resonator
-				description = "These only drop from ghostly mobs in Western Plaguelands while you have Vitreous Focuser in your inventory.",
+				description = [[~L.THESE_ONLY_DROP_FROM_GHOSTLY_MOBS_IN_WESTERN_DESCRIPTION]],
 				cost = { { "i", 13370, 1 } },	-- Vitreous Focuser
 			}),
 			i(12722, {	-- Good Luck Other-Half-Charm
@@ -1357,10 +1377,10 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				cr = 4494,	-- Scarlet Spellbinder
 			}),
 			i(12841, {	-- Invader's Scourgestone / Inert Invader's Scourgestone
-				description = "Can drop from any Undead mobs in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_ANY_UNDEAD_MOBS_IN_THE_DESCRIPTION]],
 			}),
 			i(12840, {	-- Minion's Scourgestone / Inert Minion's Scourgestone
-				description = "Can drop from weak Undead mobs in the Plaguelands and associated dungeons so long as you are equipped with one of the Argent Dawn trinkets.",
+				description = [[~L.CAN_DROP_FROM_WEAK_UNDEAD_MOBS_IN_THE_DESCRIPTION]],
 			}),
 			i(20768, {	-- Oozing Bag
 				crs = {
@@ -1371,7 +1391,7 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				sym = {{"select","itemID", 20769}},	-- Disgusting Oozeling (PET!)
 			}),
 			i(13357, {	-- Osseous Agitator
-				description = "These only drop from skeletal mobs in Western Plaguelands while you have Vitreous Focuser in your inventory.",
+				description = [[~L.THESE_ONLY_DROP_FROM_SKELETAL_MOBS_IN_WESTERN_DESCRIPTION]],
 				cost = { { "i", 13370, 1 } },	-- Vitreous Focuser
 			}),
 			i(15771, {	-- Pattern: Living Breastplate (RECIPE!)
@@ -1399,11 +1419,11 @@ maproot(EASTERN_KINGDOMS, WESTERN_PLAGUELANDS, {
 				},
 			}),
 			i(12811, {	-- Righteous Orb
-				description = "Can drop from any Scarlet Crusade member in Stratholme in addition to the Scarlet Oracle and the Crimson Elite in the Plaguelands.",
+				description = [[~L.CAN_DROP_FROM_ANY_SCARLET_CRUSADE_MEMBER_IN_DESCRIPTION]],
 				cr = 12128,	-- Crimson Elite
 			}),
 			i(13356, {	-- Somatic Intensifier
-				description = "These only drop from zombies in Western Plaguelands while you have Vitreous Focuser in your inventory.",
+				description = [[~L.THESE_ONLY_DROP_FROM_ZOMBIES_IN_WESTERN_PLAGUELANDS_DESCRIPTION]],
 				cost = { { "i", 13370, 1 } },	-- Vitreous Focuser
 			}),
 		}),

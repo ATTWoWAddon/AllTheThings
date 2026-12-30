@@ -11,6 +11,314 @@
 -- spellID 3570 Herb Gathering (Rank 3)
 -- spellID 7413 Enchanting (Rank 3)
 
+-- Descriptions used by this file.
+local ALLOWS_YOU_TO_SEE_AND_PICK_RESONATING_HERBS_DESCRIPTION = createLocalizationString({
+	readable = "Allows you to see and pick resonating herbs in any of the incursions. Herbalism not req...",
+	constant = "ALLOWS_YOU_TO_SEE_AND_PICK_RESONATING_HERBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Allows you to see and pick resonating herbs in any of the incursions. Herbalism not required.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使你能在任何入侵事件中看到并采集共鸣草药。无需草药学技能。",
+		-- TODO: tw = "",
+	},
+});
+local CASTING_DRAIN_SOUL_ON_ANY_MOB_WILL_REWARD_DESCRIPTION = createLocalizationString({
+	readable = "Casting Drain Soul on any mob will reward you with this.",
+	constant = "CASTING_DRAIN_SOUL_ON_ANY_MOB_WILL_REWARD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Casting Drain Soul on any mob will reward you with this.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对任何怪物施放吸取灵魂即可获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local CASTING_DRAIN_SOUL_ON_ANY_CRITTER_WILL_REWARD_DESCRIPTION = createLocalizationString({
+	readable = "Casting Drain Soul on any critter will reward you with this.",
+	constant = "CASTING_DRAIN_SOUL_ON_ANY_CRITTER_WILL_REWARD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Casting Drain Soul on any critter will reward you with this.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对任何小动物施放吸取灵魂即可获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local CASTING_DRAIN_SOUL_ON_ANY_OF_THE_NAMED_DESCRIPTION = createLocalizationString({
+	readable = "Casting Drain Soul on any of the named mobs listed below will reward you with this. (do...",
+	constant = "CASTING_DRAIN_SOUL_ON_ANY_OF_THE_NAMED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Casting Drain Soul on any of the named mobs listed below will reward you with this. (does not need to be your tag!)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对下列任何指定怪物施放吸取灵魂即可获得此物品。（无需是你的击杀！）",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_DESCRIPTION = createLocalizationString({
+	readable = "Grants 300 reputation.",
+	constant = "GRANTS_REPUTATION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 300 reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供300点声望。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_760E9_DESCRIPTION = createLocalizationString({
+	readable = "Grants 450 reputation.",
+	constant = "GRANTS_REPUTATION_760E9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 450 reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供450点声望。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_7F9C4_DESCRIPTION = createLocalizationString({
+	readable = "Grants 500 reputation.",
+	constant = "GRANTS_REPUTATION_7F9C4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 500 reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供500点声望。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_2A202_DESCRIPTION = createLocalizationString({
+	readable = "Grants 700 reputation.",
+	constant = "GRANTS_REPUTATION_2A202_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 700 reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供700点声望。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_C4AEF_DESCRIPTION = createLocalizationString({
+	readable = "Grants 950 reputation.",
+	constant = "GRANTS_REPUTATION_C4AEF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 950 reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供950点声望。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_75AC5_DESCRIPTION = createLocalizationString({
+	readable = "Grants 650 reputation.",
+	constant = "GRANTS_REPUTATION_75AC5_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 650 reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供650点声望。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_B9E6E_DESCRIPTION = createLocalizationString({
+	readable = "Grants 800 reputation.",
+	constant = "GRANTS_REPUTATION_B9E6E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 800 reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供800点声望。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_36BFD_DESCRIPTION = createLocalizationString({
+	readable = "Grants 850 reputation.",
+	constant = "GRANTS_REPUTATION_36BFD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 850 reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供850点声望。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_3CEAE_DESCRIPTION = createLocalizationString({
+	readable = "Grants 1000 reputation.",
+	constant = "GRANTS_REPUTATION_3CEAE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 1000 reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供1000点声望。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_6BABC_DESCRIPTION = createLocalizationString({
+	readable = "Grants 1300 reputation.",
+	constant = "GRANTS_REPUTATION_6BABC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 1300 reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供1300点声望。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_8C86A_DESCRIPTION = createLocalizationString({
+	readable = "Grants 1850 reputation.",
+	constant = "GRANTS_REPUTATION_8C86A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 1850 reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供1850点声望。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_96FDF_DESCRIPTION = createLocalizationString({
+	readable = "Grants 100 reputation.",
+	constant = "GRANTS_REPUTATION_96FDF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 100 reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供100点声望。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_REPUTATION_4171C_DESCRIPTION = createLocalizationString({
+	readable = "Grants 200 reputation.",
+	constant = "GRANTS_REPUTATION_4171C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants 200 reputation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "提供200点声望。",
+		-- TODO: tw = "",
+	},
+});
+
 local classHeader = function(classID, g)
 	return cl(classID, bubbleDown({ classes = { classID } }, g));
 end
@@ -493,7 +801,7 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 						i(1180),	-- Scroll of Stamina
 						i( 954),	-- Scroll of Strength
 						i(211800, {	-- Scroll of Reintegration
-							description = "Consumed on use.",
+							description = [[~L.CONSUMED_ON_USE_DESCRIPTION]],
 							classes = { MAGE },
 						}),
 					},
@@ -524,7 +832,7 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 					groups = {
 						i(211800, {	-- Scroll of Reintegration
-							description = "Consumed on use.",
+							description = [[~L.CONSUMED_ON_USE_DESCRIPTION]],
 							classes = { MAGE },
 						}),
 						i(1712),	-- Scroll of Spirit II
@@ -2810,7 +3118,7 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 					},
 					{	-- Exalted
 						emeraldchip(75, i(220621, {	-- Nightmare Resonance Crystal
-							description = "Allows you to see and pick resonating herbs in any of the incursions. Herbalism not required.",
+							description = ALLOWS_YOU_TO_SEE_AND_PICK_RESONATING_HERBS_DESCRIPTION,
 						})),
 						emeraldchip(75, i(221440)),	-- Roar of the Dream
 						emeraldchip(75, i(221443)),	-- Roar of the Grove
@@ -3293,7 +3601,7 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_THREE, i(221978, {	-- Explorer's Soul
-				description = "Casting Drain Soul on any mob will reward you with this.",
+				description = CASTING_DRAIN_SOUL_ON_ANY_MOB_WILL_REWARD_DESCRIPTION,
 				spellID = 445459,	-- Explorer Imp
 				f = RECIPES,
 				groups = {
@@ -3374,10 +3682,10 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 				},
 			})),
 			i(205020, {	-- Pure Soul Shard
-				description = "Casting Drain Soul on any critter will reward you with this.",
+				description = CASTING_DRAIN_SOUL_ON_ANY_CRITTER_WILL_REWARD_DESCRIPTION,
 			}),
 			i(205019, {	-- Tainted Soul Shard
-				description = "Casting Drain Soul on any of the named mobs listed below will reward you with this. (does not need to be your tag!)",
+				description = CASTING_DRAIN_SOUL_ON_ANY_OF_THE_NAMED_DESCRIPTION,
 				aqd = {
 					coords = {
 						{ 27.0, 92.8, ELWYNN_FOREST },
@@ -4282,77 +4590,77 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 				q(78612, {	-- A Full Shipment [iLvl 10 - Gathered]
 					qs = 211365,	-- Supply Shipment [iLvl 10 - Gathered] (QS!)
 					maxReputation = { 2586, FRIENDLY },	-- ACA / DSL, Friendly.
-					description = "Grants 300 reputation.",
+					description = GRANTS_REPUTATION_DESCRIPTION,
 					repeatable = true,
 					lvl = 9,
 				}),
 				q(78872, {	-- A Full Shipment [iLvl 10 - Crafted]
 					qs = 211367,	-- Supply Shipment [iLvl 10 - Crafted] (QS!)
 					maxReputation = { 2586, FRIENDLY },	-- ACA / DSL, Friendly.
-					description = "Grants 450 reputation.",
+					description = GRANTS_REPUTATION_760E9_DESCRIPTION,
 					repeatable = true,
 					lvl = 12,
 				}),
 				q(79101, {	-- A Full Shipment [iLvl 25 - Gathered]
 					qs = 211839,	-- Supply Shipment [iLvl 25 - Gathered] (QS!)
 					maxReputation = { 2586, HONORED },	-- ACA / DSL, Honored.
-					description = "Grants 500 reputation.",
+					description = GRANTS_REPUTATION_7F9C4_DESCRIPTION,
 					repeatable = true,
 					lvl = 18,
 				}),
 				applyclassicphase(SOD_PHASE_TWO, q(80307, {	-- A Full Shipment [iLvl 40 - Gathered]
 					provider = { "i", 217337 },	-- Supply Shipment [iLvl 40 - Gathered]
 					maxReputation = { 2586, REVERED },	-- ACA / DSL, Revered.
-					description = "Grants 700 reputation.",
+					description = GRANTS_REPUTATION_2A202_DESCRIPTION,
 					repeatable = true,
 					lvl = 28,
 				})),
 				applyclassicphase(SOD_PHASE_THREE, q(82307, {	-- A Full Shipment [iLvl 50 - Gathered]
 					provider = { "i", 221008 },	-- Supply Shipment [iLvl 50 - Gathered]
 					maxReputation = { 2586, EXALTED },	-- ACA / DSL, Exalted.
-					description = "Grants 950 reputation.",
+					description = GRANTS_REPUTATION_C4AEF_DESCRIPTION,
 					repeatable = true,
 					lvl = 42,
 				})),
 				q(79102, {	-- A Full Shipment [iLvl 25 - Crafted (Tier 1)]
 					qs = 211840,	-- Supply Shipment [iLvl 25 - Crafted (Tier 1)] (QS!)
 					maxReputation = { 2586, HONORED },	-- ACA / DSL, Honored.
-					description = "Grants 650 reputation.",
+					description = GRANTS_REPUTATION_75AC5_DESCRIPTION,
 					repeatable = true,
 					lvl = 22,
 				}),
 				q(79103, {	-- A Full Shipment [iLvl 25 - Crafted (Tier 2)]
 					qs = 211841,	-- Supply Shipment [iLvl 25 - Crafted (Tier 2)] (QS!)
 					maxReputation = { 2586, HONORED },	-- ACA / DSL, Honored.
-					description = "Grants 800 reputation.",
+					description = GRANTS_REPUTATION_B9E6E_DESCRIPTION,
 					repeatable = true,
 					lvl = 25,
 				}),
 				applyclassicphase(SOD_PHASE_TWO, q(80308, {	-- A Full Shipment [iLvl 40 - Crafted (Tier 3)]
 					provider = { "i", 217338 },	-- Supply Shipment [iLvl 40 - Crafted (Tier 3)]
 					maxReputation = { 2586, REVERED },	-- ACA / DSL, Revered.
-					description = "Grants 850 reputation.",
+					description = GRANTS_REPUTATION_36BFD_DESCRIPTION,
 					repeatable = true,
 					lvl = 35,
 				})),
 				applyclassicphase(SOD_PHASE_TWO, q(80309, {	-- A Full Shipment [iLvl 40 - Crafted (Tier 4)]
 					provider = { "i", 217339 },	-- Supply Shipment [iLvl 40 - Crafted (Tier 4)]
 					maxReputation = { 2586, REVERED },	-- ACA / DSL, Revered.
-					description = "Grants 1000 reputation.",
+					description = GRANTS_REPUTATION_3CEAE_DESCRIPTION,
 					repeatable = true,
 					lvl = 40,
 				})),
 				applyclassicphase(SOD_PHASE_THREE, q(82308, {	-- A Full Shipment [iLvl 50 - Crafted (Tier 5)]
 					provider = { "i", 221009 },	-- Supply Shipment [iLvl 50 - Crafted (Tier 5)]
 					maxReputation = { 2586, EXALTED },	-- ACA / DSL, Exalted.
-					description = "Grants 1300 reputation.",
+					description = GRANTS_REPUTATION_6BABC_DESCRIPTION,
 					repeatable = true,
 					lvl = 45,
 				})),
 				applyclassicphase(SOD_PHASE_THREE, q(82309, {	-- A Full Shipment [iLvl 50 - Crafted (Tier 6)]
 					provider = { "i", 221010 },	-- Supply Shipment [iLvl 50 - Crafted (Tier 6)]
 					maxReputation = { 2586, EXALTED },	-- ACA / DSL, Exalted.
-					description = "Grants 1850 reputation.",
+					description = GRANTS_REPUTATION_8C86A_DESCRIPTION,
 					repeatable = true,
 					lvl = 50,
 				})),
@@ -4382,7 +4690,7 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 						{ "i", 211330 },	-- Waylaid Supplies: Spiced Wolf Meat
 					},
 					maxReputation = { 2586, FRIENDLY },	-- ACA / DSL, Friendly.
-					description = "Grants 100 reputation.",
+					description = GRANTS_REPUTATION_96FDF_DESCRIPTION,
 					timeline = { ADDED_1_15_0, REMOVED_1_15_1 },
 					repeatable = true,
 					lvl = 8,
@@ -4412,7 +4720,7 @@ root(ROOTS.SeasonOfDiscovery, applyclassicphase(SOD_PHASE_ONE, {
 						{ "i", 211826 },	-- Waylaid Supplies: Silver Skeleton Keys
 					},
 					maxReputation = { 2586, HONORED },	-- ACA / DSL, Honored.
-					description = "Grants 200 reputation.",
+					description = GRANTS_REPUTATION_4171C_DESCRIPTION,
 					timeline = { ADDED_1_15_0, REMOVED_1_15_1 },
 					repeatable = true,
 					lvl = 15,

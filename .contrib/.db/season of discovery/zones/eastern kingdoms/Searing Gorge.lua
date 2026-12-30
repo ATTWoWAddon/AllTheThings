@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_IS_A_RARE_THAT_MAY_NOT_ALWAYS_DESCRIPTION = createLocalizationString({
+	readable = "This is a rare that may not always be present. Seems to have a high drop rate for world...",
+	constant = "THIS_IS_A_RARE_THAT_MAY_NOT_ALWAYS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a rare that may not always be present. Seems to have a high drop rate for world drop epics and recipes. Kill it on sight during the invasion!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是一个稀有怪物，可能并非总会刷新。它掉落世界掉落的史诗装备和配方的概率似乎很高。入侵期间见到就杀！",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 	lore = "Just as Blackrock orcs and their allies dominate Burning Steppes, so Dark Iron dwarves dominate the Searing Gorge. A large population of Dark Iron dwarves, War Golems, and Elementals resides in this dark, mountainous area.\n\nThe climate is very similar to Burning Steppes, as it was the same catastrophe that blackened both: the summoning of Ragnaros. The Searing Gorge is a part of Khaz Modan. Before being shattered by the summoning it was a mountainous region, part of the Redridge Mountains.\n\nLarge mining operations take place in The Cauldron, a giant excavation site forming a huge rift in the middle of the Searing Gorge. The Slag Pit lies within The Cauldron and is an underground mining site rich with multiple types of ore. The mining work is mainly done by slave labor, which consists for the most part of captured enemies.\n\nEver since the Dark Iron dwarves' capital, Thaurissan, was destroyed by the summoning of Ragnaros, they have searched for a landmass to control for their filthy, industrious works. The Searing Gorge was the obvious choice due to a low military presence, scarce population, few settlements, and high vulnerability. The dwarven garrisons were soon overrun by a massive Dark Iron invasion which forced them to retreat to Loch Modan and seal the passage.",
 	icon = 236815,
@@ -159,7 +179,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				})),
 				n(RARES, {
 					n(228970, {	-- Galenges
-						description = "This is a rare that may not always be present. Seems to have a high drop rate for world drop epics and recipes. Kill it on sight during the invasion!",
+						description = THIS_IS_A_RARE_THAT_MAY_NOT_ALWAYS_DESCRIPTION,
 						coord = { 22.6, 77.6, SEARING_GORGE },
 						groups = {
 							i(14511),	-- Pattern: Gloves of Spell Mastery (RECIPE!)
@@ -169,7 +189,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 						},
 					}),
 					n(228721, {	-- Lieutenant Skarresh
-						description = "This is a rare that may not always be present. Seems to have a high drop rate for world drop epics and recipes. Kill it on sight during the invasion!",
+						description = THIS_IS_A_RARE_THAT_MAY_NOT_ALWAYS_DESCRIPTION,
 						coord = { 43.8, 27.8, SEARING_GORGE },
 						groups = {
 							i(228993),	-- Pattern: Bottomless Bag (RECIPE!)
@@ -184,7 +204,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 						},
 					}),
 					n(228969, {	-- Lord Gazzran
-						description = "This is a rare that may not always be present. Seems to have a high drop rate for world drop epics and recipes. Kill it on sight during the invasion!",
+						description = THIS_IS_A_RARE_THAT_MAY_NOT_ALWAYS_DESCRIPTION,
 						coord = { 38.4, 68.2, SEARING_GORGE },
 						groups = {
 							i(14511),	-- Pattern: Gloves of Spell Mastery (RECIPE!)
@@ -669,7 +689,7 @@ maproot(EASTERN_KINGDOMS, SEARING_GORGE, {
 				},
 			}),
 			q(3368, {	-- Suntara Stones (2/2)
-				description = "The Singed Letter will be on the ground after you finish escorting Dorius Stonetender.",
+				description = [[~L.THE_SINGED_LETTER_WILL_BE_ON_THE_GROUND_DESCRIPTION]],
 				sourceQuest = 3367,	-- Suntara Stones (1/2)
 				provider = { "o", 175704 },	-- Singed Letter
 				qs = 10443,	-- Singed Letter (QS!)

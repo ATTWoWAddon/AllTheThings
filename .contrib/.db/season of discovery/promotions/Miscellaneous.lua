@@ -25,7 +25,7 @@ local MISCELLANEOUS_PROMOTIONS = createHeader({
 
 root(ROOTS.Promotions, n(MISCELLANEOUS_PROMOTIONS, bubbleDown({ u = REMOVED_FROM_GAME }, {
 	i(19160, {	-- Contest Winner's Tabard [TODO: Move to PVP?]
-		description = "This tabard was given to the people on each servers with the most honorable kills before the introduction of the original honor system.",
+		description = [[~L.THIS_TABARD_WAS_GIVEN_TO_THE_PEOPLE_ON_DESCRIPTION]],
 		timeline = { ADDED_1_11_1 },
 	}),
 })));

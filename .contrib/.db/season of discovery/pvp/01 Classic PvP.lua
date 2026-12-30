@@ -3,7 +3,7 @@
 -----------------------------------------------
 
 root(ROOTS.PVP, pvp(expansion(EXPANSION.CLASSIC, {
-	description = "In order to collect these, you need to have the original title associated with the gear.",
+	description = [[~L.IN_ORDER_TO_COLLECT_THESE_YOU_NEED_TO_DESCRIPTION]],
 	groups = {
 		n(HONOR_TITLES, {
 			timeline = { ADDED_1_4_0 },

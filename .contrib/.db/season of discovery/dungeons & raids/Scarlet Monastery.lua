@@ -2,6 +2,26 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local USE_EACH_ECHO_AT_ITS_STATUE_IN_THE_9FAEF_DESCRIPTION = createLocalizationString({
+	readable = "Use each Echo at its statue in the Library, in this order: Swamp Echo at the Warrior st...",
+	constant = "USE_EACH_ECHO_AT_ITS_STATUE_IN_THE_9FAEF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use each Echo at its statue in the Library, in this order: Swamp Echo at the Warrior statue, Arathi Echo at the Mage statue, Theramore Echo at the Paladin statue, then Graveyard Echo at the Priest statue. The Remnant then appears in the middle of the room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在图书馆中，按以下顺序在对应雕像处使用各个回响：在战士雕像处使用“沼泽回响”，在法师雕像处使用“阿拉希回响”，在圣骑士雕像处使用“塞拉摩回响”，最后在牧师雕像处使用“墓地回响”。“残存者”随后会出现在房间中央。",
+		-- TODO: tw = "",
+	},
+});
+
 local SCARLET_MONASTERY_GRAVEYARD_HEADER = createHeader({
 	readable = "Graveyard",
 	icon = 133730,
@@ -169,7 +189,7 @@ instanceroot(316, {	-- Scarlet Monastery
 											{ "i", 5535 },	-- Compendium of the Fallen
 											{ "o", 19283 },	-- Compendium of the Fallen
 										},
-										description = "On one of the shelves on the left as you enter the final hallway leading to Doan.",
+										description = [[~L.ON_ONE_OF_THE_SHELVES_ON_THE_LEFT_DESCRIPTION]],
 									}),
 									i(17508),	-- Forcestone Buckler
 									i(7749),	-- Omega Orb
@@ -187,7 +207,7 @@ instanceroot(316, {	-- Scarlet Monastery
 											{ "i", 5536 },	-- Mythology of the Titans
 											{ "o", 19284 },	-- Mythology of the Titans
 										},
-										description = "In the hallway with the benches immediately to your left upon entering it.",
+										description = [[~L.IN_THE_HALLWAY_WITH_THE_BENCHES_IMMEDIATELY_TO_DESCRIPTION]],
 									}),
 									i(7746),	-- Explorers' League Commendation
 								},
@@ -217,14 +237,14 @@ instanceroot(316, {	-- Scarlet Monastery
 											{ "i", 5861 },	-- Beginnings of the Undead Threat
 											{ "o", 20726 },	-- Beginnings of the Undead Threat
 										},
-										description = "In the first cooridor with books, there are 2 pocket rooms, the first pocket room has a table with 2 clickable books on it.\n\nOne of them is a container.",
+										description = [[~L.IN_THE_FIRST_COORIDOR_WITH_BOOKS_THERE_ARE_DESCRIPTION]],
 									}),
 								},
 							}),
 						}),
 						n(TREASURES, {
 							applyclassicphase(SOD_PHASE_TWO, o(424373, {	-- Remnant
-								description = "Use each Echo at its statue in the Library, in this order: Swamp Echo at the Warrior statue, Arathi Echo at the Mage statue, Theramore Echo at the Paladin statue, then Graveyard Echo at the Priest statue. The Remnant then appears in the middle of the room.",
+								description = USE_EACH_ECHO_AT_ITS_STATUE_IN_THE_9FAEF_DESCRIPTION,
 								cost = {
 									{ "i", 215425, 1 },	-- Swamp Echo
 									{ "i", 215427, 1 },	-- Arathi Echo
@@ -262,7 +282,7 @@ instanceroot(316, {	-- Scarlet Monastery
 							o(103821, {	-- Doan's Strongbox
 								groups = {
 									i(7146, {	-- The Scarlet Key
-										description = "Found in the chest after killing Arcanist Doan.",
+										description = [[~L.FOUND_IN_THE_CHEST_AFTER_KILLING_ARCANIST_DOAN_DESCRIPTION]],
 									}),
 								},
 							}),

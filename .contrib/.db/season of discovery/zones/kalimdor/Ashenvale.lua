@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAST_ARCANE_EXPLOSION_IN_THE_CORRECT_ORDER_NEXT_DESCRIPTION = createLocalizationString({
+	readable = "Cast Arcane Explosion in the correct order next to the Arcane Shard. South to North.",
+	constant = "CAST_ARCANE_EXPLOSION_IN_THE_CORRECT_ORDER_NEXT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cast Arcane Explosion in the correct order next to the Arcane Shard. South to North.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在奥术碎片旁边按正确顺序施放魔爆术。从南到北。",
+		-- TODO: tw = "",
+	},
+});
+local CHANNEL_ON_THE_STATUE_TO_SUMMON_A_WISP_DESCRIPTION = createLocalizationString({
+	readable = "Channel on the statue to summon a wisp. Wisp will move for a few seconds, then 3 waves...",
+	constant = "CHANNEL_ON_THE_STATUE_TO_SUMMON_A_WISP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Channel on the statue to summon a wisp. Wisp will move for a few seconds, then 3 waves of 2 adds (level 23/25) will spawn one after another. Protect the wisp using bear form and you'll receive the symbol in your inventory.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对雕像持续引导以召唤一个小精灵。小精灵会移动几秒钟，随后 3 波、每波 2 只增援（23/25 级）会接连出现。使用熊形态保护小精灵，你就会在背包中获得印记。",
+		-- TODO: tw = "",
+	},
+});
+local GO_NORTH_TO_THE_ENTRANCE_OF_THE_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "Go north to the entrance of the cave. Don't go in the cave, instead climb up the big tr...",
+	constant = "GO_NORTH_TO_THE_ENTRANCE_OF_THE_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Go north to the entrance of the cave. Don't go in the cave, instead climb up the big tree to the left and you'll see the dreamcatchers hanging in the branches.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "向北前往洞穴入口。不要进洞，而是爬上左边的大树，你会看到挂在树枝上的捕梦网。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, ASHENVALE, {
 	lore = "Ashenvale is a beautiful forest and ancestral home of the Night Elves that has recently come under attack by the Horde. The capital city of Astranaar is under attack, as well as the forest from the Warsong Lumber Camp.",
 	icon = 236713,
@@ -560,7 +616,7 @@ maproot(KALIMDOR, ASHENVALE, {
 						cr = 3986,	-- Sarilus Foulborne
 					}),
 					i(5816, {	-- Light of Elune
-						description = "Single use. Save this for AQ40 or Naxx.",
+						description = [[~L.SINGLE_USE_SAVE_THIS_FOR_AQ40_OR_NAXX_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -688,7 +744,7 @@ maproot(KALIMDOR, ASHENVALE, {
 							{ "i", 5519 },	-- Iron Pommel
 							{ "o", 19021 },	-- Rusty Chest
 						},
-						description = "When you kill a slime, it can drop a Rusty Chest which can contain this item.",
+						description = [[~L.WHEN_YOU_KILL_A_SLIME_IT_CAN_DROP_DESCRIPTION]],
 						cr = 3928,	-- Rotting Slime
 					}),
 				},
@@ -757,7 +813,7 @@ maproot(KALIMDOR, ASHENVALE, {
 					}),
 					objective(2, {	-- 0/1 Dartol's Rod of Transformation
 						provider = { "i", 5462 },	-- Dartol's Rod of Transformation
-						description = "There's a trick to keep this item forever:\nBefore turning in the quest to Raene, destroy the item. Ask Raene for it back. Then turn in the quest. The item will be removed from your inventory. However, since you destroyed the first one, you can then use the Blizzard Item Restoration tool to get your destroyed rod back.",
+						description = [[~L.THERES_A_TRICK_TO_KEEP_THIS_ITEM_FOREVER_DESCRIPTION]],
 					}),
 					i(5815),	-- Glacial Stone
 					i(17046),	-- Gutterblade
@@ -1554,7 +1610,7 @@ maproot(KALIMDOR, ASHENVALE, {
 		}),
 		n(TREASURES, {
 			applyclassicphase(SOD_PHASE_ONE, i(211691, {	-- Spell Notes: Arcane Blast
-				description = "Cast Arcane Explosion in the correct order next to the Arcane Shard. South to North.",
+				description = CAST_ARCANE_EXPLOSION_IN_THE_CORRECT_ORDER_NEXT_DESCRIPTION,
 				--[[
 				-- TODO: Find the objectIDs and if there are any questIDs.
 				providers = {
@@ -1574,7 +1630,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(210044, {	-- Symbol of the First Owl
-				description = "Channel on the statue to summon a wisp. Wisp will move for a few seconds, then 3 waves of 2 adds (level 23/25) will spawn one after another. Protect the wisp using bear form and you'll receive the symbol in your inventory.",
+				description = CHANNEL_ON_THE_STATUE_TO_SUMMON_A_WISP_DESCRIPTION,
 				providers = {
 					{ "o", 410020 },	-- Owl Statue
 					{ "n", 211269 },	-- Summoned Wisp
@@ -1585,7 +1641,7 @@ maproot(KALIMDOR, ASHENVALE, {
 		}),
 		n(ZONE_DROPS, {
 			i(1351, {	-- Fingerbone Bracers
-				description = "This item is only naturally accessible to Alliance players due to the allegiance of the creatures that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+				description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_ALLIANCE_586E8_DESCRIPTION]],
 				coords = {
 					{ 75.8, 73.6, ASHENVALE },
 					{ 77.4, 75.4, ASHENVALE },
@@ -1635,7 +1691,7 @@ maproot(KALIMDOR, ASHENVALE, {
 				},
 				groups = {
 					i(211531, {	-- Prophecy of Seven Visitors
-						description = "Go north to the entrance of the cave. Don't go in the cave, instead climb up the big tree to the left and you'll see the dreamcatchers hanging in the branches.",
+						description = GO_NORTH_TO_THE_ENTRANCE_OF_THE_CAVE_DESCRIPTION,
 						coords = {
 							{ 38.0, 29.0, ASHENVALE },
 							{ 38.0, 26.0, ASHENVALE },

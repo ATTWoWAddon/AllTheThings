@@ -3732,8 +3732,7 @@ root(ROOTS.WorldDrops, {
 		}),
 		-- Silk:
 		i(14227, {	-- Ironweb Spider Silk
-			description =
-				"Drops from spiders in the level bracket 45-60.",
+			description = [[~L.DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_DESCRIPTION]],
 			crs = {
 				1821,	-- Carrion Lurker
 				5858,	-- Greater Lava Spider
@@ -3756,8 +3755,7 @@ root(ROOTS.WorldDrops, {
 			},
 		}),
 		i(3182, {	-- Spider's Silk
-			description =
-				"Drops from spiders in the level bracket 16-36, and are most abundant in Ashenvale. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+			description = [[~L.DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_AND_DESCRIPTION]],
 			maps = { ASHENVALE, },
 			crs = {
 				3821,	-- Wildthorn Lurker
@@ -4069,8 +4067,7 @@ root(ROOTS.WorldDrops, {
 				12380,	-- Unliving Resident
 				12377,	-- Wailing Spectre
 			},
-			description =
-				"Drops from Undead creatures in the given zones.",
+			description = [[~L.DROPS_FROM_UNDEAD_CREATURES_IN_THE_GIVEN_ZONES_DESCRIPTION]],
 			maps = {
 				EASTERN_PLAGUELANDS,
 				WESTERN_PLAGUELANDS,
@@ -4080,8 +4077,7 @@ root(ROOTS.WorldDrops, {
 			},
 		}),
 		i(12808, {	-- Essence of Undeath
-			description =
-				"Drops from Undead creatures in the given instances.",
+			description = [[~L.DROPS_FROM_UNDEAD_CREATURES_IN_THE_GIVEN_INSTANCES_DESCRIPTION]],
 			maps = {
 				NAXXRAMAS,
 				SCHOLOMANCE,
@@ -4166,8 +4162,7 @@ root(ROOTS.WorldDrops, {
 				TANARIS,
 				THE_HINTERLANDS,
 			},
-			description =
-				"Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 40-60.",
+			description = [[~L.DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_DESCRIPTION]],
 			groups = {
 				i(7974),	-- Zesty Clam Meat
 				i(7971),	-- Black Pearl
@@ -4204,8 +4199,7 @@ root(ROOTS.WorldDrops, {
 				SILVERPINE_FOREST,
 				WESTFALL,
 			},
-			description =
-				"Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 10-20.",
+			description = [[~L.DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_8AA21_DESCRIPTION]],
 			groups = {
 				i(5503),	-- Clam Meat
 				i(5498),	-- Small Lustrous Pearl
@@ -4217,8 +4211,7 @@ root(ROOTS.WorldDrops, {
 				HILLSBRAD_FOOTHILLS,
 				WETLANDS,
 			},
-			description =
-				"Drops commonly from humanoid- and beast sea creatures like naga, giants and turtles in the level bracket 20-30.",
+			description = [[~L.DROPS_COMMONLY_FROM_HUMANOID_AND_BEAST_SEA_CREATURES_5BAAB_DESCRIPTION]],
 			groups = {
 				i(5500),	-- Iridescent Pearl
 				i(5504),	-- Tangy Clam Meat
@@ -4242,8 +4235,7 @@ root(ROOTS.WorldDrops, {
 				2164,	-- Rabid Thistle Bear
 				2163,	-- Thistle Bear
 			},
-			description =
-				"Drops from bears in the level bracket 10-20 like Black Bears in Loch Modan.",
+			description = [[~L.DROPS_FROM_BEARS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(3730, {	-- Big Bear Meat
 			coords = {
@@ -4254,8 +4246,7 @@ root(ROOTS.WorldDrops, {
 				3809,	-- Ashenvale Bear
 				3810,	-- Elder Ashenvale Bear
 			},
-			description =
-				"Drops from bears in the level bracket 20-30 like bears in Ashenvale.",
+			description = [[~L.DROPS_FROM_BEARS_IN_THE_LEVEL_BRACKET_LIKE_8BA19_DESCRIPTION]],
 		}),
 		i(2677, {	-- Boar Ribs
 			coords = {
@@ -4265,8 +4256,7 @@ root(ROOTS.WorldDrops, {
 				157,	-- Goretusk
 				454,	-- Young Goretusk
 			},
-			description =
-				"Drops from boars in the level bracket 10-20 like Goretusks in Westfall.",
+			description = [[~L.DROPS_FROM_BOARS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(3404, {	-- Buzzard Wing
 			coords = {
@@ -4278,8 +4268,7 @@ root(ROOTS.WorldDrops, {
 				5428,	-- Roc
 				5430,	-- Searing Roc
 			},
-			description =
-				"Drops from carrion birds in the level bracket 30-60 like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",
+			description = [[~L.DROPS_FROM_CARRION_BIRDS_IN_THE_LEVEL_BRACKET_DESCRIPTION]],
 		}),
 		i(769, {	-- Chunk of Boar Meat
 			coords = {
@@ -4312,8 +4301,7 @@ root(ROOTS.WorldDrops, {
 				390,	-- Porcine Entourage
 				208638,	-- Fyodi
 			},
-			description =
-				"Drops from boars in the level bracket 5-20 like Goretusks in Westfall.",
+			description = [[~L.DROPS_FROM_BOARS_IN_THE_LEVEL_BRACKET_LIKE_C1718_DESCRIPTION]],
 		}),
 		-- i(5503),	-- Clam Meat > Properly sourced under Giant Clam listed above.
 		i(2675, {	-- Crawler Claw
@@ -4322,8 +4310,7 @@ root(ROOTS.WorldDrops, {
 				DARKSHORE,
 				WESTFALL,
 			},
-			description =
-				"Drops from crawlers in the level bracket 10-20 like crawlers throughout the shoreline in Ashenvale, Darskshore and Westfall.",
+			description = [[~L.DROPS_FROM_CRAWLERS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(2674, {	-- Crawler Meat
 			maps = {
@@ -4331,8 +4318,7 @@ root(ROOTS.WorldDrops, {
 				DARKSHORE,
 				WESTFALL,
 			},
-			description =
-				"Drops from crawlers in the level bracket 10-20 like crawlers throughout the shoreline in Ashenvale, Darskshore and Westfall.",
+			description = [[~L.DROPS_FROM_CRAWLERS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(1081, {	-- Crisp Spider Meat
 			maps = {
@@ -4377,8 +4363,7 @@ root(ROOTS.WorldDrops, {
 		i(2924, {	-- Crocolisk Meat
 			coord = { 54.3, 57.8, LOCH_MODAN },	-- The Loch (southern isle)
 			cr = 1693,	-- Loch Crocolisk
-			description =
-				"Drops from crocolisks in the level bracket 10-20 like crocolisks in Loch Modan.",
+			description = [[~L.DROPS_FROM_CROCOLISKS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(12207, {	-- Giant Egg
 			coords = {
@@ -4390,8 +4375,7 @@ root(ROOTS.WorldDrops, {
 				5428,	-- Roc
 				5430,	-- Searing Roc
 			},
-			description =
-				"Drops from birds and owlbeasts in the level bracket 40-60 like Rocs in Tanaris. The rocs can be found around the big skeleton rib cages.",
+			description = [[~L.DROPS_FROM_BIRDS_AND_OWLBEASTS_IN_THE_LEVEL_DESCRIPTION]],
 		}),
 		i(2251, {	-- Gooey Spider Leg
 			coords = {
@@ -4403,8 +4387,7 @@ root(ROOTS.WorldDrops, {
 				930,	-- Black Widow Hatchling
 				217,	-- Venom Web Spider
 			},
-			description =
-				"Drops from spiders in the level bracket 15-40 like spiders in Duskwood.",
+			description = [[~L.DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(723, {	-- Goretusk Liver
 			coords = {
@@ -4417,8 +4400,7 @@ root(ROOTS.WorldDrops, {
 				157,	-- Goretusk
 				454,	-- Young Goretusk
 			},
-			description =
-				"Drops from boars in the level bracket 10-20 like Goretusks in Westfall.",
+			description = [[~L.DROPS_FROM_BOARS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(12204, {	-- Heavy Kodo Meat
 			coords = {
@@ -4429,8 +4411,7 @@ root(ROOTS.WorldDrops, {
 				4702,	-- Ancient Kodo
 				4701,	-- Dying Kodo
 			},
-			description =
-				"Drops from kodos in Desolace.",
+			description = [[~L.DROPS_FROM_KODOS_IN_DESOLACE_DESCRIPTION]],
 		}),
 		i(5467, {	-- Kodo Meat
 			maps = {
@@ -4447,8 +4428,7 @@ root(ROOTS.WorldDrops, {
 				3474,	-- Lakota'mani
 				3237,	-- Wooly Kodo
 			},
-			description =
-				"Drops from kodos in Mulgore and southern Barrens.",
+			description = [[~L.DROPS_FROM_KODOS_IN_MULGORE_AND_SOUTHERN_BARRENS_DESCRIPTION]],
 		}),
 		i(1015, {	-- Lean Wolf Flank
 			coords = {
@@ -4458,8 +4438,7 @@ root(ROOTS.WorldDrops, {
 				565,	-- Rabid Dire Wolf
 				213,	-- Starving Dire Wolf
 			},
-			description =
-				"Drops from wolves in the level bracket 15-30 like Dire wolves in Duskwood.",
+			description = [[~L.DROPS_FROM_WOLVES_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(3731, {	-- Lion Meat
 			coords = {
@@ -4470,8 +4449,7 @@ root(ROOTS.WorldDrops, {
 				2385,	-- Foothill Stalker
 				2384,	-- Starving Mountain Lion
 			},
-			description =
-				"Drops from lions in the level bracket 15-35 like lions in Hillsbrad Foothills and Alterac Mountains.",
+			description = [[~L.DROPS_FROM_LIONS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(12223, {	-- Meaty Bat Wing
 			maps = {
@@ -4481,8 +4459,7 @@ root(ROOTS.WorldDrops, {
 				1553,	-- Greater Duskbat
 				1554,	-- Vampiric Duskbat
 			},
-			description =
-				"Only drops from bats in Tirisfal Glades.",
+			description = [[~L.ONLY_DROPS_FROM_BATS_IN_TIRISFAL_GLADES_DESCRIPTION]],
 		}),
 		i(1468, {	-- Murloc Fin
 			coords = {
@@ -4497,8 +4474,7 @@ root(ROOTS.WorldDrops, {
 				1418,	-- Bluegill Raider
 				1027,	-- Bluegill Warrior
 			},
-			description =
-				"Drops from murlocs in the level bracket 15-30 like Bluegill murlocs in Wetlands.",
+			description = [[~L.DROPS_FROM_MURLOCS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(12037, {	-- Mystery Meat
 			coords = {
@@ -4511,8 +4487,7 @@ root(ROOTS.WorldDrops, {
 				1151,	-- Saltwater Crocolisk
 				1152,	-- Snapjaw Crocolisk
 			},
-			description =
-				"Drops from a diverse selection of creatures ranging from hyenas to scorpids in the level bracket 30-60 like Crocolisks in Stranglethorn.",
+			description = [[~L.DROPS_FROM_A_DIVERSE_SELECTION_OF_CREATURES_RANGING_DESCRIPTION]],
 		}),
 		i(3685, {	-- Raptor Egg
 			coords = {
@@ -4523,8 +4498,7 @@ root(ROOTS.WorldDrops, {
 				687,	-- Jungle Stalker
 				686,	-- Lashtail Raptor
 			},
-			description =
-				"Drops from raptors in the level bracket 20-40 like raptors in Stranglethorn Vale.",
+			description = [[~L.DROPS_FROM_RAPTORS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(12184, {	-- Raptor Flesh
 			coords = {
@@ -4535,8 +4509,7 @@ root(ROOTS.WorldDrops, {
 				687,	-- Jungle Stalker
 				686,	-- Lashtail Raptor
 			},
-			description =
-				"Drops from raptors in the level bracket 30-60 like raptors in Stranglethorn Vale.",
+			description = [[~L.DROPS_FROM_RAPTORS_IN_THE_LEVEL_BRACKET_LIKE_DBD2F_DESCRIPTION]],
 		}),
 		i(12203, {	-- Red Wolf Meat
 			coords = {
@@ -4547,8 +4520,7 @@ root(ROOTS.WorldDrops, {
 				8960,	-- Felpaw Scavenger
 				8959,	-- Felpaw Wolf
 			},
-			description =
-				"Drops from wolves in the level bracket 30-60 like Felpaw wolves in Felwood.",
+			description = [[~L.DROPS_FROM_WOLVES_IN_THE_LEVEL_BRACKET_LIKE_5D4E0_DESCRIPTION]],
 		}),
 		i(6889, {	-- Small Egg
 			coords = {
@@ -4576,8 +4548,7 @@ root(ROOTS.WorldDrops, {
 				10160,	-- Raging Moonkin
 				10159,	-- Young Moonkin
 			},
-			description =
-				"Drops from birds, owlkin and striders in entry- and lower level vanilla zones",
+			description = [[~L.DROPS_FROM_BIRDS_OWLKIN_AND_STRIDERS_IN_ENTRY_DESCRIPTION]],
 		}),
 		i(5465, {	-- Small Spider Leg
 			coord = { 35.7, 13.7, SILVERPINE_FOREST },	-- The Skittering Dark
@@ -4592,8 +4563,7 @@ root(ROOTS.WorldDrops, {
 				2000,	-- Webwood Silkspinner
 				1999,	-- Webwood Venomfang
 			},
-			description =
-				"Drops from spiders in the level bracket 5-20 like spiders in Silverpine Forest and Teldrassil.",
+			description = [[~L.DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_LIKE_19DF0_DESCRIPTION]],
 		}),
 		i(5468, {	-- Soft Frenzy Flesh
 			coords = {
@@ -4630,8 +4600,7 @@ root(ROOTS.WorldDrops, {
 				3245,	-- Ornery Plainstrider
 				2172,	-- Strider Clutchmother
 			},
-			description =
-				"Drops from striders in the level bracket 10-20 like Foreststriders throughout Darkshore.",
+			description = [[~L.DROPS_FROM_STRIDERS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(2672, {	-- Stringy Wolf Meat
 			maps = {
@@ -4647,8 +4616,7 @@ root(ROOTS.WorldDrops, {
 				2960,	-- Prairie Wolf Alpha
 				118,	-- Prowler
 			},
-			description =
-				"Drops from wolves in the level bracket 5-17 like wolves in Elwynn Forest and Mulgore.",
+			description = [[~L.DROPS_FROM_WOLVES_IN_THE_LEVEL_BRACKET_LIKE_02EF9_DESCRIPTION]],
 		}),
 		-- i(5504),	-- Tangy Clam Meat > Properly sourced under Giant Clam listed above.
 		i(12206, {	-- Tender Crab Meat
@@ -4660,8 +4628,7 @@ root(ROOTS.WorldDrops, {
 				1088,	-- Monstrous Crawler
 				922,	-- Silt Crawler
 			},
-			description =
-				"Drops from crawlers in the level bracket 40-45 like Crawlers in Swamp of Sorrows.",
+			description = [[~L.DROPS_FROM_CRAWLERS_IN_THE_LEVEL_BRACKET_LIKE_1BE16_DESCRIPTION]],
 		}),
 		i(3667, {	-- Tender Crocolisk Meat
 			coords = {
@@ -4674,8 +4641,7 @@ root(ROOTS.WorldDrops, {
 				1151,	-- Saltwater Crocolisk
 				1152,	-- Snapjaw Crocolisk
 			},
-			description =
-				"Drops from crocolisks in the level bracket 20-40 like Crocolisks in Stranglethorn.",
+			description = [[~L.DROPS_FROM_CROCOLISKS_IN_THE_LEVEL_BRACKET_LIKE_B9B68_DESCRIPTION]],
 		}),
 		i(12208, {	-- Tender Wolf Meat
 			coords = {
@@ -4686,16 +4652,14 @@ root(ROOTS.WorldDrops, {
 				8960,	-- Felpaw Scavenger
 				8959,	-- Felpaw Wolf
 			},
-			description =
-				"Drops from wolves in the level bracket 40-60 like Felpaw wolves in Felwood.",
+			description = [[~L.DROPS_FROM_WOLVES_IN_THE_LEVEL_BRACKET_LIKE_3A63D_DESCRIPTION]],
 		}),
 		i(5470, {	-- Thunder Lizard Tail
 			coords = {
 				{ 47.0, 48.0, THE_BARRENS },	-- Taurajo, north of.
 			},
 			cr = 3240,	-- Stormsnout
-			description =
-				"Drops from lizards in the level bracket 15-30 like Stormsnouts in The Barrens.",
+			description = [[~L.DROPS_FROM_LIZARDS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(12202, {	-- Tiger Meat
 			coords = {
@@ -4706,8 +4670,7 @@ root(ROOTS.WorldDrops, {
 				1085,	-- Elder Stranglethorn Tiger
 				682,	-- Stranglethorn Tiger
 			},
-			description =
-				"Drops from tigers in the level bracket 30-60 like tigers in Stranglethorn Vale.",
+			description = [[~L.DROPS_FROM_TIGERS_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(3712, {	-- Turtle Meat
 			coords = {
@@ -4715,8 +4678,7 @@ root(ROOTS.WorldDrops, {
 				{ 61.5, 8.3, DUSTWALLOW_MARSH },	-- Outer Dreadmurk Shore (between murloc isles)
 			},
 			cr = 4397,	-- Mudrock Spikeshell
-			description =
-				"Drops from turtles in the level bracket 30-60 like Mudrock turtles in Dustwallow Marsh.",
+			description = [[~L.DROPS_FROM_TURTLES_IN_THE_LEVEL_BRACKET_LIKE_DESCRIPTION]],
 		}),
 		i(12205, {	-- White Spider Meat
 			coords = {
@@ -4730,8 +4692,7 @@ root(ROOTS.WorldDrops, {
 				4376,	-- Darkmist Spider
 				4415,	-- Giant Darkfang Spiders
 			},
-			description =
-				"Drops from spiders in the level bracket 35-60 like spiders in Dustwallow Marsh.",
+			description = [[~L.DROPS_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_LIKE_F33A8_DESCRIPTION]],
 		}),
 		-- i(7974),	-- Zesty Clam Meat > Properly sourced under Big-mouth Clam listed above.
 		-- ______________________________________
@@ -4746,8 +4707,7 @@ root(ROOTS.WorldDrops, {
 		i(11754, {maps = { BLACKROCK_DEPTHS }, }),	-- Black Diamond
 		i(7191),	-- Fused Wiring
 		i(19441, {	-- Huge Venom Sac
-			description =
-				"Can drop from scorpids and spiders in the level bracket 50-60, and are most abundant in Burning Steppes and Silithus. Spiders and scorpids often share a spawn with other beasts, so kill the hound or whatever if you cannot find scorpids and spiders.",
+			description = [[~L.CAN_DROP_FROM_SCORPIDS_AND_SPIDERS_IN_THE_DESCRIPTION]],
 			maps = {
 				BURNING_STEPPES,
 				SILITHUS,
@@ -4767,8 +4727,7 @@ root(ROOTS.WorldDrops, {
 			},
 		}),
 		i(5637, {	-- Large Fang
-			description =
-				"Drops from some Beast and Demon creatures like hounds, feline, spiders, raptors and bats ranging from level 25 to 40.",
+			description = [[~L.DROPS_FROM_SOME_BEAST_AND_DEMON_CREATURES_LIKE_DESCRIPTION]],
 			maps = {
 				ASHENVALE,
 				BADLANDS,
@@ -4787,7 +4746,7 @@ root(ROOTS.WorldDrops, {
 			},
 		}),
 		i(1288, {	-- Large Venom Sac
-			description = "Can drop from spiders in the level bracket 20-35, and are most abundant in Ashenvale and Duskwood. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+			description = [[~L.CAN_DROP_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_DESCRIPTION]],
 			maps = {
 				ASHENVALE,
 				DUSKWOOD,
@@ -4819,7 +4778,7 @@ root(ROOTS.WorldDrops, {
 				2658,	-- Razorbeak Gryphon
 				2651,	-- Witherbark Hideskinner
 			},
-			description = "Alliance players can disregard The Hinterlands due to most mob sources being friendly.",
+			description = [[~L.ALLIANCE_PLAYERS_CAN_DISREGARD_THE_HINTERLANDS_DUE_TO_DESCRIPTION]],
 			maps = { THE_HINTERLANDS },
 		}),
 		i(5116, {	-- Long Tail Feather
@@ -4848,7 +4807,7 @@ root(ROOTS.WorldDrops, {
 			},
 		}),
 		i(18335, {	-- Pristine Black Diamond
-			description = "Can drop from ANY content intended for level-capped vanilla players, whether it be Dire Maul, Stratholme, Scholomance, or the raids. This is a rare item, farming it requires luck.",
+			description = [[~L.CAN_DROP_FROM_ANY_CONTENT_INTENDED_FOR_LEVEL_DESCRIPTION]],
 		}),
 		i(4461, {	-- Raptor Hide
 			maps = {
@@ -4899,7 +4858,7 @@ root(ROOTS.WorldDrops, {
 			},
 		}),
 		i(1475, {	-- Small Venom Sac
-			description = "Can drop from spiders in the level bracket 5-20, and are most abundant in Loch Modan and Stonetalon Mountains. Spiders often share a spawn with other beasts, so kill the bear or whatever if you cannot find spiders.",
+			description = [[~L.CAN_DROP_FROM_SPIDERS_IN_THE_LEVEL_BRACKET_D7CAE_DESCRIPTION]],
 			maps = {
 				LOCH_MODAN,
 				STONETALON_MOUNTAINS,

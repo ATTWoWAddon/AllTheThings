@@ -158,45 +158,45 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 			races_disp = { HUMAN, GNOME },
 		}),
 		i(6096, {	-- Apprentice's Shirt
-			description = "Starter Shirt for Gnome Mages.",
+			description = [[~L.STARTER_SHIRT_FOR_GNOME_MAGES_DESCRIPTION]],
 			-- TODO: which other races' mages start with it.
 		}),
 		i(6125, {	-- Brawler's Harness
-			description = "Former Starter Shirt for Orc, Troll, Tauren & Undead Warriors",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_ORC_TROLL_TAUREN_UNDEAD_DESCRIPTION]],
 		}),
 		i(49, {	-- Footpad's Shirt
-			description = "Former Starter Shirt for Human, Night Elf, Dwarf & Gnome Rogues",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_HUMAN_NIGHT_ELF_DWARF_DESCRIPTION]],
 		}),
 		i(53, {	-- Neophyte's Shirt
-			description = "Former Starter Shirt for Priests.",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_PRIESTS_DESCRIPTION]],
 			timeline = { ADDED_1_1_0 },
 		}),
 		i(154, {	-- Primitive Mantle
-			description = "Former Starter Shirt for Orc & Tauren Shamans",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_ORC_TAUREN_SHAMANS_DESCRIPTION]],
 		}),
 		i(6134, {	-- Primitive Mantle
-			description = "Former Starter Shirt for Troll Shamans",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_TROLL_SHAMANS_DESCRIPTION]],
 		}),
 		i(6120, {	-- Recruit's Shirt
-			description = "Former Starter Shirt for Night Elf Warriors",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_NIGHT_ELF_WARRIORS_DESCRIPTION]],
 		}),
 		i(38, {	-- Recruit's Shirt
-			description = "Former Starter Shirt for Human Warriors",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_HUMAN_WARRIORS_DESCRIPTION]],
 		}),
 		i(148, {	-- Rugged Trapper's Shirt
-			description = "Former Starter Shirt for Dwarf & Night Elf Hunters",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_DWARF_NIGHT_ELF_HUNTERS_DESCRIPTION]],
 		}),
 		i(6117, {	-- Squire's Shirt
-			description = "Former Starter Shirt for Dwarf Paladins",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_DWARF_PALADINS_DESCRIPTION]],
 		}),
 		i(2105, {	-- Thug Shirt
-			description = "Former Starter Shirt for Undead & Orc Rogues",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_UNDEAD_ORC_ROGUES_DESCRIPTION]],
 		}),
 		i(127, {	-- Trapper's Shirt
-			description = "Former Starter Shirt for Orc, Tauren & Troll Hunters",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_ORC_TAUREN_TROLL_HUNTERS_DESCRIPTION]],
 		}),
 		i(6136, {	-- Trapper's Shirt [CATA+] / Thug Shirt [Classic]
-			description = "Former Starter Shirt for Troll Rogues",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_TROLL_ROGUES_DESCRIPTION]],
 		}),
 	}),
 	n(WEAPONS, {	-- These were used and changed so many times on different classes, that I leave them here.

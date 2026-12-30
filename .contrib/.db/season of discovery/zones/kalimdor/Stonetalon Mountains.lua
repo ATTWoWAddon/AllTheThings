@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_ITEM_GIVES_YOU_BARS_OF_RESTED_EXPERIENCE_DESCRIPTION = createLocalizationString({
+	readable = "This item gives you 4 bars of Rested Experience when consumed.",
+	constant = "THIS_ITEM_GIVES_YOU_BARS_OF_RESTED_EXPERIENCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item gives you 4 bars of Rested Experience when consumed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "消耗此物品可为你提供 4 格精力充沛的经验值。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 	lore =
 		"The Stonetalon Mountains are craggy and forbidding. The air is usually hot, though violent rainstorms and severe winds cool the slopes and endanger travelers. The mountains are home to many fierce creatures, including hippogryphs, harpies, drakes, wyverns and kobolds. This region is inhospitable and extreme.",
@@ -372,7 +392,7 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 						provider = { "i", 210187 },	-- Venture Co. Work Order
 					}),
 					i(210186, {	-- Breaching Charge
-						description = "Use this on the door that's normally opened by the NPC after defeating the first boss.",
+						description = [[~L.USE_THIS_ON_THE_DOOR_THATS_NORMALLY_OPENED_DESCRIPTION]],
 					}),
 				},
 			})),
@@ -604,7 +624,7 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 				lvl = 14,
 				groups = {
 					i(216619, {	-- Student Fodder
-						description = "This item gives you 4 bars of Rested Experience when consumed.",
+						description = THIS_ITEM_GIVES_YOU_BARS_OF_RESTED_EXPERIENCE_DESCRIPTION,
 					}),
 					i(217314),	-- Moonsight Rifle
 					i(217315),	-- Precision Bow
@@ -797,8 +817,7 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 				},
 			}),
 			n(4015, {	-- Pridewing Patriarch
-				description =
-					"Can spawn after killing any Pridewing Beasts.",
+				description = [[~L.CAN_SPAWN_AFTER_KILLING_ANY_PRIDEWING_BEASTS_DESCRIPTION]],
 				coords = {
 					{ 45.2, 39.2, STONETALON_MOUNTAINS },
 					{ 44.8, 45.6, STONETALON_MOUNTAINS },

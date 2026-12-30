@@ -155,7 +155,7 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 				},
 			},
 			q(88748, {	-- Cracked Necrotic Crystal
-				description = "If you hear the yell across the city that they've invaded the Park, head for the canals between the Keep and the Park, that is where the elite abomination will be (heading from the Park to the Keep on the north side of the canal).\n\nWhen he dies, the crystal appears above his corpse and everyone (of the appropriate level) can click on it and get the quest regardless of who tagged him first.",
+				description = [[~L.IF_YOU_HEAR_THE_YELL_ACROSS_THE_CITY_DESCRIPTION]],
 				qg = 16431,	-- Cracked Necrotic Crystal
 				qi = 22949,	-- Cracked Necrotic Crystal
 				maps = { STORMWIND_CITY },
@@ -183,7 +183,7 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 				lvl = 45,
 			}),
 			q(88749, {	-- Faint Necrotic Crystal
-				description = "If you hear the yell across the city that they've invaded the Sewers, head for the canals between the Sewers and the Royal Quarter, that is where the elite abomination will be.\n\nWhen he dies, the crystal appears above his corpse and everyone (of the appropriate level) can click on it and get the quest regardless of who tagged him first.",
+				description = [[~L.IF_YOU_HEAR_THE_YELL_ACROSS_THE_CITY_AC581_DESCRIPTION]],
 				qg = 16531,	-- Faint Necrotic Crystal
 				qi = 22950,	-- Faint Necrotic Crystal
 				maps = { TIRISFAL_GLADES, UNDERCITY },
@@ -465,7 +465,7 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 				},
 			},
 			q(9247, {	-- The Keeper's Call
-				description = "You should receive this in the mail at level 60.",
+				description = [[~L.YOU_SHOULD_RECEIVE_THIS_IN_THE_MAIL_AT_DESCRIPTION]],
 				qs = 22723,	-- A Letter from the Keeper of the Rolls [You get this in the mail.]
 				coord = { 81.1, 60.5, EASTERN_PLAGUELANDS },
 				cr = 16281,	-- Keeper of the Rolls <The Argent Dawn>
@@ -492,7 +492,7 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 			}),
 		}),
 		n(14684, {	-- Balzaphon
-			description = "Located in Stratholme.\n\nCan be found wandering in a circle around the fountain in the courtyard.",
+			description = [[~L.LOCATED_IN_STRATHOLME_CAN_BE_FOUND_WANDERING_IN_DESCRIPTION]],
 			maps = { STRATHOLME },
 			groups = {
 				i(238355),	-- Chains of the Lich
@@ -501,7 +501,7 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 			},
 		}),
 		n(14686, {	-- Lady Falther'ess
-			description = "Located in Razorfen Downs.\n\nCan be found inside one of the prison cells, before the skeleton pile. Looks like a human female until you talk to her upon she transforms into a Banshee.",
+			description = [[~L.LOCATED_IN_RAZORFEN_DOWNS_CAN_BE_FOUND_INSIDE_DESCRIPTION]],
 			maps = { RAZORFEN_DOWNS },
 			groups = {
 				i(238353),	-- Mantle of Lady Falther'ess
@@ -509,7 +509,7 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 			},
 		}),
 		n(14695, {	-- Lord Blackwood
-			description = "Located in Scholomance.\n\nCan be found in the room just before the plagued hatchlings.",
+			description = [[~L.LOCATED_IN_SCHOLOMANCE_CAN_BE_FOUND_IN_THE_DESCRIPTION]],
 			maps = { SCHOLOMANCE },
 			groups = {
 				i(238358),	-- Blackwood's Thigh
@@ -518,7 +518,7 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 			},
 		}),
 		n(14690, {	-- Revanchion
-			description = "Located in Dire Maul West.\n\nCan be found in the corridor above and behind Tendris Warpwood, the same one Magister Kalendris is in.",
+			description = [[~L.LOCATED_IN_DIRE_MAUL_WEST_CAN_BE_FOUND_DESCRIPTION]],
 			maps = { DIRE_MAUL },
 			groups = {
 				i(238362),	-- Bracers of Mending
@@ -527,7 +527,7 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 			},
 		}),
 		n(14693, {	-- Scorn
-			description = "Located in Scarlet Monastery Graveyard.\n\nHe patrols the graveyard after killing the last boss.",
+			description = [[~L.LOCATED_IN_SCARLET_MONASTERY_GRAVEYARD_HE_PATROLS_THE_DESCRIPTION]],
 			maps = { SCARLET_MONASTERY },
 			groups = {
 				i(238350),	-- Scorn's Focal Dagger
@@ -536,7 +536,7 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 			},
 		}),
 		n(14682, {	-- Sever
-			description = "Located in Shadowfang Keep.\n\nCan be found in the room up the ramp to the right of the entrance to the Butcher's room in the courtyard.",
+			description = [[~L.LOCATED_IN_SHADOWFANG_KEEP_CAN_BE_FOUND_IN_DESCRIPTION]],
 			maps = { SHADOWFANG_KEEP },
 			groups = {
 				i(238348),	-- The Axe of Severing
@@ -544,7 +544,7 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 			},
 		}),
 		n(16143, {	-- Shadow of Doom
-			description = "To summon this mob, speak to the cultist and give them 8 runes. This will automatically tag that mob for your group.",
+			description = [[~L.TO_SUMMON_THIS_MOB_SPEAK_TO_THE_CULTIST_DESCRIPTION]],
 			cost = { { "i", 22484, 8 } },	-- Necrotic Rune
 			groups = {
 				i(22484),	-- Necrotic Rune
@@ -608,24 +608,24 @@ root(ROOTS.WorldEvents, applyclassicphase(PHASE_SIX_SCOURGE_INVASION, n(THE_SCOU
 			},
 		}),
 		n(REWARDS, {
-			description = "The reports are mailed to you about 48 hours after you turn in the random drop letter quests and there is one unique flavor message per letter. I'm not sure if speaking to the npcs mentioned in the responses leads to more flavor text, but someone should probably look into that.",
+			description = [[~L.THE_REPORTS_ARE_MAILED_TO_YOU_ABOUT_HOURS_DESCRIPTION]],
 			groups = {
 				i(23196, {	-- Greater Mark of the Dawn
-					description = "1 Stamina for every 2 levels for 1 Hour.\n\nAvailable after 150 Battles won.",
+					description = [[~L.STAMINA_FOR_EVERY_LEVELS_FOR_HOUR_AVAILABLE_AFTER_DESCRIPTION]],
 					crs = {
 						16436,	-- Argent Dawn Priest <The Argent Dawn>
 						16434,	-- Argent Dawn Champion <The Argent Dawn>
 					},
 				}),
 				i(23194, {	-- Lesser Mark of the Dawn
-					description = "1 Stamina for every 6 levels for 1 Hour.\n\nAvailable after 50 Battles won.",
+					description = [[~L.STAMINA_FOR_EVERY_LEVELS_FOR_HOUR_AVAILABLE_AFTER_C2AEF_DESCRIPTION]],
 					crs = {
 						16384,	-- Argent Dawn Initiate <The Argent Dawn>
 						16395,	-- Argent Dawn Paladin <The Argent Dawn>
 					},
 				}),
 				i(23195, {	-- Mark of the Dawn
-					description = "1 Stamina for every 3 levels for 1 Hour.\n\nAvailable after 100 Battles won.",
+					description = [[~L.STAMINA_FOR_EVERY_LEVELS_FOR_HOUR_AVAILABLE_AFTER_C49B2_DESCRIPTION]],
 					crs = {
 						16435,	-- Argent Dawn Cleric <The Argent Dawn>
 						16433,	-- Argent Dawn Crusader <The Argent Dawn>

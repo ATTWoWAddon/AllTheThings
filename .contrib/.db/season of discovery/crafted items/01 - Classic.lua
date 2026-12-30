@@ -1,6 +1,27 @@
 ---------------------------------------------
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
+
+-- Descriptions used by this file.
+local BLIZZARD_STATED_THAT_NIGHTFALL_WAS_AN_ITEM_THAT_DESCRIPTION = createLocalizationString({
+	readable = "Blizzard stated that Nightfall was an item that forced 1 member of the raid into a role...",
+	constant = "BLIZZARD_STATED_THAT_NIGHTFALL_WAS_AN_ITEM_THAT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Blizzard stated that Nightfall was an item that forced 1 member of the raid into a role that did not fit their design, so they've decided to not include Nightfall or this updated version of it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暴雪曾表示，“夜幕”这件物品会迫使团队中的1名成员担任不符合其设计理念的角色，因此他们决定不加入“夜幕”或其更新版本。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Craftables, {
 	prof(ALCHEMY, {
 		filter(CONSUMABLES, {
@@ -130,7 +151,7 @@ root(ROOTS.Craftables, {
 	}),
 	prof(BLACKSMITHING, {
 		prof(9788, {	-- Armorsmith
-			description = "These items can only be crafted by Blacksmiths who have completed the Art of the Armorsmith quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_BLACKSMITHS_DESCRIPTION]],
 			groups = {
 				applyclassicphase(PHASE_FOUR_DARKIRON_RECIPES, i(20039)),	-- Dark Iron Boots
 				i(17014),	-- Dark Iron Bracers
@@ -177,10 +198,10 @@ root(ROOTS.Craftables, {
 			},
 		}),
 		prof(9787, {	-- Weaponsmith
-			description = "These items can only be crafted by Blacksmiths who have completed the Way of the Weaponsmith quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_BLACKSMITHS_43C47_DESCRIPTION]],
 			groups = {
 				prof(17041, {	-- Master Axesmith
-					description = "These items can only be crafted by Master Axesmith specialized Weaponsmiths.",
+					description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_DESCRIPTION]],
 					groups = {
 						i(12798, {	-- Annihilator
 							description = [[~L.ANNIHILATOR_DESCRIPTION]],
@@ -195,13 +216,13 @@ root(ROOTS.Craftables, {
 						applyclassicphase(SOD_PHASE_SIX, i(233801, {timeline = { ADDED_1_15_5 }})),	-- Obsidian Defender
 						applyclassicphase(SOD_PHASE_SIX, i(233491, {timeline = { ADDED_1_15_5 }})),	-- Obsidian Reaver
 						applyclassicphase(SOD_PHASE_FOUR, i(227843, {	-- Reaving Nightfall
-							description = "Blizzard stated that Nightfall was an item that forced 1 member of the raid into a role that did not fit their design, so they've decided to not include Nightfall or this updated version of it.",
+							description = BLIZZARD_STATED_THAT_NIGHTFALL_WAS_AN_ITEM_THAT_DESCRIPTION,
 							timeline = { CREATED_1_15_3 },
 						})),
 					},
 				}),
 				prof(17040, {	-- Master Hammersmith
-					description = "These items can only be crafted by Master Hammersmith specialized Weaponsmiths.",
+					description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_ECF70_DESCRIPTION]],
 					groups = {
 						applyclassicphase(PHASE_THREE_RECIPES, i(19170)),	-- Ebon Hand
 						i(12776, {	-- Enchanted Battlehammer
@@ -221,7 +242,7 @@ root(ROOTS.Craftables, {
 					},
 				}),
 				prof(17039, {	-- Master Swordsmith
-					description = "These items can only be crafted by Master Swordsmith specialized Weaponsmiths.",
+					description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_MASTER_10BB4_DESCRIPTION]],
 					groups = {
 						i(12790),	-- Arcanite Champion
 						applyclassicphase(PHASE_THREE_RECIPES, i(19168)),	-- Blackguard
@@ -238,7 +259,7 @@ root(ROOTS.Craftables, {
 					},
 				}),
 				n(WEAPONS, {
-					description = "These can be crafted by any Weaponsmith.",
+					description = [[~L.THESE_CAN_BE_CRAFTED_BY_ANY_WEAPONSMITH_DESCRIPTION]],
 					groups = {
 						applyclassicphase(PHASE_THREE_RECIPES, i(19166)),	-- Black Amnesty
 						applyclassicphase(PHASE_THREE_RECIPES, i(19167)),	-- Blackfury
@@ -601,78 +622,78 @@ root(ROOTS.Craftables, {
 			-- Danny Donkey: We need ilvl data from WoD and BfA stat squishes.
 			-- Dust:
 			i(11176, {	-- Dream Dust (removed in retail)
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets and rings within the ilvl bracket 46-55.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENTS_AMUL_DESCRIPTION]],
 			}),
 			i(16204, {	-- Legion+: Light Illusion Dust / CLASSIC: Illusion Dust
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets and rings within the ilvl bracket 56-65.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENT_FCF3E_DESCRIPTION]],
 			}),
 			i(11083, {	-- Soul Dust (removed in retail)
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 26-35.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENT_F5997_DESCRIPTION]],
 			}),
 			i(10940, {	-- Strange Dust
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 10-25.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENT_A836A_DESCRIPTION]],
 			}),
 			i(11137, {	-- Vision Dust (removed in retail)
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 36-45.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENT_F0A61_DESCRIPTION]],
 			}),
 			-- Essences:
 			i(11082, {	-- Greater Astral Essence (removed in retail)
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 26-30.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENT_3BB30_DESCRIPTION]],
 			}),
 			i(10998, {	-- Lesser Astral Essence (removed in retail)
-				description = "Obtained from disenchanting uncommon (green) quality garments, amulets, rings, shields and off-hand frills within the ilvl bracket 21-25.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_GARMENT_13221_DESCRIPTION]],
 			}),
 			i(16203, {	-- Greater Eternal Essence
-				description = "Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 56-65, except shields and off-hand frills.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WEAPONS_WITHI_DESCRIPTION]],
 			}),
 			i(16202, {	-- Lesser Eternal Essence
-				description = "Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 51-55.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_UNCOMMON_GREEN_QUALITY_GEAR_DESCRIPTION]],
 			}),
 			i(10939, {	-- Greater Magic Essence
-				description = "Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 16-30, except shields and off-hand frills.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WEAPONS_F3832_DESCRIPTION]],
 			}),
 			i(10938, {	-- Lesser Magic Essence
-				description = "Obtained from disenchanting uncommon (green) quality weapons within the ilvl bracket 11-15, except shields and off-hand frills.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_WEAPONS_BD52E_DESCRIPTION]],
 			}),
 			i(11135, {	-- Greater Mystic Essence (removed in retail)
-				description = "Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 36-40.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_UNCOMMON_GREEN_QUALITY_GEA_4B1DE_DESCRIPTION]],
 			}),
 			i(11134, {	-- Lesser Mystic Essence (removed in retail)
-				description = "Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 31-35.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_UNCOMMON_GREEN_QUALITY_GEA_3C445_DESCRIPTION]],
 			}),
 			i(11175, {	-- Greater Nether Essence (removed in retail)
-				description = "Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 46-50.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_UNCOMMON_GREEN_QUALITY_GEA_DF2AB_DESCRIPTION]],
 			}),
 			i(11174, {	-- Lesser Nether Essence (removed in retail)
-				description = "Obtained from disenchanting all uncommon (green) quality gear within the ilvl bracket 41-45.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_UNCOMMON_GREEN_QUALITY_GEA_2351B_DESCRIPTION]],
 			}),
 			-- Shards and crystals:
 			i(14344, {	-- Large Brilliant Shard
-				description = "Obtained from disenchanting all rare (blue) quality gear within the ilvl bracket 56-71.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_GEAR_DESCRIPTION]],
 			}),
 			i(14343, {	-- Small Brilliant Shard
-				description = "Obtained from disenchanting all rare (blue) and epic (purple) quality gear within the ilvl bracket 51-55.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_AND_EPIC_DESCRIPTION]],
 			}),
 			i(11084, {	-- Large Glimmering Shard (removed in retail)
-				description = "Obtained from disenchanting all rare (blue) quality gear within the ilvl bracket 26-30.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_GEAR_774B7_DESCRIPTION]],
 			}),
 			i(10978, {	-- Small Glimmering Shard (removed in retail)
-				description = "Obtained from disenchanting all rare (blue) quality gear within the ilvl bracket 20-25.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_GEAR_F4E86_DESCRIPTION]],
 			}),
 			i(11139, {	-- Large Glowing Shard (removed in retail)
-				description = "Obtained from disenchanting all rare (blue) quality gear within the ilvl bracket 36-40.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_GEAR_9E666_DESCRIPTION]],
 			}),
 			i(11138, {	-- Small Glowing Shard (removed in retail)
-				description = "Obtained from disenchanting all rare (blue) quality gear within the ilvl bracket 31-35.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_GEAR_F2B23_DESCRIPTION]],
 			}),
 			applyclassicphase(PHASE_FIVE, i(20725, {	-- Nexus Crystal (removed in retail)
-				description = "Obtained from disenchanting all epic (purple) quality gear within the ilvl bracket 60-83.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_GEAR_DESCRIPTION]],
 			})),
 			i(11178, {	-- Large Radiant Shard (removed in retail)
-				description = "Obtained from disenchanting all rare (blue) and epic (purple) quality gear within the ilvl bracket 46-50.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_AND_EPIC_56860_DESCRIPTION]],
 			}),
 			i(11177, {	-- Small Radiant Shard (removed in retail)
-				description = "Obtained from disenchanting all rare (blue) and epic (purple) quality gear within the ilvl bracket 41-45.",
+				description = [[~L.OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_AND_EPIC_B172B_DESCRIPTION]],
 			}),
 		}),
 		filter(MISC, {
@@ -733,7 +754,7 @@ root(ROOTS.Craftables, {
 	}),
 	prof(ENGINEERING, {
 		prof(GNOMISH_ENGINEERING, {
-			description = "These items can only be crafted by Engineers who have completed the Gnomish Engineering quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_ENGINEERS_DESCRIPTION]],
 			groups = {
 				n(ARMOR, {
 					i(10545, {	-- Gnomish Goggles
@@ -761,7 +782,7 @@ root(ROOTS.Craftables, {
 				}),
 				filter(RECIPES, {
 					i(10713, {	-- Plans: Inlaid Mithril Cylinder (RECIPE!)
-						description = "This recipe is crafted by Gnomish Engineers and given to Blacksmiths to learn so that the Blacksmith can craft the item needed by the Engineer.\n\nIf you are missing this recipe, ask a Gnomish Engineer to craft it for you.",
+						description = [[~L.THIS_RECIPE_IS_CRAFTED_BY_GNOMISH_ENGINEERS_AND_DESCRIPTION]],
 					}),
 				}),
 				filter(TOYS, {
@@ -775,7 +796,7 @@ root(ROOTS.Craftables, {
 			},
 		}),
 		prof(GOBLIN_ENGINEERING, {
-			description = "These items can only be crafted by Engineers who have completed the Goblin Engineering quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_ENGINEERS_196A1_DESCRIPTION]],
 			groups = {
 				filter(BATTLE_PETS, {
 					i(11825, {	-- Pet Bombling (PET!)
@@ -804,7 +825,7 @@ root(ROOTS.Craftables, {
 				}),
 				filter(RECIPES, {
 					i(10644, {	-- Recipe: Goblin Rocket Fuel (RECIPE!)
-						description = "This recipe is crafted by Goblin Engineers and given to Alchemists to learn so that the Alchemist can craft the item needed by the Engineer.\n\nIf you are missing this recipe, ask a Goblin Engineer to craft it for you.",
+						description = [[~L.THIS_RECIPE_IS_CRAFTED_BY_GOBLIN_ENGINEERS_AND_DESCRIPTION]],
 					}),
 				}),
 				filter(TOYS, {
@@ -1031,7 +1052,7 @@ root(ROOTS.Craftables, {
 		i(3530),	-- Wool Bandage
 	}),
 	prof(FISHING, {
-		description = "If you struggle to catch an open water fish in a given zone, try a different spot or a different body of water. There might be local variations of which fish you can reliably catch from a given spot.",
+		description = [[~L.IF_YOU_STRUGGLE_TO_CATCH_AN_OPEN_WATER_DESCRIPTION]],
 		groups = {
 			filter(ONE_HANDED_MACES, {
 				i(6360, {	-- Steelscale Crushfish
@@ -1044,7 +1065,7 @@ root(ROOTS.Craftables, {
 			}),
 			filter(FINGER_F, {
 				i(8350, {	-- The 1 Ring
-					description = "Interestingly enough, you can fish this out of the lava in Ironforge. I guess the gnomes failed their quest...",
+					description = [[~L.INTERESTINGLY_ENOUGH_YOU_CAN_FISH_THIS_OUT_OF_DESCRIPTION]],
 				}),
 			}),
 			filter(HELD_IN_OFF_HAND, sharedData({ collectible = false, }, {
@@ -1335,7 +1356,7 @@ root(ROOTS.Craftables, {
 				},
 			}),
 			i(13759, {	-- Raw Nightfin Snapper
-				description = "Can be caught in inland waters and waterways during night time: 18:00/6pm to 12:00/12pm server time.",
+				description = [[~L.CAN_BE_CAUGHT_IN_INLAND_WATERS_AND_WATERWAYS_DESCRIPTION]],
 				maps_disp = {
 					DEADWIND_PASS,
 					MOONGLADE,
@@ -1396,7 +1417,7 @@ root(ROOTS.Craftables, {
 			}),
 			-- i(13756),	-- Raw Summer Bass: Is properly sourced in 21 - Holidays/Seasonal Fish.lua.
 			i(13760, {	-- Raw Sunscale Salmon
-				description = "Can be caught in inland waters and waterways during day time: 06:00/6am to 21:00/9pm server time.",
+				description = [[~L.CAN_BE_CAUGHT_IN_INLAND_WATERS_AND_WATERWAYS_0FD19_DESCRIPTION]],
 				maps_disp = { SILITHUS },
 			}),
 			i(13889, {	-- Raw Whitescale Salmon
@@ -1420,7 +1441,7 @@ root(ROOTS.Craftables, {
 		},
 	}),
 	prof(HERBALISM, {
-		description = "It is beneficial to gather all herbs in the area even if you only need specific herbs because the node spawns are often connected.",
+		description = [[~L.IT_IS_BENEFICIAL_TO_GATHER_ALL_HERBS_IN_DESCRIPTION]],
 		groups = {
 			header(HEADERS.Spell, 2366, {	-- Herb Gathering
 				i(8836),	-- Arthas' Tears
@@ -1459,7 +1480,7 @@ root(ROOTS.Craftables, {
 	}),
 	prof(LEATHERWORKING, {
 		prof(10656, {	-- Dragonscale Leatherworking
-			description = "These items can only be crafted by Leatherworkers who have completed the associated quest.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_LEATHERWORKERS_DESCRIPTION]],
 			groups = {
 				i(16984),	-- Black Dragonscale Boots
 				i(15050, {	-- Black Dragonscale Breastplate
@@ -1501,7 +1522,7 @@ root(ROOTS.Craftables, {
 			},
 		}),
 		prof(10658, {	-- Elemental Leatherworking
-			description = "These items can only be crafted by Leatherworkers who have completed the associated quest.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_LEATHERWORKERS_DESCRIPTION]],
 			groups = {
 				i(8346),	-- Gauntlets of the Sea
 				applyclassicphase(SOD_PHASE_SIX, i(233802, { timeline = { ADDED_1_15_5 }, })),	-- Glowing Chitin Armor Kit
@@ -1542,7 +1563,7 @@ root(ROOTS.Craftables, {
 			},
 		}),
 		prof(10660, {	-- Tribal Leatherworking
-			description = "These items can only be crafted by Leatherworkers who have completed the associated quest.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_LEATHERWORKERS_DESCRIPTION]],
 			groups = {
 				i(15073),	-- Chimeric Boots
 				i(15074),	-- Chimeric Gloves
@@ -1868,7 +1889,7 @@ root(ROOTS.Craftables, {
 		}),
 	}),
 	prof(MINING, {
-		description = "Mining veins are usually found on uneven terrain and mountainsides as well as inside caves. It is beneficial to mine all veins in the area even if you only need specific ore because the node spawns are often connected.",
+		description = [[~L.MINING_VEINS_ARE_USUALLY_FOUND_ON_UNEVEN_TERRAIN_DESCRIPTION]],
 		groups = {
 			spell(2575, {	-- Mining
 				groups = appendAllGroups(
@@ -1882,13 +1903,13 @@ root(ROOTS.Craftables, {
 						applyclassicphase(PHASE_FIVE, i(22203)),	-- Large Obsidian Shard
 						i(3858),	-- Mithril Ore
 						i(2775, {	-- Silver Ore
-							description = "Silver Veins is a rare spawn in place of Tin Veins and Iron Deposits.",
+							description = [[~L.SILVER_VEINS_IS_A_RARE_SPAWN_IN_PLACE_DESCRIPTION]],
 						}),
 						applyclassicphase(PHASE_FIVE, i(22202)),	-- Small Obsidian Shard
 						i(10620),	-- Thorium Ore
 						i(2771),	-- Tin Ore
 						i(7911, {	-- Truesilver Ore
-							description = "Truesilver Deposits is a rare spawn in place of Mithril Deposits and Thorium Veins.",
+							description = [[~L.TRUESILVER_DEPOSITS_IS_A_RARE_SPAWN_IN_PLACE_DESCRIPTION]],
 						}),
 						-- ____________________________________________
 						-- Stones:
@@ -1906,14 +1927,14 @@ root(ROOTS.Craftables, {
 						-- applyclassicphase(PHASE_FIVE, i(7076)),	-- Essence of Earth
 						-- Misc:
 						i(12363, {	-- Arcane Crystal
-							description = "Arcane Crystal is most reliably obtainable from mining veins, although the droprate is low.",
+							description = [[~L.ARCANE_CRYSTAL_IS_MOST_RELIABLY_OBTAINABLE_FROM_MINING_E9CAA_DESCRIPTION]],
 						}),
 						i(9262, {	-- Black Vitriol
-							description = "This gem is most reliably obtained from mining veins, although the droprate is 1%.",
+							description = [[~L.THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_MINING_DESCRIPTION]],
 						}),
 						i(11382),	-- Blood of the Mountain
 						i(8150, {	-- Deeprock Salt
-							description = "Can drop from any highlevel earth elemental and construct creatures, and miners can get additional yield from mining the corpse.",
+							description = [[~L.CAN_DROP_FROM_ANY_HIGHLEVEL_EARTH_ELEMENTAL_AND_DESCRIPTION]],
 						}),
 						applyclassicphase(PHASE_FOUR, i(19774)),	-- Souldarite
 					},
@@ -1921,7 +1942,7 @@ root(ROOTS.Craftables, {
 					-- Gems (obtainable from prospecting):
 					-- Note: The gems are linked to respective ores with provider for prospecting in JEWELCRAFTING > Prospecting.
 					sharedData({
-						description = "This gem is most reliably obtained from mining veins, although the droprate is low.",
+						description = [[~L.THIS_GEM_IS_MOST_RELIABLY_OBTAINED_FROM_MINING_B0CCF_DESCRIPTION]],
 					}, {
 						i(7909),	-- Aquamarine
 						i(12800),	-- Azerothian Diamond
@@ -1948,7 +1969,7 @@ root(ROOTS.Craftables, {
 				i(2841),	-- Bronze Bar
 				i(2840),	-- Copper Bar
 				i(11371, {	-- Dark Iron Bar
-					description = "Learning how to melt Dark Iron Ore from Gloom'rel costs 2 Star Ruby, 20 Gold Bars, and 10 Truesilver Bars.\n\nThe Black Forge can be found in Blackrock Depths, just past the Summoner's Tomb. Head right into The Molten Bridge, and the forge will be on the left side.\nThe Black Anvil can be found by Lord Incendius in the same dungeon.",
+					description = [[~L.LEARNING_HOW_TO_MELT_DARK_IRON_ORE_FROM_DESCRIPTION]],
 				}),
 				applyclassicphase(PHASE_THREE, i(17771)),	-- Enchanted / Elementium Bar
 				i(3577),	-- Gold Bar
@@ -1998,7 +2019,7 @@ root(ROOTS.Craftables, {
 		i(10922),	-- Wound Poison IV
 	})),
 	prof(SKINNING, {
-		description = "The following items can be gathered by skinning creatures out in the world.",
+		description = [[~L.THE_FOLLOWING_ITEMS_CAN_BE_GATHERED_BY_SKINNING_DESCRIPTION]],
 		groups = {
 			spell(8613, {	-- Skinning
 				-- Base leathers:
@@ -2049,7 +2070,7 @@ root(ROOTS.Craftables, {
 				}),
 				-- Base hides:
 				i(4235, {	-- Heavy Hide
-					description = "Is a rare drop in place of Heavy Leather.",
+					description = [[~L.IS_A_RARE_DROP_IN_PLACE_OF_HEAVY_DESCRIPTION]],
 					maps_disp = {
 						DUSTWALLOW_MARSH,
 						TANARIS,
@@ -2057,7 +2078,7 @@ root(ROOTS.Craftables, {
 					},
 					}),
 				i(783, {	-- Light Hide
-					description = "Is a rare drop in place of Light Leather.",
+					description = [[~L.IS_A_RARE_DROP_IN_PLACE_OF_LIGHT_DESCRIPTION]],
 					maps_disp = {
 						DARKSHORE,
 						LOCH_MODAN,
@@ -2066,20 +2087,20 @@ root(ROOTS.Craftables, {
 					},
 				}),
 				i(4232, {	-- Medium Hide
-					description = "Is a rare drop in place of Medium Leather.",
+					description = [[~L.IS_A_RARE_DROP_IN_PLACE_OF_MEDIUM_DESCRIPTION]],
 					maps_disp = {
 						ARATHI_HIGHLANDS,
 						STONETALON_MOUNTAINS,
 					},
 				}),
 				i(8171, {	-- Rugged Hide
-					description = "Is a rare drop in place of Rugged Leather.",
+					description = [[~L.IS_A_RARE_DROP_IN_PLACE_OF_RUGGED_DESCRIPTION]],
 					maps_disp = {
 						BLASTED_LANDS,
 					},
 				}),
 				i(8169, {	-- Thick Hide
-					description = "Is a rare drop in place of Thick Leather.",
+					description = [[~L.IS_A_RARE_DROP_IN_PLACE_OF_THICK_DESCRIPTION]],
 					maps_disp = {
 						BADLANDS,
 						FELWOOD,

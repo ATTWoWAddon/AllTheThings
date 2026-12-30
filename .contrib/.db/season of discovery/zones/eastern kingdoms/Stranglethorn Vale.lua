@@ -2,6 +2,116 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_FACTION_IS_PROBABLY_NOT_ONE_THAT_YOU_DESCRIPTION = createLocalizationString({
+	readable = "This faction is probably not one that you can gain reputation with.",
+	constant = "THIS_FACTION_IS_PROBABLY_NOT_ONE_THAT_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This faction is probably not one that you can gain reputation with.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个阵营可能无法让你提升声望。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_BLOOD_FOR_THE_LOA_STACKS_TO_A_DESCRIPTION = createLocalizationString({
+	readable = "Bring Blood for the Loa stacks to a blood altar on the map to exchange for this coin. T...",
+	constant = "BRING_BLOOD_FOR_THE_LOA_STACKS_TO_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring Blood for the Loa stacks to a blood altar on the map to exchange for this coin.\n\nThe ratio is 1 Copper Blood Coin per 1 blood stack.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把“为洛阿献血”的层数带到地图上的鲜血祭坛，即可兑换这枚硬币。\n\n兑换比例为每 1 层鲜血兑换 1 枚铜制鲜血硬币。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_BLOOD_FOR_THE_LOA_STACKS_TO_A_77E51_DESCRIPTION = createLocalizationString({
+	readable = "Bring Blood for the Loa stacks to a blood altar on the map to exchange for this coin. T...",
+	constant = "BRING_BLOOD_FOR_THE_LOA_STACKS_TO_A_77E51_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring Blood for the Loa stacks to a blood altar on the map to exchange for this coin.\n\nThe ratio is 1 Copper Massacre Coin per 1 blood stack.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把“为洛阿献血”的层数带到地图上的鲜血祭坛，即可兑换这枚硬币。\n\n兑换比例为每 1 层鲜血兑换 1 枚铜制屠杀硬币。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_DROPS_FROM_THE_TROLL_BOSS_DURING_THE_DESCRIPTION = createLocalizationString({
+	readable = "This drops from the troll boss during the Blood Moon event. It sadly cannot be equipped.",
+	constant = "THIS_DROPS_FROM_THE_TROLL_BOSS_DURING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This drops from the troll boss during the Blood Moon event. It sadly cannot be equipped.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这由血月事件期间的巨魔首领掉落。遗憾的是它无法装备。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_RANDOM_MAX_LEVEL_CRAFTING_MATERIALS_DESCRIPTION = createLocalizationString({
+	readable = "Contains random max level crafting materials.",
+	constant = "CONTAINS_RANDOM_MAX_LEVEL_CRAFTING_MATERIALS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains random max level crafting materials.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "内含随机满级制造材料。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_COMPLETE_THE_FRIX_XIZZIX_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "You need to complete the Frix Xizzix quest first. (Crieve TODO: Document the quest chain!)",
+	constant = "YOU_NEED_TO_COMPLETE_THE_FRIX_XIZZIX_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to complete the Frix Xizzix quest first. (Crieve TODO: Document the quest chain!)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要先完成弗里克斯·西兹克斯的任务。（Crieve 待办：补充此任务链的文档！）",
+		-- TODO: tw = "",
+	},
+});
+
 local OnUpdateForBloodsail = [[function(t)
 	if t.collectible then
 		if not t.dressing then
@@ -180,7 +290,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				},
 			}),
 			pvp(applyclassicphase(SOD_PHASE_TWO, faction(2634, {	-- Blood Moon
-				description = "This faction is probably not one that you can gain reputation with.",
+				description = THIS_FACTION_IS_PROBABLY_NOT_ONE_THAT_YOU_DESCRIPTION,
 				timeline = { CREATED_1_15_1 },
 			}))),
 		}),
@@ -314,7 +424,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				},
 			})),
 			q(4621, {	-- Avast Ye, Admiral!
-				description = "This quest also requires you to be hated or lower with Booty Bay.",
+				description = [[~L.THIS_QUEST_ALSO_REQUIRES_YOU_TO_BE_HATED_DESCRIPTION]],
 				sourceQuest = 1036,	-- Avast Ye, Scallywag
 				qg = 2546,	-- Fleet Master Firallon
 				coords = {
@@ -723,7 +833,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				lvl = 35,
 				groups = {
 					q(619, {	-- Enticing Negolash
-						description = "This quest is repeatable, but can only be completed while you have the quest \"Facing Negolash\" in your quest log.",
+						description = [[~L.THIS_QUEST_IS_REPEATABLE_BUT_CAN_ONLY_BE_57B17_DESCRIPTION]],
 						provider = { "o", 2289 },	-- Ruined Lifeboat
 						repeatable = true,
 						groups = {
@@ -862,7 +972,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				lvl = 28,
 			}),
 			q(215, {	-- Jungle Secrets
-				description = "Every so often, Thorsen will go on patrol. If you follow him, he will be ambushed by two of Kurzen's lackeys - if he survives, he will offer you this quest.",
+				description = [[~L.EVERY_SO_OFTEN_THORSEN_WILL_GO_ON_PATROL_DESCRIPTION]],
 				qg = 738,	-- Private Thorsen
 				coord = { 40.0, 8.0, STRANGLETHORN_VALE },
 				races = ALLIANCE_ONLY,
@@ -2167,24 +2277,24 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			},
 		}), {
 			i(213168, {	-- Copper Blood Coin
-				description = "Bring Blood for the Loa stacks to a blood altar on the map to exchange for this coin.\n\nThe ratio is 1 Copper Blood Coin per 1 blood stack.",
+				description = BRING_BLOOD_FOR_THE_LOA_STACKS_TO_A_DESCRIPTION,
 				timeline = { REMOVED_1_15_2 },
 			}),
 			bloodcoin_c(100, i(213169)),	-- Silver Blood Coin
 			bloodcoin_s(100, i(213170)),	-- Gold Blood Coin
 			applyclassicphase(SOD_PHASE_THREE, i(221364, {	-- Copper Massacre Coin
-				description = "Bring Blood for the Loa stacks to a blood altar on the map to exchange for this coin.\n\nThe ratio is 1 Copper Massacre Coin per 1 blood stack.",
+				description = BRING_BLOOD_FOR_THE_LOA_STACKS_TO_A_77E51_DESCRIPTION,
 			})),
 			applyclassicphase(SOD_PHASE_THREE, massacrecoin_c(100, i(221365))),	-- Silver Massacre Coin
 			applyclassicphase(SOD_PHASE_THREE, massacrecoin_s(100, i(221366))),	-- Gold Massacre Coin
 			i(216884, {	-- Bloodthirst Blade
-				description = "This drops from the troll boss during the Blood Moon event. It sadly cannot be equipped.",
+				description = THIS_DROPS_FROM_THE_TROLL_BOSS_DURING_THE_DESCRIPTION,
 				cr = 218690,	-- Kha'damu <Chosen of the Blood Loa>
 			}),
 		}))),
 		n(TREASURES, {
 			pvp(o(179697, {	-- Arena Treasure Chest
-				description = "Chest is dropped in arena every 3 hours.\n\nWARNING: FREE-FOR-ALL PVP EVENT\n12AM, 3PM, 6PM, 9PM, 12PM, 3AM, 6AM, 9AM",
+				description = [[~L.CHEST_IS_DROPPED_IN_ARENA_EVERY_HOURS_WARNING_DESCRIPTION]],
 				coords = {
 					{ 30.5, 47.8, STRANGLETHORN_VALE },
 				},
@@ -2697,7 +2807,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 
 					-- Reagents
 					real(5, i(226405, {	-- Damaged Undermine Supply Crate
-						description = "Contains random max level crafting materials.",
+						description = CONTAINS_RANDOM_MAX_LEVEL_CRAFTING_MATERIALS_DESCRIPTION,
 					})),
 					real(10, i(17012)),	-- Core Leather
 					real(15, i(17010)),	-- Fiery Core
@@ -2749,7 +2859,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 						cost = 100000,	-- 10g
 					})),
 					applyclassicphase(SOD_PHASE_THREE, i(219147, {	-- Rune of Grace
-						description = "You need to complete the Frix Xizzix quest first. (Crieve TODO: Document the quest chain!)",
+						description = YOU_NEED_TO_COMPLETE_THE_FRIX_XIZZIX_QUEST_DESCRIPTION,
 						-- sourceQuest = ,	--
 						cost = 10000,	-- 1g
 						classes = { PALADIN },
@@ -3029,7 +3139,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				cr = 701,	-- Bloodscalp Mystic
 			}),
 			i(9294, {	-- Recipe: Wildvine Potion (RECIPE!)
-				description = "Can drop from any troll in The Hinterlands or Stranglethorn Vale.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_DESCRIPTION]],
 			}),
 			i(1624, {	-- Skullsplitter Helm
 				crs = {
@@ -3050,7 +3160,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 				cr = 660,	-- Bloodscalp Witch Doctor
 			}),
 			i(8153, {	-- Wildvine
-				description = "Can drop from any troll in The Hinterlands or Stranglethorn Vale.",
+				description = [[~L.CAN_DROP_FROM_ANY_TROLL_IN_THE_HINTERLANDS_DESCRIPTION]],
 			}),
 		}),
 	},

@@ -2,6 +2,80 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local EQUIP_THE_HILT_TO_SUMMON_THE_WILL_OF_DESCRIPTION = createLocalizationString({
+	readable = "Equip the Hilt to summon The Will of the Ashbringer!",
+	constant = "EQUIP_THE_HILT_TO_SUMMON_THE_WILL_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Equip the Hilt to summon The Will of the Ashbringer!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "装备剑柄以召唤灰烬使者的意志！",
+		-- TODO: tw = "",
+	},
+});
+local BE_AWARE_WHEN_YOU_EQUIP_IT_ALL_ARGENT_DESCRIPTION = createLocalizationString({
+	readable = "Be aware, when you equip it all Argent Dawn NPCs turn hostile. Make sure you are a good...",
+	constant = "BE_AWARE_WHEN_YOU_EQUIP_IT_ALL_ARGENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Be aware, when you equip it all Argent Dawn NPCs turn hostile. Make sure you are a good distance outside of Light's Hope Chapel before equipping it. Use it to summon the Will of the Ashbringer once again.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "注意，装备它后所有银色黎明的非玩家角色都会变为敌对。请确保在装备前你已远离圣光之愿礼拜堂。使用它可以再次召唤灰烬使者的意志。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_INERT_ASHBRINGER_INERT_ASHBRINGER_TO_SUMMON_DESCRIPTION = createLocalizationString({
+	readable = "Use the Inert Ashbringer Inert Ashbringer to summon the Will of the Ashbringer again &...",
+	constant = "USE_THE_INERT_ASHBRINGER_INERT_ASHBRINGER_TO_SUMMON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the Inert Ashbringer Inert Ashbringer to summon the Will of the Ashbringer again & to start the next quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用沉寂的灰烬使者来再次召唤灰烬使者的意志，并开启下一个任务。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_DROPS_ONCE_YOU_HAVE_COMPLETED_THE_RUINED_DESCRIPTION = createLocalizationString({
+	readable = "Only drops once you have completed the 'Ruined Lightforged Blade' Questchain.",
+	constant = "ONLY_DROPS_ONCE_YOU_HAVE_COMPLETED_THE_RUINED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only drops once you have completed the 'Ruined Lightforged Blade' Questchain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在你完成“损毁的光铸之刃”任务线后才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 	-- description = "[TBC] \nThis is a new raid added in SoD Phase 8.\nThe current loot table is not accurate. If you get items not in the boss drop, please report it in Discord #classic-errors.",
 	zoneTextAreaID = 16236,	-- Scarlet Enclave
@@ -97,7 +171,7 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 								lvl = 60,
 								groups = {
 									i(239010, {	-- Hilt of the Ashbringer
-										description = "Equip the Hilt to summon The Will of the Ashbringer!",
+										description = EQUIP_THE_HILT_TO_SUMMON_THE_WILL_OF_DESCRIPTION,
 									}),
 								},
 							}),
@@ -130,7 +204,7 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 								groups = {
 									i(239219),	-- Emblem of the Ashbringer
 									i(240936, {	-- Inert Ashbringer
-										description = "Be aware, when you equip it all Argent Dawn NPCs turn hostile. Make sure you are a good distance outside of Light's Hope Chapel before equipping it. Use it to summon the Will of the Ashbringer once again.",
+										description = BE_AWARE_WHEN_YOU_EQUIP_IT_ALL_ARGENT_DESCRIPTION,
 										cost = {
 											{ "i", 239197, 1 },	-- Reforged Blade of the Ashbringer
 											{ "i", 239010, 1 },	-- Hilt of the Ashbringer
@@ -176,7 +250,7 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 								qg = 242174,	-- Thisalee Crow
 								classes = { HUNTER, PALADIN, WARRIOR },
 								lvl = 60,
-								description = "Use the Inert Ashbringer Inert Ashbringer to summon the Will of the Ashbringer again & to start the next quest.",
+								description = USE_THE_INERT_ASHBRINGER_INERT_ASHBRINGER_TO_SUMMON_DESCRIPTION,
 							}),
 							q(89473, {	-- The Well of Eternity
 								sourceQuest = 90508,	-- As The Crow Flies
@@ -676,7 +750,7 @@ instanceroot(2856, applyclassicphase(SOD_PHASE_EIGHT, {	-- Scarlet Enclave
 						i(240841),	-- High Commander's Guard
 						i(239696, {	-- Hilt of the Ashbringer (QUEST!)
 							sourceQuest = 89304,	-- The Perfect Metal
-							description = "Only drops once you have completed the 'Ruined Lightforged Blade' Questchain.",
+							description = ONLY_DROPS_ONCE_YOU_HAVE_COMPLETED_THE_RUINED_DESCRIPTION,
 						}),
 						i(242366),	-- Inescapable Fate (QUEST!)
 						i(241039),	-- Infusion of Souls

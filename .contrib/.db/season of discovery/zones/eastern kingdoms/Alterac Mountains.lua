@@ -3,6 +3,45 @@
 ---------------------------------------------------
 
 -- This whole subzone used to be its own standalone zone and was merged with Hillsbrad with the Cataclysm.
+
+-- Descriptions used by this file.
+local YOULL_NEED_TO_FIND_VILE_CONCOCTIONS_AND_THE_CC5C8_DESCRIPTION = createLocalizationString({
+	readable = "You'll need to find 2 Vile Concoctions and the Hollow Emblem. - The Hollow Emblem is on...",
+	constant = "YOULL_NEED_TO_FIND_VILE_CONCOCTIONS_AND_THE_CC5C8_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You'll need to find 2 Vile Concoctions and the Hollow Emblem.\n\n- The Hollow Emblem is on the second from the left upper hut on the right wall if you're facing the pyramid. You can climb the hill to the right of the pyramid to get there.\n\n- 1 Vile Concoction is inside the hut closest to the pyramid and the other is inside a hut on the corner of the left path after the first fork of the dungeon(that left path that no group ever takes).\n\n- Use one Vile Concoction on the cauldron of Witch Doctor Zum'rah (it doesn't break stealth) to kill him and loot the satchel beside him to loot a trinket. Equip the trinket to see which grave contains the Offering of Blood.\n\n- Use the other Vile Concoction on the cauldron of Antu'sul and loot the Offering of Bone beside him.\n\n- Combine both offerings, then use the Hollow Emblem to make the Emblem of Blood Magic Emblem of Blood Magic. This is the key to open the chest on the top of the pyramid to finally get the Talisman for the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要找到2瓶邪恶药剂和空心徽记。\n\n- 如果你面朝金字塔，空心徽记就在右墙边从左数第二间上层小屋中。你可以爬上金字塔右侧的山坡到达那里。\n\n- 1瓶邪恶药剂在最靠近金字塔的小屋里，另一瓶在副本第一个岔路后左路拐角的小屋里（就是那条从来没有队伍会走的左路）。\n\n- 对巫医祖姆拉的坩埚使用一瓶邪恶药剂（不会打破潜行），以此杀死他，并拾取他旁边的背包，从中获得一件饰品。装备该饰品后，你就能看到哪座坟墓里有鲜血祭品。\n\n- 对安图苏尔的坩埚使用另一瓶邪恶药剂，并拾取他旁边的白骨祭品。\n\n- 将两个祭品合成，然后使用空心徽记制成血魔法徽记。这是打开金字塔顶宝箱的钥匙，最终你就能获得任务所需的护符。",
+		-- TODO: tw = "",
+	},
+});
+local ONCE_YOU_HAVE_THIS_RUNE_IN_YOUR_INVENTORY_DESCRIPTION = createLocalizationString({
+	readable = "Once you have this rune in your inventory, use Divine Intervention on a healer friend....",
+	constant = "ONCE_YOU_HAVE_THIS_RUNE_IN_YOUR_INVENTORY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Once you have this rune in your inventory, use Divine Intervention on a healer friend. Have them resurrect you to receive the rune upon resurrection.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当这枚符文在你的背包中时，对一名治疗朋友使用神圣干涉。让他们复活你，你将在复活后获得这枚符文。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 	lore = "Alterac Mountains is the location of the former nation of Alterac and the city-state of Dalaran, and its chief settlements included Alterac City, Dalaran and Strahnbrad. The central mountains have been overrun by ogres, while the organization called the Syndicate controls Strahnbrad and other areas. Dalaran was enclosed within an impregnable magic shell before the city was lifted in the air and moved to Northrend. A high, wooded region, the Alterac Mountains see much rainfall and its skies are constantly overcast. Crushridge ogres and the Syndicate, a wicked group of rogues led by fallen human nobles, clash repeatedly for control of this land.",
 	icon = 236711,
@@ -35,7 +74,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				OnTooltip = [[_.OnTooltipDB.Ravenholdt]],
 			}),
 			faction(FACTION_SYNDICATE, {	-- Syndicate
-				description = "Neutral is the highest you can currently reach with the Syndicate.\n\nDoing this on will tank your Ravenholdt rep, they're mutually exclusive. Get this done on an alt if you want to.",
+				description = [[~L.NEUTRAL_IS_THE_HIGHEST_YOU_CAN_CURRENTLY_REACH_DESCRIPTION]],
 				minReputation = { FACTION_SYNDICATE, NEUTRAL - 1 },
 				maxReputation = { FACTION_SYNDICATE, NEUTRAL },
 			}),
@@ -374,7 +413,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				groups = {
 					objective(1, {	-- 0/1 Syndicate Missive
 						provider = { "i", 3601 },	-- Syndicate Missive
-						description = "You can choose to bring Valik a drink or kill Syndicates until you get a missive to drop. Your choice.",
+						description = [[~L.YOU_CAN_CHOOSE_TO_BRING_VALIK_A_DRINK_DESCRIPTION]],
 						crs = {
 							2240,	-- Syndicate Footpad
 							2241,	-- Syndicate Thief
@@ -629,7 +668,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				lvl = 30,
 			}),
 			q(6681, {	-- The Manor, Ravenholdt
-				description = "Speak with a Rogue Trainer and use select the chat option to receive the item that gives you this quest.\n\nDO NOT OPEN THE CHEST",
+				description = [[~L.SPEAK_WITH_A_ROGUE_TRAINER_AND_USE_SELECT_DESCRIPTION]],
 				providers = {
 					{ "i", 17125 },	-- Seal of Ravenholdt
 					{ "i", 17126 },	-- Seal of Ravenholdt
@@ -652,7 +691,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_THREE, q(80411, {	-- The Talisman of Kazdor
-				description = "You'll need to find 2 Vile Concoctions and the Hollow Emblem.\n\n- The Hollow Emblem is on the second from the left upper hut on the right wall if you're facing the pyramid. You can climb the hill to the right of the pyramid to get there.\n\n- 1 Vile Concoction is inside the hut closest to the pyramid and the other is inside a hut on the corner of the left path after the first fork of the dungeon(that left path that no group ever takes).\n\n- Use one Vile Concoction on the cauldron of Witch Doctor Zum'rah (it doesn't break stealth) to kill him and loot the satchel beside him to loot a trinket. Equip the trinket to see which grave contains the Offering of Blood.\n\n- Use the other Vile Concoction on the cauldron of Antu'sul and loot the Offering of Bone beside him.\n\n- Combine both offerings, then use the Hollow Emblem to make the Emblem of Blood Magic Emblem of Blood Magic. This is the key to open the chest on the top of the pyramid to finally get the Talisman for the quest.",
+				description = YOULL_NEED_TO_FIND_VILE_CONCOCTIONS_AND_THE_CC5C8_DESCRIPTION,
 				sourceQuest = 80526,	-- Fool Me Twice
 				qg = 6707,	-- Fahrad <Grand Master Rogue>
 				coord = { 84.4, 80.2, ALTERAC_MOUNTAINS },
@@ -746,7 +785,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 				},
 			}),
 			n(2447, {	-- Narillasanz
-				description = "Patrols around the entire zone, but can usually be found along the river to the east.\n\nThis particular rare was used in the original World of Warcraft game packaging facing off against heroes wielding Teebu's Blazing Longsword.",
+				description = [[~L.PATROLS_AROUND_THE_ENTIRE_ZONE_BUT_CAN_USUALLY_DESCRIPTION]],
 				coord = { 79.2, 47.0, ALTERAC_MOUNTAINS },
 			}),
 			n(2452, {	-- Skhowl
@@ -773,7 +812,7 @@ maproot(EASTERN_KINGDOMS, ALTERAC_MOUNTAINS, {
 		}),
 		n(TREASURES, {
 			applyclassicphase(SOD_PHASE_TWO, i(213452, {	-- Dormant Holy Rune
-				description = "Once you have this rune in your inventory, use Divine Intervention on a healer friend. Have them resurrect you to receive the rune upon resurrection.",
+				description = ONCE_YOU_HAVE_THIS_RUNE_IN_YOUR_INVENTORY_DESCRIPTION,
 				provider = { "o", 423841 },	-- Frozen Remains
 				coord = { 39.7, 60.8, ALTERAC_MOUNTAINS },
 				timeline = { ADDED_1_15_1 },

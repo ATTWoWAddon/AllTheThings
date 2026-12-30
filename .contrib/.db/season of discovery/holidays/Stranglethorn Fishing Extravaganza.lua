@@ -23,7 +23,7 @@ local STRANGLETHORN_FISHING_EXTRAVAGANZA_HEADER = createHeader({
 
 root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(STRANGLETHORN_FISHING_EXTRAVAGANZA_HEADER, {
 	timeline = { ADDED_1_7_0 },
-	description = "The Stranglethorn Fishing Extravaganza is a weekly fishing event held every Sunday in Stranglethorn Vale. There is a highly competitive fishing contest and a more casual rare fish turn-in for this event.",
+	description = [[~L.THE_STRANGLETHORN_FISHING_EXTRAVAGANZA_IS_A_WEEKLY_FISHING_DESCRIPTION]],
 	maps = {
 		STRANGLETHORN_VALE,
 	},

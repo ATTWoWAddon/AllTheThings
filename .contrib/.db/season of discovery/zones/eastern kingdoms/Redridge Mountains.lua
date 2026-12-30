@@ -104,7 +104,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 						provider = { "i", 7871 },	-- Token of Thievery (QI!)
 					}),
 					i(7907, {	-- Certificate of Thievery
-						description = "This item has no function, but if you get caught, just hand them this like you're Ron Swanson.",
+						description = [[~L.THIS_ITEM_HAS_NO_FUNCTION_BUT_IF_YOU_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1143,7 +1143,7 @@ maproot(EASTERN_KINGDOMS, REDRIDGE_MOUNTAINS, {
 				crs = {
 					428,	-- Dire Condor
 				},
-				description = "Only drops from Dire Condors in Redridge Mountains."
+				description = [[~L.ONLY_DROPS_FROM_DIRE_CONDORS_IN_REDRIDGE_MOUNTAINS_DESCRIPTION]]
 			}),
 		}),
 	},

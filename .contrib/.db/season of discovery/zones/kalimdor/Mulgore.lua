@@ -2,6 +2,26 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local USE_THE_MUSK_AND_TAME_A_PRAIRIE_DOG_DESCRIPTION = createLocalizationString({
+	readable = "Use the musk and tame a prairie dog and then bring it to Takoda.",
+	constant = "USE_THE_MUSK_AND_TAME_A_PRAIRIE_DOG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the musk and tame a prairie dog and then bring it to Takoda.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用麝香驯服一只草原土拨鼠，然后把它带给塔科达。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, MULGORE, {
 	lore = "A land of windswept mesas and grassy plains, Mulgore is the tauren's ancestral homeland. Centaur often send raiding parties into Mulgore, and the tauren, now with the help of their Horde allies, beat them back. Tauren are naturally a nomadic people, and their tent cities are scattered across the landscape and change with the seasons and the weather.\n\nNow that they are members of the Horde, the tauren have constructed several permanent settlements, including fortified Dalsh-Beran and their capital of Thunder Bluff.",
 	icon = 236809,
@@ -116,7 +136,7 @@ maproot(KALIMDOR, MULGORE, {
 						groups = {
 							recipe(8071),	-- Stoneskin Totem
 							i(5175, {	-- Earth Totem
-								description = "You must keep this in your bags forever.",
+								description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 							}),
 						},
 					}),
@@ -503,7 +523,7 @@ maproot(KALIMDOR, MULGORE, {
 				},
 			}),
 			q(7663, {	-- New Kodo - Green
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 3685,	-- Harb Clawhoof
 				coords = {
 					{ 47.6, 58.4, MULGORE },
@@ -520,7 +540,7 @@ maproot(KALIMDOR, MULGORE, {
 				},
 			}),
 			q(7662, {	-- New Kodo - Teal
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 3685,	-- Harb Clawhoof
 				coords = {
 					{ 47.6, 58.4, MULGORE },
@@ -936,7 +956,7 @@ maproot(KALIMDOR, MULGORE, {
 				},
 			}),
 			n(3056, {	-- Ghost Howl
-				description = "For this rare mob to appear at one of its random spawn points, you must first speak to Skorn Whitecloud in Bloodhoof Village. It will then appear within 5 to 30 minutes.",
+				description = [[~L.FOR_THIS_RARE_MOB_TO_APPEAR_AT_ONE_DESCRIPTION]],
 				coords = {
 					{ 50.6, 15.0, MULGORE },
 					{ 39.6, 13.8, MULGORE },
@@ -966,7 +986,7 @@ maproot(KALIMDOR, MULGORE, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(205382, {	-- Mokwa
-				description = "You can tame him and you still get the rune!",
+				description = [[~L.YOU_CAN_TAME_HIM_AND_YOU_STILL_GET_DESCRIPTION]],
 				coord = { 36.0, 57.0, MULGORE },
 				cost = { { "i", 205961, 1 } },	-- Mulgore Bird Meat
 				groups = {
@@ -1008,7 +1028,7 @@ maproot(KALIMDOR, MULGORE, {
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(205700, {	-- Venture Co. Poacher
 				provider = { "n", 205692 },	-- Rustling Bush
-				description = "Cast Hunter's Mark on the bush to spawn the rare.",
+				description = [[~L.CAST_HUNTERS_MARK_ON_THE_BUSH_TO_SPAWN_07AB1_DESCRIPTION]],
 				coord = { 59.0, 54.6, MULGORE },
 				classes = { HUNTER },
 				groups = {
@@ -1115,7 +1135,7 @@ maproot(KALIMDOR, MULGORE, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(206386, {	-- Galvanic Icon
-				description = "These are random spawn totems on the ground; listen for the lightning cast sound to help you pinpoint the location.",
+				description = [[~L.THESE_ARE_RANDOM_SPAWN_TOTEMS_ON_THE_GROUND_DESCRIPTION]],
 				-- provider = { "o",  },	-- TODO: I don't have the objectID for this. It's called "Galvanic Icon" just like the item.
 				coords = {
 					{ 54.07, 55.82, MULGORE },
@@ -1130,7 +1150,7 @@ maproot(KALIMDOR, MULGORE, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(206989, {	-- Rune of the Sun
-				description = "Cast Moonfire on each of the Lunar Stones to spawn the Lunar Chest nearby.",
+				description = [[~L.CAST_MOONFIRE_ON_EACH_OF_THE_LUNAR_STONES_DESCRIPTION]],
 				providers = {
 					{ "n", 207577 },	-- Lunar Stone
 					{ "o", 404433 },	-- Lunar Chest
@@ -1181,7 +1201,7 @@ maproot(KALIMDOR, MULGORE, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(205635, {	-- Takoda Sunmane <Naturalist>
-				description = "Use the musk and tame a prairie dog and then bring it to Takoda.",
+				description = USE_THE_MUSK_AND_TAME_A_PRAIRIE_DOG_DESCRIPTION,
 				coord = { 46.2, 60.6, MULGORE },
 				cost = { { "i", 205995, 1 } },	-- Prairie Dog Musk
 				crs = { 2620 },	-- Prairie Dog
@@ -1255,11 +1275,11 @@ maproot(KALIMDOR, MULGORE, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(206469, {	-- Prairie Flower
-				description = "These are scattered throughout the zone.",
+				description = [[~L.THESE_ARE_SCATTERED_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 				provider = { "o", 403718 },	-- Prairie Flower
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(206169, {	-- Rune of Explosive Shot
-				description = "This can drop from any of the Rare Creatures in the zone.",
+				description = [[~L.THIS_CAN_DROP_FROM_ANY_OF_THE_RARE_DESCRIPTION]],
 				coord = { 51.8, 20.0, MULGORE },
 				classes = { HUNTER },
 				cr = 3058,	-- Arra'chea
@@ -1268,7 +1288,7 @@ maproot(KALIMDOR, MULGORE, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(204809, {	-- Rune of Furious Thunder
-				description = "This can drop from any of the Rare Creatures in the zone.",
+				description = [[~L.THIS_CAN_DROP_FROM_ANY_OF_THE_RARE_DESCRIPTION]],
 				coord = { 30.8, 61.6, MULGORE },
 				classes = { WARRIOR },
 				cr = 207515,	-- Lurkmane

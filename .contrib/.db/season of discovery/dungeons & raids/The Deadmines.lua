@@ -56,7 +56,7 @@ instanceroot(63, {	-- Deadmines
 				groups = {
 					objective(1, {	-- 0/10 Red Silk Bandana
 						provider = { "i", 915 },	-- Red Silk Bandana
-						description = "Can also drop from any Defias mob in the Deadmines.",
+						description = [[~L.CAN_ALSO_DROP_FROM_ANY_DEFIAS_MOB_IN_DESCRIPTION]],
 						crs = {
 							619,	-- Defias Conjurer
 							824,	-- Defias Digger
@@ -84,7 +84,7 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			q(373, {	-- The Unsent Letter
-				description = "Drops from VanCleef. Deliver it to Baros Alexston in Stormwind City.",
+				description = [[~L.DROPS_FROM_VANCLEEF_DELIVER_IT_TO_BAROS_ALEXSTON_DESCRIPTION]],
 				qg = 1646,	-- Baros Alexston <City Architect>
 				qs = 2874,	-- An Unsent Letter (QS!)
 				coords = {
@@ -112,7 +112,7 @@ instanceroot(63, {	-- Deadmines
 		}),
 		n(RARES, {
 			n(596, {	-- Brainwashed Noble
-				description = "Located in the cavern before the instance.",
+				description = [[~L.LOCATED_IN_THE_CAVERN_BEFORE_THE_INSTANCE_DESCRIPTION]],
 				coords = {
 					{ 44.0, 78.3, WESTFALL },
 				},
@@ -122,7 +122,7 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			n(626, {	-- Foreman Thistlenettle
-				description = "Located in the cavern before the instance.",
+				description = [[~L.LOCATED_IN_THE_CAVERN_BEFORE_THE_INSTANCE_DESCRIPTION]],
 				coords = {
 					{ 42.2, 82.6, WESTFALL },
 				},
@@ -134,7 +134,7 @@ instanceroot(63, {	-- Deadmines
 				},
 			}),
 			n(599, {	-- Marisa du'Paige
-				description = "Located in the cavern before the instance.",
+				description = [[~L.LOCATED_IN_THE_CAVERN_BEFORE_THE_INSTANCE_DESCRIPTION]],
 				coords = {
 					{ 42.2, 79.9, WESTFALL },
 				},
@@ -217,7 +217,7 @@ instanceroot(63, {	-- Deadmines
 				cr = 625,	-- Undead Dynamiter
 			}),
 			i(7997, {	-- Red Defias Mask
-				description = "Can drop in Westfall and The Deadmines. Rogues typically keep this mask for appearance sets.",
+				description = [[~L.CAN_DROP_IN_WESTFALL_AND_THE_DEADMINES_ROGUES_DESCRIPTION]],
 			}),
 			i(915),	-- Red Silk Bandana
 			i(1929, {	-- Silk-threaded Trousers
@@ -263,7 +263,7 @@ instanceroot(63, {	-- Deadmines
 			n(644, {	-- Rhahk'Zor <The Foreman>
 				groups = {
 					i(5187, {	-- Rhahk'Zor's Hammer [Classic] / Foe Reaper [TBC+]
-						description = "This item was redesigned to a rare quality item called 'Foe Reaper' in Patch 2.3, so if you are making a twink, you may want to keep this item despite it being lower quality now.",
+						description = [[~L.THIS_ITEM_WAS_REDESIGNED_TO_A_RARE_QUALITY_DESCRIPTION]],
 					}),
 					i( 872),	-- Rockslicer
 				},

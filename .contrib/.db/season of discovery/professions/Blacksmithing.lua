@@ -6,7 +6,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 		lvl = 40,
 	}, {
 		q(5283, {	-- The Art of the Armorsmith [A]
-			description = "Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",
+			description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_DESCRIPTION]],
 			altQuests = {
 				5301,	-- The Art of the Armorsmith [H]
 				82662,	-- The Way of the Weaponsmith [A]
@@ -28,7 +28,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 			},
 		}),
 		q(5301, {	-- The Art of the Armorsmith [H]
-			description = "Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",
+			description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_DESCRIPTION]],
 			altQuests = {
 				5283,	-- The Art of the Armorsmith [A]
 				82662,	-- The Way of the Weaponsmith [A]
@@ -50,7 +50,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 			},
 		}),
 		q(5284, {	-- The Way of the Weaponsmith [A]
-			description = "Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
+			description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_16DDE_DESCRIPTION]],
 			altQuests = {
 				5283,	-- The Art of the Armorsmith [A]
 				5301,	-- The Art of the Armorsmith [H]
@@ -76,7 +76,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 			},
 		}),
 		q(5302, {	-- The Way of the Weaponsmith [H]
-			description = "Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
+			description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_16DDE_DESCRIPTION]],
 			altQuests = {
 				5283,	-- The Art of the Armorsmith [A]
 				5301,	-- The Art of the Armorsmith [H]
@@ -102,7 +102,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 			},
 		}),
 		applyclassicphase(SOD_PHASE_THREE, q(82662, {	-- The Way of the Weaponsmith [A]
-			description = "Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
+			description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_16DDE_DESCRIPTION]],
 			altQuests = {
 				5283,	-- The Art of the Armorsmith [A]
 				5301,	-- The Art of the Armorsmith [H]
@@ -120,7 +120,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 			races = ALLIANCE_ONLY,
 		})),
 		applyclassicphase(SOD_PHASE_THREE, q(82665, {	-- The Way of the Weaponsmith [H]
-			description = "Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
+			description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_16DDE_DESCRIPTION]],
 			altQuests = {
 				5283,	-- The Art of the Armorsmith [A]
 				5301,	-- The Art of the Armorsmith [H]

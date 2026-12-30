@@ -2,6 +2,62 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local KNEEL_KNEEL_AT_THE_LOA_ALTAR_TO_GAIN_DESCRIPTION = createLocalizationString({
+	readable = "Kneel (/kneel) at the Loa Altar to gain a Meditation buff, then use the Rune to complet...",
+	constant = "KNEEL_KNEEL_AT_THE_LOA_ALTAR_TO_GAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kneel (/kneel) at the Loa Altar to gain a Meditation buff, then use the Rune to complete the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在洛阿祭坛跪下（/kneel）以获得冥想增益，然后使用符文完成任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_ALSO_DROP_FROM_ANY_OF_THE_DESCRIPTION = createLocalizationString({
+	readable = "This can also drop from any of the rare mobs in the zone.",
+	constant = "THIS_CAN_ALSO_DROP_FROM_ANY_OF_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can also drop from any of the rare mobs in the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这也可以由该区域的任意稀有怪物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_PHEROMONE_AND_TAME_AN_ADDER_AND_DESCRIPTION = createLocalizationString({
+	readable = "Use the pheromone and tame an adder and then bring it to Razzil.",
+	constant = "USE_THE_PHEROMONE_AND_TAME_AN_ADDER_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the pheromone and tame an adder and then bring it to Razzil.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用信息素驯服一条蝰蛇，然后把它带到拉齐尔那里。",
+		-- TODO: tw = "",
+	},
+});
+
 maproot(KALIMDOR, DUROTAR, {
 	lore =
 		"Once the home of the savage quilboar, the Horde arrived on Kalimdor's shore and, in the aftermath of the Third War, drove the quilboar from the land and established this region as its own. Warchief Thrall named the new nation after his father, Durotan, and rules ably. Horde settlements are scattered throughout the rocky land, which is only marginally more fertile than the Barrens.\n\nThe Horde's greatest city is Orgrimmar, a warrior city that symbolizes the greatness of the orcs and their allies. Much of Durotar remains wild, and the orcs continually fend off centaur and quilboar as they attempt to tame the land.",
@@ -152,7 +208,7 @@ maproot(KALIMDOR, DUROTAR, {
 						groups = {
 							recipe(8071),	-- Stoneskin Totem
 							i(5175, {	-- Earth Totem
-								description = "You must keep this in your bags forever.",
+								description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 							}),
 						},
 					}),
@@ -525,7 +581,7 @@ maproot(KALIMDOR, DUROTAR, {
 						groups = {
 							objective(1, {	-- 0/1 Learn Spell: Engrave Gloves - Penance
 								provider = { "i", 205951 },	-- Memory of a Troubled Acolyte
-								description = "Kneel (/kneel) at the Loa Altar to gain a Meditation buff, then use the Rune to complete the quest.",
+								description = KNEEL_KNEEL_AT_THE_LOA_ALTAR_TO_GAIN_DESCRIPTION,
 								coord = { 55.4, 72.6, DUROTAR },
 							}),
 							recipe(402862),	-- Engrave Gloves - Penance
@@ -561,7 +617,7 @@ maproot(KALIMDOR, DUROTAR, {
 						cr = 3124,	-- Scorpid Worker
 					})),
 					applyclassicphase(SOD_PHASE_ONE, i(206169, {	-- Rune of Explosive Shot
-						description = "This can also drop from any of the rare mobs in the zone.",
+						description = THIS_CAN_ALSO_DROP_FROM_ANY_OF_THE_DESCRIPTION,
 						coord = { 40.6, 67.7, DUROTAR },
 						classes = { HUNTER },
 						cr = 3281,	-- Sarkoth
@@ -570,7 +626,7 @@ maproot(KALIMDOR, DUROTAR, {
 						},
 					})),
 					applyclassicphase(SOD_PHASE_ONE, i(204809, {	-- Rune of Furious Thunder
-						description = "This can also drop from any of the rare mobs in the zone.",
+						description = THIS_CAN_ALSO_DROP_FROM_ANY_OF_THE_DESCRIPTION,
 						coord = { 40.6, 67.7, DUROTAR },
 						classes = { WARRIOR },
 						cr = 3281,	-- Sarkoth
@@ -870,7 +926,7 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			}),
 			q(7664, {	-- Ivory Raptor Replacement
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 7952,	-- Zjolnir
 				coord = { 55.2, 75.6, DUROTAR },
 				timeline = { REMOVED_1_4_0 },
@@ -992,7 +1048,7 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			}),
 			q(7665, {	-- Red Raptor Replacement
-				description = "If you are one of the poor unfortunate souls that turned in your unique mount for one of the generic mounts I'm so sorry.",
+				description = [[~L.IF_YOU_ARE_ONE_OF_THE_POOR_UNFORTUNATE_DESCRIPTION]],
 				qg = 7952,	-- Zjolnir
 				coord = { 55.2, 75.6, DUROTAR },
 				timeline = { REMOVED_1_4_0 },
@@ -1366,7 +1422,7 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(208124, {	-- Raluk
-				description = "You can tame him and you still get the rune!",
+				description = [[~L.YOU_CAN_TAME_HIM_AND_YOU_STILL_GET_DESCRIPTION]],
 				coord = { 69.1, 71.5, DUROTAR },
 				cost = { { "i", 207590, 1 } },	-- Durotar Pig Meat
 				groups = {
@@ -1380,7 +1436,7 @@ maproot(KALIMDOR, DUROTAR, {
 			})),
 			applyclassicphase(SOD_PHASE_ONE, n(208180, {	-- Razormane Poacher
 				provider = { "n", 208179 },	-- Rustling Bush
-				description = "Cast Hunter's Mark on the bush to spawn the rare.",
+				description = [[~L.CAST_HUNTERS_MARK_ON_THE_BUSH_TO_SPAWN_07AB1_DESCRIPTION]],
 				coord = { 40.6, 52.0, DUROTAR },
 				classes = { HUNTER },
 				groups = {
@@ -1501,7 +1557,7 @@ maproot(KALIMDOR, DUROTAR, {
 			}),
 			applyclassicphase(SOD_PHASE_ONE, i(206386, {	-- Galvanic Icon
 				-- provider = { "o",  },	-- TODO: I don't have the objectID for this. It's called "Galvanic Icon" just like the item.
-				description = "These are random spawn totems on the ground; listen for the lightning cast sound to help you pinpoint the location.",
+				description = [[~L.THESE_ARE_RANDOM_SPAWN_TOTEMS_ON_THE_GROUND_DESCRIPTION]],
 				coords = {
 					{ 38.01, 35.53, DUROTAR },
 					{ 53.36, 50.48, DUROTAR },
@@ -1584,7 +1640,7 @@ maproot(KALIMDOR, DUROTAR, {
 				}},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(208184, {	-- Razzil <Snake Charmer>
-				description = "Use the pheromone and tame an adder and then bring it to Razzil.",
+				description = USE_THE_PHEROMONE_AND_TAME_AN_ADDER_AND_DESCRIPTION,
 				coord = { 52.2, 44.0, DUROTAR },
 				cost = { { "i", 207631, 1 } },	-- Adder Pheromone
 				crs = { 3300 },	-- Adder
@@ -1733,7 +1789,7 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(205945, {	-- Memory of an Imprisoned Savior
-				description = "This can also drop from any of the rare mobs in the zone.",
+				description = THIS_CAN_ALSO_DROP_FROM_ANY_OF_THE_DESCRIPTION,
 				coord = { 67.6, 87.8, DUROTAR },
 				classes = { PRIEST },
 				cr = 3205,	-- Zalazane
@@ -1803,7 +1859,7 @@ maproot(KALIMDOR, DUROTAR, {
 					5823,	-- Death Flayer
 					3127,	-- Venomtail Scorpid
 				},
-				description = "Only drops from scorpids in Durotar, excluding Echo Isles and Valley of Trials."
+				description = [[~L.ONLY_DROPS_FROM_SCORPIDS_IN_DUROTAR_EXCLUDING_ECHO_DESCRIPTION]]
 			}),
 			applyclassicphase(SOD_PHASE_ONE, i(203752, {	-- Spell Notes: MILEGIN VALF
 				coords = {
@@ -1821,7 +1877,7 @@ maproot(KALIMDOR, DUROTAR, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(203753, {	-- Spell Notes: RING SEFF OSTROF
-				description = "This can also drop from any of the rare mobs in the zone.",
+				description = THIS_CAN_ALSO_DROP_FROM_ANY_OF_THE_DESCRIPTION,
 				coord = { 67.6, 87.8, DUROTAR },
 				classes = { MAGE },
 				cr = 3205,	-- Zalazane

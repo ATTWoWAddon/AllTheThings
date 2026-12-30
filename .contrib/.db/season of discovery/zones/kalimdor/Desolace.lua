@@ -213,7 +213,7 @@ maproot(KALIMDOR, DESOLACE, {
 				lvl = 34,
 			}),
 			q(1385, {	-- Brutal Politics
-				description = "Once you complete 'Khan Hratha' for the Gelkis Clan, you can accept and start working on this quest. Bare in mind that it is quite-the-grind to get back to Friendly. Best of luck to you!",
+				description = [[~L.ONCE_YOU_COMPLETE_KHAN_HRATHA_FOR_THE_GELKIS_DESCRIPTION]],
 				qg = 5396,	-- Captain Pentigast
 				coord = { 66.7, 11.0, DESOLACE },
 				races = ALLIANCE_ONLY,
@@ -351,8 +351,7 @@ maproot(KALIMDOR, DESOLACE, {
 				lvl = 34,
 			}),
 			q(5421, {	-- Fish in a Bucket
-				description =
-					"You must be on the quest 'Catch of the Day' to accept this quest. It becomes unavailable after you turn in that quest as well.",
+				description = [[~L.YOU_MUST_BE_ON_THE_QUEST_CATCH_OF_0E774_DESCRIPTION]],
 				cost = { { "i", 13545, 5 } },	-- Shellfish
 				repeatable = true,
 				qg = 11317,	-- Jinar'Zillen
@@ -825,7 +824,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			}),
 			q(1382, {	-- Strange Alliance
-				description = "Once you complete 'Khan Hratha' for the Magram Clan, you can accept and start working on this quest. Bare in mind that it is quite-the-grind to get back to Friendly. Best of luck to you!",
+				description = [[~L.ONCE_YOU_COMPLETE_KHAN_HRATHA_FOR_THE_MAGRAM_DESCRIPTION]],
 				qg = 5396,	-- Captain Pentigast
 				coord = { 66.7, 11.0, DESOLACE },
 				races = ALLIANCE_ONLY,
@@ -1092,7 +1091,7 @@ maproot(KALIMDOR, DESOLACE, {
 				},
 			})),
 			o(176582, {	-- Shellfish Trap
-				description = "You can interact with Shellfish Traps only during the quest |cFFE50D12Fish in a Bucket|r (5421).\n\nIf you want to obtain the |cFFFFFFFFBig Iron Fishing Pole|r, |cFFFFFFFFDO NOT|r turn in the quest until you do.",
+				description = [[~L.YOU_CAN_INTERACT_WITH_SHELLFISH_TRAPS_ONLY_DURING_DESCRIPTION]],
 				coords = {
 					{ 20.3, 71.3, DESOLACE },
 					{ 23.4, 77.1, DESOLACE },

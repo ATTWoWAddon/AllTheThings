@@ -2,6 +2,224 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CLIMB_EACH_OF_THE_TOWERS_YOULL_LIKELY_NEED_DESCRIPTION = createLocalizationString({
+	readable = "Climb each of the towers, you'll likely need a group or a friend capable of surviving l...",
+	constant = "CLIMB_EACH_OF_THE_TOWERS_YOULL_LIKELY_NEED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Climb each of the towers, you'll likely need a group or a friend capable of surviving long enough to give you about 3 seconds of uninterrupted looting time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "爬上每一座塔楼，你很可能需要一支队伍或一位朋友，能够撑足够久，为你争取大约 3 秒不受干扰的拾取时间。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_MAY_TAKE_A_MORE_THAN_SALVAGE_UNITS_DESCRIPTION = createLocalizationString({
+	readable = "This may take a more than 25 salvage units. It's ~50% chance to salvage the right item.",
+	constant = "THIS_MAY_TAKE_A_MORE_THAN_SALVAGE_UNITS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This may take a more than 25 salvage units. It's ~50% chance to salvage the right item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这可能需要消耗超过 25 个回收单位。回收到正确物品的几率约为 50%。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_LOOT_THE_HANDFUL_OF_SHIFTING_DESCRIPTION = createLocalizationString({
+	readable = "You need to loot the Handful of Shifting Scales before this quest will be displayed to...",
+	constant = "YOU_NEED_TO_LOOT_THE_HANDFUL_OF_SHIFTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to loot the Handful of Shifting Scales before this quest will be displayed to you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要先拾取一把变幻鳞片，此任务才会显示给你。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_OBTAINING_THE_BLOOD_INTERACT_WITH_THE_ALTAR_DESCRIPTION = createLocalizationString({
+	readable = "After obtaining the blood, interact with the altar near the obelisk dedicated to Gromma...",
+	constant = "AFTER_OBTAINING_THE_BLOOD_INTERACT_WITH_THE_ALTAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After obtaining the blood, interact with the altar near the obelisk dedicated to Grommash Hellscream to begin a ritual, summoning a few waves of demons that must be defeated using Drain Soul while standing inside the purple rune on the ground. Defeat the final Searing Infernal this way to cause the Mysterious Traveler to appear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "获得血液后，与格罗玛什·地狱咆哮方尖碑附近的祭坛互动以开始仪式，召唤出几波恶魔。你必须站在地面的紫色符文内使用吸取灵魂来击败它们。以此方式击败最终的灼热地狱火，就会使神秘旅行者出现。",
+		-- TODO: tw = "",
+	},
+});
+local CAST_DISPEL_OR_PURGE_ON_IT_DESCRIPTION = createLocalizationString({
+	readable = "Cast Dispel or Purge on it.",
+	constant = "CAST_DISPEL_OR_PURGE_ON_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cast Dispel or Purge on it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对它施放驱散或净化术。",
+		-- TODO: tw = "",
+	},
+});
+local DROP_A_TRAP_IN_ITS_PATH_TO_REMOVE_DESCRIPTION = createLocalizationString({
+	readable = "Drop a trap in its path to remove its speed buff.",
+	constant = "DROP_A_TRAP_IN_ITS_PATH_TO_REMOVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drop a trap in its path to remove its speed buff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在它的行进路线上放置陷阱，以移除其加速增益。",
+		-- TODO: tw = "",
+	},
+});
+local STAND_ON_THE_GREEN_DOT_AND_READ_THE_DESCRIPTION = createLocalizationString({
+	readable = "Stand on the green dot and read the inscription to activate the hidden path. Blink from...",
+	constant = "STAND_ON_THE_GREEN_DOT_AND_READ_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Stand on the green dot and read the inscription to activate the hidden path. Blink from green dot to green dot without taking any steps or losing the Path of no Steps debuff.\n\nOnce you've reached the last green dot, you'll see another large carving. Blink to it and quickly read the inscription before the buff falls off to earn the Rune.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "站在绿点上阅读铭文以激活隐藏路径。在绿点之间闪现，期间不能移动任何一步，也不能失去“无步之路”减益。\n\n到达最后一个绿点后，你会看到另一处大型雕刻。闪现过去，并在增益消失前迅速阅读铭文，即可获得符文。",
+		-- TODO: tw = "",
+	},
+});
+local CHANNEL_HEALTH_FUNNEL_TO_HEALTH_WHILE_STANDING_ON_DESCRIPTION = createLocalizationString({
+	readable = "Channel Health Funnel to 0 health while standing on the Altar of Thorns. You will be he...",
+	constant = "CHANNEL_HEALTH_FUNNEL_TO_HEALTH_WHILE_STANDING_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Channel Health Funnel to 0 health while standing on the Altar of Thorns. You will be healed to full and granted the Rune.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "站在荆棘祭坛上引导生命通道，直到生命值降至 0。你将被治疗至满血并获得符文。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_THE_ABANDONED_SNAPJAW_EGG_TO_AN_EMPTY_DESCRIPTION = createLocalizationString({
+	readable = "Bring the Abandoned Snapjaw Egg to an empty nest and interact with the hatchling afterw...",
+	constant = "BRING_THE_ABANDONED_SNAPJAW_EGG_TO_AN_EMPTY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring the Abandoned Snapjaw Egg to an empty nest and interact with the hatchling afterward.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "把被遗弃的咬鳍龟蛋带到空巢中，然后与幼崽互动。",
+		-- TODO: tw = "",
+	},
+});
+local HEAD_TO_NORTHWATCH_HOLD_AS_YOU_PASS_THE_DESCRIPTION = createLocalizationString({
+	readable = "Head to Northwatch Hold. As you pass the main gate look to your left, you'll see a stab...",
+	constant = "HEAD_TO_NORTHWATCH_HOLD_AS_YOU_PASS_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Head to Northwatch Hold. As you pass the main gate look to your left, you'll see a stable with a chest on the roof. Go up and around to the right and jump down onto the wall behind the stable. Once there you can jump to the roof and loot the chest for the Rune. You need lockpicking (80) to open this chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "前往北方城堡。穿过正门时向左看，你会看到一座马厩，屋顶上放着一个箱子。向右绕上去，跳到马厩后面的墙上。到达那里后，你可以跳到屋顶，打开箱子拾取符文。你需要开锁技能（80）才能打开这个箱子。",
+		-- TODO: tw = "",
+	},
+});
+local THE_HAND_WILL_OPEN_WHEN_YOU_RESURRECT_ANOTHER_DESCRIPTION = createLocalizationString({
+	readable = "The hand will open when you resurrect another player.",
+	constant = "THE_HAND_WILL_OPEN_WHEN_YOU_RESURRECT_ANOTHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The hand will open when you resurrect another player.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你复活另一名玩家时，这只手就会打开。",
+		-- TODO: tw = "",
+	},
+});
+local USE_DRAIN_SOUL_ON_HIM_DESCRIPTION = createLocalizationString({
+	readable = "Use Drain Soul on him.",
+	constant = "USE_DRAIN_SOUL_ON_HIM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Drain Soul on him.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对他使用吸取灵魂。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForRatchet = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < 42000 then
@@ -76,7 +294,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 		}),
 		prof(FISHING, {
 			i(6651, {	-- Broken Wine Bottle
-				description = "Drops from fishing in the Sludge Fen.",
+				description = [[~L.DROPS_FROM_FISHING_IN_THE_SLUDGE_FEN_DESCRIPTION]],
 			}),
 		}),
 		lockpicking({
@@ -106,7 +324,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				learnedAt = 25,
 				groups = {
 					i(7968, {	-- Southsea Treasure
-						description = "When you open the chest, Polly will spawn and attack you. Use the E.C.A.C. to kill him and loot the treasure.",
+						description = [[~L.WHEN_YOU_OPEN_THE_CHEST_POLLY_WILL_SPAWN_DESCRIPTION]],
 						cost = {{ "i", 7970, 1 }},	-- E.C.A.C.
 						cr = 7168,	-- Polly
 					}),
@@ -423,7 +641,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				groups = {
 					recipe(3599),	-- Searing Totem
 					i(5176, {	-- Fire Totem
-						description = "You must keep this in your bags forever.",
+						description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -575,7 +793,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				groups = {
 					recipe(5394),	-- Healing Stream Totem
 					i(5177, {	-- Water Totem
-						description = "You must keep this in your bags forever.",
+						description = [[~L.YOU_MUST_KEEP_THIS_IN_YOUR_BAGS_FOREVER_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -1686,7 +1904,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				lvl = 25,
 			}),
 			q(1498, {	-- Path of Defense
-				description = "Completing this quest prevents you from accepting \"Speak with Dillinger\" and \"Ulag the Cleaver\" in Silverpine Forest.",
+				description = [[~L.COMPLETING_THIS_QUEST_PREVENTS_YOU_FROM_ACCEPTING_SPEAK_DESCRIPTION]],
 				sourceQuest = 1505,	-- Veteran Uzzek
 				qg = 5810,	-- Uzzek
 				coord = { 61.38, 21.11, THE_BARRENS },
@@ -1930,7 +2148,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			q(866,	{	-- Root Samples
-				description = "To access this quest, you must have at least 40 skill in Herbalism.",
+				description = [[~L.TO_ACCESS_THIS_QUEST_YOU_MUST_HAVE_AT_DESCRIPTION]],
 				qg = 3446,	-- Mebok Mizzyrix
 				coords = {
 					{ 62.4, 37.6, THE_BARRENS },
@@ -1953,7 +2171,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, q(78680, {	-- Rumors Abound
-				description = "Climb each of the towers, you'll likely need a group or a friend capable of surviving long enough to give you about 3 seconds of uninterrupted looting time.",
+				description = CLIMB_EACH_OF_THE_TOWERS_YOULL_LIKELY_NEED_DESCRIPTION,
 				sourceQuest = 1740,	-- The Orb of Soran'ruk
 				qg = 6247,	-- Doan Karhan
 				coord = { 49.2, 57.2, THE_BARRENS },
@@ -2179,7 +2397,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 							{ "i", 210147 },	-- Shredder Autosalvage Unit
 						},
 						coord = { 62.6, 52.8, STONETALON_MOUNTAINS },
-						description = "This may take a more than 25 salvage units. It's ~50% chance to salvage the right item.",
+						description = THIS_MAY_TAKE_A_MORE_THAN_SALVAGE_UNITS_DESCRIPTION,
 						cr = 214129,	-- Venture Co. Light Shredder
 					}),
 				},
@@ -2246,7 +2464,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 				questID = 78908,	-- N'ora HQT
 				coord = { 62.0, 39.4, THE_BARRENS },
-				description = "You need to loot the Handful of Shifting Scales before this quest will be displayed to you.",
+				description = YOU_NEED_TO_LOOT_THE_HANDFUL_OF_SHIFTING_DESCRIPTION,
 				OnUpdate = [[_.OnUpdateDB.SOD_FOR_CRAFTER]],
 				lvl = 20,
 			})),
@@ -2539,7 +2757,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_ONE, q(78681, {	-- The Conjuring
-				description = "After obtaining the blood, interact with the altar near the obelisk dedicated to Grommash Hellscream to begin a ritual, summoning a few waves of demons that must be defeated using Drain Soul while standing inside the purple rune on the ground. Defeat the final Searing Infernal this way to cause the Mysterious Traveler to appear.",
+				description = AFTER_OBTAINING_THE_BLOOD_INTERACT_WITH_THE_ALTAR_DESCRIPTION,
 				sourceQuest = 78680,	-- Rumors Abound
 				providers = {
 					{ "n",   6247 },	-- Doan Karhan
@@ -3071,7 +3289,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				coords = {
 					{ 49.1, 33.9, THE_BARRENS },
 				},
-				description = "Roams around the waterfall just outside the Wailing Caverns dungeon portal.",
+				description = [[~L.ROAMS_AROUND_THE_WATERFALL_JUST_OUTSIDE_THE_WAILING_DESCRIPTION]],
 				groups = {
 					i(5423),	-- Boahn's Fang
 					i(5422),	-- Brambleweed Leggings
@@ -3136,7 +3354,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			})),
 			applyclassicphase(SOD_PHASE_ONE, n(209742, {	-- Desert Mirage
-				description = "Cast Dispel or Purge on it.",
+				description = CAST_DISPEL_OR_PURGE_ON_IT_DESCRIPTION,
 				coord = { 55.0, 35.4, THE_BARRENS },
 				classes = { PRIEST, SHAMAN },
 				groups = {
@@ -3161,7 +3379,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				races = HORDE_ONLY,
 				groups = {
 					i(4785, {	-- Brimstone Belt
-						description = "This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_56377_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -3230,8 +3448,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				races = HORDE_ONLY,
 				groups = {
 					i(2035, {	-- Sword of the Night Sky
-						description =
-							"This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item. If you were to sell this item on the Neutral AH you might be able to fetch a pretty penny to collectors.",
+						description = [[~L.THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_56377_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -3263,7 +3480,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				races = HORDE_ONLY,
 			}),
 			applyclassicphase(SOD_PHASE_ONE, n(209524, {	-- Patrolling Cheetah
-				description = "Drop a trap in its path to remove its speed buff.",
+				description = DROP_A_TRAP_IN_ITS_PATH_TO_REMOVE_DESCRIPTION,
 				coord = { 44.4, 55.4, THE_BARRENS },
 				classes = { HUNTER },
 				groups = {
@@ -3366,7 +3583,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			n(3652, {	-- Trigore the Lasher
-				description = "Inside the pool of water outside the Wailing Caverns dungeon portal.",
+				description = [[~L.INSIDE_THE_POOL_OF_WATER_OUTSIDE_THE_WAILING_DESCRIPTION]],
 				coords = {
 					{ 52.0, 54.0, THE_BARRENS },
 				},
@@ -3392,7 +3609,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 			})),
 			applyclassicphase(SOD_PHASE_ONE, o(407510, {	-- Etched Carving
 				provider = { "o", 407505 },	-- Etched Carving
-				description = "Stand on the green dot and read the inscription to activate the hidden path. Blink from green dot to green dot without taking any steps or losing the Path of no Steps debuff.\n\nOnce you've reached the last green dot, you'll see another large carving. Blink to it and quickly read the inscription before the buff falls off to earn the Rune.",
+				description = STAND_ON_THE_GREEN_DOT_AND_READ_THE_DESCRIPTION,
 				coord = { 45.5, 80.0, THE_BARRENS },
 				classes = { MAGE },
 				groups = {
@@ -3423,7 +3640,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(208750, {	-- Rune of Channeling
 				provider = { "o", 407347 },	-- Altar of Thorns
-				description = "Channel Health Funnel to 0 health while standing on the Altar of Thorns. You will be healed to full and granted the Rune.",
+				description = CHANNEL_HEALTH_FUNNEL_TO_HEALTH_WHILE_STANDING_ON_DESCRIPTION,
 				coord = { 58.2, 26.7, THE_BARRENS },
 				classes = { WARLOCK },
 				groups = {
@@ -3436,7 +3653,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 					{ "o", 407120 },	-- Empty Snapjaw Nest
 					{ "n", 209511 },	-- Oasis Snapjaw Hatchling
 				},
-				description = "Bring the Abandoned Snapjaw Egg to an empty nest and interact with the hatchling afterward.",
+				description = BRING_THE_ABANDONED_SNAPJAW_EGG_TO_AN_EMPTY_DESCRIPTION,
 				coord = { 48.0, 40.0, THE_BARRENS },
 				classes = { DRUID },
 				groups = {
@@ -3445,7 +3662,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 			})),
 			applyclassicphase(SOD_PHASE_ONE, i(208772, {	-- Rune of Saber Slash
 				provider = { "o", 407457 },	-- Stable Hand's Trunk
-				description = "Head to Northwatch Hold. As you pass the main gate look to your left, you'll see a stable with a chest on the roof. Go up and around to the right and jump down onto the wall behind the stable. Once there you can jump to the roof and loot the chest for the Rune. You need lockpicking (80) to open this chest.",
+				description = HEAD_TO_NORTHWATCH_HOLD_AS_YOU_PASS_THE_DESCRIPTION,
 				-- coord = { , THE_BARRENS },
 				classes = { ROGUE },
 				groups = {
@@ -3466,7 +3683,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 		}),
 		n(TREASURES, {
 			o(3743, {	-- Fissure Plant
-				description = "Appears for about two minutes after the Dried Seeds are used on the Bubbling Fissure during The Stagnant Oasis.",
+				description = [[~L.APPEARS_FOR_ABOUT_TWO_MINUTES_AFTER_THE_DRIED_DESCRIPTION]],
 				coord = { 55.6, 42.7, THE_BARRENS },
 				groups = {
 					i(5066),	-- Fissure Plant
@@ -3477,7 +3694,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 					{ "o", 152618 },	-- Kolkar's Booty
 					{ "o", 152608 },	-- Kolkar's Booty
 				},
-				description = "Contains random low level greens.",
+				description = [[~L.CONTAINS_RANDOM_LOW_LEVEL_GREENS_DESCRIPTION]],
 				coords = {
 					{ 43.0, 23.5, THE_BARRENS },
 					{ 52.8, 41.8, THE_BARRENS },
@@ -3700,7 +3917,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 					{ 52.4, 30.6, THE_BARRENS },
 					{ 61.8, 38.2, THE_BARRENS },
 				},
-				description = "Travels on the road between Ratchet and The Crossroads.",
+				description = [[~L.TRAVELS_ON_THE_ROAD_BETWEEN_RATCHET_AND_THE_DESCRIPTION]],
 				groups = {
 					i(4765, {	-- Enamelled Broadsword
 						isLimited = true,
@@ -3900,8 +4117,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			i(5107, {	-- Deckhand's Shirt
-				description =
-					"While technically this shirt does still drop in retail, the drop rate is reduced from fairly common to 1 in 12k with the Cataclysm. For the purposes of collecting, get it now and stock up on extras!",
+				description = [[~L.WHILE_TECHNICALLY_THIS_SHIRT_DOES_STILL_DROP_IN_DESCRIPTION]],
 													-- If somebody gets it, we can remove the timeline & set a note here since people are asking every couple months
 				crs = {
 					3381,	-- Southsea Brigand
@@ -3913,7 +4129,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 			i(5051, {	-- Dig Rat
 				coord = { 48.8, 84.8, THE_BARRENS },	-- Bael Modan Excavation
 				cr = 3444,	-- Dig Rat
-				description = "Only drops from Dig Rats in The Barrens."
+				description = [[~L.ONLY_DROPS_FROM_DIG_RATS_IN_THE_BARRENS_DESCRIPTION]]
 			}),
 			i(5099, {	-- Hoof of Lakota'mani (QS!)
 				coord = { 47.6, 51.6, THE_BARRENS },
@@ -3934,7 +4150,7 @@ maproot(KALIMDOR, THE_BARRENS, {
 			}),
 			applyclassicphase(SOD_PHASE_ONE, i(208765, {	-- Helping Hand (Closed)
 				provider = { "i", 208766 },	-- Helping Hand (Open)
-				description = "The hand will open when you resurrect another player.",
+				description = THE_HAND_WILL_OPEN_WHEN_YOU_RESURRECT_ANOTHER_DESCRIPTION,
 				coord = { 55.6, 27.2, THE_BARRENS },
 				classes = { PRIEST },
 				crs = {
@@ -3977,13 +4193,13 @@ maproot(KALIMDOR, THE_BARRENS, {
 				},
 			}),
 			i(6663, {	-- Recipe: Elixir of Giant Growth (RECIPE!)
-				description = "Can drop from any mob in the Barrens.",
+				description = [[~L.CAN_DROP_FROM_ANY_MOB_IN_THE_BARRENS_DESCRIPTION]],
 			}),
 			i(6661, {	-- Recipe: Savory Deviate Delight (RECIPE!)
-				description = "Can drop from any mob in the Barrens.",
+				description = [[~L.CAN_DROP_FROM_ANY_MOB_IN_THE_BARRENS_DESCRIPTION]],
 			}),
 			applyclassicphase(SOD_PHASE_ONE, i(208743, {	-- Soul of Greed
-				description = "Use Drain Soul on him.",
+				description = USE_DRAIN_SOUL_ON_HIM_DESCRIPTION,
 				coord = { 56.2, 8.6, THE_BARRENS },
 				classes = { WARLOCK },
 				cr = 3445,	-- Supervisor Lugwizzle

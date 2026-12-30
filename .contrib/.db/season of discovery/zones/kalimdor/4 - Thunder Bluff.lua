@@ -225,8 +225,7 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				},
 			}),
 			q(768, {	-- Gathering Leather
-				description =
-					"This quest becomes available at Skinning skill level 1 when the character level requirement is met.",
+				description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_AT_SKINNING_SKILL_LEVEL_DESCRIPTION]],
 				qg = 3050,	-- Veren Tallstrider
 				coord = { 44.0, 44.6, THUNDER_BLUFF },
 				requireSkill = SKINNING,
@@ -260,8 +259,7 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				},
 			}),
 			q(769, {	-- Kodo Hide Bag
-				description =
-					"This quest becomes available at Leatherworking skill level 10 when the character level requirement is met.",
+				description = [[~L.THIS_QUEST_BECOMES_AVAILABLE_AT_LEATHERWORKING_SKILL_LEVEL_DESCRIPTION]],
 				qg = 3050,	-- Veren Tallstrider
 				coord = { 44.0, 44.6, THUNDER_BLUFF },
 				requireSkill = LEATHERWORKING,
@@ -269,8 +267,7 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				lvl = 5,
 				groups = {
 					i(5083, {	-- Pattern: Kodo Hide Bag (RECIPE!)
-						description =
-							"This recipe is not soulbound and can be mailed to Horde alts.",
+						description = [[~L.THIS_RECIPE_IS_NOT_SOULBOUND_AND_CAN_BE_DESCRIPTION]],
 					}),
 				},
 			}),

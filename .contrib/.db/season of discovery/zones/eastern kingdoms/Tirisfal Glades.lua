@@ -2,6 +2,44 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local KNEEL_KNEEL_AT_A_GRAVEYARD_TO_GAIN_A_DESCRIPTION = createLocalizationString({
+	readable = "Kneel (/kneel) at a Graveyard to gain a Meditation buff, then use the Rune to complete...",
+	constant = "KNEEL_KNEEL_AT_A_GRAVEYARD_TO_GAIN_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kneel (/kneel) at a Graveyard to gain a Meditation buff, then use the Rune to complete the quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在墓地跪下（/kneel）以获得冥想增益，然后使用符文完成任务。",
+		-- TODO: tw = "",
+	},
+});
+local BRING_THE_UNIDENTIFIED_ARTIFACT_BACK_TO_THE_WARLOCK_5F77B_DESCRIPTION = createLocalizationString({
+	readable = "Bring the Unidentified Artifact back to the warlock trainer in the zone to receive the...",
+	constant = "BRING_THE_UNIDENTIFIED_ARTIFACT_BACK_TO_THE_WARLOCK_5F77B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Bring the Unidentified Artifact back to the warlock trainer in the zone to receive the Powerless Artifact and then come back to acquire this item.\n\nBring it to Carendin Halgar in Undercity to receive the rune.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将未鉴定的神器带回该区域的术士训练师处，换取无力的神器，然后再回来获取此物品。\n\n把它带给幽暗城的卡伦丁·哈尔加，即可获得符文。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ZidormiTravelArtID1136 = [[~function(t, tooltipInfo)
 					if t.parent.artID == 1136 then
 						tooltipInfo[#tooltipInfo+1] = { left = "You need to speak to Zidormi to travel back to the past in order to collect these." }
@@ -104,7 +142,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						groups = {
 							objective(1, {	-- 0/1 Learn Spell: Engrave Gloves - Penance
 								provider = { "i", 205951 },	-- Memory of a Troubled Acolyte
-								description = "Kneel (/kneel) at a Graveyard to gain a Meditation buff, then use the Rune to complete the quest.",
+								description = KNEEL_KNEEL_AT_A_GRAVEYARD_TO_GAIN_A_DESCRIPTION,
 							}),
 							recipe(402862),	-- Engrave Gloves - Penance
 							i(711),	-- Tattered Cloth Gloves
@@ -1159,7 +1197,7 @@ maproot(EASTERN_KINGDOMS, TIRISFAL_GLADES, {
 						},
 					}),
 					i(205183, {	-- Fel-Powered Artifact
-						description = "Bring the Unidentified Artifact back to the warlock trainer in the zone to receive the Powerless Artifact and then come back to acquire this item.\n\nBring it to Carendin Halgar in Undercity to receive the rune.",
+						description = BRING_THE_UNIDENTIFIED_ARTIFACT_BACK_TO_THE_WARLOCK_5F77B_DESCRIPTION,
 						cost = { { "i", 205182, 1 } },	-- Powerless Artifact
 						classes = { WARLOCK },
 					}),

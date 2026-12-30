@@ -2,6 +2,44 @@
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local TURNING_THIS_HEAD_IN_WILL_CAUSE_A_WORLD_DESCRIPTION = createLocalizationString({
+	readable = "Turning this head in will cause a world buff to drop for those on the island or in Boot...",
+	constant = "TURNING_THIS_HEAD_IN_WILL_CAUSE_A_WORLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Turning this head in will cause a world buff to drop for those on the island or in Booty Bay. Announce when you're going to do this for folks looking to get WBs for raid!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "上交这个头颅会使岛上或藏宝海湾的玩家获得一个世界增益效果。在你准备上交时请提前通告，方便那些想为团队副本获取世界增益的玩家！",
+		-- TODO: tw = "",
+	},
+});
+local WHEN_YOU_LEAVE_A_SPECIFIC_PRIEST_OR_PRIESTESS_DESCRIPTION = createLocalizationString({
+	readable = "When you leave a specific Priest or Priestess alive and defeat Hakkar, then there is a...",
+	constant = "WHEN_YOU_LEAVE_A_SPECIFIC_PRIEST_OR_PRIESTESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When you leave a specific Priest or Priestess alive and defeat Hakkar, then there is a guaranteed chance that a piece of rare or epic loot from that boss will drop from Hakkar, including an Item from Hakkar himself.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你让某位特定的祭司或女祭司存活并击败哈卡时，就必定会从哈卡身上掉落一件该首领的稀有或史诗战利品，其中也包括哈卡本人的物品。",
+		-- TODO: tw = "",
+	},
+});
+
 instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 	lore = "Over a thousand years ago the powerful Gurubashi Empire was torn apart by a massive civil war. An influential group of troll priests, known as the Atal'ai, called forth the avatar of an ancient and terrible blood god named Hakkar the Soulflayer. Though the priests were defeated and ultimately exiled, the great troll empire collapsed upon itself. The exiled priests fled far to the north, into the Swamp of Sorrows, where they erected a great temple to Hakkar in order to prepare for his arrival into the physical world.",
 	zoneTextAreaID = 19,	-- Zul'Gurub
@@ -703,7 +741,7 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 				}),
 			})),
 			q(8240, {	-- A Bijou for Zanza
-				description = "Costs 1 bijou of any color per turn in. There are 9 colors and 8 (+1 for Shaman/Paladin) classes in the game, as such, some guilds assign specific classes specific color bijous and treat one as a wild card.",
+				description = [[~L.COSTS_BIJOU_OF_ANY_COLOR_PER_TURN_IN_DESCRIPTION]],
 				qg = 15070,	-- Vinchaxa <Servitor of Zanza>
 				coord = { 14.5, 15.8, STRANGLETHORN_VALE },
 				cost = {
@@ -741,7 +779,7 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 				},
 			}),
 			q(8196, {	-- Essence Mangoes
-				description = "No. Stop. WHAT ARE YOU DOING! Do not waste your token on this FOR THE LOVE OF GOD!\n - Crieve",
+				description = [[~L.NO_STOP_WHAT_ARE_YOU_DOING_DO_NOT_DESCRIPTION]],
 				qg = 14921,	-- Rin'wosho the Trader <Zandalar Supplies & Repair>
 				coord = { 15.1, 16.0, STRANGLETHORN_VALE },
 				minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
@@ -813,7 +851,7 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 				},
 			}),
 			q(8183, {	-- The Heart of Hakkar
-				description = "Turning this quest in will cause a world buff to drop for those on the island or in Booty Bay. Announce when you're going to do this for folks looking to get WBs for raid!",
+				description = [[~L.TURNING_THIS_QUEST_IN_WILL_CAUSE_A_WORLD_DESCRIPTION]],
 				qs = 19802,	-- The Heart of Hakkar (QS!)
 				maps = { STRANGLETHORN_VALE },
 				lvl = 58,
@@ -1231,7 +1269,7 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 		-- In Season of Discovery, this version of the instance has been deprecated and removed in favor of the raid.
 		d(DIFFICULTY.LEGACY_RAID.PLAYER20, bubbleDownTimelineEventSelf(REMOVED_1_15_4, {
 		o(180229, {	-- Jinxed Hoodoo Pile
-			description = "These can randomly mind control a nearby player. Be careful.\n\nAlso don't kill them! (Looking at you, Diz!)",
+			description = [[~L.THESE_CAN_RANDOMLY_MIND_CONTROL_A_NEARBY_PLAYER_DESCRIPTION]],
 			groups = {
 				i(19727, {	-- Blood Scythe
 					requireSkill = HERBALISM,
@@ -1295,16 +1333,16 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 			i(22637),	-- Primal Hakkari Idol
 		}),
 		o(180368, {	-- Tablet of Madness
-			description = "Alchemists with 300 skill can interact with the Tablet of Madness to learn the recipe.",
+			description = [[~L.ALCHEMISTS_WITH_SKILL_CAN_INTERACT_WITH_THE_TABLET_DESCRIPTION]],
 			requireSkill = ALCHEMY,
 			groups = { recipe(24266) },	-- Gurubashi Mojo Madness
 		}),
 		o(180327, {	-- Brazier of Madness
-			description = "There are tablets on the walls describing each boss; one of these tablets will indicate which boss will spawn by commenting that he is \"close to the edge of madness.\" The boss that spawns is chosen according to a spawn calendar, going by the day the instance ID was created.",
+			description = [[~L.THERE_ARE_TABLETS_ON_THE_WALLS_DESCRIBING_EACH_DESCRIPTION]],
 			cost = { { "i", 19931, 1 } },	-- Gurubashi Mojo Madness
 			groups = {
 				filter(TRINKET_F, {
-					description = "The following trinkets can be crafted by using a class-specific Punctured Voodoo Doll and one of each of the named reagents that drop from the madness bosses.",
+					description = [[~L.THE_FOLLOWING_TRINKETS_CAN_BE_CRAFTED_BY_USING_DESCRIPTION]],
 					groups = {
 						i(19951, {	-- Gri'lek's Charm of Might [Warrior]
 							cost = {
@@ -1427,7 +1465,7 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 		}),
 		n(15114, {	-- Gahz'ranka
 			sourceQuest = 8227,	-- Nat's Measuring Tape
-			description = "You can fish up Zulian Mudskunk from the Muddy Churning Waters in the instance and the lures can be purchased from Nat Pagle once you have turned in Nat's Measuring Tape.",
+			description = [[~L.YOU_CAN_FISH_UP_ZULIAN_MUDSKUNK_FROM_THE_DESCRIPTION]],
 			cost = {
 				{ "i", 19974, 1 },	-- Mudskunk Lure
 				{ "i", 19975, 5 },	-- Zulian Mudskunk
@@ -2178,7 +2216,7 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 						}),
 					})),
 					q(8240, {	-- A Bijou for Zanza
-						description = "Costs 1 bijou of any color per turn in. There are 9 colors and 8 (+1 for Shaman/Paladin) classes in the game, as such, some guilds assign specific classes specific color bijous and treat one as a wild card.",
+						description = [[~L.COSTS_BIJOU_OF_ANY_COLOR_PER_TURN_IN_DESCRIPTION]],
 						qg = 15070,	-- Vinchaxa <Servitor of Zanza>
 						coord = { 14.5, 15.8, STRANGLETHORN_VALE },
 						cost = {
@@ -2216,7 +2254,7 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 						},
 					}),
 					q(8196, {	-- Essence Mangoes
-						description = "No. Stop. WHAT ARE YOU DOING! Do not waste your token on this FOR THE LOVE OF GOD!\n - Crieve",
+						description = [[~L.NO_STOP_WHAT_ARE_YOU_DOING_DO_NOT_DESCRIPTION]],
 						qg = 14921,	-- Rin'wosho the Trader <Zandalar Supplies & Repair>
 						coord = { 15.1, 16.0, STRANGLETHORN_VALE },
 						minReputation = { FACTION_ZANDALAR_TRIBE, HONORED },
@@ -2301,7 +2339,7 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 						},
 					}),
 					q(8183, {	-- The Heart of Hakkar
-						description = "Turning this head in will cause a world buff to drop for those on the island or in Booty Bay. Announce when you're going to do this for folks looking to get WBs for raid!",
+						description = TURNING_THIS_HEAD_IN_WILL_CAUSE_A_WORLD_DESCRIPTION,
 						qs = 19802,	-- The Heart of Hakkar (QS!)
 						maps = { STRANGLETHORN_VALE },
 						lvl = 58,
@@ -2579,7 +2617,7 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					}),
 				}),
 				o(180229, {	-- Jinxed Hoodoo Pile
-					description = "These can randomly mind control a nearby player. Be careful.\n\nAlso don't kill them! (Looking at you, Diz!)",
+					description = [[~L.THESE_CAN_RANDOMLY_MIND_CONTROL_A_NEARBY_PLAYER_DESCRIPTION]],
 					groups = {
 						i(19727, {	-- Blood Scythe
 							requireSkill = HERBALISM,
@@ -2643,16 +2681,16 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 					i(231512),	-- Primal Hakkari Idol
 				}),
 				o(180368, {	-- Tablet of Madness
-					description = "Alchemists with 300 skill can interact with the Tablet of Madness to learn the recipe.",
+					description = [[~L.ALCHEMISTS_WITH_SKILL_CAN_INTERACT_WITH_THE_TABLET_DESCRIPTION]],
 					requireSkill = ALCHEMY,
 					groups = { recipe(24266) },	-- Gurubashi Mojo Madness
 				}),
 				o(180327, {	-- Brazier of Madness
-					description = "There are tablets on the walls describing each boss; one of these tablets will indicate which boss will spawn by commenting that he is \"close to the edge of madness.\" The boss that spawns is chosen according to a spawn calendar, going by the day the instance ID was created.",
+					description = [[~L.THERE_ARE_TABLETS_ON_THE_WALLS_DESCRIBING_EACH_DESCRIPTION]],
 					cost = { { "i", 19931, 1 } },	-- Gurubashi Mojo Madness
 					groups = {
 						filter(TRINKET_F, {
-							description = "The following trinkets can be crafted by using a class-specific Punctured Voodoo Doll and one of each of the named reagents that drop from the madness bosses.",
+							description = [[~L.THE_FOLLOWING_TRINKETS_CAN_BE_CRAFTED_BY_USING_DESCRIPTION]],
 							groups = {
 								i(231286, {	-- Gri'lek's Charm of Might [Warrior]
 									cost = {
@@ -2775,7 +2813,7 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 				}),
 				n(15114, {	-- Gahz'ranka
 					sourceQuest = 8227,	-- Nat's Measuring Tape
-					description = "You can fish up Zulian Mudskunk from the Muddy Churning Waters in the instance and the lures can be purchased from Nat Pagle once you have turned in Nat's Measuring Tape.",
+					description = [[~L.YOU_CAN_FISH_UP_ZULIAN_MUDSKUNK_FROM_THE_DESCRIPTION]],
 					cost = {
 						{ "i", 19974, 1 },	-- Mudskunk Lure
 						{ "i", 19975, 5 },	-- Zulian Mudskunk
@@ -2816,7 +2854,7 @@ instanceroot(76, applyclassicphase(PHASE_FOUR, {	-- Zul'Gurub
 				}),
 				n(14834, {	-- Hakkar the Soulflayer
 					n(ZG_HAKKAR_HARDMODE, {
-						description = "When you leave a specific Priest or Priestess alive and defeat Hakkar, then there is a guaranteed chance that a piece of rare or epic loot from that boss will drop from Hakkar, including an Item from Hakkar himself.",
+						description = WHEN_YOU_LEAVE_A_SPECIFIC_PRIEST_OR_PRIESTESS_DESCRIPTION,
 						groups = {
 							i(231512),	-- Primal Hakkari Idol (Bonus)
 							i(231856),	-- Ancient Hakkari Manslayer (Hakkar)

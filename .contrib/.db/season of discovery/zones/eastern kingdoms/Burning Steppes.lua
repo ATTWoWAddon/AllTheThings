@@ -309,7 +309,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				},
 			}),
 			q(7623, {	-- Lord Banehollow
-				description = "Do not leave Burning Steppes without purchasing a Shadowy Potion or two.",
+				description = [[~L.DO_NOT_LEAVE_BURNING_STEPPES_WITHOUT_PURCHASING_A_DESCRIPTION]],
 				sourceQuest = 7564,	-- Wildeyes
 				qg = 14437,	-- Gorzeeki Wildeyes
 				coord = { 12.4, 31.6, BURNING_STEPPES },
@@ -605,7 +605,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				},
 			}),
 			applyclassicphase(SOD_PHASE_FOUR, i(227908, {	-- Pattern: Masterwork Volcanic Leggings (RECIPE!)
-				description = "Drops from Firegut Brutes, which are found around Dreadmaul Rock and inside the Firegut Furnace cavern. The entrance to Firegut Furnace is at the southwestern side of Dreadmaulk Rock. Firegut Ogre Mages very often spawn in place of Firegut Brutes.",
+				description = [[~L.DROPS_FROM_FIREGUT_BRUTES_WHICH_ARE_FOUND_AROUND_DESCRIPTION]],
 				coords = {
 					{ 83.6, 40.0, BURNING_STEPPES },
 					{ 80.4, 45.8, BURNING_STEPPES },
@@ -614,7 +614,7 @@ maproot(EASTERN_KINGDOMS, BURNING_STEPPES, {
 				cr = 7035,	-- Firegut Brute
 			})),
 			i(15732, {	-- Pattern: Volcanic Leggings (RECIPE!)
-				description = "Drops from Firegut Brutes, which are found around Dreadmaul Rock and inside the Firegut Furnace cavern. The entrance to Firegut Furnace is at the southwestern side of Dreadmaulk Rock. Firegut Ogre Mages very often spawn in place of Firegut Brutes.",
+				description = [[~L.DROPS_FROM_FIREGUT_BRUTES_WHICH_ARE_FOUND_AROUND_DESCRIPTION]],
 				coords = {
 					{ 83.6, 40.0, BURNING_STEPPES },
 					{ 80.4, 45.8, BURNING_STEPPES },
