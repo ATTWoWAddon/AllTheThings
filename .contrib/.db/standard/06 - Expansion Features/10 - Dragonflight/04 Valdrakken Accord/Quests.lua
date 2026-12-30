@@ -118,10 +118,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
 						-- #if AFTER 10.2.6
 						coord = { 45.4, 55.2, VALDRAKKEN },
-						maps = { THE_WAKING_SHORES },
-						-- #else
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 						-- #endif
+						maps = {
+							THE_WAKING_SHORES,
+							-- #if BEFORE 10.2.6
+							OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+							-- #endif
+						},
 					}),
 					q(72671, {	-- Renown Supplies
 						provider = { "n", 193015 },	-- Unatos
@@ -166,10 +169,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
 						-- #if AFTER 10.2.6
 						coord = { 45.4, 55.2, VALDRAKKEN },
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS },
-						-- #else
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 						-- #endif
+						maps = {
+							THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS,
+							-- #if BEFORE 10.2.6
+							VALDRAKKEN,
+							-- #endif
+						},
 					}),
 					q(72673, {	-- Renown Supplies
 						provider = { "n", 193015 },	-- Unatos
@@ -885,10 +891,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
 						-- #if AFTER 10.2.6
 						coord = { 45.4, 55.2, VALDRAKKEN },
-						maps = { OHNAHRAN_PLAINS },
-						-- #else
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 						-- #endif
+						maps = {
+							OHNAHRAN_PLAINS,
+							-- #if BEFORE 10.2.6
+							THE_WAKING_SHORES, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+							-- #endif
+						},
 					}),
 					q(66178, {	-- A Day in the Groves
 						sourceQuests = { 66620 },	-- Emerald Summons

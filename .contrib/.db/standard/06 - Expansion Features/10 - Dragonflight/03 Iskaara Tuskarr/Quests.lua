@@ -82,10 +82,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 197631 },	-- Rowie
 						-- #if AFTER 10.2.6
 						coord = { 45.8, 55.2, VALDRAKKEN },
-						maps = { THE_AZURE_SPAN },
-						-- #else
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 						-- #endif
+						maps = {
+							THE_AZURE_SPAN,
+							-- #if BEFORE 10.2.6
+							THE_WAKING_SHORES, OHNAHRAN_PLAINS, THALDRASZUS, VALDRAKKEN,
+							-- #endif
+						},
 					}),
 					q(72385, {	-- Dragon Isles Supplies
 						provider = { "n", 193006 },	-- Murik
@@ -228,10 +231,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 197631 },	-- Rowie
 						-- #if AFTER 10.2.6
 						coord = { 45.8, 55.2, VALDRAKKEN },
-						maps = { THE_AZURE_SPAN },
-						-- #else
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 						-- #endif
+						maps = {
+							THE_AZURE_SPAN,
+							-- #if BEFORE 10.2.6
+							THE_WAKING_SHORES, OHNAHRAN_PLAINS, THALDRASZUS, VALDRAKKEN,
+							-- #endif
+						},
 						isBreadcrumb = true,
 					}),
 					q(68640, {	-- Sudden Isolation

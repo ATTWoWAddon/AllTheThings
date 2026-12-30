@@ -167,20 +167,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}),
 				------ RENOWN 8 ------
 				q(70702, {	-- Continued Waygate Exploration
-					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #endif
+					description =
+						-- #if BEFORE 10.2.6
+						"Spawns Anywhere on Dragon Isles. \n\n" ..
+						-- #endif
+						"In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
 					sourceQuests = { 70156 },	-- An Ancient Awakening
 					provider = { "n", 196643 },	-- Doc Nanners
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 8 },	-- Dragonscale Expedition Renown 8
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
 					groups = {
@@ -188,11 +191,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					},
 				}),
 				q(71138, {	-- Waygate: Rusza'thar Reach
-					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #endif
+					description =
+						-- #if BEFORE 10.2.6
+						"Spawns Anywhere on Dragon Isles. \n\n" ..
+						-- #endif
+						"In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
 					sourceQuests = {
 						70702,	-- Continued Waygate Exploration
 						71146,	-- Continued Waygate Exploration
@@ -216,11 +219,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					},
 				}),
 				q(71157, {	-- Waygate: Skytop Observatory
-					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #endif
+					description =
+						-- #if BEFORE 10.2.6
+						"Spawns Anywhere on Dragon Isles. \n\n" ..
+						-- #endif
+						"In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
 					sourceQuests = {
 						70702,	-- Continued Waygate Exploration
 						71146,	-- Continued Waygate Exploration
@@ -244,11 +247,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					},
 				}),
 				q(71161, {	-- Waygate: Vakthros
-					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #endif
+					description =
+						-- #if BEFORE 10.2.6
+						"Spawns Anywhere on Dragon Isles. \n\n" ..
+						-- #endif
+						"In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
 					sourceQuests = {
 						70702,	-- Continued Waygate Exploration
 						71146,	-- Continued Waygate Exploration
@@ -272,11 +275,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					},
 				}),
 				q(71162, {	-- Waygate: Algeth'era
-					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #endif
+					description =
+						-- #if BEFORE 10.2.6
+						"Spawns Anywhere on Dragon Isles. \n\n" ..
+						-- #endif
+						"In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
 					sourceQuests = {
 						70702,	-- Continued Waygate Exploration
 						71146,	-- Continued Waygate Exploration
@@ -300,11 +303,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					},
 				}),
 				q(71165, {	-- Waygate: Eon's Fringe
-					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #endif
+					description =
+						-- #if BEFORE 10.2.6
+						"Spawns Anywhere on Dragon Isles. \n\n" ..
+						-- #endif
+						"In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
 					sourceQuests = {
 						70702,	-- Continued Waygate Exploration
 						71146,	-- Continued Waygate Exploration
@@ -328,11 +331,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					},
 				}),
 				q(71178, {	-- Waygate: Shady Sanctuary
-					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #endif
+					description =
+						-- #if BEFORE 10.2.6
+						"Spawns Anywhere on Dragon Isles. \n\n" ..
+						-- #endif
+						"In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
 					sourceQuests = {
 						70702,	-- Continued Waygate Exploration
 						71146,	-- Continued Waygate Exploration
@@ -357,20 +360,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}),
 				------ RENOWN 10 ------
 				q(71146, {	-- Continued Waygate Exploration
-					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #endif
+					description =
+						-- #if BEFORE 10.2.6
+						"Spawns Anywhere on Dragon Isles. \n\n" ..
+						-- #endif
+						"In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
 					sourceQuest = 70702,	-- Continued Waygate Exploration
 					provider = { "n", 196643 },	-- Doc Nanners
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 10 },	-- Dragonscale Expedition Renown 10
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					lockCriteria = { 1, "questID", 75444 },	-- Continued Waygate Exploration
 					isBreadcrumb = true,
 					DisablePartySync = true,
@@ -387,20 +393,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					timeline = { ADDED_10_0_7 },
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
 				}),
 				------ RENOWN 15 ------
 				q(71148, {	-- Continued Waygate Exploration
-					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #endif
+					description =
+						-- #if BEFORE 10.2.6
+						"Spawns Anywhere on Dragon Isles. \n\n" ..
+						-- #endif
+						"In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
 					sourceQuests = {
 						-- #if BEFORE 10.0.7
 						71146,	-- Continued Waygate Exploration
@@ -412,10 +421,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 15 },	-- Dragonscale Expedition Renown 15
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
 					groups = {
@@ -424,20 +436,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}),
 				------ RENOWN 17 ------
 				q(71149, {	-- Continued Waygate Exploration
-					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #endif
+					description =
+						-- #if BEFORE 10.2.6
+						"Spawns Anywhere on Dragon Isles. \n\n" ..
+						-- #endif
+						"In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
 					sourceQuest = 71148,	-- Continued Waygate Exploration
 					provider = { "n", 196643 },	-- Doc Nanners
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 17 },	-- Dragonscale Expedition Renown 17
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
 					groups = {
@@ -446,20 +461,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}),
 				------ RENOWN 20 ------
 				q(71150, {	-- Continued Waygate Exploration
-					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #endif
+					description =
+						-- #if BEFORE 10.2.6
+						"Spawns Anywhere on Dragon Isles. \n\n" ..
+						-- #endif
+						"In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
 					sourceQuest = 71149,	-- Continued Waygate Exploration
 					provider = { "n", 196643 },	-- Doc Nanners
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 20 },	-- Dragonscale Expedition Renown 20
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
 					groups = {
@@ -468,20 +486,23 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}),
 				------ RENOWN 23 ------
 				q(71151, {	-- Continued Waygate Exploration
-					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
-					-- #endif
+					description =
+						-- #if BEFORE 10.2.6
+						"Spawns Anywhere on Dragon Isles. \n\n" ..
+						-- #endif
+						"In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
 					sourceQuest = 71150,	-- Continued Waygate Exploration
 					provider = { "n", 196643 },	-- Doc Nanners
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 23 },	-- Dragonscale Expedition Renown 23
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
 					groups = {

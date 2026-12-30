@@ -119,10 +119,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 197627 },	-- Roki
 						-- #if AFTER 10.2.6
 						coord = { 45.4, 55.0, VALDRAKKEN },
-						maps = { OHNAHRAN_PLAINS },
-						-- #else
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 						-- #endif
+						maps = {
+							OHNAHRAN_PLAINS,
+							-- #if BEFORE 10.2.6
+							THE_WAKING_SHORES, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+							-- #endif
+						},
 					}),
 					q(72763, {	-- Sharing the Bounty
 						provider = { "n", 196707 },	-- Quatermaster Huseng
@@ -142,10 +145,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						provider = { "n", 197627 },	-- Roki
 						-- #if AFTER 10.2.6
 						coord = { 45.4, 55.0, VALDRAKKEN },
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS },
-						-- #else
-						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 						-- #endif
+						maps = {
+							THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS,
+							-- #if BEFORE 10.2.6
+							VALDRAKKEN,
+							-- #endif
+						},
 					}),
 					q(70501, {	-- License to Hunt
 						sourceQuests = {

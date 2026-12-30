@@ -85,11 +85,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					-- #endif
 					provider = { "n", 197631 },	-- Rowie
 					coord = { 45.8, 55.2, VALDRAKKEN },
-					-- #if AFTER 10.2.6
-					maps = { THE_AZURE_SPAN },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS },
-					-- #endif
+					maps = {
+						THE_AZURE_SPAN,
+						-- #if BEFORE 10.2.6
+						THE_WAKING_SHORES, OHNAHRAN_PLAINS, THALDRASZUS,
+						-- #endif
+					},
 				}),
 				------ RENOWN 5 ------
 				q(71230, {	-- Tuskarr Fishing Gear
@@ -99,11 +100,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					provider = { "n", 197631 },	-- Rowie
 					coord = { 45.8, 55.2, VALDRAKKEN },
 					minReputation = { FACTION_ISKAARA_TUSKARR, 5 },
-					-- #if AFTER 10.2.6
-					maps = { THE_AZURE_SPAN },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS },
-					-- #endif
+					maps = {
+						THE_AZURE_SPAN,
+						-- #if BEFORE 10.2.6
+						THE_WAKING_SHORES, OHNAHRAN_PLAINS, THALDRASZUS,
+						-- #endif
+					},
 				}),
 				q(70871, {	-- Iskaaran Fishing Net
 					provider = { "n", 195935 },	-- Tavio
