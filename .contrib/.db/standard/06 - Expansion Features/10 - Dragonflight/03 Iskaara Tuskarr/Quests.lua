@@ -344,6 +344,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						sourceQuests = { 66414 },	-- All But One
 						provider = { "n", 188283 },	-- Elder Unujaak
 						coord = { 55.0, 36.5, THE_WAKING_SHORES },
+						groups = {
+							objective(1, {	-- 0/1 Speak to Tutaqan
+								provider = { "n", 187323 },	-- Tutaqan <Uktulut Chieftain>
+								coord = { 53.6, 39.2, THE_WAKING_SHORES },
+							}),
+							objective(2, {	-- 0/1 Incense burned
+								provider = { "o", 381907 },	-- Tuskarr Incense
+								coord = { 53.6, 39.2, THE_WAKING_SHORES },
+							}),
+							objective(3, {	-- 0/1 Offering placed
+								provider = { "o", 381908 },	-- Fish Offering
+								coord = { 53.6, 39.3, THE_WAKING_SHORES },
+							}),
+							objective(4, {	-- 0/1 Lantern taken
+								provider = { "o", 376990 },	-- Lantern of Karkut
+								coord = { 53.6, 39.2, THE_WAKING_SHORES },
+							}),
+							objective(5),	-- 0/1 Ritual completed
+						},
 					}),
 					q(66431, {	-- In Mourning
 						sourceQuests = { 66440 },	-- Closure
