@@ -10153,7 +10153,7 @@ qo(1,{coords=14260209007610,providers={{"i",10438},{"o",148499}}}),
 qo(2,{coords=14260228007990,providers={{"i",16313},{"o",178084}}}),
 qo(3,{coords=14260263007930,providers={{"i",16314},{"o",178085}}})}}),
 q(98581,{awp=16001,c={7},coords=14260299007120,qg=658,qi=282400,races={3},sourceQuest=179}),
-q(1599,{altQuests={1598},c={9},coords=14260286006610,qg=460,r=2,g={
+q(1599,{c={9},coords=14260286006610,qg=460,r=2,g={
 qo(1,{cr=946,providers={{"i",6753}}}),
 cs(688)}}),
 q(3365,{coords=14260288006640,lvl=4,qg=836,qi=10440,r=2,sourceQuest=3364}),
@@ -11193,7 +11193,7 @@ q(3105,{c={9},coords=14290488004160,qg=197,qi=9576,races={1},sourceQuest=7}),
 q(96627,{altQuests={96628,96630,96638,96652,96656,96659},awp=16001,coords=14290489004160,isBreadcrumb=1,lvl=4,nextQuests={95998},qg=197,r=2,sourceQuest=21}),
 q(91752,{awp=16001,coords=14290472003217,qg=247226,r=2,sourceQuest=91745,g={
 qo(1,{coords=14290490002900,cr=248362,providers={{"i",247886}}})}}),
-q(1598,{altQuests={1599},c={9},coords=14290499004260,qg=459,r=2,g={
+q(1598,{c={9},coords=14290499004260,qg=459,r=2,g={
 qo(1,{coords=14290567004400,providers={{"i",6785},{"o",83763}}}),
 cs(688)}}),
 q(33,{coords=14290489004010,qg=196,r=2,sourceQuest=5261,g={
