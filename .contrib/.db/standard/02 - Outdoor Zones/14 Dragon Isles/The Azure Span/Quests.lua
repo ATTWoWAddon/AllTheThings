@@ -2431,6 +2431,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							{ 61.4, 36.2, VALDRAKKEN },
 							{ 39.4, 63.0, THE_AZURE_SPAN },
 						},
+						maps = { THALDRASZUS },
 						groups = {
 							objective(1, {	-- 0/1 Speak to Senegos within the Veiled Ossuary
 								provider = { "n", 199923 },	-- Senegos
@@ -3260,6 +3261,7 @@ maproot(DRAGON_ISLES, THE_AZURE_SPAN, {
 							sourceQuests = { 73196 },	-- Tarecgosa's Rest
 							provider = { "n", 190000 },	-- Kalecgos
 							coord = { 39.5, 63.1, THE_AZURE_SPAN },
+							maps = { OHNAHRAN_PLAINS },
 							groups = {
 								objective(1, {	-- 0/1 Fragile Manaheart
 									providers = {

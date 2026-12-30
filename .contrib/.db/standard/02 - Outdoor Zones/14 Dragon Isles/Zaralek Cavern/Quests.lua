@@ -1489,6 +1489,7 @@ maproot(DRAGON_ISLES, ZARALEK_CAVERN, {
 				sourceQuests = { 74495 },	-- The Tale of Hraxian
 				provider = { "n", 200298 },	-- Veritistrasz
 				coord = { 40.2, 68.4, ZARALEK_CAVERN },
+				maps = { THE_FORBIDDEN_REACH },
 				groups = {
 					objective(1, {	-- 0/1 Dusty Vase
 						providers = {

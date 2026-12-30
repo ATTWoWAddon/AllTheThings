@@ -148,6 +148,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						sourceQuests = { 70958 },	-- Finest Fungi at the Feast
 						provider = { "n", 187025 },	-- Warden Captain Sinjoirmi
 						coord = { 60.2, 82.2, THALDRASZUS },
+						maps = { THE_PRIMALIST_FUTURE },
 						groups = {
 							objective(2, {	-- 0/7 Time-Blasted Trufflette
 								provider = { "n", 193419 },	-- Time-Blasted Trufflette

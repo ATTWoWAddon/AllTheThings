@@ -12,6 +12,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					sourceQuests = { 66015 },	-- The Blue Dragon Oathstone
 					provider = { "n", 190000 },	-- Kalecgos
 					coord = { 39.5, 63.1, THE_AZURE_SPAN },
+					maps = { VALDRAKKEN },
 					groups = {
 						objective(2, {	-- 0/1 Access teleporter to Seat of the Aspects
 							provider = { "o", 378263 },	-- Teleport to Seat of the Aspects
@@ -627,6 +628,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					sourceQuests = { 66040 },	-- Back to the Future
 					provider = { "n", 186931 },	-- Nozdormu
 					coord = { 60.1, 82.4, THALDRASZUS },
+					maps = { VALDRAKKEN },
 					groups = {
 						objective(1, {	-- 0/1 Speak with Alexstrasza
 							provider = { "n", 187678 },	-- Alexstrasza the Life-Binder <Queen of the Dragons>

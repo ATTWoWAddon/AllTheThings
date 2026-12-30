@@ -236,6 +236,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						},
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
+						maps = { THE_WAKING_SHORES },
 						groups = {
 							objective(1, {	-- 0/5 Warmed Coal
 								providers = {
@@ -360,6 +361,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						},
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
+						maps = { THE_WAKING_SHORES },
 						groups = {
 							objective(1, {	-- 0/5 Ripened Dragonfruit
 								provider = { "n", 191296 },	-- Ripened Dragonfruit
@@ -396,6 +398,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						sourceQuests = { 72992 },	-- You're Playing Wrong!
 						provider = { "n", 182082 },	-- Agapanthus
 						coord = { 13.3, 57.2, VALDRAKKEN },
+						maps = { THALDRASZUS },
 						groups = {
 							objective(1, {	-- 0/1 Report to Belastrasza
 								provider = { "n", 199990 },	-- Belastrasza
@@ -552,6 +555,7 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						sourceQuests = { 73003 },	-- The Azure Hatchling
 						provider = { "n", 199259 },	-- Lasztak
 						coord = { 13.3, 57.5, VALDRAKKEN },
+						maps = { THE_AZURE_SPAN },
 						groups = {
 							objective(1, {	-- 0/1 Fine-Pointed Quill
 								provider = { "i", 202330 },	-- Fine-Pointed Quill

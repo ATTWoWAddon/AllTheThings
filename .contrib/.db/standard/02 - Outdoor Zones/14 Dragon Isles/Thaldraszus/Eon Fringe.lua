@@ -272,6 +272,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					q(76251, {	-- Fowl Beasts
 						provider = { "n", 206072 },	-- Nathanos Marris
 						coord = { 52.2, 81.7, THALDRASZUS },
+						maps = { THE_AZURE_SPAN },
 						groups = {
 							objective(1, {	-- 0/10 Kill Fowl Beasts
 								provider = { "n", 206073 },	-- Fowl Beast
@@ -282,6 +283,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					q(75466, {	-- Lost Time-Lost Vikings
 						provider = { "n", 203769 },	-- Bartender Bob
 						coord = { 52.1, 81.5, THALDRASZUS },
+						maps = { VALDRAKKEN },
 						qi = 204989,	-- Eric's Camera (PQI!)
 						groups = {
 							objective(3, {	-- 0/1 Olaf convinced to return
@@ -331,6 +333,7 @@ maproot(DRAGON_ISLES, THALDRASZUS, {
 					q(76244, {	-- Prince in Peril
 						provider = { "n", 206018 },	-- Stormwind Guard
 						coord = { 52.2, 81.5, THALDRASZUS },
+						maps = { THE_AZURE_SPAN },
 						groups = {
 							objective(1, {	-- 0/8 Riverpaw Gnolls slain
 								providers = {

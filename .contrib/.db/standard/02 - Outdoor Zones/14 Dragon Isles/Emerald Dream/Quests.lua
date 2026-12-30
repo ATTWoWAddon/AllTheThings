@@ -1020,7 +1020,11 @@ maproot(DRAGON_ISLES, EMERALD_DREAM, {
 				sourceQuests = { 76464 },	-- The Thorignir
 				provider = { "n", 207351 },	-- Vyranoth
 				coord = { 51.1, 83.8, STORMHEIM },
-				maps = { 2230, 2231 },	-- Halls Of Valor scenario maps
+				maps = {
+					THALDRASZUS,
+					2230,	-- Halls Of Valor scenario map
+					2231,	-- Halls Of Valor scenario map
+				},
 				groups = {
 					objective(1, {	-- 0/1 Speak with Vyranoth to go to the Halls of Valor
 						provider = { "n", 207351 },	-- Vyranoth <The Frozenheart>
