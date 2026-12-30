@@ -1,6 +1,27 @@
 -------------------
 -- BLACKSMITHING --
 -------------------
+
+-- Descriptions used by this file.
+local THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_C9CB8_DESCRIPTION = createLocalizationString({
+	readable = "This is a reward for completing the introductory Blacksmithing questline that can drop...",
+	constant = "THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_C9CB8_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a reward for completing the introductory Blacksmithing questline that can drop from any Draenor mob. Also sold at The Forge for 100 gold.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是完成入门锻造任务链的奖励，也可能由德拉诺的任意怪物掉落。此外还可在熔炉处以 100 金币购买。",
+		-- TODO: tw = "",
+	},
+});
+
 local ELEMENTIUM_BAR = 52186;
 local HARDENED_ELEMENTIUM_BAR = 53039;
 local PYRIUM = 51950;
@@ -903,7 +924,7 @@ COMMON_MOP_BLACKSMITHING_RECIPES = applyclassicphase(MOP_PHASE_ONE, sharedData({
 	i(84227),	-- Plans: Masterwork Spiritguard Shoulders (RECIPE!)
 }));
 DRAENOR_BLACKSMITHING = applyclassicphase(WOD_PHASE_ONE, i(115356, {
-	description = "This is a reward for completing the introductory Blacksmithing questline that can drop from any Draenor mob. Also sold at The Forge for 100 gold.",
+	description = THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_C9CB8_DESCRIPTION,
 	timeline = { ADDED_6_0_3_LAUNCH },
 	groups = {
 		r(158737, {	-- Blacksmithing (Draenor Master)
@@ -998,13 +1019,13 @@ COMMON_DRAENOR_BLACKSMITHING_RECIPES = applyclassicphase(WOD_PHASE_ONE, sharedDa
 		cost = {{"i", SECRET_OF_DRAENOR_BLACKSMITHING, 1}},
 	}),
 	i(116743, {	-- Plans: Truesteel Essence (RECIPE!)
-		description = "The item is still in game but you can't learn the recipe from it anymore (recipe removed in 9.0.1)",
+		description = [[~L.THE_ITEM_IS_STILL_IN_GAME_BUT_YOU_DESCRIPTION]],
 		collectible = false,
 		cost = {{"i", SECRET_OF_DRAENOR_BLACKSMITHING, 5}},
 		timeline = { REMOVED_10_0_5 },
 	}),
 	i(116745, {	-- Plans: Steelforged Essence (RECIPE!)
-		description = "The item is still in game but you can't learn the recipe from it anymore (recipe removed in 9.0.1)",
+		description = [[~L.THE_ITEM_IS_STILL_IN_GAME_BUT_YOU_DESCRIPTION]],
 		collectible = false,
 		cost = {{"i", SECRET_OF_DRAENOR_BLACKSMITHING, 5}},
 		timeline = { REMOVED_10_0_5 },

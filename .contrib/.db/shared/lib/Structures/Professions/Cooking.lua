@@ -1,6 +1,27 @@
 -------------
 -- COOKING --
 -------------
+
+-- Descriptions used by this file.
+local THIS_CAN_DROP_FROM_ANY_WARLORDS_OF_DRAENOR_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from any Warlords of Draenor mob if you don't already have it learned.",
+	constant = "THIS_CAN_DROP_FROM_ANY_WARLORDS_OF_DRAENOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from any Warlords of Draenor mob if you don't already have it learned.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你尚未学会，这可以由《德拉诺之王》中的任意怪物掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 CLASSIC_COOKING = {
 	r(2550,	{	-- Cooking (Apprentice)
 		-- #if NOT ANYCLASSIC
@@ -255,7 +276,7 @@ WAY_OF_THE_WOK = applyclassicphase(MOP_PHASE_LANDFALL, bubbleDownFiltered({ time
 	r(104302),	-- Valley Stir Fry
 }));
 DRAENOR_COOKING = applyclassicphase(WOD_PHASE_ONE, i(111387, {
-	description = "This can drop from any Warlords of Draenor mob if you don't already have it learned.",
+	description = THIS_CAN_DROP_FROM_ANY_WARLORDS_OF_DRAENOR_DESCRIPTION,
 	timeline = { ADDED_6_0_3_LAUNCH },
 	groups = {
 		r(158765, {	-- Cooking (Draenor Master)

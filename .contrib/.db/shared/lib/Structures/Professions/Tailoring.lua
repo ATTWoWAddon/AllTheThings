@@ -1,6 +1,27 @@
 ---------------
 -- TAILORING --
 ---------------
+
+-- Descriptions used by this file.
+local THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_CF418_DESCRIPTION = createLocalizationString({
+	readable = "This is a reward for completing the introductory Tailoring questline that can drop from...",
+	constant = "THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_CF418_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a reward for completing the introductory Tailoring questline that can drop from any Draenor mob. Also sold at Tailoring Emporium for 100 gold.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是完成入门裁缝任务链的奖励，也可能由德拉诺的任意怪物掉落。此外还可在裁缝商店以 100 金币购买。",
+		-- TODO: tw = "",
+	},
+});
+
 local BOLT_OF_EMBERSILK = 53643;
 local DREAMCLOTH = 54440;
 local SECRET_OF_DRAENOR_TAILORING = 118722;
@@ -701,7 +722,7 @@ MOP_TAILORING = applyclassicphase(MOP_PHASE_LANDFALL, bubbleDownFiltered({ timel
 	}),
 }));
 DRAENOR_TAILORING = applyclassicphase(WOD_PHASE_ONE, i(115357, {
-	description = "This is a reward for completing the introductory Tailoring questline that can drop from any Draenor mob. Also sold at Tailoring Emporium for 100 gold.",
+	description = THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_CF418_DESCRIPTION,
 	timeline = { ADDED_6_0_3_LAUNCH },
 	groups = {
 		r(158758, {	-- Tailoring (Draenor Master)
@@ -803,7 +824,7 @@ COMMON_DRAENOR_TAILORING_RECIPES = applyclassicphase(WOD_PHASE_ONE, sharedData({
 	}),
 	i(114871, {	-- Pattern: Hexweave Essence (RECIPE!)
 		collectible = false,
-		description = "The item is still in game but you can't learn the recipe from it anymore (recipe removed in 9.0.1)",
+		description = [[~L.THE_ITEM_IS_STILL_IN_GAME_BUT_YOU_DESCRIPTION]],
 		cost = {{"i", SECRET_OF_DRAENOR_TAILORING, 5}},
 		timeline = { ADDED_6_0_3_LAUNCH, REMOVED_10_0_5 },
 	}),

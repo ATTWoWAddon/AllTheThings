@@ -1,6 +1,27 @@
 -------------------
 -- JEWELCRAFTING --
 -------------------
+
+-- Descriptions used by this file.
+local THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_3331C_DESCRIPTION = createLocalizationString({
+	readable = "This is a reward for completing the introductory Jewelcrafting questline that can drop...",
+	constant = "THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_3331C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a reward for completing the introductory Jewelcrafting questline that can drop from any Draenor mob. Also sold at Gem Boutique for 100 gold.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是完成入门珠宝加工任务链的奖励，也可能由德拉诺的任意怪物掉落。此外还可在宝石商店以 100 金币购买。",
+		-- TODO: tw = "",
+	},
+});
+
 local CATA_JC_TOKEN = 361;
 local SECRET_OF_DRAENOR_JEWELCRAFTING = 118723;
 CLASSIC_JEWELCRAFTING = applyclassicphase(TBC_PHASE_ONE, bubbleDownFiltered({ timeline = { ADDED_2_0_5 } },FILTERFUNC_recipeID, {
@@ -1327,7 +1348,7 @@ MOP_JEWELCRAFTING = bubbleDownFiltered({ timeline = { ADDED_5_0_4 } },FILTERFUNC
 	}),
 });
 DRAENOR_JEWELCRAFTING = applyclassicphase(WOD_PHASE_ONE, i(115356, {
-	description = "This is a reward for completing the introductory Jewelcrafting questline that can drop from any Draenor mob. Also sold at Gem Boutique for 100 gold.",
+	description = THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_3331C_DESCRIPTION,
 	timeline = { ADDED_6_0_3_LAUNCH },
 	groups = {
 		r(158750, {	-- Jewelcrafting (Draenor Master)
@@ -1419,7 +1440,7 @@ COMMON_DRAENOR_JEWELCRAFTING_RECIPES = applyclassicphase(WOD_PHASE_ONE, sharedDa
 	}),
 	i(116079, {	-- Design: Taladite Amplifier (RECIPE!)
 		collectible = false,
-		description = "The item is still in game but you can't learn the recipe from it anymore (recipe removed in 9.0.1)",
+		description = [[~L.THE_ITEM_IS_STILL_IN_GAME_BUT_YOU_DESCRIPTION]],
 		cost = {{"i", SECRET_OF_DRAENOR_JEWELCRAFTING, 5}},
 		timeline = { ADDED_6_0_3_LAUNCH, REMOVED_10_0_5 },
 	}),

@@ -1,6 +1,27 @@
 ----------------
 -- ENCHANTING --
 ----------------
+
+-- Descriptions used by this file.
+local THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_4554C_DESCRIPTION = createLocalizationString({
+	readable = "This is a reward for completing the introductory Enchanting questline that can drop fro...",
+	constant = "THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_4554C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a reward for completing the introductory Enchanting questline that can drop from any Draenor mob. Also sold at the Enchanter's Study for 100 gold.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是完成入门附魔任务链的奖励，也可能由德拉诺的任意怪物掉落。此外还可在附魔研究室以 100 金币购买。",
+		-- TODO: tw = "",
+	},
+});
+
 local HEAVENLY_SHARD = 52721;
 local MAELSTORM_CRYSTAL = 52722
 local SECRET_OF_DRAENOR_ENCHANTING = 119293;
@@ -472,7 +493,7 @@ MOP_ENCHANTING = applyclassicphase(MOP_PHASE_LANDFALL, bubbleDownFiltered({ time
 	}),
 }));
 DRAENOR_ENCHANTING = applyclassicphase(WOD_PHASE_ONE, i(111922, {
-	description = "This is a reward for completing the introductory Enchanting questline that can drop from any Draenor mob. Also sold at the Enchanter's Study for 100 gold.",
+	description = THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_4554C_DESCRIPTION,
 	timeline = { ADDED_6_0_3_LAUNCH },
 	groups = {
 		r(158716, {	-- Enchanting (Draenor Master)

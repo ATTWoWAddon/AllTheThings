@@ -1,6 +1,27 @@
 -------------
 -- ALCHEMY --
 -------------
+
+-- Descriptions used by this file.
+local THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_DESCRIPTION = createLocalizationString({
+	readable = "This is a reward for completing the introductory Alchemy questline that can drop from a...",
+	constant = "THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This is a reward for completing the introductory Alchemy questline that can drop from any Draenor mob.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这是完成入门炼金任务链的奖励，也可能由德拉诺的任意怪物掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 local SECRET_OF_DRAENOR_ALCHEMY = 118700;
 APPRENTICE_JOURNEYMAN_ALCHEMY = {
 	r(2259,	{	-- Alchemy (Apprentice)
@@ -317,7 +338,7 @@ MOP_ALCHEMY = applyclassicphase(MOP_PHASE_LANDFALL, bubbleDownFiltered({ timelin
 	}),
 }));
 DRAENOR_ALCHEMY = applyclassicphase(WOD_PHASE_ONE, i(109558, {
-	description = "This is a reward for completing the introductory Alchemy questline that can drop from any Draenor mob.",
+	description = THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_DESCRIPTION,
 	timeline = { ADDED_6_0_3_LAUNCH },
 	groups = {
 		r(156606, {	-- Alchemy (Draenor Master)

@@ -1,6 +1,27 @@
 --------------
 -- SKINNING --
 --------------
+
+-- Descriptions used by this file.
+local THIS_ITEM_CAN_DROP_WHILE_SKINNING_MOBS_IN_DESCRIPTION = createLocalizationString({
+	readable = "This item can drop while skinning mobs in Draenor.",
+	constant = "THIS_ITEM_CAN_DROP_WHILE_SKINNING_MOBS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item can drop while skinning mobs in Draenor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在德拉诺剥皮时可能掉落此物品。",
+		-- TODO: tw = "",
+	},
+});
+
 CLASSIC_SKINNING = {
 	r(8613, {	-- Skinning (Apprentice)
 		-- #if NOT ANYCLASSIC
@@ -112,7 +133,7 @@ MOP_SKINNING = applyclassicphase(MOP_PHASE_LANDFALL, bubbleDownFiltered({ timeli
 	applyclassicphase(BFA_PHASE_ONE, r(265863, {timeline = {ADDED_8_0_1_LAUNCH}})),	-- Skinning (Pandaria)
 }));
 DRAENOR_SKINNING = applyclassicphase(WOD_PHASE_ONE, i(111351, {
-	description = "This item can drop while skinning mobs in Draenor.",
+	description = THIS_ITEM_CAN_DROP_WHILE_SKINNING_MOBS_IN_DESCRIPTION,
 	timeline = { ADDED_6_0_3_LAUNCH },
 	groups = {
 		r(158756, {	-- Skinning (Draenor Master)
