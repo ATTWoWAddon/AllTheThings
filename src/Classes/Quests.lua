@@ -2781,31 +2781,44 @@ end;
 -- event, so what a result is filled with doesn't change here.
 app.AddEventRegistration("CRITERIA_UPDATE", RefreshAllQuestInfo)
 app.AddEventRegistration("BAG_NEW_ITEMS_UPDATED", softRefresh)
-app.AddEventRegistration("QUEST_WATCH_UPDATE", softRefresh)
--- QUEST_WATCH_UPDATE can arrive before the client has the new objective counts; QUEST_LOG_UPDATE follows once the quest log
--- data has really changed. Without this, a result re-updated in between kept the old count until the next quest event.
+-- QUEST_WATCH_UPDATE can arrive before the client has the new objective counts, and a result re-updated in between would
+-- keep the old count, so its mark waits a second. (a callback of its own: one which softRefresh already has waiting
+-- would otherwise take the place of the later one)
+local function MarkAfterQuestProgress()
+	app.MarkSearchResultsForUpdate()
+end
+app.AddEventRegistration("QUEST_WATCH_UPDATE", function()
+	wipe(LockedQuestCache)
+	wipe(LockedBreadcrumbCache)
+	app.CallbackHandlers.DelayedCallback(MarkAfterQuestProgress, 1)
+end)
 -- An Objective which is finished may leave the list (see OnSetVisibilityForObjective), and the game doesn't say
 -- which quest a quest log update is about. So this keeps how many Objectives of each quest in the quest log are
 -- finished, and only the quests where that changed have their groups Updated: the windows themselves only draw their
 -- rows anew for a quest log update (see Window Definitions).
-local CheckObjectiveStates
+-- It also keeps the progress of each quest, and marks the cached search results only when some of it changed: most
+-- quest log updates change nothing (opening or closing the world map sends one), and marking for each of them would
+-- leave the cached results and tooltips of little use.
 if app.SupportsObjectives then
 	local GetNumQuestLogEntries = C_QuestLog.GetNumQuestLogEntries or GetNumQuestLogEntries;
 	local C_QuestLog_GetInfo = C_QuestLog.GetInfo;
 	local GetQuestLogTitle = GetQuestLogTitle;
-	-- The number of finished Objectives of the quest: -1 when all of it is done
+	-- The number of finished Objectives of the quest (-1 when all of it is done), and the counts of them all together
 	local function GetObjectiveState(questID)
-		if C_QuestLog_IsComplete(questID) then return -1; end
+		if C_QuestLog_IsComplete(questID) then return -1, -1; end
 		local objectives = C_QuestLog_GetQuestObjectives(questID);
-		local finished = 0;
+		local finished, progress = 0, 0;
 		if objectives then
+			local objective;
 			for i=1,#objectives do
-				if objectives[i].finished then finished = finished + 1; end
+				objective = objectives[i];
+				if objective.finished then finished = finished + 1; end
+				progress = progress + (objective.numFulfilled or 0);
 			end
 		end
-		return finished;
+		return finished, progress;
 	end
-	local ObjectiveStates, InLog = {}, {};
+	local ObjectiveStates, ObjectiveProgress, InLog = {}, {}, {};
 	-- The items an Objective uses are costs while its quest is in the quest log and it isn't finished (see
 	-- collectibleAsCost), and the cost update of a quest only walks up from it, so its Objectives are sent through it
 	local function UpdateObjectiveCosts(questID)
@@ -2827,10 +2840,10 @@ if app.SupportsObjectives then
 	-- The first check after loading Updates every quest in the quest log: windows built before the quest log was
 	-- ready (e.g. popouts restored by a reload) hid their Objectives, and nothing else would show them again
 	local FirstCheck = true;
-	CheckObjectiveStates = function()
+	local function CheckObjectiveStates()
 		local count = GetNumQuestLogEntries and GetNumQuestLogEntries() or 0;
-		local questID, state, isHeader, info, _;
-		local changed, costs;
+		local questID, state, progress, isHeader, info, _;
+		local changed, costs, progressed;
 		wipe(InLog);
 		for i=1,count do
 			questID = nil;
@@ -2843,7 +2856,11 @@ if app.SupportsObjectives then
 			end
 			if questID and questID > 0 then
 				InLog[questID] = true;
-				state = GetObjectiveState(questID);
+				state, progress = GetObjectiveState(questID);
+				if ObjectiveProgress[questID] ~= progress then
+					ObjectiveProgress[questID] = progress;
+					progressed = true;
+				end
 				if ObjectiveStates[questID] ~= state then
 					-- (one which is new to the quest log is Updated for that already, see QUEST_ACCEPTED)
 					if ObjectiveStates[questID] ~= nil or FirstCheck then
@@ -2860,11 +2877,13 @@ if app.SupportsObjectives then
 		for id in pairs(ObjectiveStates) do
 			if not InLog[id] then
 				ObjectiveStates[id] = nil;
+				ObjectiveProgress[id] = nil;
 				-- a quest which left the quest log (turned in or abandoned) no longer needs its Objectives' items
 				if not costs then costs = {}; end
 				costs[#costs + 1] = id;
 			end
 		end
+		if progressed then app.MarkSearchResultsForUpdate(); end
 		if changed then
 			for i=1,#changed do
 				app.UpdateRawID("questID", changed[i], app.DirectGroupUpdate, true);
@@ -2876,12 +2895,13 @@ if app.SupportsObjectives then
 			end
 		end
 	end
+	-- QUEST_LOG_UPDATE is sent very often, so the checks are kept this many seconds apart (as the quest sweeps are, see
+	-- SWEEP_COOLDOWN), in combat as well: updates meanwhile are merged into one further check
+	local OBJECTIVE_CHECK_COOLDOWN = 3
+	app.AddEventRegistration("QUEST_LOG_UPDATE", function()
+		CallbackThrottled(CheckObjectiveStates, 1, OBJECTIVE_CHECK_COOLDOWN, true)
+	end)
 end
-local function MarkSearchResultsAfterQuestLogUpdate()
-	app.CallbackHandlers.DelayedCallback(app.MarkSearchResultsForUpdate, 0.25)
-	if CheckObjectiveStates then app.CallbackHandlers.DelayedCallback(CheckObjectiveStates, 0.3) end
-end
-app.AddEventRegistration("QUEST_LOG_UPDATE", MarkSearchResultsAfterQuestLogUpdate)
 -- Objectives need to be updated, whereas without them the Quest group itself can just be redrawn
 local QuestEventUpdateFunction = app.SupportsObjectives and app.DirectGroupUpdate or app.DirectGroupRedraw
 app.AddEventRegistration("QUEST_ACCEPTED", function(questLogIndex, questID)
