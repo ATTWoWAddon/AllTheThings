@@ -128,8 +128,24 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						coord = { 28.6, 60.5, OHNAHRAN_PLAINS },
 						groups = {
 							objective(1, {	-- 0/10 Glimmering Ramblekelp Bulb
-								provider = { "i", 194552 },	-- Glimmering Ramblekelp Bulb
-								coord = { 21.4, 63.0, OHNAHRAN_PLAINS },
+								providers = {
+									{ "i", 194552 },	-- Glimmering Ramblekelp Bulb
+									{ "o", 378056 },	-- Glimmering Ramblekelp
+									{ "o", 378351 },	-- Glimmering Ramblekelp
+								},
+								coords = {
+									{ 20.3, 64.3, OHNAHRAN_PLAINS },
+									{ 20.4, 62.7, OHNAHRAN_PLAINS },
+									{ 20.8, 60.8, OHNAHRAN_PLAINS },
+									{ 20.8, 62.7, OHNAHRAN_PLAINS },
+									{ 21.1, 65.0, OHNAHRAN_PLAINS },
+									{ 21.1, 66.0, OHNAHRAN_PLAINS },
+									{ 21.5, 63.1, OHNAHRAN_PLAINS },
+									{ 21.6, 66.1, OHNAHRAN_PLAINS },
+									{ 21.6, 67.7, OHNAHRAN_PLAINS },
+									{ 22.5, 67.7, OHNAHRAN_PLAINS },
+									{ 22.6, 68.6, OHNAHRAN_PLAINS },
+								},
 								cr = 193355,	-- Disturbed Frillfish
 							}),
 							i(200892),	-- Dragonfruit Punch
