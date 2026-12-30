@@ -411,12 +411,21 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					groups = {
 						objective(1, {	-- 0/1 Baskilan Report
 							provider = { "i", 194546 },	-- Baskilan Report
+							coords = {
+								{ 32.9, 73.6, THE_WAKING_SHORES },	-- Cave Entrance
+								{ 33.4, 76.1, THE_WAKING_SHORES },	-- Baskilan
+							},
+							cr = 188158,	-- Baskilan
 						}),
 						objective(2, {	-- 0/1 Vazallia Report
 							provider = { "i", 194559 },	-- Vazallia Report
+							coord = { 33.5, 76.2, THE_WAKING_SHORES },
+							cr = 188140,	-- Vazallia
 						}),
 						objective(3, {	-- 0/1 Zepharion Report
 							provider = { "i", 194561 },	-- Zepharion Report
+							coord = { 31.8, 70.4, THE_WAKING_SHORES },
+							cr = 192474,	-- Zepharion
 						}),
 					},
 				}),
@@ -429,12 +438,21 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					groups = {
 						objective(1, {	-- 0/1 Myridian Report
 							provider = { "i", 194707 },	-- Myridian Report
+							coords = {
+								{ 23.7, 58.5, THE_WAKING_SHORES },
+								{ 39.4, 49.9, THE_WAKING_SHORES },
+							},
+							cr = 192564,	-- Myridian
 						}),
 						objective(2, {	-- 0/1 Zepharion Report
 							provider = { "i", 194713 },	-- Zepharion Report
+							coord = { 46.3, 54.5, THE_WAKING_SHORES },
+							cr = 192474,	-- Zepharion
 						}),
 						objective(3, {	-- 0/1 Evorian Report
 							provider = { "i", 194716 },	-- Evorian Report
+							coord = { 20.2, 39.5, THE_WAKING_SHORES },
+							cr = 192661,	-- Evorian
 						}),
 					},
 				}),
