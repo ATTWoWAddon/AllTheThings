@@ -4773,6 +4773,7 @@ i(286653, 5185);	-- Lump
 i(287053, 5189);	-- Adopted Azerite
 i(288313, 5199);	-- Azerite Rockflayer
 i(277187, 5105);	-- Bedrock Corecrawler
+i(286557, 5182);	-- Crush
 i(289629, 5210);	-- Diggy
 i(277170, 4725);	-- Faulty Datacore
 i(277185, 5103);	-- Infused Shalecrawler
@@ -4789,7 +4790,6 @@ i(285303, 5177);	-- Azeritius
 i(290289, 5181);	-- Azerocky
 i(288753, 5204);	-- Cerulean Rockborer
 i(289561, 5209);	-- Cragmore
-i(286557, 5182);	-- Crush
 i(288955, 5205);	-- Emerald Rockflayer
 i(293297, 5216);	-- Frost Drake Pet
 i(284598, 5175);	-- Glimmerwing

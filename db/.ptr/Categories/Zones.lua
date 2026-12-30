@@ -145612,8 +145612,6 @@ ach(62848,{sr=1}),
 ach(64478,{pvp=1}),
 ach(63232,{
 p(5210,{itemID=289629,npcID=279198,spellID=1329129}),
-crit(114871,{achID=63232,id=2,questID=95633}),
-crit(114873,{achID=63232,id=4,questID=95635}),
 crit(114890,{achID=63214,id=4})})}),
 flt(101,{
 p(5105,{coords={25870216007310,25870228006960,25870241007310},cr=268533,itemID=277187,npcID=268533,spellID=1301756}),
@@ -146072,6 +146070,9 @@ crit(114880,{achID=63232,id=11})}}),
 o(656195,{coords=25870841006580,questID=96870,g={
 s(317367,286564,{f=3}),
 crit(114883,{achID=63232,id=14})}}),
+o(642612,{coords=25870461003910,questID=95633,g={
+de(34813,{itemID=291769,spellID=1332553}),
+crit(114871,{achID=63232,id=2})}}),
 o(642616,{coords={25870025005650,25870055005780},description="Avoid the wax.",questID=95637,g={
 mnt(449260,{b=1,itemID=223500,lvl=10}),
 crit(114885,{achID=63232,id=16})}}),
@@ -146093,6 +146094,9 @@ crit(114876,{achID=63232,id=7})}}),
 o(654124,{coords=25870592002670,questID=96551,g={
 toy(286718),
 crit(114870,{achID=63232,id=1})}}),
+o(642614,{coords=25870235005690,questID=95635,g={
+p(5182,{itemID=286557,npcID=276274,spellID=1320588}),
+crit(114873,{achID=63232,id=4})}}),
 o(652618,{coords=25870627006380,questID=96448,g={
 de(15771,{itemID=264511,spellID=1272090}),
 crit(114888,{achID=63232,id=17})}}),
@@ -146160,6 +146164,7 @@ mnt(1299728,{cost={{"i",287532,5}},itemID=287533})})}}),
 o(653593,{description="Spawns randomly throughout the zone."})}),
 h(-58,{
 n(279927,{coords=25870521008320,sourceQuest=95777,g={
+de(34813,{cost={{"c",3316,150}},itemID=291769,spellID=1332553}),
 de(34766,{cost={{"c",3316,150}},itemID=291354,spellID=1332200}),
 de(36099,{cost={{"c",3316,150}},itemID=293595,spellID=1335816}),
 de(15771,{cost={{"c",3316,150}},itemID=264511,spellID=1272090})}}),

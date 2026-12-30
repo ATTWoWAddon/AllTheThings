@@ -11138,6 +11138,8 @@ localize(ObjectNames, {
 	[639875] = "Piuma di Jan'alai",
 	[641546] = "Dolcetto per Cucciolo",
 	[642203] = "Forniture per Riparazioni",
+	[642612] = "Globo Titanico Incrinato",
+	[642614] = "Scorte Segrete",
 	[644396] = "Cumulo d'Ossa Contaminato",
 	[645181] = "Tesoro Splendido",
 	[645182] = "Tesoro Cristallino",

@@ -11744,6 +11744,8 @@ localize(ObjectNames, {
 	[639875] = "Feder von Jan'alai",
 	[641546] = "Welpenleckerli",
 	[642203] = "Reparaturwerkzeug",
+	[642612] = "Gesprungene Titanenkugel",
+	[642614] = "Geheimer Vorrat",
 	[644396] = "Besudelter Knochenhaufen",
 	[644611] = "Saurer Schatz",
 	[644613] = "Zuckerrübe",

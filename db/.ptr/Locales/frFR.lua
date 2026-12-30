@@ -11814,6 +11814,8 @@ localize(ObjectNames, {
 	[639875] = "Plume de Jan’alai",
 	[641546] = "Friandise pour chiot",
 	[642203] = "Fournitures de réparation",
+	[642612] = "Orbe des Titans fêlé",
+	[642614] = "Réserve secrète",
 	[644396] = "Tas d’os corrompu",
 	[644611] = "Trésor fourbe",
 	[644613] = "Betterave à sucre",

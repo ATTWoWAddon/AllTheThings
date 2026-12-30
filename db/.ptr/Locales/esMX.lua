@@ -4291,6 +4291,7 @@ localize(ObjectNames, {
 	[642307] = "Máscara olvidada",
 	[642316] = "Calavera partida",
 	[642322] = "Abalorio de loa dañado",
+	[642612] = "Orbe titánico quebrado",
 	[642704] = "Pluma de gaviota",
 	[642786] = "Alijo de Zul'jan",
 	[644396] = "Montón de huesos maculados",

@@ -30,7 +30,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				questID = 96870,
 				groups = { i(286564) },	-- Builder's Lost Towel (COSMETIC!)
 			}),
-			-- Cracked Titan Orb
+			o(642612, {	-- Cracked Titan Orb
+				coord = { 46.1, 39.1, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				questID = 95633,
+				groups = { i(291769) },	-- Chipped Titan Orb (DECOR!)
+			}),
 			o(642616, {	-- Hidden Deepskar Hoard
 				description = "Avoid the wax.",
 				coords = {
@@ -70,7 +74,11 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 				questID = 96551,
 				groups = { i(286718) },	-- Peculiar Pocket Portal (TOY!)
 			}),
-			-- Secret Stockpile
+			o(642614, {	-- Secret Stockpile
+				coord = { 23.5, 56.9, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+				questID = 95635,
+				groups = { i(286557) },	-- Crush (PET!)
+			}),
 			o(652618, {	-- Singularity of Temptation
 				coord = { 62.7, 63.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				questID = 96448,

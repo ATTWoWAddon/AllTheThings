@@ -11587,6 +11587,8 @@ localize(ObjectNames, {
 	[639875] = "Pena de Jan'alai",
 	[641546] = "Petisco para Filhotes",
 	[642203] = "Suprimentos de Reparo",
+	[642612] = "Orbe Titânico Rachado",
+	[642614] = "Reserva Secreta",
 	[644396] = "Pilha de Ossos Maculados",
 	[644611] = "Tesouro Matreiro",
 	[644613] = "Beterraba",

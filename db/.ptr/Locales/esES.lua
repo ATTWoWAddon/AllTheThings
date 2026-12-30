@@ -11986,6 +11986,8 @@ localize(ObjectNames, {
 	[639875] = "Pluma de Jan'alai",
 	[641546] = "Chuchería para cachorros",
 	[642203] = "Suministros de reparación",
+	[642612] = "Orbe titánico agrietado",
+	[642614] = "Reserva secreta",
 	[644396] = "Montón de huesos mancillado",
 	[644611] = "Tesoro peligroso",
 	[644613] = "Remolacha dulce",
