@@ -2,6 +2,206 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_SPAWNED_FROM_CREATURES_WITHIN_THE_COLDHEART_DESCRIPTION = createLocalizationString({
+	readable = "Can be spawned from creatures within the 'Coldheart Interstitia' tower.",
+	constant = "CAN_BE_SPAWNED_FROM_CREATURES_WITHIN_THE_COLDHEART_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be spawned from creatures within the 'Coldheart Interstitia' tower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“寒心间层”塔内可由怪物触发刷新。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_SPAWNED_FROM_CREATURES_WITHIN_THE_THE_DESCRIPTION = createLocalizationString({
+	readable = "Can be spawned from creatures within the 'The Upper Reaches' tower.",
+	constant = "CAN_BE_SPAWNED_FROM_CREATURES_WITHIN_THE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be spawned from creatures within the 'The Upper Reaches' tower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“上层区域”塔内可由怪物触发刷新。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BOSS_CAN_BE_FOUND_IN_COLDHEART_INTERSTITIA_DESCRIPTION = createLocalizationString({
+	readable = "This boss can be found in Coldheart Interstitia.",
+	constant = "THIS_BOSS_CAN_BE_FOUND_IN_COLDHEART_INTERSTITIA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This boss can be found in Coldheart Interstitia.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该首领可在寒心间层找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BOSS_CAN_BE_FOUND_IN_THE_SOULFORGES_DESCRIPTION = createLocalizationString({
+	readable = "This boss can be found in The Soulforges and The Upper Reaches.",
+	constant = "THIS_BOSS_CAN_BE_FOUND_IN_THE_SOULFORGES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This boss can be found in The Soulforges and The Upper Reaches.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该首领可在灵魂熔炉和上层区域找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BOSS_CAN_BE_FOUND_IN_THE_UPPER_DESCRIPTION = createLocalizationString({
+	readable = "This boss can be found in The Upper Reaches.",
+	constant = "THIS_BOSS_CAN_BE_FOUND_IN_THE_UPPER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This boss can be found in The Upper Reaches.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该首领可在上层区域找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BOSS_CAN_BE_FOUND_IN_THE_SOULFORGES_52B86_DESCRIPTION = createLocalizationString({
+	readable = "This boss can be found in The Soulforges.",
+	constant = "THIS_BOSS_CAN_BE_FOUND_IN_THE_SOULFORGES_52B86_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This boss can be found in The Soulforges.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该首领可在灵魂熔炉找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_DESCRIPTION = createLocalizationString({
+	readable = "This boss can be found in Skoldus Hall.",
+	constant = "THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This boss can be found in Skoldus Hall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该首领可在斯考杜斯之厅找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BOSS_CAN_BE_FOUND_IN_FRACTURE_CHAMBERS_DESCRIPTION = createLocalizationString({
+	readable = "This boss can be found in Fracture Chambers.",
+	constant = "THIS_BOSS_CAN_BE_FOUND_IN_FRACTURE_CHAMBERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This boss can be found in Fracture Chambers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该首领可在碎裂骨室找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_63A96_DESCRIPTION = createLocalizationString({
+	readable = "This boss can be found in Skoldus Hall, The Upper Reaches, and Fracture Chambers.",
+	constant = "THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_63A96_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This boss can be found in Skoldus Hall, The Upper Reaches, and Fracture Chambers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该首领可在斯考杜斯之厅、上层区域和碎裂骨室找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_6F4D4_DESCRIPTION = createLocalizationString({
+	readable = "This boss can be found in Skoldus Hall and The Soulforges.",
+	constant = "THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_6F4D4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This boss can be found in Skoldus Hall and The Soulforges.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该首领可在斯考杜斯之厅和灵魂熔炉找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BOSS_CAN_BE_FOUND_IN_MORTREGAR_DESCRIPTION = createLocalizationString({
+	readable = "This boss can be found in Mort'regar.",
+	constant = "THIS_BOSS_CAN_BE_FOUND_IN_MORTREGAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This boss can be found in Mort'regar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该首领可在莫尔特雷加找到。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = { ADDED_9_0_2_LAUNCH } }, {
 	m(TORGHAST, {
 		n(ACHIEVEMENTS, {
@@ -19,7 +219,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 				cost = { { "i", 170540, 1 } },	-- Ravenous Anima Cell
 			}, {
 				crit(49974, {	-- Dark Armaments
-					description = "Can be spawned from creatures within the 'Coldheart Interstitia' tower.",
+					description = CAN_BE_SPAWNED_FROM_CREATURES_WITHIN_THE_COLDHEART_DESCRIPTION,
 					crs = {
 						156212,	-- Coldheart Agent
 						165594,	-- Coldheart Ambusher
@@ -109,7 +309,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 					crs = { 155793 },	-- Skeletal Remains
 				}),
 				crit(49989, {	-- Prisoner's Concord
-					description = "Can be spawned from creatures within the 'The Upper Reaches' tower.",
+					description = CAN_BE_SPAWNED_FROM_CREATURES_WITHIN_THE_THE_DESCRIPTION,
 					crs = {
 						154011,	-- Armed Prisoner
 						154015,	-- Escaped Ritualist
@@ -144,79 +344,79 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 			ach(14498, {	-- Gatekeepers of Torghast
 				crit(49158, {		-- Dark Aspirant Corrus
 					crs = { 156239 },	-- Dark Aspirant Corrus
-					description = "This boss can be found in Coldheart Interstitia.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_COLDHEART_INTERSTITIA_DESCRIPTION,
 				}),
 				crit(49159, {		-- Arch-Suppressor Laguas
 					crs = { 171422 },	-- Arch-Suppressor Laguas
-					description = "This boss can be found in The Soulforges and The Upper Reaches.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_THE_SOULFORGES_DESCRIPTION,
 				}),
 				crit(49160, {		-- Goxul the Devourer
 					crs = { 170418 },	-- Goxul the Devourer
-					description = "This boss can be found in The Upper Reaches.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_THE_UPPER_DESCRIPTION,
 				}),
 				crit(49161, {		-- Observer Zelgar
 					crs = { 169859 },	-- Observer Zelgar <The Third Eye>
-					description = "This boss can be found in The Soulforges.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_THE_SOULFORGES_52B86_DESCRIPTION,
 				}),
 				crit(49162, {		-- Custodian Thonar
 					crs = { 153165 },	-- Custodian Thonar
-					description = "This boss can be found in Skoldus Hall.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_DESCRIPTION,
 				}),
 				crit(49163, {		-- Warden Skoldus
 					crs = { 151329 },	-- Warden Skoldus
-					description = "This boss can be found in Skoldus Hall.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_DESCRIPTION,
 				}),
 				crit(49164, {		-- Writhing Soulmass
 					crs = { 156015 },	-- Writhing Soulmass
-					description = "This boss can be found in Skoldus Hall.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_DESCRIPTION,
 				}),
 				crit(49165, {		-- Kosarus the Fallen
 					crs = { 153451 },	-- Kosarus the Fallen
-					description = "This boss can be found in Fracture Chambers.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_FRACTURE_CHAMBERS_DESCRIPTION,
 				}),
 				crit(49166, {		-- The Grand Malleare
 					crs = { 159755 },	-- The Grand Malleare
-					description = "This boss can be found in The Soulforges.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_THE_SOULFORGES_52B86_DESCRIPTION,
 				}),
 				crit(49167, {		-- Gherus the Chained
 					crs = { 155945 },	-- Gherus the Chained
-					description = "This boss can be found in Skoldus Hall, The Upper Reaches, and Fracture Chambers.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_63A96_DESCRIPTION,
 				}),
 				crit(49168, {		-- Cellblock Sentinel
 					crs = { 151331 },	-- Cellblock Sentinel
-					description = "This boss can be found in Skoldus Hall and The Soulforges.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_SKOLDUS_HALL_6F4D4_DESCRIPTION,
 				}),
 				crit(49169, {		-- Warden of Souls
 					crs = { 152995 },	-- Warden of Souls
-					description = "This boss can be found in Mort'regar.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_MORTREGAR_DESCRIPTION,
 				}),
 				crit(49170, {		-- Binder Baritas
 					crs = { 153011 },	-- Binder Baritas
-					description = "This boss can be found in Mort'regar.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_MORTREGAR_DESCRIPTION,
 				}),
 				crit(49171, {		-- Maw of the Maw
 					crs = { 153382 },	-- Maw of the Maw
-					description = "This boss can be found in Mort'regar.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_MORTREGAR_DESCRIPTION,
 				}),
 				crit(49172, {		-- Synod
 					crs = { 159190 },	-- Synod
-					description = "This boss can be found in The Upper Reaches.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_THE_UPPER_DESCRIPTION,
 				}),
 				crit(49173, {		-- Patrician Cromwell
 					crs = { 157122 },	-- Patrician Cromwell
-					description = "This boss can be found in The Upper Reaches.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_THE_UPPER_DESCRIPTION,
 				}),
 				crit(49515, {		-- Watchers of Death
 					crs = { 153174 },	-- Watchers of Death
-					description = "This boss can be found in Mort'regar.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_MORTREGAR_DESCRIPTION,
 				}),
 				crit(49516, {		-- Elder Longbranch
 					crs = { 155251 },	-- Elder Longbranch
-					description = "This boss can be found in Coldheart Interstitia.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_COLDHEART_INTERSTITIA_DESCRIPTION,
 				}),
 				crit(49517, {		-- Decayspeaker
 					crs = { 155250 },	-- Decayspeaker
-					description = "This boss can be found in Coldheart Interstitia.",
+					description = THIS_BOSS_CAN_BE_FOUND_IN_COLDHEART_INTERSTITIA_DESCRIPTION,
 				}),
 			}),
 			ach(15075, {	-- Infiltrators

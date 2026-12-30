@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local HAT_APPEARS_WHEN_YOU_CLICK_DIALOG_OPTIONS_FOR_DESCRIPTION = createLocalizationString({
+	readable = "Hat appears when you click dialog options (for the best price - click it a few times)",
+	constant = "HAT_APPEARS_WHEN_YOU_CLICK_DIALOG_OPTIONS_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Hat appears when you click dialog options (for the best price - click it a few times)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击对话选项时帽子会出现（想获得最优惠的价格，就多点几次）。",
+		-- TODO: tw = "",
+	},
+});
+
 local BARTER_BOULDER = 205188;
 local BARTER_BRICK = 204985;
 local PONZOS_CREAM = 205452;
@@ -362,7 +382,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 							}),
 							-- Cosmetic
 							i(205421, {	-- Ponzo's Scheming Topper
-								description = "Hat appears when you click dialog options (for the best price - click it a few times)",
+								description = HAT_APPEARS_WHEN_YOU_CLICK_DIALOG_OPTIONS_FOR_DESCRIPTION,
 								cost = { { "i", BARTER_BOULDER, 249 } },
 							}),
 						},

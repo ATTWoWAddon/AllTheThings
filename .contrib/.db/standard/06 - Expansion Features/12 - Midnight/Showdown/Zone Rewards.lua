@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local SHOWDOWN_ELITE_PATROL_CREATURES_HAVE_A_SMALL_CHANCE_DESCRIPTION = createLocalizationString({
+	readable = "Showdown Elite Patrol creatures have a small (<1%) chance to drop or reward these items...",
+	constant = "SHOWDOWN_ELITE_PATROL_CREATURES_HAVE_A_SMALL_CHANCE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Showdown Elite Patrol creatures have a small (<1%) chance to drop or reward these items, in addition to their most prevalent Source.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "除最常见的来源外，“对决”精锐巡逻生物也有很小的几率（<1%）掉落或奖励这些物品。",
+		-- TODO: tw = "",
+	},
+});
+
 local FIELD_ACCOLADE = 3405;
 local DARK_PARTICLE = 267051;
 
@@ -39,7 +59,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 			},
 		}),
 		n(COMMON_BOSS_DROPS, {
-			description = "Showdown Elite Patrol creatures have a small (<1%) chance to drop or reward these items, in addition to their most prevalent Source.",
+			description = SHOWDOWN_ELITE_PATROL_CREATURES_HAVE_A_SMALL_CHANCE_DESCRIPTION,
 			sym = {{"select","symselector",
 							SymSelector.MID_SHOWDOWN_ZONE_REWARDS,
 							SymSelector.MID_SHOWDOWN_NAIGTAL_RARES},

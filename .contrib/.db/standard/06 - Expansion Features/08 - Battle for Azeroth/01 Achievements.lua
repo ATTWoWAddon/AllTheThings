@@ -2,6 +2,80 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local BUY_PRIMITIVE_WATERMELON_FROM_BLIND_WUNJA_INSIDE_THE_DESCRIPTION = createLocalizationString({
+	readable = "Buy Primitive Watermelon from Blind Wunja inside the cave at 34.6, 54.9 and feed it to...",
+	constant = "BUY_PRIMITIVE_WATERMELON_FROM_BLIND_WUNJA_INSIDE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Buy Primitive Watermelon from Blind Wunja inside the cave at 34.6, 54.9 and feed it to Goramor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在34.6, 54.9处洞穴内的盲眼温加那里购买原始西瓜，并喂给戈拉莫尔。",
+		-- TODO: tw = "",
+	},
+});
+local BUY_SNAKE_ON_A_STICK_FROM_RIKATI_AT_DESCRIPTION = createLocalizationString({
+	readable = "Buy Snake on a Stick from Rikati at 40.4, 55.4 and feed it to Ol' Stompy.",
+	constant = "BUY_SNAKE_ON_A_STICK_FROM_RIKATI_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Buy Snake on a Stick from Rikati at 40.4, 55.4 and feed it to Ol' Stompy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在40.4, 55.4处的里卡提那里购买串烤蛇，并喂给老踏踏。",
+		-- TODO: tw = "",
+	},
+});
+local BUY_EXTRA_DRY_FRUITCAKE_FROM_GOLKADA_AT_AND_DESCRIPTION = createLocalizationString({
+	readable = "Buy Extra-Dry Fruitcake from Golkada at 71.2, 29.6 and feed it to Irritable Maka'fon.",
+	constant = "BUY_EXTRA_DRY_FRUITCAKE_FROM_GOLKADA_AT_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Buy Extra-Dry Fruitcake from Golkada at 71.2, 29.6 and feed it to Irritable Maka'fon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在71.2, 29.6处的戈尔卡达那里购买特干水果蛋糕，并喂给暴躁的玛卡冯。",
+		-- TODO: tw = "",
+	},
+});
+local MAKE_SURE_TO_LOOT_THE_CACHE_JANI_LEAVES_DESCRIPTION = createLocalizationString({
+	readable = "Make sure to loot the cache Jani leaves behind as you fulfill each requirement; that's...",
+	constant = "MAKE_SURE_TO_LOOT_THE_CACHE_JANI_LEAVES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Make sure to loot the cache Jani leaves behind as you fulfill each requirement; that's what awards the actual achievement criteria.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "满足每项要求时，请务必拾取加尼留下的藏匿物；真正授予成就条件的就是它。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 	n(ACHIEVEMENTS, {	-- Achievements (Achievements that don't really fit into a specific Location which are specific to BFA)
 		ach(40953, {
@@ -138,7 +212,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 		}),
 		ach(13029, {	-- Eating Out of the Palm of My Tiny Hand
 			crit(41575, {	-- Brutosaur of Nazmir Fed
-				description = "Buy Primitive Watermelon from Blind Wunja inside the cave at 34.6, 54.9 and feed it to Goramor.",
+				description = BUY_PRIMITIVE_WATERMELON_FROM_BLIND_WUNJA_INSIDE_THE_DESCRIPTION,
 				cost = { { "i", 163563, 1 } },	-- Primitive Watermelon
 				coord = { 32.3, 35.3, NAZMIR },	-- Goramor
 				crs = {
@@ -146,7 +220,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				},
 			}),
 			crit(41578, {	-- Brutosaur of Vol'dun Fed
-				description = "Buy Snake on a Stick from Rikati at 40.4, 55.4 and feed it to Ol' Stompy.",
+				description = BUY_SNAKE_ON_A_STICK_FROM_RIKATI_AT_DESCRIPTION,
 				cost = { { "i", 163567, 1 } },	-- Snake on a Stick
 				coord = { 62.0, 9.20, VOLDUN },	-- Ol' Stompy
 				crs = {
@@ -154,7 +228,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				},
 			}),
 			crit(41580, {	-- Brutosaur of Zuldazar Fed
-				description = "Buy Extra-Dry Fruitcake from Golkada at 71.2, 29.6 and feed it to Irritable Maka'fon.",
+				description = BUY_EXTRA_DRY_FRUITCAKE_FROM_GOLKADA_AT_AND_DESCRIPTION,
 				cost = { { "i", 163564, 1 } },	-- Extra-dry Fruitcake
 				coord = { 64.0, 39.2, ZULDAZAR },	-- Irritable Maka'fon
 				crs = {
@@ -247,7 +321,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			},
 		}),
 		ach(12482, {	-- Get Hek'd
-			description = "Make sure to loot the cache Jani leaves behind as you fulfill each requirement; that's what awards the actual achievement criteria.",
+			description = MAKE_SURE_TO_LOOT_THE_CACHE_JANI_LEAVES_DESCRIPTION,
 			groups = {
 				crit(40037, {	-- Golden Ravasaur Egg
 					coord = { 71.6, 41.2, ZULDAZAR },	-- Trashpile turn-in

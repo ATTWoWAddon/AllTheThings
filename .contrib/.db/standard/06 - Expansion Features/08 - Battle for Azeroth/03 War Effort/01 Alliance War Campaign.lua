@@ -2,6 +2,98 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local CONQUER_ONE_FOOTHOLD_THEN_RELOG_WHILE_IN_ZANDALAR_DESCRIPTION = createLocalizationString({
+	readable = "Conquer one foothold, then relog while in Zandalar.",
+	constant = "CONQUER_ONE_FOOTHOLD_THEN_RELOG_WHILE_IN_ZANDALAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Conquer one foothold, then relog while in Zandalar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "征服一个据点，然后在赞达拉境内重新登录。",
+		-- TODO: tw = "",
+	},
+});
+local TO_GET_THIS_QUEST_AND_CONTINUE_THE_CAMPAIGN_DESCRIPTION = createLocalizationString({
+	readable = "To get this quest and continue the campaign, you must complete one foothold of your cho...",
+	constant = "TO_GET_THIS_QUEST_AND_CONTINUE_THE_CAMPAIGN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To get this quest and continue the campaign, you must complete one foothold of your choice.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要获得此任务并继续战役，你必须完成任意一个据点。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_STARTS_WHEN_YOU_FINISH_YOUR_SECOND_FOOTHOLD_DESCRIPTION = createLocalizationString({
+	readable = "Automatically starts when you finish your second Foothold in Zandalar.",
+	constant = "AUTOMATICALLY_STARTS_WHEN_YOU_FINISH_YOUR_SECOND_FOOTHOLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically starts when you finish your second Foothold in Zandalar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成你在赞达拉的第二个据点后自动开始。",
+		-- TODO: tw = "",
+	},
+});
+local TO_GET_THIS_QUEST_AND_CONTINUE_THE_CAMPAIGN_D6F50_DESCRIPTION = createLocalizationString({
+	readable = "To get this quest and continue the campaign, you must complete two footholds of your ch...",
+	constant = "TO_GET_THIS_QUEST_AND_CONTINUE_THE_CAMPAIGN_D6F50_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To get this quest and continue the campaign, you must complete two footholds of your choice.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要获得此任务并继续战役，你必须完成任意两个据点。",
+		-- TODO: tw = "",
+	},
+});
+local RELOG_OUTSIDE_OF_BORALUS_IF_THIS_DOESNT_APPEAR_DESCRIPTION = createLocalizationString({
+	readable = "Relog (outside of Boralus) if this doesn't appear upon hitting the reputation requirement",
+	constant = "RELOG_OUTSIDE_OF_BORALUS_IF_THIS_DOESNT_APPEAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Relog (outside of Boralus) if this doesn't appear upon hitting the reputation requirement",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "达到声望要求后若此任务未出现，请重新登录（在博拉勒斯城外）。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 	n(WAR_EFFORT, {
 		n(WAR_CAMPAIGN_ALLIANCE, {
@@ -76,7 +168,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					})),
 				}),
 				n(REWARDS, {
-					description = "You'll be offered these rewards at the end of your first foothold.",
+					description = [[~L.YOULL_BE_OFFERED_THESE_REWARDS_AT_THE_END_DESCRIPTION]],
 					modID = 25,
 					groups = {
 						-- 163 = azerite; 175 = azewrong
@@ -112,7 +204,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				}),
 				n(QUESTS, {
 					q(53052, {	-- Deeper Into Zandalar
-						description = "Conquer one foothold, then relog while in Zandalar.",
+						description = CONQUER_ONE_FOOTHOLD_THEN_RELOG_WHILE_IN_ZANDALAR_DESCRIPTION,
 						races = ALLIANCE_ONLY,
 						isBreadcrumb = true,
 					}),
@@ -252,14 +344,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						lvl = 110,	-- Can pick a foothold at 110, 114, and 118
 					}),
 					q(53583, {	-- Adapting Our Tactics
-						description = "To get this quest and continue the campaign, you must complete one foothold of your choice.",
+						description = TO_GET_THIS_QUEST_AND_CONTINUE_THE_CAMPAIGN_DESCRIPTION,
 						provider = { "n", 143846 },	-- Alleria Windrunner
 						coord = { 70.5, 27.3, BORALUS },
 						races = ALLIANCE_ONLY,
 						-- Turning in this quest also grants credit for the Horde equivalent, 53602
 					}),
 					q(51961, {	-- The Ongoing Campaign
-						description = "To get this quest and continue the campaign, you must complete one foothold of your choice.",
+						description = TO_GET_THIS_QUEST_AND_CONTINUE_THE_CAMPAIGN_DESCRIPTION,
 						sourceQuests = {
 							53052,	-- Deeper Into Zandalar
 							51967,	-- Return to Boralus
@@ -272,13 +364,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						races = ALLIANCE_ONLY,
 					}),
 					q(53055, {	-- Pushing Our Influence
-						description = "Automatically starts when you finish your second Foothold in Zandalar.",
+						description = AUTOMATICALLY_STARTS_WHEN_YOU_FINISH_YOUR_SECOND_FOOTHOLD_DESCRIPTION,
 						races = ALLIANCE_ONLY,
 						isBreadcrumb = true,
 						DisablePartySync = true,
 					}),
 					q(52443, {	-- The Final Foothold
-						description = "To get this quest and continue the campaign, you must complete two footholds of your choice.",
+						description = TO_GET_THIS_QUEST_AND_CONTINUE_THE_CAMPAIGN_D6F50_DESCRIPTION,
 						sourceQuests = { 51961 },	-- The Ongoing Campaign
 						provider = { "n", 135612 },	-- Halford Wyrmbane
 						coord = { 69.4, 27.0, BORALUS },
@@ -979,7 +1071,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 					-- BETWEEN BLOOD ON THE SAND / CHASING DARKNESS
 					q(53069, {	-- Operation: Blood Arrow
-						description = "Relog (outside of Boralus) if this doesn't appear upon hitting the reputation requirement",
+						description = RELOG_OUTSIDE_OF_BORALUS_IF_THIS_DOESNT_APPEAR_DESCRIPTION,
 						sourceQuests = { 52146 },	-- Blood on the Sand
 						minReputation = { FACTION_7TH_LEGION, FRIENDLY+4500 },
 						races = ALLIANCE_ONLY,
@@ -1144,7 +1236,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 					-- BETWEEN CHASING DARKNESS AND A GOLDEN OPPORTUNITY
 					q(53070, {	-- Operation: Cutpurse
-						description = "Relog (outside of Boralus) if this doesn't appear upon hitting the reputation requirement",
+						description = RELOG_OUTSIDE_OF_BORALUS_IF_THIS_DOESNT_APPEAR_DESCRIPTION,
 						sourceQuests = { 52219 },	-- Target: Blood Prince Dreven
 						minReputation = { FACTION_7TH_LEGION, HONORED+3000 },
 						races = ALLIANCE_ONLY,
@@ -1272,7 +1364,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 					-- BETWEEN A GOLDEN OPPORTUNITY AND BLOOD IN THE WATER
 					q(53071, {	-- Operation: Gryphon's Claw
-						description = "Relog (outside of Boralus) if this doesn't appear upon hitting the reputation requirement",
+						description = RELOG_OUTSIDE_OF_BORALUS_IF_THIS_DOESNT_APPEAR_DESCRIPTION,
 						sourceQuests = { 52261 },	-- Gallywix Got Away
 						minReputation = { FACTION_7TH_LEGION, HONORED+7500 },
 						races = ALLIANCE_ONLY,
@@ -1408,7 +1500,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 					-- BETWEEN BLOOD IN THE WATER AND THE STRIKE ON ZULDAZAR
 					q(53072, {	-- Operation: Heartstrike
-						description = "Relog (outside of Boralus) if this doesn't appear upon hitting the reputation requirement",
+						description = RELOG_OUTSIDE_OF_BORALUS_IF_THIS_DOESNT_APPEAR_DESCRIPTION,
 						sourceQuests = { 52496 },	-- A Clean Escape
 						minReputation = { FACTION_7TH_LEGION, REVERED },
 						races = ALLIANCE_ONLY,

@@ -2,9 +2,47 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local EACH_DAY_THE_AUGUST_CELESTIALS_REQUIRE_YOUR_AID_DESCRIPTION = createLocalizationString({
+	readable = "Each day, the August Celestials require your aid at one of their temples. Speak to the...",
+	constant = "EACH_DAY_THE_AUGUST_CELESTIALS_REQUIRE_YOUR_AID_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Each day, the August Celestials require your aid at one of their temples. Speak to the representative in your faction's Vale of Eternal Blossoms shrine to find out where your help is needed (|cff3f48ccSage Whiteheart for Alliance|r and |cff880015Sage Lotusbloom for Horde|r).\n\nThe dailies will be in one of these locations:\nJade Forest - Temple of the Jade Serpent\nKrasarang Wilds - Cradle of Chi-Ji\nKun-Lai Summit - Temple of the White Tiger\nTownlong Steppes - Niuzao Temple\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每天，至尊天神都需要你前往他们的一座神殿协助。与你所在阵营在锦绣谷神殿中的代表交谈，了解哪里需要你的帮助（|cff3f48cc联盟：白心贤者|r，|cff880015部落：莲华贤者|r）。\n\n日常任务将出现在以下地点之一：\n翡翠林 - 青龙寺\n卡桑琅丛林 - 赤精摇篮\n昆莱山 - 白虎寺\n螳螂高原 - 砮皂寺",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_COMPLETING_AUGUST_CELESTIALS_DAILIES_AT_THE_CRADLE_DESCRIPTION = createLocalizationString({
+	readable = "Requires completing August Celestials dailies at the Cradle of Chi-Ji for a total of 15...",
+	constant = "REQUIRES_COMPLETING_AUGUST_CELESTIALS_DAILIES_AT_THE_CRADLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires completing August Celestials dailies at the Cradle of Chi-Ji for a total of 15 days. After you complete the first set of dailies, you'll be given an additional quest to defeat a challenger. You can only work on the achievement on days when the August Celestials request your aid at the Temple of the Red Crane.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要在赤精摇篮累计完成 15 天至尊天神日常任务。完成第一轮日常后，你会接到一个额外任务，要求你击败一名挑战者。只有在至尊天神请求你前往红鹤寺协助的日子，才能推进该成就。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSION.MOP, {
 	header(HEADERS.Faction, FACTION_THE_AUGUST_CELESTIALS, {
-		description = "Each day, the August Celestials require your aid at one of their temples. Speak to the representative in your faction's Vale of Eternal Blossoms shrine to find out where your help is needed (|cff3f48ccSage Whiteheart for Alliance|r and |cff880015Sage Lotusbloom for Horde|r).\n\nThe dailies will be in one of these locations:\nJade Forest - Temple of the Jade Serpent\nKrasarang Wilds - Cradle of Chi-Ji\nKun-Lai Summit - Temple of the White Tiger\nTownlong Steppes - Niuzao Temple\n\n",
+		description = EACH_DAY_THE_AUGUST_CELESTIALS_REQUIRE_YOUR_AID_DESCRIPTION,
 		icon = 645203,
 		lvl = lvlsquish(90, 90, 15),
 		groups = {
@@ -90,7 +128,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 						30717,	-- Gifts of the Great Crane
 						30718,	-- Students of Chi-Ji
 					},
-					description = "Requires completing August Celestials dailies at the Cradle of Chi-Ji for a total of 15 days. After you complete the first set of dailies, you'll be given an additional quest to defeat a challenger. You can only work on the achievement on days when the August Celestials request your aid at the Temple of the Red Crane.",
+					description = REQUIRES_COMPLETING_AUGUST_CELESTIALS_DAILIES_AT_THE_CRADLE_DESCRIPTION,
 					icon = 605484,
 					groups = sharedData({
 						qg = 60506,	-- Thelonius

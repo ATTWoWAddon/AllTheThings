@@ -2,6 +2,206 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPS_FROM_ANY_DEMON_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any demon.",
+	constant = "DROPS_FROM_ANY_DEMON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any demon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由任意恶魔掉落。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_BRING_THE_COMPLETE_COPY_OF_DESCRIPTION = createLocalizationString({
+	readable = "You need to bring the Complete Copy of Nat Pagle's Fishing Guide and the Head of Nefari...",
+	constant = "YOU_NEED_TO_BRING_THE_COMPLETE_COPY_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to bring the Complete Copy of Nat Pagle's Fishing Guide and the Head of Nefarian for him to grant you this interaction.\n\nAlliance: Go to Western Plaguelands and talk to Alexia Ironknife.\n\nHorde: Go to Tirisfal Glades and talk to Bardu Sharpeye.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要带上《纳特·帕格的钓鱼指南》完整抄本和奈法利安的头颅交给他，他才会为你开启此互动。\n\n联盟：前往西瘟疫之地，与阿莱克西亚·铁刃交谈。\n\n部落：前往提瑞斯法林地，与巴杜·锐眼交谈。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_TALKING_TO_PRINCE_TORTHELDRIN_YOU_CAN_TALK_DESCRIPTION = createLocalizationString({
+	readable = "After talking to Prince Tortheldrin, you can talk to her/him for the next part of the c...",
+	constant = "AFTER_TALKING_TO_PRINCE_TORTHELDRIN_YOU_CAN_TALK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After talking to Prince Tortheldrin, you can talk to her/him for the next part of the chain. After you have done so, read Grand Inquisitor Isillien's Journal at Hearthglen in Western Plaguelands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与托塞德林王子交谈后，你可以再与她/他交谈以继续任务链的下一部分。完成之后，在西瘟疫之地的壁炉谷阅读大检察官伊森利恩的日记。",
+		-- TODO: tw = "",
+	},
+});
+local AFTER_READING_THIS_YOU_CAN_GO_KILL_LARGE_DESCRIPTION = createLocalizationString({
+	readable = "After reading this, you can go kill Large Vile Slime next to Thondroril River in Wester...",
+	constant = "AFTER_READING_THIS_YOU_CAN_GO_KILL_LARGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After reading this, you can go kill Large Vile Slime next to Thondroril River in Western Plaguelands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "读完之后，你可以前往西瘟疫之地的索多里尔河畔，击杀巨型邪恶软泥怪。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_HAVE_THE_SHARD_OF_DARKNESS_IN_DESCRIPTION = createLocalizationString({
+	readable = "You must have the Shard of Darkness in your inventory in order to trigger this dialog.",
+	constant = "YOU_MUST_HAVE_THE_SHARD_OF_DARKNESS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must have the Shard of Darkness in your inventory in order to trigger this dialog.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须在背包中持有黑暗碎片，才能触发此对话。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETE_CRACKING_THE_CODEX_AND_DONT_ACCEPT_THE_DESCRIPTION = createLocalizationString({
+	readable = "Complete Cracking the Codex (43486) and don't accept the next quest. Go back to Aponi i...",
+	constant = "COMPLETE_CRACKING_THE_CODEX_AND_DONT_ACCEPT_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Complete Cracking the Codex (43486) and don't accept the next quest. Go back to Aponi instead.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“破解法典”（43486），不要接受下一个任务，改为返回阿波妮处。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_WILL_ONLY_TRIGGER_IF_YOUVE_ALREADY_DESCRIPTION = createLocalizationString({
+	readable = "This quest will only trigger if you've already recruited Nerus Moonfang as a follower,...",
+	constant = "THIS_QUEST_WILL_ONLY_TRIGGER_IF_YOUVE_ALREADY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest will only trigger if you've already recruited |cffffff00Nerus Moonfang|r as a follower, as well as completing the Maximillian of Northshire quest chain in Un'Goro Crater starting with |cffffff00An Important Lesson|r. Once both of those criteria are met, you should receive mail the next time you enter your Order Hall which grants you the item to start this quest chain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在已将|cffffff00内鲁斯·月牙|r招募为追随者，并且完成了安戈洛环形山中以北郡的马克西米利安为主线的任务链（始于|cffffff00重要的一课|r）后，此任务才会触发。满足这两个条件后，下次进入你的职业大厅时应该会收到邮件，授予你开启此任务链的物品。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IF_YOU_HAVE_THE_HOLY_PURPOSE_DESCRIPTION = createLocalizationString({
+	readable = "Only available if you have the Holy Purpose order hall upgrade.",
+	constant = "ONLY_AVAILABLE_IF_YOU_HAVE_THE_HOLY_PURPOSE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if you have the |cFFFFD700Holy Purpose|r order hall upgrade.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当拥有|cFFFFD700神圣使命|r职业大厅升级时可用。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IF_YOU_HAVE_THE_PLOWSHARES_TO_DESCRIPTION = createLocalizationString({
+	readable = "Only available if you have the Plowshares to Swords order hall upgrade.",
+	constant = "ONLY_AVAILABLE_IF_YOU_HAVE_THE_PLOWSHARES_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if you have the |cFFFFD700Plowshares to Swords|r order hall upgrade.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当拥有|cFFFFD700铸犁为剑|r职业大厅升级时可用。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_MOUNTS_ARE_ONLY_AVAILABLE_TO_PALADINS_WHO_DESCRIPTION = createLocalizationString({
+	readable = "These mounts are only available to paladins who have completed Stirring in the Shadows...",
+	constant = "THESE_MOUNTS_ARE_ONLY_AVAILABLE_TO_PALADINS_WHO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|c808080FAThese mounts are only available to paladins who have completed|r |cFFFFD700Stirring in the Shadows|r |c808080FAquest from the class mount campaign.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|c808080FA这些坐骑仅供完成了职业坐骑战役任务|r |cFFFFD700暗影涌动|r |c808080FA的圣骑士使用。",
+		-- TODO: tw = "",
+	},
+});
+local YOUR_SPEC_MUST_BE_RETRIBUTION_FOR_HER_TO_DESCRIPTION = createLocalizationString({
+	readable = "Your spec must be Retribution for her to respond to your books. Bring both of the books...",
+	constant = "YOUR_SPEC_MUST_BE_RETRIBUTION_FOR_HER_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Your spec must be Retribution for her to respond to your books. Bring both of the books to her and she'll give you the completed book to use in the next part.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的专精必须是惩戒，她才会回应你的书。把两本书都带给她，她会把合成后的书给你，用于下一部分。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 	n(CLASS_HALL, {
 		cl(PALADIN, bubbleDownSelf({ classes = { PALADIN } }, {
@@ -24,7 +224,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 				n(ARTIFACTS, {
 					cl(PALADIN, HOLY, {
 						i(139564, {	-- Lost Edicts of the Watcher
-							description = "Drops from any demon.",
+							description = DROPS_FROM_ANY_DEMON_DESCRIPTION,
 							groups = {
 								artifact(977),	-- Holy Paladin Hidden Artifact Appearance
 							},
@@ -38,7 +238,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					cl(PALADIN, RETRIBUTION, {
 						q(43682, {	-- Book Presented
 							name = "Book Presented",
-							description = "You need to bring the Complete Copy of Nat Pagle's Fishing Guide and the Head of Nefarian for him to grant you this interaction.\n\nAlliance: Go to Western Plaguelands and talk to Alexia Ironknife.\n\nHorde: Go to Tirisfal Glades and talk to Bardu Sharpeye.",
+							description = YOU_NEED_TO_BRING_THE_COMPLETE_COPY_OF_DESCRIPTION,
 							-- TODO: does this have an actual sourceQuest or no
 							-- sourceQuest = -91190,	-- Special Quest ID for Sister Elda <Keeper of the Ancient Tomes>
 							qg = 11486,	-- Prince Tortheldrin
@@ -55,7 +255,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						}),
 						q(43683, {	-- Traveler Found
 							name = "Traveler Found",
-							description = "After talking to Prince Tortheldrin, you can talk to her/him for the next part of the chain. After you have done so, read Grand Inquisitor Isillien's Journal at Hearthglen in Western Plaguelands.",
+							description = AFTER_TALKING_TO_PRINCE_TORTHELDRIN_YOU_CAN_TALK_DESCRIPTION,
 							sourceQuest = 43682,	-- Book Presented
 							qgs = {
 								11609,	-- Alexia Ironknife
@@ -69,7 +269,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						}),
 						q(43684, {	-- Notes Read
 							name = "Notes Read",
-							description = "After reading this, you can go kill Large Vile Slime next to Thondroril River in Western Plaguelands.",
+							description = AFTER_READING_THIS_YOU_CAN_GO_KILL_LARGE_DESCRIPTION,
 							sourceQuest = 43683,	-- Traveler Found
 							qg = 111121,	-- Grand Inquisitor Isillien's Journal
 							coord = { 42.4, 18.7, WESTERN_PLAGUELANDS },
@@ -82,7 +282,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							cost = { { "i", 139623, 1 } },	-- 1x Timolain's Phylactery
 						}),
 						hqt(43688, name(HEADERS.Item, 139624, {	-- Shard of Darkness
-							description = "You must have the Shard of Darkness in your inventory in order to trigger this dialog.",
+							description = YOU_MUST_HAVE_THE_SHARD_OF_DARKNESS_IN_DESCRIPTION,
 							qg = 90259,	-- Lord Maxwell Tyrosus
 							coord = { 49.8, 72.2, SANCTUM_OF_LIGHT },
 							provider = { "i", 139624 },	-- 1x Shard of Darkness
@@ -629,7 +829,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coord = { 48.4, 72.8, LIGHTS_HOPE_CHAPEL },
 					}),
 					q(49812, {	-- Delas in Dalaran
-						description = "Complete Cracking the Codex (43486) and don't accept the next quest. Go back to Aponi instead.",
+						description = COMPLETE_CRACKING_THE_CODEX_AND_DONT_ACCEPT_THE_DESCRIPTION,
 						sourceQuests = { 43486 },	-- Cracking the Codex
 						provider = { "n", 90251 },	-- Aponi Brightmane
 						coord = { 48.4, 72.8, LIGHTS_HOPE_CHAPEL },
@@ -1202,7 +1402,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						_drop = { "classes", "c" },	-- Hide classes Blizz API insists can get the quest
 					}),
 					q(45561, {	-- Seek Me Out
-						description = "This quest will only trigger if you've already recruited |cffffff00Nerus Moonfang|r as a follower, as well as completing the Maximillian of Northshire quest chain in Un'Goro Crater starting with |cffffff00An Important Lesson|r. Once both of those criteria are met, you should receive mail the next time you enter your Order Hall which grants you the item to start this quest chain.",
+						description = THIS_QUEST_WILL_ONLY_TRIGGER_IF_YOUVE_ALREADY_DESCRIPTION,
 						sourceQuests = {
 							24707,	-- The Ballad of Maximillian
 							46045,	-- Champion: Nerus Moonfang
@@ -1279,14 +1479,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 				n(SPECIAL, {
 					gt(398, {	-- Holy Purpose
 						q(44219, {	-- Fate's Blessing
-							description = "Only available if you have the |cFFFFD700Holy Purpose|r order hall upgrade.",
+							description = ONLY_AVAILABLE_IF_YOU_HAVE_THE_HOLY_PURPOSE_DESCRIPTION,
 							provider = { "n", 112986 },	-- Librarian Lightmorne
 							coord = { 48.9, 76.2, LIGHTS_HOPE_CHAPEL },
 						}),
 					}),
 					gt(400, {	-- Plowshares to Swords
 						q(44218, {	-- Champion Armaments
-							description = "Only available if you have the |cFFFFD700Plowshares to Swords|r order hall upgrade.",
+							description = ONLY_AVAILABLE_IF_YOU_HAVE_THE_PLOWSHARES_TO_DESCRIPTION,
 							provider = { "n", 110434 },	-- Kristoff
 							coord = { 54.1, 49.8, LIGHTS_HOPE_CHAPEL },
 						}),
@@ -1306,7 +1506,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 				}),
 				n(VENDORS, {
 					n(99976, {	-- Crusader Lord Dalfors
-						description = "|c808080FAThese mounts are only available to paladins who have completed|r |cFFFFD700Stirring in the Shadows|r |c808080FAquest from the class mount campaign.",
+						description = THESE_MOUNTS_ARE_ONLY_AVAILABLE_TO_PALADINS_WHO_DESCRIPTION,
 						sourceQuest = 45770,	-- Stirring in the Shadows
 						groups = {
 							i(153177, {	-- Golden Charger's Bridle
@@ -1404,7 +1604,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 					}),
 					n(91190, {	-- Sister Elda <Keeper of the Ancient Tomes>
-						description = "Your spec must be Retribution for her to respond to your books. Bring both of the books to her and she'll give you the completed book to use in the next part.",
+						description = YOUR_SPEC_MUST_BE_RETRIBUTION_FOR_HER_TO_DESCRIPTION,
 						groups = {
 							i(139620, {	-- A Complete Copy of "Nat Pagle's Guide to Extreme Anglin'."
 								cost = {

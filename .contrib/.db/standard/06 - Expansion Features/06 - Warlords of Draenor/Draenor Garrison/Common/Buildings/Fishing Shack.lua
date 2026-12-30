@@ -2,6 +2,62 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local REWARDED_BY_THE_CURRENT_FISHING_DAILY_QUEST_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded by the current Fishing Daily Quest from the Fishing Shack.",
+	constant = "REWARDED_BY_THE_CURRENT_FISHING_DAILY_QUEST_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded by the current Fishing Daily Quest from the Fishing Shack.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由钓鱼小屋当前提供的钓鱼日常任务奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_UPGRADING_YOUR_FISHING_SHACK_TO_LEVEL_AND_DESCRIPTION = createLocalizationString({
+	readable = "Requires upgrading your Fishing Shack to level 3 and having at least 100 Draenor Fishin...",
+	constant = "REQUIRES_UPGRADING_YOUR_FISHING_SHACK_TO_LEVEL_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires upgrading your Fishing Shack to level 3 and having at least 100 Draenor Fishing skill (items/buffs included).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要将钓鱼小屋升级到 3 级，并拥有至少 100 点德拉诺钓鱼技能（包括物品/增益效果）。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_FROM_TURNING_IN_LUNKERS_AT_NAT_PAGGLE_DESCRIPTION = createLocalizationString({
+	readable = "Received from turning in Lunkers at Nat Paggle in your Garrison. Lunkers can be fished...",
+	constant = "RECEIVED_FROM_TURNING_IN_LUNKERS_AT_NAT_PAGGLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received from turning in Lunkers at Nat Paggle in your Garrison.\nLunkers can be fished anywhere in WoD, except in your Garrison, if your Fishing Shack is at Rank3.\n\nFishing in pools is more efficient than fishing in open water.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在要塞中向纳特·帕格上交巨型鱼后获得。\n如果钓鱼小屋为 3 级，则可以在德拉诺的任意地点（你的要塞除外）钓到巨型鱼。\n\n在鱼群中钓鱼比在开阔水域更有效率。",
+		-- TODO: tw = "",
+	},
+});
+
 local NATS_LUCKY_COIN = 117397;
 
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
@@ -12,7 +68,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				groups = {
 					n(QUESTS, {
 						container(112623, {	-- Pack of Fishing Supplies
-							description = "Rewarded by the current Fishing Daily Quest from the Fishing Shack.",
+							description = REWARDED_BY_THE_CURRENT_FISHING_DAILY_QUEST_FROM_DESCRIPTION,
 							groups = {
 								-- Only excluding 'Bag of Shiny Things' content since this container also provides those drops
 								i(34834),	-- Recipe: Captain Rumsey's Lager (RECIPE!)
@@ -367,7 +423,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							races = HORDE_ONLY,
 						}),
 						q(36870, {	-- Luring Nat
-							description = "Requires upgrading your Fishing Shack to level 3 and having at least 100 Draenor Fishing skill (items/buffs included).",
+							description = REQUIRES_UPGRADING_YOUR_FISHING_SHACK_TO_LEVEL_AND_DESCRIPTION,
 							qg = 85708,	-- Segumi
 							races = ALLIANCE_ONLY,
 							groups = {
@@ -377,7 +433,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 							},
 						}),
 						q(36612, {	-- Luring Nat
-							description = "Requires upgrading your Fishing Shack to level 3 and having at least 100 Draenor Fishing skill (items/buffs included).",
+							description = REQUIRES_UPGRADING_YOUR_FISHING_SHACK_TO_LEVEL_AND_DESCRIPTION,
 							qg = 79971,	-- Rak'jin
 							races = HORDE_ONLY,
 							groups = {
@@ -453,7 +509,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					}),
 					n(REWARDS, {
 						i(NATS_LUCKY_COIN, {
-							description = "Received from turning in Lunkers at Nat Paggle in your Garrison.\nLunkers can be fished anywhere in WoD, except in your Garrison, if your Fishing Shack is at Rank3.\n\nFishing in pools is more efficient than fishing in open water.",
+							description = RECEIVED_FROM_TURNING_IN_LUNKERS_AT_NAT_PAGGLE_DESCRIPTION,
 						}),
 					}),
 					n(VENDORS, {

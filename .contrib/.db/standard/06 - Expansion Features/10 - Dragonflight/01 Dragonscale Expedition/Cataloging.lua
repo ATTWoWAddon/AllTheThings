@@ -55,7 +55,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				------ RENOWN 8 ------
 				q(69869, {	-- A Cataloger's Paradise
 					-- #if BEFORE 10.2.6
-					description = "Spawns Anywhere on Dragon Isles.",
+					description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 					-- #endif
 					provider = { "n", 196643 },	-- Doc Nanners
 					-- #if AFTER 10.2.6

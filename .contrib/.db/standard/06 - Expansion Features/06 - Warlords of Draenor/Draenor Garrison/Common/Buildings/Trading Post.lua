@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local COMPLETING_THIS_QUEST_GRANTS_YOU_THE_ABILITY_TO_DESCRIPTION = createLocalizationString({
+	readable = "Completing this quest grants you the ability to access the Auction House from your Garr...",
+	constant = "COMPLETING_THIS_QUEST_GRANTS_YOU_THE_ABILITY_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing this quest grants you the ability to access the Auction House from your Garrison.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你将能够从要塞访问拍卖行。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 	n(GARRISONS, sharedData({maps = { LUNARFALL, FROSTWALL } },	{
 		n(BUILDINGS, {
@@ -30,7 +50,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				}),
 				n(QUESTS, {
 					q(36948, {	-- Auctioning for Parts
-						description = "Completing this quest grants you the ability to access the Auction House from your Garrison.",
+						description = COMPLETING_THIS_QUEST_GRANTS_YOU_THE_ABILITY_TO_DESCRIPTION,
 						qg = 87206,	-- Ancient Trading Mechanism
 						races = ALLIANCE_ONLY,
 						groups = {
@@ -49,7 +69,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 						},
 					}),
 					q(37014, {	-- Auctioning for Parts
-						description = "Completing this quest grants you the ability to access the Auction House from your Garrison.",
+						description = COMPLETING_THIS_QUEST_GRANTS_YOU_THE_ABILITY_TO_DESCRIPTION,
 						qg = 86806,	-- Ancient Trading Mechanism
 						races = HORDE_ONLY,
 						groups = {

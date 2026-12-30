@@ -2,6 +2,44 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_YOU_TO_CLICK_PROFESSION_ITEMS_DURING_AN_DESCRIPTION = createLocalizationString({
+	readable = "Requires you to click 4 profession items during an Abundance. Requires 25 or more Skill...",
+	constant = "REQUIRES_YOU_TO_CLICK_PROFESSION_ITEMS_DURING_AN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires you to click 4 profession items during an Abundance.\nRequires 25 or more Skill to click.\nEach zone has specific professions:\n\nEversong Woods: Enchanting, Jewelcrafting, Tailoring\n\nZul’Aman: Cooking, Leatherworking, Skinning\n\nHarandar: Alchemy, Herbalism, Inscription\n\nVoidstorm: Blacksmithing, Engineering, Mining",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要在一次丰饶事件中点击 4 个专业技能物品。\n需要 25 点或更高的技能点数才能点击。\n每个区域都有特定的专业技能：\n\n永歌森林：附魔、珠宝加工、裁缝\n\n祖阿曼：烹饪、制皮、剥皮\n\n哈兰达尔：炼金术、草药学、铭文\n\n虚影风暴：锻造、工程学、采矿",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_AT_THE_START_OF_TO_PLAYERS_WHO_DESCRIPTION = createLocalizationString({
+	readable = "Granted at the start of 12.0.5 to players who did not receive appropriate amounts of Un...",
+	constant = "GRANTED_AT_THE_START_OF_TO_PLAYERS_WHO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted at the start of 12.0.5 to players who did not receive appropriate amounts of Unalloyed Abundance for their efforts prior to that point.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 12.0.5 版本开始时，向此前付出努力却未获得相应数量纯正丰饶的玩家发放。",
+		-- TODO: tw = "",
+	},
+});
+
 ABUNDANCE = createHeader({
 	readable = "Abundance",
 	icon = [[~_.asset("Category_Abundance")]],
@@ -44,7 +82,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 				ach(62341),	-- Abundance: Ain't Dun Till It's Dun
 				ach(62266),	-- Abundance: An Acolyte no Longer
 				ach(62338, {	-- Abundance: Artisan
-					description = "Requires you to click 4 profession items during an Abundance.\nRequires 25 or more Skill to click.\nEach zone has specific professions:\n\nEversong Woods: Enchanting, Jewelcrafting, Tailoring\n\nZul’Aman: Cooking, Leatherworking, Skinning\n\nHarandar: Alchemy, Herbalism, Inscription\n\nVoidstorm: Blacksmithing, Engineering, Mining",
+					description = REQUIRES_YOU_TO_CLICK_PROFESSION_ITEMS_DURING_AN_DESCRIPTION,
 				}),
 				ach(61939),	-- Abundance: Artisan of Floaret
 				ach(61938),	-- Abundance: Artisan of Loaknit
@@ -69,7 +107,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 			}),
 			n(MAILBOX, {
 				i(274578, {	-- Offering of Unalloyed Abundance
-					description = "Granted at the start of 12.0.5 to players who did not receive appropriate amounts of Unalloyed Abundance for their efforts prior to that point.",
+					description = GRANTED_AT_THE_START_OF_TO_PLAYERS_WHO_DESCRIPTION,
 					timeline = { ADDED_12_0_5 },
 				}),
 			}),

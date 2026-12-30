@@ -114,7 +114,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}, {	-- RENOWN 4 --
 					q(71229, {	-- Call of the Plains
 						-- #if BEFORE 10.2.6
-						description = "Spawns Anywhere on Dragon Isles.",
+						description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 						-- #endif
 						provider = { "n", 197627 },	-- Roki
 						-- #if AFTER 10.2.6
@@ -137,7 +137,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}, {	-- RENOWN 5 --
 					q(71231, {	-- Call of the Hunt
 						-- #if BEFORE 10.2.6
-						description = "Spawns Anywhere on Dragon Isles.",
+						description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 						-- #endif
 						provider = { "n", 197627 },	-- Roki
 						-- #if AFTER 10.2.6

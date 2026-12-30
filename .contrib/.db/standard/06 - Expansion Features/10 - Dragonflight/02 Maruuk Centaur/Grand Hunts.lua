@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local BEHIND_ROCK_WALL_DESCRIPTION = createLocalizationString({
+	readable = "Behind Rock Wall.",
+	constant = "BEHIND_ROCK_WALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Behind Rock Wall.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在石墙后面。",
+		-- TODO: tw = "",
+	},
+});
+
 local GRAND_HUNTS = createHeader({
 	readable = "Grand Hunts",
 	icon = 4622465,
@@ -250,7 +270,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						questID = 73923,
 					}),
 					n(195283, {	-- Yamakh
-						description = "Behind Rock Wall.",
+						description = BEHIND_ROCK_WALL_DESCRIPTION,
 						coord = { 66.1, 51.2, THE_AZURE_SPAN },
 						questID = 73947,
 					}),

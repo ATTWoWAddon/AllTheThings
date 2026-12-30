@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_BE_FOUND_PATROLING_THE_ROADS_ALONG_THE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found patroling the roads along the posted coordinates.",
+	constant = "CAN_BE_FOUND_PATROLING_THE_ROADS_ALONG_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found patroling the roads along the posted coordinates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在所列坐标沿道路巡逻时找到。",
+		-- TODO: tw = "",
+	},
+});
+
 local ZANDALARI_INCURSIONS = createHeader({
 	readable = "Zandalari Incursions",
 	icon = 838687,
@@ -72,12 +92,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 				},
 				groups = {
 					i(94158, {	-- Big Bag of Zandalari Supplies
-						description = "Can contain all sorts of crafting reagents, gems, and BOE epics normally found on rares in Pandaria.",
+						description = [[~L.CAN_CONTAIN_ALL_SORTS_OF_CRAFTING_REAGENTS_GEMS_DESCRIPTION]],
 						timeline = { ADDED_5_2_0 },
 						sym = {{"select","itemID",87218},{"groupfill"}},	-- Big Bag of Arms
 					}),
 					i(94159, {	-- Small Bag of Zandalari Supplies
-						description = "Can contain all sorts of herbs, ore, and cloth.",
+						description = [[~L.CAN_CONTAIN_ALL_SORTS_OF_HERBS_ORE_AND_DESCRIPTION]],
 						timeline = { ADDED_5_2_0 },
 					}),
 					i(94225, { timeline = { ADDED_5_2_0 } }),	-- Stolen Celestial Insignia
@@ -104,7 +124,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 					{ 36.8, 85.2, TOWNLONG_STEPPES },
 					{ 48.4, 86.0, TOWNLONG_STEPPES },
 				},
-				description = "Can be found patroling the roads along the posted coordinates.",
+				description = CAN_BE_FOUND_PATROLING_THE_ROADS_ALONG_THE_DESCRIPTION,
 				timeline = { ADDED_5_2_0 },
 			}),
 			n(69841, {	-- Zandalari Warbringer (Amber)

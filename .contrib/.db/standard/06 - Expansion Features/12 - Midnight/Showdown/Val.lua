@@ -1,12 +1,69 @@
 -------------------------------------------------------------------
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
+
+-- Descriptions used by this file.
+local VAL_IS_A_PLANET_OF_NOTHING_BUT_ICE_DESCRIPTION = createLocalizationString({
+	readable = "Val is a planet of nothing but ice-covered valleys and billowing storms; even the Legio...",
+	constant = "VAL_IS_A_PLANET_OF_NOTHING_BUT_ICE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Val is a planet of nothing but ice-covered valleys and billowing storms; even the Legion loathed it. The planet is protected by enormous hailstorms capable of tearing through the hulls of Legion ships, and even after the demons established outposts, the soldiers sent there were usually done so as punishment.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "瓦尔是一颗只有冰封山谷与翻涌风暴的星球，就连燃烧军团也厌恶它。这颗星球受到巨大冰雹风暴的屏障保护，这些风暴足以撕裂军团舰船的船体；即使恶魔已在那里建立前哨站，被派去驻守的士兵通常也是作为惩罚。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_ACCEPTED_FROM_THE_ADVENTURE_JOURNAL_DESCRIPTION = createLocalizationString({
+	readable = "Can be accepted from the Adventure Journal.",
+	constant = "CAN_BE_ACCEPTED_FROM_THE_ADVENTURE_JOURNAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be accepted from the Adventure Journal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可从冒险指南中接受。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_THE_ENCHANTED_HILT_AT_THE_BACK_DESCRIPTION = createLocalizationString({
+	readable = "Interact with the Enchanted Hilt at the back of the cave then slay two rares within 30...",
+	constant = "INTERACT_WITH_THE_ENCHANTED_HILT_AT_THE_BACK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with the Enchanted Hilt at the back of the cave then slay two rares within 30 minutes to prove your worth. You will have 2 stacks of the 'Vanquishing' buff when completed. Return to the hilt again to claim your reward.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与洞穴深处的附魔剑柄交互，然后在 30 分钟内击杀两个稀有怪物以证明你的价值。完成时你将拥有 2 层“征服”增益效果。再次回到剑柄处领取奖励。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 	n(SHOWDOWN, {
 		timeline = { ADDED_12_0_7 },
 		groups = {
 			m(VAL, {
-				description = "Val is a planet of nothing but ice-covered valleys and billowing storms; even the Legion loathed it. The planet is protected by enormous hailstorms capable of tearing through the hulls of Legion ships, and even after the demons established outposts, the soldiers sent there were usually done so as punishment.",
+				description = VAL_IS_A_PLANET_OF_NOTHING_BUT_ICE_DESCRIPTION,
 				icon = 429385,
 				cr = 264308,	-- Greater Void Portal
 				coord = { 51.4, 71.3, MAP.MIDNIGHT.VOIDSTORM },
@@ -85,7 +142,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							coord = { 47.6, 51.0, MAP.MIDNIGHT.SILVERMOON_CITY },
 						}),
 						q(96048, {	-- The Time to Strike
-							description = "Can be accepted from the Adventure Journal.",	-- Or will it pop-up on first log-in when eligible?
+							description = CAN_BE_ACCEPTED_FROM_THE_ADVENTURE_JOURNAL_DESCRIPTION,	-- Or will it pop-up on first log-in when eligible?
 							isBreadcrumb = true,
 							qg = 263929,	-- Riftblade Maella's Summons
 							coord = { 48.3, 64.6, MAP.MIDNIGHT.SILVERMOON_CITY },
@@ -484,11 +541,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 					}),
 					n(TREASURES, {
 						o(655270, {	-- Domanaar Storage Vessel
-							description = "Spawns randomly throughout the zone.",
+							description = [[~L.SPAWNS_RANDOMLY_THROUGHOUT_THE_ZONE_DESCRIPTION]],
 							sym = {{"select","itemID",278027},{"pop"}},	-- TODO: use source tech eventually
 						}),
 						o(658799, {	-- Enchanted Hilt
-							description = "Interact with the Enchanted Hilt at the back of the cave then slay two rares within 30 minutes to prove your worth. You will have 2 stacks of the 'Vanquishing' buff when completed. Return to the hilt again to claim your reward.",
+							description = INTERACT_WITH_THE_ENCHANTED_HILT_AT_THE_BACK_DESCRIPTION,
 							coords = {
 								{ 61.4, 78.8, VAL },	-- Cave
 								{ 70.5, 84.3, VAL },	-- Enchanted Hilt

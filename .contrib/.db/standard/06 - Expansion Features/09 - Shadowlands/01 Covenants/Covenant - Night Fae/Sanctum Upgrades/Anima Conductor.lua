@@ -2,6 +2,80 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local AVAILABLE_TO_PURCHASE_AFTER_DEFEATING_EVERY_RARE_AT_DESCRIPTION = createLocalizationString({
+	readable = "Available to purchase after defeating every rare at Star Lake Amphitheater",
+	constant = "AVAILABLE_TO_PURCHASE_AFTER_DEFEATING_EVERY_RARE_AT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available to purchase after defeating every rare at Star Lake Amphitheater",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败星湖露天剧场的所有稀有怪物后即可购买。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_HAVE_TO_BE_IN_THE_NIGHT_FAE_30760_DESCRIPTION = createLocalizationString({
+	readable = "You have to be in the Night Fae covenant to personally summon mobs, but anyone can kill...",
+	constant = "YOU_HAVE_TO_BE_IN_THE_NIGHT_FAE_30760_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You have to be in the |cFFA330C9Night Fae|r covenant to personally summon mobs, but anyone can kill and loot the mobs if they are summoned by someone else. Only one mob is summonable per day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有|cFFA330C9法夜|r盟约的成员才能亲自召唤怪物，但由其他人召唤的怪物，所有人都可以击杀并拾取。每天只能召唤一只怪物。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_A_MEMBER_OF_THE_NIGHT_FAE_COVENANT_DESCRIPTION = createLocalizationString({
+	readable = "Requires a member of the Night Fae Covenant to channel anima to Tirna Scithe. Afterward...",
+	constant = "REQUIRES_A_MEMBER_OF_THE_NIGHT_FAE_COVENANT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires a member of the |cFFA330C9Night Fae Covenant|r to channel anima to Tirna Scithe. Afterwards, you can loot the Animaseed Light at the boss to remove its veil.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须有一名|cFFA330C9法夜盟约|r的成员向塞兹仙林引导心能。之后，你可以在首领处拾取心能种子之光，以揭开其面纱。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_CHANNELING_THE_ANIMA_CONDUCTOR_TO_GLITTERFALL_BASIN_DESCRIPTION = createLocalizationString({
+	readable = "Requires channeling the Anima Conductor to Glitterfall Basin. To unlock the chest, run...",
+	constant = "REQUIRES_CHANNELING_THE_ANIMA_CONDUCTOR_TO_GLITTERFALL_BASIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires channeling the Anima Conductor to Glitterfall Basin. To unlock the chest, run over 5 nearby Lunarlight Buds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要向闪光盆地引导心能导流器。要解锁宝箱，请跑过附近的5个月光花苞。",
+		-- TODO: tw = "",
+	},
+});
+
 local GRATEFUL_CURRENCY = currency(GRATEFUL);
 local GLIMMERLIGHT_STAFF = i(179518);
 local TWILIGHT_BLOOM = i(182453);
@@ -11,12 +85,12 @@ local MIKAI_DEATHSCYTHE = i(179534);
 local DREAMERS_MENDING = i(182455);
 local MURMURS_IN_THE_DARK = i(182454);
 local SILKY_SHIMMERMOTH = i(180748, {	-- Silky Shimmermoth (MOUNT!)
-	description = "Available to purchase after defeating every rare at Star Lake Amphitheater",
+	description = AVAILABLE_TO_PURCHASE_AFTER_DEFEATING_EVERY_RARE_AT_DESCRIPTION,
 	cost = { { "c", ANIMA, 5000 } },
 });
 local GREATAXE_OF_UNRELENTING_PURSUIT = i(180154);
 local STAR_LAKE_AMPHITHEATER = n(STAR_LAKE_AMPHITHEATER,   {
-	description = "You have to be in the |cFFA330C9Night Fae|r covenant to personally summon mobs, but anyone can kill and loot the mobs if they are summoned by someone else. Only one mob is summonable per day.",
+	description = YOU_HAVE_TO_BE_IN_THE_NIGHT_FAE_30760_DESCRIPTION,
 	questID = 61633,
 	isDaily = true,
 	coord = { 41.5, 44.8, ARDENWEALD },
@@ -65,7 +139,7 @@ local STAR_LAKE_AMPHITHEATER = n(STAR_LAKE_AMPHITHEATER,   {
 	},
 });
 local VALFIR = n(168647, {	-- Valfir the Unrelenting
-	description = "Requires a member of the |cFFA330C9Night Fae Covenant|r to channel anima to Tirna Scithe. Afterwards, you can loot the Animaseed Light at the boss to remove its veil.",
+	description = REQUIRES_A_MEMBER_OF_THE_NIGHT_FAE_COVENANT_DESCRIPTION,
 	questID = 61632,
 	isDaily = true,
 	coord = { 30.0, 55.0, ARDENWEALD },
@@ -88,7 +162,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							groups = {
 								currency(GRATEFUL, {
 									customCollect = IGNORED_VALUE,
-									description = "Grateful Offerings can be collected once you have unlocked the Anima Conductor in for your covenant.\n Once unlocked, you can loot them from Covenant Callings (higher Conductor => more Offerings), Patterns Within Patterns Weekly Quest in Zereth Morthis and from special rares & treasures, based on the channeling of your Anima Conductor.",
+									description = [[~L.GRATEFUL_OFFERINGS_CAN_BE_COLLECTED_ONCE_YOU_HAVE_DESCRIPTION]],
 								}),
 							},
 						}),
@@ -115,7 +189,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							}),
 							n(TREASURES, {
 								o(356820, {	-- Large Lunarlight Pod
-									description = "Requires channeling the Anima Conductor to Glitterfall Basin. To unlock the chest, run over 5 nearby Lunarlight Buds.",
+									description = REQUIRES_CHANNELING_THE_ANIMA_CONDUCTOR_TO_GLITTERFALL_BASIN_DESCRIPTION,
 									isDaily = true,
 									questID = 61691,
 									coord = { 51.7, 32.3, ARDENWEALD },

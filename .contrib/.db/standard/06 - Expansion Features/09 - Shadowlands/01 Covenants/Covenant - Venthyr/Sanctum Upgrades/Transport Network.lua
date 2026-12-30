@@ -2,6 +2,152 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local EACH_DAY_A_SET_OF_BROKEN_MIRRORS_IS_DESCRIPTION = createLocalizationString({
+	readable = "Each day, a set of 3 Broken Mirrors is active in Revendreth. They are not on a predicta...",
+	constant = "EACH_DAY_A_SET_OF_BROKEN_MIRRORS_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Each day, a set of 3 Broken Mirrors is active in Revendreth. They are not on a predictable cycle, so the same set may be up two days in a row. Toggle on Debug Mode, 'Show All Trackable Things,' or 'Track Repeatable Quests' to see the list of mirror sets available to restore.\n\nIf your mirror transports you to Sanctuary of the Mad, go back to the repaired mirror and re-enter it to be teleported to the correct room.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每天在雷文德斯会有一组3面破碎之镜处于激活状态。它们并没有固定周期，因此同一组镜子可能连续两天出现。开启调试模式、“显示所有可追踪内容”或“追踪可重复任务”，即可查看可修复的镜子组列表。\n\n如果你的镜子把你传送到了疯狂圣所，请回到修好的镜子处并再次进入，就会被传送到正确的房间。",
+		-- TODO: tw = "",
+	},
+});
+local WOWHEAD_GROUP_DESCRIPTION = createLocalizationString({
+	readable = "Wowhead: Group 1",
+	constant = "WOWHEAD_GROUP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Wowhead: |cffffffffGroup 1|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "Wowhead：|cffffffff第1组|r",
+		-- TODO: tw = "",
+	},
+});
+local WOWHEAD_GROUP_199FE_DESCRIPTION = createLocalizationString({
+	readable = "Wowhead: Group 2",
+	constant = "WOWHEAD_GROUP_199FE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Wowhead: |cffffffffGroup 2|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "Wowhead：|cffffffff第2组|r",
+		-- TODO: tw = "",
+	},
+});
+local WOWHEAD_GROUP_3E195_DESCRIPTION = createLocalizationString({
+	readable = "Wowhead: Group 3",
+	constant = "WOWHEAD_GROUP_3E195_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Wowhead: |cffffffffGroup 3|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "Wowhead：|cffffffff第3组|r",
+		-- TODO: tw = "",
+	},
+});
+local WOWHEAD_GROUP_B8980_DESCRIPTION = createLocalizationString({
+	readable = "Wowhead: Group 4",
+	constant = "WOWHEAD_GROUP_B8980_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Wowhead: |cffffffffGroup 4|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "Wowhead：|cffffffff第4组|r",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_COMPLETING_OF_THE_PRE_REQUISITE_QUESTS_DESCRIPTION = createLocalizationString({
+	readable = "Requires completing 2 of the pre-requisite quests.",
+	constant = "REQUIRES_COMPLETING_OF_THE_PRE_REQUISITE_QUESTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires completing 2 of the pre-requisite quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要完成2个前置任务。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FOR_ANY_CLASS_DESCRIPTION = createLocalizationString({
+	readable = "Drops for any class.",
+	constant = "DROPS_FOR_ANY_CLASS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops for any class.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "所有职业均可掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CLOAK_IS_ONLY_AWARDED_TO_PLATE_CHARACTERS_E9725_DESCRIPTION = createLocalizationString({
+	readable = "This cloak is only awarded to Plate characters.",
+	constant = "THIS_CLOAK_IS_ONLY_AWARDED_TO_PLATE_CHARACTERS_E9725_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This cloak is only awarded to Plate characters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此披风只授予板甲角色。",
+		-- TODO: tw = "",
+	},
+});
+
 local BROKEN_MIRROR_INFO = {
 	readable = "Broken Mirror",
 	icon = 3854020,
@@ -98,7 +244,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							}),
 						}),
 						n(TIER_THREE, {
-							description = "Each day, a set of 3 Broken Mirrors is active in Revendreth. They are not on a predictable cycle, so the same set may be up two days in a row. Toggle on Debug Mode, 'Show All Trackable Things,' or 'Track Repeatable Quests' to see the list of mirror sets available to restore.\n\nIf your mirror transports you to Sanctuary of the Mad, go back to the repaired mirror and re-enter it to be teleported to the correct room.",
+							description = EACH_DAY_A_SET_OF_BROKEN_MIRRORS_IS_DESCRIPTION,
 							groups = {
 								n(MIRROR_RESTORATION, {
 									n(166133, {	-- Simone
@@ -108,7 +254,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										}),
 									}),
 									n(SET_A, {
-										description = "Wowhead: |cffffffffGroup 1|r",
+										description = WOWHEAD_GROUP_DESCRIPTION,
 										groups = {
 											n(BROKEN_MIRROR_A1, {
 												questID = 61818,
@@ -152,7 +298,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 									}),
 									n(SET_B, {
-										description = "Wowhead: |cffffffffGroup 2|r",
+										description = WOWHEAD_GROUP_199FE_DESCRIPTION,
 										groups = {
 											n(BROKEN_MIRROR_B1, {
 												questID = 61819,
@@ -196,7 +342,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 									}),
 									n(SET_C, {
-										description = "Wowhead: |cffffffffGroup 3|r",
+										description = WOWHEAD_GROUP_3E195_DESCRIPTION,
 										groups = {
 											n(BROKEN_MIRROR_C1, {
 												questID = 61817,
@@ -240,7 +386,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										},
 									}),
 									n(SET_D, {
-										description = "Wowhead: |cffffffffGroup 4|r",
+										description = WOWHEAD_GROUP_B8980_DESCRIPTION,
 										groups = {
 											n(BROKEN_MIRROR_D1, {
 												questID = 59236,
@@ -296,7 +442,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										coord = { 47.3, 57.5, SINFALL_REACHES },
 									}),
 									q(59740, {	-- Repair and Restore
-										description = "Requires completing 2 of the pre-requisite quests.",
+										description = REQUIRES_COMPLETING_OF_THE_PRE_REQUISITE_QUESTS_DESCRIPTION,
 										sourceQuests = {
 											60060,	-- Mirror Attunement: Pridefall Hamlet
 											60147,	-- Mirror Attunement: The Eternal Terrace
@@ -325,15 +471,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 										i(183972),	-- Forgotten Venthyr Winged Kris
 										i(183973),	-- Lost Winged Ritual Kris
 										i(183976, {	-- Rogue Researcher's Dagger
-											description = "Drops for any class.",
+											description = DROPS_FOR_ANY_CLASS_DESCRIPTION,
 										}),
 										i(183978, {	-- Silver-Etched Hopebreaker Dirk
-											description = "Drops for any class.",
+											description = DROPS_FOR_ANY_CLASS_DESCRIPTION,
 										}),
 										filter(CLOTH, {
 											i(181129, {	-- Soulbreaker's Burnished Drape
 												classes = CLOTH_CLASSES,
-												description = "This cloak is only awarded to cloth characters.",	-- Every class sees this cloak in the Appearance tab & can mog it, so we add a note.
+												description = [[~L.THIS_CLOAK_IS_ONLY_AWARDED_TO_CLOTH_CHARACTERS_DESCRIPTION]],	-- Every class sees this cloak in the Appearance tab & can mog it, so we add a note.
 											}),
 											i(181123),	-- Soulbreaker's Burnished Handwraps
 											i(181124),	-- Soulbreaker's Burnished Hood
@@ -351,7 +497,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											i(181062),	-- Burnished Death Shroud Breeches
 											i(181066, {	-- Burnished Death Shroud Cloak
 												classes = LEATHER_CLASSES,
-												description = "This cloak is only awarded to leather characters.",	-- Every class sees this cloak in the Appearance tab & can mog it, so we add a note.
+												description = [[~L.THIS_CLOAK_IS_ONLY_AWARDED_TO_LEATHER_CHARACTERS_DESCRIPTION]],	-- Every class sees this cloak in the Appearance tab & can mog it, so we add a note.
 											}),
 											i(181060),	-- Burnished Death Shroud Gloves
 											i(181061),	-- Burnished Death Shroud Hood
@@ -363,7 +509,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											i(181092),	-- Fearstalker's Burnished Bracers
 											i(181093, {	-- Fearstalker's Burnished Cloak
 												classes = MAIL_CLASSES,
-												description = "This cloak is only awarded to mail characters.",	-- Every class sees this cloak in the Appearance tab & can mog it, so we add a note.
+												description = [[~L.THIS_CLOAK_IS_ONLY_AWARDED_TO_MAIL_CHARACTERS_DESCRIPTION]],	-- Every class sees this cloak in the Appearance tab & can mog it, so we add a note.
 											}),
 											i(181087),	-- Fearstalker's Burnished Gauntlets
 											i(181085),	-- Fearstalker's Burnished Hauberk
@@ -376,7 +522,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 											i(181023),	-- Dread Sentinel's Burnished Chestplate
 											i(181030, {	-- Dread Sentinel's Burnished Cloak
 												classes = PLATE_CLASSES,
-												description = "This cloak is only awarded to Plate characters.",	-- Every class sees this cloak in the Appearance tab & can mog it, so we add a note.
+												description = THIS_CLOAK_IS_ONLY_AWARDED_TO_PLATE_CHARACTERS_E9725_DESCRIPTION,	-- Every class sees this cloak in the Appearance tab & can mog it, so we add a note.
 											}),
 											i(181028),	-- Dread Sentinel's Burnished Girdle
 											i(181024),	-- Dread Sentinel's Burnished Greatboots

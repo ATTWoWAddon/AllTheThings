@@ -2,6 +2,44 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_RENOWN_MUST_CHOOSE_NEMEA_IN_THE_PRIDE_DESCRIPTION = createLocalizationString({
+	readable = "Requires Renown 4. Must choose Nemea in the Pride or Unit quest to get this follower.",
+	constant = "REQUIRES_RENOWN_MUST_CHOOSE_NEMEA_IN_THE_PRIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Renown 4. Must choose Nemea in the Pride or Unit quest to get this follower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要名望4。必须在“骄傲或团结”任务中选择涅墨亚才能获得此随从。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_RENOWN_MUST_CHOOSE_PELODIS_IN_THE_PRIDE_DESCRIPTION = createLocalizationString({
+	readable = "Requires Renown 4. Must choose Pelodis in the Pride or Unit quest to get this follower.",
+	constant = "REQUIRES_RENOWN_MUST_CHOOSE_PELODIS_IN_THE_PRIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Renown 4. Must choose Pelodis in the Pride or Unit quest to get this follower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要名望4。必须在“骄傲或团结”任务中选择佩洛迪斯才能获得此随从。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect = "SL_COV_KYR" }, {
 	n(KYRIAN, {
 		n(SANCTUM_UPGRADES, {
@@ -31,7 +69,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61863, {	-- Adventurer: Apolon
-									description = "Requires Renown 27.",
+									description = [[~L.REQUIRES_RENOWN_A1D44_DESCRIPTION]],
 									sourceQuests = { 57900 },	-- Across the Shadowlands
 									provider = { "n", 160389 },	-- Koros
 									coord = { 43.8, 40.7, ARCHONS_RISE },
@@ -40,7 +78,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(64463, {	-- Adventurer: Auric Spiritguide
-									description = "Requires Renown 71.",
+									description = [[~L.REQUIRES_RENOWN_14D25_DESCRIPTION]],
 									sourceQuests = { 57900 },	-- Across the Shadowlands
 									provider = { "n", 160389 },	-- Koros
 									coord = { 43.8, 40.7, ARCHONS_RISE },
@@ -49,7 +87,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61864, {	-- Adventurer: Bron
-									description = "Requires Renown 33.",
+									description = [[~L.REQUIRES_RENOWN_579E3_DESCRIPTION]],
 									sourceQuests = { 57900 },	-- Across the Shadowlands
 									provider = { "n", 160389 },	-- Koros
 									coord = { 43.8, 40.7, ARCHONS_RISE },
@@ -58,7 +96,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61862, {	-- Adventurer: Clora
-									description = "Requires Renown 17.",
+									description = [[~L.REQUIRES_RENOWN_6F503_DESCRIPTION]],
 									sourceQuests = { 57900 },	-- Across the Shadowlands
 									provider = { "n", 160389 },	-- Koros
 									coord = { 43.8, 40.7, ARCHONS_RISE },
@@ -67,7 +105,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(64462, {	-- Adventurer: Cromas the Mystic
-									description = "Requires Renown 62.",
+									description = [[~L.REQUIRES_RENOWN_D6993_DESCRIPTION]],
 									sourceQuests = { 57900 },	-- Across the Shadowlands
 									provider = { "n", 160389 },	-- Koros
 									coord = { 43.8, 40.7, ARCHONS_RISE },
@@ -76,7 +114,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61865, {	-- Adventurer: Disciple Kosmas
-									description = "Requires Renown 38.",
+									description = [[~L.REQUIRES_RENOWN_346A6_DESCRIPTION]],
 									sourceQuests = { 57900 },	-- Across the Shadowlands
 									provider = { "n", 160389 },	-- Koros
 									coord = { 43.8, 40.7, ARCHONS_RISE },
@@ -85,7 +123,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(64461, {	-- Adventurer: Hermestes
-									description = "Requires Renown 44.",
+									description = [[~L.REQUIRES_RENOWN_07F42_DESCRIPTION]],
 									sourceQuests = { 57900 },	-- Across the Shadowlands
 									provider = { "n", 160389 },	-- Koros
 									coord = { 43.8, 40.7, ARCHONS_RISE },
@@ -94,7 +132,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61859, {	-- Adventurer: Nemea
-									description = "Requires Renown 4. Must choose Nemea in the Pride or Unit quest to get this follower.",
+									description = REQUIRES_RENOWN_MUST_CHOOSE_NEMEA_IN_THE_PRIDE_DESCRIPTION,
 									sourceQuests = {
 										58103,	-- Pride or Unit
 										57900,	-- Across the Shadowlands
@@ -108,7 +146,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61860, {	-- Adventurer: Pelodis
-									description = "Requires Renown 4. Must choose Pelodis in the Pride or Unit quest to get this follower.",
+									description = REQUIRES_RENOWN_MUST_CHOOSE_PELODIS_IN_THE_PRIDE_DESCRIPTION,
 									sourceQuests = {
 										58103,	-- Pride or Unit
 										57900,	-- Across the Shadowlands
@@ -122,7 +160,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(61861, {	-- Adventurer: Sika
-									description = "Requires Renown 12.",
+									description = [[~L.REQUIRES_RENOWN_4517A_DESCRIPTION]],
 									sourceQuests = { 57900 },	-- Across the Shadowlands
 									provider = { "n", 160389 },	-- Koros
 									coord = { 43.8, 40.7, ARCHONS_RISE },
@@ -141,7 +179,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									},
 								}),
 								q(63068, {	-- Settling Disputes
-									description = "Requires Renown 4.",
+									description = [[~L.REQUIRES_RENOWN_A512A_DESCRIPTION]],
 									sourceQuests = { 57899 },	-- More Work?
 									altQuests = { 59674 },	-- A Friendly Rivalry
 									provider = { "n", 160389 },	-- Koros

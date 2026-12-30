@@ -13,7 +13,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 				customCollect = "SL_COV_KYR",
 			},{
 				q(62692, {	-- A Calling in Bastion
-					description = "Will only be offered as the initial 'Calling' during the Covenant introduction.",
+					description = [[~L.WILL_ONLY_BE_OFFERED_AS_THE_INITIAL_CALLING_DESCRIPTION]],
 					sourceQuests = { 62698 },	-- A Call to Service
 					provider = { "n", 160470 },	-- Adjutant Nikos
 					coord = { 52.2, 47.0, BASTION },

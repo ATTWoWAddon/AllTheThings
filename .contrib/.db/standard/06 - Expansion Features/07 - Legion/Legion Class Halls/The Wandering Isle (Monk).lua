@@ -2,6 +2,44 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local CLICK_THIS_ONCE_PER_DAY_DESCRIPTION = createLocalizationString({
+	readable = "Click this once per day.",
+	constant = "CLICK_THIS_ONCE_PER_DAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click this once per day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每天点击一次。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_GET_THIS_QUEST_AFTER_TAKING_THE_DESCRIPTION = createLocalizationString({
+	readable = "You can get this quest after taking the flight to Tian Monastery during The Defense of...",
+	constant = "YOU_CAN_GET_THIS_QUEST_AFTER_TAKING_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can get this quest after taking the flight to Tian Monastery during |cffffff00The Defense of Tian Monastery|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cffffff00保卫天禅寺|r期间搭乘飞往天禅寺的飞行坐骑后，你可以获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 	n(CLASS_HALL, {
 		timeline = { ADDED_7_0_3 },
@@ -29,7 +67,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					n(ARTIFACTS, {
 						cl(MONK, BREWMASTER, {
 							gt(254, {	-- Brewhouse
-								description = "Click this once per day.",
+								description = CLICK_THIS_ONCE_PER_DAY_DESCRIPTION,
 								questID = 43974,
 								isDaily = true,
 								coord = { 55.0, 56.5, THE_WANDERING_ISLE },
@@ -441,7 +479,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							},
 						}),
 						q(41729, {	-- Slowing the Spread
-							description = "You can get this quest after taking the flight to Tian Monastery during |cffffff00The Defense of Tian Monastery|r.",
+							description = YOU_CAN_GET_THIS_QUEST_AFTER_TAKING_THE_DESCRIPTION,
 							sourceQuests = { 41905 },	-- Report from Tian Monastery
 							provider = { "n", 104745 },	-- Instructor Myang
 							coord = { 38.3, 25.8, THE_JADE_FOREST },

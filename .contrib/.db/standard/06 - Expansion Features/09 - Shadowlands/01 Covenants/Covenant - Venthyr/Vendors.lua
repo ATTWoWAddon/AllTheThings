@@ -2,6 +2,44 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_OBTAINABLE_FROM_THEOTAR_SOULBIND_DESCRIPTION = createLocalizationString({
+	readable = "Only Obtainable from Theotar Soulbind.",
+	constant = "ONLY_OBTAINABLE_FROM_THEOTAR_SOULBIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only Obtainable from Theotar Soulbind.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只能通过西奥塔的灵魂羁绊获得。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_RENOWN_5C770_DESCRIPTION = createLocalizationString({
+	readable = "Requires Renown 65",
+	constant = "REQUIRES_RENOWN_5C770_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Renown 65",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要名望等级65。",
+		-- TODO: tw = "",
+	},
+});
+
 local CHRONICLE_OF_LOST_MEMORIES = ChronicleOfLostMemories({cost = { { "c", GRATEFUL, 35 } }})	-- Chronicle of Lost Memories
 local MEMORY_OF_A_VITAL_SACRIFICE = i(183249, {	-- Memory of a Vital Sacrifice
 	cost = { { "c", ANIMA, 250 } },
@@ -11,7 +49,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 	n(VENTHYR, {
 		n(REWARDS, {
 			i(183699, {	-- Exquisite Ingredients
-				description = "Only Obtainable from Theotar Soulbind.",
+				description = ONLY_OBTAINABLE_FROM_THEOTAR_SOULBIND_DESCRIPTION,
 			}),
 		}),
 		n(VENDORS, {
@@ -980,7 +1018,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 					}),
 					i(245501, {	-- Venthyr Tome of Unforgiven Sins
 						-- minReputation = { },	-- renown 65
-						description = "Requires Renown 65",
+						description = REQUIRES_RENOWN_5C770_DESCRIPTION,
 						timeline = { ADDED_11_2_7 },
 						cost = { { "c", ANIMA, 1500 } },
 					}),

@@ -2,12 +2,50 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_CHROMIE_SCENARIO_SENDS_YOU_THROUGH_MULTIPLE_TIMEWAYS_DESCRIPTION = createLocalizationString({
+	readable = "The Chromie Scenario sends you through multiple timeways to defeat Chromie's attackers....",
+	constant = "THE_CHROMIE_SCENARIO_SENDS_YOU_THROUGH_MULTIPLE_TIMEWAYS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Chromie Scenario sends you through multiple timeways to defeat Chromie's attackers. As you gain reputation with Chromie by killing mobs in the scenario, you will unlock more powerful abilities for Chromie to help speed up your run. Unlike past solo scenarios like Withered Army Training, you do not need to worry about gearing up--your gear is scaled up to 1000 and your player level is increased as well to 112. You can also fly inside this scenario--unusual for instanced content.\n\nEach scenario attempt lasts 15 minutes and the ultimate goal is to defeat 8 timeways in one attempt. Progress can be speed up through obtaining items that grant extra time, buffs from Chromie, and items which auto-complete a timeway threat.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "克罗米场景战役会带你穿越多条时间线，击败袭击克罗米的敌人。你在场景战役中击杀怪物提升与克罗米的声望时，将解锁克罗米更强大的技能，帮助加快你的进度。与枯法者训练等过去的单人场景战役不同，你无需担心装备——你的装备会自动提升至1000，玩家等级也会提升至112。你还可以在该场景战役中飞行——这在副本类内容中并不寻常。\n\n每次场景战役尝试持续15分钟，最终目标是在一次尝试中击败8条时间线。你可以通过获取能提供额外时间的物品、来自克罗米的增益效果，以及自动完成一条时间线威胁的物品来加快进度。",
+		-- TODO: tw = "",
+	},
+});
+local USE_NIGHTMARE_CATCHER_TO_ENTER_THE_EMERALD_NIGHTMARE_DESCRIPTION = createLocalizationString({
+	readable = "Use 'Nightmare-Catcher' to enter The Emerald Nightmare and kill the Dream Tormentors ar...",
+	constant = "USE_NIGHTMARE_CATCHER_TO_ENTER_THE_EMERALD_NIGHTMARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use 'Nightmare-Catcher' to enter The Emerald Nightmare and kill the |cFFFFD700Dream Tormentors|r around each ancient.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用“梦魇捕手”进入翡翠梦魇，并击杀每棵古树周围的|cFFFFD700梦境折磨者|r。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures,
 	expansion(EXPANSION.LEGION, {
 		header(HEADERS.Map, 897, {	-- The Deaths of Chromie
 			timeline = { ADDED_7_2_5 },
 			lvl = 110,
-			description = "The Chromie Scenario sends you through multiple timeways to defeat Chromie's attackers. As you gain reputation with Chromie by killing mobs in the scenario, you will unlock more powerful abilities for Chromie to help speed up your run. Unlike past solo scenarios like Withered Army Training, you do not need to worry about gearing up--your gear is scaled up to 1000 and your player level is increased as well to 112. You can also fly inside this scenario--unusual for instanced content.\n\nEach scenario attempt lasts 15 minutes and the ultimate goal is to defeat 8 timeways in one attempt. Progress can be speed up through obtaining items that grant extra time, buffs from Chromie, and items which auto-complete a timeway threat.",
+			description = THE_CHROMIE_SCENARIO_SENDS_YOU_THROUGH_MULTIPLE_TIMEWAYS_DESCRIPTION,
 			icon = 236699,
 			cr = 27856,	-- Chromie
 			coord = { 60.0, 54.5, DRAGONBLIGHT },
@@ -161,7 +199,7 @@ root(ROOTS.ExpansionFeatures,
 				n(124765, {	-- Emerald Dragonshrine
 					n(QUESTS, {
 						q(47643, {	-- The Ancients' Wisdom
-							description = "Use 'Nightmare-Catcher' to enter The Emerald Nightmare and kill the |cFFFFD700Dream Tormentors|r around each ancient.",
+							description = USE_NIGHTMARE_CATCHER_TO_ENTER_THE_EMERALD_NIGHTMARE_DESCRIPTION,
 							cost = { { "i", 151166, 3 } },	-- 3x Nightmare-Catcher
 						}),
 						q(47559, {	-- Gleaming Chronoshard

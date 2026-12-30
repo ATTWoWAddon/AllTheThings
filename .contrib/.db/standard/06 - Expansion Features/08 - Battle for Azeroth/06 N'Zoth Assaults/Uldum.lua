@@ -2,6 +2,620 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_RARE_WILL_ONLY_SPAWN_WHEN_THE_EVENT_DESCRIPTION = createLocalizationString({
+	readable = "This rare will only spawn when the event is up",
+	constant = "THIS_RARE_WILL_ONLY_SPAWN_WHEN_THE_EVENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This rare will only spawn when the event is up",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该稀有生物仅在事件进行时刷新",
+		-- TODO: tw = "",
+	},
+});
+local PATROLS_THE_DESERT_AROUND_NEFERSET_DESCRIPTION = createLocalizationString({
+	readable = "Patrols the desert around Neferset.",
+	constant = "PATROLS_THE_DESERT_AROUND_NEFERSET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Patrols the desert around |cFFFFD700Neferset|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFD700奈斐赛特|r周围的沙漠中巡逻。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_SPAWN_ANYWHERE_IN_THE_AKHENET_FIELDS_SHARES_DESCRIPTION = createLocalizationString({
+	readable = "Can spawn anywhere in the Akhenet Fields. Shares a spawn with Foul Observer.",
+	constant = "CAN_SPAWN_ANYWHERE_IN_THE_AKHENET_FIELDS_SHARES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can spawn anywhere in the Akhenet Fields. Shares a spawn with Foul Observer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在阿肯尼特原野的任何地方刷新。与污秽观察者共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local TO_ACTIVATE_YOU_MUST_FEED_IT_THE_SURROUNDING_DESCRIPTION = createLocalizationString({
+	readable = "To activate, you must feed it the surrounding oozelings by dragging them on top of it.",
+	constant = "TO_ACTIVATE_YOU_MUST_FEED_IT_THE_SURROUNDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To activate, you must feed it the surrounding oozelings by dragging them on top of it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要激活它，你必须把周围的软泥怪拖到它身上喂给它。",
+		-- TODO: tw = "",
+	},
+});
+local ROAMS_AROUND_THE_SOUTHERN_HALF_OF_ULDUM_DESCRIPTION = createLocalizationString({
+	readable = "Roams around the southern half of Uldum.",
+	constant = "ROAMS_AROUND_THE_SOUTHERN_HALF_OF_ULDUM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Roams around the southern half of Uldum.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在奥丹姆南半部游荡。",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_WATERS_SURROUNDING_THE_MAIN_HUB_DESCRIPTION = createLocalizationString({
+	readable = "In the waters surrounding the main hub.",
+	constant = "IN_THE_WATERS_SURROUNDING_THE_MAIN_HUB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the waters surrounding the main hub.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于主据点周围的水域。",
+		-- TODO: tw = "",
+	},
+});
+local UP_IN_THE_AIR_ON_THE_PLATFORM_DESCRIPTION = createLocalizationString({
+	readable = "Up in the air on the platform.",
+	constant = "UP_IN_THE_AIR_ON_THE_PLATFORM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Up in the air on the platform.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在高空的平台上。",
+		-- TODO: tw = "",
+	},
+});
+local HE_IS_IN_STEALTH_DESCRIPTION = createLocalizationString({
+	readable = "He is in stealth.",
+	constant = "HE_IS_IN_STEALTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "He is in stealth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "他处于潜行状态。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PORTAL_NEEDS_TO_BE_CLICKED_MULTIPLE_TIMES_DESCRIPTION = createLocalizationString({
+	readable = "The portal needs to be clicked multiple times in order for the rares to spawn. You can...",
+	constant = "THE_PORTAL_NEEDS_TO_BE_CLICKED_MULTIPLE_TIMES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The portal needs to be clicked multiple times in order for the rares to spawn. You can only click the portal once per day, so work together with others to get the spawn. Three rares will spawn at a time and any of the rares can spawn in any of the locations.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要多次点击传送门才能让稀有生物刷新。你每天只能点击传送门一次，所以要和其他人合作才能刷新。每次会刷新三只稀有生物，任何一只稀有生物都可能出现在任何位置。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FASTEST_WAY_IS_TO_FARM_THEM_INSIDE_DESCRIPTION = createLocalizationString({
+	readable = "The fastest way is to farm them inside Lesser Vision.",
+	constant = "THE_FASTEST_WAY_IS_TO_FARM_THEM_INSIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The fastest way is to farm them inside Lesser Vision.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "最快的方法是在次级幻象中刷它们。",
+		-- TODO: tw = "",
+	},
+});
+local FLIES_AROUND_THE_TOP_OF_THE_HALLS_OF_DESCRIPTION = createLocalizationString({
+	readable = "Flies around the top of the Halls of Origination.",
+	constant = "FLIES_AROUND_THE_TOP_OF_THE_HALLS_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Flies around the top of the |cFFFFD700Halls of Origination|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在|cFFFFD700起源大厅|r顶部盘旋。",
+		-- TODO: tw = "",
+	},
+});
+local CRUSH_ALL_THE_LITTLE_SCORPIONS_BY_WALKING_OVER_DESCRIPTION = createLocalizationString({
+	readable = "Crush all the little scorpions by walking over them to spawn this mob.",
+	constant = "CRUSH_ALL_THE_LITTLE_SCORPIONS_BY_WALKING_OVER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Crush all the little scorpions by walking over them to spawn this mob.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "踩死所有小蝎子即可刷新此怪物。",
+		-- TODO: tw = "",
+	},
+});
+local IN_THE_UNDERWATER_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "In the underwater cave.",
+	constant = "IN_THE_UNDERWATER_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In the underwater cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在水下洞穴中。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_PLAYERS_WITH_SUNTOUCHED_AMULET_TO_CHANNEL_THE_DESCRIPTION = createLocalizationString({
+	readable = "Requires 3 players with Suntouched Amulet to channel the pillars at the same time to su...",
+	constant = "REQUIRES_PLAYERS_WITH_SUNTOUCHED_AMULET_TO_CHANNEL_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 3 players with |cFFFFD700Suntouched Amulet|r to channel the pillars at the same time to summon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要3名拥有|cFFFFD700日触护符|r的玩家同时引导柱子才能召唤。",
+		-- TODO: tw = "",
+	},
+});
+local HE_IS_INSIDE_THE_CHAMBER_OF_THE_SUN_DESCRIPTION = createLocalizationString({
+	readable = "He is inside the Chamber of the Sun.",
+	constant = "HE_IS_INSIDE_THE_CHAMBER_OF_THE_SUN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "He is inside the Chamber of the Sun.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "他在太阳大厅内。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_WASTEWANDER_HOST_COORDINATES_ARE_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Wastewander Host. Coordinates are approximate areas where the rare...",
+	constant = "SHARES_A_SPAWN_WITH_WASTEWANDER_HOST_COORDINATES_ARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Wastewander Host. Coordinates are approximate areas where the rare may be found, but spawn camping will be less reliable than farming.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与废土旅团大军共享刷新。坐标是稀有生物可能出现的近似区域，但蹲守刷新不如刷怪可靠。",
+		-- TODO: tw = "",
+	},
+});
+local HE_IS_UNDERGROUND_DESCRIPTION = createLocalizationString({
+	readable = "He is underground.",
+	constant = "HE_IS_UNDERGROUND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "He is underground.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "他在地下。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_IN_RUINS_OF_AMMON_DESCRIPTION = createLocalizationString({
+	readable = "Spawns in Ruins of Ammon.",
+	constant = "SPAWNS_IN_RUINS_OF_AMMON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns in Ruins of Ammon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷新在阿蒙废墟。",
+		-- TODO: tw = "",
+	},
+});
+local SINCE_THIS_VERSION_OF_YASMIN_IS_PART_OF_DESCRIPTION = createLocalizationString({
+	readable = "Since this version of Yasmin is part of a faction, you can buy the sands of time item f...",
+	constant = "SINCE_THIS_VERSION_OF_YASMIN_IS_PART_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Since this version of Yasmin is part of a faction, you can buy the sands of time item from her with a discount at higher reputation levels!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由于这个版本的亚丝敏属于某个阵营，在声望较高时你可以以折扣价从她那里购买时间之沙物品！",
+		-- TODO: tw = "",
+	},
+});
+local CAN_APPEAR_DURING_MOGU_INVASIONS_IN_THE_VALE_DESCRIPTION = createLocalizationString({
+	readable = "Can appear during Mogu invasions in the Vale of Eternal Blossoms.",
+	constant = "CAN_APPEAR_DURING_MOGU_INVASIONS_IN_THE_VALE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can appear during Mogu invasions in the Vale of Eternal Blossoms.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可能出现在锦绣谷的魔古入侵期间。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_APPEAR_DURING_MANTID_INVASIONS_IN_THE_VALE_DESCRIPTION = createLocalizationString({
+	readable = "Can appear during Mantid invasions in the Vale of Eternal Blossoms.",
+	constant = "CAN_APPEAR_DURING_MANTID_INVASIONS_IN_THE_VALE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can appear during Mantid invasions in the Vale of Eternal Blossoms.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可能出现在锦绣谷的螳螂妖入侵期间。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_APPEAR_DURING_AMATHET_INVASIONS_IN_ULDUM_DESCRIPTION = createLocalizationString({
+	readable = "Can appear during Amathet invasions in Uldum.",
+	constant = "CAN_APPEAR_DURING_AMATHET_INVASIONS_IN_ULDUM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can appear during Amathet invasions in Uldum.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可能出现在奥丹姆的阿玛赛特入侵期间。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_APPEAR_DURING_AQIR_INVASIONS_IN_ULDUM_DESCRIPTION = createLocalizationString({
+	readable = "Can appear during Aqir invasions in Uldum.",
+	constant = "CAN_APPEAR_DURING_AQIR_INVASIONS_IN_ULDUM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can appear during Aqir invasions in Uldum.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可能出现在奥丹姆的亚基入侵期间。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_REACH_WITH_THE_EGGS_PROGRESS_BAR_DESCRIPTION = createLocalizationString({
+	readable = "Must reach 5000/5000 with the egg's progress bar.",
+	constant = "MUST_REACH_WITH_THE_EGGS_PROGRESS_BAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must reach 5000/5000 with the egg's progress bar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须将蛋的进度条充满至5000/5000。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_REACH_WITH_THE_LARVAS_PROGRESS_BAR_DESCRIPTION = createLocalizationString({
+	readable = "Must reach 5000/5000 with the larva's progress bar.",
+	constant = "MUST_REACH_WITH_THE_LARVAS_PROGRESS_BAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must reach 5000/5000 with the larva's progress bar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须将幼虫的进度条充满至5000/5000。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_REACH_WITH_THE_HATCHLINGS_PROGRESS_BAR_DESCRIPTION = createLocalizationString({
+	readable = "Must reach 5000/5000 with the hatchling's progress bar.",
+	constant = "MUST_REACH_WITH_THE_HATCHLINGS_PROGRESS_BAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must reach 5000/5000 with the hatchling's progress bar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须将幼体的进度条充满至5000/5000。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_UPON_ENTERING_THE_SEAT_OF_RAMKAHEN_DESCRIPTION = createLocalizationString({
+	readable = "Granted upon entering the Seat of Ramkahen.",
+	constant = "GRANTED_UPON_ENTERING_THE_SEAT_OF_RAMKAHEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted upon entering the Seat of Ramkahen.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入拉姆卡亨王座时获得。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_AQIR_HIVE_WORKER_AND_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Aqir Hive Worker and Aqir Reaper. Coordinates are approximate areas...",
+	constant = "SHARES_A_SPAWN_WITH_AQIR_HIVE_WORKER_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Aqir Hive Worker and Aqir Reaper. Coordinates are approximate areas where the rare may be found, but spawn camping will be less reliable than farming.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与亚基巢穴工蜂和亚基收割者共享刷新。坐标是稀有生物可能出现的近似区域，但蹲守刷新不如刷怪可靠。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_AQIR_GOLIATH_COORDINATES_ARE_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Aqir Goliath. Coordinates are approximate areas where the rare may...",
+	constant = "SHARES_A_SPAWN_WITH_AQIR_GOLIATH_COORDINATES_ARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Aqir Goliath. Coordinates are approximate areas where the rare may be found, but spawn camping will be less reliable than farming.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与亚基戈利亚共享刷新。坐标是稀有生物可能出现的近似区域，但蹲守刷新不如刷怪可靠。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_AQIR_VOIDCASTER_COORDINATES_ARE_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Aqir Voidcaster. Coordinates are approximate areas where the rare m...",
+	constant = "SHARES_A_SPAWN_WITH_AQIR_VOIDCASTER_COORDINATES_ARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Aqir Voidcaster. Coordinates are approximate areas where the rare may be found, but spawn camping will be less reliable than farming.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与亚基虚空施法者共享刷新。坐标是稀有生物可能出现的近似区域，但蹲守刷新不如刷怪可靠。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_OBELISK_TO_SEE_ULDUM_SUCCUMB_TO_DESCRIPTION = createLocalizationString({
+	readable = "Use the obelisk to see Uldum succumb to N'Zoth's corruption.",
+	constant = "USE_THE_OBELISK_TO_SEE_ULDUM_SUCCUMB_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the obelisk to see Uldum succumb to N'Zoth's corruption.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用方尖碑目睹奥丹姆陷入恩佐斯的腐化。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_NOT_DROP_UNTIL_YOU_FINISH_DESCRIPTION = createLocalizationString({
+	readable = "This item will not drop until you finish the intro quests up to 'Descending Into Madness'.",
+	constant = "THIS_ITEM_WILL_NOT_DROP_UNTIL_YOU_FINISH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will not drop until you finish the intro quests up to 'Descending Into Madness'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在你完成直至“坠入疯狂”的前置任务线之前，该物品不会掉落。",
+		-- TODO: tw = "",
+	},
+});
+local FIND_THE_GERSAHL_GREENS_AT_THE_EDGE_OF_DESCRIPTION = createLocalizationString({
+	readable = "Find the Gersahl Greens at the edge of the main river in Uldum, then complete this ques...",
+	constant = "FIND_THE_GERSAHL_GREENS_AT_THE_EDGE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Find the |cFFFFD700Gersahl Greens|r at the edge of the main river in Uldum, then complete this quest 7 times for the mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在奥丹姆主要河流边缘找到|cFFFFD700格萨赫尔·格林斯|r，然后完成该任务7次以获得坐骑。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_LOCATED_ALONG_THE_RIVER_BANKS_IN_DESCRIPTION = createLocalizationString({
+	readable = "Can be located along the river banks in present / N'Zoth assault timeline.",
+	constant = "CAN_BE_LOCATED_ALONG_THE_RIVER_BANKS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be located along the river banks in present / N'Zoth assault timeline.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在当前时间线或恩佐斯突袭时间线的河岸边找到。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 	m(NZOTH_ASSAULT_ULDUM, {	-- Uldum (under assault)
 		icon = 3196264,
@@ -274,7 +888,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							coord = { 66.8, 74.3, NZOTH_ASSAULT_ULDUM },
 						}),
 						n(157593, {	-- Amalgamation of Flesh
-							description = "This rare will only spawn when the event is up",
+							description = THIS_RARE_WILL_ONLY_SPAWN_WHEN_THE_EVENT_DESCRIPTION,
 							questID = 57429,
 							coord = { 59.8, 72.4, NZOTH_ASSAULT_ULDUM },
 							groups = {
@@ -287,7 +901,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 						n(158491, {	-- Falconer Amenophis
 							questID = 57662,
-							description = "Patrols the desert around |cFFFFD700Neferset|r.",
+							description = PATROLS_THE_DESERT_AROUND_NEFERSET_DESCRIPTION,
 							coords = {
 								{ 53.2, 70.8, NZOTH_ASSAULT_ULDUM },
 								{ 54.2, 69.2, NZOTH_ASSAULT_ULDUM },
@@ -303,7 +917,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 						}),
 						n(158633, {	-- Gaze of N'Zoth
-							description = "Can spawn anywhere in the Akhenet Fields. Shares a spawn with Foul Observer.",
+							description = CAN_SPAWN_ANYWHERE_IN_THE_AKHENET_FIELDS_SHARES_DESCRIPTION,
 							questID = 57680,
 							coord = { 55.0, 53.0, NZOTH_ASSAULT_ULDUM },
 							groups = {
@@ -328,7 +942,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						n(160623, {	-- Hungering Miasma (might be 160631 or maybe it's different one)
 							questID = 58206,
 							coord = { 60.0, 39.0, NZOTH_ASSAULT_ULDUM },
-							description = "To activate, you must feed it the surrounding oozelings by dragging them on top of it.",
+							description = TO_ACTIVATE_YOU_MUST_FEED_IT_THE_SURROUNDING_DESCRIPTION,
 						}),
 						n(156655, {	-- Korzaran the Slaughterer
 							questID = 57433,
@@ -336,10 +950,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 						n(156299, {	-- R'khuzj the Unfathomable
 							questID = 57430,
-							description = "Roams around the southern half of Uldum.",	-- TODO:  his path is HUGE. do we want to add coords?
+							description = ROAMS_AROUND_THE_SOUTHERN_HALF_OF_ULDUM_DESCRIPTION,	-- TODO:  his path is HUGE. do we want to add coords?
 						}),
 						n(161033, {	-- Shadowmaw
-							description = "In the waters surrounding the main hub.",
+							description = IN_THE_WATERS_SURROUNDING_THE_MAIN_HUB_DESCRIPTION,
 							questID = 58333,
 							coord = { 56.4, 40.6, NZOTH_ASSAULT_ULDUM },
 						}),
@@ -352,7 +966,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							coord = { 61.3, 74.9, NZOTH_ASSAULT_ULDUM },
 						}),
 						n(158636, {	-- The Grand Executor
-							description = "Up in the air on the platform.",
+							description = UP_IN_THE_AIR_ON_THE_PLATFORM_DESCRIPTION,
 							questID = 57688,
 							coord = { 49.3, 82.3, NZOTH_ASSAULT_ULDUM },
 							groups = {
@@ -360,12 +974,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 						}),
 						n(158595, {	-- Thoughtstealer Vos
-							description = "He is in stealth.",
+							description = HE_IS_IN_STEALTH_DESCRIPTION,
 							questID = 57673,
 							coord = { 59.4, 49.8, NZOTH_ASSAULT_ULDUM },
 						}),
 						q(57359, {	-- Summoning Ritual
-							description = "The portal needs to be clicked multiple times in order for the rares to spawn. You can only click the portal once per day, so work together with others to get the spawn. Three rares will spawn at a time and any of the rares can spawn in any of the locations.",
+							description = THE_PORTAL_NEEDS_TO_BE_CLICKED_MULTIPLE_TIMES_DESCRIPTION,
 							altQuests = { 57620, 57621 },	-- Summoning Ritual
 							coords = {
 								{ 55.2, 79.4, NZOTH_ASSAULT_ULDUM },
@@ -559,7 +1173,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					})),
 					n(ZONE_DROPS, {
 						i(170553, {	-- Void Focus Splinter
-							description = "The fastest way is to farm them inside Lesser Vision.",
+							description = THE_FASTEST_WAY_IS_TO_FARM_THEM_INSIDE_DESCRIPTION,
 						}),
 						-- #IF BEFORE TWW
 						i(174768, {	-- Cursed Relic
@@ -911,7 +1525,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 						n(151883, {	-- Anaua
 							questID = 55468,
-							description = "Flies around the top of the |cFFFFD700Halls of Origination|r.",
+							description = FLIES_AROUND_THE_TOP_OF_THE_HALLS_OF_DESCRIPTION,
 							coords = {
 								{ 71.2, 54.0, NZOTH_ASSAULT_ULDUM },
 								{ 68.7, 54.0, NZOTH_ASSAULT_ULDUM },
@@ -922,7 +1536,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						n(152757, {	-- Atekhramun
 							questID = 55710,
 							coord = { 64.0, 51.0, NZOTH_ASSAULT_ULDUM },
-							description = "Crush all the little scorpions by walking over them to spawn this mob.",
+							description = CRUSH_ALL_THE_LITTLE_SCORPIONS_BY_WALKING_OVER_DESCRIPTION,
 						}),
 						n(157167, {	-- Champion Sen-mat
 							questID = 57280,
@@ -974,7 +1588,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						n(162352, {	-- Spirit of Dark Ritualist Zakahn
 							questID = 58716,
 							coord = { 49.98, 40.11, NZOTH_ASSAULT_ULDUM },
-							description = "In the underwater cave."
+							description = IN_THE_UNDERWATER_CAVE_DESCRIPTION
 						}),
 						n(151878, {	-- Sun King Nahkotep
 							questID = 58613,
@@ -1006,7 +1620,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						n(152788, {	-- Uat-ka the Sun's Wrath
 							questID = 55716,
 							coord = { 67.5, 63.8, NZOTH_ASSAULT_ULDUM },
-							description = "Requires 3 players with |cFFFFD700Suntouched Amulet|r to channel the pillars at the same time to summon.",
+							description = REQUIRES_PLAYERS_WITH_SUNTOUCHED_AMULET_TO_CHANNEL_THE_DESCRIPTION,
 							groups = {
 								i(174875),	-- Obelisk of the Sun
 							},
@@ -1595,7 +2209,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						n(162171, {	-- Captain Dunewalker
 							questID = 58699,
 							coord = { 45.61, 57.79, NZOTH_ASSAULT_ULDUM },
-							description = "He is inside the Chamber of the Sun.",
+							description = HE_IS_INSIDE_THE_CHAMBER_OF_THE_SUN_DESCRIPTION,
 						}),
 						n(162147, {	-- Corpse Eater
 							questID = 58696,
@@ -1614,7 +2228,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 						}),
 						n(155531, {	-- Infested Wastewander Captain
-							description = "Shares a spawn with Wastewander Host. Coordinates are approximate areas where the rare may be found, but spawn camping will be less reliable than farming.",
+							description = SHARES_A_SPAWN_WITH_WASTEWANDER_HOST_COORDINATES_ARE_DESCRIPTION,
 							questID = 56823,
 							coords = {
 								{ 17.6, 60.2, NZOTH_ASSAULT_ULDUM },
@@ -1622,7 +2236,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 						}),
 						n(154604, {	-- Lord Aj'qirai
-							description = "He is underground.",
+							description = HE_IS_UNDERGROUND_DESCRIPTION,
 							questID = 56340,
 							coord = { 34.67, 18.90, NZOTH_ASSAULT_ULDUM },
 							groups = {
@@ -1631,7 +2245,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 						n(156078, {	-- Magus Rehleth
 							questID = 56952,
-							description = "Spawns in Ruins of Ammon.",
+							description = SPAWNS_IN_RUINS_OF_AMMON_DESCRIPTION,
 							coord = { 31.31, 66.01, NZOTH_ASSAULT_ULDUM },
 						}),
 						n(162142, {	-- Qho
@@ -1804,7 +2418,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			n(VENDORS, {
 				n(163252, {	-- Yasmin <Innkeeper>
 					coord = { 26.6, 7.2, ULDUM },
-					description = "Since this version of Yasmin is part of a faction, you can buy the sands of time item from her with a discount at higher reputation levels!",
+					description = SINCE_THIS_VERSION_OF_YASMIN_IS_PART_OF_DESCRIPTION,
 					groups = {
 						i(65893, {	-- Sands of Time
 							cost = 30000000,	-- 3000g
@@ -1862,7 +2476,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(58809, {	-- A Shocking Technique
-						description = "Can appear during Mogu invasions in the Vale of Eternal Blossoms.",
+						description = CAN_APPEAR_DURING_MOGU_INVASIONS_IN_THE_VALE_DESCRIPTION,
 						sourceQuest = 58804,	-- Void Incubation
 						altQuests = {
 							58808,	-- Encased in Amber
@@ -1883,7 +2497,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(58808, {	-- Encased in Amber (Mantid assault)
-						description = "Can appear during Mantid invasions in the Vale of Eternal Blossoms.",
+						description = CAN_APPEAR_DURING_MANTID_INVASIONS_IN_THE_VALE_DESCRIPTION,
 						sourceQuest = 58804,	-- Void Incubation
 						altQuests = {
 							58809,	-- A Shocking Technique
@@ -1896,7 +2510,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						qi = 175002,	-- Amber Incubator (QI!)
 					}),
 					q(58806, {	-- Warmth of the Sun (Amathet assault)
-						description = "Can appear during Amathet invasions in Uldum.",
+						description = CAN_APPEAR_DURING_AMATHET_INVASIONS_IN_ULDUM_DESCRIPTION,
 						sourceQuest = 58804,	-- Void Incubation
 						altQuests = {
 							58809,	-- A Shocking Technique
@@ -1917,7 +2531,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(58807, {	-- Wrapping Up (Aqir assault)
-						description = "Can appear during Aqir invasions in Uldum.",
+						description = CAN_APPEAR_DURING_AQIR_INVASIONS_IN_ULDUM_DESCRIPTION,
 						sourceQuest = 58804,	-- Void Incubation
 						altQuests = {
 							58809,	-- A Shocking Technique
@@ -1959,7 +2573,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(58810, {	-- Coming Out of His Shell
-						description = "Must reach 5000/5000 with the egg's progress bar.",
+						description = MUST_REACH_WITH_THE_EGGS_PROGRESS_BAR_DESCRIPTION,
 						sourceQuest = 58805,	-- Continued Incubation
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
@@ -2009,7 +2623,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(58826, {	-- A Bloody Treat
-						description = "Can appear during Mogu invasions in the Vale of Eternal Blossoms.",
+						description = CAN_APPEAR_DURING_MOGU_INVASIONS_IN_THE_VALE_DESCRIPTION,
 						sourceQuest = 58813,	-- Fetid Filets
 						altQuests = {
 							58817,	-- Action Figures
@@ -2035,7 +2649,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(58817, {	-- Action Figures
-						description = "Can appear during Amathet invasions in Uldum.",
+						description = CAN_APPEAR_DURING_AMATHET_INVASIONS_IN_ULDUM_DESCRIPTION,
 						sourceQuest = 58813,	-- Fetid Filets
 						altQuests = {
 							58826,	-- A Bloody Treat
@@ -2052,7 +2666,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(58818, {	-- Bug Buddies
-						description = "Can appear during Aqir invasions in Uldum.",
+						description = CAN_APPEAR_DURING_AQIR_INVASIONS_IN_ULDUM_DESCRIPTION,
 						sourceQuest = 58813,	-- Fetid Filets
 						altQuests = {
 							58826,	-- A Bloody Treat
@@ -2069,7 +2683,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(58825, {	-- Super Jelly
-						description = "Can appear during Mantid invasions in the Vale of Eternal Blossoms.",
+						description = CAN_APPEAR_DURING_MANTID_INVASIONS_IN_THE_VALE_DESCRIPTION,
 						sourceQuest = 58813,	-- Fetid Filets
 						altQuests = {
 							58826,	-- A Bloody Treat
@@ -2104,7 +2718,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					q(58829, {	-- They Grow So Fast
-						description = "Must reach 5000/5000 with the larva's progress bar.",
+						description = MUST_REACH_WITH_THE_LARVAS_PROGRESS_BAR_DESCRIPTION,
 						sourceQuest = 58813,	-- Fetid Filets
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
@@ -2123,7 +2737,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						qi = 175055,	-- H'partho's Whistle (QI!)
 					}),
 					q(58860, {	-- Big Bad Beetle
-						description = "Can appear during Aqir invasions in Uldum.",
+						description = CAN_APPEAR_DURING_AQIR_INVASIONS_IN_ULDUM_DESCRIPTION,
 						sourceQuest = 58830,	-- Aqir Instincts
 						altQuests = {
 							58861,	-- The Mantids' Mettle
@@ -2135,7 +2749,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						DisablePartySync = true,
 					}),
 					q(58862, {	-- The Littlest Defender
-						description = "Can appear during Mogu invasions in the Vale of Eternal Blossoms.",
+						description = CAN_APPEAR_DURING_MOGU_INVASIONS_IN_THE_VALE_DESCRIPTION,
 						sourceQuest = 58830,	-- Aqir Instincts
 						altQuests = {
 							58860,	-- Big Bad Beetle
@@ -2147,7 +2761,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						DisablePartySync = true,
 					}),
 					q(58861, {	-- The Mantids' Mettle
-						description = "Can appear during Mantid invasions in the Vale of Eternal Blossoms.",
+						description = CAN_APPEAR_DURING_MANTID_INVASIONS_IN_THE_VALE_DESCRIPTION,
 						sourceQuest = 58830,	-- Aqir Instincts
 						altQuests = {
 							58860,	-- Big Bad Beetle
@@ -2159,7 +2773,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						DisablePartySync = true,
 					}),
 					q(58859, {	-- Someone His Own Size
-						description = "Can appear during Amathet invasions in Uldum.",
+						description = CAN_APPEAR_DURING_AMATHET_INVASIONS_IN_ULDUM_DESCRIPTION,
 						sourceQuest = 58830,	-- Aqir Instincts
 						altQuests = {
 							58860,	-- Big Bad Beetle
@@ -2178,7 +2792,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						qi = 175055,	-- H'partho's Whistle (QI!)
 					}),
 					q(58863, {	-- A Custom Order
-						description = "Must reach 5000/5000 with the hatchling's progress bar.",
+						description = MUST_REACH_WITH_THE_HATCHLINGS_PROGRESS_BAR_DESCRIPTION,
 						sourceQuest = 58830,	-- Aqir Instincts
 						provider = { "n", 161738 },	-- H'partho Ardoros
 						coord = { 55.6, 35.3, NZOTH_ASSAULT_ULDUM },
@@ -2207,7 +2821,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						groups = { i(174771) },	-- Shadowbarb Drone (MOUNT!)
 					}),
 					q(56377, {	-- Forging Onward
-						description = "Granted upon entering the Seat of Ramkahen.",
+						description = GRANTED_UPON_ENTERING_THE_SEAT_OF_RAMKAHEN_DESCRIPTION,
 						sourceQuest = 56376,	-- Surfacing Threats
 						coord = { 54.9, 33.1, NZOTH_ASSAULT_ULDUM },
 						lvl = 120,
@@ -2287,7 +2901,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						coord = { 32.4, 64.6, NZOTH_ASSAULT_ULDUM },
 					}),
 					n(154578, {	-- Aqir Flayer
-						description = "Shares a spawn with Aqir Hive Worker and Aqir Reaper. Coordinates are approximate areas where the rare may be found, but spawn camping will be less reliable than farming.",
+						description = SHARES_A_SPAWN_WITH_AQIR_HIVE_WORKER_AND_DESCRIPTION,
 						questID = 58612,
 						coords = {
 							{ 30.6, 14.8, NZOTH_ASSAULT_ULDUM },
@@ -2304,7 +2918,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					n(154576, {	-- Aqir Titanus
-						description = "Shares a spawn with Aqir Goliath. Coordinates are approximate areas where the rare may be found, but spawn camping will be less reliable than farming.",
+						description = SHARES_A_SPAWN_WITH_AQIR_GOLIATH_COORDINATES_ARE_DESCRIPTION,
 						questID = 58614,
 						coords = {
 							{ 34.6, 18.4, NZOTH_ASSAULT_ULDUM },
@@ -2324,7 +2938,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					n(162172, {	-- Aqir Warcaster
-						description = "Shares a spawn with Aqir Voidcaster. Coordinates are approximate areas where the rare may be found, but spawn camping will be less reliable than farming.",
+						description = SHARES_A_SPAWN_WITH_AQIR_VOIDCASTER_COORDINATES_ARE_DESCRIPTION,
 						questID = 58694,
 						coords = {
 							{ 37.2, 14.8, NZOTH_ASSAULT_ULDUM },
@@ -2409,7 +3023,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 					}),
 				}),
 				n(VISIONS_OF_NZOTH,	{
-					description = "Use the obelisk to see Uldum succumb to N'Zoth's corruption.",
+					description = USE_THE_OBELISK_TO_SEE_ULDUM_SUCCUMB_TO_DESCRIPTION,
 					groups = {
 						n(ZONE_DROPS, {
 							i(174837),	-- Decaying Fusion Core (14 day timer on this. use it at 78/65 during Amathet assault to get fast percentage)
@@ -2434,7 +3048,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 								}),
 							}),
 							TempForceMisc(i(174491, {	-- Tome of Unspeakable Delicacies
-								description = "This item will not drop until you finish the intro quests up to 'Descending Into Madness'.",
+								description = THIS_ITEM_WILL_NOT_DROP_UNTIL_YOU_FINISH_DESCRIPTION,
 								groups = sharedData({
 									requireSkill = COOKING,
 								}, {
@@ -2469,7 +3083,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			n(SPECIAL, {
 				header(HEADERS.Item, 174859, {	-- Springfur Alpaca (MOUNT!)
 					q(58879, {	-- Alpaca It Up
-						description = "Find the |cFFFFD700Gersahl Greens|r at the edge of the main river in Uldum, then complete this quest 7 times for the mount.",
+						description = FIND_THE_GERSAHL_GREENS_AT_THE_EDGE_OF_DESCRIPTION,
 						provider = { "n", 162765 },	-- Friendly Alpaca
 						coords = {
 							{ 15.0, 62.0, NZOTH_ASSAULT_ULDUM },
@@ -2497,7 +3111,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					o(341808, {	-- Gersahl Shrub
-						description = "Can be located along the river banks in present / N'Zoth assault timeline.",
+						description = CAN_BE_LOCATED_ALONG_THE_RIVER_BANKS_IN_DESCRIPTION,
 						groups = { i(174858) },	-- Gersahl Greens
 					}),
 				}),

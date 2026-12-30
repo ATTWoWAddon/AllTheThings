@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local PRESSING_CTRL_LEFT_CLICK_WILL_ALLOW_YOU_TO_DESCRIPTION = createLocalizationString({
+	readable = "Pressing CTRL + Left Click will allow you to preview the appropriate skin and tint.",
+	constant = "PRESSING_CTRL_LEFT_CLICK_WILL_ALLOW_YOU_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "\nPressing |cFFFFD700CTRL + Left Click|r will allow you to preview the appropriate skin and tint.\n\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "按住|cFFFFD700CTRL + 左键|r即可预览对应的外观与配色。",
+		-- TODO: tw = "",
+	},
+});
+
 local MageTowerFilter
 -- #if BEFORE BFA
 MageTowerFilter = {u = 41};
@@ -198,7 +218,7 @@ end
 root(ROOTS.ExpansionFeatures,
 	expansion(EXPANSION.LEGION, {
 		n(ARTIFACTS, {
-			description = "\nPressing |cFFFFD700CTRL + Left Click|r will allow you to preview the appropriate skin and tint.\n\n",
+			description = PRESSING_CTRL_LEFT_CLICK_WILL_ALLOW_YOU_TO_DESCRIPTION,
 			ItemAppearanceModifierID = 9,
 			timeline = { ADDED_7_0_3 },
 			groups = {

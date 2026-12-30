@@ -2,10 +2,30 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local COMPLETE_LEGION_INVASION_WORLD_QUESTS_THEN_COMPLETE_THE_DESCRIPTION = createLocalizationString({
+	readable = "Complete 4 Legion Invasion World Quests, then complete the Scenario in the respective zone",
+	constant = "COMPLETE_LEGION_INVASION_WORLD_QUESTS_THEN_COMPLETE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Complete 4 Legion Invasion World Quests, then complete the Scenario in the respective zone",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成4个军团入侵世界任务，然后完成对应区域的场景战役。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures,
 	expansion(EXPANSION.LEGION, {
 		n(LEGION_INVASIONS, {
-			description = "Complete 4 Legion Invasion World Quests, then complete the Scenario in the respective zone",
+			description = COMPLETE_LEGION_INVASION_WORLD_QUESTS_THEN_COMPLETE_THE_DESCRIPTION,
 			maps = {
 				VALSHARAH,
 				HIGHMOUNTAIN,

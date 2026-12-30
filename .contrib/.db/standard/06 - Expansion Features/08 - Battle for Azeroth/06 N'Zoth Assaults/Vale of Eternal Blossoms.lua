@@ -2,6 +2,152 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local SPAWNS_ON_A_PLATFORM_HIGH_UP_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Spawns on a platform high up in the air.",
+	constant = "SPAWNS_ON_A_PLATFORM_HIGH_UP_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns on a platform high up in the air.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷新在高空的平台上。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FASTEST_WAY_IS_TO_FARM_THEM_INSIDE_FDD37_DESCRIPTION = createLocalizationString({
+	readable = "The fastest way is to farm them inside Lesser Vision. To unlock these and the related r...",
+	constant = "THE_FASTEST_WAY_IS_TO_FARM_THEM_INSIDE_FDD37_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The fastest way is to farm them inside Lesser Vision. To unlock these and the related recipes, you need to complete the Descending Into Madness quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "最快的方法是在次级幻象中刷它们。要解锁这些内容和相关配方，你需要完成“坠入疯狂”任务。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_A_ZAN_TIEN_LASSO_TO_WRANGLE_DESCRIPTION = createLocalizationString({
+	readable = "Requires a Zan-Tien Lasso to wrangle!",
+	constant = "REQUIRES_A_ZAN_TIEN_LASSO_TO_WRANGLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires a Zan-Tien Lasso to wrangle!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要赞提恩套索才能捕获！",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_INSIDE_GUO_LAI_HALLS_ALL_THE_WAY_DESCRIPTION = createLocalizationString({
+	readable = "Spawns inside Guo-Lai Halls, all the way to the back (not off to the left or right). Th...",
+	constant = "SPAWNS_INSIDE_GUO_LAI_HALLS_ALL_THE_WAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns inside Guo-Lai Halls, all the way to the back (not off to the left or right).\n\nThe scale drops from the rare and can be turned in to the Rajani provisioner for the mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷新在郭莱大厅最深处（不在左右两侧）。\n\n鳞片由该稀有生物掉落，可以交给拉贾尼补给官换取坐骑。",
+		-- TODO: tw = "",
+	},
+});
+local THE_LASSO_IS_A_ZONE_DROP_FROM_VARIOUS_DESCRIPTION = createLocalizationString({
+	readable = "The lasso is a zone drop from various Mogu mobs.",
+	constant = "THE_LASSO_IS_A_ZONE_DROP_FROM_VARIOUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The lasso is a zone drop from various Mogu mobs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "套索是多种魔古怪物的区域掉落。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_ON_OR_HAVE_COMPLETED_ONCE_MORE_DESCRIPTION = createLocalizationString({
+	readable = "Must be on or have completed Once More Into Kor'vess to get this quest.",
+	constant = "MUST_BE_ON_OR_HAVE_COMPLETED_ONCE_MORE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be on or have completed |cFFFFD700Once More Into Kor'vess|r to get this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须正在进行或已完成|cFFFFD700再入科维斯|r才能接到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_ITEM_DROPS_FROM_MANY_RARES_DURING_MANTID_DESCRIPTION = createLocalizationString({
+	readable = "Quest item drops from many rares during Mantid Assault.",
+	constant = "QUEST_ITEM_DROPS_FROM_MANY_RARES_DURING_MANTID_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest item drops from many rares during Mantid Assault.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任务物品在螳螂妖突袭期间由许多稀有生物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THE_FISHING_POLE_DESCRIPTION = createLocalizationString({
+	readable = "Use the fishing pole.",
+	constant = "USE_THE_FISHING_POLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use the fishing pole.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用鱼竿。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 	m(NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS, {	-- Vale of Eternal Blossoms
 		icon = 3196265,
@@ -350,7 +496,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							coord = { 64.2, 51.8, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 						}),
 						n(157176, {	-- The Forgotten
-							description = "Spawns on a platform high up in the air.",
+							description = SPAWNS_ON_A_PLATFORM_HIGH_UP_IN_THE_DESCRIPTION,
 							questID = 57342,
 							coord = { 52.0, 41.7, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 							groups = {
@@ -492,7 +638,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							cost = { { "i", 173937, 1 } },	-- 1x Severed Oculus
 						}),
 						i(170553, {	-- Void Focus Splinter
-							description = "The fastest way is to farm them inside Lesser Vision. To unlock these and the related recipes, you need to complete the Descending Into Madness quest.",
+							description = THE_FASTEST_WAY_IS_TO_FARM_THEM_INSIDE_FDD37_DESCRIPTION,
 						}),
 						-- #IF BEFORE TWW
 						i(174768, {	-- Cursed Relic
@@ -799,14 +945,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						}),
 						n(163042, {	-- Ivory Cloud Serpent
 							coord = { 29.0, 53.0, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
-							description = "Requires a Zan-Tien Lasso to wrangle!",
+							description = REQUIRES_A_ZAN_TIEN_LASSO_TO_WRANGLE_DESCRIPTION,
 							cost = { { "i", 174927, 1 } },	-- 1x Zan-Tien Lasso
 							groups = {
 								i(174752),	-- Ivory Cloud Serpent (MOUNT!)
 							},
 						}),
 						n(157162, {	-- Rei Lun
-							description = "Spawns inside Guo-Lai Halls, all the way to the back (not off to the left or right).\n\nThe scale drops from the rare and can be turned in to the Rajani provisioner for the mount.",
+							description = SPAWNS_INSIDE_GUO_LAI_HALLS_ALL_THE_WAY_DESCRIPTION,
 							questID = 57346,
 							coord = { 21.9, 12.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 							groups = {
@@ -942,7 +1088,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						i(174759),	-- Mogu Relic Fragment
 						i(170497),	-- Stoneshaper Rod
 						i(174927, {	-- Zan-Tien Lasso
-							description = "The lasso is a zone drop from various Mogu mobs.",
+							description = THE_LASSO_IS_A_ZONE_DROP_FROM_VARIOUS_DESCRIPTION,
 							crs = {
 								153095,	-- Zan-Tien Caller
 								153094,	-- Zan-Tien Raider
@@ -989,7 +1135,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 						}),
 						q(56577, {	-- Crippling the Hive
-							description = "Must be on or have completed |cFFFFD700Once More Into Kor'vess|r to get this quest.",
+							description = MUST_BE_ON_OR_HAVE_COMPLETED_ONCE_MORE_DESCRIPTION,
 							sourceQuest = 56574,	-- Reflections in Amber
 							qg = 155562,	-- Shado-Pan Master (Taoshi follower)
 							coord = { 44.8, 19.1, DREAD_WASTES },
@@ -1046,7 +1192,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 							},
 						}),
 						q(56574, {	-- Reflections in Amber
-							description = "Quest item drops from many rares during Mantid Assault.",
+							description = QUEST_ITEM_DROPS_FROM_MANY_RARES_DURING_MANTID_DESCRIPTION,
 							qs = 169888,	-- Ooze-covered Amber (QS!)
 							crs = {
 								160825,	-- Amber-Shaper Esh'ri
@@ -1652,7 +1798,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						questID = 57364,
 						coord = { 9.5, 67.4, NZOTH_ASSAULT_VALE_OF_ETERNAL_BLOSSOMS },
 						isDaily = true,
-						description = "Use the fishing pole.",
+						description = USE_THE_FISHING_POLE_DESCRIPTION,
 					}),
 				}),
 				n(WORLD_QUESTS, sharedData({

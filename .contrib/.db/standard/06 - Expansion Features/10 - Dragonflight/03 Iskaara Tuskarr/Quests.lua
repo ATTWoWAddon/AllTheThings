@@ -2,6 +2,62 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local RUNS_AROUND_ISKAARA_DESCRIPTION = createLocalizationString({
+	readable = "Runs around Iskaara.",
+	constant = "RUNS_AROUND_ISKAARA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Runs around Iskaara.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在伊斯卡拉周围奔跑。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_THE_SPELL_THAT_APPEARS_ON_YOUR_SCREEN_DESCRIPTION = createLocalizationString({
+	readable = "Click the spell that appears on your screen to combine the fishing pole and the toy.",
+	constant = "CLICK_THE_SPELL_THAT_APPEARS_ON_YOUR_SCREEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click the spell that appears on your screen to combine the fishing pole and the toy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击屏幕上出现的法术，将鱼竿和玩具组合在一起。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_GIVEN_AFTER_THE_PREVIOUS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Automatically given after the previous quest.",
+	constant = "AUTOMATICALLY_GIVEN_AFTER_THE_PREVIOUS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically given after the previous quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成上一个任务后自动给予。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 	header(HEADERS.Faction, FACTION_ISKAARA_TUSKARR, {
 		n(RENOWN, {
@@ -77,7 +133,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}, {	-- RENOWN 3 --
 					q(70938, {	-- Community Feasts
 						-- #if BEFORE 10.2.6
-						description = "Spawns Anywhere on Dragon Isles.",
+						description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 						-- #endif
 						provider = { "n", 197631 },	-- Rowie
 						-- #if AFTER 10.2.6
@@ -195,7 +251,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 9 --
 					q(70959, {	-- Cute and Cuddly
-						description = "Runs around Iskaara.",
+						description = RUNS_AROUND_ISKAARA_DESCRIPTION,
 						provider = { "n", 186564 },	-- Jiq
 						coord = { 13.5, 49.2, THE_AZURE_SPAN },
 						groups = {
@@ -223,7 +279,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}, {	-- RENOWN 11 --
 					q(68863, {	-- A Lost Tribe
 						-- #if BEFORE 10.2.6
-						description = "Spawns Anywhere on Dragon Isles.",
+						description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 						-- #endif
 						provider = { "n", 197631 },	-- Rowie
 						-- #if AFTER 10.2.6
@@ -428,7 +484,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								coord = { 52.9, 39.3, THE_WAKING_SHORES },
 							}),
 							objective(7, {	-- 0/1 Ottuk Lure
-								description = "Click the spell that appears on your screen to combine the fishing pole and the toy.",
+								description = CLICK_THE_SPELL_THAT_APPEARS_ON_YOUR_SCREEN_DESCRIPTION,
 								provider = { "i", 200191 },	-- Ottuk Lure
 							}),
 							objective(8, {	-- 0/1 Territorial Ottuk taken to Tutaqan
@@ -464,7 +520,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						},
 					}),
 					q(66443, {	-- Calling the Hunting Party
-						description = "Automatically given after the previous quest.",
+						description = AUTOMATICALLY_GIVEN_AFTER_THE_PREVIOUS_QUEST_DESCRIPTION,
 						sourceQuests = { 66415 },	-- The Only Way Past Is Through
 						coord = { 53.9, 41.3, THE_WAKING_SHORES },
 						groups = {

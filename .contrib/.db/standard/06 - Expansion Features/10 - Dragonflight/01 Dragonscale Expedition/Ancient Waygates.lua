@@ -2,6 +2,62 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION = createLocalizationString({
+	readable = "In order to complete all of the Doc Nanners Continued Waygate Exploration breadcrumbs,...",
+	constant = "IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "若要完成南纳斯博士的|cffffff00继续探索传送门|r全部前导任务，你必须在同一个角色上完成传送门解锁。如果使用小号，前导任务会重复出现，并根据小号已开启的传送门数量，使你无法接到该任务链的最后几个任务。",
+		-- TODO: tw = "",
+	},
+});
+local APPEARS_WHEN_REACHING_RENOWN_DESCRIPTION = createLocalizationString({
+	readable = "Appears when reaching Renown 7.",
+	constant = "APPEARS_WHEN_REACHING_RENOWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Appears when reaching Renown 7.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "达到名望等级7时出现。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION = createLocalizationString({
+	readable = "Spawns Anywhere on Dragon Isles. In order to complete all of the Doc Nanners Continued...",
+	constant = "SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在巨龙群岛任意位置刷新。 \n\n若要完成南纳斯博士的|cffffff00继续探索传送门|r全部前导任务，你必须在同一个角色上完成传送门解锁。如果使用小号，前导任务会重复出现，并根据小号已开启的传送门数量，使你无法接到该任务链的最后几个任务。",
+		-- TODO: tw = "",
+	},
+});
+
 local ANCIENT_WAYGATES = createHeader({
 	readable = "Ancient Waygates",
 	icon = 1377394,
@@ -15,7 +71,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 		n(ANCIENT_WAYGATES, bubbleDownSelf({ minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 7 } }, {
 			n(ACHIEVEMENTS, {
 				ach(16292, {	-- Mastering the Waygates
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION,
 				}),
 			}),
 			n(FLIGHT_PATHS, {
@@ -69,7 +125,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 			n(QUESTS, {
 				------ RENOWN 7 ------
 				i(198538, {	-- Magically Bound Message
-					description = "Appears when reaching Renown 7.",
+					description = APPEARS_WHEN_REACHING_RENOWN_DESCRIPTION,
 				}),
 				q(66595, {	-- Dormant Discovery
 					qs = 198538,	-- Magically Bound Message (QS!)
@@ -168,9 +224,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				------ RENOWN 8 ------
 				q(70702, {	-- Continued Waygate Exploration
 					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION,
 					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION,
 					-- #endif
 					sourceQuests = { 70156 },	-- An Ancient Awakening
 					provider = { "n", 196643 },	-- Doc Nanners
@@ -189,9 +245,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}),
 				q(71138, {	-- Waygate: Rusza'thar Reach
 					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION,
 					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION,
 					-- #endif
 					sourceQuests = {
 						70702,	-- Continued Waygate Exploration
@@ -217,9 +273,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}),
 				q(71157, {	-- Waygate: Skytop Observatory
 					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION,
 					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION,
 					-- #endif
 					sourceQuests = {
 						70702,	-- Continued Waygate Exploration
@@ -245,9 +301,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}),
 				q(71161, {	-- Waygate: Vakthros
 					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION,
 					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION,
 					-- #endif
 					sourceQuests = {
 						70702,	-- Continued Waygate Exploration
@@ -273,9 +329,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}),
 				q(71162, {	-- Waygate: Algeth'era
 					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION,
 					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION,
 					-- #endif
 					sourceQuests = {
 						70702,	-- Continued Waygate Exploration
@@ -301,9 +357,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}),
 				q(71165, {	-- Waygate: Eon's Fringe
 					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION,
 					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION,
 					-- #endif
 					sourceQuests = {
 						70702,	-- Continued Waygate Exploration
@@ -329,9 +385,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}),
 				q(71178, {	-- Waygate: Shady Sanctuary
 					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION,
 					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION,
 					-- #endif
 					sourceQuests = {
 						70702,	-- Continued Waygate Exploration
@@ -358,9 +414,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				------ RENOWN 10 ------
 				q(71146, {	-- Continued Waygate Exploration
 					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION,
 					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION,
 					-- #endif
 					sourceQuest = 70702,	-- Continued Waygate Exploration
 					provider = { "n", 196643 },	-- Doc Nanners
@@ -397,9 +453,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				------ RENOWN 15 ------
 				q(71148, {	-- Continued Waygate Exploration
 					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION,
 					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION,
 					-- #endif
 					sourceQuests = {
 						-- #if BEFORE 10.0.7
@@ -425,9 +481,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				------ RENOWN 17 ------
 				q(71149, {	-- Continued Waygate Exploration
 					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION,
 					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION,
 					-- #endif
 					sourceQuest = 71148,	-- Continued Waygate Exploration
 					provider = { "n", 196643 },	-- Doc Nanners
@@ -447,9 +503,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				------ RENOWN 20 ------
 				q(71150, {	-- Continued Waygate Exploration
 					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION,
 					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION,
 					-- #endif
 					sourceQuest = 71149,	-- Continued Waygate Exploration
 					provider = { "n", 196643 },	-- Doc Nanners
@@ -469,9 +525,9 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				------ RENOWN 23 ------
 				q(71151, {	-- Continued Waygate Exploration
 					-- #if AFTER 10.2.6
-					description = "In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = IN_ORDER_TO_COMPLETE_ALL_OF_THE_DOC_DESCRIPTION,
 					-- #else
-					description = "Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",
+					description = SPAWNS_ANYWHERE_ON_DRAGON_ISLES_IN_ORDER_TO_DESCRIPTION,
 					-- #endif
 					sourceQuest = 71150,	-- Continued Waygate Exploration
 					provider = { "n", 196643 },	-- Doc Nanners

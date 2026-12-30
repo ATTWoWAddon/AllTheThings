@@ -2,6 +2,98 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local IF_YOU_DONT_SEE_QUESTGIVER_IN_THE_VEILED_DESCRIPTION = createLocalizationString({
+	readable = "If you don't see questgiver in The Veiled Stair, look in the Binan Village to the north.",
+	constant = "IF_YOU_DONT_SEE_QUESTGIVER_IN_THE_VEILED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you don't see questgiver in The Veiled Stair, look in the Binan Village to the north.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在雾纱栈道看不到任务发布者，请到北边的彼岸村寻找。",
+		-- TODO: tw = "",
+	},
+});
+local MINI_GUIDE_TO_FARM_BOTH_BOXES_STEP_CREATE_DESCRIPTION = createLocalizationString({
+	readable = "Mini Guide to farm both boxes: Step 1: Create a class-trial character. Step 2: Enter th...",
+	constant = "MINI_GUIDE_TO_FARM_BOTH_BOXES_STEP_CREATE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Mini Guide to farm both boxes:\nStep 1: Create a class-trial character.\nStep 2: Enter the portal room to travel to Jade Forest & fly to the Vale of Eternal Blossoms capital.\nStep 3: Pick up the Quest 'Heroic Deeds' in the middle of the capital.\nStep 4: Fly to the Seat of Knowledge and pick up the quest 'The King and the Council'.\nStep 5: Complete the 'Blood in the Snow' scenario on heroic.\nStep 6: Turn in the quest 'The King and the Council' and pick up the follow-up quest 'The Warchief and the Darkness'.\nStep 7: Complete the \"Dark heart of Pandaria\" scenario on either normal or heroic.\nStep 8: Turn in all quests, open all the boxes, logout & delete the trial character. Repeat Step 1-8.\nYou can create 4 trial characters per hour and 12 per week (based on realtime).\nBonus: The Trial Char can also be used to kill the World Boss on the Timless Isle. Talk to Chromie at the Seat Entrance for a free teleport.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刷取两个宝箱的简明指南：\n第 1 步：创建一个职业试玩角色。\n第 2 步：进入传送门房间前往翡翠林，再飞到锦绣谷的主城。\n第 3 步：在主城中央接取任务“英雄事迹”。\n第 4 步：飞到知识之座，接取任务“国王与议会”。\n第 5 步：以英雄难度完成“雪中血”场景战役。\n第 6 步：交还任务“国王与议会”，并接取后续任务“大酋长与黑暗”。\n第 7 步：以普通或英雄难度完成“潘达利亚的黑暗之心”场景战役。\n第 8 步：交还所有任务，打开所有宝箱，登出并删除试玩角色。重复第 1-8 步。\n每小时可创建 4 个试玩角色，每周可创建 12 个（按现实时间计算）。\n额外提示：试玩角色还可以用来击杀永恒岛的世界首领。在知识之座入口处与克罗米交谈即可免费传送。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_A_RANDOM_SCENARIO_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing a random scenario.",
+	constant = "REWARDED_FOR_COMPLETING_A_RANDOM_SCENARIO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing a random scenario.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成随机场景战役后获得奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_THE_KING_AND_THE_COUNCIL_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing The King and the Council and The Warchief and the Darkness quests.",
+	constant = "REWARDED_FOR_COMPLETING_THE_KING_AND_THE_COUNCIL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing |cFFFFD700The King and the Council|r and |cFFFFD700The Warchief and the Darkness|r quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成|cFFFFD700国王与议会|r和|cFFFFD700大酋长与黑暗|r任务后获得奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_HEROIC_DEEDS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing Heroic Deeds quest.",
+	constant = "REWARDED_FOR_COMPLETING_HEROIC_DEEDS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing |cFFFFD700Heroic Deeds|r quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成|cFFFFD700英雄事迹|r任务后获得奖励。",
+		-- TODO: tw = "",
+	},
+});
+
 SCENARIOS = createHeader({
 	readable = "Scenarios",
 	constant = "SCENARIOS",
@@ -221,7 +313,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 				}),
 				n(QUESTS, {
 					q(31611, {	-- The Kun-Lai Kicker
-						description = "If you don't see questgiver in The Veiled Stair, look in the Binan Village to the north.",
+						description = IF_YOU_DONT_SEE_QUESTGIVER_IN_THE_VEILED_DESCRIPTION,
 						qg = 63367,	-- Brewmaster Boof
 						coords = {
 							{ 72.6, 93.0, KUN_LAI_SUMMIT },
@@ -423,12 +515,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 			}),
 			n(REWARDS, {
 				-- #if AFTER 6.0.1
-				description = "Mini Guide to farm both boxes:\nStep 1: Create a class-trial character.\nStep 2: Enter the portal room to travel to Jade Forest & fly to the Vale of Eternal Blossoms capital.\nStep 3: Pick up the Quest 'Heroic Deeds' in the middle of the capital.\nStep 4: Fly to the Seat of Knowledge and pick up the quest 'The King and the Council'.\nStep 5: Complete the 'Blood in the Snow' scenario on heroic.\nStep 6: Turn in the quest 'The King and the Council' and pick up the follow-up quest 'The Warchief and the Darkness'.\nStep 7: Complete the \"Dark heart of Pandaria\" scenario on either normal or heroic.\nStep 8: Turn in all quests, open all the boxes, logout & delete the trial character. Repeat Step 1-8.\nYou can create 4 trial characters per hour and 12 per week (based on realtime).\nBonus: The Trial Char can also be used to kill the World Boss on the Timless Isle. Talk to Chromie at the Seat Entrance for a free teleport.",
+				description = MINI_GUIDE_TO_FARM_BOTH_BOXES_STEP_CREATE_DESCRIPTION,
 				-- #endif
 				groups = {
 					-- #if MOP
 					applyclassicphase(MOP_PHASE_ONE, container(89613, {	-- Cache of Treasures
-						description = "Rewarded for completing a random scenario.",
+						description = REWARDED_FOR_COMPLETING_A_RANDOM_SCENARIO_DESCRIPTION,
 						timeline = { ADDED_5_0_4, REMOVED_5_1_0 },
 						-- #if ANYCLASSIC
 						OnUpdate = REMOVED_WITH_LANDFALL_ONUPDATE,
@@ -837,7 +929,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 					})),
 					-- #endif
 					applyclassicphase(MOP_PHASE_ESCALATION, container(98133, {	-- Greater Cache of Treasures
-						description = "Rewarded for completing |cFFFFD700The King and the Council|r and |cFFFFD700The Warchief and the Darkness|r quests.",
+						description = REWARDED_FOR_COMPLETING_THE_KING_AND_THE_COUNCIL_DESCRIPTION,
 						-- #if AFTER WOD
 						providers = {
 							{ "i", 92813 },	-- Greater Cache of Treasures
@@ -852,14 +944,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 									timeline = { REMOVED_7_0_3_LAUNCH },
 									-- Wouter NOTE: in MoP Classic, this started dropping in Phase 2 (Landfall) already
 									-- #if BEFORE 5.5.3
-									description = "This is not supposed to be in the game until Phase 4 and doesn't work yet, keep it in your bank until then.",
+									description = [[~L.THIS_IS_NOT_SUPPOSED_TO_BE_IN_THE_DESCRIPTION]],
 									-- #endif
 								}),
 								i(97982, {	-- Vial of Reddish Ooze (QS!)
 									timeline = { REMOVED_7_0_3_LAUNCH },
 									-- Wouter NOTE: in MoP Classic, this started dropping in Phase 2 (Landfall) already
 									-- #if BEFORE 5.5.3
-									description = "This is not supposed to be in the game until Phase 4 and doesn't work yet, keep it in your bank until then.",
+									description = [[~L.THIS_IS_NOT_SUPPOSED_TO_BE_IN_THE_DESCRIPTION]],
 									-- #endif
 								}),
 							}),
@@ -1159,7 +1251,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, {
 						},
 					})),
 					applyclassicphase(MOP_PHASE_ESCALATION, container(98546, {	-- Bulging Heroic Cache of Treasures
-						description = "Rewarded for completing |cFFFFD700Heroic Deeds|r quest.",
+						description = REWARDED_FOR_COMPLETING_HEROIC_DEEDS_QUEST_DESCRIPTION,
 						timeline = { ADDED_5_3_0 },
 						-- no longer available to queue random scenarios post 9.0 squish
 						groups = {

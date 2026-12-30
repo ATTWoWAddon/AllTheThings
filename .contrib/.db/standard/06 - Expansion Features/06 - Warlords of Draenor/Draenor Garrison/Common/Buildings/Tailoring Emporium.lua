@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_HAVE_TO_BUILD_LEVEL_TAILORING_EMPORIUM_AND_DESCRIPTION = createLocalizationString({
+	readable = "You have to build Level 3 Tailoring Emporium and hire a tailor there in order to use th...",
+	constant = "YOU_HAVE_TO_BUILD_LEVEL_TAILORING_EMPORIUM_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You have to build Level 3 Tailoring Emporium and hire a tailor there in order to use these spells.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须建造 3 级裁缝作坊并雇用一名裁缝，才能使用这些法术。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures,
 	expansion(EXPANSION.WOD, {
 		n(GARRISONS, sharedData({maps = { LUNARFALL, FROSTWALL } },	{
@@ -46,7 +66,7 @@ root(ROOTS.ExpansionFeatures,
 							sym = {{"sub", "common_vendor", 87049}},	-- Steven Cochrane <Tailoring Patterns>
 						}),
 						n(88283, {	-- Tailoring Follower (Alliance)
-							description = "You have to build Level 3 Tailoring Emporium and hire a tailor there in order to use these spells.",
+							description = YOU_HAVE_TO_BUILD_LEVEL_TAILORING_EMPORIUM_AND_DESCRIPTION,
 							races = ALLIANCE_ONLY,
 							groups = sharedData({u = UNLEARNABLE},{
 								r(176314),	-- Fearsome Battle Standard [Alliance]
@@ -54,7 +74,7 @@ root(ROOTS.ExpansionFeatures,
 							}),
 						}),
 						n(88285, {	-- Tailoring Follower (Horde)
-							description = "You have to build Level 3 Tailoring Emporium and hire a tailor there in order to use these spells.",
+							description = YOU_HAVE_TO_BUILD_LEVEL_TAILORING_EMPORIUM_AND_DESCRIPTION,
 							races = HORDE_ONLY,
 							groups = sharedData({u = UNLEARNABLE},{
 								r(176316),	-- Fearsome Battle Standard [Horde]

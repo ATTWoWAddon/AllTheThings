@@ -1,3 +1,41 @@
+-- Descriptions used by this file.
+local TWO_FISSURE_STONE_FRAGMENTS_DROP_PER_BOSS_IN_DESCRIPTION = createLocalizationString({
+	readable = "Two Fissure Stone Fragments drop per boss in Protocol Inferno and the final boss of eac...",
+	constant = "TWO_FISSURE_STONE_FRAGMENTS_DROP_PER_BOSS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Two Fissure Stone Fragments drop per boss in Protocol Inferno and the final boss of each dungeon will drop an extra three Fissure Stone Fragments if players have defeated all of the other bosses in the dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在炼狱协议下，每个首领掉落 2 个裂隙石碎片；如果玩家已击败地下城中的所有其他首领，每个地下城的最终首领将额外掉落 3 个裂隙石碎片。",
+		-- TODO: tw = "",
+	},
+});
+local THE_RANDOMIZED_SATCHELS_WHOSE_LOOT_ORIGINATES_FROM_HEROIC_DESCRIPTION = createLocalizationString({
+	readable = "The randomized satchels whose loot originates from Heroic Throne of the Four Winds all...",
+	constant = "THE_RANDOMIZED_SATCHELS_WHOSE_LOOT_ORIGINATES_FROM_HEROIC_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The randomized satchels whose loot originates from Heroic Throne of the Four Winds all have a chance to contain one of the following mounts.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "战利品源自英雄难度风神王座的随机背包，都有几率包含以下坐骑之一。",
+		-- TODO: tw = "",
+	},
+});
+
 ---------------------------------------------------
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
@@ -105,7 +143,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, applyclassicphase(CATA_P
 					OnInit = FUNCTION_TEMPLATES.OnInit.GenerateShouldExcludeFromTooltipForBuffs(
 						470595	-- Fury of the Firelord [Protocol Inferno buff]
 					),
-					description = "Two Fissure Stone Fragments drop per boss in Protocol Inferno and the final boss of each dungeon will drop an extra three Fissure Stone Fragments if players have defeated all of the other bosses in the dungeon.",
+					description = TWO_FISSURE_STONE_FRAGMENTS_DROP_PER_BOSS_IN_DESCRIPTION,
 					maps = PROTOCOL_MAPS,
 					crs = PROTOCOL_BOSSES,
 				}),
@@ -157,7 +195,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.CATA, applyclassicphase(CATA_P
 								{ "i", 232959 },	-- Satchel of the Permafrost Signet
 								{ "i", 232961 },	-- Satchel of the Planetary Band
 							},
-							description = "The randomized satchels whose loot originates from Heroic Throne of the Four Winds all have a chance to contain one of the following mounts.",
+							description = THE_RANDOMIZED_SATCHELS_WHOSE_LOOT_ORIGINATES_FROM_HEROIC_DESCRIPTION,
 							groups = {
 								i(63040),	-- Reins of the Drake of the North Wind
 								i(63043),	-- Reins of the Vitreous Stone Drake

@@ -3,6 +3,171 @@
 -------------------------------------------------------------------
 
 -- Builds a symlink to the Faction Header of the Warfront/Darkshore/Common Boss Drop Header, optionally limited to specific sub-headers, applying the given modID
+
+-- Descriptions used by this file.
+local APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_NORMAL_WARFRONT_COMPL_DESCRIPTION = createLocalizationString({
+	readable = "Appearances from: Darkshore Rares/Treasures Normal Warfront Completion Normal Warfront...",
+	constant = "APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_NORMAL_WARFRONT_COMPL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Appearances from:\nDarkshore Rares/Treasures\nNormal Warfront Completion\nNormal Warfront Quest\nHeroic Warfront Quest",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "外观来源：\n黑海岸稀有怪物/宝藏\n普通战争前线完成奖励\n普通战争前线任务\n英雄战争前线任务",
+		-- TODO: tw = "",
+	},
+});
+local APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_DESCRIPTION = createLocalizationString({
+	readable = "Appearances from: Darkshore Rares/Treasures",
+	constant = "APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Appearances from:\nDarkshore Rares/Treasures",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "外观来源：\n黑海岸稀有怪物/宝藏",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_SHOWS_UP_WHEN_ALLIANCE_CONTROLLED_DESCRIPTION = createLocalizationString({
+	readable = "Only shows up when Alliance Controlled.",
+	constant = "ONLY_SHOWS_UP_WHEN_ALLIANCE_CONTROLLED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only shows up when Alliance Controlled.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在联盟控制时出现。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_SHOWS_UP_WHEN_HORDE_CONTROLLED_DESCRIPTION = createLocalizationString({
+	readable = "Only shows up when Horde Controlled.",
+	constant = "ONLY_SHOWS_UP_WHEN_HORDE_CONTROLLED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only shows up when Horde Controlled.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在部落控制时出现。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_NPC_ROAMS_AROUND_ONCE_YOU_SPOT_IT_DESCRIPTION = createLocalizationString({
+	readable = "This npc roams around. Once you spot it, you will then need to click it to obtain the m...",
+	constant = "THIS_NPC_ROAMS_AROUND_ONCE_YOU_SPOT_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This npc roams around. Once you spot it, you will then need to click it to obtain the mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这名非玩家角色四处游荡。发现它后，你需要点击它才能获得坐骑。",
+		-- TODO: tw = "",
+	},
+});
+local EACH_CLOAK_MIGHT_ONLY_BE_AVAILABLE_TO_CLASSES_DESCRIPTION = createLocalizationString({
+	readable = "Each cloak might only be available to classes that wear its matching armor type.",
+	constant = "EACH_CLOAK_MIGHT_ONLY_BE_AVAILABLE_TO_CLASSES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Each cloak might only be available to classes that wear its matching armor type.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每件披风可能只对能够穿戴对应护甲类型的职业开放。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_MIGHT_BE_ONLY_AVAILABLE_AS_LEATHER_CLASS_DESCRIPTION = createLocalizationString({
+	readable = "This might be only available as Leather class.",
+	constant = "THIS_MIGHT_BE_ONLY_AVAILABLE_AS_LEATHER_CLASS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This might be only available as Leather class.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可能仅对皮甲职业开放。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_MIGHT_BE_ONLY_AVAILABLE_AS_MAIL_CLASS_DESCRIPTION = createLocalizationString({
+	readable = "This might be only available as Mail class.",
+	constant = "THIS_MIGHT_BE_ONLY_AVAILABLE_AS_MAIL_CLASS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This might be only available as Mail class.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可能仅对锁甲职业开放。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_MIGHT_BE_ONLY_AVAILABLE_AS_PLATE_CLASS_DESCRIPTION = createLocalizationString({
+	readable = "This might be only available as Plate class.",
+	constant = "THIS_MIGHT_BE_ONLY_AVAILABLE_AS_PLATE_CLASS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This might be only available as Plate class.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可能仅对板甲职业开放。",
+		-- TODO: tw = "",
+	},
+});
+
 local function GenerateRewardsSymlinkForModID(factionHeader, modID, ...)
 	local sym = {
 		SymSelector.select("BFA_WARFRONT_DARKSHORE_CBD"),	-- Find the Warfront/Darkshore/Common Boss Drop Header.
@@ -139,7 +304,7 @@ root(ROOTS.ExpansionFeatures,
 						groups = {
 							n(FACTION_HEADER_ALLIANCE, {
 								n(WEAPONS, {
-									description = "Appearances from:\nDarkshore Rares/Treasures\nNormal Warfront Completion\nNormal Warfront Quest\nHeroic Warfront Quest",
+									description = APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_NORMAL_WARFRONT_COMPL_DESCRIPTION,
 									groups = {
 										i(164966, { timeline = { CREATED_8_1_0 }}),	-- Glade Warden's Glaive
 										i(166898),	-- Sentinel's Blade
@@ -157,7 +322,7 @@ root(ROOTS.ExpansionFeatures,
 									},
 								}),
 								n(BACK, {
-									description = "Appearances from:\nDarkshore Rares/Treasures",
+									description = APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_DESCRIPTION,
 									groups = {
 										i(166758),	-- Moonpriest's Cloak
 										i(166759),	-- Darkwood Sentinel's Drape
@@ -166,7 +331,7 @@ root(ROOTS.ExpansionFeatures,
 									},
 								}),
 								filter(CLOTH, {
-									description = "Appearances from:\nDarkshore Rares/Treasures",
+									description = APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_DESCRIPTION,
 									groups = {
 										i(166572),	-- Moonpriest's Visor
 										i(165435),	-- Moonpriest's Coronet
@@ -182,7 +347,7 @@ root(ROOTS.ExpansionFeatures,
 									},
 								}),
 								filter(LEATHER, {
-									description = "Appearances from:\nDarkshore Rares/Treasures",
+									description = APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_DESCRIPTION,
 									groups = {
 										i(166571),	-- Darkwood Sentinel's Guise
 										i(165443),	-- Darkwood Sentinel's Cowl
@@ -198,7 +363,7 @@ root(ROOTS.ExpansionFeatures,
 									},
 								}),
 								filter(MAIL, {
-									description = "Appearances from:\nDarkshore Rares/Treasures",
+									description = APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_DESCRIPTION,
 									groups = {
 										i(166566),	-- Kaldorei Archer's Coif
 										i(165451),	-- Kaldorei Archer's Hood
@@ -214,7 +379,7 @@ root(ROOTS.ExpansionFeatures,
 									},
 								}),
 								filter(PLATE, {
-									description = "Appearances from:\nDarkshore Rares/Treasures",
+									description = APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_DESCRIPTION,
 									groups = {
 										i(166565),	-- Wardenguard's Faceguard
 										i(165459),	-- Wardenguard's Greathelm
@@ -232,7 +397,7 @@ root(ROOTS.ExpansionFeatures,
 							}),
 							n(FACTION_HEADER_HORDE, {
 								n(WEAPONS, {
-									description = "Appearances from:\nDarkshore Rares/Treasures\nNormal Warfront Completion\nNormal Warfront Quest\nHeroic Warfront Quest",
+									description = APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_NORMAL_WARFRONT_COMPL_DESCRIPTION,
 									groups = {
 										i(165614),	-- Apothecary Spellstaff
 										i(165608),	-- Blightspreader's Crescent
@@ -250,7 +415,7 @@ root(ROOTS.ExpansionFeatures,
 									},
 								}),
 								n(BACK, {
-									description = "Appearances from:\nDarkshore Rares/Treasures",
+									description = APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_DESCRIPTION,
 									groups = {
 										i(166762),	-- Plaguebringer's Drape
 										i(166763),	-- Deathstalker's Cloak
@@ -259,7 +424,7 @@ root(ROOTS.ExpansionFeatures,
 									},
 								}),
 								filter(CLOTH, {
-									description = "Appearances from:\nDarkshore Rares/Treasures",
+									description = APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_DESCRIPTION,
 									groups = {
 										i(165467),	-- Plaguebringer's Cowl
 										i(166564),	-- Plaguebringer's Skullcap
@@ -275,7 +440,7 @@ root(ROOTS.ExpansionFeatures,
 									},
 								}),
 								filter(LEATHER, {
-									description = "Appearances from:\nDarkshore Rares/Treasures",
+									description = APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_DESCRIPTION,
 									groups = {
 										i(165475),	-- Deathstalker's Collar
 										i(166563),	-- Deathstalker's Mask
@@ -291,7 +456,7 @@ root(ROOTS.ExpansionFeatures,
 									},
 								}),
 								filter(MAIL, {
-									description = "Appearances from:\nDarkshore Rares/Treasures",
+									description = APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_DESCRIPTION,
 									groups = {
 										i(166562),	-- Blightguard's Casque
 										i(165483),	-- Blightguard's Helmet
@@ -307,7 +472,7 @@ root(ROOTS.ExpansionFeatures,
 									},
 								}),
 								filter(PLATE, {
-									description = "Appearances from:\nDarkshore Rares/Treasures",
+									description = APPEARANCES_FROM_DARKSHORE_RARES_TREASURES_DESCRIPTION,
 									groups = {
 										i(166561),	-- Deathguard's Casque
 										i(165491),	-- Deathguard's Helm
@@ -340,7 +505,7 @@ root(ROOTS.ExpansionFeatures,
 							questID = 54883,
 							isWeekly = true,
 							coord = { 49.5, 25.1, DARKSHORE },
-							description = "Only shows up when Alliance Controlled.",
+							description = ONLY_SHOWS_UP_WHEN_ALLIANCE_CONTROLLED_DESCRIPTION,
 							groups = {
 								i(166438),	-- Caged Bear (MOUNT!)
 							},
@@ -372,7 +537,7 @@ root(ROOTS.ExpansionFeatures,
 							races = HORDE_ONLY,
 							isWeekly = true,
 							coord = { 40.69, 73.23, DARKSHORE },
-							description = "Only shows up when Horde Controlled.",
+							description = ONLY_SHOWS_UP_WHEN_HORDE_CONTROLLED_DESCRIPTION,
 							groups = {
 								i(166449),	-- Darkshore Sentinel (PET!)
 								i(166803),	-- Umber Nightsaber (MOUNT!)
@@ -392,7 +557,7 @@ root(ROOTS.ExpansionFeatures,
 							races = HORDE_ONLY,
 							isWeekly = true,
 							coord = { 49.68, 24.94, DARKSHORE },
-							description = "Only shows up when Horde Controlled.",
+							description = ONLY_SHOWS_UP_WHEN_HORDE_CONTROLLED_DESCRIPTION,
 							groups = {
 								i(166428),	-- Blackpaw (MOUNT!)
 							},
@@ -403,7 +568,7 @@ root(ROOTS.ExpansionFeatures,
 							questID = 54768,
 							isWeekly = true,
 							coord = { 41.5, 76.4, DARKSHORE },
-							description = "Only shows up when Alliance Controlled.",
+							description = ONLY_SHOWS_UP_WHEN_ALLIANCE_CONTROLLED_DESCRIPTION,
 							groups = {
 								i(166449),	-- Darkshore Sentinel (PET!)
 								i(166788),	-- Twiddle Twirler: Shredder Blade (TOY!)
@@ -415,7 +580,7 @@ root(ROOTS.ExpansionFeatures,
 							questID = 54309,
 							isWeekly = true,
 							coord = { 46.51, 86.14, DARKSHORE },
-							description = "Only shows up when Alliance Controlled.",
+							description = ONLY_SHOWS_UP_WHEN_ALLIANCE_CONTROLLED_DESCRIPTION,
 							groups = {
 								i(166790),	-- Highborne Memento (TOY!)
 							},
@@ -447,7 +612,7 @@ root(ROOTS.ExpansionFeatures,
 							questID = 54886,
 							isWeekly = true,
 							coord = { 50.79, 32.22, DARKSHORE },
-							description = "Only shows up when Alliance Controlled.",
+							description = ONLY_SHOWS_UP_WHEN_ALLIANCE_CONTROLLED_DESCRIPTION,
 							groups = {
 								i(166437),	-- Captured Kaldorei Nightsaber (MOUNT!)
 							},
@@ -462,7 +627,7 @@ root(ROOTS.ExpansionFeatures,
 							},
 						}),
 						n(148790, {	-- Frightened Kodo
-							description = "This npc roams around. Once you spot it, you will then need to click it to obtain the mount.",
+							description = THIS_NPC_ROAMS_AROUND_ONCE_YOU_SPOT_IT_DESCRIPTION,
 							coords = {
 								{ 37.01, 65.01, DARKSHORE },
 								{ 38.01, 66.01, DARKSHORE },
@@ -505,7 +670,7 @@ root(ROOTS.ExpansionFeatures,
 							races = HORDE_ONLY,
 							isWeekly = true,
 							coord = { 50.72, 32.32, DARKSHORE },
-							description = "Only shows up when Horde Controlled.",
+							description = ONLY_SHOWS_UP_WHEN_HORDE_CONTROLLED_DESCRIPTION,
 							groups = {
 								i(166525, {	-- Nightwreathed Egg
 									i(166528),	-- Nightwreathed Watcher (PET!)
@@ -538,7 +703,7 @@ root(ROOTS.ExpansionFeatures,
 								{ 65.54, 19.98, DARKSHORE },
 								{ 64.39, 20.09, DARKSHORE },
 							},
-							description = "Only shows up when Alliance Controlled.",
+							description = ONLY_SHOWS_UP_WHEN_ALLIANCE_CONTROLLED_DESCRIPTION,
 							groups = {
 								i(166434),	-- Captured Umber Nightsaber (MOUNT!)
 							},
@@ -554,7 +719,7 @@ root(ROOTS.ExpansionFeatures,
 							races = HORDE_ONLY,
 							isWeekly = true,
 							coord = { 45.17, 74.99, DARKSHORE },
-							description = "Only shows up when Horde Controlled.",
+							description = ONLY_SHOWS_UP_WHEN_HORDE_CONTROLLED_DESCRIPTION,
 							groups = {
 								i(166453),	-- Everburning Treant (PET!)
 							},
@@ -565,7 +730,7 @@ root(ROOTS.ExpansionFeatures,
 							questID = 54889,
 							isWeekly = true,
 							coord = { 39.79, 32.94, DARKSHORE },
-							description = "Only shows up when Alliance Controlled.",
+							description = ONLY_SHOWS_UP_WHEN_ALLIANCE_CONTROLLED_DESCRIPTION,
 							groups = {
 								i(166525, {	-- Nightwreathed Egg
 									i(166528),	-- Nightwreathed Watcher (PET!)
@@ -577,7 +742,7 @@ root(ROOTS.ExpansionFeatures,
 							races = HORDE_ONLY,
 							isWeekly = true,
 							coord = { 32.98, 83.94, DARKSHORE },
-							description = "Only shows up when Horde Controlled.",
+							description = ONLY_SHOWS_UP_WHEN_HORDE_CONTROLLED_DESCRIPTION,
 							groups = {
 								i(166788),	-- Twiddle Twirler: Shredder Blade (TOY!)
 							},
@@ -593,7 +758,7 @@ root(ROOTS.ExpansionFeatures,
 							races = HORDE_ONLY,
 							isWeekly = true,
 							coord = { 39.79, 32.94, DARKSHORE },
-							description = "Only shows up when Horde Controlled.",
+							description = ONLY_SHOWS_UP_WHEN_HORDE_CONTROLLED_DESCRIPTION,
 							groups = {
 								-- i(166437),	-- Captured Kaldorei Nightsaber (MOUNT!)	-- Possible it's a drop here; will need data
 								i(166435),	-- Kaldorei Nightsaber (MOUNT!)
@@ -625,7 +790,7 @@ root(ROOTS.ExpansionFeatures,
 							races = HORDE_ONLY,
 							isWeekly = true,
 							coord = { 62.12, 16.49, DARKSHORE },
-							description = "Only shows up when Horde Controlled.",
+							description = ONLY_SHOWS_UP_WHEN_HORDE_CONTROLLED_DESCRIPTION,
 							groups = {
 								i(166790),	-- Highborne Memento (TOY!)
 							},
@@ -1789,7 +1954,7 @@ root(ROOTS.ExpansionFeatures,
 													sym = GenerateRewardsSymlinkForModID(FACTION_HEADER_ALLIANCE, 23, WEAPONS),
 												}),
 												n(BACK, {
-													description = "Each cloak might only be available to classes that wear its matching armor type.",
+													description = EACH_CLOAK_MIGHT_ONLY_BE_AVAILABLE_TO_CLASSES_DESCRIPTION,
 													sym = GenerateRewardsSymlinkForModID(FACTION_HEADER_ALLIANCE, 23, BACK),
 												}),
 												filter(CLOTH, {
@@ -1837,13 +2002,13 @@ root(ROOTS.ExpansionFeatures,
 												n(BACK, {
 													i(166758),	-- Moonpriest's Cloak
 													i(166759, {	-- Darkwood Sentinel's Drape
-														description = "This might be only available as Leather class.",
+														description = THIS_MIGHT_BE_ONLY_AVAILABLE_AS_LEATHER_CLASS_DESCRIPTION,
 													}),
 													i(166760, {	-- Kaldorei Archer's Greatcloak
-														description = "This might be only available as Mail class.",
+														description = THIS_MIGHT_BE_ONLY_AVAILABLE_AS_MAIL_CLASS_DESCRIPTION,
 													}),
 													i(166761, {	-- Wardenguard's Drape
-														description = "This might be only available as Plate class.",
+														description = THIS_MIGHT_BE_ONLY_AVAILABLE_AS_PLATE_CLASS_DESCRIPTION,
 													}),
 												}),
 												filter(CLOTH, {
@@ -2224,7 +2389,7 @@ root(ROOTS.ExpansionFeatures,
 													sym = GenerateRewardsSymlinkForModID(FACTION_HEADER_HORDE, 23, WEAPONS),
 												}),
 												n(BACK, {
-													description = "Each cloak might only be available to classes that wear its matching armor type.",
+													description = EACH_CLOAK_MIGHT_ONLY_BE_AVAILABLE_TO_CLASSES_DESCRIPTION,
 													sym = GenerateRewardsSymlinkForModID(FACTION_HEADER_HORDE, 23, BACK),
 												}),
 												filter(CLOTH, {
@@ -2271,11 +2436,11 @@ root(ROOTS.ExpansionFeatures,
 												n(BACK, {
 													i(166762),	-- Plaguebringer's Drape
 													i(166763, {	-- Deathstalker's Cloak
-														description = "This might be only available as Leather class.",
+														description = THIS_MIGHT_BE_ONLY_AVAILABLE_AS_LEATHER_CLASS_DESCRIPTION,
 													}),
 													i(166764),	-- Blightguard's Cloak
 													i(166765, {	-- Deathguard's Greatcloak
-														description = "This might be only available as Plate class.",
+														description = THIS_MIGHT_BE_ONLY_AVAILABLE_AS_PLATE_CLASS_DESCRIPTION,
 													}),
 												}),
 												filter(CLOTH, {
@@ -2356,7 +2521,7 @@ root(ROOTS.ExpansionFeatures,
 								-- [ ] Normal Quest (6) [Weapons]
 								-- [ ] Heroic Quest (23) [Cloaks/Armor/Weapons]
 
-								description = "These are obtained by winning the warfront and can be awarded multiple times a week.",
+								description = [[~L.THESE_ARE_OBTAINED_BY_WINNING_THE_WARFRONT_AND_DESCRIPTION]],
 								groups = bubbleDown({modID = 3}, {
 									n(WEAPONS, {
 										-- Alliance

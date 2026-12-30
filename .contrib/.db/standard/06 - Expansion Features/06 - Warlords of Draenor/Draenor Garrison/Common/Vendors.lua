@@ -2,6 +2,44 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local SELLS_CONTRACTS_FOR_FOLLOWERS_NOT_CHOSEN_DURING_ZONE_DESCRIPTION = createLocalizationString({
+	readable = "Sells contracts for followers not chosen during zone quests.",
+	constant = "SELLS_CONTRACTS_FOR_FOLLOWERS_NOT_CHOSEN_DURING_ZONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Sells contracts for followers not chosen during zone quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "出售在区域任务中未选择的其他追随者的契约。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_SPEAK_TO_HIM_IN_FROSTFIRE_RIDGE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Must speak to him in Frostfire Ridge to invite him to your garrison.",
+	constant = "MUST_SPEAK_TO_HIM_IN_FROSTFIRE_RIDGE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must speak to him in |cFFFFD700Frostfire Ridge|r to invite him to your garrison.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须在|cFFFFD700霜火岭|r与他会面，才能邀请他加入你的要塞。",
+		-- TODO: tw = "",
+	},
+});
+
 local ALCHEMICAL_CATALYST = 108996;
 local BLACKROCK_ORE = 109118;
 local CERULEAN_PIGMENT = 114931;
@@ -331,7 +369,7 @@ root(ROOTS.ExpansionFeatures,
 					groups = FUR_TRADER,
 				}),
 				n(88633, {	-- Deluwin Whisperfield <Contracts>
-					description = "Sells contracts for followers not chosen during zone quests.",
+					description = SELLS_CONTRACTS_FOR_FOLLOWERS_NOT_CHOSEN_DURING_ZONE_DESCRIPTION,
 					races = ALLIANCE_ONLY,
 					groups = {
 						i(119291, {	-- Contract: Artificer Andren
@@ -394,7 +432,7 @@ root(ROOTS.ExpansionFeatures,
 					groups = DUST_TRADER,
 				}),
 				n(80285, {	-- Guh <Bladespire Trader>
-					description = "Must speak to him in |cFFFFD700Frostfire Ridge|r to invite him to your garrison.",
+					description = MUST_SPEAK_TO_HIM_IN_FROSTFIRE_RIDGE_TO_DESCRIPTION,
 					groups = {
 						i(119430, {	-- Gas-Powered Stick
 							cost = 10000000,	-- 1,000g
@@ -411,7 +449,7 @@ root(ROOTS.ExpansionFeatures,
 					groups = COOK_TRADER,
 				}),
 				n(88635, {	-- Nalya Battlehorn <Contracts>
-					description = "Sells contracts for followers not chosen during zone quests.",
+					description = SELLS_CONTRACTS_FOR_FOLLOWERS_NOT_CHOSEN_DURING_ZONE_DESCRIPTION,
 					races = HORDE_ONLY,
 					groups = {
 						i(119255, {	-- Contract: Bruto

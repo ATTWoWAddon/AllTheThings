@@ -1,3 +1,95 @@
+-- Descriptions used by this file.
+local THE_GOLDEN_LOTUS_ARE_A_MYSTERIOUS_SOCIETY_OF_DESCRIPTION = createLocalizationString({
+	readable = "The Golden Lotus are a mysterious society of pandaren who are guardians of the Vale of...",
+	constant = "THE_GOLDEN_LOTUS_ARE_A_MYSTERIOUS_SOCIETY_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Golden Lotus are a mysterious society of pandaren who are guardians of the Vale of Eternal Blossoms. Members of the Golden Lotus are handpicked by the August Celestials to help them keep an eye on the vale, and the pandaren see it as a huge honor to be chosen as a member of the sacred order.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "金莲教是一个神秘的熊猫人组织，是锦绣谷的守护者。金莲教的成员由至尊天神亲自挑选，协助他们守护锦绣谷；被选入这个神圣组织在熊猫人看来是莫大的荣誉。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_BE_ON_OR_NEAR_SOMEONE_DESCRIPTION = createLocalizationString({
+	readable = "You need to be on or near someone on the quest That's Not a Rock! in order to activate...",
+	constant = "YOU_NEED_TO_BE_ON_OR_NEAR_SOMEONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to be on or near someone on the quest That's Not a Rock! in order to activate the mogu statues so that they'll engage you and use their special ability.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要靠近或与接了任务“那不是石头！”的玩家在一起，才能激活魔古雕像，使其与你交战并使用特殊技能。",
+		-- TODO: tw = "",
+	},
+});
+local KILL_THE_CONSTRUCTS_THE_ORB_IN_THE_MIDDLE_DESCRIPTION = createLocalizationString({
+	readable = "Kill the constructs, the orb in the middle will give you a damage boost and the green o...",
+	constant = "KILL_THE_CONSTRUCTS_THE_ORB_IN_THE_MIDDLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Kill the constructs, the orb in the middle will give you a damage boost and the green orbs will heal you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀这些构造体，中间的宝珠会为你提供伤害加成，绿色宝珠则会治疗你。",
+		-- TODO: tw = "",
+	},
+});
+local THESE_ARENT_REALLY_RARES_THEYRE_ELITE_QUEST_MOBS_DESCRIPTION = createLocalizationString({
+	readable = "These aren't really rares, they're elite quest mobs that are only available on certain...",
+	constant = "THESE_ARENT_REALLY_RARES_THEYRE_ELITE_QUEST_MOBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These aren't really rares, they're elite quest mobs that are only available on certain days when their respective quest chain is active.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "它们并不是真正的稀有怪物，而是精英任务怪物，只在各自任务链激活的特定日子出现。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_A_NUMBER_OF_PANDARIAN_CRAFTING_REAGENTS_HERBS_DESCRIPTION = createLocalizationString({
+	readable = "Contains a number of Pandarian crafting reagents, herbs, and ore.",
+	constant = "CONTAINS_A_NUMBER_OF_PANDARIAN_CRAFTING_REAGENTS_HERBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains a number of Pandarian crafting reagents, herbs, and ore.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含若干潘达利亚制作材料、草药和矿石。",
+		-- TODO: tw = "",
+	},
+});
+
 -------------------------------------------------------------------
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
@@ -28,7 +120,7 @@ local function RemovedWithSOO(t)
 end
 root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSION.MOP, {
 	header(HEADERS.Faction, FACTION_GOLDEN_LOTUS, {
-		description = "The Golden Lotus are a mysterious society of pandaren who are guardians of the Vale of Eternal Blossoms. Members of the Golden Lotus are handpicked by the August Celestials to help them keep an eye on the vale, and the pandaren see it as a huge honor to be chosen as a member of the sacred order.",
+		description = THE_GOLDEN_LOTUS_ARE_A_MYSTERIOUS_SOCIETY_OF_DESCRIPTION,
 		maps = {
 			VALE_OF_ETERNAL_BLOSSOMS,
 			VALE_OF_ETERNAL_BLOSSOMS_GUO_LAI_HALLS,
@@ -45,7 +137,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					},
 					coord = { 24.4, 28.0, VALE_OF_ETERNAL_BLOSSOMS },
 					-- #if MOP
-					description = "You need to be on or near someone on the quest That's Not a Rock! in order to activate the mogu statues so that they'll engage you and use their special ability.",
+					description = YOU_NEED_TO_BE_ON_OR_NEAR_SOMEONE_DESCRIPTION,
 					-- #endif
 				}),
 				ach(7320, {	-- Dog Pile
@@ -1650,7 +1742,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 					lvl = lvlsquish(90, 90, 30),
 					groups = {
 						objective(1, {	-- 0/1 Passed Trial of the Constructs
-							description = "Kill the constructs, the orb in the middle will give you a damage boost and the green orbs will heal you.",
+							description = KILL_THE_CONSTRUCTS_THE_ORB_IN_THE_MIDDLE_DESCRIPTION,
 							provider = { "n", 60403 },	-- Zhi the Harmonious <Caretaker>
 							coord = { 44.79, 76.34, VALE_OF_ETERNAL_BLOSSOMS },
 						}),
@@ -1804,7 +1896,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 				})),
 			}),
 			n(RARES, {
-				description = "These aren't really rares, they're elite quest mobs that are only available on certain days when their respective quest chain is active.",
+				description = THESE_ARENT_REALLY_RARES_THEYRE_ELITE_QUEST_MOBS_DESCRIPTION,
 				groups = {
 					n(58778, {	-- Aetha <Spirit of the Golden Winds>
 						coord = { 35.0, 89.9, VALE_OF_ETERNAL_BLOSSOMS },
@@ -2048,7 +2140,7 @@ root(ROOTS.ExpansionFeatures, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSI
 			}),
 			n(ZONE_DROPS, {
 				applyclassicphase(MOP_PHASE_SIEGE_OF_ORGRIMMAR, i(103624, {	-- Treasures of the Vale
-					description = "Contains a number of Pandarian crafting reagents, herbs, and ore.",
+					description = CONTAINS_A_NUMBER_OF_PANDARIAN_CRAFTING_REAGENTS_HERBS_DESCRIPTION,
 					timeline = { ADDED_5_4_0 },
 					crs = {
 						58778,	-- Aetha

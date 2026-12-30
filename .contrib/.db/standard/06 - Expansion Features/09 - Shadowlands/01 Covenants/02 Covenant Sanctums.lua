@@ -2,9 +2,65 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_REWARDS_ARE_SHARED_ACROSS_COVENANTS_DESCRIPTION = createLocalizationString({
+	readable = "These rewards are shared across Covenants.",
+	constant = "THESE_REWARDS_ARE_SHARED_ACROSS_COVENANTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These rewards are shared across Covenants.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些奖励在各大盟约之间共享。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_ONLY_SPAWN_AFTER_COMPLETING_THE_QUEST_A_DESCRIPTION = createLocalizationString({
+	readable = "Can only spawn after completing the quest A Defector's Request'(64963).",
+	constant = "CAN_ONLY_SPAWN_AFTER_COMPLETING_THE_QUEST_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can only spawn after completing the quest |cFFFFD700A Defector's Request'(64963)|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在完成任务|cFFFFD700叛逃者的请求'(64963)|r后才会刷新。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_APPEAR_WHEN_ON_CERTAIN_TRAINING_CALLINGS_ROUGHLY_DESCRIPTION = createLocalizationString({
+	readable = "Can appear when on certain Training callings. Roughly every 5 minutes, upon exiting com...",
+	constant = "CAN_APPEAR_WHEN_ON_CERTAIN_TRAINING_CALLINGS_ROUGHLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can appear when on certain Training callings. Roughly every 5 minutes, upon exiting combat, your trainee will call your attention to something they've discovered.\n\nOften contains potions, leveling and rarity charms for pets, or food.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在进行某些“训练”召唤任务时可能出现。大约每5分钟，在退出战斗后，你的学徒会请你注意他们发现的东西。\n\n通常包含药水、宠物升级和稀有度护符，或食物。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 	n(COVENANT_SANCTUMS, {
-		description = "These rewards are shared across Covenants.",
+		description = THESE_REWARDS_ARE_SHARED_ACROSS_COVENANTS_DESCRIPTION,
 		groups = {
 			n(ACHIEVEMENTS, {
 				ach(14835),	-- A Resolute Bond
@@ -191,7 +247,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 					i(185942),	-- Sinheart Choker
 					i(187821, {	-- Bar-Fusan's Hackblade
 						sourceQuests = { 64963 },	-- A Defector's Request
-						description = "Can only spawn after completing the quest |cFFFFD700A Defector's Request'(64963)|r.",
+						description = CAN_ONLY_SPAWN_AFTER_COMPLETING_THE_QUEST_A_DESCRIPTION,
 					}),
 					i(190178, {	-- Pouch of Protogenic Provisions
 						timeline = { ADDED_9_2_0 },
@@ -200,7 +256,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 			}),
 			n(COVENANT_CALLINGS, {
 				n(175390, {	-- Dirty Glinting Object
-					description = "Can appear when on certain Training callings. Roughly every 5 minutes, upon exiting combat, your trainee will call your attention to something they've discovered.\n\nOften contains potions, leveling and rarity charms for pets, or food.",
+					description = CAN_APPEAR_WHEN_ON_CERTAIN_TRAINING_CALLINGS_ROUGHLY_DESCRIPTION,
 					crs = {
 						-- Confirmed Follower ID's which will drop the loot objects
 						170035,	-- Deos [Kyrian]

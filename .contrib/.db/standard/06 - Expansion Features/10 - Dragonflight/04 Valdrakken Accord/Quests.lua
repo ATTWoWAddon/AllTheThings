@@ -113,7 +113,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}, {	-- RENOWN 5 --
 					q(71210, {	-- To Dragonbane Keep!
 						-- #if BEFORE 10.2.6
-						description = "Spawns Anywhere on Dragon Isles.",
+						description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 						-- #endif
 						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
 						-- #if AFTER 10.2.6
@@ -161,7 +161,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}, {	-- RENOWN 7 --
 					q(71227, {	-- Aerial Challenges
 						-- #if BEFORE 10.2.6
-						description = "Spawns Anywhere on Dragon Isles.",
+						description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 						-- #endif
 						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
 						-- #if AFTER 10.2.6
@@ -255,7 +255,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}, {	-- RENOWN 12 --
 					q(68794, {	-- Ally of Dragons
 						-- #if BEFORE 10.2.6
-						description = "Spawns Anywhere on Dragon Isles.",
+						description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 						-- #endif
 						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
 						-- #if AFTER 10.2.6
@@ -880,7 +880,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 				}, {	-- RENOWN 19 --
 					q(66620, {	-- Emerald Summons
 						-- #if BEFORE 10.2.6
-						description = "Spawns Anywhere on Dragon Isles.",
+						description = [[~L.SPAWNS_ANYWHERE_ON_DRAGON_ISLES_DESCRIPTION]],
 						-- #endif
 						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
 						-- #if AFTER 10.2.6

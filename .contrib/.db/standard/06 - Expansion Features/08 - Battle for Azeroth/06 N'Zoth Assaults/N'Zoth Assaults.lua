@@ -4,6 +4,387 @@
 
 -- Everything in this section should be common to both Vale and Uldum N'Zoth
 -- assault and tagged with location information
+
+-- Descriptions used by this file.
+local SHARES_A_SPAWN_WITH_ACOLYTE_OF_NZOTH_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Acolyte of N'Zoth.",
+	constant = "SHARES_A_SPAWN_WITH_ACOLYTE_OF_NZOTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Acolyte of N'Zoth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与恩佐斯的侍僧共享刷新点。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_BLACK_EMPIRE_ASSASSIN_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Black Empire Assassin.",
+	constant = "SHARES_A_SPAWN_WITH_BLACK_EMPIRE_ASSASSIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Black Empire Assassin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与黑帝国刺客共享刷新点。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_BLACK_EMPIRE_BEHEADER_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Black Empire Beheader.",
+	constant = "SHARES_A_SPAWN_WITH_BLACK_EMPIRE_BEHEADER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Black Empire Beheader.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与黑帝国斩首者共享刷新点。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_DOESNT_APPEAR_TO_SHARE_A_SPAWN_WITH_DESCRIPTION = createLocalizationString({
+	readable = "This doesn't appear to share a spawn with any other mob, but it's an elite shark that s...",
+	constant = "THIS_DOESNT_APPEAR_TO_SHARE_A_SPAWN_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This doesn't appear to share a spawn with any other mob, but it's an elite shark that spawns off the southern coast of Uldum. It can swim very far out, close to fatigue waters, so if you're searching for Corrupted Bloodseeker it may be helpful to follow the outside edge rather than sticking to the coast.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "它似乎不会与任何其他怪物共享刷新，但这是一条刷新在奥丹姆南部海岸外的精英鲨鱼。它能游到很远的地方，接近疲劳水域，所以如果你在寻找腐化寻血者，沿着外围边缘而不是紧贴海岸可能会更有帮助。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_NZOTH_BONESTRIPPER_FOUND_IN_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with N'Zoth Bonestripper. Found in most water locations.",
+	constant = "SHARES_A_SPAWN_WITH_NZOTH_BONESTRIPPER_FOUND_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with N'Zoth Bonestripper. Found in most water locations.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与恩佐斯碎骨者共享刷新。常见于大多数水域。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_FACELESS_DESPOILER_AND_MIND_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Faceless Despoiler and Mind Eater. Can also result in Corrupted Min...",
+	constant = "SHARES_A_SPAWN_WITH_FACELESS_DESPOILER_AND_MIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Faceless Despoiler and Mind Eater. Can also result in Corrupted Mind Eater spawning.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与无面掠夺者和噬心者共享刷新。也可能刷新出腐化噬心者。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_FACELESS_DOMINATOR_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Faceless Dominator.",
+	constant = "SHARES_A_SPAWN_WITH_FACELESS_DOMINATOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Faceless Dominator.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与无面统御者共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_KTHIR_DOOMSAYER_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with K'thir Doomsayer.",
+	constant = "SHARES_A_SPAWN_WITH_KTHIR_DOOMSAYER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with K'thir Doomsayer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与克希尔末日预言者共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_BURBLING_FLESHBEAST_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Burbling Fleshbeast.",
+	constant = "SHARES_A_SPAWN_WITH_BURBLING_FLESHBEAST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Burbling Fleshbeast.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与咕噜血肉兽共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_FACELESS_JAILER_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Faceless Jailer.",
+	constant = "SHARES_A_SPAWN_WITH_FACELESS_JAILER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Faceless Jailer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与无面狱卒共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_MIND_EATER_AND_FACELESS_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Mind Eater and Faceless Despoiler. Can also result in Corrupted Des...",
+	constant = "SHARES_A_SPAWN_WITH_MIND_EATER_AND_FACELESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Mind Eater and Faceless Despoiler. Can also result in Corrupted Despoiler spawning.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与噬心者和无面掠夺者共享刷新。也可能刷新出腐化掠夺者。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_VOIDWARPED_NEFERSET_AND_VOIDWARPED_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Voidwarped Neferset and Voidwarped Neferset High Guard.",
+	constant = "SHARES_A_SPAWN_WITH_VOIDWARPED_NEFERSET_AND_VOIDWARPED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Voidwarped Neferset and Voidwarped Neferset High Guard.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与虚空扭曲的奈斐赛特和虚空扭曲的奈斐赛特高阶卫兵共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_FOUL_OBSERVER_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Foul Observer.",
+	constant = "SHARES_A_SPAWN_WITH_FOUL_OBSERVER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Foul Observer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与污秽观察者共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_OOZING_PUTREFACTION_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Oozing Putrefaction.",
+	constant = "SHARES_A_SPAWN_WITH_OOZING_PUTREFACTION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Oozing Putrefaction.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与渗液腐败体共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_BLACK_EMPIRE_CONJURERS_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Black Empire Conjurers.",
+	constant = "SHARES_A_SPAWN_WITH_BLACK_EMPIRE_CONJURERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Black Empire Conjurers.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与黑帝国咒术师共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_BLACK_EMPIRE_THAUMATURGE_AND_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Black Empire Thaumaturge and Black Empire Conjurer.",
+	constant = "SHARES_A_SPAWN_WITH_BLACK_EMPIRE_THAUMATURGE_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Black Empire Thaumaturge and Black Empire Conjurer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与黑帝国奇术师和黑帝国咒术师共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_KTHIR_THOUGHTSTEALER_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with K'thir Thoughtstealer.",
+	constant = "SHARES_A_SPAWN_WITH_KTHIR_THOUGHTSTEALER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with K'thir Thoughtstealer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与克希尔窃思者共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_TENTACLE_TORMENTORS_FOUND_OFF_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Tentacle Tormentors, found off the southern coast of Uldum.",
+	constant = "SHARES_A_SPAWN_WITH_TENTACLE_TORMENTORS_FOUND_OFF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Tentacle Tormentors, found off the southern coast of Uldum.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与触须折磨者共享刷新，位于奥丹姆南部海岸附近。",
+		-- TODO: tw = "",
+	},
+});
+local SHARES_A_SPAWN_WITH_VOIDWARPED_WATCHER_DESCRIPTION = createLocalizationString({
+	readable = "Shares a spawn with Voidwarped Watcher.",
+	constant = "SHARES_A_SPAWN_WITH_VOIDWARPED_WATCHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shares a spawn with Voidwarped Watcher.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与虚空扭曲的观察者共享刷新。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_ONCE_A_WEEK_UPON_COMPLETION_OF_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "Awarded once a week upon completion of your first Visions of Darkness quest.",
+	constant = "AWARDED_ONCE_A_WEEK_UPON_COMPLETION_OF_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded once a week upon completion of your first Visions of Darkness quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每周首次完成黑暗幻象任务时奖励一次。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_FROM_SCHOOLS_OF_FISH_IN_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught from schools of fish in a zone currently affected by a N'Zoth Assault.",
+	constant = "CAN_BE_CAUGHT_FROM_SCHOOLS_OF_FISH_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught from schools of fish in a zone currently affected by a N'Zoth Assault.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在当前受恩佐斯突袭影响的区域中从鱼群钓到。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 	n(NZOTH_ASSAULTS, {
 		maps = {
@@ -28,7 +409,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 				}),
 				ach(14159, {	-- Combating the Corruption
 					crit(47211, {		-- Corrupted Acolyte slain
-						description = "Shares a spawn with Acolyte of N'Zoth.",
+						description = SHARES_A_SPAWN_WITH_ACOLYTE_OF_NZOTH_DESCRIPTION,
 						cr = 162249,	-- Corrupted Acolyte
 						coords = {
 							{ 49.5, 39.9, NZOTH_ASSAULT_ULDUM },
@@ -49,7 +430,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47212, {		-- Corrupted Assassin slain
-						description = "Shares a spawn with Black Empire Assassin.",
+						description = SHARES_A_SPAWN_WITH_BLACK_EMPIRE_ASSASSIN_DESCRIPTION,
 						cr = 162250,	-- Corrupted Assassin
 						coords = {
 							{ 51.7, 71.1, NZOTH_ASSAULT_ULDUM },
@@ -68,7 +449,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47213, {		-- Corrupted Beheader slain
-						description = "Shares a spawn with Black Empire Beheader.",
+						description = SHARES_A_SPAWN_WITH_BLACK_EMPIRE_BEHEADER_DESCRIPTION,
 						cr = 162252,	-- Corrupted Beheader
 						coords = {
 							{ 58.4, 42.8, NZOTH_ASSAULT_ULDUM },
@@ -85,7 +466,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47214,	{		-- Corrupted Bloodseeker slain
-						description = "This doesn't appear to share a spawn with any other mob, but it's an elite shark that spawns off the southern coast of Uldum. It can swim very far out, close to fatigue waters, so if you're searching for Corrupted Bloodseeker it may be helpful to follow the outside edge rather than sticking to the coast.",
+						description = THIS_DOESNT_APPEAR_TO_SHARE_A_SPAWN_WITH_DESCRIPTION,
 						cr = 162290,	-- Corrupted Bloodseeker
 						coords = {
 							{ 13.8, 63.6, NZOTH_ASSAULT_ULDUM },
@@ -94,7 +475,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47215,	{		-- Corrupted Bonestripper slain
-						description = "Shares a spawn with N'Zoth Bonestripper. Found in most water locations.",
+						description = SHARES_A_SPAWN_WITH_NZOTH_BONESTRIPPER_FOUND_IN_DESCRIPTION,
 						cr = 159087,	-- Corrupted Bonestripper
 						coords = {
 							{ 55.7, 43.8, NZOTH_ASSAULT_ULDUM },
@@ -111,7 +492,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47216,	{		-- Corrupted Despoiler slain
-						description = "Shares a spawn with Faceless Despoiler and Mind Eater. Can also result in Corrupted Mind Eater spawning.",
+						description = SHARES_A_SPAWN_WITH_FACELESS_DESPOILER_AND_MIND_DESCRIPTION,
 						cr = 156709,	-- Corrupted Despoiler
 						coords = {
 							{ 59.5, 47.4, NZOTH_ASSAULT_ULDUM },
@@ -142,7 +523,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47217,	{		-- Corrupted Dominator slain
-						description = "Shares a spawn with Faceless Dominator.",
+						description = SHARES_A_SPAWN_WITH_FACELESS_DOMINATOR_DESCRIPTION,
 						cr = 162246,	-- Corrupted Dominator
 						coords = {
 							{ 63.0, 71.0, NZOTH_ASSAULT_ULDUM },
@@ -154,7 +535,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47218, {		-- Corrupted Doomsayer slain
-						description = "Shares a spawn with K'thir Doomsayer.",
+						description = SHARES_A_SPAWN_WITH_KTHIR_DOOMSAYER_DESCRIPTION,
 						cr = 162244,	-- Corrupted Doomsayer
 						coords = {
 							{ 60.8, 71.5, NZOTH_ASSAULT_ULDUM },
@@ -181,7 +562,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47219, {		-- Corrupted Fleshbeast slain
-						description = "Shares a spawn with Burbling Fleshbeast.",
+						description = SHARES_A_SPAWN_WITH_BURBLING_FLESHBEAST_DESCRIPTION,
 						cr = 158632,	-- Corrupted Fleshbeast
 						coords = {
 							{ 59.5, 48.6, NZOTH_ASSAULT_ULDUM },
@@ -205,7 +586,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47220, {		-- Corrupted Jailer slain
-						description = "Shares a spawn with Faceless Jailer.",
+						description = SHARES_A_SPAWN_WITH_FACELESS_JAILER_DESCRIPTION,
 						cr = 162247,	-- Corrupted Jailer
 						coords = {
 							{ 60.8, 71.5, NZOTH_ASSAULT_ULDUM },
@@ -215,7 +596,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47221, {		-- Corrupted Mind Eater slain
-						description = "Shares a spawn with Mind Eater and Faceless Despoiler. Can also result in Corrupted Despoiler spawning.",
+						description = SHARES_A_SPAWN_WITH_MIND_EATER_AND_FACELESS_DESCRIPTION,
 						cr = 162243,	-- Corrupted Mind Eater
 						coords = {
 							{ 59.5, 47.4, NZOTH_ASSAULT_ULDUM },
@@ -246,7 +627,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47222, {		-- Corrupted Neferset Guard slain
-						description = "Shares a spawn with Voidwarped Neferset and Voidwarped Neferset High Guard.",
+						description = SHARES_A_SPAWN_WITH_VOIDWARPED_NEFERSET_AND_VOIDWARPED_DESCRIPTION,
 						cr = 158531,	-- Corrupted Neferset Guard
 						coords = {
 							{ 50.9, 82.9, NZOTH_ASSAULT_ULDUM },
@@ -264,7 +645,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47223, {		-- Corrupted Observer slain
-						description = "Shares a spawn with Foul Observer.",	-- add Vale mob to description (can't remember what it's called, the eye mob ugh)
+						description = SHARES_A_SPAWN_WITH_FOUL_OBSERVER_DESCRIPTION,	-- add Vale mob to description (can't remember what it's called, the eye mob ugh)
 						cr = 162254,	-- Corrupted Observer
 						coords = {
 							{ 55.4, 51.0, NZOTH_ASSAULT_ULDUM },
@@ -291,7 +672,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47224, {		-- Corrupted Putrefaction slain
-						description = "Shares a spawn with Oozing Putrefaction.",
+						description = SHARES_A_SPAWN_WITH_OOZING_PUTREFACTION_DESCRIPTION,
 						cr = 158706,	-- Corrupted Putrefaction
 						coords = {
 							{ 59.3, 41.4, NZOTH_ASSAULT_ULDUM },
@@ -302,7 +683,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47225, {		-- Corrupted Summoner slain
-						description = "Shares a spawn with Black Empire Conjurers.",
+						description = SHARES_A_SPAWN_WITH_BLACK_EMPIRE_CONJURERS_DESCRIPTION,
 						cr = 162251,	-- Corrupted Summoner
 						coords = {
 							{ 58.9, 46.2, NZOTH_ASSAULT_ULDUM },
@@ -322,7 +703,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47226, {		-- Corrupted Thaumaturge slain
-						description = "Shares a spawn with Black Empire Thaumaturge and Black Empire Conjurer.",
+						description = SHARES_A_SPAWN_WITH_BLACK_EMPIRE_THAUMATURGE_AND_DESCRIPTION,
 						cr = 162253,	-- Corrupted Thaumaturge
 						coords = {
 							{ 51.9, 70.3, NZOTH_ASSAULT_ULDUM },
@@ -341,7 +722,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 					}),
 					crit(47227, {		-- Corrupted Thoughtstealer slain
-						description = "Shares a spawn with K'thir Thoughtstealer.",
+						description = SHARES_A_SPAWN_WITH_KTHIR_THOUGHTSTEALER_DESCRIPTION,
 						coords = {
 							{ 62.7, 75.4, NZOTH_ASSAULT_ULDUM },
 							{ 61.0, 72.0, NZOTH_ASSAULT_ULDUM },
@@ -353,7 +734,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						cr = 162241,	-- Corrupted Thoughtstealer
 					}),
 					crit(47228, {		-- Corrupted Tormentor slain	-- TODO:  Add coords
-						description = "Shares a spawn with Tentacle Tormentors, found off the southern coast of Uldum.",
+						description = SHARES_A_SPAWN_WITH_TENTACLE_TORMENTORS_FOUND_OFF_DESCRIPTION,
 						coords = {
 							{ 13.0, 64.6, NZOTH_ASSAULT_ULDUM },
 							{ 32.6, 73.2, NZOTH_ASSAULT_ULDUM },
@@ -364,7 +745,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						cr = 162245,	-- Corrupted Tormentor
 					}),
 					crit(47229, {		-- Corrupted Watcher slain
-						description = "Shares a spawn with Voidwarped Watcher.",
+						description = SHARES_A_SPAWN_WITH_VOIDWARPED_WATCHER_DESCRIPTION,
 						coords = {
 							{ 61.8, 73.0, NZOTH_ASSAULT_ULDUM },
 							{ 63.4, 72.9, NZOTH_ASSAULT_ULDUM },
@@ -413,7 +794,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 								provider = { "n", 160088 },	-- Darkglare Watcher
 							}),
 							i(174288, {	-- Breath of Everlasting Spirit (once a week)
-								description = "Awarded once a week upon completion of your first Visions of Darkness quest.",
+								description = AWARDED_ONCE_A_WEEK_UPON_COMPLETION_OF_YOUR_DESCRIPTION,
 							}),
 						},
 					}),
@@ -445,7 +826,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 								},
 							}),
 							i(174288, {	-- Breath of Everlasting Spirit (once a week)
-								description = "Awarded once a week upon completion of your first Visions of Darkness quest.",
+								description = AWARDED_ONCE_A_WEEK_UPON_COMPLETION_OF_YOUR_DESCRIPTION,
 							}),
 						},
 					}),
@@ -461,7 +842,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 						groups = {
 							i(174288, {	-- Breath of Everlasting Spirit (once a week)
-								description = "Awarded once a week upon completion of your first Visions of Darkness quest.",
+								description = AWARDED_ONCE_A_WEEK_UPON_COMPLETION_OF_YOUR_DESCRIPTION,
 							}),
 						},
 					}),
@@ -494,7 +875,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 								},
 							}),
 							i(174288, {	-- Breath of Everlasting Spirit (once a week)
-								description = "Awarded once a week upon completion of your first Visions of Darkness quest.",
+								description = AWARDED_ONCE_A_WEEK_UPON_COMPLETION_OF_YOUR_DESCRIPTION,
 							}),
 						},
 					}),
@@ -511,7 +892,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 						},
 						groups = {
 							i(174288, {	-- Breath of Everlasting Spirit (once a week)
-								description = "Awarded once a week upon completion of your first Visions of Darkness quest.",
+								description = AWARDED_ONCE_A_WEEK_UPON_COMPLETION_OF_YOUR_DESCRIPTION,
 							}),
 						},
 					}),
@@ -525,7 +906,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.BFA, {
 			n(PROFESSIONS, {
 				prof(FISHING, {
 					i(174456, {	-- Gloop (PET!)
-						description = "Can be caught from schools of fish in a zone currently affected by a N'Zoth Assault.",
+						description = CAN_BE_CAUGHT_FROM_SCHOOLS_OF_FISH_IN_DESCRIPTION,
 					}),
 				}),
 			}),

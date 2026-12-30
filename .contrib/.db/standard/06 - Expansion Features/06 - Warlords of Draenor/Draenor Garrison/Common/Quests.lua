@@ -2,6 +2,242 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local OFFERED_IF_YOU_HAVE_NOT_COMPLETED_THE_RING_DESCRIPTION = createLocalizationString({
+	readable = "Offered if you have NOT completed The Ring of Trials in Nagrand or the Stonemaul Arena...",
+	constant = "OFFERED_IF_YOU_HAVE_NOT_COMPLETED_THE_RING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered if you have NOT completed |cFFFFD700The Ring of Trials|r in Nagrand or the |cFFFFD700Stonemaul Arena|r bonus objective in Gorgrond.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你尚未完成纳格兰的|cFFFFD700试炼竞技场|r或戈尔隆德的|cFFFFD700石槌竞技场|r奖励目标，则会提供此任务。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_IF_YOU_COMPLETE_THE_RING_OF_TRIALS_DESCRIPTION = createLocalizationString({
+	readable = "Offered if you complete The Ring of Trials in Nagrand.",
+	constant = "OFFERED_IF_YOU_COMPLETE_THE_RING_OF_TRIALS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered if you complete |cFFFFD700The Ring of Trials|r in Nagrand.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你完成纳格兰的|cFFFFD700试炼竞技场|r，则会提供此任务。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_IF_YOU_COMPLETE_THE_STONEMAUL_ARENA_BONUS_DESCRIPTION = createLocalizationString({
+	readable = "Offered if you complete the Stonemaul Arena bonus objective in Gorgrond.",
+	constant = "OFFERED_IF_YOU_COMPLETE_THE_STONEMAUL_ARENA_BONUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered if you complete the |cFFFFD700Stonemaul Arena|r bonus objective in Gorgrond.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你完成戈尔隆德的|cFFFFD700石槌竞技场|r奖励目标，则会提供此任务。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_IF_YOU_COMPLETE_THE_RING_OF_TRIALS_0AE7F_DESCRIPTION = createLocalizationString({
+	readable = "Offered if you complete The Ring of Trials in Nagrand and the Stonemaul Arena bonus obj...",
+	constant = "OFFERED_IF_YOU_COMPLETE_THE_RING_OF_TRIALS_0AE7F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered if you complete |cFFFFD700The Ring of Trials|r in Nagrand and the |cFFFFD700Stonemaul Arena|r bonus objective in Gorgrond.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你完成纳格兰的|cFFFFD700试炼竞技场|r和戈尔隆德的|cFFFFD700石槌竞技场|r奖励目标，则会提供此任务。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_GRANTED_UPON_ENTERING_YOUR_GARRISON_DESCRIPTION = createLocalizationString({
+	readable = "Automatically granted upon entering your garrison.",
+	constant = "AUTOMATICALLY_GRANTED_UPON_ENTERING_YOUR_GARRISON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically granted upon entering your garrison.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "进入你的要塞时自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local AUTOMATICALLY_GRANTED_UPON_UPGRADING_YOUR_GARRISON_TO_RANK_DESCRIPTION = createLocalizationString({
+	readable = "Automatically granted upon upgrading your garrison to Rank 3.",
+	constant = "AUTOMATICALLY_GRANTED_UPON_UPGRADING_YOUR_GARRISON_TO_RANK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Automatically granted upon upgrading your garrison to Rank 3.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将要塞升级到 3 级时自动获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_SATCHEL_IS_AN_AWARD_FROM_SOME_OF_DESCRIPTION = createLocalizationString({
+	readable = "This satchel is an award from some of the weekly garrison raid quests that can be picke...",
+	constant = "THIS_SATCHEL_IS_AN_AWARD_FROM_SOME_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This satchel is an award from some of the weekly garrison raid quests that can be picked up from High Overlord Saurfang and Muradin Bronzebeard.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个挎包是部分要塞突袭周常任务的奖励，这些任务可以从萨鲁法尔大王和穆拉丁·铜须处接取。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_A_CHANCE_TO_BE_REWARDED_WHEN_KILLING_DESCRIPTION = createLocalizationString({
+	readable = "Has a chance to be rewarded when killing the target NPC of certain Daily Quests from th...",
+	constant = "HAS_A_CHANCE_TO_BE_REWARDED_WHEN_KILLING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a chance to be rewarded when killing the target NPC of certain Daily Quests from the special visitor in the Garrison. May also drop on repeat kills while on the respective quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀要塞中特殊访客提供的某些日常任务的目标非玩家角色时，有几率获得奖励。在接取相应任务期间重复击杀也可能掉落。",
+		-- TODO: tw = "",
+	},
+});
+local MURADIN_BRONZEBEARD_HAS_A_CHANCE_TO_SPAWN_IN_DESCRIPTION = createLocalizationString({
+	readable = "Muradin Bronzebeard has a chance to spawn in your garrison daily, or you can find someo...",
+	constant = "MURADIN_BRONZEBEARD_HAS_A_CHANCE_TO_SPAWN_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Muradin Bronzebeard has a chance to spawn in your garrison daily, or you can find someone with him spawned and join their garrison. He starts a weekly raid quest which will either have Greater Bounty Spoils or Apexis Crystals as a reward.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "穆拉丁·铜须每天有几率在你的要塞中出现，你也可以找到已将其刷出的玩家并加入对方的要塞。他会开启一个每周团队副本任务，奖励为大型悬赏战利品或埃匹希斯水晶。",
+		-- TODO: tw = "",
+	},
+});
+local HIGH_OVERLORD_SAURFANG_HAS_A_CHANCE_TO_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "High Overlord Saurfang has a chance to spawn in your garrison daily, or you can find so...",
+	constant = "HIGH_OVERLORD_SAURFANG_HAS_A_CHANCE_TO_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "High Overlord Saurfang has a chance to spawn in your garrison daily, or you can find someone with him spawned and join their garrison. He starts a weekly raid quest which will either have Greater Bounty Spoils or Apexis Crystals as a reward.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "高阶督军萨鲁法尔每天有几率在你的要塞中出现，你也可以找到已将其刷出的玩家并加入对方的要塞。他会开启一个每周团队副本任务，奖励为大型悬赏战利品或埃匹希斯水晶。",
+		-- TODO: tw = "",
+	},
+});
+local BECOMES_AVAILABLE_AFTER_COMPLETING_ANY_SECONDARY_PROFESSION_INTR_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available after completing any secondary profession intro quest.",
+	constant = "BECOMES_AVAILABLE_AFTER_COMPLETING_ANY_SECONDARY_PROFESSION_INTR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available after completing any secondary profession intro quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成任意次要专业的入门任务后即可接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_ONLY_AVAILABLE_TO_CHARACTERS_WHO_DESCRIPTION = createLocalizationString({
+	readable = "This quest is only available to characters who used a character boost during Warlords o...",
+	constant = "THIS_QUEST_IS_ONLY_AVAILABLE_TO_CHARACTERS_WHO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is only available to characters who used a character boost during Warlords of Draenor leading into Legion. If you receive this quest on a character that did NOT use a boost during that time, please report in the errors channel of the discord!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务仅对在从《德拉诺之王》到《军团再临》的过渡期间使用过角色直升的角色开放。如果你在未于该时间段使用过角色直升的角色身上接到了此任务，请在 Discord 的错误反馈频道中报告！",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_HAVE_COMPREHENSIVE_CONSTRUCTION_OUTPOST_GUIDE_DESCRIPTION = createLocalizationString({
+	readable = "You need to have Comprehensive Construction Outpost Guide (item 116395) in your inventory.",
+	constant = "YOU_NEED_TO_HAVE_COMPREHENSIVE_CONSTRUCTION_OUTPOST_GUIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to have Comprehensive Construction Outpost Guide (item 116395) in your inventory.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要在背包中持有《前哨站综合建造指南》（物品 116395）。",
+		-- TODO: tw = "",
+	},
+});
+
 local GARRISON_CAMPAIGN = createHeader({
 	readable = "Garrison Campaign",
 	icon = 1032149,
@@ -1541,7 +1777,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 
 				-- The Ring of Blood
 				q(36219, {	-- Garrison Campaign: The Ring of Blood
-					description = "Offered if you have NOT completed |cFFFFD700The Ring of Trials|r in Nagrand or the |cFFFFD700Stonemaul Arena|r bonus objective in Gorgrond.",
+					description = OFFERED_IF_YOU_HAVE_NOT_COMPLETED_THE_RING_DESCRIPTION,
 					provider = { "o", 234243 },	-- Overly Gaudy Note
 					coords = {
 						{ 34.4, 32.8, LUNARFALL },
@@ -1549,7 +1785,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 				}),
 				q(36280, {	-- Garrison Campaign: The Ring of Blood
-					description = "Offered if you complete |cFFFFD700The Ring of Trials|r in Nagrand.",
+					description = OFFERED_IF_YOU_COMPLETE_THE_RING_OF_TRIALS_DESCRIPTION,
 					provider = { "o", 234243 },	-- Overly Gaudy Note
 					coords = {
 						{ 34.4, 32.8, LUNARFALL },
@@ -1557,7 +1793,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 				}),
 				q(36281, {	-- Garrison Campaign: The Ring of Blood
-					description = "Offered if you complete the |cFFFFD700Stonemaul Arena|r bonus objective in Gorgrond.",
+					description = OFFERED_IF_YOU_COMPLETE_THE_STONEMAUL_ARENA_BONUS_DESCRIPTION,
 					provider = { "o", 234243 },	-- Overly Gaudy Note
 					coords = {
 						{ 34.4, 32.8, LUNARFALL },
@@ -1565,7 +1801,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 				}),
 				q(36282, {	-- Garrison Campaign: The Ring of Blood
-					description = "Offered if you complete |cFFFFD700The Ring of Trials|r in Nagrand and the |cFFFFD700Stonemaul Arena|r bonus objective in Gorgrond.",
+					description = OFFERED_IF_YOU_COMPLETE_THE_RING_OF_TRIALS_0AE7F_DESCRIPTION,
 					provider = { "o", 234243 },	-- Overly Gaudy Note
 					coords = {
 						{ 34.4, 32.8, LUNARFALL },
@@ -1849,13 +2085,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 
 				-- War Council
 				q(38253, {	-- Garrison Campaign: War Council
-					description = "Automatically granted upon entering your garrison.",
+					description = AUTOMATICALLY_GRANTED_UPON_ENTERING_YOUR_GARRISON_DESCRIPTION,
 					sourceQuest = 36615,	-- My Very Own Castle
 					altQuests = { 40418 },	-- To Tanaan!
 					races = ALLIANCE_ONLY,
 				}),
 				q(38567, {	-- Garrison Campaign: War Council
-					description = "Automatically granted upon upgrading your garrison to Rank 3.",
+					description = AUTOMATICALLY_GRANTED_UPON_UPGRADING_YOUR_GARRISON_TO_RANK_DESCRIPTION,
 					sourceQuest = 36614,	-- My Very Own Fortress
 					altQuests = { 40417 },	-- To Tanaan!
 					races = HORDE_ONLY,
@@ -2038,7 +2274,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 			}),
 			n(SPECIAL, {
 				container(123975, {	-- Greater Bounty Spoils
-					description = "This satchel is an award from some of the weekly garrison raid quests that can be picked up from High Overlord Saurfang and Muradin Bronzebeard.",
+					description = THIS_SATCHEL_IS_AN_AWARD_FROM_SOME_OF_DESCRIPTION,
 					groups = {
 						i(114111, {	-- Formidable Armament
 							i(115335),	-- Formidable Axe
@@ -2194,11 +2430,11 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					},
 				}),
 				i(122191, {	-- Bloody Stack of Invitations
-					description = "Has a chance to be rewarded when killing the target NPC of certain Daily Quests from the special visitor in the Garrison. May also drop on repeat kills while on the respective quest.",
+					description = HAS_A_CHANCE_TO_BE_REWARDED_WHEN_KILLING_DESCRIPTION,
 					groups = { i(122190) },	-- Ring of Blood Invitation
 				}),
 				header(HEADERS.NPC,	89763, {	-- Muradin Bronzebeard
-					description = "Muradin Bronzebeard has a chance to spawn in your garrison daily, or you can find someone with him spawned and join their garrison. He starts a weekly raid quest which will either have Greater Bounty Spoils or Apexis Crystals as a reward.",
+					description = MURADIN_BRONZEBEARD_HAS_A_CHANCE_TO_SPAWN_IN_DESCRIPTION,
 					cr = 91196,	-- Muradin Bronzebeard
 					races = ALLIANCE_ONLY,
 					groups = bubbleDownFiltered({ coord = { 34.1, 32.6, LUNARFALL }, races = ALLIANCE_ONLY, qgs = { 91196, 89763 }},FILTERFUNC_questID,{
@@ -2383,7 +2619,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 					}),
 				}),
 				header(HEADERS.NPC, 89753, {	-- High Overlord Saurfang
-					description = "High Overlord Saurfang has a chance to spawn in your garrison daily, or you can find someone with him spawned and join their garrison. He starts a weekly raid quest which will either have Greater Bounty Spoils or Apexis Crystals as a reward.",
+					description = HIGH_OVERLORD_SAURFANG_HAS_A_CHANCE_TO_SPAWN_DESCRIPTION,
 					cr = 91195,	-- High Overlord Saurfang
 					races = HORDE_ONLY,
 					groups = bubbleDownFiltered({ coord = { 40.2, 56.7, FROSTWALL }, races = HORDE_ONLY, qgs = { 91195, 89753 }},FILTERFUNC_questID,{
@@ -3254,7 +3490,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				},
 			}),
 			q(36100, {	-- Building For Professions
-				description = "Becomes available after completing any secondary profession intro quest.",
+				description = BECOMES_AVAILABLE_AFTER_COMPLETING_ANY_SECONDARY_PROFESSION_INTR_DESCRIPTION,
 				sourceQuest = 34586,	-- Establish Your Garrison
 				qg = 77209,	-- Baros Alexston
 				coords = {
@@ -3266,7 +3502,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				DisablePartySync = true,
 			}),
 			q(37669, {	-- Building For Professions
-				description = "Becomes available after completing any secondary profession intro quest.",
+				description = BECOMES_AVAILABLE_AFTER_COMPLETING_ANY_SECONDARY_PROFESSION_INTR_DESCRIPTION,
 				sourceQuest = 34378,	-- Establish Your Garrison
 				qg = 78466,	-- Gazlowe
 				coords = {
@@ -4718,7 +4954,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				},
 			}),
 			q(40418, {	-- To Tanaan!
-				description = "This quest is only available to characters who used a character boost during Warlords of Draenor leading into Legion. If you receive this quest on a character that did NOT use a boost during that time, please report in the errors channel of the discord!",
+				description = THIS_QUEST_IS_ONLY_AVAILABLE_TO_CHARACTERS_WHO_DESCRIPTION,
 				sourceQuest = 36615,	-- My Very Own Castle
 				altQuests = { 38253 },	-- Garrison Campaign: War Council
 				races = ALLIANCE_ONLY,
@@ -4726,7 +4962,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				-- FOUND! Almost certainly a breadcrumb for WoD characters that used a Legion boost. Keeping note in here just in case we ever find additional conditions to pop it.
 			}),
 			q(40417, {	-- To Tanaan!
-				description = "This quest is only available to characters who used a character boost during Warlords of Draenor leading into Legion. If you receive this quest on a character that did NOT use a boost during that time, please report in the errors channel of the discord!",
+				description = THIS_QUEST_IS_ONLY_AVAILABLE_TO_CHARACTERS_WHO_DESCRIPTION,
 				sourceQuest = 36614,	-- My Very Own Fortress
 				altQuests = { 38567 },	-- Garrison Campaign: War Council
 				races = HORDE_ONLY,
@@ -4820,7 +5056,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.WOD, {
 				isDaily = true,
 			}),
 			q(37290, {	-- Upgrades in Ashran
-				description = "You need to have Comprehensive Construction Outpost Guide (item 116395) in your inventory.",
+				description = YOU_NEED_TO_HAVE_COMPREHENSIVE_CONSTRUCTION_OUTPOST_GUIDE_DESCRIPTION,
 				qg = 78466,	-- Gazlowe
 				coord = { 37.5, 50.3, FROSTWALL },	-- lvl 3
 				races = HORDE_ONLY,

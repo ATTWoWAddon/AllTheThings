@@ -2,6 +2,62 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local AFTER_COMPLETING_AZEROTH_NEEDS_YOU_RETURN_TO_DALARAN_DESCRIPTION = createLocalizationString({
+	readable = "After completing Azeroth Needs You, return to Dalaran and this NPC will approach you wi...",
+	constant = "AFTER_COMPLETING_AZEROTH_NEEDS_YOU_RETURN_TO_DALARAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After completing |cffffff00Azeroth Needs You|r, return to Dalaran and this NPC will approach you within a few seconds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成|cffffff00艾泽拉斯需要你|r后，返回达拉然，这名非玩家角色会在几秒内主动接近你。",
+		-- TODO: tw = "",
+	},
+});
+local COMPLETING_ALL_FIVE_LEVELS_OF_THE_PUZZLE_WILL_DESCRIPTION = createLocalizationString({
+	readable = "Completing all five levels of the puzzle will grant you a chest that contains the toy....",
+	constant = "COMPLETING_ALL_FIVE_LEVELS_OF_THE_PUZZLE_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Completing all five levels of the puzzle will grant you a chest that contains the toy.\n\nBoard Design (Stand in front of Puzzlemaster with your back to him):\n\n\n A B C D E\n F G H I J\n K L M N O\n P Q R S T\n U V W X Y\n\n\n Level 1: A, E, M, U, Y\n\n Level 2: C, K, M, O, W\n\n Level 3: B, K, L, O, V\n\n Level 4: A, E, F, G, H, I, J, K, O, Q, S, W\n\n Level 5: D, E, F, G, I, J, K, L, M, Q, R, S, U, W, X",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成全部五关谜题后，你将获得一个装有该玩具的宝箱。\n\n棋盘布局（站在谜题大师面前，背对着他）：\n\n\n A B C D E\n F G H I J\n K L M N O\n P Q R S T\n U V W X Y\n\n\n 第 1 关： A, E, M, U, Y\n\n 第 2 关： C, K, M, O, W\n\n 第 3 关： B, K, L, O, V\n\n 第 4 关： A, E, F, G, H, I, J, K, O, Q, S, W\n\n 第 5 关： D, E, F, G, I, J, K, L, M, Q, R, S, U, W, X",
+		-- TODO: tw = "",
+	},
+});
+local DEFEATING_THIS_NPC_IN_A_PET_BATTLE_AWARDS_DESCRIPTION = createLocalizationString({
+	readable = "Defeating this NPC in a pet battle awards the pet.",
+	constant = "DEFEATING_THIS_NPC_IN_A_PET_BATTLE_AWARDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Defeating this NPC in a pet battle awards the pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在宠物对战中击败这名非玩家角色即可获得该宠物。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 	n(CLASS_HALL, {
 		timeline = { ADDED_7_0_3 },
@@ -375,7 +431,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						}),
 						-- Learn Mission Table & Research
 						q(44544, {	-- Call of the Earthen Ring
-							description = "After completing |cffffff00Azeroth Needs You|r, return to Dalaran and this NPC will approach you within a few seconds.",
+							description = AFTER_COMPLETING_AZEROTH_NEEDS_YOU_RETURN_TO_DALARAN_DESCRIPTION,
 							sourceQuests = { 41510 },	-- Azeroth Needs You
 							provider = { "n", 114274 },	-- Mackay Firebeard
 							maps = { LEGION_DALARAN },
@@ -1138,7 +1194,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					}),
 					n(SPECIAL, {
 						n(103004, {	-- Puzzlemaster Lo <The Earthen Ring>
-							description = "Completing all five levels of the puzzle will grant you a chest that contains the toy.\n\nBoard Design (Stand in front of Puzzlemaster with your back to him):\n\n\n A B C D E\n F G H I J\n K L M N O\n P Q R S T\n U V W X Y\n\n\n Level 1: A, E, M, U, Y\n\n Level 2: C, K, M, O, W\n\n Level 3: B, K, L, O, V\n\n Level 4: A, E, F, G, H, I, J, K, O, Q, S, W\n\n Level 5: D, E, F, G, I, J, K, L, M, Q, R, S, U, W, X",
+							description = COMPLETING_ALL_FIVE_LEVELS_OF_THE_PUZZLE_WILL_DESCRIPTION,
 							coord = { 25.2, 50.2, THE_HEART_OF_AZEROTH },
 							groups = {
 								q(41071, {	-- Puzzle 01 Solved
@@ -1173,7 +1229,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							}),
 						}),
 						n(114064, {	-- Snowfang
-							description = "Defeating this NPC in a pet battle awards the pet.",
+							description = DEFEATING_THIS_NPC_IN_A_PET_BATTLE_AWARDS_DESCRIPTION,
 							groups = { i(141530) },	-- Snowfang (PET!)
 						}),
 						gt(49, {	-- Spirit Walk

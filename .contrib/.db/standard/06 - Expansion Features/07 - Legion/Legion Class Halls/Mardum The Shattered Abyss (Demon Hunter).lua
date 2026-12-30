@@ -2,6 +2,170 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRES_THE_FEL_ARMAMENTS_ORDER_HALL_UPGRADE_DESCRIPTION = createLocalizationString({
+	readable = "Requires the Fel Armaments order hall upgrade.",
+	constant = "REQUIRES_THE_FEL_ARMAMENTS_ORDER_HALL_UPGRADE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires the |cFFFFD700Fel Armaments|r order hall upgrade.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要职业大厅升级|cFFFFD700邪能军备|r。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_FOLLOWER_IS_ONLY_AVAILABLE_IF_YOU_SIDED_DESCRIPTION = createLocalizationString({
+	readable = "This follower is only available if you sided with Altruis the Sufferer.",
+	constant = "THIS_FOLLOWER_IS_ONLY_AVAILABLE_IF_YOU_SIDED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This follower is only available if you sided with |cFFFFD700Altruis the Sufferer|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在你选择支持|cFFFFD700受难者奥图里斯|r时，才能获得该追随者。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_FOLLOWER_IS_ONLY_AVAILABLE_IF_YOU_SIDED_0F192_DESCRIPTION = createLocalizationString({
+	readable = "This follower is only available if you sided with Kayn Sunfury.",
+	constant = "THIS_FOLLOWER_IS_ONLY_AVAILABLE_IF_YOU_SIDED_0F192_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This follower is only available if you sided with |cFFFFD700Kayn Sunfury|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有在你选择支持|cFFFFD700凯恩·日怒|r时，才能获得该追随者。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_THE_FOCUSED_WAR_EFFORT_ORDER_HALL_UPGRADE_DESCRIPTION = createLocalizationString({
+	readable = "Requires the Focused War Effort order hall upgrade.",
+	constant = "REQUIRES_THE_FOCUSED_WAR_EFFORT_ORDER_HALL_UPGRADE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires the |cFFFFD700Focused War Effort|r order hall upgrade.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要职业大厅升级|cFFFFD700专注的战争努力|r。",
+		-- TODO: tw = "",
+	},
+});
+local IF_THE_GAME_DOESNT_PROPERLY_DISPLAY_THE_MOBS_DESCRIPTION = createLocalizationString({
+	readable = "If the game doesn't properly display the mob's location, Rollo can be found in the clif...",
+	constant = "IF_THE_GAME_DOESNT_PROPERLY_DISPLAY_THE_MOBS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If the game doesn't properly display the mob's location, Rollo can be found in the cliffside room at 71.4, 39.0.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果游戏未能正确显示该怪物位置，罗洛位于悬崖边的房间内，坐标 71.4, 39.0。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_A_CHANCE_TO_DROP_FROM_ANY_CREATURE_034B4_DESCRIPTION = createLocalizationString({
+	readable = "Has a chance to drop from any creature in Suramar.",
+	constant = "HAS_A_CHANCE_TO_DROP_FROM_ANY_CREATURE_034B4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a chance to drop from any creature in Suramar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "苏拉玛的任何生物都有几率掉落。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_HAVE_CANDRAELS_CHARM_IN_YOUR_BAGS_DESCRIPTION = createLocalizationString({
+	readable = "You must have Candrael's Charm in your bags before talking to Candrael. After asking he...",
+	constant = "YOU_MUST_HAVE_CANDRAELS_CHARM_IN_YOUR_BAGS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must have |cFF4A54E8Candrael's Charm|r in your bags before talking to Candrael. After asking her about the initials on the Charm, she will kick you off the cliff towards Downfall.\n|cFFE50D12NOTE:|rIf, by any chance, Charm is not consumed in the process, or you are not getting any loot, you will need to destroy it before re-trying to kill Downfall. DO NOT try to keep the Charm as a memento in your bank.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在与坎德拉尔交谈之前，你必须将|cFF4A54E8坎德拉尔的护符|r放在背包中。向她询问护符上的名字缩写后，她会把你从悬崖上踢下去，落入陨落的方向。\n|cFFE50D12注意：|r如果护符在此过程中没有被消耗，或者你没有拾取到任何战利品，你需要在再次尝试击杀陨落之前摧毁它。切勿试图把护符当作纪念品留在银行里。",
+		-- TODO: tw = "",
+	},
+});
+local WHILE_NEAR_DOWNFALL_HIS_WINDS_WILL_KEEP_YOU_DESCRIPTION = createLocalizationString({
+	readable = "While near Downfall his winds will keep you aloft while you fight him. He will occasion...",
+	constant = "WHILE_NEAR_DOWNFALL_HIS_WINDS_WILL_KEEP_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "While near Downfall his winds will keep you aloft while you fight him.\nHe will occasionally knock you back. Make use of your glide ability and make sure you float back to (through) him, you will begin to float once you come near.\n\nWhen he dies his corpse will fall to the ground.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在陨落附近时，他的气流会在你与他战斗时让你保持浮空。\n他偶尔会把你击退。善用你的滑翔技能，确保飘回（穿过）他身边，靠近后你就会开始浮空。\n\n他死亡后，尸体将坠落到地面。",
+		-- TODO: tw = "",
+	},
+});
+local IN_ORDER_TO_PURCHASE_THE_TOY_TINY_SET_DESCRIPTION = createLocalizationString({
+	readable = "In order to purchase the toy Tiny Set of Warglaives, you must have completed the class...",
+	constant = "IN_ORDER_TO_PURCHASE_THE_TOY_TINY_SET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|c808080FAIn order to purchase the toy|r |c00FF96AFTiny Set of Warglaives|r|c808080FA, you must have completed the class mount quest|r |cFFFFD700To Fel and Back|r|c808080FA.\n|c808080FAOnce completed you have to unlock all 52 traits on either spec to be able purchase it.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|c808080FA要购买玩具|r |c00FF96AF迷你战刃套装|r|c808080FA，你必须完成职业坐骑任务|r |cFFFFD700邪能往返|r|c808080FA。\n|c808080FA完成后，你还必须在任一专精下解锁全部 52 个特质才能购买。|r",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 	n(CLASS_HALL, {
 		cl(DEMONHUNTER, bubbleDownSelf({ classes = { DEMONHUNTER } }, {
@@ -426,12 +590,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 					}),
 					q(44223, {	-- Champion Armaments
-						description = "Requires the |cFFFFD700Fel Armaments|r order hall upgrade.",
+						description = REQUIRES_THE_FEL_ARMAMENTS_ORDER_HALL_UPGRADE_DESCRIPTION,
 						qg = 110433,	-- Slitesh
 						coord = { 60.0, 43.8, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
 					}),
 					q(42653, {	-- Champion: Akama
-						description = "This follower is only available if you sided with |cFFFFD700Altruis the Sufferer|r.",
+						description = THIS_FOLLOWER_IS_ONLY_AVAILABLE_IF_YOU_SIDED_DESCRIPTION,
 						sourceQuests = {
 							39741,	-- Into Our Ranks (Altruis)
 							42665,	-- Into Our Ranks (Kayn)
@@ -510,7 +674,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						groups = { follower(720) },	-- Champion: Matron Mother Malevolence
 					}),
 					q(42664, {	-- Champion: Shade of Akama
-						description = "This follower is only available if you sided with |cFFFFD700Kayn Sunfury|r.",
+						description = THIS_FOLLOWER_IS_ONLY_AVAILABLE_IF_YOU_SIDED_0F192_DESCRIPTION,
 						sourceQuests = {
 							39741,	-- Into Our Ranks (Altruis) — must be on this quest
 							42665,	-- Into Our Ranks (Kayn) — must be on this quest
@@ -609,7 +773,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						coord = { 59.5, 58.0, MARDUM_THE_SHATTERED_ABYSS_UPPER_COMMAND_CENTER },
 					}),
 					q(44226, {	-- Fate Favors Us
-						description = "Requires the |cFFFFD700Focused War Effort|r order hall upgrade.",
+						description = REQUIRES_THE_FOCUSED_WAR_EFFORT_ORDER_HALL_UPGRADE_DESCRIPTION,
 						qg = 112992,	-- Seer Aleis
 						coord = { 54.6, 59.4, MARDUM_THE_SHATTERED_ABYSS_LOWER_COMMAND_CENTER },
 					}),
@@ -930,7 +1094,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						},
 					}),
 					q(42737, {	-- Rune Ruination: Runeskeld Rollo
-						description = "If the game doesn't properly display the mob's location, Rollo can be found in the cliffside room at 71.4, 39.0.",
+						description = IF_THE_GAME_DOESNT_PROPERLY_DISPLAY_THE_MOBS_DESCRIPTION,
 						sourceQuest = 42736,	-- Rune Ruination (must be in log)
 						provider = { "o", 251218 },	-- Rollo's Runestone
 						coord = { 64.9, 58.9, STORMHEIM },
@@ -1164,16 +1328,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 				n(SPECIAL, {
 					cl(DEMONHUNTER, HAVOC, {
 						i(141409, {	-- Candrael's Charm (CI!)
-							description = "Has a chance to drop from any creature in Suramar.",
+							description = HAS_A_CHANCE_TO_DROP_FROM_ANY_CREATURE_034B4_DESCRIPTION,
 							maps = { SURAMAR },
 						}),
 						n(113935, {	-- Candrael Twinshadow
-							description = "You must have |cFF4A54E8Candrael's Charm|r in your bags before talking to Candrael. After asking her about the initials on the Charm, she will kick you off the cliff towards Downfall.\n|cFFE50D12NOTE:|rIf, by any chance, Charm is not consumed in the process, or you are not getting any loot, you will need to destroy it before re-trying to kill Downfall. DO NOT try to keep the Charm as a memento in your bank.",
+							description = YOU_MUST_HAVE_CANDRAELS_CHARM_IN_YOUR_BAGS_DESCRIPTION,
 							coord = { 28.2, 70.2, SURAMAR },
 							cost = { { "i", 141409, 1 } },	-- 1x Candrael's Charm
 							groups = {
 								n(111110, {	-- Downfall
-									description = "While near Downfall his winds will keep you aloft while you fight him.\nHe will occasionally knock you back. Make use of your glide ability and make sure you float back to (through) him, you will begin to float once you come near.\n\nWhen he dies his corpse will fall to the ground.",
+									description = WHILE_NEAR_DOWNFALL_HIS_WINDS_WILL_KEEP_YOU_DESCRIPTION,
 									groups = {
 										i(139549, {	-- Guise of the Deathwalker
 											artifact(982),	-- Twinblades of the Deceiver [Main Hand]
@@ -1278,7 +1442,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						sym = { { "select", "itemID", 143727 } },	-- Champion's Salute (TOY!)
 						groups = {
 							i(147537, {	-- A Tiny Set of Warglaives (TOY!)
-								description = "|c808080FAIn order to purchase the toy|r |c00FF96AFTiny Set of Warglaives|r|c808080FA, you must have completed the class mount quest|r |cFFFFD700To Fel and Back|r|c808080FA.\n|c808080FAOnce completed you have to unlock all 52 traits on either spec to be able purchase it.|r",
+								description = IN_ORDER_TO_PURCHASE_THE_TOY_TINY_SET_DESCRIPTION,
 								cost = { { "c", ORDER_RESOURCES, 1000 } },
 							}),
 							i(139721, {	-- Belt of the Shattered Abyss

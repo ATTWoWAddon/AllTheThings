@@ -2,6 +2,44 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local DURING_A_BIG_BATTLE_OCCURRED_IN_BARRENS_DESCRIPTION = createLocalizationString({
+	readable = "During 5.3 a big battle occurred in Barrens.",
+	constant = "DURING_A_BIG_BATTLE_OCCURRED_IN_BARRENS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "During 5.3 a big battle occurred in Barrens.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 5.3 版本期间，贫瘠之地发生了一场大规模战斗。",
+		-- TODO: tw = "",
+	},
+});
+local REBELLION_QUARTERMASTER_DURING_BARRENS_BATTLEFIELD_DESCRIPTION = createLocalizationString({
+	readable = "Rebellion Quartermaster during Barrens Battlefield.",
+	constant = "REBELLION_QUARTERMASTER_DURING_BARRENS_BATTLEFIELD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rebellion Quartermaster during Barrens Battlefield.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "贫瘠之地战场期间的起义军军需官。",
+		-- TODO: tw = "",
+	},
+});
+
 local RADICAL_MOJO = 97849;
 local LATENT_KORKRON_HELM = 97829;
 local LATENT_KORKRON_SPAULDERS = 97831;
@@ -29,7 +67,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, bubbleDown({
 	-- #endif
 }, {
 	n(BATTLEFIELD_BARRENS, {
-		description = "During 5.3 a big battle occurred in Barrens.",
+		description = DURING_A_BIG_BATTLE_OCCURRED_IN_BARRENS_DESCRIPTION,
 		maps = {
 			DUROTAR,
 			NORTHERN_BARRENS,
@@ -409,7 +447,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, bubbleDown({
 			}),
 			n(VENDORS, {
 				n(71226, {	-- Ravika <Darkspear Quartermaster> 5.3 Version
-					description = "Rebellion Quartermaster during Barrens Battlefield.",
+					description = REBELLION_QUARTERMASTER_DURING_BARRENS_BATTLEFIELD_DESCRIPTION,
 					groups = {
 						i(97901),	-- Griftah's Authentic Troll Shoes
 						i(97919),	-- Whole-Body Shrinka' (TOY!)

@@ -2,6 +2,98 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_AVAILABLE_IF_YOU_DELETE_THE_QUEST_ITEM_DESCRIPTION = createLocalizationString({
+	readable = "Only available if you delete the quest item",
+	constant = "ONLY_AVAILABLE_IF_YOU_DELETE_THE_QUEST_ITEM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if you delete the quest item",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当删除任务物品后才可获得。",
+		-- TODO: tw = "",
+	},
+});
+local UNLOCKS_THE_CAPABILITY_OF_LEARNING_THE_BASE_ITEM_DESCRIPTION = createLocalizationString({
+	readable = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items...",
+	constant = "UNLOCKS_THE_CAPABILITY_OF_LEARNING_THE_BASE_ITEM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items made by Jewelcrafting",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "解锁学习由珠宝加工制作的暗影国度传说物品基础配方的能力。",
+		-- TODO: tw = "",
+	},
+});
+local UNLOCKS_THE_CAPABILITY_OF_LEARNING_THE_BASE_ITEM_14F1D_DESCRIPTION = createLocalizationString({
+	readable = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items...",
+	constant = "UNLOCKS_THE_CAPABILITY_OF_LEARNING_THE_BASE_ITEM_14F1D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items made by Leatherworking",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "解锁学习由制皮制作的暗影国度传说物品基础配方的能力。",
+		-- TODO: tw = "",
+	},
+});
+local UNLOCKS_THE_CAPABILITY_OF_LEARNING_THE_BASE_ITEM_377E6_DESCRIPTION = createLocalizationString({
+	readable = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items...",
+	constant = "UNLOCKS_THE_CAPABILITY_OF_LEARNING_THE_BASE_ITEM_377E6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items made by Blacksmithing",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "解锁学习由锻造制作的暗影国度传说物品基础配方的能力。",
+		-- TODO: tw = "",
+	},
+});
+local UNLOCKS_THE_CAPABILITY_OF_LEARNING_THE_BASE_ITEM_FFA22_DESCRIPTION = createLocalizationString({
+	readable = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items...",
+	constant = "UNLOCKS_THE_CAPABILITY_OF_LEARNING_THE_BASE_ITEM_FFA22_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items made by Tailoring",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "解锁学习由裁缝制作的暗影国度传说物品基础配方的能力。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = { ADDED_9_0_2_LAUNCH } }, {
 	m(TORGHAST, {
 		n(QUESTS, {
@@ -18,7 +110,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 					},
 				}),
 				q(62967, {	-- Prison of the Forgotten
-					description = "Only available if you delete the quest item",
+					description = ONLY_AVAILABLE_IF_YOU_DELETE_THE_QUEST_ITEM_DESCRIPTION,
 					sourceQuests = { 61099 },	-- The Search For Baine
 					provider = { "n", 162804 },	-- Ve'nari
 					coord = { 46.9, 41.7, THE_MAW },
@@ -97,7 +189,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 				coord = { 50.4, 53.8, 1912 },	-- The Runecarver's Oubliette
 			}),
 			q(62800, {	-- The Vessels of Jewels
-				description = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items made by Jewelcrafting",
+				description = UNLOCKS_THE_CAPABILITY_OF_LEARNING_THE_BASE_ITEM_DESCRIPTION,
 				sourceQuests = { 60272 },	-- The Weak Link
 				provider = { "n", 164937 },	-- Runecarver
 				coord = { 50.6, 57.2, 1912 },
@@ -110,7 +202,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 				},
 			}),
 			q(62798, {	-- The Vessels of Leather and Bone
-				description = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items made by Leatherworking",
+				description = UNLOCKS_THE_CAPABILITY_OF_LEARNING_THE_BASE_ITEM_14F1D_DESCRIPTION,
 				sourceQuests = { 60272 },	-- The Weak Link
 				provider = { "n", 164937 },	-- Runecarver
 				coord = { 50.6, 57.2, 1912 },
@@ -123,7 +215,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 				},
 			}),
 			q(62797, {	-- The Vessels of Metal
-				description = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items made by Blacksmithing",
+				description = UNLOCKS_THE_CAPABILITY_OF_LEARNING_THE_BASE_ITEM_377E6_DESCRIPTION,
 				sourceQuests = { 60272 },	-- The Weak Link
 				provider = { "n", 164937 },	-- Runecarver
 				coord = { 50.6, 57.2, 1912 },
@@ -136,7 +228,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, timelineSelf({ timeline = 
 				},
 			}),
 			q(62799, {	-- The Vessels of the Thread
-				description = "Unlocks the capability of learning the base item crafts for Shadowlands Legendary items made by Tailoring",
+				description = UNLOCKS_THE_CAPABILITY_OF_LEARNING_THE_BASE_ITEM_FFA22_DESCRIPTION,
 				sourceQuests = { 60272 },	-- The Weak Link
 				provider = { "n", 164937 },	-- Runecarver
 				coord = { 50.6, 57.2, 1912 },

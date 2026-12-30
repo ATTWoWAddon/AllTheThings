@@ -2,9 +2,119 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_CAMPAIGN_BEGINS_IN_FRONT_OF_SHRINE_OF_DESCRIPTION = createLocalizationString({
+	readable = "The campaign begins in front of Shrine of Seven Stars/Shrine of Two Moons in Vale of Et...",
+	constant = "THE_CAMPAIGN_BEGINS_IN_FRONT_OF_SHRINE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The campaign begins in front of Shrine of Seven Stars/Shrine of Two Moons in Vale of Eternal Blossoms.\n\nThe campaign is very segmented and whenever the questline abandones you around the world, you will find the continuation in Domination Point/Lion's Landing when it is available.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "战役从锦绣谷的七星殿/双月殿前开始。\n\n战役流程非常零散，每当任务线在世界上某个地方中断时，只要统御岗哨/雄狮港有后续任务，你就能在那里找到。",
+		-- TODO: tw = "",
+	},
+});
+local DO_NOT_IGNORE_THE_FIRST_OBJECTIVE_YOU_ARE_DESCRIPTION = createLocalizationString({
+	readable = "Do not ignore the first objective - you are required to buy the portal reagents from Pr...",
+	constant = "DO_NOT_IGNORE_THE_FIRST_OBJECTIVE_YOU_ARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Do not ignore the first objective - you are required to buy the portal reagents from Proveditor Grantley and use the portal!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不要忽略第一个目标——你必须从军需官格兰特利处购买传送门材料并使用传送门！",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_LEAVE_BEFORE_COMPLETING_THIS_QUEST_YOU_DESCRIPTION = createLocalizationString({
+	readable = "If you leave before completing this quest, you may need to abandon it and pick it near...",
+	constant = "IF_YOU_LEAVE_BEFORE_COMPLETING_THIS_QUEST_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you leave before completing this quest, you may need to abandon it and pick it near the east gate of Darnassus rather than returning to where you originally picked it up.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在完成任务前离开，可能需要放弃该任务，并到达纳苏斯东门附近重新接取，而不是回到最初接取任务的地方。",
+		-- TODO: tw = "",
+	},
+});
+local TO_BE_ABLE_TO_PICK_UP_THIS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "To be able to pick up this quest, head to Domination Point in Krasarang Wilds and take...",
+	constant = "TO_BE_ABLE_TO_PICK_UP_THIS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To be able to pick up this quest, head to Domination Point in Krasarang Wilds and take the flightpath back to Dalaran.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要接取此任务，请前往卡桑琅丛林的统御岗哨，然后乘坐飞行路线返回达拉然。",
+		-- TODO: tw = "",
+	},
+});
+local BE_AWARE_THAT_ANY_ABILITIES_WILL_DECLOAK_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Be aware that ANY abilities will decloak you. Your destination is the burrow under Cena...",
+	constant = "BE_AWARE_THAT_ANY_ABILITIES_WILL_DECLOAK_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Be aware that ANY abilities will decloak you. Your destination is the burrow under Cenarion Enclave, accessed at coords 38.9, 33.1.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "请注意，使用任何技能都会使你解除隐形。你的目的地是塞纳里奥区下方的洞穴，入口坐标为 38.9, 33.1。",
+		-- TODO: tw = "",
+	},
+});
+local USING_THE_RODENT_CRATE_WILL_SPAWN_SUMPRUSH_RODENTS_DESCRIPTION = createLocalizationString({
+	readable = "Using the Rodent Crate will spawn 5-7 Sumprush Rodents in the surrounding area. Any pla...",
+	constant = "USING_THE_RODENT_CRATE_WILL_SPAWN_SUMPRUSH_RODENTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Using the Rodent Crate will spawn 5-7 Sumprush Rodents in the surrounding area. Any players may engage in battle with these wild pets, not just the user of the item.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用啮齿动物箱会在周围区域生成 5-7 只沼泽鼠。任何玩家都可以与这些野生宠物作战，而不只是物品使用者。|r",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_LANDFALL, {
 	n(KRASARANG_WILDS_CAMPAIGN, {
-		description = "The campaign begins in front of Shrine of Seven Stars/Shrine of Two Moons in Vale of Eternal Blossoms.\n\nThe campaign is very segmented and whenever the questline abandones you around the world, you will find the continuation in Domination Point/Lion's Landing when it is available.",
+		description = THE_CAMPAIGN_BEGINS_IN_FRONT_OF_SHRINE_OF_DESCRIPTION,
 		aqd = {
 			icon = 464076,
 		},
@@ -758,7 +868,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						},
 					}),
 					q(32380, {	-- The Best Around
-						description = "Do not ignore the first objective - you are required to buy the portal reagents from Proveditor Grantley and use the portal!",
+						description = DO_NOT_IGNORE_THE_FIRST_OBJECTIVE_YOU_ARE_DESCRIPTION,
 						sourceQuests = { 32109 },	-- Lion's Landing
 						qg = 67940,	-- Admiral Taylor
 						coord = { 89.5, 32.5, KRASARANG_WILDS },
@@ -1045,7 +1155,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						},
 					}),
 					q(32460, {	-- Tracking the Thieves
-						description = "If you leave before completing this quest, you may need to abandon it and pick it near the east gate of Darnassus rather than returning to where you originally picked it up.",
+						description = IF_YOU_LEAVE_BEFORE_COMPLETING_THIS_QUEST_YOU_DESCRIPTION,
 						sourceQuests = { 32414 },	-- Darnassus Attacked?
 						qg = 68651,	-- Lady Jaina Proudmoore
 						coord = { 39.0, 32.8, DARNASSUS },
@@ -1150,7 +1260,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						},
 					}),
 					q(32413, {	-- A Return to Krasarang
-						description = "To be able to pick up this quest, head to Domination Point in Krasarang Wilds and take the flightpath back to Dalaran.",
+						description = TO_BE_ABLE_TO_PICK_UP_THIS_QUEST_DESCRIPTION,
 						sourceQuest = 32412,	-- One Last Grasp
 						qg = 68586,	-- Grand Magister Rommath
 						coords = {
@@ -1814,7 +1924,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 						},
 					}),
 					q(32327, {	-- The Darnassus Mission
-						description = "Be aware that ANY abilities will decloak you. Your destination is the burrow under Cenarion Enclave, accessed at coords 38.9, 33.1.",
+						description = BE_AWARE_THAT_ANY_ABILITIES_WILL_DECLOAK_YOU_DESCRIPTION,
 						sourceQuests = { 32326 },	-- Insertion
 						qg = 68077,	-- Fanlyr Silverthorn
 						coord = { 40.0, 50.4, TELDRASSIL },
@@ -2241,7 +2351,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 							timeline = { ADDED_6_1_0 },
 						}),
 						i(92527, {	-- Rodent Crate
-							description = "Using the Rodent Crate will spawn 5-7 Sumprush Rodents in the surrounding area. Any players may engage in battle with these wild pets, not just the user of the item.|r",
+							description = USING_THE_RODENT_CRATE_WILL_SPAWN_SUMPRUSH_RODENTS_DESCRIPTION,
 							cost = { { "i", 91838, 2000 } },	-- 2,000x Lion's Landing Commission
 							groups = {
 								pet(1128),	-- Sumprush Rodent (PET!)
@@ -2261,7 +2371,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHA
 							cost = { { "i", 91877, 5 } },	-- 5x Domination Point Commission
 						}),
 						i(92532, {	-- Rodent Crate
-							description = "Using the Rodent Crate will spawn 5-7 Sumprush Rodents in the surrounding area. Any players may engage in battle with these wild pets, not just the user of the item.|r",
+							description = USING_THE_RODENT_CRATE_WILL_SPAWN_SUMPRUSH_RODENTS_DESCRIPTION,
 							cost = { { "i", 91877, 2000 } },	-- 2,000x Domination Point Commission
 							groups = {
 								pet(1128),	-- Sumprush Rodent (PET!)

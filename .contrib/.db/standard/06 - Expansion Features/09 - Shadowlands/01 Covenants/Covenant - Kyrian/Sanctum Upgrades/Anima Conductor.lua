@@ -1,6 +1,81 @@
 -------------------------------------------------------------------
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
+
+-- Descriptions used by this file.
+local ONLY_A_MEMBER_OF_THE_KYRIAN_COVENANT_WHO_DESCRIPTION = createLocalizationString({
+	readable = "Only a member of the Kyrian Covenant who has channeled anima to Temple of Courage can c...",
+	constant = "ONLY_A_MEMBER_OF_THE_KYRIAN_COVENANT_WHO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only a member of the |cFF516bfeKyrian Covenant|r who has channeled anima to Temple of Courage can click the bell.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有曾向勇气神殿引导心能的|cFF516bfe格里恩盟约|r成员才能点击钟。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_CHANNELING_ANIMA_TO_THE_TEMPLE_OF_PURITY_DESCRIPTION = createLocalizationString({
+	readable = "Requires channeling anima to the Temple of Purity.",
+	constant = "REQUIRES_CHANNELING_ANIMA_TO_THE_TEMPLE_OF_PURITY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires channeling anima to the Temple of Purity.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要向纯洁神殿引导心能。",
+		-- TODO: tw = "",
+	},
+});
+local TAKE_THE_ANIMA_GATEWAY_AND_CLICK_THE_BLACK_DESCRIPTION = createLocalizationString({
+	readable = "Take the anima gateway and click the Black Bell. Only a member of the Kyrian Covenant w...",
+	constant = "TAKE_THE_ANIMA_GATEWAY_AND_CLICK_THE_BLACK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Take the anima gateway and click the Black Bell. Only a member of the |cFF516bfeKyrian Covenant|r who has channeled anima to Citadel of Loyalty can click the bell.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用心能传送门并点击黑钟。只有曾向忠诚堡垒引导心能的|cFF516bfe格里恩盟约|r成员才能点击钟。",
+		-- TODO: tw = "",
+	},
+});
+local TO_BE_ELIGIBLE_TO_RECEIVE_THE_PET_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "To be eligible to receive the pet, your Anima Conductor must be upgraded to Rank 3.",
+	constant = "TO_BE_ELIGIBLE_TO_RECEIVE_THE_PET_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To be eligible to receive the pet, your Anima Conductor must be upgraded to Rank 3.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要获得该宠物的领取资格，你的心能导流器必须升级到3级。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect = "SL_COV_KYR" }, {
 	n(KYRIAN, {
 		n(SANCTUM_UPGRADES, {
@@ -13,7 +88,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							groups = {
 								currency(GRATEFUL, {
 									customCollect = IGNORED_VALUE,
-									description = "Grateful Offerings can be collected once you have unlocked the Anima Conductor in for your covenant.\n Once unlocked, you can loot them from Covenant Callings (higher Conductor => more Offerings), Patterns Within Patterns Weekly Quest in Zereth Morthis and from special rares & treasures, based on the channeling of your Anima Conductor.",
+									description = [[~L.GRATEFUL_OFFERINGS_CAN_BE_COLLECTED_ONCE_YOU_HAVE_DESCRIPTION]],
 								}),
 							},
 						}),
@@ -37,7 +112,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							}),
 							n(RARES, {
 								n(167078, {	-- Wingflayer the Cruel
-									description = "Only a member of the |cFF516bfeKyrian Covenant|r who has channeled anima to Temple of Courage can click the bell.",
+									description = ONLY_A_MEMBER_OF_THE_KYRIAN_COVENANT_WHO_DESCRIPTION,
 									coord = { 41.8, 55.4, BASTION },
 									provider = { "o", 356756 },	-- Horn of Courage (vignette)
 									questID = 60314,
@@ -52,7 +127,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 							}),
 							n(TREASURES, {
 								o(356818, {	-- Penitence of Purity
-									description = "Requires channeling anima to the Temple of Purity.",
+									description = REQUIRES_CHANNELING_ANIMA_TO_THE_TEMPLE_OF_PURITY_DESCRIPTION,
 									isDaily = true,
 									questID = 61688,
 									coord = { 60.2, 78.2, BASTION },
@@ -229,7 +304,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 						n(TIER_THREE, {
 							n(RARES, {
 								n(156340, {	-- Larionrider Orstus
-									description = "Take the anima gateway and click the Black Bell. Only a member of the |cFF516bfeKyrian Covenant|r who has channeled anima to Citadel of Loyalty can click the bell.",
+									description = TAKE_THE_ANIMA_GATEWAY_AND_CLICK_THE_BLACK_DESCRIPTION,
 									crs = { 156339 },	-- Eliminator Sotiros
 									provider = { "o", 356677 },	-- Black Bell (vignette)
 									coord = { 24.5, 22.7, BASTION },
@@ -238,7 +313,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 									customCollect = IGNORED_VALUE,
 									groups = {
 										i(184401, {	-- Larion Pouncer (PET!)
-											description = "To be eligible to receive the pet, your Anima Conductor must be upgraded to Rank 3.",
+											description = TO_BE_ELIGIBLE_TO_RECEIVE_THE_PET_YOUR_DESCRIPTION,
 										}),
 										i(184365, {	-- Aegis of Salvation
 											customCollect = IGNORED_VALUE,

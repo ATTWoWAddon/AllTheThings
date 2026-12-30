@@ -2,6 +2,26 @@
 --          Z O N E S       M O D U L E          --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_FROM_LAYER_OR_HIGHER_DESCRIPTION = createLocalizationString({
+	readable = "Only from Layer 13 or higher",
+	constant = "ONLY_FROM_LAYER_OR_HIGHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only from Layer 13 or higher",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅从第13层或更高层掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 	m(TORGHAST, {
 		n(176761, {	-- Adamant Vault
@@ -47,7 +67,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 				},
 			}),
 			i(188700, {	-- Colossal Umbrahide Mawrat (MOUNT!)
-				description = "Only from Layer 13 or higher",
+				description = ONLY_FROM_LAYER_OR_HIGHER_DESCRIPTION,
 				crs = {
 					171422,	-- Arch-Suppressor Laguas
 				},

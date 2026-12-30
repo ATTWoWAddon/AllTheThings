@@ -2,6 +2,116 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_PET_CAN_DROP_ONLY_DURING_VOID_ASSAULT_DESCRIPTION = createLocalizationString({
+	readable = "This pet can drop only during Void Assault in Eversong Woods.",
+	constant = "THIS_PET_CAN_DROP_ONLY_DURING_VOID_ASSAULT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This pet can drop only during Void Assault in Eversong Woods.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该宠物只能在永歌森林的虚空突袭期间掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_PET_CAN_DROP_ONLY_DURING_VOID_ASSAULT_01FB7_DESCRIPTION = createLocalizationString({
+	readable = "This pet can drop only during Void Assault in Zul'Aman.",
+	constant = "THIS_PET_CAN_DROP_ONLY_DURING_VOID_ASSAULT_01FB7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This pet can drop only during Void Assault in Zul'Aman.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该宠物只能在祖阿曼的虚空突袭期间掉落。",
+		-- TODO: tw = "",
+	},
+});
+local EARNED_WITH_CHARACTERS_UNDER_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Earned with characters under level 90.",
+	constant = "EARNED_WITH_CHARACTERS_UNDER_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Earned with characters under level 90.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用等级低于 90 级的角色获得。",
+		-- TODO: tw = "",
+	},
+});
+local BECOMES_AVAILABLE_AFTER_ACCEPTING_OUTFITTING_AND_ALLIES_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available after accepting 'Outfitting and Allies' (94381).",
+	constant = "BECOMES_AVAILABLE_AFTER_ACCEPTING_OUTFITTING_AND_ALLIES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available after accepting 'Outfitting and Allies' (94381).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "接受“装备与盟友”（94381）后开放。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_ACCEPT_THIS_QUEST_FROM_YOUR_ADVENTURE_DESCRIPTION = createLocalizationString({
+	readable = "You can accept this quest from your Adventure Journal after first weekly reset, followi...",
+	constant = "YOU_CAN_ACCEPT_THIS_QUEST_FROM_YOUR_ADVENTURE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can accept this quest from your Adventure Journal after first weekly reset, following the completion of the previous 'Seeking Knowledge' quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成前置的“探寻知识”任务后，经过首次每周重置即可从冒险指南中接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_SEEKING_KNOWLEDGE_WE_DESCRIPTION = createLocalizationString({
+	readable = "Dialogue becomes available after completing 'Seeking Knowledge Week 2 of 5: Ritualized...",
+	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_SEEKING_KNOWLEDGE_WE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dialogue becomes available after completing 'Seeking Knowledge Week 2 of 5: Ritualized Arcana' (96441).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“探寻知识 第 2 周（共 5 周）：仪式化奥术”（96441）后开放对话。",
+		-- TODO: tw = "",
+	},
+});
+
 local FIELD_ACCOLADE = 3405;
 local DARK_PARTICLE = 267051;
 local LEVELING_BOX_SYM = {
@@ -108,10 +218,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 					n(EVENT_COMPLETION, {
 						filter(BATTLE_PETS, {
 							i(270990, {	-- Curious Lynx Kitten (PET!)
-								description = "This pet can drop only during Void Assault in Eversong Woods.",
+								description = THIS_PET_CAN_DROP_ONLY_DURING_VOID_ASSAULT_DESCRIPTION,
 							}),
 							i(270988, {	-- Wriggling Capybara (PET!)
-								description = "This pet can drop only during Void Assault in Zul'Aman.",
+								description = THIS_PET_CAN_DROP_ONLY_DURING_VOID_ASSAULT_01FB7_DESCRIPTION,
 							}),
 						}),
 						filter(COSMETIC, {
@@ -280,19 +390,19 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						}),
 						-- Boxes given to Leveling Characters
 						i(271222, {	-- Bulging Recruit's Field Pouch
-							description = "Earned with characters under level 90.",
+							description = EARNED_WITH_CHARACTERS_UNDER_LEVEL_DESCRIPTION,
 							sym = COSMETIC_AND_LEVELING_BOX_SYM,
 						}),
 						i(270934, {	-- Recruit's Field Pouch
-							description = "Earned with characters under level 90.",
+							description = EARNED_WITH_CHARACTERS_UNDER_LEVEL_DESCRIPTION,
 							sym = LEVELING_BOX_SYM,
 						}),
 						i(270987, {	-- Recruit's Field Satchel
-							description = "Earned with characters under level 90.",
+							description = EARNED_WITH_CHARACTERS_UNDER_LEVEL_DESCRIPTION,
 							sym = LEVELING_BOX_SYM,
 						}),
 						i(271221, {	-- Wriggling Recruit's Field Pouch
-							description = "Earned with characters under level 90.",
+							description = EARNED_WITH_CHARACTERS_UNDER_LEVEL_DESCRIPTION,
 							sym = {
 								{ "select", "itemID", 270990 },{ "finalize" },	-- Curious Lynx Kitten (PET!)
 								{ "select", "itemID", 270988 },{ "finalize" },	-- Wriggling Capybara (PET!)
@@ -343,7 +453,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 							},
 						}),
 						q(94383, {	-- Ritual Interest (Unlocks the 'Ritual Sites' faction)
-							description = "Becomes available after accepting 'Outfitting and Allies' (94381).",
+							description = BECOMES_AVAILABLE_AFTER_ACCEPTING_OUTFITTING_AND_ALLIES_DESCRIPTION,
 							sourceQuest = 96080,	-- Void Strike
 							qg = 257415,	-- Kul'amara the Fierce
 							coord = { 48.1, 49.9, MAP.MIDNIGHT.SILVERMOON_CITY },
@@ -552,7 +662,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 								}),
 								q(96831, {	-- Magister's Summons
 									sourceQuest = 96410,	-- Seeking Knowledge: The Omnium Folio
-									description = "You can accept this quest from your Adventure Journal after first weekly reset, following the completion of the previous 'Seeking Knowledge' quest.",	-- Or will it pop-up on first log-in when eligible?
+									description = YOU_CAN_ACCEPT_THIS_QUEST_FROM_YOUR_ADVENTURE_DESCRIPTION,	-- Or will it pop-up on first log-in when eligible?
 									qg = 265903,	-- Magister's Missive
 									coords = {
 										{ 38.6, 59.6, MAP.MIDNIGHT.SILVERMOON_CITY },
@@ -577,7 +687,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 								------ Stay awhile and listen ------
 								hqt(97139, {	-- Stay awhile and listen: Grand Magister Rommath
 									name = "Stay awhile and listen: Grand Magister Rommath",
-									description = "Dialogue becomes available after completing 'Seeking Knowledge Week 2 of 5: Ritualized Arcana' (96441).",
+									description = DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_SEEKING_KNOWLEDGE_WE_DESCRIPTION,
 									sourceQuest = 96441,	-- Seeking Knowledge Week 2 of 5: Ritualized Arcana
 									qg = 264070,	-- Grand Magister Rommath
 									coord = { 59.7, 10.9, 2649 },	-- The Lycaneum, Magister's Terrace

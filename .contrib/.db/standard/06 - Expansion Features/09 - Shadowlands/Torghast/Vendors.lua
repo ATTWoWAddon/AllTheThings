@@ -2,13 +2,33 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_ITEMS_ARE_NOT_GUARANTEED_BUT_HAVE_A_DESCRIPTION = createLocalizationString({
+	readable = "These items are not guaranteed, but have a chance to appear among the vendors' goods.",
+	constant = "THESE_ITEMS_ARE_NOT_GUARANTEED_BUT_HAVE_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These items are not guaranteed, but have a chance to appear among the vendors' goods.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品并非必定出现，但有一定几率出现在商人的货物中。",
+		-- TODO: tw = "",
+	},
+});
+
 local PHANTASMA = 1728;
 
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, {
 	m(TORGHAST, {
 		n(VENDORS, {
 			n(BROKER_VEKEN_BROKER_VENOTT, {
-				description = "These items are not guaranteed, but have a chance to appear among the vendors' goods.",
+				description = THESE_ITEMS_ARE_NOT_GUARANTEED_BUT_HAVE_A_DESCRIPTION,
 				crs = {
 					152594,	-- Broker Ve'ken
 					170257,	-- Broker Ve'nott

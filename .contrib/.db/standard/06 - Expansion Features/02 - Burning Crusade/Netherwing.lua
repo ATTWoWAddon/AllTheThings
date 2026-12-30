@@ -2,6 +2,62 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_NETHERWING_SOMETIMES_CALLED_THE_NETHERWING_DRAGONFLIGHT_ARE_DESCRIPTION = createLocalizationString({
+	readable = "The Netherwing, sometimes called the Netherwing dragonflight, are the main faction of t...",
+	constant = "THE_NETHERWING_SOMETIMES_CALLED_THE_NETHERWING_DRAGONFLIGHT_ARE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Netherwing, sometimes called the Netherwing dragonflight, are the main faction of the nether dragons in Outland.\nAlthough generally hostile to most humanoids based on their treatment by the Dragonmaw clan of orcs in Shadowmoon Valley, they can be swayed to change their attitude if tasks to aid them are completed.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "灵翼龙族，有时也被称为灵翼龙军团，是外域虚空龙的主要派系。\n尽管由于影月谷兽人龙喉氏族的对待，他们通常敌视大多数类人生物，但如果完成协助他们的任务，就能让他们改变态度。",
+		-- TODO: tw = "",
+	},
+});
+local THE_PLANS_CAN_BE_FOUND_INSIDE_SLUDGE_COVERED_DESCRIPTION = createLocalizationString({
+	readable = "The plans can be found inside Sludge-Covered Object, looted from Black Bloods inside th...",
+	constant = "THE_PLANS_CAN_BE_FOUND_INSIDE_SLUDGE_COVERED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The plans can be found inside Sludge-Covered Object, looted from Black Bloods inside the mines. You must be at least Friendly with Netherwing to loot them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "设计图可以在沾满污泥的物体中找到，该物品由矿洞里的黑血兽人掉落。你必须与灵翼龙族至少达到友善声望才能拾取它们。",
+		-- TODO: tw = "",
+	},
+});
+local TO_ACCESS_THIS_VENDOR_YOU_MUST_REACH_EXALTED_DESCRIPTION = createLocalizationString({
+	readable = "To access this vendor, you must reach Exalted with the Netherwing and claim one of the...",
+	constant = "TO_ACCESS_THIS_VENDOR_YOU_MUST_REACH_EXALTED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To access this vendor, you must reach Exalted with the Netherwing and claim one of the netherwing drakes in Shattrath.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要找到这个商人，你必须将灵翼龙族的声望提升至崇拜，并在沙塔斯城认领一只灵翼幼龙。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForNetherwing = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation < 42000 then
@@ -11,7 +67,7 @@ end]];
 
 root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHASE_THREE_NETHERWING, {
 	header(HEADERS.Faction, FACTION_NETHERWING, {
-		description = "The Netherwing, sometimes called the Netherwing dragonflight, are the main faction of the nether dragons in Outland.\nAlthough generally hostile to most humanoids based on their treatment by the Dragonmaw clan of orcs in Shadowmoon Valley, they can be swayed to change their attitude if tasks to aid them are completed.",
+		description = THE_NETHERWING_SOMETIMES_CALLED_THE_NETHERWING_DRAGONFLIGHT_ARE_DESCRIPTION,
 		icon = 132250,
 		timeline = { ADDED_2_1_0 },
 		maps = { SHADOWMOON_VALLEY },
@@ -457,7 +513,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 					qi = 32843,	-- Scryer Medals (PQI!)
 				}),
 				q(11081, {	-- The Great Murkblood Revolt
-					description = "The plans can be found inside Sludge-Covered Object, looted from Black Bloods inside the mines. You must be at least Friendly with Netherwing to loot them.",
+					description = THE_PLANS_CAN_BE_FOUND_INSIDE_SLUDGE_COVERED_DESCRIPTION,
 					qs = 32726,	-- Murkblood Escape Plans (QS!)
 					minReputation = { FACTION_NETHERWING, FRIENDLY },
 				}),
@@ -557,7 +613,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.TBC, applyclassicphase(TBC_PHA
 					},
 					coord = { 65.6, 85.9, SHADOWMOON_VALLEY },
 					minReputation = { FACTION_NETHERWING, EXALTED },
-					description = "To access this vendor, you must reach Exalted with the Netherwing and claim one of the netherwing drakes in Shattrath.",
+					description = TO_ACCESS_THIS_VENDOR_YOU_MUST_REACH_EXALTED_DESCRIPTION,
 					groups = {
 						i(32858),	-- Azure Netherwing Drake (MOUNT!)
 						i(32859),	-- Cobalt Netherwing Drake (MOUNT!)

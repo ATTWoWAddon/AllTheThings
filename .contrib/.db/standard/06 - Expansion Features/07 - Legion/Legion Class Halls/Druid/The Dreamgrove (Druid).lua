@@ -2,6 +2,80 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_PETS_ARE_OBTAINED_BY_PICKING_THEM_FROM_DESCRIPTION = createLocalizationString({
+	readable = "These pets are obtained by picking them from the Evergreen class hall ability that drui...",
+	constant = "THESE_PETS_ARE_OBTAINED_BY_PICKING_THEM_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|c808080FAThese pets are obtained by picking them from the|r |cFFFFD700Evergreen|r |c808080FAclass hall ability that druids get on Tier 2.\nOnce the ability is learned you will gain access to two plots where you grow plants every three days and it will randomly pick amongst six plots. When Grove Vine spawns it has a chance for these two pets.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|c808080FA这些宠物可通过|r |cFFFFD700常青|r |c808080FA职业大厅技能挑选获得，德鲁伊会在第 2 层获得该技能。\n学会该技能后，你将获得两块种植植物的地块，每三天可以种植一次，并会从六块地块中随机选取。当林地藤蔓生长出来时，有几率出现这两只宠物中的一只。|r",
+		-- TODO: tw = "",
+	},
+});
+local TO_GET_THIS_QUEST_YOU_HAVE_TO_PORT_DESCRIPTION = createLocalizationString({
+	readable = "To get this quest, you have to port to Dalaran.",
+	constant = "TO_GET_THIS_QUEST_YOU_HAVE_TO_PORT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To get this quest, you have to port to Dalaran.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要接到此任务，你必须传送到达拉然。",
+		-- TODO: tw = "",
+	},
+});
+local FERAL_STONE_SHAPESHIFT_INTO_CAT_FORM_AND_USE_DESCRIPTION = createLocalizationString({
+	readable = "Feral stone: Shapeshift into cat form and use Prowl. Restoration stone: Heal the sampli...",
+	constant = "FERAL_STONE_SHAPESHIFT_INTO_CAT_FORM_AND_USE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Feral stone: Shapeshift into cat form and use Prowl.\nRestoration stone: Heal the sampling in front of the stone.\nBalance stone: Target the candles and use Moonfire.\nGuardian stone: Just be a Bear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "野性石：变形为猎豹形态并使用潜行。\n恢复石：治疗石头前方的幼苗。\n平衡石：选中蜡烛并使用月火术。\n守护石：变成熊形态即可。",
+		-- TODO: tw = "",
+	},
+});
+local TURN_ON_SHOW_INCOMPLETE_QUESTS_TO_SEE_WHICH_DESCRIPTION = createLocalizationString({
+	readable = "Turn on \"Show Incomplete Quests\" to see which stones you are still missing. Each quest...",
+	constant = "TURN_ON_SHOW_INCOMPLETE_QUESTS_TO_SEE_WHICH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Turn on \"Show Incomplete Quests\" to see which stones you are still missing. Each quest has a description added to it on it's location.\n\nOnce all 3 of the Owlcat stones are activated, you will be able to see Ela'lothen. In cat form, type /sit at him for the Feather of the Moonspirit to appear in your inventory.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "打开“显示未完成任务”即可查看你仍缺少哪些石头。每个任务都会在其所在位置添加说明。\n\n当 3 块枭兽石全部激活后，你就能看见艾拉·洛森。以猎豹形态在他面前输入 /sit，月灵之羽就会出现在你的背包中。",
+		-- TODO: tw = "",
+	},
+});
+
 local DAILY_DREAMWAY_EVENT_ROLL = createHeader({
 	readable = "Daily Dreamway Event Roll",
 	standalone = true,
@@ -230,7 +304,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 			groups = {
 				o(253161, {	-- Grove Vine
 					classes = { DRUID },
-					description = "|c808080FAThese pets are obtained by picking them from the|r |cFFFFD700Evergreen|r |c808080FAclass hall ability that druids get on Tier 2.\nOnce the ability is learned you will gain access to two plots where you grow plants every three days and it will randomly pick amongst six plots. When Grove Vine spawns it has a chance for these two pets.|r",
+					description = THESE_PETS_ARE_OBTAINED_BY_PICKING_THEM_FROM_DESCRIPTION,
 					coord = { 45.6, 63.5, THE_DREAMGROVE },
 					groups = {
 						i(139554, {	-- Acorn of the Endless
@@ -794,7 +868,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 					}),
 					-- Learn Mission Table & Research
 					q(42516, {	-- Growing Power
-						description = "To get this quest, you have to port to Dalaran.",
+						description = TO_GET_THIS_QUEST_YOU_HAVE_TO_PORT_DESCRIPTION,
 						sourceQuests = { 40653 },	-- Making Trails
 						provider = { "n", 112689 },	-- Archdruid Hamuul Runetotem
 						isBreadcrumb = true,
@@ -945,7 +1019,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 						lvl = 103,
 					}),
 					q(43991, {	-- The Protectors
-						description = "Feral stone: Shapeshift into cat form and use Prowl.\nRestoration stone: Heal the sampling in front of the stone.\nBalance stone: Target the candles and use Moonfire.\nGuardian stone: Just be a Bear.",
+						description = FERAL_STONE_SHAPESHIFT_INTO_CAT_FORM_AND_USE_DESCRIPTION,
 						sourceQuests = { 42036 },	-- Idol of the Wilds
 						provider = { "n", 103832 },	-- Keeper Remulos
 						coord = { 44.6, 50.0, THE_DREAMGROVE },
@@ -1771,7 +1845,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.LEGION, {
 							sourceQuests = { 44328 },	-- Owlcat Stone Activate [Hinterlands]
 						}),
 						n(113663, {	-- Ela'lothen <The Moonspirit>
-							description = "Turn on \"Show Incomplete Quests\" to see which stones you are still missing. Each quest has a description added to it on it's location.\n\nOnce all 3 of the Owlcat stones are activated, you will be able to see Ela'lothen. In cat form, type /sit at him for the Feather of the Moonspirit to appear in your inventory.",
+							description = TURN_ON_SHOW_INCOMPLETE_QUESTS_TO_SEE_WHICH_DESCRIPTION,
 							sourceQuests = { 44330, 44331, 44332 },
 							groups = {
 								i(139552, {	-- Feather of the Moonspirit

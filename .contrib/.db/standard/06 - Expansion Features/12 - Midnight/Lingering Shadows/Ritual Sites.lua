@@ -2,6 +2,188 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local THE_BROKEN_THRONE_ALSO_KNOWN_AS_ATALKALDAN_IS_DESCRIPTION = createLocalizationString({
+	readable = "The Broken Throne, also known as Atal'Kaldan, is an Amani ruin that has been taken over...",
+	constant = "THE_BROKEN_THRONE_ALSO_KNOWN_AS_ATALKALDAN_IS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Broken Throne, also known as Atal'Kaldan, is an Amani ruin that has been taken over by the Twilight's Blade as their base of operations in the region.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "破碎王座，又称阿塔卡丹，是一处阿曼尼废墟，现已被暮光之刃占领，作为其在该地区的行动基地。",
+		-- TODO: tw = "",
+	},
+});
+local SUMMON_PET_CHUBS_AT_THE_MEAT_PILES_DEFEAT_DESCRIPTION = createLocalizationString({
+	readable = "Summon Pet 'Chubs' at the Meat Piles. Defeat Angry Amani Warbear. Once it turns friendl...",
+	constant = "SUMMON_PET_CHUBS_AT_THE_MEAT_PILES_DEFEAT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Summon Pet 'Chubs' at the Meat Piles. Defeat Angry Amani Warbear. Once it turns friendly, feed it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在肉堆旁召唤宠物“胖墩”。击败愤怒的阿曼尼战熊。待它变得友善后，喂食它。",
+		-- TODO: tw = "",
+	},
+});
+local FIND_THE_MISPLACED_RITUAL_CANDLE_NEARBY_AND_PLACE_DESCRIPTION = createLocalizationString({
+	readable = "Find the Misplaced Ritual Candle nearby and place it on the appropriate place. After th...",
+	constant = "FIND_THE_MISPLACED_RITUAL_CANDLE_NEARBY_AND_PLACE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Find the Misplaced Ritual Candle nearby and place it on the appropriate place. After that, begin the ritual.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在附近找到放错位置的仪式蜡烛，并将其放置在合适的位置。然后开始仪式。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_BE_MOUNTED_ON_THE_VOID_DESCRIPTION = createLocalizationString({
+	readable = "You need to be mounted on the 'Void-Corrupted Hex Eagle' in order to see the Updraft at...",
+	constant = "YOU_NEED_TO_BE_MOUNTED_ON_THE_VOID_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to be mounted on the 'Void-Corrupted Hex Eagle' in order to see the Updraft at the corner of the pillar in the southern part of the Ritual Site.\nStep into the Updraft to be flown to the nest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要骑乘“虚空腐化妖术鹰”，才能看到仪式场地南部石柱角落处的上升气流。\n踏入上升气流即可被送到巢穴。",
+		-- TODO: tw = "",
+	},
+});
+local DAGGERSPINE_POINT_IS_AN_ISLAND_THAT_HAS_BEEN_DESCRIPTION = createLocalizationString({
+	readable = "Daggerspine Point is an island that has been claimed by the Daggerspine naga and serves...",
+	constant = "DAGGERSPINE_POINT_IS_AN_ISLAND_THAT_HAS_BEEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Daggerspine Point is an island that has been claimed by the Daggerspine naga and serves as their base of operations. It was formerly named Shalandis Isle. ",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "刺脊海角是一座被刺脊纳迦占据的岛屿，也是他们的行动基地。这里以前名为沙兰迪斯岛。",
+		-- TODO: tw = "",
+	},
+});
+local A_SMALL_INCONSPICUOUS_EGG_IS_FLOATING_DOWN_THE_DESCRIPTION = createLocalizationString({
+	readable = "A small, inconspicuous, egg is floating down the river. Catch it.",
+	constant = "A_SMALL_INCONSPICUOUS_EGG_IS_FLOATING_DOWN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "A small, inconspicuous, egg is floating down the river. Catch it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "一枚不起眼的小蛋正顺流漂下。抓住它。",
+		-- TODO: tw = "",
+	},
+});
+local SEARCH_THROUGH_THE_KELP_FOR_A_CHANCE_TO_DESCRIPTION = createLocalizationString({
+	readable = "Search through the Kelp for a chance to attract the Void-Touched Snapdragon.",
+	constant = "SEARCH_THROUGH_THE_KELP_FOR_A_CHANCE_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Search through the Kelp for a chance to attract the Void-Touched Snapdragon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "搜寻海带丛，有机会吸引虚空触碰的金鱼草。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_A_CHANCE_TO_DROP_FROM_ANY_NAGA_DESCRIPTION = createLocalizationString({
+	readable = "Has a chance to drop from any Naga-type creature within the Ritual Site.",
+	constant = "HAS_A_CHANCE_TO_DROP_FROM_ANY_NAGA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a chance to drop from any Naga-type creature within the Ritual Site.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有几率从仪式场地内的任何纳迦类生物身上掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_ONLY_DROP_IF_YOU_ARE_RENOWN_CAN_DESCRIPTION = createLocalizationString({
+	readable = "Can only drop if you are Renown 8. Can drop on any difficulty level, regardless of acti...",
+	constant = "CAN_ONLY_DROP_IF_YOU_ARE_RENOWN_CAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can only drop if you are Renown 8.\n\nCan drop on any difficulty level, regardless of active affixes.\n\nUnconfirmed: Higher difficulties, additional affixes, and higher performance scores increase your chances of obtaining it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有名望达到 8 级时才有几率掉落。\n\n可在任意难度下掉落，无论当前激活了哪些词缀。\n\n未经证实：更高的难度、更多的词缀以及更高的表现评分会提高获得它的几率。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_TIER_OR_HIGHER_CLICK_THE_RUSTLING_DESCRIPTION = createLocalizationString({
+	readable = "Found in Tier 3 or higher. Click the Rustling Bushes inside the Ritual Site. - You will...",
+	constant = "FOUND_IN_TIER_OR_HIGHER_CLICK_THE_RUSTLING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Tier 3 or higher.\nClick the Rustling Bushes inside the Ritual Site.\n- You will have to click 8-13 rustling bushes before being able to click on the pet.\nOnly 1-2 are available per run.\nThe cat spawns from the bush and needs to be clicked to obtain the pet. It can only be interacted with by ONE player.\n- Once you have the Pet learned or Pet Item in inventory you CANNOT see/click the bushes anymore.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在第 3 层或更高层数中找到。\n点击仪式场地内沙沙作响的灌木丛。\n- 你需要先点击 8-13 处沙沙作响的灌木丛，之后才能点击宠物。\n每次挑战只有 1-2 处。\n猫会从灌木丛中生成，需要点击它才能获得该宠物。它只能由一名玩家交互。\n- 一旦你已经学会该宠物或背包中已有该宠物物品，就再也无法看到或点击这些灌木丛了。",
+		-- TODO: tw = "",
+	},
+});
+
 local FIELD_ACCOLADE = 3405;
 local DARK_PARTICLE = 267051;
 
@@ -12,7 +194,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 			n(RITUAL_SITES, {
 				faction(FACTION_RITUAL_SITES),
 				n(BROKEN_THRONE_RS, {
-					description = "The Broken Throne, also known as Atal'Kaldan, is an Amani ruin that has been taken over by the Twilight's Blade as their base of operations in the region.",
+					description = THE_BROKEN_THRONE_ALSO_KNOWN_AS_ATALKALDAN_IS_DESCRIPTION,
 					cr = 260104,	-- Curious Obelisk
 					coord = { 29.6, 77.9, MAP.MIDNIGHT.ZULAMAN },
 					maps = { BROKEN_THRONE },
@@ -35,7 +217,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						}),
 						n(TREASURES, {
 							o(649115, {	-- Chewed Meat
-								description = "Summon Pet 'Chubs' at the Meat Piles. Defeat Angry Amani Warbear. Once it turns friendly, feed it.",
+								description = SUMMON_PET_CHUBS_AT_THE_MEAT_PILES_DEFEAT_DESCRIPTION,
 								coord = { 55.8, 38.8, BROKEN_THRONE },
 								cost = { { "i", 242639, 5 } },	-- 5x Practically Pork
 								groups = { i(257225) },	-- Witherbark Warbear Harness (MOUNT!)
@@ -45,14 +227,14 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 								groups = { i(271999) },	-- Misplaced Ritual Candle
 							}),
 							o(649189, {	-- Ritual Circle
-								description = "Find the Misplaced Ritual Candle nearby and place it on the appropriate place. After that, begin the ritual.",
+								description = FIND_THE_MISPLACED_RITUAL_CANDLE_NEARBY_AND_PLACE_DESCRIPTION,
 								coord = { 50.6, 47.3, BROKEN_THRONE },
 								cr = 263527,	-- Void-Corrupted Hex Eagle
 								cost = { { "i", 271999, 1 } },	-- 1x Misplaced Ritual Candle
 								groups = { i(269828) },	-- Void-Corrupted Eagle Talon (MOUNT!)
 							}),
 							o(649412, {	-- Void-Tainted Nest
-								description = "You need to be mounted on the 'Void-Corrupted Hex Eagle' in order to see the Updraft at the corner of the pillar in the southern part of the Ritual Site.\nStep into the Updraft to be flown to the nest.",
+								description = YOU_NEED_TO_BE_MOUNTED_ON_THE_VOID_DESCRIPTION,
 								coords = {
 									{ 49.5, 78.3, BROKEN_THRONE },	-- Updraft that carries you to the nest
 									{ 45.8, 64.8, BROKEN_THRONE },	-- Nest
@@ -63,7 +245,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 					},
 				}),
 				n(DAGGERSPINE_POINT_RS, {
-					description = "Daggerspine Point is an island that has been claimed by the Daggerspine naga and serves as their base of operations. It was formerly named Shalandis Isle. ",
+					description = DAGGERSPINE_POINT_IS_AN_ISLAND_THAT_HAS_BEEN_DESCRIPTION,
 					cr = 260103,	-- Curious Obelisk
 					coord = { 37.6, 65.3, MAP.MIDNIGHT.EVERSONG_WOODS },
 					maps = { DAGGERSPINE_POINT },
@@ -88,7 +270,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						}),
 						n(TREASURES, {
 							n(263805, {	-- Egg
-								description = "A small, inconspicuous, egg is floating down the river. Catch it.",
+								description = A_SMALL_INCONSPICUOUS_EGG_IS_FLOATING_DOWN_THE_DESCRIPTION,
 								coords = {
 									{ 55.8, 45.6, DAGGERSPINE_POINT },
 									{ 68.7, 47.7, DAGGERSPINE_POINT },
@@ -123,7 +305,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 								},
 							}),
 							o(649380, {	-- Washed Up Kelp
-								description = "Search through the Kelp for a chance to attract the Void-Touched Snapdragon.",
+								description = SEARCH_THROUGH_THE_KELP_FOR_A_CHANCE_TO_DESCRIPTION,
 								modelScale = 3,
 								cr = 263617,	-- Void-Touched Snapdragon
 								coords = {
@@ -142,7 +324,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						n(ZONE_DROPS, {
 							i(271644),	-- Ember of Power (QS!/QI!)
 							i(272128, {	-- Soggy Lynx Toy
-								description = "Has a chance to drop from any Naga-type creature within the Ritual Site.",
+								description = HAS_A_CHANCE_TO_DROP_FROM_ANY_NAGA_DESCRIPTION,
 								crs = {
 									257828,	-- Daggerspine Infuser
 									257829,	-- Daggerspine Myrmidon
@@ -221,7 +403,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 					groups = {
 						i(272391),	-- Pattern: Rope Lynx Harness (RECIPE!)
 						i(272392, {	-- Broken Lynx Leash
-							description = "Can only drop if you are Renown 8.\n\nCan drop on any difficulty level, regardless of active affixes.\n\nUnconfirmed: Higher difficulties, additional affixes, and higher performance scores increase your chances of obtaining it.",
+							description = CAN_ONLY_DROP_IF_YOU_ARE_RENOWN_CAN_DESCRIPTION,
 						}),
 						i(271787),	-- Field Accolades
 						i(271786),	-- Ritual Site Reports
@@ -451,7 +633,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.MID, {
 						groups = { i(271427) },	-- Exquisite Treasure (QS!/QI!)
 					}),
 					header(HEADERS.Item, 270063, {	-- Void-Touched Lynx Kitten
-						description = "Found in Tier 3 or higher.\nClick the Rustling Bushes inside the Ritual Site.\n- You will have to click 8-13 rustling bushes before being able to click on the pet.\nOnly 1-2 are available per run.\nThe cat spawns from the bush and needs to be clicked to obtain the pet. It can only be interacted with by ONE player.\n- Once you have the Pet learned or Pet Item in inventory you CANNOT see/click the bushes anymore.",
+						description = FOUND_IN_TIER_OR_HIGHER_CLICK_THE_RUSTLING_DESCRIPTION,
 						providers = {
 							{ "o", 649420 },	-- Rustling Bush [Daggerspine Point]
 							{ "o", 649437 },	-- Rustling Fern [Broken Throne]

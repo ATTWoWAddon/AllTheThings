@@ -2,6 +2,26 @@
 --      E X P A N S I O N   F E A T U R E S    M O D U L E       --
 -------------------------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_OBTAINABLE_FROM_HEIRMIR_SOULBIND_DESCRIPTION = createLocalizationString({
+	readable = "Only Obtainable from Heirmir Soulbind.",
+	constant = "ONLY_OBTAINABLE_FROM_HEIRMIR_SOULBIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only Obtainable from Heirmir Soulbind.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只能通过海尔米尔的灵魂羁绊获得。",
+		-- TODO: tw = "",
+	},
+});
+
 local CHRONICLE_OF_LOST_MEMORIES = ChronicleOfLostMemories({cost = { { "c", GRATEFUL, 35 } }})	-- Chronicle of Lost Memories
 local MEMORY_OF_A_VITAL_SACRIFICE = i(183249, {	-- Memory of a Vital Sacrifice
 	cost = { { "c", ANIMA, 250 } },
@@ -11,7 +31,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.SL, bubbleDown({ customCollect
 	n(NECROLORD, {
 		n(REWARDS, {
 			i(183703, {	-- Bonesmith's Satchel
-				description = "Only Obtainable from Heirmir Soulbind.",
+				description = ONLY_OBTAINABLE_FROM_HEIRMIR_SOULBIND_DESCRIPTION,
 			}),
 		}),
 		n(VENDORS, {
