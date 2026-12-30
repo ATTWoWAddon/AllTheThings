@@ -167,10 +167,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 			q(93162, {	-- Head of the Obliterator
 				provider = { "o", 441909 },	-- Head of the Obliterator
 				coord = { 66.3, 45.6, MAP.SEARING_GORGE },
-				timeline = { TIMELINE.ADDED_1_60_1 },
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- The quest is offered, but its four parts can't be found yet
 				lvl = 40,
 				groups = {
-					-- TODO: where the four parts come from (Wowhead Forever lists no drop source yet)
+					-- TODO: where the four parts come from. Together they rebuild Iodax the Obliterator.
 					objective(1, {	-- 0/1 Left Arm of the Obliterator
 						provider = { "i", 221257 },	-- Left Arm of the Obliterator
 					}),
@@ -186,14 +186,10 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.SEARING_GORGE, {
 				},
 			}),
 			q(93163, {	-- Heart of the Obliterator
-				-- TODO: Wowhead doesn't list the quest giver yet.
-				timeline = { TIMELINE.ADDED_1_60_1 },
+				-- TODO: the turn-in NPC at Thorium Point, and confirm that the rebuilt Iodax drops the heart
+				qs = 257126,	-- Heart of the Obliterator (QS!)
+				timeline = { TIMELINE.CREATED_1_60_1 },
 				lvl = 40,
-				groups = {
-					objective(1, {	-- 0/1 Heart of the Obliterator
-						provider = { "i", 257126 },	-- Heart of the Obliterator
-					}),
-				},
 			}),
 			q(7727, {	-- Incendosaurs? Whateverosaur is More Like It
 				qg = 14627,	-- Hansel Heavyhands
