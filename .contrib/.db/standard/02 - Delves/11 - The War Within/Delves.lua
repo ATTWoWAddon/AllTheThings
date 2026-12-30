@@ -2479,7 +2479,9 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 		n(248341, {	-- Dip Stickshift <Memories-R-Us>
 			coords = {
 				{ 48.1, 45.4, DORNOGAL },
+				-- #if AFTER MID
 				{ 53.0, 77.8, MAP.MIDNIGHT.SILVERMOON_CITY },
+				-- #endif
 			},
 			timeline = { ADDED_11_2_0 },
 			groups = {

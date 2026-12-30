@@ -23,57 +23,23 @@ maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 				races = HORDE_ONLY,
 				timeline = { ADDED_12_1_7 },
 				groups = {
-					i(286388, {	-- Flowering Zuldazar Palm (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 150 } },
-					}),
-					i(286381, {	-- Grasping Zuldazar Rootvine (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 150 } },
-					}),
-					i(269528, {	-- Growing Zuldazar Palm (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 150 } },
-					}),
-					i(286371, {	-- Loa-Blessed Fan Palm (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 150 } },
-					}),
-					i(269527, {	-- Mature Zuldazar Palm (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 150 } },
-					}),
-					i(286390, {	-- Palm of Pa'ku (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 150 } },
-					}),
-					i(286379, {	-- Spiraling Zuldazar Rootvine (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 150 } },
-					}),
-					i(286383, {	-- Zanchuli Wall Moss (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 150 } },
-					}),
-					i(286375, {	-- Zuldazar Ambush Vine (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 150 } },
-					}),
-					i(286377, {	-- Zuldazar Banner Ivy (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 50 } },
-					}),
-					i(286373, {	-- Zuldazar Bursting Blossom (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 50 } },
-					}),
-					i(286392, {	-- Zuldazar Crestbloom (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 150 } },
-					}),
-					i(286396, {	-- Zuldazar Groundbloom Assortment (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 25 } },
-					}),
-					i(269526, {	-- Zuldazar Palm Sprout (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 50 } },
-					}),
-					i(286367, {	-- Zuldazar Pitcher Plant (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 50 } },
-					}),
-					i(286394, {	-- Zuldazar Thorncrown Tree (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 150 } },
-					}),
-					i(286369, {	-- Zuldazar Trapper Plant (DECOR!)
-						cost = { { "c", WAR_RESOURCES, 50 } },
-					}),
+					i(286388, { cost = { { "c", WAR_RESOURCES, 150 } } }),	-- Flowering Zuldazar Palm (DECOR!)
+					i(286381, { cost = { { "c", WAR_RESOURCES, 150 } } }),	-- Grasping Zuldazar Rootvine (DECOR!)
+					i(269528, { cost = { { "c", WAR_RESOURCES, 150 } } }),	-- Growing Zuldazar Palm (DECOR!)
+					i(286371, { cost = { { "c", WAR_RESOURCES, 150 } } }),	-- Loa-Blessed Fan Palm (DECOR!)
+					i(269527, { cost = { { "c", WAR_RESOURCES, 150 } } }),	-- Mature Zuldazar Palm (DECOR!)
+					i(286390, { cost = { { "c", WAR_RESOURCES, 150 } } }),	-- Palm of Pa'ku (DECOR!)
+					i(286379, { cost = { { "c", WAR_RESOURCES, 150 } } }),	-- Spiraling Zuldazar Rootvine (DECOR!)
+					i(286383, { cost = { { "c", WAR_RESOURCES, 150 } } }),	-- Zanchuli Wall Moss (DECOR!)
+					i(286375, { cost = { { "c", WAR_RESOURCES, 150 } } }),	-- Zuldazar Ambush Vine (DECOR!)
+					i(286377, { cost = { { "c", WAR_RESOURCES, 50 } } }),	-- Zuldazar Banner Ivy (DECOR!)
+					i(286373, { cost = { { "c", WAR_RESOURCES, 50 } } }),	-- Zuldazar Bursting Blossom (DECOR!)
+					i(286392, { cost = { { "c", WAR_RESOURCES, 150 } } }),	-- Zuldazar Crestbloom (DECOR!)
+					i(286396, { cost = { { "c", WAR_RESOURCES, 25 } } }),	-- Zuldazar Groundbloom Assortment (DECOR!)
+					i(269526, { cost = { { "c", WAR_RESOURCES, 50 } } }),	-- Zuldazar Palm Sprout (DECOR!)
+					i(286367, { cost = { { "c", WAR_RESOURCES, 50 } } }),	-- Zuldazar Pitcher Plant (DECOR!)
+					i(286394, { cost = { { "c", WAR_RESOURCES, 150 } } }),	-- Zuldazar Thorncrown Tree (DECOR!)
+					i(286369, { cost = { { "c", WAR_RESOURCES, 50 } } }),	-- Zuldazar Trapper Plant (DECOR!)
 				},
 			}),
 			n(132153, {	-- "Black Eye" Zenru
@@ -82,9 +48,7 @@ maproot(ZANDALAR, timelineSelf({ timeline = { ADDED_8_0_1 } }, {
 				groups = {
 					i(156659, {	-- Counterfeit Rastakhan Mask
 						description = "Return to |CFFCC33FFGriftah|r and trade him the |CFFFFD700Counterfeit Rastakhan Mask|r in exchange for the toy |cFFFFFFFF(53.0, 89.9)|r.",
-						groups = {
-							i(156649),	-- Zandalari Effigy Amulet (TOY!)	Note!! We don't mark the item as Horde since Alliance can actually use it
-						},
+						groups = { i(156649) },	-- Zandalari Effigy Amulet (TOY!)
 					}),
 				},
 			}),

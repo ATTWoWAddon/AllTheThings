@@ -1167,30 +1167,30 @@ maproot(DRAENOR, STORMSHIELD, {
 						{		-- Neutral
 						}, {	-- Friendly
 							i(251483, {	-- Draenethyst Lantern (DECOR!)
-								cost = { { "c", GARRISON_RESOURCES, 250 } },
+								cost = { { "c", GARRISON_RESOURCES, 150 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 							i(118665, {	-- Exarch Elixir
 								cost = { { "c", APEXIS_CRYSTAL, 1 } },
 							}),
 							i(285179, {	-- Ritual Embaari Arch (DECOR!))
-								cost = { { "c", GARRISON_RESOURCES, 250 } },
+								cost = { { "c", GARRISON_RESOURCES, 350 } },
 								timeline = { ADDED_12_1_5 },
 							}),
 							i(245423, {	-- Spherical Draenic Topiary (DECOR!)
-								cost = { { "c", GARRISON_RESOURCES, 250 } },
+								cost = { { "c", GARRISON_RESOURCES, 150 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 						}, {	-- Honored
 							i(251481, {	-- Elodor Armory Rack (DECOR!)
-								cost = { { "c", GARRISON_RESOURCES, 500 } },
+								cost = { { "c", GARRISON_RESOURCES, 250 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 							i(115472, {	-- Permanent Time Bubble (TOY!)
 								cost = 10000000,	-- 1,000g
 							}),
 							i(251493, {	-- Small Karabor Fountain (DECOR!)
-								cost = { { "c", GARRISON_RESOURCES, 500 } },
+								cost = { { "c", GARRISON_RESOURCES, 250 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 							i(118680, {	-- Tranquility of the Exarchs
@@ -1198,7 +1198,7 @@ maproot(DRAENOR, STORMSHIELD, {
 							}),
 						}, {	-- Revered
 							i(251484, {	-- "Dawning Hope" Mosaic (DECOR!)
-								cost = { { "c", GARRISON_RESOURCES, 1000 } },
+								cost = { { "c", GARRISON_RESOURCES, 350 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 							i(119162, {	-- Contract: Cleric Maluuf
@@ -1212,7 +1212,7 @@ maproot(DRAENOR, STORMSHIELD, {
 								},
 							}),
 							i(251476, {	-- Embroidered Embaari Tent (DECOR!)
-								cost = { { "c", GARRISON_RESOURCES, 1000 } },
+								cost = { { "c", GARRISON_RESOURCES, 350 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 							i(118663, {	-- Relic of Karabor
@@ -1227,11 +1227,11 @@ maproot(DRAENOR, STORMSHIELD, {
 								},
 							}),
 							i(251551, {	-- Grand Draenethyst Lamp (DECOR!)
-								cost = { { "c", GARRISON_RESOURCES, 1500 } },
+								cost = { { "c", GARRISON_RESOURCES, 350 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 							i(251479, {	-- Shadowmoon Greenhouse (DECOR!)
-								cost = { { "c", GARRISON_RESOURCES, 1500 } },
+								cost = { { "c", GARRISON_RESOURCES, 350 } },
 								timeline = { ADDED_11_2_7 },
 							}),
 						},

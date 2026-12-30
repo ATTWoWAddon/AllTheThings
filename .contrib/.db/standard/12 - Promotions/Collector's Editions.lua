@@ -1041,7 +1041,7 @@ root(ROOTS.Promotions, n(COLLECTORS_EDITION, bubbleDownSelf({ u = REAL_MONEY }, 
 	expansion(EXPANSION.TWW, {
 		n(HEROIC_EDITION, {
 			description = "These rewards were made available to anyone who purchased The War Within Heroic Edition.",
-			timeline = { ADDED_10_1_7, REMOVED_11_2_0 },
+			timeline = { ADDED_10_1_7, REMOVED_11_2_0, ADDED_11_2_7 },
 			groups = {
 				ach(19027),	-- Heroic Edition: Algarian Stormrider
 				iensemble(209336),	-- Ensemble: Stormrider's Attire (COSMETIC!)
