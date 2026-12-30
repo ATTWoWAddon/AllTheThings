@@ -54,7 +54,7 @@ do
 --- Options controlling database validation and merge warnings.
 ---@class ATTDatabaseContainerOptions
 ---@field IgnoreValueConflicts? boolean # Suppress warnings for differing scalar values.
----@field Validate? fun(key: any, value: any): boolean # Reject a whole assignment before looking up or changing its destination.
+---@field Prepare? fun(key: any, value: any, backing: table): table|nil # Validate and normalize a write or return nil to reject it.
 
 --- Recursively merges source entries into the destination without replacing existing values.
 ---@param t table # Source table.
@@ -163,7 +163,10 @@ CreateDatabaseContainer = function(name, noSubMeta, options)
 		---@param key any # Entry key.
 		---@param value any # Value to merge when it is a table.
 		__newindex = function(t, key, value)
-			if options and options.Validate and not options.Validate(key, value) then return end
+			if options and options.Prepare then
+				value = options.Prepare(key, value, backingTable)
+				if not value then return end
+			end
 			if value and type(value) == "table" then
 				local o = backingTable[key];
 				RecursivelyMergeData(value, o, name.."."..key..".", options)
@@ -192,13 +195,25 @@ local function ValidObjectKey(key)
 	return RejectObject("ObjectDB[" .. label .. "] must have an integer ID.")
 end
 
+--- Require a named field on each write, even when the destination has one.
+--- Numeric metadata can accompany a named field but cannot stand alone.
+---@param entry any # Proposed ObjectDB record.
+---@return boolean # True for the same table shape accepted by ParseLuaObjectDB.
+local function HasObjectFields(entry)
+	if type(entry) ~= "table" then return false end
+	for field in pairs(entry) do
+		if type(field) == "string" then return true end
+	end
+	return false
+end
+
 --- Check incoming names before a conflict can hide a bad value and merge its siblings.
 ---@param id any # Unconverted proxy key.
 ---@param entry any # Proposed record, including only the fields supplied by this write.
 ---@return boolean # False prevents any part of this write from being applied.
 local function ValidateObjectEntry(id, entry)
 	if not ValidObjectKey(id) then return false end
-	if type(entry) ~= "table" then
+	if not HasObjectFields(entry) then
 		return RejectObject("ObjectDB[" .. id .. "] must be a table with named fields.")
 	end
 	local text = rawget(entry, "text")
@@ -217,14 +232,39 @@ local function ValidateObjectEntry(id, entry)
 	return true
 end
 
+--- Treat a string as English when a repeated write combines it with a locale map.
+--- Keep lone strings and first maps intact for Lua code that reads them later.
+---@param id any # Original proxy key, validated before any backing lookup.
+---@param entry any # Fields supplied by this assignment.
+---@param backing table # Persistent ObjectDB entries.
+---@return table|nil # Fields ready for the missing-only merge, or nil on rejection.
+local function PrepareObjectEntry(id, entry, backing)
+	if not ValidateObjectEntry(id, entry) then return nil end
+	local current = rawget(backing, id)
+	if not current then return entry end
+	local text = rawget(entry, "text")
+	if type(current.text) == "string" and type(text) == "table" then
+		current.text = { en = current.text }
+	elseif type(current.text) == "table" and type(text) == "string" then
+		-- The caller may reuse the same record. Wrap only our copy of its string.
+		local copy = {}
+		for key, value in pairs(entry) do copy[key] = value end
+		copy.text = { en = text }
+		return copy
+	end
+	return entry
+end
+
 -- A nested write starts with a read. Give a rejected lookup a detached entry
 -- so ObjectDB[bad].text.tw cannot touch a real record or mask the diagnostic.
 ObjectDB = CreateDatabaseContainer("ObjectDB", {
 	__index = function(t, key)
 		if not ValidObjectKey(key) then return setmetatable({}, dataEntryMeta) end
-		return backingTableMeta.__index(t, key)
+		-- Real entries must leave missing text nil. A lazy map would suppress
+		-- fallback code and copy the first supplied map instead of sharing it.
+		return backingTableMetaNoSubMeta.__index(t, key)
 	end,
-}, { IgnoreValueConflicts = true, Validate = ValidateObjectEntry })
+}, { IgnoreValueConflicts = true, Prepare = PrepareObjectEntry })
 end
 
 -- Create the Database Containers.

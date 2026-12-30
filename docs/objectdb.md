@@ -46,13 +46,19 @@ Each nonempty TSV field supplies a literal name. The final Lua record overrides 
 
 Use the [short locale keys](../.contrib/.db/shared/constants/Parser%20Setup%20Data/SUPPORTED_LOCALES.lua) in Lua. For example, use `tw` for Traditional Chinese. If a referenced name would export an unsupported key, the Parser identifies the field, such as `ObjectDB[201].text.zhTW`. The `color` and `readable` fields inside `text` are metadata.
 
-Use integer keys for ObjectDB, even for a single record. Use `ObjectDB[31]` for both reads and writes. A string key such as `["31"]` or `["031"]` and a fractional key such as `[33.5]` stop the build and identify the original key. An empty batch is valid. Each record must have at least one named field.
+Use integer keys for ObjectDB, even for a single record. Use `ObjectDB[31]` for both reads and writes. A string key such as `["31"]` or `["031"]` and a fractional key such as `[33.5]` stop the build and identify the original key.
+
+An empty batch is valid. Each assignment to `ObjectDB[id]` needs at least one named field, even when updating an existing record. Numeric metadata can accompany a named field. An empty record or an array alone stops the build. Looking up a new ID creates a record, so give it a named field before Lua finishes.
 
 The TSV reader accepts positive 64-bit IDs. Lua 5.1 represents all integers through 2^53 exactly, including IDs above the signed 32-bit range. Beyond that point some IDs round to the same key. For example, `9007199254740993` rounds to `9007199254740992`. The Parser stops before export if a referenced ID would round. Unreferenced TSV rows can still be indexed.
 
 Each locale needs a string. Call a helper such as `tw = WOWAPI_GetSpellName(123)` to produce an API expression. Writing `tw = WOWAPI_GetSpellName` passes the function itself and fails validation even when it is the only entry in `text`.
 
-Assigning a table to `ObjectDB[id]` fills missing fields and keeps existing values. The proxy checks every incoming name first, including replacements it would otherwise ignore. If one name is invalid, none of the assignment is applied. To intentionally override a name, assign the locale directly, for example `ObjectDB[31].text.tw = "新名稱"`.
+Reading a missing `text` field returns `nil`. A guard such as `if not record.text then` can supply a fallback. An explicit `text = {}` skips that guard. When a record has no `text`, the first locale table assigned to it stays shared. A post-processing callback can still add a name through the original table.
+
+Assigning a table to `ObjectDB[id]` fills missing fields and keeps existing values. If one write uses an English string and another uses a locale table, the proxy treats the string as `en` and keeps the first value for each locale, including an explicit blank. The proxy checks every incoming name first, including replacements it would otherwise ignore. If one name is invalid, none of the assignment is applied.
+
+To intentionally override a locale, first make sure `text` is a table. For example, `ObjectDB[31] = { text = {} }` creates a missing map or moves an English string into `en` while keeping any existing translations. Then assign `ObjectDB[31].text.tw = "新名稱"`.
 
 With TSV on or off, an invalid ID or malformed name stops the build before export. This applies to the usual `ObjectDB[id]` assignments and to `AllTheThings.ObjectDB` submitted directly by a Lua file or a post-processing callback. An interrupted ObjectDB merge or a failed export returns a nonzero exit code even with `IGNORE_ERRORS`. That flag still allows a build to finish after a recoverable diagnostic.
 

@@ -22,6 +22,38 @@ local objects = GlobalDBs.ObjectDB
 assert(objects[116].text.tw == "Dynamic" and objects[118].text.de == "Conditional")
 assert(next(objects[125].text) == nil and objects[126].text == "" and objects[127].text.en == "")
 
+-- Missing text stays nil until the author supplies it. Keep the first map by
+-- reference so a later edit through the author's variable reaches the export.
+ObjectDB[201] = { model = 4321 }
+local record = ObjectDB[201]
+assert(record.text == nil and rawget(record, "text") == nil)
+local labels = { en = "Fallback" }
+if not record.text then ObjectDB[201] = { text = labels } end
+labels.tw = "Late"
+assert(record.text == labels and record.text.tw == "Late" and record.model == 4321)
+
+-- Mixed forms fill missing locales without changing a caller's shorthand,
+-- replacing an existing map, or overwriting an explicitly blank English name.
+local shorthand = { text = "English", [105] = "Metadata" }
+ObjectDB[201] = shorthand
+assert(record.text == labels and labels.en == "Fallback" and record[105] == "Metadata")
+local translations = { tw = "Kept" }
+ObjectDB[202] = { text = translations }
+ObjectDB[202] = shorthand
+assert(shorthand.text == "English" and objects[202].text.en == "English" and objects[202].text.tw == "Kept")
+ObjectDB[126] = { text = { en = "Ignored", tw = "Added" } }
+assert(objects[126].text.en == "" and objects[126].text.tw == "Added")
+-- The guide's explicit initialization permits a direct override without
+-- losing an earlier English string or detaching a previously supplied map.
+ObjectDB[202] = { text = {} }
+ObjectDB[202].text.tw = "Override"
+assert(objects[202].text == translations and translations.en == "English" and translations.tw == "Override")
+ObjectDB[204] = { text = "Original" }
+ObjectDB[204] = { text = {} }
+ObjectDB[204].text.tw = "Direct"
+assert(objects[204].text.en == "Original" and objects[204].text.tw == "Direct")
+assert(GlobalDBs.ObjectDBError == nil)
+
 -- A fatal proxy write must leave no partial changes in memory. Check the
 -- original entry itself, since an aborted CLI build has no files to inspect.
 local original = objects[116]
@@ -31,6 +63,17 @@ assert(original.text.tw == "Dynamic" and original.text.de == nil and original.mo
 ObjectDB["0116"].text.tw = "Wrong entry"
 assert(objects[116] == original and original.text.tw == "Dynamic" and rawget(objects, "0116") == nil)
 assert(GlobalDBs.ObjectDBError == "ObjectDB[116].text.tw must be a string.")
+
+-- Earlier named fields cannot legitimize an array-only update. Rejection
+-- must leave neither numeric metadata nor a new entry in the backing table.
+ObjectDB[116] = { { text = { tw = "Hidden" } } }
+ObjectDB[203] = {}
+assert(original[1] == nil and rawget(objects, 203) == nil)
+
+-- Reject malformed locales before promoting a shorthand or merging siblings.
+ObjectDB[205] = { text = "Seed" }
+ObjectDB[205] = { text = { tw = false }, icon = 777 }
+assert(objects[205].text == "Seed" and objects[205].icon == nil)
 
 -- Other containers still accept numeric strings and fill only missing fields.
 MountDB["116"] = { text = { tw = "First" } }

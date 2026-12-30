@@ -88,6 +88,31 @@ GlobalDBs.ObjectDB[162] = { text = { tw = WOWAPI_GetSpellName(123) } }
 GlobalDBs.ObjectDB[163] = { text = { tw = "" } }
 '@
 
+	# Reading missing text must leave room for a guarded fallback or a string.
+	# The first locale map stays shared with its author through post-processing.
+	$proxyReads = @'
+AllTheThings.Zones = { { objectID = 161 }, { objectID = 162 }, { objectID = 163 } }
+ObjectDB[161] = { model = 4321, ignoretsv = true }
+local record = ObjectDB[161]
+if not record.text then record.text = { en = "Fallback", tw = "Local TW" } end
+ObjectDB[162] = { icon = 777 }
+local observed = ObjectDB[162].text
+ObjectDB[162] = { text = "After read" }
+local labels = { en = "Shared" }
+ObjectDB[163] = { text = labels }
+POST_PROCESSING_FUNCTIONS[1] = function() labels.tw = "Late TW" end
+'@
+
+	# Interleave English shorthand and locale maps in both orders. Existing
+	# English wins, and a named field can coexist with numeric metadata.
+	$proxyForms = @'
+AllTheThings.Zones = { { objectID = 161 }, { objectID = 162 } }
+ObjectDB[161] = { text = "Seed", model = 4321 }
+ObjectDB[161] = { text = { en = "Ignored", tw = "Added" }, icon = 777 }
+ObjectDB[162] = { text = { tw = "Kept" } }
+ObjectDB[162] = { [105] = { text = "Metadata" }, text = "Added English" }
+'@
+
 	# Keep the export-time typo and the recoverable diagnostic separate from
 	# the merge failures. Only the diagnostic can succeed with IGNORE_ERRORS.
 	$cases = @(
@@ -124,6 +149,14 @@ GlobalDBs.ObjectDB[163] = { text = { tw = "" } }
 		@{ Name = 'proxy-scalar'; Lua = 'ObjectDB[101] = { text = 123 }'; Expected = 'ObjectDB[101].text must be a string or a locale table' }
 		@{ Name = 'proxy-repaired'; Lua = 'ObjectDB[102] = { text = { de = 123 } }; ObjectDB[102].text.de = "Valid"'; Expected = 'ObjectDB[102].text.de must be a string' }
 		@{ Name = 'proxy-merge'; Lua = 'ObjectDB[102] = { text = { tw = "Replacement", de = "Neu" } }'; Expected = '' }
+		@{ Name = 'proxy-reads'; Lua = $proxyReads; Expected = '' }
+		@{ Name = 'proxy-forms'; Lua = $proxyForms; Expected = '' }
+		# Reading text cannot supply a named field. Each assignment needs one
+		# of its own, even if another write to the same ID is valid.
+		@{ Name = 'proxy-observed'; Lua = 'local observed = ObjectDB[30].text'; Expected = 'ObjectDB[30] must be a table with named fields' }
+		@{ Name = 'proxy-empty'; Lua = 'ObjectDB[102] = {}'; Expected = 'ObjectDB[102] must be a table with named fields' }
+		@{ Name = 'proxy-array'; Lua = 'ObjectDB[102] = { { text = { tw = "Lost" } } }'; Expected = 'ObjectDB[102] must be a table with named fields' }
+		@{ Name = 'proxy-array-first'; Lua = 'ObjectDB[30] = { 2 }; ObjectDB[30] = { model = 123 }'; Expected = 'ObjectDB[30] must be a table with named fields' }
 		# One key rounds to its neighbor in Lua 5.1. The other rounds
 		# beyond Int64.MaxValue. Neither may reach the exported files.
 		@{ Name = 'rounded'; Lua = 'AllTheThings.Zones = { { objectID = 9007199254740992 }, { objectID = 9007199254740993 } }'; Expected = 'ObjectDB[9007199254740993] cannot be represented exactly in Lua 5.1' }
@@ -219,6 +252,25 @@ GlobalDBs.ObjectDB[163] = { text = { tw = "" } }
 					if (!$names.Contains('[102] = 4321,') -or !$de.Contains('[102] = "Neu"') -or
 						[IO.File]::ReadAllText((Join-Path $output 'Standard/Locales/zhCN.lua')).Contains('[102]')) {
 						throw "$name lost a model, a missing locale or ignoretsv."
+					}
+				}
+				if ($case.Name -eq 'proxy-reads') {
+					# TSV must neither hide lost Lua names nor fill an opted-out record.
+					if (!$names.Contains('[161] = "Fallback"') -or !$names.Contains('[161] = 4321,') -or
+						!$tw.Contains('[161] = "Local TW"') -or $de.Contains('[161]') -or
+						!$names.Contains('[162] = "After read"') -or !$names.Contains('[162] = 777,') -or
+						$de.Contains('[162] = "Tor"') -ne $enabled -or !$names.Contains('[163] = "Shared"') -or
+						!$tw.Contains('[163] = "Late TW"') -or $message.Contains('ERROR:')) {
+						throw "$name lost a fallback, a scalar name or a late locale."
+					}
+				}
+				if ($case.Name -eq 'proxy-forms') {
+					# A recoverable type diagnostic could otherwise hide a partial merge.
+					if (!$names.Contains('[161] = "Seed"') -or !$tw.Contains('[161] = "Added"') -or
+						!$names.Contains('[161] = 4321,') -or !$names.Contains('[161] = 777,') -or
+						!$names.Contains('[162] = "Added English"') -or !$tw.Contains('[162] = "Kept"') -or
+						$message.Contains('ERROR:')) {
+						throw "$name failed to combine English shorthand with a locale map."
 					}
 				}
 				if ($case.Name -eq 'singletons') {
