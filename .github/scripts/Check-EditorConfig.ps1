@@ -1,4 +1,5 @@
-﻿[CmdletBinding()]
+﻿# Check one group of tracked files against .editorconfig and report failures to CI.
+[CmdletBinding()]
 param(
 	[Parameter(Mandatory = $true)]
 	[ValidateSet(
@@ -449,14 +450,13 @@ function Assert-Utf8WithoutBom {
 }
 
 function Assert-LuaGroupCoverage {
-	# Compare the union of the Lua groups with Git so a new directory cannot escape the checks.
+	# The runtime-lua step requires each tracked Lua file to belong to exactly one group.
 	$allLuaPaths = @(Get-TrackedPaths -Pathspecs @(':(glob)**/*.lua'))
 	$seen = [System.Collections.Generic.HashSet[string]]::new([System.StringComparer]::Ordinal)
 	foreach ($definition in $groups.Values) {
-		# Keep each group's exclusions and omit non-Lua entries such as the ItemDB README.
-		$specs = @($definition.Pathspecs -clike '*.lua')
-		if ($specs.Count -eq 0) { continue }
-		foreach ($path in (Get-TrackedPaths -Pathspecs $specs)) {
+		# Directory globs can include or exclude Lua files without ending in .lua.
+		foreach ($path in (Get-TrackedPaths -Pathspecs $definition.Pathspecs)) {
+			if (-not $path.EndsWith('.lua', [System.StringComparison]::Ordinal)) { continue }
 			if (-not $seen.Add($path)) {
 				throw "Lua path is selected more than once: '$path'"
 			}
