@@ -29,6 +29,9 @@ POLICY_KEYS = (
 UTF8_BOM = b"\xef\xbb\xbf"
 LF = "\n"
 TRAILING_WHITESPACE = re.compile(r"[ \t]+(?=\r?$)", re.MULTILINE)
+# A final LF or CRLF closes the last content line. An empty line after it
+# is a separate Lua formatting error, beyond EditorConfig's newline rule.
+LUA_BLANK_LINE_AT_EOF = re.compile(r"^[ \t]*\r?\n\Z", re.MULTILINE)
 MERGE_MARKER = re.compile(
     r"^(?:<<<<<<< |=======(?: |\r?$)|>>>>>>> |\|\|\|\|\|\|\| )",
     re.MULTILINE,
@@ -241,6 +244,9 @@ def content_errors(
     elif text and insert_final_newline == "false":
         if text.endswith(("\n", "\r")):
             errors.append("unexpected final newline")
+
+    if path.endswith(".lua") and LUA_BLANK_LINE_AT_EOF.search(text):
+        errors.append("blank line at end of Lua file")
 
     if property_value(properties, "trim_trailing_whitespace") == "true":
         match = TRAILING_WHITESPACE.search(text)

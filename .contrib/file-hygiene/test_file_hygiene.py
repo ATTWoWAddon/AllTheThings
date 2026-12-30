@@ -164,6 +164,28 @@ class FileHygieneTests(unittest.TestCase):
                 self.assert_issue(name, b"return {}\r\n", "expected LF line endings")
                 self.assert_issue(name, b"return {}", "missing final newline")
 
+    def test_lua_rejects_blank_lines_at_eof(self) -> None:
+        """Keep internal blank lines but reject an extra LF or CRLF at EOF."""
+        for name, eol in (
+            ("src/Example.lua", b"\n"),
+            (".contrib/.raw/ItemDB/Example.lua", b"\r\n"),
+        ):
+            with self.subTest(name=name):
+                valid = eol.join((b"-- Example", b"", b"return {}", b""))
+                self.add(name, valid)
+                self.assert_clean([name], check_index=True)
+
+                # Git normalizes the CRLF import to LF in the index. Both copies
+                # must report the blank line after the last line of Lua.
+                self.add(name, valid + eol)
+                self.assertEqual(
+                    [
+                        f"{name} (worktree): blank line at end of Lua file",
+                        f"{name} (index): blank line at end of Lua file",
+                    ],
+                    hygiene.validate(self.root, [name], check_index=True),
+                )
+
     def test_insert_final_newline_false_rejects_a_terminator(self) -> None:
         """Exercise the opt-out in isolation now that Lua requires a final LF."""
         name = "no-newline.txt"

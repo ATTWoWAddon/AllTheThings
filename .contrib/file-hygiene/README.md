@@ -8,9 +8,10 @@ It resolves `charset`, `end_of_line`, `trim_trailing_whitespace`, and
 effective values are checked; an unset or unspecified property does not acquire
 an implicit UTF-8, LF, or no-BOM rule. `utf-8-bom` requires the BOM and `utf-8`
 forbids it, based on the resolved property rather than a path list. The checker
-honors configured trailing-whitespace and final-newline rules. A configured
-final newline means at least one terminator for non-empty files; the
-final-newline check allows extra final blank lines and empty files.
+honors configured trailing-whitespace and final-newline rules. For nonempty
+files, `insert_final_newline = true` requires at least one line ending.
+For Lua files, the checker requires a single LF or CRLF after the last line
+of content. It allows blank lines inside the file and rejects them at the end.
 
 Worktree EOL follows effective EditorConfig `end_of_line` and Git `eol`
 attributes. If both specify an EOL they must agree; if only one specifies it,
