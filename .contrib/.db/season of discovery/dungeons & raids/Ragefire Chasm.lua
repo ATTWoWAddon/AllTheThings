@@ -147,4 +147,3 @@ instanceroot(226, {	-- Ragefire Chasm
 		n(11519),	-- Bazzalan
 	},
 });
-

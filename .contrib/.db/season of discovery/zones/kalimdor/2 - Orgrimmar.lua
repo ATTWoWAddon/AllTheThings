@@ -2205,4 +2205,3 @@ maproot(KALIMDOR, ORGRIMMAR, {
 		}),
 	},
 });
-

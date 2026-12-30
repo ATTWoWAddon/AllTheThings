@@ -24,4 +24,3 @@ root(ROOTS.Professions, prof(ENGINEERING, bubbleDownSelf({ requireSkill = ENGINE
 		}),
 	}),
 })));
-

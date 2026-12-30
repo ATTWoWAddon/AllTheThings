@@ -3,9 +3,9 @@
 ---------------------------------------------------
 
 local A_FIERY_BLAST_FROM_THE_PAST = createHeader({
-    readable = "A Fiery Blast from the Past",
-    icon = 6119038,
-    questLineID = 6128,
+	readable = "A Fiery Blast from the Past",
+	icon = 6119038,
+	questLineID = 6128,
 	lore = {
 		en = "With the return of Jan’alai, Loa of Fire comes a return to past traditions. She’s ready to bring a new clutch of eggs into the world but Loa Speaker Brek requires assistance with the ceremony and with ensuring all the Loa’s young are released safely from their eggs. Be a part of welcoming the first of her offspring and protecting them as they take their first steps.",
 		-- TODO: de = "",

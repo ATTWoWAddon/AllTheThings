@@ -4,7 +4,7 @@
 
 --[[maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 	n(WORLD_QUESTS, {
-		--sourceQuest = XXXXX,	-- 
+		--sourceQuest = XXXXX,	--
 		groups = bubbleDownFiltered({
 			isWorldQuest = true,
 		}, FILTERFUNC_questID, {

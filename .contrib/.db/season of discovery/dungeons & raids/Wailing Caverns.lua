@@ -280,4 +280,3 @@ instanceroot(240, {	-- Wailing Caverns
 		}),
 	},
 });
-

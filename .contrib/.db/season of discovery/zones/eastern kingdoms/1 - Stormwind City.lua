@@ -3167,4 +3167,3 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 		}),
 	},
 });
-
