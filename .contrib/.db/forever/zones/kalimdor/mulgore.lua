@@ -773,7 +773,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				qg = 2988,	-- Morin Cloudstalker
 				coord = { 54.4, 60.4, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = { UNDEAD, TAUREN },
+				races = HORDE_ONLY,
 				lvl = 5,
 				groups = {
 					objective(1, {	-- 0/1 Clearcutter Key
@@ -1488,7 +1488,7 @@ maproot(MAP.KALIMDOR, MAP.MULGORE, {
 				qg = 272203,	-- Perith Stormhoof
 				coord = { 33.0, 65.8, MAP.MULGORE },
 				timeline = { TIMELINE.ADDED_1_60_1 },
-				races = { UNDEAD, TAUREN },
+				races = HORDE_ONLY,
 				groups = {
 					objective(1, {	-- Escort Perith Stormhoof out of Palemane Rock
 						provider = { "n", 272203 },	-- Perith Stormhoof

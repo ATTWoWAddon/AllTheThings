@@ -4479,7 +4479,7 @@ q(97936,{altQuests={96056,97908,97924,97949,97960,97971},awp=16001,coords=141204
 r(1229517,{learnedAt=20,requireSkill=393,skillID=2947})}}),
 q(97937,{altQuests={96057,96102,97925,97950,97961,97972,97973},awp=16001,coords=14120462006720,lc={1,"spellID",1229504},lvl=4,qg=265810,r=1,requireSkill=197,sourceQuest=96605,g={
 r(1229504,{learnedAt=20,requireSkill=197,skillID=2948})}}),
-q(98427,{awp=16001,coords=14120544006040,lvl=5,qg=2988,races={5,6},sourceQuest=98424,g={
+q(98427,{awp=16001,coords=14120544006040,lvl=5,qg=2988,r=1,sourceQuest=98424,g={
 qo(1,{coords=14120568004300,cr=272173,providers={{"i",281048}}}),
 i(281059,{b=1,spellID=1310168}),
 i(282285,{b=1,f=55,spellID=1313374})}}),
@@ -4598,7 +4598,7 @@ q(6066,{c={3},coords=14120443007570,isBreadcrumb=1,lvl=10,nextQuests={6061},qg=3
 q(6065,{c={3},coords=14560584008800,isBreadcrumb=1,lvl=10,nextQuests={6061},qg=3038,races={6}}),
 q(861,{altQuests={844,860},coords=14120467606022,lvl=10,qg=3052,r=1,g={
 qo(1,{cr=3566,providers={{"i",5203}}})}}),
-q(98430,{awp=16001,coords=14120330006580,qg=272203,races={5,6},g={
+q(98430,{awp=16001,coords=14120330006580,qg=272203,r=1,g={
 qo(1,{providers={{"n",272203}}})}}),
 q(749,{coords=14120544006040,lvl=5,qg=2988,r=1}),
 q(751,{coords=14120538004830,lvl=5,providers={{"o",2908}},qi=4834,r=1,sourceQuest=749}),
