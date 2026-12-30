@@ -33,10 +33,47 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 			i(272013),	-- Titan Forge (DECOR!)
 		}),
 		ach(64567),	-- One Must Imagine Porty Happy
+		skyriding(ach(62856, {	-- Skyriding Glyphs: Darkwell Terminus
+			coord = { 73.3, 44.7, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+		})),
+		skyriding(ach(62851, {	-- Skyriding Glyphs: Devouring Ingress
+			coord = { 57.9, 50.4, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+		})),
+		skyriding(ach(62849, {	-- Skyriding Glyphs: Fractalite Quarry
+			coord = { 64.6, 74.9, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+		})),
+		skyriding(ach(62852, {	-- Skyriding Glyphs: Rumbleskar
+			coord = { 28.8, 64.8, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+		})),
+		skyriding(ach(62853, {	-- Skyriding Glyphs: Shining Reach
+			coord = { 23.9, 56.6, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+		})),
+		skyriding(ach(62854, {	-- Skyriding Glyphs: The Bleedout
+			coord = { 23.1, 29.6, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+		})),
+		skyriding(ach(62855, {	-- Skyriding Glyphs: The Eastern Conduits
+			coord = { 72.3, 8.4, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+		})),
+		skyriding(ach(62850, {	-- Skyriding Glyphs: The Infinite Deep
+			coord = { 80.8, 67.9, MAP.MIDNIGHT.THE_MANTLE_VAULT },
+		})),
 		ach(62515, {	-- Sojourner of the Mantle Vault
 			spell(1331393),	-- The Archaedas Gate (CAMPSITE!)
 		}),
 		ach(64716),	-- Terrain Advantage
+		skyriding(ach(62848, {	-- The Mantle Vault Glyph Hunter
+			-- Meta Achievement
+			sym = {{ "meta_achievement",
+				62856,	-- Skyriding Glyphs: Darkwell Terminus
+				62851,	-- Skyriding Glyphs: Devouring Ingress
+				62849,	-- Skyriding Glyphs: Fractalite Quarry
+				62852,	-- Skyriding Glyphs: Rumbleskar
+				62853,	-- Skyriding Glyphs: Shining Reach
+				62854,	-- Skyriding Glyphs: The Bleedout
+				62855,	-- Skyriding Glyphs: The Eastern Conduits
+				62850,	-- Skyriding Glyphs: The Infinite Deep
+			}},
+		})),
 		pvp(ach(64478)),	-- Tour of Duty: The Mantle Vault
 		ach(63232, {	-- Treasures of the Mantle Vault
 			i(289629),	-- Diggy (PET!)

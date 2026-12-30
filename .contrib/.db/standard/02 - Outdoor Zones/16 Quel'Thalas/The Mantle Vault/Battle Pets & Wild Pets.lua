@@ -38,6 +38,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 		i(277189, {	-- Voidglass Swooper (PET!)
 			crs = { 268535 },	-- Voidglass Swooper
 			coords = {
+				{ 73.3, 44.7, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				{ 78.7, 65.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 				{ 84.8, 68.0, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 			},

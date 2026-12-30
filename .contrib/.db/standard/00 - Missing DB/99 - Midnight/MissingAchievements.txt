@@ -1,13 +1,4 @@
 12.2.0.71569
-ach(62848),	-- The Mantle Vault Glyph Hunter
-ach(62849),	-- Skyriding Glyphs: Fractalite Quarry
-ach(62850),	-- Skyriding Glyphs: The Infinite Deep
-ach(62851),	-- Skyriding Glyphs: Devouring Ingress
-ach(62852),	-- Skyriding Glyphs: Rumbleskar
-ach(62853),	-- Skyriding Glyphs: Shining Reach
-ach(62854),	-- Skyriding Glyphs: The Bleedout
-ach(62855),	-- Skyriding Glyphs: The Eastern Conduits
-ach(62856),	-- Skyriding Glyphs: Darkwell Terminus
 ach(63255),	-- Thraegar's Stand
 ach(63256),	-- Heroic: Thraegar's Stand
 ach(63257),	-- Mythic: Thraegar's Stand
