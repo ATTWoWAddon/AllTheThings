@@ -54,6 +54,8 @@ The TSV reader accepts positive 64-bit IDs. Lua 5.1 represents all integers thro
 
 Each locale needs a string. Call a helper such as `tw = WOWAPI_GetSpellName(123)` to produce an API expression. Writing `tw = WOWAPI_GetSpellName` passes the function itself and fails validation even when it is the only entry in `text`.
 
+With a fixed color such as `color = "ff112233"` or a runtime color such as `color = "~_.DefaultColors.ATT"`, the addon evaluates Lua name expressions before applying the color. For example, `tw = WOWAPI_GetSpellName(123)` colors the spell name. The same API text in a TSV stays literal. A Lua translation such as `tw = '鐵砧 "A"'` can contain quotes and even the delimiters `[[` or `]]`.
+
 Reading a missing `text` field returns `nil`. A guard such as `if not record.text then` can supply a fallback. An explicit `text = {}` skips that guard. When a record has no `text`, the first locale table assigned to it stays shared. A post-processing callback can still add a name through the original table.
 
 Assigning a table to `ObjectDB[id]` fills missing fields and keeps existing values. If one write uses an English string and another uses a locale table, the proxy treats the string as `en` and keeps the first value for each locale, including an explicit blank. The proxy checks every incoming name first, including replacements it would otherwise ignore. If one name is invalid, none of the assignment is applied.
@@ -62,7 +64,7 @@ To intentionally override a locale, first make sure `text` is a table. For examp
 
 With TSV on or off, an invalid ID or malformed name stops the build before export. This applies to the usual `ObjectDB[id]` assignments and to `AllTheThings.ObjectDB` submitted directly by a Lua file or a post-processing callback. An interrupted ObjectDB merge or a failed export returns a nonzero exit code even with `IGNORE_ERRORS`.
 
-The Parser processes ObjectDB before the other sections in the same batch. If a section such as `Exports` has a recoverable error, `IGNORE_ERRORS` still allows the build to finish with the valid ObjectDB overrides intact.
+The Parser processes ObjectDB before the other sections in the same batch. For `AllTheThings` submitted by a file or a post-processing callback, `IGNORE_ERRORS` allows the build to continue after a recoverable error in a section such as `Exports`. Valid ObjectDB overrides still apply. An exception during the final `GlobalDBs` merge always stops the build.
 
 An object can rely on inherited labels to distinguish steps, numbered objects or colored names. Set `ignoretsv = true` on the Lua object, alongside `text`, to keep its Lua names and the usual client inheritance. For example, a missing `tw` can then inherit `cn`, and a missing `mx` can inherit `es`. This setting only controls the local TSV source. The separate `ignorewowhead` flag controls network retrieval.
 
@@ -73,3 +75,5 @@ The marker can touch the name, as in `Step 3:Gate` or `Seal#2`. Punctuation can 
 If a file, a post-processing callback and `GlobalDBs` supply different fields for the same ID, the Parser uses the final English name and flags together. A later `ignoretsv = false` or removal of a label can restore TSV translations for locales that Lua left unset. Explicit Lua values, including empty strings, still win. For consolidated objects the Parser shares a name only when every member has the same assignment in that locale.
 
 TSV names are invisible to Lua while it runs. They add no icons, models or `readable` fields. The addon still receives only referenced objects, and locale inheritance still happens at export. The Parser omits TSV-sourced names from both ObjectDB debug files and never marks them as harvested changes.
+
+The two ObjectDB files in `.contrib/Debugging/` are for manual review. They keep active `ignoretsv` and `ignorewowhead` flags and store name, color and asset expressions as strings for the Parser. If filtering leaves no fields to write, the Parser skips the record. These files still omit redundant translations, so review individual changes before copying them back to Lua.

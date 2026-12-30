@@ -347,6 +347,11 @@ internal static class ObjectDBTsvIntegrationTests
 			Row(162, "Gate", "Tor") + Row(163, "Gate", "Tor") + Row(164, "~Gate", "C_Tor()") +
 			Row(165, "Gate", "Tor", "", "Puerta", "", "", "", "", "", "", "門") +
 			Row(166, "Gate", "Tor") + Row(167, "Gate", "Tor") +
+			// TSV supplies English. The same spell expression in German and
+			// Traditional Chinese must run only for the Lua translation.
+			Row(168, "Anvil") + Row(169, "Anvil", "_.WOWAPI.GetSpellName(9)") +
+			Row(170, "Anvil", "~_.WOWAPI.GetSpellName(9)") + Row(171, "Anvil") +
+			Row(172, "Anvil") + Row(173, "Anvil") +
 			Row(2147483652L, "TSV large", "Gross") +
 			// Lua 5.1 can still distinguish these keys on either side of 2^53.
 			// The CLI separately references the inexact 2^53 + 1 and Int64.MaxValue.
@@ -387,6 +392,33 @@ internal static class ObjectDBTsvIntegrationTests
 		Check((string)Text(120)["en"] == "Only Lua" && (string)Text(107)["en"] == "Referenced", "Single sources");
 		CheckReviewCases();
 		CheckSplitMerges();
+		CheckObjectNameInputs();
+	}
+
+	/** @brief Combine partial overrides with TSV English and keep Lua-only controls for both colors. */
+	private static void CheckObjectNameInputs()
+	{
+		const string runtime = "~_.DefaultColors.ATT";
+		const string spell = "_.WOWAPI.GetSpellName(9)";
+		Merge(new Dictionary<long, object> {
+			{ 168, new Fields { { "text", new Fields { { "tw", "鐵砧 \"A\"" }, { "color", runtime } } } } },
+			{ 169, new Fields { { "text", new Fields { { "tw", spell }, { "color", "ff112233" } } } } },
+			{ 170, new Fields { { "text", new Fields { { "tw", spell }, { "color", runtime } } } } },
+			// A quote normally selects a Lua long string. Both delimiters are
+			// unsafe inside it, even when the name ends with the delimiter.
+			{ 171, new Fields { { "text", new Fields { { "tw", "A \"B\" ]] C" } } } } },
+			{ 172, new Fields { { "text", new Fields { { "tw", "A \"B\" [[ C" } } } } },
+			{ 173, new Fields { { "text", new Fields { { "tw", "A \"B\" \\t ]]" }, { "color", runtime } } } } },
+			{ 174, new Fields { { "text", new Fields { { "en", "Lua" }, { "tw", "~" + spell }, { "color", runtime } } } } },
+			{ 175, new Fields { { "text", new Fields { { "en", spell }, { "tw", "Ignored" }, { "color", "112233" } } } } },
+			// Routing to a debug file alone must not produce an empty record.
+			{ 176, new Fields { { "dynamic", true } } },
+			// Concatenation binds more tightly than 'or'. Preserve both the
+			// fallback and the reset, and distinguish an escape from a final slash.
+			{ 177, new Fields { { "text", new Fields { { "en", "Anvil" }, { "color", runtime },
+				{ "tw", "~false or \"Fallback\"" }, { "de", @"A\tB\" }, { "cn", "\\\"A\"\nB" } } } } },
+			{ 178, new Fields { { "text", @"Path\" }, { "icon", "~_.asset(\"MixedCase\")" } } }
+		});
 	}
 
 	/** @brief Later batches can add or clear protection without losing explicit Lua values. */
@@ -537,6 +569,19 @@ internal static class ObjectDBTsvIntegrationTests
 		Check(en.Contains("[119] = \"-- TODO\""), "Literal placeholder");
 		Check(en.Contains("[121] = \"|cff112233\"..\"~literal\"..\"|r\"") &&
 			de.Contains("[121] = \"|cff112233\"..\"GetItemInfo(9)\"..\"|r\""), "Colorized literals");
+		// Windows runners need source checks even when Lua 5.1 is unavailable.
+		Check(tw.Contains("[168] = \"|c\".._.DefaultColors.ATT..\"鐵砧 \\\"A\\\"\"..\"|r\""), "Quoted name with runtime color");
+		Check(tw.Contains("[169] = \"|cff112233\"..(_.WOWAPI.GetSpellName(9))..\"|r\"") &&
+			tw.Contains("[170] = \"|c\".._.DefaultColors.ATT..(_.WOWAPI.GetSpellName(9))..\"|r\"") &&
+			de.Contains("[169] = \"|cff112233\"..\"_.WOWAPI.GetSpellName(9)\"..\"|r\"") &&
+			de.Contains("[170] = \"|c\".._.DefaultColors.ATT..\"~_.WOWAPI.GetSpellName(9)\"..\"|r\""),
+			"Colored Lua expressions and TSV literals");
+		Check(tw.Contains("[171] = \"A \\\"B\\\" ]] C\"") && tw.Contains("[172] = \"A \\\"B\\\" [[ C\"") &&
+			tw.Contains("\"A \\\"B\\\" \\\\t ]]\"..\"|r\""), "Lua 5.1 long string delimiters");
+		Check(en.Contains("[175] = \"|cff112233\"..(_.WOWAPI.GetSpellName(9))..\"|r\"") && !tw.Contains("[175]"),
+			"Colored English API overrides translations");
+		Check(tw.Contains("[177] = \"|c\".._.DefaultColors.ATT..(false or \"Fallback\")..\"|r\"") &&
+			en.Contains("[178] = \"Path\\\\\""), "Color precedence and trailing backslash");
 		// Assert on the actual chunks even on CI hosts without a Lua 5.1 interpreter.
 		Check(!tw.Contains("[122]") && !mx.Contains("[122]") && !tw.Contains("[123]") &&
 			mx.Contains("[123] = \"Sello propio #2\""), "Inherited step, number and explicit child");
@@ -579,6 +624,13 @@ internal static class ObjectDBTsvIntegrationTests
 		string dynamicObjects = File.ReadAllText(Path.Combine(debug, "ObjectDB (Dynamic).lua"));
 		Check(!objects.Contains("[107]") && !objects.Contains("[108]") && objects.Contains("閘門"), "Debug source fields");
 		Check(!dynamicObjects.Contains("From TSV") && dynamicObjects.Contains("tw = \"Dynamic\""), "Dynamic corrections");
+		// Clearing an opt-out leaves only TSV names on 164. A true opt-out
+		// must survive a second build even when it accompanies an English name.
+		Check(!objects.Contains("[164]") && !dynamicObjects.Contains("[176]") &&
+			objects.Contains("[143] = {" + Environment.NewLine + "\t\tignoretsv = true,") &&
+			objects.Contains("icon = \"~_.asset(\\\"MixedCase\\\")\""), "Debug flags, asset and empty entries");
+		Check((string)Text(174)["color"] == "~_.DefaultColors.ATT" &&
+			(string)Text(174)["tw"] == "~_.WOWAPI.GetSpellName(9)", "Colorization changed the source");
 		Check(!Directory.Exists("../.db/shared/objects/Dynamic"), "TSV produced a Dynamic file");
 	}
 

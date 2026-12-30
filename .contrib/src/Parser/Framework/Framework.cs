@@ -2070,39 +2070,40 @@ namespace ATT
 						["en"] = value
 					};
 				}
-				// Only ObjectDB's TSV dictionaries contain literal names. Compare
-				// raw locale values before quoting, unless the colorizer itself
-				// must build an expression first. Its copy is already quoted.
-				var tsv = localeData as TsvObjectText;
-				if (tsv != null && tsv.ContainsKey("color"))
-				{
-					localeData = tsv.ForColorization();
-					tsv = null;
-				}
-				TryColorizeDictionary(localeData);
-				if (localeData.TryGetValue("en", out string englishValue))
-				{
-					if (!localizationData.TryGetValue("en", out Dictionary<T, string> sublocale))
-					{
-						localizationData["en"] = sublocale = new Dictionary<T, string>();
-					}
-					sublocale[key] = tsv?.ForExport("en", englishValue) ?? englishValue;
+				CollectLocalizedValues(key, localeData, localizationData);
+			}
+		}
 
-					foreach (var locale in localeData)
-					{
-						if (locale.Key == "en") continue;
+		/**
+		 * @brief Apply color and locale inheritance before collecting the assignments for one record.
+		 * @param objectNames Only ObjectDB distinguishes literal TSV fields from Lua expressions.
+		 */
+		private static void CollectLocalizedValues<T>(T key, IDictionary<string, object> localeData,
+			Dictionary<string, Dictionary<T, string>> localizationData, bool objectNames = false)
+		{
+			// The colorizer consumes its input. Give it complete Lua operands
+			// for ObjectDB and keep the original metadata for debug export.
+			bool coloredObject = objectNames && localeData.ContainsKey("color");
+			if (coloredObject)
+				localeData = ObjectColorOperands(localeData);
+			TryColorizeDictionary(localeData);
+			if (!localeData.TryGetValue("en", out string englishValue)) return;
 
-						string localizedValue = locale.Value.ToString();
-						string inheritedValue = GetInheritedLocaleValue(locale.Key, localeData, englishValue, out string source);
-						if (localizedValue == inheritedValue &&
-							(tsv == null || tsv.CanInherit(locale.Key, source, localizedValue))) continue;
-						if (!localizationData.TryGetValue(locale.Key, out sublocale))
-						{
-							localizationData[locale.Key] = sublocale = new Dictionary<T, string>();
-						}
-						sublocale[key] = tsv?.ForExport(locale.Key, localizedValue) ?? localizedValue;
-					}
+			// Uncolored names still need their source bits until after comparison.
+			var tsv = localeData as TsvObjectText;
+			foreach (var locale in localeData)
+			{
+				string name = locale.Key == "en" ? englishValue : locale.Value.ToString();
+				if (locale.Key != "en")
+				{
+					string inherited = GetInheritedLocaleValue(locale.Key, localeData, englishValue, out string source);
+					if (name == inherited && (tsv == null || tsv.CanInherit(locale.Key, source, name))) continue;
 				}
+
+				if (!localizationData.TryGetValue(locale.Key, out var assignments))
+					localizationData[locale.Key] = assignments = new Dictionary<T, string>();
+				assignments[key] = objectNames && !coloredObject
+					? ObjectNameForExport(name, tsv?.IsLiteral(locale.Key) == true) : name;
 			}
 		}
 
@@ -2871,11 +2872,14 @@ namespace ATT
 									&& (IsExportStringRawAPI(enText) || IsExportStringVerbatim(enText)))
 								{
 									objectIsOk = true;
-									// clear out other locale keys since 'en' default is automatic for all locales
+									// Suppress translations only in the release view. The
+									// debug files still need the original Lua overrides.
+									var automatic = new Dictionary<string, object>(textLocales);
 									foreach (var locale in SUPPORTED_LOCALES.Except(l => l == "en"))
 									{
-										textLocales.Remove(locale);
+										automatic.Remove(locale);
 									}
+									objectData = new Dictionary<string, object>(objectData) { ["text"] = automatic };
 								}
 								else if (!string.IsNullOrWhiteSpace(enText) && (retryLocaleThreshold <= 0 || textLocales.Count >= retryLocaleThreshold))
 								{
@@ -2918,7 +2922,8 @@ namespace ATT
 						{
 							modelIDs[key] = Convert.ToInt64(value);
 						}
-						CleanLocalizedField(key, "text", objectData, localizationForText);
+						if (objectData.TryGetValue("text", out object names) && names is IDictionary<string, object> locales)
+							CollectLocalizedValues(key, locales, localizationForText, objectNames: true);
 					}
 
 					// ObjectDBConditionals can nest readable beside the names. Keep it
@@ -4166,41 +4171,37 @@ namespace ATT
 						{
 							hasTsvEnglish = tsv.IsLiteral("en");
 							textLocales = tsv.LuaNames();
-							if (textLocales.Count == 0)
-							{
-								if (objectData.Count == 1) continue;
-								textLocales = null;
-							}
+							if (textLocales.Count == 0) textLocales = null;
 						}
 
-						// We export dynamic object data to a different file.
+						// Count only fields the debug file can actually reproduce. A
+						// routing flag or a cleared opt-out alone would emit an empty
+						// record, which the ObjectDB proxy rejects on the next read.
+						bool ignoreTsv = objectData.TryGetValue("ignoretsv", out bool skip) && skip;
+						bool ignoreWowhead = objectData.TryGetValue("ignorewowhead", out bool manual) && manual;
+						bool hasIcon = objectData.TryGetValue("icon", out string icon) && IsIconValid(icon);
+						bool hasModel = objectData.TryGetValue("model", out long model);
+						if (!objectData.TryGetValue("readable", out string readable) && textLocales != null)
+							textLocales.TryGetValue("en", out readable);
+						if (!ignoreTsv && !ignoreWowhead && !hasIcon && !hasModel && readable == null && textLocales == null)
+							continue;
+
 						var builder = objectData.TryGetValue("dynamic", out bool isDynamic) && isDynamic ? dynamicbuilder : dbbuilder;
 						builder.Append("\t[").Append(key).AppendLine("] = {");
-
-						// Export the "readable" field. (database only, not exported to game)
-						if (objectData.TryGetValue("readable", out string treadable))
+						if (ignoreTsv) builder.AppendLine("\t\tignoretsv = true,");
+						if (ignoreWowhead) builder.AppendLine("\t\tignorewowhead = true,");
+						// Debug files are Parser inputs. Keep API expressions and color
+						// metadata as strings until the addon export evaluates them.
+						if (readable != null)
+							builder.Append("\t\treadable = ").Append(QuoteObjectLiteral(readable)).AppendLine(",");
+						if (hasIcon)
 						{
-							builder.Append("\t\treadable = ");
-							ExportStringValue(builder, treadable).AppendLine(",");
+							// Numeric file IDs stay numeric. An asset expression must
+							// survive a Parser read without the addon's _.asset helper.
+							bool numeric = long.TryParse(icon, out long id) && id.ToString() == icon;
+							builder.Append("\t\ticon = ").Append(numeric ? icon : QuoteObjectLiteral(icon)).AppendLine(",");
 						}
-						else if (textLocales != null && textLocales.TryGetValue("en", out string name))
-						{
-							builder.Append("\t\treadable = ");
-							ExportStringValue(builder, name).AppendLine(",");
-						}
-
-						// Export the "icon" field.
-						if (objectData.TryGetValue("icon", out string icon) && IsIconValid(icon))
-						{
-							builder.Append("\t\ticon = ");
-							ExportIconValue(builder, icon).AppendLine(",");
-						}
-
-						// Export the "model" field.
-						if (objectData.TryGetValue("model", out long model))
-						{
-							builder.Append("\t\tmodel = ").Append(model).AppendLine(",");
-						}
+						if (hasModel) builder.Append("\t\tmodel = ").Append(model).AppendLine(",");
 
 						// Export the complex "text" locales field.
 						if (textLocales != null)
@@ -4216,7 +4217,7 @@ namespace ATT
 							{
 								supportedLocales.Remove("en");
 								builder.Append("\t\t\ten = ");
-								ExportStringValue(builder, enValue).AppendLine(",");
+								builder.Append(QuoteObjectLiteral(enValue)).AppendLine(",");
 
 								foreach (var localeKey in supportedLocales)
 								{
@@ -4224,7 +4225,7 @@ namespace ATT
 									var inheritedValue = GetInheritedLocaleValue(localeKey, textLocales, enValue, out _);
 									if (inheritedValue == localizedValue || (localizedValue.Length >= 2 && localizedValue[0] == '[' && enValue == localizedValue.Substring(1, localizedValue.Length - 2))) continue;
 									builder.Append("\t\t\t").Append(localeKey).Append(" = ");
-									ExportStringValue(builder, localizedValue).AppendLine(",");
+									builder.Append(QuoteObjectLiteral(localizedValue)).AppendLine(",");
 								}
 							}
 							else
@@ -4239,7 +4240,7 @@ namespace ATT
 								foreach (var localeKey in supportedLocales)
 								{
 									builder.Append("\t\t\t").Append(localeKey).Append(" = ");
-									ExportStringValue(builder, textLocales[localeKey].ToString()).AppendLine(",");
+									builder.Append(QuoteObjectLiteral(textLocales[localeKey].ToString())).AppendLine(",");
 								}
 							}
 							builder.AppendLine("\t\t},");

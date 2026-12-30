@@ -82,10 +82,23 @@ assert(MountDB[116].text.tw == "First" and MountDB[116].text.de == "Added")
 
 -- Missing unrelated NameDB tables are normal for an objects-only build.
 -- Keep the addon's globals separate from the Parser's strict shared globals.
-local api = { FilterConstants = {}, HeaderConstants = {}, WOWAPI = {} }
+local api = { FilterConstants = {}, HeaderConstants = {}, WOWAPI = {}, DefaultColors = { ATT = "ff123456" } }
 local env = setmetatable({}, { __index = function(_, key) return rawget(_G, key) end })
-function api.WOWAPI.GetSpellName(id) assert(id == 7) return "Spell" end
+-- Spell 9 is used only by colored names. Count calls separately from the
+-- uncolored controls to detect accidental execution of a TSV literal.
+local colorCalls = 0
+function api.WOWAPI.GetSpellName(id)
+	if id == 9 then
+		colorCalls = colorCalls + 1
+		return "Colored spell"
+	end
+	assert(id == 7)
+	return "Spell"
+end
 function env.GetItemInfo(id) assert(id == 8) return "Item" end
+-- Release icons use lowercase asset keys. The debug source retains the
+-- original expression rather than calling this addon-only function.
+function api.asset(key) assert(key == "mixedcase") return "Icon" end
 
 -- Use a fresh English table for each client, then load its parent and overrides.
 local function loadNames(locale, parent)
@@ -98,6 +111,7 @@ end
 
 -- API-like prefixes, quotes, delimiters, literal escapes and controls remain text.
 local en = loadNames("enUS")
+assert(en[175] == "|cff112233Colored spell|r" and colorCalls == 1)
 assert(en[109] == "Spell" and en[110] == "Item")
 assert(en[111] == "~literal" and en[112] == "a\"b]]\\t\t\n\r")
 assert(en[113] == "C_Test()" and en[114] == "GetItemInfo(4)" and en[115] == "_.test")
@@ -114,7 +128,18 @@ assert(de[109] == "Spell" and de[110] == "Item")
 assert(de[111] == "C_Literal" and de[112] == "Ü\\path" and de[117] == "_.group")
 assert(de[118] == objects[118].text.de)
 assert(de[121] == "|cff112233GetItemInfo(9)|r")
+assert(de[169] == "|cff112233_.WOWAPI.GetSpellName(9)|r")
+assert(de[170] == "|cff123456~_.WOWAPI.GetSpellName(9)|r" and colorCalls == 2)
 local tw = loadNames("zhTW", "zhCN")
+-- Reloading English runs 175 once. The raw and marked Lua translations
+-- run once each on 169, 170 and 174. Both long delimiters remain text.
+assert(tw[168] == '|cff123456鐵砧 "A"|r')
+assert(tw[169] == "|cff112233Colored spell|r" and tw[170] == "|cff123456Colored spell|r")
+assert(tw[171] == 'A "B" ]] C' and tw[172] == 'A "B" [[ C')
+assert(tw[173] == '|cff123456A "B" \\t ]]|r')
+assert(tw[174] == tw[170] and tw[175] == en[175] and colorCalls == 6)
+assert(tw[177] == "|cff123456Fallback|r" and de[177] == "|cff123456A\tB\\|r")
+assert(en[178] == "Path\\" and api.ObjectIcons[178] == "Icon")
 assert(tw[101] == objects[101].text.tw and tw[102] == "箱" and tw[116] == objects[116].text.tw)
 assert(loadNames("esES")[111] == "GetItemName(2)")
 local mx = loadNames("esMX", "esES")
@@ -148,6 +173,7 @@ assert(tw[146] == "門" and tw[147] == "门" and tw[148] == "一樣")
 -- Equal source text can produce different Lua bytes. Only the TSV side is
 -- literal, including a backslash followed by t and brackets around quotes.
 local cn = loadNames("zhCN")
+assert(cn[177] == '|cff123456\\"A"\nB|r')
 local es = loadNames("esES")
 assert(cn[149] == "A\tB" and tw[149] == string.char(65, 92, 116, 66))
 assert(cn[150] == "A\\tB" and tw[150] == string.char(65, 9, 66))
@@ -169,4 +195,22 @@ assert(de[162] == "Small Gate" and de[163] == "Step 3:Gate.")
 assert(en[164] == "~Gate" and de[164] == "C_Tor()")
 assert(de[165] == "" and mx[165] == "Puerta local" and tw[165] == "門" and de[166] == "Tor")
 assert(en[167] == "Spell" and de[167] == "Spell")
+
+-- Read both source-like debug files through fresh proxies. Strip the UTF-8
+-- BOM as the Parser does. No addon APIs should be needed to recover names.
+dofile(shared)
+for _, file in ipairs({ "ObjectDB.lua", "ObjectDB (Dynamic).lua" }) do
+	local input = assert(io.open(root .. "/.contrib/Debugging/" .. file, "rb"))
+	local source = input:read("*a"):gsub("^\239\187\191", "")
+	input:close()
+	assert(loadstring(source, "@" .. file))()
+end
+local replay = GlobalDBs.ObjectDB
+assert(GlobalDBs.ObjectDBError == nil and rawget(replay, 164) == nil and rawget(replay, 176) == nil)
+assert(replay[143].ignoretsv and replay[143].text.en == "Gate" and replay[116].text.tw == "Dynamic")
+assert(replay[168].text.color == "~_.DefaultColors.ATT" and replay[168].text.tw == '鐵砧 "A"')
+assert(replay[169].text.tw == WOWAPI_GetSpellName(9) and replay[169].text.de == nil)
+assert(replay[171].text.tw == 'A "B" ]] C' and replay[174].text.tw == "~" .. WOWAPI_GetSpellName(9))
+assert(replay[161].ignorewowhead and replay[175].text.tw == "Ignored")
+assert(replay[178].icon == '~_.asset("MixedCase")')
 print("ObjectDB Lua 5.1 round trip passed.")

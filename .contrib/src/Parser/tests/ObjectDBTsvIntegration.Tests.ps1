@@ -122,6 +122,17 @@ ObjectDB[162] = { text = "|Cff1EFF00Gateway|R" }
 ObjectDB[165] = { text = { en = "Ga|Cff1EFF00te|R", tw = "Explicit TW" } }
 '@
 
+	# Combine English shorthand and a locale map in both orders using the
+	# production proxy. The third object gets English only from the TSV.
+	$colorNames = @'
+AllTheThings.Zones = { { objectID = 168 }, { objectID = 169 }, { objectID = 170 } }
+ObjectDB[168] = { text = "Anvil" }
+ObjectDB[168] = { text = { tw = 'Anvil "A"', color = "~_.DefaultColors.ATT" } }
+ObjectDB[169] = { text = { tw = WOWAPI_GetSpellName(9), color = "ff112233" } }
+ObjectDB[169] = { text = "Anvil" }
+ObjectDB[170] = { text = { tw = WOWAPI_GetSpellName(9), color = "~_.DefaultColors.ATT" } }
+'@
+
 	# Keep the export-time typo and the recoverable diagnostic separate from
 	# the merge failures. Only the diagnostic can succeed with IGNORE_ERRORS.
 	$cases = @(
@@ -172,6 +183,10 @@ ObjectDB[165] = { text = { en = "Ga|Cff1EFF00te|R", tw = "Explicit TW" } }
 		@{ Name = 'int64-max'; Lua = 'AllTheThings.Zones = { { objectID = 9223372036854775807 } }'; Expected = 'ObjectDB[9223372036854775807] cannot be represented exactly in Lua 5.1' }
 		@{ Name = 'split'; Lua = $split; Expected = '' }
 		@{ Name = 'color-labels'; Lua = $colorLabels; Expected = '' }
+		@{ Name = 'color-names'; Lua = $colorNames; Expected = '' }
+		# The final GlobalDBs merge has no recovery path, even for an Exports
+		# error that a file or callback could ignore.
+		@{ Name = 'global-exports'; Lua = 'GlobalDBs.Exports = {}'; Expected = 'Exports not in the correct format' }
 		@{ Name = 'key'; Lua = 'GlobalDBs.ObjectDB[102].text.zhTW = "Typo"'; Expected = 'ObjectDB[102].text.zhTW is not a supported locale' }
 		@{ Name = 'logged'; Lua = 'print("ERROR: fixture diagnostic")'; Expected = 'fixture diagnostic'; Recoverable = $true }
 	)
@@ -283,6 +298,17 @@ ObjectDB[165] = { text = { en = "Ga|Cff1EFF00te|R", tw = "Explicit TW" } }
 					# lose both the direct translation and the icon.
 					if (!$tw.Contains('[101] = "Correction"') -or !$names.Contains('[101] = 2222,')) {
 						throw "$name lost a direct ObjectDB override after an Exports error."
+					}
+				}
+				if ($case.Name -eq 'color-names') {
+					# Quoted text must load, API calls must remain expressions and
+					# identical TSV text must stay literal with either color format.
+					if (!$tw.Contains('[168] = "|c".._.DefaultColors.ATT.."Anvil \"A\"".."|r"') -or
+						!$tw.Contains('[169] = "|cff112233"..(_.WOWAPI.GetSpellName(9)).."|r"') -or
+						$tw.Contains('[170] = "|c".._.DefaultColors.ATT..(_.WOWAPI.GetSpellName(9)).."|r"') -ne $enabled -or
+						$de.Contains('[169] = "|cff112233".."_.WOWAPI.GetSpellName(9)".."|r"') -ne $enabled -or
+						$de.Contains('[170] = "|c".._.DefaultColors.ATT.."~_.WOWAPI.GetSpellName(9)".."|r"') -ne $enabled) {
+						throw "$name lost an ObjectDB name or changed the meaning of a colored translation."
 					}
 				}
 				if ($case.Name -eq 'color-labels') {

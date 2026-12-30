@@ -191,7 +191,7 @@ namespace ATT
 				if (IsExportStringRawAPI(name) || IsExportStringVerbatim(name) || name == ObjectHarvester.TODO_NAME)
 					return false;
 				// ExportStringValue can interpret Lua escapes or trim the outer
-				// brackets of a quoted name. ForExport preserves every TSV byte.
+				// brackets of a quoted name. TSV literals retain every byte.
 				return !name.Contains("\\") && (!name.Contains("\"") || name.Trim('[', ']') == name);
 			}
 
@@ -201,28 +201,64 @@ namespace ATT
 				tsvColumns &= ~ColumnBit(locale);
 				this[locale] = value;
 			}
+		}
 
-			/**
-			 * @brief Quote a TSV name after the normal locale comparisons.
-			 * @param locale Locale of the name being exported.
-			 * @param name The unmodified name or Lua expression.
-			 * @return Lua values pass through. For TSV, the exporter's verbatim marker
-			 * prevents reinterpreting or re-quoting an already escaped Lua string.
-			 */
-			public string ForExport(string locale, string name)
+		/** @brief Encode an ObjectDB string for Lua 5.1 without interpreting escapes or API prefixes. */
+		private static string QuoteObjectLiteral(string name) =>
+			"\"" + name.Replace("\\", "\\\\").Replace("\"", "\\\"")
+				.Replace("\t", "\\t").Replace("\r", "\\r").Replace("\n", "\\n") + "\"";
+
+		/**
+		 * @brief Format a name for the release exporter or as an operand of a color expression.
+		 * @param name Original Lua value or decoded TSV field.
+		 * @param literal True only for TSV text, even if it looks like a Lua expression.
+		 * @param colored Wrap expressions before concatenation so a fallback such as "a or b"
+		 * evaluates before either color code is applied.
+		 * @return Already encoded operands use the exporter's leading tilde. Ordinary names
+		 * keep the existing Lua escape and placeholder handling.
+		 */
+		private static string ObjectNameForExport(string name, bool literal, bool colored = false)
+		{
+			if (literal) return "~" + QuoteObjectLiteral(name);
+			bool verbatim = IsExportStringVerbatim(name);
+			if (verbatim || IsExportStringRawAPI(name))
 			{
-				if (!IsLiteral(locale)) return name;
-				return "~\"" + name.Replace("\\", "\\\\").Replace("\"", "\\\"")
-					.Replace("\t", "\\t").Replace("\r", "\\r").Replace("\n", "\\n") + "\"";
+				if (!colored) return name;
+				return "~(" + (verbatim ? name.Substring(1) : name) + ")";
 			}
 
-			/**
-			 * @brief Protect literals before the colorizer interprets leading tildes.
-			 * @return A temporary copy for color expressions. Leave the original names
-			 * and their source bits intact for debug output and subsequent exports.
-			 */
-			public Dictionary<string, object> ForColorization() => this.ToDictionary(
-				p => p.Key, p => p.Value is string name ? ForExport(p.Key, name) : p.Value);
+			// The colorizer embeds ordinary text inside quotes. The uncolored
+			// exporter uses [[...]] for quotes, which cannot nest in Lua 5.1
+			// and can lose delimiters or normalize line breaks.
+			if (name.Contains("\""))
+			{
+				if (colored || name.Contains("[[") || name.Contains("]]") || name.Contains("\n") || name.Contains("\r"))
+					return "~" + QuoteObjectLiteral(name);
+			}
+			else if (name.EndsWith("\\", StringComparison.Ordinal) && (name.Length - name.TrimEnd('\\').Length) % 2 != 0)
+			{
+				// Complete only the unpaired escape before the closing quote.
+				// Doubling every backslash would change intentional escapes like \t.
+				return name + "\\";
+			}
+			return name;
+		}
+
+		/**
+		 * @brief Give the shared colorizer a copy so debug export still sees the source fields.
+		 * @param names Final ObjectDB translations, with or without a TSV base.
+		 * @return Color metadata and one operand per name. A readable label is never a locale.
+		 */
+		private static Dictionary<string, object> ObjectColorOperands(IDictionary<string, object> names)
+		{
+			var tsv = names as TsvObjectText;
+			var result = new Dictionary<string, object> { ["color"] = names["color"] };
+			foreach (var pair in names)
+			{
+				if (pair.Key is "color" or "readable") continue;
+				result[pair.Key] = ObjectNameForExport(pair.Value.ToString(), tsv?.IsLiteral(pair.Key) == true, colored: true);
+			}
+			return result;
 		}
 
 		/**
