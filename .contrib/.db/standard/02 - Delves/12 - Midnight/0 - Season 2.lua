@@ -2,6 +2,26 @@
 --          D E L V E S      M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local USE_BEFORE_STARTING_YOUR_PREY_QUEST_TO_WORK_DESCRIPTION = createLocalizationString({
+	readable = "Use before starting your Prey quest to work properly.",
+	constant = "USE_BEFORE_STARTING_YOUR_PREY_QUEST_TO_WORK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use before starting your Prey quest to work properly.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在开始你的“猎物”任务之前使用，才能正常生效。",
+		-- TODO: tw = "",
+	},
+});
+
 local DELVES_MID_S2 = createHeader({
 	readable = "Delves MID S2",
 	icon = 1604168,
@@ -201,7 +221,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 				}),
 				filter(MISC, {
 					i(276547, {	-- Afflicted Soul
-						description = "Use before starting your Prey quest to work properly.",
+						description = USE_BEFORE_STARTING_YOUR_PREY_QUEST_TO_WORK_DESCRIPTION,
 					}),
 					i(279290, {	-- Fang Lover's (CI!)
 						providers = {
@@ -209,7 +229,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 						},
 					}),
 					i(276548, {	-- Tormented Soul
-						description = "Use before starting your Prey quest to work properly.",
+						description = USE_BEFORE_STARTING_YOUR_PREY_QUEST_TO_WORK_DESCRIPTION,
 					}),
 					i(274374, {	-- Trovehunter's Bounty
 						providers = {

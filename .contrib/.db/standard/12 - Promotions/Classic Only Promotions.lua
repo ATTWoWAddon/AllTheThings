@@ -1,6 +1,243 @@
 -----------------------------------------------------
 --        P R O M O T I O N S   M O D U L E        --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_D862A_DESCRIPTION = createLocalizationString({
+	readable = "Obtained if you set up a 6 Month WoW Subscription between 5th May 2021 until 5th Nov 2022.",
+	constant = "OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_D862A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained if you set up a 6 Month WoW Subscription between 5th May 2021 until 5th Nov 2022.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2021 年 5 月 5 日至 2022 年 11 月 5 日期间开通 6 个月《魔兽世界》订阅即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_9DF35_DESCRIPTION = createLocalizationString({
+	readable = "Obtained if you set up a 6 Month WoW Subscription between 13th February 2022 until 13th...",
+	constant = "OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_9DF35_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained if you set up a 6 Month WoW Subscription between 13th February 2022 until 13th August 2022.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2022 年 2 月 13 日至 2022 年 8 月 13 日期间开通 6 个月《魔兽世界》订阅即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_638A4_DESCRIPTION = createLocalizationString({
+	readable = "Obtained if you set up a 6 Month WoW Subscription between 13th February 2022 until 13th...",
+	constant = "OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_638A4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained if you set up a 6 Month WoW Subscription between 13th February 2022 until 13th August 2022 or a 12 Month WoW Subscription between 11th November 2022 until 15th January 2023.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2022 年 2 月 13 日至 2022 年 8 月 13 日期间开通 6 个月《魔兽世界》订阅，或在 2022 年 11 月 11 日至 2023 年 1 月 15 日期间开通 12 个月《魔兽世界》订阅即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local EARNED_BY_COMPLETING_THE_INTRODUCTORY_QUESTLINE_FOR_MIDNIGHT_DESCRIPTION = createLocalizationString({
+	readable = "Earned by completing the introductory questline for Midnight in retail servers",
+	constant = "EARNED_BY_COMPLETING_THE_INTRODUCTORY_QUESTLINE_FOR_MIDNIGHT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Earned by completing the introductory questline for Midnight in retail servers",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在正式服完成《至暗之夜》的入门任务线即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_8772A_DESCRIPTION = createLocalizationString({
+	readable = "Obtained if you set up a 12 Month WoW Subscription between 11th November 2022 until 15t...",
+	constant = "OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_8772A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained if you set up a 12 Month WoW Subscription between 11th November 2022 until 15th January 2023.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2022 年 11 月 11 日至 2023 年 1 月 15 日期间开通 12 个月《魔兽世界》订阅即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_0A1D1_DESCRIPTION = createLocalizationString({
+	readable = "Obtained if you set up a 12 Month WoW Subscription after 27th October 2023.",
+	constant = "OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_0A1D1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained if you set up a 12 Month WoW Subscription after 27th October 2023.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2023 年 10 月 27 日之后开通 12 个月《魔兽世界》订阅即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_5C441_DESCRIPTION = createLocalizationString({
+	readable = "Obtained if you set up a 6 Month WoW Subscription after 10th January 2024.",
+	constant = "OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_5C441_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained if you set up a 6 Month WoW Subscription after 10th January 2024.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2024 年 1 月 10 日之后开通 6 个月《魔兽世界》订阅即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_4168D_DESCRIPTION = createLocalizationString({
+	readable = "Obtained if you set up a 3 Month WoW Subscription between 10th October 2022 until 8th J...",
+	constant = "OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_4168D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained if you set up a 3 Month WoW Subscription between 10th October 2022 until 8th January 2024.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2022 年 10 月 10 日至 2024 年 1 月 8 日期间开通 3 个月《魔兽世界》订阅即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_CABC6_DESCRIPTION = createLocalizationString({
+	readable = "Obtained if you set up a 3 Month WoW Subscription between 8th January 2024 until 8th Ap...",
+	constant = "OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_CABC6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained if you set up a 3 Month WoW Subscription between 8th January 2024 until 8th April 2024.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2024 年 1 月 8 日至 2024 年 4 月 8 日期间开通 3 个月《魔兽世界》订阅即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_58021_DESCRIPTION = createLocalizationString({
+	readable = "Obtained if you set up a 12 Month WoW Subscription after 9th July 2024.",
+	constant = "OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_58021_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained if you set up a 12 Month WoW Subscription after 9th July 2024.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2024 年 7 月 9 日之后开通 12 个月《魔兽世界》订阅即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_1627F_DESCRIPTION = createLocalizationString({
+	readable = "Obtained if you set up a 12 Month WoW Subscription after 15th October 2024.",
+	constant = "OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_1627F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained if you set up a 12 Month WoW Subscription after 15th October 2024.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2024 年 10 月 15 日之后开通 12 个月《魔兽世界》订阅即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_57D78_DESCRIPTION = createLocalizationString({
+	readable = "Obtained if you set up a 6/12 Month WoW Subscription after 31st January 2025.",
+	constant = "OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_57D78_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained if you set up a 6/12 Month WoW Subscription after 31st January 2025.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2025 年 1 月 31 日之后开通 6 个月或 12 个月《魔兽世界》订阅即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_B221A_DESCRIPTION = createLocalizationString({
+	readable = "Obtained if you set up a 6/12 Month WoW Subscription after 15th July 2025.",
+	constant = "OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_B221A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained if you set up a 6/12 Month WoW Subscription after 15th July 2025.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2025 年 7 月 15 日之后开通 6 个月或 12 个月《魔兽世界》订阅即可获得。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Promotions, bubbleDown({ u = REAL_MONEY }, {
 	-- #if ANYCLASSIC
 	expansion(EXPANSION.TBC, {
@@ -43,7 +280,7 @@ root(ROOTS.Promotions, bubbleDown({ u = REAL_MONEY }, {
 				u = REMOVED_FROM_GAME,
 				groups = {
 					i(32542, {	-- Imp in a Ball
-						description = "Obtained if you set up a 6 Month WoW Subscription between 5th May 2021 until 5th Nov 2022.",
+						description = OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_D862A_DESCRIPTION,
 					}),
 				},
 			}),
@@ -82,7 +319,7 @@ root(ROOTS.Promotions, bubbleDown({ u = REAL_MONEY }, {
 				u = REMOVED_FROM_GAME,
 				groups = {
 					i(33219, {	-- Goblin Gumbo Kettle
-						description = "Obtained if you set up a 6 Month WoW Subscription between 13th February 2022 until 13th August 2022.",
+						description = OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_9DF35_DESCRIPTION,
 					}),
 				},
 			}),
@@ -121,7 +358,7 @@ root(ROOTS.Promotions, bubbleDown({ u = REAL_MONEY }, {
 				u = REMOVED_FROM_GAME,
 				groups = {
 					i(23705, {	-- Tabard of Flame
-						description = "Obtained if you set up a 6 Month WoW Subscription between 13th February 2022 until 13th August 2022 or a 12 Month WoW Subscription between 11th November 2022 until 15th January 2023.",
+						description = OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_638A4_DESCRIPTION,
 					}),
 				},
 			}),
@@ -162,7 +399,7 @@ root(ROOTS.Promotions, bubbleDown({ u = REAL_MONEY }, {
 				groups = {
 					i(273162, {	-- Unexpected Gift
 						i(273150, {	-- Voidfeather Dragonhawk
-							description = "Earned by completing the introductory questline for Midnight in retail servers",
+							description = EARNED_BY_COMPLETING_THE_INTRODUCTORY_QUESTLINE_FOR_MIDNIGHT_DESCRIPTION,
 						}),
 					}),
 				}
@@ -207,7 +444,7 @@ root(ROOTS.Promotions, bubbleDown({ u = REAL_MONEY }, {
 				u = REMOVED_FROM_GAME,
 				groups = {
 					i(201699, {	-- Festering Emerald Drake
-						description = "Obtained if you set up a 12 Month WoW Subscription between 11th November 2022 until 15th January 2023.",
+						description = OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_8772A_DESCRIPTION,
 					}),
 					-- Also part of 12 Month Sub. For Historys Sake
 					-- i(23705),	-- Tabard of Flame
@@ -328,19 +565,19 @@ root(ROOTS.Promotions, bubbleDown({ u = REAL_MONEY }, {
 				},
 			}),
 			i(207097, {	-- Nightmarish Emerald Drake
-				description = "Obtained if you set up a 12 Month WoW Subscription after 27th October 2023.",
+				description = OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_0A1D1_DESCRIPTION,
 				u = REMOVED_FROM_GAME,
 			}),
 			i(209877, {	-- Cypress
-				description = "Obtained if you set up a 6 Month WoW Subscription after 10th January 2024.",
+				description = OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_5C441_DESCRIPTION,
 				u = REMOVED_FROM_GAME,
 			}),
 			mount(49290, {	-- Magic Rooster (TW Only)[2023 10th October until 8th January 2024]
-				description = "Obtained if you set up a 3 Month WoW Subscription between 10th October 2022 until 8th January 2024.",
+				description = OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_4168D_DESCRIPTION,
 				u = REMOVED_FROM_GAME,
 			}),
 			i(74269, {	-- Blazing Hippogryph (TW Only)[2024 8th January until 8th April 2024] (Unknown which exact dates)
-				description = "Obtained if you set up a 3 Month WoW Subscription between 8th January 2024 until 8th April 2024.",
+				description = OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_CABC6_DESCRIPTION,
 				u = REMOVED_FROM_GAME,
 			}),
 		},
@@ -349,15 +586,15 @@ root(ROOTS.Promotions, bubbleDown({ u = REAL_MONEY }, {
 		timeline = { ADDED_4_4_0 },
 		groups = {
 			i(224002, {	-- Swoopy
-				description = "Obtained if you set up a 12 Month WoW Subscription after 9th July 2024.",
+				description = OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_58021_DESCRIPTION,
 				u = REMOVED_FROM_GAME,
 			}),
 			mount(463045, {	-- Lava Drake
-				description = "Obtained if you set up a 12 Month WoW Subscription after 15th October 2024.",
+				description = OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_1627F_DESCRIPTION,
 				u = REMOVED_FROM_GAME,
 			}),
 			i(231312, {	-- Timbered Air Snakelet
-				description = "Obtained if you set up a 6/12 Month WoW Subscription after 31st January 2025.",
+				description = OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_57D78_DESCRIPTION,
 				u = REMOVED_FROM_GAME,
 			}),
 		},
@@ -366,7 +603,7 @@ root(ROOTS.Promotions, bubbleDown({ u = REAL_MONEY }, {
 		timeline = { ADDED_5_5_0 },
 		groups = {
 			pet(4850, {	-- Sa'bak's Blessed
-				description = "Obtained if you set up a 6/12 Month WoW Subscription after 15th July 2025.",
+				description = OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_B221A_DESCRIPTION,
 			}),
 		},
 	}),

@@ -1,6 +1,243 @@
 -----------------------------------------------------
 --       P R O F E S S I O N S   M O D U L E       --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_E171B_DESCRIPTION = createLocalizationString({
+	readable = "Upon finishing this quest, you will become a Elixir Master and be locked out of becomin...",
+	constant = "UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_E171B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你将成为一名药剂大师，并无法再成为转化大师或药水大师。",
+		-- TODO: tw = "",
+	},
+});
+local UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_9B0EA_DESCRIPTION = createLocalizationString({
+	readable = "Upon finishing this quest, you will become a Potion Master and be locked out of becomin...",
+	constant = "UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_9B0EA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你将成为一名药水大师，并无法再成为转化大师或药剂大师。",
+		-- TODO: tw = "",
+	},
+});
+local UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_CCFFD_DESCRIPTION = createLocalizationString({
+	readable = "Upon finishing this quest, you will become a Transmutation Master and be locked out of...",
+	constant = "UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_CCFFD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成此任务后，你将成为一名转化大师，并无法再成为药水大师或药剂大师。",
+		-- TODO: tw = "",
+	},
+});
+local NEED_TO_BRING_A_SKAGGLDRYNK_AND_DRINK_IN_DESCRIPTION = createLocalizationString({
+	readable = "Need to bring a Skaggldrynk and drink in front of the boss door, located west section a...",
+	constant = "NEED_TO_BRING_A_SKAGGLDRYNK_AND_DRINK_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Need to bring a Skaggldrynk and drink in front of the boss door, located west section after Inquisitor Tormentorum.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要携带斯卡格德林克，并在首领之门前饮下，该门位于审讯官托门托鲁姆之后的西侧区域。",
+		-- TODO: tw = "",
+	},
+});
+local THE_RESPECTIVE_RANK_RECIPE_WILL_DROP_FROM_THE_DESCRIPTION = createLocalizationString({
+	readable = "The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",
+	constant = "THE_RESPECTIVE_RANK_RECIPE_WILL_DROP_FROM_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "相应的2级配方会从地下城掉落，别忘了拾取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CHAIN_REQUIRES_IN_KUL_TIRAN_ALCHEMY_DESCRIPTION = createLocalizationString({
+	readable = "This quest chain requires 150 in Kul Tiran Alchemy.",
+	constant = "THIS_QUEST_CHAIN_REQUIRES_IN_KUL_TIRAN_ALCHEMY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest chain requires 150 in Kul Tiran Alchemy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务线需要库尔提拉斯炼金术150点。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CHAIN_REQUIRES_IN_ZANDALARI_ALCHEMY_DESCRIPTION = createLocalizationString({
+	readable = "This quest chain requires 150 in Zandalari Alchemy.",
+	constant = "THIS_QUEST_CHAIN_REQUIRES_IN_ZANDALARI_ALCHEMY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest chain requires 150 in Zandalari Alchemy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务线需要赞达拉炼金术150点。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be picked up PRIOR to learning Dragon Isles Alchemy.",
+	constant = "THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be picked up PRIOR to learning Dragon Isles Alchemy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务只能在学会巨龙群岛炼金术之前接取。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_CAVE_DESCRIPTION = createLocalizationString({
+	readable = "Inside cave.",
+	constant = "INSIDE_CAVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside cave.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在洞穴内。",
+		-- TODO: tw = "",
+	},
+});
+local HIDDEN_IN_SOME_BUSHES_HARD_TO_SEE_DESCRIPTION = createLocalizationString({
+	readable = "Hidden in some bushes, hard to see.",
+	constant = "HIDDEN_IN_SOME_BUSHES_HARD_TO_SEE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Hidden in some bushes, hard to see.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "藏在一些灌木丛中，很难看见。",
+		-- TODO: tw = "",
+	},
+});
+local GRAB_AND_DROP_A_DISCARDED_TOY_IN_EACH_DESCRIPTION = createLocalizationString({
+	readable = "Grab and drop a Discarded Toy in each of these, then you can collect the treasure.",
+	constant = "GRAB_AND_DROP_A_DISCARDED_TOY_IN_EACH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grab and drop a Discarded Toy in each of these, then you can collect the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在每一处都丢下一个被丢弃的玩具，然后就可以拾取宝藏了。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_DECAYED_MOB_COORDINATES_LINK_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any Decayed Mob. Coordinates link to the spot(s) we found best.",
+	constant = "DROPS_FROM_ANY_DECAYED_MOB_COORDINATES_LINK_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any Decayed Mob.\nCoordinates link to the spot(s) we found best.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落自任意腐朽怪物。\n坐标链接指向我们发现的最佳地点。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_ELEMENTAL_COORDINATES_LINK_TO_THE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any Elemental. Coordinates link to the spot(s) we found best.",
+	constant = "DROPS_FROM_ANY_ELEMENTAL_COORDINATES_LINK_TO_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any Elemental.\nCoordinates link to the spot(s) we found best.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落自任意元素生物。\n坐标链接指向我们发现的最佳地点。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY }, {
 	n(ACHIEVEMENTS, timelineSelf({ timeline = { ADDED_10_1_7 } }, {
 		ach(18733),	-- A Cure for All Ails IV
@@ -112,7 +349,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			lvl = 68,
 		}),
 		q(10902, {	-- Master of Elixirs (2/2)
-			description = "Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",
+			description = UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_E171B_DESCRIPTION,
 			sourceQuest = 10906,	-- Master of Elixirs (1/2)
 			altQuests = {
 				10897,	-- Master of Potions (2/2)
@@ -165,7 +402,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			lvl = 68,
 		}),
 		q(10897, {	-- Master of Potions (2/2)
-			description = "Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",
+			description = UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_9B0EA_DESCRIPTION,
 			sourceQuest = 10905,	-- Master of Potions (1/2)
 			altQuests = {
 				10902,	-- Master of Elixirs (2/2)
@@ -219,7 +456,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			lvl = 68,
 		}),
 		q(10899, {	-- Master of Transmutation (2/2)
-			description = "Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",
+			description = UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_CCFFD_DESCRIPTION,
 			sourceQuest = 10907,	-- Master of Transmutation (1/2)
 			altQuests = {
 				10902,	-- Master of Elixirs (2/2)
@@ -420,7 +657,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			},
 		}),
 		q(39341, {	-- Vault of the Wardens: Demon's Bile
-			description = "Need to bring a Skaggldrynk and drink in front of the boss door, located west section after Inquisitor Tormentorum.",
+			description = NEED_TO_BRING_A_SKAGGLDRYNK_AND_DRINK_IN_DESCRIPTION,
 			sourceQuests = {
 				39339,	-- A Fragile Crucible
 				39340,	-- Lining the Crucible
@@ -509,7 +746,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			coord = { 41.6, 32.8, LEGION_DALARAN },
 		}),
 		q(39349, {	-- Black Rook Hold: Heavy, But Helpful
-			description = "The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",
+			description = THE_RESPECTIVE_RANK_RECIPE_WILL_DROP_FROM_THE_DESCRIPTION,
 			sourceQuests = { 39347 },	-- Channeling Our Efforts
 			provider = { "n", 92183 },	-- Alard Schmied
 			coord = { 45.0, 29.6, LEGION_DALARAN},
@@ -521,7 +758,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			},
 		}),
 		q(39348, {	-- Halls of Valor: The Prime Ingredient
-			description = "The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",
+			description = THE_RESPECTIVE_RANK_RECIPE_WILL_DROP_FROM_THE_DESCRIPTION,
 			sourceQuests = { 39347 },	-- Channeling Our Efforts
 			provider = { "n", 92183 },	-- Alard Schmied
 			coord = { 45.0, 29.6, LEGION_DALARAN},
@@ -533,7 +770,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			},
 		}),
 		q(39350, {	-- Maw of Souls: A Hope in Helheim
-			description = "The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",
+			description = THE_RESPECTIVE_RANK_RECIPE_WILL_DROP_FROM_THE_DESCRIPTION,
 			sourceQuests = { 39347 },	-- Channeling Our Efforts
 			provider = { "n", 92183 },	-- Alard Schmied
 			coord = { 45.0, 29.6, LEGION_DALARAN},
@@ -619,7 +856,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			}),
 			------ Tools of Trade Questline ------
 			q(50121, {	-- Casting the First Stone [A]
-				description = "This quest chain requires 150 in Kul Tiran Alchemy.",
+				description = THIS_QUEST_CHAIN_REQUIRES_IN_KUL_TIRAN_ALCHEMY_DESCRIPTION,
 				provider = { "n", 132228 },	-- Elric Whalgrene
 				coord = { 74.2, 6.5, BORALUS },
 				timeline = { ADDED_8_1_5 },
@@ -636,7 +873,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 				},
 			}),
 			q(50112, {	-- Casting the First Stone [H]
-				description = "This quest chain requires 150 in Zandalari Alchemy.",
+				description = THIS_QUEST_CHAIN_REQUIRES_IN_ZANDALARI_ALCHEMY_DESCRIPTION,
 				provider = { "n", 122703 },	-- Clever Kumali
 				coord = { 42.2, 38.0, DAZARALOR },
 				timeline = { ADDED_8_1_5 },
@@ -832,7 +1069,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 		})),
 		n(QUESTS, {
 			q(70355, {	-- Dragon Isles Alchemy
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Alchemy.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_DESCRIPTION,
 				provider = { "n", 191893 },	-- Zherrak
 				coord = { 60.3, 72.2, THE_WAKING_SHORES },
 				lockCriteria = { 1,
@@ -841,7 +1078,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 				},
 			}),
 			q(72245, {	-- Dragon Isles Alchemy
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Alchemy.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_DESCRIPTION,
 				provider = { "n", 198392 },	-- An'timon
 				coord = { 76.2, 35.8, THE_WAKING_SHORES },
 				lockCriteria = { 1,
@@ -978,7 +1215,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			}),
 		})),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.DF.ALCHEMY, 1 }} }, {
 				r(370747),	-- Advanced Phial Experimentation
 				r(370745),	-- Advanced Potion Experimentation
@@ -991,7 +1228,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 		}),
 		n(TREASURES, {
 			o(380611, {	-- Canteen of Suspicious Water
-				description = "Inside cave.",
+				description = INSIDE_CAVE_DESCRIPTION,
 				coord = { 79.2, 83.8, OHNAHRAN_PLAINS },
 				questID = 70305,
 				groups = {
@@ -999,7 +1236,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 				},
 			}),
 			o(380605, {	-- Contraband Concoction
-				description = "Hidden in some bushes, hard to see.",
+				description = HIDDEN_IN_SOME_BUSHES_HARD_TO_SEE_DESCRIPTION,
 				coord = { 59.5, 38.4, THALDRASZUS },
 				questID = 70301,
 				groups = {
@@ -1029,7 +1266,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 				},
 			}),
 			o(380586, {	-- Mysterious Cauldrons
-				description = "Grab and drop a Discarded Toy in each of these, then you can collect the treasure.",
+				description = GRAB_AND_DROP_A_DISCARDED_TOY_IN_EACH_DESCRIPTION,
 				coord = { 55.2, 30.5, THALDRASZUS },
 				questID = 70278,
 				groups = {
@@ -1077,7 +1314,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 				},
 			}),
 			o(410434, {	-- Splash Potion of Narcolepsy
-				description = "In cavern.",
+				description = [[~L.IN_CAVERN_DESCRIPTION]],
 				coord = { 51.6, 48.5, 2254 },
 				questID = 78269,
 				timeline = { ADDED_10_2_0 },
@@ -1102,7 +1339,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			i(198608),	-- Alchemy Notes
 			q(74108, {	-- DF Inscription Order: Alchemy
 				name = "DF Inscription Order: Alchemy",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 194697 },	-- Draconic Treatise on Alchemy
 			}),
 			q(66373, {	-- DF Weekly Alchemy Knowledgepoint #1
@@ -1115,14 +1352,14 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			}),
 			q(70504, {	-- DF Weekly Alchemy Knowledgepoint #3
 				name = "DF Alchemy Drop #1: Decayed",
-				description = "Drops from any Decayed Mob.\nCoordinates link to the spot(s) we found best.",
+				description = DROPS_FROM_ANY_DECAYED_MOB_COORDINATES_LINK_TO_DESCRIPTION,
 				provider = { "i", 198963 },	-- Decaying Phlegm
 				coord = { 18.6, 38.4, THE_AZURE_SPAN },
 				crs = { 186361 },	-- Rotting Treant
 			}),
 			q(70511, {	-- DF Weekly Alchemy Knowledgepoint #4
 				name = "DF Alchemy Drop #2: Elemental",
-				description = "Drops from any Elemental.\nCoordinates link to the spot(s) we found best.",
+				description = DROPS_FROM_ANY_ELEMENTAL_COORDINATES_LINK_TO_THE_DESCRIPTION,
 				provider = { "i", 198964 },	-- Elementious Splinter
 				coord = { 80.2, 75.6, OHNAHRAN_PLAINS },
 				crs = { 191712 },	-- Hissing Springsoul
@@ -1167,7 +1404,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			}),
 		}),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.TWW.ALCHEMY, 1 }} }, {
 				r(432962),	-- Algari Flask Cauldron
 				r(432963),	-- Algari Potion Cauldron
@@ -1248,7 +1485,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			i(228773),	-- Algari Alchemist's Notebook
 			q(83725, {	-- TWW Inscription Order: Alchemy
 				name = "TWW Inscription Order: Alchemy",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 222546 },	-- Algari Treatise on Alchemy
 			}),
 			q(83253, {	-- TWW Weekly Alchemy Knowledgepoint #1
@@ -1338,7 +1575,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			}),
 		}),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.MID.ALCHEMY, 1 }} }, {
 				r(1230891),	-- Box of Rocks
 				r(1230874),	-- Cauldron of Sin'dorei Flasks
@@ -1418,7 +1655,7 @@ root(ROOTS.Professions, prof(ALCHEMY, bubbleDownSelf({ requireSkill = ALCHEMY },
 			i(263454),	-- Thalassian Alchemist's Notebook
 			q(95127, {	-- MID Inscription Order: Alchemy
 				name = "MID Inscription Order: Alchemy",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 245755 },	-- Thalassian Treatise on Alchemy
 			}),
 			q(93529, {	-- MID Weekly Alchemy Knowledgepoint #1

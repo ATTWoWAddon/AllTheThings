@@ -1,3 +1,995 @@
+-- Descriptions used by this file.
+local CAN_BE_FOUND_ON_THE_SEASIDE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found on the seaside.",
+	constant = "CAN_BE_FOUND_ON_THE_SEASIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found on the seaside.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在海边找到。",
+		-- TODO: tw = "",
+	},
+});
+local HAVE_SHARED_SPAWN_WITH_MOONGLOW_CUTTLEFISH_SCHOOLS_BOREAN_DESCRIPTION = createLocalizationString({
+	readable = "Have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",
+	constant = "HAVE_SHARED_SPAWN_WITH_MOONGLOW_CUTTLEFISH_SCHOOLS_BOREAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与月光乌贼群共享刷新点。北风苔原的鱼群最多。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_IN_INLAND_WATERS_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in inland waters.",
+	constant = "CAN_BE_FOUND_IN_INLAND_WATERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in inland waters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在内陆水域找到。",
+		-- TODO: tw = "",
+	},
+});
+local HAVE_SHARED_SPAWN_WITH_DEEP_SEA_MONSTERBELLY_SCHOOLS_DESCRIPTION = createLocalizationString({
+	readable = "Have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",
+	constant = "HAVE_SHARED_SPAWN_WITH_DEEP_SEA_MONSTERBELLY_SCHOOLS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与深海巨腹鱼群共享刷新点。北风苔原的鱼群最多。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_ALSO_SPAWN_IN_THE_CAVERN_BENEATH_UPPER_DESCRIPTION = createLocalizationString({
+	readable = "Can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silver...",
+	constant = "CAN_ALSO_SPAWN_IN_THE_CAVERN_BENEATH_UPPER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "也可在上层银沼下方的洞穴中刷新，入口位于下层银沼。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_IN_INLAND_WATERWAYS_DESCRIPTION = createLocalizationString({
+	readable = "Can be found in inland waterways.",
+	constant = "CAN_BE_FOUND_IN_INLAND_WATERWAYS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found in inland waterways.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在内陆水道中找到。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_FISHING_POOLS_IN_PANDARIA_DESCRIPTION = createLocalizationString({
+	readable = "Drops from fishing pools in Pandaria.",
+	constant = "DROPS_FROM_FISHING_POOLS_IN_PANDARIA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from fishing pools in Pandaria.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落自潘达利亚的鱼点。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FISHING_MASTERS_ARE_ON_A_DAILY_ROTATION_DESCRIPTION = createLocalizationString({
+	readable = "The Fishing Masters are on a daily rotation, so only one is up at a time. The order is:...",
+	constant = "THE_FISHING_MASTERS_ARE_ON_A_DAILY_ROTATION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Fishing Masters are on a daily rotation, so only one is up at a time. The order is:\n\n1. Sha'leth\n2. Impus\n3. Ilyssia of the Waters\n4. Keeper Raynae\n5. Akule Riverhorn\n6. Corbyn\n\nMake sure you're close enough to the Fishing Master to get the |cFFFFD700Something's Fishy|r buff, or you won't be able to fish up the items (the buff may not show up until you dismount).\n\nThe quickest way to reach Best Friend is to fish in a group.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "钓鱼大师们按天轮换，因此同一时间只有一位在场。顺序如下：\n\n1. 沙蕾丝\n2. 因普斯\n3. 水之伊莉西亚\n4. 守护者蕾娜\n5. 阿库勒·河角\n6. 科宾\n\n确保你离钓鱼大师足够近，以获得|cFFFFD700大鱼上钩|r增益，否则你将无法钓起这些物品（该增益可能直到你下坐骑后才会显示）。\n\n达到“挚友”的最快方式是组队钓鱼。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_GIVE_YOU_A_BUFF_THAT_DESCRIPTION = createLocalizationString({
+	readable = "This item will give you a buff that will allow you to see and fish from Oodelfjisk scho...",
+	constant = "THIS_ITEM_WILL_GIVE_YOU_A_BUFF_THAT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will give you a buff that will allow you to see and fish from Oodelfjisk schools.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品会赋予你一个增益，使你能看到并钓取欧德尔菲斯克鱼群。",
+		-- TODO: tw = "",
+	},
+});
+local USING_THE_ITEM_WILL_PLACE_A_WHALE_BLOB_DESCRIPTION = createLocalizationString({
+	readable = "Using the item will place a whale blob in front of you, as the item describes. Cast you...",
+	constant = "USING_THE_ITEM_WILL_PLACE_A_WHALE_BLOB_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Using the item will place a whale blob in front of you, as the item describes. Cast your line, and shortly after a silithid wasp will fly down and hover over the whale blubber. Click on the fly to add Ravenous Fly to your inventory.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用该物品会如物品描述所说，在你面前放置一块鲸脂。抛出鱼线，片刻后会有一只异种虫黄蜂飞下来，悬停在鲸脂上方。点击这只苍蝇，将“贪吃的苍蝇”加入背包。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_BE_IN_THE_GREAT_SEA_WHEN_DESCRIPTION = createLocalizationString({
+	readable = "You must be in The Great Sea when you use this item to catch the respective rare fish.",
+	constant = "YOU_MUST_BE_IN_THE_GREAT_SEA_WHEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must be in |cffffffffThe Great Sea|r when you use this item to catch the respective rare fish.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须身处|cffffffff无尽之海|r时使用该物品，才能钓到相应的稀有鱼。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_DESCRIPTION = createLocalizationString({
+	readable = "This item will allow you to catch the rare fish Tainted Runescale Koi in Suramar.",
+	constant = "THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will allow you to catch the rare fish Tainted Runescale Koi in Suramar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品使你能在苏拉玛钓到稀有鱼“污染符文鳞锦鲤”。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_SUMMON_A_DROWNED_THISTLELEAF_WHICH_DESCRIPTION = createLocalizationString({
+	readable = "This item will summon a Drowned Thistleleaf, which grants the buff Blessing of the This...",
+	constant = "THIS_ITEM_WILL_SUMMON_A_DROWNED_THISTLELEAF_WHICH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will summon a Drowned Thistleleaf, which grants the buff Blessing of the Thistleleaf, increasing your chance to fish up Thorned Flounder.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品会召唤一只溺水蓟叶，赋予你“蓟叶祝福”增益，提高你钓到荆棘比目鱼的几率。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_F7CB6_DESCRIPTION = createLocalizationString({
+	readable = "This item will allow you to catch the rare fish Magic-Eater Frog in Suramar.",
+	constant = "THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_F7CB6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will allow you to catch the rare fish Magic-Eater Frog in Suramar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品使你能在苏拉玛钓到稀有鱼“食魔蛙”。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_8AE31_DESCRIPTION = createLocalizationString({
+	readable = "This item will allow you to catch the rare fish Coldriver Carp in Highmountain.",
+	constant = "THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_8AE31_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will allow you to catch the rare fish Coldriver Carp in Highmountain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品使你能在至高岭钓到稀有鱼“寒河鲤鱼”。",
+		-- TODO: tw = "",
+	},
+});
+local WHEN_THE_SHORT_BUFF_EXPIRES_THIS_ITEM_WILL_DESCRIPTION = createLocalizationString({
+	readable = "When the short buff expires, this item will disappear from your inventory and a Bitesto...",
+	constant = "WHEN_THE_SHORT_BUFF_EXPIRES_THIS_ITEM_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "When the short buff expires, this item will disappear from your inventory and a Bitestone Fishbrul will spawn. Kill it for the lure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当短时增益到期后，该物品会从你的背包中消失，并刷新一条咬石鱼人。击杀它以获取鱼饵。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_E4756_DESCRIPTION = createLocalizationString({
+	readable = "This item will allow you to catch the rare fish Ancient Highmountain Salmon in Highmoun...",
+	constant = "THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_E4756_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will allow you to catch the rare fish Ancient Highmountain Salmon in Highmountain.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品使你能在至高岭钓到稀有鱼“远古至高岭鲑鱼”。",
+		-- TODO: tw = "",
+	},
+});
+local I_HOPE_THAT_SOMEONE_GETS_MY_I_HOPE_DESCRIPTION = createLocalizationString({
+	readable = "I hope that someone gets my... I hope that someone gets my... MESSAGE IN A BOOOOTTTLE,...",
+	constant = "I_HOPE_THAT_SOMEONE_GETS_MY_I_HOPE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "I hope that someone gets my...\nI hope that someone gets my...\nMESSAGE IN A BOOOOTTTLE, yeah.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "我希望有人能收到我的……\n我希望有人能收到我的……\n瓶中的留言——耶。",
+		-- TODO: tw = "",
+	},
+});
+local AN_IMPORTANT_NOTE_IF_YOU_USE_THIS_ITEM_DESCRIPTION = createLocalizationString({
+	readable = "An important note - if you use this item with another bait active (or vice versa) the n...",
+	constant = "AN_IMPORTANT_NOTE_IF_YOU_USE_THIS_ITEM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "An important note - if you use this item with another bait active (or vice versa) the new buff WILL REPLACE the previous one. As such, it's best to wait until your bait buff expires before using this item. This does not apply to Arcane Lure, which can be used concurrently with any other bait/lure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "重要提示——如果你在另一种鱼饵生效时使用该物品（或反过来），新增益会替换掉前一个增益。因此，最好等你的鱼饵增益消退后再使用该物品。这不适用于奥术鱼饵，它可以与任何其他鱼饵同时使用。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_D7744_DESCRIPTION = createLocalizationString({
+	readable = "This item will allow you to catch the rare fish Thundering Stormray in Stormheim.",
+	constant = "THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_D7744_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will allow you to catch the rare fish Thundering Stormray in Stormheim.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品使你能在风暴峡湾钓到稀有鱼“雷霆风暴鳐”。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_EE969_DESCRIPTION = createLocalizationString({
+	readable = "This item will allow you to catch the rare fish Terrorfin in Val'sharah.",
+	constant = "THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_EE969_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will allow you to catch the rare fish Terrorfin in Val'sharah.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品使你能在瓦尔莎拉钓到稀有鱼“恐鳍”。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_00D2D_DESCRIPTION = createLocalizationString({
+	readable = "This item will allow you to catch the rare fish Nar'thalas Hermit in Azsuna.",
+	constant = "THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_00D2D_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will allow you to catch the rare fish Nar'thalas Hermit in Azsuna.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品使你能在阿苏纳钓到稀有鱼“纳萨拉斯寄居蟹”。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_ATTRACT_A_LORLATHIL_DRUID_THAT_DESCRIPTION = createLocalizationString({
+	readable = "This item will attract a Lorlathil Druid that will cast The Cat's Meow buff on you, inc...",
+	constant = "THIS_ITEM_WILL_ATTRACT_A_LORLATHIL_DRUID_THAT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will attract a Lorlathil Druid that will cast The Cat's Meow buff on you, increasing your chance to fish up Ancient Mossgill.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品会吸引一名洛拉希德德鲁伊，对你施放“猫咪的喵叫”增益，提高你钓到远古苔鳃鱼的几率。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_GIVE_YOU_A_BUFF_THAT_A1A13_DESCRIPTION = createLocalizationString({
+	readable = "This item will give you a buff that will allow you to see and fish from Ghostly Queenfi...",
+	constant = "THIS_ITEM_WILL_GIVE_YOU_A_BUFF_THAT_A1A13_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will give you a buff that will allow you to see and fish from Ghostly Queenfish schools.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品会赋予你一个增益，使你能看到并钓取幽灵皇后鱼群。",
+		-- TODO: tw = "",
+	},
+});
+local UPON_EXPIRATION_OF_THE_SKROG_TOENAIL_BUFF_A_DESCRIPTION = createLocalizationString({
+	readable = "Upon expiration of the Skrog Toenail buff, a Murloc mob will appear. Kill it for the lure.",
+	constant = "UPON_EXPIRATION_OF_THE_SKROG_TOENAIL_BUFF_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Upon expiration of the Skrog Toenail buff, a Murloc mob will appear. Kill it for the lure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当“斯克罗格脚趾甲”增益到期后，会出现一只鱼人怪物。击杀它以获取鱼饵。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_E92A6_DESCRIPTION = createLocalizationString({
+	readable = "This item will allow you to catch the rare fish Leyshimmer Blenny in Azsuna.",
+	constant = "THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_E92A6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will allow you to catch the rare fish Leyshimmer Blenny in Azsuna.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品使你能在阿苏纳钓到稀有鱼“魔光鳚鱼”。",
+		-- TODO: tw = "",
+	},
+});
+local USING_THIS_ITEM_WILL_AWAKEN_A_CONFUSED_SEERSPINE_DESCRIPTION = createLocalizationString({
+	readable = "Using this item will awaken a Confused Seerspine Murloc, which will run around briefly...",
+	constant = "USING_THIS_ITEM_WILL_AWAKEN_A_CONFUSED_SEERSPINE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Using this item will awaken a Confused Seerspine Murloc, which will run around briefly and drop some Seerspine Puffers (as well as other fish) nearby. Run over the fish to pick them up.\n\nIf you use this item on top of a pillar, the murloc won't have anywhere to run and it will be easier to pick up all the fish it drops.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用该物品会唤醒一只困惑的先知脊鱼人，它会四处乱跑一小会儿，并在附近掉落一些先知脊河豚（以及其他鱼）。从鱼身上跑过去即可拾取。\n\n如果你在柱子顶端使用该物品，鱼人将无处可跑，这样就更容易拾取它掉落的全部鱼。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_3A82A_DESCRIPTION = createLocalizationString({
+	readable = "This item will allow you to catch the rare fish Graybelly Lobster in Stormheim.",
+	constant = "THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_3A82A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will allow you to catch the rare fish Graybelly Lobster in Stormheim.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品使你能在风暴峡湾钓到稀有鱼“灰腹龙虾”。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_SPAWN_A_LANDLOCKED_SHARK_WHICH_DESCRIPTION = createLocalizationString({
+	readable = "This item will spawn a Landlocked Shark, which will drop 7-9 Seabottom Squid when kille...",
+	constant = "THIS_ITEM_WILL_SPAWN_A_LANDLOCKED_SHARK_WHICH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will spawn a Landlocked Shark, which will drop 7-9 Seabottom Squid when killed. Note that this item only has a 1-minute duration in your bags, and it will disappear if you don't use it by then!\n\nYou must be in |cffffffffThe Great Sea|r to catch this.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品会生成一条陆困鲨，击杀后会掉落7-9条海底鱿鱼。注意：该物品在你的背包中只有1分钟持续时间，如果届时未使用就会消失！\n\n你必须身处|cffffffff无尽之海|r才能钓到它。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_WILL_SPAWN_A_SWAMPROCK_TADPOLE_THAT_DESCRIPTION = createLocalizationString({
+	readable = "This item will spawn a Swamprock Tadpole that grants the Blessing of the Murlocs buff,...",
+	constant = "THIS_ITEM_WILL_SPAWN_A_SWAMPROCK_TADPOLE_THAT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item will spawn a Swamprock Tadpole that grants the Blessing of the Murlocs buff, increasing your chance to fish up Mountain Puffer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品会生成一只沼泽岩蝌蚪，赋予你“鱼人祝福”增益，提高你钓到高山河豚的几率。",
+		-- TODO: tw = "",
+	},
+});
+local CASTS_THE_BLESSING_OF_THE_MURLOCS_BUFF_ON_DESCRIPTION = createLocalizationString({
+	readable = "Casts the Blessing of the Murlocs buff on you, increasing your chance to fish up Mounta...",
+	constant = "CASTS_THE_BLESSING_OF_THE_MURLOCS_BUFF_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Casts the Blessing of the Murlocs buff on you, increasing your chance to fish up Mountain Puffer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "对你施放“鱼人祝福”增益，提高你钓到高山河豚的几率。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_CANT_FIND_NAT_PAGLE_TO_GIVE_DESCRIPTION = createLocalizationString({
+	readable = "If you can't find Nat Pagle to give you this quest, going into the bank just south of t...",
+	constant = "IF_YOU_CANT_FIND_NAT_PAGLE_TO_GIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you can't find Nat Pagle to give you this quest, going into the bank just south of the fountain seems to force him to spawn right on you.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你找不到纳特·帕格给你这个任务，进入喷泉正南方的银行似乎会迫使他在你身边直接刷新。",
+		-- TODO: tw = "",
+	},
+});
+local FIRST_ACQUIRE_THE_SECRET_FISH_GOGGLES_FROM_DANIELLE_DESCRIPTION = createLocalizationString({
+	readable = "First, acquire the Secret Fish Goggles from Danielle Anglers in Mechagon. When you use...",
+	constant = "FIRST_ACQUIRE_THE_SECRET_FISH_GOGGLES_FROM_DANIELLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "First, acquire the Secret Fish Goggles from Danielle Anglers in Mechagon.\n\nWhen you use the goggles, you gain a 1-hour buff that allows you to see Secret Fish, which appear in bubbles around your character. When you see one, approach it and click on it, and you'll get a fish. That fish will be a BfA, or zone-relevant common fish, or one of the requirements for this achievement (assuming you fulfill the requirements for each fish).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "首先，在麦卡贡从丹妮尔·垂钓者处获得秘密鱼类护目镜。\n\n使用护目镜后，你会获得一个持续1小时的增益，使你能够看到秘密鱼，它们会出现在你角色周围的气泡中。看到后靠近并点击它，你就能获得一条鱼。那条鱼可能是争霸艾泽拉斯的鱼、当前区域的普通鱼，也可能是本成就所需的鱼之一（前提是你满足每种鱼的条件）。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_SURAMAR_CITY_HARBOR_DESCRIPTION = createLocalizationString({
+	readable = "Found in Suramar City Harbor.",
+	constant = "FOUND_IN_SURAMAR_CITY_HARBOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Suramar City Harbor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在苏拉玛城港口找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_HOWLING_FJORD_DESCRIPTION = createLocalizationString({
+	readable = "Found in Howling Fjord.",
+	constant = "FOUND_IN_HOWLING_FJORD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Howling Fjord.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在嚎风峡湾找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_ANYWHERE_AT_ANY_TIME_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught anywhere at any time.",
+	constant = "CAN_BE_CAUGHT_ANYWHERE_AT_ANY_TIME_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught anywhere at any time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "随时可在任何地方钓到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_KROKUUN_AND_THE_ANTORAN_WASTES_ON_DESCRIPTION = createLocalizationString({
+	readable = "Found in Krokuun and the Antoran Wastes on Argus.",
+	constant = "FOUND_IN_KROKUUN_AND_THE_ANTORAN_WASTES_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Krokuun and the Antoran Wastes on Argus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在阿古斯的克罗库恩和安托兰废土找到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_ANYWHERE_BUT_ONLY_WHILE_YOURE_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught anywhere, but only while you're dead.",
+	constant = "CAN_BE_CAUGHT_ANYWHERE_BUT_ONLY_WHILE_YOURE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught anywhere, but only while you're dead.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在任何地方钓到，但只有在你死亡时才能钓到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_AT_AROUND_AT_THE_DROWNED_LANDS_IN_DESCRIPTION = createLocalizationString({
+	readable = "Found at around 46, 50, at the Drowned Lands in Stormsong Valley.",
+	constant = "FOUND_AT_AROUND_AT_THE_DROWNED_LANDS_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found at around |cffffffff46, 50|r, at the Drowned Lands in Stormsong Valley.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在斯托颂谷地的溺亡之地找到，坐标约为|cffffffff46, 50|r。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_ANYWHERE_AT_NIGHT_FROM_30PM_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught anywhere at night, from 9:30pm to 8am.",
+	constant = "CAN_BE_CAUGHT_ANYWHERE_AT_NIGHT_FROM_30PM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught anywhere at night, from 9:30pm to 8am.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "夜晚可在任何地方钓到，时间为晚上9:30到早上8点。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_ANYWHERE_DURING_THE_DAY_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught anywhere during the day, from 8am to 9:30pm.",
+	constant = "CAN_BE_CAUGHT_ANYWHERE_DURING_THE_DAY_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught anywhere during the day, from 8am to 9:30pm.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "白天可在任何地方钓到，时间为早上8点到晚上9:30。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_THE_JADE_FOREST_DESCRIPTION = createLocalizationString({
+	readable = "Found in the Jade Forest.",
+	constant = "FOUND_IN_THE_JADE_FOREST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in the Jade Forest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在翡翠林找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_DALARAN_BROKEN_ISLES_OR_NORTHREND_DESCRIPTION = createLocalizationString({
+	readable = "Found in Dalaran (Broken Isles or Northrend).",
+	constant = "FOUND_IN_DALARAN_BROKEN_ISLES_OR_NORTHREND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Dalaran (Broken Isles or Northrend).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在达拉然找到（破碎群岛或诺森德）。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_MECHAGON_DESCRIPTION = createLocalizationString({
+	readable = "Found in Mechagon.",
+	constant = "FOUND_IN_MECHAGON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Mechagon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在麦卡贡找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_TOL_BARAD_PVP_AREA_DESCRIPTION = createLocalizationString({
+	readable = "Found in Tol Barad (PvP area).",
+	constant = "FOUND_IN_TOL_BARAD_PVP_AREA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Tol Barad (PvP area).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在托尔巴拉德找到（玩家对战区域）。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_NAZJATAR_DESCRIPTION = createLocalizationString({
+	readable = "Found in Nazjatar.",
+	constant = "FOUND_IN_NAZJATAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Nazjatar.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在纳沙塔尔找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_ZULNAZMAN_NAZMIR_THE_AREA_SURROUNDING_ULDIR_DESCRIPTION = createLocalizationString({
+	readable = "Found in Zul'Nazman, Nazmir (the area surrounding Uldir).",
+	constant = "FOUND_IN_ZULNAZMAN_NAZMIR_THE_AREA_SURROUNDING_ULDIR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Zul'Nazman, Nazmir (the area surrounding Uldir).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在纳兹米尔的祖尔纳兹曼找到（奥迪尔周边区域）。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_ON_THE_ISLE_OF_THUNDER_DESCRIPTION = createLocalizationString({
+	readable = "Found on the Isle of Thunder.",
+	constant = "FOUND_ON_THE_ISLE_OF_THUNDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found on the Isle of Thunder.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在雷神岛找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_ANYPORT_DRUSTVAR_INSIDE_THE_TORTOLLAN_INN_DESCRIPTION = createLocalizationString({
+	readable = "Found in Anyport, Drustvar, inside the Tortollan inn named 'The Drunk Tank.'",
+	constant = "FOUND_IN_ANYPORT_DRUSTVAR_INSIDE_THE_TORTOLLAN_INN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Anyport, Drustvar, inside the Tortollan inn named 'The Drunk Tank.'",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在德鲁斯瓦的安尼波特找到，位于名为“醉坦克”的始祖龟旅店内。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_ANYWHERE_BUT_REQUIRES_THE_PAINTED_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught anywhere, but requires the [Painted Green] buff from Mechagon. Head over...",
+	constant = "CAN_BE_CAUGHT_ANYWHERE_BUT_REQUIRES_THE_PAINTED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught anywhere, but requires the |cffffffff[Painted Green]|r buff from Mechagon. Head over to the painting station at |cffffffff63, 42|r and get the buff.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在任何地方钓到，但需要来自麦卡贡的|cffffffff[涂成绿色]|r增益。前往位于|cffffffff63, 42|r的涂装站获取该增益。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_IN_ALTERNATE_MECHAGON_WAIT_FOR_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught in Alternate Mechagon. Wait for Chromie to give you the quest 'The Other...",
+	constant = "CAN_BE_CAUGHT_IN_ALTERNATE_MECHAGON_WAIT_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught in Alternate Mechagon. Wait for Chromie to give you the quest 'The Other Place', or craft a Personal Time Displacer from Mechagon Tinkering.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在镜像麦卡贡钓到。等待克罗米给你“另一个地方”任务，或者通过麦卡贡科技制作一个个人时间置换器。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_AT_NEVEREST_PINNACLE_ATOP_KUN_LAI_SUMMIT_DESCRIPTION = createLocalizationString({
+	readable = "Found at Neverest Pinnacle atop Kun-Lai Summit.",
+	constant = "FOUND_AT_NEVEREST_PINNACLE_ATOP_KUN_LAI_SUMMIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found at Neverest Pinnacle atop Kun-Lai Summit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在昆莱山巅的不息峰找到。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_IN_MOUNT_HYJAL_IN_THE_LAKE_UNDER_DESCRIPTION = createLocalizationString({
+	readable = "Found in Mount Hyjal, in the lake under Nordrassil.",
+	constant = "FOUND_IN_MOUNT_HYJAL_IN_THE_LAKE_UNDER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found in Mount Hyjal, in the lake under Nordrassil.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在海加尔山，诺达希尔下方的湖中找到。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_17670_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be picked up PRIOR to learning Dragon Isles Fishing. You must not h...",
+	constant = "THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_17670_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be picked up PRIOR to learning Dragon Isles Fishing. You must not have any items in your profession equipment slot.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务只能在学会巨龙群岛钓鱼之前接取。你的专业技能装备栏中不能有任何物品。",
+		-- TODO: tw = "",
+	},
+});
+local HAS_A_CHANCE_TO_SPAWN_NEARBY_WHILE_FISHING_DESCRIPTION = createLocalizationString({
+	readable = "Has a chance to spawn nearby while fishing.",
+	constant = "HAS_A_CHANCE_TO_SPAWN_NEARBY_WHILE_FISHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Has a chance to spawn nearby while fishing.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "钓鱼时有几率在附近刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING }, {
 	n(ACHIEVEMENTS, {
 		applyclassicphase(WRATH_PHASE_ONE, ach(1516, {	-- Accomplished Angler
@@ -610,7 +1602,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 		}),
 		n(GATHERING_HEADER, {
 			o(192051, {	-- Borean Man O' War School
-				description = "Can be found on the seaside.",
+				description = CAN_BE_FOUND_ON_THE_SEASIDE_DESCRIPTION,
 				maps = { BOREAN_TUNDRA },
 				sym = gather({
 					41805,	-- Borean Man O' War
@@ -630,7 +1622,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 					{ 50.1, 69.7, DRAGONBLIGHT },	-- Path of the Titans on the Sea
 					{ 82.9, 90.3, HOWLING_FJORD },	-- Outside Baelgun's Excavation Site
 				},
-				description = "Have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",
+				description = HAVE_SHARED_SPAWN_WITH_MOONGLOW_CUTTLEFISH_SCHOOLS_BOREAN_DESCRIPTION,
 				sym = gather({
 					41800,	-- Deep Sea Monsterbelly
 					37705,	-- Crystallized Water
@@ -663,7 +1655,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				}),
 			}),
 			o(192049, {	-- Fangtooth Herring School
-				description = "Can be found in inland waters.",
+				description = CAN_BE_FOUND_IN_INLAND_WATERS_DESCRIPTION,
 				maps = { HOWLING_FJORD },
 				sym = gather({
 					41810,	-- Fangtooth Herring
@@ -678,7 +1670,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				}),
 			}),
 			o(192050, {	-- Glacial Salmon School
-				description = "Can be found in inland waters.",
+				description = CAN_BE_FOUND_IN_INLAND_WATERS_DESCRIPTION,
 				maps = { GRIZZLY_HILLS },
 				sym = gather({
 					41809,	-- Glacial Salmon
@@ -705,7 +1697,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				}),
 			}),
 			o(192052, {	-- Imperial Manta Ray School
-				description = "Schools can be found on the seaside.",
+				description = [[~L.SCHOOLS_CAN_BE_FOUND_ON_THE_SEASIDE_DESCRIPTION]],
 				maps = {
 					BOREAN_TUNDRA,
 					DRAGONBLIGHT,
@@ -730,7 +1722,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 					{ 50.1, 69.7, DRAGONBLIGHT },	-- Path of the Titans on the Sea
 					{ 82.9, 90.3, HOWLING_FJORD },	-- Outside Baelgun's Excavation Site
 				},
-				description = "Have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",
+				description = HAVE_SHARED_SPAWN_WITH_DEEP_SEA_MONSTERBELLY_SCHOOLS_DESCRIPTION,
 				sym = gather({
 					41801,	-- Moonglow Cuttlefish
 					37705,	-- Crystallized Water
@@ -810,7 +1802,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 			-- #endif
 		}),
 		container(67414, {	-- Bag of Shiny Things
-			description = "Fishing Daily Quest Reward",
+			description = [[~L.FISHING_DAILY_QUEST_REWARD_DESCRIPTION]],
 			timeline = { ADDED_4_0_1 },
 			provider = { "i", 112623 },	-- Pack of Fishing Supplies
 			groups = {
@@ -831,7 +1823,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 					{ 76.8, 41.9, DEEPHOLM },	-- Crimson Expanse
 					{ 27.2, 34.8, DEEPHOLM },	-- Needlerock Chasm
 				},
-				description = "Can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",
+				description = CAN_ALSO_SPAWN_IN_THE_CAVERN_BENEATH_UPPER_DESCRIPTION,
 				sym = gather({
 					53065,	-- Albino Cavefish
 					-- #if BEFORE 5.0.3
@@ -842,7 +1834,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				}),
 			}),
 			o(202779, {	-- Blackbelly Mudfish School
-				description = "Can be found in inland waterways.",
+				description = CAN_BE_FOUND_IN_INLAND_WATERWAYS_DESCRIPTION,
 				maps = { ULDUM },
 				sym = gather({
 					53066,	-- Blackbelly Mudfish
@@ -854,7 +1846,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				}),
 			}),
 			o(208311, {	-- Deepsea Sagefish School
-				description = "Can be found on the seaside.",
+				description = CAN_BE_FOUND_ON_THE_SEASIDE_DESCRIPTION,
 				maps = { TWILIGHT_HIGHLANDS },
 				timeline = { ADDED_4_3_0 },
 				sym = gather({
@@ -868,7 +1860,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				}),
 			}),
 			o(202780, {	-- Fathom Eel Swarm
-				description = "Can be found on the seaside.",
+				description = CAN_BE_FOUND_ON_THE_SEASIDE_DESCRIPTION,
 				maps = {
 					TOL_BARAD_PENINSULA,
 					ULDUM,
@@ -884,7 +1876,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				}),
 			}),
 			o(202777, {	-- Highland Guppy School
-				description = "Can be found in inland waterways.",
+				description = CAN_BE_FOUND_IN_INLAND_WATERWAYS_DESCRIPTION,
 				maps = { TWILIGHT_HIGHLANDS },
 				sym = gather({
 					53064,	-- Highland Guppy
@@ -945,9 +1937,9 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				timeline = { ADDED_5_3_0, REMOVED_7_0_3_LAUNCH },
 				-- Wouter NOTE: in MoP Classic, this started dropping in Phase 2 (Landfall) already
 				-- #if BEFORE 5.5.3
-				description = "This is not supposed to be in the game until Phase 4 and doesn't work yet, keep it in your bank until then.",
+				description = [[~L.THIS_IS_NOT_SUPPOSED_TO_BE_IN_THE_DESCRIPTION]],
 				-- #elseif BEFORE LEGION
-				description = "Drops from fishing pools in Pandaria.",
+				description = DROPS_FROM_FISHING_POOLS_IN_PANDARIA_DESCRIPTION,
 				-- #endif
 			})),
 		}),
@@ -1459,7 +2451,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			ach(11725, {	-- Fisherfriend of the Isles
-				description = "The Fishing Masters are on a daily rotation, so only one is up at a time. The order is:\n\n1. Sha'leth\n2. Impus\n3. Ilyssia of the Waters\n4. Keeper Raynae\n5. Akule Riverhorn\n6. Corbyn\n\nMake sure you're close enough to the Fishing Master to get the |cFFFFD700Something's Fishy|r buff, or you won't be able to fish up the items (the buff may not show up until you dismount).\n\nThe quickest way to reach Best Friend is to fish in a group.\n",
+				description = THE_FISHING_MASTERS_ARE_ON_A_DAILY_ROTATION_DESCRIPTION,
 				timeline = { ADDED_7_3_0 },
 				groups = {
 					i(152583),	-- Underlight Emerald (CI!)
@@ -1488,7 +2480,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 		}),
 		filter(MISC, {
 			i(133715, {	-- Ancient Vrykul Ring
-				description = "This item will give you a buff that will allow you to see and fish from Oodelfjisk schools.",
+				description = THIS_ITEM_WILL_GIVE_YOU_A_BUFF_THAT_DESCRIPTION,
 				maps = { STORMHEIM },
 				groups = {
 					i(133734),	-- Oodelfjisk
@@ -1496,11 +2488,11 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133724, {	-- Decayed Whale Blubber
-				description = "Using the item will place a whale blob in front of you, as the item describes. Cast your line, and shortly after a silithid wasp will fly down and hover over the whale blubber. Click on the fly to add Ravenous Fly to your inventory.",
+				description = USING_THE_ITEM_WILL_PLACE_A_WHALE_BLOB_DESCRIPTION,
 				maps = { AZSUNA, VALSHARAH, HIGHMOUNTAIN, STORMHEIM, BROKEN_SHORE, SURAMAR, BROKEN_ISLES },
 				groups = {
 					i(133795, {	-- Ravenous Fly
-						description = "You must be in |cffffffffThe Great Sea|r when you use this item to catch the respective rare fish.",
+						description = YOU_MUST_BE_IN_THE_GREAT_SEA_WHEN_DESCRIPTION,
 						groups = {
 							i(133742),	-- Ancient Black Barracuda
 							i(139669),	-- Ancient Black Barracuda [AP]
@@ -1509,7 +2501,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				}
 			}),
 			i(133720, {	-- Demonic Detritus
-				description = "This item will allow you to catch the rare fish Tainted Runescale Koi in Suramar.",
+				description = THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_DESCRIPTION,
 				maps = { SURAMAR },
 				groups = {
 					i(133739),	-- Tainted Runescale Koi
@@ -1517,7 +2509,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133708, {	-- Drowned Thistleleaf
-				description = "This item will summon a Drowned Thistleleaf, which grants the buff Blessing of the Thistleleaf, increasing your chance to fish up Thorned Flounder.",
+				description = THIS_ITEM_WILL_SUMMON_A_DROWNED_THISTLELEAF_WHICH_DESCRIPTION,
 				maps = { VALSHARAH },
 				groups = {
 					i(133729),	-- Thorned Flounder
@@ -1525,7 +2517,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133717, {	-- Enchanted Lure
-				description = "This item will allow you to catch the rare fish Magic-Eater Frog in Suramar.",
+				description = THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_F7CB6_DESCRIPTION,
 				maps = { SURAMAR },
 				groups = {
 					i(133737),	-- Magic-Eater Frog
@@ -1533,7 +2525,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133712, {	-- Frost Worm
-				description = "This item will allow you to catch the rare fish Coldriver Carp in Highmountain.",
+				description = THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_8AE31_DESCRIPTION,
 				maps = { HIGHMOUNTAIN },
 				groups = {
 					i(133732),	-- Coldriver Carp
@@ -1541,12 +2533,12 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133709, {	-- Funky Sea Snail
-				description = "When the short buff expires, this item will disappear from your inventory and a Bitestone Fishbrul will spawn. Kill it for the lure.",
+				description = WHEN_THE_SHORT_BUFF_EXPIRES_THIS_ITEM_WILL_DESCRIPTION,
 				maps = { HIGHMOUNTAIN },
 				groups = {
 					n(102347, {	-- Bitestone Fishbrul
 						i(133710, {	-- Salmon Lure
-							description = "This item will allow you to catch the rare fish Ancient Highmountain Salmon in Highmountain.",
+							description = THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_E4756_DESCRIPTION,
 							groups = {
 								i(133733),	-- Ancient Highmountain Salmon
 								i(139660),	-- Ancient Highmountain Salmon [AP]
@@ -1556,11 +2548,11 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133721, {	-- Message in a Bottle
-				description = "I hope that someone gets my...\nI hope that someone gets my...\nMESSAGE IN A BOOOOTTTLE, yeah.",
+				description = I_HOPE_THAT_SOMEONE_GETS_MY_I_HOPE_DESCRIPTION,
 				maps = { AZSUNA, VALSHARAH, HIGHMOUNTAIN, STORMHEIM, BROKEN_SHORE, SURAMAR, BROKEN_ISLES },
 				groups = {
 					i(133722, {	-- Axefish Lure
-						description = "You must be in |cffffffffThe Great Sea|r when you use this item to catch the respective rare fish.",
+						description = YOU_MUST_BE_IN_THE_GREAT_SEA_WHEN_DESCRIPTION,
 						groups = {
 							i(133740),	-- Axefish
 							i(139667),	-- Axefish [AP]
@@ -1569,11 +2561,11 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133713, {	-- Moosehorn Hook
-				description = "An important note - if you use this item with another bait active (or vice versa) the new buff WILL REPLACE the previous one. As such, it's best to wait until your bait buff expires before using this item. This does not apply to Arcane Lure, which can be used concurrently with any other bait/lure.",
+				description = AN_IMPORTANT_NOTE_IF_YOU_USE_THIS_ITEM_DESCRIPTION,
 				maps = { STORMHEIM },
 				groups = {
 					i(133714, {	-- Silverscale Minnow
-						description = "This item will allow you to catch the rare fish Thundering Stormray in Stormheim.",
+						description = THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_D7744_DESCRIPTION,
 						groups = {
 							i(133736),	-- Thundering Stormray
 							i(139663),	-- Thundering Stormray [AP]
@@ -1582,7 +2574,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133707, {	-- Nightmare Nightcrawler
-				description = "This item will allow you to catch the rare fish Terrorfin in Val'sharah.",
+				description = THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_EE969_DESCRIPTION,
 				maps = { VALSHARAH },
 				groups = {
 					i(133728),	-- Terrorfin
@@ -1590,7 +2582,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133703, {	-- Pearlescent Conch
-				description = "This item will allow you to catch the rare fish Nar'thalas Hermit in Azsuna.",
+				description = THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_00D2D_DESCRIPTION,
 				maps = { AZSUNA },
 				groups = {
 					i(133726),	-- Nar'thalas Hermit
@@ -1598,7 +2590,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133705, {	-- Rotten Fishbone
-				description = "This item will attract a Lorlathil Druid that will cast The Cat's Meow buff on you, increasing your chance to fish up Ancient Mossgill.",
+				description = THIS_ITEM_WILL_ATTRACT_A_LORLATHIL_DRUID_THAT_DESCRIPTION,
 				maps = { VALSHARAH },
 				groups = {
 					n(102349, {	-- Lorlathil Druid
@@ -1608,7 +2600,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133704, {	-- Rusty Queenfish Brooch
-				description = "This item will give you a buff that will allow you to see and fish from Ghostly Queenfish schools.",
+				description = THIS_ITEM_WILL_GIVE_YOU_A_BUFF_THAT_A1A13_DESCRIPTION,
 				maps = { AZSUNA },
 				groups = {
 					i(133727),	-- Ghostly Queenfish
@@ -1616,12 +2608,12 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133701, {	-- Skrog Toenail
-				description = "Upon expiration of the Skrog Toenail buff, a Murloc mob will appear. Kill it for the lure.",
+				description = UPON_EXPIRATION_OF_THE_SKROG_TOENAIL_BUFF_A_DESCRIPTION,
 				maps = { AZSUNA },
 				groups = {
 					n(102338, {	-- Salteye Skrog-Hunter
 						i(133702, {	-- Aromatic Murloc Slime
-							description = "This item will allow you to catch the rare fish Leyshimmer Blenny in Azsuna.",
+							description = THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_E92A6_DESCRIPTION,
 							groups = {
 								i(133725),	-- Leyshimmer Blenny
 								i(139652),	-- Leyshimmer Blenny [AP]
@@ -1631,7 +2623,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133719, {	-- Sleeping Murloc
-				description = "Using this item will awaken a Confused Seerspine Murloc, which will run around briefly and drop some Seerspine Puffers (as well as other fish) nearby. Run over the fish to pick them up.\n\nIf you use this item on top of a pillar, the murloc won't have anywhere to run and it will be easier to pick up all the fish it drops.\n",
+				description = USING_THIS_ITEM_WILL_AWAKEN_A_CONFUSED_SEERSPINE_DESCRIPTION,
 				maps = { SURAMAR },
 				groups = {
 					n(102350, {	-- Confused Seerspine Murloc
@@ -1641,7 +2633,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133716, {	-- Soggy Drakescale
-				description = "This item will allow you to catch the rare fish Graybelly Lobster in Stormheim.",
+				description = THIS_ITEM_WILL_ALLOW_YOU_TO_CATCH_THE_3A82A_DESCRIPTION,
 				maps = { STORMHEIM },
 				groups = {
 					i(133735),	-- Graybelly Lobster
@@ -1649,7 +2641,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133723, {	-- Stunned, Angry Shark
-				description = "This item will spawn a Landlocked Shark, which will drop 7-9 Seabottom Squid when killed. Note that this item only has a 1-minute duration in your bags, and it will disappear if you don't use it by then!\n\nYou must be in |cffffffffThe Great Sea|r to catch this.",
+				description = THIS_ITEM_WILL_SPAWN_A_LANDLOCKED_SHARK_WHICH_DESCRIPTION,
 				maps = { AZSUNA, VALSHARAH, HIGHMOUNTAIN, STORMHEIM, BROKEN_SHORE, SURAMAR, BROKEN_ISLES },
 				groups = {
 					n(102359, {	-- Landlocked Shark
@@ -1659,11 +2651,11 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 			}),
 			i(133711, {	-- Swollen Murloc Egg
-				description = "This item will spawn a Swamprock Tadpole that grants the Blessing of the Murlocs buff, increasing your chance to fish up Mountain Puffer.",
+				description = THIS_ITEM_WILL_SPAWN_A_SWAMPROCK_TADPOLE_THAT_DESCRIPTION,
 				maps = { HIGHMOUNTAIN },
 				groups = {
 					n(102339, {	-- Swamprock Tadpole
-						description = "Casts the Blessing of the Murlocs buff on you, increasing your chance to fish up Mountain Puffer.",
+						description = CASTS_THE_BLESSING_OF_THE_MURLOCS_BUFF_ON_DESCRIPTION,
 						groups = {
 							i(133731),	-- Mountain Puffer
 							i(139658),	-- Mountain Puffer [AP]
@@ -1682,7 +2674,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				coord = { 28.8, 48.6, LEGION_DALARAN },
 			}),
 			q(41010, {	-- Fish Frenzy
-				description = "If you can't find Nat Pagle to give you this quest, going into the bank just south of the fountain seems to force him to spawn right on you.",
+				description = IF_YOU_CANT_FIND_NAT_PAGLE_TO_GIVE_DESCRIPTION,
 				sourceQuest = 40961,	-- The Dalaran Fountain
 				qg = 102639,	-- Nat Pagle
 				maps = { LEGION_DALARAN },	-- TODO replace with coord?
@@ -1707,133 +2699,133 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				cost = {{"i", 160711, 100}},	-- 100x Aromatic Fish Oil
 			}),
 			ach(13502, {	-- Secret Fish and Where to Find Them
-				description = "First, acquire the Secret Fish Goggles from Danielle Anglers in Mechagon.\n\nWhen you use the goggles, you gain a 1-hour buff that allows you to see Secret Fish, which appear in bubbles around your character. When you see one, approach it and click on it, and you'll get a fish. That fish will be a BfA, or zone-relevant common fish, or one of the requirements for this achievement (assuming you fulfill the requirements for each fish).",
+				description = FIRST_ACQUIRE_THE_SECRET_FISH_GOGGLES_FROM_DANIELLE_DESCRIPTION,
 				provider = { "i", 167698 },	-- Secret Fish Goggles
 				timeline = { ADDED_8_2_0 },
 				groups = {
 					i(168016),	-- Hyper-Compressed Ocean (TOY!)
 					crit(44803, {	-- Ancient Mana Fin
 						itemID = 167708,	-- Ancient Mana Fin
-						description = "Found in Suramar City Harbor.",
+						description = FOUND_IN_SURAMAR_CITY_HARBOR_DESCRIPTION,
 					}),
 					crit(44804, {	-- Barbed Fjord Fin
 						itemID = 167710,	-- Barbed Fjord Fin
-						description = "Found in Howling Fjord.",
+						description = FOUND_IN_HOWLING_FJORD_DESCRIPTION,
 					}),
 					crit(44805, {	-- Camouflaged Snark
 						itemID = 167717,	-- Camouflaged Snark
-						description = "Can be caught anywhere at any time.",
+						description = CAN_BE_CAUGHT_ANYWHERE_AT_ANY_TIME_DESCRIPTION,
 					}),
 					crit(44806, {	-- Collectable Saltfin
 						itemID = 167718,	-- Collectable Saltfin
-						description = "Can be caught anywhere at any time.",
+						description = CAN_BE_CAUGHT_ANYWHERE_AT_ANY_TIME_DESCRIPTION,
 					}),
 					crit(44807, {	-- Dead Fel Bone
 						itemID = 167711,	-- Dead Fel Bone
-						description = "Found in Krokuun and the Antoran Wastes on Argus.",
+						description = FOUND_IN_KROKUUN_AND_THE_ANTORAN_WASTES_ON_DESCRIPTION,
 					}),
 					crit(44821, {	-- Deadeye Wally
 						itemID = 167727,	-- Deadeye Wally
-						description = "Can be caught anywhere, but only while you're dead.",
+						description = CAN_BE_CAUGHT_ANYWHERE_BUT_ONLY_WHILE_YOURE_DESCRIPTION,
 					}),
 					crit(44808, {	-- Deceptive Maw
 						itemID = 167729,	-- Deceptive Maw
-						description = "Can be caught anywhere at any time.",
+						description = CAN_BE_CAUGHT_ANYWHERE_AT_ANY_TIME_DESCRIPTION,
 					}),
 					crit(44809, {	-- Drowned Goldfish
 						itemID = 167709,	-- Drowned Goldfish
-						description = "Found at around |cffffffff46, 50|r, at the Drowned Lands in Stormsong Valley.",
+						description = FOUND_AT_AROUND_AT_THE_DROWNED_LANDS_IN_DESCRIPTION,
 						coord = { 46.0, 50.0, STORMSONG_VALLEY },
 					}),
 					crit(44810, {	-- Elusive Moonfish
 						itemID = 167715,	-- Elusive Moonfish
-						description = "Can be caught anywhere at night, from 9:30pm to 8am.",
+						description = CAN_BE_CAUGHT_ANYWHERE_AT_NIGHT_FROM_30PM_DESCRIPTION,
 					}),
 					crit(44811, {	-- Golden Sunsoaker
 						itemID = 167719,	-- Golden Sunsoaker
-						description = "Can be caught anywhere during the day, from 8am to 9:30pm.",
+						description = CAN_BE_CAUGHT_ANYWHERE_DURING_THE_DAY_FROM_DESCRIPTION,
 					}),
 					crit(44812, {	-- Inconspicuous Catfish
 						itemID = 167730,	-- Inconspicuous Catfish
-						description = "Can be caught anywhere at any time.",
+						description = CAN_BE_CAUGHT_ANYWHERE_AT_ANY_TIME_DESCRIPTION,
 					}),
 					crit(44813, {	-- Invisible Smelt
 						itemID = 167721,	-- Invisible Smelt
-						description = "Can be caught anywhere at any time.",
+						description = CAN_BE_CAUGHT_ANYWHERE_AT_ANY_TIME_DESCRIPTION,
 					}),
 					crit(44815, {	-- Jade Story Fish
 						itemID = 167706,	-- Jade Story Fish
-						description = "Found in the Jade Forest.",
+						description = FOUND_IN_THE_JADE_FOREST_DESCRIPTION,
 					}),
 					crit(44816, {	-- Kirin Tor Clown
 						itemID = 167707,	-- Kirin Tor Clown
-						description = "Found in Dalaran (Broken Isles or Northrend).",
+						description = FOUND_IN_DALARAN_BROKEN_ISLES_OR_NORTHREND_DESCRIPTION,
 					}),
 					crit(44817, {	-- Mechanized Mackerel
 						itemID = 167705,	-- Mechanized Mackerel
-						description = "Found in Mechagon.",
+						description = FOUND_IN_MECHAGON_DESCRIPTION,
 					}),
 					crit(44814, {	-- Prisoner Fish
 						itemID = 167722,	-- Prisoner Fish
-						description = "Found in Tol Barad (PvP area).",
+						description = FOUND_IN_TOL_BARAD_PVP_AREA_DESCRIPTION,
 					}),
 					crit(44818, {	-- Queen's Delight
 						itemID = 167728,	-- Queen's Delight
-						description = "Found in Nazjatar.",
+						description = FOUND_IN_NAZJATAR_DESCRIPTION,
 					}),
 					crit(44819, {	-- Quiet Floater
 						itemID = 167726,	-- Quiet Floater
-						description = "Can be caught anywhere, but only while you're dead.",
+						description = CAN_BE_CAUGHT_ANYWHERE_BUT_ONLY_WHILE_YOURE_DESCRIPTION,
 					}),
 					crit(44820, {	-- Rotted Blood Cod
 						itemID = 167712,	-- Rotted Blood Cod
-						description = "Found in Zul'Nazman, Nazmir (the area surrounding Uldir).",
+						description = FOUND_IN_ZULNAZMAN_NAZMIR_THE_AREA_SURROUNDING_ULDIR_DESCRIPTION,
 					}),
 					crit(44822, {	-- Thunderous Flounder
 						itemID = 167723,	-- Thunderous Flounder
-						description = "Found on the Isle of Thunder.",
+						description = FOUND_ON_THE_ISLE_OF_THUNDER_DESCRIPTION,
 					}),
 					crit(44828, {	-- Tortollan Tank Dweller
 						itemID = 167724,	-- Tortollan Tank Dweller
-						description = "Found in Anyport, Drustvar, inside the Tortollan inn named 'The Drunk Tank.'",
+						description = FOUND_IN_ANYPORT_DRUSTVAR_INSIDE_THE_TORTOLLAN_INN_DESCRIPTION,
 						coord = { 19.6, 42.8, DRUSTVAR },
 					}),
 					crit(44823, {	-- Travelling Goby
 						itemID = 167714,	-- Travelling Goby
-						description = "Can be caught anywhere at any time.",
+						description = CAN_BE_CAUGHT_ANYWHERE_AT_ANY_TIME_DESCRIPTION,
 					}),
 					crit(44824, {	-- Unseen Mimmic
 						itemID = 167716,	-- Unseen Mimmic
-						description = "Can be caught anywhere at any time.",
+						description = CAN_BE_CAUGHT_ANYWHERE_AT_ANY_TIME_DESCRIPTION,
 					}),
 					crit(44825, {	-- Spiritual Salmon
 						itemID = 167725,	-- Spiritual Salmon
-						description = "Can be caught anywhere, but only while you're dead.",
+						description = CAN_BE_CAUGHT_ANYWHERE_BUT_ONLY_WHILE_YOURE_DESCRIPTION,
 					}),
 					crit(44826, {	-- Veiled Ghost
 						itemID = 167713,	-- Veiled Ghost
-						description = "Can be caught anywhere, but only while you're dead.",
+						description = CAN_BE_CAUGHT_ANYWHERE_BUT_ONLY_WHILE_YOURE_DESCRIPTION,
 					}),
 					crit(44827, {	-- Very Tiny Whale
 						itemID = 167720,	-- Very Tiny Whale
-						description = "Can be caught anywhere at any time.",
+						description = CAN_BE_CAUGHT_ANYWHERE_AT_ANY_TIME_DESCRIPTION,
 					}),
 					crit(45754, {	-- Green Roughy
 						itemID = 169884,	-- Green Roughy
-						description = "Can be caught anywhere, but requires the |cffffffff[Painted Green]|r buff from Mechagon. Head over to the painting station at |cffffffff63, 42|r and get the buff.",
+						description = CAN_BE_CAUGHT_ANYWHERE_BUT_REQUIRES_THE_PAINTED_DESCRIPTION,
 						coord = { 63.0, 42.0, MECHAGON },
 					}),
 					crit(45755, {	-- Displaced Scrapfin
 						itemID = 169870,	-- Displaced Scrapfin
-						description = "Can be caught in Alternate Mechagon. Wait for Chromie to give you the quest 'The Other Place', or craft a Personal Time Displacer from Mechagon Tinkering.",
+						description = CAN_BE_CAUGHT_IN_ALTERNATE_MECHAGON_WAIT_FOR_DESCRIPTION,
 					}),
 					crit(45952, {	-- Thin Air Flounder
 						itemID = 169897,	-- Thin Air Flounder
-						description = "Found at Neverest Pinnacle atop Kun-Lai Summit.",
+						description = FOUND_AT_NEVEREST_PINNACLE_ATOP_KUN_LAI_SUMMIT_DESCRIPTION,
 					}),
 					crit(45953, {	-- Well Lurker
 						itemID = 169898,	-- Well Lurker
-						description = "Found in Mount Hyjal, in the lake under Nordrassil.",
+						description = FOUND_IN_MOUNT_HYJAL_IN_THE_LAKE_UNDER_DESCRIPTION,
 					}),
 				},
 			}),
@@ -1872,7 +2864,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 		}),
 		n(QUESTS, {
 			q(72252, {	-- Dragon Isles Fishing [A]
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Fishing. You must not have any items in your profession equipment slot.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_17670_DESCRIPTION,
 				sourceQuests = { 67700 },	-- To the Dragon Isles! [A]
 				provider = { "n", 191150 },	-- Danielle Anglers
 				coord = { 81.3, 31.3, THE_WAKING_SHORES },
@@ -1880,7 +2872,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				lockCriteria = { 1, "spellID", 366253 },	-- Dragon Isles Fishing
 			}),
 			q(72253, {	-- Dragon Isles Fishing [H]
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Fishing. You must not have any items in your profession equipment slot.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_17670_DESCRIPTION,
 				sourceQuests = { 65444 },	-- To the Dragon Isles! [H]
 				provider = { "n", 190524 },	-- Mora Cloudwalker <Fishing Trainer>
 				coord = { 81.0, 29.0, THE_WAKING_SHORES },
@@ -1991,7 +2983,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 		}),
 		n(TREASURES, {
 			o(540505, {	-- Patient Treasure
-				description = "Has a chance to spawn nearby while fishing.",
+				description = HAS_A_CHANCE_TO_SPAWN_NEARBY_WHILE_FISHING_DESCRIPTION,
 				maps = { MAP.MIDNIGHT.QUELTHALAS },
 			}),
 		}),

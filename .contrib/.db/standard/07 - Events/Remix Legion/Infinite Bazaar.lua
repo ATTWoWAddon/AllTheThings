@@ -1,6 +1,135 @@
 -----------------------------------------------------
 --     W O R L D   E V E N T S   M O D U L E       --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local YOU_CAN_BUY_ADDITIONAL_COPIES_OF_HOUSING_DECOR_DESCRIPTION = createLocalizationString({
+	readable = "You can buy additional copies of Housing Decor after receiving the first one from the r...",
+	constant = "YOU_CAN_BUY_ADDITIONAL_COPIES_OF_HOUSING_DECOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can buy additional copies of Housing Decor after receiving the first one from the respective Achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "从对应成就获得第一件住宅装饰后，就可以购买更多相同的住宅装饰。",
+		-- TODO: tw = "",
+	},
+});
+local NOT_AWARDED_BY_THE_ACHIEVEMENT_BUT_UNLOCKED_BY_DESCRIPTION = createLocalizationString({
+	readable = "Not awarded by the achievement but unlocked by it so you can buy the Decor from the ven...",
+	constant = "NOT_AWARDED_BY_THE_ACHIEVEMENT_BUT_UNLOCKED_BY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Not awarded by the achievement but unlocked by it so you can buy the Decor from the vendor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品并非由成就奖励，而是由成就解锁购买资格，之后便可从商人处购买该装饰。",
+		-- TODO: tw = "",
+	},
+});
+local NOT_CONSUMED_ON_USE_IF_YOU_BY_ANY_DESCRIPTION = createLocalizationString({
+	readable = "NOT CONSUMED ON USE: If you, by any chance, destroyed the one you received from the que...",
+	constant = "NOT_CONSUMED_ON_USE_IF_YOU_BY_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cFFE50D12NOT CONSUMED ON USE:|r If you, by any chance, destroyed the one you received from the quest, buy only 1.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cFFE50D12使用时不消耗：|r如果你不慎摧毁了从任务中获得的那一件，只需购买 1 件即可。",
+		-- TODO: tw = "",
+	},
+});
+local BECOMES_AVAILABLE_AFTER_PURCHASING_TAESHALACH_CONTAINS_BRONZE_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available after purchasing 'Taeshalach'. Contains 2500 Bronze.",
+	constant = "BECOMES_AVAILABLE_AFTER_PURCHASING_TAESHALACH_CONTAINS_BRONZE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available after purchasing 'Taeshalach'.\n\nContains 2500 Bronze.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买“泰沙拉克”后开放。\n\n包含 2500 青铜币。",
+		-- TODO: tw = "",
+	},
+});
+local BECOMES_AVAILABLE_AFTER_PURCHASING_SCYTHE_OF_THE_UNMAKER_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available after purchasing 'Scythe of the Unmaker'. Contains 2500 Bronze.",
+	constant = "BECOMES_AVAILABLE_AFTER_PURCHASING_SCYTHE_OF_THE_UNMAKER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available after purchasing 'Scythe of the Unmaker'.\n\nContains 2500 Bronze.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买“寂灭者之镰”后开放。\n\n包含 2500 青铜币。",
+		-- TODO: tw = "",
+	},
+});
+local BECOMES_AVAILABLE_AFTER_PURCHASING_HAMMER_OF_VIGILANCE_CONTAINS_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available after purchasing 'Hammer of Vigilance'. Contains 2500 Bronze.",
+	constant = "BECOMES_AVAILABLE_AFTER_PURCHASING_HAMMER_OF_VIGILANCE_CONTAINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available after purchasing 'Hammer of Vigilance'.\n\nContains 2500 Bronze.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买“警戒之锤”后开放。\n\n包含 2500 青铜币。",
+		-- TODO: tw = "",
+	},
+});
+local BECOMES_AVAILABLE_AFTER_PURCHASING_THE_FIRST_SATYRS_SPAULDERS_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available after purchasing 'The First Satyr's Spaulders'. Contains 2500 Bronze.",
+	constant = "BECOMES_AVAILABLE_AFTER_PURCHASING_THE_FIRST_SATYRS_SPAULDERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available after purchasing 'The First Satyr's Spaulders'.\n\nContains 2500 Bronze.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "购买“初代萨特的肩甲”后开放。\n\n包含 2500 青铜币。",
+		-- TODO: tw = "",
+	},
+});
+
 local BRONZE = 3252;
 
 root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
@@ -64,7 +193,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 				}),
 			}),
 			n(251042, {	-- Domelius <Home Improvements>
-				description = "You can buy additional copies of Housing Decor after receiving the first one from the respective Achievement.",
+				description = YOU_CAN_BUY_ADDITIONAL_COPIES_OF_HOUSING_DECOR_DESCRIPTION,
 				coord = { 45.9, 67.8, BROKEN_ISLES },
 				groups = sharedData({
 					timeline = { ADDED_11_2_7 },
@@ -95,7 +224,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 					}),
 					i(250404, {	-- Hanging Felsteel Chain (DECOR!)
 						-- #if BEFORE 12.0.0
-						description = "Not awarded by the achievement but unlocked by it so you can buy the Decor from the vendor.",
+						description = NOT_AWARDED_BY_THE_ACHIEVEMENT_BUT_UNLOCKED_BY_DESCRIPTION,
 						-- #endif
 						sourceAchievement = 42675,	-- Defending the Broken Isles III
 						cost = { { "c", BRONZE, 5000 } },
@@ -126,7 +255,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 					}),
 					i(256678, {	-- Small Legion Candle (DECOR!)
 						-- #if BEFORE 12.0.0
-						description = "Not awarded by the achievement but unlocked by it so you can buy the Decor from the vendor.",
+						description = NOT_AWARDED_BY_THE_ACHIEVEMENT_BUT_UNLOCKED_BY_DESCRIPTION,
 						-- #endif
 						sourceAchievement = 42628,	-- The Nightfallen
 						cost = { { "c", BRONZE, 2500 } },
@@ -790,7 +919,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 					cost = { { "c", BRONZE, 5 } },
 				}, {
 					i(254320, {	-- Elixir of Remembered Sight
-						description = "|cFFE50D12NOT CONSUMED ON USE:|r If you, by any chance, destroyed the one you received from the quest, buy only 1.",
+						description = NOT_CONSUMED_ON_USE_IF_YOU_BY_ANY_DESCRIPTION,
 					}),
 					i(250316, {	-- Everlasting Nosh
 						races = exclude({ EARTHEN_ALLIANCE, EARTHEN_HORDE }, ALL_RACES),
@@ -1175,19 +1304,19 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 					}),
 					filter(CONSUMABLES, {
 						i(254847, {	-- Minor Bronze Cache
-							description = "Becomes available after purchasing 'Taeshalach'.\n\nContains 2500 Bronze.",
+							description = BECOMES_AVAILABLE_AFTER_PURCHASING_TAESHALACH_CONTAINS_BRONZE_DESCRIPTION,
 							cost = { { "i", 253306, 5 } },	-- 5x Everflame of Hatred
 						}),
 						i(254848, {	-- Minor Bronze Cache
-							description = "Becomes available after purchasing 'Scythe of the Unmaker'.\n\nContains 2500 Bronze.",
+							description = BECOMES_AVAILABLE_AFTER_PURCHASING_SCYTHE_OF_THE_UNMAKER_DESCRIPTION,
 							cost = { { "i", 253304, 5 } },	-- 5x Cosmic Soulsilver
 						}),
 						i(254849, {	-- Minor Bronze Cache
-							description = "Becomes available after purchasing 'Hammer of Vigilance'.\n\nContains 2500 Bronze.",
+							description = BECOMES_AVAILABLE_AFTER_PURCHASING_HAMMER_OF_VIGILANCE_CONTAINS_DESCRIPTION,
 							cost = { { "i", 253305, 5 } },	-- 5x Felwarped Slab
 						}),
 						i(254850, {	-- Minor Bronze Cache
-							description = "Becomes available after purchasing 'The First Satyr's Spaulders'.\n\nContains 2500 Bronze.",
+							description = BECOMES_AVAILABLE_AFTER_PURCHASING_THE_FIRST_SATYRS_SPAULDERS_DESCRIPTION,
 							cost = { { "i", 242370, 5 } },	-- 5x Horns of the First Satyr
 						}),
 					}),

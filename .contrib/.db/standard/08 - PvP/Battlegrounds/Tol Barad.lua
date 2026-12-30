@@ -2,6 +2,80 @@
 --          Z O N E S        M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local TOL_BARAD_IS_A_WORLD_PVP_ZONE_VERY_DESCRIPTION = createLocalizationString({
+	readable = "Tol Barad is a world PvP zone very similar to Wintergrasp. A battle starts on even inte...",
+	constant = "TOL_BARAD_IS_A_WORLD_PVP_ZONE_VERY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Tol Barad is a world PvP zone very similar to Wintergrasp. A battle starts on even intervals of time, and the winner of the match gains access to the Baradin Hold raid, as well as a number of special daily quests that grant reputation and currency. In addition to this, both winner and loser gain access to the standard quests in the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "托尔巴拉德是一个与冬拥湖非常相似的世界玩家对战区域。战斗按固定时间间隔开始，获胜方可以进入巴拉丁监狱团队副本，并获得若干奖励声望和货币的特殊日常任务。此外，胜方和败方都能接取该区域的标准任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUESTGIVER_SHARES_ITS_SPAWN_WITH_TWO_OTHER_DESCRIPTION = createLocalizationString({
+	readable = "This questgiver shares it's spawn with two other quest givers. Win the battle of Tol Ba...",
+	constant = "THIS_QUESTGIVER_SHARES_ITS_SPAWN_WITH_TWO_OTHER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This questgiver shares it's spawn with two other quest givers. Win the battle of Tol Barad to have a chance at getting a different questgiver offering other quests in it's place.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该任务给予者与另外两名任务给予者共享刷新位置。赢得托尔巴拉德之战后，有机会刷出另一名任务给予者，提供其他任务。",
+		-- TODO: tw = "",
+	},
+});
+local IS_USED_BY_THE_ATTACKING_FACTION_TO_DESTROY_DESCRIPTION = createLocalizationString({
+	readable = "Is used by the attacking faction to destroy towers, which requires the player to have g...",
+	constant = "IS_USED_BY_THE_ATTACKING_FACTION_TO_DESTROY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Is used by the attacking faction to destroy towers, which requires the player to have got a honourable kill in the current battle. Players of the defending faction can attack deployed siege engines for credit towards the achievements 'Towers of Power' and 'Tol Barad Saboteur'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "供进攻方用于摧毁塔楼，要求玩家在当前战斗中有过一次荣誉击杀。防守方玩家可以攻击已部署的攻城器械，以计入成就“力量之塔”和“托尔巴拉德破坏者”的进度。",
+		-- TODO: tw = "",
+	},
+});
+local IS_USED_BY_THE_ATTACKING_FACTION_TO_DESTROY_98AB3_DESCRIPTION = createLocalizationString({
+	readable = "Is used by the attacking faction to destroy towers, which requires the player to have g...",
+	constant = "IS_USED_BY_THE_ATTACKING_FACTION_TO_DESTROY_98AB3_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Is used by the attacking faction to destroy towers, which requires the player to have got a honourable kill in the current battle. Abandoned siege engines can be attacked by high-level players of the defending faction for credit towards the achievement 'Towers of Power'. 'Tol Barad Saboteur' however requires defeating deployed siege engines.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "供进攻方用于摧毁塔楼，要求玩家在当前战斗中有过一次荣誉击杀。防守方的高等级玩家可以攻击被遗弃的攻城器械，以计入成就“力量之塔”的进度。但“托尔巴拉德破坏者”需要击败已部署的攻城器械。",
+		-- TODO: tw = "",
+	},
+});
+
 local function TolBaradDailyQuest(questID, t)
 	local quest = q(questID, t);
 	if not quest.isWeekly then quest.isDaily = true; end
@@ -20,7 +94,7 @@ local function TolBaradDailyQuest(questID, t)
 end
 
 battleground(TOL_BARAD, {
-	description = "Tol Barad is a world PvP zone very similar to Wintergrasp. A battle starts on even intervals of time, and the winner of the match gains access to the Baradin Hold raid, as well as a number of special daily quests that grant reputation and currency. In addition to this, both winner and loser gain access to the standard quests in the zone.",
+	description = TOL_BARAD_IS_A_WORLD_PVP_ZONE_VERY_DESCRIPTION,
 	timeline = { ADDED_4_0_3_LAUNCH },
 	icon = 236396,
 	-- #if ANYCLASSIC
@@ -160,7 +234,7 @@ battleground(TOL_BARAD, {
 			coord = { 51.45, 49.65, TOL_BARAD },
 			-- Danny Donkey: Because classic does not show descriptions on questgivers.
 			-- #if ANYCLASSIC
-			description = "This questgiver shares it's spawn with two other quest givers. Win the battle of Tol Barad to have a chance at getting a different questgiver offering other quests in it's place.",
+			description = THIS_QUESTGIVER_SHARES_ITS_SPAWN_WITH_TWO_OTHER_DESCRIPTION,
 			-- #endif
 		}, {
 			TolBaradDailyQuest(28117, {	-- Clearing the Depths [A]
@@ -422,7 +496,7 @@ battleground(TOL_BARAD, {
 		})),
 		-- #if NOT ANYCLASSIC
 		n(QUESTS, sharedData({	-- Rotating questgivers in Tol Barad
-			description = "This questgiver shares it's spawn with two other quest givers. Win the battle of Tol Barad to have a chance at getting a different questgiver offering other quests in it's place.",
+			description = THIS_QUESTGIVER_SHARES_ITS_SPAWN_WITH_TWO_OTHER_DESCRIPTION,
 		}, {
 			n(48039),	-- Commander Stevens
 			n(48061),	-- 2nd Lieutenant Wansworth
@@ -435,9 +509,9 @@ battleground(TOL_BARAD, {
 		-- Helpful event descriptions
 		n(45344, {	-- Abandoned Siege Engine
 			-- #if BEFORE 8.0.3
-			description = "Is used by the attacking faction to destroy towers, which requires the player to have got a honourable kill in the current battle. Players of the defending faction can attack deployed siege engines for credit towards the achievements 'Towers of Power' and 'Tol Barad Saboteur'.",
+			description = IS_USED_BY_THE_ATTACKING_FACTION_TO_DESTROY_DESCRIPTION,
 			-- #else
-			description = "Is used by the attacking faction to destroy towers, which requires the player to have got a honourable kill in the current battle. Abandoned siege engines can be attacked by high-level players of the defending faction for credit towards the achievement 'Towers of Power'. 'Tol Barad Saboteur' however requires defeating deployed siege engines.",
+			description = IS_USED_BY_THE_ATTACKING_FACTION_TO_DESTROY_98AB3_DESCRIPTION,
 			-- #endif
 		}),
 	},

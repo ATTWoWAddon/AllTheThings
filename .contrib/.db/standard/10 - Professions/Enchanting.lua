@@ -1,6 +1,153 @@
 -----------------------------------------------------
 --       P R O F E S S I O N S   M O D U L E       --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local THIS_QUEST_CHAIN_REQUIRES_IN_KUL_TIRAN_ENCHANTING_DESCRIPTION = createLocalizationString({
+	readable = "This quest chain requires 150 in Kul Tiran Enchanting.",
+	constant = "THIS_QUEST_CHAIN_REQUIRES_IN_KUL_TIRAN_ENCHANTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest chain requires 150 in Kul Tiran Enchanting.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务线需要库尔提拉斯附魔150点。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CHAIN_REQUIRES_IN_ZANDALARI_ENCHANTING_DESCRIPTION = createLocalizationString({
+	readable = "This quest chain requires 150 in Zandalari Enchanting.",
+	constant = "THIS_QUEST_CHAIN_REQUIRES_IN_ZANDALARI_ENCHANTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest chain requires 150 in Zandalari Enchanting.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务线需要赞达拉附魔150点。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_C76D1_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be picked up PRIOR to learning Dragon Isles Enchanting.",
+	constant = "THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_C76D1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be picked up PRIOR to learning Dragon Isles Enchanting.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务只能在学会巨龙群岛附魔之前接取。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_THE_DISENCHANTED_BROOM_THEN_FOLLOW_IT_DESCRIPTION = createLocalizationString({
+	readable = "Interact with the Disenchanted Broom, then follow it to the location of the treasure.",
+	constant = "INTERACT_WITH_THE_DISENCHANTED_BROOM_THEN_FOLLOW_IT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with the Disenchanted Broom, then follow it to the location of the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与解魔扫帚互动，然后跟随它前往宝藏所在位置。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_MOB_WITH_PRIMALIST_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any mob with Primalist in the name. Coordinates link to the spot(s) we found...",
+	constant = "DROPS_FROM_ANY_MOB_WITH_PRIMALIST_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any mob with Primalist in the name.\nCoordinates link to the spot(s) we found best.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落自任意名称中带有“原始主义者”的怪物。\n坐标链接指向我们发现的最佳地点。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_ARCANE_ELEMENTAL_COORDINATES_LINK_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any Arcane Elemental. Coordinates link to the spot(s) we found best.",
+	constant = "DROPS_FROM_ANY_ARCANE_ELEMENTAL_COORDINATES_LINK_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any Arcane Elemental.\nCoordinates link to the spot(s) we found best.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "掉落自任意奥术元素生物。\n坐标链接指向我们发现的最佳地点。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded when disenchanting items.",
+	constant = "REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded when disenchanting items.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "附魔分解物品时给予。",
+		-- TODO: tw = "",
+	},
+});
+local TALK_TO_YOUR_GARRISON_FOLLOWER_TO_LEARN_THESE_DESCRIPTION = createLocalizationString({
+	readable = "Talk to your Garrison Follower to learn these. If they do not immediately cache, try re...",
+	constant = "TALK_TO_YOUR_GARRISON_FOLLOWER_TO_LEARN_THESE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Talk to your Garrison Follower to learn these. If they do not immediately cache, try relogging and then talking to them again.\n\n - Crieve",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与你的要塞追随者交谈以学习这些。如果没有立即缓存，请尝试重新登录后再与他们交谈。\n\n - 克里夫",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANTING }, {
 	n(ACHIEVEMENTS, timelineSelf({ timeline = { ADDED_10_1_7 } }, {
 		ach(18766),	-- Disenchantment I
@@ -78,7 +225,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 	})),
 	expansion(EXPANSION.WOD, {
 		q(36308, {	-- Enchanted Highmaul Bracer (A)
-			description = "This item can drop from any Draenor mob.",
+			description = [[~L.THIS_ITEM_CAN_DROP_FROM_ANY_DRAENOR_MOB_DESCRIPTION]],
 			altQuests = { 36255 },	-- Enchanted Highmaul Bracer (H)
 			qs = 115281,	-- Enchanted Highmaul Bracer (QS!)
 			maps = {
@@ -92,7 +239,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 			races = ALLIANCE_ONLY,
 		}),
 		q(36255, {	-- Enchanted Highmaul Bracer (H)
-			description = "This item can drop from any Draenor mob.",
+			description = [[~L.THIS_ITEM_CAN_DROP_FROM_ANY_DRAENOR_MOB_DESCRIPTION]],
 			altQuests = { 36308 },	-- Enchanted Highmaul Bracer (A)
 			qs = 115008,	-- Enchanted Highmaul Bracer (QS!)
 			maps = {
@@ -372,14 +519,14 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 			}),
 			------ Tools of Trade Questline ------
 			q(54005, {	-- What the Drust Knew [A]
-				description = "This quest chain requires 150 in Kul Tiran Enchanting.",
+				description = THIS_QUEST_CHAIN_REQUIRES_IN_KUL_TIRAN_ENCHANTING_DESCRIPTION,
 				provider = { "n", 136041 },	-- Emily Fairweather
 				coord = { 74.2, 11.3, BORALUS },
 				timeline = { ADDED_8_1_5 },
 				races = ALLIANCE_ONLY,
 			}),
 			q(54161, {	-- What the Drust Knew [H]
-				description = "This quest chain requires 150 in Zandalari Enchanting.",
+				description = THIS_QUEST_CHAIN_REQUIRES_IN_ZANDALARI_ENCHANTING_DESCRIPTION,
 				provider = { "n", 122702 },	-- Enchantress Quinni
 				coord = { 47.1, 35.7, DAZARALOR },
 				timeline = { ADDED_8_1_5 },
@@ -522,7 +669,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 		})),
 		n(QUESTS, {
 			q(70360, {	-- Dragon Isles Enchanting
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Enchanting.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_C76D1_DESCRIPTION,
 				provider = { "n", 192055 },	-- Veeno <Enchanting Trainer>
 				coord = { 75.8, 33.2, THE_WAKING_SHORES },
 				lockCriteria = { 1, "spellID", 366255 },	-- Dragon Isles Enchanting
@@ -671,7 +818,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 			}),
 		})),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = { { "c", PROFESSION_KNOWLEDGE.DF.ENCHANTING, 1 } } }, {
 				r(389547),	-- Burning Devotion
 				r(391302),	-- Crystalline Shatter
@@ -698,7 +845,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 		}),
 		n(TREASURES, {
 			o(380558, {	-- Enchanted Debris
-				description = "Interact with the Disenchanted Broom, then follow it to the location of the treasure.",
+				description = INTERACT_WITH_THE_DISENCHANTED_BROOM_THEN_FOLLOW_IT_DESCRIPTION,
 				questID = 70272,
 				coord = { 59.9, 57.0, THE_WAKING_SHORES },
 				groups = {
@@ -813,7 +960,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 			i(198610),	-- Enchanter's Script
 			q(74110, {	-- DF Inscription Order: Enchanting
 				name = "DF Inscription Order: Enchanting",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 194702 },	-- Draconic Treatise on Enchanting
 			}),
 			q(66377, {	-- DF Weekly Enchanting Knowledgepoint #1
@@ -826,14 +973,14 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 			}),
 			q(70515, {	-- DF Weekly Enchanting Knowledgepoint #3
 				name = "DF Enchanting Drop #1: Primalist",
-				description = "Drops from any mob with Primalist in the name.\nCoordinates link to the spot(s) we found best.",
+				description = DROPS_FROM_ANY_MOB_WITH_PRIMALIST_IN_THE_DESCRIPTION,
 				provider = { "i", 198968 },	-- Primalist Charm
 				coord = { 53.4, 56.2, THALDRASZUS },
 				crs = { 194656 },	-- Primalist Surgecrusher
 			}),
 			q(70514, {	-- DF Weekly Enchanting Knowledgepoint #4
 				name = "DF Enchanting Drop #2: Arcane Elemental",
-				description = "Drops from any Arcane Elemental.\nCoordinates link to the spot(s) we found best.",
+				description = DROPS_FROM_ANY_ARCANE_ELEMENTAL_COORDINATES_LINK_TO_DESCRIPTION,
 				provider = { "i", 198967 },	-- Primordial Aether
 				coord = { 40.6, 60.8, THE_AZURE_SPAN },
 				crs = { 181536 },	-- Destabilized Elemental
@@ -885,7 +1032,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 			q(84085),	-- The Power of Potential
 		})),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = { { "c", PROFESSION_KNOWLEDGE.TWW.ENCHANTING, 1 } } }, {
 				r(445378),	-- Algari Ingenuity
 				r(445403),	-- Authority of Fiery Resolve
@@ -990,7 +1137,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 			i(227667),	-- Algari Enchanter's Folio
 			q(83727, {	-- TWW Inscription Order: Enchanting
 				name = "TWW Inscription Order: Enchanting",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 222550 },	-- Algari Treatise on Enchanting
 			}),
 			q(83258, {	-- TWW Weekly Enchanting Knowledgepoint #1
@@ -1003,32 +1150,32 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 			}),
 			q(84290, {	-- TWW Weekly Enchanting Knowledgepoint #3
 				name = "TWW Weekly Enchanting Disenchant #1",
-				description = "Rewarded when disenchanting items.",
+				description = REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION,
 				provider =  { "i", 227659 },	-- Fleeting Arcane Manifestation
 			}),
 			q(84291, {	-- TWW Weekly Enchanting Knowledgepoint #4
 				name = "TWW Weekly Enchanting Disenchant #2",
-				description = "Rewarded when disenchanting items.",
+				description = REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION,
 				provider =  { "i", 227659 },	-- Fleeting Arcane Manifestation
 			}),
 			q(84292, {	-- TWW Weekly Enchanting Knowledgepoint #5
 				name = "TWW Weekly Enchanting Disenchant #3",
-				description = "Rewarded when disenchanting items.",
+				description = REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION,
 				provider =  { "i", 227659 },	-- Fleeting Arcane Manifestation
 			}),
 			q(84293, {	-- TWW Weekly Enchanting Knowledgepoint #6
 				name = "TWW Weekly Enchanting Disenchant #4",
-				description = "Rewarded when disenchanting items.",
+				description = REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION,
 				provider =  { "i", 227659 },	-- Fleeting Arcane Manifestation
 			}),
 			q(84294, {	-- TWW Weekly Enchanting Knowledgepoint #7
 				name = "TWW Weekly Enchanting Disenchant #5",
-				description = "Rewarded when disenchanting items.",
+				description = REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION,
 				provider =  { "i", 227659 },	-- Fleeting Arcane Manifestation
 			}),
 			q(84295, {	-- TWW Weekly Enchanting Knowledgepoint #8
 				name = "TWW Weekly Enchanting Disenchant #6",
-				description = "Rewarded when disenchanting items.",
+				description = REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION,
 				provider =  { "i", 227661 },	-- Gleaming Telluric Crystal
 			}),
 		})),
@@ -1094,7 +1241,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 			q(93698),	-- Splintered Radiance
 		})),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = { { "c", PROFESSION_KNOWLEDGE.MID.ENCHANTING, 1 } } }, {
 				r(1236057),	-- Enchant Boots - Lynx's Dexterity
 				r(1236069),	-- Enchant Chest - Mark of the Worldsoul
@@ -1178,7 +1325,7 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 			i(263464),	-- Thalassian Enchanter's Folio
 			q(95129, {	-- MID Inscription Order: Enchanting
 				name = "MID Inscription Order: Enchanting",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 245759 },	-- Thalassian Treatise on Enchanting
 			}),
 			q(93533, {	-- MID Weekly Enchanting Knowledgepoint #1
@@ -1191,32 +1338,32 @@ root(ROOTS.Professions, prof(ENCHANTING, bubbleDownSelf({ requireSkill = ENCHANT
 			}),
 			q(95048, {	-- MID Weekly Enchanting Knowledgepoint #3
 				name = "MID Weekly Enchanting Disenchant #1",
-				description = "Rewarded when disenchanting items.",
+				description = REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION,
 				provider =  { "i", 267654 },	-- Swirling Arcane Essence
 			}),
 			q(95049, {	-- MID Weekly Enchanting Knowledgepoint #4
 				name = "MID Weekly Enchanting Disenchant #2",
-				description = "Rewarded when disenchanting items.",
+				description = REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION,
 				provider =  { "i", 267654 },	-- Swirling Arcane Essence
 			}),
 			q(95050, {	-- MID Weekly Enchanting Knowledgepoint #5
 				name = "MID Weekly Enchanting Disenchant #3",
-				description = "Rewarded when disenchanting items.",
+				description = REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION,
 				provider =  { "i", 267654 },	-- Swirling Arcane Essence
 			}),
 			q(95051, {	-- MID Weekly Enchanting Knowledgepoint #6
 				name = "MID Weekly Enchanting Disenchant #4",
-				description = "Rewarded when disenchanting items.",
+				description = REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION,
 				provider =  { "i", 267654 },	-- Swirling Arcane Essence
 			}),
 			q(95052, {	-- MID Weekly Enchanting Knowledgepoint #7
 				name = "MID Weekly Enchanting Disenchant #5",
-				description = "Rewarded when disenchanting items.",
+				description = REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION,
 				provider =  { "i", 267654 },	-- Swirling Arcane Essence
 			}),
 			q(95053, {	-- MID Weekly Enchanting Knowledgepoint #8
 				name = "MID Weekly Enchanting Disenchant #6",
-				description = "Rewarded when disenchanting items.",
+				description = REWARDED_WHEN_DISENCHANTING_ITEMS_DESCRIPTION,
 				provider =  { "i", 267655 },	-- Brimming Mana Shard
 			}),
 		})),
@@ -1244,7 +1391,7 @@ profession(ENCHANTING, {
 			r(158889),	-- Gift of Versatility
 		}),
 		cat(653, {	-- Illusions
-			description = "Talk to your Garrison Follower to learn these. If they do not immediately cache, try relogging and then talking to them again.\n\n - Crieve",
+			description = TALK_TO_YOUR_GARRISON_FOLLOWER_TO_LEARN_THESE_DESCRIPTION,
 			groups = {
 				r(217655),	-- Tome of Illusions: Draenor
 			},

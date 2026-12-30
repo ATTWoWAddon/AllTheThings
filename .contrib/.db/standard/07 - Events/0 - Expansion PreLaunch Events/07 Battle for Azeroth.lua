@@ -2,6 +2,44 @@
 --     W O R L D   E V E N T S   M O D U L E       --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_DO_NOT_HAVE_TO_SAVE_ALL_PEOPLE_DESCRIPTION = createLocalizationString({
+	readable = "You do not have to save all 982 people. Once timer runs out this quest is removed and n...",
+	constant = "YOU_DO_NOT_HAVE_TO_SAVE_ALL_PEOPLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You do not have to save all 982 people. Once timer runs out this quest is removed and next one is auto-accepted.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你不必救下全部 982 个人。计时结束后，此任务会被移除，并自动接取下一个任务。",
+		-- TODO: tw = "",
+	},
+});
+local UPON_EITHER_FAILING_OR_COMPLETING_A_FLICKER_OF_DESCRIPTION = createLocalizationString({
+	readable = "Upon either failing or completing \"A Flicker of Hope\" this quest is auto-accepted",
+	constant = "UPON_EITHER_FAILING_OR_COMPLETING_A_FLICKER_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Upon either failing or completing \"A Flicker of Hope\" this quest is auto-accepted",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "无论“希望的微光”是失败还是完成，此任务都会被自动接取。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 	expansionHeader(EXPANSION.BFA, { ADDED_8_0_1, REMOVED_8_0_1_LAUNCH }, {
 		n(QUESTS, {
@@ -149,7 +187,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 					races = ALLIANCE_ONLY,
 				}),
 				q(53095, {	-- A Flicker of Hope
-					description = "You do not have to save all 982 people. Once timer runs out this quest is removed and next one is auto-accepted.",
+					description = YOU_DO_NOT_HAVE_TO_SAVE_ALL_PEOPLE_DESCRIPTION,
 					sourceQuest = 52977,	-- The Guidance of Our Shan'do
 					qg = 142978,	-- Mia Greymane <Queen of Gilneas>
 					races = ALLIANCE_ONLY,
@@ -158,7 +196,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 					},
 				}),
 				q(53310, {	-- From the Ashes… [Note: Final Quest for Part 2]
-					description = "Upon either failing or completing \"A Flicker of Hope\" this quest is auto-accepted",
+					description = UPON_EITHER_FAILING_OR_COMPLETING_A_FLICKER_OF_DESCRIPTION,
 					sourceQuest = 53095,	-- A Flicker of Hope
 					races = ALLIANCE_ONLY,
 					groups = {

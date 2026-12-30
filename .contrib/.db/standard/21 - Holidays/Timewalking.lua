@@ -1,3 +1,329 @@
+-- Descriptions used by this file.
+local EACH_WEEK_FINISH_DUNGEONS_WITH_DISTILLED_KNOWLEDGE_OF_DESCRIPTION = createLocalizationString({
+	readable = "Each week finish 4 dungeons with Distilled Knowledge of Timeways buff active, upon reac...",
+	constant = "EACH_WEEK_FINISH_DUNGEONS_WITH_DISTILLED_KNOWLEDGE_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Each week finish 4 dungeons with Distilled Knowledge of Timeways buff active, upon reaching 4 stacks the buff changes into Mastery of Timeways, completing that week's criteria.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每周在'浓缩的时光之道知识'增益激活时完成4次地下城，达到4层后该增益会变为'时光之道精通'，从而完成当周的条件。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_FROM_THE_WEEKLY_TIMEWALKING_QUEST_FOR_CHARACTERS_DESCRIPTION = createLocalizationString({
+	readable = "Available from the weekly Timewalking quest for characters below max level.",
+	constant = "AVAILABLE_FROM_THE_WEEKLY_TIMEWALKING_QUEST_FOR_CHARACTERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available from the weekly Timewalking quest for characters below max level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "低于满级的角色可从每周的时空漫游任务中获得。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from the last boss of any 'The Burning Crusade Timewalking' dungeon if you are...",
+	constant = "CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from the last boss of any 'The Burning Crusade Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你加入了法夜盟约，则可由任意“燃烧的远征时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_THE_LAST_BOSS_OF_ANY_THE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from the last boss of any 'The Burning Crusade Timewalking' dungeon.",
+	constant = "DROPS_FROM_THE_LAST_BOSS_OF_ANY_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from the last boss of any 'The Burning Crusade Timewalking' dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由任意“燃烧的远征时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BAG_CONTAINS_AN_ITEM_FROM_BLACK_TEMPLE_DESCRIPTION = createLocalizationString({
+	readable = "This bag contains an item from Black Temple or an item from the WoW's 15th Birthday Eve...",
+	constant = "THIS_BAG_CONTAINS_AN_ITEM_FROM_BLACK_TEMPLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This bag contains an item from Black Temple or an item from the WoW's 15th Birthday Event Bosses Archimonde, Kael'Thas or Lady Vashj.\nThe droprate for the mounts seems rather high (5-10%).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个袋子包含一件来自黑暗神殿的物品，或一件来自魔兽世界15周年庆典活动首领阿克蒙德、凯尔萨斯或瓦丝琪女士的物品。\n坐骑的掉落率似乎相当高（5-10%）。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_ONE_OF_TWO_KEYS_UNLOCKED_VIA_A_4AC00_DESCRIPTION = createLocalizationString({
+	readable = "Requires one of two keys unlocked via a quest chain in Blades Edge or a conjured one ra...",
+	constant = "REQUIRES_ONE_OF_TWO_KEYS_UNLOCKED_VIA_A_4AC00_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires one of two keys unlocked via a quest chain in Blades Edge or a conjured one rarely dropped from Mana Tombs bosses to open.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要两把钥匙之一才能打开：一把通过刀锋山的任务线解锁，另一把为法力陵墓首领稀有掉落的召唤钥匙。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_THE_LAST_BOSS_OF_ANY_WRATH_DESCRIPTION = createLocalizationString({
+	readable = "Drops from the last boss of any 'Wrath of the Lich King Timewalking' dungeon.",
+	constant = "DROPS_FROM_THE_LAST_BOSS_OF_ANY_WRATH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from the last boss of any 'Wrath of the Lich King Timewalking' dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由任意“巫妖王之怒时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_9BBF0_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from the last boss of any 'Wrath of the Lich King Timewalking' dungeon if you...",
+	constant = "CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_9BBF0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from the last boss of any 'Wrath of the Lich King Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你加入了法夜盟约，则可由任意“巫妖王之怒时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BAG_CONTAINS_AN_ITEM_FROM_ULDUAR_OR_DESCRIPTION = createLocalizationString({
+	readable = "This bag contains an item from Ulduar or an item from the WoW's 15th Birthday Event Bos...",
+	constant = "THIS_BAG_CONTAINS_AN_ITEM_FROM_ULDUAR_OR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This bag contains an item from Ulduar or an item from the WoW's 15th Birthday Event Bosses Anub, Lich King or Heigan.\nThe droprate for the mounts seems rather high (5-10%).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个袋子包含一件来自奥杜尔的物品，或一件来自魔兽世界15周年庆典活动首领阿努巴拉克、巫妖王或希尔盖的物品。\n坐骑的掉落率似乎相当高（5-10%）。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_72E06_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from the last boss of any 'Cataclysm Timewalking' dungeon if you are aligned w...",
+	constant = "CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_72E06_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from the last boss of any 'Cataclysm Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你加入了法夜盟约，则可由任意“大灾变时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_THE_LAST_BOSS_OF_ANY_CATACLYSM_DESCRIPTION = createLocalizationString({
+	readable = "Drops from the last boss of any 'Cataclysm Timewalking' dungeon.",
+	constant = "DROPS_FROM_THE_LAST_BOSS_OF_ANY_CATACLYSM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from the last boss of any 'Cataclysm Timewalking' dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由任意“大灾变时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_BAG_CONTAINS_AN_ITEM_FROM_FIRELANDS_OR_DESCRIPTION = createLocalizationString({
+	readable = "This bag contains an item from Firelands or an item from the WoW's 15th Birthday Event...",
+	constant = "THIS_BAG_CONTAINS_AN_ITEM_FROM_FIRELANDS_OR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This bag contains an item from Firelands or an item from the WoW's 15th Birthday Event Bosses Cho'gall or Nefarian.\nThe droprate for the mounts seems rather high (5-10%).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个袋子包含一件来自火焰之地的物品，或一件来自魔兽世界15周年庆典活动首领丘加利或奈法利安的物品。\n坐骑的掉落率似乎相当高（5-10%）。",
+		-- TODO: tw = "",
+	},
+});
+local GUARANTEED_DROP_DESCRIPTION = createLocalizationString({
+	readable = "Guaranteed drop.",
+	constant = "GUARANTEED_DROP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Guaranteed drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必定掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_F5B4B_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from the last boss of any 'Mists of Pandaria Timewalking' dungeon if you are a...",
+	constant = "CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_F5B4B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from the last boss of any 'Mists of Pandaria Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你加入了法夜盟约，则可由任意“熊猫人之谜时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_ANY_WARLORDS_OF_DRAENOR_TIMEWALKING_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing any 'Warlords of Draenor Timewalking' dungeon. Available once p...",
+	constant = "REWARDED_FOR_COMPLETING_ANY_WARLORDS_OF_DRAENOR_TIMEWALKING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing any 'Warlords of Draenor Timewalking' dungeon.\nAvailable once per day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成任意“德拉诺之王时光漫游”地下城后获得奖励。\n每天可获得一次。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_BD872_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from the last boss of any 'Warlords of Draenor Timewalking' dungeon if you are...",
+	constant = "CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_BD872_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from the last boss of any 'Warlords of Draenor Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你加入了法夜盟约，则可由任意“德拉诺之王时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_COMPLETING_ANY_LEGION_TIMEWALKING_DUNGEON_AVAILABLE_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for completing any 'Legion Timewalking' dungeon. Available once per day.",
+	constant = "REWARDED_FOR_COMPLETING_ANY_LEGION_TIMEWALKING_DUNGEON_AVAILABLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for completing any 'Legion Timewalking' dungeon.\nAvailable once per day.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成任意“军团再临时光漫游”地下城后获得奖励。\n每天可获得一次。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_E1BCA_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from the last boss of any 'Legion Timewalking' dungeon if you are aligned with...",
+	constant = "CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_E1BCA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from the last boss of any 'Legion Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你加入了法夜盟约，则可由任意“军团再临时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 --------------------------------------------
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
@@ -91,32 +417,32 @@ root(ROOTS.Holidays, applyevent(EVENTS.TIMEWALKING, n(TIMEWALKING_HEADER, {
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(19079, {	-- Master of the Turbulent Timeways (automated!)
-				description = "Each week finish 4 dungeons with Distilled Knowledge of Timeways buff active, upon reaching 4 stacks the buff changes into Mastery of Timeways, completing that week's criteria.",
+				description = EACH_WEEK_FINISH_DUNGEONS_WITH_DISTILLED_KNOWLEDGE_OF_DESCRIPTION,
 				timeline = { ADDED_10_1_7, REMOVED_10_2_0 },
 				groups = { i(205208) },	-- Sandy Shalewing (MOUNT!)
 			}),
 			ach(41056, {	-- Master of the Turbulent Timeways II (automated!)
-				description = "Each week finish 4 dungeons with Distilled Knowledge of Timeways buff active, upon reaching 4 stacks the buff changes into Mastery of Timeways, completing that week's criteria.",
+				description = EACH_WEEK_FINISH_DUNGEONS_WITH_DISTILLED_KNOWLEDGE_OF_DESCRIPTION,
 				timeline = { ADDED_11_0_7, REMOVED_11_1_0 },
 				groups = { i(232624) },	-- Timely Buzzbee (MOUNT!)
 			}),
 			ach(41779, {	-- Master of the Turbulent Timeways III (automated!)
-				description = "Each week finish 4 dungeons with Distilled Knowledge of Timeways buff active, upon reaching 4 stacks the buff changes into Mastery of Timeways, completing that week's criteria.",
+				description = EACH_WEEK_FINISH_DUNGEONS_WITH_DISTILLED_KNOWLEDGE_OF_DESCRIPTION,
 				timeline = { ADDED_11_1_7, REMOVED_11_2_0 },
 				groups = { i(238739) },	-- Chrono Corsair (MOUNT!)
 			}),
 			ach(61394, {	-- Master of the Turbulent Timeways IV (automated!)
-				description = "Each week finish 4 dungeons with Distilled Knowledge of Timeways buff active, upon reaching 4 stacks the buff changes into Mastery of Timeways, completing that week's criteria.",
+				description = EACH_WEEK_FINISH_DUNGEONS_WITH_DISTILLED_KNOWLEDGE_OF_DESCRIPTION,
 				timeline = { ADDED_11_2_7, REMOVED_12_0_1_LAUNCH },
 				groups = { i(254694) },	-- Ta'readon's Mount Voucher
 			}),
 			ach(61463, {	-- Master of the Turbulent Timeways V (automated!)
-				description = "Each week finish 4 dungeons with Distilled Knowledge of Timeways buff active, upon reaching 4 stacks the buff changes into Mastery of Timeways, completing that week's criteria.",
+				description = EACH_WEEK_FINISH_DUNGEONS_WITH_DISTILLED_KNOWLEDGE_OF_DESCRIPTION,
 				timeline = { ADDED_12_0_7, REMOVED_12_1_0 },
 				groups = { i(258884) },	-- Spawn of Vyranoth (MOUNT!)
 			}),
 			ach(64207, {	-- Master of the Turbulent Timeways VI (automated!)
-				description = "Each week finish 4 dungeons with Distilled Knowledge of Timeways buff active, upon reaching 4 stacks the buff changes into Mastery of Timeways, completing that week's criteria.",
+				description = EACH_WEEK_FINISH_DUNGEONS_WITH_DISTILLED_KNOWLEDGE_OF_DESCRIPTION,
 				timeline = { ADDED_12_1_7, REMOVED_12_2_0 },
 				groups = { i(287513) },	-- Markeet of the Infinite (MOUNT!)
 			}),
@@ -280,7 +606,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.TIMEWALKING, n(TIMEWALKING_HEADER, {
 		n(REWARDS, {
 			TimelyGoodieBag({	-- Timely Goodie Bag
 				-- TODO: probably nice to organize by armor/type & weapon since the drops are likely loot-spec-based
-				description = "Available from the weekly Timewalking quest for characters below max level.",
+				description = AVAILABLE_FROM_THE_WEEKLY_TIMEWALKING_QUEST_FOR_CHARACTERS_DESCRIPTION,
 				groups = {
 					i(226046),	-- Timely Tourist's Band
 					i(226064),	-- Timely Tourist's Beacon Staff
@@ -966,10 +1292,10 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 		n(GROUP_FINDER, {
 			i(187902, {	-- Sporebat Soul (SS!)
 				timeline = { ADDED_9_1_5 },
-				description = "Can drop from the last boss of any 'The Burning Crusade Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
+				description = CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_DESCRIPTION,
 			}),
 			i(129747, {	-- Swirling Timewarped Vial
-				description = "Drops from the last boss of any 'The Burning Crusade Timewalking' dungeon.",
+				description = DROPS_FROM_THE_LAST_BOSS_OF_ANY_THE_DESCRIPTION,
 			}),
 		}),
 		n(QUESTS, {
@@ -989,7 +1315,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 				isWeekly = true,
 				groups = {
 					i(208091, sharedDataSelf({ timeline = { ADDED_10_1_5 } }, {	-- Cache of Timewarped Treasures (BC)
-						description = "This bag contains an item from Black Temple or an item from the WoW's 15th Birthday Event Bosses Archimonde, Kael'Thas or Lady Vashj.\nThe droprate for the mounts seems rather high (5-10%).",
+						description = THIS_BAG_CONTAINS_AN_ITEM_FROM_BLACK_TEMPLE_DESCRIPTION,
 						sym = {{"select","itemID",
 							97554,	-- Dripping Strider Egg
 							122112,	-- Hyjal Wisp
@@ -1533,11 +1859,10 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 				},
 			}),
 			e(536, {	-- Yor
-				description =
 					-- #if AFTER 11.0.5
-					"Requires one of two keys unlocked via a quest chain in Blades Edge or a conjured one rarely dropped from Mana Tombs bosses to open.",
+					description = REQUIRES_ONE_OF_TWO_KEYS_UNLOCKED_VIA_A_4AC00_DESCRIPTION,
 					-- #else
-					"Requires one of two keys unlocked via a quest chain in Blades Edge to open.\n\nOnly one member of your group needs the key.",
+					description = [[~L.REQUIRES_ONE_OF_TWO_KEYS_UNLOCKED_VIA_A_DESCRIPTION]],
 					-- #endif
 				provider = { "i", 32092 },	-- The Eye of Haramad
 				cost = {
@@ -2045,11 +2370,11 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 	expansionHeader(EXPANSION.WRATH, { ADDED_6_2_2 }, {
 		n(GROUP_FINDER, {
 			i(129928, {	-- Frigid Timewarped Prism
-				description = "Drops from the last boss of any 'Wrath of the Lich King Timewalking' dungeon.",
+				description = DROPS_FROM_THE_LAST_BOSS_OF_ANY_WRATH_DESCRIPTION,
 			}),
 			i(187903, {	-- Jormungar Soul (SS!)
 				timeline = { ADDED_9_1_5 },
-				description = "Can drop from the last boss of any 'Wrath of the Lich King Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
+				description = CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_9BBF0_DESCRIPTION,
 			}),
 		}),
 		n(QUESTS, {
@@ -2070,7 +2395,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_NORTHRE
 				groups = {
 					i(157030),	-- Titan Prison Fragment (QI!)
 					i(208094, sharedDataSelf({ timeline = { ADDED_10_1_5 } }, {	-- Cache of Timewarped Treasures (WOTLK)
-						description = "This bag contains an item from Ulduar or an item from the WoW's 15th Birthday Event Bosses Anub, Lich King or Heigan.\nThe droprate for the mounts seems rather high (5-10%).",	-- Might have been removed in 10.2.7 as a pouch dropped instead for me
+						description = THIS_BAG_CONTAINS_AN_ITEM_FROM_ULDUAR_OR_DESCRIPTION,	-- Might have been removed in 10.2.7 as a pouch dropped instead for me
 						sym = {{"select","itemID",
 							-- Seems to be always 1 of those 3 pets	-- Gold 15.09.2023
 							142098,	-- Drudge Ghoul (PET!)
@@ -3308,13 +3633,13 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 		n(GROUP_FINDER, {
 			i(185053, {	-- Kodo Soul (SS!)
 				timeline = { ADDED_9_1_5 },
-				description = "Can drop from the last boss of any 'Cataclysm Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
+				description = CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_72E06_DESCRIPTION,
 			}),
 			a(i(133378, {	-- Smoldering Timewarped Ember [A] (QS!)
-				description = "Drops from the last boss of any 'Cataclysm Timewalking' dungeon.",
+				description = DROPS_FROM_THE_LAST_BOSS_OF_ANY_CATACLYSM_DESCRIPTION,
 			})),
 			h(i(133377, {	-- Smoldering Timewarped Ember [H] (QS!)
-				description = "Drops from the last boss of any 'Cataclysm Timewalking' dungeon.",
+				description = DROPS_FROM_THE_LAST_BOSS_OF_ANY_CATACLYSM_DESCRIPTION,
 			})),
 		}),
 		n(QUESTS, {
@@ -3341,7 +3666,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 				groups = {
 					i(172506),	-- Time-Locked Cinder (QI!)
 					i(208095, sharedDataSelf({ timeline = { ADDED_10_1_5 } }, {	-- Cache of Timewarped Treasures (Cata)
-						description = "This bag contains an item from Firelands or an item from the WoW's 15th Birthday Event Bosses Cho'gall or Nefarian.\nThe droprate for the mounts seems rather high (5-10%).",
+						description = THIS_BAG_CONTAINS_AN_ITEM_FROM_FIRELANDS_OR_DESCRIPTION,
 						sym = {{"select","itemID",
 							152978,	-- Infernal Pyreclaw (PET!)
 							152966,	-- Tinytron (PET!)
@@ -3730,7 +4055,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CATACLY
 						i(171654),	-- Alysrazor's Band
 						i(171645),	-- Eye of Blazing Power
 						i(199099, {	-- Glittering Phoenix Ember
-							description = "Guaranteed drop.",
+							description = GUARANTEED_DROP_DESCRIPTION,
 							timeline = { ADDED_10_0_7 },
 						}),
 					},
@@ -4257,7 +4582,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_MISTS_O
 		n(GROUP_FINDER, {
 			i(187904, {	-- Cloud Serpent Soul (SS!)
 				timeline = { ADDED_9_1_5 },
-				description = "Can drop from the last boss of any 'Mists of Pandaria Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
+				description = CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_F5B4B_DESCRIPTION,
 			}),
 			i(143776, { description = "Drops from the last boss of any 'Mists of Pandaria Timewalking' dungeon." }),	-- Shrouded Timewarped Coin
 		}),
@@ -4769,13 +5094,13 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 	expansionHeader(EXPANSION.WOD, { ADDED_8_1_5 }, {
 		n(GROUP_FINDER, {
 			i(210062, {	-- Ironbound Satchel of Helpful Goods // Draenor TW Daily Reward
-				description = "Rewarded for completing any 'Warlords of Draenor Timewalking' dungeon.\nAvailable once per day.",
+				description = REWARDED_FOR_COMPLETING_ANY_WARLORDS_OF_DRAENOR_TIMEWALKING_DESCRIPTION,
 				timeline = { ADDED_10_1_7 },
 				sym = { { "select", "itemID", 156698 }, {"pop"} },	-- Tranquil Satchel of Helpful Goods
 			}),
 			i(187905, {	-- Boar Soul (SS!)
 				timeline = { ADDED_9_1_5 },
-				description = "Can drop from the last boss of any 'Warlords of Draenor Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
+				description = CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_BD872_DESCRIPTION,
 			}),
 			i(167921, { description = "Drops from the last boss of any 'Warlords of Draenor Timewalking' dungeon." }),	-- Shimmering Timewarped Crystal (A) (QS!)
 			i(167922, { description = "Drops from the last boss of any 'Warlords of Draenor Timewalking' dungeon." }),	-- Shimmering Timewarped Crystal (H) (QS!)
@@ -5242,7 +5567,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 	expansionHeader(EXPANSION.LEGION, { ADDED_9_1_5 }, {
 		n(GROUP_FINDER, {
 			i(210063, {	-- Invader's Satchel of Helpful Goods // Legion TW Daily Reward
-				description = "Rewarded for completing any 'Legion Timewalking' dungeon.\nAvailable once per day.",
+				description = REWARDED_FOR_COMPLETING_ANY_LEGION_TIMEWALKING_DUNGEON_AVAILABLE_DESCRIPTION,
 				timeline = { ADDED_10_1_7 },
 				groups = {
 					i(113788),	-- Blossoming Belt*
@@ -5285,7 +5610,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 				},
 			}),
 			i(187906, {	-- Owl Serpent Soul (SS!)
-				description = "Can drop from the last boss of any 'Legion Timewalking' dungeon if you are aligned with the 'Night Fae Covenant'.",
+				description = CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_E1BCA_DESCRIPTION,
 			}),
 			i(187611, { description = "Drops from the last boss of any 'Legion Timewalking' dungeon." }),	-- Whispering Felflame Crystal (QS!)
 		}),

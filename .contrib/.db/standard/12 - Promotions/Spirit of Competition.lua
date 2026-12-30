@@ -1,3 +1,59 @@
+-- Descriptions used by this file.
+local WIN_A_BATTLEGROUND_DURING_THE_SPIRIT_OF_COMPETITION_DESCRIPTION = createLocalizationString({
+	readable = "Win a battleground during the Spirit of Competition event to get this.",
+	constant = "WIN_A_BATTLEGROUND_DURING_THE_SPIRIT_OF_COMPETITION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Win a battleground during the Spirit of Competition event to get this.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在竞争之魂活动期间赢得一场战场即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local PARTICIPATE_IN_A_BATTLEGROUND_DURING_THE_SPIRIT_OF_DESCRIPTION = createLocalizationString({
+	readable = "Participate in a battleground during the Spirit of Competition event to get this.",
+	constant = "PARTICIPATE_IN_A_BATTLEGROUND_DURING_THE_SPIRIT_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Participate in a battleground during the Spirit of Competition event to get this.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在竞争之魂活动期间参加一场战场即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_ON_CHINESE_REALMS_THROUGHOUT_EACH_DAY_DESCRIPTION = createLocalizationString({
+	readable = "Only available on Chinese realms. Throughout each day of the event in China, the code i...",
+	constant = "ONLY_AVAILABLE_ON_CHINESE_REALMS_THROUGHOUT_EACH_DAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available on Chinese realms.\n\nThroughout each day of the event in China, the code is mailed to 500 random players. Only players who have achieved various in-game milestones during the event are eligible for a chance to receive the code. Some milestones include having an Arena rating of 1650+, increasing reputation for certain Outland factions from less than revered to exalted, or raising a crafting profession from 350 or less to 375.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅限中国服务器。\n\n在中国，活动期间的每一天都会向随机 500 名玩家邮寄兑换码。只有在活动期间达成各种游戏内里程碑的玩家才有资格获得兑换码。部分里程碑包括：竞技场等级达到 1650 以上、将某些外域阵营的声望从低于崇敬提升到崇拜，或者将某个制造专业从 350 或更低提升到 375。",
+		-- TODO: tw = "",
+	},
+});
+
 -----------------------------------------------------
 --        P R O M O T I O N S   M O D U L E        --
 -----------------------------------------------------
@@ -45,13 +101,13 @@ root(ROOTS.Promotions, n(SPIRIT_OF_COMPETITION, {
 			provider = { "i", 37297 },	-- Spirit of Competition
 		}),
 		i(37297, {	-- Spirit of Competition (PET!)
-			description = "Win a battleground during the Spirit of Competition event to get this.",
+			description = WIN_A_BATTLEGROUND_DURING_THE_SPIRIT_OF_COMPETITION_DESCRIPTION,
 		}),
 		ach(1636, {	-- Competitor's Tabard
 			provider = { "i", 36941 },	-- Competitor's Tabard
 		}),
 		i(36941, {	-- Competitor's Tabard
-			description = "Participate in a battleground during the Spirit of Competition event to get this.",
+			description = PARTICIPATE_IN_A_BATTLEGROUND_DURING_THE_SPIRIT_OF_DESCRIPTION,
 			OnUpdate = [[function(t)
 				if _.IsQuestFlaggedCompleted(12187) then
 					if not _.Settings.AccountWide.Quests then
@@ -63,7 +119,7 @@ root(ROOTS.Promotions, n(SPIRIT_OF_COMPETITION, {
 			end]],
 		}),
 		cnONLY(i(37298, {	-- Essence of Competition (PET!) (China Only)
-			description = "Only available on Chinese realms.\n\nThroughout each day of the event in China, the code is mailed to 500 random players. Only players who have achieved various in-game milestones during the event are eligible for a chance to receive the code. Some milestones include having an Arena rating of 1650+, increasing reputation for certain Outland factions from less than revered to exalted, or raising a crafting profession from 350 or less to 375.",
+			description = ONLY_AVAILABLE_ON_CHINESE_REALMS_THROUGHOUT_EACH_DAY_DESCRIPTION,
 		})),
 	},
 }));

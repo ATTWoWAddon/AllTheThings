@@ -1,6 +1,63 @@
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
+
+-- Descriptions used by this file.
+local TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2294B_DESCRIPTION = createLocalizationString({
+	readable = "To unlock this questline you need to be logged in on a level 40 Character.",
+	constant = "TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2294B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To unlock this questline you need to be logged in on a |cFFa335eelevel 40 Character|r.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要解锁此任务线，你需要登录一名|cFFa335ee40级角色|r。",
+		-- TODO: tw = "",
+	},
+});
+local THE_QUESTGIVER_WILL_APPEAR_CLOSE_TO_WHERE_YOU_DESCRIPTION = createLocalizationString({
+	readable = "The questgiver will appear close to where you turn in Balance in All Things OR Make it...",
+	constant = "THE_QUESTGIVER_WILL_APPEAR_CLOSE_TO_WHERE_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The questgiver will appear close to where you turn in |cFFFFD700Balance in All Things|r OR |cFFFFD700Make it Wright|r, depending on which set of quests you do second.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "取决于哪套任务是你第二组完成的，任务给予者会出现在你交付|cFFFFD700万物平衡|r或|cFFFFD700交给赖特|r的位置附近。",
+		-- TODO: tw = "",
+	},
+});
+local MUST_BE_EXALTED_WITH_VOLDUNAI_AND_COMPLETE_THE_DESCRIPTION = createLocalizationString({
+	readable = "Must be exalted with Voldunai and complete the Secrets in the Sands achievement.",
+	constant = "MUST_BE_EXALTED_WITH_VOLDUNAI_AND_COMPLETE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Must be exalted with |cFFFFD700Voldunai|r and complete the |cFFFFD700Secrets in the Sands|r achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "必须与|cFFFFD700沃顿奈|r达到崇拜，并完成|cFFFFD700沙海秘辛|r成就。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, n(ALLIED_RACES, {
 	timeline = { ADDED_7_3_5 },
 	groups = {
@@ -55,11 +112,10 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 			u = REMOVED_FROM_GAME,
 		}),
 		race(DARKIRON, {
-			description =
 			-- #if BEFORE 10.1.5
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Character|r and completed |cFFFFD700Ready for War|r, The 8.0 War Campaign.",
+			description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_DESCRIPTION]],
 			-- #else
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 40 Character|r.",
+			description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2294B_DESCRIPTION,
 			-- #endif
 			races = ALLIANCE_ONLY,
 			timeline = { ADDED_8_0_1_LAUNCH },
@@ -620,11 +676,10 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 			},
 		}),
 		race(HIGHMOUNTAIN_TAUREN, {
-			description =
 			-- #if BEFORE 10.1.5
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 45 Character|r and completed |cFFFFD700Ain't No Mountain High Enough|r, The Highmountain Storyline.",
+			description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_EDB5C_DESCRIPTION]],
 			-- #else
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 40 Character|r.",
+			description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2294B_DESCRIPTION,
 			-- #endif
 			races = HORDE_ONLY,
 			groups = {
@@ -761,11 +816,10 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 			},
 		}),
 		race(KULTIRAN, {
-			description =
 			-- #if BEFORE 10.1.5
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Character|r and completed both |cFFFFD700A Nation United|r, The Kul Tiran Campaign and |cFFFFD700Tides of Vengeance|r, The 8.1.5 War Campaign.",
+			description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_AFD24_DESCRIPTION]],
 			-- #else
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 40 Character|r.",
+			description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2294B_DESCRIPTION,
 			-- #endif
 			races = ALLIANCE_ONLY,
 			groups = {
@@ -899,7 +953,7 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 					races = ALLIANCE_ONLY,
 				}),
 				q(54734, {	-- Summons from Dorian
-					description = "The questgiver will appear close to where you turn in |cFFFFD700Balance in All Things|r OR |cFFFFD700Make it Wright|r, depending on which set of quests you do second.",
+					description = THE_QUESTGIVER_WILL_APPEAR_CLOSE_TO_WHERE_YOU_DESCRIPTION,
 					sourceQuests = {
 						54731,	-- Balance in All Things
 						54733,	-- Make it Wright
@@ -964,11 +1018,10 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 			},
 		}),
 		race(LIGHTFORGED, {
-			description =
 			-- #if BEFORE 10.1.5
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 45 Character|r and completed |cFFFFD700You Are Now Prepared!|r, The Argus Campaign.",
+			description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_B6A61_DESCRIPTION]],
 			-- #else
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 40 Character|r.",
+			description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2294B_DESCRIPTION,
 			-- #endif
 			races = ALLIANCE_ONLY,
 			groups = {
@@ -1020,11 +1073,10 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 			},
 		}),
 		race(MAGHAR, {
-			description =
 			-- #if BEFORE 10.1.5
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Character|r and completed |cFFFFD700Ready for War|r, The 8.0 War Campaign.",
+			description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_DESCRIPTION]],
 			-- #else
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 40 Character|r.",
+			description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2294B_DESCRIPTION,
 			-- #endif
 			races = HORDE_ONLY,
 			groups = {
@@ -1121,11 +1173,10 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 			},
 		}),
 		race(MECHAGNOME, {
-			description =
 			-- #if BEFORE 10.1.5
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Character|r and completed |cFFFFD700The Mechagonian Threat|r, The Mechagon Storyline.",
+			description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_EC9CE_DESCRIPTION]],
 			-- #else
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 40 Character|r.",
+			description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2294B_DESCRIPTION,
 			-- #endif
 			races = ALLIANCE_ONLY,
 			groups = {
@@ -1249,11 +1300,10 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 			},
 		}),
 		race(NIGHTBORNE, {
-			description =
 			-- #if BEFORE 10.1.5
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 45 Character|r and completed |cFFFFD700Insurrection|r, The 7.2 Suramar Campaign.",
+			description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_30EE4_DESCRIPTION]],
 			-- #else
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 40 Character|r.",
+			description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2294B_DESCRIPTION,
 			-- #endif
 			races = HORDE_ONLY,
 			groups = {
@@ -1306,11 +1356,10 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 			},
 		}),
 		race(VOIDELF, {
-			description =
 			-- #if BEFORE 10.1.5
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 45 Character|r and completed |cFFFFD700You Are Now Prepared!|r, The Argus Campaign.",
+			description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_B6A61_DESCRIPTION]],
 			-- #else
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 40 Character|r.",
+			description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2294B_DESCRIPTION,
 			-- #endif
 			races = ALLIANCE_ONLY,
 			maps = { TELOGRUS_RIFT },
@@ -1359,17 +1408,16 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 			},
 		}),
 		race(VULPERA, {
-			description =
 			-- #if BEFORE 10.1.5
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Character|r and completed |cFFFFD700Secrets in the Sands|r, The Vol'dun Storyline.",
+			description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_0CB16_DESCRIPTION]],
 			-- #else
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 40 Character|r.",
+			description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2294B_DESCRIPTION,
 			-- #endif
 			races = HORDE_ONLY,
 			groups = {
 				q(53870, {	-- Guests at Grommash Hold
 					-- #if BEFORE 10.1.5
-					description = "Must be exalted with |cFFFFD700Voldunai|r and complete the |cFFFFD700Secrets in the Sands|r achievement.",
+					description = MUST_BE_EXALTED_WITH_VOLDUNAI_AND_COMPLETE_THE_DESCRIPTION,
 					-- #endif
 					sourceQuests = { 50242 },	-- A Choice of Allies (H)
 					provider = { "n", 133523 },	-- Ji Firepaw
@@ -1576,11 +1624,10 @@ root(ROOTS.Character, n(ALLIED_RACES, {
 			},
 		}),
 		race(ZANDALARI, {
-			description =
 			-- #if BEFORE 10.1.5
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 50 Character|r and completed both |cFFFFD700Zandalar Forever!|r, The Zandalari Campaign and |cFFFFD700Tides of Vengeance|r, The 8.1.5 War Campaign.",
+			description = [[~L.TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_970A1_DESCRIPTION]],
 			-- #else
-			"To unlock this questline you need to be logged in on a |cFFa335eelevel 40 Character|r.",
+			description = TO_UNLOCK_THIS_QUESTLINE_YOU_NEED_TO_BE_2294B_DESCRIPTION,
 			-- #endif
 			races = HORDE_ONLY,
 			groups = {

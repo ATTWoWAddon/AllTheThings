@@ -2,6 +2,98 @@
 --      H O U S I N G    M O D U L E       --
 ---------------------------------------------
 
+-- Descriptions used by this file.
+local TRIGGERS_ON_LOGIN_REQUIRES_A_RE_LOG_IF_DESCRIPTION = createLocalizationString({
+	readable = "Triggers on login. Requires a re-log if purchasing Midnight via in-game shop.",
+	constant = "TRIGGERS_ON_LOGIN_REQUIRES_A_RE_LOG_IF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Triggers on login. Requires a re-log if purchasing Midnight via in-game shop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "登录时触发。如果通过游戏内商城购买《至暗之夜》，需要重新登录。",
+		-- TODO: tw = "",
+	},
+});
+local DECOR_OFFERED_BY_THE_QUEST_IS_ON_A_DESCRIPTION = createLocalizationString({
+	readable = "Decor offered by the quest is on a rotation and is different per character on your acco...",
+	constant = "DECOR_OFFERED_BY_THE_QUEST_IS_ON_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Decor offered by the quest is on a rotation and is different per character on your account.\nYou can complete and obtain only 1 of 2 offered Decor Scenarios per Housing Area, per week.\nYou can buy additional copies of the Decor from the Cursed Keepsake after Scenario Completion with 'Keepsake Corruption' you have gathered as currency.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务提供的装饰品会轮换，并且你账号上的每个角色看到的各不相同。\n每个住宅区每周提供的2个装饰场景中，你只能完成并获得1个。\n完成场景后，你可以用在过程中收集的“纪念品腐化”作为货币，向被诅咒的纪念品购买更多装饰品。",
+		-- TODO: tw = "",
+	},
+});
+local UNLOCKS_WHEN_YOUR_HOUSE_REACHES_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Unlocks when your house reaches Level 8.",
+	constant = "UNLOCKS_WHEN_YOUR_HOUSE_REACHES_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Unlocks when your house reaches Level 8.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你的房屋达到8级时解锁。",
+		-- TODO: tw = "",
+	},
+});
+local CONVERTS_TO_OF_ANY_OTHER_LUMBER_TYPE_WITH_DESCRIPTION = createLocalizationString({
+	readable = "Converts to 20 of any other Lumber type. With the vendor re-design in 12.1, purchases o...",
+	constant = "CONVERTS_TO_OF_ANY_OTHER_LUMBER_TYPE_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Converts to 20 of any other Lumber type.\nWith the vendor re-design in 12.1, purchases of lumber using this item no longer grant progress towards the respective 'Lumberjack' achievement.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可转换为任意其他类型的20份木材。\n随着12.1版本对商人的重新设计，使用此物品购买木材不再计入相应“伐木工”成就的进度。",
+		-- TODO: tw = "",
+	},
+});
+local CONVERTS_TO_OF_ANY_OTHER_LUMBER_TYPE_DESCRIPTION = createLocalizationString({
+	readable = "Converts to 20 of any other Lumber type.",
+	constant = "CONVERTS_TO_OF_ANY_OTHER_LUMBER_TYPE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Converts to 20 of any other Lumber type.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可转换为任意其他类型的20份木材。",
+		-- TODO: tw = "",
+	},
+});
+
 local MAIL_DELIVERY_RACES = createHeader({
 	readable = "Mail Delivery Races",
 	icon = 413580,
@@ -25,7 +117,7 @@ root(ROOTS.Housing, {
 		timeline = { ADDED_11_2_7 },
 		groups = {
 			q(93057, {	-- A House For You
-				description = "Triggers on login. Requires a re-log if purchasing Midnight via in-game shop.",
+				description = TRIGGERS_ON_LOGIN_REQUIRES_A_RE_LOG_IF_DESCRIPTION,
 				maps = { FOUNDERS_POINT, RAZORWIND_SHORES },
 				isBreadcrumb = true,
 			}),
@@ -143,7 +235,7 @@ root(ROOTS.Housing, {
 				groups = { i(269010) },	-- Essence of Lumber
 			}),
 			q(98204, {	-- Cursed Keepsake
-				description = "Decor offered by the quest is on a rotation and is different per character on your account.\nYou can complete and obtain only 1 of 2 offered Decor Scenarios per Housing Area, per week.\nYou can buy additional copies of the Decor from the Cursed Keepsake after Scenario Completion with 'Keepsake Corruption' you have gathered as currency.",
+				description = DECOR_OFFERED_BY_THE_QUEST_IS_ON_A_DESCRIPTION,
 				qg = 262726,	-- Cursed Keepsake
 				coords = {
 					{ 52.7, 37.6, FOUNDERS_POINT },
@@ -177,7 +269,7 @@ root(ROOTS.Housing, {
 				},
 			}),
 			q(98406, {	-- A Curated Gift
-				description = "Unlocks when your house reaches Level 8.",
+				description = UNLOCKS_WHEN_YOUR_HOUSE_REACHES_LEVEL_DESCRIPTION,
 				qgs = {
 					248854,	-- The Last Architect [Founder's Point]
 					253596,	-- The Last Architect [Razorwind Shores]
@@ -285,11 +377,10 @@ root(ROOTS.Housing, {
 				i(274071, { timeline = { REMOVED_12_1_0 } }),	-- Warbound Pack of Veteran Dawncrests
 				-- Maybe do this better somehow. Technically this item should be a 'cost' on a symlink group attached to the respective Housing Lumberjack NPCs in both neighborhoods...  then could have proper coords on the NPC and cost indicator
 				i(269010, {	-- Essence of Lumber
-					description =
 						-- #if AFTER 12.1
-						"Converts to 20 of any other Lumber type.\nWith the vendor re-design in 12.1, purchases of lumber using this item no longer grant progress towards the respective 'Lumberjack' achievement.",
+						description = CONVERTS_TO_OF_ANY_OTHER_LUMBER_TYPE_WITH_DESCRIPTION,
 						-- #else
-						"Converts to 20 of any other Lumber type.",
+						description = CONVERTS_TO_OF_ANY_OTHER_LUMBER_TYPE_DESCRIPTION,
 						-- #endif
 					sym = {{"select","itemID",
 						245586,	-- Ironwood Lumber

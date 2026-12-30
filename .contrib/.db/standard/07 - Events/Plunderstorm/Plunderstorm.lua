@@ -2,6 +2,26 @@
 --     W O R L D   E V E N T S   M O D U L E       --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local CONTAINS_SILVER_AND_BRONZE_SPOILS_DESCRIPTION = createLocalizationString({
+	readable = "Contains 1 Silver and 2 Bronze Spoils.",
+	constant = "CONTAINS_SILVER_AND_BRONZE_SPOILS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains 1 Silver and 2 Bronze Spoils.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含 1 个白银战利品和 2 个青铜战利品。",
+		-- TODO: tw = "",
+	},
+});
+
 local PLUNDERSTORM = createHeader({
 	readable = "Plunderstorm",
 	-- #if AFTER 8.0.1
@@ -303,7 +323,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.PLUNDERSTORM, bubbleDownFiltered({ tim
 		}),
 		filter(MISC, {
 			i(234422, {	-- Storm-Singed Plunder
-				description = "Contains 1 Silver and 2 Bronze Spoils.",
+				description = CONTAINS_SILVER_AND_BRONZE_SPOILS_DESCRIPTION,
 				groups = {
 					i(234423),	-- Keg-Leg's Silver Spoils
 					i(234424),	-- Keg-Leg's Bronze Spoils

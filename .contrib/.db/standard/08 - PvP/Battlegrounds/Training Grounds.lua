@@ -2,6 +2,26 @@
 --      P L A Y E R   V S   P L A Y E R      --
 -----------------------------------------------
 
+-- Descriptions used by this file.
+local AN_EASY_WAY_TO_DO_THIS_IS_VIA_DESCRIPTION = createLocalizationString({
+	readable = "An easy way to do this is via Training Grounds, capping in the following order: 1) Wate...",
+	constant = "AN_EASY_WAY_TO_DO_THIS_IS_VIA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "An easy way to do this is via Training Grounds, capping in the following order:\n\n1) Water\n2) Top\n3) Lava\n4) Lava (again)\n5) Water\n\nStay mounted and ignore NPCs until you're in the circle!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "一个简单的方法是通过训练场，按以下顺序占领据点：\n\n1) 水域\n2) 上层\n3) 熔岩\n4) 熔岩（再次）\n5) 水域\n\n待在坐骑上并忽略非玩家角色，直到你进入圈内！",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.PVP, pvp(n(BATTLEGROUNDS, {
 	n(TRAINING_GROUNDS, {
 		timeline = { ADDED_12_0_0 },
@@ -256,7 +276,7 @@ root(ROOTS.PVP, pvp(n(BATTLEGROUNDS, {
 						ach(7057),	-- End of the Line
 						ach(7062),	-- Mine Mine Mine!
 						ach(7099, {	-- Five for Five
-							description = "An easy way to do this is via Training Grounds, capping in the following order:\n\n1) Water\n2) Top\n3) Lava\n4) Lava (again)\n5) Water\n\nStay mounted and ignore NPCs until you're in the circle!"
+							description = AN_EASY_WAY_TO_DO_THIS_IS_VIA_DESCRIPTION
 						}),
 						ach(7100),	-- My Diamonds and Your Rust
 						ach(7102),	-- Escort Service

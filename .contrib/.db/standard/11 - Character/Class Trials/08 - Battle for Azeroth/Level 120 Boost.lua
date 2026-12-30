@@ -1,11 +1,32 @@
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
+
+-- Descriptions used by this file.
+local THESE_ARE_GAINED_BY_BOOSTING_A_CHARACTER_TO_691B8_DESCRIPTION = createLocalizationString({
+	readable = "These are gained by boosting a character to Level 120. Each class has one default spec...",
+	constant = "THESE_ARE_GAINED_BY_BOOSTING_A_CHARACTER_TO_691B8_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These are gained by boosting a character to Level 120. Each class has one default spec except Shamans, Druids and Hunters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些是通过将角色直升至120级获得的。除萨满祭司、德鲁伊和猎人外，每个职业只有一个默认专精。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, n(CLASS_TRIAL, {
 	expansion(EXPANSION.BFA, {
 		header(HEADERS.Achievement, 12544, {
 			-- Note: [As of October 13th, 2020 These became lvl 50 Boost]
-			description = "These are gained by boosting a character to Level 120. Each class has one default spec except Shamans, Druids and Hunters.",
+			description = THESE_ARE_GAINED_BY_BOOSTING_A_CHARACTER_TO_691B8_DESCRIPTION,
 			timeline = { ADDED_8_2_5, REMOVED_9_0_1 },
 			lvl = 120,
 			groups = {

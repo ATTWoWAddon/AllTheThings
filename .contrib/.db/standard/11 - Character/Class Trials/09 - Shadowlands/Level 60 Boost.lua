@@ -1,12 +1,33 @@
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
+
+-- Descriptions used by this file.
+local THESE_ARE_GAINED_BY_USING_A_LEVEL_BOOST_6B593_DESCRIPTION = createLocalizationString({
+	readable = "These are gained by using a Level 60 Boost of that particular class. Each class has one...",
+	constant = "THESE_ARE_GAINED_BY_USING_A_LEVEL_BOOST_6B593_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These are gained by using a Level 60 Boost of that particular class. Each class has one default spec. Shamans and Druids have two specs available and both are needed to 100% each category.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些是通过使用该职业的60级直升服务获得的。每个职业只有一个默认专精。萨满祭司和德鲁伊有两个可用专精，要使每个类别达到100%，两个专精都必不可少。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, n(CLASS_TRIAL, {
 	expansion(EXPANSION.SL, {
 		header(HEADERS.Achievement, 14783, {
 			-- Note: [As of October 13th, 2020 Level 120 Boost became Level 50 Boost]
 			-- Note: [As of November 11th, 2021 SL Character boost increased from 50 to 60. Some of the old 50 items went to the new class trial level 50]
-			description = "These are gained by using a Level 60 Boost of that particular class. Each class has one default spec. Shamans and Druids have two specs available and both are needed to 100% each category.",
+			description = THESE_ARE_GAINED_BY_USING_A_LEVEL_BOOST_6B593_DESCRIPTION,
 			lvl = 60,
 			timeline = { ADDED_9_1_5, REMOVED_10_2_0 },
 			groups = {

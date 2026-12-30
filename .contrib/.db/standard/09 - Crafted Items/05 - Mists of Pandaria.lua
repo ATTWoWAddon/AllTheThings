@@ -1,6 +1,117 @@
 ---------------------------------------------
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
+
+-- Descriptions used by this file.
+local CAN_BE_OBTAINED_BY_DISENCHANTING_EPICS_FROM_MOGUSHAN_DESCRIPTION = createLocalizationString({
+	readable = "Can be obtained by disenchanting epics from Mogu'shan Vaults, Heart of Fear, or Terrace...",
+	constant = "CAN_BE_OBTAINED_BY_DISENCHANTING_EPICS_FROM_MOGUSHAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be obtained by disenchanting epics from Mogu'shan Vaults, Heart of Fear, or Terrace of Endless Spring",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可通过附魔分解魔古山宝库、恐惧之心或永春台的史诗装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_OBTAINED_BY_DISENCHANTING_EPICS_FROM_THRONE_DESCRIPTION = createLocalizationString({
+	readable = "Can be obtained by disenchanting epics from Throne of Thunder",
+	constant = "CAN_BE_OBTAINED_BY_DISENCHANTING_EPICS_FROM_THRONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be obtained by disenchanting epics from Throne of Thunder",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可通过附魔分解雷电王座的史诗装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FISHED_FROM_SCHOOLS_JEWEL_DANIO_REDBELLY_DESCRIPTION = createLocalizationString({
+	readable = "Can be fished from: — Schools: Jewel Danio & Redbelly Mandarin — Fish of the Day: Townl...",
+	constant = "CAN_BE_FISHED_FROM_SCHOOLS_JEWEL_DANIO_REDBELLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be fished from:\n\n|cFFFfffff— Schools:|r Jewel Danio & Redbelly Mandarin\n\n|cFFFfffff— Fish of the Day:|r Townlong Steppes & Vale of Eternal Blossoms\n\n|cFFFfffff— Inland open water:|r Townlong Steppes & Vale of Eternal Blossoms\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可通过以下方式钓到：\n\n|cFFFfffff— 鱼群：|r 珠宝斑马鱼和红腹鳜鱼\n\n|cFFFfffff— 今日鱼类：|r 螳螂高原和锦绣谷\n\n|cFFFfffff— 内陆开阔水域：|r 螳螂高原和锦绣谷",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FISHED_FROM_SCHOOLS_EMPEROR_SALMON_JADE_DESCRIPTION = createLocalizationString({
+	readable = "Can be fished from: — Schools: Emperor Salmon, Jade Lungfish, & Krasarang Paddlefish —...",
+	constant = "CAN_BE_FISHED_FROM_SCHOOLS_EMPEROR_SALMON_JADE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be fished from:\n\n|cFFFfffff— Schools:|r Emperor Salmon, Jade Lungfish, & Krasarang Paddlefish\n\n|cFFFfffff— Fish of the Day:|r Jade Forest, Krasarang Wilds, & Valley of the Four Winds\n\n|cFFFfffff— Inland open water:|r Jade Forest, Krasarang Wilds, & Valley of the Four Winds\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可通过以下方式钓到：\n\n|cFFFfffff— 鱼群：|r 帝王鲑、翡翠肺鱼和卡桑琅匙吻鲟\n\n|cFFFfffff— 今日鱼类：|r 翡翠林、卡桑琅丛林和四风谷\n\n|cFFFfffff— 内陆开阔水域：|r 翡翠林、卡桑琅丛林和四风谷",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FISHED_FROM_SCHOOLS_SPINEFISH_FISH_OF_DESCRIPTION = createLocalizationString({
+	readable = "Can be fished from: — Schools: Spinefish — Fish of the Day: Kun-Lai Summit — Sha-Touche...",
+	constant = "CAN_BE_FISHED_FROM_SCHOOLS_SPINEFISH_FISH_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be fished from:\n\n|cFFFfffff— Schools:|r Spinefish\n\n|cFFFfffff— Fish of the Day:|r Kun-Lai Summit\n\n|cFFFfffff— Sha-Touched water:|r Dread Wastes, Kun-Lai Summit & Townlong Steppes\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可通过以下方式钓到：\n\n|cFFFfffff— 鱼群：|r 刺脊鱼\n\n|cFFFfffff— 今日鱼类：|r 昆莱山\n\n|cFFFfffff— 煞染水域：|r 恐惧废土、昆莱山和螳螂高原",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FISHED_FROM_SCHOOLS_GIANT_MANTIS_SHRIMP_DESCRIPTION = createLocalizationString({
+	readable = "Can be fished from: — Schools: Giant Mantis Shrimp, Reef Octopus, & Tiger Gourami — Fis...",
+	constant = "CAN_BE_FISHED_FROM_SCHOOLS_GIANT_MANTIS_SHRIMP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be fished from:\n\n|cFFFfffff— Schools:|r Giant Mantis Shrimp, Reef Octopus, & Tiger Gourami\n\n|cFFFfffff— Fish of the Day:|r Dread Wastes, Jade Forest, & Kun-Lai Summit\n\n|cFFFfffff— Inland open water:|r Kun-Lai Summit & The Veiled Stair\n\nIt can also be caught in most coastal open water.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可通过以下方式钓到：\n\n|cFFFfffff— 鱼群：|r 巨型螳螂虾、礁石章鱼和虎纹丝足鲈\n\n|cFFFfffff— 今日鱼类：|r 恐惧废土、翡翠林和昆莱山\n\n|cFFFfffff— 内陆开阔水域：|r 昆莱山和迷雾栈道\n\n它也可以在大多数沿海开阔水域中钓到。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE, timelineSelf({ timeline = { ADDED_5_0_4 } }, {
 	i(180055, {timeline = {ADDED_9_0_1}}),	-- Relic of the Past I
 	i(180057, {timeline = {ADDED_9_0_1}}),	-- Relic of the Past II
@@ -649,13 +760,13 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 	prof(ENCHANTING, {
 		header(HEADERS.Spell, 13262, {	-- Disenchant
 			i(80433, {	-- Blood Spirit
-				description = "Can be obtained by disenchanting epics from Mogu'shan Vaults, Heart of Fear, or Terrace of Endless Spring",
+				description = CAN_BE_OBTAINED_BY_DISENCHANTING_EPICS_FROM_MOGUSHAN_DESCRIPTION,
 			}),
 			i(74247, {	-- Ethereal Shard
 				cost = { { "i", 74252, 3 } },	-- 3x Small Ethereal Shard
 			}),
 			applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, i(94289, {	-- Haunting Spirit
-				description = "Can be obtained by disenchanting epics from Throne of Thunder",
+				description = CAN_BE_OBTAINED_BY_DISENCHANTING_EPICS_FROM_THRONE_DESCRIPTION,
 				timeline = { ADDED_5_2_0 },
 			})),
 			i(74250),	-- Mysterious Essence
@@ -723,7 +834,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 	}),
 	prof(ENGINEERING, {
 		prof(GNOMISH_ENGINEERING, {
-			description = "These items can only be crafted by Engineers who have completed the Gnomish Engineering quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_ENGINEERS_DESCRIPTION]],
 			groups = {
 				filter(MOUNTS, {
 					i(87251),	-- Geosynchronous World Spinner (MOUNT!)
@@ -731,7 +842,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 			},
 		}),
 		prof(GOBLIN_ENGINEERING, {
-			description = "These items can only be crafted by Engineers who have completed the Goblin Engineering quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_ENGINEERS_196A1_DESCRIPTION]],
 			groups = {
 				filter(MOUNTS, {
 					i(87250),	-- Depleted-Kyparium Rocket (MOUNT!)
@@ -845,7 +956,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 		i(74861),	-- Tiger Gourami
 		applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, i(94933, {	-- Tiny Blue Carp (PET!)
 			timeline = { ADDED_5_2_0 },
-			description = "Can be fished from:\n\n|cFFFfffff— Schools:|r Jewel Danio & Redbelly Mandarin\n\n|cFFFfffff— Fish of the Day:|r Townlong Steppes & Vale of Eternal Blossoms\n\n|cFFFfffff— Inland open water:|r Townlong Steppes & Vale of Eternal Blossoms\n",
+			description = CAN_BE_FISHED_FROM_SCHOOLS_JEWEL_DANIO_REDBELLY_DESCRIPTION,
 			maps_disp = {
 				TIMELESS_ISLE,
 				TOWNLONG_STEPPES,
@@ -854,7 +965,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 		})),
 		applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, i(94934, {	-- Tiny Green Carp (PET!)
 			timeline = { ADDED_5_2_0 },
-			description = "Can be fished from:\n\n|cFFFfffff— Schools:|r Emperor Salmon, Jade Lungfish, & Krasarang Paddlefish\n\n|cFFFfffff— Fish of the Day:|r Jade Forest, Krasarang Wilds, & Valley of the Four Winds\n\n|cFFFfffff— Inland open water:|r Jade Forest, Krasarang Wilds, & Valley of the Four Winds\n",
+			description = CAN_BE_FISHED_FROM_SCHOOLS_EMPEROR_SALMON_JADE_DESCRIPTION,
 			maps_disp = {
 				KRASARANG_WILDS,
 				THE_JADE_FOREST,
@@ -864,7 +975,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 		})),
 		applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, i(94932, {	-- Tiny Red Carp (PET!)
 			timeline = { ADDED_5_2_0 },
-			description = "Can be fished from:\n\n|cFFFfffff— Schools:|r Spinefish\n\n|cFFFfffff— Fish of the Day:|r Kun-Lai Summit\n\n|cFFFfffff— Sha-Touched water:|r Dread Wastes, Kun-Lai Summit & Townlong Steppes\n",
+			description = CAN_BE_FISHED_FROM_SCHOOLS_SPINEFISH_FISH_OF_DESCRIPTION,
 			maps_disp = {
 				DREAD_WASTES,
 				KUN_LAI_SUMMIT,
@@ -873,7 +984,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 		})),
 		applyclassicphase(MOP_PHASE_RISE_OF_THE_THUNDER_KING, i(94935, {	-- Tiny White Carp (PET!)
 			timeline = { ADDED_5_2_0 },
-			description = "Can be fished from:\n\n|cFFFfffff— Schools:|r Giant Mantis Shrimp, Reef Octopus, & Tiger Gourami\n\n|cFFFfffff— Fish of the Day:|r Dread Wastes, Jade Forest, & Kun-Lai Summit\n\n|cFFFfffff— Inland open water:|r Kun-Lai Summit & The Veiled Stair\n\nIt can also be caught in most coastal open water.\n",
+			description = CAN_BE_FISHED_FROM_SCHOOLS_GIANT_MANTIS_SHRIMP_DESCRIPTION,
 			maps_disp = {
 				DREAD_WASTES,
 				ISLE_OF_GIANTS,
@@ -888,7 +999,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE,
 		})),
 		filter(RECIPES, {
 			i(34109, {	-- Weather-Beaten Journal (RECIPE!)
-				description = "Can be fished from schools.",
+				description = [[~L.CAN_BE_FISHED_FROM_SCHOOLS_DESCRIPTION]],
 			}),
 		}),
 	}),

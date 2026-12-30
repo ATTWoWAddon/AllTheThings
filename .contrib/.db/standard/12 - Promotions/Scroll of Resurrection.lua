@@ -1,3 +1,23 @@
+-- Descriptions used by this file.
+local THIS_CRATE_WAS_GIVEN_TO_PLAYERS_WHOSE_FRIENDS_DESCRIPTION = createLocalizationString({
+	readable = "This crate was given to players whose friends returned to the game by means of the Scro...",
+	constant = "THIS_CRATE_WAS_GIVEN_TO_PLAYERS_WHOSE_FRIENDS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This crate was given to players whose friends returned to the game by means of the Scroll of Resurrection.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你的好友通过复活卷轴重返游戏时，你会获得此宝箱。",
+		-- TODO: tw = "",
+	},
+});
+
 -----------------------------------------------------
 --        P R O M O T I O N S   M O D U L E        --
 -----------------------------------------------------
@@ -441,7 +461,7 @@ root(ROOTS.Promotions, n(SCROLL_OF_RESURRECTION, {
 			-- #endif
 		}),
 		bubbleDown({ u = REAL_MONEY }, i(77956, {	-- Spectral Mount Crate
-			description = "This crate was given to players whose friends returned to the game by means of the Scroll of Resurrection.",
+			description = THIS_CRATE_WAS_GIVEN_TO_PLAYERS_WHOSE_FRIENDS_DESCRIPTION,
 			timeline = { ADDED_4_3_0, REMOVED_5_4_7 },
 			groups = {
 				a(i(76889)),	-- Spectral Gryphon (MOUNT!)

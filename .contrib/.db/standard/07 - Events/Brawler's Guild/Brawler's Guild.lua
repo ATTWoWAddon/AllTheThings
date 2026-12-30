@@ -2,6 +2,512 @@
 --     W O R L D   E V E N T S   M O D U L E       --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local BEFORE_PHASE_YOU_CAN_ONLY_REACH_RANK_DESCRIPTION = createLocalizationString({
+	readable = "Before Phase 4, you can only reach Rank 8.",
+	constant = "BEFORE_PHASE_YOU_CAN_ONLY_REACH_RANK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Before Phase 4, you can only reach Rank 8.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在第 4 阶段之前，你只能达到 8 级。",
+		-- TODO: tw = "",
+	},
+});
+local REACH_RANK_IN_THE_ARENA_DESCRIPTION = createLocalizationString({
+	readable = "Reach Rank 5 in the arena.",
+	constant = "REACH_RANK_IN_THE_ARENA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Reach Rank 5 in the arena.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在竞技场中达到 5 级。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_BE_ACCEPTED_AFTER_YOU_SUCCESSFULLY_DESCRIPTION = createLocalizationString({
+	readable = "This quest can be accepted after you successfully complete any (or your first) Brawl.",
+	constant = "THIS_QUEST_CAN_BE_ACCEPTED_AFTER_YOU_SUCCESSFULLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can be accepted after you successfully complete any (or your first) Brawl.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "成功完成任意一场（或你的第一场）搏击后，即可接受此任务。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_SAVE_PREVIOUSLY_EARNED_BRAWLERS_PURSES_AND_DESCRIPTION = createLocalizationString({
+	readable = "You can save previously earned Brawler's Purses and open them while on this quest - Eac...",
+	constant = "YOU_CAN_SAVE_PREVIOUSLY_EARNED_BRAWLERS_PURSES_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can save previously earned Brawler's Purses and open them while on this quest - Each Brawler's Purse gives 10 - 12 Soul Splinters, so you will need 9 - 10 Brawler's Purses to complete this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以保留之前获得的搏击者的钱袋，并在进行此任务时打开它们——每个搏击者的钱袋可获得 10 - 12 个灵魂裂片，因此你需要 9 - 10 个搏击者的钱袋才能完成此任务。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_SAVE_PREVIOUSLY_EARNED_RUMBLERS_PURSES_AND_DESCRIPTION = createLocalizationString({
+	readable = "You can save previously earned Rumbler's Purses and open them while on this quest - Eac...",
+	constant = "YOU_CAN_SAVE_PREVIOUSLY_EARNED_RUMBLERS_PURSES_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can save previously earned Rumbler's Purses and open them while on this quest - Each Rumbler's Purse gives 1 Super Soul Splinter, so you will need 3 Rumbler's Purses to complete this quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以保留之前获得的乱斗者的钱袋，并在进行此任务时打开它们——每个乱斗者的钱袋可获得 1 个超级灵魂裂片，因此你需要 3 个乱斗者的钱袋才能完成此任务。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_FOR_WINNING_A_BRAWL_IF_YOU_HAVENT_DESCRIPTION = createLocalizationString({
+	readable = "Awarded for winning a Brawl. If you haven't already finished the quest chain for Bruce,...",
+	constant = "AWARDED_FOR_WINNING_A_BRAWL_IF_YOU_HAVENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded for winning a Brawl. If you haven't already finished the quest chain for Bruce, save these for the 'Soul Splinters' quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "赢得一场搏击后奖励。如果你尚未完成布鲁斯的任务链，请保留它们用于“灵魂裂片”任务。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_FOR_WINNING_A_BRAWL_DESCRIPTION = createLocalizationString({
+	readable = "Awarded for winning a Brawl.",
+	constant = "AWARDED_FOR_WINNING_A_BRAWL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded for winning a Brawl.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "赢得一场搏击后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_FOR_WINNING_A_RANDOM_BRAWL_DESCRIPTION = createLocalizationString({
+	readable = "Awarded for winning a Random Brawl.",
+	constant = "AWARDED_FOR_WINNING_A_RANDOM_BRAWL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded for winning a Random Brawl.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "赢得一场随机搏击后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_FOR_BEATING_THE_G_G_ENGINEERING_CHALLENGE_DESCRIPTION = createLocalizationString({
+	readable = "Awarded for beating the G.G. Engineering Challenge Card encounter. You need this to com...",
+	constant = "AWARDED_FOR_BEATING_THE_G_G_ENGINEERING_CHALLENGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded for beating the G.G. Engineering Challenge Card encounter. You need this to complete the 'The Precious 13-Tooth Gogglegear' quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败 G.G. 工程学挑战卡遭遇战后奖励。你需要用它来完成“珍贵的 13 齿护目镜装备”任务。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_FOR_BEATING_THE_G_G_ENGINEERING_CHALLENGE_86B7B_DESCRIPTION = createLocalizationString({
+	readable = "Awarded for beating the G.G. Engineering Challenge Card encounter.",
+	constant = "AWARDED_FOR_BEATING_THE_G_G_ENGINEERING_CHALLENGE_86B7B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded for beating the G.G. Engineering Challenge Card encounter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败 G.G. 工程学挑战卡遭遇战后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_FOR_WINNING_A_RUMBLE_IF_YOU_HAVENT_DESCRIPTION = createLocalizationString({
+	readable = "Awarded for winning a Rumble. If you haven't already finished the quest chain for Bruce...",
+	constant = "AWARDED_FOR_WINNING_A_RUMBLE_IF_YOU_HAVENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded for winning a Rumble. If you haven't already finished the quest chain for Bruce, save these for the 'Super Soul Splinters' quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "赢得一场乱斗后奖励。如果你尚未完成布鲁斯的任务链，请保留它们用于“超级灵魂裂片”任务。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_FOR_WINNING_A_RUMBLE_DESCRIPTION = createLocalizationString({
+	readable = "Awarded for winning a Rumble.",
+	constant = "AWARDED_FOR_WINNING_A_RUMBLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded for winning a Rumble.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "赢得一场乱斗后奖励。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_FAIL_TO_KILL_XAN_SALLISH_FOR_DESCRIPTION = createLocalizationString({
+	readable = "If you fail to kill Xan-Sallish for the 'Solving the Mystery' quest, you can buy this c...",
+	constant = "IF_YOU_FAIL_TO_KILL_XAN_SALLISH_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you fail to kill Xan-Sallish for the 'Solving the Mystery' quest, you can buy this card again from this vendor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在执行“解开谜团”任务时未能击杀赞-萨利什，可以再次从该商人处购买这张卡牌。",
+		-- TODO: tw = "",
+	},
+});
+local THROW_THIS_AT_BRAWLERS_WHILE_ON_THE_FLAUNT_DESCRIPTION = createLocalizationString({
+	readable = "Throw this at Brawlers while on the 'Flaunt It If You Got It' quest.",
+	constant = "THROW_THIS_AT_BRAWLERS_WHILE_ON_THE_FLAUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Throw this at Brawlers while on the 'Flaunt It If You Got It' quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在进行“有本事就炫耀吧”任务时，将此物品扔向搏击者。",
+		-- TODO: tw = "",
+	},
+});
+local ON_A_ZEPPELIN_FLYING_ABOVE_AND_AROUND_THE_DESCRIPTION = createLocalizationString({
+	readable = "On a Zeppelin, flying above and around the Arena.",
+	constant = "ON_A_ZEPPELIN_FLYING_ABOVE_AND_AROUND_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On a Zeppelin, flying above and around the Arena.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于一艘飞艇上，在竞技场上空及周围飞行。",
+		-- TODO: tw = "",
+	},
+});
+local DRINK_THIS_WHILE_ON_THE_FLAUNT_IT_IF_DESCRIPTION = createLocalizationString({
+	readable = "Drink this while on the 'Flaunt It If You Got It' quest.",
+	constant = "DRINK_THIS_WHILE_ON_THE_FLAUNT_IT_IF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drink this while on the 'Flaunt It If You Got It' quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在进行“有本事就炫耀吧”任务时饮用此物品。",
+		-- TODO: tw = "",
+	},
+});
+local EVEN_THOUGH_THE_BRAWLERS_GUILD_HAS_CLOSED_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Even though the Brawler's Guild has closed, this vendor remains available to players. S...",
+	constant = "EVEN_THOUGH_THE_BRAWLERS_GUILD_HAS_CLOSED_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Even though the Brawler's Guild has closed, this vendor remains available to players.\nShirts are only available to those who have already earned them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "尽管搏击俱乐部已经关闭，该商人仍可为玩家提供服务。\n衬衣仅向已经获得它们的玩家出售。",
+		-- TODO: tw = "",
+	},
+});
+local SHIRTS_ARE_AVAILABLE_TO_THOSE_WHO_HAVE_ALREADY_DESCRIPTION = createLocalizationString({
+	readable = "Shirts are available to those who have already earned them through the quests.",
+	constant = "SHIRTS_ARE_AVAILABLE_TO_THOSE_WHO_HAVE_ALREADY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Shirts are available to those who have already earned them through the quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有已经通过任务获得这些衬衣的玩家才能购买。",
+		-- TODO: tw = "",
+	},
+});
+local WHILE_THIS_IS_ALREADY_IN_THE_SHOP_YOU_DESCRIPTION = createLocalizationString({
+	readable = "While this is already in the shop, you cannot get Rank 10 until Phase 4.",
+	constant = "WHILE_THIS_IS_ALREADY_IN_THE_SHOP_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "While this is already in the shop, you cannot get Rank 10 until Phase 4.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "虽然这件商品已经上架，但在第 4 阶段之前你无法达到 10 级。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_REACHING_RANK_DESCRIPTION = createLocalizationString({
+	readable = "Available after reaching Rank 10.",
+	constant = "AVAILABLE_AFTER_REACHING_RANK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after reaching Rank 10.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "达到 10 级后可用。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_TO_THOSE_WHO_HAD_REACHED_RANK_DESCRIPTION = createLocalizationString({
+	readable = "Only available to those who had reached Rank 8 in Season 1 or Season 2.",
+	constant = "ONLY_AVAILABLE_TO_THOSE_WHO_HAD_REACHED_RANK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available to those who had reached Rank 8 in Season 1 or Season 2.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅向在第 1 赛季或第 2 赛季达到过 8 级的玩家提供。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_REACHING_RANK_8E19B_DESCRIPTION = createLocalizationString({
+	readable = "Available after reaching Rank 4.",
+	constant = "AVAILABLE_AFTER_REACHING_RANK_8E19B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after reaching Rank 4.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "达到 4 级后可用。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_REACHING_RANK_692D7_DESCRIPTION = createLocalizationString({
+	readable = "Available after reaching Rank 8.",
+	constant = "AVAILABLE_AFTER_REACHING_RANK_692D7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after reaching Rank 8.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "达到 8 级后可用。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_AFTER_REACHING_RANK_DESCRIPTION = createLocalizationString({
+	readable = "Only available after reaching Rank 4.",
+	constant = "ONLY_AVAILABLE_AFTER_REACHING_RANK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available after reaching Rank 4.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在达到 4 级后可用。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THIS_WHILE_ON_THE_FLAUNT_IT_IF_DESCRIPTION = createLocalizationString({
+	readable = "Use this while on the 'Flaunt It If You Got It' quest.",
+	constant = "USE_THIS_WHILE_ON_THE_FLAUNT_IT_IF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use this while on the 'Flaunt It If You Got It' quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在进行“有本事就炫耀吧”任务时使用此物品。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THIS_WHILE_ON_THE_THE_FINANCIAL_PARTICIPATION_DESCRIPTION = createLocalizationString({
+	readable = "Use this while on the 'The Financial Participation Incentive' quest.",
+	constant = "USE_THIS_WHILE_ON_THE_THE_FINANCIAL_PARTICIPATION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use this while on the 'The Financial Participation Incentive' quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在进行“财政参与激励”任务时使用此物品。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THIS_WHILE_ON_THE_UNDERCOVER_AGENT_NUGG_DESCRIPTION = createLocalizationString({
+	readable = "Use this while on the 'Undercover Agent: Nugg Lumbo' quest if you do not have Rank 6 by...",
+	constant = "USE_THIS_WHILE_ON_THE_UNDERCOVER_AGENT_NUGG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use this while on the 'Undercover Agent: Nugg Lumbo' quest if you do not have Rank 6 by this point.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果到此时你尚未达到 6 级，请在进行“卧底探员：纳格·伦博”任务时使用此物品。",
+		-- TODO: tw = "",
+	},
+});
+local USE_THIS_WHILE_ON_THE_UNDERCOVER_AGENT_SILENT_DESCRIPTION = createLocalizationString({
+	readable = "Use this while on the 'Undercover Agent: Silent Jussho' quest if you do not have Rank 6...",
+	constant = "USE_THIS_WHILE_ON_THE_UNDERCOVER_AGENT_SILENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use this while on the 'Undercover Agent: Silent Jussho' quest if you do not have Rank 6 by this point.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果到此时你尚未达到 6 级，请在进行“卧底探员：沉默的朱肖”任务时使用此物品。",
+		-- TODO: tw = "",
+	},
+});
+
 local BRAWLERS_GOLD = 1299;
 
 root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, {
@@ -472,7 +978,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 				races = ALLIANCE_ONLY,
 				timeline = { ADDED_5_1_0, REMOVED_6_0_2 },
 				-- #if BEFORE 5.5.3
-				description = "Before Phase 4, you can only reach Rank 8.",
+				description = BEFORE_PHASE_YOU_CAN_ONLY_REACH_RANK_DESCRIPTION,
 				minReputation = { FACTION_BRAWLPUB_SEASON_1, 8 },	-- Rank 8
 				-- #endif
 			}),
@@ -496,7 +1002,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 				races = HORDE_ONLY,
 				timeline = { ADDED_5_1_0, REMOVED_6_0_2 },
 				-- #if BEFORE 5.5.3
-				description = "Before Phase 4, you can only reach Rank 8.",
+				description = BEFORE_PHASE_YOU_CAN_ONLY_REACH_RANK_DESCRIPTION,
 				minReputation = { FACTION_BRAWLGAR_SEASON_1, 8 },	-- Rank 8
 				-- #endif
 			}),
@@ -781,7 +1287,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 			-- WOD
 			sharedData({ timeline = { ADDED_6_0_2, REMOVED_9_0_2_LAUNCH, ADDED_11_2_7 }, }, {
 				q(36702, {	-- Meatball
-					description = "Reach Rank 5 in the arena.",
+					description = REACH_RANK_IN_THE_ARENA_DESCRIPTION,
 					qg = 86272,	-- Meatball
 					coords = {
 						{ 56.7, 77.3, BRAWLGAR_ARENA },
@@ -793,7 +1299,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 			-- BFA
 			sharedData({ timeline = { ADDED_8_1_5, REMOVED_9_0_2_LAUNCH }, races = ALLIANCE_ONLY }, {
 				q(55002, {	-- Murder at the Brawlpub
-					description = "This quest can be accepted after you successfully complete any (or your first) Brawl.",
+					description = THIS_QUEST_CAN_BE_ACCEPTED_AFTER_YOU_SUCCESSFULLY_DESCRIPTION,
 					qg = 68363,	-- Quackenbush <Bizmo's Brawlpub Quartermaster>
 					coord = { 54.3, 25.2, DEEPRUN_TRAM_BIZMOS_BRAWLPUB },
 				}),
@@ -841,14 +1347,14 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					coord = { 72.7, 68.4, DEEPRUN_TRAM_BIZMOS_BRAWLPUB },
 				}),
 				q(55010, {	-- Soul Splinters
-					description = "You can save previously earned Brawler's Purses and open them while on this quest - Each Brawler's Purse gives 10 - 12 Soul Splinters, so you will need 9 - 10 Brawler's Purses to complete this quest.",
+					description = YOU_CAN_SAVE_PREVIOUSLY_EARNED_BRAWLERS_PURSES_AND_DESCRIPTION,
 					sourceQuest = 55009,	-- Undercover Agent: Saralara Fizzlesprang
 					qg = 150317,	-- Shadowmaster O'Flannerty
 					coord = { 68.0, 24.8, DEEPRUN_TRAM_BIZMOS_BRAWLPUB },
 					groups = { i(164928) },	-- Soul Splinter (QI!)
 				}),
 				q(55011, {	-- Super Soul Splinters
-					description = "You can save previously earned Rumbler's Purses and open them while on this quest - Each Rumbler's Purse gives 1 Super Soul Splinter, so you will need 3 Rumbler's Purses to complete this quest.",
+					description = YOU_CAN_SAVE_PREVIOUSLY_EARNED_RUMBLERS_PURSES_AND_DESCRIPTION,
 					sourceQuest = 55010,	-- Soul Splinters
 					qg = 150317,	-- Shadowmaster O'Flannerty
 					coord = { 68.0, 24.8, DEEPRUN_TRAM_BIZMOS_BRAWLPUB },
@@ -924,7 +1430,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 			}),
 			sharedData({ timeline = { ADDED_8_1_5, REMOVED_9_0_2_LAUNCH }, races = HORDE_ONLY }, {
 				q(53914, {	-- Murder at the Brawl'gar Arena
-					description = "This quest can be accepted after you successfully complete any (or your first) Brawl.",
+					description = THIS_QUEST_CAN_BE_ACCEPTED_AFTER_YOU_SUCCESSFULLY_DESCRIPTION,
 					qg = 68364,	-- Paul North
 					coord = { 50.8, 29.4, BRAWLGAR_ARENA },
 				}),
@@ -967,7 +1473,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					coord = { 43.4, 97.0, BRAWLGAR_ARENA },
 				}),
 				q(53924, {	-- Soul Splinters
-					description = "You can save previously earned Brawler's Purses and open them while on this quest - Each Brawler's Purse gives 10 - 12 Soul Splinters, so you will need 9 - 10 Brawler's Purses to complete this quest.",
+					description = YOU_CAN_SAVE_PREVIOUSLY_EARNED_BRAWLERS_PURSES_AND_DESCRIPTION,
 					sourceQuest = 53923,	-- Undercover Agent: Stone Guard Mollivox
 					qg = 145691,	-- Shadowmaster Skrizzik
 					coord = { 37.4, 33.0, BRAWLGAR_ARENA },
@@ -1106,32 +1612,32 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 		n(REWARDS, {
 			i(92718, {	-- Brawler's Purse
 				-- #if BFA
-				description = "Awarded for winning a Brawl. If you haven't already finished the quest chain for Bruce, save these for the 'Soul Splinters' quest.",
+				description = AWARDED_FOR_WINNING_A_BRAWL_IF_YOU_HAVENT_DESCRIPTION,
 				-- #else
-				description = "Awarded for winning a Brawl.",
+				description = AWARDED_FOR_WINNING_A_BRAWL_DESCRIPTION,
 				-- #endif
 			}),
 			i(92719, {	-- Bulging Brawler's Purse
 				-- #if BFA
-				description = "Awarded for winning a Brawl. If you haven't already finished the quest chain for Bruce, save these for the 'Soul Splinters' quest.",
+				description = AWARDED_FOR_WINNING_A_BRAWL_IF_YOU_HAVENT_DESCRIPTION,
 				-- #else
-				description = "Awarded for winning a Random Brawl.",
+				description = AWARDED_FOR_WINNING_A_RANDOM_BRAWL_DESCRIPTION,
 				-- #endif
 			}),
 			i(164938, {	-- G.G. Gearbox
 				timeline = { ADDED_8_1_5, REMOVED_9_0_2_LAUNCH },
 				-- #if BFA
-				description = "Awarded for beating the G.G. Engineering Challenge Card encounter. You need this to complete the 'The Precious 13-Tooth Gogglegear' quest.",
+				description = AWARDED_FOR_BEATING_THE_G_G_ENGINEERING_CHALLENGE_DESCRIPTION,
 				-- #else
-				description = "Awarded for beating the G.G. Engineering Challenge Card encounter.",
+				description = AWARDED_FOR_BEATING_THE_G_G_ENGINEERING_CHALLENGE_86B7B_DESCRIPTION,
 				-- #endif
 			}),
 			i(164931, {	-- Rumbler's Purse
 				timeline = { ADDED_8_1_5, REMOVED_9_0_2_LAUNCH },
 				-- #if BFA
-				description = "Awarded for winning a Rumble. If you haven't already finished the quest chain for Bruce, save these for the 'Super Soul Splinters' quest.",
+				description = AWARDED_FOR_WINNING_A_RUMBLE_IF_YOU_HAVENT_DESCRIPTION,
 				-- #else
-				description = "Awarded for winning a Rumble.",
+				description = AWARDED_FOR_WINNING_A_RUMBLE_DESCRIPTION,
 				-- #endif
 			}),
 		}),
@@ -1316,7 +1822,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					}),
 					i(164936, {	-- Mysterious Challenge Card
 						timeline = { ADDED_8_1_5, REMOVED_9_0_2_LAUNCH },
-						description = "If you fail to kill Xan-Sallish for the 'Solving the Mystery' quest, you can buy this card again from this vendor.",
+						description = IF_YOU_FAIL_TO_KILL_XAN_SALLISH_FOR_DESCRIPTION,
 						groups = {
 							n(145782, {	-- Xan-Sallish <Blade of the Watcher>
 								i(164940, {	-- Mysterious Satchel
@@ -1500,7 +2006,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					}),
 					i(164936, {	-- Mysterious Challenge Card
 						timeline = { ADDED_8_1_5, REMOVED_9_0_2_LAUNCH },
-						description = "If you fail to kill Xan-Sallish for the 'Solving the Mystery' quest, you can buy this card again from this vendor.",
+						description = IF_YOU_FAIL_TO_KILL_XAN_SALLISH_FOR_DESCRIPTION,
 						groups = {
 							n(145782, {	-- Xan-Sallish <Blade of the Watcher>
 								i(164940, {	-- Mysterious Satchel
@@ -1518,7 +2024,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 				-- #if BFA
 				groups = {
 					i(98121, {	-- Amberseed Bun
-						description = "Throw this at Brawlers while on the 'Flaunt It If You Got It' quest.",
+						description = THROW_THIS_AT_BRAWLERS_WHILE_ON_THE_FLAUNT_DESCRIPTION,
 					}),
 				},
 				-- #endif
@@ -1531,27 +2037,27 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 				sym = { {"sub", "common_vendor", 68363} },	-- Quackenbush <Bizmo's Brawlpub Quartermaster>
 			}),
 			n(70714, {	-- Harr Grayhide <Luxury Food Vendor>
-				description = "On a Zeppelin, flying above and around the Arena.",
+				description = ON_A_ZEPPELIN_FLYING_ABOVE_AND_AROUND_THE_DESCRIPTION,
 				coord = { 41.5, 76.8, BRAWLGAR_ARENA },	-- Kergil Sparkwrench's Teleporter
 				races = HORDE_ONLY,
 				timeline = { ADDED_5_3_0, REMOVED_9_0_2_LAUNCH, ADDED_11_2_7 },
 				-- #if BFA
 				groups = {
 					i(98121, {	-- Amberseed Bun
-						description = "Throw this at Brawlers while on the 'Flaunt It If You Got It' quest.",
+						description = THROW_THIS_AT_BRAWLERS_WHILE_ON_THE_FLAUNT_DESCRIPTION,
 					}),
 				},
 				-- #endif
 			}),
 			n(70713, {	-- Haxxil Drinkmeister <Rare and Luxury Drink Vendor>
-				description = "On a Zeppelin, flying above and around the Arena.",
+				description = ON_A_ZEPPELIN_FLYING_ABOVE_AND_AROUND_THE_DESCRIPTION,
 				coord = { 41.5, 76.8, BRAWLGAR_ARENA },	-- Kergil Sparkwrench's Teleporter
 				races = HORDE_ONLY,
 				timeline = { ADDED_5_3_0, REMOVED_9_0_2_LAUNCH, ADDED_11_2_7 },
 				-- #if BFA
 				groups = {
 					i(98117, {	-- Moneybrau
-						description = "Drink this while on the 'Flaunt It If You Got It' quest.",
+						description = DRINK_THIS_WHILE_ON_THE_FLAUNT_IT_IF_DESCRIPTION,
 					}),
 				},
 				-- #endif
@@ -1563,7 +2069,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 				-- #if BFA
 				groups = {
 					i(98117, {	-- Moneybrau
-						description = "Drink this while on the 'Flaunt It If You Got It' quest.",
+						description = DRINK_THIS_WHILE_ON_THE_FLAUNT_IT_IF_DESCRIPTION,
 					}),
 				},
 				-- #endif
@@ -1574,9 +2080,9 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 				timeline = { ADDED_5_1_0 },
 				-- #if AFTER SL
 				-- #if BEFORE 11.2.7
-				description = "Even though the Brawler's Guild has closed, this vendor remains available to players.\nShirts are only available to those who have already earned them.",
+				description = EVEN_THOUGH_THE_BRAWLERS_GUILD_HAS_CLOSED_THIS_DESCRIPTION,
 				-- #else
-				description = "Shirts are available to those who have already earned them through the quests.",
+				description = SHIRTS_ARE_AVAILABLE_TO_THOSE_WHO_HAVE_ALREADY_DESCRIPTION,
 				-- #endif
 				-- #endif
 				groups = {
@@ -1593,12 +2099,12 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 							timeline = { ADDED_5_3_0, REMOVED_7_1_5 },
 							-- #if MOP
 								-- #if BEFORE 5.5.3
-								description = "While this is already in the shop, you cannot get Rank 10 until Phase 4.",
+								description = WHILE_THIS_IS_ALREADY_IN_THE_SHOP_YOU_DESCRIPTION,
 								-- #else
-								description = "Available after reaching Rank 10.",
+								description = AVAILABLE_AFTER_REACHING_RANK_DESCRIPTION,
 								-- #endif
 							-- #elseif AFTER 7.1.5
-							description = "Only available to those who had reached Rank 8 in Season 1 or Season 2.",
+							description = ONLY_AVAILABLE_TO_THOSE_WHO_HAD_REACHED_RANK_DESCRIPTION,
 							-- #endif
 						})),
 						i(259227, {	-- Brawlin' Bruno (MOUNT!)
@@ -1611,7 +2117,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 						i(93025, {	-- Clock'em (PET!)
 							timeline = { ADDED_5_3_0, REMOVED_9_0_2_LAUNCH, ADDED_11_2_7 },
 							-- #if MOP
-							description = "Available after reaching Rank 4.",
+							description = AVAILABLE_AFTER_REACHING_RANK_8E19B_DESCRIPTION,
 							-- #endif
 						}),
 						i(144394, {	-- Tylarr Gronnden (PET!)
@@ -1638,7 +2144,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					i(93858, {	-- Brawler's Bladed Claws (Pre-WoD)
 						timeline = { ADDED_5_2_0, REMOVED_6_0_2 },
 						-- #if MOP
-						description = "Available after reaching Rank 8.",
+						description = AVAILABLE_AFTER_REACHING_RANK_692D7_DESCRIPTION,
 						-- #endif
 					}),
 					i(167812, {	-- Brawler's Guild Tabard
@@ -1647,7 +2153,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					i(92948, {	-- Brawler's Razor Claws (Pre-WoD)
 						timeline = { ADDED_5_2_0, REMOVED_6_0_2 },
 						-- #if MOP
-						description = "Available after reaching Rank 8.",
+						description = AVAILABLE_AFTER_REACHING_RANK_692D7_DESCRIPTION,
 						-- #endif
 					}),
 					i(122396, {	-- Brawler's Razor Claws
@@ -1680,7 +2186,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					})),
 					TempForceMisc(i(127773, {	-- Gemcutter Module: Mastery
 						timeline = { ADDED_7_1_5, REMOVED_9_0_2_LAUNCH, ADDED_11_2_7  },
-						description = "Take this recipe to the \"Apexis Gemcutter\" in Tanaan Jungle to learn. If you have this recipe already you will need to revisit the vendor to cache the recipe.",
+						description = [[~L.TAKE_THIS_RECIPE_TO_THE_APEXIS_GEMCUTTER_IN_DESCRIPTION]],
 						requireSkill = JEWELCRAFTING,
 					})),
 					applyclassicphase(MOP_PHASE_ESCALATION, i(98080, {	-- Gorgeous Blouse
@@ -1733,9 +2239,9 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 				timeline = { ADDED_5_1_0 },
 				-- #if AFTER SL
 				-- #if BEFORE 11.2.7
-				description = "Even though the Brawler's Guild has closed, this vendor remains available to players.\nShirts are only available to those who have already earned them.",
+				description = EVEN_THOUGH_THE_BRAWLERS_GUILD_HAS_CLOSED_THIS_DESCRIPTION,
 				-- #else
-				description = "Shirts are available to those who have already earned them through the quests.",
+				description = SHIRTS_ARE_AVAILABLE_TO_THOSE_WHO_HAVE_ALREADY_DESCRIPTION,
 				-- #endif
 				-- #endif
 				groups = {
@@ -1752,12 +2258,12 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 							timeline = { ADDED_5_3_0, REMOVED_7_1_5 },
 							-- #if MOP
 								-- #if BEFORE 5.5.3
-								description = "While this is already in the shop, you cannot get Rank 10 until Phase 4.",
+								description = WHILE_THIS_IS_ALREADY_IN_THE_SHOP_YOU_DESCRIPTION,
 								-- #else
-								description = "Available after reaching Rank 10.",
+								description = AVAILABLE_AFTER_REACHING_RANK_DESCRIPTION,
 								-- #endif
 							-- #elseif AFTER 7.1.5
-							description = "Only available to those who had reached Rank 8 in Season 1 or Season 2.",
+							description = ONLY_AVAILABLE_TO_THOSE_WHO_HAD_REACHED_RANK_DESCRIPTION,
 							-- #endif
 						})),
 						i(259227, {	-- Brawlin' Bruno (MOUNT!)
@@ -1770,7 +2276,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 						i(93025, {	-- Clock'em (PET!)
 							timeline = { ADDED_7_1_5, REMOVED_9_0_2_LAUNCH, ADDED_11_2_7 },
 							-- #if MOP
-							description = "Only available after reaching Rank 4.",
+							description = ONLY_AVAILABLE_AFTER_REACHING_RANK_DESCRIPTION,
 							-- #endif
 						}),
 						i(144394, {	-- Tylarr Gronnden (PET!)
@@ -1797,7 +2303,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					i(93858, {	-- Brawler's Bladed Claws (Pre-WoD)
 						timeline = { ADDED_5_2_0, REMOVED_6_0_2 },
 						-- #if MOP
-						description = "Available after reaching Rank 8.",
+						description = AVAILABLE_AFTER_REACHING_RANK_692D7_DESCRIPTION,
 						-- #endif
 					}),
 					i(167811, {	-- Brawler's Guild Tabard
@@ -1806,7 +2312,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					i(92948, {	-- Brawler's Razor Claws (Pre-WoD)
 						timeline = { ADDED_5_2_0, REMOVED_6_0_2 },
 						-- #if MOP
-						description = "Available after reaching Rank 8.",
+						description = AVAILABLE_AFTER_REACHING_RANK_692D7_DESCRIPTION,
 						-- #endif
 					}),
 					i(122396, {	-- Brawler's Razor Claws
@@ -1839,7 +2345,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					})),
 					TempForceMisc(i(127773, {	-- Gemcutter Module: Mastery
 						timeline = { ADDED_7_1_5, REMOVED_9_0_2_LAUNCH, ADDED_11_2_7 },
-						description = "Take this recipe to the \"Apexis Gemcutter\" in Tanaan Jungle to learn. If you have this recipe already you will need to revisit the vendor to cache the recipe.",
+						description = [[~L.TAKE_THIS_RECIPE_TO_THE_APEXIS_GEMCUTTER_IN_DESCRIPTION]],
 						requireSkill = JEWELCRAFTING,
 					})),
 					applyclassicphase(MOP_PHASE_ESCALATION, i(98080, {	-- Gorgeous Blouse
@@ -2100,13 +2606,13 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					}),
 					i(142311, {	-- Free Drinks Voucher
 						-- #if BEFORE SL
-						description = "Use this while on the 'Flaunt It If You Got It' quest.",
+						description = USE_THIS_WHILE_ON_THE_FLAUNT_IT_IF_DESCRIPTION,
 						-- #end
 						cost = { { "c", BRAWLERS_GOLD, 1000 } },
 					}),
 					i(142318, {	-- High Roller's Contract
 						-- #if BEFORE SL
-						description = "Use this while on the 'The Financial Participation Incentive' quest.",
+						description = USE_THIS_WHILE_ON_THE_THE_FINANCIAL_PARTICIPATION_DESCRIPTION,
 						-- #endif
 						timeline = { ADDED_7_1_5, REMOVED_9_0_2_LAUNCH },
 						cost = { { "c", BRAWLERS_GOLD, 100 } },
@@ -2141,7 +2647,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					}),
 					i(142313, {	-- Zeppelin Rental Form
 						-- #if BEFORE SL
-						description = "Use this while on the 'Undercover Agent: Nugg Lumbo' quest if you do not have Rank 6 by this point.",
+						description = USE_THIS_WHILE_ON_THE_UNDERCOVER_AGENT_NUGG_DESCRIPTION,
 						-- #endif
 						cost = { { "c", BRAWLERS_GOLD, 1000 } },
 					}),
@@ -2361,13 +2867,13 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					}),
 					i(143758, {	-- Free Drinks Voucher
 						-- #if BEFORE SL
-						description = "Use this while on the 'Flaunt It If You Got It' quest.",
+						description = USE_THIS_WHILE_ON_THE_FLAUNT_IT_IF_DESCRIPTION,
 						-- #endif
 						cost = { { "c", BRAWLERS_GOLD, 1000 } },
 					}),
 					i(143762, {	-- High Roller's Contract
 						-- #if BEFORE SL
-						description = "Use this while on the 'The Financial Participation Incentive' quest.",
+						description = USE_THIS_WHILE_ON_THE_THE_FINANCIAL_PARTICIPATION_DESCRIPTION,
 						-- #endif
 						timeline = { ADDED_7_1_5, REMOVED_9_0_2_LAUNCH },
 						cost = { { "c", BRAWLERS_GOLD, 100 } },
@@ -2402,7 +2908,7 @@ root(ROOTS.WorldEvents, applyclassicphase(MOP_PHASE_LANDFALL, n(BRAWLERS_GUILD, 
 					}),
 					i(143759, {	-- VIP Room Rental Form
 						-- #if BEFORE SL
-						description = "Use this while on the 'Undercover Agent: Silent Jussho' quest if you do not have Rank 6 by this point.",
+						description = USE_THIS_WHILE_ON_THE_UNDERCOVER_AGENT_SILENT_DESCRIPTION,
 						-- #endif
 						cost = { { "c", BRAWLERS_GOLD, 1000 } },
 					}),

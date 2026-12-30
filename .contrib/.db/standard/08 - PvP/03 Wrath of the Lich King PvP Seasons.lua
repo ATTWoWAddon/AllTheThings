@@ -2,6 +2,98 @@
 --      P L A Y E R   V S   P L A Y E R      --
 -----------------------------------------------
 
+-- Descriptions used by this file.
+local AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_0C010_DESCRIPTION = createLocalizationString({
+	readable = "Awarded to members of the Arena teams during Wrath Season 1 that were in the 0.5% brack...",
+	constant = "AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_0C010_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded to members of the Arena teams during Wrath Season 1 that were in the 0.5% bracket of their battlegroup.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "授予巫妖王之怒第1赛季期间在所在战场组排名前0.5%的竞技场战队成员。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_675EE_DESCRIPTION = createLocalizationString({
+	readable = "Awarded to members of the Arena teams during Wrath Season 2 that were in the 0.5% brack...",
+	constant = "AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_675EE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded to members of the Arena teams during Wrath Season 2 that were in the 0.5% bracket of their battlegroup.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "授予巫妖王之怒第2赛季期间在所在战场组排名前0.5%的竞技场战队成员。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_A900A_DESCRIPTION = createLocalizationString({
+	readable = "Awarded to members of the Arena teams during Wrath Season 3 that were in the 0.5% brack...",
+	constant = "AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_A900A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded to members of the Arena teams during Wrath Season 3 that were in the 0.5% bracket of their battlegroup.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "授予巫妖王之怒第3赛季期间在所在战场组排名前0.5%的竞技场战队成员。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_2B819_DESCRIPTION = createLocalizationString({
+	readable = "Awarded to members of the Arena teams during Wrath Season 4 that were in the 0.5% brack...",
+	constant = "AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_2B819_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded to members of the Arena teams during Wrath Season 4 that were in the 0.5% bracket of their battlegroup.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "授予巫妖王之怒第4赛季期间在所在战场组排名前0.5%的竞技场战队成员。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_WAS_NEVER_REMOVED_FROM_THE_VENDOR_IN_DESCRIPTION = createLocalizationString({
+	readable = "This was never removed from the vendor in Classic.",
+	constant = "THIS_WAS_NEVER_REMOVED_FROM_THE_VENDOR_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This was never removed from the vendor in Classic.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该物品在经典旧世中从未从商人处下架。",
+		-- TODO: tw = "",
+	},
+});
+
 local function MarkOfWHOOOWHATNow(t)
 	-- #if BEFORE LEGION
 	-- Programmatically remove all references to Mark of Honor.
@@ -82,7 +174,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.WRATH, run(MarkOfWHOOOWHATNow, {
 						filterID = MOUNTS,
 					}),
 					i(46708, {	-- Deadly Gladiator's Frost Wyrm
-						description = "Awarded to members of the Arena teams during Wrath Season 1 that were in the 0.5% bracket of their battlegroup.",
+						description = AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_0C010_DESCRIPTION,
 					}),
 					-- #if ANYCLASSIC
 					ach(16316),	-- Challenger: Season 5
@@ -1016,7 +1108,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.WRATH, run(MarkOfWHOOOWHATNow, {
 						filterID = MOUNTS,
 					}),
 					i(46171, {	-- Furious Gladiator's Frost Wyrm
-						description = "Awarded to members of the Arena teams during Wrath Season 2 that were in the 0.5% bracket of their battlegroup.",
+						description = AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_675EE_DESCRIPTION,
 					}),
 					-- #if ANYCLASSIC
 					ach(17418),	-- Challenger: Season 6
@@ -1388,7 +1480,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.WRATH, run(MarkOfWHOOOWHATNow, {
 						filterID = MOUNTS,
 					}),
 					i(47840, {	-- Relentless Gladiator's Frost Wyrm
-						description = "Awarded to members of the Arena teams during Wrath Season 3 that were in the 0.5% bracket of their battlegroup.",
+						description = AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_A900A_DESCRIPTION,
 					}),
 					-- #if ANYCLASSIC
 					ach(18547),	-- Challenger: Season 7
@@ -1766,7 +1858,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.WRATH, run(MarkOfWHOOOWHATNow, {
 						filterID = MOUNTS,
 					}),
 					i(50435, {	-- Wrathful Gladiator's Frost Wyrm
-						description = "Awarded to members of the Arena teams during Wrath Season 4 that were in the 0.5% bracket of their battlegroup.",
+						description = AWARDED_TO_MEMBERS_OF_THE_ARENA_TEAMS_DURING_2B819_DESCRIPTION,
 					}),
 					-- #if ANYCLASSIC
 					ach(18548),	-- Rival: Season 8
@@ -2083,7 +2175,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.WRATH, run(MarkOfWHOOOWHATNow, {
 					i(51534, {	-- Wrathful Gladiator's Tabard
 						-- #if ANYCLASSIC
 						-- #if AFTER CATA
-						description = "This was never removed from the vendor in Classic.",
+						description = THIS_WAS_NEVER_REMOVED_FROM_THE_VENDOR_IN_DESCRIPTION,
 						-- #endif
 						-- #endif
 					}),

@@ -1,6 +1,459 @@
 -----------------------------------------------------
 --       P R O F E S S I O N S   M O D U L E       --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local BLACKER_LOTUS_IS_A_SPECIAL_NODE_AT_THE_DESCRIPTION = createLocalizationString({
+	readable = "Blacker Lotus is a special node at the given coords which can take days to respawn. Thi...",
+	constant = "BLACKER_LOTUS_IS_A_SPECIAL_NODE_AT_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Blacker Lotus is a special node at the given coords which can take days to respawn. This location also has a group of un-gatherable Black Lotuses.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "黑莲花是所给坐标处的一个特殊采集点，可能需要数天才会重新刷新。该地点还有一簇无法采集的黑莲花。",
+		-- TODO: tw = "",
+	},
+});
+local FOUND_ALL_OVER_ALTERAC_MOUNTAINS_DESCRIPTION = createLocalizationString({
+	readable = "Found all over Alterac Mountains",
+	constant = "FOUND_ALL_OVER_ALTERAC_MOUNTAINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Found all over Alterac Mountains",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在奥特兰克山脉各处找到",
+		-- TODO: tw = "",
+	},
+});
+local ALTHOUGH_THIS_CAN_BE_FOUND_ALL_OVER_SHADOWMOON_DESCRIPTION = createLocalizationString({
+	readable = "Although this can be found all over Shadowmoon Valley, the more efficient farm is the l...",
+	constant = "ALTHOUGH_THIS_CAN_BE_FOUND_ALL_OVER_SHADOWMOON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Although this can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "虽然可以在影月谷各处找到它，但在所给坐标处采集效率更高。",
+		-- TODO: tw = "",
+	},
+});
+local FARM_AROUND_AETHRILS_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "Farm around 1000-4000 Aethrils to make this quest spawn.",
+	constant = "FARM_AROUND_AETHRILS_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Farm around 1000-4000 Aethrils to make this quest spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "采集大约1000-4000个安瑟瑞尔，即可使此任务刷新。",
+		-- TODO: tw = "",
+	},
+});
+local FARM_AROUND_DREAMLEAVES_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "Farm around 1000-4000 Dreamleaves to make this quest spawn.",
+	constant = "FARM_AROUND_DREAMLEAVES_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Farm around 1000-4000 Dreamleaves to make this quest spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "采集大约1000-4000株梦叶草，即可使此任务刷新。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_OBTAINING_ALL_OTHER_HERBS_AT_RANK_DESCRIPTION = createLocalizationString({
+	readable = "Available after obtaining All other herbs at Rank 1.",
+	constant = "AVAILABLE_AFTER_OBTAINING_ALL_OTHER_HERBS_AT_RANK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after obtaining All other herbs at Rank 1.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在获得所有其他草药的1级后可用。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_AFTER_OBTAINING_ALL_OTHER_HERBS_AT_RANK_B0B09_DESCRIPTION = createLocalizationString({
+	readable = "Available after obtaining All other herbs at Rank 2.",
+	constant = "AVAILABLE_AFTER_OBTAINING_ALL_OTHER_HERBS_AT_RANK_B0B09_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available after obtaining All other herbs at Rank 2.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在获得所有其他草药的2级后可用。",
+		-- TODO: tw = "",
+	},
+});
+local FARM_AROUND_FJARNSKAGGLS_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "Farm around 1000-4000 Fjarnskaggls to make this quest spawn.",
+	constant = "FARM_AROUND_FJARNSKAGGLS_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Farm around 1000-4000 Fjarnskaggls to make this quest spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "采集大约1000-4000株峡湾草，即可使此任务刷新。",
+		-- TODO: tw = "",
+	},
+});
+local FARM_AROUND_FOXFLOWERS_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION = createLocalizationString({
+	readable = "Farm around 1000-4000 Foxflowers to make this quest spawn.",
+	constant = "FARM_AROUND_FOXFLOWERS_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Farm around 1000-4000 Foxflowers to make this quest spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "采集大约1000-4000株狐尾花，即可使此任务刷新。",
+		-- TODO: tw = "",
+	},
+});
+local FARM_AROUND_STARLIGHT_ROSES_TO_MAKE_THIS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Farm around 1000-4000 Starlight Roses to make this quest spawn.",
+	constant = "FARM_AROUND_STARLIGHT_ROSES_TO_MAKE_THIS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Farm around 1000-4000 Starlight Roses to make this quest spawn.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "采集大约1000-4000株星光玫瑰，即可使此任务刷新。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_KUL_TIRAN_HERBALISM_DESCRIPTION = createLocalizationString({
+	readable = "Requires 50 Kul Tiran Herbalism.",
+	constant = "REQUIRES_KUL_TIRAN_HERBALISM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 50 Kul Tiran Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要50点库尔提拉斯草药学。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_ZANDALARI_HERBALISM_DESCRIPTION = createLocalizationString({
+	readable = "Requires 50 Zandalari Herbalism.",
+	constant = "REQUIRES_ZANDALARI_HERBALISM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 50 Zandalari Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要50点赞达拉草药学。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_DROP_FROM_AKUNDAS_BITE_AT_ANY_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from Akunda's Bite at any herbalism level. You can only turn it in at Lev...",
+	constant = "THIS_CAN_DROP_FROM_AKUNDAS_BITE_AT_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from |cFFFFD700Akunda's Bite|r at any herbalism level. You can only turn it in at Level 150 Kul Tiran / Zandalari Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品可在任何草药学等级从|cFFFFD700阿昆达之咬|r中掉落。你只能在库尔提拉斯/赞达拉草药学达到150级时上交。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_KUL_TIRAN_HERBALISM_EFE76_DESCRIPTION = createLocalizationString({
+	readable = "Requires 100 Kul Tiran Herbalism.",
+	constant = "REQUIRES_KUL_TIRAN_HERBALISM_EFE76_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 100 Kul Tiran Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要100点库尔提拉斯草药学。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_ZANDALARI_HERBALISM_DA1CE_DESCRIPTION = createLocalizationString({
+	readable = "Requires 100 Zandalari Herbalism.",
+	constant = "REQUIRES_ZANDALARI_HERBALISM_DA1CE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 100 Zandalari Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要100点赞达拉草药学。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_DROP_FROM_ANCHOR_WEED_AT_ANY_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from Anchor Weed at any herbalism level. You can only turn it in at Level...",
+	constant = "THIS_CAN_DROP_FROM_ANCHOR_WEED_AT_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from |cFFFFD700Anchor Weed|r at any herbalism level. You can only turn it in at Level 150 Kul Tiran Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品可在任何草药学等级从|cFFFFD700锚草|r中掉落。你只能在库尔提拉斯草药学达到150级时上交。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_DROP_FROM_ANCHOR_WEED_AT_ANY_16FF1_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from Anchor Weed at any herbalism level. You can only turn it in at Level...",
+	constant = "THIS_CAN_DROP_FROM_ANCHOR_WEED_AT_ANY_16FF1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from |cFFFFD700Anchor Weed|r at any herbalism level. You can only turn it in at Level 150 Zandalari Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品可在任何草药学等级从|cFFFFD700锚草|r中掉落。你只能在赞达拉草药学达到150级时上交。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_KUL_TIRAN_HERBALISM_BA7E6_DESCRIPTION = createLocalizationString({
+	readable = "Requires 150 Kul Tiran Herbalism.",
+	constant = "REQUIRES_KUL_TIRAN_HERBALISM_BA7E6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 150 Kul Tiran Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要150点库尔提拉斯草药学。",
+		-- TODO: tw = "",
+	},
+});
+local REQUIRES_ZANDALARI_HERBALISM_393F6_DESCRIPTION = createLocalizationString({
+	readable = "Requires 150 Zandalari Herbalism.",
+	constant = "REQUIRES_ZANDALARI_HERBALISM_393F6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires 150 Zandalari Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要150点赞达拉草药学。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_DROP_FROM_SIRENS_POLLEN_AT_ANY_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from Siren's Pollen at any herbalism level. You can only turn it in at Le...",
+	constant = "THIS_CAN_DROP_FROM_SIRENS_POLLEN_AT_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 50 Kul Tiran Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品可在任何草药学等级从|cFFFFD700塞壬花粉|r中掉落。你只能在库尔提拉斯草药学达到50级时上交。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_DROP_FROM_SIRENS_POLLEN_AT_ANY_B049A_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from Siren's Pollen at any herbalism level. You can only turn it in at Le...",
+	constant = "THIS_CAN_DROP_FROM_SIRENS_POLLEN_AT_ANY_B049A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 50 Zandalari Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品可在任何草药学等级从|cFFFFD700塞壬花粉|r中掉落。你只能在赞达拉草药学达到50级时上交。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_DROP_FROM_SIRENS_POLLEN_AT_ANY_6781B_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from Siren's Pollen at any herbalism level. You can only turn it in at Le...",
+	constant = "THIS_CAN_DROP_FROM_SIRENS_POLLEN_AT_ANY_6781B_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 150 Zandalari Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品可在任何草药学等级从|cFFFFD700塞壬花粉|r中掉落。你只能在赞达拉草药学达到150级时上交。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_DROP_FROM_WINTERS_KISS_AT_ANY_DESCRIPTION = createLocalizationString({
+	readable = "This can drop from Winter's Kiss at any herbalism level. You can only turn it in at Lev...",
+	constant = "THIS_CAN_DROP_FROM_WINTERS_KISS_AT_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can drop from |cFFFFD700Winter's Kiss|r at any herbalism level. You can only turn it in at Level 150 Kul Tiran / Zandalari Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品可在任何草药学等级从|cFFFFD700冬吻花|r中掉落。你只能在库尔提拉斯/赞达拉草药学达到150级时上交。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_CC9FE_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be picked up PRIOR to learning Dragon Isles Herbalism.",
+	constant = "THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_CC9FE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be picked up PRIOR to learning Dragon Isles Herbalism.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务只能在学会巨龙群岛草药学之前接取。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_THE_FIRST_TIME_YOU_HARVEST_PHANTOM_BLOOM_DESCRIPTION = createLocalizationString({
+	readable = "Obtained the first time you harvest Phantom Bloom.",
+	constant = "OBTAINED_THE_FIRST_TIME_YOU_HARVEST_PHANTOM_BLOOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained the first time you harvest Phantom Bloom.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "首次采集幻影花时获得。",
+		-- TODO: tw = "",
+	},
+});
+
 local function LifebloodRank(rankID)
 	-- #if BEFORE CATA
 	local rankID = rankID-1
@@ -73,7 +526,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				),
 			}),
 			o(176589, {	-- Black Lotus
-				description = "Black Lotus is a rare spawn, and can spawn in place of other herbs.",
+				description = [[~L.BLACK_LOTUS_IS_A_RARE_SPAWN_AND_CAN_DESCRIPTION]],
 				-- #if BEFORE 8.0.0
 				learnedAt = 300,
 				-- #endif
@@ -91,7 +544,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				sym = gather(13468),	-- Black Lotus
 			}),
 			o(253069, {	-- Blacker Lotus
-				description = "Blacker Lotus is a special node at the given coords which can take days to respawn. This location also has a group of un-gatherable Black Lotuses.",
+				description = BLACKER_LOTUS_IS_A_SPECIAL_NODE_AT_THE_DESCRIPTION,
 				coord = { 74.8, 54.5, EASTERN_PLAGUELANDS },	-- Light's Hope Chapel
 				-- #if BEFORE 8.0.0
 				learnedAt = 300,
@@ -384,7 +837,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			}),
 			o(206085, {	-- Frozen Herb (Hillsbrad Foothills)
 				coord = { 47.0, 26.0, HILLSBRAD_FOOTHILLS },	-- Alterac Mountains
-				description = "Found all over Alterac Mountains",
+				description = FOUND_ALL_OVER_ALTERAC_MOUNTAINS_DESCRIPTION,
 				-- #if BEFORE 6.0.0
 				learnedAt = 125,
 				-- #endif
@@ -1024,7 +1477,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				),
 			}),
 			o(181271, {	-- Dreaming Glory
-				description = "Found near edges and highly uneven terrain.",
+				description = [[~L.FOUND_NEAR_EDGES_AND_HIGHLY_UNEVEN_TERRAIN_DESCRIPTION]],
 				-- #if BEFORE 6.0.0
 				learnedAt = 315,
 				-- #endif
@@ -1159,7 +1612,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				),
 			}),
 			o(181280, {	-- Nightmare Vine
-				description = "Although this can be found all over Shadowmoon Valley, the more efficient farm is the listed coordinates.",
+				description = ALTHOUGH_THIS_CAN_BE_FOUND_ALL_OVER_SHADOWMOON_DESCRIPTION,
 				coords = {
 					{ 63.9, 68.3, BLADES_EDGE_MOUNTAINS },	-- Death's Door
 					{ 34.8, 40.4, BLADES_EDGE_MOUNTAINS },	-- Forge Camp: Wrath
@@ -1216,7 +1669,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				),
 			}),
 			o(181277, {	-- Terocone
-				description = "Found near the base of trees.",
+				description = [[~L.FOUND_NEAR_THE_BASE_OF_TREES_DESCRIPTION]],
 				coords = {
 					{ 43.4, 55.8, SHADOWMOON_VALLEY },	-- Sketh'lon Base Camp
 					{ 36.5, 32.5, SHADOWMOON_VALLEY },	-- Sketh'lon Wreckage
@@ -1332,7 +1785,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					{ 48.8, 48.4, DRAGONBLIGHT },	-- Ruby Dragonshrine
 					{ 63.5, 72.5, DRAGONBLIGHT },	-- Emerald Dragonshrine
 				},
-				description = "Found on grassy terrain.",
+				description = [[~L.FOUND_ON_GRASSY_TERRAIN_DESCRIPTION]],
 				-- #if BEFORE 6.0.0
 				learnedAt = 350,
 				-- #endif
@@ -1399,7 +1852,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				}),
 			}),
 			o(190170, {	-- Talandra's Rose
-				description = "Found around the lower tiers of Zul'Drak.",
+				description = [[~L.FOUND_AROUND_THE_LOWER_TIERS_OF_ZULDRAK_DESCRIPTION]],
 				coord = { 33.2, 66.7, ZULDRAK },	-- Lower Zul'Drak
 				-- #if BEFORE 6.0.0
 				learnedAt = 385,
@@ -1423,7 +1876,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				}),
 			}),
 			o(190169, {	-- Tiger Lily
-				description = "Found around inland waters and waterways.",
+				description = [[~L.FOUND_AROUND_INLAND_WATERS_AND_WATERWAYS_DESCRIPTION]],
 				coord = { 51.6, 45.0, BOREAN_TUNDRA },	-- Lake Kum'uya
 				-- #if BEFORE 6.0.0
 				learnedAt = 375,
@@ -1452,7 +1905,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 	expansion(EXPANSION.CATA, {
 		n(GATHERING_HEADER, {
 			o(202749, {	-- Azshara's Veil
-				description = "Can be found near and in waters.",
+				description = [[~L.CAN_BE_FOUND_NEAR_AND_IN_WATERS_DESCRIPTION]],
 				-- #if BEFORE 6.0.0
 				learnedAt = 425,
 				-- #endif
@@ -1467,7 +1920,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				),
 			}),
 			o(202747, {	-- Cinderbloom
-				description = "Mount Hyjal is the better place to look for these.",
+				description = [[~L.MOUNT_HYJAL_IS_THE_BETTER_PLACE_TO_LOOK_DESCRIPTION]],
 				-- #if BEFORE 6.0.0
 				learnedAt = 425,
 				-- #endif
@@ -1504,7 +1957,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					{ 50.4, 35.4, VASHJIR_SHIMMERING_EXPANSE },	-- Silver Tide Trench, beneath
 					{ 38.3, 64.1, VASHJIR_SHIMMERING_EXPANSE },	-- Quel'Dormir Gardens
 				},
-				description = "Can be found near the base of vegetation and structures.",
+				description = [[~L.CAN_BE_FOUND_NEAR_THE_BASE_OF_VEGETATION_DESCRIPTION]],
 				-- #if BEFORE 6.0.0
 				learnedAt = 425,
 				-- #endif
@@ -2234,7 +2687,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(40017, {	-- A Slip of the Hand
-					description = "Farm around 1000-4000 Aethrils to make this quest spawn.",
+					description = FARM_AROUND_AETHRILS_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION,
 					sourceQuests = { 40016 },	-- Desperation Breeds Ingenuity
 					groups = {
 						r(193294),	-- Aethril [Rank 3]
@@ -2313,7 +2766,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					qs = 129141,	-- Blight-Choked Herb (QS!)
 				}),
 				q(40023, {	-- The Last Straw
-					description = "Farm around 1000-4000 Dreamleaves to make this quest spawn.",
+					description = FARM_AROUND_DREAMLEAVES_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION,
 					sourceQuests = { 40022 },	-- Choked by Nightmare
 					provider = { "n", 98135 },	-- Wildcrafter Osme <Herbalism Trainer>
 					coord = { 54.0, 73.9, VALSHARAH },
@@ -2357,7 +2810,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(40041, {	-- Felwort Analysis
-					description = "Available after obtaining All other herbs at Rank 1.",
+					description = AVAILABLE_AFTER_OBTAINING_ALL_OTHER_HERBS_AT_RANK_DESCRIPTION,
 					sourceQuests = {
 						40040,	-- Felwort Sample
 						40014,	-- Spayed by the Spade (Aethril)
@@ -2376,7 +2829,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(40042, {	-- The Emerald Nightmare: Felwort Mastery
-					description = "Available after obtaining All other herbs at Rank 2.",
+					description = AVAILABLE_AFTER_OBTAINING_ALL_OTHER_HERBS_AT_RANK_B0B09_DESCRIPTION,
 					sourceQuests = {
 						40041,	-- Felwort Analysis
 						40016,	-- Desperation Breeds Ingenuity (Aethril)
@@ -2424,7 +2877,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(40032, {	-- The Missing Page
-					description = "Farm around 1000-4000 Fjarnskaggls to make this quest spawn.",
+					description = FARM_AROUND_FJARNSKAGGLS_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION,
 					sourceQuests = { 40031 },	-- Vrykul Herblore
 					qs = 129142,	-- Runed Journal Page (QS!)
 				}),
@@ -2466,7 +2919,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(40028, {	-- The Pied Picker
-					description = "Farm around 1000-4000 Foxflowers to make this quest spawn.",
+					description = FARM_AROUND_FOXFLOWERS_TO_MAKE_THIS_QUEST_SPAWN_DESCRIPTION,
 					sourceQuests = { 40026 },	-- Chase the Culprit
 					qs = 129278,	-- Foxflower Scent Gland (QS!)
 					groups = {
@@ -2504,7 +2957,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(40038, {	-- Insane Ramblings
-					description = "Farm around 1000-4000 Starlight Roses to make this quest spawn.",
+					description = FARM_AROUND_STARLIGHT_ROSES_TO_MAKE_THIS_QUEST_DESCRIPTION,
 					sourceQuests = { 40037 },	-- The Spade's Blade
 					qs = 129143,	-- Scribbled Ramblings (QS!)
 				}),
@@ -2737,14 +3190,14 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			maps = { VOLDUN },
 			groups = {
 				q(51398, {	-- An Unusual Mentor [A]
-					description = "Requires 50 Kul Tiran Herbalism.",
+					description = REQUIRES_KUL_TIRAN_HERBALISM_DESCRIPTION,
 					provider = { "n", 136096 },	-- Declan Senal
 					coord = { 70.45, 5.13, BORALUS },
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
 				}),
 				q(51432, {	-- An Unusual Mentor [H]
-					description = "Requires 50 Zandalari Herbalism.",
+					description = REQUIRES_ZANDALARI_HERBALISM_DESCRIPTION,
 					provider = { "n", 122704 },	-- Jahden Fla
 					coord = { 42.2, 35.6, DAZARALOR },
 					races = HORDE_ONLY,
@@ -2772,7 +3225,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(51404, {	-- What Happens Next
-					description = "This can drop from |cFFFFD700Akunda's Bite|r at any herbalism level. You can only turn it in at Level 150 Kul Tiran / Zandalari Herbalism.",
+					description = THIS_CAN_DROP_FROM_AKUNDAS_BITE_AT_ANY_DESCRIPTION,
 					sourceQuests = { 51408 },	-- Giving Back to Nature
 					qs = 160117,	-- Fully Charged Lightning Pod (QS!)
 					groups = {
@@ -2799,7 +3252,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			},
 			groups = {
 				q(51016, {	-- Seeking More Knowledge
-					description = "Requires 100 Kul Tiran Herbalism.",
+					description = REQUIRES_KUL_TIRAN_HERBALISM_EFE76_DESCRIPTION,
 					provider = { "n", 136096 },	-- Declan Senal
 					coord = { 70.45, 5.13, BORALUS },
 					maps = { 1015, 1016, 1017, 1018, 1029 },	-- Waycrest Manor
@@ -2810,7 +3263,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(51482, {	-- Seeking More Knowledge [H]
-					description = "Requires 100 Zandalari Herbalism.",
+					description = REQUIRES_ZANDALARI_HERBALISM_DA1CE_DESCRIPTION,
 					provider = { "n", 122704 },	-- Jahden Fla
 					coord = { 42.2, 35.6, DAZARALOR },
 					maps = { 1015, 1016, 1017, 1018, 1029 },	-- Waycrest Manor
@@ -2821,13 +3274,13 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(51360, {	-- Enormous Anchor Pod [A]
-					description = "This can drop from |cFFFFD700Anchor Weed|r at any herbalism level. You can only turn it in at Level 150 Kul Tiran Herbalism.",
+					description = THIS_CAN_DROP_FROM_ANCHOR_WEED_AT_ANY_DESCRIPTION,
 					sourceQuests = { 51016 },	-- Seeking More Knowledge [A]
 					qs = 160035,	-- Enormous Anchor Pod (QS!)
 					races = ALLIANCE_ONLY,
 				}),
 				q(51480, {	-- Enormous Anchor Pod [H]
-					description = "This can drop from |cFFFFD700Anchor Weed|r at any herbalism level. You can only turn it in at Level 150 Zandalari Herbalism.",
+					description = THIS_CAN_DROP_FROM_ANCHOR_WEED_AT_ANY_16FF1_DESCRIPTION,
 					sourceQuests = { 51482 },	-- Seeking More Knowledge [H]
 					provider = { "i", 160035 },	-- Enormous Anchor Pod
 					races = HORDE_ONLY,
@@ -2836,7 +3289,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(51361, {	-- More Anchor Pods [A]
-					description = "Requires 150 Kul Tiran Herbalism.",
+					description = REQUIRES_KUL_TIRAN_HERBALISM_BA7E6_DESCRIPTION,
 					sourceQuests = { 51360 },	-- Enormous Anchor Pod [A]
 					provider = { "n", 136096 },	-- Declan Senal
 					coord = { 70.45, 5.13, BORALUS },
@@ -2847,7 +3300,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(51481, {	-- More Anchor Pods [H]
-					description = "Requires 150 Zandalari Herbalism.",
+					description = REQUIRES_ZANDALARI_HERBALISM_393F6_DESCRIPTION,
 					sourceQuests = { 51480 },	-- Enormous Anchor Pod [H]
 					provider = { "n", 122704 },	-- Jahden Fla
 					coord = { 42.2, 35.6, DAZARALOR },
@@ -2877,7 +3330,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			},
 			groups = {
 				q(48753, {	-- Emergency Transplants [A]
-					description = "Requires 50 Kul Tiran Herbalism.",
+					description = REQUIRES_KUL_TIRAN_HERBALISM_DESCRIPTION,
 					provider = { "n", 136096 },	-- Declan Senal
 					coord = { 70.45, 5.13, BORALUS },
 					races = ALLIANCE_ONLY,
@@ -2886,7 +3339,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(51230, {	-- Emergency Transplants [H]
-					description = "Requires 50 Zandalari Herbalism.",
+					description = REQUIRES_ZANDALARI_HERBALISM_DESCRIPTION,
 					provider = { "n", 122704 },	-- Jahden Fla
 					coord = { 42.2, 35.6, DAZARALOR },
 					races = HORDE_ONLY,
@@ -2895,7 +3348,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(48754, {	-- Breaking the Food Chain [A]
-					description = "Requires 150 Kul Tiran Herbalism.",
+					description = REQUIRES_KUL_TIRAN_HERBALISM_BA7E6_DESCRIPTION,
 					sourceQuests = { 48753 },	-- Emergency Transplants [A]
 					provider = { "n", 136096 },	-- Declan Senal
 					coord = { 70.45, 5.13, BORALUS },
@@ -2905,7 +3358,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(51243, {	-- Breaking the Food Chain [H]
-					description = "Requires 150 Zandalari Herbalism.",
+					description = REQUIRES_ZANDALARI_HERBALISM_393F6_DESCRIPTION,
 					sourceQuests = { 51230 },	-- Emergency Transplants
 					provider = { "n", 122704 },	-- Jahden Fla
 					coord = { 42.2, 35.6, DAZARALOR },
@@ -2934,7 +3387,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			},
 			groups = {
 				q(51365, {	-- Cultural Significance [A]
-					description = "Requires 50 Kul Tiran Herbalism.",
+					description = REQUIRES_KUL_TIRAN_HERBALISM_DESCRIPTION,
 					provider = { "n", 136096 },	-- Declan Senal
 					coord = { 70.45, 5.13, BORALUS },
 					races = ALLIANCE_ONLY,
@@ -2943,7 +3396,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(51498, {	-- Cultural Significance [H]
-					description = "Requires 50 Zandalari Herbalism.",
+					description = REQUIRES_ZANDALARI_HERBALISM_DESCRIPTION,
 					provider = { "n", 122704 },	-- Jahden Fla
 					coord = { 42.2, 35.6, DAZARALOR },
 					races = HORDE_ONLY,
@@ -2952,7 +3405,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(48769, {	-- Gathering Mementos [A]
-					description = "Requires 150 Kul Tiran Herbalism.",
+					description = REQUIRES_KUL_TIRAN_HERBALISM_BA7E6_DESCRIPTION,
 					sourceQuests = { 51365 },	-- Cultural Significance [A]
 					provider = { "n", 136096 },	-- Declan Senal
 					coord = { 70.45, 5.13, BORALUS },
@@ -2963,7 +3416,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(51503, {	-- Gathering Mementos [H]
-					description = "Requires 150 Zandalari Herbalism.",
+					description = REQUIRES_ZANDALARI_HERBALISM_393F6_DESCRIPTION,
 					sourceQuests = { 51498 },	-- Cultural Significance [H]
 					provider = { "n", 122704 },	-- Jahden Fla
 					coord = { 42.2, 35.6, DAZARALOR },
@@ -2993,17 +3446,17 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			},
 			groups = {
 				q(51312, {	-- Aromatic Pollenator [A]
-					description = "This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 50 Kul Tiran Herbalism.",
+					description = THIS_CAN_DROP_FROM_SIRENS_POLLEN_AT_ANY_DESCRIPTION,
 					qs = 159877,	-- Dead Pollen-Covered Bee (QS!)
 					races = ALLIANCE_ONLY,
 				}),
 				q(51447, {	-- Aromatic Pollenator [H]
-					description = "This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 50 Zandalari Herbalism.",
+					description = THIS_CAN_DROP_FROM_SIRENS_POLLEN_AT_ANY_B049A_DESCRIPTION,
 					qs = 160250,	-- Dead Pollen-Covered Bee (QS!)
 					races = HORDE_ONLY,
 				}),
 				q(51313, {	-- Learn From the Best [A]
-					description = "Requires 50 Kul Tiran Herbalism.",
+					description = REQUIRES_KUL_TIRAN_HERBALISM_DESCRIPTION,
 					sourceQuests = { 51312 },	-- Aromatic Pollenator [A]
 					provider = { "n", 136096 },	-- Declan Senal
 					coord = { 70.45, 5.13, BORALUS },
@@ -3014,7 +3467,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(51448, {	-- Learn From the Best [H]
-					description = "Requires 50 Zandalari Herbalism.",
+					description = REQUIRES_ZANDALARI_HERBALISM_DESCRIPTION,
 					sourceQuests = { 51447 },	-- Aromatic Pollenator [H]
 					provider = { "n", 122704 },	-- Jahden Fla
 					coord = { 42.2, 35.6, DAZARALOR },
@@ -3025,19 +3478,19 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(48758, {	-- Disgustingly Damp Flower [A]
-					description = "This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 150 Zandalari Herbalism.",
+					description = THIS_CAN_DROP_FROM_SIRENS_POLLEN_AT_ANY_6781B_DESCRIPTION,
 					sourceQuests = { 51313 },	-- Learn From the Best
 					qs = 159956,	-- Disgustingly Damp Flower (QS!)
 					races = ALLIANCE_ONLY,
 				}),
 				q(51451, {	-- Disgustingly Damp Flower [H]
-					description = "This can drop from |cFFFFD700Siren's Pollen|r at any herbalism level. You can only turn it in at Level 150 Zandalari Herbalism.",
+					description = THIS_CAN_DROP_FROM_SIRENS_POLLEN_AT_ANY_6781B_DESCRIPTION,
 					sourceQuests = { 51448 },	-- Learn From the Best
 					qs = 160301,	-- Disgustingly Damp Flower (QS!)
 					races = HORDE_ONLY,
 				}),
 				q(48755, {	-- Pollen Punching [A]
-					description = "Requires 150 Kul Tiran Herbalism.",
+					description = REQUIRES_KUL_TIRAN_HERBALISM_BA7E6_DESCRIPTION,
 					sourceQuests = { 48758 },	-- Disgustingly Damp Flower [A]
 					provider = { "n", 136096 },	-- Declan Senal
 					coord = { 70.45, 5.13, BORALUS },
@@ -3048,7 +3501,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(51452, {	-- Pollen Punching [H]
-					description = "Requires 150 Zandalari Herbalism.",
+					description = REQUIRES_ZANDALARI_HERBALISM_393F6_DESCRIPTION,
 					sourceQuests = { 48758 },	-- Disgustingly Damp Flower [H]
 					provider = { "n", 122704 },	-- Jahden Fla
 					coord = { 42.2, 35.6, DAZARALOR },
@@ -3077,7 +3530,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			},
 			groups = {
 				q(48756, {	-- Here in Spirit [A]
-					description = "Requires 50 Kul Tiran Herbalism.",
+					description = REQUIRES_KUL_TIRAN_HERBALISM_DESCRIPTION,
 					provider = { "n", 136096 },	-- Declan Senal
 					coord = { 70.45, 5.13, BORALUS },
 					races = ALLIANCE_ONLY,
@@ -3087,7 +3540,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(51464, {	-- Here in Spirit [H]
-					description = "Requires 50 Zandalari Herbalism.",
+					description = REQUIRES_ZANDALARI_HERBALISM_DESCRIPTION,
 					provider = { "n", 122704 },	-- Jahden Fla
 					coord = { 42.2, 35.6, DAZARALOR },
 					races = HORDE_ONLY,
@@ -3097,7 +3550,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(48757, {	-- Ghost Busting [A]
-					description = "Requires 150 Kul Tiran Herbalism.",
+					description = REQUIRES_KUL_TIRAN_HERBALISM_BA7E6_DESCRIPTION,
 					sourceQuests = { 48756 },	-- Here in Spirit [A]
 					provider = { "n", 136096 },	-- Declan Senal
 					coord = { 70.45, 5.13, BORALUS },
@@ -3107,7 +3560,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(51478, {	-- Ghost Busting [H]
-					description = "Requires 150 Zandalari Herbalism.",
+					description = REQUIRES_ZANDALARI_HERBALISM_393F6_DESCRIPTION,
 					sourceQuests = { 51464 },	-- Here in Spirit [H]
 					provider = { "n", 122704 },	-- Jahden Fla
 					coord = { 42.2, 35.6, DAZARALOR },
@@ -3124,14 +3577,14 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			maps = { DRUSTVAR },
 			groups = {
 				q(48762, {	-- Meet Sweetflower [A]
-					description = "Requires 50 Kul Tiran Herbalism.",
+					description = REQUIRES_KUL_TIRAN_HERBALISM_DESCRIPTION,
 					provider = { "n", 136096 },	-- Declan Senal
 					coord = { 70.45, 5.13, BORALUS },
 					races = ALLIANCE_ONLY,
 					isBreadcrumb = true,
 				}),
 				q(51446, {	-- Meet Sweetflower [H]
-					description = "Requires 50 Zandalari Herbalism.",
+					description = REQUIRES_ZANDALARI_HERBALISM_DESCRIPTION,
 					provider = { "n", 122704 },	-- Jahden Fla
 					coord = { 42.2, 35.6, DAZARALOR },
 					races = HORDE_ONLY,
@@ -3153,7 +3606,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 					},
 				}),
 				q(48763, {	-- The Frigid Boon
-					description = "This can drop from |cFFFFD700Winter's Kiss|r at any herbalism level. You can only turn it in at Level 150 Kul Tiran / Zandalari Herbalism.",
+					description = THIS_CAN_DROP_FROM_WINTERS_KISS_AT_ANY_DESCRIPTION,
 					sourceQuests = { 51376 },	-- Can't Teach on an Empty Stomach
 					qs = 160064,	-- The Frigid Boon (QS!)
 					groups = {
@@ -4996,7 +5449,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 		})),
 		n(QUESTS, {
 			q(70364, {	-- Dragon Isles Herbalism
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Herbalism.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_CC9FE_DESCRIPTION,
 				provider = { "n", 192010 },	-- Szarostrasza <Herbalism Trainer>
 				coord = { 57.4, 65.8, THE_WAKING_SHORES },
 				lockCriteria = { 1,
@@ -5005,7 +5458,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 				},
 			}),
 			q(72243, {	-- Dragon Isles Herbalism
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Herbalism.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_CC9FE_DESCRIPTION,
 				provider = { "n", 192549 },	-- Feilin Kuan
 				coord = { 76.8, 34.0, THE_WAKING_SHORES },
 				lockCriteria = { 1,
@@ -5057,7 +5510,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			q(70615),	-- The Case of the Missing Herbs
 		})),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.DF.HERBALISM, 1 }} }, {
 				r(391088),	-- Refine Herbs++
 				r(391089),	-- Refine Herbs+++
@@ -5073,7 +5526,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			i(199115),	-- Herbalism Field Notes
 			q(74107, {	-- DF Inscription Order: Herbalism
 				name = "DF Inscription Order: Herbalism",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 194704 },	-- Draconic Treatise on Herbalism
 			}),
 			q(71857, {	-- DF Weekly Herbalism Knowledgepoint #1
@@ -6566,7 +7019,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			q(82916),	-- When Fungi Bloom
 		})),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.TWW.HERBALISM, 1 }} }, {
 				r(442990),	-- Empowered Mulch
 				r(442989),	-- Imbued Mulch
@@ -6589,7 +7042,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 		})),
 		n(QUESTS, {
 			q(91451, {	-- Stalk Market
-				description = "Obtained the first time you harvest Phantom Bloom.",
+				description = OBTAINED_THE_FIRST_TIME_YOU_HARVEST_PHANTOM_BLOOM_DESCRIPTION,
 				providers = {
 					{ "o", 527489 },	-- Lush Phantom Bloom
 					{ "o", 527488 },	-- Phantom Bloom
@@ -6665,7 +7118,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			i(224817),	-- Algari Herbalism Notes
 			q(83729, {	-- TWW Inscription Order: Herbalism
 				name = "TWW Inscription Order: Herbalism",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 222552 },	-- Algari Treatise on Herbalism
 			}),
 			q(81416, {	-- TWW Weekly Herbalism Knowledgepoint #1
@@ -7549,7 +8002,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 			q(93704),	-- Traditional Harvests
 		})),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.MID.HERBALISM, 1 }} }, {
 				r(1221181),	-- Empowered Mulch
 				r(1221172),	-- Green Thumb
@@ -7622,7 +8075,7 @@ root(ROOTS.Professions, prof(HERBALISM, bubbleDownSelf({ requireSkill = HERBALIS
 		},{
 			q(95130, {	-- MID Inscription Order: Herbalism
 				name = "MID Inscription Order: Herbalism",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 245761 },	-- Thalassian Treatise on Herbalism
 			}),
 			q(81425, {	-- Midnight Weekly Herbalism Knowledgepoint #1

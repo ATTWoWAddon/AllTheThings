@@ -2,6 +2,26 @@
 --      P L A Y E R   V S   P L A Y E R      --
 -----------------------------------------------
 
+-- Descriptions used by this file.
+local CONNECT_TWITCH_AND_BATTLE_NET_ACCOUNTS_AND_WATCH_DESCRIPTION = createLocalizationString({
+	readable = "Connect Twitch and Battle.net accounts and watch tournament streams",
+	constant = "CONNECT_TWITCH_AND_BATTLE_NET_ACCOUNTS_AND_WATCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Connect Twitch and Battle.net accounts and watch tournament streams",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "关联 Twitch 和战网账号并观看锦标赛直播",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.PVP, pvp(n(ACHIEVEMENTS, {
 	applyclassicphase(PHASE_TWO, ach(238)),	-- An Honorable Kill
 	applyclassicphase(PHASE_TWO, ach(513)),	-- 100 Honorable Kills
@@ -696,7 +716,7 @@ root(ROOTS.PVP, pvp(n(ACHIEVEMENTS, {
 		timeline = { ADDED_7_0_3, REMOVED_7_0_3_LAUNCH },
 		groups= {
 			title(326, {	-- <Name>, Patron of War
-				description = "Connect Twitch and Battle.net accounts and watch tournament streams",
+				description = CONNECT_TWITCH_AND_BATTLE_NET_ACCOUNTS_AND_WATCH_DESCRIPTION,
 			}),
 		},
 	}),

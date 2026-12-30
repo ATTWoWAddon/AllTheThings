@@ -2,6 +2,26 @@
 --      P L A Y E R   V S   P L A Y E R      --
 -----------------------------------------------
 
+-- Descriptions used by this file.
+local POST_REWORK_THIS_IS_ONLY_OBTAINABLE_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Post-rework, this is only obtainable in the Deepwind Dunk brawl.",
+	constant = "POST_REWORK_THIS_IS_ONLY_OBTAINABLE_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Post-rework, this is only obtainable in the Deepwind Dunk brawl.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "重做后，该物品只能在深风峡谷灌篮乱斗中获得。",
+		-- TODO: tw = "",
+	},
+});
+
 battleground(519, {	-- Deepwind Gorge
 	icon = 879931,
 	timeline = { ADDED_5_3_0 },
@@ -74,7 +94,7 @@ battleground(519, {	-- Deepwind Gorge
 			}),
 			ach(8354, {		-- Puddle Jumper
 				-- #if AFTER 8.3.0
-				description = "Post-rework, this is only obtainable in the Deepwind Dunk brawl.",
+				description = POST_REWORK_THIS_IS_ONLY_OBTAINABLE_IN_THE_DESCRIPTION,
 				-- #endif
 				maps = { 935 },	-- Deepwind Dunk
 			}),

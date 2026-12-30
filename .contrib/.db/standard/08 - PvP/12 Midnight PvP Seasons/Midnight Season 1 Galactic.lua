@@ -631,7 +631,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.MID, {
 						},
 					}),
 					o(532226, {	-- The Catalyst
-						description = "Help us gather information of what is/isn't available via doing reports in ATT Discord. Especially the alternative sets and if the PvP transmog is available somewhere else.",
+						description = [[~L.HELP_US_GATHER_INFORMATION_OF_WHAT_IS_ISNT_DESCRIPTION]],
 						coord = { 40.3, 65.5, MAP.MIDNIGHT.SILVERMOON_CITY },
 						modelScale = 4,
 						catalystID = 12,	-- ItemBonus.Value_0 MID:S1
@@ -830,7 +830,7 @@ root(ROOTS.PVP, pvp(expansion(EXPANSION.MID, {
 			n(REWARDS, {
 				i(257194, {	-- Artisan's Consortium Flyer (QS!)
 					timeline = { REMOVED_12_1_0 },
-					description = "Rewarded within the first few wins in queued PvP Content.",
+					description = [[~L.REWARDED_WITHIN_THE_FIRST_FEW_WINS_IN_QUEUED_DESCRIPTION]],
 				}),
 				i(271341, { timeline = { ADDED_12_0_5, REMOVED_12_0_7 } }),	-- Galactic Voidsliver
 				i(271342, {	-- Galactic Void Matrix

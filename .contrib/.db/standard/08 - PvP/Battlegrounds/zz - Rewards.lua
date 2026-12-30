@@ -2,12 +2,212 @@
 --      P L A Y E R   V S   P L A Y E R      --
 -----------------------------------------------
 
+-- Descriptions used by this file.
+local THESE_ARE_COMMONLY_SOLD_BY_PVP_VENDORS_AND_DESCRIPTION = createLocalizationString({
+	readable = "These are commonly sold by PVP Vendors and can also be acquired from reward crates.",
+	constant = "THESE_ARE_COMMONLY_SOLD_BY_PVP_VENDORS_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "These are commonly sold by PVP Vendors and can also be acquired from reward crates.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这些物品通常由玩家对战商人出售，也可以从奖励箱中获得。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_BELOW_MAX_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for winning a random battleground below max level.",
+	constant = "REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_BELOW_MAX_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for winning a random battleground below max level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "低于满级时赢得随机战场的奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_OR_RANDOMLY_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for winning a random battleground or randomly granted in a loss below max level.",
+	constant = "REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_OR_RANDOMLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for winning a random battleground or randomly granted in a loss below max level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "低于满级时，赢得随机战场后奖励，或在战败时随机获得。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for winning a random battleground in the level 40-59 range before 9.0.",
+	constant = "REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for winning a random battleground in the level 40-59 range before 9.0.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在9.0版本之前，在40-59级范围内赢得随机战场的奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_A75F1_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for winning a random battleground in the level 60-69 range before 9.0.",
+	constant = "REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_A75F1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for winning a random battleground in the level 60-69 range before 9.0.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在9.0版本之前，在60-69级范围内赢得随机战场的奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_76664_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for winning a random battleground in the level 70-79 range before 9.0.",
+	constant = "REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_76664_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for winning a random battleground in the level 70-79 range before 9.0.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在9.0版本之前，在70-79级范围内赢得随机战场的奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_64FE9_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for winning a random battleground in the level 80-89 range before 9.0.",
+	constant = "REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_64FE9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for winning a random battleground in the level 80-89 range before 9.0.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在9.0版本之前，在80-89级范围内赢得随机战场的奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_AF4A4_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for winning a random battleground in the level 80-84 range before 9.0.",
+	constant = "REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_AF4A4_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for winning a random battleground in the level 80-84 range before 9.0.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在9.0版本之前，在80-84级范围内赢得随机战场的奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_FBDC1_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for winning a random battleground in the level 85-89 range before 9.0.",
+	constant = "REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_FBDC1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for winning a random battleground in the level 85-89 range before 9.0.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在9.0版本之前，在85-89级范围内赢得随机战场的奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_B5F09_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for winning a random battleground in the level 90-99 range before 9.0.",
+	constant = "REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_B5F09_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for winning a random battleground in the level 90-99 range before 9.0.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在9.0版本之前，在90-99级范围内赢得随机战场的奖励。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_B8FBD_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded for winning a random battleground in the level 100-109 range before 9.0, or As...",
+	constant = "REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_B8FBD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded for winning a random battleground in the level 100-109 range before 9.0, or Ashran quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在9.0版本之前，在100-109级范围内赢得随机战场的奖励，或来自阿什兰任务的奖励。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.PVP, pvp(n(BATTLEGROUNDS, {
 	n(REWARDS, {
 		timeline = { ADDED_7_0_3 },
 		groups = {
 			filter(CONSUMABLES, {
-				description = "These are commonly sold by PVP Vendors and can also be acquired from reward crates.",
+				description = THESE_ARE_COMMONLY_SOLD_BY_PVP_VENDORS_AND_DESCRIPTION,
 				groups = {
 					i(138478),	-- Feast of Ribs
 					i(138727),	-- Potion of Defiance
@@ -19,11 +219,10 @@ root(ROOTS.PVP, pvp(n(BATTLEGROUNDS, {
 				},
 			}),
 			i(135539, {	-- Crate of Battlefield Goods 10-59	-- 9.0+
-				description =
 					-- #if BEFORE 11.2.5
-					"Rewarded for winning a random battleground below max level.",
+					description = REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_BELOW_MAX_DESCRIPTION,
 					-- #else
-					"Rewarded for winning a random battleground or randomly granted in a loss below max level.",
+					description = REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_OR_RANDOMLY_DESCRIPTION,
 					-- #endif
 			--	lvl = { 10, 59 },
 				groups = {
@@ -97,7 +296,7 @@ root(ROOTS.PVP, pvp(n(BATTLEGROUNDS, {
 				},
 			}),
 			i(135540, {	-- Crate of Battlefield Goods 40-59 before 9.0
-				description = "Rewarded for winning a random battleground in the level 40-59 range before 9.0.",
+				description = REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_DESCRIPTION,
 				timeline = { REMOVED_9_0_1 },
 				groups = {
 					i(134672),	-- Auxiliary's Amice
@@ -131,7 +330,7 @@ root(ROOTS.PVP, pvp(n(BATTLEGROUNDS, {
 				},
 			}),
 			i(135541, {	-- Crusader's Crate of Battlefield Goods 60-69 before 9.0
-				description = "Rewarded for winning a random battleground in the level 60-69 range before 9.0.",
+				description = REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_A75F1_DESCRIPTION,
 				timeline = { REMOVED_9_0_1 },
 				groups = {
 					i(134584),	-- Inciter's Cord
@@ -160,7 +359,7 @@ root(ROOTS.PVP, pvp(n(BATTLEGROUNDS, {
 				},
 			}),
 			i(135542, {	-- Icy Crate of Battlefield Goods 70-79 before 9.0
-				description = "Rewarded for winning a random battleground in the level 70-79 range before 9.0.",
+				description = REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_76664_DESCRIPTION,
 				timeline = { REMOVED_9_0_1 },
 				groups = {
 					i(134724),	-- Icyweave Amice*
@@ -195,11 +394,11 @@ root(ROOTS.PVP, pvp(n(BATTLEGROUNDS, {
 				},
 			}),
 			i(135543, {	-- Rival's Crate of Battlefield Goods 80-89 before 9.0; splitting this box into two categories, loot table varies with level
-				description = "Rewarded for winning a random battleground in the level 80-89 range before 9.0.",
+				description = REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_64FE9_DESCRIPTION,
 				timeline = { REMOVED_9_0_1 },
 				groups = {
 					n(LEVEL_RANGE_80_84, {
-						description = "Rewarded for winning a random battleground in the level 80-84 range before 9.0.",
+						description = REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_AF4A4_DESCRIPTION,
 						groups = {
 							i(134616),	-- Inflammatory Cord*
 							i(134615),	-- Inflammatory Hood*
@@ -229,7 +428,7 @@ root(ROOTS.PVP, pvp(n(BATTLEGROUNDS, {
 						},
 					}),
 					n(LEVEL_RANGE_85_89, {
-						description = "Rewarded for winning a random battleground in the level 85-89 range before 9.0.",
+						description = REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_FBDC1_DESCRIPTION,
 						groups = {
 							i(134754),	-- Veiled Cuffs*
 							i(134752),	-- Veiled Leggings*
@@ -264,7 +463,7 @@ root(ROOTS.PVP, pvp(n(BATTLEGROUNDS, {
 				},
 			}),
 			i(135545, {	-- Savage Crate of Battlefield Goods 90-99 before 9.0
-				description = "Rewarded for winning a random battleground in the level 90-99 range before 9.0.",
+				description = REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_B5F09_DESCRIPTION,
 				timeline = { REMOVED_9_0_1 },
 				groups = {
 					i(134787),	-- Entrenched Cowl*
@@ -300,7 +499,7 @@ root(ROOTS.PVP, pvp(n(BATTLEGROUNDS, {
 				},
 			}),
 			container(135546, {	-- Fel-Touched Crate of Battlefield Goods 100-109 before 9.0 / Ashran
-				description = "Rewarded for winning a random battleground in the level 100-109 range before 9.0, or Ashran quests.",
+				description = REWARDED_FOR_WINNING_A_RANDOM_BATTLEGROUND_IN_THE_B8FBD_DESCRIPTION,
 				timeline = { REMOVED_9_0_1 },
 				groups = {
 					i(135578),	-- Battle-Touched Banner

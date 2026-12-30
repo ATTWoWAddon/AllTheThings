@@ -1,3 +1,113 @@
+-- Descriptions used by this file.
+local THIS_QUEST_CHAIN_REQUIRES_IN_KUL_TIRAN_JEWELCRAFTING_DESCRIPTION = createLocalizationString({
+	readable = "This quest chain requires 150 in Kul Tiran Jewelcrafting.",
+	constant = "THIS_QUEST_CHAIN_REQUIRES_IN_KUL_TIRAN_JEWELCRAFTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest chain requires 150 in Kul Tiran Jewelcrafting.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务链需要150点库尔提拉斯珠宝加工技能。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CHAIN_REQUIRES_IN_ZANDALARI_JEWELCRAFTING_DESCRIPTION = createLocalizationString({
+	readable = "This quest chain requires 150 in Zandalari Jewelcrafting.",
+	constant = "THIS_QUEST_CHAIN_REQUIRES_IN_ZANDALARI_JEWELCRAFTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest chain requires 150 in Zandalari Jewelcrafting.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务链需要150点赞达拉珠宝加工技能。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_27E9F_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be picked up PRIOR to learning Dragon Isles Jewelcrafting.",
+	constant = "THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_27E9F_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be picked up PRIOR to learning Dragon Isles Jewelcrafting.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务只能在学会巨龙群岛珠宝加工之前接取。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_THE_KEY_NEXT_TO_THE_CHEST_THEN_DESCRIPTION = createLocalizationString({
+	readable = "Click the key next to the chest, then click the three crystals in the same lake. Return...",
+	constant = "CLICK_THE_KEY_NEXT_TO_THE_CHEST_THEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click the key next to the chest, then click the three crystals in the same lake. Return to the chest to collect the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "点击箱子旁的钥匙，然后点击同一片湖中的三块水晶。返回箱子处即可获得宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local CLICK_THE_THREE_CRYSTALS_ON_THE_NEARBY_SMALL_DESCRIPTION = createLocalizationString({
+	readable = "Click the three crystals on the nearby small islands (quickly), then return to collect...",
+	constant = "CLICK_THE_THREE_CRYSTALS_ON_THE_NEARBY_SMALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Click the three crystals on the nearby small islands (quickly), then return to collect the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "快速点击附近小岛上的三块水晶，然后返回即可获得宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_WELL_DRESSED_HUMANOIDS_DRAGONKINS_COORDINATES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any Well Dressed Humanoids & Dragonkins. Coordinates link to the spot(s) we...",
+	constant = "DROPS_FROM_ANY_WELL_DRESSED_HUMANOIDS_DRAGONKINS_COORDINATES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any Well Dressed Humanoids & Dragonkins.\nCoordinates link to the spot(s) we found best.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任何衣着考究的人形生物和龙类都会掉落。\n坐标链接指向我们发现的最佳地点。",
+		-- TODO: tw = "",
+	},
+});
+
 -----------------------------------------------------
 --       P R O F E S S I O N S   M O D U L E       --
 -----------------------------------------------------
@@ -478,14 +588,14 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 			}),
 			-- Tools of Trade Questline
 			q(49570, {	-- A Rocky Start [A]
-				description = "This quest chain requires 150 in Kul Tiran Jewelcrafting.",
+				description = THIS_QUEST_CHAIN_REQUIRES_IN_KUL_TIRAN_JEWELCRAFTING_DESCRIPTION,
 				provider = { "o", 278570 },	-- Ancient Journal
 				coord = { 75.0, 10.2, BORALUS },
 				timeline = { ADDED_8_1_5 },
 				races = ALLIANCE_ONLY,
 			}),
 			q(49585, {	-- A Rocky Start [H]
-				description = "This quest chain requires 150 in Zandalari Jewelcrafting.",
+				description = THIS_QUEST_CHAIN_REQUIRES_IN_ZANDALARI_JEWELCRAFTING_DESCRIPTION,
 				provider = { "o", 278570 },	-- Ancient Journal
 				coord = { 46.9, 38.0, DAZARALOR },
 				timeline = { ADDED_8_1_5 },
@@ -755,7 +865,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 		})),
 		n(QUESTS, {
 			q(70365, {	-- To the Dragon Isles: Jewelcrafting
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Jewelcrafting.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_27E9F_DESCRIPTION,
 				provider = { "n", 192121 },	-- Falron Greygold
 				coord = { 25.4, 54.2, THE_WAKING_SHORES },
 				lockCriteria = { 1,
@@ -764,7 +874,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 				},
 			}),
 			q(72247, {	-- To the Dragon Isles: Jewelcrafting
-				description = "This quest can only be picked up PRIOR to learning Dragon Isles Jewelcrafting.",
+				description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_27E9F_DESCRIPTION,
 				provider = { "n", 198398 },	-- Misty Catseye
 				coord = { 76.2, 33.6, THE_WAKING_SHORES },
 				lockCriteria = { 1,
@@ -907,7 +1017,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 			}),
 		})),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{ "c", PROFESSION_KNOWLEDGE.DF.JEWELCRAFTING, 1 }} }, {
 				r(374483),	-- Blotting Sand
 				r(374442),	-- Crafty Alexstraszite
@@ -995,7 +1105,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 				},
 			}),
 			o(380556, {	-- Harmonic Chest
-				description = "Click the key next to the chest, then click the three crystals in the same lake. Return to the chest to collect the treasure.",
+				description = CLICK_THE_KEY_NEXT_TO_THE_CHEST_THEN_DESCRIPTION,
 				questID = 70271,
 				coord = { 44.6, 61.2, THE_AZURE_SPAN },
 				groups = {
@@ -1003,7 +1113,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 				},
 			}),
 			o(380822, {	-- Igneous Gem
-				description = "Click the three crystals on the nearby small islands (quickly), then return to collect the treasure.",
+				description = CLICK_THE_THREE_CRYSTALS_ON_THE_NEARBY_SMALL_DESCRIPTION,
 				questID = 70273,
 				coord = { 33.9, 63.7, THE_WAKING_SHORES },
 				groups = {
@@ -1065,7 +1175,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 			i(198612),	-- Jeweler's Cuts
 			q(74112, {	-- DF Inscription Order: Jewelcrafting
 				name = "DF Inscription Order: Jewelcrafting",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 194703 },	-- Draconic Treatise on Jewelcrafting
 			}),
 			q(66388, {	-- DF Weekly Jewelcrafting Knowledgepoint #1
@@ -1078,7 +1188,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 			}),
 			q(70521, {	-- DF Weekly Jewelcrafting Knowledgepoint #3
 				name = "DF Jewelcrafting Drop #1: Well Dressed",
-				description = "Drops from any Well Dressed Humanoids & Dragonkins.\nCoordinates link to the spot(s) we found best.",
+				description = DROPS_FROM_ANY_WELL_DRESSED_HUMANOIDS_DRAGONKINS_COORDINATES_DESCRIPTION,
 				provider = { "i", 198974 },	-- Elegantly Engraved Embellishment
 				coords = {
 					{ 46.8, 59.6, THALDRASZUS },
@@ -1093,7 +1203,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 			}),
 			q(70520, {	-- DF Weekly Jewelcrafting Knowledgepoint #4
 				name = "DF Jewelcrafting Drop #2: Earth Elemental",
-				description = "Drops from any Earth Elemental.\nCoordinates link to the spot(s) we found best.",
+				description = [[~L.DROPS_FROM_ANY_EARTH_ELEMENTAL_COORDINATES_LINK_TO_DESCRIPTION]],
 				provider = { "i", 198973 },	-- Incandescent Curio
 				coords = {
 					{ 50.6, 57.6, THALDRASZUS },
@@ -1155,7 +1265,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 			}),
 		}),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{"c", PROFESSION_KNOWLEDGE.TWW.JEWELCRAFTING, 1}} }, {
 				r(435338),	-- Algari Emerald Prism
 				r(435369),	-- Algari Onyx Prism
@@ -1246,7 +1356,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 			i(228777),	-- Algari Jewelcrafter's Notebook
 			q(83731, {	-- TWW Inscription Order: Jewelcrafting
 				name = "TWW Inscription Order: Jewelcrafting",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 222551 },	-- Algari Treatise on Jewelcrafting
 			}),
 			q(83265, {	-- TWW Weekly Jewelcrafting Knowledgepoint #1
@@ -1333,7 +1443,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 			}),
 		}),
 		filter(RECIPES, {
-			description = "These are learned by specialization.",
+			description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 			groups = sharedData({ cost = {{"c", PROFESSION_KNOWLEDGE.MID.JEWELCRAFTING, 1}} }, {
 				r(1230482),	-- Amani Lapis Prism
 				r(1230459),	-- Flawless Deadly Amethyst
@@ -1422,7 +1532,7 @@ root(ROOTS.Professions, prof(JEWELCRAFTING, bubbleDownSelf({ requireSkill = JEWE
 			i(263458),	-- Thalassian Jewelcrafter's Notebook
 			q(95133, {	-- MID Inscription Order: Jewelcrafting
 				name = "MID Inscription Order: Jewelcrafting",
-				description = "Requires a crafting order from Inscription.",
+				description = [[~L.REQUIRES_A_CRAFTING_ORDER_FROM_INSCRIPTION_DESCRIPTION]],
 				provider = { "i", 245760 },	-- Thalassian Treatise on Jewelcrafting
 			}),
 			q(93539, {	-- MID Weekly Jewelcrafting Knowledgepoint #1

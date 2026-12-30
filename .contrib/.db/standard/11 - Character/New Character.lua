@@ -1,6 +1,675 @@
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
+
+-- Descriptions used by this file.
+local RECEIVED_ON_REACHING_LEVEL_AS_A_BLOOD_ELF_DESCRIPTION = createLocalizationString({
+	readable = "Received on reaching Level 17 as a Blood Elf Paladin.",
+	constant = "RECEIVED_ON_REACHING_LEVEL_AS_A_BLOOD_ELF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received on reaching Level 17 as a Blood Elf Paladin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以血精灵圣骑士身份达到17级时获得。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_ON_REACHING_LEVEL_AS_A_BLOOD_ELF_79759_DESCRIPTION = createLocalizationString({
+	readable = "Received on reaching Level 10 as a Blood Elf Paladin.",
+	constant = "RECEIVED_ON_REACHING_LEVEL_AS_A_BLOOD_ELF_79759_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received on reaching Level 10 as a Blood Elf Paladin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以血精灵圣骑士身份达到10级时获得。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_ON_REACHING_LEVEL_AS_A_DARK_IRON_DESCRIPTION = createLocalizationString({
+	readable = "Received on reaching Level 10 as a Dark Iron Dwarf Paladin.",
+	constant = "RECEIVED_ON_REACHING_LEVEL_AS_A_DARK_IRON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received on reaching Level 10 as a Dark Iron Dwarf Paladin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以黑铁矮人圣骑士身份达到10级时获得。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_ON_REACHING_LEVEL_AS_A_DRAENEI_PALADIN_DESCRIPTION = createLocalizationString({
+	readable = "Received on reaching Level 10 as a Draenei Paladin.",
+	constant = "RECEIVED_ON_REACHING_LEVEL_AS_A_DRAENEI_PALADIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received on reaching Level 10 as a Draenei Paladin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以德莱尼圣骑士身份达到10级时获得。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_ON_REACHING_LEVEL_AS_A_DRAENEI_PALADIN_76D01_DESCRIPTION = createLocalizationString({
+	readable = "Received on reaching Level 17 as a Draenei Paladin.",
+	constant = "RECEIVED_ON_REACHING_LEVEL_AS_A_DRAENEI_PALADIN_76D01_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received on reaching Level 17 as a Draenei Paladin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以德莱尼圣骑士身份达到17级时获得。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_ON_REACHING_LEVEL_AS_A_DWARF_PALADIN_DESCRIPTION = createLocalizationString({
+	readable = "Received on reaching Level 10 as a Dwarf Paladin.",
+	constant = "RECEIVED_ON_REACHING_LEVEL_AS_A_DWARF_PALADIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received on reaching Level 10 as a Dwarf Paladin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以矮人圣骑士身份达到10级时获得。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_ON_REACHING_LEVEL_AS_AN_EARTHEN_PALADIN_DESCRIPTION = createLocalizationString({
+	readable = "Received on reaching Level 10 as an Earthen Paladin.",
+	constant = "RECEIVED_ON_REACHING_LEVEL_AS_AN_EARTHEN_PALADIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received on reaching Level 10 as an Earthen Paladin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以土灵圣骑士身份达到10级时获得。",
+		-- TODO: tw = "",
+	},
+});
+local FORMER_STARTER_CLOAK_FOR_MALE_GOBLINS_DESCRIPTION = createLocalizationString({
+	readable = "Former Starter Cloak for Male Goblins",
+	constant = "FORMER_STARTER_CLOAK_FOR_MALE_GOBLINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Former Starter Cloak for Male Goblins",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "男性地精曾经的新手披风",
+		-- TODO: tw = "",
+	},
+});
+local FORMER_STARTER_CLOAK_FOR_FEMALE_GOBLINS_DESCRIPTION = createLocalizationString({
+	readable = "Former Starter Cloak for Female Goblins",
+	constant = "FORMER_STARTER_CLOAK_FOR_FEMALE_GOBLINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Former Starter Cloak for Female Goblins",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "女性地精曾经的新手披风",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_ON_REACHING_LEVEL_AS_A_LIGHTFORGED_DRAENEI_DESCRIPTION = createLocalizationString({
+	readable = "Received on reaching Level 10 as a Lightforged Draenei Paladin.",
+	constant = "RECEIVED_ON_REACHING_LEVEL_AS_A_LIGHTFORGED_DRAENEI_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received on reaching Level 10 as a Lightforged Draenei Paladin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以光铸德莱尼圣骑士身份达到10级时获得。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_ON_REACHING_LEVEL_AS_A_TAUREN_PALADIN_DESCRIPTION = createLocalizationString({
+	readable = "Received on reaching Level 17 as a Tauren Paladin.",
+	constant = "RECEIVED_ON_REACHING_LEVEL_AS_A_TAUREN_PALADIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received on reaching Level 17 as a Tauren Paladin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以牛头人圣骑士身份达到17级时获得。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_ON_REACHING_LEVEL_AS_A_TAUREN_PALADIN_2F9A8_DESCRIPTION = createLocalizationString({
+	readable = "Received on reaching Level 10 as a Tauren Paladin.",
+	constant = "RECEIVED_ON_REACHING_LEVEL_AS_A_TAUREN_PALADIN_2F9A8_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received on reaching Level 10 as a Tauren Paladin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以牛头人圣骑士身份达到10级时获得。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_ON_REACHING_LEVEL_AS_A_ZANDALARI_PALADIN_DESCRIPTION = createLocalizationString({
+	readable = "Received on reaching Level 10 as a Zandalari Paladin.",
+	constant = "RECEIVED_ON_REACHING_LEVEL_AS_A_ZANDALARI_PALADIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received on reaching Level 10 as a Zandalari Paladin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以赞达拉圣骑士身份达到10级时获得。",
+		-- TODO: tw = "",
+	},
+});
+local NEW_BLOOD_ELF_HUNTERS_START_WITH_THIS_WEAPON_DESCRIPTION = createLocalizationString({
+	readable = "New Blood Elf Hunters start with this weapon.",
+	constant = "NEW_BLOOD_ELF_HUNTERS_START_WITH_THIS_WEAPON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "New Blood Elf Hunters start with this weapon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "新建的血精灵猎人初始即拥有此武器。",
+		-- TODO: tw = "",
+	},
+});
+local NEW_HUMAN_DRAENEI_AND_UNDEAD_HUNTERS_START_WITH_DESCRIPTION = createLocalizationString({
+	readable = "New Human, Draenei, and Undead Hunters start with this weapon.",
+	constant = "NEW_HUMAN_DRAENEI_AND_UNDEAD_HUNTERS_START_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "New Human, Draenei, and Undead Hunters start with this weapon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "新建的人类、德莱尼和被遗忘者猎人初始即拥有此武器。",
+		-- TODO: tw = "",
+	},
+});
+local NEW_HIGHMOUNTAIN_TAUREN_HUNTERS_START_WITH_THIS_WEAPON_DESCRIPTION = createLocalizationString({
+	readable = "New Highmountain Tauren Hunters start with this weapon.",
+	constant = "NEW_HIGHMOUNTAIN_TAUREN_HUNTERS_START_WITH_THIS_WEAPON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "New Highmountain Tauren Hunters start with this weapon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "新建的至高岭牛头人猎人初始即拥有此武器。",
+		-- TODO: tw = "",
+	},
+});
+local NEW_MECHAGNOME_HUNTERS_START_WITH_THIS_WEAPON_THE_DESCRIPTION = createLocalizationString({
+	readable = "New Mechagnome Hunters start with this weapon. The 4 remaining Mechagnome players gatek...",
+	constant = "NEW_MECHAGNOME_HUNTERS_START_WITH_THIS_WEAPON_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "New Mechagnome Hunters start with this weapon. The 4 remaining Mechagnome players gatekept this from us for far too long.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "新建的机械侏儒猎人初始即拥有此武器。剩下的4名机械侏儒玩家把这个秘密守了太久。",
+		-- TODO: tw = "",
+	},
+});
+local NEW_HIGHMOUNTAIN_TAUREN_HUNTERS_START_WITH_THIS_WEAPON_09E3C_DESCRIPTION = createLocalizationString({
+	readable = "New Highmountain Tauren Hunters start with this weapon in your inventory via the Wrappe...",
+	constant = "NEW_HIGHMOUNTAIN_TAUREN_HUNTERS_START_WITH_THIS_WEAPON_09E3C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "New Highmountain Tauren Hunters start with this weapon in your inventory via the Wrapped Spear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "新建的至高岭牛头人猎人初始会通过“包裹的长矛”在背包中获得此武器。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_ON_REACHING_LEVEL_AS_A_HUMAN_OR_DESCRIPTION = createLocalizationString({
+	readable = "Received on reaching Level 10 as a Human or Dwarf Paladin.",
+	constant = "RECEIVED_ON_REACHING_LEVEL_AS_A_HUMAN_OR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received on reaching Level 10 as a Human or Dwarf Paladin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以人类或矮人圣骑士身份达到10级时获得。",
+		-- TODO: tw = "",
+	},
+});
+local NEW_LIGHTFORGED_DRAENEI_PALADINS_START_WITH_THIS_WEAPON_DESCRIPTION = createLocalizationString({
+	readable = "New Lightforged Draenei Paladins start with this weapon.",
+	constant = "NEW_LIGHTFORGED_DRAENEI_PALADINS_START_WITH_THIS_WEAPON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "New Lightforged Draenei Paladins start with this weapon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "新建的光铸德莱尼圣骑士初始即拥有此武器。",
+		-- TODO: tw = "",
+	},
+});
+local NEW_NIGHTBORNE_OR_VOID_ELF_PRIESTS_START_WITH_DESCRIPTION = createLocalizationString({
+	readable = "New Nightborne or Void Elf Priests start with this weapon.",
+	constant = "NEW_NIGHTBORNE_OR_VOID_ELF_PRIESTS_START_WITH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "New Nightborne or Void Elf Priests start with this weapon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "新建的夜之子或虚空精灵牧师初始即拥有此武器。",
+		-- TODO: tw = "",
+	},
+});
+local NEW_BLOOD_ELVES_START_WITH_THIS_WEAPON_DESCRIPTION = createLocalizationString({
+	readable = "New Blood Elves start with this weapon.",
+	constant = "NEW_BLOOD_ELVES_START_WITH_THIS_WEAPON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "New Blood Elves start with this weapon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "新建的血精灵初始即拥有此武器。",
+		-- TODO: tw = "",
+	},
+});
+local NEW_ALLIED_RACE_SHAMANS_START_WITH_THIS_WEAPON_DESCRIPTION = createLocalizationString({
+	readable = "New Allied Race Shamans start with this weapon.",
+	constant = "NEW_ALLIED_RACE_SHAMANS_START_WITH_THIS_WEAPON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "New Allied Race Shamans start with this weapon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "新建的同盟种族萨满祭司初始即拥有此武器。",
+		-- TODO: tw = "",
+	},
+});
+local RECEIVED_ON_REACHING_LEVEL_AS_A_WARLOCK_DESCRIPTION = createLocalizationString({
+	readable = "Received on reaching Level 10 as a Warlock.",
+	constant = "RECEIVED_ON_REACHING_LEVEL_AS_A_WARLOCK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Received on reaching Level 10 as a Warlock.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以术士身份达到10级时获得。",
+		-- TODO: tw = "",
+	},
+});
+local START_THIS_QUEST_VIA_YOUR_OWN_SAYAAD_SUCCUBUS_DESCRIPTION = createLocalizationString({
+	readable = "Start this quest via your own Sayaad(Succubus/Incubus Pet).",
+	constant = "START_THIS_QUEST_VIA_YOUR_OWN_SAYAAD_SUCCUBUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Start this quest via your own Sayaad(Succubus/Incubus Pet).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过你自己的萨亚德（魅魔/男魅魔宠物）接取此任务。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_GET_THIS_QUEST_IN_YOUR_MAILBOX_NEXT_DESCRIPTION = createLocalizationString({
+	readable = "You get this quest in your mailbox next weekly reset after finishing 'When Revenge Burn...",
+	constant = "YOU_GET_THIS_QUEST_IN_YOUR_MAILBOX_NEXT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You get this quest in your mailbox next weekly reset after finishing 'When Revenge Burns Green'",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“当复仇燃起绿焰”后，你会在下次每周重置时从邮箱中收到此任务。",
+		-- TODO: tw = "",
+	},
+});
+local NEW_ALLIED_RACE_WARLOCKS_START_WITH_THIS_WEAPON_DESCRIPTION = createLocalizationString({
+	readable = "New Allied Race Warlocks start with this weapon.",
+	constant = "NEW_ALLIED_RACE_WARLOCKS_START_WITH_THIS_WEAPON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "New Allied Race Warlocks start with this weapon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "新建的同盟种族术士初始即拥有此武器。",
+		-- TODO: tw = "",
+	},
+});
+local NEW_WORGEN_HUNTERS_ROGUES_AND_WARRIORS_START_OUT_DESCRIPTION = createLocalizationString({
+	readable = "New Worgen Hunters, Rogues, and Warriors start out with this shirt.",
+	constant = "NEW_WORGEN_HUNTERS_ROGUES_AND_WARRIORS_START_OUT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "New Worgen Hunters, Rogues, and Warriors start out with this shirt.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "新建的狼人猎人、潜行者和战士初始即拥有这件衬衫。",
+		-- TODO: tw = "",
+	},
+});
+local FORMER_STARTER_SHIRT_FOR_BLOOD_ELF_PALADINS_DESCRIPTION = createLocalizationString({
+	readable = "Former Starter Shirt for Blood Elf Paladins",
+	constant = "FORMER_STARTER_SHIRT_FOR_BLOOD_ELF_PALADINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Former Starter Shirt for Blood Elf Paladins",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "血精灵圣骑士曾经的新手衬衫",
+		-- TODO: tw = "",
+	},
+});
+local FORMER_STARTER_SHIRT_FOR_BLOOD_ELF_ROGUES_DESCRIPTION = createLocalizationString({
+	readable = "Former Starter Shirt for Blood Elf Rogues.",
+	constant = "FORMER_STARTER_SHIRT_FOR_BLOOD_ELF_ROGUES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Former Starter Shirt for Blood Elf Rogues.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "血精灵潜行者曾经的新手衬衫。",
+		-- TODO: tw = "",
+	},
+});
+local FORMER_STARTER_SHIRT_FOR_PRIESTS_ALSO_AVAILABLE_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Former Starter Shirt for Priests. (Also available from Old Hillsbrad)",
+	constant = "FORMER_STARTER_SHIRT_FOR_PRIESTS_ALSO_AVAILABLE_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Former Starter Shirt for Priests. (Also available from Old Hillsbrad)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "牧师曾经的新手衬衫。（也可从旧希尔斯布莱德获得）",
+		-- TODO: tw = "",
+	},
+});
+local FORMER_STARTER_SHIRT_FOR_DRAENEI_WARRIORS_AND_MAGES_DESCRIPTION = createLocalizationString({
+	readable = "Former Starter Shirt for Draenei Warriors and Mages",
+	constant = "FORMER_STARTER_SHIRT_FOR_DRAENEI_WARRIORS_AND_MAGES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Former Starter Shirt for Draenei Warriors and Mages",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "德莱尼战士和法师曾经的新手衬衫",
+		-- TODO: tw = "",
+	},
+});
+local FORMER_STARTER_SHIRT_FOR_DRAENEI_HUNTERS_AND_SHAMANS_DESCRIPTION = createLocalizationString({
+	readable = "Former Starter Shirt for Draenei Hunters and Shamans",
+	constant = "FORMER_STARTER_SHIRT_FOR_DRAENEI_HUNTERS_AND_SHAMANS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Former Starter Shirt for Draenei Hunters and Shamans",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "德莱尼猎人和萨满祭司曾经的新手衬衫",
+		-- TODO: tw = "",
+	},
+});
+local FORMER_STARTER_SHIRT_FOR_DRAENEI_PALADINS_DESCRIPTION = createLocalizationString({
+	readable = "Former Starter Shirt for Draenei Paladins",
+	constant = "FORMER_STARTER_SHIRT_FOR_DRAENEI_PALADINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Former Starter Shirt for Draenei Paladins",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "德莱尼圣骑士曾经的新手衬衫",
+		-- TODO: tw = "",
+	},
+});
+local FORMER_STARTER_SHIRT_FOR_BLOOD_ELF_HUNTERS_DESCRIPTION = createLocalizationString({
+	readable = "Former Starter Shirt for Blood Elf Hunters",
+	constant = "FORMER_STARTER_SHIRT_FOR_BLOOD_ELF_HUNTERS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Former Starter Shirt for Blood Elf Hunters",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "血精灵猎人曾经的新手衬衫",
+		-- TODO: tw = "",
+	},
+});
+local FORMER_STARTER_WEAPON_FOR_ORC_TROLL_WORGEN_ROGUES_DESCRIPTION = createLocalizationString({
+	readable = "Former Starter Weapon for Orc, Troll & Worgen Rogues as well as Dwarf, Orc, Tauren & Tr...",
+	constant = "FORMER_STARTER_WEAPON_FOR_ORC_TROLL_WORGEN_ROGUES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Former Starter Weapon for Orc, Troll & Worgen Rogues as well as Dwarf, Orc, Tauren & Troll Hunters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "兽人、巨魔和狼人潜行者，以及矮人、兽人、牛头人和巨魔猎人曾经的新手武器。",
+		-- TODO: tw = "",
+	},
+});
+local FORMER_STARTER_WEAPON_FOR_GOBLIN_HUMAN_UNDEAD_WORGEN_DESCRIPTION = createLocalizationString({
+	readable = "Former Starter Weapon for Goblin, Human, Undead & Worgen Hunters.",
+	constant = "FORMER_STARTER_WEAPON_FOR_GOBLIN_HUMAN_UNDEAD_WORGEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Former Starter Weapon for Goblin, Human, Undead & Worgen Hunters.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "地精、人类、被遗忘者和狼人猎人曾经的新手武器。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Character, n(NEW_CHARACTER, {
 	header(HEADERS.Race, BLOODELF, {timeline = { ADDED_2_0_3 }}),
 	header(HEADERS.Race, BLOODELF, {
@@ -18,7 +687,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 			filter(MOUNTS, {
 				mount(34767, {	-- Thalassian Charger (MOUNT!)
 					-- #if AFTER 9.0.1
-					description = "Received on reaching Level 17 as a Blood Elf Paladin.",
+					description = RECEIVED_ON_REACHING_LEVEL_AS_A_BLOOD_ELF_DESCRIPTION,
 					lvl = 17,
 					-- #elseif AFTER 3.2.0
 					lvl = 40,
@@ -31,7 +700,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 				}),
 				mount(34769, {	-- Thalassian Warhorse (MOUNT!)
 					-- #if AFTER 9.0.1
-					description = "Received on reaching Level 10 as a Blood Elf Paladin.",
+					description = RECEIVED_ON_REACHING_LEVEL_AS_A_BLOOD_ELF_79759_DESCRIPTION,
 					lvl = 10,
 					-- #elseif AFTER 3.2.0
 					lvl = 20,
@@ -69,7 +738,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 		cl(PALADIN, {
 			filter(MOUNTS, {
 				mount(270562, {	-- Darkforge Ram (MOUNT!)
-					description = "Received on reaching Level 10 as a Dark Iron Dwarf Paladin.",
+					description = RECEIVED_ON_REACHING_LEVEL_AS_A_DARK_IRON_DESCRIPTION,
 					timeline = { ADDED_8_0_1 },
 					races = { DARKIRON },
 				}),
@@ -164,13 +833,13 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 		cl(PALADIN, {
 			filter(MOUNTS, {
 				mount(73629, {	-- Exarch's Elekk (MOUNT!)
-					description = "Received on reaching Level 10 as a Draenei Paladin.",
+					description = RECEIVED_ON_REACHING_LEVEL_AS_A_DRAENEI_PALADIN_DESCRIPTION,
 					races = { DRAENEI },
 					classes = { PALADIN },
 					timeline = { ADDED_4_0_3 }
 				}),
 				mount(73630, {	-- Great Exarch's Elekk (MOUNT!)
-					description = "Received on reaching Level 17 as a Draenei Paladin.",
+					description = RECEIVED_ON_REACHING_LEVEL_AS_A_DRAENEI_PALADIN_76D01_DESCRIPTION,
 					races = { DRAENEI },
 					classes = { PALADIN },
 					timeline = { ADDED_4_0_3 }
@@ -198,7 +867,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 		cl(PALADIN, {
 			filter(MOUNTS, {
 				mount(270564, {	-- Dawnforge Ram (MOUNT!)
-					description = "Received on reaching Level 10 as a Dwarf Paladin.",
+					description = RECEIVED_ON_REACHING_LEVEL_AS_A_DWARF_PALADIN_DESCRIPTION,
 					races = { DWARF },
 					classes = { PALADIN },
 					timeline = { ADDED_8_0_1 }
@@ -216,7 +885,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 		cl(PALADIN, {
 			filter(MOUNTS, {
 				mount(453785, {	-- Earthen Ordinant's Ramolith (MOUNT!)
-					description = "Received on reaching Level 10 as an Earthen Paladin.",
+					description = RECEIVED_ON_REACHING_LEVEL_AS_AN_EARTHEN_PALADIN_DESCRIPTION,
 					races = { EARTHEN_ALLIANCE, EARTHEN_HORDE },
 					classes = { PALADIN },
 					timeline = { ADDED_11_0_2 }
@@ -230,12 +899,12 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 		filter(BACK_F, {
 			i(52940, {	-- Candy's Cloak
 				races = { GOBLIN },
-				description = "Former Starter Cloak for Male Goblins",
+				description = FORMER_STARTER_CLOAK_FOR_MALE_GOBLINS_DESCRIPTION,
 				timeline = { ADDED_4_0_3, REMOVED_7_0_3 },
 			}),
 			i(52937, {	-- Chip's Cloak
 				races = { GOBLIN },
-				description = "Former Starter Cloak for Female Goblins",
+				description = FORMER_STARTER_CLOAK_FOR_FEMALE_GOBLINS_DESCRIPTION,
 				timeline = { ADDED_4_0_3, REMOVED_7_0_3 },
 			}),
 		}),
@@ -394,7 +1063,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 		cl(PALADIN, {
 			filter(MOUNTS, {
 				mount(363613, {	-- Lightforged Ruinstrider (MOUNT!)
-					description = "Received on reaching Level 10 as a Lightforged Draenei Paladin.",
+					description = RECEIVED_ON_REACHING_LEVEL_AS_A_LIGHTFORGED_DRAENEI_DESCRIPTION,
 					timeline = { ADDED_9_1_5 },
 					races = { LIGHTFORGED },
 				}),
@@ -431,13 +1100,13 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 		cl(PALADIN, {
 			filter(MOUNTS, {
 				mount(69826, {	-- Great Sunwalker Kodo (MOUNT!)
-					description = "Received on reaching Level 17 as a Tauren Paladin.",
+					description = RECEIVED_ON_REACHING_LEVEL_AS_A_TAUREN_PALADIN_DESCRIPTION,
 					races = { TAUREN },
 					classes = { PALADIN },
 					timeline = { ADDED_4_0_3 }
 				}),
 				mount(69820, {	-- Sunwalker Kodo (MOUNT!)
-					description = "Received on reaching Level 10 as a Tauren Paladin.",
+					description = RECEIVED_ON_REACHING_LEVEL_AS_A_TAUREN_PALADIN_2F9A8_DESCRIPTION,
 					races = { TAUREN },
 					classes = { PALADIN },
 					timeline = { ADDED_4_0_3 }
@@ -513,7 +1182,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 		cl(PALADIN, {
 			filter(MOUNTS, {
 				mount(290608, {	-- Crusader's Direhorn (MOUNT!)
-					description = "Received on reaching Level 10 as a Zandalari Paladin.",
+					description = RECEIVED_ON_REACHING_LEVEL_AS_A_ZANDALARI_PALADIN_DESCRIPTION,
 					timeline = { ADDED_8_1_5 },
 					races = { ZANDALARI },
 				}),
@@ -629,12 +1298,12 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 				timeline = { ADDED_2_0_3, REMOVED_9_0_1 }	-- TODO: I am not sure when this got removed.
 			}),
 			i(20980, {	-- Warder's Shortbow
-				description = "New Blood Elf Hunters start with this weapon.",
+				description = NEW_BLOOD_ELF_HUNTERS_START_WITH_THIS_WEAPON_DESCRIPTION,
 				timeline = { ADDED_2_0_3 }
 			}),
 			i(57244, { timeline = { ADDED_4_0_1, REMOVED_5_0_4 } }),	-- Warder's Spear
 			i(23347, {	-- Weathered Crossbow
-				description = "New Human, Draenei, and Undead Hunters start with this weapon.",
+				description = NEW_HUMAN_DRAENEI_AND_UNDEAD_HUNTERS_START_WITH_DESCRIPTION,
 				timeline = { ADDED_2_0_3 }
 			}),
 			i(2504, {	-- Worn Shortbow
@@ -648,7 +1317,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 			timeline = { ADDED_7_3_5 },
 			groups = {
 				i(157649, {	-- Goldstring Recurve
-					description = "New Highmountain Tauren Hunters start with this weapon.",
+					description = NEW_HIGHMOUNTAIN_TAUREN_HUNTERS_START_WITH_THIS_WEAPON_DESCRIPTION,
 				}),
 				i(157680),	-- Heartbonded Belt
 				i(157681),	-- Heartbonded Bracers
@@ -657,11 +1326,11 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 				i(157678),	-- Heartbonded Legguards
 				i(157674),	-- Heartbonded Vest
 				i(157622, {	-- Silverscope Longrifle
-					description = "New Mechagnome Hunters start with this weapon. The 4 remaining Mechagnome players gatekept this from us for far too long.",
+					description = NEW_MECHAGNOME_HUNTERS_START_WITH_THIS_WEAPON_THE_DESCRIPTION,
 				}),
 				i(232631, {	-- Wrapped Spear
 					i(157650, {	-- Tracker's Spear
-						description = "New Highmountain Tauren Hunters start with this weapon in your inventory via the Wrapped Spear.",
+						description = NEW_HIGHMOUNTAIN_TAUREN_HUNTERS_START_WITH_THIS_WEAPON_09E3C_DESCRIPTION,
 					}),
 				}),
 			},
@@ -724,7 +1393,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 			mount(13819, {	-- Warhorse (MOUNT!)
 				timeline = { ADDED_1_1_0 },
 				-- #if AFTER 9.0.1
-				description = "Received on reaching Level 10 as a Human or Dwarf Paladin.",
+				description = RECEIVED_ON_REACHING_LEVEL_AS_A_HUMAN_OR_DESCRIPTION,
 				lvl = 10,
 				-- #elseif AFTER 3.2.0
 				lvl = 20,
@@ -764,7 +1433,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 				i(157699),	-- Lightsoul Sabatons
 				i(157705),	-- Lightsoul Vambraces
 				i(157631, {	-- Maul of Smiting
-					description = "New Lightforged Draenei Paladins start with this weapon."
+					description = NEW_LIGHTFORGED_DRAENEI_PALADINS_START_WITH_THIS_WEAPON_DESCRIPTION
 				}),
 			},
 		}),
@@ -799,7 +1468,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 				i(157710),	-- Curate's Robe
 				i(157712),	-- Curate's Sash
 				i(157632, {	-- Staff of Interwoven Power
-					description = "New Nightborne or Void Elf Priests start with this weapon."
+					description = NEW_NIGHTBORNE_OR_VOID_ELF_PRIESTS_START_WITH_DESCRIPTION
 				}),
 			},
 		}),
@@ -826,7 +1495,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 				timeline = { ADDED_2_0_3, REMOVED_9_0_1 }	-- TODO: I am not sure when this got removed.
 			}),
 			i(50057, {	-- Sharp Dirk
-				description = "New Blood Elves start with this weapon.",
+				description = NEW_BLOOD_ELVES_START_WITH_THIS_WEAPON_DESCRIPTION,
 				timeline = { ADDED_3_3_0 }
 			}),
 			i(2092, { timeline = { ADDED_1_1_0 } }),	-- Worn Dagger
@@ -866,10 +1535,10 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 			timeline = { ADDED_7_3_5 },
 			groups = {
 				i(157655, {	-- Lightning-Binder's Bulwark
-					description = "New Allied Race Shamans start with this weapon."
+					description = NEW_ALLIED_RACE_SHAMANS_START_WITH_THIS_WEAPON_DESCRIPTION
 				}),
 				i(157638, {	-- Lightning-Binder's Claws
-					description = "New Allied Race Shamans start with this weapon."
+					description = NEW_ALLIED_RACE_SHAMANS_START_WITH_THIS_WEAPON_DESCRIPTION
 				}),
 				i(157729),	-- Totem-Caller Armbands
 				i(157728),	-- Totem-Caller Belt
@@ -885,7 +1554,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 			mount(5784, {	-- Felsteed (MOUNT!)
 				timeline = { ADDED_1_1_0 },
 				-- #if AFTER 9.0.1
-				description = "Received on reaching Level 10 as a Warlock.",
+				description = RECEIVED_ON_REACHING_LEVEL_AS_A_WARLOCK_DESCRIPTION,
 				lvl = 10,
 				-- #elseif AFTER 3.2.0
 				lvl = 20,
@@ -907,7 +1576,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 			timeline = { ADDED_9_2_0 },
 			groups = {
 				q(65425, {	-- Whatever You Sayaad (A)
-					description = "Start this quest via your own Sayaad(Succubus/Incubus Pet).",
+					description = START_THIS_QUEST_VIA_YOUR_OWN_SAYAAD_SUCCUBUS_DESCRIPTION,
 					provider = { "n", 184600 },	-- Warlock Minion
 					coord = { 79.5, 69.8, STORMWIND_CITY },
 					timeline = { REMOVED_10_1_5 },
@@ -915,7 +1584,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 					classes = { WARLOCK },
 				}),
 				q(65424, {	-- Whatever You Sayaad (H)
-					description = "Start this quest via your own Sayaad(Succubus/Incubus Pet).",
+					description = START_THIS_QUEST_VIA_YOUR_OWN_SAYAAD_SUCCUBUS_DESCRIPTION,
 					provider = { "n", 184600 },	-- Warlock Minion
 					coord = { 74.6, 47.4, ORGRIMMAR },
 					timeline = { REMOVED_10_1_5 },
@@ -1018,7 +1687,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 					},
 				}),
 				q(76163, {	-- A Lighter Shade of Fel
-					description = "You get this quest in your mailbox next weekly reset after finishing 'When Revenge Burns Green'",
+					description = YOU_GET_THIS_QUEST_IN_YOUR_MAILBOX_NEXT_DESCRIPTION,
 					sourceQuests = { 75544 },	-- When Revenge Burns Green
 					providers = {
 						{ "i", 206681 },	-- Letter from Oman (QI!)
@@ -1058,7 +1727,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 				i(157730),	-- Felburner's Sandals
 				i(157737),	-- Felburner's Wristwraps
 				i(157652, {	-- Shadow-Binder's Spire
-					description = "New Allied Race Warlocks start with this weapon."
+					description = NEW_ALLIED_RACE_WARLOCKS_START_WITH_THIS_WEAPON_DESCRIPTION
 				}),
 			},
 		}),
@@ -1134,36 +1803,36 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 			races_disp = { HUMAN, GNOME },
 		}),
 		i(6096, {	-- Apprentice's Shirt
-			description = "Starter Shirt for Gnome Mages.",
+			description = [[~L.STARTER_SHIRT_FOR_GNOME_MAGES_DESCRIPTION]],
 			-- TODO: which other races' mages start with it.
 		}),
 		-- #endif
 		i(6125, {	-- Brawler's Harness
-			description = "Former Starter Shirt for Orc, Troll, Tauren & Undead Warriors",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_ORC_TROLL_TAUREN_UNDEAD_DESCRIPTION]],
 			timeline = { REMOVED_4_0_3 },
 		}),
 		i(49, {	-- Footpad's Shirt
-			description = "Former Starter Shirt for Human, Night Elf, Dwarf & Gnome Rogues",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_HUMAN_NIGHT_ELF_DWARF_DESCRIPTION]],
 			timeline = { REMOVED_4_0_3 },
 		}),
 		i(49567, {	-- Gilnean Adventurer's Shirt
-			description = "New Worgen Hunters, Rogues, and Warriors start out with this shirt.",
+			description = NEW_WORGEN_HUNTERS_ROGUES_AND_WARRIORS_START_OUT_DESCRIPTION,
 			timeline = { ADDED_4_0_3 },
 		}),
 		i(24143, {	-- Initiate's Shirt
-			description = "Former Starter Shirt for Blood Elf Paladins",
+			description = FORMER_STARTER_SHIRT_FOR_BLOOD_ELF_PALADINS_DESCRIPTION,
 			timeline = { ADDED_2_0_3, REMOVED_4_0_3 },
 		}),
 		i(20897, {	-- Lookout's Tunic
-			description = "Former Starter Shirt for Blood Elf Rogues.",
+			description = FORMER_STARTER_SHIRT_FOR_BLOOD_ELF_ROGUES_DESCRIPTION,
 			timeline = { ADDED_2_0_3, REMOVED_4_0_3 },
 		}),
 		i(53, {	-- Neophyte's Shirt
 			-- #if BEFORE 4.0.3
 			-- #if AFTER 2.0.1
-			description = "Former Starter Shirt for Priests. (Also available from Old Hillsbrad)",
+			description = FORMER_STARTER_SHIRT_FOR_PRIESTS_ALSO_AVAILABLE_FROM_DESCRIPTION,
 			-- #else
-			description = "Former Starter Shirt for Priests.",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_PRIESTS_DESCRIPTION]],
 			-- #endif
 			timeline = { ADDED_1_1_0, REMOVED_4_0_3 },
 			-- #else
@@ -1171,56 +1840,56 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 			-- #endif
 		}),
 		i(154, {	-- Primitive Mantle
-			description = "Former Starter Shirt for Orc & Tauren Shamans",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_ORC_TAUREN_SHAMANS_DESCRIPTION]],
 			timeline = { REMOVED_4_0_3 },
 		}),
 		i(6134, {	-- Primitive Mantle
-			description = "Former Starter Shirt for Troll Shamans",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_TROLL_SHAMANS_DESCRIPTION]],
 			timeline = { REMOVED_4_0_3 },
 		}),
 		i(23473, {	-- Recruit's Shirt
-			description = "Former Starter Shirt for Draenei Warriors and Mages",
+			description = FORMER_STARTER_SHIRT_FOR_DRAENEI_WARRIORS_AND_MAGES_DESCRIPTION,
 			timeline = { ADDED_2_0_3, REMOVED_4_0_3 },
 		}),
 		i(6120, {	-- Recruit's Shirt
-			description = "Former Starter Shirt for Night Elf Warriors",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_NIGHT_ELF_WARRIORS_DESCRIPTION]],
 			timeline = { REMOVED_4_0_3 },
 		}),
 		-- #if BEFORE 2.0.1
 		i(38, {	-- Recruit's Shirt
-			description = "Former Starter Shirt for Human Warriors",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_HUMAN_WARRIORS_DESCRIPTION]],
 		}),
 		-- #endif
 		i(148, {	-- Rugged Trapper's Shirt
-			description = "Former Starter Shirt for Dwarf & Night Elf Hunters",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_DWARF_NIGHT_ELF_HUNTERS_DESCRIPTION]],
 			timeline = { REMOVED_4_0_3 },
 		}),
 		i(23345, {	-- Scout's Shirt
-			description = "Former Starter Shirt for Draenei Hunters and Shamans",
+			description = FORMER_STARTER_SHIRT_FOR_DRAENEI_HUNTERS_AND_SHAMANS_DESCRIPTION,
 			timeline = { ADDED_2_0_3, REMOVED_4_0_3 },
 		}),
 		i(6117, {	-- Squire's Shirt
-			description = "Former Starter Shirt for Dwarf Paladins",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_DWARF_PALADINS_DESCRIPTION]],
 			timeline = { REMOVED_4_0_3 },
 		}),
 		i(23476, {	-- Squire's Shirt
-			description = "Former Starter Shirt for Draenei Paladins",
+			description = FORMER_STARTER_SHIRT_FOR_DRAENEI_PALADINS_DESCRIPTION,
 			timeline = { ADDED_2_0_3, REMOVED_4_0_3 },
 		}),
 		i(2105, {	-- Thug Shirt
-			description = "Former Starter Shirt for Undead & Orc Rogues",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_UNDEAD_ORC_ROGUES_DESCRIPTION]],
 			timeline = { REMOVED_4_0_3 },
 		}),
 		i(127, {	-- Trapper's Shirt
-			description = "Former Starter Shirt for Orc, Tauren & Troll Hunters",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_ORC_TAUREN_TROLL_HUNTERS_DESCRIPTION]],
 			timeline = { REMOVED_4_0_3 },
 		}),
 		i(6136, {	-- Trapper's Shirt [CATA+] / Thug Shirt [Classic]
-			description = "Former Starter Shirt for Troll Rogues",
+			description = [[~L.FORMER_STARTER_SHIRT_FOR_TROLL_ROGUES_DESCRIPTION]],
 			timeline = { REMOVED_4_0_3 },
 		}),
 		i(20901, {	-- Warder's Shirt
-			description = "Former Starter Shirt for Blood Elf Hunters",
+			description = FORMER_STARTER_SHIRT_FOR_BLOOD_ELF_HUNTERS_DESCRIPTION,
 			timeline = { ADDED_2_0_3, REMOVED_4_0_3 },
 		}),
 	}),
@@ -1234,7 +1903,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 		i(37, {	-- Worn Axe
 			-- #if BEFORE 10.1.7
 			-- #if AFTER 7.3.5
-			description = "Former Starter Weapon for Orc, Troll & Worgen Rogues as well as Dwarf, Orc, Tauren & Troll Hunters.",
+			description = FORMER_STARTER_WEAPON_FOR_ORC_TROLL_WORGEN_ROGUES_DESCRIPTION,
 			-- #endif
 			-- #endif
 			timeline = { ADDED_1_11_0, REMOVED_3_0_2, ADDED_4_0_1, REMOVED_7_3_5 },
@@ -1244,7 +1913,7 @@ root(ROOTS.Character, n(NEW_CHARACTER, {
 		--	races = { GOBLIN, HUMAN, UNDEAD, WORGEN },
 			-- #if BEFORE 10.1.7
 			-- #if AFTER 5.0.4
-			description = "Former Starter Weapon for Goblin, Human, Undead & Worgen Hunters.",
+			description = FORMER_STARTER_WEAPON_FOR_GOBLIN_HUMAN_UNDEAD_WORGEN_DESCRIPTION,
 			-- #endif
 			-- #endif
 			timeline = { ADDED_4_0_3, REMOVED_5_0_4 },

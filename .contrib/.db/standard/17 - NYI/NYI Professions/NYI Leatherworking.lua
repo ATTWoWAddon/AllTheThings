@@ -1,6 +1,27 @@
 ---------------------------------------------------------------
 --     N E V E R    I M P L E M E N T E D    M O D U L E     --
 ---------------------------------------------------------------
+
+-- Descriptions used by this file.
+local NOT_ACTUALLY_SURE_IF_THIS_IS_IN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Not actually sure if this is in the game at all since the spell trained by this recipe...",
+	constant = "NOT_ACTUALLY_SURE_IF_THIS_IS_IN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Not actually sure if this is in the game at all since the spell trained by this recipe can be learned at the trainer.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不确定此物品是否真的存在于游戏中，因为该配方所教的法术可以在训练师处学到。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.NeverImplemented, n(PROFESSIONS, {
 	prof(LEATHERWORKING, {
 		n(CRAFTABLES, {
@@ -194,7 +215,7 @@ root(ROOTS.NeverImplemented, n(PROFESSIONS, {
 			-- #if ANYCLASSIC
 			expansion(EXPANSION.TBC, {
 				applyclassicphase(TBC_PHASE_FOUR, i(185922, {	-- Pattern: Greater Drums of War
-					description = "Not actually sure if this is in the game at all since the spell trained by this recipe can be learned at the trainer.",
+					description = NOT_ACTUALLY_SURE_IF_THIS_IS_IN_THE_DESCRIPTION,
 				})),
 			}),
 			-- #endif

@@ -1,6 +1,27 @@
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
+
+-- Descriptions used by this file.
+local ACHIEVEMENT_NO_LONGER_OBTAINABLE_YOU_WILL_NEED_TO_DESCRIPTION = createLocalizationString({
+	readable = "Achievement no longer obtainable. You will need to find a guild that already has it to...",
+	constant = "ACHIEVEMENT_NO_LONGER_OBTAINABLE_YOU_WILL_NEED_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Achievement no longer obtainable. You will need to find a guild that already has it to buy Deathwatch Hatchling.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该成就已无法获得。你需要找到一家已经拥有该成就的公会，才能购买死亡守望幼龙。",
+		-- TODO: tw = "",
+	},
+});
+
 local FACTION_GUILD = 1168;
 root(ROOTS.Character, n(createHeader({
 	readable = "Guild",
@@ -255,7 +276,7 @@ root(ROOTS.Character, n(createHeader({
 		}),
 		ach(9651, {	-- Challenge Warlords: Gold - Guild Edition
 			-- #if AFTER 7.0.3
-			description = "Achievement no longer obtainable. You will need to find a guild that already has it to buy Deathwatch Hatchling.",
+			description = ACHIEVEMENT_NO_LONGER_OBTAINABLE_YOU_WILL_NEED_TO_DESCRIPTION,
 			-- #endif
 			timeline = { ADDED_6_0_2, REMOVED_7_0_3 },
 		}),
@@ -321,7 +342,7 @@ root(ROOTS.Character, n(createHeader({
 	}),
 	n(FACTIONS, {
 		faction(1169, {	-- Guild
-			description = "This is a hidden reputation. It might not count towards reputation achievements.",
+			description = [[~L.THIS_IS_A_HIDDEN_REPUTATION_IT_MIGHT_NOT_DESCRIPTION]],
 			collectible = false,
 		}),
 		faction(FACTION_GUILD, {
@@ -772,7 +793,7 @@ root(ROOTS.Character, n(createHeader({
 				i(114968, {	-- Deathwatch Hatchling (PET!)
 					sourceAchievement = 9651,	-- Challenge Warlords: Gold - Guild Edition
 					-- #if AFTER 7.0.3
-					description = "Achievement no longer obtainable. You will need to find a guild that already has it to buy Deathwatch Hatchling.",
+					description = ACHIEVEMENT_NO_LONGER_OBTAINABLE_YOU_WILL_NEED_TO_DESCRIPTION,
 					-- #endif
 					timeline = { ADDED_6_0_2 },
 				}),

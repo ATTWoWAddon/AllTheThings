@@ -2,6 +2,26 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local TASTYFISH_AND_THE_OTHER_SPECIAL_EVENT_FISH_CAN_DESCRIPTION = createLocalizationString({
+	readable = "Tastyfish and the other special event fish can be fished up from any pool within Strang...",
+	constant = "TASTYFISH_AND_THE_OTHER_SPECIAL_EVENT_FISH_CAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Tastyfish and the other special event fish can be fished up from any pool within Stranglethorn for two hours once the event has started, even if winners have been found.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "活动开始后的两小时内，即使已经决出获胜者，也可以在荆棘谷的任何鱼群中钓到美味鱼和其他特殊活动鱼类。",
+		-- TODO: tw = "",
+	},
+});
+
 local STRANGLETHORN_FISHING_EXTRAVAGANZA_HEADER = createHeader({
 	readable = "Stranglethorn Fishing Extravaganza",
 	icon = [[_.asset("Holiday_STV_Fishing")]],
@@ -23,7 +43,7 @@ local STRANGLETHORN_FISHING_EXTRAVAGANZA_HEADER = createHeader({
 
 root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(STRANGLETHORN_FISHING_EXTRAVAGANZA_HEADER, {
 	timeline = { ADDED_1_7_0 },
-	description = "The Stranglethorn Fishing Extravaganza is a weekly fishing event held every Sunday in Stranglethorn Vale. There is a highly competitive fishing contest and a more casual rare fish turn-in for this event.",
+	description = [[~L.THE_STRANGLETHORN_FISHING_EXTRAVAGANZA_IS_A_WEEKLY_FISHING_DESCRIPTION]],
 	maps = {
 		-- #if AFTER CATA
 		NORTHERN_STRANGLETHORN,
@@ -240,7 +260,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(STR
 		prof(FISHING, {
 			-- #if AFTER 5.1.0
 			n(SPECIAL, {
-				description = "Tastyfish and the other special event fish can be fished up from any pool within Stranglethorn for two hours once the event has started, even if winners have been found.",
+				description = TASTYFISH_AND_THE_OTHER_SPECIAL_EVENT_FISH_CAN_DESCRIPTION,
 				providers = {
 					{ "o", 180901 },	-- Bloodsail Wreckage
 					{ "o", 216761 },	-- Mixed Ocean School
@@ -251,13 +271,12 @@ root(ROOTS.Holidays, applyevent(EVENTS.STRANGLETHORN_FISHING_EXTRAVAGANZA, n(STR
 					i(19806),	-- Dezian Queenfish
 					i(19805),	-- Keefer's Angelfish
 					i(19808, {	-- Rockhide Strongfish
-						description =
 							-- #if BEFORE LEGION
-							"Keep this in your bank until Transmog is added, otherwise you'll need to obtain it again. Fair warning!",
+							description = [[~L.KEEP_THIS_IN_YOUR_BANK_UNTIL_TRANSMOG_IS_DESCRIPTION]],
 							-- #elseif AFTER TWW
-							"Keep this in your bank until the appearance can be learned again, otherwise you'll need to obtain it again. Fair warning!",
+							description = [[~L.KEEP_THIS_IN_YOUR_BANK_UNTIL_THE_APPEARANCE_DESCRIPTION]],
 							-- #else
-							nil,
+							description = nil,
 							-- #endif
 						-- #if AFTER TWW
 						collectible = false,	-- remove when Blizzard fix fish collection

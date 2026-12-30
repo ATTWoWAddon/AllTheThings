@@ -2,6 +2,62 @@
 --       E V E N T S    M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Players below level 80 can gain Mysterious Satchels from quests and enemy drops when ad...",
+	constant = "PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Players below level 80 can gain Mysterious Satchels from quests and enemy drops when adventuring in Dragonflight or War Within zones.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "低于80级的玩家在巨龙时代或地心之战区域冒险时，可以从任务和敌人掉落中获得神秘背包。\n\n每个角色每天的第一个背包将是完好无损的，并且获得更好奖励的几率更高。",
+		-- TODO: tw = "",
+	},
+});
+local PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_C57B0_DESCRIPTION = createLocalizationString({
+	readable = "Players below level 90 can gain Mysterious Satchels from quests and enemy drops from ar...",
+	constant = "PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_C57B0_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Players below level 90 can gain Mysterious Satchels from quests and enemy drops from around the world, even low level content.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "低于90级的玩家可以从世界各地的任务和敌人掉落中获得神秘背包，甚至包括低等级内容。\n\n每个角色每天的第一个背包将是完好无损的，并且获得更好奖励的几率更高。",
+		-- TODO: tw = "",
+	},
+});
+local PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_6FE97_DESCRIPTION = createLocalizationString({
+	readable = "Players below level 80 can gain Mysterious Satchels from quests and enemy drops from ar...",
+	constant = "PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_6FE97_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Players below level 80 can gain Mysterious Satchels from quests and enemy drops from around the world, even low level content.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "低于80级的玩家可以从世界各地的任务和敌人掉落中获得神秘背包，甚至包括低等级内容。\n\n每个角色每天的第一个背包将是完好无损的，并且获得更好奖励的几率更高。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.WorldEvents, applyevent(EVENTS.WINDS_OF_MYSTERIOUS_FORTUNE, n(WINDS_OF_MYSTERIOUS_FORTUNE_HEADER, {
 	-- #if BEFORE MID
 	maps = {
@@ -32,13 +88,12 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.WINDS_OF_MYSTERIOUS_FORTUNE, n(WINDS_O
 	groups = {
 		ach(64140, { timeline = { ADDED_12_1_0, "removed 12.1.0.69933" } }),	-- Winds of Particularly Mysterious Fortune
 		i(235054, {	-- Pristine Mysterious Satchel
-			description =
 				-- #if BEFORE MID
-				"Players below level 80 can gain Mysterious Satchels from quests and enemy drops when adventuring in Dragonflight or War Within zones.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+				description = PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_DESCRIPTION,
 				-- #elseif AFTER 12.1.0
-				"Players below level 90 can gain Mysterious Satchels from quests and enemy drops from around the world, even low level content.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+				description = PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_C57B0_DESCRIPTION,
 				-- #else
-				"Players below level 80 can gain Mysterious Satchels from quests and enemy drops from around the world, even low level content.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+				description = PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_6FE97_DESCRIPTION,
 				-- #endif
 			groups = {
 				n(ARMOR, {
@@ -139,35 +194,32 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.WINDS_OF_MYSTERIOUS_FORTUNE, n(WINDS_O
 			},
 		}),
 		i(236944, {	-- Weathered Mysterious Satchel (Epic)
-			description =
 			-- #if BEFORE MID
-			"Players below level 80 can gain Mysterious Satchels from quests and enemy drops when adventuring in Dragonflight or War Within zones.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+			description = PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_DESCRIPTION,
 			-- #elseif AFTER 12.1.0
-			"Players below level 90 can gain Mysterious Satchels from quests and enemy drops from around the world, even low level content.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+			description = PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_C57B0_DESCRIPTION,
 			-- #else
-			"Players below level 80 can gain Mysterious Satchels from quests and enemy drops from around the world, even low level content.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+			description = PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_6FE97_DESCRIPTION,
 			-- #endif
 			sym = {{"select","itemID",235054},{"pop"}},	-- Pristine Mysterious Satchel
 		}),
 		i(235911, {	-- Weathered Mysterious Satchel (Rare)
-			description =
 			-- #if BEFORE MID
-			"Players below level 80 can gain Mysterious Satchels from quests and enemy drops when adventuring in Dragonflight or War Within zones.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+			description = PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_DESCRIPTION,
 			-- #elseif AFTER 12.1.0
-			"Players below level 90 can gain Mysterious Satchels from quests and enemy drops from around the world, even low level content.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+			description = PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_C57B0_DESCRIPTION,
 			-- #else
-			"Players below level 80 can gain Mysterious Satchels from quests and enemy drops from around the world, even low level content.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+			description = PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_6FE97_DESCRIPTION,
 			-- #endif
 			sym = {{"select","itemID",235054},{"pop"}},	-- Pristine Mysterious Satchel
 		}),
 		i(235052, {	-- Weathered Mysterious Satchel (Uncommon)
-			description =
 			-- #if BEFORE MID
-			"Players below level 80 can gain Mysterious Satchels from quests and enemy drops when adventuring in Dragonflight or War Within zones.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+			description = PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_DESCRIPTION,
 			-- #elseif AFTER 12.1.0
-			"Players below level 90 can gain Mysterious Satchels from quests and enemy drops from around the world, even low level content.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+			description = PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_C57B0_DESCRIPTION,
 			-- #else
-			"Players below level 80 can gain Mysterious Satchels from quests and enemy drops from around the world, even low level content.\n\nThe first satchel per day per character will be Pristine and will have increased chance for better rewards.",
+			description = PLAYERS_BELOW_LEVEL_CAN_GAIN_MYSTERIOUS_SATCHELS_FROM_6FE97_DESCRIPTION,
 			-- #endif
 			sym = {{"select","itemID",235054},{"pop"}},	-- Pristine Mysterious Satchel
 		}),

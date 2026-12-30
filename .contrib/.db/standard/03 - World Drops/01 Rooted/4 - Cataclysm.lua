@@ -1,6 +1,135 @@
 -----------------------------------------------------
 --       W O R L D   D R O P S   M O D U L E       --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local THE_VORTEX_PINNACLE_IS_THE_PLACE_TO_FARM_DESCRIPTION = createLocalizationString({
+	readable = "The Vortex Pinnacle is the place to farm these on higher levels. Protip: Do not forget...",
+	constant = "THE_VORTEX_PINNACLE_IS_THE_PLACE_TO_FARM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The Vortex Pinnacle is the place to farm these on higher levels.\nProtip: Do not forget Potion of Treasure Finding.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "等级较高时，旋云之巅是刷取这些物品的好去处。\n小提示：别忘了寻宝药水。",
+		-- TODO: tw = "",
+	},
+});
+local ACCESS_TO_SOME_OF_THE_LISTED_MOBS_AND_DESCRIPTION = createLocalizationString({
+	readable = "Access to some of the listed mobs and locations in Mount Hyjal requires quest progressi...",
+	constant = "ACCESS_TO_SOME_OF_THE_LISTED_MOBS_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Access to some of the listed mobs and locations in Mount Hyjal requires quest progression through the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要接触海加尔山所列的部分怪物和地点，需要推进该区域的任务进度。",
+		-- TODO: tw = "",
+	},
+});
+local FISHING_IS_THE_MOST_EFFICIENT_WAY_TO_GET_DESCRIPTION = createLocalizationString({
+	readable = "Fishing is the most efficient way to get these. Access to some of the listed mobs and l...",
+	constant = "FISHING_IS_THE_MOST_EFFICIENT_WAY_TO_GET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fishing is the most efficient way to get these. Access to some of the listed mobs and locations in Mount Hyjal requires quest progression through the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "钓鱼是获取这些物品最高效的方式。要接触海加尔山所列的部分怪物和地点，需要推进该区域的任务进度。",
+		-- TODO: tw = "",
+	},
+});
+local PROTIP_DO_NOT_FORGET_POTION_OF_TREASURE_FINDING_DESCRIPTION = createLocalizationString({
+	readable = "Protip: Do not forget Potion of Treasure Finding when farming the mobs.",
+	constant = "PROTIP_DO_NOT_FORGET_POTION_OF_TREASURE_FINDING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Protip: Do not forget Potion of Treasure Finding when farming the mobs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "小提示：刷这些怪物时别忘了寻宝药水。",
+		-- TODO: tw = "",
+	},
+});
+local IS_A_RARE_DROP_FROM_HUMANOID_WATER_CREATURES_DESCRIPTION = createLocalizationString({
+	readable = "Is a rare drop from humanoid water creatures like gilblins, murlocs and naga.",
+	constant = "IS_A_RARE_DROP_FROM_HUMANOID_WATER_CREATURES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Is a rare drop from humanoid water creatures like gilblins, murlocs and naga.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "鳍地精、鱼人和纳迦等类人水生生物的稀有掉落物。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_ALL_CATACLYSM_RED_MEAT_ANIMALS_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from all Cataclysm red meat animals.",
+	constant = "CAN_DROP_FROM_ALL_CATACLYSM_RED_MEAT_ANIMALS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from all Cataclysm red meat animals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "所有大灾变产红肉的动物都可能掉落。",
+		-- TODO: tw = "",
+	},
+});
+local GUARANTEED_DROP_FROM_THE_LAST_BOSS_IN_ANY_34BE6_DESCRIPTION = createLocalizationString({
+	readable = "Guaranteed drop from the last boss in any Heroic Cataclysm dungeon.",
+	constant = "GUARANTEED_DROP_FROM_THE_LAST_BOSS_IN_ANY_34BE6_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Guaranteed drop from the last boss in any Heroic Cataclysm dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "英雄难度大灾变地下城的最终首领必定掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.WorldDrops, applyclassicphase(CATA_PHASE_ONE, expansion(EXPANSION.CATA, {
 	filter(CLOAKS, {
 		i(55308),	-- Moonbrook Cloak
@@ -826,7 +955,7 @@ root(ROOTS.WorldDrops, applyclassicphase(CATA_PHASE_ONE, expansion(EXPANSION.CAT
 				51672,	-- Sweeping Winds
 			},
 			-- #if AFTER 6.0.3
-			description = "The Vortex Pinnacle is the place to farm these on higher levels.\nProtip: Do not forget Potion of Treasure Finding.",
+			description = THE_VORTEX_PINNACLE_IS_THE_PLACE_TO_FARM_DESCRIPTION,
 			-- #endif
 			maps = { 325 },	-- The Vortex Pinnacle
 			providers = {
@@ -860,7 +989,7 @@ root(ROOTS.WorldDrops, applyclassicphase(CATA_PHASE_ONE, expansion(EXPANSION.CAT
 				46911,	-- Lava Surger
 				-- #endif
 			},
-			description = "Access to some of the listed mobs and locations in Mount Hyjal requires quest progression through the zone.",
+			description = ACCESS_TO_SOME_OF_THE_LISTED_MOBS_AND_DESCRIPTION,
 			providers = {
 				{ "i", 67495 },	-- Strange Bloated Stomach
 				{ "i", 67539 },	-- Tiny Treasure Chest
@@ -902,7 +1031,7 @@ root(ROOTS.WorldDrops, applyclassicphase(CATA_PHASE_ONE, expansion(EXPANSION.CAT
 				52300,	-- Seething Pyrelord
 				-- #endif
 			},
-			description = "Fishing is the most efficient way to get these. Access to some of the listed mobs and locations in Mount Hyjal requires quest progression through the zone.",
+			description = FISHING_IS_THE_MOST_EFFICIENT_WAY_TO_GET_DESCRIPTION,
 			providers = {
 				{ "o", 207734 },	-- Pool of Fire (Fishing school)
 				{ "i", 67495 },	-- Strange Bloated Stomach
@@ -933,7 +1062,7 @@ root(ROOTS.WorldDrops, applyclassicphase(CATA_PHASE_ONE, expansion(EXPANSION.CAT
 				46329,	-- Enslaved Waterspout
 				44011,	-- Muddied Water Elemental
 			},
-			description = "Protip: Do not forget Potion of Treasure Finding when farming the mobs.",
+			description = PROTIP_DO_NOT_FORGET_POTION_OF_TREASURE_FINDING_DESCRIPTION,
 			providers = {
 				{ "o", 207724 },	-- Shipwreck Debris (Fishing school)
 				{ "i", 67495 },	-- Strange Bloated Stomach
@@ -944,7 +1073,7 @@ root(ROOTS.WorldDrops, applyclassicphase(CATA_PHASE_ONE, expansion(EXPANSION.CAT
 		--
 		-- 	Clams:
 		i(52340, {	-- Abyssal Clam
-			description = "Is a rare drop from humanoid water creatures like gilblins, murlocs and naga.",
+			description = IS_A_RARE_DROP_FROM_HUMANOID_WATER_CREATURES_DESCRIPTION,
 			maps = {
 				-- THRONE_OF_THE_TIDES,
 				VASHJIR_ABYSSAL_DEPTHS,
@@ -1073,14 +1202,14 @@ root(ROOTS.WorldDrops, applyclassicphase(CATA_PHASE_ONE, expansion(EXPANSION.CAT
 				46970,	-- Highland Elk
 				46153,	-- Highland Worg
 			},
-			description = "Can drop from all Cataclysm red meat animals.",
+			description = CAN_DROP_FROM_ALL_CATACLYSM_RED_MEAT_ANIMALS_DESCRIPTION,
 			provider = { "i", 65513 },	-- Crate of Tasty Meat
 		}),
 		-- __________________________________
 		--
 		-- Other reagents:
 		i(52078, {	-- Chaos Orb
-			description = "Guaranteed drop from the last boss in any Heroic Cataclysm dungeon.",
+			description = GUARANTEED_DROP_FROM_THE_LAST_BOSS_IN_ANY_34BE6_DESCRIPTION,
 		}),
 	}),
 })));

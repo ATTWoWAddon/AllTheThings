@@ -3,6 +3,351 @@
 ---------------------------------------------
 -- Bloodied Crafted Gear was added with Cataclysm and then removed from the game after Firelands was released.
 -- In Classic, these items were not removed from the game at all.
+
+-- Descriptions used by this file.
+local TREASURES_FROM_CATACLYSM_DUNGEONS_HAVE_BEEN_NERFED_STILL_DESCRIPTION = createLocalizationString({
+	readable = "Treasures from Cataclysm dungeons have been nerfed. Still viable farming mobs in raids...",
+	constant = "TREASURES_FROM_CATACLYSM_DUNGEONS_HAVE_BEEN_NERFED_STILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Treasures from Cataclysm dungeons have been nerfed. Still viable farming mobs in raids and the open world.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "大灾变地下城的宝物已被削弱。在团队副本和野外刷怪仍然可行。",
+		-- TODO: tw = "",
+	},
+});
+local CRAFTED_THROUGH_TRANSMUTATION_DESCRIPTION = createLocalizationString({
+	readable = "Crafted through Transmutation.",
+	constant = "CRAFTED_THROUGH_TRANSMUTATION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Crafted through Transmutation.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过转化制作。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLYSM_GEA_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality Cataclysm gear.",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLYSM_GEA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality Cataclysm gear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解大灾变的优秀（绿色）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLYSM_GAR_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality Cataclysm garments, amulets, rings...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLYSM_GAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality Cataclysm garments, amulets, rings, shields and off-hand frills within the ilvl bracket 272-312.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解物品等级范围272-312内的大灾变优秀（绿色）品质护甲、项链、戒指、盾牌和副手物品获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLYSM_WEA_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality Cataclysm weapons within the ilvl...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLYSM_WEA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality Cataclysm weapons within the ilvl bracket 306-318, except shields and off-hand frills.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解物品等级范围306-318内的大灾变优秀（绿色）品质武器获得，盾牌和副手物品除外。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLY_D8B13_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting uncommon (green) quality Cataclysm weapons within the ilvl...",
+	constant = "OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLY_D8B13_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting uncommon (green) quality Cataclysm weapons within the ilvl bracket 272-305, except shields and off-hand frills.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解物品等级范围272-305内的大灾变优秀（绿色）品质武器获得，盾牌和副手物品除外。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_RARE_BLUE_QUALITY_CATACLYSM_GEAR_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting rare (blue) quality Cataclysm gear.",
+	constant = "OBTAINED_FROM_DISENCHANTING_RARE_BLUE_QUALITY_CATACLYSM_GEAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting rare (blue) quality Cataclysm gear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解大灾变的精良（蓝色）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_CATACLYSM_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all rare (blue) quality Cataclysm gear within the ilvl brac...",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_CATACLYSM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all rare (blue) quality Cataclysm gear within the ilvl bracket 318-346.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解物品等级范围318-346内的所有大灾变精良（蓝色）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_CATACLYSM_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all epic (purple) quality Cataclysm gear.",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_CATACLYSM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all epic (purple) quality Cataclysm gear.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解所有大灾变史诗（紫色）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_CATACL_0FEA9_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all epic (purple) quality Cataclysm gear within the ilvl br...",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_CATACL_0FEA9_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all epic (purple) quality Cataclysm gear within the ilvl bracket 353-410.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解物品等级范围353-410内的所有大灾变史诗（紫色）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_CATACLYS_25987_DESCRIPTION = createLocalizationString({
+	readable = "Obtained from disenchanting all rare (blue) quality Cataclysm gear within the ilvl brac...",
+	constant = "OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_CATACLYS_25987_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Obtained from disenchanting all rare (blue) quality Cataclysm gear within the ilvl bracket 288-316.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过附魔分解物品等级范围288-316内的所有大灾变精良（蓝色）品质装备获得。",
+		-- TODO: tw = "",
+	},
+});
+local SCHOOLS_CAN_ALSO_SPAWN_IN_THE_CAVERN_BENEATH_DESCRIPTION = createLocalizationString({
+	readable = "Schools can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lowe...",
+	constant = "SCHOOLS_CAN_ALSO_SPAWN_IN_THE_CAVERN_BENEATH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Schools can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "鱼群也可能刷新在上银沼下方的洞穴中，入口位于下银沼。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_ON_THE_SEASIDE_THOUGH_MIGHT_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught on the seaside, though might be more uncommon than other saltwater fish.",
+	constant = "CAN_BE_CAUGHT_ON_THE_SEASIDE_THOUGH_MIGHT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught on the seaside, though might be more uncommon than other saltwater fish.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在海边钓到，但可能比其他海水鱼更少见。",
+		-- TODO: tw = "",
+	},
+});
+local SCHOOLS_CAN_BE_FOUND_IN_INLAND_WATERWAYS_DESCRIPTION = createLocalizationString({
+	readable = "Schools can be found in inland waterways.",
+	constant = "SCHOOLS_CAN_BE_FOUND_IN_INLAND_WATERWAYS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Schools can be found in inland waterways.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "鱼群出现在内陆水道。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_ON_THE_SEASIDE_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught on the seaside.",
+	constant = "CAN_BE_CAUGHT_ON_THE_SEASIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught on the seaside.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在海边钓到。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_CAUGHT_IN_INLAND_WATERWAYS_DESCRIPTION = createLocalizationString({
+	readable = "Can be caught in inland waterways.",
+	constant = "CAN_BE_CAUGHT_IN_INLAND_WATERWAYS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be caught in inland waterways.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在内陆水道钓到。",
+		-- TODO: tw = "",
+	},
+});
+local PLEASE_LET_US_IN_THE_ATT_DISCORD_KNOW_DESCRIPTION = createLocalizationString({
+	readable = "Please let us in the ATT-discord know if this school appears in any iterations of the g...",
+	constant = "PLEASE_LET_US_IN_THE_ATT_DISCORD_KNOW_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Please let us in the ATT-discord know if this school appears in any iterations of the game.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果这种鱼群出现在游戏的任何版本中，请告知我们 ATT 的 Discord 频道。",
+		-- TODO: tw = "",
+	},
+});
+local USING_THIS_ITEM_WILL_PROVIDE_YOU_WITH_A_DESCRIPTION = createLocalizationString({
+	readable = "Using this item will provide you with a temporary 1-hour buff. This buff is random, and...",
+	constant = "USING_THIS_ITEM_WILL_PROVIDE_YOU_WITH_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Using this item will provide you with a temporary 1-hour buff. This buff is random, and only applies if you are below level 85.\n\nLearning by Example - Quest experience increased by 10%.\nThe Great Hunt - Damage against beasts increased by 15%\nTerrain Expert - Movement speed increased by %15. This does not stack with other movement speed increasing effects.\nLiving Forever - Chance to heal yourself when dealing damage to an enemy.\nDeadly Drive - Damage against humanoids increased by 15%.\nDragonsbane - Damage against Dragonkin increased by 15%.\nMechanical Aptitude - Damage against Mechanicals increased by 15%.\nKneecapper - Damage against Giants increased by 15%.\nFire and Water - Damage against Elementals increased by 15%.\n28 Chapters Later - Damage against Undead increased by 15%.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用此物品会为你提供一个临时的1小时增益。该增益是随机的，且仅在你低于85级时生效。\n\n榜样学习 - 任务经验提高10%。\n大狩猎 - 对野兽的伤害提高15%\n地形专家 - 移动速度提高%15。该效果不与其它提高移动速度的效果叠加。\n永生 - 对敌人造成伤害时有几率治疗自己。\n致命驱策 - 对人型生物的伤害提高15%。\n屠龙者 - 对龙类的伤害提高15%。\n机械天赋 - 对机械的伤害提高15%。\n碎膝者 - 对巨人的伤害提高15%。\n水火 - 对元素生物的伤害提高15%。\n28章之后 - 对亡灵的伤害提高15%。",
+		-- TODO: tw = "",
+	},
+});
+local KEEP_THIS_SOMEWHERE_UNTIL_THE_APPEARANCE_CAN_BE_DESCRIPTION = createLocalizationString({
+	readable = "Keep this somewhere until the appearance can be learned in Shadowlands.",
+	constant = "KEEP_THIS_SOMEWHERE_UNTIL_THE_APPEARANCE_CAN_BE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Keep this somewhere until the appearance can be learned in Shadowlands.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物妥善保留，直到该外观可以在暗影国度中学习。",
+		-- TODO: tw = "",
+	},
+});
+
 local function bloodied(t)
 	-- #if ANYCLASSIC
 	t.timeline = { ADDED_4_0_3_LAUNCH };
@@ -95,7 +440,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			i(58145),	-- Potion of the Tol'vir
 			i(58488, {	-- Potion of Treasure Finding
 				-- #if AFTER 6.0.3
-				description = "Treasures from Cataclysm dungeons have been nerfed. Still viable farming mobs in raids and the open world.",
+				description = TREASURES_FROM_CATACLYSM_DUNGEONS_HAVE_BEEN_NERFED_STILL_DESCRIPTION,
 				-- #endif
 				groups = { i(67539) },	-- Tiny Treasure Chest
 			}),
@@ -117,7 +462,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			i(51950),	-- Pyrium Bar
 			i(52303),	-- Shadowspirit Diamond
 			i(58480, {	-- Truegold
-				description = "Crafted through Transmutation.",
+				description = CRAFTED_THROUGH_TRANSMUTATION_DESCRIPTION,
 			}),
 		}),
 		filter(REAGENTS, sharedData({
@@ -153,7 +498,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					timeline = { ADDED_5_3_0, REMOVED_7_0_3_LAUNCH },
 					-- Wouter NOTE: in MoP Classic, this started dropping in Phase 2 (Landfall) already
 					-- #if BEFORE 5.5.3
-					description = "This is not supposed to be in the game until Phase 4 and doesn't work yet, keep it in your bank until then.",
+					description = [[~L.THIS_IS_NOT_SUPPOSED_TO_BE_IN_THE_DESCRIPTION]],
 					-- #endif
 				})),
 				i(64656, {cost={{"c",ARCH_CURRENCY_TOLVIR,45}}}),	-- Engraved Scimitar Hilt
@@ -343,48 +688,48 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			-- Dust:
 			i(52555, {	-- Hypnotic Dust
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting uncommon (green) quality Cataclysm gear.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLYSM_GEA_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality Cataclysm garments, amulets, rings, shields and off-hand frills within the ilvl bracket 272-312.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLYSM_GAR_DESCRIPTION,
 				-- #endif
 			}),
 			-- Essences:
 			i(52719, {	-- Greater Celestial Essence
 				cost = { { "i", 52718, 3 } },	-- 3x Lesser Celestial Essence
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting uncommon (green) quality Cataclysm gear.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLYSM_GEA_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality Cataclysm weapons within the ilvl bracket 306-318, except shields and off-hand frills.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLYSM_WEA_DESCRIPTION,
 				-- #endif
 			}),
 			i(52718, {	-- Lesser Celestial Essence
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting uncommon (green) quality Cataclysm gear.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLYSM_GEA_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting uncommon (green) quality Cataclysm weapons within the ilvl bracket 272-305, except shields and off-hand frills.",
+				description = OBTAINED_FROM_DISENCHANTING_UNCOMMON_GREEN_QUALITY_CATACLY_D8B13_DESCRIPTION,
 				-- #endif
 			}),
 			-- Shards and crystals:
 			i(52721, {	-- Heavenly Shard
 				cost = { { "i", 52720, 3 } },	-- 3x Small Heavenly Shard
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting rare (blue) quality Cataclysm gear.",
+				description = OBTAINED_FROM_DISENCHANTING_RARE_BLUE_QUALITY_CATACLYSM_GEAR_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting all rare (blue) quality Cataclysm gear within the ilvl bracket 318-346.",
+				description = OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_CATACLYSM_DESCRIPTION,
 				-- #endif
 			}),
 			i(52722, {	-- Maelstrom Crystal
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting all epic (purple) quality Cataclysm gear.",
+				description = OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_CATACLYSM_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting all epic (purple) quality Cataclysm gear within the ilvl bracket 353-410.",
+				description = OBTAINED_FROM_DISENCHANTING_ALL_EPIC_PURPLE_QUALITY_CATACL_0FEA9_DESCRIPTION,
 				-- #endif
 			}),
 			i(52720, {	-- Small Heavenly Shard
 				-- #if AFTER 9.0.1
-				description = "Obtained from disenchanting rare (blue) quality Cataclysm gear.",
+				description = OBTAINED_FROM_DISENCHANTING_RARE_BLUE_QUALITY_CATACLYSM_GEAR_DESCRIPTION,
 				-- #elseif BEFORE WOD
-				description = "Obtained from disenchanting all rare (blue) quality Cataclysm gear within the ilvl bracket 288-316.",
+				description = OBTAINED_FROM_DISENCHANTING_ALL_RARE_BLUE_QUALITY_CATACLYS_25987_DESCRIPTION,
 				-- #endif
 			}),
 		}),
@@ -469,7 +814,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 	}),
 	prof(ENGINEERING, {
 		prof(GNOMISH_ENGINEERING, {
-			description = "These items can only be crafted by Engineers who have completed the Gnomish Engineering quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_ENGINEERS_DESCRIPTION]],
 			groups = {
 				filter(BATTLE_PETS, {
 					i(60216),	-- De-Weaponized Mechanical Companion (PET!)
@@ -482,7 +827,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			},
 		}),
 		prof(GOBLIN_ENGINEERING, {
-			description = "These items can only be crafted by Engineers who have completed the Goblin Engineering quest chain.",
+			description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_ENGINEERS_196A1_DESCRIPTION]],
 			groups = {
 				filter(BATTLE_PETS, {
 					i(59597),	-- Personal World Destroyer (PET!)
@@ -570,11 +915,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		-- Fish
 		i(53065, {	-- Albino Cavefish
 			maps_disp = { DEEPHOLM },
-			description = "Schools can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",
+			description = SCHOOLS_CAN_ALSO_SPAWN_IN_THE_CAVERN_BENEATH_DESCRIPTION,
 		}),
 		i(53071, {	-- Algaefin Rockfish
 			-- Danny Donkey: Wowhead comments indicates that these possibly had dedicated schools before 4.3.0.
-			description = "Can be caught on the seaside, though might be more uncommon than other saltwater fish.",
+			description = CAN_BE_CAUGHT_ON_THE_SEASIDE_THOUGH_MIGHT_DESCRIPTION,
 			maps_disp = {
 				TOL_BARAD_PENINSULA,
 				TWILIGHT_HIGHLANDS,
@@ -586,14 +931,14 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			-- #endif
 		}),
 		i(53066, {	-- Blackbelly Mudfish
-			description = "Schools can be found in inland waterways.",
+			description = SCHOOLS_CAN_BE_FOUND_IN_INLAND_WATERWAYS_DESCRIPTION,
 			maps_disp = { ULDUM },
 		}),
 		i(53072, {	-- Deepsea Sagefish
 			-- #if BEFORE 4.3.0
-			description = "Can be caught on the seaside.",
+			description = CAN_BE_CAUGHT_ON_THE_SEASIDE_DESCRIPTION,
 			-- #else
-			description = "Schools can be found on the seaside.",
+			description = [[~L.SCHOOLS_CAN_BE_FOUND_ON_THE_SEASIDE_DESCRIPTION]],
 			-- #endif
 			maps_disp = {
 				TOL_BARAD_PENINSULA,
@@ -608,7 +953,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			-- #endif
 		}),
 		i(53070, {	-- Fathom Eel
-			description = "Schools can be found on the seaside.",
+			description = [[~L.SCHOOLS_CAN_BE_FOUND_ON_THE_SEASIDE_DESCRIPTION]],
 			maps_disp = {
 				TOL_BARAD_PENINSULA,
 				ULDUM,
@@ -620,11 +965,11 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			},
 		}),
 		i(53064, {	-- Highland Guppy
-			description = "Schools can be found in inland waterways.",
+			description = SCHOOLS_CAN_BE_FOUND_IN_INLAND_WATERWAYS_DESCRIPTION,
 			maps_disp = { TWILIGHT_HIGHLANDS },
 		}),
 		i(53068, {	-- Lavascale Catfish
-			description = "Can be caught in inland waterways.",
+			description = CAN_BE_CAUGHT_IN_INLAND_WATERWAYS_DESCRIPTION,
 			maps_disp = {
 				DEEPHOLM,
 				ULDUM,
@@ -637,7 +982,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			maps_disp = { MOUNT_HYJAL },
 		}),
 		i(53069, {	-- Murglesnout
-			description = "Can be caught on the seaside.",
+			description = CAN_BE_CAUGHT_ON_THE_SEASIDE_DESCRIPTION,
 			maps_disp = {
 				TOL_BARAD_PENINSULA,
 				TWILIGHT_HIGHLANDS,
@@ -663,7 +1008,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			-- #endif
 		}),
 		i(53062, {	-- Sharptooth
-			description = "Can be caught in inland waterways.",
+			description = CAN_BE_CAUGHT_IN_INLAND_WATERWAYS_DESCRIPTION,
 			maps_disp = {
 				DEEPHOLM,
 				MOUNT_HYJAL,
@@ -677,7 +1022,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				MOUNT_HYJAL,
 				TWILIGHT_HIGHLANDS,
 			},
-			description = "Can be caught by fishing in lava using a special lure.",
+			description = [[~L.CAN_BE_CAUGHT_BY_FISHING_IN_LAVA_USING_DESCRIPTION]],
 			provider = { "i", 68049 },	-- Heat-Treated Spinning Lure
 			-- #if AFTER TWW
 			collectible = false,	-- remove when Blizzard fix fish collection
@@ -685,7 +1030,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		}),
 		-- #endif
 		i(53067, {	-- Striped Lurker
-			description = "Can be caught in inland waterways.",
+			description = CAN_BE_CAUGHT_IN_INLAND_WATERWAYS_DESCRIPTION,
 			maps_disp = {
 				MOUNT_HYJAL,
 				TWILIGHT_HIGHLANDS,
@@ -704,14 +1049,14 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		-- #endif
 		-- Schools:
 		o(202781, {	-- Algaefin Rockfish School
-			description = "Please let us in the ATT-discord know if this school appears in any iterations of the game.",
+			description = PLEASE_LET_US_IN_THE_ATT_DISCORD_KNOW_DESCRIPTION,
 			maps = { TWILIGHT_HIGHLANDS },
 			timeline = { REMOVED_4_3_0 },
 		}),
 		-- Recipe:
 		filter(RECIPES, {
 			i(34109, {	-- Weather-Beaten Journal (RECIPE!)
-				description = "Can be fished from schools.",
+				description = [[~L.CAN_BE_FISHED_FROM_SCHOOLS_DESCRIPTION]],
 			}),
 		}),
 	}),
@@ -721,14 +1066,14 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				-- #if AFTER WOD
 				cost = { { "i", 108362, 10 } },	-- 10x Azshara's Veil Stem
 				-- #endif
-				description = "Can be found near and in waters.",
+				description = [[~L.CAN_BE_FOUND_NEAR_AND_IN_WATERS_DESCRIPTION]],
 			}),
 			i(108362, { timeline = { ADDED_6_0_2 } }),	-- Azshara's Veil Stem
 			i(52983, {	-- Cinderbloom
 				-- #if AFTER WOD
 				cost = { { "i", 108360, 10 } },	-- 10x Cinderbloom Petal
 				-- #endif
-				description = "Mount Hyjal is the better place to look for these.",
+				description = [[~L.MOUNT_HYJAL_IS_THE_BETTER_PLACE_TO_LOOK_DESCRIPTION]],
 			}),
 			i(108360, { timeline = { ADDED_6_0_2 } }),	-- Cinderbloom Petal
 			i(52986, {	-- Heartblossom
@@ -748,7 +1093,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 					{ 50.4, 35.4, VASHJIR_SHIMMERING_EXPANSE },	-- Silver Tide Trench, beneath
 					{ 38.3, 64.1, VASHJIR_SHIMMERING_EXPANSE },	-- Quel'Dormir Gardens
 				},
-				description = "Can be found near the base of vegetation and structures.",
+				description = [[~L.CAN_BE_FOUND_NEAR_THE_BASE_OF_VEGETATION_DESCRIPTION]],
 			}),
 			i(108361, { timeline = { ADDED_6_0_2 } }),	-- Stormvine Stalk
 			i(52987, {	-- Twilight Jasmine
@@ -815,7 +1160,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		-- Non-reagent crafts:
 		i(62237, {	-- Adventurer's Journal
 			-- #if CATA
-			description = "Using this item will provide you with a temporary 1-hour buff. This buff is random, and only applies if you are below level 85.\n\nLearning by Example - Quest experience increased by 10%.\nThe Great Hunt - Damage against beasts increased by 15%\nTerrain Expert - Movement speed increased by %15. This does not stack with other movement speed increasing effects.\nLiving Forever - Chance to heal yourself when dealing damage to an enemy.\nDeadly Drive - Damage against humanoids increased by 15%.\nDragonsbane - Damage against Dragonkin increased by 15%.\nMechanical Aptitude - Damage against Mechanicals increased by 15%.\nKneecapper - Damage against Giants increased by 15%.\nFire and Water - Damage against Elementals increased by 15%.\n28 Chapters Later - Damage against Undead increased by 15%.",
+			description = USING_THIS_ITEM_WILL_PROVIDE_YOU_WITH_A_DESCRIPTION,
 			-- #endif
 			timeline = { ADDED_4_0_3, DELETED_5_0_4 },
 		}),
@@ -1058,7 +1403,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				timeline = { ADDED_4_3_0 },
 				-- #if BEFORE SL
 				collectible = false,
-				description = "Keep this somewhere until the appearance can be learned in Shadowlands."
+				description = KEEP_THIS_SOMEWHERE_UNTIL_THE_APPEARANCE_CAN_BE_DESCRIPTION
 				-- #endif
 			}),
 		}),
@@ -1608,7 +1953,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		-- #if NOT ANYCLASSIC
 		filter(BATTLE_PETS, {
 			i(67282, {	-- Elementium Geode (PET!)
-				description = "Elementium Veins (0.05% Drop Rate) and Rich Elementium Veins (0.08% Drop Rate) require a mining skill of 475-500.",
+				description = [[~L.ELEMENTIUM_VEINS_DROP_RATE_AND_RICH_ELEMENTIUM_VEINS_DESCRIPTION]],
 				requireSkill = MINING,
 			}),
 		}),

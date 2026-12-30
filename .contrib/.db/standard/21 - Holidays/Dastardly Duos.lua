@@ -2,6 +2,26 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local DIE_TIMES_WITHIN_ONE_MATCH_SOLO_OR_COLLECTIVELY_DESCRIPTION = createLocalizationString({
+	readable = "Die 30 times within one match solo or collectively as a group THEN complete the fight a...",
+	constant = "DIE_TIMES_WITHIN_ONE_MATCH_SOLO_OR_COLLECTIVELY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Die 30 times within one match solo or collectively as a group THEN complete the fight and loot the prize chest. The arena will fill with 15 gravestones to the left and right of the entrance to count your progress.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在一场比赛中单独或作为队伍累计死亡 30 次，然后完成战斗并拾取奖励宝箱。竞技场入口的左右两侧会出现 15 块墓碑，用来记录你的进度。",
+		-- TODO: tw = "",
+	},
+});
+
 DASTARDLY_DUOS = createHeader({
 	readable = "Dastardly Duos",
 	icon = [[~_.asset("Event_Dastardly Duos")]],
@@ -41,7 +61,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DASTARDLY_DUOS, {
 		groups = {
 			n(ACHIEVEMENTS, {
 				ach(41995, {	-- Boot Hill
-					description = "Die 30 times within one match solo or collectively as a group THEN complete the fight and loot the prize chest. The arena will fill with 15 gravestones to the left and right of the entrance to count your progress.",
+					description = DIE_TIMES_WITHIN_ONE_MATCH_SOLO_OR_COLLECTIVELY_DESCRIPTION,
 				}),
 				ach(42002, {	-- Bullhorn of Plenty
 					cost = { { "i",  237774, 5 } },	-- 5x Bullhorn of Calling

@@ -1,3 +1,77 @@
+-- Descriptions used by this file.
+local PART_OF_THE_CHARITY_ROOFUS_PACK_DESCRIPTION = createLocalizationString({
+	readable = "Part of the charity Roofus Pack.",
+	constant = "PART_OF_THE_CHARITY_ROOFUS_PACK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Part of the charity Roofus Pack.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "慈善项目“鲁弗斯礼包”的一部分。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_IS_AVAILABLE_ONLY_IF_YOU_PURCHASE_DESCRIPTION = createLocalizationString({
+	readable = "This item is available only if you purchase the Plush Toy and redeem the code.",
+	constant = "THIS_ITEM_IS_AVAILABLE_ONLY_IF_YOU_PURCHASE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item is available only if you purchase the Plush Toy and redeem the code.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "只有购买毛绒玩具并兑换其中的代码，才能获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_AVAILABLE_IN_THE_ASIAN_IN_GAME_SHOP_DESCRIPTION = createLocalizationString({
+	readable = "Only available in the Asian In-Game Shop.",
+	constant = "ONLY_AVAILABLE_IN_THE_ASIAN_IN_GAME_SHOP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available in the Asian In-Game Shop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在亚洲游戏内商城出售。",
+		-- TODO: tw = "",
+	},
+});
+local ALSO_OBTAINED_IF_YOU_SET_UP_A_MONTH_DESCRIPTION = createLocalizationString({
+	readable = "Also obtained if you set up a 6-Month WoW Subscription.",
+	constant = "ALSO_OBTAINED_IF_YOU_SET_UP_A_MONTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Also obtained if you set up a 6-Month WoW Subscription.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "订阅 6 个月的《魔兽世界》游戏时间也可获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+
 -------------------------------------
 --     I N - G A M E   S H O P     --
 -------------------------------------
@@ -172,7 +246,7 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		i(198665, { timeline = { ADDED_5_5_0 } }),	-- Pebble's Pebble (PET!)
 		-- #endif
 		i(262982, {	-- Roofus (PET!)
-			description = "Part of the charity Roofus Pack.",
+			description = PART_OF_THE_CHARITY_ROOFUS_PACK_DESCRIPTION,
 			timeline = { "added 12.0.1.66384", "removed 12.0.5.67451" },	-- Removed May 12, 2026
 		}),
 		i(239082, { timeline = { ADDED_11_1_7 } }),	-- Sa'bak's Blessed (PET!)
@@ -249,7 +323,7 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		i(69847, { timeline = { ADDED_4_1_0, REMOVED_4_2_0 } }),	-- Guardian Cub (Original Version which was bound for 24h)
 		i(72068, { timeline = { ADDED_4_2_0, REMOVED_5_4_7 } }),	-- Guardian Cub (PET!)
 		i(49662, {	-- Gryphon Hatchling (PET!)
-			description = "This item is available only if you purchase the Plush Toy and redeem the code.",
+			description = THIS_ITEM_IS_AVAILABLE_ONLY_IF_YOU_PURCHASE_DESCRIPTION,
 			timeline = { ADDED_3_3_2, REMOVED_8_3_0 },
 		}),
 		i(213556, {	-- Hoplet (PET!)
@@ -293,13 +367,13 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		}),
 		i(49663, {	-- Wind Rider Cub (PET!)
 			timeline = { ADDED_3_3_2, REMOVED_8_3_0 },
-			description = "This item is available only if you purchase the Plush Toy and redeem the code.",
+			description = THIS_ITEM_IS_AVAILABLE_ONLY_IF_YOU_PURCHASE_DESCRIPTION,
 		}),
 	})),
 	-- #if AFTER 5.4.0.17153
 	filter(CONSUMABLES, {
 		-- #if BEFORE 6.0.2
-		description = "Only available in the Asian In-Game Shop.",
+		description = ONLY_AVAILABLE_IN_THE_ASIAN_IN_GAME_SHOP_DESCRIPTION,
 		-- #endif
 		groups = {
 			i(103557, { timeline = { ADDED_5_4_0, REMOVED_6_0_2 } }),	-- Enduring Elixir of Wisdom
@@ -695,35 +769,35 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 			i(264692, { timeline = { ADDED_12_0_5 } }),	-- Lush Garden Window (DECOR!)
 			i(286002, { timeline = { ADDED_12_1_5 } }),	-- Nighttime Grimtide Window (DECOR!)
 			i(259046, {	-- Paw Pal Bed (DECOR!)
-				description = "Part of the charity Roofus Pack.",
+				description = PART_OF_THE_CHARITY_ROOFUS_PACK_DESCRIPTION,
 				timeline = { "added 12.0.1.66384", "removed 12.0.5.67451" },	-- Removed May 12, 2026
 			}),
 			i(259045, {	-- Paw Pal Bed and Blanket (DECOR!)
-				description = "Part of the charity Roofus Pack.",
+				description = PART_OF_THE_CHARITY_ROOFUS_PACK_DESCRIPTION,
 				timeline = { "added 12.0.1.66384", "removed 12.0.5.67451" },	-- Removed May 12, 2026
 			}),
 			i(264275, {	-- Paw Pal House Durotar Roof (DECOR!)
-				description = "Part of the charity Roofus Pack.",
+				description = PART_OF_THE_CHARITY_ROOFUS_PACK_DESCRIPTION,
 				timeline = { "added 12.0.1.66384", "removed 12.0.5.67451" },	-- Removed May 12, 2026
 			}),
 			i(259094, {	-- Paw Pal House Elwynn Roof (DECOR!)
-				description = "Part of the charity Roofus Pack.",
+				description = PART_OF_THE_CHARITY_ROOFUS_PACK_DESCRIPTION,
 				timeline = { "added 12.0.1.66384", "removed 12.0.5.67451" },	-- Removed May 12, 2026
 			}),
 			i(264276, {	-- Paw Pal House Eversong Roof (DECOR!)
-				description = "Part of the charity Roofus Pack.",
+				description = PART_OF_THE_CHARITY_ROOFUS_PACK_DESCRIPTION,
 				timeline = { "added 12.0.1.66384", "removed 12.0.5.67451" },	-- Removed May 12, 2026
 			}),
 			i(259093, {	-- Paw Pal House Frame (DECOR!)
-				description = "Part of the charity Roofus Pack.",
+				description = PART_OF_THE_CHARITY_ROOFUS_PACK_DESCRIPTION,
 				timeline = { "added 12.0.1.66384", "removed 12.0.5.67451" },	-- Removed May 12, 2026
 			}),
 			i(264277, {	-- Paw Pal House Shadowglen Roof (DECOR!)
-				description = "Part of the charity Roofus Pack.",
+				description = PART_OF_THE_CHARITY_ROOFUS_PACK_DESCRIPTION,
 				timeline = { "added 12.0.1.66384", "removed 12.0.5.67451" },	-- Removed May 12, 2026
 			}),
 			i(259044, {	-- Paw Pal Water Dish (DECOR!)
-				description = "Part of the charity Roofus Pack.",
+				description = PART_OF_THE_CHARITY_ROOFUS_PACK_DESCRIPTION,
 				timeline = { "added 12.0.1.66384", "removed 12.0.5.67451" },	-- Removed May 12, 2026
 			}),
 			i(285116, { timeline = { ADDED_12_1_5 } }),	-- Small Grimtide Rug (DECOR!)
@@ -761,7 +835,7 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		i(238994, { timeline = { ADDED_11_1_5 } }),	-- Archmage's Great Raven (MOUNT!)
 		i(190636, { timeline = { ADDED_10_1_5 } }),	-- Armored Siege Kodo (MOUNT!)
 		i(282657, {	-- Ashen Dreadglider (MOUNT!)
-			description = "Obtained if you set up a 12-Month WoW Subscription.",
+			description = [[~L.OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_DESCRIPTION]],
 			timeline = { ADDED_12_1_5 },
 		}),
 		-- #if ANYCLASSIC
@@ -786,7 +860,7 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		mount(1238816, { timeline = { ADDED_5_5_0 } }),	-- Envoy of Sa'bak
 		-- #endif
 		i(278743, {	-- Giant Grrloc (MOUNT!)
-			description = "Obtained if you set up a 12-Month WoW Subscription.",
+			description = [[~L.OBTAINED_IF_YOU_SET_UP_A_MONTH_WOW_DESCRIPTION]],
 			timeline = { ADDED_12_1_5 },
 		}),
 		mount(457485, { timeline = { ADDED_11_0_2 } }),	-- Grizzly Hills Packmaster (MOUNT!)
@@ -795,7 +869,7 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		-- #endif
 		i(274164, { timeline = { ADDED_12_1_0 } }),	-- Hearthkeeper's Wandering Caravan (MOUNT!)
 		i(239076, {	-- Herald of Sa'bak (MOUNT!)
-			description = "Also obtained if you set up a 6-Month WoW Subscription.",
+			description = ALSO_OBTAINED_IF_YOU_SET_UP_A_MONTH_DESCRIPTION,
 			timeline = { ADDED_11_1_7 },
 		}),
 
@@ -884,7 +958,7 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 		mount(359843, { timeline = { ADDED_10_2_0 } }),	-- Tangled Dreamweaver (MOUNT!)
 		-- #endif
 		i(231297, {	-- Timbered Sky Snake (MOUNT!)
-			description = "Also obtained if you set up a 6-Month WoW Subscription.",
+			description = ALSO_OBTAINED_IF_YOU_SET_UP_A_MONTH_DESCRIPTION,
 			timeline = { ADDED_11_0_7 },
 		}),
 		i(229418, {	-- Trader's Gilded Brutosaur (MOUNT!)

@@ -2,6 +2,98 @@
 --      P L A Y E R   V S   P L A Y E R      --
 -----------------------------------------------
 
+-- Descriptions used by this file.
+local CONTAINS_DREAD_ASPIRANT_GEAR_IF_YOU_ARE_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Contains Dread Aspirant Gear if you are Level 10-49 and Sinister Aspirant Gear at Level...",
+	constant = "CONTAINS_DREAD_ASPIRANT_GEAR_IF_YOU_ARE_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains Dread Aspirant Gear if you are Level 10-49 and Sinister Aspirant Gear at Level 50.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你为10-49级，则包含恐惧志愿兵装备；50级时则包含险恶志愿兵装备。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_UPON_KILLING_HORDE_PLAYERS_WITHOUT_DYING_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "Granted upon killing 10 Horde players without dying after you became an Assassin.",
+	constant = "GRANTED_UPON_KILLING_HORDE_PLAYERS_WITHOUT_DYING_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted upon killing 10 Horde players without dying after you became an Assassin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在你成为刺客后，不死亡的情况下击杀10名部落玩家即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_UPON_KILLING_ALLIANCE_PLAYERS_WITHOUT_DYING_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "Granted upon killing 10 Alliance players without dying after you became an Assassin.",
+	constant = "GRANTED_UPON_KILLING_ALLIANCE_PLAYERS_WITHOUT_DYING_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted upon killing 10 Alliance players without dying after you became an Assassin.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在你成为刺客后，不死亡的情况下击杀10名联盟玩家即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local IF_YOU_DIE_WHILE_ON_THE_QUEST_AND_DESCRIPTION = createLocalizationString({
+	readable = "If you die while on the quest, and are resurrected you will continue gaining credit.",
+	constant = "IF_YOU_DIE_WHILE_ON_THE_QUEST_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "If you die while on the quest, and are resurrected you will continue gaining credit.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在任务期间死亡并复活，你将继续累积进度。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_ONCE_PER_ROTATION_IN_THE_MATCHING_ZONE_DESCRIPTION = createLocalizationString({
+	readable = "Spawns ONCE per rotation in the matching zone determined by the zone where the Shadowla...",
+	constant = "SPAWNS_ONCE_PER_ROTATION_IN_THE_MATCHING_ZONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns ONCE per rotation in the matching zone determined by the zone where the Shadowlands PvP World Quest is active. The spawn can occur at any moment while that quest is up.\nArdenweald -> Isle of Dorn\nMaldraxxus -> Hallowfall\nRevendreth -> Azj-Kahet\nBastion -> The Ringing Deeps.\nThe box can be looted by many players of both factions within a few minutes after being opened. There's really no reason to fight about it. :)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每轮仅会刷新一次，刷新区域由暗影国度玩家对战世界任务当前激活的区域决定。该任务激活期间，刷新可能随时发生。\n炽蓝仙野 -> 多恩岛\n玛卓克萨斯 -> 陨圣峪\n雷文德斯 -> 艾基-卡赫特\n晋升堡垒 -> 喧鸣深窟。\n箱子被打开后的几分钟内，双方阵营的许多玩家都可以拾取。真的没有必要为此争斗。:)",
+		-- TODO: tw = "",
+	},
+});
+
 BOUNTY = createHeader({
 	readable = "Bounty",
 	icon = 2125377,
@@ -73,11 +165,11 @@ root(ROOTS.PVP, pvp(n(WORLD_PVP, {
 				}),
 			}),
 			n(TREASURES, {
-				description = "Contains Dread Aspirant Gear if you are Level 10-49 and Sinister Aspirant Gear at Level 50.",
+				description = CONTAINS_DREAD_ASPIRANT_GEAR_IF_YOU_ARE_LEVEL_DESCRIPTION,
 			}),
 			n(QUESTS, {
 				q(58274, {	-- Servant of N'Zoth
-					description = "Granted upon killing 10 Horde players without dying after you became an Assassin.",
+					description = GRANTED_UPON_KILLING_HORDE_PLAYERS_WITHOUT_DYING_AFTER_DESCRIPTION,
 					races = ALLIANCE_ONLY,
 					timeline = { ADDED_8_3_0, REMOVED_9_0_1, ADDED_12_1_0 },
 					groups = {
@@ -87,7 +179,7 @@ root(ROOTS.PVP, pvp(n(WORLD_PVP, {
 					},
 				}),
 				q(58273, {	-- Servant of N'Zoth
-					description = "Granted upon killing 10 Alliance players without dying after you became an Assassin.",
+					description = GRANTED_UPON_KILLING_ALLIANCE_PLAYERS_WITHOUT_DYING_AFTER_DESCRIPTION,
 					races = HORDE_ONLY,
 					timeline = { ADDED_8_3_0, REMOVED_9_0_1, ADDED_12_1_0 },
 					groups = {
@@ -262,14 +354,14 @@ root(ROOTS.PVP, pvp(n(WORLD_PVP, {
 			}),
 			n(QUESTS, {
 				q(71143, {	-- The Horde Slayer
-					description = "If you die while on the quest, and are resurrected you will continue gaining credit.",
+					description = IF_YOU_DIE_WHILE_ON_THE_QUEST_AND_DESCRIPTION,
 					races = ALLIANCE_ONLY,
 					groups = {
 						title(375),	-- <Name> the Horde Slayer
 					},
 				}),
 				q(71144, {	-- The Alliance Slayer
-					description = "If you die while on the quest, and are resurrected you will continue gaining credit.",
+					description = IF_YOU_DIE_WHILE_ON_THE_QUEST_AND_DESCRIPTION,
 					races = HORDE_ONLY,
 					groups = {
 						title(376),	-- <Name> the Alliance Slayer
@@ -366,7 +458,7 @@ root(ROOTS.PVP, pvp(n(WORLD_PVP, {
 					groups = { currency(HONOR) },
 				}),
 				o(441108, {	-- Unbound Spoils
-					description = "Spawns ONCE per rotation in the matching zone determined by the zone where the Shadowlands PvP World Quest is active. The spawn can occur at any moment while that quest is up.\nArdenweald -> Isle of Dorn\nMaldraxxus -> Hallowfall\nRevendreth -> Azj-Kahet\nBastion -> The Ringing Deeps.\nThe box can be looted by many players of both factions within a few minutes after being opened. There's really no reason to fight about it. :)",
+					description = SPAWNS_ONCE_PER_ROTATION_IN_THE_MATCHING_ZONE_DESCRIPTION,
 					coords = {
 						{ 44.6, 85.3, NERUBAR },	-- Azj-Kahet (City of Threads)
 						{ 38.5, 35.0, HALLOWFALL },

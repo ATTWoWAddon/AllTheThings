@@ -2,6 +2,80 @@
 --      P L A Y E R   V S   P L A Y E R      --
 -----------------------------------------------
 
+-- Descriptions used by this file.
+local THIS_HAS_A_CHANCE_TO_DROP_FROM_ANY_DESCRIPTION = createLocalizationString({
+	readable = "This has a chance to drop from any rated battleground win during Legion.",
+	constant = "THIS_HAS_A_CHANCE_TO_DROP_FROM_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This has a chance to drop from any rated battleground win during Legion.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "军团再临期间，任意评级战场获胜时都有几率掉落此物品。",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_AS_SEASON_REWARD_CAP_AFTER_YOU_RECEIVED_DESCRIPTION = createLocalizationString({
+	readable = "Offered as Season Reward Cap after you received your Seasonal Mount, up to 10 times per...",
+	constant = "OFFERED_AS_SEASON_REWARD_CAP_AFTER_YOU_RECEIVED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered as Season Reward Cap after you received your Seasonal Mount, up to 10 times per Season.\nAny win above 1000 rating will reward:\n10 points in 2v2 (0.42%)\n30 points in 3v3 (1.25%)\n60 points in RBG (2.5%)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在你获得赛季坐骑后作为赛季奖励上限提供，每赛季最多10次。\n评级高于1000时，任意胜利将奖励：\n2v2：10点（0.42%）\n3v3：30点（1.25%）\n评级战场：60点（2.5%）",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_AS_SEASON_REWARD_CAP_AFTER_YOU_RECEIVED_2FA70_DESCRIPTION = createLocalizationString({
+	readable = "Offered as Season Reward Cap after you received your Seasonal Mount, up to 10 times per...",
+	constant = "OFFERED_AS_SEASON_REWARD_CAP_AFTER_YOU_RECEIVED_2FA70_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered as Season Reward Cap after you received your Seasonal Mount, up to 10 times per Season.\nAny win (3 round wins or more for Solo Shuffle) above 1000 rating will reward:\n10 points in 2v2 (0.42%)\n30 points in 3v3 (1.25%)\n50 points in Solo Shuffle (2.08%)\n50 points in BGBlitz (2.08%)\n60 points in RBG (2.5%)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在你获得赛季坐骑后作为赛季奖励上限提供，每赛季最多10次。\n评级高于1000时，任意胜利（单排轮斗需赢得3回合或以上）将奖励：\n2v2：10点（0.42%）\n3v3：30点（1.25%）\n单排轮斗：50点（2.08%）\n战场闪电战：50点（2.08%）\n评级战场：60点（2.5%）",
+		-- TODO: tw = "",
+	},
+});
+local OFFERED_AS_SEASON_REWARD_CAP_AFTER_YOU_RECEIVED_F01A7_DESCRIPTION = createLocalizationString({
+	readable = "Offered as Season Reward Cap after you received your Seasonal Mount, up to 10 times per...",
+	constant = "OFFERED_AS_SEASON_REWARD_CAP_AFTER_YOU_RECEIVED_F01A7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Offered as Season Reward Cap after you received your Seasonal Mount, up to 10 times per Season.\nAny win (3 round wins or more for Solo Shuffle) above 1000 rating will reward:\n10 points in 2v2 (0.42%)\n30 points in 3v3 (1.25%)\n50 points in Solo Shuffle (2.08%)\n60 points in RBG (2.5%)",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在你获得赛季坐骑后作为赛季奖励上限提供，每赛季最多10次。\n评级高于1000时，任意胜利（单排轮斗需赢得3回合或以上）将奖励：\n2v2：10点（0.42%）\n3v3：30点（1.25%）\n单排轮斗：50点（2.08%）\n评级战场：60点（2.5%）",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.PVP, pvp(n(RATED, {
 	timeline = { ADDED_4_0_3 },
 	groups = {
@@ -181,7 +255,7 @@ root(ROOTS.PVP, pvp(n(RATED, {
 		n(REWARDS, {
 			filter(RECIPES, {
 				-- #if BEFORE 8.0.1
-				description = "This has a chance to drop from any rated battleground win during Legion.",
+				description = THIS_HAS_A_CHANCE_TO_DROP_FROM_ANY_DESCRIPTION,
 				-- #endif
 				timeline = { ADDED_7_0_3, REMOVED_8_0_1 },
 				groups = {
@@ -202,11 +276,11 @@ root(ROOTS.PVP, pvp(n(RATED, {
 			}),
 			i(103533, {	-- Vicious Saddle
 				-- #if BEFORE 10.0.2
-				description = "Offered as Season Reward Cap after you received your Seasonal Mount, up to 10 times per Season.\nAny win above 1000 rating will reward:\n10 points in 2v2 (0.42%)\n30 points in 3v3 (1.25%)\n60 points in RBG (2.5%)",
+				description = OFFERED_AS_SEASON_REWARD_CAP_AFTER_YOU_RECEIVED_DESCRIPTION,
 				-- #elseif AFTER 11.0.0
-				description = "Offered as Season Reward Cap after you received your Seasonal Mount, up to 10 times per Season.\nAny win (3 round wins or more for Solo Shuffle) above 1000 rating will reward:\n10 points in 2v2 (0.42%)\n30 points in 3v3 (1.25%)\n50 points in Solo Shuffle (2.08%)\n50 points in BGBlitz (2.08%)\n60 points in RBG (2.5%)",
+				description = OFFERED_AS_SEASON_REWARD_CAP_AFTER_YOU_RECEIVED_2FA70_DESCRIPTION,
 				-- #else
-				description = "Offered as Season Reward Cap after you received your Seasonal Mount, up to 10 times per Season.\nAny win (3 round wins or more for Solo Shuffle) above 1000 rating will reward:\n10 points in 2v2 (0.42%)\n30 points in 3v3 (1.25%)\n50 points in Solo Shuffle (2.08%)\n60 points in RBG (2.5%)",
+				description = OFFERED_AS_SEASON_REWARD_CAP_AFTER_YOU_RECEIVED_F01A7_DESCRIPTION,
 				-- #endif
 				timeline = { ADDED_5_4_0 },
 			}),

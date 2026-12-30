@@ -2,6 +2,26 @@
 --       W O R L D   D R O P S   M O D U L E       --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local YES_THEYRE_A_WORLD_DROP_AND_YES_THEYRE_DESCRIPTION = createLocalizationString({
+	readable = "Yes, they're a world drop, and yes, they're BoP. We're as perplexed as you are.",
+	constant = "YES_THEYRE_A_WORLD_DROP_AND_YES_THEYRE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Yes, they're a world drop, and yes, they're BoP. We're as perplexed as you are.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "没错，它们确实是世界掉落，而且也确实是拾取后绑定。我们和你一样困惑。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.WorldDrops, expansion(EXPANSION.WOD, {
 	n(SETS, {
 		i(106390),	-- Bladespire Breastplate
@@ -544,7 +564,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.WOD, {
 			i(122240, {	-- Footwraps of the Frostweaver
 				-- #if BEFORE 10.0.1
 				-- CRIEVE NOTE: This might have changed with Dragonflight rather than 10.1.7, which is when it was reported to us to be BOE.
-				description = "Yes, they're a world drop, and yes, they're BoP. We're as perplexed as you are.",
+				description = YES_THEYRE_A_WORLD_DROP_AND_YES_THEYRE_DESCRIPTION,
 				-- #endif
 			}),
 			i(106354),	-- Grime-Fouled Mail Boots

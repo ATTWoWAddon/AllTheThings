@@ -1,3 +1,41 @@
+-- Descriptions used by this file.
+local AREA_FROSTFIRE_RIDGE_DESCRIPTION = createLocalizationString({
+	readable = "Area: Frostfire Ridge",
+	constant = "AREA_FROSTFIRE_RIDGE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Frostfire Ridge|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26霜火岭|r",
+		-- TODO: tw = "",
+	},
+});
+local AREA_ORGRIMMAR_DESCRIPTION = createLocalizationString({
+	readable = "Area: Orgrimmar",
+	constant = "AREA_ORGRIMMAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Area: |cFFf09f26Orgrimmar|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "区域：|cFFf09f26奥格瑞玛|r",
+		-- TODO: tw = "",
+	},
+});
+
 -----------------------------------
 --     NOT SORTED YET MODULE     --
 -----------------------------------
@@ -386,7 +424,7 @@ root(ROOTS.Sourceless, bubbleDownFiltered({
 			-- 6.0.2
 			expansion(EXPANSION.WOD, patch(0,2), {
 				q(33957, {	-- A Gift for Raa'la
-					description = "Area: |cFFf09f26Frostfire Ridge|r",
+					description = AREA_FROSTFIRE_RIDGE_DESCRIPTION,
 					lvl = 10,
 				}),
 				q(36903),	-- Ogre Waygate
@@ -444,7 +482,7 @@ root(ROOTS.Sourceless, bubbleDownFiltered({
 			-- 8.0.1
 			expansion(EXPANSION.BFA, patch(0,1), {
 				q(50668, {
-					description = "Area: |cFFf09f26Orgrimmar|r",
+					description = AREA_ORGRIMMAR_DESCRIPTION,
 					races = HORDE_ONLY,
 					lvl = 10,
 				}),
@@ -472,7 +510,7 @@ root(ROOTS.Sourceless, bubbleDownFiltered({
 			-- 8.1.5
 			expansion(EXPANSION.BFA, patch(1,5), {
 				q(55023, {	-- Bizmo's Brawlpub Awaits!
-					description = "Category: |cFFf09f26Brawler's Guild|r",
+					description = [[~L.CATEGORY_BRAWLERS_GUILD_DESCRIPTION]],
 					races = ALLIANCE_ONLY,
 					lvl = 60,
 				}),
@@ -508,7 +546,7 @@ root(ROOTS.Sourceless, bubbleDownFiltered({
 			expansion(EXPANSION.BFA, patch(2,5), {
 				q(57550),	--
 				q(57640, {	-- Master Ryson's All Seeing Eye
-					description = "Type: |cFFf09f26PvP|r\nCategory: |cFFf09f26Korrak's Revenge|r",
+					description = [[~L.TYPE_PVP_CATEGORY_KORRAKS_REVENGE_DESCRIPTION]],
 					qg = 13151,	-- Syndicate Master Ryson
 					maps = 1537,	-- Alterac Valley
 					lvl = 10,

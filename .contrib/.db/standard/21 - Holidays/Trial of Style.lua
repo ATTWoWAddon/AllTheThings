@@ -2,6 +2,44 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local BLIZZARD_MESSED_UP_HERE_THIS_SHOULDVE_BEEN_THE_DESCRIPTION = createLocalizationString({
+	readable = "Blizzard messed up here, this should've been the second quest and not breadcrumb.",
+	constant = "BLIZZARD_MESSED_UP_HERE_THIS_SHOULDVE_BEEN_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Blizzard messed up here, this should've been the second quest and not breadcrumb.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暴雪这里搞错了，这本来应该是第二个任务，而不是引路任务。",
+		-- TODO: tw = "",
+	},
+});
+local BLIZZARD_MESSED_UP_HERE_THIS_SHOULDVE_BEEN_THE_E8D4C_DESCRIPTION = createLocalizationString({
+	readable = "Blizzard messed up here, this should've been the first quest and breadcrumb.",
+	constant = "BLIZZARD_MESSED_UP_HERE_THIS_SHOULDVE_BEEN_THE_E8D4C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Blizzard messed up here, this should've been the first quest and breadcrumb.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "暴雪这里搞错了，这本来应该是第一个任务，而那个才是引路任务。",
+		-- TODO: tw = "",
+	},
+});
+
 local TRIAL_OF_STYLE_TOKEN = 151134;
 
 root(ROOTS.Holidays, applyevent(EVENTS.TRIAL_OF_STYLE, n(TRIAL_OF_STYLE_HEADER, {
@@ -438,7 +476,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.TRIAL_OF_STYLE, n(TRIAL_OF_STYLE_HEADER, 
 			isMonthly = true,
 		}, {
 			q(76308, {	-- The Trial of Style
-				description = "Blizzard messed up here, this should've been the second quest and not breadcrumb.",
+				description = BLIZZARD_MESSED_UP_HERE_THIS_SHOULDVE_BEEN_THE_DESCRIPTION,
 				qgs = {
 					206252,	-- Primo
 					206383,	-- Don'a
@@ -462,7 +500,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.TRIAL_OF_STYLE, n(TRIAL_OF_STYLE_HEADER, 
 				isBreadcrumb = true,
 			}),
 			q(76361, {	-- Fashion Week
-				description = "Blizzard messed up here, this should've been the first quest and breadcrumb.",
+				description = BLIZZARD_MESSED_UP_HERE_THIS_SHOULDVE_BEEN_THE_E8D4C_DESCRIPTION,
 				sourceQuest = 76308,	-- The Trial of Style
 				qgs = {
 					199261,	-- Holiday Enthusiast

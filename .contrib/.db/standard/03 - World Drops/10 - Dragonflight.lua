@@ -1,6 +1,81 @@
 -----------------------------------------------------
 --       W O R L D   D R O P S   M O D U L E       --
 -----------------------------------------------------
+
+-- Descriptions used by this file.
+local DROPS_FROM_DECAYING_WORLD_CREATURES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Decaying World Creatures.",
+	constant = "DROPS_FROM_DECAYING_WORLD_CREATURES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Decaying World Creatures.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由衰变世界生物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_EARTHEN_WORLD_CREATURES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Earthen World Creatures.",
+	constant = "DROPS_FROM_EARTHEN_WORLD_CREATURES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Earthen World Creatures.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由大地世界生物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_FIERY_WORLD_CREATURES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Fiery World Creatures.",
+	constant = "DROPS_FROM_FIERY_WORLD_CREATURES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Fiery World Creatures.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由火焰世界生物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_BE_A_MAGE_OR_GET_ONE_DESCRIPTION = createLocalizationString({
+	readable = "You must be a mage or get one to help you. The mage character needs to have DF cooking...",
+	constant = "YOU_MUST_BE_A_MAGE_OR_GET_ONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must be a mage or get one to help you. The mage character needs to have DF cooking and a rare quality Chef's Splendid Rolling Pin equipped with the special tooltip \"Whenever you gain Well Fed, you conjure a DF Dessert from among the recipes you have learned.\" and at least 1 DF dessert recipe learned. The engineer needs DF engineering skill leveled to 50, 1 Light Parchment and 1 Engineer's Ink. If the engineer is close enough to the mage when they get the Well Fed buff, the engineer will get the recipe.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须是一名法师，或者找一名法师来帮你。该法师角色需要学会巨龙时代烹饪，装备一根稀有品质的大厨的出色的擀面杖，其特殊说明为“每当你获得进食充分效果时，你会从已学会的食谱中变出一道巨龙时代点心。”，并且至少学会 1 个巨龙时代点心食谱。工程师需要将巨龙时代工程学技能提升到 50，并准备 1 张轻羊皮纸和 1 瓶工程师墨水。如果法师获得进食充分增益时工程师离得足够近，工程师就会获得该食谱。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.WorldDrops, expansion(EXPANSION.DF, {
 	i(201470),	-- Story of a Memorable Victory
 	n(ARMOR, {
@@ -192,19 +267,19 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.DF, {
 	}),
 	filter(RECIPES, {
 		i(194298, {	-- Pattern: Forlorn Funeral Pall (RECIPE!)
-			description = "Drops from Decaying World Creatures.",
+			description = DROPS_FROM_DECAYING_WORLD_CREATURES_DESCRIPTION,
 		}),
 		i(194267),	-- Pattern: Shimmering Embroidery Thread (RECIPE!)
 		i(194486),	-- Plans: Shield of the Hearth (RECIPE!)
 		i(191580, {	-- Recipe: Transmute: Awakened Earth (RECIPE!)
-			description = "Drops from Earthen World Creatures.",
+			description = DROPS_FROM_EARTHEN_WORLD_CREATURES_DESCRIPTION,
 		}),
 		i(191578, {	-- Recipe: Transmute: Awakened Fire (RECIPE!)
-			description = "Drops from Fiery World Creatures.",
+			description = DROPS_FROM_FIERY_WORLD_CREATURES_DESCRIPTION,
 		}),
 		i(198876),	-- Technique: Weathered Explorer's Stave (RECIPE!)
 		i(207461, {	-- Schematic: Portable Party Platter (RECIPE!)
-			description = "You must be a mage or get one to help you. The mage character needs to have DF cooking and a rare quality Chef's Splendid Rolling Pin equipped with the special tooltip \"Whenever you gain Well Fed, you conjure a DF Dessert from among the recipes you have learned.\" and at least 1 DF dessert recipe learned. The engineer needs DF engineering skill leveled to 50, 1 Light Parchment and 1 Engineer's Ink. If the engineer is close enough to the mage when they get the Well Fed buff, the engineer will get the recipe.",
+			description = YOU_MUST_BE_A_MAGE_OR_GET_ONE_DESCRIPTION,
 		}),
 	}),
 	n(WEAPONS, {symselector=SymSelector.DRAGONFLIGHT_WORLDDROP_WEAPONS}),

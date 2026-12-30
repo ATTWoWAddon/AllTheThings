@@ -2,6 +2,26 @@
 --       W O R L D   D R O P S   M O D U L E       --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local DROPPED_BY_NAGA_DESCRIPTION = createLocalizationString({
+	readable = "Dropped by naga.",
+	constant = "DROPPED_BY_NAGA_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Dropped by naga.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由纳迦掉落。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.WorldDrops, expansion(EXPANSION.BFA, {
 	n(ARMOR, {
 		filter(CLOTH, {
@@ -260,7 +280,7 @@ root(ROOTS.WorldDrops, expansion(EXPANSION.BFA, {
 		}),
 		prof(TAILORING, {
 			i(163027, {	-- Pattern: Embroidered Deep Sea Bag [Rank 1] (RECIPE!)
-				description = "Dropped by naga.",
+				description = DROPPED_BY_NAGA_DESCRIPTION,
 			}),
 		}),
 	}),

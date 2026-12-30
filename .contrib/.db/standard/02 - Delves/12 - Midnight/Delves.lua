@@ -19,6 +19,99 @@
 --		tw = "至暗之夜探究第三季",
 --	},
 --});
+
+-- Descriptions used by this file.
+local REQUIRES_DELVERS_JOURNEY_RANK_TO_SPAWN_WHEN_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Requires Delver's Journey Rank 3 to spawn. When you zone in to a Delve, you may get a m...",
+	constant = "REQUIRES_DELVERS_JOURNEY_RANK_TO_SPAWN_WHEN_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Requires Delver's Journey Rank 3 to spawn. When you zone in to a Delve, you may get a message that 'A Sanctified Banner has spawned'. You then need to find the banner (It looks like a Light-themed flagpole, a little taller than your character and slightly glowing), click it and then finish the Delve for an extra chest/goodies.\n\nWhen activating the banner, an elite mob can spawn. If it does, then you will get a Grand Sanctified Spoil instead of a regular one.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "需要将地下堡行者的旅程提升至3级才会刷新。当你进入地下堡时，可能会收到一条消息：“一面祝圣旗帜已刷新”。随后你需要找到这面旗帜（它看起来像一根圣光主题的旗杆，比你的角色稍高，并微微发光），点击它，然后完成地下堡，即可获得一个额外的宝箱和奖励。\n\n激活旗帜时，可能会刷新一只精英怪。如果刷出，你将获得一个“盛大祝圣战利品”，而不是普通战利品。",
+		-- TODO: tw = "",
+	},
+});
+local MAILED_TO_YOU_AFTER_YOUR_FIRST_DEATH_IN_DESCRIPTION = createLocalizationString({
+	readable = "Mailed to you after your first death in a delve.",
+	constant = "MAILED_TO_YOU_AFTER_YOUR_FIRST_DEATH_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Mailed to you after your first death in a delve.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在地下堡中首次死亡后，会通过邮件寄给你。",
+		-- TODO: tw = "",
+	},
+});
+local ACQUISITION_OF_THE_GRAVESTONE_IS_LOCKED_BEHIND_A_DESCRIPTION = createLocalizationString({
+	readable = "Acquisition of the Gravestone is locked behind a Hidden Achievement that will not show...",
+	constant = "ACQUISITION_OF_THE_GRAVESTONE_IS_LOCKED_BEHIND_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Acquisition of the Gravestone is locked behind a Hidden Achievement that will not show in your Achievement UI.\n\nYou need to go to the present phase of Lordearon and kill your character while within the confines of the City.\n\nDo a force refresh after killing your character. If this entry disappears, go back to Silvermoon City and apply the Gravestone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "墓碑的获取被一项不会显示在成就界面中的隐藏成就锁定。\n\n你需要前往现在的洛丹伦位面，并在城市范围内杀死你的角色。\n\n杀死角色后进行强制刷新。如果该条目消失，请返回银月城并使用墓碑。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FIRST_KILL_PER_WEEK_PER_CHARACTER_HAS_DESCRIPTION = createLocalizationString({
+	readable = "The first kill per week per character has a somewhat higher chance to grant you this item.",
+	constant = "THE_FIRST_KILL_PER_WEEK_PER_CHARACTER_HAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The first kill per week per character has a somewhat higher chance to grant you this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每个角色每周的首次击杀有稍高几率获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local RANDOM_TIPS_CLICKING_VALEERAS_BONEFIRE_GIVES_YOU_MAIN_DESCRIPTION = createLocalizationString({
+	readable = "Random tips: Clicking Valeera's Bonefire gives you 5% main stats for 10min, stacking wi...",
+	constant = "RANDOM_TIPS_CLICKING_VALEERAS_BONEFIRE_GIVES_YOU_MAIN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Random tips:\nClicking Valeera's Bonefire gives you 5% main stats for 10min, stacking with normal food buffs.\n\nThe completion buff you get at the end of a Delve carries over and works inside the special boss encounter.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "零散提示：\n点击瓦莉拉的骨火可为你提供5%的主属性，持续10分钟，可与普通食物增益叠加。\n\n在地下堡结束时获得的完成增益会保留下来，并在特殊的首领遭遇战中生效。",
+		-- TODO: tw = "",
+	},
+});
+
 local ALL_REGULAR_DELVES_MID = {
 	ATAL_AMAN,
 	COLLEGIATE_CALAMITY,
@@ -783,7 +876,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDED_12
 				groups = { i(254983) },	-- Assassin's Subtle Tea
 			}),
 			o(584503, {	-- Grand Sanctified Spoils
-				description = "Requires Delver's Journey Rank 3 to spawn. When you zone in to a Delve, you may get a message that 'A Sanctified Banner has spawned'. You then need to find the banner (It looks like a Light-themed flagpole, a little taller than your character and slightly glowing), click it and then finish the Delve for an extra chest/goodies.\n\nWhen activating the banner, an elite mob can spawn. If it does, then you will get a Grand Sanctified Spoil instead of a regular one.",
+				description = REQUIRES_DELVERS_JOURNEY_RANK_TO_SPAWN_WHEN_YOU_DESCRIPTION,
 				provider = { "n", 256593 },	-- Sanctified Banner
 				VerifyLoot = {"armor","weapon","miscellaneous"},
 				timeline = { ADDED_12_0_1_SEASONSTART, REMOVED_12_1_0 },
@@ -922,7 +1015,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDED_12
 	}),
 	n(MAILBOX, {
 		i(258738, {	-- A Cordial Invitation (QS!)
-			description = "Mailed to you after your first death in a delve.",
+			description = MAILED_TO_YOU_AFTER_YOUR_FIRST_DEATH_IN_DESCRIPTION,
 		}),
 	}),
 	n(QUESTS, {
@@ -959,7 +1052,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDED_12
 			timeline = { ADDED_12_1_0 },
 			groups = {
 				ach(61456, {	-- Die in Lordaeron or Undercity (Hidden Achievement Trigger)
-					description = "Acquisition of the Gravestone is locked behind a Hidden Achievement that will not show in your Achievement UI.\n\nYou need to go to the present phase of Lordearon and kill your character while within the confines of the City.\n\nDo a force refresh after killing your character. If this entry disappears, go back to Silvermoon City and apply the Gravestone.",
+					description = ACQUISITION_OF_THE_GRAVESTONE_IS_LOCKED_BEHIND_A_DESCRIPTION,
 				}),
 			},
 		}),
@@ -1011,7 +1104,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDED_12
 	}),
 	mapped(n(TREASURES, {
 		o(584752, {	-- Mislaid Curiosity
-			description = "Contains Chunk of Companion Experience tokens.",
+			description = [[~L.CONTAINS_CHUNK_OF_COMPANION_EXPERIENCE_TOKENS_DESCRIPTION]],
 			groups = {
 				-- Let's figure out if there will be some pre-seasonal IDs for experience / different per season stuff
 				-- Alpha items (NYI?)
@@ -1894,20 +1987,20 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDED_12
 						groups = { i(276163) },	-- Apophic Patagia (COSMETIC!)
 					}),
 					i(264971, {	-- Annihilation Rod (COSMETIC!)
-						description = "The first kill per week per character has a somewhat higher chance to grant you this item.",
+						description = THE_FIRST_KILL_PER_WEEK_PER_CHARACTER_HAS_DESCRIPTION,
 					}),
 					i(264970, {	-- Oblivion's Edge (COSMETIC!)
-						description = "The first kill per week per character has a somewhat higher chance to grant you this item.",
+						description = THE_FIRST_KILL_PER_WEEK_PER_CHARACTER_HAS_DESCRIPTION,
 					}),
 					i(262391),	-- Ominous Dominus (PET)
 					i(265368, {	-- Twilight Destroyer (COSMETIC!)
-						description = "The first kill per week per character has a somewhat higher chance to grant you this item.",
+						description = THE_FIRST_KILL_PER_WEEK_PER_CHARACTER_HAS_DESCRIPTION,
 					}),
 					i(265366, {	-- Twilight Executioner (COSMETIC!)
-						description = "The first kill per week per character has a somewhat higher chance to grant you this item.",
+						description = THE_FIRST_KILL_PER_WEEK_PER_CHARACTER_HAS_DESCRIPTION,
 					}),
 					i(265367, {	-- Twilight Fang (COSMETIC!)
-						description = "The first kill per week per character has a somewhat higher chance to grant you this item.",
+						description = THE_FIRST_KILL_PER_WEEK_PER_CHARACTER_HAS_DESCRIPTION,
 					}),
 				},
 			}),
@@ -1916,12 +2009,12 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, timelineSelf({ timeline = { ADDED_12
 				isWeekly = true,
 				groups = {
 					ach(63334, {	-- Fabled Let Me Solo Him: Azta'rec
-						description = "Random tips:\nClicking Valeera's Bonefire gives you 5% main stats for 10min, stacking with normal food buffs.\n\nThe completion buff you get at the end of a Delve carries over and works inside the special boss encounter.",
+						description = RANDOM_TIPS_CLICKING_VALEERAS_BONEFIRE_GIVES_YOU_MAIN_DESCRIPTION,
 						timeline = { ADDED_12_1_0, REMOVED_12_1_0 },	-- 1 Week Later unobtainable
 						groups = { title(776) },	-- <Name>, Fabled Vanquisher of Azta'rec
 					}),
 					ach(63333, {	-- Let Me Solo Him: Azta'rec
-						description = "Random tips:\nClicking Valeera's Bonefire gives you 5% main stats for 10min, stacking with normal food buffs.\n\nThe completion buff you get at the end of a Delve carries over and works inside the special boss encounter.",
+						description = RANDOM_TIPS_CLICKING_VALEERAS_BONEFIRE_GIVES_YOU_MAIN_DESCRIPTION,
 						timeline = { REMOVED_12_2_0 },
 						groups = { i(275657) },	-- Apophic Soul Crusher (MOUNT!)
 					}),

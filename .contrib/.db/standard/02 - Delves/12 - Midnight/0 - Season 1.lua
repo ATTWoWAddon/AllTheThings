@@ -2,6 +2,26 @@
 --          D E L V E S      M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local POPS_ON_LOGIN_DO_NOT_ABANDON_DESCRIPTION = createLocalizationString({
+	readable = "Pops on login. Do not abandon!",
+	constant = "POPS_ON_LOGIN_DO_NOT_ABANDON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pops on login. Do not abandon!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "登录时弹出。不要放弃！",
+		-- TODO: tw = "",
+	},
+});
+
 local DELVES_MID_S1 = createHeader({
 	readable = "Delves MID S1",
 	icon = 1604168,
@@ -240,7 +260,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 			}),
 			n(QUESTS, {
 				q(93519, {	-- Midnight Delves! (it pop on login but after cancel it	-- didn't re-pop)
-					description = "Pops on login. Do not abandon!",
+					description = POPS_ON_LOGIN_DO_NOT_ABANDON_DESCRIPTION,
 					isBreadcrumb = true,
 				}),
 				q(93501, {	-- The Season Starts: Midnight

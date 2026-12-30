@@ -1,3 +1,329 @@
+-- Descriptions used by this file.
+local CURRENTLY_THIS_TECHNIQUE_CAN_ONLY_BE_LEARNED_BY_DESCRIPTION = createLocalizationString({
+	readable = "Currently this Technique can only be learned by Shamans. We suggest submitting a bug re...",
+	constant = "CURRENTLY_THIS_TECHNIQUE_CAN_ONLY_BE_LEARNED_BY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Currently this Technique can only be learned by Shamans. We suggest submitting a bug report to Blizzard to have it usable by all scribes like the other techniques.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "目前只有萨满祭司能学习该技艺。我们建议向暴雪提交错误报告，使其像其他技艺一样可供所有铭文师使用。",
+		-- TODO: tw = "",
+	},
+});
+local RECIPES_LISTED_BELOW_ARE_LEARNED_BY_USING_A_DESCRIPTION = createLocalizationString({
+	readable = "Recipes listed below are learned by using a Book of Glyph Mastery.",
+	constant = "RECIPES_LISTED_BELOW_ARE_LEARNED_BY_USING_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Recipes listed below are learned by using a Book of Glyph Mastery.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "下列配方可通过使用《雕文精通之书》学习。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "There is a chance of getting this quest when milling Aethril.",
+	constant = "THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There is a chance of getting this quest when milling Aethril.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "研磨安瑟瑞尔时，有机会获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_F1080_DESCRIPTION = createLocalizationString({
+	readable = "There is a chance of getting this quest when milling Dreamleaf.",
+	constant = "THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_F1080_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There is a chance of getting this quest when milling Dreamleaf.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "研磨梦叶草时，有机会获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_2573E_DESCRIPTION = createLocalizationString({
+	readable = "There is a chance of getting this quest when milling Fjarnskaggl.",
+	constant = "THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_2573E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There is a chance of getting this quest when milling Fjarnskaggl.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "研磨峡湾草时，有机会获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_40C00_DESCRIPTION = createLocalizationString({
+	readable = "There is a chance of getting this quest when milling Starlight Rose.",
+	constant = "THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_40C00_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There is a chance of getting this quest when milling Starlight Rose.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "研磨星光玫瑰时，有机会获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_1933E_DESCRIPTION = createLocalizationString({
+	readable = "There is a chance of getting this quest when milling Felwort.",
+	constant = "THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_1933E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There is a chance of getting this quest when milling Felwort.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "研磨魔草时，有机会获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_6AC8C_DESCRIPTION = createLocalizationString({
+	readable = "There is a chance of getting this quest when milling Foxflower.",
+	constant = "THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_6AC8C_DESCRIPTION",
+	export = true,
+	text = {
+		en = "There is a chance of getting this quest when milling Foxflower.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "研磨狐尾花时，有机会获得此任务。",
+		-- TODO: tw = "",
+	},
+});
+local AVAILABLE_TO_PICK_AFTER_ACQUIRED_ALL_RANK_VANTUS_DESCRIPTION = createLocalizationString({
+	readable = "Available to pick after acquired all rank 3 Vantus Techniques from EN, TOV and NH.",
+	constant = "AVAILABLE_TO_PICK_AFTER_ACQUIRED_ALL_RANK_VANTUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Available to pick after acquired all rank 3 Vantus Techniques from EN, TOV and NH.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在获得翡翠梦魇、勇气试炼和暗夜要塞的全部3级凡图斯技艺后即可接取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CHAIN_REQUIRES_SKILL_IN_KUL_TIRAN_DESCRIPTION = createLocalizationString({
+	readable = "This quest chain requires 150 skill in Kul Tiran Inscription.",
+	constant = "THIS_QUEST_CHAIN_REQUIRES_SKILL_IN_KUL_TIRAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest chain requires 150 skill in Kul Tiran Inscription.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务链需要150点库尔提拉斯铭文学技能。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CHAIN_REQUIRES_SKILL_IN_ZANDALARI_INSCRIPTION_DESCRIPTION = createLocalizationString({
+	readable = "This quest chain requires 150 skill in Zandalari Inscription.",
+	constant = "THIS_QUEST_CHAIN_REQUIRES_SKILL_IN_ZANDALARI_INSCRIPTION_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest chain requires 150 skill in Zandalari Inscription.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务链需要150点赞达拉铭文学技能。",
+		-- TODO: tw = "",
+	},
+});
+local A_MAGE_SCRIBE_WITH_SKILL_BFA_HAS_A_DESCRIPTION = createLocalizationString({
+	readable = "A Mage scribe with 175 skill (BfA) has a chance to create this recipe when conjuring th...",
+	constant = "A_MAGE_SCRIBE_WITH_SKILL_BFA_HAS_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "A Mage scribe with 175 skill (BfA) has a chance to create this recipe when conjuring their refreshment table. Other classes must get it from a Mage or the auction house.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拥有175点技能（争霸艾泽拉斯）的法师铭文师在召唤点心桌时，有几率制作出此配方。其他职业必须从法师或拍卖行处获得。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_95758_DESCRIPTION = createLocalizationString({
+	readable = "This quest can only be picked up PRIOR to learning Dragon Isles Inscription.",
+	constant = "THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_95758_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest can only be picked up PRIOR to learning Dragon Isles Inscription.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务只能在学会巨龙群岛铭文学之前接取。",
+		-- TODO: tw = "",
+	},
+});
+local INTERACT_WITH_THE_GLYPH_CROSS_THE_BRIDGE_AND_DESCRIPTION = createLocalizationString({
+	readable = "Interact with the glyph, cross the bridge and kill the neutral NPC at the end, then ret...",
+	constant = "INTERACT_WITH_THE_GLYPH_CROSS_THE_BRIDGE_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Interact with the glyph, cross the bridge and kill the neutral NPC at the end, then return to collect the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与雕文互动，过桥并击杀尽头的中立非玩家角色，然后返回拾取宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local SPEAK_TO_SIENNAGOSA_AND_OFFER_TO_HELP_PUTTING_DESCRIPTION = createLocalizationString({
+	readable = "Speak to Siennagosa and offer to help putting her deck back together, then gather the c...",
+	constant = "SPEAK_TO_SIENNAGOSA_AND_OFFER_TO_HELP_PUTTING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak to Siennagosa and offer to help putting her deck back together, then gather the cards in the proper order (Ace through Eight) to collect the treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与西恩纳戈萨交谈并表示愿意帮她重新集齐牌组，然后按正确顺序收集卡牌（从王牌到8）即可获得宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local COLLECT_THE_PULSING_EARTH_RUNE_FIRST_OTHERWISE_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Collect the Pulsing Earth Rune first! Otherwise this treasure might erroneously contain...",
+	constant = "COLLECT_THE_PULSING_EARTH_RUNE_FIRST_OTHERWISE_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Collect the Pulsing Earth Rune first! Otherwise this treasure might erroneously contain the rune, and you will not be able to collect the proper treasure.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "先收集脉动大地符文！否则此宝藏可能会错误地包含该符文，导致你无法获得正确的宝藏。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_QALASHI_DJARADIN_COORDINATES_LINK_TO_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any Qalashi Djaradin. Coordinates link to the spot(s) we found best.",
+	constant = "DROPS_FROM_ANY_QALASHI_DJARADIN_COORDINATES_LINK_TO_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any Qalashi Djaradin.\nCoordinates link to the spot(s) we found best.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任何卡拉希贾拉丁都会掉落。\n坐标链接指向我们发现的最佳地点。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_FROM_ANY_DRAGON_KIN_PROTO_DRAKE_COORDINATES_DESCRIPTION = createLocalizationString({
+	readable = "Drops from any Dragon-kin/Proto Drake. Coordinates link to the spot(s) we found best.",
+	constant = "DROPS_FROM_ANY_DRAGON_KIN_PROTO_DRAKE_COORDINATES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from any Dragon-kin/Proto Drake.\nCoordinates link to the spot(s) we found best.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "任何龙类/始祖幼龙都会掉落。\n坐标链接指向我们发现的最佳地点。",
+		-- TODO: tw = "",
+	},
+});
+
 -----------------------------------------------------
 --       P R O F E S S I O N S   M O D U L E       --
 -----------------------------------------------------
@@ -1012,7 +1338,7 @@ local InscriptionGlyphs = {
 	}),
 	GLYPH_OF_FLICKERING = r(225551, {	-- Glyph of Flickering
 		name = "Glyph of Flickering",
-		description = "Currently this Technique can only be learned by Shamans. We suggest submitting a bug report to Blizzard to have it usable by all scribes like the other techniques.",
+		description = CURRENTLY_THIS_TECHNIQUE_CAN_ONLY_BE_LEARNED_BY_DESCRIPTION,
 		classes = { SHAMAN },
 		timeline = { ADDED_7_0_3 },
 	}),
@@ -3851,7 +4177,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 			-- #if BEFORE WOD
 			header(HEADERS.Item, 45912, {	-- Book of Glyph Mastery
 				provider = { "i", 45912 },	-- Book of Glyph Mastery
-				description = "Recipes listed below are learned by using a Book of Glyph Mastery.",
+				description = RECIPES_LISTED_BELOW_ARE_LEARNED_BY_USING_A_DESCRIPTION,
 				groups = insertionSort({
 					-- #if ANYCLASSIC
 					-- This list was pulled from WoWHead for Wrath Classic. (56 listed, as of 4/15/2023)
@@ -4706,7 +5032,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 		applyclassicphase(WOD_PHASE_ONE, expansion(EXPANSION.WOD, {
 			n(QUESTS, {
 				q(36239, {	-- A Mysterious Satchel
-					description = "This item can drop from any Draenor mob.",
+					description = [[~L.THIS_ITEM_CAN_DROP_FROM_ANY_DRAENOR_MOB_DESCRIPTION]],
 					qs = 114984,	-- Mysterious Satchel (QS!)
 					maps = { FROSTFIRE_RIDGE, GORGROND, DRAENOR_NAGRAND, DRAENOR_SHADOWMOON_VALLEY, SPIRES_OF_ARAK, TALADOR },
 					requireSkill = INSCRIPTION,
@@ -4714,7 +5040,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 					lvl = 90,
 				}),
 				q(36435, {	-- Unintelligible Intelligence
-					description = "This item can drop from any Draenor mob.",
+					description = [[~L.THIS_ITEM_CAN_DROP_FROM_ANY_DRAENOR_MOB_DESCRIPTION]],
 					qs = 115593,	-- Illegible Sootstained Notes (QS!)
 					maps = { FROSTFIRE_RIDGE, GORGROND, DRAENOR_NAGRAND, DRAENOR_SHADOWMOON_VALLEY, SPIRES_OF_ARAK, TALADOR },
 					requireSkill = INSCRIPTION,
@@ -5033,37 +5359,37 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 						},
 					}),
 					q(39942, {	-- Aethrem Crystal
-						description = "There is a chance of getting this quest when milling Aethril.",
+						description = THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_DESCRIPTION,
 						qs = 136909,	-- Aethrem Crystal (QS!)
 						groups = { r(209658) },	-- Mass Mill Aethril (RECIPE!)
 					}),
 					q(40062, {	-- Bulging Nightmare Pod
-						description = "There is a chance of getting this quest when milling Dreamleaf.",
+						description = THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_F1080_DESCRIPTION,
 						qs = 136912,	-- Bulging Nightmare Pod (QS!)
 						groups = { r(209659) },	-- Mass Mill Dreamleaf (RECIPE!)
 					}),
 					q(40065, {	-- Fjarnsk
-						description = "There is a chance of getting this quest when milling Fjarnskaggl.",
+						description = THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_2573E_DESCRIPTION,
 						qs = 136916,	-- Fjarnsk (QS!)
 						groups = { r(209661) },	-- Mass Mill Fjarnskaggl (RECIPE!)
 					}),
 					q(39951, {	-- Roseate Essence
-						description = "There is a chance of getting this quest when milling Starlight Rose.",
+						description = THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_40C00_DESCRIPTION,
 						qs = 136917,	-- Roseate Essence (QS!)
 						groups = { r(209662) },	-- Mass Mill Starlight Rose (RECIPE!)
 					}),
 					q(39952, {	-- Sallow Essence
-						description = "There is a chance of getting this quest when milling Felwort.",
+						description = THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_1933E_DESCRIPTION,
 						qs = 136918,	-- Sallow Essence (QS!)
 						groups = { r(209664) },	-- Mass Mill Felwort (RECIPE!)
 					}),
 					q(40064, {	-- Woody Seed Cluster
-						description = "There is a chance of getting this quest when milling Foxflower.",
+						description = THERE_IS_A_CHANCE_OF_GETTING_THIS_QUEST_6AC8C_DESCRIPTION,
 						qs = 136915,	-- Woody Seed Cluster (QS!)
 						groups = { r(209660) },	-- Mass Mill Foxflower (RECIPE!)
 					}),
 					q(43929, {	-- Vantus Mastery
-						description = "Available to pick after acquired all rank 3 Vantus Techniques from EN, TOV and NH.",
+						description = AVAILABLE_TO_PICK_AFTER_ACQUIRED_ALL_RANK_VANTUS_DESCRIPTION,
 						qg = 90417,	-- Archmage Khadgar
 						timeline = { ADDED_7_1_0 },
 						groups = { i(137783) },	-- Vantus Rune Technique: Gul'dan [Rank 3] (RECIPE!)
@@ -5093,14 +5419,14 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 				}),
 				------ Tools of Trade Questline ------
 				q(40537, {	-- Drawing Blood [A]
-					description = "This quest chain requires 150 skill in Kul Tiran Inscription.",
+					description = THIS_QUEST_CHAIN_REQUIRES_SKILL_IN_KUL_TIRAN_DESCRIPTION,
 					qg = 130399,	-- Zooey Inksprocket
 					coord = { 73.4, 6.3, BORALUS },
 					timeline = { ADDED_8_1_5 },
 					races = ALLIANCE_ONLY,
 				}),
 				q(49943, {	-- Drawing Blood [H]
-					description = "This quest chain requires 150 skill in Zandalari Inscription.",
+					description = THIS_QUEST_CHAIN_REQUIRES_SKILL_IN_ZANDALARI_INSCRIPTION_DESCRIPTION,
 					qg = 130901,	-- Chronicler Grazzul
 					coord = { 42.3, 39.7, DAZARALOR },
 					timeline = { ADDED_8_1_5 },
@@ -5206,7 +5532,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 			}),
 			n(SPECIAL, {
 				i(172450, {	-- Technique: Glyph of Lavish Servings (RECIPE!)
-					description = "A Mage scribe with 175 skill (BfA) has a chance to create this recipe when conjuring their refreshment table. Other classes must get it from a Mage or the auction house.",
+					description = A_MAGE_SCRIBE_WITH_SKILL_BFA_HAS_A_DESCRIPTION,
 					timeline = { ADDED_8_2_5 },
 				}),
 			}),
@@ -5246,7 +5572,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 			})),
 			n(QUESTS, {
 				q(70361, {	-- Dragon Isles Inscription
-					description = "This quest can only be picked up PRIOR to learning Dragon Isles Inscription.",
+					description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_95758_DESCRIPTION,
 					qg = 198125,	-- Isarian Shadowplume <Inscription Trainer>
 					coord = { 57.1, 58.2, THE_WAKING_SHORES },
 					lockCriteria = { 1,
@@ -5255,7 +5581,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 					},
 				}),
 				q(72244, {	-- Dragon Isles Inscription
-					description = "This quest can only be picked up PRIOR to learning Dragon Isles Inscription.",
+					description = THIS_QUEST_CAN_ONLY_BE_PICKED_UP_PRIOR_95758_DESCRIPTION,
 					qg = 198380,	-- Journalist Jessamine Spitz
 					coord = { 76.1, 35.5, THE_WAKING_SHORES },
 					lockCriteria = { 1,
@@ -5396,7 +5722,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 				}),
 			})),
 			filter(RECIPES, {
-				description = "These are learned by specialization.",
+				description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 				groups = sharedData({ cost = { { "c", PROFESSION_KNOWLEDGE.DF.INSCRIPTION, 1 } } }, {
 					r(383533),	-- Azurescale Sigil
 					r(383536),	-- Bronzescale Sigil
@@ -5428,7 +5754,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 					groups = { i(206035) },	-- Ancient Research
 				}),
 				o(380570, {	-- Curious Glyph
-					description = "Interact with the glyph, cross the bridge and kill the neutral NPC at the end, then return to collect the treasure.",
+					description = INTERACT_WITH_THE_GLYPH_CROSS_THE_BRIDGE_AND_DESCRIPTION,
 					questID = 70248,
 					coord = { 47.1, 40.1, THALDRASZUS },
 					groups = {
@@ -5443,7 +5769,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 				}),
 				o(380567, {	-- Eight of Storms
 					-- Interact with objects 380555, 380561, 380562, 380563, 380564, 380564, 380566, 380567
-					description = "Speak to Siennagosa and offer to help putting her deck back together, then gather the cards in the proper order (Ace through Eight) to collect the treasure.",
+					description = SPEAK_TO_SIENNAGOSA_AND_OFFER_TO_HELP_PUTTING_DESCRIPTION,
 					questID = 70287,
 					coord = { 56.1, 40.9, THALDRASZUS },
 					groups = { i(201015) },	-- Counterfeit Darkmoon Deck
@@ -5471,7 +5797,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 					groups = { i(206034) },	-- Hissing Rune Draft
 				}),
 				o(380578, {	-- How to Train Your Whelpling
-					description = "Collect the Pulsing Earth Rune first! Otherwise this treasure might erroneously contain the rune, and you will not be able to collect the proper treasure.",
+					description = COLLECT_THE_PULSING_EARTH_RUNE_FIRST_OTHERWISE_THIS_DESCRIPTION,
 					questID = 70281,
 					coord = { 13.2, 63.7, VALDRAKKEN },
 					groups = { i(198669) },	-- How to Train Your Whelpling
@@ -5524,7 +5850,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 				}),
 				q(70518, {	-- DF Weekly Inscription Knowledgepoint #3
 					name = "DF Inscription Drop #1: Qalashi Djaradin",
-					description = "Drops from any Qalashi Djaradin.\nCoordinates link to the spot(s) we found best.",
+					description = DROPS_FROM_ANY_QALASHI_DJARADIN_COORDINATES_LINK_TO_DESCRIPTION,
 					provider = { "i", 198971 },	-- Curious Djaradin Rune
 					coords = {
 						{ 39.6, 51.4, THE_WAKING_SHORES },
@@ -5538,7 +5864,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 				}),
 				q(70519, {	-- DF Weekly Inscription Knowledgepoint #4
 					name = "DF Inscription Drop #2: Dragon-kin/Proto Drakes",
-					description = "Drops from any Dragon-kin/Proto Drake.\nCoordinates link to the spot(s) we found best.",
+					description = DROPS_FROM_ANY_DRAGON_KIN_PROTO_DRAKE_COORDINATES_DESCRIPTION,
 					provider = { "i", 198972 },	-- Draconic Glamour
 					coord = { 44.0, 81.8, THALDRASZUS },
 					crs = {
@@ -5589,7 +5915,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 				}),
 			}),
 			filter(RECIPES, {
-				description = "These are learned by specialization.",
+				description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 				groups = sharedData({ cost = { { "c", PROFESSION_KNOWLEDGE.TWW.INSCRIPTION, 1 } } }, {
 					r(447868),	-- Algari Treatise on Inscription
 					r(444192),	-- Darkmoon Sigil: Evolve
@@ -5737,7 +6063,7 @@ root(ROOTS.Professions, applyclassicphase(WRATH_PHASE_ONE, prof(INSCRIPTION, bub
 				}),
 			}),
 			filter(RECIPES, {
-				description = "These are learned by specialization.",
+				description = [[~L.THESE_ARE_LEARNED_BY_SPECIALIZATION_DESCRIPTION]],
 				groups = sharedData({ cost = { { "c", PROFESSION_KNOWLEDGE.MID.INSCRIPTION, 1 } } }, {
 					r(1230060),	-- Aln'hara Cane
 					r(1230061),	-- Aln'hara Lantern

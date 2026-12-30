@@ -1,3 +1,23 @@
+-- Descriptions used by this file.
+local IN_PATCH_STARLIGHT_BEACON_IS_BECOMING_A_TOY_DESCRIPTION = createLocalizationString({
+	readable = "In patch 11.2.5, Starlight Beacon is becoming a toy. If you don't have it, the next tim...",
+	constant = "IN_PATCH_STARLIGHT_BEACON_IS_BECOMING_A_TOY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "In patch 11.2.5, Starlight Beacon is becoming a toy.\n\nIf you don't have it, the next time the quest will be up is from 2nd September through 15th September. Then it won't be up again until March 2026.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在11.2.5补丁中，星光信标将变为玩具。\n\n如果你还没有它，该任务下一次开放时间为9月2日至9月15日。之后要等到2026年3月才会再次开放。",
+		-- TODO: tw = "",
+	},
+});
+
 local ARCHAEOLOGY_ARAKKOA = createHeader({
 	readable = "Archaeology: Arakkoa",
 	icon = 441139,
@@ -287,7 +307,7 @@ root(ROOTS.Professions, prof(ARCHAEOLOGY, bubbleDownSelf({ requireSkill = ARCHAE
 							timeline = { ADDED_5_3_0, REMOVED_7_0_3_LAUNCH },
 							-- Wouter NOTE: in MoP Classic, this started dropping in Phase 2 (Landfall) already
 							-- #if BEFORE 5.5.3
-							description = "This is not supposed to be in the game until Phase 4 and doesn't work yet, keep it in your bank until then.",
+							description = [[~L.THIS_IS_NOT_SUPPOSED_TO_BE_IN_THE_DESCRIPTION]],
 							-- #endif
 						})),
 					}),
@@ -1101,7 +1121,7 @@ root(ROOTS.Professions, prof(ARCHAEOLOGY, bubbleDownSelf({ requireSkill = ARCHAE
 								i(131717, {	-- Starlight Beacon
 									-- #if AFTER 11.2.0
 									-- #if BEFORE 11.2.5
-									description = "In patch 11.2.5, Starlight Beacon is becoming a toy.\n\nIf you don't have it, the next time the quest will be up is from 2nd September through 15th September. Then it won't be up again until March 2026.",
+									description = IN_PATCH_STARLIGHT_BEACON_IS_BECOMING_A_TOY_DESCRIPTION,
 									-- #endif
 									-- #endif
 								}),

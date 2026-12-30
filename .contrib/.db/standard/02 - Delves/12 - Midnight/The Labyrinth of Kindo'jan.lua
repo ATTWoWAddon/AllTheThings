@@ -2,6 +2,206 @@
 --          D E L V E S      M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local EACH_RUN_RANDOMLY_SELECTS_THREE_OUT_OF_FIVE_DESCRIPTION = createLocalizationString({
+	readable = "Each run randomly selects three out of five special rooms as spawn points for Hexmasks...",
+	constant = "EACH_RUN_RANDOMLY_SELECTS_THREE_OUT_OF_FIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Each run randomly selects three out of five special rooms as spawn points for Hexmasks and one for the special 'Locked Room'. The final room will be empty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每次运行会从5个特殊房间中随机选择3个作为妖术面具的刷新点，并选择1个作为特殊的“上锁房间”。剩下的最后一个房间将是空的。",
+		-- TODO: tw = "",
+	},
+});
+local EACH_RUN_RANDOMLY_SELECTS_ONE_OUT_OF_FIVE_DESCRIPTION = createLocalizationString({
+	readable = "Each run randomly selects one out of five special rooms to be a 'Locked Room' and three...",
+	constant = "EACH_RUN_RANDOMLY_SELECTS_ONE_OUT_OF_FIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Each run randomly selects one out of five special rooms to be a 'Locked Room' and three of them as spawn points for Hexmasks. The final room will be empty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每次运行会从5个特殊房间中随机选择1个作为“上锁房间”，另外3个作为妖术面具的刷新点。剩下的最后一个房间将是空的。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_QUEST_IS_OBTAINED_FROM_ANY_DELVE_IN_DESCRIPTION = createLocalizationString({
+	readable = "This quest is obtained from Any Delve. In order not to lose Quest Completion, go back t...",
+	constant = "THIS_QUEST_IS_OBTAINED_FROM_ANY_DELVE_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This quest is obtained from Any Delve. In order not to lose Quest Completion, go back to the Labyrinth entrance and pick up the Quest from the Tablet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此任务可从任意地下堡获得。为了不丢失任务完成进度，请返回迷宫入口，从石板处接取该任务。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CHEST_IS_HIDDEN_BEHIND_AN_ICE_WALL_DESCRIPTION = createLocalizationString({
+	readable = "This Chest is hidden behind an Ice Wall, accessible through a secret underwater passage.",
+	constant = "THIS_CHEST_IS_HIDDEN_BEHIND_AN_ICE_WALL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This Chest is hidden behind an Ice Wall, accessible through a secret underwater passage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这个宝箱藏在冰墙后面，可通过一条隐秘的水下通道到达。",
+		-- TODO: tw = "",
+	},
+});
+local BECOMES_AVAILABLE_AFTER_UNLOCKING_LABYRINTH_RENOWN_LVL3_AKILZONS_DESCRIPTION = createLocalizationString({
+	readable = "Becomes available after unlocking Labyrinth Renown LVL3: Akil'zon's Favor.",
+	constant = "BECOMES_AVAILABLE_AFTER_UNLOCKING_LABYRINTH_RENOWN_LVL3_AKILZONS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Becomes available after unlocking Labyrinth Renown LVL3: Akil'zon's Favor.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "解锁迷宫名望3级：埃基尔松的恩赐后开放。",
+		-- TODO: tw = "",
+	},
+});
+local BELOW_THE_PATHWAY_DESCRIPTION = createLocalizationString({
+	readable = "Below the pathway.",
+	constant = "BELOW_THE_PATHWAY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Below the pathway.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在小路下方。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_NEXT_TO_THE_CORPSE_OF_KEEPER_OF_DESCRIPTION = createLocalizationString({
+	readable = "Spawns next to the corpse of 'Keeper of the Key' after you defeat him. He has a chance...",
+	constant = "SPAWNS_NEXT_TO_THE_CORPSE_OF_KEEPER_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns next to the corpse of 'Keeper of the Key' after you defeat him.\n He has a chance to spawn anywhere in the Labyrinth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击败“钥匙守护者”后，会在他的尸体旁刷新。\n 他可能刷新在迷宫的任意位置。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_AFTER_FINISHING_DUNDUN_EVENT_DESCRIPTION = createLocalizationString({
+	readable = "Spawns after finishing 'Dundun' event.",
+	constant = "SPAWNS_AFTER_FINISHING_DUNDUN_EVENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns after finishing 'Dundun' event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“咚咚”事件后刷新。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_AFTER_FINISHING_JANALAIS_EVENT_DESCRIPTION = createLocalizationString({
+	readable = "Spawns after finishing 'Jan'alai's' event.",
+	constant = "SPAWNS_AFTER_FINISHING_JANALAIS_EVENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns after finishing 'Jan'alai's' event.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成“加亚莱”事件后刷新。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_BEHIND_THE_LOCKED_DOORS_INSIDE_DESCRIPTION = createLocalizationString({
+	readable = "Can be found behind the 'Locked Doors' inside the Labyrinth.",
+	constant = "CAN_BE_FOUND_BEHIND_THE_LOCKED_DOORS_INSIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found behind the 'Locked Doors' inside the Labyrinth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在迷宫内的“上锁的门”后面找到。",
+		-- TODO: tw = "",
+	},
+});
+local SPAWNS_RANDOMLY_THROUGHOUT_THE_LABYRINTH_DESCRIPTION = createLocalizationString({
+	readable = "Spawns randomly throughout the Labyrinth.",
+	constant = "SPAWNS_RANDOMLY_THROUGHOUT_THE_LABYRINTH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Spawns randomly throughout the Labyrinth.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在迷宫各处随机刷新。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Delves, expansion(EXPANSION.MID, {
 	m(LABYRINTH_KINDOJAN, {
 		lore = "An ancient Amani funeral complex previously sealed for centuries. Once again opened, the complex is combed by looters and Vilebranch for relics while the interred spirits defend it with deadly force.",
@@ -19,7 +219,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 					groups = { title(801) },	-- <Name>, Fabled Vanquisher of Kindo'jan
 				}),
 				ach(63720, {	-- Happy Hexmask Collector
-					description = "Each run randomly selects three out of five special rooms as spawn points for Hexmasks and one for the special 'Locked Room'. The final room will be empty.",
+					description = EACH_RUN_RANDOMLY_SELECTS_THREE_OUT_OF_FIVE_DESCRIPTION,
 					providers = {
 						{ "o", 672624 },	-- Fiery Hexmask
 						{ "o", 672785 },	-- Frozen Hexmask
@@ -43,7 +243,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 					groups = { i(283363) },	-- Loa-Blessed Wayfarer (MOUNT!)
 				}),
 				ach(63718, {	-- Lock and Key
-					description = "Each run randomly selects one out of five special rooms to be a 'Locked Room' and three of them as spawn points for Hexmasks. The final room will be empty.",
+					description = EACH_RUN_RANDOMLY_SELECTS_ONE_OUT_OF_FIVE_DESCRIPTION,
 					coords = {
 						{ 56.8, 17.8, LABYRINTH_KINDOJAN },	-- Akil'zon's Roost
 						{ 50.3, 82.6, LABYRINTH_KINDOJAN },	-- Chamber of Rites
@@ -54,7 +254,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 					cost = { { "i", 282402, 1 } },	-- 1x Archaic Amani Key
 				}),
 				ach(63719, {	-- Lock and Key Master
-					description = "Each run randomly selects one out of five special rooms to be a 'Locked Room' and three of them as spawn points for Hexmasks. The final room will be empty.",
+					description = EACH_RUN_RANDOMLY_SELECTS_ONE_OUT_OF_FIVE_DESCRIPTION,
 					coords = {
 						{ 56.8, 17.8, LABYRINTH_KINDOJAN },	-- Akil'zon's Roost
 						{ 50.3, 82.6, LABYRINTH_KINDOJAN },	-- Chamber of Rites
@@ -151,7 +351,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 			})),
 			n(QUESTS, {
 				q(99312, {	-- On the Trail of Kindo'jan
-					description = "This quest is obtained from Any Delve. In order not to lose Quest Completion, go back to the Labyrinth entrance and pick up the Quest from the Tablet.",
+					description = THIS_QUEST_IS_OBTAINED_FROM_ANY_DELVE_IN_DESCRIPTION,
 					qs = 287078,	-- Ancient Amani Tablet (QS!)
 					isBreadcrumb = true,
 				}),
@@ -316,7 +516,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 						questID = 98603,
 					}),
 					o(676621, {	-- Sturdy Chest
-						description = "This Chest is hidden behind an Ice Wall, accessible through a secret underwater passage.",
+						description = THIS_CHEST_IS_HIDDEN_BEHIND_AN_ICE_WALL_DESCRIPTION,
 						coords = {
 							{ 56.7, 44.1, LABYRINTH_KINDOJAN },	-- Secret Passage Entrance
 							{ 61.7, 44.2, LABYRINTH_KINDOJAN },	-- Sturdy Chest
@@ -324,13 +524,13 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 						questID = 98604,
 					}),
 					o(676622, {	-- Sturdy Chest
-						description = "Becomes available after unlocking Labyrinth Renown LVL3: Akil'zon's Favor.",
+						description = BECOMES_AVAILABLE_AFTER_UNLOCKING_LABYRINTH_RENOWN_LVL3_AKILZONS_DESCRIPTION,
 						coord = { 38.8, 83.5, LABYRINTH_KINDOJAN },
 						questID = 98605,
 						groups = { i(282424) },	-- Akil'zon's Swiftness
 					}),
 					o(676623, {	-- Sturdy Chest
-						description = "Becomes available after unlocking Labyrinth Renown LVL3: Akil'zon's Favor.",
+						description = BECOMES_AVAILABLE_AFTER_UNLOCKING_LABYRINTH_RENOWN_LVL3_AKILZONS_DESCRIPTION,
 						coord = { 38.0, 83.5, LABYRINTH_KINDOJAN },
 						questID = 98606,
 						groups = { i(284181) },	-- Loa-Touched Spine (COSMETIC!)
@@ -366,7 +566,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 						groups = { i(280825) },	-- Rite of Jan'alai's Flame (TOY!)
 					}),
 					o(676631, {	-- Sturdy Chest
-						description = "This Chest is hidden behind an Ice Wall, accessible through a secret underwater passage.",
+						description = THIS_CHEST_IS_HIDDEN_BEHIND_AN_ICE_WALL_DESCRIPTION,
 						coords = {
 							{ 56.7, 44.1, LABYRINTH_KINDOJAN },	-- Secret Passage Entrance
 							{ 61.1, 43.5, LABYRINTH_KINDOJAN },	-- Sturdy Chest
@@ -393,7 +593,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 						groups = { i(284182) },	-- Loa-Touched Visage (COSMETIC!)
 					}),
 					o(676637, {	-- Sturdy Chest
-						description = "This Chest is hidden behind an Ice Wall, accessible through a secret underwater passage.",
+						description = THIS_CHEST_IS_HIDDEN_BEHIND_AN_ICE_WALL_DESCRIPTION,
 						coords = {
 							{ 56.7, 44.1, LABYRINTH_KINDOJAN },	-- Secret Passage Entrance
 							{ 61.5, 44.7, LABYRINTH_KINDOJAN },	-- Sturdy Chest
@@ -431,13 +631,13 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 						questID = 98625,
 					}),
 					o(676646, {	-- Sturdy Chest
-						description = "Becomes available after unlocking Labyrinth Renown LVL3: Akil'zon's Favor.",
+						description = BECOMES_AVAILABLE_AFTER_UNLOCKING_LABYRINTH_RENOWN_LVL3_AKILZONS_DESCRIPTION,
 						coord = { 30.6, 15.6, LABYRINTH_KINDOJAN },
 						questID = 98626,
 						groups = { i(280823) },	-- Feathers of Akil'zon (TOY!)
 					}),
 					o(676647, {	-- Sturdy Chest
-						description = "Becomes available after unlocking Labyrinth Renown LVL3: Akil'zon's Favor.",
+						description = BECOMES_AVAILABLE_AFTER_UNLOCKING_LABYRINTH_RENOWN_LVL3_AKILZONS_DESCRIPTION,
 						coord = { 30.6, 15.1, LABYRINTH_KINDOJAN },
 						questID = 98627,
 					}),
@@ -455,7 +655,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 						groups = { i(282427) },	-- Nalorakk's Ferocity
 					}),
 					o(676651, {	-- Sturdy Chest
-						description = "This Chest is hidden behind an Ice Wall, accessible through a secret underwater passage.",
+						description = THIS_CHEST_IS_HIDDEN_BEHIND_AN_ICE_WALL_DESCRIPTION,
 						coords = {
 							{ 56.7, 44.1, LABYRINTH_KINDOJAN },	-- Secret Passage Entrance
 							{ 61.2, 44.8, LABYRINTH_KINDOJAN },	-- Sturdy Chest
@@ -476,13 +676,13 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 						questID = 98634,
 					}),
 					o(676658, {	-- Sturdy Chest
-						description = "Becomes available after unlocking Labyrinth Renown LVL3: Akil'zon's Favor.",
+						description = BECOMES_AVAILABLE_AFTER_UNLOCKING_LABYRINTH_RENOWN_LVL3_AKILZONS_DESCRIPTION,
 						coord = { 89.0, 78.0, LABYRINTH_KINDOJAN },
 						questID = 98635,
 						groups = { i(280563) },	-- Ancient Hash'ey Battle Art: Falco Strikes
 					}),
 					o(676660, {	-- Sturdy Chest
-						description = "Becomes available after unlocking Labyrinth Renown LVL3: Akil'zon's Favor.",
+						description = BECOMES_AVAILABLE_AFTER_UNLOCKING_LABYRINTH_RENOWN_LVL3_AKILZONS_DESCRIPTION,
 						coord = { 88.5, 77.3, LABYRINTH_KINDOJAN },
 						questID = 98636,
 					}),
@@ -500,7 +700,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 						groups = { i(280821) },	-- Trail of Halazzi (TOY!)
 					}),
 					o(676666, {	-- Sturdy Chest
-						description = "This Chest is hidden behind an Ice Wall, accessible through a secret underwater passage.",
+						description = THIS_CHEST_IS_HIDDEN_BEHIND_AN_ICE_WALL_DESCRIPTION,
 						coords = {
 							{ 56.7, 44.1, LABYRINTH_KINDOJAN },	-- Secret Passage Entrance
 							{ 61.5, 43.6, LABYRINTH_KINDOJAN },	-- Sturdy Chest
@@ -513,7 +713,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 						groups = { i(283998) },	-- Ancient Hash'ey Battle Art: Eye of the Lynx
 					}),
 					o(676759, {	-- Sturdy Chest
-						description = "Below the pathway.",
+						description = BELOW_THE_PATHWAY_DESCRIPTION,
 						coord = { 40.6, 45.4, LABYRINTH_KINDOJAN },
 						questID = 98648,
 					}),
@@ -540,7 +740,7 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 					groups = { i(280820) },	-- Loa-Blessed Victory (TOY!)
 				}),
 				o(676583, {	-- Ancient Keyper's Bag
-					description = "Spawns next to the corpse of 'Keeper of the Key' after you defeat him.\n He has a chance to spawn anywhere in the Labyrinth.",
+					description = SPAWNS_NEXT_TO_THE_CORPSE_OF_KEEPER_OF_DESCRIPTION,
 					coords = {
 						{ 28.7, 72.3, LABYRINTH_KINDOJAN },
 						{ 87.5, 68.7, LABYRINTH_KINDOJAN },
@@ -557,46 +757,46 @@ root(ROOTS.Delves, expansion(EXPANSION.MID, {
 				o(673138, {	-- Gilded Stash
 				}),
 				o(696116, {	-- Impressive Treasure Chest
-					description = "Spawns after finishing 'Dundun' event.",
+					description = SPAWNS_AFTER_FINISHING_DUNDUN_EVENT_DESCRIPTION,
 					coord = { 44.3, 73.3, LABYRINTH_KINDOJAN },	-- TODO: Does this happen only at the start in the Chamber of Rites?
 				}),
 				o(654950, {	-- Impressive Treasure Trove
-					description = "Spawns after finishing 'Jan'alai's' event.",
+					description = SPAWNS_AFTER_FINISHING_JANALAIS_EVENT_DESCRIPTION,
 					coord = { 24.8, 22.5, LABYRINTH_KINDOJAN },
 				}),
 				o(654948, {	-- Massive Treasure Trove
 				}),
 				o(677414, {	-- Mislaid Curiosity
-					description = "Can be found behind the 'Locked Doors' inside the Labyrinth.",
+					description = CAN_BE_FOUND_BEHIND_THE_LOCKED_DOORS_INSIDE_DESCRIPTION,
 				}),
 				o(677416, {	-- Mislaid Curiosity
-					description = "Can be found behind the 'Locked Doors' inside the Labyrinth.",
+					description = CAN_BE_FOUND_BEHIND_THE_LOCKED_DOORS_INSIDE_DESCRIPTION,
 				}),
 				o(677417, {	-- Mislaid Curiosity
 				}),
 				o(677418, {	-- Mislaid Curiosity
-					description = "Can be found behind the 'Locked Doors' inside the Labyrinth.",
+					description = CAN_BE_FOUND_BEHIND_THE_LOCKED_DOORS_INSIDE_DESCRIPTION,
 				}),
 				o(676747, {	-- Mislaid Treasure
-					description = "Spawns randomly throughout the Labyrinth.",
+					description = SPAWNS_RANDOMLY_THROUGHOUT_THE_LABYRINTH_DESCRIPTION,
 				}),
 				o(677411, {	-- Mislaid Treasure
-					description = "Can be found behind the 'Locked Doors' inside the Labyrinth.",
+					description = CAN_BE_FOUND_BEHIND_THE_LOCKED_DOORS_INSIDE_DESCRIPTION,
 				}),
 				o(705929, {	-- Mislaid Treasure
 				}),
 				o(705955, {	-- Mislaid Treasure
-					description = "Can be found behind the 'Locked Doors' inside the Labyrinth.",
+					description = CAN_BE_FOUND_BEHIND_THE_LOCKED_DOORS_INSIDE_DESCRIPTION,
 				}),
 				o(705956, {	-- Mislaid Treasure
 				}),
 				o(705957, {	-- Mislaid Treasure
-					description = "Can be found behind the 'Locked Doors' inside the Labyrinth.",
+					description = CAN_BE_FOUND_BEHIND_THE_LOCKED_DOORS_INSIDE_DESCRIPTION,
 				}),
 				o(705958, {	-- Mislaid Treasure
 				}),
 				o(705959, {	-- Mislaid Treasure
-					description = "Can be found behind the 'Locked Doors' inside the Labyrinth.",
+					description = CAN_BE_FOUND_BEHIND_THE_LOCKED_DOORS_INSIDE_DESCRIPTION,
 				}),
 				o(696084, {	-- Small Trunk
 				}),

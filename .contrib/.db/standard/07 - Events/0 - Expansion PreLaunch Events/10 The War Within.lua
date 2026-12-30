@@ -2,6 +2,44 @@
 --     W O R L D   E V E N T S   M O D U L E       --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local CAN_DROP_RANDOMLY_FROM_BOSS_AND_MEMORY_EVENTS_DESCRIPTION = createLocalizationString({
+	readable = "Can drop randomly from boss and memory events, Recruit drops respect usability but Dala...",
+	constant = "CAN_DROP_RANDOMLY_FROM_BOSS_AND_MEMORY_EVENTS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop randomly from boss and memory events, Recruit drops respect usability but Dalaran Defender drops do not.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "有几率从首领和记忆事件中随机掉落；“新兵”掉落遵循装备可用性限制，但“达拉然保卫者”的掉落则不遵循。",
+		-- TODO: tw = "",
+	},
+});
+local DROPS_ONCE_PER_WEEK_PER_CHARACTER_DESCRIPTION = createLocalizationString({
+	readable = "Drops once per week per character.",
+	constant = "DROPS_ONCE_PER_WEEK_PER_CHARACTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops once per week per character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每个角色每周掉落一次。",
+		-- TODO: tw = "",
+	},
+});
+
 local RESIDUAL_MEMORIES = 3089;
 
 root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
@@ -10,7 +48,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 			ach(40796),	-- This Takes Me Back
 		}),
 		n(BONUS_OBJECTIVES, {
-			description = "Can drop randomly from boss and memory events, Recruit drops respect usability but Dalaran Defender drops do not.",
+			description = CAN_DROP_RANDOMLY_FROM_BOSS_AND_MEMORY_EVENTS_DESCRIPTION,
 			maps = { DUSTWALLOW_MARSH, DRAGONBLIGHT, SEARING_GORGE },
 			sym = {	-- Symlink all armor and weapons from the Vendor
 				{"select","npcID",223710},{"pop"},	-- Remembrancer Amuul
@@ -179,7 +217,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 		n(BOSSES, {
 			m(EASTERN_KINGDOMS, {
 				i(226256, {	-- Token of the Remembrancers
-					description = "Drops once per week per character.",
+					description = DROPS_ONCE_PER_WEEK_PER_CHARACTER_DESCRIPTION,
 					sym = {
 						{"select","npcID",223710},{"pop"},	-- Remembrancer Amuul
 						{"whereany","filterID",BACK_F,CLOTH,FINGER_F,LEATHER,MAIL,NECK_F,PLATE,TRINKET_F},{"finalize"},
@@ -191,7 +229,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 			}),
 			m(KALIMDOR, {
 				i(226256, {	-- Token of the Remembrancers
-					description = "Drops once per week per character.",
+					description = DROPS_ONCE_PER_WEEK_PER_CHARACTER_DESCRIPTION,
 					sym = {
 						{"select","npcID",223710},{"pop"},	-- Remembrancer Amuul
 						{"whereany","filterID",BACK_F,CLOTH,FINGER_F,LEATHER,MAIL,NECK_F,PLATE,TRINKET_F},{"finalize"},
@@ -203,7 +241,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 			}),
 			m(NORTHREND, {
 				i(226256, {	-- Token of the Remembrancers
-					description = "Drops once per week per character.",
+					description = DROPS_ONCE_PER_WEEK_PER_CHARACTER_DESCRIPTION,
 					sym = {
 						{"select","npcID",223710},{"pop"},	-- Remembrancer Amuul
 						{"whereany","filterID",BACK_F,CLOTH,FINGER_F,LEATHER,MAIL,NECK_F,PLATE,TRINKET_F},{"finalize"},

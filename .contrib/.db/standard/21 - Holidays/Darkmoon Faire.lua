@@ -2,6 +2,422 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_FOUND_AS_A_SECONDARY_PET_WHEN_BATTLING_DESCRIPTION = createLocalizationString({
+	readable = "Only found as a secondary pet when battling Darkmoon Glowfly (/att npc:67329) Due to it...",
+	constant = "ONLY_FOUND_AS_A_SECONDARY_PET_WHEN_BATTLING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only found as a secondary pet when battling Darkmoon Glowfly (/att npc:67329)\nDue to its rarity, you should capture any quality pet and use a Flawless Battle-Stone on it.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在战斗暗月萤火虫（/att npc:67329）时作为次级宠物出现\n由于它十分稀有，你应该捕获任意品质的该宠物，并对其使用无瑕战斗石。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FOLLOWING_CAN_DROP_FROM_INSTANCED_CONTENT_WHEN_DESCRIPTION = createLocalizationString({
+	readable = "The following can drop from instanced content when a Darkmoon Adventurer's Guide is in...",
+	constant = "THE_FOLLOWING_CAN_DROP_FROM_INSTANCED_CONTENT_WHEN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The following can drop from instanced content when a Darkmoon Adventurer's Guide is in your bags or purchased from the auction house.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你的背包中有暗月冒险者指南时，以下物品可以从副本内容中掉落，也可以从拍卖行购买。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_INSTANCED_PVE_CONTENT_WHEN_A_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from instanced PvE content when a Darkmoon Adventurer's Guide is in your bags.",
+	constant = "CAN_DROP_FROM_INSTANCED_PVE_CONTENT_WHEN_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from instanced PvE content when a Darkmoon Adventurer's Guide is in your bags.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你的背包中有暗月冒险者指南时，可从副本类 玩家对环境 内容中掉落。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_DROP_FROM_INSTANCED_PVP_CONTENT_WHEN_A_DESCRIPTION = createLocalizationString({
+	readable = "Can drop from instanced PvP content when a Darkmoon Adventurer's Guide is in your bags.",
+	constant = "CAN_DROP_FROM_INSTANCED_PVP_CONTENT_WHEN_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can drop from instanced PvP content when a Darkmoon Adventurer's Guide is in your bags.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你的背包中有暗月冒险者指南时，可从副本类 PvP 内容中掉落。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_CONTAINS_DARKMOON_FAIRE_TICKETS_DESCRIPTION = createLocalizationString({
+	readable = "This item contains 100 Darkmoon Faire Tickets.",
+	constant = "THIS_ITEM_CONTAINS_DARKMOON_FAIRE_TICKETS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item contains 100 Darkmoon Faire Tickets.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品包含 100 张暗月马戏团奖券。",
+		-- TODO: tw = "",
+	},
+});
+local PROTIP_DISABLE_AUTOLOOT_BEFORE_LOOTING_THIS_CHEST_AND_DESCRIPTION = createLocalizationString({
+	readable = "Protip: Disable autoloot before looting this chest, and do not empty it. Everyone can l...",
+	constant = "PROTIP_DISABLE_AUTOLOOT_BEFORE_LOOTING_THIS_CHEST_AND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Protip: Disable autoloot before looting this chest, and do not empty it. Everyone can loot their trinket this way.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "实用提示：拾取此宝箱前请关闭自动拾取，并且不要把它拿空。这样每个人都能拾取到自己的饰品。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_NEED_TO_HAVE_COMPLETED_THE_MASTER_PIT_DESCRIPTION = createLocalizationString({
+	readable = "You need to have completed the Master Pit Fighter quest to loot this from the chest.",
+	constant = "YOU_NEED_TO_HAVE_COMPLETED_THE_MASTER_PIT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to have completed the Master Pit Fighter quest to loot this from the chest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要先完成“搏击大师”任务，才能从宝箱中拾取此物品。",
+		-- TODO: tw = "",
+	},
+});
+local DEATH_METAL_KNIGHT_CAN_BE_KILLED_EVERY_HOUR_DESCRIPTION = createLocalizationString({
+	readable = "Death Metal Knight can be killed every hour on the half-hour, but he will only drop his...",
+	constant = "DEATH_METAL_KNIGHT_CAN_BE_KILLED_EVERY_HOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Death Metal Knight can be killed every hour on the half-hour, but he will only drop his rare loot once per month per character.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "死亡金属骑士每小时半点可被击杀，但他的稀有战利品每个角色每月只会掉落一次。",
+		-- TODO: tw = "",
+	},
+});
+local FOUR_PEOPLE_FIGHTING_THE_DEATH_METAL_KNIGHT_WILL_DESCRIPTION = createLocalizationString({
+	readable = "Four people fighting the Death Metal Knight will need to successfully perform the roles...",
+	constant = "FOUR_PEOPLE_FIGHTING_THE_DEATH_METAL_KNIGHT_WILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Four people fighting the Death Metal Knight will need to successfully perform the roles from Taking this Show on the Road. This achievement technically does not require a group, but it would be easier to coordinate roles with one!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与死亡金属骑士战斗的四名玩家需要成功履行“巡演上路”中的职责。从技术上讲，这个成就并不需要组队，但组队协调职责会更容易！",
+		-- TODO: tw = "",
+	},
+});
+local GET_HIT_BY_ONE_BANSHEE_WAVE_MISS_ONE_DESCRIPTION = createLocalizationString({
+	readable = "Get hit by one banshee wave; miss one bolt of light.",
+	constant = "GET_HIT_BY_ONE_BANSHEE_WAVE_MISS_ONE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Get hit by one banshee wave; miss one bolt of light.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "被一次女妖波动命中；漏接一道光箭。",
+		-- TODO: tw = "",
+	},
+});
+local DO_NOT_GET_HIT_BY_ANY_BANSHEE_WAVES_DESCRIPTION = createLocalizationString({
+	readable = "Do not get hit by any banshee waves; miss one bolt of light.",
+	constant = "DO_NOT_GET_HIT_BY_ANY_BANSHEE_WAVES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Do not get hit by any banshee waves; miss one bolt of light.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不被任何女妖波动命中；漏接一道光箭。",
+		-- TODO: tw = "",
+	},
+});
+local DO_NOT_GET_HIT_BY_ANY_BANSHEE_WAVES_EBCC5_DESCRIPTION = createLocalizationString({
+	readable = "Do not get hit by any banshee waves; catch every bolt of light.",
+	constant = "DO_NOT_GET_HIT_BY_ANY_BANSHEE_WAVES_EBCC5_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Do not get hit by any banshee waves; catch every bolt of light.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不被任何女妖波动命中；接住每一道光箭。",
+		-- TODO: tw = "",
+	},
+});
+local GET_HIT_BY_ONE_BANSHEE_WAVE_CATCH_EVERY_DESCRIPTION = createLocalizationString({
+	readable = "Get hit by one banshee wave; catch every bolt of light.",
+	constant = "GET_HIT_BY_ONE_BANSHEE_WAVE_CATCH_EVERY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Get hit by one banshee wave; catch every bolt of light.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "被一次女妖波动命中；接住每一道光箭。",
+		-- TODO: tw = "",
+	},
+});
+local QUESTION_MADAM_SHADOW_UNTIL_YOU_GET_PUNISHED_CAST_DESCRIPTION = createLocalizationString({
+	readable = "Question Madam Shadow until you get punished. 1) Cast Corruption. 2) Cast Curse of Exha...",
+	constant = "QUESTION_MADAM_SHADOW_UNTIL_YOU_GET_PUNISHED_CAST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Question Madam Shadow until you get punished.\n 1) Cast Corruption.\n 2) Cast Curse of Exhaustion\n 3) Cast Agony\n 4) Oh yeah, don't forget to RUN!\n\nNote: The QuestID on this NPC will become unobtainable after learning the Grimoire (if obtained elsewhere), though Party Sync can allow fighting the NPC again regardless.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "不断质问暗影夫人，直到你受到惩罚。\n 1) 施放腐蚀术。\n 2) 施放疲劳诅咒\n 3) 施放痛楚\n 4) 哦对了，别忘了跑！\n\n注意：在学会魔典后（如果在其他地方获得），该非玩家角色身上的任务 ID 将无法获得，不过无论如何，队伍同步都可以让你再次与这名非玩家角色战斗。",
+		-- TODO: tw = "",
+	},
+});
+local AWARDED_BY_COMPLETING_A_MINI_GAME_QUEST_DESCRIPTION = createLocalizationString({
+	readable = "Awarded by completing a mini game quest.",
+	constant = "AWARDED_BY_COMPLETING_A_MINI_GAME_QUEST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Awarded by completing a mini game quest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成一个小游戏任务的奖励。",
+		-- TODO: tw = "",
+	},
+});
+local DOES_NOT_STACK_WITH_THE_WHEE_BUFF_FROM_DESCRIPTION = createLocalizationString({
+	readable = "Does not stack with the 'WHEE'-buff from Darkmoon Faire, and will replace it!",
+	constant = "DOES_NOT_STACK_WITH_THE_WHEE_BUFF_FROM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Does not stack with the 'WHEE'-buff from Darkmoon Faire, and will replace it!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "与暗月马戏团的“欢呼”增益不叠加，并且会将其替换！",
+		-- TODO: tw = "",
+	},
+});
+local SHOULD_YOU_COMPLETE_FEL_SUSPICIONS_WITHOUT_KILLING_TWINKLE_DESCRIPTION = createLocalizationString({
+	readable = "Should you complete 'Fel Suspicions' (75639) without killing 'Twinkle', this will be av...",
+	constant = "SHOULD_YOU_COMPLETE_FEL_SUSPICIONS_WITHOUT_KILLING_TWINKLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Should you complete 'Fel Suspicions' (75639) without killing 'Twinkle', this will be available in the Darkmoon Faire Deathmatch.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "如果你在不击杀“闪光”的情况下完成“邪能疑云”（75639），此物品就会在暗月马戏团死斗中出现。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_VENDOR_SELLS_ADDITIONAL_ENSEMBLES_WHICH_ARE_ONLY_DESCRIPTION = createLocalizationString({
+	readable = "This vendor sells additional ensembles which are only visible to those who completed th...",
+	constant = "THIS_VENDOR_SELLS_ADDITIONAL_ENSEMBLES_WHICH_ARE_ONLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This vendor sells additional ensembles which are only visible to those who completed the original T0.5 questline. If you do not see them, you don't meet the requirements, and they can no longer be unlocked as the questline was removed from the game.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该商人出售额外的套装外观，只有完成了原版 T0.5 任务线的玩家才能看到。如果你看不到它们，说明你不满足条件，而且由于该任务线已从游戏中移除，它们再也无法解锁。",
+		-- TODO: tw = "",
+	},
+});
+local ONLY_APPEARS_FOR_THOSE_WHO_HAVE_DONE_THE_DESCRIPTION = createLocalizationString({
+	readable = "Only appears for those who have done the original T0.5 questline, which is removed from...",
+	constant = "ONLY_APPEARS_FOR_THOSE_WHO_HAVE_DONE_THE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only appears for those who have done the original T0.5 questline, which is removed from the game at the time of adding the ensembles",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅对完成了原版 T0.5 任务线的玩家出现，而在加入这些套装外观时，该任务线已从游戏中移除。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_TRADE_IN_A_JOKER_FOR_ANY_DESCRIPTION = createLocalizationString({
+	readable = "You can trade in a joker for any one of the cards you are missing to Thaddeus Paleo at...",
+	constant = "YOU_CAN_TRADE_IN_A_JOKER_FOR_ANY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can trade in a joker for any one of the cards you are missing to Thaddeus Paleo at the Darkmoon Faire.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以向暗月马戏团的萨杜斯·帕雷欧教授用一张万能牌换取任意一张你缺少的卡牌。",
+		-- TODO: tw = "",
+	},
+});
+local RONA_SERVES_FOOD_THAT_SHE_CAUGHT_AND_PREPARED_DESCRIPTION = createLocalizationString({
+	readable = "Rona serves food that she caught and prepared herself, though it's questionable what th...",
+	constant = "RONA_SERVES_FOOD_THAT_SHE_CAUGHT_AND_PREPARED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rona serves food that she caught and prepared herself, though it's questionable what the food is made of. Sadly the vast majority of it has been removed from the game since 7.2.0.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "罗娜供应她亲自捕捉并烹饪的食物，不过这些食物究竟是用什么做的很成问题。遗憾的是，自 7.2.0 版本起，其中绝大部分都已被移出游戏。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_ENABLES_DARK_MODE_AND_HELPS_MAKE_DESCRIPTION = createLocalizationString({
+	readable = "This item enables Dark Mode and helps make the racing circles easier to see.",
+	constant = "THIS_ITEM_ENABLES_DARK_MODE_AND_HELPS_MAKE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This item enables Dark Mode and helps make the racing circles easier to see.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "此物品可启用深色模式，并有助于更清楚地看到竞速圈。",
+		-- TODO: tw = "",
+	},
+});
+local YOU_MUST_BE_WEARING_TABARD_OF_THE_SCARLET_DESCRIPTION = createLocalizationString({
+	readable = "You must be wearing Tabard of the Scarlet Crusade in order to purchase items from the S...",
+	constant = "YOU_MUST_BE_WEARING_TABARD_OF_THE_SCARLET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You must be wearing Tabard of the Scarlet Crusade in order to purchase items from the Scarlet Quartermaster. A tabard that has been transmogged will NOT work.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你必须穿着血色十字军战袍才能从血色军需官处购买物品。经过幻化的战袍将无法生效。",
+		-- TODO: tw = "",
+	},
+});
+
 local MINIGAMES_HEADER = createHeader({
 	readable = "Minigames",
 	icon = 134481,
@@ -299,7 +715,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 		battlepets({
 			pet(1068, {	-- Crow (PET!)
 				timeline = { ADDED_5_1_0 },
-				description = "Only found as a secondary pet when battling Darkmoon Glowfly (/att npc:67329)\nDue to its rarity, you should capture any quality pet and use a Flawless Battle-Stone on it.",
+				description = ONLY_FOUND_AS_A_SECONDARY_PET_WHEN_BATTLING_DESCRIPTION,
 			}),
 			pet(1062, {	-- Darkmoon Glowfly (PET!)
 				timeline = { ADDED_5_1_0 },
@@ -323,39 +739,39 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 		}),
 		-- #endif
 		n(DROPS, {
-			description = "The following can drop from instanced content when a Darkmoon Adventurer's Guide is in your bags or purchased from the auction house.",
+			description = THE_FOLLOWING_CAN_DROP_FROM_INSTANCED_CONTENT_WHEN_DESCRIPTION,
 			provider = { "i", 71634 },	-- Darkmoon Adventurer's Guide
 			timeline = { ADDED_4_3_0 },
 			groups = {
 				-- PvE
 				i(71715, {	-- A Treatise on Strategy
-					description = "Can drop from instanced PvE content when a Darkmoon Adventurer's Guide is in your bags.",
+					description = CAN_DROP_FROM_INSTANCED_PVE_CONTENT_WHEN_A_DESCRIPTION,
 				}),
 				i(71635, {	-- Imbued Crystal
-					description = "Can drop from instanced PvE content when a Darkmoon Adventurer's Guide is in your bags.",
+					description = CAN_DROP_FROM_INSTANCED_PVE_CONTENT_WHEN_A_DESCRIPTION,
 				}),
 				i(71636, {	-- Monstrous Egg
-					description = "Can drop from instanced PvE content when a Darkmoon Adventurer's Guide is in your bags.",
+					description = CAN_DROP_FROM_INSTANCED_PVE_CONTENT_WHEN_A_DESCRIPTION,
 				}),
 				i(71637, {	-- Mysterious Grimoire
-					description = "Can drop from instanced PvE content when a Darkmoon Adventurer's Guide is in your bags.",
+					description = CAN_DROP_FROM_INSTANCED_PVE_CONTENT_WHEN_A_DESCRIPTION,
 				}),
 				i(71638, {	-- Ornate Weapon
-					description = "Can drop from instanced PvE content when a Darkmoon Adventurer's Guide is in your bags.",
+					description = CAN_DROP_FROM_INSTANCED_PVE_CONTENT_WHEN_A_DESCRIPTION,
 				}),
 				i(71716, {	-- Soothsayer's Runes
-					description = "Can drop from instanced PvE content when a Darkmoon Adventurer's Guide is in your bags.",
+					description = CAN_DROP_FROM_INSTANCED_PVE_CONTENT_WHEN_A_DESCRIPTION,
 				}),
 
 				-- PvP
 				i(71951, {	-- Banner of the Fallen
-					description = "Can drop from instanced PvP content when a Darkmoon Adventurer's Guide is in your bags.",
+					description = CAN_DROP_FROM_INSTANCED_PVP_CONTENT_WHEN_A_DESCRIPTION,
 				}),
 				i(71952, {	-- Captured Insignia
-					description = "Can drop from instanced PvP content when a Darkmoon Adventurer's Guide is in your bags.",
+					description = CAN_DROP_FROM_INSTANCED_PVP_CONTENT_WHEN_A_DESCRIPTION,
 				}),
 				i(71953, {	-- Fallen Adventurer's Journal
-					description = "Can drop from instanced PvP content when a Darkmoon Adventurer's Guide is in your bags.",
+					description = CAN_DROP_FROM_INSTANCED_PVP_CONTENT_WHEN_A_DESCRIPTION,
 				}),
 			},
 		}),
@@ -717,7 +1133,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 						cost = {{ "i", 19182, 5 }},	-- 5x Tattered Darkmoon Faire Prize Ticket
 					}),
 					i(19298, {	-- Minor Darkmoon Prize
-						description = "Contains a level 15-25 (usually uncommon quality) item.",
+						description = [[~L.CONTAINS_A_LEVEL_USUALLY_UNCOMMON_QUALITY_ITEM_C573F_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -765,7 +1181,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 						cost = {{ "i", 19182, 12 }},	-- 12x Tattered Darkmoon Faire Prize Ticket
 					}),
 					i(19297, {	-- Lesser Darkmoon Prize
-						description = "Contains a level 25-40 (usually uncommon quality) item.",
+						description = [[~L.CONTAINS_A_LEVEL_USUALLY_UNCOMMON_QUALITY_ITEM_751D9_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -789,7 +1205,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 						cost = {{ "i", 19182, 40 }},	-- 40x Tattered Darkmoon Faire Prize Ticket
 					}),
 					i(19296, {	-- Greater Darkmoon Prize
-						description = "Contains a level 40-55 (usually uncommon quality) item.",
+						description = [[~L.CONTAINS_A_LEVEL_USUALLY_UNCOMMON_QUALITY_ITEM_DESCRIPTION]],
 					}),
 				},
 			}),
@@ -2232,7 +2648,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				timeline = { ADDED_6_2_0 },
 				groups = {
 					i(127148, {	-- Silas' Secret Stash
-						description = "This item contains 100 Darkmoon Faire Tickets.",
+						description = THIS_ITEM_CONTAINS_DARKMOON_FAIRE_TICKETS_DESCRIPTION,
 						groups = {
 							DARKMOON_PRIZE_TICKET,
 						},
@@ -2292,7 +2708,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 			}),
 			q(7946, {	-- Spawn of Jubjub
 				timeline = { ADDED_1_11_1 },
-				description = "You need to throw down a Dark Iron Ale mug near Morja in Darkmoon Faire, and wait for the jubling to come hopping to it. This might take a while. Then she'll offer the quest 'Spawn of Jubjub', which requires another mug of Dark Iron Ale. This can only be done once per character.",
+				description = [[~L.YOU_NEED_TO_THROW_DOWN_A_DARK_IRON_DESCRIPTION]],
 				qg = 14871,	-- Morja
 				-- #if AFTER 4.3.0
 				coord = { 55.9, 70.7, DARKMOON_ISLAND },
@@ -2776,14 +3192,14 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				coord = { 44.6, 78.9, DARKMOON_ISLAND },	-- Chest
 				-- Danny Donkey: The earliest report of the trinket being shareable is from 9.1.5.
 				-- #if AFTER 9.1.5
-				description = "Protip: Disable autoloot before looting this chest, and do not empty it. Everyone can loot their trinket this way.",
+				description = PROTIP_DISABLE_AUTOLOOT_BEFORE_LOOTING_THIS_CHEST_AND_DESCRIPTION,
 				-- #endif
 				groups = {
 					i(74034, {	-- Pit Fighter
 						timeline = { ADDED_4_3_0 },
 					}),
 					i(126949, {	-- Returning Champion
-						description = "You need to have completed the Master Pit Fighter quest to loot this from the chest.",
+						description = YOU_NEED_TO_HAVE_COMPLETED_THE_MASTER_PIT_DESCRIPTION,
 						sourceQuest = 29761,	-- Master Pit Fighter
 						timeline = { ADDED_6_2_0 },
 					}),
@@ -2806,7 +3222,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 			}),
 			n(122899, {	-- Death Metal Knight
 				questID = 47767,
-				description = "Death Metal Knight can be killed every hour on the half-hour, but he will only drop his rare loot once per month per character.",
+				description = DEATH_METAL_KNIGHT_CAN_BE_KILLED_EVERY_HOUR_DESCRIPTION,
 				coords = {
 					{ 65.54, 68.29, DARKMOON_ISLAND },	-- Cave Entrance [Allows it to be shown on meta DMF map]
 					{ 41.43, 42.19, 408 },	-- Fight becomes active
@@ -2817,20 +3233,20 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					ach(11918),	-- Hey, You're a Rockstar!
 					ach(11921),	-- Mosh Pit
 					ach(11920, {	-- Perfect Performance
-						description = "Four people fighting the Death Metal Knight will need to successfully perform the roles from Taking this Show on the Road. This achievement technically does not require a group, but it would be easier to coordinate roles with one!",
+						description = FOUR_PEOPLE_FIGHTING_THE_DEATH_METAL_KNIGHT_WILL_DESCRIPTION,
 					}),
 					ach(11919, {	-- Taking this Show on the Road
 						crit(37025, {	-- Guitarist
-							description = "Get hit by one banshee wave; miss one bolt of light.",
+							description = GET_HIT_BY_ONE_BANSHEE_WAVE_MISS_ONE_DESCRIPTION,
 						}),
 						crit(37026, {	-- Bassist
-							description = "Do not get hit by any banshee waves; miss one bolt of light.",
+							description = DO_NOT_GET_HIT_BY_ANY_BANSHEE_WAVES_DESCRIPTION,
 						}),
 						crit(37027, {	-- Drummer
-							description = "Do not get hit by any banshee waves; catch every bolt of light.",
+							description = DO_NOT_GET_HIT_BY_ANY_BANSHEE_WAVES_EBCC5_DESCRIPTION,
 						}),
 						crit(37028, {	-- Vocals
-							description = "Get hit by one banshee wave; catch every bolt of light.",
+							description = GET_HIT_BY_ONE_BANSHEE_WAVE_CATCH_EVERY_DESCRIPTION,
 						}),
 					}),
 					i(151265),	-- Blight Boar Microphone (TOY!)
@@ -2858,7 +3274,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				timeline = { ADDED_10_1_5 },
 				isDaily = true,	-- maybe weekly/monthly?
 				sourceQuest = 76430,	-- Beginning Impositions
-				description = "Question Madam Shadow until you get punished.\n 1) Cast Corruption.\n 2) Cast Curse of Exhaustion\n 3) Cast Agony\n 4) Oh yeah, don't forget to RUN!\n\nNote: The QuestID on this NPC will become unobtainable after learning the Grimoire (if obtained elsewhere), though Party Sync can allow fighting the NPC again regardless.",
+				description = QUESTION_MADAM_SHADOW_UNTIL_YOU_GET_PUNISHED_CAST_DESCRIPTION,
 				classes = { WARLOCK },
 				lockCriteria = {1,"questID",76747},	-- Grimoire of the Felfrost Imp
 				DisablePartySync = true,
@@ -2871,7 +3287,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 		-- #endif
 		n(REWARDS, {
 			i(19422, {	-- Darkmoon Faire Fortune
-				description = "This is a reward from completing the Sayge's Fortune. The answers you select to get your buff do not affect the contents of this container.\n\nSayge offers a buff if you answer his questions correctly.\n\n1:1 +10% Damage\n1:2  +25 Magical Resistance\n1:3 +10% Armor\n2:1 +10% Spirit\n2:2 +10% Int\n2:3  +25 Magical Resistance\n3:1 +10% Stamina\n3:2 +10% Strength\n3:3 +10% Agility\n4:1 +10% Int\n4:2 +10% Spirit\n4:3 +10% Armor",
+				description = [[~L.THIS_IS_A_REWARD_FROM_COMPLETING_THE_SAYGES_DESCRIPTION]],
 				cr = 14822,	-- Sayge
 				-- #if AFTER 4.3.0
 				coord = { 53.6, 75.6, DARKMOON_ISLAND },
@@ -2918,7 +3334,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			i(93724, {	-- Darkmoon Game Prize
-				description = "Awarded by completing a mini game quest.",
+				description = AWARDED_BY_COMPLETING_A_MINI_GAME_QUEST_DESCRIPTION,
 				timeline = { ADDED_5_2_0 },
 				groups = {
 					i(78340, {	-- Cloak of the Darkmoon Faire
@@ -2974,7 +3390,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 					}),
 					i(171364, {	-- Darkmoon Top Hat
 						timeline = { ADDED_8_2_5 },
-						description = "Does not stack with the 'WHEE'-buff from Darkmoon Faire, and will replace it!",
+						description = DOES_NOT_STACK_WITH_THE_WHEE_BUFF_FROM_DESCRIPTION,
 					}),
 					i(73765, {	-- Darkmoon Turtle  (PET!)
 						timeline = { ADDED_4_3_0 },
@@ -2989,7 +3405,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 						timeline = { ADDED_5_3_0, REMOVED_7_0_3_LAUNCH },
 						-- Wouter NOTE: in MoP Classic, this started dropping in Phase 2 (Landfall) already
 						-- #if BEFORE 5.5.3
-						description = "This is not supposed to be in the game until Phase 4 and doesn't work yet, keep it in your bank until then.",
+						description = [[~L.THIS_IS_NOT_SUPPOSED_TO_BE_IN_THE_DESCRIPTION]],
 						-- #endif
 					})),
 				},
@@ -2998,7 +3414,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 		n(TREASURES, {
 			o(405068, {	-- Forgotten Grimoire
 				sourceQuest = 75539,	-- Some Wicked Things This Way Come
-				description = "Should you complete 'Fel Suspicions' (75639) without killing 'Twinkle', this will be available in the Darkmoon Faire Deathmatch.",
+				description = SHOULD_YOU_COMPLETE_FEL_SUSPICIONS_WITHOUT_KILLING_TWINKLE_DESCRIPTION,
 				timeline = { ADDED_10_1_5 },
 				classes = { WARLOCK },
 				coord = { 44.8, 78.8, DARKMOON_ISLAND },
@@ -3010,7 +3426,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 		n(VENDORS, {
 			n(55072, {	-- Barum <Replica Armor Prizes>
 				coord = { 47.5, 66.3, DARKMOON_ISLAND },
-				description = "This vendor sells additional ensembles which are only visible to those who completed the original T0.5 questline. If you do not see them, you don't meet the requirements, and they can no longer be unlocked as the questline was removed from the game.",
+				description = THIS_VENDOR_SELLS_ADDITIONAL_ENSEMBLES_WHICH_ARE_ONLY_DESCRIPTION,
 				timeline = { ADDED_4_3_0 },
 				groups = {
 					clWithoutLock(WARRIOR, {	-- Battlegear of Valor
@@ -3104,39 +3520,39 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 						darkmoonprizeticket(75, i(78242)),	-- Replica Wildheart Vest
 					}),
 					darkmoonprizeticket(75, iensemble(171984, {	-- Ensemble: Battlegear of Valor
-						description = "Only appears for those who have done the original T0.5 questline, which is removed from the game at the time of adding the ensembles",
+						description = ONLY_APPEARS_FOR_THOSE_WHO_HAVE_DONE_THE_DESCRIPTION,
 						timeline = { ADDED_8_2_5, REMOVED_8_2_5 },
 					})),
 					darkmoonprizeticket(75, iensemble(171977, {	-- Ensemble: Beaststalker Armor
-						description = "Only appears for those who have done the original T0.5 questline, which is removed from the game at the time of adding the ensembles",
+						description = ONLY_APPEARS_FOR_THOSE_WHO_HAVE_DONE_THE_DESCRIPTION,
 						timeline = { ADDED_8_2_5, REMOVED_8_2_5 },
 					})),
 					darkmoonprizeticket(75, iensemble(171983, {	-- Ensemble: Dreadmist Raiment
-						description = "Only appears for those who have done the original T0.5 questline, which is removed from the game at the time of adding the ensembles",
+						description = ONLY_APPEARS_FOR_THOSE_WHO_HAVE_DONE_THE_DESCRIPTION,
 						timeline = { ADDED_8_2_5, REMOVED_8_2_5 },
 					})),
 					darkmoonprizeticket(75, iensemble(171979, {	-- Ensemble: Lightforge Armor
-						description = "Only appears for those who have done the original T0.5 questline, which is removed from the game at the time of adding the ensembles",
+						description = ONLY_APPEARS_FOR_THOSE_WHO_HAVE_DONE_THE_DESCRIPTION,
 						timeline = { ADDED_8_2_5, REMOVED_8_2_5 },
 					})),
 					darkmoonprizeticket(75, iensemble(171978, {	-- Ensemble: Magister's Regalia
-						description = "Only appears for those who have done the original T0.5 questline, which is removed from the game at the time of adding the ensembles",
+						description = ONLY_APPEARS_FOR_THOSE_WHO_HAVE_DONE_THE_DESCRIPTION,
 						timeline = { ADDED_8_2_5, REMOVED_8_2_5 },
 					})),
 					darkmoonprizeticket(75, iensemble(171981, {	-- Ensemble: Shadowcraft Armor
-						description = "Only appears for those who have done the original T0.5 questline, which is removed from the game at the time of adding the ensembles",
+						description = ONLY_APPEARS_FOR_THOSE_WHO_HAVE_DONE_THE_DESCRIPTION,
 						timeline = { ADDED_8_2_5, REMOVED_8_2_5 },
 					})),
 					darkmoonprizeticket(75, iensemble(171982, {	-- Ensemble: The Elements
-						description = "Only appears for those who have done the original T0.5 questline, which is removed from the game at the time of adding the ensembles",
+						description = ONLY_APPEARS_FOR_THOSE_WHO_HAVE_DONE_THE_DESCRIPTION,
 						timeline = { ADDED_8_2_5, REMOVED_8_2_5 },
 					})),
 					darkmoonprizeticket(75, iensemble(171980, {	-- Ensemble: Vestments of the Devout
-						description = "Only appears for those who have done the original T0.5 questline, which is removed from the game at the time of adding the ensembles",
+						description = ONLY_APPEARS_FOR_THOSE_WHO_HAVE_DONE_THE_DESCRIPTION,
 						timeline = { ADDED_8_2_5, REMOVED_8_2_5 },
 					})),
 					darkmoonprizeticket(75, iensemble(171976, {	-- Ensemble: Wildheart Raiment
-						description = "Only appears for those who have done the original T0.5 questline, which is removed from the game at the time of adding the ensembles",
+						description = ONLY_APPEARS_FOR_THOSE_WHO_HAVE_DONE_THE_DESCRIPTION,
 						timeline = { ADDED_8_2_5, REMOVED_8_2_5 },
 					})),
 				},
@@ -3673,7 +4089,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				coord = { 51.9, 60.9, DARKMOON_ISLAND },
 				groups = {
 					i(113135, {	-- Iron Joker
-						description = "You can trade in a joker for any one of the cards you are missing to Thaddeus Paleo at the Darkmoon Faire.",
+						description = YOU_CAN_TRADE_IN_A_JOKER_FOR_ANY_DESCRIPTION,
 						timeline = { ADDED_6_0_2 },
 						groups = {
 							i(112278),	-- Ace of Iron
@@ -3687,7 +4103,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 						},
 					}),
 					i(113142, {	-- Moon Joker
-						description = "You can trade in a joker for any one of the cards you are missing to Thaddeus Paleo at the Darkmoon Faire.",
+						description = YOU_CAN_TRADE_IN_A_JOKER_FOR_ANY_DESCRIPTION,
 						timeline = { ADDED_6_0_2 },
 						groups = {
 							i(112302),	-- Ace of the Moon
@@ -3713,7 +4129,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 						timeline = { ADDED_7_0_3 },
 					})),
 					i(113139, {	-- Visions Joker
-						description = "You can trade in a joker for any one of the cards you are missing to Thaddeus Paleo at the Darkmoon Faire.",
+						description = YOU_CAN_TRADE_IN_A_JOKER_FOR_ANY_DESCRIPTION,
 						timeline = { ADDED_6_0_2 },
 						groups = {
 							i(112286),	-- Ace of Visions
@@ -3727,7 +4143,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 						},
 					}),
 					i(113140, {	-- War Joker
-						description = "You can trade in a joker for any one of the cards you are missing to Thaddeus Paleo at the Darkmoon Faire.",
+						description = YOU_CAN_TRADE_IN_A_JOKER_FOR_ANY_DESCRIPTION,
 						timeline = { ADDED_6_0_2 },
 						groups = {
 							i(112294),	-- Ace of War
@@ -3744,7 +4160,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 			}),
 			-- #endif
 			n(56041, {	-- Rona Greenteeth
-				description = "Rona serves food that she caught and prepared herself, though it's questionable what the food is made of. Sadly the vast majority of it has been removed from the game since 7.2.0.",
+				description = RONA_SERVES_FOOD_THAT_SHE_CAUGHT_AND_PREPARED_DESCRIPTION,
 				coord = { 36.6, 58.6, DARKMOON_ISLAND },
 				timeline = { ADDED_4_3_0 },
 				groups = {
@@ -3768,7 +4184,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 						lore = "This may be made of orcs. Hope the eggs are really gull ones...",
 					}),
 					i(124640, {	-- Inky Black Potion
-						description = "This item enables Dark Mode and helps make the racing circles easier to see.",
+						description = THIS_ITEM_ENABLES_DARK_MODE_AND_HELPS_MAKE_DESCRIPTION,
 						timeline = { ADDED_7_2_5 },
 					}),
 					darkmoonprizeticket(1, i(19292, {	-- Last Month's Mutton
@@ -3800,7 +4216,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.DARKMOON_FAIRE, n(DARKMOON_FAIRE_HEADER, 
 				},
 			}),
 			n(108785, {	-- Scarlet Quartermaster
-				description = "You must be wearing Tabard of the Scarlet Crusade in order to purchase items from the Scarlet Quartermaster. A tabard that has been transmogged will NOT work.",
+				description = YOU_MUST_BE_WEARING_TABARD_OF_THE_SCARLET_DESCRIPTION,
 				provider = { "i", 23192 },	-- Tabard of the Scarlet Crusade
 				coord = { 58.2, 80.6, DARKMOON_ISLAND },
 				timeline = { ADDED_7_0_3 },

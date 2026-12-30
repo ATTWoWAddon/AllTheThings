@@ -2,6 +2,62 @@
 --     W O R L D   E V E N T S   M O D U L E       --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local ONLY_AVAILABLE_IF_YOUVE_DONE_ADVANCING_THE_EFFORT_DESCRIPTION = createLocalizationString({
+	readable = "Only available if you've done \"Advancing the Effort\" in week 1.",
+	constant = "ONLY_AVAILABLE_IF_YOUVE_DONE_ADVANCING_THE_EFFORT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available if you've done \"Advancing the Effort\" in week 1.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅当你在第 1 周完成了“推进行动”后才可用。",
+		-- TODO: tw = "",
+	},
+});
+local INSIDE_THE_SANCTUM_OF_REANIMATION_AT_THE_FLESHWORKS_DESCRIPTION = createLocalizationString({
+	readable = "Inside the Sanctum of Reanimation at the Fleshworks.",
+	constant = "INSIDE_THE_SANCTUM_OF_REANIMATION_AT_THE_FLESHWORKS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Inside the Sanctum of Reanimation at the Fleshworks.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于血肉工坊的复生圣所内。",
+		-- TODO: tw = "",
+	},
+});
+local WHILE_THIS_VENDOR_AND_HIS_ITEMS_ARE_STILL_DESCRIPTION = createLocalizationString({
+	readable = "While this vendor and his items are still available, the currency required to buy the i...",
+	constant = "WHILE_THIS_VENDOR_AND_HIS_ITEMS_ARE_STILL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "While this vendor and his items are still available, the currency required to buy the items is not.\nTagging the vendor and his goods as removed as otherwise they would show up as collectible.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "虽然该商人及其商品仍然可用，但购买这些物品所需的货币已不可获得。\n将该商人及其商品标记为已移除，否则它们会显示为可收集内容。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 	expansionHeader(EXPANSION.SL, { ADDED_9_0_1, REMOVED_9_0_2_LAUNCH }, {
 		n(ACHIEVEMENTS, {
@@ -222,7 +278,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 			}),
 			-------------------------- Week 2 --------------------------
 			q(62162, {	-- A Message from the Justicar (A)
-				description = "Only available if you've done \"Advancing the Effort\" in week 1.",
+				description = ONLY_AVAILABLE_IF_YOUVE_DONE_ADVANCING_THE_EFFORT_DESCRIPTION,
 				sourceQuest = 60827,	-- Advancing the Effort
 				qg = 166383,	-- Commander Gregor
 				coord = { 65.7, 77.1, STORMWIND_CITY },
@@ -239,7 +295,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 				lvl = { 50 },
 			}),
 			q(62163, {	-- A Message from the Justicar (H)
-				description = "Only available if you've done \"Advancing the Effort\" in week 1.",
+				description = ONLY_AVAILABLE_IF_YOUVE_DONE_ADVANCING_THE_EFFORT_DESCRIPTION,
 				sourceQuest = 60827,	-- Advancing the Effort
 				qg = 169878,	-- Commander Throgg
 				coord = { 52.9, 77.3, ORGRIMMAR },
@@ -579,7 +635,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 				coord = { 36.5, 67.7, ICECROWN },
 				questID = 62344,
 				isRepeatable = true,
-				description = "Inside the Sanctum of Reanimation at the Fleshworks.",
+				description = INSIDE_THE_SANCTUM_OF_REANIMATION_AT_THE_FLESHWORKS_DESCRIPTION,
 				groups = {
 					i(183200),	-- Pitch Black Scourgestone
 					i(183645),	-- Cinch of the Tortured
@@ -898,7 +954,7 @@ root(ROOTS.WorldEvents, n(EXPANSION_PRELAUNCH, {
 				}),
 			}),
 			n(173791, {	-- Crusader Adevald Ironbeard
-				description = "While this vendor and his items are still available, the currency required to buy the items is not.\nTagging the vendor and his goods as removed as otherwise they would show up as collectible.",
+				description = WHILE_THIS_VENDOR_AND_HIS_ITEMS_ARE_STILL_DESCRIPTION,
 				coord = { 69.4, 23.3, ICECROWN },
 				groups = bubbleDown({
 					cost = { { "c", 1754, 15 } },	-- 15x Argent Commendation

@@ -1,6 +1,27 @@
 ---------------------------------------------
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
+
+-- Descriptions used by this file.
+local FISH_ANYWHERE_IN_THE_SHADOWLANDS_TO_RECEIVE_THIS_DESCRIPTION = createLocalizationString({
+	readable = "Fish anywhere in the Shadowlands to receive this soul.",
+	constant = "FISH_ANYWHERE_IN_THE_SHADOWLANDS_TO_RECEIVE_THIS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fish anywhere in the Shadowlands to receive this soul.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在暗影国度任意地点钓鱼即可获得此灵魂。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Craftables, expansion(EXPANSION.SL, {
 	i(173381),	-- Crafter's Mark I
 	i(173382),	-- Crafter's Mark II
@@ -355,7 +376,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.SL, {
 	}),
 	prof(FISHING, {
 		i(187877, {	-- Frog Soul
-			description = "Fish anywhere in the Shadowlands to receive this soul.",
+			description = FISH_ANYWHERE_IN_THE_SHADOWLANDS_TO_RECEIVE_THIS_DESCRIPTION,
 			customCollect = { "SL_COV_NFA" },	-- Night Fae
 			maps = {
 				ARDENWEALD,
@@ -374,7 +395,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.SL, {
 		i(173036),	-- Spinefin Piranha
 		filter(RECIPES, {
 			i(34109, {	-- Weather-Beaten Journal (RECIPE!)
-				description = "Can be fished from schools.",
+				description = [[~L.CAN_BE_FISHED_FROM_SCHOOLS_DESCRIPTION]],
 			}),
 		}),
 	}),

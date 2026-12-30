@@ -1,6 +1,27 @@
 ---------------------------------------------
 --      H O U S I N G    M O D U L E       --
 ---------------------------------------------
+
+-- Descriptions used by this file.
+local BUILD_YOUR_OWN_HOME_THROUGH_HOUSING_DESCRIPTION = createLocalizationString({
+	readable = "Build your own home through Housing",
+	constant = "BUILD_YOUR_OWN_HOME_THROUGH_HOUSING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Build your own home through Housing",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "通过住宅系统建造属于你自己的家",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Housing, n(ACHIEVEMENTS, {
 	maps = {
 		FOUNDERS_POINT,
@@ -82,7 +103,7 @@ root(ROOTS.Housing, n(ACHIEVEMENTS, {
 			timeline = { "added 12.0.1" },
 		}),
 		ach(61211, {	-- Welcome Home
-			description = "Build your own home through Housing",
+			description = BUILD_YOUR_OWN_HOME_THROUGH_HOUSING_DESCRIPTION,
 			sourceQuests = { 91863 },	-- My First House
 		}),
 	},

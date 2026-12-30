@@ -1,6 +1,63 @@
 ---------------------------------------------
 --    C R A F T A B L E S   M O D U L E    --
 ---------------------------------------------
+
+-- Descriptions used by this file.
+local PRE_REQUISITES_BE_LEVEL_HAVE_LEVEL_LEGION_FISHING_DESCRIPTION = createLocalizationString({
+	readable = "Pre-requisites: Be level 45. Have level 100 Legion Fishing. Complete the achievement 'B...",
+	constant = "PRE_REQUISITES_BE_LEVEL_HAVE_LEVEL_LEGION_FISHING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Pre-requisites:\n\n  Be level 45.\n  Have level 100 Legion Fishing.\n  Complete the achievement 'Bigger Fish to Fry'.\n\nOnce you have all of these things, you can fish from any Fishing Pool on the Broken Isles for this item.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "前置条件：\n\n  达到45级。\n  军团再临钓鱼达到100级。\n  完成成就“有更大的鱼要煎”。\n\n满足以上所有条件后，你可以在破碎群岛的任意鱼点钓鱼以获得此物品。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_BE_LOOTED_FROM_ANY_HERB_ON_DESCRIPTION = createLocalizationString({
+	readable = "This can be looted from any herb on Argus.",
+	constant = "THIS_CAN_BE_LOOTED_FROM_ANY_HERB_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can be looted from any herb on Argus.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可从阿古斯的任意草药中拾取。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_CAN_BE_OBTAINED_FROM_ANY_SKINNABLE_ARGUS_DESCRIPTION = createLocalizationString({
+	readable = "This can be obtained from any skinnable Argus mob.",
+	constant = "THIS_CAN_BE_OBTAINED_FROM_ANY_SKINNABLE_ARGUS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This can be obtained from any skinnable Argus mob.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可从阿古斯任意可剥皮的怪物身上获得。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Craftables, expansion(EXPANSION.LEGION, applyclassicphase(LEGION_PHASE_ONE, {
 	i(180055, {timeline = {ADDED_9_0_1}}),	-- Relic of the Past I
 	i(180057, {timeline = {ADDED_9_0_1}}),	-- Relic of the Past II
@@ -506,7 +563,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.LEGION, applyclassicphase(LEGION_PHAS
 		i(143748, {timeline = {ADDED_7_1_0}}),	-- Leyscale Koi
 		i(133725),	-- Leyshimmer Blenny
 		i(133887, {	-- Luminous Pearl
-			description = "Pre-requisites:\n\n  Be level 45.\n  Have level 100 Legion Fishing.\n  Complete the achievement 'Bigger Fish to Fry'.\n\nOnce you have all of these things, you can fish from any Fishing Pool on the Broken Isles for this item.",
+			description = PRE_REQUISITES_BE_LEVEL_HAVE_LEVEL_LEGION_FISHING_DESCRIPTION,
 			lvl = { 45 },
 		}),
 		i(133737),	-- Magic-Eater Frog
@@ -527,7 +584,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.LEGION, applyclassicphase(LEGION_PHAS
 		i(133736),	-- Thundering Stormray
 		filter(RECIPES, {
 			i(34109, {	-- Weather-Beaten Journal (RECIPE!)
-				description = "Can be fished from schools.",
+				description = [[~L.CAN_BE_FISHED_FROM_SCHOOLS_DESCRIPTION]],
 			}),
 		}),
 	}),
@@ -553,7 +610,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.LEGION, applyclassicphase(LEGION_PHAS
 			i(129118),	-- Dreamleaf Sample
 			i(129285),	-- Dreamleaf Seed
 			i(153045, {	-- Fel Lasher (PET!)
-				description = "This can be looted from any herb on Argus.",
+				description = THIS_CAN_BE_LOOTED_FROM_ANY_HERB_ON_DESCRIPTION,
 				timeline = { ADDED_7_3_0 }
 			}),
 			i(124106),	-- Felwort
@@ -867,7 +924,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.LEGION, applyclassicphase(LEGION_PHAS
 	prof(SKINNING, {
 		filter(BATTLE_PETS, {
 			i(153057, {	-- Fossorial Bile Larva (PET!)
-				description = "This can be obtained from any skinnable Argus mob.",
+				description = THIS_CAN_BE_OBTAINED_FROM_ANY_SKINNABLE_ARGUS_DESCRIPTION,
 				timeline = { ADDED_7_3_0 },
 			}),
 		}),

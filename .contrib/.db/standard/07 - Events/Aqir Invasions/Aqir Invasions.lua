@@ -2,6 +2,26 @@
 --     W O R L D   E V E N T S   M O D U L E       --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local AS_KITHIX_STIRRED_AQIR_SWARMS_THAT_HAD_SLUMBERED_DESCRIPTION = createLocalizationString({
+	readable = "As Kith'ix stirred, Aqir swarms that had slumbered beneath Quel'Thalas for millennia fo...",
+	constant = "AS_KITHIX_STIRRED_AQIR_SWARMS_THAT_HAD_SLUMBERED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "As Kith'ix stirred, Aqir swarms that had slumbered beneath Quel'Thalas for millennia following the defeat of Azj'Aqir in the Aqir and Troll War awakened and began to swarm the surface, attacking both the Kingdom of Quel'Thalas and the Amani Empire.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "随着基斯伊克斯苏醒，曾在亚基虫族与巨魔的战争中阿兹亚基战败后、于奎尔萨拉斯地下沉睡数千年的亚基虫群也苏醒了，开始涌向地表，同时攻击奎尔萨拉斯王国和阿曼尼帝国。",
+		-- TODO: tw = "",
+	},
+});
+
 local AQIR_INVASIONS = createHeader({
 	readable = "Aqir Invasions",
 	icon = 463478,
@@ -22,7 +42,7 @@ local AQIR_INVASIONS = createHeader({
 
 root(ROOTS.WorldEvents, {
 	n(AQIR_INVASIONS, {
-		description = "As Kith'ix stirred, Aqir swarms that had slumbered beneath Quel'Thalas for millennia following the defeat of Azj'Aqir in the Aqir and Troll War awakened and began to swarm the surface, attacking both the Kingdom of Quel'Thalas and the Amani Empire.",
+		description = AS_KITHIX_STIRRED_AQIR_SWARMS_THAT_HAD_SLUMBERED_DESCRIPTION,
 		timeline = { ADDED_12_1_5, REMOVED_12_1_7 },
 		maps = { MAP.MIDNIGHT.EVERSONG_WOODS, MAP.MIDNIGHT.SILVERMOON_CITY, MAP.MIDNIGHT.ZULAMAN },
 		groups = {

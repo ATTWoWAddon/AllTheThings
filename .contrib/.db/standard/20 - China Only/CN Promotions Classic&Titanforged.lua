@@ -4,6 +4,45 @@
 
 -- Previous zhTW text:
 -- tw = "《至暗之夜》季節性促銷",
+
+-- Descriptions used by this file.
+local CAN_BE_BOUGHT_FOR_USD_OR_A_DISCOUNTED_DESCRIPTION = createLocalizationString({
+	readable = "Can be bought for ¥1888 ($265 USD) or a discounted price of ¥588 ($82 USD) for owners o...",
+	constant = "CAN_BE_BOUGHT_FOR_USD_OR_A_DISCOUNTED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be bought for ¥1888 ($265 USD) or a discounted price of ¥588 ($82 USD) for owners of the original from October 2024 to 7 January 2025 in the Ingame Shop. The bundle returned for 2026.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在游戏内商城以 ¥1888（265 美元）购买；对于拥有原版的玩家，在 2024 年 10 月至 2025 年 1 月 7 日期间可享受 ¥588（82 美元）的折扣价。该礼包于 2026 年返场。",
+		-- TODO: tw = "",
+	},
+});
+local THIS_RED_VERSION_OF_THE_ICONIC_INVINCIBLE_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "This red version of the iconic Invincible mount has so far only been available in China...",
+	constant = "THIS_RED_VERSION_OF_THE_ICONIC_INVINCIBLE_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This red version of the iconic Invincible mount has so far only been available in China. We don't know if or when it'll become available in the rest of the world. It was obtainable only through a special event on China's Titan Reforged servers in September-November 2025, awarded to players who defeated the Lich King in Icecrown Citadel on any difficulty.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这款标志性坐骑“无敌”的红色版本迄今为止仅在中国开放。我们不知道它是否会或何时会在世界其他地区开放。它只能通过中国“泰坦重铸”服务器在 2025 年 9 月至 11 月举办的特别活动获得，授予在冰冠堡垒以任意难度击败巫妖王的玩家。",
+		-- TODO: tw = "",
+	},
+});
+
 local TITANFORGED_PROMOTIONS = createHeader({
 	readable = "Titanforged Promotions",
 	icon = [[~_.asset("Expansion_MN")]],
@@ -61,12 +100,12 @@ root(ROOTS.Promotions, {
 	-- #if ANYCLASSIC
 	cnONLY(n(CN_PROMOTIONS_CLASSIC, {
 		cnONLY(i(33225, {	-- Reins of the Swift Spectral Tiger (MOUNT!)
-			description = "Obtained if you paid 267$ to set up a 6 Month WoW Subscription between 25th January 2022 until 25th July 2022.",
+			description = [[~L.OBTAINED_IF_YOU_PAID_TO_SET_UP_A_DESCRIPTION]],
 			u = REMOVED_FROM_GAME,
 		})),
 		cnONLY(mount(471440, {	-- Skybound Spectral Tiger (MOUNT!)
 			timeline = { ADDED_3_4_3, "removed 3.4.5", "added 5.5.2", "removed 5.5.10" },
-			description = "Can be bought for ¥1888 ($265 USD) or a discounted price of ¥588 ($82 USD) for owners of the original from October 2024 to 7 January 2025 in the Ingame Shop. The bundle returned for 2026.",
+			description = CAN_BE_BOUGHT_FOR_USD_OR_A_DISCOUNTED_DESCRIPTION,
 		})),
 		n(TREASURE_OF_AZEROTH, sharedDataSelf({
 			timeline = { "added 3.80.0", "removed 3.80.10", "added 5.5.0", "removed 5.5.10" },
@@ -140,7 +179,7 @@ root(ROOTS.Promotions, {
 				i(45037),	-- Epic Purple Shirt
 				mount(457485),	-- Grizzly Hills Packmaster (MOUNT!)
 				i(273849, {	-- Landro's Sha-Touched Loot Box
-					description = "1.25% chance for any of the following:",
+					description = [[~L.CHANCE_FOR_ANY_OF_THE_FOLLOWING_DESCRIPTION]],
 					groups = {
 						i(273021),	-- Sha-Warped Hippogryph Hatchling (PET!)
 						i(269640),	-- Sha-Warped Owl (MOUNT!)
@@ -213,7 +252,7 @@ root(ROOTS.Promotions, {
 				i(98550),	-- Blossoming Ancient (PET!)
 				i(170206),	-- Crown of Infinite Prosperity (COSMETIC!)
 				i(273849, {	-- Landro's Sha-Touched Loot Box
-					description = "1.25% chance for any of the following:",
+					description = [[~L.CHANCE_FOR_ANY_OF_THE_FOLLOWING_DESCRIPTION]],
 					groups = {
 						i(273021),	-- Sha-Warped Hippogryph Hatchling (PET!)
 						i(269640),	-- Sha-Warped Owl (MOUNT!)
@@ -264,7 +303,7 @@ root(ROOTS.Promotions, {
 				i(274037),	-- Tuskarr Hermit Crab (MOUNT!)
 				i(274730),	-- Tuskarr Ice Fishing Tent (TOY!)
 				i(273849, {	-- Landro's Sha-Touched Loot Box
-					description = "1.25% chance for any of the following:",
+					description = [[~L.CHANCE_FOR_ANY_OF_THE_FOLLOWING_DESCRIPTION]],
 					groups = {
 						i(273021),	-- Sha-Warped Hippogryph Hatchling (PET!)
 						i(269640),	-- Sha-Warped Owl (MOUNT!)
@@ -340,7 +379,7 @@ root(ROOTS.Promotions, {
 		timeline = { "added 3.80.0", "removed 3.80.10" },
 		groups = {
 			mount(1280400, {	-- Reforged Invincible (MOUNT!)
-				description = "This red version of the iconic Invincible mount has so far only been available in China. We don't know if or when it'll become available in the rest of the world. It was obtainable only through a special event on China's Titan Reforged servers in September-November 2025, awarded to players who defeated the Lich King in Icecrown Citadel on any difficulty.",
+				description = THIS_RED_VERSION_OF_THE_ICONIC_INVINCIBLE_MOUNT_DESCRIPTION,
 			}),
 		},
 	})),

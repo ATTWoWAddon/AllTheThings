@@ -1,3 +1,131 @@
+-- Descriptions used by this file.
+local CAN_BE_FOUND_RANDOMLY_IN_LEGION_ZONES_ESPECIALLY_DESCRIPTION = createLocalizationString({
+	readable = "Can be found randomly in Legion zones, especially often in the Dalaran Underbelly.",
+	constant = "CAN_BE_FOUND_RANDOMLY_IN_LEGION_ZONES_ESPECIALLY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found randomly in Legion zones, especially often in the Dalaran Underbelly.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在《军团再临》的各个区域中随机找到，尤其常见于达拉然下水道。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_FOUND_AFTER_KILLING_THE_LAST_BOSS_DESCRIPTION = createLocalizationString({
+	readable = "Can be found after killing the last boss in a dungeon. Kill it and enter the portal to...",
+	constant = "CAN_BE_FOUND_AFTER_KILLING_THE_LAST_BOSS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be found after killing the last boss in a dungeon. Kill it and enter the portal to fight The Cow King.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在击杀地下城最终首领后发现。击杀它并进入传送门，即可挑战奶牛王。",
+		-- TODO: tw = "",
+	},
+});
+local ACCESS_IS_GRANTED_BY_TAKING_A_PORTAL_THAT_DESCRIPTION = createLocalizationString({
+	readable = "Access is granted by taking a portal that spawns after a Treasure Goblin is killed. Can...",
+	constant = "ACCESS_IS_GRANTED_BY_TAKING_A_PORTAL_THAT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Access is granted by taking a portal that spawns after a Treasure Goblin is killed. Can only be looted once per character. Right click the 'The Secret Cow Level' buff to leave the zone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "击杀宝藏地精后会生成传送门，通过传送门即可进入。每个角色只能拾取一次。右键点击“秘密奶牛关”增益效果即可离开该区域。",
+		-- TODO: tw = "",
+	},
+});
+local EVERY_MINUTES_A_PORTAL_SPAWNS_IN_EITHER_A_DESCRIPTION = createLocalizationString({
+	readable = "Every 30 Minutes a Portal spawns in either a Dragonflight Zone and/or in a Capital, cau...",
+	constant = "EVERY_MINUTES_A_PORTAL_SPAWNS_IN_EITHER_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Every 30 Minutes a Portal spawns in either a Dragonflight Zone and/or in a Capital, causing a Treasure Goblin to appear after 5 minutes.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每 30 分钟，传送门会在《巨龙时代》的某个区域和/或某个主城中生成，5 分钟后会出现一只宝藏地精。",
+		-- TODO: tw = "",
+	},
+});
+local EVERY_MINUTES_A_PORTAL_SPAWNS_IN_DORNOGAL_STORMWIND_DESCRIPTION = createLocalizationString({
+	readable = "Every 60 Minutes a Portal spawns in Dornogal, Stormwind and Orgrimmar, causing a Treasu...",
+	constant = "EVERY_MINUTES_A_PORTAL_SPAWNS_IN_DORNOGAL_STORMWIND_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Every 60 Minutes a Portal spawns in Dornogal, Stormwind and Orgrimmar, causing a Treasure Goblin to appear after 5 minutes.\n\nCan also spawn in Undermine after defeating a rare.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每 60 分钟，传送门会在多恩诺嘉尔、暴风城和奥格瑞玛生成，5 分钟后会出现一只宝藏地精。\n\n击败稀有敌人后，传送门也可能在安德麦生成。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_EARNED_BY_LOGGING_INTO_DIABLO_IMMORTAL_DESCRIPTION = createLocalizationString({
+	readable = "Can be earned by logging into Diablo Immortal on a level 10+ character during the 'Eter...",
+	constant = "CAN_BE_EARNED_BY_LOGGING_INTO_DIABLO_IMMORTAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be earned by logging into Diablo Immortal on a level 10+ character during the 'Eternal War' crossover event between 13 November 2024, 3:00 a.m. & 11 December 2024, 2:59 a.m. local server time.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在 2024 年 11 月 13 日凌晨 3:00 至 2024 年 12 月 11 日凌晨 2:59（服务器当地时间）的“永恒战争”联动活动期间，使用 10 级或以上的角色登录《暗黑破坏神：不朽》即可获得。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTED_TO_PLAYERS_WHO_OWNED_WOW_THE_WAR_DESCRIPTION = createLocalizationString({
+	readable = "Granted to players who owned WoW: The War Within and Diablo IV: Vessel of Hatred before...",
+	constant = "GRANTED_TO_PLAYERS_WHO_OWNED_WOW_THE_WAR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Granted to players who owned WoW: The War Within and Diablo IV: Vessel of Hatred before January 7th, 2025.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "面向在 2025 年 1 月 7 日之前拥有《魔兽世界：地心之战》和《暗黑破坏神 4：憎恨之躯》的玩家发放。",
+		-- TODO: tw = "",
+	},
+});
+
 -----------------------------------------------------
 --        P R O M O T I O N S   M O D U L E        --
 -----------------------------------------------------
@@ -80,15 +208,15 @@ root(ROOTS.Promotions, n(DIABLO_EVENTS, {
 				}),
 			}),
 			n(116041, {		-- Treasure Goblin (Outdoor)
-				description = "Can be found randomly in Legion zones, especially often in the Dalaran Underbelly.",
+				description = CAN_BE_FOUND_RANDOMLY_IN_LEGION_ZONES_ESPECIALLY_DESCRIPTION,
 				groups = { i(142544) },	-- Horadric Satchel
 			}),
 			n(116652, {		-- Treasure Goblin (Dungeons)
-				description = "Can be found after killing the last boss in a dungeon. Kill it and enter the portal to fight The Cow King.",
+				description = CAN_BE_FOUND_AFTER_KILLING_THE_LAST_BOSS_DESCRIPTION,
 				groups = { i(142544) },	-- Horadric Satchel
 			}),
 			n(116034, {	-- The Cow King
-				description = "Access is granted by taking a portal that spawns after a Treasure Goblin is killed. Can only be looted once per character. Right click the 'The Secret Cow Level' buff to leave the zone.",
+				description = ACCESS_IS_GRANTED_BY_TAKING_A_PORTAL_THAT_DESCRIPTION,
 				groups = {
 					ach(11395),	-- Diablo's 20th Anniversary
 					i(143327),	-- Livestock Lochaber Axe
@@ -122,7 +250,7 @@ root(ROOTS.Promotions, n(DIABLO_EVENTS, {
 					{ 54.3, 78.6, VALDRAKKEN },
 					{ 57.5, 20.1, VALDRAKKEN },
 				},
-				description = "Every 30 Minutes a Portal spawns in either a Dragonflight Zone and/or in a Capital, causing a Treasure Goblin to appear after 5 minutes.",
+				description = EVERY_MINUTES_A_PORTAL_SPAWNS_IN_EITHER_A_DESCRIPTION,
 				-- #endif
 				timeline = { ADDED_10_1_0, REMOVED_10_1_0, },
 				groups = {
@@ -167,7 +295,7 @@ root(ROOTS.Promotions, n(DIABLO_EVENTS, {
 					{ 54.6, 54.8, ISLE_OF_DORN },
 				},
 				maps = { UNDERMINE },	-- Depends on the coordinate of a killed rare
-				description = "Every 60 Minutes a Portal spawns in Dornogal, Stormwind and Orgrimmar, causing a Treasure Goblin to appear after 5 minutes.\n\nCan also spawn in Undermine after defeating a rare.",
+				description = EVERY_MINUTES_A_PORTAL_SPAWNS_IN_DORNOGAL_STORMWIND_DESCRIPTION,
 				-- #endif
 				timeline = { ADDED_11_1_7, REMOVED_11_2_0, },
 				groups = {
@@ -294,7 +422,7 @@ root(ROOTS.Promotions, n(DIABLO_EVENTS, {
 	})),
 	i(206007, {	-- Treasure Nabbin' Bag
 		-- #if BEFORE 11.1.7
-		description = "Can be earned by logging into Diablo Immortal on a level 10+ character during the 'Eternal War' crossover event between 13 November 2024, 3:00 a.m. & 11 December 2024, 2:59 a.m. local server time.",
+		description = CAN_BE_EARNED_BY_LOGGING_INTO_DIABLO_IMMORTAL_DESCRIPTION,
 		-- #endif
 		timeline = { "added 11.0.5.57388", "removed 11.0.5.57689" },
 	}),
@@ -302,7 +430,7 @@ root(ROOTS.Promotions, n(DIABLO_EVENTS, {
 	-- 	description = "+5% Drop Rate for all Pre-Dragonflight Mounts.",
 	-- }),
 	n(DIABLO_IV, {
-		description = "Granted to players who owned WoW: The War Within and Diablo IV: Vessel of Hatred before January 7th, 2025.",
+		description = GRANTED_TO_PLAYERS_WHO_OWNED_WOW_THE_WAR_DESCRIPTION,
 		timeline = { ADDED_11_0_7, "removed 11.0.7.58608" },
 		groups = {
 			i(191114),	-- Amalgam of Rage (MOUNT!)

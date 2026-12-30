@@ -2,6 +2,26 @@
 --        P R O M O T I O N S   M O D U L E        --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local CROSS_GAME_REWARD_LADY_LIADRIN_PALADIN_HERO_IN_DESCRIPTION = createLocalizationString({
+	readable = "Cross-Game Reward: Lady Liadrin Paladin Hero in Hearthstone.",
+	constant = "CROSS_GAME_REWARD_LADY_LIADRIN_PALADIN_HERO_IN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Cross-Game Reward: Lady Liadrin Paladin Hero in Hearthstone.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "跨游戏奖励：《炉石传说》中的圣骑士英雄莉亚德琳女士。",
+		-- TODO: tw = "",
+	},
+});
+
 local HEROES_OF_THE_STORM = createHeader({
 	readable = "Heroes of the Storm",
 	icon = 132314,
@@ -24,7 +44,7 @@ root(ROOTS.Promotions, n(HEROES_OF_THE_STORM, {
 	timeline = { ADDED_6_0_2 },
 	groups = {
 		ach(10657, {	-- Fledgling Hero of Warcraft
-			description = "Cross-Game Reward: Lady Liadrin Paladin Hero in Hearthstone.",
+			description = CROSS_GAME_REWARD_LADY_LIADRIN_PALADIN_HERO_IN_DESCRIPTION,
 			timeline = { ADDED_7_0_3 },
 		}),
 		n(REWARDS, bubbleDown({

@@ -2,6 +2,350 @@
 --          D E L V E S      M O D U L E         --
 ---------------------------------------------------
 
+-- Descriptions used by this file.
+local AFTER_YOUVE_DEFEATED_THE_UNDERPIN_ONCE_SPECIFICALLY_ON_DESCRIPTION = createLocalizationString({
+	readable = "After you've defeated the Underpin once (specifically on '?' difficulty; '??' won't unl...",
+	constant = "AFTER_YOUVE_DEFEATED_THE_UNDERPIN_ONCE_SPECIFICALLY_ON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "After you've defeated the Underpin once (specifically on '?' difficulty; '??' won't unlock this achievement), Ask Brann to change his hat 10 times at his spot in Dornogal.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在击败地精教父一次之后（特指“?”难度；“??”难度不会解锁此成就），前往多恩诺嘉尔他的位置，请布莱恩更换他的帽子10次。",
+		-- TODO: tw = "",
+	},
+});
+local FLY_TO_FATE_WEAVERS_SPOOL_IN_AZJ_KAHET_DESCRIPTION = createLocalizationString({
+	readable = "Fly to Fate Weaver's Spool in Azj-Kahet to perform the ritual, coords 64.2, 74.8",
+	constant = "FLY_TO_FATE_WEAVERS_SPOOL_IN_AZJ_KAHET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fly to Fate Weaver's Spool in Azj-Kahet to perform the ritual, coords 64.2, 74.8",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "飞往艾基-卡赫特的命运编织者线轴进行仪式，坐标64.2、74.8",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_COMPLETED_ONCE_PER_TWW_SEASON_NOTE_DESCRIPTION = createLocalizationString({
+	readable = "Can be completed once per TWW Season. NOTE: This will allow over-capping crests if you...",
+	constant = "CAN_BE_COMPLETED_ONCE_PER_TWW_SEASON_NOTE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be completed once per TWW Season.\n\nNOTE: This will allow over-capping crests if you are already capped, otherwise the rewarded crests will be considered part of the current cap.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "每个“地心之战”赛季可完成一次。\n\n注意：如果你已达到上限，这将允许纹章超出上限；否则，奖励的纹章将计入当前上限。",
+		-- TODO: tw = "",
+	},
+});
+local LEFT_BEHIND_BY_ZEKVIR_WHEN_HE_IS_DEFEATED_DESCRIPTION = createLocalizationString({
+	readable = "Left behind by Zekvir when he is defeated in a delve.",
+	constant = "LEFT_BEHIND_BY_ZEKVIR_WHEN_HE_IS_DEFEATED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Left behind by Zekvir when he is defeated in a delve.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在地下堡中击败泽克维尔后，他会留下此物。",
+		-- TODO: tw = "",
+	},
+});
+local LEFT_BEHIND_BY_UNDERPIN_WHEN_HE_IS_DEFEATED_DESCRIPTION = createLocalizationString({
+	readable = "Left behind by Underpin when he is defeated in a delve.",
+	constant = "LEFT_BEHIND_BY_UNDERPIN_WHEN_HE_IS_DEFEATED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Left behind by Underpin when he is defeated in a delve.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在地下堡中击败地精教父后，他会留下此物。",
+		-- TODO: tw = "",
+	},
+});
+local LEFT_BEHIND_BY_KYVEZA_WHEN_SHE_IS_DEFEATED_DESCRIPTION = createLocalizationString({
+	readable = "Left behind by Ky'veza when she is defeated in a delve.",
+	constant = "LEFT_BEHIND_BY_KYVEZA_WHEN_SHE_IS_DEFEATED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Left behind by Ky'veza when she is defeated in a delve.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在地下堡中击败凯威扎后，她会留下此物。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_A_CHUNK_OF_COMPANION_EXPERIENCE_TOKEN_MASSIVELY_DESCRIPTION = createLocalizationString({
+	readable = "Contains a 'Chunk of Companion Experience' token. Massively buffed in 11.1, they can no...",
+	constant = "CONTAINS_A_CHUNK_OF_COMPANION_EXPERIENCE_TOKEN_MASSIVELY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains a 'Chunk of Companion Experience' token.\n\n|cFF40bf40Massively buffed in 11.1, they can now provide up to 18k Brann XP each, depending on the Delves' Level & which experience token you receive.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含一个“同伴经验值块”代币。\n\n|cFF40bf40在11.1版本中大幅增强，现在每个代币可提供最多18k点布莱恩经验值，具体取决于地下堡的等级以及你获得的经验值代币类型。|r",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_RESONANCE_CRYSTALS_DESCRIPTION = createLocalizationString({
+	readable = "Contains 250 Resonance Crystals.",
+	constant = "CONTAINS_RESONANCE_CRYSTALS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains 250 Resonance Crystals.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含250个共鸣水晶。",
+		-- TODO: tw = "",
+	},
+});
+local USE_WAYGATE_ON_THE_1ST_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Use Waygate on the 1st Level.",
+	constant = "USE_WAYGATE_ON_THE_1ST_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use Waygate on the 1st Level.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用第1层的传送门。",
+		-- TODO: tw = "",
+	},
+});
+local USE_PHASE_CUTTER_ABILITY_TO_PENETRATE_THE_BARRIER_DESCRIPTION = createLocalizationString({
+	readable = "Use Phase Cutter ability to penetrate the barrier.",
+	constant = "USE_PHASE_CUTTER_ABILITY_TO_PENETRATE_THE_BARRIER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use |cFFFFFFFFPhase Cutter|r ability to penetrate the barrier.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "使用|cFFFFFFFF相位切割者|r技能穿透屏障。",
+		-- TODO: tw = "",
+	},
+});
+local JUMPING_MUSHROOM_CLOSE_BY_DESCRIPTION = createLocalizationString({
+	readable = "Jumping Mushroom close by",
+	constant = "JUMPING_MUSHROOM_CLOSE_BY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Jumping Mushroom close by",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "附近的跳跃蘑菇",
+		-- TODO: tw = "",
+	},
+});
+local ON_MUSHROOM_DESCRIPTION = createLocalizationString({
+	readable = "On mushroom",
+	constant = "ON_MUSHROOM_DESCRIPTION",
+	export = true,
+	text = {
+		en = "On mushroom",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在蘑菇上",
+		-- TODO: tw = "",
+	},
+});
+local WALK_ALONG_THE_METAL_BEAM_TO_ACCESS_DESCRIPTION = createLocalizationString({
+	readable = "Walk along the metal beam to access.",
+	constant = "WALK_ALONG_THE_METAL_BEAM_TO_ACCESS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Walk along the metal beam to access.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "沿着金属横梁走过去即可到达。",
+		-- TODO: tw = "",
+	},
+});
+local ATTEMPTING_TO_SAVE_THIS_CAPTIVE_WILL_SPAWN_AN_DESCRIPTION = createLocalizationString({
+	readable = "Attempting to save this captive will spawn an assassin and not count towards any progress",
+	constant = "ATTEMPTING_TO_SAVE_THIS_CAPTIVE_WILL_SPAWN_AN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Attempting to save this captive will spawn an assassin and not count towards any progress",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "尝试拯救此囚犯会生成一名刺客，且不会计入任何进度",
+		-- TODO: tw = "",
+	},
+});
+local SAVE_THIS_CAPTIVE_DESCRIPTION = createLocalizationString({
+	readable = "Save this captive",
+	constant = "SAVE_THIS_CAPTIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Save this captive",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "拯救此囚犯",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_ON_TOP_OF_PILLAR_ACCESSIBLE_AFTER_KILLING_DESCRIPTION = createLocalizationString({
+	readable = "Located on top of pillar, accessible after killing last boss.",
+	constant = "LOCATED_ON_TOP_OF_PILLAR_ACCESSIBLE_AFTER_KILLING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located on top of pillar, accessible after killing last boss.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于柱子顶部，击败最终首领后可到达。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_ON_BEAM_OVER_YOUR_HEAD_ACCESSIBLE_DURING_DESCRIPTION = createLocalizationString({
+	readable = "Located on beam over your head. Accessible during the From the Weaver with Love story.",
+	constant = "LOCATED_ON_BEAM_OVER_YOUR_HEAD_ACCESSIBLE_DURING_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located on beam over your head. Accessible during the From the Weaver with Love story.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于你头顶的横梁上。可在“来自编织者的爱”剧情期间到达。",
+		-- TODO: tw = "",
+	},
+});
+local LOCATED_ON_BEAM_OVER_YOUR_HEAD_ACCESSIBLE_AFTER_DESCRIPTION = createLocalizationString({
+	readable = "Located on beam over your head, accessible after killing last boss",
+	constant = "LOCATED_ON_BEAM_OVER_YOUR_HEAD_ACCESSIBLE_AFTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Located on beam over your head, accessible after killing last boss",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "位于你头顶的横梁上，击败最终首领后可到达。",
+		-- TODO: tw = "",
+	},
+});
+local NOT_AVAILABLE_DURING_TORTURE_VICTIMS_STORY_DESCRIPTION = createLocalizationString({
+	readable = "Not available during Torture Victims story.",
+	constant = "NOT_AVAILABLE_DURING_TORTURE_VICTIMS_STORY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Not available during Torture Victims story.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在“酷刑受害者”剧情期间无法获得。",
+		-- TODO: tw = "",
+	},
+});
+
 BOUNTIFUL = createHeader({
 	readable = "Bountiful",
 	icon = 4622271,
@@ -198,7 +542,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 		n(ACHIEVEMENTS, timelineSelf({ timeline = { REMOVED_11_2_0 } }, {
 			ach(41709),	-- Journey's End (Season 2)
 			ach(41531, {	-- The Hataclysm
-				description = "After you've defeated the Underpin once (specifically on '?' difficulty; '??' won't unlock this achievement), Ask Brann to change his hat 10 times at his spot in Dornogal.",
+				description = AFTER_YOUVE_DEFEATED_THE_UNDERPIN_ONCE_SPECIFICALLY_ON_DESCRIPTION,
 				provider = { "n", 206017 },	-- Brann Bronzebeard
 				coord = { 47.6, 44.6, DORNOGAL },
 				timeline = { REMOVED_11_2_0_SEASONSTART },
@@ -1342,7 +1686,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 						i(235489),	-- Bullet Biter
 						i(235490),	-- Clawbacker Halberd
 						i(236003, {	-- Fate Weaver
-							description = "Fly to Fate Weaver's Spool in Azj-Kahet to perform the ritual, coords 64.2, 74.8",
+							description = FLY_TO_FATE_WEAVERS_SPOOL_IN_AZJ_KAHET_DESCRIPTION,
 							groups = {
 								i(219941),	-- Fateweaved Mallet
 								i(219382),	-- Fateweaved Needle
@@ -1367,7 +1711,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 						i(237997),	-- Ethereal Handchopper
 						i(238004),	-- Exile's Beacon
 						i(246086, {	-- Fate Weaver
-							description = "Fly to Fate Weaver's Spool in Azj-Kahet to perform the ritual, coords 64.2, 74.8",
+							description = FLY_TO_FATE_WEAVERS_SPOOL_IN_AZJ_KAHET_DESCRIPTION,
 							groups = {
 								i(219941),	-- Fateweaved Mallet
 								i(219382),	-- Fateweaved Needle
@@ -2031,7 +2375,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			},
 		}),
 		q(90779, {	-- Cracked Keystone
-			description = "Can be completed once per TWW Season.\n\nNOTE: This will allow over-capping crests if you are already capped, otherwise the rewarded crests will be considered part of the current cap.",
+			description = CAN_BE_COMPLETED_ONCE_PER_TWW_SEASON_NOTE_DESCRIPTION,
 			providers = {
 				-- #if AFTER 11.2.0
 				{ "i", 251543 },	-- Cracked Keystone (S3)
@@ -2357,12 +2701,12 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			},
 		}),
 		o(455759, {	-- Hulking Raptorial Claw
-			description = "Left behind by Zekvir when he is defeated in a delve.",
+			description = LEFT_BEHIND_BY_ZEKVIR_WHEN_HE_IS_DEFEATED_DESCRIPTION,
 			timeline = { REMOVED_11_1_0_SEASONSTART },
 			groups = {
 				i(218126),	-- Befouler's Syringe
 				i(219381, {	-- Fate Weaver
-					description = "Fly to Fate Weaver's Spool in Azj-Kahet to perform the ritual, coords 64.2, 74.8",
+					description = FLY_TO_FATE_WEAVERS_SPOOL_IN_AZJ_KAHET_DESCRIPTION,
 					groups = {
 						i(219941),	-- Fateweaved Mallet
 						i(219382),	-- Fateweaved Needle
@@ -2372,7 +2716,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			},
 		}),
 		o(507768, {	-- Jettisoned Pile of Goblin-Bucks
-			description = "Left behind by Underpin when he is defeated in a delve.",
+			description = LEFT_BEHIND_BY_UNDERPIN_WHEN_HE_IS_DEFEATED_DESCRIPTION,
 			timeline = { ADDED_11_1_0_SEASONSTART, REMOVED_11_2_0 },
 			cr = 236942,	-- The Underpin
 			groups = {
@@ -2381,7 +2725,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			},
 		}),
 		o(547532, {	-- Ky'veza's Etheric Cache
-			description = "Left behind by Ky'veza when she is defeated in a delve.",
+			description = LEFT_BEHIND_BY_KYVEZA_WHEN_SHE_IS_DEFEATED_DESCRIPTION,
 			timeline = { ADDED_11_2_0 },
 			cr = 244755,	-- Nexus-Princess Ky'veza
 			groups = {
@@ -2402,7 +2746,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 		}),
 		o(455914, {	-- Mislaid Curiosity
 			-- #if BEFORE 12.0.0
-			description = "Contains Chunk of Companion Experience tokens.",
+			description = [[~L.CONTAINS_CHUNK_OF_COMPANION_EXPERIENCE_TOKENS_DESCRIPTION]],
 			-- #endif
 			timeline = { REMOVED_11_1_0_SEASONSTART },
 			groups = {
@@ -2418,7 +2762,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 		}),
 		o(478443, {	-- Mislaid Curiosity
 			-- #if BEFORE 12.0.0
-			description = "Contains a 'Chunk of Companion Experience' token.\n\n|cFF40bf40Massively buffed in 11.1, they can now provide up to 18k Brann XP each, depending on the Delves' Level & which experience token you receive.|r",
+			description = CONTAINS_A_CHUNK_OF_COMPANION_EXPERIENCE_TOKEN_MASSIVELY_DESCRIPTION,
 			-- #endif
 			timeline = { ADDED_11_1_0 },
 			groups = {
@@ -3195,7 +3539,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 						cost = { { "c", UNDERCOIN, 2000 } },
 						-- Blizzard added the same note on the item.
 						-- #if BEFORE 11.1.0
-						description = "Contains 250 Resonance Crystals.",
+						description = CONTAINS_RESONANCE_CRYSTALS_DESCRIPTION,
 						-- #endif
 					}),
 					i(224172, {	-- Restored Coffer Key
@@ -3570,7 +3914,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			}),
 			n(TREASURES, {
 				o(455498, {	-- Sturdy Chest
-					description = "Use Waygate on the 1st Level.",
+					description = USE_WAYGATE_ON_THE_1ST_LEVEL_DESCRIPTION,
 					coords = {
 						{ 47.9, 24.6, 2455 },	-- Lower Chamber (Waygate)
 						{ 62.1, 38.2, 2454 },	-- Lower Chamber (Sturdy Chest)
@@ -3582,7 +3926,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 					questID = 83673,
 				}),
 				o(455535, {	-- Sturdy Chest
-					description = "Use |cFFFFFFFFPhase Cutter|r ability to penetrate the barrier.",
+					description = USE_PHASE_CUTTER_ABILITY_TO_PENETRATE_THE_BARRIER_DESCRIPTION,
 					coord = { 49.7, 92.6, 2455 },	-- Lower Chamber
 					questID = 92573,
 				}),
@@ -3817,7 +4161,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 					},
 				}),
 				o(455496, {	-- Sturdy Chest
-					description = "Jumping Mushroom close by",
+					description = JUMPING_MUSHROOM_CLOSE_BY_DESCRIPTION,
 					coord = { 53.5, 41.7, FUNGAL_FOLLY },
 					questID = 83690,
 				}),
@@ -4046,7 +4390,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 					questID = 83701,
 				}),
 				o(455515, {	-- Sturdy Chest
-					description = "On mushroom",
+					description = ON_MUSHROOM_DESCRIPTION,
 					coord = { 70.9, 44.4, NIGHTFALL_SANCTUM },
 					questID = 83670,
 				}),
@@ -4088,7 +4432,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 					questID = 86787,
 				}),
 				o(507226, {	-- Sturdy Chest
-					description = "Walk along the metal beam to access.",
+					description = WALK_ALONG_THE_METAL_BEAM_TO_ACCESS_DESCRIPTION,
 					coord = { 77.6, 39.5, 2422 },
 					questID = 86789,
 				}),
@@ -4345,10 +4689,10 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 				}),
 			}),
 			n(219713, {	-- Arathi Captive
-				description = "Attempting to save this captive will spawn an assassin and not count towards any progress",
+				description = ATTEMPTING_TO_SAVE_THIS_CAPTIVE_WILL_SPAWN_AN_DESCRIPTION,
 			}),
 			n(219718, {	-- Arathi Captive
-				description = "Save this captive",
+				description = SAVE_THIS_CAPTIVE_DESCRIPTION,
 			}),
 		},
 	}),
@@ -4407,7 +4751,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			}),
 			n(TREASURES, {
 				o(455487, {	-- Sturdy Chest
-					description = "Located on top of pillar, accessible after killing last boss.",
+					description = LOCATED_ON_TOP_OF_PILLAR_ACCESSIBLE_AFTER_KILLING_DESCRIPTION,
 					coord = { 46.0, 46.1, THE_SPIRAL_WEAVE },
 					questID = 83681,
 				}),
@@ -4416,12 +4760,12 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 					questID = 83649,
 				}),
 				o(455506, {	-- Sturdy Chest
-					description = "Located on beam over your head. Accessible during the From the Weaver with Love story.",
+					description = LOCATED_ON_BEAM_OVER_YOUR_HEAD_ACCESSIBLE_DURING_DESCRIPTION,
 					coord = { 36.3, 10.5, THE_SPIRAL_WEAVE },
 					questID = 83661,
 				}),
 				o(455507, {	-- Sturdy Chest
-					description = "Located on beam over your head, accessible after killing last boss",
+					description = LOCATED_ON_BEAM_OVER_YOUR_HEAD_ACCESSIBLE_AFTER_DESCRIPTION,
 					coord = { 42.5, 47.7, THE_SPIRAL_WEAVE },
 					questID = 83662,
 				}),
@@ -4479,7 +4823,7 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 			}),
 			n(TREASURES, {
 				o(455508, {	-- Sturdy Chest
-					description = "Not available during Torture Victims story.",	-- Completed in Runaway Evolution
+					description = NOT_AVAILABLE_DURING_TORTURE_VICTIMS_STORY_DESCRIPTION,	-- Completed in Runaway Evolution
 					coord = { 39.6, 69.3, THE_UNDERKEEP },
 					questID = 83663,
 				}),

@@ -2,6 +2,26 @@
 --      P L A Y E R   V S   P L A Y E R      --
 -----------------------------------------------
 
+-- Descriptions used by this file.
+local REQUIRED_FOR_THE_RETRIBUTION_PALADIN_HIDDEN_ARTIFACT_APPEA_2802E_DESCRIPTION = createLocalizationString({
+	readable = "Required for the Retribution Paladin Hidden Artifact Appearance. Looted from Player Cor...",
+	constant = "REQUIRED_FOR_THE_RETRIBUTION_PALADIN_HIDDEN_ARTIFACT_APPEA_2802E_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Required for the Retribution Paladin Hidden Artifact Appearance.\n\nLooted from Player Corpses in Alterac Valley.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "惩戒圣骑士隐藏神器外观所需。\n\n从奥特兰克山谷的玩家尸体上拾取。",
+		-- TODO: tw = "",
+	},
+});
+
 ExportDB.OnTooltipDB.ForAlteracValley = [[~function(t, tooltipInfo)
 	local reputation = t.reputation;
 	if reputation >= 0 and reputation < 42000 then
@@ -1330,7 +1350,7 @@ battleground(ALTERAC_VALLEY, {
 			i(17502),	-- Frostwolf Soldier's Medal
 			i(18229, {	-- Nat Pagle's Guide to Extreme Anglin'
 				-- #if AFTER LEGION
-				description = "Required for the Retribution Paladin Hidden Artifact Appearance.\n\nLooted from Player Corpses in Alterac Valley.",
+				description = REQUIRED_FOR_THE_RETRIBUTION_PALADIN_HIDDEN_ARTIFACT_APPEA_2802E_DESCRIPTION,
 				-- #endif
 			}),
 			i(17423),	-- Storm Crystal

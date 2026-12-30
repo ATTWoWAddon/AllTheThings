@@ -3,6 +3,27 @@
 ---------------------------------------------
 
 -- These are Quests which have no restriction on the Quest itself but requires some Profession-made Thing to start the Quest
+
+-- Descriptions used by this file.
+local CAN_BE_TURNED_IN_IN_BOOTY_BAY_FOR_DESCRIPTION = createLocalizationString({
+	readable = "Can be turned in in Booty Bay for a bag of gold!",
+	constant = "CAN_BE_TURNED_IN_IN_BOOTY_BAY_FOR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be turned in in Booty Bay for a bag of gold!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在藏宝海湾上交，换取一袋金币！",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Craftables, {
 	expansion(EXPANSION.MOP, applyclassicphase(MOP_PHASE_ONE, {
 		n(QUESTS, {
@@ -27,13 +48,13 @@ root(ROOTS.Craftables, {
 								timeline = { ADDED_5_3_0, REMOVED_7_0_3_LAUNCH },
 								-- Wouter NOTE: in MoP Classic, this started dropping in Phase 2 (Landfall) already
 								-- #if BEFORE 5.5.3
-								description = "This is not supposed to be in the game until Phase 4 and doesn't work yet, keep it in your bank until then.",
+								description = [[~L.THIS_IS_NOT_SUPPOSED_TO_BE_IN_THE_DESCRIPTION]],
 								-- #endif
 							})),
 							i(103670),	-- Lil' Bling (PET!)
 							i(90561, {	-- Eternium Rose
 								-- #if AFTER 6.2.0
-								description = "Can be turned in in Booty Bay for a bag of gold!",
+								description = CAN_BE_TURNED_IN_IN_BOOTY_BAY_FOR_DESCRIPTION,
 								-- #endif
 							}),
 						},

@@ -3,6 +3,63 @@
 -------------------------------------------------------------------
 -- Sources:
 -- 8.2.5: https://www.wowhead.com/news/new-black-market-auction-house-listings-in-8-2-5-revealed-tusks-of-mannoroth-295182
+
+-- Descriptions used by this file.
+local ONLY_AVAILABLE_ON_THE_BMAH_FOR_A_LIMITED_DESCRIPTION = createLocalizationString({
+	readable = "Only available on the BMAH for a limited time!",
+	constant = "ONLY_AVAILABLE_ON_THE_BMAH_FOR_A_LIMITED_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Only available on the BMAH for a limited time!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "仅在黑市拍卖行限时出售！",
+		-- TODO: tw = "",
+	},
+});
+local CAN_ALSO_BE_BOUGHT_FROM_THE_WRATH_OF_DESCRIPTION = createLocalizationString({
+	readable = "Can also be bought from the Wrath of the Lich King Argent Tournament Vendor. Blizzard m...",
+	constant = "CAN_ALSO_BE_BOUGHT_FROM_THE_WRATH_OF_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can also be bought from the Wrath of the Lich King Argent Tournament Vendor.\n\nBlizzard made 3 different Items which all learn the same pet.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "也可以从《巫妖王之怒》银色比武场的商人处购买。\n\n暴雪制作了 3 件不同的物品，它们都能让你学会同一只宠物。",
+		-- TODO: tw = "",
+	},
+});
+local CONTAINS_DARKMOON_FAIRE_TICKETS_DESCRIPTION = createLocalizationString({
+	readable = "Contains 250-500 Darkmoon Faire Tickets",
+	constant = "CONTAINS_DARKMOON_FAIRE_TICKETS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Contains 250-500 Darkmoon Faire Tickets",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "包含 250-500 张暗月马戏团奖券",
+		-- TODO: tw = "",
+	},
+});
+
 local BLACK_MARKET_AUCTION_HOUSE = createHeader({
 	readable = "Black Market Auction House",
 	icon = [[~_.asset("Category_Blackmarket")]],
@@ -114,7 +171,7 @@ root(ROOTS.BlackMarket, bubbleDown({u = BLACK_MARKET }, timelineSelf({timeline =
 	}),
 	n(ARMOR, bubbleDown({
 		-- #if BEFORE 6.0.2
-		description = "Only available on the BMAH for a limited time!",
+		description = ONLY_AVAILABLE_ON_THE_BMAH_FOR_A_LIMITED_DESCRIPTION,
 		IgnoreWarnings = true,
 		-- #endif
 		timeline = { ADDED_5_0_4, REMOVED_6_0_2 },
@@ -206,7 +263,7 @@ root(ROOTS.BlackMarket, bubbleDown({u = BLACK_MARKET }, timelineSelf({timeline =
 		i(8490),	-- Siamese Cat (PET!)
 		i(97960, { timeline = { ADDED_6_0_2 } }),	-- Viscous Horror (PET!)
 		i(69992, {	-- Shimmering Wyrmling (PET!)
-			description = "Can also be bought from the Wrath of the Lich King Argent Tournament Vendor.\n\nBlizzard made 3 different Items which all learn the same pet.",
+			description = CAN_ALSO_BE_BOUGHT_FROM_THE_WRATH_OF_DESCRIPTION,
 		}),
 		i(8499),	-- Crimson Whelping (PET!)
 		i(38050),	-- Ethereal Soul-Trader (PET!)
@@ -303,7 +360,7 @@ root(ROOTS.BlackMarket, bubbleDown({u = BLACK_MARKET }, timelineSelf({timeline =
 		a(i(50379)),	-- Battered Hilt (A)
 		h(i(50380)),	-- Battered Hilt (H)
 		i(110678, {	-- Darkmoon Ticket Fanny Pack
-			description = "Contains 250-500 Darkmoon Faire Tickets",
+			description = CONTAINS_DARKMOON_FAIRE_TICKETS_DESCRIPTION,
 			timeline = { ADDED_6_0_2 },
 			groups = { currency(515) },	-- Darkmoon Prize Ticket [Cataclysm Version]
 		}),

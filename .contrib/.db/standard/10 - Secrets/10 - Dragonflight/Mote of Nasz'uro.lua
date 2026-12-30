@@ -2,9 +2,29 @@
 --     S E C R E T S     M O D U L E     --
 -------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_NEED_TO_COLLECT_ALL_MOTES_TO_RECEIVE_DESCRIPTION = createLocalizationString({
+	readable = "You need to collect all 15 motes to receive this pet. Requires Quest Tracking to see th...",
+	constant = "YOU_NEED_TO_COLLECT_ALL_MOTES_TO_RECEIVE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You need to collect all 15 motes to receive this pet. Requires Quest Tracking to see the motes' Location.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你需要集齐所有 15 个微粒才能获得这只宠物。需要开启任务追踪才能看到微粒的位置。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.Secrets, expansion(EXPANSION.DF, {
 	header(HEADERS.Item, 206040, {	-- Mote of Nasz'uro
-		description = "You need to collect all 15 motes to receive this pet. Requires Quest Tracking to see the motes' Location.",
+		description = YOU_NEED_TO_COLLECT_ALL_MOTES_TO_RECEIVE_DESCRIPTION,
 		displayID = 112636,
 		timeline = { ADDED_10_1_0 },
 		groups = {

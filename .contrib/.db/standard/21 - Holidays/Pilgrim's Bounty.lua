@@ -2,6 +2,80 @@
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
+-- Descriptions used by this file.
+local THE_DAILY_QUESTS_REQUIRES_THE_FOLLOWING_REAGENTS_AUTUMNAL_DESCRIPTION = createLocalizationString({
+	readable = "The daily quests requires the following reagents: Autumnal Herbs - 60 (12 stacks) Honey...",
+	constant = "THE_DAILY_QUESTS_REQUIRES_THE_FOLLOWING_REAGENTS_AUTUMNAL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The daily quests requires the following reagents:\nAutumnal Herbs - 60 (12 stacks) \nHoney - 100 (20 stacks)\nWild Turkey - 20\nPumpkin - 20 (4 stacks)\nPotato - 20 (4 stacks)\nCranberry - 20 (4 stacks)\nMild Spices - 20 (4 stacks)\nSimple Flour - 20 (4 stacks)\n\nThe most effective route is to start at Stormwind/Undercity and farm the Wild Turkeys from Elwynn/Tirisfal, then get every reagent from vendor. Then move on to the two other cities for their dailies. Order does not matter, but remember to buy Cranberries and Potatoes from the respective vendors! Then return to Stormwind/Undercity for the rest.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "日常任务需要以下材料：\n秋日草药 - 60（12组） \n蜂蜜 - 100（20组）\n野生火鸡 - 20\n南瓜 - 20（4组）\n土豆 - 20（4组）\n蔓越莓 - 20（4组）\n温和香料 - 20（4组）\n普通面粉 - 20（4组）\n\n最有效的路线是从暴风城/幽暗城开始，在艾尔文森林/提瑞斯法林地刷野生火鸡，然后从商人处购齐所有材料。接着前往另外两座城市完成它们的日常任务。顺序并不重要，但请记得从各自的商人那里购买蔓越莓和土豆！之后返回暴风城/幽暗城完成其余部分。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FOLLOWING_ARE_REWARDS_FROM_COMPLETING_THE_DAILIES_DESCRIPTION = createLocalizationString({
+	readable = "The following are rewards from completing the dailies. Turn on 'Show incomplete Things'...",
+	constant = "THE_FOLLOWING_ARE_REWARDS_FROM_COMPLETING_THE_DAILIES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The following are rewards from completing the dailies. Turn on 'Show incomplete Things' to show them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以下是完成日常任务后获得的奖励。开启'显示未完成的条目'即可显示它们。",
+		-- TODO: tw = "",
+	},
+});
+local THE_FOLLOWING_ARE_REWARDS_FROM_COMPLETING_THE_DAILIES_29B60_DESCRIPTION = createLocalizationString({
+	readable = "The following are rewards from completing the dailies. Turn on 'Show All Trackable Thin...",
+	constant = "THE_FOLLOWING_ARE_REWARDS_FROM_COMPLETING_THE_DAILIES_29B60_DESCRIPTION",
+	export = true,
+	text = {
+		en = "The following are rewards from completing the dailies. Turn on 'Show All Trackable Things' to show them.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "以下是完成日常任务后获得的奖励。开启'显示所有可追踪的条目'即可显示它们。",
+		-- TODO: tw = "",
+	},
+});
+local GAIN_THE_BUFF_THE_SPIRIT_OF_SHARING_BY_DESCRIPTION = createLocalizationString({
+	readable = "Gain the buff 'The Spirit of Sharing' by eating 5 stacks of each type of Pilgrim's Boun...",
+	constant = "GAIN_THE_BUFF_THE_SPIRIT_OF_SHARING_BY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Gain the buff 'The Spirit of Sharing' by eating 5 stacks of each type of Pilgrim's Bounty food at the tables, then continue eating various foods.\nThe item will be auto-looted randomly when leaving a chair.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在餐桌上吃下每种感恩节食物各5组，即可获得'分享之魂'增益，然后继续吃各种食物。\n离开椅子时，有一定几率自动拾取该物品。",
+		-- TODO: tw = "",
+	},
+});
+
 local PILGRIMS_BOUNTY_HEADER = createHeader({
 	readable = "Pilgrim's Bounty",
 	constant = "PILGRIMS_BOUNTY_HEADER",
@@ -232,7 +306,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.PILGRIMS_BOUNTY, n(PILGRIMS_BOUNTY_HEADER
 		}),
 		-- #endif
 		n(QUESTS, {
-			description = "The daily quests requires the following reagents:\nAutumnal Herbs - 60 (12 stacks) \nHoney - 100 (20 stacks)\nWild Turkey - 20\nPumpkin - 20 (4 stacks)\nPotato - 20 (4 stacks)\nCranberry - 20 (4 stacks)\nMild Spices - 20 (4 stacks)\nSimple Flour - 20 (4 stacks)\n\nThe most effective route is to start at Stormwind/Undercity and farm the Wild Turkeys from Elwynn/Tirisfal, then get every reagent from vendor. Then move on to the two other cities for their dailies. Order does not matter, but remember to buy Cranberries and Potatoes from the respective vendors! Then return to Stormwind/Undercity for the rest.",
+			description = THE_DAILY_QUESTS_REQUIRES_THE_FOLLOWING_REAGENTS_AUTUMNAL_DESCRIPTION,
 			groups = {
 				q(14033, {	-- Candied Sweet Potatoes (Alliance)
 					sourceQuest = 14030,	-- They're Ravenous In Darnassus (Alliance)
@@ -655,11 +729,10 @@ root(ROOTS.Holidays, applyevent(EVENTS.PILGRIMS_BOUNTY, n(PILGRIMS_BOUNTY_HEADER
 			},
 		}),
 		n(REWARDS, {
-			description =
 				-- #if ANYCLASSIC
-				"The following are rewards from completing the dailies. Turn on 'Show incomplete Things' to show them.",
+				description = THE_FOLLOWING_ARE_REWARDS_FROM_COMPLETING_THE_DAILIES_DESCRIPTION,
 				-- #else
-				"The following are rewards from completing the dailies. Turn on 'Show All Trackable Things' to show them.",
+				description = THE_FOLLOWING_ARE_REWARDS_FROM_COMPLETING_THE_DAILIES_29B60_DESCRIPTION,
 				-- #endif
 			sourceQuests = {
 				14048,	-- Can't Get Enough Turkey (Alliance)
@@ -714,7 +787,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.PILGRIMS_BOUNTY, n(PILGRIMS_BOUNTY_HEADER
 		}),
 		n(VENDORS, {
 			n(COMMON_VENDOR_ITEMS, {
-				description = "These items can be found on any of the holiday vendors.",
+				description = [[~L.THESE_ITEMS_CAN_BE_FOUND_ON_ANY_OF_DESCRIPTION]],
 				maps = ALL_PILGIM_MAPS,
 				crs = {
 					-- Alliance Vendors
@@ -826,7 +899,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.PILGRIMS_BOUNTY, n(PILGRIMS_BOUNTY_HEADER
 		}),
 		n(ZONE_DROPS, {
 			i(189705, {	-- Turkey Soul
-				description = "Gain the buff 'The Spirit of Sharing' by eating 5 stacks of each type of Pilgrim's Bounty food at the tables, then continue eating various foods.\nThe item will be auto-looted randomly when leaving a chair.",
+				description = GAIN_THE_BUFF_THE_SPIRIT_OF_SHARING_BY_DESCRIPTION,
 				timeline = { ADDED_9_1_5 },
 				customCollect = { "SL_COV_NFA" },	-- Night Fae Covenant
 				maps = ALL_PILGIM_MAPS,

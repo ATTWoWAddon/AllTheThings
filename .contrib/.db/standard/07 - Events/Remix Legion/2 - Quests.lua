@@ -2,6 +2,206 @@
 --     W O R L D   E V E N T S   M O D U L E       --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local YOU_CAN_GET_ONE_ARTIFACT_WEAPON_OF_YOUR_DESCRIPTION = createLocalizationString({
+	readable = "You can get one Artifact Weapon of your choice (based on your specialization). Others c...",
+	constant = "YOU_CAN_GET_ONE_ARTIFACT_WEAPON_OF_YOUR_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can get one Artifact Weapon of your choice (based on your specialization). Others can be obtained through Order Hall Campaign.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你可以获得一把自选的神器武器（基于你的专精）。其他神器武器可通过职业大厅战役获得。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_POPS_UP_INTO_YOUR_LOG_WHEN_YOU_DESCRIPTION = createLocalizationString({
+	readable = "Quest pops-up into your log when you visit Bazaar after completing 'Time Flies'.",
+	constant = "QUEST_POPS_UP_INTO_YOUR_LOG_WHEN_YOU_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest pops-up into your log when you visit Bazaar after completing 'Time Flies'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成任务“时光飞逝”后，当你拜访集市时，此任务会弹出并加入任务日志。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_POPS_UP_WHEN_YOU_HIT_LEVEL_DESCRIPTION = createLocalizationString({
+	readable = "Quest pops-up when you hit Level 25.",
+	constant = "QUEST_POPS_UP_WHEN_YOU_HIT_LEVEL_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest pops-up when you hit Level 25.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "达到 25 级时任务会弹出。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_BECOMES_AVAILABLE_AFTER_YOU_ENABLE_HEROIC_WORLD_DESCRIPTION = createLocalizationString({
+	readable = "Quest becomes available after you enable 'Heroic World Tier'.",
+	constant = "QUEST_BECOMES_AVAILABLE_AFTER_YOU_ENABLE_HEROIC_WORLD_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest becomes available after you enable 'Heroic World Tier'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "启用“英雄世界层级”后此任务变为可用。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_POPS_UP_WHEN_YOU_FLY_THROUGH_FIRST_DESCRIPTION = createLocalizationString({
+	readable = "Quest pops-up when you fly through first 'Mote of Bronze'.",
+	constant = "QUEST_POPS_UP_WHEN_YOU_FLY_THROUGH_FIRST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest pops-up when you fly through first 'Mote of Bronze'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你飞过第一个“青铜微粒”时，任务会弹出。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_POPS_UP_WHEN_YOU_OBTAIN_AND_EQUIP_DESCRIPTION = createLocalizationString({
+	readable = "Quest pops-up when you obtain and equip your first jewelry (Trinket, Ring, Necklace).",
+	constant = "QUEST_POPS_UP_WHEN_YOU_OBTAIN_AND_EQUIP_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest pops-up when you obtain and equip your first jewelry (Trinket, Ring, Necklace).",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "当你获得并装备第一件首饰（饰品、戒指、项链）时，任务会弹出。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_INFINITE_RESEARCH_DESCRIPTION = createLocalizationString({
+	readable = "Quest becomes available after you complete 5 'Infinite Research' quests.",
+	constant = "QUEST_BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_INFINITE_RESEARCH_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest becomes available after you complete 5 'Infinite Research' quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成 5 个“永恒研究”任务后，此任务变为可用。",
+		-- TODO: tw = "",
+	},
+});
+local GRANTS_A_RANDOM_PIECE_OF_JEWELRY_DESCRIPTION = createLocalizationString({
+	readable = "Grants a random piece of jewelry.",
+	constant = "GRANTS_A_RANDOM_PIECE_OF_JEWELRY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Grants a random piece of jewelry.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "奖励一件随机首饰。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_INFINITE_RESEAR_C2B99_DESCRIPTION = createLocalizationString({
+	readable = "Quest becomes available after you complete 20 'Infinite Research' quests.",
+	constant = "QUEST_BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_INFINITE_RESEAR_C2B99_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest becomes available after you complete 20 'Infinite Research' quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成 20 个“永恒研究”任务后，此任务变为可用。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_INFINITE_RESEAR_A8CD7_DESCRIPTION = createLocalizationString({
+	readable = "Quest becomes available after you complete 50 'Infinite Research' quests.",
+	constant = "QUEST_BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_INFINITE_RESEAR_A8CD7_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest becomes available after you complete 50 'Infinite Research' quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成 50 个“永恒研究”任务后，此任务变为可用。",
+		-- TODO: tw = "",
+	},
+});
+local QUEST_BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_INFINITE_RESEAR_A62A1_DESCRIPTION = createLocalizationString({
+	readable = "Quest becomes available after you complete 150 'Infinite Research' quests.",
+	constant = "QUEST_BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_INFINITE_RESEAR_A62A1_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Quest becomes available after you complete 150 'Infinite Research' quests.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成 150 个“永恒研究”任务后，此任务变为可用。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 	header(HEADERS.Quest, 89476, {	-- Infinite Research
 		n(QUESTS, sharedData({
@@ -236,7 +436,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			coord = { 42.8, 27.8, LEGION_DALARAN },
 		}),
 		q(90659, {	-- Something Borrowed
-			description = "You can get one Artifact Weapon of your choice (based on your specialization). Others can be obtained through Order Hall Campaign.",
+			description = YOU_CAN_GET_ONE_ARTIFACT_WEAPON_OF_YOUR_DESCRIPTION,
 			sourceQuest = 89409,	-- Infinite Bronze
 			qg = 241744,	-- Momentus
 			coord = { 42.8, 27.8, LEGION_DALARAN },
@@ -447,7 +647,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			coord = { 65.3, 37.2, THE_JADE_FOREST },
 		}),
 		q(91437, {	-- Call for Participants
-			description = "Quest pops-up into your log when you visit Bazaar after completing 'Time Flies'.",
+			description = QUEST_POPS_UP_INTO_YOUR_LOG_WHEN_YOU_DESCRIPTION,
 			sourceQuest = 90755,	-- Time Flies
 			repeatable = true,
 		}),
@@ -461,30 +661,30 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			coord = { 45.7, 68.5, BROKEN_ISLES },
 		}),
 		q(92430, {	-- Embracing the Infinite Chaos
-			description = "Quest pops-up when you hit Level 25.",
+			description = QUEST_POPS_UP_WHEN_YOU_HIT_LEVEL_DESCRIPTION,
 			lockCriteria = { 1, "questID", 91061 },	-- Infinite Chaos
 			isBreadcrumb = true,
 			lvl = 25,
 		}),
 		q(91061, {	-- Infinite Chaos
-			description = "Quest becomes available after you enable 'Heroic World Tier'.",
+			description = QUEST_BECOMES_AVAILABLE_AFTER_YOU_ENABLE_HEROIC_WORLD_DESCRIPTION,
 			qg = 241748,	-- Eternus
 			coord = { 45.7, 68.5, BROKEN_ISLES },
 			groups = { i(246808) },	-- Experiment Instructions (PQI!)
 		}),
 		q(90892, {	-- Clearing the Skies: A Fel of a Time
-			description = "Quest pops-up when you fly through first 'Mote of Bronze'.",
+			description = QUEST_POPS_UP_WHEN_YOU_FLY_THROUGH_FIRST_DESCRIPTION,
 		}),
 		q(92563, {	-- Awoken by Accessory
-			description = "Quest pops-up when you obtain and equip your first jewelry (Trinket, Ring, Necklace).",
+			description = QUEST_POPS_UP_WHEN_YOU_OBTAIN_AND_EQUIP_DESCRIPTION,
 		}),
 		q(91613, {	-- Infinite Research Promotion: Timely Assistant
-			description = "Quest becomes available after you complete 5 'Infinite Research' quests.",
+			description = QUEST_BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_INFINITE_RESEARCH_DESCRIPTION,
 			qg = 241748,	-- Eternus
 			coord = { 45.7, 68.5, BROKEN_ISLES },
 		}),
 		q(92855, {	-- Make Haste, Not Waste
-			description = "Grants a random piece of jewelry.",
+			description = GRANTS_A_RANDOM_PIECE_OF_JEWELRY_DESCRIPTION,
 			qg = 241189,	-- Lidamorrutu
 			coord = { 45.9, 68.0, BROKEN_ISLES },
 			isDaily = true,
@@ -495,7 +695,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			lvl = 20,
 		}),
 		q(91844, {	-- Infinite Research Promotion: Honorary Chronographer
-			description = "Quest becomes available after you complete 20 'Infinite Research' quests.",
+			description = QUEST_BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_INFINITE_RESEAR_C2B99_DESCRIPTION,
 			qg = 241748,	-- Eternus
 			coord = { 45.7, 68.5, BROKEN_ISLES },
 			lvl = 25,
@@ -551,7 +751,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			lvl = 80,
 		}),
 		q(91845, {	-- Infinite Research Promotion: Senior Executive Chronographer
-			description = "Quest becomes available after you complete 50 'Infinite Research' quests.",
+			description = QUEST_BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_INFINITE_RESEAR_A8CD7_DESCRIPTION,
 			qg = 241748,	-- Eternus
 			coord = { 45.7, 68.5, BROKEN_ISLES },
 			lvl = 80,
@@ -562,7 +762,7 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_LEGION, n(REMIX_LEGION, {
 			lvl = 80,
 		}),
 		q(91846, {	-- Infinite Research Promotion: Principal Chronoquery Investigator
-			description = "Quest becomes available after you complete 150 'Infinite Research' quests.",
+			description = QUEST_BECOMES_AVAILABLE_AFTER_YOU_COMPLETE_INFINITE_RESEAR_A62A1_DESCRIPTION,
 			qg = 241748,	-- Eternus
 			coord = { 45.7, 68.5, BROKEN_ISLES },
 			lvl = 80,

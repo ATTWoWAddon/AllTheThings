@@ -1,6 +1,99 @@
 -------------------------------------------
 --    C H A R A C T E R   M O D U L E    --
 -------------------------------------------
+
+-- Descriptions used by this file.
+local SPEAK_WITH_TASHA_AFTER_YOU_FINISH_THE_LAST_DESCRIPTION = createLocalizationString({
+	readable = "Speak with Tasha after you finish the last fight and join the COUNCIL OF CHAOS to get t...",
+	constant = "SPEAK_WITH_TASHA_AFTER_YOU_FINISH_THE_LAST_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Speak with Tasha after you finish the last fight and join the COUNCIL OF CHAOS to get title.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "完成最后一场战斗并加入混沌议会后，与塔莎交谈即可获得头衔。",
+		-- TODO: tw = "",
+	},
+});
+local TO_SUMMON_POSTMASTER_MALOWN_FIND_A_DISCARDED_LETTER_DESCRIPTION = createLocalizationString({
+	readable = "To summon Postmaster Malown, find a Discarded Letter on the ground at one of the coordi...",
+	constant = "TO_SUMMON_POSTMASTER_MALOWN_FIND_A_DISCARDED_LETTER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "To summon Postmaster Malown, find a Discarded Letter on the ground at one of the coordinates provided and put it in the mailbox at |cFFFfffff57.8, 13.6|r.\n",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "要召唤邮差马龙，请在给出的坐标之一的地面上找到一封被丢弃的信件，并将其放入|cFFFfffff57.8, 13.6|r的邮箱中。",
+		-- TODO: tw = "",
+	},
+});
+local REWARDED_FROM_WINNING_PVP_PET_BATTLES_DESCRIPTION = createLocalizationString({
+	readable = "Rewarded from winning PvP Pet Battles",
+	constant = "REWARDED_FROM_WINNING_PVP_PET_BATTLES_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Rewarded from winning PvP Pet Battles",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "赢得玩家对战宠物对战后获得奖励",
+		-- TODO: tw = "",
+	},
+});
+local THIS_ITEM_SERVES_AS_A_PLACEHOLDER_FOR_A_DESCRIPTION = createLocalizationString({
+	readable = "This item serves as a placeholder for a Caged Pet. It appears in chat tooltips when cag...",
+	constant = "THIS_ITEM_SERVES_AS_A_PLACEHOLDER_FOR_A_DESCRIPTION",
+	export = true,
+	text = {
+		en = "|cffff0000This item serves as a placeholder for a Caged Pet.\nIt appears in chat tooltips when caging a pet, or as a tooltip when viewing pets in the guild bank.|r",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "|cffff0000此物品是笼装宠物的占位符。\n当你将宠物装入笼中时，它会出现在聊天提示信息中；或者在查看公会银行中的宠物时作为提示信息显示。|r",
+		-- TODO: tw = "",
+	},
+});
+local YOU_CAN_ALSO_BUY_BANDAGES_FOR_POLISHED_PET_DESCRIPTION = createLocalizationString({
+	readable = "You can also buy 25 Bandages for 5 Polished Pet Charms from most Battle Pet Vendors.",
+	constant = "YOU_CAN_ALSO_BUY_BANDAGES_FOR_POLISHED_PET_DESCRIPTION",
+	export = true,
+	text = {
+		en = "You can also buy 25 Bandages for 5 Polished Pet Charms from most Battle Pet Vendors.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "你还可以从大多数宠物对战商人处用5枚抛光的宠物符咒购买25卷绷带。",
+		-- TODO: tw = "",
+	},
+});
+
 local PET_BATTLE_DUNGEONS = createHeader({
 	readable = "Pet Battle Dungeons",
 	icon = [[~_.asset("Pet_Dungeon")]],
@@ -400,7 +493,7 @@ root(ROOTS.Character, petbattle(n(PET_BATTLES, {
 				}),
 				n(160210, {	-- Tasha Riley
 					coord = { 41.1, 49.1, 1578 },
-					description = "Speak with Tasha after you finish the last fight and join the COUNCIL OF CHAOS to get title.",
+					description = SPEAK_WITH_TASHA_AFTER_YOU_FINISH_THE_LAST_DESCRIPTION,
 					groups = {
 						title(415),	-- <Name>, Minion of Mayhem
 					},
@@ -554,7 +647,7 @@ root(ROOTS.Character, petbattle(n(PET_BATTLES, {
 					i(169670),	-- Minimancer (PET!)
 				}),
 				ach(13766, {	-- Malowned
-					description = "To summon Postmaster Malown, find a Discarded Letter on the ground at one of the coordinates provided and put it in the mailbox at |cFFFfffff57.8, 13.6|r.\n",
+					description = TO_SUMMON_POSTMASTER_MALOWN_FIND_A_DISCARDED_LETTER_DESCRIPTION,
 					coords = {
 						{ 40.2, 10.4, 1505 },
 						{ 48.6, 24.9, 1505 },
@@ -690,12 +783,12 @@ root(ROOTS.Character, petbattle(n(PET_BATTLES, {
 		timeline = { ADDED_5_0_4 },
 		groups = {
 			pvp(i(165944, {	-- A Shady Message [A] (CI!)
-				description = "Rewarded from winning PvP Pet Battles",
+				description = REWARDED_FROM_WINNING_PVP_PET_BATTLES_DESCRIPTION,
 				races = ALLIANCE_ONLY,
 				timeline = { ADDED_8_1_0 },
 			})),
 			pvp(i(166242, {	-- A Shady Message [H] (CI!)
-				description = "Rewarded from winning PvP Pet Battles",
+				description = REWARDED_FROM_WINNING_PVP_PET_BATTLES_DESCRIPTION,
 				races = HORDE_ONLY,
 				timeline = { ADDED_8_1_0 },
 			})),
@@ -724,7 +817,7 @@ root(ROOTS.Character, petbattle(n(PET_BATTLES, {
 			-- This itemID is for the bugged Caged Pet tooltip.
 			-- Keep it here to prevent NYI false reports whenever someone hovers over the tooltip.
 			i(82800, {	-- Pet Cage (PET!) [NYI]
-				description = "|cffff0000This item serves as a placeholder for a Caged Pet.\nIt appears in chat tooltips when caging a pet, or as a tooltip when viewing pets in the guild bank.|r",
+				description = THIS_ITEM_SERVES_AS_A_PLACEHOLDER_FOR_A_DESCRIPTION,
 				collectible = false,
 			}),
 		},
@@ -964,7 +1057,7 @@ root(ROOTS.Character, n(PET_BATTLES, {
 			groups = {
 				i(86143, {	-- Battle Pet Bandage
 					cost = { { "i", POLISHED_PET_CHARM, 5 } },
-					description = "You can also buy 25 Bandages for 5 Polished Pet Charms from most Battle Pet Vendors.",
+					description = YOU_CAN_ALSO_BUY_BANDAGES_FOR_POLISHED_PET_DESCRIPTION,
 				}),
 				i(116429, {	-- Flawless Battle-Training Stone
 					cost = { { "i", POLISHED_PET_CHARM, 3 } },
@@ -1007,7 +1100,7 @@ root(ROOTS.Character, n(PET_BATTLES, {
 			groups = {
 				i(86143, {	-- Battle Pet Bandage
 					cost = { { "i", POLISHED_PET_CHARM, 5 } },
-					description = "You can also buy 25 Bandages for 5 Polished Pet Charms from most Battle Pet Vendors.",
+					description = YOU_CAN_ALSO_BUY_BANDAGES_FOR_POLISHED_PET_DESCRIPTION,
 				}),
 				i(116429, {	-- Flawless Battle-Training Stone
 					cost = { { "i", POLISHED_PET_CHARM, 3 } },

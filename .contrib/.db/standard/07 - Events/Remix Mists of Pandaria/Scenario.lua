@@ -2,6 +2,44 @@
 --     W O R L D   E V E N T S   M O D U L E       --
 -----------------------------------------------------
 
+-- Descriptions used by this file.
+local BUYABLE_FROM_THE_TOY_VENDOR_AT_ANY_INFINITE_DESCRIPTION = createLocalizationString({
+	readable = "Buyable from the Toy Vendor at any Infinite Bazar Location or granted to Alliance playe...",
+	constant = "BUYABLE_FROM_THE_TOY_VENDOR_AT_ANY_INFINITE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Buyable from the Toy Vendor at any Infinite Bazar Location or granted to Alliance players on completion of the Theramore's Fall scenario at |cffFF0000exactly level 35|R. You can unequip your cloak if your experience bonus is too great.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在任意永恒集市地点的玩具商人处购买，或在 |cffFF0000恰好 35 级|R 时完成“塞拉摩的沦陷”场景战役后授予联盟玩家。如果你的经验加成太高，可以卸下披风。",
+		-- TODO: tw = "",
+	},
+});
+local BUYABLE_FROM_THE_TOY_VENDOR_AT_ANY_INFINITE_3F954_DESCRIPTION = createLocalizationString({
+	readable = "Buyable from the Toy Vendor at any Infinite Bazar Location or granted to Horde players...",
+	constant = "BUYABLE_FROM_THE_TOY_VENDOR_AT_ANY_INFINITE_3F954_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Buyable from the Toy Vendor at any Infinite Bazar Location or granted to Horde players on completion of the Theramore's Fall scenario at |cffFF0000exactly level 35|R. You can unequip your cloak if your experience bonus is too great.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可在任意永恒集市地点的玩具商人处购买，或在 |cffFF0000恰好 35 级|R 时完成“塞拉摩的沦陷”场景战役后授予部落玩家。如果你的经验加成太高，可以卸下披风。",
+		-- TODO: tw = "",
+	},
+});
+
 local MAPS = {
 	447,
 	487,
@@ -268,11 +306,11 @@ root(ROOTS.WorldEvents, applyevent(EVENTS.REMIX_MOP, n(REMIX_MOP, {
 			}),
 			i(89196, {	-- Theramore Tabard
 				races = ALLIANCE_ONLY,
-				description = "Buyable from the Toy Vendor at any Infinite Bazar Location or granted to Alliance players on completion of the Theramore's Fall scenario at |cffFF0000exactly level 35|R. You can unequip your cloak if your experience bonus is too great."	-- Fixed on 3-June-2024
+				description = BUYABLE_FROM_THE_TOY_VENDOR_AT_ANY_INFINITE_DESCRIPTION	-- Fixed on 3-June-2024
 			}),
 			i(89205, {	-- Mini Mana Bomb Toy (TOY!)
 				races = HORDE_ONLY,
-				description = "Buyable from the Toy Vendor at any Infinite Bazar Location or granted to Horde players on completion of the Theramore's Fall scenario at |cffFF0000exactly level 35|R. You can unequip your cloak if your experience bonus is too great."	-- Fixed on 3-June-2024
+				description = BUYABLE_FROM_THE_TOY_VENDOR_AT_ANY_INFINITE_3F954_DESCRIPTION	-- Fixed on 3-June-2024
 			}),
 		}),
 		m(450, {	-- Unga Ingoo
