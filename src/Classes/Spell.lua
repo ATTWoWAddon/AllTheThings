@@ -442,17 +442,69 @@ do
 	app.AddEventHandler("OnRefreshCollections", function()
 		app.SetBatchCached(CACHE, GetRecipesKnownByTeachSpell(), 1)
 	end);
-	-- Learning a teaching spell (e.g. taming a beast with a new ability rank) doesn't fire NEW_RECIPE_LEARNED for the recipe
-	app.AddEventHandler("OnLoad", function()
-		IsLoaded = true
-		-- nothing to watch for in a flavour without such recipes
-		if not next(GetTeachSpellsByRecipe()) then return end
-		app.AddEventRegistration("SPELLS_CHANGED", function()
-			for id in pairs(GetRecipesKnownByTeachSpell()) do
-				if not app.IsCached(CACHE, id) then
-					app.SetThingCollected("spellID", id, false, true)
+	-- The game only reports the spells of a demon while it is summoned, so a Warlock's Grimoires can't all be found by a
+	-- refresh. Returns the Warlock recipes taught by an item: { { id, rank }, ... }, empty for other classes and flavours
+	-- without ranked spells.
+	local function GetGrimoireRecipes()
+		local recipes = {}
+		if app.ClassIndex ~= 9 or not (app.IsClassic or app.IsForever) then return recipes end
+		local function Add(id, group)
+			local classes = group.c
+			if group.itemID and classes and #classes == 1 and classes[1] == 9 then
+				recipes[#recipes + 1] = { id = id, rank = group.rank }
+				return true
+			end
+		end
+		local ids = app.GetCachedFieldIDList(KEY)
+		for index=1,#ids do
+			local id = ids[index]
+			local groups, lone = app.GetRawFieldThings(KEY, id)
+			if groups then
+				for i=1,#groups do
+					if Add(id, groups[i]) then break end
+				end
+			elseif lone then
+				Add(id, lone)
+			end
+		end
+		return recipes
+	end
+	-- Collects a spell which was just found to be known, unless the character already has it
+	local function CollectSpell(id)
+		if not app.IsCached(CACHE, id) then
+			app.SetThingCollected("spellID", id, false, true)
+		end
+	end
+	-- Collects the Grimoires whose spell the summoned demon knows, along with their lower ranks
+	local function CollectKnownGrimoires(grimoires)
+		for i=1,#grimoires do
+			local grimoire = grimoires[i]
+			if not app.IsCached(CACHE, grimoire.id) and IsSpellKnownHelper(grimoire.id) then
+				CollectSpell(grimoire.id)
+				local rank, name = grimoire.rank, GetSpellName(grimoire.id)
+				if rank and name then
+					for j=1,#grimoires do
+						local other = grimoires[j]
+						if other.rank and other.rank < rank and GetSpellName(other.id) == name then
+							CollectSpell(other.id)
+						end
+					end
 				end
 			end
+		end
+	end
+	-- Learning a teaching spell (e.g. taming a beast with a new ability rank) doesn't fire NEW_RECIPE_LEARNED for the recipe,
+	-- and neither does a Grimoire. SPELLS_CHANGED also fires when a pet is summoned.
+	app.AddEventHandler("OnLoad", function()
+		IsLoaded = true
+		local hasTeachSpells, grimoires = next(GetTeachSpellsByRecipe()), GetGrimoireRecipes()
+		-- nothing to watch for in a flavour without such recipes
+		if not hasTeachSpells and #grimoires == 0 then return end
+		app.AddEventRegistration("SPELLS_CHANGED", function()
+			for id in pairs(GetRecipesKnownByTeachSpell()) do
+				CollectSpell(id)
+			end
+			CollectKnownGrimoires(grimoires)
 		end);
 	end);
 	-- saved vars handled by Spell
