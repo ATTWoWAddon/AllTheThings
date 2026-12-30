@@ -368,6 +368,12 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						sourceQuests = { 66440 },	-- Closure
 						provider = { "n", 188283 },	-- Elder Unujaak
 						coord = { 53.6, 39.3, THE_WAKING_SHORES },
+						groups = {
+							objective(1, {	-- 0/1 Help offered to Tutaqan
+								provider = { "n", 187323 },	-- Tutaqan <Uktulut Chieftain>
+								coord = { 53.8, 41.2, THE_WAKING_SHORES },
+							}),
+						},
 					}),
 					q(66415, {	-- The Only Way Past Is Through
 						sourceQuests = { 66431 },	-- In Mourning
