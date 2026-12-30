@@ -183,6 +183,7 @@ index.
 | [sound-type-migration.lua](../../tests/sound-type-migration.lua) | [One-time fixes][refresh] migrate legacy audio toggles to sound types on each profile. |
 | [soundpack-migration.lua](../../tests/soundpack-migration.lua) | [One-time fixes][refresh] move enabled sound packs from account settings to individual profiles. |
 | [window-suffix-migration.lua](../../tests/window-suffix-migration.lua) | [Saved layouts and anchors][refresh] follow the renamed [transmog](../../src/UI/Windows/White%20and%20Gray%20Transmog.lua) and [Battle Pets][pet-window] windows. |
+| [window-completion.lua](../../tests/window-completion.lua) | An open [window](../../src/UI/Window%20Definitions.lua) which becomes complete is reported once, and again after it went on to other content, but not when it was complete from the start. |
 | [window-restore.lua](../../tests/window-restore.lua) | [Windows](../../src/UI/Window%20Definitions.lua) open while their settings load keep the main list available, get a lost position back, and are only recorded once loaded. |
 | [mini-list-shared-maps.lua](../../tests/mini-list-shared-maps.lua) | The [Mini List](../../src/UI/Windows/Mini%20List.lua) reuses data across floors without hiding another instance on a shared map. |
 | [unbound-item-filter.lua](../../tests/unbound-item-filter.lua) | Turning off the [Ignore BoE/Warbound Item Filters](../../src/Modules/Filter.lua) setting hides other-faction Things in tooltips, also while a [recalculation](../../src/DataHandling.lua) runs. |
