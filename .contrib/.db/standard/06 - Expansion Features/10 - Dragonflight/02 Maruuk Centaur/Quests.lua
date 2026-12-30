@@ -113,9 +113,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 4 --
 					q(71229, {	-- Call of the Plains
+						-- #if BEFORE 10.2.6
 						description = "Spawns Anywhere on Dragon Isles.",
+						-- #endif
 						provider = { "n", 197627 },	-- Roki
+						-- #if AFTER 10.2.6
+						coord = { 45.4, 55.0, VALDRAKKEN },
+						maps = { OHNAHRAN_PLAINS },
+						-- #else
 						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+						-- #endif
 					}),
 					q(72763, {	-- Sharing the Bounty
 						provider = { "n", 196707 },	-- Quatermaster Huseng
@@ -129,9 +136,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 5 --
 					q(71231, {	-- Call of the Hunt
+						-- #if BEFORE 10.2.6
 						description = "Spawns Anywhere on Dragon Isles.",
+						-- #endif
 						provider = { "n", 197627 },	-- Roki
+						-- #if AFTER 10.2.6
+						coord = { 45.4, 55.0, VALDRAKKEN },
+						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS },
+						-- #else
 						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+						-- #endif
 					}),
 					q(70501, {	-- License to Hunt
 						sourceQuests = {

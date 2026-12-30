@@ -112,9 +112,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 5 --
 					q(71210, {	-- To Dragonbane Keep!
+						-- #if BEFORE 10.2.6
+						description = "Spawns Anywhere on Dragon Isles.",
+						-- #endif
 						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
+						-- #if AFTER 10.2.6
 						coord = { 45.4, 55.2, VALDRAKKEN },
 						maps = { THE_WAKING_SHORES },
+						-- #else
+						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+						-- #endif
 					}),
 					q(72671, {	-- Renown Supplies
 						provider = { "n", 193015 },	-- Unatos
@@ -153,9 +160,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 7 --
 					q(71227, {	-- Aerial Challenges
+						-- #if BEFORE 10.2.6
+						description = "Spawns Anywhere on Dragon Isles.",
+						-- #endif
 						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
+						-- #if AFTER 10.2.6
 						coord = { 45.4, 55.2, VALDRAKKEN },
 						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS },
+						-- #else
+						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+						-- #endif
 					}),
 					q(72673, {	-- Renown Supplies
 						provider = { "n", 193015 },	-- Unatos
@@ -240,8 +254,15 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 12 --
 					q(68794, {	-- Ally of Dragons
+						-- #if BEFORE 10.2.6
+						description = "Spawns Anywhere on Dragon Isles.",
+						-- #endif
 						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
+						-- #if AFTER 10.2.6
 						coord = { 45.4, 55.2, VALDRAKKEN },
+						-- #else
+						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+						-- #endif
 					}),
 					header(HEADERS.Quest, 67074, {	-- The Gift of Silver
 						icon = 134319,
@@ -858,9 +879,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 19 --
 					q(66620, {	-- Emerald Summons
+						-- #if BEFORE 10.2.6
+						description = "Spawns Anywhere on Dragon Isles.",
+						-- #endif
 						provider = { "n", 197478 },	-- Herald Flaps <Valdrakken Messenger>
+						-- #if AFTER 10.2.6
 						coord = { 45.4, 55.2, VALDRAKKEN },
 						maps = { OHNAHRAN_PLAINS },
+						-- #else
+						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+						-- #endif
 					}),
 					q(66178, {	-- A Day in the Groves
 						sourceQuests = { 66620 },	-- Emerald Summons

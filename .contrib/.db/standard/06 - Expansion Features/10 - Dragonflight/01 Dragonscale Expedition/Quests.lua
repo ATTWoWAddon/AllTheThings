@@ -421,8 +421,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 13 --
 					q(69093, {	-- A New Mystery
+						-- #if BEFORE 10.2.6
 						description = "Spawns Anywhere on Dragon Isles.",
+						-- #endif
 						provider = { "n", 196643 },	-- Doc Nanners
+						-- #if AFTER 10.2.6
+						coord = { 45.6, 55.2, VALDRAKKEN },
+						-- #endif
 						maps = { THE_WAKING_SHORES },	-- Spawns everywhere, but keeping it only listed in the factions 'main zone'
 					}),
 					q(66012, {	-- The Sealed Door
@@ -920,9 +925,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 24 --
 					q(69097, {	-- A Vault Unsealed
+						-- #if BEFORE 10.2.6
 						description = "Spawns Anywhere on Dragon Isles.",
+						-- #endif
 						provider = { "n", 196643 },	-- Doc Nanners
+						-- #if AFTER 10.2.6
+						coord = { 45.6, 55.2, VALDRAKKEN },
+						maps = { THE_WAKING_SHORES },
+						-- #else
 						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+						-- #endif
 						isBreadcrumb = true,	-- TODO: double check this
 					}),
 					q(67722, {	-- Break on Through

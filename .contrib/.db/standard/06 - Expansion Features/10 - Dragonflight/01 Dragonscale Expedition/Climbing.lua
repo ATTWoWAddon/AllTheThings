@@ -24,9 +24,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 			n(QUESTS, {
 				------ RENOWN 6 ------
 				q(69855, {	-- A Climber's Calling
+					-- #if BEFORE 10.2.6
 					description = "Spawns Anywhere on Dragon Isles.",
+					-- #endif
 					provider = { "n", 196643 },	-- Doc Nanners
+					-- #if AFTER 10.2.6
+					coord = { 45.6, 55.2, VALDRAKKEN },
+					maps = { THE_WAKING_SHORES },
+					-- #else
 					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+					-- #endif
 				}),
 				q(72524, {	-- Basic Climbing Gear
 					sourceQuests = { 69855 },	-- A Climber's Calling

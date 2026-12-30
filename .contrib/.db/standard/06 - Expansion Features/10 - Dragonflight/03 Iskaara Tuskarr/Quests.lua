@@ -76,9 +76,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 3 --
 					q(70938, {	-- Community Feasts
+						-- #if BEFORE 10.2.6
 						description = "Spawns Anywhere on Dragon Isles.",
+						-- #endif
 						provider = { "n", 197631 },	-- Rowie
+						-- #if AFTER 10.2.6
+						coord = { 45.8, 55.2, VALDRAKKEN },
+						maps = { THE_AZURE_SPAN },
+						-- #else
 						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+						-- #endif
 					}),
 					q(72385, {	-- Dragon Isles Supplies
 						provider = { "n", 193006 },	-- Murik
@@ -215,9 +222,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					}),
 				}, {	-- RENOWN 11 --
 					q(68863, {	-- A Lost Tribe
+						-- #if BEFORE 10.2.6
 						description = "Spawns Anywhere on Dragon Isles.",
+						-- #endif
 						provider = { "n", 197631 },	-- Rowie
+						-- #if AFTER 10.2.6
+						coord = { 45.8, 55.2, VALDRAKKEN },
+						maps = { THE_AZURE_SPAN },
+						-- #else
 						maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+						-- #endif
 						isBreadcrumb = true,
 					}),
 					q(68640, {	-- Sudden Isolation

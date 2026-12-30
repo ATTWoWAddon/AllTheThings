@@ -80,18 +80,30 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 			n(QUESTS, {
 				------ RENOWN 4 ------
 				q(70941, {	-- Fishing Holes
+					-- #if BEFORE 10.2.6
 					description = "Spawns Anywhere on Dragon Isles.",
+					-- #endif
 					provider = { "n", 197631 },	-- Rowie
 					coord = { 45.8, 55.2, VALDRAKKEN },
+					-- #if AFTER 10.2.6
+					maps = { THE_AZURE_SPAN },
+					-- #else
 					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS },
+					-- #endif
 				}),
 				------ RENOWN 5 ------
 				q(71230, {	-- Tuskarr Fishing Gear
+					-- #if BEFORE 10.2.6
 					description = "Spawns Anywhere on Dragon Isles.",
+					-- #endif
 					provider = { "n", 197631 },	-- Rowie
 					coord = { 45.8, 55.2, VALDRAKKEN },
 					minReputation = { FACTION_ISKAARA_TUSKARR, 5 },
+					-- #if AFTER 10.2.6
+					maps = { THE_AZURE_SPAN },
+					-- #else
 					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS },
+					-- #endif
 				}),
 				q(70871, {	-- Iskaaran Fishing Net
 					provider = { "n", 195935 },	-- Tavio

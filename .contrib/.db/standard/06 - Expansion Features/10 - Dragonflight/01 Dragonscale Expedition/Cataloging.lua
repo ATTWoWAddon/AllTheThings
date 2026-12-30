@@ -54,9 +54,16 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 			n(QUESTS, {
 				------ RENOWN 8 ------
 				q(69869, {	-- A Cataloger's Paradise
+					-- #if BEFORE 10.2.6
 					description = "Spawns Anywhere on Dragon Isles.",
+					-- #endif
 					provider = { "n", 196643 },	-- Doc Nanners
+					-- #if AFTER 10.2.6
+					coord = { 45.6, 55.2, VALDRAKKEN },
+					maps = { THE_WAKING_SHORES },
+					-- #else
 					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
+					-- #endif
 				}),
 				q(72525, {	-- Basic Cataloging Gear
 					sourceQuests = { 69869 },	-- A Cataloger's Paradise
