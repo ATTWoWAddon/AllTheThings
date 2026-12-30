@@ -135,9 +135,10 @@ maproot(DRAGON_ISLES, VALDRAKKEN, {
 						},
 						-- #endif
 						maps = {
+							-- #if AFTER 10.2.6
 							THE_WAKING_SHORES,
-							-- #if BEFORE 10.2.6
-							OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN, ZARALEK_CAVERN,
+							-- #else
+							THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN, ZARALEK_CAVERN,
 							-- #endif
 						},
 						groups = { spell(419215) },	-- Unlock the Whelp Daycare

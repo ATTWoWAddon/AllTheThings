@@ -120,9 +120,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						coord = { 45.4, 55.2, VALDRAKKEN },
 						-- #endif
 						maps = {
+							-- #if AFTER 10.2.6
 							THE_WAKING_SHORES,
-							-- #if BEFORE 10.2.6
-							OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+							-- #else
+							THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
 							-- #endif
 						},
 					}),
@@ -171,9 +172,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						coord = { 45.4, 55.2, VALDRAKKEN },
 						-- #endif
 						maps = {
+							-- #if AFTER 10.2.6
 							THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS,
-							-- #if BEFORE 10.2.6
-							VALDRAKKEN,
+							-- #else
+							THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
 							-- #endif
 						},
 					}),
@@ -893,9 +895,10 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 						coord = { 45.4, 55.2, VALDRAKKEN },
 						-- #endif
 						maps = {
+							-- #if AFTER 10.2.6
 							OHNAHRAN_PLAINS,
-							-- #if BEFORE 10.2.6
-							THE_WAKING_SHORES, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+							-- #else
+							THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
 							-- #endif
 						},
 					}),
