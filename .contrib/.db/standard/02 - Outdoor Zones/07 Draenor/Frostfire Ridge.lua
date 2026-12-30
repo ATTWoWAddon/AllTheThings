@@ -17,7 +17,7 @@ local FOUND_ALL_OVER_FROSTWALL_AND_IN_SMALL_GROUPS_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可在霜壁各处找到，也会在该区域周围以小群形式出现。",
+		cn = "可在霜壁各处找到，也会在该区域周围以小群形式出现。 ",
 		-- TODO: tw = "",
 	},
 });

@@ -13,7 +13,7 @@ REQUIRES_EARNING_CONQUEST_AND_OPENING_YOUR_WEEKLY_CHEST_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要获得500点征服点数并开启你的每周宝箱。",
+		cn = "需要获得500点征服点数并开启你的每周宝箱。\n",
 		-- TODO: tw = "",
 	},
 });

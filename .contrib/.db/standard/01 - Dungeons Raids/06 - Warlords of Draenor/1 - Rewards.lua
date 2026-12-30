@@ -17,7 +17,7 @@ local PURCHASED_FOR_300G_FROM_AN_NPC_AT_YOUR_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在德拉诺的阿什兰营地找一名角色以 300 金币购买。\n\n|cff3f48cc联盟：|r 在暴风之盾向命运扭曲者塞瑞斯购买 |cffffffff(51.6,  61.8)|r。\n\n|cff880015部落：|r 在战争之矛向命运扭曲者提克拉尔购买 |cffffffff(64.6, 62.0)|r。",
+		cn = "在德拉诺的阿什兰营地找一名角色以 300 金币购买。\n\n|cff3f48cc联盟：|r 在暴风之盾向命运扭曲者塞瑞斯购买 |cffffffff(51.6,  61.8)|r。\n\n|cff880015部落：|r 在战争之矛向命运扭曲者提克拉尔购买 |cffffffff(64.6, 62.0)|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -35,7 +35,7 @@ local UP_TO_PER_WEEK_OBTAINED_VIA_QUESTS_IN_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "每周最多可通过本阵营阿什兰营地的任务获得 3 枚。本周内每次使用同一种货币购买徽记，价格都会上涨。\n\n|cff3f48cc联盟：|r 在暴风之盾向命运扭曲者塞瑞斯获取 |cffffffff(51.6, 61.8)|r。\n\n|cff880015部落：|r 在战争之矛向命运扭曲者提克拉尔获取|cffffffff(64.6, 62.0)|r。\n\n埃匹希斯水晶：500 > 1,000 > 2,000\n\n要塞资源：1,000 > 2,000 > 4,000\n\n金币：500 > 1,000 > 2,000",
+		cn = "每周最多可通过本阵营阿什兰营地的任务获得 3 枚。本周内每次使用同一种货币购买徽记，价格都会上涨。\n\n|cff3f48cc联盟：|r 在暴风之盾向命运扭曲者塞瑞斯获取 |cffffffff(51.6, 61.8)|r。\n\n|cff880015部落：|r 在战争之矛向命运扭曲者提克拉尔获取|cffffffff(64.6, 62.0)|r。\n\n埃匹希斯水晶：500 > 1,000 > 2,000\n\n要塞资源：1,000 > 2,000 > 4,000\n\n金币：500 > 1,000 > 2,000\n",
 		-- TODO: tw = "",
 	},
 });

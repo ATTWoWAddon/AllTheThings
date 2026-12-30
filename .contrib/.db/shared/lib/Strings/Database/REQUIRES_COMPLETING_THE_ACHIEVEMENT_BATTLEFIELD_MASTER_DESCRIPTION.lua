@@ -13,7 +13,7 @@ REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLEFIELD_MASTER_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要完成成就|cffffff00战场大师|r。",
+		cn = "需要完成成就|cffffff00战场大师|r。\n",
 		-- TODO: tw = "",
 	},
 });

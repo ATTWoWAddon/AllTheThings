@@ -37,7 +37,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_8B433_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周可以直接挑战普通难度的猎魂者伊莫纳尔。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r",
+		cn = "完成此任务后，每周可以直接挑战普通难度的猎魂者伊莫纳尔。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -55,7 +55,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_2D1C7_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周可以直接挑战普通难度的阿格拉玛。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r",
+		cn = "完成此任务后，每周可以直接挑战普通难度的阿格拉玛。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -73,7 +73,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_B1D75_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周可以直接挑战英雄难度的猎魂者伊莫纳尔。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r",
+		cn = "完成此任务后，每周可以直接挑战英雄难度的猎魂者伊莫纳尔。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -91,7 +91,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_6A060_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周可以直接挑战英雄难度的阿格拉玛。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r",
+		cn = "完成此任务后，每周可以直接挑战英雄难度的阿格拉玛。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -109,7 +109,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_38F15_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周可以直接挑战史诗难度的猎魂者伊莫纳尔。",
+		cn = "完成此任务后，每周可以直接挑战史诗难度的猎魂者伊莫纳尔。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -127,7 +127,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_C30A3_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周可以直接挑战史诗难度的阿格拉玛。",
+		cn = "完成此任务后，每周可以直接挑战史诗难度的阿格拉玛。\n",
 		-- TODO: tw = "",
 	},
 });

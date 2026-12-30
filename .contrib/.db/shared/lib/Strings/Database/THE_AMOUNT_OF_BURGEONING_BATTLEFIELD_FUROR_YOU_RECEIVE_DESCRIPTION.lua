@@ -13,7 +13,7 @@ THE_AMOUNT_OF_BURGEONING_BATTLEFIELD_FUROR_YOU_RECEIVE_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你从每周宝箱中获得的|cff9832df初生的战场狂热|r数量取决于你的评级。\n\n无评级 - 1\n争斗者 - 3\n挑战者 - 5\n竞争者 - 6\n决斗者 - 8\n精英 - 10",
+		cn = "你从每周宝箱中获得的|cff9832df初生的战场狂热|r数量取决于你的评级。\n\n无评级 - 1\n争斗者 - 3\n挑战者 - 5\n竞争者 - 6\n决斗者 - 8\n精英 - 10\n",
 		-- TODO: tw = "",
 	},
 });

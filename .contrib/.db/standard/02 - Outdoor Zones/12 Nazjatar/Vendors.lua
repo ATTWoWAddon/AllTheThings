@@ -17,7 +17,7 @@ local REQUIRES_COMPLETING_THE_ACHIEVEMENT_NAUTICAL_BATTLEFIELD_TRAININ_DESCRIPTI
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要完成成就|cffffff00海上战场训练|r。",
+		cn = "需要完成成就|cffffff00海上战场训练|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -35,7 +35,7 @@ local REQUIRES_COMPLETING_THE_ACHIEVEMENT_AQUA_TEAM_MURDER_FORCE_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要完成成就|cffffff00水生杀戮小队|r。",
+		cn = "需要完成成就|cffffff00水生杀戮小队|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local REQUIRES_COMPLETING_THE_ACHIEVEMENT_FIGHTING_ON_TWO_FRONTS_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要完成成就|cffffff00两线作战|r。",
+		cn = "需要完成成就|cffffff00两线作战|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local REQUIRES_COMPLETING_THE_ACHIEVEMENT_SUPPLYING_THE_ASSASSINS_DESCRIPTION = 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要完成成就|cffffff00为刺客补给|r。",
+		cn = "需要完成成就|cffffff00为刺客补给|r。\n",
 		-- TODO: tw = "",
 	},
 });

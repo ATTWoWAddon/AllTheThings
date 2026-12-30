@@ -13,7 +13,7 @@ USING_DEBUG_MODE_IS_RECOMMENDED_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "***建议使用调试模式。***",
+		cn = "***建议使用调试模式。***\n",
 		-- TODO: tw = "",
 	},
 });

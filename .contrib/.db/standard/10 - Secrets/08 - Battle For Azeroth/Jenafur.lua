@@ -17,7 +17,7 @@ local DEBUG_MODE_IS_REQUIRED_TO_SEE_ALL_THE_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "***需要开启调试模式才能看到所有步骤。***",
+		cn = "***需要开启调试模式才能看到所有步骤。***\n",
 		-- TODO: tw = "",
 	},
 });
@@ -35,7 +35,7 @@ local STEP_SPEAK_WITH_AMARA_LUNASTAR_AND_FOLLOW_HER_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第 1 步：|r 与 |cFFFFD700阿玛拉·月星|r 交谈，听她讲述关于她的猫的对话。",
+		cn = "|cFFFFFFFF第 1 步：|r 与 |cFFFFD700阿玛拉·月星|r 交谈，听她讲述关于她的猫的对话。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local STEP_GO_INSIDE_THE_HOUSE_IN_ELWYNN_FOREST_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第 2 步：|r 进入艾尔文森林的那座房子，找到 |cFFFFD700空盘子|r。",
+		cn = "|cFFFFFFFF第 2 步：|r 进入艾尔文森林的那座房子，找到 |cFFFFD700空盘子|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local TWO_ARE_REQUIRED_THE_FIRST_FISHY_BITS_CAN_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要两个。\n\n|cFFFFFFFF1.|r 第一个鱼腥碎块可以在通往贞洁圣女的走廊里找到。在走廊中段靠左侧，有一扇两侧立着两尊狮子雕像的门。鱼腥碎块就在狮子雕像过去一点、紧挨着它们后面的左侧半身像之前，靠墙放着。\n\n|cFFFFFFFF2.|r 第二个鱼腥碎块可以在莫罗斯的房间里找到，离首领的平台非常近。它位于平台右下角和右侧小桌左上角之间。",
+		cn = "需要两个。\n\n|cFFFFFFFF1.|r 第一个鱼腥碎块可以在通往贞洁圣女的走廊里找到。在走廊中段靠左侧，有一扇两侧立着两尊狮子雕像的门。鱼腥碎块就在狮子雕像过去一点、紧挨着它们后面的左侧半身像之前，靠墙放着。\n\n|cFFFFFFFF2.|r 第二个鱼腥碎块可以在莫罗斯的房间里找到，离首领的平台非常近。它位于平台右下角和右侧小桌左上角之间。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local TWO_ARE_REQUIRED_PROGRESS_THROUGH_THE_DUNGEON_KILLING_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要两个。\n\n|cFFFFFFFF1.|r 推进地下城，击杀歌剧院首领，然后前往贞洁圣女。离开歌剧院大厅后，在转向贞洁圣女之前的那片区域，有一条铺着两块地毯的宽阔走廊，一块红色，一块紫色。第一块雪花牛排可以在紫色地毯的右侧边缘找到。\n\n|cFFFFFFFF2.|r 第二块雪花牛排就在贞洁圣女之前，位于走廊左侧最后一个偏僻的小房间里。雪花牛排在前厅的左上角，在一把看起来非常宽大的高背椅后面。",
+		cn = "需要两个。\n\n|cFFFFFFFF1.|r 推进地下城，击杀歌剧院首领，然后前往贞洁圣女。离开歌剧院大厅后，在转向贞洁圣女之前的那片区域，有一条铺着两块地毯的宽阔走廊，一块红色，一块紫色。第一块雪花牛排可以在紫色地毯的右侧边缘找到。\n\n|cFFFFFFFF2.|r 第二块雪花牛排就在贞洁圣女之前，位于走廊左侧最后一个偏僻的小房间里。雪花牛排在前厅的左上角，在一把看起来非常宽大的高背椅后面。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local TWO_ARE_REQUIRED_THE_FIRST_JUICY_DRUMSTICK_CAN_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要两个。\n\n|cFFFFFFFF1.|r 第一只多汁鸡腿可以在第二块雪花牛排附近找到，就在贞洁圣女之前的最后一个房间里。一直走进房间深处，你会看到多汁鸡腿放在另一把高背椅前的脚凳上。它旁边有一个高高的烛台和一幅女人的肖像画。\n\n|cFFFFFFFF2.|r 第二只多汁鸡腿可以在莫罗斯的房间里找到，位于首领的平台前面。它更靠近左侧的小桌，在黑金大毯子的下边缘附近。",
+		cn = "需要两个。\n\n|cFFFFFFFF1.|r 第一只多汁鸡腿可以在第二块雪花牛排附近找到，就在贞洁圣女之前的最后一个房间里。一直走进房间深处，你会看到多汁鸡腿放在另一把高背椅前的脚凳上。它旁边有一个高高的烛台和一幅女人的肖像画。\n\n|cFFFFFFFF2.|r 第二只多汁鸡腿可以在莫罗斯的房间里找到，位于首领的平台前面。它更靠近左侧的小桌，在黑金大毯子的下边缘附近。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local CAN_BE_FOUND_ABOUT_HALFWAY_DOWN_THE_HALLWAY_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "约在通往戒卫侍女的走廊中段可以找到。走廊右侧有一处区域，两座书架之间摆着一张长方桌和三把椅子，全都布满蜘蛛网。肉香小食就在第一座书架和第一把椅子之间的一个小圆桌上。",
+		cn = "约在通往戒卫侍女的走廊中段可以找到。走廊右侧有一处区域，两座书架之间摆着一张长方桌和三把椅子，全都布满蜘蛛网。肉香小食就在第一座书架和第一把椅子之间的一个小圆桌上。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local CAN_BE_FOUND_IN_MOROES_ROOM_ON_THE_DESCRIPTION = createLocalizationString(
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可以在莫罗斯的房间里找到，位于长桌的右侧。桌上有好几块，但最容易发现的一块放在金色大盘里，夹在一只大烤猪和一条鱼之间。",
+		cn = "可以在莫罗斯的房间里找到，位于长桌的右侧。桌上有好几块，但最容易发现的一块放在金色大盘里，夹在一只大烤猪和一条鱼之间。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local STEP_THIS_STEP_REQUIRES_COLLECTING_VARIOUS_MEATS_THROUGHOUT_DESCRIPTION = 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第 3 步：|r 这一步需要在 |cffffd200重返卡拉赞|r 中收集各种肉类，并将它们摆放在歌剧院大厅里，以还原《阿玛拉的愿望》乐谱中的一段。\n\n|cffde1c1c拾取这些物品后，你有 5 分钟时间将它们放入谜题。放置后，它们会在 5 分 20 秒后消失。由于这些时间限制，最好先确认你已经清理了地下城中的小怪，并熟悉所有需要拾取的肉类所在位置。\n\n开启调试模式，即可查看每种肉类位置的说明，以及如何按正确顺序摆放它们！|r\n\n你需要从莫罗斯的房间以及贞洁圣女附近的走廊收集物品，然后把它们带回歌剧院大厅的观众区摆放。",
+		cn = "|cFFFFFFFF第 3 步：|r 这一步需要在 |cffffd200重返卡拉赞|r 中收集各种肉类，并将它们摆放在歌剧院大厅里，以还原《阿玛拉的愿望》乐谱中的一段。\n\n|cffde1c1c拾取这些物品后，你有 5 分钟时间将它们放入谜题。放置后，它们会在 5 分 20 秒后消失。由于这些时间限制，最好先确认你已经清理了地下城中的小怪，并熟悉所有需要拾取的肉类所在位置。\n\n开启调试模式，即可查看每种肉类位置的说明，以及如何按正确顺序摆放它们！|r\n\n你需要从莫罗斯的房间以及贞洁圣女附近的走廊收集物品，然后把它们带回歌剧院大厅的观众区摆放。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -179,7 +179,7 @@ local AFTER_YOU_HAVE_ALL_THE_MEATS_COLLECTED_HEAD_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "集齐所有肉类后，回到歌剧院大厅的观众区。为了在房间里辨认方向，请背对舞台。\n\n你将参照房间左侧两小堆宠物干粮来摆放每一种肉（同样要背对舞台）。你可能需要放大画面才能看到它们。地板上的每个方格代表一个 12×12 网格中的一个格子。\n\n|cff413f43 00|r = 空格子\n|cff4db62c 00|r = 一小堆宠物干粮\n|cffeea016 00|r = 鱼腥碎块\n|cffeee116 00|r = 多汁鸡腿\n|cff16ceee 00|r = 肉香小食\n|cffce16ee 00|r = 雪花牛排\n|cff9e5ced 00|r = 酱香肋排\n\n|cff413f43 00 00 00 00 00 00 00 00 00 00 00 00|r\n|cff413f43 00 00 00 00 00 00 00 00 00 00 00 00|r\n|cff413f43 00 00 00 00 00 00 00 00|r|cffeee116 00|r|cff413f43 00 00 00|r\n|cff413f43 00 00 00 00 00 00 00|r|cff9e5ced 00|r|cff413f43 00|r|cffeea016 00|r|cff413f43 00 00|r\n|cff413f43 00|r|cff4db62c 00|r|cff413f43 00 00 00 00 00 00 00 00 00 00|r\n|cff413f43 00 00 00 00 00 00 00 00 00 00 00 00|r\n|cff413f43 00 00 00 00 00 00|r|cffce16ee 00|r|cff413f43 00 00 00 00 00|r\n|cff413f43 00 00 00 00 00|r|cff16ceee 00|r|cff413f43 00 00 00 00 00 00|r\n|cff413f43 00|r|cff4db62c 00|r|cff413f43 00 00|r|cffeea016 00|r|cff413f43 00 00 00 00 00 00 00|r\n|cff413f43 00 00 00|r|cffce16ee 00|r|cff413f43 00 00 00 00 00 00 00 00|r\n|cff413f43 00 00|r|cffeee116 00|r|cff413f43 00 00 00 00 00 00 00 00 00|r\n|cff413f43 00 00 00 00 00 00 00 00 00 00 00 00|r\n\n如果你把所有肉类都摆放正确，杰娜弗尔会在你完成时立刻出现。你可以使用 |cFFFFFFFF/tar Jenafur|r 在房间里找到她，然后你只需走过去抚摸她，她就会被加入你的收藏。",
+		cn = "集齐所有肉类后，回到歌剧院大厅的观众区。为了在房间里辨认方向，请背对舞台。\n\n你将参照房间左侧两小堆宠物干粮来摆放每一种肉（同样要背对舞台）。你可能需要放大画面才能看到它们。地板上的每个方格代表一个 12×12 网格中的一个格子。\n\n|cff413f43 00|r = 空格子\n|cff4db62c 00|r = 一小堆宠物干粮\n|cffeea016 00|r = 鱼腥碎块\n|cffeee116 00|r = 多汁鸡腿\n|cff16ceee 00|r = 肉香小食\n|cffce16ee 00|r = 雪花牛排\n|cff9e5ced 00|r = 酱香肋排\n\n|cff413f43 00 00 00 00 00 00 00 00 00 00 00 00|r\n|cff413f43 00 00 00 00 00 00 00 00 00 00 00 00|r\n|cff413f43 00 00 00 00 00 00 00 00|r|cffeee116 00|r|cff413f43 00 00 00|r\n|cff413f43 00 00 00 00 00 00 00|r|cff9e5ced 00|r|cff413f43 00|r|cffeea016 00|r|cff413f43 00 00|r\n|cff413f43 00|r|cff4db62c 00|r|cff413f43 00 00 00 00 00 00 00 00 00 00|r\n|cff413f43 00 00 00 00 00 00 00 00 00 00 00 00|r\n|cff413f43 00 00 00 00 00 00|r|cffce16ee 00|r|cff413f43 00 00 00 00 00|r\n|cff413f43 00 00 00 00 00|r|cff16ceee 00|r|cff413f43 00 00 00 00 00 00|r\n|cff413f43 00|r|cff4db62c 00|r|cff413f43 00 00|r|cffeea016 00|r|cff413f43 00 00 00 00 00 00 00|r\n|cff413f43 00 00 00|r|cffce16ee 00|r|cff413f43 00 00 00 00 00 00 00 00|r\n|cff413f43 00 00|r|cffeee116 00|r|cff413f43 00 00 00 00 00 00 00 00 00|r\n|cff413f43 00 00 00 00 00 00 00 00 00 00 00 00|r\n\n如果你把所有肉类都摆放正确，杰娜弗尔会在你完成时立刻出现。你可以使用 |cFFFFFFFF/tar Jenafur|r 在房间里找到她，然后你只需走过去抚摸她，她就会被加入你的收藏。\n",
 		-- TODO: tw = "",
 	},
 });

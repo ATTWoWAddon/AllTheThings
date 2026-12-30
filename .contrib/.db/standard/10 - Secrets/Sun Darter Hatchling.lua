@@ -17,7 +17,7 @@ local THIS_SECRET_REQUIRES_YOU_TO_HAVE_DEBUG_MODE_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "***此秘密需要你启用调试模式才能看到消耗品/步骤。要启用调试模式，右键点击小地图上的 ATT 图标，进入通用选项卡，勾选“|Cff15abff调试模式|r |cFFFFFFFF(显示全部)|r”复选框。*** \n\n它还需要来自地下城与团队副本成就“寻找群雄”的战斗宠物活泼的巴哥犬。\n\n祝你玩得开心！\n\n！注意：如果坐标没有显示在地图上，你可能需要先创建一个独立物品，将其标绘，然后再从主列表重新标绘。",
+		cn = "***这个秘密需要启用调试模式，才能看到消耗品/步骤。要启用调试模式，请右键点击小地图上的 ATT 图标，进入“常规”选项卡，然后勾选“|Cff15abff调试模式|r |cFFFFFFFF(显示全部)|r”复选框。*** \n\n它还需要地下城与团队副本成就“寻找群雄”奖励的战斗宠物活泼的哈巴狗。\n\n祝你游戏愉快！\n\n！注意：如果坐标没有标绘在地图上，你可能需要先创建一个独立物品，将其标绘，然后再从主列表标绘一次。",
 		-- TODO: tw = "",
 	},
 });
@@ -35,7 +35,7 @@ local STEP_GATHER_THE_FOLLOWING_QUANTITY_OF_CONSUMABLES_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 1：|r 收集以下数量的消耗品：",
+		cn = "|cFFFFFFFF第 1 步：|r 收集以下数量的消耗品：",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local QTY_OBTAINED_FROM_DARK_IRON_BREWER_IN_BRD_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：1\n\n从黑石深渊的黑铁酿酒师处获得。\n\n步行或飞往黑石深渊，或使用美酒节获得的恐怖酿造师的遥控器。进入副本后，向左穿过大门，然后向右穿过另一扇门。穿过左侧的门，点击房间后方的暗炉之锁。沿原路返回那扇门，走上坡道，向左进入走廊。沿走廊一直走，直到豁然开朗。在第一个路口右转进入“铸造厂”。向右前进，穿过房间后方的门，过桥进入“黑铁酒吧”。走上右侧的楼梯，房间后方左侧就是黑铁酿酒师。与他交谈直到他醉倒，然后拾取生成的恐怖麦酒。",
+		cn = "数量：1\n\n从黑石深渊的黑铁酿酒师处获得。\n\n步行或飞往黑石深渊，或使用从美酒节获得的烈酒遥控器。进入副本后，向左穿过大门，然后向右穿过另一扇大门。穿过左侧的门，点击房间后方的暗炉之锁。原路返回那扇门，沿斜坡向上，然后左转沿走廊前进。继续沿走廊前进，直到前方豁然开朗。在第一个路口右转进入“制造工坊”。向右前进，穿过房间后方的门，越过桥进入“黑铁酒吧”。沿右侧的楼梯上去，房间后方左侧就是黑铁酿酒师。一直和他交谈，直到他醉倒在地，然后拾取生成的恐怖之酿。",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local QTY_PURCHASE_ON_THE_AH_OR_MAKE_YOUR_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：1\n\n可在拍卖行购买或自行制作（炼金术）。",
+		cn = "数量：1\n\n在拍卖行购买，或自行制作（炼金术）。",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local QTY_PURCHASE_ON_THE_AH_MAKE_YOUR_OWN_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：1\n\n可在拍卖行购买、自行制作（仅限大地的裂变之前的裁缝/制皮师），或前往厄运之槌北区。\n\n进入后找到卫兵斯里基克附近的诺特·希姆加克，完成他的任务以获得这套装束。",
+		cn = "数量：1\n\n在拍卖行购买、自行制作（仅限大灾变之前的裁缝/制皮），或前往厄运之槌北区。\n\n进入后，在卫兵斯里基克附近找到诺特·希姆加克，完成他的任务以获得戈多克食人魔装。",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local QTY_PURCHASE_ON_THE_AH_OR_FROM_THE_DESCRIPTION = createLocalizationString(
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：1\n\n可在拍卖行或从以下商人处购买：",
+		cn = "数量：1\n\n在拍卖行购买，或从以下商人处购买：",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local BORALUS_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "伯拉鲁斯",
+		cn = "伯拉勒斯",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local LEGION_DALARAN_OR_GARRISON_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "军团再临达拉然或要塞",
+		cn = "军团再临的达拉然或要塞",
 		-- TODO: tw = "",
 	},
 });
@@ -179,7 +179,7 @@ local LIMITED_TIME_VENDOR_ON_TIMELESS_ISLE_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "永恒岛的限时商人",
+		cn = "永恒岛上的限时商人",
 		-- TODO: tw = "",
 	},
 });
@@ -197,7 +197,7 @@ local QTY_PURCHASE_FROM_SPRINKLE_NOGGENFOGGER_IN_TANARIS_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：20\n\n从塔纳利斯的斯普林克尔·诺格弗格处购买。",
+		cn = "数量：20\n\n从塔纳利斯的斯普林克·诺格弗格处购买。",
 		-- TODO: tw = "",
 	},
 });
@@ -215,7 +215,7 @@ local QTY_OBTAINED_FROM_THE_DUNGEONS_RAIDS_ACHIEVEMENT_LOOKING_DESCRIPTION = cre
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：1\n\n由地下城与团队副本成就“寻找群雄”获得。",
+		cn = "数量：1\n\n由地下城与团队副本成就“寻找群雄”奖励。",
 		-- TODO: tw = "",
 	},
 });
@@ -233,7 +233,7 @@ local QTY_PURCHASE_ON_THE_AH_OR_MAKE_YOUR_E8A45_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：20\n\n可在拍卖行购买或自行制作（炼金术）。",
+		cn = "数量：20\n\n在拍卖行购买，或自行制作（炼金术）。",
 		-- TODO: tw = "",
 	},
 });
@@ -251,7 +251,7 @@ local QTY_OBTAINED_FROM_KILLING_SCOTTY_IN_TOWNLONG_STEPPES_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：1\n\n击杀螳螂高原的斯科蒂获得。\n\n斯科蒂在树中央那座螳螂妖房屋的后面，你可以绕过房屋左侧，或飞到房屋上方再落进裂缝。",
+		cn = "数量：1\n\n击杀螳螂高原的斯科蒂获得。\n\n斯科蒂就在树中央那座螳螂妖房屋的后面，你可以绕到房屋左侧走过去，或者飞到房屋正上方，再向下落入石缝之中。",
 		-- TODO: tw = "",
 	},
 });
@@ -269,7 +269,7 @@ local QTY_PURCHASE_ON_THE_AH_MAKE_YOUR_OWN_05AEA_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：1\n\n可在拍卖行购买、自行制作（铭文），或从以下商人处限量购买：",
+		cn = "数量：1\n\n在拍卖行购买、自行制作（铭文），或从以下商人处限量购买：",
 		-- TODO: tw = "",
 	},
 });
@@ -359,7 +359,7 @@ local QTY_PURCHASE_ON_THE_AH_OR_FARM_WINTERFALL_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：1\n\n可在拍卖行购买，或在冬泉谷刷冬刃熊怪。",
+		cn = "数量：1\n\n在拍卖行购买，或在冬泉谷刷冬刃熊怪。",
 		-- TODO: tw = "",
 	},
 });
@@ -377,7 +377,7 @@ local STEP_ONCE_YOU_HAVE_GATHERED_ALL_OF_THE_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 2：|r 集齐所有消耗品后，前往冬泉谷北海岸的吞噬洞穴，穿过洞穴来到火焰屏障。\n\n***继续之前，请确保你有30-40分钟时间完成剩余步骤***",
+		cn = "|cFFFFFFFF第 2 步：|r 集齐所有消耗品后，前往冬泉谷北海岸的吞噬洞窟，穿过洞窟到达火焰屏障。\n\n***继续之前，请确保你有 30-40 分钟时间完成剩余步骤***",
 		-- TODO: tw = "",
 	},
 });
@@ -395,7 +395,7 @@ local STEP_USE_THE_MAJOR_FIRE_PROTECTION_POTION_AND_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 3：|r 使用强效火焰防护药水，穿过火焰屏障。",
+		cn = "|cFFFFFFFF第 3 步：|r 使用强效火焰防护药水，穿过火焰屏障。",
 		-- TODO: tw = "",
 	},
 });
@@ -413,7 +413,7 @@ local STEP_USE_THE_REST_OF_THE_MAJOR_POTIONS_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 4：|r 使用其余强效药水，穿过棱彩屏障。",
+		cn = "|cFFFFFFFF第 4 步：|r 使用其余的强效药水，穿过棱光屏障。",
 		-- TODO: tw = "",
 	},
 });
@@ -431,7 +431,7 @@ local STEP_USE_NOGGENFOGGER_ELIXIR_UNTIL_YOU_TURN_INTO_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 5：|r 使用诺格弗格药剂直到变成骷髅，然后走过勤勉的观察者。",
+		cn = "|cFFFFFFFF第 5 步：|r 使用诺格弗格药剂，直到你变成骷髅，然后从尽职的看守者身边走过。",
 		-- TODO: tw = "",
 	},
 });
@@ -449,7 +449,7 @@ local STEP_ON_THE_RIGHT_WILL_BE_A_WALL_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 6：|r 右侧会有一面藤蔓之墙。使用斯科蒂的幸运硬币，穿过藤蔓，从水中拾取水之石。",
+		cn = "|cFFFFFFFF第 6 步：|r 右侧会有一面藤蔓之墙。使用斯科蒂的幸运币，穿过藤蔓，从水中拾取一块水之石。",
 		-- TODO: tw = "",
 	},
 });
@@ -467,7 +467,7 @@ local STEP_USE_THE_WATER_STONE_BACKTRACK_TO_THE_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 7：|r 使用水之石，原路返回蓝色屏障处，稍稍向前走进去一点。",
+		cn = "|cFFFFFFFF第 7 步：|r 使用水之石，原路返回蓝色屏障处，稍微往前走一点穿过去。",
 		-- TODO: tw = "",
 	},
 });
@@ -485,7 +485,7 @@ local STEP_USE_THE_DIRE_BREW_AND_WALK_PAST_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 8：|r 使用恐怖麦酒，走过石之守望者。",
+		cn = "|cFFFFFFFF第 8 步：|r 使用恐怖之酿，从石制看守者身边走过。",
 		-- TODO: tw = "",
 	},
 });
@@ -503,7 +503,7 @@ local STEP_GO_UP_THE_RAMP_ON_THE_RIGHT_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 9：|r 从右侧的坡道上去，来到紫色透明屏障前。使用虚灵之油，穿过屏障前往后方的奇异石头。",
+		cn = "|cFFFFFFFF第 9 步：|r 沿右侧的斜坡向上，来到紫色透明屏障前。使用虚灵之油，穿过屏障走到后方的奇异之石处。",
 		-- TODO: tw = "",
 	},
 });
@@ -521,7 +521,7 @@ local STEP_AT_THE_STRANGE_STONE_USE_THE_GORDOK_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 10：|r 在奇异石头处，使用戈多克食人魔装和冬刃火酒。选择奇异石头的对话“把手臂伸进石头”，获得第二印记减益。",
+		cn = "|cFFFFFFFF第 10 步：|r 在奇异之石处，使用戈多克食人魔装和冬刃火酒。选择奇异之石的对话选项“把手臂伸进石头”，获得第二印记减益效果。",
 		-- TODO: tw = "",
 	},
 });
@@ -539,7 +539,7 @@ local STEP_BACKTRACK_TO_THE_GATE_AND_USE_THE_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 11：|r 原路返回大门，使用俾格米之油直到你变成俾格米人。穿过大门前往智慧魔方。",
+		cn = "|cFFFFFFFF第 11 步：|r 原路返回大门，使用俾格米之油直到你变成俾格米人。穿过大门前往智慧立方。",
 		-- TODO: tw = "",
 	},
 });
@@ -557,7 +557,7 @@ local STEP_AT_THE_WISDOM_CUBE_SUMMON_PERKY_PUG_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 12：|r 在智慧魔方处召唤活泼的巴哥犬，并对它使用小公主套装。选择智慧魔方的对话“<把手臂放在魔方下面。>”，获得第一印记减益。",
+		cn = "|cFFFFFFFF第 12 步：|r 在智慧立方处召唤活泼的哈巴狗，并对它使用小公主装扮。选择智慧立方的对话选项“<将手臂放到立方体下方。>”，获得第一印记减益效果。",
 		-- TODO: tw = "",
 	},
 });
@@ -575,7 +575,7 @@ local STEP_13A_BACKTRACK_DOWN_THE_RAMP_TO_THE_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 13a：|r 沿坡道原路返回，回到现在已经打开的大门。不要跳下去。进入房间，右侧的一根柱子上有一块失去光泽的牌匾。点击它。\n\n失去光泽的牌匾上写着：\n\n“最伟大的成就，\n始于心灵最微小的一跃。”\n\n|cFFFFFFFF步骤 13b：|r 读完失去光泽的牌匾后，点掉至少一个增益效果，然后使用智力卷轴。",
+		cn = "|cFFFFFFFF第 13a 步：|r 沿斜坡原路返回，来到如今已经打开的大门处。切勿跳下去。进入房间，右侧的一根柱子上会有一块暗淡的铭牌。点击它。\n\n暗淡的铭牌上写着：\n\n“最伟大的成就，\n始于心灵最微小的一跃。”\n\n|cFFFFFFFF第 13b 步：|r 读完暗淡的铭牌后，右键点击取消至少一个增益效果，然后使用智力卷轴。",
 		-- TODO: tw = "",
 	},
 });
@@ -593,7 +593,7 @@ local STEP_DO_NOT_JUMP_IN_WATER_WALK_TO_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF步骤 14：|r 不要跳进水里。走到牌匾后方右侧的水边，那里洞穴向下倾斜没入水中。从水面上走过去并拾取蛋。\n\n恭喜获得新宠物！！！ \n\n！完成后别忘了关闭调试模式。",
+		cn = "|cFFFFFFFF第 14 步：|r 切勿跳入水中。走到铭牌后方右侧的水边，那里洞窟向下倾斜没入水中。从水面上走过去，拾取蛋。\n\n恭喜你获得新宠物！！！ \n\n！别忘了，大功告成后关闭调试模式。",
 		-- TODO: tw = "",
 	},
 });

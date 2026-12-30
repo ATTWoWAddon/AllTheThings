@@ -305,7 +305,7 @@ local REQUIRES_COMPLETING_THE_ACHIEVEMENT_THROUGH_THE_DEPTHS_OF_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要完成成就|cffffff00深入幻象之渊|r。",
+		cn = "需要完成成就|cffffff00深入幻象之渊|r。\n",
 		-- TODO: tw = "",
 	},
 });

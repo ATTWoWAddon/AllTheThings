@@ -143,7 +143,7 @@ local COLLECT_BOTH_COMBINE_THEM_DELIVER_THEM_TO_RINWOSHO_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "集齐两件物品，将它们合成，然后交给位于赞达拉 55.0 86.8 处的林沃斯",
+		cn = " 集齐两件物品，将它们合成，然后交给位于赞达拉 55.0 86.8 处的林沃斯",
 		-- TODO: tw = "",
 	},
 });
@@ -197,7 +197,7 @@ local THE_SECOND_BIJOU_NAMED_SHATTERED_HAKKARI_BIJOU_IS_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "第二颗名为‘碎裂的哈卡莱宝石’的宝石位于同一位置，但需在金度首领战的第 2 阶段。在金字塔中央，坐标约为 48.6, 42.3",
+		cn = "第二颗名为‘碎裂的哈卡莱宝石’的宝石位于同一位置，但需在金度首领战的第 2 阶段。在金字塔中央，坐标约为 48.6, 42.3 ",
 		-- TODO: tw = "",
 	},
 });

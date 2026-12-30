@@ -485,7 +485,7 @@ local COMBINE_THE_FIRST_SECOND_AND_THIRD_BOOSTERS_NEAR_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在强化的\n奥术熔炉附近组合第一、第二和第三个推进器，以重铸并为米米尔隆的跳跃喷射装置充能。",
+		cn = "在强化的\n奥术熔炉附近组合第一、第二和第三个推进器，以重铸并为米米尔隆的跳跃喷射装置充能。\n",
 		-- TODO: tw = "",
 	},
 });

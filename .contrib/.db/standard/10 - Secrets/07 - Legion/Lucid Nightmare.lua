@@ -35,7 +35,7 @@ local STEP_GO_TO_IN_BROKEN_ISLES_DALARAN_ON_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第1步：|r 前往破碎群岛达拉然的|cFFFFFFFF50.6, 54.1|r。在|cFFFFD700奇趣与摩尔|r的二楼，你会看到一张配有三把椅子的桌子。桌上放着一张|cFFFFD700不起眼的字条|r。点击它。字条上写着……\n\n|cFFFFFFFF它始于 2104059。|r\n|cFFFFFFFF带着最令人愉悦的征兆。|r\n|cFFFFFFFF（这些字母并不总是押韵。）|r",
+		cn = "|cFFFFFFFF第1步：|r 前往破碎群岛达拉然的|cFFFFFFFF50.6, 54.1|r。在|cFFFFD700奇趣与摩尔|r的二楼，你会看到一张配有三把椅子的桌子。桌上放着一张|cFFFFD700不起眼的字条|r。点击它。字条上写着……\n\n|cFFFFFFFF它始于 2104059。|r\n|cFFFFFFFF带着最令人愉悦的征兆。|r\n|cFFFFFFFF（这些字母并不总是押韵。）|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local STEP_THIS_STEP_REQUIRES_VISITING_ULDUAR_HEAD_TO_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第2步：|r 这一步需要前往|cFFFFD700奥杜尔|r。前往|cFFFFD700XT-002拆解者|r的房间。走到地图左上角的垃圾堆处。你会看到地上有一具长着蓝色腿的损毁躯体。直视它的正上方，你会看到一个头部，上面有一根|cFFFFD700生锈的拉杆|r。点击拉杆，激活废料场中央的灯光。按照下面的图案点击每一盏灯。\n\n0 = 关     |cffcc33ff1|r = 开\n\n0 0 0 0 0 0 0 |cffcc33ff1 1 1 1 1 1|r 0 0 0 0 0 0 0 \n0 0 0 0 |cffcc33ff1|r 0 0 |cffcc33ff1 1 1 1 1 1|r 0 0 |cffcc33ff1|r 0 0 0 0 \n0 0 0 |cffcc33ff1 1 1|r 0 |cffcc33ff1 1 1 1 1 1|r 0 |cffcc33ff1 1 1|r 0 0 0 \n0 0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 0 \n0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 \n0 0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 0 \n0 0 0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 0 0 \n|cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r \n|cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r \n|cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r \n|cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r \n|cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r \n|cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r \n0 0 0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 0 0 \n0 0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 0 \n0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 \n0 0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 0 \n0 0 0 |cffcc33ff1 1 1|r 0 |cffcc33ff1 1 1 1 1 1|r 0 |cffcc33ff1 1 1|r 0 0 0 \n0 0 0 0 |cffcc33ff1|r 0 0 |cffcc33ff1 1 1 1 1 1|r 0 0 |cffcc33ff1|r 0 0 0 0 \n0 0 0 0 0 0 0 |cffcc33ff1 1 1 1 1 1|r 0 0 0 0 0 0 0 \n\n开启所有必要的灯光后，下一张|cFFFFD700不起眼的字条|r会在中央生成。点击它。字条上写着……\n\n|cFFFFFFFF被囚禁了 1000 年。|r\n|cFFFFFFFF它必定会消磨心智。|r",
+		cn = "|cFFFFFFFF第2步：|r 这一步需要前往|cFFFFD700奥杜尔|r。前往|cFFFFD700XT-002拆解者|r的房间。走到地图左上角的垃圾堆处。你会看到地上有一具长着蓝色腿的损毁躯体。直视它的正上方，你会看到一个头部，上面有一根|cFFFFD700生锈的拉杆|r。点击拉杆，激活废料场中央的灯光。按照下面的图案点击每一盏灯。\n\n0 = 关     |cffcc33ff1|r = 开\n\n0 0 0 0 0 0 0 |cffcc33ff1 1 1 1 1 1|r 0 0 0 0 0 0 0 \n0 0 0 0 |cffcc33ff1|r 0 0 |cffcc33ff1 1 1 1 1 1|r 0 0 |cffcc33ff1|r 0 0 0 0 \n0 0 0 |cffcc33ff1 1 1|r 0 |cffcc33ff1 1 1 1 1 1|r 0 |cffcc33ff1 1 1|r 0 0 0 \n0 0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 0 \n0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 \n0 0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 0 \n0 0 0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 0 0 \n|cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r \n|cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r \n|cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r \n|cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r \n|cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r \n|cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r \n0 0 0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 0 0 \n0 0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 0 \n0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 \n0 0 |cffcc33ff1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1|r 0 0 \n0 0 0 |cffcc33ff1 1 1|r 0 |cffcc33ff1 1 1 1 1 1|r 0 |cffcc33ff1 1 1|r 0 0 0 \n0 0 0 0 |cffcc33ff1|r 0 0 |cffcc33ff1 1 1 1 1 1|r 0 0 |cffcc33ff1|r 0 0 0 0 \n0 0 0 0 0 0 0 |cffcc33ff1 1 1 1 1 1|r 0 0 0 0 0 0 0 \n\n开启所有必要的灯光后，下一张|cFFFFD700不起眼的字条|r会在中央生成。点击它。字条上写着……\n\n|cFFFFFFFF被囚禁了 1000 年。|r\n|cFFFFFFFF它必定会消磨心智。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local STEP_THIS_STEP_REQUIRES_VISITING_TEMPLE_OF_AHNQIRAJ_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第3步：|r 这一步需要前往|cFFFFD700安其拉神殿|r。一路穿过整个副本，经过|cFFFFD700克苏恩|r的房间，进入有三个商人的房间。看到三个商人后，走上楼梯，你会看到一张桌子，上面放着一个发光的|cFFFFD700心灵幼虫|r。点击|cFFFFD700心灵幼虫|r，启动一个类似于|cFFFFD700珠宝加工|r玩具的游戏。\n\n|cffcc33ff提示：按 Alt+Z 隐藏界面，然后滚动进入第一人称视角。你也可以使用鼠标右键旋转角色，以便更轻松地观察。|r\n\n你需要一直玩到能将五个大脑横向或纵向连成一线，或者达到某个未知的分数上限。只要继续玩下去，最终就会触发。|r",
+		cn = "|cFFFFFFFF第3步：|r 这一步需要前往|cFFFFD700安其拉神殿|r。一路穿过整个副本，经过|cFFFFD700克苏恩|r的房间，进入有三个商人的房间。看到三个商人后，走上楼梯，你会看到一张桌子，上面放着一个发光的|cFFFFD700心灵幼虫|r。点击|cFFFFD700心灵幼虫|r，启动一个类似于|cFFFFD700珠宝加工|r玩具的游戏。\n\n|cffcc33ff提示：按 Alt+Z 隐藏界面，然后滚动进入第一人称视角。你也可以使用鼠标右键旋转角色，以便更轻松地观察。|r\n\n你需要一直玩到能将五个大脑横向或纵向连成一线，或者达到某个未知的分数上限。只要继续玩下去，最终就会触发。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local STEP_THE_NEXT_INCONSPICUOUS_NOTE_WILL_SPAWN_ON_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第4步：|r 下一张|cFFFFD700不起眼的字条|r会刷新在桌子上。点击它。字条上写着……\r\r|cFFFFFFFF比深处更深。|r\r|cFFFFFFFF静候你的入座。|r",
+		cn = "|cFFFFFFFF第4步：|r 下一张|cFFFFD700不起眼的字条|r会刷新在桌子上。点击它。字条上写着……\r\r|cFFFFFFFF比深处更深。|r\r|cFFFFFFFF静候你的入座。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local STEP_FIRST_OBTAIN_A_SHADOWEAVE_MASK_NOTE_YOU_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第5步：|r 首先，获取一个|cFFFFD700暗纹面罩|r。|cffcc33ff注意：你需要的是实际物品；不能仅在角色上幻化。|r\n\n这一步需要前往深岩之洲。如果|cFFFFD700塞拉赞恩的王座|r的传送门可用，就使用它；否则飞往|cFFFFFFFF58.3, 25.6|r，你会看到一个通往|cFFFFD700崩裂深渊|r的洞口。\n\n进入洞穴后，骑上坐骑，越过|cFFFFD700巨型旋岩虫|r，进入洞穴的下一段。前往房间中央|cFFFFFFFF63.7, 22.6|r处的大灰岩，你会看到一个|cFFFFD700黑暗裂隙|r。点击它。点击后，会弹出一个警告，上面写着： \n\n|cffcc33ff“警告：你即将坠入黑暗裂隙。你可能再也无法爬出来。你确定要这么做吗？”|r\n\n进入裂隙后，你会看到一把椅子。走到椅子后面，点击|cFFFFD700脏污的铭牌|r。铭牌上写着…… \r\r|cFFFFFFFF霸权？|r\r|cFFFFFFFF得到……|r\r|cFFFFFFFF逃避……|r\r|cFFFFFFFF……醒来……|r\r\r这会在椅子的座位上生成一个|cFFFFD700奇怪的头骨|r。装备暗纹面罩并与|cFFFFD700奇怪的头骨|r互动，你会看到一场紫色的爆炸。|r",
+		cn = "|cFFFFFFFF第5步：|r 首先，获取一个|cFFFFD700暗纹面罩|r。|cffcc33ff注意：你需要的是实际物品；不能仅在角色上幻化。|r\n\n这一步需要前往深岩之洲。如果|cFFFFD700塞拉赞恩的王座|r的传送门可用，就使用它；否则飞往|cFFFFFFFF58.3, 25.6|r，你会看到一个通往|cFFFFD700崩裂深渊|r的洞口。\n\n进入洞穴后，骑上坐骑，越过|cFFFFD700巨型旋岩虫|r，进入洞穴的下一段。前往房间中央|cFFFFFFFF63.7, 22.6|r处的大灰岩，你会看到一个|cFFFFD700黑暗裂隙|r。点击它。点击后，会弹出一个警告，上面写着： \n\n|cffcc33ff“警告：你即将坠入黑暗裂隙。你可能再也无法爬出来。你确定要这么做吗？”|r\n\n进入裂隙后，你会看到一把椅子。走到椅子后面，点击|cFFFFD700脏污的铭牌|r。铭牌上写着…… \r\r|cFFFFFFFF霸权？|r\r|cFFFFFFFF得到……|r\r|cFFFFFFFF逃避……|r\r|cFFFFFFFF……醒来……|r\r\r这会在椅子的座位上生成一个|cFFFFD700奇怪的头骨|r。装备暗纹面罩并与|cFFFFD700奇怪的头骨|r互动，你会看到一场紫色的爆炸。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local STEP_THE_NEXT_INCONSPICUOUS_NOTE_SPAWNS_IN_FRONT_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第6步：|r 下一张|cFFFFD700不起眼的字条|r会刷新在椅子前方。点击它。字条上写着……\r\r|cFFFFFFFF当蒙影的代表可能出现之处。|r",
+		cn = "|cFFFFFFFF第6步：|r 下一张|cFFFFD700不起眼的字条|r会刷新在椅子前方。点击它。字条上写着……\r\r|cFFFFFFFF当蒙影的代表可能出现之处。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local STEP_THIS_STEP_REQUIRES_VISITING_GNOMEREGAN_NOTE_HORDE_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第7步：|r 这一步需要前往|cFFFFD700诺莫瑞根|r。 \n\n注意：部落玩家可以轻松抵达诺莫瑞根：从奥格瑞玛乘坐飞艇，并使用格罗姆高营地的传送器。双方阵营中完成了诺莫瑞根宠物对战地下城的玩家，可以在破碎群岛达拉然或《争霸艾泽拉斯》的阵营主城中与|cff006812马纳普夫|r交谈，直接传送到那里。\n\n进入副本后，一直向前走，然后跳入|cFFFFD700齿轮厅|r。从这里沿着蜿蜒的走廊前往|cFFFFD700发射舱|r。在|cFFFFD700发射舱|r和|cff863325群体打击者 9-60|r之间大约一半的位置，墙上会有一块名为|cFFFFD700操作说明|r的铭牌，以及一组 10 个|cFFFFD700数字控制台|r。点击操作说明。上面写着：\n\n|cFFFFFFFF0111011 00100 10010110 1010|r\n|cFFFFFFFF11110111 01100 01111111 01000|r\n|cFFFFFFFF01101011100101 1010010110 10111101|r\n|cFFFFFFFF11001 00111111 10010 01001001|r\n|cFFFFFFFF10000 011010010110100111010110|r\n|cFFFFFFFF01011011 11110 11110001 11111|r\n|cFFFFFFFF11100000 00010 11111111 01000|r\n|cFFFFFFFF10110111 10101 01111111 00001|r\n|cFFFFFFFF10101110 11111 00110000 01000|r\n|cFFFFFFFF101101010010101110010110|r\n\n|cFFFFFFFF180|r\n\n|cFFFFFFFF+1111111111|r\n\n将控制台设置为|cFFFFFFFF1222176597|r会使第五张|cFFFFD700不起眼的字条|r生成。\n\n|cffcc33ff注意：你可以分别将以下脚本用作“上”和“下”的宏：|r\n|cffcc33ff/script SelectGossipOption(1)|r\n|cffcc33ff/script SelectGossipOption(2)|r\n\n点击它。字条上写着……\n\n|cFFFFFFFF游戏和玩具都被遗弃了。|r\n|cFFFFFFFF当你尖叫着醒来时。|r",
+		cn = "|cFFFFFFFF第7步：|r 这一步需要前往|cFFFFD700诺莫瑞根|r。 \n\n注意：部落玩家可以轻松抵达诺莫瑞根：从奥格瑞玛乘坐飞艇，并使用格罗姆高营地的传送器。双方阵营中完成了诺莫瑞根宠物对战地下城的玩家，可以在破碎群岛达拉然或《争霸艾泽拉斯》的阵营主城中与|cff006812马纳普夫|r交谈，直接传送到那里。\n\n进入副本后，一直向前走，然后跳入|cFFFFD700齿轮厅|r。从这里沿着蜿蜒的走廊前往|cFFFFD700发射舱|r。在|cFFFFD700发射舱|r和|cff863325群体打击者 9-60|r之间大约一半的位置，墙上会有一块名为|cFFFFD700操作说明|r的铭牌，以及一组 10 个|cFFFFD700数字控制台|r。点击操作说明。上面写着：\n\n|cFFFFFFFF0111011 00100 10010110 1010|r\n|cFFFFFFFF11110111 01100 01111111 01000|r\n|cFFFFFFFF01101011100101 1010010110 10111101|r\n|cFFFFFFFF11001 00111111 10010 01001001|r\n|cFFFFFFFF10000 011010010110100111010110|r\n|cFFFFFFFF01011011 11110 11110001 11111|r\n|cFFFFFFFF11100000 00010 11111111 01000|r\n|cFFFFFFFF10110111 10101 01111111 00001|r\n|cFFFFFFFF10101110 11111 00110000 01000|r\n|cFFFFFFFF101101010010101110010110|r\n\n|cFFFFFFFF180|r\n\n|cFFFFFFFF+1111111111|r\n\n将控制台设置为|cFFFFFFFF1222176597|r会使第五张|cFFFFD700不起眼的字条|r生成。\n\n|cffcc33ff注意：你可以分别将以下脚本用作“上”和“下”的宏：|r\n|cffcc33ff/script SelectGossipOption(1)|r\n|cffcc33ff/script SelectGossipOption(2)|r\n\n点击它。字条上写着……\n\n|cFFFFFFFF游戏和玩具都被遗弃了。|r\n|cFFFFFFFF当你尖叫着醒来时。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local STEP_THIS_STEP_REQUIRES_VISITING_VALSHARAH_HEAD_TO_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第8步：|r 这一步需要前往|cFFFFD700瓦尔莎拉|r。前往|cFFFFFFFF66.0, 36.5|r。在|cff863325幽灵之爪|r旁边的房子里有一个|cFFFFD700梦魇肿瘤|r。点击它开始下一个谜题。\n\n|cffcc33ff提示：按 Alt+Z 隐藏界面，然后滚动进入第一人称视角。你也可以使用鼠标右键旋转角色，以便更轻松地观察。|r\n\n这个谜题类似于|cFFFFD700布林顿的电路设计教程|r或|cFFFFD700纳沙塔尔|r的魔网谜题。\n\n谜题的目标是解开所有线条，使它们互不相交并变成蓝色。完成后，另一张|cFFFFD700不起眼的字条|r会出现。点击它。字条上写着……\r\r|cFFFFFFFF你所寻找的就埋在深处。|r",
+		cn = "|cFFFFFFFF第8步：|r 这一步需要前往|cFFFFD700瓦尔莎拉|r。前往|cFFFFFFFF66.0, 36.5|r。在|cff863325幽灵之爪|r旁边的房子里有一个|cFFFFD700梦魇肿瘤|r。点击它开始下一个谜题。\n\n|cffcc33ff提示：按 Alt+Z 隐藏界面，然后滚动进入第一人称视角。你也可以使用鼠标右键旋转角色，以便更轻松地观察。|r\n\n这个谜题类似于|cFFFFD700布林顿的电路设计教程|r或|cFFFFD700纳沙塔尔|r的魔网谜题。\n\n谜题的目标是解开所有线条，使它们互不相交并变成蓝色。完成后，另一张|cFFFFD700不起眼的字条|r会出现。点击它。字条上写着……\r\r|cFFFFFFFF你所寻找的就埋在深处。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -179,7 +179,7 @@ local STEP_THIS_STEP_REQUIRES_VISITING_KUN_LAI_SUMMIT_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第9步：|r 这一步需要前往|cFFFFD700昆莱山|r。前往|cFFFFFFFF53.4, 49.0|r，那里是|cFFFFD700秘密之墓|r的入口。在墓穴最深处，一座高大的魔古雕像脚下会有一个|cFFFFD700瓮|r。点击它。\r\r|cffcc33ff警告：你即将吞下一位邪恶术士的骨灰。无法预料会发生什么。你非常确定要这么做吗？|r\n\n你将被传送到|cFFFFD700无尽大厅|r，必须想办法逃出去。\r\r1.（可选）下载插件|cFFFFFFFFLucid Nightmare Helper|r，它会在你探索时生成房间地图，并允许你标记每个房间里的特殊物品，帮助你通过无尽迷宫。\n2. 无尽大厅中的每个房间都一模一样，但有些门口会被石头堵住。\r3. 每个房间中央都有一座祭坛。符文会出现在祭坛上，宝珠则出现在两侧的火把上。\r4. 大多数房间里的火把都未点燃，也没有符文。\r5. 目标是找到一颗有色宝珠，然后将它带到对应颜色的符文处。\r6. 颜色分别是|cFFFFD700红、蓝、绿、黄、紫|r。\r\r|cffcc33ff注意：|r\n|cffcc33ff1. 不要在服务器重置前尝试。完成整个过程很容易花费数小时。\n|cffcc33ff2. 如果你在迷宫中遇到困难想要重置，必须离开该区域一小时。|r\n\n当你将所有宝珠与符文配对后，穿过任意一道门。下一个房间里，祭坛上会有一张新的|cFFFFD700不起眼的便笺|r。点击它。读完后转身走上楼梯离开迷宫。便笺上写着……\n\n|cFFFFFFFF道路已经开启。|r\n|cFFFFFFFF通往从未被诉说的最大秘密。|r\n|cFFFFFFFF为你的旅程画上圆满的句号。|r",
+		cn = "|cFFFFFFFF第9步：|r 这一步需要前往|cFFFFD700昆莱山|r。前往|cFFFFFFFF53.4, 49.0|r，那里是|cFFFFD700秘密之墓|r的入口。在墓穴最深处，一座高大的魔古雕像脚下会有一个|cFFFFD700瓮|r。点击它。\r\r|cffcc33ff警告：你即将吞下一位邪恶术士的骨灰。无法预料会发生什么。你非常确定要这么做吗？|r\n\n你将被传送到|cFFFFD700无尽大厅|r，必须想办法逃出去。\r\r1.（可选）下载插件|cFFFFFFFFLucid Nightmare Helper|r，它会在你探索时生成房间地图，并允许你标记每个房间里的特殊物品，帮助你通过无尽迷宫。\n2. 无尽大厅中的每个房间都一模一样，但有些门口会被石头堵住。\r3. 每个房间中央都有一座祭坛。符文会出现在祭坛上，宝珠则出现在两侧的火把上。\r4. 大多数房间里的火把都未点燃，也没有符文。\r5. 目标是找到一颗有色宝珠，然后将它带到对应颜色的符文处。\r6. 颜色分别是|cFFFFD700红、蓝、绿、黄、紫|r。\r\r|cffcc33ff注意：|r\n|cffcc33ff1. 不要在服务器重置前尝试。完成整个过程很容易花费数小时。\n|cffcc33ff2. 如果你在迷宫中遇到困难想要重置，必须离开该区域一小时。|r\n\n当你将所有宝珠与符文配对后，穿过任意一道门。下一个房间里，祭坛上会有一张新的|cFFFFD700不起眼的便笺|r。点击它。读完后转身走上楼梯离开迷宫。便笺上写着……\n\n|cFFFFFFFF道路已经开启。|r\n|cFFFFFFFF通往从未被诉说的最大秘密。|r\n|cFFFFFFFF为你的旅程画上圆满的句号。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -197,7 +197,7 @@ local STEP_THIS_STEP_REQUIRES_VISITING_DEADWIND_PASS_HEAD_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第10步：|r 这一步需要前往|cFFFFD700逆风小径|r。前往|cFFFFFFFF39.8, 73.6|r，那里是被遗忘的墓穴入口。\n\n进入后，沿楼梯向下进入|cFFFFD700被遗忘者之井|r。进入|cFFFFD700贫民步道|r走廊，一路前往|cFFFFD700被遗忘的墓穴。|r\n\n先向右转，再向右转回到|cFFFFD700贫民步道|r，然后在岔路口向右转，沿螺旋楼梯下去，再次回到|cFFFFD700被遗忘的墓穴|r。\n先向左转，再向左转进入|cFFFFD700不悔者之墓。|r\n打开大门，从右侧的洞跳下去（只下落一层，不要下两层）。走进|cFFFFD700罪犯之坑|r，|cFFFFD700解谜者的渴望|r就在那堆骸骨上面。\n\n|cffcc33ff注意：如果你正在进行术士痛苦专精神器任务且看不到解谜者的渴望，就必须放弃该任务以解决相位问题。\n\n恭喜你获得坐骑！|r\n\n我们还要感谢|cFFFFD700Secret Finding Discord|r解开了又一个谜题。",
+		cn = "|cFFFFFFFF第10步：|r 这一步需要前往|cFFFFD700逆风小径|r。前往|cFFFFFFFF39.8, 73.6|r，那里是被遗忘的墓穴入口。\n\n进入后，沿楼梯向下进入|cFFFFD700被遗忘者之井|r。进入|cFFFFD700贫民步道|r走廊，一路前往|cFFFFD700被遗忘的墓穴。|r\n\n先向右转，再向右转回到|cFFFFD700贫民步道|r，然后在岔路口向右转，沿螺旋楼梯下去，再次回到|cFFFFD700被遗忘的墓穴|r。\n先向左转，再向左转进入|cFFFFD700不悔者之墓。|r\n打开大门，从右侧的洞跳下去（只下落一层，不要下两层）。走进|cFFFFD700罪犯之坑|r，|cFFFFD700解谜者的渴望|r就在那堆骸骨上面。\n\n|cffcc33ff注意：如果你正在进行术士痛苦专精神器任务且看不到解谜者的渴望，就必须放弃该任务以解决相位问题。\n\n恭喜你获得坐骑！|r\n\n我们还要感谢|cFFFFD700Secret Finding Discord|r解开了又一个谜题。\n",
 		-- TODO: tw = "",
 	},
 });

@@ -53,7 +53,7 @@ local IN_AN_UNDERWATER_CAVE_FILLED_WITH_BLOODFIN_MURLOCS_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在一个满是|cFFFFD700血鳍鱼人|r的水下洞穴中。",
+		cn = "在一个满是|cFFFFD700血鳍鱼人|r的水下洞穴中。 ",
 		-- TODO: tw = "",
 	},
 });

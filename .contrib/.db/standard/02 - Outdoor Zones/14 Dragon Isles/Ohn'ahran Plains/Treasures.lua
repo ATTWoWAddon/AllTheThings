@@ -17,7 +17,7 @@ local YOU_NEED_FLOWERS_BUT_ONLY_CAN_BE_UP_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你需要5朵花，但在任意时刻最多只有2朵存在。建议切换位面。",
+		cn = "你需要5朵花，但在任意时刻最多只有2朵存在。建议切换位面。\n\n",
 		-- TODO: tw = "",
 	},
 });

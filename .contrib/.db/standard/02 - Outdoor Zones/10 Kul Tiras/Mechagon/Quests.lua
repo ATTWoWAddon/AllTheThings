@@ -89,7 +89,7 @@ local DEPENDING_ON_WHICH_CLUE_YOU_PICK_UP_THE_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "取决于你拾取的是哪条线索，此任务的后续任务会为|cFFf0ef00外界影响|r成就计入不同的成就条件。\n\n|cFFffffff土堆|r > |cFFefc400渐生的谜团|r\n|cFFffffff炉石卡牌|r > |cFFefc400英雄壮举之时|r > |cFFefc400卡牌出击|r\n|cFFffffff浸水的卷轴筒|r > |cFFefc400历史的烂摊子|r\n\n在进行任何后续任务时，|cFFcc4d38凝结的原油|r有几率掉落一个可开启|cFFefc400海盗？我讨厌那些家伙！|r任务的物品，|cFFcc4d38剧毒潜伏者|r也有几率掉落一个可开启|cFFefc400奇怪的发现|r任务的物品。",
+		cn = "取决于你拾取的是哪条线索，此任务的后续任务会为|cFFf0ef00外界影响|r成就计入不同的成就条件。\n\n|cFFffffff土堆|r > |cFFefc400渐生的谜团|r\n|cFFffffff炉石卡牌|r > |cFFefc400英雄壮举之时|r > |cFFefc400卡牌出击|r\n|cFFffffff浸水的卷轴筒|r > |cFFefc400历史的烂摊子|r\n\n在进行任何后续任务时，|cFFcc4d38凝结的原油|r有几率掉落一个可开启|cFFefc400海盗？我讨厌那些家伙！|r任务的物品，|cFFcc4d38剧毒潜伏者|r也有几率掉落一个可开启|cFFefc400奇怪的发现|r任务的物品。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local THE_CORRUPTED_DATA_DISC_IS_THE_QUEST_ITEM_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFF0070dd腐化的数据圆盘|r是“诺甘农圆盘”的任务物品，但在该任务开放的当天，你可以拾取另外四件物品。它们各自都有每日冷却时间，因此你可以用它们召唤4个数据异常体，然后放弃任务，并在第二天再次使用这些物品。\n\n如果圆盘能够召唤不止一个数据异常体，它们共享每日锁定，而你每天只能拾取两者中的一个。",
+		cn = "|cFF0070dd腐化的数据圆盘|r是“诺甘农圆盘”的任务物品，但在该任务开放的当天，你可以拾取另外四件物品。它们各自都有每日冷却时间，因此你可以用它们召唤4个数据异常体，然后放弃任务，并在第二天再次使用这些物品。\n\n如果圆盘能够召唤不止一个数据异常体，它们共享每日锁定，而你每天只能拾取两者中的一个。\n",
 		-- TODO: tw = "",
 	},
 });

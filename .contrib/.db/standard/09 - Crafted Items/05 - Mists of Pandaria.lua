@@ -53,7 +53,7 @@ local CAN_BE_FISHED_FROM_SCHOOLS_JEWEL_DANIO_REDBELLY_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可通过以下方式钓到：\n\n|cFFFfffff— 鱼群：|r 珠宝斑马鱼和红腹鳜鱼\n\n|cFFFfffff— 今日鱼类：|r 螳螂高原和锦绣谷\n\n|cFFFfffff— 内陆开阔水域：|r 螳螂高原和锦绣谷",
+		cn = "可通过以下方式钓到：\n\n|cFFFfffff— 鱼群：|r 珠宝斑马鱼和红腹鳜鱼\n\n|cFFFfffff— 今日鱼类：|r 螳螂高原和锦绣谷\n\n|cFFFfffff— 内陆开阔水域：|r 螳螂高原和锦绣谷\n",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local CAN_BE_FISHED_FROM_SCHOOLS_EMPEROR_SALMON_JADE_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可通过以下方式钓到：\n\n|cFFFfffff— 鱼群：|r 帝王鲑、翡翠肺鱼和卡桑琅匙吻鲟\n\n|cFFFfffff— 今日鱼类：|r 翡翠林、卡桑琅丛林和四风谷\n\n|cFFFfffff— 内陆开阔水域：|r 翡翠林、卡桑琅丛林和四风谷",
+		cn = "可通过以下方式钓到：\n\n|cFFFfffff— 鱼群：|r 帝王鲑、翡翠肺鱼和卡桑琅匙吻鲟\n\n|cFFFfffff— 今日鱼类：|r 翡翠林、卡桑琅丛林和四风谷\n\n|cFFFfffff— 内陆开阔水域：|r 翡翠林、卡桑琅丛林和四风谷\n",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local CAN_BE_FISHED_FROM_SCHOOLS_SPINEFISH_FISH_OF_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可通过以下方式钓到：\n\n|cFFFfffff— 鱼群：|r 刺脊鱼\n\n|cFFFfffff— 今日鱼类：|r 昆莱山\n\n|cFFFfffff— 煞染水域：|r 恐惧废土、昆莱山和螳螂高原",
+		cn = "可通过以下方式钓到：\n\n|cFFFfffff— 鱼群：|r 刺脊鱼\n\n|cFFFfffff— 今日鱼类：|r 昆莱山\n\n|cFFFfffff— 煞染水域：|r 恐惧废土、昆莱山和螳螂高原\n",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local CAN_BE_FISHED_FROM_SCHOOLS_GIANT_MANTIS_SHRIMP_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可通过以下方式钓到：\n\n|cFFFfffff— 鱼群：|r 巨型螳螂虾、礁石章鱼和虎纹丝足鲈\n\n|cFFFfffff— 今日鱼类：|r 恐惧废土、翡翠林和昆莱山\n\n|cFFFfffff— 内陆开阔水域：|r 昆莱山和迷雾栈道\n\n它也可以在大多数沿海开阔水域中钓到。",
+		cn = "可通过以下方式钓到：\n\n|cFFFfffff— 鱼群：|r 巨型螳螂虾、礁石章鱼和虎纹丝足鲈\n\n|cFFFfffff— 今日鱼类：|r 恐惧废土、翡翠林和昆莱山\n\n|cFFFfffff— 内陆开阔水域：|r 昆莱山和迷雾栈道\n\n它也可以在大多数沿海开阔水域中钓到。\n",
 		-- TODO: tw = "",
 	},
 });

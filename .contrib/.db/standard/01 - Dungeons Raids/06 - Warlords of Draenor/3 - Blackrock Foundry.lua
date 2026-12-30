@@ -37,7 +37,7 @@ local THE_QUESTGIVER_IS_HIDDEN_BEHIND_A_LOAD_OF_162C9_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "任务给予者藏在钢铁女武神右侧的一堆箱子和板条箱后面。\n\n完成此任务后，每周可以直接挑战英雄难度的黑手。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r",
+		cn = "任务给予者藏在钢铁女武神右侧的一堆箱子和板条箱后面。\n\n完成此任务后，每周可以直接挑战英雄难度的黑手。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r\n",
 		-- TODO: tw = "",
 	},
 });

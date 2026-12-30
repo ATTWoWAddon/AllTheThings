@@ -17,7 +17,7 @@ local REQUIRES_COMPLETING_A_MYTHIC_AND_LOOTING_THE_CHEST_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要完成一次 +4 史诗钥石地下城，并拾取地下城尽头的宝箱。",
+		cn = "需要完成一次 +4 史诗钥石地下城，并拾取地下城尽头的宝箱。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -35,7 +35,7 @@ local REQUIRES_COMPLETING_A_MYTHIC_AND_LOOTING_THE_CHEST_C561A_DESCRIPTION = cre
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要完成一次 +7 史诗钥石地下城，并拾取地下城尽头的宝箱。",
+		cn = "需要完成一次 +7 史诗钥石地下城，并拾取地下城尽头的宝箱。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local THE_AMOUNT_OF_FOCUSED_LIFE_ANIMA_YOU_RECEIVE_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你从每周宝箱中获得的|cff9832df聚焦生命心能|r数量取决于你上周完成的最高史诗钥石地下城。\n\n+2 至 +3 - 1\n+4 至 +6 - 2\n+7 至 +9 - 3\n+10 至 +14 - 5\n+15 或更高 - 8\n\n如果你已经获得了 3 级史诗钥石精华，你将从每周宝箱中获得更多心能。",
+		cn = "你从每周宝箱中获得的|cff9832df聚焦生命心能|r数量取决于你上周完成的最高史诗钥石地下城。\n\n+2 至 +3 - 1\n+4 至 +6 - 2\n+7 至 +9 - 3\n+10 至 +14 - 5\n+15 或更高 - 8\n\n如果你已经获得了 3 级史诗钥石精华，你将从每周宝箱中获得更多心能。\n",
 		-- TODO: tw = "",
 	},
 });

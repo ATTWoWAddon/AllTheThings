@@ -13,7 +13,7 @@ UPGRADE_COST_LFR_CREST_RECEIVE_NORMAL_CREST_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cff4caf50 -- 升级 --|r\n\n消耗：随机团队纹章\n获得：普通纹章",
+		cn = "\n|cff4caf50 -- 升级 --|r\n\n消耗：随机团队纹章\n获得：普通纹章",
 		-- TODO: tw = "",
 	},
 });

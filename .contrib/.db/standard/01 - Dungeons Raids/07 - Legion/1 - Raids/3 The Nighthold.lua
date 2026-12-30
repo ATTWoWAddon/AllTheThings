@@ -37,7 +37,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_12AB0_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周可以直接挑战普通难度的魔剑士奥鲁瑞尔、克洛苏斯和/或艾利桑德。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r",
+		cn = "完成此任务后，每周可以直接挑战普通难度的魔剑士奥鲁瑞尔、克洛苏斯和/或艾利桑德。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -55,7 +55,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_74E8F_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周可以直接挑战英雄难度的魔剑士奥鲁瑞尔、克洛苏斯和/或艾利桑德。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r",
+		cn = "完成此任务后，每周可以直接挑战英雄难度的魔剑士奥鲁瑞尔、克洛苏斯和/或艾利桑德。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -73,7 +73,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_4B444_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周可以直接挑战史诗难度的魔剑士奥鲁瑞尔、克洛苏斯和/或艾利桑德。",
+		cn = "完成此任务后，每周可以直接挑战史诗难度的魔剑士奥鲁瑞尔、克洛苏斯和/或艾利桑德。\n",
 		-- TODO: tw = "",
 	},
 });

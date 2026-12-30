@@ -17,7 +17,7 @@ local PRESSING_CTRL_LEFT_CLICK_WILL_ALLOW_YOU_TO_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "按住|cFFFFD700CTRL + 左键|r即可预览对应的外观与配色。",
+		cn = "\n按住|cFFFFD700CTRL + 左键|r即可预览对应的外观与配色。\n\n",
 		-- TODO: tw = "",
 	},
 });

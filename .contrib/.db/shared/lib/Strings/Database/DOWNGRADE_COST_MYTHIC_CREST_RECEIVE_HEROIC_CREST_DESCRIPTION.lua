@@ -13,7 +13,7 @@ DOWNGRADE_COST_MYTHIC_CREST_RECEIVE_HEROIC_CREST_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cffff0000 -- 降级 --|r\n\n消耗：史诗纹章\n获得：英雄纹章",
+		cn = "\n|cffff0000 -- 降级 --|r\n\n消耗：史诗纹章\n获得：英雄纹章",
 		-- TODO: tw = "",
 	},
 });

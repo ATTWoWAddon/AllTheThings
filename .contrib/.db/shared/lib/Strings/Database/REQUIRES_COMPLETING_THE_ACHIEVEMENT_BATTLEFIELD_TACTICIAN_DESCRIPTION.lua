@@ -13,7 +13,7 @@ REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLEFIELD_TACTICIAN_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要完成成就|cffffff00战场战术家|r。",
+		cn = "需要完成成就|cffffff00战场战术家|r。\n",
 		-- TODO: tw = "",
 	},
 });

@@ -35,7 +35,7 @@ local TO_SUMMON_POSTMASTER_MALOWN_FIND_A_DISCARDED_LETTER_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要召唤邮差马龙，请在给出的坐标之一的地面上找到一封被丢弃的信件，并将其放入|cFFFfffff57.8, 13.6|r的邮箱中。",
+		cn = "要召唤邮差马龙，请在给出的坐标之一的地面上找到一封被丢弃的信件，并将其放入|cFFFfffff57.8, 13.6|r的邮箱中。\n",
 		-- TODO: tw = "",
 	},
 });

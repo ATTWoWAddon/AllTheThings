@@ -13,7 +13,7 @@ REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLEFIELD_BRAWLER_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要完成成就|cffffff00战场格斗家|r。",
+		cn = "需要完成成就|cffffff00战场格斗家|r。\n",
 		-- TODO: tw = "",
 	},
 });

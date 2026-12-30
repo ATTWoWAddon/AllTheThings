@@ -35,7 +35,7 @@ local SUMMON_UUNA_AND_WAIT_FOR_HER_TO_SAY_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "1. 召唤乌娜，等待她说出以下台词之一：\n'|cffffffff妈妈？妈妈！为什么这里这么黑？这里好可怕……|r'\n'|cffffffff有人能听到我说话吗？|r'\n'|cffffffff好、好、好冷……|r'",
+		cn = "1. 召唤乌娜，等待她说出以下台词之一：\n'|cffffffff妈妈？妈妈！为什么这里这么黑？这里好可怕……|r'\n'|cffffffff有人能听到我说话吗？|r'\n'|cffffffff好、好、好冷……|r'\n",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local WHISTLE_AT_UUNA_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "2. 对乌娜使用|cffffffff/whistle|r。",
+		cn = "2. 对乌娜使用|cffffffff/whistle|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local WHEN_SHE_ASKS_YOU_QUESTIONS_ROAR_AT_HER_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "3. 当她向你提问时，对她使用|cffffffff/roar|r。",
+		cn = "3. 当她向你提问时，对她使用|cffffffff/roar|r。\n",
 		-- TODO: tw = "",
 	},
 });

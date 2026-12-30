@@ -13,7 +13,7 @@ DOWNGRADE_COST_NORMAL_CREST_RECEIVE_LFR_CREST_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cffff0000 -- 降级 --|r\n\n消耗：普通纹章\n获得：随机团队纹章",
+		cn = "\n|cffff0000 -- 降级 --|r\n\n消耗：普通纹章\n获得：随机团队纹章",
 		-- TODO: tw = "",
 	},
 });

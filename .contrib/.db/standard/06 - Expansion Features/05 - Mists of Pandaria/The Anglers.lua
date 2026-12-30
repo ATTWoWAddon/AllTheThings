@@ -35,7 +35,7 @@ local FOUND_WHILE_FISHING_IN_ANY_INLAND_BODY_OF_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在潘达利亚任意内陆水域钓鱼时获得。",
+		cn = "在潘达利亚任意内陆水域钓鱼时获得。\n\n",
 		-- TODO: tw = "",
 	},
 });

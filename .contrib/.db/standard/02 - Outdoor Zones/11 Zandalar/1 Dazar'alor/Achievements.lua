@@ -35,7 +35,7 @@ local TRAVEL_TO_THE_COORDINATES_PROVIDED_AND_CLICK_THE_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "前往给出的坐标并点击图腾，这是获得该成就最简便的方法。\n\n需要与帕库结盟。你可以与达萨罗(50.7, 35.2)的编年史官阿什塔里交谈来切换洛阿。",
+		cn = "前往给出的坐标并点击图腾，这是获得该成就最简便的方法。\n\n需要与帕库结盟。你可以与达萨罗(50.7, 35.2)的编年史官阿什塔里交谈来切换洛阿。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local YOU_CAN_GET_THIS_ACHIEVEMENT_EASILY_BY_RUNNING_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在给出的坐标处，在两座图腾之间来回奔跑即可轻松获得此成就。\n\n需要与贡克结盟。你可以与达萨罗(50.7, 35.2)的编年史官阿什塔里交谈来切换洛阿。",
+		cn = "在给出的坐标处，在两座图腾之间来回奔跑即可轻松获得此成就。\n\n需要与贡克结盟。你可以与达萨罗(50.7, 35.2)的编年史官阿什塔里交谈来切换洛阿。\n",
 		-- TODO: tw = "",
 	},
 });

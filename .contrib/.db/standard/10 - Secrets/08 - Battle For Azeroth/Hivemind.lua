@@ -35,7 +35,7 @@ local STEP_PURCHASE_TALISMAN_OF_TRUE_TREASURE_TRACKING_THIS_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第1步：|r 购买|cFFFFD700正牌寻宝护符|r。可以从|cFFFFD700格里伏塔|r处买到，他身在|cFFFFD700沙塔斯城|r，具体位置为|cFFFFFFFF65.6, 69.3|r，售价 35金币",
+		cn = "|cFFFFFFFF第1步：|r 购买|cFFFFD700正牌寻宝护符|r。可以从|cFFFFD700格里伏塔|r处买到，他身在|cFFFFD700沙塔斯城|r，具体位置为|cFFFFFFFF65.6, 69.3|r，售价 35金币\n",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local OBTAINING_THIS_MONOCLE_REQUIRES_READING_MANY_LETTERS_SPREAD_DESCRIPTION = 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "获得这副单片眼镜需要阅读散落在艾泽拉斯各处的许多信件。\n\n***你必须按列出的顺序与所有信件交互，才能推进这个谜题！***",
+		cn = "获得这副单片眼镜需要阅读散落在艾泽拉斯各处的许多信件。\n\n***你必须按列出的顺序与所有信件交互，才能推进这个谜题！***\n",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local LETTER_THE_START_OF_THIS_PUZZLE_IS_THE_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第1封信：|r 这个谜题的起点是|cFFFFD700格雷厄姆女士的来信|r，它散发着蓝色光环，位于|cFFFFD700格里伏塔|r身后，可以与之交互。点击它。信上写着……\r\r|cFFFFFFFF成功点燃黄蜂的关键因素，是一场扎实可靠的广告宣传。|r",
+		cn = "|cFFFFFFFF第1封信：|r 这个谜题的起点是|cFFFFD700格雷厄姆女士的来信|r，它散发着蓝色光环，位于|cFFFFD700格里伏塔|r身后，可以与之交互。点击它。信上写着……\r\r|cFFFFFFFF成功点燃黄蜂的关键因素，是一场扎实可靠的广告宣传。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local LETTER_GO_TO_IN_HIGHMOUNTAIN_THE_LETTER_FROM_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第2封信：|r 前往|cFFFFFFFF57.4, 27.9|r，就在|cFFFFD700至高岭|r。|cFFFFD700格雷厄姆女士的来信|r位于其中一顶帐篷里，放在南瓜旁边的箱子上。点击它。信上写着……\n\n|cFFFFFFFF在盖伊为自然开出的所有疗方中，最能带来解脱的是死亡。|r",
+		cn = "|cFFFFFFFF第2封信：|r 前往|cFFFFFFFF57.4, 27.9|r，就在|cFFFFD700至高岭|r。|cFFFFD700格雷厄姆女士的来信|r位于其中一顶帐篷里，放在南瓜旁边的箱子上。点击它。信上写着……\n\n|cFFFFFFFF在盖伊为自然开出的所有疗方中，最能带来解脱的是死亡。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local LETTER_GO_TO_KARAZHAN_OLD_IN_DEADWIND_PASS_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第3封信：|r 前往|cFFFFD700卡拉赞（旧）|r，它位于|cFFFFD700逆风小径|r。第三封信位于|cFFFFD700麦迪文的房间|r，也就是象棋事件之后、通往玛克扎尔王子的楼梯处。信件放在麦迪文用来撰写卷轴和施展法术的椅子上，字面意义上就是守护者的座位。点击它。信上写着……\n\n|cFFFFFFFF我目瞪口呆地坐着，看着那只最狡猾的老鼠在不到一小时内第三次伸手去够奶酪。|r",
+		cn = "|cFFFFFFFF第3封信：|r 前往|cFFFFD700卡拉赞（旧）|r，它位于|cFFFFD700逆风小径|r。第三封信位于|cFFFFD700麦迪文的房间|r，也就是象棋事件之后、通往玛克扎尔王子的楼梯处。信件放在麦迪文用来撰写卷轴和施展法术的椅子上，字面意义上就是守护者的座位。点击它。信上写着……\n\n|cFFFFFFFF我目瞪口呆地坐着，看着那只最狡猾的老鼠在不到一小时内第三次伸手去够奶酪。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local LETTER_GO_TO_RAZORFEN_DOWNS_IN_THOUSAND_NEEDLES_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第4封信：|r 前往|cFFFFD700剃刀高地|r，它位于|cFFFFD700千针石林|r。下一封|cFFFFD700格雷厄姆女士的来信|r位于倒数第二个首领|cFFFFD700亡语者布莱克松|r身后的干草箱上。它会在桌子上刷新。点击它。便笺上写着……\r\r|cFFFFFFFF辛女士将陪你走过冥界最漫长的街道。|r",
+		cn = "|cFFFFFFFF第4封信：|r 前往|cFFFFD700剃刀高地|r，它位于|cFFFFD700千针石林|r。下一封|cFFFFD700格雷厄姆女士的来信|r位于倒数第二个首领|cFFFFD700亡语者布莱克松|r身后的干草箱上。它会在桌子上刷新。点击它。便笺上写着……\r\r|cFFFFFFFF辛女士将陪你走过冥界最漫长的街道。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -179,7 +179,7 @@ local LETTER_GO_TO_IN_MOUNT_HYJAL_THE_NEXT_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第5封信：|r 前往|cFFFFFFFF44.3, 47.3|r，就在|cFFFFD700海加尔山|r。下一封|cFFFFD700格雷厄姆女士的来信|r位于作为她神殿的那棵树最高层的桌子上。点击它。便笺上写着……\r\r|cFFFFFFFF精英冠军们将凭借最强大的足球俱乐部统治世界。|r",
+		cn = "|cFFFFFFFF第5封信：|r 前往|cFFFFFFFF44.3, 47.3|r，就在|cFFFFD700海加尔山|r。下一封|cFFFFD700格雷厄姆女士的来信|r位于作为她神殿的那棵树最高层的桌子上。点击它。便笺上写着……\r\r|cFFFFFFFF精英冠军们将凭借最强大的足球俱乐部统治世界。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -197,7 +197,7 @@ local LETTER_GO_TO_IN_ICECROWN_THE_NEXT_LETTER_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第6封信：|r 前往|cFFFFFFFF70.8, 73.3|r，就在|cFFFFD700冰冠冰川|r。下一封|cFFFFD700格雷厄姆女士的来信|r位于水坝上一根尖刺的顶端。点击它。便笺上写着……\r\r|cFFFFFFFF主题：掌握正弦波的法典。|r",
+		cn = "|cFFFFFFFF第6封信：|r 前往|cFFFFFFFF70.8, 73.3|r，就在|cFFFFD700冰冠冰川|r。下一封|cFFFFD700格雷厄姆女士的来信|r位于水坝上一根尖刺的顶端。点击它。便笺上写着……\r\r|cFFFFFFFF主题：掌握正弦波的法典。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -215,7 +215,7 @@ local LETTER_GO_TO_IN_TOWNLONG_STEPPES_THE_FINAL_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第7封信：|r 前往|cFFFFFFFF37.7, 63.0|r，就在|cFFFFD700螳螂高原|r。最后一封|cFFFFD700格雷厄姆女士的来信|r位于神殿后部的一口钟附近。点击它。便笺上写着……\r\r|cFFFFFFFF老鼠长了唇裂时，看起来多么悲伤。\n\n祝你成功，\n~安娜|r",
+		cn = "|cFFFFFFFF第7封信：|r 前往|cFFFFFFFF37.7, 63.0|r，就在|cFFFFD700螳螂高原|r。最后一封|cFFFFD700格雷厄姆女士的来信|r位于神殿后部的一口钟附近。点击它。便笺上写着……\r\r|cFFFFFFFF老鼠长了唇裂时，看起来多么悲伤。\n\n祝你成功，\n~安娜|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -233,7 +233,7 @@ local THE_GIFT_GO_TO_IN_COLDARRA_BOREAN_TUNDRA_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF礼物：|r 前往|cFFFFFFFF27.6, 27.1|r，就在|cFFFFD700北风苔原的考达拉|r。|cFFFFFFFF蓝水晶单片眼镜|r位于魔枢最高层圆环上的一个容器里。",
+		cn = "|cFFFFFFFF礼物：|r 前往|cFFFFFFFF27.6, 27.1|r，就在|cFFFFD700北风苔原的考达拉|r。|cFFFFFFFF蓝水晶单片眼镜|r位于魔枢最高层圆环上的一个容器里。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -251,7 +251,7 @@ local GO_TO_SKYREACH_IN_SPIRES_OF_ARAK_BEHIND_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "前往|cFFFFD700通天峰|r，它位于|cFFFFD700阿兰卡峰林|r。在副本最终首领|cFFFFD700高阶贤者维里克斯|r的后方，你会找到一个可以交互的控制台。使用四个发光的黄色小球让太阳在棋盘上移动（例如，北边的球会让太阳向上移动）。\n\n你必须移动太阳的方向和顺序如下：\n\n|cFFFFFFFF右 -> 上 -> 下 -> 上 -> 右 -> 右 -> 上 -> 左 -> 下 -> 上 -> 左 -> 下|r\n\n拾取生成的宝箱，即可获得|cFFFFFFFF绿水晶单片眼镜|r",
+		cn = "前往|cFFFFD700通天峰|r，它位于|cFFFFD700阿兰卡峰林|r。在副本最终首领|cFFFFD700高阶贤者维里克斯|r的后方，你会找到一个可以交互的控制台。使用四个发光的黄色小球让太阳在棋盘上移动（例如，北边的球会让太阳向上移动）。\n\n你必须移动太阳的方向和顺序如下：\n\n|cFFFFFFFF右 -> 上 -> 下 -> 上 -> 右 -> 右 -> 上 -> 左 -> 下 -> 上 -> 左 -> 下|r\n\n拾取生成的宝箱，即可获得|cFFFFFFFF绿水晶单片眼镜|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -269,7 +269,7 @@ local FISH_NPCS_ACROSS_VASHJIR_SELL_SEA_THEMED_CURRENCIES_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "瓦丝琪尔各处的鱼类非玩家角色出售以海洋为主题的货币，这些货币需要在不同的非玩家角色之间兑换，才能获得购买|cFFFFD700红水晶单片眼镜|r所需的货币。\n\n这些货币会在一段时间后过期，因此建议按照列出的顺序购买物品。",
+		cn = "瓦丝琪尔各处的鱼类非玩家角色出售以海洋为主题的货币，这些货币需要在不同的非玩家角色之间兑换，才能获得购买|cFFFFD700红水晶单片眼镜|r所需的货币。\n\n这些货币会在一段时间后过期，因此建议按照列出的顺序购买物品。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -287,7 +287,7 @@ local EXCHANGE_THE_FOLLOWING_ITEMS_WITH_THE_NPC_UNTIL_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "用以下物品与该非玩家角色兑换，直到获得 5 份|cFFFFD700闪耀鱼人润肤乳|r。",
+		cn = "用以下物品与该非玩家角色兑换，直到获得 5 份|cFFFFD700闪耀鱼人润肤乳|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -305,7 +305,7 @@ local EXCHANGE_THE_FOLLOWING_ITEMS_WITH_THE_NPC_UNTIL_23E1A_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "用以下物品与该非玩家角色兑换，直到获得 50 份|cFFFFD700闪鳃闪光粉|r。",
+		cn = "用以下物品与该非玩家角色兑换，直到获得 50 份|cFFFFD700闪鳃闪光粉|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -323,7 +323,7 @@ local STEP_PURCHASE_SEASHELL_FROM_SIR_FINLEY_MRRGGLTON_AT_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第1步：|r 购买 500 个|cFFFFD700贝壳|r，出售者是|cFFFFD700芬利·莫格顿爵士|r，他位于|cFFFFFFFF44.6, 20.2|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。",
+		cn = "|cFFFFFFFF第1步：|r 购买 500 个|cFFFFD700贝壳|r，出售者是|cFFFFD700芬利·莫格顿爵士|r，他位于|cFFFFFFFF44.6, 20.2|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -341,7 +341,7 @@ local STEP_PURCHASE_CAVITY_FREE_GREAT_SHARK_TOOTH_FROM_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第2步：|r 购买 100 颗|cFFFFD700无蛀牙的巨型鲨鱼牙齿|r，出售者是|cFFFFD700暴躁的紫鳞鱼|r，他位于|cFFFFFFFF39.9, 77.6|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n该非玩家角色在光渊海峡的海底附近游弋。",
+		cn = "|cFFFFFFFF第2步：|r 购买 100 颗|cFFFFD700无蛀牙的巨型鲨鱼牙齿|r，出售者是|cFFFFD700暴躁的紫鳞鱼|r，他位于|cFFFFFFFF39.9, 77.6|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n该非玩家角色在光渊海峡的海底附近游弋。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -359,7 +359,7 @@ local STEP_PURCHASE_RAZOREEL_LARVA_FROM_MANTA_STARGAZER_AT_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第3步：|r 购买 50 只|cFFFFD700剃刀鳗幼虫|r，出售者是|cFFFFD700观星蝠鲼|r，他位于|cFFFFFFFF54.3, 24.5|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n该非玩家角色靠近海面，在烁光石窟附近徘徊。",
+		cn = "|cFFFFFFFF第3步：|r 购买 50 只|cFFFFD700剃刀鳗幼虫|r，出售者是|cFFFFD700观星蝠鲼|r，他位于|cFFFFFFFF54.3, 24.5|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n该非玩家角色靠近海面，在烁光石窟附近徘徊。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -377,7 +377,7 @@ local STEP_PURCHASE_WELL_FED_DOCTOR_FISH_FROM_LIL_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第4步：|r 购买 250 条|cFFFFD700饱食的医生鱼|r，出售者是|cFFFFD700小鲸鱼|r，他位于|cFFFFFFFF69.0, 47.86|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n该非玩家角色靠近海底，就在瑟尔萨莱神殿废墟旁边。",
+		cn = "|cFFFFFFFF第4步：|r 购买 250 条|cFFFFD700饱食的医生鱼|r，出售者是|cFFFFD700小鲸鱼|r，他位于|cFFFFFFFF69.0, 47.86|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n该非玩家角色靠近海底，就在瑟尔萨莱神殿废墟旁边。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -395,7 +395,7 @@ local STEP_PURCHASE_FRESHLY_MOLTED_CRAB_SKIN_FROM_GLOOMY_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第5步：|r 购买 10 个|cFFFFD700刚蜕下的蟹壳|r，出售者是|cFFFFD700忧郁蓝鳍鱼|r，他位于|cFFFFFFFF65.9, 43.2|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n该非玩家角色位于海底，在深渊裂口的西南方向游动。",
+		cn = "|cFFFFFFFF第5步：|r 购买 10 个|cFFFFD700刚蜕下的蟹壳|r，出售者是|cFFFFD700忧郁蓝鳍鱼|r，他位于|cFFFFFFFF65.9, 43.2|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n该非玩家角色位于海底，在深渊裂口的西南方向游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -413,7 +413,7 @@ local STEP_PURCHASE_GLITTERGILL_GLITTER_FROM_OL_FISHBREATH_AT_DESCRIPTION = crea
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第6步：|r 购买 50 份|cFFFFD700闪鳃闪光粉|r，出售者是|cFFFFD700老鱼腥|r，他位于|cFFFFFFFF60.3, 58.5|r，具体在瓦丝琪尔的|cFFFFD700柯尔普萨之森|r。\n该非玩家角色靠近海面，在虎鲸坟场的浮游生物周围游动。",
+		cn = "|cFFFFFFFF第6步：|r 购买 50 份|cFFFFD700闪鳃闪光粉|r，出售者是|cFFFFD700老鱼腥|r，他位于|cFFFFFFFF60.3, 58.5|r，具体在瓦丝琪尔的|cFFFFD700柯尔普萨之森|r。\n该非玩家角色靠近海面，在虎鲸坟场的浮游生物周围游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -431,7 +431,7 @@ local EXCHANGE_THE_FOLLOWING_ITEMS_WITH_THE_NPC_UNTIL_DE20F_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "用以下物品与该非玩家角色兑换，直到获得 40 份|cFFFFD700共生浮游生物|r。",
+		cn = "用以下物品与该非玩家角色兑换，直到获得 40 份|cFFFFD700共生浮游生物|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -449,7 +449,7 @@ local STEP_PURCHASE_SEASHELL_FROM_SIR_FINLEY_MRRGGLTON_AT_125EF_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第1步：|r 购买 80 个|cFFFFD700贝壳|r，出售者是|cFFFFD700芬利·莫格顿爵士|r，他位于|cFFFFFFFF44.6, 20.2|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。",
+		cn = "|cFFFFFFFF第1步：|r 购买 80 个|cFFFFD700贝壳|r，出售者是|cFFFFD700芬利·莫格顿爵士|r，他位于|cFFFFFFFF44.6, 20.2|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -467,7 +467,7 @@ local STEP_PURCHASE_GIANT_GIANT_TOENAIL_CLIPPING_FROM_GLOOMY_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第2步：|r 购买 2 片|cFFFFD700巨型巨人的趾甲剪片|r，出售者是|cFFFFD700忧郁蓝鳍鱼|r，他位于|cFFFFFFFF65.9, 43.2|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色位于海底，在深渊裂口的西南方向游动。",
+		cn = "|cFFFFFFFF第2步：|r 购买 2 片|cFFFFD700巨型巨人的趾甲剪片|r，出售者是|cFFFFD700忧郁蓝鳍鱼|r，他位于|cFFFFFFFF65.9, 43.2|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色位于海底，在深渊裂口的西南方向游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -485,7 +485,7 @@ local STEP_PURCHASE_MAKRURA_EYE_FROM_LITTLE_CARP_AT_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第3步：|r 购买 4 只|cFFFFD700龙虾人眼睛|r，出售者是|cFFFFD700小鲤鱼|r，他位于|cFFFFFFFF45.8, 17.0|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色靠近海底，在深鳍山脊一带游动。",
+		cn = "|cFFFFFFFF第3步：|r 购买 4 只|cFFFFD700龙虾人眼睛|r，出售者是|cFFFFD700小鲤鱼|r，他位于|cFFFFFFFF45.8, 17.0|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色靠近海底，在深鳍山脊一带游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -503,7 +503,7 @@ local STEP_PURCHASE_ACCIDENTALLY_SEVERED_SEAHORSE_FIN_FROM_VOLATILE_DESCRIPTION 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第4步：|r 购买 1 片|cFFFFD700意外断落的海马鳍|r，出售者是|cFFFFD700暴躁的紫鳞鱼|r，他位于|cFFFFFFFF39.9, 77.6|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在光渊海峡的海底附近游弋。",
+		cn = "|cFFFFFFFF第4步：|r 购买 1 片|cFFFFD700意外断落的海马鳍|r，出售者是|cFFFFD700暴躁的紫鳞鱼|r，他位于|cFFFFFFFF39.9, 77.6|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在光渊海峡的海底附近游弋。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -521,7 +521,7 @@ local STEP_PURCHASE_SHINY_SEA_SERPENT_SCALE_FROM_CRIMSON_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第5步：|r 购买 3 片|cFFFFD700闪亮的海蛇鳞片|r，出售者是|cFFFFD700赤红怒鱼|r，他位于|cFFFFFFFF53.8, 89.1|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海底，在贝耶拉兰山左侧游动。",
+		cn = "|cFFFFFFFF第5步：|r 购买 3 片|cFFFFD700闪亮的海蛇鳞片|r，出售者是|cFFFFD700赤红怒鱼|r，他位于|cFFFFFFFF53.8, 89.1|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海底，在贝耶拉兰山左侧游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -539,7 +539,7 @@ local STEP_PURCHASE_SYMBIOTIC_PLANKTON_FROM_MANTA_STARGAZER_AT_DESCRIPTION = cre
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第6步：|r 购买 40 份|cFFFFD700共生浮游生物|r，出售者是|cFFFFD700观星蝠鲼|r，他位于|cFFFFFFFF53.8, 23.4|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海面，在烁光石窟附近徘徊。\n\n你只需要 2 片鳞片，多出来的可以放着等它消失。",
+		cn = "|cFFFFFFFF第6步：|r 购买 40 份|cFFFFD700共生浮游生物|r，出售者是|cFFFFD700观星蝠鲼|r，他位于|cFFFFFFFF53.8, 23.4|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海面，在烁光石窟附近徘徊。\n\n你只需要 2 片鳞片，多出来的可以放着等它消失。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -557,7 +557,7 @@ local EXCHANGE_THE_GLITTERGILL_GLITTER_AND_SYMBIOTIC_PLANKTON_FOR_DESCRIPTION = 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "将|cFFFFD700闪鳃闪光粉|r和|cFFFFD700共生浮游生物|r兑换成 5 份|cFFFFD700闪耀鱼人润肤乳|r，交易对象是|cFFFFD700芬利·莫格顿爵士|r，他位于|cFFFFFFFF44.6, 20.2|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。",
+		cn = "将|cFFFFD700闪鳃闪光粉|r和|cFFFFD700共生浮游生物|r兑换成 5 份|cFFFFD700闪耀鱼人润肤乳|r，交易对象是|cFFFFD700芬利·莫格顿爵士|r，他位于|cFFFFFFFF44.6, 20.2|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -575,7 +575,7 @@ local EXCHANGE_THE_FOLLOWING_ITEMS_WITH_THE_NPC_UNTIL_7F097_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "用以下物品与该非玩家角色兑换，直到获得 5 份|cFFFFD700强效腹足动物黏液|r。",
+		cn = "用以下物品与该非玩家角色兑换，直到获得 5 份|cFFFFD700强效腹足动物黏液|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -593,7 +593,7 @@ local STEP_PURCHASE_SEASHELL_FROM_SIR_FINLEY_MRRGGLTON_AT_A0412_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第1步：|r 购买 300 个|cFFFFD700贝壳|r，出售者是|cFFFFD700芬利·莫格顿爵士|r，他位于|cFFFFFFFF44.6, 20.2|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。",
+		cn = "|cFFFFFFFF第1步：|r 购买 300 个|cFFFFD700贝壳|r，出售者是|cFFFFD700芬利·莫格顿爵士|r，他位于|cFFFFFFFF44.6, 20.2|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -611,7 +611,7 @@ local STEP_PURCHASE_VANTUS_BLACK_SQUID_INK_FROM_OL_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第2步：|r 购买 30 瓶|cFFFFD700万图斯黑鱿鱼墨汁|r，出售者是|cFFFFD700老鱼腥|r，他位于|cFFFFFFFF60.6, 60.0|r，具体在瓦丝琪尔的|cFFFFD700柯尔普萨之森|r。\n\n该非玩家角色靠近海面，在虎鲸坟场的浮游生物周围游动。",
+		cn = "|cFFFFFFFF第2步：|r 购买 30 瓶|cFFFFD700万图斯黑鱿鱼墨汁|r，出售者是|cFFFFD700老鱼腥|r，他位于|cFFFFFFFF60.6, 60.0|r，具体在瓦丝琪尔的|cFFFFD700柯尔普萨之森|r。\n\n该非玩家角色靠近海面，在虎鲸坟场的浮游生物周围游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -629,7 +629,7 @@ local STEP_PURCHASE_SUPER_SLICK_EEL_SLIME_FROM_THE_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第3步：|r 购买 30 份|cFFFFD700超滑鳗鱼黏液|r，出售者是|cFFFFD700黑鱼|r，他位于|cFFFFFFFF15.3, 83.5|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在废弃礁石的西南角附近。",
+		cn = "|cFFFFFFFF第3步：|r 购买 30 份|cFFFFD700超滑鳗鱼黏液|r，出售者是|cFFFFD700黑鱼|r，他位于|cFFFFFFFF15.3, 83.5|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在废弃礁石的西南角附近。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -647,7 +647,7 @@ local STEP_PURCHASE_ROCK_ENCRUSTED_WHELK_SHELL_FROM_VOLATILE_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第4步：|r 购买 3 个|cFFFFD700覆满岩石的海螺壳|r，出售者是|cFFFFD700暴躁的紫鳞鱼|r，他位于|cFFFFFFFF39.9, 77.6|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在光渊海峡的海底附近游弋。",
+		cn = "|cFFFFFFFF第4步：|r 购买 3 个|cFFFFD700覆满岩石的海螺壳|r，出售者是|cFFFFD700暴躁的紫鳞鱼|r，他位于|cFFFFFFFF39.9, 77.6|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在光渊海峡的海底附近游弋。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -665,7 +665,7 @@ local STEP_PURCHASE_POTENT_GASTROPOD_GLOOP_FROM_LITTLE_CARP_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第5步：|r 购买 5 份|cFFFFD700强效腹足动物黏液|r，出售者是|cFFFFD700小鲤鱼|r，他位于|cFFFFFFFF45.8, 17.0|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色靠近海底，在深鳍山脊一带游动。",
+		cn = "|cFFFFFFFF第5步：|r 购买 5 份|cFFFFD700强效腹足动物黏液|r，出售者是|cFFFFD700小鲤鱼|r，他位于|cFFFFFFFF45.8, 17.0|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色靠近海底，在深鳍山脊一带游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -683,7 +683,7 @@ local EXCHANGE_THE_FOLLOWING_ITEMS_WITH_THE_NPC_UNTIL_AD529_DESCRIPTION = create
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "用以下物品与该非玩家角色兑换，直到获得 5 个|cFFFFD700捕获的空化气泡|r。",
+		cn = "用以下物品与该非玩家角色兑换，直到获得 5 个|cFFFFD700捕获的空化气泡|r。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -701,7 +701,7 @@ local STEP_PURCHASE_SEASHELL_FROM_SIR_FINLEY_MRRGGLTON_AT_95C5F_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第1步：|r 购买 1500 个|cFFFFD700贝壳|r，出售者是|cFFFFD700芬利·莫格顿爵士|r，他位于|cFFFFFFFF44.6, 20.2|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。",
+		cn = "|cFFFFFFFF第1步：|r 购买 1500 个|cFFFFD700贝壳|r，出售者是|cFFFFD700芬利·莫格顿爵士|r，他位于|cFFFFFFFF44.6, 20.2|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -719,7 +719,7 @@ local STEP_PURCHASE_VERY_PRETTY_CORAL_FROM_LIL_WHALEY_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第2步：|r 购买 300 个|cFFFFD700非常漂亮的珊瑚|r，出售者是|cFFFFD700小鲸鱼|r，他位于|cFFFFFFFF69.8, 46.6|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海底，就在瑟尔萨莱神殿废墟旁边。",
+		cn = "|cFFFFFFFF第2步：|r 购买 300 个|cFFFFD700非常漂亮的珊瑚|r，出售者是|cFFFFD700小鲸鱼|r，他位于|cFFFFFFFF69.8, 46.6|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海底，就在瑟尔萨莱神殿废墟旁边。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -737,7 +737,7 @@ local STEP_PURCHASE_IRIDESCENT_SHIMMERRAY_SKIN_FROM_OL_FISHBREATH_DESCRIPTION = 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第3步：|r 购买 100 张|cFFFFD700虹彩闪光鳐鱼皮|r，出售者是|cFFFFD700老鱼腥|r，他位于|cFFFFFFFF60.6, 60.0|r，具体在瓦丝琪尔的|cFFFFD700柯尔普萨之森|r。\n\n该非玩家角色靠近海面，在虎鲸坟场的浮游生物周围游动。",
+		cn = "|cFFFFFFFF第3步：|r 购买 100 张|cFFFFD700虹彩闪光鳐鱼皮|r，出售者是|cFFFFD700老鱼腥|r，他位于|cFFFFFFFF60.6, 60.0|r，具体在瓦丝琪尔的|cFFFFD700柯尔普萨之森|r。\n\n该非玩家角色靠近海面，在虎鲸坟场的浮游生物周围游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -755,7 +755,7 @@ local STEP_PURCHASE_LUXUROUS_LUXSCALE_SCALE_FROM_CRIMSON_ANGERFISH_DESCRIPTION =
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第4步：|r 购买 20 片|cFFFFD700奢华光鳞鱼鳞片|r，出售者是|cFFFFD700赤红怒鱼|r，他位于|cFFFFFFFF53.8, 88.4|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海底，在贝耶拉兰山左侧游动。",
+		cn = "|cFFFFFFFF第4步：|r 购买 20 片|cFFFFD700奢华光鳞鱼鳞片|r，出售者是|cFFFFD700赤红怒鱼|r，他位于|cFFFFFFFF53.8, 88.4|r，具体在瓦丝琪尔的|cFFFFD700烁光海床|r。\n\n该非玩家角色靠近海底，在贝耶拉兰山左侧游动。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -773,7 +773,7 @@ local STEP_PURCHASE_CAPTURED_CAVITATION_BUBBLE_FROM_THE_BLACKFISH_DESCRIPTION = 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第5步：|r 购买 5 个|cFFFFD700捕获的空化气泡|r，出售者是|cFFFFD700黑鱼|r，他位于|cFFFFFFFF16.0, 82.2|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在废弃礁石的西南角附近。",
+		cn = "|cFFFFFFFF第5步：|r 购买 5 个|cFFFFD700捕获的空化气泡|r，出售者是|cFFFFD700黑鱼|r，他位于|cFFFFFFFF16.0, 82.2|r，具体在瓦丝琪尔的|cFFFFD700无底海渊|r。\n\n该非玩家角色在废弃礁石的西南角附近。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -791,7 +791,7 @@ local EXCHANGE_THE_ITEMS_WITH_SIR_FINLEY_MRRGGLTON_AT_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "用这 3 件物品与|cFFFFD700芬利·莫格顿爵士|r交换，他位于|cFFFFFFFF44.6, 20.2|r，瓦丝琪尔的|cFFFFD700烁光海床|r，可换得|cFFFFD700红水晶单片眼镜|r。\n\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。",
+		cn = "用这 3 件物品与|cFFFFD700芬利·莫格顿爵士|r交换，他位于|cFFFFFFFF44.6, 20.2|r，瓦丝琪尔的|cFFFFD700烁光海床|r，可换得|cFFFFD700红水晶单片眼镜|r。\n\n该非玩家角色位于海面上的一座小岛上，身处一座瞭望塔的塔顶。\n",
 		-- TODO: tw = "",
 	},
 });
@@ -809,7 +809,7 @@ local GO_TO_HALLS_OF_ORIGINATION_IN_ULDUM_AFTER_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "前往|cFFFFD700起源大厅|r，它位于|cFFFFD700奥丹姆|r。在起源大厅的第一个首领之后，有一个带电梯的大房间。佩戴|cFFFFD700正牌寻宝护符|r时，你可以点击一个星光折射装置，它会在电梯下方的房间里生成色彩斑斓的星座。\n\n要进入谜题，从电梯向北走，那里有一条开阔的通路，带有通往下方楼层的楼梯。\n\n你在这里的目标是把所有星座变成同一种颜色。为此，这里有三个特殊的折射器，点击它们就会改变颜色。\n\n建议使用|cFFFFD700The Hivemind HoO Puzzle Helper|r插件来完成这一步，你只需输入各个星座当前的颜色，它就会告诉你该如何点击折射器来解开谜题。\n\n当所有星座都变成同一种颜色时，星光折射装置顶部会生成一个宝箱，里面装有|cFFFFFFFF黄水晶单片眼镜|r。\n\n|cFFCC33FF注意不要在拾取单片眼镜时误点折射装置，因为这会重新开始谜题，并使宝箱消失|r。",
+		cn = "前往|cFFFFD700起源大厅|r，它位于|cFFFFD700奥丹姆|r。在起源大厅的第一个首领之后，有一个带电梯的大房间。佩戴|cFFFFD700正牌寻宝护符|r时，你可以点击一个星光折射装置，它会在电梯下方的房间里生成色彩斑斓的星座。\n\n要进入谜题，从电梯向北走，那里有一条开阔的通路，带有通往下方楼层的楼梯。\n\n你在这里的目标是把所有星座变成同一种颜色。为此，这里有三个特殊的折射器，点击它们就会改变颜色。\n\n建议使用|cFFFFD700The Hivemind HoO Puzzle Helper|r插件来完成这一步，你只需输入各个星座当前的颜色，它就会告诉你该如何点击折射器来解开谜题。\n\n当所有星座都变成同一种颜色时，星光折射装置顶部会生成一个宝箱，里面装有|cFFFFFFFF黄水晶单片眼镜|r。\n\n|cFFCC33FF注意不要在拾取单片眼镜时误点折射装置，因为这会重新开始谜题，并使宝箱消失|r。\n",
 		-- TODO: tw = "",
 	},
 });

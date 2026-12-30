@@ -13,7 +13,7 @@ REQUIRES_COMPLETING_THE_ACHIEVEMENT_BATTLE_FOR_AZEROTH_KEYSTONE_DESCRIPTION = cr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要完成成就|cffffff00争霸艾泽拉斯钥石大师|r。",
+		cn = "需要完成成就|cffffff00争霸艾泽拉斯钥石大师|r。\n",
 		-- TODO: tw = "",
 	},
 });

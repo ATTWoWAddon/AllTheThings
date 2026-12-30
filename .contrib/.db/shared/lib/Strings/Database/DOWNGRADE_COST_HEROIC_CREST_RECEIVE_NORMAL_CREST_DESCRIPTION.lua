@@ -13,7 +13,7 @@ DOWNGRADE_COST_HEROIC_CREST_RECEIVE_NORMAL_CREST_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cffff0000 -- 降级 --|r\n\n消耗：英雄纹章\n获得：普通纹章",
+		cn = "\n|cffff0000 -- 降级 --|r\n\n消耗：英雄纹章\n获得：普通纹章",
 		-- TODO: tw = "",
 	},
 });

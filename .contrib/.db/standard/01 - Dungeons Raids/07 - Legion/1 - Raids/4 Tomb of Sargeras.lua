@@ -37,7 +37,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_ACCESS_TO_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周在普通难度下击杀格罗斯后即可挑战戒卫侍女。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r",
+		cn = "完成此任务后，每周在普通难度下击杀格罗斯后即可挑战戒卫侍女。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -55,7 +55,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_ACCESS_TO_3E9AC_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周在英雄难度下击杀格罗斯后即可挑战戒卫侍女。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r",
+		cn = "完成此任务后，每周在英雄难度下击杀格罗斯后即可挑战戒卫侍女。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -73,7 +73,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_ACCESS_TO_D3AB4_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周在史诗难度下击杀格罗斯后即可挑战戒卫侍女。",
+		cn = "完成此任务后，每周在史诗难度下击杀格罗斯后即可挑战戒卫侍女。\n",
 		-- TODO: tw = "",
 	},
 });

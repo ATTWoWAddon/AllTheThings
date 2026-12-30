@@ -53,7 +53,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周可以直接挑战普通难度的毁灭者之巅。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r",
+		cn = "完成此任务后，每周可以直接挑战普通难度的毁灭者之巅。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_090D3_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周可以直接挑战普通难度的上层要塞。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r",
+		cn = "完成此任务后，每周可以直接挑战普通难度的上层要塞。\n\n|cfffd1818如果你先完成了英雄或史诗版本，此任务将无法获得。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_C18B6_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周可以直接挑战英雄难度的毁灭者之巅。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r",
+		cn = "完成此任务后，每周可以直接挑战英雄难度的毁灭者之巅。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local FINISHING_THIS_QUEST_WILL_GRANT_YOU_IMMEDIATE_ACCESS_621D2_DESCRIPTION = c
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成此任务后，每周可以直接挑战英雄难度的上层要塞。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r",
+		cn = "完成此任务后，每周可以直接挑战英雄难度的上层要塞。\n\n|cfffd1818如果你先完成了史诗版本，此任务将无法获得。|r\n",
 		-- TODO: tw = "",
 	},
 });

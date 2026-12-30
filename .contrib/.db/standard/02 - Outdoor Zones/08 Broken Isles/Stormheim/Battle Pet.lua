@@ -71,7 +71,7 @@ local BUY_PUNGENT_VRYKUL_GAMALOST_FROM_RIALA_THE_HEARTHWATCHER_DESCRIPTION = cre
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "1. 在瓦尔迪斯达尔向看炉者莉亚拉购买刺鼻的维库加马洛斯特奶酪。\n2. 击杀恐嘴龙母兽\n3. /target Orphaned Direbeak\n4. 给孤苦无依的恐嘴龙喂食刺鼻的维库加马洛斯特奶酪。\n5. 好好享受你的新宠物恐嘴雏龙吧！每天完成一个任务，就能获得一只坐骑！|r",
+		cn = "1. 在瓦尔迪斯达尔向看炉者莉亚拉购买刺鼻的维库加马洛斯特奶酪。\n2. 击杀恐嘴龙母兽\n3. /target Orphaned Direbeak\n4. 给孤苦无依的恐嘴龙喂食刺鼻的维库加马洛斯特奶酪。\n5. 好好享受你的新宠物恐嘴雏龙吧！每天完成一个任务，就能获得一只坐骑！|r\n",
 		-- TODO: tw = "",
 	},
 });

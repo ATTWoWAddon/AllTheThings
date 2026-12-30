@@ -53,7 +53,7 @@ local PURCHASE_A_MINOR_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买小型黑牙挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤阿克里洛。",
+		cn = "\n在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买小型黑牙挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤阿克里洛。\n\n",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local PURCHASE_A_PRIME_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买中级黑牙挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤刺眼者。",
+		cn = "\n在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买中级黑牙挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤刺眼者。\n\n",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local PURCHASE_A_MAJOR_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买大型黑牙挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤伦达尔。",
+		cn = "\n在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买大型黑牙挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤伦达尔。\n\n",
 		-- TODO: tw = "",
 	},
 });
@@ -359,7 +359,7 @@ local USED_TO_SUMMON_RENDARR_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "用于召唤伦达尔。",
+		cn = "\n用于召唤伦达尔。\n\n",
 		-- TODO: tw = "",
 	},
 });
@@ -377,7 +377,7 @@ local USED_TO_SUMMON_AKRRILO_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "用于召唤阿克里洛。",
+		cn = "\n用于召唤阿克里洛。\n\n",
 		-- TODO: tw = "",
 	},
 });
@@ -395,7 +395,7 @@ local USED_TO_SUMMON_EYEPIERCER_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "用于召唤刺眼者。",
+		cn = "\n用于召唤刺眼者。\n\n",
 		-- TODO: tw = "",
 	},
 });
@@ -413,7 +413,7 @@ local THIS_TOKEN_DROPS_FROM_YOUR_FIRST_TANAAN_RARE_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cfffd1818此徽记会在任意角色首次击杀塔纳安稀有怪物时掉落。如果你在德拉诺之王期间玩过，并在幻化系统推出前丢弃了该物品，或者最近在未打开的情况下出售了徽记本身，就需要用另一个角色来收集该外观。\n\n你无法通过开启从商人处购买的不祥徽记来获得这些物品。|r",
+		cn = "|cfffd1818此徽记会在任意角色首次击杀塔纳安稀有怪物时掉落。如果你在德拉诺之王期间玩过，并在幻化系统推出前丢弃了该物品，或者最近在未打开的情况下出售了徽记本身，就需要用另一个角色来收集该外观。\n\n你无法通过开启从商人处购买的不祥徽记来获得这些物品。|r\n",
 		-- TODO: tw = "",
 	},
 });

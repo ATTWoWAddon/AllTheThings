@@ -53,7 +53,7 @@ local DOWNGRADE_COST_LFR_CREST_RECEIVE_ADVENTURER_CREST_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cffff0000 -- 降级 --|r\n\n消耗：随机团队纹章\n获得：冒险者纹章",
+		cn = "\n|cffff0000 -- 降级 --|r\n\n消耗：随机团队纹章\n获得：冒险者纹章",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local UPGRADE_COST_ADVENTURER_CREST_RECEIVE_LFR_CREST_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cff4caf50 -- 升级 --|r\n\n消耗：冒险者纹章\n获得：随机团队纹章",
+		cn = "\n|cff4caf50 -- 升级 --|r\n\n消耗：冒险者纹章\n获得：随机团队纹章",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local UPGRADE_COST_NORMAL_CREST_RECEIVE_HERO_CREST_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cff4caf50 -- 升级 --|r\n\n消耗：普通纹章\n获得：英雄纹章",
+		cn = "\n|cff4caf50 -- 升级 --|r\n\n消耗：普通纹章\n获得：英雄纹章",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local UPGRADE_COST_HERO_CREST_RECEIVE_MYTH_CREST_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cff4caf50 -- 升级 --|r\n\n消耗：英雄纹章\n获得：神话纹章",
+		cn = "\n|cff4caf50 -- 升级 --|r\n\n消耗：英雄纹章\n获得：神话纹章",
 		-- TODO: tw = "",
 	},
 });

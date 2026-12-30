@@ -35,7 +35,7 @@ local UPGRADE_COST_NORMAL_CREST_RECEIVE_HEROIC_CREST_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cff4caf50 -- 升级 --|r\n\n消耗：普通纹章\n获得：英雄纹章",
+		cn = "\n|cff4caf50 -- 升级 --|r\n\n消耗：普通纹章\n获得：英雄纹章",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local UPGRADE_COST_HEROIC_CREST_RECEIVE_MYTHIC_CREST_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cff4caf50 -- 升级 --|r\n\n消耗：英雄纹章\n获得：史诗纹章",
+		cn = "\n|cff4caf50 -- 升级 --|r\n\n消耗：英雄纹章\n获得：史诗纹章",
 		-- TODO: tw = "",
 	},
 });
