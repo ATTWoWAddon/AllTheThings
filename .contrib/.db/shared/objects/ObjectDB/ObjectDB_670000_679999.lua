@@ -1929,6 +1929,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[678373] = {
+		readable = "Immured Miner",
+		model = 5548261,
+		text = {
+			en = "Immured Miner",
+			de = "Gefangener Minenarbeiter",
+			es = "Minero encerrado",
+			mx = "Minero encerrado",
+			fr = "Personnage mineur emmuré",
+			it = "Minatore Murato",
+			ko = "유폐된 광부",
+			pt = "Mineiro Emurado",
+			ru = "Замурованный шахтер",
+			cn = "被困的矿工",
+			tw = "監禁的礦工",
+		},
+	},
 [678374] = {
 		readable = "Ancient Foreman's Log",
 		model = 5464685,

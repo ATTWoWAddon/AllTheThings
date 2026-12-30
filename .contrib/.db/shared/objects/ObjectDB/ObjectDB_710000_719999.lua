@@ -16,6 +16,23 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			-- TODO: tw = "",
 		},
 	},
+[716144] = {
+		readable = "Flickering Display",
+		model = 5422081,
+		text = {
+			en = "Flickering Display",
+			de = "Flackerndes Display",
+			es = "Pantalla parpadeante",
+			mx = "Pantalla parpadeante",
+			fr = "Présentoir scintillant",
+			it = "Vetrina Tremolante",
+			ko = "깜빡이는 화면",
+			pt = "Tela Tremeluzente",
+			ru = "Мерцающий экран",
+			cn = "闪烁的显示器",
+			tw = "閃爍顯示",
+		},
+	},
 [716145] = {
 		readable = "Notice to Builders",
 		model = 5409330,
