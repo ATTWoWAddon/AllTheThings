@@ -762,6 +762,14 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 								{ 31.0, 59.0, THE_WAKING_SHORES },
 							},
 						}),
+						objective(2, {	-- 0/1 Deliver tome to Samia Inkling
+							provider = { "n", 188623 },	-- Samia Inkling <Sabellian's Quartermaster>
+							coord = { 24.7, 56.8, THE_WAKING_SHORES },
+						}),
+						objective(3, {	-- 0/1 Deliver tome to Lorena Belle
+							provider = { "n", 188625 },	-- Lorena Belle <Wrathion's Quartermaster>
+							coord = { 25.2, 55.8, THE_WAKING_SHORES },
+						}),
 					},
 				}),
 				q(67142, {	-- Wyrm Food
@@ -1120,7 +1128,7 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 					coord = { 34.4, 61.2, THE_WAKING_SHORES },
 					groups = { i(198043) },	-- Stealthy Elven Port
 				}),
-				n(188623, {	-- Samia Inkling
+				n(188623, {	-- Samia Inkling <Sabellian's Quartermaster>
 					coord = { 24.7, 56.8, THE_WAKING_SHORES },
 					groups = bubbleDownRep(FACTION_SABELLIAN, {
 						{	-- Acquaintance --
