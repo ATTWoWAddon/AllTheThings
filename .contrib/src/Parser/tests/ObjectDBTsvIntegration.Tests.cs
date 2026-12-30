@@ -289,6 +289,14 @@ internal static class ObjectDBTsvIntegrationTests
 			"Step 3:Gatekeeper", "Gatehouse: #2", "Gate_2 #3", "Gate門 #2" })
 			CheckLabel(label, false);
 		CheckLabel("OuterGate", false, true);
+
+		// Strip color starts and resets at either edge or inside the name.
+		// Neither a longer word nor a change of case in the name is a match.
+		foreach (string label in new[] { "|Cff1EFF00Gate", "|Cff1EFF00Gate|r", "|cff1EFF00Gate|R",
+			"Ga|Cff1EFF00te|R", "|Cff1EFF00Ga|Rte", "Gate|R" })
+			CheckLabel(label, true);
+		CheckLabel("|Cff1EFF00Gateway|R", false);
+		CheckLabel("|Cff1EFF00gate|R", false);
 	}
 
 	/** @brief Retain raw TSV values, overlay only supplied Lua fields and keep explicit empty strings. */

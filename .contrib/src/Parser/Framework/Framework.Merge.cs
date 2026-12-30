@@ -34,6 +34,16 @@ namespace ATT
 			if (dict.TryGetValue("ObjectDBError", out string message))
 				throw new ObjectDBMergeException(new InvalidDataException(message));
 
+			// Lua field order is unspecified. A recoverable error in another section
+			// can end this merge early, so validate and apply ObjectDB exactly once
+			// before handing the remaining fields to the ordinary handlers.
+			if (dict.TryGetValue("ObjectDB", out object objects))
+			{
+				try { MergeObjectDB(ParseLuaObjectDB(objects)); }
+				catch (InvalidDataException error) { throw new ObjectDBMergeException(error); }
+				dict.Remove("ObjectDB");
+			}
+
 			// Iterate through the pairs and determine what goes where.
 			foreach (var pair in dict)
 			{
@@ -490,12 +500,6 @@ namespace ATT
 							}
 							break;
 						}
-					case "ObjectDB":
-						// The Lua retry handlers can recover from other formatting errors.
-						// A failed batch would leave later object overrides unapplied.
-						try { MergeObjectDB(ParseLuaObjectDB(pair.Value)); }
-						catch (InvalidDataException error) { throw new ObjectDBMergeException(error); }
-						break;
 					case "AchievementDB":
 						MergeAchievementDB(pair.Value);
 						break;

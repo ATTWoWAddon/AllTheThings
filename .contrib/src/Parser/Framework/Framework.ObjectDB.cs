@@ -164,7 +164,9 @@ namespace ATT
 			{
 				if (string.IsNullOrEmpty(english) || originalEnglish == english ||
 					string.IsNullOrWhiteSpace(originalEnglish)) return false;
-				string plain = Regex.Replace(english, @"\|c[0-9a-fA-F]{8}|\|r", "");
+				// Only the color controls accept either case. Match the English
+				// name exactly, even when a control splits a word.
+				string plain = Regex.Replace(english, @"\|[cC][0-9a-fA-F]{8}|\|[rR]", "");
 				if (!ignoreWowhead && plain == english && !Regex.IsMatch(english, @"#[0-9]+|\bStep [0-9]+:"))
 					return false;
 				// Punctuation can enclose the name in [Gate] #2 or Step 3:Gate.

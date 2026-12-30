@@ -60,11 +60,15 @@ Assigning a table to `ObjectDB[id]` fills missing fields and keeps existing valu
 
 To intentionally override a locale, first make sure `text` is a table. For example, `ObjectDB[31] = { text = {} }` creates a missing map or moves an English string into `en` while keeping any existing translations. Then assign `ObjectDB[31].text.tw = "新名稱"`.
 
-With TSV on or off, an invalid ID or malformed name stops the build before export. This applies to the usual `ObjectDB[id]` assignments and to `AllTheThings.ObjectDB` submitted directly by a Lua file or a post-processing callback. An interrupted ObjectDB merge or a failed export returns a nonzero exit code even with `IGNORE_ERRORS`. That flag still allows a build to finish after a recoverable diagnostic.
+With TSV on or off, an invalid ID or malformed name stops the build before export. This applies to the usual `ObjectDB[id]` assignments and to `AllTheThings.ObjectDB` submitted directly by a Lua file or a post-processing callback. An interrupted ObjectDB merge or a failed export returns a nonzero exit code even with `IGNORE_ERRORS`.
+
+The Parser processes ObjectDB before the other sections in the same batch. If a section such as `Exports` has a recoverable error, `IGNORE_ERRORS` still allows the build to finish with the valid ObjectDB overrides intact.
 
 An object can rely on inherited labels to distinguish steps, numbered objects or colored names. Set `ignoretsv = true` on the Lua object, alongside `text`, to keep its Lua names and the usual client inheritance. For example, a missing `tw` can then inherit `cn`, and a missing `mx` can inherit `es`. This setting only controls the local TSV source. The separate `ignorewowhead` flag controls network retrieval.
 
-The Parser also preserves existing labels when Lua adds a color code, a step such as `Step 3:` or a number such as `#2` to the complete TSV English name. The marker can touch the name, as in `Step 3:Gate` or `Seal#2`. Punctuation can separate the name from the label, as in `[Gate] #2` or `Step 3:Gate.`. A partial match such as `Gate` in `Gateway` still allows TSV translations. With `ignorewowhead = true`, added qualifiers such as `Firefin Snapper School: Sparse` also count. An unchanged English name still allows TSV translations.
+The Parser also preserves existing labels when Lua adds a color code, a step such as `Step 3:` or a number such as `#2` to the complete TSV English name. It recognizes both `|c` and `|C` followed by eight hexadecimal digits, and both `|r` and `|R` to reset the color. Only the comparison skips these codes. The name remains case-sensitive and the output keeps the original markup.
+
+The marker can touch the name, as in `Step 3:Gate` or `Seal#2`. Punctuation can separate the name from the label, as in `[Gate] #2` or `Step 3:Gate.`. A partial match such as `Gate` in `Gateway` still allows TSV translations. With `ignorewowhead = true`, added qualifiers such as `Firefin Snapper School: Sparse` also count. An unchanged English name still allows TSV translations.
 
 If a file, a post-processing callback and `GlobalDBs` supply different fields for the same ID, the Parser uses the final English name and flags together. A later `ignoretsv = false` or removal of a label can restore TSV translations for locales that Lua left unset. Explicit Lua values, including empty strings, still win. For consolidated objects the Parser shares a name only when every member has the same assignment in that locale.
 

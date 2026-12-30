@@ -113,6 +113,15 @@ ObjectDB[162] = { text = { tw = "Kept" } }
 ObjectDB[162] = { [105] = { text = "Metadata" }, text = "Added English" }
 '@
 
+	# Both 161 and 165 have a TSV child translation. Only 165 supplies its
+	# own Lua child. The longer word on 162 must still accept TSV translations.
+	$colorLabels = @'
+AllTheThings.Zones = { { objectID = 161 }, { objectID = 162 }, { objectID = 165 } }
+ObjectDB[161] = { text = { en = "|Cff1EFF00Gate", cn = "Colored CN" } }
+ObjectDB[162] = { text = "|Cff1EFF00Gateway|R" }
+ObjectDB[165] = { text = { en = "Ga|Cff1EFF00te|R", tw = "Explicit TW" } }
+'@
+
 	# Keep the export-time typo and the recoverable diagnostic separate from
 	# the merge failures. Only the diagnostic can succeed with IGNORE_ERRORS.
 	$cases = @(
@@ -162,9 +171,32 @@ ObjectDB[162] = { [105] = { text = "Metadata" }, text = "Added English" }
 		@{ Name = 'rounded'; Lua = 'AllTheThings.Zones = { { objectID = 9007199254740992 }, { objectID = 9007199254740993 } }'; Expected = 'ObjectDB[9007199254740993] cannot be represented exactly in Lua 5.1' }
 		@{ Name = 'int64-max'; Lua = 'AllTheThings.Zones = { { objectID = 9223372036854775807 } }'; Expected = 'ObjectDB[9223372036854775807] cannot be represented exactly in Lua 5.1' }
 		@{ Name = 'split'; Lua = $split; Expected = '' }
+		@{ Name = 'color-labels'; Lua = $colorLabels; Expected = '' }
 		@{ Name = 'key'; Lua = 'GlobalDBs.ObjectDB[102].text.zhTW = "Typo"'; Expected = 'ObjectDB[102].text.zhTW is not a supported locale' }
-		@{ Name = 'logged'; Lua = 'print("ERROR: fixture diagnostic")'; Expected = 'fixture diagnostic' }
+		@{ Name = 'logged'; Lua = 'print("ERROR: fixture diagnostic")'; Expected = 'fixture diagnostic'; Recoverable = $true }
 	)
+
+	# An empty Exports table becomes a list and triggers a recoverable error.
+	# Whichever field Lua visits first, a direct ObjectDB must take effect or
+	# report its own fatal diagnostic. The shared fixture already references 101.
+	$badExports = 'Exports not in the correct format'
+	foreach ($route in 'perfile', 'post') {
+		foreach ($batch in @(
+			@{ Name = 'exports-only'; Lua = ''; Expected = $badExports }
+			@{ Name = 'exports-valid'; Lua = 'AllTheThings.ObjectDB = { [101] = { text = { tw = "Correction" }, icon = 2222 } }'; Expected = $badExports }
+			@{ Name = 'exports-name'; Lua = 'AllTheThings.ObjectDB = { [101] = { text = { tw = 123 } } }'; Expected = 'ObjectDB[101].text.tw must be a string' }
+			@{ Name = 'exports-key'; Lua = 'AllTheThings.ObjectDB = { ["101"] = { text = "Wrong" } }'; Expected = 'ObjectDB["101"] must have an integer ID' }
+		)) {
+			$lua = "AllTheThings.Exports = {}`n" + $batch.Lua
+			if ($route -eq 'post') { $lua = "POST_PROCESSING_FUNCTIONS[1] = function()`n$lua`nend" }
+			$cases += @{
+				Name = "$route-$($batch.Name)"
+				Lua = $lua
+				Expected = $batch.Expected
+				Recoverable = $batch.Expected -eq $badExports
+			}
+		}
+	}
 
 	# Give exactly one merge path the fixture's records. A second merge from
 	# GlobalDBs could hide a skipped direct submission or report its error later.
@@ -228,7 +260,7 @@ ObjectDB[162] = { [105] = { text = "Metadata" }, text = "Added English" }
 				$output = Join-Path $Root "$name/db"
 				if ($case.Expected -and !$message.Contains($case.Expected)) { throw "$name missing diagnostic. $message" }
 
-				if ($case.Expected -and !($case.Name -eq 'logged' -and $ignore)) {
+				if ($case.Expected -and !($case['Recoverable'] -and $ignore)) {
 					# A failed build may create an empty output directory during startup.
 					if ($code -eq 0 -or ((Test-Path -LiteralPath $output) -and
 						(Get-ChildItem -LiteralPath $output -File -Recurse))) {
@@ -245,6 +277,24 @@ ObjectDB[162] = { [105] = { text = "Metadata" }, text = "Added English" }
 					!$names.Contains('[103] = "Last Lua"') -or !$tw.Contains('[102] = "Middle"') -or
 					$de.Contains('[101] = "Tor"') -ne $enabled) {
 					throw "$name did not preserve all Lua names and the expected TSV translation."
+				}
+				if ($case.Name -like '*-exports-valid') {
+					# A skipped batch would leave the shared English intact but
+					# lose both the direct translation and the icon.
+					if (!$tw.Contains('[101] = "Correction"') -or !$names.Contains('[101] = 2222,')) {
+						throw "$name lost a direct ObjectDB override after an Exports error."
+					}
+				}
+				if ($case.Name -eq 'color-labels') {
+					# The missing child inherits zhCN. Preserve the Lua spelling
+					# and explicit child, and keep the unrelated German fallback.
+					$cn = [IO.File]::ReadAllText((Join-Path $output 'Standard/Locales/zhCN.lua'))
+					if (!$names.Contains('[161] = "|Cff1EFF00Gate"') -or !$cn.Contains('[161] = "Colored CN"') -or
+						$tw.Contains('[161]') -or $de.Contains('[161]') -or $de.Contains('[165]') -or
+						!$names.Contains('[165] = "Ga|Cff1EFF00te|R"') -or !$tw.Contains('[165] = "Explicit TW"') -or
+						$de.Contains('[162] = "Tor"') -ne $enabled) {
+						throw "$name changed color markup, inheritance or the word boundary."
+					}
 				}
 				if ($case.Name -eq 'proxy-merge') {
 					# The first write supplies the model, name and opt-out. Only
