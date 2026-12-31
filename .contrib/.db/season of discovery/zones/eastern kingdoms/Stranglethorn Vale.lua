@@ -2515,7 +2515,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 			}),
 			n(2832, {	-- Nixxrax Fillamug <Food & Drink>
 				coords = {
-					{ 40.8, 73.6, STRANGLETHORN_VALE },
+					{ 27.0, 77.2, STRANGLETHORN_VALE },
 				},
 				groups = {
 					i(4595),	-- Junglevine Wine

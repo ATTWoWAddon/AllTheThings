@@ -14721,7 +14721,7 @@ r(26881,{awp=20005,isLimited=1,itemID=21943,learnedAt=225,phase=17,q=1,requireSk
 r(3376,{itemID=3682,learnedAt=130,q=1,requireSkill=185}),
 r(15861,{itemID=12231,learnedAt=175,q=1,requireSkill=185}),
 r(15855,{itemID=12228,learnedAt=175,q=1,requireSkill=185})}}),
-n(2832,{coords=14340408007360,g={
+n(2832,{coords=14340270007720,g={
 i(4595,{f=55,q=1})}}),
 n(2626,{coords=14340274007710,g={
 r(7732,{itemID=16083,learnedAt=125,q=1,rank=3,requireSkill=356,rwp=30100})}}),

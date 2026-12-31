@@ -13842,7 +13842,7 @@ n(1148,{coords=14340326002920,r=1,g={
 r(3376,{itemID=3682,learnedAt=130,requireSkill=185,skillID=2939}),
 r(15861,{b=1,itemID=12231,learnedAt=175,requireSkill=185,skillID=2939}),
 r(15855,{b=1,itemID=12228,learnedAt=175,requireSkill=185,skillID=2939})}}),
-n(2832,{coords=14340408007360,sym={{"select","symselector",21,18},{"pop"},{"select","itemID",2723,2594,2593,2595,2596}},g={
+n(2832,{coords=14340270007720,sym={{"select","symselector",21,18},{"pop"},{"select","itemID",2723,2594,2593,2595,2596}},g={
 i(4595,{f=55,spellID=11009})}}),
 n(2626,{coords=14340274007710,g={
 r(7732,{itemID=16083,learnedAt=125,lvl=20,rank=3,requireSkill=356,skillID=2943})}}),

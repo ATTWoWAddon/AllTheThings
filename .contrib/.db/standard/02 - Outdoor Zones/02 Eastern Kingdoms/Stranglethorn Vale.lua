@@ -2817,7 +2817,7 @@ maproot(EASTERN_KINGDOMS, STRANGLETHORN_VALE, {
 					-- #if AFTER CATA
 					{ 40.8, 73.6, THE_CAPE_OF_STRANGLETHORN },
 					-- #else
-					{ 40.8, 73.6, STRANGLETHORN_VALE },
+					{ 27.0, 77.2, STRANGLETHORN_VALE },
 					-- #endif
 				},
 				groups = {
