@@ -1161,6 +1161,7 @@ MobileDB.GameObject = {
 	[180466] = true,	-- Greater Wind Stone
 	[180501] = true,	-- Twilight Tablet Fragment (q:8284)
 	[180600] = true,	-- Unstable Mana Crystal Crate (q:8463)
+	[180905] = true,	-- Festive Mug (New Year's Eve)
 	[180917] = true,	-- Captain Kelisendra's Cargo (q:8886)
 	[180921] = true,	-- Tainted Soil Sample (q:8487)
 	[181085] = true,	-- Stratholme Supply Crate
