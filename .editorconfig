@@ -1,27 +1,7 @@
 root = true
 
-# Legacy fallbacks for files that still depend on these defaults.
-
-[*]
-trim_trailing_whitespace = true
-insert_final_newline = true
-indent_style = space
-indent_size = 4
-
-[*.lua]
-end_of_line = crlf
-indent_style = tab
-
-[.config/.exports/**]
-trim_trailing_whitespace = false
-
-[.contrib/Harvesters/**]
-trim_trailing_whitespace = false
-
-[.contrib/Debugging/**]
-trim_trailing_whitespace = false
-
-# Repository-wide file-type rules, with two directory overrides kept in precedence order.
+# Define formatting by file type or path. Unmatched files use editor defaults.
+# Later matching sections override only the properties they specify.
 
 # Plain-text inputs and reports
 [*.txt]
@@ -270,6 +250,7 @@ insert_final_newline = true
 # RFC 7111 section 5.1 recommends UTF-8 when text/csv omits the charset.
 # https://www.rfc-editor.org/rfc/rfc7111.html#section-5.1
 # ATT also omits the BOM and ends the last record with CRLF.
+# In multiline Wago translations, spaces before a line break are part of the field.
 [*.csv]
 charset = utf-8
 end_of_line = crlf
