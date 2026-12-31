@@ -1,3 +1,4 @@
+-- #if AFTER 2.2.2
 -- Descriptions used by this file.
 local EVERY_HOUR_AT_THE_TOP_OF_THE_HOUR_DESCRIPTION = createLocalizationString({
 	readable = "Every hour at the top of the hour, the public scenario takes place. To take part, first...",
@@ -179,6 +180,7 @@ local THIS_QUEST_WAS_ONLY_AVAILABLE_DURING_THE_BREWFEST_C8FCB_DESCRIPTION = crea
 		-- TODO: tw = "",
 	},
 });
+-- #if AFTER TRANSMOG
 local FILL_UP_THE_STEIN_WITH_ONE_BREW_UNEQUIP_DESCRIPTION = createLocalizationString({
 	readable = "Fill up the stein with one brew, unequip and re-equip the filled stein, and then manual...",
 	constant = "FILL_UP_THE_STEIN_WITH_ONE_BREW_UNEQUIP_DESCRIPTION",
@@ -197,6 +199,7 @@ local FILL_UP_THE_STEIN_WITH_ONE_BREW_UNEQUIP_DESCRIPTION = createLocalizationSt
 		-- TODO: tw = "",
 	},
 });
+-- #endif
 -- #if AFTER CATA
 local FILL_UP_THE_STEIN_WITH_ONE_BREW_RELOG_DESCRIPTION = createLocalizationString({
 	readable = "Fill up the stein with one brew, relog, and then manually refresh your collection. Once...",
@@ -222,7 +225,6 @@ local FILL_UP_THE_STEIN_WITH_ONE_BREW_RELOG_DESCRIPTION = createLocalizationStri
 --     H O L I D A Y S  M O D U L E       --
 --------------------------------------------
 
--- #if AFTER 2.2.2
 local BREWFEST_HEADER = createHeader({
 	readable = "Brewfest",
 	constant = "BREWFEST_HEADER",

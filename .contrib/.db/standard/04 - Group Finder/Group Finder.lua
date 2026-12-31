@@ -1,3 +1,4 @@
+-- #if AFTER 3.3.0.10805
 -- Descriptions used by this file.
 local REWARDED_FOR_COMPLETING_A_RANDOM_CLASSIC_DUNGEON_DESCRIPTION = createLocalizationString({
 	readable = "Rewarded for completing a random 'Classic' dungeon.",
@@ -473,7 +474,6 @@ local REWARDED_FOR_COMPLETING_A_RANDOM_MISTS_OF_PANDARIA_7853E_DESCRIPTION = cre
 --------------------------------------------------
 -- CRIEVE NOTE: Once MOP Classic omes around, double check the MOP section.
 -- And someone will need to look at everything starting from 6.0.1.18500 down during WOD.
--- #if AFTER 3.3.0.10805
 applyclassicphase(WRATH_PHASE_FOUR, root(ROOTS.GroupFinder, {
 	n(ACHIEVEMENTS, {
 		ach(4476, {	-- Looking For More

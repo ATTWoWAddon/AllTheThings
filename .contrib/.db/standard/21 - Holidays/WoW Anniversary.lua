@@ -952,7 +952,7 @@ local RIGHT_BY_FARMER_YOON_NEAR_THE_MOUNT_MANIA_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "就在农夫老愚身旁，靠近坐骑狂热活动处。",
+		cn = "就在农夫老愚身旁，靠近坐骑狂欢活动处。",
 		-- TODO: tw = "",
 	},
 });

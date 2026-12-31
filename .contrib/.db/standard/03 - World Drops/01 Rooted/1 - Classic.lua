@@ -3,6 +3,7 @@
 -----------------------------------------------------
 
 -- Descriptions used by this file.
+-- #if AFTER 9.2.0
 local IS_CURRENTLY_BUGGED_AND_CANNOT_BE_SOLD_TO_DESCRIPTION = createLocalizationString({
 	readable = "Is currently bugged and cannot be sold to vendor.",
 	constant = "IS_CURRENTLY_BUGGED_AND_CANNOT_BE_SOLD_TO_DESCRIPTION",
@@ -21,6 +22,8 @@ local IS_CURRENTLY_BUGGED_AND_CANNOT_BE_SOLD_TO_DESCRIPTION = createLocalization
 		-- TODO: tw = "",
 	},
 });
+-- #endif
+-- #if AFTER 6.0.1
 local DROPPED_FROM_CRATE_OF_SALVAGE_DURING_WARLORDS_OF_DESCRIPTION = createLocalizationString({
 	readable = "Dropped from Crate of Salvage during Warlords of Draenor.",
 	constant = "DROPPED_FROM_CRATE_OF_SALVAGE_DURING_WARLORDS_OF_DESCRIPTION",
@@ -39,6 +42,8 @@ local DROPPED_FROM_CRATE_OF_SALVAGE_DURING_WARLORDS_OF_DESCRIPTION = createLocal
 		-- TODO: tw = "",
 	},
 });
+-- #endif
+-- #if WOD
 local DROPS_FROM_BIG_CRATE_OF_SALVAGE_DESCRIPTION = createLocalizationString({
 	readable = "Drops from Big Crate of Salvage.",
 	constant = "DROPS_FROM_BIG_CRATE_OF_SALVAGE_DESCRIPTION",
@@ -57,6 +62,7 @@ local DROPS_FROM_BIG_CRATE_OF_SALVAGE_DESCRIPTION = createLocalizationString({
 		-- TODO: tw = "",
 	},
 });
+-- #endif
 local DROPS_FROM_SLIMES_IN_CLASSIC_ZONES_DESCRIPTION = createLocalizationString({
 	readable = "Drops from Slimes in Classic zones.",
 	constant = "DROPS_FROM_SLIMES_IN_CLASSIC_ZONES_DESCRIPTION",
