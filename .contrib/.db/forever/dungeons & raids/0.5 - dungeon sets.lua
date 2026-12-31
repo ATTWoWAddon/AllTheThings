@@ -146,6 +146,15 @@ local TIER_ZERO_POINT_FIVE_VENDOR_ITEMS = {
 	226866,	-- Waistguard of Heroism
 	226865,	-- Wristguards of Heroism
 };
+-- The original Classic pieces are no reward of the Forever quests, but their looks are unlocked with them: finishing a
+-- quest also completes the Classic quests of the same name for every class (see the Hidden Quest Triggers below).
+-- The Classic quests of Paladins were only for the Alliance and those of Shamans only for the Horde
+local function original(itemID)
+	return i(itemID, {
+		description = "Its look is unlocked when you complete this quest, or the same quest of another class.",
+	});
+end
+
 root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 	n(ACHIEVEMENTS, {
 		ach(62054, {	-- Lord Valthalak Laid to Rest
@@ -228,6 +237,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				i(226788),	-- Feralheart Bands
 				i(226782),	-- Feralheart Bindings
 				i(226775),	-- Feralheart Wraps
+				original(22108),	-- Feralheart Bracers
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -277,6 +287,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226787),	-- Feralheart Pants
 					i(226785),	-- Feralheart Mantle
 				}),
+				original(22107),	-- Feralheart Boots
+				original(22111),	-- Feralheart Kilt
+				original(22112),	-- Feralheart Spaulders
 			},
 		},
 		{	-- Just Compensation
@@ -325,6 +338,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226784),	-- Feralheart Gauntlets
 					i(226780),	-- Feralheart Cord
 				}),
+				original(22106),	-- Feralheart Belt
+				original(22110),	-- Feralheart Gloves
 			},
 		},
 		{	-- Saving the Best for Last
@@ -372,6 +387,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226786),	-- Feralheart Headdress
 					i(226783),	-- Feralheart Embrace
 				}),
+				original(22109),	-- Feralheart Cowl
+				original(22113),	-- Feralheart Vest
 			},
 		},
 	}),
@@ -428,6 +445,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					cost = {{ "i", 16681, 1 }},	-- Beaststalker's Bindings
 				}),
 				i(226885),	-- Beastmaster's Bindings
+				original(22011),	-- Beastmaster's Bindings
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -460,6 +478,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226882),	-- Beastmaster's Pants
 					i(226884),	-- Beastmaster's Mantle
 				}),
+				original(22061),	-- Beastmaster's Boots
+				original(22017),	-- Beastmaster's Pants
+				original(22016),	-- Beastmaster's Mantle
 			},
 		},
 		{	-- Just Compensation
@@ -491,6 +512,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226883),	-- Beastmaster's Gauntlets
 					i(226888),	-- Beastmaster's Belt
 				}),
+				original(22010),	-- Beastmaster's Belt
+				original(22015),	-- Beastmaster's Gloves
 			},
 		},
 		{	-- Saving the Best for Last
@@ -523,6 +546,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226887),	-- Beastmaster's Cap
 					i(226886),	-- Beastmaster's Tunic
 				}),
+				original(22013),	-- Beastmaster's Cap
+				original(22060),	-- Beastmaster's Tunic
 			},
 		},
 	}),
@@ -579,6 +604,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					cost = {{ "i", 16683, 1 }},	-- Magister's Bindings
 				}),
 				i(226929),	-- Sorcerer's Bindings
+				original(22063),	-- Sorcerer's Bindings
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -608,6 +634,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				i(226931),	-- Sorcerer's Sandals
 				i(226933),	-- Sorcerer's Leggings
 				i(226936),	-- Sorcerer's Mantle
+				original(22064),	-- Sorcerer's Boots
+				original(22067),	-- Sorcerer's Leggings
+				original(22068),	-- Sorcerer's Mantle
 			},
 		},
 		{	-- Just Compensation
@@ -638,6 +667,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				i(226934),	-- Sorcerer's Belt
 				i(226930),	-- Sorcerer's Gauntlets
+				original(22062),	-- Sorcerer's Belt
+				original(22066),	-- Sorcerer's Gloves
 			},
 		},
 		{	-- Saving the Best for Last
@@ -667,6 +698,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				i(226935),	-- Sorcerer's Crown
 				i(226932),	-- Sorcerer's Robes
+				original(22065),	-- Sorcerer's Crown
+				original(22069),	-- Sorcerer's Robes
 			},
 		},
 	}),
@@ -705,6 +738,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				i(226985),	-- Soulforge Wristguards
 				i(226977),	-- Soulforge Bindings
 				i(226970),	-- Soulforge Bracers
+				original(22088),	-- Soulforge Bracers
 			},
 		}),
 		q(97411, {	-- An Earnest Proposition [H]
@@ -732,6 +766,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				i(226985),	-- Soulforge Wristguards
 				i(226977),	-- Soulforge Bindings
 				i(226970),	-- Soulforge Bracers
+				original(22088),	-- Soulforge Bracers
 			},
 		}),
 		q(84182, {	-- Anthion's Parting Words [A]
@@ -775,6 +810,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226988),	-- Soulforge Legguards
 					i(226987),	-- Soulforge Pauldrons
 				}),
+				original(22087),	-- Soulforge Boots
+				original(22092),	-- Soulforge Legplates
+				original(22093),	-- Soulforge Spaulders
 			},
 		}),
 		q(97413, {	-- Anthion's Parting Words [H]
@@ -850,6 +888,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226990),	-- Soulforge Handguards
 					i(226986),	-- Soulforge Waistguard
 				}),
+				original(22086),	-- Soulforge Belt
+				original(22090),	-- Soulforge Gauntlets
 			},
 		}),
 		q(97412, {	-- Just Compensation [H]
@@ -918,6 +958,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226989),	-- Soulforge Faceguard
 					i(226992),	-- Soulforge Chestguards
 				}),
+				original(22091),	-- Soulforge Helm
+				original(22089),	-- Soulforge Breastplate
 			},
 		}),
 		q(97414, {	-- Saving the Best for Last [H]
@@ -1010,6 +1052,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				i(226953),	-- Virtuous Wraps
 				i(226949),	-- Virtuous Bracers
+				original(22079),	-- Virtuous Bracers
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -1049,6 +1092,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226956),	-- Virtuous Leggings
 					i(226955),	-- Virtuous Epaulets
 				}),
+				original(22084),	-- Virtuous Sandals
+				original(22085),	-- Virtuous Skirt
+				original(22082),	-- Virtuous Mantle
 			},
 		},
 		{	-- Just Compensation
@@ -1086,6 +1132,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226958),	-- Virtuous Hands
 					i(226954),	-- Virtuous Cord
 				}),
+				original(22078),	-- Virtuous Belt
+				original(22081),	-- Virtuous Gloves
 			},
 		},
 		{	-- Saving the Best for Last
@@ -1123,6 +1171,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226957),	-- Virtuous Cowl
 					i(226960),	-- Virtuous Gown
 				}),
+				original(22080),	-- Virtuous Crown
+				original(22083),	-- Virtuous Robe
 			},
 		},
 	}),
@@ -1179,6 +1229,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					cost = {{ "i", 16710, 1 }},	-- Shadowcraft Bracers
 				}),
 				i(226830),	-- Darkmantle Bracers
+				original(22004),	-- Darkmantle Bracers
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -1208,6 +1259,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226827),	-- Darkmantle Pants
 					i(226826),	-- Darkmantle Spaulders
 				}),
+				original(22003),	-- Darkmantle Boots
+				original(22007),	-- Darkmantle Pants
+				original(22008),	-- Darkmantle Spaulders
 			},
 		},
 		{	-- Just Compensation
@@ -1239,6 +1293,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226828),	-- Darkmantle Grips
 					i(226832),	-- Darkmantle Belt
 				}),
+				original(22006),	-- Darkmantle Gloves
+				original(22002),	-- Darkmantle Belt
 			},
 		},
 		{	-- Saving the Best for Last
@@ -1271,6 +1327,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226829),	-- Darkmantle Cap
 					i(226825),	-- Darkmantle Tunic
 				}),
+				original(22005),	-- Darkmantle Cap
+				original(22009),	-- Darkmantle Tunic
 			},
 		},
 	}),
@@ -1305,6 +1363,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				i(227001),	-- Bindings of The Five Thunders
 				i(227009),	-- Bracers of The Five Thunders
 				i(227017),	-- Bands of The Five Thunders
+				original(22095),	-- Bindings of The Five Thunders
 			},
 		}),
 		q(84160, {	-- An Earnest Proposition [H]
@@ -1335,6 +1394,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				i(227001),	-- Bindings of The Five Thunders
 				i(227009),	-- Bracers of The Five Thunders
 				i(227017),	-- Bands of The Five Thunders
+				original(22095),	-- Bindings of The Five Thunders
 			},
 		}),
 		q(97449, {	-- Anthion's Parting Words [A]
@@ -1420,6 +1480,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(227020),	-- Legplates of The Five Thunders
 					i(227019),	-- Spaulders of The Five Thunders
 				}),
+				original(22096),	-- Boots of The Five Thunders
+				original(22100),	-- Kilt of The Five Thunders
+				original(22101),	-- Pauldrons of The Five Thunders
 			},
 		}),
 		q(97448, {	-- Just Compensation [A]
@@ -1487,6 +1550,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(227022),	-- Fists of The Five Thunders
 					i(227018),	-- Girdle of The Five Thunders
 				}),
+				original(22098),	-- Cord of The Five Thunders
+				original(22099),	-- Gauntlets of The Five Thunders
 			},
 		}),
 		q(97450, {	-- Saving the Best for Last [A]
@@ -1558,6 +1623,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(227021),	-- Face of The Five Thunders
 					i(227024),	-- Chain of The Five Thunders
 				}),
+				original(22097),	-- Coif of The Five Thunders
+				original(22102),	-- Vest of The Five Thunders
 			},
 		}),
 	}),
@@ -1614,6 +1681,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					cost = {{ "i", 16703, 1 }},	-- Dreadmist Bracers
 				}),
 				i(226907),	-- Deathmist Bracers
+				original(22071),	-- Deathmist Bracers
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -1643,6 +1711,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226910),	-- Deathmist Leggings
 					i(226912),	-- Deathmist Mantle
 				}),
+				original(22076),	-- Deathmist Sandals
+				original(22072),	-- Deathmist Leggings
+				original(22073),	-- Deathmist Mantle
 			},
 		},
 		{	-- Just Compensation
@@ -1672,6 +1743,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226911),	-- Deathmist Wraps
 					i(226905),	-- Deathmist Belt
 				}),
+				original(22070),	-- Deathmist Belt
+				original(22077),	-- Deathmist Wraps
 			},
 		},
 		{	-- Saving the Best for Last
@@ -1704,6 +1777,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226909),	-- Deathmist Mask
 					i(226906),	-- Deathmist Robe
 				}),
+				original(22074),	-- Deathmist Mask
+				original(22075),	-- Deathmist Robe
 			},
 		},
 	}),
@@ -1761,6 +1836,7 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				i(226865),	-- Wristguards of Heroism
 				i(226863),	-- Bracers of Heroism
+				original(21996),	-- Bracers of Heroism
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -1800,6 +1876,9 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226859),	-- Legplates of Heroism
 					i(226858),	-- Spaulders of Heroism
 				}),
+				original(21995),	-- Boots of Heroism
+				original(22000),	-- Legplates of Heroism
+				original(22001),	-- Spaulders of Heroism
 			},
 		},
 		{	-- Just Compensation
@@ -1837,6 +1916,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226861),	-- Gauntlets of Heroism
 					i(226864),	-- Belt of Heroism
 				}),
+				original(21994),	-- Belt of Heroism
+				original(21998),	-- Gauntlets of Heroism
 			},
 		},
 		{	-- Saving the Best for Last
@@ -1874,6 +1955,8 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226860),	-- Crown of Heroism
 					i(226862),	-- Breastplate of Heroism
 				}),
+				original(21999),	-- Helm of Heroism
+				original(21997),	-- Breastplate of Heroism
 			},
 		},
 	}),
