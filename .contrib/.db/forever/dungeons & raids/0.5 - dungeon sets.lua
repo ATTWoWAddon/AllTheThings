@@ -146,17 +146,6 @@ local TIER_ZERO_POINT_FIVE_VENDOR_ITEMS = {
 	226866,	-- Waistguard of Heroism
 	226865,	-- Wristguards of Heroism
 };
--- The original Classic pieces are rewards of the Classic quests, which are hidden now (see the Hidden Quest Triggers below).
--- A Forever quest completes the Classic quests of the same name for every class of its faction, which unlocks their looks.
--- They are listed at the Forever quests, because players don't see the hidden ones.
--- Paladins only had Classic quests for the Alliance, and Shamans only for the Horde. Their pieces are only listed for that
--- faction, except those of Anthion's Parting Words: that completes the Classic quests of both factions
-local function original(itemID)
-	return i(itemID, {
-		description = "Its look is unlocked when you complete this quest, or the same quest of another class.",
-	});
-end
-
 root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 	n(ACHIEVEMENTS, {
 		ach(62054, {	-- Lord Valthalak Laid to Rest
@@ -239,7 +228,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				i(226788),	-- Feralheart Bands
 				i(226782),	-- Feralheart Bindings
 				i(226775),	-- Feralheart Wraps
-				original(22108),	-- Feralheart Bracers
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -289,9 +277,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226787),	-- Feralheart Pants
 					i(226785),	-- Feralheart Mantle
 				}),
-				original(22107),	-- Feralheart Boots
-				original(22111),	-- Feralheart Kilt
-				original(22112),	-- Feralheart Spaulders
 			},
 		},
 		{	-- Just Compensation
@@ -340,8 +325,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226784),	-- Feralheart Gauntlets
 					i(226780),	-- Feralheart Cord
 				}),
-				original(22106),	-- Feralheart Belt
-				original(22110),	-- Feralheart Gloves
 			},
 		},
 		{	-- Saving the Best for Last
@@ -389,8 +372,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226786),	-- Feralheart Headdress
 					i(226783),	-- Feralheart Embrace
 				}),
-				original(22109),	-- Feralheart Cowl
-				original(22113),	-- Feralheart Vest
 			},
 		},
 	}),
@@ -447,7 +428,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					cost = {{ "i", 16681, 1 }},	-- Beaststalker's Bindings
 				}),
 				i(226885),	-- Beastmaster's Bindings
-				original(22011),	-- Beastmaster's Bindings
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -480,9 +460,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226882),	-- Beastmaster's Pants
 					i(226884),	-- Beastmaster's Mantle
 				}),
-				original(22061),	-- Beastmaster's Boots
-				original(22017),	-- Beastmaster's Pants
-				original(22016),	-- Beastmaster's Mantle
 			},
 		},
 		{	-- Just Compensation
@@ -514,8 +491,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226883),	-- Beastmaster's Gauntlets
 					i(226888),	-- Beastmaster's Belt
 				}),
-				original(22010),	-- Beastmaster's Belt
-				original(22015),	-- Beastmaster's Gloves
 			},
 		},
 		{	-- Saving the Best for Last
@@ -548,8 +523,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226887),	-- Beastmaster's Cap
 					i(226886),	-- Beastmaster's Tunic
 				}),
-				original(22013),	-- Beastmaster's Cap
-				original(22060),	-- Beastmaster's Tunic
 			},
 		},
 	}),
@@ -606,7 +579,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					cost = {{ "i", 16683, 1 }},	-- Magister's Bindings
 				}),
 				i(226929),	-- Sorcerer's Bindings
-				original(22063),	-- Sorcerer's Bindings
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -636,9 +608,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				i(226931),	-- Sorcerer's Sandals
 				i(226933),	-- Sorcerer's Leggings
 				i(226936),	-- Sorcerer's Mantle
-				original(22064),	-- Sorcerer's Boots
-				original(22067),	-- Sorcerer's Leggings
-				original(22068),	-- Sorcerer's Mantle
 			},
 		},
 		{	-- Just Compensation
@@ -669,8 +638,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				i(226934),	-- Sorcerer's Belt
 				i(226930),	-- Sorcerer's Gauntlets
-				original(22062),	-- Sorcerer's Belt
-				original(22066),	-- Sorcerer's Gloves
 			},
 		},
 		{	-- Saving the Best for Last
@@ -700,8 +667,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				i(226935),	-- Sorcerer's Crown
 				i(226932),	-- Sorcerer's Robes
-				original(22065),	-- Sorcerer's Crown
-				original(22069),	-- Sorcerer's Robes
 			},
 		},
 	}),
@@ -740,7 +705,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				i(226985),	-- Soulforge Wristguards
 				i(226977),	-- Soulforge Bindings
 				i(226970),	-- Soulforge Bracers
-				original(22088),	-- Soulforge Bracers
 			},
 		}),
 		q(97411, {	-- An Earnest Proposition [H]
@@ -811,9 +775,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226988),	-- Soulforge Legguards
 					i(226987),	-- Soulforge Pauldrons
 				}),
-				original(22087),	-- Soulforge Boots
-				original(22092),	-- Soulforge Legplates
-				original(22093),	-- Soulforge Spaulders
 			},
 		}),
 		q(97413, {	-- Anthion's Parting Words [H]
@@ -856,9 +817,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226988),	-- Soulforge Legguards
 					i(226987),	-- Soulforge Pauldrons
 				}),
-				original(22087),	-- Soulforge Boots
-				original(22092),	-- Soulforge Legplates
-				original(22093),	-- Soulforge Spaulders
 			},
 		}),
 		q(84166, {	-- Just Compensation [A]
@@ -892,8 +850,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226990),	-- Soulforge Handguards
 					i(226986),	-- Soulforge Waistguard
 				}),
-				original(22086),	-- Soulforge Belt
-				original(22090),	-- Soulforge Gauntlets
 			},
 		}),
 		q(97412, {	-- Just Compensation [H]
@@ -962,8 +918,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226989),	-- Soulforge Faceguard
 					i(226992),	-- Soulforge Chestguards
 				}),
-				original(22091),	-- Soulforge Helm
-				original(22089),	-- Soulforge Breastplate
 			},
 		}),
 		q(97414, {	-- Saving the Best for Last [H]
@@ -1056,7 +1010,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				i(226953),	-- Virtuous Wraps
 				i(226949),	-- Virtuous Bracers
-				original(22079),	-- Virtuous Bracers
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -1096,9 +1049,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226956),	-- Virtuous Leggings
 					i(226955),	-- Virtuous Epaulets
 				}),
-				original(22084),	-- Virtuous Sandals
-				original(22085),	-- Virtuous Skirt
-				original(22082),	-- Virtuous Mantle
 			},
 		},
 		{	-- Just Compensation
@@ -1136,8 +1086,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226958),	-- Virtuous Hands
 					i(226954),	-- Virtuous Cord
 				}),
-				original(22078),	-- Virtuous Belt
-				original(22081),	-- Virtuous Gloves
 			},
 		},
 		{	-- Saving the Best for Last
@@ -1175,8 +1123,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226957),	-- Virtuous Cowl
 					i(226960),	-- Virtuous Gown
 				}),
-				original(22080),	-- Virtuous Crown
-				original(22083),	-- Virtuous Robe
 			},
 		},
 	}),
@@ -1233,7 +1179,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					cost = {{ "i", 16710, 1 }},	-- Shadowcraft Bracers
 				}),
 				i(226830),	-- Darkmantle Bracers
-				original(22004),	-- Darkmantle Bracers
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -1263,9 +1208,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226827),	-- Darkmantle Pants
 					i(226826),	-- Darkmantle Spaulders
 				}),
-				original(22003),	-- Darkmantle Boots
-				original(22007),	-- Darkmantle Pants
-				original(22008),	-- Darkmantle Spaulders
 			},
 		},
 		{	-- Just Compensation
@@ -1297,8 +1239,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226828),	-- Darkmantle Grips
 					i(226832),	-- Darkmantle Belt
 				}),
-				original(22006),	-- Darkmantle Gloves
-				original(22002),	-- Darkmantle Belt
 			},
 		},
 		{	-- Saving the Best for Last
@@ -1331,8 +1271,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226829),	-- Darkmantle Cap
 					i(226825),	-- Darkmantle Tunic
 				}),
-				original(22005),	-- Darkmantle Cap
-				original(22009),	-- Darkmantle Tunic
 			},
 		},
 	}),
@@ -1397,7 +1335,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				i(227001),	-- Bindings of The Five Thunders
 				i(227009),	-- Bracers of The Five Thunders
 				i(227017),	-- Bands of The Five Thunders
-				original(22095),	-- Bindings of The Five Thunders
 			},
 		}),
 		q(97449, {	-- Anthion's Parting Words [A]
@@ -1440,9 +1377,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(227020),	-- Legplates of The Five Thunders
 					i(227019),	-- Spaulders of The Five Thunders
 				}),
-				original(22096),	-- Boots of The Five Thunders
-				original(22100),	-- Kilt of The Five Thunders
-				original(22101),	-- Pauldrons of The Five Thunders
 			},
 		}),
 		q(84192, {	-- Anthion's Parting Words [H]
@@ -1486,9 +1420,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(227020),	-- Legplates of The Five Thunders
 					i(227019),	-- Spaulders of The Five Thunders
 				}),
-				original(22096),	-- Boots of The Five Thunders
-				original(22100),	-- Kilt of The Five Thunders
-				original(22101),	-- Pauldrons of The Five Thunders
 			},
 		}),
 		q(97448, {	-- Just Compensation [A]
@@ -1556,8 +1487,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(227022),	-- Fists of The Five Thunders
 					i(227018),	-- Girdle of The Five Thunders
 				}),
-				original(22098),	-- Cord of The Five Thunders
-				original(22099),	-- Gauntlets of The Five Thunders
 			},
 		}),
 		q(97450, {	-- Saving the Best for Last [A]
@@ -1629,8 +1558,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(227021),	-- Face of The Five Thunders
 					i(227024),	-- Chain of The Five Thunders
 				}),
-				original(22097),	-- Coif of The Five Thunders
-				original(22102),	-- Vest of The Five Thunders
 			},
 		}),
 	}),
@@ -1687,7 +1614,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					cost = {{ "i", 16703, 1 }},	-- Dreadmist Bracers
 				}),
 				i(226907),	-- Deathmist Bracers
-				original(22071),	-- Deathmist Bracers
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -1717,9 +1643,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226910),	-- Deathmist Leggings
 					i(226912),	-- Deathmist Mantle
 				}),
-				original(22076),	-- Deathmist Sandals
-				original(22072),	-- Deathmist Leggings
-				original(22073),	-- Deathmist Mantle
 			},
 		},
 		{	-- Just Compensation
@@ -1749,8 +1672,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226911),	-- Deathmist Wraps
 					i(226905),	-- Deathmist Belt
 				}),
-				original(22070),	-- Deathmist Belt
-				original(22077),	-- Deathmist Wraps
 			},
 		},
 		{	-- Saving the Best for Last
@@ -1783,8 +1704,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226909),	-- Deathmist Mask
 					i(226906),	-- Deathmist Robe
 				}),
-				original(22074),	-- Deathmist Mask
-				original(22075),	-- Deathmist Robe
 			},
 		},
 	}),
@@ -1842,7 +1761,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 				}),
 				i(226865),	-- Wristguards of Heroism
 				i(226863),	-- Bracers of Heroism
-				original(21996),	-- Bracers of Heroism
 			},
 		},
 		{	-- Anthion's Parting Words
@@ -1882,9 +1800,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226859),	-- Legplates of Heroism
 					i(226858),	-- Spaulders of Heroism
 				}),
-				original(21995),	-- Boots of Heroism
-				original(22000),	-- Legplates of Heroism
-				original(22001),	-- Spaulders of Heroism
 			},
 		},
 		{	-- Just Compensation
@@ -1922,8 +1837,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226861),	-- Gauntlets of Heroism
 					i(226864),	-- Belt of Heroism
 				}),
-				original(21994),	-- Belt of Heroism
-				original(21998),	-- Gauntlets of Heroism
 			},
 		},
 		{	-- Saving the Best for Last
@@ -1961,8 +1874,6 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					i(226860),	-- Crown of Heroism
 					i(226862),	-- Breastplate of Heroism
 				}),
-				original(21999),	-- Helm of Heroism
-				original(21997),	-- Breastplate of Heroism
 			},
 		},
 	}),
@@ -2875,197 +2786,455 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 	}),
 }));
 
+-- The Classic versions of the class quests. A Forever quest completes the ones of every class, which unlocks the looks of the
+-- original pieces which they awarded in Classic Era, also those of other classes
 root(ROOTS.HiddenQuestTriggers, {
-	q(8905, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+	q(8905, {	-- An Earnest Proposition [A] (classic, Druid), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22108),	-- Feralheart Bracers
+		},
 	}),
-	q(8906, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+	q(8906, {	-- An Earnest Proposition [A] (classic, Hunter), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22011),	-- Beastmaster's Bindings
+		},
 	}),
-	q(8907, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+	q(8907, {	-- An Earnest Proposition [A] (classic, Mage), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22063),	-- Sorcerer's Bindings
+		},
 	}),
-	q(8908, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+	q(8908, {	-- An Earnest Proposition [A] (classic, Paladin), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22088),	-- Soulforge Bracers
+		},
 	}),
-	q(8909, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+	q(8909, {	-- An Earnest Proposition [A] (classic, Priest), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22079),	-- Virtuous Bracers
+		},
 	}),
-	q(8910, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+	q(8910, {	-- An Earnest Proposition [A] (classic, Rogue), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22004),	-- Darkmantle Bracers
+		},
 	}),
-	q(8911, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+	q(8911, {	-- An Earnest Proposition [A] (classic, Warlock), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22071),	-- Deathmist Bracers
+		},
 	}),
-	q(8912, {	-- An Earnest Proposition (classic), completed together with An Earnest Proposition [A] (84148)
+	q(8912, {	-- An Earnest Proposition [A] (classic, Warrior), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(21996),	-- Bracers of Heroism
+		},
 	}),
 	q(8913, {	-- An Earnest Proposition [H] (classic, Druid), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22108),	-- Feralheart Bracers
+		},
 	}),
 	q(8914, {	-- An Earnest Proposition [H] (classic, Hunter), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22011),	-- Beastmaster's Bindings
+		},
 	}),
 	q(8915, {	-- An Earnest Proposition [H] (classic, Mage), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22063),	-- Sorcerer's Bindings
+		},
 	}),
 	q(8916, {	-- An Earnest Proposition [H] (classic, Priest), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22079),	-- Virtuous Bracers
+		},
 	}),
 	q(8917, {	-- An Earnest Proposition [H] (classic, Rogue), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22004),	-- Darkmantle Bracers
+		},
 	}),
 	q(8918, {	-- An Earnest Proposition [H] (classic, Shaman), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22095),	-- Bindings of The Five Thunders
+		},
 	}),
 	q(8919, {	-- An Earnest Proposition [H] (classic, Warlock), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22071),	-- Deathmist Bracers
+		},
 	}),
 	q(8920, {	-- An Earnest Proposition [H] (classic, Warrior), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(21996),	-- Bracers of Heroism
+		},
 	}),
-	q(8926, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+	q(8926, {	-- Just Compensation [A] (classic, Druid), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22106),	-- Feralheart Belt
+			i(22110),	-- Feralheart Gloves
+		},
 	}),
-	q(8931, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+	q(8931, {	-- Just Compensation [A] (classic, Hunter), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22010),	-- Beastmaster's Belt
+			i(22015),	-- Beastmaster's Gloves
+		},
 	}),
-	q(8932, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+	q(8932, {	-- Just Compensation [A] (classic, Mage), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22062),	-- Sorcerer's Belt
+			i(22066),	-- Sorcerer's Gloves
+		},
 	}),
-	q(8933, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+	q(8933, {	-- Just Compensation [A] (classic, Paladin), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22086),	-- Soulforge Belt
+			i(22090),	-- Soulforge Gauntlets
+		},
 	}),
-	q(8934, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+	q(8934, {	-- Just Compensation [A] (classic, Priest), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22078),	-- Virtuous Belt
+			i(22081),	-- Virtuous Gloves
+		},
 	}),
-	q(8935, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+	q(8935, {	-- Just Compensation [A] (classic, Rogue), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22006),	-- Darkmantle Gloves
+			i(22002),	-- Darkmantle Belt
+		},
 	}),
-	q(8936, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+	q(8936, {	-- Just Compensation [A] (classic, Warlock), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22070),	-- Deathmist Belt
+			i(22077),	-- Deathmist Wraps
+		},
 	}),
-	q(8937, {	-- Just Compensation (classic), completed together with Just Compensation [HUNTER] (84164/84172)
+	q(8937, {	-- Just Compensation [A] (classic, Warrior), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(21994),	-- Belt of Heroism
+			i(21998),	-- Gauntlets of Heroism
+		},
 	}),
-	q(8927, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+	q(8927, {	-- Just Compensation [H] (classic, Druid), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22106),	-- Feralheart Belt
+			i(22110),	-- Feralheart Gloves
+		},
 	}),
-	q(8938, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+	q(8938, {	-- Just Compensation [H] (classic, Hunter), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22010),	-- Beastmaster's Belt
+			i(22015),	-- Beastmaster's Gloves
+		},
 	}),
-	q(8939, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+	q(8939, {	-- Just Compensation [H] (classic, Mage), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22062),	-- Sorcerer's Belt
+			i(22066),	-- Sorcerer's Gloves
+		},
 	}),
-	q(8940, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+	q(8940, {	-- Just Compensation [H] (classic, Priest), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22078),	-- Virtuous Belt
+			i(22081),	-- Virtuous Gloves
+		},
 	}),
-	q(8941, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+	q(8941, {	-- Just Compensation [H] (classic, Rogue), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22006),	-- Darkmantle Gloves
+			i(22002),	-- Darkmantle Belt
+		},
 	}),
-	q(8942, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+	q(8942, {	-- Just Compensation [H] (classic, Shaman), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22098),	-- Cord of The Five Thunders
+			i(22099),	-- Gauntlets of The Five Thunders
+		},
 	}),
-	q(8943, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+	q(8943, {	-- Just Compensation [H] (classic, Warlock), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22070),	-- Deathmist Belt
+			i(22077),	-- Deathmist Wraps
+		},
 	}),
-	q(8944, {	-- Just Compensation [H] (classic), the Horde counterpart of the classic quests above
+	q(8944, {	-- Just Compensation [H] (classic, Warrior), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(21994),	-- Belt of Heroism
+			i(21998),	-- Gauntlets of Heroism
+		},
 	}),
 	q(8951, {	-- Anthion's Parting Words [A] (classic, Druid), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22107),	-- Feralheart Boots
+			i(22111),	-- Feralheart Kilt
+			i(22112),	-- Feralheart Spaulders
+		},
 	}),
 	q(8952, {	-- Anthion's Parting Words [A] (classic, Hunter), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22061),	-- Beastmaster's Boots
+			i(22017),	-- Beastmaster's Pants
+			i(22016),	-- Beastmaster's Mantle
+		},
 	}),
 	q(8953, {	-- Anthion's Parting Words [A] (classic, Mage), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22064),	-- Sorcerer's Boots
+			i(22067),	-- Sorcerer's Leggings
+			i(22068),	-- Sorcerer's Mantle
+		},
 	}),
 	q(8954, {	-- Anthion's Parting Words [A] (classic, Paladin), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22087),	-- Soulforge Boots
+			i(22092),	-- Soulforge Legplates
+			i(22093),	-- Soulforge Spaulders
+		},
 	}),
 	q(8955, {	-- Anthion's Parting Words [A] (classic, Priest), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22084),	-- Virtuous Sandals
+			i(22085),	-- Virtuous Skirt
+			i(22082),	-- Virtuous Mantle
+		},
 	}),
 	q(8956, {	-- Anthion's Parting Words [A] (classic, Rogue), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22003),	-- Darkmantle Boots
+			i(22007),	-- Darkmantle Pants
+			i(22008),	-- Darkmantle Spaulders
+		},
 	}),
 	q(8958, {	-- Anthion's Parting Words [A] (classic, Warlock), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22076),	-- Deathmist Sandals
+			i(22072),	-- Deathmist Leggings
+			i(22073),	-- Deathmist Mantle
+		},
 	}),
 	q(8959, {	-- Anthion's Parting Words [A] (classic, Warrior), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(21995),	-- Boots of Heroism
+			i(22000),	-- Legplates of Heroism
+			i(22001),	-- Spaulders of Heroism
+		},
 	}),
 	q(9016, {	-- Anthion's Parting Words [H] (classic, Druid), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22107),	-- Feralheart Boots
+			i(22111),	-- Feralheart Kilt
+			i(22112),	-- Feralheart Spaulders
+		},
 	}),
 	q(9017, {	-- Anthion's Parting Words [H] (classic, Hunter), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22061),	-- Beastmaster's Boots
+			i(22017),	-- Beastmaster's Pants
+			i(22016),	-- Beastmaster's Mantle
+		},
 	}),
 	q(9018, {	-- Anthion's Parting Words [H] (classic, Mage), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22064),	-- Sorcerer's Boots
+			i(22067),	-- Sorcerer's Leggings
+			i(22068),	-- Sorcerer's Mantle
+		},
 	}),
 	q(9019, {	-- Anthion's Parting Words [H] (classic, Priest), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22084),	-- Virtuous Sandals
+			i(22085),	-- Virtuous Skirt
+			i(22082),	-- Virtuous Mantle
+		},
 	}),
 	q(9020, {	-- Anthion's Parting Words [H] (classic, Rogue), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22003),	-- Darkmantle Boots
+			i(22007),	-- Darkmantle Pants
+			i(22008),	-- Darkmantle Spaulders
+		},
 	}),
 	q(8957, {	-- Anthion's Parting Words [H] (classic, Shaman), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22096),	-- Boots of The Five Thunders
+			i(22100),	-- Kilt of The Five Thunders
+			i(22101),	-- Pauldrons of The Five Thunders
+		},
 	}),
 	q(9021, {	-- Anthion's Parting Words [H] (classic, Warlock), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22076),	-- Deathmist Sandals
+			i(22072),	-- Deathmist Leggings
+			i(22073),	-- Deathmist Mantle
+		},
 	}),
 	q(9022, {	-- Anthion's Parting Words [H] (classic, Warrior), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(21995),	-- Boots of Heroism
+			i(22000),	-- Legplates of Heroism
+			i(22001),	-- Spaulders of Heroism
+		},
 	}),
 	q(8999, {	-- Saving the Best for Last [A] (classic, Druid), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22109),	-- Feralheart Cowl
+			i(22113),	-- Feralheart Vest
+		},
 	}),
 	q(9000, {	-- Saving the Best for Last [A] (classic, Hunter), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22013),	-- Beastmaster's Cap
+			i(22060),	-- Beastmaster's Tunic
+		},
 	}),
 	q(9001, {	-- Saving the Best for Last [A] (classic, Mage), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22065),	-- Sorcerer's Crown
+			i(22069),	-- Sorcerer's Robes
+		},
 	}),
 	q(9002, {	-- Saving the Best for Last [A] (classic, Paladin), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22091),	-- Soulforge Helm
+			i(22089),	-- Soulforge Breastplate
+		},
 	}),
 	q(9003, {	-- Saving the Best for Last [A] (classic, Priest), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22080),	-- Virtuous Crown
+			i(22083),	-- Virtuous Robe
+		},
 	}),
 	q(9004, {	-- Saving the Best for Last [A] (classic, Rogue), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22005),	-- Darkmantle Cap
+			i(22009),	-- Darkmantle Tunic
+		},
 	}),
 	q(9005, {	-- Saving the Best for Last [A] (classic, Warlock), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22074),	-- Deathmist Mask
+			i(22075),	-- Deathmist Robe
+		},
 	}),
 	q(9006, {	-- Saving the Best for Last [A] (classic, Warrior), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(21999),	-- Helm of Heroism
+			i(21997),	-- Breastplate of Heroism
+		},
 	}),
 	q(9007, {	-- Saving the Best for Last [H] (classic, Druid), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22109),	-- Feralheart Cowl
+			i(22113),	-- Feralheart Vest
+		},
 	}),
 	q(9008, {	-- Saving the Best for Last [H] (classic, Hunter), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22013),	-- Beastmaster's Cap
+			i(22060),	-- Beastmaster's Tunic
+		},
 	}),
 	q(9014, {	-- Saving the Best for Last [H] (classic, Mage), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22065),	-- Sorcerer's Crown
+			i(22069),	-- Sorcerer's Robes
+		},
 	}),
 	q(9009, {	-- Saving the Best for Last [H] (classic, Priest), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22080),	-- Virtuous Crown
+			i(22083),	-- Virtuous Robe
+		},
 	}),
 	q(9010, {	-- Saving the Best for Last [H] (classic, Rogue), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22005),	-- Darkmantle Cap
+			i(22009),	-- Darkmantle Tunic
+		},
 	}),
 	q(9011, {	-- Saving the Best for Last [H] (classic, Shaman), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22097),	-- Coif of The Five Thunders
+			i(22102),	-- Vest of The Five Thunders
+		},
 	}),
 	q(9012, {	-- Saving the Best for Last [H] (classic, Warlock), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(22074),	-- Deathmist Mask
+			i(22075),	-- Deathmist Robe
+		},
 	}),
 	q(9013, {	-- Saving the Best for Last [H] (classic, Warrior), completed together with the Forever quest of the same name
 		timeline = { TIMELINE.ADDED_1_60_1 },
+		groups = {
+			i(21999),	-- Helm of Heroism
+			i(21997),	-- Breastplate of Heroism
+		},
 	}),
 });
