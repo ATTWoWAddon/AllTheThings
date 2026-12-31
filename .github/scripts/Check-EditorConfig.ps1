@@ -32,8 +32,8 @@ $toolXmlDocumentation = @(
 	'.contrib/.tools/Microsoft.Bcl.AsyncInterfaces.xml'
 )
 
-# Each group checks only its listed text paths. Binary assets and files outside
-# these groups are excluded from this workflow.
+# Each group passes only its selected paths to editorconfig-checker.
+# The runtime-lua step also checks that each tracked Lua file belongs to exactly one group.
 $groups = @{
 	'runtime-lua' = @{
 		Pathspecs = @('AllTheThings.lua', ':(glob)lib/**/*.lua', ':(glob)src/**/*.lua', ':(glob)db/**/*.lua')
