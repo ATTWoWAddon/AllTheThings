@@ -1,3 +1,4 @@
+-- #if AFTER 3.0.2
 -- Descriptions used by this file.
 local QUESTGIVER_IS_WEST_OF_KORRAK_OVER_THE_BRIDGE_DESCRIPTION = createLocalizationString({
 	readable = "Questgiver is west of Korrak (over the bridge) and you have to escort him to your base....",
@@ -17,6 +18,7 @@ local QUESTGIVER_IS_WEST_OF_KORRAK_OVER_THE_BRIDGE_DESCRIPTION = createLocalizat
 		-- TODO: tw = "",
 	},
 });
+-- #if BEFORE 11.2.5
 local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_DISTURBANCE_DETECTED_DESCRIPTION = createLocalizationString({
 	readable = "Dialogue becomes available after completing 'Disturbance Detected: Blackrock Depths' (8...",
 	constant = "DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_DISTURBANCE_DETECTED_DESCRIPTION",
@@ -35,6 +37,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_COMPLETING_DISTURBANCE_DETECTED_DESCRIPTI
 		-- TODO: tw = "",
 	},
 });
+-- #endif
 local YOU_CAN_ONLY_LOOT_KEYS_PER_DIFFICULTY_PER_DESCRIPTION = createLocalizationString({
 	readable = "You can only loot 120 keys per difficulty per character for the entire event.",
 	constant = "YOU_CAN_ONLY_LOOT_KEYS_PER_DIFFICULTY_PER_DESCRIPTION",
@@ -949,7 +952,7 @@ local RIGHT_BY_FARMER_YOON_NEAR_THE_MOUNT_MANIA_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "就在农夫尹身旁，靠近坐骑狂热活动处。",
+		cn = "就在农夫老愚身旁，靠近坐骑狂热活动处。",
 		-- TODO: tw = "",
 	},
 });
@@ -1795,7 +1798,7 @@ local RETURN_TO_FARMER_YOON_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "将此物品交还给农夫尹，他位于坐骑狂欢舞台南侧。",
+		cn = "将此物品交还给农夫老愚，他位于坐骑狂欢舞台南侧。",
 		-- TODO: tw = "",
 	},
 });
@@ -1804,7 +1807,6 @@ local RETURN_TO_FARMER_YOON_DESCRIPTION = createLocalizationString({
 --     W O R L D   E V E N T S   M O D U L E       --
 -----------------------------------------------------
 
--- #if AFTER 3.0.2
 local WOW_ANNIVERSARY_ROOT = createHeader({
 	readable = "WoW's Anniversary",
 	icon = 133783,

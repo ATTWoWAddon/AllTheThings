@@ -197,6 +197,26 @@ local FILL_UP_THE_STEIN_WITH_ONE_BREW_UNEQUIP_DESCRIPTION = createLocalizationSt
 		-- TODO: tw = "",
 	},
 });
+-- #if AFTER CATA
+local FILL_UP_THE_STEIN_WITH_ONE_BREW_RELOG_DESCRIPTION = createLocalizationString({
+	readable = "Fill up the stein with one brew, relog, and then manually refresh your collection. Once...",
+	constant = "FILL_UP_THE_STEIN_WITH_ONE_BREW_RELOG_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Fill up the stein with one brew, relog, and then manually refresh your collection. Once it has registered, move on to the next brew and repeat.\n\nBarleybrew Clear and Thunder 45 can only be found in Dun Morogh, while Small Step Brew and Jungle River Water can be only found in Durotar. Gordok Grog is in both areas. Players can use the opposite faction's kegs; it just requires a little traveling!",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "往酒杯里装满一种酒，重新登录，然后手动刷新你的收藏。一旦记录成功，就换下一种酒并重复操作。\n\n清醇麦酒和雷酒45年陈酿只能在丹莫罗找到，而碎步酒和丛林之河只能在杜隆塔尔找到。戈多克烈酒在这两个区域都有。玩家可以使用对立阵营的酒桶；只是需要多走点路！",
+		-- TODO: tw = "",
+	},
+});
+-- #endif
 
 --------------------------------------------
 --     H O L I D A Y S  M O D U L E       --
@@ -480,7 +500,7 @@ local fillstein = function(t)
 	end
 
 	-- #if AFTER CATA
-	t.description = "Fill up the stein with one brew, relog, and then manually refresh your collection. Once it has registered, move on to the next brew and repeat.\n\nBarleybrew Clear and Thunder 45 can only be found in Dun Morogh, while Small Step Brew and Jungle River Water can be only found in Durotar. Gordok Grog is in both areas. Players can use the opposite faction's kegs; it just requires a little traveling!";
+	t.description = FILL_UP_THE_STEIN_WITH_ONE_BREW_RELOG_DESCRIPTION;
 	-- #endif
 	return t;
 end

@@ -361,7 +361,7 @@ local SET_THE_OVEN_TO_CATACLYSMIC_RECIPE_DESCRIPTION = createLocalizationString(
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该配方由公会烹饪成就“把烤箱调到灾难级”奖励。",
+		cn = "该配方由公会烹饪成就“大灾变烧烤达人”奖励。",
 		-- TODO: tw = "",
 	},
 });
@@ -379,7 +379,7 @@ local THATS_A_LOT_OF_BAIT_RECIPE_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该配方由公会钓鱼成就“这么多鱼饵”奖励。",
+		cn = "该配方由公会钓鱼成就“饵料多多”奖励。",
 		-- TODO: tw = "",
 	},
 });

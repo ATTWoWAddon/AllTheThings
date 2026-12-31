@@ -143,7 +143,7 @@ local OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "由黑曜石堡垒周围的怪物或贾拉丁补给箱掉落。",
+		cn = "由黑曜石堡垒周围的怪物或贾拉丁宝箱掉落。",
 		-- TODO: tw = "",
 	},
 });
@@ -179,7 +179,7 @@ local OBSIDIAN_CITADEL_WORLDBREAKER_TITLE_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "获得“破界者”头衔后，由黑曜石堡垒周围的怪物掉落。",
+		cn = "获得“灭世者”头衔后，由黑曜石堡垒周围的怪物掉落。",
 		-- TODO: tw = "",
 	},
 });

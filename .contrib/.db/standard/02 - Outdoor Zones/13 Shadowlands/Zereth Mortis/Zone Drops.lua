@@ -35,7 +35,7 @@ local AUTOMAS_DROPS_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "由自动机械掉落，最好在“危险状态”日常任务期间刷取。",
+		cn = "由自动机械掉落，最好在“高危状态”日常任务期间刷取。",
 		-- TODO: tw = "",
 	},
 });

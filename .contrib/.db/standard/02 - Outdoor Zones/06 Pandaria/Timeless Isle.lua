@@ -845,7 +845,7 @@ local DREAD_SHIP_VAZUVIAS_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在诅咒墓碑处使用此物品，召唤恐怖之船瓦祖维斯。",
+		cn = "在被诅咒的墓碑处使用此物品，召唤幽灵船瓦祖维斯号。",
 		-- TODO: tw = "",
 	},
 });

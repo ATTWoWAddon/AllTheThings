@@ -989,7 +989,7 @@ local DEEPCORAL_SNAPDRAGON_MOUNT_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "学会此坐骑还会解锁联盟的|cFFA330C9深珊瑚海龙|r坐骑。",
+		cn = "学会此坐骑还会解锁联盟的|cFFA330C9深瑚毒鳍龙|r坐骑。",
 		-- TODO: tw = "",
 	},
 });
@@ -1007,7 +1007,7 @@ local BOOK_OF_THE_UNSHACKLED_TOY_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "学会此玩具还会解锁部落的|cFF0070DE解缚之书|r玩具。",
+		cn = "学会此玩具还会解锁部落的|cFF0070DE破镣者之书|r玩具。",
 		-- TODO: tw = "",
 	},
 });
@@ -1025,7 +1025,7 @@ local CARVED_ANKOAN_CHARM_TOY_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "学会此玩具还会解锁联盟的|cFF0070DE雕纹海贤护符|r玩具。",
+		cn = "学会此玩具还会解锁联盟的|cFF0070DE剑鱼人雕刻幸运符|r玩具。",
 		-- TODO: tw = "",
 	},
 });
@@ -1043,7 +1043,7 @@ local SNAPDRAGON_KELPSTALKER_MOUNT_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "学会此坐骑还会解锁部落的|cFFA330C9海藻海龙|r坐骑。",
+		cn = "学会此坐骑还会解锁部落的|cFFA330C9毒鳍龙猎藻者|r坐骑。",
 		-- TODO: tw = "",
 	},
 });
