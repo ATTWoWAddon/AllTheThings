@@ -3743,7 +3743,8 @@ createLocalizationString = function(data)
 				end
 			end
 			for key,value in pairs(textData) do
-				textData[key] = textData[key]:gsub("\" .. \"", "");
+				-- Remove only literal concatenation seams; escape pattern dots so quoted text survives.
+				textData[key] = textData[key]:gsub('" %.%. "', "");
 			end
 		end
 	end
