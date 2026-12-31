@@ -877,6 +877,18 @@ local function ConditionallyExpandGroupsRecursively(group, expanded)
 		end
 	end
 end
+-- Remembers with each Update of a window whether its completion can still be reported: 'PlayCompleteSound' is set once
+-- it was, or when there is nothing to report because its data was complete (or empty) from the start. Seeing the data
+-- incomplete allows it again, e.g. when the Mini List goes on to another zone.
+local function TrackCompletion(window, data)
+	local total = data.total or 0
+	if total > 0 and (data.progress or 0) < total then
+		window.PlayCompleteSound = nil
+	elseif window.CompletionData ~= data then
+		window.PlayCompleteSound = true
+	end
+	window.CompletionData = data
+end
 local function ExpandGroupsRecursively(group, expanded, force)
 	expanded = expanded and true or nil
 	-- app.PrintDebug("EGR",app:SearchLink(group),expanded,force)
@@ -2813,9 +2825,8 @@ local FieldDefaults = {
 						});
 					end
 				end
-			else
-				self.PlayCompleteSound = true
 			end
+			TrackCompletion(self, data)
 
 			-- app.PrintDebugPrior("Update:Done")
 			if started then
@@ -3044,6 +3055,7 @@ local FieldDefaults = {
 		self:RegisterRefreshCallback(...);
 	end,
 };
+-- Reports every open window which is complete now, but wasn't when it was last seen (see TrackCompletion)
 local function CheckOpenWindowsForCompletion()
 	for suffix,window in pairs(app.Windows) do
 		-- app.PrintDebug("check window complete",suffix,window:IsVisible(),window.AllowCompleteSound,window.PlayCompleteSound,window.data.total,app.IsComplete(window.data))

@@ -80,7 +80,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.DUN_MOROGH, {
 						classes = { SHAMAN },
 					}),
 					q(1599, {	-- Beginnings
-						altQuests = { 1598 },	-- The Stolen Tome
 						qg = 460,	-- Alamar Grimm <Warlock Trainer>
 						coord = { 28.6, 66.1, MAP.DUN_MOROGH },
 						races = ALLIANCE_ONLY,

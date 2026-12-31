@@ -2820,6 +2820,27 @@ root(ROOTS.Delves, expansion(EXPANSION.TWW, timelineSelf({ timeline = { ADDED_11
 		}),
 	})),
 	n(VENDORS, {
+		n(248341, {	-- Dip Stickshift <Memories-R-Us>
+			coords = {
+				{ 48.1, 45.4, DORNOGAL },
+				-- #if AFTER MID
+				{ 53.0, 77.8, MAP.MIDNIGHT.SILVERMOON_CITY },
+				-- #endif
+			},
+			timeline = { ADDED_11_2_0 },
+			groups = {
+				i(247864),	-- Memory of Arthas
+				i(247865),	-- Memory of Garrosh
+				i(247866),	-- Memory of Gul'dan
+				i(247835),	-- Memory of Illidan
+				i(247869),	-- Memory of Putricide
+				i(247870),	-- Memory of Saurfang
+				i(247867),	-- Memory of Suramar
+				i(247871),	-- Memory of Sylvanas
+				i(247872),	-- Memory of Theotar
+				i(247873),	-- Memory of Thrall
+			},
+		}),
 		n(226250, {	-- Reno Jackson <Delve Treasures>
 			coord = { 47.6, 45.0, DORNOGAL },
 			groups = {

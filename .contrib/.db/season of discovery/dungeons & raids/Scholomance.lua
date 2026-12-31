@@ -1266,4 +1266,3 @@ instanceroot(246, {	-- Scholomance
 	lvl = 55,
 	groups = SCHOLOMANCE_GROUPS,
 });
-

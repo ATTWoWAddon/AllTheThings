@@ -1927,7 +1927,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							applyclassicphase(TBC_PHASE_TWO, i(35380)),	-- Stalker's Chain Spaulders
 							-- #if ANYCLASSIC
 							applyclassicphase(TBC_PHASE_FOUR, i(185692, {	-- Warpforged Key
-								timeline = { REMOVED_4_2_0 },
+								timeline = { ADDED_2_5_4, REMOVED_4_2_0 },
 							})),
 							-- #endif
 							applyclassicphase(TBC_PHASE_TWO, i(35375)),	-- Wyrmhide Robe
@@ -2620,7 +2620,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 						}, {	-- Honored
 							-- #if ANYCLASSIC
 							applyclassicphase(TBC_PHASE_FOUR, i(185691, {	-- Auchenai Key
-								timeline = { REMOVED_4_2_0 },
+								timeline = { ADDED_2_5_4, REMOVED_4_2_0 },
 							})),
 							-- #endif
 							-- #if CLASSIC_ANNIVERSARY

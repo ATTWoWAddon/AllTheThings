@@ -326,7 +326,6 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.ELWYNN_FOREST, {
 						},
 					}),
 					q(1598, {	-- The Stolen Tome
-						altQuests = { 1599 },	-- Beginnings
 						qg = 459,	-- Drusilla La Salle <Warlock Trainer>
 						coord = { 49.9, 42.6, MAP.ELWYNN_FOREST },
 						races = ALLIANCE_ONLY,

@@ -2789,7 +2789,7 @@ maproot(MAP.EASTERN_KINGDOMS, MAP.STRANGLETHORN_VALE, {
 				},
 			}),
 			n(2832, {	-- Nixxrax Fillamug <Food & Drink>
-				coord = { 40.8, 73.6, MAP.STRANGLETHORN_VALE },
+				coord = { 27.0, 77.2, MAP.STRANGLETHORN_VALE },
 				sym = {
 					{ "select", "symselector",
 						SymSelector.VENDOR_FOOD_BREAD,	-- Bread

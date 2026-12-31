@@ -3064,7 +3064,7 @@ r(33997,{b=1,itemID=28272,learnedAt=360,minReputation={989,9000},q=2,requireSkil
 r(25080,{awp=20200,b=1,itemID=33152,learnedAt=300,minReputation={989,9000},q=3,requireSkill=333}),
 r(27924,{awp=20003,b=1,itemID=22536,learnedAt=360,minReputation={989,9000},q=1,requireSkill=333,rwp=60003}),
 i(29198,{b=1,lvl=70,minReputation={989,9000},q=2,rwp=50004}),
-i(185693,{minReputation={989,9000},phase=20,rwp=40200}),
+i(185693,{awp=20504,minReputation={989,9000},phase=20,rwp=40200}),
 s(145101,35363,{b=1,c={11},f=5,loc=46,lvl=70,minReputation={989,9000},phase=18,q=3}),
 s(145076,35334,{b=1,c={5},f=4,loc=46,lvl=70,minReputation={989,9000},phase=18,q=3}),
 s(145107,35369,{b=1,c={4},f=5,loc=41,lvl=70,minReputation={989,9000},phase=18,q=3}),
@@ -7981,7 +7981,7 @@ q(2041,{coords=14550694005080,isBreadcrumb=1,lvl=15,nextQuests={2040},qg=6569,r=
 q(1578,{coords=14550485004300,learnedAt=30,maps={1432},qg=6031,r=2,requireSkill=164,g={
 qo(1,{cost={{"i",2845,6}},requireSkill=164}),
 qo(2,{cost={{"i",2851,6}},requireSkill=164}),
-r(43549,{awp=20300,itemID=33792,learnedAt=35,q=2,requireSkill=164})}}),
+r(43549,{awp=20300,description="This item can be sold on the Neutral Auction House to Horde Blacksmiths for a... nominal fee.\n\nOnly naturally accessible to Alliance Blacksmiths.",itemID=33792,learnedAt=35,q=2,requireSkill=164})}}),
 q(3640,{altQuests={3638,3642},coords=14550698005020,learnedAt=200,lvl=30,qg=7944,r=2,requireSkill=202,rwp=30002,sourceQuest=3630,g={
 qo(1,{providers={{"i",10793},{"i",11283}},requireSkill=202})}}),
 q(1715,{altQuests={1685},c={9},coords=14550476000960,isBreadcrumb=1,lvl=10,nextQuests={1688},qg=6120,races={1,7},rwp=40003}),
@@ -14721,7 +14721,7 @@ r(26881,{awp=20005,isLimited=1,itemID=21943,learnedAt=225,phase=17,q=1,requireSk
 r(3376,{itemID=3682,learnedAt=130,q=1,requireSkill=185}),
 r(15861,{itemID=12231,learnedAt=175,q=1,requireSkill=185}),
 r(15855,{itemID=12228,learnedAt=175,q=1,requireSkill=185})}}),
-n(2832,{coords=14340408007360,g={
+n(2832,{coords=14340270007720,g={
 i(4595,{f=55,q=1})}}),
 n(2626,{coords=14340274007710,g={
 r(7732,{itemID=16083,learnedAt=125,q=1,rank=3,requireSkill=356,rwp=30100})}}),
@@ -16407,7 +16407,7 @@ s(145119,35381,{b=1,c={7},f=6,loc=42,lvl=70,minReputation={935,9000},phase=18,q=
 s(145126,35388,{b=1,c={7},f=6,loc=40,lvl=70,minReputation={935,9000},phase=18,q=3}),
 s(145133,35395,{b=1,c={7},f=6,loc=41,lvl=70,minReputation={935,9000},phase=18,q=3}),
 s(145118,35380,{b=1,c={3},f=6,loc=41,lvl=70,minReputation={935,9000},phase=18,q=3}),
-i(185692,{minReputation={935,9000},phase=20,rwp=40200}),
+i(185692,{awp=20504,minReputation={935,9000},phase=20,rwp=40200}),
 s(145113,35375,{b=1,c={11},f=5,loc=42,lvl=70,minReputation={935,9000},phase=18,q=3}),
 s(139526,29180,{b=1,f=6,loc=45,lvl=70,minReputation={935,21000},q=3}),
 i(265848,{awp=20505,minReputation={935,21000},rwp=20506,u=2,g={
@@ -17274,7 +17274,7 @@ i(27855,{f=55,lvl=55,q=1}),
 i(28486,{f=55,lvl=55,q=1})}}),
 n(21655,{coords=19550626006900,g={
 r(28915,{b=1,itemID=23138,learnedAt=325,minReputation={1011,3000},q=2,requireSkill=755}),
-i(185691,{minReputation={1011,9000},phase=20,rwp=40200}),
+i(185691,{awp=20504,minReputation={1011,9000},phase=20,rwp=40200}),
 i(289490,{awp=20506,minReputation={1011,9000},phase=20,rwp=40200,g={
 i(265845,{awp=20505,minReputation={1011,9000}})}}),
 s(145142,35405,{b=1,c={2},f=7,loc=46,lvl=70,minReputation={1011,9000},phase=18,q=3}),
@@ -19338,7 +19338,7 @@ s(145214,35477,{b=1,c={2},f=7,loc=44,lvl=70,minReputation={946,9000},phase=18,q=
 s(145206,35469,{b=1,c={11},f=5,loc=42,lvl=70,minReputation={946,9000},phase=18,q=3}),
 s(145201,35464,{b=1,c={9},f=4,loc=42,lvl=70,minReputation={946,9000},phase=18,q=3}),
 s(145202,35465,{b=1,c={8},f=4,loc=41,lvl=70,minReputation={946,9000},phase=18,q=3}),
-i(185687,{minReputation={946,9000},phase=20,r=2,rwp=40200}),
+i(185687,{awp=20504,minReputation={946,9000},phase=20,r=2,rwp=40200}),
 i(29196,{b=1,lvl=70,minReputation={946,9000},q=2,rwp=50004}),
 s(136172,25825,{b=1,f=25,lvl=60,minReputation={946,9000},q=3}),
 i(24007,{b=1,f=55,lvl=55,minReputation={946,9000},q=1}),
@@ -19406,7 +19406,7 @@ s(145098,35360,{b=1,c={11},f=5,loc=42,lvl=70,minReputation={947,9000},phase=18,q
 s(145074,35332,{b=1,c={9},f=4,loc=42,lvl=70,minReputation={947,9000},phase=18,q=3}),
 s(145085,35343,{b=1,c={8},f=4,loc=41,lvl=70,minReputation={947,9000},phase=18,q=3}),
 i(25824,{b=1,f=52,lvl=60,minReputation={947,9000},q=3}),
-i(185686,{minReputation={947,9000},phase=20,r=1,rwp=40200}),
+i(185686,{awp=20504,minReputation={947,9000},phase=20,r=1,rwp=40200}),
 i(29197,{b=1,lvl=70,minReputation={947,9000},q=2,rwp=50004}),
 s(136170,25823,{b=1,f=21,lvl=60,minReputation={947,9000},q=3}),
 s(145102,35364,{b=1,c={11},f=5,loc=41,lvl=70,minReputation={947,9000},phase=18,q=3}),
@@ -22377,7 +22377,7 @@ r(32285,{b=1,itemID=25526,learnedAt=350,minReputation={942,9000},q=1,requireSkil
 s(136183,25836,{b=1,f=23,lvl=62,minReputation={942,9000},q=3}),
 r(39637,{awp=20100,b=1,itemID=32070,learnedAt=320,minReputation={942,9000},q=1,requireSkill=171}),
 r(32765,{b=1,itemID=25869,learnedAt=350,minReputation={942,9000},q=1,requireSkill=171}),
-i(185690,{minReputation={942,9000},phase=20,rwp=40200}),
+i(185690,{awp=20504,minReputation={942,9000},phase=20,rwp=40200}),
 s(145084,35342,{b=1,c={5},f=4,loc=42,lvl=70,minReputation={942,9000},phase=18,q=3}),
 s(145145,35408,{b=1,c={1},f=7,loc=44,lvl=70,minReputation={942,9000},phase=18,q=3}),
 s(145123,35385,{b=1,c={7},f=6,loc=41,lvl=70,minReputation={942,9000},phase=18,q=3}),

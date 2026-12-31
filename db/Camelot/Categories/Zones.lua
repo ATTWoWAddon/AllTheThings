@@ -4479,7 +4479,7 @@ q(97936,{altQuests={96056,97908,97924,97949,97960,97971},awp=16001,coords=141204
 r(1229517,{learnedAt=20,requireSkill=393,skillID=2947})}}),
 q(97937,{altQuests={96057,96102,97925,97950,97961,97972,97973},awp=16001,coords=14120462006720,lc={1,"spellID",1229504},lvl=4,qg=265810,r=1,requireSkill=197,sourceQuest=96605,g={
 r(1229504,{learnedAt=20,requireSkill=197,skillID=2948})}}),
-q(98427,{awp=16001,coords=14120544006040,lvl=5,qg=2988,races={5,6},sourceQuest=98424,g={
+q(98427,{awp=16001,coords=14120544006040,lvl=5,qg=2988,r=1,sourceQuest=98424,g={
 qo(1,{coords=14120568004300,cr=272173,providers={{"i",281048}}}),
 i(281059,{b=1,spellID=1310168}),
 i(282285,{b=1,f=55,spellID=1313374})}}),
@@ -4598,7 +4598,7 @@ q(6066,{c={3},coords=14120443007570,isBreadcrumb=1,lvl=10,nextQuests={6061},qg=3
 q(6065,{c={3},coords=14560584008800,isBreadcrumb=1,lvl=10,nextQuests={6061},qg=3038,races={6}}),
 q(861,{altQuests={844,860},coords=14120467606022,lvl=10,qg=3052,r=1,g={
 qo(1,{cr=3566,providers={{"i",5203}}})}}),
-q(98430,{awp=16001,coords=14120330006580,qg=272203,races={5,6},g={
+q(98430,{awp=16001,coords=14120330006580,qg=272203,r=1,g={
 qo(1,{providers={{"n",272203}}})}}),
 q(749,{coords=14120544006040,lvl=5,qg=2988,r=1}),
 q(751,{coords=14120538004830,lvl=5,providers={{"o",2908}},qi=4834,r=1,sourceQuest=749}),
@@ -5006,7 +5006,7 @@ qo(2,{cost={{"i",19440,4}}}),
 qo(3,{cost={{"i",20452,4}}}),
 i(20800,{b=1}),
 i(21266,{b=1})}}),
-q(8332,{coords=14510520003820,lvl=54,minReputation={609,3000},qg=15282,sourceQuest=8331,g={
+q(8332,{coords=14510520003820,lvl=54,minReputation={609,3000},qg=15282,sourceQuest=8331,u=1,g={
 qo(1,{cost={{"i",14344,1}}}),
 qo(2,{cost={{"i",20513,3}}}),
 i(20422,{f=51,spellID=24748})}}),
@@ -10153,7 +10153,7 @@ qo(1,{coords=14260209007610,providers={{"i",10438},{"o",148499}}}),
 qo(2,{coords=14260228007990,providers={{"i",16313},{"o",178084}}}),
 qo(3,{coords=14260263007930,providers={{"i",16314},{"o",178085}}})}}),
 q(98581,{awp=16001,c={7},coords=14260299007120,qg=658,qi=282400,races={3},sourceQuest=179}),
-q(1599,{altQuests={1598},c={9},coords=14260286006610,qg=460,r=2,g={
+q(1599,{c={9},coords=14260286006610,qg=460,r=2,g={
 qo(1,{cr=946,providers={{"i",6753}}}),
 cs(688)}}),
 q(3365,{coords=14260288006640,lvl=4,qg=836,qi=10440,r=2,sourceQuest=3364}),
@@ -11193,7 +11193,7 @@ q(3105,{c={9},coords=14290488004160,qg=197,qi=9576,races={1},sourceQuest=7}),
 q(96627,{altQuests={96628,96630,96638,96652,96656,96659},awp=16001,coords=14290489004160,isBreadcrumb=1,lvl=4,nextQuests={95998},qg=197,r=2,sourceQuest=21}),
 q(91752,{awp=16001,coords=14290472003217,qg=247226,r=2,sourceQuest=91745,g={
 qo(1,{coords=14290490002900,cr=248362,providers={{"i",247886}}})}}),
-q(1598,{altQuests={1599},c={9},coords=14290499004260,qg=459,r=2,g={
+q(1598,{c={9},coords=14290499004260,qg=459,r=2,g={
 qo(1,{coords=14290567004400,providers={{"i",6785},{"o",83763}}}),
 cs(688)}}),
 q(33,{coords=14290489004010,qg=196,r=2,sourceQuest=5261,g={
@@ -12904,13 +12904,12 @@ qo(1,{providers={{"n",5858}}}),
 s(163806,19125,{b=1,f=6,loc=45})}}),
 q(3443,{coords=14270391003900,lvl=40,qg=8479,sourceQuest=3442,g={
 qo(1,{crs={5839,5840,5843,5844,5846,8337,8504,8566,8637,15692},providers={{"i",10551}}})}}),
-q(93162,{awp=16001,coords=14270663004560,lvl=40,providers={{"o",441909}},g={
+q(93162,{coords=14270663004560,lvl=40,providers={{"o",441909}},u=1,g={
 qo(1,{providers={{"i",221257}}}),
 qo(2,{providers={{"i",221256}}}),
 qo(3,{providers={{"i",221259}}}),
 qo(4,{providers={{"i",221258}}})}}),
-q(93163,{awp=16001,lvl=40,g={
-qo(1,{providers={{"i",257126}}})}}),
+q(93163,{lvl=40,qs=257126,u=1}),
 q(7727,{coords=14270386002780,lvl=45,qg=14627,g={
 qo(1,{providers={{"n",9318}}}),
 i(19141,{b=1,f=53,spellID=23595})}}),
@@ -13843,7 +13842,7 @@ n(1148,{coords=14340326002920,r=1,g={
 r(3376,{itemID=3682,learnedAt=130,requireSkill=185,skillID=2939}),
 r(15861,{b=1,itemID=12231,learnedAt=175,requireSkill=185,skillID=2939}),
 r(15855,{b=1,itemID=12228,learnedAt=175,requireSkill=185,skillID=2939})}}),
-n(2832,{coords=14340408007360,sym={{"select","symselector",21,18},{"pop"},{"select","itemID",2723,2594,2593,2595,2596}},g={
+n(2832,{coords=14340270007720,sym={{"select","symselector",21,18},{"pop"},{"select","itemID",2723,2594,2593,2595,2596}},g={
 i(4595,{f=55,spellID=11009})}}),
 n(2626,{coords=14340274007710,g={
 r(7732,{itemID=16083,learnedAt=125,lvl=20,rank=3,requireSkill=356,skillID=2943})}}),

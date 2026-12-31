@@ -10,5 +10,3 @@ root(ROOTS.Character, petbattle(n(PET_BATTLES, {
 	}),
 })));
 -- Content that does NOT require Pet Battling
-
-

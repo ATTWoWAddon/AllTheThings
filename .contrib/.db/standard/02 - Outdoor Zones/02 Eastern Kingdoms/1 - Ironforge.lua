@@ -1235,7 +1235,7 @@ maproot(EASTERN_KINGDOMS, IRONFORGE, {
 					}),
 					-- #if AFTER TBC
 					i(33792, {	-- Plans: Heavy Copper Longsword (RECIPE!)
-						-- #if BEOFRE MOP
+						-- #if BEFORE MOP
 						description = [[~L.THIS_ITEM_CAN_BE_SOLD_ON_THE_NEUTRAL_DESCRIPTION]],
 						-- #endif
 						timeline = { ADDED_2_3_0 },

@@ -79,7 +79,7 @@ maproot(MAP.MIDNIGHT.QUELTHALAS, MAP.MIDNIGHT.THE_MANTLE_VAULT, {
 		--	coord = { 84.6, 63.3, MAP.MIDNIGHT.THE_MANTLE_VAULT },
 		--	questID = XXXXX,
 		--	groups = {
-		--		i(XXXXX),	-- 
+		--		i(XXXXX),	--
 		--		hqt_bonusRenown(XXXXX, FACTION_THE_RADIANT_CORE),	-- Bonus Rep: Deep-Lost Captive
 		--	},
 		--}),

@@ -1604,4 +1604,3 @@ instanceroot(231, {	-- Gnomeregan
 		})),
 	},
 });
-

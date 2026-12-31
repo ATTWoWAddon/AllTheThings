@@ -634,6 +634,20 @@ battleground(MAP.ARATHI_BASIN, {
 					i(21115),	-- Defiler's Talisman
 					i(21116),	-- Defiler's Talisman
 					i(21120),	-- Defiler's Talisman
+
+					-- Consumables
+					i(17348, {	-- Major Healing Draught
+						minReputation = { FACTION_THE_DEFILERS, HONORED },	-- The Defilers, Honored.
+					}),
+					i(17351, {	-- Major Mana Draught
+						minReputation = { FACTION_THE_DEFILERS, HONORED },	-- The Defilers, Honored.
+					}),
+					i(17349, {	-- Superior Healing Draught
+						minReputation = { FACTION_THE_DEFILERS, FRIENDLY },	-- The Defilers, Friendly.
+					}),
+					i(17352, {	-- Superior Mana Draught
+						minReputation = { FACTION_THE_DEFILERS, FRIENDLY },	-- The Defilers, Friendly.
+					}),
 				},
 			}),
 			n(15127, {	-- Samuel Hawke <League of Arathor Supply Officer>
@@ -727,6 +741,20 @@ battleground(MAP.ARATHI_BASIN, {
 					i(21117),	-- Talisman of Arathor
 					i(21118),	-- Talisman of Arathor
 					i(21119),	-- Talisman of Arathor
+
+					-- Consumables
+					i(17348, {	-- Major Healing Draught
+						minReputation = { FACTION_THE_LEAGUE_OF_ARATHOR, HONORED },	-- The League of Arathor, Honored.
+					}),
+					i(17351, {	-- Major Mana Draught
+						minReputation = { FACTION_THE_LEAGUE_OF_ARATHOR, HONORED },	-- The League of Arathor, Honored.
+					}),
+					i(17349, {	-- Superior Healing Draught
+						minReputation = { FACTION_THE_LEAGUE_OF_ARATHOR, FRIENDLY },	-- The League of Arathor, Friendly.
+					}),
+					i(17352, {	-- Superior Mana Draught
+						minReputation = { FACTION_THE_LEAGUE_OF_ARATHOR, FRIENDLY },	-- The League of Arathor, Friendly.
+					}),
 				},
 			}),
 		}),

@@ -12824,7 +12824,7 @@ n(1148,{coords=14340326002920,r=1,g={
 r(3376,{itemID=3682,learnedAt=130,q=1,requireSkill=185}),
 r(15861,{itemID=12231,learnedAt=175,q=1,requireSkill=185}),
 r(15855,{itemID=12228,learnedAt=175,q=1,requireSkill=185})}}),
-n(2832,{coords=14340408007360,g={
+n(2832,{coords=14340270007720,g={
 i(4595,{f=55,q=1})}}),
 n(2626,{coords=14340274007710,g={
 r(7732,{itemID=16083,learnedAt=125,lvl=20,OnUpdate=function(t)if C_Seasons and C_Seasons.GetActiveSeason()==2 then	t.u=nil t.phase=1606 end	t.OnUpdate=nil end,q=1,rank=3,requireSkill=356})}}),

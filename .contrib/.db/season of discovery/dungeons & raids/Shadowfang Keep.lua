@@ -341,4 +341,3 @@ instanceroot(64, {	-- Shadowfang Keep
 			}),
 	},
 });
-

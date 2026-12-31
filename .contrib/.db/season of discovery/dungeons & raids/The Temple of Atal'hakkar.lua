@@ -1523,4 +1523,3 @@ instanceroot(237, {	-- The Temple of Atal'hakkar
 		})),
 	},
 });
-

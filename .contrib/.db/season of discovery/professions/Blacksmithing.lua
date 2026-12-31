@@ -139,4 +139,3 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 		})),
 	})),
 })));
-

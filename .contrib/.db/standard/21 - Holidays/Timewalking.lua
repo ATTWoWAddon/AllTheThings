@@ -1519,6 +1519,24 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_OUTLAND
 						}),
 						i(232345, { cost = { { "c", TIMEWARPED_BADGE, 3000 } } }),	-- Xu'rakas, Glaive of Command
 					})),
+					n(DECOR, {
+						i(287674, {	-- Romulo And Julianne Backdrop (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 150 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+						i(287676, {	-- Red Riding Hood Backdrop (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 150 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+						i(287679, {	-- Dorothee's Journey Backdrop (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 150 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+						i(287672, {	-- Karazhan Library Stacks (DECOR!)
+							cost = { { "c", TIMEWARPED_BADGE, 150 } },
+							timeline = { ADDED_12_1_7 },
+						}),
+					}),
 					filter(MISC, {
 						ig(35348, { cost = { { "c", TIMEWARPED_BADGE, 150 } } }),	-- Bag of Fishing Treasures
 						ig(33844, { cost = { { "c", TIMEWARPED_BADGE, 25 } } }),	-- Barrel of Fish

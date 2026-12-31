@@ -1,4 +1,5 @@
-﻿[CmdletBinding()]
+﻿# Check one group of tracked files against .editorconfig and report failures to CI.
+[CmdletBinding()]
 param(
 	[Parameter(Mandatory = $true)]
 	[ValidateSet(
@@ -35,15 +36,16 @@ $toolXmlDocumentation = @(
 # outside this workflow, and this does not claim to validate every repository file.
 $groups = @{
 	'runtime-lua' = @{
-		Pathspecs = @('AllTheThings.lua', ':(glob)lib/**/*.lua', ':(glob)src/**/*.lua')
-		Required = @('AllTheThings.lua')
+		Pathspecs = @('AllTheThings.lua', ':(glob)lib/**/*.lua', ':(glob)src/**/*.lua', ':(glob)db/**/*.lua')
+		Required = @('AllTheThings.lua', 'db/Standard/NameDB.lua')
 	}
+	# Match recursive test discovery in LuaRegressionTests.yml and cover nested locales too.
 	'lua-tests' = @{
-		Pathspecs = @(':(glob)tests/*.lua')
+		Pathspecs = @(':(glob)tests/**/*.lua')
 		Minimum = 1
 	}
 	'lua-locales' = @{
-		Pathspecs = @(':(glob)locales/*.lua')
+		Pathspecs = @(':(glob)locales/**/*.lua')
 		Minimum = 1
 	}
 	'xml' = @{
@@ -447,30 +449,23 @@ function Assert-Utf8WithoutBom {
 	}
 }
 
-function Assert-SharedGroupCoverage {
-	$sharedGroups = @(
-		'shared-core', 'shared-headers', 'shared-structures',
-		'shared-strings-settings', 'shared-strings-ui', 'shared-strings-other'
-	)
-	$allSharedPaths = @(Get-TrackedPaths -Pathspecs @(
-		':(glob).contrib/.db/shared/*.lua',
-		':(glob).contrib/.db/shared/**/*.lua'
-	))
+function Assert-LuaGroupCoverage {
+	# The runtime-lua step requires each tracked Lua file to belong to exactly one group.
+	$allLuaPaths = @(Get-TrackedPaths -Pathspecs @(':(glob)**/*.lua'))
 	$seen = [System.Collections.Generic.HashSet[string]]::new([System.StringComparer]::Ordinal)
-	foreach ($sharedGroup in $sharedGroups) {
-		$groupPaths = @(Get-TrackedPaths -Pathspecs $groups[$sharedGroup].Pathspecs)
-		foreach ($path in $groupPaths) {
+	foreach ($definition in $groups.Values) {
+		# Directory globs can include or exclude Lua files without ending in .lua.
+		foreach ($path in (Get-TrackedPaths -Pathspecs $definition.Pathspecs)) {
+			if (-not $path.EndsWith('.lua', [System.StringComparison]::Ordinal)) { continue }
 			if (-not $seen.Add($path)) {
-				throw "Shared Lua path is selected more than once: '$path'"
+				throw "Lua path is selected more than once: '$path'"
 			}
 		}
 	}
-	$missing = @($allSharedPaths | Where-Object { -not $seen.Contains($_) })
-	$extra = @($seen | Where-Object { $allSharedPaths -cnotcontains $_ })
-	if ($missing.Count -gt 0 -or $extra.Count -gt 0) {
-		throw "Shared Lua group coverage mismatch: $($missing.Count) missing, $($extra.Count) extra."
+	foreach ($path in $allLuaPaths) {
+		if (-not $seen.Contains($path)) { throw "Lua path has no EditorConfig group: '$path'" }
 	}
-	Write-Host "Shared Lua group coverage: $($seen.Count) tracked files, exact-once."
+	Write-Host "Lua group coverage: $($seen.Count) tracked files, exact-once."
 }
 
 function Assert-CSharpGroupCoverage {
@@ -551,8 +546,8 @@ try {
 		# CSV uses -text to retain CRLF in Git. Every CSV still needs a record.
 		Assert-Utf8WithoutBom -Paths $allPaths -RequireContent
 	}
-	if ($Group.StartsWith('shared-', [System.StringComparison]::OrdinalIgnoreCase)) {
-		Assert-SharedGroupCoverage
+	if ($Group -eq 'runtime-lua') {
+		Assert-LuaGroupCoverage
 	}
 	if ($Group -in @('csharp-sources', 'parser-test-sources')) {
 		Assert-CSharpGroupCoverage

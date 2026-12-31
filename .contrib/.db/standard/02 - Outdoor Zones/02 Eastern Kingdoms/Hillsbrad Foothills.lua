@@ -2011,6 +2011,7 @@ maproot(EASTERN_KINGDOMS, HILLSBRAD_FOOTHILLS, {
 			}),
 			q(28748, {	-- Lawn of the Dead
 				-- #if BEFORE 6.0.2
+				-- The two spaces before each macro command are part of the displayed instructions.
 				description = WARNING_IF_YOU_WANT_THE_ACHIEVEMENTS_YOULL_NEED_DESCRIPTION,
 				-- #endif
 				sourceQuest = 28747,	-- Someone Setup the Pumpkin Bomb

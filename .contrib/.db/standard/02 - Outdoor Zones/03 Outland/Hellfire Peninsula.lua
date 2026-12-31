@@ -3481,7 +3481,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							applyclassicphase(TBC_PHASE_TWO, i(35465)),	-- Evoker's Silk Amice
 							-- #if ANYCLASSIC
 							applyclassicphase(TBC_PHASE_FOUR, i(185687, {	-- Flamewrought Key
-								timeline = { REMOVED_4_2_0 },
+								timeline = { ADDED_2_5_4, REMOVED_4_2_0 },
 								races = ALLIANCE_ONLY,
 							})),
 							-- #endif
@@ -3601,7 +3601,7 @@ maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 							i(25824),	-- Farseer's Band
 							-- #if ANYCLASSIC
 							applyclassicphase(TBC_PHASE_FOUR, i(185686, {	-- Flamewrought Key
-								timeline = { REMOVED_4_2_0 },
+								timeline = { ADDED_2_5_4, REMOVED_4_2_0 },
 								races = HORDE_ONLY,
 							})),
 							-- #endif

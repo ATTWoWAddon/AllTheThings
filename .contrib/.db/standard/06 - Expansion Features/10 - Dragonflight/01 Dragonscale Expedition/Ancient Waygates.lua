@@ -233,10 +233,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 8 },	-- Dragonscale Expedition Renown 8
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
 					groups = {
@@ -423,10 +426,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 10 },	-- Dragonscale Expedition Renown 10
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					lockCriteria = { 1, "questID", 75444 },	-- Continued Waygate Exploration
 					isBreadcrumb = true,
 					DisablePartySync = true,
@@ -443,10 +449,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					timeline = { ADDED_10_0_7 },
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
 				}),
@@ -468,10 +477,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 15 },	-- Dragonscale Expedition Renown 15
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
 					groups = {
@@ -490,10 +502,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 17 },	-- Dragonscale Expedition Renown 17
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
 					groups = {
@@ -512,10 +527,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 20 },	-- Dragonscale Expedition Renown 20
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
 					groups = {
@@ -534,10 +552,13 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					minReputation = { FACTION_DRAGONSCALE_EXPEDITION, 23 },	-- Dragonscale Expedition Renown 23
 					-- #if AFTER 10.2.6
 					coord = { 45.6, 55.2, VALDRAKKEN },
-					maps = { THE_WAKING_SHORES },
-					-- #else
-					maps = { THE_WAKING_SHORES, OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN },
 					-- #endif
+					maps = {
+						THE_WAKING_SHORES,
+						-- #if BEFORE 10.2.6
+						OHNAHRAN_PLAINS, THE_AZURE_SPAN, THALDRASZUS, VALDRAKKEN,
+						-- #endif
+					},
 					isBreadcrumb = true,
 					DisablePartySync = true,
 					groups = {

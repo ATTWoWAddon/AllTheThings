@@ -366,6 +366,18 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 					i(272056, {	-- Darkspear Islands Silk Bandage
 						minReputation = { 2798, FRIENDLY },	-- Darkspear Raiders, Friendly.
 					}),
+					i(17348, {	-- Major Healing Draught
+						minReputation = { 2798, HONORED },	-- Darkspear Raiders, Honored.
+					}),
+					i(17351, {	-- Major Mana Draught
+						minReputation = { 2798, HONORED },	-- Darkspear Raiders, Honored.
+					}),
+					i(17349, {	-- Superior Healing Draught
+						minReputation = { 2798, FRIENDLY },	-- Darkspear Raiders, Friendly.
+					}),
+					i(17352, {	-- Superior Mana Draught
+						minReputation = { 2798, FRIENDLY },	-- Darkspear Raiders, Friendly.
+					}),
 					i(272059),	-- Darkspear Voodoo Seal
 					i(272060),	-- Relentless Raider's Seal
 					i(272061),	-- Darkspear Voodoo Seal
@@ -374,34 +386,26 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 					i(272064),	-- Insurgent's Band
 					i(272065),	-- Insurgent's Band
 					i(272066),	-- Insurgent's Band
-					i(272067),	-- Insurgent's Band
 					i(272068),	-- Darkspear Signet
 					i(272069),	-- Darkspear Signet
 					i(272070),	-- Darkspear Signet
-					i(272071),	-- Darkspear Signet
 					i(272072),	-- Darkspear Warding Pendant
 					i(272073),	-- Darkspear Warding Pendant
 					i(272074),	-- Darkspear Warding Pendant
-					i(272075),	-- Darkspear Warding Pendant
 					i(272076),	-- Darkspear Raider's Cloak
 					i(272077),	-- Darkspear Raider's Cloak
-					i(272078),	-- Darkspear Raider's Cloak
 					i(272079),	-- Darkspear Raider's Reaper
 					i(272080),	-- Darkspear Raider's Reaper
 					i(272081),	-- Darkspear Raider's Reaper
-					i(272082),	-- Darkspear Raider's Reaper
 					i(272083),	-- Darkspear Insurgent's Spellblade
 					i(272084),	-- Darkspear Insurgent's Spellblade
 					i(272085),	-- Darkspear Insurgent's Spellblade
-					i(272086),	-- Darkspear Insurgent's Spellblade
 					i(272087),	-- Tome of the Darkspear Prophecy
 					i(272088),	-- Tome of the Darkspear Prophecy
 					i(272089),	-- Tome of the Darkspear Prophecy
-					i(272090),	-- Tome of the Darkspear Prophecy
 					i(272091),	-- Darkspear Skirmisher's Bludgeon
 					i(272092),	-- Darkspear Skirmisher's Bludgeon
 					i(272093),	-- Darkspear Skirmisher's Bludgeon
-					i(272094),	-- Darkspear Skirmisher's Bludgeon
 					i(272095),	-- Raider Gauntlets
 					i(272096),	-- Raider Gauntlets
 					i(272097),	-- Raider Handwraps
@@ -439,6 +443,18 @@ battleground(MAP.DARKSPEAR_ISLANDS, {
 						minReputation = { 2799, FRIENDLY },	-- Theramore Expeditionary Force, Friendly.
 					}),
 					i(272056, {	-- Darkspear Islands Silk Bandage
+						minReputation = { 2799, FRIENDLY },	-- Theramore Expeditionary Force, Friendly.
+					}),
+					i(17348, {	-- Major Healing Draught
+						minReputation = { 2799, HONORED },	-- Theramore Expeditionary Force, Honored.
+					}),
+					i(17351, {	-- Major Mana Draught
+						minReputation = { 2799, HONORED },	-- Theramore Expeditionary Force, Honored.
+					}),
+					i(17349, {	-- Superior Healing Draught
+						minReputation = { 2799, FRIENDLY },	-- Theramore Expeditionary Force, Friendly.
+					}),
+					i(17352, {	-- Superior Mana Draught
 						minReputation = { 2799, FRIENDLY },	-- Theramore Expeditionary Force, Friendly.
 					}),
 					i(271903),	-- Enriched Seal

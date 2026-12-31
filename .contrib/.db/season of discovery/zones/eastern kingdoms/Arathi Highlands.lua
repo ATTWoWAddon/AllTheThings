@@ -1503,4 +1503,3 @@ maproot(EASTERN_KINGDOMS, ARATHI_HIGHLANDS, {
 		}),
 	},
 });
-

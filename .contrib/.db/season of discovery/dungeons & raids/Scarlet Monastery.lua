@@ -485,4 +485,3 @@ instanceroot(316, {	-- Scarlet Monastery
 			}),
 	},
 });
-

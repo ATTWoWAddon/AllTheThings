@@ -6,4 +6,3 @@ root(ROOTS.Professions, n(ACHIEVEMENTS, {
 	ach(731),	-- Professional Expert					-- 1 Primary Profession at Max
 	ach(116),	-- Professional Journeyman				-- 1 Primary Profession at Max,
 }));
-
