@@ -1,6 +1,151 @@
 -----------------------------------------------------
 --   D U N G E O N S  &  R A I D S  M O D U L E    --
 -----------------------------------------------------
+-- The Tier 0.5 pieces which Deliana and Mokvar sell for gold. The merchant window only lists those of the player's class.
+local TIER_ZERO_POINT_FIVE_VENDOR_ITEMS = {
+	227017,	-- Bands of The Five Thunders
+	226857,	-- Battleboots of Heroism
+	226888,	-- Beastmaster's Belt
+	226885,	-- Beastmaster's Bindings
+	226887,	-- Beastmaster's Cap
+	226883,	-- Beastmaster's Gauntlets
+	226884,	-- Beastmaster's Mantle
+	226882,	-- Beastmaster's Pants
+	226881,	-- Beastmaster's Treads
+	226886,	-- Beastmaster's Tunic
+	226864,	-- Belt of Heroism
+	227001,	-- Bindings of The Five Thunders
+	226863,	-- Bracers of Heroism
+	227009,	-- Bracers of The Five Thunders
+	226862,	-- Breastplate of Heroism
+	227024,	-- Chain of The Five Thunders
+	226872,	-- Chestguard of Heroism
+	227002,	-- Coif of The Five Thunders
+	227008,	-- Cord of The Five Thunders
+	226860,	-- Crown of Heroism
+	227013,	-- Crown of The Five Thunders
+	226832,	-- Darkmantle Belt
+	226830,	-- Darkmantle Bracers
+	226829,	-- Darkmantle Cap
+	226831,	-- Darkmantle Footpads
+	226828,	-- Darkmantle Grips
+	226827,	-- Darkmantle Pants
+	226826,	-- Darkmantle Spaulders
+	226825,	-- Darkmantle Tunic
+	226905,	-- Deathmist Belt
+	226907,	-- Deathmist Bracers
+	226910,	-- Deathmist Leggings
+	226912,	-- Deathmist Mantle
+	226908,	-- Deathmist Sandals
+	226911,	-- Deathmist Wraps
+	227021,	-- Face of The Five Thunders
+	226869,	-- Faceguard of Heroism
+	226804,	-- Feralheart Armor
+	226788,	-- Feralheart Bands
+	226782,	-- Feralheart Bindings
+	226792,	-- Feralheart Cap
+	226780,	-- Feralheart Cord
+	226773,	-- Feralheart Cowl
+	226783,	-- Feralheart Embrace
+	226790,	-- Feralheart Epaulets
+	226801,	-- Feralheart Faceguard
+	226793,	-- Feralheart Fists
+	226774,	-- Feralheart Galoshes
+	226784,	-- Feralheart Gauntlets
+	226789,	-- Feralheart Girdle
+	226802,	-- Feralheart Grips
+	226777,	-- Feralheart Hands
+	226786,	-- Feralheart Headdress
+	226779,	-- Feralheart Kilt
+	226799,	-- Feralheart Legguards
+	226785,	-- Feralheart Mantle
+	226787,	-- Feralheart Pants
+	226798,	-- Feralheart Pauldrons
+	226781,	-- Feralheart Sandals
+	226772,	-- Feralheart Sash
+	226778,	-- Feralheart Spaulders
+	226803,	-- Feralheart Treads
+	226791,	-- Feralheart Trousers
+	226795,	-- Feralheart Tunic
+	226776,	-- Feralheart Vest
+	226797,	-- Feralheart Waistguard
+	226794,	-- Feralheart Walkers
+	226775,	-- Feralheart Wraps
+	226796,	-- Feralheart Wristguards
+	227022,	-- Fists of The Five Thunders
+	226861,	-- Gauntlets of Heroism
+	227006,	-- Gauntlets of The Five Thunders
+	227018,	-- Girdle of The Five Thunders
+	227014,	-- Grasp of The Five Thunders
+	227015,	-- Greaves of The Five Thunders
+	226870,	-- Handguards of Heroism
+	227005,	-- Kilt of The Five Thunders
+	227012,	-- Leggings of The Five Thunders
+	226868,	-- Legguards of Heroism
+	226859,	-- Legplates of Heroism
+	227020,	-- Legplates of The Five Thunders
+	227011,	-- Mantle of The Five Thunders
+	226867,	-- Pauldrons of Heroism
+	227003,	-- Pauldrons of The Five Thunders
+	226871,	-- Sabatons of Heroism
+	227010,	-- Sash of The Five Thunders
+	227007,	-- Slippers of The Five Thunders
+	226934,	-- Sorcerer's Belt
+	226929,	-- Sorcerer's Bindings
+	226935,	-- Sorcerer's Crown
+	226930,	-- Sorcerer's Gauntlets
+	226933,	-- Sorcerer's Leggings
+	226936,	-- Sorcerer's Mantle
+	226932,	-- Sorcerer's Robes
+	226931,	-- Sorcerer's Sandals
+	226971,	-- Soulforge Belt
+	226977,	-- Soulforge Bindings
+	226970,	-- Soulforge Bracers
+	226973,	-- Soulforge Breastplate
+	226992,	-- Soulforge Chestguards
+	226978,	-- Soulforge Cord
+	226981,	-- Soulforge Crown
+	226984,	-- Soulforge Embrace
+	226979,	-- Soulforge Epaulets
+	226989,	-- Soulforge Faceguard
+	226982,	-- Soulforge Fists
+	226975,	-- Soulforge Gauntlets
+	226976,	-- Soulforge Greathelm
+	226990,	-- Soulforge Handguards
+	226980,	-- Soulforge Leggings
+	226988,	-- Soulforge Legguards
+	226972,	-- Soulforge Legplates
+	226987,	-- Soulforge Pauldrons
+	226991,	-- Soulforge Sabatons
+	226969,	-- Soulforge Spaulders
+	226983,	-- Soulforge Treads
+	226986,	-- Soulforge Waistguard
+	226974,	-- Soulforge Warboots
+	226985,	-- Soulforge Wristguards
+	226858,	-- Spaulders of Heroism
+	227019,	-- Spaulders of The Five Thunders
+	227023,	-- Treads of The Five Thunders
+	227016,	-- Tunic of The Five Thunders
+	227004,	-- Vest of The Five Thunders
+	226948,	-- Virtuous Belt
+	226949,	-- Virtuous Bracers
+	226954,	-- Virtuous Cord
+	226957,	-- Virtuous Cowl
+	226947,	-- Virtuous Crown
+	226955,	-- Virtuous Epaulets
+	226960,	-- Virtuous Gown
+	226958,	-- Virtuous Hands
+	226956,	-- Virtuous Leggings
+	226951,	-- Virtuous Mantle
+	226950,	-- Virtuous Mitts
+	226945,	-- Virtuous Robe
+	226952,	-- Virtuous Sandals
+	226946,	-- Virtuous Skirt
+	226959,	-- Virtuous Slippers
+	226953,	-- Virtuous Wraps
+	226866,	-- Waistguard of Heroism
+	226865,	-- Wristguards of Heroism
+};
 root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 	n(ACHIEVEMENTS, {
 		ach(62054, {	-- Lord Valthalak Laid to Rest
@@ -2616,6 +2761,27 @@ root(ROOTS.Instances, n(TIER_ZERO_POINT_FIVE_SETS, {
 					provider = { "i", 22014 },	-- Hallowed Brazier
 				}),
 			},
+		}),
+	}),
+	n(VENDORS, {
+		n(230319, {	-- Deliana
+			description = "Sells the Tier 0.5 pieces of your class for gold after you have completed the quests for them.",
+			coord = { 43.5, 52.5, MAP.IRONFORGE },
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			races = ALLIANCE_ONLY,
+			-- TODO: Deathmist Robe (226906) and Deathmist Mask (226909) are only recorded at Mokvar so far.
+			sym = {{ "select", "itemID", unpack(TIER_ZERO_POINT_FIVE_VENDOR_ITEMS) }},
+		}),
+		n(230317, {	-- Mokvar
+			description = "Sells the Tier 0.5 pieces of your class for gold after you have completed the quests for them.",
+			coord = { 35.0, 38.0, MAP.ORGRIMMAR },
+			timeline = { TIMELINE.ADDED_1_60_1 },
+			races = HORDE_ONLY,
+			sym = {{ "select", "itemID",
+				226909,	-- Deathmist Mask
+				226906,	-- Deathmist Robe
+				unpack(TIER_ZERO_POINT_FIVE_VENDOR_ITEMS)
+			}},
 		}),
 	}),
 }));
