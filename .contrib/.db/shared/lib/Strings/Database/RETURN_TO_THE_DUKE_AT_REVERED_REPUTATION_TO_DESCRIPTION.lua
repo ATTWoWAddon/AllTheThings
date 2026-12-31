@@ -13,7 +13,7 @@ RETURN_TO_THE_DUKE_AT_REVERED_REPUTATION_TO_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在声望达到尊敬时回到公爵处，他会给你一个可以多次使用的精粹。",
+		cn = "在声望达到崇敬时回到公爵处，他会给你一个可以多次使用的精粹。",
 		-- TODO: tw = "",
 	},
 });

@@ -831,6 +831,60 @@ local THE_ITEM_CREATED_WILL_BE_CLASS_AND_SPEC_DESCRIPTION = createLocalizationSt
 		-- TODO: tw = "",
 	},
 });
+local DREAD_SHIP_VAZUVIAS_DESCRIPTION = createLocalizationString({
+	readable = "Use this item at the Cursed Gravestone to summon the Dread Ship Vazuvius.",
+	constant = "DREAD_SHIP_VAZUVIAS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Use this item at the Cursed Gravestone to summon the Dread Ship Vazuvius.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "在诅咒墓碑处使用此物品，召唤恐怖之船瓦祖维斯。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_TURNED_IN_FOR_50_TIMELESS_COINS_DESCRIPTION = createLocalizationString({
+	readable = "Can be turned in for 50 Timeless Coins.",
+	constant = "CAN_BE_TURNED_IN_FOR_50_TIMELESS_COINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be turned in for 50 Timeless Coins.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可上交换取 50 枚永恒铸币。",
+		-- TODO: tw = "",
+	},
+});
+local CAN_BE_TURNED_IN_FOR_20_TIMELESS_COINS_DESCRIPTION = createLocalizationString({
+	readable = "Can be turned in for 20 Timeless Coins.",
+	constant = "CAN_BE_TURNED_IN_FOR_20_TIMELESS_COINS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Can be turned in for 20 Timeless Coins.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "可上交换取 20 枚永恒铸币。",
+		-- TODO: tw = "",
+	},
+});
 
 local BURDEN_OF_ETERNITY = createHeader({
 	readable = "Burden of Eternity",
@@ -2188,7 +2242,7 @@ maproot(PANDARIA, {
 				n(73279, {	-- Evermaw <Gnawing Hunger of the Deep>
 					questID = 33313,
 					isDaily = true,
-					groups = { i(104115, { description = "Use this item at the Cursed Gravestone to summon the Dread Ship Vazuvius." }) },	-- Mist-Filled Spirit Lantern
+					groups = { i(104115, { description = DREAD_SHIP_VAZUVIAS_DESCRIPTION }) },	-- Mist-Filled Spirit Lantern
 				}),
 				n(73172, {	-- Flintlord Gairan
 					questID = 33309,
@@ -3127,11 +3181,11 @@ maproot(PANDARIA, {
 					i(104166),	-- Ominous Flame (PET!)
 					i(104227),	-- Technique: Glyph of Pillar of Light
 				}),
-				i(104265, { description = "Can be turned in for 50 Timeless Coins." }),	-- Great Turtle Meat
+				i(104265, { description = CAN_BE_TURNED_IN_FOR_50_TIMELESS_COINS_DESCRIPTION }),	-- Great Turtle Meat
 				n(72777, {	-- Gulp Frog
 					i(104241, { timeline = { REMOVED_7_0_3 } }),	-- Technique: Glyph of Rain of Frogs
 				}),
-				i(104266, { description = "Can be turned in for 50 Timeless Coins." }),	-- Heavy Yak Flank
+				i(104266, { description = CAN_BE_TURNED_IN_FOR_50_TIMELESS_COINS_DESCRIPTION }),	-- Heavy Yak Flank
 				n(72898, {	-- High Priest of Ordos
 					i(104329),	-- Ash-Covered Horn (TOY!)
 				}),
@@ -3140,7 +3194,7 @@ maproot(PANDARIA, {
 					i(104164),	-- Jademist Dancer (PET!)
 					i(104224),	-- Technique: Glyph of Evaporation
 				}),
-				i(104264, { description = "Can be turned in for 20 Timeless Coins." }),	-- Meaty Crane Leg
+				i(104264, { description = CAN_BE_TURNED_IN_FOR_20_TIMELESS_COINS_DESCRIPTION }),	-- Meaty Crane Leg
 				n(72888, {	-- Molten Guardian
 					i(104328),	-- Cauterizing Core
 				}),

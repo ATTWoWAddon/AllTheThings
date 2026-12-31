@@ -111,6 +111,78 @@ local NOTE_ENSURE_YOU_HAVE_THE_CORRECT_AMOUNT_FOR_DESCRIPTION = createLocalizati
 		-- TODO: tw = "",
 	},
 });
+local OBSIDIAN_CITADEL_DROPS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from mobs around the Obsidian Citadel.",
+	constant = "OBSIDIAN_CITADEL_DROPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from mobs around the Obsidian Citadel.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由黑曜石堡垒周围的怪物掉落。",
+		-- TODO: tw = "",
+	},
+});
+local OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from mobs around the Obsidian Citadel or Djaradin Caches.",
+	constant = "OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from mobs around the Obsidian Citadel or Djaradin Caches.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由黑曜石堡垒周围的怪物或贾拉丁补给箱掉落。",
+		-- TODO: tw = "",
+	},
+});
+local OBSIDIAN_CITADEL_WEEKLY_SIDE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from mobs around the Obsidian Citadel. You must first pick a side (Wrathion or Sa...",
+	constant = "OBSIDIAN_CITADEL_WEEKLY_SIDE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from mobs around the Obsidian Citadel.\nYou must first pick a side (Wrathion or Sabellian) for the week in order for this item to drop.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由黑曜石堡垒周围的怪物掉落。\n你必须先在本周选择拉希奥或萨贝里安中的一方，该物品才会掉落。",
+		-- TODO: tw = "",
+	},
+});
+local OBSIDIAN_CITADEL_WORLDBREAKER_TITLE_DESCRIPTION = createLocalizationString({
+	readable = "Drops from mobs around the Obsidian Citadel after obtaining The Worldbreaker title.",
+	constant = "OBSIDIAN_CITADEL_WORLDBREAKER_TITLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from mobs around the Obsidian Citadel after obtaining The Worldbreaker title.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "获得“破界者”头衔后，由黑曜石堡垒周围的怪物掉落。",
+		-- TODO: tw = "",
+	},
+});
 
 local ADAMANT_SCALES = 193214;
 local AWAKENED_EARTH = 190316;
@@ -1399,20 +1471,20 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				}),
 			}),
 			n(ZONE_DROPS, {
-				i(193611, { description = "Drops from mobs around the Obsidian Citadel." }),	-- Ancient Horn Ring (QS!)
-				i(199915, { description = "Drops from mobs around the Obsidian Citadel." }),	-- Ancient Obsidian Charm (QS!)
-				i(201430, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Burning Mallet
-				i(201043, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Citadel Crusher's Belt
-				i(201042, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Citadel Crusher's Bracers
-				i(201036, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Citadel Crusher's Chestplate
-				i(201041, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Citadel Crusher's Cloak
-				i(201038, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Citadel Crusher's Footwraps
-				i(201040, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Citadel Crusher's Gauntlets
-				i(201039, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Citadel Crusher's Helm
-				i(201037, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Citadel Crusher's Legguards
-				i(201035, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Citadel Crusher's Pauldrons
-				i(201433, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Citadel Warden's Mace
-				i(200944, { description = "Drops from mobs around the Obsidian Citadel." }),	-- Djaradin's Trophy Mask
+				i(193611, { description = OBSIDIAN_CITADEL_DROPS_DESCRIPTION }),	-- Ancient Horn Ring (QS!)
+				i(199915, { description = OBSIDIAN_CITADEL_DROPS_DESCRIPTION }),	-- Ancient Obsidian Charm (QS!)
+				i(201430, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Burning Mallet
+				i(201043, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Citadel Crusher's Belt
+				i(201042, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Citadel Crusher's Bracers
+				i(201036, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Citadel Crusher's Chestplate
+				i(201041, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Citadel Crusher's Cloak
+				i(201038, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Citadel Crusher's Footwraps
+				i(201040, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Citadel Crusher's Gauntlets
+				i(201039, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Citadel Crusher's Helm
+				i(201037, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Citadel Crusher's Legguards
+				i(201035, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Citadel Crusher's Pauldrons
+				i(201433, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Citadel Warden's Mace
+				i(200944, { description = OBSIDIAN_CITADEL_DROPS_DESCRIPTION }),	-- Djaradin's Trophy Mask
 				i(198071, {	-- Flamecarved Bone (QS!)
 					cr = 196336,	-- Qalashi Flameslinger
 				}),
@@ -1422,21 +1494,21 @@ maproot(DRAGON_ISLES, THE_WAKING_SHORES, {
 				i(198072, {	-- Gold-Banded Dragon Tooth (QS!)
 					cr = 187813,	-- Qalashi Wallcrasher
 				}),
-				i(191251, { description = "Drops from mobs around the Obsidian Citadel.\nYou must first pick a side (Wrathion or Sabellian) for the week in order for this item to drop." }),	-- Key Fragments
-				i(193201, { description = "Drops from mobs around the Obsidian Citadel.\nYou must first pick a side (Wrathion or Sabellian) for the week in order for this item to drop." }),	-- Key Framing
+				i(191251, { description = OBSIDIAN_CITADEL_WEEKLY_SIDE_DESCRIPTION }),	-- Key Fragments
+				i(193201, { description = OBSIDIAN_CITADEL_WEEKLY_SIDE_DESCRIPTION }),	-- Key Framing
 				i(193600, {	-- Lost Battlepack (QS!)
 					-- cr = creature,	-- name
 				}),
-				i(200224, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Mark of Sargha
-				i(202173, { description = "Drops from mobs around the Obsidian Citadel after obtaining The Worldbreaker title." }),	-- Magmote
-				i(201434, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Obsidian Barrier
-				i(201432, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Obsidian Dragontooth
-				i(201429, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Obsidian Fist
-				i(201431, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Obsidian Tyrant's Mace
-				i(194481, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Plans: Obsidian Seared Crusher (RECIPE!)
-				i(194476, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Plans: Obsidian Seared Hexsword (RECIPE!)
-				i(194483, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Plans: Obsidian Seared Slicer (RECIPE!)
-				i(201991, { description = "Drops from mobs around the Obsidian Citadel or Djaradin Caches." }),	-- Sargha's Signet
+				i(200224, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Mark of Sargha
+				i(202173, { description = OBSIDIAN_CITADEL_WORLDBREAKER_TITLE_DESCRIPTION }),	-- Magmote
+				i(201434, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Obsidian Barrier
+				i(201432, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Obsidian Dragontooth
+				i(201429, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Obsidian Fist
+				i(201431, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Obsidian Tyrant's Mace
+				i(194481, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Plans: Obsidian Seared Crusher (RECIPE!)
+				i(194476, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Plans: Obsidian Seared Hexsword (RECIPE!)
+				i(194483, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Plans: Obsidian Seared Slicer (RECIPE!)
+				i(201991, { description = OBSIDIAN_CITADEL_OR_DJARADIN_CACHES_DROPS_DESCRIPTION }),	-- Sargha's Signet
 				i(200857),	-- Talisman of Sargha (TOY!)
 				i(191211, {	-- Wurmling Bones
 					cr = 187366,	-- Worldcarver Wurmling

@@ -17,7 +17,7 @@ local RANDOMLY_CAN_REPLACE_THE_ONE_OF_THE_REWARDS_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在少数例外情况下，它可以随机替换岛上3-4个日常任务中某一个任务的奖励。\n使用/attwq可以快速查看地图上可见的所有日常任务。",
+		cn = "除少数例外，岛上有 3～4 个日常任务可能会随机将其中一项奖励替换成这件物品。\n使用/attwq可以快速查看地图上可见的所有日常任务。",
 		-- TODO: tw = "",
 	},
 });

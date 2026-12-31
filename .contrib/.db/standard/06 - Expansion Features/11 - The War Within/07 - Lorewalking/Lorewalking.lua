@@ -52,7 +52,7 @@ local LINGERING_MEMORIES_IS_AVAILABLE_ONLY_THROUGH_RECAP_EXPERIENCE_DESCRIPTION 
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "“流连的记忆”只能通过回顾体验获得。它替换了任务“家还剩下什么”（85032）。",
+		cn = "“残留记忆”只能通过回顾体验获得。它替换了任务“故乡的残迹”（85032）。",
 		-- TODO: tw = "",
 	},
 });

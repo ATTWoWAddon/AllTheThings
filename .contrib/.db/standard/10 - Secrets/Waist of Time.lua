@@ -35,7 +35,7 @@ local SUMMON_BAAL_FROM_PET_JOURNAL_SOULS_FEAST_ON_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "从宠物手册中召唤巴阿尔。\n\n灵魂以无尽的尖啸为盛宴，在黑暗中扭动、嘶喊；你也将加入它们，永远在一起，直到永恒！",
+		cn = "从宠物手册中召唤巴尔。\n\n原文谜题：Souls fEast on the enDless shrieKing, in darKNess they writhe and scream, yOu WiLl join thEm, toGether forEver morE!",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local YOUR_JOURNEY_CONTINUES_IN_SPIRES_OF_ARAK_YOU_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你的旅程将在阿兰卡峰林继续。你必须至少召唤过巴阿尔一次才能继续。 \n\n在小篮子里面 \n\n宝珠上写着： \n\n“<这里写着一些东西。>\n\n被动的冰脉”",
+		cn = "你的旅程将在阿兰卡峰林继续。你必须至少召唤过巴尔一次才能继续。 \n\n在小篮子里面 \n\n宝珠上写着： \n\n“<这里写着一些东西。>\n\n原文谜题：Passive Ice Veins”",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local STORMWIND_CITY_THE_STRANGE_SEED_READS_SOMETHING_IS_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "暴风城\n\n奇异的种子上面写着： \n\n“<这里写着一些东西。>\n\n悲伤，被定下基调”",
+		cn = "暴风城\n\n奇异的种子上面写着： \n\n“<这里写着一些东西。>\n\n原文谜题：Sadness, Keynoted”",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local SPIRES_OF_ARAK_UNDERWATER_ON_TOP_OF_THE_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "阿兰卡峰林\n\n在水下那块大岩石的顶部。 \n\n小青蛙说：\n\n“<这里写着一些东西。>\n\n狗假发苔藓？”",
+		cn = "阿兰卡峰林\n\n在水下那块大岩石的顶部。 \n\n小青蛙说：\n\n“<这里写着一些东西。>\n\n原文谜题：Dog wig moss?”",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local BLADES_EDGE_MOUNTAINS_ON_THE_GROUND_NEXT_TO_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "刀锋山\n\n在水晶旁的地面上。 \n\n脆弱的骨头上面写着：\n\n“<这里写着一些东西。>\n\n怒火，利刃刺穿”",
+		cn = "刀锋山\n\n在水晶旁的地面上。 \n\n脆弱的骨头上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：Rage, Shank Sever”",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local SPIRES_OF_ARAK_NEXT_TO_A_LARGE_CANDLE_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "阿兰卡峰林\n\n在一根大蜡烛旁边。 \n\n放错位置的蜡烛上面写着：\n\n“<这里写着一些东西。>\n\n最腥臭的金鱼”",
+		cn = "阿兰卡峰林\n\n在一根大蜡烛旁边。 \n\n放错位置的蜡烛上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：Rankest Goldfish”",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local DRAENOR_SMV_BROWN_CUP_NEXT_TO_THE_FIRE_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "德拉诺的影月谷\n\n火堆旁的棕色杯子。 \n\n古怪的杯子上面写着：\n\n“<这里写着一些东西。>\n\n少吃点水果……”",
+		cn = "德拉诺的影月谷\n\n火堆旁的棕色杯子。 \n\n古怪的杯子上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：Ease off fruit...”",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local OUTLAND_SMV_ON_TOP_OF_THE_MOUNTAIN_THE_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "外域影月谷\n\n在山顶上。\n\n有趣的石头上面写着：\n\n“<这里写着一些东西。>\n\n好大一头公牛”",
+		cn = "外域影月谷\n\n在山顶上。\n\n有趣的石头上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：The BIG Bull”",
 		-- TODO: tw = "",
 	},
 });
@@ -179,7 +179,7 @@ local SWAMP_OF_SORROWS_UNDER_THE_TREE_ON_TOP_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "悲伤沼泽\n\n在树下的水面上。\n\n盛开的睡莲上面写着：\n\n“<这里写着一些东西。>\n\n大嘴张开小角落！”",
+		cn = "悲伤沼泽\n\n在树下的水面上。\n\n盛开的睡莲上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：Jaws open nooks!”",
 		-- TODO: tw = "",
 	},
 });
@@ -197,7 +197,7 @@ local EASTERN_PLAGUELANDS_INSIDE_THE_CRYPT_ON_TOP_OF_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "东瘟疫之地\n\n在墓穴里，石棺盖上。\n\n漂亮的花朵上面写着：\n\n“<这里写着一些东西。>\n\n死亡符文暴徒”",
+		cn = "东瘟疫之地\n\n在墓穴里，石棺盖上。\n\n漂亮的花朵上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：Dead Rune Thug”",
 		-- TODO: tw = "",
 	},
 });
@@ -215,7 +215,7 @@ local DEADWIND_PASS_INSIDE_THE_OLD_CHURCH_NEAR_THE_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "逆风小径\n\n在旧教堂里，靠近桌子。\n\n古老的书上面写着：\n\n“<这里写着一些东西。>\n\n……一场舞台骗局”",
+		cn = "逆风小径\n\n在旧教堂里，靠近桌子。\n\n古老的书上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：...A Stage Deception”",
 		-- TODO: tw = "",
 	},
 });
@@ -233,7 +233,7 @@ local BLACKROCK_MOUNTAIN_ROOM_NEXT_TO_LBRS_ENTRANCE_NEXT_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "黑石山\n\n黑石塔下层入口旁的房间，火堆旁边。\n\n死鱼说：\n\n“<这里写着一些东西。>\n\n大墓地曝光！”",
+		cn = "黑石山\n\n黑石塔下层入口旁的房间，火堆旁边。\n\n死鱼说：\n\n“<这里写着一些东西。>\n\n原文谜题：Necropolis Expos!”",
 		-- TODO: tw = "",
 	},
 });
@@ -251,7 +251,7 @@ local DUSKWOOD_UNDERNEATH_THE_LARGE_PLANK_THE_SCRATCHED_BOARD_DESCRIPTION = crea
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "暮色森林\n\n在大木板下面。\n\n有划痕的木板上面写着：\n\n“<这里写着一些东西。>\n\n网能救命。”",
+		cn = "暮色森林\n\n在大木板下面。\n\n有划痕的木板上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：The net saves.”",
 		-- TODO: tw = "",
 	},
 });
@@ -269,7 +269,7 @@ local HILLSBRAD_FOOTHILLS_JUST_INSIDE_THE_CLOCKTOWER_LEFT_PILE_DESCRIPTION = cre
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "希尔斯布莱德丘陵\n\n就在钟楼里面，左侧的那堆骨头旁。\n\n丢失的戒指上面写着：\n\n“<这里写着一些东西。>\n\n可怕的咕哝声。”",
+		cn = "希尔斯布莱德丘陵\n\n就在钟楼里面，左侧的那堆骨头旁。\n\n丢失的戒指上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：Terrible grunt.”",
 		-- TODO: tw = "",
 	},
 });
@@ -287,7 +287,7 @@ local BADLANDS_INSIDE_THE_LARGER_BUILDING_ON_THE_TABLE_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "荒芜之地\n\n在较大的那栋建筑里，桌上的烤野猪旁边。\n\n变质的苹果上面写着：\n\n“<这里写着一些东西。>\n\n常留下渔网”",
+		cn = "荒芜之地\n\n在较大的那栋建筑里，桌上的烤野猪旁边。\n\n变质的苹果上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：Leave Nets, Often”",
 		-- TODO: tw = "",
 	},
 });
@@ -305,7 +305,7 @@ local BLASTED_LANDS_BASE_OF_THE_STATUE_NEAR_A_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "诅咒之地\n\n雕像底座旁，靠近一根蜡烛。这颗牙齿在过去和现在都存在。\n\n断裂的牙齿上面写着：\n\n“<这里写着一些东西。>\n\n鲁莽的遗骸。”",
+		cn = "诅咒之地\n\n雕像底座旁，靠近一根蜡烛。这颗牙齿在过去和现在都存在。\n\n断裂的牙齿上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：Brash remains.”",
 		-- TODO: tw = "",
 	},
 });
@@ -323,7 +323,7 @@ local BURNING_STEPPES_EQUIPPED_ON_THE_LARGER_BROWN_SKELETONS_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "燃烧平原\n\n装备在较大的棕色骷髅头上。\n\n破旧的头盔上面写着：\n\n“<这里写着一些东西。>\n\n感觉到了无花果……”",
+		cn = "燃烧平原\n\n装备在较大的棕色骷髅头上。\n\n破旧的头盔上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：Sensed the Figs...”",
 		-- TODO: tw = "",
 	},
 });
@@ -341,7 +341,7 @@ local NORTHREND_DALARAN_IN_FRONT_OF_THE_LEFT_PLANTER_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "诺森德达拉然\n\n在左侧花盆前面。\n\n茂盛的叶子上面写着：\n\n“<这里写着一些东西。>\n\n虚幻的宿主？”",
+		cn = "诺森德达拉然\n\n在左侧花盆前面。\n\n茂盛的叶子上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：Phantasmal Hosts?”",
 		-- TODO: tw = "",
 	},
 });
@@ -359,7 +359,7 @@ local TERROKAR_FORREST_INSIDE_THE_CRATE_INSIDE_THE_TENT_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "泰罗卡森林\n\n在暗影迷宫入口附近的帐篷里，箱子里。\n\n发霉的布上面写着：\n\n“<这里写着一些东西。>\n\n机会依然渺茫。”",
+		cn = "泰罗卡森林\n\n在暗影迷宫入口附近的帐篷里，箱子里。\n\n发霉的布上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：Scarce odds, still.”",
 		-- TODO: tw = "",
 	},
 });
@@ -377,7 +377,7 @@ local TWILIGHT_HIGHLANDS_ON_THE_GROUND_NEXT_TO_THE_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "暮光高地\n\n在钉头锤旁边的地上。\n\n破碎的石板上面写着：\n\n“<这里写着一些东西。>\n\n海星的液滴！”",
+		cn = "暮光高地\n\n在钉头锤旁边的地上。\n\n破碎的石板上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：Starfish droplets!”",
 		-- TODO: tw = "",
 	},
 });
@@ -395,7 +395,7 @@ local FERALAS_MIDDLE_OF_THE_REMAINS_AND_TABLE_STICKING_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "菲拉斯\n\n在遗骸和桌子中间，从地面伸出来。\n\n灰烬火炬上面写着：\n\n“<这里写着一些东西。>\n\n……一个愚蠢折磨者的迷雾。”",
+		cn = "菲拉斯\n\n在遗骸和桌子中间，从地面伸出来。\n\n灰烬火炬上面写着：\n\n“<这里写着一些东西。>\n\n原文谜题：...a daft tormenter's fog.”",
 		-- TODO: tw = "",
 	},
 });

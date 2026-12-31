@@ -17,7 +17,7 @@ local THIS_SECRET_IS_A_PREREQUISITE_FOR_BAAL_IT_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这个秘密是获取巴阿尔的前置条件。你需要先收集|cff0070d0乌娜的洋娃娃|r，它由|cff883325千面吞噬者|r掉落，后者是安托兰废土中的一只稀有精英。",
+		cn = "这个秘密是获取巴尔的前置条件。你需要先收集|cff0070d0乌娜的洋娃娃|r，它由|cff883325千面吞噬者|r掉落，后者是安托兰废土中的一只稀有精英。",
 		-- TODO: tw = "",
 	},
 });

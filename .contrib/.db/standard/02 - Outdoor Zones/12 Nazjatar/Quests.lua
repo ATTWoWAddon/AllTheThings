@@ -975,6 +975,78 @@ local OFFERED_WHEN_POEN_GILLBRACT_REACHES_RANK_DESCRIPTION = createLocalizationS
 		-- TODO: tw = "",
 	},
 });
+local DEEPCORAL_SNAPDRAGON_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Learning this mount also unlocks the Alliance Deepcoral Snapdragon mount.",
+	constant = "DEEPCORAL_SNAPDRAGON_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Learning this mount also unlocks the Alliance |cFFA330C9Deepcoral Snapdragon|r mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "学会此坐骑还会解锁联盟的|cFFA330C9深珊瑚海龙|r坐骑。",
+		-- TODO: tw = "",
+	},
+});
+local BOOK_OF_THE_UNSHACKLED_TOY_DESCRIPTION = createLocalizationString({
+	readable = "Learning this toy also unlocks the Horde Book of the Unshackled toy.",
+	constant = "BOOK_OF_THE_UNSHACKLED_TOY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Learning this toy also unlocks the Horde |cFF0070DEBook of the Unshackled|r toy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "学会此玩具还会解锁部落的|cFF0070DE解缚之书|r玩具。",
+		-- TODO: tw = "",
+	},
+});
+local CARVED_ANKOAN_CHARM_TOY_DESCRIPTION = createLocalizationString({
+	readable = "Learning this toy also unlocks the Alliance Carved Ankoan Charm toy.",
+	constant = "CARVED_ANKOAN_CHARM_TOY_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Learning this toy also unlocks the Alliance |cFF0070DECarved Ankoan Charm|r toy.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "学会此玩具还会解锁联盟的|cFF0070DE雕纹海贤护符|r玩具。",
+		-- TODO: tw = "",
+	},
+});
+local SNAPDRAGON_KELPSTALKER_MOUNT_DESCRIPTION = createLocalizationString({
+	readable = "Learning this mount also unlocks the Horde Snapdragon Kelpstalker mount.",
+	constant = "SNAPDRAGON_KELPSTALKER_MOUNT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Learning this mount also unlocks the Horde |cFFA330C9Snapdragon Kelpstalker|r mount.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "学会此坐骑还会解锁部落的|cFFA330C9海藻海龙|r坐骑。",
+		-- TODO: tw = "",
+	},
+});
 
 maproot(NAZJATAR, {
 	timeline = { ADDED_8_2_0 },
@@ -2817,7 +2889,7 @@ maproot(NAZJATAR, {
 				qg = 151300,	-- Neri Sharpfin
 				races = HORDE_ONLY,
 				lvl = 120,
-				groups = { i(169199, { description = "Learning this mount also unlocks the Alliance |cFFA330C9Deepcoral Snapdragon|r mount." }) },	-- Snapdragon Kelpstalker (MOUNT!)
+				groups = { i(169199, { description = DEEPCORAL_SNAPDRAGON_MOUNT_DESCRIPTION }) },	-- Snapdragon Kelpstalker (MOUNT!)
 			}),
 			q(56784, {	-- Helpful Provisions
 				description = OFFERED_WHEN_FARSEER_ORI_REACHES_RANK_DESCRIPTION,
@@ -2928,7 +3000,7 @@ maproot(NAZJATAR, {
 				},
 				races = ALLIANCE_ONLY,
 				lvl = 120,
-				groups = { i(170155, { description = "Learning this toy also unlocks the Horde |cFF0070DEBook of the Unshackled|r toy." }) },	-- Carved Ankoan Charm (TOY!)
+				groups = { i(170155, { description = BOOK_OF_THE_UNSHACKLED_TOY_DESCRIPTION }) },	-- Carved Ankoan Charm (TOY!)
 			}),
 			q(56095, {	-- Legacy of Nar'anan
 				sourceQuests = {
@@ -4923,7 +4995,7 @@ maproot(NAZJATAR, {
 				qg = 151309,	-- Vim Brineheart
 				races = HORDE_ONLY,
 				lvl = 120,
-				groups = { i(170154, { description = "Learning this toy also unlocks the Alliance |cFF0070DECarved Ankoan Charm|r toy." }) },	-- Book of the Unshackled (TOY!)
+				groups = { i(170154, { description = CARVED_ANKOAN_CHARM_TOY_DESCRIPTION }) },	-- Book of the Unshackled (TOY!)
 			}),
 			q(55883, {	-- To Soar Like a Ray
 				sourceQuest = 55500,	-- Save a Friend
@@ -5611,7 +5683,7 @@ maproot(NAZJATAR, {
 				},
 				races = ALLIANCE_ONLY,
 				lvl = 120,
-				groups = { i(169200, { description = "Learning this mount also unlocks the Horde |cFFA330C9Snapdragon Kelpstalker|r mount." }) },	-- Deepcoral Snapdragon (MOUNT!)
+				groups = { i(169200, { description = SNAPDRAGON_KELPSTALKER_MOUNT_DESCRIPTION }) },	-- Deepcoral Snapdragon (MOUNT!)
 			}),
 			q(56815, {	-- With A Little Help From My Friends
 				description = OFFERED_WHEN_NERI_SHARPFIN_REACHES_RANK_40FA7_DESCRIPTION,

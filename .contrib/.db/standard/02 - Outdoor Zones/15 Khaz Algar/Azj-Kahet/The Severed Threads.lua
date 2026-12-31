@@ -17,7 +17,7 @@ local THE_ITEM_COSTS_8MIL_KEJ_HOWEVER_THE_PRICE_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品售价为8.8百万刻基，但每有一位斩离之线领袖达到崇拜（9/9），价格就会少一位数字，最终价格为8.888。",
+		cn = "该物品售价为880万刻基，但每有一位斩离之丝领袖达到崇拜（9/9），价格就会少一位数字，最终价格为8888刻基。",
 		-- TODO: tw = "",
 	},
 });
@@ -35,7 +35,7 @@ local THE_ITEM_COSTS_KEJ_HOWEVER_THE_PRICE_OF_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品售价为888.888刻基，但每有一位斩离之线领袖达到崇拜（9/9），价格就会少一位数字，最终价格为8.888。",
+		cn = "该物品售价为888888刻基，但每有一位斩离之丝领袖达到崇拜（9/9），价格就会少一位数字，最终价格为8888刻基。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local THE_ITEM_COSTS_KEJ_HOWEVER_THE_PRICE_OF_1BC9A_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该物品售价为88.888刻基，但每有一位斩离之线领袖达到崇拜（9/9），价格就会少一位数字，最终价格为8.888。",
+		cn = "该物品售价为88888刻基，但每有一位斩离之丝领袖达到崇拜（9/9），价格就会少一位数字，最终价格为8888刻基。",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local THIS_VERSION_FOR_KEJ_IS_ONLY_VISIBLE_AFTER_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只有在与全部三位（3位）斩离之线领袖达到崇拜（9/9）后，才能看到这个售价8.888刻基的版本。",
+		cn = "只有在与全部三位（3位）斩离之丝领袖达到崇拜（9/9）后，才能看到这个售价8888刻基的版本。",
 		-- TODO: tw = "",
 	},
 });

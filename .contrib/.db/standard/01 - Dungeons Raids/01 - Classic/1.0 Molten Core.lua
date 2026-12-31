@@ -22,6 +22,7 @@ local THIS_QUEST_IS_NO_LONGER_REQUIRED_TO_ENTER_DESCRIPTION = createLocalization
 		-- TODO: tw = "",
 	},
 });
+-- #if AFTER TWW
 local THIS_ARMOUR_WAS_A_BINDS_WHEN_EQUIPPED_PRIOR_DESCRIPTION = createLocalizationString({
 	readable = "This armour was a 'Binds when equipped' prior to TWW.",
 	constant = "THIS_ARMOUR_WAS_A_BINDS_WHEN_EQUIPPED_PRIOR_DESCRIPTION",
@@ -40,6 +41,7 @@ local THIS_ARMOUR_WAS_A_BINDS_WHEN_EQUIPPED_PRIOR_DESCRIPTION = createLocalizati
 		-- TODO: tw = "",
 	},
 });
+-- #elseif AFTER DF
 local THIS_ITEM_WILL_LIKELY_BECOME_SOULBOUND_WITH_THE_DESCRIPTION = createLocalizationString({
 	readable = "This item will likely become soulbound with The War Within, you might want an appropria...",
 	constant = "THIS_ITEM_WILL_LIKELY_BECOME_SOULBOUND_WITH_THE_DESCRIPTION",
@@ -58,6 +60,7 @@ local THIS_ITEM_WILL_LIKELY_BECOME_SOULBOUND_WITH_THE_DESCRIPTION = createLocali
 		-- TODO: tw = "",
 	},
 });
+-- #endif
 local FOR_BLIZZARD_TO_CONSIDER_THE_TIER_PRIEST_SET_DESCRIPTION = createLocalizationString({
 	readable = "For Blizzard to consider the Tier 1 Priest set as collected in the Transmog Preview, yo...",
 	constant = "FOR_BLIZZARD_TO_CONSIDER_THE_TIER_PRIEST_SET_DESCRIPTION",

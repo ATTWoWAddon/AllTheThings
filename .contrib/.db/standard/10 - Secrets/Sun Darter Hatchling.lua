@@ -17,7 +17,7 @@ local THIS_SECRET_REQUIRES_YOU_TO_HAVE_DEBUG_MODE_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "***这个秘密需要启用调试模式，才能看到消耗品/步骤。要启用调试模式，请右键点击小地图上的 ATT 图标，进入“常规”选项卡，然后勾选“|Cff15abff调试模式|r |cFFFFFFFF(显示全部)|r”复选框。*** \n\n它还需要地下城与团队副本成就“寻找群雄”奖励的战斗宠物活泼的哈巴狗。\n\n祝你游戏愉快！\n\n！注意：如果坐标没有标绘在地图上，你可能需要先创建一个独立物品，将其标绘，然后再从主列表标绘一次。",
+		cn = "***这个秘密需要启用调试模式，才能看到消耗品/步骤。要启用调试模式，请右键点击小地图上的 ATT 图标，进入“常规”选项卡，然后勾选“|Cff15abff调试模式|r |cFFFFFFFF(显示全部)|r”复选框。*** \n\n它还需要地下城与团队副本成就“1Q24，来的密”奖励的战斗宠物溜溜。\n\n祝你游戏愉快！\n\n！注意：如果坐标没有标绘在地图上，你可能需要先创建一个独立物品，将其标绘，然后再从主列表标绘一次。",
 		-- TODO: tw = "",
 	},
 });
@@ -53,7 +53,7 @@ local QTY_OBTAINED_FROM_DARK_IRON_BREWER_IN_BRD_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：1\n\n从黑石深渊的黑铁酿酒师处获得。\n\n步行或飞往黑石深渊，或使用从美酒节获得的烈酒遥控器。进入副本后，向左穿过大门，然后向右穿过另一扇大门。穿过左侧的门，点击房间后方的暗炉之锁。原路返回那扇门，沿斜坡向上，然后左转沿走廊前进。继续沿走廊前进，直到前方豁然开朗。在第一个路口右转进入“制造工坊”。向右前进，穿过房间后方的门，越过桥进入“黑铁酒吧”。沿右侧的楼梯上去，房间后方左侧就是黑铁酿酒师。一直和他交谈，直到他醉倒在地，然后拾取生成的恐怖之酿。",
+		cn = "数量：1\n\n从黑石深渊的黑铁酿酒师处获得。\n\n步行或飞往黑石深渊，或使用从美酒节获得的烈酒遥控器。进入副本后，向左穿过大门，然后向右穿过另一扇大门。穿过左侧的门，点击房间后方的暗炉之锁。原路返回那扇门，沿斜坡向上，然后左转沿走廊前进。继续沿走廊前进，直到前方豁然开朗。在第一个路口右转进入“制造工坊”。向右前进，穿过房间后方的门，越过桥进入“黑铁酒吧”。沿右侧的楼梯上去，房间后方左侧就是黑铁酿酒师。一直和他交谈，直到他醉倒在地，然后拾取生成的黑铁烈酒。",
 		-- TODO: tw = "",
 	},
 });
@@ -215,7 +215,7 @@ local QTY_OBTAINED_FROM_THE_DUNGEONS_RAIDS_ACHIEVEMENT_LOOKING_DESCRIPTION = cre
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：1\n\n由地下城与团队副本成就“寻找群雄”奖励。",
+		cn = "数量：1\n\n由地下城与团队副本成就“1Q24，来的密”奖励。",
 		-- TODO: tw = "",
 	},
 });
@@ -395,7 +395,7 @@ local STEP_USE_THE_MAJOR_FIRE_PROTECTION_POTION_AND_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第 3 步：|r 使用强效火焰防护药水，穿过火焰屏障。",
+		cn = "|cFFFFFFFF第 3 步：|r 使用特效火焰防护药水，穿过火焰屏障。",
 		-- TODO: tw = "",
 	},
 });
@@ -413,7 +413,7 @@ local STEP_USE_THE_REST_OF_THE_MAJOR_POTIONS_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第 4 步：|r 使用其余的强效药水，穿过棱光屏障。",
+		cn = "|cFFFFFFFF第 4 步：|r 使用其余五种特效防护药水，穿过棱光屏障。",
 		-- TODO: tw = "",
 	},
 });
@@ -449,7 +449,7 @@ local STEP_ON_THE_RIGHT_WILL_BE_A_WALL_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第 6 步：|r 右侧会有一面藤蔓之墙。使用斯科蒂的幸运币，穿过藤蔓，从水中拾取一块水之石。",
+		cn = "|cFFFFFFFF第 6 步：|r 右侧会有一面藤蔓之墙。使用史考特的幸运币，穿过藤蔓，从水中拾取一块水之石。",
 		-- TODO: tw = "",
 	},
 });
@@ -485,7 +485,7 @@ local STEP_USE_THE_DIRE_BREW_AND_WALK_PAST_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第 8 步：|r 使用恐怖之酿，从石制看守者身边走过。",
+		cn = "|cFFFFFFFF第 8 步：|r 使用黑铁烈酒，从石制看守者身边走过。",
 		-- TODO: tw = "",
 	},
 });
@@ -503,7 +503,7 @@ local STEP_GO_UP_THE_RAMP_ON_THE_RIGHT_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第 9 步：|r 沿右侧的斜坡向上，来到紫色透明屏障前。使用虚灵之油，穿过屏障走到后方的奇异之石处。",
+		cn = "|cFFFFFFFF第 9 步：|r 沿右侧的斜坡向上，来到紫色透明屏障前。使用轻灵之油，穿过屏障走到后方的奇异之石处。",
 		-- TODO: tw = "",
 	},
 });
@@ -521,7 +521,7 @@ local STEP_AT_THE_STRANGE_STONE_USE_THE_GORDOK_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第 10 步：|r 在奇异之石处，使用戈多克食人魔装和冬刃火酒。选择奇异之石的对话选项“把手臂伸进石头”，获得第二印记减益效果。",
+		cn = "|cFFFFFFFF第 10 步：|r 在奇异之石处，使用戈多克食人魔装和冬泉火酒。选择奇异之石的对话选项“把手臂伸进石头”，获得第二印记减益效果。",
 		-- TODO: tw = "",
 	},
 });
@@ -539,7 +539,7 @@ local STEP_BACKTRACK_TO_THE_GATE_AND_USE_THE_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第 11 步：|r 原路返回大门，使用俾格米之油直到你变成俾格米人。穿过大门前往智慧立方。",
+		cn = "|cFFFFFFFF第 11 步：|r 原路返回大门，使用亚口鱼油直到你变成俾格米人。穿过大门前往智慧立方。",
 		-- TODO: tw = "",
 	},
 });
@@ -557,7 +557,7 @@ local STEP_AT_THE_WISDOM_CUBE_SUMMON_PERKY_PUG_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第 12 步：|r 在智慧立方处召唤活泼的哈巴狗，并对它使用小公主装扮。选择智慧立方的对话选项“<将手臂放到立方体下方。>”，获得第一印记减益效果。",
+		cn = "|cFFFFFFFF第 12 步：|r 在智慧立方处召唤溜溜，并对它使用“小公主”帽。选择智慧立方的对话选项“<将手臂放到立方体下方。>”，获得第一印记减益效果。",
 		-- TODO: tw = "",
 	},
 });

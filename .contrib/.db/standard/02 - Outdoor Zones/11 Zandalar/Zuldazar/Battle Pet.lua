@@ -71,7 +71,7 @@ local FOUND_ON_THE_SW_COASTS_OF_TUSK_ISLE_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可在獠牙岛和尖牙岛的西南海岸找到，在后方寻找可能更容易。",
+		cn = "可在獠牙岛和尖牙岛的西南海岸找到；在附近发起宠物对战时，可能更容易在敌方后排遇到它。",
 		-- TODO: tw = "",
 	},
 });

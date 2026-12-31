@@ -1669,7 +1669,7 @@ local BEHIND_ANDRESTRASZS_CAVE_IN_HIS_CAVE_IN_SILITHUS_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在希利苏斯的安德雷斯特拉兹洞穴内后方，在坐标处使用活泼的哈巴狗或其他犬类战斗宠物挖出骨头。",
+		cn = "在希利苏斯的安德雷斯特拉兹洞穴内后方，在坐标处使用溜溜或其他犬类战斗宠物挖出骨头。",
 		-- TODO: tw = "",
 	},
 });
@@ -1724,6 +1724,78 @@ local TO_ENGAGE_ARCHAVON_SIMPLY_HAVE_FIVE_PLAYERS_STEPPING_DESCRIPTION = createL
 		-- TODO: pt = "",
 		-- TODO: ru = "",
 		cn = "要与阿卡冯交战，只需让五名玩家踩住他圆顶周围的五个符文。\n\n无视符文上方的瓦格里，一旦所有符文都被踩住，它们会立即消失！",
+		-- TODO: tw = "",
+	},
+});
+local RETURN_TO_MANKRIK_DESCRIPTION = createLocalizationString({
+	readable = "Return this to Mankrik, found by Bartender Bob's stall to the right of the Story Time s...",
+	constant = "RETURN_TO_MANKRIK_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Return this to Mankrik, found by Bartender Bob's stall to the right of the Story Time stage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物品交还给曼科里克，他位于故事时间舞台右侧的调酒师鲍勃摊位旁。",
+		-- TODO: tw = "",
+	},
+});
+local RETURN_TO_JOHN_J_KEESHAN_DESCRIPTION = createLocalizationString({
+	readable = "Return this to John J. Keeshan, found south-east of the Mount Mania stage next to Ariok.",
+	constant = "RETURN_TO_JOHN_J_KEESHAN_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Return this to John J. Keeshan, found south-east of the Mount Mania stage next to Ariok.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物品交还给约翰·J·基沙恩，他位于坐骑狂欢舞台东南侧、阿里奥克旁边。",
+		-- TODO: tw = "",
+	},
+});
+local RETURN_TO_MARIN_NOGGENFOGGER_DESCRIPTION = createLocalizationString({
+	readable = "Return this to Marin Noggenfogger, who paths around the grounds.",
+	constant = "RETURN_TO_MARIN_NOGGENFOGGER_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Return this to Marin Noggenfogger, who paths around the grounds.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物品交还给马林·诺格弗格，他会在场地周围巡逻。",
+		-- TODO: tw = "",
+	},
+});
+local RETURN_TO_FARMER_YOON_DESCRIPTION = createLocalizationString({
+	readable = "Return this to Farmer Yoon, found south of the Mount Mania stage.",
+	constant = "RETURN_TO_FARMER_YOON_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Return this to Farmer Yoon, found south of the Mount Mania stage.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "将此物品交还给农夫尹，他位于坐骑狂欢舞台南侧。",
 		-- TODO: tw = "",
 	},
 });
@@ -5264,13 +5336,13 @@ root(ROOTS.Holidays, applyevent(EVENTS.WOW_ANNIVERSARY, n(WOW_ANNIVERSARY_ROOT, 
 								o(477139, {	-- Lost & Found
 									coord = { 63.0, 50.2, TANARIS },
 									groups = {
-										i(231761, { description = "Return this to Mankrik, found by Bartender Bob's stall to the right of the Story Time stage." }),	-- Crude Ivory Locket (QI!)
-										i(231764, { description = "Return this to John J. Keeshan, found south-east of the Mount Mania stage next to Ariok." }),	-- Jade Amulet (QI!)
-										i(231763, { description = "Return this to Marin Noggenfogger, who paths around the grounds." }),	-- Potion Bottle (QI!)
+										i(231761, { description = RETURN_TO_MANKRIK_DESCRIPTION }),	-- Crude Ivory Locket (QI!)
+										i(231764, { description = RETURN_TO_JOHN_J_KEESHAN_DESCRIPTION }),	-- Jade Amulet (QI!)
+										i(231763, { description = RETURN_TO_MARIN_NOGGENFOGGER_DESCRIPTION }),	-- Potion Bottle (QI!)
 										i(231762, {	-- Tiny Mechanical Mouse (QI!)
 											description = RETURN_THIS_TO_OGLETHORPE_OBNOTICUS_WHO_PATHS_AROUND_DESCRIPTION,
 										}),
-										i(231765, { description = "Return this to Farmer Yoon, found south of the Mount Mania stage." }),	-- Well-Worn Almanac (QI!)
+										i(231765, { description = RETURN_TO_FARMER_YOON_DESCRIPTION }),	-- Well-Worn Almanac (QI!)
 									},
 								}),
 								n(228249, {	-- Mankrik

@@ -347,6 +347,42 @@ local KEEP_THIS_SOMEWHERE_UNTIL_THE_APPEARANCE_CAN_BE_DESCRIPTION = createLocali
 		-- TODO: tw = "",
 	},
 });
+local SET_THE_OVEN_TO_CATACLYSMIC_RECIPE_DESCRIPTION = createLocalizationString({
+	readable = "This recipe is rewarded from the Guild Cooking achievement 'Set the Oven to Cataclysmic'.",
+	constant = "SET_THE_OVEN_TO_CATACLYSMIC_RECIPE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This recipe is rewarded from the Guild Cooking achievement 'Set the Oven to Cataclysmic'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该配方由公会烹饪成就“把烤箱调到灾难级”奖励。",
+		-- TODO: tw = "",
+	},
+});
+local THATS_A_LOT_OF_BAIT_RECIPE_DESCRIPTION = createLocalizationString({
+	readable = "This recipe is rewarded from the Guild Fishing achievement 'That's a Lot of Bait'.",
+	constant = "THATS_A_LOT_OF_BAIT_RECIPE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This recipe is rewarded from the Guild Fishing achievement 'That's a Lot of Bait'.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "该配方由公会钓鱼成就“这么多鱼饵”奖励。",
+		-- TODO: tw = "",
+	},
+});
 
 local function bloodied(t)
 	-- #if ANYCLASSIC
@@ -653,7 +689,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		i(62670),	-- Beer-Basted Crocolisk
 		i(62668),	-- Blackbelly Sushi
 		i(62676),	-- Blackened Surprise
-		i(62289, {description = "This recipe is rewarded from the Guild Cooking achievement 'Set the Oven to Cataclysmic'."}),	-- Broiled Dragon Feast
+		i(62289, {description = SET_THE_OVEN_TO_CATACLYSMIC_RECIPE_DESCRIPTION}),	-- Broiled Dragon Feast
 		i(62655),	-- Broiled Mountain Trout
 		i(62680),	-- Chocolate Cookie
 		i(62664),	-- Crocolisk Au Gratin
@@ -673,7 +709,7 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 		i(62660),	-- Pickled Guppy
 		i(62653),	-- Salted Eye
 		i(68687, {timeline = {ADDED_4_0_6}}),	-- Scalding Murglesnout
-		i(62290, {description = "This recipe is rewarded from the Guild Fishing achievement 'That's a Lot of Bait'."}),	-- Seafood Magnifique Feast
+		i(62290, {description = THATS_A_LOT_OF_BAIT_RECIPE_DESCRIPTION}),	-- Seafood Magnifique Feast
 		i(62652),	-- Seasoned Crab
 		i(62671),	-- Severed Sagefish Head
 		i(62669),	-- Skewered Eel

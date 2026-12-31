@@ -1,6 +1,27 @@
 ---------------------------------------------------------------
 --     N E V E R    I M P L E M E N T E D    M O D U L E     --
 ---------------------------------------------------------------
+
+-- Descriptions used by this file.
+local BROKEN_ENSEMBLE_DESCRIPTION = createLocalizationString({
+	readable = "This ensemble is broken and will most likely not work when used.",
+	constant = "BROKEN_ENSEMBLE_DESCRIPTION",
+	export = true,
+	text = {
+		en = "This ensemble is broken and will most likely not work when used.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "这套幻化套装目前有问题，使用后很可能无法生效。",
+		-- TODO: tw = "",
+	},
+});
+
 root(ROOTS.NeverImplemented, filter(MISC, {
 	expansion(EXPANSION.CLASSIC, {
 		-- 1.x.x
@@ -1585,8 +1606,8 @@ root(ROOTS.NeverImplemented, filter(MISC, {
 			i(216638),	-- Timerunner's Intro Kit
 			i(219218),	-- Timerunner's Starter Kit
 			i(219219),	-- Timerunner's Starter Kit
-			i(223639, {isBounty = true, description = "This ensemble is broken and will most likely not work when used."}),	-- Unburied Aspirant's Cloak Rack
-			i(223640, {isBounty = true, description = "This ensemble is broken and will most likely not work when used."}),	-- Unburied Gladiator's Cloak Rack
+			i(223639, {isBounty = true, description = BROKEN_ENSEMBLE_DESCRIPTION}),	-- Unburied Aspirant's Cloak Rack
+			i(223640, {isBounty = true, description = BROKEN_ENSEMBLE_DESCRIPTION}),	-- Unburied Gladiator's Cloak Rack
 			i(213532),	-- Void Rune
 			i(213537),	-- Void Tendril
 		}),

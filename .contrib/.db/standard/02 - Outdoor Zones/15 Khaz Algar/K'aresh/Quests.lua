@@ -17,7 +17,7 @@ local DIALOGUE_BECOMES_AVAILABLE_AFTER_YOU_ACCEPT_WHAT_IS_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "接取“家园残迹”（85032）后对话可用。",
+		cn = "接取“故乡的残迹”（85032）后对话可用。",
 		-- TODO: tw = "",
 	},
 });

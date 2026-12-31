@@ -741,6 +741,24 @@ local GIVEN_TO_YOU_AFTER_FAILING_TO_DEFEND_A_DESCRIPTION = createLocalizationStr
 		-- TODO: tw = "",
 	},
 });
+local THROWN_AT_NPCS_ACHIEVEMENT_DESCRIPTION = createLocalizationString({
+	readable = "Counts towards the Achievement even if thrown at NPCs.",
+	constant = "THROWN_AT_NPCS_ACHIEVEMENT_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Counts towards the Achievement even if thrown at NPCs.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "即使扔向非玩家角色，也会计入成就。",
+		-- TODO: tw = "",
+	},
+});
 
 FEAST_OF_WINTER_VEIL_HEADER = createHeader({
 	readable = "Feast of Winter Veil",
@@ -3674,7 +3692,7 @@ root(ROOTS.Holidays, applyevent(EVENTS.FEAST_OF_WINTER_VEIL, n(FEAST_OF_WINTER_V
 						{ 53.7, 33.7, FOUNDERS_POINT },
 						{ 51.8, 54.1, RAZORWIND_SHORES },
 					},
-					groups = { i(290355, { description = "Counts towards the Achievement even if thrown at NPCs." }) },	-- Winter Veil Gift
+					groups = { i(290355, { description = THROWN_AT_NPCS_ACHIEVEMENT_DESCRIPTION }) },	-- Winter Veil Gift
 				}),
 			}),
 		},

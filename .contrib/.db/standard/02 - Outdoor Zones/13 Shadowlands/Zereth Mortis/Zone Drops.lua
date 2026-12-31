@@ -21,6 +21,24 @@ local MOST_MOBS_IN_THE_DESERT_DROP_THOSE_TOP_DESCRIPTION = createLocalizationStr
 		-- TODO: tw = "",
 	},
 });
+local AUTOMAS_DROPS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from Automas, best farmed during the Dangerous State Daily.",
+	constant = "AUTOMAS_DROPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from Automas, best farmed during the Dangerous State Daily.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由自动机械掉落，最好在“危险状态”日常任务期间刷取。",
+		-- TODO: tw = "",
+	},
+});
 
 maproot(SHADOWLANDS, ZERETH_MORTIS, {
 	timeline = { ADDED_9_2_0 },
@@ -339,7 +357,7 @@ maproot(SHADOWLANDS, ZERETH_MORTIS, {
 						183227,	-- Lost Rubble
 					},
 				}),
-				i(189176, { description = "Drops from Automas, best farmed during the Dangerous State Daily." }),	-- Protoform Sentience Crown
+				i(189176, { description = AUTOMAS_DROPS_DESCRIPTION }),	-- Protoform Sentience Crown
 				i(189180, {	-- Wind's Infinite Call
 					crs = {
 						182096,	-- Enhanced Avian

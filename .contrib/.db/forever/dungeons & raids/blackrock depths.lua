@@ -17,7 +17,7 @@ local HONORED_IS_THE_HIGHEST_YOU_CAN_CURRENTLY_REACH_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "目前你在瑟银兄弟会能达到的最高声望是崇敬。",
+		cn = "目前你在瑟银兄弟会能达到的最高声望是尊敬。",
 		-- TODO: tw = "",
 	},
 });

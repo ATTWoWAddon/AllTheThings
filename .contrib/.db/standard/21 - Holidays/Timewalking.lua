@@ -323,6 +323,132 @@ local CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_E1BCA_DESCRIPTION = createLocalizationS
 		-- TODO: tw = "",
 	},
 });
+local CLASSIC_TIMEWALKING_DROPS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from the last boss of any 'Classic Timewalking' dungeon.",
+	constant = "CLASSIC_TIMEWALKING_DROPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from the last boss of any 'Classic Timewalking' dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由任意“经典旧世时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local MISTS_OF_PANDARIA_TIMEWALKING_DROPS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from the last boss of any 'Mists of Pandaria Timewalking' dungeon.",
+	constant = "MISTS_OF_PANDARIA_TIMEWALKING_DROPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from the last boss of any 'Mists of Pandaria Timewalking' dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由任意“熊猫人之谜时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local WARLORDS_OF_DRAENOR_TIMEWALKING_DROPS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from the last boss of any 'Warlords of Draenor Timewalking' dungeon.",
+	constant = "WARLORDS_OF_DRAENOR_TIMEWALKING_DROPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from the last boss of any 'Warlords of Draenor Timewalking' dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由任意“德拉诺之王时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local LEGION_TIMEWALKING_DROPS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from the last boss of any 'Legion Timewalking' dungeon.",
+	constant = "LEGION_TIMEWALKING_DROPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from the last boss of any 'Legion Timewalking' dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由任意“军团再临时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local BATTLE_FOR_AZEROTH_TIMEWALKING_DROPS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from the last boss of any 'Battle for Azeroth Timewalking' dungeon.",
+	constant = "BATTLE_FOR_AZEROTH_TIMEWALKING_DROPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from the last boss of any 'Battle for Azeroth Timewalking' dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由任意“争霸艾泽拉斯时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local SHADOWLANDS_TIMEWALKING_DROPS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from the last boss of any 'Shadowlands Timewalking' dungeon.",
+	constant = "SHADOWLANDS_TIMEWALKING_DROPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from the last boss of any 'Shadowlands Timewalking' dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由任意“暗影国度时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
+local DRAGONFLIGHT_TIMEWALKING_DROPS_DESCRIPTION = createLocalizationString({
+	readable = "Drops from the last boss of any 'Dragonflight Timewalking' dungeon.",
+	constant = "DRAGONFLIGHT_TIMEWALKING_DROPS_DESCRIPTION",
+	export = true,
+	text = {
+		en = "Drops from the last boss of any 'Dragonflight Timewalking' dungeon.",
+		-- TODO: de = "",
+		-- TODO: es = "",
+		-- TODO: mx = "",
+		-- TODO: fr = "",
+		-- TODO: it = "",
+		-- TODO: ko = "",
+		-- TODO: pt = "",
+		-- TODO: ru = "",
+		cn = "由任意“巨龙时代时光漫游”地下城的最终首领掉落。",
+		-- TODO: tw = "",
+	},
+});
 
 --------------------------------------------
 --     H O L I D A Y S  M O D U L E       --
@@ -679,7 +805,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_CLASSIC
 			achWithRep(957, FACTION_ZANDALAR_TRIBE),	-- Hero of the Zandalar Tribe
 		}),
 		n(GROUP_FINDER, {
-			i(225348, { description = "Drops from the last boss of any 'Classic Timewalking' dungeon." }),	-- Ancient Timewarped Scroll
+			i(225348, { description = CLASSIC_TIMEWALKING_DROPS_DESCRIPTION }),	-- Ancient Timewarped Scroll
 		}),
 		n(QUESTS, {
 			-- TW Classic Quest under level 80
@@ -4602,7 +4728,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_MISTS_O
 				timeline = { ADDED_9_1_5 },
 				description = CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_F5B4B_DESCRIPTION,
 			}),
-			i(143776, { description = "Drops from the last boss of any 'Mists of Pandaria Timewalking' dungeon." }),	-- Shrouded Timewarped Coin
+			i(143776, { description = MISTS_OF_PANDARIA_TIMEWALKING_DROPS_DESCRIPTION }),	-- Shrouded Timewarped Coin
 		}),
 		n(QUESTS, {
 			-- TW MoP Quest under level 80
@@ -5120,8 +5246,8 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_WARLORD
 				timeline = { ADDED_9_1_5 },
 				description = CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_BD872_DESCRIPTION,
 			}),
-			i(167921, { description = "Drops from the last boss of any 'Warlords of Draenor Timewalking' dungeon." }),	-- Shimmering Timewarped Crystal (A) (QS!)
-			i(167922, { description = "Drops from the last boss of any 'Warlords of Draenor Timewalking' dungeon." }),	-- Shimmering Timewarped Crystal (H) (QS!)
+			i(167921, { description = WARLORDS_OF_DRAENOR_TIMEWALKING_DROPS_DESCRIPTION }),	-- Shimmering Timewarped Crystal (A) (QS!)
+			i(167922, { description = WARLORDS_OF_DRAENOR_TIMEWALKING_DROPS_DESCRIPTION }),	-- Shimmering Timewarped Crystal (H) (QS!)
 		}),
 		n(QUESTS, {
 			-- TW WoD Quest under level 80
@@ -5630,7 +5756,7 @@ root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_LEGION_
 			i(187906, {	-- Owl Serpent Soul (SS!)
 				description = CAN_DROP_FROM_THE_LAST_BOSS_OF_ANY_E1BCA_DESCRIPTION,
 			}),
-			i(187611, { description = "Drops from the last boss of any 'Legion Timewalking' dungeon." }),	-- Whispering Felflame Crystal (QS!)
+			i(187611, { description = LEGION_TIMEWALKING_DROPS_DESCRIPTION }),	-- Whispering Felflame Crystal (QS!)
 		}),
 		n(QUESTS, {
 			-- TW Legion Quest under level 80
@@ -6251,8 +6377,8 @@ AddInstancesToRotation(EXPANSION.LEGION, {
 root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_BATTLE_FOR_AZEROTH_DUNGEON_EVENT, {
 	expansionHeader(EXPANSION.BFA, { ADDED_11_1_7 }, {
 		n(GROUP_FINDER, {
-			i(238790, { description = "Drops from the last boss of any 'Battle for Azeroth Timewalking' dungeon." }),	-- Remnant of Azeroth (A) (QS!)
-			i(238791, { description = "Drops from the last boss of any 'Battle for Azeroth Timewalking' dungeon." }),	-- Remnant of Azeroth (H) (QS!)
+			i(238790, { description = BATTLE_FOR_AZEROTH_TIMEWALKING_DROPS_DESCRIPTION }),	-- Remnant of Azeroth (A) (QS!)
+			i(238791, { description = BATTLE_FOR_AZEROTH_TIMEWALKING_DROPS_DESCRIPTION }),	-- Remnant of Azeroth (H) (QS!)
 		}),
 		n(QUESTS, {
 			-- TW BFA Quest under level 80
@@ -6812,7 +6938,7 @@ AddInstancesToRotation(EXPANSION.BFA, {
 root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_SHADOWLANDS_DUNGEON_EVENT, {
 	expansionHeader(EXPANSION.SL, { ADDED_11_2_7 }, {
 		n(GROUP_FINDER, {
-			i(253517, { description = "Drops from the last boss of any 'Shadowlands Timewalking' dungeon." }),	-- The Flickering Anima (QS!)
+			i(253517, { description = SHADOWLANDS_TIMEWALKING_DROPS_DESCRIPTION }),	-- The Flickering Anima (QS!)
 		}),
 		n(QUESTS, {
 			q(92647, {	-- A Shadowed Journey Through Time
@@ -7260,7 +7386,7 @@ AddInstancesToRotation(EXPANSION.SL, {
 root(ROOTS.Holidays, n(TIMEWALKING_HEADER, applyevent(EVENTS.TIMEWALKING_DRAGONFLIGHT_DUNGEON_EVENT, {
 	expansionHeader(EXPANSION.DF, { ADDED_12_0_7 }, {
 		n(GROUP_FINDER, {
-			i(262918, { description = "Drops from the last boss of any 'Dragonflight Timewalking' dungeon." }),	-- Lost Iridescent Flightstone (QS!)
+			i(262918, { description = DRAGONFLIGHT_TIMEWALKING_DROPS_DESCRIPTION }),	-- Lost Iridescent Flightstone (QS!)
 		}),
 		n(QUESTS, {
 			q(93495, {	-- A Soaring Journey Through Time
