@@ -2238,6 +2238,16 @@ local function GetObjectiveCostInfo(t)
 		if name or icon then return name, icon, c[3]; end
 	end
 end
+-- Returns the Quest which an Objective belongs to. That is the group which contains it, unless the Objective has another
+-- questID of its own: then it's listed where its item comes from, e.g. the Warsong Saw Blades for Warsong Supplies (6571)
+-- inside of the Quest which gives them (6581)
+local function GetObjectiveQuest(t)
+	local parent = t.parent;
+	local questID = rawget(t, "questID");
+	if not questID or (parent and parent.questID == questID) then return parent; end
+	return Search("questID", questID, "key") or parent;
+end
+app.GetObjectiveQuest = GetObjectiveQuest;
 app.CreateQuestObjective = app.CreateClass("Objective", "objectiveID", {
 	name = function(t)
 		local questID = t.questID;
@@ -2303,8 +2313,8 @@ app.CreateQuestObjective = app.CreateClass("Objective", "objectiveID", {
 	-- The cost of a pre-collectible Objective is handed in with the quest, so it is needed until the quest is done,
 	-- whether or not the quest is in the quest log and the Objective is finished
 	collectibleAsCost = function(t)
-		local parent = t.parent;
-		if parent and parent.collectible and not parent.collected then
+		local quest = GetObjectiveQuest(t);
+		if quest and quest.collectible and not quest.collected then
 			if t.cost and not t.providers then return true; end
 			local questID = t.questID;
 			return questID and C_QuestLog_IsOnQuest(questID) and not t.collected;
@@ -2317,9 +2327,9 @@ app.CreateQuestObjective = app.CreateClass("Objective", "objectiveID", {
 		return C_QuestLog_IsOnQuest(t.questID);
 	end,
 	collected = function(t)
-		-- If the parent is collected, return immediately.
-		local parent = t.parent;
-		local collected = parent and parent.collected;
+		-- If the Quest is collected, return immediately.
+		local quest = GetObjectiveQuest(t);
+		local collected = quest and quest.collected;
 		if collected then return collected; end
 
 		-- Check to see if the objective was completed.
@@ -2337,9 +2347,9 @@ app.CreateQuestObjective = app.CreateClass("Objective", "objectiveID", {
 		end
 	end,
 	saved = function(t)
-		-- If the parent is saved, return immediately.
-		local parent = t.parent;
-		local saved = parent and parent.saved;
+		-- If the Quest is saved, return immediately.
+		local quest = GetObjectiveQuest(t);
+		local saved = quest and quest.saved;
 		if saved then return saved; end
 
 		-- Check to see if the objective was completed.

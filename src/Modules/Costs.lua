@@ -1323,6 +1323,30 @@ local function ShouldFillPurchases(group, FillData)
 	end
 	return true;
 end
+-- Adds the 'objectives' (by objectiveID) of the 'quest' which are listed inside of another group to the 'clone' of it.
+-- A group of the clone which only leads to such an Objective is left out: it says where to get the cost, not what it's for
+local function AddMovedObjectives(clone, quest, objectives)
+	local parent, g, objective
+	for _,o in pairs(objectives) do
+		parent = rawget(o, "parent")
+		if parent ~= quest then
+			g = clone.g
+			if not g then
+				g = {}
+				clone.g = g
+			end
+			while parent and parent ~= quest do
+				for index=#g,1,-1 do
+					if g[index].hash == parent.hash then table.remove(g, index) end
+				end
+				parent = rawget(parent, "parent")
+			end
+			objective = CreateObject(o)
+			objective.parent = clone
+			table.insert(g, 1, objective)
+		end
+	end
+end
 app.AddEventHandler("OnLoad", function()
 	local Fill = app.Modules.Fill
 	if not Fill then return end
@@ -1361,11 +1385,12 @@ app.AddEventHandler("OnLoad", function()
 			local pause = FillData.Pause
 			-- A cost of a Quest's Objective is listed as its Quest (once), with only the Objectives which need this:
 			-- the Objective alone only says how many of this are needed, not what for
+			-- (its Quest isn't always the one which contains it, see GetObjectiveQuest)
 			local questObjectives
 			for i=1,#collectibles do
 				o = collectibles[i]
 				if rawget(o, "objectiveID") then
-					quest = rawget(o, "parent")
+					quest = app.GetObjectiveQuest(o)
 					if quest and rawget(quest, "questID") then
 						if not questObjectives then questObjectives = {} end
 						relevant = questObjectives[quest]
@@ -1373,7 +1398,7 @@ app.AddEventHandler("OnLoad", function()
 							relevant = {}
 							questObjectives[quest] = relevant
 						end
-						relevant[rawget(o, "objectiveID")] = true
+						relevant[rawget(o, "objectiveID")] = o
 					end
 				end
 			end
@@ -1382,7 +1407,7 @@ app.AddEventHandler("OnLoad", function()
 				o = collectibles[i]
 				relevant = nil
 				if questObjectives and rawget(o, "objectiveID") then
-					quest = rawget(o, "parent")
+					quest = app.GetObjectiveQuest(o)
 					relevant = quest and questObjectives[quest]
 					if relevant then
 						if listedQuests then
@@ -1408,6 +1433,7 @@ app.AddEventHandler("OnLoad", function()
 								if objectiveID and not relevant[objectiveID] then table.remove(g, index) end
 							end
 						end
+						AddMovedObjectives(clone, quest, relevant)
 					end
 					groups[#groups + 1] = clone
 					if pause then pause("clone") end
