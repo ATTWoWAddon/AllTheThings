@@ -222,20 +222,18 @@ REAL_MONEY = createPhase({
 		tw = "在遊戲的任何版本中，鼓勵使用真實貨幣的行為均不受認可。參與此類內容需自行承擔風險。",
 	},
 });
--- In classic we don't care about the distinction between these two pieces of content.
--- Forever and MoP Classic have a Black Market Auction House which is paid with gold, so it gets its own phase there.
-local BLACK_MARKET_IS_REAL_MONEY = false;
--- #if ANYCLASSIC
--- #if NOT FOREVER
--- #if BEFORE MOP
-BLACK_MARKET_IS_REAL_MONEY = true;
--- #endif
--- #endif
--- #endif
-BLACK_MARKET = BLACK_MARKET_IS_REAL_MONEY and REAL_MONEY or createPhase({
+-- The Black Market Auction House is always paid with gold. Classic versions before MoP don't have one, so they don't export it.
+BLACK_MARKET = createPhase({
 	readable = "Black Market",
 	constant = "BLACK_MARKET",
-	export = true,
+	export =
+		-- #if FOREVER
+		true,
+		-- #elseif BEFORE MOP
+		false,
+		-- #else
+		true,
+		-- #endif
 	phaseID = 9,
 	state = 3,
 	text = {
@@ -265,6 +263,7 @@ BLACK_MARKET = BLACK_MARKET_IS_REAL_MONEY and REAL_MONEY or createPhase({
 		tw = "此物品可在黑市拍賣場購買。原始來源可能已被刪除。",
 	},
 });
+-- In classic we don't care about the distinction between TCG and Real Money.
 -- #if ANYCLASSIC
 TCG = REAL_MONEY;
 -- #else
