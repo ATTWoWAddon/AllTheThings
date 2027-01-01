@@ -122,7 +122,7 @@ r(26090,{crs={1108,1114},lvl=32,rank=1}),
 r(26187,{crs={1557,5262},lvl=40,rank=2}),
 r(26188,{crs={6516,9622},lvl=52,rank=3})}}),
 prof(164,{
-prof(9788,{description="These items can only be crafted by Blacksmiths who have completed the Art of the Armorsmith quest chain.\n\nNOTE: You may only have one of these specializations active per character. If you wish to finish your collection, you must level several Blacksmiths and complete the opposing specialization(s).",sourceQuests={5283,5301},g={
+prof(9788,{description="These items can only be crafted by Blacksmiths who have completed the Art of the Armorsmith quest chain.\n\nNOTE: You may only have one of these specializations active per character. If you wish to finish your collection, you must level several Blacksmiths and complete the opposing specialization(s).",sourceQuests={85712,85713},g={
 cat(218,{requireSkill=164,g={
 r(23636,{learnedAt=300,phase=1609,requireSkill=9788}),
 r(16742,{learnedAt=300,phase=1609,requireSkill=9788}),
@@ -138,7 +138,7 @@ r(20874,{learnedAt=295,requireSkill=9788})}}),
 cat(221,{requireSkill=164,g={
 r(23637,{learnedAt=300,phase=1609,requireSkill=9788}),
 r(16655,{learnedAt=290,requireSkill=9788,rwp=11503,u=2}),
-r(461651,{learnedAt=290,phase=1608,requireSkill=9788,rwp=11503,u=2}),
+r(461651,{awp=11503,learnedAt=290,phase=1608,requireSkill=9788}),
 r(16661,{learnedAt=295,requireSkill=9788,rwp=11503,u=2}),
 r(16741,{learnedAt=300,requireSkill=9788}),
 r(461737,{awp=11503,learnedAt=295,phase=1608,requireSkill=9788}),
@@ -201,26 +201,26 @@ r(10007,{learnedAt=245,requireSkill=9787}),
 r(10003,{learnedAt=235,requireSkill=9787}),
 r(10015,{learnedAt=260,requireSkill=9787})}})}}),
 h(-45,{requireSkill=164,g={
-q(5283,{altQuests={5301,82662,82665},coords=14550502004260,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=5164,r=2,requireSkill=164,g={
+q(85713,{altQuests={82662,82665,85712},awp=11504,coords=14550502004260,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=5164,r=2,requireSkill=164,g={
 qo(1,{cost={{"i",7937,4}},requireSkill=164}),
 qo(2,{cost={{"i",7936,2}},requireSkill=164}),
 qo(3,{cost={{"i",7935,1}},requireSkill=164})}}),
-q(5301,{altQuests={5283,82662,82665},coords=14540798002380,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=11177,r=1,requireSkill=164,g={
+q(85712,{altQuests={82662,82665,85713},awp=11504,coords=14540798002380,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=11177,r=1,requireSkill=164,g={
 qo(1,{cost={{"i",7937,4}},requireSkill=164}),
 qo(2,{cost={{"i",7936,2}},requireSkill=164}),
 qo(3,{cost={{"i",7935,1}},requireSkill=164})}}),
-q(5284,{altQuests={5283,5301,5302},coords=14550498004500,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11146,r=2,requireSkill=164,rwp=11502,u=2,g={
+q(5284,{altQuests={5302,85712,85713},coords=14550498004500,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11146,r=2,requireSkill=164,rwp=11502,u=2,g={
 qo(1,{cost={{"i",3853,4}},requireSkill=164,u=2}),
 qo(2,{cost={{"i",3855,4}},requireSkill=164,u=2}),
 qo(3,{cost={{"i",7941,2}},requireSkill=164,u=2}),
 qo(4,{cost={{"i",7945,2}},requireSkill=164,u=2})}}),
-q(5302,{altQuests={5283,5284,5301},coords=14540796002360,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11178,r=1,requireSkill=164,rwp=11502,u=2,g={
+q(5302,{altQuests={5284,85712,85713},coords=14540796002360,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11178,r=1,requireSkill=164,rwp=11502,u=2,g={
 qo(1,{cost={{"i",3853,4}},requireSkill=164,u=2}),
 qo(2,{cost={{"i",3855,4}},requireSkill=164,u=2}),
 qo(3,{cost={{"i",7941,2}},requireSkill=164,u=2}),
 qo(4,{cost={{"i",7945,2}},requireSkill=164,u=2})}}),
-q(82662,{altQuests={5283,5301,82665},awp=11502,coords=14550498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",217281,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,phase=1607,qg=11146,r=2,requireSkill=164}),
-q(82665,{altQuests={5283,5301,82662},awp=11502,coords=14540796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",217281,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,phase=1607,qg=11178,r=1,requireSkill=164})}})}),
+q(82662,{altQuests={82665,85712,85713},awp=11502,coords=14550498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",217281,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,phase=1607,qg=11146,r=2,requireSkill=164}),
+q(82665,{altQuests={82662,85712,85713},awp=11502,coords=14540796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",217281,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,phase=1607,qg=11178,r=1,requireSkill=164})}})}),
 prof(185,{
 ach(123,{OnUpdate=function(t)if C_Seasons and C_Seasons.GetActiveSeason()==2 then	t.u=nil t.phase=1607 end	end,requireSkill=185}),
 ach(122,{OnUpdate=function(t)if C_Seasons and C_Seasons.GetActiveSeason()==2 then	t.u=nil t.phase=1606 end	end,requireSkill=185}),

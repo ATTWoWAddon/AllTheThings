@@ -354,25 +354,6 @@ instanceroot(229, {	-- Blackrock Spire
 				qg = 10637,	-- Malyfous Darkhammer <The Thorium Brotherhood>
 				coord = { 61.0, 38.8, WINTERSPRING },
 				timeline = { ADDED_1_15_3 },
-				cost = {
-					{ "i", 12812, 1 },	-- Unfired Plate Gauntlets
-					{ "i", 12655, 6 },	-- Enchanted Thorium Bar
-					{ "i", 7078, 2 },	-- Essence of Fire
-					{ "i", 7910, 4 },	-- Star Ruby
-				},
-				requireSkill =
-					9788,	-- Armorsmith
-				lvl = 55,
-				groups = {
-					i(227909),	-- Plans: Fiery Plate Gauntlets of the Hidden Technique (RECIPE!)
-					i(227865),	-- Fiery Plate Gauntlets of the Hidden Technique
-				},
-			})),
-			q(5124, {	-- Fiery Plate Gauntlets
-				sourceQuest = 5103,	-- Hot Fiery Death
-				qg = 10637,	-- Malyfous Darkhammer <The Thorium Brotherhood>
-				coord = { 61.0, 38.8, WINTERSPRING },
-				timeline = { REMOVED_1_15_3 },
 				requireSkill =
 					9788,	-- Armorsmith
 				lvl = 55,
@@ -389,10 +370,10 @@ instanceroot(229, {	-- Blackrock Spire
 					objective(4, {	-- 0/4 Star Ruby
 						cost = {{ "i", 7910, 4 }},	-- 4x Star Ruby
 					}),
-					i(12699),	-- Plans: Fiery Plate Gauntlets (RECIPE!)
-					i(12631),	-- Fiery Plate Gauntlets
+					i(227909),	-- Plans: Fiery Plate Gauntlets of the Hidden Technique (RECIPE!)
+					i(227865),	-- Fiery Plate Gauntlets of the Hidden Technique
 				},
-			}),
+			})),
 			q(4974, {	-- For The Horde!
 				sourceQuest = 4941,	-- Eitrigg's Wisdom
 				qg = 4949,	-- Thrall <Warchief>
@@ -1972,4 +1953,14 @@ instanceroot(229, {	-- Blackrock Spire
 			},
 		}),
 	},
+});
+
+root(ROOTS.HiddenQuestTriggers, {
+	m(EASTERN_KINGDOMS, {
+		q(5124, {	-- Fiery Plate Gauntlets [Old] - replaced by quest 84495
+			i(12699, {	-- Plans: Fiery Plate Gauntlets (RECIPE!)
+				timeline = { REMOVED_1_15_3 },
+			}),
+		}),
+	}),
 });

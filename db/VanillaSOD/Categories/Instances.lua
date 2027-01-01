@@ -8060,16 +8060,13 @@ q(4862,{coords=14280658002200,lvl=55,qg=10260,g={
 qo(1,{description="Interacting with a spider egg may spawn baby spiders, beware!",providers={{"i",12530},{"o",175606}}}),
 p(90,{b=1,itemID=12529,petTypeID=8,q=1,spellID=16450})}}),
 q(84377,{awp=11503,coords=14530758005980,lvl=60,phase=1608,providers={{"n",332}},qs=227911,r=2}),
-q(84495,{awp=11503,coords=14520610003880,cost={{"i",7910,4},{"i",7078,2},{"i",12655,6},{"i",12812,1}},lvl=55,phase=1608,qg=10637,requireSkill=9788,sourceQuest=5103,g={
+q(84495,{awp=11503,coords=14520610003880,lvl=55,phase=1608,qg=10637,requireSkill=9788,sourceQuest=5103,g={
+qo(1,{cost={{"i",12812,1}},requireSkill=9788}),
+qo(2,{cost={{"i",12655,6}},requireSkill=9788}),
+qo(3,{cost={{"i",7078,2}},requireSkill=9788}),
+qo(4,{cost={{"i",7910,4}},requireSkill=9788}),
 r(461651,{b=1,itemID=227909,learnedAt=290,q=3,requireSkill=9788}),
 s(224138,227865,{f=7,loc=44,lvl=60,q=3,requireSkill=9788})}}),
-q(5124,{coords=14520610003880,lvl=55,qg=10637,requireSkill=9788,rwp=11503,sourceQuest=5103,u=2,g={
-qo(1,{cost={{"i",12812,1}},requireSkill=9788,u=2}),
-qo(2,{cost={{"i",12655,6}},requireSkill=9788,u=2}),
-qo(3,{cost={{"i",7078,2}},requireSkill=9788,u=2}),
-qo(4,{cost={{"i",7910,4}},requireSkill=9788,u=2}),
-r(16655,{b=1,itemID=12699,learnedAt=290,q=3,requireSkill=9788,u=2}),
-s(160593,12631,{f=7,loc=44,lvl=53,q=3,requireSkill=9788,u=2})}}),
 q(4974,{coords=14540320003780,lvl=55,qg=4949,r=1,sourceQuest=4941,g={
 qo(1,{providers={{"i",12630}}}),
 i(13965,{b=1,f=53,q=3}),

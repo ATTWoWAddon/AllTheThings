@@ -5,15 +5,16 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 	n(QUESTS, sharedData({
 		lvl = 40,
 	}, {
-		q(5283, {	-- The Art of the Armorsmith [A]
+		q(85713, {	-- The Art of the Armorsmith [A]
 			description = "Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",
 			altQuests = {
-				5301,	-- The Art of the Armorsmith [H]
+				85712,	-- The Art of the Armorsmith [H]
 				82662,	-- The Way of the Weaponsmith [A]
 				82665,	-- The Way of the Weaponsmith [H]
 			},
 			qg = 5164,	-- Grumnus Steelshaper
 			coord = { 50.2, 42.6, IRONFORGE },
+			timeline = { ADDED_1_15_4 },
 			races = ALLIANCE_ONLY,
 			groups = {
 				objective(1, {	-- 0/4 Ornate Mithril Helm
@@ -27,15 +28,16 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				}),
 			},
 		}),
-		q(5301, {	-- The Art of the Armorsmith [H]
+		q(85712, {	-- The Art of the Armorsmith [H]
 			description = "Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",
 			altQuests = {
-				5283,	-- The Art of the Armorsmith [A]
+				85713,	-- The Art of the Armorsmith [A]
 				82662,	-- The Way of the Weaponsmith [A]
 				82665,	-- The Way of the Weaponsmith [H]
 			},
 			qg = 11177,	-- Okothos Ironrager
 			coord = { 79.8, 23.8, ORGRIMMAR },
+			timeline = { ADDED_1_15_4 },
 			races = HORDE_ONLY,
 			groups = {
 				objective(1, {	-- 0/4 Ornate Mithril Helm
@@ -52,8 +54,8 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 		q(5284, {	-- The Way of the Weaponsmith [A]
 			description = "Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
 			altQuests = {
-				5283,	-- The Art of the Armorsmith [A]
-				5301,	-- The Art of the Armorsmith [H]
+				85713,	-- The Art of the Armorsmith [A]
+				85712,	-- The Art of the Armorsmith [H]
 				5302,	-- The Way of the Weaponsmith [H]
 			},
 			qg = 11146,	-- Ironus Coldsteel
@@ -78,8 +80,8 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 		q(5302, {	-- The Way of the Weaponsmith [H]
 			description = "Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
 			altQuests = {
-				5283,	-- The Art of the Armorsmith [A]
-				5301,	-- The Art of the Armorsmith [H]
+				85713,	-- The Art of the Armorsmith [A]
+				85712,	-- The Art of the Armorsmith [H]
 				5284,	-- The Way of the Weaponsmith [A]
 			},
 			qg = 11178,	-- Borgosh Corebender
@@ -104,8 +106,8 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 		applyclassicphase(SOD_PHASE_THREE, q(82662, {	-- The Way of the Weaponsmith [A]
 			description = "Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
 			altQuests = {
-				5283,	-- The Art of the Armorsmith [A]
-				5301,	-- The Art of the Armorsmith [H]
+				85713,	-- The Art of the Armorsmith [A]
+				85712,	-- The Art of the Armorsmith [H]
 				82665,	-- The Way of the Weaponsmith [H]
 			},
 			qg = 11146,	-- Ironus Coldsteel
@@ -122,8 +124,8 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 		applyclassicphase(SOD_PHASE_THREE, q(82665, {	-- The Way of the Weaponsmith [H]
 			description = "Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",
 			altQuests = {
-				5283,	-- The Art of the Armorsmith [A]
-				5301,	-- The Art of the Armorsmith [H]
+				85713,	-- The Art of the Armorsmith [A]
+				85712,	-- The Art of the Armorsmith [H]
 				82662,	-- The Way of the Weaponsmith [A]
 			},
 			qg = 11178,	-- Borgosh Corebender
@@ -139,3 +141,10 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 		})),
 	})),
 })));
+
+root(ROOTS.HiddenQuestTriggers, {
+	prof(BLACKSMITHING, {
+		q(5283),	-- The Art of the Armorsmith [A] [Old] - replaced by quest 85713
+		q(5301),	-- The Art of the Armorsmith [H] [Old] - replaced by quest 85712
+	}),
+});
