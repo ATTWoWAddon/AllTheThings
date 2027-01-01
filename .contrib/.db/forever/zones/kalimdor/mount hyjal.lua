@@ -3521,7 +3521,7 @@ root(ROOTS.HiddenQuestTriggers, {
 	q(99064, {	-- completed with The Weight of the World (Warden) (99004) turned in by a Hunter (Contributor Report)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
-	q(99066, {	-- completed with Blood Pact (Harbinger) (99015) when choosing the Warrior Gauntlets of Glory (Contributor Report)
+	q(99066, {	-- completed with Blood Pact (Harbinger) (99015) or Blood Pact (Sentinel) (99010) (Contributor Reports)
 		timeline = { TIMELINE.ADDED_1_60_1 },
 	}),
 	q(99067, {	-- completed with A Kingly Tribute (Warden) (99033) turned in by a Hunter (Contributor Report)
