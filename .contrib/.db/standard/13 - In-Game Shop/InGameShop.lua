@@ -433,7 +433,40 @@ root(ROOTS.InGameShop, bubbleDown({ u = REAL_MONEY }, {
 					sourceQuest = 77813,	-- Lightning Strikes
 					provider = { "n", 193359 },	-- Lord Andestrasz
 					coord = { 75.2, 55.0, THE_WAKING_SHORES },
-					groups = { iensemble(209417) },	-- Ensemble: Thundering Stormrider's Attire (COSMETIC!)
+					maps = {
+						OHNAHRAN_PLAINS,
+						THALDRASZUS,
+						THE_AZURE_SPAN,
+						THE_FORBIDDEN_REACH,
+						ZARALEK_CAVERN,
+					},
+					groups = {
+						objective(1, {	-- 0/1 Ruby Lifeshrine Loop
+							provider = { "n", 190123 },	-- Bronze Timekeeper
+							coord = { 63.3, 70.9, THE_WAKING_SHORES },
+						}),
+						objective(2, {	-- 0/1 Fen Flythrough
+							provider = { "n", 191121 },	-- Bronze Timekeeper
+							coord = { 86.3, 35.8, OHNAHRAN_PLAINS },
+						}),
+						objective(3, {	-- 0/1 Vakthros Ascent
+							provider = { "n", 192115 },	-- Bronze Timekeeper
+							coord = { 71.3, 24.7, THE_AZURE_SPAN },
+						}),
+						objective(4, {	-- 0/1 Tyrhold Trial
+							provider = { "n", 193651 },	-- Bronze Timekeeper
+							coord = { 57.2, 66.9, THALDRASZUS },
+						}),
+						objective(5, {	-- 0/1 Stormsunder Crater Circuit
+							provider = { "n", 200183 },	-- Bronze Timekeeper
+							coord = { 76.3, 65.7, THE_FORBIDDEN_REACH },
+						}),
+						objective(6, {	-- 0/1 Crystal Circuit
+							provider = { "n", 202524 },	-- Bronze Timekeeper
+							coord = { 38.6, 60.6, ZARALEK_CAVERN },
+						}),
+						iensemble(209417),	-- Ensemble: Thundering Stormrider's Attire (COSMETIC!)
+					},
 				}),
 				q(81993, {	-- The Stormrider's Bond [Dragon Isle Version]
 					provider = { "n", 222277 },	-- Kurdran Wildhammer
