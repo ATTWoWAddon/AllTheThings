@@ -1,17 +1,18 @@
-# Tool Harvesters and Generating Missing with name
+"""Harvest versioned Raw records, split recipes and generate missing-data reports."""
 # mypy: ignore-errors
 import csv
 import re
 import requests
 import json
 from bisect import bisect_right
+from io import StringIO
 from pathlib import Path
 from packaging import version
 from packaging.version import Version
 from typing import Optional
 from collections.abc import Iterable
 from QuestNames import get_quest_names
-from TextOutput import text_output
+from TextOutput import read_records, text_output, write_report, write_text_if_changed
 from ThingTypes import (
     DATAS_FOLDER,
     FOREVER_FOLDER,
@@ -43,6 +44,7 @@ from ThingTypes import (
     SpellNames,
     # SkillLines,
     # Creatures,
+    read_raw_column,
     remove_non_digits,
 )
 
@@ -80,94 +82,47 @@ def things_version(build: str) -> list[type[Thing]]:
 
 
 def create_dict_from_raw_retail(file_name: str, n: int) -> dict[str, list[str]]:
-    """This function creates a dict of raw files"""
-    raw_path = Path("Raw", file_name)
-    item_dict: dict[str, list[str]] = {}
-    with open(raw_path, "r", encoding="utf-8") as raw_file:
-        lines = raw_file.readlines()
-        for line in lines:
-            try:
-                key = line.split(DELIMITER)[0].strip()
-                value = line.split(DELIMITER)[n].strip()
-            except IndexError:
-                continue
-            if key in item_dict.keys():
-                name_list: list[str] = item_dict[key]
-                name_list.append(value)
-                item_dict[key] = name_list
-            else:
-                item_dict[key] = [f"{value}"]
-    return item_dict
+    """Look up a column in the Raw cache shared by non-Forever flavors."""
+    return read_raw_column(Path("Raw", file_name), n)
+
 
 def create_dict_from_raw_forever(file_name: str, n: int) -> dict[str, list[str]]:
-    """This function creates a dict of raw files"""
-    raw_path = Path("Raw - Forever", file_name)
-    item_dict: dict[str, list[str]] = {}
-    with open(raw_path, "r", encoding="utf-8") as raw_file:
-        lines = raw_file.readlines()
-        for line in lines:
-            try:
-                key = line.split(DELIMITER)[0].strip()
-                value = line.split(DELIMITER)[n].strip()
-            except IndexError:
+    """Look up a column in the separate Forever cache."""
+    return read_raw_column(Path("Raw - Forever", file_name), n)
+
+
+def _read_patches(path: Path, thing: type[Thing], flavor: str) -> dict[str, list[dict[str, Optional[str]]]]:
+    """Read build sections in physical order, keeping bare IDs distinct from empty names."""
+    patch_data: dict[str, list[dict[str, Optional[str]]]] = {}
+    keys = thing.id_schema()
+    current_patch = "1.0.0.00000"
+    with path.open(encoding=RAW_CACHE_READ_ENCODING) as source:
+        for line in source:
+            fields = line.removesuffix("\n").split(DELIMITER)
+            identifier = fields[0].strip()
+            if len(fields) == 1 and not identifier.isdigit():
+                # Empty separators do not start a patch or reset the previous one.
+                if identifier:
+                    current_patch = identifier
+                    patch_data.setdefault(current_patch, [])
                 continue
-            if key in item_dict.keys():
-                name_list: list[str] = item_dict[key]
-                name_list.append(value)
-                item_dict[key] = name_list
-            else:
-                item_dict[key] = [f"{value}"]
-    return item_dict
+            if pre_process(thing, current_patch, identifier, flavor):
+                fields[0] = identifier
+                entry = {key: fields[i] if i < len(fields) else None for i, key in enumerate(keys)}
+                patch_data.setdefault(current_patch, []).append(entry)
+    return patch_data
 
 
 def create_patch_dict_from_raw(thing: type[Thing], flavor: str) -> dict[str, list[dict[str, Optional[str]]]]:
-    patch_data: dict[str, list[dict[str, Optional[str]]]] = {}
-    keys: list[str] = thing.id_schema()
-    current_patch: str = "1.0.0.00000"
-    if flavor == "Forever":
-        raw_patch = Path("Raw - Forever", f"{thing.__name__}.txt")
-    else:
-        raw_patch = Path("Raw", f"{thing.__name__}.txt")
-
-    with open(raw_patch, "r", encoding=RAW_CACHE_READ_ENCODING) as file:
-        for line in file:
-            line = line.strip()
-            if DELIMITER in line or line.isdigit():
-                parts: list[str] = line.split(DELIMITER)
-                entry: dict[str, Optional[str]] = { key: parts[i] if i < len(parts) else None for i, key in enumerate(keys) }
-                if pre_process(thing, current_patch, parts[0], flavor):
-                    patch_data[current_patch].append(entry)
-            else:
-                current_patch = line
-                patch_data[current_patch] = []
-                continue
-    return patch_data
+    """Read the collectible's build history for Missing reports."""
+    folder = "Raw - Forever" if flavor == "Forever" else "Raw"
+    return _read_patches(Path(folder, f"{thing.__name__}.txt"), thing, flavor)
 
 
 def create_patch_dict_from_raw_recipes(profession: str, flavor: str) -> dict[str, list[dict[str, Optional[str]]]]:
-    patch_data: dict[str, list[dict[str, Optional[str]]]] = {}
-    keys: list[str] = Recipes.id_schema()
-    current_patch: str = "1.0.0.00000"
-    if flavor == "Forever":
-        raw_patch = Path("Raw - Forever", "Professions", f"{profession}.txt")
-    else:
-        raw_patch = Path("Raw", "Professions", f"{profession}.txt")
-
-    with open(raw_patch, "r", encoding=RAW_CACHE_READ_ENCODING) as file:
-        for line in file:
-            line = line.strip()
-            if DELIMITER in line or line.isdigit():
-                parts: list[str] = line.split(DELIMITER)
-                entry: dict[str, Optional[str]] = { key: parts[i] if i < len(parts) else None for i, key in enumerate(keys) }
-                if pre_process(Recipes, current_patch, parts[0], flavor):
-                    if current_patch not in patch_data:
-                        patch_data[current_patch] = []
-                    patch_data[current_patch].append(entry)
-            else:
-                current_patch = line
-                patch_data[current_patch] = []
-                continue
-    return patch_data
+    """Read the profession's spell IDs after the recipe split."""
+    folder = "Raw - Forever" if flavor == "Forever" else "Raw"
+    return _read_patches(Path(folder, "Professions", f"{profession}.txt"), Recipes, flavor)
 
 
 def pre_process(thing: type[Thing], current_patch: str, id: str, flavor: str) -> bool:
@@ -245,7 +200,9 @@ def extract_nth_column(path: Path, n: int) -> list[str]:
 
 
 def remove_empty_builds(lines: list[str]) -> list[str]:
-    """Remove builds that don't have any IDs."""
+    """Remove headers without IDs, including when there are no recipes at all."""
+    if not lines:
+        return []
     clean_lines = [lines[0]]
     for line in lines[1:]:
         if not line.rstrip().isnumeric() and not clean_lines[-1].rstrip().isnumeric():
@@ -263,7 +220,7 @@ def get_other_skilllines(flavor: str) -> list[str]:
         exclusion_path = Path("Exclusion - Forever", "SkillLineOther.txt")
     else:
         exclusion_path = Path("Exclusion", "SkillLineOther.txt")
-    with open(exclusion_path, encoding="utf-8") as skilllineother_file:
+    with open(exclusion_path, encoding=RAW_CACHE_READ_ENCODING) as skilllineother_file:
         for line in skilllineother_file:
             skillline_id = remove_non_digits(line.split(DELIMITER)[0])
             other_skilllines.append(skillline_id)
@@ -291,8 +248,8 @@ def build_profession_dict(flavor: str) -> dict[str, list[str]]:
 
 
 def read_file_in_order(file_path: str) -> list[str]:
-    with open(file_path, 'r', encoding="utf-8-sig") as file:
-        return [line.strip() for line in file.readlines()]
+    """Compare build tokens in their original order, ignoring empty separators."""
+    return [line.strip() for line in read_records(Path(file_path)) if line.strip()]
 
 
 """Programme"""
@@ -324,20 +281,20 @@ def check_build_difference() -> None:
             output_file.write(f"{item}\n")
 
 
-def get_thing_table(thing: type[Thing], build: str) -> list[str]:
-    """Get the table of a thing from a build."""
+def get_thing_table(thing: type[Thing], build: str) -> Iterable[str]:
+    """Let the CSV reader handle CRLF and quoted fields after decoding the header BOM."""
     url = f"https://wago.tools/db2/{thing.table()}/csv?build={build}"
     headers = {
         "User-Agent": "Mozilla/5.0 (Linux; Android 9; G3) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/87.0.4280.101 Mobile Safari/537.36"
     }
-    return requests.get(url, headers=headers).content.decode("utf-8").splitlines()
+    data = requests.get(url, headers=headers).content
+    return StringIO(data.decode("utf-8-sig"), newline="")
 
 
 def add_latest_build(build: str) -> list[str]:
     """Register a build once, normalize Builds.txt and return strictly later headers."""
     registry = Path("Builds.txt")
-    original = registry.read_bytes()
-    build_lines = [line + "\n" for line in original.decode(RAW_CACHE_READ_ENCODING).splitlines()]
+    build_lines = read_records(registry)
 
     # Builds.txt is version-sorted and may contain legacy duplicate entries.
     # Skip every equal header without removing historical duplicates.
@@ -347,11 +304,8 @@ def add_latest_build(build: str) -> list[str]:
     if position == 0 or Version(build_lines[position - 1]) != target:
         build_lines.insert(position, build + "\n")
 
-    # A retry may still need to fix legacy line endings or a missing final LF.
-    # Compare bytes so a clean registry keeps its modification time.
-    canonical = "".join(build_lines).encode("utf-8")
-    if canonical != original:
-        registry.write_bytes(canonical)
+    # A retry can still repair the registry's line endings without adding a build.
+    write_text_if_changed(registry, "".join(build_lines))
     return later_builds
 
 
@@ -361,7 +315,12 @@ def get_thing_data(thing: type[Thing], build: str) -> list[str]:
     reader = csv.DictReader(get_thing_table(thing, build))
     for row in reader:
         try:
-            thing_list.append(thing.extract_table_info(row, build) + "\n")
+            record = thing.extract_table_info(row, build)
+            # Raw has no quoting convention. Splitting a name into extra rows
+            # could make the next line look like a build header or another ID.
+            if "\r" in record or "\n" in record:
+                raise ValueError(f"Multiline Raw record in {thing.table()} for {build}")
+            thing_list.append(record + "\n")
         except KeyError as error:
             print(f"{build} is CURSED! Check the Table for {thing} with KeyError as {error}\n\n")
             break
@@ -373,35 +332,21 @@ def get_thing_data(thing: type[Thing], build: str) -> list[str]:
 
 
 def sort_raw_file_recipes(flavor: str) -> None:
-    """Sort raw files for recipes."""
-    profession_dict: dict[str, list[str]] = build_profession_dict(flavor)
-    if flavor == "Forever":
-        recipe_path = Path("Raw - Forever", "Recipes.txt")
-        raw_path_dict: dict[str, Path] = {
-            profession: Path("Raw - Forever", "Professions", f"{profession}.txt")
-            for profession in profession_dict
-        }
-    else:
-        recipe_path = Path("Raw", "Recipes.txt")
-        raw_path_dict: dict[str, Path] = {
-            profession: Path("Raw", "Professions", f"{profession}.txt")
-            for profession in profession_dict
-        }
-    with open(recipe_path, encoding=RAW_CACHE_READ_ENCODING) as raw_file:
-        raw_lines = raw_file.readlines()
-        for profession in profession_dict:
-            print(profession)
-            recipe_list = list[str]()
-            for line in raw_lines:
-                if DELIMITER not in line:
-                    recipe_list.append(line)
-                    continue
-                spell, skill_line = line.split(DELIMITER)
-                if skill_line.strip() in profession_dict[profession]:
-                    recipe_list.append(spell + "\n")
-            recipe_list = remove_empty_builds(recipe_list)
-            with open(raw_path_dict[profession], "w", encoding="utf-8", newline="\n") as sorted_file:
-                sorted_file.writelines(line.rstrip("\n") + "\n" for line in recipe_list)
+    """Split recipes by skill line, keeping the source order and nonempty sections."""
+    folder = Path("Raw - Forever" if flavor == "Forever" else "Raw")
+    raw_lines = read_records(folder / "Recipes.txt")
+    for profession, skills in build_profession_dict(flavor).items():
+        print(profession)
+        recipe_list: list[str] = []
+        for line in raw_lines:
+            if DELIMITER not in line:
+                recipe_list.append(line)
+                continue
+            spell, skill_line = line.split(DELIMITER)
+            if skill_line.strip() in skills:
+                recipe_list.append(spell + "\n")
+        path = folder / "Professions" / f"{profession}.txt"
+        write_text_if_changed(path, "".join(remove_empty_builds(recipe_list)))
 
 
 def get_itemdb_difference(profession: str, flavor: str) -> list[str]:
@@ -439,7 +384,8 @@ def get_existing_ids(thing: type[Thing]) -> list[str]:
     existing_ids = list[str]()
     debug_path = Path(DEBUGGING_FOLDER, f"{thing.debugDB_prefix()}ID_DebugDB.json")
     with open(debug_path, encoding="utf-8-sig") as debugDB_file:
-        json_file = json.loads(debugDB_file.readlines()[0])
+        # Parser JSON may include a BOM and span more than one physical line.
+        json_file = json.load(debugDB_file)
         if thing != Quests:
             for key in json_file.keys():
                 existing_ids.append(f"{key}\n")
@@ -538,7 +484,7 @@ def create_missing_file(thing: type[Thing], flavor: str) -> None:
 
     if thing.db_path:
         db_ids = []
-        with open(thing.db_path, "r", encoding="utf-8") as db_file:
+        with open(thing.db_path, "r", encoding="utf-8-sig") as db_file:
             for line in db_file:
                 info = thing.extract_existing_info(line)
                 if info:
@@ -775,7 +721,10 @@ def _merge_raw_build(
         insert_at = next(
             (start for start, section in headers if section > target), len(lines)
         )
-    difference = sorted(new_rows, key=lambda row: float(row.split(DELIMITER)[0]))
+    # Keep the existing numeric order for new IDs. For multiple labels of
+    # the same ID, preserve CSV order instead of relying on set iteration.
+    additions = dict.fromkeys(row for row in rows if row in new_rows)
+    difference = sorted(additions, key=lambda row: float(row.partition(DELIMITER)[0]))
 
     # Only newer sections can still contain these exact rows, on either side
     # of the insertion point. Keep unrelated rows and the original section order.
@@ -801,27 +750,18 @@ def add_latest_data(build: str) -> None:
         else:
             raw_path = Path("Raw", f"{thing.__name__}.txt")
         thing_list = get_thing_data(thing, build)
-        with open(raw_path, "r", encoding=RAW_CACHE_READ_ENCODING) as raw_file:
-            old_lines = [line.rstrip("\n") + "\n" for line in raw_file]
-
-        updated, difference = _merge_raw_build(old_lines, build, thing_list)
+        updated, difference = _merge_raw_build(read_records(raw_path), build, thing_list)
         if not difference:
             print("Nothing New")
-        with open(raw_path, "w", encoding="utf-8", newline="\n") as raw_file:
-            raw_file.writelines(updated)
+        write_text_if_changed(raw_path, "".join(updated))
         if difference and thing == Items:
-            with text_output("FastItem.txt") as item_file:
-                for index, name_line in enumerate(difference):
-                    id: str = re.sub("[^\\d^.]", "", name_line.split(DELIMITER)[0].strip())
-                    try:
-                        name: str = name_line.split(DELIMITER)[1].strip()
-                    except KeyError:
-                        continue
-                    if id.isdigit():
-                        difference[index] = f"i({id}),\t-- {name}\n"
-                    else:
-                        difference[index] = difference[index]
-                item_file.writelines(difference)
+            # FastItem is a contributor checklist. A retry with no new items
+            # leaves the previous checklist in place.
+            items = []
+            for row in difference:
+                identifier, _, name = row.removesuffix("\n").partition(DELIMITER)
+                items.append(f"i({identifier}),\t-- {name}" if identifier.isdigit() else row)
+            write_report(Path("FastItem.txt"), items)
 
 
 def create_missing_files(flavor: str) -> None:

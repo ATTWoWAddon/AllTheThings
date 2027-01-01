@@ -1,3 +1,5 @@
+"""Describe Wago fields, Raw records and the report lookups for each collectible."""
+
 import re
 from abc import ABC, abstractmethod
 from pathlib import Path
@@ -39,6 +41,21 @@ FLAVOR_FOLDERS: dict[str, str] = {
 
 def remove_non_digits(string: str) -> str:
     return re.sub("\\D", "", string)
+
+
+def read_raw_column(path: Path, column: int) -> dict[str, list[str]]:
+    """Index Raw fields by ID in file order, skipping headers and absent columns.
+
+    An empty label is a cached value. Strip only the record terminator from
+    labels so names with spaces remain distinguishable across builds.
+    """
+    values: dict[str, list[str]] = {}
+    with path.open(encoding="utf-8-sig") as source:
+        for line in source:
+            fields = line.removesuffix("\n").split(DELIMITER)
+            if column < len(fields):
+                values.setdefault(fields[0].strip(), []).append(fields[column])
+    return values
 
 
 class Thing(ABC):
@@ -377,13 +394,15 @@ class Items(Thing):
 
     @staticmethod
     def extract_table_info(row: dict[str, str], build: str | None = None) -> str:
-        # Helps Toys and Transmog
+        # Toys and Transmog use this label too. Spaces in a quoted CSV field
+        # are part of the Raw row used to recognize a previously harvested item.
         if build == "11.2.5.62554":
-            return f"{row['ID']}{DELIMITER}{row['Field_11_2_5_62554_005_lang'].strip()}"
+            name = "Field_11_2_5_62554_005_lang"
         elif build == "1.60.1.69876":  # Cursed build
-            return f"{row['ID']}{DELIMITER}{row['Field_1_60_1_69876_004_lang'].strip()}"
+            name = "Field_1_60_1_69876_004_lang"
         else:
-            return f"{row['ID']}{DELIMITER}{row['Display_lang'].strip()}"
+            name = "Display_lang"
+        return f"{row['ID']}{DELIMITER}{row[name]}"
 
     @staticmethod
     def id_schema() -> list[str]:

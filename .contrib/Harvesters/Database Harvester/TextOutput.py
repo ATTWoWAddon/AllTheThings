@@ -1,4 +1,4 @@
-"""Explicit UTF-8 text output for generated repository reports."""
+"""Read Harvester records and write UTF-8 caches and generated reports."""
 
 from collections.abc import Iterator
 from contextlib import contextmanager
@@ -7,6 +7,21 @@ from pathlib import Path
 
 
 UTF8_BOM = b"\xef\xbb\xbf"
+
+
+def read_records(path: Path) -> list[str]:
+    """Read one LF-terminated string per record, including an unfinished last row.
+
+    Universal newlines accept old CRLF files. Only empty rows at EOF are
+    padding. Spaces, tabs, internal separators and Unicode text belong to rows.
+    """
+    with path.open(encoding="utf-8-sig") as source:
+        lines = source.readlines()
+    while lines and lines[-1] == "\n":
+        lines.pop()
+    if lines and not lines[-1].endswith("\n"):
+        lines[-1] += "\n"
+    return lines
 
 
 def normalize_newlines(text: str) -> str:
@@ -20,6 +35,21 @@ def normalize_text(text: str) -> str:
     if text and not text.endswith("\n"):
         text += "\n"
     return text
+
+
+def write_text_if_changed(path: Path, text: str) -> None:
+    """Repair legacy bytes once, then leave an identical file and its timestamp alone."""
+    data = normalize_text(text).encode("utf-8")
+    if not path.exists() or path.read_bytes() != data:
+        path.write_bytes(data)
+
+
+def write_report(path: Path, lines: list[str]) -> None:
+    """Trim line-end padding in display comments only, never in the source caches."""
+    rows = [line.rstrip(" \t\r\n") for line in lines]
+    while rows and not rows[-1]:
+        rows.pop()
+    write_text_if_changed(path, "\n".join(rows))
 
 
 def _detect_newline(data: bytes) -> str:
@@ -97,6 +127,6 @@ def text_output(
     if has_existing_format:
         output_text = normalize_newlines(output_text).replace("\n", newline)
         data = (UTF8_BOM if has_bom else b"") + output_text.encode("utf-8")
+        path.write_bytes(data)
     else:
-        data = normalize_text(output_text).encode("utf-8")
-    path.write_bytes(data)
+        write_text_if_changed(path, output_text)

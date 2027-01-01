@@ -98,6 +98,20 @@ class GeneratorTestCase(unittest.TestCase):
         silence.__enter__()
         self.addCleanup(silence.__exit__, None, None, None)
 
+    def assert_stable(self, run, expected):
+        """Compare independent byte literals and detect same-content rewrites on retry."""
+        run()
+        timestamps = {}
+        for path, data in expected.items():
+            self.assertEqual(path.read_bytes(), data, str(path))
+            # A fixed old time works even on file systems with coarse timestamps.
+            os.utime(path, (946684800, 946684800))
+            timestamps[path] = path.stat().st_mtime_ns
+        run()
+        for path, data in expected.items():
+            self.assertEqual(path.read_bytes(), data, str(path))
+            self.assertEqual(path.stat().st_mtime_ns, timestamps[path], str(path))
+
     def assert_canonical(self, path, expected=None):
         contents = path.read_bytes()
         self.assertFalse(contents.startswith(b"\xef\xbb\xbf"))
@@ -687,6 +701,167 @@ class CurrencyRetryTests(GeneratorTestCase):
             ["100\n", "200@@@New\n"],
             b"12.1.0.68301\n200@@@Renamed\n3.80.1.68318\n200@@@New\n2.5.5.68575\n100\n",
         )
+
+
+class HarvesterIOTests(GeneratorTestCase):
+    """Exercise the manual Harvester entry points inside an isolated working tree."""
+
+    def setUp(self):
+        """Keep relative Raw, Exclusion and report paths inside this test's directory."""
+        super().setUp()
+        # The real driver resolves Debugging and .db two directories above its cwd.
+        work = self.directory / ".contrib/Harvesters/Database Harvester"
+        work.mkdir(parents=True)
+        self.enterContext(working_directory(work))
+
+    def test_csv_to_raw_and_fast_item_preserves_fields(self):
+        """Read a quoted CSV with a BOM and keep label spacing in both flavors' caches."""
+        for build, folder, label in (
+            ("12.1.0.68412", "Raw", "Display_lang"),
+            ("1.60.1.69876", "Raw - Forever", "Field_1_60_1_69876_004_lang"),
+        ):
+            with self.subTest(folder=folder):
+                registry = Path("Builds.txt")
+                registry.write_bytes(b"")
+                raw = Path(folder, "Items.txt")
+                raw.parent.mkdir()
+                raw.write_bytes(b"\xef\xbb\xbf")
+                Path("FastItem.txt").write_bytes(b"previous checklist\r\n")
+                # Embedded CRLF in the unused column must not start a new CSV row.
+                source = (
+                    f'\ufeffID,{label},Other\r\n42,"  Étoile, 星\t ","a\r\nb"\r\n43,,c\r\n'
+                ).encode("utf-8")
+                with (
+                    patch.object(harvester, "things_version", return_value=[harvester.Items]),
+                    patch.object(harvester.requests, "get") as download,
+                ):
+                    download.return_value.content = source
+                    self.assert_stable(
+                        lambda: harvester.add_latest_data(build),
+                        {
+                            registry: f"{build}\n".encode("ascii"),
+                            raw: f"{build}\n42@@@  Étoile, 星\t \n43@@@\n".encode("utf-8"),
+                            Path("FastItem.txt"): "i(42),\t--   Étoile, 星\ni(43),\t--\n".encode("utf-8"),
+                        },
+                    )
+                    self.assertEqual(download.return_value.content, source)
+                entries = harvester.create_patch_dict_from_raw(
+                    harvester.Items, "Retail" if folder == "Raw" else "Forever"
+                )
+                self.assertEqual(entries[build], [
+                    {"id": "42", "name": "  Étoile, 星\t "},
+                    {"id": "43", "name": ""},
+                ])
+
+    def test_multiline_name_cannot_inject_a_raw_header(self):
+        """A quoted newline in a selected field cannot be encoded as a single Raw row."""
+        with patch.object(harvester.requests, "get") as download:
+            download.return_value.content = b'ID,Display_lang\r\n42,"name\r\n1.0.0.1"\r\n'
+            with self.assertRaisesRegex(ValueError, "Multiline Raw record"):
+                harvester.get_thing_data(harvester.Items, "12.1.0.68412")
+
+    def test_currency_retry_changes_only_the_encoding(self):
+        """Mixed build order, a bare ID and an empty name must survive conversion."""
+        registry = Path("Builds.txt")
+        registry.write_bytes(b"\xef\xbb\xbf3.80.1.68318\r\n12.1.0.68301\r\n\r\n")
+        raw = Path("Raw/Currencies.txt")
+        raw.parent.mkdir()
+        raw.write_bytes(
+            "\ufeff12.1.0.68301\r\n3570@@@  水晶  \r\n3.80.1.68318\n104@@@\r\n105".encode("utf-8")
+        )
+
+        def parse():
+            """Read the entries and their assigned builds through both report filters."""
+            return [
+                harvester.create_patch_dict_from_raw(harvester.Currencies, flavor)
+                for flavor in ("Retail", "WotLK")
+            ]
+
+        before = parse()
+        with (
+            patch.object(harvester, "things_version", return_value=[harvester.Currencies]),
+            patch.object(harvester, "get_thing_data", return_value=["104@@@\n", "105\n"]),
+        ):
+            self.assert_stable(
+                lambda: harvester.add_latest_data("3.80.1.68318"),
+                {
+                    registry: b"3.80.1.68318\n12.1.0.68301\n",
+                    raw: "12.1.0.68301\n3570@@@  水晶  \n3.80.1.68318\n104@@@\n105\n".encode("utf-8"),
+                },
+            )
+        self.assertEqual(parse(), before)
+        self.assertEqual(before[0]["12.1.0.68301"], [{"id": "3570", "name": "  水晶  "}])
+        self.assertEqual(before[1]["3.80.1.68318"], [
+            {"id": "104", "name": ""}, {"id": "105", "name": None},
+        ])
+        self.assertFalse(Path("FastItem.txt").exists())
+
+    def test_backfill_keeps_equal_id_variants_in_csv_order(self):
+        """Backfill exact rows once without moving earlier IDs or sorting existing blocks."""
+        registry = Path("Builds.txt")
+        registry.write_bytes(b"2.5.5.68575\r\n12.1.0.68301")
+        raw = Path("Raw/Currencies.txt")
+        raw.parent.mkdir()
+        raw.write_bytes(
+            b"12.1.0.68301\r\n202@@@New  \r\n202@@@New\r\n2.5.5.68575\r\n101@@@Old"
+        )
+        csv_bytes = b"ID,Name_lang\n101,Old\n202,Second\n202,New  \n202,Second"
+        with (
+            patch.object(harvester, "things_version", return_value=[harvester.Currencies]),
+            patch.object(harvester.requests, "get") as download,
+        ):
+            download.return_value.content = csv_bytes
+            self.assert_stable(
+                lambda: harvester.add_latest_data("3.80.1.68318"),
+                {
+                    registry: b"2.5.5.68575\n3.80.1.68318\n12.1.0.68301\n",
+                    raw: (
+                        b"3.80.1.68318\n202@@@Second\n202@@@New  \n"
+                        b"12.1.0.68301\n202@@@New\n2.5.5.68575\n101@@@Old\n"
+                    ),
+                },
+            )
+        patches = harvester.create_patch_dict_from_raw(harvester.Currencies, "WotLK")
+        self.assertEqual(patches["3.80.1.68318"], [
+            {"id": "202", "name": "Second"}, {"id": "202", "name": "New  "},
+        ])
+
+    def test_recipe_split_reads_skill_lists_without_editing_them(self):
+        """Use BOM-prefixed skill IDs and an unterminated last recipe in both trees."""
+        for flavor, suffix in (("Retail", ""), ("Forever", " - Forever")):
+            with self.subTest(flavor=flavor):
+                raw = Path("Raw" + suffix)
+                excluded = Path("Exclusion" + suffix)
+                professions = raw / "Professions"
+                professions.mkdir(parents=True)
+                excluded.mkdir()
+                inputs = {
+                    raw / "SkillLines.txt": b"\xef\xbb\xbf7@@@Alchemy\r\n8@@@Skip",
+                    excluded / "SkillLines.txt": b"\xef\xbb\xbf8@@@Keep  \r\n",
+                    excluded / "SkillLineOther.txt": b"\xef\xbb\xbf9@@@Special\t",
+                    raw / "Recipes.txt": b"\xef\xbb\xbf1.60.1.69876\r\n22@@@7\r\n11@@@7\n33@@@9",
+                }
+                for path, data in inputs.items():
+                    path.write_bytes(data)
+                expected = {
+                    professions / "Alchemy.txt": b"1.60.1.69876\n22\n11\n",
+                    professions / "Other.txt": b"1.60.1.69876\n33\n",
+                }
+                if flavor == "Retail":
+                    expected[professions / "Runeforging.txt"] = b""
+                self.assert_stable(lambda: harvester.sort_raw_file_recipes(flavor), inputs | expected)
+                self.assertFalse((professions / "Skip.txt").exists())
+
+    def test_empty_recipes_produce_empty_profession_files(self):
+        """An empty cache has neither an initial header nor a newline to copy."""
+        raw = Path("Raw/Recipes.txt")
+        target = raw.parent / "Professions/Alchemy.txt"
+        target.parent.mkdir(parents=True)
+        raw.write_bytes(b"")
+        with patch.object(harvester, "build_profession_dict", return_value={"Alchemy": ["7"]}):
+            self.assert_stable(
+                lambda: harvester.sort_raw_file_recipes("Retail"), {raw: b"", target: b""}
+            )
 
 
 class ExplorationAndConduitTests(GeneratorTestCase):
