@@ -604,6 +604,68 @@ class HarvesterTests(GeneratorTestCase):
             )
 
 
+class CurrencyRetryTests(GeneratorTestCase):
+    """Keep the mixed flavor order from Raw/Currencies.txt in a small offline fixture."""
+
+    def setUp(self):
+        """Run build registration and report parsing against a small local registry."""
+        super().setUp()
+        self.enterContext(working_directory(self.directory))
+        self.enterContext(
+            patch.object(harvester, "things_version", return_value=[harvester.Currencies])
+        )
+        Path("Builds.txt").write_bytes(
+            b"2.5.5.68575\n3.80.1.68318\n5.5.4.68317\n5.5.4.69155\n12.1.0.68301\n12.1.0.68412\n"
+        )
+        self.raw = Path("Raw/Currencies.txt")
+        self.raw.parent.mkdir()
+        # The first two sections are newer than the WotLK section that follows.
+        self.original = (
+            b"5.5.4.69155\n12.1.0.68301\n3570@@@Wave Multiplier\n2.5.5.68575\n"
+            b"3.80.1.68318\n104@@@\n3403@@@Titanic Ember\n3406@@@Titanic Fragment\n"
+            b"5.5.4.68317\n12.1.0.68412\n"
+        )
+        self.raw.write_bytes(self.original)
+
+    def harvest(self, build, rows, expected):
+        """Check the exact Raw bytes after both the first harvest and its retry."""
+        with patch.object(harvester, "get_thing_data", return_value=rows):
+            for _ in range(2):
+                harvester.add_latest_data(build)
+                self.assertEqual(self.raw.read_bytes(), expected)
+
+    def ids(self, flavor, build):
+        """Check the IDs visible to the downstream Missing report."""
+        blocks = harvester.create_patch_dict_from_raw(harvester.Currencies, flavor)
+        return [entry["id"] for entry in blocks[build]]
+
+    def test_retry_keeps_one_readable_wotlk_section(self):
+        """A duplicate header would reset the reader's list of WotLK currencies."""
+        build = "3.80.1.68318"
+        rows = ["104@@@\n", "3403@@@Titanic Ember\n", "3406@@@Titanic Fragment\n"]
+        self.harvest(build, rows, self.original)
+        self.assertEqual(self.ids("WotLK", build), ["104", "3403", "3406"])
+
+    def test_recovered_retail_row_stays_in_its_section(self):
+        """A missing Retail row belongs before the next physical header, even if older."""
+        row = "3570@@@Wave Multiplier\n"
+        self.raw.write_bytes(self.original.replace(row.encode(), b""))
+        self.harvest("12.1.0.68301", [row], self.original)
+        self.assertEqual(self.ids("Retail", "12.1.0.68301"), ["3570"])
+        self.assertEqual(self.ids("MoP", "5.5.4.68317"), [])
+
+    def test_backfill_uses_version_order_for_deduplication(self):
+        """Move a newer row back, retain an older bare ID and keep alternate names."""
+        self.raw.write_bytes(
+            b"12.1.0.68301\n200@@@New\n200@@@Renamed\n3.80.1.68318\n2.5.5.68575\n100\n"
+        )
+        self.harvest(
+            "3.80.1.68318",
+            ["100\n", "200@@@New\n"],
+            b"12.1.0.68301\n200@@@Renamed\n3.80.1.68318\n200@@@New\n2.5.5.68575\n100\n",
+        )
+
+
 class ExplorationAndConduitTests(GeneratorTestCase):
     def test_exploration_outputs_empty_table_and_unicode_fixtures(self):
         tables = {
