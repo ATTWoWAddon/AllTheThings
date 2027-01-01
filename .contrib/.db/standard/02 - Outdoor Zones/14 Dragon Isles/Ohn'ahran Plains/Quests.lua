@@ -2104,6 +2104,20 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						sourceQuests = { 74946 },	-- A Place of Refuge
 						provider = { "n", 200492 },	-- Scout Tomul
 						coord = { 73.3, 55.1, OHNAHRAN_PLAINS },
+						groups = {
+							objective(1, {	-- 0/1 Find the owner of the axe
+								provider = { "n", 200699 },	-- Ironhoof
+								coord = { 73.2, 56.4, OHNAHRAN_PLAINS },
+							}),
+							objective(2, {	-- 0/1 Find the owner of the necklace
+								provider = { "n", 200698 },	-- Tam Windtotem
+								coord = { 72.3, 57.2, OHNAHRAN_PLAINS },
+							}),
+							objective(3, {	-- 0/1 Find the owner of the headdress
+								provider = { "n", 200700 },	-- Koya Windtotem
+								coord = { 72.4, 55.5, OHNAHRAN_PLAINS },
+							}),
+						},
 					}),
 					q(72663, {	-- Pinewood Trail
 						sourceQuests = { 72594 },	-- Delivering Bad News
