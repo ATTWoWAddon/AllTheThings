@@ -2138,6 +2138,19 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						sourceQuests = { 72663 },	-- Pinewood Trail
 						provider = { "n", 200932 },	-- Baine Bloodhoof
 						coord = { 80.9, 57.6, OHNAHRAN_PLAINS },
+						groups = {
+							objective(1, {	-- 0/6 Windtotem Captives freed
+								provider = { "n", 200983 },	-- Windtotem Captive
+								coords = {
+									{ 83.2, 55.6, OHNAHRAN_PLAINS },
+									{ 83.8, 53.6, OHNAHRAN_PLAINS },
+									{ 84.6, 52.8, OHNAHRAN_PLAINS },
+									{ 84.8, 55.8, OHNAHRAN_PLAINS },
+									{ 86.0, 54.5, OHNAHRAN_PLAINS },
+									{ 86.4, 53.4, OHNAHRAN_PLAINS },
+								},
+							}),
+						},
 					}),
 					q(72601, {	-- Bovan's Last Hope
 						sourceQuests = {
