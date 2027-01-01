@@ -377,7 +377,6 @@ app:CreateWindow("Tradeskills", {
 					-- app.PrintDebug("Recipe",recipeIDs[i])
 					if spellRecipeInfo then
 						recipeID = spellRecipeInfo.recipeID;
-						local cachedRecipe = app.SearchForObject("recipeID",recipeID,"key")
 						currentCategoryID = spellRecipeInfo.categoryID;
 						if not categories[currentCategoryID] then
 							C_TradeSkillUI_GetCategoryInfo(currentCategoryID, categoryData);
@@ -401,7 +400,8 @@ app:CreateWindow("Tradeskills", {
 						-- recipe is learned, so cache that it's learned regardless of being craftable
 						if spellRecipeInfo and spellRecipeInfo.learned then
 							-- only disabled & enable-type recipes should be un-cached when considered learned
-							if spellRecipeInfo.disabled and cachedRecipe and cachedRecipe.isEnableTypeRecipe then
+							local cachedRecipe = spellRecipeInfo.disabled and app.SearchForObject("recipeID",recipeID,"key")
+							if cachedRecipe and cachedRecipe.isEnableTypeRecipe then
 								-- disabled learned enable-type recipes shouldn't be marked as known by the character (they require an 'unlock' typically to become usable)
 								if charSpells[recipeID] then
 									charSpells[recipeID] = nil;
@@ -424,6 +424,8 @@ app:CreateWindow("Tradeskills", {
 									-- app.PrintDebug("Unlearned Disabled Recipe", link);
 								end
 							else
+								-- only a recipe the character has recorded can be removed here, so only that one needs the search
+								local cachedRecipe = charSpells[recipeID] and app.SearchForObject("recipeID",recipeID,"key")
 								-- ignore removal of enable-type recipes when considered unlearned and not disabled
 								if cachedRecipe and cachedRecipe.isEnableTypeRecipe then
 									-- local link = app:Linkify(recipeID, app.Colors.ChatLink, "search:recipeID:"..recipeID);
