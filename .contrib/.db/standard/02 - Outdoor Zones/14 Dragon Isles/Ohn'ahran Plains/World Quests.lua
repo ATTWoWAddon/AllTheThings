@@ -71,8 +71,6 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 								{ "n", 193958 },	-- Nokhud Galebringer
 								{ "n", 193840 },	-- Nokhud Raider
 								{ "n", 193750 },	-- Primalist Stormsage
-								{ "n", 193381 },	-- Urveda the Stormbinder
-								{ "n", 193836 },	-- Windmancer Navati
 								{ "n", 192364 },	-- Windscale the Stormborn
 							},
 						}),
