@@ -1,5 +1,6 @@
 'use strict';
 
+// Exercise the same in-place CLI as the editor task, using only temporary copies.
 const assert = require('node:assert/strict');
 const { spawnSync } = require('node:child_process');
 const fs = require('node:fs');
@@ -14,12 +15,28 @@ after(() => fs.rmSync(temporary, { force: true, recursive: true }));
 
 const locales = 'en de es mx fr it ko pt ru cn tw'.split(' ');
 
+// Inspect the exit status even when the input is deliberately invalid.
+function runCli(file) {
+    const result = spawnSync(process.execPath, [cli, file], { encoding: 'utf8' });
+    assert.ifError(result.error);
+    return result;
+}
+
+// Keep the relative path so that WoW exports and their generated neighbors differ.
+function runFixture(relative, source) {
+    const file = path.join(temporary, relative);
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+    fs.writeFileSync(file, source);
+    const result = runCli(file);
+    return { ...result, bytes: fs.readFileSync(file) };
+}
+
+// Valid input must give byte-identical output when normalized a second time.
 function normalize(source, diagnostics) {
     const file = path.join(temporary, 'source.lua');
     fs.writeFileSync(file, source);
     const run = () => {
-        const result = spawnSync(process.execPath, [cli, file], { encoding: 'utf8' });
-        assert.ifError(result.error);
+        const result = runCli(file);
         assert.equal(result.status, 0, result.stderr);
         if (diagnostics) assert.match(result.stderr, diagnostics, result.stdout);
     };
@@ -69,15 +86,56 @@ function translated(rows) {
     return Object.fromEntries(rows.filter(row => row.value !== null).map(row => [row.key, row.value]));
 }
 
-test('orders flat multilingual fields, preserves existing comments and CRLF, and leaves English-only tables compact', () => {
+test('leaves the active CSV and all WoW import paths byte-identical', () => {
+    const exploration = '.contrib/.db/forever/.config/exploration/';
+    const paths = [
+        '.contrib/.raw/ItemDB/1.60.1 Forever - ItemDB.lua',
+        exploration + 'ExplorationAreaPositionDB.lua',
+        '.contrib/.db/standard/00 - DB/ExplorationDB/ExplorationDB - MID.lua',
+        '.contrib/.db/season of discovery/00 - DB/ExplorationDB/ExplorationDB - VANILLA.lua',
+        'UiMapAssignment.csv',
+    ];
+    for (const relative of paths) {
+        // Even a sortable locale table must be left alone in an imported file.
+        const source = Buffer.from(relative.endsWith('.csv') ? 'ID,AreaID\r\n46721,14\r\n'
+            : '\uFEFFtext = {\r\n    tw = "TW",\r\n    en = "EN",\r\n}\r\n');
+        const result = runFixture(relative, source);
+        assert.equal(result.status, 0, result.stderr);
+        assert.deepEqual(result.bytes, source, relative);
+    }
+    // The Python estimate next to the WoW export still follows the LF policy.
+    const estimate = runFixture(exploration + 'ExplorationPositions.lua', 'return {}\r\n');
+    assert.equal(estimate.status, 0, estimate.stderr);
+    assert.equal(estimate.bytes.toString(), 'return {}\n');
+});
+
+test('rejects invalid UTF-8 before writing any normalized bytes', () => {
+    const source = Buffer.from('return "Caf\xe9"\r\n', 'latin1');
+    const result = runFixture('invalid.lua', source);
+    assert.equal(result.status, 1);
+    assert.match(result.stderr, /UTF-8/i);
+    assert.deepEqual(result.bytes, source);
+});
+
+test('counts either paired newline as one break inside Lua 5.1 long strings', () => {
+    // Adjacent identical newlines still represent separate breaks.
+    assert.equal(normalize('return [=[A\n\rB\r\nC\rD\n\nE]=]\r\n'), 'return [=[A\nB\nC\nD\n\nE]=]\n');
+});
+
+test('writes Lua as UTF-8 without a BOM and adds the final LF only once', () => {
+    const source = '\uFEFF-- 說明\r\nlocal name = "Icecrown  "\rreturn name';
+    assert.equal(normalize(source), '-- 說明\nlocal name = "Icecrown  "\nreturn name\n');
+});
+
+test('orders multilingual fields with LF, preserving comments and compact English-only tables', () => {
     const source = [
         'local item = {', '    text = {', '        tw = "TW",', '        -- TODO: fr = "",',
         '        en = "English", -- keep this comment', '    },', '    lore = {', '        en = "Lore",', '    },', '}', '',
     ].join('\r\n');
     const output = normalize(source);
-    assert.doesNotMatch(output, /(?<!\r)\n/);
+    assert.doesNotMatch(output, /\r/);
     assert.ok(output.includes('en = "English", -- keep this comment'));
-    assert.ok(output.includes('    lore = {\r\n        en = "Lore",\r\n    },'));
+    assert.ok(output.includes('    lore = {\n        en = "Lore",\n    },'));
     const rows = visibleSlots(output.slice(0, output.indexOf('    lore =')));
     assert.deepEqual(rows.map(row => row.key), locales);
     assert.deepEqual(translated(rows), { en: 'English', tw: 'TW' });
