@@ -13,7 +13,7 @@ IN_ORDER_TO_GET_TO_THIS_BOSS_YOU_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要到达这个首领处，你必须使用内门钥匙，或让工程师用魔光炸药打开门。\n\n使用戈多克食人魔伪装来跳过该首领。（与他交谈）",
+		cn = "要到达这个首领处，你必须使用内门钥匙，或让工程师用爆盐炸弹打开门。\n\n使用戈多克食人魔伪装来跳过该首领。（与他交谈）",
 		-- TODO: tw = "",
 	},
 });

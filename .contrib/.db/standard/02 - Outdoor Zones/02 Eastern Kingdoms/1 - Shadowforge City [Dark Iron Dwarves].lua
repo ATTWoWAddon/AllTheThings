@@ -17,7 +17,7 @@ local THIS_IS_ONLY_AVAILABLE_IN_THE_DARK_IRON_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此内容仅在黑铁矮人新手区域可用，而非地下城。\n对任意黑铁矮人使用鼹鼠机即可购买。",
+		cn = "此内容仅在黑铁矮人新手区域可用，而非地下城。\n使用任意黑铁矮人角色，施放“钻探机”前往新手区域购买。",
 		-- TODO: tw = "",
 	},
 });

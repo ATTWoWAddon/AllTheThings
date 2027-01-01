@@ -53,7 +53,7 @@ local PURCHASE_A_MINOR_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "\n在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买小型黑牙挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤阿克里洛。\n\n",
+		cn = "\n在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买小型黑齿挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤阿基罗。\n\n",
 		-- TODO: tw = "",
 	},
 });
@@ -89,7 +89,7 @@ local PURCHASE_A_PRIME_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "\n在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买中级黑牙挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤刺眼者。\n\n",
+		cn = "\n在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买至尊黑齿挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤艾匹萨。\n\n",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local PURCHASE_A_MAJOR_BLACKFANG_CHALLENGE_TOTEM_FROM_ZTENGA_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "\n在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买大型黑牙挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤伦达尔。\n\n",
+		cn = "\n在 |cFFFFFFFF55.2, 74.8|r 处向行者泽滕加购买大型黑齿挑战图腾。在 |cFFFFFFFF54.2, 80.8|r 的竞技场使用图腾召唤伦达尔。\n\n",
 		-- TODO: tw = "",
 	},
 });
@@ -377,7 +377,7 @@ local USED_TO_SUMMON_AKRRILO_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "\n用于召唤阿克里洛。\n\n",
+		cn = "\n用于召唤阿基罗。\n\n",
 		-- TODO: tw = "",
 	},
 });
@@ -395,7 +395,7 @@ local USED_TO_SUMMON_EYEPIERCER_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "\n用于召唤刺眼者。\n\n",
+		cn = "\n用于召唤艾匹萨。\n\n",
 		-- TODO: tw = "",
 	},
 });

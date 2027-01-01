@@ -13,7 +13,7 @@ LORD_VALTHALAK_SUMMON_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可以使用召唤火盆或祈愿火盆召唤这名首领，这两个火盆可以召唤任意灵魂。\n召唤位置：战争大师沃恩的房间。",
+		cn = "可以使用召唤火盆或符咒火盆召唤这名首领，这两个火盆可以召唤任意灵魂。\n召唤位置：战争大师沃恩的房间。",
 		-- TODO: tw = "",
 	},
 });

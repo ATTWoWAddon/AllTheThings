@@ -13,7 +13,7 @@ THIS_ITEM_IS_ONLY_NATURALLY_ACCESSIBLE_TO_HORDE_6B844_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "由于掉落这件物品的怪物属于部落阵营，只有部落玩家能通过正常途径获得。",
+		cn = "由于掉落此物品的生物的阵营关系，通常只有部落玩家能直接获得。",
 		-- TODO: tw = "",
 	},
 });

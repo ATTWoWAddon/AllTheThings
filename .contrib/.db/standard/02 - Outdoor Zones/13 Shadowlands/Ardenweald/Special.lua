@@ -125,7 +125,7 @@ local TAKE_THE_DREAM_CATCHER_BEHIND_HIBERNAL_HOLLOW_AND_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "带上凛冬谷后方的|cff045ab3捕梦网|r，在|cFFFFFFFF62.5, 51.6|r处使用它，即可进入梦魇骒马所在的位面。",
+		cn = "带上|cff045ab3捕梦网|r前往凛冬谷后方，在|cFFFFFFFF62.5, 51.6|r处使用它，即可进入梦魇骒马所在的位面。",
 		-- TODO: tw = "",
 	},
 });

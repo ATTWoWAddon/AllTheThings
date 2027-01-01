@@ -139,7 +139,7 @@ local IVE_KILLED_THOUSANDS_OF_PLAYERS_IVE_COMMITTED_GENOCIDE_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "“我杀过成千上万的玩家，对整个种族施行过灭绝。可这却是我在《魔兽世界》里第一次为杀掉任何生命而感到悲伤。晚安，亲爱的女王。”\n -雷比斯阿巴德（Wowhead）",
+		cn = "“我杀过成千上万的玩家，对整个种族施行过灭绝。可这却是我在《魔兽世界》里第一次为杀掉任何生命而感到悲伤。晚安，亲爱的女王。”\n -rabiesarebad（Wowhead）",
 		-- TODO: tw = "",
 	},
 });

@@ -269,7 +269,7 @@ local STEP_HEAD_TO_THE_VERY_NORTHERNMOST_POINT_IN_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第14步：|r 前往沃顿最北端的尽头。你的地图上会出现三个路径点，你可能需要缩小地图到大陆地图才能看到——南边、中央和北边。\n\n从南边的路径点出发，飞往中央的路径点以重置疲劳，然后前往最后一个路径点，找到一个水下洞穴。同样，幽光鱼竿或其他提高游泳速度的效果可能是必需的。\n\n你可以游进洞穴再次重置疲劳，但小石子就在入口里面。向下潜到最底部，它就在一块岩石和一块看起来像小碎石的东西旁边，大约在|cFFFFFFFF55.8, -10.0|r处。\n\n石头上写着：\n“<石头上刻着什么东西。>\n\n最阴暗暴徒的嘲弄者，收起\n你的\n球棒，拔掉酒桶塞，什么？”\n",
+		cn = "|cFFFFFFFF第14步：|r 前往沃顿最北端的尽头。你的地图上会出现三个路径点，你可能需要缩小地图到大陆地图才能看到——南边、中央和北边。\n\n从南边的路径点出发，飞往中央的路径点以重置疲劳，然后前往最后一个路径点，找到一个水下洞穴。同样，幽光鱼竿或其他提高游泳速度的效果可能是必需的。\n\n你可以游进洞穴再次重置疲劳，但小石子就在入口里面。向下潜到最底部，它就在一块岩石和一块看起来像小碎石的东西旁边，大约在|cFFFFFFFF55.8, -10.0|r处。\n\n石头上写着：\n“<石头上刻着什么东西。>\n\n最阴暗暴徒的嘲弄者，收起\n你的\n球棒，拔掉酒桶塞，什么？”\n\n原文谜题：The stone reads:\n\"<Something is carved into the stone.>\n\nHeckler of the Murkiest Thugs, sheathe \nyour\nBat and remove the Keg Cork, Wot?\"\n",
 		-- TODO: tw = "",
 	},
 });

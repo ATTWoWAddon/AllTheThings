@@ -14,7 +14,7 @@ THE_MATRON_PROTECTORATE_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在黑石塔上层与奥比交谈以接取此任务。大多数坦克会跳过奥比附近的两群怪物，所以你应该提醒他们。",
+		cn = "在黑石塔上层与奥比交谈以接取此任务。大多数坦克会跳过奥比附近的两只怪物，所以你应该提醒他们。",
 		-- TODO: tw = "",
 	},
 });

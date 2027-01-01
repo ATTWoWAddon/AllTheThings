@@ -35,7 +35,7 @@ local THIS_BOSS_CAN_BE_SUMMONED_USING_THE_BRAZIER_A2DD3_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可以使用召唤火盆或祈请火盆召唤该首领，它们可以召唤任意灵魂。\n召唤位置：巴纳扎尔的房间。",
+		cn = "可以使用召唤火盆或符咒火盆召唤该首领，它们可以召唤任意灵魂。\n召唤位置：巴纳扎尔的房间。",
 		-- TODO: tw = "",
 	},
 });

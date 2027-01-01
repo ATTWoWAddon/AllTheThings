@@ -143,7 +143,7 @@ local DROPS_FROM_ANY_TYRHOLD_ESQUE_MOB_COORDINATES_LINK_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "任何提尔要塞附近的怪物都会掉落。\n坐标链接指向提尔要塞，那里几乎任何怪物都会掉落。",
+		cn = "提尔要塞里那类机械守卫都有几率掉落。\n坐标指向提尔要塞，那里大部分敌人都有几率掉落。",
 		-- TODO: tw = "",
 	},
 });

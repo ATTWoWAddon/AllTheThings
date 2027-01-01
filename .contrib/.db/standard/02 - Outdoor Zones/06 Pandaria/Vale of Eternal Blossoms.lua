@@ -67,7 +67,7 @@ local CAN_BE_FOUND_IN_GROUPS_OF_THREE_ACROSS_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可在整个区域内以三只一群的形式找到。不过，任何时候都只会刷新1-2群，而鎏金飞蛾只会作为主要宠物出现。请使用目标宏，并考虑使用战斗石来获得稀有品质的宠物。",
+		cn = "可在整个区域内以三只一群的形式找到。不过，任何时候都只会刷新1-2群，而鎏金飞蛾只会作为主要宠物出现。请使用目标宏，并考虑使用战斗石来获得精良品质的宠物。",
 		-- TODO: tw = "",
 	},
 });

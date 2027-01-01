@@ -593,7 +593,7 @@ local FIND_THE_GERSAHL_GREENS_AT_THE_EDGE_OF_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在奥丹姆主要河流边缘找到|cFFFFD700格萨赫尔·格林斯|r，然后完成该任务7次以获得坐骑。",
+		cn = "在奥丹姆主要河流边缘找到|cFFFFD700基萨尔野菜|r，然后完成该任务7次以获得坐骑。",
 		-- TODO: tw = "",
 	},
 });

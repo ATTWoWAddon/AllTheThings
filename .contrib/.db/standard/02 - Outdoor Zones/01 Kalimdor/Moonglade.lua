@@ -35,7 +35,7 @@ local REQUIRES_LEARN_THE_ARTISAN_RIDING_SKILL_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要学会大师级骑术（280%）",
+		cn = "需要学会专家级骑术（280%）",
 		-- TODO: tw = "",
 	},
 });

@@ -71,7 +71,7 @@ local GAIN_THE_BUFF_THE_SPIRIT_OF_SHARING_BY_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在餐桌上吃下每种感恩节食物各5组，即可获得'分享之魂'增益，然后继续吃各种食物。\n离开椅子时，有一定几率自动拾取该物品。",
+		cn = "在餐桌上把每种感恩节食物的增益都叠到 5 层，即可获得'分享之魂'增益，然后继续吃各种食物。\n离开椅子时，有一定几率自动拾取该物品。",
 		-- TODO: tw = "",
 	},
 });

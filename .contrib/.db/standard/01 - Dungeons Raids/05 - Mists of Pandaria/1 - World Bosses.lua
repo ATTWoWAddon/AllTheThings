@@ -17,7 +17,7 @@ local THIS_IS_AWARDED_AS_A_CONSOLATION_PRIZE_TO_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这是发放给未能赢得实际战利品的玩家的安慰奖。有极小几率包含合剂、药水、药剂、战斗石、小伙伴以及团队查找器级别的杂物掉落。",
+		cn = "这是发放给未能赢得实际战利品的玩家的安慰奖。有极小几率包含合剂、药水、药剂、战斗石、小伙伴以及随机团队难度的小怪掉落装备。",
 		-- TODO: tw = "",
 	},
 });
@@ -71,7 +71,7 @@ local THIS_IS_AWARDED_AS_A_CONSOLATION_PRIZE_TO_567DB_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这是发放给未能赢得实际战利品的玩家的安慰奖。有极小几率包含合剂、药水、药剂、战斗石、小伙伴以及团队查找器级别的杂物掉落。",
+		cn = "这是发放给未能赢得实际战利品的玩家的安慰奖。有极小几率包含合剂、药水、药剂、战斗石、小伙伴以及随机团队难度的小怪掉落装备。",
 		-- TODO: tw = "",
 	},
 });

@@ -19,7 +19,7 @@ local THIS_GUY_SPAWNS_OUTSIDE_OF_THE_INSTANCE_INSIDE_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这家伙刷新在副本外，位于一号挖掘场周围的大厅或洞穴尽头。从通往北大厅的洞穴进入后，使用“/tar Digmaster Shovelphlange”可以到达所有刷新点。",
+		cn = "这家伙刷新在副本外，位于一号挖掘场周围的大厅或洞穴尽头。站在通往北大厅的洞穴中，用 /tar 加上当前客户端显示的目标名，就能尝试选中任一刷新点上的目标。",
 		-- TODO: tw = "",
 	},
 });

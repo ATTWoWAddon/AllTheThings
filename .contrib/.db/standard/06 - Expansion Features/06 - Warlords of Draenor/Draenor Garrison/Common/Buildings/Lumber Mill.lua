@@ -17,7 +17,7 @@ local CHANCE_TO_SPAWN_WHEN_YOU_CUT_DOWN_TREES_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "当你在要塞中使用 3 级伐木场砍树时，有几率出现。出现 3 次后，他就会成为你的追随者。",
+		cn = "要塞里建好 3 级伐木场后，在德拉诺野外砍树时有几率触发。出现 3 次后，他就会成为你的追随者。",
 		-- TODO: tw = "",
 	},
 });

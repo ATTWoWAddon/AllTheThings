@@ -17,7 +17,7 @@ local USE_HEALING_SPELLS_BANDAGES_OR_ALGARI_HEALING_POTION_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "使用治疗法术、绷带或阿加治疗药水，在20天内治疗20名伤员。不必连续几天完成。",
+		cn = "在 20 个不同的日子里，每天使用治疗法术、绷带或阿加治疗药水治疗 1 名伤员。无需连续完成。",
 		-- TODO: tw = "",
 	},
 });

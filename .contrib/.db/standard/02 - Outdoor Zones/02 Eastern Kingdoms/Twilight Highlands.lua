@@ -125,7 +125,7 @@ local FOUND_OUTSIDE_GRIM_BATOL_PHASING_MIGHT_REQUIRE_QUESTING_DESCRIPTION = crea
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可在格瑞姆巴托外找到，受位面影响可能需要完成暮光高地的任务线。只以精良品质宠物刷新，如果想要稀有品质的宠物，必须使用战斗石升级。",
+		cn = "可在格瑞姆巴托外找到，受位面影响可能需要完成暮光高地的任务线。野外只刷新优秀品质的宠物，要升至精良品质需使用战斗石。",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local FOUND_IN_THE_ALLIANCE_VILLAGES_KIRTHAVEN_AND_THUNDERMAR_DESCRIPTION = crea
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可在联盟村庄基尔哈文和桑德玛尔找到。由于阵营归属，部落玩家不能与幼龙互动来开启宠物对战，任何尝试都只会攻击它们。如果你非常想用部落角色获得此宠物，它们可能会作为次要宠物出现在村庄附近。",
+		cn = "可在联盟村庄基尔哈文和桑德玛尔找到。由于阵营归属，部落玩家不能与蛮锤狮鹫幼崽互动来开启宠物对战，任何尝试都只会攻击它们。如果你非常想用部落角色获得此宠物，它们可能会作为次要宠物出现在村庄附近。",
 		-- TODO: tw = "",
 	},
 });

@@ -197,7 +197,7 @@ local LEARN_BOTH_OF_THESE_TOMES_AND_THEN_VISIT_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "学会这两本典籍，然后去找你的训练师领取该表格。",
+		cn = "学完这两本典籍后，去找法师训练师学习“召唤餐桌”。",
 		-- TODO: tw = "",
 	},
 });

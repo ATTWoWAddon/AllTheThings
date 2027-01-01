@@ -143,7 +143,7 @@ local PREVENT_A_SOUL_FROM_TOUCHING_THE_BOSS_FOR_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在转阶段期间，阻止任何灵魂触碰首领，持续 60 秒。",
+		cn = "转阶段时，至少留住一个灵魂，连续 60 秒不让它碰到首领。",
 		-- TODO: tw = "",
 	},
 });

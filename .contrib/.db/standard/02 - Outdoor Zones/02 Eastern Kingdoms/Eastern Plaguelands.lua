@@ -35,7 +35,7 @@ local OOZING_BAGS_WITH_THE_BIGGEST_CHANCE_OF_CONTAINING_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "包含战斗宠物恶心黏泥怪的黏糊袋子，从53-59级生物身上的掉落几率最高。可能需要克罗米时间线。",
+		cn = "53–59 级生物掉落的黏糊袋子，开出战斗宠物恶心黏泥怪的几率最高。可能需要克罗米时间线。",
 		-- TODO: tw = "",
 	},
 });

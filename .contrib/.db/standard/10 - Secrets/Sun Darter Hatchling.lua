@@ -359,7 +359,7 @@ local QTY_PURCHASE_ON_THE_AH_OR_FARM_WINTERFALL_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "数量：1\n\n在拍卖行购买，或在冬泉谷刷冬刃熊怪。",
+		cn = "数量：1\n\n在拍卖行购买，或在冬泉谷刷冬泉熊怪。",
 		-- TODO: tw = "",
 	},
 });

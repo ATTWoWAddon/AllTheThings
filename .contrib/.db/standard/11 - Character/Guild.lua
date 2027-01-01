@@ -17,7 +17,7 @@ local ACHIEVEMENT_NO_LONGER_OBTAINABLE_YOU_WILL_NEED_TO_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "该成就已无法获得。你需要找到一家已经拥有该成就的公会，才能购买死亡守望幼龙。",
+		cn = "该成就已无法获得。你需要找到一家已经拥有该成就的公会，才能购买死眼幼崽。",
 		-- TODO: tw = "",
 	},
 });

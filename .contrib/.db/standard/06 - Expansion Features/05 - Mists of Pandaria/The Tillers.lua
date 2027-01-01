@@ -251,7 +251,7 @@ local CONTAINS_A_NUMBER_OF_PANDARIAN_RARE_QUALITY_GEMS_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "包含若干潘达利亚稀有品质宝石。",
+		cn = "包含若干潘达利亚精良品质宝石。",
 		-- TODO: tw = "",
 	},
 });

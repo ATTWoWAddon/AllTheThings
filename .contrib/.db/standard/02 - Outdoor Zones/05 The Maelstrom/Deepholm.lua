@@ -143,7 +143,7 @@ local THIS_QUEST_MUST_BE_COMPLETED_BEFORE_UNLOCKING_THE_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "必须先完成此任务，才能解锁塞拉赞恩的每日任务（《束缚》）。战斗结束后，先知科尔莫将不会出现在大地神殿中。",
+		cn = "请在完成“大地的誓缚”解锁塞拉赞恩的日常任务之前完成本任务。战斗结束后，先知科尔莫将不会出现在大地神殿中。",
 		-- TODO: tw = "",
 	},
 });
@@ -215,7 +215,7 @@ local THIS_QUEST_MUST_BE_COMPLETED_BEFORE_UNLOCKING_THE_CA331_DESCRIPTION = crea
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "必须先完成此任务，才能解锁塞拉赞恩的每日任务（《束缚》）。战斗结束后，唤地者耶娃将不会出现在大地神殿中。",
+		cn = "请在完成“大地的誓缚”解锁塞拉赞恩的日常任务之前完成本任务。战斗结束后，唤地者耶娃将不会出现在大地神殿中。",
 		-- TODO: tw = "",
 	},
 });

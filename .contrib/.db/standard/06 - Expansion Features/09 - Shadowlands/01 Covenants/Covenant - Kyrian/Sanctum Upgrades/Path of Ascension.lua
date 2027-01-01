@@ -197,7 +197,7 @@ local CONTAINS_AROUND_OF_EACH_RARE_QUALITY_CRAFTING_MATERIAL_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "包含每种稀有品质的制作材料约15-20个，用于晋升之路制作。",
+		cn = "包含每种精良品质的制作材料约15-20个，用于晋升之路制作。",
 		-- TODO: tw = "",
 	},
 });

@@ -85,7 +85,7 @@ local THE_CAPTAINS_CHEST_IS_FOUND_IN_THE_CAPTAINS_62425_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "船长的宝箱位于失落索具湾停泊的两艘船之一的船长室中，是南海油灯的两种来源之一。它只能用船长的钥匙打开，这是一种罕见物品，装在海盗储物箱中，而海盗储物箱常见于失落索具湾围栏内的南海海盗和南海亡命徒身上。",
+		cn = "船长的箱子位于落帆海湾停泊的两艘船之一的船长室中，是南海之灯的两种来源之一。它只能用船长钥匙打开，这是一件优秀品质的物品，装在海盗的手提箱中，而海盗的手提箱常见于落帆海湾周围的南海怪物身上。",
 		-- TODO: tw = "",
 	},
 });
@@ -121,7 +121,7 @@ local THE_PIRATES_FOOTLOCKER_IS_ONE_OF_TWO_SOURCES_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "海盗储物箱是南海油灯的两种来源之一，常见于失落索具湾围栏内的南海海盗和南海亡命徒身上。",
+		cn = "海盗的手提箱是南海之灯的两种来源之一，常见于落帆海湾围栏内的南海海盗和南海亡命徒身上。",
 		-- TODO: tw = "",
 	},
 });

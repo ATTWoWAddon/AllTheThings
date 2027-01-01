@@ -35,7 +35,7 @@ local YOU_MUST_HAVE_THE_PRISMATIC_SNAPDRAGON_MOUNT_BEFORE_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你必须拥有棱彩龙蜥坐骑，此物品才会掉落。\n\n可从娜迦身上拾取。",
+		cn = "你必须拥有棱彩毒鳍龙坐骑，此物品才会掉落。\n\n可从娜迦身上拾取。",
 		-- TODO: tw = "",
 	},
 });

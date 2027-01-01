@@ -107,7 +107,7 @@ local SIKTHIS_MAIDEN_OF_SLAUGHTER_KHARAZOS_THE_TRIUMPHANT_AND_DESCRIPTION = crea
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "希克西斯、屠杀少女、凯旋的卡哈佐斯和加尔佐玛共享同一刷新点，并都会掉落该玩具。",
+		cn = "屠杀少女希克西斯、凯旋的卡哈佐斯和加尔佐玛共享同一刷新点，并都会掉落该玩具。",
 		-- TODO: tw = "",
 	},
 });
@@ -197,7 +197,7 @@ local SIKTHISS_MAIDEN_OF_SLAUGHTER_KHARAZOS_THE_TRIUMPHANT_AND_DESCRIPTION = cre
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "希克西斯、屠杀少女、凯旋的卡哈佐斯和加尔佐玛共享同一刷新点，并都会掉落该玩具。",
+		cn = "屠杀少女希克西斯、凯旋的卡哈佐斯和加尔佐玛共享同一刷新点，并都会掉落该玩具。",
 		-- TODO: tw = "",
 	},
 });

@@ -53,7 +53,7 @@ local THE_WEEKLY_LOCKOUT_PERTAINS_ONLY_TO_EPIC_GEAR_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "每周锁定仅针对史诗品质的装备战利品，稀有品质的装备战利品不受此限制，可以随意刷取。",
+		cn = "每周锁定仅针对史诗品质的装备战利品，精良品质的装备战利品不受此限制，可以随意刷取。",
 		-- TODO: tw = "",
 	},
 });

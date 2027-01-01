@@ -197,7 +197,7 @@ local IN_ORDER_TO_COLLECT_THIS_YOULL_NEED_TO_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "要收藏此物品，你需要将其绑定到自己身上，例如对布甲角色附魔或使用护甲片，然后重新登录。",
+		cn = "要收藏此物品，可以用能穿布甲的角色给这件装备附魔或使用护甲片，使其绑定，然后重新登录。",
 		-- TODO: tw = "",
 	},
 });

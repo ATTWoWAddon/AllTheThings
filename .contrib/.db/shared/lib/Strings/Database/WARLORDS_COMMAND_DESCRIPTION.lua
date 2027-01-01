@@ -14,7 +14,7 @@ WARLORDS_COMMAND_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "与督军戈尔罗什交谈，并完整读完他的全部对话，他才会把开启该任务所需的物品交给你。",
+		cn = "与军官高图斯交谈，读完全部对话后即可获得开启任务的物品。",
 		-- TODO: tw = "",
 	},
 });

@@ -17,7 +17,7 @@ local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_9EEA9_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "当你完成艾尔文森林的任务‘|cFF4A54E8A紧急消息|r’（26393）后，此任务会被标记为已完成。",
+		cn = "当你完成艾尔文森林的任务‘|cFF4A54E8快捷的消息|r’（26393）后，此任务会被标记为已完成。",
 		-- TODO: tw = "",
 	},
 });

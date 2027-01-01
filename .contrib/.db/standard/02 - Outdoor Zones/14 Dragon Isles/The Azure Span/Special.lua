@@ -71,7 +71,7 @@ local GIVE_3X_HORNSWOG_HUNK_AND_A_HONEY_SNACK_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "给原始熊崽3块角龙肉块和一份蜂蜜点心，同时佩戴来自萨兰德拉 [192522] 的头衔“荣誉树妖”，即可获得此宠物。",
+		cn = "给原始熊崽 3 块龙蛙肉块和一份蜂蜜点心，同时佩戴来自萨兰德拉 [192522] 的头衔“荣誉树妖”，即可获得此宠物。",
 		-- TODO: tw = "",
 	},
 });

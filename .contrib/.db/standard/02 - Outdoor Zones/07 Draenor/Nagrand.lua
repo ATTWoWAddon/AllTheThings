@@ -287,7 +287,7 @@ local USE_THE_PLUNGER_NEXT_TO_THE_CAVE_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "使用洞穴旁边的皮搋子。",
+		cn = "使用洞穴旁的地精炸弹起爆器。",
 		-- TODO: tw = "",
 	},
 });

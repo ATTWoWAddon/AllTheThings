@@ -71,7 +71,7 @@ local WITH_THIS_IN_YOUR_INVENTORY_AND_WHILE_IN_2DA3D_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "将此物品放在背包中，在战斗状态下施放正义圣印，然后在目标逃跑时施放审判。在敌人逃跑前审判将无效。",
+		cn = "将此物品放在背包中，在战斗状态下施放公正圣印，然后在目标逃跑时施放审判。在敌人逃跑前审判将无效。",
 		-- TODO: tw = "",
 	},
 });

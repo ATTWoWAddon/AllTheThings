@@ -143,7 +143,7 @@ local THIS_ITEM_IS_STILL_AVAILABLE_IN_THE_GHOSTLANDS_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此物品仍可在幽魂之地向血精灵法师获得，最初仅联盟玩家可在暴风城获得。",
+		cn = "血精灵法师仍可在幽魂之地获得此物品，最初仅联盟玩家可在暴风城获得。",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local THIS_ITEM_IS_STILL_AVAILABLE_IN_EVERSONG_WOODS_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此物品仍可在永歌森林向部落法师获得。",
+		cn = "部落法师仍可在永歌森林获得此物品。",
 		-- TODO: tw = "",
 	},
 });
@@ -179,7 +179,7 @@ local THIS_QUEST_GETS_MARKED_AS_COMPLETED_WHEN_YOU_FFFC4_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "完成艾尔文森林中的“重返阿古斯”（26396）任务后，此任务会被标记为已完成。",
+		cn = "完成艾尔文森林中的“返回阿古斯身边”（26396）任务后，此任务会被标记为已完成。",
 		-- TODO: tw = "",
 	},
 });

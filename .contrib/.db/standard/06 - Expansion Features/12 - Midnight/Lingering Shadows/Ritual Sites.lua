@@ -125,7 +125,7 @@ local SEARCH_THROUGH_THE_KELP_FOR_A_CHANCE_TO_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "搜寻海带丛，有机会吸引虚空触碰的金鱼草。",
+		cn = "搜寻冲刷上岸的海藻，有机会引来虚触毒鳍龙。",
 		-- TODO: tw = "",
 	},
 });

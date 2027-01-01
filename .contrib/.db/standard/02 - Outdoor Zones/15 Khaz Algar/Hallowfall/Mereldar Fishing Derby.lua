@@ -89,7 +89,7 @@ local DILLY_DALLY_DACE_DORNISH_PIKE_AZJ_KAHET_SLUM_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "慢吞吞鲦鱼、多恩狗鱼、艾基-卡赫特贫民窟鲨",
+		cn = "慢吞吞鲦鱼、多恩梭鱼、艾基-卡赫特贫民窟鲨",
 		-- TODO: tw = "",
 	},
 });

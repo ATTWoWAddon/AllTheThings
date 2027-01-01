@@ -53,7 +53,7 @@ local FOUND_IN_FELSOUL_HOLD_MAY_BE_ELUSIVE_SHARES_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可在邪魂堡垒找到。可能较难遇见，与棘爪幼龙共享刷新。",
+		cn = "可在邪魂堡垒找到。可能较难遇见，与棘爪巢蛛共享刷新点。",
 		-- TODO: tw = "",
 	},
 });

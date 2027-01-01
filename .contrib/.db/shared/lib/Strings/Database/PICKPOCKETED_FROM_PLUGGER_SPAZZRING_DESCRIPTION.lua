@@ -13,7 +13,7 @@ PICKPOCKETED_FROM_PLUGGER_SPAZZRING_DESCRIPTION = createLocalizationString({
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "从普拉格·斯派兹林身上偷窃获得。",
+		cn = "从普拉格身上偷窃获得。",
 		-- TODO: tw = "",
 	},
 });

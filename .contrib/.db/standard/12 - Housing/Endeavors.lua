@@ -107,7 +107,7 @@ local THIS_SOUVENIR_REQUIRES_USAGE_OF_A_WATER_BASED_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这个纪念品需要你对“可疑的干燥土壤”使用水系范围法术，例如德鲁伊的繁花盛放、萨满祭司的涌动图腾或法师的暴风雪。",
+		cn = "这个纪念品需要你对“可疑的干燥土壤”使用水系范围法术，例如德鲁伊的百花齐放、萨满祭司的涌动图腾或法师的暴风雪。",
 		-- TODO: tw = "",
 	},
 });

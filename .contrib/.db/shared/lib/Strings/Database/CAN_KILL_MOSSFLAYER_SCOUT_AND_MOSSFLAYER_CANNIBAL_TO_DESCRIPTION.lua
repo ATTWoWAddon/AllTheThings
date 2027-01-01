@@ -13,7 +13,7 @@ CAN_KILL_MOSSFLAYER_SCOUT_AND_MOSSFLAYER_CANNIBAL_TO_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "击杀烂苔斥候和烂苔食人族可以获得暗影猎手装备。",
+		cn = "可以击杀烂苔斥候和烂苔食人族，让烂苔暗影猎手刷新。",
 		-- TODO: tw = "",
 	},
 });

@@ -161,7 +161,7 @@ local KISS_HER_DURING_THE_WHERE_THERE_IS_A_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在“哪里有鞭子……”世界任务期间使用 /kiss her。",
+		cn = "在“哪里有鞭子……”世界任务期间，选中她后输入 /kiss。",
 		-- TODO: tw = "",
 	},
 });

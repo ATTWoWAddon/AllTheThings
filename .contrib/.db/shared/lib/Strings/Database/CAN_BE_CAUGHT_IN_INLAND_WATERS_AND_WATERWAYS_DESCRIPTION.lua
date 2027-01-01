@@ -13,7 +13,7 @@ CAN_BE_CAUGHT_IN_INLAND_WATERS_AND_WATERWAYS_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "可在夜间（服务器时间 18:00/下午6点至 12:00/午夜12点）于内陆水域和河道中钓到。",
+		cn = "可在服务器时间 18:00（下午 6 点）至次日 12:00（中午 12 点）于内陆水域和河道中钓到。",
 		-- TODO: tw = "",
 	},
 });

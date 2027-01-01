@@ -13,7 +13,7 @@ DROPS_COMMONLY_FROM_ALL_WINTERFALL_FURBOLGS_AND_CAN_DESCRIPTION = createLocaliza
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "常见掉落于所有冬刃熊怪，可交给名为萨尔法的非玩家角色以换取木喉要塞声望。每次上交需要5个冬刃精神珠。萨尔法位于该区域最西端、木喉要塞入口附近。",
+		cn = "常见掉落于所有冬泉熊怪，可交给名为萨尔法的非玩家角色以换取木喉要塞声望。每次上交需要5个冬泉灵魂珠串。萨尔法位于该区域最西端、木喉要塞入口附近。",
 		-- TODO: tw = "",
 	},
 });

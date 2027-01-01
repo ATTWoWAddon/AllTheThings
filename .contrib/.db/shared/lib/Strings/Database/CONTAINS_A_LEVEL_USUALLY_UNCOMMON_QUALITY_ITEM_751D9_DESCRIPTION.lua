@@ -13,7 +13,7 @@ CONTAINS_A_LEVEL_USUALLY_UNCOMMON_QUALITY_ITEM_751D9_DESCRIPTION = createLocaliz
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "内含一件 25-40 级（通常为精良品质）的物品。",
+		cn = "内含一件 25-40 级（通常为优秀品质）的物品。",
 		-- TODO: tw = "",
 	},
 });

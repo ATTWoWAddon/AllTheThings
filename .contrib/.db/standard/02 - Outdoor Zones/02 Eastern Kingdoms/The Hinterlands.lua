@@ -17,7 +17,7 @@ local YOU_CAN_GRIND_TO_BY_JUST_KILLING_TROLLS_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只需击杀巨魔就能把声望刷到11999/12000，之后每上交5条巨魔项链可获得2点声望，借此刷到崇拜。ATT的Discord上，@黑熊 提议经典旧世的目标应为崇拜。要怪就怪他吧！:)",
+		cn = "只需击杀巨魔就能把声望刷到11999/12000，之后每上交5条巨魔项链可获得2点声望，借此刷到崇拜。ATT的Discord上，@Blackbear 提议经典旧世的目标应为崇拜。要怪就怪他吧！:)",
 		-- TODO: tw = "",
 	},
 });

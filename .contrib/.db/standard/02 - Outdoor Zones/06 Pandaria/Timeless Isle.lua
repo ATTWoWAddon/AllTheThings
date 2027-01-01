@@ -755,7 +755,7 @@ local EARN_BLOODY_COINS_BY_TRANSFORMING_INTO_AN_EMISSARY_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "变身为斡耳朵斯使者并击杀敌方玩家，即可获得血腥硬币。",
+		cn = "化身为斡耳朵斯使者，对敌方玩家造成最后一击以获得染血铸币。",
 		-- TODO: tw = "",
 	},
 });

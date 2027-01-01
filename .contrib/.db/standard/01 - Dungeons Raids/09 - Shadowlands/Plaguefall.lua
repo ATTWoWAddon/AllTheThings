@@ -17,7 +17,7 @@ local REQUIRES_SOLO_KILL_OF_ALL_BOSSES_IN_EITHER_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要在英雄或史诗难度的瘟疫之渊中单人击杀所有首领。",
+		cn = "需要在英雄或史诗难度的凋魂之殇中单人击杀所有首领。",
 		-- TODO: tw = "",
 	},
 });

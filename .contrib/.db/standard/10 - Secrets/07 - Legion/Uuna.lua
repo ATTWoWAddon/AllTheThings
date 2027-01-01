@@ -161,7 +161,7 @@ local TAKE_UUNA_TO_BLOOD_WATCH_ON_BLOODMYST_ISLE_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "带乌娜前往血谜岛的血望岗哨。",
+		cn = "带乌娜前往秘血岛的血望岗哨。",
 		-- TODO: tw = "",
 	},
 });

@@ -17,7 +17,7 @@ local TBC_NAXX_IS_THE_RAID_THAT_OPENED_IN_DESCRIPTION = createLocalizationString
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "[燃烧的远征]\n纳克萨玛斯是在探索赛季第7阶段开放的团队副本。\n战利品和任务信息仍不明确。将在Wowhead指南更新后补充。",
+		cn = "[TBC]\n纳克萨玛斯是在探索赛季第7阶段开放的团队副本。\n战利品和任务信息仍不明确。将在Wowhead指南更新后补充。",
 		-- TODO: tw = "",
 	},
 });

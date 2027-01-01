@@ -37,7 +37,7 @@ local DO_NOT_ATTACK_THE_AZURE_SERPENT_UNTIL_GU_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在古·云击使碧蓝巨蛇免疫所有伤害之前，不要攻击碧蓝巨蛇，否则古·云击可能会在接下来的十分钟内一直保持免疫！",
+		cn = "等古·穿云免疫所有伤害后再攻击碧空翔龙，否则古·穿云可能会在接下来的十分钟内一直保持免疫！",
 		-- TODO: tw = "",
 	},
 });

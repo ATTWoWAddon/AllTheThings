@@ -107,7 +107,7 @@ local LETTER_THE_START_OF_THIS_PUZZLE_IS_THE_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第1封信：|r 这个谜题的起点是|cFFFFD700格雷厄姆女士的来信|r，它散发着蓝色光环，位于|cFFFFD700格里伏塔|r身后，可以与之交互。点击它。信上写着……\r\r|cFFFFFFFF成功点燃黄蜂的关键因素，是一场扎实可靠的广告宣传。|r\n",
+		cn = "|cFFFFFFFF第1封信：|r 这个谜题的起点是|cFFFFD700格雷厄姆女士的来信|r，它散发着蓝色光环，位于|cFFFFD700格里伏塔|r身后，可以与之交互。点击它。信上写着……\r\r|cFFFFFFFF成功点燃黄蜂的关键因素，是一场扎实可靠的广告宣传。|r\n\n\n原文谜题：|cFFFFFFFFThe key Factor in successul Wasp Ignition is a solid Ad campaign.|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -125,7 +125,7 @@ local LETTER_GO_TO_IN_HIGHMOUNTAIN_THE_LETTER_FROM_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第2封信：|r 前往|cFFFFFFFF57.4, 27.9|r，就在|cFFFFD700至高岭|r。|cFFFFD700格雷厄姆女士的来信|r位于其中一顶帐篷里，放在南瓜旁边的箱子上。点击它。信上写着……\n\n|cFFFFFFFF在盖伊为自然开出的所有疗方中，最能带来解脱的是死亡。|r\n",
+		cn = "|cFFFFFFFF第2封信：|r 前往|cFFFFFFFF57.4, 27.9|r，就在|cFFFFD700至高岭|r。|cFFFFD700格雷厄姆女士的来信|r位于其中一顶帐篷里，放在南瓜旁边的箱子上。点击它。信上写着……\n\n|cFFFFFFFF在盖伊为自然开出的所有疗方中，最能带来解脱的是死亡。|r\n\n\n原文谜题：|cFFFFFFFFOf all of Gai's cures for Nature, the most liberating is Death.|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -143,7 +143,7 @@ local LETTER_GO_TO_KARAZHAN_OLD_IN_DEADWIND_PASS_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第3封信：|r 前往|cFFFFD700卡拉赞（旧）|r，它位于|cFFFFD700逆风小径|r。第三封信位于|cFFFFD700麦迪文的房间|r，也就是象棋事件之后、通往玛克扎尔王子的楼梯处。信件放在麦迪文用来撰写卷轴和施展法术的椅子上，字面意义上就是守护者的座位。点击它。信上写着……\n\n|cFFFFFFFF我目瞪口呆地坐着，看着那只最狡猾的老鼠在不到一小时内第三次伸手去够奶酪。|r\n",
+		cn = "|cFFFFFFFF第3封信：|r 前往|cFFFFD700卡拉赞（旧）|r，它位于|cFFFFD700逆风小径|r。第三封信位于|cFFFFD700麦迪文的房间|r，也就是象棋事件之后、通往玛克扎尔王子的楼梯处。信件放在麦迪文用来撰写卷轴和施展法术的椅子上，字面意义上就是守护者的座位。点击它。信上写着……\n\n|cFFFFFFFF我目瞪口呆地坐着，看着那只最狡猾的老鼠在不到一小时内第三次伸手去够奶酪。|r\n\n\n原文谜题：|cFFFFFFFFI sat Dumbfounded, watching As the most Subtle Rat reached for the cheese a third time in under an hour.|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -161,7 +161,7 @@ local LETTER_GO_TO_RAZORFEN_DOWNS_IN_THOUSAND_NEEDLES_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第4封信：|r 前往|cFFFFD700剃刀高地|r，它位于|cFFFFD700千针石林|r。下一封|cFFFFD700格雷厄姆女士的来信|r位于倒数第二个首领|cFFFFD700亡语者布莱克松|r身后的干草箱上。它会在桌子上刷新。点击它。便笺上写着……\r\r|cFFFFFFFF辛女士将陪你走过冥界最漫长的街道。|r\n",
+		cn = "|cFFFFFFFF第4封信：|r 前往|cFFFFD700剃刀高地|r，它位于|cFFFFD700千针石林|r。下一封|cFFFFD700格雷厄姆女士的来信|r位于倒数第二个首领|cFFFFD700亡语者布莱克松|r身后的干草箱上。它会在桌子上刷新。点击它。便笺上写着……\r\r|cFFFFFFFF辛女士将陪你走过冥界最漫长的街道。|r\n\n\n原文谜题：|cFFFFFFFFMs. Sin will accompany you down The longest Streets Of the underworld.|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -179,7 +179,7 @@ local LETTER_GO_TO_IN_MOUNT_HYJAL_THE_NEXT_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第5封信：|r 前往|cFFFFFFFF44.3, 47.3|r，就在|cFFFFD700海加尔山|r。下一封|cFFFFD700格雷厄姆女士的来信|r位于作为她神殿的那棵树最高层的桌子上。点击它。便笺上写着……\r\r|cFFFFFFFF精英冠军们将凭借最强大的足球俱乐部统治世界。|r\n",
+		cn = "|cFFFFFFFF第5封信：|r 前往|cFFFFFFFF44.3, 47.3|r，就在|cFFFFD700海加尔山|r。下一封|cFFFFD700格雷厄姆女士的来信|r位于作为她神殿的那棵树最高层的桌子上。点击它。便笺上写着……\r\r|cFFFFFFFF精英冠军们将凭借最强大的足球俱乐部统治世界。|r\n\n\n原文谜题：|cFFFFFFFFThe Elite champions will rule the World with the mightiest F.C.|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -197,7 +197,7 @@ local LETTER_GO_TO_IN_ICECROWN_THE_NEXT_LETTER_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第6封信：|r 前往|cFFFFFFFF70.8, 73.3|r，就在|cFFFFD700冰冠冰川|r。下一封|cFFFFD700格雷厄姆女士的来信|r位于水坝上一根尖刺的顶端。点击它。便笺上写着……\r\r|cFFFFFFFF主题：掌握正弦波的法典。|r\n",
+		cn = "|cFFFFFFFF第6封信：|r 前往|cFFFFFFFF70.8, 73.3|r，就在|cFFFFD700冰冠冰川|r。下一封|cFFFFD700格雷厄姆女士的来信|r位于水坝上一根尖刺的顶端。点击它。便笺上写着……\r\r|cFFFFFFFF主题：掌握正弦波的法典。|r\n\n\n原文谜题：|cFFFFFFFFRe: Codex of mastering Sine waves.|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -215,7 +215,7 @@ local LETTER_GO_TO_IN_TOWNLONG_STEPPES_THE_FINAL_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第7封信：|r 前往|cFFFFFFFF37.7, 63.0|r，就在|cFFFFD700螳螂高原|r。最后一封|cFFFFD700格雷厄姆女士的来信|r位于神殿后部的一口钟附近。点击它。便笺上写着……\r\r|cFFFFFFFF老鼠长了唇裂时，看起来多么悲伤。\n\n祝你成功，\n~安娜|r\n",
+		cn = "|cFFFFFFFF第7封信：|r 前往|cFFFFFFFF37.7, 63.0|r，就在|cFFFFD700螳螂高原|r。最后一封|cFFFFD700格雷厄姆女士的来信|r位于神殿后部的一口钟附近。点击它。便笺上写着……\r\r|cFFFFFFFF老鼠长了唇裂时，看起来多么悲伤。\n\n祝你成功，\n~安娜|r\n\n\n原文谜题：|cFFFFFFFFMice look so sad when they have a Cleft lip.\n\nHoping you succeed,\n~Ana|r\n",
 		-- TODO: tw = "",
 	},
 });
@@ -827,7 +827,7 @@ local STEP_HIVEMIND_REQUIRES_A_FIVE_MAN_GROUP_FOUR_5F0F2_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第3步：|r 蜂巢意识需要五人小队。四名成员必须各自收集一副不同的单片眼镜，小队才能继续这个秘密。你们必须在同一个队伍中，并开启相同的战争模式。持有不同单片眼镜的四名小队成员必须分别前往苏拉玛的四只不同枯法者处，而另一人则留在达拉然。",
+		cn = "|cFFFFFFFF第3步：|r 蜂巢意识需要五人小队。四名成员必须各自收集一副不同的单片眼镜，小队才能继续这个秘密。你们必须在同一个队伍中，所有队员的战争模式设置必须相同（全开或全关）。持有不同单片眼镜的四名小队成员必须分别前往苏拉玛的四只不同枯法者处，而另一人则留在达拉然。",
 		-- TODO: tw = "",
 	},
 });
@@ -935,7 +935,7 @@ local THE_DAMAGE_THE_PERSON_TOOK_FROM_TAKING_THE_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "那个人拾取猫咪玩具时受到的伤害就是密码。每只猫按以下顺序各代表一个数量级：蓬松松饼太太 > 影子 > 喵喵 > 灰烬 > 贝拉，并且每只宠物都计为一。",
+		cn = "那个人拾取猫咪玩具时受到的伤害就是密码。每只猫按以下顺序各代表一个数量级：蓬松松饼太太 > 影子 > 喵喵 > 灰烬 > 贝拉，每抚摸一次，对应数位就加 1。",
 		-- TODO: tw = "",
 	},
 });
@@ -971,7 +971,7 @@ local FIRST_IDENTIFY_THE_PEOPLE_IN_YOUR_GROUP_WHO_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "首先找出队伍里能一起过河的 5 个人；\nA = 可以与任意两人组队过河，也可以与 1 个特定的三人组一起过河\nB = 可以与 A 两人组队过河，也可以与那个特定的三人组一起过河\n因此，那个特定的三人组将是 A、B，以及（C、D 或 E 中的一人），你必须反复尝试才能确定最后一个人是谁。C、D、E = 都能与 A 两人组队过河，但正如我所说，其中 1 人也会是这个特定三人组的最后一人（一旦你确定了这个人，就称其为 C，这样 D 和 E 是谁就无关紧要了）\n1. A、B 和 C 上船，前往对岸。\n2. C 在对岸下船，A 和 B 返回。\n3. B 在起点下船，A 和 D 前往对岸。\n4. D 在对岸下船，A 和 C 返回起点。\n5. B 与 A、C 一起上船，前往终点。\n6. C 在终点下船，A 和 B 返回起点。\n7. B 下船，E 与 A 一起上船。\n8. E 在终点下船，A 和 C 返回起点。\n9. B 与 A、C 一起上船，前往终点。",
+		cn = "首先找出队伍里能一起过河的 5 个人；\nA 可以与任意另一人组成二人组，也可以作为特定三人组的一员过河\nB 可以与 A 组成二人组，也可以作为那个特定三人组的一员过河\n因此，那个特定的三人组将是 A、B，以及（C、D 或 E 中的一人），你必须反复尝试才能确定最后一个人是谁。C、D、E = 都能与 A 两人组队过河，但正如我所说，其中 1 人也会是这个特定三人组的最后一人（一旦你确定了这个人，就称其为 C，这样 D 和 E 是谁就无关紧要了）\n1. A、B 和 C 上船，前往对岸。\n2. C 在对岸下船，A 和 B 返回。\n3. B 在起点下船，A 和 D 前往对岸。\n4. D 在对岸下船，A 和 C 返回起点。\n5. B 与 A、C 一起上船，前往终点。\n6. C 在终点下船，A 和 B 返回起点。\n7. B 下船，E 与 A 一起上船。\n8. E 在终点下船，A 和 C 返回起点。\n9. B 与 A、C 一起上船，前往终点。",
 		-- TODO: tw = "",
 	},
 });

@@ -17,7 +17,7 @@ local ONLY_SPAWNS_AT_THESE_COORDS_CAN_BE_NON_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只会在这些坐标处刷新，并且可能处于非战斗状态。如有需要，请将其击杀并等待重新刷新。",
+		cn = "只会在这些坐标处刷新，也可能刷出无法进行宠物对战的普通小动物。如有需要，请将其击杀并等待重新刷新。",
 		-- TODO: tw = "",
 	},
 });

@@ -13,7 +13,7 @@ THIS_GETS_COMPLETELY_REMOVED_TO_BE_SAFE_KEEP_9F262_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此物品会被彻底移除。为保险起见，请永远把它存放在一个能用邮箱的小号的银行里。",
+		cn = "此物品会被彻底移除。为保险起见，请把它一直存放在能穿锁甲的小号的银行里。",
 		-- TODO: tw = "",
 	},
 });

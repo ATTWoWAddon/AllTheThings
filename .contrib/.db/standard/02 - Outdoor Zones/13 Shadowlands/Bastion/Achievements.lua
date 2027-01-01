@@ -863,7 +863,7 @@ local AFTER_YOU_FINISH_COLLECTING_ALL_THE_SHARDS_FROM_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "集齐晋升堡垒、凋魂之殇和晋升高塔的所有碎片后，去找赫菲斯乌斯。把碎片交给他，他会将它们锻造成一把木槌。",
+		cn = "集齐晋升堡垒、通灵战潮和晋升高塔的所有碎片后，去找赫菲斯乌斯。把碎片交给他，他会将它们锻造成一把木槌。",
 		-- TODO: tw = "",
 	},
 });

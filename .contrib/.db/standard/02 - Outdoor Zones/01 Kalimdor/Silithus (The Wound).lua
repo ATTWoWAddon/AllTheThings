@@ -287,7 +287,7 @@ local MOTHER_SELLS_RANK_ESSENCES_FOR_ECHOES_OF_NYALOTHA_DESCRIPTION = createLoca
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "只要你的账号上至少有一个角色通过其他途径获得过这些精华，母亲就会以恩佐斯的回响向你出售3级精华。",
+		cn = "只要你的账号上至少有一个角色通过其他途径获得过这些精华，你就可以在纯净圣母处用尼奥罗萨的回响购买 3 级精华。",
 		-- TODO: tw = "",
 	},
 });

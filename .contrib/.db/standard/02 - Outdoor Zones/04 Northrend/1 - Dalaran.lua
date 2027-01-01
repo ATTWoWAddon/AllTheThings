@@ -539,7 +539,7 @@ local THIS_NPC_HAVE_TWO_POSSIPLE_SPAWNS_AND_ROUTES_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这个非玩家角色有两个可能的刷新点和巡逻路线：要么从暮色旅店的尚武秘法商店出发前往附近的银行，要么从戏法旅店出发，在魔法商业区逛一圈后返回。",
+		cn = "这个非玩家角色有两个可能的刷新点和巡逻路线：要么从达拉然南部商业区的尚武秘法商店出发前往附近的银行，要么从戏法旅店出发，在魔法商业区逛一圈后返回。",
 		-- TODO: tw = "",
 	},
 });

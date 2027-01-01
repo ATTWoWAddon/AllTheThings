@@ -107,7 +107,7 @@ local STEP_FIRST_OBTAIN_A_SHADOWEAVE_MASK_NOTE_YOU_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "|cFFFFFFFF第5步：|r 首先，获取一个|cFFFFD700暗纹面罩|r。|cffcc33ff注意：你需要的是实际物品；不能仅在角色上幻化。|r\n\n这一步需要前往深岩之洲。如果|cFFFFD700塞拉赞恩的王座|r的传送门可用，就使用它；否则飞往|cFFFFFFFF58.3, 25.6|r，你会看到一个通往|cFFFFD700崩裂深渊|r的洞口。\n\n进入洞穴后，骑上坐骑，越过|cFFFFD700巨型旋岩虫|r，进入洞穴的下一段。前往房间中央|cFFFFFFFF63.7, 22.6|r处的大灰岩，你会看到一个|cFFFFD700黑暗裂隙|r。点击它。点击后，会弹出一个警告，上面写着： \n\n|cffcc33ff“警告：你即将坠入黑暗裂隙。你可能再也无法爬出来。你确定要这么做吗？”|r\n\n进入裂隙后，你会看到一把椅子。走到椅子后面，点击|cFFFFD700脏污的铭牌|r。铭牌上写着…… \r\r|cFFFFFFFF霸权？|r\r|cFFFFFFFF得到……|r\r|cFFFFFFFF逃避……|r\r|cFFFFFFFF……醒来……|r\r\r这会在椅子的座位上生成一个|cFFFFD700奇怪的头骨|r。装备暗纹面罩并与|cFFFFD700奇怪的头骨|r互动，你会看到一场紫色的爆炸。|r\n",
+		cn = "|cFFFFFFFF第5步：|r 首先，获取一个|cFFFFD700暗纹面罩|r。|cffcc33ff注意：你需要的是实际物品；不能仅在角色上幻化。|r\n\n这一步需要前往深岩之洲。如果|cFFFFD700塞拉赞恩的王座|r的传送门可用，就使用它；否则飞往|cFFFFFFFF58.3, 25.6|r，你会看到一个通往|cFFFFD700崩裂深渊|r的洞口。\n\n进入洞穴后，骑上坐骑，越过|cFFFFD700巨型旋岩虫|r，进入洞穴的下一段。前往房间中央|cFFFFFFFF63.7, 22.6|r处的大灰岩，你会看到一个|cFFFFD700黑暗裂隙|r。点击它。点击后，会弹出一个警告，上面写着： \n\n|cffcc33ff“警告：你即将坠入黑暗裂隙。你可能再也无法爬出来。你确定要这么做吗？”|r\n\n进入裂隙后，你会看到一把椅子。走到椅子后面，点击|cFFFFD700脏污的铭牌|r。铭牌上写着…… \r\r|cFFFFFFFF霸权？|r\r|cFFFFFFFF得到……|r\r|cFFFFFFFF逃避……|r\r|cFFFFFFFF……醒来……|r\r\r原文谜题：\r\r|cFFFFFFFFSupremacy?|r\r|cFFFFFFFFGet...|r\r|cFFFFFFFFShirk...|r\r|cFFFFFFFF...eke...|r\r\r这会在椅子的座位上生成一个|cFFFFD700奇怪的头骨|r。装备暗纹面罩并与|cFFFFD700奇怪的头骨|r互动，你会看到一场紫色的爆炸。|r\n",
 		-- TODO: tw = "",
 	},
 });

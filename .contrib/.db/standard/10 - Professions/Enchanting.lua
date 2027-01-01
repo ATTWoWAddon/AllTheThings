@@ -89,7 +89,7 @@ local DROPS_FROM_ANY_MOB_WITH_PRIMALIST_IN_THE_DESCRIPTION = createLocalizationS
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "掉落自任意名称中带有“原始主义者”的怪物。\n坐标链接指向我们发现的最佳地点。",
+		cn = "掉落自任意名称中带有“拜荒者”的怪物。\n坐标链接指向我们发现的最佳地点。",
 		-- TODO: tw = "",
 	},
 });

@@ -17,7 +17,7 @@ local MIN_WAIT_AFTER_TURNIN_OF_THE_DORNISH_PIKE_DESCRIPTION = createLocalization
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "上交多恩梭子鱼后需等待5分钟，金鳃鳟鱼才会出现。你可以在多恩诺嘉尔拾取该战斗宠物。",
+		cn = "上交多恩梭鱼后需等待5分钟，金鳃鳟鱼才会出现。你可以在多恩诺嘉尔拾取该战斗宠物。",
 		-- TODO: tw = "",
 	},
 });

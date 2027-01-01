@@ -35,7 +35,7 @@ local BLIZZARD_MESSED_UP_HERE_THIS_SHOULDVE_BEEN_THE_E8D4C_DESCRIPTION = createL
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "暴雪这里搞错了，这本来应该是第一个任务，而那个才是引路任务。",
+		cn = "暴雪这里搞错了，这个任务本来应该排在第一，同时也是引导任务。",
 		-- TODO: tw = "",
 	},
 });

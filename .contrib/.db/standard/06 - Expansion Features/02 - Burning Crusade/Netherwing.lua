@@ -35,7 +35,7 @@ local THE_PLANS_CAN_BE_FOUND_INSIDE_SLUDGE_COVERED_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "设计图可以在沾满污泥的物体中找到，该物品由矿洞里的黑血兽人掉落。你必须与灵翼龙族至少达到友善声望才能拾取它们。",
+		cn = "设计图可以在沾满污泥的物体中找到，该物品由矿洞里的德拉诺黑血掉落。你必须与灵翼龙族至少达到友善声望才能拾取它们。",
 		-- TODO: tw = "",
 	},
 });

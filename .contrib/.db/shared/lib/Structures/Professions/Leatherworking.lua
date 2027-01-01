@@ -17,7 +17,7 @@ local THIS_IS_A_REWARD_FOR_COMPLETING_THE_INTRODUCTORY_D2D53_DESCRIPTION = creat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "这是完成入门制皮任务链的奖励，也可能由德拉诺的任意怪物掉落。",
+		cn = "完成制皮入门任务线即可获得此物品。开启任务线的物品可由德拉诺的怪物掉落。",
 		-- TODO: tw = "",
 	},
 });

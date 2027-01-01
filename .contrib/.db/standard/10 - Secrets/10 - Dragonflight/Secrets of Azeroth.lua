@@ -449,7 +449,7 @@ local TAKES_PEOPLE_SOMEONE_TO_CONTROL_THE_WATER_ELEMENTAL_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "需要 4 个人。一人控制水元素，3 人负责包围。",
+		cn = "需要 4 人。一人控制水元素，使用技能将另外 3 人依次包入水元素体内。",
 		-- TODO: tw = "",
 	},
 });

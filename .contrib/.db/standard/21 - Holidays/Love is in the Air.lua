@@ -71,7 +71,7 @@ local HUG_THEODERIC_WHILE_HOLDING_A_GIFT_FROM_THE_DESCRIPTION = createLocalizati
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "手持从桌上拿的礼物时，使用 /hug Theoderic。",
+		cn = "手持桌上的礼物，选中西奥戴利克·普雷斯科特后输入 /hug。",
 		-- TODO: tw = "",
 	},
 });

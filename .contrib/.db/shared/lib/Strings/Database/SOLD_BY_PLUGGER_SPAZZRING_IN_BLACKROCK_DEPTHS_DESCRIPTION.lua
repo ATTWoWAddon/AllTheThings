@@ -13,7 +13,7 @@ SOLD_BY_PLUGGER_SPAZZRING_IN_BLACKROCK_DEPTHS_DESCRIPTION = createLocalizationSt
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "由黑石深渊的普拉格·斯巴兹林出售。",
+		cn = "由黑石深渊的普拉格出售。",
 		-- TODO: tw = "",
 	},
 });

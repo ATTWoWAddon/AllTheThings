@@ -71,7 +71,7 @@ local YOULL_NEED_OF_THESE_FISH_THEY_CAN_BE_DESCRIPTION = createLocalizationStrin
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "你需要 100 条这种鱼。它们可以在碧蓝林海的开放水域中找到。在鱼桶旁使用它们后，你会获得一个半满的鱼桶。",
+		cn = "你需要 100 条这种鱼。它们可以在碧蓝林海的开放水域中找到。集齐 100 条后，使用背包里的空鱼桶，你会获得一个半满的鱼桶。",
 		-- TODO: tw = "",
 	},
 });

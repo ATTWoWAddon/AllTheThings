@@ -1733,7 +1733,7 @@ local CATACLYSM_MESSED_UP_WITH_THE_DROP_SOURCES_FOR_76148_DESCRIPTION = createLo
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "大灾变打乱了小毒囊的掉落来源，不幸的是，对部落玩家来说唯一可靠的刷取地点在秘蓝岛。",
+		cn = "大灾变打乱了小毒囊的掉落来源，不幸的是，对部落玩家来说唯一可靠的刷取地点在秘血岛。",
 		-- TODO: tw = "",
 	},
 });

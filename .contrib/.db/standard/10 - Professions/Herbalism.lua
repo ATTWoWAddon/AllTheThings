@@ -17,7 +17,7 @@ local BLACKER_LOTUS_IS_A_SPECIAL_NODE_AT_THE_DESCRIPTION = createLocalizationStr
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "黑莲花是所给坐标处的一个特殊采集点，可能需要数天才会重新刷新。该地点还有一簇无法采集的黑莲花。",
+		cn = "深黑莲花是所给坐标处的一个特殊采集点，可能需要数天才会重新刷新。该地点还有一簇无法采集的黑莲花。",
 		-- TODO: tw = "",
 	},
 });

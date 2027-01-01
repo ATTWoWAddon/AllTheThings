@@ -89,7 +89,7 @@ local UNDERWATER_IN_THE_CENTER_OF_A_LAKE_ON_DESCRIPTION = createLocalizationStri
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "#3. 位于艾基-卡赫特与圣陨谷交界处右侧一座湖泊的水下中央。",
+		cn = "#3. 位于艾基-卡赫特与陨圣峪交界处右侧一座湖泊的水下中央。",
 		-- TODO: tw = "",
 	},
 });

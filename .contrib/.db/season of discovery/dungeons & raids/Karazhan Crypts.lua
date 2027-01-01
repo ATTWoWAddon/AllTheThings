@@ -17,7 +17,7 @@ local TBC_THIS_IS_A_NEW_DUNGEON_ADDED_IN_DESCRIPTION = createLocalizationString(
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "[燃烧的远征] \n这是探索赛季第7阶段新增的地下城。\n当前掉落表并不准确。如果你获得了不在首领掉落列表中的物品，请在Discord的#classic-errors频道反馈。\n\n注意：卡隆会掉落所有奖励，请不要反馈任何已知由其他首领掉落但卡隆不掉落的物品。",
+		cn = "[TBC] \n这是探索赛季第7阶段新增的地下城。\n当前掉落表并不准确。如果你获得了不在首领掉落列表中的物品，请在Discord的#classic-errors频道反馈。\n\n注意：卡戎会掉落所有奖励，请不要反馈任何已知由其他首领掉落但卡戎不掉落的物品。",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local PLAYERS_CAN_SUMMON_KHARON_BY_INTERACTING_WITH_DIALOGUES_DESCRIPTION = crea
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "玩家可以在卡隆的祭坛处与“亡者对话”互动来召唤他。\n\n卡隆的战利品很特别，因为它会从所有地下城首领（包括歌剧院）的掉落表中各掉落一件物品，再加上卡隆自己的战利品。\n卡隆的专属战利品物品等级为86，并且会额外随机附带6种附魔中的1种。",
+		cn = "玩家可以在卡戎的祭坛处与“亡者对话”互动来召唤他。\n\n卡戎的掉落机制很特别。他会从其他首领（包括歌剧院）的掉落池中随机掉落一件物品，另有自己的专属掉落。\n卡戎的专属战利品物品等级为86，并且会额外随机附带6种附魔中的1种。",
 		-- TODO: tw = "",
 	},
 });

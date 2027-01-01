@@ -359,7 +359,7 @@ local DO_NOT_REACT_IMMEDIATELY_TO_THE_VISUAL_CUE_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "不要一看到视觉提示就立刻做出反应。等瞳孔有反应后再做动作。如果操作太快，将不会获得进度。",
+		cn = "不要一看到视觉提示就立刻做出反应。先等其他学员做出动作，再跟着做。如果操作太快，将不会获得进度。",
 		-- TODO: tw = "",
 	},
 });

@@ -179,7 +179,7 @@ local ROUGHLY_EVERY_MINUTES_FEY_DRUNK_DARTERS_WILL_GROUP_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "大约每15分钟，7只醉仙蜓会逐一聚集到巨型蘑菇环周围。它们会引导金色光束并开始歌唱。\n事件开始后请尽快拾取巢穴，因为事件持续时间不长。",
+		cn = "大约每15分钟，7只仙踪精灵龙会逐一聚集到巨型蘑菇环周围。它们会引导金色光束并开始歌唱。\n事件开始后请尽快拾取巢穴，因为事件持续时间不长。",
 		-- TODO: tw = "",
 	},
 });

@@ -251,7 +251,7 @@ local KILLING_THE_CREATURES_IN_THE_NECROTIC_WAKE_AREA_DESCRIPTION = createLocali
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "击杀“凋魂之殇”区域的生物时，有几率使巨龙从天而降并变为可攻击状态。",
+		cn = "击杀“通灵战潮”区域的生物时，有几率使巨龙从天而降并变为可攻击状态。",
 		-- TODO: tw = "",
 	},
 });

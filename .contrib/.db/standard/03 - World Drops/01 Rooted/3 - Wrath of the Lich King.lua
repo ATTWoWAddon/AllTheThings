@@ -35,7 +35,7 @@ local DROPS_FROM_MECHS_IN_NORTHREND_FOR_LEVEL_CHARACTERS_DESCRIPTION = createLoc
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "由诺森德适合等级 10-12 角色的机械生物掉落。也可由奥杜尔的米米尔隆掉落。",
+		cn = "10–12 级的角色可从诺森德的机械生物身上获得。也可由奥杜尔的米米尔隆掉落。",
 		-- TODO: tw = "",
 	},
 });
@@ -107,7 +107,7 @@ local IS_A_COMMON_DROP_FROM_WATER_CREATURES_LIKE_DESCRIPTION = createLocalizatio
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "鱼人和鲸鱼等水生生物的常见掉落物，有很高几率内含珍珠。与神谕者阵营交好的玩家可以忽略索拉查盆地的坐标。",
+		cn = "鱼人和鲸鱼等水生生物的常见掉落物。与神谕者阵营交好的玩家可以忽略索拉查盆地的坐标。",
 		-- TODO: tw = "",
 	},
 });

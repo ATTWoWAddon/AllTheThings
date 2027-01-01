@@ -103,7 +103,7 @@ local THIS_QUEST_IS_OFFERED_TO_PLAYERS_THAT_HAVE_DB14E_DESCRIPTION = createLocal
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "此任务仅提供给在反抗军营地尚未完成|cff4a54e8疯狂之源|r（26734）的玩家。",
+		cn = "此任务仅提供给在反抗军营地尚未完成|cff4a54e8疯狂的源头|r（26734）的玩家。",
 		-- TODO: tw = "",
 	},
 });

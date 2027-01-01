@@ -233,7 +233,7 @@ local INTERACT_WITH_WOLF_RIDER_GEAR_IN_THE_VALLEYS_DESCRIPTION = createLocalizat
 		-- TODO: ko = "",
 		-- TODO: pt = "",
 		-- TODO: ru = "",
-		cn = "在荣誉谷和智慧谷与狼骑兵的装备互动以获得可叠加的增益，然后与暗巷区制皮店里的狼皮地毯互动，以刷新稀有怪物。\n\n狼骑兵队伍只有在激活面具时才可见。",
+		cn = "在荣誉谷和智慧谷与狼骑兵的装备互动以获得可叠加的增益，然后与暗巷区制皮店里的狼皮地毯互动，以刷新稀有怪物。\n\n只有在激活面具时，才能看到这两件狼骑兵装备。",
 		-- TODO: tw = "",
 	},
 });
