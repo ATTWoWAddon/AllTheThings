@@ -17,6 +17,7 @@ local GameTooltip = GameTooltip;
 -- WoW API Cache
 local GetItemID = app.WOWAPI.GetItemID;
 local GetSpellName = app.WOWAPI.GetSpellName;
+local GetSpellIDForNameAndRank = app.WOWAPI.GetSpellIDForNameAndRank;
 local IsSpellKnown = app.WOWAPI.IsSpellKnown;
 local CraftTypeToCraftTypeID = {
 	optimal = 3,
@@ -201,8 +202,13 @@ app:CreateWindow("Tradeskills", {
 					for craftIndex = 1,numberOfCrafts do
 						spellID = 0;
 						local craftName, craftSubSpellName, craftType, numAvailable, isExpanded, trainingPointCost, requiredLevel = GetCraftInfo(craftIndex);
-						if craftType == "optimal" or craftType == "medium" or craftType == "easy" or craftType == "trivial" or craftType == "used" or craftType == "none" then
-							spellID = craftSubSpellName and (select(7, GetSpellInfo(craftName, craftSubSpellName)) or app.SpellNameToSpellID[craftName .. " (" .. craftSubSpellName .. ")"]) or app.SpellNameToSpellID[craftName];
+						if craftName and craftName ~= "" and (CraftTypeToCraftTypeID[craftType] or craftType == "used" or craftType == "none") then
+							if craftSubSpellName and craftSubSpellName ~= "" then
+								spellID = GetSpellIDForNameAndRank(craftName, craftSubSpellName)
+									or app.SpellNameToSpellID[craftName .. " (" .. craftSubSpellName .. ")"];
+							else
+								spellID = app.SpellNameToSpellID[craftName];
+							end
 							if spellID then
 								if spellID == 44153 then spellID = 44155;	-- Fix the Flying Machine spellID.
 								elseif spellID == 44151 then spellID = 44157;	-- Fix the Turbo Flying Machine spellID.

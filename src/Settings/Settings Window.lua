@@ -552,9 +552,4 @@ entryButton:SetScript("OnClick", function()
 	if SettingsPanel and not InCombatLockdown() then HideUIPanel(SettingsPanel); end
 	window:Show();
 end);
-if Settings and Settings.RegisterCanvasLayoutCategory then
-	Settings.RegisterAddOnCategory(Settings.RegisterCanvasLayoutCategory(entry, appName));
-else
-	entry.name = appName;
-	InterfaceOptions_AddCategory(entry);
-end
+app.WOWAPI.RegisterOptionsCategory(entry, appName);

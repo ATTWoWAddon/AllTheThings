@@ -807,17 +807,11 @@ root(ROOTS.Character, n(ACHIEVEMENTS, {
 		timeline = { ADDED_1_14_3, REMOVED_1_15_0 },	-- NOTE: You could only acquire this during Season of Mastery, but it didn't appear on your account until Wrath Classic.
 		-- #if BEFORE TBC
 		OnUpdate = [[function(t)
-			if t.collectible and _.Level >= 60 then
-				local i, spellID = 1, select(10, UnitBuff("player", 1));
-				while spellID do
-					if spellID == 364001 then
-						t:SetAchievementCollected(t.achievementID, true);
-						return false;
-					end
-					i = i + 1;
-					spellID = select(10, UnitBuff("player", i));
-				end;
-				t:SetAchievementCollected(t.achievementID, false);
+			if t.collectible and _.Level >= 60 and _.WOWAPI.GetPlayerAuraBySpellID then
+				local aura = _.WOWAPI.GetPlayerAuraBySpellID(364001);
+				if _.WOWAPI.issecretvalue(aura) or (aura and _.WOWAPI.issecretvalue(aura.spellId)) then return end
+				t:SetAchievementCollected(t.achievementID, aura ~= nil);
+				if aura then return false; end
 			end
 		end]],
 		-- #endif

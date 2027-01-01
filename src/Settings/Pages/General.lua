@@ -243,7 +243,7 @@ end
 -- The presets (see Start.lua) as a menu after the mode, with Restore once a preset has been applied
 local presetButton;
 if MenuUtil and MenuUtil.CreateContextMenu and settings.Presets then
-	presetButton = CreateFrame("Button", nil, child, "UIDropDownMenuButtonScriptTemplate");
+	presetButton = CreateFrame("Button", nil, child);
 	presetButton:SetSize(24, 24);
 	presetButton:SetPoint("LEFT", header, "RIGHT", 1, 0);
 	presetButton:SetNormalTexture("Interface\\ChatFrame\\UI-ChatIcon-ScrollDown-Up");

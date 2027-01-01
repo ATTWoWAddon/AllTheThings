@@ -619,8 +619,18 @@ app:CreateWindow("RaidAssistant", {
 		end
 
 		-- If Loot Spec exists, we have the ability to change the player's current loot specialization.
-		if GetLootSpecialization and SetLootSpecialization and app.GameBuildVersion >= 50000 then
+		if GetLootSpecialization and SetLootSpecialization and GetSpecialization
+			and GetSpecializationInfo and GetNumSpecializations and app.GameBuildVersion >= 50000 then
 			self:RegisterEvent("PLAYER_LOOT_SPEC_UPDATED");
+			local function GetLootSpecInfo(lootSpec)
+				if lootSpec == 0 then
+					-- Automatic loot follows the active spec, which can still be unselected.
+					local index = GetSpecialization();
+					if index and index > 0 then return GetSpecializationInfo(index); end
+				elseif GetSpecializationInfoByID then
+					return GetSpecializationInfoByID(lootSpec);
+				end
+			end
 			local function switchLootSpecialization(row, button)
 				SetLootSpecialization(row.ref.id);
 				self:ResetWindow();
@@ -646,29 +656,30 @@ app:CreateWindow("RaidAssistant", {
 								id = 0,
 								OnClick = switchLootSpecialization,
 								OnUpdate = function(data)
-									local id, name, description, icon, role, primaryStat = GetSpecializationInfo(GetSpecialization());
-									if role then data.title = _G[role]; end
-									data.text = L.CURRENT_SPEC .. " (" .. name .. ")";
+									local _, name, description, icon, role = GetLootSpecInfo(0);
+									data.title = role and _G[role];
+									data.text = name and L.CURRENT_SPEC .. " (" .. name .. ")" or L.CURRENT_SPEC;
 									data.icon = icon;
-									data.description = description;
+									data.description = description or L.CURRENT_SPEC_DESC;
 									data.visible = true;
 									return true;
 								end,
 							}));
 							for i=1,numSpecializations,1 do
-								local id, name, description, icon, role, primaryStat = GetSpecializationInfo(i);
-								if role then role = _G[role]; end
-								tinsert(g, app.CreateRawText(name, {
-									title = role,
-									id = id,
-									icon = icon,
-									description = description,
-									OnClick = switchLootSpecialization,
-									OnUpdate = function(data)
-										data.visible = true;
-										return true;
-									end,
-								}));
+								local id, name, description, icon, role = GetSpecializationInfo(i);
+								if id and id > 0 and name and name ~= "" then
+									tinsert(g, app.CreateRawText(name, {
+										title = role and _G[role],
+										id = id,
+										icon = icon,
+										description = description,
+										OnClick = switchLootSpecialization,
+										OnUpdate = function(data)
+											data.visible = true;
+											return true;
+										end,
+									}));
+								end
 							end
 						end
 					end
@@ -685,21 +696,10 @@ app:CreateWindow("RaidAssistant", {
 				end,
 				OnUpdate = function(data)
 					local lootSpec = GetLootSpecialization() or 0;
-					if lootSpec == 0 then
-						local id, name, description, icon, role, class = GetSpecializationInfo(GetSpecialization());
-						if name then
-							data.text = name .. " (Automatic)";
-							data.icon = icon;
-							data.description = description;
-						end
-					else
-						local id, name, description, icon, role, class = GetSpecializationInfoByID(lootSpec);
-						if name then
-							data.text = name;
-							data.icon = icon;
-							data.description = description;
-						end
-					end
+					local _, name, description, icon = GetLootSpecInfo(lootSpec);
+					data.text = name and (lootSpec == 0 and name .. " (Automatic)" or name) or L.LOOT_SPEC_UNKNOWN;
+					data.icon = icon;
+					data.description = description or L.LOOT_SPEC_DESC;
 
 					data.visible = true;
 					return true;
