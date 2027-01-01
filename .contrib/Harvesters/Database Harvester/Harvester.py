@@ -1,7 +1,6 @@
 """Harvest versioned Raw records, split recipes and generate missing-data reports."""
 # mypy: ignore-errors
 import csv
-import re
 import requests
 import json
 from bisect import bisect_right
@@ -187,15 +186,15 @@ def get_difference(patch_data: dict[str, list[dict[str, Optional[str]]]], raw_id
 
 
 def extract_nth_column(path: Path, n: int) -> list[str]:
-    """Read a report column without treating a legacy BOM as part of the first ID."""
+    """Read IDs or labels, keeping empty columns distinct from absent ones."""
     values: list[str] = []
-    with open(path, encoding=RAW_CACHE_READ_ENCODING) as source:
-        for line in source:
-            try:
-                element: str = line.split(DELIMITER)[n].strip() + "\n"
-                values.append(element)
-            except IndexError:
-                values.append("")
+    for line in read_records(path):
+        fields = line.removesuffix("\n").split(DELIMITER)
+        if n >= len(fields):
+            values.append("")
+        else:
+            value = fields[n].strip() if n == 0 else fields[n]
+            values.append(value + "\n")
     return values
 
 
@@ -353,9 +352,10 @@ def get_itemdb_difference(profession: str, flavor: str) -> list[str]:
     """Get itemDB difference for recipes"""
     itemdb_list = list[str]()
     if flavor == "Forever":
+        # Use the tracked directory's casing on case-sensitive file systems.
         itemdb_path = Path(
             FOREVER_FOLDER,
-            "profession dB",
+            "profession db",
             f"{profession.lower()}.lua",
         )
     else:
@@ -380,32 +380,29 @@ def get_itemdb_difference(profession: str, flavor: str) -> list[str]:
 
 
 def get_existing_ids(thing: type[Thing]) -> list[str]:
-    """Get existing IDs from debug"""
-    existing_ids = list[str]()
+    """Read the Parser's debug IDs, including the paired Horde ID for quests."""
     debug_path = Path(DEBUGGING_FOLDER, f"{thing.debugDB_prefix()}ID_DebugDB.json")
-    with open(debug_path, encoding="utf-8-sig") as debugDB_file:
+    with debug_path.open(encoding="utf-8-sig") as source:
         # Parser JSON may include a BOM and span more than one physical line.
-        json_file = json.load(debugDB_file)
-        if thing != Quests:
-            for key in json_file.keys():
-                existing_ids.append(f"{key}\n")
-        else:
-            for key in json_file.keys():
-                existing_ids.append(f"{key}\n")
-                try:
-                    existing_ids.append(f"{json_file[key]['questIDH']}\n")
-                except:
-                    continue
+        database = json.load(source)
+    existing_ids: list[str] = []
+    for key, entry in database.items():
+        existing_ids.append(f"{key}\n")
+        if thing == Quests and isinstance(entry, dict) and "questIDH" in entry:
+            existing_ids.append(f"{entry['questIDH']}\n")
     return existing_ids
 
 
-def write_processed_missing_file(path: Path, lines: list[str]) -> None:
-    """Write a processed missing-data report using the repository text format."""
-    report = re.sub(r"[ \t]+(?=\n|\Z)", "", "".join(lines))
-    if report and not report.endswith("\n"):
-        report += "\n"
-    with path.open("w", encoding="utf-8", newline="\n") as missing_file:
-        missing_file.write(report)
+# Batch generation keeps the ID lists in memory until their names are ready.
+# Standalone calls can still write or post-process an intermediate report on disk.
+PendingReports = dict[Path, list[str]]
+
+
+def _missing_folder(flavor: str) -> Path:
+    """Resolve the current report destination, including Forever's separate DB."""
+    if flavor == "Forever":
+        return FOREVER_FOLDER / "00 - Missing DB"
+    return STANDARD_FOLDER / "00 - Missing DB" / FLAVOR_FOLDERS[flavor]
 
 
 def write_missing_file(
@@ -418,68 +415,77 @@ def write_missing_file(
     db_ids: list[str] | None,
     output_path: Path,
     db_label: str,
+    *,
+    pending: PendingReports | None = None,
 ) -> None:
-    filtered_patch_data = get_difference(patch_data, raw_ids, existing_ids, excluded_ids)
-    filtered_patch_data_db = get_difference(patch_data, raw_ids, db_ids, excluded_ids) if db_ids else {}
+    """Prepare one ordered ID list or write its standalone delimited report."""
+    missing = get_difference(patch_data, raw_ids, existing_ids, excluded_ids)
+    missing_db = get_difference(patch_data, raw_ids, db_ids, excluded_ids) if db_ids else {}
+    if not missing and not missing_db:
+        # A resolved list has no report. Avoid creating and then deleting an empty file.
+        output_path.unlink(missing_ok=True)
+        return
 
-    with open(output_path, "w", encoding="utf-8", newline="\n") as missing_file:
-        for patch, entries in filtered_patch_data.items():
-            missing_file.write(f"{patch.strip()}\n")
+    # The batch reads every name variant from Raw during post-processing.
+    # Only a standalone intermediate file needs the other delimited fields.
+    fields = thing.id_schema() if pending is None else ["id"]
+
+    def section(groups):
+        """Keep patch order and preserve the field separators for empty labels."""
+        for patch, entries in groups.items():
+            yield patch
             for entry in entries:
-                values = [str((entry.get(field) or "").strip()) for field in thing.id_schema()]
-                line = DELIMITER.join(values)
-                missing_file.write(f"{line}\n")
-        if db_ids is not None:
-            if filtered_patch_data_db:
-                missing_file.write(f"\n\n\n\nMissing in {db_label}\n\n")
-                for patch, entries in filtered_patch_data_db.items():
-                    missing_file.write(f"{patch.strip()}\n")
-                    for entry in entries:
-                        values = [str((entry.get(field) or "").strip()) for field in thing.id_schema()]
-                        line = DELIMITER.join(values)
-                        missing_file.write(f"{line}\n")
-            else:
-                missing_file.write(f"\n\nNothing is Missing in {db_label}! Good Work!\n")
+                yield DELIMITER.join(entry.get(field) or "" for field in fields)
 
-    if not filtered_patch_data and not filtered_patch_data_db and output_path.exists():
-        output_path.unlink()
-
-
-def create_missing_file_recipes(flavor: str) -> None:
-    profession_dict = build_profession_dict(flavor)
-
-    for profession in profession_dict:
-        patch_data = create_patch_dict_from_raw_recipes(profession, flavor)
-        raw_ids = get_raw_ids(patch_data)
-        existing_ids = get_existing_ids(Recipes)
-        if flavor == "Forever":
-            excluded_ids = extract_nth_column(Path("Exclusion - Forever", "Professions", f"{profession}.txt"), 0)
-            missing_path = Path(FOREVER_FOLDER, "00 - Missing DB", "Professions", f"{profession}.txt")
+    lines = list(section(missing))
+    if db_ids is not None:
+        # The second comparison is separated from the DebugDB result by blank lines.
+        if missing_db:
+            lines.extend(["", "", "", "", f"Missing in {db_label}", ""])
+            lines.extend(section(missing_db))
         else:
-            excluded_ids = extract_nth_column(Path("Exclusion", "Professions", f"{profession}.txt"), 0)
-            missing_path = Path(STANDARD_FOLDER, "00 - Missing DB", f"{FLAVOR_FOLDERS[flavor]}", "Professions", f"{profession}.txt")
+            lines.extend(["", "", f"Nothing is Missing in {db_label}! Good Work!"])
 
+    # Git may not have checked out a Professions folder if all lists were empty.
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    if pending is None:
+        write_report(output_path, lines)
+    else:
+        pending[output_path] = lines
+
+
+def create_missing_file_recipes(flavor: str, *, pending: PendingReports | None = None) -> None:
+    """Compare each profession against the same debug IDs and its own exclusion list."""
+    exclusions = Path("Exclusion - Forever" if flavor == "Forever" else "Exclusion")
+    reports = _missing_folder(flavor) / "Professions"
+    existing_ids = get_existing_ids(Recipes)
+    for profession in build_profession_dict(flavor):
+        patch_data = create_patch_dict_from_raw_recipes(profession, flavor)
+        filename = f"{profession}.txt"
+        excluded_ids = extract_nth_column(exclusions / "Professions" / filename, 0)
         db_ids = get_itemdb_difference(profession, flavor)
+        write_missing_file(
+            profession, patch_data, Recipes, get_raw_ids(patch_data), existing_ids,
+            excluded_ids, db_ids, reports / filename, profession, pending=pending,
+        )
 
-        write_missing_file(profession, patch_data, Recipes, raw_ids, existing_ids, excluded_ids, db_ids, missing_path, profession)
 
-
-def create_missing_file(thing: type[Thing], flavor: str) -> None:
+def create_missing_file(
+    thing: type[Thing], flavor: str, *, pending: PendingReports | None = None
+) -> None:
+    """Compare a collectible with DebugDB, manual exclusions and applicable Lua tables."""
     if not thing.real_collectible:
         raise NotImplementedError("This is not a real collectible.")
     if thing == Recipes:
-        create_missing_file_recipes(flavor)
+        create_missing_file_recipes(flavor, pending=pending)
         return
 
     patch_data = create_patch_dict_from_raw(thing, flavor)
     raw_ids = get_raw_ids(patch_data)
     existing_ids = get_existing_ids(thing)
-    if flavor == "Forever":
-        excluded_ids = extract_nth_column(Path("Exclusion - Forever", f"{thing.__name__}.txt"), 0)
-        missing_path = Path(FOREVER_FOLDER, "00 - Missing DB", f"Missing{thing.__name__}.txt")
-    else:
-        excluded_ids = extract_nth_column(Path("Exclusion", f"{thing.__name__}.txt"), 0)
-        missing_path = Path(STANDARD_FOLDER, "00 - Missing DB", f"{FLAVOR_FOLDERS[flavor]}", f"Missing{thing.__name__}.txt")
+    exclusions = Path("Exclusion - Forever" if flavor == "Forever" else "Exclusion")
+    excluded_ids = extract_nth_column(exclusions / f"{thing.__name__}.txt", 0)
+    missing_path = _missing_folder(flavor) / f"Missing{thing.__name__}.txt"
     db_ids: list[str] | None = None
 
     if thing.db_path:
@@ -490,112 +496,70 @@ def create_missing_file(thing: type[Thing], flavor: str) -> None:
                 if info:
                     db_ids.append(info.strip())
 
-
-    write_missing_file(thing.__name__, patch_data, thing, raw_ids, existing_ids, excluded_ids, db_ids, missing_path, thing.db_path.name if thing.db_path else "Database")
-
-
-def post_process_recipes(flavor: str) -> None:
-    profession_dict: dict[str, list[str]] = build_profession_dict(flavor)
-    if flavor == "Forever":
-        create_dict_from_raw = create_dict_from_raw_forever
-        missing_path_dict: dict[str, Path] = {
-            profession: Path(
-                FOREVER_FOLDER,
-                "00 - Missing DB",
-                "Professions",
-                f"{profession}.txt",
-            )
-            for profession in profession_dict
-        }
-    else:
-        create_dict_from_raw = create_dict_from_raw_retail
-        missing_path_dict: dict[str, Path] = {
-            profession: Path(
-                STANDARD_FOLDER,
-                "00 - Missing DB",
-                f"{FLAVOR_FOLDERS[flavor]}",
-                "Professions",
-                f"{profession}.txt",
-            )
-        for profession in profession_dict
-        }
-    spell_dict: dict[str, list[str]] = create_dict_from_raw("SpellNames.txt", 1)
-
-    for profession in profession_dict:
-        print(profession)
-        if not missing_path_dict[profession].exists():
-            continue
-        missing_lines = extract_nth_column(missing_path_dict[profession], 0)
-        for index, id in enumerate(missing_lines):
-            id = re.sub("[^\\d^.]", "", id.strip())
-            if id.isdigit():
-                missing_lines[index] = f"r({id}),\t--"
-                if id in spell_dict.keys():
-                    name_list: list[str] = spell_dict[id].copy()
-                    name_list.reverse()
-                    missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
-                else:
-                    missing_lines[index] += "\n"
-        write_processed_missing_file(missing_path_dict[profession], missing_lines)
-    return
+    write_missing_file(
+        thing.__name__, patch_data, thing, raw_ids, existing_ids, excluded_ids,
+        db_ids, missing_path, thing.db_path.name if thing.db_path else "Database",
+        pending=pending,
+    )
 
 
-def post_process(thing: type[Thing], flavor: str) -> None:
-    """Get the name of a thing and clean up builds."""
+def write_processed_missing_file(path: Path, lines: list[str]) -> None:
+    """Save the final checklist using the same comment rules as Named and FastItem."""
+    write_report(path, lines)
+
+
+def _annotate_ids(lines: list[str], prefix: str, labels: dict[str, list[str]]) -> None:
+    """Replace bare IDs in place and retain the existing newest-first label convention."""
+    for index, line in enumerate(lines):
+        identifier = line.strip()
+        if identifier.isdigit():
+            names = " \\\\ ".join(reversed(labels.get(identifier, [])))
+            lines[index] = f"{prefix}{identifier}),\t-- {names}"
+
+
+def post_process_recipes(flavor: str, *, pending: PendingReports | None = None) -> None:
+    """Use one spell-name index for all nonempty profession reports."""
+    if pending is None:
+        folder = _missing_folder(flavor) / "Professions"
+        pending = {}
+        for profession in build_profession_dict(flavor):
+            path = folder / f"{profession}.txt"
+            if path.exists():
+                pending[path] = extract_nth_column(path, 0)
+
+    create_dict_from_raw = create_dict_from_raw_forever if flavor == "Forever" else create_dict_from_raw_retail
+    spell_dict = create_dict_from_raw("SpellNames.txt", 1)
+    for path, missing_lines in pending.items():
+        _annotate_ids(missing_lines, Recipes.new_prefix(), spell_dict)
+        write_processed_missing_file(path, missing_lines)
+
+
+def post_process(
+    thing: type[Thing], flavor: str, *, pending: PendingReports | None = None
+) -> None:
+    """Annotate bare IDs only. Leave headers, separators and existing comments intact."""
     if not thing.real_collectible:
         raise NotImplementedError("This is not a real collectible.")
     if thing == Recipes:
-        post_process_recipes(flavor)
+        post_process_recipes(flavor, pending=pending)
         return
-    if flavor == "Forever":
-        create_dict_from_raw = create_dict_from_raw_forever
-        missing_path = Path(
-            FOREVER_FOLDER,
-            "00 - Missing DB",
-            f"Missing{thing.__name__}.txt",
-        )
+    create_dict_from_raw = create_dict_from_raw_forever if flavor == "Forever" else create_dict_from_raw_retail
+    missing_path = _missing_folder(flavor) / f"Missing{thing.__name__}.txt"
+    if pending is None:
+        if not missing_path.exists():
+            return
+        missing_lines = extract_nth_column(missing_path, 0)
     else:
-        create_dict_from_raw = create_dict_from_raw_retail
-        missing_path = Path(
-            STANDARD_FOLDER,
-            "00 - Missing DB",
-            f"{FLAVOR_FOLDERS[flavor]}",
-            f"Missing{thing.__name__}.txt",
-        )
-    if not missing_path.exists():
+        missing_lines = pending[missing_path]
+    if thing == Quests:
+        get_quest_names(flavor, missing_lines)
         return
-    missing_lines = extract_nth_column(missing_path, 0)
-    if thing in (
-        Achievements,
-        Campsites,
-        Currencies,
-        Decors,
-        Explorations,
-        Factions,
-        FlightPaths,
-        Mounts,
-        Titles,
-        Items,
-    ):
-        thing_dict: dict[str, list[str]] = create_dict_from_raw(f"{thing.__name__}.txt", 1)
-        for index, id in enumerate(missing_lines):
-            id = re.sub("[^\\d^.]", "", id.strip())
-            if id.isdigit():
-                missing_lines[index] = f"{thing.new_prefix()}{id}),\t--"
-                if id in thing_dict.keys():
-                    name_list = thing_dict[id].copy()
-                    name_list.reverse()
-                    missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
-                else:
-                    missing_lines[index] += "\n"
-        write_processed_missing_file(missing_path, missing_lines)
-        return
-    elif thing == Followers:
+    if thing == Followers:
         follower_horde_dict: dict[str, list[str]] = create_dict_from_raw("Followers.txt", 1)
         follower_alliance_dict: dict[str, list[str]] = create_dict_from_raw("Followers.txt", 2)
         creature_dict: dict[str, list[str]] = create_dict_from_raw("Creatures.txt", 1)
         for index, follower_id in enumerate(missing_lines):
-            follower_id = re.sub("[^\\d^.]", "", follower_id.strip())
+            follower_id = follower_id.strip()
             if follower_id.isdigit():
                 missing_lines[index] = f"{thing.new_prefix()}{follower_id}),\t--"
                 name_horde_id = follower_alliance_dict[follower_id][0]
@@ -623,29 +587,11 @@ def post_process(thing: type[Thing], flavor: str) -> None:
                         missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
                     else:
                         missing_lines[index] += "\n"
-        write_processed_missing_file(missing_path, missing_lines)
-        return
-    elif thing == Illusions:
-        spellitem_dict: dict[str, list[str]] = create_dict_from_raw("SpellItems.txt", 1)
-        for index, id in enumerate(missing_lines):
-            id = re.sub("[^\\d^.]", "", id.strip())
-            if id.isdigit():
-                missing_lines[index] = f"{thing.new_prefix()}{id}),\t--"
-                if id in spellitem_dict.keys():
-                    name_list = spellitem_dict[id].copy()
-                    name_list.reverse()
-                    missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
-                else:
-                    missing_lines[index] += "\n"
-        write_processed_missing_file(missing_path, missing_lines)
-        return
-    elif thing == Quests:
-        get_quest_names(flavor)
     elif thing == Pets:
         pet_dict: dict[str, list[str]] = create_dict_from_raw("Pets.txt", 1)
         creature_dict = create_dict_from_raw("Creatures.txt", 1)
         for index, pet_id in enumerate(missing_lines):
-            pet_id = re.sub("[^\\d^.]", "", pet_id.strip())
+            pet_id = pet_id.strip()
             if pet_id.isdigit():
                 missing_lines[index] = f"{thing.new_prefix()}{pet_id}),\t--"
                 name_id = pet_dict[pet_id][0]
@@ -655,27 +601,11 @@ def post_process(thing: type[Thing], flavor: str) -> None:
                     missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
                 else:
                     missing_lines[index] += "\n"
-        write_processed_missing_file(missing_path, missing_lines)
-        return
-    elif thing == Toys:
-        item_dict: dict[str, list[str]] = create_dict_from_raw("Items.txt", 1)
-        for index, id in enumerate(missing_lines):
-            id = re.sub("[^\\d^.]", "", id.strip())
-            if id.isdigit():
-                missing_lines[index] = f"{thing.new_prefix()}{id}),\t--"
-                if id in item_dict.keys():
-                    name_list = item_dict[id].copy()
-                    name_list.reverse()
-                    missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
-                else:
-                    missing_lines[index] += "\n"
-        write_processed_missing_file(missing_path, missing_lines)
-        return
     elif thing == Transmog:
         item_dict = create_dict_from_raw("Items.txt", 1)
         transmog_dict: dict[str, list[str]] = create_dict_from_raw("Transmog.txt", 1)
         for index, transmog_id in enumerate(missing_lines):
-            transmog_id = re.sub("[^\\d^.]", "", transmog_id.strip())
+            transmog_id = transmog_id.strip()
             if transmog_id.isdigit():
                 name_id = transmog_dict[transmog_id][0]
                 missing_lines[index] = f"{thing.existing_prefixes()[0]}{transmog_id})/{thing.new_prefix()}{name_id}),\t--"
@@ -685,8 +615,13 @@ def post_process(thing: type[Thing], flavor: str) -> None:
                     missing_lines[index] += " " + " \\\\ ".join(name_list) + "\n"
                 else:
                     missing_lines[index] += "\n"
-        write_processed_missing_file(missing_path, missing_lines)
-        return
+    else:
+        # Most IDs label themselves. Toys and illusions use a separate lookup
+        # table keyed by the same ID, unlike the indirect lookups above.
+        table = {Toys: "Items", Illusions: "SpellItems"}.get(thing, thing.__name__)
+        labels = create_dict_from_raw(f"{table}.txt", 1)
+        _annotate_ids(missing_lines, thing.new_prefix(), labels)
+    write_processed_missing_file(missing_path, missing_lines)
 
 
 def _merge_raw_build(
@@ -765,13 +700,16 @@ def add_latest_data(build: str) -> None:
 
 
 def create_missing_files(flavor: str) -> None:
-    """This iterates over Things to create missing files"""
-    things: list[type[Thing]] = Thing.__subclasses__()
-    for thing in things:
-        print('Missing File: ', thing)
-        create_missing_file(thing, flavor)
-        print('Post Process: ', thing)
-        post_process(thing, flavor)
+    """Write only final reports, skipping lookup tables that supply labels to other types."""
+    for thing in Thing.__subclasses__():
+        if not thing.real_collectible:
+            continue
+        print("Missing File: ", thing)
+        pending: PendingReports = {}
+        create_missing_file(thing, flavor, pending=pending)
+        if pending:
+            print("Post Process: ", thing)
+            post_process(thing, flavor, pending=pending)
 
 
 """How to add latest data from a new Build"""

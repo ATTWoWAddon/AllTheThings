@@ -1,6 +1,8 @@
+"""Legacy Harvester helpers, including the standalone Named report."""
 # mypy: ignore-errors
 
-from TextOutput import text_output
+import re
+from TextOutput import text_output, write_report
 
 def create_raw_file(thing: type[Thing]) -> None:
     """Create a raw file for a thing."""
@@ -22,6 +24,7 @@ def create_raw_file(thing: type[Thing]) -> None:
 
 
 def create_named_file(thing: type[Thing]) -> None:
+    """Join alternate names in reverse history order, keeping spacing between labels."""
     raw_path = Path("Raw", f"{thing.__name__}.txt")
     named_path = Path("Named", f"{thing.__name__}.txt")
     raw_ids = extract_nth_column(raw_path, 0)
@@ -39,14 +42,13 @@ def create_named_file(thing: type[Thing]) -> None:
             ids[index] = ids[index].strip()
             for raw_index, raw_id in enumerate(raw_ids):
                 if id.strip() == raw_id.strip() and names[raw_index] != "--\n":
-                    name_list.append(names[raw_index].rstrip())
+                    name_list.append(names[raw_index].removesuffix("\n"))
             name_list.reverse()
             if id.strip().isdigit():
                 ids[index] += DELIMITER + " \\\\ ".join(name_list) + "\n"
             else:
                 ids[index] += "\n"
-        with text_output(named_path) as named_file:
-            named_file.writelines(ids)
+        write_report(named_path, ids)
 
 
 # def add_latest_data(build: str) -> None:

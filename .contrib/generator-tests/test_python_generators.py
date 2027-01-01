@@ -100,6 +100,8 @@ class GeneratorTestCase(unittest.TestCase):
 
     def assert_stable(self, run, expected):
         """Compare independent byte literals and detect same-content rewrites on retry."""
+        for path in expected:
+            self.assertTrue(path.resolve().is_relative_to(self.directory.resolve()), str(path))
         run()
         timestamps = {}
         for path, data in expected.items():
@@ -107,7 +109,9 @@ class GeneratorTestCase(unittest.TestCase):
             # A fixed old time works even on file systems with coarse timestamps.
             os.utime(path, (946684800, 946684800))
             timestamps[path] = path.stat().st_mtime_ns
+        files = set(self.directory.rglob("*"))
         run()
+        self.assertEqual(set(self.directory.rglob("*")), files)
         for path, data in expected.items():
             self.assertEqual(path.read_bytes(), data, str(path))
             self.assertEqual(path.stat().st_mtime_ns, timestamps[path], str(path))
@@ -481,6 +485,22 @@ class HarvesterTests(GeneratorTestCase):
                 Path("00 - Missing DB/MissingAchievements.txt"), "1.0.0.1\n123\n"
             )
 
+    def test_named_keeps_first_id_order_and_alternate_label_spacing(self):
+        """The deprecated Named export joins newer names first without editing Raw."""
+        legacy = self.legacy_functions()
+        with working_directory(self.directory):
+            raw = Path("Raw/Achievements.txt")
+            named = Path("Named/Achievements.txt")
+            raw.parent.mkdir()
+            named.parent.mkdir()
+            source = "\ufeff1.0.0.1\r\n7@@@  Étoile  \n8@@@--\r\n1.0.0.2\n7@@@光  \t".encode("utf-8")
+            raw.write_bytes(source)
+            expected = "1.0.0.1\n7@@@光  \t \\\\   Étoile\n8@@@\n1.0.0.2\n".encode("utf-8")
+            self.assert_stable(
+                lambda: legacy["create_named_file"](harvester.Achievements),
+                {raw: source, named: expected},
+            )
+
     def test_report_has_final_newline_and_repeat_is_byte_identical(self):
         path = self.directory / "MissingAchievements.txt"
         data = {"12.0.1.12345": [{"id": "123", "name": "中文"}]}
@@ -762,6 +782,22 @@ class HarvesterIOTests(GeneratorTestCase):
         work.mkdir(parents=True)
         self.enterContext(working_directory(work))
 
+    def test_build_comparison_is_read_only_and_keeps_input_order(self):
+        """The optional Wago dropdown is an external list, never a migration target."""
+        inputs = {
+            Path("dropdown-options.txt"): b"\xef\xbb\xbf1.0.0.4\r\n1.0.0.1\r\n1.0.0.2\r\n\r\n",
+            Path("Builds.txt"): b"1.0.0.1\n1.0.0.3",
+        }
+        for path, data in inputs.items():
+            path.write_bytes(data)
+        expected = (
+            b"Items in dropdown-options.txt but not in Builds.txt:\n1.0.0.4\n1.0.0.2\n"
+            b"\nItems in Builds.txt but not in dropdown-options.txt:\n1.0.0.3\n"
+        )
+        self.assert_stable(
+            harvester.check_build_difference, inputs | {Path("comparison_result.txt"): expected}
+        )
+
     def test_csv_to_raw_and_fast_item_preserves_fields(self):
         """Read a quoted CSV with a BOM and keep label spacing in both flavors' caches."""
         for build, folder, label in (
@@ -980,6 +1016,148 @@ class HarvesterIOTests(GeneratorTestCase):
                 lambda: quests.get_quest_names("Retail"),
                 {cache: b"7@@@Other writer\n8@@@New\n", report: b"7.3.0.24473\nq(8),\t-- New\n"},
             )
+
+    def test_missing_driver_respects_manual_exclusions_and_debug_ids(self):
+        """Only collectible types get reports. Unchanged final comments need no rewrite."""
+        for flavor, suffix, build, output in (
+            ("Retail", "", "12.1.0.68412", "standard/00 - Missing DB/99 - Midnight"),
+            ("Forever", " - Forever", "1.60.1.69876", "forever/00 - Missing DB"),
+        ):
+            with self.subTest(flavor=flavor):
+                report = self.directory / ".contrib/.db" / output / "MissingAchievements.txt"
+                report.parent.mkdir(parents=True)
+                inputs = {
+                    Path("Raw" + suffix, "Achievements.txt"): (
+                        f"\ufeff{build}\r\n61@@@  Old  \r\n99@@@Excluded\r\n"
+                        "62@@@Existing\n61@@@新  名\n63@@@"
+                    ).encode("utf-8"),
+                    Path("Exclusion" + suffix, "Achievements.txt"): b"\xef\xbb\xbf99@@@Skip \t",
+                    self.directory / ".contrib/Debugging/achID_DebugDB.json": b'\xef\xbb\xbf{\r\n"62": {}\r\n}',
+                }
+                for path, data in inputs.items():
+                    path.parent.mkdir(parents=True, exist_ok=True)
+                    path.write_bytes(data)
+                expected = f"{build}\nach(61),\t-- 新  名 \\\\   Old\nach(63),\t--\n".encode("utf-8")
+                # SpellNames provides labels to other reports and has no debug DB of its own.
+                with patch.object(
+                    harvester.Thing, "__subclasses__", return_value=[harvester.Achievements, harvester.SpellNames]
+                ):
+                    self.assert_stable(
+                        lambda: harvester.create_missing_files(flavor), inputs | {report: expected}
+                    )
+
+    def test_standalone_report_and_annotation_remain_repeatable(self):
+        """The manual two-step workflow must not parse digits inside rendered comments."""
+        raw = Path("Raw/Items.txt")
+        inputs = {
+            raw: b"\xef\xbb\xbf12.1.0.68412\r\n007@@@  Tier 2  Set \t\r\n8@@@",
+            Path("Exclusion/Items.txt"): b"",
+            self.directory / ".contrib/Debugging/itemID_DebugDB.json": b"{}\n",
+        }
+        for path, data in inputs.items():
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(data)
+        report = self.directory / ".contrib/.db/standard/00 - Missing DB/99 - Midnight/MissingItems.txt"
+        self.assert_stable(
+            lambda: harvester.create_missing_file(harvester.Items, "Retail"),
+            inputs | {report: b"12.1.0.68412\n007@@@  Tier 2  Set\n8@@@\n"},
+        )
+        self.assert_stable(
+            lambda: harvester.post_process(harvester.Items, "Retail"),
+            inputs | {report: b"12.1.0.68412\ni(007),\t--   Tier 2  Set\ni(8),\t--\n"},
+        )
+
+    def test_report_lookups_use_their_own_id_columns(self):
+        """Indirect lookups keep both follower columns and item/source IDs across retries."""
+        folder = self.directory / ".contrib/.db/standard/00 - Missing DB/99 - Midnight"
+        folder.mkdir(parents=True)
+        Path("Raw").mkdir()
+        inputs = {
+            Path("Raw/Followers.txt"): b"\xef\xbb\xbf9@@@21@@@21",
+            Path("Raw/Creatures.txt"): "\ufeff21@@@守衛  2\r\n".encode("utf-8"),
+            Path("Raw/Pets.txt"): b"9@@@21\r\n",
+            Path("Raw/SpellItems.txt"): b"9@@@Gleam\n",
+            Path("Raw/Transmog.txt"): b"9@@@17\n",
+            Path("Raw/Items.txt"): b"9@@@Top\r\n17@@@Cloak",
+        }
+        for path, data in inputs.items():
+            path.write_bytes(data)
+        for thing, expected in (
+            (harvester.Followers, "follower(9),\t-- 守衛  2\n"),
+            (harvester.Pets, "pet(9),\t-- 守衛  2\n"),
+            (harvester.Illusions, "ill(9),\t-- Gleam\n"),
+            (harvester.Toys, "i(9),\t-- Top\n"),
+            (harvester.Transmog, "s(9)/i(17),\t-- Cloak\n"),
+        ):
+            with self.subTest(thing=thing.__name__):
+                report = folder / f"Missing{thing.__name__}.txt"
+                report.write_bytes(b"\xef\xbb\xbf12.1.0.68412\r\n9")
+                self.assert_stable(
+                    lambda: harvester.post_process(thing, "Retail"),
+                    inputs | {report: b"12.1.0.68412\n" + expected.encode("utf-8")},
+                )
+
+    def test_recipe_report_preserves_db_section_and_skips_empty_reports(self):
+        """A recipe can be missing from either source. Retain the blank section separators."""
+        root = self.directory / ".contrib"
+        reports = root / ".db/forever/00 - Missing DB/Professions"
+        reports.mkdir(parents=True)
+        obsolete = reports / "Other.txt"
+        obsolete.write_bytes(b"stale\n")
+        inputs = {
+            Path("Raw - Forever/SkillLines.txt"): b"7@@@Alchemy\n",
+            Path("Exclusion - Forever/SkillLines.txt"): b"",
+            Path("Exclusion - Forever/SkillLineOther.txt"): b"",
+            Path("Raw - Forever/Professions/Alchemy.txt"): b"\xef\xbb\xbf1.60.1.69876\r\n42\r\n43\n44",
+            Path("Raw - Forever/Professions/Other.txt"): b"",
+            Path("Exclusion - Forever/Professions/Alchemy.txt"): b"\xef\xbb\xbf44@@@Skip  \r\n",
+            Path("Exclusion - Forever/Professions/Other.txt"): b"",
+            Path("Raw - Forever/SpellNames.txt"): "\ufeff42@@@火花  \r\n43@@@Éclat".encode("utf-8"),
+            root / "Debugging/recipeID_DebugDB.json": b'{"43":{}}',
+            root / ".db/forever/profession db/alchemy.lua": b"\xef\xbb\xbfi(1,42);\r\n",
+        }
+        for path, data in inputs.items():
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(data)
+        expected = (
+            "1.60.1.69876\nr(42),\t-- 火花\n\n\n\n\nMissing in Alchemy\n\n"
+            "1.60.1.69876\nr(43),\t-- Éclat\n"
+        ).encode("utf-8")
+        with patch.object(harvester.Thing, "__subclasses__", return_value=[harvester.Recipes]):
+            self.assert_stable(
+                lambda: harvester.create_missing_files("Forever"),
+                inputs | {reports / "Alchemy.txt": expected},
+            )
+        self.assertFalse(obsolete.exists())
+
+    def test_quest_driver_filters_both_factions_and_keeps_the_report_stable(self):
+        """The first run fills a cache gap. Subsequent full runs reuse the saved name."""
+        root = self.directory / ".contrib"
+        report = root / ".db/standard/00 - Missing DB/99 - Midnight/MissingQuests.txt"
+        report.parent.mkdir(parents=True)
+        cache = Path("Raw/QuestNames/Retail.txt")
+        cache.parent.mkdir(parents=True)
+        cache.write_bytes(b"\xef\xbb\xbf4@@@Old")
+        inputs = {
+            Path("Raw/Quests.txt"): b"7.3.0.24473\r\n1\r\n2\r\n3\r\n4\r\n5",
+            Path("Exclusion/Quests.txt"): b"\xef\xbb\xbf3@@@Excluded  ",
+            root / "Debugging/questID_DebugDB.json": b'\xef\xbb\xbf{"1":{"questIDH":2}}\r\n',
+        }
+        for path, data in inputs.items():
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(data)
+        with (
+            patch.object(harvester.Thing, "__subclasses__", return_value=[harvester.Quests]),
+            patch.object(quests, "get_name", return_value="星  ") as lookup,
+        ):
+            self.assert_stable(
+                lambda: harvester.create_missing_files("Retail"),
+                inputs | {
+                    report: "7.3.0.24473\nq(4),\t-- Old\nq(5),\t-- 星\n".encode("utf-8"),
+                    cache: "4@@@Old\n5@@@星  \n".encode("utf-8"),
+                },
+            )
+            lookup.assert_called_once_with("", "5")
 
 
 class ExplorationAndConduitTests(GeneratorTestCase):
