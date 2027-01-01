@@ -712,16 +712,14 @@ def create_missing_files(flavor: str) -> None:
             post_process(thing, flavor, pending=pending)
 
 
-"""How to add latest data from a new Build"""
-"""Step 1: Run add_latest_data(build: str) (You have to uncomment) with the build as a string ex. add_latest_data("10.2.5.53441"). """
-# add_latest_data("")
-"""Step 2a: If new SkillLines have been added they need to be sorted manually. Ex. Language:Furbolg is not a real profession so it has to be added into Exclusion/SkillLines.txt. If its an interesting SkillLine it can be added to Exclusion/SkillLineOther.txt. If its a new profession just let it be"""
-"""Step 3a: Run sort_raw_file_recipes(flavor: str) Choose between Retail or Forever (you have to uncomment it) this will sort raw recipes into respective profession."""
-# sort_raw_file_recipes("")
-"""Step 2b: If new items have been detected. They will be in FastItem.txt please add them to unsorted."""
+# Manual entry points. Run one step at a time from this directory, replacing
+# the example build or flavor. See readme.txt for the input and output files.
+# add_latest_data("10.2.5.53441")
 
-"""How to generate Missing Files"""
-"""Step 1: Delete questDB.json in DATAS/00 - Item DB folder"""
-"""Step 2: Parse Retail with Debug Mode. Change parser config to a PTR patch if you want to account for PTR things."""
-"""Step 3: Run create_missing_files(flavor) and (you have to uncomment it) Choose between Classic, SoM, SoD, Forever, TBC, WotLK, Cata, MoP, Retail"""
+# Review FastItem.txt for Unsorted and classify any new skill lines in the
+# appropriate Exclusion tree before splitting recipes for Retail or Forever.
+# sort_raw_file_recipes("Retail")
+
+# Generate DebugDB for the intended client build first. Use a flavor from
+# FLAVOR_FOLDERS in ThingTypes.py, including the separate Forever database.
 # create_missing_files("Classic")
