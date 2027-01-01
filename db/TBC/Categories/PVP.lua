@@ -1804,14 +1804,14 @@ i(17327,{b=1,q=1}),
 i(17306,{b=1,q=1}),
 i(17326,{b=1,q=1}),
 s(129191,18231,{f=10,q=0})})}}),
-m(1461,{awp=10700,lore="Arathi Basin is a 15v15 battleground located in Arathi Highlands. Players fight over five bases (Stables, Mines, Blacksmith, Lumber Mill, and Farm) which reward teams with resources. The more bases a team controls, the faster they accumulate resources. A team with all five bases captured will gain 30 resources per second.\n\nThe game is won when one team reaches 2000 resources. The most common way of winning is to hold three bases and defend, with the Blacksmith being a key base.",maps={837,844,1366,1383},g={
+m(1461,{awp=10700,icon=133282,lore="Arathi Basin is a 15v15 battleground located in Arathi Highlands. Players fight over five bases (Stables, Mines, Blacksmith, Lumber Mill, and Farm) which reward teams with resources. The more bases a team controls, the faster they accumulate resources. A team with all five bases captured will gain 30 resources per second.\n\nThe game is won when one team reaches 2000 resources. The most common way of winning is to hold three bases and defend, with the Blacksmith being a key base.",maps={837,844,1366,1383},g={
 h(-12,{pvp=1,g={
 ach(711,{minReputation={509,42000},phase=12,pvp=1,r=2,g={
 crit(1899,{achID=907,id=1,pvp=1,r=2})}}),
 ach(710,{minReputation={510,42000},phase=12,pvp=1,r=1,g={
 crit(646,{achID=714,id=1,pvp=1,r=1})}})}}),
 h(-31,{
-faction(510,{OnTooltip=_.OnTooltipDB.ForArathiBasin,r=1}),
+faction(510,{icon=132485,OnTooltip=_.OnTooltipDB.ForArathiBasin,r=1}),
 faction(509,{icon=132351,OnTooltip=_.OnTooltipDB.ForArathiBasin,r=2})}),
 h(-45,{
 q(8262,{coords=14170460004520,lvl=45,minReputation={509,3000},qg=15127,r=2,g={
@@ -2029,7 +2029,7 @@ i(21119,{b=1,f=53,lvl=28,q=3})}})})}}),
 m(1956,{awp=20003,phase=17,g={
 h(-47,{
 i(29024,{b=1,f=55,q=2,rwp=30303})})}}),
-m(1460,{lore="Warsong Gulch is a 10v10 capture-the-flag style battleground that traces the conflict between the Silverwing Sentinels seeking revenge on the orcs that chopped down the Ashenvale forest during the Third War.",maps={859,1339},g={
+m(1460,{icon=132486,lore="Warsong Gulch is a 10v10 capture-the-flag style battleground that traces the conflict between the Silverwing Sentinels seeking revenge on the orcs that chopped down the Ashenvale forest during the Third War.",maps={859,1339},g={
 h(-12,{pvp=1,g={
 ach(713,{maps={1440},minReputation={890,42000},phase=12,pvp=1,r=2,g={
 crit(1901,{achID=907,id=1,pvp=1,r=2})}}),

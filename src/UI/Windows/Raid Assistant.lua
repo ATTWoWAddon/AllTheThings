@@ -627,7 +627,7 @@ app:CreateWindow("RaidAssistant", {
 				return true;
 			end
 			local lootspecialization = app.CreateRawText(L.LOOT_SPEC, {
-				icon = 237585,
+				icon = app.IsTBC and 136095 or 237585,
 				description = L.LOOT_SPEC_DESC_2,
 				visible = true,
 				back = 1,
@@ -729,7 +729,7 @@ app:CreateWindow("RaidAssistant", {
 			-- And for Delisting the group!
 			if C_LFGList_RemoveListing then
 				tinsert(options, app.CreateRawText(L.DELIST_GROUP, {
-					icon = 252175,
+					icon = app.IsTBC and 132307 or 252175,
 					description = L.DELIST_GROUP_DESC,
 					priority = 18,
 					OnClick = function(row, button)

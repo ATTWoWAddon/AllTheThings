@@ -9,7 +9,12 @@ maproot(KALIMDOR, STONETALON_MOUNTAINS, {
 		-- #else
 		"The Stonetalon Mountains are craggy and forbidding. The air is usually hot, though violent rainstorms and severe winds cool the slopes and endanger travelers. The mountains are home to many fierce creatures, including hippogryphs, harpies, drakes, wyverns and kobolds. This region is inhospitable and extreme.",
 		-- #endif
-	icon = 236831,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		132268,	-- Ability_Mount_Wyvern_01
+		-- #else
+		236831,
+		-- #endif
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(847),	-- Explore Stonetalon Mountains

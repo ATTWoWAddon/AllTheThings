@@ -12,7 +12,12 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 		470,	-- Frostmane Hold
 		-- #endif
 	},
-	icon = 236755,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		132248,	-- Ability_Mount_MountainRam
+		-- #else
+		236755,
+		-- #endif
 	groups = {
 		m(COLDRIDGE_VALLEY, {
 			lore = "Coldridge Valley is the starting area for young dwarven recruits, and contains the base camp of Anvilmar. It is located in the southwestern corner of Dun Morogh, and is linked to the greater area by Coldridge Pass to the northeast.",
@@ -1310,7 +1315,12 @@ maproot(EASTERN_KINGDOMS, DUN_MOROGH, {
 		-- #if AFTER CATA
 		m(NEW_TINKERTOWN, {
 			lore = "New Tinkertown is a small town built just outside of Gnomeregan. It is here surviving gnomes teleport to after having escaped their radiated city.",
-			icon = 236445,
+			icon =
+				-- #if CLASSIC_ANNIVERSARY
+				134165,	-- INV_Misc_Head_Gnome_02
+				-- #else
+				236445,
+				-- #endif
 			-- #if BEFORE MOP
 			zoneTextAreaIDs = {
 				133,	-- New Tinkertown

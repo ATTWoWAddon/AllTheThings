@@ -9,7 +9,12 @@ maproot(KALIMDOR, DESOLACE, {
 		-- #else
 		"Centaur control this rugged wilderness. Desolace is a land of craggy rock faces and stormy skies, and the rampaging centaur let no other race survive. Five centaur tribes strike from individual strongholds, but the great fortress of Maraudon occasionally plays host to them all.",
 		-- #endif
-	icon = 236742,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		134151,	-- INV_Misc_Head_Centaur_01
+		-- #else
+		236742,
+		-- #endif
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(4930, {	-- Desolace Quests

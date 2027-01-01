@@ -338,12 +338,12 @@ i(3466,{q=1}),
 i(2880,{q=1}),
 i(4399,{q=1}),
 i(4341,{q=1})})}),
-m(1414,{awp=10100,isContinent=1,lore="Kalimdor is home to the night elves, orcs, tauren, trolls, and draenei. Other races present include the ogres, centaur, naga, demons, and other, more minor races.",maps={1464},g={
+m(1414,{awp=10100,icon=135744,isContinent=1,lore="Kalimdor is home to the night elves, orcs, tauren, trolls, and draenei. Other races present include the ogres, centaur, naga, demons, and other, more minor races.",maps={1464},g={
 h(-12,{
 ach(43),
 ach(1678,{r=2}),
 ach(1680,{r=1,rwp=50004})}),
-m(1457,{isRaid=1,lore="The atmosphere inside the city is quiet and tranquil. It does not have the feeling of confinement that one would feel in Stormwind or Ironforge, where the buildings are grouped close together. Darnassus is open to the sky, and the graceful bridges spanning the lake around which it is built set the buildings wide apart. The elegant bridges, beautiful groves, and leaf-covered pathways that dot the city's landscape are testaments to the night elves' reverence for nature. One of Darnassus's most notable structures is the stunning Temple of the Moon, the center of worship for High Priestess Tyrande Whisperwind and her Sisters of Elune. The prime reason why the city's population is so low is that it is isolated: Teldrassil is a small island away from the main mass of Azeroth, and the only way to gain access from another continent is to fly or sail to Rut'theran Village, a small settlement at the base of Teldrassil, and from there step into the glowing portal to the city proper. Darnassus is home to night elves of all vocations and remains a symbol of the night elves' rich culture and glorious history.",g={
+m(1457,{icon=135755,isRaid=1,lore="The atmosphere inside the city is quiet and tranquil. It does not have the feeling of confinement that one would feel in Stormwind or Ironforge, where the buildings are grouped close together. Darnassus is open to the sky, and the graceful bridges spanning the lake around which it is built set the buildings wide apart. The elegant bridges, beautiful groves, and leaf-covered pathways that dot the city's landscape are testaments to the night elves' reverence for nature. One of Darnassus's most notable structures is the stunning Temple of the Moon, the center of worship for High Priestess Tyrande Whisperwind and her Sisters of Elune. The prime reason why the city's population is so low is that it is isolated: Teldrassil is a small island away from the main mass of Azeroth, and the only way to gain access from another continent is to fly or sail to Rut'theran Village, a small settlement at the base of Teldrassil, and from there step into the glowing portal to the city proper. Darnassus is home to night elves of all vocations and remains a symbol of the night elves' rich culture and glorious history.",g={
 h(-31,{
 faction(69,{icon=236449,OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=2})}),
 h(-45,{
@@ -503,14 +503,14 @@ r(1180,{c={1,3,4,5,7,8,9,11}}),
 r(15590,{c={1,3,4,7,11}}),
 r(227,{c={1,3,5,7,8,9,11}}),
 r(2567,{c={1,3,4}})}})}})}}),
-m(1454,{isRaid=1,lore="Named in honor of the legendary Orgrim Doomhammer, Orgrimmar was founded as the capital city of the orcs' new homeland. Built within a huge, winding canyon in the harsh land of Durotar, Orgrimmar stands as one of the mightiest warrior cities in the world. Behind Orgrimmar's immense walls, elderly shaman pass their knowledge on to the Horde's newest generation of leaders, while warriors spar in the gladiatorial arena, honing their skills in preparation for the trials that await them in this dangerous land.",zoneTextAreaIDs={1637,2917},g={
+m(1454,{icon=135759,isRaid=1,lore="Named in honor of the legendary Orgrim Doomhammer, Orgrimmar was founded as the capital city of the orcs' new homeland. Built within a huge, winding canyon in the harsh land of Durotar, Orgrimmar stands as one of the mightiest warrior cities in the world. Behind Orgrimmar's immense walls, elderly shaman pass their knowledge on to the Horde's newest generation of leaders, while warriors spar in the gladiatorial arena, honing their skills in preparation for the trials that await them in this dangerous land.",zoneTextAreaIDs={1637,2917},g={
 h(-12,{
 ach(1836,{phase=17,providers={{"i",34486}},requireSkill=356})}),
 h(-30,{
 exp(5170,{collectible=false})}),
 h(-31,{
 faction(530,{icon=236456,OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=1}),
-faction(76,{OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=1})}),
+faction(76,{icon=134170,OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=1})}),
 h(-32,{
 fp(23,{coords=14540452006380,cr=3310,r=1})}),
 h(-44,{
@@ -1642,7 +1642,7 @@ r(15590,{c={1,3,4,7,11}}),
 r(196,{c={1,2,3,7}}),
 r(2567,{c={1,3,4}}),
 r(197,{c={1,2,3,7}})}})}})}}),
-m(1947,{awp=20003,isRaid=1,lore="The Exodar is the capital city of the Draenei. It is located in the westernmost part of Azuremyst Isle. The Exodar's faction leader is Prophet Velen, who is located near the battlemasters in the Vault of Lights.",phase=17,g={
+m(1947,{awp=20003,icon=135756,isRaid=1,lore="The Exodar is the capital city of the Draenei. It is located in the westernmost part of Azuremyst Isle. The Exodar's faction leader is Prophet Velen, who is located near the battlemasters in the Vault of Lights.",phase=17,g={
 h(-31,{
 faction(930,{OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=2})}),
 h(-32,{
@@ -1800,9 +1800,9 @@ r(198,{c={1,2,4,5,7,11}}),
 r(201,{c={1,2,3,4,8,9}}),
 r(199,{c={1,2,7,11}}),
 r(202,{c={1,2,3}})}})}})}}),
-m(1456,{isRaid=1,lore="Thunder Bluff is the Tauren capital city located in the northern part of the region of Mulgore. The whole of the city is built on bluffs several hundred feet above the surrounding landscape, and is accessible by elevators on the southwestern and northeastern sides.",g={
+m(1456,{icon=135765,isRaid=1,lore="Thunder Bluff is the Tauren capital city located in the northern part of the region of Mulgore. The whole of the city is built on bluffs several hundred feet above the surrounding landscape, and is accessible by elevators on the southwestern and northeastern sides.",g={
 h(-31,{
-faction(81,{OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=1})}),
+faction(81,{icon=134174,OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=1})}),
 h(-32,{
 fp(22,{coords=14560468005000,cr=2995,r=1})}),
 h(-44,{
@@ -1945,7 +1945,7 @@ r(266,{c={1,3,4}}),
 r(198,{c={1,2,4,5,7,11}}),
 r(227,{c={1,3,5,7,8,9,11}}),
 r(199,{c={1,2,7,11}})}})}})}}),
-m(1440,{lore="Ashenvale is a beautiful forest and ancestral home of the Night Elves that has recently come under attack by the Horde. The capital city of Astranaar is under attack, as well as the forest from the Warsong Lumber Camp.",g={
+m(1440,{icon=136087,lore="Ashenvale is a beautiful forest and ancestral home of the Night Elves that has recently come under attack by the Horde. The capital city of Astranaar is under attack, as well as the forest from the Warsong Lumber Camp.",g={
 h(-12,{
 ach(845,{
 crit(1491,{achID=43,id=1})})}),
@@ -2247,7 +2247,7 @@ i(16653,{q=1,rwp=40003}),
 i(16654,{q=1,rwp=40003}),
 i(16655,{q=1,rwp=40003}),
 i(16656,{q=1,rwp=40003})})}}),
-m(1447,{lore="A shattered stretch of coastline on Kalimdor's northeast, Azshara was once the greatest night elf metropolis. The city fell millennia ago in the War of the Ancients, but a few ragged buildings perch on the cliffs overlooking similar ruins among the coral. The Horde has established a small outpost, Grim Ulang, in the area, but naga are a constant danger.",g={
+m(1447,{icon=134155,lore="A shattered stretch of coastline on Kalimdor's northeast, Azshara was once the greatest night elf metropolis. The city fell millennia ago in the War of the Ancients, but a few ragged buildings perch on the cliffs overlooking similar ruins among the coral. The Horde has established a small outpost, Grim Ulang, in the area, but naga are a constant danger.",g={
 h(-12,{
 ach(852,{
 crit(1498,{achID=43,id=1})})}),
@@ -2438,7 +2438,7 @@ r(19090,{cr=6144,itemID=15764,learnedAt=295,q=3,requireSkill=165,rwp=40003}),
 r(19052,{cr=6201,itemID=15728,learnedAt=265,q=2,requireSkill=165,rwp=40003}),
 r(17571,{awp=11101,coords={14470536002380,14470566002360},cr=6201,itemID=13491,learnedAt=280,q=2,requireSkill=171,rwp=40003}),
 r(19794,{cr=6195,itemID=16045,learnedAt=270,q=2,requireSkill=202,rwp=40003})})}}),
-m(1943,{awp=20003,lore="Azuremyst Isle is the zone the Draenei spaceship crashed into, leading to the formation of the Exodar as their capital city. Quests focus on the draenei acquainting themselves with the land and trying to strengthen their struggling settlements. Since this island was so far-out, there was very little other civilization before the crash.",maps={98,99},phase=17,g={
+m(1943,{awp=20003,icon=132254,lore="Azuremyst Isle is the zone the Draenei spaceship crashed into, leading to the formation of the Exodar as their capital city. Quests focus on the draenei acquainting themselves with the land and trying to strengthen their struggling settlements. Since this island was so far-out, there was very little other civilization before the crash.",maps={98,99},phase=17,g={
 m(468,{icon=135756,lore="Ammen Vale is a small island and subzone off the coast of Azuremyst Isle. It is a lightly forested valley with escape pods, crystals, and smoking bits of the crashed planar ship scattered about the landscape.",zoneTextAreaIDs={3526,3560,3527,3559,3529,3530,3528,3561},g={
 h(-45,{
 q(9798,{cost={{"i",23003,1}},lvl=2,qs=24414,r=2}),
@@ -2730,7 +2730,7 @@ i(23678,{b=1,coords={19430258005920,19430268004800,19430356005880,19430456004500
 i(23850,{b=1,coords={19430336002600,19430346001400,19430352002180},cr=17475,description="It is not necessary to complete |cFFFFD700Murlocs...|r but you must at least be ON that quest to loot the item that starts Gurf's Dignity.",lvl=7,q=1,r=2}),
 i(23676,{crs={17200,17201},description="Only drops from stags on Azuremyst Isle.",q=1}),
 i(23759,{b=1,coords={19430256007020,19430284007800,19430318007760,19430366007840,19430398007840},crs={17193,17194,17195},lvl=6,q=1,r=2})})}}),
-m(1950,{awp=20003,lore="Bloodmyst Isle is a low-level zone covering the struggles of the Draenei to rebuild their civilization. It gets its distinctive red look from the corrupting red crystals found on the Exodar, the Draenei's spaceship that crashed.",lvl=10,phase=17,g={
+m(1950,{awp=20003,icon=132194,lore="Bloodmyst Isle is a low-level zone covering the struggles of the Draenei to rebuild their civilization. It gets its distinctive red look from the corrupting red crystals found on the Exodar, the Draenei's spaceship that crashed.",lvl=10,phase=17,g={
 h(-12,{
 ach(861,{
 crit(1601,{achID=43,id=1})})}),
@@ -3091,7 +3091,7 @@ s(142123,31777,{b=1,f=9,minReputation={989,42000},q=1}),
 r(17637,{b=1,itemID=31355,learnedAt=300,minReputation={989,42000},q=2,requireSkill=171}),
 s(139528,29182,{b=1,f=20,lvl=70,minReputation={989,42000},q=4}),
 i(29181,{b=1,f=53,lvl=70,minReputation={989,42000},q=4})}})})}}),
-m(1439,{lore="This rocky area stretches along Kalimdor's north coast. Rains, winds and rocky beaches make the place inhospitable. Old night elf ruins stand crumbling on the cliffs, and murlocs and naga lurk within. The night elf village of Auberdine serves as a friendly trading post.",g={
+m(1439,{icon=132186,lore="This rocky area stretches along Kalimdor's north coast. Rains, winds and rocky beaches make the place inhospitable. Old night elf ruins stand crumbling on the cliffs, and murlocs and naga lurk within. The night elf village of Auberdine serves as a friendly trading post.",g={
 h(-12,{
 ach(844,{
 crit(1490,{achID=43,id=1})})}),
@@ -3333,7 +3333,7 @@ i(5352,{b=1,crs={2338,2339},lvl=10,q=1,r=2,rwp=40003}),
 i(5839,{cr=3660,rwp=40003}),
 r(6692,{cr=2337,itemID=5773,learnedAt=150,q=2,requireSkill=197,rwp=40003}),
 i(5568,{crs={2156,2157},f=37,lvl=13,q=1,rwp=40001})})}}),
-m(1443,{lore="Centaur control this rugged wilderness. Desolace is a land of craggy rock faces and stormy skies, and the rampaging centaur let no other race survive. Five centaur tribes strike from individual strongholds, but the great fortress of Maraudon occasionally plays host to them all.",g={
+m(1443,{icon=134151,lore="Centaur control this rugged wilderness. Desolace is a land of craggy rock faces and stormy skies, and the rampaging centaur let no other race survive. Five centaur tribes strike from individual strongholds, but the great fortress of Maraudon occasionally plays host to them all.",g={
 h(-12,{
 ach(848,{
 crit(1494,{achID=43,id=1})})}),
@@ -3591,8 +3591,8 @@ r(25704,{itemID=21099,learnedAt=80,q=1,requireSkill=185})}})}),
 h(-63,{
 s(118103,2620,{coords={14430482007580,14430522008360,14430532007100},cr=4684,f=4,loc=40,lvl=34,q=2,rwp=40003}),
 i(6074,{crs={4654,4655,4656,4657,4658,4659,6069,6070},f=55,q=1,rwp=40003})})}}),
-m(1411,{lore="Once the home of the savage quilboar, the Horde arrived on Kalimdor's shore and, in the aftermath of the Third War, drove the quilboar from the land and established this region as its own. Warchief Thrall named the new nation after his father, Durotan, and rules ably. Horde settlements are scattered throughout the rocky land, which is only marginally more fertile than the Barrens.\n\nThe Horde's greatest city is Orgrimmar, a warrior city that symbolizes the greatness of the orcs and their allies. Much of Durotar remains wild, and the orcs continually fend off centaur and quilboar as they attempt to tame the land.",maps={3,4,5,6},g={
-m(461,{lore="The Valley of Trials in southern Durotar is where all young orc adventurers begin their journey. Within the valley, they are safe from external threats while taking on challenges that enable them to get used to their new status as recruits of the Horde.",maps={2},zoneTextAreaIDs={363,364,365},g={
+m(1411,{icon=132195,lore="Once the home of the savage quilboar, the Horde arrived on Kalimdor's shore and, in the aftermath of the Third War, drove the quilboar from the land and established this region as its own. Warchief Thrall named the new nation after his father, Durotan, and rules ably. Horde settlements are scattered throughout the rocky land, which is only marginally more fertile than the Barrens.\n\nThe Horde's greatest city is Orgrimmar, a warrior city that symbolizes the greatness of the orcs and their allies. Much of Durotar remains wild, and the orcs continually fend off centaur and quilboar as they attempt to tame the land.",maps={3,4,5,6},g={
+m(461,{icon=134170,lore="The Valley of Trials in southern Durotar is where all young orc adventurers begin their journey. Within the valley, they are safe from external threats while taking on challenges that enable them to get used to their new status as recruits of the Horde.",maps={2},zoneTextAreaIDs={363,364,365},g={
 h(-45,{
 q(794,{coords=14110428006900,qg=3145,r=1,rwp=40003,sourceQuests={792,1499},g={
 qo(1,{coords=14110428005260,cr=3183,providers={{"i",4859}}}),
@@ -3833,7 +3833,7 @@ h(-63,{
 i(4882,{coords=14110596005820,cr=3192,q=1,rwp=40003}),
 i(4903,{b=1,coords=14110517800956,cr=3204,lvl=4,q=1,rwp=40003}),
 i(5466,{crs={3125,3126,3127,3226,5823},description="Only drops from scorpids in Durotar, excluding Echo Isles and Valley of Trials.",maps={1411},q=1})})}}),
-m(1445,{lore="A hot, fetid swampland, underground springs feed Dustwallow Marsh and keep it eternally wet and muddy. Mosquitoes buzz in the air. Trees dip fronds into the waters. The climate is home to a variety of predators, including alligators and murlocs.\n\nBlack dragons dwell in the southern end of the swamp, and the creatures lair in such profusion that the area garners the name \"Wyrmbog.\" Dustwallow Marsh abuts the ocean on its east side, and the mixing of the waters makes a wide swath brackish. Off the coast is a rocky island, on which is perched the Alliance stronghold-city of Theramore.",maps={416},g={
+m(1445,{icon=132187,lore="A hot, fetid swampland, underground springs feed Dustwallow Marsh and keep it eternally wet and muddy. Mosquitoes buzz in the air. Trees dip fronds into the waters. The climate is home to a variety of predators, including alligators and murlocs.\n\nBlack dragons dwell in the southern end of the swamp, and the creatures lair in such profusion that the area garners the name \"Wyrmbog.\" Dustwallow Marsh abuts the ocean on its east side, and the mixing of the waters makes a wide swath brackish. Off the coast is a rocky island, on which is perched the Alliance stronghold-city of Theramore.",maps={416},g={
 h(-61,{isRaid=1,lvl=60,g={
 n(15552,{coords=14450776001700,g={
 i(21103,{awp=10900,b=1,phase=15,q=4,rwp=40003}),
@@ -4230,7 +4230,7 @@ r(16731,{awp=11101,b=1,crs={4368,16072},itemID=12718,learnedAt=300,q=2,requireSk
 r(16726,{b=1,cr=4364,itemID=12714,learnedAt=300,q=2,requireSkill=164}),
 r(16664,{b=1,cr=4366,itemID=12706,learnedAt=300,q=2,requireSkill=164}),
 i(20766,{crs={4391,4392,4393},q=1})})}}),
-m(1448,{lore="Once a wooded paradise, Felwood bears a ten-thousand-year-old curse. The trees, land and creatures are twisted and evil, violent and wild. Cursed ancients and furbolg maul any who come close, and satyrs hold depraved court near tainted moonwells. The animals within are mad and brutal and have no fear of humanoids. The undead and demons that survived the Third War fled here as well, and hide in the deep tangles. Felwood is a chaos of battling creatures, and blood soaks the ground. The infamous Shadow Council, a group of orc warlocks loyal to the Burning Legion, hides somewhere within.\n\nAlliance heroes, particularly druids, make forays into the cursed wood in attempts to destroy some of the larger menaces, root out the Shadow Council, and perhaps, some day, restore the land to its former legacy.",g={
+m(1448,{icon=136064,lore="Once a wooded paradise, Felwood bears a ten-thousand-year-old curse. The trees, land and creatures are twisted and evil, violent and wild. Cursed ancients and furbolg maul any who come close, and satyrs hold depraved court near tainted moonwells. The animals within are mad and brutal and have no fear of humanoids. The undead and demons that survived the Third War fled here as well, and hide in the deep tangles. Felwood is a chaos of battling creatures, and blood soaks the ground. The infamous Shadow Council, a group of orc warlocks loyal to the Burning Legion, hides somewhere within.\n\nAlliance heroes, particularly druids, make forays into the cursed wood in attempts to destroy some of the larger menaces, root out the Shadow Council, and perhaps, some day, restore the land to its former legacy.",g={
 h(-12,{
 ach(853,{
 crit(1499,{achID=43,id=1})})}),
@@ -4541,7 +4541,7 @@ r(19065,{cr=7112,itemID=15739,learnedAt=275,q=2,requireSkill=165,rwp=40003}),
 r(19080,{b=1,crs={7156,7158},itemID=15754,learnedAt=285,q=1,requireSkill=165,rwp=11101,u=2}),
 r(19071,{cr=7107,itemID=15744,learnedAt=280,q=2,requireSkill=165,rwp=40003}),
 r(17571,{awp=11101,coords={14480338006660,14480386006960},cr=7106,itemID=13491,learnedAt=280,q=2,requireSkill=171,rwp=40003})})}}),
-m(1444,{lore="Feralas is a rainforest surrounded by arid zones in southern Kalimdor. It is known for the mystery surrounding Dire Maul--a former city of the Highborne that remained hermetic and drew upon demonic energy to stay immortal. There is a strong Night Elf presence--both in Feathermoon Stronghold, the base of operations for the Sentinels, and in the numerous ruins scattered around the zones.",g={
+m(1444,{icon=132189,lore="Feralas is a rainforest surrounded by arid zones in southern Kalimdor. It is known for the mystery surrounding Dire Maul--a former city of the Highborne that remained hermetic and drew upon demonic energy to stay immortal. There is a strong Night Elf presence--both in Feathermoon Stronghold, the base of operations for the Sentinels, and in the numerous ruins scattered around the zones.",g={
 h(-12,{
 ach(849,{
 crit(1496,{achID=43,id=1})})}),
@@ -5004,8 +5004,8 @@ r(20051,{itemID=16243,learnedAt=290,q=1,requireSkill=333,rwp=50004}),
 r(18419,{isLimited=1,itemID=14483,learnedAt=275,q=1,requireSkill=197})}}),
 n(12029,{coords=14500532004260,g={
 s(124215,11308,{f=32,isLimited=1,lvl=44,q=2})}})})}}),
-m(1412,{lore="A land of windswept mesas and grassy plains, Mulgore is the tauren's ancestral homeland. Centaur often send raiding parties into Mulgore, and the tauren, now with the help of their Horde allies, beat them back. Tauren are naturally a nomadic people, and their tent cities are scattered across the landscape and change with the seasons and the weather.\n\nNow that they are members of the Horde, the tauren have constructed several permanent settlements, including fortified Dalsh-Beran and their capital of Thunder Bluff.",maps={8,9},g={
-m(462,{lore="Camp Narache is the starting area and town for the Tauren, which is located in southern Mulgore at the northern edge of the Red Cloud Mesa. Tauren Shamans will find their first totem quest here for the Earth Totem. Camp Narache is the main village of the Hawkwind Tribe, and its Chief is a member of that Tribe.",zoneTextAreaIDs={221},g={
+m(1412,{icon=132243,lore="A land of windswept mesas and grassy plains, Mulgore is the tauren's ancestral homeland. Centaur often send raiding parties into Mulgore, and the tauren, now with the help of their Horde allies, beat them back. Tauren are naturally a nomadic people, and their tent cities are scattered across the landscape and change with the seasons and the weather.\n\nNow that they are members of the Horde, the tauren have constructed several permanent settlements, including fortified Dalsh-Beran and their capital of Thunder Bluff.",maps={8,9},g={
+m(462,{icon=134174,lore="Camp Narache is the starting area and town for the Tauren, which is located in southern Mulgore at the northern edge of the Red Cloud Mesa. Tauren Shamans will find their first totem quest here for the Earth Totem. Camp Narache is the main village of the Hawkwind Tribe, and its Chief is a member of that Tribe.",zoneTextAreaIDs={221},g={
 h(-45,{
 q(752,{coords=14120442007600,isBreadcrumb=1,nextQuests={753},qg=2981,r=1,rwp=40003}),
 q(753,{coords=14120500008100,qg=2991,r=1,rwp=40003,sourceQuest=752,g={
@@ -5210,7 +5210,7 @@ r(7751,{itemID=6325,q=1,requireSkill=185}),
 r(7753,{itemID=6328,learnedAt=50,q=1,requireSkill=185})}}),
 n(3081,{coords=14120462005820,r=1,g={
 r(6414,{itemID=5484,learnedAt=35,q=1,requireSkill=185})}})})}}),
-m(1451,{lore="Silithus is a rough desert in the southwest end of Kalimdor. While Silithus today acts as the main working place of the Cenarion Circle, it was once the seat of the Aqiri Empire, known to the world as Ahn'Qiraj. Its gates were sealed off millennia ago by the Night Elves, but the silithid managed to regain some footage over Kalimdor. Today, the Cenarion Circle enlists both the Horde and the Alliance to help with their vigil.",maps={82},zoneTextAreaIDs={1377,3478},g={
+m(1451,{icon=134895,lore="Silithus is a rough desert in the southwest end of Kalimdor. While Silithus today acts as the main working place of the Cenarion Circle, it was once the seat of the Aqiri Empire, known to the world as Ahn'Qiraj. Its gates were sealed off millennia ago by the Night Elves, but the silithid managed to regain some footage over Kalimdor. Today, the Cenarion Circle enlists both the Horde and the Alliance to help with their vigil.",maps={82},zoneTextAreaIDs={1377,3478},g={
 h(-12,{
 ach(856,{
 crit(1502,{achID=43,id=1})})}),
@@ -5779,7 +5779,7 @@ i(20384,{crs={11698,11721,11722,11723,11724,11725,11726,11727,11728,11729,11730,
 s(130904,20408,{crs={11880,11881,11882,11883,14479,15201,15213,15541,15542},f=4,loc=40,lvl=60,q=2,rwp=70105}),
 s(130902,20406,{crs={11880,11881,11882,11883,14479,15201,15213,15541,15542},f=4,loc=41,lvl=60,q=2,rwp=70105}),
 s(130903,20407,{crs={11880,11881,11882,11883,14479,15201,15213,15541,15542},f=4,loc=42,lvl=60,q=2,rwp=70105})})}}),
-m(1442,{lore="The Stonetalon Mountains are craggy and forbidding. The air is usually hot, though violent rainstorms and severe winds cool the slopes and endanger travelers. The mountains are home to many fierce creatures, including hippogryphs, harpies, drakes, wyverns and kobolds. This region is inhospitable and extreme.",g={
+m(1442,{icon=132268,lore="The Stonetalon Mountains are craggy and forbidding. The air is usually hot, though violent rainstorms and severe winds cool the slopes and endanger travelers. The mountains are home to many fierce creatures, including hippogryphs, harpies, drakes, wyverns and kobolds. This region is inhospitable and extreme.",g={
 h(-12,{
 ach(847,{
 crit(1493,{achID=43,id=1})})}),
@@ -5971,7 +5971,7 @@ r(9273,{itemID=7561,learnedAt=165,q=1,requireSkill=202})}})}),
 h(-63,{
 r(13617,{crs={4028,4029,4030},itemID=11151,learnedAt=145,q=2,requireSkill=333,rwp=40300}),
 i(6840,{cr=6167,q=1})})}}),
-m(1446,{lore="The Tanaris Desert is vast and unexplored. It is a land of endless sands and cloudless skies. The southern Tanaris Desert is more mountainous than the north, boasting canyons and high bluffs. Numerous tunnels run beneath the sands, purportedly infested with the mysterious silithid. Other creatures in the desert include tallstriders, lions, kodo beasts, drakes and dragons — many the offspring of mighty Nozdormu, who is said to make this land his home.\n\nThe only bit of civilization is Gadgetzhan, a goblin trading post. Many Ironforge prospectors stock up on supplies here before heading out in search of the lost Titan city of Uldum.",maps={72,73},g={
+m(1446,{icon=132200,lore="The Tanaris Desert is vast and unexplored. It is a land of endless sands and cloudless skies. The southern Tanaris Desert is more mountainous than the north, boasting canyons and high bluffs. Numerous tunnels run beneath the sands, purportedly infested with the mysterious silithid. Other creatures in the desert include tallstriders, lions, kodo beasts, drakes and dragons — many the offspring of mighty Nozdormu, who is said to make this land his home.\n\nThe only bit of civilization is Gadgetzhan, a goblin trading post. Many Ironforge prospectors stock up on supplies here before heading out in search of the lost Titan city of Uldum.",maps={72,73},g={
 h(-12,{
 ach(851,{
 crit(1497,{achID=43,id=1})})}),
@@ -6311,7 +6311,7 @@ i(9252,{q=1,rwp=40100}),
 i(9249,{description="Unlocks the Captain's Chest located in one of the ships harboured at Lost Rigger's Cove.",q=2}),
 s(122806,9359,{f=23,lvl=40,q=3})}}),
 i(8483,{crs={5615,5616,5617,5618,5623,7805},q=1})})}}),
-m(1438,{lore="In the past few years, the night elves have moved their capital to an island off northwest Kalimdor. Here, the Circle of the Ancients and the wise druids pooled their power to create a great tree akin to the World Tree, but on a smaller scale.\n\nThey called this tree Teldrassil, meaning “Crown of the Earth,” and built their city of Darnassus atop it. The island takes the name of the tree as well, and a twilite forest now covers it.",maps={59,60,61},g={
+m(1438,{icon=132145,lore="In the past few years, the night elves have moved their capital to an island off northwest Kalimdor. Here, the Circle of the Ancients and the wise druids pooled their power to create a great tree akin to the World Tree, but on a smaller scale.\n\nThey called this tree Teldrassil, meaning “Crown of the Earth,” and built their city of Darnassus atop it. The island takes the name of the tree as well, and a twilite forest now covers it.",maps={59,60,61},g={
 m(460,{icon=236449,lore="Shadowglen is the starting area for night elves in the northeast part of Teldrassil, just north of Starbreeze Village. A small twilight field, bathed in a quiet dusk, the area is dominated by the great tree Aldrassil, which lies at the clearing's center. It has class trainers for all night elf classes. Another notable location is Shadowthread Cave, which lies in the region's extreme northwest. The area is ringed by mountains; the only gap is to the south, where the path headed to Dolanaar parts the mountain range.",maps={58},zoneTextAreaIDs={188,256,257},g={
 h(-45,{
 q(3519,{coords=14380546003300,lvl=2,qg=8584,r=2,rwp=40003,sourceQuest=4495}),
@@ -6538,7 +6538,7 @@ h(-63,{
 s(121750,7095,{coords={14380434003540,14380436002980,14380526005240},crs={2005,2029},f=4,loc=47,lvl=4,q=1,rwp=40003}),
 i(5206,{cr=3569,f=55,q=1}),
 s(121749,7094,{coords=14380454002460,cr=2030,f=28,lvl=5,q=1,rwp=40003})})}}),
-m(1413,{lore="The Barrens is a vast, arid savannah. Dust devils swirl across the dry land and canyons cut the earth. Despite its inhospitable nature, numerous trade routes, including the major Gold Road, cross the Barrens. Centaur raiding parties are a constant threat, as are lions and thunder lizards. The orcs and tauren drove the quilboar tribes out of their lands, and the creatures now lair in the Barrens.\n\nIronforge dwarves have discovered a great Titan ruin in this region, and an enormous dig site and settlement has sprung up around it. Called Bael Modan, this fortified city is a common stop for the caravans that trundle across the dusty landscape. The goblin city of Ratchet, full of clanging coins, shining lights and debauchery, sprawls on the Barrens' eastern coast.",g={
+m(1413,{icon=134172,lore="The Barrens is a vast, arid savannah. Dust devils swirl across the dry land and canyons cut the earth. Despite its inhospitable nature, numerous trade routes, including the major Gold Road, cross the Barrens. Centaur raiding parties are a constant threat, as are lions and thunder lizards. The orcs and tauren drove the quilboar tribes out of their lands, and the creatures now lair in the Barrens.\n\nIronforge dwarves have discovered a great Titan ruin in this region, and an enormous dig site and settlement has sprung up around it. Called Bael Modan, this fortified city is a common stop for the caravans that trundle across the dusty landscape. The goblin city of Ratchet, full of clanging coins, shining lights and debauchery, sprawls on the Barrens' eastern coast.",g={
 h(-12,{
 ach(750,{
 crit(1489,{achID=43,id=1})})}),
@@ -7168,7 +7168,7 @@ r(8240,{description="Can drop from any mob in the Barrens.",itemID=6663,learnedA
 r(8238,{description="Can drop from any mob in the Barrens.",itemID=6661,learnedAt=85,q=2,requireSkill=185}),
 i(5052,{cr=3444,q=1}),
 i(5103,{b=1,coords=14130448007880,cr=3472,lvl=10,q=1,r=1,rwp=40003})})}}),
-m(1441,{lore="This canyon desert gets its name from the innumerable sandstone spires that thrust up from the salt flats. Engineers have constructed bridges across the peaks of these towers, allowing travelers to cross the region without having to set foot on the ground below. The Thousand Needles is a dry and hot desert of salt. At its center is a stagnant lake ten times saltier than the ocean.\n\nResourceful goblins have discovered oil in the Scorched Basin, but they, a few scorpions, and the occasional centaur warband are the only signs of life in this parched land.",g={
+m(1441,{icon=132202,lore="This canyon desert gets its name from the innumerable sandstone spires that thrust up from the salt flats. Engineers have constructed bridges across the peaks of these towers, allowing travelers to cross the region without having to set foot on the ground below. The Thousand Needles is a dry and hot desert of salt. At its center is a stagnant lake ten times saltier than the ocean.\n\nResourceful goblins have discovered oil in the Scorched Basin, but they, a few scorpions, and the occasional centaur warband are the only signs of life in this parched land.",g={
 h(-12,{
 ach(846,{
 crit(1492,{achID=43,id=1})})}),
@@ -7368,7 +7368,7 @@ h(-388,{maps={1448,1452},zoneTextAreaID=1769,g={
 h(-12,{
 ach(944,{minReputation={576,42000}})}),
 h(-31,{
-faction(576,{OnTooltip=_.OnTooltipDB.ForTimbermawHold,g={
+faction(576,{icon=132183,OnTooltip=_.OnTooltipDB.ForTimbermawHold,g={
 crit(2014,{achID=942,id=1,phase=17,r=2}),
 crit(2014,{achID=943,id=1,phase=17,r=1})}})}),
 h(-45,{
@@ -7430,7 +7430,7 @@ r(23662,{b=1,itemID=19215,learnedAt=290,minReputation={576,9000},phase=13,q=1,re
 r(23663,{b=1,itemID=19218,learnedAt=300,minReputation={576,21000},phase=13,q=1,requireSkill=197}),
 r(23629,{b=1,itemID=19204,learnedAt=300,minReputation={576,21000},phase=13,q=1,requireSkill=164}),
 r(23704,{b=1,itemID=19327,learnedAt=300,minReputation={576,21000},phase=13,q=1,requireSkill=165})}})})}}),
-m(1449,{lore="Un'Goro Crater is a lush jungle in southern Kalimdor, isolated from the source as it shares borders with the deserts of Feralas and Silithus. Although its borders make Un'Goro Crater a rather isolated area, many challenges await players here as they explore the wide range of exotic fauna, from aggressive plant mobs to the mighty devilsaurs.\n\nMarshal's Refuge, the main questing hub in Un'Goro, is also a cradle of references to TV Show Land of the Lost: The last names of the main characters were Marshal, Williden Marshal and Hol'anyee Marshal are clear references to main characters Will and Holly Marshal, and Un'Goro's plot revolves around massive pylons scattered across the zone, also a central part of the plot in Land of the Lost.",maps={79},g={
+m(1449,{icon=132193,lore="Un'Goro Crater is a lush jungle in southern Kalimdor, isolated from the source as it shares borders with the deserts of Feralas and Silithus. Although its borders make Un'Goro Crater a rather isolated area, many challenges await players here as they explore the wide range of exotic fauna, from aggressive plant mobs to the mighty devilsaurs.\n\nMarshal's Refuge, the main questing hub in Un'Goro, is also a cradle of references to TV Show Land of the Lost: The last names of the main characters were Marshal, Williden Marshal and Hol'anyee Marshal are clear references to main characters Will and Holly Marshal, and Un'Goro's plot revolves around massive pylons scattered across the zone, also a central part of the plot in Land of the Lost.",maps={79},g={
 h(-12,{
 ach(854,{
 crit(1500,{achID=43,id=1})})}),
@@ -7615,7 +7615,7 @@ i(11116,{b=1,lvl=48,q=2,rwp=40003}),
 i(12809,{cr=6560,q=2}),
 i(20768,{crs={6557,6559,9477},q=1,sym={{"select","itemID",20769}}}),
 r(19097,{crs={6556,6557,6559,9477},itemID=15772,learnedAt=300,q=3,requireSkill=165})})}}),
-m(1452,{lore="Winterspring is a frosty valley in northern Kalimdor. This frigid zone is littered with night elven ruins, and serves as the primary home of the Blue Dragonflight in Kalimdor. The only settlement in Winterspring is Everlook, a Steamwheedle Cartel town that is neutral to both Horde and Alliance.",g={
+m(1452,{icon=132267,lore="Winterspring is a frosty valley in northern Kalimdor. This frigid zone is littered with night elven ruins, and serves as the primary home of the Blue Dragonflight in Kalimdor. The only settlement in Winterspring is Everlook, a Steamwheedle Cartel town that is neutral to both Horde and Alliance.",g={
 h(-12,{
 ach(857,{
 crit(1503,{achID=43,id=1})})}),
@@ -7841,16 +7841,16 @@ i(12431,{crs={7438,7439,7440,7441,7442,10738,10916},providers={{"i",12384}},q=1,
 i(12820,{crs={7438,7439,7440,7441,7442,10199,10738,10916},f=55,lvl=45,q=1}),
 i(21383,{b=1,crs={7438,7439,7440,7441,7442,10738,10916},description="Drops commonly from all Winterfall furbolgs, and can be turned in to the NPC named Salfa for Timbermaw Hold reputation. Each turn in requires 5 Winterfall Spirit Beads. Salfa can be found in the westernmost part of the zone, by the entrance to Timbermaw Hold.",q=1}),
 i(21928,{crs={7430,7431,7432,7433,7434,7443,7444,7445,7446},q=1})})}})}}),
-m(1415,{awp=10100,isContinent=1,lore="The Eastern Kingdoms are the eastern continents on the world of Azeroth. The Eastern Kingdoms is made up from a group of smaller continents (Azeroth, Khaz Modan and Lordaeron) formed from the original continent of Kalimdor following the Great Sundering. The Eastern Kingdoms lie to the east of the Great Sea and to the west of the Forbidding Sea. The central part of the Eastern Kingdoms is dominated by the Khaz Mountains and the Redridge Mountains. Both cover several zones.",maps={1463},g={
+m(1415,{awp=10100,icon=135748,isContinent=1,lore="The Eastern Kingdoms are the eastern continents on the world of Azeroth. The Eastern Kingdoms is made up from a group of smaller continents (Azeroth, Khaz Modan and Lordaeron) formed from the original continent of Kalimdor following the Great Sundering. The Eastern Kingdoms lie to the east of the Great Sea and to the west of the Forbidding Sea. The central part of the Eastern Kingdoms is dominated by the Khaz Mountains and the Redridge Mountains. Both cover several zones.",maps={1463},g={
 h(-12,{
 ach(42),
 ach(1676,{r=2}),
 ach(1677,{r=1,rwp=50004})}),
-m(1455,{isRaid=1,lore="Ironforge is the capital city of the dwarves, proud members of the Alliance. It is the ancestral home of the Bronzebeard dwarves. King Bronzebeard rules the kingdom of Khaz Modan from the throne room within the city. The Great Forge area gave the city its name.\n\nCarved into the stone heart of Khaz Modan, the mighty city of Ironforge is a testament to the dwarves' strength and resilience. The city is perhaps the most intricate of the Alliance cities, boasting many small passageways, shops built into the rock walls, and cavernous rooms. The feel of the city is a bustling, rowdy, and somewhat industrial one. However, it is predominantly safe-feeling and cozy; fires roar in the hearths of the inns and shops, and much dwarven laughing and frivolity is to be heard. Also, unlike Stormwind and Darnassus, the city is actually a massive cavern carved into the earth by the dwarves; the ceiling and floor are both hard stone.\n\nMainly because of the Deeprun Tram, linking Ironforge and Stormwind City, and the district of Tinker Town, Ironforge is one of the most racially diverse cities in the Alliance world. Dwarves predominate, of course, but you will find plenty of gnomes even outside of Tinker Town, and probably as many humans. You will find almost no night elves however, as they probably prefer more natural and open spaced environments.",g={
+m(1455,{icon=135757,isRaid=1,lore="Ironforge is the capital city of the dwarves, proud members of the Alliance. It is the ancestral home of the Bronzebeard dwarves. King Bronzebeard rules the kingdom of Khaz Modan from the throne room within the city. The Great Forge area gave the city its name.\n\nCarved into the stone heart of Khaz Modan, the mighty city of Ironforge is a testament to the dwarves' strength and resilience. The city is perhaps the most intricate of the Alliance cities, boasting many small passageways, shops built into the rock walls, and cavernous rooms. The feel of the city is a bustling, rowdy, and somewhat industrial one. However, it is predominantly safe-feeling and cozy; fires roar in the hearths of the inns and shops, and much dwarven laughing and frivolity is to be heard. Also, unlike Stormwind and Darnassus, the city is actually a massive cavern carved into the earth by the dwarves; the ceiling and floor are both hard stone.\n\nMainly because of the Deeprun Tram, linking Ironforge and Stormwind City, and the district of Tinker Town, Ironforge is one of the most racially diverse cities in the Alliance world. Dwarves predominate, of course, but you will find plenty of gnomes even outside of Tinker Town, and probably as many humans. You will find almost no night elves however, as they probably prefer more natural and open spaced environments.",g={
 h(-12,{awp=20001,g={
 ach(1837,{phase=17,providers={{"i",34484}},requireSkill=356})}}),
 h(-31,{
-faction(54,{OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=2}),
+faction(54,{icon=134164,OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=2}),
 faction(47,{icon=236444,OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=2})}),
 h(-32,{
 fp(6,{coords=14550556004800,cr=1573,r=2})}),
@@ -8121,7 +8121,7 @@ r(196,{c={1,2,3,7}}),
 r(198,{c={1,2,4,5,7,11}}),
 r(197,{c={1,2,3,7}}),
 r(199,{c={1,2,7,11}})}})}})}}),
-m(1954,{awp=20003,isRaid=1,lore="Silvermoon City is the capital city of the blood elves. It is located in Eversong Woods, next to the tainted Dead Scar.",phase=17,g={
+m(1954,{awp=20003,icon=135761,isRaid=1,lore="Silvermoon City is the capital city of the blood elves. It is located in Eversong Woods, next to the tainted Dead Scar.",phase=17,g={
 h(-31,{
 faction(911,{OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=1})}),
 h(-44,{
@@ -8316,7 +8316,7 @@ r(201,{c={1,2,3,4,8,9}}),
 r(200,{c={1,2,3}}),
 r(2567,{c={1,3,4}}),
 r(202,{c={1,2,3}})}})}})}}),
-m(1453,{isRaid=1,lore="Stormwind City is the capital city of the Alliance. It is located in the northwestern part of Elwynn Forest.\n\nDuring the First War, the Kingdom of Azeroth, including its capital, Stormwind Keep, was utterly destroyed by the Horde and its survivors fled to Lordaeron. After the orcs were defeated at the Dark Portal at the end of the Second War, it was decided that the city would be rebuilt. The nobles of Stormwind assembled a team of the most skilled and ingenious stonemasons and architects they could find--which later turned sour and led to the rise of the Defias.\n\nWith the fall of the northern kingdoms, Stormwind is by far the most populated city in the world. It serves in many ways as the cultural and trade center of the Alliance, even with remote access to the sea. It is home to the Academy of Arcane Sciences, the only wizarding school in Eastern Kingdoms, as well as SI:7, a rogue intelligence organization.",zoneTextAreaIDs={1519,2918},g={
+m(1453,{icon=135763,isRaid=1,lore="Stormwind City is the capital city of the Alliance. It is located in the northwestern part of Elwynn Forest.\n\nDuring the First War, the Kingdom of Azeroth, including its capital, Stormwind Keep, was utterly destroyed by the Horde and its survivors fled to Lordaeron. After the orcs were defeated at the Dark Portal at the end of the Second War, it was decided that the city would be rebuilt. The nobles of Stormwind assembled a team of the most skilled and ingenious stonemasons and architects they could find--which later turned sour and led to the rise of the Defias.\n\nWith the fall of the northern kingdoms, Stormwind is by far the most populated city in the world. It serves in many ways as the cultural and trade center of the Alliance, even with remote access to the sea. It is home to the Academy of Arcane Sciences, the only wizarding school in Eastern Kingdoms, as well as SI:7, a rogue intelligence organization.",zoneTextAreaIDs={1519,2918},g={
 h(-30,{
 exp(5150,{collectible=false}),
 exp(6292,{collectible=false}),
@@ -8324,7 +8324,7 @@ exp(5390,{collectible=false}),
 exp(5148,{collectible=false}),
 exp(10523,{collectible=false})}),
 h(-31,{
-faction(72,{OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=2})}),
+faction(72,{icon=134167,OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=2})}),
 h(-32,{
 fp(2,{coords=14530662006240,cr=352,r=2})}),
 h(-44,{
@@ -9369,9 +9369,9 @@ r(201,{c={1,2,3,4,8,9}}),
 r(200,{c={1,2,3}}),
 r(227,{c={1,3,5,7,8,9,11}}),
 r(202,{c={1,2,3}})}})}})}}),
-m(1458,{isRaid=1,lore="The Undercity is the capital city of the Forsaken undead of the Horde.\n\nFar beneath the ruined Capital City of the kingdom of Lordaeron, its royal crypts were turned into a bastion of evil and undeath. Originally intended by Prince Arthas to be the Scourge's seat of power, the budding \"Undercity\" was abandoned when Arthas was recalled to aid the Lich King in the distant Northrend. In Arthas' absence, the Dark Lady, Sylvanas Windrunner, led the rebel Forsaken to the Undercity, and claimed it for her own. Since taking up residence, the Forsaken worked to complete the Undercity's construction by dredging the twisted maze of catacombs, tombs, and dungeons that Arthas began.",g={
+m(1458,{icon=135766,isRaid=1,lore="The Undercity is the capital city of the Forsaken undead of the Horde.\n\nFar beneath the ruined Capital City of the kingdom of Lordaeron, its royal crypts were turned into a bastion of evil and undeath. Originally intended by Prince Arthas to be the Scourge's seat of power, the budding \"Undercity\" was abandoned when Arthas was recalled to aid the Lich King in the distant Northrend. In Arthas' absence, the Dark Lady, Sylvanas Windrunner, led the rebel Forsaken to the Undercity, and claimed it for her own. Since taking up residence, the Forsaken worked to complete the Undercity's construction by dredging the twisted maze of catacombs, tombs, and dungeons that Arthas began.",g={
 h(-31,{
-faction(68,{OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=1})}),
+faction(68,{icon=134179,OnTooltip=_.OnTooltipDB.RuneclothTurnIns,r=1})}),
 h(-32,{
 fp(11,{coords=14580636004860,cr=4551,r=1})}),
 h(-44,{
@@ -9590,7 +9590,7 @@ r(1180,{c={1,3,4,5,7,8,9,11}}),
 r(201,{c={1,2,3,4,8,9}}),
 r(200,{c={1,2,3}}),
 r(202,{c={1,2,3}})}})}})}}),
-m(1416,{lore="Alterac Mountains is the location of the former nation of Alterac and the city-state of Dalaran, and its chief settlements included Alterac City, Dalaran and Strahnbrad. The central mountains have been overrun by ogres, while the organization called the Syndicate controls Strahnbrad and other areas. Dalaran was enclosed within an impregnable magic shell before the city was lifted in the air and moved to Northrend. A high, wooded region, the Alterac Mountains see much rainfall and its skies are constantly overcast. Crushridge ogres and the Syndicate, a wicked group of rogues led by fallen human nobles, clash repeatedly for control of this land.",g={
+m(1416,{icon=135833,lore="Alterac Mountains is the location of the former nation of Alterac and the city-state of Dalaran, and its chief settlements included Alterac City, Dalaran and Strahnbrad. The central mountains have been overrun by ogres, while the organization called the Syndicate controls Strahnbrad and other areas. Dalaran was enclosed within an impregnable magic shell before the city was lifted in the air and moved to Northrend. A high, wooded region, the Alterac Mountains see much rainfall and its skies are constantly overcast. Crushridge ogres and the Syndicate, a wicked group of rogues led by fallen human nobles, clash repeatedly for control of this land.",g={
 h(-12,{
 ach(760,{rwp=40003,g={
 crit(1277,{achID=42,id=1})}})}),
@@ -9761,7 +9761,7 @@ i(3745,{cr=2358,q=1,rwp=40003}),
 s(117407,1602,{coords={14160422002880,14160428003100,14160442003380,14160444003040},cr=2287,f=21,lvl=34,q=3,rwp=40003}),
 i(3703,{cr=2440,f=55,q=1}),
 s(120301,5245,{coords={14160278004060,14160308003160,14160336004060},cr=2358,f=27,lvl=29,q=2,r=1,rwp=40003})})}}),
-m(1417,{lore="The Arathi Highlands are located in southeastern Lordaeron, east of Hillsbrad Foothills and south of the Hinterlands. It is a flat but craggy region that has traditionally been the home of the humans of Arathor, who gave the region its name. The main hubs of activity are now Refuge Pointe and Hammerfall, which houses bases for Alliance and Horde, respectively. The large city of Stromgarde lies in ruins to the southwest, and pockets of Syndicate resistance dot the land. The Boulderfist Orges also infest Arathor, and prove to be a constant threat to the Alliance, Horde, and Syndicate factions vying for supremacy.",g={
+m(1417,{icon=136024,lore="The Arathi Highlands are located in southeastern Lordaeron, east of Hillsbrad Foothills and south of the Hinterlands. It is a flat but craggy region that has traditionally been the home of the humans of Arathor, who gave the region its name. The main hubs of activity are now Refuge Pointe and Hammerfall, which houses bases for Alliance and Horde, respectively. The large city of Stromgarde lies in ruins to the southwest, and pockets of Syndicate resistance dot the land. The Boulderfist Orges also infest Arathor, and prove to be a constant threat to the Alliance, Horde, and Syndicate factions vying for supremacy.",g={
 h(-12,{
 ach(761,{
 crit(1278,{achID=42,id=1})})}),
@@ -10024,7 +10024,7 @@ s(117239,1297,{crs={2553,2577},f=4,loc=42,lvl=26,q=2,rwp=40003}),
 s(120134,5040,{collectible=false,coords=14170636008420,cr=2557,f=20,lvl=27,q=1,rwp=40003}),
 s(118672,3345,{coords={14170196006700,14170218006240,14170228006380},cr=2591,f=4,loc=40,lvl=32,q=2}),
 i(4480,{crs={2572,2573,2574,2762},f=55,lvl=25,q=1})})}}),
-m(1418,{lore="The Badlands is a region in Khaz Modan accessed via the Searing Gorge to the west and Loch Modan to the north.\n\nThe Badlands are a cracked desert of dry earth, scattered boulders, and winding canyons. Dark Iron dwarves clash with ogres and drakes, while Horde orcs man a fortress to keep watch on their renegade brethren in the eastern lands. Ironforge prospectors search this desolate land for Titan artifacts, inspired by the recently unearthed Uldaman — an immense ruin that held the first clues to the dwarves' lofty origins. Stonevault troggs, released after millennia of slumber, slaughtered the explorers and viciously defend their stolen city.",g={
+m(1418,{icon=134154,lore="The Badlands is a region in Khaz Modan accessed via the Searing Gorge to the west and Loch Modan to the north.\n\nThe Badlands are a cracked desert of dry earth, scattered boulders, and winding canyons. Dark Iron dwarves clash with ogres and drakes, while Horde orcs man a fortress to keep watch on their renegade brethren in the eastern lands. Ironforge prospectors search this desolate land for Titan artifacts, inspired by the recently unearthed Uldaman — an immense ruin that held the first clues to the dwarves' lofty origins. Stonevault troggs, released after millennia of slumber, slaughtered the explorers and viciously defend their stolen city.",g={
 h(-12,{
 ach(765,{
 crit(1279,{achID=42,id=1})})}),
@@ -10238,7 +10238,7 @@ i(1993,{cr=2907,f=52,lvl=31,q=2}),
 s(119765,4616,{collectible=false,crs={2739,2740,2743},f=2,q=1,rwp=40003}),
 i(4640,{cr=2944,q=1,rwp=40003}),
 s(118107,2624,{coords={14180094008540,14180096007860},cr=2718,f=4,loc=40,lvl=37,q=2,rwp=40003})})}}),
-m(33,{lore="Blackrock Mountain is a zone between the Burning Steppes and the Searing Gorge, linking the two regions. This zone is deceptively small and appears empty when first entered - however, it is among the most dangerous places in Azeroth. It was hotly contested between the forces of Ragnaros and his Dark Iron servants on one side and the black dragon Nefarian and his orc minions on the other. This is one of the most important areas in World of Warcraft lore.",lvl=40,maps={34,35},zoneTextAreaID=25,g={
+m(33,{icon=134153,lore="Blackrock Mountain is a zone between the Burning Steppes and the Searing Gorge, linking the two regions. This zone is deceptively small and appears empty when first entered - however, it is among the most dangerous places in Azeroth. It was hotly contested between the forces of Ragnaros and his Dark Iron servants on one side and the black dragon Nefarian and his orc minions on the other. This is one of the most important areas in World of Warcraft lore.",lvl=40,maps={34,35},zoneTextAreaID=25,g={
 h(-46,{
 n(9026,{coords={350362003620,350370002820,350406003780},g={
 r(18422,{b=1,itemID=14486,learnedAt=275,q=3,requireSkill=197})}}),
@@ -10253,7 +10253,7 @@ h(-55,{
 n(16033,{coords=330631004440,providers={{"i",22115}},g={
 h(-55,{awp=11101,description="Available if a specific Quest (8996) has been completed.",rwp=40003,sourceQuest=8996,u_sqs=1,g={
 i(22057,{b=1,q=1})}})}})})}}),
-m(1419,{lore="The Blasted Lands bear that name for a reason: they were twisted by the magic that brought the Dark Portal into being, spewing the rampaging Horde into Azeroth.\n\nThis wasted desert of red clay is home to the original Dark Portal. The portal still stands, and leads to Outland — the remains of the orcs' sundered homeworld, Draenor. Nethergarde Keep, a Stormwind fortress of dour mages and paladins, keeps watch over the portal and the demons and ogres that would abuse its power.\n\nNow, the wretched land hosts few inhabitants and no significant settlements. Magic that leaked through the Dark Portal warped the Blasted Lands, leaving an infertile desert landscape. Hardy desert species like Basilisks, Scorpions and Hyenas have since colonized the area. The red rocks of the region do not come by their color naturally. The original tan color was transmuted into the unearthly crimson by searing heat and chaotic energies when the Dark Portal was destroyed.",g={
+m(1419,{icon=136216,lore="The Blasted Lands bear that name for a reason: they were twisted by the magic that brought the Dark Portal into being, spewing the rampaging Horde into Azeroth.\n\nThis wasted desert of red clay is home to the original Dark Portal. The portal still stands, and leads to Outland — the remains of the orcs' sundered homeworld, Draenor. Nethergarde Keep, a Stormwind fortress of dour mages and paladins, keeps watch over the portal and the demons and ogres that would abuse its power.\n\nNow, the wretched land hosts few inhabitants and no significant settlements. Magic that leaked through the Dark Portal warped the Blasted Lands, leaving an infertile desert landscape. Hardy desert species like Basilisks, Scorpions and Hyenas have since colonized the area. The red rocks of the region do not come by their color naturally. The original tan color was transmuted into the unearthly crimson by searing heat and chaotic energies when the Dark Portal was destroyed.",g={
 h(-12,{
 ach(766,{
 crit(1280,{achID=42,id=1})})}),
@@ -10386,7 +10386,7 @@ i(8393,{crs={5988,8301},q=1,rwp=40003}),
 i(8391,{crs={5984,5985,8300},q=1,rwp=40003}),
 i(18665,{c={5},crs={8716,8717,8718,12396,12397},f=53,lvl=60,q=4,rwp=40003}),
 i(8396,{crs={5982,8299},q=1,rwp=40003})})}}),
-m(1428,{lore="The Burning Steppes hold the only accessible land passage from the Kingdom of Stormwind to Khaz Modan and Lordaeron. The highway is thus well traveled, but still very dangerous. Now virtually abandoned by the Kingdom of Stormwind, the Burning Steppes is controlled by minions of the black dragonflight and agents of the firelord Ragnaros.\n\nThis rugged region is full of craggy foothills, scattered boulders and warring factions. Rivers of lava dot the landscape, as well as charred earth and burning ruins. The sky is a red hue here, due to sporadic eruptions from Blackrock Mountain. Blackrock Spire, an orc stronghold in the Second War, stands proud and defiant among the mountains. Dark Iron dwarves control the fortress's deeps, though rumor has it that Ragnaros the Fire Lord still broods in the shadows. Black dragons under Nefarion hold the spire's upper levels, and the two groups battle constantly for supremacy. The surrounding countryside is home to Blackrock orcs and Fire-Gut ogres, all brutal castoffs from the Second War. The Molten Span, a massive stone edifice in the north, bridges a river of fire and leads to Khaz Modan.",g={
+m(1428,{icon=135830,lore="The Burning Steppes hold the only accessible land passage from the Kingdom of Stormwind to Khaz Modan and Lordaeron. The highway is thus well traveled, but still very dangerous. Now virtually abandoned by the Kingdom of Stormwind, the Burning Steppes is controlled by minions of the black dragonflight and agents of the firelord Ragnaros.\n\nThis rugged region is full of craggy foothills, scattered boulders and warring factions. Rivers of lava dot the landscape, as well as charred earth and burning ruins. The sky is a red hue here, due to sporadic eruptions from Blackrock Mountain. Blackrock Spire, an orc stronghold in the Second War, stands proud and defiant among the mountains. Dark Iron dwarves control the fortress's deeps, though rumor has it that Ragnaros the Fire Lord still broods in the shadows. Black dragons under Nefarion hold the spire's upper levels, and the two groups battle constantly for supremacy. The surrounding countryside is home to Blackrock orcs and Fire-Gut ogres, all brutal castoffs from the Second War. The Molten Span, a massive stone edifice in the north, bridges a river of fire and leads to Khaz Modan.",g={
 h(-12,{
 ach(775,{
 crit(1281,{achID=42,id=1})})}),
@@ -10515,7 +10515,7 @@ r(19075,{awp=11101,coords={14280348003630,14280360003660},cr=7027,itemID=15748,l
 r(19100,{awp=11101,coords={14280348003630,14280360003660},cr=7029,itemID=15774,learnedAt=300,q=2,requireSkill=165,rwp=40003}),
 r(19059,{coords={14280804004580,14280836004000},cr=7035,description="Drops from Firegut Brutes, which are found around Dreadmaul Rock and inside the Firegut Furnace cavern. The entrance to Firegut Furnace is at the southwestern side of Dreadmaulk Rock. Firegut Ogre Mages very often spawn in place of Firegut Brutes.",itemID=15732,learnedAt=270,q=2,requireSkill=165,rwp=40003}),
 r(17552,{cr=7027,itemID=13476,learnedAt=255,q=2,requireSkill=171,rwp=40003})})}}),
-m(1430,{lore="Deadwind Pass is a haunted forest and canyon on the edges of the Kingdom of Stormwind in the southern Eastern Kingdoms. Serving as borders between Duskwood and Swamp of Sorrows, evil magic can be felt all through the zone, the trees are all but dead, and very few wildlife and ogres can be found in the zone. Travelers are advised to go through the pass fast, as they might fall to the zone's foreboding magic.\n\nTrivia:\nMedivh, the last Guardian, made Deadwind Pass his final place. The tower of Karazhan to the south served as his bastion until his final days.\n\nThe Karazhan Crypts can be explored by players who kill themselves and traverse the gates as a ghost. The crypt is filled to the brim with disturbing content, the most disturbing being a pool filled with human bodies hanged upside down and roped to chains. This area became known to players as the Upside-Down Sinners.",maps={41,43,44,45},g={
+m(1430,{icon=136147,lore="Deadwind Pass is a haunted forest and canyon on the edges of the Kingdom of Stormwind in the southern Eastern Kingdoms. Serving as borders between Duskwood and Swamp of Sorrows, evil magic can be felt all through the zone, the trees are all but dead, and very few wildlife and ogres can be found in the zone. Travelers are advised to go through the pass fast, as they might fall to the zone's foreboding magic.\n\nTrivia:\nMedivh, the last Guardian, made Deadwind Pass his final place. The tower of Karazhan to the south served as his bastion until his final days.\n\nThe Karazhan Crypts can be explored by players who kill themselves and traverse the gates as a ghost. The crypt is filled to the brim with disturbing content, the most disturbing being a pool filled with human bodies hanged upside down and roped to chains. This area became known to players as the Upside-Down Sinners.",maps={41,43,44,45},g={
 h(-12,{
 ach(777,{
 crit(1282,{achID=42,id=1})})}),
@@ -10547,7 +10547,7 @@ q(6661,{lvl=10,qg=12997,r=2,g={
 qo(1,{cr=13016,providers={{"i",17117}}})}}),
 q(6662,{lvl=10,qg=12997,qi=17118,r=2,sourceQuest=6661,g={
 i(17119,{f=55,lvl=5,q=1})}})})}}),
-m(1426,{lore="Dun Morogh is home to both the gnomes of Gnomeregan and the Ironforge dwarves and is the location of the major city of Ironforge. The Khaz Modan mountains surround Dun Morogh on all sides, making it accessible only by certain passes that are currently watched over by dwarven troops.\n\nThe center of dwarven culture and ingenuity, Dun Morogh holds the capital of Ironforge. The region is snow-swept and forested, with gray, craggy mountains and slinking wolves. Troggs recently overran Gnomeregan, the gnomes' former capital, and drove its citizens to Ironforge. Frostmane trolls menace dwarven patrols. Several villages and towns dot the landscape, and though the trade routes can be perilous, dwarven mountaineers and warriors keep their settlements safe.",maps={29,31,469,470},g={
+m(1426,{icon=132248,lore="Dun Morogh is home to both the gnomes of Gnomeregan and the Ironforge dwarves and is the location of the major city of Ironforge. The Khaz Modan mountains surround Dun Morogh on all sides, making it accessible only by certain passes that are currently watched over by dwarven troops.\n\nThe center of dwarven culture and ingenuity, Dun Morogh holds the capital of Ironforge. The region is snow-swept and forested, with gray, craggy mountains and slinking wolves. Troggs recently overran Gnomeregan, the gnomes' former capital, and drove its citizens to Ironforge. Frostmane trolls menace dwarven patrols. Several villages and towns dot the landscape, and though the trade routes can be perilous, dwarven mountaineers and warriors keep their settlements safe.",maps={29,31,469,470},g={
 m(427,{icon=236444,lore="Coldridge Valley is the starting area for young dwarven recruits, and contains the base camp of Anvilmar. It is located in the southwestern corner of Dun Morogh, and is linked to the greater area by Coldridge Pass to the northeast.",maps={28,428},zoneTextAreaIDs={132,800,77},g={
 h(-45,{
 q(170,{coords=14260296007120,qg=713,r=2,rwp=40003,sourceQuest=179,g={
@@ -10827,7 +10827,7 @@ s(117693,2066,{coords={14260766005800,14260782005220},cr=1115,f=21,lvl=3,q=1,rwp
 s(117725,2114,{coords={14260330004500,14260360003880},cr=1133,f=4,loc=42,lvl=3,q=1,rwp=40003}),
 s(117691,2064,{coords={14260694005880,14260800005760},cr=1118,f=23,lvl=6,q=1,rwp=40003}),
 s(120720,5767,{coords={14260466004060,14260490004260,14260498003720},cr=1397,f=4,loc=42,lvl=4,q=1,rwp=40003})})}}),
-m(1431,{lore="Duskwood is a zone in Southern Eastern Kingdoms, warped and cursed due to the Scythe of Elune. Beneath the eternal blanket of darkness which gave Duskwood its current name, the Scythe's effects have transformed what was once a beautiful part of Elwynn Forest into a land covered in gnarled trees and inhabited by the hideous undead and extradimensional Worgen, brought along with the black fog hanging over the woods. Ogres moving in from Deadwind Pass have brought up even more problems.",g={
+m(1431,{icon=132203,lore="Duskwood is a zone in Southern Eastern Kingdoms, warped and cursed due to the Scythe of Elune. Beneath the eternal blanket of darkness which gave Duskwood its current name, the Scythe's effects have transformed what was once a beautiful part of Elwynn Forest into a land covered in gnarled trees and inhabited by the hideous undead and extradimensional Worgen, brought along with the black fog hanging over the woods. Ogres moving in from Deadwind Pass have brought up even more problems.",g={
 h(-12,{
 ach(778,{
 crit(1284,{achID=42,id=1})})}),
@@ -11084,7 +11084,7 @@ s(117068,880,{coords={14310208004680,14310806005960},cr=202,f=28,lvl=18,q=2,rwp=
 s(118687,3360,{b=1,cr=412,f=1,lvl=25,q=1,rwp=40003}),
 s(117081,899,{coords={14310188002780,14310288002960},cr=217,f=20,lvl=14,q=2,rwp=40003}),
 s(117094,920,{coords={14310236007160,14310498007780},crs={215,909},f=23,lvl=20,q=2,rwp=40003})})}}),
-m(1423,{lore="Eastern Plaguelands is heavily-ravaged from the Scourge. The Argent Dawn has made some progress after The Lich King's defeat, but the zone is still full of Undead. Players explore Eastern Plaguelands primarily through escorting a Worgen merchant, Fiona, and her band of merry travelers she picks up along the way. The Plaguelands are the site for some of the most gripping storylines, including the Battle for Darrowshire and the fate of the Stratholme residents.",g={
+m(1423,{icon=136144,lore="Eastern Plaguelands is heavily-ravaged from the Scourge. The Argent Dawn has made some progress after The Lich King's defeat, but the zone is still full of Undead. Players explore Eastern Plaguelands primarily through escorting a Worgen merchant, Fiona, and her band of merry travelers she picks up along the way. The Plaguelands are the site for some of the most gripping storylines, including the Battle for Darrowshire and the fate of the Stratholme residents.",g={
 h(-12,{
 ach(771,{
 crit(8749,{achID=771,id=1}),
@@ -11532,8 +11532,8 @@ r(17555,{crs={9449,9450,9451,9452},itemID=13479,learnedAt=270,q=2,requireSkill=1
 r(17578,{awp=11101,coords={14230410005020,14230678003980,14230836004400},crs={8546,8550},itemID=13499,learnedAt=290,q=2,requireSkill=171,rwp=40003}),
 i(12811,{cr=12339,description="Can drop from any Scarlet Crusade member in Stratholme in addition to the Scarlet Oracle and the Crimson Elite in the Plaguelands.",q=2}),
 r(19833,{awp=11101,coords={14230654002260,14230688002060,14230728001520},cr=8561,description="Can kill Mossflayer Scout and Mossflayer Cannibal to get Shadowhunters.",itemID=16056,learnedAt=300,q=2,requireSkill=202,rwp=40003})})}}),
-m(1429,{lore="Elwynn Forest is the starting zone for Human characters. It is a lush valley with farmers and loggers, with Stormwind City at its center. The mines are infested by kobolds and the farmlands have been taken over by the Defias.",g={
-m(425,{lore="Northshire was the pride of Stormwind's vineyards until recently when Defias bandits drove off the farmers and occupied the farm and fields. This is where the human starting area is located, though the serene valley is visited by adventurers from all over the world.",zoneTextAreaIDs={9,59,24,34},g={
+m(1429,{icon=132261,lore="Elwynn Forest is the starting zone for Human characters. It is a lush valley with farmers and loggers, with Stormwind City at its center. The mines are infested by kobolds and the farmlands have been taken over by the Defias.",g={
+m(425,{icon=134167,lore="Northshire was the pride of Stormwind's vineyards until recently when Defias bandits drove off the farmers and occupied the farm and fields. This is where the human starting area is located, though the serene valley is visited by adventurers from all over the world.",zoneTextAreaIDs={9,59,24,34},g={
 h(-45,{
 q(783,{coords=14290481004290,qg=823,r=2,rwp=40003}),
 q(6,{coords=14290481004290,lvl=2,qg=823,r=2,rwp=40003,sourceQuest=18,g={
@@ -11787,7 +11787,7 @@ s(117185,1195,{coords={14290380008700,14290400008380,14290416007880},cr=475,f=24
 i(1399,{cr=476,f=55,q=1,rwp=40003}),
 s(116995,781,{coords={14290238009160,14290266008960,14290276009540,14290280008680},crs={97,478},f=23,lvl=4,q=1,rwp=40003}),
 i(1972,{b=1,crs={116,474,880,6846,6866,6927},lvl=8,q=1})})}}),
-m(1941,{awp=20003,lore="Eversong Woods is the starter zone for the Blood Elf race. It is a golden forest with typical high elf buildings. In the center of the map is a blighted strip known as the Dead Scar, a remnant from Arthas' battle against the High Elves. Quests involve learning about the blood elves' rich history, decadent lifestyle, and their struggles to keep the Dead Scar from growing.",phase=17,g={
+m(1941,{awp=20003,icon=132227,lore="Eversong Woods is the starter zone for the Blood Elf race. It is a golden forest with typical high elf buildings. In the center of the map is a blighted strip known as the Dead Scar, a remnant from Arthas' battle against the High Elves. Quests involve learning about the blood elves' rich history, decadent lifestyle, and their struggles to keep the Dead Scar from growing.",phase=17,g={
 m(467,{icon=135761,lore="Sunstrider Isle is an island located in northwestern Eversong Woods. After the Third War, no elf was alive on the isle. It was through here that the red dragon Korialstrasz flew over when Prince Kael'thas destroyed the corrupted Sunwell. By the year 25, the isle was reclaimed and thriving.",zoneTextAreaIDs={3431},g={
 h(-45,{awp=11201,g={
 q(8336,{coords=19410383001910,lvl=2,qg=15296,races={10},rwp=60002,sourceQuest=8326,g={
@@ -12166,7 +12166,7 @@ r(201,{c={1,2,3,4,8,9}}),
 r(200,{c={1,2,3}}),
 r(2567,{c={1,3,4}}),
 r(202,{c={1,2,3}})}})}})}}),
-m(1942,{awp=20003,lore="Ghostlands is a low-level zone focusing on the alliance between the Blood Elves and Forsaken in pushing back the Scourge's presence. It is dark and shadowy with corruption throughout the land, culminating in Deathholme. It is also the site of the ancient Amani troll empire and the low-level reputation hub of Tranquillien.",lvl=10,maps={96},phase=17,g={
+m(1942,{awp=20003,icon=132182,lore="Ghostlands is a low-level zone focusing on the alliance between the Blood Elves and Forsaken in pushing back the Scourge's presence. It is dark and shadowy with corruption throughout the land, culminating in Deathholme. It is also the site of the ancient Amani troll empire and the low-level reputation hub of Tranquillien.",lvl=10,maps={96},phase=17,g={
 h(-12,{
 ach(858,{
 crit(1551,{achID=42,id=1})})}),
@@ -12460,7 +12460,7 @@ i(27669,{coords={19420338006460,19420403007110,19420681004250},crs={16354,16355}
 i(22641,{crs={16301,16302},q=1,r=1}),
 i(22642,{crs={16303,16305,16307,16308},q=1,r=1}),
 i(22597,{b=1,crs={16314,16315},lvl=15,q=1,r=1})})}}),
-m(1424,{lore="Hillsbrad Foothills is a mid-level zone most suitable for players around level 25. The hills are home to the towns of Southshore and Hillsbrad Fields (Alliance), and Tarren Mill (Horde). Some notable locations, such as Durnholde Keep and Azurelode Mine can also be found here. Since this area lies outside of Thoradin's Wall, it is considered as a crossroads between Alliance and Horde players, which makes combat between the two factions likely.\n\nHillsbrad is relatively safe and stable. Its hills are green and pastoral, its meadows fertile and its soil rich. Humans loyal to the Alliance control Hillsbrad from the town of Southshore, though the Syndicate, murlocs and Forsaken threaten their serenity.",g={
+m(1424,{icon=132487,lore="Hillsbrad Foothills is a mid-level zone most suitable for players around level 25. The hills are home to the towns of Southshore and Hillsbrad Fields (Alliance), and Tarren Mill (Horde). Some notable locations, such as Durnholde Keep and Azurelode Mine can also be found here. Since this area lies outside of Thoradin's Wall, it is considered as a crossroads between Alliance and Horde players, which makes combat between the two factions likely.\n\nHillsbrad is relatively safe and stable. Its hills are green and pastoral, its meadows fertile and its soil rich. Humans loyal to the Alliance control Hillsbrad from the town of Southshore, though the Syndicate, murlocs and Forsaken threaten their serenity.",g={
 h(-12,{
 ach(772,{
 crit(1287,{achID=42,id=1})})}),
@@ -12738,7 +12738,7 @@ s(119857,4723,{coords={14240706007560,14240714008140},cr=2346,f=4,loc=46,lvl=24,
 r(6688,{cr=2264,itemID=5772,learnedAt=115,q=1,requireSkill=197}),
 s(117360,1485,{coords={14240318003520,14240342004820,14240366004000},crs={232,2266,2403,2451},f=29,lvl=20,q=0,rwp=40003}),
 r(3188,{cr=2373,itemID=6211,learnedAt=150,q=1,requireSkill=171})})}}),
-m(1957,{awp=20400,lore="The Isle of Quel'Danas is an island located north of Eversong Woods. It is most commonly reached by the direct portal from Shattrath City. It is the major daily quest hub for the Shattered Sun Offensive, a group of Aldor and Scryers working together to reclaim the island from Kael'thas, who reactivated the Sunwell.",phase=21,g={
+m(1957,{awp=20400,icon=132188,lore="The Isle of Quel'Danas is an island located north of Eversong Woods. It is most commonly reached by the direct portal from Shattrath City. It is the major daily quest hub for the Shattered Sun Offensive, a group of Aldor and Scryers working together to reclaim the island from Kael'thas, who reactivated the Sunwell.",phase=21,g={
 h(-12,{
 ach(868,{
 crit(1796,{achID=42,id=1})}),
@@ -13443,7 +13443,7 @@ s(144347,34391,{b=1,cost={{"i",34209,1},{"i",34664,1}},f=5,loc=41,lvl=70,q=4}),
 s(144345,34389,{b=1,cost={{"i",34193,1},{"i",34664,1}},f=7,loc=41,lvl=70,q=4}),
 s(144363,34407,{b=1,cost={{"i",34351,1},{"i",34664,1}},f=5,loc=44,lvl=70,q=4}),
 s(144354,34398,{b=1,cost={{"i",34212,1},{"i",34664,1}},f=5,loc=42,lvl=70,q=4})}})})}}),
-m(1432,{lore="Loch Modan is a large area east of Dun Morogh, situated in eastern Khaz Modan. It is known for its temperate climate, abandoned archaeological dig site and, until the cataclysm, the huge lake from which the region takes its name. The gray and rugged Khaz Modan mountains rise up on all sides around the loch, and the hills are lightly wooded with pine and birch.\n\nLoch Modan is heavily populated by hostile troggs, unearthed from caves below ground by the dwarven digs. They have since settled in the surrounding mountainous area and built crude camps and caves from which to strike at passing travelers. Other dangers include dangerous wildlife, aggressive kobolds, and the powerful ogres of the Mo'grosh Stronghold.",g={
+m(1432,{icon=133888,lore="Loch Modan is a large area east of Dun Morogh, situated in eastern Khaz Modan. It is known for its temperate climate, abandoned archaeological dig site and, until the cataclysm, the huge lake from which the region takes its name. The gray and rugged Khaz Modan mountains rise up on all sides around the loch, and the hills are lightly wooded with pine and birch.\n\nLoch Modan is heavily populated by hostile troggs, unearthed from caves below ground by the dwarven digs. They have since settled in the surrounding mountainous area and built crude camps and caves from which to strike at passing travelers. Other dangers include dangerous wildlife, aggressive kobolds, and the powerful ogres of the Mo'grosh Stronghold.",g={
 h(-12,{
 ach(779,{
 crit(1288,{achID=42,id=1})})}),
@@ -13656,7 +13656,7 @@ s(117855,2268,{crs={1161,1162},f=25,lvl=5,q=1}),
 s(117853,2266,{coords={14320300008380,14320362008600,14320512002360},cr=1166,f=20,lvl=8,q=2,rwp=40003}),
 s(117854,2267,{coords={14320374009220,14320546002680},cr=1197,f=23,lvl=10,q=2,rwp=40003}),
 s(120196,5109,{crs={1161,1162,1163,1164,1165,1166,1167,1197,1205,1206,1207,1393,1398,1399},f=4,loc=42,lvl=12,q=1})})}}),
-m(1433,{lore="The Redridge Mountains are located east of Elwynn Forest, northeast of Duskwood, and south of the Burning Steppes. Although it may be considered contested, Horde characters have no settlements or NPCs and it is thus a place they use mostly for passing through to reach Flame Crest or Stonard.\n\nAn idyllic region of rushing rivers, towering elms and rising elevations, the Redridge Mountains are under Stormwind's protection (though since the second war it is technically independent), and remain one of the last peaceful regions in Azeroth. The people are content and calm, and supply Stormwind with timber, fish, and crops. A force of Blackrock orcs from the Burning Steppes has secured Stonewatch Keep, but so far the orcs keep to themselves.",g={
+m(1433,{icon=134163,lore="The Redridge Mountains are located east of Elwynn Forest, northeast of Duskwood, and south of the Burning Steppes. Although it may be considered contested, Horde characters have no settlements or NPCs and it is thus a place they use mostly for passing through to reach Flame Crest or Stonard.\n\nAn idyllic region of rushing rivers, towering elms and rising elevations, the Redridge Mountains are under Stormwind's protection (though since the second war it is technically independent), and remain one of the last peaceful regions in Azeroth. The people are content and calm, and supply Stormwind with timber, fish, and crops. A force of Blackrock orcs from the Burning Steppes has secured Stonewatch Keep, but so far the orcs keep to themselves.",g={
 h(-12,{
 ach(780,{
 crit(1289,{achID=42,id=1})})}),
@@ -13871,7 +13871,7 @@ s(117339,1459,{coords={14330792004060,14330806004880},cr=579,f=21,lvl=19,q=2,rwp
 s(117340,1460,{coords={14330726005120,14330742004460},cr=434,f=26,lvl=15,q=2,rwp=40003}),
 s(117341,1461,{coords={14330784003820,14330816004860},cr=431,f=22,lvl=20,q=2,rwp=40003}),
 i(1080,{coords={14330520004000,14330550007200},cr=428,description="Only drops from Dire Condors in Redridge Mountains.",q=1})})}}),
-m(1427,{lore="Just as Blackrock orcs and their allies dominate Burning Steppes, so Dark Iron dwarves dominate the Searing Gorge. A large population of Dark Iron dwarves, War Golems, and Elementals resides in this dark, mountainous area.\n\nThe climate is very similar to Burning Steppes, as it was the same catastrophe that blackened both: the summoning of Ragnaros. The Searing Gorge is a part of Khaz Modan. Before being shattered by the summoning it was a mountainous region, part of the Redridge Mountains.\n\nLarge mining operations take place in The Cauldron, a giant excavation site forming a huge rift in the middle of the Searing Gorge. The Slag Pit lies within The Cauldron and is an underground mining site rich with multiple types of ore. The mining work is mainly done by slave labor, which consists for the most part of captured enemies.\n\nEver since the Dark Iron dwarves' capital, Thaurissan, was destroyed by the summoning of Ragnaros, they have searched for a landmass to control for their filthy, industrious works. The Searing Gorge was the obvious choice due to a low military presence, scarce population, few settlements, and high vulnerability. The dwarven garrisons were soon overrun by a massive Dark Iron invasion which forced them to retreat to Loch Modan and seal the passage.",g={
+m(1427,{icon=135819,lore="Just as Blackrock orcs and their allies dominate Burning Steppes, so Dark Iron dwarves dominate the Searing Gorge. A large population of Dark Iron dwarves, War Golems, and Elementals resides in this dark, mountainous area.\n\nThe climate is very similar to Burning Steppes, as it was the same catastrophe that blackened both: the summoning of Ragnaros. The Searing Gorge is a part of Khaz Modan. Before being shattered by the summoning it was a mountainous region, part of the Redridge Mountains.\n\nLarge mining operations take place in The Cauldron, a giant excavation site forming a huge rift in the middle of the Searing Gorge. The Slag Pit lies within The Cauldron and is an underground mining site rich with multiple types of ore. The mining work is mainly done by slave labor, which consists for the most part of captured enemies.\n\nEver since the Dark Iron dwarves' capital, Thaurissan, was destroyed by the summoning of Ragnaros, they have searched for a landmass to control for their filthy, industrious works. The Searing Gorge was the obvious choice due to a low military presence, scarce population, few settlements, and high vulnerability. The dwarven garrisons were soon overrun by a massive Dark Iron invasion which forced them to retreat to Loch Modan and seal the passage.",g={
 h(-12,{
 ach(774,{
 crit(1291,{achID=42,id=1})})}),
@@ -14030,7 +14030,7 @@ i(11818,{crs={5840,5844,5846,8504,8566,15692},lvl=43,q=1,rwp=40003}),
 r(18412,{awp=11101,coords={14270194003660,14270254002540},cr=5861,itemID=14476,learnedAt=270,q=2,requireSkill=197,rwp=40003}),
 r(18408,{awp=11101,coords={14270194003660,14270254002540},cr=5861,itemID=14471,learnedAt=260,q=2,requireSkill=197,rwp=40003}),
 r(26277,{awp=11101,coords={14270370004280,14270390005080,14270416004220,14270436002760,14270636005900,14270654006560},crs={5844,5846,8637},itemID=21547,learnedAt=250,phase=15,q=2,requireSkill=171,rwp=40003})})}}),
-m(1421,{lore="Silverpine Forest is a vast ancient wood that runs along Lordaeron's rugged western coast. The land ranges from fairly flat to hilly, and is nestled among even taller mountains. The forest is eerily silent save for the occasional unnatural howling echoing among the trees. Mossy overhangs shiver in the cold breeze, and the trees are all sickly or dying. Dilapidated farmsteads and abandoned mines dot the land, home now to the darker denizens of the woods.\n\nThis woodland is haunted and wild, characterized by its tall, silver-barked pines towering over grassy knolls. The Alliance once protected Silverpine Forest when it was verdant and lively. Now the place is shrouded in ghostly mists. Forsaken control the northern forest. What remains of the human population retains control of the southern forest, but they are desperate and their forces thinly stretched. Dalaran sends frequent expeditions into Silverpine to defend these people and study the undead plague and worgen curse — a mysterious affliction that causes its victims to transform into bloodthirsty, lycanthropic worgen when the moon rises.",g={
+m(1421,{icon=132224,lore="Silverpine Forest is a vast ancient wood that runs along Lordaeron's rugged western coast. The land ranges from fairly flat to hilly, and is nestled among even taller mountains. The forest is eerily silent save for the occasional unnatural howling echoing among the trees. Mossy overhangs shiver in the cold breeze, and the trees are all sickly or dying. Dilapidated farmsteads and abandoned mines dot the land, home now to the darker denizens of the woods.\n\nThis woodland is haunted and wild, characterized by its tall, silver-barked pines towering over grassy knolls. The Alliance once protected Silverpine Forest when it was verdant and lively. Now the place is shrouded in ghostly mists. Forsaken control the northern forest. What remains of the human population retains control of the southern forest, but they are desperate and their forces thinly stretched. Dalaran sends frequent expeditions into Silverpine to defend these people and study the undead plague and worgen curse — a mysterious affliction that causes its victims to transform into bloodthirsty, lycanthropic worgen when the moon rises.",g={
 h(-12,{
 ach(769,{
 crit(1292,{achID=42,id=1})})}),
@@ -14220,7 +14220,7 @@ s(119892,4767,{cr=3578,description="This item is only naturally accessible to Ho
 s(120197,5110,{crs={1867,1888,1889,1912,1913,1914,1915,1920,2120,3577,3578},description="This item is only naturally accessible to Horde players due to the allegiance of the mobs that drop this item.",f=4,loc=42,lvl=13,q=1}),
 i(3164,{crs={1765,1766,1923,12431},q=1}),
 r(6686,{crs={3530,3531},itemID=5771,learnedAt=70,q=1,requireSkill=197})})}}),
-m(1434,{lore="The Stranglethorn Vale is a vast jungle south of Duskwood.\n\nJungle trolls patrol this steaming rainforest. Ancient Gurubashi trolls once ruled the region, and the ruins of their great cities crumble in the jungle's heat and growth. Naga hunt along the coast and vicious animals and plants, including the eponymous strangle-thorns, make travel dangerous. The Arena, a center for gladiatorial games set in a ruined Gurubashi fighting stadium, draws shady characters of all races. The Blackwater Raiders, a vile group of pirates, make their home in Booty Bay, on the Stranglethorn's southern coast.",g={
+m(1434,{icon=132242,lore="The Stranglethorn Vale is a vast jungle south of Duskwood.\n\nJungle trolls patrol this steaming rainforest. Ancient Gurubashi trolls once ruled the region, and the ruins of their great cities crumble in the jungle's heat and growth. Naga hunt along the coast and vicious animals and plants, including the eponymous strangle-thorns, make travel dangerous. The Arena, a center for gladiatorial games set in a ruined Gurubashi fighting stadium, draws shady characters of all races. The Blackwater Raiders, a vile group of pirates, make their home in Booty Bay, on the Stranglethorn's southern coast.",g={
 h(-12,{
 ach(871,{phase=11,sourceQuest=4621}),
 ach(781,{
@@ -14784,7 +14784,7 @@ s(117422,1664,{cr=676,f=28,lvl=36,q=2,rwp=40003}),
 i(1652,{crs={675,14492},f=113,q=1,rwp=40003}),
 i(1996,{cr=660,f=52,lvl=32,q=2,rwp=40003}),
 i(8153,{description="Can drop from any troll in The Hinterlands or Stranglethorn Vale.",q=1})})}}),
-m(1435,{lore="The Swamp of Sorrows is a marshland in southern Eastern Kingdoms filled with green dragons serving Ysera. When the Dark Portal imploded during the Second War, The Black Morass was split in half--the northern part became the Swamp, while the southern half became the barren Blasted Lands.",g={
+m(1435,{icon=134157,lore="The Swamp of Sorrows is a marshland in southern Eastern Kingdoms filled with green dragons serving Ysera. When the Dark Portal imploded during the Second War, The Black Morass was split in half--the northern part became the Swamp, while the southern half became the barren Blasted Lands.",g={
 h(-12,{
 ach(782,{
 crit(1294,{achID=42,id=1})})}),
@@ -14939,7 +14939,7 @@ s(120624,5608,{crs={766,14448},f=4,loc=40,lvl=35,q=2}),
 i(6172,{b=1,lvl=30,q=1,rwp=40003}),
 s(121010,6196,{b=1,cr=5477,f=23,lvl=29,q=0,rwp=40003}),
 p(59,{cr=741,itemID=8498,petTypeID=2,q=1,spellID=10698})})}}),
-m(1425,{lore="The Hinterlands, located in the Northern part of the Eastern Kingdoms, are probably most notable for the Wildhammer dwarves who make their residence at Aerie Peak in the west. The Wildhammers have always been staunch allies of the Alliance. It is from the Hinterlands that these dwarves find and tame their world-renowned gryphons. The Razorbeak gryphons roam wild in this region.\n\nAlso in the Hinterlands is one of the last remaining settlements of the high elves in Lordaeron at the Quel'Danil Lodge.\n\nThe Hinterlands are also home to a large population of forest trolls, which are divided into three separate tribes. The Revantusk tribe is the only one of the three that has declared sides in the Horde/Alliance conflict and support the warchief Thrall of the Horde. The Vilebranch tribe holds residence in the massive troll city of Jintha'Alor as well as the Altar of Zul while the Witherbark tribe holds the smallest influence, hailing from the temples of Shadra'Alor.",g={
+m(1425,{icon=132239,lore="The Hinterlands, located in the Northern part of the Eastern Kingdoms, are probably most notable for the Wildhammer dwarves who make their residence at Aerie Peak in the west. The Wildhammers have always been staunch allies of the Alliance. It is from the Hinterlands that these dwarves find and tame their world-renowned gryphons. The Razorbeak gryphons roam wild in this region.\n\nAlso in the Hinterlands is one of the last remaining settlements of the high elves in Lordaeron at the Quel'Danil Lodge.\n\nThe Hinterlands are also home to a large population of forest trolls, which are divided into three separate tribes. The Revantusk tribe is the only one of the three that has declared sides in the Horde/Alliance conflict and support the warchief Thrall of the Horde. The Vilebranch tribe holds residence in the massive troll city of Jintha'Alor as well as the Altar of Zul while the Witherbark tribe holds the smallest influence, hailing from the temples of Shadra'Alor.",g={
 h(-12,{
 ach(773,{
 crit(1295,{achID=42,id=1})})}),
@@ -15130,8 +15130,8 @@ r(19086,{coords={14250612006840,14250638007360,14250682007500},cr=2644,itemID=15
 r(11458,{description="Can drop from any troll in The Hinterlands or Stranglethorn Vale.",itemID=9294,learnedAt=225,q=2,requireSkill=171,rwp=40001}),
 i(9259,{description="Can drop from any troll in The Hinterlands.",q=1,rwp=40003}),
 i(8153,{description="Can drop from any troll in The Hinterlands or Stranglethorn Vale.",q=1})})}}),
-m(1420,{lore="On the northern coast of Lordaeron lies the eerie Tirisfal Glades. The unofficial kingdom to the Forsaken, servants of the Banshee Queen Sylvanas Windrunner, the wooded hills are seeped through with the curse of the Lich King's plague. The sky over Tirisfal is eternally gloomy and tinted a blighted green, and the trees and other flora desperately cling to their last shreds of life.\n\nAlthough tainted and melancholy, Tirisfal still very much has its own unique, haunting beauty, particularly in such areas as the stony North Coast, the village of Brill, and the deep atmosphere of the ruined Agamand Mills.\n\nTirisfal Glades is home not only to the Forsaken, but to their enemies as well. The Scarlet Crusade has several outposts here, including the seat of their religious faith, the Scarlet Monastery. The minions of the Scourge are also ever present, tainting the derelict farmsteads and dilapidated mills with their foul presence.",g={
-m(465,{lore="Deathknell is a small Forsaken village nestled in a well guarded valley just north of Silverpine Forest in Tirisfal Glades which serves as the starting area for the Forsaken.",zoneTextAreaIDs={154},g={
+m(1420,{icon=132264,lore="On the northern coast of Lordaeron lies the eerie Tirisfal Glades. The unofficial kingdom to the Forsaken, servants of the Banshee Queen Sylvanas Windrunner, the wooded hills are seeped through with the curse of the Lich King's plague. The sky over Tirisfal is eternally gloomy and tinted a blighted green, and the trees and other flora desperately cling to their last shreds of life.\n\nAlthough tainted and melancholy, Tirisfal still very much has its own unique, haunting beauty, particularly in such areas as the stony North Coast, the village of Brill, and the deep atmosphere of the ruined Agamand Mills.\n\nTirisfal Glades is home not only to the Forsaken, but to their enemies as well. The Scarlet Crusade has several outposts here, including the seat of their religious faith, the Scarlet Monastery. The minions of the Scourge are also ever present, tainting the derelict farmsteads and dilapidated mills with their foul presence.",g={
+m(465,{icon=134180,lore="Deathknell is a small Forsaken village nestled in a well guarded valley just north of Silverpine Forest in Tirisfal Glades which serves as the starting area for the Forsaken.",zoneTextAreaIDs={154},g={
 h(-45,{
 q(8,{coords=14200382005660,qg=6784,qi=7628,r=1,rwp=40003}),
 q(590,{coords=14200382005660,qg=6784,r=1,rwp=40003,sourceQuest=8}),
@@ -15400,7 +15400,7 @@ s(119448,4263,{coords={14200784003680,14200788003300,14200796002680},cr=1660,f=8
 s(118654,3325,{coords={14200276004660,14200278003800,14200348004480,14200366003860,14200628002960},cr=1545,f=22,lvl=4,q=1,rwp=40003}),
 s(118656,3327,{coords={14200348004480,14200366003860,14200628002960},cr=1544,f=28,lvl=4,q=1,rwp=40003}),
 s(118592,3261,{coords={14200238005840,14200862005340},crs={1555,1688},f=3,q=1,rwp=40003})})}}),
-m(1422,{lore="The Western Plaguelands are located in northern Lordaeron, wedged between Tirisfal Glades to the west, the Eastern Plaguelands to the east, and the Alterac Mountains to the south. It is filled with a smoky gray mist and the creatures here are blighted and sick, angrily attacking anyone who wanders too close with surprising ferocity. The land is also home to countless undead who infest the ruins of Andorhal, the four cauldron fields, and Sorrow Hill. The Scarlet Crusade has a significant holding in and around Hearthglen to the north, and the Alliance has settled in the small Chillwind Camp to the south.\n\nLike their eastern counterparts, the Western Plaguelands were once fertile and beautiful but are now gray, blighted and noxious. Undead wander the land and haunt the abandoned towns and farmsteads. The largest Scourge city here is Andorhal, beneath which is an underground complex housing the undead's School of Necromancy. The Scarlet Crusade strikes against the Scourge from Hearthglen. The only place of any sanity in the Western Plaguelands is Uther's Tomb, a consecrated monument to the fallen hero Uther Lightbringer.",g={
+m(1422,{icon=134219,lore="The Western Plaguelands are located in northern Lordaeron, wedged between Tirisfal Glades to the west, the Eastern Plaguelands to the east, and the Alterac Mountains to the south. It is filled with a smoky gray mist and the creatures here are blighted and sick, angrily attacking anyone who wanders too close with surprising ferocity. The land is also home to countless undead who infest the ruins of Andorhal, the four cauldron fields, and Sorrow Hill. The Scarlet Crusade has a significant holding in and around Hearthglen to the north, and the Alliance has settled in the small Chillwind Camp to the south.\n\nLike their eastern counterparts, the Western Plaguelands were once fertile and beautiful but are now gray, blighted and noxious. Undead wander the land and haunt the abandoned towns and farmsteads. The largest Scourge city here is Andorhal, beneath which is an underground complex housing the undead's School of Necromancy. The Scarlet Crusade strikes against the Scourge from Hearthglen. The only place of any sanity in the Western Plaguelands is Uther's Tomb, a consecrated monument to the fallen hero Uther Lightbringer.",g={
 h(-12,{
 ach(770,{
 crit(1296,{achID=42,id=1})})}),
@@ -15676,7 +15676,7 @@ r(11466,{crs={1783,1791},itemID=9296,learnedAt=240,q=2,requireSkill=171,rwp=4000
 r(17576,{crs={1812,1813},itemID=13496,learnedAt=290,q=2,requireSkill=171,rwp=40003}),
 i(12811,{cr=12128,description="Can drop from any Scarlet Crusade member in Stratholme in addition to the Scarlet Oracle and the Crimson Elite in the Plaguelands.",q=2}),
 i(13356,{b=1,cost={{"i",13370,1}},description="These only drop from zombies in Western Plaguelands while you have Vitreous Focuser in your inventory.",q=1,rwp=40003})})}}),
-m(1436,{lore="Westfall borders the Kingdom of Stormwind and is mostly populated by humans not under the Alliance's complete control. The region was stolen right under the Alliance's nose by its own bitter people. This rich land has lain fallow since the Second War, but it is now held by the Defias Brotherhood. Stormwind claims the land as its own, but it has found little time to be concerned with it, with insufficient funds and might to retake the region. A handful of farmers still try to keep their land, and some even attempt a tithe to Stormwind every year, but most only grow enough to feed themselves. The Defias Brotherhood controls much of the region, focused in the southern area of Moonbrook.\n\nOnce a rich agricultural center, much of Westfall now lies fallow and forgotten. The Defias Brotherhood, renegade humans who wield secrecy and technology against Stormwind, control much of the area. Bandits and gnolls raid those farms that remain, and Stormwind's resources are stretched too thin to protect the beleaguered populace. Westfall has the mild temperatures of Elwynn, but winds batter it both from the sea and from Duskwood. The bare farmlands add little to break the wind, which can cut through clothing on a blustery day.",g={
+m(1436,{icon=134058,lore="Westfall borders the Kingdom of Stormwind and is mostly populated by humans not under the Alliance's complete control. The region was stolen right under the Alliance's nose by its own bitter people. This rich land has lain fallow since the Second War, but it is now held by the Defias Brotherhood. Stormwind claims the land as its own, but it has found little time to be concerned with it, with insufficient funds and might to retake the region. A handful of farmers still try to keep their land, and some even attempt a tithe to Stormwind every year, but most only grow enough to feed themselves. The Defias Brotherhood controls much of the region, focused in the southern area of Moonbrook.\n\nOnce a rich agricultural center, much of Westfall now lies fallow and forgotten. The Defias Brotherhood, renegade humans who wield secrecy and technology against Stormwind, control much of the area. Bandits and gnolls raid those farms that remain, and Stormwind's resources are stretched too thin to protect the beleaguered populace. Westfall has the mild temperatures of Elwynn, but winds batter it both from the sea and from Duskwood. The bare farmlands add little to break the wind, which can cut through clothing on a blustery day.",g={
 h(-12,{
 ach(802,{
 crit(1297,{achID=42,id=1})})}),
@@ -15892,7 +15892,7 @@ s(117020,816,{coords={14360328003500,14360358004600,14360476006760,1436049600332
 i(729,{crs={154,199,1109},q=1,rwp=40003}),
 s(117899,2327,{coords={14360546002600,14360596001860},cr=480,f=5,loc=43,lvl=5,q=1,rwp=40003}),
 s(117025,827,{crs={122,449},f=23,lvl=12,q=2})})}}),
-m(1437,{lore="The Wetlands is a large, wet zone below Stonewrought Dam and north of Loch Modan, covered with small rivers, lakes, and ponds. Bordered on three sides by mountains, the Wetlands are open to the ocean to the west. Adventurers seeking a route to the Wetlands must either come through sieged Dun Algaz from Loch Modan or cross the damaged Thandol Span from Arathi Highlands. The northern slopes of Wetlands are generally classed within mountains of Khaz Modan.\n\nThe Wetlands is a vast, cold swamp. Mists cloak the ground, and the overcast sky makes the land a uniform gray. Many Ironforge strongholds once stood in this region, but war has reduced them to rubble. Wild creatures, murlocs and renegade orcs now control the land. Menethil Harbor, a city on the west coast, is the Alliance's only presence in this dreary region.",g={
+m(1437,{icon=134169,lore="The Wetlands is a large, wet zone below Stonewrought Dam and north of Loch Modan, covered with small rivers, lakes, and ponds. Bordered on three sides by mountains, the Wetlands are open to the ocean to the west. Adventurers seeking a route to the Wetlands must either come through sieged Dun Algaz from Loch Modan or cross the damaged Thandol Span from Arathi Highlands. The northern slopes of Wetlands are generally classed within mountains of Khaz Modan.\n\nThe Wetlands is a vast, cold swamp. Mists cloak the ground, and the overcast sky makes the land a uniform gray. Many Ironforge strongholds once stood in this region, but war has reduced them to rubble. Wild creatures, murlocs and renegade orcs now control the land. Menethil Harbor, a city on the west coast, is the Alliance's only presence in this dreary region.",g={
 h(-12,{
 ach(841,{
 crit(1298,{achID=42,id=1})})}),
@@ -16132,7 +16132,7 @@ s(118468,3072,{coords={14370638003360,14370664004040,14370718004760},cr=1044,f=4
 s(121127,6315,{coords={14370488001760,14370489001760},cr=6523,f=33,lvl=22,q=2,rwp=40003}),
 p(58,{crs={1042,1044,1069},itemID=8499,petTypeID=2,q=1,spellID=10697}),
 s(116977,756,{coords={14370480001860,14370612002540},cr=1053,f=22,lvl=24,q=2,rwp=40003})})}})}}),
-m(1945,{awp=20003,isContinent=1,lore="Outland is the shattered floating remnants of the destroyed world of Draenor, the homeworld of the orcs and refuge of the draenei. After the sundering of Draenor, Outland was thrown partially towards the Twisting Nether, and is now in a constant state of degradation. It became the domain of the pitlord Magtheridon, who was eventually deposed and replaced by Illidan Stormrage until his death at the Black Temple.",phase=17,g={
+m(1945,{awp=20003,icon=255348,isContinent=1,lore="Outland is the shattered floating remnants of the destroyed world of Draenor, the homeworld of the orcs and refuge of the draenei. After the sundering of Draenor, Outland was thrown partially towards the Twisting Nether, and is now in a constant state of degradation. It became the domain of the pitlord Magtheridon, who was eventually deposed and replaced by Illidan Stormrage until his death at the Black Temple.",phase=17,g={
 h(-12,{
 ach(1262,{r=2}),
 ach(1274,{r=1,rwp=50004}),
@@ -17593,7 +17593,7 @@ r(30347,{isLimited=1,itemID=23815,learnedAt=335,phase=18,q=1,requireSkill=202,rw
 r(30348,{isLimited=1,itemID=23816,learnedAt=325,q=1,requireSkill=202}),
 r(30341,{isLimited=1,itemID=23811,learnedAt=335,q=1,requireSkill=202})}}),
 n(19234,{coords=19550446009680,minReputation={934,0}})})}}),
-m(1949,{lore="Blade's Edge is a level 20-30 questing zone in Outland, filled with splintered mountain peaks, plunging lush valleys, and dusty canyons. Players learn about the presence of the Burning Legion through a mysterious Fel Mask, as well as how Blade's Edge was the original home of the Ogres. Ogri'la is a faction of friendly ogres that players with flying mounts can gain reputation with.",g={
+m(1949,{icon=133594,lore="Blade's Edge is a level 20-30 questing zone in Outland, filled with splintered mountain peaks, plunging lush valleys, and dusty canyons. Players learn about the presence of the Burning Legion through a mysterious Fel Mask, as well as how Blade's Edge was the original home of the Ogres. Ogri'la is a faction of friendly ogres that players with flying mounts can gain reputation with.",g={
 h(-12,{
 ach(896,{awp=20100,minReputation={1038,42000},phase=1801}),
 ach(865,{
@@ -18294,7 +18294,7 @@ r(29643,{b=1,coords={19490728004060,19490728004160,19490736003840,19490736003960
 r(28577,{b=1,coords={19490266008360,19490280008220,19490288008560,19490298007700,19490308008080},cr=19973,itemID=22925,learnedAt=360,q=2,requireSkill=171}),
 r(30314,{b=1,coords={19490734004060,19490738004060,19490738004240,19490748004080,19490748004160},cr=19960,itemID=23800,learnedAt=360,q=3,requireSkill=202}),
 r(44391,{awp=20300,b=1,coords={19490276006900,19490290004720,19490320006320,19490336005260},crs={23385,23386},itemID=34114,learnedAt=360,q=2,requireSkill=202})})}}),
-m(1944,{lore="Hellfire Peninsula is intended to be the first questing zone players hit after passing through The Dark Portal. It is a scorched zone, the site of many former battles and the massacre of the Draenei. Players are introduced early on to the threat of the Burning Legion at The Legion Front, further learning about Magtheridon's creation of the corrupted Fel Orcs and the sacrifices made in past battles on Draenor. Players also begin to learn about Draenic and Orcish culture in quest hubs in the western peninsula.",g={
+m(1944,{icon=136219,lore="Hellfire Peninsula is intended to be the first questing zone players hit after passing through The Dark Portal. It is a scorched zone, the site of many former battles and the massacre of the Draenei. Players are introduced early on to the threat of the Burning Legion at The Legion Front, further learning about Magtheridon's creation of the corrupted Fel Orcs and the sacrifices made in past battles on Draenor. Players also begin to learn about Draenic and Orcish culture in quest hubs in the western peninsula.",g={
 h(-12,{
 ach(862,{
 crit(1782,{achID=44,id=1})}),
@@ -19502,7 +19502,7 @@ i(29588,{b=1,coords=19440530002670,cr=19298,lvl=58,q=1,r=2}),
 i(29590,{b=1,cr=20798,lvl=58,q=1,r=1}),
 i(29476,{b=1,cr=19188,lvl=61,q=1}),
 i(23338,{b=1,crs={16857,16968},lvl=58,q=1})})}}),
-m(1951,{lore="Nagrand is a peaceful lush zone in Outland with grassy areas and floating islands in the sky. It is home to the Kurenai and Mag'har factions. The Horde especially have an interesting time because the final questchain covers Thrall and his true identity. Other sidequests involve slaughtering more animals for Hemet Nesingwary and learning about demon hunters and fel dangers.",g={
+m(1951,{icon=134054,lore="Nagrand is a peaceful lush zone in Outland with grassy areas and floating islands in the sky. It is home to the Kurenai and Mag'har factions. The Horde especially have an interesting time because the final questchain covers Thrall and his true identity. Other sidequests involve slaughtering more animals for Hemet Nesingwary and learning about demon hunters and fel dangers.",g={
 h(-12,{
 ach(902,{minReputation={933,42000}}),
 ach(866,{
@@ -20111,7 +20111,7 @@ r(28575,{b=1,cr=17150,itemID=22923,learnedAt=360,q=2,requireSkill=171}),
 i(25433,{b=1,crs={17134,17135,17136,17137,17138,18037,18064,18065,18351,18352,18413,18423},q=1}),
 i(26042,{b=1,q=1,r=1}),
 i(26043,{b=1,q=1,r=2})})}}),
-m(1953,{lore="Netherstorm is the northern-most zone in Outland. It is covered in magical currents, giving it an unnatural sci-fi look--except in the protected Eco-Domes, which are lush green. Goblins and Ethereals have made outposts here, as well as the Burning Legion and Kael'thas' blood elves, with numerous Mana Forges across the region. This region has numerous quests that grant Aldor or Scryer reputation.",g={
+m(1953,{icon=132191,lore="Netherstorm is the northern-most zone in Outland. It is covered in magical currents, giving it an unnatural sci-fi look--except in the protected Eco-Domes, which are lush green. Goblins and Ethereals have made outposts here, as well as the Burning Legion and Kael'thas' blood elves, with numerous Mana Forges across the region. This region has numerous quests that grant Aldor or Scryer reputation.",g={
 h(-12,{
 ach(843,{
 crit(1771,{achID=843,id=1}),
@@ -20762,7 +20762,7 @@ r(29729,{b=1,crs={18853,18856},itemID=23639,learnedAt=375,q=3,requireSkill=164})
 r(29630,{b=1,cr=18873,itemID=23610,learnedAt=365,q=3,requireSkill=164}),
 r(43676,{awp=20300,b=1,cr=19707,itemID=33804,learnedAt=335,phase=18,q=2,requireSkill=202,rwp=40001}),
 r(30332,{b=1,cr=20207,itemID=23808,learnedAt=360,q=3,requireSkill=202})})}}),
-m(1948,{lore="Shadowmoon Valley is a fel-infused zone intended for level 25-30 players in southeastern Outland. Illidan Stormrage resides there in the Black Temple, as well as Maiev Shadowsong, held captive there by the Broken. There are several elite areas that document the destruction of the Burning Legion, as well as Illidan's methods of training demon hunters.",g={
+m(1948,{icon=132249,lore="Shadowmoon Valley is a fel-infused zone intended for level 25-30 players in southeastern Outland. Illidan Stormrage resides there in the Black Temple, as well as Maiev Shadowsong, held captive there by the Broken. There are several elite areas that document the destruction of the Burning Legion, as well as Illidan's methods of training demon hunters.",g={
 h(-12,{
 ach(864,{
 crit(1788,{achID=44,id=1})}),
@@ -21353,7 +21353,7 @@ r(38960,{b=1,crs={19740,19755,21302,21314},itemID=31680,learnedAt=335,q=3,requir
 r(28576,{b=1,cr=21302,itemID=22924,learnedAt=360,q=2,requireSkill=171}),
 r(30325,{b=1,cr=19755,itemID=23806,learnedAt=360,q=3,requireSkill=202}),
 i(31345,{b=1,coords={19480502005860,19480516006400,19480528006860,19480532006020},cr=21979,lvl=68,q=1})})}}),
-m(1952,{lore="Terokkar Forest is a zone in central Outland that is home to Shattrath City, as well as quest hubs for level 15-30 players. The northern half of Terokkar is lush and the quests cover the threat of the Arakoaa and magic-addicted elves. The souther half is a wasteland known as the Bone Wastes, created when the Shadow Council blew up Auchindoun. There is also a daily quest hub, Skettis, for players with flying mounts--rewards include vanity items.",g={
+m(1952,{icon=132201,lore="Terokkar Forest is a zone in central Outland that is home to Shattrath City, as well as quest hubs for level 15-30 players. The northern half of Terokkar is lush and the quests cover the threat of the Arakoaa and magic-addicted elves. The souther half is a wasteland known as the Bone Wastes, created when the Shadow Council blew up Auchindoun. There is also a daily quest hub, Skettis, for players with flying mounts--rewards include vanity items.",g={
 h(-12,{
 ach(867,{
 crit(1738,{achID=867,id=1}),
@@ -21938,7 +21938,7 @@ i(34255,{cr=24920,phase=2105,q=1}),
 r(20033,{cr=16810,itemID=16248,learnedAt=295,q=2,requireSkill=333}),
 i(32388,{awp=20100,crs={21644,21649,21650,21911,23066,23067,23068},q=1}),
 i(32620,{awp=20100,cost={{"i",32446,1}},crs={21651,21763,21787,23066,23068},q=1})})}}),
-m(1946,{lore="Zangarmarsh is a leveling zone intended to be completed after Hellfire Peninsula. It is a surreal swamp, with neon giant mushrooms and hostile naga. The Cenarion Circle is investigating why wildlife has been dying, discovering that Lady Vashj is draining Coilfang Reservoir for her nefarious purposes. Players can also gain reputation with Sporeggar, a group of sporelings at war with ogres. Alliance players also further learn about lost ones--Draenei heavily corrupted by shadow magic--and begin gaining reputation with the Kurenai.",g={
+m(1946,{icon=132197,lore="Zangarmarsh is a leveling zone intended to be completed after Hellfire Peninsula. It is a surreal swamp, with neon giant mushrooms and hostile naga. The Cenarion Circle is investigating why wildlife has been dying, discovering that Lady Vashj is draining Coilfang Reservoir for her nefarious purposes. Players can also gain reputation with Sporeggar, a group of sporelings at war with ogres. Alliance players also further learn about lost ones--Draenei heavily corrupted by shadow magic--and begin gaining reputation with the Kurenai.",g={
 h(-12,{
 ach(863,{
 crit(1783,{achID=44,id=1})}),

@@ -1,6 +1,11 @@
 ARMOR_ENCHANTMENTS = createHeader({
 	readable = "Armor Enchantments",
-	icon = 237019,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		136031,	-- Spell_Nature_EnchantArmor
+		-- #else
+		237019,
+		-- #endif
 	text = {
 		en = "Armor Enchantments",	-- select(1,C_TradeSkillUI.GetCategoryInfo(657))
 		-- TODO: de = "",

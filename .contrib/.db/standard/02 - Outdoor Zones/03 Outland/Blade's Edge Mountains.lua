@@ -39,7 +39,12 @@ end]];
 maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 	m(BLADES_EDGE_MOUNTAINS, {
 		lore = "Blade's Edge is a level 20-30 questing zone in Outland, filled with splintered mountain peaks, plunging lush valleys, and dusty canyons. Players learn about the presence of the Burning Legion through a mysterious Fel Mask, as well as how Blade's Edge was the original home of the Ogres. Ogri'la is a faction of friendly ogres that players with flying mounts can gain reputation with.",
-		icon = 236719,
+		icon =
+			-- #if CLASSIC_ANNIVERSARY
+			133594,	-- INV_Misc_Apexis_Crystal
+			-- #else
+			236719,
+			-- #endif
 		timeline = { ADDED_2_0_3 },
 		groups = {
 			n(ACHIEVEMENTS, {

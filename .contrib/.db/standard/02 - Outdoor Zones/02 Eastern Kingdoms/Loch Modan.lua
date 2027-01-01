@@ -4,7 +4,12 @@
 
 maproot(EASTERN_KINGDOMS, LOCH_MODAN, {
 	lore = "Loch Modan is a large area east of Dun Morogh, situated in eastern Khaz Modan. It is known for its temperate climate, abandoned archaeological dig site and, until the cataclysm, the huge lake from which the region takes its name. The gray and rugged Khaz Modan mountains rise up on all sides around the loch, and the hills are lightly wooded with pine and birch.\n\nLoch Modan is heavily populated by hostile troggs, unearthed from caves below ground by the dwarven digs. They have since settled in the surrounding mountainous area and built crude camps and caves from which to strike at passing travelers. Other dangers include dangerous wildlife, aggressive kobolds, and the powerful ogres of the Mo'grosh Stronghold.",
-	icon = 236808,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		133888,	-- INV_Misc_Fish_02
+		-- #else
+		236808,
+		-- #endif
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(779),	-- Explore Loch Modan

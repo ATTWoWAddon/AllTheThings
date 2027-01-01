@@ -27,7 +27,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 		2918,	-- Champions' Hall
 	},
 	-- #endif
-	icon = 255130,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		135763,	-- Spell_Arcane_TeleportStormWind
+		-- #else
+		255130,
+		-- #endif
 	isRaid = true,
 	groups = {
 		n(ACHIEVEMENTS, {
@@ -61,7 +66,12 @@ maproot(EASTERN_KINGDOMS, STORMWIND_CITY, {
 				-- #if AFTER CATA
 				provider = { "i", 45574 },	-- Stormwind Tabard
 				-- #else
-				icon = 236447,
+				icon =
+					-- #if CLASSIC_ANNIVERSARY
+					134167,	-- INV_Misc_Head_Human_02
+					-- #else
+					236447,
+					-- #endif
 				-- #endif
 				OnTooltip = [[_.OnTooltipDB.RuneclothTurnIns]],
 				races = ALLIANCE_ONLY,

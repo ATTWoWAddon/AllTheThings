@@ -5,7 +5,12 @@
 maproot(KALIMDOR, applyclassicphase(TBC_PHASE_ONE, {
 	m(THE_EXODAR, {
 		lore = "The Exodar is the capital city of the Draenei. It is located in the westernmost part of Azuremyst Isle. The Exodar's faction leader is Prophet Velen, who is located near the battlemasters in the Vault of Lights.",
-		icon = 255137,
+		icon =
+			-- #if CLASSIC_ANNIVERSARY
+			135756,	-- Spell_Arcane_TeleportExodar
+			-- #else
+			255137,
+			-- #endif
 		isRaid = true,
 		timeline = { ADDED_2_0_3 },
 		groups = {

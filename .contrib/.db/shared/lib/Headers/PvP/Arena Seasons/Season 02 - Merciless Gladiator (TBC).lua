@@ -1,6 +1,11 @@
 SEASON_MERCILESS = createHeader({
 	readable = "Merciless Gladiator",
-	icon = 236535,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		236336,	-- Achievement_Arena_3v3_7
+		-- #else
+		236535,
+		-- #endif
 	text = {
 		-- #if BEFORE WRATH
 		en = "Merciless Gladiator: Season 2",

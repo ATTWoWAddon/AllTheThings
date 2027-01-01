@@ -9,7 +9,12 @@ maproot(KALIMDOR, AZSHARA, {
 		-- #else
 		"A shattered stretch of coastline on Kalimdor's northeast, Azshara was once the greatest night elf metropolis. The city fell millennia ago in the War of the Ancients, but a few ragged buildings perch on the cliffs overlooking similar ruins among the coral. The Horde has established a small outpost, Grim Ulang, in the area, but naga are a constant danger.",
 		-- #endif
-	icon = 236714,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		134155,	-- INV_Misc_Head_Dragon_Blue
+		-- #else
+		236714,
+		-- #endif
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(4927, {	-- Azshara Quests

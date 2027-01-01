@@ -46,7 +46,12 @@ end]];
 maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 	m(NAGRAND, {
 		lore = "Nagrand is a peaceful lush zone in Outland with grassy areas and floating islands in the sky. It is home to the Kurenai and Mag'har factions. The Horde especially have an interesting time because the final questchain covers Thrall and his true identity. Other sidequests involve slaughtering more animals for Hemet Nesingwary and learning about demon hunters and fel dangers.",
-		icon = 236810,
+		icon =
+			-- #if CLASSIC_ANNIVERSARY
+			134054,	-- INV_Misc_Food_98_Talbuk
+			-- #else
+			236810,
+			-- #endif
 		timeline = { ADDED_2_0_3 },
 		groups = {
 			n(ACHIEVEMENTS, {

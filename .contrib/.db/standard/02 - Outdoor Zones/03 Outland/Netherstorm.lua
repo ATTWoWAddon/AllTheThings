@@ -5,7 +5,12 @@
 maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 	m(NETHERSTORM, {
 		lore = "Netherstorm is the northern-most zone in Outland. It is covered in magical currents, giving it an unnatural sci-fi look--except in the protected Eco-Domes, which are lush green. Goblins and Ethereals have made outposts here, as well as the Burning Legion and Kael'thas' blood elves, with numerous Mana Forges across the region. This region has numerous quests that grant Aldor or Scryer reputation.",
-		icon = 236811,
+		icon =
+			-- #if CLASSIC_ANNIVERSARY
+			132191,	-- Ability_Hunter_Pet_NetherRay
+			-- #else
+			236811,
+			-- #endif
 		timeline = { ADDED_2_0_3 },
 		groups = {
 			n(ACHIEVEMENTS, {

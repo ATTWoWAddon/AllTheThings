@@ -89,10 +89,10 @@ _.RaceDB=
 			faction = 1,
 			gender = {
 				[2] = {
-					icon = 236448
+					icon = 134166
 				},
 				[3] = {
-					icon = 236447
+					icon = 134167
 				}
 			}
 		},
@@ -100,10 +100,10 @@ _.RaceDB=
 			faction = 2,
 			gender = {
 				[2] = {
-					icon = 236452
+					icon = 134170
 				},
 				[3] = {
-					icon = 236451
+					icon = 134171
 				}
 			}
 		},
@@ -114,7 +114,7 @@ _.RaceDB=
 					icon = 236444
 				},
 				[3] = {
-					icon = 236443
+					icon = 134160
 				}
 			}
 		},
@@ -122,7 +122,7 @@ _.RaceDB=
 			faction = 1,
 			gender = {
 				[2] = {
-					icon = 236450
+					icon = 134161
 				},
 				[3] = {
 					icon = 236449
@@ -133,10 +133,10 @@ _.RaceDB=
 			faction = 2,
 			gender = {
 				[2] = {
-					icon = 236458
+					icon = 134179
 				},
 				[3] = {
-					icon = 236457
+					icon = 134180
 				}
 			}
 		},
@@ -144,10 +144,10 @@ _.RaceDB=
 			faction = 2,
 			gender = {
 				[2] = {
-					icon = 236454
+					icon = 134174
 				},
 				[3] = {
-					icon = 236453
+					icon = 134175
 				}
 			}
 		},
@@ -155,10 +155,10 @@ _.RaceDB=
 			faction = 1,
 			gender = {
 				[2] = {
-					icon = 236446
+					icon = 134164
 				},
 				[3] = {
-					icon = 236445
+					icon = 134165
 				}
 			}
 		},
@@ -169,7 +169,7 @@ _.RaceDB=
 					icon = 236456
 				},
 				[3] = {
-					icon = 236455
+					icon = 134178
 				}
 			}
 		},
@@ -188,10 +188,10 @@ _.RaceDB=
 			faction = 2,
 			gender = {
 				[2] = {
-					icon = 236440
+					icon = 136222
 				},
 				[3] = {
-					icon = 236439
+					icon = 136222
 				}
 			}
 		},
@@ -199,10 +199,10 @@ _.RaceDB=
 			faction = 1,
 			gender = {
 				[2] = {
-					icon = 236442
+					icon = 135923
 				},
 				[3] = {
-					icon = 236441
+					icon = 135923
 				}
 			}
 		},

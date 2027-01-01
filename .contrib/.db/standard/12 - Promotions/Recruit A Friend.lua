@@ -5,7 +5,12 @@
 -- #if AFTER 2.3.0
 local RECRUIT_A_FRIEND = createHeader({
 	readable = "Recruit A Friend",
-	icon = 236688,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		442272,	-- Achievement_GuildPerk_EverybodysFriend
+		-- #else
+		236688,
+		-- #endif
 	text = {
 		en = [[~REFER_A_FRIEND]],
 	},

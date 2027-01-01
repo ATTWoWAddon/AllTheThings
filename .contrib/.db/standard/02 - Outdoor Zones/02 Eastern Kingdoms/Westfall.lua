@@ -16,7 +16,12 @@ maproot(EASTERN_KINGDOMS, WESTFALL, {
 		55,	-- The Deadmines
 	},
 	-- #endif
-	icon = 236852,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		134058,	-- INV_Misc_Food_Wheat_01
+		-- #else
+		236852,
+		-- #endif
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(802),	-- Explore Westfall

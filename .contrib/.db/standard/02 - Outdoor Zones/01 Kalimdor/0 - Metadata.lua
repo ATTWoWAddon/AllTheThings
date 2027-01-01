@@ -4,7 +4,12 @@
 
 maproot(KALIMDOR, {
 	lore = "Kalimdor is home to the night elves, orcs, tauren, trolls, and draenei. Other races present include the ogres, centaur, naga, demons, and other, more minor races.",
-	icon = 236807,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		135744,	-- Spell_Arcane_PortalOrgrimmar
+		-- #else
+		236807,
+		-- #endif
 	isContinent = true,
 	-- #if ANYCLASSIC
 	maps = { 1464 },

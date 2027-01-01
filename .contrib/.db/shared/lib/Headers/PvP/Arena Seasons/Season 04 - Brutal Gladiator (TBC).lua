@@ -1,6 +1,11 @@
 SEASON_BRUTAL = createHeader({
 	readable = "Brutal Gladiator",
-	icon = 236537,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		236337,	-- Achievement_Arena_5v5_1
+		-- #else
+		236537,
+		-- #endif
 	text = {
 		-- #if BEFORE WRATH
 		en = "Brutal Gladiator: Season 4",

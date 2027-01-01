@@ -20,7 +20,12 @@ maproot(EASTERN_KINGDOMS, DEADWIND_PASS, {
 		-- 46,	-- Karazhan Catacombs [not really helpful to show all Deadwind Pass in the Catacombs]
 		-- #endif
 	},
-	icon = 236741,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		136147,	-- Spell_Shadow_DeathScream
+		-- #else
+		236741,
+		-- #endif
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(777),	-- Explore Deadwind Pass

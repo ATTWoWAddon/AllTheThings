@@ -4,7 +4,12 @@
 
 local WARPWOOD_QUARTER = createHeader({
 	readable = "Warpwood Quarter",
-	icon = 236292,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		136100,	-- Spell_Nature_StrangleVines
+		-- #else
+		236292,
+		-- #endif
 	text = {
 		en = [[~DUNGEON_FLOOR_DIREMAUL5.." (" .. L.EAST ..")"]]
 	},
@@ -24,7 +29,12 @@ local WARPWOOD_QUARTER = createHeader({
 });
 local GORDOK_COMMONS = createHeader({
 	readable = "Gordok Commons",
-	icon = 236695,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		132767,	-- INV_Crown_01
+		-- #else
+		236695,
+		-- #endif
 	text = {
 		en = [[~DUNGEON_FLOOR_DIREMAUL1.." (" .. L.NORTH ..")"]]
 	},

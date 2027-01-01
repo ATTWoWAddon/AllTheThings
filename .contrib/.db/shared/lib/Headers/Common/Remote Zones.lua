@@ -5,6 +5,8 @@ REMOTE_ZONES = createHeader({
 	icon =
 		-- #if AFTER 5.4.2
 		450908,
+		-- #elseif CLASSIC_ANNIVERSARY
+		134269,	-- INV_Misc_Map_01
 		-- #else
 		237382,
 		-- #endif

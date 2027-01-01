@@ -1,6 +1,11 @@
 SEASON_VENGEFUL = createHeader({
 	readable = "Vengeful Gladiator",
-	icon = 236536,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		236343,	-- Achievement_Arena_5v5_7
+		-- #else
+		236536,
+		-- #endif
 	text = {
 		-- #if BEFORE WRATH
 		en = "Vengeful Gladiator: Season 3",

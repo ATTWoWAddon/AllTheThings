@@ -1,6 +1,11 @@
 SEASON_GLADIATOR = createHeader({
 	readable = "Gladiator",
-	icon = 236534,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		236329,	-- Achievement_Arena_2v2_7
+		-- #else
+		236534,
+		-- #endif
 	text = {
 		-- #if BEFORE WRATH
 		en = "Gladiator: Season 1",

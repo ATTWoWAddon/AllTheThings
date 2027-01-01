@@ -4,7 +4,12 @@
 
 maproot(EASTERN_KINGDOMS, SWAMP_OF_SORROWS, {
 	lore = "The Swamp of Sorrows is a marshland in southern Eastern Kingdoms filled with green dragons serving Ysera. When the Dark Portal imploded during the Second War, The Black Morass was split in half--the northern part became the Swamp, while the southern half became the barren Blasted Lands.",
-	icon = 236845,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		134157,	-- INV_Misc_Head_Dragon_Green
+		-- #else
+		236845,
+		-- #endif
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(782),	-- Explore Swamp of Sorrows

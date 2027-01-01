@@ -7,14 +7,24 @@ NAXX_ARACHNID_QUARTER = createHeader({
 });
 NAXX_CONSTRUCT_QUARTER = createHeader({
 	readable = "The Construct Quarter",
-	icon = 236271,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		136118,	-- Spell_Shadow_AbominationExplosion
+		-- #else
+		236271,
+		-- #endif
 	text = {
 		en = [[~DUNGEON_FLOOR_NAXXRAMAS1]],
 	},
 });
 NAXX_MILITARY_QUARTER = createHeader({
 	readable = "The Military Quarter",
-	icon = 135771,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		133729,	-- INV_Misc_Bone_ElfSkull_01
+		-- #else
+		135771,
+		-- #endif
 	text = {
 		en = [[~DUNGEON_FLOOR_NAXXRAMAS3]],
 	},

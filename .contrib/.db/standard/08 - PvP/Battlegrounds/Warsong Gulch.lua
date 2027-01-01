@@ -59,7 +59,12 @@ end]];
 battleground(WARSONG_GULCH, {
 	timeline = { ADDED_1_5_0 },
 	lore = "Warsong Gulch is a 10v10 capture-the-flag style battleground that traces the conflict between the Silverwing Sentinels seeking revenge on the orcs that chopped down the Ashenvale forest during the Third War.",
-	icon = 236350,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		132486,	-- INV_BannerPVP_02
+		-- #else
+		236350,
+		-- #endif
 	maps = {
 		859,	-- Warsong Gulch
 		1339,	-- Warsong Gulch

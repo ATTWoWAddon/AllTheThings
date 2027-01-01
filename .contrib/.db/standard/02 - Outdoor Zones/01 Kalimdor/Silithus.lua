@@ -32,7 +32,12 @@ local TACTICAL_ASSIGNMENT = i(20809, {	-- Tactical Assignment
 
 maproot(KALIMDOR, SILITHUS, {
 	lore = "Silithus is a rough desert in the southwest end of Kalimdor. While Silithus today acts as the main working place of the Cenarion Circle, it was once the seat of the Aqiri Empire, known to the world as Ahn'Qiraj. Its gates were sealed off millennia ago by the Night Elves, but the silithid managed to regain some footage over Kalimdor. Today, the Cenarion Circle enlists both the Horde and the Alliance to help with their vigil.",
-	icon = 236829,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		134895,	-- INV_Qiraj_SkinSandworm
+		-- #else
+		236829,
+		-- #endif
 	maps = { 82 },	-- Twilight's Run
 	-- #if BEFORE CATA
 	zoneTextAreaIDs = {
@@ -47,7 +52,12 @@ maproot(KALIMDOR, SILITHUS, {
 		-- #if AFTER 5.2.0.16634
 		m(AHNQIRAJ_THE_FALLEN_KINGDOM, {
 			description = "This is an outdoor zone, a non-instanced version of Temple of Ahn'Qiraj and Ruins of Ahn'Qiraj.",
-			icon = 236829,
+			icon =
+				-- #if CLASSIC_ANNIVERSARY
+				134895,	-- INV_Qiraj_SkinSandworm
+				-- #else
+				236829,
+				-- #endif
 			groups = {
 				battlepets({
 					sym = {{"select","speciesID",

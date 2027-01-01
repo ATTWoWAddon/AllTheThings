@@ -6,7 +6,12 @@ local WHELP_DAYCARE = createHeader({
 	readable = "Little Scales Daycare",
 	constant = "WHELP_DAYCARE",
 	export = true,
-	icon = 3846202,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		134156,	-- INV_Misc_Head_Dragon_Bronze
+		-- #else
+		3846202,
+		-- #endif
 	text = {
 		en = "Little Scales Daycare",
 		-- TODO: de = "",
