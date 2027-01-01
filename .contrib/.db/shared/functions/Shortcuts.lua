@@ -3947,7 +3947,11 @@ createHeader = function(data)
 				-- Go back one month, to get last month's data.
 				totalMonthOffset = (totalMonthOffset + totalEventIDs) - 1;	-- Ensure the offset is 0 or more
 				month = month - 1;
-				if month == 0 then month = 12; end
+				if month == 0 then
+					-- In January, last month is December of the previous year.
+					month = 12;
+					year = year - 1;
+				end
 
 				local veryfirst = true;
 				for monthOffset = 0,10,1 do
@@ -4180,7 +4184,11 @@ createHeader = function(data)
 				-- Go back one month, to get last month's data.
 				totalMonthOffset = (totalMonthOffset + totalEventIDs) - 1;	-- Ensure the offset is 0 or more
 				month = month - 1;
-				if month == 0 then month = 12; end
+				if month == 0 then
+					-- In January, last month is December of the previous year.
+					month = 12;
+					year = year - 1;
+				end
 
 				local veryfirst = true;
 				for monthOffset = 0,10,1 do
