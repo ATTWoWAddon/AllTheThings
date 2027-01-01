@@ -8884,6 +8884,7 @@ for i,objectID in ipairs(HORDE_BONFIRES) do
 end
 -- Phase Database Module
 _.PhaseConstants = {
+	BLACK_MARKET = 9,
 	ELITE_PVP_REQUIREMENT = 4,
 	NEVER_IMPLEMENTED = 1,
 	REAL_MONEY = 3,
@@ -8921,6 +8922,11 @@ local phases = {
 	[7] = {
 		name = "Trading Post",
 		description = "|cFFAAFFAAThis Thing is available in the Trading Post.|r",
+		state = 3,
+	},
+	[9] = {
+		name = "Black Market AH [BMAH]",
+		description = "|cFFAAFFAAThis item is available on the Black Market Auction House. The original source may have been removed.|r",
 		state = 3,
 	},
 	[11] = {

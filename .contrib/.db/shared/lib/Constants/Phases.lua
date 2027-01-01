@@ -223,11 +223,13 @@ REAL_MONEY = createPhase({
 	},
 });
 -- In classic we don't care about the distinction between these two pieces of content.
--- Forever has a Black Market Auction House which is paid with gold, so it gets its own phase there.
+-- Forever and MoP Classic have a Black Market Auction House which is paid with gold, so it gets its own phase there.
 local BLACK_MARKET_IS_REAL_MONEY = false;
 -- #if ANYCLASSIC
 -- #if NOT FOREVER
+-- #if BEFORE MOP
 BLACK_MARKET_IS_REAL_MONEY = true;
+-- #endif
 -- #endif
 -- #endif
 BLACK_MARKET = BLACK_MARKET_IS_REAL_MONEY and REAL_MONEY or createPhase({
