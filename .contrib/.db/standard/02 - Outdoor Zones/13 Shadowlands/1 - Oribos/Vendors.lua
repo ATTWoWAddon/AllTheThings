@@ -44,7 +44,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 			}),
 			n(182864, {	-- Au'Dara
 				description = "Next to the flightmaster.",
-				coord = { 59.7, 70.6, ORIBOS },
+				coord = { 59.7, 70.6, ORIBOS_RING },
 				timeline = { ADDED_9_1_5 },
 				groups = {
 					i(188174, {	-- Unchained Equipment Cache [PvP S2]
@@ -52,7 +52,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 						cost = { { "c", CONQUEST, 375 } },
 						-- #IF BEFORE 9.2.0
 						skipFill = true,
-						sym = { SymSelector.select("SL_PVP_SEASON_UNCHAINED_GLADIATOR"),{"pop"}},	-- SEASON_UNCHAINED/Gladiator Header
+						sym = { SymSelector.select("SL_PVP_SEASON_UNCHAINED_GLADIATOR"), { "pop" } },	-- SEASON_UNCHAINED/Gladiator Header
 						-- #ENDIF
 						-- #IF AFTER 9.2.0
 						groups = { i(188759) },	-- Sealed Vintage Darkmoon Deck
@@ -63,7 +63,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 						cost = { { "c", CONQUEST, 375 } },
 						-- #IF BEFORE 9.2.5
 						skipFill = true,
-						sym = { SymSelector.select("SL_PVP_SEASON_COSMIC_GLADIATOR"),{"pop"}},	-- SEASON_COSMIC/Gladiator Header
+						sym = { SymSelector.select("SL_PVP_SEASON_COSMIC_GLADIATOR"), { "pop" } },	-- SEASON_COSMIC/Gladiator Header
 						-- #ENDIF
 					}),
 					i(201355, {	-- Eternal Equipment Chest [PvP S4]
@@ -71,7 +71,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 						cost = { { "c", CONQUEST, 375 } },
 						-- #IF BEFORE 10.0.2
 						skipFill = true,
-						sym = { SymSelector.select("SL_PVP_SEASON_ETERNAL_GLADIATOR"),{"pop"}},	-- SEASON_ETERNAL/Gladiator Header
+						sym = { SymSelector.select("SL_PVP_SEASON_ETERNAL_GLADIATOR"), { "pop" } },	-- SEASON_ETERNAL/Gladiator Header
 						-- #ENDIF
 					}),
 					i(188173, {	-- Valorous Equipment Cache [M+ S2]
@@ -79,7 +79,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 						cost = { { "c", VALOR, 500 } },
 						-- #IF BEFORE 9.2.0
 						skipFill = true,
-						sym = {{"select", "instanceID",
+						sym = { { "select", "instanceID",
 							-- Dungeons
 							1188,	-- De Other Side
 							1185,	-- Halls of Atonement
@@ -91,9 +91,9 @@ maproot(SHADOWLANDS, ORIBOS, {
 							1194,	-- Tazavesh, the Veiled Market
 							1187,	-- Theater of Pain
 							},
-							{"pop"},								-- Discard the Instance Headers and acquire all of their children.
-							{"where", "difficultyID", 23},			-- Select only the Mythic Difficulty Headers.
-							{"extract", "itemID"},					-- Only Items!
+							{ "pop" },	-- Discard the Instance Headers and acquire all of their children.
+							{ "where", "difficultyID", 23 },	-- Select only the Mythic Difficulty Headers.
+							{ "extract", "itemID" },	-- Only Items!
 							SYM.SUB.INVTYPE_ALL_SLOTS,
 						},
 						-- #ENDIF
@@ -103,7 +103,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 						cost = { { "c", VALOR, 500 } },
 						-- #IF BEFORE 9.2.7
 						skipFill = true,
-						sym = {{"select", "instanceID",
+						sym = { { "select", "instanceID",
 							-- Dungeons
 							1188,	-- De Other Side
 							1185,	-- Halls of Atonement
@@ -115,9 +115,9 @@ maproot(SHADOWLANDS, ORIBOS, {
 							1194,	-- Tazavesh, the Veiled Market
 							1187,	-- Theater of Pain
 							},
-							{"pop"},								-- Discard the Instance Headers and acquire all of their children.
-							{"where", "difficultyID", 23},			-- Select only the Mythic Difficulty Headers.
-							{"extract", "itemID"},					-- Only Items!
+							{ "pop" },	-- Discard the Instance Headers and acquire all of their children.
+							{ "where", "difficultyID", 23 },	-- Select only the Mythic Difficulty Headers.
+							{ "extract", "itemID" },	-- Only Items!
 							SYM.SUB.INVTYPE_ALL_SLOTS,
 						},
 						-- #ENDIF
@@ -127,7 +127,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 						cost = { { "c", VALOR, 500 } },
 						-- #IF BEFORE 10.0.2
 						skipFill = true,
-						sym = {{"select", "instanceID",
+						sym = { { "select", "instanceID",
 							-- Dungeons
 							1188,	-- De Other Side
 							1185,	-- Halls of Atonement
@@ -139,9 +139,9 @@ maproot(SHADOWLANDS, ORIBOS, {
 							1194,	-- Tazavesh, the Veiled Market
 							1187,	-- Theater of Pain
 							},
-							{"pop"},								-- Discard the Instance Headers and acquire all of their children.
-							{"where", "difficultyID", 23},			-- Select only the Mythic Difficulty Headers.
-							{"extract", "itemID"},					-- Only Items!
+							{ "pop" },	-- Discard the Instance Headers and acquire all of their children.
+							{ "where", "difficultyID", 23 },	-- Select only the Mythic Difficulty Headers.
+							{ "extract", "itemID" },	-- Only Items!
 							SYM.SUB.INVTYPE_ALL_SLOTS,
 						},
 						-- #ENDIF
@@ -149,9 +149,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 					i(188198, {	-- Travlers Anima Cache
 						description = "This item allows you to transfer anima between characters in a one-to-one ratio.",
 						cost = { { "c", ANIMA, 1000 } },
-						groups = {
-							currency(ANIMA),	-- 1000x Anima
-						},
+						groups = { currency(ANIMA) },	-- 1000x Anima
 					}),
 					i(188167, {	-- Broker Mark of Distinction
 						cost = 5000000,	-- 500g
@@ -170,9 +168,7 @@ maproot(SHADOWLANDS, ORIBOS, {
 					i(187869, {	-- Scouting Map: Into the Shadowlands (TOY!)
 						cost = 100000000,	-- 10000g
 					}),
-					i(188673, {	-- Timebound Runimations
-						cost = { { "c", ANIMA, 10000 } },
-					}),
+					i(188673, { cost = { { "c", ANIMA, 10000 } } }),	-- Timebound Runimations
 				},
 			}),
 			n(176067, {	-- Dar Vattish <Undying Army Quartermaster>

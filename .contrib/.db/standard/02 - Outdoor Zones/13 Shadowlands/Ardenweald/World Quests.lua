@@ -465,7 +465,9 @@ maproot(SHADOWLANDS, ARDENWEALD, {
 						}),
 				},
 			}),
-			q(60609),	-- Who Devours the Devourers?
+			q(60609, {	-- Who Devours the Devourers?
+				qi = 180008,	-- Resonating Anima Core (QI!)
+			}),
 			q(60837),	-- Wrath of Aliothe
 		})),
 	},
