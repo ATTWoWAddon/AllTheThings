@@ -144,6 +144,7 @@ HeaderAssignments = {
 	["Comprehension - Tier 1"] = -634,
 	["Comprehension - Tier 2"] = -635,
 	["Comprehension - Tier 3"] = -636,
+	["Comprehension - Tier 4"] = -849,
 	["Conduits"] = -155,
 	["Corral"] = -127,
 	["Corrupted Area"] = -446,
@@ -828,4 +829,4 @@ HeaderAssignments = {
 	["Zskera Vaults"] = -403,
 	["Zul'Gurub Hakkar Hardmode"] = -697,
 }
-NextHeaderID = -849
+NextHeaderID = -850

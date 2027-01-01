@@ -1479,6 +1479,7 @@ localize(L.HEADER_NAMES, {
 	[-846] = "Conseil des Épines",
 	[-847] = "Sylvestris et Voltombre",
 	[-848] = "Bataillon perdu dans le temps",
+	[-849] = "Étage 4",
 })
 localize(L.HEADER_DESCRIPTIONS, {
 	[-47] = "Contient des objets de récompenses ou disponibles dans d’autres contenus de la section qui les contient.\nIls sont regroupés ici dans le but de réduire la duplication de nombreuses sources possibles.",

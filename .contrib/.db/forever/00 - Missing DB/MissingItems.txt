@@ -6804,9 +6804,7 @@ i(277257),	-- Raven Hill Crest
 i(277259),	-- Fermented Restoration Potion
 i(277267),	-- Faladiel's Heart
 i(277269),	-- Kuramaa's Mask
-i(277490),	-- Scroll of the Saber
 i(277503),	-- Scroll of Imbue Spellbreak
-i(277504),	-- Scroll of Wit
 i(277518),	-- Last Week's Ration
 i(277555),	-- Monster - Shield, Skyborne (Gray)
 i(277648),	-- Stormwind Library Card
