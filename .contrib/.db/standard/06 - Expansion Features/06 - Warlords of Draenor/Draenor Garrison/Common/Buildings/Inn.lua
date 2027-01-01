@@ -1399,12 +1399,20 @@ root(ROOTS.ExpansionFeatures,
 						}),
 						n(88220, {	-- Peter <Waiter>
 							races = ALLIANCE_ONLY,
-							groups = { i(239162) },	-- Wooden Mug (DECOR!)
+							groups = {
+								i(239162, {	-- Wooden Mug (DECOR!)
+									timeline = { ADDED_11_2_7 },
+								}),
+							},
 						}),
 						n(87312, {	-- Vora Strongarm <Bartender>
 							races = HORDE_ONLY,
 							crs = { 87300 },	-- Vora Strongarm <Bartender> (lvl 3 Inn)
-							groups = { i(239162) },	-- Wooden Mug (DECOR!)
+							groups = {
+								i(239162, {	-- Wooden Mug (DECOR!)
+									timeline = { ADDED_11_2_7 },
+								}),
+							},
 						}),
 					}),
 				}),

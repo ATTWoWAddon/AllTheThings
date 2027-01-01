@@ -1410,9 +1410,11 @@ maproot(KALIMDOR, DARNASSUS, {
 					{		-- Neutral
 						i(245620, {	-- Little Wolf's Loo (DECOR!)
 							cost = 4500000,	-- 450g
+							timeline = { ADDED_11_2_7 },
 						}),
 						i(245518, {	-- Worgen's Chicken Coop (DECOR!)
 							cost = 1500000,	-- 150g
+							timeline = { ADDED_11_2_7 },
 						}),
 					}, {	-- Friendly
 						i(64882, {	-- Gilneas Tabard
