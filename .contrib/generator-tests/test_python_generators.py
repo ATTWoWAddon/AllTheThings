@@ -911,6 +911,76 @@ class HarvesterIOTests(GeneratorTestCase):
                 lambda: harvester.sort_raw_file_recipes("Retail"), {raw: b"", target: b""}
             )
 
+    def test_quest_cache_miss_and_duplicate_ids(self):
+        """Read the first BOM-prefixed ID and append each new name once in lookup order."""
+        cache = Path("Raw/QuestNames/Retail.txt")
+        cache.parent.mkdir(parents=True)
+        cache.write_bytes("\ufeff1@@@  初  星 \t\r\n2@@@\n3@@@--\r\n4@@@Old".encode("utf-8"))
+        report = self.directory / ".contrib/.db/standard/00 - Missing DB/99 - Midnight/MissingQuests.txt"
+        report.parent.mkdir(parents=True)
+        report.write_bytes(b"\xef\xbb\xbf7.3.0.24473\r\n1\r\n2\n3\n6\r\n6\n5")
+        before = quests.create_dict_from_raw("Retail.txt")
+        self.assertEqual(before["1"], ["  初  星 \t"])
+        self.assertEqual(before["2"], [""])
+        expected_cache = (
+            "1@@@  初  星 \t\n2@@@\n3@@@--\n4@@@Old\n6@@@新增  名稱  \n5@@@Café\n"
+        ).encode("utf-8")
+        expected_report = (
+            "7.3.0.24473\nq(1),\t--   初  星\nq(2),\t--\nq(3),\t--\n"
+            "q(6),\t-- 新增  名稱\nq(6),\t-- 新增  名稱\nq(5),\t-- Café\n"
+        ).encode("utf-8")
+        with patch.object(quests, "get_name", side_effect=["新增  名稱  ", "Café"]) as lookup:
+            self.assert_stable(
+                lambda: quests.get_quest_names("Retail"),
+                {cache: expected_cache, report: expected_report},
+            )
+            self.assertEqual([c.args for c in lookup.call_args_list], [("", "6"), ("", "5")])
+        self.assertEqual(
+            quests.create_dict_from_raw("Retail.txt"), before | {"6": ["新增  名稱  "], "5": ["Café"]}
+        )
+
+    def test_forever_uses_shared_quest_caches(self):
+        """Only selected expansions are read. Preserve other caches and report separators."""
+        root = Path("Raw/QuestNames")
+        root.mkdir(parents=True)
+        inactive = root / "BETA.txt"
+        inactive.write_bytes(b"\xef\xbb\xbf7@@@Unused\r\n")
+        for expansion in ("Retail", "CLASSIC", "TBC", "WOTLK", "CATA", "MOP"):
+            label = {"Retail": "Lune", "CLASSIC": "月"}.get(expansion, "--")
+            (root / f"{expansion}.txt").write_bytes(f"\ufeff7@@@{label}\r\n".encode("utf-8"))
+        report = self.directory / ".contrib/.db/forever/00 - Missing DB/MissingQuests.txt"
+        report.parent.mkdir(parents=True)
+        report.write_bytes(b"1.60.1.69876\r\n7\r\n\r\n")
+        with patch.object(quests, "get_name", side_effect=AssertionError("Cached ID")):
+            self.assert_stable(
+                lambda: quests.get_quest_names("Forever"),
+                {
+                    report: "1.60.1.69876\nq(7),\t-- Lune\t CLASSIC:月\n".encode("utf-8"),
+                    root / "Retail.txt": b"7@@@Lune\n",
+                    inactive: b"\xef\xbb\xbf7@@@Unused\r\n",
+                },
+            )
+
+    def test_quest_lookup_keeps_an_intervening_append(self):
+        """The on-disk cache can gain a row while a missing name is being resolved."""
+        cache = Path("Raw/QuestNames/Retail.txt")
+        cache.parent.mkdir(parents=True)
+        cache.write_bytes(b"")
+        report = self.directory / ".contrib/.db/standard/00 - Missing DB/99 - Midnight/MissingQuests.txt"
+        report.parent.mkdir(parents=True)
+        report.write_bytes(b"7.3.0.24473\n8\n")
+
+        def lookup(expansion, quest_id):
+            with cache.open("ab") as other:
+                other.write(b"7@@@Other writer\n")
+            return "New"
+
+        with patch.object(quests, "get_name", side_effect=lookup):
+            self.assert_stable(
+                lambda: quests.get_quest_names("Retail"),
+                {cache: b"7@@@Other writer\n8@@@New\n", report: b"7.3.0.24473\nq(8),\t-- New\n"},
+            )
+
 
 class ExplorationAndConduitTests(GeneratorTestCase):
     def test_exploration_outputs_empty_table_and_unicode_fixtures(self):

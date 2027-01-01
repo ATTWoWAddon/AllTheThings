@@ -1,41 +1,26 @@
+"""Resolve MissingQuests IDs from shared per-expansion caches for every flavor."""
 # mypy: ignore-errors
-import re
 import requests
 from bs4 import BeautifulSoup
 from pathlib import Path
 from packaging import version
+from TextOutput import read_records, text_output, write_report, write_text_if_changed
 from ThingTypes import (
-    DATAS_FOLDER,
     STANDARD_FOLDER,
     FOREVER_FOLDER,
     DELIMITER,
-    FLAVOR_FOLDERS
+    FLAVOR_FOLDERS,
+    read_raw_column,
 )
 
 
 def create_dict_from_raw(file_name: str) -> dict[str, list[str]]:
-    """This function creates a dict of raw files"""
-    raw_path = Path("Raw", "QuestNames", file_name)
-    item_dict: dict[str, list[str]] = {}
-    with open(raw_path, "r", encoding="utf-8") as raw_file:
-        lines = raw_file.readlines()
-        for line in lines:
-            try:
-                key = line.split(DELIMITER)[0].strip()
-                value = line.split(DELIMITER)[1].strip()
-            except IndexError:
-                continue
-            if key in item_dict.keys():
-                name_list: list[str] = item_dict[key]
-                name_list.append(value)
-                item_dict[key] = name_list
-            else:
-                item_dict[key] = [f"{value}"]
-    return item_dict
+    """Keep ID order and empty or repeated labels from the expansion cache."""
+    return read_raw_column(Path("Raw", "QuestNames", file_name), 1)
 
 
 def get_name(expansion: str, quest_id: str) -> str:
-    """This function tries to get the quest name from wowhead. Currently broken"""
+    """Keep the existing empty-name marker while the Wowhead lookup is disabled."""
     name: str = ""
     """url = f"https://www.wowhead.com/{expansion}/quest={quest_id}"
     headers = {
@@ -121,78 +106,78 @@ def get_available_expansions(patch: str) -> dict[str, str]:
         print("12.0.5 :", patch)
     return expansion_dict
 
-def get_quest_names(flavor: str) -> None:
-    """This function gives questIDs names based on wowhead"""
-    expansion_dict: dict[str, str] = {
-        "Retail": "",
-        "CLASSIC": "classic",
-        "TBC": "tbc",
-        "WOTLK": "wotlk",
-        "CATA": "cata",
-        "MOP": "mop-classic",
-        "PTR": "ptr",
-        "PTR2": "ptr-2",
-        "BETA": "beta",
-    }
-    raw_path_dict: dict[str, Path] = {
-        expansion: Path("Raw", "QuestNames", f"{expansion}.txt")
-        for expansion in expansion_dict
-    }
-    existing_name_dict: dict[str, dict[str, list[str]]] = {
-        expansion: create_dict_from_raw(f"{expansion}.txt")
-        for expansion in expansion_dict
-    }
+
+def _update_cache(expansion: str, additions: dict[str, str]) -> None:
+    """Normalize a used cache without reconstructing its old rows from a lookup map."""
+    path = Path("Raw", "QuestNames", f"{expansion}.txt")
+    # Lookups may take time. Include any records appended since we read the
+    # first name and avoid adding a second entry for an ID filled in meanwhile.
+    rows = read_records(path)
+    write_text_if_changed(path, "".join(rows))
+    if additions:
+        known = {row.partition(DELIMITER)[0].strip() for row in rows if DELIMITER in row}
+        # The prefix now ends at a complete LF record. Append new names
+        # without replacing a canonical file with a stale copy of its contents.
+        with text_output(path, "a", preserve_existing_format=True) as cache:
+            for identifier, name in additions.items():
+                if identifier not in known:
+                    cache.write(f"{identifier}{DELIMITER}{name}\n")
+
+
+def _format_quest(identifier: str, names: dict[str, str]) -> str:
+    """Render the original expansion order and tab separators for the review list."""
+    line = f"q({identifier}),\t--"
+    # The existing preview rule suppresses all three labels when PTR matches Retail.
+    same_preview = "Retail" in names and names["Retail"] == names.get("PTR")
+    for expansion, name in names.items():
+        if name.strip() == "--" or (same_preview and expansion in ("PTR", "PTR2", "BETA")):
+            continue
+        prefix = "" if expansion == "Retail" else f"{expansion}:"
+        line += f" {prefix}{name}\t"
+    return line
+
+
+def get_quest_names(flavor: str, missing_lines: list[str] | None = None) -> None:
+    """Annotate a new ID list or an existing MissingQuests file using only active caches."""
     if flavor == "Forever":
-        missing_path = Path(
-            FOREVER_FOLDER,
-            "00 - Missing DB",
-            "MissingQuests.txt",
-        )
+        missing_path = Path(FOREVER_FOLDER, "00 - Missing DB", "MissingQuests.txt")
     else:
-        missing_path = Path(
-            STANDARD_FOLDER,
-            "00 - Missing DB",
-            f"{FLAVOR_FOLDERS[flavor]}",
-            "MissingQuests.txt",
-        )
-    with open(missing_path, "r", encoding="utf-8") as missing_file:
-        missing_lines: list[str] = missing_file.readlines()
-        for index, missing_line in enumerate(missing_lines):
-            missing_line = missing_line.strip()
-            name_dict: dict[str, str] = {
-                expansion: ""
-                for expansion in expansion_dict
-            }
-            if missing_line.isdigit():
-                quest_name: str = f"q({missing_line}),\t--"
-                for expansion in expansion_dict:
-                    try:
-                        name_dict[expansion] = existing_name_dict[expansion][missing_line][0].strip()
-                    except KeyError:
-                        print(f"Have to get {expansion}: {missing_line}")
-                        name_dict[expansion] = get_name(expansion_dict[expansion], missing_line)
-                        entry = f"{missing_line}{DELIMITER}{name_dict[expansion]}\n".encode("utf-8")
-                        with raw_path_dict[expansion].open("a+b") as expansion_file:
-                            size = expansion_file.tell()
-                            if size:
-                                expansion_file.seek(size - 1)
-                                if expansion_file.read(1) != b"\n":
-                                    entry = b"\n" + entry
-                            expansion_file.write(entry)
-                        continue
-                for expansion in name_dict:
-                    if name_dict[expansion].strip() != "--":
-                        if (expansion == "PTR" or expansion == "PTR2" or expansion == "BETA") and "Retail" in expansion_dict.keys() and name_dict["Retail"] == name_dict["PTR"]:
-                            quest_name = quest_name
-                        elif expansion == "Retail":
-                            quest_name = quest_name+f" {name_dict[expansion]}\t"
-                        else:
-                            quest_name = quest_name+f" {expansion}:{name_dict[expansion]}\t"
-                missing_lines[index] = f"{quest_name.rstrip()}\n"
-            else:
-                expansion_dict = get_available_expansions(missing_line)
-    report = re.sub(r"[ \t]+(?=\n|\Z)", "", "".join(missing_lines))
-    if report and not report.endswith("\n"):
-        report += "\n"
-    with missing_path.open("w", encoding="utf-8", newline="\n") as missing_file:
-        missing_file.write(report)
+        missing_path = Path(STANDARD_FOLDER, "00 - Missing DB", FLAVOR_FOLDERS[flavor], "MissingQuests.txt")
+    if missing_lines is None:
+        missing_lines = read_records(missing_path)
+
+    # A build header normally selects the expansions. Keep the historical
+    # fallback for lists that start directly with a quest ID.
+    expansions = {
+        "Retail": "", "CLASSIC": "classic", "TBC": "tbc", "WOTLK": "wotlk",
+        "CATA": "cata", "MOP": "mop-classic", "PTR": "ptr", "PTR2": "ptr-2", "BETA": "beta",
+    }
+    caches: dict[str, dict[str, list[str]]] = {}
+    additions: dict[str, dict[str, str]] = {}
+    for index, line in enumerate(missing_lines):
+        token = line.strip()
+        if not token or token.startswith("q("):
+            # Separators and previously annotated rows are not build numbers.
+            continue
+        if not token.isdigit():
+            expansions = get_available_expansions(token)
+            continue
+        names = {}
+        for expansion, slug in expansions.items():
+            if expansion not in caches:
+                caches[expansion] = create_dict_from_raw(f"{expansion}.txt")
+                additions[expansion] = {}
+            cache = caches[expansion]
+            if token not in cache:
+                name = get_name(slug, token)
+                if "\n" in name or "\r" in name:
+                    raise ValueError(f"Multiline quest name for {expansion} ID {token}")
+                # Empty results count as cached too, even for a repeated ID in this run.
+                cache[token] = [name]
+                additions[expansion][token] = name
+            names[expansion] = cache[token][0]
+        missing_lines[index] = _format_quest(token, names)
+
+    for expansion, entries in additions.items():
+        _update_cache(expansion, entries)
+    write_report(missing_path, missing_lines)
