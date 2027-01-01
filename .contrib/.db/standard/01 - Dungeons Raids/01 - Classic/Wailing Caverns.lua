@@ -263,6 +263,9 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 									{ "o", 13874 },	-- Serpentbloom
 									{ "o", 13891 },	-- Serpentbloom
 								},
+								-- #if BEFORE CATA
+								coord = { 52.0, 55.2, KALIMDOR },	-- The cave outside the dungeon reports the Kalimdor map
+								-- #endif
 							}),
 							i(10919),	-- Apothecary Gloves
 						},

@@ -162,6 +162,7 @@ instanceroot(240, {	-- Wailing Caverns
 								{ "o", 13874 },	-- Serpentbloom
 								{ "o", 13891 },	-- Serpentbloom
 							},
+							coord = { 52.0, 55.2, KALIMDOR },	-- The cave outside the dungeon reports the Kalimdor map
 						}),
 						i(10919),	-- Apothecary Gloves
 					},
