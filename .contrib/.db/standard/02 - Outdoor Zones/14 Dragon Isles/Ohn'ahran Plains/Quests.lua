@@ -2226,7 +2226,25 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						provider = { "n", 201488 },	-- Baine Bloodhoof
 						coord = { 38.1, 34.0, OHNAHRAN_PLAINS },
 						groups = {
-							i(203685),	-- Borrowed Potion of Invisibility
+							objective(1, {	-- 0/1 Borrowed Potion of Invisibility used
+								provider = { "i", 203685 },	-- Borrowed Potion of Invisibility
+							}),
+							objective(2, {	-- 0/1 Prisoner Transfer Notes found
+								provider = { "o", 393963 },	-- Prisoner Transfer Notes
+								coord = { 35.1, 36.5, OHNAHRAN_PLAINS },
+							}),
+							objective(3, {	-- 0/1 Interrogation Notes found
+								provider = { "o", 393964 },	-- Interrogation Notes
+								coord = { 35.1, 38.8, OHNAHRAN_PLAINS },
+							}),
+							objective(4, {	-- 0/1 Prisoner Update Notes found
+								provider = { "o", 393965 },	-- Prisoner Update Notes
+								coord = { 36.1, 40.7, OHNAHRAN_PLAINS },
+							}),
+							objective(5, {	-- 0/1 Bovan Windtotem found
+								provider = { "n", 199556 },	-- Bovan Windtotem
+								coord = { 33.2, 43.0, OHNAHRAN_PLAINS },
+							}),
 						},
 					}),
 					q(72606, {	-- See Red
