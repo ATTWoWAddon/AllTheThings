@@ -636,7 +636,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 								coord = { 66.8, 43.0, OHNAHRAN_PLAINS },
 							}),
 							objective(2, {	-- 0/100% Information Collected
-								description = "Use the extra action button near the Clue Seekers or click a Juicy Clue. Clicking one of the objects summons an Information-Stuffed Clue to kill.",
+								description = "With Kaiana following you, use the extra action button near the Clue Seekers. You can also click a Juicy Clue. Clicking one of the objects summons an Information-Stuffed Clue to kill.",
 								providers = {
 									{ "n", 208088 },	-- Juicy Clue
 									{ "n", 207979 },	-- Clue Seeker
