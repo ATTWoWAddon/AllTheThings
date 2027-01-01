@@ -165,6 +165,7 @@ index.
 
 | Suite | Behavior and source |
 | --- | --- |
+| [cache-read-pollution.lua](../../tests/cache-read-pollution.lua) | [Search cache reads][cache] avoid creating phantom field tables, storing empty lists on misses, or prematurely wrapping `LoneThings`. |
 | [database-root-check.lua](../../tests/database-root-check.lua) | [Database membership][cache] excludes hidden lists, window copies, and parent cycles, and resets when the root changes. |
 | [search-pausable.lua](../../tests/search-pausable.lua) | [Searches](../../src/Modules/Search.lua) run from a [Runner](../../lib/Runner.lua) spread over many frames, find the same as in one go, and are not mixed up with other searches meanwhile. |
 | `cost-heirloom-tokens.lua` | Upgrade tokens of Heirlooms are only a cost when the upgrades are collected, and one key is enough for a place with several |

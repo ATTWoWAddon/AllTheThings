@@ -506,7 +506,8 @@ local function CacheExplorationForAllMaps()
 		end
 	end
 	local saved = {}
-	for mapID,_ in pairs(app.GetFieldContainer("mapID")) do
+	-- Snapshot map IDs up front because yielding inside the loop lets other lookups move lone cache entries.
+	for _,mapID in ipairs(app.GetCachedFieldIDList("mapID")) do
 		if C_Map_GetMapArtID(mapID) then
 			app.print("Checking Map " .. mapID .. "...");
 			coroutine.yield()
@@ -1056,7 +1057,8 @@ local function HarvestExploration()
 								o.parent = explorationHeader;
 								explorationHeader.g[#explorationHeader.g+1] = o
 								byExplorationID[areaID] = o;
-								local searchResults = app.SearchForField("explorationID", areaID);
+								-- Use GetField because the newly harvested exploration is appended to the live cache list.
+								local searchResults = app.GetField("explorationID", areaID);
 								if #searchResults < 1 or ReportedAreas[areaID] then
 									PrintDiscordInformationForExploration(o);
 								end
