@@ -1,4 +1,4 @@
-// See https://aka.ms/new-console-template for more information
+// Run from .contrib/.tools to replace known icon paths with file IDs in place.
 using System.Net;
 using System.Text;
 
@@ -15,8 +15,9 @@ foreach (var line in LoadFromDatabase())
 	}
 }
 
+const string repositoryRoot = "../..";
 char[] textureEnders = ['"', ':'];
-foreach (var file in Directory.EnumerateFiles("../..", "*.*", SearchOption.AllDirectories))
+foreach (var file in Directory.EnumerateFiles(repositoryRoot, "*.*", SearchOption.AllDirectories))
 {
 	if (file.EndsWith(".lua") || file.EndsWith(".js") || file.EndsWith(".cs"))
 	{
@@ -54,7 +55,12 @@ foreach (var file in Directory.EnumerateFiles("../..", "*.*", SearchOption.AllDi
 			while (startIndex >= 0);
 			if (updatedContents != contents)
 			{
-				File.WriteAllText(file, updatedContents);
+				// Preserve WoW's CRLF during in-place edits. Generated ItemDB tables and
+				// other Lua files still use the shared writer's LF and final newline.
+				if (file.EndsWith(".lua") && !IsWowExport(file))
+					ATT.LuaFile.WriteIfDifferent(file, updatedContents);
+				else
+					File.WriteAllText(file, updatedContents);
 				Console.WriteLine("Replaced the contents of the files!");
 			}
 		}
@@ -73,6 +79,22 @@ int FindTextureStart(string contents, int startIndex)
 		if (a >= 0 && a < minIndex) minIndex = a;
 	}
 	return minIndex;
+}
+
+// Match the direct WoW exports in .gitattributes relative to the repository root.
+// Exploration folders also contain post-processors that follow the normal Lua rules.
+static bool IsWowExport(string file)
+{
+	string path = Path.GetRelativePath(repositoryRoot, file);
+	string name = Path.GetFileName(path);
+	return Path.GetDirectoryName(path)?.Replace(Path.DirectorySeparatorChar, '/') switch
+	{
+		".contrib/.raw/ItemDB" => true,
+		".contrib/.db/forever/.config/exploration" => name == "ExplorationAreaPositionDB.lua",
+		".contrib/.db/standard/00 - DB/ExplorationDB" or
+		".contrib/.db/season of discovery/00 - DB/ExplorationDB" => name.StartsWith("ExplorationDB - ", StringComparison.Ordinal),
+		_ => false
+	};
 }
 
 static string[] LoadFromDatabase()

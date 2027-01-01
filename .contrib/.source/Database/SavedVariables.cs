@@ -144,7 +144,8 @@ namespace ATT
 				builder.AppendLine(";");
 			}
 
-			File.WriteAllText(filename, builder.ToString());
+			// This is a full Database export. ATT Sync patches the original player file separately.
+			LuaFile.WriteIfDifferent(filename, builder.ToString());
 			return data;
 		}
 

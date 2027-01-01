@@ -50,7 +50,7 @@ namespace ATT
 					if (!isSeasonOfDiscovery) builder.AppendLine("-- #endif");
 					var outputFolder = isSeasonOfDiscovery ? seasonOfDiscoveryFolder : databaseFolder;
 					Directory.CreateDirectory(outputFolder);
-					File.WriteAllText(Path.Combine(outputFolder, $"{dbFileName}.lua"), builder.ToString(), Encoding.UTF8);
+					LuaFile.WriteIfDifferent(Path.Combine(outputFolder, $"{dbFileName}.lua"), builder.ToString());
 				}
 			}
 
