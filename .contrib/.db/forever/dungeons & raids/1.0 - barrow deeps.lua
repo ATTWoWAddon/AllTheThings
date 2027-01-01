@@ -40,7 +40,40 @@ instanceroot(78790, {	-- Barrow Deeps
 			}),
 		}),
 		n(QUESTS, {
-
+			q(96265, {	-- Secret of the Barrow Deeps (1/3)
+				qs = 277154,	-- Corrupted Gemstone (QS!)
+				-- TODO: the quest text says the corrupted Barrow Deeps boss shards combine into the Corrupted Gemstone; how isn't known yet. Turned in to Thera Duskwhisper.
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+			}),
+			q(96266, {	-- Secret of the Barrow Deeps (2/3)
+				sourceQuest = 96265,	-- Secret of the Barrow Deeps (1/3)
+				qg = 268606,	-- Thera Duskwhisper
+				coord = { 52.8, 40.4, MAP.WINTERSPRING },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					objective(1, {	-- 0/2 Arcanite Bar
+						cost = {{ "i", 12360, 2 }},	-- 2x Arcanite Bar
+					}),
+					objective(2, {	-- 0/1 Greater Eternal Essence
+						cost = {{ "i", 16203, 1 }},	-- Greater Eternal Essence
+					}),
+					objective(3, {	-- 0/1 Intricate Filigree
+						cost = {{ "i", 277153, 1 }},	-- Intricate Filigree
+					}),
+				},
+			}),
+			q(97252, {	-- Secret of the Barrow Deeps (3/3)
+				sourceQuest = 96266,	-- Secret of the Barrow Deeps (2/3)
+				qg = 268606,	-- Thera Duskwhisper
+				coord = { 52.8, 40.4, MAP.WINTERSPRING },
+				timeline = { TIMELINE.ADDED_1_60_1 },
+				lvl = 60,
+				groups = {
+					i(277136),	-- Brooch of the Wardens
+				},
+			}),
 		}),
 		n(259904, {	-- Elder Tangleclaw
 			i(278669),	-- Blackmaw Chopper
