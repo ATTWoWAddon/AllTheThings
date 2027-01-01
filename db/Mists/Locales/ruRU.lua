@@ -4614,6 +4614,7 @@ for key,value in pairs({
 	[4] = "ПвП Элита / Гладиатор",
 	[5] = "Неизучаемые",
 	[7] = "Торговая лавка",
+	[9] = "Аукцион черного рынка [BMAH]",
 })
 do phases[key].name = value; end
 for key,value in pairs({

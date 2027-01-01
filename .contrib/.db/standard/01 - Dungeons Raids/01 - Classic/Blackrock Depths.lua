@@ -60,14 +60,24 @@ local SPEAK_TO_HIM_UNTIL_HE_PASSES_OUT_A_DESCRIPTION = createLocalizationString(
 
 local DETENTION_BLOCK = createHeader({
 	readable = "Detention Block",
-	icon = 236718,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		134159,	-- INV_Misc_Head_Dwarf_01
+		-- #else
+		236718,
+		-- #endif
 	text = {
 		en = [[~DUNGEON_FLOOR_BLACKROCKDEPTHS1]],
 	},
 });
 local SHADOWFORGE_CITY = createHeader({
 	readable = "Shadowforge City",
-	icon = 236718,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		134159,	-- INV_Misc_Head_Dwarf_01
+		-- #else
+		236718,
+		-- #endif
 	text = {
 		en = [[~DUNGEON_FLOOR_BLACKROCKDEPTHS2]],
 	},

@@ -2,8 +2,8 @@ profession(BLACKSMITHING, {
 	prof(9788, {	-- Armorsmith
 		description = [[~L.THESE_ITEMS_CAN_ONLY_BE_CRAFTED_BY_BLACKSMITHS_FFF20_DESCRIPTION]],
 		sourceQuests = {
-			5283,	-- The Art of the Armorsmith [Alliance]
-			5301,	-- The Art of the Armorsmith [Horde]
+			85713,	-- The Art of the Armorsmith [Alliance]
+			85712,	-- The Art of the Armorsmith [Horde]
 		},
 		groups = {
 			{
@@ -93,7 +93,7 @@ profession(BLACKSMITHING, {
 						name = "Fiery Plate Gauntlets of the Hidden Technique",
 						recipeID = 461651,
 						requireSkill = 9788,
-						timeline = { REMOVED_1_15_3 },
+						timeline = { ADDED_1_15_3 },
 					}),
 					{
 						name = "Storm Gauntlets",

@@ -60,7 +60,12 @@ local THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_F8D92_DESCRIPTION = createLoca
 
 maproot(KALIMDOR, MULGORE, {
 	lore = "A land of windswept mesas and grassy plains, Mulgore is the tauren's ancestral homeland. Centaur often send raiding parties into Mulgore, and the tauren, now with the help of their Horde allies, beat them back. Tauren are naturally a nomadic people, and their tent cities are scattered across the landscape and change with the seasons and the weather.\n\nNow that they are members of the Horde, the tauren have constructed several permanent settlements, including fortified Dalsh-Beran and their capital of Thunder Bluff.",
-	icon = 236809,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		132243,	-- Ability_Mount_Kodo_01
+		-- #else
+		236809,
+		-- #endif
 	maps = {
 		8,	-- Palemane Rock
 		9,	-- The Venture Co. Mine
@@ -68,7 +73,12 @@ maproot(KALIMDOR, MULGORE, {
 	groups = {
 		m(CAMP_NARACHE, {
 			lore = "Camp Narache is the starting area and town for the Tauren, which is located in southern Mulgore at the northern edge of the Red Cloud Mesa. Tauren Shamans will find their first totem quest here for the Earth Totem. Camp Narache is the main village of the Hawkwind Tribe, and its Chief is a member of that Tribe.",
-			icon = 236454,
+			icon =
+				-- #if CLASSIC_ANNIVERSARY
+				134174,	-- INV_Misc_Head_Tauren_01
+				-- #else
+				236454,
+				-- #endif
 			-- #if BEFORE MOP
 			zoneTextAreaIDs = {
 				221,	-- Camp Narache

@@ -4544,6 +4544,7 @@ for i,objectID in ipairs(HORDE_BONFIRES) do ObjectNames[objectID] = "Feu de joie
 for key,value in pairs({
 	[3] = "Porte-monnaie Battle.net",
 	[7] = "Comptoir",
+	[9] = "Hôtel des ventes au marché noir [BMAH]",
 })
 do phases[key].name = value; end
 for key,value in pairs({

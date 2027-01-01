@@ -168,6 +168,7 @@ index.
 | [search-pausable.lua](../../tests/search-pausable.lua) | [Searches](../../src/Modules/Search.lua) run from a [Runner](../../lib/Runner.lua) spread over many frames, find the same as in one go, and are not mixed up with other searches meanwhile. |
 | `cost-heirloom-tokens.lua` | Upgrade tokens of Heirlooms are only a cost when the upgrades are collected, and one key is enough for a place with several |
 | [item-no-costs.lua](../../tests/item-no-costs.lua) | [Item cost lookups](../../src/Classes/Item.lua) cache matches by variant and remember misses without allocating a [cache entry](../../src/Classes/base.lua) or losing other fields. |
+| [objective-own-quest.lua](../../tests/objective-own-quest.lua) | An [Objective](../../src/Classes/Quests.lua) listed inside of another quest follows its own quest, and the [cost Filler](../../src/Modules/Costs.lua) lists that quest for its item. |
 | [gather-source-refs.lua](../../tests/gather-source-refs.lua) | [Source lookups][cache] distinguish `gather`, a lone `select`, and `symselector` references. |
 | [fill-sub-fillers.lua](../../tests/fill-sub-fillers.lua) | [Sub-Fillers](../../src/Modules/Fill.lua) follow their parent in order and require both settings to be enabled in the same scope. |
 | [packed-coords.lua](../../tests/packed-coords.lua) | [Coordinate readers][table] accept packed and mixed points. [Map caching][cache] avoids duplicates and [provider objects][startup] inherit coordinates. |

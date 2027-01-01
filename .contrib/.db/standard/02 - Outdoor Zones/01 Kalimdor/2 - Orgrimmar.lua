@@ -389,7 +389,12 @@ maproot(KALIMDOR, ORGRIMMAR, {
 		2917,	-- Hall of Legends
 	},
 	-- #endif
-	icon = 255142,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		135759,	-- Spell_Arcane_TeleportOrgrimmar
+		-- #else
+		255142,
+		-- #endif
 	-- #if AFTER CATA
 	maps = { 86 },	-- The Drag
 	-- #endif
@@ -447,7 +452,12 @@ maproot(KALIMDOR, ORGRIMMAR, {
 				-- #if AFTER CATA
 				provider = { "i", 45581 },	-- Orgrimmar Tabard
 				-- #else
-				icon = 236452,
+				icon =
+					-- #if CLASSIC_ANNIVERSARY
+					134170,	-- INV_Misc_Head_Orc_01
+					-- #else
+					236452,
+					-- #endif
 				-- #endif
 				OnTooltip = [[_.OnTooltipDB.RuneclothTurnIns]],
 				races = HORDE_ONLY,

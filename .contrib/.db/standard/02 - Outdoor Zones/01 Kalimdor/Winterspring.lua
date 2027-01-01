@@ -242,7 +242,12 @@ end]];
 
 maproot(KALIMDOR, WINTERSPRING, {
 	lore = "Winterspring is a frosty valley in northern Kalimdor. This frigid zone is littered with night elven ruins, and serves as the primary home of the Blue Dragonflight in Kalimdor. The only settlement in Winterspring is Everlook, a Steamwheedle Cartel town that is neutral to both Horde and Alliance.",
-	icon = 236854,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		132267,	-- Ability_Mount_WhiteTiger
+		-- #else
+		236854,
+		-- #endif
 	groups = {
 		n(ACHIEVEMENTS, {
 			ach(5443, {		-- E'ko Madness

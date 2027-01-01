@@ -2582,7 +2582,7 @@ app:CreateWindow("Account Management", {
 		local options = {
 			app.CreateToggle("debugOutput", {
 				name = L.ACCOUNT_MANAGEMENT_DEBUG_OUTPUT,
-				icon = 236206,
+				icon = app.IsTBC and 135865 or 236206,
 				description = L.ACCOUNT_MANAGEMENT_DEBUG_OUTPUT_DESC,
 				OnUpdate = app.AlwaysShowUpdate,
 				OnClickHandler = OnDebugOutputToggled,
@@ -2752,7 +2752,7 @@ app:CreateWindow("Account Management", {
 				end,
 			}),
 			app.CreateRawText(L.ACCOUNT_MANAGEMENT_SYNC_QUEUE, {	-- Pending Sync Queue
-				icon = 236681,
+				icon = app.IsTBC and 133471 or 236681,
 				description = L.ACCOUNT_MANAGEMENT_SYNC_QUEUE_DESC,
 				expanded = true,
 				g = {},

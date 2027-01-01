@@ -7,7 +7,12 @@ maproot(EASTERN_KINGDOMS, BLACKROCK_MOUNTAIN, {
 	-- #if BEFORE MOP
 	zoneTextAreaID = 25,	-- Blackrock Mountain (mapID doesn't exist for a couple expansions)
 	-- #endif
-	icon = 254649,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		134153,	-- INV_Misc_Head_Dragon_01
+		-- #else
+		254649,
+		-- #endif
 	maps = {
 		BLACKROCK_MOUNTAIN_LEVEL2,	-- Blackrock Caverns
 		BLACKROCK_MOUNTAIN_LEVEL3,	-- Blackrock Depths

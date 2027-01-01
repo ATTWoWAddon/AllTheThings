@@ -4,7 +4,12 @@
 
 local LOWER_BLACKROCK_SPIRE = createHeader({
 	readable = "Hordemar City (Lower)",
-	icon = 236429,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		134154,	-- INV_Misc_Head_Dragon_Black
+		-- #else
+		236429,
+		-- #endif
 	text = {
 		en = [[~DUNGEON_FLOOR_BLACKROCKSPIRE3]],
 	},

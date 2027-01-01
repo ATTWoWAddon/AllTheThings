@@ -250,6 +250,27 @@ RaceIDs[TAUREN].gender[male].icon = 236454
 RaceIDs[TROLL].gender[male].icon = 236456
 RaceIDs[UNDEAD].gender[male].icon = 236458
 
+-- #if CLASSIC_ANNIVERSARY
+-- The TBC Anniversary client is missing these portraits, so use icons it does have.
+RaceIDs[ORC].gender[male].icon = 134170	-- INV_Misc_Head_Orc_01
+RaceIDs[ORC].gender[female].icon = 134171	-- INV_Misc_Head_Orc_02
+RaceIDs[TAUREN].gender[male].icon = 134174	-- INV_Misc_Head_Tauren_01
+RaceIDs[TAUREN].gender[female].icon = 134175	-- INV_Misc_Head_Tauren_02
+RaceIDs[GNOME].gender[male].icon = 134164	-- INV_Misc_Head_Gnome_01
+RaceIDs[GNOME].gender[female].icon = 134165	-- INV_Misc_Head_Gnome_02
+RaceIDs[HUMAN].gender[male].icon = 134166	-- INV_Misc_Head_Human_01
+RaceIDs[HUMAN].gender[female].icon = 134167	-- INV_Misc_Head_Human_02
+RaceIDs[UNDEAD].gender[male].icon = 134179	-- INV_Misc_Head_Undead_01
+RaceIDs[UNDEAD].gender[female].icon = 134180	-- INV_Misc_Head_Undead_02
+RaceIDs[DWARF].gender[female].icon = 134160	-- INV_Misc_Head_Dwarf_02
+RaceIDs[NIGHTELF].gender[male].icon = 134161	-- INV_Misc_Head_Elf_01
+RaceIDs[TROLL].gender[female].icon = 134178	-- INV_Misc_Head_Troll_02
+RaceIDs[BLOODELF].gender[male].icon = 136222	-- Spell_Shadow_Teleport
+RaceIDs[BLOODELF].gender[female].icon = 136222	-- Spell_Shadow_Teleport
+RaceIDs[DRAENEI].gender[male].icon = 135923	-- Spell_Holy_HolyProtection
+RaceIDs[DRAENEI].gender[female].icon = 135923	-- Spell_Holy_HolyProtection
+-- #endif
+
 -- Verify no new races have been missed from Constants
 for _,race in ipairs(ALL_RACES) do
 	if not rawget(RaceIDs, race) then

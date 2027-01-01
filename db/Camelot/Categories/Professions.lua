@@ -75,20 +75,20 @@ ach(62017,{awp=16001,requireSkill=164}),
 ach(62016,{awp=16001,requireSkill=164}),
 ach(62015,{awp=16001,requireSkill=164})}}),
 h(-45,{requireSkill=164,g={
-q(5283,{altQuests={5284,5301,5302},coords=14550502004260,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",learnedAt=225,lvl=40,qg=5164,r=2,requireSkill=164,g={
+q(5283,{altQuests={5284,5301,5302},coords=14550502004260,description="You must have asked Myolor Sunderfury about armorsmithing to be offered this quest.\n\nUpon finishing this quest, you will become an Armorsmith and be locked out of becoming a Weaponsmith.",learnedAt=225,lvl=40,qg=5164,r=2,requireSkill=164,g={
 qo(1,{cost={{"i",7937,4}},requireSkill=164}),
 qo(2,{cost={{"i",7936,2}},requireSkill=164}),
 qo(3,{cost={{"i",7935,1}},requireSkill=164})}}),
-q(5301,{altQuests={5283,5284,5302},coords=14540798002380,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",learnedAt=225,lvl=40,qg=11177,r=1,requireSkill=164,g={
+q(5301,{altQuests={5283,5284,5302},coords=14540798002380,description="You must have asked Krathok Moltenfist about armorsmithing to be offered this quest.\n\nUpon finishing this quest, you will become an Armorsmith and be locked out of becoming a Weaponsmith.",learnedAt=225,lvl=40,qg=11177,r=1,requireSkill=164,g={
 qo(1,{cost={{"i",7937,4}},requireSkill=164}),
 qo(2,{cost={{"i",7936,2}},requireSkill=164}),
 qo(3,{cost={{"i",7935,1}},requireSkill=164})}}),
-q(5284,{altQuests={5283,5301,5302},coords=14550498004500,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",learnedAt=225,lvl=40,qg=11146,r=2,requireSkill=164,g={
+q(5284,{altQuests={5283,5301,5302},coords=14550498004500,description="You must have asked Myolor Sunderfury about weaponsmithing to be offered this quest.\n\nUpon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",learnedAt=200,lvl=40,qg=11146,r=2,requireSkill=164,g={
 qo(1,{cost={{"i",3853,4}},requireSkill=164}),
 qo(2,{cost={{"i",3855,4}},requireSkill=164}),
 qo(3,{cost={{"i",7941,2}},requireSkill=164}),
 qo(4,{cost={{"i",7945,2}},requireSkill=164})}}),
-q(5302,{altQuests={5283,5284,5301},coords=14540796002360,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",learnedAt=225,lvl=40,qg=11178,r=1,requireSkill=164,g={
+q(5302,{altQuests={5283,5284,5301},coords=14540796002360,description="You must have asked Krathok Moltenfist about weaponsmithing to be offered this quest.\n\nUpon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",learnedAt=200,lvl=40,qg=11178,r=1,requireSkill=164,g={
 qo(1,{cost={{"i",3853,4}},requireSkill=164}),
 qo(2,{cost={{"i",3855,4}},requireSkill=164}),
 qo(3,{cost={{"i",7941,2}},requireSkill=164}),

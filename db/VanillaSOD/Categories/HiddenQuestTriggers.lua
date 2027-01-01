@@ -2,12 +2,21 @@ if not (C_Seasons and C_Seasons.GetActiveSeason() == 2) then return end
 ---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildHiddenDataCache", function(categories)
-local h,hqt,inst,m=_.CreateCustomHeader,_.CreateHQT,_.CreateInstance,_.CreateMap;
+local h,hqt,inst,m,prof,r=_.CreateCustomHeader,_.CreateHQT,_.CreateInstance,_.CreateMap,_.CreateProfession,_.CreateRecipe;
 categories.HiddenQuestTriggers={
 inst(760,{isRaid=1,savedInstanceID=249,g={
 hqt(76175)}}),
 h(-61,{
 hqt(78650)}),
+m(1415,{maps={1463},g={
+hqt(5124,{
+r(16655,{b=1,itemID=12699,learnedAt=290,q=3,requireSkill=9788,rwp=11503,u=2})}),
+m(1434,{awp=11101,g={
+hqt(7908,{awp=11201}),
+hqt(618),
+hqt(614),
+hqt(615,{awp=11201}),
+hqt(620,{awp=11201})}})}}),
 hqt(6842),
 hqt(9611),
 hqt(236),
@@ -245,15 +254,13 @@ hqt(47465),
 hqt(47464),
 hqt(47466),
 hqt(28997)}),
+prof(164,{
+hqt(5283),
+hqt(5284),
+hqt(5301),
+hqt(5302)}),
 h(-521,{awp=11505,u=3,g={
 hqt(91889,{u=3})}}),
-m(1415,{awp=11101,maps={1463},g={
-m(1434,{
-hqt(7908,{awp=11201}),
-hqt(618),
-hqt(614),
-hqt(615,{awp=11201}),
-hqt(620,{awp=11201})})}}),
 hqt(934,{description="This quest gets marked as completed when you complete the quest ' Crown of the Earth (5/6)' (7383).",r=2,rwp=10700,u=2}),
 m(1414,{maps={1464},g={
 m(1413,{

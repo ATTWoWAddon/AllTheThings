@@ -877,7 +877,6 @@ _.Modules.Events.SetEventInformation(242, {
 	_.Modules.Events.CreateSchedule({hour=10,minute=0,month=11,monthDay=16,weekday=3,year=2027},{hour=10,minute=0,month=12,monthDay=7,weekday=3,year=2027})
 })
 _.Modules.Events.SetEventInformation(133900, {
-	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=20,weekday=1,year=2026},{hour=23,month=12,monthDay=20,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=27,weekday=1,year=2026},{hour=23,month=12,monthDay=27,weekday=1,year=2026}),
 	_.Modules.Events.CreateSchedule({hour=21,month=1,monthDay=3,weekday=1,year=2027},{hour=23,month=1,monthDay=3,weekday=1,year=2027}),
 	_.Modules.Events.CreateSchedule({hour=21,month=1,monthDay=10,weekday=1,year=2027},{hour=23,month=1,monthDay=10,weekday=1,year=2027}),
@@ -929,7 +928,8 @@ _.Modules.Events.SetEventInformation(133900, {
 	_.Modules.Events.CreateSchedule({hour=21,month=11,monthDay=28,weekday=1,year=2027},{hour=23,month=11,monthDay=28,weekday=1,year=2027}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=5,weekday=1,year=2027},{hour=23,month=12,monthDay=5,weekday=1,year=2027}),
 	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=12,weekday=1,year=2027},{hour=23,month=12,monthDay=12,weekday=1,year=2027}),
-	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=19,weekday=1,year=2027},{hour=23,month=12,monthDay=19,weekday=1,year=2027})
+	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=19,weekday=1,year=2027},{hour=23,month=12,monthDay=19,weekday=1,year=2027}),
+	_.Modules.Events.CreateSchedule({hour=21,month=12,monthDay=26,weekday=1,year=2027},{hour=23,month=12,monthDay=26,weekday=1,year=2027})
 })
 _.Modules.Events.SetEventInformation(133899, {
 	_.Modules.Events.CreateSchedule({hour=0,minute=0,month=9,monthDay=23,weekday=3,year=2025},{hour=23,minute=59,month=3,monthDay=19,weekday=5,year=2026}),
@@ -8884,6 +8884,7 @@ for i,objectID in ipairs(HORDE_BONFIRES) do
 end
 -- Phase Database Module
 _.PhaseConstants = {
+	BLACK_MARKET = 9,
 	ELITE_PVP_REQUIREMENT = 4,
 	NEVER_IMPLEMENTED = 1,
 	REAL_MONEY = 3,
@@ -8921,6 +8922,11 @@ local phases = {
 	[7] = {
 		name = "Trading Post",
 		description = "|cFFAAFFAAThis Thing is available in the Trading Post.|r",
+		state = 3,
+	},
+	[9] = {
+		name = "Black Market AH [BMAH]",
+		description = "|cFFAAFFAAThis item is available on the Black Market Auction House. The original source may have been removed.|r",
 		state = 3,
 	},
 	[11] = {
@@ -9313,7 +9319,7 @@ local phases = {
 		lore = "|cFFFFAAAAIncluded Mogu'shan Vaults.|r",
 		minimumBuildVersion = 50500,
 		buildVersion = 50500,
-		release = 1753981200,
+		release = 1753984800,
 		state = 2,
 	},
 	[5002] = {
@@ -9322,7 +9328,7 @@ local phases = {
 		lore = "|cFFFFAAAAIncluded Celestial Dungeons with MSV loot.|r",
 		minimumBuildVersion = 50500,
 		buildVersion = 50500,
-		release = 1755018000,
+		release = 1755021600,
 		state = 2,
 	},
 	[5003] = {
@@ -9331,7 +9337,7 @@ local phases = {
 		lore = "|cFFFFAAAAIncluded Heart of Fear.|r",
 		minimumBuildVersion = 50500,
 		buildVersion = 50500,
-		release = 1755795600,
+		release = 1755799200,
 		state = 2,
 	},
 	[5004] = {
@@ -9340,7 +9346,7 @@ local phases = {
 		lore = "|cFFFFAAAAIncluded Tier 14 Gear from Sha of Anger.|r",
 		minimumBuildVersion = 50500,
 		buildVersion = 50500,
-		release = 1756227600,
+		release = 1756231200,
 		state = 2,
 	},
 	[5005] = {
@@ -9349,7 +9355,7 @@ local phases = {
 		lore = "|cFFFFAAAAIncluded Heart of Fear LFR gear for Celestial Dungeons.|r",
 		minimumBuildVersion = 50500,
 		buildVersion = 50500,
-		release = 1756832400,
+		release = 1756836000,
 		state = 2,
 	},
 	[5006] = {
@@ -9358,7 +9364,7 @@ local phases = {
 		lore = "|cFFFFAAAAIncluded Terrace of Endless Springs.|r",
 		minimumBuildVersion = 50500,
 		buildVersion = 50500,
-		release = 1757005200,
+		release = 1757008800,
 		state = 2,
 	},
 	[5007] = {
@@ -9367,7 +9373,7 @@ local phases = {
 		lore = "|cFFFFAAAAIncluded Terrace of Endless Springs LFR gear for Celestial Dungeons.|r",
 		minimumBuildVersion = 50500,
 		buildVersion = 50500,
-		release = 1758042000,
+		release = 1758045600,
 		state = 2,
 	},
 	[51] = {
@@ -9417,7 +9423,7 @@ local phases = {
 		lore = "|cFFFFAAAAIncluded Siege of Orgrimmar LFR gear for Celestial Dungeons.|r",
 		minimumBuildVersion = 50500,
 		buildVersion = 50504,
-		release = 1781629200,
+		release = 1781632800,
 		state = 2,
 	},
 } L.PHASES = phases

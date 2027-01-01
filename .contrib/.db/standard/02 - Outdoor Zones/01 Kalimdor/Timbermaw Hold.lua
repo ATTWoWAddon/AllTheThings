@@ -24,7 +24,12 @@ local ONLY_AVAILABLE_ABOVE_LEVEL_DESCRIPTION = createLocalizationString({
 
 TIMBERMAW_HOLD = createHeader({
 	readable = "Timbermaw Hold",
-	icon = 236696,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		132183,	-- Ability_Hunter_Pet_Bear
+		-- #else
+		236696,
+		-- #endif
 	text = {
 		en = [[~C_Map.GetAreaInfo(1769)]],
 	},
@@ -119,7 +124,12 @@ maproot(KALIMDOR, {
 			}),
 			n(FACTIONS, {
 				faction(FACTION_TIMBERMAW_HOLD, {	-- Timbermaw Hold
-					icon = 236696,
+					icon =
+						-- #if CLASSIC_ANNIVERSARY
+						132183,	-- Ability_Hunter_Pet_Bear
+						-- #else
+						236696,
+						-- #endif
 					OnTooltip = [[_.OnTooltipDB.ForTimbermawHold]],
 				}),
 			}),

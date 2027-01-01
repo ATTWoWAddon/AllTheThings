@@ -119,7 +119,12 @@ maproot(KALIMDOR, DUROTAR, {
 		-- #else
 		"Once the home of the savage quilboar, the Horde arrived on Kalimdor's shore and, in the aftermath of the Third War, drove the quilboar from the land and established this region as its own. Warchief Thrall named the new nation after his father, Durotan, and rules ably. Horde settlements are scattered throughout the rocky land, which is only marginally more fertile than the Barrens.\n\nThe Horde's greatest city is Orgrimmar, a warrior city that symbolizes the greatness of the orcs and their allies. Much of Durotar remains wild, and the orcs continually fend off centaur and quilboar as they attempt to tame the land.",
 		-- #endif
-	icon = 236756,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		132195,	-- Ability_Hunter_Pet_Scorpid
+		-- #else
+		236756,
+		-- #endif
 	maps = {
 		3,	-- Tiragarde Keep
 		4,	-- Tiragarde Keep
@@ -1334,7 +1339,12 @@ maproot(KALIMDOR, DUROTAR, {
 		}),
 		m(VALLEY_OF_TRIALS, {
 			lore = "The Valley of Trials in southern Durotar is where all young orc adventurers begin their journey. Within the valley, they are safe from external threats while taking on challenges that enable them to get used to their new status as recruits of the Horde.",
-			icon = 236452,
+			icon =
+				-- #if CLASSIC_ANNIVERSARY
+				134170,	-- INV_Misc_Head_Orc_01
+				-- #else
+				236452,
+				-- #endif
 			-- #if BEFORE 6.0.0
 			-- CRIEVE NOTE: I actually have no idea when they added the proper mapID for this subzone.
 			zoneTextAreaIDs = {

@@ -292,6 +292,7 @@ root(ROOTS.WorldDrops, applyclassicphase(MOP_PHASE_ONE, expansion(EXPANSION.MOP,
 		}),
 		filter(NECK_F, {
 			i(82225),	-- Bejeweled Amulet
+			i(90582),	-- Buc-Zakai Memento
 			i(87473),	-- Necklace of the Eternal Watch
 			i(90583),	-- Don Guerrero's Glorious Choker
 			i(90590),	-- Dorian's Necklace of Burgeoning Dreams

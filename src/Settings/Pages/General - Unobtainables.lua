@@ -71,7 +71,7 @@ if app.IsClassic or app.GameBuildVersion < 20000 then
 		3,	-- Real Money
 		4,	-- PvP Elite / Gladiator
 	};
-	-- Only Forever has its own phase for the Black Market, the others count it as Real Money.
+	-- Only Forever and MoP Classic have a Black Market, the other versions don't export its phase.
 	if phases[9] then
 		conditions[#conditions + 1] = 9;	-- Black Market AH
 	end

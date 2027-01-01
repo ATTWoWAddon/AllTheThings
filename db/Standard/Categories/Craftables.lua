@@ -4986,7 +4986,7 @@ i(53064,{description="Schools can be found in inland waterways.",maps_disp={241}
 i(53068,{description="Can be caught in inland waterways.",maps_disp={207,249},providers={{"i",69823}}}),
 i(53063,{maps_disp={198}}),
 i(53069,{description="Can be caught on the seaside.",maps_disp={201,205,241,245}}),
-mnt(64731,{b=1,itemID=46109}),
+mnt(64731,{b=1,itemID=46109,maps_disp={114,115,116,117,119,127,198,207,241,245,249}}),
 i(53062,{description="Can be caught in inland waterways.",maps_disp={198,207,241,249}}),
 s(34674,68050,{collectible=false,description="Can be caught by fishing in lava using a special lure.",f=23,lvl=32,maps_disp={198,241},providers={{"i",68049}}}),
 i(53067,{description="Can be caught in inland waterways.",maps_disp={198,241}}),
@@ -8743,6 +8743,7 @@ cq(76375,{c={9},itemID=139311,lvl=11,spellID=219446}),
 cq(76376,{awp=70200,c={9},itemID=139315,lvl=11,spellID=219468}),
 i(139339,{c={10},f=111,lvl=11,spellID=219558})}),
 h(-679,{awp=110207,g={
+de(27219,{awp=120107,itemID=284644,spellID=1316664}),
 de(4030,{itemID=247916,spellID=1245902}),
 de(11910,{itemID=258224,spellID=1263006}),
 de(28433,{awp=120105,itemID=282132,spellID=1313058}),
@@ -16417,7 +16418,7 @@ x(12,{awp=120001,g={
 i(232875,{b=1,rwp=120100,spellID=1270579,u=2}),
 i(274476,{awp=120100,spellID=1294209}),
 h(-679,{
-o(618517,{maps={2393,2395,2405,2413,2437,2444,2536},type="AsGenericObjectContainer",g={
+o(618517,{maps={2393,2395,2405,2413,2437,2444,2512,2536},type="AsGenericObjectContainer",g={
 o(618517,{type="AsSubGenericObject"}),
 o(618520,{type="AsSubGenericObject"}),
 o(618519,{type="AsSubGenericObject"}),

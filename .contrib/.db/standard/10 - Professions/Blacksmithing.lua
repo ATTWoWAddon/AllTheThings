@@ -205,7 +205,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 			timeline = { REMOVED_4_0_3 },
 		}, {
 			q(5283, {	-- The Art of the Armorsmith [A]
-				description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_DESCRIPTION]],
+				description = [[~L.YOU_MUST_HAVE_ASKED_MYOLOR_SUNDERFURY_ABOUT_ARMORSMITHING_DESCRIPTION]],
 				altQuests = {
 					5301,	-- The Art of the Armorsmith [H]
 					5284,	-- The Way of the Weaponsmith [A]
@@ -214,6 +214,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				qg = 5164,	-- Grumnus Steelshaper
 				coord = { 50.2, 42.6, IRONFORGE },
 				races = ALLIANCE_ONLY,
+				learnedAt = 225,
 				groups = {
 					objective(1, {	-- 0/4 Ornate Mithril Helm
 						cost = {{ "i", 7937, 4 }},	-- 4x Ornate Mithril Helm
@@ -227,7 +228,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				},
 			}),
 			q(5301, {	-- The Art of the Armorsmith [H]
-				description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_DESCRIPTION]],
+				description = [[~L.YOU_MUST_HAVE_ASKED_KRATHOK_MOLTENFIST_ABOUT_ARMORSMITHING_DESCRIPTION]],
 				altQuests = {
 					5283,	-- The Art of the Armorsmith [A]
 					5284,	-- The Way of the Weaponsmith [A]
@@ -236,6 +237,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				qg = 11177,	-- Okothos Ironrager
 				coord = { 79.8, 23.8, ORGRIMMAR },
 				races = HORDE_ONLY,
+				learnedAt = 225,
 				groups = {
 					objective(1, {	-- 0/4 Ornate Mithril Helm
 						cost = {{ "i", 7937, 4 }},	-- 4x Ornate Mithril Helm
@@ -249,7 +251,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				},
 			}),
 			q(5284, {	-- The Way of the Weaponsmith [A]
-				description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_16DDE_DESCRIPTION]],
+				description = [[~L.YOU_MUST_HAVE_ASKED_MYOLOR_SUNDERFURY_ABOUT_WEAPONSMITHING_DESCRIPTION]],
 				altQuests = {
 					5283,	-- The Art of the Armorsmith [A]
 					5301,	-- The Art of the Armorsmith [H]
@@ -258,6 +260,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				qg = 11146,	-- Ironus Coldsteel
 				coord = { 49.8, 45.0, IRONFORGE },
 				races = ALLIANCE_ONLY,
+				learnedAt = 200,
 				groups = {
 					objective(1, {	-- 0/4 Moonsteel Broadsword
 						cost = {{ "i", 3853, 4 }},	-- 4x Moonsteel Broadsword
@@ -274,7 +277,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				},
 			}),
 			q(5302, {	-- The Way of the Weaponsmith [H]
-				description = [[~L.UPON_FINISHING_THIS_QUEST_YOU_WILL_BECOME_A_16DDE_DESCRIPTION]],
+				description = [[~L.YOU_MUST_HAVE_ASKED_KRATHOK_MOLTENFIST_ABOUT_WEAPONSMITHING_DESCRIPTION]],
 				altQuests = {
 					5283,	-- The Art of the Armorsmith [A]
 					5301,	-- The Art of the Armorsmith [H]
@@ -283,6 +286,7 @@ root(ROOTS.Professions, prof(BLACKSMITHING, bubbleDownSelf({ requireSkill = BLAC
 				qg = 11178,	-- Borgosh Corebender
 				coord = { 79.6, 23.6, ORGRIMMAR },
 				races = HORDE_ONLY,
+				learnedAt = 200,
 				groups = {
 					objective(1, {	-- 0/4 Moonsteel Broadsword
 						cost = {{ "i", 3853, 4 }},	-- 4x Moonsteel Broadsword

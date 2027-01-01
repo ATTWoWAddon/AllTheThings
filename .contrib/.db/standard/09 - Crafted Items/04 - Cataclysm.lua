@@ -1027,7 +1027,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 			},
 		}),
 		i(46109, {	-- Sea Turtle (MOUNT!)
-			-- #if BEFORE 5.0.3
 			maps_disp = {
 				BOREAN_TUNDRA,
 				CRYSTALSONG_FOREST,
@@ -1041,7 +1040,6 @@ root(ROOTS.Craftables, expansion(EXPANSION.CATA, applyclassicphase(CATA_PHASE_ON
 				TWILIGHT_HIGHLANDS,
 				ULDUM,
 			},
-			-- #endif
 		}),
 		i(53062, {	-- Sharptooth
 			description = CAN_BE_CAUGHT_IN_INLAND_WATERWAYS_DESCRIPTION,

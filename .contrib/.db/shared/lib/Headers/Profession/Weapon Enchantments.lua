@@ -1,6 +1,11 @@
 WEAPON_ENCHANTMENTS = createHeader({
 	readable = "Weapon Enchantments",
-	icon = 237018,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		135792,	-- Spell_Fire_EnchantWeapon
+		-- #else
+		237018,
+		-- #endif
 	text = {
 		en = "Weapon Enchantments",	-- ~select(1,C_TradeSkillUI.GetCategoryInfo(658)),
 		-- TODO: de = "",

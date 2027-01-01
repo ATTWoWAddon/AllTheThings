@@ -213,6 +213,8 @@ L.AUCTIONS_DECOR_DESC = "Toutes les décorations que vous n'avez pas encore coll
 L.AUCTIONS_EXPORT = "Exporter"
 L.AUCTIONS_EXPORT_DESC = "Ouvre une liste copiable des ID et des noms des objets de cette catégorie."
 L.AUCTIONS_FACTION_MODE_DESC = "Cliquez sur ce bouton pour activer/désactiver le mode Faction et tout afficher pour votre faction !"
+L.AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS = "Masquer les objets de marchand trop chers"
+L.AUCTIONS_HIDE_OVERPRICED_VENDOR_ITEMS_DESC = "Masque les enchères d'objets vendus contre de l'or par un marchand lorsqu'elles coûtent plus cher que chez lui. Tout acheter les ignore aussi.\n\nLe prix du marchand est estimé à partir du prix de vente de l'objet. Les objets en stock limité ou soumis à d'autres conditions, comme une réputation, restent affichés."
 L.AUCTIONS_ILLUSIONS_DESC = "Toutes les illusions que vous n'avez pas encore collectionnées sont affichées ici."
 L.AUCTIONS_ITEMS_FOR_ACHIEVEMENTS_DESC = "Tous les objets pouvant servir pour un haut fait."
 L.AUCTIONS_LEGACY = "Ancien"
@@ -776,6 +778,7 @@ L.LOOT_SPEC_DESC_2 = "Dans les donjons, raids et rencontres extérieures en buti
 L.LOOT_SPEC_UNKNOWN = "Spécialisation du butin inconnue"
 L.LOOT_TABLE_CHANCE = "Chance de la table de butin"
 L.LORE = "Histoire"
+L.LOWER = "Inférieur"
 L.MAIN_LIST = "Liste principale"
 L.MAIN_LIST_REQUIRES_REFRESH = "[Ouvrir la liste principale pour mettre à jour la progression]"
 L.MAIN_LIST_SCALE_TOOLTIP = "Utilisez cette option pour personnaliser l’échelle de la liste principale.\n\nDéfaut : 1"
@@ -922,6 +925,7 @@ L.POPOUT_TOTALS_CHECKBOX_TOOLTIP = "Activez cette option pour que les fenêtres 
 L.PRECISION_SLIDER = "Niveau de précision"
 L.PRECISION_SLIDER_TOOLTIP = "Utilisez cette option pour personnaliser le niveau de précision souhaité dans les calculs de pourcentage.\n\nDéfaut : 2"
 L.PREREQUISITE_QUESTS = "Des quêtes prérequises doivent être acceptées ou terminées avant de pouvoir obtenir ceci :"
+L.PREREQUISITE_QUESTS_ANY = "Encore nécessaires : %d au choix parmi celles-ci"
 L.PRESET_ACCOUNT = "|c" .. _.DefaultColors.Account .. "Le mode Compte|r active tout le suivi à l'échelle du compte et affiche la progression de tous vos personnages.|r"
 L.PRESET_COMP = "Le mode Complétionniste active les Sources et ne marque l'équipement comme collecté que lorsque vous avez appris l'apparence de cet objet précis."
 L.PRESET_CORE = "Le mode Essentiel active les objets de collection visibles dans le journal des collections du bataillon du jeu."
@@ -1382,6 +1386,7 @@ L.UPDATES_PAUSED = "Mises à jour en pause"
 L.UPGRADE = "Amélioration"
 L.UPON_COMPLETION = "Une fois terminé"
 L.UPON_COMPLETION_DESC = "Les quêtes ci-dessus doivent être terminées avant de pouvoir obtenir les choses listées ci-dessous."
+L.UPPER = "Supérieur"
 L.USEFUL_FOR = "Utile pour %s"
 L.USEFUL_FOR_CHECKBOX = "Utile pour"
 L.USEFUL_FOR_CHECKBOX_TOOLTIP = "Affiche les personnages qui n'ont pas appris la recette et dont le métier et le niveau de compétence enregistrés remplissent ses conditions. Les niveaux de métier sont mis en cache lorsque vous vous connectez avec chaque personnage et ouvrez sa fenêtre de métier."
@@ -1447,6 +1452,10 @@ localize(_.CategoryNames, {
 	[798] = "Calligraphie d’épaule",
 })
 localize(L.HEADER_NAMES, {
+	[-2] = (L.EAST),
+	[-3] = (L.NORTH),
+	[-4] = (L.SOUTH),
+	[-5] = (L.WEST),
 	[-6] = "Races alliées",
 	[-9] = "Armure ancestrale",
 	[-11] = "Nouveau personnage",
@@ -1533,6 +1542,9 @@ localize(L.HEADER_NAMES, {
 	[-348] = "Marchande d’équipement mythique",
 	[-349] = "Capitaines",
 	[-350] = "Les quatre cavaliers",
+	[-355] = (DUNGEON_FLOOR_DIREMAUL5.." (" .. L.EAST ..")"),
+	[-356] = (DUNGEON_FLOOR_DIREMAUL1.." (" .. L.NORTH ..")"),
+	[-357] = (DUNGEON_FLOOR_DIREMAUL2.." (" .. L.WEST ..")"),
 	[-361] = "Cimetière",
 	[-362] = "Librairie",
 	[-363] = "Armurerie",
@@ -1832,6 +1844,7 @@ localize(ObjectNames, {
 	[3646] = "Coffre du général Doublenattes",
 	[3685] = "Antre des silithides",
 	[3737] = "Fissure bouillonnante",
+	[3743] = "Plante des crevasses",
 	[3767] = "Marché de Drizzlik",
 	[3768] = "Fragile – Ne pas jeter",
 	[3972] = "AVIS DE RECHERCHE",
@@ -1851,9 +1864,11 @@ localize(ObjectNames, {
 	[10076] = "Coupe de divination",
 	[11713] = "Amanite phalloïde",
 	[11714] = "Pédoncule d'amanite",
+	[12654] = "Relique de Mathystra",
 	[12666] = "Tome du Crépuscule",
 	[13359] = "Figurine de chat",
 	[13360] = "Relique de Mathystra",
+	[13872] = "Relique de Mathystra",
 	[13891] = "Fleur de serpent",
 	[13949] = "Coffre de fer",
 	[16393] = "Flamme antique",
@@ -8693,6 +8708,7 @@ localize(ObjectNames, {
 	[376805] = "Fragment d’os de baleine",
 	[376811] = "Panier d’appeaux de gibier",
 	[376829] = "Tablette draconique abîmée",
+	[376884] = "Lance en os uktulut",
 	[376902] = "Terre sacrée dérangée",
 	[376919] = "Fragment de pierre de vœu",
 	[376928] = "Balise de lave",
@@ -8714,6 +8730,7 @@ localize(ObjectNames, {
 	[376982] = "Mensonge des Aspects",
 	[376983] = "Don des Incarnations",
 	[376984] = "La voie Primordiale",
+	[376990] = "Lanterne de Karkut",
 	[377009] = "Pile de coquilles imprégnées de vent",
 	[377012] = "Charbon cendréclat",
 	[377014] = "Pile de coquilles imprégnées d’eau",
@@ -8801,6 +8818,7 @@ localize(ObjectNames, {
 	[378047] = "Coffret d’émeraude",
 	[378052] = "Cocon en soie d’araignée",
 	[378054] = "Bière des baïnes",
+	[378056] = "Promenalgue luisante",
 	[378088] = "Fleur cristalline",
 	[378175] = "Étrange cristal de glace",
 	[378176] = "Drakmousse",
@@ -8808,6 +8826,7 @@ localize(ObjectNames, {
 	[378281] = "Écaille d’argent",
 	[378286] = "Console du bastion de Tyr",
 	[378348] = "Fleur de soleil",
+	[378351] = "Promenalgue luisante",
 	[378420] = "Console de forge",
 	[378434] = "Nid étrange",
 	[378449] = "Écaille d’argent",
@@ -9091,6 +9110,8 @@ localize(ObjectNames, {
 	[381739] = "Carte du val Brumeux",
 	[381740] = "Carte du val Brumeux",
 	[381741] = "Carte du val Brumeux",
+	[381907] = "Encens rohart",
+	[381908] = "Offrande de poisson",
 	[381911] = "Fragment lointain",
 	[381917] = "Trousse de premiers soins",
 	[381957] = "Pavot à bulle luxuriant",
@@ -11765,7 +11786,6 @@ localize(ObjectNames, {
 	[656489] = "Cache d’Azta’rec",
 	[658087] = "Malle lourde extrêmement abondante",
 	[658088] = "Malle lourde extrêmement abondante",
-	[672536] = "Bois thalassien",
 	[673144] = "Malle lourde abondante",
 	[705929] = "Trésor fourvoyé",
 	[705959] = "Trésor fourvoyé",

@@ -20,7 +20,7 @@ ach(19029,{awp=100107,providers={{"i",208850},{"n",210058}},rwp=100107,u=2}),
 ach(19031,{awp=110105,providers={{"i",208446}},u=3})}}),
 flt(101,{awp=30202,u=3,g={
 p(1363,{awp=50402,b=1,itemID=106240,npcID=74402,spellID=149787,u=3}),
-i(248091,{awp=100200,b=1,f=101,spellID=308067,u=3}),
+p(2779,{awp=100200,b=1,itemID=248091,npcID=157969,spellID=308067,u=3}),
 p(1603,{awp=60002,b=1,itemID=118516,npcID=88807,spellID=177232,u=3}),
 p(3153,{awp=90105,b=1,itemID=248092,npcID=179589,spellID=354743,u=3}),
 p(1248,{awp=50300,b=1,itemID=98550,npcID=71488,spellID=142880,u=3}),
@@ -424,7 +424,13 @@ s(106577,172374,{f=2,loc=42}),
 s(106583,172380,{f=2,loc=46})}}),
 en(209336,{awp=110207,questID=78048,spellID=422666,tmogSetID=3128,u=3,g={
 q(77813,{coords=21120454005520,DisablePartySync=1,isBreadcrumb=1,lvl=10,nextQuests={77815},qg=197478,u=3}),
-q(77815,{coords=20220752005500,lvl=10,qg=193359,sourceQuest=77813,u=3,g={
+q(77815,{coords=20220752005500,lvl=10,maps={2023,2024,2025,2133,2151},qg=193359,sourceQuest=77813,u=3,g={
+qo(1,{coords=20220633007090,providers={{"n",190123}},u=3}),
+qo(2,{coords=20230863003580,providers={{"n",191121}},u=3}),
+qo(3,{coords=20240713002470,providers={{"n",192115}},u=3}),
+qo(4,{coords=20250572006690,providers={{"n",193651}},u=3}),
+qo(5,{coords=21510763006570,providers={{"n",200183}},u=3}),
+qo(6,{coords=21330386006060,providers={{"n",202524}},u=3}),
 en(209417,{questID=78049,spellID=422722,tmogSetID=3129,u=3,g={
 s(190677,209321,{f=2,loc=47}),
 s(190683,209331,{f=3}),

@@ -965,8 +965,6 @@ mnt(23338,{b=1,itemID=18902,lvl=40,q=4,r=2}),
 mnt(16056,{b=1,itemID=12302,lvl=40,q=4,r=2,rwp=10400,u=2}),
 mnt(16055,{b=1,itemID=12303,lvl=40,q=4,r=2,rwp=10400,u=2})}})),
 n(50307,{awp=40003,coords=14570371004740,r=2,g={
-i(245620,{cost=4500000,minReputation={1134,0}}),
-i(245518,{cost=1500000,minReputation={1134,0}}),
 s(209331,64882,{b=1,f=9,minReputation={1134,3000},q=1,r=2}),
 i(67532,{b=1,f=113,minReputation={1134,21000},q=2}),
 s(209341,64893,{b=1,f=3,lvl=35,minReputation={1134,42000},q=3,r=2}),

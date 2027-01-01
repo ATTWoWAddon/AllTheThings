@@ -78,7 +78,12 @@ local THIS_RECIPE_IS_NOT_SOULBOUND_AND_CAN_BE_8DEBE_DESCRIPTION = createLocaliza
 
 maproot(KALIMDOR, THUNDER_BLUFF, {
 	lore = "Thunder Bluff is the Tauren capital city located in the northern part of the region of Mulgore. The whole of the city is built on bluffs several hundred feet above the surrounding landscape, and is accessible by elevators on the southwestern and northeastern sides.",
-	icon = 255144,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		135765,	-- Spell_Arcane_TeleportThunderBluff
+		-- #else
+		255144,
+		-- #endif
 	isRaid = true,
 	groups = {
 		-- #if AFTER 4.2.0
@@ -142,7 +147,12 @@ maproot(KALIMDOR, THUNDER_BLUFF, {
 				-- #if AFTER CATA
 				provider = { "i", 45584 },	-- Thunder Bluff Tabard
 				-- #else
-				icon = 236454,
+				icon =
+					-- #if CLASSIC_ANNIVERSARY
+					134174,	-- INV_Misc_Head_Tauren_01
+					-- #else
+					236454,
+					-- #endif
 				-- #endif
 				OnTooltip = [[_.OnTooltipDB.RuneclothTurnIns]],
 				races = HORDE_ONLY,

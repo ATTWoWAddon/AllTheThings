@@ -5,7 +5,12 @@
 maproot(EASTERN_KINGDOMS, applyclassicphase(TBC_PHASE_ONE, {
 	m(SILVERMOON_CITY, {
 		lore = "Silvermoon City is the capital city of the blood elves. It is located in Eversong Woods, next to the tainted Dead Scar.",
-		icon = 255136,
+		icon =
+			-- #if CLASSIC_ANNIVERSARY
+			135761,	-- Spell_Arcane_TeleportSilvermoon
+			-- #else
+			255136,
+			-- #endif
 		isRaid = true,
 		timeline = { ADDED_2_0_3 },
 		groups = {

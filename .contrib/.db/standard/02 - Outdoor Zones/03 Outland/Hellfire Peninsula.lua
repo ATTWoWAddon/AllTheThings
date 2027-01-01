@@ -208,7 +208,12 @@ local VENDOR_GEMS = {
 maproot(OUTLAND, applyclassicphase(TBC_PHASE_ONE, {
 	m(HELLFIRE_PENINSULA, {
 		lore = "Hellfire Peninsula is intended to be the first questing zone players hit after passing through The Dark Portal. It is a scorched zone, the site of many former battles and the massacre of the Draenei. Players are introduced early on to the threat of the Burning Legion at The Legion Front, further learning about Magtheridon's creation of the corrupted Fel Orcs and the sacrifices made in past battles on Draenor. Players also begin to learn about Draenic and Orcish culture in quest hubs in the western peninsula.",
-		icon = 236778,
+		icon =
+			-- #if CLASSIC_ANNIVERSARY
+			136219,	-- Spell_Shadow_SummonInfernal
+			-- #else
+			236778,
+			-- #endif
 		timeline = { ADDED_2_0_3 },
 		groups = {
 			n(ACHIEVEMENTS, {

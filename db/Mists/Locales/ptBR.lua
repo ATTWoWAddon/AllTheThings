@@ -4421,6 +4421,7 @@ for i,objectID in ipairs(HORDE_BONFIRES) do ObjectNames[objectID] = "Fogueira da
 for key,value in pairs({
 	[3] = "Saldo Battle.net",
 	[7] = "Posto Comercial",
+	[9] = "Casa de Leilões do Mercado Negro [BMAH]",
 })
 do phases[key].name = value; end
 for key,value in pairs({

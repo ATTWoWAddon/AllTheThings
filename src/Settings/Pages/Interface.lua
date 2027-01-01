@@ -93,7 +93,7 @@ settings.CreateOptionSections(child, {
 	if Get("MiniList:MergeRemoteZones") then
 		preview:AddLine(remoteQuest, GetProgressColorText(0, 1), { indent = base + 1, portrait = questPortrait, icon = "Interface\\GossipFrame\\AvailableQuestIcon" });
 	else
-		preview:AddLine(HeaderText("REMOTE_ZONES", "Remote Zones"), GetProgressColorText(0, 1), { indent = base + 1, icon = "Interface\\Icons\\INV_Misc_Map02" });
+		preview:AddLine(HeaderText("REMOTE_ZONES", "Remote Zones"), GetProgressColorText(0, 1), { indent = base + 1, icon = app.IsTBC and "Interface\\Icons\\INV_Misc_Map_01" or "Interface\\Icons\\INV_Misc_Map02" });
 		preview:AddLine(remoteQuest, GetProgressColorText(0, 1), { indent = base + 2, portrait = questPortrait, icon = "Interface\\GossipFrame\\AvailableQuestIcon" });
 	end
 	local dungeonQuest = rawget(L, "PREVIEW_DUNGEON_QUEST") or "Dungeon Quest";

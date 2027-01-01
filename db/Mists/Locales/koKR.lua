@@ -4415,6 +4415,7 @@ for i,objectID in ipairs(HORDE_BONFIRES) do ObjectNames[objectID] = "호드 화�
 for key,value in pairs({
 	[3] = "배틀코인",
 	[7] = "교역소",
+	[9] = "암시장 경매장 [BMAH]",
 })
 do phases[key].name = value; end
 for key,value in pairs({

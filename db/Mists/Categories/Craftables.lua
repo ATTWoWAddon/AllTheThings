@@ -4773,7 +4773,7 @@ i(53064,{description="Schools can be found in inland waterways.",maps_disp={241}
 i(53068,{description="Can be caught in inland waterways.",maps_disp={207,249},providers={{"i",69823}},q=1}),
 i(53063,{maps_disp={198},q=1}),
 i(53069,{description="Can be caught on the seaside.",maps_disp={201,205,241,245},q=1}),
-mnt(64731,{b=1,itemID=46109,q=3}),
+mnt(64731,{b=1,itemID=46109,maps_disp={114,115,116,117,119,127,198,207,241,245,249},q=3}),
 i(53062,{description="Can be caught in inland waterways.",maps_disp={198,207,241,249},q=1}),
 i(53067,{description="Can be caught in inland waterways.",maps_disp={198,241},q=1}),
 o(202781,{description="Please let us in the ATT-discord know if this school appears in any iterations of the game.",maps={241},rwp=40300,u=2}),

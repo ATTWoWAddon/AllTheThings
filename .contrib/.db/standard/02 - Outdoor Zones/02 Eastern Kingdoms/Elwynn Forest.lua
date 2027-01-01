@@ -96,7 +96,12 @@ local THE_PAMPHLET_THAT_STARTS_THIS_QUEST_IS_SENT_C627F_DESCRIPTION = createLoca
 
 maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 	lore = "Elwynn Forest is the starting zone for Human characters. It is a lush valley with farmers and loggers, with Stormwind City at its center. The mines are infested by kobolds and the farmlands have been taken over by the Defias.",
-	icon = 236761,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		132261,	-- Ability_Mount_RidingHorse
+		-- #else
+		236761,
+		-- #endif
 	-- #if AFTER CATA
 	maps = {
 		38,	-- Fargodeep Mine Lv1
@@ -107,7 +112,12 @@ maproot(EASTERN_KINGDOMS, ELWYNN_FOREST, {
 	groups = {
 		m(NORTHSHIRE_VALLEY, {
 			lore = "Northshire was the pride of Stormwind's vineyards until recently when Defias bandits drove off the farmers and occupied the farm and fields. This is where the human starting area is located, though the serene valley is visited by adventurers from all over the world.",
-			icon = 236447,
+			icon =
+				-- #if CLASSIC_ANNIVERSARY
+				134167,	-- INV_Misc_Head_Human_02
+				-- #else
+				236447,
+				-- #endif
 			-- #if BEFORE MOP
 			zoneTextAreaIDs = {
 				9,	-- Northshire Valley

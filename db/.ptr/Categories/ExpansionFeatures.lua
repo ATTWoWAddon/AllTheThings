@@ -6147,9 +6147,9 @@ s(66863,119207,{b=1,cost=50000000,f=21})}}),
 n(87302,{r=1,g={
 s(66863,119207,{b=1,cost=50000000,f=21})}}),
 n(88220,{r=2,g={
-de(751,{itemID=239162,spellID=1227826})}}),
+de(751,{awp=110207,itemID=239162,spellID=1227826})}}),
 n(87312,{cr=87300,r=1,g={
-de(751,{itemID=239162,spellID=1227826})}})})}),
+de(751,{awp=110207,itemID=239162,spellID=1227826})}})})}),
 gb(138,{
 h(-12,{
 ach(9078,{providers={{"s",168507}},r=2,g={
@@ -28658,36 +28658,36 @@ i(198858,{minReputation={2507,7}}),
 crit(54646,{achID=16292,id=3,minReputation={2507,7}})}}),
 q(79989,{awp=100206,coords=20240486003030,lvl=10,minReputation={2507,7},qg=189764,qi=198858,sourceQuest=70154,g={
 qo(3,{coords={20240480003000,20240482003020},minReputation={2507,7},providers={{"n",195427},{"n",195429},{"n",218357}}})}}),
-q(70702,{description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lvl=10,maps={2022,2023,2024,2025,2112},minReputation={2507,8},nextQuests={71138,71146,71157,71161,71162,71165,71178},qg=196643,sourceQuest=70156,g={
+q(70702,{coords=21120456005520,description="In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lvl=10,maps={2022},minReputation={2507,8},nextQuests={71138,71146,71157,71161,71162,71165,71178},qg=196643,sourceQuest=70156,g={
 i(200587,{b=1,minReputation={2507,7}})}}),
-q(71138,{coords=20220472009030,description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
+q(71138,{coords=20220472009030,description="In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
 qo(1,{minReputation={2507,7},providers={{"i",200527}}}),
 crit(54641,{achID=16292,id=7,minReputation={2507,7}})}}),
-q(71157,{coords=20220472009030,description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
+q(71157,{coords=20220472009030,description="In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
 qo(1,{minReputation={2507,7},providers={{"i",200556}}}),
 crit(54645,{achID=16292,id=8,minReputation={2507,7}})}}),
-q(71161,{coords=20220472009030,description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
+q(71161,{coords=20220472009030,description="In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
 qo(1,{minReputation={2507,7},providers={{"i",200557}}}),
 crit(54639,{achID=16292,id=6,minReputation={2507,7}})}}),
-q(71162,{coords=20220472009030,description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
+q(71162,{coords=20220472009030,description="In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
 qo(1,{minReputation={2507,7},providers={{"i",200558}}}),
 crit(54642,{achID=16292,id=1,minReputation={2507,7}})}}),
-q(71165,{coords=20220472009030,description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
+q(71165,{coords=20220472009030,description="In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
 qo(1,{minReputation={2507,7},providers={{"i",200560}}}),
 crit(54643,{achID=16292,id=5,minReputation={2507,7}})}}),
-q(71178,{coords=20220472009030,description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
+q(71178,{coords=20220472009030,description="In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,lvl=10,minReputation={2507,8},qg=189066,sourceQuests={70702,71146,71148,71149,71150,71151},sqreq=1,g={
 qo(1,{minReputation={2507,7},providers={{"i",199556}}}),
 crit(54640,{achID=16292,id=4,minReputation={2507,7}})}}),
-q(71146,{description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lc={1,"questID",75444},lvl=10,maps={2022,2023,2024,2025,2112},minReputation={2507,10},nextQuests={71138,71157,71161,71162,71165,71178,75444},qg=196643,sourceQuest=70702,g={
+q(71146,{coords=21120456005520,description="In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lc={1,"questID",75444},lvl=10,maps={2022},minReputation={2507,10},nextQuests={71138,71157,71161,71162,71165,71178,75444},qg=196643,sourceQuest=70702,g={
 i(200590,{b=1,minReputation={2507,7}})}}),
-q(75444,{awp=100007,DisablePartySync=1,isBreadcrumb=1,lvl=10,maps={2022,2023,2024,2025,2112},minReputation={2507,11},nextQuests={71148,75154},qg=196643,sourceQuest=71146}),
-q(71148,{description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lvl=10,maps={2022,2023,2024,2025,2112},minReputation={2507,15},nextQuests={71138,71149,71157,71161,71162,71165,71178},qg=196643,sourceQuest=75444,g={
+q(75444,{awp=100007,coords=21120456005520,DisablePartySync=1,isBreadcrumb=1,lvl=10,maps={2022},minReputation={2507,11},nextQuests={71148,75154},qg=196643,sourceQuest=71146}),
+q(71148,{coords=21120456005520,description="In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lvl=10,maps={2022},minReputation={2507,15},nextQuests={71138,71149,71157,71161,71162,71165,71178},qg=196643,sourceQuest=75444,g={
 i(200593,{b=1,minReputation={2507,7}})}}),
-q(71149,{description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lvl=10,maps={2022,2023,2024,2025,2112},minReputation={2507,17},nextQuests={71138,71150,71157,71161,71162,71165,71178},qg=196643,sourceQuest=71148,g={
+q(71149,{coords=21120456005520,description="In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lvl=10,maps={2022},minReputation={2507,17},nextQuests={71138,71150,71157,71161,71162,71165,71178},qg=196643,sourceQuest=71148,g={
 i(200594,{b=1,minReputation={2507,7}})}}),
-q(71150,{description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lvl=10,maps={2022,2023,2024,2025,2112},minReputation={2507,20},nextQuests={71138,71151,71157,71161,71162,71165,71178},qg=196643,sourceQuest=71149,g={
+q(71150,{coords=21120456005520,description="In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lvl=10,maps={2022},minReputation={2507,20},nextQuests={71138,71151,71157,71161,71162,71165,71178},qg=196643,sourceQuest=71149,g={
 i(200595,{b=1,minReputation={2507,7}})}}),
-q(71151,{description="Spawns Anywhere on Dragon Isles. \n\nIn order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lvl=10,maps={2022,2023,2024,2025,2112},minReputation={2507,23},nextQuests={71138,71157,71161,71162,71165,71178},qg=196643,sourceQuest=71150,g={
+q(71151,{coords=21120456005520,description="In order to complete all of the Doc Nanners |cffffff00Continued Waygate Exploration|r breadcrumbs, you MUST complete the Waygate Unlocks on one character. If you use Alts, the breadcrumbs will repeat, locking you out of the last few in the sequence, depending on the number of Waygates opened by an Alt.",DisablePartySync=1,isBreadcrumb=1,lvl=10,maps={2022},minReputation={2507,23},nextQuests={71138,71157,71161,71162,71165,71178},qg=196643,sourceQuest=71150,g={
 i(200596,{b=1,minReputation={2507,7}})}}),
 q(75154,{awp=100007,coords=20220472009030,DisablePartySync=1,lvl=10,minReputation={2507,7},qg=189066,sourceQuest=75444,g={
 qo(1,{minReputation={2507,7},providers={{"i",204438}}})}})}})}}),
@@ -28703,7 +28703,7 @@ ach(16568,{minReputation={2507,8},providers={{"s",392591}},g={
 crit(64553,{achID=19479,awp=100206,id=2})}}),
 ach(16560,{minReputation={2507,8}})}}),
 h(-45,{minReputation={2507,8},g={
-q(69869,{description="Spawns Anywhere on Dragon Isles.",lvl=10,maps={2022,2023,2024,2025,2112},minReputation={2507,8},qg=196643}),
+q(69869,{coords=21120456005520,lvl=10,maps={2022},minReputation={2507,8},qg=196643}),
 q(72525,{coords=20220485008270,lvl=10,minReputation={2507,8},qg=187707,sourceQuest=69869}),
 q(69870,{coords=20220485008270,lvl=10,minReputation={2507,8},qg=187707,sourceQuest=72525}),
 q(65486,{coords=20220499006840,lvl=10,minReputation={2507,8},qg=185651,sourceQuest=69870,g={
@@ -28751,7 +28751,7 @@ crit(64554,{achID=19479,awp=100206,id=3})}}),
 ach(16591,{minReputation={2507,6}}),
 ach(16623,{minReputation={2507,6}})}}),
 h(-45,{minReputation={2507,6},g={
-q(69855,{description="Spawns Anywhere on Dragon Isles.",lvl=10,maps={2022,2023,2024,2025,2112},minReputation={2507,6},qg=196643}),
+q(69855,{coords=21120456005520,lvl=10,maps={2022},minReputation={2507,6},qg=196643}),
 q(72524,{coords=20220473008340,lvl=10,minReputation={2507,6},qg=187700,sourceQuest=69855}),
 q(66351,{coords=20220473008340,lvl=10,minReputation={2507,6},qg=187700,sourceQuest=72524}),
 q(65421,{coords=20220624005050,lvl=10,minReputation={2507,6},qg=181039,sourceQuest=66351,g={
@@ -28923,7 +28923,7 @@ p(3381,{b=1,itemID=198725,minReputation={2507,11},npcID=194893,spellID=384874})}
 q(72037,{coords=20220471008260,lvl=60,minReputation={2507,11},qg=189226,rwp=110000,u=2,g={
 i(198863,{b=1,minReputation={2507,11},u=2})}}),
 q(70817,{coords=20220473008340,lvl=10,minReputation={2507,12},qg=187700}),
-q(69093,{description="Spawns Anywhere on Dragon Isles.",lvl=36,maps={2022},minReputation={2507,13},qg=196643}),
+q(69093,{coords=21120456005520,lvl=36,maps={2022},minReputation={2507,13},qg=196643}),
 q(66012,{coords=20220479008240,lvl=36,minReputation={2507,13},qg=186869,sourceQuest=69093}),
 q(66013,{coords=20250545005570,lvl=36,minReputation={2507,13},qg=186870,sourceQuest=66012,g={
 qo(1,{coords=20250544005570,minReputation={2507,13},providers={{"o",376932}}}),
@@ -29071,7 +29071,7 @@ q(72309,{coords=20220469008290,lvl=10,minReputation={2507,23},qg=189065,requireS
 i(201715,{b=1,minReputation={2507,23},requireSkill=197,spellID=394230})}}),
 q(72043,{coords=20220471008260,lvl=60,minReputation={2507,23},qg=189226,rwp=110000,u=2,g={
 i(198865,{b=1,minReputation={2507,23},u=2})}}),
-q(69097,{description="Spawns Anywhere on Dragon Isles.",isBreadcrumb=1,lvl=36,maps={2022,2023,2024,2025,2112},minReputation={2507,24},nextQuests={67722},qg=196643}),
+q(69097,{coords=21120456005520,isBreadcrumb=1,lvl=36,maps={2022},minReputation={2507,24},nextQuests={67722},qg=196643}),
 q(67722,{coords=20220471008260,lvl=36,minReputation={2507,24},qg=189226,sourceQuest=69097}),
 q(66636,{coords=20250542005540,lvl=36,minReputation={2507,24},qg=191838,sourceQuest=67722,g={
 qo(1,{minReputation={2507,24},providers={{"i",195042}}})}}),
@@ -29525,10 +29525,10 @@ toy(200551,{b=1,minReputation={2503,3}}),
 toy(198402,{b=1,minReputation={2503,3}}),
 toy(200550,{b=1,minReputation={2503,3}}),
 i(189765,{b=1,minReputation={2503,3}})}}),
-q(71229,{description="Spawns Anywhere on Dragon Isles.",lvl=20,maps={2022,2023,2024,2025,2112},minReputation={2503,4},qg=197627}),
+q(71229,{coords=21120454005500,lvl=20,maps={2023},minReputation={2503,4},qg=197627}),
 q(72763,{coords=20230604003770,DisablePartySync=1,lc={1,"questID",71229},lvl=60,minReputation={2503,4},qg=196707,rwp=110000,u=2,g={
 i(189765,{b=1,minReputation={2503,4},u=2})}}),
-q(71231,{description="Spawns Anywhere on Dragon Isles.",lvl=20,maps={2022,2023,2024,2025,2112},minReputation={2503,5},qg=197627}),
+q(71231,{coords=21120454005500,lvl=20,maps={2022,2023,2024,2025},minReputation={2503,5},qg=197627}),
 q(70501,{coords=20230640004100,lvl=10,minReputation={2503,5},qg=195454,sourceQuests={71231,72366},sqreq=1,g={
 qo(1,{minReputation={2503,5},providers={{"n",195456},{"n",195457},{"n",195458},{"n",195459},{"n",195460},{"n",195461},{"n",195462},{"n",195506}}}),
 qo(2,{coords=20230670003420,minReputation={2503,5},providers={{"n",195514}}})}}),
@@ -29851,8 +29851,8 @@ crit(64568,{achID=19482,awp=100206,id=5})}}),
 ach(16546,{minReputation={2511,4},providers={{"s",380168}},g={
 crit(55689,{achID=16546,minReputation={2511,4},providers={{"i",194701}}})}})}}),
 h(-45,{minReputation={2511,4},g={
-q(70941,{coords=21120458005520,description="Spawns Anywhere on Dragon Isles.",lvl=10,maps={2022,2023,2024,2025},minReputation={2511,4},qg=197631}),
-q(71230,{coords=21120458005520,description="Spawns Anywhere on Dragon Isles.",lvl=30,maps={2022,2023,2024,2025},minReputation={2511,5},qg=197631}),
+q(70941,{coords=21120458005520,lvl=10,maps={2024},minReputation={2511,4},qg=197631}),
+q(71230,{coords=21120458005520,lvl=30,maps={2024},minReputation={2511,5},qg=197631}),
 q(70871,{coords=20240128004920,lvl=10,minReputation={2511,5},qg=195935,g={
 i(199925,{b=1,minReputation={2511,4},spellID=389026}),
 i(199924,{b=1,minReputation={2511,4},spellID=389027})}}),
@@ -30011,7 +30011,7 @@ q(71040,{coords=20240124004930,lvl=10,maxReputation={2511,30},minReputation={251
 qo(1,{cost={{"i",200449,1}},minReputation={2511,2}})}}),
 q(71041,{coords=20240124004930,lvl=10,maxReputation={2511,30},minReputation={2511,2},qg=186448,repeatable=1,sourceQuest=70936,g={
 qo(1,{cost={{"i",200449,5}},minReputation={2511,2}})}}),
-q(70938,{description="Spawns Anywhere on Dragon Isles.",lvl=10,maps={2022,2023,2024,2025,2112},minReputation={2511,3},qg=197631}),
+q(70938,{coords=21120458005520,lvl=10,maps={2024},minReputation={2511,3},qg=197631}),
 q(72385,{coords=20240131004930,lvl=60,minReputation={2511,3},qg=193006,rwp=110000,u=2,g={
 i(198866,{b=1,minReputation={2511,3},u=2})}}),
 q(70939,{coords=20240135004870,lvl=10,minReputation={2511,4},qg=186547,g={
@@ -30052,7 +30052,7 @@ q(72390,{coords=20240131004930,lvl=60,minReputation={2511,9},qg=193006,rwp=11000
 i(198866,{b=1,minReputation={2511,9},u=2})}}),
 q(72391,{coords=20240131004930,lvl=60,minReputation={2511,10},qg=193006,rwp=110000,u=2,g={
 i(198866,{b=1,minReputation={2511,10},u=2})}}),
-q(68863,{description="Spawns Anywhere on Dragon Isles.",isBreadcrumb=1,lvl=36,maps={2022,2023,2024,2025,2112},minReputation={2511,11},nextQuests={68640},qg=197631}),
+q(68863,{coords=21120458005520,isBreadcrumb=1,lvl=36,maps={2024},minReputation={2511,11},nextQuests={68640},qg=197631}),
 q(68640,{coords=20240131004930,lvl=36,minReputation={2511,11},qg=193006,sourceQuest=68863}),
 q(66409,{coords=20220551003830,lvl=36,minReputation={2511,11},qg=188301,sourceQuest=68640,g={
 qo(1,{coords=20220654003180,cr=197260,minReputation={2511,11},providers={{"i",191855}}})}}),
@@ -30096,7 +30096,9 @@ qo(9,{coords=20220543004200,minReputation={2511,11},providers={{"n",188817}}}),
 qo(10,{coords=20220533004140,minReputation={2511,11},providers={{"n",196815}}}),
 qo(11,{coords=20220543004200,minReputation={2511,11},providers={{"n",188817}}}),
 qo(12,{coords=20220538004120,minReputation={2511,11},providers={{"n",187323},{"n",190228}}})}}),
-q(66443,{coords=20220539004130,description="Automatically given after the previous quest.",lvl=36,minReputation={2511,11},sourceQuest=66415}),
+q(66443,{coords=20220539004130,description="Automatically given after the previous quest.",lvl=36,minReputation={2511,11},sourceQuest=66415,g={
+qo(1,{coords=20220538003800,minReputation={2511,11},providers={{"n",188301}}}),
+qo(2,{coords=20220538003800,minReputation={2511,11},providers={{"n",188301}}})}}),
 q(66444,{coords=20220539003810,lvl=36,minReputation={2511,11},qg=187323,sourceQuest=66443,g={
 qo(1,{coords=20220486004600,minReputation={2511,11},providers={{"n",188687}}}),
 r(390631,{minReputation={2511,11}}),
@@ -30399,7 +30401,7 @@ i(198868,{b=1,minReputation={2510,3},u=2})}}),
 q(70882,{coords=21120581003520,lvl=10,minReputation={2510,4},qg=193015,g={
 i(198868,{b=1,minReputation={2510,4},rwp=110000,u=2}),
 i(215359,{awp=110000,b=1,minReputation={2510,4}})}}),
-q(71210,{description="Spawns Anywhere on Dragon Isles.",lvl=60,maps={2022,2023,2024,2025,2112},minReputation={2510,5},qg=197478}),
+q(71210,{coords=21120454005520,lvl=60,maps={2022},minReputation={2510,5},qg=197478}),
 q(72671,{coords=21120581003520,lvl=60,minReputation={2510,5},qg=193015,rwp=110000,u=2,g={
 i(198868,{b=1,minReputation={2510,5},u=2})}}),
 q(70883,{coords=21120581003520,lc={5,"sourceID",182169,"sourceID",182171,"sourceID",182172,"sourceID",182173,"sourceID",182174},lvl=10,minReputation={2510,6},qg=193015,g={
@@ -30410,7 +30412,7 @@ s(182172,199652,{f=28,minReputation={2510,6}}),
 s(182174,199654,{f=28,minReputation={2510,6}})}}),
 q(72672,{coords=21120581003520,lvl=60,minReputation={2510,6},qg=193015,rwp=110000,u=2,g={
 i(198868,{b=1,minReputation={2510,6},u=2})}}),
-q(71227,{description="Spawns Anywhere on Dragon Isles.",lvl=10,maps={2022,2023,2024,2025,2112},minReputation={2510,7},qg=197478}),
+q(71227,{coords=21120454005520,lvl=10,maps={2022,2023,2024,2025},minReputation={2510,7},qg=197478}),
 q(72673,{coords=21120581003520,lvl=60,minReputation={2510,7},qg=193015,rwp=110000,u=2,g={
 i(198868,{b=1,minReputation={2510,7},u=2})}}),
 q(70885,{coords=21120581003520,lvl=10,minReputation={2510,8},qg=193015,g={
@@ -30437,7 +30439,7 @@ q(72685,{coords=21120581003520,lvl=60,minReputation={2510,10},qg=193015,rwp=1100
 i(198868,{b=1,minReputation={2510,10},u=2})}}),
 q(72687,{coords=21120581003520,DisablePartySync=1,lc={1,"questID",72688},lvl=60,minReputation={2510,11},qg=193015,rwp=110000,u=2,g={
 i(198868,{b=1,minReputation={2510,11},u=2})}}),
-q(68794,{description="Spawns Anywhere on Dragon Isles.",lvl=36,maps={2022,2023,2024,2025,2112},minReputation={2510,12},qg=197478}),
+q(68794,{coords=21120454005520,lvl=36,minReputation={2510,12},qg=197478}),
 ah(67074,{icon=134319,type="q",g={
 q(67074,{coords=21120585003570,lvl=36,minReputation={2510,12},qg=187678,sourceQuest=68794,g={
 qo(3,{coords=21120592003730,minReputation={2510,12},providers={{"o",378281}}}),
@@ -30580,7 +30582,7 @@ p(3379,{b=1,itemID=199758,minReputation={2510,18},npcID=196305,spellID=388086}),
 p(3378,{b=1,itemID=199757,minReputation={2510,18},npcID=196304,spellID=388085})}}),
 q(72692,{coords=21120581003520,lvl=60,minReputation={2510,18},qg=193015,rwp=110000,u=2,g={
 i(198869,{b=1,minReputation={2510,18},u=2})}}),
-q(66620,{description="Spawns Anywhere on Dragon Isles.",lvl=70,maps={2022,2023,2024,2025,2112},minReputation={2510,19},qg=197478}),
+q(66620,{coords=21120454005520,lvl=70,maps={2023},minReputation={2510,19},qg=197478}),
 q(66178,{coords=20230297006000,lvl=36,minReputation={2510,19},qg=186955,sourceQuest=66620}),
 q(66179,{coords=20230332005170,lvl=36,minReputation={2510,19},qg=187525,sourceQuest=66178,g={
 qo(1,{crs={187545,187546,190198,194588},minReputation={2510,19},providers={{"i",192547}}}),

@@ -42,7 +42,12 @@ battleground(ARATHI_BASIN, {
 	-- #else
 	lore = "Arathi Basin is a 15v15 battleground located in Arathi Highlands. Players fight over five bases (Stables, Mines, Blacksmith, Lumber Mill, and Farm) which reward teams with resources. The more bases a team controls, the faster they accumulate resources. A team with all five bases captured will gain 30 resources per second.\n\nThe game is won when one team reaches 2000 resources. The most common way of winning is to hold three bases and defend, with the Blacksmith being a key base.",
 	-- #endif
-	icon = 236385,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		133282,	-- INV_Jewelry_Amulet_07
+		-- #else
+		236385,
+		-- #endif
 	maps = {
 		837,	-- Arathi Basin
 		844,	-- Arathi Basin
@@ -168,7 +173,12 @@ battleground(ARATHI_BASIN, {
 		}),
 		n(FACTIONS, {
 			faction(FACTION_THE_DEFILERS, {	-- The Defilers
-				icon = 237568,
+				icon =
+					-- #if CLASSIC_ANNIVERSARY
+					132485,	-- INV_BannerPVP_01
+					-- #else
+					237568,
+					-- #endif
 				OnTooltip = [[_.OnTooltipDB.ForArathiBasin]],
 				races = HORDE_ONLY,
 			}),

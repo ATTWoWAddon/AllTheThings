@@ -4,7 +4,12 @@
 
 CAPTAINS = createHeader({
 	readable = "Captains",
-	icon = 236623,
+	icon =
+		-- #if CLASSIC_ANNIVERSARY
+		132333,	-- Ability_Warrior_BattleShout
+		-- #else
+		236623,
+		-- #endif
 	text = {
 		en = "Captains",
 		-- TODO: de = "",

@@ -1474,20 +1474,29 @@ q(29482,{coords={840556008580,850556004580,870666005500,880468003360,89054000386
 r(28672,{collectible=false,requireSkill=171})}})}})}}),
 x(2,{awp=20003,requireSkill=171,g={
 q(10906,{altQuests={10905,10907},awp=20005,coords={1000522003640,1000538006580},isBreadcrumb=1,learnedAt=325,nextQuests={10902},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
-q(10902,{altQuests={10897,10899},awp=20005,coords=1110458002040,cost={{"i",22831,5},{"i",28104,5},{"i",22834,5},{"i",31753,10}},description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,maps={273},qg=19052,requireSkill=171,rwp=40300,sourceQuest=10906,u=2,g={
+q(10902,{altQuests={10897,10899},awp=20005,coords=1110458002040,description="Upon finishing this quest, you will become a Elixir Master and be locked out of becoming a Transmutation or Potion Master.",learnedAt=325,maps={273},qg=19052,requireSkill=171,rwp=40300,sourceQuest=10906,u=2,g={
+qo(1,{cost={{"i",31753,10}},requireSkill=171,u=2}),
+qo(2,{cost={{"i",22834,5}},requireSkill=171,u=2}),
+qo(3,{cost={{"i",28104,5}},requireSkill=171,u=2}),
+qo(4,{cost={{"i",22831,5}},requireSkill=171,u=2}),
 r(28677,{collectible=false,requireSkill=171,u=2})}}),
 q(10905,{altQuests={10906,10907},awp=20005,coords={1000522003640,1000538006580},isBreadcrumb=1,learnedAt=325,nextQuests={10897},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
-q(10897,{altQuests={10899,10902},awp=20005,coords=1020441003660,cost={{"i",22836,5},{"i",22832,5},{"i",22829,5}},description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,maps={266},qg=17909,requireSkill=171,rwp=40300,sourceQuest=10905,u=2,g={
+q(10897,{altQuests={10899,10902},awp=20005,coords=1020441003660,description="Upon finishing this quest, you will become a Potion Master and be locked out of becoming a Transmutation or Elixir Master.",learnedAt=325,maps={266},qg=17909,requireSkill=171,rwp=40300,sourceQuest=10905,u=2,g={
 qo(1,{cr=17975,providers={{"i",31744}},requireSkill=171,u=2}),
+qo(2,{cost={{"i",22829,5}},requireSkill=171,u=2}),
+qo(3,{cost={{"i",22832,5}},requireSkill=171,u=2}),
+qo(4,{cost={{"i",22836,5}},requireSkill=171,u=2}),
 r(28675,{collectible=false,requireSkill=171,u=2})}}),
 q(10907,{altQuests={10905,10906},awp=20005,coords={1000522003640,1000538006580},isBreadcrumb=1,learnedAt=325,nextQuests={10899},qgs={16588,18802},requireSkill=171,rwp=40300,u=2}),
-q(10899,{altQuests={10897,10902},awp=20005,coords=1090441003660,cost={{"i",23571,4}},description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,qg=22427,requireSkill=171,rwp=40300,sourceQuest=10907,u=2,g={
+q(10899,{altQuests={10897,10902},awp=20005,coords=1090441003660,description="Upon finishing this quest, you will become a Transmutation Master and be locked out of becoming a Potion or Elixir Master.",learnedAt=325,qg=22427,requireSkill=171,rwp=40300,sourceQuest=10907,u=2,g={
+qo(1,{cost={{"i",23571,4}},requireSkill=171,u=2}),
 r(28672,{collectible=false,requireSkill=171,u=2})}})}}),
 x(3,{awp=30003,requireSkill=171,g={
 q(14151,{awp=30200,coords=1250424003200,lvl=10,qg=28703,repeatable=1,requireSkill=171,g={
 r(66659,{learnedAt=65,requireSkill=171,skillID=2483})}})}}),
 x(5,{awp=50004,requireSkill=171,g={
-q(30597,{cost={{"i",72238,3}},lvl=30,maps={424},qs=80240,requireSkill=171,rwp=50200,u=2,g={
+q(30597,{lvl=30,maps={424},qs=80240,requireSkill=171,rwp=50200,u=2,g={
+qo(2,{cost={{"i",72238,3}},requireSkill=171,u=2}),
 i(80240,{b=1,lvl=30,requireSkill=171,u=2}),
 i(75274,{b=1,f=53,lvl=32,requireSkill=171,spellID=105574,u=2})}})}}),
 x(7,{awp=70003,requireSkill=171,g={
@@ -1520,18 +1529,32 @@ q(39431,{coords=6410542005470,lvl=10,providers={{"o",249211}},requireSkill=171,s
 q(44112,{coords=6410705004640,lvl=10,qg=93974,requireSkill=171,sourceQuest=39431}),
 q(39338,{coords=6410705004640,lvl=10,qg=93974,requireSkill=171,sourceQuest=44112}),
 q(39339,{coords=6270416003280,lvl=45,qg=92458,requireSkill=171,sourceQuest=39338}),
-q(39340,{coords=6270416003280,cost={{"i",128304,100},{"i",124106,2},{"i",124116,1},{"i",124124,1}},lvl=45,qg=92458,requireSkill=171,sourceQuest=39338}),
-q(39341,{coords=6270416003280,cost={{"i",127840,1}},description="Need to bring a Skaggldrynk and drink in front of the boss door, located west section after Inquisitor Tormentorum.",lvl=45,maps={710,711,712},qg=92458,requireSkill=171,sourceQuests={39339,39340}}),
+q(39340,{coords=6270416003280,lvl=45,qg=92458,requireSkill=171,sourceQuest=39338,g={
+qo(1,{cost={{"i",124124,1}},requireSkill=171}),
+qo(2,{cost={{"i",124116,1}},requireSkill=171}),
+qo(3,{cost={{"i",124106,2}},requireSkill=171}),
+qo(4,{cost={{"i",128304,100}},requireSkill=171})}}),
+q(39341,{coords=6270416003280,description="Need to bring a Skaggldrynk and drink in front of the boss door, located west section after Inquisitor Tormentorum.",lvl=45,maps={710,711,712},qg=92458,requireSkill=171,sourceQuests={39339,39340},g={
+qo(5,{cost={{"i",127840,1}},requireSkill=171})}}),
 q(39343,{coords=6780400005000,lvl=45,maps={710,711,712},qs=127877,requireSkill=171,sourceQuests={39339,39340}}),
 q(39344,{coords=6270416003280,lvl=45,qg=92458,requireSkill=171,sourceQuest=39343}),
-q(39342,{coords=6280708001980,cost={{"i",128764,5},{"i",128833,5},{"i",124124,1}},lvl=45,qg=101492,requireSkill=171,sourceQuest=39344}),
+q(39342,{coords=6280708001980,lvl=45,qg=101492,requireSkill=171,sourceQuest=39344,g={
+qo(2,{cost={{"i",124124,1}},requireSkill=171}),
+qo(3,{cost={{"i",128833,5}},requireSkill=171}),
+qo(4,{cost={{"i",128764,5}},requireSkill=171})}}),
 q(39333,{coords=6280708001980,lvl=10,qg=101492,requireSkill=171,sourceQuest=39342}),
 q(39645,{coords=6270416003280,lvl=45,qg=92458,r=2,requireSkill=171,sourceQuest=39333}),
 q(39345,{coords=6270416003280,lvl=45,qg=92458,r=1,requireSkill=171,sourceQuest=39333}),
-q(39346,{coords=6270416003280,cost={{"i",127845,10},{"i",127844,10},{"i",127843,10},{"i",127846,10}},lvl=45,qg=92458,requireSkill=171,sourceQuests={39345,39645}}),
+q(39346,{coords=6270416003280,lvl=45,qg=92458,requireSkill=171,sourceQuests={39345,39645},g={
+qo(1,{cost={{"i",127843,10}},requireSkill=171}),
+qo(2,{cost={{"i",127844,10}},requireSkill=171}),
+qo(3,{cost={{"i",127845,10}},requireSkill=171}),
+qo(4,{cost={{"i",127846,10}},requireSkill=171})}}),
 q(39347,{coords=6270416003280,lvl=45,qg=92458,requireSkill=171,sourceQuest=39346}),
-q(39349,{coords=6270450002960,cost={{"i",127849,1}},description="The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",lvl=45,maps={751,752,753,754,755,756},qg=92183,requireSkill=171,sourceQuest=39347}),
-q(39348,{coords=6270450002960,cost={{"i",127850,1}},description="The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",lvl=45,maps={703,704,705},qg=92183,requireSkill=171,sourceQuest=39347}),
+q(39349,{coords=6270450002960,description="The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",lvl=45,maps={751,752,753,754,755,756},qg=92183,requireSkill=171,sourceQuest=39347,g={
+qo(2,{cost={{"i",127849,1}},requireSkill=171})}}),
+q(39348,{coords=6270450002960,description="The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",lvl=45,maps={703,704,705},qg=92183,requireSkill=171,sourceQuest=39347,g={
+qo(2,{cost={{"i",127850,1}},requireSkill=171})}}),
 q(39350,{coords=6270450002960,cost={{"i",127847,1}},description="The respective Rank 2 recipe will drop from the dungeon, don't forget to loot it.",lvl=45,maps={706,707,708},qg=92183,requireSkill=171,sourceQuest=39347,g={
 o(249462,{requireSkill=171,g={
 i(136819,{requireSkill=171})}})}}),
@@ -1630,9 +1653,11 @@ pn(19538,{cost={{"c",2024,1}},requireSkill=171})}}),
 h(-45,{requireSkill=171,g={
 q(70355,{coords=20220603007220,description="This quest can only be picked up PRIOR to learning Dragon Isles Alchemy.",lc={1,"spellID",366261,"questID",72245},lvl=10,qg=191893,requireSkill=171}),
 q(72245,{coords=20220762003580,description="This quest can only be picked up PRIOR to learning Dragon Isles Alchemy.",lc={1,"spellID",366261,"questID",70355},lvl=10,qg=198392,requireSkill=171}),
-q(67080,{coords=20220603007220,cost={{"i",191570,2}},lvl=10,qg=191893,requireSkill=171}),
+q(67080,{coords=20220603007220,lvl=10,qg=191893,requireSkill=171,g={
+qo(1,{cost={{"i",191570,2}},requireSkill=171})}}),
 q(70247,{coords=20220609007580,qg=194829,requireSkill=171}),
-q(70183,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qg=193110,repeatable=1,requireSkill=171,sourceQuest=69979,g={
+q(70183,{coords=20230518003300,lvl=10,qg=193110,repeatable=1,requireSkill=171,sourceQuest=69979,g={
+qo(1,{cost={{"i",191784,1}},requireSkill=171}),
 i(190456,{b=1})}}),
 q(72427,{coords=21120366006360,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qg=191002,requireSkill=171,g={
 i(201828,{requireSkill=171}),
@@ -1793,6 +1818,7 @@ cu(2785,{requireSkill=171})}}),
 q(83255,{isWeekly=1,qs=225235,requireSkill=171,g={
 cu(2785,{requireSkill=171})}})}})}}),
 x(12,{awp=120001,requireSkill=171,g={
+cu(3150,{providers={{"i",238532},{"i",238533},{"i",238534},{"i",238535},{"i",238536},{"i",238537},{"i",238538},{"i",238539},{"i",262645},{"i",274500}},requireSkill=171}),
 h(-12,{requireSkill=171,g={
 ach(42788,{requireSkill=171,g={
 de(15402,{itemID=263997,requireSkill=171,sourceAchievements={42788},spellID=1271028}),
@@ -1888,10 +1914,24 @@ ach(17497,{requireSkill=164,rwp=100007,sourceQuests={5283,5301},sqreq=1,u=2}),
 ach(17496,{requireSkill=164,rwp=100007,sourceQuests={5284,5302},sqreq=1,u=2}),
 ach(18853,{awp=100107,providers={{"i",207011}},requireSkill=164})}}),
 h(-45,{requireSkill=164,g={
-q(5283,{altQuests={5284,5301,5302},coords=870502004260,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",qg=5164,r=2,requireSkill=164,rwp=40003,u=2}),
-q(5301,{altQuests={5283,5284,5302},coords=850798002380,cost={{"i",7935,1},{"i",7936,2},{"i",7937,4}},description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",qg=11177,r=1,requireSkill=164,rwp=40003,u=2}),
-q(5284,{altQuests={5283,5301,5302},coords=870498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",qg=11146,r=2,requireSkill=164,rwp=40003,u=2}),
-q(5302,{altQuests={5283,5284,5301},coords=850796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",3853,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",qg=11178,r=1,requireSkill=164,rwp=40003,u=2})}})}}),
+q(5283,{altQuests={5284,5301,5302},coords=870502004260,description="You must have asked Myolor Sunderfury about armorsmithing to be offered this quest.\n\nUpon finishing this quest, you will become an Armorsmith and be locked out of becoming a Weaponsmith.",learnedAt=225,qg=5164,r=2,requireSkill=164,rwp=40003,u=2,g={
+qo(1,{cost={{"i",7937,4}},requireSkill=164,u=2}),
+qo(2,{cost={{"i",7936,2}},requireSkill=164,u=2}),
+qo(3,{cost={{"i",7935,1}},requireSkill=164,u=2})}}),
+q(5301,{altQuests={5283,5284,5302},coords=850798002380,description="You must have asked Krathok Moltenfist about armorsmithing to be offered this quest.\n\nUpon finishing this quest, you will become an Armorsmith and be locked out of becoming a Weaponsmith.",learnedAt=225,qg=11177,r=1,requireSkill=164,rwp=40003,u=2,g={
+qo(1,{cost={{"i",7937,4}},requireSkill=164,u=2}),
+qo(2,{cost={{"i",7936,2}},requireSkill=164,u=2}),
+qo(3,{cost={{"i",7935,1}},requireSkill=164,u=2})}}),
+q(5284,{altQuests={5283,5301,5302},coords=870498004500,description="You must have asked Myolor Sunderfury about weaponsmithing to be offered this quest.\n\nUpon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",learnedAt=200,qg=11146,r=2,requireSkill=164,rwp=40003,u=2,g={
+qo(1,{cost={{"i",3853,4}},requireSkill=164,u=2}),
+qo(2,{cost={{"i",3855,4}},requireSkill=164,u=2}),
+qo(3,{cost={{"i",7941,2}},requireSkill=164,u=2}),
+qo(4,{cost={{"i",7945,2}},requireSkill=164,u=2})}}),
+q(5302,{altQuests={5283,5284,5301},coords=850796002360,description="You must have asked Krathok Moltenfist about weaponsmithing to be offered this quest.\n\nUpon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",learnedAt=200,qg=11178,r=1,requireSkill=164,rwp=40003,u=2,g={
+qo(1,{cost={{"i",3853,4}},requireSkill=164,u=2}),
+qo(2,{cost={{"i",3855,4}},requireSkill=164,u=2}),
+qo(3,{cost={{"i",7941,2}},requireSkill=164,u=2}),
+qo(4,{cost={{"i",7945,2}},requireSkill=164,u=2})}})}})}}),
 x(5,{awp=50004,requireSkill=164,g={
 h(-12,{awp=100107,requireSkill=164,g={
 ach(18852,{requireSkill=164,g={
@@ -1944,7 +1984,8 @@ i(124008,{requireSkill=164}),
 i(124005,{requireSkill=164})}}),
 q(38563,{coords=6270446002860,lvl=10,qgs={92183,97261},requireSkill=164,sourceQuest=38500}),
 q(38513,{coords=6270446002860,isBreadcrumb=1,lvl=10,nextQuests={38514},qg=92183,requireSkill=164,sourceQuest=38563}),
-q(38514,{coords=6500552008420,cost={{"i",123893,1}},lvl=10,qg=92242,requireSkill=164,sourceQuest=38513}),
+q(38514,{coords=6500552008420,lvl=10,qg=92242,requireSkill=164,sourceQuest=38513,g={
+qo(1,{cost={{"i",123893,1}},requireSkill=164})}}),
 q(39699,{coords=6500552008420,lvl=10,qg=92242,requireSkill=164,sourceQuest=38514,g={
 o(241633,{coords=6500551008460,requireSkill=164,g={
 i(124402,{requireSkill=164,spellID=103583})}}),
@@ -2001,7 +2042,9 @@ r(184338,{requireSkill=164,u=5}),
 r(184337,{requireSkill=164,u=5}),
 r(184340,{requireSkill=164,u=5}),
 r(184336,{requireSkill=164,u=5})}}),
-q(38527,{coords=6800300005340,cost={{"i",123919,60},{"i",123918,60}},lvl=45,qg=92264,requireSkill=164,sourceQuest=38526}),
+q(38527,{coords=6800300005340,lvl=45,qg=92264,requireSkill=164,sourceQuest=38526,g={
+qo(1,{cost={{"i",123918,60}},requireSkill=164}),
+qo(2,{cost={{"i",123919,60}},requireSkill=164})}}),
 q(38528,{coords=6800300005340,lvl=45,qg=92264,requireSkill=164,sourceQuest=38527,g={
 r(182962,{learnedAt=40,requireSkill=164,skillID=2454}),
 r(184405,{requireSkill=164,u=5}),
@@ -2133,9 +2176,11 @@ pn(23727,{cost={{"c",2023,1}},requireSkill=164})}}),
 h(-45,{requireSkill=164,g={
 q(70358,{coords=20220764003440,description="This quest can only be picked up PRIOR to learning Dragon Isles Blacksmithing.",lc={1,"spellID",365677,"questID",70357},lvl=10,qg=192563,requireSkill=164}),
 q(70357,{coords=20220258005440,description="This quest can only be picked up PRIOR to learning Dragon Isles Blacksmithing.",lc={1,"spellID",365677,"questID",70358},lvl=10,qg=192164,requireSkill=164}),
-q(70025,{coords=20220258005440,cost={{"i",191241,1}},lvl=10,qg=192164,requireSkill=164}),
+q(70025,{coords=20220258005440,lvl=10,qg=192164,requireSkill=164,g={
+qo(1,{cost={{"i",191241,1}},requireSkill=164})}}),
 q(70250,{coords=20220432006660,qg=194836,requireSkill=164}),
-q(70184,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qg=193110,repeatable=1,requireSkill=164,sourceQuest=69979,g={
+q(70184,{coords=20230518003300,lvl=10,qg=193110,repeatable=1,requireSkill=164,sourceQuest=69979,g={
+qo(1,{cost={{"i",191784,1}},requireSkill=164}),
 i(190456,{b=1})}}),
 q(70589,{coords=21120356005880,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qg=194026,requireSkill=164,g={
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
@@ -2165,7 +2210,8 @@ i(204434,{requireSkill=164})}}),
 q(75569,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qg=203516,requireSkill=164,g={
 i(205117,{requireSkill=164}),
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
-q(77935,{awp=100200,coords=21120368006310,cost={{"i",190484,3}},isWeekly=1,lvl=10,maxReputation={2544,5},qg=210162,requireSkill=164,g={
+q(77935,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qg=210162,requireSkill=164,g={
+qo(2,{cost={{"i",190484,3}},requireSkill=164}),
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418})}}),
 q(77936,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qg=210162,requireSkill=164,g={
 i(198606,{b=1,isWeekly=1,requireSkill=164,spellID=384418}),
@@ -2708,33 +2754,48 @@ q(31336,{isDaily=1,lvl=10,maxReputation={1357,6},minReputation={1357,5},qg=64337
 qo(1,{providers={{"i",74851}},requireSkill=185}),
 i(81400,{f=55,lvl=30,requireSkill=185,spellID=124239})}})}})}}),
 h(-45,{requireSkill=185,g={
-q(31281,{coords=3760536005120,cost={{"i",86057,5}},lvl=10,qg=64231,requireSkill=185}),
-q(31302,{coords=3760536005120,cost={{"i",86069,5}},lvl=10,qg=64231,requireSkill=185,sourceQuest=31281}),
-q(31479,{coords=3760536005120,cost={{"i",74845,1}},lvl=10,qg=64231,requireSkill=185,sourceQuest=31302,g={
+q(31281,{coords=3760536005120,lvl=10,qg=64231,requireSkill=185,g={
+qo(2,{cost={{"i",86057,5}},requireSkill=185})}}),
+q(31302,{coords=3760536005120,lvl=10,qg=64231,requireSkill=185,sourceQuest=31281,g={
+qo(2,{cost={{"i",86069,5}},requireSkill=185})}}),
+q(31479,{coords=3760536005120,lvl=10,qg=64231,requireSkill=185,sourceQuest=31302,g={
+qo(1,{cost={{"i",74845,1}},requireSkill=185}),
 r(125589,{learnedAt=5,requireSkill=185}),
 i(74845)}}),
-q(31480,{coords=3760532005220,cost={{"i",75026,1}},lvl=10,qg=58717,requireSkill=185,sourceQuest=31479}),
-q(31311,{coords=3760536005120,cost={{"i",74833,5}},lvl=10,qg=64231,requireSkill=185,sourceQuest=31302,g={
+q(31480,{coords=3760532005220,lvl=10,qg=58717,requireSkill=185,sourceQuest=31479,g={
+qo(1,{cost={{"i",75026,1}},requireSkill=185})}}),
+q(31311,{coords=3760536005120,lvl=10,qg=64231,requireSkill=185,sourceQuest=31302,g={
+qo(1,{cost={{"i",74833,5}},requireSkill=185}),
 r(124694,{learnedAt=5,requireSkill=185}),
 i(74833)}}),
-q(31467,{coords=3760530005130,cost={{"i",74642,5}},lvl=10,qg=58712,requireSkill=185,sourceQuest=31311}),
-q(31478,{coords=3760536005120,cost={{"i",74839,5}},lvl=10,qg=64231,requireSkill=185,sourceQuest=31302,g={
+q(31467,{coords=3760530005130,lvl=10,qg=58712,requireSkill=185,sourceQuest=31311,g={
+qo(2,{cost={{"i",74642,5}},requireSkill=185})}}),
+q(31478,{coords=3760536005120,lvl=10,qg=64231,requireSkill=185,sourceQuest=31302,g={
+qo(1,{cost={{"i",74839,5}},requireSkill=185}),
 r(125588,{learnedAt=5,requireSkill=185}),
 i(74839)}}),
-q(31477,{coords=3760534005160,cost={{"i",74654,5}},lvl=10,qg=58716,requireSkill=185,sourceQuest=31478}),
-q(31472,{coords=3760536005120,cost={{"i",74856,5}},lvl=10,qg=64231,requireSkill=185,sourceQuest=31302,g={
+q(31477,{coords=3760534005160,lvl=10,qg=58716,requireSkill=185,sourceQuest=31478,g={
+qo(2,{cost={{"i",74654,5}},requireSkill=185})}}),
+q(31472,{coords=3760536005120,lvl=10,qg=64231,requireSkill=185,sourceQuest=31302,g={
+qo(1,{cost={{"i",74856,5}},requireSkill=185}),
 r(125586,{learnedAt=5,requireSkill=185}),
 i(74856)}}),
-q(31474,{coords=3760525005160,cost={{"i",74644,5}},lvl=10,qg=58714,requireSkill=185,sourceQuest=31472}),
-q(31475,{coords=3760536005120,cost={{"i",74857,5}},lvl=10,qg=64231,requireSkill=185,sourceQuest=31302,g={
+q(31474,{coords=3760525005160,lvl=10,qg=58714,requireSkill=185,sourceQuest=31472,g={
+qo(2,{cost={{"i",74644,5}},requireSkill=185})}}),
+q(31475,{coords=3760536005120,lvl=10,qg=64231,requireSkill=185,sourceQuest=31302,g={
+qo(1,{cost={{"i",74857,5}},requireSkill=185}),
 r(125587,{learnedAt=5,requireSkill=185}),
 i(74857)}}),
-q(31476,{coords=3760525005170,cost={{"i",74651,5}},lvl=10,qg=58715,requireSkill=185,sourceQuest=31475}),
-q(31470,{coords=3760536005120,cost={{"i",74841,5}},lvl=10,qg=64231,requireSkill=185,sourceQuest=31302,g={
+q(31476,{coords=3760525005170,lvl=10,qg=58715,requireSkill=185,sourceQuest=31475,g={
+qo(2,{cost={{"i",74651,5}},requireSkill=185})}}),
+q(31470,{coords=3760536005120,lvl=10,qg=64231,requireSkill=185,sourceQuest=31302,g={
+qo(1,{cost={{"i",74841,5}},requireSkill=185}),
 r(125584,{learnedAt=5,requireSkill=185}),
 i(74841)}}),
-q(31471,{coords=3760527005200,cost={{"i",74643,5}},lvl=10,qg=58713,requireSkill=185,sourceQuest=31470}),
-q(31536,{coords=3760535005120,cost={{"i",87658,1}},lvl=10,qg=64395,requireSkill=185,sourceQuests={31467,31471,31474,31476,31477,31480}}),
+q(31471,{coords=3760527005200,lvl=10,qg=58713,requireSkill=185,sourceQuest=31470,g={
+qo(2,{cost={{"i",74643,5}},requireSkill=185})}}),
+q(31536,{coords=3760535005120,lvl=10,qg=64395,requireSkill=185,sourceQuests={31467,31471,31474,31476,31477,31480},g={
+qo(1,{cost={{"i",87658,1}},requireSkill=185})}}),
 ah(145062,{awp=50400,requireSkill=185,type="s",g={
 q(33018,{coords=5540521004650,lvl=35,providers={{"o",221376}},requireSkill=185,sourceQuests={31467,31471,31474,31476,31477,31480}}),
 q(33020,{coords=5540412007340,lvl=35,maps={429,430},qg=72426,requireSkill=185,sourceQuest=33018}),
@@ -2969,7 +3030,8 @@ r(195096,{collectible=false,requireSkill=333,rwp=80001,u=2}),
 r(302694,{awp=80001,collectible=false,requireSkill=333,skillID=2487}),
 r(264471,{awp=80001,requireSkill=333}),
 r(190869,{learnedAt=20,requireSkill=333,skillID=2487})}}),
-q(39875,{coords=6270386004160,cost={{"i",128540,2}},lvl=10,qg=93530,requireSkill=333,sourceQuest=39874}),
+q(39875,{coords=6270386004160,lvl=10,qg=93530,requireSkill=333,sourceQuest=39874,g={
+qo(1,{cost={{"i",128540,2}},requireSkill=333})}}),
 q(39876,{coords=6270386004160,lvl=10,qg=93530,requireSkill=333,sourceQuest=39875}),
 q(39877,{coords=6300432004360,lvl=10,qg=90317,requireSkill=333,sourceQuest=39875}),
 q(40048,{coords=6300432004360,lvl=10,qg=90317,requireSkill=333,sourceQuest=39876}),
@@ -3006,7 +3068,10 @@ r(190894,{learnedAt=40,requireSkill=333,skillID=2487})}}),
 q(39910,{coords=6300468004080,lvl=10,qg=98381,requireSkill=333,sourceQuest=39891,g={
 r(190892,{learnedAt=40,requireSkill=333,skillID=2487}),
 r(228402,{learnedAt=40,requireSkill=333,skillID=2487})}}),
-q(39906,{coords=6300468004080,cost={{"i",128539,1},{"i",128537,1},{"i",128545,1}},lvl=10,qg=98159,requireSkill=333,sourceQuest=39891}),
+q(39906,{coords=6300468004080,lvl=10,qg=98159,requireSkill=333,sourceQuest=39891,g={
+qo(1,{cost={{"i",128545,1}},requireSkill=333}),
+qo(2,{cost={{"i",128537,1}},requireSkill=333}),
+qo(3,{cost={{"i",128539,1}},requireSkill=333})}}),
 q(39914,{coords=6300468004080,lvl=10,qg=98159,requireSkill=333,sourceQuest=39906,g={
 r(190893,{learnedAt=40,requireSkill=333,skillID=2487}),
 r(228405,{learnedAt=40,requireSkill=333,skillID=2487})}}),
@@ -3077,9 +3142,11 @@ pn(64139,{cost={{"c",2030,1}},requireSkill=333}),
 pn(64137,{cost={{"c",2030,1}},requireSkill=333})}}),
 h(-45,{requireSkill=333,g={
 q(70360,{coords=20220758003320,description="This quest can only be picked up PRIOR to learning Dragon Isles Enchanting.",lc={1,"spellID",366255},lvl=10,qg=192055,requireSkill=333}),
-q(70029,{coords={20220758003320,20230414006100,20230568007560},cost={{"i",201601,2}},lvl=10,qgs={192055,192116,198903},requireSkill=333}),
+q(70029,{coords={20220758003320,20230414006100,20230568007560},lvl=10,qgs={192055,192116,198903},requireSkill=333,g={
+qo(1,{cost={{"i",201601,2}},requireSkill=333})}}),
 q(70251,{coords=20230624001860,qg=194837,requireSkill=333}),
-q(70186,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qg=193110,repeatable=1,requireSkill=333,sourceQuest=69979,g={
+q(70186,{coords=20230518003300,lvl=10,qg=193110,repeatable=1,requireSkill=333,sourceQuest=69979,g={
+qo(1,{cost={{"i",191784,1}},requireSkill=333}),
 i(190456,{b=1})}}),
 q(66935,{coords=21120368006280,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qg=191001,requireSkill=333,g={
 i(194053,{requireSkill=333}),
@@ -3454,8 +3521,14 @@ x(1,{requireSkill=202,g={
 h(-12,{awp=100107,requireSkill=202,g={
 ach(18730,{requireSkill=202,sourceQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29475,29477},sqreq=1})}}),
 h(-45,{awp=40300,requireSkill=202,g={
-q(29477,{altQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29475},coords={840628003200,850568005640,870688004520,880368005960},cost={{"i",4407,1},{"i",4392,2},{"i",10559,6}},learnedAt=200,lvl=20,qgs={5174,5518,11017,52651},repeatable=1,requireSkill=202}),
-q(29475,{altQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29477},coords={840628003200,850568005640,870688004520,880368005960},cost={{"i",4384,5},{"i",10507,20},{"i",4394,20}},learnedAt=200,lvl=20,qgs={5174,5518,11017,52651},repeatable=1,requireSkill=202})}}),
+q(29477,{altQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29475},coords={840628003200,850568005640,870688004520,880368005960},learnedAt=200,lvl=20,qgs={5174,5518,11017,52651},repeatable=1,requireSkill=202,g={
+qo(1,{cost={{"i",10559,6}},requireSkill=202}),
+qo(2,{cost={{"i",4407,1}},requireSkill=202}),
+qo(3,{cost={{"i",4392,2}},requireSkill=202})}}),
+q(29475,{altQuests={3526,3629,3630,3632,3633,3634,3635,3637,4181,29477},coords={840628003200,850568005640,870688004520,880368005960},learnedAt=200,lvl=20,qgs={5174,5518,11017,52651},repeatable=1,requireSkill=202,g={
+qo(1,{cost={{"i",4394,20}},requireSkill=202}),
+qo(2,{cost={{"i",10507,20}},requireSkill=202}),
+qo(3,{cost={{"i",4384,5}},requireSkill=202})}})}}),
 h(-47,{requireSkill=202,g={
 i(11423,{b=1,description="If you destroy your Gnome Engineer Membership Card, you can renew your membership for 2 Gold and will receive this gift in the mail in about a day.",providers={{"i",10790}},requireSkill=202,rwp=40003,u=2,g={
 r(12607,{itemID=10603,requireSkill=202,skillID=2506,u=2}),
@@ -3583,7 +3656,8 @@ r(198994,{learnedAt=40,requireSkill=202,skillID=2500}),
 r(198992,{learnedAt=40,requireSkill=202,skillID=2500})}}),
 q(40877,{coords=6270386002500,lvl=10,maps={703,704,705},qg=93539,requireSkill=202,sourceQuest=40876,g={
 r(198981,{learnedAt=90,requireSkill=202,skillID=2500})}}),
-q(40878,{coords=6270386002500,cost={{"i",132515,2}},lvl=10,maps={732},qg=93520,requireSkill=202,sourceQuest=40876,g={
+q(40878,{coords=6270386002500,lvl=10,maps={732},qg=93520,requireSkill=202,sourceQuest=40876,g={
+qo(1,{cost={{"i",132515,2}},requireSkill=202}),
 r(198985,{learnedAt=20,requireSkill=202,skillID=2500})}}),
 q(40882,{coords=6270386002500,lvl=45,maps={761,762,763},qg=93539,requireSkill=202,sourceQuest=40877,g={
 r(198970,{b=1,itemID=133673,lvl=10,requireSkill=202,skillID=2500,sourceQuest=40882}),
@@ -3699,9 +3773,11 @@ o(385919,{coords=21510780005100,questID=73144,requireSkill=202}),
 o(385921,{coords=21510399008130,questID=73145,requireSkill=202})}}),
 q(72242,{coords=20220759003320,description="This quest can only be picked up PRIOR to learning Dragon Isles Engineering.",lc={1,"spellID",366254,"questID",70359},lvl=10,qg=190535,requireSkill=202}),
 q(70359,{coords=20220430006650,description="This quest can only be picked up PRIOR to learning Dragon Isles Engineering.",lc={1,"spellID",366254,"questID",72242},lvl=10,qg=192165,requireSkill=202}),
-q(70030,{coords=20220430006650,cost={{"i",198328,1}},lvl=10,qg=192165,requireSkill=202}),
+q(70030,{coords=20220430006650,lvl=10,qg=192165,requireSkill=202,g={
+qo(1,{cost={{"i",198328,1}},requireSkill=202})}}),
 q(70252,{coords=20240177002160,qg=194838,requireSkill=202}),
-q(70187,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qg=193110,repeatable=1,requireSkill=202,sourceQuest=69979,g={
+q(70187,{coords=20230518003300,lvl=10,qg=193110,repeatable=1,requireSkill=202,sourceQuest=69979,g={
+qo(1,{cost={{"i",191784,1}},requireSkill=202}),
 i(190456,{b=1})}}),
 q(66942,{coords=21120368006280,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qg=191001,requireSkill=202,g={
 i(194437,{requireSkill=202}),
@@ -4137,25 +4213,25 @@ crit(845,{achID=1516,id=2})}}),
 ach(1517,{maps={114,115,116,117,119,127},requireSkill=356,g={
 crit(5690,{achID=1516,id=12})}}),
 h(-647,{requireSkill=356,g={
-o(192051,{description="Can be found on the seaside.",maps={114},requireSkill=356,sym={{"gather","itemID",41805,37705,44505,40199,44475}},g={
+o(192051,{description="Can be found on the seaside.",maps={114},requireSkill=356,sym={{"gather","itemID",41805,37705,44505,40199,44475,46109}},g={
 crit(5278,{achID=1517,id=2})}}),
-o(192053,{coords={1140311006760,1140335006660,1150501006970,1170829009030},description="Have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",requireSkill=356,sym={{"gather","itemID",41800,37705,44505,40199,44475}},g={
+o(192053,{coords={1140311006760,1140335006660,1150501006970,1170829009030},description="Have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",requireSkill=356,sym={{"gather","itemID",41800,37705,44505,40199,44475,46109}},g={
 crit(5279,{achID=1517,id=3})}}),
-o(192048,{coords={1150401006770,1150899003850,1150910002860,1150920006900,1150928005820,1150929004820},requireSkill=356,sym={{"gather","itemID",41807,37705,44505,40199,44475}},g={
+o(192048,{coords={1150401006770,1150899003850,1150910002860,1150920006900,1150928005820,1150929004820},requireSkill=356,sym={{"gather","itemID",41807,37705,44505,40199,44475,46109}},g={
 crit(5280,{achID=1517,id=4})}}),
-o(192049,{description="Can be found in inland waters.",maps={117},requireSkill=356,sym={{"gather","itemID",41810,37705,44703,44505,40199,44475}},g={
+o(192049,{description="Can be found in inland waters.",maps={117},requireSkill=356,sym={{"gather","itemID",41810,37705,44703,44505,40199,44475,46109}},g={
 crit(5281,{achID=1517,id=5})}}),
-o(192050,{description="Can be found in inland waters.",maps={116},requireSkill=356,sym={{"gather","itemID",41809,37705,44505,40199,44475}},g={
+o(192050,{description="Can be found in inland waters.",maps={116},requireSkill=356,sym={{"gather","itemID",41809,37705,44505,40199,44475,46109}},g={
 crit(5282,{achID=1517,id=6})}}),
-o(192059,{maps={127},requireSkill=356,sym={{"gather","itemID",41814,37705,44505,40199,44475}},g={
+o(192059,{maps={127},requireSkill=356,sym={{"gather","itemID",41814,37705,44505,40199,44475,46109}},g={
 crit(5283,{achID=1517,id=7})}}),
-o(192052,{description="Schools can be found on the seaside.",maps={114,115,116,117},requireSkill=356,sym={{"gather","itemID",41802,37705,44505,40199,44475}},g={
+o(192052,{description="Schools can be found on the seaside.",maps={114,115,116,117},requireSkill=356,sym={{"gather","itemID",41802,37705,44505,40199,44475,46109}},g={
 crit(5284,{achID=1517,id=8})}}),
-o(192054,{coords={1140311006760,1140335006660,1150501006970,1170829009030},description="Have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",requireSkill=356,sym={{"gather","itemID",41801,37705,44505,40199,44475}},g={
+o(192054,{coords={1140311006760,1140335006660,1150501006970,1170829009030},description="Have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",requireSkill=356,sym={{"gather","itemID",41801,37705,44505,40199,44475,46109}},g={
 crit(5285,{achID=1517,id=9})}}),
-o(192046,{coords=1140516004500,requireSkill=356,sym={{"gather","itemID",41806,37705,44505,40199,44475}},g={
+o(192046,{coords=1140516004500,requireSkill=356,sym={{"gather","itemID",41806,37705,44505,40199,44475,46109}},g={
 crit(5286,{achID=1517,id=10})}}),
-o(192057,{maps={119},requireSkill=356,sym={{"gather","itemID",41813,37705,44505,45902,40199,44475}},g={
+o(192057,{maps={119},requireSkill=356,sym={{"gather","itemID",41813,37705,44505,45902,40199,44475,46109}},g={
 crit(5287,{achID=1517,id=11})}}),
 o(194479,{maps={114},requireSkill=356,sym={{"gather","itemID",45905,46109}}})}})}}),
 x(4,{awp=40003,requireSkill=356,g={
@@ -4170,14 +4246,14 @@ s(22167,45992,{b=1,f=57,requireSkill=356,spellID=59731}),
 i(67410,{requireSkill=356}),
 i(67388,{f=51,requireSkill=356})}}),
 h(-647,{requireSkill=356,g={
-o(202778,{coords={2070272003480,2070683006990,2070694006810,2070718006310,2070768004190},description="Can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",requireSkill=356,sym={{"gather","itemID",53065,22739,52326}}}),
-o(202779,{description="Can be found in inland waterways.",maps={249},requireSkill=356,sym={{"gather","itemID",53066,22739,52326}}}),
-o(208311,{awp=40300,description="Can be found on the seaside.",maps={241},requireSkill=356,sym={{"gather","itemID",53072,52985,22739,52326}}}),
-o(202780,{description="Can be found on the seaside.",maps={245,249},requireSkill=356,sym={{"gather","itemID",53070,52985,22739,52326}}}),
-o(202777,{description="Can be found in inland waterways.",maps={241},requireSkill=356,sym={{"gather","itemID",53064,22739,52326}}}),
-o(202776,{coords={1980291003300,1980412002980,1980526001730,1980608002590,1980696006890},requireSkill=356,sym={{"gather","itemID",53063,22739,52326}}}),
+o(202778,{coords={2070272003480,2070683006990,2070694006810,2070718006310,2070768004190},description="Can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",requireSkill=356,sym={{"gather","itemID",53065,46109,22739,52326}}}),
+o(202779,{description="Can be found in inland waterways.",maps={249},requireSkill=356,sym={{"gather","itemID",53066,46109,22739,52326}}}),
+o(208311,{awp=40300,description="Can be found on the seaside.",maps={241},requireSkill=356,sym={{"gather","itemID",53072,52985,46109,22739,52326}}}),
+o(202780,{description="Can be found on the seaside.",maps={245,249},requireSkill=356,sym={{"gather","itemID",53070,52985,46109,22739,52326}}}),
+o(202777,{description="Can be found in inland waterways.",maps={241},requireSkill=356,sym={{"gather","itemID",53064,46109,22739,52326}}}),
+o(202776,{coords={1980291003300,1980412002980,1980526001730,1980608002590,1980696006890},requireSkill=356,sym={{"gather","itemID",53063,46109,22739,52326}}}),
 o(207734,{coords={1980524007700,2410410007910},requireSkill=356,sym={{"gather","itemID",52325}}}),
-o(207724,{maps={245},requireSkill=356,sym={{"gather","itemID",52985,67597,22739,52326}}})}})}}),
+o(207724,{maps={245},requireSkill=356,sym={{"gather","itemID",52985,46109,67597,22739,52326}}})}})}}),
 x(5,{awp=50004,requireSkill=356,g={
 h(-12,{requireSkill=356,g={
 ach(6839,{requireSkill=356}),
@@ -4664,7 +4740,8 @@ r(193309,{requireSkill=182,skillID=2550}),
 i(136413,{requireSkill=182}),
 crit(61506,{achID=18837,awp=100107,id=4,providers={{"s",193309}},requireSkill=182})}})}}),
 ah(193303,{maps={634},providers={{"o",244777}},requireSkill=182,type="s",g={
-q(40029,{cost={{"i",124104,20}},lvl=10,qs=129120,requireSkill=182,g={
+q(40029,{lvl=10,qs=129120,requireSkill=182,g={
+qo(1,{cost={{"i",124104,20}},requireSkill=182}),
 r(193301,{requireSkill=182,skillID=2550})}}),
 q(40030,{lvl=10,qs=129138,requireSkill=182,sourceQuest=40029}),
 q(40031,{coords=6270429003380,lvl=10,qg=92464,requireSkill=182,sourceQuest=40030,g={
@@ -4677,7 +4754,8 @@ q(40033,{coords=6270429003380,cost={{"i",124104,20}},lvl=10,qg=92464,requireSkil
 r(193303,{requireSkill=182,skillID=2550}),
 crit(61504,{achID=18837,awp=100107,id=5,providers={{"s",193303}},requireSkill=182})}})}}),
 ah(193300,{maps={650},providers={{"o",241641}},requireSkill=182,type="s",g={
-q(40024,{cost={{"i",124103,20}},lvl=10,qs=129119,requireSkill=182,g={
+q(40024,{lvl=10,qs=129119,requireSkill=182,g={
+qo(1,{cost={{"i",124103,20}},requireSkill=182}),
 r(193298,{requireSkill=182,skillID=2550})}}),
 q(40025,{lvl=10,qs=129137,requireSkill=182,sourceQuest=40024}),
 q(40026,{coords=6270429003380,lvl=10,qg=92464,requireSkill=182,sourceQuest=40025,g={
@@ -4804,7 +4882,8 @@ i(160299,{requireSkill=182,spellID=271196})}})}}),
 ah(252417,{maps={896},providers={{"o",276238}},requireSkill=182,type="s",g={
 q(48762,{coords=11610704500513,description="Requires 50 Kul Tiran Herbalism.",isBreadcrumb=1,lvl=10,nextQuests={51376},qg=136096,r=2,requireSkill=182}),
 q(51446,{coords=11650422003560,description="Requires 50 Zandalari Herbalism.",isBreadcrumb=1,lvl=10,nextQuests={51376},qg=122704,r=1,requireSkill=182}),
-q(51376,{coords=8960206104561,cost={{"i",152546,7}},lvl=10,qg=136141,requireSkill=182,sourceQuests={48762,51446},sqreq=1,g={
+q(51376,{coords=8960206104561,lvl=10,qg=136141,requireSkill=182,sourceQuests={48762,51446},sqreq=1,g={
+qo(1,{cost={{"i",152546,7}},requireSkill=182}),
 r(252416,{requireSkill=182,skillID=2549})}}),
 q(48763,{description="This can drop from |cFFFFD700Winter's Kiss|r at any herbalism level. You can only turn it in at Level 150 Kul Tiran / Zandalari Herbalism.",lvl=10,qs=160064,requireSkill=182,sourceQuest=51376,g={
 r(252417,{requireSkill=182,skillID=2549}),
@@ -4939,9 +5018,11 @@ pn(59620,{cost={{"c",2034,1}},requireSkill=182})}}),
 h(-45,{requireSkill=182,g={
 q(70364,{coords=20220574006580,description="This quest can only be picked up PRIOR to learning Dragon Isles Herbalism.",lc={1,"spellID",366242,"questID",72243},lvl=10,qg=192010,requireSkill=182}),
 q(72243,{coords=20220768003400,description="This quest can only be picked up PRIOR to learning Dragon Isles Herbalism.",lc={1,"spellID",366242,"questID",70364},lvl=10,qg=192549,requireSkill=182}),
-q(70026,{coords=20220768003400,cost={{"i",197755,5}},lvl=10,qg=192549,requireSkill=182}),
+q(70026,{coords=20220768003400,lvl=10,qg=192549,requireSkill=182,g={
+qo(1,{cost={{"i",197755,5}},requireSkill=182})}}),
 q(70253,{coords=20230584005000,qg=194839,requireSkill=182}),
-q(70190,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qg=193110,repeatable=1,requireSkill=182,sourceQuest=69979,g={
+q(70190,{coords=20230518003300,lvl=10,qg=193110,repeatable=1,requireSkill=182,sourceQuest=69979,g={
+qo(1,{cost={{"i",191784,1}},requireSkill=182}),
 i(190456,{b=1})}}),
 q(70614,{coords=21120382006860,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qg=185549,requireSkill=182,sharedDescription="Requires 25 Skill.",g={
 i(199115,{b=1,isWeekly=1,requireSkill=182,spellID=386533})}}),
@@ -5606,9 +5687,11 @@ pn(34892,{cost={{"c",2028,1}},requireSkill=773})}}),
 h(-45,{requireSkill=773,g={
 q(70361,{coords=20220571005820,description="This quest can only be picked up PRIOR to learning Dragon Isles Inscription.",lc={1,"spellID",366251,"questID",72244},lvl=10,qg=198125,requireSkill=773}),
 q(72244,{coords=20220761003550,description="This quest can only be picked up PRIOR to learning Dragon Isles Inscription.",lc={1,"spellID",366251,"questID",70361},lvl=10,qg=198380,requireSkill=773}),
-q(70031,{coords=20220571005820,cost={{"i",191233,1}},lvl=10,qg=198125,requireSkill=773}),
+q(70031,{coords=20220571005820,lvl=10,qg=198125,requireSkill=773,g={
+qo(1,{cost={{"i",191233,1}},requireSkill=773})}}),
 q(70254,{coords=20240402006440,qg=194840,requireSkill=773}),
-q(70188,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qg=193110,repeatable=1,requireSkill=773,sourceQuest=69979,g={
+q(70188,{coords=20230518003300,lvl=10,qg=193110,repeatable=1,requireSkill=773,sourceQuest=69979,g={
+qo(1,{cost={{"i",191784,1}},requireSkill=773}),
 i(190456,{b=1})}}),
 q(66945,{coords=21120366006260,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qg=191000,qi=194451,requireSkill=773,g={
 i(198607,{b=1,isWeekly=1,requireSkill=773,spellID=384426})}}),
@@ -5930,7 +6013,8 @@ q(40523,{coords=6270403003470,lvl=10,qg=93526,requireSkill=755,g={
 r(195116,{collectible=false,requireSkill=755,rwp=80001,u=2}),
 r(264546,{awp=80001,requireSkill=755}),
 r(382975,{awp=80001,requireSkill=755,skillID=2518})}}),
-q(40529,{coords=6270402003460,cost={{"i",129100,5}},lvl=10,qg=93526,requireSkill=755,sourceQuest=40523,g={
+q(40529,{coords=6270402003460,lvl=10,qg=93526,requireSkill=755,sourceQuest=40523,g={
+qo(1,{cost={{"i",129100,5}},requireSkill=755}),
 r(195850,{learnedAt=20,requireSkill=755,skillID=2518})}}),
 q(40530,{coords=6270402003460,lvl=10,qg=93526,requireSkill=755,sourceQuest=40529}),
 q(40531,{coords=6270402003460,lvl=10,qg=93526,requireSkill=755,sourceQuest=40530,g={
@@ -6122,9 +6206,11 @@ ach(18941,{requireSkill=755})}}),
 h(-45,{requireSkill=755,g={
 q(70365,{coords=20220254005420,description="This quest can only be picked up PRIOR to learning Dragon Isles Jewelcrafting.",lc={1,"spellID",366250,"questID",72247},lvl=10,qg=192121,requireSkill=755}),
 q(72247,{coords=20220762003360,description="This quest can only be picked up PRIOR to learning Dragon Isles Jewelcrafting.",lc={1,"spellID",366250,"questID",70365},lvl=10,qg=198398,requireSkill=755}),
-q(70032,{coords={20220254005420,20230653002530},cost={{"i",193037,1}},lvl=10,qgs={190103,192121},requireSkill=755}),
+q(70032,{coords={20220254005420,20230653002530},lvl=10,qgs={190103,192121},requireSkill=755,g={
+qo(1,{cost={{"i",193037,1}},requireSkill=755})}}),
 q(70255,{coords=20240462004080,qg=194841,requireSkill=755}),
-q(70189,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qg=193110,repeatable=1,requireSkill=755,sourceQuest=69979,g={
+q(70189,{coords=20230518003300,lvl=10,qg=193110,repeatable=1,requireSkill=755,sourceQuest=69979,g={
+qo(1,{cost={{"i",191784,1}},requireSkill=755}),
 i(190456,{b=1})}}),
 q(66950,{coords=21120368006240,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qg=191004,requireSkill=755,g={
 i(194449,{requireSkill=755}),
@@ -6447,12 +6533,30 @@ ach(18899,{awp=100107,requireSkill=165,g={
 crit(61658,{achID=18899,id=1,providers={{"i",18258}},requireSkill=165}),
 crit(61659,{achID=18899,id=2,providers={{"i",18258}},requireSkill=165})}})}}),
 h(-45,{requireSkill=165,rwp=40003,u=2,g={
-q(5141,{altQuests={5143,5144},coords=760374006540,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,qg=7866,r=2,requireSkill=165,u=2}),
-q(5145,{altQuests={5146,5148},coords=150626005740,cost={{"i",8165,10},{"i",8204,2},{"i",8203,2}},learnedAt=225,qg=7867,r=1,requireSkill=165,u=2}),
-q(5144,{altQuests={5141,5143},coords=320636007600,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,qg=7868,r=2,requireSkill=165,u=2}),
-q(5146,{altQuests={5145,5148},coords=140282004500,cost={{"i",7077,2},{"i",7079,2},{"i",7075,2},{"i",7081,2}},learnedAt=225,qg=7869,r=1,requireSkill=165,u=2}),
-q(5143,{altQuests={5141,5144},coords=690894004650,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,qg=7870,r=2,requireSkill=165,sourceQuest=2853,u=2}),
-q(5148,{altQuests={5145,5146},coords=2240366003420,cost={{"i",8211,1},{"i",8214,1}},learnedAt=225,qg=7871,r=1,requireSkill=165,sourceQuest=2860,u=2})}})}}),
+q(5141,{altQuests={5143,5144},coords=760374006540,learnedAt=225,qg=7866,r=2,requireSkill=165,u=2,g={
+qo(1,{cost={{"i",8203,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8204,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",8165,10}},requireSkill=165,u=2})}}),
+q(5145,{altQuests={5146,5148},coords=150626005740,learnedAt=225,qg=7867,r=1,requireSkill=165,u=2,g={
+qo(1,{cost={{"i",8203,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8204,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",8165,10}},requireSkill=165,u=2})}}),
+q(5144,{altQuests={5141,5143},coords=320636007600,learnedAt=225,qg=7868,r=2,requireSkill=165,u=2,g={
+qo(1,{cost={{"i",7077,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",7079,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",7075,2}},requireSkill=165,u=2}),
+qo(4,{cost={{"i",7081,2}},requireSkill=165,u=2})}}),
+q(5146,{altQuests={5145,5148},coords=140282004500,learnedAt=225,qg=7869,r=1,requireSkill=165,u=2,g={
+qo(1,{cost={{"i",7077,2}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",7079,2}},requireSkill=165,u=2}),
+qo(3,{cost={{"i",7075,2}},requireSkill=165,u=2}),
+qo(4,{cost={{"i",7081,2}},requireSkill=165,u=2})}}),
+q(5143,{altQuests={5141,5144},coords=690894004650,learnedAt=225,qg=7870,r=2,requireSkill=165,sourceQuest=2853,u=2,g={
+qo(1,{cost={{"i",8211,1}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8214,1}},requireSkill=165,u=2})}}),
+q(5148,{altQuests={5145,5146},coords=2240366003420,learnedAt=225,qg=7871,r=1,requireSkill=165,sourceQuest=2860,u=2,g={
+qo(1,{cost={{"i",8211,1}},requireSkill=165,u=2}),
+qo(2,{cost={{"i",8214,1}},requireSkill=165,u=2})}})}})}}),
 x(2,{awp=20003,requireSkill=165,g={
 h(-12,{awp=100107,requireSkill=165,g={
 ach(18894,{requireSkill=165,g={
@@ -6466,7 +6570,9 @@ q(36176,{description="This item can drop from any Draenor mob.",lvl=10,maps={525
 q(36505,{description="This item can drop from any Draenor mob.",lvl=10,maps={525,535,539,542,543,550},qs=116173,r=1,requireSkill=165})}})}}),
 x(7,{awp=70003,requireSkill=165,g={
 h(-45,{requireSkill=165,g={
-q(39958,{coords=6270354002960,cost={{"i",124115,5},{"i",124113,20}},lvl=10,qg=93523,requireSkill=165,g={
+q(39958,{coords=6270354002960,lvl=10,qg=93523,requireSkill=165,g={
+qo(1,{cost={{"i",124113,20}},requireSkill=165}),
+qo(2,{cost={{"i",124115,5}},requireSkill=165}),
 r(195119,{collectible=false,requireSkill=165,rwp=80001,u=2}),
 r(264590,{awp=80001,requireSkill=165}),
 r(330211,{awp=90001,requireSkill=165,skillID=2526}),
@@ -6490,7 +6596,8 @@ i(130872,{requireSkill=165}),
 i(130875,{requireSkill=165}),
 i(130870,{requireSkill=165})}}),
 q(40196,{coords=6270354002960,lvl=10,qg=93523,requireSkill=165,sourceQuest=40183}),
-q(40197,{coords=6270354002960,cost={{"i",124113,100}},lvl=10,qg=93523,requireSkill=165,sourceQuest=40196}),
+q(40197,{coords=6270354002960,lvl=10,qg=93523,requireSkill=165,sourceQuest=40196,g={
+qo(1,{cost={{"i",124113,100}},requireSkill=165})}}),
 q(41889,{coords=6270354002960,lvl=10,qg=93523,requireSkill=165,sourceQuest=40197,g={
 r(196648,{learnedAt=20,requireSkill=165,skillID=2526}),
 r(196469,{requireSkill=165,u=5}),
@@ -6677,8 +6784,10 @@ q(54481,{coords=11610755001260,lvl=10,qg=136063,r=2,requireSkill=165,rwp=90001,u
 q(54482,{coords=11650441003460,lvl=10,qg=122698,r=1,requireSkill=165,rwp=90001,u=2}),
 q(55227,{awp=80105,coords=11610755001260,description="Requires 150 Kul Tiran Leatherworking.",lvl=50,qg=136063,r=2,requireSkill=165}),
 q(53995,{awp=80105,coords=11650441003460,description="Requires 150 Zandalari Leatherworking.",lvl=50,qg=122698,r=1,requireSkill=165}),
-q(55228,{awp=80105,coords=11610696002980,cost={{"i",154167,3}},lvl=10,qg=151173,r=2,requireSkill=165,sourceQuest=55227}),
-q(55216,{awp=80105,coords=11650534009250,cost={{"i",154167,3}},lvl=10,qg=151162,r=1,requireSkill=165,sourceQuest=53995}),
+q(55228,{awp=80105,coords=11610696002980,lvl=10,qg=151173,r=2,requireSkill=165,sourceQuest=55227,g={
+qo(1,{cost={{"i",154167,3}},requireSkill=165})}}),
+q(55216,{awp=80105,coords=11650534009250,lvl=10,qg=151162,r=1,requireSkill=165,sourceQuest=53995,g={
+qo(1,{cost={{"i",154167,3}},requireSkill=165})}}),
 q(55229,{awp=80105,coords=11610696002980,lvl=10,qg=151173,r=2,requireSkill=165,sourceQuest=55228}),
 q(55217,{awp=80105,coords=11650534009250,lvl=10,qg=151162,r=1,requireSkill=165,sourceQuest=55216}),
 q(55230,{awp=80105,coords=840426006060,lvl=10,qg=151287,r=2,requireSkill=165,sourceQuest=55229,g={
@@ -6749,9 +6858,11 @@ pn(28542,{cost={{"c",2025,1}},requireSkill=165}),
 pn(28541,{cost={{"c",2025,1}},requireSkill=165})}}),
 h(-45,{requireSkill=165,g={
 q(70362,{coords=20220766003470,description="This quest can only be picked up PRIOR to learning Dragon Isles Leatherworking.",lc={1,"spellID",366249},lvl=10,qg=192048,requireSkill=165}),
-q(70033,{coords={20220579006810,20230394005540,20230808005940,21120290006100},cost={{"i",193386,1}},lvl=10,qgs={192027,192048,195785,196628},requireSkill=165}),
+q(70033,{coords={20220579006810,20230394005540,20230808005940,21120290006100},lvl=10,qgs={192027,192048,195785,196628},requireSkill=165,g={
+qo(1,{cost={{"i",193386,1}},requireSkill=165})}}),
 q(70256,{coords=20230824005060,qg=194842,requireSkill=165}),
-q(70191,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qg=193110,repeatable=1,requireSkill=165,sourceQuest=69979,g={
+q(70191,{coords=20230518003300,lvl=10,qg=193110,repeatable=1,requireSkill=165,sourceQuest=69979,g={
+qo(1,{cost={{"i",191784,1}},requireSkill=165}),
 i(190456,{b=1})}}),
 q(66363,{coords=21120368006360,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qg=191002,requireSkill=165,g={
 i(191780,{requireSkill=165}),
@@ -6781,7 +6892,8 @@ i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428})}}),
 q(75368,{awp=100100,coords=21120365006250,isWeekly=1,lvl=10,maxReputation={2544,5},qg=203516,requireSkill=165,g={
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428}),
 i(204800,{requireSkill=165})}}),
-q(77945,{awp=100200,coords=21120368006310,cost={{"i",193386,3}},isWeekly=1,lvl=10,maxReputation={2544,5},qg=210162,requireSkill=165,g={
+q(77945,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qg=210162,requireSkill=165,g={
+qo(2,{cost={{"i",193386,3}},requireSkill=165}),
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428})}}),
 q(77946,{awp=100200,coords=21120368006310,isWeekly=1,lvl=10,maxReputation={2544,5},qg=210162,requireSkill=165,g={
 i(198613,{b=1,isWeekly=1,requireSkill=165,spellID=384428}),
@@ -7417,9 +7529,11 @@ pn(57260,{cost={{"c",2035,1}},requireSkill=186}),
 pn(57262,{cost={{"c",2035,1}},requireSkill=186}),
 pn(57342,{cost={{"c",2035,1}},requireSkill=186})}}),
 h(-45,{requireSkill=186,g={
-q(70028,{coords=20220763003460,cost={{"i",197754,5}},lvl=10,qg=187261,requireSkill=186}),
+q(70028,{coords=20220763003460,lvl=10,qg=187261,requireSkill=186,g={
+qo(1,{cost={{"i",197754,5}},requireSkill=186})}}),
 q(70258,{coords=20250614007690,qg=194843,requireSkill=186}),
-q(70192,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qg=193110,repeatable=1,requireSkill=186,sourceQuest=69979,g={
+q(70192,{coords=20230518003300,lvl=10,qg=193110,repeatable=1,requireSkill=186,sourceQuest=69979,g={
+qo(1,{cost={{"i",191784,1}},requireSkill=186}),
 i(190456,{b=1})}}),
 q(72156,{coords=21120390005120,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qg=185553,requireSkill=186,sharedDescription="Requires 25 Skill.",g={
 i(199122,{b=1,isWeekly=1,requireSkill=186,spellID=386534})}}),
@@ -7838,9 +7952,11 @@ pn(34689,{cost={{"c",2033,1}},requireSkill=393}),
 pn(34726,{cost={{"c",2033,1}},requireSkill=393})}}),
 h(-45,{requireSkill=393,g={
 q(70363,{coords=20220767003480,description="Do NOT skin any Dragon Isles creatures. This quest can only be picked up PRIOR to learning Dragon Isles Skinning.",lc={1,"spellID",366263},lvl=10,qg=192558,requireSkill=393}),
-q(70034,{coords=20220766003480,cost={{"i",193252,3}},lvl=10,qg=192558,requireSkill=393}),
+q(70034,{coords=20220766003480,lvl=10,qg=192558,requireSkill=393,g={
+qo(1,{cost={{"i",193252,3}},requireSkill=393})}}),
 q(70259,{coords=20220733006970,qg=194844,requireSkill=393}),
-q(70193,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qg=193110,repeatable=1,requireSkill=393,sourceQuest=69979,g={
+q(70193,{coords=20230518003300,lvl=10,qg=193110,repeatable=1,requireSkill=393,sourceQuest=69979,g={
+qo(1,{cost={{"i",191784,1}},requireSkill=393}),
 i(190456,{b=1})}}),
 q(72158,{coords=21120288006040,isDaily=1,isWeekly=1,lvl=10,maxReputation={2544,5},qg=193846,requireSkill=393,sharedDescription="Requires 25 Skill.",g={
 i(199128,{b=1,isWeekly=1,requireSkill=393,spellID=386535})}}),
@@ -8109,7 +8225,8 @@ h(-45,{awp=60002,requireSkill=197,g={
 q(36236,{description="This item can drop from any Draenor mob.",lvl=10,maps={525,535,539,542,543,550},qs=114972,r=2,requireSkill=197}),
 q(36301,{description="This item can drop from any Draenor mob.",lvl=10,maps={525,535,539,542,543,550},qs=114973,r=1,requireSkill=197})}})}}),
 x(7,{awp=70003,requireSkill=197,g={
-q(38944,{coords=6270352003420,cost={{"i",124437,10}},lvl=10,qg=93542,requireSkill=197,g={
+q(38944,{coords=6270352003420,lvl=10,qg=93542,requireSkill=197,g={
+qo(1,{cost={{"i",124437,10}},requireSkill=197}),
 r(195126,{collectible=false,requireSkill=197,rwp=80001,u=2}),
 r(264628,{awp=80001,requireSkill=197}),
 r(330252,{awp=90001,requireSkill=197,skillID=2534}),
@@ -8131,7 +8248,8 @@ i(127286,{requireSkill=197})}}),
 o(242634,{coords=6270355003450,requireSkill=197,g={
 i(127287,{requireSkill=197})}})}}),
 q(38946,{coords=6270352003420,lvl=10,qg=93542,requireSkill=197,sourceQuest=38945}),
-q(38947,{coords=6300600003460,cost={{"i",127037,3}},lvl=10,qg=93967,requireSkill=197,sourceQuest=38946}),
+q(38947,{coords=6300600003460,lvl=10,qg=93967,requireSkill=197,sourceQuest=38946,g={
+qo(1,{cost={{"i",127037,3}},requireSkill=197})}}),
 q(38948,{coords=6300600003460,lvl=10,qg=93967,requireSkill=197,sourceQuest=38946,g={
 i(127039,{requireSkill=197}),
 i(127038,{requireSkill=197})}}),
@@ -8324,7 +8442,8 @@ q(72249,{coords=20220758003320,description="This quest can only be picked up PRI
 q(70366,{coords=20220613007010,description="This quest can only be picked up PRIOR to learning Dragon Isles Tailoring.",lc={1,"spellID",366258,"questID",72249},lvl=10,qg=191894,requireSkill=197}),
 q(70027,{coords=20220614007000,cost={{"i",193497,2}},lvl=10,qg=191894,requireSkill=197}),
 q(70260,{coords=21120279004560,description="Above the Rostrum of Transformation, on a ledge.",qg=194845,requireSkill=197}),
-q(70194,{coords=20230518003300,cost={{"i",191784,1}},lvl=10,qg=193110,repeatable=1,requireSkill=197,sourceQuest=69979,g={
+q(70194,{coords=20230518003300,lvl=10,qg=193110,repeatable=1,requireSkill=197,sourceQuest=69979,g={
+qo(1,{cost={{"i",191784,1}},requireSkill=197}),
 i(190456,{b=1})}}),
 q(66953,{coords=21120366006260,isDaily=1,isWeekly=1,learnedAt=25,lvl=10,maxReputation={2544,5},qg=191000,requireSkill=197,g={
 i(194450,{requireSkill=197}),
