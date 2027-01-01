@@ -778,6 +778,7 @@ L.LOOT_SPEC_DESC_2 = "Dans les donjons, raids et rencontres extérieures en buti
 L.LOOT_SPEC_UNKNOWN = "Spécialisation du butin inconnue"
 L.LOOT_TABLE_CHANCE = "Chance de la table de butin"
 L.LORE = "Histoire"
+L.LOWER = "Inférieur"
 L.MAIN_LIST = "Liste principale"
 L.MAIN_LIST_REQUIRES_REFRESH = "[Ouvrir la liste principale pour mettre à jour la progression]"
 L.MAIN_LIST_SCALE_TOOLTIP = "Utilisez cette option pour personnaliser l’échelle de la liste principale.\n\nDéfaut : 1"
@@ -1385,6 +1386,7 @@ L.UPDATES_PAUSED = "Mises à jour en pause"
 L.UPGRADE = "Amélioration"
 L.UPON_COMPLETION = "Une fois terminé"
 L.UPON_COMPLETION_DESC = "Les quêtes ci-dessus doivent être terminées avant de pouvoir obtenir les choses listées ci-dessous."
+L.UPPER = "Supérieur"
 L.USEFUL_FOR = "Utile pour %s"
 L.USEFUL_FOR_CHECKBOX = "Utile pour"
 L.USEFUL_FOR_CHECKBOX_TOOLTIP = "Affiche les personnages qui n'ont pas appris la recette et dont le métier et le niveau de compétence enregistrés remplissent ses conditions. Les niveaux de métier sont mis en cache lorsque vous vous connectez avec chaque personnage et ouvrez sa fenêtre de métier."
@@ -1450,6 +1452,10 @@ localize(_.CategoryNames, {
 	[798] = "Calligraphie d’épaule",
 })
 localize(L.HEADER_NAMES, {
+	[-2] = (L.EAST),
+	[-3] = (L.NORTH),
+	[-4] = (L.SOUTH),
+	[-5] = (L.WEST),
 	[-6] = "Races alliées",
 	[-9] = "Armure ancestrale",
 	[-11] = "Nouveau personnage",
@@ -1539,6 +1545,9 @@ localize(L.HEADER_NAMES, {
 	[-348] = "Marchande d’équipement mythique",
 	[-349] = "Capitaines",
 	[-350] = "Les quatre cavaliers",
+	[-355] = (DUNGEON_FLOOR_DIREMAUL5.." (" .. L.EAST ..")"),
+	[-356] = (DUNGEON_FLOOR_DIREMAUL1.." (" .. L.NORTH ..")"),
+	[-357] = (DUNGEON_FLOOR_DIREMAUL2.." (" .. L.WEST ..")"),
 	[-361] = "Cimetière",
 	[-362] = "Librairie",
 	[-363] = "Armurerie",
@@ -1888,9 +1897,11 @@ localize(ObjectNames, {
 	[10076] = "Coupe de divination",
 	[11713] = "Amanite phalloïde",
 	[11714] = "Pédoncule d'amanite",
+	[12654] = "Relique de Mathystra",
 	[12666] = "Tome du Crépuscule",
 	[13359] = "Figurine de chat",
 	[13360] = "Relique de Mathystra",
+	[13872] = "Relique de Mathystra",
 	[13891] = "Fleur de serpent",
 	[13949] = "Coffre de fer",
 	[16393] = "Flamme antique",
@@ -8753,6 +8764,7 @@ localize(ObjectNames, {
 	[376982] = "Mensonge des Aspects",
 	[376983] = "Don des Incarnations",
 	[376984] = "La voie Primordiale",
+	[376990] = "Lanterne de Karkut",
 	[377009] = "Pile de coquilles imprégnées de vent",
 	[377012] = "Charbon cendréclat",
 	[377014] = "Pile de coquilles imprégnées d’eau",
@@ -8840,6 +8852,7 @@ localize(ObjectNames, {
 	[378047] = "Coffret d’émeraude",
 	[378052] = "Cocon en soie d’araignée",
 	[378054] = "Bière des baïnes",
+	[378056] = "Promenalgue luisante",
 	[378088] = "Fleur cristalline",
 	[378175] = "Étrange cristal de glace",
 	[378176] = "Drakmousse",
@@ -8847,6 +8860,7 @@ localize(ObjectNames, {
 	[378281] = "Écaille d’argent",
 	[378286] = "Console du bastion de Tyr",
 	[378348] = "Fleur de soleil",
+	[378351] = "Promenalgue luisante",
 	[378420] = "Console de forge",
 	[378434] = "Nid étrange",
 	[378449] = "Écaille d’argent",
@@ -9130,6 +9144,8 @@ localize(ObjectNames, {
 	[381739] = "Carte du val Brumeux",
 	[381740] = "Carte du val Brumeux",
 	[381741] = "Carte du val Brumeux",
+	[381907] = "Encens rohart",
+	[381908] = "Offrande de poisson",
 	[381911] = "Fragment lointain",
 	[381917] = "Trousse de premiers soins",
 	[381957] = "Pavot à bulle luxuriant",

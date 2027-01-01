@@ -1914,20 +1914,20 @@ ach(17497,{requireSkill=164,rwp=100007,sourceQuests={5283,5301},sqreq=1,u=2}),
 ach(17496,{requireSkill=164,rwp=100007,sourceQuests={5284,5302},sqreq=1,u=2}),
 ach(18853,{awp=100107,providers={{"i",207011}},requireSkill=164})}}),
 h(-45,{requireSkill=164,g={
-q(5283,{altQuests={5284,5301,5302},coords=870502004260,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",qg=5164,r=2,requireSkill=164,rwp=40003,u=2,g={
+q(5283,{altQuests={5284,5301,5302},coords=870502004260,description="You must have asked Myolor Sunderfury about armorsmithing to be offered this quest.\n\nUpon finishing this quest, you will become an Armorsmith and be locked out of becoming a Weaponsmith.",learnedAt=225,qg=5164,r=2,requireSkill=164,rwp=40003,u=2,g={
 qo(1,{cost={{"i",7937,4}},requireSkill=164,u=2}),
 qo(2,{cost={{"i",7936,2}},requireSkill=164,u=2}),
 qo(3,{cost={{"i",7935,1}},requireSkill=164,u=2})}}),
-q(5301,{altQuests={5283,5284,5302},coords=850798002380,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",qg=11177,r=1,requireSkill=164,rwp=40003,u=2,g={
+q(5301,{altQuests={5283,5284,5302},coords=850798002380,description="You must have asked Krathok Moltenfist about armorsmithing to be offered this quest.\n\nUpon finishing this quest, you will become an Armorsmith and be locked out of becoming a Weaponsmith.",learnedAt=225,qg=11177,r=1,requireSkill=164,rwp=40003,u=2,g={
 qo(1,{cost={{"i",7937,4}},requireSkill=164,u=2}),
 qo(2,{cost={{"i",7936,2}},requireSkill=164,u=2}),
 qo(3,{cost={{"i",7935,1}},requireSkill=164,u=2})}}),
-q(5284,{altQuests={5283,5301,5302},coords=870498004500,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",qg=11146,r=2,requireSkill=164,rwp=40003,u=2,g={
+q(5284,{altQuests={5283,5301,5302},coords=870498004500,description="You must have asked Myolor Sunderfury about weaponsmithing to be offered this quest.\n\nUpon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",learnedAt=200,qg=11146,r=2,requireSkill=164,rwp=40003,u=2,g={
 qo(1,{cost={{"i",3853,4}},requireSkill=164,u=2}),
 qo(2,{cost={{"i",3855,4}},requireSkill=164,u=2}),
 qo(3,{cost={{"i",7941,2}},requireSkill=164,u=2}),
 qo(4,{cost={{"i",7945,2}},requireSkill=164,u=2})}}),
-q(5302,{altQuests={5283,5284,5301},coords=850796002360,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",qg=11178,r=1,requireSkill=164,rwp=40003,u=2,g={
+q(5302,{altQuests={5283,5284,5301},coords=850796002360,description="You must have asked Krathok Moltenfist about weaponsmithing to be offered this quest.\n\nUpon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",learnedAt=200,qg=11178,r=1,requireSkill=164,rwp=40003,u=2,g={
 qo(1,{cost={{"i",3853,4}},requireSkill=164,u=2}),
 qo(2,{cost={{"i",3855,4}},requireSkill=164,u=2}),
 qo(3,{cost={{"i",7941,2}},requireSkill=164,u=2}),
@@ -4213,25 +4213,25 @@ crit(845,{achID=1516,id=2})}}),
 ach(1517,{maps={114,115,116,117,119,127},requireSkill=356,g={
 crit(5690,{achID=1516,id=12})}}),
 h(-647,{requireSkill=356,g={
-o(192051,{description="Can be found on the seaside.",maps={114},requireSkill=356,sym={{"gather","itemID",41805,37705,44505,40199,44475}},g={
+o(192051,{description="Can be found on the seaside.",maps={114},requireSkill=356,sym={{"gather","itemID",41805,37705,44505,40199,44475,46109}},g={
 crit(5278,{achID=1517,id=2})}}),
-o(192053,{coords={1140311006760,1140335006660,1150501006970,1170829009030},description="Have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",requireSkill=356,sym={{"gather","itemID",41800,37705,44505,40199,44475}},g={
+o(192053,{coords={1140311006760,1140335006660,1150501006970,1170829009030},description="Have shared spawn with Moonglow Cuttlefish Schools. Borean Tundra have most schools.",requireSkill=356,sym={{"gather","itemID",41800,37705,44505,40199,44475,46109}},g={
 crit(5279,{achID=1517,id=3})}}),
-o(192048,{coords={1150401006770,1150899003850,1150910002860,1150920006900,1150928005820,1150929004820},requireSkill=356,sym={{"gather","itemID",41807,37705,44505,40199,44475}},g={
+o(192048,{coords={1150401006770,1150899003850,1150910002860,1150920006900,1150928005820,1150929004820},requireSkill=356,sym={{"gather","itemID",41807,37705,44505,40199,44475,46109}},g={
 crit(5280,{achID=1517,id=4})}}),
-o(192049,{description="Can be found in inland waters.",maps={117},requireSkill=356,sym={{"gather","itemID",41810,37705,44703,44505,40199,44475}},g={
+o(192049,{description="Can be found in inland waters.",maps={117},requireSkill=356,sym={{"gather","itemID",41810,37705,44703,44505,40199,44475,46109}},g={
 crit(5281,{achID=1517,id=5})}}),
-o(192050,{description="Can be found in inland waters.",maps={116},requireSkill=356,sym={{"gather","itemID",41809,37705,44505,40199,44475}},g={
+o(192050,{description="Can be found in inland waters.",maps={116},requireSkill=356,sym={{"gather","itemID",41809,37705,44505,40199,44475,46109}},g={
 crit(5282,{achID=1517,id=6})}}),
-o(192059,{maps={127},requireSkill=356,sym={{"gather","itemID",41814,37705,44505,40199,44475}},g={
+o(192059,{maps={127},requireSkill=356,sym={{"gather","itemID",41814,37705,44505,40199,44475,46109}},g={
 crit(5283,{achID=1517,id=7})}}),
-o(192052,{description="Schools can be found on the seaside.",maps={114,115,116,117},requireSkill=356,sym={{"gather","itemID",41802,37705,44505,40199,44475}},g={
+o(192052,{description="Schools can be found on the seaside.",maps={114,115,116,117},requireSkill=356,sym={{"gather","itemID",41802,37705,44505,40199,44475,46109}},g={
 crit(5284,{achID=1517,id=8})}}),
-o(192054,{coords={1140311006760,1140335006660,1150501006970,1170829009030},description="Have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",requireSkill=356,sym={{"gather","itemID",41801,37705,44505,40199,44475}},g={
+o(192054,{coords={1140311006760,1140335006660,1150501006970,1170829009030},description="Have shared spawn with Deep Sea Monsterbelly Schools. Borean Tundra have most schools.",requireSkill=356,sym={{"gather","itemID",41801,37705,44505,40199,44475,46109}},g={
 crit(5285,{achID=1517,id=9})}}),
-o(192046,{coords=1140516004500,requireSkill=356,sym={{"gather","itemID",41806,37705,44505,40199,44475}},g={
+o(192046,{coords=1140516004500,requireSkill=356,sym={{"gather","itemID",41806,37705,44505,40199,44475,46109}},g={
 crit(5286,{achID=1517,id=10})}}),
-o(192057,{maps={119},requireSkill=356,sym={{"gather","itemID",41813,37705,44505,45902,40199,44475}},g={
+o(192057,{maps={119},requireSkill=356,sym={{"gather","itemID",41813,37705,44505,45902,40199,44475,46109}},g={
 crit(5287,{achID=1517,id=11})}}),
 o(194479,{maps={114},requireSkill=356,sym={{"gather","itemID",45905,46109}}})}})}}),
 x(4,{awp=40003,requireSkill=356,g={
@@ -4246,14 +4246,14 @@ s(22167,45992,{b=1,f=57,requireSkill=356,spellID=59731}),
 i(67410,{requireSkill=356}),
 i(67388,{f=51,requireSkill=356})}}),
 h(-647,{requireSkill=356,g={
-o(202778,{coords={2070272003480,2070683006990,2070694006810,2070718006310,2070768004190},description="Can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",requireSkill=356,sym={{"gather","itemID",53065,22739,52326}}}),
-o(202779,{description="Can be found in inland waterways.",maps={249},requireSkill=356,sym={{"gather","itemID",53066,22739,52326}}}),
-o(208311,{awp=40300,description="Can be found on the seaside.",maps={241},requireSkill=356,sym={{"gather","itemID",53072,52985,22739,52326}}}),
-o(202780,{description="Can be found on the seaside.",maps={245,249},requireSkill=356,sym={{"gather","itemID",53070,52985,22739,52326}}}),
-o(202777,{description="Can be found in inland waterways.",maps={241},requireSkill=356,sym={{"gather","itemID",53064,22739,52326}}}),
-o(202776,{coords={1980291003300,1980412002980,1980526001730,1980608002590,1980696006890},requireSkill=356,sym={{"gather","itemID",53063,22739,52326}}}),
+o(202778,{coords={2070272003480,2070683006990,2070694006810,2070718006310,2070768004190},description="Can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",requireSkill=356,sym={{"gather","itemID",53065,46109,22739,52326}}}),
+o(202779,{description="Can be found in inland waterways.",maps={249},requireSkill=356,sym={{"gather","itemID",53066,46109,22739,52326}}}),
+o(208311,{awp=40300,description="Can be found on the seaside.",maps={241},requireSkill=356,sym={{"gather","itemID",53072,52985,46109,22739,52326}}}),
+o(202780,{description="Can be found on the seaside.",maps={245,249},requireSkill=356,sym={{"gather","itemID",53070,52985,46109,22739,52326}}}),
+o(202777,{description="Can be found in inland waterways.",maps={241},requireSkill=356,sym={{"gather","itemID",53064,46109,22739,52326}}}),
+o(202776,{coords={1980291003300,1980412002980,1980526001730,1980608002590,1980696006890},requireSkill=356,sym={{"gather","itemID",53063,46109,22739,52326}}}),
 o(207734,{coords={1980524007700,2410410007910},requireSkill=356,sym={{"gather","itemID",52325}}}),
-o(207724,{maps={245},requireSkill=356,sym={{"gather","itemID",52985,67597,22739,52326}}})}})}}),
+o(207724,{maps={245},requireSkill=356,sym={{"gather","itemID",52985,46109,67597,22739,52326}}})}})}}),
 x(5,{awp=50004,requireSkill=356,g={
 h(-12,{requireSkill=356,g={
 ach(6839,{requireSkill=356}),

@@ -793,6 +793,7 @@ L.LOOT_SPEC_DESC_2 = "En mazmorras, bandas o encuentros de mundo con botín pers
 L.LOOT_SPEC_UNKNOWN = "Especialización de botín desconocida"
 L.LOOT_TABLE_CHANCE = "Probabilidad en la tabla de botín"
 L.LORE = "Trasfondo"
+L.LOWER = "Inferior"
 L.MAIN_LIST = "Lista Principal"
 L.MAIN_LIST_REQUIRES_REFRESH = "[Haga clic para actualizar el progreso]"
 L.MAIN_LIST_SCALE_TOOLTIP = "Usa esto para personalizar la escala de la Lista Principal.\n\nPor defecto: 1"
@@ -1414,6 +1415,7 @@ L.UPDATES_PAUSED = "Actualizaciones pausadas"
 L.UPGRADE = "Mejora"
 L.UPON_COMPLETION = "Al finalizar"
 L.UPON_COMPLETION_DESC = "Las misiones anteriores deben completarse antes de poder completar las cosas que se enumeran a continuación."
+L.UPPER = "Superior"
 L.USEFUL_FOR = "Útil para %s"
 L.USEFUL_FOR_CHECKBOX = "Útil para"
 L.USEFUL_FOR_CHECKBOX_TOOLTIP = "Muestra los personajes que no han aprendido la receta y cuya profesión y nivel de habilidad guardados cumplen sus requisitos. Los niveles de profesión se guardan al conectarte con cada personaje y abrir su ventana de profesión."
@@ -1478,6 +1480,10 @@ localize(_.CategoryNames, {
 	[798] = "Inscripción de hombro",
 })
 localize(L.HEADER_NAMES, {
+	[-2] = (L.EAST),
+	[-3] = (L.NORTH),
+	[-4] = (L.SOUTH),
+	[-5] = (L.WEST),
 	[-6] = "Razas aliadas",
 	[-9] = "Armadura dinástica",
 	[-10] = "Historia",
@@ -1621,6 +1627,9 @@ localize(L.HEADER_NAMES, {
 	[-348] = "Vendedor de banda mítica",
 	[-349] = "Capitanes",
 	[-350] = "Los Cuatro Jinetes",
+	[-355] = (DUNGEON_FLOOR_DIREMAUL5.." (" .. L.EAST ..")"),
+	[-356] = (DUNGEON_FLOOR_DIREMAUL1.." (" .. L.NORTH ..")"),
+	[-357] = (DUNGEON_FLOOR_DIREMAUL2.." (" .. L.WEST ..")"),
 	[-367] = "Defensores Atal'ai",
 	[-368] = "Asaltar la Ciudadela",
 	[-369] = "Los Talleres de la Peste",
@@ -2076,9 +2085,11 @@ localize(ObjectNames, {
 	[10076] = "Cuenco de visión",
 	[11713] = "Oronja verde",
 	[11714] = "Boleto rudo",
+	[12654] = "Reliquia de Mathystra",
 	[12666] = "Escrito Crepuscular",
 	[13359] = "Figura de un gato",
 	[13360] = "Reliquia de Mathystra",
+	[13872] = "Reliquia de Mathystra",
 	[13891] = "Reptilia",
 	[13949] = "Cofre de hierro",
 	[16393] = "Llama antigua",
@@ -8931,6 +8942,7 @@ localize(ObjectNames, {
 	[376982] = "Mentira de los Aspectos",
 	[376983] = "Don de las Encarnaciones",
 	[376984] = "La senda primigenia",
+	[376990] = "Farol de Karkut",
 	[377009] = "Pila de caparazones imbuidos de viento",
 	[377012] = "Carbón de fragmento cenizo",
 	[377014] = "Pila de proyectiles imbuidos de agua",
@@ -9017,6 +9029,7 @@ localize(ObjectNames, {
 	[378046] = "Tesoro Tronaforjado",
 	[378052] = "Capullo de seda de araña",
 	[378054] = "Bebida de mareaviva",
+	[378056] = "Algaerrante titilante",
 	[378088] = "Flor cristalina",
 	[378175] = "Cristal de hielo extraño",
 	[378176] = "Dracomusgo",
@@ -9024,6 +9037,7 @@ localize(ObjectNames, {
 	[378281] = "Escama de plata",
 	[378286] = "Consola de Tyrhold",
 	[378348] = "Flor de luz solar",
+	[378351] = "Algaerrante titilante",
 	[378420] = "Consola de forja",
 	[378434] = "Nido extraño",
 	[378449] = "Escama de plata",
@@ -9307,6 +9321,8 @@ localize(ObjectNames, {
 	[381739] = "Mapa del Valle Calígine",
 	[381740] = "Mapa del Valle Calígine",
 	[381741] = "Mapa del Valle Calígine",
+	[381907] = "Incienso colmillarr",
+	[381908] = "Ofrenda de pescado",
 	[381911] = "Fragmento arrojado lejos",
 	[381917] = "Botiquín de primeros auxilios",
 	[381957] = "Amapola burbuja exuberante",
