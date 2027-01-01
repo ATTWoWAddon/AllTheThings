@@ -512,9 +512,9 @@ class HarvesterTests(GeneratorTestCase):
             named = Path("Named/Achievements.txt")
             raw.parent.mkdir()
             named.parent.mkdir()
-            source = "\ufeff1.0.0.1\r\n7@@@  Étoile  \n8@@@--\r\n1.0.0.2\n7@@@光  \t".encode("utf-8")
+            source = "\ufeff1.0.0.1\r\n7@@@  Étoile  \n8@@@--\r\n1.0.0.2\n7@@@光@@@月  \t".encode("utf-8")
             raw.write_bytes(source)
-            expected = "1.0.0.1\n7@@@光  \t \\\\   Étoile\n8@@@\n1.0.0.2\n".encode("utf-8")
+            expected = "1.0.0.1\n7@@@光@@@月  \t \\\\   Étoile\n8@@@\n1.0.0.2\n".encode("utf-8")
             self.assert_stable(
                 lambda: legacy["create_named_file"](harvester.Achievements),
                 {raw: source, named: expected},
@@ -929,6 +929,21 @@ class HarvesterIOTests(GeneratorTestCase):
             {"id": "202", "name": "Second"}, {"id": "202", "name": "New  "},
         ])
 
+    def test_backfill_does_not_leave_a_blank_record_at_eof(self):
+        """Moving the only later row must not require a second pass to fix its separator."""
+        Path("Builds.txt").write_bytes(b"3.80.1.68318\n12.1.0.68301\n")
+        raw = Path("Raw/Currencies.txt")
+        raw.parent.mkdir()
+        raw.write_bytes(b"12.1.0.68301\r\n\r\n101@@@Value")
+        with (
+            patch.object(harvester, "things_version", return_value=[harvester.Currencies]),
+            patch.object(harvester, "get_thing_data", return_value=["101@@@Value\n"]),
+        ):
+            self.assert_stable(
+                lambda: harvester.add_latest_data("3.80.1.68318"),
+                {raw: b"3.80.1.68318\n101@@@Value\n12.1.0.68301\n"},
+            )
+
     def test_recipe_split_reads_skill_lists_without_editing_them(self):
         """Use BOM-prefixed skill IDs and an unterminated last recipe in both trees."""
         for flavor, suffix in (("Retail", ""), ("Forever", " - Forever")):
@@ -942,7 +957,7 @@ class HarvesterIOTests(GeneratorTestCase):
                     raw / "SkillLines.txt": b"\xef\xbb\xbf7@@@Alchemy\r\n8@@@Skip",
                     excluded / "SkillLines.txt": b"\xef\xbb\xbf8@@@Keep  \r\n",
                     excluded / "SkillLineOther.txt": b"\xef\xbb\xbf9@@@Special\t",
-                    raw / "Recipes.txt": b"\xef\xbb\xbf1.60.1.69876\r\n22@@@7\r\n11@@@7\n33@@@9",
+                    raw / "Recipes.txt": b"\xef\xbb\xbf1.60.1.69876\r\n\r\n22@@@7\r\n11@@@7\n33@@@9",
                 }
                 for path, data in inputs.items():
                     path.write_bytes(data)
@@ -1167,16 +1182,31 @@ class HarvesterIOTests(GeneratorTestCase):
             path.write_bytes(data)
         with (
             patch.object(harvester.Thing, "__subclasses__", return_value=[harvester.Quests]),
-            patch.object(quests, "get_name", return_value="星  ") as lookup,
+            patch.object(quests, "get_name", return_value="星@@@月  ") as lookup,
         ):
             self.assert_stable(
                 lambda: harvester.create_missing_files("Retail"),
                 inputs | {
-                    report: "7.3.0.24473\nq(4),\t-- Old\nq(5),\t-- 星\n".encode("utf-8"),
-                    cache: "4@@@Old\n5@@@星  \n".encode("utf-8"),
+                    report: "7.3.0.24473\nq(4),\t-- Old\nq(5),\t-- 星@@@月\n".encode("utf-8"),
+                    cache: "4@@@Old\n5@@@星@@@月  \n".encode("utf-8"),
                 },
             )
             lookup.assert_called_once_with("", "5")
+
+    def test_delimiter_in_final_label_survives_parsing_and_annotation(self):
+        """Only structural delimiters split fields. A repeated marker can be label text."""
+        raw = Path("Raw/Items.txt")
+        raw.parent.mkdir()
+        raw.write_bytes(b"12.1.0.68412\r\n7@@@A@@@B")
+        data = harvester.create_patch_dict_from_raw(harvester.Items, "Retail")
+        self.assertEqual(data["12.1.0.68412"], [{"id": "7", "name": "A@@@B"}])
+        report = self.directory / ".contrib/.db/standard/00 - Missing DB/99 - Midnight/MissingItems.txt"
+        report.parent.mkdir(parents=True)
+        report.write_bytes(b"12.1.0.68412\n7@@@A@@@B\n")
+        self.assert_stable(
+            lambda: harvester.post_process(harvester.Items, "Retail"),
+            {report: b"12.1.0.68412\ni(7),\t-- A@@@B\n"},
+        )
 
 
 class ExplorationAndConduitTests(GeneratorTestCase):

@@ -15,8 +15,9 @@ missing final newline. A retry leaves an identical output untouched.
 
 In both Raw and Exclusion trees, spaces and tabs can be part of a label. Keep
 them, the @@@ separators and the order of the records. A bare ID and ID@@@
-are different records. Display reports trim line-end padding and retain their
-internal blank lines, tabs and alternate-name separators.
+are different records. After the last structural separator, any further @@@
+in a name belongs to that name. Display reports trim line-end padding and
+retain their internal blank lines, tabs and alternate-name separators.
 
 Inputs and outputs
 ------------------

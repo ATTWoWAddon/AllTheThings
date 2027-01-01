@@ -94,10 +94,12 @@ def _read_patches(path: Path, thing: type[Thing], flavor: str) -> dict[str, list
     """Read build sections in physical order, keeping bare IDs distinct from empty names."""
     patch_data: dict[str, list[dict[str, Optional[str]]]] = {}
     keys = thing.id_schema()
+    # Split only structural fields. A label can itself contain the marker.
+    last_column = max(1, len(keys) - 1)
     current_patch = "1.0.0.00000"
     with path.open(encoding=RAW_CACHE_READ_ENCODING) as source:
         for line in source:
-            fields = line.removesuffix("\n").split(DELIMITER)
+            fields = line.removesuffix("\n").split(DELIMITER, last_column)
             identifier = fields[0].strip()
             if len(fields) == 1 and not identifier.isdigit():
                 # Empty separators do not start a patch or reset the previous one.
@@ -338,6 +340,9 @@ def sort_raw_file_recipes(flavor: str) -> None:
         print(profession)
         recipe_list: list[str] = []
         for line in raw_lines:
+            if line == "\n":
+                # A separator must not displace the build header of the next spell.
+                continue
             if DELIMITER not in line:
                 recipe_list.append(line)
                 continue
@@ -511,7 +516,7 @@ def write_processed_missing_file(path: Path, lines: list[str]) -> None:
 def _annotate_ids(lines: list[str], prefix: str, labels: dict[str, list[str]]) -> None:
     """Replace bare IDs in place and retain the existing newest-first label convention."""
     for index, line in enumerate(lines):
-        identifier = line.strip()
+        identifier = line.partition(DELIMITER)[0].strip()
         if identifier.isdigit():
             names = " \\\\ ".join(reversed(labels.get(identifier, [])))
             lines[index] = f"{prefix}{identifier}),\t-- {names}"
@@ -525,7 +530,7 @@ def post_process_recipes(flavor: str, *, pending: PendingReports | None = None) 
         for profession in build_profession_dict(flavor):
             path = folder / f"{profession}.txt"
             if path.exists():
-                pending[path] = extract_nth_column(path, 0)
+                pending[path] = read_records(path)
 
     create_dict_from_raw = create_dict_from_raw_forever if flavor == "Forever" else create_dict_from_raw_retail
     spell_dict = create_dict_from_raw("SpellNames.txt", 1)
@@ -548,7 +553,8 @@ def post_process(
     if pending is None:
         if not missing_path.exists():
             return
-        missing_lines = extract_nth_column(missing_path, 0)
+        # Keep already annotated lines whole, including any @@@ in their comments.
+        missing_lines = read_records(missing_path)
     else:
         missing_lines = pending[missing_path]
     if thing == Quests:
@@ -559,7 +565,7 @@ def post_process(
         follower_alliance_dict: dict[str, list[str]] = create_dict_from_raw("Followers.txt", 2)
         creature_dict: dict[str, list[str]] = create_dict_from_raw("Creatures.txt", 1)
         for index, follower_id in enumerate(missing_lines):
-            follower_id = follower_id.strip()
+            follower_id = follower_id.partition(DELIMITER)[0].strip()
             if follower_id.isdigit():
                 missing_lines[index] = f"{thing.new_prefix()}{follower_id}),\t--"
                 name_horde_id = follower_alliance_dict[follower_id][0]
@@ -591,7 +597,7 @@ def post_process(
         pet_dict: dict[str, list[str]] = create_dict_from_raw("Pets.txt", 1)
         creature_dict = create_dict_from_raw("Creatures.txt", 1)
         for index, pet_id in enumerate(missing_lines):
-            pet_id = pet_id.strip()
+            pet_id = pet_id.partition(DELIMITER)[0].strip()
             if pet_id.isdigit():
                 missing_lines[index] = f"{thing.new_prefix()}{pet_id}),\t--"
                 name_id = pet_dict[pet_id][0]
@@ -605,7 +611,7 @@ def post_process(
         item_dict = create_dict_from_raw("Items.txt", 1)
         transmog_dict: dict[str, list[str]] = create_dict_from_raw("Transmog.txt", 1)
         for index, transmog_id in enumerate(missing_lines):
-            transmog_id = transmog_id.strip()
+            transmog_id = transmog_id.partition(DELIMITER)[0].strip()
             if transmog_id.isdigit():
                 name_id = transmog_dict[transmog_id][0]
                 missing_lines[index] = f"{thing.existing_prefixes()[0]}{transmog_id})/{thing.new_prefix()}{name_id}),\t--"
@@ -668,6 +674,9 @@ def _merge_raw_build(
         updated.append(build + "\n")
     updated.extend(difference)
     updated.extend(line for line in lines[insert_at:] if line not in new_rows)
+    # A backfill can expose a formerly internal blank separator at EOF.
+    while updated and updated[-1] == "\n":
+        updated.pop()
     return updated, difference
 
 

@@ -50,9 +50,12 @@ def read_raw_column(path: Path, column: int) -> dict[str, list[str]]:
     labels so names with spaces remain distinguishable across builds.
     """
     values: dict[str, list[str]] = {}
+    # Label caches have one ID and a free-text value. Followers instead
+    # stores two creature IDs, both of which must remain addressable.
+    last_column = len(Followers.id_schema()) - 1 if path.stem == "Followers" else max(1, column)
     with path.open(encoding="utf-8-sig") as source:
         for line in source:
-            fields = line.removesuffix("\n").split(DELIMITER)
+            fields = line.removesuffix("\n").split(DELIMITER, last_column)
             if column < len(fields):
                 values.setdefault(fields[0].strip(), []).append(fields[column])
     return values

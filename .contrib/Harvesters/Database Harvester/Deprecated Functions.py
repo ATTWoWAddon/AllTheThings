@@ -3,6 +3,7 @@
 
 import re
 from TextOutput import read_records, text_output, write_report
+from ThingTypes import read_raw_column
 
 
 def create_raw_file(thing: type[Thing]) -> None:
@@ -44,18 +45,14 @@ def create_named_file(thing: type[Thing]) -> None:
         Mounts,
         Titles,
     ):
-        names: list[str] = extract_nth_column(raw_path, 1)
-        for index, id in enumerate(ids):
-            name_list: list[str] = []
-            ids[index] = ids[index].strip()
-            for raw_index, raw_id in enumerate(raw_ids):
-                if id.strip() == raw_id.strip() and names[raw_index] != "--\n":
-                    name_list.append(names[raw_index].removesuffix("\n"))
-            name_list.reverse()
-            if id.strip().isdigit():
-                ids[index] += DELIMITER + " \\\\ ".join(name_list) + "\n"
-            else:
-                ids[index] += "\n"
+        names = read_raw_column(raw_path, 1)
+        for index, line in enumerate(ids):
+            identifier = line.strip()
+            if identifier.isdigit():
+                # Missing names occupy an empty column. The old "--" sentinel
+                # is omitted from the alternate-name list.
+                labels = (name for name in reversed(names.get(identifier, [])) if name != "--")
+                ids[index] = identifier + DELIMITER + " \\\\ ".join(labels)
         write_report(named_path, ids)
 
 
