@@ -11710,7 +11710,7 @@ q(7321,{coords=14240623001905,lvl=28,qg=2393,r=1,requireSkill=185,sym={{"select"
 qo(1,{cost={{"i",3712,10}},requireSkill=185}),
 qo(2,{cost={{"i",3713,1}},requireSkill=185}),
 r(3400,{itemID=3737,learnedAt=175,requireSkill=185,skillID=2939})}}),
-q(538,{coords=14530771003020,qg=1440,r=2,sourceQuest=337}),
+q(538,{coords=14530771003020,lvl=20,qg=1440,r=2,sourceQuest=337}),
 q(546,{coords=14240621201972,lvl=20,qg=2418,r=1,sourceQuest=527,g={
 qo(1,{crs={232,2244,2260,2261,2264,2265,2266,2267,2268,2269,2270,2305,2335,2360,2387,2403,2404,2427,2428,2448,2449,2450,2451,2503},providers={{"i",3692}}}),
 i(3739,{b=1,f=52})}}),
