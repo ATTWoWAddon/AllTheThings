@@ -631,9 +631,25 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 					q(76587, {	-- Research: Centaur of Ohn'ahran Plains
 						coord = { 69.0, 34.3, OHNAHRAN_PLAINS },
 						groups = {
+							objective(1, {	-- 0/1 Speak with Kaiana
+								provider = { "n", 207960 },	-- Kaiana <Personified Relic>
+								coord = { 66.8, 43.0, OHNAHRAN_PLAINS },
+							}),
 							objective(2, {	-- 0/100% Information Collected
-								provider = { "n", 207994 },	-- Clue Morsel
-								coord = { 70.2, 41.0, OHNAHRAN_PLAINS },
+								description = "Use the extra action button near the Clue Seekers or click a Juicy Clue. Clicking one of the objects summons an Information-Stuffed Clue to kill.",
+								providers = {
+									{ "n", 208088 },	-- Juicy Clue
+									{ "n", 207979 },	-- Clue Seeker
+									{ "n", 207983 },	-- Information-Stuffed Clue
+									{ "o", 404725 },	-- Aylaag Spear
+									{ "o", 416431 },	-- Long-Frayed Jar
+									{ "o", 416432 },	-- Dedication Plaquard
+								},
+								coords = {
+									{ 64.7, 48.4, OHNAHRAN_PLAINS },	-- Aylaag Spear
+									{ 65.2, 44.6, OHNAHRAN_PLAINS },	-- Long-Frayed Jar
+									{ 70.2, 41.0, OHNAHRAN_PLAINS },	-- Dedication Plaquard
+								},
 							}),
 						},
 					}),

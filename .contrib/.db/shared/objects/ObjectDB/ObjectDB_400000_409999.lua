@@ -5144,6 +5144,13 @@ local ObjectDB = ObjectDB; for objectID,objectData in pairs({
 			tw = "染疫的穀物",
 		},
 	},
+[404725] = {
+		readable = "Aylaag Spear",
+		model = 4621367,
+		text = {
+			en = "Aylaag Spear",
+		},
+	},
 [404830] = {
 		readable = "Dusty Chest",
 		model = 196988,
