@@ -734,7 +734,7 @@ root(ROOTS.Holidays, skyriding(applyevent(EVENTS.DRAGONRIDING_CUP, n(DRAGONRIDIN
 					isBreadcrumb = true,
 					repeatable = true,
 				}),
-				q(77839, {	-- The Eastern Kingdoms Cup Introduction
+				q(77839, {	-- The Eastern Kingdoms Cup Circuit
 					sourceQuests = {
 						77840,	-- The Eastern Kingdoms Cup Begins
 						78880,	-- The Eastern Kingdoms Cup Begins
@@ -751,7 +751,80 @@ root(ROOTS.Holidays, skyriding(applyevent(EVENTS.DRAGONRIDING_CUP, n(DRAGONRIDIN
 						{ 60.0, 66.0, STORMWIND_CITY },
 						{ 27.1, 47.1, VALDRAKKEN },
 					},
+					maps = {
+						BADLANDS,
+						BLASTED_LANDS,
+						DEADWIND_PASS,
+						DUN_MOROGH,
+						EASTERN_PLAGUELANDS,
+						ELWYNN_FOREST,
+						LOCH_MODAN,
+						NORTHERN_STRANGLETHORN,
+						REDRIDGE_MOUNTAINS,
+						RUINS_OF_GILNEAS,
+						SEARING_GORGE,
+						THE_CAPE_OF_STRANGLETHORN,
+						TWILIGHT_HIGHLANDS,
+					},
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Gilneas Gambit
+							provider = { "n", 206246 },	-- Bronze Timekeeper
+							coord = { 58.6, 11.6, RUINS_OF_GILNEAS },
+						}),
+						objective(2, {	-- 0/1 Loch Modan Loop
+							provider = { "n", 206461 },	-- Bronze Timekeeper
+							coord = { 47.0, 14.0, LOCH_MODAN },
+						}),
+						objective(3, {	-- 0/1 Searing Slalom
+							provider = { "n", 206618 },	-- Bronze Timekeeper
+							coord = { 73.3, 42.4, SEARING_GORGE },
+						}),
+						objective(4, {	-- 0/1 Twilight Terror
+							provider = { "n", 206764 },	-- Bronze Timekeeper
+							coord = { 34.8, 77.9, TWILIGHT_HIGHLANDS },
+						}),
+						objective(5, {	-- 0/1 Deadwind Derby
+							provider = { "n", 206823 },	-- Bronze Timekeeper
+							coord = { 46.2, 72.2, DEADWIND_PASS },
+						}),
+						objective(6, {	-- 0/1 Elwynn Forest Flash
+							provider = { "n", 206893 },	-- Bronze Timekeeper
+							coord = { 64.7, 48.8, ELWYNN_FOREST },
+						}),
+						objective(7, {	-- 0/1 Gurubashi Gala
+							provider = { "n", 207163 },	-- Bronze Timekeeper
+							coord = { 70.1, 26.6, NORTHERN_STRANGLETHORN },
+						}),
+						objective(8, {	-- 0/1 Ironforge Interceptor
+							provider = { "n", 207173 },	-- Bronze Timekeeper
+							coord = { 74.1, 34.0, DUN_MOROGH },
+						}),
+						objective(9, {	-- 0/1 Blasted Lands Bolt
+							provider = { "n", 207357 },	-- Bronze Timekeeper
+							coord = { 62.7, 26.2, BLASTED_LANDS },
+						}),
+						objective(10, {	-- 0/1 Plagueland Plunge
+							provider = { "n", 207448 },	-- Bronze Timekeeper
+							coord = { 34.8, 37.9, EASTERN_PLAGUELANDS },
+						}),
+						objective(11, {	-- 0/1 Booty Bay Blast
+							provider = { "n", 207455 },	-- Bronze Timekeeper
+							coord = { 40.4, 77.8, THE_CAPE_OF_STRANGLETHORN },
+						}),
+						objective(12, {	-- 0/1 Fuselight Night Flight
+							provider = { "n", 207467 },	-- Bronze Timekeeper
+							coord = { 67.1, 36.7, BADLANDS },
+						}),
+						objective(13, {	-- 0/1 Krazzworks Klash
+							provider = { "n", 207485 },	-- Bronze Timekeeper
+							coord = { 72.9, 27.9, TWILIGHT_HIGHLANDS },
+						}),
+						objective(14, {	-- 0/1 Redridge Rally
+							provider = { "n", 207524 },	-- Bronze Timekeeper
+							coord = { 40.8, 25.0, REDRIDGE_MOUNTAINS },
+						}),
+					},
 				}),
 				dragonridingrace(76469, {	-- Blasted Lands Bolt
 					provider = { "n", 207357 },	-- Bronze Timekeeper
@@ -1495,7 +1568,89 @@ root(ROOTS.Holidays, skyriding(applyevent(EVENTS.DRAGONRIDING_CUP, n(DRAGONRIDIN
 						{ 60.1, 66.2, STORMWIND_CITY },
 						-- #endif
 					},
+					maps = {
+						ASHENVALE,
+						AZSHARA,
+						DESOLACE,
+						DUROTAR,
+						FELWOOD,
+						FERALAS,
+						MOUNT_HYJAL,
+						SILITHUS,
+						SOUTHERN_BARRENS,
+						STONETALON_MOUNTAINS,
+						THOUSAND_NEEDLES,
+						ULDUM,
+						UNGORO_CRATER,
+						WINTERSPRING,
+					},
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Felwood Flyover
+							provider = { "n", 203479 },	-- Bronze Timekeeper
+							coord = { 58.2, 10.8, FELWOOD },
+						}),
+						objective(2, {	-- 0/1 The Winter Wander
+							provider = { "n", 203605 },	-- Bronze Timekeeper
+							coord = { 68.8, 68.0, WINTERSPRING },
+						}),
+						objective(3, {	-- 0/1 Nordrassil Spiral
+							provider = { "n", 203617 },	-- Bronze Timekeeper
+							coord = { 56.7, 28.0, MOUNT_HYJAL },
+						}),
+						objective(4, {	-- 0/1 Hyjal Hotfoot
+							provider = { "n", 203626 },	-- Bronze Timekeeper
+							coord = { 22.0, 54.3, MOUNT_HYJAL },
+						}),
+						objective(5, {	-- 0/1 The Azshara Rocketway Ride
+							provider = { "n", 203657 },	-- Bronze Timekeeper
+							coord = { 67.2, 26.2, AZSHARA },
+						}),
+						objective(6, {	-- 0/1 Ashenvale Ambit
+							provider = { "n", 203712 },	-- Bronze Timekeeper
+							coord = { 37.0, 30.6, ASHENVALE },
+						}),
+						objective(7, {	-- 0/1 Durotar Tour
+							provider = { "n", 203722 },	-- Bronze Timekeeper
+							coord = { 56.9, 62.9, DUROTAR },
+						}),
+						objective(8, {	-- 0/1 Webwinder Weave
+							provider = { "n", 203735 },	-- Bronze Timekeeper
+							coord = { 66.8, 86.8, STONETALON_MOUNTAINS },
+						}),
+						objective(9, {	-- 0/1 Desolace Drift
+							provider = { "n", 203788 },	-- Bronze Timekeeper
+							coord = { 28.1, 63.3, DESOLACE },
+						}),
+						objective(10, {	-- 0/1 Great Divide Dive
+							provider = { "n", 203793 },	-- Bronze Timekeeper
+							coord = { 41.4, 13.0, SOUTHERN_BARRENS },
+						}),
+						objective(11, {	-- 0/1 Razorfen Roundabout
+							provider = { "n", 203908 },	-- Bronze Timekeeper
+							coord = { 42.8, 93.1, SOUTHERN_BARRENS },
+						}),
+						objective(12, {	-- 0/1 Thousand Needles Thread
+							provider = { "n", 204043 },	-- Bronze Timekeeper
+							coord = { 9.7, 17.3, THOUSAND_NEEDLES },
+						}),
+						objective(13, {	-- 0/1 Feralas Ruins Ramble
+							provider = { "n", 204080 },	-- Bronze Timekeeper
+							coord = { 64.1, 54.4, FERALAS },
+						}),
+						objective(14, {	-- 0/1 Ahn'Qiraj Circuit
+							provider = { "n", 204092 },	-- Bronze Timekeeper
+							coord = { 39.6, 84.2, SILITHUS },
+						}),
+						objective(15, {	-- 0/1 Uldum Tour
+							provider = { "n", 204128 },	-- Bronze Timekeeper
+							coord = { 55.8, 42.2, ULDUM },
+						}),
+						objective(16, {	-- 0/1 Un'Goro Crater Circuit
+							provider = { "n", 204146 },	-- Bronze Timekeeper
+							coord = { 53.4, 93.0, UNGORO_CRATER },
+						}),
+					},
 				}),
 				dragonridingrace(75472, {	-- Ahn'Qiraj Circuit
 					provider = { "n", 204092 },	-- Bronze Timekeeper
@@ -2510,7 +2665,71 @@ root(ROOTS.Holidays, skyriding(applyevent(EVENTS.DRAGONRIDING_CUP, n(DRAGONRIDIN
 						{ 52.2, 59.8, ORGRIMMAR },
 						{ 60.0, 66.6, STORMWIND_CITY },
 					},
+					maps = {
+						BLADES_EDGE_MOUNTAINS,
+						HELLFIRE_PENINSULA,
+						NAGRAND,
+						NETHERSTORM,
+						SHADOWMOON_VALLEY,
+						SHATTRATH_CITY,
+						TEROKKAR_FOREST,
+						ZANGARMARSH,
+					},
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Hellfire Hustle
+							provider = { "n", 208246 },	-- Bronze Timekeeper
+							coord = { 75.4, 44.3, HELLFIRE_PENINSULA },
+						}),
+						objective(2, {	-- 0/1 Coilfang Caper
+							provider = { "n", 208318 },	-- Bronze Timekeeper
+							coord = { 37.0, 37.2, ZANGARMARSH },
+						}),
+						objective(3, {	-- 0/1 Blade's Edge Brawl
+							provider = { "n", 208488 },	-- Bronze Timekeeper
+							coord = { 61.0, 27.6, BLADES_EDGE_MOUNTAINS },
+						}),
+						objective(4, {	-- 0/1 Telaar Tear
+							provider = { "n", 208540 },	-- Bronze Timekeeper
+							coord = { 58.3, 75.8, NAGRAND },
+						}),
+						objective(5, {	-- 0/1 Razorthorn Rise Rush
+							provider = { "n", 208576 },	-- Bronze Timekeeper
+							coord = { 59.9, 4.9, TEROKKAR_FOREST },
+						}),
+						objective(6, {	-- 0/1 Auchindoun Coaster
+							provider = { "n", 208596 },	-- Bronze Timekeeper
+							coord = { 42.2, 67.9, TEROKKAR_FOREST },
+						}),
+						objective(7, {	-- 0/1 Tempest Keep Sweep
+							provider = { "n", 208625 },	-- Bronze Timekeeper
+							coord = { 68.9, 47.7, NETHERSTORM },
+						}),
+						objective(8, {	-- 0/1 Shattrath City Sashay
+							provider = { "n", 208673 },	-- Bronze Timekeeper
+							coord = { 71.6, 70.1, SHATTRATH_CITY },
+						}),
+						objective(9, {	-- 0/1 Shadowmoon Slam
+							provider = { "n", 208748 },	-- Bronze Timekeeper
+							coord = { 61.8, 48.2, SHADOWMOON_VALLEY },
+						}),
+						objective(10, {	-- 0/1 Eco-Dome Excursion
+							provider = { "n", 208803 },	-- Bronze Timekeeper
+							coord = { 50.9, 41.7, NETHERSTORM },
+						}),
+						objective(11, {	-- 0/1 Warmaul Wingding
+							provider = { "n", 209150 },	-- Bronze Timekeeper
+							coord = { 29.5, 24.9, NAGRAND },
+						}),
+						objective(12, {	-- 0/1 Skettis Scramble
+							provider = { "n", 209234 },	-- Bronze Timekeeper
+							coord = { 67.1, 65.9, TEROKKAR_FOREST },
+						}),
+						objective(13, {	-- 0/1 Fel Pit Fracas
+							provider = { "n", 209424 },	-- Bronze Timekeeper
+							coord = { 51.0, 40.1, SHADOWMOON_VALLEY },
+						}),
+					},
 				}),
 				dragonridingrace(77264, {	-- Auchindoun Coaster
 					provider = { "n", 208596 },	-- Bronze Timekeeper
@@ -3171,7 +3390,68 @@ root(ROOTS.Holidays, skyriding(applyevent(EVENTS.DRAGONRIDING_CUP, n(DRAGONRIDIN
 						{ 60.0, 66.3, STORMWIND_CITY },
 						-- #endif
 					},
+					maps = {
+						BOREAN_TUNDRA,
+						CRYSTALSONG_FOREST,
+						DRAGONBLIGHT,
+						GRIZZLY_HILLS,
+						HOWLING_FJORD,
+						ICECROWN,
+						SHOLAZAR_BASIN,
+						THE_STORM_PEAKS,
+						ZULDRAK,
+					},
 					repeatable = true,
+					groups = {
+						objective(1, {	-- 0/1 Scalawag Slither
+							provider = { "n", 211762 },	-- Bronze Timekeeper
+							coord = { 41.9, 67.9, HOWLING_FJORD },
+						}),
+						objective(2, {	-- 0/1 Daggercap Dart
+							provider = { "n", 211886 },	-- Bronze Timekeeper
+							coord = { 57.8, 49.2, HOWLING_FJORD },
+						}),
+						objective(3, {	-- 0/1 Blackriver Burble
+							provider = { "n", 211940 },	-- Bronze Timekeeper
+							coord = { 44.6, 43.3, GRIZZLY_HILLS },
+						}),
+						objective(4, {	-- 0/1 Zul'Drak Zephyr
+							provider = { "n", 212003 },	-- Bronze Timekeeper
+							coord = { 40.1, 39.5, ZULDRAK },
+						}),
+						objective(5, {	-- 0/1 Makers' Marathon
+							provider = { "n", 212118 },	-- Bronze Timekeeper
+							coord = { 46.9, 21.9, THE_STORM_PEAKS },
+						}),
+						objective(6, {	-- 0/1 Crystalsong Crisis
+							provider = { "n", 212193 },	-- Bronze Timekeeper
+							coord = { 91.4, 70.6, CRYSTALSONG_FOREST },
+						}),
+						objective(7, {	-- 0/1 Dragonblight Dragon Flight
+							provider = { "n", 212250 },	-- Bronze Timekeeper
+							coord = { 62.3, 11.8, DRAGONBLIGHT },
+						}),
+						objective(8, {	-- 0/1 Citadel Sortie
+							provider = { "n", 212418 },	-- Bronze Timekeeper
+							coord = { 51.7, 91.0, ICECROWN },
+						}),
+						objective(9, {	-- 0/1 Sholazar Spree
+							provider = { "n", 212666 },	-- Bronze Timekeeper
+							coord = { 79.4, 54.5, SHOLAZAR_BASIN },
+						}),
+						objective(10, {	-- 0/1 Geothermal Jaunt
+							provider = { "n", 213086 },	-- Bronze Timekeeper
+							coord = { 54.1, 15.4, BOREAN_TUNDRA },
+						}),
+						objective(11, {	-- 0/1 Gundrak Fast Track
+							provider = { "n", 215795 },	-- Bronze Timekeeper
+							coord = { 83.6, 17.3, ZULDRAK },
+						}),
+						objective(12, {	-- 0/1 Coldarra Climb
+							provider = { "n", 215825 },	-- Bronze Timekeeper
+							coord = { 32.2, 24.0, BOREAN_TUNDRA },
+						}),
+					},
 				}),
 				dragonridingrace(78334, {	-- Blackriver Burble
 					provider = { "n", 211940 },	-- Bronze Timekeeper
