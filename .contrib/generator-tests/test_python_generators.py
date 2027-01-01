@@ -463,6 +463,25 @@ class HarvesterTests(GeneratorTestCase):
                 legacy["create_raw_file"](harvester.Achievements)
                 self.assertEqual(raw.read_bytes(), original + b"1.0.0.2\r\n456@@@New\r\n")
 
+    def test_legacy_append_separates_unterminated_records(self):
+        """Fix both append boundaries without replacing the historical BOM or CRLF."""
+        legacy = self.legacy_functions()
+        legacy["get_thing_data"] = lambda thing, build: ["123@@@Old  \n", "456@@@New\n"]
+        with working_directory(self.directory):
+            builds = Path("Builds/Achievements.txt")
+            raw = Path("Raw/Achievements.txt")
+            builds.parent.mkdir()
+            raw.parent.mkdir()
+            builds.write_bytes(b"\xef\xbb\xbf1.0.0.2")
+            raw.write_bytes(b"\xef\xbb\xbf1.0.0.1\r\n123@@@Old  ")
+            self.assert_stable(
+                lambda: legacy["create_raw_file"](harvester.Achievements),
+                {
+                    builds: b"\xef\xbb\xbf1.0.0.2",
+                    raw: b"\xef\xbb\xbf1.0.0.1\r\n123@@@Old  \r\n1.0.0.2\r\n456@@@New\r\n",
+                },
+            )
+
     def test_legacy_reports_do_not_copy_raw_bom(self):
         """The BOM must not be part of the first build or either generated report."""
         legacy = self.legacy_functions()

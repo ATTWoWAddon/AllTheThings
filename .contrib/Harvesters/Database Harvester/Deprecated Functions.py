@@ -2,25 +2,33 @@
 # mypy: ignore-errors
 
 import re
-from TextOutput import text_output, write_report
+from TextOutput import read_records, text_output, write_report
+
 
 def create_raw_file(thing: type[Thing]) -> None:
-    """Create a raw file for a thing."""
+    """Append unseen rows while preserving the existing Raw prefix byte for byte."""
     raw_path = Path("Raw", f"{thing.__name__}.txt")
     builds_path = Path("Builds", f"{thing.__name__}.txt")
-    with open(builds_path, encoding="utf-8-sig") as builds_file:
-        for build in builds_file:
-            thing_list = get_thing_data(thing, build.strip())
-            with text_output(raw_path, "r+", preserve_existing_format=True) as raw_file:
-                old_lines = raw_file.readlines()
-                # TODO: this only finds new Things, not removed Things
-                difference = sorted(
-                    set(thing_list) - set(old_lines),
-                    key=lambda x: (float(x.split(DELIMITER)[0])),
-                )
-                if difference:
-                    raw_file.write(build)
-                    raw_file.writelines(difference)
+    for build in read_records(builds_path):
+        thing_list = get_thing_data(thing, build.strip())
+        with text_output(raw_path, "r+", preserve_existing_format=True) as raw_file:
+            old_lines = raw_file.readlines()
+            # Compare a final unterminated ID as a complete row. Add the
+            # separator to disk only when a new build actually follows it.
+            needs_separator = bool(old_lines) and not old_lines[-1].endswith("\n")
+            if needs_separator:
+                old_lines[-1] += "\n"
+            existing = set(old_lines)
+            # As in the active harvester, tied IDs retain their source order.
+            difference = sorted(
+                dict.fromkeys(row for row in thing_list if row not in existing),
+                key=lambda row: float(row.partition(DELIMITER)[0]),
+            )
+            if difference:
+                if needs_separator:
+                    raw_file.write("\n")
+                raw_file.write(build)
+                raw_file.writelines(difference)
 
 
 def create_named_file(thing: type[Thing]) -> None:
@@ -28,7 +36,7 @@ def create_named_file(thing: type[Thing]) -> None:
     raw_path = Path("Raw", f"{thing.__name__}.txt")
     named_path = Path("Named", f"{thing.__name__}.txt")
     raw_ids = extract_nth_column(raw_path, 0)
-    ids = sorted(set(raw_ids), key=raw_ids.index)
+    ids = list(dict.fromkeys(raw_ids))
     if thing in (
         Achievements,
         Factions,
