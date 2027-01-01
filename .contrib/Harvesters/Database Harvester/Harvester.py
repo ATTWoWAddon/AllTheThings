@@ -5,6 +5,7 @@ import csv
 import re
 import requests
 import json
+from bisect import bisect_right
 from pathlib import Path
 from packaging import version
 from packaging.version import Version
@@ -334,21 +335,25 @@ def get_thing_table(thing: type[Thing], build: str) -> list[str]:
 
 
 def add_latest_build(build: str) -> list[str]:
-    """Append the latest build to Builds.txt"""
-    next_builds: list[str] = []
-    with open("Builds.txt", "r", encoding="utf-8") as build_list:
-        build_lines = [line.rstrip("\n") + "\n" for line in build_list]
-        for n, build_line in enumerate(build_lines):
-            if version.parse(build) < version.parse(build_line):
-                build_lines.insert(n, build + "\n")
-                next_builds = build_lines[n:]
-                break
-        if version.parse(build) > version.parse(build_lines[-1]):
-            build_lines.append(build + "\n")
-            next_builds.append(build + "\n")
-    with open("Builds.txt", "w", encoding="utf-8", newline="\n") as build_list:
-        build_list.writelines(build_lines)
-    return next_builds
+    """Register a build once, normalize Builds.txt and return strictly later headers."""
+    registry = Path("Builds.txt")
+    original = registry.read_bytes()
+    build_lines = [line + "\n" for line in original.decode(RAW_CACHE_READ_ENCODING).splitlines()]
+
+    # Builds.txt is version-sorted and may contain legacy duplicate entries.
+    # Skip every equal header without removing historical duplicates.
+    target = Version(build)
+    position = bisect_right(build_lines, target, key=Version)
+    later_builds = build_lines[position:]
+    if position == 0 or Version(build_lines[position - 1]) != target:
+        build_lines.insert(position, build + "\n")
+
+    # A retry may still need to fix legacy line endings or a missing final LF.
+    # Compare bytes so a clean registry keeps its modification time.
+    canonical = "".join(build_lines).encode("utf-8")
+    if canonical != original:
+        registry.write_bytes(canonical)
+    return later_builds
 
 
 def get_thing_data(thing: type[Thing], build: str) -> list[str]:
@@ -739,45 +744,72 @@ def post_process(thing: type[Thing], flavor: str) -> None:
         return
 
 
+def _merge_raw_build(
+    lines: list[str], build: str, rows: list[str]
+) -> tuple[list[str], list[str]]:
+    """Return the updated Raw file and the rows newly attributed to this build."""
+    # Currencies mixes flavors out of version order. Use the same distinction
+    # between headers and rows (including bare IDs) as create_patch_dict_from_raw.
+    headers = [
+        (index, Version(line))
+        for index, line in enumerate(lines)
+        if DELIMITER not in line and line.strip() and not line.strip().isdigit()
+    ]
+    target = Version(build)
+    new_rows = set(rows)
+    target_end = None
+    for index, (start, section) in enumerate(headers):
+        if section > target:
+            continue
+        end = headers[index + 1][0] if index + 1 < len(headers) else len(lines)
+        new_rows.difference_update(lines[start + 1:end])
+        if section == target:
+            target_end = end
+
+    if not new_rows:
+        return lines, []
+
+    # Append to the actual section. Only a missing build needs a new header
+    # before the first newer section, or at EOF when no later build is present.
+    insert_at = target_end
+    if insert_at is None:
+        insert_at = next(
+            (start for start, section in headers if section > target), len(lines)
+        )
+    difference = sorted(new_rows, key=lambda row: float(row.split(DELIMITER)[0]))
+
+    # Only newer sections can still contain these exact rows, on either side
+    # of the insertion point. Keep unrelated rows and the original section order.
+    updated = [line for line in lines[:insert_at] if line not in new_rows]
+    if target_end is None:
+        updated.append(build + "\n")
+    updated.extend(difference)
+    updated.extend(line for line in lines[insert_at:] if line not in new_rows)
+    return updated, difference
+
+
 def add_latest_data(build: str) -> None:
-    """Adds latest builds to build file and adds latest data to raw files"""
+    """Harvest missing rows even when a previous run registered only part of a build."""
+    build = build.strip()
     things: list[type[Thing]] = things_version(build)
-    next_builds: list[str] = add_latest_build(build)
+    add_latest_build(build)
     for thing in things:
         print(thing)
-        before_list: list[str] = []
-        after_list: list[str] = []
         if (
             version.parse("1.60.0.00000") < version.parse(build) < version.parse("1.61.0.00000")
         ):
             raw_path = Path("Raw - Forever", f"{thing.__name__}.txt")
         else:
             raw_path = Path("Raw", f"{thing.__name__}.txt")
-        thing_list = get_thing_data(thing, build.strip())
+        thing_list = get_thing_data(thing, build)
         with open(raw_path, "r", encoding=RAW_CACHE_READ_ENCODING) as raw_file:
             old_lines = [line.rstrip("\n") + "\n" for line in raw_file]
-            for next_build in next_builds:
-                if next_build in old_lines:
-                    index = old_lines.index(next_build)
-                    before_list = old_lines[:index]
-                    after_list = old_lines[index:]
-                    break
-                else:
-                    before_list = old_lines
-                    after_list = []
-            difference = sorted(
-                set(thing_list) - set(before_list),
-                key=lambda x: (float(x.split(DELIMITER)[0])),
-            )
-            if difference:
-                before_list.append(build + "\n")
-                before_list.extend(difference)
-            else:
-                print("Nothing New")
-            before_list.extend(after_list)
-            before_list = list(dict.fromkeys(before_list))
+
+        updated, difference = _merge_raw_build(old_lines, build, thing_list)
+        if not difference:
+            print("Nothing New")
         with open(raw_path, "w", encoding="utf-8", newline="\n") as raw_file:
-            raw_file.writelines(before_list)
+            raw_file.writelines(updated)
         if difference and thing == Items:
             with text_output("FastItem.txt") as item_file:
                 for index, name_line in enumerate(difference):

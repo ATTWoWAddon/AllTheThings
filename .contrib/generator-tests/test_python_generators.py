@@ -595,6 +595,99 @@ class HarvesterTests(GeneratorTestCase):
                 harvester.sort_raw_file_recipes("Retail")
             self.assertEqual(profession.read_bytes(), before)
 
+    def test_registered_build_normalizes_legacy_line_endings(self):
+        """Retrying a known build must repair the registry without adding a header."""
+        with working_directory(self.directory):
+            builds = Path("Builds.txt")
+            for original in (b"1.0.0.1\r\n1.0.0.2", b"\xef\xbb\xbf1.0.0.1\r1.0.0.2\r"):
+                with self.subTest(original=original):
+                    builds.write_bytes(original)
+                    self.assertEqual(harvester.add_latest_build("1.0.0.2"), [])
+                    self.assert_canonical(builds, "1.0.0.1\n1.0.0.2\n")
+
+    def test_registered_build_leaves_canonical_registry_untouched(self):
+        """A clean retry preserves historical duplicates and returns only later builds."""
+        with working_directory(self.directory):
+            builds = Path("Builds.txt")
+            original = b"1.0.0.1\n1.0.0.1\n1.0.0.2\n"
+            builds.write_bytes(original)
+            # A fixed old timestamp exposes even a rewrite within the same clock tick.
+            os.utime(builds, (946684800, 946684800))
+            before = builds.stat().st_mtime_ns
+            self.assertEqual(harvester.add_latest_build("1.0.0.1"), ["1.0.0.2\n"])
+            self.assertEqual(builds.read_bytes(), original)
+            self.assertEqual(builds.stat().st_mtime_ns, before)
+
+    def test_add_latest_data_migrates_legacy_raw_format_and_is_idempotent(self):
+        """Replaying the newest build must keep the older Raw rows and one header."""
+        build = "12.0.1.12345"
+
+        class FixtureThing:
+            pass
+
+        with working_directory(self.directory):
+            # Use the real list so the second run sees an already registered build.
+            builds = Path("Builds.txt")
+            builds.write_bytes(b"1.0.0.1\r\n")
+            raw_path = Path("Raw/FixtureThing.txt")
+            raw_path.parent.mkdir(parents=True)
+            raw_path.write_bytes(
+                b"\xef\xbb\xbf" + b"1.0.0.1\r\n123@@@Existing  \r\n"
+            )
+            patches = (
+                patch.object(harvester, "things_version", return_value=[FixtureThing]),
+                patch.object(
+                    harvester,
+                    "get_thing_data",
+                    return_value=["456@@@Étoile  \n"],
+                ),
+            )
+            for mocked in patches:
+                mocked.start()
+                self.addCleanup(mocked.stop)
+
+            expected = (
+                b"1.0.0.1\n123@@@Existing  \n"
+                + build.encode("ascii")
+                + b"\n456@@@\xc3\x89toile  \n"
+            )
+            for _ in range(2):
+                harvester.add_latest_data(build)
+                self.assert_canonical(builds, f"1.0.0.1\n{build}\n")
+                self.assertEqual(raw_path.read_bytes(), expected)
+
+    def test_retry_backfills_only_missing_rows_in_a_registered_build(self):
+        """A partial harvest can leave a build listed but missing from one Raw file."""
+        with working_directory(self.directory), patch.object(
+            harvester, "things_version", return_value=[harvester.Items]
+        ):
+            builds = Path("Builds.txt")
+            history = b"1.0.0.1\n1.0.0.2\n1.0.0.3\n"
+            builds.write_bytes(history)
+            Path("Raw").mkdir()
+            raw = Path("Raw/Items.txt")
+            earlier = b"1.0.0.1\n100@@@Old\n"
+            later = b"1.0.0.3\n300@@@Later\n"
+            # Backfilling moves ID 200 to its first build without duplicating it.
+            raw.write_bytes(earlier + b"1.0.0.3\n200@@@New\n300@@@Later\n")
+            rows = ["100@@@Old\n", "200@@@New\n"]
+            with patch.object(harvester, "get_thing_data", return_value=rows):
+                harvester.add_latest_data("1.0.0.2")
+                self.assertEqual(
+                    raw.read_bytes(), earlier + b"1.0.0.2\n200@@@New\n" + later
+                )
+                self.assertEqual(builds.read_bytes(), history)
+
+                # A retry can discover more items. Only those belong in FastItem.
+                rows.append("201@@@Recovered\n")
+                harvester.add_latest_data("1.0.0.2")
+                self.assertEqual(
+                    raw.read_bytes(),
+                    earlier + b"1.0.0.2\n200@@@New\n201@@@Recovered\n" + later,
+                )
+                self.assertEqual(builds.read_bytes(), history)
+                self.assert_canonical(Path("FastItem.txt"), "i(201),\t-- Recovered\n")
+
     def test_quest_name_append_and_report_are_offline_and_stable(self):
         with working_directory(self.directory):
             raw_directory = Path("Raw/QuestNames")
@@ -660,6 +753,68 @@ class HarvesterTests(GeneratorTestCase):
                 Path("00 - Missing DB/MissingFixture.txt"),
                 "123\n\n\nNothing is Missing in Existing.lua! Good Work!\n",
             )
+
+
+class CurrencyRetryTests(GeneratorTestCase):
+    """Keep the mixed flavor order from Raw/Currencies.txt in a small offline fixture."""
+
+    def setUp(self):
+        """Run build registration and report parsing against a small local registry."""
+        super().setUp()
+        self.enterContext(working_directory(self.directory))
+        self.enterContext(
+            patch.object(harvester, "things_version", return_value=[harvester.Currencies])
+        )
+        Path("Builds.txt").write_bytes(
+            b"2.5.5.68575\n3.80.1.68318\n5.5.4.68317\n5.5.4.69155\n12.1.0.68301\n12.1.0.68412\n"
+        )
+        self.raw = Path("Raw/Currencies.txt")
+        self.raw.parent.mkdir()
+        # The first two sections are newer than the WotLK section that follows.
+        self.original = (
+            b"5.5.4.69155\n12.1.0.68301\n3570@@@Wave Multiplier\n2.5.5.68575\n"
+            b"3.80.1.68318\n104@@@\n3403@@@Titanic Ember\n3406@@@Titanic Fragment\n"
+            b"5.5.4.68317\n12.1.0.68412\n"
+        )
+        self.raw.write_bytes(self.original)
+
+    def harvest(self, build, rows, expected):
+        """Check the exact Raw bytes after both the first harvest and its retry."""
+        with patch.object(harvester, "get_thing_data", return_value=rows):
+            for _ in range(2):
+                harvester.add_latest_data(build)
+                self.assertEqual(self.raw.read_bytes(), expected)
+
+    def ids(self, flavor, build):
+        """Check the IDs visible to the downstream Missing report."""
+        blocks = harvester.create_patch_dict_from_raw(harvester.Currencies, flavor)
+        return [entry["id"] for entry in blocks[build]]
+
+    def test_retry_keeps_one_readable_wotlk_section(self):
+        """A duplicate header would reset the reader's list of WotLK currencies."""
+        build = "3.80.1.68318"
+        rows = ["104@@@\n", "3403@@@Titanic Ember\n", "3406@@@Titanic Fragment\n"]
+        self.harvest(build, rows, self.original)
+        self.assertEqual(self.ids("WotLK", build), ["104", "3403", "3406"])
+
+    def test_recovered_retail_row_stays_in_its_section(self):
+        """A missing Retail row belongs before the next physical header, even if older."""
+        row = "3570@@@Wave Multiplier\n"
+        self.raw.write_bytes(self.original.replace(row.encode(), b""))
+        self.harvest("12.1.0.68301", [row], self.original)
+        self.assertEqual(self.ids("Retail", "12.1.0.68301"), ["3570"])
+        self.assertEqual(self.ids("MoP", "5.5.4.68317"), [])
+
+    def test_backfill_uses_version_order_for_deduplication(self):
+        """Move a newer row back, retain an older bare ID and keep alternate names."""
+        self.raw.write_bytes(
+            b"12.1.0.68301\n200@@@New\n200@@@Renamed\n3.80.1.68318\n2.5.5.68575\n100\n"
+        )
+        self.harvest(
+            "3.80.1.68318",
+            ["100\n", "200@@@New\n"],
+            b"12.1.0.68301\n200@@@Renamed\n3.80.1.68318\n200@@@New\n2.5.5.68575\n100\n",
+        )
 
 
 class ExplorationAndConduitTests(GeneratorTestCase):
