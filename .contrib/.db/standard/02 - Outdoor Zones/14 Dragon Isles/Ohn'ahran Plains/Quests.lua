@@ -2014,6 +2014,20 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						sourceQuests = { 72591 },	-- A Debt That Must Be Paid
 						provider = { "n", 199323 },	-- Baine Bloodhoof
 						coord = { 66.6, 38.6, OHNAHRAN_PLAINS },
+						groups = {
+							objective(1, {	-- 0/1 Speak to the Khanam Matra
+								provider = { "n", 181198 },	-- Khanam Matra Sarest
+								coord = { 60.0, 37.5, OHNAHRAN_PLAINS },
+							}),
+							objective(2, {	-- 0/1 Speak to Sansok Khan
+								provider = { "n", 195543 },	-- Sansok Khan
+								coord = { 63.4, 41.4, OHNAHRAN_PLAINS },
+							}),
+							objective(3, {	-- 0/1 Speak to Scout Tomul
+								provider = { "n", 191485 },	-- Scout Tomul
+								coord = { 62.4, 41.6, OHNAHRAN_PLAINS },
+							}),
+						},
 					}),
 					q(72593, {	-- A Tomul-tuous Beginning
 						sourceQuests = { 72592 },	-- Scars from the Past
