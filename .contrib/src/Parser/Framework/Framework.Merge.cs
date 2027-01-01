@@ -9,6 +9,13 @@ using System.Linq;
 
 namespace ATT
 {
+	/** @brief An invalid ObjectDB record interrupts a batch that may already have applied some overrides. */
+	internal sealed class ObjectDBMergeException : Exception
+	{
+		/** @brief Keep the field diagnostic for LogException and the original validation error for debugging. */
+		internal ObjectDBMergeException(InvalidDataException error) : base(error.Message, error) { }
+	}
+
 	// ATT framework extension for data merge operations
 	partial class Framework
 	{
@@ -16,13 +23,26 @@ namespace ATT
 		/// Merge the contents of the lua table into the database.
 		/// If the keys are whitelisted, then the data will be added.
 		/// </summary>
-		/// <param name="lua">The lua context.</param>
 		/// <param name="table">The raw lua table.</param>
+		/// <exception cref="ObjectDBMergeException">The build must stop before exporting a partial ObjectDB.</exception>
 		public static void Merge(LuaTable table)
 		{
-			// Parse the contents of the table into a generic object.
-			var dict = ParseAsStringDictionary(table);
-			if (dict == null) return;
+			// ObjectDB needs the original keys even when they look like array indices.
+			var dict = ParseAsStringDictionary(table, "ObjectDB");
+			// The shared proxy rejects bad writes before merging them. Its final
+			// records alone cannot tell us that an earlier assignment failed.
+			if (dict.TryGetValue("ObjectDBError", out string message))
+				throw new ObjectDBMergeException(new InvalidDataException(message));
+
+			// Lua field order is unspecified. A recoverable error in another section
+			// can end this merge early, so validate and apply ObjectDB exactly once
+			// before handing the remaining fields to the ordinary handlers.
+			if (dict.TryGetValue("ObjectDB", out object objects))
+			{
+				try { MergeObjectDB(ParseLuaObjectDB(objects)); }
+				catch (InvalidDataException error) { throw new ObjectDBMergeException(error); }
+				dict.Remove("ObjectDB");
+			}
 
 			// Iterate through the pairs and determine what goes where.
 			foreach (var pair in dict)
@@ -480,58 +500,6 @@ namespace ATT
 							}
 							break;
 						}
-					case "ObjectDB":
-						{
-							// The format of the Object DB is a dictionary of Object ID <-> Object pairs.
-							if (pair.Value is Dictionary<long, object> db)
-							{
-								foreach (var keyValuePair in db)
-								{
-									if (keyValuePair.Value is Dictionary<string, object> data)
-									{
-										if (!ObjectDB.TryGetValue(keyValuePair.Key, out IDictionary<string, object> dataEntry))
-										{
-											ObjectDB[keyValuePair.Key] = dataEntry = new Dictionary<string, object>();
-										}
-
-										// Merge over the complex text data.
-										if (data.TryGetValue("text", out object textObject))
-										{
-											data.Remove("text");
-											if (textObject is Dictionary<string, object> textLocales)
-											{
-												if (dataEntry.TryGetValue("text", out textObject) && textObject is Dictionary<string, object> currentTextLocales)
-												{
-													foreach (var textObjectPair in textLocales)
-													{
-														currentTextLocales[textObjectPair.Key] = textObjectPair.Value;
-													}
-												}
-												else dataEntry["text"] = textLocales;
-											}
-											else
-											{
-												dataEntry["text"] = new Dictionary<string, object>
-												{
-													{ "en", textObject }
-												};
-											}
-										}
-
-										// Merge over simple data. (a simple replace is fine)
-										foreach (var dataPair in data)
-										{
-											dataEntry[dataPair.Key] = dataPair.Value;
-										}
-									}
-									else
-									{
-										ThrowBadFormatDB("ObjectDB", keyValuePair);
-									}
-								}
-							}
-							break;
-						}
 					case "AchievementDB":
 						MergeAchievementDB(pair.Value);
 						break;
@@ -662,10 +630,23 @@ namespace ATT
 			return dict;
 		}
 
-		public static IDictionary<string, object> ParseAsStringDictionary(LuaTable table)
+		/** @brief Normalize field names and infer the shape of each nested Lua table. */
+		public static IDictionary<string, object> ParseAsStringDictionary(LuaTable table) =>
+			ParseAsStringDictionary(table, null);
+
+		/**
+		 * @brief Leave one field untouched when the caller knows its schema.
+		 * @param table Lua fields to copy without reading absent keys through a metatable.
+		 * @param rawField Normalized field name to validate separately, or null for ordinary tables.
+		 */
+		private static Dictionary<string, object> ParseAsStringDictionary(LuaTable table, string rawField)
 		{
 			var dict = new Dictionary<string, object>();
-			foreach (var key in table.Keys) dict[ConvertFieldName(key.ToString())] = ParseObject(table[key], key);
+			foreach (var key in table.Keys)
+			{
+				string field = ConvertFieldName(key.ToString());
+				dict[field] = field == rawField ? table[key] : ParseObject(table[key], key);
+			}
 			return dict;
 		}
 

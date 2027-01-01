@@ -10,6 +10,10 @@ using System.Text;
 
 namespace ATT
 {
+	/// <summary>
+	/// Load, merge and export one configured database. ObjectDB validation
+	/// failures abort the build even when IGNORE_ERRORS allows logged diagnostics.
+	/// </summary>
 	class Program
 	{
 		private static bool _Errored;
@@ -402,6 +406,20 @@ namespace ATT
 				return ErrorCode;
 			}
 
+			// The build scripts run in .contrib/.tools. Validate the selected export
+			// before creating any output or letting JSON or Lua merge into ObjectDB.
+			try
+			{
+				Framework.InitializeObjectDB("../.raw/ObjectDB");
+			}
+			catch (Exception ex)
+			{
+				Framework.LogException(ex);
+				Framework.WaitForUser("Press any key to close...");
+				// A requested source is mandatory even for builds with IGNORE_ERRORS.
+				return -1;
+			}
+
 			// Default is relative to where the executable is. (.contrib/.tools)
 			string addonRootFolder = Framework.Config["root-addon"] ?? "../..";
 			string dbRootFolder = Framework.Config["db-relative"] ?? Framework.GetBaseDBRootFolder();
@@ -775,7 +793,9 @@ namespace ATT
 						Framework.Merge(lua.GetTable("AllTheThings"));
 						break;
 					}
-					catch (Exception e)
+					// A callback can submit ObjectDB directly. Let an interrupted
+					// batch reach the fatal handler before merging GlobalDBs.
+					catch (Exception e) when (e is not ObjectDBMergeException)
 					{
 						Framework.LogException(e);
 						Framework.WaitForUser();
@@ -783,18 +803,17 @@ namespace ATT
 				}
 				while (!Framework.Automated);
 
-				// finally load in any Global Databases which were part of prior parsed files so that we only have to load & parse them one time
+				// Merge the shared databases once, after Lua post-processing.
+				// Propagate exceptions so Process and Export never see a partially
+				// merged ObjectDB, even when IGNORE_ERRORS is set.
 				try
 				{
 					Framework.Merge(lua.GetTable("GlobalDBs"));
 				}
-				catch (Exception e)
+				finally
 				{
-					Framework.LogException(e);
-					Framework.WaitForUser();
+					lua.Close();
 				}
-
-				lua.Close();
 
 				// Step 5: Prevent further database execution until errors are resolved.
 				if (Errored && Framework.Automated)
@@ -868,6 +887,8 @@ namespace ATT
 				Framework.LogException(e);
 				Trace.WriteLine("-- Exception encountered during Parse. Please fix them to allow exporting addon DB properly.");
 				Framework.WaitForUser("Press any key to close...");
+				// Returning ErrorCode here would let IGNORE_ERRORS hide the abort.
+				return -1;
 			}
 
 			return ErrorCode;
@@ -1247,7 +1268,9 @@ namespace ATT
 					File.WriteAllText("./ATT-ERROR-FILE.txt", content, Encoding.UTF8);
 					Framework.WaitForUser();
 				}
-				catch (Exception e)
+				// A file can submit AllTheThings.ObjectDB before post-processing.
+				// Logging its failed merge here would let IGNORE_ERRORS hide it.
+				catch (Exception e) when (e is not ObjectDBMergeException)
 				{
 					File.WriteAllText("./ATT-ERROR-FILE.txt", content, Encoding.UTF8);
 					Framework.LogException(e);

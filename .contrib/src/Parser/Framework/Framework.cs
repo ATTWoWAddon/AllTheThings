@@ -818,6 +818,9 @@ namespace ATT
 		/// </summary>
 		public static void ApplyConfigSettings()
 		{
+			// A new overlay can replace the entire tag list. Keep the preprocessor
+			// and ObjectDB selection on the same settings when reapplying a config.
+			_preprocessorTags = null;
 			CURRENT_RELEASE_PHASE_NAME = Config["DataPhase"] ?? "UNKNOWN";
 			if (CURRENT_RELEASE_PHASE_NAME == "UNKNOWN")
 			{
@@ -2045,10 +2048,14 @@ namespace ATT
 #endif
 		}
 
-		private static string GetInheritedLocaleValue(string locale, IDictionary<string, object> localeData, string englishValue)
+		// Return both the inherited value and its source so ObjectDB can distinguish
+		// a TSV literal from an identically spelled Lua expression.
+		private static string GetInheritedLocaleValue(string locale, IDictionary<string, object> localeData,
+			string englishValue, out string source)
 		{
-			if (locale == "tw" && localeData.TryGetValue("cn", out string cnValue)) return cnValue;
-			if (locale == "mx" && localeData.TryGetValue("es", out string esValue)) return esValue;
+			source = locale == "tw" ? "cn" : locale == "mx" ? "es" : null;
+			if (source != null && localeData.TryGetValue(source, out string parent)) return parent;
+			source = "en";
 			return englishValue;
 		}
 
@@ -2063,29 +2070,40 @@ namespace ATT
 						["en"] = value
 					};
 				}
-				TryColorizeDictionary(localeData);
-				if (localeData.TryGetValue("en", out string englishValue))
+				CollectLocalizedValues(key, localeData, localizationData);
+			}
+		}
+
+		/**
+		 * @brief Apply color and locale inheritance before collecting the assignments for one record.
+		 * @param objectNames Only ObjectDB distinguishes literal TSV fields from Lua expressions.
+		 */
+		private static void CollectLocalizedValues<T>(T key, IDictionary<string, object> localeData,
+			Dictionary<string, Dictionary<T, string>> localizationData, bool objectNames = false)
+		{
+			// The colorizer consumes its input. Give it complete Lua operands
+			// for ObjectDB and keep the original metadata for debug export.
+			bool coloredObject = objectNames && localeData.ContainsKey("color");
+			if (coloredObject)
+				localeData = ObjectColorOperands(localeData);
+			TryColorizeDictionary(localeData);
+			if (!localeData.TryGetValue("en", out string englishValue)) return;
+
+			// Uncolored names still need their source bits until after comparison.
+			var tsv = localeData as TsvObjectText;
+			foreach (var locale in localeData)
+			{
+				string name = locale.Key == "en" ? englishValue : locale.Value.ToString();
+				if (locale.Key != "en")
 				{
-					if (!localizationData.TryGetValue("en", out Dictionary<T, string> sublocale))
-					{
-						localizationData["en"] = sublocale = new Dictionary<T, string>();
-					}
-					sublocale[key] = englishValue;
-
-					foreach (var locale in localeData)
-					{
-						if (locale.Key == "en") continue;
-
-						string localizedValue = locale.Value.ToString();
-						string inheritedValue = GetInheritedLocaleValue(locale.Key, localeData, englishValue);
-						if (localizedValue == inheritedValue) continue;
-						if (!localizationData.TryGetValue(locale.Key, out sublocale))
-						{
-							localizationData[locale.Key] = sublocale = new Dictionary<T, string>();
-						}
-						sublocale[key] = localizedValue;
-					}
+					string inherited = GetInheritedLocaleValue(locale.Key, localeData, englishValue, out string source);
+					if (name == inherited && (tsv == null || tsv.CanInherit(locale.Key, source, name))) continue;
 				}
+
+				if (!localizationData.TryGetValue(locale.Key, out var assignments))
+					localizationData[locale.Key] = assignments = new Dictionary<T, string>();
+				assignments[key] = objectNames && !coloredObject
+					? ObjectNameForExport(name, tsv?.IsLiteral(locale.Key) == true) : name;
 			}
 		}
 
@@ -2101,6 +2119,10 @@ namespace ATT
 			// Setup the output folder (/db)
 			if (outputFolder.Exists)
 			{
+				// Validate before writing any files. The reader can index all Int64
+				// values, but Lua 5.1 may merge two referenced IDs into one key.
+				ValidateObjectExportKeys();
+
 				// Mark references to the Custom Headers in Root Categories
 				foreach (var containerKeyValue in Objects.AllContainers)
 				{
@@ -2842,18 +2864,22 @@ namespace ATT
 						// Check to see if ObjectDB has any information on our object.
 						if (ObjectDB.TryGetValue(key, out IDictionary<string, object> objectData))
 						{
-							// Does this object have an automatic 'en' value?
+							// Only Lua can supply an expression that replaces every translation.
 							if (objectData.TryGetValue("text", out var textObj) && textObj is Dictionary<string, object> textLocales)
 							{
 								if (textLocales.TryGetValue("en", out string enText)
+									&& !(textLocales is TsvObjectText tsv && tsv.IsLiteral("en"))
 									&& (IsExportStringRawAPI(enText) || IsExportStringVerbatim(enText)))
 								{
 									objectIsOk = true;
-									// clear out other locale keys since 'en' default is automatic for all locales
+									// Suppress translations only in the release view. The
+									// debug files still need the original Lua overrides.
+									var automatic = new Dictionary<string, object>(textLocales);
 									foreach (var locale in SUPPORTED_LOCALES.Except(l => l == "en"))
 									{
-										textLocales.Remove(locale);
+										automatic.Remove(locale);
 									}
+									objectData = new Dictionary<string, object>(objectData) { ["text"] = automatic };
 								}
 								else if (!string.IsNullOrWhiteSpace(enText) && (retryLocaleThreshold <= 0 || textLocales.Count >= retryLocaleThreshold))
 								{
@@ -2896,80 +2922,70 @@ namespace ATT
 						{
 							modelIDs[key] = Convert.ToInt64(value);
 						}
-						CleanLocalizedField(key, "text", objectData, localizationForText);
+						if (objectData.TryGetValue("text", out object names) && names is IDictionary<string, object> locales)
+							CollectLocalizedValues(key, locales, localizationForText, objectNames: true);
 					}
 
-					// Sort any consolidated keys and export them as a constant.
-					var tupledConsolidatedKeys = new List<Tuple<string, List<long>>>();
-					if (consolidatedKeys.Any())
+					// ObjectDBConditionals can nest readable beside the names. Keep it
+					// in the source data, but never treat it as a client language.
+					localizationForText.Remove("readable");
+					// Only validate assignments that survived reference and fallback
+					// filtering. Group consolidation below would lose the offending ID.
+					foreach (var locale in localizationForText)
 					{
-						var names = consolidatedKeys.Keys.ToList();
-						names.Sort(Framework.Compare);
-						foreach (var name in names)
-						{
-							var sortedKeys = consolidatedKeys[name];
-							if (sortedKeys.Any())
-							{
-								sortedKeys.Sort();
-								foreach (var sortedKey in sortedKeys) keys.Remove(sortedKey);
-								tupledConsolidatedKeys.Add(new Tuple<string, List<long>>(name.ToUpperInvariant().Replace(' ', '_') + "S", sortedKeys));
-							}
-						}
+						if (locale.Key != "en" && !localizationByLocale.ContainsKey(locale.Key))
+							throw new InvalidDataException($"ObjectDB[{locale.Value.Keys.Min()}].text.{locale.Key} is not a supported locale.");
 					}
 
-					// Get all of the english translations and always write them to the file.
+					// Keep all IDs in numeric order for individual name assignments.
+					// Icons and models still use the first member of each group.
+					var nameKeys = keys.ToArray();
+					var groups = new List<(string Key, List<long> Ids, Dictionary<string, string> Names)>();
+					var labels = consolidatedKeys.Keys.ToList();
+					labels.Sort(Framework.Compare);
+					foreach (var label in labels)
+					{
+						var ids = consolidatedKeys[label];
+						ids.Sort();
+						foreach (long id in ids) keys.Remove(id);
+						var shared = TakeSharedObjectNames(ids, localizationForText);
+						if (shared.Count != 0 || icons.ContainsKey(ids[0]) || modelIDs.ContainsKey(ids[0]))
+							groups.Add((label.ToUpperInvariant().Replace(' ', '_') + "S", ids, shared));
+					}
+
+					// Write individual English names before assigning any shared defaults.
 					if (localizationForText.TryGetValue("en", out var enObjectData))
 					{
 						localizationForText.Remove("en");
 						builder.AppendLine("local ObjectNames = {");
-						foreach (var key in keys)
+						foreach (var key in nameKeys)
 						{
 							if (enObjectData.TryGetValue(key, out string name))
-							{
 								ExportStringKeyValue(builder, key, name).AppendLine();
-							}
 						}
 						builder.AppendLine("} _.ObjectNames = ObjectNames");
 					}
 
-					// Now grab the non-english localizations and conditionally write them to the file.
+					// A locale may have only group assignments, only individual ones or both.
 					foreach (var localePair in localizationForText)
 					{
-						if (localePair.Value.Any())
+						var localeBuilder = localizationByLocale[localePair.Key];
+						if (localePair.Value.Count != 0)
 						{
-							var localeBuilder = localizationByLocale[localePair.Key];
-							var nameTuple = new List<Tuple<long, string>>();
-							foreach (var key in keys)
+							localeBuilder.AppendLine("localize(ObjectNames, {");
+							foreach (var key in nameKeys)
 							{
 								if (localePair.Value.TryGetValue(key, out string name))
-								{
-									nameTuple.Add(new Tuple<long, string>(key, name));
-								}
+									ExportStringKeyValue(localeBuilder, key, name).AppendLine();
 							}
-							if (nameTuple.Any())
-							{
-								localeBuilder.AppendLine("localize(ObjectNames, {");
-								foreach (var tuple in nameTuple)
-								{
-									ExportStringKeyValue(localeBuilder, tuple.Item1, tuple.Item2).AppendLine();
-								}
-								localeBuilder.AppendLine("})");
-							}
-							if (tupledConsolidatedKeys.Any())
-							{
-								foreach (var tuple in tupledConsolidatedKeys)
-								{
-									if (tuple.Item2.Any())
-									{
-										if (localePair.Value.TryGetValue(tuple.Item2[0], out string name))
-										{
-											localeBuilder.Append("for i,objectID in ipairs(").Append(tuple.Item1).Append(") do ObjectNames[objectID] = ");
-											ExportStringValue(localeBuilder, name);
-											localeBuilder.AppendLine(" end");
-										}
-									}
-								}
-							}
+							localeBuilder.AppendLine("})");
+						}
+						foreach (var group in groups)
+						{
+							if (!group.Names.TryGetValue(localePair.Key, out string name)) continue;
+							localeBuilder.Append("for i,objectID in ipairs(").Append(group.Key).Append(") do ObjectNames[objectID] = ");
+							ExportStringValue(localeBuilder, name);
+							localeBuilder.AppendLine(" end");
 						}
 					}
 
@@ -2994,39 +3010,34 @@ namespace ATT
 						}
 					}
 					builder.AppendLine("} _.ObjectModels = ObjectModels");
-					if (tupledConsolidatedKeys.Any())
+					if (groups.Count != 0)
 					{
 						builder.AppendLine().AppendLine("-- Consolidated Object Data");
-						foreach (var tuple in tupledConsolidatedKeys)
+						foreach (var group in groups)
 						{
-							if (tuple.Item2.Any())
-							{
-								builder.Append("local ").Append(tuple.Item1).Append(" = { ").Append(string.Join(",", tuple.Item2)).AppendLine(" }");
-								if (!sharedLocalizationTables.Contains(tuple.Item1)) sharedLocalizationTables.Add(tuple.Item1);
-							}
+							builder.Append("local ").Append(group.Key).Append(" = { ").Append(string.Join(",", group.Ids)).AppendLine(" }");
+							if (!sharedLocalizationTables.Contains(group.Key)) sharedLocalizationTables.Add(group.Key);
 						}
-						foreach (var tuple in tupledConsolidatedKeys)
+						foreach (var group in groups)
 						{
-							if (tuple.Item2.Any())
+							var firstObjectID = group.Ids[0];
+							// Some groups share translations only in the locale files.
+							if (!group.Names.ContainsKey("en") && !icons.ContainsKey(firstObjectID) &&
+								!modelIDs.ContainsKey(firstObjectID)) continue;
+							builder.Append("for i,objectID in ipairs(").Append(group.Key).AppendLine(") do");
+							if (group.Names.TryGetValue("en", out string name))
 							{
-								var firstObjectID = tuple.Item2[0];
-								builder.Append("for i,objectID in ipairs(").Append(tuple.Item1).AppendLine(") do");
-								if (enObjectData.TryGetValue(firstObjectID, out string name))
-								{
-									builder.Append("\tObjectNames[objectID] = ");
-									ExportStringValue(builder, name).AppendLine();
-								}
-								if (icons.TryGetValue(firstObjectID, out string icon) && IsIconValid(icon))
-								{
-									builder.Append("\tObjectIcons[objectID] = ");
-									ExportIconValue(builder, icon).AppendLine();
-								}
-								if (modelIDs.TryGetValue(firstObjectID, out long modelID))
-								{
-									builder.Append("\tObjectModels[objectID] = ").Append(modelID).AppendLine();
-								}
-								builder.AppendLine("end");
+								builder.Append("\tObjectNames[objectID] = ");
+								ExportStringValue(builder, name).AppendLine();
 							}
+							if (icons.TryGetValue(firstObjectID, out string icon) && IsIconValid(icon))
+							{
+								builder.Append("\tObjectIcons[objectID] = ");
+								ExportIconValue(builder, icon).AppendLine();
+							}
+							if (modelIDs.TryGetValue(firstObjectID, out long modelID))
+								builder.Append("\tObjectModels[objectID] = ").Append(modelID).AppendLine();
+							builder.AppendLine("end");
 						}
 					}
 
@@ -4150,39 +4161,47 @@ namespace ATT
 					var dynamicbuilder = new StringBuilder(dbbuilder.ToString());
 					foreach (var key in keys)
 					{
-						// We export dynamic object data to a different file.
 						IDictionary<string, object> objectData = ObjectDB[key];
+						objectData.TryGetValue("text", out object textLocaleObject);
+						var textLocales = textLocaleObject as Dictionary<string, object>;
+						// These debug files resemble source records. Do not suggest copying
+						// TSV values into Lua or deriving a new readable field from them.
+						bool hasTsvEnglish = false;
+						if (textLocales is TsvObjectText tsv)
+						{
+							hasTsvEnglish = tsv.IsLiteral("en");
+							textLocales = tsv.LuaNames();
+							if (textLocales.Count == 0) textLocales = null;
+						}
+
+						// Count only fields the debug file can actually reproduce. A
+						// routing flag or a cleared opt-out alone would emit an empty
+						// record, which the ObjectDB proxy rejects on the next read.
+						bool ignoreTsv = objectData.TryGetValue("ignoretsv", out bool skip) && skip;
+						bool ignoreWowhead = objectData.TryGetValue("ignorewowhead", out bool manual) && manual;
+						bool hasIcon = objectData.TryGetValue("icon", out string icon) && IsIconValid(icon);
+						bool hasModel = objectData.TryGetValue("model", out long model);
+						if (!objectData.TryGetValue("readable", out string readable) && textLocales != null)
+							textLocales.TryGetValue("en", out readable);
+						if (!ignoreTsv && !ignoreWowhead && !hasIcon && !hasModel && readable == null && textLocales == null)
+							continue;
+
 						var builder = objectData.TryGetValue("dynamic", out bool isDynamic) && isDynamic ? dynamicbuilder : dbbuilder;
 						builder.Append("\t[").Append(key).AppendLine("] = {");
-
-						// Attempt to get the text locale data object.
-						objectData.TryGetValue("text", out object textLocaleObject);
-						Dictionary<string, object> textLocales = textLocaleObject as Dictionary<string, object>;
-
-						// Export the "readable" field. (database only, not exported to game)
-						if (objectData.TryGetValue("readable", out string treadable))
+						if (ignoreTsv) builder.AppendLine("\t\tignoretsv = true,");
+						if (ignoreWowhead) builder.AppendLine("\t\tignorewowhead = true,");
+						// Debug files are Parser inputs. Keep API expressions and color
+						// metadata as strings until the addon export evaluates them.
+						if (readable != null)
+							builder.Append("\t\treadable = ").Append(QuoteObjectLiteral(readable)).AppendLine(",");
+						if (hasIcon)
 						{
-							builder.Append("\t\treadable = ");
-							ExportStringValue(builder, treadable).AppendLine(",");
+							// Numeric file IDs stay numeric. An asset expression must
+							// survive a Parser read without the addon's _.asset helper.
+							bool numeric = long.TryParse(icon, out long id) && id.ToString() == icon;
+							builder.Append("\t\ticon = ").Append(numeric ? icon : QuoteObjectLiteral(icon)).AppendLine(",");
 						}
-						else if (textLocales != null && textLocales.TryGetValue("en", out string name))
-						{
-							builder.Append("\t\treadable = ");
-							ExportStringValue(builder, name).AppendLine(",");
-						}
-
-						// Export the "icon" field.
-						if (objectData.TryGetValue("icon", out string icon) && IsIconValid(icon))
-						{
-							builder.Append("\t\ticon = ");
-							ExportIconValue(builder, icon).AppendLine(",");
-						}
-
-						// Export the "model" field.
-						if (objectData.TryGetValue("model", out long model))
-						{
-							builder.Append("\t\tmodel = ").Append(model).AppendLine(",");
-						}
+						if (hasModel) builder.Append("\t\tmodel = ").Append(model).AppendLine(",");
 
 						// Export the complex "text" locales field.
 						if (textLocales != null)
@@ -4198,26 +4217,30 @@ namespace ATT
 							{
 								supportedLocales.Remove("en");
 								builder.Append("\t\t\ten = ");
-								ExportStringValue(builder, enValue).AppendLine(",");
+								builder.Append(QuoteObjectLiteral(enValue)).AppendLine(",");
 
 								foreach (var localeKey in supportedLocales)
 								{
 									var localizedValue = textLocales[localeKey].ToString();
-									var inheritedValue = GetInheritedLocaleValue(localeKey, textLocales, enValue);
+									var inheritedValue = GetInheritedLocaleValue(localeKey, textLocales, enValue, out _);
 									if (inheritedValue == localizedValue || (localizedValue.Length >= 2 && localizedValue[0] == '[' && enValue == localizedValue.Substring(1, localizedValue.Length - 2))) continue;
 									builder.Append("\t\t\t").Append(localeKey).Append(" = ");
-									ExportStringValue(builder, localizedValue).AppendLine(",");
+									builder.Append(QuoteObjectLiteral(localizedValue)).AppendLine(",");
 								}
 							}
 							else
 							{
-								Trace.WriteLine(ToolJson.Data.SerializeForParser(objectData));
-								Trace.WriteLine("Uhhh, you missing an english locale here");
-								Framework.WaitForUser();
+								// A Lua correction may deliberately supply just one translation.
+								if (!hasTsvEnglish)
+								{
+									Trace.WriteLine(ToolJson.Data.SerializeForParser(objectData));
+									Trace.WriteLine("Uhhh, you missing an english locale here");
+									Framework.WaitForUser();
+								}
 								foreach (var localeKey in supportedLocales)
 								{
 									builder.Append("\t\t\t").Append(localeKey).Append(" = ");
-									ExportStringValue(builder, textLocales[localeKey].ToString()).AppendLine(",");
+									builder.Append(QuoteObjectLiteral(textLocales[localeKey].ToString())).AppendLine(",");
 								}
 							}
 							builder.AppendLine("\t\t},");
