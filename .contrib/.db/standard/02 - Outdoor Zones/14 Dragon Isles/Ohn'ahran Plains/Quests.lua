@@ -2060,13 +2060,35 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						coord = { 69.3, 47.7, OHNAHRAN_PLAINS },
 						groups = {
 							objective(1, {	-- 0/1 Bloody Axe
-								provider = { "i", 202405 },	-- Bloody Axe
+								providers = {
+									{ "i", 202405 },	-- Bloody Axe
+									{ "o", 385942 },	-- Bloody Axe
+								},
+								coord = { 71.4, 44.6, OHNAHRAN_PLAINS },
 							}),
 							objective(2, {	-- 0/1 Unique Headdress
 								provider = { "i", 202415 },	-- Unique Headdress
+								coord = { 72.8, 51.0, OHNAHRAN_PLAINS },
+								cr = 200787,	-- Unidentified Tauren
 							}),
 							objective(3, {	-- 0/1 Tauren Necklace
-								provider = { "i", 202414 },	-- Tauren Necklace
+								providers = {
+									{ "i", 202414 },	-- Tauren Necklace
+									{ "o", 385946 },	-- Discarded Necklace
+								},
+								coord = { 74.5, 53.4, OHNAHRAN_PLAINS },
+							}),
+							objective(4, {	-- 0/3 Windtotem Survivors saved
+								providers = {
+									{ "n", 202740 },	-- Windtotem Survivor
+									{ "n", 202750 },	-- Windtotem Survivor
+									{ "n", 202751 },	-- Windtotem Survivor
+								},
+								coords = {
+									{ 71.8, 47.6, OHNAHRAN_PLAINS },
+									{ 74.8, 48.2, OHNAHRAN_PLAINS },
+									{ 76.4, 51.4, OHNAHRAN_PLAINS },
+								},
 							}),
 						},
 					}),
