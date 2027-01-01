@@ -1,7 +1,7 @@
 ---@diagnostic disable: deprecated
 local appName, _ = ...
 _.AddEventHandler("OnBuildDataCache", function(categories)
-local ach,ah,cq,crit,de,en,h,hqt,i,m,mnt,n,o,p,prof,q,r,s,title,toy,x=_.CreateAchievement,_.CreateHeader,_.CreateCharacterUnlockQuest,_.CreateAchievementCriteria,_.CreateDecor,_.CreateEnsemble,_.CreateCustomHeader,_.CreateHQT,_.CreateItem,_.CreateMap,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateRecipe,_.CreateItemSource,_.CreateTitle,_.CreateToy,_.CreateExpansion;
+local ach,ah,cq,crit,de,en,h,hqt,i,m,mnt,n,o,p,prof,q,qo,r,s,title,toy,x=_.CreateAchievement,_.CreateHeader,_.CreateCharacterUnlockQuest,_.CreateAchievementCriteria,_.CreateDecor,_.CreateEnsemble,_.CreateCustomHeader,_.CreateHQT,_.CreateItem,_.CreateMap,_.CreateMount,_.CreateNPC,_.CreateObject,_.CreateSpecies,_.CreateProfession,_.CreateQuest,_.CreateQuestObjective,_.CreateRecipe,_.CreateItemSource,_.CreateTitle,_.CreateToy,_.CreateExpansion;
 categories.Secrets=
 h(-50,{SortPriority=65,g={
 x(7,{awp=70003,g={
@@ -288,7 +288,10 @@ o(13000042,{description="|cFFFFFFFFStep 1B:|r Obtain 20 Inert Phoenix Ash from f
 o(13000043,{description="|cFFFFFFFFStep 1C:|r Obtain 10 Sacred Phoenix Ash from cookpots in Spires of Arak.",providers={{"i",199097}}})}}),
 o(13000044,{description="|cFFFFFFFFStep 2:|r Obtain 20 Ash Feathers spawned by Griftah's Ash Feather Amulet.",providers={{"i",202062}}}),
 o(13000045,{description="|cFFFFFFFFStep 3:|r Obtain 15 Smoldering Phoenix Ash from phoenixes around the Dragon Isles.",providers={{"i",199080}}}),
-q(72798,{coords=20220161006260,cost={{"i",199203,1},{"i",199080,15},{"i",202062,20}},lvl=10,qg=196214,repeatable=1,sourceQuest=70779,g={
+q(72798,{coords=20220161006260,lvl=10,qg=196214,repeatable=1,sourceQuest=70779,g={
+qo(1,{cost={{"i",202062,20}}}),
+qo(2,{cost={{"i",199080,15}}}),
+qo(3,{cost={{"i",199203,1}}}),
 p(3292,{b=1,itemID=193373,npcID=189117,spellID=375084})}})}}),
 h(-505,{awp=100105,description="***Using Debug Mode is recommended.***\n",g={
 h(-12,{

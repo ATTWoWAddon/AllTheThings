@@ -4986,7 +4986,7 @@ i(53064,{description="Schools can be found in inland waterways.",maps_disp={241}
 i(53068,{description="Can be caught in inland waterways.",maps_disp={207,249},providers={{"i",69823}}}),
 i(53063,{maps_disp={198}}),
 i(53069,{description="Can be caught on the seaside.",maps_disp={201,205,241,245}}),
-mnt(64731,{b=1,itemID=46109}),
+mnt(64731,{b=1,itemID=46109,maps_disp={114,115,116,117,119,127,198,207,241,245,249}}),
 i(53062,{description="Can be caught in inland waterways.",maps_disp={198,207,241,249}}),
 s(34674,68050,{collectible=false,description="Can be caught by fishing in lava using a special lure.",f=23,lvl=32,maps_disp={198,241},providers={{"i",68049}}}),
 i(53067,{description="Can be caught in inland waterways.",maps_disp={198,241}}),
