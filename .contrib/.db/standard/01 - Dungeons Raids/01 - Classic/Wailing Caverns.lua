@@ -244,6 +244,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							objective(1, {	-- 0/5 Serpentbloom
 								providers = {
 									{ "i", 5339 },	-- Serpentbloom
+									{ "o", 13874 },	-- Serpentbloom
 									{ "o", 13891 },	-- Serpentbloom
 								},
 							}),
@@ -259,6 +260,7 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 							objective(1, {	-- 0/10 Serpentbloom
 								providers = {
 									{ "i", 5339 },	-- Serpentbloom
+									{ "o", 13874 },	-- Serpentbloom
 									{ "o", 13891 },	-- Serpentbloom
 								},
 							}),

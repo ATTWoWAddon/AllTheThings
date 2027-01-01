@@ -1558,6 +1558,7 @@ localize(ObjectNames, {
 	[6751] = "Strana Pianta da Frutto",
 	[6752] = "Strana Pianta Frondosa",
 	[7510] = "Pianta Rigogliosa",
+	[13874] = "Bocciolo di Serpente",
 	[15084] = "Lavatutto 5200",
 	[15085] = "Lavatutto 5200",
 	[16393] = "Fiamma Antica",

@@ -159,6 +159,7 @@ instanceroot(240, {	-- Wailing Caverns
 						objective(1, {	-- 0/10 Serpentbloom
 							providers = {
 								{ "i", 5339 },	-- Serpentbloom
+								{ "o", 13874 },	-- Serpentbloom
 								{ "o", 13891 },	-- Serpentbloom
 							},
 						}),

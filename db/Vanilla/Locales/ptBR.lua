@@ -1683,6 +1683,7 @@ localize(ObjectNames, {
 	[13359] = "Estatueta de Gato",
 	[13360] = "Relíquia de Mathistra",
 	[13872] = "Relíquia de Mathistra",
+	[13874] = "Ofídea",
 	[13891] = "Ofídea",
 	[13949] = "Baú Coberto de Ferro",
 	[15084] = "A Brastematic 5200",

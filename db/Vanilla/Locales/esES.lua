@@ -1755,6 +1755,7 @@ localize(ObjectNames, {
 	[13359] = "Figura de un gato",
 	[13360] = "Reliquia de Mathystra",
 	[13872] = "Reliquia de Mathystra",
+	[13874] = "Reptilia",
 	[13891] = "Reptilia",
 	[13949] = "Cofre de hierro",
 	[15084] = "El Destellamatic 5200",
