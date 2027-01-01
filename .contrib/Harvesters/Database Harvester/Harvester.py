@@ -231,9 +231,9 @@ def get_difference(patch_data: dict[str, list[dict[str, Optional[str]]]], raw_id
 
 
 def extract_nth_column(path: Path, n: int) -> list[str]:
-    """Read one column from a Harvester text file."""
+    """Read a report column without treating a legacy BOM as part of the first ID."""
     values: list[str] = []
-    with open(path, encoding="utf-8") as source:
+    with open(path, encoding=RAW_CACHE_READ_ENCODING) as source:
         for line in source:
             try:
                 element: str = line.split(DELIMITER)[n].strip() + "\n"

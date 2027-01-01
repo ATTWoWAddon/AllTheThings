@@ -28,8 +28,8 @@ def _read_lines(filepath: Path) -> tuple[bytes, list[str]]:
         return source, file.readlines()
 
 
-def _write_lines(filepath: Path, source: bytes, lines: list[str]) -> None:
-    """Write UTF-8 with LF only if the file still matches the input we parsed."""
+def _write_lines(filepath: Path, source: bytes, lines: list[str]) -> bytes:
+    """Reject concurrent edits and return the exact UTF-8 bytes saved for later sync."""
     text = "".join(lines).replace("\r\n", "\n").replace("\r", "\n")
     if text and not text.endswith("\n"):
         text += "\n"
@@ -44,6 +44,7 @@ def _write_lines(filepath: Path, source: bytes, lines: list[str]) -> None:
             file.seek(0)
             file.write(output)
             file.truncate()
+    return output
 
 
 class LangCode(Enum):
@@ -277,12 +278,17 @@ class Object(NamedTuple):
 
 
 class ObjectsInfo(NamedTuple):
+    """Keep the row indexes, editable lines and saved bytes from the same parse."""
+
     objects: list[Object]
     first_line: int
     last_line: int
+    source: bytes
+    lines: list[str]
 
 
 async def get_objects_info(session: ClientSession, filepath: Path) -> ObjectsInfo:
+    """Sort and fill names, then retain the resulting file version for sync."""
     sort_objects(filepath)
     source, lines = _read_lines(filepath)
 
@@ -329,11 +335,11 @@ async def get_objects_info(session: ClientSession, filepath: Path) -> ObjectsInf
     # replace all lines because we might have localized new objects
     localized_obj_lines = [i.line for i in objects]
     lines[first_obj_line : last_obj_line + 1] = localized_obj_lines
-    _write_lines(filepath, source, lines)
+    saved = _write_lines(filepath, source, lines)
 
     objects = [obj for obj in objects if obj.name != "GetSpellInfo"]
 
-    return ObjectsInfo(objects, first_obj_line, last_obj_line)
+    return ObjectsInfo(objects, first_obj_line, last_obj_line, saved, lines)
 
 
 async def get_new_object_line(
@@ -366,12 +372,10 @@ async def sync_objects(
     session: ClientSession, objects: list[Object], filepath: Path, lang_code: LangCode
 ) -> None:
     logging.info(f"Syncing {lang_code}!")
-    localized_objects, first_obj_line, last_obj_line = await get_objects_info(
-        session, filepath
-    )
-    # get_objects_info may have sorted or filled entries. Capture that version
-    # before fetching any new names so the slice below stays tied to those rows.
-    source, contents = _read_lines(filepath)
+    # A second read could pair new file contents with stale object positions.
+    # Use the parser's saved version even if an editor saves before the next lookup.
+    info = await get_objects_info(session, filepath)
+    localized_objects = info.objects
 
     new_tail = False
     localized_ind = 0
@@ -406,5 +410,5 @@ async def sync_objects(
         del localized_objects[localized_ind:]
 
     localized_obj_lines = [i.line for i in localized_objects]
-    contents[first_obj_line : last_obj_line + 1] = localized_obj_lines
-    _write_lines(filepath, source, contents)
+    info.lines[info.first_line : info.last_line + 1] = localized_obj_lines
+    _write_lines(filepath, info.source, info.lines)

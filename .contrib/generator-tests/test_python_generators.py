@@ -211,6 +211,18 @@ class TextOutputTests(GeneratorTestCase):
         self.assertEqual(path.read_bytes(), original)
         self.assertEqual(path.stat().st_mtime_ns, timestamp)
 
+    def test_append_when_path_was_missing(self):
+        """An empty append does nothing. A competing writer keeps its bytes."""
+        path = self.directory / "new.txt"
+        with output.text_output(path, "a", preserve_existing_format=True):
+            pass
+        self.assertFalse(path.exists())
+
+        with output.text_output(path, "a", preserve_existing_format=True) as file:
+            path.write_bytes(b"first writer\n")
+            file.write("second writer")
+        self.assertEqual(path.read_bytes(), b"first writer\nsecond writer\n")
+
     def test_append_preserves_bom_state_and_uniform_eol(self):
         plain_path = self.directory / "plain.txt"
         plain_path.write_bytes("existing\r\n".encode("utf-8"))
@@ -363,6 +375,50 @@ class ReagentTests(GeneratorTestCase):
 
 
 class HarvesterTests(GeneratorTestCase):
+    def legacy_functions(self):
+        """Load the legacy entry points with their normal Harvester dependencies."""
+        namespace = harvester.__dict__.copy()
+        source = HARVESTERS / "Deprecated Functions.py"
+        exec(compile(source.read_bytes(), str(source), "exec"), namespace)
+        return namespace
+
+    def test_raw_update_preserves_mixed_newlines(self):
+        """The real r+ caller must leave the old bytes intact on append and retry."""
+        legacy = self.legacy_functions()
+        legacy["get_thing_data"] = lambda thing, build: ["456@@@New\n"]
+        with working_directory(self.directory):
+            Path("Builds").mkdir()
+            Path("Builds/Achievements.txt").write_bytes(b"1.0.0.2\r\n")
+            Path("Raw").mkdir()
+            raw = Path("Raw/Achievements.txt")
+            original = b"\xef\xbb\xbf1.0.0.1\r\n123@@@Old\n"
+            raw.write_bytes(original)
+            for _ in range(2):
+                legacy["create_raw_file"](harvester.Achievements)
+                self.assertEqual(raw.read_bytes(), original + b"1.0.0.2\r\n456@@@New\r\n")
+
+    def test_legacy_reports_do_not_copy_raw_bom(self):
+        """The BOM must not be part of the first build or either generated report."""
+        legacy = self.legacy_functions()
+        legacy["DATAS_FOLDER"] = self.directory
+        with working_directory(self.directory), patch.object(
+            harvester, "DEBUGGING_FOLDER", self.directory
+        ):
+            for folder in ("Raw", "Named", "Exclusion", "00 - Missing DB"):
+                Path(folder).mkdir()
+            raw = Path("Raw/Achievements.txt")
+            raw.write_bytes(b"\xef\xbb\xbf1.0.0.1\r\n123@@@Name\r\n")
+            # An empty debug database and no exclusions keep ID 123 in both reports.
+            Path("achID_DebugDB.json").write_bytes(b"{}\n")
+            Path("Exclusion/Achievements.txt").write_bytes(b"")
+            self.assertEqual(harvester.extract_nth_column(raw, 0), ["1.0.0.1\n", "123\n"])
+            legacy["create_named_file"](harvester.Achievements)
+            legacy["create_missing_file"](harvester.Achievements)
+            self.assert_canonical(Path("Named/Achievements.txt"), "1.0.0.1\n123@@@Name\n")
+            self.assert_canonical(
+                Path("00 - Missing DB/MissingAchievements.txt"), "1.0.0.1\n123\n"
+            )
+
     def test_report_has_final_newline_and_repeat_is_byte_identical(self):
         path = self.directory / "MissingAchievements.txt"
         data = {"12.0.1.12345": [{"id": "123", "name": "中文"}]}
@@ -486,12 +542,7 @@ class HarvesterTests(GeneratorTestCase):
                 self.assertEqual(report.read_bytes(), report_before)
 
     def test_deprecated_report_also_gets_final_newline(self):
-        namespace = harvester.__dict__.copy()
-        source = HARVESTERS / "Deprecated Functions.py"
-        exec(
-            compile(source.read_text(encoding="utf-8-sig"), str(source), "exec"),
-            namespace,
-        )
+        namespace = self.legacy_functions()
         fixture_thing = types.SimpleNamespace(
             __name__="Fixture",
             real_collectible=True,

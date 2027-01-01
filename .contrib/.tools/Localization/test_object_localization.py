@@ -102,6 +102,40 @@ class LocalizationTests(unittest.IsolatedAsyncioTestCase):
                 await localization.get_objects_info(self.session, self.path)
         self.assertEqual(self.path.read_bytes(), edited)
 
+    async def test_save_between_parse_and_sync(self) -> None:
+        """Reject both shifted rows and a translation saved at the same line."""
+        source = b'-- start\nObjectNames = {\n-- names\n\t[42] = "Avant",\n}\n'
+        parse = localization.get_objects_info
+        for edited in (b"-- inserted\n" + source, source.replace(b"Avant", b"Apres")):
+            with self.subTest(edited=edited):
+                self.path.write_bytes(source)
+
+                async def save_after_parse(
+                    session: ClientSession, path: Path
+                ) -> localization.ObjectsInfo:
+                    # Save after the parser has committed any changes of its own.
+                    info = await parse(session, path)
+                    path.write_bytes(edited)
+                    return info
+
+                with patch.object(localization, "get_objects_info", save_after_parse):
+                    with self.assertRaisesRegex(RuntimeError, "fr.lua.*changed"):
+                        await localization.sync_objects(
+                            self.session, [Object(42, "Sword", "")], self.path, self.language
+                        )
+                self.assertEqual(self.path.read_bytes(), edited)
+
+    async def test_sync_after_parser_writes_name(self) -> None:
+        """A name filled by the parser belongs to the snapshot used for sync."""
+        self.path.write_bytes(self.source)
+        with patch.object(
+            localization, "get_localized_obj_name_flavor", return_value="Sword"
+        ):
+            await localization.sync_objects(
+                self.session, [Object(42, "Sword", "")], self.path, self.language
+            )
+        self.assertEqual(self.path.read_bytes(), self.source.replace(b'""', b'"Sword"'))
+
     async def test_edit_during_sync(self) -> None:
         """A new line above ObjectNames must not redirect a pending sync."""
         source = self.source.replace(b'""', b'"Sword"')
