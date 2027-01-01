@@ -223,11 +223,11 @@ fp(23,{coords=14540452006380,cr=3310,r=1})}),
 h(-44,{
 prof(171,{
 n(11046,{coords=14540560003380,r=1,sym={{"select","symselector",70},{"pop"}}}),
-n(3347,{coords=14540556004660,r=1,sym={{"select","symselector",71},{"pop"}}})}),
+n(3347,{coords=14540564003320,r=1,sym={{"select","symselector",71},{"pop"}}})}),
 prof(164,{
 n(11178,{coords=14540796002360,r=1,sym={{"select","symselector",80},{"pop"}}}),
 n(11177,{coords=14540798002380,r=1,sym={{"select","symselector",79},{"pop"}}}),
-n(3355,{coords=14540764003440,r=1,sym={{"select","symselector",77},{"pop"}}}),
+n(3355,{coords=14540822002300,r=1,sym={{"select","symselector",77},{"pop"}}}),
 n(1383,{coords=14540798002340,r=1,sym={{"select","symselector",76},{"pop"}}}),
 n(10266,{coords=14540806002360,r=1,sym={{"select","symselector",75},{"pop"}}})}),
 prof(185,{
@@ -242,7 +242,7 @@ n(2857,{coords=14540758002460,r=1,sym={{"select","symselector",88},{"pop"}}})}),
 prof(129,{
 n(3373,{coords=14540340008440,r=1,sym={{"select","symselector",94},{"select","symselector",95},{"select","symselector",96},{"pop"}}})}),
 prof(356,{
-n(3332,{coords=14540666004160,r=1,sym={{"select","symselector",98},{"select","symselector",99},{"pop"}}})}),
+n(3332,{coords=14540698002960,r=1,sym={{"select","symselector",98},{"select","symselector",99},{"pop"}}})}),
 prof(182,{
 n(3404,{coords=14540556003960,r=1,sym={{"select","symselector",100},{"select","symselector",101},{"select","symselector",102},{"select","symselector",103},{"pop"}}})}),
 prof(165,{
@@ -253,7 +253,7 @@ prof(186,{
 n(3357,{coords=14540730002700,r=1,sym={{"select","symselector",111},{"select","symselector",112},{"select","symselector",113},{"select","symselector",114},{"pop"}}})}),
 prof(40,{
 n(3327,{coords=14540428005140,r=1,sym={{"select","symselector",115},{"pop"}}}),
-n(3328,{coords=14540446006160,r=1,sym={{"select","symselector",115},{"pop"}}}),
+n(3328,{coords=14540440005460,r=1,sym={{"select","symselector",115},{"pop"}}}),
 n(3401,{coords=14540430005340,r=1,sym={{"select","symselector",115},{"pop"}}})}),
 prof(393,{
 n(7088,{coords=14540632004520,r=1,sym={{"select","symselector",116},{"select","symselector",117},{"select","symselector",118},{"select","symselector",119},{"pop"}}})}),
@@ -411,7 +411,7 @@ q(2382,{c={4},coords=14540428005300,lvl=16,qg=3402,r=1,sourceQuest=2379}),
 q(97242,{awp=16001,coords=14540562003420,lvl=9,qg=3348,r=1,sourceQuest=97246,g={
 qo(1,{providers={{"i",277278},{"o",661093}}}),
 qo(2,{providers={{"i",277279},{"o",661092}}})}}),
-q(6608,{coords=14540666004160,isBreadcrumb=1,learnedAt=225,lvl=35,nextQuests={6607},qg=3332,r=1,requireSkill=356}),
+q(6608,{coords=14540698002960,isBreadcrumb=1,learnedAt=225,lvl=35,nextQuests={6607},qg=3332,r=1,requireSkill=356}),
 q(2379,{c={4},coords=14540430005340,lvl=16,qg=3401,r=1,sourceQuest=2378})}),
 h(-48,{(function(t)if _.RaceIndex==2 then	t.minReputation=nil end	return t end)(
 n(4752,{coords=14540692001300,minReputation={76,42000},r=1,g={
@@ -441,8 +441,8 @@ i(18841,{b=1,f=55,lvl=41,spellID=17530}),
 s(307959,272450,{awp=16001,b=1,f=9})}}),
 n(258463,{awp=16001,coords=14540635005060,r=1,sym={{"select","symselector",132},{"pop"}}}),
 n(3367,{coords={14540465003660,14540508005870},description="This NPC walks between the Valley of Wisdom and Valley of Strength on the right path.",r=1,sym={{"select","itemID",277113,277115,277114,2325,5956,2324,6260,6532,3857,2320,6217,8925,3371,2321,6256,2605,4340,8343,4400,2692,3372,2678,2901,6530,4342,2604,4289,6529,4536,4291,7005,3713,3466,2880,4399,4341}}}),
-n(4043,{coords=14540760003720,r=1,sym={{"select","itemID",2523,2521,2531,2525,2533,2529}}}),
-n(5188,{coords=14540476007560,r=1,sym={{"select","itemID",5976}}}),
+n(4043,{coords=14540820001860,r=1,sym={{"select","itemID",2523,2521,2531,2525,2533,2529}}}),
+n(5188,{coords=14540438007460,r=1,sym={{"select","itemID",5976}}}),
 n(3358,{coords=14540732002660,r=1,sym={{"sub","common_vendor",4599}}}),
 n(3335,{coords=14540462004660,r=1,g={
 r(6618,{isLimited=1,itemID=5643,learnedAt=175,requireSkill=171,skillID=2937}),
@@ -450,11 +450,11 @@ r(6617,{isLimited=1,itemID=5640,learnedAt=60,requireSkill=171,skillID=2937})}}),
 n(3316,{coords=14540628004480,r=1,sym={{"select","symselector",25,6,9,28,11,30},{"pop"},{"select","itemID",2463}},g={
 s(160470,12256,{f=4,isLimited=1,loc=46,lvl=44})}}),
 n(3410,{coords=14540778003860,r=1,sym={{"select","itemID",11303,3027,11307,3026,11306}}}),
-n(3322,{coords=14540408004960,r=1,sym={{"select","itemID",3024,3027,2511,3023,2509,3026}},g={
+n(3322,{coords=14540522006260,r=1,sym={{"select","itemID",3024,3027,2511,3023,2509,3026}},g={
 s(157096,3025,{f=31,lvl=31})}}),
-n(3331,{coords=14540468006360,r=1,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,923,2526,2208,2534,2027}}}),
+n(3331,{coords=14540454005560,r=1,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,923,2526,2208,2534,2027}}}),
 n(5816,{coords=14540444004840,r=1,sym={{"select","itemID",5239,5210,5236,5211,5209,5347,5238,5208}}}),
-n(3359,{coords=14540668005060,r=1,g={
+n(3359,{coords=14540730004200,r=1,g={
 s(158527,6526,{f=5,loc=42,lvl=32}),
 s(158524,6523,{f=5,loc=42,lvl=12}),
 s(158526,6525,{f=5,loc=42,lvl=22}),
@@ -462,14 +462,14 @@ s(158525,6524,{f=5,loc=42,lvl=17})}}),
 n(3346,{coords=14540536003800,r=1,sym={{"select","symselector",130},{"pop"}},g={
 r(7793,{isLimited=1,itemID=6349,learnedAt=100,requireSkill=333,skillID=2940}),
 r(7776,{isLimited=1,itemID=6346,learnedAt=80,requireSkill=333,skillID=2940})}}),
-n(8122,{coords=14540578005660,description="This NPC is only available on July 4th (US) or September 30th (EU).",r=1,g={
+n(8122,{coords=14540744002720,description="This NPC is only available on July 4th (US) or September 30th (EU).",r=1,g={
 s(159281,8626,{f=1}),
 s(159280,8625,{f=1}),
 s(159279,8624,{f=1})}}),
 n(3348,{coords=14540562003420,r=1,g={
 r(17554,{isLimited=1,itemID=13478,learnedAt=265,requireSkill=171,skillID=2937}),
 r(6624,{isLimited=1,itemID=5642,learnedAt=150,requireSkill=171,skillID=2937})}}),
-n(3360,{coords=14540762003760,r=1,sym={{"select","itemID",925,1197,2030,2028,928,852,924,854,2026}}}),
+n(3360,{coords=14540814001880,r=1,sym={{"select","itemID",925,1197,2030,2028,928,852,924,854,2026}}}),
 n(12792,{description="Found within the Hall of Legends.",r=1,sym={{"select","symselector",126},{"pop"},{"exclude","headerID",-101},{"exclude","itemID",272589,272578,274968},{"select","itemID",275244,275238,275243,275239,275241,275242,275229,275240}}}),
 n(268745,{awp=16001,coords=14540370002900,g={
 p(5121,{isLimited=1,itemID=277508,npcID=268707,spellID=1302196})}}),
@@ -485,7 +485,7 @@ mnt(23252,{itemID=18798,lvl=60}),
 mnt(580,{itemID=1132,lvl=40}),
 mnt(16081,{itemID=12351,lvl=60,rwp=10400,u=2}),
 mnt(16080,{itemID=12330,lvl=60,rwp=10400,u=2})}})),
-n(3317,{coords=14540606005860,r=1,sym={{"select","symselector",7,13,15},{"pop"}},g={
+n(3317,{coords=14540562007340,r=1,sym={{"select","symselector",7,13,15},{"pop"}},g={
 s(157300,3428,{f=10}),
 s(162718,16059,{f=10}),
 s(162719,16060,{f=10})}}),
@@ -494,15 +494,15 @@ mnt(22718,{b=1,itemID=18247,lvl=40,pvp=1}),
 mnt(22721,{b=1,itemID=18246,lvl=40,pvp=1}),
 mnt(22724,{b=1,itemID=18245,lvl=40,pvp=1}),
 mnt(22722,{b=1,itemID=18248,lvl=40,pvp=1,requireSkill=554})}}),
-n(3334,{coords=14540440005840,r=1}),
+n(3334,{coords=14540422004960,r=1}),
 n(3319,{coords={14540556007360,14540558007300},r=1,sym={{"select","symselector",34,36,40},{"pop"},{"select","itemID",17187,2445,17188,17185,1202,2376}}}),
 n(14581,{description="Found within the Hall of Legends.",r=1,sym={{"select","symselector",126},{"find","headerID",-101},{"pop"}}}),
 n(3342,{coords=14540376005240,r=1,sym={{"select","symselector",19},{"pop"}}}),
-n(3333,{coords=14540666004160,r=1,sym={{"select","itemID",6368}},g={
+n(3333,{coords=14540700002940,r=1,sym={{"select","itemID",6368}},g={
 r(20916,{itemID=17062,learnedAt=175,requireSkill=185,skillID=2939}),
 r(7828,{itemID=6369,learnedAt=175,requireSkill=185,skillID=2939})}}),
 n(5817,{coords=14540478008050,r=1,sym={{"select","itemID",277113,277115,277114,2325,5956,2324,6260,6532,3857,2320,6217,8925,3371,2321,6256,2605,4340,8343,4400,2692,3372,2678,2901,6530,4342,2604,4289,6529,4536,4291,7005,3713,3466,2880,4399,4341}}}),
-n(3361,{coords=14540760003780,r=1,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,15909,15906,15907,923,2526,2208,15904,15905,15903,2534,2027}}}),
+n(3361,{coords=14540814001900,r=1,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,15909,15906,15907,923,2526,2208,15904,15905,15903,2534,2027}}}),
 n(3413,{coords=14540756002520,r=1,g={
 r(23066,{isLimited=1,itemID=18647,learnedAt=150,requireSkill=202,skillID=2941}),
 r(19790,{isLimited=1,itemID=16041,learnedAt=260,requireSkill=202,skillID=2941}),
@@ -525,7 +525,7 @@ p(78,{itemID=10392,npcID=7567,spellID=10717}),
 p(5153,{awp=16001,itemID=280703,npcID=271915,spellID=1309547})}}),
 n(3400,{coords=14540576005320,r=1,sym={{"select","itemID",2692,2678,21219,21099,159,4536,10284,4470,3713,11291,272941}}}),
 n(3405,{coords=14540550003960,r=1,sym={{"select","itemID",22250}}}),
-n(3409,{coords=14540750003660,r=1,sym={{"select","itemID",2946,926,2025,2029,3111,3137,927,15326,2030,853,3108,3107,2507,928,854,3026,3135,2947,1196,2495,3131,15327}}})})}}),
+n(3409,{coords=14540812001880,r=1,sym={{"select","itemID",2946,926,2025,2029,3111,3137,927,15326,2030,853,3108,3107,2507,928,854,3026,3135,2947,1196,2495,3131,15327}}})})}}),
 m(1456,{icon=255144,isRaid=1,lore="Thunder Bluff is the Tauren capital city located in the northern part of the region of Mulgore. The whole of the city is built on bluffs several hundred feet above the surrounding landscape, and is accessible by elevators on the southwestern and northeastern sides.",g={
 h(-59,{
 n(11869,{coords=14560412006140,r=1,g={

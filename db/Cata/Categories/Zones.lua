@@ -2397,7 +2397,7 @@ r(16153,{learnedAt=230,requireSkill=186}),
 r(3304,{learnedAt=65,requireSkill=186}),
 r(10098,{learnedAt=230,requireSkill=186})}})}),
 prof(40,{
-n(3328,{coords=14540446006160,r=1,g={
+n(3328,{coords=14540322006540,r=1,g={
 r(26786,{awp=20005,c={4},rwp=30002,u=2}),
 r(25347,{awp=20005,c={4},rwp=30002,u=2}),
 r(26969,{awp=20005,c={4},rwp=30002,u=2}),
@@ -3526,7 +3526,7 @@ s(124213,11306,{f=32,isLimited=1,lvl=27,q=2})}}),(function(t)if _.RaceIndex==9 t
 n(48510,{awp=40001,coords=14540362008660,minReputation={1133,42000},r=1,g={
 mnt(87091,{awp=40003,b=1,itemID=62462,lvl=40,q=4,r=1}),
 mnt(87090,{awp=40003,b=1,itemID=62461,lvl=20,q=3,r=1})}})),
-n(3331,{coords=14540468006360,r=1,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,923,2526,2208,2534,2027}}}),
+n(3331,{coords=14540414007260,r=1,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,923,2526,2208,2534,2027}}}),
 n(45551,{awp=40001,coords=14540390008560,r=1,rwp=70305,g={
 r(25954,{itemID=21219,learnedAt=175,q=1,requireSkill=185}),
 r(25704,{itemID=21099,learnedAt=80,q=1,requireSkill=185})}}),
@@ -3844,7 +3844,7 @@ mnt(22724,{b=1,itemID=18245,lvl=40,pvp=1,q=4,r=1,rwp=20001,u=2}),
 mnt(22722,{awp=20001,b=1,cost={{"c",1901,2000}},itemID=29470,lvl=40,pvp=1,q=4,r=1}),
 mnt(22722,{b=1,itemID=18248,lvl=40,pvp=1,q=4,r=1,rwp=20001,u=2}),
 mnt(35028,{awp=20300,b=1,cost={{"c",1901,2000}},itemID=34129,lvl=40,pvp=1,q=4,r=1})}}),
-n(3334,{coords=14540440005840,r=1,g={
+n(3334,{coords=14540304005140,r=1,g={
 i(21835,{awp=30002,c={4},f=55,lvl=68,q=1,rwp=50004}),
 i(43237,{awp=30002,c={4},f=55,lvl=77,q=1,rwp=50004}),
 i(3775,{awp=30002,c={4},f=55,lvl=20,q=1,rwp=50004}),
@@ -4235,7 +4235,7 @@ s(139269,28923,{b=1,f=29,lvl=70,q=3,r=1,u=2}),
 s(139279,28933,{b=1,f=33,lvl=70,q=3,r=1,u=2}),
 s(139281,28935,{b=1,f=28,lvl=70,q=3,r=1,u=2}),
 s(139284,28938,{b=1,f=1,lvl=70,q=3,r=1,u=2})}}),
-n(3333,{coords=14540700002940,r=1,g={
+n(3333,{coords=14540666004160,r=1,g={
 r(20916,{itemID=17062,learnedAt=175,q=1,requireSkill=185}),
 r(7827,{itemID=6368,learnedAt=50,q=1,requireSkill=185}),
 r(7828,{itemID=6369,learnedAt=175,q=1,requireSkill=185})}}),
