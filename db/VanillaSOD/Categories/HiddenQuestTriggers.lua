@@ -256,7 +256,9 @@ hqt(47466),
 hqt(28997)}),
 prof(164,{
 hqt(5283),
-hqt(5301)}),
+hqt(5284),
+hqt(5301),
+hqt(5302)}),
 h(-521,{awp=11505,u=3,g={
 hqt(91889,{u=3})}}),
 hqt(934,{description="This quest gets marked as completed when you complete the quest ' Crown of the Earth (5/6)' (7383).",r=2,rwp=10700,u=2}),

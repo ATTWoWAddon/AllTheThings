@@ -200,27 +200,17 @@ r(16995,{learnedAt=300,requireSkill=9787,rwp=11503,u=2}),
 r(10007,{learnedAt=245,requireSkill=9787}),
 r(10003,{learnedAt=235,requireSkill=9787}),
 r(10015,{learnedAt=260,requireSkill=9787})}})}}),
-h(-45,{requireSkill=164,g={
-q(85713,{altQuests={82662,82665,85712},awp=11504,coords=14550502004260,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=5164,r=2,requireSkill=164,g={
+h(-45,{awp=11502,requireSkill=164,g={
+q(85713,{altQuests={82662,82665,85712},awp=11504,coords=14550502004260,description="You must have asked Myolor Sunderfury about armorsmithing to be offered this quest.\n\nUpon finishing this quest, you will become an Armorsmith and be locked out of becoming a Weaponsmith.",learnedAt=225,lvl=40,qg=5164,r=2,requireSkill=164,g={
 qo(1,{cost={{"i",7937,4}},requireSkill=164}),
 qo(2,{cost={{"i",7936,2}},requireSkill=164}),
 qo(3,{cost={{"i",7935,1}},requireSkill=164})}}),
-q(85712,{altQuests={82662,82665,85713},awp=11504,coords=14540798002380,description="Upon finishing this quest, you will become a Armorsmith and be locked out of becoming a Weaponsmith.",lvl=40,qg=11177,r=1,requireSkill=164,g={
+q(85712,{altQuests={82662,82665,85713},awp=11504,coords=14540798002380,description="You must have asked Krathok Moltenfist about armorsmithing to be offered this quest.\n\nUpon finishing this quest, you will become an Armorsmith and be locked out of becoming a Weaponsmith.",learnedAt=225,lvl=40,qg=11177,r=1,requireSkill=164,g={
 qo(1,{cost={{"i",7937,4}},requireSkill=164}),
 qo(2,{cost={{"i",7936,2}},requireSkill=164}),
 qo(3,{cost={{"i",7935,1}},requireSkill=164})}}),
-q(5284,{altQuests={5302,85712,85713},coords=14550498004500,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11146,r=2,requireSkill=164,rwp=11502,u=2,g={
-qo(1,{cost={{"i",3853,4}},requireSkill=164,u=2}),
-qo(2,{cost={{"i",3855,4}},requireSkill=164,u=2}),
-qo(3,{cost={{"i",7941,2}},requireSkill=164,u=2}),
-qo(4,{cost={{"i",7945,2}},requireSkill=164,u=2})}}),
-q(5302,{altQuests={5284,85712,85713},coords=14540796002360,description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,qg=11178,r=1,requireSkill=164,rwp=11502,u=2,g={
-qo(1,{cost={{"i",3853,4}},requireSkill=164,u=2}),
-qo(2,{cost={{"i",3855,4}},requireSkill=164,u=2}),
-qo(3,{cost={{"i",7941,2}},requireSkill=164,u=2}),
-qo(4,{cost={{"i",7945,2}},requireSkill=164,u=2})}}),
-q(82662,{altQuests={82665,85712,85713},awp=11502,coords=14550498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",217281,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,phase=1607,qg=11146,r=2,requireSkill=164}),
-q(82665,{altQuests={82662,85712,85713},awp=11502,coords=14540796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",217281,4}},description="Upon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",lvl=40,phase=1607,qg=11178,r=1,requireSkill=164})}})}),
+q(82662,{altQuests={82665,85712,85713},coords=14550498004500,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",217281,4}},description="You must have asked Myolor Sunderfury about weaponsmithing to be offered this quest.\n\nUpon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",learnedAt=200,lvl=40,phase=1607,qg=11146,r=2,requireSkill=164}),
+q(82665,{altQuests={82662,85712,85713},coords=14540796002360,cost={{"i",7945,2},{"i",7941,2},{"i",3855,4},{"i",217281,4}},description="You must have asked Krathok Moltenfist about weaponsmithing to be offered this quest.\n\nUpon finishing this quest, you will become a Weaponsmith and be locked out of becoming an Armorsmith.",learnedAt=200,lvl=40,phase=1607,qg=11178,r=1,requireSkill=164})}})}),
 prof(185,{
 ach(123,{OnUpdate=function(t)if C_Seasons and C_Seasons.GetActiveSeason()==2 then	t.u=nil t.phase=1607 end	end,requireSkill=185}),
 ach(122,{OnUpdate=function(t)if C_Seasons and C_Seasons.GetActiveSeason()==2 then	t.u=nil t.phase=1606 end	end,requireSkill=185}),
