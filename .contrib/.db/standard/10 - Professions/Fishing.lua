@@ -618,9 +618,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 					44505,	-- Dustbringer
 					40199,	-- Pygmy Suckerfish
 					44475,	-- Reinforced Crate
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 				}),
 			}),
 			o(192053, {	-- Deep Sea Monsterbelly School
@@ -637,9 +635,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 					44505,	-- Dustbringer
 					40199,	-- Pygmy Suckerfish
 					44475,	-- Reinforced Crate
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 				}),
 			}),
 			o(192048, {	-- Dragonfin Angelfish School
@@ -657,9 +653,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 					44505,	-- Dustbringer
 					40199,	-- Pygmy Suckerfish
 					44475,	-- Reinforced Crate
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 				}),
 			}),
 			o(192049, {	-- Fangtooth Herring School
@@ -672,9 +666,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 					44505,	-- Dustbringer
 					40199,	-- Pygmy Suckerfish
 					44475,	-- Reinforced Crate
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 				}),
 			}),
 			o(192050, {	-- Glacial Salmon School
@@ -686,9 +678,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 					44505,	-- Dustbringer
 					40199,	-- Pygmy Suckerfish
 					44475,	-- Reinforced Crate
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 				}),
 			}),
 			o(192059, {	-- Glassfin Minnow School
@@ -699,9 +689,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 					44505,	-- Dustbringer
 					40199,	-- Pygmy Suckerfish
 					44475,	-- Reinforced Crate
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 				}),
 			}),
 			o(192052, {	-- Imperial Manta Ray School
@@ -718,9 +706,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 					44505,	-- Dustbringer
 					40199,	-- Pygmy Suckerfish
 					44475,	-- Reinforced Crate
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 				}),
 			}),
 			o(192054, {	-- Moonglow Cuttlefish School
@@ -737,9 +723,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 					44505,	-- Dustbringer
 					40199,	-- Pygmy Suckerfish
 					44475,	-- Reinforced Crate
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 				}),
 			}),
 			o(192046, {	-- Musselback Sculpin School
@@ -750,9 +734,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 					44505,	-- Dustbringer
 					40199,	-- Pygmy Suckerfish
 					44475,	-- Reinforced Crate
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 				}),
 			}),
 			o(192057, {	-- Nettlefish School
@@ -764,9 +746,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 					45902,	-- Phantom Ghostfish (Dalaran Fishing daily quest objective)
 					40199,	-- Pygmy Suckerfish
 					44475,	-- Reinforced Crate
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 				}),
 			}),
 			o(194479, {	-- Pool of Blood (Dalaran Fishing daily quest objective)
@@ -834,9 +814,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				description = "Can also spawn in the cavern beneath Upper Silvermarsh, with entrance from Lower Silvermarsh.",
 				sym = gather({
 					53065,	-- Albino Cavefish
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 					22739,	-- Tome of Polymorph: Turtle
 					52326,	-- Volatile Water
 				}),
@@ -846,9 +824,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				maps = { ULDUM },
 				sym = gather({
 					53066,	-- Blackbelly Mudfish
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 					22739,	-- Tome of Polymorph: Turtle
 					52326,	-- Volatile Water
 				}),
@@ -860,9 +836,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				sym = gather({
 					53072,	-- Deepsea Sagefish
 					52985,	-- Azshara's Veil
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 					22739,	-- Tome of Polymorph: Turtle
 					52326,	-- Volatile Water
 				}),
@@ -876,9 +850,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				sym = gather({
 					53070,	-- Fathom Eel
 					52985,	-- Azshara's Veil
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 					22739,	-- Tome of Polymorph: Turtle
 					52326,	-- Volatile Water
 				}),
@@ -888,9 +860,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				maps = { TWILIGHT_HIGHLANDS },
 				sym = gather({
 					53064,	-- Highland Guppy
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 					22739,	-- Tome of Polymorph: Turtle
 					52326,	-- Volatile Water
 				}),
@@ -905,9 +875,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				},
 				sym = gather({
 					53063,	-- Mountain Trout
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 					22739,	-- Tome of Polymorph: Turtle
 					52326,	-- Volatile Water
 				}),
@@ -923,9 +891,7 @@ root(ROOTS.Professions, prof(FISHING, bubbleDownSelf({ requireSkill = FISHING },
 				maps = { TOL_BARAD_PENINSULA },
 				sym = gather({
 					52985,	-- Azshara's Veil
-					-- #if BEFORE 5.0.3
 					46109,	-- Sea Turtle
-					-- #endif
 					67597,	-- Sealed Crate
 					22739,	-- Tome of Polymorph: Turtle
 					52326,	-- Volatile Water
