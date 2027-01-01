@@ -2130,7 +2130,18 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						coord = { 80.9, 57.7, OHNAHRAN_PLAINS },
 						groups = {
 							objective(1, {	-- 0/15 Shikaar Banners planted
-								provider = { "i", 203470 },	-- Shikaar Banners
+								providers = {
+									{ "i", 203470 },	-- Shikaar Banners
+									{ "n", 193839 },	-- Nokhud Dominator
+									{ "n", 192367 },	-- Nokhud Galebringer
+									{ "n", 193958 },	-- Nokhud Galebringer
+									{ "n", 193840 },	-- Nokhud Raider
+									{ "n", 193750 },	-- Primalist Stormsage
+									{ "n", 193381 },	-- Urveda the Stormbinder
+									{ "n", 193836 },	-- Windmancer Navati
+									{ "n", 192364 },	-- Windscale the Stormborn
+								},
+								coord = { 83.5, 54.8, OHNAHRAN_PLAINS },
 							}),
 						},
 					}),
