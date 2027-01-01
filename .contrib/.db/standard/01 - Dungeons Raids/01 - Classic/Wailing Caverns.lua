@@ -286,12 +286,13 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 					}),
 					q(6981, {	-- The Glowing Shard
 						qs = 10441,	-- Glowing Shard (QS!)
-						qg = 3442,	-- Sputtervalve <Tinkers' Union>
-						coord = { 63.0, 37.2, THE_BARRENS },
+						provider = { "n", 8418 },	-- Falla Sagewind
+						coord = { 48.2, 32.8, THE_BARRENS },
 						timeline = { REMOVED_4_0_3 },
 						groups = {
 							objective(1, {	-- 0/1 Speak with someone in Ratchet about the Glowing Shard
-								provider = { "i", 10441 },	-- Glowing Shard
+								provider = { "n", 3442 },	-- Sputtervalve <Tinkers' Union>
+								coord = { 63.0, 37.2, THE_BARRENS },
 							}),
 						},
 					}),

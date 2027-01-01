@@ -202,9 +202,15 @@ instanceroot(240, {	-- Wailing Caverns
 					},
 				}),
 				q(6981, {	-- The Glowing Shard
-					qg = 3442,	-- Sputtervalve <Tinkers' Union>
 					qs = 10441,	-- Glowing Shard (QS!)
-					coord = { 63.0, 37.2, MAP.THE_BARRENS },
+					provider = { "n", 8418 },	-- Falla Sagewind
+					coord = { 48.2, 32.8, MAP.THE_BARRENS },
+					groups = {
+						objective(1, {	-- 0/1 Speak with someone in Ratchet about the Glowing Shard
+							provider = { "n", 3442 },	-- Sputtervalve <Tinkers' Union>
+							coord = { 63.0, 37.2, MAP.THE_BARRENS },
+						}),
+					},
 				}),
 			},
 		}),
