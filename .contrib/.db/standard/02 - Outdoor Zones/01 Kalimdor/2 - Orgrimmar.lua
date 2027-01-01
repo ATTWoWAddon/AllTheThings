@@ -3308,8 +3308,14 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					i(21099),	-- Recipe: Smoked Sagefish (RECIPE!)
 				},
 			}),
-			n(5816, {	-- Katis
-				coord = { 45.8, 57.6, ORGRIMMAR },
+			n(5816, {	-- Katis <Wand Merchant>
+				coord = {
+					-- #if AFTER CATA
+					38.6, 46.4, ORGRIMMAR,
+					-- #else
+					44.4, 48.4, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 				groups = {
 					i(5239),	-- Blackbone Wand
@@ -4175,8 +4181,14 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					79740,	-- Plain Wooden Staff
 				}},
 			}),
-			n(3330, {	-- Muragus
-				coord = { 46.0, 57.8, ORGRIMMAR },
+			n(3330, {	-- Muragus <Staff Merchant>
+				coord = {
+					-- #if AFTER CATA
+					39.4, 46.8, ORGRIMMAR,
+					-- #else
+					44.4, 48.4, ORGRIMMAR,
+					-- #endif
+				},
 				races = HORDE_ONLY,
 				groups = {
 					i(2527),	-- Battle Staff

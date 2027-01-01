@@ -1261,8 +1261,8 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					2027,	-- Scimitar
 				}},
 			}),
-			n(5816, {	-- Katis
-				coord = { 45.8, 57.6, ORGRIMMAR },
+			n(5816, {	-- Katis <Wand Merchant>
+				coord = { 44.4, 48.4, ORGRIMMAR },
 				races = HORDE_ONLY,
 				groups = {
 					i(5239),	-- Blackbone Wand
@@ -1812,8 +1812,8 @@ maproot(KALIMDOR, ORGRIMMAR, {
 					79740,	-- Plain Wooden Staff
 				}},
 			}),
-			n(3330, {	-- Muragus
-				coord = { 46.0, 57.8, ORGRIMMAR },
+			n(3330, {	-- Muragus <Staff Merchant>
+				coord = { 44.4, 48.4, ORGRIMMAR },
 				races = HORDE_ONLY,
 				groups = {
 					i(2527),	-- Battle Staff

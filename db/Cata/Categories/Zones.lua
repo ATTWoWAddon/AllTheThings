@@ -3530,7 +3530,7 @@ n(3331,{coords=14540468006360,r=1,sym={{"select","itemID",2520,1198,851,922,2024
 n(45551,{awp=40001,coords=14540390008560,r=1,rwp=70305,g={
 r(25954,{itemID=21219,learnedAt=175,q=1,requireSkill=185}),
 r(25704,{itemID=21099,learnedAt=80,q=1,requireSkill=185})}}),
-n(5816,{coords=14540458005760,r=1,g={
+n(5816,{coords=14540386004640,r=1,g={
 s(120295,5239,{f=27,lvl=41,q=1}),
 s(120273,5210,{f=27,lvl=20,q=1}),
 s(120292,5236,{f=27,lvl=29,q=1}),
@@ -3746,7 +3746,7 @@ r(6688,{isLimited=1,itemID=5772,learnedAt=115,q=1,requireSkill=197})}}),
 n(3321,{coords=14540600005560,r=1,sym={{"select","symselector",23,26,31},{"pop"}},g={
 s(117906,2370,{f=5,loc=42,lvl=5,q=1})}}),
 n(46718,{coords=14540553005600,r=1,sym={{"select","itemID",79740}}}),
-n(3330,{coords=14540460005780,r=1,g={
+n(3330,{coords=14540394004680,r=1,g={
 s(118026,2527,{f=28,lvl=31,q=1}),
 s(118034,2535,{f=28,lvl=40,q=1})}}),
 n(46512,{awp=40001,coords=14540450007760,r=1,sym={{"select","symselector",35,42},{"pop"},{"select","itemID",2451,17190}}}),

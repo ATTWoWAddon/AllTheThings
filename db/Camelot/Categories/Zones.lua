@@ -453,7 +453,7 @@ n(3410,{coords=14540778003860,r=1,sym={{"select","itemID",11303,3027,11307,3026,
 n(3322,{coords=14540408004960,r=1,sym={{"select","itemID",3024,3027,2511,3023,2509,3026}},g={
 s(157096,3025,{f=31,lvl=31})}}),
 n(3331,{coords=14540468006360,r=1,sym={{"select","itemID",2520,1198,851,922,2024,2528,2207,2209,923,2526,2208,2534,2027}}}),
-n(5816,{coords=14540458005760,r=1,sym={{"select","itemID",5239,5210,5236,5211,5209,5347,5238,5208}}}),
+n(5816,{coords=14540444004840,r=1,sym={{"select","itemID",5239,5210,5236,5211,5209,5347,5238,5208}}}),
 n(3359,{coords=14540668005060,r=1,g={
 s(158527,6526,{f=5,loc=42,lvl=32}),
 s(158524,6523,{f=5,loc=42,lvl=12}),
@@ -474,7 +474,7 @@ n(12792,{description="Found within the Hall of Legends.",r=1,sym={{"select","sym
 n(268745,{awp=16001,coords=14540370002900,g={
 p(5121,{isLimited=1,itemID=277508,npcID=268707,spellID=1302196})}}),
 n(3321,{coords=14540560007320,r=1,sym={{"select","symselector",23,26,31},{"pop"}}}),
-n(3330,{coords=14540460005780,r=1,sym={{"select","itemID",2527,2535}}}),(function(t)if _.RaceIndex==2 then	t.minReputation=nil end	return t end)(
+n(3330,{coords=14540444004840,r=1,sym={{"select","itemID",2527,2535}}}),(function(t)if _.RaceIndex==2 then	t.minReputation=nil end	return t end)(
 n(3362,{coords=14540694001240,minReputation={76,42000},r=1,g={
 mnt(6654,{itemID=5668,lvl=40}),
 mnt(6653,{itemID=5665,lvl=40}),
