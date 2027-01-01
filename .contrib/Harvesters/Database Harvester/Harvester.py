@@ -334,19 +334,24 @@ def get_thing_table(thing: type[Thing], build: str) -> list[str]:
 
 
 def add_latest_build(build: str) -> list[str]:
-    """Register a build once and return the later headers that can follow it in Raw."""
-    with open("Builds.txt", "r", encoding="utf-8") as build_list:
-        build_lines = [line.rstrip("\n") + "\n" for line in build_list]
+    """Register a build once, normalize Builds.txt and return strictly later headers."""
+    registry = Path("Builds.txt")
+    original = registry.read_bytes()
+    build_lines = [line + "\n" for line in original.decode(RAW_CACHE_READ_ENCODING).splitlines()]
 
     # Builds.txt is version-sorted and may contain legacy duplicate entries.
-    # Skip every equal header so a retry includes this build's existing records.
+    # Skip every equal header without removing historical duplicates.
     target = Version(build)
     position = bisect_right(build_lines, target, key=Version)
     later_builds = build_lines[position:]
     if position == 0 or Version(build_lines[position - 1]) != target:
         build_lines.insert(position, build + "\n")
-        with open("Builds.txt", "w", encoding="utf-8", newline="\n") as build_list:
-            build_list.writelines(build_lines)
+
+    # A retry may still need to fix legacy line endings or a missing final LF.
+    # Compare bytes so a clean registry keeps its modification time.
+    canonical = "".join(build_lines).encode("utf-8")
+    if canonical != original:
+        registry.write_bytes(canonical)
     return later_builds
 
 

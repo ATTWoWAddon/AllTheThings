@@ -467,6 +467,29 @@ class HarvesterTests(GeneratorTestCase):
                 harvester.sort_raw_file_recipes("Retail")
             self.assertEqual(profession.read_bytes(), before)
 
+    def test_registered_build_normalizes_legacy_line_endings(self):
+        """Retrying a known build must repair the registry without adding a header."""
+        with working_directory(self.directory):
+            builds = Path("Builds.txt")
+            for original in (b"1.0.0.1\r\n1.0.0.2", b"\xef\xbb\xbf1.0.0.1\r1.0.0.2\r"):
+                with self.subTest(original=original):
+                    builds.write_bytes(original)
+                    self.assertEqual(harvester.add_latest_build("1.0.0.2"), [])
+                    self.assert_canonical(builds, "1.0.0.1\n1.0.0.2\n")
+
+    def test_registered_build_leaves_canonical_registry_untouched(self):
+        """A clean retry preserves historical duplicates and returns only later builds."""
+        with working_directory(self.directory):
+            builds = Path("Builds.txt")
+            original = b"1.0.0.1\n1.0.0.1\n1.0.0.2\n"
+            builds.write_bytes(original)
+            # A fixed old timestamp exposes even a rewrite within the same clock tick.
+            os.utime(builds, (946684800, 946684800))
+            before = builds.stat().st_mtime_ns
+            self.assertEqual(harvester.add_latest_build("1.0.0.1"), ["1.0.0.2\n"])
+            self.assertEqual(builds.read_bytes(), original)
+            self.assertEqual(builds.stat().st_mtime_ns, before)
+
     def test_add_latest_data_migrates_legacy_raw_format_and_is_idempotent(self):
         """Replaying the newest build must keep the older Raw rows and one header."""
         build = "12.0.1.12345"
