@@ -42,7 +42,9 @@ instanceroot(78790, {	-- Barrow Deeps
 		n(QUESTS, {
 			q(96265, {	-- Secret of the Barrow Deeps (1/3)
 				qs = 277154,	-- Corrupted Gemstone (QS!)
-				-- TODO: the quest text says the corrupted Barrow Deeps boss shards combine into the Corrupted Gemstone; how isn't known yet. Turned in to Thera Duskwhisper.
+				provider = { "n", 268606 },	-- Thera Duskwhisper
+				coord = { 52.8, 40.4, MAP.WINTERSPRING },
+				minReputation = { FACTION_FOREVER_THE_WATCHERS, HONORED },
 				timeline = { TIMELINE.ADDED_1_60_1 },
 				lvl = 60,
 			}),
@@ -74,6 +76,15 @@ instanceroot(78790, {	-- Barrow Deeps
 					i(277136),	-- Brooch of the Wardens
 				},
 			}),
+		}),
+		i(277154, {	-- Corrupted Gemstone (QS!)
+			cost = {
+				{ "i", 277179, 1 },	-- 1x Corrupted Amethrax Shard
+				{ "i", 277172, 1 },	-- 1x Corrupted Chillhowl Shard
+				{ "i", 277174, 1 },	-- 1x Corrupted Dreadspinner Shard
+				{ "i", 277178, 1 },	-- 1x Corrupted Sorrowful Shard
+				{ "i", 277175, 1 },	-- 1x Corrupted Tangleclaw Shard
+			},
 		}),
 		n(259904, {	-- Elder Tangleclaw
 			i(278669),	-- Blackmaw Chopper
