@@ -7751,11 +7751,11 @@ r(7955,{itemID=6476,learnedAt=115,q=2,requireSkill=165,u=2}),
 s(122289,8071,{b=1,f=27,q=2,u=2}),
 s(121289,6481,{b=1,f=6,loc=44,q=2,u=2})}}),
 q(1486,{coords=100460003570,lvl=13,qg=5767,rwp=40003,u=2,g={
-qo(1,{providers={{"i",6443}},u=2}),
+qo(1,{crs={3630,3631,3632,3633,3634,3636,3637,3641,3653,3654,3674,5048,5053,5056,5755,5756,5761,5762,5775,5912,8886},providers={{"i",6443}},u=2}),
 s(121288,6480,{b=1,f=5,loc=46,q=2,u=2}),
 i(918,{b=1,f=113,q=1,u=2})}}),
 q(26872,{awp=40003,lvl=15,qg=5767,g={
-qo(1,{providers={{"i",6443}}})}}),
+qo(1,{crs={3630,3631,3632,3633,3634,3636,3637,3641,3653,3654,3674,5048,5053,5056,5755,5756,5761,5762,5775,5912,8886,20797},providers={{"i",6443}}})}}),
 q(1489,{coords=100523003190,lvl=10,qg=3448,qi=10414,r=1,rwp=40003,sourceQuest=880,u=2}),
 q(3370,{coords=100482003280,description="She lives in a house on top of the mountain.",lvl=15,qg=8418,r=2,rwp=40003,sourceQuest=6981,u=2,g={
 qo(1,{providers={{"i",10649}},u=2}),
@@ -7788,7 +7788,6 @@ r(7953,{itemID=6474,learnedAt=90,q=1,requireSkill=165,u=2}),
 r(7954,{itemID=6475,learnedAt=105,q=1,requireSkill=165,u=2})}})}),
 h(-63,{
 p(233,{awp=30200,crs={3636,3637},itemID=48114,npcID=35395,q=1,spellID=67414}),
-i(6443,{description="Drops from Deviate creatures in the Wailing Caverns.",q=1}),
 n(3840,{
 s(123706,10413,{f=5,loc=44,lvl=16,q=3})})}),
 prof(393,{

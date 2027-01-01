@@ -101,6 +101,29 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						groups = {
 							objective(1, {	-- 0/20 Deviate Hide
 								provider = { "i", 6443 },	-- Deviate Hide
+								crs = {
+									5048,	-- Deviate Adder
+									3630,	-- Deviate Coiler
+									3632,	-- Deviate Creeper
+									5053,	-- Deviate Crocolisk
+									5056,	-- Deviate Dreadfang
+									5912,	-- Deviate Faerie Dragon
+									3637,	-- Deviate Guardian
+									3641,	-- Deviate Lurker
+									5762,	-- Deviate Moccasin
+									8886,	-- Deviate Python
+									3636,	-- Deviate Ravager
+									5761,	-- Deviate Shambler
+									3633,	-- Deviate Slayer
+									3634,	-- Deviate Stalker
+									3631,	-- Deviate Stinglash
+									5756,	-- Deviate Venomwing
+									5755,	-- Deviate Viper
+									3653,	-- Kresh
+									3654,	-- Mutanus the Devourer
+									3674,	-- Skum
+									5775,	-- Verdan the Everliving
+								},
 							}),
 							i(6480),	-- Slick Deviate Leggings
 							i(918),	-- Deviate Hide Pack
@@ -113,6 +136,30 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						groups = {
 							objective(1, {	-- 0/10 Deviate Hide
 								provider = { "i", 6443 },	-- Deviate Hide
+								crs = {
+									 5048,	-- Deviate Adder
+									 3630,	-- Deviate Coiler
+									20797,	-- Deviate Coiler Hatchling
+									 3632,	-- Deviate Creeper
+									 5053,	-- Deviate Crocolisk
+									 5056,	-- Deviate Dreadfang
+									 5912,	-- Deviate Faerie Dragon
+									 3637,	-- Deviate Guardian
+									 3641,	-- Deviate Lurker
+									 5762,	-- Deviate Moccasin
+									 8886,	-- Deviate Python
+									 3636,	-- Deviate Ravager
+									 5761,	-- Deviate Shambler
+									 3633,	-- Deviate Slayer
+									 3634,	-- Deviate Stalker
+									 3631,	-- Deviate Stinglash
+									 5756,	-- Deviate Venomwing
+									 5755,	-- Deviate Viper
+									 3653,	-- Kresh
+									 3654,	-- Mutanus the Devourer
+									 3674,	-- Skum
+									 5775,	-- Verdan the Everliving
+								},
 							}),
 						},
 					}),
@@ -270,9 +317,6 @@ root(ROOTS.Instances, expansion(EXPANSION.CLASSIC, {
 						3637,	-- Deviate Guardian
 						3636,	-- Deviate Ravager
 					},
-				}),
-				i(6443, {	-- Deviate Hide
-					description = "Drops from Deviate creatures in the Wailing Caverns.",
 				}),
 				n(3840, {	-- Druid of the Fang
 					i(10413),	-- Gloves of the Fang

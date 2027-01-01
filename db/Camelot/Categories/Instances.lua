@@ -5226,7 +5226,7 @@ r(7955,{itemID=6476,learnedAt=90,requireSkill=165,skillID=2945}),
 s(159089,8071,{b=1,f=27}),
 s(158503,6481,{b=1,f=6,loc=44})}}),
 q(1486,{coords={14130460003570,14140519005540},lvl=13,qg=5767,g={
-qo(1,{providers={{"i",6443}}}),
+qo(1,{crs={3630,3631,3632,3633,3634,3636,3637,3641,3653,3654,3674,5048,5053,5056,5755,5756,5761,5762,5775,5912,8886},providers={{"i",6443}}}),
 s(158502,6480,{b=1,f=5,loc=46}),
 i(918,{b=1,f=113})}}),
 q(1489,{coords=14130523003190,lvl=10,qg=3448,qi=10414,r=1,sourceQuest=880}),
@@ -5263,7 +5263,6 @@ n(5783,{coords={14130459003570,14140518005540},sym={{"select","symselector",26},
 r(7953,{itemID=6474,learnedAt=65,requireSkill=165,skillID=2945}),
 r(7954,{itemID=6475,learnedAt=80,requireSkill=165,skillID=2945})}})}),
 h(-63,{
-i(6443,{description="Drops from Deviate creatures in the Wailing Caverns."}),
 s(160046,10413,{cr=3840,f=5,loc=44,lvl=14})}),
 prof(393,{
 i(6470,{description="Can drop-, as well as be skinned from all deviates within the Wailing Caverns."}),
