@@ -650,6 +650,7 @@ root(ROOTS.ExpansionFeatures, expansion(EXPANSION.DF, {
 									{ 65.2, 44.6, OHNAHRAN_PLAINS },	-- Long-Frayed Jar
 									{ 70.2, 41.0, OHNAHRAN_PLAINS },	-- Dedication Plaquard
 								},
+								cr = 207972,	-- Kaiana <Personified Relic>
 							}),
 						},
 					}),
