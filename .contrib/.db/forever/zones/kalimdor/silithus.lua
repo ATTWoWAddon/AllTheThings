@@ -691,6 +691,7 @@ maproot(MAP.KALIMDOR, MAP.SILITHUS, {
 				maxReputation = { FACTION_CENARION_CIRCLE, EXALTED },
 				repeatable = true,
 				lvl = 57,
+				timeline = { TIMELINE.CREATED_1_60_1 },	-- Not offered after Secret Communication (8318)
 				groups = {
 					objective(1, {	-- 0/10 Encrypted Twilight Text
 						cost = {{ "i", 20404, 10 }},	-- 10x Encrypted Twilight Text

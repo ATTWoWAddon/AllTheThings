@@ -5014,7 +5014,7 @@ q(8536,{lvl=60,qss={20946,21751},repeatable=1,u=1,g={
 qo(1,{providers={{"n",15307}}}),
 i(20801,{b=1}),
 i(21133,{b=1})}}),
-q(8319,{coords=14510486003780,lvl=57,maxReputation={609,42000},qg=15306,repeatable=1,sourceQuest=8318,g={
+q(8319,{coords=14510486003780,lvl=57,maxReputation={609,42000},qg=15306,repeatable=1,sourceQuest=8318,u=1,g={
 qo(1,{cost={{"i",20404,10}}})}}),
 q(8783,{lvl=60,qs=21265,r=2,repeatable=1,u=1,g={
 qo(1,{cost={{"i",12655,2}}}),
