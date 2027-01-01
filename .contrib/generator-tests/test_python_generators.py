@@ -21,7 +21,7 @@ import tempfile
 import types
 import unittest
 from contextlib import contextmanager, redirect_stdout
-from io import StringIO
+from io import BytesIO, StringIO
 from pathlib import Path
 from unittest.mock import AsyncMock, patch
 
@@ -364,7 +364,55 @@ class LocalizationTests(GeneratorTestCase):
 
 
 class ReagentTests(GeneratorTestCase):
-    """A name with trailing spaces must not reintroduce them in generated Lua."""
+    """Check the reagent generator's CSV input and Lua comment boundaries."""
+
+    def test_wago_response_keeps_csv_field_boundaries(self):
+        """The streamed reagent CSV accepts a BOM and preserves an embedded CRLF."""
+        source = b'\xef\xbb\xbfID,Description\r\n7,"two  \r\nlines"\r\n'
+        with patch("urllib.request.urlopen", return_value=BytesIO(source)):
+            self.assertEqual(
+                list(reagents.table("SpellEffect", "12.1.0.68412")),
+                [{"ID": "7", "Description": "two  \r\nlines"}],
+            )
+
+    def test_reagent_export_keeps_multiline_names_on_one_comment_line(self):
+        """Generate a small Retail table twice using only synthetic local sources."""
+        wago = self.directory / ".contrib/.db/standard/.config/.wago/12 - Midnight"
+        compiled = self.directory / "db/Standard/Categories/Recipes.lua"
+        output = self.directory / ".contrib/.db/standard/00 - DB/ReagentsDB.Retail.lua"
+        for folder in (wago, compiled.parent, output.parent):
+            folder.mkdir(parents=True)
+        compiled.write_bytes(b"r(9)\r\n")
+        # Only the SpellEffect filename supplies the build for the table requests.
+        (wago / "SpellEffect.12.1.0.68412.csv").write_bytes(b"ID\r\n")
+        effects = wago / "ItemEffect.12.1.0.68412.csv"
+        csv_bytes = b"\xef\xbb\xbfID,SpellID,TriggerType,ParentItemID\r\n1,17,0,6\r\n"
+        effects.write_bytes(csv_bytes)
+        # Wago supplies eight pairs. Only the first slot contributes to recipe 9.
+        row = {"SpellID": "9"}
+        for i in range(8):
+            row[f"Reagent_{i}"] = "7" if i == 0 else "0"
+            row[f"ReagentCount_{i}"] = "2" if i == 0 else "0"
+        tables = {
+            "ItemSparse": [{"ID": "7", "Display_lang": "Étoile\r\n星  "}],
+            "SpellEffect": [{"Effect": "24", "EffectItemType": "8", "SpellID": "9"}],
+            "SpellReagents": [row],
+        }
+        expected = (
+            "-- #if NOT ANYCLASSIC\n"
+            "-- WARNING: THIS DOCUMENT IS DYNAMICALLY GENERATED. DO NOT MANUALLY UPDATE!\n"
+            "-- (see .contrib/Harvesters/Database Harvester/ReagentsDB.py)\n"
+            "-- [reagentItemID] = { [recipeID] = { craftedItemID, reagentCount } }\n"
+            "ExportDB._Compressed.ReagentsDB = true\nExportDB.ReagentsDB = {\n"
+            "\t[7] = {\t-- Étoile 星\n\t\t[9] = { 8, 2 },\t-- ?\n\t},\n}\n-- #endif\n"
+        ).encode("utf-8")
+        with (
+            patch.object(reagents, "ROOT", str(self.directory)),
+            patch.object(reagents, "table", side_effect=lambda name, build: tables.get(name, [])),
+        ):
+            self.assert_stable(
+                lambda: reagents.build_flavour("Retail"), {effects: csv_bytes, output: expected}
+            )
 
     def test_only_generated_comment_ends_are_trimmed(self):
         names = {1: "Étoile  brillante\t ", 246604: "Deactivated Atomic Recalibrator "}

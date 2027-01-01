@@ -37,6 +37,9 @@ import os
 import re
 import sys
 import urllib.request
+from pathlib import Path
+
+from TextOutput import normalize_newlines, write_text_if_changed
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", ".."))
 FOREVER = ".contrib/.db/forever/.config/"
@@ -88,8 +91,9 @@ def table(name, build):
     url = f"https://wago.tools/db2/{name}/csv?build={build}"
     request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(request, timeout=120) as response:
-        # One row at a time: the tables of Retail are too big to keep whole
-        yield from csv.DictReader(io.TextIOWrapper(response, encoding="utf-8", newline=""))
+        # Stream large tables and keep quoted CRLF intact. As for local Wago
+        # CSVs, an optional BOM must not become part of the first column name.
+        yield from csv.DictReader(io.TextIOWrapper(response, encoding="utf-8-sig", newline=""))
 
 
 def compiled_recipes(path):
@@ -275,7 +279,11 @@ def build_flavour(flavour):
     build = current_build(wago)
     sourced = sourced_recipes(compiled) - EXCLUDED_RECIPES
     if flavour == "Retail":
-        names = {int(row["ID"]): row["Display_lang"].replace("\n", " ") for row in table("ItemSparse", build)}
+        # One Lua line comment cannot contain a literal CSV line break.
+        names = {
+            int(row["ID"]): normalize_newlines(row["Display_lang"]).replace("\n", " ")
+            for row in table("ItemSparse", build)
+        }
         qualities, slot_items = {}, collections.defaultdict(list)
         for row in table("Item", build):
             item = int(row["ID"])
@@ -328,8 +336,8 @@ def build_flavour(flavour):
     warn_unsourced(flavour, compiled, sourced, crafted, recipe_reagents, skills, {recipe for recipe in combinations if 0 in used[recipe]}, names)
     if preprocessor:
         lines.append("-- #endif")
-    with open(os.path.join(ROOT, output), "w", encoding="utf-8", newline="\n") as file:
-        file.write("\n".join(lines) + "\n")
+    # Leave the Lua input to the next Parser build untouched on an identical export.
+    write_text_if_changed(Path(ROOT, output), "\n".join(lines))
 
 
 def main():
