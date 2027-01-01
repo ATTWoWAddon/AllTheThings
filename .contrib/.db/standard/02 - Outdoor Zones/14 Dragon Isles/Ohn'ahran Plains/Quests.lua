@@ -2201,6 +2201,20 @@ maproot(DRAGON_ISLES, OHNAHRAN_PLAINS, {
 						sourceQuests = { 72602 },	-- Optimistic Mystic
 						provider = { "n", 199409 },	-- Windsage Boku
 						coord = { 56.9, 71.6, OHNAHRAN_PLAINS },
+						groups = {
+							objective(1, {	-- 0/1 Items placed
+								provider = { "o", 386402 },	-- Incense Burner
+								coord = { 56.9, 71.6, OHNAHRAN_PLAINS },
+							}),
+							objective(2, {	-- 0/1 Vision witnessed
+								providers = {
+									{ "n", 199409 },	-- Windsage Boku
+									{ "n", 201424 },	-- Baine Bloodhoof <High Chieftain>
+									{ "n", 201425 },	-- Scout Tomul
+								},
+								coord = { 56.9, 71.6, OHNAHRAN_PLAINS },
+							}),
+						},
 					}),
 					q(72604, {	-- Desperate Rescue
 						sourceQuests = { 72603 },	-- What Words Are Worth
