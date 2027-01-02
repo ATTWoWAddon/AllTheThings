@@ -76,7 +76,7 @@ app.NestObjects,
 app.PriorityNestObjects
 
 do
-local ContainsLimit, ContainsExceeded;
+local ContainsLimit, ContainsExceeded, ContainsChildLimit;
 --- @type function,function
 local GetProgressTextForRow, GetUnobtainableTexture
 app.AddEventHandler("OnLoad", function()
@@ -98,9 +98,11 @@ app.AddEventHandler("OnStartup", function() ContainsTypesIndicators = app.Module
 -- the table is cleared once the Contains list is built so nothing carries over to the next tooltip.
 local MergedObjectives = setmetatable({}, { __mode = "k" })
 app.TooltipMergedObjectives = MergedObjectives
-local function BuildContainsInfo(root, entries, indent, layer)
+-- Each visible parent gets a fresh child limit. Flattened headers share the
+-- remaining slots of their parent. A nil budget leaves the top level uncapped.
+local function BuildContainsInfo(root, entries, indent, layer, remaining)
 	local subgroups = root and root.g
-	if not subgroups or #subgroups == 0 then return end
+	if not subgroups or #subgroups == 0 then return remaining end
 
 	for _,group in ipairs(subgroups) do
 		-- If there's progress to display for a non-sourceIgnored group, then let's summarize a bit better.
@@ -108,10 +110,11 @@ local function BuildContainsInfo(root, entries, indent, layer)
 			-- Special case to ignore 'container' layers where the container is a Header which matches the ItemID of the parent
 			-- (and Objectives already shown on the quest's objective lines)
 			if (group.headerID and group.headerID == root.itemID) or MergedObjectives[group] then
-				BuildContainsInfo(group, entries, indent, layer)
+				remaining = BuildContainsInfo(group, entries, indent, layer, remaining)
 			else
 				-- Count it, but don't actually add it to entries if it meets the limit
-				if #entries >= ContainsLimit then
+				local hidden = remaining == 0 or #entries >= ContainsLimit
+				if hidden then
 					ContainsExceeded = ContainsExceeded + 1;
 				else
 					-- Insert into the display.
@@ -120,17 +123,19 @@ local function BuildContainsInfo(root, entries, indent, layer)
 					local indicator = ContainsTypesIndicators[group.filledType] or app.GetIndicatorIcon(group);
 					o.prefix = indicator and (Indents[indent]:sub(3) .. "|T" .. indicator .. ":0|t ") or Indents[indent]
 					entries[#entries + 1] = o
+					if remaining then remaining = remaining - 1 end
 				end
 
-				-- Only go down one more level.
+				-- Count skipped descendants without displaying them under another parent.
 				if layer < MaxLayer then
-					BuildContainsInfo(group, entries, indent + 1, layer + 1);
+					BuildContainsInfo(group, entries, indent + 1, layer + 1, hidden and 0 or ContainsChildLimit);
 				end
 			end
 			-- else
 			-- 	app.PrintDebug("EXCLUDE",app.Debugging,GetProgressTextForRow(group),group.hash,group.key,group.key and group[group.key])
 		end
 	end
+	return remaining
 end
 -- Fields on groups which can be utilized in tooltips to show additional Source location info for that group (by order of priority)
 local TooltipSourceFields = {
@@ -207,6 +212,8 @@ local function AddContainsData(group, tooltipInfo)
 	local entries = {};
 	-- app.Debugging = "CONTAINS-"..group.hash;
 	ContainsLimit = app.Settings:GetTooltipSetting("ContainsCount") or 25;
+	ContainsChildLimit = app.Settings:GetTooltipSetting("ContainsChildLimit");
+	if ContainsChildLimit == 0 then ContainsChildLimit = nil end
 	ContainsExceeded = 0;
 	BuildContainsInfo(group, entries, 1, 1)
 	wipe(MergedObjectives)

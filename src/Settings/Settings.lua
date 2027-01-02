@@ -503,6 +503,7 @@ local TooltipSettingsBase = {
 
 		-- Information Type Behaviours
 		["ContainsCount"] = 25,
+		["ContainsChildLimit"] = 0, -- Zero disables the per-parent limit.
 		["MaxTooltipTopLineLength"] = 999,
 
 		-- Information Types
